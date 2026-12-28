@@ -1857,10 +1857,10 @@ We need to find a farmer, pay the farmer for the field. It all has to be set up.
 Yes, and we do it every year. Film companies come over and they think it proves something. Are you, Simeon, familiar with John Lundberg?
 
 [02:26:39] Simeon Hein:  
-Of course.
+Of course. And John Lundberg is one of-
 
 [02:26:40] Michael Glickman:  
-And John Lundberg is one of. Specifically, that the large Milk Hill formation was not made by people and could not be made by people.
+John Lundberg stated specifically that the large Milk Hill formation was not made by people and could not be made by people.
 
 [02:26:50] Simeon Hein:  
 And you? Do you believe him? You just said all. You just said all the cases. You said all the circle makers are deceivers. You said the circle makers are deceivers, Michael, and now you're saying they come up to you and tell you who's the author, and you believe them. I would tell you that the first thing a circle maker would say is no human could make those. You know why? Most of them do not want it to come forward that they make them because they know that people like you and other researchers will pay more attention to them if you think they are not being made by people. And most of them are not like that.

@@ -728,7 +728,7 @@ You're doing that process.
 Yes,
 
 [01:02:36] Art Bell:  
-Yes, but you're doing that. But I would say more people than not are not doing that.
+Yes, but you're doing that. But I would say more people than not are not doing that. And so is it not-
 
 [01:02:42] Lori Toye:  
 Because they're not aware of how to do it.

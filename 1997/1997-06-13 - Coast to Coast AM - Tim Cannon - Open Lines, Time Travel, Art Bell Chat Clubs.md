@@ -3187,13 +3187,25 @@ Okay, wait a minute. You were in what year?
 I came forward to 1997.
 
 [02:58:16] Art Bell:  
-I understand that, but
+I understand that, but what-
 
-[02:58:17] Caller 33:  
-And this is happening about 1970. 19. During the Nixon administration.
+[02:58:18] Caller 33:  
+And this is happening about 1970.
 
-[02:58:21] Art Bell:  
-Wow, really? Yes. A very turbulent time. I remember that, and you were in 1970. And how did you get into this MIT time experiment?
+[02:58:20] Art Bell:  
+Nineteen-
+
+[02:58:20] Caller 33:  
+During the Nixon administration.
+
+[02:58:22] Art Bell:  
+Wow, really?
+
+[02:58:23] Caller 33:  
+Yes.
+
+[02:58:24] Art Bell:  
+A very turbulent time. I remember that, and you were in 1970. And how did you get into this MIT time experiment?
 
 [02:58:32] Caller 33:  
 Well, it kind of follows a line of prophecy. Prophecy. And we went from just a two-dimensional prophecy thing to into a three-dimensional prophecy, where we actually walked in the future, but people couldn't see us visually, but we could do things physically, like touch somebody and they would feel it.

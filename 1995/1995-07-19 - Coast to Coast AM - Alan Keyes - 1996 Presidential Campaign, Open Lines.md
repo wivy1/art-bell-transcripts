@@ -1040,7 +1040,13 @@ There is still racism out there.
 The problem, Charles, is that the president's position
 
 [01:38:58] Caller 8 (Charles):  
-Means don't understand that concept. I know that's over your head. I know that your basic concept of justice means just that - just us, just us, right-wing white people.
+Means don't understand that concept. I know that's over your head.
+
+[01:39:01] Art Bell:  
+Yeah.
+
+[01:39:01] Caller 8 (Charles):  
+I know that your basic concept of justice means just that - just us, just us, right-wing white people.
 
 [01:39:08] Art Bell:  
 Really?

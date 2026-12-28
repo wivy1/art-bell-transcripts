@@ -2458,12 +2458,9 @@ I'm in South Dakota. We are, and you were talking about the ethanol. We currentl
 Right, one of them produces 120 million gallons a year.
 
 [02:26:15] Caller 18:  
-Yeah, they're huge. Like I said, they've got 17 more on the books that they want to have completed in the next two to three years. So I mean, this is something that's not going to go away.
+Yeah, they're huge. Like I said, they've got 17 more on the books that they want to have completed in the next two to three years. So I mean, this is something that's not going to go away. It's here to stay for a while, anyway.
 
-[02:26:23] Howard Bloom:  
-It's here to stay for a while, anyway.
-
-[02:26:25] Caller 18:  
+[02:26:25] Howard Bloom:  
 Right.
 
 [02:26:27] Caller 18:  

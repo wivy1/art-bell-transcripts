@@ -1418,7 +1418,7 @@ You could equate that with consciousness. I think, but that seems to be a differ
 [02:32:26] Art Bell:  
 It does, but but but the implication still to me is that there has to be some sort there has to be some kind of communication.
 
-[02:32:34] Art Bell:  
+[02:32:34] T. Lee Baumann:  
 Yes.
 
 [02:32:35] Art Bell:  

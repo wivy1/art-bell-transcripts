@@ -1010,7 +1010,13 @@ That's something that anyone can do, and you don't even need a computer.
 Well, in that case, you've got a whole lot of guys who play professional NFL football who would like to talk to you.
 
 [01:15:28] Neil Slade:  
-But right, but here, but all of a sudden, we're getting into a situation where someone is starting to click into competitive consciousness.
+But right, but here, but all of a sudden, we're getting into a situation where someone is starting to click into
+
+[01:15:40] Art Bell:  
+Mm-hmm.
+
+[01:15:40] Neil Slade:  
+Competitive consciousness.
 
 [01:15:42] Art Bell:  
 All right. Here's where I have the hard
@@ -2567,7 +2573,19 @@ What I mean to ask you is, how do you know that what you are intuitively feeling
 I put it all together
 
 [02:58:55] Art Bell:  
-As opposed to as opposed. Please let me finish. As opposed to something that you're cooking up in your own mind.
+As opposed to-
+
+[02:58:57] Caller 16:  
+I've collected evidence.
+
+[02:58:57] Art Bell:  
+As opposed- Please let me finish.
+
+[02:58:59] Caller 16:  
+I'm sorry.
+
+[02:58:59] Art Bell:  
+As opposed to something that you're cooking up in your own mind.
 
 [02:59:04] Caller 16:  
 There's much, much, much too much scientific evidence to prove it.

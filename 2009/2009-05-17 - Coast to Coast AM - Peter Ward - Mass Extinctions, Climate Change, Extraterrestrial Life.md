@@ -85,7 +85,13 @@ Oh man! So the aircraft knew before the apartment manager. That's funny. Well, y
 That's right.
 
 [00:27:57] Caller 2:  
-I'm in the middle of Mendocino County, California, so you know I'm fascinated by AM DXing and all that you've talked about. And a couple years ago, I asked you when the art of antennas was going to come out, and I'm willing to send the advance to 4755 P.O. Box in Pahrump, Nevada, or wherever you may be. I really am interested in that, and I think there's a lot of techno geeks out here that would love to see you put something out like that. You've done so many things that have really advanced all the stuff that we listen to to this day. I appreciate it, and of course, your on-the-air work goes without saying, but the things that you've done, I believe, in educating us on things like the Hubble, I can't thank you enough for all that you've exposed us to. And by the way, my sister works for Mattel, and I've talked to her about putting out a ham radio Barbie so that young women will get interested in that. As you asked a few years ago to advance that concept and bring back the certain the REACT people, so that we've got an emergency network that.
+I'm in the middle of Mendocino County, California, so you know I'm fascinated by AM DXing and all that you've talked about. And a couple years ago, I asked you when the art of antennas was going to come out, and I'm willing to send the advance to 4755 P.O. Box in Pahrump, Nevada, or wherever you may be. I really am interested in that, and I think there's a lot of techno geeks out here that would love to see you put something out like that. You've done so many things that have really advanced all the stuff that we listen to to this day. I appreciate it.
+
+[00:28:27] Art Bell:  
+Thank you.
+
+[00:28:28] Caller 2:  
+And of course, your on-the-air work goes without saying, but the things that you've done, I believe, in educating us on things like the Hubble, I can't thank you enough for all that you've exposed us to. And by the way, my sister works for Mattel, and I've talked to her about putting out a ham radio Barbie so that young women will get interested in that. As you asked a few years ago to advance that concept and bring back the certain the REACT people, so that we've got an emergency network that will not fail.
 
 [00:28:58] Art Bell:  
 All right. Well, here's something. Here's something for you to contemplate. As I mentioned, I've got an antenna up for VHF, UHF, listening to two meters here. About a third of the people on the air here are on two meters, are women.
@@ -943,10 +949,16 @@ If you don't mind, I have a half a legal pad of topics I'd like to bring up with
 No, that's too many. Pick your favorite and let her rip.
 
 [02:09:55] Caller 9 (Jason):  
-I was just looking to the challenge of an intelligent designer, about whether there may be an intelligent design behind all this. And I know your guest doesn't agree, but I'd like to point out the phyllotaxis, which was reported by John Conway and Ian Stewart, that the number.
+I was just looking to the challenge of an intelligent designer, about whether there may be an intelligent design behind all this. And I know your guest doesn't agree, but I'd like to point out the phyllotaxis, which was reported by John Conway and Ian Stewart, that the number five-
 
 [02:10:23] Art Bell:  
-No, wait a minute. Wait a minute. Are you sure that the guest? Yeah, let's cover intelligent design. I don't know that he completely disagrees with that. It's an interesting question, Professor. What about intelligent design?
+No, wait a minute. Wait a minute. Are you sure that the guest-
+
+[02:10:25] Peter Ward:  
+Is this a question or a statement?
+
+[02:10:27] Art Bell:  
+Yeah, let's cover intelligent design. I don't know that he completely disagrees with that. It's an interesting question, Professor. What about intelligent design?
 
 [02:10:37] Peter Ward:  
 Yeah, actually, I do disagree with it in the sense that I've debated some of the intelligent design people, and they purport to be scientists. And I've asked them, "Any science is falsifiable. For instance, if I were to find a dinosaur bone with a true human bone, I'd have to really give up on evolution as I believe it." And so I asked them, "Look, what finding would make you totally discount and disavow intelligent design as a scientific theory?" And they couldn't come up with one, or wouldn't come up with one. And so until they can, it's not science.

@@ -1505,7 +1505,13 @@ I know.
 Atlanta's winning, but Dan Reeves. That's understandable. The Patriots are doing kind of bad, but hey, they won Monday night. This is the big boggler in the NFL, and I think maybe you ought to be a consultant for the NFL. You think you could get on the air with Bradshaw and them, and maybe do some pregame? You seem to know more about it than they do.
 
 [02:52:05] Art Bell:  
-Well, can you put a good- I mean, if I were to tell you how many, of course, all the faxes and emails coming from Kansas City are, you might imagine, somewhat less than friendly.
+Well.
+
+[02:52:08] Caller 15 (Andy):  
+And can you put a good-
+
+[02:52:09] Art Bell:  
+I mean, if I were to tell you how many, of course, all the faxes and emails coming from Kansas City are, you might imagine, somewhat less than friendly.
 
 [02:52:20] Caller 15 (Andy):  
 Well, coming from New York, we're all hoping you're a Jets fan. Please help us. Are you a Jet fan, Art? Come on, man, get on our bandwagon.

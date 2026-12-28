@@ -1328,13 +1328,22 @@ That's right. My little slice of death.
 Right. It's the one where you need to take just a little nap, or you wake up in the morning, and then you know how a lot of people use the snooze button. You wake up, hit the snooze button, then you kind of drift back off to that that pattern that usually you have a consciously controlled OBE.
 
 [01:45:49] Art Bell:  
-Well, it certainly is when I dream. That's what I was going to add. In that morning period, I dream like crazy. I dream more than I want to dream.
+Well, it certainly is when I dream. That's what I was going to add. In that morning period, I dream like crazy.
+
+[01:45:55] Albert Taylor:  
+Right.
+
+[01:45:55] Art Bell:  
+I dream more than I want to dream.
 
 [01:45:57] Albert Taylor:  
 Right.
 
 [01:45:57] Art Bell:  
-In that vivid state.
+Drives me nuts.
+
+[01:45:57] Albert Taylor:  
+You're in that vivid state.
 
 [01:45:59] Art Bell:  
 That's right. West of the Rockies, you're on the air with Albert Taylor. Hi.
@@ -1346,10 +1355,13 @@ Hi. This is John from Seattle.
 Hi, John.
 
 [01:46:06] Caller 4 (John):  
-Hi there. Great talking both of you, Art and Albert. Thank you.
+Hi there. Great talking both of you, Art and Albert.
 
-[01:46:09] Caller 4 (John):  
-Want to relay a dream I had just the other night? Coincidentally, I was listening to your show, Art, all night and fell asleep, as my wife and I often do.
+[01:46:09] Art Bell:  
+Thank you.
+
+[01:46:10] Caller 4 (John):  
+Want to relay a dream I had just the other night. Coincidentally, I was listening to your show, Art, all night and fell asleep, as my wife and I often do.
 
 [01:46:17] Art Bell:  
 Was it a bad dream?
@@ -2538,16 +2550,31 @@ That would probably be the only place I would guess where he probably could not 
 All right. Get in anywhere else.
 
 [02:46:08] Art Bell:  
-All right. That number again is 1-800-220-2289. Right. Well, listen, my friend. As always, it has been a great, great pleasure having you on. And with the popularity of what you talk about, we'll have you back.
+All right. That number again is 1-800-220-2289, right?
+
+[02:46:13] Albert Taylor:  
+Correct.
+
+[02:46:14] Art Bell:  
+Well, listen, my friend. As always, it has been a great, great pleasure having you on. And with the popularity of what you talk about, we'll have you back.
 
 [02:46:22] Albert Taylor:  
-Great, Art. And tell Ramona give her my love and hug her for me. And I really enjoyed the opportunity that you've let me provide for people. Thank you, thank you very much.
+Great, Art. And tell Ramona give her my love and hug her for me. And I really enjoyed the opportunity that you've let me provide for people.
+
+[02:46:30] Art Bell:  
+Thank you, my friend.
+
+[02:46:31] Albert Taylor:  
+So thank you very much.
+
+[02:46:32] Art Bell:  
+Good night.
 
 [02:46:32] Albert Taylor:  
 Good night.
 
-[02:46:32] Art Bell:  
-Good night. That is Albert Taylor and his book, of course, Soul Traveler. Thank you all very much. I am not going to plug my book again right now because my, can you believe it? My my publisher said, lighten up. We can't sell them this fast. We'll be sold out. So I'm not, I'm actually not plugging it. I will simply say to get a copy of this show, call 1-800-917-4278. From the High Desert, I'm Art Bell. Good night.
+[02:46:33] Art Bell:  
+That is Albert Taylor and his book, of course, Soul Traveler. Thank you all very much. I am not going to plug my book again right now because my, can you believe it? My my publisher said, lighten up. We can't sell them this fast. We'll be sold out. So I'm not, I'm actually not plugging it. I will simply say to get a copy of this show, call 1-800-917-4278. From the High Desert, I'm Art Bell. Good night.
 
 [02:47:05] Art Bell (recording):  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.

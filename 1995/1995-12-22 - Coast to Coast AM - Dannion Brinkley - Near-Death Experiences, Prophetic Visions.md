@@ -608,13 +608,16 @@ Well, yeah, but the question is, would those who...
 The status quo allow it to be known?
 
 [01:16:43] Dannion Brinkley:  
-There is the fun part. Here's what I like best about our generation, the baby boomers. This is 40 to 64. We will face anything. We are not. We are able to look at it because we are evolved in a certain conscious level. Like you said, it's accelerating. We who came at this particular period in time, who entered the earth at this particular time, are the best there is at what we do. We're the best because this is a time of transition in the mental, physical, and spiritual nature of this particular section of involvement in the universe. We powerful spiritual beings. We have existed. We chose to come here, and we were chosen to come here for certain events, for certain experience, and what we call a lifetime. Period. No question. This time is the greatest time, literally, in the history of the evolution of the conscious process, physically, mentally, and spiritually. And we're here. That's every single person on this earth, and every person on here is a powerful and mighty spiritual being with destiny, hope, vision, and succeeding. And they have panoramic life reviews and how they leave this world. I I know about. I don't understand everything about birth. Don't understand everything about Earth changes, but I understand how you leave this world.
+There is the fun part. Here's what I like best about our generation, the baby boomers. This is 40 to 64. We will face anything. We are not. We are able to look at it because we are evolved in a certain conscious level. Like you said, it's accelerating. We who came at this particular period in time, who entered the earth at this particular time, are the best there is at what we do. We're the best because this is a time of transition in the mental, physical, and spiritual nature of this particular section of involvement in the universe. We powerful spiritual beings. We have existed. We chose to come here, and we were chosen to come here for certain events, for certain experience, and what we call a lifetime. Period. No question. This time is the greatest time, literally, in the history of the evolution of the conscious process, physically, mentally, and spiritually. And we're here. That's every single person on this earth, and every person on here is a powerful and mighty spiritual being with destiny, hope, vision, and succeeding. And they have panoramic life reviews and how they leave this world. I I know about. I don't understand everything about birth. Don't understand everything about Earth changes, but I understand how you
+
+[01:18:03] Art Bell:  
+Right.
+
+[01:18:03] Dannion Brinkley:  
+Leave this world.
 
 [01:18:04] Art Bell:  
-I know, but still, Dannion,
-
-[01:18:07] Art Bell:  
-Not everybody. And you might refer to your you might you might refer to your earlier life to try and answer the question.
+I know, but still, Dannion, not everybody. And you might refer to your you might you might refer to your earlier life to try and answer the question.
 
 [01:18:14] Dannion Brinkley:  
 Yeah. If somebody who's still they would be dead now. I believe. See, I believe that a lot of this stuff is still being contained. There's, you know, there's so much of the stuff that is being contained. What the fun part is that I didn't have sense enough 20 years ago to know the difference. I just describe what I saw, what would happen, and I've watched how after 20 years the scenarios create themselves. I believe that there is groups of conspiracies trying to retain and keep the information. I have absolutely no question that one of the greatest supporters and believers in Gordon-Michael Scallion is the Federal Emergency Preparedness Act. After I read what the Federal Emergency Preparedness Act is, I know
@@ -1049,13 +1052,10 @@ You said you do see some of the wildest stuff in the world, but I see the potent
 All right. But here, Billy from El Paso asks a good question, one that everybody's asking. I'm surprised your guest hasn't mentioned God or His Creator with reference to his near-death experiences. Seems to me that his whole approach is very secular, even with respect to the quote "being" end quote that he saw. Is that the way you would describe what occurred to you? Secular?
 
 [01:44:36] Dannion Brinkley:  
-Oh no, no. Because you see, man, I said when we were prefacing as we began, I said this is 20 years later. To describe the near-death experience is to describe that there is a great and powerful loving Lord God, and that there is a life after death, and it is a system that is so wonderful and so spiritual. I can't use the term God so much, although I know there is a God, but I didn't see God. I saw the most wondrous series of events in this world of how a person leaves this world, and then as being a hospice volunteer, dying with people and living right there with them as they're breathing in and out their last breaths and the conversations and the things and some I've known for some I got to know for years, some only knew for one day. That how do I take what I've learned and how do I take what I know and apply it in this world every day so that we're growing spiritually before we get to the other side to prepare us, and that's what my whole nature is about. But I mean, that's what I thought we've been talking about. But there is a great and wondrous God. There a great and powerful spiritual nature that is also us. I I
+Oh no, no. Because you see, man, I said when we were prefacing as we began, I said this is 20 years later. To describe the near-death experience is to describe that there is a great and powerful loving Lord God, and that there is a life after death, and it is a system that is so wonderful and so spiritual. I can't use the term God so much, although I know there is a God, but I didn't see God. I saw the most wondrous series of events in this world of how a person leaves this world, and then as being a hospice volunteer, dying with people and living right there with them as they're breathing in and out their last breaths and the conversations and the things and some I've known for some I got to know for years, some only knew for one day. That how do I take what I've learned and how do I take what I know and apply it in this world every day so that we're growing spiritually before we get to the other side to prepare us, and that's what my whole nature is about. But I mean, that's what I thought we've been talking about. But there is a great and wondrous God. There is a great and powerful spiritual nature that is also us.
 
 [01:45:49] Art Bell:  
-Respect your right to describe it in
-
-[01:45:52] Art Bell:  
-In in the way that you recall it, and there will be a lot of people out there, as we all know, that just can't handle that.
+I respect your right to describe it in the way that you recall it, and there will be a lot of people out there, as we all know, that just can't handle that.
 
 [01:45:59] Dannion Brinkley:  
 Well,
@@ -1244,14 +1244,17 @@ I mean, there's nothing. You know, there's death. It's not the worst thing in th
 [02:00:37] Dannion Brinkley:  
 I had that too, but I had both of those. I just didn't have a lot of those the first time. You know, I didn't have a lot of being nice to people in the first near-death experience.
 
-[02:00:46] Caller 6 (Peggy):  
-So, in other words, you saw what was there and what happened there.
+[02:00:46] Art Bell:  
+So, in other words, you saw what was there, and what had been there was-
 
 [02:00:49] Dannion Brinkley:  
-Yeah, but it's not that joyful. Oh
+Yeah, because-
+
+[02:00:50] Art Bell:  
+Was not that joyful.
 
 [02:00:51] Dannion Brinkley:  
-Yeah, there you have. You see everything. It's not really. I'm not trying to get anybody to believe that it's a hellish experience. Mine was because of just the type of personality I was. There, you know, you're going to have. You're going to get to be the people you've helped. Imagine this. You're going to get a chance to feel the love, care, and concern you've given every person that you've helped in this situation as a nurse. You're going to literally be them. Now think of the joyous moments of you when you held somebody's hand or you pat them on the shoulder. You just checked on them one day, which is to them the most glorious moments in their whole existence, or that you listened to them talk for five minutes. You're going to get to be that and feel the joy and wonderment. People have to understand that when you have your life pass before you, and you see it, you don't just see it from a bunch of events. You see it from this unfaith, and this is the best way to put it. If God couldn't come today, and God sent you, and you are the difference that God makes in the events you're now witnessing, and what difference did God make through you as you are judging you? That's how people are going to look at it. But we are really insignificant. It's as if we were the difference that God made in every event of everything that we watch in this panoramic life review, and you'll be amazed at how literally insignificant you are in the panoramic life review as of what you symbolically represent here in this physical plane.
+There- oh yeah, there, you have- you see everything. It's not really. I'm not trying to get anybody to believe that it's a hellish experience. Mine was because of just the type of personality I was. There, you know, you're going to have. You're going to get to be the people you've helped. Imagine this. You're going to get a chance to feel the love, care, and concern you've given every person that you've helped in this situation as a nurse. You're going to literally be them. Now think of the joyous moments of you when you held somebody's hand or you pat them on the shoulder. You just checked on them one day, which is to them the most glorious moments in their whole existence, or that you listened to them talk for five minutes. You're going to get to be that and feel the joy and wonderment. People have to understand that when you have your life pass before you, and you see it, you don't just see it from a bunch of events. You see it from this unfaith, and this is the best way to put it. If God couldn't come today, and God sent you, and you are the difference that God makes in the events you're now witnessing, and what difference did God make through you as you are judging you? That's how people are going to look at it. But we are really insignificant. It's as if we were the difference that God made in every event of everything that we watch in this panoramic life review, and you'll be amazed at how literally insignificant you are in the panoramic life review as of what you symbolically represent here in this physical plane.
 
 [02:02:14] Art Bell:  
 There's a real literal question for you, Dannion.

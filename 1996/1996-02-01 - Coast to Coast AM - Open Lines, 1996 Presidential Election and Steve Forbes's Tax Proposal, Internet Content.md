@@ -3508,10 +3508,7 @@ For it. As an internet provider-
 No, no, no, no, no, no, no, no. I do not think that preventing- Turn your radio off, please.
 
 [02:43:59] Caller 35:  
-I-
-
-[02:44:00] Caller 35:  
-Somebody have the radio on in the other room?
+I- Somebody have the radio on in the other room? Please turn it off.
 
 [02:44:01] Art Bell:  
 Yeah, turn that damn radio in the other room off. And- and I hate to say it, but if it's not off-

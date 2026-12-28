@@ -1499,7 +1499,7 @@ I like to say something about the Planet X stories in tabloids. That is actually
 Do you suppose, Mark, that they have concluded that to say something would simply drive the world literally mad? We'd have some sort of Mad Max scenario on our hands between now and Planet X time,
 
 [01:42:49] Mark Hazlewood:  
-That is my conclusion, and I don't necessarily disagree with how they're handling it in that regard at this point. Now, if they would have announced,
+That is my conclusion, and I don't necessarily disagree with how they're handling it in that regard at this point. Now, if they would have announced having found it-
 
 [01:42:59] Art Bell:  
 But if all of this is true, and you're out there spoiling their little secret, then they're not going to regard you well.

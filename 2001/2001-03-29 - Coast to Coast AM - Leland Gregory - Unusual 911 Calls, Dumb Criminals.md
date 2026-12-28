@@ -5186,16 +5186,40 @@ How long are those tapes maintained? In other words, a few years later.
 From what I heard, all tapes are maintained for six months and then erased.
 
 [02:27:52] Art Bell:  
-Really? Yeah.
+Really?
+
+[02:27:53] Leland Gregory:  
+Yeah. That's-
+
+[02:27:54] Art Bell:  
+So-
 
 [02:27:54] Leland Gregory:  
-That's what I heard from some centers.
+That's what I heard from some centers. Now, some may be different, but-
 
-[02:27:55] Art Bell:  
-Now, some may be different. So you better catch it or it's gone. It's exactly. So a lot of times you'll hear about stuff that occurred years ago. Too late. You'll never get it.
+[02:27:57] Art Bell:  
+So you better catch it or it's gone.
+
+[02:27:59] Leland Gregory:  
+It's exactly.
+
+[02:28:01] Art Bell:  
+So a lot of times you'll hear about stuff that occurred years ago.
+
+[02:28:04] Leland Gregory:  
+And you'll never get it.
+
+[02:28:04] Art Bell:  
+Too late. You'll never get it.
 
 [02:28:05] Leland Gregory:  
-Lost unless someone had taped it. So any 911 dispatchers out there who hear a funny call, tape it and send it to me. And you can find me at `wacky911.com`.
+Right, you'll never get it.
+
+[02:28:06] Art Bell:  
+Lost.
+
+[02:28:06] Leland Gregory:  
+Unless someone had taped it. So any 911 dispatchers out there who hear a funny call, tape it and send it to me. And you can find me at `wacky911.com`.
 
 [02:28:17] Art Bell:  
 They don't nail me. They don't get in any trouble for that, do they?

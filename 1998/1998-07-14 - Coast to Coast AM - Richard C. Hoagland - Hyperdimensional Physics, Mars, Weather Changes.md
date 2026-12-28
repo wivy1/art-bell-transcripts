@@ -1669,22 +1669,34 @@ I think it's May 5th of 2000.
 Yes, I'm writing a fictional novel about the results of that, and I was wondering what your guest's opinion on
 
 [01:41:47] Art Bell:  
-Actually, it's rather a good question. Yes, Richard, if you do think there is something to the gravitational effects of planets on each other, then what do you imagine might occur in a complete alignment of planets, if any?
+Actually, it's rather a good question. Yes, Richard, if you do think there is something to the gravitational effects of planets on each other, then what do you imagine might occur in a complete alignment of planets, if anything at all?
 
 [01:42:02] Richard C. Hoagland:  
-No, no. I did not say gravitational, except for the moon.
+No, no, no. I did not say gravitational, except for the moon.
 
 [01:42:06] Art Bell:  
-I'm sorry. I'm sorry.
+Oh, I'm sorry. I'm sorry.
 
 [01:42:07] Richard C. Hoagland:  
-And Berkland, those gravity effects are not a hyperdimensional effect.
+And Berkland,
 
-[01:42:11] Art Bell:  
-Exactly.
+[01:42:07] Art Bell:  
+Excuse me.
+
+[01:42:08] Richard C. Hoagland:  
+The gravity effects are not-
+
+[01:42:09] Art Bell:  
+A hyperdimensional effect.
 
 [01:42:11] Richard C. Hoagland:  
-Thank you. All right. In the hyperdimensional model, where energy flows losslessly, like in a superconductor,
+Exactly.
+
+[01:42:11] Art Bell:  
+Thank you.
+
+[01:42:12] Richard C. Hoagland:  
+All right. In the hyperdimensional model, where energy flows losslessly, like in a superconductor,
 
 [01:42:19] Art Bell:  
 Right,

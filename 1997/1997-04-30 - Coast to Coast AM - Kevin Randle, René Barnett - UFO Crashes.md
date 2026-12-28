@@ -676,13 +676,13 @@ Yes. But that's it. The news media, unfortunately, has got to get their story ri
 That's right. Well, and that's it.
 
 [00:59:11] Kevin Randle:  
-We take a look at the Heaven's Gate cult, and it has nothing to do with UFOs in reality. And I don't know why the comet that we had the year before wasn't the
+We take a look at the Heaven's Gate cult, and it has nothing to do with UFOs in reality. And I don't know why the comet that we had the year before wasn't the marker for them.
 
-[00:59:22] Art Bell:  
-Marker for them. I don't either. Neil
+[00:59:23] Art Bell:  
+I don't either. But-
 
 [00:59:24] Kevin Randle:  
-Bop was a much better comet.
+Hale-Bopp was a much better comet, I thought.
 
 [00:59:25] Art Bell:  
 Sure, we can only go by what they said, but the press roundly ignored that and told the story the way they wanted to tell it.
@@ -1294,10 +1294,13 @@ And I also think if NASA would confront Richard, he'd be better than upcoming Ty
 It would be, but I had I really found their argument compelling, and I really couldn't say no. And I hope you understand.
 
 [01:45:57] Caller 10:  
-I understand that, Art. I'm just so glad you finally got him to respond. Where
+I understand that, Art. I'm just so glad you finally got him to respond.
 
 [01:46:01] Art Bell:  
-Where are you, sir? Here in both talk.
+Where are you, sir?
+
+[01:46:01] Caller 10:  
+It'll be great to hear them both talk.
 
 [01:46:03] Art Bell:  
 Yeah, it'll be interesting. Where are you?

@@ -680,7 +680,13 @@ The going back to what the body looked like, the abdomen was it was small. In ot
 Right. I think I can imagine all this.
 
 [00:32:51] K. T. Frankovich:  
-It was as shocked as I was. We had a stare down for quite a while. Neither one of us moved. In during this time, what was going through my mind was one part would say you're looking at a strange creature, and the other half of my mind would say no, this is someone playing a Halloween joke on me. Was back and forth, back and forth, because I had nothing to identify this with.
+It was as shocked as I was. We had a stare down for quite a while. Neither one of us moved. In during this time, what was going through my mind was one part would say you're looking at a strange creature, and the other half of my mind would say no, this is someone playing a Halloween joke on me.
+
+[00:33:17] Art Bell:  
+Uh-huh. Was the-
+
+[00:33:17] K. T. Frankovich:  
+It was back and forth, back and forth, because I had nothing to identify this with.
 
 [00:33:21] Art Bell:  
 Was the creature simply standing there, with sort of a shocked look on its face?

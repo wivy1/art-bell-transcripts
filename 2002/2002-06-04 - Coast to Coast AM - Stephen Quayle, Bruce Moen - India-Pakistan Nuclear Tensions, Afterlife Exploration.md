@@ -1133,10 +1133,7 @@ And, and in that specific case, what they may get is to, upon death, enter an ar
 Where- where it's truly an eye for an eye?
 
 [01:28:42] Bruce Moen:  
-There we were- You- Yeah, we-
-
-[01:28:46] Bruce Moen:  
-Yeah, teeth are hard to eat.
+There we were- You- Yeah, we- Yeah, teeth are hard to eat.
 
 [01:28:50] Art Bell:  
 Well, I, I don't intellectually find what you're saying to be- Well, maybe, maybe it is. Maybe there is that sort of justice, then.

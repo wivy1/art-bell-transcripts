@@ -863,8 +863,26 @@ Sue.
 [00:51:07] Bruce Goldberg:  
 Sue.
 
-[00:51:07] Caller 1 (Sue):  
-Suey. Sue. Yeah. Hi. I had had a couple of spontaneous out-of-body experiences when I was fairly young and didn't know what they were until I started reading some literature about astral projection and out-of-body experiences. Right. And when I tried to start practicing it to do it consciously, I had an experience one of the first times I tried it of there being this kind of flash of blue light in the room, and it felt like there was a hand in front of my face, about an inch above my nose, and I heard this voice say, "No," and I never tried it again.
+[00:51:07] Art Bell:  
+Sue.
+
+[00:51:07] Bruce Goldberg:  
+Okay, Sue.
+
+[00:51:08] Caller 1 (Sue):  
+Yeah. Hi. I had had a couple of spontaneous out-of-body experiences when I was fairly young and didn't know what they were until I started reading some literature about
+
+[00:51:19] Bruce Goldberg:  
+Okay.
+
+[00:51:19] Caller 1 (Sue):  
+Astral projection and out-of-body experiences.
+
+[00:51:21] Bruce Goldberg:  
+Right.
+
+[00:51:22] Caller 1 (Sue):  
+And when I tried to start practicing it to do it consciously, I had an experience one of the first times I tried it of there being this kind of flash of blue light in the room, and it felt like there was a hand in front of my face, about an inch above my nose, and I heard this voice say, "No," and I never tried it again.
 
 [00:51:50] Bruce Goldberg:  
 All right. Now, this hand that said no. Did you feel any kind of a feeling of like impending doom or negativity or positivity or anything in between when you had that experience?
@@ -1160,7 +1178,13 @@ Okay,
 And away I went like a balloon. Right,
 
 [01:04:16] Bruce Goldberg:  
-Lucy, but I have spoken to thousands of them whose superconscious minds have subconscious out-of-body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just and she spoke to the soul of her three-day-old baby, and the baby described from the perspective telepathically, of course, that what happened was that it was a poor choice, it was a poor karmic choice, and it decided to leave and go back to the soul plane to reincarnate, and it was sorry that it caused her any kind of bereavement and discomfort emotionally.
+Lucy, but I have spoken to thousands of them whose superconscious minds have subconscious out-of-body experiences, and so have my patients. And now no one has ever described that, even in crib death. I had a woman whose baby died of crib death, which you know what that is-unknown cause. The baby just dies.
+
+[01:04:30] Art Bell:  
+Sure. Sure.
+
+[01:04:31] Bruce Goldberg:  
+And she spoke to the soul of her three-day-old baby, and the baby described from the perspective telepathically, of course, that what happened was that it was a poor choice, it was a poor karmic choice, and it decided to leave and go back to the soul plane to reincarnate, and it was sorry that it caused her any kind of bereavement and discomfort emotionally.
 
 [01:04:48] Art Bell:  
 All right, West of the Rockies, you're on the air with Dr. Bruce Goldberg. Hi.

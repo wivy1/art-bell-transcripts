@@ -175,7 +175,13 @@ Sure. But so you can correlate that against what you actually observe and say, "
 Right, but you also get the sounds that aren't there.
 
 [00:40:30] Art Bell:  
-Who is it? Ain't it wonderful that we live in a free country still-
+Well-
+
+[00:40:31] Caller 3 (Kurt):  
+Who is it?
+
+[00:40:33] Art Bell:  
+Uh, ain't it wonderful that we live in a free country still-
 
 [00:40:38] Caller 3 (Kurt):  
 Right now, yeah.

@@ -1780,13 +1780,13 @@ Yes,
 It's simple. What have they done? They were all GOPAC. They were all Newt Gingrich's GOPAC people. And what have they done? But vote away our civil rights. And you know what all that? We don't have to go into that. They've done nothing. They've followed the national agenda. Nothing has changed. It was all publicity.
 
 [01:25:58] Art Bell:  
-All right, so it was just rigged to go. And it was
+All right, so it was just rigged to go that way.
 
 [01:26:00] James Collier:  
-Mainly Rush Limbaugh hyping
+And it was mainly Rush Limbaugh hyping them.
 
 [01:26:03] Art Bell:  
-Them. huh. All right, first-time caller line. You're on the air with James Collier. Hello.
+Uh-huh. All right, first-time caller line. You're on the air with James Collier. Hello.
 
 [01:26:08] Caller 12:  
 Hi, Art.

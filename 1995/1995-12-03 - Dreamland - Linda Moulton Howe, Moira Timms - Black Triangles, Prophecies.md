@@ -431,10 +431,10 @@ Yes.
 Well, I know there has been a new chamber recently confirmed as discovered, and Gordon-Michael's indicating there's going to be a lot more in the year to come.
 
 [00:47:38] Moira Timms:  
-Yes, there have been myths that have come down to us through the Greek historians, you know Herodotus and Eudocy. Some of the Arabic sources that have been preserved, and they always spoke about a complex of tunnels and chambers beneath the Giza plateau, beneath the Sphinx and the pyramids, that would be that are, a repository of knowledge from previous civilizations, and we're thinking probably Atlantis. Okay, knowledge of their technology, their arts, their sciences, things like that. Moira,
+Yes, there have been myths that have come down to us through the Greek historians, you know Herodotus and Eudocy. Some of the Arabic sources that have been preserved, and they always spoke about a complex of tunnels and chambers beneath the Giza plateau, beneath the Sphinx and the pyramids, that would be that are, a repository of knowledge from previous civilizations, and we're thinking probably Atlantis. Okay, knowledge of their technology, their arts, their sciences, things like that.
 
 [00:48:13] Art Bell:  
-I wonder if they, you know, I'm one who believes that this may be discovered also. And if it were to be discovered, do you think the discovery would be made public?
+Moira, I wonder if they, you know, I'm one who believes that this may be discovered also. And if it were to be discovered, do you think the discovery would be made public?
 
 [00:48:28] Moira Timms:  
 Well, I can tell you that next March, the Department of Antiquities are having an unveiling of the two secret tunnels beneath the Sphinx that have been discovered. It's going to be an international media event. I'm taking groups that will be there in March, and our group is one of the few that will be allowed inside the Sphinx enclosure.

@@ -757,7 +757,19 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 It is indeed, and in a moment I think I've got something I would like to ask Ed about. He may know something about it. If not, it's going to make a wonderful task for him. And then we have a lot of specifics I want to ask about because there's a lot going on out there. Volcanoes are blowing up, ice is falling off the Ross Ice Shelf, big pieces of ice. The environment is moving as never before, certainly in our lifetimes. Lots to ask about, lots that Ed has talked about in the past, but we appear to be getting closer. Stay right where you are. All right. Once again, back to Major Ed Dames. Let me begin here, Ed, and you may not have any enlightenment for us tonight because it's something relatively new, although it's old as well. Richard C. Hoagland preceded you tonight, and for a long time he has talked about a split between interagency split in NASA. He's talked about things that are on Mars and the Moon. That, by the way, Ingo certainly talked about last night, and you know people have had healthy skepticism about it all. But now we find out that in a speech given by the head of NASA, he acknowledges the close cooperation, help, whatever, of Mister Inman from NSA and CIA, fame and so forth and so on. And it seems to me to be strange bedfellows and lends some credence to the argument Richard has that a lot is being hidden from us, and that probes are being destroyed, perhaps purposely. You know that there is information waiting for us on Mars that will change everything we believe about ourselves. Could you take a look at NASA? Could you take a look at the probes? Could you take a look at Mars? Or how much of that have you done? Is are there really two agencies? What's going on?
 
 [01:37:07] Ed Dames:  
-No, there are two missions. NASA has two missions. Two missions? Yeah. Supports. It puts two types of things into space. It puts civilian missions into space, the typical space exploration, the science missions, and it puts intelligence packages into space. So it has launch vehicles that do So there are two arms. Some, as you know, some shuttle missions are all military officers, and they're that that loose lips sink ships, and those missions aren't talked about. They except to say that a classified satellite was put into orbit or something like that.
+No, there are two missions.
+
+[01:37:08] Art Bell:  
+Two-
+
+[01:37:09] Ed Dames:  
+NASA has two missions.
+
+[01:37:10] Art Bell:  
+Two missions?
+
+[01:37:10] Ed Dames:  
+Yeah. Supports- It puts two types of things into space. It puts civilian missions into space, the typical space exploration, the science missions, and it puts intelligence packages into space. So it has launch vehicles that do So there are two arms. Some, as you know, some shuttle missions are all military officers, and they're that that loose lips sink ships, and those missions aren't talked about. They except to say that a classified satellite was put into orbit or something like that.
 
 [01:37:52] Art Bell:  
 Well, I understand that, but what about the bigger one, Mars, previous civilizations, artifacts that? I mean I had a professor here the other night who said he heard directly from a JPL employee that they don't want to find something important on Mars, Doctor Brandenburg.
@@ -787,7 +799,13 @@ Well, our environment is collapsing. Uncertain terms, as I've mentioned before. 
 It's almost a living, changing thing.
 
 [01:46:43] Ed Dames:  
-It is. It's a living, dynamic, interactive, and proactive thing. So what I have done using various search terms, submitting various library cards, if you will, over and over again with different requests in different ways, taking different tasks to explore, is to ask the librarian using our own technical remote viewing search terms. Ask the librarian what questions are important to ask for myself and for humankind right sometime in a distant future, but right now.
+It is. It's a living, dynamic, interactive, and proactive thing. So what I have done using various search terms, submitting various library cards, if you will, over and over again with different requests in different ways, taking different tasks to explore, is to ask the librarian using our own technical remote viewing search terms. Ask the librarian what questions are important to ask for myself and for humankind right now.
+
+[01:47:15] Art Bell:  
+Right.
+
+[01:47:15] Ed Dames:  
+Not sometime in a distant future, but right now.
 
 [01:47:19] Art Bell:  
 Yes.

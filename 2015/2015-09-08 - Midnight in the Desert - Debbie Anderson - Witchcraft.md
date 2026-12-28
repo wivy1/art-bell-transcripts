@@ -787,20 +787,56 @@ Yes. Please put your wife on, Brad. I really don't bite, honest.
 [00:53:48] Art Bell:  
 I do. I bite. So turn it off and put your wife on.
 
-[00:53:52] Debbie Anderson:  
-Hello. Hi. Hi. Hi. Hi, wife of Brad. What's your name?
+[00:53:52] Caller 3 (Stephanie):  
+Hello?
+
+[00:53:53] Art Bell:  
+Hi.
+
+[00:53:54] Debbie Anderson:  
+Hi.
+
+[00:53:55] Caller 3 (Stephanie):  
+Hi.
+
+[00:53:57] Debbie Anderson:  
+Hi, wife of Brad. What's your name?
 
 [00:53:59] Caller 3 (Stephanie):  
 Stephanie.
 
 [00:54:00] Debbie Anderson:  
-Hi, Stephanie. Please let me know what I can do for you.
+Hi, Stephanie.
+
+[00:54:02] Caller 3 (Stephanie):  
+Hi.
+
+[00:54:02] Debbie Anderson:  
+Please let me know what I can do for you.
 
 [00:54:04] Caller 3 (Stephanie):  
 Well, I am newly into witchcraft in this life, but it's very comfortable for me. And I've been told by other witches that I have come across that I was a dark witch in previous life, and I'm just wondering how I can do light work in this one because I find myself falling back into old patterns. If that makes sense.
 
 [00:54:37] Debbie Anderson:  
-Certainly. Yes, I understand what you're saying. Certainly, for it would be a great idea. work light to serve people. Do you have any interest in working in soup kitchens, in volunteering at an animal shelter? Those are the kinds of things that I see as being very beneficial because witchcraft and and humanit living should ultimately be about service. Right. So if you're out there doing something that's helping others, that is, I think a very positive way to work light. If you're interest, if you want something that is more personal, I would get a candle, a white. I personally like soy wax or coconut wax candles, I don't like candles that are made from slaughterhouse products because you're taking in an awful lot of suffering and misery along with that candle. So if you get a white candle that's made out of some non-animal product, tie a white ribbon around it. Okay, and if you can get a piece of oak, fortunately we have the internet these days, and we can get anything online. Right, oak is about power and strength, and burn that candle in a private area, and just concentrate on all the good qualities that you have. Okay. And concentrate on the fact that you have come back to witchcraft in this lifetime. Okay. And you're seeing its positive, beautiful aspects. Yeah. So those are the two things that I would do: service to others and peace and healing for yourself.
+Certainly. Yes, I understand what you're saying. Certainly, for, um... It would be a great idea to work light to serve people. Do you have any interest in working in soup kitchens, in volunteering
+
+[00:54:54] Caller 3 (Stephanie):  
+Well-
+
+[00:54:54] Debbie Anderson:  
+At an animal shelter?
+
+[00:54:56] Caller 3 (Stephanie):  
+Yeah.
+
+[00:54:56] Debbie Anderson:  
+Those are the kinds of things that I see as being very beneficial because witchcraft and humanit- living should ultimately be about service.
+
+[00:55:08] Caller 3 (Stephanie):  
+Right.
+
+[00:55:08] Debbie Anderson:  
+So if you're out there doing something that's helping others, that is, I think a very positive way to work light. If you're interest, if you want something that is more personal, I would get a candle, a white. I personally like soy wax or coconut wax candles, I don't like candles that are made from slaughterhouse products because you're taking in an awful lot of suffering and misery along with that candle. So if you get a white candle that's made out of some non-animal product, tie a white ribbon around it. Okay, and if you can get a piece of oak, fortunately we have the internet these days, and we can get anything online. Right, oak is about power and strength, and burn that candle in a private area, and just concentrate on all the good qualities that you have. Okay. And concentrate on the fact that you have come back to witchcraft in this lifetime. Okay. And you're seeing its positive, beautiful aspects. Yeah. So those are the two things that I would do: service to others and peace and healing for yourself.
 
 [00:56:43] Caller 3 (Stephanie):  
 Okay. Excellent. Thank you so much.

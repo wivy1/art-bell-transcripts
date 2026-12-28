@@ -940,10 +940,13 @@ Well, you can do it manually if you have an MRI machine. It turns out that quant
 Wow! All right, on Skype for the professor. Hello. Hello on Skype.
 
 [02:10:25] Caller 8:  
+Art?
+
+[02:10:25] Art Bell:  
 Yes.
 
 [02:10:27] Caller 8:  
-Hi. It's a good pleasure to talk with you, Doctor Michio Kaku. I have a couple of questions for you. The first one, at the beginning of the show, you and Art were talking about how memories can be taken away from mice and given back.
+Hi. It's very- it's a good pleasure to talk with you, Doctor Michio Kaku. I have a couple of questions for you. The first one, at the beginning of the show, you and Art were talking about how memories can be taken away from mice and given back.
 
 [02:10:43] Art Bell:  
 Yes.

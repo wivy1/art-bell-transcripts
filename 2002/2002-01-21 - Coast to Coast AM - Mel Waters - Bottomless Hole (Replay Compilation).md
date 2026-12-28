@@ -1166,7 +1166,19 @@ Well, I was speculating. You know, I saw the movie with Pat Boone about the Jour
 Yeah, and also, what about the magnetism? You know, that's a factor we consider also.
 
 [00:32:27] Art Bell:  
-The magnetism? Yes. You're off into a territory that I can't answer. Mel, are you gonna you're gonna contact your wife works for a university? Yeah, a local university. Have they? I mean, did she tell them about this? And if so, what did they say?
+The magnetism?
+
+[00:32:28] Caller 9:  
+Yes.
+
+[00:32:29] Art Bell:  
+I- you're off into a territory that I can't answer. Mel, are you gonna- you're gonna contact- your- your wife works for a university, huh?
+
+[00:32:36] Mel Waters:  
+Yeah, a local university.
+
+[00:32:38] Art Bell:  
+Have they? I mean, did she tell them about this? And if so, what did they say?
 
 [00:32:43] Mel Waters:  
 Well, the people she talked to, because I nag her about it occasionally, say you don't. They're telling her you don't have a hole that deep, you know.

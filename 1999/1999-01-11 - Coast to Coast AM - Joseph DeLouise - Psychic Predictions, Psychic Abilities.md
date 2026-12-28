@@ -2922,7 +2922,7 @@ That man's very talented. He can pick up your vibes.
 [02:49:04] Art Bell:  
 Yeah, exactly.
 
-[02:49:05] Art Bell:  
+[02:49:05] Joseph DeLouise:  
 I think you can.
 
 [02:49:07] Art Bell:  

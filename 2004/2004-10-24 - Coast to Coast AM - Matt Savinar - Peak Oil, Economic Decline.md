@@ -203,10 +203,16 @@ We have people with numbers on them in the concentration camps.
 I got it. I got it. You've explained to me why the witches looked that way. Yes,
 
 [00:29:53] Caller 3 (Lily):  
-And I always found that offensive. Every witch I've ever known has been very beautiful.
+And I always found that offensive. Every witch I've ever known has been very beautiful. But-
 
 [00:29:57] Art Bell:  
-Really? Yes. You are a witch then.
+Really?
+
+[00:29:58] Caller 3 (Lily):  
+Yes.
+
+[00:29:58] Art Bell:  
+You are a witch then.
 
 [00:30:00] Caller 3 (Lily):  
 No, I'm not.
@@ -215,7 +221,13 @@ No, I'm not.
 You're not a witch.
 
 [00:30:01] Caller 3 (Lily):  
-No, I'm a student of comparative religion, and I have a store, and I cater to people who are consider themselves Wiccans, and also Buddhists.
+No, I'm a student
+
+[00:30:01] Art Bell:  
+You just have-
+
+[00:30:02] Caller 3 (Lily):  
+of comparative religion, and I have a store, and I cater to people who are consider themselves Wiccans, and also Buddhists.
 
 [00:30:10] Art Bell:  
 And do they complain to you about Halloween?

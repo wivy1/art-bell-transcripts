@@ -506,7 +506,16 @@ Okay, as you know, then we'd be like Saturday morning, we'd be sleeping in, and 
 Now, let me guess. You went into the kids' room and there they were sleeping.
 
 [00:25:34] Caller 1 (Marshall):  
-Sleeping. The front door with a dead bolt. Yeah.
+Sleeping.
+
+[00:25:34] Art Bell:  
+The sleep of-
+
+[00:25:34] Caller 1 (Marshall):  
+Front door with a dead bolt.
+
+[00:25:36] Art Bell:  
+Yeah.
 
 [00:25:37] Caller 1 (Marshall):  
 Wide open. Stereos on. TVs on.

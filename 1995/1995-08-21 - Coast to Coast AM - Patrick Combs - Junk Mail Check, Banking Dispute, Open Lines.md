@@ -1903,7 +1903,7 @@ I, Art, I absolutely would.
 [02:10:27] Art Bell:  
 All right. Thank you so much. Take care, my friend, and say hi to Mr. Markham if you should happen to run into him now or in another life. We'll be back.
 
-[02:11:26] Unknown Speaker 6:  
+[02:11:26] Unknown Speaker 5:  
 You're
 
 [02:12:10] Art Bell:  
@@ -2539,7 +2539,7 @@ Right.
 [02:40:06] Caller 27:  
 False.
 
-[02:40:07] Unknown Speaker 7 (recording):  
+[02:40:07] Unknown Speaker 6 (recording):  
 Call toll free 1-800-618-8255.
 
 [02:40:12] Art Bell:  

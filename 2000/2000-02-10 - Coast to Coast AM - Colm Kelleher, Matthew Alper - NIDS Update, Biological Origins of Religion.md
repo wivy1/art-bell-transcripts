@@ -1599,13 +1599,13 @@ All right. Thank you very much for the call. Wildcard line, you're on the air wi
 Good morning. Before I challenge Mr. Alper on his religious faith, I'd like to say something to you, Art. You mentioned you played that song by John Lennon. You said, "Is he ahead of his time?" All these ideas in that were in the Communist Manifesto 150 years ago. So I don't think he's ahead of his time.
 
 [02:11:15] Art Bell:  
-Know that's what they said, but you don't honestly believe that he was singing about communism, do you? No,
+I know that's what they said, but you don't honestly believe that he was singing about communism, do you?
 
 [02:11:20] Caller 2:  
-I don't. I just said that he's not ahead of his time. That those ideas have been around since the Communist Manifesto, and you know they're rapidly coming into well. That's what
+No, I don't. I just said that he's not ahead of his time. That those ideas have been around since the Communist Manifesto, and you know they're rapidly coming into-
 
-[02:11:29] Art Bell:  
-Everybody said about Lenin at the time when he sang that song. It sounds like it, but maybe maybe that isn't what he was singing about. Maybe he-
+[02:11:28] Art Bell:  
+Well, that's what everybody said about Lennon at the time when he sang that song. It sounds like it, but maybe maybe that isn't what he was singing about. Maybe he-
 
 [02:11:37] Caller 2:  
 Well, he was putting it in poetic terms. That's all.

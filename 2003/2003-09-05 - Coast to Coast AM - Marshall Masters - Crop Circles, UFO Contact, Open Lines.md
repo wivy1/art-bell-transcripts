@@ -2335,10 +2335,10 @@ Oh, I know he's on in you know all over the country, right?
 All over the country, and this was last Sunday evening.
 
 [02:18:57] Art Bell:  
-I'm well aware. Believe me, I got email messages. You,
+I'm well aware. Believe me, I got email messages. You wouldn't believe it.
 
 [02:19:00] Caller 26:  
-I didn't know whether your calls would be good ones or bad ones, as far as he's concerned.
+Well, I didn't know whether your calls would be good ones or bad ones, as far as he's concerned.
 
 [02:19:06] Art Bell:  
 Well, they should be good,

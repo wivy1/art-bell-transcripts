@@ -121,8 +121,32 @@ I know. You know, the only thing that really bothers me about that is usually wh
 [00:26:34] Caller 1:  
 It could kind of turn into a liar's line, in other words, or a storyline.
 
-[00:26:37] Art Bell:  
-Yeah. Yeah. Of course, that's true of all my lines, so that wouldn't be any different, would it? Yeah. Yeah. All right, I like it. Great. I like it. Incarnation line. Why not, Art? All right. Thank you. The reincarnation line. Sure. Sure. I'd be willing to do that along, but first the confession line. That's going to be next week. Can't wait. First-time caller line. You're on the air. Hello.
+[00:26:36] Art Bell:  
+Yeah. Yeah.
+
+[00:26:38] Caller 1:  
+Yeah.
+
+[00:26:38] Art Bell:  
+Of course, that's true of all my lines, so that wouldn't be any different, would it?
+
+[00:26:42] Caller 1:  
+Yeah. Yeah.
+
+[00:26:43] Art Bell:  
+All right, I like it.
+
+[00:26:44] Caller 1:  
+Great.
+
+[00:26:44] Art Bell:  
+I like it.
+
+[00:26:44] Caller 1:  
+Yeah, reincarnation line. Why not, Art?
+
+[00:26:46] Art Bell:  
+All right. Thank you. The reincarnation line. Sure. Sure. I'd be willing to do that along, but first the confession line. That's going to be next week. Can't wait. First-time caller line. You're on the air. Hello.
 
 [00:27:02] Caller 2 (Jack):  
 Art Bell.
@@ -1940,13 +1964,19 @@ Well, you know, I mean, you know, I figure, you know, if he can, you know, cause
 All right, thank you very much. Richard thus far has not made that claim, and if he's here on Earth, he might be on Mars as well, but well said. I don't see anything burning up in here yet. So, east of the Rockies, you're on the air. Hello.
 
 [02:17:04] Caller 21 (321):  
-Hey, Art. This is 321 in Peoria, going north. 321. Yeah, it's good enough for you, right?
+Hey, Art. This is 321 in Peoria, going north.
+
+[02:17:07] Art Bell:  
+321?
+
+[02:17:08] Caller 21 (321):  
+Yeah. It's good enough for you, right?
 
 [02:17:11] Art Bell:  
-Kind of an unusual handle.
+Kind of an unusual handle. Yeah.
 
-[02:17:12] Caller 21 (321):  
-Yeah. Okay. Three things. Let me get them all in, please.
+[02:17:13] Caller 21 (321):  
+Okay. Three things. Let me get them all in, please.
 
 [02:17:15] Art Bell:  
 Three, huh?

@@ -272,8 +272,8 @@ Mm-hmm.
 [00:26:45] David Pares:  
 And so the uniqueness of this particular story, and there are other ones that also come into play as well, but his being more documented, he takes off at Andros Island at three o'clock in the afternoon. He gets near Bimini. Clouds begin to form and circle up and around his aircraft, which is about a 30-mile diameter. But he's looking around and these things are going like 65,000 feet, which is not unusual out in those areas.
 
-[00:27:14] Art Bell:  
-That's still big.
+[00:27:13] Art Bell:  
+Oh, that's big. Well, that's still big.
 
 [00:27:16] David Pares:  
 They're tremendous. But his aircraft was an A36 Beech Bonanza.

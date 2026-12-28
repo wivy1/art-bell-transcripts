@@ -2798,7 +2798,13 @@ And I heard that, uh-
 I don't think massively, but I would imagine we're reinforcing as much as we can.
 
 [03:07:37] Caller 33:  
-Taking out these sites might be a precursor to an invasion. It might, because you're taking out the SAM sites.
+Taking out these sites might be a precursor to an invasion.
+
+[03:07:41] Art Bell:  
+It might.
+
+[03:07:42] Caller 33:  
+Because you're taking out the SAM sites.
 
 [03:07:43] Art Bell:  
 Yep.

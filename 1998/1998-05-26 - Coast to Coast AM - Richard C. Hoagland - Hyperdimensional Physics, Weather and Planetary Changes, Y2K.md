@@ -1229,7 +1229,13 @@ Of course. But you see, every good theory has got to have checkpoints where you 
 Sure.
 
 [01:25:21] Richard C. Hoagland:  
-And we've got tons of checkpoints. That's why I'm dying to have a little peace and quiet to write the new book because you can't really do this even in four hours on the radio because you can't put the documentation, you can't follow an argument. You know, we're just hitting the highlights here.
+And we've got tons of checkpoints. That's why I'm dying to have a little peace and quiet to write the new book because you can't really do this even in four hours on the radio-
+
+[01:25:29] Art Bell:  
+No.
+
+[01:25:29] Richard C. Hoagland:  
+Because you can't put the documentation, you can't follow an argument. You know, we're just hitting the highlights here.
 
 [01:25:34] Art Bell:  
 Yeah. Plus, it's too hard for an audience to understand. But assuming that your set of theorems is correct, What does that mean is coming for us weatherwise, volcanology wise, in every you know, even human behavior. I mean, you mentioned it yourself. It could easily expect. It could affect humans or mammals.

@@ -416,7 +416,7 @@ March, April '97.
 All right. All right. And I guess we all knew that, but a lot of people have felt something's going on with Hale-Bopp.
 
 [00:44:01] Chuck Shramek:  
-Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And, Art, I can tell you when they cut them off. It was about May, end of May '96. and so that got me all the more curious. I can smell when they're.
+Well, I have too. There's been a real lack of pictures from the Hubble Space Telescope or any big observatories. And, Art, I can tell you when they cut them off. It was about May, end of May '96. and so that got me all the more curious. I can smell when they're not being-
 
 [00:44:19] Art Bell:  
 Why would they do that?
@@ -1037,7 +1037,7 @@ Actually, a good indication is with what Mr. Shramek said is that the Hubble Spa
 Yes.
 
 [01:34:07] Courtney Brown:  
-So, so probably that's as good an estimate as any. Now, remember, Art, I still have more information from this first session.
+So, so probably that's as good an estimate as any. Now, remember, Art, I still have more information from this first session that is quite tingly.
 
 [01:34:14] Art Bell:  
 I understand. Well, Chuck is absolutely correct. I've heard this from many sources that our government began removing the Hubble photographs for some reason around May. That's correct.

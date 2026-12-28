@@ -1780,10 +1780,16 @@ Okay. Well, let me. What kind of God would let's say? And there are there's some
 You know within yourself, Matthew, the difference between good and bad. You have that perception, correct?
 
 [02:39:36] Matthew Alper:  
-Okay, well I'll go with that for now.
+Okay, well I'll- I'll go with that for now, yeah.
 
-[02:39:38] Caller 13 (Don):  
-Yeah, you have free will. Can you imagine God creating an entity or entity?
+[02:39:37] Caller 13 (Don):  
+That's free will. You have free will. Can you imagine God-
+
+[02:39:40] Matthew Alper:  
+That's- that's a presumption that- that you're jump- conclusion you jump to, but-
+
+[02:39:41] Caller 13 (Don):  
+Creating- creating an entity or entities?
 
 [02:39:44] Art Bell:  
 Hold on, one at a time.

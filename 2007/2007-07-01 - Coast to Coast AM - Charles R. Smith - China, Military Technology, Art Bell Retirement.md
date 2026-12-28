@@ -1099,8 +1099,20 @@ Well, we'd want them to know about it before they launch.
 [01:50:08] Charles R. Smith:  
 We could always pick up the hotline and say this one isn't coming your way.
 
-[01:50:13] Charles R. Smith:  
-Huh. That's what we promise. Are for.
+[01:50:13] Art Bell:  
+Uh-huh.
+
+[01:50:14] Charles R. Smith:  
+That's what the hotlines-
+
+[01:50:14] Art Bell:  
+We promise.
+
+[01:50:15] Charles R. Smith:  
+are for.
+
+[01:50:16] Art Bell:  
+Uh-huh.
 
 [01:50:16] Charles R. Smith:  
 Do keep in mind that Yeltsin almost turned the key once by accident again during the mid 1990s.

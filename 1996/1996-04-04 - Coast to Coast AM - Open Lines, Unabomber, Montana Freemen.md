@@ -1168,10 +1168,10 @@ Really?
 Yes.
 
 [01:41:06] Art Bell:  
-Now, why would a comet be emitting X-rays? I
+Now, why would a comet be emitting X-rays? I got- I'm-
 
 [01:41:13] Caller 18:  
-Have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA, I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
+I have no idea. In fact, the thing that I think excited me more than the fact that X rays were coming from it was that it was announced, which and that is odd. And with all that we've been going through lately, trying to get information from NASA, I found it fascinating that here they've said the same sentence in in the let's see, it was the 12 o'clock news and the 1 o'clock news. And I turned on the television; nobody's saying anything there that I can tell, and no one has called your program yet.
 
 [01:41:53] Art Bell:  
 Dear lady, that is fascinating, and you just called my program, and now you've set my mind racing.

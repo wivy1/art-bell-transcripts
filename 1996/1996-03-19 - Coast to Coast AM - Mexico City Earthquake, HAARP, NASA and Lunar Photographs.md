@@ -280,10 +280,13 @@ Hi. See, I was just thinking, I've got this overwhelming feeling that maybe the 
 You mean before we get the eviction notice? Or yeah, exactly. Our cleaning deposit. I don't think we're going to get that back. If you were God, would you give the people of Earth their cleaning deposit back?
 
 [00:38:07] Caller 6 (Jamie):  
-Definitely not. I think I would probably charge extra.
+Definitely not.
 
-[00:38:09] Art Bell:  
-Have a good night.
+[00:38:08] Art Bell:  
+No.
+
+[00:38:08] Caller 6 (Jamie):  
+I think I would probably charge extra. Have a good night.
 
 [00:38:12] Art Bell:  
 All right. Thank you very much. How many? How many of the rest of you think that Earth should get its cleaning deposit back? First-time caller line, you're on the air. Hi.

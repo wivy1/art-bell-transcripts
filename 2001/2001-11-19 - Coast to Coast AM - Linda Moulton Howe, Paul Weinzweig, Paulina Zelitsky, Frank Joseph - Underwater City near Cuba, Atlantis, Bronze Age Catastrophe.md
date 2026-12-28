@@ -1205,7 +1205,13 @@ And so these may have been seafaring people, kind of like Kevin Costner's Waterw
 They well, clearly, if it was Atlantean, if this is where this is headed, we are talking about the way they made it around the world was that they had to build amazing ships that could go to all of these ports of call.
 
 [02:03:45] Art Bell:  
-It's Waterworld. West of the Rockies. You're on the air with Linda Moulton Howe. Hello. Hi. Hi.
+It's Waterworld. West of the Rockies. You're on the air with Linda Moulton Howe. Hello.
+
+[02:03:49] Caller 10:  
+Hi.
+
+[02:03:50] Art Bell:  
+Hi.
 
 [02:03:51] Caller 10:  
 I heard that a long, long time ago, the Earth was in its infancy. It had caverns that were full of water. They were like a blood vessel system that pumped through the Earth. It's like it was alive. And then, what I understood is something crushed into it and kind of collapsed it. That's why all the water came up. Have you ever heard of the book When Worlds Collide?

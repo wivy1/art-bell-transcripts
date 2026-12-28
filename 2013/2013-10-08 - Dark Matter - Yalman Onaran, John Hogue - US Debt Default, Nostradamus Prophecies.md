@@ -1505,14 +1505,17 @@ Hello.
 [02:55:05] Art Bell:  
 Hi.
 
-[02:55:06] Art Bell:  
+[02:55:06] John Hogue:  
 Hi.
+
+[02:55:06] Caller 14 (Joe):  
+Yeah, it's Joe. Can you hear me?
 
 [02:55:07] Art Bell:  
 I swear to God, we're going to put a gong in so people know they're on the air. This is ridiculous. Yeah, we've got. We always have to have this conversation. Is it me? I, you know, I understand why people ask that. How can they know? I want a gong. Go ahead.
 
 [02:55:21] John Hogue:  
-Art, should I do dong or something?
+Hey, Art, should I do dong or something?
 
 [02:55:24] Art Bell:  
 Get something. Anyway, do you have a question?

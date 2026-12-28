@@ -178,10 +178,16 @@ The ones that weren't there.
 That supposedly were not there. Yeah. The one one of the recent stories in the New York Times said that his he lied to his generals saying that he that they were there that he had them.
 
 [00:17:00] Art Bell:  
-You mean you mean Saddam was lying to his own military? Yeah, how he couldn't do that because see the generals were in charge of that kind of stuff. If it was even there, according to the New York
+You mean Saddam was lying to his own military?
 
-[00:17:12] Caller 3 (Jeff):  
-Times story,
+[00:17:05] Caller 3 (Jeff):  
+Yeah, his own-
+
+[00:17:06] Art Bell:  
+How? He couldn't do that because, see, the generals were in charge of that kind of stuff. If it was even there, which it wasn't.
+
+[00:17:11] Caller 3 (Jeff):  
+Well, according to the New York Times story.
 
 [00:17:13] Art Bell:  
 I see.

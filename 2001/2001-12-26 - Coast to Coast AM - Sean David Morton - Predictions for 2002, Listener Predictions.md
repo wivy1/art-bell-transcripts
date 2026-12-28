@@ -1394,13 +1394,19 @@ Well then good. How's it going to get here?
 Ha ha ha. Exactly. So physical achievements: the 4-minute mile was broken 12 years ago. K2 was climbed for the first time. The first balloon crossing of the Atlantic. So lots of sports records this year at the Salt Lake City Olympics. I think lots of endurance records as well. Let's talk about the economy a little bit because I see the economy actually amping up in the next year. I think that also means the NFC wins the Super Bowl. So you can pretty much see that you know I think it's going to be the Rams and the Raiders with the Rams winning the Super Bowl, which is I think, a given now.
 
 [01:45:01] Art Bell:  
-You're ignoring Pittsburgh and all
+You're ignoring Pittsburgh and all of these other-
 
 [01:45:03] Sean David Morton:  
-The Rams are going to kill them. It's you know no
+Oh, the Rams are going to kill them. It's-
+
+[01:45:04] Art Bell:  
+Okay.
+
+[01:45:04] Sean David Morton:  
+You know, it's not-
 
 [01:45:05] Art Bell:  
-No no I meant the Raiders. Look at the Raiders. The Raiders have a very good record, but Pittsburgh has gone bananas.
+No, no, no, I meant the Raiders. Look at the Raiders. The Raiders have a very good record, but Pittsburgh has gone bananas.
 
 [01:45:13] Sean David Morton:  
 Oh, they're good. It's going to be the NFC. You watch. Okay, all right. Every year the AFC wins the Super Bowl, the economy just tanks. And of course, last year the Ravens won, and the economy just went right in the tank. So

@@ -605,10 +605,7 @@ Hi. How are you?
 Fine. Turn your radio off.
 
 [00:35:10] Caller 8:  
-Oh yeah, Dawn, turn the radio off. I'm on.
-
-[00:35:13] Caller 8:  
-Hello?
+Oh yeah, Dawn, turn the radio off. I'm on. Hello?
 
 [00:35:14] Art Bell:  
 Okay.

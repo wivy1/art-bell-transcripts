@@ -1163,13 +1163,22 @@ Now we're not talking about massive deformities. We're talking of some type of a
 Well, that's for sure. All right, hold on, Joyce. We'll be right back to you. My guest is Joyce Riley. If this one has not shaken you up, then you are unshakable. If you'd like a copy of this program, it's going to be a three-hour show. You can get it by calling beginning now 1-800-917-4278. Let me give you that number again 1-800-917-4278. This is CBC. Back now to Joyce Riley in Houston, Texas. Joyce, still there?
 
 [01:37:22] Joyce Riley:  
-Yes, I
+Yes, I am.
 
 [01:37:23] Art Bell:  
-Am. I know it's getting late. We're in the stretch run. Here we go again. First-time caller line. You're on the air with Joyce Riley. Hello.
+I know it's getting late. We're in the stretch run. Here we go again. First-time caller line. You're on the air with Joyce Riley. Hello.
 
 [01:37:31] Caller 8 (Peter):  
-Hi, my name is Peter. I live in East Alabama. I'm a Gulf War vet, and I spent about a month in Kuwait during and immediately after the war.
+Hi, Art. My name is Peter. I live in East Alabama. I'm a Gulf War vet, and I spent a-
+
+[01:37:35] Joyce Riley:  
+Ye-
+
+[01:37:35] Art Bell:  
+Hi there.
+
+[01:37:36] Caller 8 (Peter):  
+I spent about a month in Kuwait during and immediately after the war.
 
 [01:37:40] Art Bell:  
 Right.

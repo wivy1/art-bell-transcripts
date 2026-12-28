@@ -1178,13 +1178,13 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 Running with the Night, playing in the shadows, kind of work we do here, Coast to Coast. And Charles Ostman is my guest. We're talking about nanotechnology, and coming up in just a second, the possible dark side of the little stuff. You know, success, success, and history forgive a lot of things, and the world just barely remembers that when we were about to harness the power of the atom, applied first, I might add, to a bomb. Of course, we were in a world war, and there were perhaps a million lives at stake. Nevertheless, there was a very strong body of scientific feeling at the time that if we exploded an atomic bomb in the atmosphere, there was a pretty significant possibility that the entire atmosphere, according to the scientists at the time, might virtually explode in a chain reaction. That we might start a chain reaction that would envelop the entire world and destroy all of us. That really was a strong scientific opinion at the time. Nevertheless, with the pressure of the war and all the rest of it, and for whatever reason, we pressed the button. And it's not the only example of that kind of science that we've done. We have virtually erased people's immune systems with AIDS, and introduced the immune system of other animals into that human being with potentially deadly results for all of humanity. Not that it happened, nor did the entire atmosphere explode. But with nanotechnology, gray goo, and no doubt endless other possibilities, there comes that moment when a scientist Charles has a choice of pressing a button with perhaps unknown, unpredictable results. Inevitably, the button gets pressed.
 
 [01:31:25] Charles Ostman:  
-Well, I think about this a lot. In fact, I've served on several committees in Washington D.C. and elsewhere, with exactly these thoughts in mind. So it's not like we're just sort of blindly charging into this. In fact, I've talked to Bill Joy a number of times. He's the person, of course, that authored the very famous article that kind of was the first real warning on the horizon. Wired magazine published him, and he's a very bright guy. I really respect him a lot.
+Well, I think about this a lot. In fact, I've served on several committees in Washington D.C. and elsewhere, with exactly these thoughts in mind. So it's not like we're just sort of blindly charging into this. In fact, I've talked to Bill Joy a number of times. He's the person, of course, that authored the very famous article that kind of was the first real warning on the horizon. Wired magazine published him, and he's a very bright guy. I really respect him a lot. I don't-
 
 [01:31:49] Art Bell:  
-What, gray goo? He was well. He
+What, gray goo? He was- he's the guy-
 
 [01:31:51] Charles Ostman:  
-Yeah. He talked about gray goo, and he talked about sort of a complete collapse of socio-economic infrastructure if suddenly nanotech you know got out of hand.
+Well, he- yeah. He talked about gray goo, and he talked about sort of a complete collapse of socio-economic infrastructure if suddenly nanotech you know got out of hand.
 
 [01:32:00] Art Bell:  
 Yes,

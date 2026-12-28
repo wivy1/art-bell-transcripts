@@ -2687,7 +2687,13 @@ Yeah. Well, and a question I have, or in reference to the Kathleen Keating progr
 Yes.
 
 [03:10:49] Caller 25 (Ron):  
-From a totally different point of, or another angle, I guess, on some of the information that she brought out. Have you ever heard of a person by the name of Mr. Arnold Murray? No. Well, he goes as Pastor Arnold Murray.
+From a totally different point of, or another angle, I guess, on some of the information that she brought out. Have you ever heard of a person by the name of Mr. Arnold Murray?
+
+[03:11:02] Art Bell:  
+No.
+
+[03:11:03] Caller 25 (Ron):  
+Well, he goes as Pastor Arnold Murray.
 
 [03:11:06] Art Bell:  
 Okay.

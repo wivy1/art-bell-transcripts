@@ -3710,7 +3710,13 @@ But there's a lot of- there's just too much there. There's a lot of evidence, an
 Well, I think so. Thank you very much for the call. I saw the program; it did wipe the smile off my face. But then I reviewed each item. The only item I think that they conclusively made was the crosshair thing. The rest of it, I think, can be explained. West of the Rockies, you're on the air. Hi.
 
 [03:25:07] Caller 21 (Tawasi):  
-Hello, Art. This is Tawasi. Tawasi. I'm calling from Morrison, Colorado.
+Hello, Art. This is Tawasi.
+
+[03:25:09] Art Bell:  
+Tawasi.
+
+[03:25:10] Caller 21 (Tawasi):  
+I'm calling from Morrison, Colorado.
 
 [03:25:12] Art Bell:  
 Okay.

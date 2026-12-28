@@ -564,7 +564,7 @@ To me, no, I don't believe that Max, for myself, is used as like a crystal ball.
 Well, what Max has shown me is that which we are moving towards.
 
 [00:42:48] Art Bell:  
-Oh, so in other words, Max has shown you.
+Oh, so in other words, Max has shown you what-
 
 [00:42:51] JoAnn Parks:  
 Yes, many people he has shown many people things.
@@ -833,7 +833,19 @@ I understand. This I can't resist. I'm going to hold it till after the break. Al
 It has that energy.
 
 [00:55:37] Art Bell:  
-I must admit, I would like to get next to Max myself for a little while. What of the people that approach Max? Not the psychics, not the sensitives, but normal people. And you tell them this story, I'm sure, because it's sitting there in the Max box, and everybody can see it. So they come over to the house, and what do they get out of it? Are there people who come over and say?
+I must admit, I would like to get next to Max myself for a little while. What of the people that approach Max? Not the psychics, not the sensitives, but normal people.
+
+[00:55:49] JoAnn Parks:  
+Right.
+
+[00:55:49] Art Bell:  
+And you tell them this story, I'm sure, because it's sitting there in the Max box,
+
+[00:55:54] JoAnn Parks:  
+Sure, they want to know.
+
+[00:55:54] Art Bell:  
+and everybody can see it. So they come over to the house, and what do they get out of it? Are there people who come over and say?
 
 [00:56:01] JoAnn Parks:  
 Yes, they just sit there and they think nothing's going to happen, and then all of a sudden they approach it and they start touching it and they start feeling this energy field coming off of it. And then some people feel absolutely nothing, and they write me weeks. It's a delayed reaction. They write me weeks and months later, saying, "Well, I didn't think anything was going to happen, but all of a sudden it hit me like a bomb." He appeared to them and told them something. Sometimes they don't remember what it is, but we feel, I feel, that Max is like calling in his loose fragments, if that makes any sense. That he's calling to people, and all of these people who come into contact with him and come into his presence, they're all little loose fragments around here that he's calling back into presence to tell them something, whether they remember it consciously or unconsciously. It's like a shepherd calling in his sheep. He's for some reason calling in these loose fragments.

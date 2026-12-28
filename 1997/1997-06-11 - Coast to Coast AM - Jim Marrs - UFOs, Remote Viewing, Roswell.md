@@ -1658,13 +1658,7 @@ Yep. Here's a picture of Marina Popovich holding up the last known photograph or
 Give me, give me a page number.
 
 [02:32:50] Jim Marrs:  
-Well, it's in the photo section.
-
-[02:32:51] Jim Marrs:  
-Doesn't have a-
-
-[02:32:52] Jim Marrs:  
-It's the next to the last page in the photo section.
+Well, it's in the photo section. Doesn't have a- It's the next to the last page in the photo section.
 
 [02:32:56] Art Bell:  
 Okay. Well, I found the photograph of that object that the fellow was holding up. Is that what you were referring to?
@@ -2024,16 +2018,28 @@ So we may be ET.
 Yeah, that's another thing. See, we that's kind of how I end up Alien Agenda. I paraphrase the great possum philosopher Pogo, who said, "You know, we have found the alien agenda, and it's all about us."
 
 [02:51:27] Art Bell:  
-Yep. There you are. All right, wild card line. You are on the air with Jim Marrs.
+Yep. There you are. All right, wild card line. You are on the air with Jim Marrs. Hi.
 
-[02:51:30] Caller 16 (Jeff):  
+[02:51:31] Caller 16 (Jeff):  
 Hi, this is Jeff from Phoenix.
 
 [02:51:32] Art Bell:  
-Yep, old Phoenix. Yes, good.
+Yep. Oh, Phoenix. Yes, good.
 
-[02:51:34] Caller 16 (Jeff):  
-Hi, Jim. Hi, Art. Hi. Quick question, or actually a couple of them, but I want to make a quick statement. I wanted to mention the NASA guys that you had on. Didn't you notice, or did you notice that when they spoke, that one person was in charge, and if one other person wants to speak, or did you notice that there were signals between the two?
+[02:51:33] Jim Marrs:  
+Yes.
+
+[02:51:35] Caller 16 (Jeff):  
+Hi, Jim. Hi, Art.
+
+[02:51:36] Jim Marrs:  
+Hi.
+
+[02:51:37] Art Bell:  
+Hi.
+
+[02:51:37] Caller 16 (Jeff):  
+Quick question, or actually a couple of them, but I want to make a quick statement. I wanted to mention the NASA guys that you had on. Didn't you notice, or did you notice that when they spoke, that one person was in charge, and if one other person wants to speak, or did you notice that there were signals between the two?
 
 [02:51:59] Art Bell:  
 Oh yes,

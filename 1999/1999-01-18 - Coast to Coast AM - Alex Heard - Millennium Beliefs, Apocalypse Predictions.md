@@ -607,10 +607,10 @@ But Prince Lazarus is completely serious, and
 Well, why? Why would Prince Lazarus, offhand, imagine that somebody would come along with billions of dollars, and he would be the prince? The guy with the billions of dollars would be the prince, if not the king.
 
 [00:28:40] Alex Heard:  
-That is a good question. I'd never seen a libertarian scheme like that that involved having royalty. But as you probably remember, he's obsessed with kind of the style of Monaco. That's how he wants this island to be. And I think he wants it to look sort of Venetian. I don't think it will ever happen. But
+That is a good question. I'd never seen a libertarian scheme like that that involved having royalty. But as you probably remember, he's obsessed with kind of the style of Monaco. That's how he wants this island to be. And I think he wants it to look sort of Venetian. I don't think it will ever happen, but I wish it would.
 
 [00:29:04] Art Bell:  
-Kind of an anything goes place, probably if it's libertarian, right?
+Kind of, kind of a- kind of an anything goes place, probably if it's libertarian, right?
 
 [00:29:08] Alex Heard:  
 Right. Some of the other groups I talked about, I spent time with a UFO group in Southern California, who their religion sounds a lot like Heaven's Gate, but it's not doesn't have a dark side like that. And I spent time with people who want to live forever, and you may know a couple of them.

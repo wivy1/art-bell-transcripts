@@ -83,7 +83,13 @@ Well, we'll either get something good like that or plenty of the lambs.
 Well, I am going to opt for a positive evolution here, and we might be able to clone life now, but we still don't know exactly who our genetic forebears were. In 1997, scientists in Germany and the United States reported that DNA comparisons between preserved bone of a Neanderthal and modern humankind showed there is no relationship. So who or what is the immediate precursor to Cro-Magnon Homo sapiens sapien? That is still one of the great mysteries as we evolve into the 21st century. Revolution is everywhere, from medicine to technology. And one of the most amazing stories reported in the December issue of Discover was headlined, "Let There Be Matter." Einstein taught us that matter is just another form of energy. Now physicists have, for the first time, created bits of matter from beams of light.
 
 [00:12:15] Art Bell:  
-May I ask you a personal question? Yeah. Do you think, Linda, more likely that we will find the missing link, or the equivalent of the obelisk?
+May I ask you a personal question?
+
+[00:12:17] Linda Moulton Howe:  
+Yeah.
+
+[00:12:18] Art Bell:  
+Do you think it, Linda, more likely that we will find the missing link, or the equivalent of the obelisk?
 
 [00:12:27] Linda Moulton Howe:  
 In this new book, "Glimpses of Other Realities," Volume Two, that's coming out in March, I'm actually trying to deal with what appear to be growing implications that our history, our forebears, may actually be linked manipulation of DNA in already evolving primates, and that would mean, Art, that the missing link is not what we are expecting to find under sand somewhere. It means that the potential is that the missing link has to do with another intelligence interacting with our planet. And is the human family prepared, ready, and desiring to understand more about what I think of as the forbidden history of mankind?
@@ -1334,7 +1340,19 @@ Yeah, that's it's the worst ever.
 Yes, worst ever.
 
 [01:39:33] Dolores Cannon:  
-This is what Nostradamus said: as the temperature of the ocean only has to increase by a few degrees to multiply the force of the hurricanes a hundred times what they are now, that's what's happening. The temperature of the oceans are increasing because the ice is melting. You know, the ice is melting in Antarctica and in the glaciers.
+This is what Nostradamus said: as the temperature of the ocean only has to increase by a few degrees to multiply the force of the hurricanes a hundred times what they are now.
+
+[01:39:46] Art Bell:  
+Well-
+
+[01:39:46] Dolores Cannon:  
+And that's what's happening. The temperature of the oceans are increasing.
+
+[01:39:50] Art Bell:  
+That is exactly right.
+
+[01:39:50] Dolores Cannon:  
+Because the ice is melting. You know, the ice is melting in Antarctica and in the glaciers.
 
 [01:39:56] Art Bell:  
 Yes, I'm well aware, and I'm sure that he is correct about a very few degrees making a remarkable difference in the strength of whatever would be cooked up in the Atlantic or Pacific.

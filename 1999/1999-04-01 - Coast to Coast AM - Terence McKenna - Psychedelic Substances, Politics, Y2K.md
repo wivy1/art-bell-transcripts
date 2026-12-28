@@ -558,10 +558,10 @@ It would be a whole new ball game, and a concept like that has to compete with a
 Oh, you know, Terence, I think we're already cloning. You know, they already absolutely have the technology. Now, they claim they are not doing it, and they're doing it with sheep, and we see Dolly, and we see this, and we see that. But they have the technology now to clone human beings, and I don't for one second think that somebody somewhere in some lab - and I don't exclude our country from this - is cloning. What do you think?
 
 [01:27:03] Terence McKenna:  
-It wouldn't surprise me at all. It would surprise me if it was happening inside the United States, because then there'd be hell to pay. But somewhere in the Middle East, somewhere in India or Indonesia,
+It wouldn't surprise me at all. It would surprise me if it was happening inside the United States, because then there'd be hell to pay. But somewhere in the Middle East, somewhere in India or Indonesia or China.
 
 [01:27:14] Art Bell:  
-We've always done stuff that gives us hell to pay later.
+Oh, but Terence, we've always done stuff that gives us hell to pay later.
 
 [01:27:19] Terence McKenna:  
 True. The trick is to make it much later.

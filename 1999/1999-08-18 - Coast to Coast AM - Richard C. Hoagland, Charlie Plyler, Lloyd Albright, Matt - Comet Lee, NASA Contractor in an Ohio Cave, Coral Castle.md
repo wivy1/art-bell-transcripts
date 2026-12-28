@@ -949,7 +949,13 @@ Sure.
 Two and a half years courting, and the thought of facing real divorce was somehow almost unhinging. Instead of like facing the stress of that, I projected it onto this comet idea, just use that, or just my mind latched onto the idea as a reason to leave.
 
 [01:07:12] Art Bell:  
-So, the mental stress of your divorce was somehow converted to the stories you've been hearing. The obvious question everybody has, Lloyd, is, did you have any information as a subcontractor for NASA?
+So, the mental stress of your divorce was somehow converted to the stories-
+
+[01:07:19] Lloyd Albright:  
+Something that I could accept, which was the comet idea.
+
+[01:07:20] Art Bell:  
+Stories you've been hearing. The obvious question everybody has, Lloyd, is, did you have any information as a subcontractor for NASA?
 
 [01:07:30] Lloyd Albright:  
 No, absolutely not.

@@ -539,22 +539,34 @@ Take care. Be a terrible way to go, wouldn't it? Especially if about 11 minutes,
 Hi, are you talking to me?
 
 [00:40:52] Art Bell:  
-You're Catherine, Northern California, right? Okay, that's you.
+You're Catherine,
+
+[00:40:53] Caller 13 (Catherine):  
+Yes, I am.
+
+[00:40:53] Art Bell:  
+Northern California, right? Okay, that's you.
 
 [00:40:55] Caller 13 (Catherine):  
 Yes, I have a prediction for 2007. I predict that one of the U.S. Supreme Court justices will resign in shame owing to a personal scandal, a shocking scandal that comes out that becomes public knowledge this year.
 
 [00:41:13] Art Bell:  
-Okay, it. You don't actually. I guess I shouldn't ask.
+Okay.
+
+[00:41:13] Caller 13 (Catherine):  
+That's it.
+
+[00:41:15] Art Bell:  
+You don't... Actually, I guess I shouldn't ask.
 
 [00:41:19] Caller 13 (Catherine):  
-What?
+What? Know who it is?
 
-[00:41:19] Art Bell:  
-Know who it is? What it would be? No, I don't want to know who.
+[00:41:20] Art Bell:  
+What it would be. No, I don't want to know who.
 
-[00:41:23] Caller 13 (Catherine):  
-I don't know who it is, and I don't know what it would be either. And I know shockingly little about the U.S. Supreme Court justices, too.
+[00:41:22] Caller 13 (Catherine):  
+Oh. I don't know who it is, and I don't know what it would be either. And I know shockingly little about the U.S. Supreme Court justices, too.
 
 [00:41:30] Art Bell:  
 Okay, then I'll ask this: How did it come to you?

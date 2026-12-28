@@ -863,12 +863,15 @@ My guest is Michael Heiser. Anything you'd like to ask is absolutely fair game. 
 You bet.
 
 [02:21:57] Art Bell:  
-We got control of them now. I hope.
+We got control of them now. I hope. You're on the air with Mike Heiser. Hello. Hello?
 
-[02:22:00] Art Bell:  
-You're on the air with Mike Heiser. Hello. Hello. Hello. Yes. Hi.
+[02:22:04] Caller 5:  
+Hello.
 
-[02:22:06] Caller 5:  
+[02:22:05] Art Bell:  
+Yes. Hi.
+
+[02:22:07] Caller 5:  
 Hi, Roswell Art. This is a very interesting subject that I think that everybody contemplates at some point. My question is, and it pertains to something that I've seen when I was younger. I seen a creature that was obviously not human, but did contain - that did possess obvious technology that was not introduced to us until much later years. But what I
 
 [02:22:39] Art Bell:  

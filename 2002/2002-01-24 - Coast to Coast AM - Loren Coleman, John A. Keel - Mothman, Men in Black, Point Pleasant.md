@@ -107,7 +107,13 @@ George. Okay, George.
 I was really interested when you mentioned the clip about Antarctica. The possible changes that we're going to maybe see with regards to the Gulf Stream could set us into a little bit of a deep freeze up here.
 
 [00:32:13] Art Bell:  
-Well, you know, there. Well, listen, your freeze. You're in Norway, right, Oslo? So your freeze would just be intolerably deeper. That's the way I think of it. Now, now people in England and France and some of those countries, they're going to have a rude shock. I mean, you all in Oslo, you're fairly used to a good cold winter. You know how to live it. In London, now imagine that in London.
+Well, you know, there. Well, listen, your freeze. You're in Norway, right, Oslo?
+
+[00:32:19] Caller 2 (George):  
+That's cor-
+
+[00:32:20] Art Bell:  
+So your freeze would just be intolerably deeper. That's the way I think of it. Now, now people in England and France and some of those countries, they're going to have a rude shock. I mean, you all in Oslo, you're fairly used to a good cold winter. You know how to live it. In London, now imagine that in London.
 
 [00:32:42] Caller 2 (George):  
 Well, yeah, I think everything would pretty well go to complete stop within London if it got any colder than what we have now.
@@ -446,13 +452,10 @@ Bad.
 And it would spread wings that were about 10 feet across, and it would take off straight up in the air, and it had a curious habit of chasing automobiles.
 
 [00:57:05] Art Bell:  
-Straight up in the air? No, it didn't...
+Straight up in the air? Now, it didn't-
 
 [00:57:08] John A. Keel:  
-Like a helicopter, right?
-
-[00:57:10] John A. Keel:  
-It didn't. You know, most birds have to do a running start.
+Like a helicopter. Right. It didn't. You know, most birds have to do a running start.
 
 [00:57:14] Art Bell:  
 Yeah, yeah, sure. Superman leap.
@@ -2273,7 +2276,13 @@ Sir?
 Was there anything burned in the area?
 
 [02:55:13] Caller 9:  
-It kind of it had that feeling. It was all brown. All around it, like in a circle, covering it. Like, had to walk into it to see it.
+It kind of- it had that feeling. It was all brown.
+
+[02:55:19] John A. Keel:  
+Was this near Camp Lejeune?
+
+[02:55:19] Caller 9:  
+And there was greenery all around it, like in a circle, covering it. Like, had to walk into it to see it.
 
 [02:55:28] John A. Keel:  
 Was this anywhere near Camp Lejeune?

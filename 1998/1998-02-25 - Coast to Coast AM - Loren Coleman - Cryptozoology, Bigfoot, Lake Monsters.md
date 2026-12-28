@@ -845,11 +845,17 @@ Have you done any?
 [00:59:09] Loren Coleman:  
 I, when I wrote my book Tom Slick and the Search for the Yeti, I searched the FBI and CIA files for Tom Slick and Yeti information, and got a few things. But I have not specifically asked, you know.
 
-[00:59:22] Loren Coleman:  
+[00:59:23] Art Bell:  
 The real problem is that you have to know what to ask for.
 
 [00:59:27] Loren Coleman:  
-You have to know exactly the right label, the right name, the right date, and if you get anything wrong, they can say there's nothing there. So when I find when I found that the FBI was saying the CIA was investigating it, I went to the CIA and they said they had no files. I knew that I must be off by a word or something.
+You have to know exactly the right label -
+
+[00:59:30] Art Bell:  
+Yeah.
+
+[00:59:30] Loren Coleman:  
+The right name, the right date, and if you get anything wrong, they can say there's nothing there. So when I find when I found that the FBI was saying the CIA was investigating it, I went to the CIA and they said they had no files. I knew that I must be off by a word or something.
 
 [00:59:47] Art Bell:  
 Yes, right. Very clever. Wildcard line, you're on the air with Loren Coleman. Good morning.
