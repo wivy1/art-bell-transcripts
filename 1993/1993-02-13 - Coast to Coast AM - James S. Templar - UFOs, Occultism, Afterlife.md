@@ -2966,7 +2966,7 @@ Well, you know, if you can either be destroyed, and if you have a real negative 
 But a dumping ground for souls?
 
 [02:45:38] James S. Templar:  
-Well, of course, there's there is the destructive part where people that have committed atrocities that do not learn eventually never reincarnate or never learn from it.
+Well, of course, there is the destructive part where people that have committed atrocities that do not learn eventually never reincarnate or never learn from it.
 
 [02:45:47] Caller 55:  
 And also I was wondering too, when we come back on Earth, do we have a choice as to where we go, or are we assigned?

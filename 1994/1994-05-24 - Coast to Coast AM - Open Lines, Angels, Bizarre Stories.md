@@ -133,7 +133,7 @@ Did you happen to see that program?
 I did see the end of it. Yes.
 
 [00:23:37] Art Bell:  
-Well, I'll tell you, it was something else. Thank you very much. Every now and then, there is something that comes along that just puts a chill right down my spine. And there were a couple of times watching that when I definitely got that effect. I mean, just a kind of you know that chill that goes right down the spine and kind of spreads out. It kind of it got to me. I too think there may be something to this angel business. Hello there, on the toll-free line, you're on the air.
+Well, I'll tell you, it was something else. Thank you very much. Every now and then, there is something that comes along that just puts a chill right down my spine. And there were a couple of times watching that when I definitely got that effect. I mean, just a kind of you know that chill that goes right down the spine and kind of spreads out. It kind of got to me. I too think there may be something to this angel business. Hello there, on the toll-free line, you're on the air.
 
 [00:24:06] Caller 2:  
 Hey, Art, let me kill my radio here.
