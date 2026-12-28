@@ -941,7 +941,7 @@ Well, there's no need. There's no need for gravity on the flat, stationary Earth
 Okay, okay. Okay,
 
 [00:57:04] Jon the Morgile:  
-It's the simple laws of density or buoyancy that causes, you know, heavier, denser objects to find their way down and lighter, less dense objects to find their way up. It's the natural order of things, and there's no no need for gravity to explain the law of physics. What goes up must come down, on the flat.
+It's the simple laws of density or buoyancy that causes, you know, heavier, denser objects to find their way down and lighter, less dense objects to find their way up. It's the natural order of things, and there's no need for gravity to explain the law of physics. What goes up must come down, on the flat.
 
 [00:57:24] Josh Grindlay:  
 Oh, really? Well, then, I mean, why do things come down? If I throw a ball in the air, why does it have to come down? Something's pulling it down, Jon.
