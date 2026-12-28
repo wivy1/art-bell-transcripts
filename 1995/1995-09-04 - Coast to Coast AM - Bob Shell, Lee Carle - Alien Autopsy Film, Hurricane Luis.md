@@ -1683,7 +1683,7 @@ I think the problem was that, that what we saw was so far ahead of what we had a
 All right, let me tell you this: if I was ABC, CBS, or NBC, after hearing this show this morning, I'd be knocking real hard on your door, and that's probably going to occur, Bob. Are you going to be willing to talk to the big media?
 
 [01:41:02] Bob Shell:  
-Well, so far they haven't come to me. All I've had- all the European media coming to me. The French, French came to me last week and want me to do an interview for their
+Well, so far they haven't come to me. All I've had- all the European media coming to me. The French, French came to me last week and want me to do an interview for their television.
 
 [01:41:11] Art Bell:  
 I know, I know. But after this, but
