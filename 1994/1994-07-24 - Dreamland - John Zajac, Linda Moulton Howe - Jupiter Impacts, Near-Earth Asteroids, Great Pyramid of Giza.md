@@ -1117,6 +1117,9 @@ Okay.
 [01:37:22] Art Bell:  
 Where are you, sir?
 
+[01:37:23] Caller 2:  
+KVI.
+
 [01:37:24] Art Bell:  
 That'll be up in the Washington area. Okay.
 
