@@ -1615,11 +1615,26 @@ Is that like IBM's teleportation experiments?
 [02:41:50] Jack Shulman:  
 IBM's teleportation experiments.
 
-[02:41:52] Art Bell:  
-Yeah, they did one this fall. They actually moved light. I don't.
+[02:41:52] Linda Moulton Howe:  
+Yeah, they did one this fall.
+
+[02:41:54] Art Bell:  
+They actually moved light. I don't.
 
 [02:41:57] Jack Shulman:  
-Well, you know something. If it in fact referred to the transliteration of attributional components of light. Yes, that is correct. In fact, it would in fact be the same. I think it is. That's what's described in the notebook. Now, where did this take place?
+Well, you know something. If it in fact referred to the transliteration of attributional components of light.
+
+[02:42:03] Art Bell:  
+Yes, that is correct.
+
+[02:42:04] Jack Shulman:  
+In fact, it would in fact be the same.
+
+[02:42:06] Linda Moulton Howe:  
+I think it is.
+
+[02:42:07] Jack Shulman:  
+That's what's described in the notebook. Now, where did this take place?
 
 [02:42:08] Linda Moulton Howe:  
 IBM.
