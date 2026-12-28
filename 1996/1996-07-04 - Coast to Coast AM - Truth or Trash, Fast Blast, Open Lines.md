@@ -2318,7 +2318,13 @@ I think it's trash.
 Do you really?
 
 [01:40:56] Caller 66:  
-Yes, I do. I mean, I've got one that can top it, but I think that's trash.
+Yes, I do.
+
+[01:40:56] Art Bell:  
+I mean, he does.
+
+[01:40:57] Caller 66:  
+I've got one that can top it, but I think that's trash.
 
 [01:41:00] Art Bell:  
 Well, you're all right. Trash it is. You're going to have to call on the other line to tell the story. You know how that goes. Not this line. West of the Rockies. You're on the air. Truth or trash?

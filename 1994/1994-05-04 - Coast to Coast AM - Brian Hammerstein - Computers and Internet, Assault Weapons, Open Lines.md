@@ -1606,7 +1606,7 @@ KVI.
 Of course.
 
 [01:35:10] Caller 18 (Barb):  
-Now you know your friend that was the program manager at
+Now you know your friend that was the program manager at KVI?
 
 [01:35:15] Art Bell:  
 I do Brian Jennings. Yes.

@@ -2540,10 +2540,10 @@ Hi. So two things. First of all, I sent you an email, and I don't know if you've
 What were you?
 
 [02:10:44] Caller 31 (Michelle):  
-Well, I saw the lights again, and this time they were bright enough that I could get a moderately decent picture. This is Mount Fuji.
+Well, I saw the lights again, and this time they were bright enough that I could get a moderately decent picture.
 
-[02:10:52] Art Bell:  
-She's talking about Mount Fuji, right?
+[02:10:50] Art Bell:  
+This is Mount Fuji. She's talking about Mount Fuji, right?
 
 [02:10:54] Caller 31 (Michelle):  
 Yeah. Huh. And also, what I did was I sent maybe three pictures of the lights. Two zoomed in, and then one kind of zoomed out.

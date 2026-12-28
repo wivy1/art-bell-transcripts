@@ -1027,7 +1027,7 @@ On the line?
 Yeah.
 
 [01:11:59] Art Bell:  
-Then what could possibly snap something like that? I mean, that was not exactly a kite string tether, was
+Then what could possibly snap something like that? I mean, that was not exactly a kite string tether, was it?
 
 [01:12:08] Caller 14 (Eric):  
 No.
