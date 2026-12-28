@@ -1031,7 +1031,13 @@ Oh, you're way out there.
 Right. Right. I'm right in the middle there, to where I can't hardly get either place.
 
 [01:33:56] Art Bell:  
-Oh, you're really in no man's land, huh? Yeah. Well, we probably need a station in Pensacola, is what we.
+Oh, you're really in no man's land, huh?
+
+[01:33:58] Caller 9:  
+Yeah.
+
+[01:34:00] Art Bell:  
+Well, we probably need a station in Pensacola, is what we.
 
 [01:34:03] Caller 9:  
 Oh, that would be great.
