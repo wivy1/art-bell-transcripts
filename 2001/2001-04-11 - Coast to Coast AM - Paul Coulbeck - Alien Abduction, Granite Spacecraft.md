@@ -2429,10 +2429,10 @@ Yes. You know, and it just doesn't ring true to me. And that's the way I feel.
 Well, the first negative view we get is from not only a fellow Canadian but a fellow Torontoan.
 
 [02:26:20] Caller 8 (George):  
-Toronto eight?
+Torontoite?
 
 [02:26:21] Art Bell:  
-Toronto eight.
+Torontoite.
 
 [02:26:21] Caller 8 (George):  
 It's thundering like hell up here right now.

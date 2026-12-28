@@ -1580,7 +1580,7 @@ The blue room at Wright-Patterson.
 That that is correct. I have that on audio tape from Barry Goldwater.
 
 [02:33:11] Caller 3 (Rand):  
-As well as I would have learned if he, if your guests could maybe elaborate more on that, as well as and the other incident, which is more recent. Strom Thurmond was supposed, and I did not read the book or anything, but supposedly wrote the foreword to a book, and I got this from the internet. And this.
+As well as I was wondering if your guest could maybe elaborate more on that, as well as and the other incident, which is more recent. Strom Thurmond was supposed, and I did not read the book or anything, but supposedly wrote the foreword to a book, and I got this from the internet. And this.
 
 [02:33:25] Art Bell:  
 It is Lieutenant Colonel Corso's book.
