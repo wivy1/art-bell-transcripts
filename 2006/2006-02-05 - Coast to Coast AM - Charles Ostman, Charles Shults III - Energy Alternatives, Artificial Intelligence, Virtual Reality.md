@@ -1511,10 +1511,10 @@ Is the consciousness then shared?
 The consciousness would be independent in each case.
 
 [01:38:10] Art Bell:  
-From that moment, it would be two separate people.
+From that moment on?
 
-[01:38:12] Charles Shults III:  
-From that moment on, because at that point they would each share different experiences, although they had the same common memories up to that point of scanning.
+[01:38:11] Charles Shults III:  
+It would be two separate people from that moment on, because at that point they would each share different experiences, although they had the same common memories up to that point of scanning.
 
 [01:38:19] Art Bell:  
 And so, you're sure that in something that identical, there would not be a quantum connection that would go way beyond what we can imagine right now.
