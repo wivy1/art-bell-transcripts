@@ -88,7 +88,7 @@ Oh no, not full blackout. I was. We were one of the few lucky ones that still ha
 I see.
 
 [00:28:45] Caller 2 (Jeff):  
-At the height of the out, it was a 560,000 without five hundred five hundred sixty hundred those six six six figures.
+At the height of the out, it was a 560,000 without five hundred five hundred sixty hundred those six figures.
 
 [00:28:58] Art Bell:  
 That'd be 560,000 volts. Is that what you mean?
