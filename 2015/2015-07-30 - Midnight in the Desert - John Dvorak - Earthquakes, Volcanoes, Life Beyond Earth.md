@@ -2060,7 +2060,13 @@ Caller,
 Thank you very much for the information.
 
 [02:23:22] Art Bell:  
-Right, thank you, thank you for the call. Yeah, these really are strange. These sudden bangs are just plain weird.
+Right, thank you, thank you for the call. Yeah, these really are strange. These sudden bangs are just-
+
+[02:23:28] John Dvorak:  
+Right.
+
+[02:23:29] Art Bell:  
+Plain weird.
 
 [02:23:30] John Dvorak:  
 You know, when Lewis and Clark, in their journals, when they went across the Great Plains,
