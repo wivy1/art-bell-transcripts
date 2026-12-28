@@ -1658,7 +1658,7 @@ But Gantenbrink, in exchange for just allowing him to send his little robot up a
 Oh, that's right.
 
 [02:15:31] Sean David Morton:  
-Raheem doesn't agree with any of that stuff.
+He just doesn't agree with any of that stuff.
 
 [02:15:34] Art Bell:  
 I know. I know. All right. West of the Rockies, you're on the air with Sean David Morton. Hello.
