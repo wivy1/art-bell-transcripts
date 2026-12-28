@@ -1634,7 +1634,13 @@ Yeah, and basically, guys eat that. That's right.
 Is that what we're still eating?
 
 [01:43:49] Robert Zimmerman:  
-Well, while the Russians are having fresh vegetables, they use dried stuff, and it's not bad. But the point is, what the space agriculture stuff is trying to do is, if you can grow your plants in space, not only are you growing your food, which means you have a resupplyable stock,
+Well-
+
+[01:43:50] Art Bell:  
+While the Russians are having fresh vegetables?
+
+[01:43:53] Robert Zimmerman:  
+They use dried stuff, and it's not bad. But the point is, what the space agriculture stuff is trying to do is, if you can grow your plants in space, not only are you growing your food, which means you have a resupplyable stock,
 
 [01:44:07] Art Bell:  
 Seems logical.
