@@ -223,7 +223,7 @@ Well, I think she knows just about all there is to know about you, anyway.
 Yeah, she does. It's true. I'm just throwing a monkey wrench in there. That's
 
 [00:29:23] Caller 2:  
-What. What's the point there? No, I really, I, I'm, I'm being very serious, very dead on, and I think she would be a great subject, and I think she would be a valuable asset to your show, and a great insight, and plus I think she would be honest about reporting back, you know how.
+What. What's the point there? No, I really, I, I'm being very serious, very dead on, and I think she would be a great subject, and I think she would be a valuable asset to your show, and a great insight, and plus I think she would be honest about reporting back, you know how.
 
 [00:29:42] Art Bell:  
 She would, and then when I got a really annoying call, like I got the other day, oh yeah, I would just say, Ramona,
