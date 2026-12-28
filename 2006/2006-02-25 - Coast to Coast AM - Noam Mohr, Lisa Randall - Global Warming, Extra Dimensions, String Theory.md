@@ -1337,7 +1337,7 @@ Oh, good morning, Jim from Cupertino calling.
 Yes, sir.
 
 [01:48:08] Caller 2 (Jim):  
-Yeah, hey, I just want to say you have a great guest here. She makes a lot of sense and has a much nicer voice than Richard C. Hoagland, so I stay with her. No, I'm not. I'm not trying to bring up the whole global warming thing again. So let's say that I'm talking about global food shortages. We grow some nice indoor plants here in California, and with indoor, you know, this is known in the greenhouse world that you supplement CO2 and you raise temperatures to get a better plant metabolism and therefore better yield. And I'm just wondering, you know, is this global warming all bad? Would it not lead with higher CO2 levels and higher temperatures to increase food production?
+Yeah, hey, I just want to say you have a great guest here. She makes a lot of sense and has a much nicer voice than Richard C. Hoagland, so I say keep her. No, I'm not. I'm not trying to bring up the whole global warming thing again. So let's say that I'm talking about global food shortages. We grow some nice indoor plants here in California, and with indoor, you know, this is known in the greenhouse world that you supplement CO2 and you raise temperatures to get a better plant metabolism and therefore better yield. And I'm just wondering, you know, is this global warming all bad? Would it not lead with higher CO2 levels and higher temperatures to increase food production?
 
 [01:48:42] Art Bell:  
 In other words, could be a good thing.
