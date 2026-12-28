@@ -1462,7 +1462,13 @@ And what was going on with the people down there.
 Mm-hmm.
 
 [01:35:50] Caller 25:  
-Also, I want to ask you a question. I remember when it came out about four, five, six months ago about the green cats in Sweden. Oh yes. Has anyone heard anything else about that since?
+Also, I want to ask you a question. I remember when it came out about four, five, six months ago about the green cats in Sweden.
+
+[01:35:58] Art Bell:  
+Oh yes.
+
+[01:35:59] Caller 25:  
+Has anyone heard anything else about that since?
 
 [01:36:01] Art Bell:  
 No, the green cat is green. It's green cat.

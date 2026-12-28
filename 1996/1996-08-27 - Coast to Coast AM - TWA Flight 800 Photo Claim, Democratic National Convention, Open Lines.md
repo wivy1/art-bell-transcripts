@@ -760,16 +760,16 @@ Yeah, Art. By the way, I have a rat for a pet.
 You do?
 
 [01:16:23] Caller 17:  
-Yes, I do. Is it
+Yes, I do.
 
 [01:16:24] Art Bell:  
-A loving pet?
+Is it a loving pet?
 
 [01:16:25] Caller 17:  
-They're actually very calm animals. Unless you, I mean, I wouldn't have like five, six, or ten of them, you know, all jammed together, then they get a little stir crazy. But I have two. Well, what
+They're actually very calm animals. Unless you, I mean, I wouldn't have like five, six, or ten of them, you know, all jammed together, then they get a little stir crazy. But I have two.
 
 [01:16:35] Art Bell:  
-What does a rat do that indicates that it's loving? I mean, does it like to be scratched behind its little rat ears?
+Well, what does a rat do that indicates that it's loving? I mean, does it like to be scratched behind its little rat ears?
 
 [01:16:42] Caller 17:  
 Ah, well, actually, it'll sit in the palm of your hand or in your lap, and you can rub its head. And they're actually pretty maintenance free pets.
