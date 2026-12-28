@@ -1944,7 +1944,7 @@ Hey, how you doing?
 Okay.
 
 [02:22:42] Caller 8 (Bob):  
-Yeah, I listened to both of your guests before on a show you did a couple years ago and went out and tried it and you know went down in the basement, asked a few questions. Nothing, nothing, nothing. Then tried it, wasn't asking no questions, and started getting all these voices, and they actually were responding to me. I had a couple respond to me. I had one that gave me a date and then a couple and then like one or two random ones and 100% it works. I mean, my house isn't haunted or anything, you know. It works.
+Yeah, I listened to both of your guests before on a show you did a couple years ago and went out and tried it and you know went down in the basement, asked a few questions. Nothing, nothing, nothing. Then tried it, was asking no questions, and started getting all these voices, and they actually were responding to me. I had a couple respond to me. I had one that gave me a date and then a couple and then like one or two random ones and 100% it works. I mean, my house isn't haunted or anything, you know. It works.
 
 [02:23:16] Art Bell:  
 No, it does work. I've, you know, over the years we've invited people to do this themselves, and I can't tell you the number of emails I've had, you know, from people saying, "Oh my god," and then sending me the EVP they recorded in email.
