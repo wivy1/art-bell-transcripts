@@ -220,7 +220,7 @@ What is the name of that?
 I don't remember it off my hand.
 
 [00:12:40] Art Bell:  
-Yeah, I don't. I don't either.
+Yeah, I don't either.
 
 [00:12:42] Caller 2:  
 But I'm - okay. Well, I don't-
