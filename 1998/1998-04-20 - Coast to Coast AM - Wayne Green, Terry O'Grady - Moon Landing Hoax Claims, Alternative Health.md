@@ -2184,7 +2184,7 @@ Well, I'm sure there are many good ideas, and they're worth reading. But the ove
 Oh no,
 
 [01:43:59] Art Bell:  
-Wonderful place to live, and if you doubt that, travel.
+This is still a wonderful place to live, and if you doubt that, travel.
 
 [01:44:02] Wayne Green:  
 I have traveled, and I have not found any place that I would prefer. But I can't help wanting to improve the situation that we have here.
@@ -2202,7 +2202,7 @@ Hi, Russ.
 I'm now apparently, as of listening to you on 940 AM KFRE
 
 [01:44:27] Art Bell:  
-Out of Fresno. Okay, but if you tomorrow you can hear us on 1560 KNZR.
+Out of Fresno. Okay, but if you listen tomorrow, you can hear us on 1560 KNZR.
 
 [01:44:32] Caller 4 (Russ):  
 I didn't know that.
