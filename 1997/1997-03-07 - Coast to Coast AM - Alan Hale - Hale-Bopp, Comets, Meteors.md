@@ -3693,13 +3693,7 @@ Hi, Art.
 Hello there.
 
 [03:09:24] Caller 36:  
-Hello,
-
-[03:09:25] Art Bell:  
-Art.
-
-[03:09:25] Caller 36:  
-You hear me?
+Hello? Art, do you hear me?
 
 [03:09:26] Art Bell:  
 Well, I hear you, but it sounds like you're in a hurricane.
@@ -3708,7 +3702,7 @@ Well, I hear you, but it sounds like you're in a hurricane.
 That's because I'm in a big truck. But I gotta make this short. I was listening to Mr. Hale today.
 
 [03:09:37] Art Bell:  
-I had to say this, sir, but we had better reception of HAARP than we're getting from you.
+I hate to say this, sir, but we had better reception of HAARP than we're getting from you.
 
 [03:09:42] Caller 36:  
 Well, anyway, I could see Hale-Bopp at 7:30 yesterday evening.

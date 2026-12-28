@@ -1177,7 +1177,13 @@ Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're goi
 Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon-Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
 
 [01:49:36] Charles Watson:  
-You're referring to the the Bolivia quake. Thank you, Bolivia, in June of '94.
+You're referring to the the Bolivia quake.
+
+[01:49:39] Art Bell:  
+Thank you, Bolivia.
+
+[01:49:40] Charles Watson:  
+In June of '94.
 
 [01:49:42] Art Bell:  
 Right,

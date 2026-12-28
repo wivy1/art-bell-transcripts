@@ -584,7 +584,7 @@ Okay, well, higher authority. But well,
 You're right. You wouldn't know really if it's coming our way. I suppose eventually, though, if the signal continued, you'd find a way to determine where it was going.
 
 [01:11:50] Seth Shostak:  
-You could do this if well, at one light year, it depends. You know, one light year depends a little bit on how fast it's moving. If it were moving fast enough, you could set you could determine its real motion if you can observe it with high enough resolution, as we say in the astronomy biz. In other words, you can see enough detail to see whether it's moving side to side, if it's moving off to one side or not.
+You could do this if well, at one light year, it depends. You know, one light year depends a little bit on how fast it's moving. If it were moving fast enough, you could determine its real motion if you can observe it with high enough resolution, as we say in the astronomy biz. In other words, you can see enough detail to see whether it's moving side to side, if it's moving off to one side or not.
 
 [01:12:14] Art Bell:  
 Right. Is it going left, right, up, down? If it's not, then it's coming at us.

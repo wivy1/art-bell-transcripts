@@ -616,7 +616,7 @@ Well, like I said at the beginning, Art, if this hadn't happened to me, I wouldn
 Oh, there's tons of evidence.
 
 [01:00:08] Jonathan Reed:  
-If there wasn't physical evidence, including photographs, including video, and including some other things, then I definitely can see how people would be, you know, hard to see it as being any anything other than just a story.
+If there wasn't physical evidence, including photographs, including video, and including some other things, then I definitely can see how people would be, you know, hard to see it as being anything other than just a story.
 
 [01:00:26] Art Bell:  
 Sure. All right. Well, let's pick up because there's so much more to it. Now you've taken the photographs.
