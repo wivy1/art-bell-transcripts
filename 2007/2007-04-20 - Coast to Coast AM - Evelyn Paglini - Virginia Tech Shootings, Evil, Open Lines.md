@@ -503,7 +503,7 @@ Art.
 Yes.
 
 [01:04:25] Caller 7:  
-How are you? My very first time calling. It's kind of weird. It kind-
+How are you? My very first time calling. It's kind of weird. It kind of scared me.
 
 [01:04:29] Art Bell:  
 Welcome.

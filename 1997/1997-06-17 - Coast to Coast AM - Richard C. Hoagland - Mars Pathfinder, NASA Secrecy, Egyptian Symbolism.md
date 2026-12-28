@@ -2174,10 +2174,22 @@ Hi. All right. Happy birthday.
 Thank you.
 
 [02:44:11] Caller 9:  
-Hey, this is great. What I share your sentiments about we're not small furry creatures and so forth, Richard. Well, we may be small and furry, but we're more than creatures. We're more than we're not insignificant. And by the way,
+Hey, this is great. What I share your sentiments about we're not small furry creatures and so forth, Richard.
+
+[02:44:22] Richard C. Hoagland:  
+Well, we may be small and furry, but we're more than creatures.
+
+[02:44:25] Caller 9:  
+We're more than we're not insignificant. And by the way,
 
 [02:44:27] Richard C. Hoagland:  
-Some of my best friends are furry creatures. Yeah, and one of them is up on the web.
+Some of my best friends are furry creatures.
+
+[02:44:29] Caller 9:  
+Yeah.
+
+[02:44:30] Richard C. Hoagland:  
+And one of them is up on the web.
 
 [02:44:31] Caller 9:  
 And the good guys will most assuredly win. I wanted to share some data points with you about the Great Pyramid and the Phoenix.
