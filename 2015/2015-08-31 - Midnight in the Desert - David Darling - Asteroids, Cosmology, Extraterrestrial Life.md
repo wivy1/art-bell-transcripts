@@ -682,11 +682,8 @@ I missed it. Fast what?
 [01:27:49] Caller 5 (Timothy):  
 Fast radio bursts. Radio signals heard from space. The last one was May 2014.
 
-[01:27:58] David Darling:  
-Okay.
-
 [01:27:58] Art Bell:  
-I wasn't aware of this.
+Okay. I wasn't aware of this.
 
 [01:28:02] David Darling:  
 I'm not. Yeah, I guess fast radio bursts. I'm not so familiar with that. Is this some sort of astrophysical or something like gamma ray bursts? Or do you know anything more about it? Because I'm not-

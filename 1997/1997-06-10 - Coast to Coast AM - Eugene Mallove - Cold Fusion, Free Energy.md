@@ -2030,7 +2030,7 @@ Have I done what?
 Calling on KOMO 1000, Morris the Cat. That's my name.
 
 [02:56:49] Art Bell:  
-I don't. I don't know what you're talking about, sir.
+I don't know what you're talking about, sir.
 
 [02:56:51] Caller 22 (Morris the Cat):  
 No. the experiment you proposed, where you had everyone think on the UFO.
