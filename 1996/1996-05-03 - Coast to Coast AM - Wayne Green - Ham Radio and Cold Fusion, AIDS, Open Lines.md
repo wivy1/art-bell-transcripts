@@ -1364,10 +1364,10 @@ Wow.
 And so you know, so much for this transmutation being impossible.
 
 [01:28:45] Art Bell:  
-So what's what anyway? What what's happening there? Is that a fusion reaction of some? Yes,
+So what's what anyway? What what's happening there? Is that a fusion reaction of some kind?
 
 [01:28:50] Wayne Green:  
-Of course it is. He discusses that the Earth changes on its axis. Now you've had Graham Hancock on your program, I believe.
+Yes, of course it is. He discusses that the Earth changes on its axis. Now you've had Graham Hancock on your program, I believe.
 
 [01:29:00] Art Bell:  
 Yes, I have.
