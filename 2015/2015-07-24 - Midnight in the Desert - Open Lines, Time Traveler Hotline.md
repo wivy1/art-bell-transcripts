@@ -1905,7 +1905,7 @@ It was getting pretty dangerous. So one night I was sleeping in my tent. And the
 Okay, this story has to end pretty quick because the clock is
 
 [01:44:13] Caller 18 (Rich):  
-Okay. All right, well, there was a there was no tracks, no nothing, and I was standing on a on an Anasazi ruin from about 1050 A.D.
+Okay. All right, well, there was no tracks, no nothing, and I was standing on an Anasazi ruin from about 1050 A.D.
 
 [01:44:23] Art Bell:  
 Wow.
