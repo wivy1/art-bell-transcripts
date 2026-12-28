@@ -1402,10 +1402,10 @@ Bugs, if you said you had a computer there.
 Yes.
 
 [01:35:18] Art Bell:  
-Go right now.
+Go right now. Is it really?
 
-[01:35:19] Bugs:  
-Is it really have your website up?
+[01:35:22] Bugs:  
+I have your website up.
 
 [01:35:22] Art Bell:  
 Oh, you do. Under what's new, you'll see the first item now. Instead of cloud vortices, Bigfoot images. Click on that.
