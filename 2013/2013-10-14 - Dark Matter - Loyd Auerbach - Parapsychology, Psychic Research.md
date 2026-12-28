@@ -38,7 +38,7 @@ Well, it's not exactly a number. It's just me.
 Yes, that's good.
 
 [00:10:29] Art Bell:  
-But it works. That anyway, you can hear me, okay?
+But it works. Anyway, you can hear me, okay?
 
 [00:10:32] Caller 1 (Andy):  
 I can hear you fine.

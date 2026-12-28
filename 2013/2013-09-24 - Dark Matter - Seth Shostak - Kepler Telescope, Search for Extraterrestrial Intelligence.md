@@ -1926,7 +1926,7 @@ Oh, that's just silly. But I mean, come on, honestly,
 It's not so silly. It's the fastest bit rate of any of these schemes. It's just that the first bit takes a long time to get there, but you get lots of bits.
 
 [03:15:42] Caller 15:  
-But the minute, the civilization looks up to the night sky and they see stars and they see that that is that that light is occurring at a constant speed for the universe. Wouldn't they actually recognize? Okay, this is fundamentally too slow of a method for us to communicate. Let's try something else. And all I'm saying is, why don't we look in that something else region?
+But the minute, the civilization looks up to the night sky and they see stars and they see that light is occurring at a constant speed for the universe. Wouldn't they actually recognize? Okay, this is fundamentally too slow of a method for us to communicate. Let's try something else. And all I'm saying is, why don't we look in that something else region?
 
 [03:16:01] Seth Shostak:  
 Well, but what is the something else region?
