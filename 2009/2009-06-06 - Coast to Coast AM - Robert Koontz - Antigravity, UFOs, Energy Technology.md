@@ -736,7 +736,7 @@ What happens in canceling electromagnetic waves? Two photons. If you don't inclu
 Okay. How do you verify? How do you prove gauge transformations?
 
 [01:53:04] Robert Koontz:  
-Well, you know that's about the only way you can analyze these. Well, there are ways to do it. I don't know if I can do it right. Discuss it right now. It's a little complex. I think maybe I've already gotten complex enough with some of this, but you there are experiments that have been done and can be done, but they haven't been done by the mainstream physicists because there are some real knuckleheads that are physicists. You would think.
+Well, you know that's about the only way you can analyze these. Well, there are ways to do it. I don't know if I can do it right. Discuss it right now. It's a little complex. I think maybe I've already gotten complex enough with some of this, but there are experiments that have been done and can be done, but they haven't been done by the mainstream physicists because there are some real knuckleheads that are physicists. You would think.
 
 [01:53:28] Art Bell:  
 Well, that's yeah. What I'm asking you to do is you are speaking to some of those knuckleheads right now. You're speaking to certainly a lot of the mainstream physics world, and I guess I need to.
