@@ -1274,10 +1274,10 @@ If you look in the upper left of the image number 2,
 Yes,
 
 [00:49:54] Richard C. Hoagland:  
-That is the fort. That is our familiar fort,
+That is the fort. That is our familiar fort, Cydonia.
 
-[00:49:58] Art Bell:  
-Cydonia. All right.
+[00:49:59] Art Bell:  
+All right.
 
 [00:50:00] Richard C. Hoagland:  
 The multicolors, by the way, are important. The colors on a decorrelated image correspond to composition primarily.
