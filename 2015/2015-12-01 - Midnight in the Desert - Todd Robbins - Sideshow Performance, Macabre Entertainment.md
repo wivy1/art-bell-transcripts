@@ -1830,7 +1830,7 @@ And they want to expand a little bit, so we're talking with a guy who wants to t
 That's pretty cool.
 
 [02:17:13] Art Bell:  
-Yeah. It's a trick, though, right?
+Yeah. Again, it's a trick, though, right?
 
 [02:17:18] Todd Robbins:  
 It's just you know animal behavior,

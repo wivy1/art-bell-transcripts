@@ -314,7 +314,7 @@ But in the area of question, the Cydonia region.
 Yep. Which is a New York latitude on Mars.
 
 [00:16:27] Art Bell:  
-It's going to. It's going to range. It's going to range between minus 170 or so and minus twenty.
+It's going to range between minus 170 or so and minus twenty.
 
 [00:16:33] Richard C. Hoagland:  
 150 at night. All right. To maybe minus 20, 30 in the daytime.
