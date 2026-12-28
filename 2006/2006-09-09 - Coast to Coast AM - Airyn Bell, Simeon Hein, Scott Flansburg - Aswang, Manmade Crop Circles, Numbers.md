@@ -1291,7 +1291,7 @@ Yes.
 Yes. Speak.
 
 [02:16:19] Caller 14 (Richard):  
-Art, it's a great day. See you back on the air.
+Art, it's great to see you back on the air.
 
 [02:16:23] Art Bell:  
 Thank you.

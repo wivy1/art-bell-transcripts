@@ -858,7 +858,7 @@ Yes, I have a copy here.
 Any comments?
 
 [02:35:49] Steven M. Greer:  
-There's some interesting information in it. I don't know that's altogether 100% accurate, but it's interesting.
+There's some interesting information in it. I don't know that it's altogether 100% accurate, but it's interesting.
 
 [02:35:56] Art Bell:  
 Okay, west of the Rockies, your turn with Doctor Greer. Hello?

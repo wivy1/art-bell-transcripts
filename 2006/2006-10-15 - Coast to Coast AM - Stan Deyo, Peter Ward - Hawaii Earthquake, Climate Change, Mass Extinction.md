@@ -932,7 +932,7 @@ Yeah, R Y S K I N from Northwestern. He's a professor of chemistry. He knows the
 And you know him, right?
 
 [01:49:33] Peter Ward:  
-I've never spoken with -
+I've never spoken with him.
 
 [01:49:34] Art Bell:  
 Oh.

@@ -130,7 +130,7 @@ Hey, this is Phil from Venice, Florida.
 Yes, Phil.
 
 [00:22:07] Caller 5 (Phil):  
-I want one thing. I wanted to ask you quick before I say what I really wanted to. I know. Did you ever see the movie Lake House with Sandra Bullock?
+One thing I wanted to ask you quick before I say what I really wanted to. I know. Did you ever see the movie Lake House with Sandra Bullock?
 
 [00:22:16] Art Bell:  
 I, as a matter of fact, recently saw it. Yes.
