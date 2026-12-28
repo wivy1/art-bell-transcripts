@@ -623,10 +623,10 @@ I don't. And the dirty little secret is that SETI has already searched a huge ar
 Well, there was the Wow signal. Nobody's ever explained that. I mean, come on, Peter. We only transmitted, I think, now what, once or twice from Earth.
 
 [00:49:02] Peter Ward:  
-Well, we've no, we've been. I mean, look at the movie Contact. We've been transmitting.
+Well, no, we've been. I mean, look at the movie Contact. We've been transmitting.
 
 [00:49:06] Art Bell:  
-Yeah, yeah, I know. I Love Lucy and everything, but that's scattered stuff with actual intent to contact somebody. We only, I think, did that one time, right? Using Arecibo, really a big signal intended for contact.
+Yeah, yeah, I know. I Love Lucy and everything, but that's scattered stuff. With actual intent to contact somebody, we only, I think, did that one time, right? Using Arecibo, really a big signal intended for contact.
 
 [00:49:20] Peter Ward:  
 Well, let's hope that they try more. I mean, I'm all in favor of trying it because it's relatively cheap compared to everything else we spend on this planet.

@@ -1206,7 +1206,7 @@ Hi, Michael.
 I guess I'll take a little bit different approach than what's been going on tonight. My prediction is there will be an undisputed unified field theory, and it'll be through this theory that we'll enter a new age of space exploration.
 
 [00:58:09] Art Bell:  
-Wow. Is it? Is it as many people have thought and suggested? No longer, perhaps, than your thumb. Very simple thing.
+Wow. Is it as many people have thought and suggested? No longer, perhaps, than your thumb. Very simple thing.
 
 [00:58:18] Caller 24 (Michael):  
 You know, it's rare that such a simple thing is mentioned anymore.

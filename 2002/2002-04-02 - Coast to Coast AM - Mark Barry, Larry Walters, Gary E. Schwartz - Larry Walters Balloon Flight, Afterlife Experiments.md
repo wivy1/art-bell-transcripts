@@ -1277,7 +1277,7 @@ Well, no, they can't stare at each other because John can't see them. Remember, 
 Okay.
 
 [01:18:49] Gary E. Schwartz:  
-So John can't see them, he can't talk to them, and that eliminates all any possibility of fraud.
+So John can't see them, he can't talk to them, and that eliminates any possibility of fraud.
 
 [01:18:58] Art Bell:  
 Okay.

@@ -620,7 +620,7 @@ Yeah,
 And I remember talking to some of my colleagues about that because it was a real good example of how these things can get out of hand. I think that fundamentally, what happens in these situations is you have, to a large extent, lazy news organizations as part of it.
 
 [00:58:45] Art Bell:  
-Yeah, that's lazy, all right. I mean, you pick up a story off the internet, which is not a no attribution at all, and you just you print it. What that's it doesn't get any more irresponsible than that.
+Yeah, that's lazy, all right. I mean, you pick up a story off the internet, which is no attribution at all, and you just print it. It doesn't get any more irresponsible than that.
 
 [00:58:59] Lauren Weinstein:  
 Yeah, I mean, it's laziness. A lot of people have forgotten about fact checking.

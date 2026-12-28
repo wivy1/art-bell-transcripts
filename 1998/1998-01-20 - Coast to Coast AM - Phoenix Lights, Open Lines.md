@@ -184,7 +184,7 @@ Like the lights I saw.
 Yes, sir. Never?
 
 [00:12:27] Caller 1 (David Johnson):  
-Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulsed. They'd get slightly brighter and
+Never. No. I mean, I've seen lights in the air, and usually it's landing lights or things like that, but nothing. And the color is what really struck me is that odd orange glow, and it kind of they pulsed. They'd get slightly brighter and slightly dim.
 
 [00:12:45] Art Bell:  
 Was there an unusual amount of pollution over Phoenix that night?
