@@ -632,10 +632,22 @@ Well, we do build quantum computers. I have friends of mine who build them.
 But a meaningful one.
 
 [01:35:40] Michio Kaku:  
-But a usable one that can compete with a PC. There you go. No way. Three times five is 15. It's about as far as you go with these quantum computers. And that was done by IBM.
+But a usable one that can compete with a PC.
+
+[01:35:43] Art Bell:  
+There you go.
+
+[01:35:44] Michio Kaku:  
+No way. Three times five is 15. It's about as far as you go with these quantum computers. And that was done by IBM.
 
 [01:35:51] Art Bell:  
-And it's all going to depend on a meaningful way to order atoms. Atoms about in a very meaningful way. In other words, you're going to have to say, build yourself and do this, and it will have to sort of do it itself, correct?
+And it's all going to depend on a meaningful way to order -
+
+[01:35:56] Michio Kaku:  
+Atoms.
+
+[01:35:57] Art Bell:  
+Atoms about in a very meaningful way. In other words, you're going to have to say, build yourself and do this, and it will have to sort of do it itself, correct?
 
 [01:36:08] Michio Kaku:  
 Right. And

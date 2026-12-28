@@ -471,13 +471,13 @@ Yes, that's correct. I was.
 So what is it you're asking?
 
 [00:36:31] Caller 10 (Tom):  
-What I'm asking is, it's I'm asking your listeners perhaps if. Reading in the
+What I'm asking is, I'm asking your listeners perhaps if. Reading in the
 
 [00:36:47] Art Bell:  
 You'll get it out. I really want to hear this. I do.
 
 [00:36:50] Caller 10 (Tom):  
-I it was just a peculiar thing that I noticed on both of the helmets that they if you were to have
+It was just a peculiar thing that I noticed on both of the helmets that they if you were to have
 
 [00:37:00] Art Bell:  
 Turn the C on a side it would be just like

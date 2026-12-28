@@ -365,7 +365,7 @@ Well, all right. Seth Shostak, it's been quite a while for you and I. Welcome to
 Thanks, Art. It's good to be here.
 
 [00:40:19] Art Bell:  
-Yeah, it's good to have you back. It really is. I, you know, I looked, Seth, over the, I don't know what it is, 12 questions that you submitted. I guess you submitted for tonight's program,
+Yeah, it's good to have you back. It really is. You know, I looked, Seth, over the, I don't know what it is, 12 questions that you submitted. I guess you submitted for tonight's program,
 
 [00:40:31] Seth Shostak:  
 Well -
