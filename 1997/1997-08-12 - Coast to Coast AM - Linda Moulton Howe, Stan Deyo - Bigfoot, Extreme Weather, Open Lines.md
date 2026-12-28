@@ -407,7 +407,7 @@ Hey, I know.
 Yes,
 
 [00:51:13] Caller 5 (Laura):  
-Glad to get through. This is Laura in Arcadia.
+Glad to get through. This is Laura in Arcata.
 
 [00:51:15] Art Bell:  
 Yes, sir.
