@@ -2282,16 +2282,22 @@ Okay.
 Send it to me again.
 
 [03:03:09] Caller 33:  
-Okay, and it was finally nice to talk to you. I've listened to you for a long time. In fact, he got me into listening to you. Oh, he did. I also listened to some of your archive shows in RealAudio, which I also really enjoy.
+Okay, and it was finally nice to talk to you. I've listened to you for a long time. In fact, he got me into listening to you.
+
+[03:03:15] Art Bell:  
+Oh, he did?
+
+[03:03:16] Caller 33:  
+I also listened to some of your archive shows in RealAudio, which I also really enjoy.
 
 [03:03:20] Art Bell:  
 Okay, well, thank you, thank you very much for the call. By all means, send me the information on the man, and I would be glad to have a look. I will interview, as I prove all the time, nearly anybody who is interesting. East of the Rockies, you're on the air. Hello.
 
 [03:03:34] Caller 34 (Steve):  
-Hi, Art.
+Hi, Art. Steve from South Dakota.
 
-[03:03:34] Art Bell:  
-Steve from South Dakota. Hey, Steve.
+[03:03:35] Art Bell:  
+Hey, Steve.
 
 [03:03:36] Caller 34 (Steve):  
 I haven't talked to you since last July.
