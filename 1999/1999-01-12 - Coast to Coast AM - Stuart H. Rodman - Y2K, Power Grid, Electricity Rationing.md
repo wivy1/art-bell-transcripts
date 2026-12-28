@@ -1721,7 +1721,7 @@ Were you in the area at that time?
 No, I just remember the reports.
 
 [01:37:53] Stuart H. Rodman:  
-That, as it turned out, you may well remember that anyway, because as an added bit of bad luck, that was part of a deep freeze that gripped virtually the entire nation during that time, which is in part why we had the problems that we did have. But at any rate, and probably of the cold, not only here but around the country, the other areas of the country were using their generating capacity at near peak levels. And prior to the time that we really hit the cold wave, we seem to be the last ones. It seems the cold weather moves generally speaking from the north to the south.
+That, as it turned out, you may well remember that anyway, because as an added bit of bad luck, that was part of a deep freeze that gripped virtually the entire nation during that time, which is in part why we had the problems that we did have. But at any rate, and probably because of the cold, not only here but around the country, the other areas of the country were using their generating capacity at near peak levels. And prior to the time that we really hit the cold wave, we seem to be the last ones. It seems the cold weather moves generally speaking from the north to the south.
 
 [01:38:33] Art Bell:  
 Sure.
