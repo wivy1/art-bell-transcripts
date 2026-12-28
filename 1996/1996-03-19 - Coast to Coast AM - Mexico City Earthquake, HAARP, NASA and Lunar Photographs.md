@@ -2274,7 +2274,7 @@ Listen, I just got a view of the comet. It was incredible.
 Really?
 
 [02:12:57] Caller 36 (Scott):  
-Yeah, except that it dramatically changed course. I mean, it looked like it was going due east, and then
+Yeah, except that it dramatically changed course. I mean, it looked like it was going due east, and then suddenly-
 
 [02:13:03] Art Bell:  
 You lie.
