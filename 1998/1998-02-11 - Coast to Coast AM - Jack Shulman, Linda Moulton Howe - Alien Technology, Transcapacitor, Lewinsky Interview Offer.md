@@ -125,7 +125,13 @@ You can't even eat anything without them jumping on your lap. You know.
 You're kidding.
 
 [00:25:09] Caller 2:  
-Yeah, they are that domestic. Yes.
+Yeah.
+
+[00:25:10] Art Bell:  
+They are that domestic?
+
+[00:25:11] Caller 2:  
+Yes.
 
 [00:25:12] Art Bell:  
 Yes. What kind of rabbits are these?
