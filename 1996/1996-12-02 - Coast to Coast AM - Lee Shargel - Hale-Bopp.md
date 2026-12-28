@@ -473,7 +473,7 @@ Fine, thank you.
 Some of the research that you've been doing. Do you have any background in physics?
 
 [00:26:59] Lee Shargel:  
-Itself?
+In physics itself?
 
 [00:27:02] Caller 2:  
 Yes.
