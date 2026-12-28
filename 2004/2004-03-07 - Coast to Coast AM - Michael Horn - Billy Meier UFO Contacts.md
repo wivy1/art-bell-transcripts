@@ -1415,7 +1415,7 @@ Marcel Vogel held 32 patents at IBM. His video analysis is available. Buy my DVD
 You need to understand that all those tests do not prove. All that all they're going to do is say, well, okay, the densitometer is going to tell you how much light actually went through the film, how dense the media is on the film.
 
 [02:03:26] Michael Horn:  
-No, you'll get edge enhancement. You'll be able to get the data.
+No, you'll get edge enhancement. You'll be able to -
 
 [02:03:28] Caller 1 (Vaughn):  
 Well, edge enhancement we can do with Photoshop, and that's been done before. But it still does not prove that that item in the photo is what it's claimed to be. Because hoaxes of photos have been going on since the mid 90s or 18th century.

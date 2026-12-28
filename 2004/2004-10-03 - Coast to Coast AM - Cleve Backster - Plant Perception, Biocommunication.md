@@ -617,7 +617,13 @@ Oh.
 Do you have that book in front of you, by the way?
 
 [00:49:08] Art Bell:  
-Are you talking about Primary Perception? Yes, Primary Perception. I have it right here.
+Are you talking about Primary Perception?
+
+[00:49:11] Cleve Backster:  
+Yes.
+
+[00:49:12] Art Bell:  
+Primary Perception. I have it right here.
 
 [00:49:14] Cleve Backster:  
 Yeah, because the on page 24, what I'm trying to describe to you is the galvanic skin response going up toward it's peaking toward the top.

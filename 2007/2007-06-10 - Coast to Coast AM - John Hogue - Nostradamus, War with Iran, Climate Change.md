@@ -269,7 +269,7 @@ Into empty space, and they believe that
 Wow.
 
 [00:32:16] Caller 5:  
-The there might be life down there.
+There might be life down there.
 
 [00:32:22] Art Bell:  
 Well, there is oxygen. Oxygen. Why would a moon of Saturn have oxygen?

@@ -635,7 +635,7 @@ You're welcome.
 Okay, have you done that in your own home?
 
 [01:03:41] Bart Kosko:  
-I've done some of that, and always doing more of it. But I put up a lot of layers on the windows to block out sound and light. I think also sleep better that way. And I go further. I like to sleep with a fan. I like to approximate that white noise sound of a stream or fountain. And when it goes off, you know, they're much more likely to hear the other sounds. But it tends to mask sounds. One of the big health problems with noise is lack of sleep or lower quality sleep. Yes. Another symptom of modern society.
+I've done some of that, and always doing more of it. But I put up a lot of layers on the windows to block out sound and light. I think you also sleep better that way. And I go further. I like to sleep with a fan. I like to approximate that white noise sound of a stream or fountain. And when it goes off, you know, they're much more likely to hear the other sounds. But it tends to mask sounds. One of the big health problems with noise is lack of sleep or lower quality sleep. Yes. Another symptom of modern society.
 
 [01:04:13] Art Bell:  
 What is white noise, Bart?

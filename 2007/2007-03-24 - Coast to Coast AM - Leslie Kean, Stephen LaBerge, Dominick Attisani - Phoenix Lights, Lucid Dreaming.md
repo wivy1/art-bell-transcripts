@@ -184,7 +184,7 @@ Geez, I don't know. Maybe I already am the UFO reporter. Art, maybe I'm the only
 Believe me, I mean you can report on mainstream everything, and then just about six or seven UFO stories in a few years, and they will label you. Anybody who doesn't like you, Leslie, is going to label you the UFO gal.
 
 [00:22:30] Leslie Kean:  
-I know. Well, so far it's been okay, and I think it's because I'm so careful about what I publish, Art, that I just I publish only very factual, straightforward information. So I haven't really given people a lot of fodder to make fun of me, and so far it's really been okay. I have to say, actually,
+I know. Well, so far it's been okay, and I think it's because I'm so careful about what I publish, Art, that I publish only very factual, straightforward information. So I haven't really given people a lot of fodder to make fun of me, and so far it's really been okay. I have to say, actually,
 
 [00:22:46] Art Bell:  
 Good.

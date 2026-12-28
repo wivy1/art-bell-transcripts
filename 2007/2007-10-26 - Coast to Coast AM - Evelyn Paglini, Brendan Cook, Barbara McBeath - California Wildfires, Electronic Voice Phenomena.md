@@ -809,7 +809,7 @@ No, it was a brewery at one time originally.
 Okay.
 
 [00:58:09] Barbara McBeath:  
-And it's part of the Gold Hill Hotel now that they've incorporated this brewery into their hotel staying, but the lodge is a is a they made it into like a guest house where a number of people can rent it out and stay. It you know it sleeps quite a few people.
+And it's part of the Gold Hill Hotel now that they've incorporated this brewery into their hotel staying, but the lodge is a - they made it into like a guest house where a number of people can rent it out and stay. It you know it sleeps quite a few people.
 
 [00:58:30] Art Bell:  
 Yeah, why did you go here?
