@@ -107,7 +107,13 @@ Now, Richard, isn't that interesting? I watched one move from the east to the we
 Well, they're moving from west to east here. Okay?
 
 [00:03:37] Art Bell:  
-That's really interesting. I watched one. I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas, from where I am, all the way to the west toward California.
+That's really interesting. I watched one.
+
+[00:03:38] Richard C. Hoagland:  
+We're about 400 miles-
+
+[00:03:40] Art Bell:  
+I watched a whole part of the red sky, Richard, move from the east nearly toward Las Vegas, from where I am, all the way to the west toward California.
 
 [00:03:48] Richard C. Hoagland:  
 Oh, well, now toward you, toward the west. I'm on the portable here, but I change my orientation—the antenna pattern goes weird. I'm seeing red streamers, pale, large, diffuse red streamers. But if I look to the north, they're brilliant blue-green, and I can now begin to see spikes in them, like long, spiky shafts,
