@@ -1217,7 +1217,13 @@ Oh, there's definitely a face there.
 And then we have this intricate glyph that seems to be answering our Arecibo message. That I can sink my teeth into.
 
 [01:16:13] Gregg Braden:  
-Well, it's our language. It's our language that we sent to communicate with the cosmos. And what better language to acknowledge that the message was received? And by the way, here are a few little things you might want to look at in your message when it's returned to us, well, now I didn't hear what Richard said in the research that happened through the day today. Did they find any more about the genetics or the actual human form that was shown on?
+Well, it's our language. It's our language that we sent to communicate with the cosmos. And what better language to acknowledge that the message was received? And by the way, here are a few little things you might want to look at in your message when it's returned to us.
+
+[01:16:31] Art Bell:  
+Well-
+
+[01:16:32] Gregg Braden:  
+Now, I didn't hear what Richard said in the research that happened through the day today. Did they find any more about the genetics or the actual human form that was shown on?
 
 [01:16:43] Art Bell:  
 They're still working on the genetic part of it, to be sure. That's a pretty deep field in itself, so that's going to take a little time. But I have a feeling that it's going to make sense when we get a genetic when we get somebody familiar with the science of genetics to comment. There's going to be something there. I'm almost willing to bet.

@@ -61,7 +61,7 @@ Right?
 Until we left the book signing at 8:30, that's what we saw was the inside of the convention center. I would have loved to have seen Portland, but everyone who came to see us that we greeted we tried not to hurry anyone during this book signing, we tried to give everyone as much attention individually as we could.
 
 [00:05:20] Art Bell:  
-In the reports, are we signed over 2,000 books?
+The reports are we signed over 2,000 books.
 
 [00:05:23] Ramona Bell:  
 Over 2,000. It was more than
