@@ -410,7 +410,7 @@ No,
 Some say. Okay, then it's the internal planetary mechanics.
 
 [00:16:05] Richard C. Hoagland:  
-Of Mars, boys and girls. Okay, remember, you know, it was really nice of you to tell everybody how right I was on this.
+Dimensional physics, boys and girls. Okay, remember, you know, it was really nice of you to tell everybody how right I was on this.
 
 [00:16:13] Art Bell:  
 Yeah,
