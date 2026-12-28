@@ -302,7 +302,7 @@ Well, the Priest River Logging Company, as far as I can tell, has never logged i
 That's impossible. I mean, I guess maybe it-
 
 [00:10:08] Robert McCallum:  
-I mean, I can't. I can't. You know, I can't substantiate any of that. But you know, that's just one of the many stories surrounding the hole. I would. I would have to say that there's an underwater flow or an underground flow of water somewhere that's feeding the hole.
+I mean, I can't. I can't. You know, I can't substantiate any of that. But you know, that's just one of the many stories surrounding the hole. I would. I would have to say that there's an underwater flow or an underground flow of water somewhere.
 
 [00:10:25] Art Bell:  
 Yeah, but what could- Yeah, but what could get it 100 feet higher than the adjacent water table at the lake?
