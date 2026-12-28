@@ -613,7 +613,7 @@ Huh?
 They're going to put a scaled-down version of these in the Scion cars.
 
 [00:37:19] Art Bell:  
-The I guess my only question about electric cars would be, it's interesting, but you still have to get the electricity from the grid to run the car.
+I guess my only question about electric cars would be, it's interesting, but you still have to get the electricity from the grid to run the car.
 
 [00:37:32] Caller 12:  
 It's about a penny per mile to run a small vehicle. Do you have no golf cart or anything like that?
