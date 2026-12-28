@@ -1565,7 +1565,7 @@ I've heard the report. Yes. Then that's all.
 Could you do us all a magnificent favor and do a remote view of it and find out what it is? Because I believe that it might be.
 
 [01:53:57] Edward A. Dames:  
-I need a photo and/or image, or something that otherwise it becomes what we call, in my business, a topical search.
+I need a photo and/or a radar image, or something that otherwise it becomes what we call, in my business, a topical search.
 
 [01:54:05] Art Bell:  
 All right. Well, there was a photograph taken by SOHO of this object just before they shut SOHO down. Correct, caller?

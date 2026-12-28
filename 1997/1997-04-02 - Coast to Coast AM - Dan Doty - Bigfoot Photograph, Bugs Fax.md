@@ -293,7 +293,7 @@ And at that particular moment, I heard two of the creatures talking back and for
 What? Really?
 
 [00:11:27] Dan Doty:  
-Yeah, they did like some gooberling sound between them, like they're having conversation. I'm just just freaking at this point.
+Yeah, they did like some gurgling sound between them, like they're having conversation. I'm just just freaking at this point.
 
 [00:11:33] Art Bell:  
 I'm sure you are.

@@ -1856,7 +1856,7 @@ Hi, Art. This is Billy.
 West of the Rockies, you're on the air. Hi.
 
 [01:52:48] Caller 19 (Joe):  
-Hi, Art. This is Joe from Granite Falls.
+Hi, Art. This is Joe from Klamath Falls.
 
 [01:52:50] Art Bell:  
 Hello, Joe.
