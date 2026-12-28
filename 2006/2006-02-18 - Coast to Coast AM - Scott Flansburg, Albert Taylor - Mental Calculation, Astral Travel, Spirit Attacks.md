@@ -335,7 +335,7 @@ Yes.
 If you add seven years to December 21st, 2012, that puts you at the end of 2019, and I believe the year 2020 will be the year that we see time clearly with 20/20 vision, and it will make sense to us.
 
 [00:23:57] Art Bell:  
-Well, time is also all numbers, and by the way, speaking of numbers, there's a TV show, of course, called Numbers. I try. I trust you've seen it?
+Well, time is also all numbers, and by the way, speaking of numbers, there's a TV show, of course, called Numbers. I trust you've seen it?
 
 [00:24:07] Scott Flansburg:  
 Many times.

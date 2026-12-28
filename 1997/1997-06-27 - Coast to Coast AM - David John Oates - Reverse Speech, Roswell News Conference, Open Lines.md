@@ -1981,7 +1981,7 @@ Yeah, it's not a controversy. It's documented.
 Well, it is a controversy, though. I mean, there are people who disagree with the stolen idea part of it.
 
 [02:23:13] Caller 2 (Amadeus):  
-Well, Nikola Tesla had nothing for money, and he also didn't care who got credit for what. All he cared about was for the sure that creations would be for the betterment of humanity,
+Well, Nikola Tesla cared nothing for money, and he also didn't care who got credit for what. All he cared about was for the sure that creations would be for the betterment of humanity,
 
 [02:23:22] Art Bell:  
 The science, yes,

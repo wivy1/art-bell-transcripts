@@ -359,7 +359,7 @@ Okay, the argument was that the way we understand the atmosphere to work on mont
 Right.
 
 [00:36:10] Roy Spencer:  
-And what we were seeing was the opposite. If we took the thermometer data and the satellite data at face value, it looked like the satellite was warming much less than the thermometer data. And some we were the only ones for a long time, John and I, that did this global temperature monitoring. It was a kind of thing that was too important for only to have one have only one group work on it.
+And what we were seeing was the opposite. If we took the thermometer data and the satellite data at face value, it looked like the satellite was warming much less than the thermometer data. And some we were the only ones for a long time, John and I, that did this global temperature monitoring. It was a kind of thing that was too important for only to have only one group work on it.
 
 [00:36:35] Art Bell:  
 Sure.

@@ -1487,7 +1487,10 @@ No, no,
 A chalice.
 
 [01:25:37] Art Bell:  
-I don't know what. Oh well, chalice. I know. Back up. What are the tools of the trade?
+I don't know what. Oh well, chalice. I know. Back up. What are the-
+
+[01:25:41] Evelyn Paglini:  
+Tools of the trade?
 
 [01:25:43] Evelyn Paglini:  
 All right. Specific candles in colors to represent what I am attempting to accomplish.
@@ -1880,7 +1883,13 @@ Oh, that's wild!
 And when we put out the call, it is answered. I am speaking on the 1944, especially because in both instances, in 1940 as well as in 1944, my own family was involved, and so I speak from knowledge.
 
 [01:44:23] Evelyn Paglini:  
-Huh. So yes, mass consciousness has been done, but again, Art, you're talking about a specific night where all have come together as one, focused their attention on a specific target, the night of the witch, and affected, and altered, and influenced -
+Huh. So yes, mass consciousness has been done, but again, Art, you're talking about a specific night where all have come together as one, focused their attention on a specific target,
+
+[01:44:39] Art Bell:  
+The night of the witch,
+
+[01:44:40] Evelyn Paglini:  
+And affected, and altered, and influenced -
 
 [01:44:45] Art Bell:  
 History.

@@ -1030,7 +1030,7 @@ All right, but as humans, we are able to measure and discern the speed of light,
 Yes, yes.
 
 [01:48:06] Art Bell:  
-And yet, when we enter the world of quantum physics, two particles, without respect to any measurement of time at all, can react. And that just throws me off completely. I I and I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
+And yet, when we enter the world of quantum physics, two particles, without respect to any measurement of time at all, can react. And that just throws me off completely. And I wonder if you've given it some thought. I mean, even Einstein was troubled by this. I forget what he called it.
 
 [01:48:38] T. Lee Baumann:  
 No,

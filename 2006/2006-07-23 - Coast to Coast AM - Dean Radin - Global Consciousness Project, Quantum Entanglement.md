@@ -493,7 +493,13 @@ Mm-hmm.
 I thought the question was going to ask whether it's conceivable that prophecies are genuine, given that what we know, what we can see in the laboratory now. In which case, the answer is yes. We don't know how far in the future a prophecy can go, because in the lab we've generally been limited to matters of seconds or minutes so far. Right.
 
 [01:11:35] Art Bell:  
-But he noted that. I think, as a matter of faith, he assumes that the biblical prophecy is accurate. Let's see again. Please ask Dr. Radin to comment on the notion that being stuck in time and space, as we are, like flies on a coil of sticky tape could explain the graduated by time and space success of the experiments.
+Right. But he noted that. I think, as a matter of faith, he assumes that the biblical prophecy is accurate.
+
+[01:11:42] Dean Radin:  
+Mm-hmm.
+
+[01:11:44] Art Bell:  
+Let's see again. Please ask Dr. Radin to comment on the notion that being stuck in time and space, as we are, like flies on a coil of sticky tape could explain the graduated by time and space success of the experiments.
 
 [01:11:56] Dean Radin:  
 I'm not sure that I understand what that question is. How would you interpret that?
