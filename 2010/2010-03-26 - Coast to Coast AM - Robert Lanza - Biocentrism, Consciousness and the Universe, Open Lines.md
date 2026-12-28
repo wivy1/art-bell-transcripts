@@ -184,10 +184,10 @@ Do we get there when we discover the theory of everything?
 Well, I think yes. I think the theory of everything, right now, the way physics or science conceives of it, is as you know they want to put together some mathematical equations that explain the various forces of nature, and that's all great. But what a real theory of everything should do is actually not to say you know here's an equation you can write an equation down. It doesn't mean anything unless it explains something very real. And once we truly do know how the world is constructed, how it all operates, yes, I think that at that point, you know, there's going to be a lot, you know, that we're going to be able to do. That'll be quite amazing.
 
 [00:32:30] Art Bell:  
-I would love to be able to travel to the past. I would just simply love it, and it's been, I guess, a dream all my life. And you think that one day that will be possible? You is it going to take some sort of discovery in physics, some sort of machine to assist in that, or do you think that it can be done in consciousness? With consciousness?
+I would love to be able to travel to the past. I would just simply love it, and it's been, I guess, a dream all my life. And you think that one day that will be possible? Is it going to take some sort of discovery in physics, some sort of machine to assist in that, or do you think that it can be done in consciousness? Well, with consciousness?
 
-[00:32:55] Robert Lanza:  
-Well, it- Right, yeah. So first of all, I, you know, I doubt we could ever do anything using a machine because I think that I think you're thinking you probably need to think more along the lines. Actually, Christopher Reeves was in a movie called Somewhere in Time.
+[00:32:56] Robert Lanza:  
+Right, yeah. So first of all, I, you know, I doubt we could ever do anything using a machine because I think that I think you're thinking you probably need to think more along the lines. Actually, Christopher Reeves was in a movie called Somewhere in Time.
 
 [00:33:10] Art Bell:  
 I was just about to mention that movie.

@@ -50,7 +50,7 @@ I love it. So you don't think the odds of something parking over Johannesburg or
 Well, it depends on how you look at it. You know, I'm sure that- I'm virtually sure that they are out there. The thing that bothers me about science fiction movies like that is that the aliens are just-they don't seem that imaginative to me. They seem like sort of minor variations on Earth creatures. And their interactions. I mean, I love that movie because of the whole allegory and the fact that you know it's always interesting when it turns around. The humans are the bad guys, and you know it was an interesting movie in terms of the plot. But I didn't think that aliens were that imaginative. They just weren't that they weren't strange enough for me. I think real aliens will be much stranger than most movie aliens.
 
 [00:16:46] Art Bell:  
-All right, well then let me hit you up with one other movie reference, and then we'll leave it. Avatar. You must have seen that. Obviously you've seen that.
+All right, well then let me hit you up with one other movie reference, and then we'll leave it. Avatar. You must have seen that, obviously.
 
 [00:16:53] David Grinspoon:  
 Of course, yeah, loved it, loved it.
