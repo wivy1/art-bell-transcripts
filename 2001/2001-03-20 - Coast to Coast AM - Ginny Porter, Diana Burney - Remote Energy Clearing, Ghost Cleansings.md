@@ -2621,10 +2621,10 @@ How comforting it is to be hearing your dulcet tones again.
 Well, thank you. Where are you?
 
 [02:31:38] Caller 18:  
-I'm in. I'm on the Chesapeake Bay, and I'm listening to you on 840 WHAS.
+I'm in. I'm on the Chesapeake Bay, and I'm listening to you on 840 WHAS Kentuckiana.
 
 [02:31:44] Art Bell:  
-Kentuckiana. Oh, that radio station just goes everywhere.
+Oh, that radio station just goes everywhere.
 
 [02:31:48] Caller 18:  
 It's so nice and sharp and clear.
