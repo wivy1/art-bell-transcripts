@@ -58,13 +58,7 @@ Well, I've spoken with Billy any number of times, but I think you've just brough
 Yes.
 
 [00:08:39] Michael Horn:  
-And the other part is I can tell you the facts as I've been able to determine them. And even so, you should, meaning anybody listening who would want to, you know, take a good look at the material that's available and find out for yourself if it rings true. Do the same thing I did. Do the research, and we can talk more about how I did that.
-
-[00:08:59] Art Bell:  
-But that's a good caveat.
-
-[00:09:01] Michael Horn:  
-I'm going to.
+And the other part is I can tell you the facts as I've been able to determine them. And even so, you should, meaning anybody listening who would want to, you know, take a good look at the material that's available and find out for yourself if it rings true. Do the same thing I did. Do the research, and we can talk more about how I did that. But that's a good caveat. I'm going to.
 
 [00:09:02] Art Bell:  
 Well, I would appreciate it if, as we go along, you would delineate between speculation and what you know to be fact.

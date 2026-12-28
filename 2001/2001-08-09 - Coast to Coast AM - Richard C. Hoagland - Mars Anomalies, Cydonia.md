@@ -1802,7 +1802,13 @@ That's right. And we've had now geologists. We've had Ron Nicks look at this. We
 Richard, you can even see in this photograph some of these downhill shadings, which are almost dried up, if you imagine it's water, and at the very bottom, it's darker, as it certainly would be if water, if it was liquid, if pooled under
 
 [01:30:17] Richard C. Hoagland:  
-Gravity, and the bottom has more than the top, no question about it, drying slower. Now, notice that there are light ones in between.
+Gravity, and the bottom has more than the top.
+
+[01:30:19] Art Bell:  
+No question about it.
+
+[01:30:20] Richard C. Hoagland:  
+Drying slower. Now, notice that there are light ones in between.
 
 [01:30:23] Art Bell:  
 I do, yes.

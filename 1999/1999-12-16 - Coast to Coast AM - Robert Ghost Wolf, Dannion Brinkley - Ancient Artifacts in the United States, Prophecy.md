@@ -167,7 +167,13 @@ I think that's why we're having this radio show tonight, isn't it? You know, and
 Oh, you're kidding. We don't return. Now, now, now. Bear in mind, folks. We're talking about photographs of an archaeological dig that Robert is about to tell us about. Robert Ghost Wolf. These are very, very high res, good photographs of things that. Central America. There's no way in hell or North America that I can see these things could have come up out of our ground. So, Robert, what the hell have you found? How much are you willing to tell us? Other than, I mean, you've got these incredible photographs, including the one Dan's talking about that I want to ask you about. Yeah, and so here they are. What have you found? How'd you find it?
 
 [00:11:11] Robert Ghost Wolf:  
-Well, the story goes back a long time. Now, it's been something that I've been passionately involved in for years, secretly apparently. And I was involved with it with a mutual acquaintance of ours, a fellow named Speaking Wind. You recall him?
+Well, the story goes back a long time. Now, it's been something that I've been passionately involved in for years.
+
+[00:11:19] Art Bell:  
+Secretly, apparently.
+
+[00:11:20] Robert Ghost Wolf:  
+And I was involved with it with a mutual acquaintance of ours, a fellow named Speaking Wind. You recall him?
 
 [00:11:29] Art Bell:  
 The late, the late Speaking.

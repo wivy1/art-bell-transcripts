@@ -1013,7 +1013,13 @@ Well, that's pretty unlikely target. Your cat sitting on a lifeguard stand on th
 Right, that's an unlikely target. But the class, and not only did the class hit it successfully, but even one woman in the class popped and said, "It's a white fluffy cat on the beach." Oh no! That's how specific they got.
 
 [00:57:52] Art Bell:  
-That's impossible with this target. And of course, it's something that the Amazing Randi would pay you millions for. But and should by the way, why have you not taken the Amazing Randi up on his offer?
+That's impossible.
+
+[00:57:53] Sean David Morton:  
+With this target.
+
+[00:57:54] Art Bell:  
+And of course, it's something that the Amazing Randi would pay you millions for. But and should by the way, why have you not taken the Amazing Randi up on his offer?
 
 [00:58:04] Sean David Morton:  
 Well, because he always changes his. I mean, nobody's ever going to collect that million bucks. He
