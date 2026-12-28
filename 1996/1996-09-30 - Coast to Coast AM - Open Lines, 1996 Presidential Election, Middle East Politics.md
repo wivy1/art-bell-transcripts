@@ -2647,10 +2647,10 @@ Yeah.
 Forward slash index.
 
 [02:28:47] Art Bell:  
-Oh God. Oh my God. Yes. Get it
+Oh God. Oh my God. Yes.
 
 [02:28:50] Caller 35:  
-All?
+Get it all?
 
 [02:28:51] Art Bell:  
 Yeah, I got it all.
