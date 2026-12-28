@@ -1561,7 +1561,7 @@ Well, like I said, it's the devil's child.
 All technology?
 
 [01:42:47] Caller 20:  
-Yes, yes, all of it. of it can be used for good, but when you're talking about UFOs, you're not talking about-
+Yes, yes, all of it. Some of it can be used for good, but when you're talking about UFOs, you're not talking about-
 
 [01:42:54] Art Bell:  
 Not just talking about UFOs. The statement you made was technology is from the devil.

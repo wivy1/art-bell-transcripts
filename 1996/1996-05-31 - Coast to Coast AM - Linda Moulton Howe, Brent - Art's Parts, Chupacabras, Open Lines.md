@@ -1385,7 +1385,7 @@ Yeah. Anyway, so I was on the internet the other day and I saw that picture of t
 Yes.
 
 [01:53:51] Caller 16 (Nathan):  
-And like I make models, sort of on the side of my real job, right? And it looks sort of almost like a model of me, but I, you know, I was wondering where did that come off a film clip or something? Or
+And like I make models, sort of on the side of my real job, right? And it looks sort of almost like a model to me, but I, you know, I was wondering where did that come off a film clip or something? Or
 
 [01:54:04] Art Bell:  
 We we are about thank you. We're about to learn more about the origin of that photograph. I have the name of the person who sent it to me, who's offering the original photograph. So we'll know much more about that and be able to tell you more about it shortly. Is the answer?
