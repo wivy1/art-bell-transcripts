@@ -948,7 +948,7 @@ This is Charlie in Phoenix.
 Hi, Charlie.
 
 [01:14:28] Caller 10 (Charlie):  
-Hey, how's going tonight?
+Hey, how's it going tonight?
 
 [01:14:29] Art Bell:  
 Fine.
