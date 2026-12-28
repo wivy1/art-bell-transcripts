@@ -955,7 +955,7 @@ Yes, I yes, but you know what? I'm still kind of I don't know. I'm kind of skept
 Right.
 
 [01:05:51] Art Bell:  
-But yes, when this thing happens to you, here's what I'm skeptical about, Albert. It look, it's a living human brain, and I'm not saying that I'm not. Here's what I'm saying: maybe my brain, in that unusual condition, I was in Paris, France, away from home, sleeping habits different, long plane trip, all the rest of it. Maybe my brain did something that made me think that happened to me. Our brains are just capable of so much,
+But yes, when this thing happens to you, here's what I'm skeptical about, Albert. It look, it's a living human brain, and I'm not saying that I'm- Here's what I'm saying: maybe my brain, in that unusual condition, I was in Paris, France, away from home, sleeping habits different, long plane trip, all the rest of it. Maybe my brain did something that made me think that happened to me. Our brains are just capable of so much,
 
 [01:06:22] Albert Taylor:  
 Yes, they are.

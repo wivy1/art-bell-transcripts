@@ -292,10 +292,10 @@ I think it's happening.
 You think it's happening, but I mean, like the I've heard the you know the icebergs are melting, The different, you know, the bees. Which one, you know, the different. The volcanoes. They're the different. I'm not sure.
 
 [00:33:11] Art Bell:  
-The whole North Pole is melting, honest.
+The whole North Pole is melting, hon. It's not - the North Pole's melting.
 
-[00:33:14] Caller 10 (Stephanie):  
-Is it? Are we doing it, or is it is the Earth doing it? You know, is it a combination of both?
+[00:33:17] Caller 10 (Stephanie):  
+Are we doing it, or is it is the Earth doing it? You know, is it a combination of both?
 
 [00:33:25] Art Bell:  
 Yeah, that'd be my. That's what I think. It's a combination of both. I think there's something. Look, the climate is always changing. If you look back in the Earth's history, you know, the oceans have risen, they've fallen. We've had ice ages. So yes, the world's climate changes. Are we adding to what's going on right now in a way that is going to be deadly for us? It's certainly a possibility. So, that's my view. I think it's probably both.

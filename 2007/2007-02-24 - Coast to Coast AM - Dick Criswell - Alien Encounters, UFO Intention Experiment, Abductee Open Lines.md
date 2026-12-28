@@ -34,7 +34,7 @@ I'm quite well.
 I just have a question about your reverse speech and why you no longer allow that on the air.
 
 [00:14:17] Art Bell:  
-What was your question? I don't disallow it. We just haven't had reverse speech on in a very, very long time. I had a disagreement with the fellow who used to do the majority of reverse speech.
+What was your- I don't disallow it. We just haven't had reverse speech on in a very, very long time. I had a disagreement with the fellow who used to do the majority of reverse speech.
 
 [00:14:29] Caller 1:  
 I kind of remember that,

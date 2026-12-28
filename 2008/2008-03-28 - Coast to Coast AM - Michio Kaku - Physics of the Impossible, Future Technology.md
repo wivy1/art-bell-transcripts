@@ -946,13 +946,13 @@ Yes.
 That remains to be seen. I tend to think that a solar hydrogen economy is about 10, 15 years away. The cost of oil keeps rising, the cost of solar hydrogen keeps dropping, and within 10 to 15 years, the two curves are going to cross. And when the two curves cross, that's when we start to make the transition to a solar hydrogen economy. And beyond that, maybe fusion on a 30-year timescale, maybe fusion power. The French are putting all their eggs in the fusion basket. They're building the world's most advanced fusion reactor, the ITER, in southern France. And all the industrialized nations are chipping in money, betting that in the far future, now mid-century, perhaps fusion could kick in. My worry is that fusion may kick in too late, and by that point, we'll pass many points of no return. So it'll be beyond our capabilities to stop the melting of the North Polar region, the breakup of the South Pole, rising sea levels, growing dust bowls, migration of insects, changing of the seasons. It may not be fast enough.
 
 [01:23:17] Art Bell:  
-I note that you class your impossibilities as one, two, and three. And I remember that you had a Type I planet, a Type II planet, a Type III - well, not planets, but civilizations.
+I note that you class your impossibilities as one, two, and three. And I remember that you had a Type I planet, a Type II planet, a Type III - well, not planets, but -
 
-[01:23:30] Michio Kaku:  
-Civilizations, yes.
+[01:23:29] Michio Kaku:  
+Civilizations.
 
-[01:23:31] Art Bell:  
-Three types of civilizations. Is it kind of like that?
+[01:23:30] Art Bell:  
+Civilizations, yes. Three types of civilizations. Is it kind of like that?
 
 [01:23:35] Michio Kaku:  
 Sort of. Class I impossibilities are impossibilities that will be possible within 10 years to 50 to 100 years. And most of what you see in science fiction, like telepathy and artificial intelligence and invisibility, most of that are Class I impossibilities. Class II impossibilities may take centuries to millennia, and that includes time travel. We think that it's an engineering problem, a huge engineering problem, but one that can be surmounted by an advanced civilization. Time travel, we think, is for maybe a Type II or Type III civilization.
