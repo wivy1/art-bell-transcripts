@@ -877,7 +877,13 @@ All right. Well, let's back up a little bit before we get to Freon and CFCs. The
 Absolutely.
 
 [01:27:21] Art Bell:  
-You do. Absolutely. Do you believe them when they say the size of the measured size of the hole above the Antarctic is the size of Europe bigger than ever previously been measured? And
+You do?
+
+[01:27:22] Pat:  
+Absolutely.
+
+[01:27:23] Art Bell:  
+Do you believe them when they say the size of the measured size of the hole above the Antarctic is the size of Europe bigger than ever previously been measured? And
 
 [01:27:35] Pat:  
 Without a doubt, it's only going to get bigger.

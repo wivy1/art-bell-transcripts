@@ -53,7 +53,7 @@ Yes.
 Uh huh. Thank you. Montana telephone.
 
 [00:18:42] Caller 1 (Mike):  
-Yes. No, my telephone turned upside down. There are no three-way exit signs within 130 miles from here.
+Yes. No, my telephone turned upside down. There are no freeway exit signs within 130 miles from here.
 
 [00:18:49] Art Bell:  
 How about traffic lights?
