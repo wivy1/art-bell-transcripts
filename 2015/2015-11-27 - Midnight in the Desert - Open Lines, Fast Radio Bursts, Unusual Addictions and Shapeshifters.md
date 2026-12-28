@@ -1408,7 +1408,7 @@ I have to talk about the signal. This is very exciting.
 Yeah, please go ahead.
 
 [01:10:39] Caller 14 (Mark):  
-I think this is could be a very exciting day to prove to us that we're not alone.
+I think this could be a very exciting day to prove to us that we're not alone.
 
 [01:10:47] Art Bell:  
 It could. We've got two big hits in the last month, Mark. Tabby's Star that remains as much a mystery as the day they announced, and now possibly a signal that they describe as big as the Wow signal from Australia.

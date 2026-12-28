@@ -2038,7 +2038,7 @@ Good morning, Art and Professor Tiller.
 Hi.
 
 [02:08:19] Caller 14:  
-A waft of names have come to mind with regards to the work you've cited: Werner Heisenberg and his uncertainty principle, John Bell and his extrapolations of the EPR paradox and action at a distance, Brian Josephson and his application of the Josephson junction for SQUID technology, Evan Harris Walker, mathematical modeling of consciousness,
+A waft of names have come to mind with regards to the work you've cited: Werner Heisenberg and his uncertainty principle, John Bell and his extrapolations of the EPR paradox and action at a distance, Brian Josephson and his application of the Josephson junction for SQUID technology, Evan Harris Walker, mathematical modeling,
 
 [02:08:38] William A. Tiller:  
 Right.
