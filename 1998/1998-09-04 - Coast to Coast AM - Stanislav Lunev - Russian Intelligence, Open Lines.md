@@ -80,7 +80,7 @@ Have you ever had? I interviewed the author of The Messengers.
 Oh, did you?
 
 [00:17:18] Art Bell:  
-Mm-hmm. Thank you very much. I sure did. Nick, some time ago, Nick Bonnick, west of the Rockies. You're on the air.
+Mm-hmm. Thank you very much. I sure did. Nick, some time ago, Nick Bunick, west of the Rockies. You're on the air.
 
 [00:17:28] Caller 2 (John):  
 Hi. Hi, Art. This is John from Colorado Springs, Colorado. How you doing?

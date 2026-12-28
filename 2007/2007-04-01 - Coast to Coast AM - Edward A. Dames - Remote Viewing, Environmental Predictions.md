@@ -1492,7 +1492,7 @@ No. Well, I think what he means is he hasn't looked at it, right, Ed?
 Correct.
 
 [02:25:51] Art Bell:  
-Correct. So many people think that again that a remote viewer is just like a psychic, and these things can come to you, and or you can consider it as a call, and it just doesn't work that way.
+In other words, so many people think that again that a remote viewer is just like a psychic, and these things can come to you, and or you can consider it as a call, and it just doesn't work that way.
 
 [02:26:03] Edward A. Dames:  
 We have to focus on specific things to know what's there. If we're not looking in that direction, we will not see it, figuratively speaking.
