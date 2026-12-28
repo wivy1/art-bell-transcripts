@@ -1286,7 +1286,7 @@ They found out that it was inexplicably
 Missing.
 
 [02:03:09] Tom Carey:  
-There was none. It was. It was. There was a.
+There was none. It was. There was a.
 
 [02:03:12] Art Bell:  
 That's right.

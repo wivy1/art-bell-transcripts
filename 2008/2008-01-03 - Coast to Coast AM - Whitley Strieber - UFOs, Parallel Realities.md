@@ -1410,7 +1410,7 @@ Hi. Thank you.
 My question, well, it's more of a statement. Now, I definitely believe in UFOs. I've seen one myself, but when it comes to abductions, I really don't. I really can't buy that. We have thousands of pictures of UFOs in the air, but people that repeatedly keep getting abducted-they never, you know, seem to put a tape in a VCR and you know, tape outside the house and inside the house. A tape should have popped up by now.
 
 [02:16:02] Whitley Strieber:  
-Well, that's a good point. The only thing that has popped up are implants. The- I tried many times to tape this and was unsuccessful because whatever was doing it made in a couple of cases a conscious effort to avoid being taped.
+Well, that's a good point. The only thing that has popped up are implants. I tried many times to tape this and was unsuccessful because whatever was doing it made in a couple of cases a conscious effort to avoid being taped.
 
 [02:16:22] Art Bell:  
 Now, did you ever get anything?

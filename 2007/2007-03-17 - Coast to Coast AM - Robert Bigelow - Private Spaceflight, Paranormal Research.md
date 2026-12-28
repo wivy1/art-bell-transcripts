@@ -1030,7 +1030,7 @@ Yeah, very top. And you know we talked with people like Larry Dossey, familiar w
 Sure.
 
 [02:07:28] Robert Bigelow:  
-You know, and it's now try to explain that, and so eventually you come to these topics, and you find out that oh my gosh, consciousness behaves independent of the any of the explanations of normal science and physics, and independent of your container, in a sense that in several different ways it exhibits independence of the container that is spawning that consciousness.
+You know, and it's now try to explain that, and so eventually you come to these topics, and you find out that oh my gosh, consciousness behaves independent of any of the explanations of normal science and physics, and independent of your container, in a sense that in several different ways it exhibits independence of the container that is spawning that consciousness.
 
 [02:07:56] Art Bell:  
 Hear, hear. Did you find, or do you believe there to be any connection, Robert, between consciousness and the appearance of UFOs?
