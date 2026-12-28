@@ -35,7 +35,19 @@ Were you running when you were hit?
 Yes, I was. He came up from behind me.
 
 [00:05:23] Art Bell:  
-Did he have his lights on? No. No lights. No. Obviously, had he struck you head on, I don't know. I'll ask. But I would assume that had he struck you head on, and actually run over you in the classic way we imagine it, you wouldn't be here talking with me at all. So was it a glancing blow, or how were you hit?
+Did he have his lights on?
+
+[00:05:25] Robert Morning Sky:  
+No.
+
+[00:05:26] Art Bell:  
+No lights?
+
+[00:05:27] Robert Morning Sky:  
+No.
+
+[00:05:29] Art Bell:  
+Obviously, had he struck you head on, I don't know. I'll ask. But I would assume that had he struck you head on, and actually run over you in the classic way we imagine it, you wouldn't be here talking with me at all. So was it a glancing blow, or how were you hit?
 
 [00:05:46] Robert Morning Sky:  
 Well, I was running actually on the side of the road, and I don't want to sound like I'm tooting my own horn, but I am a dancer, and I have performed in many powwows. I'm very much aware of that. Yes. My presentation, so like to think that I'm healthy and stay in shape. And actually, what happened was when I heard, perhaps even felt, the car behind me. And I don't know. I don't know why I didn't hear it. I don't think I was caught up in any thoughts, but I turned enough to see it coming, and I literally just leaped as hard as I could to the side of the road. And I was very fortunate in that that I can't say that I actually recall the collision. But I actually, when I hit the grass, I was kind of near a ditch, and I rolled down into the ditch. And I stayed there for just a few moments, just to see if I could hear or see anything. I didn't, and as I said, it was only just a couple of blocks from home, and I managed to make my way back home.

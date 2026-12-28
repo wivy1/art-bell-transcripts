@@ -83,7 +83,7 @@ All kinds of things. I mean, whether or not they could have squeezed through the
 Yes.
 
 [00:26:58] Art Bell:  
-Okay. With what you know about the moon landings, America's trip to the moon, or not, does the evidence the all the evidence when you consider it together in your mind add up to a possible hoax, a probable hoax, or how does it? I'm trying to pry this from you. Effectively,
+Okay. With what you know about the moon landings, America's trip to the moon, or not, does all the evidence when you consider it together in your mind add up to a possible hoax, a probable hoax, or how does it? I'm trying to pry this from you. Effectively,
 
 [00:27:18] Stephen Rorke:  
 Oh yeah, no, I'm really not trying to parse it. I'll state it more plainly. The Apollo record, absolutely, there are aspects of the Apollo record which are hoaxed in my mind.

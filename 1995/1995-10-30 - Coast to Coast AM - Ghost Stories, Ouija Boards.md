@@ -1772,10 +1772,10 @@ That's weird. All right. That's very weird, and so you just never found out anyt
 Huh? He still. I mean, every time I talk to the guy, he still goes on about this. He still thinks I had somebody up there with us. But where we were, there was it was impossible for anybody to have found us. I mean, you know, it's one of those places. If you were to get hurt or something, nobody'd find you.
 
 [02:03:13] Art Bell:  
-Well, I guess that's one of those things you're going to have to wonder about your whole life, huh? Apparently.
+Well, I guess that's one of those things you're going to have to wonder about your whole life, huh?
 
-[02:03:20] Caller 18:  
-I have another quick one if you don't mind.
+[02:03:19] Caller 18:  
+Apparently. I have another quick one if you don't mind.
 
 [02:03:21] Art Bell:  
 Very quickly, yes.
