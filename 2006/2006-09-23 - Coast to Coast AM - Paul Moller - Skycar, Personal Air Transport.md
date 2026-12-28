@@ -919,7 +919,7 @@ Well, the overunity motor of any what they call an outside type motor is, say, i
 And if I'm not familiar with any overunity motor -
 
 [01:54:09] Caller 15 (George):  
-Very good, John R. Searl. He has an overunity motor -
+Very good, John R. Searl.
 
 [01:54:12] Art Bell:  
 All right, well, we'll certainly -

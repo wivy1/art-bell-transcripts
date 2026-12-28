@@ -417,13 +417,7 @@ No, he said he wanted $1 million for it.
 That's not much.
 
 [00:32:43] Caller 7 (George):  
-They wouldn't give it to him,
-
-[00:32:44] Art Bell:  
-That's not much.
-
-[00:32:44] Caller 7 (George):  
-And he completely disappeared.
+They wouldn't give it to him, and he completely disappeared.
 
 [00:32:46] Art Bell:  
 Ah, well, there you are. See, you know, if you really had a pill that would turn water into gasoline, you would disappear, or you would either do one of two things. Actually, you would go to work for one of the major oil companies, or you would disappear. East of the Rockies, you're on the air.
