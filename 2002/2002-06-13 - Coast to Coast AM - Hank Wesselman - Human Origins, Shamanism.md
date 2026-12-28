@@ -517,7 +517,13 @@ Baugh. How do you spell his last name?
 B-A-U-G-H.
 
 [00:34:22] Caller 6 (Jerry):  
-B-A-U-G-H. Right. Okay, because he had a book out too, I think.
+B-A-U-G-H.
+
+[00:34:23] Art Bell:  
+Right.
+
+[00:34:24] Caller 6 (Jerry):  
+Okay, because he had a book out too, I think.
 
 [00:34:27] Art Bell:  
 Ah, he has several.
