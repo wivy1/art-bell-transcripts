@@ -804,10 +804,10 @@ I'm fine.
 Hey, I heard that guy giving you trouble a second ago.
 
 [00:37:25] Art Bell:  
-Yeah, he did it the other night
+Yeah, he did it the other night too.
 
 [00:37:27] Caller 11 (John):  
-Too. Hey, can I give him a little message?
+Hey, can I give him a little message?
 
 [00:37:30] Art Bell:  
 Sure.
