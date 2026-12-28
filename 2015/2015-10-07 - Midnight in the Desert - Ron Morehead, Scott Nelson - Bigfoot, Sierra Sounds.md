@@ -335,10 +335,7 @@ Okay.
 Yes.
 
 [00:37:27] Art Bell:  
-Okay.
-
-[00:37:27] Ron Morehead:  
-Okay.
+Okay. Okay.
 
 [00:37:28] Scott Nelson:  
 But when you slow it down, especially, I mean, you. If you listen to it long enough, even the layman can hear that you have a female and a male having discourse, conversational turns where they take turns in speaking to each other.

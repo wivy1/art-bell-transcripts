@@ -1197,7 +1197,7 @@ I'm in Oshkosh, Wisconsin.
 Oshkosh. All right. Welcome to the show.
 
 [01:30:57] Caller 12:  
-My name's [unclear: Rizzo].
+My name's Renzo.
 
 [01:30:58] Art Bell:  
 Yes.
