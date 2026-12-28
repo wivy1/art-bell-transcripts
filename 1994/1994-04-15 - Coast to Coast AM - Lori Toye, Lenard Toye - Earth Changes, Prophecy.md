@@ -2052,7 +2052,13 @@ Okay. Very good. And your name is?
 My name is Len.
 
 [02:01:26] Art Bell:  
-Hi, Len. How? I take it that you've been listening to some of this.
+Hi, Len.
+
+[02:01:27] Lenard Toye:  
+Hi.
+
+[02:01:27] Art Bell:  
+I take it that you've been listening to some of this.
 
 [02:01:29] Lenard Toye:  
 Yes, I have.
