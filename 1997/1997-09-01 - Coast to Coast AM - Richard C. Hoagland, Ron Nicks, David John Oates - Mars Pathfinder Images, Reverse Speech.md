@@ -1472,7 +1472,7 @@ As far as we know, yes.
 Yeah, as of two days ago, 80881 was still up there, which is the one I have used.
 
 [01:53:56] Richard C. Hoagland:  
-Now, what NASA has done, or someone in NASA, because we don't know who's doing what, is they have organized their imagery by sol or Martian day, which is roughly equivalent to a day and a few odd minutes in terms of a terrestrial day. So the pictures that we have been looking at in closely and intensively are the earliest frames that were posted. Now,
+Now, what NASA has done, or someone in NASA, because we don't know who's doing what, is they have organized their imagery by sol or Martian day, which is roughly equivalent to a day and a few odd minutes in terms of a terrestrial day. So the pictures that we have been looking at closely and intensively are the earliest frames that were posted. Now,
 
 [01:54:20] Art Bell:  
 Is any of this stuff showing up in the latter frames?
