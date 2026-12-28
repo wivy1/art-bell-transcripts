@@ -2617,7 +2617,7 @@ Trash. Okay, I'm leaning that way myself. First-time caller line, you're on the 
 I think that's trash. I think it's just trash.
 
 [01:45:26] Art Bell:  
-Trash. All right. Thank you. Wildcard line, truth or trash? Hello, wildcard line. Are you there? No, they're not there. West of the Rockies, you're on the air. Truth or trash? Hello. Oh, I didn't have the button pushed. First-time caller line. Now you're on the air. Truth or trash? Going once, going twice, gone. Wildcard line, you're on the air. Hello.
+Trash. All right. Thank you. Wildcard line, truth or trash? Hello, wildcard line. Are you there? No, they're not there. West of the Rockies, you're on the air. Truth or trash? Hello. Oh, I didn't have the button pushed. First-time caller line. Now you're on the air. Truth or trash? Hello? Hello? Going once, going twice, gone. Wildcard line, you're on the air. Hello.
 
 [01:45:56] Caller 57:  
 Nah, total trash.
