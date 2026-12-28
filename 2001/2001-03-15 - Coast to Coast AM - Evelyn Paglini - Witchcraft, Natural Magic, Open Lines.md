@@ -407,7 +407,13 @@ Well, you mean where do I hang out? I'm on all kinds of, you know, I can be anyw
 I mean, after the show, it says something about you.
 
 [00:32:02] Art Bell:  
-Well, after the show, sometimes I'll show up on 3830 on 75 meters.
+Well, after the show, sometimes I'll show up on 3830.
+
+[00:32:05] Caller 7:  
+38?
+
+[00:32:06] Art Bell:  
+30 on 75 meters.
 
 [00:32:08] Caller 7:  
 Yeah. Oh, okay. Sometimes tried to get you last night, but I didn't hear you in there.
