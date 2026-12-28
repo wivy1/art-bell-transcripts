@@ -1031,10 +1031,10 @@ I'm in Salem, Oregon.
 Salem, Oregon. Okay. Go ahead.
 
 [01:45:48] Caller 3:  
-I had a question for Jim, two actually related questions. All right.
+I had a question for Jim, two actually related questions.
 
-[01:45:52] Art Bell:  
-You're going to have to speak up good and loud.
+[01:45:51] Art Bell:  
+All right. You're going to have to speak up good and loud.
 
 [01:45:54] Caller 3:  
 Okay.
