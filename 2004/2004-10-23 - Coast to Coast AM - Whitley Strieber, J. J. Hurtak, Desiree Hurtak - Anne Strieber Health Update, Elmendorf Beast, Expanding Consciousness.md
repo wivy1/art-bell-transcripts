@@ -322,7 +322,7 @@ Well, there are a lot of smart, twisted people out there, you know.
 At a stretch, I've talked to some specialists about that, and nobody feels it would really be possible to do. On the one hand, on the other hand, the animals have got things wrong with them. They are, they have got, they seem to be from the observations, the credible observations we've received. The animals seem to grow to a certain age and then deteriorate and get this kind of disease that that causes. It's not sarcotic mange. We know that
 
 [00:33:28] Art Bell:  
-Wasn't that a side effect of cloning rumored. I remember that.
+Wasn't that a side effect of cloning rumored? I remember that.
 
 [00:33:34] Whitley Strieber:  
 Well, there, yeah, exactly. It has the look of a disease that's of a genetic disease, and that's why I think that this is a designer animal, and I think somebody, you know, this is a funny world we live in. I don't think there's any law against doing what this is, but I think there should be. And

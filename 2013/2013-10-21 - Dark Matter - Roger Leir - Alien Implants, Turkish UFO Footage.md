@@ -1338,7 +1338,7 @@ I always said that people ask me all the time, "Would we able? We would be able 
 Okay, all right. Let me try Skype. Let me see if we've got somebody. See pickle. Are you there? See pickle is not there. Okay, well I'm trying. I'm getting people calling, but I'm for some reason not connecting. So Indiana, George, you're on the air.
 
 [03:06:13] Caller 9 (George):  
-Hi, Art, I have a quick question. Oh I don't know if it's a question, but here it goes. Here goes. I was wondering when you just talking about the people in Turkey being used to seeing that kind of thing. Do you think that might be some sort of I don't know prehistoric memory that might just be in, you know what I mean, in their DNA or whatever that gets them used to it. And also here comes another part of that. What about you know Noah's Ark landed over there? Maybe that could have been them spreading the DNA out or collecting DNA. That was it. I just didn't know if it makes any sense or not. But I thought I'd give it a shot.
+Hi, Art, I have a quick question. Oh I don't know if it's a question, but here it goes. Here goes. I was wondering when you just talking about the people in Turkey being used to seeing that kind of thing. Do you think that might be some sort of I don't know prehistoric memory that might just be in, you know what I mean, in their DNA or whatever that gets them used to it? And also here comes another part of that. What about you know Noah's Ark landed over there? Maybe that could have been them spreading the DNA out or collecting DNA. That was it. I just didn't know if it makes any sense or not. But I thought I'd give it a shot.
 
 [03:06:55] Art Bell:  
 Doctor?

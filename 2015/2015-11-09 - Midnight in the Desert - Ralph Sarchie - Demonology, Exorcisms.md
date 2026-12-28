@@ -308,7 +308,7 @@ Irish. I yes yes yes I know that and I spoke to Marty Stalker and actually, the 
 Oh, he did his homework. Trust me, he did it. His questions definitely proved that. Anyway, again, could it be we're we are closing in on the end times? I mean, as you look around the world, not just the U.S. but the world, there's just plain evil out there. I mean, you look at these ISIS people, the ones that might have just brought down this airliner, and the very center of their ideology, the very center of what they want, Ralph, is the end times.
 
 [00:41:22] Ralph Sarchie:  
-Well, they want to dominate the world. We know that, and you know, we know that human nature-we we're designed to be free. We're not designed to be plebs or told what to do, told what to think, told what to feel, told what to eat, told how to dress, told when to pray,
+Well, they want to dominate the world. We know that, and you know, we know that human nature-we're designed to be free. We're not designed to be plebs or told what to do, told what to think, told what to feel, told what to eat, told how to dress, told when to pray,
 
 [00:41:47] Art Bell:  
 Right.
@@ -695,7 +695,7 @@ Well, you're still echoey, but go ahead.
 Well, I'm sorry about the connection. I thought it was better, but I wanted to ask your guest. Hello, Ralph. I wanted to ask your guest if he knew that about one of your guests earlier on your new show that told the story that Father Malachi Martin had been a contract agent for the Central Intelligence Agency.
 
 [01:23:05] Art Bell:  
-That's fact. Yes, let me investigate that right now. Indeed, I had a man on, Ralph, who said that in France, Father Malachi had been dispatched by the CIA in some way to retrieve an object at a dinner, as a matter of fact. And I wonder if you'd ever heard that that he had had any contacts at all with the CIA.
+That's fact. Yes, let me investigate that right now. Indeed, I had a man on, Ralph, who said that in France, Father Malachi had been dispatched by the CIA in some way to retrieve an object at a dinner, as a matter of fact. And I wonder if you'd ever heard that he had had any contacts at all with the CIA.
 
 [01:23:39] Ralph Sarchie:  
 Well, yeah, but to tell you the truth, Father Martin has never really wow gone into that detail with me. But like I said, Art, after the documentary, I was put in the path of certain people who were very close to Father Martin that I was not aware of. Father Martin had a way of keeping his friends separate from one another, which is a pretty smart tactic if you really think about it.
@@ -1091,7 +1091,7 @@ Two things, real quick, Art. Write this down, and I hold you personally responsi
 Thank you very much for the call. And I'm not even sure what you said, but the chances of me holding a mass on here are slim and zero. So, that's my answer to you. Now, I think he was sort of- I'll construct a question for him, even though what he said was somewhat disconnected, discombobulated. He did manage to get in the Lucifer telescope. In fact, there is a telescope that they've jokingly named Lucifer, and I guess it's next to the Vatican's telescope in Arizona. And he then started to refer to UFOs and the rest of it. So, I wonder how the church views the possibility of alien life, or do you not feel qualified to address that?
 
 [01:53:23] Ralph Sarchie:  
-Well, no, I believe that the UFO phenomenon is an alien is a demonic deception. Oh, these UFOs operate outside of the natural order instituted by God. I don't believe that another race of being created, can have that much power over our physical world. And you know, a lot of the phenomenon that that is explained by these people that deal with the UFOs is extremely similar to diabolical activity.
+Well, no, I believe that the UFO phenomenon is an alien is a demonic deception. Oh, these UFOs operate outside of the natural order instituted by God. I don't believe that another race of being created, can have that much power over our physical world. And you know, a lot of the phenomenon that is explained by these people that deal with the UFOs is extremely similar to diabolical activity.
 
 [01:54:09] Art Bell:  
 So the whole thing is demonic. If

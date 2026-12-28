@@ -154,7 +154,7 @@ Hello. Thank you for taking my call.
 You're most welcome, sir.
 
 [00:31:50] Caller 4 (Jeff):  
-And this - this is Jeff from St. Louis, Missouri.
+And this is Jeff from St. Louis, Missouri.
 
 [00:31:53] Art Bell:  
 Hey, Jeff.
@@ -529,7 +529,7 @@ Oh yeah.
 My God! All right, so you kiss this backside of a woman, and then what?
 
 [00:57:00] Philip Gardiner:  
-Well, then it's all - it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's 13 times a year you go along. Everything seems to run around thirteens, so it's 13 times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
+Well, then it's all kind of over. You've passed the initiation. You're in, and then you just go along. You know, once every, well, it's 13 times a year you go along. Everything seems to run around thirteens, so it's 13 times a year you go along and just meet these guys and go through the next level of teaching. There were three levels, three main levels of teaching that you'd go through. And -
 
 [00:57:23] Art Bell:  
 All right, if you could describe those to some degree at least, I really I mean, this is Templar Knights, or is it Knights of the Temple? Or is there a difference here, or is it the same group?
@@ -1177,7 +1177,7 @@ By all means.
 At the initial activation point, it'll start in the tailbone, and that tailbone will start to pulse, or it will start to collect a lot of heat. As the heat builds, a pressure will build, and at a certain point, the kundalini will sweep up the spine, go up to the top of the head, expand at the top of the head, and sometimes come down to the brow points, which would be right between the eyebrows. What this is is, it's a tremendous experience. It's much, much more than an out-of-body experience. It amplifies every part of a of the human nature. It'll amplify your fears. It'll amplify your loves. It'll amplify your you know the errors that you're making in life. And the other caller that called up regarding Jesus, when you have this experience. The veil that separates the realities is somewhat thinned, somewhat lifted, and many I do teach the kundalini. I've been able to awaken kundalini in other people using certain practices.
 
 [01:58:01] Art Bell:  
-Okay, let me ask you a question, Chris. If you've had that experience, the difficulty that I had with it, Chris, was that while I can apply certain words to it, like all-knowing and this incredible joyous experience, I can't answer any specific questions, any universal questions that none of us are really able to deal with here on Earth. You know, about God or about our creation or about you know all these big questions that we all want to know about. If I knew them in that, if I knew them in that instant, Chris, I don't know them now. Do you?
+Okay, let me ask you a question, Chris. If you've had that experience, the difficulty that I had with it, Chris, was that while I can apply certain words to it, like all-knowing and this incredible joyous experience, I can't answer any specific questions, any universal questions that none of us are really able to deal with here on Earth. You know, about God or about our creation or about you know all these big questions that we all want to know about. If I knew them in that instant, Chris, I don't know them now. Do you?
 
 [01:58:36] Caller 13 (Chris):  
 Ask a question.

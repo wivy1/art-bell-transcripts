@@ -200,7 +200,7 @@ Tell me this. All right, JPL security.
 Yeah, that's what he claimed. Now remember, we have to put everything Kent has said in brackets. This is merely his story.
 
 [00:17:47] Art Bell:  
-Now that's really interesting. Why would he even begin to trust somebody from JPL security if he had just been canned from JPL for seeing photographs he shouldn't have seen. Now you would think JPL Security would be the last person that he would trust.
+Now that's really interesting. Why would he even begin to trust somebody from JPL security if he had just been canned from JPL for seeing photographs he shouldn't have seen? Now you would think JPL Security would be the last person that he would trust.
 
 [00:18:07] Richard C. Hoagland:  
 Well, remember the other night how I told you when his friend was supposed to fax us the documents.

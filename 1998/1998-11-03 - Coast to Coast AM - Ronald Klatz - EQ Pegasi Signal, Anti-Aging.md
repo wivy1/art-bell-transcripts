@@ -1321,7 +1321,7 @@ And that the quality of life during that 300 years is good.
 Okay.
 
 [01:25:12] Art Bell:  
-What about Dr. Kevorkian? What about those who, during that 300 years, a gift from science and medicine and people like yourself, people decided they were going to- wanted to opt out. Would you be in favor of physician-assisted suicide?
+What about Dr. Kevorkian? What about those who, during that 300 years, a gift from science and medicine and people like yourself, people decided they were going to- wanted to opt out? Would you be in favor of physician-assisted suicide?
 
 [01:25:33] Ronald Klatz:  
 Okay, I think that people should have freedoms over their body. I think that their body should be their own. It should not be property of the state. That their genetics should not be the property of the state, and their lives should not be the property of the state. It should be themselves. And if we had a world where people could live a long and fruitful life and decide to check out when they were bored, that would, I think, be rather ideal.

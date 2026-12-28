@@ -2444,7 +2444,7 @@ Conspiracy against Christianity and the American people. You are the talking boy
 Really?
 
 [02:26:11] Caller 40:  
-I did. How can you justify bringing up subjects that don't exist. None of this stuff exists. People, people, people can talk about
+I did. How can you justify bringing up subjects that don't exist? None of this stuff exists. People, people, people can talk about
 
 [02:26:20] Art Bell:  
 Anything they want on this program. Anything.

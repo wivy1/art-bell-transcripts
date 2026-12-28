@@ -584,7 +584,7 @@ Hi, my name's Maureen, and I'm calling from Kirkland, Washington.
 Hi, Maureen.
 
 [01:03:31] Caller 3 (Maureen):  
-Hi, I wanted to know what's the best way that we can prepare for the coming changes.
+Hi, I wanted to know what's the best way that we can prepare for the coming changes?
 
 [01:03:36] Art Bell:  
 Oh, now that's an awfully good question, Robert. The best way to prepare for what's coming.

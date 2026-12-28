@@ -1771,7 +1771,7 @@ Well, you see, the whole thing is that you've got to begin to start thinking abo
 Perhaps mute as well. I mean, who knows? It might not even be sound. East of the Rockies, you're on the air with Professor Wolf. Hello.
 
 [02:38:25] Caller 14:  
-Yes, sir. When Einstein developed his mass-energy equation, he threw out the negative one. Could he have been the father of quantum mechanics if he could have recognized that this was the coupled photons or matter and antimatter. And for that matter, if you look out at a galaxy, can you tell whether the solid bodies are regular matter or antimatter?
+Yes, sir. When Einstein developed his mass-energy equation, he threw out the negative one. Could he have been the father of quantum mechanics if he could have recognized that this was the coupled photons or matter and antimatter? And for that matter, if you look out at a galaxy, can you tell whether the solid bodies are regular matter or antimatter?
 
 [02:38:50] Art Bell:  
 Well, hold on. Did Einstein throw out the negative?

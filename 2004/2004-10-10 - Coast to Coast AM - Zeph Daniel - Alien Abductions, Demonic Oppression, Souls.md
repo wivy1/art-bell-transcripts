@@ -601,7 +601,7 @@ Like when the mafia gives money to needy organizations, right?
 Very. It's the spiritual mafia, and you know. But the idea is again to get the soul to dislodge. In other words, to traumatize a child or traumatize a victim or a target to the point where they will give up. Their spirit will give up, and they'll be able to be indwelt with whatever the family spirit is or whatever the group spirit is, because Satanists work in groups. So, and that's the idea. The more powerful an entity one is indwelt by, the better they're going to do in life. That's what they think. So, what happens to people that refuse or fight back?
 
 [00:53:55] Art Bell:  
-Do you know? In fact, that's true. I mean, can you tell me definitively that there are not a lot of Satanists who are rich, powerful, and some names we'd recognize. You know that that there are not people out there gaining from Satan now.
+Do you know? In fact, that's true. I mean, can you tell me definitively that there are not a lot of Satanists who are rich, powerful, and some names we'd recognize? You know that that there are not people out there gaining from Satan now.
 
 [00:54:13] Zeph Daniel:  
 Well, there are people gaining. I, you know, there's again, it's passed on from generation to generation usually, and the ones that don't go with it usually wind up dead. You know, and call that a satanic sacrifice. And it's a brutal. It's a brutal system. It's again the spiritual mafia. It's a brutal.

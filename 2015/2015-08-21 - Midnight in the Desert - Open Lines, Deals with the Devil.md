@@ -1805,7 +1805,7 @@ That's crazy, like
 Yeah.
 
 [01:15:47] Caller 19 (Raymond):  
-All these people that have made deals with the devil, ken, because you dinnae know if you if you're going when you die if you're going to lose your soul.
+All these people that have made deals with the devil, ken, because you dinnae know if you're going when you die if you're going to lose your soul.
 
 [01:15:56] Art Bell:  
 Well, yeah.

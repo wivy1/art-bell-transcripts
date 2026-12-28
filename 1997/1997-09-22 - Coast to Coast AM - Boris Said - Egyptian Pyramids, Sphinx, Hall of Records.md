@@ -1298,7 +1298,7 @@ I have an apartment in Egypt with a view of the pyramid, and I had nine wonderfu
 And then even if you could imagine that occurring, and I remember in the Ten Commandments, slaves getting rolled under the stones and all the rest of it. But then once they got it there, they never did bother to quite show us how they got it up there.
 
 [02:09:02] Boris Said:  
-That's right. And the question I want to know is why? Why would they build with stones that size? Why would they set themselves that sort of a task. Why are the temples in front of the Sphinx built with 200-ton stones? What were they? What were they defending against?
+That's right. And the question I want to know is why? Why would they build with stones that size? Why would they set themselves that sort of a task? Why are the temples in front of the Sphinx built with 200-ton stones? What were they? What were they defending against?
 
 [02:09:17] Art Bell:  
 I don't know. East of the Rockies, you're on the air with Boris Said. Hello,

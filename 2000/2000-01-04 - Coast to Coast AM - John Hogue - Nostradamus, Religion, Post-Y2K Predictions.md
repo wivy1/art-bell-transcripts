@@ -415,7 +415,7 @@ Would that be at the moment of conception or the moment of getting slapped on th
 Probably I would say conception, probably. But my main concern here is that there is historical revisionism going on by your
 
 [00:35:09] Art Bell:  
-Yeah. How do you explain people who are able to go into a hypnotic trance and describe another life, and I mean details and specifics of another life that can they can then go and check on and verify things they could not possibly, not possibly have known: names and descriptions of physical locations and all the rest of that. How do you dismiss that in your mind?
+Yeah. How do you explain people who are able to go into a hypnotic trance and describe another life, and I mean details and specifics of another life that can they can then go and check on and verify things they could not possibly, not possibly have known: names and descriptions of physical locations and all the rest of that? How do you dismiss that in your mind?
 
 [00:35:38] Caller 3:  
 Well, I believe that.

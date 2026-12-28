@@ -1378,7 +1378,7 @@ All right. Well, the only thing that I've ever had that would be, quote-unquote,
 Knowing something, or?
 
 [01:34:03] Caller 5 (Les):  
-I didn't know that they were at the time until I found out. You know, usually half an hour to forty five minutes later, someone would call me from the hospital and say, you know, so and so just died, you know, half an hour ago, forty five minutes ago. And so I'd really would like to pursue it.
+I didn't know that they were at the time until I found out. You know, usually half an hour to 45 minutes later, someone would call me from the hospital and say, you know, so and so just died, you know, half an hour ago, 45 minutes ago. And so I'd really would like to pursue it.
 
 [01:34:23] Art Bell:  
 I've got you, and so that's good advice then for anybody.

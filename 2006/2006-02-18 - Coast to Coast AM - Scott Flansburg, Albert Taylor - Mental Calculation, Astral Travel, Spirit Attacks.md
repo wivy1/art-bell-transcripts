@@ -2641,7 +2641,7 @@ I'm a regular projector, a conscious and willing projector. And I haven't read y
 Awesome.
 
 [02:24:34] Caller 9:  
-Awesome. My question was, do you think that anything, or have you experienced anything in your adventures so far that kind of give rise to maybe a thought about a change in human consciousness. Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
+Awesome. My question was, do you think that anything, or have you experienced anything in your adventures so far that kind of give rise to maybe a thought about a change in human consciousness? Have you seen anything about us? You know, we obviously we've hit a low point in society right now with you know all the terrorism and everything that's going on. And so, have you seen anything in your adventures that shows you that we're going to have a change in human consciousness and that this astral projection is going to be kind of a part of that?
 
 [02:25:07] Art Bell:  
 That's a very good question.

@@ -452,7 +452,7 @@ Really
 Person there. Yes, in fact, it was so inexplicable. We searched the ditches. We searched all kinds of places. There was nobody there.
 
 [00:58:13] Art Bell:  
-You're telling me that that you had a camera, even though the History Channel guy was pointed the wrong way. You had a camera. You had the presence of mind to take pictures.
+You're telling me that you had a camera, even though the History Channel guy was pointed the wrong way. You had a camera. You had the presence of mind to take pictures.
 
 [00:58:25] Linda S. Godfrey:  
 Well, not of that. I mean that was too momentary. But before there had been other things. I had taken pictures of like footprints and the eyes, you know, and that kind of thing.
@@ -515,7 +515,7 @@ That's right.
 And he's starting to think about what it could do to him with that beak, and suddenly it turns and sees him. So that was kind of the do or die moment. But luckily for him, the bird decided to fly away, and so he sees its wings come out, and they were so big it had to flap them in a billowing manner to get enough air underneath them to take off at all. And then it moved over toward the road that he was riding on. And when I went up there and interviewed him and measured the road, that asphalt road measured between 20 and 22 feet wide, and he said that its wingtips spread from side to side minimum. And he watched it flying up the road toward where he knew there was a small airport that serviced mostly the private planes that came in, and he thought, "Oh, good, somebody's there is going to have caught it on radar, or they'll have seen it, or something. I'll get some corroboration." And when he inquired, it was completely denied. Nope, saw nothing weird on radar. Nope, we didn't see it. We didn't see it. And yet, I mean, this was over you know several minutes. It was broad daylight, close range, and you know a man in perfect health with good eyesight in the daytime. So the trouble with most large bird sightings is they're up in the air, and you have nothing to compare them to to really get a good idea of their size. And that argument is completely taken away in this case.
 
 [01:05:58] Art Bell:  
-All right. Well, here's a hard one for you, and it's the one that goes to all the Bigfoot guys, and that is, if something this out of our normal frame of reference is seen by somebody, whether it's in the woods or wherever it is, there are some people who say, "Look, take a gun, shoot the thing. We'll get it. We'll dissect it. We'll do all the things that a lot of people hate to think about, and we'll find out what it is and and everything we can about it. And and for that reason, it should be shot. Other people say no, never, never, never would. You know, a lot of people don't want anything to be shot, and
+All right. Well, here's a hard one for you, and it's the one that goes to all the Bigfoot guys, and that is, if something this out of our normal frame of reference is seen by somebody, whether it's in the woods or wherever it is, there are some people who say, "Look, take a gun, shoot the thing. We'll get it. We'll dissect it. We'll do all the things that a lot of people hate to think about, and we'll find out what it is and everything we can about it. And for that reason, it should be shot. Other people say no, never, never, never would. You know, a lot of people don't want anything to be shot, and
 
 [01:06:46] Linda S. Godfrey:  
 Mm-hmm.
@@ -902,13 +902,13 @@ Linda Godfrey is here, and we are talking about creatures. And we've got a lady,
 Yeah, I was going about 65.
 
 [01:32:51] Art Bell:  
-55. Okay, so you were going good and fast. Yeah. And this creature, six feet in size, smacks into the side of your car. That's where we were, and and Linda, that's incredible. And you're telling me, I don't want to say it's normal, but you've had other reports.
+55. Okay, so you were going good and fast. Yeah. And this creature, six feet in size, smacks into the side of your car. That's where we were, and Linda, that's incredible. And you're telling me, I don't want to say it's normal, but you've had other reports.
 
 [01:33:13] Linda S. Godfrey:  
 Yeah, it happens fairly frequently, and you know, it's just inexplicable as to why they would want to take such a chance with themselves. Most wild animals will try and just go across the road and get away from you. There are also those who cross in front of the car, almost as if they're sort of daring it to stop or playing a game with it too.
 
 [01:33:38] Art Bell:  
-All right, caller. Here's a question for you. Comes from the computer, and it's a good one too. There would would have been if it was that heavy. It hit that hard. How much damage to the car was there, and was there any blood or hair on the car?
+All right, caller. Here's a question for you. Comes from the computer, and it's a good one too. There would have been if it was that heavy. It hit that hard. How much damage to the car was there, and was there any blood or hair on the car?
 
 [01:33:55] Caller 4 (Abby):  
 No blood, no hair. I checked for blood because I was afraid that I'd hurt somebody.
@@ -917,7 +917,7 @@ No blood, no hair. I checked for blood because I was afraid that I'd hurt somebo
 Obviously,
 
 [01:34:01] Caller 4 (Abby):  
-No blood at all. And the dent, there's a- you can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't a- wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
+No blood at all. And the dent, there's a- you can see the dent. It's on the driver's side of the car because that's where it smacked into me. And you can definitely see the dent, but it wasn't as big as I thought it was going to be. It was, you know, just a slight- well, it's a. It's a good indentation. You can see it, but it wasn't like serious damage to the car or anything. But you can see where it went.
 
 [01:34:27] Linda S. Godfrey:  
 I have had people send me a package of hair. I just have. I have a package of hair sitting right and a few feet away from me that I just haven't been able to get it identified anywhere. But it was taken off the bumper. It was taken off the bumper of a similar incident.
@@ -959,7 +959,7 @@ Are there legends in Spanish about humans that can become creatures?
 Oh yes, it's a it's something that's like like she said the tribes don't talk about it because it'll come to you. A lot of it is sorcery, they say, but a lot, like I said, I've had a lot of families. I've been interviewing family members about it. Some don't want to talk about it, or they'll tell me it, but they don't want to do it on camera. But I have had some stories on camera telling me about it in Spanish, and it goes pre prehistoric times.
 
 [01:37:10] Linda S. Godfrey:  
-So yeah, it's very, very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another is another term, and it's quite widespread. All right, all over North and South America.
+So yeah, it's very, very widespread. I know another. I think Central American name. I can't remember exactly which country, but it's known as the lobizón is another term, and it's quite widespread. All right, all over North and South America.
 
 [01:37:30] Art Bell:  
 Duncan in New Zealand says, "Art," no, that's a wrong one. Gary in Czechoslovakia, my goodness, he says, "I'm Hopi on my father's side. The spirit world is not paranormal. It is simple reality. It is the norm that, for some reason, modern people simply cannot understand. I've been close to the spirits my whole life. It's just real."
@@ -1142,7 +1142,7 @@ Coming to you at the speed of light in the darkness. This is Midnight in the Des
 Here I am, and Linda Godfrey is my guest. Our landline number, area code 952-225-5278. Skype at MITD five one or internationally MITD five five. And here Linda is a description from somebody in Minnesota of what they claim was a sound of a werewolf. At first, it sounded like a woman coughing, then turned into gagging and transmuted into a dog-like howling and very loud, horrifying howl. Couldn't sleep right for months. From Minnesota.
 
 [01:53:31] Linda S. Godfrey:  
-I've also, I have to say, I've also heard big screams described the same way as that. I have, and I like to ask people if they actually saw the creature making the sound because it's the only way to really relate it to it. And several times when people have actually observed it making the sound, what they've described is more like a variably pitched growl, kind of like the old-fashioned. Remember when everybody had a cappuccino maker and it would kind of be this up and down sound, like rrrrr. octave in between, only really chilling in a much lower and and higher octave. Very scary thing that sounded like nothing I'd ever heard. And I had very unrelated people. This was completely unpublished, and they would make the exact same sound for me. Somewhere I have one recorded. But yeah, it. But yet you don't know if you don't really see the creature, that creature making that sound. Unfortunately, you can't say for sure.
+I've also, I have to say, I've also heard big screams described the same way as that. I have, and I like to ask people if they actually saw the creature making the sound because it's the only way to really relate it to it. And several times when people have actually observed it making the sound, what they've described is more like a variably pitched growl, kind of like the old-fashioned. Remember when everybody had a cappuccino maker and it would kind of be this up and down sound, like rrrrr. octave in between, only really chilling in a much lower and higher octave. Very scary thing that sounded like nothing I'd ever heard. And I had very unrelated people. This was completely unpublished, and they would make the exact same sound for me. Somewhere I have one recorded. But yeah, it. But yet you don't know if you don't really see the creature, that creature making that sound. Unfortunately, you can't say for sure.
 
 [01:54:29] Art Bell:  
 Yeah, you know what? That sound, as described, I don't want to see that creature. Not me.
@@ -1253,7 +1253,7 @@ Yeah, you have. You have. I was on hold on the. The infamous turn down your devi
 Sure.
 
 [01:56:49] Caller 9 (Nathan):  
-I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll make this short, Linda. I was just curious what your what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
+I grew up, Art, and Linda. Hello, too. It's a great show. It's great stuff. I grew up in Bordentown, New Jersey, really old town on the Delaware River, where Joseph Bonaparte, one of the original witnesses to the Jersey Devil, he had an estate there. He also had this weird like cave structure on the river called the Rock Gardens in the town I grew up in. And I'll make this short, Linda. I was just curious what your you know thoughts or theories on the Jersey Devil were, and also one of the questions I had had already been answered about cryptids appearing at the same time as UFO sightings. Some in southeastern PA, I've read about where there's those strange like deer with the bent back legs being seen in conjunction with UFOs, and that's really interesting. But that question obviously already been brought up. And-
 
 [01:57:54] Art Bell:  
 All right, we have this real quick break we have to do. So what we'll do is do it, and we'll come back and we'll talk about the Jersey Devil a little bit. You know, it seems like everybody, or everywhere, I should say, has some kind of devil or monster connected to it.
@@ -1406,7 +1406,7 @@ Yeah.
 Does that come with fries or?
 
 [02:08:48] Caller 11 (James):  
-No, it's the it's the last name of the gentleman that it's a werewolf story.
+No, it's the last name of the gentleman that it's a werewolf story.
 
 [02:08:53] Art Bell:  
 Okay.
@@ -1529,7 +1529,7 @@ Yeah.
 Hide them, possibly eat them. I just wonder what the guests thought about that possibility or theory.
 
 [02:12:09] Linda S. Godfrey:  
-Well, I've heard that suggested before, and there's another thing too concerning the dogman. Now, let's say you've got a dead Bigfoot. You find that lying there, this eight nine foot tall like thing, and you know you've got something really weird. You find a giant dogman of the type that's usually called into me, and you would probably just say, "Wow, that's a really weird, kind of weird looking big dead wolf." You know, you wouldn't think as much of it. I do believe that these things are seen and may be seen, and people don't know what they have. With the Bigfoot, people do believe. I've often heard it said that they think they probably take them and bury them, or just you know remove them. My Native American friends say they go to their world before or as they you know if they are going to expire, that's where they go and do it, and that's why we don't find the bodies from the Bigfoot. I don't know how to prove either one, but I think I think you know if you're going along with the partly physical, partly but fully physical, partly but fully otherworldly creature, well then it makes great sense that they would go to some lengths to remove themselves, and then other people also say, pardon.
+Well, I've heard that suggested before, and there's another thing too concerning the dogman. Now, let's say you've got a dead Bigfoot. You find that lying there, this eight nine foot tall like thing, and you know you've got something really weird. You find a giant dogman of the type that's usually called into me, and you would probably just say, "Wow, that's a really weird, kind of weird looking big dead wolf." You know, you wouldn't think as much of it. I do believe that these things are seen and may be seen, and people don't know what they have. With the Bigfoot, people do believe. I've often heard it said that they think they probably take them and bury them, or just you know remove them. My Native American friends say they go to their world before or as they you know if they are going to expire, that's where they go and do it, and that's why we don't find the bodies from the Bigfoot. I don't know how to prove either one, but I think you know if you're going along with the partly physical, partly but fully physical, partly but fully otherworldly creature, well then it makes great sense that they would go to some lengths to remove themselves, and then other people also say, pardon.
 
 [02:13:22] Caller 12 (AR):  
 I was going to say, from what I saw, it was purely physical. But this thing was definitely physical, but it was as solid as the chair I'm sitting in.
@@ -1589,7 +1589,7 @@ Hey, how you doing, Art?
 Fine.
 
 [02:14:00] Caller 13 (Chris):  
-All right. So this is a weird question. My buddy was in Iraq about 10 years ago, something like that. He always tells a story about he he thinks he saw a werewolf, but this is definitely a female werewolf, right? How he knows this? It sounds gross. I don't know how to describe it in a better way, but he rescues dogs, and some of them aren't neutered. So they that time of the month happens.
+All right. So this is a weird question. My buddy was in Iraq about 10 years ago, something like that. He always tells a story about he thinks he saw a werewolf, but this is definitely a female werewolf, right? How he knows this? It sounds gross. I don't know how to describe it in a better way, but he rescues dogs, and some of them aren't neutered. So they that time of the month happens.
 
 [02:14:26] Art Bell:  
 Right.

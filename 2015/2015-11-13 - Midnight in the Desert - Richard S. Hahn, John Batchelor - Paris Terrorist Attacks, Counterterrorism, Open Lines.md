@@ -38,7 +38,7 @@ Well, exactly, and at this point, there could be outstanding orders for them to 
 If you had to hazard a guess as to who did this, who would it be?
 
 [00:06:14] Richard S. Hahn:  
-Well, ISIS, of course, is is probably number one on the list, only because the motivation factor with jihadi John now, as you said, in pieces. But that doesn't eliminate Al Qaeda. It doesn't eliminate Lashkar-e-Taiba, which is the organization that pulled off the attacks in Mumbai. And I would point out that in Mumbai, we had 10 attackers that also attacked six separate targets, very similar targets in that they're upscale restaurants, hotels, things like that.
+Well, ISIS, of course, is probably number one on the list, only because the motivation factor with jihadi John now, as you said, in pieces. But that doesn't eliminate Al Qaeda. It doesn't eliminate Lashkar-e-Taiba, which is the organization that pulled off the attacks in Mumbai. And I would point out that in Mumbai, we had 10 attackers that also attacked six separate targets, very similar targets in that they're upscale restaurants, hotels, things like that.
 
 [00:06:48] Art Bell:  
 People are actually comparing this to Mumbai, and I suppose in the method of attack, it's a reasonable comparison, right?
@@ -851,7 +851,7 @@ That is you, sir.
 This is Jay in Oak Ridge, Tennessee, home of the Manhattan Project.
 
 [01:27:39] Art Bell:  
-And you have-and you have never never called before.
+And you have never never called before.
 
 [01:27:42] Caller 8 (Jay):  
 No, sir.

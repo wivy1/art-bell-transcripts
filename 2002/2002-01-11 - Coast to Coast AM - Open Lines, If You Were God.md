@@ -774,7 +774,7 @@ Oh, absolutely. You know, I think you're probably right. I mean, it would do tha
 Right. We would be a fighting force of nothing.
 
 [00:48:10] Art Bell:  
-But don't you think that we're not really intended to be all wimp like, and because that's why we eat meat.
+But don't you think that we're not really intended to be all wimp like, and because that's why we eat meat?
 
 [00:48:20] Caller 14:  
 Yeah, because when I stopped eating meat for a while, I really I felt that if someone were to attack me, I wouldn't be able to protect myself. It's really weird. There's an animal instinct into us-a bloodthirst or something. If when we eat meat, it subconsciously programs us to be violent.

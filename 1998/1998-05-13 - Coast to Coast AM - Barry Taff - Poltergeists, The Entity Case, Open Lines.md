@@ -1043,7 +1043,7 @@ Now I don't know how the military defines threat to national security, but if it
 Right.
 
 [01:49:24] Art Bell:  
-Hold on, doctor. We'll be right back. Are you now following me when I say that I'm beginning to conclude, folks, that all of this phenomena is connected, and that when we know why, we might wish that we hadn't found out. This is Coast to Coast AM.
+Hold on, doctor. We'll be right back. Are you now following me when I say that I'm beginning to conclude, folks, that all of this phenomena is connected, and that when we know why, we might wish that we hadn't found out? This is Coast to Coast AM.
 
 [01:51:52] Art Bell:  
 My guest is Doctor Barry Taff, and we're about to enter some pretty heavy territory, folks. So, bear with me.

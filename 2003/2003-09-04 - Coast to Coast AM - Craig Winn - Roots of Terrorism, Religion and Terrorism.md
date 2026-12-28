@@ -887,7 +887,7 @@ No, I didn't. Sorry.
 Okay. Good. All right. So after 9/11 occurred, I'm going to assume that our intelligence agencies understand know the things that you have just explained to us. If they're true, they would certainly be aware of them, having interviewed terrorists themselves. They would understand these perhaps basic what you consider to be basic truths. Therefore, what should our president have said after 9/11 when he gave his speech versus what he did say.
 
 [01:29:19] Craig Winn:  
-Well, had I been in his shoes, what I would have said is that that the prayer request that we discovered in the cars of the men who did this said that they were to scream "Allahu akbar" as they were slitting the stewardesses' throats and forcing their ways into the cabin. "Allahu akbar" means Allah is greatest. So there is obviously a connection here between Allah and the deeds that are being perpetrated. And if I were him, I would have said I do not at this point understand the full consequence of that connection. But obviously, understanding the motivation of those who want to kill us is more important than anything else in my job, and I'm going to find out what it is. And when I find out what it is, even if it's unpopular, I'm going to tell you the truth. And then together, we'll deal with this. That's what he should have said.
+Well, had I been in his shoes, what I would have said is that the prayer request that we discovered in the cars of the men who did this said that they were to scream "Allahu akbar" as they were slitting the stewardesses' throats and forcing their ways into the cabin. "Allahu akbar" means Allah is greatest. So there is obviously a connection here between Allah and the deeds that are being perpetrated. And if I were him, I would have said I do not at this point understand the full consequence of that connection. But obviously, understanding the motivation of those who want to kill us is more important than anything else in my job, and I'm going to find out what it is. And when I find out what it is, even if it's unpopular, I'm going to tell you the truth. And then together, we'll deal with this. That's what he should have said.
 
 [01:30:17] Art Bell:  
 All right,
@@ -1454,7 +1454,7 @@ The reason...
 That's what it is, though.
 
 [02:06:39] Craig Winn:  
-Yes. The reason that that we have not had another Al Qaeda type, what's called an Al Qaeda kind of attack, but a fundamentalist Islamic suicide attack with a yelling "Allahu akbar" and flying planes into buildings. Is it's very difficult for them to maintain the control, the indoctrination over the suicide bomber when they move them to a free society. The reason you see them in Israel all the time, in Pakistan all the time, and in India all the time, and in Indonesia all the time, and in Russia where they have so many Muslims all the time, is they're able to control the environment. They can't control the environment in America.
+Yes. The reason that we have not had another Al Qaeda type, what's called an Al Qaeda kind of attack, but a fundamentalist Islamic suicide attack with a yelling "Allahu akbar" and flying planes into buildings. Is it's very difficult for them to maintain the control, the indoctrination over the suicide bomber when they move them to a free society. The reason you see them in Israel all the time, in Pakistan all the time, and in India all the time, and in Indonesia all the time, and in Russia where they have so many Muslims all the time, is they're able to control the environment. They can't control the environment in America.
 
 [02:07:12] Art Bell:  
 All right.
@@ -2021,7 +2021,7 @@ Okay.
 Proceed with the conversation.
 
 [02:40:20] Caller 13:  
-Oh, all right, all right. I'm just saying that that the Koran, they have a belief in Christ. Christ was a great prophet, and that he will return.
+Oh, all right, all right. I'm just saying that the Koran, they have a belief in Christ. Christ was a great prophet, and that he will return.
 
 [02:40:31] Art Bell:  
 Yes,

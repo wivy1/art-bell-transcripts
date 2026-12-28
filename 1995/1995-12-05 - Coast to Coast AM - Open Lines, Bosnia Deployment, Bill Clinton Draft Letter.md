@@ -1210,7 +1210,7 @@ And my goodness, he must have really had a lot. I mean, this was not a casual th
 Right.
 
 [01:35:08] Caller 18:  
-And I was wondering, how can he even sleep knowing he's going to be sending thousands of young men and women to be slaughtered.
+And I was wondering, how can he even sleep knowing he's going to be sending thousands of young men and women to be slaughtered?
 
 [01:35:18] Art Bell:  
 Well, I think that when you, in essence, sign your soul over, you begin to sleep well at night. Just as I believe Charlie, who calls the show occasionally, sleeps well at night. If you have no conscience, you have nothing to stir you and keep you awake. So you sleep very well. Thank you very much for the call. You sleep very well indeed. It's hard for people with a conscience and with a high sense of ethics and morality to understand even the existence of those without it. It seems impossible, but it is true. And if you listen to that letter from Bill Clinton, you understand that at a very early age, he committed himself to a political life. And in a way, that means you sign your soul over because to be the consummate politician, you have got to be a good liar. Being a good politician means being a good liar. In modern America, it does. Now, it may not have always been that way, but in modern America, you better be a good liar. You've got to be able to-I mean, look people in the face and say things like " Read my lips: No new, no new taxes, and you know, just know that you don't mean it. Sorry, George. West of the Rockies, you're on the air.

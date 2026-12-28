@@ -329,7 +329,7 @@ Okay, then how do you answer the question if time travel is possible? Where are 
 Well, I think the answer is pretty simple. Anyone that advanced, okay, looking back at us would simply find us so uninteresting that they would either leave us alone because we're simply not that intriguing to them, or they would simply spend their time doing something else. If we had a time machine, would we spend all our time going backwards in time to see what a certain dinosaur ate for lunch? The dinosaur may find it very interesting what he ate for lunch, but we, as humans, would say, "Oh, these dinosaurs are so crude, you know, they're so primitive. You know, why should I care what he ate for lunch?" You know, a few tens of millions of years ago. You see,
 
 [00:46:14] Art Bell:  
-You know, Professor Mack at Harvard concentrates on this whole abduction syndrome business, and is it possible that another type one, two, or three may be occasionally plucking us from Earth as we would pluck a fish from water and toss it back in.
+You know, Professor Mack at Harvard concentrates on this whole abduction syndrome business, and is it possible that another type one, two, or three may be occasionally plucking us from Earth as we would pluck a fish from water and toss it back in?
 
 [00:46:33] Michio Kaku:  
 Possibly, however, they're not going to be interested in mating with us or eating us, as in the Twilight Zone episode "To Serve Man," because they're not going to have the same DNA as us. We don't like to eat rocks. We don't eat dirt, and aliens are not going to want to eat us because their proteins cannot absorb our proteins, and they may not even be based on proteins at all.

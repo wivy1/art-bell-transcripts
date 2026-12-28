@@ -149,7 +149,7 @@ What kind of work was he doing?
 His specialty was DNA sequencing analysis as it relates to Ebola, HIV. Now remember the great Spanish flu epidemic of 1918. We had some of our people from Fort Detrick and the military go and dig up some cadavers and recultivate the Spanish flu. 20 million people died. So do you see when it's when I see everybody who's linked to Ebola being basically wasted?
 
 [00:14:38] Art Bell:  
-Now one could imagine a scenario where the terrorist had wheeled around a lot of money, and then let's just imagine for a second they finally got what they wanted from these guys. As just a scenario, of course, what would they do with these guys prior to using this almost doomsday concoction that we're imagining here. Well, they probably would murder these guys because otherwise the trail would go back to them, right?
+Now one could imagine a scenario where the terrorist had wheeled around a lot of money, and then let's just imagine for a second they finally got what they wanted from these guys. As just a scenario, of course, what would they do with these guys prior to using this almost doomsday concoction that we're imagining here? Well, they probably would murder these guys because otherwise the trail would go back to them, right?
 
 [00:15:08] Stephen Quayle:  
 That's one. That's one scenario. Another scenario is these are probably some of the only guys in the world that could come up with any kind of vaccination or antidote. At this point, there is nothing for Ebola.

@@ -35,7 +35,7 @@ Haven't been hearing a thing.
 No, huh?
 
 [00:14:55] Caller 1 (Joe):  
-What kind of crisis was it that all of a sudden they can just turn the crisis off because we have a bigger crisis. If it was a power crisis,
+What kind of crisis was it that all of a sudden they can just turn the crisis off because we have a bigger crisis? If it was a power crisis,
 
 [00:15:02] Art Bell:  
 You know that's an awfully good point. I mean, actually, they're in an Condit. How often do you hear the name Condit now? What a you know how involved?

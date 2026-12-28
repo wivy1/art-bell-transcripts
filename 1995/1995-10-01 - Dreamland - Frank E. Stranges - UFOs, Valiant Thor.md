@@ -866,7 +866,7 @@ Yes. I believe it did happen. I believe there could have been bodies and the bod
 Alright. East of the Rockies, you're on the air with Dr. Stranges. Hi.
 
 [01:06:27] Caller 2 (Frances):  
-Hi, Art. This is Frances, KOM. Did you get my fax. Saturday night fax?
+Hi, Art. This is Frances, KOM. Did you get my fax? Saturday night fax?
 
 [01:06:35] Art Bell:  
 Uh, does this relate to our guest now, miss?

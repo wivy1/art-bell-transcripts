@@ -320,7 +320,7 @@ I appreciate the information, sir. Thank you.
 You're welcome, sir.
 
 [00:31:25] Art Bell:  
-More going on in Baghdad. There you are. Well, as I was saying, you try to believe and grasp some of the reports that that are suggesting things in Iraq are getting better, and I'm sure in some regard they are, services are coming back and the rest of it. But the frequency and severity of the attacks on Americans and American interests and the new Iraqi government is pretty fierce, to be sure. So we've really got ourselves into something in Iraq, and one has to wonder what the exit strategy is going to be, and whether that was considered prior to our entry. I know certainly the reasons for the entry into the Iraqi war are somewhat at question, there are a number of reports indicating the intelligence used was less than convincing and single sourced when it should have been multi sourced. First-time caller line, you're on the air. Hello. Hello.
+More going on in Baghdad. There you are. Well, as I was saying, you try to believe and grasp some of the reports that are suggesting things in Iraq are getting better, and I'm sure in some regard they are, services are coming back and the rest of it. But the frequency and severity of the attacks on Americans and American interests and the new Iraqi government is pretty fierce, to be sure. So we've really got ourselves into something in Iraq, and one has to wonder what the exit strategy is going to be, and whether that was considered prior to our entry. I know certainly the reasons for the entry into the Iraqi war are somewhat at question, there are a number of reports indicating the intelligence used was less than convincing and single sourced when it should have been multi sourced. First-time caller line, you're on the air. Hello. Hello.
 
 [00:32:29] Caller 5:  
 Hello.
@@ -1247,7 +1247,7 @@ And you were there.
 I was there. It was it in a matter of minutes.
 
 [01:35:11] Art Bell:  
-And then how did these Marines manifest themselves to you. I mean, were they just standing there? Were they in what kind of setting? What
+And then how did these Marines manifest themselves to you? I mean, were they just standing there? Were they in what kind of setting? What
 
 [01:35:21] Caller 9 (Jimmy):  
 It was back to the same place where it happened. It the eye movement took me back to the place that it happened. I was right there, and the Marines told me that there was nothing that I could do. Stop feeling sorry because there was nothing that I could have done. It was an error. Someone gave the wrong coordination, and when the moment that they said that, relief came on me, and I have been able to deal with this a lot better than I that I had before.

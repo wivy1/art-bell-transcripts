@@ -1846,7 +1846,7 @@ I'd like to first. I'd like to tell you that I love your show.
 Thank you.
 
 [02:26:49] Caller 9:  
-And I watch it every. I listen to it every night. I can. All right. Anyways, the question I have is, why would the Bible written thousands of years ago, be associated with this sort of new age topic of aliens or interdimensional beings. I mean, to me, these subjects aren't related. I mean, it's kind of far fetched. Every time you open your mind, you have to close the door.
+And I watch it every. I listen to it every night. I can. All right. Anyways, the question I have is, why would the Bible written thousands of years ago, be associated with this sort of new age topic of aliens or interdimensional beings? I mean, to me, these subjects aren't related. I mean, it's kind of far fetched. Every time you open your mind, you have to close the door.
 
 [02:27:10] Art Bell:  
 All right. Well, it's a reasonable question, actually. There obviously is very much a fundamentalist. She's saying, in essence, look, come on, God is God, the Bible is the Bible, it is the Word. How are you guys mixing this up with aliens?

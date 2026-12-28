@@ -1891,7 +1891,7 @@ I have a little starter antenna kit hooked up. even the radio outside to see if 
 
 Would you give me the number to your BBS? Yes, it is area code 702-727-7091, 7091.
 
-Were you a DJ in Okinawa around '69 through '72 on KSBK. Yes, Mark, I was. You bet I was. I was there for several years. Lived as a civilian there, almost as a Japanese person, actually, for years and years and years. And did a radio show on the only commercial broadcast station in the Far East, and that was indeed KSBK.
+Were you a DJ in Okinawa around '69 through '72 on KSBK? Yes, Mark, I was. You bet I was. I was there for several years. Lived as a civilian there, almost as a Japanese person, actually, for years and years and years. And did a radio show on the only commercial broadcast station in the Far East, and that was indeed KSBK.
 
 And on the wild card line, you're on the air. Hello.
 

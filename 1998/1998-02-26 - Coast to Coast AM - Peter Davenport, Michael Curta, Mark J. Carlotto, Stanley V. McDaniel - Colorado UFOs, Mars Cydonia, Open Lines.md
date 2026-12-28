@@ -254,7 +254,7 @@ No, they didn't provide that. In fact, we took two calls, Art, and whereas we st
 Yeah, Loveland is, and Parker is the very southeast edge of the Denver Metro area.
 
 [00:24:02] Peter Davenport:  
-Okay, but in addition to that, Art, we took a call from one of your listeners out in Tennessee who called here at the UFO Reporting Center a second time. He and I had chatted about a week or week and a half ago, and he said, "Peter, I'm calling to let you know that what I saw over Tennessee about 10 days ago sounds very similar to what is being reported over the program tonight, Art. So it may not be limited or restricted to Colorado. This gentleman is a private investigator, former military. He sounds very, very serious-minded, very eloquent. He's a private investigator out there, so he's probably a very good observer.
+Okay, but in addition to that, Art, we took a call from one of your listeners out in Tennessee who called here at the UFO Reporting Center a second time. He and I had chatted about a week or week and a half ago, and he said, "Peter, I'm calling to let you know that what I saw over Tennessee about 10 days ago sounds very similar to what is being reported over the program tonight," Art. So it may not be limited or restricted to Colorado. This gentleman is a private investigator, former military. He sounds very, very serious-minded, very eloquent. He's a private investigator out there, so he's probably a very good observer.
 
 [00:24:46] Art Bell:  
 Okay, do either one of you want to hazard a guess as to what we're going through right now?
@@ -554,7 +554,7 @@ Yes.
 In your 200-page, well-footnoted document regarding NASA's repeated 20-year failures, viz. Cydonia, titled the McDaniel Report, you continually question NASA's incredible series of coincidences that always seem to stymie confirmation of what might be at Cydonia. Therefore, it is somewhat curious that just prior to the first actual opportunity with a living, breathing spacecraft and camera in Mars orbit-that you suddenly are willing to accept what seems to be to some the most inane coincidence of all-that the camera, for technical reasons, must be turned off now, particularly disturbing in light of Dr. Webb's apparent mystified reaction to Malin's announcement.
 
 [00:54:21] Stanley V. McDaniel:  
-Well, actually, it wasn't anything sudden. When we heard about the camera turn-off plan back a couple of weeks ago, I guess it was that Malin put it on his page. All the scientists I work with on this were very disturbed, and of course we immediately thought, "Uh-oh, this is it. You know, they're going to turn it off. I think Vince DiPietro was extremely upset, and he was, yes, yes. However, we bided our time, waiting to get the details, and lots of people called me and others saying, should we demonstrate? Should we do this or that?
+Well, actually, it wasn't anything sudden. When we heard about the camera turn-off plan back a couple of weeks ago, I guess it was that Malin put it on his page. All the scientists I work with on this were very disturbed, and of course we immediately thought, "Uh-oh, this is it. You know, they're going to turn it off." I think Vince DiPietro was extremely upset, and he was, yes, yes. However, we bided our time, waiting to get the details, and lots of people called me and others saying, should we demonstrate? Should we do this or that?
 
 [00:55:04] Art Bell:  
 Right.

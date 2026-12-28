@@ -856,7 +856,7 @@ You know, I had a fellow who said he went to a book signing by Jimmy Carter, and
 What we understand is they revealed the truth to Carter, and it was of a nature that he just felt he couldn't pass it along to the rest of us.
 
 [01:15:46] Art Bell:  
-Can you imagine in your mind what they could have told him that would have been so incredible, that Jimmy Carter, who whatever else he was, was an honest guy, put that kind of silence across him. What could they have told him that would have been so serious, Kevin?
+Can you imagine in your mind what they could have told him that would have been so incredible, that Jimmy Carter, who whatever else he was, was an honest guy, put that kind of silence across him? What could they have told him that would have been so serious, Kevin?
 
 [01:16:04] Kevin Randle:  
 It's kind of like the question of what is so incredible about the Roswell case they can't tell us about, or what happened there.

@@ -281,7 +281,7 @@ We were, well, we were in the Bermuda Triangle. Actually, we were in the Souther
 Of what you saw
 
 [00:34:34] Caller 5 (Jim):  
-That UFO that I saw. Yeah, it's very similar. I just got a message on the computer from my friend Brandon. Says, "Go, Jim. He's listening to us too.
+That UFO that I saw. Yeah, it's very similar. I just got a message on the computer from my friend Brandon. Says, "Go, Jim." He's listening to us too.
 
 [00:34:44] Art Bell:  
 I see.

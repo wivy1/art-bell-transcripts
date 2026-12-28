@@ -938,7 +938,7 @@ Right.
 And what you do is the top of this. Remember, the laboratory is moving in space, as you pointed out. The thing is, is that the top of the slinky is going to adjust itself and be with the laboratory wherever it is in the universe. So that the so that at some later time, the top of the slinky is way over here. And what you have to do is you, in other words, to get back to the past, you are actually going to have to spiral back along the loops of the slinky, and you can go back to any point, and you'll be where the Earth was at that point, all the way back up to when you turn the device on.
 
 [01:57:40] Caller 5 (Michelle):  
-Right. But what if you were to actually physically move the device to another place. I guess is the question. Would it have to be stationary in one place?
+Right. But what if you were to actually physically move the device to another place? I guess is the question. Would it have to be stationary in one place?
 
 [01:57:48] Ronald L. Mallett:  
 Wherever the device is, it's going to be where the slink. I mean, in other words, the loops are going to be adjusted to wherever you move the device. It doesn't matter.

@@ -1792,7 +1792,7 @@ You mean like from God? Is that what you mean?
 Yeah, from God. In my case, and the case, you know, Judeo-Christian, yeah.
 
 [01:16:27] Art Bell:  
-How do you imagine this occurring? I mean, do you imagine that, like it'd just be a clear day, and the voice will come down from the sky. It's God. Something like that, or I mean, come on now, what?
+How do you imagine this occurring? I mean, do you imagine that, like it'd just be a clear day, and the voice will come down from the sky? It's God. Something like that, or I mean, come on now, what?
 
 [01:16:41] Caller 27 (Kristen):  
 It's I'm not exactly sure how that would happen. To be honest with you, it's the feeling I get. Well, he could take over

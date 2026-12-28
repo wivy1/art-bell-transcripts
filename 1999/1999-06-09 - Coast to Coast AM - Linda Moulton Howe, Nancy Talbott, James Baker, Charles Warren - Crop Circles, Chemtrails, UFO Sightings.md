@@ -1531,7 +1531,7 @@ And that is a known effect from microwave frequencies.
 Yeah, but that's a lot of microwave, Linda.
 
 [01:54:37] Linda Moulton Howe:  
-Well, that is - that poses: what was the frequency and the exposure, and what would have caused an intense brightening of the sky.
+Well, that is - that poses: what was the frequency and the exposure, and what would have caused an intense brightening of the sky?
 
 [01:54:48] Art Bell:  
 Right.

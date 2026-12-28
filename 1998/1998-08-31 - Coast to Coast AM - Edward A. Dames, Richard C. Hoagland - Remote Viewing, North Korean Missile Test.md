@@ -1193,7 +1193,7 @@ All right. So if the listener now wants to learn to remote view and wants the ta
 Yes, they're all out. In fact, there's another one. There's not a teaching module, but the company has produced a tape called The Impossible Challenge, which is a video background of PSI TECH's history, and that was also produced. That was directed by William Gazecki, the Oscar nominee, guy who did Waco.
 
 [01:23:17] Art Bell:  
-Yeah, I've seen a lot of news reports on PSI TECH documenting things that you have done. In fact, what was the one that I watched Ed recently that the reporter who covered it was totally mind blown.
+Yeah, I've seen a lot of news reports on PSI TECH documenting things that you have done. In fact, what was the one that I watched Ed recently that the reporter who covered it was totally mind blown?
 
 [01:23:34] Ed Dames:  
 She was astounded.

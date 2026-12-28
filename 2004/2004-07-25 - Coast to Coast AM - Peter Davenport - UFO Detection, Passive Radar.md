@@ -179,7 +179,7 @@ And the trouble with that scheme is that the people that I've asked recently hav
 Oh, okay. But anyway, this is what he was working on. So, but anyway, I just wanted to make the comment that possibly, if there was a civilization far out in another galaxy and they were trying to communicate with us, their system of communication might be even faster than that.
 
 [00:31:01] Art Bell:  
-Well, it might be perhaps the speed of thought. Now, if the speed of gravity is equal to that of the speed of light, then we don't yet know of anything that that travels faster than the speed of light. Required, obviously, to make any serious trips, right? But perhaps the speed of thought, whatever that may be, and there is every indication it may exceed the speed of light. If in fact there is a speed to thought at all, other than inside your own cranium. West of the Rockies, you're on the air. Hello.
+Well, it might be perhaps the speed of thought. Now, if the speed of gravity is equal to that of the speed of light, then we don't yet know of anything that travels faster than the speed of light. Required, obviously, to make any serious trips, right? But perhaps the speed of thought, whatever that may be, and there is every indication it may exceed the speed of light. If in fact there is a speed to thought at all, other than inside your own cranium. West of the Rockies, you're on the air. Hello.
 
 [00:31:35] Caller 4 (Mark):  
 Hi, this is Mark from Victoria, British Columbia, Canada.

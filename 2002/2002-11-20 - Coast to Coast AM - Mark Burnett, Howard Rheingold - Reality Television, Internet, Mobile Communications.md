@@ -227,7 +227,7 @@ Very close. In Borneo, the one you mentioned, somebody failed to, you know, pay 
 I've heard it's on the way.
 
 [00:20:30] Mark Burnett:  
-Yes, and during that, a number of people have been in hospital with various tropical diseases following that that race. I mean, it's after Borneo race. I think we had 300 people hospitalised with a form of leptospirosis, which is a jungle disease that comes out of some interaction with animal faeces in water.
+Yes, and during that, a number of people have been in hospital with various tropical diseases following that race. I mean, it's after Borneo race. I think we had 300 people hospitalised with a form of leptospirosis, which is a jungle disease that comes out of some interaction with animal faeces in water.
 
 [00:20:54] Art Bell:  
 All right, hold it right there for a sec, Mark. We're at the half of the hour. From T-shirts to Survivor to Eco-Challenge. My guest is Mark Burnett. I'm Art Bell.

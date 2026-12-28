@@ -43,7 +43,7 @@ Good question.
 We have information which we will impart next week.
 
 [00:04:02] Art Bell:  
-All right. Well, now there's also, without going into a long thing about it, there's the possibility of life is increased, is it not, by the probability of volcanic venting underwater.
+All right. Well, now there's also, without going into a long thing about it, there's the possibility of life is increased, is it not, by the probability of volcanic venting underwater?
 
 [00:04:18] Richard C. Hoagland:  
 Well, this is something I pointed out, you know, 17 years ago that because of all the conditions of Europa, living there in this incredible tidal action of Jupiter. if Io, which we saw in '79 from the Voyager images, has this incredible volcanic activity, literally turning that little moon inside out, it's also about the size of our moon, about 2,000 miles across. Then I reasoned then, and the data now supports the idea that there is internal heating due to tidal energy stolen from Jupiter inside Europa, which could fuel undersea volcanoes and could provide the oases, the nexes for some kind of evolutionary process, up to and including microbes. And I believe stunning things far beyond microbes. But of course, NASA was 17 years behind us back then, and they're about 17 years behind us now. They were just dealing with possibilities of microbes tonight, and frankly, because of hyperdimensional physics, which we have seen played out in the heavens, allow the sun. I think that the evolution on Europa is much more exciting, and in fact, that's the quiet behind the scenes reason for this flat all out push now to send missions to Europa. Huntress was talking about less than two years.

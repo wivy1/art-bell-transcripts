@@ -1342,7 +1342,7 @@ And Dr. Malin, who is the principal investigator on the camera, has consistently
 Yes.
 
 [01:28:26] Richard C. Hoagland:  
-This meeting in November basically claimed to have repudiated Doctor Malin's position. Carl Pilcher said to these four or five people, "We don't agree with Doctor Malin. We, in fact, intend to follow you, Doctor McDaniel's prescription, and we're going to take photographs of Cydonia on every opportunity. We're going to publicize this. We're going to put them on the web, basically live, and we're going to do everything that you have wanted us to do. And of course, you can imagine these guys jumping up and down.
+This meeting in November basically claimed to have repudiated Doctor Malin's position. Carl Pilcher said to these four or five people, "We don't agree with Doctor Malin. We, in fact, intend to follow you, Doctor McDaniel's prescription, and we're going to take photographs of Cydonia on every opportunity. We're going to publicize this. We're going to put them on the web, basically live, and we're going to do everything that you have wanted us to do." And of course, you can imagine these guys jumping up and down.
 
 [01:28:58] Art Bell:  
 Of course.
@@ -1366,13 +1366,13 @@ In one orbit, a one forty-five hour orbit. It had doubled in density and doubled
 Correct?
 
 [01:31:01] Richard C. Hoagland:  
-The two NASA engineers working for Lockheed who, back in 1979, rediscovered in the files at Goddard the face photograph and began their own independent work. And I cite voluminously their work in The Monuments of Mars, which is my chronicle of all of this activity going back to the very beginning. DiPietro is in the meeting. Carl Pilcher apparently turns to DiPietro and he says, "Vince, he said, by the way, he says, if these new photographs, which we're going to begin in March, confirm what is there, you will get the credit for the discovery.
+The two NASA engineers working for Lockheed who, back in 1979, rediscovered in the files at Goddard the face photograph and began their own independent work. And I cite voluminously their work in The Monuments of Mars, which is my chronicle of all of this activity going back to the very beginning. DiPietro is in the meeting. Carl Pilcher apparently turns to DiPietro and he says, "Vince, he said, by the way, he says, if these new photographs, which we're going to begin in March, confirm what is there, you will get the credit for the discovery."
 
 [01:31:38] Art Bell:  
 Really?
 
 [01:31:39] Richard C. Hoagland:  
-Now, this piece of information to me has an interesting ring to it, because for one thing, it's incredibly politic. The actual discoverer of the face on Mars is a scientist and astronomer named Tobias Owen. Remember, if you read in Monuments, it was Toby Owen who was poring through the, in essence, Polaroids from Viking back in that summer of 1976, who found the face on Mars on the floor in the photographs that they were trying to mosaic, and who on that Sunday afternoon exclaimed to Gerry Soffen, "Oh my God, look at this!
+Now, this piece of information to me has an interesting ring to it, because for one thing, it's incredibly politic. The actual discoverer of the face on Mars is a scientist and astronomer named Tobias Owen. Remember, if you read in Monuments, it was Toby Owen who was poring through the, in essence, Polaroids from Viking back in that summer of 1976, who found the face on Mars on the floor in the photographs that they were trying to mosaic, and who on that Sunday afternoon exclaimed to Gerry Soffen, "Oh my God, look at this!"
 
 [01:32:16] Art Bell:  
 Sure.

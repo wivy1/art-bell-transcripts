@@ -330,7 +330,7 @@ It'll help you find other human beings to communicate with if you're cut off. It
 Where will you be when- when it hits the fan, Ed?
 
 [00:31:43] Edward A. Dames:  
-I don't know. I will probably be in Eastern Europe because of personal reasons, but I'll want to be, in any case, next to the people I love. And my- I, I've considered strongly Whitefish, Montana, because I know that's- as, as I've mentioned before on your show, that's-
+I don't know. I will probably be in Eastern Europe because of personal reasons, but I'll want to be, in any case, next to the people I love. And my- I've considered strongly Whitefish, Montana, because I know that's- as, as I've mentioned before on your show, that's-
 
 [00:31:59] Art Bell:  
 Yes.

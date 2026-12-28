@@ -640,7 +640,7 @@ And one of the points he was making, I actually traveled to Bigelow Aerospace in
 He's got a point. In fact, I would. There's a physicist at Columbia named Michio Kaku who would take it one step further, who thinks that we need to actually find a different universe.
 
 [00:53:02] Art Bell:  
-That's right. I know Michio very well. He says, - well, in fact, let's run some of that by you. I'm sure then you've heard his theory about Type One, Type Zero, One, Two, and Three, and so forth.
+That's right. I know Michio very well. He says - well, in fact, let's run some of that by you. I'm sure then you've heard his theory about Type One, Type Zero, One, Two, and Three, and so forth.
 
 [00:53:15] Jennifer Ouellette:  
 Yes, yes, I have.
@@ -892,7 +892,7 @@ That's right.
 Just not, it's impossible for us to conceive of that because our universe is us. I mean, the world does revolve around us in the respect in terms of our own psyche.
 
 [01:09:33] Art Bell:  
-Okay, is there nothing in your science background that says, well, maybe consciousness, which we don't certainly we don't fully understand yet, is a bunch of electrons racing around doing their job, and maybe at the moment of physical death, there is some sort of continuation. It's possible.
+Okay, is there nothing in your science background that says, well, maybe consciousness, which we don't certainly we don't fully understand yet, is a bunch of electrons racing around doing their job, and maybe at the moment of physical death, there is some sort of continuation? It's possible.
 
 [01:09:58] Jennifer Ouellette:  
 It is, you know, because I mean, if we accept that you know matter is neither created or destroyed, you know, our bodies may die, but something must continue, and I think that's kind of the root at the idea of you know the soul or whatever. I mean, people just have this; it's just impossible for them to conceive of the fact that that animating force doesn't go somewhere. But you're right. I mean, we don't know the first thing about consciousness, really.

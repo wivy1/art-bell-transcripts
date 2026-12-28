@@ -3581,7 +3581,7 @@ Boy, I- that- I mean, that's absolutely an excellent story, sir. I appreciate it
 Well, I appreciate it. You have a good day.
 
 [03:19:05] Art Bell:  
-Yeah, take care. That's cool. What would you do if you were going down the road, you know, a deserted road, a right-hand turn that you hadn't meant to take, and as you passed other automobiles, things and scenery began to change a little bit. The cars began to get older and older. I'm sure you would notice the occupants would be staring back at you because they would have never seen a car like you were driving, right? Older and older, and finally, you pass somebody in a horse and buggy. What would you have done? Wildcard line, you're on the air. Hello.
+Yeah, take care. That's cool. What would you do if you were going down the road, you know, a deserted road, a right-hand turn that you hadn't meant to take, and as you passed other automobiles, things and scenery began to change a little bit? The cars began to get older and older. I'm sure you would notice the occupants would be staring back at you because they would have never seen a car like you were driving, right? Older and older, and finally, you pass somebody in a horse and buggy. What would you have done? Wildcard line, you're on the air. Hello.
 
 [03:19:39] Caller 19:  
 Hello, Art?

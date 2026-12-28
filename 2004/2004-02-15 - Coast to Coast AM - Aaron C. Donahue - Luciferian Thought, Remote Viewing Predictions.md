@@ -173,7 +173,7 @@ You know, I'm not worried.
 Okay.
 
 [00:27:22] Art Bell:  
-That's all I can tell you. I mean, I'm not worried. Are Are you?
+That's all I can tell you. I mean, I'm not worried. Are you?
 
 [00:27:28] Caller 3:  
 From what I've read about it, yeah.
@@ -938,7 +938,7 @@ This was remote viewed, and this was. I grew up as as an occult. As someone who'
 You had a very difficult childhood, didn't you?
 
 [01:14:43] Aaron C. Donahue:  
-Yes, yes, and I love my parents. They're wonderful. They did the best they could. I was basically born in a garbage can, left for dead. Not by them, but I didn't fit in with other kids. I'm a synesthete, and you know, you grow up assuming that everyone else is like you are. They're psychic, and you know they they can they can know when someone's going to die and so on. And
+Yes, yes, and I love my parents. They're wonderful. They did the best they could. I was basically born in a garbage can, left for dead. Not by them, but I didn't fit in with other kids. I'm a synesthete, and you know, you grow up assuming that everyone else is like you are. They're psychic, and you know they can know when someone's going to die and so on. And
 
 [01:15:08] Art Bell:  
 Yes, that would be natural if you had a natural psychic ability. Until you learned otherwise, you would certainly think it was normal, wouldn't you?
@@ -1442,7 +1442,7 @@ So what have they done?
 What have they done for us lately?
 
 [02:04:16] Aaron C. Donahue:  
-Zero. They they're they're completing their mission to turn man against man. They're completing their mission to make us extinct. Now, why would they do that? Because within us is the divinity of the one they've turned against, Lucifer. A war in heaven over us. We have that divinity within us. That DNA change is something that those angels don't want to evolve. Do you know what our purpose was as man? When you remote view this, it's fascinating.
+Zero. They're completing their mission to turn man against man. They're completing their mission to make us extinct. Now, why would they do that? Because within us is the divinity of the one they've turned against, Lucifer. A war in heaven over us. We have that divinity within us. That DNA change is something that those angels don't want to evolve. Do you know what our purpose was as man? When you remote view this, it's fascinating.
 
 [02:04:42] Art Bell:  
 What?
@@ -1472,7 +1472,7 @@ Because I can't stand watching our planet die, I get my energy with the Earth. I
 So you're saying you feel a duty to humanity?
 
 [02:07:07] Aaron C. Donahue:  
-I look at our children and I love our children, and I can't allow the angelic influences to destroy their future. And I I spiritually I have eyes and I can see the influence, and I can see how man has been programmed to confuse himself. He does not know what he should know. He is spiritually ignorant. I'm spiritually ignorant, but not to that extent. I look at things not just teleologically, but deontologically. I look at, I look at both the big picture and small picture, and I combine the two. And when I look at the big picture, I see what the angel, what the angelic influence has done to the planet. Right now, we are more Christians on the planet than we've ever had ever. There are more Muslims than ever before. People are profoundly religious today, from religions to four great religions, which are all influenced by angels outside of our awareness. When a Christian says, "Jesus, come into my heart," I accept you, and you give your your yourself to Jesus.
+I look at our children and I love our children, and I can't allow the angelic influences to destroy their future. And I I spiritually I have eyes and I can see the influence, and I can see how man has been programmed to confuse himself. He does not know what he should know. He is spiritually ignorant. I'm spiritually ignorant, but not to that extent. I look at things not just teleologically, but deontologically. I look at, I look at both the big picture and small picture, and I combine the two. And when I look at the big picture, I see what the angel, what the angelic influence has done to the planet. Right now, we are more Christians on the planet than we've ever had ever. There are more Muslims than ever before. People are profoundly religious today, from religions to four great religions, which are all influenced by angels outside of our awareness. When a Christian says, "Jesus, come into my heart," I accept you, and you give yourself to Jesus.
 
 [02:08:09] Art Bell:  
 Yes.
@@ -2219,7 +2219,7 @@ Hi.
 I'm wondering if Aaron has looked at the possibility that sometime in the far distant future, human brains will be basically plugged into computers, and that's why he can't get beyond about 2700.
 
 [02:45:03] Art Bell:  
-All right, it's an interesting question. Certainly, you were headed that way, or you thought technology was Aaron.
+All right, it's an interesting question. Certainly, you were headed that way, or you thought technology was, Aaron.
 
 [02:45:09] Aaron C. Donahue:  
 Yes, because our Earth is dying. People are frantic, and so they transfer their consciousness. They give up their bodies at a certain point in the future, and they transfer their consciousness into a computer matrix because it becomes uncomfortable to survive and live on a dying planet. And so they willingly give up their bodies and they transfer their consciousness into this matrix. But the matrix is-it's got a flaw. I don't know what that flaw is, and I think it's because we had to put together the program so quickly, and some of the hardware is flawed as well, and it's a nightmare for anyone who's caught in it. And when you make contact with any of the humans in it that were once human, they're begging to die. They want to warn you right now: don't go into the machine. Don't become a ghost in that matrix. Stay out of it.
@@ -2357,7 +2357,7 @@ I bet you do get some email.
 Yeah, I do.
 
 [02:49:54] Art Bell:  
-All right, listen, we're almost out of time, Aaron. Do you want to go ahead and give people your website because even though the link is there, it's not eternal. So
+All right, listen, we're almost out of time, Aaron. Do you want to go ahead and give people your website because even though the link is there, it's not eternal? So
 
 [02:50:05] Aaron C. Donahue:  
 Okay, this would be `ummo.cc`.

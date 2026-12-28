@@ -1519,7 +1519,7 @@ Sure.
 Very quickly.
 
 [01:45:04] Caller 14:  
-Do you recall back in the '50s and into the '60s, there was the Air Force had an operation called Operation Blue Book. It was supposedly the big government collection of data on UFOs.
+Do you recall back in the '50s and into the '60s, there was the Air Force had an operation called Operation Blue Book? It was supposedly the big government collection of data on UFOs.
 
 [01:45:16] Budd Hopkins:  
 Yeah. It was called Project Blue Book, and it was very little actually. It was billed as big, but it was little.

@@ -1489,7 +1489,7 @@ Quick question for Graham. I love traveling, and I love old temple complexes. I'
 Have you been to Borobudur in Java?
 
 [02:50:54] Caller 7 (Pete):  
-Java is amazing. Do you recommend any other places in Asia, especially that are you know powerful. The energy. I really like the energy field. The thing you feel in your chest, like you're somewhere special.
+Java is amazing. Do you recommend any other places in Asia, especially that are you know powerful? The energy. I really like the energy field. The thing you feel in your chest, like you're somewhere special.
 
 [02:51:08] Graham Hancock:  
 Yeah. One-word answer. Angkor in Cambodia.

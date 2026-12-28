@@ -2819,7 +2819,7 @@ Now you're a psychiatrist, right?
 Psychologist.
 
 [03:01:57] Art Bell:  
-Well, psychologist. If you were to lay this story out for a colleague, what do you think they would say when you get to the part where the glasses had actually disappeared because you dumped it out.
+Well, psychologist. If you were to lay this story out for a colleague, what do you think they would say when you get to the part where the glasses had actually disappeared because you dumped it out?
 
 [03:02:16] Tricia McGill:  
 Yeah.

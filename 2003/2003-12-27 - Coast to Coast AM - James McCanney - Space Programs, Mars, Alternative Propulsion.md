@@ -1157,7 +1157,7 @@ Is there actually any way to demonstrate or even project how much power might be
 Well, there are very good examples, and for example, cyclonic storms like hurricanes. Of course, I've done a lot of weather work, and I've done shows with you on my weather work, which show that hurricanes, cyclonic storms, are actually powered by this same power source. If you simply calculate the amount of energy in a hurricane, there's no way that the Earth's solar energy allotment from visible light coming in is sufficient to give you the amount of energy in that hurricane.
 
 [01:32:04] Art Bell:  
-Isn't there almost every reason to believe that hurricanes and, I guess, the Pacific side-we call them something else-but but they're really here to cool our atmosphere. They provide a cooling effect, a control, a thermostat-like effect for the atmosphere.
+Isn't there almost every reason to believe that hurricanes and, I guess, the Pacific side-we call them something else-but but they're really here to cool our atmosphere? They provide a cooling effect, a control, a thermostat-like effect for the atmosphere.
 
 [01:32:24] James McCanney:  
 Well, they do, but the point is they're driven by the same power source that we're talking about here. They're driven from the ionospheric power source, and the thing I always point out is this energy is coming down to the surface of the Earth all the time.

@@ -92,7 +92,7 @@ I know something else is going on. There's no question about it. Right now, the 
 They don't. And another thing they're keeping rather low key is particularly those earlier cases in Florida, where the people started the medication on the Cipro, and the toxic shock syndrome. Many of them have gone into, and repetitive convulsions and ambulance visits to the new office site.
 
 [00:19:47] Art Bell:  
-Mm-hmm. Well, I agree with you. There is a lot right now that we don't know about. Either they don't know, or they're not telling us, or perhaps a combination of both. It's hard to know. But the way this is developing is all wrong. The facts and the way it is developing do not add up at all. How could all of these postal workers have been infected in the way they have. If there were sealed letters, I you know I just don't buy that at all. Not at all. East of the Rockies, you're on the air.
+Mm-hmm. Well, I agree with you. There is a lot right now that we don't know about. Either they don't know, or they're not telling us, or perhaps a combination of both. It's hard to know. But the way this is developing is all wrong. The facts and the way it is developing do not add up at all. How could all of these postal workers have been infected in the way they have? If there were sealed letters, I you know I just don't buy that at all. Not at all. East of the Rockies, you're on the air.
 
 [00:20:28] Caller 3 (Mark):  
 Hello. Hello. Hi, this is Mark in KCMO 710 country.

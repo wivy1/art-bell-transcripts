@@ -1874,7 +1874,7 @@ Yes.
 Say the matter turns into energy, which then turns into the light body with consciousness, right? And then the light body with consciousness could endure the speed of light through the wormhole.
 
 [02:50:18] Art Bell:  
-Right. All right. Well, let's boil all this down to a well. I guess a broader question, and that is, Professor, isn't it possible with the directions that we're moving that one day science will, in effect, meet religion in some way, in the sense that we are, of course, energy. We have energy, and that energy does not, of course, cease to exist. It continues in some form or another, in some way or another. And is it not plausible that there's some sort of conscious continuance?
+Right. All right. Well, let's boil all this down to a well. I guess a broader question, and that is, Professor, isn't it possible with the directions that we're moving that one day science will, in effect, meet religion in some way, in the sense that we are, of course, energy? We have energy, and that energy does not, of course, cease to exist. It continues in some form or another, in some way or another. And is it not plausible that there's some sort of conscious continuance?
 
 [02:50:58] Lawrence M. Krauss:  
 Well, it's

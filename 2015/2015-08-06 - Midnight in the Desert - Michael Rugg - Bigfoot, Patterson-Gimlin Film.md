@@ -208,7 +208,7 @@ Bugs, yes, he shot two. I had the map. It got lost in a move, and forever lost. 
 That never was resolved.
 
 [00:22:04] Art Bell:  
-Well, he was afraid. He was afraid, Mike, that that he murdered a couple of people.
+Well, he was afraid. He was afraid, Mike, that he murdered a couple of people.
 
 [00:22:13] Michael Rugg:  
 All right. Huh. Yeah. Yeah, that's the common reason why.
@@ -2078,7 +2078,7 @@ If Mike is saying he talked to a Hollywood special effects guy who told him ther
 Yes.
 
 [02:26:18] Caller 18 (Duke):  
-How does he compare that to 30 years later in 1990 when the technology was much further along, when you had people saying not only can you not make that suit or that special effect, you can't even fake the film. And you and I both know that that has at least the alien stuff, the alien autopsy stuff has all been shown to be you know it was all fake.
+How does he compare that to 30 years later in 1990 when the technology was much further along, when you had people saying not only can you not make that suit or that special effect, you can't even fake the film? And you and I both know that that has at least the alien stuff, the alien autopsy stuff has all been shown to be you know it was all fake.
 
 [02:26:43] Michael Rugg:  
 Well, in the first place, you're talking about alien autopsy movies, and I'm talking about the Patterson-Gimlin film. So I really can't speak to the alien thing. I never believed that. You know that's beside the point.

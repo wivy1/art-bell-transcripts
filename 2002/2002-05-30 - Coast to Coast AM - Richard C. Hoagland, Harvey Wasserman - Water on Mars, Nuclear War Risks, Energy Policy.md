@@ -320,7 +320,7 @@ Well, the mainstream press, some of whom we have been quietly polling to see wha
 Yes,
 
 [00:17:07] Richard C. Hoagland:  
-Have bought the NASA story that because of the leaks, they didn't have to put any more data out. End of discussion. I mean, we don't have people who think anymore. They really are not thinking. Can you imagine if Rumsfeld or someone on the 9/11 problem or the FBI story of yesterday were to pull the same stunt, the the how the press would be all over them and accusing them of cover-up.
+Have bought the NASA story that because of the leaks, they didn't have to put any more data out. End of discussion. I mean, we don't have people who think anymore. They really are not thinking. Can you imagine if Rumsfeld or someone on the 9/11 problem or the FBI story of yesterday were to pull the same stunt, the the how the press would be all over them and accusing them of cover-up?
 
 [00:17:30] Art Bell:  
 Well, let's think. What's going on? There's this, you know, threatened threatened nuclear war,
@@ -338,7 +338,7 @@ Yeah, but that doesn't affect NASA. You know, this is not micromanagement. The p
 Yeah, but you just pointed out to me the whole system is political, including you know their appointments.
 
 [00:18:13] Richard C. Hoagland:  
-So basically, what you have done just done is to almost make my case, which is if the White House is much more involved than we are being led to believe, then that might in fact be a reason that there's a much bigger problem that the key eyes are focused on, and they couldn't afford to have loose lip syncing ships out at a podium at NASA headquarters. So the safest thing is to duck and cover. The White House has done this for years. I mean, how many presidents have we known that the press corps complained they haven't held a press conference in half a year, almost a whole year, et cetera, et cetera. And the reason they don't is because they don't have to then face questions. Well, it works for anybody. If you don't want to answer questions, you just simply don't appear before the press. This way, they have their cake and eat it too. They get the word out. They get the excitement of the water. We all wonderfully speculate. Let me read you something before the break here from Pravda.
+So basically, what you have done just done is to almost make my case, which is if the White House is much more involved than we are being led to believe, then that might in fact be a reason that there's a much bigger problem that the key eyes are focused on, and they couldn't afford to have loose lip syncing ships out at a podium at NASA headquarters. So the safest thing is to duck and cover. The White House has done this for years. I mean, how many presidents have we known that the press corps complained they haven't held a press conference in half a year, almost a whole year, et cetera, et cetera? And the reason they don't is because they don't have to then face questions. Well, it works for anybody. If you don't want to answer questions, you just simply don't appear before the press. This way, they have their cake and eat it too. They get the word out. They get the excitement of the water. We all wonderfully speculate. Let me read you something before the break here from Pravda.
 
 [00:19:06] Art Bell:  
 Pravda.
@@ -1801,7 +1801,7 @@ Could be.
 Yeah, it could be. And of course, the joke about that is that the original Declaration of Independence was actually written on hemp paper, and then they tore it up and smoked it and wrote a better version.
 
 [01:48:29] Art Bell:  
-So, so it's one alternative along with wind. Yes, but again, what is the likelihood, Harvey, that there'd be a big national move to hemp any more than there's going to be a big national move to I don't know wind or solar or anything else. There's not one sign that the government is encouraging this. Not one. Well,
+So, so it's one alternative along with wind. Yes, but again, what is the likelihood, Harvey, that there'd be a big national move to hemp any more than there's going to be a big national move to I don't know wind or solar or anything else? There's not one sign that the government is encouraging this. Not one. Well,
 
 [01:48:50] Harvey Wasserman:  
 This is a pretty retrograde administration here, and I don't think the next one is going to be quite that bad. I mean, the reality is that wind power has a huge political and economic momentum behind it. Now it doesn't seem that quite that way yet, but when you see what's going on in Northern Europe, well, President Clinton,

@@ -1222,7 +1222,7 @@ Uh-huh.
 Can you control it? Can you then move the power level of all the cell sites, which are a gigantic matrix in the city, up to levels that would enable transmitting wave patterns that would cause people to be docile and unable to concentrate?
 
 [01:36:39] Art Bell:  
-Well, why limit it to that? Why can't you bring up a big dark van that simply gets in the area of the mass disturbance and begins to irradiate everybody to the point of confusion or to make them docile or whatever. Why do you have to worry about cell sites? Just dump the heavy stuff on them.
+Well, why limit it to that? Why can't you bring up a big dark van that simply gets in the area of the mass disturbance and begins to irradiate everybody to the point of confusion or to make them docile or whatever? Why do you have to worry about cell sites? Just dump the heavy stuff on them.
 
 [01:36:59] Roger Tolces:  
 Well, the cell sites are the in place matrix that you don't need to put people at risk in vans. You just take the cell site, bring the power levels up to the levels necessary, and saturate the area with those frequencies. And keep in mind, like I said, I've got the patents right here for not only microwave hearing, which of course was issued in 19, I think it was 1991, and there was also patents that are issued for these bio chips, which is a whole another little story right here. And by the way, I heard the fellow you had on last night, the nanotechnologist.

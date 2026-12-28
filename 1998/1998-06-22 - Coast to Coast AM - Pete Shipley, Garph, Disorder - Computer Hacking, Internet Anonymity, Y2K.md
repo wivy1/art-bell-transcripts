@@ -3140,7 +3140,7 @@ Not very. Okay, I have two statements for this. There's purchasing things online
 Why go after one when you can go after 10,000?
 
 [03:05:48] Art Bell:  
-Yeah. Great answer. All right. Here's one. Ask your guests. This is an interesting question. Now, it's an ethical question, and it's a good one. Would you, for example, be willing to hack into a government computer to get information about things that the government keeps secret like Roswell, the Kennedy assassination, any of that sort of thing.
+Yeah. Great answer. All right. Here's one. Ask your guests. This is an interesting question. Now, it's an ethical question, and it's a good one. Would you, for example, be willing to hack into a government computer to get information about things that the government keeps secret like Roswell, the Kennedy assassination, any of that sort of thing?
 
 [03:06:10] Disorder:  
 None of that kept online on any networked computer, according to internal policy.

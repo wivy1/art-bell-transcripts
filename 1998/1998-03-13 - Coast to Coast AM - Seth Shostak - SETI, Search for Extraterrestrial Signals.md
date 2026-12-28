@@ -1187,7 +1187,7 @@ Sure. So, so it's been a long time now for you.
 It has. Yeah.
 
 [01:28:46] Art Bell:  
-When you first got in, it were you wide eyed and very excited and thinking probably next month or at least the month after you're going to hear that signal.
+When you first got in, it were you wide eyed and very excited and thinking probably next month or at least the month after you're going to hear that signal?
 
 [01:28:57] Seth Shostak:  
 Well, guys, it's hard to look back that far, but sure. But I think I still am wide eyed. Maybe that's naivete. I don't know. But you know, in this business, the equipment keeps getting better. It's like the computer on top of your desk. There, you know, sure. The one you've got there now is as powerful as all the previous ones put together, probably more so. So, and the same thing's true in SETI. The equipment you're using today is better than all the equipment that was used previously put together. So, it's always a new experiment, and you can stay enthusiastic.

@@ -1348,7 +1348,7 @@ No, it is. It is not June 9th. There.
 No, it's actually.
 
 [00:56:11] Caller 3:  
-Oh well, it's it isn't it the night after midnight.
+Oh well, it's it isn't it the night after midnight?
 
 [00:56:16] Art Bell:  
 No. Well, actually, yes. It is now the 9th. That's right.

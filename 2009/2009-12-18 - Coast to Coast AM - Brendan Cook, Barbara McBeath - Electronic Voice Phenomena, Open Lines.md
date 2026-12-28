@@ -1213,7 +1213,7 @@ I can hear people walking around upstairs. That's no big deal.
 Well, at least there's singing. Yeah, you know that's it's a little bit on the positive side, huh?
 
 [01:34:26] Brendan Cook:  
-Well, no. Let me ask you that. I mean, do you hear that as English, because I really don't. That sounds to me like a different language.
+Well, no. Let me ask you that. I mean, do you hear that as English, because I really don't? That sounds to me like a different language.
 
 [01:34:35] Art Bell:  
 It might be. I- to be honest with you, I can't tell. But all I can tell is it definitely is singing, and it's you know it's singing, so it's slightly on the positive side. It's not something like, oh God, it's hot down here, you know, or whatever. We've had a few of those in the past, so singing is good, I guess. I guess.

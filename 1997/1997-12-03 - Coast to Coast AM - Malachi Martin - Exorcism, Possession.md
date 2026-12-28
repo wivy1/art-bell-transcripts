@@ -2776,7 +2776,7 @@ I'm in Gulfport, Mississippi, WVMI territory.
 All right. Very good.
 
 [02:16:19] Caller 15:  
-Question, Father Malachi, have yes. In reference to the to war, the war, the eternal war. Yes. What do you believe in reference to the Nephilim or the Nephilim, in as far as returning in the flesh with the adversary to deceive the world like before. Da da da da da. Like the locust army, that kind of thing. Yeah. Yeah.
+Question, Father Malachi, have yes. In reference to the to war, the war, the eternal war. Yes. What do you believe in reference to the Nephilim or the Nephilim, in as far as returning in the flesh with the adversary to deceive the world like before? Da da da da da. Like the locust army, that kind of thing. Yeah. Yeah.
 
 [02:16:47] Art Bell:  
 The Nephilim, half angel, half human.

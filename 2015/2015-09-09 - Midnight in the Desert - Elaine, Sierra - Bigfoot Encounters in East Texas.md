@@ -95,7 +95,7 @@ Elaine, how tall are you?
 I'm four eleven.
 
 [00:13:41] Art Bell:  
-Four eleven. Okay. How big when this thing was standing erect? If it went fully erect, how how tall would you say it was?
+Four eleven. Okay. How big when this thing was standing erect? If it went fully erect, how tall would you say it was?
 
 [00:13:53] Elaine:  
 Well, he was about ten or twelve feet away from me, and he was so big that when he kept going up taller and taller, I definitely knew it wasn't a regular thing. And I would say over ten, over eight feet tall.
@@ -655,7 +655,7 @@ All right. Once again from East Texas, here is Elaine. Hi, Elaine.
 Hey.
 
 [00:50:25] Art Bell:  
-All right. So here comes somebody. I get these computer messages as we do the show through something called the wormhole: "Art, I don't think Elaine has Bigfoot living in her backyard. I think she's got a feral homeless man living there. It's hard to believe the story without some kind of concrete evidence. She needs someone to install wireless cams." So, what about the possibility there are almost feral humans, Elaine? Not exactly feral, but but close. And that's what he's saying. It could be some kind of homeless man living there. Is that any in any world a possibility of you know? I know you've seen it close up, so
+All right. So here comes somebody. I get these computer messages as we do the show through something called the wormhole: "Art, I don't think Elaine has Bigfoot living in her backyard. I think she's got a feral homeless man living there. It's hard to believe the story without some kind of concrete evidence. She needs someone to install wireless cams." So, what about the possibility there are almost feral humans, Elaine? Not exactly feral, but close. And that's what he's saying. It could be some kind of homeless man living there. Is that any in any world a possibility of you know? I know you've seen it close up, so
 
 [00:51:07] Elaine:  
 Well, you know, for me personally, that's not in it. But other people that have never seen one, you know, they have all these different ideas about what it might be or could be, but...
@@ -742,7 +742,7 @@ Of course.
 How about communication, Elaine? Has it ever tried to communicate to you? Do you believe?
 
 [00:57:37] Elaine:  
-Yes, yes, he has. When we first met, he tried to talk love talk to me. It was like a bird singing and you know, and it had so much feeling in it. I thought, oh my gosh, this thing is got a crush on me. I got to get out of here, you know. And and that's when I started boarding up my windows. And I bought wood and I made walls where the windows were. And I have a few windows that are still open, but they're covered with fall and stuff. But throughout the years, you know, come to Texas, lose your teeth and get sick. So I don't think he has a crush on me anymore. But
+Yes, yes, he has. When we first met, he tried to talk love talk to me. It was like a bird singing and you know, and it had so much feeling in it. I thought, oh my gosh, this thing is got a crush on me. I got to get out of here, you know. And that's when I started boarding up my windows. And I bought wood and I made walls where the windows were. And I have a few windows that are still open, but they're covered with fall and stuff. But throughout the years, you know, come to Texas, lose your teeth and get sick. So I don't think he has a crush on me anymore. But
 
 [00:58:19] Art Bell:  
 You know, again, I honestly think that if you wanted to hoax this up, you could have done it. It doesn't sound like a hoax to me. Doesn't sound like you're hoaxing anybody. And why did you finally decide to come on the radio?
@@ -1602,7 +1602,7 @@ I ask the same question, Elaine.
 Well, I believe it's a male because of the sound of his voice and the strength in his voice. And I've heard a female holler, and they have a more high-pitched scream. I mean, not scream, but holler to their voice. One night there was one that started at sunset, and directly north they started hollering. It wasn't like this scream that you just heard, but it was more of a oh that kind of thing. And then about you know 3 miles to the right, maybe a thirty forty degree angle, another one answered it back. And then another one which it screamed, and then about three more miles away, another one answered. So it was almost a complete circle of Bigfoots answering each other at sunset.
 
 [01:56:43] Caller 15 (Ray):  
-Okay, I have one more question for you, Elaine. At any time when you've had a close encounter with this creature, have you felt that in any way, shape, or form it has tried to communicate with you either verbally or telepath-telepathically?
+Okay, I have one more question for you, Elaine. At any time when you've had a close encounter with this creature, have you felt that in any way, shape, or form it has tried to communicate with you either verbally or telepathically?
 
 [01:57:00] Elaine:  
 Yeah, yeah, yeah. And when we first met, or when we first had that face-to-face encounter, he tried to talk to me the night before. I mean, the night after that.
@@ -1707,7 +1707,7 @@ And could it be that it's above the 20k limit that humans hear, and they're able
 Of course, that could be true, sure.
 
 [02:04:38] Caller 16 (Aaron):  
-And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the '90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one all one season when we were hunting
+And another thing that I want to you know, wish I hadn't have gave my name now, but anyway, I want I want I won't mention the name of the other person that was involved in this. But back during the '90s, when I was in high school, me and a friend of mine, we used to go out coon hunting in the Trinity River bottom, and we would hear that exact sound that was on her recording. We would hear that sound behind us as we followed our tracking dogs. This one this went on all one season when we were hunting
 
 [02:05:13] Art Bell:  
 Behind us, any direction for me. If I heard that sound, I'd be running the other direction.
@@ -2046,7 +2046,7 @@ We were actually coming up. My husband was with me. We were coming up. We live a
 You know, I'm beginning to think that human or non-human, whatever these things are, they're like humans in that some of them are built differently. I mean, there's big, big, fat ones, and there's skinny ones, and there's all kinds apparently.
 
 [02:24:22] Caller 22:  
-I have to. I agree with you. I think that I think that I think there's so many different descriptions of them, but they still have a lot of similarities. Since that's happened, of course, I've done some research and stuff like that, and but there is some similarities there. You know, she has similarities in what she's seen. I have similarities too, and but they're still the same type of animal. But we're built differently. If somebody saw me or somebody saw you, we would look differently.
+I have to. I agree with you. I think there's so many different descriptions of them, but they still have a lot of similarities. Since that's happened, of course, I've done some research and stuff like that, and but there is some similarities there. You know, she has similarities in what she's seen. I have similarities too, and but they're still the same type of animal. But we're built differently. If somebody saw me or somebody saw you, we would look differently.
 
 [02:24:45] Art Bell:  
 Sure. Well, you've heard her story. I take it you believe what she says.

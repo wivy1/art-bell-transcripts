@@ -929,7 +929,7 @@ It's basically what they do when they first come around. They will crack rocks. 
 Okay.
 
 [01:16:45] Ron Morehead:  
-This is the sound you hear-the big cracks and rhythmic rock popping, basically-that that they announce themselves with a lot of times.
+This is the sound you hear-the big cracks and rhythmic rock popping, basically-that they announce themselves with a lot of times.
 
 [01:16:55] Art Bell:  
 Right. If I hear the sound of cracking rocks, I'm gone real quickly, because whatever can crack rocks can certainly do something like that to skulls. Here we go. Listen carefully. Wow, actively cracking rocks! Holy moly! I don't know what to say about that. Sounded like big rocks too.

@@ -469,7 +469,7 @@ But-
 And since I'm a reporter, I need evidence.
 
 [00:53:24] Art Bell:  
-But Michael, how could you go through the process of discovering that this was real beyond any question, even satisfying a very sophisticated reporter like yourself that it's true, and not-I don't know-you know, you said you don't believe in God, but not to start to have qualms. I mean, it's too incredible. It can't be, and yet you're telling me it is. Well, so that's so impossible that wouldn't you start to have little qualms?
+But Michael, how could you go through the process of discovering that this was real beyond any question, even satisfying a very sophisticated reporter like yourself that it's true, and not-I don't know-you know, you said you don't believe in God, but not to start to have qualms? I mean, it's too incredible. It can't be, and yet you're telling me it is. Well, so that's so impossible that wouldn't you start to have little qualms?
 
 [00:53:56] Michael Drosnin:  
 Not qualms, because that would suggest fear. It doesn't arouse fear at all. A certain amount of awe.

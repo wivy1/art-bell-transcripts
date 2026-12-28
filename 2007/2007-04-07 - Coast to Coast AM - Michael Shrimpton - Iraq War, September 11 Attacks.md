@@ -392,7 +392,7 @@ That's correct.
 What you're telling me is every bit, if not more, difficult to buy because of the fact that we really, really needed a good reason to attack Iraq, and you're saying we had one and didn't use it, and you have not explained to me why we didn't use it.
 
 [01:21:47] Michael Shrimpton:  
-I know it's difficult to buy, but that is what happened. A lot of things which are true are difficult to buy, just because it's not just because it's not easy to buy. It doesn't mean to say it isn't true.
+I know it's difficult to buy, but that is what happened. A lot of things which are true are difficult to buy, just because it's not easy to buy. It doesn't mean to say it isn't true.
 
 [01:21:56] Art Bell:  
 Think about it in good, simple English, without going back to the Germans in World War Two. Try and tell me what pressure could have been brought to bear on our president not to use the truth?

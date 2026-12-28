@@ -1412,7 +1412,7 @@ You know how important this is to some people. I mean, so many people have lost 
 Yeah.
 
 [01:19:45] Brendan Cook:  
-Yes. In fact, we had one guy write into our website, and I believe Barbara, you had talked to him, who was just I guess his mom had passed away, and he was worried because his house started things started happening in his house, haunting activity, and he had talked to his friend about it, and he- his friend had said that it was his mom, and she had become a demon, that she was there to hurt him. And-
+Yes. In fact, we had one guy write into our website, and I believe, Barbara, you had talked to him, who was just I guess his mom had passed away, and he was worried because his house started things started happening in his house, haunting activity, and he had talked to his friend about it, and he- his friend had said that it was his mom, and she had become a demon, that she was there to hurt him. And-
 
 [01:20:11] Art Bell:  
 Oh, really?

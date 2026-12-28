@@ -2194,7 +2194,7 @@ Yeah, hi, Art. This is Dave from San Jose, and real quick, I'd just like to than
 He's right about that.
 
 [02:13:07] Caller 2 (Dave):  
-Does this have any bearing on the fact that we are moving into the Middle East, and you see things in the year 2003, where maybe what we're doing in Iraq isn't just coincidence. Maybe it's designed. And one other question: since Art's retiring,
+Does this have any bearing on the fact that we are moving into the Middle East, and you see things in the year 2003, where maybe what we're doing in Iraq isn't just coincidence? Maybe it's designed. And one other question: since Art's retiring,
 
 [02:13:28] Art Bell:  
 Well, that's an awful lot to- All right, pause for a moment. I will pause. Yeah, all right. Ed,

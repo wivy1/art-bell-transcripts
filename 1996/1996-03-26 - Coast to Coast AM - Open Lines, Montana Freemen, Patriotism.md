@@ -1598,7 +1598,7 @@ Here's my take on it, anyway. This is this has been going on for years and years
 Understood.
 
 [01:52:25] Caller 20 (Murph):  
-And half the town, the the is related to these guys in the small town. The law enforcement is related to some of these guys, and we're very patient people out here. You know what I mean? It was like, well, let's just sit back and wait and see what happens here. And some of the militia wannabe types in the state, the militant types, said, "Well, here, here, guys, here's what you do. You know, set up a phony account, get on this, and they said, you know, at least you could live on your land, and you know, so you're trying to go into the big city and get a job?
+And half the town, the the is related to these guys in the small town. The law enforcement is related to some of these guys, and we're very patient people out here. You know what I mean? It was like, well, let's just sit back and wait and see what happens here. And some of the militia wannabe types in the state, the militant types, said, "Well, here, here, guys, here's what you do. You know, set up a phony account, get on this," and they said, you know, at least you could live on your land, and you know, so you're trying to go into the big city and get a job?
 
 [01:53:04] Art Bell:  
 Yeah, hold on, sir, hold on, hold, hold, hold. You're trying to tell us the militia instructed the free?

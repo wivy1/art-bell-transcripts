@@ -2263,7 +2263,7 @@ I'm in Tokyo, Japan. Today we have a holiday, Umi no Hi. You've probably heard o
 I do. I do. And how is it celebrated?
 
 [02:21:27] Caller 20 (Drew):  
-I guess people go to the beach because I don't particularly celebrate this holiday because I'm taking a day off from work and it just so happens that I just wanted to make a call and then well, actually, I really wanted to start off by doing the JC impression, but you-you got me. But yeah, I'm enjoying it so far.
+I guess people go to the beach because I don't particularly celebrate this holiday because I'm taking a day off from work and it just so happens that I just wanted to make a call and then well, actually, I really wanted to start off by doing the JC impression, but you got me. But yeah, I'm enjoying it so far.
 
 [02:21:53] Art Bell:  
 Well, I think we're probably, likely, very likely to get the real JC to call in. So I'm glad you didn't do that.

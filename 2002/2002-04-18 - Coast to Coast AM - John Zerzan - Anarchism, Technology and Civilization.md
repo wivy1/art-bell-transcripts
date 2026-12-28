@@ -2021,7 +2021,7 @@ Doesn't this lead to-
 Who knows? Maybe it's not the right decision.
 
 [03:22:23] Art Bell:  
-Doesn't this lead to frustration for you, and even ultimately, if you can't handle it, antisocial behavior. Well, what am I talking about? You've already exhibited a lot of antisocial behavior, haven't you? It may be the contradiction.
+Doesn't this lead to frustration for you, and even ultimately, if you can't handle it, antisocial behavior? Well, what am I talking about? You've already exhibited a lot of antisocial behavior, haven't you? It may be the contradiction.
 
 [03:22:40] John Zerzan:  
 Well, I don't know if that's exactly the term. It may be so.

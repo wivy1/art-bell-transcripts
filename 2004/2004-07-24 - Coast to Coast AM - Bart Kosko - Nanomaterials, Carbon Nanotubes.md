@@ -1007,7 +1007,7 @@ Well, you know, they'll eventually be making cheaper nanotube products in China.
 Will happen.
 
 [01:44:46] Art Bell:  
-Yeah, I'm sure. What you know, all of this is so mind boggling. It really is, and it seems to be moving awfully fast. And again, I really have to ask: Are we prepared socially as has the human race evolved anywhere near far enough to begin dealing with the consequences of what's staring us in the face here. That's a really important question.
+Yeah, I'm sure. What you know, all of this is so mind boggling. It really is, and it seems to be moving awfully fast. And again, I really have to ask: Are we prepared socially as has the human race evolved anywhere near far enough to begin dealing with the consequences of what's staring us in the face here? That's a really important question.
 
 [01:45:11] Bart Kosko:  
 All right, with the levels of crime and war, there's about 30 wars being fought on the planet as we speak, of one species or another, and just the inherent violent nature of man. We are hominids after all; we have hormonal systems and things like that. I think that part looks like Mr. Freud was right. There's a very dark side to mankind, and it gets to control the levers.
@@ -1340,7 +1340,7 @@ I think about that. There's been only 27 amendments to the Constitution, but Bin
 No, you're absolutely correct. You're absolutely correct. And eventually, I suppose, at the end of this, should it continue, and it shows every sign of continuing, it's going to deepen and it's going to get worse before it ever gets better, if it ever gets better.
 
 [02:23:48] Bart Kosko:  
-And just point out as an evidentiary matter, since we apparently were wrong about weapons of mass destruction in Iraq, they may turn up. But as it is now, the evidence is we miscalculated. Is it also possible that we have overestimated the terrorist threat. Obviously, there's a threat, but have we overestimated? And if you're always going to argue, be better safe than sorry, you know, then we'll be living in a police state. So I think, then, given that and the political nature, let alone a presidential election of the context, I think there's a real case to be made that we overdid it. And as bad as that is, and we're overdoing it now.
+And just point out as an evidentiary matter, since we apparently were wrong about weapons of mass destruction in Iraq, they may turn up. But as it is now, the evidence is we miscalculated. Is it also possible that we have overestimated the terrorist threat? Obviously, there's a threat, but have we overestimated? And if you're always going to argue, be better safe than sorry, you know, then we'll be living in a police state. So I think, then, given that and the political nature, let alone a presidential election of the context, I think there's a real case to be made that we overdid it. And as bad as that is, and we're overdoing it now.
 
 [02:24:22] Art Bell:  
 We're overdoing it now. Yeah.

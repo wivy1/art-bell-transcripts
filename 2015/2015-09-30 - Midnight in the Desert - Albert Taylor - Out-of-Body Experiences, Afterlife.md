@@ -723,7 +723,7 @@ Oh well,
 In the beginning.
 
 [01:06:35] Art Bell:  
-Yeah. If you start- if you start seeing dead relatives, buddy, that's NDE territory to me.
+Yeah. If you start seeing dead relatives, buddy, that's NDE territory to me.
 
 [01:06:42] Albert Taylor:  
 Yeah, but they don't. That's the thing that that we think that we go get go through a tunnel and we get locked away and we stay there. That's not really how it works.

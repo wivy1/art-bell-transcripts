@@ -593,7 +593,7 @@ It was felony for conspiracy, aiding and abetting. The conspiracy was, even thou
 Okay,
 
 [00:49:36] Jim Sanders:  
-So that was the case law. Attorneys were monitoring it, but they did have this one proviso. The attorney out in California said, "Now, this is all assuming that the FBI and the Justice Department is not running a program that they." I can't remember the word he used, but basically, if they are running amuck, they're going to run over you. Then that-that was his final statement on that.
+So that was the case law. Attorneys were monitoring it, but they did have this one proviso. The attorney out in California said, "Now, this is all assuming that the FBI and the Justice Department is not running a program that they." I can't remember the word he used, but basically, if they are running amuck, they're going to run over you. Then that was his final statement on that.
 
 [00:50:04] Art Bell:  
 All right. Well, to finish answering the question, did they run over you? In other words, were you convicted?
@@ -794,7 +794,7 @@ With Pierre Salinger and Jim Sanders. Well, the FBI, because it was seizing mate
 Right.
 
 [01:03:58] William Birnes:  
-So they- so they basically sit this guy down, read him the Riot Act, and I had to walk into his office the next day. This guy is like furious with rage. "I never want to have to go through what I went through with the FBI again. This deal is dead. You and Pierre Salinger can go anywhere else you want to."
+So they basically sit this guy down, read him the Riot Act, and I had to walk into his office the next day. This guy is like furious with rage. "I never want to have to go through what I went through with the FBI again. This deal is dead. You and Pierre Salinger can go anywhere else you want to."
 
 [01:04:19] Art Bell:  
 Yeah, I get that reaction. I understand.
@@ -1070,7 +1070,7 @@ Yes, and-
 Oh my God!
 
 [01:22:29] William Birnes:  
-And don't you think Boeing would have- Boeing would have turned itself inside out to assure the
+And don't you think Boeing would have turned itself inside out to assure the
 
 [01:22:35] Art Bell:  
 Yes.

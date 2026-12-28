@@ -1052,7 +1052,7 @@ Your entire life is an insultation.
 Well, you had that man on earlier that was claiming to be one of my disciples was not one of my disciples. He was a liar, a Canadian operative, and he was just trying to discredit me. Let me tell you that all of my disciples are well and accounted for, except for Edna, who has been taken away from me by pornography. And that people are talking about talking to plants. That sounds to me like they're all smoking reefer!
 
 [02:04:17] Art Bell:  
-Actually, I thought it was a- I thought it was a motorcycle that took her away.
+Actually, I thought it was a motorcycle that took her away.
 
 [02:04:21] Caller 13 (J.C.):  
 That's right, that's right. A dirty, filthy, flea bitten biker mongrel, no good. That was was part of your. It was all part of your.

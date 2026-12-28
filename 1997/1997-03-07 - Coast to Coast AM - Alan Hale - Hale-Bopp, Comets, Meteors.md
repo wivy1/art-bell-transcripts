@@ -3573,7 +3573,7 @@ Well, I'm not saying he is, but I mean.
 I'm not. I'm not saying I am either. That's true. So I've given about as much thought to that as I have to my own situation.
 
 [03:05:50] Caller 34 (Chris):  
-Just that you know, we only all we know about the her program is really what he's told us and what the government tells us. It's not really a lot. How do we know that's really what it's for. I mean, they really wouldn't tell you what the true purpose of HAARP is for.
+Just that you know, we only all we know about the her program is really what he's told us and what the government tells us. It's not really a lot. How do we know that's really what it's for? I mean, they really wouldn't tell you what the true purpose of HAARP is for.
 
 [03:06:04] Art Bell:  
 Well, but that's what Nick Begich has been saying. So, if HAARP has some very, very innocent explanation, then then why has the government been hesitant to come on shows like mine and say that?

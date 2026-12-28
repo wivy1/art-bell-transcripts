@@ -764,7 +764,7 @@ Well, if there are any, nobody admits to it.
 Uh-huh.
 
 [01:30:22] Steven Starr:  
-But you know, that's a- that's a problem. We're moving towards an arms race in space, and you know, it's. But I think, as far as I know, nobody's got stations out there with you know weapons mounted on them.
+But you know, that's a problem. We're moving towards an arms race in space, and you know, it's. But I think, as far as I know, nobody's got stations out there with you know weapons mounted on them.
 
 [01:30:39] Art Bell:  
 Well, there sure would be a good reason to have them up there. I mean, well,
@@ -1178,7 +1178,7 @@ Yeah, that's true. You know, I read that same report, and I even discussed it wi
 Yeah,
 
 [02:03:21] Steven Starr:  
-He said that that that the effect that they're predicting is somewhat debatable. Talking about dropping weapons off the coast of California, but you know, there's what's you know what scared me about that is just that there's military guys on each side. You know, we have you know extremists in all the nations, and the Russians have ultra nationalists that are-they would like to start a war right now. We have people like that in the U.S. too. But you know, I worry that you know Putin may be pictured as like a really bad guy, but there's honestly a lot worse. We could wind up with somebody a lot worse than him if we're not careful. So
+He said that the effect that they're predicting is somewhat debatable. Talking about dropping weapons off the coast of California, but you know, there's what's you know what scared me about that is just that there's military guys on each side. You know, we have you know extremists in all the nations, and the Russians have ultra nationalists that are-they would like to start a war right now. We have people like that in the U.S. too. But you know, I worry that you know Putin may be pictured as like a really bad guy, but there's honestly a lot worse. We could wind up with somebody a lot worse than him if we're not careful. So
 
 [02:03:59] Art Bell:  
 This is true. All right, let's see. I think it's Felton, California. Is that correct?

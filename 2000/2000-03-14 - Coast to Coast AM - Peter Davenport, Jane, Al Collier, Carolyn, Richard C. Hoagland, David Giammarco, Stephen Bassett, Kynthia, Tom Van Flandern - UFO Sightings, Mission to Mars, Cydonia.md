@@ -653,7 +653,7 @@ Right.
 And his response was that Brian didn't want to do it because he felt it had been done so many times before in a, you know, Apollo 13. You know, all those movies, and he felt it was just repetitious to show yet another takeoff and landing and whatnot. So, opted not to show that.
 
 [00:46:27] Art Bell:  
-Okay. Well, what about the world's press or even any input at all. I mean, Earth would be pretty interested in the first trip to Mars, and you never saw one ounce of that. You never saw the astronauts addressing the world, much less the American people about the first or then the second rescue trip, which of course would hold the entire world.
+Okay. Well, what about the world's press or even any input at all? I mean, Earth would be pretty interested in the first trip to Mars, and you never saw one ounce of that. You never saw the astronauts addressing the world, much less the American people about the first or then the second rescue trip, which of course would hold the entire world.
 
 [00:46:51] Richard C. Hoagland:  
 It would rivet people.

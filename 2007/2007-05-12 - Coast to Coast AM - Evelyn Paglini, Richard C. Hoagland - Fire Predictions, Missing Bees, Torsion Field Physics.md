@@ -870,7 +870,7 @@ And what is a hexagon? It's in two dimensions. It's two interlocked tetrahedrons
 Right.
 
 [01:08:40] Richard C. Hoagland:  
-And so I started thinking. Okay, is there potentially a connection between bees disappearing, mites attacking them, honeycomb geometry, and you're going to love this one, the Great Pyramid. Why?
+And so I started thinking. Okay, is there potentially a connection between bees disappearing, mites attacking them, honeycomb geometry, and you're going to love this one, the Great Pyramid? Why?
 
 [01:08:56] Art Bell:  
 But a honeycomb geometry is consistent whether they're organic or trucked about,

@@ -721,7 +721,7 @@ Except they can actually see underground and detect bunkers and mines and caves,
 Right.
 
 [00:55:18] Art Bell:  
-Right. Right. Now, now, if that's true, how could it not be used to try and find the main complex of Osama bin Laden's hiding places.
+Right. Right. Now, now, if that's true, how could it not be used to try and find the main complex of Osama bin Laden's hiding places?
 
 [00:55:30] Nicholas J. Begich:  
 Well, this is a great point because you know when we first interviewed one of the key players on this project, John Heckscher, who was the at that time the PR guy for the military. He was also a geophysicist.

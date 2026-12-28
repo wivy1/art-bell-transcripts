@@ -806,7 +806,7 @@ That's true.
 First order, I would say yes.
 
 [01:44:08] Art Bell:  
-That's true. All of that stuck, so why not? What would be the properties, if you know, professor. For example, of a screen, I understand a little bit about plasma and how LCDs work and all the rest of it. If you had a nano screen, what kind of properties would it exhibit compared to say what we have now? Potentially, would it be the
+That's true. All of that stuck, so why not? What would be the properties, if you know, professor? For example, of a screen, I understand a little bit about plasma and how LCDs work and all the rest of it. If you had a nano screen, what kind of properties would it exhibit compared to say what we have now? Potentially, would it be the
 
 [01:44:34] Bart Kosko:  
 Three big ones that are touted?

@@ -2048,7 +2048,7 @@ Well, I called about an hour ago when you mentioned about MRIs.
 Yes.
 
 [02:35:58] Caller 13:  
-And I have an MRI experience It's pretty amazing. About a year and a half ago, I had a spinal cord injury and I was paralyzed from the waist down and told that I'll never walk again. And after about two weeks of laying in the hospital, they put me in an MRI to test me.
+And I have an MRI experience. It's pretty amazing. About a year and a half ago, I had a spinal cord injury and I was paralyzed from the waist down and told that I'll never walk again. And after about two weeks of laying in the hospital, they put me in an MRI to test me.
 
 [02:36:18] Art Bell:  
 Sure.

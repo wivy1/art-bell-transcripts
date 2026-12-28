@@ -1281,7 +1281,7 @@ I'm actually in Buffalo, New York. Great state of New York. I got a couple of qu
 Well, all right. That's actually you're absolutely right. Yeah. Yeah. We haven't touched on that, but he's right. They do steal bandwidth. There's absolutely no question about it. They slow your computer down. They screw you up, Lauren.
 
 [02:36:04] Lauren Weinstein:  
-Yeah, they're a real problem. And again, we've had problems getting even getting reasonable laws passed to make many of those activities illegal. Interestingly enough, I don't know Art if you heard about this, but Microsoft was embroiled in something of a PR disaster recently when it turned out that they had been deploying to people's PCs as part of their anti piracy software a little program that actually made a connection to Microsoft every time the system was booted, and it turned out once a day after also that hadn't been disclosed. And
+Yeah, they're a real problem. And again, we've had problems getting even getting reasonable laws passed to make many of those activities illegal. Interestingly enough, I don't know, Art, if you heard about this, but Microsoft was embroiled in something of a PR disaster recently when it turned out that they had been deploying to people's PCs as part of their anti piracy software a little program that actually made a connection to Microsoft every time the system was booted, and it turned out once a day after also that hadn't been disclosed. And
 
 [02:36:44] Art Bell:  
 No, I had not heard about that.

@@ -1696,7 +1696,7 @@ You mean he got religion?
 He he just accepted the Lord as his Savior.
 
 [02:45:33] Art Bell:  
-Yeah, that's what I just said. All right, thank you very much for the call, and that that is fine. I stand back as I told the caller who called. He was very sincere, very passionate, and I tell this man who obviously was in line with his thinking that I do not find difficulty believing, and I do believe that both are involved. In other words, evolution is a process, and who are we to say it is exclusive of the hand of God? Hmm? Who's to say it cannot be both? In how many years? What is one second or one year, or one light year to God. I don't know. You don't really know. None of us really knows. So I see the hand of God in creation. I am very, very comfortable, Sue, with that view. And I guess that makes a lot of other people very uncomfortable. And I just I have to live with that, you know.
+Yeah, that's what I just said. All right, thank you very much for the call, and that that is fine. I stand back as I told the caller who called. He was very sincere, very passionate, and I tell this man who obviously was in line with his thinking that I do not find difficulty believing, and I do believe that both are involved. In other words, evolution is a process, and who are we to say it is exclusive of the hand of God? Hmm? Who's to say it cannot be both? In how many years? What is one second or one year, or one light year to God? I don't know. You don't really know. None of us really knows. So I see the hand of God in creation. I am very, very comfortable, Sue, with that view. And I guess that makes a lot of other people very uncomfortable. And I just I have to live with that, you know.
 
 [02:46:47] Caller 19:  
 WKY.

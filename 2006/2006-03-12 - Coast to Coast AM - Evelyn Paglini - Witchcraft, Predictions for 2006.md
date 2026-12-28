@@ -980,7 +980,7 @@ Yes.
 Now the economy is going to continue. It's going to see increases in the interest rates, still moving up.
 
 [01:02:21] Art Bell:  
-See, a lot of people want to know about that. They, they're, they're all wondering. Well, new Fed chairman, are they going to keep the rates going up? Sort of in honor of he who was doing it when he left, or will they go back down again? Or are they have they topped out? Everybody wants to know. You're saying -
+See, a lot of people want to know about that. They're all wondering. Well, new Fed chairman, are they going to keep the rates going up? Sort of in honor of he who was doing it when he left, or will they go back down again? Or are they have they topped out? Everybody wants to know. You're saying -
 
 [01:02:37] Evelyn Paglini:  
 They have not topped out. They should go up at least two to three times more, causing people to lose their homes.
@@ -1403,7 +1403,7 @@ Well, you know, law enforcement tends to say that there's very little of that ki
 Why would they know about it? I mean, they're not gonna-
 
 [01:21:41] Art Bell:  
-But on the, on the other hand, Evelyn, there have been ritual killings, haven't there?
+But on the other hand, Evelyn, there have been ritual killings, haven't there?
 
 [01:21:47] Evelyn Paglini:  
 Very much so, and the police force is not going to find out about it. They don't advertise it to the public. These are secret societies that have been around for centuries, and part of their ritual practices is sometimes the sacrificing of human.

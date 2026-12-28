@@ -1102,7 +1102,7 @@ Holy mackerel!
 But so if you have a if you said you probably next week, you're gonna have a show on that.
 
 [01:25:23] Art Bell:  
-Are yes, are you Are you surprised that two-thirds of the records of Gulf War exposure are, well, seem to be missing.
+Are yes, are you Are you surprised that two-thirds of the records of Gulf War exposure are, well, seem to be missing?
 
 [01:25:37] Caller 14 (Craig):  
 No, not now. You know, I up to about a year ago was thinking this was just some kind of mass hypochondria. But with all the things that have come out, particularly about the possibility that no one thought of a biological contaminant that the troops, like I did, I was an infantryman. Well,

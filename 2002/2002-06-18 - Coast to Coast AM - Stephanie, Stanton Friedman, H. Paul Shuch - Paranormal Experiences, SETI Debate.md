@@ -463,7 +463,7 @@ All right, thank you.
 Uh-huh.
 
 [00:23:54] Art Bell:  
-Take care. Yeah. What is it about the state of Washington and these holes, anyway. The middle of the street. Boy, I'll tell you, we live-we live in a time of weird news, don't we? Again, the CNN-the story I have talking about this fault line, the Evansville earthquake, actually the Midwest earthquake, you ought to call it really. It says Johnston from the U.S. Geological Survey said it was an arm of the New Madrid fault zone. And then it goes on here to talk about the New Madrid fault. And this is from `CNN.com`, for what it's worth. East of the Rockies, you're on the air. Hello.
+Take care. Yeah. What is it about the state of Washington and these holes, anyway? The middle of the street. Boy, I'll tell you, we live-we live in a time of weird news, don't we? Again, the CNN-the story I have talking about this fault line, the Evansville earthquake, actually the Midwest earthquake, you ought to call it really. It says Johnston from the U.S. Geological Survey said it was an arm of the New Madrid fault zone. And then it goes on here to talk about the New Madrid fault. And this is from `CNN.com`, for what it's worth. East of the Rockies, you're on the air. Hello.
 
 [00:24:44] Caller 2 (Don):  
 Hi, Art. This is Don in Halfmoon, New York, WGY.
@@ -1033,7 +1033,7 @@ There's one other point about this. These two stars are roughly 1 billion years 
 You're absolutely right, and in fact, eclipsing binaries make very, very attractive SETI candidates for several reasons. One of which, of course, is if there are planets around two nearby stars, members of a binary pair. If those planets are there, they know about the planets around their neighboring stars. There will be eventually travel between them, even before there is travel, and perhaps even after there will be communications between them. And whatever form that communication might take, if the alignment happens to be edge on toward us, we have an opportunity to observe that communication.
 
 [00:59:08] Art Bell:  
-But but Dr. What about his point that in another 50 years, in all likelihood, you won't see any more electromagnetic emissions of the kinds we have right now. In other words, basically, we'll go silent because technologies will eclipse the need for terrestrial transmission.
+But but Dr. What about his point that in another 50 years, in all likelihood, you won't see any more electromagnetic emissions of the kinds we have right now? In other words, basically, we'll go silent because technologies will eclipse the need for terrestrial transmission.
 
 [00:59:26] H. Paul Shuch:  
 It's highly likely, Art, that the period of electromagnetic pollution that Earth is in right now is a very transitory period. No question about that.
@@ -2051,7 +2051,7 @@ Okay, Stan, you probably let me reset everything once again. Hold on, let's see 
 Yeah, I'm here.
 
 [02:15:02] Art Bell:  
-Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they stopped ICBMs here. They actually put Russians in launch condition, and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
+Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they stopped ICBMs here. They actually put Russians in launch condition, and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean?
 
 [02:15:45] Stanton Friedman:  
 I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so

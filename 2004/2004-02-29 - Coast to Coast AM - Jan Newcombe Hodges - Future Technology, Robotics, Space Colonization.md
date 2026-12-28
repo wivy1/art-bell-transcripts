@@ -543,13 +543,13 @@ Yes, I don't think that the ones who are being in their face though are having c
 Right.
 
 [00:41:08] Caller 11 (Trinity):  
-I'm very respectful of other people and their reactions towards that. I wouldn't. I don't agree with people being in their face. But then again, I don't think it's right to a lot of people. Define in your face is holding hands or or some simple expression of love. Well, I don't believe whether you're gay or straight, you should be you know having sex in public or making out or actions that's offensive to public in general.
+I'm very respectful of other people and their reactions towards that. I wouldn't. I don't agree with people being in their face. But then again, I don't think it's right to a lot of people. Define in your face is holding hands or some simple expression of love. Well, I don't believe whether you're gay or straight, you should be you know having sex in public or making out or actions that's offensive to public in general.
 
 [00:41:36] Art Bell:  
 Yep, yep.
 
 [00:41:37] Caller 11 (Trinity):  
-So I I don't I don't see it that way, but I do understand that point of view. But it's more like I having the right to be able if you spend your life with someone and you're committed to someone, the government rewards marriage because there's two people who are in a committed relationship. So there's somebody else that that person is partnering with in life that are committed to helping each other out, which means to the government that they're not going to be running to the government for assistance as often. There's stability, there's commitment, there's they're less of a risk for the government. So they reward that by giving them different coverages.
+So I don't see it that way, but I do understand that point of view. But it's more like I having the right to be able if you spend your life with someone and you're committed to someone, the government rewards marriage because there's two people who are in a committed relationship. So there's somebody else that that person is partnering with in life that are committed to helping each other out, which means to the government that they're not going to be running to the government for assistance as often. There's stability, there's commitment, there's they're less of a risk for the government. So they reward that by giving them different coverages.
 
 [00:42:21] Art Bell:  
 All right, listen, I gotta go. We're at the end of the hour, so I gotta scoot. Thank you very much.

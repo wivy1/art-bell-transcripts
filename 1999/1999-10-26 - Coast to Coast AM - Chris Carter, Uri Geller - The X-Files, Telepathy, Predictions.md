@@ -316,7 +316,7 @@ You bet.
 And we saw. I've witnessed firsthand what happens on the freeway when someone drops a box of nails in L.A. It the whole city log jams, and gridlocks. So I'm very curious to see what happens when there's a real sort of you know event.
 
 [00:31:04] Art Bell:  
-Well, we had a little preview with the hurricane recently in the southeast, and what happened was massive millions of people began to move, and you couldn't get a hotel, and you couldn't get a place to stay, and it was horrible. Moving west, people were literally filling everything up. Never had that many people moved, and if we ever did have a really large event, do you think we are prepared to handle it. I mean, if something threatened, for example, a large portion of the East Coast, and people had to really move out suddenly, I don't think it could be done, Chris. I think
+Well, we had a little preview with the hurricane recently in the southeast, and what happened was massive millions of people began to move, and you couldn't get a hotel, and you couldn't get a place to stay, and it was horrible. Moving west, people were literally filling everything up. Never had that many people moved, and if we ever did have a really large event, do you think we are prepared to handle it? I mean, if something threatened, for example, a large portion of the East Coast, and people had to really move out suddenly, I don't think it could be done, Chris. I think
 
 [00:31:41] Chris Carter:  
 We're prepared for something like that. No, I witnessed the 50th anniversary of Sturgis, South Dakota, and they couldn't handle that.

@@ -228,7 +228,7 @@ Most castles are built with some kind of purpose behind it. This place, well, it
 The rain, pestilence of crops, fly swatters. Bees have many natural enemies, along with the alarming numbers of mass die-offs and their contribution to the food economy the world over. Bees also have small, sometimes microscopic foes. New evidence suggests that bumblebees use a variety of wild plants, from turtlehead, also known as balmony, and nicotine, known as zoopharmacognosy, literally animal drug knowing. The most common examples involve parrots eating clay to absorb toxins in the gut, or dogs eating grass to make themselves sick. Earlier this year, after observing a reduction in intestinal parasites among certain bumblebees who sought high alkaloid nectar, a team from Queen Mary University of London decided to put the theory of self-medication to the test. They found that bumblebees infected with a gut parasite were more likely than healthy bees to feed on nectar laced with nicotine. The nicotine reduced the level of parasites in the insects' guts for a few days. The study's author Rebecca Irwin said in a statement that "we show that bees might be able to self-medicate, altering their foraging behavior when parasitized, so as to maximize their consumption of beneficial plant secondary metabolite compounds." But in layman terms, when the bees feel bad, they consume more medicinal plant nectar. Is this just further evidence of the amazing world of the ecosystem, or the bees actively looking for a fighting chance? What do you think? I'm Leo Ashcraft, Dark Matter News.
 
 [00:27:34] Art Bell:  
-And not to spoil the otherwise good mood, but here is Mister Cool in Australia. Yo, Mister Cool. Did you hear that Stephanie Seneff, who is a senior research scientist at MIT, said that at today's rate, in ten years, in ten years' time, one in every two children will be autistic? God, I-I mean, I've heard some terrible things, but that rates up near the top. Let me say it again, just in case you want to look it up. Did you hear that Stephanie Seneff, who is a researcher, scientist at MIT, said that at today's rate, in 10 years' time, one in every two children will be autistic? And if that isn't scary, I mean that rates right up there in my mind with a full invasion of Earth, frankly, which we also heard about last night. On "I'm Losing My Mind" line, you were on the air. Hello.
+And not to spoil the otherwise good mood, but here is Mister Cool in Australia. Yo, Mister Cool. Did you hear that Stephanie Seneff, who is a senior research scientist at MIT, said that at today's rate, in ten years, in ten years' time, one in every two children will be autistic? God, I mean, I've heard some terrible things, but that rates up near the top. Let me say it again, just in case you want to look it up. Did you hear that Stephanie Seneff, who is a researcher, scientist at MIT, said that at today's rate, in 10 years' time, one in every two children will be autistic? And if that isn't scary, I mean that rates right up there in my mind with a full invasion of Earth, frankly, which we also heard about last night. On "I'm Losing My Mind" line, you were on the air. Hello.
 
 [00:28:48] Caller 5:  
 Hey, Art.
@@ -725,7 +725,7 @@ Okay.
 Off in the distance, they saw something big, and they almost ran it over. So of course they slammed the brakes on.
 
 [00:48:13] Art Bell:  
-So you're in the- you're in the back- you're in the back seat with the kids?
+So you're in the back seat with the kids?
 
 [00:48:16] Caller 9:  
 I'm the back seat.
@@ -1530,7 +1530,7 @@ Yeah. Okay. She. But it just seems like people are nuts. It's just like there's 
 Right?
 
 [01:20:51] Caller 18 (Richard):  
-It's just like nothing. There's no consequences. I mean, it seems like so many people nowadays want to be like stars. If they do something stupid, or they put it on YouTube, it's like you-you got a mental case that goes out and shoots a bunch of people. He wants to go out in fashion, so they-the first thing they do is say, "So and so did this."
+It's just like nothing. There's no consequences. I mean, it seems like so many people nowadays want to be like stars. If they do something stupid, or they put it on YouTube, it's like you got a mental case that goes out and shoots a bunch of people. He wants to go out in fashion, so they-the first thing they do is say, "So and so did this."
 
 [01:21:13] Art Bell:  
 Yeah, you're right.

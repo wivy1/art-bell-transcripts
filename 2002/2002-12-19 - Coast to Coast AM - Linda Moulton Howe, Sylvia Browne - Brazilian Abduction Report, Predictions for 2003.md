@@ -1040,7 +1040,7 @@ Yes.
 What? Because of what you understand, what action will you take, if any? Or if you're not going to take any, personally, why?
 
 [01:30:15] Sylvia Browne:  
-Oh no, I would. I would move my family down to what my spirit guides always talked about as the Golden Triangle, whether you know, like Santa Fe, Arizona, around that that area, you know, because she says the New Mexico, the Phoenix, that's the safe place.
+Oh no, I would. I would move my family down to what my spirit guides always talked about as the Golden Triangle, whether you know, like Santa Fe, Arizona, around that area, you know, because she says the New Mexico, the Phoenix, that's the safe place.
 
 [01:30:33] Art Bell:  
 That's the safe place.
@@ -1769,7 +1769,7 @@ Well, see what happened was there was a fire in my neighborhood, and I was able 
 Oh.
 
 [02:15:03] Caller 3:  
-And anyhow, I wasn't able to get his three-year-old brother Bubba out. His name was Gerald. And it was just kind of a bad thing. We were on national TV together on that that program called The Other Side.
+And anyhow, I wasn't able to get his three-year-old brother Bubba out. His name was Gerald. And it was just kind of a bad thing. We were on national TV together on that program called The Other Side.
 
 [02:15:15] Sylvia Browne:  
 Yes, I remember.

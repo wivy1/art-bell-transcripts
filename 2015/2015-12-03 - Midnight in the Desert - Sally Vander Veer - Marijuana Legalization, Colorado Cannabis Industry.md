@@ -2137,7 +2137,7 @@ Yeah. Hey, is this me?
 It's you.
 
 [02:23:11] Caller 21:  
-All right. Hey, Sally, I just got a question for you. Kind of a comparison a bit between the legalities of, I guess, marijuana versus cigarettes. Like, why? Why are cigarettes legal, which they have numerous amounts of death each year, versus marijuana has, you know, zero amounts of death. Like what?
+All right. Hey, Sally, I just got a question for you. Kind of a comparison a bit between the legalities of, I guess, marijuana versus cigarettes. Like, why? Why are cigarettes legal, which they have numerous amounts of death each year, versus marijuana has, you know, zero amounts of death? Like what?
 
 [02:23:33] Art Bell:  
 Well, marijuana will irritate your lungs in sufficient quantities, sir. No question about that. We're coming to the end of the show, but Sally, if you want to address that-

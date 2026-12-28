@@ -194,7 +194,7 @@ The bad clones that get out.
 Yeah, don't make it past grade A if they're graded.
 
 [00:30:48] Art Bell:  
-What do you think of Charlie's theory that as these scientists claim, they're going to hobble this cell, hobble it so that if it escapes, it dies. So Charlie thinks God hobbled us here on Earth. In other words, we're here, but we can't go out there because there's no air out there, and we don't function well without air.
+What do you think of Charlie's theory that as these scientists claim, they're going to hobble this cell, hobble it so that if it escapes, it dies? So Charlie thinks God hobbled us here on Earth. In other words, we're here, but we can't go out there because there's no air out there, and we don't function well without air.
 
 [00:31:08] Caller 3 (Richard):  
 Well, I'm not sure about air, but we only use 10% of our brain power, so we may be hobbling ourselves.

@@ -3397,7 +3397,7 @@ Okay, it's off.
 Good.
 
 [02:27:57] Caller 17:  
-Yeah, I've been on the road, so I just I've been listening to the program here, and I haven't had a chance to write anything down. And one of you know I've got a lot of questions, but one of the things I want to know is how can I get a transcript of this because I haven't been able to catch it all.
+Yeah, I've been on the road, so I just I've been listening to the program here, and I haven't had a chance to write anything down. And one of you know I've got a lot of questions, but one of the things I want to know is how can I get a transcript of this because I haven't been able to catch it all?
 
 [02:28:13] Art Bell:  
 All right, sir. Listen to me. For those of you who want copies of this program, and I know there are going to be many, you can get them by calling 1-800-917-4278. That's 1-800-917-4278. East of the Rockies, you're on the air with Wayne Green. Hi.

@@ -2195,7 +2195,7 @@ It is, and I seem to recall an answer that was given going back to Contact, and 
 Right.
 
 [02:29:44] Art Bell:  
-How do you how do you prove that? Well, you can't.
+How do you prove that? Well, you can't.
 
 [02:29:48] Tess Gerritsen:  
 You can't.

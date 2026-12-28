@@ -305,7 +305,7 @@ Hey.
 Buddy, I really appreciate your kind words about Lance Armstrong. He, I think the American media is really overlooking this guy.
 
 [00:33:37] Art Bell:  
-Did you see the network coverage of the scientific work that they did on him to achieve, you know, begin to slice seconds off with aerodynamic changes in the helmet and the what he wears and every little tiny aspect. Everything. The bike Discovery Channel did it.
+Did you see the network coverage of the scientific work that they did on him to achieve, you know, begin to slice seconds off with aerodynamic changes in the helmet and the what he wears and every little tiny aspect? Everything. The bike Discovery Channel did it.
 
 [00:33:58] Caller 4 (Captain Spike Mike):  
 And he went and took his VO2 max test, which is a volume high oxygen.

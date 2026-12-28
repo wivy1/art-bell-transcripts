@@ -55,7 +55,7 @@ Okay, but but yeah, but I don't have him. I have you. Are you prepared to make t
 Yes, and this is an informed argument based on Stephen King. We have insectoid.
 
 [00:07:14] Art Bell:  
-Why would you? Why would you quote Stephen King as the one. I mean, why not Zecharia Sitchin, or I don't know any any Stephen King is a fiction writer.
+Why would you? Why would you quote Stephen King as the one? I mean, why not Zecharia Sitchin, or I don't know any any Stephen King is a fiction writer.
 
 [00:07:25] Caller 1:  
 Well, yes, we can't. We of course we can't talk about truth. You know, I mean the the-
@@ -303,7 +303,7 @@ I have.
 All right.
 
 [00:17:01] Caller 7 (Michelle):  
-And first of all, I would like to say that I'm not buying it just because that day is my birthday. So there's my- there's my little woohoo-
+And first of all, I would like to say that I'm not buying it just because that day is my birthday. So there's my little woohoo-
 
 [00:17:10] Art Bell:  
 That's a little weak, Michelle.
@@ -423,7 +423,7 @@ what was that?
 She's- I told her that she's looking at funding and financing from a civilian perspective. The military government, they write the checks. Money isn't really an issue to them. Don't you know that the IRS just lost $11 trillion that they refuse to take any responsibility for? It's not about money.
 
 [00:22:59] Caller 7 (Michelle):  
-Well, sure, but- but I guess what I'm saying is, is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
+Well, sure, but I guess what I'm saying is, is that I don't see how Jade Helm could be connected to this, because it seems to me like if this is as big as everyone's saying, you know, you can kiss your butt goodbye. Who cares? There's no need for Jade Helm if if this is what you're if what you're saying is going to happen.
 
 [00:23:19] Caller 5 (Ronald):  
 Well, let's say Jade Helm is supposed to end on September 15th, and President. And by the way, the Pope is coming to the United States to meet with the United Nations on the 23rd of September. But let's just say the government does tell us, hey, we've spotted an incoming body that's an extinction level event type of an asteroid, and all hell breaks loose. Now they have to, and a lot of people know that there are these deep underground military bunkers and safe places to go underground.
@@ -921,13 +921,13 @@ So we're in the path of Planet X, and we're all going to die.
 Ah, we're all going to die if we do not take cover or have some kind of protection, especially if there's not some kind of a metal shelter or storm drain that you can get into in a hurry. That's for sure.
 
 [00:43:20] Art Bell:  
-So a storm storm drain would would protect you
+So a storm drain would protect you
 
 [00:43:24] Caller 10 (Cody):  
 For sure because we're going to get pelted with tons and tons of different asteroids all over the planet.
 
 [00:43:29] Caller 8:  
-And and how do you expect to lift this manhole cover off of all of this stuff that's going to fall onto it? I'm curious of that.
+And how do you expect to lift this manhole cover off of all of this stuff that's going to fall onto it? I'm curious of that.
 
 [00:43:38] Caller 10 (Cody):  
 How am I going to lift the manhole cover off? I'm going to get in there hopefully before it starts happening.
@@ -1032,7 +1032,7 @@ Named Lucifer,
 They had to fight very hard, named Lucifer, to build that they've had for over ten twenty years now. It's the biggest infrared telescope in the world. What are they looking for? Why they they're telling us that's our fault and it's global warming. They know something bigger is going on.
 
 [00:47:03] Art Bell:  
-Do you honestly think it's good advice to tell people to go into a manhole when there could be when when when when there could be tsunamis coming over and you know the manhole would what fill up real quick?
+Do you honestly think it's good advice to tell people to go into a manhole when there could be tsunamis coming over and you know the manhole would what fill up real quick?
 
 [00:47:17] Caller 10 (Cody):  
 Right. Personally, it is good advice from evidence that I've heard from.
@@ -1245,7 +1245,7 @@ And but what I was really wondering is, you know, over the years we hear, we've 
 Yes.
 
 [00:54:03] Caller 14 (Disconnected Seventy Six):  
-I was curious that have you ever been shown anything or been told a story that that you felt that you could say was 100%? There has to be this story is true.
+I was curious that have you ever been shown anything or been told a story that you felt that you could say was 100%? There has to be this story is true.
 
 [00:54:19] Art Bell:  
 Yeah, the one I told you about the craft I saw. I mean, honestly, how? What else? You know, otherwise, it's stories on the phone, right? Whether it's from guests or callers or it's any secondhand knowledge is exactly that secondhand or thirdhand knowledge. When you see something and experience it yourself, then 100%.
@@ -1344,13 +1344,13 @@ Well, Jonathan Cahn is talking about a massive global, a massive.
 I am asking what you believe.
 
 [00:59:44] Caller 16 (Johnny):  
-I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and and and the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from Alex.
+I don't know. I see a lot of things coming. I see the financial collapse as a possibility. There is some talk about a meteor strike, but because the meteor strike thing comes from people, the government building these underground the dumbs they keep underground military bases, and the elite right now disappearing like they're all just for the hills. This is a lot of this stuff comes from Alex.
 
 [01:00:13] Art Bell:  
 I haven't seen from Alex Jones. I haven't seen any of the elite disappear. Save Rick Perry, who just bailed out today. I mean, the rest of them are prepared to go on CNN here in a few days, right? Have a big debate. So they're still there.
 
 [01:00:28] Caller 16 (Johnny):  
-Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the the real the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where I think Ron he's worried about like one video that says we're going to get by easier.
+Yeah, the whole thing seems to kick off really on the 13th. It's a 13th is the beginning of Rosh Hashanah. It's Rosh Hashanah, and it's also a partial solar eclipse. And then it goes to like the 28th, but the real person who kicked all this off was Jonathan Cahn, and he would be a great guest with you. I mean, he's just his stuff is very prophetic in nature. He's basically saying we are under judgment, and that's where I think Ron he's worried about like one video that says we're going to get by easier.
 
 [01:01:06] Art Bell:  
 Wait a minute! This would be God's judgment.
@@ -1362,7 +1362,7 @@ This is God's judgment on the United States for the sin that we've committed, th
 Yeah, which which one?
 
 [01:01:18] Caller 16 (Johnny):  
-Well, one is just turning away from God. I think this it starts with you know the current schools, you know stuff like that. And Jonathan makes the argument much better than I could. But but what he says is that you know we-
+Well, one is just turning away from God. I think this it starts with you know the current schools, you know stuff like that. And Jonathan makes the argument much better than I could. But what he says is that you know we-
 
 [01:01:32] Art Bell:  
 How about marrying people of the same sex? That's probably right in there.
@@ -1586,7 +1586,7 @@ Yeah, I kind of think that's the only positive.
 Oh, you know what? I'm so out of time. Hold on, hold on, hold on. I'll bring you back.
 
 [01:11:50] Leo Ashcraft:  
-Dark Matter News. I'm Leo Ashcraft. At least 87 people have died following the collapse of a crane in Mecca's Grand Mosque, with reports of at least 187 injured, according to Saudi Arabia director of civil defense. The accident is thought to have been caused by strong windstorms reported earlier this week, with storms uprooting trees attached to cranes in the area, the accident comes just weeks ahead of the annual Islamic Haj pilgrimage, which reports say have been riddled with human disasters in the past. Even though the country has provided extra measures in an attempt to prevent problems this year, new security checkpoints will be set up as well as new transportation put in place for those seeking to attend the pilgrimage. Still, this wasn't enough to prevent these potential natural disasters, which no one could have predicted prior to the event. The Saudi government will be opening a commission for inquiry into the official cause of the accident. A Chinese surgeon has joined forces with an Italian doctor to prepare for what would be the world's first human head transplant. A Russian man who suffers from a serious medical condition is set to become the first person to undergo the controversial procedure. The doctor said that the operation will change the course of history and could lead to cures for previously incurable conditions. The doctor announced at a science conference in the northeast China that he and his new partner plan to establish a dedicated medical team to give the man a new body. The scientist, who has reportedly received more than $2 million in academic and government funding, according to the paper, said the team won't give up just because their research is controversial. There exists deep in the woods of Ohio a place that locals have dubbed the portal to hell. Although the site is actually a storm drain, it's also become known as Satan's Hollow and is thought to be the gathering place of Satan worshippers and rumored to have been where sacrifices have occurred. They must have been pretty good because the legend claims they managed to open a doorway to hell for those living in the houses surrounding the Satan's Hollow. It isn't mere folklore, as WCPO-TV details. Screams are often said to be heard emerging from the tunnels throughout the night. These assertions were validated back in 2012 when paranormal filmmaker David Scott decided to investigate the tunnels of the drain. After the shoot, he posted the videos to YouTube, describing how absolutely terrified he was during his entire time in Satan's Hollow. So, what do you think? Out of control rumor or gateway to hell? Do you think you could work up the nerve to venture into Satan's Hollow. Imagine meeting your parents and you've not been born yet. Well, that just happened, claims a man from Saskatchewan, Canada. The 33-year-old man from Yorkton, Saskatchewan, claims he was driving home from work one winter evening and lost three hours of time. For his privacy, we will call him Fred. He says he drove home from work at 7:35 and walked in his house over three hours later. He claims the drive is normally five minutes. He said at the time he had no recollection of how he lost those three hours. Only after a few days did it become clear what had happened. He claims that he was transported back in time to 1977, where he went to a gas station and was greeted by a familiar smile. The gas attendant was friendly and had his girlfriend there as he was just getting off work. He acknowledged them and said hi and exchanged a smile. The gas jockey and the young girl then drove off in the gas attendant's charger. Now all this doesn't seem that strange, but Fred recognized them immediately as his parents before they were married. When Fred then asked his father about working at the gas station, his father said, "I haven't worked there since before you were born." He then said, "I remember it was painted white and blue, and it was by the library." His father was puzzled, and well, so are we. Did he travel through time, or what did happen that he has this vivid memory? I'm Leo Ashcraft, Dark Matter News.
+Dark Matter News. I'm Leo Ashcraft. At least 87 people have died following the collapse of a crane in Mecca's Grand Mosque, with reports of at least 187 injured, according to Saudi Arabia director of civil defense. The accident is thought to have been caused by strong windstorms reported earlier this week, with storms uprooting trees attached to cranes in the area, the accident comes just weeks ahead of the annual Islamic Haj pilgrimage, which reports say have been riddled with human disasters in the past. Even though the country has provided extra measures in an attempt to prevent problems this year, new security checkpoints will be set up as well as new transportation put in place for those seeking to attend the pilgrimage. Still, this wasn't enough to prevent these potential natural disasters, which no one could have predicted prior to the event. The Saudi government will be opening a commission for inquiry into the official cause of the accident. A Chinese surgeon has joined forces with an Italian doctor to prepare for what would be the world's first human head transplant. A Russian man who suffers from a serious medical condition is set to become the first person to undergo the controversial procedure. The doctor said that the operation will change the course of history and could lead to cures for previously incurable conditions. The doctor announced at a science conference in the northeast China that he and his new partner plan to establish a dedicated medical team to give the man a new body. The scientist, who has reportedly received more than $2 million in academic and government funding, according to the paper, said the team won't give up just because their research is controversial. There exists deep in the woods of Ohio a place that locals have dubbed the portal to hell. Although the site is actually a storm drain, it's also become known as Satan's Hollow and is thought to be the gathering place of Satan worshippers and rumored to have been where sacrifices have occurred. They must have been pretty good because the legend claims they managed to open a doorway to hell for those living in the houses surrounding the Satan's Hollow. It isn't mere folklore, as WCPO-TV details. Screams are often said to be heard emerging from the tunnels throughout the night. These assertions were validated back in 2012 when paranormal filmmaker David Scott decided to investigate the tunnels of the drain. After the shoot, he posted the videos to YouTube, describing how absolutely terrified he was during his entire time in Satan's Hollow. So, what do you think? Out of control rumor or gateway to hell? Do you think you could work up the nerve to venture into Satan's Hollow? Imagine meeting your parents and you've not been born yet. Well, that just happened, claims a man from Saskatchewan, Canada. The 33-year-old man from Yorkton, Saskatchewan, claims he was driving home from work one winter evening and lost three hours of time. For his privacy, we will call him Fred. He says he drove home from work at 7:35 and walked in his house over three hours later. He claims the drive is normally five minutes. He said at the time he had no recollection of how he lost those three hours. Only after a few days did it become clear what had happened. He claims that he was transported back in time to 1977, where he went to a gas station and was greeted by a familiar smile. The gas attendant was friendly and had his girlfriend there as he was just getting off work. He acknowledged them and said hi and exchanged a smile. The gas jockey and the young girl then drove off in the gas attendant's charger. Now all this doesn't seem that strange, but Fred recognized them immediately as his parents before they were married. When Fred then asked his father about working at the gas station, his father said, "I haven't worked there since before you were born." He then said, "I remember it was painted white and blue, and it was by the library." His father was puzzled, and well, so are we. Did he travel through time, or what did happen that he has this vivid memory? I'm Leo Ashcraft, Dark Matter News.
 
 [01:15:48] Art Bell:  
 And I'm sorry we got cut off. I realize I was right up against a break. A lot of times, I'm having so much fun with open lines, I blow breaks. So that was close. Hello.
@@ -1915,7 +1915,7 @@ And I had the great privilege of calling the night that the last interview with 
 Yes,
 
 [01:27:13] Caller 22 (Stephen):  
-And I was I spoke him that that night, and it somewhat changed my life. I was young then and very stupid and new agey and pretty deluded, and that one conversation put me on track, and I'll forever owe him that. May he rest in peace. But one thing, Art, one thing disturbs me. You and he alluded toward the end of the interview that that you guys had had some kind of a private talk.
+And I was I spoke him that that night, and it somewhat changed my life. I was young then and very stupid and new agey and pretty deluded, and that one conversation put me on track, and I'll forever owe him that. May he rest in peace. But one thing, Art, one thing disturbs me. You and he alluded toward the end of the interview that you guys had had some kind of a private talk.
 
 [01:27:45] Art Bell:  
 That is correct
@@ -2197,7 +2197,7 @@ Yes, and what are you, sir?
 I'm a rationalist, and I don't have to believe that.
 
 [01:33:26] Caller 23 (His Holy Eminence Junior):  
-You're a rationalist, which is a materialist, sir. Do you believe that there's a spiritual side to life? Do you believe in ESP? Do you believe in in dreams?
+You're a rationalist, which is a materialist, sir. Do you believe that there's a spiritual side to life? Do you believe in ESP? Do you believe in dreams?
 
 [01:33:35] Caller 15 (Matt):  
 No, I believe in ESPN. Yeah, I think it's 24 hours a day, more reliable.
@@ -2407,7 +2407,7 @@ Yeah, I had a few points I'd like to make to your atheist.
 Oh, really? Okay, let's do it. My atheist is right here. He's been waiting patiently, probably, pretty nearly ready to give up. It's been so long. So go ahead.
 
 [01:43:43] Caller 26 (Don):  
-Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist, and I'm probably not the most qualified to speak from a religious point of view. But one second. But I think the best evidence that science has to offer about the creation of the universe is the Big Bang theory. And I used to be an atheist myself, but then I got to thinking one night: How is it any easier to believe that everything we perceive to come from infinitesimal point of infinite energy than it is to believe in a supernatural force creating the universe.
+Okay, my name's Don. I'm calling from Amarillo, Texas, and I'm a retired chemist, and I'm probably not the most qualified to speak from a religious point of view. But one second. But I think the best evidence that science has to offer about the creation of the universe is the Big Bang theory. And I used to be an atheist myself, but then I got to thinking one night: How is it any easier to believe that everything we perceive to come from infinitesimal point of infinite energy than it is to believe in a supernatural force creating the universe?
 
 [01:44:33] Art Bell:  
 You sound out of breath. Are you okay?

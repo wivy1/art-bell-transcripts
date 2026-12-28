@@ -1859,7 +1859,7 @@ This is Hawk.
 Yes, Hawk.
 
 [02:11:10] Caller 30 (Hawk):  
-I am calling about a- a entity or entities that I encountered, and that have been continuing to follow me and members of my family throughout my life.
+I am calling about a entity or entities that I encountered, and that have been continuing to follow me and members of my family throughout my life.
 
 [02:11:32] Art Bell:  
 Okay.

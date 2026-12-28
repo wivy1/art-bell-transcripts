@@ -257,7 +257,7 @@ The problem is that it set a precedent and I was standing on the Brickell Bridge
 Sure.
 
 [00:20:26] Richard C. Hoagland:  
-And we're standing there being reflective and watching the sunset and watching the bay and watching the circle, you know, glide into dusk on that tem and he turned to me and he says, "You know Richard, I believe this is the first time in the State of Florida that Eminent Domain has been used to preserve an historical site."
+And we're standing there being reflective and watching the sunset and watching the bay and watching the circle, you know, glide into dusk on that tem and he turned to me and he says, "You know, Richard, I believe this is the first time in the State of Florida that Eminent Domain has been used to preserve an historical site."
 
 [00:20:50] Art Bell:  
 By the way, Gordon-Michael Scallion on my program last night, I don't know whether you know or not.
@@ -761,7 +761,7 @@ You talk about the X patterns created, correct?
 Yeah.
 
 [01:15:24] Art Bell:  
-Contrail X patterns. From the ground, how do we discern a difference in altitude between a jet at, let's say, 30- 36,000 feet, and a jet at 32,000 feet that have crossed each other's path. To the eye from the ground, it looks like an X and like they just crossed each other's path. But isn't couldn't that be an optical conclusion?
+Contrail X patterns. From the ground, how do we discern a difference in altitude between a jet at, let's say, 30- 36,000 feet, and a jet at 32,000 feet that have crossed each other's path? To the eye from the ground, it looks like an X and like they just crossed each other's path. But isn't couldn't that be an optical conclusion?
 
 [01:15:51] William Thomas:  
 It could be. I would say that under many conditions, as you just remarked, the winds aloft and temperature gradients that falls every 1,000 feet in altitude would disperse the contrails in a different way. At least in the photographs and videos I've seen, the contrails absolutely match in thickness and dispersion rates. So they cannot be too far apart in altitude.

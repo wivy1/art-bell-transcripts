@@ -214,7 +214,7 @@ And yeah, and I believe this this month, 13th to this month, is the anniversary 
 Yes,
 
 [00:34:30] Caller 3 (Walter):  
-And or the spirit of Mary, and I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and and the power that Jesus and the saints and...
+And or the spirit of Mary, and I believe that Mary's been appearing to me over the last couple of years now, and telling me to help get the word out about the miracle there and the power that Jesus and the saints and...
 
 [00:34:47] Art Bell:  
 So you think Mary has appeared to you?
@@ -232,7 +232,7 @@ Well, I don't know, but in the actual physical, in the actual form of a spirit a
 You can't.
 
 [00:35:22] Caller 3 (Walter):  
-And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost passed out when, when he thought it was moving.
+And so, like one thing that has been happening to me in the last few months is that I've been looking up at the moon and at Mars and praying the rosary and asking Mary if you can really have this power. Go ahead and move that in front of me, and I, I swear, I believe that it's been moving. And I have a friend of mine who almost passed out when he thought it was moving.
 
 [00:35:45] Art Bell:  
 And and well, that actually brings up a pretty interesting subject, sir. And I, you say your friend saw it, and so when you're talking about miracles, then you always have to wonder, I guess a little bit. At least I always have, whether miracles are actually apparent to all, or whether they're visual manifestations that only certain witnesses and people associated with the immediate event see, and that others do not. So you can't know about somebody like this. Oh, by the way, coming up in the next hour, we're going to be interviewing an abductee. I think you know Robert Miles is his name. He doesn't refer to himself as an abductee, but that certainly is what happened to him. And I scheduled this guest myself after he sent me direct information about his experience. He's written a book called *SafeSpace*, which is in part fiction. However, his experience and the experience from which he drew the information to write the book is not. And what you'll be hearing tonight is his personal story. First-time caller line, you are on the air. Hello.
@@ -510,13 +510,13 @@ Not at all.
 Not at all. So I mean, I'm trying to set all this up for what they're about here because it's kind of a big departure from what your life was until that moment when it happened, right?
 
 [00:52:39] Robert D. Miles:  
-Yes, and the moment when it happened was really the most startling thing that that has ever occurred in my life.
+Yes, and the moment when it happened was really the most startling thing that has ever occurred in my life.
 
 [00:52:46] Art Bell:  
 Well, okay. Where were you when it did happen?
 
 [00:52:50] Robert D. Miles:  
-Well, we were in the Hawaiian Islands and we were aboard that first vessel, and I had sailed around the islands with my partner for almost two years, and we had the boat moored in Ala Wai Yacht Harbor in Honolulu, and actually, Art, it might be hard to believe for a lot of people out there, but after living that way, you know, the surfing, the diving, the the living on the boat, the hard life,
+Well, we were in the Hawaiian Islands and we were aboard that first vessel, and I had sailed around the islands with my partner for almost two years, and we had the boat moored in Ala Wai Yacht Harbor in Honolulu, and actually, Art, it might be hard to believe for a lot of people out there, but after living that way, you know, the surfing, the diving, the living on the boat, the hard life,
 
 [00:53:21] Art Bell:  
 The hard life. You were enduring, yes.
@@ -678,7 +678,7 @@ Well, and I don't think a lot of what we're going to be talking about is logical
 When you say there've been developments in physics and other sciences and areas, did you mean to say that confirm things that you learned?
 
 [01:01:18] Robert D. Miles:  
-Exactly. Yeah, things that I've learned and things that that were told to me, and things that you know people are experiencing out there. Things that to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are from a class three civilization, which has the power to harness billions of suns.
+Exactly. Yeah, things that I've learned and things that were told to me, and things that you know people are experiencing out there. Things that to a primitive level society, and I would call Earth that because we haven't even yet reached the point where we can contain and control the energies of our own natural resources, let alone the sun. And these people are from a class three civilization, which has the power to harness billions of suns.
 
 [01:01:53] Art Bell:  
 Now, the class zero to class three civilization thing, as you're well aware, is from Dr. Michio Kaku, who I'm going to have, by the way, back on the 19th, I think. But I'm sure that's where you're drawing this general generality.
@@ -1011,7 +1011,7 @@ And a young child. Okay, so that's it.
 Yeah.
 
 [01:15:35] Art Bell:  
-Oh. And and how much of the craft did the three of you, as passengers, occupy? I'm trying to get a sense of the size.
+Oh. And how much of the craft did the three of you, as passengers, occupy? I'm trying to get a sense of the size.
 
 [01:15:44] Robert D. Miles:  
 Probably, I would think that the craft in actual size was maybe 100 feet in diameter,
@@ -1512,7 +1512,7 @@ I I saw.
 In other words, they showed you images of Lemuria, for example, prior to the great flood.
 
 [01:42:22] Robert D. Miles:  
-Exactly, and the tilting of the planet, which was the method that that has been used to tilt the Earth on its axis, which devastates the populations and you know changes the whole eco structure. Had been used many, many times on Earth, and if and you know yourself, you probably studied Earth changes, And how many times the Earth has gone through these cycles?
+Exactly, and the tilting of the planet, which was the method that has been used to tilt the Earth on its axis, which devastates the populations and you know changes the whole eco structure. Had been used many, many times on Earth, and if and you know yourself, you probably studied Earth changes, And how many times the Earth has gone through these cycles?
 
 [01:42:47] Art Bell:  
 Yes.
@@ -1539,7 +1539,7 @@ Yes.
 When in reality, it has nothing to do with who they really are or what they're really all about. And if a person is able to first of all discover the truth that we're not evil. We're basically good. And that this whole mechanism of power and control, and possession, is a series of implanted goals and fears that are induced and actually Enlarged upon.
 
 [01:45:46] Art Bell:  
-So they-they're like our. To us, they are God, right? Is that-is that too outrageous?
+So they're like our. To us, they are God, right? Is that-is that too outrageous?
 
 [01:45:54] Robert D. Miles:  
 You know, they have godlike abilities.
@@ -1590,7 +1590,7 @@ I thought you were describing the present state of the planet.
 I think that's pretty much it. Isn't it? Well,
 
 [01:51:28] Art Bell:  
-Yeah, yes. In other words, that that we continue in this desperate, crazy existence we have right now, and it gets worse. The weather changes, the earth changes, all of it as one possible disastrous future.
+Yeah, yes. In other words, that we continue in this desperate, crazy existence we have right now, and it gets worse. The weather changes, the earth changes, all of it as one possible disastrous future.
 
 [01:51:44] Robert D. Miles:  
 And you know, I don't think that there's everyone out there that wants that outcome. And I think that we, as individuals and as a collective group that is connected up, can make a change in that reality. Because reality, as I've been told and shown, is basically agreement. And that if we can agree to rid ourselves of these, I won't call them negative impressions, although we're certainly being bombarded with negative impressions all the time. But with those negative possibilities, that we can take back control, we can wrestle back control of our planet and of our future, and we don't have to experience that level now. To say that we won't, you know, I have no idea. That that really hangs in the balance, and that's one of the reasons I appreciate the opportunity to be on your show, is because the message is we need to change that, and we need to have examples and models, and we need to know about. And thanks to you, and other people like you, we hear about the good things too. We hear about the new types of energy devices, and we experience the changes in society every day that are for the good and for the better, because mankind can work together. This, you know, we can.
@@ -1848,7 +1848,7 @@ Find
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:09:42] Art Bell:  
-It certainly is. My guest is amazing, Robert D. Miles, and he's been there, done that. Where? Venus, actually. Jupiter. I guess it was Jupiter. And and he's he's got one hell of a story. I mean, it's the Federation, folks. It's like the Borg, almost. It's the good guys, the bad guys, and Earth, and we're a prison planet, and it's fairly wild stuff. We'll get right back to him.
+It certainly is. My guest is amazing, Robert D. Miles, and he's been there, done that. Where? Venus, actually. Jupiter. I guess it was Jupiter. And he's got one hell of a story. I mean, it's the Federation, folks. It's like the Borg, almost. It's the good guys, the bad guys, and Earth, and we're a prison planet, and it's fairly wild stuff. We'll get right back to him.
 
 [02:10:19] Art Bell:  
 Well, all right, Robert D. Miles is here, and I have several questions, and then we'll go to the phones and take some questions from all of you as well. A rare opportunity indeed, Robert. Did you? I'm going to hit you with some fast questions. All right.
@@ -1932,7 +1932,7 @@ Uh-huh.
 Are there- Replicants are with us now on Earth?
 
 [02:12:58] Robert D. Miles:  
-Absolutely, and replicants have been in control of this planet and placed in charge for you know many, many thousands and thousands of years, and they not only control the planet, they actually control the operation of the planet in terms of its overall monetary systems and its overall distribution systems and the whole way we we live and
+Absolutely, and replicants have been in control of this planet and placed in charge for you know many, many thousands and thousands of years, and they not only control the planet, they actually control the operation of the planet in terms of its overall monetary systems and its overall distribution systems and the whole way we live and
 
 [02:13:31] Art Bell:  
 And so you would say that a lot of our government officials are replicants.
@@ -2022,7 +2022,7 @@ You sold one story. You first wrote *SafeSpace*. That was a short story, and tha
 That's correct. Yes, I worked with Peter Guber and Douglas Trumbull, who did 2001.
 
 [02:20:10] Art Bell:  
-Right. That's pretty heavy heavy stuff, I would say, Columbia. And so there are those who will say you wrote this book and did the I'm sorry, short story, and now the book and and the motion picture and all the rest of it. It's just something you're doing to sell books or whatever. People say that. I mean, they are saying that. They're on my screen here. What? How do you answer that?
+Right. That's pretty heavy heavy stuff, I would say, Columbia. And so there are those who will say you wrote this book and did the I'm sorry, short story, and now the book and the motion picture and all the rest of it. It's just something you're doing to sell books or whatever. People say that. I mean, they are saying that. They're on my screen here. What? How do you answer that?
 
 [02:20:36] Robert D. Miles:  
 Well, first of all, I came back very, very much filled with my mission, which was to take this information. It was like I was to be you know the herald or the messenger to put the information out. And the most I published a short story manuscript, and after the first thousand run, one landed in the hand of a producer, which sold the story idea to Columbia, and I worked for two years with them. And unfortunately, the Regent Varce, who actually the mission is to save the planet, ends up being a villain. And fortunately, the whole thing never went into production. So the mission is not fulfilled with the writing of the *SafeSpace* story, and with the establishment of the network, the digital network that's out there now. I think that the time is right, and I think that you know the truth. People, when they read it, they'll either sense that it has truth in it, or they won't.

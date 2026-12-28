@@ -2143,7 +2143,7 @@ First statement is: since I haven't talked to you in quite a while, I'm glad you
 I'm glad you're back. What is your question, sir?
 
 [02:44:46] Caller 22:  
-My question is: if you made a statement earlier from a previous caller, what to do in a time like this, and you suggested gold. What about the guy that has to live week to week, has a mortgage and he can't invest in the stock market or gold. What do you foresee for those people? Because I consider them more average than.
+My question is: if you made a statement earlier from a previous caller, what to do in a time like this, and you suggested gold. What about the guy that has to live week to week, has a mortgage and he can't invest in the stock market or gold? What do you foresee for those people? Because I consider them more average than.
 
 [02:45:09] Gerald Celente:  
 Oh yeah, you know they are the average. You're right. The things to do is to cut debt. That's your biggest thing. You know, stop going out and buying stuff that you don't need.

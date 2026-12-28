@@ -2125,7 +2125,7 @@ Well, I mean, one never knows. 40-year-olds drop dead all the time. That's true,
 Yes.
 
 [02:19:01] Art Bell:  
-So, then ultimately, how do you think a court would rule if we begin to have all the solid evidence we need that there really are these creatures, and that they're somewhere in between an ape and a man. Maybe not with the, you know, he used an interesting phrase with apologies. Retarded, he said.
+So, then ultimately, how do you think a court would rule if we begin to have all the solid evidence we need that there really are these creatures, and that they're somewhere in between an ape and a man? Maybe not with the, you know, he used an interesting phrase with apologies. Retarded, he said.
 
 [02:19:26] Robert W. Morgan:  
 Yeah.

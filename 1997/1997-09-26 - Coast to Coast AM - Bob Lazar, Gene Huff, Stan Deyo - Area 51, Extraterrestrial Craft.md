@@ -1211,7 +1211,7 @@ You know, I had to be led through everything. The first demonstration that was p
 You bet, Bob.
 
 [02:08:55] Gene Huff:  
-Not to interrupt too much, but didn't you say that that reactor put out as much power as Hoover Dam.
+Not to interrupt too much, but didn't you say that that reactor put out as much power as Hoover Dam?
 
 [02:09:02] Bob Lazar:  
 I really, I remember I recorded all the data I had about it, but off the top of my head now, I don't remember. Anyway, that's the output of the reactor.

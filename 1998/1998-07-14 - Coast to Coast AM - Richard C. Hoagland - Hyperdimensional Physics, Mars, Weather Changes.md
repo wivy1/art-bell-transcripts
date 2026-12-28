@@ -1027,7 +1027,7 @@ And the Secretary of State sliding into the governorship. So in essence, this is
 I know.
 
 [01:10:13] Richard C. Hoagland:  
-And can you understand why the powers that be will do everything, including maybe move the damn planet to keep her from being elected.
+And can you understand why the powers that be will do everything, including maybe move the damn planet to keep her from being elected?
 
 [01:10:21] Art Bell:  
 I know.

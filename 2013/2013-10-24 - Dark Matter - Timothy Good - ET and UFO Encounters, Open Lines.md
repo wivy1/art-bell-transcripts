@@ -1120,7 +1120,7 @@ Well, thank you. Listen, and last thing, you know, I wanted to say that every si
 I appreciate your call. Thank you very much, and take care. So there you have it, and now we've got a zillion Skype calls. There, they're just coming in by the boatload. So let's go here to Arizona and Bill. Hi, Bill.
 
 [02:04:32] Caller 11 (Bill):  
-Oh, hi, Art. Yeah, first time caller listener. I'm really I'm kind of concerned with your first story. The whole thing in Japan and Fukushima. Those people. Those people are volunteering to die. That are going to be doing those rods, and we all need to really have our minds focused that that they can all get it done. Otherwise, it's been great to listen to you, Art. If tomorrow doesn't go well, I really
+Oh, hi, Art. Yeah, first time caller listener. I'm really I'm kind of concerned with your first story. The whole thing in Japan and Fukushima. Those people. Those people are volunteering to die. That are going to be doing those rods, and we all need to really have our minds focused that they can all get it done. Otherwise, it's been great to listen to you, Art. If tomorrow doesn't go well, I really
 
 [02:05:11] Art Bell:  
 This is not. First of all, understand it's not tomorrow. Although I always worry about tomorrow. But this is going to be going on for about a year. It's going to take them about a year to transfer these fuel rods safely, and it's all going to be a human operation. This is scary stuff.
@@ -1468,7 +1468,7 @@ I don't know what it is. I don't. I'm. I don't believe in UFOs, but you know, I 
 Broke the sound barrier.
 
 [02:24:20] Caller 17 (Dave):  
-Oh, I'm going to say 50 yards. And created a vapor ring, in because the air is moist that time of morning down there. Created a vapor ring and was gone. I mean, gone. It went down the. It went down the valley. It didn't gain no altitude, but it went down the valley like you'd shot it out of a gun.
+Oh, I'm going to say 50 yards. And created a vapor ring, in because the air is moist that time of morning down there. Created a vapor ring and was gone. I mean, gone. It went down the valley. It didn't gain no altitude, but it went down the valley like you'd shot it out of a gun.
 
 [02:24:42] Art Bell:  
 So, Dave, what do you mean you don't believe in UFOs? You don't believe your own eyes.

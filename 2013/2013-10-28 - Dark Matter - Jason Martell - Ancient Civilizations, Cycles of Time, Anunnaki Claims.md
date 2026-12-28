@@ -39,7 +39,7 @@ You're most welcome. I really am looking forward to this. I want to qualify the 
 Well, I know you're a seasoned pro in these topics, so it's kind of an honor for me to just have these conversations directly with you and see how you respond.
 
 [00:18:44] Art Bell:  
-Okay, good. So what we're talking about here is man, or something before man. In other words, something so old that it rose up as a civilization of sorts and became extinct before we ever arrived on the planet. You know, human beings Is that fair?
+Okay, good. So what we're talking about here is man, or something before man. In other words, something so old that it rose up as a civilization of sorts and became extinct before we ever arrived on the planet. You know, human beings. Is that fair?
 
 [00:19:10] Jason Martell:  
 Yes, no, that's pretty much right on the head, Art. You know, diving into that a little deeper. Basically, you know, when I first started to look into these topics, I was 21. I'm now 39, and I started to be very interested in realizing that most of the ancient cultures that we're aware of, the infamous ones, the Egyptians and Mayans and India and such-they're all referencing a lost culture. Now we only talk about it as Atlantis or Lemuria, but science has actually been turning the tables in the last 15 years in that topics like Atlantis or these lost civilizations are really starting to come back into the scientific focus to find cultures that existed beyond what we know of today, as Sumer, ancient Egypt, which we put that date at around 3,800 BC, is when the civilizations that we know of today kind of sprung up out of the Stone Age.

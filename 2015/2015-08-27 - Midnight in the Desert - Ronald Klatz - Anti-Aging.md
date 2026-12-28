@@ -1137,7 +1137,7 @@ You know, if they're a grape, not grape, they're a raisin.
 Yeah, raisin.
 
 [01:18:04] Ronald Klatz:  
-You know, no nobody wants that. We're talking about you know seeing you know the oldest that that I want to see myself or anyone else become is a great 65-year-old. Okay. And if you look at the people in Hollywood, I mean, just look at some of the you know the Hollywood actors and the actresses. You know, these people in their seventies and eighties and eighty-five.
+You know, no nobody wants that. We're talking about you know seeing you know the oldest that I want to see myself or anyone else become is a great 65-year-old. Okay. And if you look at the people in Hollywood, I mean, just look at some of the you know the Hollywood actors and the actresses. You know, these people in their seventies and eighties and eighty-five.
 
 [01:18:27] Art Bell:  
 I know it's very suspicious.

@@ -863,7 +863,7 @@ Yeah.
 There has apparently been, and this is based on public testimony to Congress, some high-level exchanges between our military and theirs, in which our military folks have said to the Russians, "By the way, if your computer systems stop on January 1st, don't think that it's a malicious attack on our part. Please don't push the buttons."
 
 [01:35:38] Art Bell:  
-Did you know that there was a launch, an announced launch from Scandinavia not long ago, which caused the Russians to come within about two minutes or less of a full retaliatory strike against us because for some reason they hadn't been notified of the launch and they saw this as something over toward them from us.
+Did you know that there was a launch, an announced launch from Scandinavia not long ago, which caused the Russians to come within about two minutes or less of a full retaliatory strike against us because for some reason they hadn't been notified of the launch and they saw this as something over toward them from us?
 
 [01:36:03] Edward Yourdon:  
 Well, there's a long history of glitches, problems, accidents, and so on. One of the early stories about our missile defense software is that it detected the moon as an incoming missile.

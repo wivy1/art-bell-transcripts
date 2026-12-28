@@ -265,7 +265,7 @@ Well, yes, but I mean, poor people need guns too.
 Yes.
 
 [00:31:05] Art Bell:  
-All right. Thank you. Oh, how does this happen to us? A new creature, huh? How does this happen? Why are we blessed with a new creature, and particularly something so horrible, reptilian-like, ugly, and thirsty for of all things blood. Shh, west of the Rockies, you're on the air.
+All right. Thank you. Oh, how does this happen to us? A new creature, huh? How does this happen? Why are we blessed with a new creature, and particularly something so horrible, reptilian-like, ugly, and thirsty for of all things blood? Shh, west of the Rockies, you're on the air.
 
 [00:31:30] Caller 6:  
 Hi. Oh, hi, Art. Calling from Albuquerque.
@@ -2399,7 +2399,7 @@ No, because I'll tell you why our courts are a sham. That's why they know what g
 Well...
 
 [02:45:23] Caller 39 (Kevin):  
-And that the courtroom is not a place where truth comes out. I got a letter from a guy in Arizona the other day that is in prison for 18 years, and he tried to bring in the Constitution of Arizona, the Constitution of the United States, and the Declaration of Independence, and they said, "Oh, that those can't be brought into court. They're excluded because they're hearsay. You would have had to have been a signer of one of those documents to bring it in. See, I think that's what the Freemen are a little bit afraid of is the fact that they may be prosecuted prosecuted on a law that is pursuant to one of those documents, and yet they would not be able to bring that document in to look for the original intent of that document because of the rules of evidence they'd be excluded. And now there would have the cameras excluded, so no one could see what these criminal judges are up to.
+And that the courtroom is not a place where truth comes out. I got a letter from a guy in Arizona the other day that is in prison for 18 years, and he tried to bring in the Constitution of Arizona, the Constitution of the United States, and the Declaration of Independence, and they said, "Oh, that those can't be brought into court. They're excluded because they're hearsay. You would have had to have been a signer of one of those documents to bring it in." See, I think that's what the Freemen are a little bit afraid of is the fact that they may be prosecuted prosecuted on a law that is pursuant to one of those documents, and yet they would not be able to bring that document in to look for the original intent of that document because of the rules of evidence they'd be excluded. And now there would have the cameras excluded, so no one could see what these criminal judges are up to.
 
 [02:46:20] Art Bell:  
 Are you are you are you there, caller?

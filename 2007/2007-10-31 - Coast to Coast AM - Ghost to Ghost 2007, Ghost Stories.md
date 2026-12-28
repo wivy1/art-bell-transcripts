@@ -43,7 +43,7 @@ Tacoma, Washington.
 All right.
 
 [00:08:58] Caller 2 (Raul):  
-I'm going to just tell you a real quick story. Probably about I'd say is about 20 years ago. I was me and I was living with this friend of mine in this duplex, and just out of the blue, all of a sudden, I started getting all these scratches on my on my like soft parts of my body, like underneath my legs where my calves are.
+I'm going to just tell you a real quick story. Probably about I'd say is about 20 years ago. I was me and I was living with this friend of mine in this duplex, and just out of the blue, all of a sudden, I started getting all these scratches on my like soft parts of my body, like underneath my legs where my calves are.
 
 [00:09:19] Art Bell:  
 Big wide scratches, or like cat scratches, or
@@ -1021,7 +1021,7 @@ Oh, that'd be it. I'll tell you if I had, if we had dual dreams, went in, found 
 Thank you so much.
 
 [01:25:43] Art Bell:  
-Take care. That's a freaky one. Can you imagine that having a dual dream about your daughter raising up out of the bed and being slammed to the floor, and then going in the other room and finding her, albeit asleep, on the floor. Oh my God! Wildcard line, you're on the air. Good morning.
+Take care. That's a freaky one. Can you imagine that having a dual dream about your daughter raising up out of the bed and being slammed to the floor, and then going in the other room and finding her, albeit asleep, on the floor? Oh my God! Wildcard line, you're on the air. Good morning.
 
 [01:26:02] Caller 21:  
 Excuse me. I was drinking. I wasn't expecting you to pick up. Drinking orange juice got stuck. Okay. Hi there. Hi. I got a good one for you.

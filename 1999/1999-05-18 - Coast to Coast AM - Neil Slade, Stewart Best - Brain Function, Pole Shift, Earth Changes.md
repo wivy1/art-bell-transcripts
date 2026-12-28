@@ -2143,7 +2143,7 @@ Well, this is not a question. It's going to be a comment. What I'd like to say i
 Oh yes,
 
 [02:18:16] Caller 5 (Desmond):  
-those are prophecy made by the Prophet Muhammad that there would be numerous earthquakes to increase as time ends. There will be numerous landslides. those predicted to be in the east, the west, and the south. And after this, I find this very amazing. You talked about an Indian woman, No Eyes, I think that was the name, who prophesized a green haze. In the Islamic religion, it is prophesized that there will become, during the end of time, a smoke.
+those are prophecy made by the Prophet Muhammad that there would be numerous earthquakes to increase as time ends. There will be numerous landslides, those predicted to be in the east, the west, and the south. And after this, I find this very amazing. You talked about an Indian woman, No Eyes, I think that was the name, who prophesized a green haze. In the Islamic religion, it is prophesized that there will become, during the end of time, a smoke.
 
 [02:18:41] Art Bell:  
 Really?

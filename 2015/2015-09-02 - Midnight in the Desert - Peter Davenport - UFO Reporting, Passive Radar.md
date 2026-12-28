@@ -224,7 +224,7 @@ Passive radar.
 Twenty and a half years ago. I came up with the idea in January, late January of 1995. I've written articles about it. I've been to. I've approached four billionaires.
 
 [00:33:19] Art Bell:  
-Okay, let me stop you. Radar folks sends out a signal, and that signal hits something and bounces back, and we go, oh, that's a plane or that's something, whatever. It that's the way it works. It sends out a signal, bounces back from the metal on the craft, and we see it on a screen. So, Peter, explain When you say passive radar, how can that possibly be?
+Okay, let me stop you. Radar folks sends out a signal, and that signal hits something and bounces back, and we go, oh, that's a plane or that's something, whatever. It that's the way it works. It sends out a signal, bounces back from the metal on the craft, and we see it on a screen. So, Peter, explain: When you say passive radar, how can that possibly be?
 
 [00:33:50] Peter Davenport:  
 Yeah. What the passive means is that the radar I'm discussing does not generate its own transmitted signal. It does not have a transmitter.
@@ -911,7 +911,7 @@ Can I just stop you right there? I mean, they found the flaperon, right? It went
 Yeah, I have, and I don't know what the correct answer to that is, Art. I just don't know. I don't have the information available to me.
 
 [01:50:44] Art Bell:  
-It just can't be, Peter. How could they not identify it? For one thing, a triple seven has never crashed and you know into the ocean before. So it almost has to be that. Have they not opened it and looked at the numbers. I mean, even when it was still on land, they were looking. Were cameras zooming in on the numbers?
+It just can't be, Peter. How could they not identify it? For one thing, a triple seven has never crashed and you know into the ocean before. So it almost has to be that. Have they not opened it and looked at the numbers? I mean, even when it was still on land, they were looking. Were cameras zooming in on the numbers?
 
 [01:51:07] Peter Davenport:  
 Yeah. And then there's an alternative explanation, Art, and that is the possibility that that flaperon was planted by disinformation agents. And I have no evidence. It's just something I allow for. I think our governments are lying to us, lying through their teeth to us in many respects. In with respect to the economy, with respect to the Federal Reserve, with respect to the financial markets, they're just lying to us. They're trying to keep a very bad situation from worsening dramatically, and when it comes apart, it's going to be like it's spring-loaded. I suspect this is my bias. This is my interpretation of future events as they could happen. So they probably are willing to go to that extent to build or obtain a flapper on, even go so far as to put the proper numbers on it, so people will say, "Well, yes, it crashed in the ocean, and that's that," and have people forget about it.

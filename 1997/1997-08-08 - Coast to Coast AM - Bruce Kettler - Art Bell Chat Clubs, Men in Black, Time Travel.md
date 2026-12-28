@@ -2240,7 +2240,7 @@ So you would consider that Stanton would be a control on Richard, to a certain e
 Yeah. One other suggestion, a rather disturbing phenomenon I don't think people have even heard of is that discussed in an Ira Levin's book called Sliver.
 
 [01:50:05] Art Bell:  
-Before you get into that, I've got to tell you about a call I got from Richard. It was about a week ago, and he was telling me he was listening to this show, and there was this guy on it. He was being serious, and he said, "You know, I have never been so frustrated. My whole point: this guy would not come to the point, and I just broke out in laughter. I just totally cracked up. And Richard said, "Well, Richard, real serious." And he said, "I know what you're thinking. That's awful. Anyway, go ahead."
+Before you get into that, I've got to tell you about a call I got from Richard. It was about a week ago, and he was telling me he was listening to this show, and there was this guy on it. He was being serious, and he said, "You know, I have never been so frustrated. My whole point: this guy would not come to the point," and I just broke out in laughter. I just totally cracked up. And Richard said, "Well, Richard, real serious." And he said, "I know what you're thinking. That's awful. Anyway, go ahead."
 
 [01:50:35] Caller 18:  
 Well, the concept of you know hotels and apartments using pinhole surveillance cameras and how do you know if you're a victim? Well, you don't. You'd have to get a sweep done of the place. I'd like to leave you though with a prediction. I really see a lot a big increase in the rate of airplane crashes and wildfires. I don't know about you, but I see those as two possible quickening phenomena.

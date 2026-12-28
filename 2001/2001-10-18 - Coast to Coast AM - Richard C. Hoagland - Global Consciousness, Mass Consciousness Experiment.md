@@ -1839,7 +1839,7 @@ Right.
 Indicates a level of seriousness because we've been funding all these guys. This is what is so incredibly pathetic and tragic. We brought some of this on ourselves by funding the bin Ladens of the world.
 
 [02:44:08] Art Bell:  
-I know, but look, it was Richard. It was a different world, and we were funding the Mujahideen to fight the Soviets, which at the time seemed like a pretty spiffy idea. We were because we were. I'll tell you why. Again, unfortunate, but perhaps at the time necessary. We didn't like what was going on in Iran, and if Iraq and Iran were at each other's throats, that was a pretty good thing. And I think we were very much afraid that if we got rid of Saddam, Iraq would become exactly like Iran.
+I know, but look, it was, Richard. It was a different world, and we were funding the Mujahideen to fight the Soviets, which at the time seemed like a pretty spiffy idea. We were because we were. I'll tell you why. Again, unfortunate, but perhaps at the time necessary. We didn't like what was going on in Iran, and if Iraq and Iran were at each other's throats, that was a pretty good thing. And I think we were very much afraid that if we got rid of Saddam, Iraq would become exactly like Iran.
 
 [02:44:42] Richard C. Hoagland:  
 My point is this.
@@ -1998,7 +1998,7 @@ Well, we've got data from around the world in those Princeton graphs to prove it
 You know, actually, somebody mentioned to me on the past three or four months that there is going to be an upcoming struggle that's going to be between good and evil, and I just kind of noticed that now that everything's happening, it's amazing the hell out of me, and I'm also concerned with some other issues. If I can get your opinion, maybe what you think about what's going on in the East, possibly with China and our relationships with them, because I notice we've been a little rocky with them, and the media isn't exactly telling us everything.
 
 [02:57:59] Richard C. Hoagland:  
-Well, don't you find it interesting that in the middle of this crisis, with the House abandoning Capitol Hill, which I thought was a disgraceful precedent, the president gets on Air Force One, and tonight is in China of all places.
+Well, don't you find it interesting that in the middle of this crisis, with the House abandoning Capitol Hill, which I thought was a disgraceful precedent, the president gets on Air Force One, and tonight is in China of all places?
 
 [02:58:13] Art Bell:  
 Yes, he is.

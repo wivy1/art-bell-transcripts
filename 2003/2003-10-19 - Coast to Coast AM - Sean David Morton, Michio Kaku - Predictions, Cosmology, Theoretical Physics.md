@@ -260,7 +260,7 @@ Would be well, it would. It would get to the point of where well, already, for e
 Yo, Mount Rainier. Now I'm jumping around, but I kind of know how people are going to want to hear things. You're going to make a specific prediction about the eruption of Mount Rainier. That's going to get lot of people's attention.
 
 [00:30:01] Sean David Morton:  
-This is the biggest, the most, and most shocking one. For many, many years, I've known that the trigger for a large number of prophecies and predictions that are going to happen on the West Coast are all directly linked to the eruption of Mount Rainier. Mount Rainier is considered the most dangerous volcano in North America. The weak side of Mount Rainier faces the city of Seattle. There are so many people. There are something like 25,000 people that that have actually built homes directly in the volcanic flumes coming down from Rainier. So when we put this into the code, Mount Rainier, the code specifically said Mount Rainier will erupt in 1811, and it gave the first date of the eruption for Mount Rainier, and the second date it said and will erupt also in 2005.
+This is the biggest, the most, and most shocking one. For many, many years, I've known that the trigger for a large number of prophecies and predictions that are going to happen on the West Coast are all directly linked to the eruption of Mount Rainier. Mount Rainier is considered the most dangerous volcano in North America. The weak side of Mount Rainier faces the city of Seattle. There are so many people. There are something like 25,000 people that have actually built homes directly in the volcanic flumes coming down from Rainier. So when we put this into the code, Mount Rainier, the code specifically said Mount Rainier will erupt in 1811, and it gave the first date of the eruption for Mount Rainier, and the second date it said and will erupt also in 2005.
 
 [00:30:45] Art Bell:  
 All right. Now I want to know something about these predictions. It sounds, as I listen to you, like what's coming from you now is more Bible code than it is Sean. Or is it Sean and Bible code?
@@ -344,7 +344,7 @@ It's not one thing, Art. It's literally a you can sort of look at it as the retu
 No, by yes. By the way, the markets. Anything short term for the market? As you can see, it's taken sort of an upturn. Things are a little bit better in the markets of late. What do you see?
 
 [00:39:10] Sean David Morton:  
-Well, that's been, you know, my prediction from the get-go has been is that that we would hit an economic wall in 2000, and from 1997 on, I was saying this on your show that we would see a huge collapse on the markets in 2000, specifically in October. It happened exactly like I said. That we would then have a malaise going through from 2000 until about 2003. We would then see the economy begin to pick up from 2003 to 2005. You nailed it with recoveries in the technology sector.
+Well, that's been, you know, my prediction from the get-go has been is that we would hit an economic wall in 2000, and from 1997 on, I was saying this on your show that we would see a huge collapse on the markets in 2000, specifically in October. It happened exactly like I said. That we would then have a malaise going through from 2000 until about 2003. We would then see the economy begin to pick up from 2003 to 2005. You nailed it with recoveries in the technology sector.
 
 [00:39:36] Art Bell:  
 So you see this recovery continuing through 2005.

@@ -525,7 +525,7 @@ So you saw and saw red.
 Yes.
 
 [00:18:11] Art Bell:  
-Yes. Do you think that? So, so you then do think that we are mortal beings? That even your vampire lusting body will pass away in the normal human lifespan, or do you think is there some reason to believe that the ingestion of blood and whatever all will bring some kind of immortality to you? That that you will live a longer natural lifespan?
+Yes. Do you think that? So, so you then do think that we are mortal beings? That even your vampire lusting body will pass away in the normal human lifespan, or do you think is there some reason to believe that the ingestion of blood and whatever all will bring some kind of immortality to you? That you will live a longer natural lifespan?
 
 [00:18:37] Morgan:  
 I would like to think so. I know that my human body will die, but while I'm here now...
@@ -681,7 +681,7 @@ And that wouldn't be you.
 No.
 
 [00:24:52] Art Bell:  
-So so there's some troubled portion of the vampire world.
+So there's some troubled portion of the vampire world.
 
 [00:24:59] Morgan:  
 Yes, a small segment of teens, mostly, mostly teens.
@@ -1953,7 +1953,7 @@ Absolutely. I have seen it enough during out-of-body experiences. Matter of fact
 Well, then, how do you figure what happened to me? I hate people who tell old stories, and I've told this before, but there's a big audience that's never heard it. I was in Paris, lying in bed. We were on vacation. I was with my wife. Everything was great, spiffy. I was trying to fall asleep or asleep. I don't know which. I can't even remember now. And I, it happened in a flash, William, in an unmeasurable amount of time, or nobody could measure the time. And I was suddenly up out of my body, over the city of Paris, out of my I was, and I was in this instant world of the most pleasurable, ecstatic, all comprehending, wonderful place that I'd ever been in my whole life. It was words just can't describe what I felt. And then, bang! It ended, and I was back in my body, and shocked, and waking my wife up, and driving her nuts, saying, "You wouldn't believe what just happened to me." And that's the only time it's ever happened.
 
 [01:11:12] William Buhlman:  
-And and you know that you just described what has happened to millions of people around the world, because it's often it's just a totally spontaneous event, and bang, you're floating up into the sky or at your ceiling or just floating out of your body somewhere. And most of the people that, according to the survey, most of the people found it to be an incredibly enjoyable experience. Now, not all, but just like you, you had it's a remarkable experience, and it and it it changes people's lives because I've received many a letter from an atheist that that has told me that they are no longer an atheist after an OBE. It's like the old foxhole story.
+And you know that you just described what has happened to millions of people around the world, because it's often it's just a totally spontaneous event, and bang, you're floating up into the sky or at your ceiling or just floating out of your body somewhere. And most of the people that, according to the survey, most of the people found it to be an incredibly enjoyable experience. Now, not all, but just like you, you had it's a remarkable experience, and it and it it changes people's lives because I've received many a letter from an atheist that has told me that they are no longer an atheist after an OBE. It's like the old foxhole story.
 
 [01:11:58] Art Bell:  
 I you know guess people would have different reactions, right? But that I didn't. I don't think I came away with some great new understanding of God.

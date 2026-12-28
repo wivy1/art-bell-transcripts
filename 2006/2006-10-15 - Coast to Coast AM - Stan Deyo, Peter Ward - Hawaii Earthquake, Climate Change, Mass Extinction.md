@@ -851,7 +851,7 @@ Well, that's a tough one. I think you know. I think I might go for the latter. I
 Right.
 
 [01:36:37] Peter Ward:  
-You tell him? Of course, they always tell him. They have to by whatever ethics there are. But wouldn't it be nicer to just go up till the last couple of days, and then you're finally told it. I think of the agony, knowing that sort of the end is near. So that's a really tough ethical question. Luckily, I'm a peon; I never have to worry about it.
+You tell him? Of course, they always tell him. They have to by whatever ethics there are. But wouldn't it be nicer to just go up till the last couple of days, and then you're finally told it? I think of the agony, knowing that sort of the end is near. So that's a really tough ethical question. Luckily, I'm a peon; I never have to worry about it.
 
 [01:36:57] Art Bell:  
 Well, not so much of a peon, professor. It is entirely possible that you would come to be in possession of this sort of knowledge, and you would have that ethical question when it came to: Do I tell the people in power about it? Do we get a lot of scientists together, sign a letter, send it to the president? What do we do?

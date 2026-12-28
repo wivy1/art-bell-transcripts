@@ -850,7 +850,7 @@ There was this asteroid coming towards Earth.
 Yes.
 
 [01:20:50] Eric Brende:  
-And that was the only way that anyone could think of to stop it, and that might happen someday in the future. So even a nuclear bomb has possibly a healthy use that would benefit mankind. So, I just think it's the overuse or the misuse that's really detrimental, and it's so prevalent that that I can't start. I can't sound like I have a very negative attitude towards technology, but I think it's more of the attitude that something good can be made very bad through excess, like gold under the King Midas touch. Gold is a great thing, but if everything you turn, everything you touch turns to gold, that's not a good thing.
+And that was the only way that anyone could think of to stop it, and that might happen someday in the future. So even a nuclear bomb has possibly a healthy use that would benefit mankind. So, I just think it's the overuse or the misuse that's really detrimental, and it's so prevalent that I can't start. I can't sound like I have a very negative attitude towards technology, but I think it's more of the attitude that something good can be made very bad through excess, like gold under the King Midas touch. Gold is a great thing, but if everything you turn, everything you touch turns to gold, that's not a good thing.
 
 [01:21:35] Art Bell:  
 What do you think would happen if suddenly this country, for whatever reason, just go out on a limb here and imagine it suddenly embraced everything the Minimites did, and it threw off all its technology? A country as dependent on it as we are, but we all somehow came to this great understanding of the better way to live-the one you've been describing tonight. Do you think this country would survive?
@@ -1523,7 +1523,7 @@ Yeah, I do say that. What if they did?
 Well, but I don't think they have to. I mean, if we if global population pressures get to the point where people will be forced to live in otherwise inhospitable areas, then of course, by all means, bring in the technology that will make that possible. If we have to colonize other planets, for that matter.
 
 [02:14:21] Art Bell:  
-But would your position be that the fact of the matter is, people don't have to live in Alaska. People don't have to live in the desert. People don't have to live in these places. They can darn well live someplace where a Minimite lifestyle works. Is that it?
+But would your position be that the fact of the matter is, people don't have to live in Alaska? People don't have to live in the desert. People don't have to live in these places. They can darn well live someplace where a Minimite lifestyle works. Is that it?
 
 [02:14:34] Eric Brende:  
 Well, I mean, I think that's the short, practical answer. But I mean, if I really wanted to address what he's getting at, is you know, if we have to live in a place that is very inhospitable to human anatomy, and we have no other option, then of course, bring in the technology that'll make it habitable. If we ever have to colonize other planets, if we run out of room here, I'm sure we're going to have to make technological adaptations. So

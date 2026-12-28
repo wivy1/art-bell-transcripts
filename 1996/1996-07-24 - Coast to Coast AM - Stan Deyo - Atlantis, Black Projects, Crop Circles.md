@@ -2769,7 +2769,7 @@ Yes,
 Which did. I'm really concerned whether whether or not the government. I suppose they're going to be somewhat honest about it, but I don't know. It seems to me the
 
 [02:34:45] Art Bell:  
-Look a scenario given to us last night. I thought was the good one. Let's just play with it. Let's assume that somebody called an agency in the government and said, "We're about to knock down a commercial flight with a stinger. This is a warning. Next time it might be Air Force One, which, by the way, has quite a bit of defense on board. Also a 747. But let's just say such a threat was made, and then the 747 taken down. Would the government report that to us? the answer is, hell no, no, no. They wouldn't tell us that.
+Look a scenario given to us last night. I thought was the good one. Let's just play with it. Let's assume that somebody called an agency in the government and said, "We're about to knock down a commercial flight with a stinger. This is a warning. Next time it might be Air Force One," which, by the way, has quite a bit of defense on board. Also a 747. But let's just say such a threat was made, and then the 747 taken down. Would the government report that to us? the answer is, hell no, no, no. They wouldn't tell us that.
 
 [02:35:20] Caller 41 (Jim):  
 Yeah, I want to make a comment about the lady the other night that was really getting on your case about the defense missile system. Yeah, really. I think that I'm a man of peace, but I'm fully aware that men of peace must be fully prepared for war, because men of war always destroy the peace. And

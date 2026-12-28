@@ -1059,7 +1059,7 @@ The what's I think the problem here. Well, a lot of us have heard Gerald Celente
 Oh dear.
 
 [02:09:21] Caller 2 (Richard):  
-And I don't think things are going to straighten out unless. And I've heard you not say anything about this capital gains taxes with the rich, production coming back to this country, corporate taxes. Goldman Sachs reported this last quarter 1% they paid in taxes over 37% last quarter because they moved offshore into the islands and until these things are addressed I don't I think you're seeing economic anarchy at hand and I think Gerald Celente makes some really good points I will listen for your answers and again I hope you all have a great new year.
+And I don't think things are going to straighten out unless. And I've heard you not say anything about this capital gains taxes with the rich, production coming back to this country, corporate taxes. Goldman Sachs reported this last quarter 1% they paid in taxes over 37% last quarter because they moved offshore into the islands and until these things are addressed I don't I think you're seeing economic anarchy at hand and I think Gerald Celente makes some really good points. I will listen for your answers and again I hope you all have a great new year.
 
 [02:10:11] Art Bell:  
 All right, you too. Take care. All right. Well, in some ways I see his point, Catherine.

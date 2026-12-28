@@ -569,7 +569,7 @@ All right, buddy. Thank you very much.
 All right, take care.
 
 [00:37:15] Art Bell:  
-Keep your head down. I always had thought about that. You've seen it in many movies, and of course, Nebraska has a number of silos in it. And can you imagine walking out to grab your paper one Sunday morning and seeing about a million ICBMs in lift phase, boost phase. Wildcard line, you're on the air. Hi.
+Keep your head down. I always had thought about that. You've seen it in many movies, and of course, Nebraska has a number of silos in it. And can you imagine walking out to grab your paper one Sunday morning and seeing about a million ICBMs in lift phase, boost phase? Wildcard line, you're on the air. Hi.
 
 [00:37:38] Caller 10 (Dave):  
 Hey, that's me.

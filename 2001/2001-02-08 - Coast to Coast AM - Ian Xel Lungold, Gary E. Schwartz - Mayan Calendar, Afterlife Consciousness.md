@@ -2192,7 +2192,7 @@ Okay, first, can I say, Art, welcome back. Glad to have you around.
 Thank you.
 
 [02:45:40] Caller 7:  
-All right, Dr. Schwartz, would you agree with me that the place that we pass to on the other side is a better place than this. Do you normally agree with that assumption?
+All right, Dr. Schwartz, would you agree with me that the place that we pass to on the other side is a better place than this? Do you normally agree with that assumption?
 
 [02:45:53] Gary E. Schwartz:  
 Well, you know that's a wonderful question. Let's assume for the moment that this hypothesis is correct. Okay, that when we do die, we continue. Now the question is, is it quote better or not? And I think that answer depends on what we mean by better. If what you mean by better is, do we have more freedom, i.e., are we less constrained? For example, by a physical body, all of the data suggest that we have more freedom. However, if you were to ask, do we lose anything by being in the spiritual world? Again, data suggest that there's a price that you pay for not being in a physical body. So there's a wonderful song that James Taylor recently has on a on his album called Hourglass, and where the line goes, blind in the Buddha land, and it goes, we were walking in paradise, never did notice, blind in the par in blind in the Buddha land, searching for solace, and it goes on to talk about how that we never realized that we were actually here and just didn't know it. And I guess what I'm trying to share with you, caller, is obviously the answer is I don't know, but I think that it's a great question. What's your opinion?

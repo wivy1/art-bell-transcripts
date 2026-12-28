@@ -1485,7 +1485,7 @@ Too bad our bodies are not. Doctor, hold on. We're at the top of the hour. I pro
 Definitely a hardcore creationist, Carl Edward Baugh, Dr. Baugh is my guest, and if you have questions for him, and I bet you do, then come on, let's rock!
 
 [02:10:16] Art Bell:  
-All right, we're just about to go back to lines, but Steve, I get these questions, Doctor, by computer. Steve in Toronto, Canada, asks a pretty good one. Since Doctor Baugh is so literal in his interpretations of the Bible, then if God started us from Adam and Eve, how do you explain the people of Nod that Cain encountered, and how do you explain all these different races.
+All right, we're just about to go back to lines, but Steve, I get these questions, Doctor, by computer. Steve in Toronto, Canada, asks a pretty good one. Since Doctor Baugh is so literal in his interpretations of the Bible, then if God started us from Adam and Eve, how do you explain the people of Nod that Cain encountered, and how do you explain all these different races?
 
 [02:10:39] Carl Edward Baugh:  
 All right, the standard interpretation misinformation is that Cain went to the land of Nod, found a wife, and married her. So did he marry half gorilla? Did he marry a person of another race? What's the question? Well, the biblical record doesn't say he went to the land of Nod and found a wife. The biblical record states that Cain went to the land of Nod and knew his wife. The word "knew" there is the word for family relationship, sexual intercourse. In other words, Cain went to the land of Nod

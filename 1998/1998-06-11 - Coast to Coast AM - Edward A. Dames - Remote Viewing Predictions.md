@@ -335,7 +335,7 @@ Interesting. You say you may chose not to participate in it, meaning if there's 
 That's correct.
 
 [01:38:42] Art Bell:  
-Alright. Ed, when was it on my program, and I'd have to go back to the archives 'cause we've done shows for a long time now, that you predicted winds that nobody had ever heard of. You predicted the jet stream actually, you said, coming down on deck.
+Alright. Ed, when was it on my program, and I'd have to go back to the archives 'cause we've done shows for a long time now, that you predicted winds that nobody had ever heard of? You predicted the jet stream actually, you said, coming down on deck.
 
 [01:39:12] Edward A. Dames:  
 That was two years ago.

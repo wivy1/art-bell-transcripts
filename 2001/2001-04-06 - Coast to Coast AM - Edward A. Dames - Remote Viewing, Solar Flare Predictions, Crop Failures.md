@@ -1424,7 +1424,7 @@ Jail trouble?
 Maybe. I'm holding some aces, but you know I can use those aces up.
 
 [01:49:19] Art Bell:  
-Yeah, I understand. Barry from San Rafael, California, asks via Fast Blast: Have you ever looked at the concept of Adam and Eve, you know, the whole creation, Genesis concept. Have you ever looked at that?
+Yeah, I understand. Barry from San Rafael, California, asks via Fast Blast: Have you ever looked at the concept of Adam and Eve, you know, the whole creation, Genesis concept? Have you ever looked at that?
 
 [01:49:37] Edward A. Dames:  
 I have not. That would be a full-blown project, Art, technical remote viewing project. I have not mounted a project like that.
@@ -1595,7 +1595,7 @@ Yeah, I was. That's really odd, where that shooting occurred. The first graduati
 I had no idea.
 
 [02:00:41] Edward A. Dames:  
-1967\. So it really struck home, and I, you know, I had asked to go toe-to-toe with Father Martin when he, Father Malachi Martin, when he suggested that remote viewing might be mind bending in a way. To paraphrase him, and now sometimes I feel like you know I'm going toe to toe with this dark shadow that seems to be hovering around people. A couple years ago, I said, "Art, there's no precedent for children killing children. Why are children killing children? Why is that happening?" And that's when we got into this really dark zone. What's going on at the collective consciousness level that is affecting children so much? Is it simply cultural conditioning, television, and movies, and that kind of thing, or is it something else that we can't see. That is why I subjected that phenomenon to remote viewing in a professional sense, and that's when you run up against this dark shadow. And I think it's time to go toe-to-toe with that shadow because it's taking, it's targeting children. Whatever that is, that field effect, that entity, that creature from the id, whatever you wish to call it, is going after children because children are the future, Art.
+1967\. So it really struck home, and I, you know, I had asked to go toe-to-toe with Father Martin when he, Father Malachi Martin, when he suggested that remote viewing might be mind bending in a way. To paraphrase him, and now sometimes I feel like you know I'm going toe to toe with this dark shadow that seems to be hovering around people. A couple years ago, I said, "Art, there's no precedent for children killing children. Why are children killing children? Why is that happening?" And that's when we got into this really dark zone. What's going on at the collective consciousness level that is affecting children so much? Is it simply cultural conditioning, television, and movies, and that kind of thing, or is it something else that we can't see? That is why I subjected that phenomenon to remote viewing in a professional sense, and that's when you run up against this dark shadow. And I think it's time to go toe-to-toe with that shadow because it's taking, it's targeting children. Whatever that is, that field effect, that entity, that creature from the id, whatever you wish to call it, is going after children because children are the future, Art.
 
 [02:01:55] Art Bell:  
 Ed, how do you know that it's not that being you remote viewed that I still don't think you should have?

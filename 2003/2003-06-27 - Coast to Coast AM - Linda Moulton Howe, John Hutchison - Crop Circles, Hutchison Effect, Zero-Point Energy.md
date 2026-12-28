@@ -2164,7 +2164,7 @@ Yes, indeed you are. You're on.
 Crazy.
 
 [02:13:47] Caller 1:  
-Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one. Well, not necessarily one on one, but be in a room with you and be able
+Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one? Well, not necessarily one on one, but be in a room with you and be able
 
 [02:14:21] Caller 1:  
 To.

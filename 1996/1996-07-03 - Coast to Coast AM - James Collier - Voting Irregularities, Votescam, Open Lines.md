@@ -2164,7 +2164,7 @@ No, I don't. But I'm saying it over the air, and if Mike Wallace wants to disput
 All right, east of the Rockies, you're on the air with James Collier. Hello.
 
 [01:38:53] Caller 16:  
-Hello. It seems to me that something also very topical in parallel are the Russian elections, and I also read something in the Village Voice in recent issue where a Western diplomat was quoted by the author as saying, "Yes, we know that everybody knows that Yeltsin rigged the elections. He's in illegally, but you see, he has just bombed the parliament and killed about 140 elected parliament members. Therefore, we didn't want to embarrass him or say anything against him. And I, and you know, it's incredible that this guy that has taken over the media that gets billions of dollars in in effect campaign contributions from the West to be as a earlier caller said, a capitalist lackey for the Western corporations to rape the former Soviet Union. That even one of his own allies, Yavlinsky, has said that he has rigged the election.
+Hello. It seems to me that something also very topical in parallel are the Russian elections, and I also read something in the Village Voice in recent issue where a Western diplomat was quoted by the author as saying, "Yes, we know that everybody knows that Yeltsin rigged the elections. He's in illegally, but you see, he has just bombed the parliament and killed about 140 elected parliament members. Therefore, we didn't want to embarrass him or say anything against him." And I, and you know, it's incredible that this guy that has taken over the media that gets billions of dollars in in effect campaign contributions from the West to be as a earlier caller said, a capitalist lackey for the Western corporations to rape the former Soviet Union. That even one of his own allies, Yavlinsky, has said that he has rigged the election.
 
 [01:39:46] Art Bell:  
 All right, look, we will ask about the Russian elections. We're coming down to the bottom of the hour. Where are you calling from, sir?
@@ -3811,7 +3811,7 @@ Thank you.
 And take care. You do have to think about that one a little bit, don't you? I mean, what if they would have gone back to communism, but somebody managed to rig it so that the reforms continued? West of the Rockies, you're on the air. Hello.
 
 [02:51:23] Caller 38:  
-Hi, Art. Good morning. I haven't heard you do an update lately on Art's Parts, and I was just wondering what's the status of that right now.
+Hi, Art. Good morning. I haven't heard you do an update lately on Art's Parts, and I was just wondering what's the status of that right now?
 
 [02:51:30] Art Bell:  
 More serious all the time. There's going to be a big update on them this Sunday on Dreamland. All right. They're undergoing some very significant testing at the moment.

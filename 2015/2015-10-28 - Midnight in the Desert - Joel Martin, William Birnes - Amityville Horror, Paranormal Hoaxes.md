@@ -869,7 +869,7 @@ All we know is this: that this particular non-official cover officer for the CIA
 Okay,
 
 [01:08:43] William Birnes:  
-So but it was like a disc, and he said that what the person told him because he did have a conversation with this person before he gave him his injection, and what the person said was that that there was data on that disc, mathematical data, was the best he could explain. Was the best way he could explain it, mathematical symbols and equations and things like that that he didn't understand, but that he believed that there would be people to whom that would make sense.
+So but it was like a disc, and he said that what the person told him because he did have a conversation with this person before he gave him his injection, and what the person said was that there was data on that disc, mathematical data, was the best he could explain. Was the best way he could explain it, mathematical symbols and equations and things like that that he didn't understand, but that he believed that there would be people to whom that would make sense.
 
 [01:09:20] Art Bell:  
 And so Malachi was retrieving this not for the Vatican, not as a religious artifact, but for the CIA,
@@ -1109,7 +1109,7 @@ I would say,
 And I wanted-I just want to know, Art Bell, when are you going to come out of the closet about your connections to the CIA?
 
 [01:37:01] Art Bell:  
-Oh, I did that years ago. People used to call me up all the time and say, "You're in the CIA," and I-I got sick of it, so I just started saying, "Yep." So.
+Oh, I did that years ago. People used to call me up all the time and say, "You're in the CIA," and I got sick of it, so I just started saying, "Yep." So.
 
 [01:37:09] Caller 2 (John):  
 Yes. Okay. All right. That's that was my question.

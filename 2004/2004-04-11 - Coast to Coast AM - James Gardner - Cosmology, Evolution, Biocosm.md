@@ -1199,7 +1199,7 @@ I suppose yes, it would. Where do you go in trying to nail this down, theory-wis
 Well, I'm in the process right now of attempting to develop other possible tests, in addition to those that we talked about earlier about the search for extraterrestrial intelligence and the prediction of the emergence of transhuman intelligence. For instance, I want to see if it is in fact true that, and to what degree it is true that the physical universe, the laws and constants of nature, are optimized for the emergence of life. I mean, are there ways in which
 
 [01:34:20] Art Bell:  
-Well, what would happen, for example, if you went back and created, or I'm sorry, you don't have to go back to create, but went back and created a sort of a biodome, if you will, with all the accurate soups and conditions that must have been present at the moment that life emerged. You could try and prove it that way.
+Well, what would happen, for example, if you went back and created, or I'm sorry, you don't have to go back to create, but went back and created a sort of a biodome, if you will, with all the accurate soups and conditions that must have been present at the moment that life emerged? You could try and prove it that way.
 
 [01:34:45] James Gardner:  
 That would be one way. Another is obviously to keep searching, searching patiently, as we are doing on Mars right now, but search on other planetary venues.

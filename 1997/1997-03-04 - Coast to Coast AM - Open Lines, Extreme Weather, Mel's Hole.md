@@ -429,7 +429,7 @@ All right. You ever heard of that before?
 No.
 
 [00:25:08] Caller 6 (Michael):  
-Hey, gee, it's been such a long time since I've talked to you. There's a few things I want to run by you. You know, are you aware that many of the people that come on your show, I could go and look at like a New Age bookstore listing, they're all there.
+Hey, gee, it's been such a long time since I've talked to you. There's a few things I want to run by you. You know, are you aware that many of the people that come on your show, I could go and look at like a New Age bookstore listing, they're all there?
 
 [00:25:22] Art Bell:  
 Oh yeah.

@@ -2072,7 +2072,7 @@ Yes.
 But so many of the, so much of corporate America was in the business of selling it, and in the end, we couldn't staunch the flow.
 
 [02:56:04] Art Bell:  
-Well, I know. I might as well laugh, I guess. And here from Lance in Denver, Colorado, have you ever remote viewed a major physical event that we think took place millions of years ago, like the K-T boundary meteorite event that supposedly zonked the dinosaurs.
+Well, I know. I might as well laugh, I guess. And here from Lance in Denver, Colorado, have you ever remote viewed a major physical event that we think took place millions of years ago, like the K-T boundary meteorite event that supposedly zonked the dinosaurs?
 
 [02:56:24] Ed Dames:  
 Not that only one major event that was very fascinating in terms of the study. In my institute, we have students that come in and during the some of the higher level courses, they bring their own projects with them. One was a geologist who was very interested in why the woolly mammoths in Siberia were flash frozen in place with food still in their mouths and stomachs.

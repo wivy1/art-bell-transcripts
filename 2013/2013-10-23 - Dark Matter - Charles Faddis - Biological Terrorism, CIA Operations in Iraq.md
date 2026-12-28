@@ -86,7 +86,7 @@ Bad as anthrax may be, I can envision a biological organism, as you pointed out,
 Well, you know, you got a couple of things that are going on in that vein. First of all, we're facing terrorist threats from people who are obviously prepared to die. In fact, in many cases, seeking death in the course of attacking us because that guarantees they're going to paradise. So, if a guy is willing to strap himself with explosives and blow himself to pieces to kill people. He's certainly willing to, for instance, infect himself with a disease and serve in that way as a human bomb. The other thing that's going on is there already is a lot of research with basically with engineering pathogens. This has been very controversial in the U.S. We have labs where they have been working basically taking a look at things they're afraid of, like the avian flu, and they're afraid it will mutate because these organisms mutate and evolve all the time. They're afraid that they'll mutate and develop the capacity to be transmitted much more readily directly from human to human. And so what they do is they then deliberately try to engineer it to do that so they can figure out how to defend against it. If you think about that, that's a little you know and here therein lies the rub, right? That's the controversy. Is like, okay, wait. So you're afraid that this might happen. So we're creating it. So you're making it happen. And what happens when that organism gets loose out of that lab, either unintentionally or because, you know, one of your lab assistants took it out in a vial and handed it off to some group? You've just doomed us all. Like, you know.
 
 [00:26:40] Art Bell:  
-Yes. Yes. Is is there is there actually the potential for something so contagious, so deadly that it would be suicidal to release it? Do you know such an organism exists?
+Yes. Yes. Is there actually the potential for something so contagious, so deadly that it would be suicidal to release it? Do you know such an organism exists?
 
 [00:26:54] Charles Faddis:  
 So you mean suicidal in the sense that it's going to kill everybody? Or
@@ -221,7 +221,7 @@ Yeah, I don't non-existent. We were hiding in the mountains with the Kurds. That
 Well, exactly.
 
 [00:40:38] Charles Faddis:  
-Like in my- like in My Cousin Vinny.
+Like in My Cousin Vinny.
 
 [00:40:40] Art Bell:  
 Yeah, yeah.
@@ -347,7 +347,7 @@ You know, I think you know. All kidding aside, in order to get yourself targeted
 Become an enemy combatant.
 
 [00:56:05] Charles Faddis:  
-You would have to do something like that. Now, I think what you could much more easily do, especially these days in Washington, is put yourself in a position where nobody's going to come and put a bullet in your head, but they-they're going to-they're going to prosecute you. They're going to pull your security clearance. They're going to do all sorts of other things to put pressure on you and make you shut up and make you be quiet.
+You would have to do something like that. Now, I think what you could much more easily do, especially these days in Washington, is put yourself in a position where nobody's going to come and put a bullet in your head, but they're going to prosecute you. They're going to pull your security clearance. They're going to do all sorts of other things to put pressure on you and make you shut up and make you be quiet.
 
 [00:56:31] Art Bell:  
 Well, in the case of a CIA operative, if he were to begin to turn, that would be far more dangerous than somebody from Cleveland, Ohio, who decides to join Al Qaeda in Somalia. I mean, you could potentially do so much more damage. So, I would think you would be a special threat.
@@ -425,7 +425,7 @@ Yeah, but this is you know this horse is out of the barn, the ship sailed, whate
 Gee, for these radicalized Muslims, I'm shocked that that not only do you get all the formulas wrong as they may be, but a lot of porn. You said, "Gosh, that that
 
 [01:04:03] Charles Faddis:  
-Is a shocker." But yeah, massive quantities, and only and only by the way, the most disgusting porn. So it really it's got to be the cruder and more offensive and more degrading the better. So how you how you square that with the purity of your religious principles? I'm not quite sure, but
+Is a shocker." But yeah, massive quantities, and only and only by the way, the most disgusting porn. So it really it's got to be the cruder and more offensive and more degrading the better. So how you square that with the purity of your religious principles? I'm not quite sure, but
 
 [01:04:26] Art Bell:  
 That was my point. Yeah, so and that's almost universally true.
@@ -857,7 +857,7 @@ Well, you're going to go to whoever you need to go to get whatever the informati
 Exactly
 
 [02:22:21] Charles Faddis:  
-Just from simple observation stuff that that we can't see. He can tell us about the airport. He can tell us about the customs procedures. He can tell us, yeah. And so, if that's actually something we're looking for, and we don't have another way to get it, then whatever it takes.
+Just from simple observation stuff that we can't see. He can tell us about the airport. He can tell us about the customs procedures. He can tell us, yeah. And so, if that's actually something we're looking for, and we don't have another way to get it, then whatever it takes.
 
 [02:22:39] Art Bell:  
 Gotcha. All right, let's move on to something else. The Pakistanis are constructing nuclear weapons quickly as they can, and of course, there are a lot of people in Pakistan who would like to get one or two if they can. How worried should we be that the Pakistanis are going to find a way to hand a nuclear weapon to somebody we don't want to have it?
@@ -869,7 +869,7 @@ We should be really, really, really worried. I could probably add a few more ril
 When we did go get Bin Laden, we didn't tell Pakistan. This upset them greatly. Had we actually told Pakistan or anybody in the military or, I guess, the political structure in Pakistan, would we have still found Bin Laden, in your opinion?
 
 [02:25:53] Charles Faddis:  
-I'm not sure, but I am sure that it was absolutely the right decision not to tell them. That the risk- that the risk was way too high that he would have been tipped off. I mean, where Bin Laden was found is in a relatively modest-sized Pakistani city
+I'm not sure, but I am sure that it was absolutely the right decision not to tell them. That the risk was way too high that he would have been tipped off. I mean, where Bin Laden was found is in a relatively modest-sized Pakistani city
 
 [02:26:12] Art Bell:  
 Mm-hmm.

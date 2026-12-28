@@ -44,7 +44,7 @@ Of course. I mean, I mean, it's like the euthanasia cruise. I mean,
 That's another one.
 
 [00:24:51] Art Bell:  
-Why would anybody intentionally choose to run in full of a in front of a gigantic animal with horns, intent on running you through or trampling you. One.
+Why would anybody intentionally choose to run in full of a in front of a gigantic animal with horns, intent on running you through or trampling you? One.
 
 [00:25:01] Caller 1:  
 I totally agree. I totally agree. Also, I heard that they're supposed somebody's trying to start one in Nevada. There.

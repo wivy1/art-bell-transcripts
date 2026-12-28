@@ -2180,7 +2180,7 @@ That's true.
 But the thing we're not yet seeing, and I've been looking and I can't find, is descriptions of how elastic the economy is going to be, how gradually is it going to get worse, or how abruptly is it going to get worse. We see lots of pictures of where the number of barrels of oil.
 
 [02:45:24] Art Bell:  
-All right, all right. That's a really good question, Matt. Well, how drastic, you know, how drastic a slide, and how quick, and so forth.
+All right, all right. That's a really good question, Matt. Well, how drastic, you know, how drastic a slide, and how quick, and so forth?
 
 [02:45:33] Matt Savinar:  
 Conservatively, we'll be losing 1.5% to 3% of our supply per year. You couple that with we need conservatively 1.5% to 3% extra to feed economic growth. So that's a 3% to 6% shortfall between what we need for economic growth and what we able to pull on the ground, and that's conservatively like the report that just came out from Petroleum Review. A lot of countries are declining at a rate of 10, 15, 20%, and the rate of decline is picking up. Now you throw on top of that disruptions in supply due to terrorism and war and issues like that,

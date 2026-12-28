@@ -328,7 +328,7 @@ You can make your judgment. This is just a thought. You know, people people read
 Right.
 
 [00:34:25] Caller 5 (James):  
-These aliens, you know, apparently have done a lot of research on human beings and know somewhat of how we tick and how we ingest information, I would assume. But these crop circles are humongous. You know, I don't know if you've ever have you ever been actually been to one and seen one.
+These aliens, you know, apparently have done a lot of research on human beings and know somewhat of how we tick and how we ingest information, I would assume. But these crop circles are humongous. You know, I don't know if you've ever have you ever been actually been to one and seen one?
 
 [00:34:46] Art Bell:  
 No, but I don't have to go to one, sir, to appreciate the dimensions of them. I've got photographs on my website, as you know.

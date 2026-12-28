@@ -1205,7 +1205,7 @@ Doctor, doctor, we're at the bottom of the hour. Hold on, we'll be right back. P
 We're talking with Professor Bart Kosko about his book Heaven in a Chip. Some of you might say, "Sounds like hell in a chip." We'll talk about some of that in a moment. I kind of wonder if I were to be uploaded and wake up and find myself in a machine. Otherwise, I'm the same. I'm Art Bell. I'm every bit the Art Bell I am right now. Except I'm in a machine. I am a machine. No, I'm in a machine. If I did this while I was still alive, what would the other Art Bell be doing? And would we be the same individuals from that moment on out, learning experiencing, feeling, being tortured, loved-how you love a machine. Well, I do know how you love a machine, but it's not really the same. You get some of the questions that I'm about to ask. There may not be answers for them, but we'll try. Obviously, I'm going to be pushing Professor Kosko into some science fiction-like areas, although maybe not, Professor. As I just asked on the air, if and you said all of this might be possible by the year twenty-what?
 
 [01:05:09] Bart Kosko:  
-Well, the question is, how long will it take to have computer chips that have the sheer processing power of your brain.
+Well, the question is, how long will it take to have computer chips that have the sheer processing power of your brain?
 
 [01:05:15] Art Bell:  
 Right.
@@ -1475,7 +1475,7 @@ A prophetic song, I imagine so. We'll ask in a moment. My guest is Professor Bar
 Yes, it does, Art, and bless you for playing it. I have to tell you this: when I was a young boy in a farm in Kansas, I and my friends would sit around listening to that, smoking pot, talking about the future, and that had a lot to do with my choice of career in science. That very song by Zager and Evans, In the Year 2525, is extremely thoughtful.
 
 [01:26:50] Art Bell:  
-Well, wait a minute, Professor. Smoking pot? Why? How come you don't have too many brain cells fried and cooked to be transferred anywhere, or even to function well enough to get during the doctorate and all the rest of that. I mean, I don't know.
+Well, wait a minute, Professor. Smoking pot? Why? How come you don't have too many brain cells fried and cooked to be transferred anywhere, or even to function well enough to get during the doctorate and all the rest of that? I mean, I don't know.
 
 [01:27:05] Bart Kosko:  
 It worked wonders for me. I don't smoke anymore and haven't for quite a while, but it helped open doors. I read the books by Aldous Huxley and others and experimented with those kinds of things in the early '70s.

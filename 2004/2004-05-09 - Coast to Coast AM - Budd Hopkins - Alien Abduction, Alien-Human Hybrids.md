@@ -682,7 +682,7 @@ Yes.
 And you're in a certain sense also beholden to your colleagues who are controlling the future of your professorship and the laboratory access that you have, and so forth. That it must have dawned on him at some point that taking any kind of a firmer stand was probably not going to be helpful in the long run. But I my feeling with about him and we exchanged letters and it was a kind of a complex interesting relationship. My sense always was that he was extremely uneasy about the subject. This was not a man who in any kind of intimate connection that one might have with him.
 
 [00:54:33] Art Bell:  
-Uneasy. That's an interesting assessment. That's an interesting word. Why uneasy in what in the sense that he couldn't say what he thought probably was true.
+Uneasy. That's an interesting assessment. That's an interesting word. Why uneasy in what in the sense that he couldn't say what he thought probably was true?
 
 [00:54:47] Budd Hopkins:  
 Yes, that's exactly what I mean. My feeling was that whether or not he to take it to one extreme had viewed the bodies and kicked the wreckage and kicked the tires on them and so forth, all the way down to the other end, which is that he had heard enough from some colleagues who were privy to such absolute and specific information. Wherever he fell along that line, I think that he was certainly aware of enough to know that his position was his public position of opposing this was perhaps way over the top.

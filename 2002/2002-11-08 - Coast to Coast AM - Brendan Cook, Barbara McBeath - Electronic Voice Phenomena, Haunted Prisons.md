@@ -2105,7 +2105,7 @@ Yes, it's very echoey.
 Very large, and you could hear the very large echo. That's not an electronic effect, right?
 
 [02:19:20] Barbara McBeath:  
-No, any mausoleum that that we've gone into has it's all marble, you know, and very high ceilings.
+No, any mausoleum that we've gone into has it's all marble, you know, and very high ceilings.
 
 [02:19:27] Art Bell:  
 That's just what it sounds like-a high ceiling marble room.

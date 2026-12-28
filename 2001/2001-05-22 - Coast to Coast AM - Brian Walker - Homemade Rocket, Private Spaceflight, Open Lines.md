@@ -2300,7 +2300,7 @@ Sure, sure.
 That's easy to do. What exact frequency? I don't have a-
 
 [02:19:17] Art Bell:  
-Okay. Will there be a camera focused on you in the capsule, so that we can see your little face going.
+Okay. Will there be a camera focused on you in the capsule, so that we can see your little face going?
 
 [02:19:23] Brian Walker:  
 Yes, but I have complete power as to which images I transmit to the ground. So I might not have the one on my face turned on a whole lot, depending on. But

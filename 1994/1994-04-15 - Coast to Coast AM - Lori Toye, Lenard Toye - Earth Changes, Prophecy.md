@@ -146,7 +146,7 @@ Listen, Lori, I'm going to say something here. If my wife came to me and said, "
 [00:11:42] Lori Toye:  
 I can understand. I can really understand. I did not even. I didn't tell my close friends. I did not tell my parents. I can appreciate what you're saying, and I came from a pretty professional background. It wasn't as if This wasn't something that I thought about before I did this because I realized when you put this type of information out, there's a responsibility that goes with it.
 
-But I remember talking to a really good friend before we put the information out, and she said, you know Lori, you just don't know yet where this is going to lead, but I do feel where it will lead is a good place.
+But I remember talking to a really good friend before we put the information out, and she said, you know, Lori, you just don't know yet where this is going to lead, but I do feel where it will lead is a good place.
 
 [00:12:28] Art Bell:  
 You were instructed to give this information out, am I correct?

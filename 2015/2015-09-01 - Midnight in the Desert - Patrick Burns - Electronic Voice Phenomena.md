@@ -426,7 +426,7 @@ Okay. Final EVP session of the evening, starting at 10:07 p.m. on October 4th, 2
 Wow. Yeah, clearly a child. Clearly a child trying to reach mommy from not right next to her and not lost. That sounds like a child from the other side. Sure enough,
 
 [00:42:17] Patrick Burns:  
-Latching onto that that woman who is so protective of adolescent children, adolescent females. That's what I think because that's that was the night that was the woman who was with me on the tour that night. That's the one that that really gets everybody. I play that one for everyone, and they're just
+Latching onto that woman who is so protective of adolescent children, adolescent females. That's what I think because that's that was the night that was the woman who was with me on the tour that night. That's the one that that really gets everybody. I play that one for everyone, and they're just
 
 [00:42:34] Art Bell:  
 That's me.

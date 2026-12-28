@@ -33,7 +33,7 @@ Okay, I love to ask people this. I'm going to ask you how and why you got into u
 After seeing a sighting in Tucson with some other folks, it was pretty nasty. We all stood there and stared at it and made some calls to the local police department, sheriff's department, local Air Force base, and everybody kind of thought we were crazy. And they had no reports, and we knew what we saw. We all saw the same thing at the same time, and
 
 [00:09:37] Art Bell:  
-I just- What did you- What did you see, Butch? What did you see exactly?
+I just- What did you see, Butch? What did you see exactly?
 
 [00:09:41] Butch Witkowski:  
 I saw a craft, bronze in color, approximately 1,500, 1,800 feet above A Mountain, and about 300 feet in length, maybe six, seven stories high, and totally silent, just hovering, and then rose up a few thousand feet and just was gone in a shot. So fast, I couldn't believe it.

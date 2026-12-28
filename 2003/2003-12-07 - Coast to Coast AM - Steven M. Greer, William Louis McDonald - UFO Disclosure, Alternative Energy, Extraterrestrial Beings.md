@@ -794,7 +794,7 @@ Remember, folks, we're the cattle or the sheep, as the case may be.
 Absolutely, we are the livestock.
 
 [01:31:59] Art Bell:  
-Why do you think, Bill, that most UFO, so many UFO researchers, New Age types, they think that these aliens, these beings, are warm, fuzzy little creatures who have come to save us from the sins of our own environmental nastiness, or some other great beneficial motive like that. They love these people. They think they're just cat's meow.
+Why do you think, Bill, that most UFO, so many UFO researchers, New Age types, they think that these aliens, these beings, are warm, fuzzy little creatures who have come to save us from the sins of our own environmental nastiness, or some other great beneficial motive like that? They love these people. They think they're just cat's meow.
 
 [01:32:26] William Louis McDonald:  
 Do you really want me to speak honestly?

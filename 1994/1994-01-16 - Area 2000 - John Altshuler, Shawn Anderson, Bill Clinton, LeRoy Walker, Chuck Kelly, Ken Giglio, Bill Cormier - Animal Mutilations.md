@@ -654,7 +654,7 @@ Well, what kind of a response? You know what you're writing. What kind of a resp
 I really don't know. I would hope the former. Would hope that it would inspire other investigators to be involved and to help. That would be my dream.
 
 [01:08:57] Art Bell:  
-Would you like consultation with other people who have perhaps also quietly for years done the same sort of thing, because one could guess there are quite a number of people like that since there have been so many incidents. Perhaps not people that have followed it and become involved as you have, but people who have done singular or even multiple examinations and have simply kept their mouths shut.
+Would you like consultation with other people who have perhaps also quietly for years done the same sort of thing, because one could guess there are quite a number of people like that since there have been so many incidents? Perhaps not people that have followed it and become involved as you have, but people who have done singular or even multiple examinations and have simply kept their mouths shut.
 
 [01:09:24] John Altshuler:  
 I would like. It would be great.

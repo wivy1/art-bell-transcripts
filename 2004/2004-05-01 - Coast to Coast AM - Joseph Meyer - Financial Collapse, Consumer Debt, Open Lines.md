@@ -245,7 +245,7 @@ Indeed.
 Any rate, immortality is a vampiric concept.
 
 [00:31:18] Art Bell:  
-Well, well, not necessarily. I mean, that's one possible way that people look at immortality. But another would be genetic. What if they unravel the genetic reason that you and I grow old, and stop it.
+Well, well, not necessarily. I mean, that's one possible way that people look at immortality. But another would be genetic. What if they unravel the genetic reason that you and I grow old, and stop it?
 
 [00:31:34] Caller 4 (Tom):  
 Well, historically, it's always a vampiric concept in one way or another because it always involves one group living beyond its time.

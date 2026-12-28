@@ -455,7 +455,7 @@ All right, Professor. Big question. Fine. I too, as I'm sure you're aware, if yo
 Yes.
 
 [00:52:50] Art Bell:  
-So here's a big one for you. Just try and answer it if you can. Does the fact that prayer works and mass consciousness works, projected mass consciousness works, does all of that mean, Professor, that God is hearing the prayers and answering, or does it only verify the power that exists in mass consciousness and people who cast spells and do magic. Is it God answering, or is it a power separate from and simply around us, as much as the air is?
+So here's a big one for you. Just try and answer it if you can. Does the fact that prayer works and mass consciousness works, projected mass consciousness works, does all of that mean, Professor, that God is hearing the prayers and answering, or does it only verify the power that exists in mass consciousness and people who cast spells and do magic? Is it God answering, or is it a power separate from and simply around us, as much as the air is?
 
 [00:53:29] M. R. Franks:  
 That I would have to say it goes both ways. Before we leave prayer, there was another study in this published in the Southern Medical Journal back in 1988 where

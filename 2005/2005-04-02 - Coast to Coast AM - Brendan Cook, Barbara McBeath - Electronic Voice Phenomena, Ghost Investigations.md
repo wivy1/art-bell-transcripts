@@ -1536,7 +1536,7 @@ We have never heard anything like this that we've recorded. I mean, this or anyb
 When I heard this, when I was going over the tape or the recording, and I heard this, I was so bothered by it because I mean, when I first heard it, that was the only way I could take it is that's what's happening.
 
 [02:02:36] Art Bell:  
-I mean, is this a murder caught in some giant horrible loop? Is it the echo of the murder, the the incredibly strong emotions involved in a moment of that sort, or is it somebody's memory? Or my God, what are we hearing?
+I mean, is this a murder caught in some giant horrible loop? Is it the echo of the murder, the incredibly strong emotions involved in a moment of that sort, or is it somebody's memory? Or my God, what are we hearing?
 
 [02:02:57] Barbara McBeath:  
 Yeah, exactly. That's what you know. What is this?
@@ -2448,7 +2448,7 @@ No, not yet. I mean -
 Well, every time we record.
 
 [02:46:31] Brendan Cook:  
-Well, yeah, well, but I mean, as far as that location goes, we-I mean, that was so recent, we haven't even been able to do our follow-up investigation. That-that obviously is going to be done very soon.
+Well, yeah, well, but I mean, as far as that location goes, we-I mean, that was so recent, we haven't even been able to do our follow-up investigation. That obviously is going to be done very soon.
 
 [02:46:43] Art Bell:  
 I'm sure it took the breath out of all of you.

@@ -1031,7 +1031,7 @@ No, but you're saying there is an increasing probability.
 Is getting closer to our accepting that that is an event.
 
 [01:29:03] Richard C. Hoagland:  
-All right, and I'm saying that if that curve is rising, and you're assuming that it may be true, then the motivation behind a cover-up of such a stunning event, which certainly would be a watershed in science and human history, if they would lie to us on that score, why would they tell us the truth that they found ruins.
+All right, and I'm saying that if that curve is rising, and you're assuming that it may be true, then the motivation behind a cover-up of such a stunning event, which certainly would be a watershed in science and human history, if they would lie to us on that score, why would they tell us the truth that they found ruins?
 
 [01:29:27] Edgar Mitchell:  
 The same people probably would not, and here is something else we must think of. It is not a single government.
@@ -1127,7 +1127,7 @@ Or the '70s where the interstellar distances were called God's Quarantine Regula
 Quite plausible.
 
 [01:33:54] Richard C. Hoagland:  
-Plausible that beings and craft and commerce and other stuff can go between the stars. Under that model, Ed, this is the part that Art was flagging, why is our ancient artifacts in the solar system hypothesis improbable, a priori? If travel is easy. If people want to go and explore like you guys did, why should it be so amazing to consider that, maybe, we're not the first to explore our own backyard, and somebody else did it and left stuff that we would then trip over millions of years later.
+Plausible that beings and craft and commerce and other stuff can go between the stars. Under that model, Ed, this is the part that Art was flagging, why is our ancient artifacts in the solar system hypothesis improbable, a priori? If travel is easy. If people want to go and explore like you guys did, why should it be so amazing to consider that, maybe, we're not the first to explore our own backyard, and somebody else did it and left stuff that we would then trip over millions of years later?
 
 [01:34:31] Edgar Mitchell:  
 I don't have any quarrel with that at all, but we're arguing apples and oranges here.

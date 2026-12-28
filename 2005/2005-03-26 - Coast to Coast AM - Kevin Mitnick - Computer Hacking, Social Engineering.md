@@ -146,7 +146,7 @@ Well, if their brains are eat up, you know, got holes in them and they're non-re
 Oh, oh, oh, I see. Precedent setting.
 
 [00:30:59] Caller 2 (Jerry):  
-There's a, there's a huge influx-
+There's a huge influx-
 
 [00:31:00] Art Bell:  
 I see.
@@ -416,7 +416,7 @@ Sure, sure, absolutely. The reason that I chose the title, "The Art of," is real
 Okay. All right. Listen, I promised a caller that I would ask you something. The caller said that when you were arrested, you made some statement, kind of like, "No, no matter what happens, have it be remembered that I'm a patriot." Did you say that when you were arrested?
 
 [00:49:16] Kevin Mitnick:  
-I don't recall saying that. Maybe I did. That was, you know, this was over a decade ago. I remember at the time that the government had bandied about that I had hacked into like computers at the CIA and very sensitive secret computers, which never did happen. So I was I was I was always afraid that they would try to argue this in the court of public opinion. Of course, they didn't do it, and I was never charged nor arrested nor convicted of it. But I was always afraid that they would have.
+I don't recall saying that. Maybe I did. That was, you know, this was over a decade ago. I remember at the time that the government had bandied about that I had hacked into like computers at the CIA and very sensitive secret computers, which never did happen. So I was always afraid that they would try to argue this in the court of public opinion. Of course, they didn't do it, and I was never charged nor arrested nor convicted of it. But I was always afraid that they would have.
 
 [00:49:49] Art Bell:  
 So you might have said something like that.
@@ -875,7 +875,7 @@ And what they do is they base their they they measure their losses. They call th
 Right.
 
 [01:17:01] Kevin Mitnick:  
-Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your like your your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
+Usually online, you do that through a password. But the problem is, is with all these phishing scams going on on the internet, how do you know? And people are giving up their password through phishing scams by people that are victims of social engineering attacks. So these static passwords are really dangerous because you never know when somebody else has your password. So stronger forms of authentication are like smart cards, maybe a device you carry on your keychain that the code changes every 60 seconds, maybe a biometric like your thumbprint or you know an eye retina scan. Well, the problem is for banks, credit card companies, and banks to deploy these technologies, it will actually cost them more money to deploy that technology than than what they would then what the losses they were suffering. So what they do is they just choose to accept the loss.
 
 [01:17:54] Art Bell:  
 But again, do you know what percentage they consider to be tolerable and what in fact they are paying-that's probably very secret.
@@ -1385,7 +1385,7 @@ It's. I don't know, Art. You know, it's really, you know, I would think that the
 Was the whole thing a sting?
 
 [01:43:40] Kevin Mitnick:  
-So yeah, that's the question. Was this whole you know was was this guy an FBI operative, an informant, or was he a double agent that he was also he he was recruiting kids to break into systems and at the same time was cooperating with the FBI? I don't know. It's unfortunately we don't know the whole story, but it's very interesting.
+So yeah, that's the question. Was this whole you know was this guy an FBI operative, an informant, or was he a double agent that he was also he was recruiting kids to break into systems and at the same time was cooperating with the FBI? I don't know. It's unfortunately we don't know the whole story, but it's very interesting.
 
 [01:44:00] Art Bell:  
 And
@@ -1535,7 +1535,7 @@ There you go.
 It happens, and you know, there's nothing you can do about it.
 
 [01:54:00] Kevin Mitnick:  
-No, no, nothing I can do about it. But I'm, you know, in today's world, I'm working diligently at rehabilitating my reputation and doing good services for my clients, and, and you know, writing, you know, co-authoring these books. I, I, I do have a co-author that's a he's a best-selling author, and we've you know collaborated on these developments, and we work very well together, and and but we're doing
+No, no, nothing I can do about it. But I'm, you know, in today's world, I'm working diligently at rehabilitating my reputation and doing good services for my clients, and, and you know, writing, you know, co-authoring these books. I do have a co-author that's a he's a best-selling author, and we've you know collaborated on these developments, and we work very well together, and and but we're doing
 
 [01:54:28] Art Bell:  
 Really good work. You cannot be good at what you do without studying the dark side.
@@ -1583,7 +1583,7 @@ So you know, so I love doing that. Like and when I was in high school, like you 
 It could have gone the other way, though.
 
 [01:56:30] Kevin Mitnick:  
-Definitely, I remember the teacher. This is this is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti 110 baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
+Definitely, I remember the teacher. This is hilarious. Artie, at the time we had dial phones in class, right? And we had this old Olivetti 110 baud acoustic coupler terminal that we'd used to dial into this PDP-11/70, which is a piece of DEC hardware that was running this operating system called RSTS/E. And this is what we learned on. And I remember that I remember my friends and I we were dialing into a USC into their computers so we could play these really cool games like Star Wars and Grok and Adventure.
 
 [01:57:02] Art Bell:  
 Hmm.
@@ -1598,7 +1598,7 @@ Yeah.
 Right? So he brought... He brings into class one day this, like, lock, you know, these old phone locks that you put in the number one.
 
 [01:57:18] Art Bell:  
-I I remember, and you couldn't dial. Couldn't
+I remember, and you couldn't dial. Couldn't
 
 [01:57:20] Kevin Mitnick:  
 Dial,
@@ -1871,7 +1871,7 @@ Maybe. No, yeah, of course they did. I don't know.
 Did they ever stop and ask, "Kevin, I'm not violating anything by doing this, am I?"
 
 [02:07:55] Kevin Mitnick:  
-No, they never did because it was it was very, yeah. A lot of a lot of times they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it was-
+No, they never did because it was it was very, yeah. A lot of times they would do a lot of the research and they'd come to me and say, Hey, this is kind of a current event, and you know, they you know, my producer would also give give give me ideas of what I should cover in the show. So it was-
 
 [02:08:11] Art Bell:  
 Sounds like-
@@ -1967,7 +1967,7 @@ Okay.
 Suppose you were to hook up with somebody who said that they already had access to a computer up at the infamous Area 51, and they had information about what our government knows about alien presence.
 
 [02:14:18] Kevin Mitnick:  
-In other words, would my would my need to know would my need to know interfere with my ability to think rationally? Would
+In other words, would my need to know interfere with my ability to think rationally? Would
 
 [02:14:26] Art Bell:  
 Your lust to know overtake your fear of a repeated visit to a facility that you know all too well?
@@ -1988,7 +1988,7 @@ So-
 But I wouldn't anyway if I was the only one in the world that-
 
 [02:14:55] Art Bell:  
-You wouldn't lust to be the first or or the person known for-
+You wouldn't lust to be the first or the person known for-
 
 [02:14:59] Kevin Mitnick:  
 I would be absolutely be curious about Area 51 and be interested, but not to the point where I would break the law to find out. But many years ago, that was different. That was a different Kevin. I certainly would have just because I would be so curious, and it would outweigh the fear.
@@ -2408,7 +2408,7 @@ I work for a sheriff's office, and sometimes I take my work home and work on it 
 That's what he said. Yes.
 
 [02:29:52] Kevin Mitnick:  
-You enable WEP. It's, it, on a, on an eight oh, on, on, on eight oh two dot eleven wireless access points. You can you can enable WEP. It's it uses a security key, and then you basically on your laptop when you if you're using Windows for example and you connect, you basically type in the same security key you set on the access point, and that and that's how and that's how you set that you set it up.
+You enable WEP. It's, it, on a, on an eight oh, on eight oh two dot eleven wireless access points. You can you can enable WEP. It's it uses a security key, and then you basically on your laptop when you if you're using Windows for example and you connect, you basically type in the same security key you set on the access point, and that and that's how and that's how you set that you set it up.
 
 [02:30:20] Caller 12:  
 Okay. Is there anything more secure than WEP that I could do?
@@ -2609,7 +2609,7 @@ Hi, hi, Kevin. How are you?
 Hi. How are you?
 
 [02:43:30] Caller 16:  
-Fine, thank you. I got a question. I'm a a Mac user, and my question is: you know, I have my security updated. I have 10.3.8 and everything.
+Fine, thank you. I got a question. I'm a Mac user, and my question is: you know, I have my security updated. I have 10.3.8 and everything.
 
 [02:43:41] Kevin Mitnick:  
 I can't hear you too well.
@@ -2693,7 +2693,7 @@ Well, I don't know. I haven't looked at their balance sheet lately, but like for
 I know I see these ads on TV. I think we all have lately for Yak VoIP or whatever it is, where you can sit and yak with your sister-in-law in Seoul, Korea, or something, you know all day long without additional charge. I mean, eventually, from layman's point of view, from my point of view, that's going to affect the phone company.
 
 [02:48:08] Kevin Mitnick:  
-Oh yeah, imagine if you can do cell, you know, do cell phone calls using VoIP. It connects to a local switch and then VoIPs it over the internet, and you know, reducing the the reducing the charges substantially, so they could pass on the savings to the consumer. But there's a downside to you know products like Vonage. For example, I believe this one family had only Vonage in the house, and then then one a person had to make a nine one one call, and then and Vonage didn't have there was no nine one one implementation. They haven't set it up yet.
+Oh yeah, imagine if you can do cell, you know, do cell phone calls using VoIP. It connects to a local switch and then VoIPs it over the internet, and you know, reducing the charges substantially, so they could pass on the savings to the consumer. But there's a downside to you know products like Vonage. For example, I believe this one family had only Vonage in the house, and then then one a person had to make a nine one one call, and then and Vonage didn't have there was no nine one one implementation. They haven't set it up yet.
 
 [02:48:41] Art Bell:  
 I've got it right.
@@ -2783,7 +2783,7 @@ Mm-hmm.
 You know, and once you download software, it could have malicious code embedded, what we call a trojan. And unless that trojan has been identified and the consumer's using a tool to detect it and eradicate it, they might not know it exists and it sits on their machine.
 
 [02:52:59] Art Bell:  
-Well, if you go playing with the the bad guys, then you're well,
+Well, if you go playing with the bad guys, then you're well,
 
 [02:53:04] Kevin Mitnick:  
 Kazaa, no, no, no, no, that network, Kazaa, these peer-to-peer networks are not bad guys.

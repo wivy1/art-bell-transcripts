@@ -1949,7 +1949,7 @@ Good night, my friend, and thank you. Thanks.
 Thanks for sharing that.
 
 [02:22:06] Art Bell:  
-Yeah, all I know is Brad. I've done enough of these shows to know, as the flood comes in tonight, whatever it is, it's real.
+Yeah, all I know is, Brad, I've done enough of these shows to know, as the flood comes in tonight, whatever it is, it's real.
 
 [02:22:15] Brad Steiger:  
 Oh, it is.

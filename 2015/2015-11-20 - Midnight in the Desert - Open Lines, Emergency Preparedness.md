@@ -52,7 +52,7 @@ We have it all: the past lives, the body, out-of-body experiences, all that stuf
 Well, not a Scientologist ride, really, but I mean, I wouldn't bar you from talking about it.
 
 [00:17:02] Caller 1 (Dave):  
-Sure. Specifically, well, there's an awful lot that you've talked about that the stuff that we cover, as far as that goes, like the hypnotist that you talked about that that you had on a couple weeks ago that talked about past lives and so on.
+Sure. Specifically, well, there's an awful lot that you've talked about that the stuff that we cover, as far as that goes, like the hypnotist that you talked about that you had on a couple weeks ago that talked about past lives and so on.
 
 [00:17:21] Art Bell:  
 Yes,
@@ -1276,7 +1276,7 @@ Sure.
 Um-
 
 [01:27:22] Art Bell:  
-Do you expect- do you expect something, uh, like, you know, like a zombie apocalypse or something?
+Do you expect something, uh, like, you know, like a zombie apocalypse or something?
 
 [01:27:28] Caller 16:  
 Yeah, we are headed down to a convergence coming up in the next two years. I think you know a lot of people, you know, say Planet X. What are you crazy? It's not there. Everything else is smoke and mirrors to keep you occupied, so you don't know about what's coming.
@@ -2014,13 +2014,13 @@ Dark Matter Network News. This is Amy Martin. What are the odds? A Massachusetts
 I'm going to do something called Fast Blast. Maybe the last 10 minutes of the show, something like that. And what I'm going to do is it will involve all the phone numbers that I've got. Only I'm not going to do it on Skype. We're going to do it only on the phone lines, and I'm going to allow people to say like 10 or 15 seconds of something really cool or whatever they feel like saying, and I'm just going to go boom, boom, boom, boom, boom, boom through the line. So this would be your chance to get through and get something on. So here are the numbers I'm going to be using: public line area code 952-225-5278, you will get through if I do it this way. Area code 952-225-5278. The Prepper line can be used as well. That's area code 575-208-7787. Write one of these down. Area code 575-208-7787. And finally, the first-time caller line. You can even use that when we're in fast blast. That's area code 775-285-5800. 775-285-5800. So what I'll do is I'll just take as many calls as I can possibly take in, say, it-I don't know, 5 or 10-minute period. We'll just blast away and let you get at least a thought out on the air. Now, back to Jerry. Jerry has told us he is going to scare us. So, Jerry, live up to the brag.
 
 [02:08:32] Caller 25 (Jerry):  
-Yes, sir. It was a dark night, just like this. It was the same time of year. I lived in-I lived in a small town called Childress, Texas. At I worked at a gas station called CITGO.
+Yes, sir. It was a dark night, just like this. It was the same time of year. I lived in a small town called Childress, Texas. At I worked at a gas station called CITGO.
 
 [02:08:46] Art Bell:  
 Mm.
 
 [02:08:46] Caller 25 (Jerry):  
-And it was-it was about. It was about midnight, and I was stocking the cigarettes. I heard the ding, ding, and I looked up, and I saw the door opening. And it was-I don't know-about late forties looking Italian man.
+And it was about midnight, and I was stocking the cigarettes. I heard the ding, ding, and I looked up, and I saw the door opening. And it was-I don't know-about late forties looking Italian man.
 
 [02:09:03] Art Bell:  
 Mm.

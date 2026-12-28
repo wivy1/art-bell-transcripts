@@ -1355,7 +1355,7 @@ At the bottom there is ice that could be a couple of million years old, but we h
 There you go, caller.
 
 [02:18:40] Caller 2:  
-Okay, and what about the? Can you see what the solar, the sun has done in the last 100,000 years. How it affected the Earth and the water?
+Okay, and what about the? Can you see what the solar, the sun has done in the last 100,000 years? How it affected the Earth and the water?
 
 [02:18:50] Paul Mayewski:  
 That's a very good question. There are two ways that we're-our climate is affected by the sun. One is over time, in 100,000-year and 40,000-year and 20,000-year cycles, our position relative to the sun changes. And the closer we get, obviously, the more energy we get from the sun. There are times when we are very close, and times that we're very far. The other thing that's very important, and this operates on faster periods, maybe the 11-year cycle and an 80-year cycle, are changes in the amount of energy that the sun actually gives off. It's like it's a big heat engine doesn't always give off the same amount of energy, and that varies over time. And that has a great deal to do with how the natural climate of the last few thousand years has operated, and I would say that changes in the energy output of the sun probably account for between 40% and 60% of natural climate change over the last 10,000 years.

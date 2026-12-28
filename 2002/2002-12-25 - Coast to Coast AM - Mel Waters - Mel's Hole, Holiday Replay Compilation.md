@@ -1529,7 +1529,7 @@ This is what I'm telling you about right now is that this one here is so differe
 Well, when you touch the metal, does it feel metallic? Is it cold as metal?
 
 [00:57:51] Mel Waters:  
-Oh, this wow, this is interesting because a lot of the fellows that that are there and there was five of us that you know towards the end of it and started with two and we ended up with five. But what they say when they're up there, even in the winter time, they can like put their tent and sleeping bag right up against it, keep them nice and warm.
+Oh, this wow, this is interesting because a lot of the fellows that are there and there was five of us that you know towards the end of it and started with two and we ended up with five. But what they say when they're up there, even in the winter time, they can like put their tent and sleeping bag right up against it, keep them nice and warm.
 
 [00:58:15] Art Bell:  
 Warm.
@@ -2204,7 +2204,7 @@ So we you know we're hoisting this thing up here, cranking away, getting this th
 Right.
 
 [01:29:23] Mel Waters:  
-Oh, I wanted to describe to you how we're going to tell you about the ice that came up that that didn't melt.
+Oh, I wanted to describe to you how we're going to tell you about the ice that came up that didn't melt.
 
 [01:29:30] Art Bell:  
 Right.
@@ -3665,13 +3665,13 @@ And there are scientists that actually believe that something like ice-nine can 
 Well, that's why I kept saying, what about a different set of laws of physics inside the Earth? Obviously, something about the deep Earth, Mel, is very different than what we have here.
 
 [02:31:59] Mel Waters:  
-The whole new set of laws down there that that go on. But this ice has been this burning ice has been a great, huge source of concern for all the people that I talk to, you know, and the I'm not military. Whatever they worded down there, they went to all.
+The whole new set of laws down there that go on. But this ice has been this burning ice has been a great, huge source of concern for all the people that I talk to, you know, and the I'm not military. Whatever they worded down there, they went to all.
 
 [02:32:19] Art Bell:  
 So you have no idea who has it now.
 
 [02:32:21] Mel Waters:  
-No, no, they took it away, and that that was the report that I got. And excuse me. Anyway, I wanted to get back to the actual hole over there, and
+No, no, they took it away, and that was the report that I got. And excuse me. Anyway, I wanted to get back to the actual hole over there, and
 
 [02:32:33] Art Bell:  
 Yes,

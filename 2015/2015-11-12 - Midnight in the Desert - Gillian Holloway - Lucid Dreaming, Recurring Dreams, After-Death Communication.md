@@ -324,7 +324,7 @@ Okay, I've heard that it's even possible for two people to have the same dream a
 Oh, true.
 
 [00:30:04] Art Bell:  
-And that is so far from anything that I can even-I-I guess I understand it, but that's miles and miles ahead of what I thought could be.
+And that is so far from anything that I can even-I guess I understand it, but that's miles and miles ahead of what I thought could be.
 
 [00:30:15] Gillian Holloway:  
 Well, you know, here I have a theory that all of us have these kinds of blended consciousness dream experiences, but they are so, as you say, they are so far away from what we think about things that we are not likely to remember them when we wake up. But I don't think this is a sign that some are more evolved than others or smarter than others. I think this is the nature of our consciousness-that it is blended, and we're having these experiences, whether we remember them or not.

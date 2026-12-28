@@ -2200,7 +2200,7 @@ Oh, certainly, and it was actually your show that really, really got me into thi
 Well, you know, I think that we're upsetting a lot of people. Really, I do, based on the messages I'm getting. Because you know, you can go to a part of the Bible where it says a man shall only live once and then be judged. That's it. You know, so if you talk about reincarnation, they get upset.
 
 [01:55:16] Caller 32 (Sharky):  
-You can't avoid it. But my take on it is is very peculiar, and it's much based off the question. You know, does when a tree falls in the forest and there's nobody around, does it really make a sound? And
+You can't avoid it. But my take on it is very peculiar, and it's much based off the question. You know, does when a tree falls in the forest and there's nobody around, does it really make a sound? And
 
 [01:55:28] Art Bell:  
 Yeah, it does.

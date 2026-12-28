@@ -807,7 +807,7 @@ And that's basically what we cruise. The 800, I have no clue what they cruise at
 We're about in the same ballpark.
 
 [00:54:16] Jose:  
-Okay. And from our perspective, it was moving a little bit faster from the position of where you guys were and where we were. It was moving a little bit faster. I would have thought initially, what are fighters doing up here, torching their afterburners and moving so fast in the formation? And they did start to move forward. in a faster manner than us, and we're only going point eight. And their movement would indicate to me at least that they were at least going point nine for a fighter, and that's what initially we thought they were.
+Okay. And from our perspective, it was moving a little bit faster from the position of where you guys were and where we were. It was moving a little bit faster. I would have thought initially, what are fighters doing up here, torching their afterburners and moving so fast in the formation? And they did start to move forward in a faster manner than us, and we're only going point eight. And their movement would indicate to me at least that they were at least going point nine for a fighter, and that's what initially we thought they were.
 
 [00:55:01] Art Bell:  
 Did either one of you see the formation break? In other words, we were discussing whether it might be a single aircraft or several aircraft. One might imagine you'd see some change in the formation indicating somebody was moving out of position. Did you see that?

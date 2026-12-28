@@ -347,7 +347,7 @@ And Timothy McVeigh, who I understand was a student of military science, must ha
 No question about it. But he is also known to have been, in effect, a student of yours. So combined with the chapter in your book and the fact that he regarded it almost as a bible, I mean, it makes the connection almost impossible to deny.
 
 [00:43:55] William Pierce:  
-Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, "Well, look, we found a copy of this Western novel with him, and in this book, there's a hanging, and they used a rope. They used a rope in this hanging, and this criminal also used a rope. He must have gotten the idea from reading this Western.
+Well, you know, I don't know what you think. Suppose a criminal goes out and hangs someone, and you say, "Well, look, we found a copy of this Western novel with him, and in this book, there's a hanging, and they used a rope. They used a rope in this hanging, and this criminal also used a rope. He must have gotten the idea from reading this Western."
 
 [00:44:20] William Pierce:  
 I mean, that's stretching it. The fact is that if you want to hang somebody, you use a rope. If you want to blow up a building, you use a truck bomb with fertilizer.
@@ -530,7 +530,7 @@ I guess I didn't follow your question.
 Yes. Okay. You in your book you said the FBI building was blown up because of this new system of identification. If there were to be such a thing, and many believe that we are headed in that direction, would it not be instituted by the very people you suggest you admire?
 
 [00:59:32] William Pierce:  
-No, I don't think so. I think that we're headed toward a national identity card system because the government is worried about losing its grip on things. We're seeing a series of actions and reactions. The government becomes a bit more intrusive, a bit more oppressive, and people react to that, becoming hostile to the government. And the government says, "Oh, the natives are getting restless. We got to do something about this. Let's have an identity card system so we'll know where people are all the time, and then people learn about this, and that makes them even more alienated from the government, more likely to commit terrorist acts, and then the government, in turn, reacts to this, and so you have an escalating series of things, which I think will lead to more violence and more hostility.
+No, I don't think so. I think that we're headed toward a national identity card system because the government is worried about losing its grip on things. We're seeing a series of actions and reactions. The government becomes a bit more intrusive, a bit more oppressive, and people react to that, becoming hostile to the government. And the government says, "Oh, the natives are getting restless. We got to do something about this. Let's have an identity card system so we'll know where people are all the time," and then people learn about this, and that makes them even more alienated from the government, more likely to commit terrorist acts, and then the government, in turn, reacts to this, and so you have an escalating series of things, which I think will lead to more violence and more hostility.
 
 [01:00:28] Art Bell:  
 And you think it's not going to be very long, correct?

@@ -806,7 +806,7 @@ Indeed, they did.
 [01:23:38] Charles Watson:  
 Yeah, and it lasted for about two hours or three hours on, and then just went away.
 
-Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an eight point two. To me, I feel the eight point two gets more more votes.
+Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an 8.2. To me, I feel the 8.2 gets more more votes.
 
 [01:24:25] Art Bell:  
 Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, Buchanan, not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
@@ -1174,7 +1174,7 @@ I believe it. It can be possible, and I want to talk to you about that more. All
 Deep quake. Yeah. Deep. Oh yeah. I want to talk about deep quakes, and we're going to take calls. Charles Watson, a consulting geologist, is my guest. You're listening to a Friday night, Saturday morning, Coast to Coast AM.
 
 [01:48:35] Art Bell:  
-Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon-Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or thirty three kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
+Now to Charles Watson in Reno, Nevada. He is a consulting geologist who knows Gordon-Michael Scallion. Charles, yes, okay. Let's for a second talk deep earthquakes. I, when I talked to you the other day, I recalled a news story, and fortunately, the news organizations, or at least the radio news organizations, which are better than television, did cover the South American quake. I'm trying to remember where it was, Ecuador, possibly, where there was this incredibly deep earthquake. Now most quakes occur near the surface, or 33 kilometers down, or not very far from the surface, compared to what occurred. What was that quake? How deep was it? What was it?
 
 [01:49:36] Charles Watson:  
 You're referring to the Bolivia quake.
@@ -1426,7 +1426,7 @@ Yeah, Alaska and Seattle. Right. And it goes all the way around.
 All right. What,
 
 [02:07:03] Charles Watson:  
-As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're under one of these eight point five. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
+As far as we know, what I could suggest-that's right. I mean, the preparedness is that. I don't know if you're under one of these 8.5. I'm not sure exactly what you can do, and we might want to call the people down there in New Guinea and ask them how it felt. But I think that the idea would be to just have as much preparedness products as you can have. You know, like flashlights, food and water for a number of days.
 
 [02:07:32] Art Bell:  
 But if you're roughly near the epicenter of an 8.5, it's

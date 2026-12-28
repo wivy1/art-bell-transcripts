@@ -109,7 +109,7 @@ Right.
 A gravity field, which is something which most people do not understand or recognize, and is not taught in the books. Gravity is a field effect. It is not a mutual attraction of matter for matter, as Sir Isaac Newton originally postulated. He had to come up with something when he was hit on the head, and he came up with the wrong answer. But at least he gave him credit for trying.
 
 [00:10:26] Art Bell:  
-Can you explain to the layman the difference between a magnetic field and a gravity field. In other words, to me, a layman, magnetism is gravity. No, no, that's not right.
+Can you explain to the layman the difference between a magnetic field and a gravity field? In other words, to me, a layman, magnetism is gravity. No, no, that's not right.
 
 [00:10:37] Al Bielek:  
 No, it's not.
@@ -724,7 +724,7 @@ Absolutely correct, and that, of course, is what we proved, among other things, 
 You know, I wanted to ask you, von Neumann, when he took over the project, was what was his attitude like? Was he totally gung ho on this thing?
 
 [00:50:04] Al Bielek:  
-Yes, he was. He said, "Well, now I'm in charge. Now I'm going to make take a thorough look at this. Now I'm going to make some changes and put in my own idea of the system, namely a pulsed system, 10% duty cycle, transmitter outputs. While they were rated at two megawatts each CW, he put in boosters above what Tesla had. Tesla was half a megawatt with an analog system, and he put a transmitter that was capable of two megawatts CW each, and pulsed. They could go theoretically to much higher power.
+Yes, he was. He said, "Well, now I'm in charge. Now I'm going to make take a thorough look at this. Now I'm going to make some changes and put in my own idea of the system, namely a pulsed system, 10% duty cycle, transmitter outputs." While they were rated at two megawatts each CW, he put in boosters above what Tesla had. Tesla was half a megawatt with an analog system, and he put a transmitter that was capable of two megawatts CW each, and pulsed. They could go theoretically to much higher power.
 
 [00:50:35] Art Bell:  
 Oh, absolutely! You begin to pulse something, and the duty cycle goes down, and you get a whole lot more output.

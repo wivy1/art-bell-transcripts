@@ -2244,7 +2244,7 @@ Well, Out of
 Luck, right?
 
 [02:30:47] Art Bell:  
-Well, that's right. But I mean, how else do you read- not very far between the lines in the president's remarks yesterday.
+Well, that's right. But I mean, how else do you read- not very far between the lines in the president's remarks yesterday?
 
 [02:30:54] Caller 31 (Virginia):  
 Well, I'll tell you what it made me think of was when he made that remark about the Waco wackos.

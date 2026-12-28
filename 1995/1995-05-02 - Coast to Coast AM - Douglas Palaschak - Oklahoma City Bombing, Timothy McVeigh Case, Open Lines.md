@@ -919,7 +919,7 @@ Hi, I'm calling from Ogden.
 Yes, sir.
 
 [00:53:41] Caller 12:  
-I just want to defend the ATF and the DEA for a moment. It seems that their job is to protect us by investigating laws that are broken. And my question is for Douglas: is that he's a lawyer? How does he feel about Phil, about that. I mean,
+I just want to defend the ATF and the DEA for a moment. It seems that their job is to protect us by investigating laws that are broken. And my question is for Douglas: is that he's a lawyer? How does he feel about Phil, about that? I mean,
 
 [00:54:01] Douglas Palaschak:  
 I'll tell you how I feel about that. When was the last time you heard of somebody being killed by- because they had- there was an automatic weapon in the United States? There are more people killed with conventional weapons, more people killed in car accidents, more people struck by lightning.
@@ -2182,7 +2182,7 @@ Well, good evening, Art. Good evening, Douglas. Good evening. I was calling. I j
 What is it?
 
 [01:58:23] Caller 38:  
-On what do you think is going to happen if McVeigh happens to be cut loose, or if he happens to be, you know, sentenced to death or sentenced to life or whatever.
+On what do you think is going to happen if McVeigh happens to be cut loose, or if he happens to be, you know, sentenced to death or sentenced to life or whatever?
 
 [01:58:33] Art Bell:  
 All right.

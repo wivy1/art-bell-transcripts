@@ -1232,7 +1232,7 @@ Yeah. So the greys are not an unreasonable example of what they might be like, a
 I don't think that the greys are. You know, I wouldn't argue that the, for example, that the greys don't exist on this planet because they look too much like us. I don't think you can make that argument. I think that if the greys were on this planet, you'd have some good pictures of them.
 
 [01:50:55] Art Bell:  
-Isn't it also reasonable that if we're being watched and not contacted, again we come back to this prime directive. I suppose if we're being watched and not contacted, we might get exactly what we get, and that is occasional photographs that really cannot be explained. Even Blue Book came up with quite a bit, a fairly decent percentage that simply had no rational explanation. They shook their heads and said, "We don't know."
+Isn't it also reasonable that if we're being watched and not contacted, again we come back to this prime directive? I suppose if we're being watched and not contacted, we might get exactly what we get, and that is occasional photographs that really cannot be explained. Even Blue Book came up with quite a bit, a fairly decent percentage that simply had no rational explanation. They shook their heads and said, "We don't know."
 
 [01:51:27] Seth Shostak:  
 Well, I'm not sure that I agree with that. I really have problems with that because if we're just talking about five years' worth of sightings or even ten years, I would say, okay, the fact that these pictures are you know you look at the pictures of the UFO seen over Hawaii recently, or the descriptions of what was seen at O'Hare Airport here in November and so forth.
@@ -1520,7 +1520,7 @@ It is. Yes.
 Yeah.
 
 [02:15:13] Seth Shostak:  
-It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one. You do something to this one, and its twin 1,000 light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
+It's true, and of course that's something that's also possibly relevant to SETI because you know the radio waves only go at the speed of light, and the same is true of gravity waves and just about anything else you might want to use. But what about you know quantum entanglement, which is kind of a buzzword these days, where you have a couple of particles separated by who knows how many light years, and you shake this one and it immediately shakes the other one? You do something to this one, and its twin 1,000 light years away immediately, not at the speed of light, but immediately, changes. Could you use that to communicate faster than the speed of light?
 
 [02:15:51] Art Bell:  
 So far, they say no. That any communication attempts have always failed, but nevertheless, it occurs. And to the human mind, it can't occur without some kind of communication, right?

@@ -520,7 +520,7 @@ Yeah, absolutely. You see, the academics have all along said, "Oh well, Robert S
 The dating is still open to question. This is something to be solved later on. I mean, we can't approach that at the moment. But the whole idea, because the argument is as old, well, all of these other geologists haven't been there, is to bring a panel of a dozen or so absolutely qualified, uncommitted, objective geologists with the right kind of specialties over there to look simply at the water weathering and not just at the Sphinx. We've collected about a dozen pieces of pretty dramatic evidence over the years that, in fact, we presented, Schoch presented, 2 years ago at the Geological Society of America's meeting in Reno to a packed house of geologists, all of whom were very, very supportive of the whole idea, so we feel we're not far from establishing that once and for all. So we're putting together this panel. There'll also be an archaeoastronomer on it and a forensic engineer to look at some of the building problems. And but
 
 [00:38:28] Art Bell:  
-Bottom line, bottom line is John, as Linda said, and you sort of said too, that means the world was once a really, really different place.
+Bottom line, bottom line is, John, as Linda said, and you sort of said too, that means the world was once a really, really different place.
 
 [00:38:37] John Anthony West:  
 I'm sure it was,

@@ -771,7 +771,7 @@ We're very sure, actually. And the reason why we're sure is because the kinds of
 Doctor, I've got to cut you off there. I'm sorry. We've got a break. We'll be right back with Dr. Carroll.
 
 [01:19:47] Art Bell:  
-What if we could travel out to the end of what we know as the edge of the universe, whatever it is, 14, 14 and a half, 15 billion years out, light years out? If we could get out there, actually get out that far, what would we find beyond it? Anything? Nothing. Would we return to the point that we started from? Would there be a big wall there, or just an eternal nothing beyond, into which everything will continue to expand at an ever increasing speed. A good question, one for Dr. Carroll in a moment. Well, all right. My guest is Dr. Sean Carroll, and the question I guess is, what are we expanding into, Doctor?
+What if we could travel out to the end of what we know as the edge of the universe, whatever it is, 14, 14 and a half, 15 billion years out, light years out? If we could get out there, actually get out that far, what would we find beyond it? Anything? Nothing. Would we return to the point that we started from? Would there be a big wall there, or just an eternal nothing beyond, into which everything will continue to expand at an ever increasing speed? A good question, one for Dr. Carroll in a moment. Well, all right. My guest is Dr. Sean Carroll, and the question I guess is, what are we expanding into, Doctor?
 
 [01:20:36] Sean Carroll:  
 That one we think we know, and the answer is we're not expanding into anything.

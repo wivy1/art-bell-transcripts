@@ -923,7 +923,7 @@ Well, the neat thing is, I'm 53 now, and I'm going. Most of us on Earth now, the
 That is very true. That is very, very true. We're in it now. I mean, the effects of this kind of alignment are so spread out that you know, like I said, 50 years on either side of 2012 might apply. But nevertheless, you know, a 100-year period in the life of the Earth is just a nanosecond, and the for the Earth to transform itself over a period of 100 years into something completely different is a-
 
 [01:34:15] Art Bell:  
-Do you expect a climactic moment in 2012 of major change and then additional change 50 years out, or do you think it's just an ongoing process that moves through 2012. I'm asking you to, I know to get together.
+Do you expect a climactic moment in 2012 of major change and then additional change 50 years out, or do you think it's just an ongoing process that moves through 2012? I'm asking you to, I know to get together.
 
 [01:34:36] John Major Jenkins:  
 I guess I would. I would. I would say that, you know, catastrophic type events might increase as we approach 2012. I mean, you know, a lot of this is going on right under our noses as we speak.

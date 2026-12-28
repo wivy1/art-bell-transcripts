@@ -1592,7 +1592,7 @@ Well, that's because it did look like a nuclear attack.
 Yeah, and the surrounding buildings on fire.
 
 [02:04:31] Art Bell:  
-Actually, Chief, are you aware that they have actually measured the energy in the planes hitting the buildings, then the buildings actually collapsing, which is where all the energy was. They've measured the amount of energy, and it comes out in kilotons.
+Actually, Chief, are you aware that they have actually measured the energy in the planes hitting the buildings, then the buildings actually collapsing, which is where all the energy was? They've measured the amount of energy, and it comes out in kilotons.
 
 [02:04:48] Richard Picciotto:  
 Oh, I can imagine. I mean,

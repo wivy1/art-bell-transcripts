@@ -793,7 +793,7 @@ Yes, yes. And then also, it seemed to be disappearing up into the hull, though t
 That was an interesting part of their testimony or their statement. They were looking down. We estimate about 280 feet vertical elevation difference between the observers and the UFO that was below them. So they were looking at the top of the object when it was going after the elk.
 
 [00:58:20] Art Bell:  
-Oh, now that too is really different. Wow. All right, gentlemen, hold on. We'll be right back. We're at the bottom of the hour. Can you imagine that elk slowly twisting, frozen, and slowly twisting toward that craft. 14 witnesses, folks. I'm Art Bell. This is Coast to Coast AM.
+Oh, now that too is really different. Wow. All right, gentlemen, hold on. We'll be right back. We're at the bottom of the hour. Can you imagine that elk slowly twisting, frozen, and slowly twisting toward that craft? 14 witnesses, folks. I'm Art Bell. This is Coast to Coast AM.
 
 [00:59:42] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.

@@ -475,7 +475,7 @@ Well, my little brain was working overtime, and of course I don't know if you kn
 Oh.
 
 [00:53:28] James McCanney:  
-The first night we didn't know what was going on. We were eliminating the solar flare theory. We were eliminating the tree falling over the light pole theory, and many other things. And then it wasn't till next next days until it actually came out that that we were narrowing in on where they actually had the tower up, and it was up in that region. But when they finally tunneled through the atmosphere electrically and hit the ionosphere,
+The first night we didn't know what was going on. We were eliminating the solar flare theory. We were eliminating the tree falling over the light pole theory, and many other things. And then it wasn't till next next days until it actually came out that we were narrowing in on where they actually had the tower up, and it was up in that region. But when they finally tunneled through the atmosphere electrically and hit the ionosphere,
 
 [00:53:58] Art Bell:  
 Do you know how they're doing that?

@@ -919,7 +919,7 @@ I became a member of the Church of Satan in the early 1990s, and you know, I was
 Nobody pounded down your door, I take it?
 
 [01:37:07] Caller 6 (Terry):  
-Nah, I have two questions real quick. One for Blanche. Have you are you familiar with the studies on the pineal gland in the human brain, like essentially the third eye, and like DMT, the release of DMT, and how that kind of I believe goes in with magic and all that. And then also in your personal magical experiences, do you like? For me, sometimes you know I feel real strong, and then it's like the I feel weak sometimes in magical nature. And I don't think it's like because I'm physically sick or I'm going through emotional stress. Just like those waves of power and energy, like do you have? Have you had that experience? That's all.
+Nah, I have two questions real quick. One for Blanche. Have you are you familiar with the studies on the pineal gland in the human brain, like essentially the third eye, and like DMT, the release of DMT, and how that kind of I believe goes in with magic and all that? And then also in your personal magical experiences, do you like? For me, sometimes you know I feel real strong, and then it's like the I feel weak sometimes in magical nature. And I don't think it's like because I'm physically sick or I'm going through emotional stress. Just like those waves of power and energy, like do you have? Have you had that experience? That's all.
 
 [01:37:51] Art Bell:  
 All right. Number two first, then we'll hit DMT, Blanche.

@@ -95,7 +95,7 @@ Yeah, it didn't exactly work as I expected it would. Basically, what happened wa
 Sure.
 
 [00:13:32] Michael Marcum:  
-But this was like a like a small circular, well, circular spherical slash spherical looking. So I ended up like, well, this looks strange. So basically, I was wondering, okay, what am I looking at here?
+But this was like a small circular, well, circular spherical slash spherical looking. So I ended up like, well, this looks strange. So basically, I was wondering, okay, what am I looking at here?
 
 [00:13:49] Art Bell:  
 What have I done?
@@ -224,7 +224,7 @@ Of course. So you ended up just winding your own.
 Yep, through trial and error.
 
 [00:19:24] Art Bell:  
-Okay, well obviously you needed more oomph. You needed more power, and I guess that's when. And and bear in mind, folks. At that, how old were you then, Mike?
+Okay, well obviously you needed more oomph. You needed more power, and I guess that's when. And bear in mind, folks. At that, how old were you then, Mike?
 
 [00:19:36] Michael Marcum:  
 Twenty one.
@@ -266,7 +266,7 @@ Not a good idea at all. And these were just what sitting on the ground.
 I'm sitting on like a little makeshift bench outside the fence. They were, I mean, they're obviously. I guess they were used for spares. Some of them were just taken out of service due to their age.
 
 [00:21:11] Art Bell:  
-Sure. Sure. And and and you saw them sitting there, and they were saying to you, "Come here, Mike, get me."
+Sure. Sure. And you saw them sitting there, and they were saying to you, "Come here, Mike, get me."
 
 [00:21:19] Michael Marcum:  
 I mean, it's like, well, if the utility, buckle utility, aren't going to use them, I can.
@@ -461,7 +461,7 @@ Well, that's another thing too. Basically, well, what I ended up doing is I ende
 Yeah, they're cheap.
 
 [00:27:37] Michael Marcum:  
-And what I was eventually I was going to do it's like oh here's a CO2 laser tube that this guy had, and I was like I was going to end up eventually save my money and buy that, but they're like $1,000. So I was going to take a take a while. So
+And what I was eventually I was going to do it's like oh here's a CO2 laser tube that this guy had, and I was like I was going to end up eventually save my money and buy that, but they're like $1,000. So I was going to take a while. So
 
 [00:27:48] Art Bell:  
 Yeah. So, all right, you fire this one up, and that's the point where you sort of denigrated the grid of the town.
@@ -680,10 +680,10 @@ Yeah, I mean, actually, yeah. I mean, I got some money out of it, but most of it
 I believe somehow you also came up with a warehouse.
 
 [00:44:22] Michael Marcum:  
-Yeah, that's that was that was the beauty of it. Basically, this guy said, "Well, you pay the electric bill, but you can basically right now it's empty. You can do what you want here for a few months." So it's like, "Okay, cool, thanks."
+Yeah, that's that was the beauty of it. Basically, this guy said, "Well, you pay the electric bill, but you can basically right now it's empty. You can do what you want here for a few months." So it's like, "Okay, cool, thanks."
 
 [00:44:34] Art Bell:  
-Were you yet reemployed at that that point, or?
+Were you yet reemployed at that point, or?
 
 [00:44:42] Michael Marcum:  
 Yeah, I can't remember the name of the place, but yes, I did have a job. When I got out of jail, I ended up. Well, I was kind of up in Stanberry, so.
@@ -1043,7 +1043,7 @@ But in reference to ground, it's still 3 million volts. So and 3 million volts w
 Oh my God! So 30, 35 feet, you say above?
 
 [00:56:29] Michael Marcum:  
-Yeah, yeah, it was raised, the whole the whole contraption where well the hot part of it was yeah 35 feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
+Yeah, yeah, it was raised, the whole contraption where well the hot part of it was yeah 35 feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
 
 [00:56:44] Art Bell:  
 So these people and you could observe these animals disappearing and then find them, and when you found them, were they intact?
@@ -1055,7 +1055,7 @@ Yeah I mean they were perfectly fine as far as I could tell I mean obviously the
 So, what at that point, Mike, you've got to. I'm sure you began to think we're in another realm here. I mean, what we're doing with these animals at this point is is what they disappear, they reappear elsewhere. So, did they travel in time? They certainly traveled in space, and they certainly disappeared. So, at this point, what are we talking about?
 
 [00:57:34] Michael Marcum:  
-Well, I don't. At first, I didn't know if it was a if it was. See, that's the problem. Basically, when sometimes it took it took hours to find these things, and I don't know if that was because they were gone for hours, and they we just happened to now find them, or they basically we just found them. They were like gone that whole basically they were gone that whole time.
+Well, I don't. At first, I didn't know if it was a if it was. See, that's the problem. Basically, when sometimes it took hours to find these things, and I don't know if that was because they were gone for hours, and they we just happened to now find them, or they basically we just found them. They were like gone that whole basically they were gone that whole time.
 
 [00:57:54] Art Bell:  
 I understand, right?
@@ -1079,7 +1079,7 @@ Yeah.
 And you- you have to find-
 
 [00:58:13] Michael Marcum:  
-And- well, I mean, with the- with the inanimate objects, basically, basically, I mean, at first I was trying, like, basically things like baseballs, fruit, stuff like that, so-
+And- well, I mean, with the inanimate objects, basically, basically, I mean, at first I was trying, like, basically things like baseballs, fruit, stuff like that, so-
 
 [00:58:27] Art Bell:  
 And the same thing happened to the inanimate objects? They showed up-
@@ -1542,7 +1542,7 @@ In a small town in the middle of western Tokyo, there sits a patch of green. It'
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD 55. That's MITD 55.
 
 [01:39:48] Art Bell:  
-All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were building up to it, right?
+All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were building up to it, right?
 
 [01:40:50] Michael Marcum:  
 Well, that's the thing. I kind of after all the publicity, I basically the only people that knew about it is the people that donated. So I never told anybody else, not the people at work, nobody. So.
@@ -1665,7 +1665,7 @@ Energy. I can't do it. It can't be done.
 Yeah, he was asking if there's any way you can send back information.
 
 [01:47:06] Michael Marcum:  
-I haven't really looked into that. I mean, I've heard of- basically, I've heard of other people, basically, like- like this one guy supposedly made a TV that can see the- like, see the future or whatever, but they haven't figured out how to do that yet. So...
+I haven't really looked into that. I mean, I've heard of- basically, I've heard of other people, basically, like this one guy supposedly made a TV that can see the- like, see the future or whatever, but they haven't figured out how to do that yet. So...
 
 [01:47:23] Art Bell:  
 What would really bother me is to lose you. I mean, really lose you. I thought you were lost for two years, Mike, and now I have this feeling. I just have this feeling that you're going to rebuild somehow.
@@ -1836,7 +1836,7 @@ Yeah,
 I'm just.
 
 [01:54:41] Michael Marcum:  
-It's like it's like when I was talking to Heather like yesterday, I was like, and I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
+It's like when I was talking to Heather like yesterday, I was like, and I was like telling her about this experiment where they were basically taking these eight Tesla magnets, which is a really, really strong magnet. But they actually got it; the tech is mature enough where they actually make that handheld. And they were actually doing, showing it off for the Discovery Channel, where they're actually taking that thing, pulsing it into some guy's brain, where, and he's counting from one to ten while this thing's pulsing in his head, and it was actually messing with his speech centers to where he couldn't talk, where he couldn't count.
 
 [01:55:19] Art Bell:  
 I believe it. I absolutely believe it. So it's
@@ -1896,7 +1896,7 @@ Usually I mean the thing with DARPA. Well, I don't have firsthand experience wit
 I hear that. All right, very quickly, let's try this. You're on the phone and on the air.
 
 [01:58:18] Caller 5:  
-Hi, Art. What a pleasure to be on the phone with you and with Mike. First of all, I want to say that I appreciate your your your interest in time travel because
+Hi, Art. What a pleasure to be on the phone with you and with Mike. First of all, I want to say that I appreciate your interest in time travel because
 
 [01:58:28] Art Bell:  
 Never ending.
@@ -2580,7 +2580,7 @@ Roswells, Art Bell.
 Well, Roswells right back to you. Thank you.
 
 [02:45:25] Caller 16 (William):  
-Thank you, sir. Mike, I've got a question for you. Okay. You said when you put your when you put your small animals through, they wound up either east or west.
+Thank you, sir. Mike, I've got a question for you. Okay. You said when you put your small animals through, they wound up either east or west.
 
 [02:45:33] Michael Marcum:  
 Yep.

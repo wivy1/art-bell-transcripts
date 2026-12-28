@@ -413,7 +413,7 @@ Well, I think that Budd has more information about it than I do. I know that the
 But nevertheless, you would seem to be leaning toward thinking they are among us.
 
 [00:49:09] David Jacobs:  
-Well, I think that that they are in in especially in related to the abduction phenomenon.
+Well, I think that they are in in especially in related to the abduction phenomenon.
 
 [00:49:16] Art Bell:  
 Huh. I suppose to conduct a successful abduction, one has to know something about the target, right?
@@ -898,7 +898,7 @@ Yes.
 But I don't hear that it's going to be wonderful for us necessarily, and it's certainly going to be wonderful for them. They tend to talk almost exclusively from their perspective, and their perspective is very different than ours. So this program, which they've obviously invested a tremendous amount of energy and personnel into, is something that they think is extremely worthwhile and obviously positive for them. But when I look at the future with them, I'm filled with trepidation.
 
 [01:38:05] Art Bell:  
-Is it your view, Doctor, that they fill the victims of abduction and maybe the mothers of the hybrids with what they feel, and then the mothers are simply translating this in their own brain into the joy over what's occurring. But it's not their joy; it's the aliens' joy.
+Is it your view, Doctor, that they fill the victims of abduction and maybe the mothers of the hybrids with what they feel, and then the mothers are simply translating this in their own brain into the joy over what's occurring? But it's not their joy; it's the aliens' joy.
 
 [01:38:27] David Jacobs:  
 Yeah, that's another really good question, and it leads to two areas. Number one, when you deal with aliens, gray aliens, their emotions are severely restricted, so joy is not something that we see in them. With late stage hybrids who really look quite human, they do have joy. But the other question then is, why would a woman be feeling this kind of maternal joy to feed an infant and or hold an infant or have some sort of other skin on skin contact with an infant, and the answer is is that that's a mixed bag. A lot of women say, Oh, get! I don't want to go near those babies. Get those babies away from me. Don't let those babies touch me. You know, and they sort of force the woman to do this anyway. But some women do have these maternal feelings. Now here is the situation when you take a step back from it. They're standing there naked on board a UFO, surrounded by bug eyed monsters from another planet and weird looking babies, and they're beginning to have overwhelming maternal feelings, and they want to hug and feed the babies and so forth. And the question is, is that the appropriate emotional response for the event.
@@ -931,7 +931,7 @@ Yes. So so the point is, is that these? I think a lot of these feelings are simp
 Well, that's why I asked with regard to this rosy future and things being better and this wonderful feeling that people describe. I talk to them, I hear it all the time. How can we be sure if they can impart one feeling, you know, the strong maternal get over where you are and who's looking at you feeling? Go ahead and feed that baby. That's pretty good. Then, then why not impart the future is going to be wonderful? But you know, it might not be our future that's wonderful. It might be theirs.
 
 [01:41:04] David Jacobs:  
-Yeah, exactly. And that's what a lot of people feel that that the future is going to be wonderful, but they're sort of confused about for who and for what and all that. But there's there's something else, and that is that there's another procedure here that that I might as well just kind of strictly address, and that is an extremely effective procedure, both effective and affective. It accomplishes what it needs to do, and it has tremendous influence on people as well. That is to say that there's an egg taking procedure, and virtually all women go through this at one time or another. Even women, obviously, with hysterectomies and having people have their ovaries removed, since they're abductees for all their lives. Before that, they've had these experiences, so they've all had it one way or another. And they take eggs in a specific way; it's usually intravaginally and all that. But in fact, they can stimulate sexual sexual arousal, and we've heard this many many many many times, much to the abductees embarrassment, and this and this goes all the way up to peak arousal, so to speak, to the peak moment
+Yeah, exactly. And that's what a lot of people feel that the future is going to be wonderful, but they're sort of confused about for who and for what and all that. But there's there's something else, and that is that there's another procedure here that that I might as well just kind of strictly address, and that is an extremely effective procedure, both effective and affective. It accomplishes what it needs to do, and it has tremendous influence on people as well. That is to say that there's an egg taking procedure, and virtually all women go through this at one time or another. Even women, obviously, with hysterectomies and having people have their ovaries removed, since they're abductees for all their lives. Before that, they've had these experiences, so they've all had it one way or another. And they take eggs in a specific way; it's usually intravaginally and all that. But in fact, they can stimulate sexual sexual arousal, and we've heard this many many many many times, much to the abductees embarrassment, and this and this goes all the way up to peak arousal, so to speak, to the peak moment
 
 [01:42:15] Art Bell:  
 To climax, yeah,
@@ -1369,7 +1369,7 @@ Well, Budd and I, we did not ask the question, "Have you ever been abducted?" Be
 Oh yes, yes, yes, sure.
 
 [02:27:37] David Jacobs:  
-So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. So we were able to extrapolate that that you know a fairly high percentage of the people out there, maybe 6, 7%, maybe even more, were saying yes to these. But-
+So, but we know that people who are not abductees say no to these questions in very high frequency, and people who are say yes a lot. So we were able to extrapolate that you know a fairly high percentage of the people out there, maybe 6, 7%, maybe even more, were saying yes to these. But-
 
 [02:27:53] Art Bell:  
 Huh.

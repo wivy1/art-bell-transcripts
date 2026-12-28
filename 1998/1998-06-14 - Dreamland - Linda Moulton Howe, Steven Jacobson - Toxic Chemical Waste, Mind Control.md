@@ -947,7 +947,7 @@ And I am probably the third or fourth most listened to talk show host in America
 That you are.
 
 [01:29:33] Art Bell:  
-Okay. That's why I asked Steven earlier. At what level of a large broadcast, of multinational corporation, even would there be awareness? And he said only at the very top. And so I didn't pursue it for the same reason. I think you can't pursue it. I mean, how do you know that there were not messages inserted at some level, way past you, before what you were had on the air was being transmitted, or that you unintentionally transmitted a material that would have affected people. The answer is you can't know. Either can I.
+Okay. That's why I asked Steven earlier. At what level of a large broadcast, of multinational corporation, even would there be awareness? And he said only at the very top. And so I didn't pursue it for the same reason. I think you can't pursue it. I mean, how do you know that there were not messages inserted at some level, way past you, before what you were had on the air was being transmitted, or that you unintentionally transmitted a material that would have affected people? The answer is you can't know. Either can I.
 
 [01:30:17] Caller 1 (Steven):  
 Well, what I do feel that you know during my broadcast years, that I was saying what I felt, just as you do.

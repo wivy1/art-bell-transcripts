@@ -1055,7 +1055,7 @@ All right. All right. Well,
 I'm a simple man.
 
 [01:23:36] Art Bell:  
-How high is the sky? Those kind of questions. And listen, here's another important one because of the incredibly provocative nature of what you have said about a target right now being pursued. Ed, is it possible that you could look again at this group, you know, shortly even, and find out whether what you have made public here on your website is in some way preventing or has prevented this attack from occurring. In other words, how long would we have to wait to find out whether we've averted this?
+How high is the sky? Those kind of questions. And listen, here's another important one because of the incredibly provocative nature of what you have said about a target right now being pursued. Ed, is it possible that you could look again at this group, you know, shortly even, and find out whether what you have made public here on your website is in some way preventing or has prevented this attack from occurring? In other words, how long would we have to wait to find out whether we've averted this?
 
 [01:24:14] Edward A. Dames:  
 I am not interested in whether or not I've averted it, Art. I do. We're doing two things.
@@ -2033,7 +2033,7 @@ Hi, Art. This is Mark in Las Vegas, listening to you on KDWN 720.
 The alma mater, yes, Mark.
 
 [02:28:48] Caller 25 (Mark):  
-Yes, sir. Major Dames, a couple years ago, you talked about a remote viewing of Jesus, and I don't remember much of it. So I'll ask real three quick questions. After the reviewing, how did after the viewing, how did you feel personally, and what did you see? Was he Caucasian, African, tall, short, and things along that line. Then the second question is: There's a lady in my life who has something within her locked up, and I can't get to it to fully understand who she is. Do I start with Mindspring or do I contact your company? I'll listen to it off the air.
+Yes, sir. Major Dames, a couple years ago, you talked about a remote viewing of Jesus, and I don't remember much of it. So I'll ask real three quick questions. After the reviewing, how did after the viewing, how did you feel personally, and what did you see? Was he Caucasian, African, tall, short, and things along that line? Then the second question is: There's a lady in my life who has something within her locked up, and I can't get to it to fully understand who she is. Do I start with Mindspring or do I contact your company? I'll listen to it off the air.
 
 [02:29:41] Art Bell:  
 All right, Ed.

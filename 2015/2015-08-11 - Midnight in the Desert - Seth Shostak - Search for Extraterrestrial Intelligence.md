@@ -1046,7 +1046,7 @@ Well, like I said, you know, this was a news story that I had heard that was all
 Could be
 
 [01:15:36] Caller 5 (Michelle):  
-Misunderstood. Who better to ask.
+Misunderstood. Who better to ask?
 
 [01:15:37] Art Bell:  
 Oh, Michelle, if it's on the internet, it's got to be true. Everybody knows that.

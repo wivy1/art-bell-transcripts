@@ -3427,7 +3427,7 @@ And so she was unconscious for a full month, and I was really sick. I was in hos
 Yes.
 
 [02:20:52] Caller 91 (Martin):  
-Immediately, she began to tell him that she was going to see her mother and her brother later, and they go, "What are you? What are you talking about?" And she said, "Well, I saw the man with the white hair and the big white beard, and it was Santa Claus. And he said that I couldn't go with my mom and my brother, and he he said I'd see him later, though. But that they they had to go, and and I couldn't go with them, but I could see him later.
+Immediately, she began to tell him that she was going to see her mother and her brother later, and they go, "What are you? What are you talking about?" And she said, "Well, I saw the man with the white hair and the big white beard, and it was Santa Claus. And he said that I couldn't go with my mom and my brother, and he he said I'd see him later, though. But that they they had to go, and and I couldn't go with them, but I could see him later."
 
 [02:21:19] Art Bell:  
 Well, that's it.

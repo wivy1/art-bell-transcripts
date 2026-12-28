@@ -308,7 +308,7 @@ Does have to come from the Egyptian government. Joe Schor or Boris Said, I'm afr
 But they can intercede and represent in terms of good offices that individuals, media representatives, institutions, and all that.
 
 [00:35:07] Robert Bauval:  
-Richard, Robert Bauval here. Can we be a bit more specific as to what exactly this invitation entails. You are invited, or whoever is invited, to observe what exactly. What do you know about it?
+Richard, Robert Bauval here. Can we be a bit more specific as to what exactly this invitation entails? You are invited, or whoever is invited, to observe what exactly. What do you know about it?
 
 [00:35:23] Richard C. Hoagland:  
 Well, let me dig out my copy of the fax here. It says, and I will quote. Well, let me see. Where are we here? Okay. This is happy to confirm our invitation to join us on the plateau during the last week in October, the first week of November '96, when we hope to be opening the first of the underground chambers, which the Schor Expedition has discovered beneath the limestone of the Giza Plateau. Then he goes on and he says, as discussed.

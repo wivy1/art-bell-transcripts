@@ -1042,7 +1042,7 @@ Hi, Art. Yeah, I'm calling from KOH, the home of your great announcer. And I'd l
 Yes.
 
 [02:33:40] Caller 25 (Jeff):  
-Are there benefits that we see overall if maybe it was promoted more: solar power, wind power, things such as that. That even though financially it's expensive, we may have benefits that far outweigh those nickels and dimes that we tend to convert everything into.
+Are there benefits that we see overall if maybe it was promoted more: solar power, wind power, things such as that? That even though financially it's expensive, we may have benefits that far outweigh those nickels and dimes that we tend to convert everything into.
 
 [02:34:00] Richard Somerville:  
 That's a wonderful question. I know we're short of time, so I'll be brief. I'm all for removing the artificial price barriers and price subsidies to different kinds of energy, and I think that one can help reduce the discrepancy in cost between fossil fuels and the renewables, including solar. If, for example, we were more honest about what fossil fuels really cost, you don't pay at the gas pump for the respiratory diseases that smog in big cities cause, and I think a closer examination of how we subsidize things that we really ought to discourage, and how we fail to encourage developments that we really ought to encourage, would be worthwhile. That may involve relooking at the tax structure and a lot of other things. But I think that the government can do a lot. Even those of us who favor small government, the government can do more to remove the artificial barriers to development of renewable resources, including solar. And I think we're seeing it. We're seeing an increase in efficiency and a decrease in the cost per kilowatt hour.

@@ -205,7 +205,7 @@ All right. Well, I'm glad you did. Thank you.
 Okay.
 
 [00:29:31] Art Bell:  
-And take care. And he says he's never seen any of it. If you saw the story on 20/20 last night, it would give you the heebie-jeebies. And I'll tell you, I mentioned it earlier in the week before I knew about the 20/20 story. And I mentioned it because I've had a little personal problem. And so that's why I'm asking, how many of you have you had a problem like that? Do you have mail that just doesn't get through? Do you notice that mail with something in it of value is not getting through.
+And take care. And he says he's never seen any of it. If you saw the story on 20/20 last night, it would give you the heebie-jeebies. And I'll tell you, I mentioned it earlier in the week before I knew about the 20/20 story. And I mentioned it because I've had a little personal problem. And so that's why I'm asking, how many of you have you had a problem like that? Do you have mail that just doesn't get through? Do you notice that mail with something in it of value is not getting through?
 
 Naturally, don't send cash. That goes without saying. And I want to remind you, our toll-free line is open for anybody east of the Rockies at 1-800-618-8255. On the wild card line, you're on the air. Good morning.
 

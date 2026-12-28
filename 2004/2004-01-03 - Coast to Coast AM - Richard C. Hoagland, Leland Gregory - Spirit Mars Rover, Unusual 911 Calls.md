@@ -848,7 +848,7 @@ For about two weeks. And then-
 Two weeks, two weeks of digging, and then suddenly they find something and you're gone. Anything else to this? As in what you think they might have been hunting for?
 
 [00:35:49] Caller 5:  
-Right. Well, what I found out from there later on from listening to radio transmissions, which was how I found out that they had teams of diggers up there, is what what the guys were scanning for was apparently something they lost. I couldn't completely understand, but something they they had they had it one time and then they lost. They're really, really vague when they talk to each other about things.
+Right. Well, what I found out from there later on from listening to radio transmissions, which was how I found out that they had teams of diggers up there, is what what the guys were scanning for was apparently something they lost. I couldn't completely understand, but something they had they had it one time and then they lost. They're really, really vague when they talk to each other about things.
 
 [00:36:12] Art Bell:  
 So you don't know, but something they had and lost.
@@ -1892,7 +1892,7 @@ Yeah, that's right.
 And the dashcam, and then the officers are now mic'd, so that if there's any problem when they go to court, they can say, "Well, let's look at the videotape, and you'll see that you're guilty." And this guy, of course, obviously guilty.
 
 [01:16:31] Art Bell:  
-All right, so so now in America, most stops are either taped, well taped one way or the other, huh?
+All right, so now in America, most stops are either taped, well taped one way or the other, huh?
 
 [01:16:37] Leland Gregory:  
 Right. Yeah. Simply because there's this, you know, the the they'll say, hey, the cop abused me, and then it's just their word against the police officers. But now, they'll have audio and video and say, hey, you know, why waste the court's time? Roll the footage. The guy's falling down. He's obviously drunk.
@@ -2057,7 +2057,7 @@ But he did say a lot of things that we probably couldn't air. Leland Gregory is 
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:23:31] Art Bell:  
-Top of the morning! We, as in the U.S., as in us, the United States, we're having a very good day. It's on the moon, folks. Rover is on the moon, taking photographs. We have, assuming everything goes well, months of high-resolution pictures of Mars to look forward to. So we're celebrating that with Leland Gregory, and we're talking. And I found something. Did you hear Leland talking just before the break about something he had not sent me tonight, but that was awfully funny. Well, he's right about that. It is right. There's this guy who gets busted for having I don't know like 6 pounds of dope marijuana in his trunk, and he's drunk on top of that, I guess. And the cops stop him, ask him if they can look in the trunk, and like an idiot, he says, "Yeah." And then they leave him alone. And what ensues is one of the funniest things you're ever going to hear. I mean I kept all of the things that Leland sent to me, even if we didn't air it. Well, tell you what, in a moment we'll air it. What I'm about to play, before even asking Leland, can put you on the floor, so be careful. I mean, it's really funny. This is really funny. 6 pounds of pot, of course, is a very great deal of pot. And what you're about to hear is this guy in the back of the police car. After he realizes the magnitude of what he had just done in telling the cops, no, go ahead and open the trunk. It sort of dawns on him a little late, but believe me, it definitely dawns. I guess the mic is in the patrol car. Here you go, sir.
+Top of the morning! We, as in the U.S., as in us, the United States, we're having a very good day. It's on the moon, folks. Rover is on the moon, taking photographs. We have, assuming everything goes well, months of high-resolution pictures of Mars to look forward to. So we're celebrating that with Leland Gregory, and we're talking. And I found something. Did you hear Leland talking just before the break about something he had not sent me tonight, but that was awfully funny? Well, he's right about that. It is right. There's this guy who gets busted for having I don't know like 6 pounds of dope marijuana in his trunk, and he's drunk on top of that, I guess. And the cops stop him, ask him if they can look in the trunk, and like an idiot, he says, "Yeah." And then they leave him alone. And what ensues is one of the funniest things you're ever going to hear. I mean I kept all of the things that Leland sent to me, even if we didn't air it. Well, tell you what, in a moment we'll air it. What I'm about to play, before even asking Leland, can put you on the floor, so be careful. I mean, it's really funny. This is really funny. 6 pounds of pot, of course, is a very great deal of pot. And what you're about to hear is this guy in the back of the police car. After he realizes the magnitude of what he had just done in telling the cops, no, go ahead and open the trunk. It sort of dawns on him a little late, but believe me, it definitely dawns. I guess the mic is in the patrol car. Here you go, sir.
 
 [01:25:22] Unknown Speaker 8 (recording):  
 I have to inform you that you're under arrest for possession of a large quantity of marijuana. While I was down in the trunk, I'll need you to wait in the squad car while we search for the rest of your vehicle. Three-speed.
@@ -2972,7 +2972,7 @@ He's swallowing my finger. Oh man. Ah, geez. Well, it doesn't sound like a good 
 Right. He was calling nine one one because he was stuck in the window of a house he was breaking into.
 
 [01:51:36] Art Bell:  
-I will listen to this again because we got it kind of out of context. But why? You know, can you imagine Breaking into a house, getting halfway in and calling nine one one.
+I will listen to this again because we got it kind of out of context. But why? You know, can you imagine Breaking into a house, getting halfway in and calling nine one one?
 
 [01:51:49] Unknown Speaker 17 (recording):  
 Police and fire, do you have an emergency?

@@ -811,7 +811,7 @@ As a matter of fact, for many, it's a hobby.
 Right, and so I've joked about the idea that formerly it used to be people say, "What? You mean you think you've had a UFO sighting?" And now, in a few years, it'll probably be, "What? You mean you haven't had a sighting?" It becomes socially acceptable.
 
 [01:15:43] Art Bell:  
-Yes, yes, and is do you suppose again I come back to this that that is the master plan, that the realization will be sort of a very slow, continued evolution, with one more piece of the puzzle put in place.
+Yes, yes, and is do you suppose again I come back to this that that is the master plan, that the realization will be sort of a very slow, continued evolution, with one more piece of the puzzle put in place?
 
 [01:16:01] Leo Sprinkle:  
 I think you're right. I think that it would be there's a book coming out by Royal and Priest about Preparing for Contact,

@@ -1901,7 +1901,7 @@ Well, then a lot of people are in a lot of trouble.
 Yeah.
 
 [01:52:57] Art Bell:  
-We are. I appreciate your call, sir. Thank you, and take care. Yeah, that's somebody who's thinking about it. Do you think things could get bad enough that in areas it would simply return to the law of the jungle, or would it, in a more modern day, be more like a sort of a Mad Max scenario. Wildcard line. You are on the air. Good evening.
+We are. I appreciate your call, sir. Thank you, and take care. Yeah, that's somebody who's thinking about it. Do you think things could get bad enough that in areas it would simply return to the law of the jungle, or would it, in a more modern day, be more like a sort of a Mad Max scenario? Wildcard line. You are on the air. Good evening.
 
 [01:53:22] Caller 25 (John):  
 Good morning, Art Bell. How are you?

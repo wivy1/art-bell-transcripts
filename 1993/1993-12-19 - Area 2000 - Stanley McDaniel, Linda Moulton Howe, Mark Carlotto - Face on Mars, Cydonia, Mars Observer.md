@@ -718,7 +718,7 @@ From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
 [01:18:46] Art Bell:  
 Professor, let's talk a little bit about Hubble.
 
-It was a success. Richard C. Hoagland felt that it would not be, and I really shouldn't say that because it's my understanding it's going to be about six weeks, is it not, until we know whether all that stuff they installed up there is functional.
+It was a success. Richard C. Hoagland felt that it would not be, and I really shouldn't say that because it's my understanding it's going to be about six weeks, is it not, until we know whether all that stuff they installed up there is functional?
 
 [01:19:06] Stanley McDaniel:  
 Yeah, yeah, that's true. They have to go through many tests.

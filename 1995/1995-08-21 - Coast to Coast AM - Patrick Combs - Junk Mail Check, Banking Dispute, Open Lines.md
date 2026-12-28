@@ -41,7 +41,7 @@ Now to the story of Patrick Combs. This was reported by NBC last night, and I wa
 
 He was sure some teller would look at this and laugh. The teller looked at it and put $95,093.35 in his account. He freaked out. He called the bank, but the bank, over a period of several days, apparently insisted that it was in his account, his money. So, in frustration, he drew the money out of the bank And got a cashier's check for $95,000 in change, and put it in a safety deposit box. Then a couple of days later, the bank realized what they had done and went, "Oops!" And they came to him and demanded it back. Well, he's he has not given it back yet. Now he says he might give it back. All he wants is the bank president to call him up and say, "Let's go to go to lunch." Not a big demand, I suppose. Thus far, no comment from First Interstate. Now, I'm not an attorney, but I wonder what an attorney would say. Now, he didn't sign the check. It's the bank's mistake. I suppose legally he's got to give it back. The more I think about it, no way he could keep it, is there? Or could he? Is it the bank's error legally? I would I would tend to say he's probably got to give it back, and I would also tend to say that he deserves having lunch with the president of the bank up there at First Interstate. They're a good bank. They're my bank. I wonder how many other people now will try this. I wonder what happened to the teller who put ninety-some odd thousand dollars in somebody's account without looking at the check very carefully, without seeing an endorsement on the back. Why? What a mess, huh?
 
-Anybody catch the Tyson McNeely fight? Not me. 89 seconds it lasted, shorter than the national anthem that preceded it. McNeely gets $500,000, Tyson twenty-five million. The people seem to be very angry. I wonder if this kind of thing will end boxing altogether. All right. Well, there you are. I've got a call in to Patrick Combs, the guy who put the check in the bank, and if we hear from him, we will put him on the air. That would be, I think, fun. In the meantime, here we go. West of the Rockies, you're number one on the air. Hi.
+Anybody catch the Tyson McNeely fight? Not me. 89 seconds it lasted, shorter than the national anthem that preceded it. McNeely gets $500,000, Tyson 25 million. The people seem to be very angry. I wonder if this kind of thing will end boxing altogether. All right. Well, there you are. I've got a call in to Patrick Combs, the guy who put the check in the bank, and if we hear from him, we will put him on the air. That would be, I think, fun. In the meantime, here we go. West of the Rockies, you're number one on the air. Hi.
 
 [00:29:23] Caller 1 (Earl):  
 Hi, Mr. Bell. This is Earl from Seattle.
@@ -185,7 +185,7 @@ Okay, Janae, KSRO.
 Right.
 
 [00:39:43] Caller 5 (Janae):  
-Okay, I have two things I'd like to tell you. First of all, I tried to call you with the story about the check the other day, the ninety-five thousand.
+Okay, I have two things I'd like to tell you. First of all, I tried to call you with the story about the check the other day, the 95,000.
 
 [00:39:52] Art Bell:  
 Yeah.
@@ -942,7 +942,7 @@ Yeah, isn't there a Monopoly card that says bank error in your favor, collect tw
 Yeah, that's starting to seem like a very ridiculous card to me.
 
 [01:19:18] Art Bell:  
-Well, yeah, I mean it could have said ninety five thousand or so.
+Well, yeah, I mean it could have said 95,000 or so.
 
 [01:19:21] Patrick Combs:  
 Yeah,
@@ -1038,7 +1038,7 @@ Yes.
 Well, that seems amicable, and
 
 [01:22:31] Patrick Combs:  
-That's pretty easy for ninety five thousand.
+That's pretty easy for 95,000.
 
 [01:22:32] Art Bell:  
 That's right. So what did they say? They said okay.
@@ -1652,7 +1652,7 @@ Yeah, that's what I think.
 All right. Do you think there's any of that in there, Patrick?
 
 [01:56:30] Patrick Combs:  
-I have no idea. No, I think that the I appreciate his response because to me it feels like support, and I can see that maybe some people would really like ninety-five thousand. I mean, I would like ninety-five thousand. Well,
+I have no idea. No, I think that the I appreciate his response because to me it feels like support, and I can see that maybe some people would really like 95,000. I mean, I would like 95,000. Well,
 
 [01:56:44] Caller 15:  
 Sure.

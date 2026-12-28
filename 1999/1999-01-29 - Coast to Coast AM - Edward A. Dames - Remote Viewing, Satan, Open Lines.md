@@ -1304,7 +1304,7 @@ The social part of the quickening.
 The devil, the devil, at a biowarfare facility somewhere. We don't know where. Do you have any sense of how far along In the project, this bio warfare facility is? In other words, how close are they getting to completion?
 
 [02:37:35] Edward A. Dames:  
-I don't know. It's quite easy to find out for us. This is a this is just business as usual for us, and it was just one of the things that fell out of this project. If we turn our attention to that, it wouldn't take long at all to determine where it is, who is running it, even if they're somewhere else geographically, and the kind of agents that they are either researching, producing, or both. How are they weaponizing the agents? Are they delivering them up to a terrorist organization in thermos bottles, or are they putting them in warheads on scuds, those kind of things. It's pretty easy to do that for us, or that's just old hat.
+I don't know. It's quite easy to find out for us. This is a this is just business as usual for us, and it was just one of the things that fell out of this project. If we turn our attention to that, it wouldn't take long at all to determine where it is, who is running it, even if they're somewhere else geographically, and the kind of agents that they are either researching, producing, or both. How are they weaponizing the agents? Are they delivering them up to a terrorist organization in thermos bottles, or are they putting them in warheads on scuds, those kind of things? It's pretty easy to do that for us, or that's just old hat.
 
 [02:38:16] Art Bell:  
 Old hat.

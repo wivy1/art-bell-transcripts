@@ -381,7 +381,7 @@ Well, I tried to list a few candidates here. I took this particular story for th
 My goodness!
 
 [00:41:21] John Ronner:  
-And he said he wanted a rap session with Reagan. He wanted two million per hostage. And but his an examination of his diaries after the incident revealed that he secretly intended, no matter what happened, to take the ransom and blow all the kids up, including himself. He had this crazy idea that he was going to reincarnate in a new dimension called the Brave New World, and he'd be like a resurrected Pharaoh. You know how-
+And he said he wanted a rap session with Reagan. He wanted 2 million per hostage. And but his an examination of his diaries after the incident revealed that he secretly intended, no matter what happened, to take the ransom and blow all the kids up, including himself. He had this crazy idea that he was going to reincarnate in a new dimension called the Brave New World, and he'd be like a resurrected Pharaoh. You know how-
 
 [00:41:46] Art Bell:  
 This man's story. As a crane operator, I got into a situation where my crane would have tipped over if a dangerous situation was not brought to my attention.

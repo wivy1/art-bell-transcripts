@@ -455,7 +455,7 @@ Okay.
 Because a lot of people don't know the history of this inquiry. They certainly aren't aware of the Viking missions 20 years ago that took these pictures of the controversy of all the players of the ebb and flow. I mean, if they wanted to cut all that out, they could go directly to my book, which is The Monuments of Mars: A City on the Edge of Forever, which is kind of the record of this investigation from the beginning, going all the way back to when I sat as a correspondent in JPL, you know, auditorium, the von Karman auditorium, and along with about 1,000 other scientists and engineers and newspeople and space groupies and folks like that, was regaled with this first image by Dr. Gerry Soffen, who was the Mars project scientist for Viking, who basically showed us this quirky face and said, "Isn't it cute? What tricks of light and shadow can do?" That was the beginning, and tonight is the penultimate climax of a 22-year saga, a mystery story that may have a happy ending, and then again it may not. It really depends.
 
 [00:47:29] Art Bell:  
-What is Richard? What is a happy ending in this case?
+What is, Richard? What is a happy ending in this case?
 
 [00:47:33] Richard C. Hoagland:  
 Well, a happy ending is an honest test. I am extremely apprehensive that we are being set up, Art, for a dishonest test.
@@ -488,7 +488,7 @@ Well, they shouldn't have come after them at all.
 No.
 
 [00:51:25] Richard C. Hoagland:  
-So I look at this as a correspondent, as a science journalist, as someone who was trained in the art of fact finding at the knee of you know Walter C. And my antenna, even at that early stage, this is now '81, '82, somewhere around that time frame when I encountered this story at a Case for Mars conference in Boulder, Colorado, my news sense said, "What's wrong with this picture? If NASA wants to find life on Mars, and NASA is going to the American people asking for billions of dollars for space exploration, and NASA ultimately wants a manned mission to Mars, why, when two of their own do good science and good engineering and publish in the accepted peer reviewed process of presenting at a mainstream scientific conference, why try to destroy these two individuals? And that was my first hint that this is not an honest system. It is incredibly crooked. And tonight, I cannot say to the American people we're going to get an honest test because, frankly, I don't think we are.
+So I look at this as a correspondent, as a science journalist, as someone who was trained in the art of fact finding at the knee of you know Walter C. And my antenna, even at that early stage, this is now '81, '82, somewhere around that time frame when I encountered this story at a Case for Mars conference in Boulder, Colorado, my news sense said, "What's wrong with this picture? If NASA wants to find life on Mars, and NASA is going to the American people asking for billions of dollars for space exploration, and NASA ultimately wants a manned mission to Mars, why, when two of their own do good science and good engineering and publish in the accepted peer reviewed process of presenting at a mainstream scientific conference, why try to destroy these two individuals?" And that was my first hint that this is not an honest system. It is incredibly crooked. And tonight, I cannot say to the American people we're going to get an honest test because, frankly, I don't think we are.
 
 [00:52:30] Art Bell:  
 Well, let's just be blunt. Are you suggesting that these photographs will be doctored?
@@ -710,7 +710,7 @@ Stan McDaniel had no axe to grind. I didn't know him. I have not yet met Stan Mc
 Right.
 
 [01:15:39] Richard C. Hoagland:  
-What has changed, Dr. McDaniel? Why do you now believe they're suddenly so upright and Boy Scout and honest, when from your own work several years ago you had documented a trail of deception and weirdness that frankly caused him, in his summation, to claim on the eve of Mars Observer disappearance that NASA was about to commit the most egregious crime against science in the history of science by not dealing fairly with Cydonia. What has really changed?
+What has changed, Dr. McDaniel? Why do you now believe they're suddenly so upright and Boy Scout and honest, when from your own work several years ago you had documented a trail of deception and weirdness that frankly caused him, in his summation, to claim on the eve of Mars Observer disappearance that NASA was about to commit the most egregious crime against science in the history of science by not dealing fairly with Cydonia? What has really changed?
 
 [01:16:12] Art Bell:  
 Did you ever see Planet of the Apes?

@@ -1604,7 +1604,7 @@ Huh?
 The physical damage.
 
 [01:44:51] Richard C. Hoagland:  
-Yeah. Beyond that, what's the most interesting mystery of that whole real life saga, which I lived through with Walter Cronkite when the mission actually took place, all right.
+Yeah. Beyond that, what's the most interesting mystery of that whole real life saga, which I lived through with Walter Cronkite when the mission actually took place, all right?
 
 [01:45:02] Art Bell:  
 The amazement of how they made it back at all.

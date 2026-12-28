@@ -1223,7 +1223,7 @@ I've said for years this is not for the faint of heart, but I also remind people
 I'll go to jail first.
 
 [00:58:25] Art Bell:  
-Doctor. Has it occurred to you that they understand you're a really good person to you know go to a witness, somebody who's really seen something or worked in their career, their government career in a sensitive area, and really know something. They know you're a good person to get that information from people, and maybe they know that there is you know there are some people yet out there who are about ready to start talking. We're all getting a little older, doctor.
+Doctor. Has it occurred to you that they understand you're a really good person to you know go to a witness, somebody who's really seen something or worked in their career, their government career in a sensitive area, and really know something? They know you're a good person to get that information from people, and maybe they know that there is you know there are some people yet out there who are about ready to start talking. We're all getting a little older, doctor.
 
 [00:58:51] Steven M. Greer:  
 Yeah, there are some people. We have 450 of these witnesses.

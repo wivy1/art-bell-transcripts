@@ -626,7 +626,7 @@ However, when he placed the nail in the wrist, he found that the ligaments and b
 Right.
 
 [01:41:10] Gilbert Lavoie:  
-So the question is, how could a let's say a 14th century artist have anticipated the scrutiny of a 20th century surgeon. In sort of, it's a very interesting phenomenon.
+So the question is, how could a let's say a 14th century artist have anticipated the scrutiny of a 20th century surgeon? In sort of, it's a very interesting phenomenon.
 
 [01:41:21] Art Bell:  
 Couldn't have. Could not have.

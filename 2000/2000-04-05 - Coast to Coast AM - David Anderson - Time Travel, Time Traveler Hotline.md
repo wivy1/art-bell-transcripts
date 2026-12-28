@@ -2300,7 +2300,7 @@ This is Jason in Olympia, Washington.
 Jason, you're going to have to yell at us a little. You're not too loud.
 
 [02:22:55] Caller 10 (Jason):  
-Okay. Hi, Art. My question for Dr. Anderson is: With your time alteration experiments, have you ever attempted these experiments with the clock mechanism shielded in, like a metal ball, something that would completely isolate it from the electromagnetic field that you're generating, but still placing it within the boundary layer. And would you have any measurable time dilation effects under those conditions?
+Okay. Hi, Art. My question for Dr. Anderson is: With your time alteration experiments, have you ever attempted these experiments with the clock mechanism shielded in, like a metal ball, something that would completely isolate it from the electromagnetic field that you're generating, but still placing it within the boundary layer? And would you have any measurable time dilation effects under those conditions?
 
 [02:23:22] David Anderson:  
 The answer to that question is absolutely yes. We have. We've used a number of different materials with a lot of different, I guess I'll say, characteristics with different permeability and permittivity, from metals to synthetics and other things. And we have seen no effect as a result of having a clock inside a shield, which was interesting to us. We weren't sure exactly what to expect. And we finally got the field size larger. Sure. We were able to run those experiments, and we have not seen any detriment to having everything within that within this shell of the boundary layer is affected to the time rate divergence.

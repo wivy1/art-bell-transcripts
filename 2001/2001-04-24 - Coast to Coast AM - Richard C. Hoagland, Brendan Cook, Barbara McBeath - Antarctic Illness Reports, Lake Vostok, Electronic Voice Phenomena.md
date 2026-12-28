@@ -975,7 +975,7 @@ A geek ghost! I can't believe it. I just absolutely can't believe it. I've never
 It does me too. I get caught it off guard.
 
 [01:18:35] Art Bell:  
-Well, see, if you have a sense of humor on the other side, you know. Again, I'm going to ask: Do you think that these entities, these ghosts, whatever they are, are able to see us and our world as we now see it, except that we are unable to touch them, be aware of their presence under most circumstances, or obviously hear them. Or do you think they're mostly off in some other realm, just bursting through every now and then?
+Well, see, if you have a sense of humor on the other side, you know. Again, I'm going to ask: Do you think that these entities, these ghosts, whatever they are, are able to see us and our world as we now see it, except that we are unable to touch them, be aware of their presence under most circumstances, or obviously hear them? Or do you think they're mostly off in some other realm, just bursting through every now and then?
 
 [01:19:07] Brendan Cook:  
 You know, I believe that some can see our world as we see them or as we see it, but I believe that there's others that can't for some reason. And I guess that would be the best way to answer the question because it is all theory. But my personal belief is that some can and some can't.

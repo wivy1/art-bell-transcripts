@@ -2447,7 +2447,7 @@ Oh, that's pretty interesting, though. They called them the kids. Stated.
 And it and actually, it everything looked like it was a setup for a child. So maybe that's where it came from.
 
 [02:11:40] Art Bell:  
-Bob, how far since you have left, which is a lot of years now, do you think? Well, for example, when you were there, how much progress had actually been made in either duplicating or beginning to get a handle on how these generators operated, and the beginnings of duplication, or trying to duplicate what they were doing.
+Bob, how far since you have left, which is a lot of years now, do you think? Well, for example, when you were there, how much progress had actually been made in either duplicating or beginning to get a handle on how these generators operated, and the beginnings of duplication, or trying to duplicate what they were doing?
 
 [02:12:05] Bob Lazar:  
 Well, I don't think they got very far. You know, I use this analogy. I probably the last time I was on your show, and you know, if you took an ordinary modern day motorcycle and just transported it back in time to the 1800s, to the wagon train days, and just left it out front, in the morning everybody woke up and discovered it there, with the keys in it. Now they can poke around and prod with it and play with it, you know, and eventually they're going to figure out how to start it just out of sheer luck, and it's going to start and it's going to run, and they'll be proficient at driving it as long as they keep playing with it. And when it runs out

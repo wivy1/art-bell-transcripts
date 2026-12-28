@@ -2221,7 +2221,7 @@ Well, thanks. Say, I think... I don't think everything is over with just because
 Well, it's not Art Bell. It's Chris Ruddy, it's Dr. Alton, and two other handwriting experts. It's either a pursuit of the truth or not. Art Bell doesn't have anything to do with it.
 
 [02:30:26] Caller 25 (Don):  
-What, didn't you have a man on the air a few months back after the Oklahoma City bombing, who was just so certain, had all this overwhelming evidence that the number two man for the bombing was there in Oklahoma City.
+What, didn't you have a man on the air a few months back after the Oklahoma City bombing, who was just so certain, had all this overwhelming evidence that the number two man for the bombing was there in Oklahoma City?
 
 [02:30:40] Art Bell:  
 They said they were pursuing somebody they considered to be a suspect. That's what he said.

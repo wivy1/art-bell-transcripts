@@ -1775,7 +1775,7 @@ Art, do you think that I have court records here when I don't even have copies o
 I mean, these are extremely serious allegations.
 
 [02:07:58] Kal Korff:  
-These are Art. Why don't? Why doesn't Jim read what or take a note about it? Why doesn't he prove?
+These are, Art. Why don't? Why doesn't Jim read what or take a note about it? Why doesn't he prove?
 
 [02:08:05] Art Bell:  
 Hold it, hold it. You can't hold it, hold it, hold it, hold it, hold it. Both of you. I can't hear both of you at once.

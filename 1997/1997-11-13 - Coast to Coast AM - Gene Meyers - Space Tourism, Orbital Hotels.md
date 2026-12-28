@@ -32,7 +32,7 @@ Yeah, so it actually bursts into flame. The Air Force has taken some pretty dram
 It's a junk.
 
 [00:10:52] Gene Meyers:  
-Right. So when they were designing the shuttles back in the mid '70s, early mid seventies, the engineers looked at this thing and they said, "Geez, it's so big, and it's hollow, and the fuel that it's holding is odorless. It's not kerosene or something that would sort of sink into the walls." They said, "Why don't we leave these things in orbit when they're empty, and join a dozen of them together into a rigid- that really looked very much like the space station in the movie 2001 or the station in the current Deep Space Nine television show. So if you put a dozen of these things in a ring, you'd be able to divide it up into three decks, just like a 747 is up by its nose, you know, where it has three floors.
+Right. So when they were designing the shuttles back in the mid '70s, early mid seventies, the engineers looked at this thing and they said, "Geez, it's so big, and it's hollow, and the fuel that it's holding is odorless. It's not kerosene or something that would sort of sink into the walls." They said, "Why don't we leave these things in orbit when they're empty, and join a dozen of them together into a rigid-" that really looked very much like the space station in the movie 2001 or the station in the current Deep Space Nine television show. So if you put a dozen of these things in a ring, you'd be able to divide it up into three decks, just like a 747 is up by its nose, you know, where it has three floors.
 
 [00:11:33] Art Bell:  
 So you would have a dozen 747s.
@@ -497,7 +497,7 @@ Which would be fine for the rest of us, because the more they paid during that f
 No question about it.
 
 [01:00:23] Gene Meyers:  
-The other thing is that we think that the first of these big stations, because this would be so visually dramatic and it would be something that would be watched around the world, we think with the same intensity that the Apollo launches were. We think that corporations may be interested in sponsoring the construction of that first big station. A company like Coca-Cola, for instance, stepping forward and saying, "We would like to sponsor one of these external tanks that's used in the station, and we'd be willing to pay $500 million for that tank to get our name on it as it was prepared for launch and it was launched and as it was built into the section. Once the whole ring was completed, then you'd take off the logos. You wouldn't want to, you know, have the thing appear to be a like a racetrack with all the logos splashed all over it.
+The other thing is that we think that the first of these big stations, because this would be so visually dramatic and it would be something that would be watched around the world, we think with the same intensity that the Apollo launches were. We think that corporations may be interested in sponsoring the construction of that first big station. A company like Coca-Cola, for instance, stepping forward and saying, "We would like to sponsor one of these external tanks that's used in the station, and we'd be willing to pay $500 million for that tank to get our name on it as it was prepared for launch and it was launched and as it was built into the section." Once the whole ring was completed, then you'd take off the logos. You wouldn't want to, you know, have the thing appear to be a like a racetrack with all the logos splashed all over it.
 
 [01:01:10] Art Bell:  
 My God, this is an exciting idea.

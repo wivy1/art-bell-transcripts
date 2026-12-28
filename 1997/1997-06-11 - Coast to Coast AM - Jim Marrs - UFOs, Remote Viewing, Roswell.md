@@ -1868,7 +1868,7 @@ Yeah, where everybody would hear about it.
 Yeah.
 
 [02:44:10] Caller 13:  
-And the other thing, real quickly, I was listening to you saying how the probes going to Mars would seem to lose contact with them. I was just wondering how could you explain that Viking was able to land on Mars.
+And the other thing, real quickly, I was listening to you saying how the probes going to Mars would seem to lose contact with them. I was just wondering how could you explain that Viking was able to land on Mars?
 
 [02:44:25] Jim Marrs:  
 Well, it landed in a very out of the way place, and as you well know, the information came back seemed to indicate there wasn't much there.

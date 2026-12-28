@@ -1655,7 +1655,7 @@ So if when we die, and that 20% of our brain is responsible, and well, we know t
 Well, I'll tell Doctor Morse about that.
 
 [01:57:18] Caller 2 (Dave):  
-Okay. Well, wouldn't it be logical to think that that 20% is the energy leaving our body and becoming the energy of the universe, and that we are in fact going back to what some may call God. I mean.
+Okay. Well, wouldn't it be logical to think that that 20% is the energy leaving our body and becoming the energy of the universe, and that we are in fact going back to what some may call God? I mean.
 
 [01:57:42] Art Bell:  
 To which, Doctor Morse, I guess you would say what? Well, maybe.
@@ -1856,7 +1856,7 @@ All right. Thank you very much for the call. Now, what I took out of that, Docto
 Yes, I agree. Yeah, that's you know that's the more exciting part of my research to me. You know that this same area of the brain that allows us to have the near-death experience is the same area of the brain that is that accounts for our everyday intuition. Yeah, the intuition is
 
 [02:05:51] Art Bell:  
-Not. See, I'm going to say this one more time. Why is all of this all that exciting if there's a brief spurt and then followed by blackness or just being a memory circulating out in the ether eternally, but nothing that resembles consciousness. Why is it exciting? Because it's a short little thing.
+Not. See, I'm going to say this one more time. Why is all of this all that exciting if there's a brief spurt and then followed by blackness or just being a memory circulating out in the ether eternally, but nothing that resembles consciousness? Why is it exciting? Because it's a short little thing.
 
 [02:06:12] Melvin Morse:  
 You know, I guess I've been around so many children that have near-death experiences that have emphasized to me. They say it again and again that what they learn from their near-death experience is that life is for living and the light is for later.

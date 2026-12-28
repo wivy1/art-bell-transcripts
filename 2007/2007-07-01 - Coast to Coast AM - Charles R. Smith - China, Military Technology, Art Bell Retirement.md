@@ -149,7 +149,7 @@ There you go.
 But yeah, we're really going to miss you. I hope you can come back sometime.
 
 [00:29:10] Art Bell:  
-Well, as I mentioned, thank you very much. I, as I mentioned, my connection with the, the network will continue to the degree that you know. Every now and then, I'll come fill in or something of that order. Wildcard line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Good morning.
+Well, as I mentioned, thank you very much. I, as I mentioned, my connection with the network will continue to the degree that you know. Every now and then, I'll come fill in or something of that order. Wildcard line, you're on the air. Hello. Hello. Going once. Going twice. Gone. Wildcard line, you're on the air. Good morning.
 
 [00:29:34] Caller 5:  
 Art.
@@ -386,7 +386,7 @@ The original fuel-air munition, yes, it was something on the order of six to sev
 Right.
 
 [00:44:49] Charles R. Smith:  
-This the BLU unit, better also known as Big Blue, was generally rolled out the rear end of a C-130 on a pallet with a parachute, would detonate itself at a relatively low altitude above a target, and of course it was an extremely large explosive. Well, the fuel air munition has actually been improved with electronics and miniaturized into the form form of a hand portable type of system, very similar to an RPG-7. It's a large extended kind of rocket. Instead of exploding on contact, it's designed to be shot through a window or through a fragile area into a building, where the mist is therefore dispersed inside a confined space and then detonated.
+This the BLU unit, better also known as Big Blue, was generally rolled out the rear end of a C-130 on a pallet with a parachute, would detonate itself at a relatively low altitude above a target, and of course it was an extremely large explosive. Well, the fuel air munition has actually been improved with electronics and miniaturized into the form of a hand portable type of system, very similar to an RPG-7. It's a large extended kind of rocket. Instead of exploding on contact, it's designed to be shot through a window or through a fragile area into a building, where the mist is therefore dispersed inside a confined space and then detonated.
 
 [00:45:45] Art Bell:  
 Wow. Why are the Chinese doing this? In other words, I guess I'm asking what their motives are: political motives? Are they economic motives? Why would they want to upset us, as in the U.S. or the West, by selling to the Taliban?
@@ -1163,7 +1163,7 @@ No, I would suspect that there were some intercepts that were successful because
 I'm glad you brought up Putin. Are we going to? Do you think we're going to come to political peace with Russia?
 
 [01:57:22] Charles R. Smith:  
-Oh yeah, the the Russians, the the Russian mentality towards this is not necessarily the same kind of global domination that we see coming out of Beijing with the good old hierarchy. The Russians fully recognize they don't have the funding to deal with these kinds of things, what we've seen coming out of their systems and their deployment, and remember, I'm an old Cold Warrior. I go by capability, not by intention. Intentions can change day to day.
+Oh yeah, the Russians, the Russian mentality towards this is not necessarily the same kind of global domination that we see coming out of Beijing with the good old hierarchy. The Russians fully recognize they don't have the funding to deal with these kinds of things, what we've seen coming out of their systems and their deployment, and remember, I'm an old Cold Warrior. I go by capability, not by intention. Intentions can change day to day.
 
 [01:57:57] Art Bell:  
 All right, I'll tell you what, Charles, hold hold tight. When we get back, I want to open. I'm going to open the lines for the audience to ask you questions. I've got a couple more myself, so all of that coming up. Remember, nothing is as it seems. Good morning, everybody. Charles R. Smith is here, and he's discussing, well, I don't know, things military generally, China, but it's gone way beyond that. So we've got the lines open, and we'll get you on with Charles in a moment. Well, okay, this is very interesting. We have somebody claiming to be calling from China, on their own nickel, and apparently claiming to be calling from the Chinese government. I have my doubts, but Jeff, you're on the air with Charles Smith.

@@ -187,7 +187,7 @@ Oh, you are there. Okay, good. Fine. And Doctor Ross?
 Yes, I'm here too.
 
 [00:21:12] Art Bell:  
-Okay, we're off and running then. Let's back up a little bit, since we have Doctor Rana here. We were talking, Doctor, about double-blind studies involving prayer, and I have recent information to indicate that several religious groups were invited in the blind to pray for some people that were very sick. The results were absolutely spectacular in every case, with the people recovering at twice the rate and all kinds of impressive statistics. regarding the power of the the apparent power of prayer.
+Okay, we're off and running then. Let's back up a little bit, since we have Doctor Rana here. We were talking, Doctor, about double-blind studies involving prayer, and I have recent information to indicate that several religious groups were invited in the blind to pray for some people that were very sick. The results were absolutely spectacular in every case, with the people recovering at twice the rate and all kinds of impressive statistics regarding the power of the the apparent power of prayer.
 
 Now, the doctor I had on last night, a doctor in internal medicine who has been involved in this, said that Buddhists and others had also prayed for patients who were ill with equal results. And we're kind of tossing that around. And Dr. Ross sounded as though he was not impressed until he saw the hard data. Let me put it that way.
 

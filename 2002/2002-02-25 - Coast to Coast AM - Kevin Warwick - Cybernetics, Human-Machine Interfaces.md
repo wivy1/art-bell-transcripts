@@ -727,7 +727,7 @@ Yes, but isn't our natural tendency as humans, if we regard a machine as more in
 Right. Well, very much so. I think is what we are doing in a lot of sectors. Yes. Yes. The military sector is going that way. Yes. A lot of the financial decisions, yes, we're deferring more and more because not only can the machine do things physically that we can't do, but the decisions are much better. Yes.
 
 [00:58:44] Art Bell:  
-Much better. Yes. Well, then, isn't there some danger that if a machine were to acquire more intelligence than ours, and we bestow upon it the ability to make decisions, it will start to make decisions that it considers perhaps even for our own best benefit, but not a decision that we would necessarily make. In other words, they could become dangerous to humanity.
+Much better. Yes. Well, then, isn't there some danger that if a machine were to acquire more intelligence than ours, and we bestow upon it the ability to make decisions, it will start to make decisions that it considers perhaps even for our own best benefit, but not a decision that we would necessarily make? In other words, they could become dangerous to humanity.
 
 [00:59:11] Kevin Warwick:  
 I think almost surely, if they're looking for, it wouldn't take long for the decisions to be for the best of the machine in its own right. Therefore,

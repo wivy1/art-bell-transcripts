@@ -1775,7 +1775,7 @@ Well, you had said at the beginning of the last hour that you refrain from attac
 I yeah I refrain. In other words, as a method of interview, I refrain from attacking my guests. Generally, that is absolutely correct, and I try and help them tell their story. And I leave it to you, and particularly you, to call up and to challenge in any way you wish, which you now have an opportunity to do.
 
 [02:58:10] Caller 18 (Perry DeAngelis):  
-Okay, fine. I would like to ask your guest how can you assert to a scientific community or any reasonable person that your notion of a cosmic dump truck is more believable than Stephen Jay Gould's work on punctuated equilibrium, which has been embraced by scholars worldwide, while your theory, you know, labors in their anonymity.
+Okay, fine. I would like to ask your guest how can you assert to a scientific community or any reasonable person that your notion of a cosmic dump truck is more believable than Stephen Jay Gould's work on punctuated equilibrium, which has been embraced by scholars worldwide, while your theory, you know, labors in their anonymity?
 
 [02:58:37] Lloyd Pye:  
 Well, because those scholars that you're talking about, we have a saying down here. It's called they have a dog in the fight. They have a vested interest in maintaining the status quo as it is.

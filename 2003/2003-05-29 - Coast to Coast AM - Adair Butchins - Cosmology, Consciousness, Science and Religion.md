@@ -682,7 +682,7 @@ Absolutely, just a normal evolutionary course of events, and a way a society tha
 Right. But I have come to the conclusion that although that there's quite a lot in my book about this and how it has come to be biologically based, but it has developed as an emergent property into something much greater. Although it doesn't necessarily imply the existence of a deity, it does come much greater, become something more than just the biological reciprocal function. And there's a lot in my book about this, and I think that is quite interesting.
 
 [01:13:58] Art Bell:  
-Well, how then are we to understand if there is God, why he casts down upon us viruses, germs, illness, death, destruction, tragedy that seems to have no explanation leaves fathers and mothers screaming. There cannot be a God for this to happen. That sort of thing.
+Well, how then are we to understand if there is God, why he casts down upon us viruses, germs, illness, death, destruction, tragedy that seems to have no explanation leaves fathers and mothers screaming? There cannot be a God for this to happen. That sort of thing.
 
 [01:14:23] Adair Butchins:  
 Yes. Why did God make germs? Well, yes. Well, that is interesting because again, the three great monotheistic religions are not only pre-Copernican; they're also pre-bacterial. When these religions were formed, nobody knew anything about germs. Diseases and such were thought to be the wrath of God for doing things that you shouldn't have done.
@@ -1678,7 +1678,7 @@ Ah, Planet X! I see it. It's coming. It's coming.
 Maybe we'll see. Okay,
 
 [02:34:39] Caller 9:  
-Three quick questions. If the Virgo supercluster, our supercluster, is 180 million light years across, and you shrink that down to the size of your thumbnail, now does that mean the universe is, say, the size of your average suburban house lot? And a second question: If you have these superclusters, and you were talking about observing their magnitude and distance, can you observe for the amount of matter in the universe. Can you observe through the superclusters and get an accurate count? Third question: If it's 15 billion years old,
+Three quick questions. If the Virgo supercluster, our supercluster, is 180 million light years across, and you shrink that down to the size of your thumbnail, now does that mean the universe is, say, the size of your average suburban house lot? And a second question: If you have these superclusters, and you were talking about observing their magnitude and distance, can you observe for the amount of matter in the universe? Can you observe through the superclusters and get an accurate count? Third question: If it's 15 billion years old,
 
 [02:35:28] Art Bell:  
 You know what, you better pause and take some of the answers here.

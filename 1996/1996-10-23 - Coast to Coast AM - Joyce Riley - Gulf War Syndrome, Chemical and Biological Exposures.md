@@ -545,7 +545,7 @@ I don't know. I know that there is a husband and wife team that are both quite i
 Yes.
 
 [00:56:51] Joyce Riley:  
-You go to your doctor and you say, "I've got the Gulf War disease. I need doxycycline. I got this information from the American Gulf War Veterans Association." The doctor says, "Hey, I watch Dan Rather. I watch CNN. There is no Gulf War illness. The Pentagon told us that. I cannot treat you for a disease that does not exist. Here is something that troubles me more than I can tell you. Gulf War veterans have gone to feed stores to get tetracycline to treat themselves and their family. I do not recommend it. I do not want to see Gulf War veterans forced to do this. But I know of many Gulf War veterans that either do not have the money or cannot get the prescription that have gone to feed stores to purchase vibromycin for cattle or tetracycline for fish.
+You go to your doctor and you say, "I've got the Gulf War disease. I need doxycycline. I got this information from the American Gulf War Veterans Association." The doctor says, "Hey, I watch Dan Rather. I watch CNN. There is no Gulf War illness. The Pentagon told us that. I cannot treat you for a disease that does not exist." Here is something that troubles me more than I can tell you. Gulf War veterans have gone to feed stores to get tetracycline to treat themselves and their family. I do not recommend it. I do not want to see Gulf War veterans forced to do this. But I know of many Gulf War veterans that either do not have the money or cannot get the prescription that have gone to feed stores to purchase vibromycin for cattle or tetracycline for fish.
 
 [00:57:39] Art Bell:  
 So you're definitely not officially recommending that. You're just informing us that some have done that.

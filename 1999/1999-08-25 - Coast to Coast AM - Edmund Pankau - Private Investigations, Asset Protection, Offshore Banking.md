@@ -1777,7 +1777,7 @@ I have two questions. One of them is concerning personal, a little selfish, and 
 Lawyers make money, yes.
 
 [02:03:55] Caller 6:  
-Yeah, you know it, Art. I am now in my second career in real estate. I know I'm going to be doing well because that's what I was. Sales was what I was doing before. Ed, how? First question is how do I hide a half of my income or one third of my income so that it's non-traceable, someplace where if something happens again, I can rely on that money. First question. The second question.
+Yeah, you know it, Art. I am now in my second career in real estate. I know I'm going to be doing well because that's what I was. Sales was what I was doing before. Ed, how? First question is how do I hide a half of my income or one third of my income so that it's non-traceable, someplace where if something happens again, I can rely on that money? First question. The second question.
 
 [02:04:17] Art Bell:  
 Well, no, wait a minute. That's a big question.

@@ -154,7 +154,7 @@ Maybe with its beady red eyes, it looked down, saw the beers, and thought, "Man,
 Well, either that, or maybe he wanted them for himself.
 
 [00:20:52] Art Bell:  
-It's hard to say. All right, thank you very much for the call. That was a good, very good initiation of the inhuman encounter line. Once again, those of you who have had some kind of face-to-face encounter with something clearly not human-that could-that could include a lot, couldn't it? Let's go to. Is it? Pronounce it for me, Aisa?
+It's hard to say. All right, thank you very much for the call. That was a good, very good initiation of the inhuman encounter line. Once again, those of you who have had some kind of face-to-face encounter with something clearly not human-that could include a lot, couldn't it? Let's go to. Is it? Pronounce it for me, Aisa?
 
 [00:21:25] Caller 2 (Aisa):  
 Aisa.
@@ -835,7 +835,7 @@ Well, there you have it. You watch, you learn, you do.
 Okay, but the real story and everyone wants to hear is about the fireflies. And one time when I was at the farm, it's a tobacco farm on Fort on Lake Erie, and I was walking. Excuse me, I was walking down the path towards an old graveyard. I went past it. I was- these fireflies are following me around, and this has happened to me before. And I bring a staff with me out there because there's wolves and stuff. So I was walking with a staff. Anyways-
 
 [00:53:58] Art Bell:  
-Kind of like- kind of like Moses.
+Kind of like Moses.
 
 [00:54:00] Caller 9 (Wolfman Mike):  
 I noticed this: fireflies were really building up in one area, so I went over there.

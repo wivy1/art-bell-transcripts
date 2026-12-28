@@ -805,7 +805,7 @@ Yeah, my dad. You know, I mean, all my relatives, my brothers, my sisters, my cl
 Yeah, I really wasn't going to. Well, I don't mind telling them. We were all there. I always talked to all those people, including the doctor and the nurses, and everybody was of the same opinion. Your chances were pretty near zero, and that was the day you called me and said, "Well, Art, you better come on over."
 
 [01:08:08] Dannion Brinkley:  
-Yeah, I guess I. You know, Art. Don't be sad about it. I said, "Well, Art, you and Ramona better come on over, 'cause you know this. I don't think I'm gonna make it through this one.
+Yeah, I guess I. You know, Art. Don't be sad about it. I said, "Well, Art, you and Ramona better come on over, 'cause you know this. I don't think I'm gonna make it through this one."
 
 [01:08:18] Art Bell:  
 Yeah, time to go.

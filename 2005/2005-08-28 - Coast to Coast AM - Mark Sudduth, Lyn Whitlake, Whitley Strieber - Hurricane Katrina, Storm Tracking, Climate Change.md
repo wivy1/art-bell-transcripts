@@ -524,7 +524,7 @@ Yes, I've been working with two great companies, if I may mention them: Lowe's H
 Sure.
 
 [00:49:53] Mark Sudduth:  
-To sponsor my hurricane awareness and public information work, which is mostly through `hurricanetrack.com`, just like it sounds, `hurricanetrack.com`. And over the last five years, I have helped through the support from Lowe's Home Improvement Stores and Sprint, hundreds of thousands of people through the internet with my work, telling people why hurricanes are as bad as they are because I go through them, not just in North Carolina where I live, but in Florida, in Texas, and now Louisiana. Who better to talk about how to run their own radio show than Art Bell, right? Who better to talk about hurricanes than Mark Sudduth, at least in terms of what to expect.
+To sponsor my hurricane awareness and public information work, which is mostly through `hurricanetrack.com`, just like it sounds, `hurricanetrack.com`. And over the last five years, I have helped through the support from Lowe's Home Improvement Stores and Sprint, hundreds of thousands of people through the internet with my work, telling people why hurricanes are as bad as they are because I go through them, not just in North Carolina where I live, but in Florida, in Texas, and now Louisiana. Who better to talk about how to run their own radio show than Art Bell, right? Who better to talk about hurricanes than Mark Sudduth, at least in terms of what to expect?
 
 [00:50:38] Art Bell:  
 All right, Mark. We'll get back to you as the show continues and as the eye gets closer. Thank you very much.

@@ -1130,7 +1130,7 @@ But I pulled out. We were doing mail earlier, and I pulled out this pound of sun
 Well, when you get your demon seed, if you're still undecided on what you're going to do with it, you can send it to me. I had some really nasty neighbors.
 
 [01:26:33] Art Bell:  
-All right, so it wouldn't bother you. Are they the-.
+All right, so it wouldn't bother you. Are they the-
 
 [01:26:35] Caller 14 (Cindy):  
 I'll just plant it and I'll move.

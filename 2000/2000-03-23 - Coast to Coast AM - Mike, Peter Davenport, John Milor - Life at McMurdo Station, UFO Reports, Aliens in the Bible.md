@@ -866,7 +866,7 @@ Wow. So wait a minute now. So you are suggesting that a ghost would be a hellish
 Yes.
 
 [01:14:28] Art Bell:  
-Oh, well then, what does that say then, John, to all of the people who have called my show, whose relatives have passed on, and seem or appear to remain to contact them, to let them know things are okay, or to let them know to let go that I'm okay. You know that sort of ghost story. I get an awful lot of that.
+Oh, well then, what does that say then, John, to all of the people who have called my show, whose relatives have passed on, and seem or appear to remain to contact them, to let them know things are okay, or to let them know to let go that I'm okay? You know that sort of ghost story. I get an awful lot of that.
 
 [01:14:56] John Milor:  
 Well, then you're getting into another subject.

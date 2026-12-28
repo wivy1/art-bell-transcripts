@@ -701,7 +701,7 @@ I surely would not put myself up there with, let's say. Let me give you an examp
 Oh, I interviewed Paul.
 
 [01:39:23] Edward A. Dames:  
-But they don't have-they don't know how to operate now. They're driving a Model T or Model A, you know, where everybody else is driving a Porsche, and they're still-they're really good drivers with that Model A. But they-they're 20 or 30 years behind the power curve in terms of being able to apply driving skills to the road.
+But they don't have-they don't know how to operate now. They're driving a Model T or Model A, you know, where everybody else is driving a Porsche, and they're still-they're really good drivers with that Model A. But they're 20 or 30 years behind the power curve in terms of being able to apply driving skills to the road.
 
 [01:39:42] Art Bell:  
 All right, hold the Porsche thing for just a moment. I'm Art Bell. This is Coast to Coast AM. Now that is indeed Crystal. No question about it. That's a bit of a different recording session than the one I normally play, but that certainly is Crystal. No doubt about that. What a fine lady she is. I'd, I don't know. I'm obviously not going to ask, but I would love to have a new closing song done by Crystal. But that's a lot to ask, so I am not officially asking for it. And who knows? One day, perhaps I'll be back in the High Desert, and we can use that one anyway. You just never know about life, do you? I'm Art Bell. My guest is Major Ed Dames, a remote viewing teacher and also a remote viewer who actually now admits that he's perhaps not the premier remote viewer, but certainly is the premier remote viewing teacher. Is no question about that, and that is exactly what he does. He teaches, and if you want to learn how to remote view, I'm sure that Ed has a way for you to do that. We'll ask about that in a moment. All right, Margot of Las Cruces, New Mexico, wants Ed to stick to what Ed does best, she says, "Art, the Earth changes are rapidly enveloping us. This may be the last time we get to hear Ed. Please keep to the doomy topics, as in doom. Please push for all the upcoming doomy events for all of us future algae-eating cave dwellers." Ed,
@@ -794,7 +794,7 @@ Oh, really?
 Yes.
 
 [01:49:35] Art Bell:  
-All right. Well that should make it that should make it easy then. I'd very much like to have the inside story on that virus because I have the kind of concerns that you're expressing about it also, Ed. And a lot of very reputable scientists have come out with tremendous concerns. Is just sort of it's kind of lately moved into the background. Some of the early predictions of the mutation of the virus did not come true, but you're saying, hold on, they're about to.
+All right. Well that should make it easy then. I'd very much like to have the inside story on that virus because I have the kind of concerns that you're expressing about it also, Ed. And a lot of very reputable scientists have come out with tremendous concerns. Is just sort of it's kind of lately moved into the background. Some of the early predictions of the mutation of the virus did not come true, but you're saying, hold on, they're about to.
 
 [01:50:05] Edward A. Dames:  
 Yeah, this is the later reaction there, and well, what you're not hearing from the from some of the insiders who are who do know how dangerous the situation but our news outlets squelch their opinions and analyses. So you're not getting the scoop.
@@ -1343,7 +1343,7 @@ Ah, that one I cannot answer. But the obvious answer to that would be on the sun
 Okay.
 
 [02:29:24] Art Bell:  
-Okay. So that's about- that's about the best I can do.
+Okay. So that's about the best I can do.
 
 [02:29:28] Caller 20:  
 Okay. Thank you.

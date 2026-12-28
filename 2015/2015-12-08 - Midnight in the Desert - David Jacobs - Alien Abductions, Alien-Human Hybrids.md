@@ -387,7 +387,7 @@ No, no. If they're going to be taken to Earth to live here, they must look absol
 All right, and but those are brought back.
 
 [00:45:34] David Jacobs:  
-Those in recent years are being brought back to live here. Yes, I never thought I would say something like that ever in my life, but there it is, and that appears to be true. That's that. My last book, my latest book, is is all about that, and so yes, even now, even after I've done a bunch of interviews about this, I'm still it still sticks in my throat a little bit to have to say that.
+Those in recent years are being brought back to live here. Yes, I never thought I would say something like that ever in my life, but there it is, and that appears to be true. That's that. My last book, my latest book, is all about that, and so yes, even now, even after I've done a bunch of interviews about this, I'm still it still sticks in my throat a little bit to have to say that.
 
 [00:46:09] Art Bell:  
 I understand. What do you imagine, or do you have you heard, or do you know happens to those that look a little too alien to be returned? I wonder what becomes of them.
@@ -626,7 +626,7 @@ Yeah, it's also certainly possible that as second class species, we would be liv
 Yeah, yeah, exactly. The change of ownership of the planet. What better way to take over a planet than what we've been talking about tonight? You don't need the big guns. You don't need the big anything. You just slowly substitute us for them, and I refer to the hybrids until there are sufficient numbers of them to simply accomplish what they want to accomplish. Boom.
 
 [01:21:48] David Jacobs:  
-Exactly right. Now there have been disturbing things about this that that I've heard for years and years, and I could never quite figure out how or why or what. But this certainly might play a part in it. People have been told sometimes that in the future you're going to have a task. In the future, you'll know when the task—you have to do the task, and they will tell them sometimes what the task is, and a lot of people have told me this off-the-wall story that they will be standing on a sidewalk while a group of angry or disturbed or confused or frightened humans are running down the street, and their job is to manage crowd control. Is to say everything is okay, everything is fine. Just keep moving in this direction.
+Exactly right. Now there have been disturbing things about this that I've heard for years and years, and I could never quite figure out how or why or what. But this certainly might play a part in it. People have been told sometimes that in the future you're going to have a task. In the future, you'll know when the task—you have to do the task, and they will tell them sometimes what the task is, and a lot of people have told me this off-the-wall story that they will be standing on a sidewalk while a group of angry or disturbed or confused or frightened humans are running down the street, and their job is to manage crowd control. Is to say everything is okay, everything is fine. Just keep moving in this direction.
 
 [01:22:44] Art Bell:  
 Right.
@@ -992,7 +992,7 @@ How you doing?
 Doing okay, sir.
 
 [01:52:15] Caller 6:  
-Question, Dr. Jacobs. Okay, what about people like in prison that that are locked down in a cell? Has anybody ever been abducted?
+Question, Dr. Jacobs. Okay, what about people like in prison that are locked down in a cell? Has anybody ever been abducted?
 
 [01:52:28] David Jacobs:  
 Yes, I do get letters from abductees who are in jail.
@@ -1067,7 +1067,7 @@ Yeah. The question is this: If a hubrid mates with a an abductee or a non-abduct
 Yes.
 
 [01:55:54] David Jacobs:  
-And so far, I have uncovered. I have not uncovered any instances of that. In other words, abductees have not come to me and said that they're pregnant from a hybrid. To me, but I know we. I know that that this is what I wrote years ago in The Threat in my second book, The Threat. What we see here with human-like hybrids Who are not going to be living here, but who are around abductees all the time, something I call personal project hybrids. They meet when they are young, and the hybrid takes on a person for life, basically the personal project. The hybrids themselves said that to one person, "You're going to be a personal project of mine." At least that was her interpretation of it. And so, and we know that sex takes place, and we know that the woman does get pregnant, and then the little embryo is removed, and what that does is it bypasses the whole process of having to take an egg and then alter it and then re put it back in, you know, and then, but it does involve the process of taking it out. So that does happen. Now, is that going to happen with hubrids? I don't know, and it's possible that the children that are born will just live here and just be human and just learn everything normally like humans do. But once again, we don't know that yet.
+And so far, I have uncovered. I have not uncovered any instances of that. In other words, abductees have not come to me and said that they're pregnant from a hybrid. To me, but I know we. I know that this is what I wrote years ago in The Threat in my second book, The Threat. What we see here with human-like hybrids Who are not going to be living here, but who are around abductees all the time, something I call personal project hybrids. They meet when they are young, and the hybrid takes on a person for life, basically the personal project. The hybrids themselves said that to one person, "You're going to be a personal project of mine." At least that was her interpretation of it. And so, and we know that sex takes place, and we know that the woman does get pregnant, and then the little embryo is removed, and what that does is it bypasses the whole process of having to take an egg and then alter it and then re put it back in, you know, and then, but it does involve the process of taking it out. So that does happen. Now, is that going to happen with hubrids? I don't know, and it's possible that the children that are born will just live here and just be human and just learn everything normally like humans do. But once again, we don't know that yet.
 
 [01:57:36] Art Bell:  
 Doctor, are there procedures beyond the table?

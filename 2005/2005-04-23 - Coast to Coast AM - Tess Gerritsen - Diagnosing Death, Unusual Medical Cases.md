@@ -2438,7 +2438,7 @@ So that little sugar pill really, really does work. Actually, it works so well t
 Placebos actually work pretty well. I think I've seen a statistic that 30% of the time placebos seem to work.
 
 [02:42:56] Art Bell:  
-Well, then why not? Here's an idea for somebody to make $1 million. Why not actually produce or do they and a real placebo that you could go to the pharmacy and a doctor could fill out prescription form for send you to the pharmacy. You get your placebo. You go home and get cured.
+Well, then why not? Here's an idea for somebody to make $1 million. Why not actually produce or do they and a real placebo that you could go to the pharmacy and a doctor could fill out prescription form for send you to the pharmacy? You get your placebo. You go home and get cured.
 
 [02:43:12] Tess Gerritsen:  
 Because the FDA decrees that a drug must be not only safe but effective.

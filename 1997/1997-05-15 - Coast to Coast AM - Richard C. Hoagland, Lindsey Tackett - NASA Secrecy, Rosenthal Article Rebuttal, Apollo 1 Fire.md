@@ -1926,7 +1926,7 @@ No, no, no, not at all, not at all. And before the next show, I will go and get 
 Okay.
 
 [02:27:36] Richard C. Hoagland:  
-That is a part of the discussion of guilt or innocence. Did the person carry out a plan? Why do you think they have means, motive and opportunity. The opportunity is a time factor.
+That is a part of the discussion of guilt or innocence. Did the person carry out a plan? Why do you think they have means, motive and opportunity? The opportunity is a time factor.
 
 [02:27:48] Art Bell:  
 Well, earlier in the show, you were-I recall you mentioning the lack of fingerprints on a key and on a bill. I think it was. No,

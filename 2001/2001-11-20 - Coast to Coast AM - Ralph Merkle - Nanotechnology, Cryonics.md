@@ -604,7 +604,7 @@ Maybe even more so.
 I would have to say you're probably right because for us, embracing a lot of those theories is good for us financially and for careers.
 
 [00:35:26] Art Bell:  
-Well, though, did you know that the Brookings report, which dealt with you know how the public would react if there were a revelation that we had been visited or are being visited by extraterrestrials, indicated that the chief group to be upset by this, first in line to be upset by this, would be scientists. They would totally freak out. They're not ready for it.
+Well, though, did you know that the Brookings report, which dealt with you know how the public would react if there were a revelation that we had been visited or are being visited by extraterrestrials, indicated that the chief group to be upset by this, first in line to be upset by this, would be scientists? They would totally freak out. They're not ready for it.
 
 [00:35:46] Caller 7 (George):  
 Oh, you're absolutely right. You're absolutely right. And when I talk to my fellow colleagues here in Norway about UFOs and other phenomena that are, you know, a bit on the outside of what is let me say measurable to most people. Yeah. They treat it as if you know I'm some kind of dope smoking fiend. It's.
@@ -1279,7 +1279,7 @@ Well, one of the theories of aging is exactly what you say, which is that the DN
 Right.
 
 [01:30:57] Ralph Merkle:  
-And there is an enzyme which puts that little bit back when that enzyme functions. And pretty obviously, that enzyme has to function in the germ line. In other words, the germ line lives forever. So there has to be something that puts the ends of the chromosomes back on. But that something doesn't apply to the cells in your body. Now there is research going on now to try and figure out: would it be possible to put that little bit back? Could we extend the cells in your body and give them a little bit of an edge. Now there's a little bit of a problem, of course, because as you let the cells in the body live a few more generations, it might be that this is a cancer defense. So it might be that this is a way of preventing cancers from growing uncontrolled. Something a cell which is damaged, as long as this clock, as long as this counter is still intact, a damaged cell would replicate a few more generations and then stop.
+And there is an enzyme which puts that little bit back when that enzyme functions. And pretty obviously, that enzyme has to function in the germ line. In other words, the germ line lives forever. So there has to be something that puts the ends of the chromosomes back on. But that something doesn't apply to the cells in your body. Now there is research going on now to try and figure out: would it be possible to put that little bit back? Could we extend the cells in your body and give them a little bit of an edge? Now there's a little bit of a problem, of course, because as you let the cells in the body live a few more generations, it might be that this is a cancer defense. So it might be that this is a way of preventing cancers from growing uncontrolled. Something a cell which is damaged, as long as this clock, as long as this counter is still intact, a damaged cell would replicate a few more generations and then stop.
 
 [01:32:02] Art Bell:  
 Isn't cancer in its own way immortal? I mean,

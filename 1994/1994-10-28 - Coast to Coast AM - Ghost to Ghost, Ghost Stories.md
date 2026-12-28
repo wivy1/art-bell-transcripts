@@ -2602,7 +2602,7 @@ Oh yeah.
 [02:50:26] Art Bell:  
 All right, sir. Thank you very much for the call. Even in the military, these stories come from across the board.
 
-Dear Art, I have a ghost story I'd like to share with your listeners. My grandmother had lived with my family for over 10 years. At age eighty-four, was very much in control of her mental faculties. In January of '72, she passed away several months following a massive stroke. In her last days, she lost lucidity, and would frequently cry out that she was dead, breaking down into mournful sobbing.
+Dear Art, I have a ghost story I'd like to share with your listeners. My grandmother had lived with my family for over 10 years. At age 84, was very much in control of her mental faculties. In January of '72, she passed away several months following a massive stroke. In her last days, she lost lucidity, and would frequently cry out that she was dead, breaking down into mournful sobbing.
 
 Two nights after Grandma's funeral, my brother and I sat awake in our beds, rehashing the day's events, as was customary for us before falling off to sleep. From my grandmother's now vacant room, there came a knocking noise, the familiar creak of her closet door. Spellbound, we strained for the slightest sound. A minute later, the unmistakable sound of my grandmother's slippered feet, shuffling on the tiled floor, grew louder as they approached the threshold of our opened door from the adjoining hallway. We were completely speechless. I'm sure my facial expression matched my brother's pop-eyed look.
 

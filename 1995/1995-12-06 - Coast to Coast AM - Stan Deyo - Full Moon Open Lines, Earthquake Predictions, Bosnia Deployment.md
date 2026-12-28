@@ -245,7 +245,7 @@ Oh, yes, sir.
 Very good.
 
 [00:38:13] Caller 5:  
-Anyway, I just had a few comments to make. I was wondering what do you think about the weather this year.
+Anyway, I just had a few comments to make. I was wondering what do you think about the weather this year?
 
 [00:38:22] Art Bell:  
 Well, the people to ask would be in Alaska, and I asked them last night, and I got about 20 faxes after I went off the air, saying something is radically wrong with the weather here. Yeah, it's cold, cold, 20 degrees below, but they've got almost no snow on the ground.

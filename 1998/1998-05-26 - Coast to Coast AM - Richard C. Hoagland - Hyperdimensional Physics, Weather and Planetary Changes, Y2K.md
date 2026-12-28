@@ -1238,7 +1238,7 @@ No.
 Because you can't put the documentation, you can't follow an argument. You know, we're just hitting the highlights here.
 
 [01:25:34] Art Bell:  
-Yeah. Plus, it's too hard for an audience to understand. But assuming that your set of theorems is correct, What does that mean is coming for us weatherwise, volcanology wise, in every you know, even human behavior. I mean, you mentioned it yourself. It could easily expect. It could affect humans or mammals.
+Yeah. Plus, it's too hard for an audience to understand. But assuming that your set of theorems is correct, What does that mean is coming for us weatherwise, volcanology wise, in every you know, even human behavior? I mean, you mentioned it yourself. It could easily expect. It could affect humans or mammals.
 
 [01:25:58] Richard C. Hoagland:  
 Well, remember what I said about an hour ago. I said if you look down on the solar system from above or up from below, you see the planets twirling around. Yep. And they're playing. Yep. They're changing angles relative to each other and relative to the sun.

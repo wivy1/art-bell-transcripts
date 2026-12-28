@@ -880,7 +880,7 @@ I never thought of that. It came from chickens.
 Yep. And so that they're going to have some problems. I believe they're already trying to do this. They're trying to grow the virus in eggs, and they're finding that the eggs die too quickly.
 
 [01:43:23] Art Bell:  
-Here is, I think, a good question. Then we'll go to the phones. Art, what is it that you and your guest possibly hope to accomplish by discussing this kind of material? Do you and/or your guest truly believe this kind of information will enable the population to effectively protest biological warfare. What do you and your guests suggest we, the public, could possibly do about it?
+Here is, I think, a good question. Then we'll go to the phones. Art, what is it that you and your guest possibly hope to accomplish by discussing this kind of material? Do you and/or your guest truly believe this kind of information will enable the population to effectively protest biological warfare? What do you and your guests suggest we, the public, could possibly do about it?
 
 [01:43:44] Richard Preston:  
 Yes, indeed, that's a great question, and the answer is yes. The people as a whole need to get in touch with their leadership and say that they need to be told the truth about biological weapons. Bill Clinton, President Clinton, and the White House staff know a great deal about biological weapons, about who's got what. They knew all along about these things, these superbugs such as super black death and super anthrax developed in Russia. This information has been classified for a long time and has not been told to the American people. The American people need to know this kind of thing, because after all, we will be the losers in any biological terror attack or military accident.
@@ -2029,7 +2029,7 @@ Well, the possibility of whether the considering of it.
 I said, with all the news in you know in the press right now, that I'm torn in my thinking between thinking the military ought not get them, or maybe I oughta go get one. I don't know.
 
 [03:04:20] Caller 22 (Ed):  
-Right. When are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things. I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
+Right. When are you gonna open up a line for like a radiant health line or something like that, where people can call in and tell you stories of where they came back from extreme illness to radiant health, like either through fasting or through juicing or eating fruit or these type of things? I mean, for two years now, about I've been calling you about fasting, and it wasn't until Father Malachi Martin got on and said that yeah, fasting is a essential part of daily life that you started to listen. And it's like with the UFOs. Remember, until you had your UFO experience, you're kind of
 
 [03:04:56] Art Bell:  
 Look. I'm that way about everything. Until I see or touch or examine something and know it's true for myself, I have a hard time with it.

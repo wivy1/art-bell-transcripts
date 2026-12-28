@@ -1268,7 +1268,7 @@ Exactly. There's all sorts of problems, not problem, etc. There's so many. The p
 So without the answer to that, you can't have an attitude about it, I guess. First-time caller line, you're on the air with Al Bielek. Hi.
 
 [01:28:20] Caller 6:  
-Yeah, hi. I'm calling from Biloxi. Yes, sir. I have two questions, two quick ones. Number one, how long were you held in the future in 1983. And my second question would be, when your what was his name? Duncan? No, Duncan was it? Your partner?
+Yeah, hi. I'm calling from Biloxi. Yes, sir. I have two questions, two quick ones. Number one, how long were you held in the future in 1983? And my second question would be, when your what was his name? Duncan? No, Duncan was it? Your partner?
 
 [01:28:38] Al Bielek:  
 Yeah, Stalker, my brother.

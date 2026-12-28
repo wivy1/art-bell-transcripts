@@ -165,7 +165,7 @@ All of your tastes will change.
 Right.
 
 [00:24:57] Matthew Alper:  
-So again, the fact that selfhood, that self identity, is so contingent on all of these neural mechanisms, how can we suggest that somehow there's an aspect of our essential self that could live beyond the grave when we're so dependent on you know these neural mechanisms that can change within our own one lifetime. Again, the fact that selfhood, or for instance, if you get if you suffer damage to your hippocampus, which is where autobiographical memories are stored, you will lose all sense of your past. The only thing you will remember is everything that happens from after that bump in the head or that damage to that part of the brain.
+So again, the fact that selfhood, that self identity, is so contingent on all of these neural mechanisms, how can we suggest that somehow there's an aspect of our essential self that could live beyond the grave when we're so dependent on you know these neural mechanisms that can change within our own one lifetime? Again, the fact that selfhood, or for instance, if you get if you suffer damage to your hippocampus, which is where autobiographical memories are stored, you will lose all sense of your past. The only thing you will remember is everything that happens from after that bump in the head or that damage to that part of the brain.
 
 [00:25:37] Art Bell:  
 Alzheimer's will do much same thing.
@@ -1129,7 +1129,7 @@ Well, I mean, you know, for me that it would be just as presumptuous for me to s
 It can, but it can also come if you stimulate a part of the brain that's responsible for that or pleasure centers.
 
 [01:59:38] Matthew Alper:  
-Exactly. So it can go either way. It can be stimulated, and the same thing is true for the spiritual function. We're nevertheless, like for instance, when I see an apple in front of me, you know, visually it's data being picked up by my visual cortex and then being translated in the brain. Does that then mean that the apple doesn't exist just because it's my interpretation of it. My perception of it is brought to me by my organ, the brain, not at all. And what's interesting about the God part of the brain, what makes it unique from those other parts, is most of our brain is geared toward picking up external stimuli by translating the world around us so that we can survive within the world. But unlike those other parts of the brain, the God part of the brain is self-sufficient. It doesn't rely on external stimuli.
+Exactly. So it can go either way. It can be stimulated, and the same thing is true for the spiritual function. We're nevertheless, like for instance, when I see an apple in front of me, you know, visually it's data being picked up by my visual cortex and then being translated in the brain. Does that then mean that the apple doesn't exist just because it's my interpretation of it? My perception of it is brought to me by my organ, the brain, not at all. And what's interesting about the God part of the brain, what makes it unique from those other parts, is most of our brain is geared toward picking up external stimuli by translating the world around us so that we can survive within the world. But unlike those other parts of the brain, the God part of the brain is self-sufficient. It doesn't rely on external stimuli.
 
 [02:00:29] Caller 6:  
 But how do you know that, Matthew?

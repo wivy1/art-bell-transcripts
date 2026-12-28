@@ -1436,7 +1436,7 @@ Here's what I would say. Here's what I would say. If the code is put into the te
 Yeah, that's a good question.
 
 [02:39:40] Michael Heiser:  
-Okay, and if it's given by God, why are we saying the rabbis better spellers.
+Okay, and if it's given by God, why are we saying the rabbis better spellers?
 
 [02:39:45] Art Bell:  
 All right, may I ask a question, please? If we're debating here about the fact that the Dead Sea Scrolls should have been used, what happens when you use them?

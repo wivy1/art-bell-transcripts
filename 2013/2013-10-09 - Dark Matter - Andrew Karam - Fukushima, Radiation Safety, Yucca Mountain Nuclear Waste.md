@@ -21,7 +21,7 @@ Tomorrow we've got open lines. I want to remind you, anything goes. Well, anythi
 
 Oh, I have thought of a fix for some of our phone troubles. My board op back in D.C. Land of the truck drive-in. I think next couple days, few days. We'll take your name and put your name up there, so that way I can say, Hey, Richard, you're on the air. And hopefully, there's only one Richard on the lines. We've got quite a few, and that might work. It will not work for tomorrow night. Tomorrow night, you can just let the phone ring until I answer, and that way you'll know because you'll be the only one. You know, I'll just slam a line and say, "Hey there, you're on the air." Just so you'll know, time travelers are welcome. Those who are convinced they are the Antichrist, and you know what, there are a lot of people who are convinced they are the Antichrist are welcome. But basically, anything goes, anything at all.
 
-Well, looking very briefly at the news, Congress now has a 5% approval rating. I believe that's an all time low. 5%, government still closed. 5% approval rating, and CNN actually said earlier they suggested it possibly may be lower than the approval ra- rating in America. Al-Qaeda.
+Well, looking very briefly at the news, Congress now has a 5% approval rating. I believe that's an all time low. 5%, government still closed. 5% approval rating, and CNN actually said earlier they suggested it possibly may be lower than the approval rating in America. Al-Qaeda.
 
 Let's see, a charity - this is sad - is now having to pay military death benefits, and they will continue to do so until government resumes, which hopefully will be shortly. We're cutting aid to Egypt. Well, we can use the money, right? We can apply it toward whatever is going on right now.
 
@@ -916,7 +916,7 @@ When the reactor fuel is in the reactor, you're burning up the U-235. That's the
 [01:29:57] Art Bell:  
 So you know what, Andy? This sounds like it's going to be a bit of a talk, so I'm going to stop you there. We're going to come back to this recycling in a moment. I've got to do a break, and we just have to do those in radio once in a while.
 
-SiriusXM is a great, great outlet for Dark Matter. However, there is still a need for terrestrial radio when Mother Nature gets rough. The new, and it is a brand new- I don't know if you're a CC Radio fanatic or not. I am. The CC Radio 2E from C. Crane, and it's a brand new radio, folks. If you got one of them, you know how good they are. This is the new one. The CC Radio 2E as in Echo, can be your emergency radio, comes with NOAA weather band. It will receive stuff that other radios-they don't even know it's there. That-that's how much difference there is in the reception capability. It comes also, by the way, with the two-meter ham band. How cool is that? That's right.
+SiriusXM is a great, great outlet for Dark Matter. However, there is still a need for terrestrial radio when Mother Nature gets rough. The new, and it is a brand new- I don't know if you're a CC Radio fanatic or not. I am. The CC Radio 2E from C. Crane, and it's a brand new radio, folks. If you got one of them, you know how good they are. This is the new one. The CC Radio 2E as in Echo, can be your emergency radio, comes with NOAA weather band. It will receive stuff that other radios-they don't even know it's there. That's how much difference there is in the reception capability. It comes also, by the way, with the two-meter ham band. How cool is that? That's right.
 
 They're you know in recycling this stuff instead of doing what we're doing and storing it and not knowing what to do with it. So, what say you? Can should we be doing that? Should we be doing what France is doing? Could we begin even now, or is it too late? Or what's the deal?
 
@@ -2280,7 +2280,7 @@ Well, what is?
 Personally, I think that it has to be cleaned up. I don't know that it has to be cleaned up so that every speck of contamination from the reactor is gone, but I think that it should be cleaned up to the point where we can say that the risk to the population from the remaining radioactivity is so low that it just it really is not worth worrying about. But whether that level is one in a ten thousand, one in a million, one in ten million, that's a decision that only the Japanese can make. Yeah, that's kind of like-
 
 [02:59:32] Art Bell:  
-Do you- do you think if the Japanese decided to dump the whole thing into the ocean that people would get upset?
+Do you think if the Japanese decided to dump the whole thing into the ocean that people would get upset?
 
 [02:59:37] Andrew Karam:  
 I have no doubt that people would get upset.

@@ -798,7 +798,7 @@ Okay, that's what I think. And what happened? Assuming that it did. Remember, le
 That's right.
 
 [01:29:34] Joe Firmage:  
-And no such thing as Star Trek, no such thing as Star Wars. They'd never heard of such concepts. Very few had listened to science fiction all that much. How do you go about communicating that type of stunning information to a world population? How do you even understand it yourself? And until you understand it, how could you possibly blab it to the world, just after World War II, just after we've emerged with a new enemy, quote unquote.
+And no such thing as Star Trek, no such thing as Star Wars. They'd never heard of such concepts. Very few had listened to science fiction all that much. How do you go about communicating that type of stunning information to a world population? How do you even understand it yourself? And until you understand it, how could you possibly blab it to the world, just after World War II, just after we've emerged with a new enemy, quote unquote?
 
 [01:30:08] Art Bell:  
 No, you couldn't. You absolutely could not. But what you might do, is what Colonel Corso said he did. And that is, take examples of technology that might have been gleaned from what you and I think might have happened in 1947, and turn them over to industry, for apparent development by that industry.

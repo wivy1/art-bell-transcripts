@@ -1694,7 +1694,7 @@ So in other words, we'd kill each other. You believe?
 Oh, of course. That's all we're going to end up doing is shooting each other. Friendly fires because you thought they were the terrorists because you heard gunfire and saw somebody with a gun. You know these.
 
 [02:20:07] Art Bell:  
-So you think if we yeah if we give them if we give them all the free stuff you talked about there that would just stop it, right?
+So you think if we yeah if we give them all the free stuff you talked about there that would just stop it, right?
 
 [02:20:16] Caller 17 (Steve):  
 Yeah, I don't know if it would stop it, but you know we need to stop killing each other and running around. Everybody running around with guns-it's-it's-I don't see an answer. We're not going to play the wild west.

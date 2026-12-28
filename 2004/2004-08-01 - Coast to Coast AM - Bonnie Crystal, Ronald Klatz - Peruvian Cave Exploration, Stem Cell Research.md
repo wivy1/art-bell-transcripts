@@ -375,7 +375,7 @@ Oh, that's so.
 Let's say you have a desert cave; it's going to be warmer in that cave. But if you get very, very deep, it starts to get a little hotter. And some of the deep mines for gold and that sort of thing in South Africa tend to get very, very hot because they're getting down there closer to the magma. I've been in some caves. One of the caves I was in in Hawaii was a steam vent cave, and it erupted sort of like Old Faithful every 40 minutes. So we could only go about 15 minutes into the cave between burps of steam, in order to explore the cave, and we had to you know get back out before the next burst of steam.
 
 [00:38:51] Art Bell:  
-Isn't that like being in a car and trying to get just across the tracks before the train comes? A little. I mean, what happens to you if you don't get back out in time.
+Isn't that like being in a car and trying to get just across the tracks before the train comes? A little. I mean, what happens to you if you don't get back out in time?
 
 [00:39:02] Bonnie Crystal:  
 Well, you probably would die at that point, because you know you'd be asphyxiated if you didn't have breathing apparatus or something, you know.

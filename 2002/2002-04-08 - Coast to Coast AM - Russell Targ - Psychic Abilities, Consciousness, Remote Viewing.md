@@ -521,7 +521,7 @@ Yes, you know about that.
 Yes, I'm very familiar with.
 
 [00:53:07] Art Bell:  
-Did you see the graph of the 9/11 event, where about four hours prior to the event, the thing went nuts right off the graph, and then of course the event itself, and then trailed off afterward.
+Did you see the graph of the 9/11 event, where about four hours prior to the event, the thing went nuts right off the graph, and then of course the event itself, and then trailed off afterward?
 
 [00:53:18] Russell Targ:  
 Yes, it certainly looks like. I think we have 36 random event generators all over the world.
@@ -1391,7 +1391,7 @@ I was on a panel with Michio Kaku, and he said he soon will be able to answer al
 You know, that's most interesting. I've asked the good doctor about, for example, the Princeton studies, and presented him with some other evidence, and that's exactly how he always answers me as well. I'm not aware of that data. I said, and this was oh just two weeks ago. I had Dr. Kaku on. I said, well, you know, you're going to get some people sending you some information on all of this, and you can bet his mailbox.
 
 [02:19:04] Russell Targ:  
-The data for remote viewing, the remote viewing data is the strongest psychic data because that went on for 25 years. Also, the distant mental influence that William Braud and Marilyn Schlitz does, where the intentions of one person affect the physiology of another person. How could a scientist not be interested in the fact that my thoughts can affect his heart rate.
+The data for remote viewing, the remote viewing data is the strongest psychic data because that went on for 25 years. Also, the distant mental influence that William Braud and Marilyn Schlitz does, where the intentions of one person affect the physiology of another person. How could a scientist not be interested in the fact that my thoughts can affect his heart rate?
 
 [02:19:30] Art Bell:  
 Well, trust me, he has the data now, and so the next time we speak, it'll be interesting to ask how he whether he reviewed it. East of the Rockies, you're on the air with Dr. Russell Targ. Hi. Hello.
@@ -1493,7 +1493,7 @@ Channel 1510. Okay. First-time caller, so I'm a little nervous.
 Ah, that's all right. That's WLAC in Nashville.
 
 [02:29:03] Caller 11:  
-All right. First, I got to say this is incredible. I just had this weird little psychic quirk just happen to me just now. At the beginning of the program, when you started taking calls, I'd call and call and call and couldn't answer, you know, didn't get any answer or anything. And all of a sudden, out of nowhere, I just had this idea to call. And I did, and I got through to you. Amazing. So my question for the doctor is earlier you mentioned you said something to the effect of when physics would meet you know would meet with spirituality I was wondering if anybody had really taken a look at chakras and investigated how the apparently the different glands in our bodies react to the different glands in other people sending out different electromagnetic signals how that could be really be related to psychic phenomena?
+All right. First, I got to say this is incredible. I just had this weird little psychic quirk just happen to me just now. At the beginning of the program, when you started taking calls, I'd call and call and call and couldn't answer, you know, didn't get any answer or anything. And all of a sudden, out of nowhere, I just had this idea to call. And I did, and I got through to you. Amazing. So my question for the doctor is earlier you mentioned you said something to the effect of when physics would meet you know would meet with spirituality. I was wondering if anybody had really taken a look at chakras and investigated how the apparently the different glands in our bodies react to the different glands in other people sending out different electromagnetic signals how that could be really be related to psychic phenomena?
 
 [02:30:05] Russell Targ:  
 Well, since the effect that one person has on another is independent of the space and time between them, we don't think it's electromagnetic. Physics knows a certain number of things really well. ESP is not one, but electromagnetic is one, as we really understand how electromagnetic falls off as they travel through space and time. So that if you're doing an experiment where one person is looking at another person's video image, you can affect that person at a distance, independent of that distance

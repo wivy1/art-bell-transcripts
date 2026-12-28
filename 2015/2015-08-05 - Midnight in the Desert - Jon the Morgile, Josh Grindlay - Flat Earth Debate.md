@@ -2516,7 +2516,7 @@ Yeah.
 Okay, proceed.
 
 [02:31:50] Caller 15 (Calvin):  
-Proceed. Okay. Yeah. I just, yeah, I just wanted to, I just wanted to say that about Jon there. You know, like he doesn't seem to sound too much older or younger than I am. I just wanted to say, like, you know, it's kind of like almost depressing that, you know, we're supposed to be the progressive generation here, and you know, we still got people hung up on whether or not the Earth is flat, which has been disproven, you know, thousands of years ago. It's just kind of a bleak thing to think about, and I'm not sure why anybody would ever.
+Proceed. Okay. Yeah. I just, yeah, I just wanted to say that about Jon there. You know, like he doesn't seem to sound too much older or younger than I am. I just wanted to say, like, you know, it's kind of like almost depressing that, you know, we're supposed to be the progressive generation here, and you know, we still got people hung up on whether or not the Earth is flat, which has been disproven, you know, thousands of years ago. It's just kind of a bleak thing to think about, and I'm not sure why anybody would ever.
 
 [02:32:24] Art Bell:  
 Well, I think what made me feel bleak about it was that Jon otherwise sounded very bright.

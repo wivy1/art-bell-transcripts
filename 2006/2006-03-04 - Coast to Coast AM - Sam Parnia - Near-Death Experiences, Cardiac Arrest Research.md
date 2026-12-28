@@ -320,7 +320,7 @@ Toronto, Canada.
 Yes, multicultural city.
 
 [00:29:07] Art Bell:  
-I see. Well, hmm. You're a, you're a human being, and you're an extraterrestrial-
+I see. Well, hmm. You're a human being, and you're an extraterrestrial-
 
 [00:29:15] Caller 5 (Commander Ashtar):  
 Yes.
@@ -1379,7 +1379,7 @@ Are you talking about the global consciousness?
 I certainly am. Yes,
 
 [01:58:32] Sam Parnia:  
-I've heard about them. I don't know enough in detail to be able to comment in a in a in any informed way. Yes, absolutely. But I'm aware of it.
+I've heard about them. I don't know enough in detail to be able to comment in any informed way. Yes, absolutely. But I'm aware of it.
 
 [01:58:42] Art Bell:  
 Uh huh. Well, you're going to absolutely love it. And you know, in view of what you've done, I would think that you should jump right into that because it sort of parallels what you just said about it being separate, but yet still perhaps measurable. They've done good scientific work at Princeton, and they may be measuring collective consciousness. It's really fascinating. Let's go to the phones. First-time caller line. Good morning. You're on the air with Dr. Parnia.

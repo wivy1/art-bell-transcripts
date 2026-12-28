@@ -1520,7 +1520,7 @@ Yes.
 So like a poker game, a nuclear winter. I mean, the first strike is a royal flush, but it's part of a continuum. So I think we have to realize that the military does not see any big difference between conventional and nuclear. Nuclear is just the royal flush. That's all to them, and politicians view this as a weapon of coercion. Now the average American doesn't think that way. The average American just says, "Well, they hit us, we hit them back. Period. That's it. End of story. We're John Wayne. We never get angry. We always fire second." They don't realize that nuclear weapons, in some sense, are used every day to threaten, to like a poker game, basically, to threaten an enemy with a royal flush, and to create uncertainty in the minds of an adversary. That's why, at the beginning of the Gulf War, for example, the first Gulf War back in '91, Newsweek magazine had a full, had a big spread laying out the nuclear option, interviewing senior military officials of the first Bush administration, laying out the nuclear option on Iraq.
 
 [02:00:42] Art Bell:  
-Can I pose a question to you, please. Yeah. Let me put you in a position for a moment of being adviser to the president.
+Can I pose a question to you, please? Yeah. Let me put you in a position for a moment of being adviser to the president.
 
 [02:00:51] Michio Kaku:  
 Mm-hmm.

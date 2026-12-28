@@ -998,7 +998,7 @@ Go off to here or there,
 Yeah. So it was a perfect. You know, I it was easy for me to do that. So I did travel a lot, and so did everybody in the company. But they were kids.
 
 [00:57:38] Art Bell:  
-Do you think that the see how can I phrase this the anger that you felt, you know, with what you were going through, enabled you to do the other kind of work. I mean, I can imagine that. I can imagine an inner seething anger that could suddenly manifest itself in some way.
+Do you think that the see how can I phrase this the anger that you felt, you know, with what you were going through, enabled you to do the other kind of work? I mean, I can imagine that. I can imagine an inner seething anger that could suddenly manifest itself in some way.
 
 [00:58:04] Chuck Barris:  
 Yeah, well, I was an I was well, you know,

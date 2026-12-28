@@ -354,7 +354,7 @@ And even if they didn't, why can't they help me?
 You know that newspaper printing that if anybody does anything to you, they'll be just as they'll be complicit in the you know the phone whatever they're trying to do to you.
 
 [00:58:21] Art Bell:  
-Can you imagine how stupid that is to take something off the internet without checking, without doing any checking whatsoever, and just printing it. Aside from the obvious issue of you know the liability and the fact that I could own, don't want to own, but could own their newspaper if I wanted to sue them.
+Can you imagine how stupid that is to take something off the internet without checking, without doing any checking whatsoever, and just printing it? Aside from the obvious issue of you know the liability and the fact that I could own, don't want to own, but could own their newspaper if I wanted to sue them.
 
 [00:58:40] Caller 4 (John):  
 You could have Coast to Coast Most Wanted and have people call in.

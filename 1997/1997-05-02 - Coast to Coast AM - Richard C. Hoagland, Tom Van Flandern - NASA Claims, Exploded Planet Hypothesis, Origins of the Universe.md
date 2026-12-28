@@ -1608,7 +1608,7 @@ As soon as you find something really neat and interesting,
 Then they don't want to go there.
 
 [02:08:10] Richard C. Hoagland:  
-In accordance with their raison d’être from their foundation from their beginnings. the search for life out there, somewhere, some real evidence. What do they do? They run at warp nine in the opposite direction.
+In accordance with their raison d’être from their foundation from their beginnings: the search for life out there, somewhere, some real evidence. What do they do? They run at warp nine in the opposite direction.
 
 [02:08:23] Art Bell:  
 I do understand, Tom. If you detach yourself from your wanting to prove your model, if you're able to do that, I don't know whether you are or not. But and and look at Mars objectively from a scientific point of view, and you are going to send a craft to investigate. Truly, is there any other area of Mars that bears more scientific interest than Cydonia? He asks again.

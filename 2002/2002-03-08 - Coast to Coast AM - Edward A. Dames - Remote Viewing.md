@@ -470,7 +470,7 @@ Warts? So the warts just then go away?
 Wart survivors.
 
 [00:39:25] Art Bell:  
-In other words, I've got you. All right, so pyramid power, he's saying, used over a glass of water will, he said, cure warts, and or every other virus. Well, then, how come the Egyptians led such relatively short lives. I'm wondering if that is true. I mean, what was the average lifespan of a human being during the time that the Egyptians ran everything?
+In other words, I've got you. All right, so pyramid power, he's saying, used over a glass of water will, he said, cure warts, and or every other virus. Well, then, how come the Egyptians led such relatively short lives? I'm wondering if that is true. I mean, what was the average lifespan of a human being during the time that the Egyptians ran everything?
 
 [00:40:14] Art Bell:  
 Ed Dames is coming up next, otherwise known affectionately as Doctor Doom.

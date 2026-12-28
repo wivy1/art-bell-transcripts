@@ -373,7 +373,7 @@ Well, I like that you're an optimist, but here's what I would say: let us imagin
 Theoretically, I think it is. Sure.
 
 [00:39:33] Art Bell:  
-Okay. In the old world, Jim, the one you were talking about a little while ago, back in the '60s that I lived through, we managed not to destroy each other because of the fear of mutual destruction. Right? Absolute suicide, virtual suicide, and that-that was a rational way for us to stay alive as a world.
+Okay. In the old world, Jim, the one you were talking about a little while ago, back in the '60s that I lived through, we managed not to destroy each other because of the fear of mutual destruction. Right? Absolute suicide, virtual suicide, and that was a rational way for us to stay alive as a world.
 
 [00:39:57] Jim Elvidge:  
 So now we're going to have a gray goo gap.

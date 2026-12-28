@@ -293,7 +293,7 @@ Well, this was like some time ago. Me and my sister was present. She was well ab
 Well, what? Oh, I see. So it never got you.
 
 [00:24:12] Caller 4 (Mike):  
-Oh, it it never got as far as gotten me. I mean, I've had this same entity in my dreams at other times, but this was actually in reality because I have somebody that you know confirmed that it actually happened.
+Oh, it never got as far as gotten me. I mean, I've had this same entity in my dreams at other times, but this was actually in reality because I have somebody that you know confirmed that it actually happened.
 
 [00:24:28] Art Bell:  
 Well, I don't know if you're having dreams, and maybe maybe it did get you.
@@ -791,7 +791,7 @@ So it will be thought.
 So yeah. So here you have Lucifer acknowledging him. You have an exorcism acknowledging Lord Maitreya, but in the exorcism, you know, it's itself. So what I want to know is why does Lord Maitreya try so hard to pretend to be Christ?
 
 [00:38:31] Art Bell:  
-Well, well, because that is as it is written. That when when he does come, he will come not as announcing himself as the bad guy you've been expecting, but of course a savior of sorts, and then the big the big con. International line, you're on the air. Hello.
+Well, well, because that is as it is written. That when he does come, he will come not as announcing himself as the bad guy you've been expecting, but of course a savior of sorts, and then the big the big con. International line, you're on the air. Hello.
 
 [00:38:52] Caller 11:  
 Hello?
@@ -893,13 +893,13 @@ Well, actually, I'm a software sales and marketing guru.
 Okay.
 
 [00:46:26] George Ure:  
-And and I have this website. A little background. In 1996, I needed a capstone project for my master's, and I was looking at this area of what's called long wave economics, which is those 50 to 70 year cycles that happen in the economy.
+And I have this website. A little background. In 1996, I needed a capstone project for my master's, and I was looking at this area of what's called long wave economics, which is those 50 to 70 year cycles that happen in the economy.
 
 [00:46:45] Art Bell:  
 Yes.
 
 [00:46:46] George Ure:  
-And and you know they're called Kondratiev cycles. And I started corresponding with a number of readers of this website, and it sort of grew word of mouth advertising, I guess, among people who follow the stock market. And one thing led to another, and and suddenly in, well, not quite suddenly, if four years is suddenly, in 2001, I started corresponding with a fellow, who said there was some interesting technology he was using to forecast economic events.
+And you know they're called Kondratiev cycles. And I started corresponding with a number of readers of this website, and it sort of grew word of mouth advertising, I guess, among people who follow the stock market. And one thing led to another, and suddenly in, well, not quite suddenly, if four years is suddenly, in 2001, I started corresponding with a fellow, who said there was some interesting technology he was using to forecast economic events.
 
 [00:47:22] Art Bell:  
 This would be Clif, I think.
@@ -1082,7 +1082,7 @@ Really prone to noise,
 Of course.
 
 [00:56:53] George Ure:  
-And and that's why when we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
+And that's why when we do one of these runs, they they almost the output that we get from the system almost reads like the I Ching, the Chinese book of changes. But in that I Ching like output, there are sufficient hits. The Northeast power outage that's up on the Urban Survival site.
 
 [00:57:17] Art Bell:  
 Now, whoo, what are we suggesting is occurring here, and how with these bots did you detect the Northeast power outage coming? That we're taking a big leap here.
@@ -1385,7 +1385,7 @@ Based on what you saw as an output, right?
 Right.
 
 [01:21:51] Art Bell:  
-Well then, at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the the heart of what's coming because they will have predictions for us based on what they know.
+Well then, at two sixty, it's over four hundred now. Well, gee, you're doing very well. Okay, that was one big question. Now we'll proceed into the, I don't know the, I guess the heart of what's coming because they will have predictions for us based on what they know.
 
 [01:22:29] Unknown Speaker 1:  
 Once upon a time, did one thousand times before?
@@ -1427,10 +1427,10 @@ On the other hand, I just sent you a an email, so you can actually see the times
 Oh,
 
 [01:27:08] George Ure:  
-And and I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or which unit and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
+And I forwarded to you a timestamp copy of of which which was sent back to me at my request by some friends in the military, and I forwarded that to you. Please don't use their name or which unit and so forth. But it documents that we forecast what seemed like well appears to have been the northeast power outage 45 days before it took place. The timestamp that you have is July two at 1:50 p.m.
 
 [01:27:41] Art Bell:  
-What did you at that time say was going to happen. You looked at all the information and concluded that there was going to be a power outage.
+What did you at that time say was going to happen? You looked at all the information and concluded that there was going to be a power outage.
 
 [01:27:50] George Ure:  
 Well, not exactly. Clif had in late June done a scaled down run of the web bots looking for the next terrorist attack.
@@ -1634,13 +1634,13 @@ Yeah, yeah, right around the time of the anthrax attack, which we unfortunately,
 Really,
 
 [01:35:43] George Ure:  
-And and that turned out apparently to have been the space shuttle Columbia disaster, which was a space ship. And Columbia, the gem of the ocean,
+And that turned out apparently to have been the space shuttle Columbia disaster, which was a space ship. And Columbia, the gem of the ocean,
 
 [01:35:53] Art Bell:  
 Right,
 
 [01:35:54] George Ure:  
-All that, but but that's the problem with this I Ching kind of stuff.
+All that, but that's the problem with this I Ching kind of stuff.
 
 [01:35:57] Art Bell:  
 Of course,
@@ -1922,7 +1922,7 @@ Yeah.
 Wow.
 
 [01:54:37] George Ure:  
-And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we had things that that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And for example, Princeton. I mean, if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
+And in fact, it's kind of curious. One of the readers of my website actually sent in the insignia from Fort Lewis, of the particular army group. I mean, we had things that were associated with military paratrooper kinds of things, including globes circling above and so forth. And to us, you know, it's like okay, we've been there, we've time stamped, and I think really one of our motivations for being on your show tonight is is to put it out there because we're confident there are other researchers. And for example, Princeton. I mean, if you took the Princeton Egg Project and married it up with our project, you know, it's like getting a number of different perspectives, and if you can then take all of those, yeah, it's like diversity receivers almost.
 
 [01:55:36] Art Bell:  
 Yeah, absolutely, absolutely, and there may be others out there. Who knows what kind of research is going on? Again, when was that real aha moment? When you when you describe that again, when you realize that instead of just seeing a sort of a return expected on economic data that you were seeking, which is a legitimate reason to have started into all of this, to begin to see these other these other things.
@@ -1934,7 +1934,7 @@ It was really in June of 2001. Now, bear in mind, I'd been plotting this since p
 All right, listen. Aside from the work you're doing right now, you wrote that you have some concerns about the future of the internet itself. What are those? What are you worried about?
 
 [01:56:56] George Ure:  
-I think there are a couple of things that that are interesting about the internet. One is that the internet is this place where consciousness can coalesce into groups, you know, news groups, discussion groups, and so forth.
+I think there are a couple of things that are interesting about the internet. One is that the internet is this place where consciousness can coalesce into groups, you know, news groups, discussion groups, and so forth.
 
 [01:57:13] Art Bell:  
 Right.
@@ -2231,7 +2231,7 @@ That's inevitable, though. When one looks at things rationally, we're in a very 
 Hmm.
 
 [02:20:29] George Ure:  
-The interesting distinction, Art, is how our technology works versus some of the technology that's being pursued publicly by the government. I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't give you that kind of drill down. Rather, it it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
+The interesting distinction, Art, is how our technology works versus some of the technology that's being pursued publicly by the government. I think everyone's probably heard about Poindexter's you know great marrying of all databases into a single massive lookup, and that's worthwhile technology, but it's very Focused drill down technology. In other words, Art Bell goes out to the airport, and people can see that Art Bell had a speeding ticket in 1903, or you know, whatever. This technology doesn't give you that kind of drill down. Rather, it says, surveying all the people going to McCarran Airport, look for somebody who smokes cigarettes once in a while, and has a good voice and is about this tall. So, so you know, there are several ways to approach the problem of intelligence, and Clif characterizes this as really a a fourth order thinking approach versus a a third order thinking approach, which which marrying of databases is
 
 [02:21:49] Art Bell:  
 Fascinating. You can't smoke in McCarran, save these stupid little rooms where you all choke to death. But aside from that, no, I understand. They do seem to be operating, you know, with that kind of level of data based on their actions. I mean, that's pretty loose, I admit. But after all, we're stopping airliners. We don't know why. We don't know what they're doing.
@@ -2363,7 +2363,7 @@ Yep.
 But is it refined enough? And that's probably why the CIA only put you in the "Let's keep watching these guys" kind of this is interesting scenario, but we don't know yet type place.
 
 [02:35:04] George Ure:  
-Yeah, I think we're at the point where we've had a lot of intellectual gain from the project. We've had. like playing with radios is fun, playing with webbots is fun, but we don't know if we can really push the technology any further until somebody with very deep pockets steps up. The reason for it is that you know I'm just wrapped up one job assignment in South Florida, and I'm moving to my ranch in Texas on Tuesday, and and Clif is you know what do what do you do after you invent super speed reading and webbots and you're the Prince of SQL.
+Yeah, I think we're at the point where we've had a lot of intellectual gain from the project. We've had. like playing with radios is fun, playing with webbots is fun, but we don't know if we can really push the technology any further until somebody with very deep pockets steps up. The reason for it is that you know I'm just wrapped up one job assignment in South Florida, and I'm moving to my ranch in Texas on Tuesday, and Clif is you know what do what do you do after you invent super speed reading and webbots and you're the Prince of SQL.
 
 [02:35:52] Art Bell:  
 Your look your best route to money is the route you were on originally. Your original motivation was to predict the market. If you can make this a usable tool in the market, what problem?
@@ -2450,7 +2450,7 @@ And yeah, but but you know, and that's what good collegial exchange is about. I 
 Yeah, that's kind of like Contact after Jody got the signal. There wasn't that close. Yeah,
 
 [02:40:27] George Ure:  
-Exactly. And we're looking at it, going, "Well, what's what would be the right thing to do?" And and you know, frankly, I think our what we have agreed to.
+Exactly. And we're looking at it, going, "Well, what's what would be the right thing to do?" And you know, frankly, I think our what we have agreed to.
 
 [02:40:36] Art Bell:  
 Well, sounds to me like actually like one of you has one idea of what to do, and the other has another idea of what to do. And how are you going to work that out?
@@ -2462,10 +2462,10 @@ We already have, I think.
 How so?
 
 [02:40:50] George Ure:  
-Well, I think what we would like to do ultimately is find some government agency that we don't want to know who they are, anything. Sell sell them the here's how to go do it, protect the country with it, not get involved with secret clearances again, and so forth, and and just turn it over to them and say, hey.
+Well, I think what we would like to do ultimately is find some government agency that we don't want to know who they are, anything. Sell sell them the here's how to go do it, protect the country with it, not get involved with secret clearances again, and so forth, and just turn it over to them and say, hey.
 
 [02:41:07] Clif High:  
-We recognize that we've taken it as far as we can that way, and and you need somebody with to mature it.
+We recognize that we've taken it as far as we can that way, and you need somebody with to mature it.
 
 [02:41:15] Art Bell:  
 Yes.

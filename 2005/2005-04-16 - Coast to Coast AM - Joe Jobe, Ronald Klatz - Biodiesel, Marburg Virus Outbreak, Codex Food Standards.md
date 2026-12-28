@@ -303,7 +303,7 @@ Right.
 And so, biodiesel is getting less expensive, and it's closing that gap.
 
 [00:30:21] Art Bell:  
-The other thing is Joe, and the reason I'm so anxious, and I know the reason Willie Nelson is so anxious. You know, he's been a friend of the farmer for a long time, Joe, the American farmer, and the American farmer is on kind of hard times. But on the other side of the coin, the American farmer is the most efficient farmer, probably, or one of the most efficient in the world. We have a wonderful farming industry, and a fuel like this that comes from the ground would be one hell of a boost for America's farmers, right?
+The other thing is, Joe, and the reason I'm so anxious, and I know the reason Willie Nelson is so anxious. You know, he's been a friend of the farmer for a long time, Joe, the American farmer, and the American farmer is on kind of hard times. But on the other side of the coin, the American farmer is the most efficient farmer, probably, or one of the most efficient in the world. We have a wonderful farming industry, and a fuel like this that comes from the ground would be one hell of a boost for America's farmers, right?
 
 [00:30:56] Joe Jobe:  
 America's farmers, absolutely, definitely, but America's food consumers and Americans in general, because it's going to help the economy. When you crush a soybean, you get 80% protein meal and 20% oil. The protein meal is used for food and feed, and the oil is used for cooking oil and salad dressings.
@@ -875,7 +875,7 @@ The heads of the laboratory are on vacation and were unavailable to comment.
 Well, my goodness,
 
 [01:26:03] Ronald Klatz:  
-Isn't that interesting? It just gets curiouser and curiouser and curiouser. And like so many things that are out there today, it just makes you scratch your head and wonder. And you know, I don't know about you, Art, but I kind of feel like it's the best of all worlds, and you know, the the best of times and the worst of times, if I can paraphrase, you know, if I can, if I can.
+Isn't that interesting? It just gets curiouser and curiouser and curiouser. And like so many things that are out there today, it just makes you scratch your head and wonder. And you know, I don't know about you, Art, but I kind of feel like it's the best of all worlds, and you know, the best of times and the worst of times, if I can paraphrase, you know, if I can, if I can.
 
 [01:26:26] Art Bell:  
 You may,
@@ -971,7 +971,7 @@ Yes, we might, and or it may. You know, it's it's-
 Let me let me open up.
 
 [01:34:57] Ronald Klatz:  
-It's very troubling, Art. It's all very troubling because it's. You know, here I'm reading a report from from China View News Newswire, and they're talking about six additional cases found in Quanzhou, Zaire. Rwanda, Malanje, Quanza, and Cam, Cambodia.
+It's very troubling, Art. It's all very troubling because it's. You know, here I'm reading a report from China View News Newswire, and they're talking about six additional cases found in Quanzhou, Zaire. Rwanda, Malanje, Quanza, and Cam, Cambodia.
 
 [01:35:21] Art Bell:  
 Are you talking about Marburg?
@@ -1037,7 +1037,7 @@ Well, I'll tell you why I wouldn't travel to Africa. I wouldn't travel to Africa
 Well, I was in Africa. I went to a the Kruger Animal Preserve in Africa, and if I remember anything well and distinctly, Doctor, it was that they had gigantic mosquitoes, and that even the best little huts designed for Westerners didn't keep them out, and you had to sleep in a bed with a mosquito netting around it, and you still got the hell bit out of you when you were out.
 
 [01:39:45] Ronald Klatz:  
-Well, in this particular area of Africa, I won't mention where. My my my friends tell me that the penetration of malaria is almost 100%, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a 20% fatality rate among newborns.
+Well, in this particular area of Africa, I won't mention where. My friends tell me that the penetration of malaria is almost 100%, and so if they're not on anti-malarial medication, they will certainly succumb to malaria. And this particular area of Africa has a 20% fatality rate among newborns.
 
 [01:40:11] Art Bell:  
 Well, even the supposedly relatively safe part of Africa I was in required that I take anti-malarial medicine while before I got there, and while I was there, and for I think five days after I left.
@@ -1133,7 +1133,7 @@ Well, there's many different ways of preparing stem cells. It's not just one way
 Okay.
 
 [01:45:39] Ronald Klatz:  
-So you're looking for, and then there's then there's just like the the general, you know, shotgun approach is being attempted right now, where people are taking placental tissue, the afterbirth,
+So you're looking for, and then there's then there's just like the general, you know, shotgun approach is being attempted right now, where people are taking placental tissue, the afterbirth,
 
 [01:45:54] Art Bell:  
 Yes,
@@ -1331,7 +1331,7 @@ Oh, yeah.
 I hadn't heard that one.
 
 [01:58:17] Ronald Klatz:  
-Oh, that's that's this is kind of like I said, this is frightening stuff. So we live in a in a in a in a very strange duality right now, and it is a race. It is a race to the finish line because with the singularity occurring in 2029 or maybe before, with this explosion of technological knowledge that we have in front of us, we have the power to do great good or or great evil in the world,
+Oh, that's that's this is kind of like I said, this is frightening stuff. So we live in a very strange duality right now, and it is a race. It is a race to the finish line because with the singularity occurring in 2029 or maybe before, with this explosion of technological knowledge that we have in front of us, we have the power to do great good or great evil in the world,
 
 [01:58:46] Art Bell:  
 And either to become immortal or to erase the possibility of ever becoming immortal, much less living what we consider now to be a normal lifespan.
@@ -1720,7 +1720,7 @@ Yes,
 Right. Are they? Let me ask you this honestly: Have you talked with them privately, and are they privately concerned about these stories?
 
 [02:25:32] Ronald Klatz:  
-Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, "Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine, and so I don't deal in those dark realms where secrecy is a is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
+Most of them don't are unaware, but the ones who are aware have raised their eyebrows and have said, "Now, my I don't have a tremendous amount of contacts who are involved in well in in the types of microbiology that would be sensitive. Most of my contacts are in clinical medicine, and so I don't deal in those dark realms where secrecy is a big issue. But even the guys I talk to in clinical medicine raise their eyebrows once I make them aware of this and they see the numbers because these numbers are, you know, alarming, especially the types of death that you see, because these are relatively young people.
 
 [02:26:20] Art Bell:  
 You're the first-
@@ -1956,7 +1956,7 @@ In the long run, for the actual longevity of mankind, before something I mean, i
 Uh huh. All righty, there you have it, straight out, Doctor Klatz. Perhaps the world's population needs to be culled.
 
 [02:41:13] Ronald Klatz:  
-Well, it's a pretty hard thought, isn't it? That's really not it, you know. That's so antithetical of you know those of us who have training in medicine and in the sciences. We're here to preserve life and to extend life, not to limit life. And it really doesn't have to be because the we the planet will reach a maximum. The projections are the planet will reach a maximum about 8 billion people, and then it will start to reverse if the technologies that are in play, anti-aging technologies, biotechnologies that will lead to improved healthcare, are you know extended globally. So the concern of the overpopulation issue with regard to anti-aging or even biotechnology, is really, I don't think will will come to be.
+Well, it's a pretty hard thought, isn't it? That's really not it, you know. That's so antithetical of you know those of us who have training in medicine and in the sciences. We're here to preserve life and to extend life, not to limit life. And it really doesn't have to be because the we the planet will reach a maximum. The projections are the planet will reach a maximum about 8 billion people, and then it will start to reverse if the technologies that are in play, anti-aging technologies, biotechnologies that will lead to improved healthcare, are you know extended globally. So the concern of the overpopulation issue with regard to anti-aging or even biotechnology, is really, I don't think will come to be.
 
 [02:42:05] Art Bell:  
 Yeah, but you just talked to a guy who thinks, and he sounded reasonably intelligent. Obviously, believes very strongly that a culling of the population is in order. So, so that that kind of thinking, it may not be public a lot, but it's out there. Obviously,
@@ -1992,7 +1992,7 @@ Right. There's a tremendous amount of information out there because it's being p
 Doctor, is this all for financial motive? In your opinion, in other words, you make things available only through prescription, and then you get a lot more doctor visits. Is that the motive behind this, or is there more?
 
 [02:44:24] Ronald Klatz:  
-I think it's a it's a it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of zinc supplements that would cost $4 here is now selling for $56.
+I think it's an issue of global control. I think it's an issue of finance and global control. Alternative healthcare, and I don't really like the term alternative healthcare, but you know, people using nutritional therapies and managing themselves their own healthcare is, in the opinion of certain factions in the pharmaceutical industry, is not a good thing. And for every dollar that's spent on nutritional therapies, it could be construed as costing the pharmaceutical industry $10 to $20. in those countries where Codex is the law of the land, Germany and the Netherlands. A bottle of zinc supplements that would cost $4 here is now selling for $56.
 
 [02:45:16] Art Bell:  
 Well, all right. I get the idea. West of the Rockies, you're on the air with Dr. Klatz. Good morning.

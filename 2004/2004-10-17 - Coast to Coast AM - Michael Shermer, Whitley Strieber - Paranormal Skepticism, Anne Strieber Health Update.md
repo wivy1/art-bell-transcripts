@@ -158,7 +158,7 @@ Want to time travel? Go back to past shows on Streamlink. Sign up online at `coa
 To talk with Art Bell, call the Wildcard Line at 775-727-1295. The first-time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:37] Art Bell:  
-And those are the phone numbers. You know, I'm going to rely very heavily tonight on fast blasting. It's going to be so much fun having a skeptic here. I mean, what is a skeptic really? Is it somebody who disbelieves everything? I mean, these are things we'll ask about. Do you disbelieve everything automatically? Are you just automatically, absolutely skeptical of everything until somehow it's it happens right in front of your nose or to your nose. I don't know, but it's going to be fun to have a skeptic here. I think, and we'll pummel him with questions, and we'll see what he's all about. And so I'll rely, you know, on the computer. So if you get a chance, go to the website `coasttocoastam.com`, go to Fast Blast, and should something occur to you that just has to be asked, why in the course of the conversation, I'll try and monitor the screen fairly closely and see if you come up with any zingers. For now, it's back into the unexpected darkness of the night. With the first-time caller line, you are on the air. Hello.
+And those are the phone numbers. You know, I'm going to rely very heavily tonight on fast blasting. It's going to be so much fun having a skeptic here. I mean, what is a skeptic really? Is it somebody who disbelieves everything? I mean, these are things we'll ask about. Do you disbelieve everything automatically? Are you just automatically, absolutely skeptical of everything until somehow it's it happens right in front of your nose or to your nose? I don't know, but it's going to be fun to have a skeptic here. I think, and we'll pummel him with questions, and we'll see what he's all about. And so I'll rely, you know, on the computer. So if you get a chance, go to the website `coasttocoastam.com`, go to Fast Blast, and should something occur to you that just has to be asked, why in the course of the conversation, I'll try and monitor the screen fairly closely and see if you come up with any zingers. For now, it's back into the unexpected darkness of the night. With the first-time caller line, you are on the air. Hello.
 
 [00:25:02] Caller 4 (Linda):  
 Hi. How you doing?
@@ -2023,7 +2023,7 @@ Then you really are buying into all these possibilities.
 I think it's very possible.
 
 [02:20:52] Art Bell:  
-Yeah. Ah. Then why be in denial then about interaction between them, which is perhaps what we're talking about in so many of these areas.
+Yeah. Ah. Then why be in denial then about interaction between them, which is perhaps what we're talking about in so many of these areas?
 
 [02:21:00] Michael Shermer:  
 Yeah, that's slightly different. Those are like parallel universes or quantum sort of Copenhagen interpretation of quantum mechanics, where you know all possible choices are real. That's a slightly different model than the one I just described, but that's also possible. I definitely don't deny that. It's entirely possible.

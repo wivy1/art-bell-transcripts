@@ -91,7 +91,7 @@ It's my personal life, and you know, if I want to smoke pot, I'm an adult in pri
 That's all it does. I mean, opponents will try to tell you a lot of different things that this will do, but ultimately, it protects responsible adults in the privacy of their own home, and most people in Nevada, as you know, really don't have a problem with what people do in the privacy of their own homes.
 
 [00:10:22] Art Bell:  
-All right, so who would be allowed to possess marijuana should this pass? Would it apply only to state residents, or could Californians and others who come from I don't know all over the place.
+All right, so who would be allowed to possess marijuana should this pass? Would it apply only to state residents, or could Californians and others who come from I don't know all over the place?
 
 [00:10:33] Billy Rogers:  
 Yeah, yeah. Any adult over the age of 21 would be allowed to possess up to 3 ounces of marijuana. So yeah, somebody coming in from out of state could certainly buy a little marijuana and use it here in a private residence. And one of the things we're looking at is you know how many tourists come into the state and what would be the economic impact of tourists buying marijuana when they came here.
