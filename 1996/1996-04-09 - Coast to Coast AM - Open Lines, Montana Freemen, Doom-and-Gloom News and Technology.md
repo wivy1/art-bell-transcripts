@@ -2694,7 +2694,7 @@ Oh yeah, I forgot about him.
 Maybe Judge Crater, Amelia Earhart. I mean, now that'd be some some list.
 
 [02:40:10] Caller 45:  
-Yeah, sure.
+Yeah, sure would be.
 
 [02:40:10] Art Bell:  
 Next week, hear what really happened from Amelia Earhart. That'd

@@ -2447,7 +2447,7 @@ KOH up in Reno.
 Reno, yes, sir.
 
 [02:34:02] Caller 37:  
-I was down in Japan the last week or so, and into China. And on the way back, it's amazing how far radio carries. I got to go up to the cockpit of the Jetta with him, and had a radio. And about an hour out of Japan, was able to pick up KOH radio.
+I was down in Japan the last week or so, and into China. And on the way back, it's amazing how far radio carries. I got to go up to the cockpit of the jet I was in, and had a radio. And about an hour out of Japan, was able to pick up KOH radio.
 
 [02:34:21] Art Bell:  
 In from from Reno.
