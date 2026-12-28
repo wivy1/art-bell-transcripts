@@ -866,10 +866,10 @@ How you doing this morning?
 Just spiffy.
 
 [01:24:46] Caller 11 (Postman):  
-I agree with you about the gallon
+I agree with you about the gal in the commercial.
 
 [01:24:48] Art Bell:  
-No, you do.
+Oh, you do?
 
 [01:24:48] Caller 11 (Postman):  
 Listen, I have a question for you. You've seen the commercials for Windows 95, haven't you?
