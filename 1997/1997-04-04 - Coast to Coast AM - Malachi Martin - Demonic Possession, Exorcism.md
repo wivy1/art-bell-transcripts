@@ -527,7 +527,7 @@ A year and a half in relays, we did it.
 Where is the subject during this year and a half? I mean,
 
 [00:49:10] Malachi Martin:  
-Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only the only way you have of identifying the only way you have of identifying demons is by their function.
+Well, normally this particular young man, the family was sufficiently well off to let him give up his. He was a broker. He was in brokerage, and he could they could take the time off, and it was session after session, and then he would relapse into normalcy and say, "What? What have I been doing to you, people?" And we just say, "Well, this is what's happening." And his mother and father and his brother would explain to him. But the terrible thing was that his the demon possessing him. Demons, by the way, are vary. They vary in quality and they vary in function. And by the way, the only way you have of identifying demons is by their function.
 
 [00:50:00] Art Bell:  
 Their function.

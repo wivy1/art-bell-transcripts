@@ -3340,7 +3340,7 @@ I was thinking, and then you said, first words you said was, "Let there be light
 Right.
 
 [02:23:02] Caller 82 (Matthew):  
-I was thinking, time. There's no time without light. So as soon as he- soon as he made light-
+I was thinking, time. There's no time without light. So as soon as he made light-
 
 [02:23:07] Art Bell:  
 As soon as there was light, that's correct. Exactly right. That's the point I was trying to make. He was probably referring to the Holy Spirit.

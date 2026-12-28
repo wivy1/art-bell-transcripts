@@ -2774,13 +2774,13 @@ Exactly. And they were walking along in the direction towards me. I was so terri
 Maybe they were out for an evening meal?
 
 [03:45:18] Caller 17:  
-Exactly. So I stayed where I was and I — I believe I even turned my lights off so that they wouldn't think that I was aggressive at all, anyway. But I could still see them coming and approaching towards-
+Exactly. So I stayed where I was and I believe I even turned my lights off so that they wouldn't think that I was aggressive at all, anyway. But I could still see them coming and approaching towards-
 
 [03:45:34] Art Bell:  
 In other words, why call attention to yourself, right?
 
 [03:45:38] Caller 17:  
-Yes. So they certainly knew that I was there but I wanted them to know that I — I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about 50 feet before they got to the bridge they made a sharp right-hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
+Yes. So they certainly knew that I was there but I wanted them to know that I had no ill will towards them and whatever their business was I was certainly not going to interfere. And as they approached the bridge — I'd say about 50 feet before they got to the bridge they made a sharp right-hand turn — there were great big tall snow banks on either side. They went immediately, turned right and went up over the snowbank and up the hill. And the young little one had a problem getting up over the snowbank and the parent, the father, just reached his hand below the little bum of this little one, the young one, and gave him a little boost up over the snow bank.
 
 [03:46:29] Art Bell:  
 Wow.
@@ -2804,7 +2804,7 @@ No. I've been asked that before. But it was a crisp, cold wintery evening where 
 Right.
 
 [03:47:06] Caller 17:  
-So the air was crisp and clean and no, I didn't notice that at all. But when I could see that they had went right up over the bank and up the side of the mountain. Then I knew that they were their intention was not going to be aggression against me. And so then I inched my way along the bridge. As soon as I knew that they were up over the snowbank and going up the side of the mountain or the little hill there. And I approached very slowly. And by the time I got to the place where they had gone over the snowbank, they were already 30 feet already up the hill where the treeline was. So I knew that they — they knew I was not aggressive towards them. They knew I was — I knew they were not aggressive towards me.
+So the air was crisp and clean and no, I didn't notice that at all. But when I could see that they had went right up over the bank and up the side of the mountain. Then I knew that they were their intention was not going to be aggression against me. And so then I inched my way along the bridge. As soon as I knew that they were up over the snowbank and going up the side of the mountain or the little hill there. And I approached very slowly. And by the time I got to the place where they had gone over the snowbank, they were already 30 feet already up the hill where the treeline was. So I knew that they knew I was not aggressive towards them. They knew I was — I knew they were not aggressive towards me.
 
 [03:48:03] Art Bell:  
 But you have seen an entire Sasquatch family?
@@ -3299,7 +3299,7 @@ It was weird. It just came out of nowhere and it was flying all over right from 
 Yeah?
 
 [04:15:44] Caller 22 (Travis):  
-And then we got to her house and — and her friend was over there. It was like around nine o'clock.
+And then we got to her house and her friend was over there. It was like around nine o'clock.
 
 [04:15:53] Art Bell:  
 And?

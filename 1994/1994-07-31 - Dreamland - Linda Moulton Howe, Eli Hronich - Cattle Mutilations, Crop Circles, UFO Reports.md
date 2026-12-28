@@ -163,7 +163,7 @@ Come upon one of these animals now, after these eleven, like you said today, whe
 [00:23:08] Eli Hronich (recording):  
 I don't argue with them. You know, you have to see to believe it. I guess I don't- you know, I've seen a- I've been in this business all my life. I'm 45 years old, and I know what a critter looks like when he dies from natural causes, lightning or whatever. And the first thing you see is they peck the eye out, and there's blood all over their face, and their tongue's usually hanging out, and maybe the birds might peck on it or something, but it's not cut off down at the larynx.
 
-And these incisions, especially around the scrotum and the- and the anus, I mean, it's a round cut. It's not a- I would say it's not kind of jagged, but, you know, it's- it's not done by an animal.
+And these incisions, especially around the scrotum and the anus, I mean, it's a round cut. It's not a- I would say it's not kind of jagged, but, you know, it's- it's not done by an animal.
 
 [00:23:54] Linda Moulton Howe (recording):  
 Is it smooth?

@@ -71,7 +71,7 @@ With what?
 He won't say, and adds, quote, "They are expected to pull through." Sherve claims the salt was, quote, "because they'd run out of cooking salt at the base." Huh.
 
 [00:09:54] Art Bell:  
-Now, now this is early in the year. Everything was just closing down, or it closed down. No more flights in. No, the end of the year. Why would they- why in the hell would they be out of salt already? I don't believe that. Salt is critical to human life. They would- they would have enough of a supply of salt there to last, you know, until the next plane comes.
+Now, now this is early in the year. Everything was just closing down, or it closed down. No more flights in. No, the end of the year. Why would they- why in the hell would they be out of salt already? I don't believe that. Salt is critical to human life. They would have enough of a supply of salt there to last, you know, until the next plane comes.
 
 [00:10:12] Richard C. Hoagland:  
 No, because it's life-threatening if you don't have salt. In fact, do you know, Art, that they have IVs prepared for people who have dehydration from lack of salt?
@@ -1125,7 +1125,7 @@ All right, all right. Here we go.
 I don't see any mirrors. I don't see any mirrors. I don't see any mirrors.
 
 [01:37:53] Art Bell:  
-Oh boy, that's too clear. I guess one more time we'll do this. As far as I'm concerned, this is too clear. It sounds- it sounds like an older fella, doesn't it? Listen.
+Oh boy, that's too clear. I guess one more time we'll do this. As far as I'm concerned, this is too clear. It sounds like an older fella, doesn't it? Listen.
 
 [01:38:09] Unknown Speaker 4 (recording):  
 I don't see any mirrors. I don't see any mirrors. I don't-

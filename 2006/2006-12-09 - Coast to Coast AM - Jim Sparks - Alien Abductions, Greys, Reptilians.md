@@ -1005,7 +1005,7 @@ And then I kept looking, I kept looking, and boom, I blacked out. So that's some
 A big no-no.
 
 [02:15:23] Jim Sparks:  
-Yeah. When I came to again, I was sat in front of a monitor, and so was everybody else. And the whole thing was just filled with people sitting in front of these things. The screens lit up, and they all lit up at the same time, just like if you go to a showroom and they have the glass outside of where their where their new televisions and there's 20 TVs all with the same channel kind of thing.
+Yeah. When I came to again, I was sat in front of a monitor, and so was everybody else. And the whole thing was just filled with people sitting in front of these things. The screens lit up, and they all lit up at the same time, just like if you go to a showroom and they have the glass outside of where their new televisions and there's 20 TVs all with the same channel kind of thing.
 
 [02:15:55] Art Bell:  
 Sure, sure.
@@ -1215,7 +1215,7 @@ Oh, thank you.
 All right, I asked you if you believe they have our best interests at heart, and it was sort of a mixed answer. Is that...
 
 [02:39:51] Jim Sparks:  
-Have a, have a healthy suspicion. And I got to see if there were 360 degrees, separate degrees to their let's say when I say they let's talk about the Greys and reptilians combined to their agenda.
+Have a healthy suspicion. And I got to see if there were 360 degrees, separate degrees to their let's say when I say they let's talk about the Greys and reptilians combined to their agenda.
 
 [02:40:07] Art Bell:  
 Okay.
@@ -1295,7 +1295,7 @@ So I stay away from that until it comes to me.
 Yeah, there was never any reference from them telepathically or any other way to indicate that they worshipped anything at all.
 
 [02:46:24] Jim Sparks:  
-Oh well, there was tricks. The you know they're again they're masters of deception as we would define deception, but it's whatever it takes for for them for us not to know they're there, for for their for their for their own reasons. So there there were times that they tried to come across to me to get me to cooperate as if they were some they themselves were angelical or spiritual or of God, and then the reverse they were of darkness or the devil and they were demons and this stuff. Well, I wasn't buying any of it.
+Oh well, there was tricks. The you know they're again they're masters of deception as we would define deception, but it's whatever it takes for for them for us not to know they're there, for their own reasons. So there there were times that they tried to come across to me to get me to cooperate as if they were some they themselves were angelical or spiritual or of God, and then the reverse they were of darkness or the devil and they were demons and this stuff. Well, I wasn't buying any of it.
 
 [02:47:03] Art Bell:  
 And that makes you a very good observer. All right, look, I've got a lot of people who want to ask you questions. Let's see if we can move through them fairly quickly. First-time caller line, Annie from Kansas, you're on with Jim Sparks.

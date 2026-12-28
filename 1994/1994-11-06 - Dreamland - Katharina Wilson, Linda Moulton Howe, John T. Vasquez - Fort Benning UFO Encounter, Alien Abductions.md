@@ -375,7 +375,7 @@ On your right arm.
 And it, well, just missing skin, or you know.
 
 [00:33:56] Katharina Wilson:  
-Well, yeah. What happened was my memory told me that there was a doctor, vague-looking face, but definitely humanoid, and he had on a white lab coat, and he had performed something. He did something to my arm, and he said, "Well, you know, tomorrow when this- when this heals, you'll have a little hole there." And I detected a little smile, and I smiled, and I said, "Oh, well, that'll be neat." You know, I was a kid, like eight or nine years old, and I thought that'd be pretty neat to have a little hole in your arm.
+Well, yeah. What happened was my memory told me that there was a doctor, vague-looking face, but definitely humanoid, and he had on a white lab coat, and he had performed something. He did something to my arm, and he said, "Well, you know, tomorrow when this heals, you'll have a little hole there." And I detected a little smile, and I smiled, and I said, "Oh, well, that'll be neat." You know, I was a kid, like eight or nine years old, and I thought that'd be pretty neat to have a little hole in your arm.
 
 And the next day, I had this little scab on my arm, and it healed just very quickly. And there was like what I described to Budd Hopkins my scars. He said, "You have any unusual scars?" And I described mine as looking like craters on the moon. And I said, "Well, I have these little scars, but mine look like little craters on the moon." And this is what, you know, the one on my arm looks like. It's in the photograph and in the book.
 
@@ -451,7 +451,7 @@ And I always called him the golden-eyed boy, seemed to have a neurological probl
 That was before I really knew what I know about abductions today. And that is that there seems to be a hybridization type program going on where they're mixing. They appear to be mixing different races, you know, together. So while the- some of the children seem human, others are totally alien, and others are in between, where they have human and alien characteristics.
 
 [00:41:12] Art Bell:  
-Have they- have they ever actually, telepathically or otherwise, talk to you about why they are doing all of this?
+Have they ever actually, telepathically or otherwise, talk to you about why they are doing all of this?
 
 [00:41:20] Katharina Wilson:  
 That's- yeah, that's a tough question. I feel on one level that I do know the reason why they're doing it.

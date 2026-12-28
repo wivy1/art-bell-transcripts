@@ -995,7 +995,7 @@ I don't know that much about the man. He sounds like he's a pretty dramatic impr
 The massive amount of when they when they go into his office and they start all of this, you know, cutting up, shredding of the papers and evidence and so forth. Immediately thereafter, they've scrambled so hard to cover it up that it. Remember, it was the Watergate cover-up that nailed Nixon. It wasn't Watergate per se, which was a relatively minor infraction of the Watergate cover-up. Well, there's been the same kind of scramble to cover up this Whitewater thing, and I think there's growing growing evidence that the man was murdered by who I'm not ready to say, and I don't think anybody can say. But I think there's some obvious hunches that you might jump to.
 
 [01:57:09] Art Bell:  
-Why are they- Why are they ignoring the testimony of this late witness who saw the bodies, saw the hands in a different position, saw a lot, and they seem to be just ignoring it? How come?
+Why are they ignoring the testimony of this late witness who saw the bodies, saw the hands in a different position, saw a lot, and they seem to be just ignoring it? How come?
 
 [01:57:20] Don McAlvany:  
 They don't want the truth to come out, and even the Republicans are not pursuing this thing like they should. The Republicans could have put this guy down so long ago. They keep helping him along, and they have they have they they have no smell for blood. They could end this presidency if they had chosen to do so, and even they don't want to do so. They're going to ignore that witness as much as they can.

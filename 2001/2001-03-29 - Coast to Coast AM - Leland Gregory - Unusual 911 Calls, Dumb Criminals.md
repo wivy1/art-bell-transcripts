@@ -4100,7 +4100,7 @@ Yeah, well-
 He's done it twice.
 
 [02:00:23] Unknown Speaker 62 (recording):  
-Wires got- wires got crossed or something. I don't know.
+Wires got crossed or something. I don't know.
 
 [02:00:25] Unknown Speaker 60 (recording):  
 Oh, okay. Well, my central station called in an alarm 35 minutes ago. Now 40 minutes ago.

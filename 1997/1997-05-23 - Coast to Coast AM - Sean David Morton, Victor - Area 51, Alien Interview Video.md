@@ -1102,7 +1102,7 @@ No, I will not specify, and I will not specify whether or not I intend to be goi
 I think we were just curious as to whether or not you might be able to get into the base again and maybe bring more video out or more information at any point in the future.
 
 [01:44:05] Victor:  
-The moment when video could be brought out, I believe, has passed. That's not to say that another similar moment of confusion and indecision on the part of the authorities won't arise again, but this particular two-minute, 55-second clip was strictly a case of an opportunity presenting itself at a particular moment when the facility was in turmoil, when a number of- a number of forces came together. Number one, they've eliminated all of their video. Someone came up with the bright idea that all of this secret documentation would be more secret in a digital format. And of course, anybody involved in the internet knows this is not the case. And a good chunk of their budget that they didn't expect to be spending is now spent trying to second guess the ways in which this information can be spread. But at the moment that this clip presented itself to be smuggled out, as we are saying, the confusion, the bureaucratic confusion and the actual physical confusion at S-4 made it possible, and that's no longer the case.
+The moment when video could be brought out, I believe, has passed. That's not to say that another similar moment of confusion and indecision on the part of the authorities won't arise again, but this particular two-minute, 55-second clip was strictly a case of an opportunity presenting itself at a particular moment when the facility was in turmoil, when a number of forces came together. Number one, they've eliminated all of their video. Someone came up with the bright idea that all of this secret documentation would be more secret in a digital format. And of course, anybody involved in the internet knows this is not the case. And a good chunk of their budget that they didn't expect to be spending is now spent trying to second guess the ways in which this information can be spread. But at the moment that this clip presented itself to be smuggled out, as we are saying, the confusion, the bureaucratic confusion and the actual physical confusion at S-4 made it possible, and that's no longer the case.
 
 [01:45:51] Art Bell:  
 An opportunity. All right, Victor, is there any more video that you have other than that?
@@ -1887,7 +1887,7 @@ That is pinned down to within a couple of weeks, either way. I mean, come on.
 Late August, early September. That's what he said. Okay, good.
 
 [03:11:24] Sean David Morton:  
-So that's about a three- That's about a three-week area for you, for the quake north of Hokkaido,
+So that's about a three-week area for you, for the quake north of Hokkaido,
 
 [03:11:30] Caller 5:  
 Which is up

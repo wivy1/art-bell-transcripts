@@ -217,7 +217,7 @@ Details of the relationship of the individuals to Mr. Kramer
 Oh.
 
 [00:24:28] Edward A. Dames:  
-And why the relationship, and why he might have- why he might have allowed them in his auto.
+And why the relationship, and why he might have allowed them in his auto.
 
 [00:24:36] Art Bell:  
 Uh-huh.

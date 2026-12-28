@@ -584,7 +584,7 @@ Right. And and then I said you got you mean to tell me that you got twenty four 
 Well, what were his precise words, if you can remember?
 
 [01:00:33] Lindsey Tackett:  
-"Because it's all bunk and it doesn't really matter," something like that. From the get-go he was calling Richard a charlatan. And then he- and then he called Doctor Edgar Mitchell a nutcase.
+"Because it's all bunk and it doesn't really matter," something like that. From the get-go he was calling Richard a charlatan. And then he called Doctor Edgar Mitchell a nutcase.
 
 [01:00:46] Art Bell:  
 Did he?

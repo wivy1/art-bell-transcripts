@@ -287,7 +287,7 @@ We have found about a dozen people now who were on the debris field. I'm sorry, 
 In fact, Don Ecker at UFO Magazine in California just found another first-hand witness who corroborated some of the things that we published in the book. So no longer can people point to us and say, "Well, the way you ask questions, your agenda led- had you lead these people into what you wanted to say." Now there's a witness that we had no contact with when he first told the story, who was found by someone else, and now that we've been able to review what he said, he tends to corroborate what the other first-hand witnesses had said as well.
 
 [00:24:32] Art Bell:  
-Have you- have you spent any introspective time, Kevin, asking yourself that question? "Did I lead people into this? Did I put ideas in their head, or was I objective?"
+Have you spent any introspective time, Kevin, asking yourself that question? "Did I lead people into this? Did I put ideas in their head, or was I objective?"
 
 [00:24:43] Kevin Randle:  
 That always runs through your mind, especially when you begin to get to the story as you wanted to hear it. I mean, we wanted to find the first-hand witnesses, people to see the craft, the bodies, and when we began to find those people, the question was, are they telling us what we want to hear?

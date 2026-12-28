@@ -2716,7 +2716,7 @@ Yeah.
 Well, I heard a screech out of the other room here about 20 minutes ago that sounded like a chupacabra. And so they're having fun in there, chasing each other around the house like ponies.
 
 [02:33:48] Caller 36 (Andy):  
-Okay. Have we gotten- have we gotten Comet anywhere near you?
+Okay. Have we gotten Comet anywhere near you?
 
 [02:33:53] Art Bell:  
 Comet allows me to put food down an inch away from him.

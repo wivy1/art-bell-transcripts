@@ -317,7 +317,7 @@ But I don't know. You know, I've thought, "Is this a discarnate spirit that came
 Well, are these things that you likely would have conjured up yourself under any other circumstance, Michael?
 
 [00:26:14] Gordon-Michael Scallion:  
-I don't think so. I think if I was going to conjure up anything, it might be a- you know, a destructful thing for me would be, you know, I'd be out sailing and I hit a bad storm, which, you know, I did- I did sail through a- through a tropical storm once with hurricane velocity winds, and I know what that was like. That might be, you know, something that would-
+I don't think so. I think if I was going to conjure up anything, it might be a- you know, a destructful thing for me would be, you know, I'd be out sailing and I hit a bad storm, which, you know, I did- I did sail through a tropical storm once with hurricane velocity winds, and I know what that was like. That might be, you know, something that would-
 
 [00:26:33] Art Bell:  
 Sure.

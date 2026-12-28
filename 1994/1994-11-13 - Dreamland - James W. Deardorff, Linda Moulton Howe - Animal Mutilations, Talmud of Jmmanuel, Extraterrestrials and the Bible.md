@@ -85,7 +85,7 @@ It stationary. I don't think you would have noticed it too much.
 Okay. So this blue was moving against the blue sky. And what was the shape of this darker blue?
 
 [00:09:54] Mike Harris (recording):  
-I couldn't see the entire thing. I could. I could see it. It was not uniform, and I didn't really see it very long. But it went from like the back of my head, back over the other side of the house, and it came over. So I'm looking at kind of an oblique angle up up through the trees at it. And when it- when it went by, it rocked the clouds. The clouds appeared again. But it was broad daylight. You know, the sun was out, and if it would have been a metallic thing, normal metallic, whatever. I mean, we get blimps come around for the sporting events here in town and stuff like that. I used to see those, the Fuji blimp and the Goodyear and all that. The Shamu the whale blimp. It wasn't that.
+I couldn't see the entire thing. I could. I could see it. It was not uniform, and I didn't really see it very long. But it went from like the back of my head, back over the other side of the house, and it came over. So I'm looking at kind of an oblique angle up up through the trees at it. And when it went by, it rocked the clouds. The clouds appeared again. But it was broad daylight. You know, the sun was out, and if it would have been a metallic thing, normal metallic, whatever. I mean, we get blimps come around for the sporting events here in town and stuff like that. I used to see those, the Fuji blimp and the Goodyear and all that. The Shamu the whale blimp. It wasn't that.
 
 [00:10:38] Linda Moulton Howe (recording):  
 Was this oval, though?

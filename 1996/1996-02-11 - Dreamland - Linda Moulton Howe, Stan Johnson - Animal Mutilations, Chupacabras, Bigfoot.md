@@ -901,7 +901,7 @@ People live inside of Mars.
 Inside of Mars. There's a 475 mile an hour wind goes around there. Acid dust blows acid dust. It twirls around there 24 hours a day. I'm amazed at that.
 
 [00:39:10] Art Bell:  
-Well, I believe that we sent- I believe that we sent a probe to Mars, and we know quite a bit about its atmosphere.
+Well, I believe that we sent a probe to Mars, and we know quite a bit about its atmosphere.
 
 [00:39:16] Stan Johnson:  
 Well, I've been there, sir. I've been inside of it.

@@ -854,7 +854,7 @@ Like normally it's between 110 and 120 volt outlet, and well, it's like a they w
 That is damaging to electronic gear. Yeah. Mm-hmm. So a lot of people in town with appliances that now are doorstops are probably not happy with you.
 
 [00:32:12] Michael Marcum:  
-Yeah, pretty much. Most of- most of- most of it, it's just like lights would flicker, like dim real bad and stuff like that. But evidently, it's people that were just having to be watching TV when I operated it. They operated that thing at night too. So,
+Yeah, pretty much. Most of it, it's just like lights would flicker, like dim real bad and stuff like that. But evidently, it's people that were just having to be watching TV when I operated it. They operated that thing at night too. So,
 
 [00:32:29] Art Bell:  
 Yes.

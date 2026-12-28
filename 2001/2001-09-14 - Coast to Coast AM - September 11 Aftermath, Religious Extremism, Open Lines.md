@@ -2150,7 +2150,7 @@ Yes.
 Apparently, it was a problem with the transponder. They hit the wrong button.
 
 [02:21:37] Art Bell:  
-Well, that would be enough, since we know that in one case, one of the planes did turn its transponder off, that left- left Boston, I can see on the heels of that occurring that any foreign plane coming in without a right transponder code, you'd have a lot of concern about that.
+Well, that would be enough, since we know that in one case, one of the planes did turn its transponder off, that left Boston, I can see on the heels of that occurring that any foreign plane coming in without a right transponder code, you'd have a lot of concern about that.
 
 [02:21:59] Caller 36:  
 Right. Well, apparently they were down on fuel, but they hit the hijack button instead.

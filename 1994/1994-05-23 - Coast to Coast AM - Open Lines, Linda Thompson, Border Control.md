@@ -2865,7 +2865,7 @@ So they've gone home peacefully?
 As far as I know.
 
 [02:06:31] Art Bell:  
-They didn't- they didn't try to take over anything while they were there?
+They didn't try to take over anything while they were there?
 
 [02:06:35] Caller 38:  
 Well, I think they tried to look up some of the older ladies that they met over here in World War II when they were picking up.

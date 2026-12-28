@@ -302,7 +302,7 @@ But you know what he's done though is he's actually provided a real world lesson
 That's right.
 
 [00:29:10] Bryce Zabel:  
-How do you- how do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
+How do you decide who's leveling with you and how do you decide who's scamming you? Because the scams are better than ever, and there's a lot of information out there that people can read up on and then regurgitate in their own scam. And so I find it a very confusing field. I'm not telling anybody anything new by saying that, but I find it a very confusing field to really get your arms around the truth.
 
 [00:29:33] Art Bell:  
 Well, as you know better than anybody, we live in a digital world, and photographs, even video, can be tampered with just exquisitely.

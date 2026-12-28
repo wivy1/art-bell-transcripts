@@ -596,7 +596,7 @@ The Roswell Declaration is basically a plea to the Clinton administration to rel
 How do people get a copy of it?
 
 [01:02:00] Michael Lindemann:  
-All they have to do is send me a self - a self-addressed stamped envelope. Send it to Michael Lindemann at 3463 State Street, Box 264, Santa Barbara, California 93105. I'll give that address again in a minute. But if you'll just send me a self-addressed stamped envelope, I will send back to you immediately the Roswell Declaration. It's self-explanatory. Read it, sign it. Maybe, maybe make copies of it first for your friends and send it in to the address that is listed on the declaration. And you will be joining tens of thousands of people.
+All they have to do is send me a self-addressed stamped envelope. Send it to Michael Lindemann at 3463 State Street, Box 264, Santa Barbara, California 93105. I'll give that address again in a minute. But if you'll just send me a self-addressed stamped envelope, I will send back to you immediately the Roswell Declaration. It's self-explanatory. Read it, sign it. Maybe, maybe make copies of it first for your friends and send it in to the address that is listed on the declaration. And you will be joining tens of thousands of people.
 
 All this being collected now, and after Omni presents it, and after it's presented in a few other major news venues, it will all then be collated and sent as a single huge petition to the administration. It will be sent to the president.
 

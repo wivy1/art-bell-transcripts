@@ -626,7 +626,7 @@ Do you have any idea what these entities are?
 I have no idea, absolutely no idea. And she had never told this story before. And you know, it was just- it's something that kind of spooked me because, you know, I just- something I don't believe in. And- but the fact that she was telling me with such sincerity and conviction that this was- that this had actually taken place, I just-
 
 [00:53:38] Art Bell:  
-What do- What do you fancy, sir, happens to us after we die?
+What do you fancy, sir, happens to us after we die?
 
 [00:53:42] Caller 10:  
 Well, my normal belief is simply that, you know, I'm sort of based on a rational- you know, that, you know, when the brain dies-
@@ -1321,7 +1321,7 @@ Okay.
 [01:27:21] Caller 19 (Agile Independent):  
 We- they were charismatic, and they would run around and act real silly in church, and so they'd make all us kids stay in the back of the church where we couldn't see them be silly, and we'd get really bored. So one day we decided to do something as a group, us kids, to offend them. So we found this pen and this little salamander lizard, and we nailed it to the wall, and we told them that if God didn't accept this sacrifice, we were giving it to Satan. And naturally, they got really upset, and but they didn't do anything terribly bad.
 
-The next night, when I was asleep, for some reason, I bolted straight awake. And when I- and I kept my room really clean. Well, actually, I didn't. My aunt Marie did. And when I looked into my closet, there was a thing sitting there. This thing, I mean, if it- if it weren't for the way this thing looked, I would have thought it was a nightmare.
+The next night, when I was asleep, for some reason, I bolted straight awake. And when I- and I kept my room really clean. Well, actually, I didn't. My aunt Marie did. And when I looked into my closet, there was a thing sitting there. This thing, I mean, if it weren't for the way this thing looked, I would have thought it was a nightmare.
 
 [01:28:18] Art Bell:  
 What was it?
@@ -1934,7 +1934,7 @@ Okay. Well, let me run this one past you.
 Okay.
 
 [02:12:52] Caller 28:  
-I was- I had just come home from work. It was probably around ten. So it was- it was- it was dark outside.
+I was- I had just come home from work. It was probably around ten. So it was dark outside.
 
 [02:13:03] Art Bell:  
 10 o'clock at night.
@@ -1949,7 +1949,7 @@ I turned on the light, and there was my cat sitting on the workbench. It had kno
 Okay. Oh boy.
 
 [02:13:39] Caller 28:  
-Well, what happened was, it started- What really got my attention was it was howling. It was just shrieking, and it- it started- It took off. It was on a- on a odd course. It was making circles, I'd say, around the floor.
+Well, what happened was, it started- What really got my attention was it was howling. It was just shrieking, and it- it started- It took off. It was on a odd course. It was making circles, I'd say, around the floor.
 
 [02:13:58] Art Bell:  
 This is a joke.
@@ -1964,7 +1964,7 @@ No.
 No. No.
 
 [02:14:01] Caller 28:  
-The- the cat- the cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
+The cat was screaming at the top of its lungs, and the next thing I know, it heads straight for me, and, you know, I had no alternative. I shut the door. So the next thing I hear is like a scraping along the door, and then I hear a smack. Okay, a smack on the roof, and then I heard a loud crash on the floor, and that was about it. It- it really- I- I wasn't- I wasn't quite sure what happened until I went out later and found my cat. It- apparently it ran out of gas.
 
 [02:14:47] Art Bell:  
 I told you it was a joke. I've heard it. Thanks for the call. On the first-time caller line, you're on the air. Hi.

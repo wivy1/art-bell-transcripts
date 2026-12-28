@@ -548,7 +548,7 @@ Is that-
 A stone's throw.
 
 [00:28:33] Art Bell:  
-Yeah, is- is that dish manned 24 hours?
+Yeah, is that dish manned 24 hours?
 
 [00:28:35] Richard C. Hoagland:  
 Yes, yes. And I talked with Michael, and they are trying to call in to find out if anybody saw anything.

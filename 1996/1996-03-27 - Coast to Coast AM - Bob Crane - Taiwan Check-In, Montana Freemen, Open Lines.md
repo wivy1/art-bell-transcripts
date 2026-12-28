@@ -1960,7 +1960,7 @@ You know something? Those- there are people- when people decide to- to declare w
 That's Thompson. Thompson, Charles.
 
 [02:21:20] Caller 18 (Charlie Liberal):  
-Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those- when those radicals in the South were trying to blame the Federals. This is not the Federals' fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are- these guys are right now in that building refusing to come out. But they are the ones who said they're going to- "Hey, you know what? Let's go out and start killing federal- killing officials in- in this- in their state." All right, said that they would be in that building right now.
+Who decided to make those radical, in my opinion, terrorist statements. They were the guys who drew first blood. As far as I'm concerned, you know, this reminds me of what was happening during the time of the Civil War when those- when those radicals in the South were trying to blame the Federals. This is not the Federals' fault. They are the ones who started this. They are the ones who continue to press this issue. These guys are right now in that building refusing to come out. But they are the ones who said they're going to- "Hey, you know what? Let's go out and start killing federal- killing officials in- in this- in their state." All right, said that they would be in that building right now.
 
 [02:21:58] Art Bell:  
 Charles, I really can't do this. I know too much of your history. Stay right where you are. I'll find somebody for you here. I just can't do it. I can't do it.

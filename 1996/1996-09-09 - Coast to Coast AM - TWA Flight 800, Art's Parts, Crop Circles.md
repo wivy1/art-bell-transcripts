@@ -745,7 +745,7 @@ Vampire propaganda.
 Mm-hmm.
 
 [00:58:30] Art Bell:  
-Sort of a- sort of a kind of a jealousy or a hatred or
+Sort of a kind of a jealousy or a hatred or
 
 [00:58:37] Caller 10 (Maja):  
 Yeah, pretty much. It's the most they can do to get us found out or just basically get the general populace after us is a plus on their side.
@@ -1758,7 +1758,7 @@ I mean, she would use mace against the chupacabra?
 I don't know!
 
 [01:46:39] Art Bell:  
-Do you know what the- do you have any idea what the- do you have any idea what the PETA people would say about that?
+Do you know what the- do you have any idea what the PETA people would say about that?
 
 [01:46:43] Caller 22 (Cletus):  
 I have no idea.

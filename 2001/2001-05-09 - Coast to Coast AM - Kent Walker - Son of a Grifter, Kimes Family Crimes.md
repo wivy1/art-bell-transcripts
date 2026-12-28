@@ -2369,7 +2369,7 @@ Just kicked out for being too aggressive. My question for you is, because I'm go
 We don't have a lot of time here, ma'am, so-
 
 [02:47:20] Caller 14 (Vixy Lee):  
-Yeah. How do you handle- how do you handle the emotional end of this
+Yeah. How do you handle the emotional end of this
 
 [02:47:26] Kent Walker:  
 One day at a time.

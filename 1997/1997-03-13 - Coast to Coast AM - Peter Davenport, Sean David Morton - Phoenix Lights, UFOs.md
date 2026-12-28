@@ -1152,7 +1152,7 @@ It'll be out I think next month. Next month. So you get the preview on the show 
 And what did they? What did they say?
 
 [02:03:10] Sean David Morton:  
-Criswell said it was fairly convincing that it was a very that he didn't think it was a puppet that he didn't think it was a that he didn't think it was a mannequin. It had too many unusual facial muscles. Bob Dean actually cried when he saw it because he said that whatever this creature was, that it was absolutely terrified.
+Criswell said it was fairly convincing that it was a very that he didn't think it was a puppet that he didn't think it was a mannequin. It had too many unusual facial muscles. Bob Dean actually cried when he saw it because he said that whatever this creature was, that it was absolutely terrified.
 
 [02:03:30] Art Bell:  
 All right, Sean, hold hold tight. Holy smokes! Once again, to avoid the barrage of faxes, the way to get a copy of this program when you can get through is to call 1-800-917-4278. That's 1-800-917-4278.

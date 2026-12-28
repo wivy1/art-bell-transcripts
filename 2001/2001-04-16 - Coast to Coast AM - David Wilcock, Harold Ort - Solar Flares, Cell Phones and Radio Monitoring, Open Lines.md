@@ -3833,7 +3833,7 @@ Oh, you think you saw an exploding rod?
 Yes, sir.
 
 [03:29:49] Art Bell:  
-Did you scrape- did you scrape any of the rod juice off?
+Did you scrape any of the rod juice off?
 
 [03:29:53] Caller 23:  
 No, sir, I didn't. Well, it was weird because by the time I realized what I was seeing, it had already hit my windshield and was pretty much drying up.

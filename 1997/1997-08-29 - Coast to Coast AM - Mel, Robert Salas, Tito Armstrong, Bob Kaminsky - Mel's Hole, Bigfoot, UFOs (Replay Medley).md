@@ -3629,7 +3629,7 @@ All right.
 That day.
 
 [02:53:19] Art Bell:  
-Did they- did they go offline simultaneously, one after the other, over what kind of period of time? Can you?
+Did they go offline simultaneously, one after the other, over what kind of period of time? Can you?
 
 [02:53:24] Robert Salas:  
 Yeah, a very short period of time. They started shutting down sequentially, not numerically sequentially, but one right after another.

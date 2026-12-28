@@ -169,7 +169,7 @@ What we saw was very distinct as a mechanical object with you know hard angular 
 Sure.
 
 [00:08:06] Travis Walton:  
-So, you know, they gave the craft in the movie a kind of a molten red, flowing sort of look that—that wasn't really the way it was.
+So, you know, they gave the craft in the movie a kind of a molten red, flowing sort of look that wasn't really the way it was.
 
 [00:08:15] Art Bell:  
 How far? If you had to judge, either one of you who saw it, how far above ground was it? If you're going to guess.

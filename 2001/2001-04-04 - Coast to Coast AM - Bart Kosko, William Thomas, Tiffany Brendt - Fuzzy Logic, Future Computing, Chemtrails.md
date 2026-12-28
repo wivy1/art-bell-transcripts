@@ -2150,7 +2150,7 @@ Right, we would almost have to have habitats or something because-
 But my point I'm making is you can't. It would take trillions and trillions of people to crowd that space in any interesting way.
 
 [02:13:13] Caller 2:  
-Well, like I said, I question whether our society could make that transition. Let me ask you another- another question in another direction.
+Well, like I said, I question whether our society could make that transition. Let me ask you another question in another direction.
 
 [02:13:17] Bart Kosko:  
 Oh, we survived the Springer Show. I think we couldn't survive that.

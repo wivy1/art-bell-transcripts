@@ -688,7 +688,7 @@ Well, I guess from one perspective it is. My definition of reincarnation is wher
 Reincarnation seems to sound like it to me.
 
 [01:00:26] David Scott:  
-Yeah, that's what- that's what it sounds like to me, too. As far as reincarnation is concerned, other-
+Yeah, that's what it sounds like to me, too. As far as reincarnation is concerned, other-
 
 [01:00:33] Art Bell:  
 Well, I want to circle back to the Fairbanks man's question. In other words, if that is the ensuing process, and you seem to confirm that it is, then are these, in essence, fresh souls, souls that have not been on the Earth plane previously?
@@ -1238,7 +1238,7 @@ Somebody just sent me a fax which asks the following: Were aliens also created b
 [01:35:22] David Scott:  
 Oh, no. Father has created worlds unnumbered. We can't even begin to count the number of worlds He's created, and there are other civilizations outside of this world that that Father created.
 
-Now, Abraham had- was told of that- there are other civilizations, but he was only given an accounting of this world because it was this world that only pertain to him and us. Yes, there are advanced civilizations. What they're- what they're composed of, or what their purpose is, I don't know.
+Now, Abraham had- was told of that- there are other civilizations, but he was only given an accounting of this world because it was this world that only pertain to him and us. Yes, there are advanced civilizations. What they're composed of, or what their purpose is, I don't know.
 
 [01:36:03] Art Bell:  
 All right, this is from Murray. Ask David: Though we may die and live again, what will happen to the Earth? Will the Earth live again, and what will the Earth become as it progresses through its own path to perfection? Does the Earth, in fact, go through a cycle as man does?
@@ -1353,7 +1353,7 @@ Well, we're starting to get into a realm where I haven't the wisdom to address t
 I appreciate you saying that. Surely we cannot know it all, but it is a very good question, isn't it?
 
 [01:41:58] David Scott:  
-It's a- it's a great question. It's one that the individual who's experiencing that has to find the answer for themselves.
+It's a great question. It's one that the individual who's experiencing that has to find the answer for themselves.
 
 [01:42:06] Art Bell:  
 All right, David. On the first-time caller line, you're on the air with David Scott. Hi.

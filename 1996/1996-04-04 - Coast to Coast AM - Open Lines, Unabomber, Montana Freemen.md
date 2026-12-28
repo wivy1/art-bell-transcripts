@@ -50,7 +50,7 @@ Dean, number one. Would you turn your radio off, please?
 Oh, I'm sorry.
 
 [00:26:55] Art Bell:  
-That's all right. I've got to tell everybody that it's like a- it's like a regular instruction.
+That's all right. I've got to tell everybody that it's like a regular instruction.
 
 [00:27:01] Caller 1 (Dean):  
 Ah, yes. Actually, that was from the internet.

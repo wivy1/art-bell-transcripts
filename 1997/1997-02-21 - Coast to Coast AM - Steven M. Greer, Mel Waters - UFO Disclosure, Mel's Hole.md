@@ -2321,7 +2321,7 @@ I'm going to do it.
 I've gotten sick a couple times in the head.
 
 [02:42:09] Art Bell:  
-I'll tell you exactly. It's not their- It's not their filters, Will. It's their recirculating air.
+I'll tell you exactly. It's not their filters, Will. It's their recirculating air.
 
 [02:42:14] Caller 25 (Will):  
 Now you're talking.

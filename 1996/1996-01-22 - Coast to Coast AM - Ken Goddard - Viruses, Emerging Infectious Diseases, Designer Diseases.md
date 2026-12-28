@@ -624,7 +624,7 @@ They knew exactly where these biological, chemical facilities were in Iraq.
 Mm-hmm.
 
 [00:22:39] Art Bell:  
-And they came to the- they came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?"
+And they came to the general and they said, "General, our scientists believe that if we hit them with these weapons that generate high heat and light, we can destroy them effectively without infecting people. We believe it's true, but we're not sure. What are your orders?"
 
 [00:22:58] Ken Goddard:  
 And that's wh- then we wonder why you ever got promoted to a general. Yeah, sure.

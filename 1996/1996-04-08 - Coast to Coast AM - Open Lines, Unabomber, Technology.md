@@ -2733,7 +2733,7 @@ Well, you know, they really don't have it right anyway. When you think about it.
 That's true.
 
 [02:35:16] Art Bell:  
-It should be- it should be H F A A R P.
+It should be H F A A R P.
 
 [02:35:19] Caller 35:  
 Granted, and anybody who has access through the computer and the internet and that, in a section of the paper in Anchorage Daily News, in a section called We Alaskans, the just about that entire section is devoted to HAARP, and it gives the pros and the cons. It gives you both sides.

@@ -124,7 +124,7 @@ Right.
 Thank you very much.
 
 [00:30:18] Art Bell:  
-Thank you, and have a- have a good night. Again, Nick Begich coming at the top of the hour. Uh, wildcard line two. It would be Mike in Evansville, Indiana. Hi.
+Thank you, and have a good night. Again, Nick Begich coming at the top of the hour. Uh, wildcard line two. It would be Mike in Evansville, Indiana. Hi.
 
 [00:30:29] Caller 4 (Mike):  
 Hi, Art. Happy holidays.
@@ -772,7 +772,7 @@ I would like to ask you if you are familiar with a network where citizens can be
 Actually,
 
 [02:29:25] Nicholas J. Begich:  
-That's a that's a couple of great questions in terms of monitoring movements of people through implant technologies. We kind of covered that a little bit in terms of military personnel. Some governments are actually implementing this. You know, when you think about how small these circuits are going to be, you could actually inject them with a vaccine. So, you know, the question becomes: Is would they? Could they? And the answer is: Yes, they could. Would they? Is another matter. And one day we may see the answer to that. When you're talking about all of these technologies, the fact is they are here today. It's only a question of who will be the instigator, and what excuse will be used to do it? There was another part to that question, and I just spaced it. Art, can you help me with that?
+That's a couple of great questions in terms of monitoring movements of people through implant technologies. We kind of covered that a little bit in terms of military personnel. Some governments are actually implementing this. You know, when you think about how small these circuits are going to be, you could actually inject them with a vaccine. So, you know, the question becomes: Is would they? Could they? And the answer is: Yes, they could. Would they? Is another matter. And one day we may see the answer to that. When you're talking about all of these technologies, the fact is they are here today. It's only a question of who will be the instigator, and what excuse will be used to do it? There was another part to that question, and I just spaced it. Art, can you help me with that?
 
 [02:30:07] Art Bell:  
 No, I can't.

@@ -248,7 +248,7 @@ I understand. Was there any noise?
 Yeah, it was a very strange sort of a sound, a kind of a high-pitched, cyclic sound, with some real deep tones that just, you know, seemed to be so deep you couldn't- almost couldn't hear it.
 
 [00:09:58] Art Bell:  
-Would you- would you describe it? Would you describe it as real loud or just there?
+Would you describe it? Would you describe it as real loud or just there?
 
 [00:10:02] Travis Walton:  
 Well, it was just there. It wasn't tremendously loud at first, but then when I got closer, and it suddenly got louder and started to move, and it rose up a little bit, and that really scared me. And-

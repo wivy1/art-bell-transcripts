@@ -2630,7 +2630,7 @@ Well, I've got a very. Comment was made, or I, you know, believe probably asked 
 Yeah.
 
 [02:16:15] Caller 29 (Fred):  
-I heard. I didn't substantiate it, and I don't know what source it came from, but it was in regard to the news of this ice breaking away. The comment was made that it would- it would, of course, begin melting as it reached the warmer climate.
+I heard. I didn't substantiate it, and I don't know what source it came from, but it was in regard to the news of this ice breaking away. The comment was made that it would, of course, begin melting as it reached the warmer climate.
 
 [02:16:36] Art Bell:  
 Correct.

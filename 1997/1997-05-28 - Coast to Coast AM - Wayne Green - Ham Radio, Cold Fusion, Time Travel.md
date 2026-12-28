@@ -3899,7 +3899,7 @@ And it cost me $24 to do the tracing, right? So I'm going to sue him for $24 tim
 I'm listen. I'm a big believer in revenge. Yes, sir.
 
 [03:15:08] Caller 16:  
-Sir, I could write a book how to. I could write a book how to get your money back and make their life miserable.
+Sir, I could write a book how to get your money back and make their life miserable.
 
 [03:15:13] Art Bell:  
 There are books on revenge that you can get.

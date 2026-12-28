@@ -1943,7 +1943,7 @@ Okay. Okay. Now these next two reversals I'm going to play you now are the only 
 Mm-hmm.
 
 [02:17:51] David John Oates:  
-While the- while the information he's giving is obviously true, these two reversals have me wondering about the video.
+While the information he's giving is obviously true, these two reversals have me wondering about the video.
 
 [02:17:58] Victor (recording):  
 That- that was another statement that, uh, Mr., uh, uh, Schreiber, uh, uh, Str- Strieber.

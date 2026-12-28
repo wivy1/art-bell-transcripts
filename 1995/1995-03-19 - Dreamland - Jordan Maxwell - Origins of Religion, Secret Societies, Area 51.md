@@ -993,7 +993,7 @@ And I have a - I had a theory and I wondered if you had heard of it and what you
 1 million? Excuse me.
 
 [01:19:55] Caller 12 (Smoky):  
-Well, when you watch - when you watch on TV, like the Indy 500 and then when you watch like a sports show or a basketball game or a concert, those people in the audiences are either the same people that they use or holographic images.
+Well, when you watch on TV, like the Indy 500 and then when you watch like a sports show or a basketball game or a concert, those people in the audiences are either the same people that they use or holographic images.
 
 [01:20:12] Art Bell:  
 All right, all right. Thank you. You want to identify with any of that, Jordan?

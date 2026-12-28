@@ -1677,7 +1677,7 @@ Oh, I'm sorry, I got that wrong. I think-
 But I'll tell you the way it's been going lately with the Republican Party and with Bob Dole, I'm more of a libertarian than I probably am a Republican.
 
 [03:17:38] Caller 20:  
-Well, I think that- I think that most of America is leaning towards that way, leaning away from the established cliques, I like to call them, that we have in Washington now. But I'd like to ask you a couple of questions.
+Well, I think that most of America is leaning towards that way, leaning away from the established cliques, I like to call them, that we have in Washington now. But I'd like to ask you a couple of questions.
 
 [03:17:49] Art Bell:  
 Sure.

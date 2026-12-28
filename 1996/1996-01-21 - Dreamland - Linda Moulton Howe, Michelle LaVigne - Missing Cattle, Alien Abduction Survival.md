@@ -709,7 +709,7 @@ You have children? How many?
 I have three children.
 
 [00:47:31] Art Bell:  
-Are they all- Are they all yours and your husband's?
+Are they all yours and your husband's?
 
 [00:47:34] Michelle LaVigne:  
 Mm-hmm.

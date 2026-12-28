@@ -721,7 +721,7 @@ Here I am. Just quick question. Couple quick questions for Ted. Ted, what is you
 One, we just happen to have a magazine that is printed quarterly. They know we're here, but you know, we're one. We're in a county with about 700,000 people.
 
 [01:05:44] Caller 4 (Richard):  
-Are you- are you in the mainstream Roman Catholic Church, or you in one of the fringe groups?
+Are you in the mainstream Roman Catholic Church, or you in one of the fringe groups?
 
 [01:05:50] Ted Flynn:  
 Well, as far as mainstream, we would be considered to be pretty much a conservative Catholic in a what is considered to be a very conservative diocese.

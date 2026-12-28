@@ -297,7 +297,7 @@ Yeah. I am from the United States of America. My opinion on what happened in Okl
 One of the things that we have in this country is we have a problem. We train people to go in and kill people in other countries to protect them against their government.
 
 [00:23:33] Art Bell:  
-Do you have- do you have a question here, sir?
+Do you have a question here, sir?
 
 [00:23:35] Caller 2 (the Voice):  
 No, I'm making a statement.

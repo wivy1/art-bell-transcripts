@@ -295,7 +295,7 @@ So, oh, the American Southwest.
 Yes.
 
 [00:37:54] Art Bell:  
-So, if I'm getting this right, then you want contact, and you apparently feel that intervention is the only way you're going to live. Is that is that is that it?
+So, if I'm getting this right, then you want contact, and you apparently feel that intervention is the only way you're going to live. Is that it?
 
 [00:38:06] Edward A. Dames:  
 I thought the intervention was a doable thing. I was looking for intervention on a global scale, but I don't think that's going to happen. What I think will happen is essentially a description of what this pickup from particular rallying points around the globe is going to consist of. In other words, if we can decompress people with the idea that hey, certain folks are going to leave, and this is how it's going to go down, and this is the agency that's doing it, if that if that can if to work on that idea, I mean that's what will exactly in fact happen in terms of contact. I don't know, but my hope is that escape exodus essentially an exodus.

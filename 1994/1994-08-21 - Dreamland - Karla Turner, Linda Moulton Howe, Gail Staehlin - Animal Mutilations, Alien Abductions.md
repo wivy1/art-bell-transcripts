@@ -348,7 +348,7 @@ And so, so this was affecting your entire family. In other words, they were havi
 [00:25:29] Karla Turner:  
 Yes, I had things that I always remembered consciously, but I didn't know what they meant. And I think you'll find this story from any number of people who, once they wake up to a particular experience that seems to be a trigger.
 
-For instance, my husband did recall later under hypnosis what had happened in December of 1987 in the missing time period as he was watching this craft over the- over the center of town. He remembered an abduction occurring. He remembered a series of physical events taking place in a very rushed and hurried atmosphere. And he remembered at one point when this incision was made deep into his leg, being told, "Now you will remember. It is time to remember."
+For instance, my husband did recall later under hypnosis what had happened in December of 1987 in the missing time period as he was watching this craft over the center of town. He remembered an abduction occurring. He remembered a series of physical events taking place in a very rushed and hurried atmosphere. And he remembered at one point when this incision was made deep into his leg, being told, "Now you will remember. It is time to remember."
 
 [00:26:06] Art Bell:  
 Dr. Turner, if this craft appeared over the center of town- that was the phrase you just used.

@@ -934,7 +934,7 @@ So then you're really underscoring what Mr. Williams has been saying.
 Well, what I'm saying is an aerosol is a finely divided mist. It actually has a micron size in order to be considered to be an aerosol, and these aerosols can travel a distance of 7 to 12 feet, depending upon- That-
 
 [01:40:32] Art Bell:  
-In that- okay. In that sense, and in the- in the confines of the definition you just gave us, is Ebola airborne?
+In that- okay. In that sense, and in the confines of the definition you just gave us, is Ebola airborne?
 
 [01:40:40] Caller 2:  
 From what I've heard you saying, okay, airborne is not the correct word.

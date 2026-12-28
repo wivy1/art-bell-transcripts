@@ -229,7 +229,7 @@ Communicating telepathically with your television?
 Literally, yeah. And with other people in bars and stuff. Where I'm saying I was sober at the time when I experienced this, but I was like, you can you can you can feel the vibes before they even speak on the TV. You can you know what they're about to say, you know, and it was just-it was the most-it was the most pleasant feeling that he can experience. And when I was driving,
 
 [00:36:52] Art Bell:  
-So that was your-that was your best day, right?
+So that was your best day, right?
 
 [00:36:55] Caller 4 (Nick):  
 Well, let me just add a bit to it. The best day was when I was actually driving my car in Woodbridge, and I saw the sun just literally look like it exploded into a million pieces. And I, when I was getting out of the vehicle, when I was washing my car, it looked like I was on the moon. Everything was in slow motion, and it felt-I thought it was the rapture. I literally thought it was the rapture because it was just amazing. It was an amazing high, you know. And I didn't do-I've never done any drugs or anything like that. The most I've done is alcohol, but I didn't touch any alcohol or anything like that. I didn't do any drugs.

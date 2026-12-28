@@ -238,7 +238,7 @@ I think you're correct, but you know the Republicans seem to be willing to go to
 Now let me let me try and remember back to the business about the astrologer and Nancy Reagan. There's something about that, wasn't there?
 
 [00:30:30] Caller 3 (American Observer):  
-Was there big- Was there big to-do about it in the press?
+Was there big to-do about it in the press?
 
 [00:30:33] Art Bell:  
 Wasn't there big to-do? Didn't the Democrats have a lot to say about that? I seem to recall they did.

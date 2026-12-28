@@ -653,7 +653,7 @@ Well, I've got a lot of people listening right now in Kansas and Missouri that a
 All right. This- the first newspaper was dated August the 31st, and the second one was dated
 
 [01:02:13] Art Bell:  
-Of this- of this year?
+Of this year?
 
 [01:02:14] Lindsey Williams:  
 1993, and the second one is dated October the 27th, 1993. Just a two-month period, and it's spreading in the schools. Of course, you probably noticed in- let me dig it out here right quick- in, what was it? Time magazine. In their article, they talked about the outbreak of tuberculosis in a certain area of California. Let me read this one. Newspaper accounts publicized a startling flare-up of tuberculosis that was first detected last year in a high school in Westminster, California. Now, this is right out of the Newsweek or Time magazine.

@@ -113,7 +113,7 @@ Yes.
 After Tito went up into space, I heard grumbling and mumbling. We can't let the public hear this. They cut it off. The number works. It's a public number, but now they have—
 
 [00:30:19] Art Bell:  
-What would you—what would you normally hear on the number?
+What would you normally hear on the number?
 
 [00:30:21] Caller 2:  
 Well, you used to hear them in. You only hear the CAPCOM now.
@@ -1733,7 +1733,7 @@ Not for you. You go the whole way, huh?
 Oh yeah! I've dreamt literally that people have pointed guns at me, and I have felt-
 
 [02:35:54] Art Bell:  
-I was—I was gonna ask you how you died. So you've been shot.
+I was gonna ask you how you died. So you've been shot.
 
 [02:35:57] Caller 15 (Walter):  
 Yes, I got I get shot in the head.
