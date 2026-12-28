@@ -167,16 +167,16 @@ Yeah. So so congratulations to you.
 I'm a graphic designer, so I did this JPEG for you. I'll send it off to Keith right now.
 
 [00:26:46] Art Bell:  
-All right. So you're actually sending the screen.
+All right. So you're actually sending the-
 
 [00:26:50] Caller 1 (Mark):  
-I actually took a digital photo. Took a shot on my computer.
+The screen. I actually took a digital photo. Took a shot of my computer.
 
 [00:26:53] Art Bell:  
-Oh.
+Oh, oh.
 
 [00:26:54] Caller 1 (Mark):  
-Oh, the clutter, and you'll see on air.
+All the clutter, and you'll see on air.
 
 [00:26:56] Art Bell:  
 Way to go!
