@@ -671,7 +671,7 @@ Have you ever heard of him?
 No, I have not.
 
 [00:31:16] Caller 7:  
-Okay, he wrote a book. Just wondering what your whole take on that whole situation is because of the nature of his writing.
+Okay, he wrote- Just wondering what your whole take on that whole situation is because of the nature of his writing.
 
 [00:31:28] Art Bell:  
 I don't have any take at all. I haven't read it.

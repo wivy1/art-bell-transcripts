@@ -2129,7 +2129,7 @@ Yeah, and I recorded it, so I got it.
 Good for you.
 
 [02:47:02] Caller 19 (Jean):  
-And kind of knocked his testimony down a little bit.
+And they kind of knocked his testimony down a little bit.
 
 [02:47:07] Art Bell:  
 Yeah, well,
