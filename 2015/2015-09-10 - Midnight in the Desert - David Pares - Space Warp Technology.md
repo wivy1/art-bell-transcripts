@@ -60,7 +60,7 @@ Oh yeah, absolutely. And this thing was about 60 feet in diameter, and had about
 Same same same with mine, by the way. I could hear crickets a quarter mile away while this thing passed over.
 
 [00:15:04] David Pares:  
-And this was early morning, absolutely quiet, against the a blue sky, no clouds, sun to our back.
+And this was early morning, absolutely quiet, against a blue sky, no clouds, sun to our back.
 
 [00:15:11] Art Bell:  
 Right.

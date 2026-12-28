@@ -374,10 +374,7 @@ I wanted to talk about. I have a suggestion for your cat Comet.
 Yes.
 
 [00:49:54] Caller 5 (Sean):  
-The one who you said was hiding out behind the
-
-[00:49:57] Art Bell:  
-Washer.
+The one who you said was hiding out behind the washer.
 
 [00:49:58] Caller 5 (Sean):  
 What you need to do is you need to get a can of tuna and open it up and place it in front of the refrigerator. And you have other cats, right?
