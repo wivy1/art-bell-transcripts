@@ -438,7 +438,7 @@ I mean, you almost have to know they're either thinking about or doing these thi
 Yeah. You hope they are in some ways. I mean, you know, it'd be nice if they would tell us, but yeah, I don't see how they could. I mean, I really don't. I think that any kind of project like that would be a last ditch effort.
 
 [00:38:00] Art Bell:  
-There's a lot of evidence that others have existed. I mean, look at the city off Cuba now. With look at all the other archaeological evidence building up, and maybe it's always a race from the formation of intelligent man, and I'm obviously suggesting it's been around. A man's intelligent man has been around before and gone. Maybe it's always a race with, from the time man steps foot on Earth, and begins to grasp some sort of technology, whether it be like ours or very different, a race to see whether he can beat the elements getting him.
+There's a lot of evidence that others have existed. I mean, look at the city off Cuba now. Whit, look at all the other archaeological evidence building up, and maybe it's always a race from the formation of intelligent man, and I'm obviously suggesting it's been around. A man's intelligent man has been around before and gone. Maybe it's always a race with, from the time man steps foot on Earth, and begins to grasp some sort of technology, whether it be like ours or very different, a race to see whether he can beat the elements getting him.
 
 [00:38:38] Whitley Strieber:  
 Right, and in some cases we haven't beat the elements. You know that city is absolutely amazing. It's 2,300 feet under the ocean. It means it must be incredibly ancient.
