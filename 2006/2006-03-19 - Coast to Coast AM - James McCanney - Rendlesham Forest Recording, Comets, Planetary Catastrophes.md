@@ -279,13 +279,19 @@ Yes.
 Okay. And
 
 [00:14:53] Caller 7:  
-I've listened to you forever, and I love you. Anyway, a long
+I've listened to you forever, and I love you. Anyway.
 
-[00:14:58] Art Bell:  
-Time, forever.
+[00:14:57] Art Bell:  
+That's a long time, forever.
 
 [00:14:59] Caller 7:  
-Well, forever is a long time, but that's okay. I did watch on your advice. I normally don't watch 60 Minutes.
+Well, forever is a long time, but that's okay. I did watch on your advice. I normally don't watch-
+
+[00:15:04] Art Bell:  
+Uh-huh.
+
+[00:15:04] Caller 7:  
+60 Minutes.
 
 [00:15:05] Art Bell:  
 Yes,
