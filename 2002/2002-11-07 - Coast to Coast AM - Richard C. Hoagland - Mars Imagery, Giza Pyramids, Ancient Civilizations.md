@@ -1651,7 +1651,19 @@ The same folks, by the way, that put Zahi through school.
 Right.
 
 [01:38:04] Richard C. Hoagland:  
-You feel beginning to get the feeling that maybe the Cayce Foundation knows more and is not telling as much as it should, because they have put these two key keepers of the old guard in their key positions. Anyway, just a thought. So Lehner does some brilliant work in his PhD climb in Jerusalem, where he's able to date an old wall by means of radiocarbon dating of the mortar in the wall. You can't date rock or stone, but you can date the mortar, right? Because the mortar has the straw, right? And when you basically cut down the wheat,
+You feel beginning to get the feeling that maybe the Cayce Foundation knows more and is not telling as much as it should, because they have put these two key keepers of the old guard in their key positions. Anyway, just a thought. So Lehner does some brilliant work in his PhD climb in Jerusalem, where he's able to date an old wall by means of radiocarbon dating of the mortar in the wall. You can't date rock or stone, but you can date the mortar.
+
+[01:38:37] Art Bell:  
+Right.
+
+[01:38:38] Richard C. Hoagland:  
+Because the mortar has the straw.
+
+[01:38:39] Art Bell:  
+Right.
+
+[01:38:40] Richard C. Hoagland:  
+And when you basically cut down the wheat,
 
 [01:38:45] Art Bell:  
 Anything biological,
