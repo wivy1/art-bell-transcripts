@@ -2796,12 +2796,10 @@ Yeah. I just thought you might want to hear that. They said it shined a blue opa
 Ooh, well that's a new one.
 
 [02:37:35] Caller 36 (Dave):  
-Yeah,
+Yeah, it's part of the quickening, I think.
 
-[02:37:36] Art Bell:  
-They they part of the quickening.
-
-I think you do.
+[02:37:38] Art Bell:  
+You do?
 
 [02:37:39] Caller 36 (Dave):  
 Yeah.

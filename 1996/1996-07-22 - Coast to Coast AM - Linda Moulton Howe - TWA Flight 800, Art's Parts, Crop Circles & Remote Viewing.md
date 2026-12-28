@@ -4002,7 +4002,13 @@ Yes.
 Yeah. Well,
 
 [03:01:13] Art Bell:  
-Anyway, have you seen it operate, sir? Right. Yeah. It is amazing. Fantastic.
+Anyway, have you seen it operate, sir?
+
+[03:01:16] Caller 52 (Dan):  
+Right. Yeah.
+
+[03:01:17] Art Bell:  
+It is amazing. Fantastic.
 
 [03:01:18] Caller 52 (Dan):  
 In fact, I tried it a couple of times myself.
@@ -4011,10 +4017,10 @@ In fact, I tried it a couple of times myself.
 Huh. I don't have one,
 
 [03:01:22] Art Bell:  
-But do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true. Yeah,
+But do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true.
 
-[03:01:45] Caller 52 (Dan):  
-And I think, well, I just you know, my postulation, but it, leave on without, it's based on the theory of chaos, you know.
+[03:01:44] Caller 52 (Dan):  
+Yeah, and I think, well, I just you know, my postulation, but it, leave on without, it's based on the theory of chaos, you know.
 
 [03:01:55] Art Bell:  
 No, I didn't. No, I did not know that.

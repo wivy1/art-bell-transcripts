@@ -79,10 +79,10 @@ But the answer is watch for us in the next couple of weeks on the mighty KSD.
 KSD,
 
 [00:28:32] Art Bell:  
-You got
+You got it.
 
 [00:28:33] Caller 1 (George):  
-It. You're going back to them.
+You're going back to them.
 
 [00:28:34] Art Bell:  
 You got it.
