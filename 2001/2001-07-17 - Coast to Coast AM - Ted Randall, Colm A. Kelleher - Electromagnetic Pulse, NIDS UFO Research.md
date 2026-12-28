@@ -1524,13 +1524,19 @@ And I didn't get a chance to hear it, and I figured I'd better go to the quickes
 Carteret, New Jersey, July 17th, and people were pulling off the freeway to see this incredible display of lights in a V-type formation. There were people at the police department in Carteret. There were people pulling off the freeway. It just went on and on, seen by zillions of people, and that's it. I mean, it was a V-type formation of lights, and you know, it hit a lot of people really hard. So there's a major sighting in New Jersey,
 
 [02:23:11] Caller 3 (Mark):  
-And there was video taken of it?
+And there was video taken of it? I mean-
 
 [02:23:13] Art Bell:  
-I mean, oh, absolutely, video taken.
+Oh, absolutely.
 
-[02:23:15] Caller 3 (Mark):  
-Oh yes, I'm actually a member of MUFON, a field investigator here, and so it caught my interest right away. And I'd like to find out as much information as possible.
+[02:23:14] Caller 3 (Mark):  
+Genuinely video taken?
+
+[02:23:15] Art Bell:  
+Oh yes.
+
+[02:23:16] Caller 3 (Mark):  
+I'm actually a member of MUFON, a field investigator here, and so it caught my interest right away. And I'd like to find out as much information as possible.
 
 [02:23:25] Art Bell:  
 According to the Associated Press, nearby Newark Airport reported no unusual flight patterns. The National Weather Service meteorologist could find nothing in the weather to possibly explain the lights.
