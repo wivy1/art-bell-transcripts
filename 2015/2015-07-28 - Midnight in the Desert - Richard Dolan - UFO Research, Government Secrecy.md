@@ -132,7 +132,7 @@ There's just no way that I know of that you can actually verify that something y
 I have a really hard time with photographs these days. I can almost I would almost say that I don't even consider them evidence anymore, which is a shame, but for the reason that you're expressing, the ability to fake is so good now. But I would qualify it and say everything in context. So it really comes down to witness testimony combined with photographic evidence. If an investigator is looking into a sighting and you do have multiple witnesses that are, let's say, independent of each other. You know, there's ways of kind of gauging that, I suppose. And if they have photographic evidence with their testimony, I think you have to look at it obviously and do your best to have it analyzed in a careful way. There are people who are good at detecting CGI effects. No one is probably perfect. I'm disinclined to throw out photographic or video evidence for that matter out of hand, but we do have to be very, very, very cautious in dealing with it for sure.
 
 [00:23:48] Art Bell:  
-A recent one that I saw that was really intriguing was the cube. Have you seen?
+A recent one that I saw that was really intriguing was the cube. Have you seen it?
 
 [00:23:54] Richard Dolan:  
 I'm not sure I saw that one.
@@ -147,7 +147,13 @@ I guess not.
 Really, it's this black cube-shaped thing that comes out of a cloud-it's pretty amazing. I'm surprised that you would not have seen it.
 
 [00:24:08] Richard Dolan:  
-Well, I mean, I'm doing a lot of different projects right now, so. Is it totally recent or...
+Well, I mean, I'm doing a lot of different projects right now, so.
+
+[00:24:12] Art Bell:  
+I see.
+
+[00:24:12] Richard Dolan:  
+Is it totally recent or...
 
 [00:24:15] Art Bell:  
 Fairly recent. Yes, it is. Yeah, yeah.

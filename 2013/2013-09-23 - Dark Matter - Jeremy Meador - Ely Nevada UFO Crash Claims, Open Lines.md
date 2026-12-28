@@ -128,7 +128,7 @@ It's between 2,500 and 4,000, depending on who you talk to and who you ask exact
 I think Wikipedia says 3,500. I think.
 
 [00:24:32] Art Bell:  
-3,500. And back at the time of the alleged crash, how big a town?
+3,500. And back at the time of the alleged crash, how big was it?
 
 [00:24:38] Jeremy Meador:  
 I think it was. It was pretty much about the same. There's not really much going on there today, because compared to back then, pretty much stayed exactly how it was for the most part.
