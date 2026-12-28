@@ -343,7 +343,7 @@ Did you say bees?
 Bees, insects.
 
 [00:30:40] Art Bell:  
-Up on the mountain between here in Vegas?
+Up on the mountain between here and Vegas?
 
 [00:30:42] Caller 4:  
 Yes, two mile long.

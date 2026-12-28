@@ -1005,13 +1005,13 @@ That you sent?
 Yes,
 
 [01:55:24] Art Bell:  
-I believe that I have them. Yes, I do have them, but not to read or listen yet.
+I believe that I have them. Yes, I do have them.
 
-[01:55:28] Caller 5 (Tom):  
-Not yet.
+[01:55:26] Caller 5 (Tom):  
+But not to read or listen yet?
 
-[01:55:29] Art Bell:  
-No, they're in a stack, my friend. But we'll get to them.
+[01:55:28] Art Bell:  
+Not yet. No, they're in a stack, my friend. But we'll get to them.
 
 [01:55:32] Caller 5 (Tom):  
 Okay. And in regard the construction of the pyramids, they sent something along about that. That said, it's no mystery. All right. That according to the Bible book of Numbers, chapter 2, verse 32, you can know that the Israelite slaves labor was in the hundreds of thousands of manpower.
