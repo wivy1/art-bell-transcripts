@@ -2681,7 +2681,19 @@ Let's do that right away.
 Okay.
 
 [02:38:23] Art Bell:  
-Wait. Everybody, you should have your radio close to your phone so you can do it right away when we get on the air. All right. Is it off now? No, it's not. All right. Well, I've got to leave the line then. Thank you. West of the Rockies, you're on the air. Hello. Hello. Hello. Hi. Hi.
+Wait. Everybody, you should have your radio close to your phone so you can do it right away when we get on the air. All right. Is it off now? No, it's not. All right. Well, I've got to leave the line then. Thank you. West of the Rockies, you're on the air. Hello.
+
+[02:38:35] Caller 25 (Victoria):  
+Hello.
+
+[02:38:35] Art Bell:  
+Hello.
+
+[02:38:37] Caller 25 (Victoria):  
+Hi.
+
+[02:38:37] Art Bell:  
+Hi.
 
 [02:38:39] Caller 25 (Victoria):  
 My name's Victoria, and I love your show.
