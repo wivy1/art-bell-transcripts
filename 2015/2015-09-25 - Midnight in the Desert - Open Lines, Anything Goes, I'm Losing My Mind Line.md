@@ -525,13 +525,13 @@ It could be. All I can say is, have fun and stay neutral.
 Thank you, Art, and love you.
 
 [00:41:23] Art Bell:  
-Have a good night. Stay neutral. That's what the Swiss always do, right? They stay neutral. Let's go here, Michelle. Hello. Hello.
+Have a good night. Stay neutral. That's what the Swiss always do, right? They stay neutral. Let's go here, Michelle. Hello.
 
 [00:41:34] Caller 8 (Michelle):  
-Hello,
+Hello.
 
 [00:41:35] Art Bell:  
-Michelle. I can barely hear you.
+Hello, Michelle. I can barely hear you.
 
 [00:41:37] Caller 8 (Michelle):  
 Hi.
