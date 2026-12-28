@@ -510,10 +510,10 @@ Well, I'm in the Nevada desert.
 I know, but we're going to do it west of you.
 
 [00:58:02] Art Bell:  
-Well, this way
+Well,
 
 [00:58:04] Robert Ghost Wolf:  
-You can still broadcast what's going on.
+This way you can still broadcast what's going on.
 
 [00:58:06] Art Bell:  
 It can't be too far west, Robert, because I'm about 8 miles east of the California border.
