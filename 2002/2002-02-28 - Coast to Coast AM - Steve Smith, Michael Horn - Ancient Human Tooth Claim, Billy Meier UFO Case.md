@@ -506,10 +506,10 @@ Okay. Well, his name was David Froning, and at the time he was with McDonnell Do
 Oh, that that is interesting.
 
 [00:52:35] Michael Horn:  
-Oh yes, and when he stepped up to the podium because I introduced him at the lecture, and he said, "I just want to tell you because someone asked him, well, you know, why are you involved in this?" And he said, "I want to tell you that a group of scientists that I'm involved with, it's a small group. We take the Meier case quite seriously. We've made breakthroughs in our understanding of zero point gravity from looking at his films and studying the material. Thank you very much." And these people sat there looking like you can't be serious. He's quite serious. I haven't spoken to him since. I mean, I'm not. I don't travel in those circles, but I was fortunate that Britt was able to find him and bring him in. There are people like Robert Post who had been with JPL Photo Laboratory for 22 years, and he said he couldn't see anything fake about Meier's photographs.
+Oh yes, and when he stepped up to the podium because I introduced him at the lecture, and he said, "I just want to tell you because someone asked him, well, you know, why are you involved in this?" And he said, "I want to tell you that a group of scientists that I'm involved with, it's a small group. We take the Meier case quite seriously. We've made breakthroughs in our understanding of zero point gravity from looking at his films and studying the material. Thank you very much." And these people sat there looking like you can't be serious. He's quite serious. I haven't spoken to him since. I mean, I'm not. I don't travel in those circles, but I was fortunate that Britt was able to find him and bring him in. There are people like Robert Post who had been with JPL Photo Laboratory for 22 years, and he said he couldn't see anything fake about Meier's photographs. Oh, I know.
 
-[00:53:19] Art Bell:  
-Oh, I know they've really been looked at by the experts.
+[00:53:20] Art Bell:  
+They've really been looked at by the experts.
 
 [00:53:22] Michael Horn:  
 Michael Malin, you know from Mars Orbiter.
