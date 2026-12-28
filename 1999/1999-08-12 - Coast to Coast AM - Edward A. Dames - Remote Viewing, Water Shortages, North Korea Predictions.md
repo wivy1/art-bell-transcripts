@@ -1526,7 +1526,7 @@ The electrical activity of the brain.
 What we think of as our consciousness?
 
 [01:50:24] Edward A. Dames:  
-Dissipates.
+Consciousness dissipates.
 
 [01:50:24] Art Bell:  
 All right.

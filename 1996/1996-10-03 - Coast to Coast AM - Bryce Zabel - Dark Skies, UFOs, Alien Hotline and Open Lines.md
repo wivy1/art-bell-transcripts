@@ -2003,7 +2003,7 @@ Jim from Fresno, California.
 Yes, Jim.
 
 [01:56:52] Caller 18 (Jim):  
-Your friendly neighborhood ethnobotanist. By the way,
+Your friendly neighborhood ethnomycologist. By the way,
 
 [01:56:55] Bryce Zabel:  
 Fresno is where John Loengard's from.
