@@ -2972,7 +2972,7 @@ Do you think that consciousness is collective?
 Is what?
 
 [02:42:28] Art Bell:  
-Do you think it's collective? I think you're in the collective. In other words, we obviously have an individual consciousness that you sort of just described, but is it also collective?
+Do you think it's collective? In other words, we obviously have an individual consciousness that you sort of just described, but is it also collective?
 
 [02:42:38] Caller 28 (Jay):  
 Oh, absolutely. Not only on the subconscious level, but also on the superconscious level.
