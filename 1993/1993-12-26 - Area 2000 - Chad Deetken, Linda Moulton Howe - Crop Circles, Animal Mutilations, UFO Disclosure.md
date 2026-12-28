@@ -718,10 +718,10 @@ All right. If you're up to it, I would like to let you subject you to a little b
 Sure. That was a lot of fun.
 
 [01:20:11] Art Bell:  
-All right. It is. Let's see what we can do. Wild card line three. Good evening. You're on the air with Chad Deetken. Yes.
+All right. It is. Let's see what we can do. Wild card line three. Good evening. You're on the air with Chad Deetken.
 
 [01:20:19] Caller 1:  
-Two questions. One for Mr. Bell and one for Mr. Deetken. First, Mr. Bell, you mentioned that Defense Secretary-designate Inman had been asked by a Maryland investigator about MJ-12, but you did not mention what Mr. Inman's reaction was.
+Yes, two questions. One for Mr. Bell and one for Mr. Deetken. First, Mr. Bell, you mentioned that Defense Secretary-designate Inman had been asked by a Maryland investigator about MJ-12, but you did not mention what Mr. Inman's reaction was.
 
 [01:20:38] Art Bell:  
 Well, was allegedly. No, you go right ahead if you wish.
