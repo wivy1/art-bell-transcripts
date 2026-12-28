@@ -3275,7 +3275,7 @@ Part time, yeah.
 So you listen when you're on the road?
 
 [02:35:25] Caller 31:  
-Yes. Yeah, I drive a snowcat out to the wilderness and then hop in that and do my thing. I was actually out there when you played your Yeti yell, and you're right. You don't want to be in the middle of nowhere.
+Yes. Yeah, I drive a snowcat out to the wilderness and then hop in that and do my thing. I was actually out there when you played your Yeti yell, and you're right. I don't want to be in the middle of nowhere.
 
 [02:35:38] Art Bell:  
 No, you don't. Thank you. First-time caller line, you're on the air. Hi.
