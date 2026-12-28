@@ -4130,13 +4130,13 @@ Yeah, told you it's big and it's bizarre, and I'm really not sure what to do wit
 Well, things like this, you call my show. I mean, you don't know that.
 
 [03:24:36] Caller 45:  
-The face is a lion being extracted from a man. A lion emerging from a man.
+The face is a lion being extracted from a man. A lion emerging from a man's face.
 
 [03:24:44] Art Bell:  
 It does look feline in nature, doesn't it?
 
 [03:24:47] Caller 45:  
-If it does, and there's a connection with that face of the Sphinx on Giza. It's the same type of image. It's a lion man.
+Yes, it does, and there's a connection with that face of the Sphinx on Giza. It's the same type of image. It's a lion man.
 
 [03:24:58] Art Bell:  
 A lion man.
