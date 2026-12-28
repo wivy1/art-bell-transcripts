@@ -152,7 +152,13 @@ Ah, how good do you think that information is?
 I think it's pretty good. I think that it's the genuine article.
 
 [00:18:20] Art Bell:  
-Nine underground chambers, and they've located which are according to their remote sensing equipment. These chambers contain metallic objects. Are is the equipment sensitive enough to discern the nature at all?
+Nine underground chambers, and they've located which are-
+
+[00:18:24] Graham Hancock:  
+According to their remote sensing equipment, these chambers contain metallic objects.
+
+[00:18:29] Art Bell:  
+Are is the equipment sensitive enough to discern the nature at all?
 
 [00:18:33] Graham Hancock:  
 I know nothing more beyond what I've told you just now. This was a leak of information. People who are working on this project are supposed to be sworn to secrecy and not to tell anybody anything about it, but this is the leak that we received.
