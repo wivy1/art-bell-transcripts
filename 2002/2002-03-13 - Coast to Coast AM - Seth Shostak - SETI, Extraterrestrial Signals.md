@@ -1581,13 +1581,10 @@ You have to look up its declination.
 Yeah, Zeta Reticuli seems like a fairly likely location for life, doesn't?
 
 [02:05:56] Seth Shostak:  
-Well, why is that?
+Well, why is that? It was in the science fiction story.
 
 [02:05:58] Art Bell:  
-It was in the science fiction story.
-
-[02:05:59] Art Bell:  
-Yeah, Well. Yes. But I mean, also, and it's not all that far away, really. I mean, compared to other star systems, right?
+I don't know. It's just- Yeah, well, yes. But I mean, also, and it's not all that far away, really. I mean, compared to other star systems, right?
 
 [02:06:10] Seth Shostak:  
 Well, I. You know, we should look it up. That, as I recall, I looked it up once, and I thought it was the wrong kind of star. But in any case, let's just short circuit all that, since I don't know the number off the top of my head. But I can assure you that essentially all the stars that are decent candidates-that is to say, that they're not so big that they're going to burn up and blow up-you know, in just a few million years, which wouldn't be very good for any inhabitants. Those are the ones we've been checking out. And so, the bottom line there is, if we find the aliens, they're not going to be so close by. They're going to be at least hundreds of light years away, and maybe a thousand. But even if it's only hundreds of light years, you know, how much money would you be willing to spend to set up a transmitting station that's going to take hundreds, maybe thousands of years to get a reply? That's pretty pretty tedious.
@@ -1704,10 +1701,25 @@ I mean, to know that you're the only kid on the block is simultaneously indeed d
 Well, the Big Bang occurred conservatively. How long ago?
 
 [02:22:30] Seth Shostak:  
-Oh, 14 or 15 billion years ago.
+Oh, 14 or 15 billion years-
+
+[02:22:32] Art Bell:  
+Billion years ago.
+
+[02:22:33] Seth Shostak:  
+Yeah.
+
+[02:22:34] Art Bell:  
+Mm-hmm.
 
 [02:22:35] Seth Shostak:  
-So we're the new kids.
+Yeah.
+
+[02:22:35] Art Bell:  
+So-
+
+[02:22:36] Seth Shostak:  
+We're the new kids.
 
 [02:22:37] Art Bell:  
 We are the new new kids, indeed. All right, let's go to the phones and see what we get. Lots of calls out there. First-time caller line. You're on the air with Dr. Seth Shostak in Puerto Rico. Hello.

@@ -130,7 +130,7 @@ Okay. I'm sorry. About four, several years ago, I sent you a stone to the mail.
 You sent me a stone.
 
 [00:30:13] Caller 4:  
-Painted on it.
+With a kitty cat painted on it.
 
 [00:30:15] Art Bell:  
 Oh, with a cat painted on it. I remember that.

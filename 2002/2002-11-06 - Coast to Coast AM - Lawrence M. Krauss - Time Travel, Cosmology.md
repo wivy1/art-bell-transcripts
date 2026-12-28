@@ -71,7 +71,19 @@ Well, they can still abduct you and take you to the ATM just the way they do now
 Hi, Art. You know, Greenspan cut the rate today because he wasn't happy with the election results. He wanted to send a message to people with money that the globalists are still in control, regardless how they vote.
 
 [00:27:05] Art Bell:  
-You think so? You think it was a message after the election? But I mean, really, you don't think Greenspan liked the way it came out? No, I don't think. Republicans taking power?
+You think so?
+
+[00:27:06] Caller 2:  
+Oh, yeah.
+
+[00:27:06] Art Bell:  
+You think it was a message after the election? But I mean, really, you don't think Greenspan liked the way it came out?
+
+[00:27:12] Caller 2:  
+No, I don't think-
+
+[00:27:13] Art Bell:  
+Republicans taking power?
 
 [00:27:14] Caller 2:  
 Yeah, I don't think so. And I think that was the message that the globalists want to send a message that hey, we're still number one, regardless what you do.
@@ -1878,6 +1890,9 @@ Yes.
 
 [02:51:30] Lawrence M. Krauss:  
 And if that's the case, when the chemistry ceases,
+
+[02:51:33] Art Bell:  
+We cease.
 
 [02:51:34] Lawrence M. Krauss:  
 We cease. Just like when you unplug a computer, just like all the computers that are sitting around me dead right now because I have no power here. And-

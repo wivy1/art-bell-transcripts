@@ -731,10 +731,7 @@ Well, I have an interesting story in my life. Years about I don't know, fifteen,
 Oh boy!
 
 [01:08:00] Caller 11 (Craig):  
-And I remember at the time I was fairly young. I was like eighth grade. I remember my oldest brother,
-
-[01:08:09] Caller 11 (Craig):  
-Who has been diagnosed as a schizophrenic.
+And I remember at the time I was fairly young. I was like eighth grade. I remember my oldest brother, who has been diagnosed as a schizophrenic.
 
 [01:08:12] Art Bell:  
 Yes,

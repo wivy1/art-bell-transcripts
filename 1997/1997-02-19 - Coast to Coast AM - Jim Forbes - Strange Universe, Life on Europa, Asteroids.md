@@ -1263,10 +1263,7 @@ And that it was in Central America or South America, right?
 Off- off the Yucatan Peninsula.
 
 [01:32:08] Jim Forbes:  
-Actually, in the Gulf.
-
-[01:32:09] Jim Forbes:  
-It was in the Atlantic. The theory being that it was- really the timeliness of this couldn't have been any more profound.
+Actually, in the Gulf. It was in the Atlantic. The theory being that it was- really the timeliness of this couldn't have been any more profound.
 
 [01:32:18] Caller 10 (Mike):  
 Yeah.
@@ -3032,16 +3029,19 @@ Well, that too.
 Anyway, I'm glad to hear you're not- Your demise didn't come through, and I've got that same thing you've got. Best thing you just wrap up in a blanket and just stay good and warm and sweat it out.
 
 [02:58:14] Art Bell:  
-Oh, I've been doing that. I tried-
+Oh, I've been doing that. Alter-
 
 [02:58:16] Caller 38 (Mark):  
-That all over again.
+I tried that oil of oregano. It didn't work.
 
-[02:58:16] Art Bell:  
-Alternate. I've been alternating between hot and cold and hot and cold, driving my poor wife nuts. Oh, I hear you.
+[02:58:17] Art Bell:  
+Alternate. I've been alternating between hot and cold and hot and cold, driving my poor wife nuts.
 
-[02:58:24] Art Bell:  
-It's rough.
+[02:58:23] Caller 38 (Mark):  
+Oh, I hear you. It's rough.
+
+[02:58:23] Art Bell:  
+You know, is-
 
 [02:58:25] Caller 38 (Mark):  
 It's rough. Anyway, have a good one.

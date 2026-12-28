@@ -161,10 +161,13 @@ So,
 We have these two figures who are the purifier and Bahana, who are supposed to manifest the day of purification. The well,
 
 [00:25:59] Art Bell:  
-Let me ask you this: You are an observer of society, as I am. If Bahana is the one that will observe,
+Let me ask you this: You are an observer of society, as I am. If Bahana is the one that will observe?
 
 [00:26:09] Robert Morning Sky:  
-Yes,
+Yes.
+
+[00:26:10] Art Bell:  
+Uh-huh.
 
 [00:26:10] Robert Morning Sky:  
 He is the one that's going to come back and make the decision as to whether or not the earth needs to be cleansed or not.

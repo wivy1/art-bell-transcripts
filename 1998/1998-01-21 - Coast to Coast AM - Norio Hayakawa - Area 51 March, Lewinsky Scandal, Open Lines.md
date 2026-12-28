@@ -134,7 +134,7 @@ Satellite photographs of it. Up the street from me every morning at the VFW, the
 Yes, and, Art, never before has a group of people assembled peacefully over there at the restricted area. This will be the first time.
 
 [00:12:03] Art Bell:  
-So you're not going to rush the gate or-
+So you're not going to rush the gate or anything like that?
 
 [00:12:06] Norio Hayakawa:  
 No, no way. We will stop. Everything will take place right at the legal boundary line on Groom Road, and for this reason, we are encouraging all vehicles to be parked off the dirt road. And Lincoln County Sheriff will not allow any vehicle to be parked on the dirt road for the event. But as long as it's peaceful and you know, as long as people enjoy it, and this is only going to take place only from 6 a.m. on the sixth day of this year, and 6 a.m. to 9, around 9:30 a.m. So it's just about the three-hour deal, and because of the temperature later in the daytime.

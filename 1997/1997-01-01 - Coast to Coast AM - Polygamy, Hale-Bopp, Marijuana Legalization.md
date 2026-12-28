@@ -808,13 +808,16 @@ Calling in regards to so many people having more than one wife.
 Yes.
 
 [00:56:09] Caller 14:  
-The reason for that is it was going back as far as the bankers. What happened was there was a lot of people, a lot of men had a whole bunch of wives and everything else, and they were going out and they were buying their houses individually and everything else, and they could afford. What happened was they went out and they sent their wife out, and their wife brought the money back and everything else, and they bought number one house. They sent another wife out, and they had several different families and everything else, and all the houses were completely paid for. Well, the bankers did not like that, so the bankers put a stop to it, and they said you can only have one wife because they.
+The reason for that is it was going back as far as the bankers. What happened was there was a lot of people, a lot of men had a whole bunch of wives and everything else, and they were going out and they were buying their houses individually and everything else, and they could afford. What happened was they went out and they sent their wife out, and their wife brought the money back and everything else, and they bought number one house. They sent another wife out, and they had several different families and everything else, and all the houses were completely paid for. Well, the bankers did not like that, so the bankers put a stop to it, and they said you can only have one wife because they wanted us-
 
 [00:56:47] Art Bell:  
 So you're trying to tell us the bankers are what limit us to one wife?
 
 [00:56:51] Caller 14:  
 Yes, it's in the books.
+
+[00:56:52] Art Bell:  
+That's-
 
 [00:56:53] Caller 14:  
 It is in the books.
@@ -826,10 +829,16 @@ Absolutely horrible.
 Yes, it's in the book.
 
 [00:56:56] Art Bell:  
-What right do the bankers have to break our constitutional rights?
+What right do the bankers have to abridge our-
+
+[00:56:58] Caller 14:  
+They wanted our-
+
+[00:56:59] Art Bell:  
+Our constitutional rights? For-
 
 [00:57:01] Caller 14:  
-They are. They wanted us in debt for the rest of our life, and that's what they did. They put us in slavery, and that is the real truth.
+Hey, Art, they wanted us in debt for the rest of our life, and that's what they did. They put us in slavery, and that is the real truth.
 
 [00:57:11] Art Bell:  
 Yeah. What I don't understand is, how did multiple wives help pay off houses?
@@ -3288,118 +3297,121 @@ Well, I've been married to two American women, and they were both Chupacabras.
 [02:10:54] Art Bell:  
 Thank you for the call, sir, and Chupacabras, huh? Really, though, American women are just not ready for that, and believe me, the American men wouldn't be ready for it either. So, the real reasons are the logical, human reasons, and the crime rate. Wildcard line, you're on the air. Hello.
 
-[02:11:18] Caller 43:  
+[02:11:18] Caller 43 (Dennis):  
 Oh boy, let me get my radio.
 
 [02:11:20] Art Bell:  
 Yes.
 
-[02:11:20] Caller 43:  
+[02:11:20] Caller 43 (Dennis):  
 Oh, I got dialer's cramp here. Redialer's cramp.
 
 [02:11:23] Art Bell:  
 Redialer's cramp. Yeah.
 
-[02:11:24] Caller 43:  
+[02:11:24] Caller 43 (Dennis):  
 My thumb is swollen from that.
 
-[02:11:26] Caller 43:  
-Art's dentist from L.A.
+[02:11:25] Art Bell:  
+Huh!
+
+[02:11:26] Caller 43 (Dennis):  
+Art, it's Dennis from L.A.
 
 [02:11:27] Art Bell:  
 Hi.
 
-[02:11:28] Caller 43:  
+[02:11:28] Caller 43 (Dennis):  
 How are you?
 
 [02:11:29] Art Bell:  
 Fine.
 
-[02:11:29] Caller 43:  
+[02:11:29] Caller 43 (Dennis):  
 Yeah, that's a common question for you, there. Hey, what are we going to do about our government here, Art?
 
 [02:11:36] Art Bell:  
 About our what?
 
-[02:11:37] Caller 43:  
+[02:11:37] Caller 43 (Dennis):  
 Our government. How can they step in and tell us what we want and say that we're?
 
 [02:11:43] Art Bell:  
 I understand the latest statement was that the voters there in California and Arizona were asleep at the switch.
 
-[02:11:49] Caller 43:  
+[02:11:49] Caller 43 (Dennis):  
 Yeah. What is that? How can they? I don't even know. That's very frustrating to me. It's not even the marijuana thing. It has nothing to do with the process.
 
 [02:11:58] Art Bell:  
 Well, isn't it a little presumptuous of those back in Washington to presume they were asleep at switch only when they voted on that one issue?
 
-[02:12:05] Caller 43:  
+[02:12:05] Caller 43 (Dennis):  
 Yeah, exactly. Everything else, it's okay for us to get our votes approved as long as it's okay with them.
 
 [02:12:11] Art Bell:  
 Yeah.
 
-[02:12:12] Caller 43:  
+[02:12:12] Caller 43 (Dennis):  
 And that's what they're saying.
 
 [02:12:13] Art Bell:  
 Well, they're making a big mistake.
 
-[02:12:15] Caller 43:  
+[02:12:15] Caller 43 (Dennis):  
 Oh yeah.
 
 [02:12:16] Art Bell:  
 They really are.
 
-[02:12:16] Caller 43:  
+[02:12:16] Caller 43 (Dennis):  
 Well-
 
 [02:12:17] Art Bell:  
 This time, they're making a big mistake because this time it's not the courts stepping in so much. I mean, they may certainly get involved. This time, it's the federal government stepping in, and there's going to be a lot more resentment. Mark my words.
 
-[02:12:33] Caller 43:  
+[02:12:33] Caller 43 (Dennis):  
 That's right. It's pretty scary because I see in the future that if they think they can get away with it this time, then it's going to keep happening. Has there ever been in history a time when the government or a judge has overturned a people's vote-that you know of?
 
 [02:12:50] Art Bell:  
 Sure.
 
-[02:12:51] Caller 43:  
+[02:12:51] Caller 43 (Dennis):  
 I thought this was the first unprecedented time.
 
 [02:12:56] Art Bell:  
 No, no. California. Well, let's see. I believe Colorado passed a constitutional amendment that got overturned by the courts. I believe California recently passed a measure with respect to illegal immigrants that got put on hold by the courts. No, it's not the first time, but usually it's the courts, not the federal government and their drug czar warlord people.
 
-[02:13:28] Caller 43:  
+[02:13:28] Caller 43 (Dennis):  
 It seems to me that this isn't a free country like it's supposed to be.
 
 [02:13:31] Art Bell:  
 Yeah.
 
-[02:13:32] Caller 43:  
+[02:13:32] Caller 43 (Dennis):  
 By any means.
 
 [02:13:33] Art Bell:  
 Yeah. Yeah.
 
-[02:13:33] Caller 43:  
+[02:13:33] Caller 43 (Dennis):  
 Did you get my email from the other night?
 
 [02:13:37] Art Bell:  
 I don't know, sir. Now-
 
-[02:13:39] Caller 43:  
+[02:13:39] Caller 43 (Dennis):  
 You probably did.
 
 [02:13:39] Art Bell:  
 Get a lot of email here, so I don't know.
 
-[02:13:41] Caller 43:  
+[02:13:41] Caller 43 (Dennis):  
 It wasn't significant there, so.
 
 [02:13:42] Art Bell:  
 All right. Well, thank you.
 
-[02:13:44] Caller 43:  
+[02:13:44] Caller 43 (Dennis):  
 Thank you, Art.
 
 [02:13:44] Art Bell:  

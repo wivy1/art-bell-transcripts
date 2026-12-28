@@ -353,10 +353,16 @@ Hairy?
 Very, very muscular, like a big basketball player.
 
 [00:19:09] Art Bell:  
-Okay, but I'm asking, is he was he hairy?
+Okay, but I'm asking, is he- was he hairy? I mean, was he-
 
 [00:19:11] Stan Johnson:  
-I mean, was he? Yes, he had hair about 4 inches long all over his body. Well, not completely all over his face.
+Hairy, yes. He had hair about 4 inches long all over his body.
+
+[00:19:15] Art Bell:  
+4 inches?
+
+[00:19:15] Stan Johnson:  
+And not completely all over his face.
 
 [00:19:19] Art Bell:  
 Now, Stan, if I came face to face with a creature like that, it'd scare the hell out of me. I'd go running the other way.
@@ -1683,13 +1689,13 @@ How did you live through it, fright wise? In other words, why didn't you have a 
 Why should I? I wasn't afraid of them. I haven't never been afraid of them. I didn't have a heart attack. Another man did.
 
 [01:10:22] Art Bell:  
-All right, I understand that, but why were you not afraid? It would be a normal human. Because
+All right, I understand that, but why were you not afraid? It would be a normal human-
 
 [01:10:26] Stan Johnson:  
-I don't know. I expected it. Seemed like I seen a. I mean,
+Because I don't know. I expected it. Seemed like I seen a- I mean, seemed like it happened every day to me. I mean, it was just another thing. It wasn't no more me to walk up to them than it was another man up there, another person in the woods.
 
-[01:10:41] Art Bell:  
-Listen, we're going to move on and do an hour of open line talk. I'm going to give you an opportunity, though, to plug your book. It's called Bigfoot Memoirs: My Life with Sasquatch. Where do people? Wildflower Press, right?
+[01:10:40] Art Bell:  
+All right, Stan, listen, we're going to move on and do an hour of open line talk. I'm going to give you an opportunity, though, to plug your book. It's called Bigfoot Memoirs: My Life with Sasquatch. Where do people? Wildflower Press, right?
 
 [01:10:52] Stan Johnson:  
 Well, yeah, they order from me.

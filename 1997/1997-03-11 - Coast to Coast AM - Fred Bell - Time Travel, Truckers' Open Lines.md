@@ -1275,10 +1275,13 @@ Yeah, I knew Timmy. Yeah, he was used to live here in Laguna. Yeah, I didn't kno
 All right, east of the Rockies, you're on the air with Dr. Bell. Good morning.
 
 [01:08:55] Caller 3 (Chris):  
-Hello. Hello.
+Hello?
 
-[01:08:57] Caller 3 (Chris):  
-Hi, this is Chris from Chicago.
+[01:08:56] Art Bell:  
+Hello.
+
+[01:08:56] Caller 3 (Chris):  
+Hello. Hi, this is Chris from Chicago.
 
 [01:08:59] Art Bell:  
 Yes, Chris.
@@ -2069,13 +2072,14 @@ So you may want to contact your friend at Strange Universe.
 [01:48:18] Art Bell:  
 All right.
 
+[01:48:19] Caller 10:  
 And see what their results were.
 
 [01:48:20] Art Bell:  
-I will. They're going
+I will.
 
 [01:48:21] Caller 10:  
-Through some their own independent testing on it, since the government's going to cover it.
+They're going to do some- their own independent testing on it, since the government's going to cover it.
 
 [01:48:25] Art Bell:  
 Boy, I'll tell you, Strange Universe and this program-we sure do go down similar paths.
@@ -2129,7 +2133,13 @@ It says "Comets a Whopper" on the front.
 Good. Oh, great! Thank you. Finally, it's about time. Would you like to come to Alaska with us? We are going to Alaska. Ramona will be there. I will be there. We will have meetings. We will allow you to take photographs. We will take photographs with you. But most of all, the trip, folks, the trip. Oh, the trip! Alaska, you've got to see it. August twenty-third, and you cannot wait. We are trying. See, we're going on a brand new ship, the Dawn Princess, brand new. Boy, are they fun! Wait till you see this ship. We begin in Vancouver, B.C., British Columbia, which is a beautiful city. There we board this brand new ship and sail toward Alaska, through the famed Inside Passage to Ketchikan, then Juneau, the capital of Alaska, which can only be accessed by water or air, and then Skagway. Then we sail right up to the face of the towering ice fields in Glacier Bay National Park. Talk about photo ops! And in majestic College Fiord, this is a trip, folks, that will be with you all your life. There is not money better spent than on travel, then it doesn't stop there. When we get to Seward, Alaska, we go into Anchorage, board the Princess Cruises luxurious ultra dome rail cars, and go to the famed Denali National Park, and then on by rail to Fairbanks, Alaska. In other words, you're going to see what the tourists see, and then a lot more. You're going to see the real Alaska. This is, believe me, this is God's country. Come with us, won't you, please? You've got to make your decision very quickly. Today is the 12th. On the 15th, the price is going to go up, unless we can talk Princess Cruise Lines into keeping it down. But there is, at this moment, no guarantee of that. So, call, do it. East of the Rockies, call 1-800-633-2732. That's 1-800-633-2732. Or west of the Rockies, 1-800-848-7120. That's 1-800-848-7120. Come on along, we're going to have a blast. East of the Rockies, you're on the air, hi.
 
 [01:57:01] Caller 12 (J.J.):  
-Hi, Art. Hello. This is JJ from Austin.
+Hi, Art.
+
+[01:57:02] Art Bell:  
+Hello.
+
+[01:57:03] Caller 12 (J.J.):  
+This is JJ from Austin.
 
 [01:57:05] Art Bell:  
 Yes, sir.
@@ -2759,7 +2769,10 @@ Pamela.
 Yeah. I mean, you wasted your time with that lady. You know, you know, you know, you know damn well that's not true. You know.
 
 [02:21:38] Art Bell:  
-How do you know it's not true? Is it an alien lizard?
+How do you know it's not true?
+
+[02:21:41] Caller 18:  
+Is it an alien lizard?
 
 [02:21:43] Art Bell:  
 That's what she said.
@@ -3386,7 +3399,10 @@ And yeah, I've never listened to the trucking shows. And I like your programs, l
 On the Kramer case. Well. well, the update was that Philip Taylor Kramer is dead, and the rest of the information is going to the police in Ventura County. And when that part of it is resolved, believe me, we'll get the update on the air. West of the Rockies, you're on the air. Hi.
 
 [02:39:14] Caller 37 (Steve):  
-Hello. Hello.
+Hello?
+
+[02:39:15] Art Bell:  
+Hello.
 
 [02:39:16] Caller 37 (Steve):  
 Hi, this is Steve. I'm calling from Los Angeles.

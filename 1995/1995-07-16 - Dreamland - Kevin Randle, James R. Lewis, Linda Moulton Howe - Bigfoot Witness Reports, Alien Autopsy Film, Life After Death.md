@@ -1273,7 +1273,13 @@ Or a Holocaust robe, as you said, or whatever. Right. Right. All right. All righ
 I am calling from Liberal, Kansas.
 
 [01:29:08] Art Bell:  
-Liberal, Kansas. Yes, indeed.
+Liberal, Kansas.
+
+[01:29:09] Caller 8 (Dorothy):  
+Land of Oz.
+
+[01:29:10] Art Bell:  
+Yes, indeed.
 
 [01:29:10] Caller 8 (Dorothy):  
 This is Dorothy.

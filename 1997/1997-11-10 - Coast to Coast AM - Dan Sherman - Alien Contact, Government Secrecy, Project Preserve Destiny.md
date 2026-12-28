@@ -275,7 +275,13 @@ Something like that, yeah. '60, '61.
 Okay. Does your mother- Is your mother still alive, Dan?
 
 [00:23:11] Dan Sherman:  
-Yes, I knew that question was coming. That question always comes around. Yes, she is actually, and I know the next question is: Have you discussed this with you? Right. Her.
+Yes, I knew that question was coming. That question always comes around. Yes, she is actually, and I know the next question is: Have you discussed this with you-
+
+[00:23:20] Art Bell:  
+Right.
+
+[00:23:20] Dan Sherman:  
+Her?
 
 [00:23:21] Art Bell:  
 That's correct.

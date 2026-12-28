@@ -530,10 +530,10 @@ Question for you, Art. If Colin Powell doesn't have a problem with Clinton being
 I have, well, I don't. He can say whatever he wants. I mean, I guess Colin Powell would have his opinion, and I would have mine. Mr. Clinton is the consummate politician. He is the best campaigner I've ever seen, and that's about as far as I can go in finding any praise.
 
 [00:51:35] Caller 8:  
-Yeah, I mean, he was the guy is the Commander in Chief. So if you were in there, I mean, you just don't like
+Yeah, I mean, he was the guy is the Commander in Chief. So if you were in there, I mean, you just don't like him because-
 
 [00:51:45] Art Bell:  
-Was in there, I would follow his orders. I would have no choice, sir. I would follow his orders. When you're in the military, and I joined the Air Force, I followed orders, and that's what you do when you join. So that's the answer to your question. But I'm not in the military right now. I'm doing a talk show, and I have an opinion, and I don't like Bill Clinton.
+If I was in there, I would follow his orders. I would have no choice, sir. I would follow his orders. When you're in the military, and I joined the Air Force, I followed orders, and that's what you do when you join. So that's the answer to your question. But I'm not in the military right now. I'm doing a talk show, and I have an opinion, and I don't like Bill Clinton.
 
 [00:52:04] Caller 8:  
 Well, there's some things that I voted for him. I'd rather vote for him than Bush, but some now I don't regret it, but sometimes I guess sometimes I do. I mean, the guy there's a lot of flaws, but-

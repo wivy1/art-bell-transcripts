@@ -116,16 +116,22 @@ I see. But here's one weird thing though. I went home on vacation for my sister'
 Yeah.
 
 [00:12:56] Caller 1:  
-And back in Cape Breton. And I've flown probably 40 times my life. I love it. And for some strange reason, I had an awful fear of flying, and I let it be known down home. And I also had a fear of the number 11. This was in August. And now after that happened, I had people calling me from all over the country who were home for that wedding, saying I predicted that.
+And back in Cape Breton.
+
+[00:12:57] Art Bell:  
+Hmm.
+
+[00:12:58] Caller 1:  
+And I've flown probably 40 times my life. I love it. And for some strange reason, I had an awful fear of flying, and I let it be known down home. And I also had a fear of the number 11. This was in August. And now after that happened, I had people calling me from all over the country who were home for that wedding, saying I predicted that.
 
 [00:13:21] Art Bell:  
 Well, would you have been on that plane?
 
 [00:13:24] Caller 1:  
-I had an awful fear of flying. No, no, no. Would you go back home? No, no.
+I had an awful fear of flying. And I got on my flight to go back home.
 
-[00:13:28] Art Bell:  
-Would you have been on that specific plane?
+[00:13:26] Art Bell:  
+No, no, no. Would you- No, no, no, no, no. Would you be- Would you be on- Would you have been on that specific plane?
 
 [00:13:30] Caller 1:  
 No, no, no, no, no.
@@ -134,13 +140,13 @@ No, no, no, no, no.
 Well, then I'm not sure that it exactly counts.
 
 [00:13:35] Caller 1:  
-Yeah, but I.
+Yeah, but I-
 
 [00:13:37] Art Bell:  
-I mean, your plane would have been
+I mean, your plane would have been cool.
 
 [00:13:38] Caller 1:  
-Cool. People are perceiving that, I suppose.
+People are perceiving that, I suppose.
 
 [00:13:42] Art Bell:  
 Yeah, yeah. I mean, your plane would have been all right. I mean, if you had been booked on that flight, and I think this is the key. You know, people say these things all the time. Oh, I was afraid of flying. If you had actually been booked on that specific flight, and you had been so freaked out, you had canceled your, you know, your flight, for whatever reason, and stayed home, then I'd be having some deep thought about it. But just based on what you told me. Wildcard line, you're on the air. Hello.

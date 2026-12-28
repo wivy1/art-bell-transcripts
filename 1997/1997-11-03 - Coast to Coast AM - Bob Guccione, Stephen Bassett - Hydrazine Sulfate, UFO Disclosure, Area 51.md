@@ -599,8 +599,14 @@ In other words, Congressman so-and-so's reelection committee receives a check, a
 [01:12:32] Stephen Bassett:  
 No, no, the UFO community has never had money.
 
-[01:12:35] Art Bell:  
-So then, what do you do without the money? What do you do?
+[01:12:36] Art Bell:  
+So then-
+
+[01:12:36] Stephen Bassett:  
+And I want to talk about that a little later in the show, but-
+
+[01:12:38] Art Bell:  
+Fine. So then, what do you do without the money? What do you do?
 
 [01:12:40] Stephen Bassett:  
 You know, it's funny, Art, but there is an advantage to not having to deal with money. An advantage to working pro bono, which is something that Jonathan Turley is doing on the Area 51 case. There is advantage with not having to worry about money issues with respect to people you're going to be talking to, or in any way having to give money to a party. It frees you up. And this issue is a moral, an ethical, and political issue of fundamental importance. And once you get beyond the laugh curtain, or beyond what we call the first line of defenses, nobody who is intelligent, reasonably ethical, fails to see that. And so it would almost be improper. Even if say we had a couple of million dollars, say we had $10 million handed to us on a silver platter, it would almost be unethical, in my opinion, to take a couple bunch of that money and give it to a political party, because you wanted them to help you pursue this issue in some formal way, because this issue affects every living person on this planet. But that's how it transcends all parties.

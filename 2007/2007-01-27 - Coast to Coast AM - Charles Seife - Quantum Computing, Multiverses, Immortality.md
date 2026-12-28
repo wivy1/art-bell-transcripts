@@ -122,10 +122,13 @@ Oh, Art, so I'm so excited to talk with you. I've been trying for years. My boyf
 Oh well, thank you.
 
 [00:26:22] Caller 3 (Carol):  
-And we both know, met Shorty in Vista, California, which is about 50 miles north from us, who is a ham radio operator. He said he.
+And we both know, met Shorty in Vista, California, which is about 50 miles north from us, who is a ham radio operator. He said he knows you.
 
 [00:26:31] Art Bell:  
 You know Shorty?
+
+[00:26:32] Caller 3 (Carol):  
+Yes.
 
 [00:26:32] Art Bell:  
 You know Shorty?
@@ -785,7 +788,7 @@ That's a really interesting idea, and in fact, some researchers actually think t
 Well, if you go into a mental institution, Charles, there are people seeing things, talking to people, and hearing voices that the rest of us don't hear. Now, I don't have a lot of exposure to that, but I do have a lot of exposure. You know, I'm a cat guy. I have cats. Three of them. Cats clearly see things that we don't. Now, maybe they're making them up in their little brains, but I can assure you, they're seeing or they think they're seeing things that we do not see. Now, maybe their brains are operating. A lot of people talk about when they talk about multiple universes, Charles. They talk about vibrational levels. Does that mean anything to you?
 
 [01:24:55] Charles Seife:  
-Vibrational levels is you do have vibrational levels in
+Vibrational levels is- you do have vibrational levels in quantum theory.
 
 [01:25:01] Art Bell:  
 String theory.

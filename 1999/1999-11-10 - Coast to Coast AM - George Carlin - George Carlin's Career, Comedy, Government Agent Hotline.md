@@ -3243,11 +3243,23 @@ Really?
 [03:30:56] Caller 18:  
 Mm-hmm.
 
+[03:30:57] Art Bell:  
+He- Paul Simon-
+
+[03:30:58] Caller 18:  
+He was saying it himself.
+
 [03:30:58] Art Bell:  
-Paul Simon actually said that.
+Paul Simon actually said that?
 
 [03:31:00] Caller 18:  
-He said that himself, yeah. And that's where he got the idea for the song. Of course, you know it got more complicated afterwards, but just began with it was inspired by a Chinese menu.
+He said that himself, yeah.
+
+[03:31:02] Art Bell:  
+Hmm.
+
+[03:31:03] Caller 18:  
+And that's where he got the idea for the song. Of course, you know it got more complicated afterwards, but just began with it was inspired by a Chinese menu.
 
 [03:31:12] Art Bell:  
 Well, you know what I thought it was.

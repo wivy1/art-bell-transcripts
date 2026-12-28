@@ -979,7 +979,13 @@ Is that accurate?
 Right. Yes. Involving galactic core explosions affecting the Earth.
 
 [01:46:16] Art Bell:  
-There are a number of Israeli scientists right now that believe that the dinosaurs were not, as traditionally thought, killed off by the K-T event, something big smashing into the Earth, but rather were irradiated to death, virtually irradiated to death. Would you agree with that possibility?
+There are a number of Israeli scientists right now that believe that the dinosaurs were not, as traditionally thought, killed off by the K-T event, something big smashing into the Earth, but rather were irradiated to death, virtually irradiated to death.
+
+[01:46:36] Paul LaViolette:  
+Hmm.
+
+[01:46:37] Art Bell:  
+Would you agree with that possibility?
 
 [01:46:42] Paul LaViolette:  
 Well, okay. They're talking about a close-by supernova. I think that supernovas they do happen, but the chances of a close supernova are very slim. The closer the star is to you, the probability of it exploding in are much, much lower. I mean, we see supernova going on in our galaxy, but there's 100 - what is it? - 200 billion stars there. So the chances of one going off close enough to fry the dinosaurs, you're talking about maybe once every 500 million years. Maybe something like that could happen. But what I see as more likely causes, much more frequent of that, is the galactic core explosions. These we see going on in other galactic cores.

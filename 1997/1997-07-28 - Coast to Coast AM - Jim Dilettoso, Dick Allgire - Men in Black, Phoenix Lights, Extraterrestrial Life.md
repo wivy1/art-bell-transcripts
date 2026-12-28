@@ -1364,13 +1364,25 @@ Yeah.
 That can say just about anything.
 
 [01:20:06] Art Bell:  
-Already, I'm beginning to doubt. You ready? I'm listening. Okay. Ready?
+Already, I'm beginning to doubt.
 
-[01:20:13] Caller 26:  
-Okay. Okay. Say hi, Art Bell. Say it. Hang on, one second, okay.
+[01:20:08] Caller 26:  
+You ready?
+
+[01:20:11] Art Bell:  
+I'm listening.
+
+[01:20:11] Caller 26:  
+Okay, ready? Okay. Okay. Say hi, Art Bell. Say it. Hang on, one second, okay.
 
 [01:20:21] Art Bell:  
-I know. Okay. It's not. It's never easy.
+I know.
+
+[01:20:22] Caller 26:  
+Okay.
+
+[01:20:22] Art Bell:  
+It's not. It's never easy.
 
 [01:20:26] Caller 26:  
 Say it. Say it. What? Say it. She's not going to say it.

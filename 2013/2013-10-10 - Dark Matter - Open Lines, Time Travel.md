@@ -1493,9 +1493,6 @@ Well, I you know a lot of hams are somewhat. Tend to get somewhat upset with CBe
 [01:40:56] Art Bell:  
 You're on the air. This is Dark Matter. Hi.
 
-[01:40:58] Art Bell:  
-Hi.
-
 [01:40:59] Caller 30 (Florida Jim):  
 Art. How you doing?
 

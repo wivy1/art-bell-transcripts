@@ -822,7 +822,19 @@ Oh, that was where I was kind of leading. Eventually, my personality when I was 
 Oh.
 
 [01:10:51] Caller 2 (Todd):  
-I this is kind of more difficult to talk about. I thought I would start picking up books that I wouldn't normally pick up, watching movies I wouldn't normally watch. I started drinking a lot more in the house than I normally would, and I know JT in his past had that habit, and lots of different things. It was almost as if I was kind of taking on his personality. And I don't know if this means anything. I'm not an expert by any means, but it was almost like there was residual life or energy from him, some kind of in the furniture, in the walls, in the artwork, in the books, in everything that almost kind of rubbed off on you. I don't know if that makes any sense, but that was kind of how it felt. And one night in particular, I-
+I this is kind of more difficult to talk about. I thought I would start picking up books that I wouldn't normally pick up, watching movies I wouldn't normally watch. I started drinking a lot more in the house than I normally would, and I know JT in his past had that habit, and lots of different things. It was almost as if I was kind of taking on his personality. And I don't know if this means anything. I'm not an expert by any means, but it was almost like there was residual life or energy from him, some kind of in the furniture, in the walls, in the artwork, in the books, in everything that almost kind of rubbed off on you. I don't know if that makes any sense, but
+
+[01:11:37] Art Bell:  
+Sure.
+
+[01:11:37] Caller 2 (Todd):  
+that was kind of-
+
+[01:11:37] Art Bell:  
+Sure does.
+
+[01:11:38] Caller 2 (Todd):  
+that was kind of how it felt. And one night in particular, I-
 
 [01:11:42] Art Bell:  
 I wonder if you're kind of an empath of some sort. That would be somebody who is able to feel what others are feeling. That imprint is on them, and they essentially start to become that and start to feel the pain, if not more, from that person or entity in this case.
@@ -2136,10 +2148,7 @@ I don't know what to say about you, that's a scary one. All right, I appreciate 
 Thanks.
 
 [02:22:37] Art Bell:  
-Thank you very much. Take care. First-time caller line, you're on the air on Ghost to Ghost AM.
-
-[02:22:43] Caller 16:  
-Hello.
+Thank you very much. Take care. First-time caller line, you're on the air on Ghost to Ghost AM. Hello.
 
 [02:22:44] Caller 16:  
 Good morning.

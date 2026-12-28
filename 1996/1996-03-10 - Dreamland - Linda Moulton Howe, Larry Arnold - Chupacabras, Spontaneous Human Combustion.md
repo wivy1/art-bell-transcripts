@@ -121,10 +121,10 @@ All right, I keep trying.
 All right, Linda. Thank you.
 
 [00:16:08] Linda Moulton Howe:  
-Thank you,
+Thank you, Art.
 
 [00:16:09] Art Bell:  
-Larry. Right, big bat, three-foot bat. We have little bats out here, and they fly around sometimes at sunset. And I go out and have fun throwing rocks at them, which never hit them because they always sense it and dart away. But they're fun to throw rocks at. Maybe I should reconsider if one of their larger family members makes it up this far. One night, someone sitting in front of the television is in the easy chair. The next morning, he or she, nothing but a pile of ash and a sweet smell, a shrunken head, perhaps an intact leg with a foot still in the shoe. I've got that photograph here. The chair has a burnt hole in it. Maybe the phone on a nearby table slightly melted, but no evidence of an ordinary fire. It takes an incredible amount of heat to shrink a skull, thousands of degrees, literally. Yet the living room around it remains untouched. The above description reads kind of like plot for the Twilight Zone, but in fact it is true. It is happening to unsuspecting people all over the world. In Ablaze: The Mysterious Fires of Spontaneous Human Combustion. Larry Arnold, America's foremost expert-that's right-on spontaneous human combustion or SHC-investigates hundreds of cases, both famous and obscure. Twenty years of research has gone into this book. Interviews with survivors, yes, some firemen, coroners, morticians, as well as chemists, physicists, and biologists. Arnold explores the effects on the fragile human body of television radiation, alcohol, and smoking, inactivity and anger, all of which can, under the right circumstances, cause people to burn to ashes in 30 minutes or less. That is what's coming up.
+Right, big bat, three-foot bat. We have little bats out here, and they fly around sometimes at sunset. And I go out and have fun throwing rocks at them, which never hit them because they always sense it and dart away. But they're fun to throw rocks at. Maybe I should reconsider if one of their larger family members makes it up this far. One night, someone sitting in front of the television is in the easy chair. The next morning, he or she, nothing but a pile of ash and a sweet smell, a shrunken head, perhaps an intact leg with a foot still in the shoe. I've got that photograph here. The chair has a burnt hole in it. Maybe the phone on a nearby table slightly melted, but no evidence of an ordinary fire. It takes an incredible amount of heat to shrink a skull, thousands of degrees, literally. Yet the living room around it remains untouched. The above description reads kind of like plot for the Twilight Zone, but in fact it is true. It is happening to unsuspecting people all over the world. In Ablaze: The Mysterious Fires of Spontaneous Human Combustion. Larry Arnold, America's foremost expert-that's right-on spontaneous human combustion or SHC-investigates hundreds of cases, both famous and obscure. Twenty years of research has gone into this book. Interviews with survivors, yes, some firemen, coroners, morticians, as well as chemists, physicists, and biologists. Arnold explores the effects on the fragile human body of television radiation, alcohol, and smoking, inactivity and anger, all of which can, under the right circumstances, cause people to burn to ashes in 30 minutes or less. That is what's coming up.
 
 Coming next, Larry Arnold, author of Ablaze: The Mysterious Fires of Spontaneous Human Combustion. I know I think I've been close. All right, we will break here and be back with Larry. Stay right where you are. This is Dreamland.
 
@@ -311,8 +311,11 @@ Well, how does science, how do medical doctors and coroners and people like that
 [00:36:25] Larry Arnold:  
 In general, they treat it with disbelief.
 
-[00:36:28] Larry Arnold:  
-Huh. Officially, they will write these deaths off, as in the case of Doctor Bentley, his death. Keep in mind the fire scene that we just described to you and your listeners, and the photograph that you're showing on your new technology.
+[00:36:28] Art Bell:  
+Uh-huh.
+
+[00:36:29] Larry Arnold:  
+Officially, they will write these deaths off, as in the case of Doctor Bentley, his death. Keep in mind the fire scene that we just described to you and your listeners, and the photograph that you're showing on your new technology.
 
 [00:36:39] Art Bell:  
 Huh.

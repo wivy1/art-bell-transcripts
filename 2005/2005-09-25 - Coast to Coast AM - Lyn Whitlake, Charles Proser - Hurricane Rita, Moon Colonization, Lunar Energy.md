@@ -482,10 +482,7 @@ According to this, these scientists, you know, we can ameliorate things. Everyth
 Right.
 
 [00:46:41] Charles Proser:  
-Right now we're using 12 terawatts of power a year. They're projecting that we'll need 30.
-
-[00:46:49] Art Bell:  
-Now the problem is, you know, in our developed nations.
+Right now we're using 12 terawatts of power a year. They're projecting that we'll need 30. Now the problem is, you know, in our developed nations-
 
 [00:46:53] Art Bell:  
 Wow, let's actually consider that for just a moment.
@@ -509,10 +506,10 @@ Yeah, 12 right now.
 12 terawatts, and in 50 years we're going to need - did you say 30?
 
 [00:47:11] Charles Proser:  
-30\. That's the projection, and that's because of -
+30\. That's the projection, and that's because-
 
 [00:47:16] Art Bell:  
-People, more people.
+Of people, more people.
 
 [00:47:17] Charles Proser:  
 More, not only more people, but more people wanting to have our lifestyle.
@@ -520,8 +517,11 @@ More, not only more people, but more people wanting to have our lifestyle.
 [00:47:22] Art Bell:  
 Which is rampant around the world right now.
 
+[00:47:25] Charles Proser:  
+Right.
+
 [00:47:25] Art Bell:  
-Right. China may be leading the world in a race toward trying to get what we have.
+China may be leading the world in a race toward trying to get what we have.
 
 [00:47:30] Charles Proser:  
 Well, let me just give you one statistic: is our cars are we're adding our cars at 1 to 2% a year. China's adding at 85%.
@@ -1672,11 +1672,17 @@ Yeah, me too. But if you look at the populations, it doesn't seem sustainable no
 [02:12:59] Art Bell:  
 Sure.
 
-[02:13:00] Art Bell:  
-So ultimately, people around the world want the same things that we have.
+[02:13:00] Charles Proser:  
+So, and that's us.
+
+[02:13:01] Art Bell:  
+Ultimately, people around the world want the same things that we have.
+
+[02:13:05] Charles Proser:  
+Right.
 
 [02:13:05] Art Bell:  
-Right. That's all there is to it, and they're rapidly getting there. And when they do, there are going to be certain consequences. All right, let's continue west of the Rockies. You're on the air with Chip Proser.
+That's all there is to it, and they're rapidly getting there. And when they do, there are going to be certain consequences. All right, let's continue west of the Rockies. You're on the air with Chip Proser.
 
 [02:13:15] Caller 12:  
 Hi, Art. Hi, Chip. I want to say first off, Art, I love your show. I've listened for years, and I think you're doing a great service for the whole planet. I'm serious, Chip. I think you have a great idea. I'd like to take it one step further and combine what you're doing now with what Art has done in the past. I participated in your consciousness experiment a while back. I thought it was a great step. Let's bring that into the real world, to the here and now, and say, let's collectively, as the listeners of this great show, all around the world, let's put together the efforts of this and make it a reality. Chip, I challenge you: put together a small corporation, just a corporate entity, and make an initial public offering available. And I am sure that you will be amazed at the number of people that will step forward.
@@ -1748,10 +1754,7 @@ But even so, you're saying human beings have enough arm power to put wings on wh
 Well, we do it with hang gliders right now.
 
 [02:16:52] Art Bell:  
-We glide. We don't fly.
-
-[02:16:54] Charles Proser:  
-There's a big difference.
+We glide. We don't fly. There's a big difference.
 
 [02:16:55] Charles Proser:  
 Yeah, but you know, imagine that all you have to lift is one-sixth of your body weight. You know, so that'll be a sport on the moon, people believe. Flying, Olympic flying.

@@ -996,13 +996,13 @@ Well, it would warp gravity in a highly unorthodox way. Like if you, but it woul
 Are you suggesting to me that dark matter would be, would create a stable portal, theoretically, a stable portal in which to go forward or to go back in time?
 
 [01:41:56] Michio Kaku:  
-Negative matter, right? Yeah, dark matter. We think is ordinary matter
+Yeah, negative matter. Right, yeah. Dark matter we think is ordinary matter, some exotic form.
 
 [01:41:59] Art Bell:  
-In negative matter. Negative matter would allow this portal near its presence to go forward or reverse.
+No, negative matter. Negative matter would allow this portal near its presence to go forward or reverse in time?
 
 [01:42:06] Michio Kaku:  
-And that's right. The group at Caltech were experimenting in their minds, of course, with theory, saying that if I had a little bit of negative energy,
+That's right. The group at Caltech were experimenting in their minds, of course, with theory, saying that if I had a little bit of negative energy,
 
 [01:42:17] Art Bell:  
 Yes,

@@ -2109,7 +2109,13 @@ Thank you. Have a great trip.
 Right. Take care. Wildcard line, you're on the air. Good morning.
 
 [02:47:25] Caller 14 (Edna):  
-Yeah, Art. Yes. Oh, this is Edna from Florida.
+Yeah, Art?
+
+[02:47:26] Art Bell:  
+Yes.
+
+[02:47:26] Caller 14 (Edna):  
+Oh, this is Edna from Florida.
 
 [02:47:28] Art Bell:  
 Hello, Edna from Florida. How are you doing?
@@ -2130,7 +2136,19 @@ And doing quite well and recovering. He has a clot left to deal with, but the bl
 Oh, thank you. Thank God. That's good news. Now I can go to sleep.
 
 [02:48:01] Art Bell:  
-The next trick is trying to keep him in the hospital because he's a restless soul who wants to escape. And I told him earlier today, I'll never talk to him again if he doesn't stay there long enough to. And Dannion, if you're listening, I mean that.
+The next trick is trying to keep him in the hospital because he's a restless soul-
+
+[02:48:05] Caller 14 (Edna):  
+Yeah.
+
+[02:48:06] Art Bell:  
+Who wants to escape. And I told him earlier today-
+
+[02:48:09] Caller 14 (Edna):  
+Yeah.
+
+[02:48:09] Art Bell:  
+I'll never talk to him again if he doesn't stay there long enough to. And Dannion, if you're listening, I mean that.
 
 [02:48:17] Caller 14 (Edna):  
 Yeah, Dannion, we love you. Okay, Art. Thanks very much. Have a nice evening.

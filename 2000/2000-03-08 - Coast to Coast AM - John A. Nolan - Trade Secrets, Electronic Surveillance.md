@@ -461,10 +461,10 @@ Same thing as the rest of us.
 We're all going to die then.
 
 [00:35:10] Art Bell:  
-I don't think I said
+No, I don't think I said that.
 
-[00:35:16] Caller 6 (Bill):  
-Just kind of weird. I have a story to tell you about my cat, though.
+[00:35:15] Caller 6 (Bill):  
+Hmm. That's just kind of weird. I have a story to tell you about my cat, though.
 
 [00:35:22] Art Bell:  
 Well, I was waiting for your cat story. It's got to be fast, though, because I don't have a lot of time.
@@ -876,10 +876,10 @@ Then try and imagine what the government itself has,
 Sure,
 
 [00:55:20] Art Bell:  
-In terms of ability to gather information about. Oh, absolutely.
+In terms of ability to gather information about a single individual.
 
-[00:55:24] John A. Nolan:  
-You know there are lots of constraints placed on government agencies, and so that's one of the other things that you kind of need to walk the fine line about when you're trying to assess the level of problems in a person's privacy on a personal privacy level. That is to say, which bureaucrats are willing to actually break all of the laws that were put into place by the Congress in order to monitor and provide oversight of the intelligence community during the 1970s. Who is really willing to go to jail for violating?
+[00:55:22] John A. Nolan:  
+Oh, absolutely. You know there are lots of constraints placed on government agencies, and so that's one of the other things that you kind of need to walk the fine line about when you're trying to assess the level of problems in a person's privacy on a personal privacy level. That is to say, which bureaucrats are willing to actually break all of the laws that were put into place by the Congress in order to monitor and provide oversight of the intelligence community during the 1970s. Who is really willing to go to jail for violating?
 
 [00:56:07] Art Bell:  
 But technically, these you know, unless you were talking about echelon actually spying on Americans as a regular practice,

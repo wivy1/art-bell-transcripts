@@ -1621,11 +1621,11 @@ Okay. What? What did you call them? Because they were absolutely correct in ever
 [01:53:55] Art Bell:  
 All right. What did you call them again, please, Thunder?
 
-[01:53:57] Art Bell:  
-No, no.
+[01:53:57] Caller 2 (Karen):  
+I-
 
-[01:53:58] Art Bell:  
-Hold on, ma'am.
+[01:53:57] Art Bell:  
+No, no. Hold on, ma'am.
 
 [01:53:58] Thunder Strikes:  
 We call them Tunkashila. That's- it's an Indian word for all my relations, the spiritual beings.

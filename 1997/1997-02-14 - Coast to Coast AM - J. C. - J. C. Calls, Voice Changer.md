@@ -238,11 +238,8 @@ Let her speak. Give me that, J. C. Let her speak.
 [00:07:27] Caller 1 (Cynthia):  
 All right, sir. I consider you to be an embarrassment to Christianity, and the reason why I say that is because as Christians we are to follow Christ, and Christ never went around slamming people, tossing them into the ground, burning, telling them they were going to burn in hell. He never ever said that.
 
-[00:07:46] Caller 1 (Cynthia):  
-Well, that should be enough.
-
-[00:07:47] J. C.:  
-In fact, we did not Christ say that to his apostles at one time.
+[00:07:46] J. C.:  
+Well, that should be enough. In fact, did not Christ say that to his apostles at one time?
 
 [00:07:51] Caller 1 (Cynthia):  
 Christ went around; he had great respect for people.
@@ -321,19 +318,16 @@ No, you're the one who has the problem. You're so warped mentally. I don't think
 I am not warped mentally. Now I am on the level with the norm. You might be on the level with the new age and rock and roll generation, but you're Dustin. You're nothing but...
 
 [00:09:44] Art Bell:  
-...minute! Wait a minute! Wait a minute! What is the matter? Hold it, everybody! Hold it! Hold it!
+...minute! Wait a minute! Wait a minute! What is the matter? Hold it, everybody! Hold it! Hold it! What is the matter with rock and roll?
 
-[00:09:49] Caller 2 (Charlie):  
-What is the matter with rock and roll? Not a damn thing.
+[00:09:51] Caller 2 (Charlie):  
+Not a damn thing.
 
 [00:09:53] J. C.:  
-Of course, I know.
+Of course- No, let me speak. Can I have a word edgewise here?
 
-[00:09:54] J. C.:  
-Let me see. Can I have a word?
-
-[00:09:55] Caller 2 (Charlie):  
-Why here? Elvis Presley, all the power to him in the world.
+[00:09:54] Caller 2 (Charlie):  
+Little Richard, Fats Domino, Elvis Presley, all the power to him in the world.
 
 [00:09:58] J. C.:  
 What you said? There's the power of the world that you're saying is in rock and roll. In fact, in rock and roll music, it powers the will of the listener into submission, subverting them with horrible lyrics such as-
@@ -525,18 +519,13 @@ I am taking an immense amount of issue with this man who pretends to be a Christ
 All right, Bishop. Why?
 
 [00:13:54] Caller 4 (Bishop Adam):  
-I would like to have, if with our permission, just a little debate with this-
+I would like to have, if with Art's permission, just a little debate with this-
 
 [00:13:58] Art Bell:  
 All right, J. C. You better listen. This guy's a bishop. Go ahead.
 
 [00:14:00] J. C.:  
-A bishop. Of what?
-
-What do you haven't told me?
-
-[00:14:02] J. C.:  
-What?
+A bishop. Of what? But you haven't told me what faith.
 
 [00:14:02] Caller 4 (Bishop Adam):  
 I am the bishop of a congregation of worldwide 100,000 people.

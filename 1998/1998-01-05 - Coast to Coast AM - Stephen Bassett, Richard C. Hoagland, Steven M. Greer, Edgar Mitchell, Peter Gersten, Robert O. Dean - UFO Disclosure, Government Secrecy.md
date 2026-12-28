@@ -1465,10 +1465,10 @@ Well, those lawyers mostly they want shot up into space where nobody can hear th
 Well, the bottom of the ocean, right? Very good for 5:55 Eastern Time.
 
 [03:17:10] Art Bell:  
-And I understand that you have another program to do in Washington D.C. following this one, which we're going to be on.
+And I understand that you have another program to do in Washington D.C. following this one, which should be interesting.
 
 [03:17:17] Stephen Bassett:  
-Steve Greer and I are going to be on the Chip Franklin show in D.C. I believe at 9:30 Eastern Time. I'd like to get a full hour, but I think Chip's booked. And then, and forgive me, Art, but the broader issue.
+We're going to be on- Steve Greer and I are going to be on the Chip Franklin show in D.C. I believe at 9:30 Eastern Time. I'd like to get a full hour, but I think Chip's booked. And then, and forgive me, Art, but the broader issue.
 
 [03:17:28] Art Bell:  
 Do the wild thing. It's 702-727-1295.

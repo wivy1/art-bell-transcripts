@@ -2375,19 +2375,31 @@ Crazy. I know. I know. And then the hams started to get angry with you, sure, be
 Oh well, they got furious with me when I started publishing hundreds of articles on repeaters.
 
 [02:10:53] Art Bell:  
-And now they're furious with you for publishing things on health. Right. That happens to people who are ahead of the time, Wayne.
+And now they're furious with you for publishing things on health.
+
+[02:10:58] Wayne Green:  
+Right.
+
+[02:11:00] Art Bell:  
+That happens to people who are ahead of their time, Wayne.
 
 [02:11:03] Wayne Green:  
 I've got as long as the arrows stay in my back, I'm all right.
 
 [02:11:06] Art Bell:  
-That's what I figure too. Here is a question, Art. Please. this. More clarification with regard to the bioelectrifier: What is wrong with garlic?
+That's what I figure too. Here is a question: "Art, please, more clarification with regard to the bioelectrifier: What is wrong with garlic?"
 
 [02:11:17] Wayne Green:  
-I haven't a clue as to why he put that in there, and I have not let it stop me. I take two heaping tablespoons of ground of chopped up garlic every day. Oh,
+I haven't a clue as to why he put that in there, and I have not let it stop me. I take two heaping tablespoons of ground of chopped up garlic every day.
 
-[02:11:29] Art Bell:  
-electrifier or not. So, in other words, you have you're disregarding the very strict advice on the front there.
+[02:11:28] Art Bell:  
+Oh.
+
+[02:11:29] Wayne Green:  
+Electrifier or not.
+
+[02:11:31] Art Bell:  
+So, in other words, you have you're disregarding the very strict advice on the front there.
 
 [02:11:38] Wayne Green:  
 I don't believe everything Bob Beck says.

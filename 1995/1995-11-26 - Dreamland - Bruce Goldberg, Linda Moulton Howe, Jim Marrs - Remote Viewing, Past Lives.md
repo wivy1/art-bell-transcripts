@@ -368,13 +368,13 @@ Yeah, is there any private research going on? Can either one of you answer that 
 Unfortunately, there's none that I know of, and this is something that definitely needs to be done. This is a very labor-intensive type operation. To make it work and to increase the accuracy of the remote viewing, you need to target maybe a dozen remote viewers against one target, and then you synthesize the information, find the threads of commonality, and your the accuracy of what they're seeing increases and pushes upwards close to the 100% accuracy. But to do this requires trained people using methodology with lots of time, a concerted program, and that requires money. And the military and the CIA, of course, keep their experiments to themselves. And the government and most standard traditional scientists would say, "Oh well, this doesn't work anyway," and so the money's not there to do it.
 
 [00:35:46] Art Bell:  
-All right. Well, we're almost out of time. Linda knows some people that have money that that sometimes invest.
+All right. Well, we're almost out of time. Linda knows some people that have money that sometimes invest.
 
-[00:35:52] Art Bell:  
-Never once
+[00:35:52] Linda Moulton Howe:  
+Every once in a while.
 
 [00:35:53] Art Bell:  
-In a while. Yeah, that invest in this kind of thing from time to time. Linda, do you know of anything privately going on?
+Yeah, that invest in this kind of thing from time to time. Linda, do you know of anything privately going on?
 
 [00:35:59] Linda Moulton Howe:  
 I don't know anything privately in this area, but Jim says that as of the spring of this year, he knew that there were funded remote viewing exercises going on in the government.
@@ -1101,13 +1101,16 @@ And I checked it out because you know the producer's nice man, but I want to mak
 All right, so the bottom line is, you're feuding with him.
 
 [01:21:17] Bruce Goldberg:  
-Well, it's not that I'm feuding with him. It's the two things. The two problems I have with him. Number one is I do not like people giving false credentials. I think it's a real problem. If you have a real degree, fine. If you don't, don't say you do. Number two, in his book, I have a lot of problem with the book definitely and the work in the sense that he never mentions the parallel universes in the book, and his book is very gloom and doom. It would make a lot of very cynical people very happy. But he also, if you read his book very carefully, you'll find out that Chet Snow is the person who brings the entity into as an extraterrestrial in the year in the 21st century in his next life, and I got a real problem with that. All right, I really
+Well, it's not that I'm feuding with him. It's the two things. The two problems I have with him. Number one is I do not like people giving false credentials. I think it's a real problem. If you have a real degree, fine. If you don't, don't say you do. Number two, in his book, I have a lot of problem with the book definitely and the work in the sense that he never mentions the parallel universes in the book, and his book is very gloom and doom. It would make a lot of very cynical people very happy. But he also, if you read his book very carefully, you'll find out that Chet Snow is the person who brings the entity into as an extraterrestrial in the year in the 21st century in his next life, and I got a real problem with that.
+
+[01:21:52] Art Bell:  
+All right, well-
 
 [01:21:53] Bruce Goldberg:  
-Do. I mean, those
+I really do. I mean, those are things I ques-
 
 [01:21:53] Art Bell:  
-Are things I quit. Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent. Yeah. Inevitably, people will say that. Right. So why is there so much feuding going on out there over this kind of thing?
+This is something- Okay, okay. This is something I've got a real problem with. Whether it's in your field, or if it's in ufology, or it's in parapsychology, or wherever it is, there's a lot of feuding going on out there, and a lot of jealousies, and a lot of people who are upset with each other and regard each other in ufology. For example, the ultimate smash is when you're finally unhappy with somebody. Well, he's a CIA agent. Yeah. Inevitably, people will say that. Right. So why is there so much feuding going on out there over this kind of thing?
 
 [01:22:27] Bruce Goldberg:  
 Well, it's a question of I don't remember. This is why. This is the answer I have you. I don't remember the quote because I get hundreds of calls.

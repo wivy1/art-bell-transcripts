@@ -441,10 +441,10 @@ Okay. In this closed system model that you've created, what would they do with s
 They wipe them off, I guess.
 
 [00:55:10] Art Bell:  
-Yeah. First-time caller line, you're on the air with John Kierein.
+Yeah. First-time caller line, you're on the air with John Kierein. Hi.
 
 [00:55:15] Caller 4 (Rick):  
-Hi. Hi. This is Rick in Albuquerque.
+Hi. This is Rick in Albuquerque.
 
 [00:55:18] Art Bell:  
 Hi, Rick.

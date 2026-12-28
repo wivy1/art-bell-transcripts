@@ -838,10 +838,16 @@ Joe asks now: Is it unreasonable to keep cats indoors through their lives?
 Again, every cat is individual. There are some cats that are very happy being indoors, and some cats that are not. So you have to kind of work it out. Sometimes it can be a compromise. Well, even when you're living in a city, you can create a window box for a cat so they can at least go out and smell the fresh air and see the birds.
 
 [01:05:03] Art Bell:  
-No, but I think people are generally asking. You know, yeah, some people let their cat out and let it roam and go anywhere it wants and do anything it wants. Usually, they end up sadly getting squished by cars or eaten by coyotes out here. But so, so you know, sure. We
+No, but I think people are generally asking. You know, yeah, some people let their cat out and let it roam and go anywhere it wants and do anything it wants. Usually, they end up sadly getting squished by cars or eaten by coyotes out here.
+
+[01:05:17] Penelope Smith:  
+Exactly.
+
+[01:05:17] Art Bell:  
+But so, so, you know, sure, we want to know.
 
 [01:05:19] Penelope Smith:  
-Many, many cats can be happy as indoor cats. There's thousands, millions of cats who are indoor cats and doing very well and living very happy lives. Of course, they have to have their needs met for exercise, for stimulation, for love, for connection.
+And so many, many cats can be happy as indoor cats. There's thousands, millions of cats who are indoor cats and doing very well and living very happy lives. Of course, they have to have their needs met for exercise, for stimulation, for love, for connection.
 
 [01:05:36] Art Bell:  
 All right. Here's the political hot one. Are cats likely to be damaged psychologically if their front claws are removed?

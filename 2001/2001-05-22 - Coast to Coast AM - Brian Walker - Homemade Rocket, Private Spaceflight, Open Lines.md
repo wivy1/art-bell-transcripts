@@ -542,7 +542,13 @@ Well, I'm still alive, and I don't know if you heard my first hour.
 I caught part of it. I was trying to get ready for, so I could.
 
 [00:49:12] Art Bell:  
-Did you hear the part about the Ohio Blue Tip matches? No, no. When I was a kid, I made a lot of rockets, Brian.
+Did you hear the part about the Ohio Blue Tip matches?
+
+[00:49:15] Brian Walker:  
+No.
+
+[00:49:16] Art Bell:  
+No. When I was a kid, I made a lot of rockets, Brian.
 
 [00:49:17] Brian Walker:  
 Oh, okay, yeah, in CO2 cartridges.
@@ -1010,22 +1016,28 @@ Bondo?
 Yeah, well, for the form. You got to remember, I build everything in a solid form first, then I make a mold of it, and that mold is then what's used to build the finished part. So I use everything from spraying insulation to bondo to plaster to plywood to foam to get the shape you want. There's a number of different materials you can work in. Bondo happens to be one of my favorites because you mix it up, and five minutes later it's hard. You can sand it. You can grind it. You can do all kinds.
 
 [01:17:49] Art Bell:  
-But will bondo actually hold up? I mean, bondos were put on car holes, right?
+But will bondo actually hold up? I mean, Bondo's what you put on car holes, right?
 
 [01:17:54] Brian Walker:  
-Right. But remember now, the bondo is only part of the-
+Right. But remember now, the Bondo is only part of the form.
 
 [01:17:58] Art Bell:  
-No, I understand. But I mean, it is the bondo we're talking about.
+No, I understand. But I mean,
 
-[01:18:01] Brian Walker:  
-Right.
+[01:17:59] Brian Walker:  
+Okay.
 
-[01:18:01] Art Bell:  
-We're talking about the regular
+[01:18:00] Art Bell:  
+It is the Bondo Bondo we're talking about.
+
+[01:18:02] Brian Walker:  
+Right. We're talking about just
+
+[01:18:03] Art Bell:  
+Regular old Bondo.
 
 [01:18:03] Brian Walker:  
-Good old bondo.
+Regular good old Bondo.
 
 [01:18:03] Art Bell:  
 All right. Will that hold up to your reentry?

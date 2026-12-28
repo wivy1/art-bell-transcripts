@@ -1363,13 +1363,13 @@ Cryonics, yes.
 They're just going to freeze your head.
 
 [01:34:39] Ralph Merkle:  
-Yes. And.
+Yes. And like I say, that's because-
 
-[01:34:41] Art Bell:  
+[01:34:42] Art Bell:  
 That's one hell of a decision.
 
 [01:34:44] Ralph Merkle:  
-The essential portion, the essential thing you want to preserve is of course the.
+The essential portion, the essential thing you want to preserve is of course the brain.
 
 [01:34:46] Art Bell:  
 The brain. That's a hell of a decision to have made, and I would be really interested to know how. How did you come to that decision? How did you come to that decision?

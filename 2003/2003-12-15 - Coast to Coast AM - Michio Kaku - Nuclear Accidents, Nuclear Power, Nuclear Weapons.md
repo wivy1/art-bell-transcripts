@@ -2003,10 +2003,10 @@ The other approach is advocated by physicist Igor Novikov. The Russian school be
 It just couldn't happen, is what he's saying.
 
 [02:32:49] Michio Kaku:  
-That's right. He's saying that there's some kind of law of physics which he's not which he cannot elucidate in detail. Now, he also says that you cannot walk on the ceiling. You may want to walk on the ceiling. Free will says, "I want to walk on the ceiling," but there's a law, a physical law that prevents you from walking on the ceiling, called the law of gravity. So he would like to postulate that yes, there must be a physical law of some sort preventing you from pulling the trigger of the gun pointed at your parents before you're born. And he doesn't know quite what this thing is. He just calls it causality protection hypothesis. However, I tend to think that perhaps that interpretation is wrong because even inanimate matter-you know, forget sentient beings-animate matter can also create paradoxes. Let's say I get a machine gun and I simply sent it back into the past and give it to Alexander the Great's enemy.
+That's right. He's saying that there's some kind of law of physics which he's not which he cannot elucidate in detail. Now, he also says that you cannot walk on the ceiling. You may want to walk on the ceiling. Free will says, "I want to walk on the ceiling," but there's a law, a physical law that prevents you from walking on the ceiling, called the law of gravity. So he would like to postulate that yes, there must be a physical law of some sort preventing you from pulling the trigger of the gun pointed at your parents before you're born. And he doesn't know quite what this thing is. He just calls it causality protection hypothesis. However, I tend to think that perhaps that interpretation is wrong because even inanimate matter-you know, forget sentient beings-inanimate matter can also create paradoxes. Let's say I get a machine gun and I simply sent it back into the past and give it to Alexander the Great's enemy.
 
 [02:33:42] Art Bell:  
-Yes,
+That's a very good point. Yes.
 
 [02:33:43] Michio Kaku:  
 And you know, just inanimate matter going back into the past, given to Darius the Great, the Persian.

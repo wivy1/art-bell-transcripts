@@ -848,16 +848,19 @@ They're not good. My personal feeling is that Type Zero civilizations are very c
 All right. Now here's what I want to ask you: the Secretary General of the UN just came back from Iraq. He looks. It looks as though he has put together an agreement that prevents our attack on Iraq. Is that the mark of a the beginning of a type one civilization? The act of a type one.
 
 [01:06:37] Michio Kaku:  
-It could be.
-
-[01:06:38] Art Bell:  
-The precise governmental structure of a type one. We can debate whether it's going to be a federation or it's going to be…
+It could be. The precise governmental structure of a type one, we can debate whether it's going to be a federation or it's going to be-
 
 [01:06:44] Art Bell:  
 Well, I use the UN because it's the kind of organization that you're talking about, planetary.
 
 [01:06:49] Michio Kaku:  
-Yeah. However, you can see it already. I mean, almost everything that affects the United States is planetary. The internet affects the United States. Commerce affects the United States. All global. Okay. And you see now the birth pangs of a Type One civilization. You can see it right now. It's quite dramatic. And I'm very privileged to be alive right now to see the birth of a Type One civilization.
+Yeah. However, you can see it already. I mean, almost everything that affects the United States is planetary. The internet affects the United States. Commerce affects the United States.
+
+[01:06:58] Art Bell:  
+Right. Right.
+
+[01:06:59] Michio Kaku:  
+It's all global. Okay. And you see now the birth pangs of a Type One civilization. You can see it right now. It's quite dramatic. And I'm very privileged to be alive right now to see the birth of a Type One civilization.
 
 [01:07:11] Art Bell:  
 Well, then, what do you say to the nationalists, the people who say, "By God, this is America. America is not going to have anything to do with Bangladesh. We're not going to share the wealth. This is a rich and lucky and God-blessed country, and it's going to remain an independent sovereign nation until time ends."

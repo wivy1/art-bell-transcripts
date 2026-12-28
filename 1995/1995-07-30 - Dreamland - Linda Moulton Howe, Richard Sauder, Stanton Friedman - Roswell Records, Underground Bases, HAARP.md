@@ -987,10 +987,10 @@ In other words, we could end up with all sorts of little monstrous creatures tha
 Well, I think that I will reiterate, as I mentioned earlier in the program, I think that with nuclear technology, that we have opened Pandora's box willy-nilly, and like it or not, we are now dealing with the consequence. And will be.
 
 [01:29:01] Art Bell:  
-Do you personally believe the consequences are adding up to something catastrophic?
+Do you personally believe the consequences are adding up to something catastrophic down line?
 
-[01:29:08] Richard Sauder:  
-Could be. Could be between the nuclear contamination and agrochemical contamination, by the way, which is equally as pervasive. Some of the agrochemicals are extremely long-lived, very powerful, and, by the way, have a profound impact on our biochemistry. And I think between radioactive contamination and chemical contamination, environment from dioxins and agrochemicals and a whole, which is brew, of organic chemicals that have been developed for the most part in the 20th century, in which are widely used now all over the world, that we are surely undergoing a period of great change, which is maybe not so apparent to us because we're living in the middle of it,
+[01:29:09] Richard Sauder:  
+Could be. Could be between the nuclear contamination and agrochemical contamination, by the way, which is equally as pervasive. Some of the agrochemicals are extremely long-lived, very powerful, and, by the way, have a profound impact on our biochemistry. And I think between radioactive contamination and chemical contamination, environment from dioxins and agrochemicals and a whole witches' brew of organic chemicals that have been developed for the most part in the 20th century, in which are widely used now all over the world, that we are surely undergoing a period of great change, which is maybe not so apparent to us because we're living in the middle of it,
 
 [01:30:00] Art Bell:  
 Doctor.
@@ -1161,6 +1161,12 @@ Hello.
 [01:48:32] Art Bell:  
 Hello, where are you?
 
+[01:48:33] Caller 7:  
+Art?
+
+[01:48:33] Art Bell:  
+Yes.
+
 [01:48:34] Caller 7:  
 In San Diego.
 
@@ -1168,13 +1174,16 @@ In San Diego.
 San Diego.
 
 [01:48:35] Caller 7:  
-[unclear: Doctor Moulton Howe.]
+Hello, Doctor. Hello, Art.
 
 [01:48:36] Art Bell:  
 Hi.
 
-[01:48:37] Caller 7:  
-Hello. From San Diego, I'm not going to give my name because at a seminar I ran into a physicist who works with the Navy. He didn't say he was in the Navy, but he says the HAARP project, as far as he knows, and he's working on it, is to alter the jet stream. So when you were talking about maybe it had something to do with this heat, I recalled what he said. I did ask him about the tunnels, and he said he didn't know anything about the tunnels, but he does know they're experimenting with the jet stream.
+[01:48:37] Richard Sauder:  
+Hello.
+
+[01:48:38] Caller 7:  
+From San Diego, I'm not going to give my name because at a seminar I ran into a physicist who works with the Navy. He didn't say he was in the Navy, but he says the HAARP project, as far as he knows, and he's working on it, is to alter the jet stream. So when you were talking about maybe it had something to do with this heat, I recalled what he said. I did ask him about the tunnels, and he said he didn't know anything about the tunnels, but he does know they're experimenting with the jet stream.
 
 [01:49:13] Art Bell:  
 Great, Doctor Sauder. Again, I guess it's not your area, but if one were to alter the path of the jet stream, one would indeed dramatically or even catastrophically alter the weather, wouldn't they?

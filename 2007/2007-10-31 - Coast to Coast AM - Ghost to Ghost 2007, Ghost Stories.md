@@ -325,13 +325,16 @@ And it looked straight at me with yellow eyes.
 Yellow eyes.
 
 [00:28:56] Caller 6 (Candy):  
-And red with yellow eyes.
+And-
+
+[00:28:58] Art Bell:  
+Red with yellow eyes.
 
 [00:29:00] Caller 6 (Candy):  
-Yes, it was. It was the most unbelievable, undescribable being. And I'm shaking right now, but I
+Yeah, it was. It was the most unbelievable, undescribable being. And I'm shaking right now, but-
 
 [00:29:10] Art Bell:  
-Can hear it.
+I can hear it.
 
 [00:29:11] Caller 6 (Candy):  
 It challenged me at the age of six years old. So it, I said in the name of Jesus Christ, "Be gone!" I command you. And it lifted its head up like it had never been told this before, and just vanished.
@@ -811,10 +814,10 @@ And my name is Cindy.
 Okay, Cindy.
 
 [01:06:23] Caller 16 (Cindy):  
-Hi. Yeah. I was. We were. My boyfriend, myself, and a friend decided to go ghost hunting, and we brought our digital recorders with us. And we were out in a graveyard down in Niagara on the Lake. I'm not sure if you're aware, like, if you know where that area is or not. I do.
+Hi. Yeah. I was. We were. My boyfriend, myself, and a friend decided to go ghost hunting, and we brought our digital recorders with us. And we were out in a graveyard down in Niagara on the Lake. I'm not sure if you're aware, like, if you know where that area is or not.
 
-[01:06:40] Art Bell:  
-I do. Yes.
+[01:06:39] Art Bell:  
+I do. I do, yes.
 
 [01:06:41] Caller 16 (Cindy):  
 Okay. We were down in one of the graveyards down there, and so we were there for about an hour, and we were just about to leave. And my boyfriend goes, "Well, why don't you try? Just ask a couple more questions before we leave." So, anyways, we asked a couple more questions, and then my friend, for some reason, goes, "Oh, I wonder if somebody's going to come home with us." And I'm like, "That's not even funny. Don't even joke about that, right?" So then we get into the car, and I'm like, "Well, let's listen to what we've got, right? See if we have anything." So we're driving back. We get to the part on the tape, or not? It wasn't in tape because it was digital, but we get to that part where she says that, and clear as day, you hear on it, "Go home." And we don't know who it was. It wasn't like any of us saying it, but as clear as day, you could hear somebody say, "Go home."

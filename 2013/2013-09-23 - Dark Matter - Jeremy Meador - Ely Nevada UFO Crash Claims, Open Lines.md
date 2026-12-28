@@ -2438,16 +2438,40 @@ From the area of 51, this is Dark Matter with Art Bell. To join the show, please
 This is really cool. Somebody has wormholed me. That doesn't sound right, does it? Somebody has sent me a message through the wormhole, which says, "Is it because of the entanglement theory, that holding objects can tell you things?" What a really cool thought! Is it because of entanglement? Now remember, what do we know about entanglement? We know it's quantum theory. We know that if two objects are made familiar to each other-particles, electrons-which flip and flop, they can then be separated. First, they have to be together, but then they can be separated. Well, by as much distance as you would care to put between them, and they will flip and flop in unison that point forward and forever more. So this person is saying, is it because of that entanglement theory, if you project it, that holding objects can tell you things? Is that fascinating or what?
 
 [03:24:16] Art Bell:  
-Dark Matter, you're on the air. Hello. Hi. Hi.
+Dark Matter, you're on the air. Hello.
 
-[03:24:21] Caller 25:  
-It's you. Yes. Oh my heavens! I have been waiting to talk to you for probably 10 years about this story.
+[03:24:19] Caller 25:  
+Hi.
+
+[03:24:20] Art Bell:  
+Hi!
+
+[03:24:20] Caller 25:  
+Art! It's you!
+
+[03:24:21] Art Bell:  
+Yes! Yes.
+
+[03:24:22] Caller 25:  
+Oh my heavens! I have been waiting to talk to you for probably 10 years about this story.
 
 [03:24:27] Art Bell:  
-All right, turn your radio off and let's.
+All right, turn your radio off and let's-
 
 [03:24:29] Caller 25:  
-I did, sir. I did. Okay. I live in Santa Cruz. Okay. And I was visiting a friend of mine in Monterey Bay, down in Capitola, which is near the power plant.
+I did, sir. I did, sir.
+
+[03:24:31] Art Bell:  
+Okay. All right.
+
+[03:24:33] Caller 25:  
+I live in Santa Cruz.
+
+[03:24:35] Art Bell:  
+Okay.
+
+[03:24:35] Caller 25:  
+And I was visiting a friend of mine in Monterey Bay, down in Capitola, which is near the power plant.
 
 [03:24:43] Art Bell:  
 I know where it is.

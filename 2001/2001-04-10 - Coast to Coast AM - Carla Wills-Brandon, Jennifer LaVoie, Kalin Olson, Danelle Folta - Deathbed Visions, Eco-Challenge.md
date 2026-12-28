@@ -2054,13 +2054,13 @@ Remember those, sir?
 No problem.
 
 [02:33:47] Caller 5:  
-Right, yeah. So anyways, the lights are going on and off, on and off.
+Right, yeah. So anyways, the lights are going on and off, on and off. The TV set, I could physically see the knob go up, all the way up, top volume, down, click, off, right?
 
-[02:33:50] Caller 5:  
-The TV set, I could physically see the knob go up, all the way up, top volume, down, click, off, right?
+[02:33:59] Art Bell:  
+Yeah.
 
-[02:34:09] Caller 5:  
-Everything stopped immediately.
+[02:33:59] Caller 5:  
+And the lights were going on, all three of them going on simultaneous. My daughter's screaming, you know, she's just freaking. I got mad and I'm screaming. I go, "Darn it!" You know, a little harder than that, but, you know, "Darn it, leave my daughter alone!" Right? Everything stopped immediately. Just boom, stopped immediately.
 
 [02:34:31] Caller 5:  
 And so I go, "I want another room now." True story.
@@ -2078,7 +2078,13 @@ Thank you. Thank you. Take care.
 We had a man who was 105 years old who lived next door, and for a while after he passed, every night at 2 or 3 in the morning, the alarm would go off, even when the thing was disconnected. And both of my husband and I are convinced that it was him being a trickster.
 
 [02:35:03] Art Bell:  
-All right. I guess I've got to follow up on this, and I guess I will follow up on it. I said to you earlier, I sure wish I could do that, and I wish I could have a visit from my father, who I, you know, I didn't, I wasn't there. I was going to be there. I was all set to get on the plane, but as I told you earlier, he passed away. How? You said there's a way to do it. Yeah. There's a way to do it. Elucidate, please.
+All right. I guess I've got to follow up on this, and I guess I will follow up on it. I said to you earlier, I sure wish I could do that, and I wish I could have a visit from my father, who I, you know, I didn't, I wasn't there. I was going to be there. I was all set to get on the plane, but as I told you earlier, he passed away. How? You said there's a way to do it.
+
+[02:35:26] Carla Wills-Brandon:  
+Yeah.
+
+[02:35:27] Art Bell:  
+There's a way to do it. Elucidate, please.
 
 [02:35:29] Carla Wills-Brandon:  
 Well, the best way to do it is to begin with inviting them to visit you in your dreams, and the way that you and what you do is you're facilitating an after-death communication. Now, after-death communication dreams are much more vivid than a typical dream. I had one with my grandmother, and she came to me with a specific piece of information, and it was very. The colors were very vibrant, and it remains with me to this day. But the way you induce that is, you get a picture of your father, and you have it by your nightstand, and every night before you go to bed, look at the picture, then close your eyes, visualize him in your mind's eye, and share with him that you would really, really like for him to come and visit you in your dreams. You need to do that for about two weeks, and if you if nothing happens, still, if still you're not having any results, try some letter writing. Also, you can do some visualization during the daytime if you feel like you need to make some apologies or you have some unfinished business.

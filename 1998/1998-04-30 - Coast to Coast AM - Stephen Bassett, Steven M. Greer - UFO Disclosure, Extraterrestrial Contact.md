@@ -1817,7 +1817,13 @@ So, what does that give Mr. Korff a license to do anything?
 That gives Mr. Korff the license to let everybody know that he did lie. This is a man who said he had certain agreements. Did not have. I don't. I obviously don't know the facts of what he has, but I do know that Jim Dilettoso lied and that Howard did. Yes, he won the debate.
 
 [02:58:30] Art Bell:  
-I will tell you this. This young lady may not be aware of the vicious nature of the Korff posts on the internet.
+I will tell you this. This young lady-
+
+[02:58:33] Caller 5 (Galana):  
+And this has been bugging me for months!
+
+[02:58:35] Art Bell:  
+This young lady may not be aware of the vicious nature of the Korff posts on the internet.
 
 [02:58:40] Caller 5 (Galana):  
 I checked out his site right after the debate when he said so many days since Jim Dilettoso has refused to admit he doesn't have a degree from such and such.
@@ -1865,7 +1871,19 @@ Yes, and then Kal Korff came up with the documents.
 Yeah.
 
 [03:00:15] Caller 5 (Galana):  
-I mean, I'm an intelligent woman, and I can recognize a con artist. In fact, I've been taken in by a con artist. Jim Dilettoso came across as a charmer and a con, not as somebody I could trust.
+I mean, I'm an intelligent woman, and I can recognize a con artist. In fact, I've been taken in by a con artist. Jim Dilettoso-
+
+[03:00:22] Stephen Bassett:  
+Have you ever met Jim Dilettoso?
+
+[03:00:23] Caller 5 (Galana):  
+Came across as a charmer and a con,
+
+[03:00:25] Stephen Bassett:  
+Have you ever met or talked to him? Do you know him?
+
+[03:00:25] Caller 5 (Galana):  
+Not as somebody I could trust.
 
 [03:00:26] Art Bell:  
 Jim Dilettoso is actually a very nice guy.

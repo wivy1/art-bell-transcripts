@@ -2914,10 +2914,19 @@ Okay.
 Where are you?
 
 [02:33:55] Caller 23 (Stephen):  
-I'm calling from Fremont, California. Okay. Name is Stephen.
+I am calling from Fremont, California.
+
+[02:33:59] Art Bell:  
+Okay.
+
+[02:34:00] Caller 23 (Stephen):  
+Name is Stephen.
+
+[02:34:01] Art Bell:  
+Uh-oh.
 
 [02:34:04] Caller 23 (Stephen):  
-Oh. I hope I'm not one of the Stephens thought to be out coming to get everybody.
+I hope I'm not one of the Stephens thought to be out coming to get everybody.
 
 [02:34:07] Art Bell:  
 Well, maybe you're not. Maybe you are, but certainly we couldn't expect you to admit it if you were. So what's the point of even asking? I guess.
@@ -2956,10 +2965,16 @@ A totally cool story.
 Yeah. It. I can't. Oh, I. I thought I had some other interesting stories, but
 
 [02:35:19] Art Bell:  
-You're never going to top that one. Well, I don't think so. I I don't think so. But you know, I'd like to. Are you playing it, Stanley? Are you playing Truth or Trash lately? Well,
+You're never going to top that one.
+
+[02:35:22] Caller 23 (Stephen):  
+Boy, I don't think so. I don't think so. But you know, I'd like to- Are you playing, incidentally, are you playing Truth or Trash lately?
+
+[02:35:31] Art Bell:  
+Well,
 
 [02:35:31] Caller 23 (Stephen):  
-Have you done away with it?
+Or have you done away with it?
 
 [02:35:31] Art Bell:  
 No, no, no, no. Oh, no! I played it last week.

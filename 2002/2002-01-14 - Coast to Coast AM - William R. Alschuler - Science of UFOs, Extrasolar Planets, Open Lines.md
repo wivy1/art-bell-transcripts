@@ -2150,19 +2150,28 @@ Meaning not on this planet, right?
 Not on this planet. Maybe not even in this solar system.
 
 [02:27:03] Art Bell:  
-Gotcha. East of the Rockies, you're on the air with Professor Alschuler.
-
-[02:27:08] Caller 13 (Chris):  
-Hi.
+Gotcha. East of the Rockies, you're on the air with Professor Alschuler. Hi.
 
 [02:27:09] Caller 13 (Chris):  
-Hello. Hello, Bill.
+Hello?
+
+[02:27:09] William R. Alschuler:  
+Hello.
+
+[02:27:10] Caller 13 (Chris):  
+Bill?
 
 [02:27:10] Art Bell:  
-Yes,
+Yes.
 
 [02:27:11] Caller 13 (Chris):  
-Mr. Alschuler. This is Chris in Illinois again, Chicago.
+Mr. Alschuler?
+
+[02:27:12] William R. Alschuler:  
+Yeah.
+
+[02:27:12] Caller 13 (Chris):  
+This is Chris in Illinois again, Chicago.
 
 [02:27:16] Art Bell:  
 Sir, I'm sorry, I can only allow you on one time per show. West of the Rockies, you're on the air with the professor. Hello.
@@ -2222,10 +2231,10 @@ Really?
 Yeah, if you're much below that, you're starting to encounter the outer fringes of the Earth's atmosphere, and then the atmospheric drag gets significant. The thing, things orbit will decay, and it could come down in a matter of years. As to how long it would last, well, that depends on its actual size and the rate at which you're mining it. And so I can't really give a single answer to that. But anything which is a couple of miles in diameter of fairly rich, say iron and nickel, which some of the asteroids certainly are, would be a gigantic mine in Earth standards. Gigantic. So many, many, many years.
 
 [02:29:51] Caller 18:  
-Why do you think we haven't gone back to the moon? Could you answer that?
+Why do you think we haven't gone back to the moon? Could you answer that? And I'll listen off the air.
 
-[02:29:54] Art Bell:  
-No, listen off here.
+[02:29:55] Art Bell:  
+All right.
 
 [02:29:56] William R. Alschuler:  
 Why we haven't gone back to the moon?

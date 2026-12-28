@@ -572,7 +572,10 @@ Thank you.
 All right, that's Frances Emma Barwood victorious in the recall election, and I'm sure the ramifications of that one are going to be rattling around real hard in Phoenix talk radio tomorrow. Ah, yes. All right, back to open lines in a moment. God, that's great. Back to open lines in a second. Right now, would you like to be rich? Have you ever thought much about that? Actually, my response is not really. You know, as long as I have enough money to be comfortable, I am happy. And if the money comes, fine. You know, I'll put it somewhere. A working a nine to five regular old job is not going to get you rich. It'll let you live. Won't do much for you in retirement. But you'll get by for now. What I'm suggesting is that you begin to make some moves yourself to take care of your own situation, and Ken Roberts Company can help you do that with a course in how to trade in commodities. It works. I'm telling you, it works. Coffee beans, cattle, that kind of thing. The media has perhaps made it kind of a dirty word, commodities, but it's not. More people lose money than make it. If you want to be in the group that makes consistently makes money in commodities, then you're going to have to investigate what Ken Roberts offers. It is a course in which, as you learn, you invest on paper, and only when you know you're doing the right thing and you're going to make money, do you switch and use money. I'm flooded with faxes from people who say they've made a lot of money, and in all this time, one complaint, one complaint, and that came from a guy who frankly admitted that he probably did something different when he switched over and began using money. You know, got nervous. So this works. All they're offering here is information free. No obligation. Audio tape. Complete report explains the whole thing. The number to call is 1-888-GOLD-KRC. What's that number? 1-888. G as in gold. O as in, well, I'm not going to do all that. G O L D, gold, you know, the glittery stuff. And K R C as in Ken Roberts Company. Free call, free information. Sit down, read it, and decide for yourself. All right. In a moment, it's going to be back to open lines. Where's my GMX anyway? Where's my GMX? Supposed to be running a GMX spot right now, cheap spot, and it's gone. Gone, gone, gone. Well, I'll look for it. In the meantime, I'll answer the phone. West of the Rockies, you're on the air. Hello. Hello there. No, you're not. East of the Rockies, you're on the air. Good morning.
 
 [00:51:26] Caller 8:  
-Hi. Hi.
+Hi.
+
+[00:51:27] Art Bell:  
+Hi.
 
 [00:51:28] Caller 8:  
 Is this the Art Bell show?
@@ -614,7 +617,7 @@ I kind of the only thing I could come up with was to start it going, you know, a
 I heard that.
 
 [00:52:24] Art Bell:  
-But with my luck, you know, the phone would ring or something, divert my attention. Goodbye, Pahrump. That you were saying about morons? Now, other uses?
+But with my luck, you know, the phone would ring or something, divert my attention. Goodbye, Pahrump. So what was that you were saying about morons now? Other uses?
 
 [00:52:43] Caller 8:  
 The only possible use I could think, other than terrorism, is to advance your terroristic aim, whatever that may be, by actually taking the thing apart to make more.
@@ -1538,7 +1541,7 @@ Good morning. This is for the next 25 minutes, all Canada. All Canada on all lin
 All right, back to it we go. You're on the air, Coast to Coast AM with Art Bell. Where, pray tell, are you calling from?
 
 [01:50:51] Caller 21:  
-I'm calling from the Golden Horseshoe area, which is in southern Ontario.
+Hi, Art. I'm calling from the Golden Horseshoe area, which is in southern Ontario.
 
 [01:50:57] Art Bell:  
 Southern Ontario.
@@ -4037,7 +4040,7 @@ The equivalent of one kiloton yield, by the way, is 2,000,000 pounds of TNT, and
 Well, I'll ask you the same question. What do you think the odds are that one of those things is somewhere in the country now?
 
 [03:21:13] Caller 47 (Terry):  
-Well, if you take a small pocket Geiger counter and start applying know the trunk area of various taxicabs. I think you'll probably find one.
+Well, if you take a small pocket Geiger counter and start applying it to the, you know, the trunk area of various taxicabs, I think you'll probably find one.
 
 [03:21:28] Art Bell:  
 I would think that. Thank you very much. If they were putting them in suitcases, the obvious use for such a device is stealth. To be able to transport it, it would probably be lined with something that would prevent easy detection, wouldn't you think? I don't know how you do that. Lead-lined suitcase. Well, I don't know what you'd do, but I'm sure anybody ingenious enough to put one kiloton of a nuclear device in something the size of a suitcase would be ingenious enough to figure out a way that detection would be very difficult. I don't know. I know we have a special task force that looks for things like this, but 100 of them, 100. East of the Rockies, you're on the air. Hi.

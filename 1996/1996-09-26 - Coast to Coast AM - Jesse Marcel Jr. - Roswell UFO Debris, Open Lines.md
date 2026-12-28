@@ -1576,10 +1576,7 @@ Hi, Art.
 Hello.
 
 [01:34:15] Caller 12 (Eddie):  
-Hi.
-
-[01:34:16] Caller 12 (Eddie):  
-My name's Eddie, and I'm calling from Omaha, Nebraska.
+Hi. My name's Eddie, and I'm calling from Omaha, Nebraska.
 
 [01:34:18] Art Bell:  
 Yes, Eddie.

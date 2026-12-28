@@ -538,13 +538,19 @@ Exactly, but I do believe, and I hope I'm not wrong in this, that there are clev
 Well, if they did it in Arecibo, they'd have to do it in trees and jungle.
 
 [00:29:27] Seth Shostak:  
-Exactly, but if they've come all this way, perhaps they could do that. But let me
+Exactly, but if they've come all this way, perhaps they could do that. But let me make a-
 
 [00:29:30] Richard C. Hoagland:  
-Let me make a- trying to read the minds of aliens.
+Well, but again, we're trying to read the minds of aliens.
 
 [00:29:33] Seth Shostak:  
-Well, let me... Then let's do some science here. Let's do some science because if they've replied to the Arecibo message, then they have to have received the Arecibo message. Now the Arecibo message was broadcast. We've already said it a million times by the Arecibo telescope, which is 1,000 feet in diameter, and at the frequency at which the broadcast, which was made, which is about 2,400 megahertz, the size of the beam, the transmitter beam coming out, is two minutes of arc. That's one fifteenth the diameter of the full moon. That's a small patch on the sky. This is like taking, imagine hanging a field with marbles hung on threads and aiming your laser pointer through there. But the marbles are each 100 miles apart. Okay, how far does that laser beam go before it hits a marble? Pretty far. You can work it out. It's freshman astronomy. You can work out how many star systems this signal has hit in the 27 years it's been since it was broadcast from Puerto Rico. And the answer is zero stars. The chances that it's hit one star in, you know, within 27 light years, and really, you should make that 13.5 light years, because after all, you got to allow time for the reply to get back here, and that can't be better than the speed of light. But even if you don't do that, even if you assume they have faster-than-light travel, the chances are 50,000 to 1 that it's hit a single star.
+Well, let me-
+
+[00:29:34] Richard C. Hoagland:  
+That's not science, Seth.
+
+[00:29:36] Seth Shostak:  
+Then let's do some science here. Let's do some science because if they've replied to the Arecibo message, then they have to have received the Arecibo message. Now the Arecibo message was broadcast. We've already said it a million times by the Arecibo telescope, which is 1,000 feet in diameter, and at the frequency at which the broadcast, which was made, which is about 2,400 megahertz, the size of the beam, the transmitter beam coming out, is two minutes of arc. That's one fifteenth the diameter of the full moon. That's a small patch on the sky. This is like taking, imagine hanging a field with marbles hung on threads and aiming your laser pointer through there. But the marbles are each 100 miles apart. Okay, how far does that laser beam go before it hits a marble? Pretty far. You can work it out. It's freshman astronomy. You can work out how many star systems this signal has hit in the 27 years it's been since it was broadcast from Puerto Rico. And the answer is zero stars. The chances that it's hit one star in, you know, within 27 light years, and really, you should make that 13.5 light years, because after all, you got to allow time for the reply to get back here, and that can't be better than the speed of light. But even if you don't do that, even if you assume they have faster-than-light travel, the chances are 50,000 to 1 that it's hit a single star.
 
 [00:31:01] Richard C. Hoagland:  
 Well, but who assumes or has to assume that this is a repeat of a signal that we sent?

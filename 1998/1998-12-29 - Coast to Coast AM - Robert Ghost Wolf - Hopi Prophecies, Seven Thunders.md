@@ -1281,10 +1281,10 @@ Well, yeah, you could say that, but NASA said it's Mars.
 Now that doesn't look like Mars at all.
 
 [01:43:33] Robert Ghost Wolf:  
-And there's a photograph on that same page that is the actual NASA presentation where they say here's a comet. But if you look at the picture, the comet that they had, there's no comet. The comet doesn't exist. And
+And there's a photograph on that same page that is the actual NASA presentation where they say here's a comet. But if you look at the picture, the comet that they had, there's no comet. The comet doesn't exist. And then they say-
 
 [01:43:46] Art Bell:  
-Well, now you're confusing me. They say it's Mars, or they say it's a comet?
+Well, no, now you're confusing me. They say it's Mars, or they say it's a comet?
 
 [01:43:51] Robert Ghost Wolf:  
 Well, when it was discovered and questions were asked, they said that we discovered a comet. And we go back to the official photo that NASA put out, which is this photograph. And if we were to look at the upper left-hand corner, where this photo is just below that, it says C/1998 J1 SOHO. They have a picture of a comet, which obviously does not appear in the original film footage, it's just not there, and what we're showing here is what they have pointed out as Mars, and they said it was Mars because it has red glow.

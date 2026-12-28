@@ -1985,13 +1985,16 @@ Yes.
 And if you ask them why do you do that, they really they're not sure. They just it just seems to help. It may be that these mediums are indeed using a form of EMDR to do what they do. They're providing themselves with this kind of bilateral stimulation while they're having the experience.
 
 [02:26:56] Art Bell:  
-Have you had the opportunity to speak at length with any of them, James, for example,
-
-[02:27:02] Art Bell:  
-No?
+Have you had the opportunity to speak at length with any of them, James, for example?
 
 [02:27:02] Allan L. Botkin:  
-No, no. I have not had that chance. When I was, when I had the opportunity to talk to Dr. Gary Schwartz, of course, he knows them and worked with a lot of these folks, and I was able to compare notes kind of through Gary.
+No.
+
+[02:27:03] Art Bell:  
+No?
+
+[02:27:04] Allan L. Botkin:  
+No, I have not had that chance. When I was, when I had the opportunity to talk to Dr. Gary Schwartz, of course, he knows them and worked with a lot of these folks, and I was able to compare notes kind of through Gary.
 
 [02:27:16] Art Bell:  
 But would there be usefulness for you in your work to be able to interview, for example, James Van Praagh?
@@ -2111,16 +2114,19 @@ New ideas in science have always taken a lot of time before they ever come becom
 Absolutely.
 
 [02:40:48] Allan L. Botkin:  
-A lot of the current physicists at the time you know went to the grave not accepting Einstein's new findings, and these were great physicists. It's you know sometimes it just takes ideas to gel and become accepted. You know, it just takes time, and you know I'm I don't expect things to change overnight, and you know people have certain ways and beliefs of about the world and what's important, what works, what doesn't, and so on.
+A lot of the current physicists at the time you know went to the grave not accepting Einstein's new findings, and these were great physicists. It's you know sometimes it just takes ideas to gel and become accepted. You know, it just takes time, and you know I'm I don't expect things to change overnight, and you know people have certain ways and beliefs of about the world and what's important, what works, what doesn't, and so on, and-
 
 [02:41:20] Art Bell:  
-And that's not easily changed.
+That's not easily changed.
+
+[02:41:21] Allan L. Botkin:  
+No, it's not.
 
 [02:41:22] Art Bell:  
-Right, first-time caller line, you're on the air with Doctor Botkin. Hello, hello,
+Right, first-time caller line, you're on the air with Doctor Botkin. Hello? Hello?
 
 [02:41:27] Caller 15 (Bonnie):  
-Me?
+Me? Oh, hello.
 
 [02:41:28] Art Bell:  
 Yes, that's you.

@@ -2083,7 +2083,13 @@ I don't know. I'd have to ask a lawyer. I don't know if it includes that much pr
 Yeah. It's but even if you know, I would appeal directly to Bugs to understand that if these are humanoid, that he would have to stand the charges. But the charges, as I say, I doubt seriously if anything would happen under the circumstances.
 
 [02:14:34] Art Bell:  
-Well, yeah, but look at his thinking. He's 56 years old now. That's my age. A second degree, or even a manslaughter charge, which would be the easiest thing I could think of. Manslaughter. Right. That would put you away for some years. Some years.
+Well, yeah, but look at his thinking. He's 56 years old now. That's my age. A second degree, or even a manslaughter charge, which would be the easiest thing I could think of. Manslaughter.
+
+[02:14:49] Robert W. Morgan:  
+Right. Right.
+
+[02:14:50] Art Bell:  
+That'd put you away for some years. Some years.
 
 [02:14:54] Robert W. Morgan:  
 Well, again, you have to look at intent. You know, there are hunting accidents all the time, and these things do happen. This man was a legitimate hunter. He made an accidental difference differentiation. He made a bad judgment call, no question. However, he's coming forward and saying, "Look, in the interest of science, I could have just left it out there." I doubt that a grand jury would return anything.

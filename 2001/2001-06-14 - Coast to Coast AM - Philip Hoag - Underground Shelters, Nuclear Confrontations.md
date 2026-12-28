@@ -2015,7 +2015,13 @@ But there is. But you see, I think, sir, that things have so changed that it's n
 You know, I'm still thinking about our spy plane. It appears to be true. I can't believe it. I really can't believe it. Our spy plane that went down in China, you know, maybe as a result of what they did, probably, as opposed to what we did. But I mean, we had it over there near their territory, right? And so she goes down in China. She's examined in detail by the Chinese, and then we contract with the Russians to bring our plane back to us. The Russians to bring our plane back to us. Please, I just cannot believe that I would have lived long enough to have seen this occur. Have the Russians bring back our plane? I just, I sort of don't believe it, but I recognize it is happening. Back now to open lines. Russians, first-time caller line. You're on the air. Good morning.
 
 [02:29:35] Caller 16 (Ken):  
-Good morning, Art. Hi. Hi, this is Ken in Washington, KOMO 1000.
+Good morning, Art.
+
+[02:29:36] Art Bell:  
+Hi.
+
+[02:29:37] Caller 16 (Ken):  
+Hi, this is Ken in Washington, KOMO 1000.
 
 [02:29:39] Art Bell:  
 Yes, sir.

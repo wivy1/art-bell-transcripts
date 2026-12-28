@@ -1549,7 +1549,19 @@ Certainly are.
 Now, what's the meaning of those two things? What would be the meaning of, let's say, a very elaborate crop circle to
 
 [02:18:46] Art Bell:  
-I my thinking about crop circles is that many of them I have seen. In fact, a couple being previewed tomorrow night are more examples. I mean, there is no way in hell, Ed, that they were done by human beings. I agree. Now, what would there's no way. I understand. Okay, I can't take it much further than that.
+I my thinking about crop circles is that many of them I have seen. In fact, a couple being previewed tomorrow night are more examples. I mean, there is no way in hell, Ed, that they were done by human beings.
+
+[02:19:03] Edward A. Dames:  
+I agree. Now, what would the meaning-
+
+[02:19:04] Art Bell:  
+There's no way.
+
+[02:19:05] Edward A. Dames:  
+I understand.
+
+[02:19:06] Art Bell:  
+Okay, I can't take it much further than that. I-
 
 [02:19:10] Edward A. Dames:  
 Okay, what would it mean to the farmer?

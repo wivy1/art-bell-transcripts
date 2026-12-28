@@ -1369,10 +1369,28 @@ It isn't there.
 Well, hold on. Now, this rant was made by Al Gore, who the connection was first made in the Clinton administration.
 
 [02:18:10] John Hogue:  
-Well, they were wrong. As Mr. Bush is so ready to say how all the reasons why things aren't working are blamed on Clinton. This is one that actually he's right on. The Clinton administration was wrong. They had they were completely wrong.
+Well, they were wrong.
 
-[02:18:23] Caller 8 (Dan):  
-I do not blame everything on President Clinton. I know you don't, but I thought President Clinton was a great president. I really did.
+[02:18:13] Caller 8 (Dan):  
+I don't believe they were.
+
+[02:18:13] John Hogue:  
+As Mr. Bush is so ready to say how all the reasons why things aren't working are blamed on Clinton. This is one that actually he's right on.
+
+[02:18:20] Caller 8 (Dan):  
+No, no, no, I'm not-
+
+[02:18:20] John Hogue:  
+The Clinton administration was wrong. They had- they were completely wrong.
+
+[02:18:22] Caller 8 (Dan):  
+Listen. I do not- I do not blame everything on President Clinton. As a matter of fact, I thought-
+
+[02:18:27] John Hogue:  
+I know you don't, but-
+
+[02:18:28] Caller 8 (Dan):  
+I thought President Clinton was a great president. I really did.
 
 [02:18:30] John Hogue:  
 So did I. I thought he was too, but he also made huge stupid errors, and-

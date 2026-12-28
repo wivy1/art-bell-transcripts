@@ -902,7 +902,13 @@ I'm not surprised.
 He came up. He was going to come up to Goddard and sit in the audience at NASA and see our first NASA presentation, our first official invitation, and he couldn't because he didn't have a job. The fact that one religious fanatic believes something doesn't mean that Christians and religious people believe that.
 
 [00:58:50] Art Bell:  
-No, but Richard, stop and listen to me for a second. You know the kind of show I do. You listen nearly every night. You know the topics I cover. Yep. I would say I'm going to be conservative, Richard. I'm going to say that 20% of the mail that I get regards me as the Antichrist, regards me as somebody who is giving service to the UFOs and/or objects in our sky that can't be accounted for, or creatures that might abduct human beings, or you know whatever angle of this you want to talk about, are not what I say they are or imagine they might be, but rather representatives of the devil. Now that's about 20% of my mail, Richard. 20% of my mail.
+No, but Richard, stop and listen to me for a second. You know the kind of show I do. You listen nearly every night. You know the topics I cover.
+
+[00:58:58] Richard C. Hoagland:  
+Yep.
+
+[00:58:59] Art Bell:  
+I would say I'm going to be conservative, Richard. I'm going to say that 20% of the mail that I get regards me as the Antichrist, regards me as somebody who is giving service to the devil because UFOs and/or objects in our sky that can't be accounted for, or creatures that might abduct human beings, or you know whatever angle of this you want to talk about, are not what I say they are or imagine they might be, but rather representatives of the devil. Now that's about 20% of my mail, Richard. 20% of my mail.
 
 [00:59:40] Richard C. Hoagland:  
 So that means now the American
@@ -2210,7 +2216,13 @@ Calling from the very wet Mojave Desert near Edwards Air Force Base. Indeed. I, 
 Where the Enterprise first flew.
 
 [02:46:53] Caller 13:  
-Well, all of them were built here. Yes, Palmdale near here. So I was interested looking for some information regarding economic impact. When this may explain NASA's quick turnaround on the far space missions. Yeah, the president used his line item veto to knock out the funding for the engine work and propulsion systems for the spacecraft.
+Well, all of them were built here. Yes, Palmdale near here. So I was interested looking for some information regarding economic impact. When this may explain NASA's quick turnaround on the far space missions.
+
+[02:47:16] Richard C. Hoagland:  
+Beyond low Earth orbit.
+
+[02:47:17] Caller 13:  
+Yeah, the president used his line item veto to knock out the funding for the engine work and propulsion systems for the spacecraft.
 
 [02:47:30] Art Bell:  
 That's right. Well, of course, the U.S.

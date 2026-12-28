@@ -1206,13 +1206,28 @@ Do you panic people? Okay.
 Yeah, and that's exactly what we're talking about.
 
 [00:43:22] Art Bell:  
-Well, okay. So then, how is evidence of alien presence unlike a virus in that, in- Well, you know, the off answer is it's not. Yeah, thing. See, so if I stop to think about it,
+Well, okay. So then, how is evidence of alien presence unlike a virus in that, in-
 
-[00:43:34] Unknown Speaker 1:  
-Yeah,
+[00:43:27] Ken Goddard:  
+Well, you know, the honest answer is it's not.
+
+[00:43:29] Art Bell:  
+Yeah, I know.
+
+[00:43:29] Ken Goddard:  
+It's the same thing.
+
+[00:43:31] Art Bell:  
+See, so when you get-
+
+[00:43:31] Ken Goddard:  
+And maybe I- If I had stopped to think about it.
+
+[00:43:34] Art Bell:  
+Yeah.
 
 [00:43:35] Ken Goddard:  
-Uh huh,
+Uh-huh.
 
 [00:43:35] Art Bell:  
 Yeah, and when you get up there with your boss, he might say, "Now listen here, Ken, I'm sorry, but you know what we've got here-"
@@ -2051,7 +2066,11 @@ I think you do too. We all want our money's worth here, so yeah. So off to work,
 [01:21:42] Ken Goddard:  
 I thoroughly enjoyed myself. I hope you'll invite me back sometime.
 
-Depend on other topics.
+[01:21:47] Art Bell:  
+Depend on it.
+
+[01:21:47] Ken Goddard:  
+We can pick some other topics.
 
 [01:21:47] Art Bell:  
 Depend on it, Ken. Thank you, my friend. Sleep tight.

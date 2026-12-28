@@ -371,7 +371,37 @@ No, sir. You may not. Let me finish, okay? No, there's a joke. There was a joke 
 That's your website, is it?
 
 [00:22:22] Richard C. Hoagland:  
-Let me finish. You have been pointing fingers from the other side of Atlantic to anybody here in the States. And likewise, we have been looking to very suspicious because this story did start in the United Kingdom. May I please finish, sir? May I finish?
+Let me finish. You have been pointing fingers from the other side of Atlantic to anybody here in the States. And likewise,
+
+[00:22:28] Paul Dore:  
+No, you're wrong there, because-
+
+[00:22:28] Richard C. Hoagland:  
+We have been looking to you,
+
+[00:22:30] Paul Dore:  
+Ah, you see-
+
+[00:22:30] Richard C. Hoagland:  
+And we have been very suspicious because this story-
+
+[00:22:33] Paul Dore:  
+You're wrong.
+
+[00:22:33] Richard C. Hoagland:  
+Did start in the United Kingdom.
+
+[00:22:34] Paul Dore:  
+Can you let me get a word in edgeways, then?
+
+[00:22:35] Richard C. Hoagland:  
+May I please finish, sir?
+
+[00:22:36] Art Bell:  
+All right.
+
+[00:22:36] Richard C. Hoagland:  
+May I finish?
 
 [00:22:37] Art Bell:  
 Yes, but go ahead, Richard.

@@ -1752,10 +1752,7 @@ Okay. Thanks.
 All right. Yeah, coming right up. All right, everybody. If you now have a cat on your lap, remove it. Trust me. Trust me. You don't want a cat on your lap when I play this. This sound is guaranteed to absolutely drive any cat totally insane. I believe this. I'm just my own belief. I believe this to be the sound of a cat getting its tail stepped on. At least that's what it sounds like to me. And it's it must be real because this this sound this sound really does freak out cats. I guess they all know it. The dreaded foot on the tail, you know that. I think they all fear. Anyway, they know that sound. I mean, they know that feeling. And so I'm now going to play the cat sound. If you wish, turn your radio up and observe your cat at a safe distance. That's my advice to you. Now there of course there's the occasional cat that's lazy as hell and doesn't care, but I assure you the majority of cats go crackers when they hear this. Now what did your cat do? I'll repeat it here in a little while just in case you missed it. But it's you know the people I really feel sorry for, the ones that are listening in bed. You know cats love to get get on bed and sleep with you down toward the bottom, and that that sound drives a cat insane, absolutely insane. I've got computers all over the house, and I put that sound. You know, I put it's a wave, and I put it in so that when I go into Windows, it makes that sound, or when I exit Windows, it makes that sound. And I've got, of course, three cats in my household, and they all are slowly becoming, by the day, more neurotic. All right, on my A and E line, you're on the air. Hello.
 
 [01:33:23] Caller 24 (Davros):  
-Hello, Art Bell.
-
-[01:33:25] Caller 24 (Davros):  
-This is Davros from the planet Skaro.
+Hello, Art Bell. This is Davros from the planet Skaro.
 
 [01:33:28] Art Bell:  
 Skaro.

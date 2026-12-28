@@ -668,10 +668,16 @@ That would have been my reaction, right? Did they make a report on this, or how 
 No, no. Again, as I say, the majority are situations where the police or someone has called us in to try to determine, do an exorcism if possible. To my knowledge, even though these are police officers who have you know read my books, who have made contact, who sure, you know, who believe in a larger reality.
 
 [00:50:48] Art Bell:  
-You're probably though the last turn they make in trying to.
+You're probably though the last turn they make in trying to-
 
 [00:50:52] Brad Steiger:  
-Oh, of course, of course, of course. And, you know, again, that seems unfair on one level, but I understand that. I understand that because everyone wants to explain it. And first, you go to your chief and say, you know, we have a haunting here, and he says, right, you've been working too hard. Mary better take some leave. So this was almost all done unofficial. But I can say I've done it with police captains, lieutenants, chiefs of entire areas in major cities across the United States. You know, but it's all done on the QT unofficially.
+Oh, of course.
+
+[00:50:52] Art Bell:  
+Yeah.
+
+[00:50:53] Brad Steiger:  
+Of course, of course. And, you know, again, that seems unfair on one level, but I understand that. I understand that because everyone wants to explain it. And first, you go to your chief and say, you know, we have a haunting here, and he says, right, you've been working too hard. Mary better take some leave. So this was almost all done unofficial. But I can say I've done it with police captains, lieutenants, chiefs of entire areas in major cities across the United States. You know, but it's all done on the QT unofficially.
 
 [00:51:22] Art Bell:  
 All right, and this is going to be unofficial too, Brad. Nicole Brown Simpson and Ron Goldman died terrible physical deaths. O.J. Simpson's been acquitted of those murders. Nevertheless, they died terrible deaths. Would you expect that to be the kind of case? And I'm going to hold this a good hook. We're at the bottom of the hour, but I'm going to ask you when we come back if you would expect that to be the kind of case that would produce after energy.

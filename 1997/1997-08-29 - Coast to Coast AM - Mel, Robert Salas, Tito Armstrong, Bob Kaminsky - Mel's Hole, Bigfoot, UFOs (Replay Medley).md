@@ -2800,8 +2800,11 @@ The one that's going to get us all.
 [02:02:31] Art Bell:  
 Going to get us all?
 
-[02:02:33] Art Bell:  
-Yeah. Doomsday.
+[02:02:31] Caller 20:  
+Yeah.
+
+[02:02:31] Art Bell:  
+Doomsday?
 
 [02:02:33] Caller 20:  
 We got a long time for that.
@@ -3488,10 +3491,7 @@ Well, we have the radio on. I guess we could turn that off.
 Okay, that's a good idea. That'll help.
 
 [02:46:52] Robert Salas:  
-Marilyn, will you turn the radio off? Marilyn,
-
-[02:46:56] Art Bell:  
-Marilyn.
+Marilyn, will you turn the radio off? Marilyn? Marilyn!
 
 [02:46:59] Robert Salas:  
 All right. Well, it's

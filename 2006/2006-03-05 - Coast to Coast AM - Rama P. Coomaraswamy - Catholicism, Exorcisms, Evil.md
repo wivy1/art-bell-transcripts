@@ -1525,11 +1525,17 @@ Hello.
 [01:40:40] Art Bell:  
 Hello.
 
-[01:40:41] Caller 13 (Tim):  
-Hello, Tim from Asheville.
+[01:40:41] Rama P. Coomaraswamy:  
+Hello.
+
+[01:40:42] Caller 13 (Tim):  
+Tim from Ashville,
 
 [01:40:43] Art Bell:  
 Yes, sir.
+
+[01:40:43] Caller 13 (Tim):  
+New York.
 
 [01:40:44] Art Bell:  
 Yes, sir.
@@ -1678,11 +1684,11 @@ Fire away. Go ahead.
 [01:49:10] Caller 15 (Michael):  
 Yeah, he did. He did that that experiment with monkeys for about 20 or 30 years. I think he did it probably a total of 10 times. And his goal, and he still is working on, even though he's retired from surgery. But his goal is to have that done with humans, because sometimes you have somebody who is brain dead, like Terri Schiavo, you know, the girl in Florida,
 
-[01:49:30] Caller 15 (Michael):  
-And
+[01:49:30] Rama P. Coomaraswamy:  
+Mm-hmm.
 
-[01:49:31] Caller 15 (Michael):  
-Somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of looked at him and you know kind of just gave him a look to my uncle and-
+[01:49:30] Caller 15 (Michael):  
+And somebody who is dead from the neck down, who's paralyzed, like Christopher Reeve, and you know his goal in science is to do. You know it sounds so radical and horrible, but it's sort of like an organ transplant, but with the head. And so he got into a discussion, my uncle, with the Pope about where the soul resides, and it was my uncle's opinion that the soul is in the brain, and the Pope kind of looked at him and you know kind of just gave him a look to my uncle and-
 
 [01:50:03] Art Bell:  
 Which Pope?
@@ -1733,7 +1739,13 @@ That's quite. That's quite a while.
 It is.
 
 [01:51:17] Rama P. Coomaraswamy:  
-Right, but it still did not involve connecting up the spinal cord.
+Right, but it still
+
+[01:51:17] Caller 15 (Michael):  
+Indeed it is.
+
+[01:51:18] Rama P. Coomaraswamy:  
+did not involve connecting up the spinal cord.
 
 [01:51:23] Art Bell:  
 Right.
@@ -1850,7 +1862,13 @@ Yes, is this me, Art?
 It's you.
 
 [01:56:34] Caller 18:  
-Okay, I didn't hear you say East Coast. Or East of the Rockies, Father. I'm a Catholic. I used to go to mass every day. I moved to this small town in Wisconsin, and the priest doesn't even know the order of the mass. I mean, sometimes he'll. No, I mean I don't like the new mass either, but sometimes he'll consecrate the body and not or the blood and not not the bread and or vice versa and so I just quit going. I still-
+Okay, I didn't hear you say East Coast. Or East of the Rockies. Father,
+
+[01:56:39] Rama P. Coomaraswamy:  
+Yes.
+
+[01:56:39] Caller 18:  
+I'm a Catholic. I used to go to mass every day. I moved to this small town in Wisconsin, and the priest doesn't even know the order of the mass. I mean, sometimes he'll. No, I mean I don't like the new mass either, but sometimes he'll consecrate the body and not or the blood and not not the bread and or vice versa and so I just quit going. I still-
 
 [01:57:03] Rama P. Coomaraswamy:  
 Well, I think you were wise.
@@ -1874,13 +1892,16 @@ And what answer do you have for them?
 Well, unfortunately, I don't have a ready answer for all of them. There are people who are there is a there is a book published by Father Morrison, and it's on a web page. I think it's `www.traditio.org`, which lists where traditional masses can be found. If one lives near one of those locations, then one, of course, is blessed and one can get to the traditional mass. But by and large, the traditional mass and the traditional priest, we have returned to the time of the catacombs.
 
 [01:58:29] Art Bell:  
-Father, I guess I'd like to understand and ask you this: If the church is not saying the traditional mass now, and the church, you're virtually saying the church is not valid. What
+Father, I guess I'd like to understand and ask you this: If the church is not saying the traditional mass now, and the church, you're virtually saying the church is not valid.
 
-[01:58:43] Art Bell:  
-Is it that is is replacing replacing what was? Well, I think,
+[01:58:41] Rama P. Coomaraswamy:  
+Mm-hmm.
 
-[01:58:52] Rama P. Coomaraswamy:  
-As I explained in my book on The Destruction of the Christian Tradition, that if it if the tradition is destroyed, a certain vacuum is created, and into this we have all kinds of new religions, new age religions, various different groups claiming to be a source of truth,
+[01:58:42] Art Bell:  
+What is it that is replacing what was?
+
+[01:58:51] Rama P. Coomaraswamy:  
+Well, I think, as I explained in my book on The Destruction of the Christian Tradition, that if it if the tradition is destroyed, a certain vacuum is created, and into this we have all kinds of new religions, new age religions, various different groups claiming to be a source of truth,
 
 [01:59:16] Art Bell:  
 But my question wasn't so much what else has sprung up. My question was within the church itself, if it's replaced what was traditional with something else, then what is it? What is the goal of what they're doing now?

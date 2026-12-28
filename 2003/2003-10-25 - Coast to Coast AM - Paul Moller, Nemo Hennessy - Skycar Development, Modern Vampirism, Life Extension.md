@@ -1646,10 +1646,16 @@ We practice a discipline to break free of mental delusions and to unite the two 
 But a lot of people would say vampirism is a delusion.
 
 [02:14:40] Nemo Hennessy:  
-Oh well, of course, and in fact, there's good reason to believe that this has been promoted. We actually are in favor of the concept that people, frankly, in group, reject the reality of vampirism. We
+Oh well, of course, and in fact, there's good reason to believe that this has been promoted. We actually are in favor of the concept that people, frankly, in group, reject the reality of vampirism. We- Yeah, really.
 
 [02:14:54] Art Bell:  
-You do? Yeah. In other words, you don't actually want people to believe it?
+You do?
+
+[02:14:55] Nemo Hennessy:  
+Yeah.
+
+[02:14:56] Art Bell:  
+In other words, you don't actually want people to believe it?
 
 [02:15:03] Nemo Hennessy:  
 Fundamentally, no. We actually end with the people who actually become members of the temple. We discourage belief entirely. Everything that we are involved with is intended to be self-validated.

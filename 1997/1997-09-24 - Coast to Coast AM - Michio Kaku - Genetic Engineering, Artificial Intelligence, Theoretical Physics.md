@@ -914,7 +914,13 @@ You bet.
 Okay. Now I know that because Carl Sagan, who was a friend of mine, asked us in his book. You know, he was stuck. You know, he was writing this science fiction novel about Contact, and he had a problem. How do you go across millions of light years or thousands of light years without having to wait thousands of years and millions of years? And we told him it's very simple. You would have to access the power of a star and open up a wormhole. Okay. However, we were also very careful to tell him that the energy necessary to open up this wormhole is not to be found on the Earth. Don't believe any inventor who says I found the wormhole in my basement. The energy is beyond anything on the Earth.
 
 [01:30:20] Art Bell:  
-All right, all right. But again, the question was rather than traveling through a wormhole, what are the possibilities of? And I'm just reaching now. Some sort of communication that would in effect be thrust through that hole, allowing communication prior to transportation.
+All right, all right.
+
+[01:30:20] Michio Kaku:  
+I'm talking about the energy of a star.
+
+[01:30:21] Art Bell:  
+But again, the question was rather than traveling through a wormhole, what are the possibilities of? And I'm just reaching now. Some sort of communication that would in effect be thrust through that hole, allowing communication prior to transportation.
 
 [01:30:41] Michio Kaku:  
 Yes. Before we put any humans through one of these things, right? We're going to have to test it. Mainly test it first by sending subatomic particles through. You know, very, very simple radiation through, such as instability, and see what happens at the other end. Because of course these things could be unstable. That's one of the sources of controversy among scientists right now. How long will this hole stay open? Some physicists have claimed that when you walk through this hole, it'll collapse on you. And of course that's horrible if you send you know a test pilot through this wormhole and it collapsed on them, they can't come back.

@@ -931,20 +931,23 @@ Will be forced upon us.
 [01:18:45] Ronald Klatz:  
 Well, Art, I disagree.
 
-[01:18:46] Vernon A. Howard:  
-You
+[01:18:47] Vernon A. Howard:  
+You do?
 
 [01:18:47] Art Bell:  
-Do it.
-
-[01:18:48] Unknown Speaker 1:  
 Good.
 
-[01:18:48] Ronald Klatz:  
-I disagree with you know. I hate to disagree with Doctor Howard because I such great respect.
+[01:18:48] Vernon A. Howard:  
+Good. Okay.
 
-[01:18:52] Vernon A. Howard:  
-No, that's wrong. Come on.
+[01:18:48] Ronald Klatz:  
+I disagree with- you know, I hate to disagree with Doctor Howard because I have such great respect for him.
+
+[01:18:51] Vernon A. Howard:  
+No, come on, Ron.
+
+[01:18:52] Art Bell:  
+No, let's rock. Come on.
 
 [01:18:53] Ronald Klatz:  
 But I have to disagree with this. Now, you know what Doctor Howard hasn't told you and what we haven't brought up, and I think it's really important. And this is, by the way, this is a historic show, Art. Again, you're at the very cutting edge of technology and of social issues. This is a the issue of the ageless society and anti-aging medicine has not been addressed by the media. Period. This is the first time in the history of the world, by the way, I must say, because you know I'm the guy who came up who coined the term anti-aging medicine, and so I'm often sought out by the media when they go to discuss these issues.
@@ -1944,12 +1947,15 @@ The only catch is we would like to link it to enlightenment, so that it becomes 
 Yes. Well. All right. Then this question: How do your guests feel that religion and spirituality will be affected by the existence or the use of anti-aging technology? Will there be a backlash by the traditional mainstream religions? So will be people become more spiritual, or would they tend to become less so? Doctor Howard, this is your your yeah, right.
 
 [02:46:53] Vernon A. Howard:  
-This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand, or to grotesque extremes of materialism on the other.
+This is asking me to be a prophet, not not merely a philosopher. Well, I think it will vary greatly from one religion or even subset of religion to another. Some may become really quite wrapped up in the natural unnatural distinction, like one of the earlier questioners on the issue of contraception. Others may see it as I hinted in the comment a while back, as an opportunity for increased spirituality, in the sense that one needn't feel so rushed at life, one needn't feel the kind of desperation that I think drives people either to fanatical extremes on the one hand,
 
-[02:47:48] Art Bell:  
+[02:47:45] Art Bell:  
 Yes.
 
-[02:47:49] Unknown Speaker 2:  
+[02:47:45] Vernon A. Howard:  
+Or to grotesque extremes of materialism on the other.
+
+[02:47:48] Art Bell:  
 Yes.
 
 [02:47:50] Vernon A. Howard:  
@@ -2097,10 +2103,10 @@ Hello, Tom.
 [02:58:55] Caller 5 (Tom):  
 Hi. Quick comment on the religious aspect. I think if sickness and death good for the soul, I doubt if Jesus would have gone around curing the sick and raising the dead. Although some of his contemporaries, very authorities, claimed he was doing the work of the devil, I think they were wrong. Question two, two questions, if I could quickly. Number one, is it possible that they will find a medical for boredom, some sort of genetic correction,
 
-[02:59:31] Art Bell:  
-Or how about a mood altering drug? We've got to.
+[02:59:32] Art Bell:  
+Or how about a mood-altering drug? We've got a few of those.
 
-[02:59:33] Caller 5 (Tom):  
+[02:59:34] Caller 5 (Tom):  
 Well, because boredom would be the issue, and another completely different question is: finally, in the end, don't we have to die to be with God?
 
 [02:59:44] Art Bell:  

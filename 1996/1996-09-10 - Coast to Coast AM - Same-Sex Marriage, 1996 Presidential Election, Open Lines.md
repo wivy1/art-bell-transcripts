@@ -912,8 +912,11 @@ I hope so. You know, I mean,
 [01:12:10] Art Bell:  
 I'm not. I'm not sure. I hope so. And look, I appreciate your call, sir. I have. I I will admit to you on the air. I have a profound prejudice for which I can't make a good argument. Which probably ought to be telling me something. And I. It's right now. That is, as I said, a bridge too far for me somehow. It's just a bridge too far. It's a jump I can't make. And I don't have a sufficient argument to present. A Behind it, which probably means it's a prejudice on my part. I admit it. I don't know what I'm going to do about it, or if I can do something about it. I will think about it. That's all I can say. I think the second part, the Senate was dead wrong. I don't think anybody ought to be fired because of their sexual preference, unless it is obviously affecting their job, and then an employer always has a right to take action. So I'm again, I'm very much opposed to what they did there, and that was a close vote, 50 to 49, and I think it's a little shameful that we did not choose to protect people, as we do for many other reasons. I mean, why fire somebody just because you become aware of their sexual proclivities? If it affects their job, then yeah. And but that's even true with a heterosexual, right? You wouldn't fire somebody just because they're heterosexual. You might fire them if they're out on the front counter hustling your customers, heterosexually. So it would depend on a lot of things. But this issue of gay marriage, tough, hard, really tough and hard for me, because I think of my background, my childhood, my upbringing, everything I've always thought, things I still think, a prejudice definitely on my part, but I think I am reflective of the majority of the American people. So maybe the answer is it's just not yet time. I don't know. I think the Supreme Court is likely to look at it as the Hawaiian Court has, and you know, actually the good and logical arguments are on the side of the gays. You want to know the truth? Freedom. Freedom certainly means allowing things that you personally don't necessarily agree with, or it's not freedom. That's a good argument. What is a sufficient argument on the other side? I'm repelled by it. That's the best I can do. And it probably, in long run, is not good enough. Hard, very hard. West of the Rockies, you're on the air. Hello.
 
-[01:15:18] Art Bell:  
-Hi. Hi.
+[01:15:18] Caller 14 (Misty):  
+Hi.
+
+[01:15:19] Art Bell:  
+Hi.
 
 [01:15:19] Caller 14 (Misty):  
 Hi. This is Misty.

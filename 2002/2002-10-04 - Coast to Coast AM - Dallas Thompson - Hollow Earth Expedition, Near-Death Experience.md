@@ -311,7 +311,25 @@ Yes, you did.
 Oh, but that I could, and I'll tell you something else about your cell phone. When you yell, it's very ineffective. It distorts.
 
 [00:29:36] Caller 3:  
-Well, let me speak in a calmer voice then, because I was not yelling. I was bringing forth the love of the new revelation, and we are entering a time, Mister Bell. Yes. The end time. Yes. Well, as the clock ticks one minute to midnight, we must embrace. And you see, you have never allowed me to bring forth the new revelation in a proper manner.
+Well, let me speak in a calmer voice then, because-
+
+[00:29:40] Art Bell:  
+That'll be a pleasure.
+
+[00:29:40] Caller 3:  
+I was not yelling. I was bringing forth the love of the new revelation, and we are entering a time, Mister Bell.
+
+[00:29:48] Art Bell:  
+Yes.
+
+[00:29:48] Caller 3:  
+The end time.
+
+[00:29:50] Art Bell:  
+Yes. Well, it- Yeah, we do agree.
+
+[00:29:50] Caller 3:  
+Now, as the clock ticks one minute to midnight, we must embrace. And you see, you have never allowed me to bring forth the new revelation in a proper manner.
 
 [00:30:02] Art Bell:  
 Bring it forth, brother. Bring it forth.

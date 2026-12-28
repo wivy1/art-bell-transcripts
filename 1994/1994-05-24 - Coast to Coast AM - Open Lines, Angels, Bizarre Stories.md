@@ -470,13 +470,19 @@ But why would it not be reasonable to assume that it is a protective mechanism o
 [00:36:59] Caller 5:  
 The mind, physiologically, would have to assume that there is no way out, and so once it makes that assumption, it must enter into another dimension of reality.
 
-I think that much of the world is like our physical, much of ourselves is like our physical world. You know, where there's all this huge 75% is ocean, and man lives on 25% of land. I think we're 75% spiritual, but we focus so much on our bodies, on the physical. That's true. Illegal aliens, they're just people, you know.
+I think that much of the world is like our physical, much of ourselves is like our physical world. You know, where there's all this huge 75% is ocean, and man lives on 25% of land. I think we're 75% spiritual, but we focus so much on our bodies.
+
+[00:37:39] Art Bell:  
+On the physical. That's true.
+
+[00:37:39] Caller 5:  
+Like calling Mexicans illegal aliens. They're just people, you know.
 
 [00:37:44] Art Bell:  
-Right.
+Right. Right.
 
-[00:37:44] Caller 5:  
-Right. But I don't know. I'm pretty sure that it's real because of the effect that it has on people's lives, and that when the mind is so convinced of death and destruction, and yet still it results in life and hope, then you have to give it some credence, even if you can't measure it. You can measure it by its result.
+[00:37:45] Caller 5:  
+But I don't know. I'm pretty sure that it's real because of the effect that it has on people's lives, and that when the mind is so convinced of death and destruction, and yet still it results in life and hope, then you have to give it some credence, even if you can't measure it. You can measure it by its result.
 
 [00:38:10] Art Bell:  
 Oh, where are you, pray tell?
@@ -3627,10 +3633,10 @@ And I want to talk to you about gold.
 Ah,
 
 [03:14:18] Caller 41:  
-You've been asking somebody to tell you about gold.
+You've been asking somebody to call you about gold.
 
-[03:14:20] Art Bell:  
-Gold, yes, gold.
+[03:14:19] Art Bell:  
+Gold. Gold, yes, gold.
 
 [03:14:21] Caller 41:  
 I know you love it, but tell you about myself. I'm a jeweler.

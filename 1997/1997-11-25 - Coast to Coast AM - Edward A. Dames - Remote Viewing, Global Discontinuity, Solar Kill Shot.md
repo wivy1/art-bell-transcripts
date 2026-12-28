@@ -1643,7 +1643,19 @@ Art Bell is taking your calls in the Kingdom of Nye from east of the Rockies at 
 Guess not. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM with Major Ed Dames, PSI TECH's Ed Dames, as a guest, and we are going to bore in on the phones this hour. Stores everywhere, indeed. All right. I have, I've got that photograph on my live studio cam. If you go to my website and click on the studio cam, you'll see the Star Registry frame. It's a great big thing. I mean, it's probably like sixteen by twenty or something. Big. I've also got in front of me somebody just refaxed it again from the Washington Post. I guess you can check this out if you want at `washingtonpost.com`. Associated Press story with regard to Malaysia Kuala Lumpur. Anxious to clear its skies, Malaysia will try Russian technology touted to create cyclones that chase away haze. The state-owned Russian company, state-owned, yeah, right, has promised that the first demonstration will be free. Malaysia says, quote, since it doesn't cost us anything, there is no harm in allowing them to demonstrate it to us. Skies from Thailand to Australia have been clogged with thick haze for four months now, endangering the health of millions. The Russians claim they have a satellite that can do this, and they're about to try it. And no, it does not come under the treaty that bars weather modification because Malaysia is allowing it. With regard to the major's presentation tonight, Darrell in LA says, "Art, quick note for what it's worth. I'm listening like a hawk for speech patterns and other indicators with respect to Ed Dames. This and my gut tells me he is convinced of what he speaks and is demonstrating the intended stress. Major Dames, how much chance is there that you could be wrong?
 
 [02:30:31] Edward A. Dames:  
-As far as I'm concerned, and it zip zero. It's going to happen. Nothing's going to get in the way. No, it will happen as will dissipate and we'll be overcome by diseases because we can't get our act together. It's almost like it's a destiny, Art.
+As far as I'm concerned, and it- zip, zero.
+
+[02:30:36] Art Bell:  
+It's going to happen.
+
+[02:30:37] Edward A. Dames:  
+Mm-hmm.
+
+[02:30:38] Art Bell:  
+Nothing's going to get in the way.
+
+[02:30:39] Edward A. Dames:  
+No, it will happen as much as the ozone layer will dissipate and we'll be overcome by diseases because we can't get our act together. It's almost like it's a destiny, Art.
 
 [02:30:54] Art Bell:  
 Huh. Somebody, my age, fifty two, John is asking, do you think the submarine service might take me back sea level? How about below it? Ask Ed.
@@ -1985,7 +1997,7 @@ Why not throw in an asteroid?
 Yeah, we got everything you'll happen. I mean,
 
 [02:54:30] Edward A. Dames:  
-You've got to direct that event somehow. And if it is just the grand mind in the universe, the mind of God, if you will, saying do this now, that's one thing. But if it has to be a mechanical, physical event, then you're going to of a flare and induce it correctly. So I would my postulate would be throwing a big rock at a certain spot and causing a splash that goes in a certain direction towards us.
+You've got to direct that event somehow. And if it is just the grand mind in the universe, the mind of God, if you will, saying do this now, that's one thing. But if it has to be a mechanical, physical event, then you're going to have to do something to induce that kind of a flare and induce it correctly. So I would my postulate would be throwing a big rock at a certain spot and causing a splash that goes in a certain direction towards us.
 
 [02:55:00] Caller 18 (Dan):  
 All right. The next point I wanted to ask you about, or there's actually two. They're interrelated. The crop circles. Maybe tie it in the crop circles with any of the remote viewing or remote viewed the crop circles to give sort of some backup with that. And then of course, I assume in your remote viewing experience that you made some contact with the ETs, and that's why you started Project Stargate.

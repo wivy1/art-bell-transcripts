@@ -764,6 +764,12 @@ A little whipped, huh? All right. So there you are in this ballroom with a milli
 Yeah, but I must say, Art, it's a bittersweet experience to be here with you tonight. It's bittersweet knowing that you're retiring soon. Okay, I mean I'm going to wish Mike Siegel the best, but he's going to have a hard time coming up to the standard you've set of intercuriosity, intelligence, treating people decently, drawing people out-you've done a marvelous job all these years.
 
 [01:05:07] Art Bell:  
+Well, he's-
+
+[01:05:07] Charles T. Tart:  
+We're gonna miss you.
+
+[01:05:08] Art Bell:  
 Well, thank you, thank you very much. I think he's going to do just fine. Now, let's begin by talking about that which apparently science is just beginning to recognize, which is idiotic. Consciousness itself-it is-it's my God-it's integral. It's what we are. It's who we are.
 
 [01:05:29] Charles T. Tart:  
@@ -1508,16 +1514,22 @@ Yeah, that's right. Religion, every religion also says, you know, there'll be re
 You put the academic seal of approval on remote viewing earlier.
 
 [02:20:20] Charles T. Tart:  
-Well, I did a little bit toward it. Other people's work was much more important than mine.
+Well, I did a little bit toward it. Other people's work was much more important than mine. I just-
 
 [02:20:24] Art Bell:  
 That's all right. You said it's real.
 
 [02:20:27] Charles T. Tart:  
-Okay, right? Sure. Give. Let me give the academic seal of approval. What's that? It's real.
+Okay.
 
-[02:20:32] Art Bell:  
-All right. When one remote views, I have talked to so many remote viewers, and every one of them will tell me that in the course of remote viewing, you know, whether they're looking for a gas canister in Iraq or you know what the Russians are doing with biological or chemical weapons, or something like that. They all of a sudden have encountered entities and beings that are obviously non-human in those endeavors. I mean that it's just been something that has come uninvited. So that makes me ask you about the realm that people are in when they're exercising these kinds of disciplines. What do we know about the nature of that realm that they would see beings of these sorts?
+[02:20:28] Art Bell:  
+Right?
+
+[02:20:28] Charles T. Tart:  
+Sure. Give- let me give the academic seal of approval. What the heck.
+
+[02:20:31] Art Bell:  
+It's real. All right. When one remote views, I have talked to so many remote viewers, and every one of them will tell me that in the course of remote viewing, you know, whether they're looking for a gas canister in Iraq or you know what the Russians are doing with biological or chemical weapons, or something like that. They all of a sudden have encountered entities and beings that are obviously non-human in those endeavors. I mean that it's just been something that has come uninvited. So that makes me ask you about the realm that people are in when they're exercising these kinds of disciplines. What do we know about the nature of that realm that they would see beings of these sorts?
 
 [02:21:28] Charles T. Tart:  
 That's tricky. Okay, we know people certainly have these experiences of encountering, shall we call them, non-physical entities.
@@ -1625,16 +1637,22 @@ That's what Ingo said.
 Yeah, you know, when I was invited to be a consultant on this stuff a long time ago, I was very ambivalent about it. I didn't like the idea of secret government programs, which was what it was. But I thought about this security issue. I said, you know, the Russians are doing it, and who knows who else? And better intelligence probably prevents wars instead of causing them. Right? Very few people will go to war if they think they know you're coming. They want to surprise you. So I soothe my conscience that way.
 
 [02:27:37] Art Bell:  
-We said something earlier that's going to get a lot of nasty emails about Christianity being a perversion of.
+We said something earlier that's going to get a lot of nasty emails about Christianity being a perversion of-
 
 [02:27:45] Charles T. Tart:  
-Did you notice I cleverly didn't comment on it? Yeah, you. Well,
+Did you notice I cleverly didn't comment on it?
 
-[02:27:50] Art Bell:  
-Yeah.
+[02:27:48] Art Bell:  
+Yeah, you- Well, yeah.
 
 [02:27:50] Charles T. Tart:  
-I because I really don't agree with of spirituality in the sense you know if you go back to the original teachings with of Jesus I think that's very inspiring. Then if you look what's happened to them in terms of a lot of the organizations that have arose, some of them have been cruel, nasty, psychopathological. But that happens in all religions. That seems to be part of our human condition. I mean, I respect anyone who's a Christian who is kind to other people and tries to be understanding and live a good life. I don't have much respect for people of whatever persuasion who are just closed-minded and narrow and think they're superior to everybody else.
+I- 'cause I really don't agree with-
+
+[02:27:53] Art Bell:  
+Of spirituality.
+
+[02:27:54] Charles T. Tart:  
+In the sense you know if you go back to the original teachings with of Jesus I think that's very inspiring. Then if you look what's happened to them in terms of a lot of the organizations that have arose, some of them have been cruel, nasty, psychopathological. But that happens in all religions. That seems to be part of our human condition. I mean, I respect anyone who's a Christian who is kind to other people and tries to be understanding and live a good life. I don't have much respect for people of whatever persuasion who are just closed-minded and narrow and think they're superior to everybody else.
 
 [02:28:24] Art Bell:  
 Well, what about the biblical concept of heaven and hell, though? That's pretty straight stuff in the Bible.

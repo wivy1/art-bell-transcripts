@@ -1727,7 +1727,13 @@ Well, go find your friend and have your friend teach you.
 Yeah, that's a concept.
 
 [02:10:11] Art Bell:  
-It is. All right.
+It is.
+
+[02:10:12] Caller 25:  
+Yeah, right on.
+
+[02:10:13] Art Bell:  
+All right.
 
 [02:10:13] Caller 25:  
 Okay. Thank you, sir.
@@ -3351,10 +3357,16 @@ My wife thinks I'm slightly deranged, but what else is new?
 My wife knows I am. So.
 
 [03:10:54] Caller 46:  
-In fact, the other night, I on Friday night listening to Richard Hoagland, I had began my morning on Friday at 3:30, and I ended it at 2 Saturday morning because I couldn't go to sleep listening to that. So, I'm very honored, and I'm just really taken with your show. I want to say I'm your biggest newfound fan up in the Seattle area. Actually, calling from a place called Mukilteo.
+In fact, the other night, I on Friday night listening to Richard Hoagland, I had began my morning on Friday at 3:30, and I ended it at 2 Saturday morning because I couldn't go to sleep listening to that. So, I'm very honored, and I'm just really taken with your show. I want to say I'm your biggest newfound fan up in the Seattle area.
+
+[03:11:15] Art Bell:  
+Oh, thank you.
+
+[03:11:15] Caller 46:  
+Actually, calling from a place called Mukilteo.
 
 [03:11:17] Art Bell:  
-Wow, I've never heard from that place.
+Wow, I've never heard from that place before.
 
 [03:11:19] Caller 46:  
 Yeah, you thought Pahrump? Is that what it is?

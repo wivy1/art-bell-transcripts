@@ -1416,7 +1416,10 @@ Paul, I think you know it when you do it.
 Yeah, exactly.
 
 [02:36:00] Art Bell:  
-Listen, we're at the end, Paul. I can't control the father said.
+Listen, we're at the end, Paul. I can't control-
+
+[02:36:03] Paul F. Eno:  
+The father said-
 
 [02:36:04] Art Bell:  
 Paul.

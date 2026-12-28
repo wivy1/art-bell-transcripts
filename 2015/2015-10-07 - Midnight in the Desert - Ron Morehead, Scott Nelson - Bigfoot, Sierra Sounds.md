@@ -796,11 +796,11 @@ How do I know the difference between the Bigfoot whistle and did you say Warren?
 [01:06:31] Ron Morehead:  
 Warren Johnson.
 
-[01:06:32] Ron Morehead:  
-Yeah, he's the one that whistled.
+[01:06:32] Art Bell:  
+Uh-huh. Yes.
 
-[01:06:34] Ron Morehead:  
-Oh, you can I can hear it. I don't know if you can. It's kind of a background whistle back, but it sounds like a human whistle.
+[01:06:32] Ron Morehead:  
+Yeah, he's the one that whistled. Oh, you can- I can hear it. I don't know if you can. It's kind of a background whistle back, but it sounds like a human whistle.
 
 [01:06:39] Art Bell:  
 That's why I'm playing them twice because

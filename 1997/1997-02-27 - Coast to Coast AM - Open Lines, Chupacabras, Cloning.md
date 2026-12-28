@@ -931,7 +931,13 @@ Can I tell you one weird thing too, though?
 A weird thing?
 
 [01:19:25] Caller 12:  
-They're finding, yeah, in Seattle they found just recently two different dogs that have been killed and skinned, and that just freaks me out.
+They're finding, yeah, in Seattle they found just recently two different dogs that have been killed and skinned in Seattle.
+
+[01:19:34] Art Bell:  
+Oh, my God.
+
+[01:19:35] Caller 12:  
+And that just creeps me out. So-
 
 [01:19:36] Art Bell:  
 Skinned?
@@ -1271,6 +1277,9 @@ All right, thank you. Yeah, it's always hard, you know, when you're really attac
 [01:30:51] Caller 16 (George):  
 Hello. Turn my radio down.
 
+[01:30:53] Art Bell:  
+Good.
+
 [01:30:53] Caller 16 (George):  
 This is George, Minneapolis, Minnesota.
 
@@ -1503,10 +1512,7 @@ Well, look, an army of chupacabras would probably rule you. Wildcard line, you'r
 If I was a dictator, I'd hang around Tom and Mary Dater.
 
 [01:44:38] Art Bell:  
-Rit, would you now? East of the Rockies, you're on the air.
-
-[01:44:42] Caller 28:  
-Hello.
+Rit, would you now? East of the Rockies, you're on the air. Hello.
 
 [01:44:44] Caller 28:  
 Hello. I'm calling from Duluth, Minnesota.

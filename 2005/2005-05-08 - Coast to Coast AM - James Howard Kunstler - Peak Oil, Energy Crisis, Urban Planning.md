@@ -266,8 +266,8 @@ Now listen, you're trying to get me off topic.
 [00:31:30] Art Bell:  
 No, no, no, no, no.
 
-[00:31:31] Caller 4 (JC):  
-Self abuse.
+[00:31:30] Caller 4 (JC):  
+The fact of self abuse.
 
 [00:31:31] Art Bell:  
 No, no.

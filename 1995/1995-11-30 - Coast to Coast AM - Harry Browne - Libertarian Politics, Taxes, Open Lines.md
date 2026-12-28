@@ -959,7 +959,13 @@ I've got a question for you, Mr. Browne. It has to do with the abortion issue. E
 All right. So let it be. It's a big one, abortion, and I suspect I know your answer. But go ahead and give it.
 
 [01:49:37] Harry Browne:  
-Well, maybe you don't know my answer. I think until science can prove otherwise, I have to assume that life begins at conception. So I am personally very, very opposed to abortion. But I don't believe that a government war on abortion is going to be any more successful than a war on drugs or a war on poverty.
+Well, maybe you don't know my answer.
+
+[01:49:40] Art Bell:  
+Maybe I don't.
+
+[01:49:40] Harry Browne:  
+I think until science can prove otherwise, I have to assume that life begins at conception. So I am personally very, very opposed to abortion. But I don't believe that a government war on abortion is going to be any more successful than a war on drugs or a war on poverty.
 
 [01:49:55] Art Bell:  
 Harry, I asked you a little while ago where there was a delta between you and the general platform. This has got to be one of those areas.
@@ -2314,7 +2320,7 @@ And I've been. I'm. I'm still probably don't have very much time, but I wanted t
 Yes.
 
 [03:11:20] Caller 27 (Christie):  
-I'm currently on disability, and this is on the subject of listening to your guest, and he had a very good point in saying taking the government out of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people-
+I'm currently on disability, and this is on the subject of listening to your guest, and he had a very good point in saying taking the government out of all of these agencies because my dealings I I am on Social Security and I currently cannot get help with my daily medication because I make too much money. Now what they're telling me is they're telling me that the people who are-
 
 [03:11:48] Art Bell:  
 You mean you make too much money by virtue of the Social Security you get

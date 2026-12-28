@@ -968,7 +968,13 @@ And
 He's always been against the military, and I don't know. You know, like I said, he didn't talk too much about.
 
 [01:15:51] Art Bell:  
-So he doesn't express, for example, against the military. Why? No. No.
+So he doesn't express, for example, against the military. Why?
+
+[01:15:56] Caller 13:  
+No.
+
+[01:15:57] Art Bell:  
+No?
 
 [01:15:58] Caller 13:  
 He doesn't. He just won't. He's kind of distant from us. I think he's got a new family.
@@ -2074,13 +2080,7 @@ Excuse me. For example, seven people got up in court today and made their own co
 Well, if they were on the side of the Freemen, yes. I don't know about Art, but I, I will say, if they- if they're in a court telling-
 
 [02:14:16] Caller 24 (Bob):  
-Well, let me ask you this, then.
-
-[02:14:18] Caller 24 (Bob):  
-Well, let me ask you, where does law come from?
-
-[02:14:21] Caller 24 (Bob):  
-Government?
+Well, let me ask you this, then. Well, let me ask you, where does law come from? Government?
 
 [02:14:22] Caller 25 (Jim):  
 Well, I believe, I believe the government is the people.

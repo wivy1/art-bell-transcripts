@@ -2212,11 +2212,8 @@ Hello there.
 [02:47:38] Art Bell:  
 Hi.
 
-[02:47:39] James McCanney:  
-Hi, Art. Good to talk to you.
-
-[02:47:41] Caller 14 (Bruce):  
-This is Bruce out in Denver, Colorado.
+[02:47:39] Caller 14 (Bruce):  
+Hi, Art. Good to talk to you. This is Bruce out in Denver, Colorado.
 
 [02:47:43] Art Bell:  
 Yes, sir.

@@ -2383,10 +2383,13 @@ Same thing. Just more corruption, more immorality, more brutality, and more real
 That's a good, accurate description. East of the Rockies, you're on the air with Doctor Martin. Hello.
 
 [02:26:25] Caller 6:  
-Yes, Doctor Martin. Sir.
+Yes, Doctor Martin?
+
+[02:26:26] Malachi Martin:  
+Sir.
 
 [02:26:27] Caller 6:  
-Yes, I I wanted to ask a question. I wanted to get your opinion on Dante's The Inferno.
+Yes, I wanted to ask a question. I wanted to get your opinion on Dante's The Inferno.
 
 [02:26:33] Malachi Martin:  
 Yes.

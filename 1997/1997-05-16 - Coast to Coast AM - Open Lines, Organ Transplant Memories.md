@@ -2516,10 +2516,10 @@ How come people think it's okay to talk about pagans like that?
 Well, they can look. This is open lines. They can say anything they want.
 
 [02:28:22] Caller 30 (Ten):  
-I know, but you know, you don't hear people calling you up really just saying things like about black people like that.
+I know, but you know, you don't hear people calling you up really just saying things like about black people like that. Sometimes they might.
 
 [02:28:27] Art Bell:  
-Sometimes they might. Oh, yes, you do.
+Are you- Oh, yes, you do.
 
 [02:28:29] Caller 30 (Ten):  
 Sometimes they might. Well, even the Pope made fun of us.
@@ -2645,7 +2645,7 @@ Is
 I said, hey,
 
 [02:30:31] Art Bell:  
-You know, I was wondering who did that. Somebody made up a dollar bill.
+You know, I was wondering who did that. Somebody made up a dollar bill with my face on it.
 
 [02:30:35] Caller 30 (Ten):  
 You look pretty good too. Hey, I just wanted to tell you, you know that guy who called or faxed in and said you're ugly and you shouldn't be on TV.

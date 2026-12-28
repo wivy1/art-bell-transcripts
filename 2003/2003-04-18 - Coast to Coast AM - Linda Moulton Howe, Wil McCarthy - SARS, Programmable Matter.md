@@ -1936,11 +1936,14 @@ Yeah, there are. I mentioned the fact that the artificial atoms are larger than 
 [02:42:17] Art Bell:  
 Gotcha. All right, east of the Rockies, you're on the air with Wil McCarthy. Hello.
 
-[02:42:21] Caller 7:  
+[02:42:23] Caller 7:  
 Good evening, gentlemen.
 
-[02:42:23] Caller 7:  
-Hi. I was wondering if your guest had possibly read the book *Synchronicity* by F. David Peat.
+[02:42:24] Art Bell:  
+Hi.
+
+[02:42:25] Caller 7:  
+I was wondering if your guest had possibly read the book *Synchronicity* by F. David Peat.
 
 [02:42:31] Wil McCarthy:  
 Have not read it.
@@ -2056,7 +2059,10 @@ Diode dots.
 [02:47:58] Caller 8 (Charles):  
 Kind of a poor cousin of other small things, where I think that a diode dot can rectify thermal heat, just like a molecule will move around perpetually.
 
-[02:48:11] Caller 8 (Charles):  
+[02:48:13] Art Bell:  
+Do you see-
+
+[02:48:13] Caller 8 (Charles):  
 I'm wondering if the electron will move around and a small amount of electrons with each diode will rectify heat, turn heat into electricity, absorb heat and make electrical power.
 
 [02:48:27] Wil McCarthy:  

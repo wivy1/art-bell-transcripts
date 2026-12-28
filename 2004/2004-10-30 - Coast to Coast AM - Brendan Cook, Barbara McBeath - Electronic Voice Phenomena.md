@@ -1761,17 +1761,20 @@ Is anybody in here?
 [01:55:39] Art Bell:  
 Yeah, I'll tell you something else. If you were fabricating that, that's a really good one. If you were fabricating that, you would fabricate it the other way around. You would fabricate it with the voice asking anybody in here, and then that would be the response.
 
-[01:55:53] Barbara McBeath:  
-Oh yeah.
+[01:55:53] Brendan Cook:  
+Oh yeah. No, I mean-
 
-[01:55:54] Barbara McBeath:  
-No, I mean we couldn't think that. None of us have this good of an imagination to come up with this.
+[01:55:55] Barbara McBeath:  
+We couldn't think that. None of us have this good of an imagination to come up with this.
 
-[01:56:01] Barbara McBeath:  
+[01:56:01] Art Bell:  
 Yeah.
 
 [01:56:02] Brendan Cook:  
-If we did, then we should be right. I mean, we should.
+If we did, then we should be writing books.
+
+[01:56:03] Barbara McBeath:  
+I mean, we should.
 
 [01:56:05] Art Bell:  
 Man, hope I'm in here. Help, I'm still in here. Now, would you be able to find out, for example, who had been in that cell last? I don't even know if it would be the last person in. It could have been somebody who died, perhaps when the prison was new.

@@ -1994,7 +1994,13 @@ In Genesis, and then in the Greek mythology we have the myth of the Titans,
 Right?
 
 [02:12:01] Richard C. Hoagland:  
-Big guys. Richard, my belief is my model here is that these aren't myths; these are history, distorted and warped by an immense amount of time, to where church fathers today, if you look them in the eye and say, "Well, what about those Nephilim, those giants?" They'll basically blow you off. They will not address the question. That's the political contingent, Art, that doesn't want to grapple with this data, and it's in part the contingent that's funding NASA.
+Big guys.
+
+[02:12:02] Caller 3:  
+Richard.
+
+[02:12:03] Richard C. Hoagland:  
+My belief is my model here is that these aren't myths; these are history, distorted and warped by an immense amount of time, to where church fathers today, if you look them in the eye and say, "Well, what about those Nephilim, those giants?" They'll basically blow you off. They will not address the question. That's the political contingent, Art, that doesn't want to grapple with this data, and it's in part the contingent that's funding NASA.
 
 [02:12:30] Art Bell:  
 Well, what about you, ma'am? Is what you're seeing compelling enough to you that we would mount a very expensive mission to go to Mars?

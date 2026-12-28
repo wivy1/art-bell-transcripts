@@ -605,13 +605,16 @@ Well, you know, I don't know that I have anything to say to such a couple myself
 Are you certain that it is not?
 
 [01:07:06] William Pierce:  
-Excuse me.
+Excuse me?
 
 [01:07:06] Art Bell:  
-Are you certain that it's not a solution?
+Are you cer-
+
+[01:07:07] William Pierce:  
+Am I certain that it's not a solution?
 
 [01:07:08] Art Bell:  
-Yes.
+Yes. Yes, mhm.
 
 [01:07:09] William Pierce:  
 Well, I don't believe it is. I mean, I've seen miscegenation increasing over the last three decades, and I've also seen the racial conflict increasing over the last three decades.

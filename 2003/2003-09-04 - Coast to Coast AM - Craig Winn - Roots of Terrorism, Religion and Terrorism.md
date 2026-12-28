@@ -1330,14 +1330,17 @@ Sure. And
 [02:02:03] Craig Winn:  
 You were to throw it up in the air on the Hudson River in a coffee can-sized container, New York would be uninhabitable for a century. 1 million people would die.
 
-[02:02:13] Art Bell:  
-That's a dirty bomb. a dirty bomb,
+[02:02:11] Art Bell:  
+That's a dirty bomb.
+
+[02:02:13] Craig Winn:  
+That's a dirty bomb.
 
 [02:02:15] Art Bell:  
-And that's thrown up with a you know a rocket-propelled grenade
+And that's thrown up with a, you know, a rocket-propelled grenade device.
 
-[02:02:20] Craig Winn:  
-Device. Right, get it 200 feet in the air and then let it explode. It's over.
+[02:02:18] Craig Winn:  
+Right, get it 200 feet in the air and then let it explode. It's over.
 
 [02:02:25] Art Bell:  
 Yeah, this is what Americans need to understand. Instead of listening to these people who say dirty bomb would be not would be a terrible event, but not a really horrible event, they're wrong, aren't they?

@@ -359,13 +359,25 @@ Yes.
 And I made a very important discovery. I discovered there was an extreme anger on the part of black women toward any black man who, after having made it financially, you know, moving on up as it were, took on a white woman or a woman of another color. There's an incredible anger.
 
 [00:38:40] Emmanuel McLittle:  
-Yes, because to black women, it represents abandonment. If that man and I disagree with you, they see it with poor black men who mix. They hate it. They hate it with a passion because that is one more man that wasn't at home providing a model for his son, that is one more man that that one of them could not marry, and they see something naturally wrong with their kind going to a different kind. It is the ultimate to a black female in rejection. It is the ultimate rejection. And you must talk to a black female who speaks with you from a point of honesty, who will tell you that one of the reasons that O.J. Simpson is free today is because there was a resentment towards of. It was denied.
+Yes, because to black women, it represents abandonment. If that man and I disagree with you, they see it with poor black men who mix. They hate it. They hate it with a passion because that is one more man that wasn't at home providing a model for his son, that is one more man that that one of them could not marry, and they see something naturally wrong with their kind going to a different kind. It is the ultimate to a black female in rejection. It is the ultimate rejection. And you must talk to a black female who speaks with you from a point of honesty, who will tell you that one of the reasons that O.J. Simpson is free today is because there was a resentment towards his wife that nobody ever spoke of.
+
+[00:39:45] Art Bell:  
+You think-
+
+[00:39:45] Emmanuel McLittle:  
+It was denied.
 
 [00:39:46] Art Bell:  
-Now you think that was a big part of the huge
+Now you think that was a big part of the decision?
+
+[00:39:48] Emmanuel McLittle:  
+A huge factor.
+
+[00:39:49] Art Bell:  
+Really?
 
 [00:39:49] Emmanuel McLittle:  
-Factor. In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you cannot get an individual to speak about in an honest sense.
+In other words, she should have never been with him. And nobody knows how O.J. Simpson and his wife got together. But the story is, she chased him. She demanded to have him. She took him away from his beautiful black wife and family. You see, and this is the kind of thing that you cannot get an individual to speak about in an honest sense.
 
 [00:40:16] Art Bell:  
 Well, I would say okay, but that happens in the white community. I mean, a lot of wives out there who have had their husbands taken away by members of the same sex.
@@ -2056,13 +2068,19 @@ No, no, no, no, no.
 It sickens me when I see President Clinton put his hand on a black man.
 
 [02:17:38] Caller 12 (Charlie):  
-It's not about. It's not about. It's not about giving anybody anything. But it's because we understand that there has to be a ladder in society and that some people in society have a head start over other people, not because they're smarter, not because they're better, but because of who they are and where they were born. And let's face it, a white guy born to a rich family, no matter how intelligent he is, is going to have a head start over a black person born in the ghetto surrounded by drugs.
+It's not about. It's not about. It's not about giving anybody anything. But it's because we understand that there has to be a ladder in society and that some people in society have a head start over other people, not because they're smarter, not because they're better, but because of who they are and where they were born. And let's face it, a white guy born to a rich family, no matter how intelligent he is, is going to have a head start over a black person born in the ghetto surrounded by drugs. That's a fact.
 
 [02:18:05] Emmanuel McLittle:  
 But I came from the ghetto.
 
 [02:18:08] Caller 12 (Charlie):  
-Absolutely, there are a lot of successful black people who came from the ghetto. How do you explain them? But isn't it? But shouldn't?
+Absolutely, there are a lot of successful black people who came from the ghetto, who did quite well.
+
+[02:18:12] Emmanuel McLittle:  
+How do you explain them?
+
+[02:18:13] Caller 12 (Charlie):  
+But isn't it- But shouldn't-
 
 [02:18:14] Emmanuel McLittle:  
 How do I explain intelligent black people who came from the ghetto?

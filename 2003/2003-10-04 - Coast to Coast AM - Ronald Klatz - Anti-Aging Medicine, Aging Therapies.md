@@ -215,10 +215,10 @@ Oh well, that's because we have a delay system here, and your responsibility as 
 Okay, I didn't know it's that delayed. Well, I heard a caller say that he knew somebody that used to jump on a trampoline and then stay up in the air.
 
 [00:39:14] Art Bell:  
-Well, he was relating the fact that I had some. You know what? It might have even been a caller, not a guest. Somebody who said they could do
+Well, he was relating the fact that I had some. You know what? It might have even been a caller, not a guest. Somebody who said they could do that.
 
 [00:39:23] Caller 5:  
-That. That's what I meant.
+That's what I meant.
 
 [00:39:25] Art Bell:  
 Yeah.
@@ -230,7 +230,7 @@ Well.
 Can you do it?
 
 [00:39:28] Caller 5:  
-Not now, but when I was a child, I did it one time. I was jumping up and down on a couch, and I went up to the ceiling. I stayed there for about a second, and then.
+Not now, but when I was a child, I did it one time. I was jumping up and down on a couch, and I went up to the ceiling. I stayed there for about a second, and then floated down, back down to the floor.
 
 [00:39:41] Art Bell:  
 I mean, you really you know you know beyond any shadow of a doubt, no question in your mind. You didn't fall back. You actually stayed in the air.
@@ -1864,16 +1864,13 @@ Wow.
 You know. Everybody that I know in Hollywood is doing it, but very few people want to admit it. About the only guy who's really been public about has been Nick Nolte.
 
 [02:20:24] Art Bell:  
-Why would that be? Why do you think people are loath to admit that they would take?
+Why would that be? Why do you think people are loath to admit that they would take-
 
 [02:20:29] Ronald Klatz:  
-Because.
+Because-
 
 [02:20:29] Art Bell:  
-Pill
-
-[02:20:30] Art Bell:  
-Is a meal.
+Twenty pills a meal, for example?
 
 [02:20:31] Ronald Klatz:  
 Because they're supposed to be beautiful and superior, you know, just as a broad, as a genetic kind of thing. And if it's unnatural or appears to be unnatural somehow, that diminishes them. I think it's a, I think it's kind of a ridiculous attitude, but you know, it's a pervasive attitude still.

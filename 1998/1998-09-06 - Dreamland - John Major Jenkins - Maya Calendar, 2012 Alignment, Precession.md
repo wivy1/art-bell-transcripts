@@ -956,7 +956,7 @@ There are. I would, you know, I. Well, personally, in my own work with mythologi
 Oh, you would say yes. Yeah. So many New Age devotees would not say yes. That you surprised me.
 
 [01:36:36] John Major Jenkins:  
-Oh, you know, I've worked with other people that are doing incredible work with the Galactic Center, and they're looking at ancient mythologies. For example, Jay Weidner and Vincent Bridges are writing a book called "Monument to the Edge of Time." It's a fascinating exploration.
+Oh, you know, I've worked with other people that are doing incredible work with the Galactic Center, and they're looking at ancient mythologies. For example, Jay Weidner and Vincent Bridges are writing a book called "Monument to the Edge of Time." It's a fascinating exploration of the alchemical tradition.
 
 [01:36:52] Art Bell:  
 Oh, it's a fascinating title, "Monument to the Edge of Time."

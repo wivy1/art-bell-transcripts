@@ -1456,10 +1456,10 @@ Not only for you, but your wife, your kid, and your dog.
 Oh my! And your dog?
 
 [01:42:19] Edmund Pankau:  
-Your dog. You know, he's on the payroll too.
+Your dog. You know, he's on the payroll too. But it is. It's a big write-off.
 
-[01:42:21] Art Bell:  
-But I now see how you've arrived where you have arrived at it. So in other words, if you're in Belize, even your dog Fred gets a $70,000 deduction?
+[01:42:26] Art Bell:  
+Well, I now see how you've arrived where you have arrived at, Ed. So in other words, if you're in Belize, even your dog Fred gets a $70,000 deduction?
 
 [01:42:37] Edmund Pankau:  
 If you choose to do that. Yes. But basically, with my wife and my son and myself, that's $210,000 a year.
@@ -2140,10 +2140,10 @@ And to Ed, I've read a couple of your books.
 All right.
 
 [02:25:32] Caller 12:  
-I wanted to get the word out or let you explain because I'm not really that familiar with it. But the word expatriate seems to carry a negative connotation, and I would like for you to explain that a little bit because I've read where several people, I say I've read where several people I've known, several people in reality, that have went to Costa Rica and Belize, et cetera, and more or less sent their passport home. Would you further explain the word expatriate?
+I wanted to get the word out or let you explain because I'm not really that familiar with it. But the word expatriate seems to carry a negative connotation, and I would like for you to explain that a little bit because I've read where several people, I say I've read where several people I've known, several people in reality, that have went to Costa Rica and Belize, et cetera, and more or less sent their passport home. Would you further explain the word expatriate? I don't think that means what most people think, as far as giving up-
 
-[02:26:09] Art Bell:  
-I don't think that means what most people think, as far as- Good point. Actually, both are. One, expatriate does have a negative connotation to it here, right, Ed?
+[02:26:13] Art Bell:  
+Okay, that's a- you know, it's a pretty good point. Actually, both are. One, expatriate does have a negative connotation to it here, right, Ed?
 
 [02:26:23] Edmund Pankau:  
 It does, and it has in the past. Today, they have a new term. It's called PT, which is either previous taxpayer or perpetual traveler, and that's the new terminology.
@@ -2329,7 +2329,13 @@ They weren't able to find it, so I was wondering, when Y2K comes, you know, is i
 Well, some of it may happen, but again, if they really go back and look manually, the computer isn't everything it's cracked up to be, and much of the records from before computers, BC is 1985 in my book, but that information it is retrievable, it does exist, but it can't be pulled up on computer, so it won't totally disappear, but it will be less accessible.
 
 [02:37:21] Art Bell:  
-For a while at least. This comes off the ESPN wire; they've got a wire now, and it's a story entitled - filed August 20th - entitled "Bank Insiders Can Beat the System." It says it was an official document called a Suspicious Activity Report, which banks and other financial institutions are required to file with federal authorities when employees detect unusually large deposits or transfers or other aberrations. Now, and I thought we just went through this whole brouhaha about profiling bank customers, and the damn thing got shot down. But this would seem to indicate that there's something in place now that does report unusual transactions, large amounts of money coming and going, whatever.
+For a while at least. This comes off the ESPN wire; they've got a wire now, and it's a story entitled - filed August 20th - entitled "Bank Insiders Can Beat the System." It says it was an official document called a Suspicious Activity Report-
+
+[02:37:40] Edmund Pankau:  
+S-A-R, yeah.
+
+[02:37:41] Art Bell:  
+Uh-huh. Which banks and other financial institutions are required to file with federal authorities when employees detect unusually large deposits or transfers or other aberrations. Now, and I thought we just went through this whole brouhaha about profiling bank customers, and the damn thing got shot down. But this would seem to indicate that there's something in place now that does report unusual transactions, large amounts of money coming and going, whatever.
 
 [02:38:10] Edmund Pankau:  
 Oh, very definitely. The only thing that got chopped down was the Know Your Customer rule, which basically said banks have to document not only who you are, but who you do business with, and identify them by photo ID.

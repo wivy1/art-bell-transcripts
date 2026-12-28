@@ -100,6 +100,9 @@ That's what he's talking about. That's what he's talking about. Now, this person
 [00:14:01] Art Bell:  
 Oh my God!
 
+[00:14:02] Courtney Brown:  
+It is-
+
 [00:14:02] Art Bell:  
 Radio and light. In other words, they are receiving radio astronomy signals that indicate what, Doctor?
 
@@ -131,7 +134,16 @@ Yeah, this is interesting because when Shramek took his photograph, the object h
 The object also comes and goes, or
 
 [00:19:16] Courtney Brown:  
-Yeah, moves back behind the comet. That's right. It's moving around.
+Yeah, moves back behind the comet.
+
+[00:19:18] Art Bell:  
+That's right.
+
+[00:19:18] Courtney Brown:  
+And goes.
+
+[00:19:18] Art Bell:  
+It's moving around.
 
 [00:19:19] Courtney Brown:  
 It turns its headlights on and then it turns them off. In addition, it sends signals, radio signals that we that have been picked up clearly, unambiguously, and these signals cannot.

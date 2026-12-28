@@ -1204,10 +1204,16 @@ Well, do you see their point of view? I mean, do you understand?
 I don't. There's no justification whatsoever for taking out innocent people.
 
 [01:00:00] Caller 11 (Tony):  
-Their justification for the Crusades, which is kind of where this all started?
+What was their justification for the Crusades, which is kind of where this all started? You know?
 
 [01:00:05] Caller 10 (Brian):  
-Boy, you're going back too far for me. Well, let's say in the 20th century at least.
+Boy, you're going back too far for me.
+
+[01:00:07] Caller 11 (Tony):  
+Well, I mean-
+
+[01:00:07] Caller 10 (Brian):  
+Why don't- let's stay in the 20th century at least.
 
 [01:00:09] Caller 11 (Tony):  
 Okay, well, in the 20th century, look at the creation of the state of Israel. I've been looking at that strongly lately, and that's kind of the where I see we made a real big mistake.
@@ -2255,13 +2261,7 @@ More freedom? Are you kidding, buddy?
 To live our lives as we want to.
 
 [01:46:46] Caller 20 (Dirk):  
-My goodness, they're already you know walk up and search you. It's like war on drugs.
-
-[01:46:52] Caller 20 (Dirk):  
-Excuse me?
-
-[01:46:54] Caller 20 (Dirk):  
-CIA goes out and pumps all the money.
+My goodness, they're already you know walk up and search you. It's like war on drugs. Excuse me? CIA goes out and pumps all the money into all these people.
 
 [01:46:56] Caller 21 (Lauren):  
 What does that have to do with the price of tea in Kabul, Dirk?

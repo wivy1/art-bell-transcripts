@@ -368,7 +368,7 @@ Yeah. Yeah, something like that. But do these people want to deal with that? No,
 Absolutely. Absolutely.
 
 [00:45:19] Jim Marrs:  
-And they don't want anybody. And there now you're hub of the secrecy.
+And they don't want anybody- And there, now you're to the real hub of the secrecy.
 
 [00:45:23] Art Bell:  
 All right, hold the real hub. We're going to take a quick break here at the top of the hour. You can relax, and we'll be right back. All right.

@@ -416,13 +416,25 @@ All right, all right, fine. And now you are a state field investigator for MUFON
 I have held it probably two and a half years. I don't have the exact date. I joined MUFON approximately. I would think it would have been June of '92.
 
 [00:44:46] Art Bell:  
-All right, all right. So there is some background on you. You've heard Jim talk about the work he's done on the Phoenix images for the last hour. Yes. Do you have any specific questions or disagreements with Jim on what he has said?
+All right, all right. So there is some background on you. You've heard Jim talk about the work he's done on the Phoenix images for the last hour.
+
+[00:44:58] Caller 1 (Richard Motzer):  
+Yes.
+
+[00:44:59] Art Bell:  
+Do you have any specific questions or disagreements with Jim on what he has said?
 
 [00:45:06] Caller 1 (Richard Motzer):  
 Yes, I have very many. One of the things he just mentioned here was he made a statement. I'm going to paraphrase it here: As people in South Phoenix looked up and saw the lights over the Estrellas, you cannot see the Estrellas if you're in South Phoenix. You can take Central Avenue, which splits Phoenix from the east and west, and it drives straight into South Mountain. Even over in Ahwatukee, where Tom King took his video from the porch of the gentleman's home that they were at, you cannot see the Australias either. And so that footage that you see on CNN, and I talked to another outlet and they said that it looks like it's the Mister Christian's footage, the big arc. That they are at an altitude 8,900 feet and way behind the Estrella Mountains. And here's the key point, and he hit it right on the head. The witnesses are the key thing. 95% of the witnesses never saw the footage that you see on TV because if you're at ground level, you can't. You're blocked by South Mountain and you're blocked by the Estrellas. However, in Alatuki, you have a sight through the draw which allows you to see some of the lights. There's approximately seven videos that I have, and they're all of the same ten o'clock event, and they all look different because all but one are at high altitudes. But you have to realize that the scallops of the mountains clip off some of the lights, and so that was one of the key things in breaking the case.
 
 [00:46:41] Art Bell:  
-All right, I need to be clear here, Jim. What's being shown on the networks and on CNN? Yes, that footage is that the eight o'clock footage or the ten o'clock footage?
+All right, I need to be clear here, Jim. What's being shown on the networks and on CNN?
+
+[00:46:48] Jim Dilettoso:  
+Yes.
+
+[00:46:49] Art Bell:  
+That footage, is that the eight o'clock footage or the ten o'clock footage?
 
 [00:46:52] Jim Dilettoso:  
 That's the ten o'clock footage. And when I describe this for a national audience that doesn't know anything about Phoenix, for courtesy to them, I say North Phoenix, South Phoenix, East, West. But I specifically was talking about going out and driving around in the Estrella Mountains, going out to Rainbow Valley Road, going out to Ray Road, to people that know where the area is, and I went out and drove around exactly in the areas where the topology map showed me that this object was. So I'm not just sitting looking at a computer screen. I drove around out there, and I went to the home of people. A couple sat in their backyard with them at the very edge of the mountains, and they pointed straight up in the air, not on the mountain, but straight up, and showed me where it was above their house.

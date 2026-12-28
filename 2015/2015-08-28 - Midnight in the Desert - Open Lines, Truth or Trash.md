@@ -1059,7 +1059,13 @@ And so I went in for a physical to get cleared for
 Football.
 
 [00:41:27] Caller 19 (Brock):  
-Football, and the doctor saw some things on the because I had a problem. I guess with a he noticed some problems with breathing, and so he ordered an X-ray, and that's when they found some things. Initially, they thought it may have been cancer, but then they realized that there was some there's some teeth in there and some other tissues.
+Football, and the doctor saw some things on the because I had a problem. I guess with a he noticed some problems with breathing, and so he ordered an X-ray, and that's when they found some things. Initially, they thought it may have been cancer, but then they realized that there's some teeth in there
+
+[00:41:48] Art Bell:  
+Oh my God.
+
+[00:41:48] Caller 19 (Brock):  
+and some other tissues.
 
 [00:41:50] Art Bell:  
 Other body parts of your twin? That's incredible.
@@ -1335,10 +1341,7 @@ Are you a fair person?
 I am a fair person.
 
 [00:49:55] Art Bell:  
-Okay, that's enough. See how easy it is. One more. I need one more. Hello there.
-
-[00:50:03] Caller 24 (Ed):  
-Hello.
+Okay, that's enough. See how easy it is. One more. I need one more. Hello there. Hello?
 
 [00:50:04] Caller 24 (Ed):  
 Hello.
@@ -1352,8 +1355,11 @@ Ed.
 [00:50:08] Art Bell:  
 Ed? Can you be a good juror, Ed?
 
+[00:50:09] Caller 24 (Ed):  
+Yes, sir.
+
 [00:50:11] Caller 24 (Ed):  
-Ah, yes, I can.
+Ah, yes, I can, sir.
 
 [00:50:12] Art Bell:  
 You can afford to hang on through the hour and judge people.
@@ -1509,7 +1515,13 @@ And we couldn't get the concrete trucks up there, so we were flying it up with h
 Right.
 
 [00:56:03] Caller 26 (Richard):  
-Well, his finger gets wedged in there, and he grabs on with the other hand, and he the helicopter goes up, and so he just grabs on, and then the handle releases about 10 foot in the air. But he just kept hanging on, and he got up about 500 foot in the air before we could let the helicopter know he was on there.
+Well, his finger gets wedged in there, and he grabs on with the other hand, and he the helicopter goes up, and so he just grabs on, and then the handle releases about 10 foot in the air.
+
+[00:56:15] Art Bell:  
+Oh my Lord.
+
+[00:56:15] Caller 26 (Richard):  
+But he just kept hanging on, and he got up about 500 foot in the air before we could let the helicopter know he was on there.
 
 [00:56:22] Art Bell:  
 Oh my God! And hanging. Wait a minute. He's hanging from his finger.
@@ -1806,7 +1818,7 @@ I'm going to say it's true, just because I know what happens on the Sunset Strip
 Yeah, that's true. That's true. Ed.
 
 [01:05:38] Caller 24 (Ed):  
-I'm going to say trash, and I hope it is for his sake. Because why would you ever admit anything like that?
+I'm going to say trash, and I hope it is for his sake. Because why would you ever admit anything like that? I'd take that to my grave.
 
 [01:05:43] Art Bell:  
 I don't know. I don't know. We're going to find out, though. So let's see. We've got trash, true, true, trash. Again, we're split. This jury splits a lot. All right, they're absolutely split, buddy, over your story. So I guess we have to ask you what I'm going to bring the jury in.
@@ -2448,7 +2460,13 @@ Trash. Okay, Ed.
 I'm going to say trash. There's been specials on TV in the past about people that have the ability to do that.
 
 [01:23:29] Art Bell:  
-I saw it on TV. All right. Sorry, buddy. They think that's absolute trash. All four of them. Are you going to tell me it's true?
+I know.
+
+[01:23:29] Caller 24 (Ed):  
+I think he watched one too many.
+
+[01:23:31] Art Bell:  
+Saw it on TV. All right. Sorry, buddy. They think that's absolute trash. All four of them. Are you going to tell me it's true?
 
 [01:23:39] Caller 4 (Kaal):  
 I'm going to tell you that this is definitely true. There was a power box next.

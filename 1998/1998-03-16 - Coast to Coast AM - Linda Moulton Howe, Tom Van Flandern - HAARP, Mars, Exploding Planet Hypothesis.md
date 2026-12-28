@@ -23,10 +23,16 @@ I remember telling you just prior to your last trip to Tokyo, Linda, when you ge
 Right.
 
 [00:05:50] Art Bell:  
-And you, it was so bad you couldn't even talk. You completely-
+And you, it was so bad you couldn't even talk. You couldn't even-
 
-[00:05:54] Linda Moulton Howe:  
-Lost my voice. And for all of us, we should be going through life a little more offensively now, and finding something, I guess, to breathe on the planes like Michael Jackson has put over his mouth.
+[00:05:55] Linda Moulton Howe:  
+That's right. I completely lost my voice.
+
+[00:05:58] Art Bell:  
+Yes.
+
+[00:05:58] Linda Moulton Howe:  
+And for all of us, we should be going through life a little more offensively now, and finding something, I guess, to breathe on the planes like Michael Jackson has put over his mouth.
 
 [00:06:06] Art Bell:  
 You know, I've been told by certain people that if you, I don't know if you're supposed to do this or not, but that if you tell the crew, you know, the stewardess when you get on the plane that you've got breathing problems,
@@ -2550,10 +2556,7 @@ Hi.
 Uh, hello.
 
 [03:21:21] Caller 21:  
-Hello.
-
-[03:21:23] Caller 21:  
-Let me turn my radio down.
+Hello. Let me turn my radio down.
 
 [03:21:23] Art Bell:  
 Yeah, turn it off, actually.

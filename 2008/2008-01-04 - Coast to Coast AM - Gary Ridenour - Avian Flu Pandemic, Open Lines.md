@@ -869,7 +869,13 @@ Very quickly. This country is not at all equipped to live without power.
 Our power system, our backup systems, and designs to catch overloads are over 45 years old. So I mean, a few years ago in Ohio, we almost came up to within 30 seconds of a massive blackout of the entire East Coast because of an overload.
 
 [01:14:17] Art Bell:  
-Really? Yeah. Well, there have been, of course, East Coast. I was at that great power failure back in New York, the first great power failure. It was awful.
+Really? Yeah. Well, there have been, of course, East Coast.
+
+[01:14:19] Gary C. Ridenour:  
+Oh, yeah.
+
+[01:14:20] Art Bell:  
+I was at that great power failure back in New York, the first great power failure. It was awful.
 
 [01:14:26] Gary C. Ridenour:  
 Oh, I was in Ohio, and we thought it was an atomic war or something because

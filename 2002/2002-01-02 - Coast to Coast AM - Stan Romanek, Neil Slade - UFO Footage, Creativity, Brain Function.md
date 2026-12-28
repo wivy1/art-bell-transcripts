@@ -1466,10 +1466,10 @@ Other people, well, you know, they're in a different place. They may either be v
 Neil, scientists have studied yogis, as you know, who can you know control their heart rate. They can control all kinds of really interesting, previously thought to be uncontrollable things with their brains. Well documented, right?
 
 [01:24:43] Neil Slade:  
-Absolutely, mind
+Absolutely. Mind-blowing what I come across.
 
-[01:24:45] Art Bell:  
-What I you know? Yeah, exactly. So we could do it too. There's no reason why the average person using your techniques cannot do this, right? They can.
+[01:24:46] Art Bell:  
+Yeah. Yeah, exactly. So we could do it too. There's no reason why the average person using your techniques cannot do this, right? They can.
 
 [01:25:01] Neil Slade:  
 Yes, that's one common thread that I found, and I you know, this past month I've investigated a couple of people in particular. One is a fellow named Swami Rama, who I brought up briefly.
@@ -2069,10 +2069,16 @@ Hi, Neil. I was wondering the mechanism for this event that had happened in my l
 Hon. Really quick.
 
 [02:18:43] Caller 2:  
-Okay, so I was focusing on my cigarettes, and then there was a knock on the door. And as I turned my head toward the doorway, the cigarette flew across the room and hit the wall on the other side of the room.
+Okay, so I was focusing on my cigarettes, and then there was a knock on the door. And as I turned my head toward the doorway, the cigarettes flew across the room and hit the wall on the other side of the room.
 
 [02:18:55] Art Bell:  
-Oh, hold on! Whoa! Hold it! Hold it! Hold it! We'll hold you on the line. That earned you getting held over, all right?
+Oh, hold on!
+
+[02:18:56] Caller 2:  
+From the dresser to the-
+
+[02:18:57] Art Bell:  
+All right. Whoa! Hold it! Hold it! Hold it! We'll hold you on the line. That earned you getting held over, all right?
 
 [02:19:03] Caller 2:  
 All right.

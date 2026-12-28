@@ -466,11 +466,17 @@ Well, the point is is that if they're in those cities, then definitely, with the
 [00:36:18] Art Bell:  
 Yeah. Listen, I remember the old days. Trust me.
 
-[00:36:21] Stephen Quayle:  
-Yeah, I know. That makes us old, doesn't we? Start talking about the old days.
+[00:36:20] Stephen Quayle:  
+Yep. Yeah, I know. That makes us old, doesn't- we start talking about the old days.
 
 [00:36:24] Art Bell:  
-Yeah, the old Cold War days. Yeah. Around Cuba, I was in the Air Force at that time, so I remember it real well, Stephen.
+Yeah, the old Cold War days.
+
+[00:36:26] Stephen Quayle:  
+Yeah.
+
+[00:36:26] Art Bell:  
+Around Cuba, I was in the Air Force at that time, so I remember it real well, Steve.
 
 [00:36:30] Stephen Quayle:  
 Yep. But I think the thing is, is that again, what they need to do, what people need to do, is be aware that, and they can put pressure on the congressmen, the senators, and stuff. You know, I mean, no offense, but if the silent majority doesn't wake up and start to raise their voices. Well, they will be the dead majority.

@@ -176,13 +176,16 @@ Take care, hon.
 Bye.
 
 [00:16:01] Art Bell:  
-Vestal, anyway. Hello there. You're on the air, on the phone.
+Vestal, anyway. Hello there. You're on the air,
 
-[00:16:06] Caller 4:  
-Yes.
+[00:16:05] Caller 4:  
+Hey.
+
+[00:16:05] Art Bell:  
+on the phone. Yes?
 
 [00:16:07] Caller 4:  
-How are you doing, Art?
+Hey. How you doing, Art?
 
 [00:16:08] Art Bell:  
 I'm doing fine, thank you.
@@ -369,13 +372,10 @@ Yes.
 So during the summer, I like to get up early and before I go into the office, and I'll stop in at Starbucks with my planner and have a cup of coffee and get ready for the day, usually between 6:30 and 7. So second week of August, I think it was the Wednesday, the 12th. I am sitting in Starbucks having a cup of coffee. I'd ridden my little Honda 250 down that morning, and a fellow comes in and he says, "Hey, whose little Honda is that outside?" And I said, "Hey, it's mine." And he said, "Hey, I've got one. You know, this just like that." And so he comes over to the table and he stands there and we chat for a few minutes. And you know how sometimes you just run into somebody and you just have this rapport with them. And I just, I mean, this guy looked like he was maybe in his late twenties, early thirties. And we talked about cars and motorcycles. And in this short conversation we had, he also mentioned. He said, "Yeah," he said, "my grandfather left me a Model A and this bike." And I said, "Oh, that's you know, that's a coincidence because I've got a Model A as well." And I'm thinking, "God, you know, I had to get to know this guy."
 
 [00:34:36] Art Bell:  
-Guy of my soul, brother.
+Guy of my soul, brother. Yeah.
 
-[00:34:38] Art Bell:  
-Yeah, yeah.
-
-[00:34:39] Caller 6 (Craig):  
-You know, somebody that you know that that gets their hands greasy, and we can you know work on these vehicles together.
+[00:34:38] Caller 6 (Craig):  
+Yeah. You know, somebody that you know that that gets their hands greasy, and we can you know work on these vehicles together.
 
 [00:34:47] Art Bell:  
 Yes.

@@ -1094,22 +1094,16 @@ And so I'm kind of a believer in all of this, but I am curious about the process
 Yeah, I really don't know. You know, I don't know the specifics. I have my own personal intuitions on how it works, but one thing you know, I do really want to do is kind of separate what I know based on evidence and what's speculation on my part.
 
 [01:37:04] Art Bell:  
-Fair enough.
-
-[01:37:05] Art Bell:  
-Yep. Fair enough.
+Fair enough. Yep. Fair enough.
 
 [01:37:06] Walter Semkiw:  
 Yeah.
 
 [01:37:06] Art Bell:  
-That's good.
-
-[01:37:07] Art Bell:  
-Fair-
+That's good. Fair-
 
 [01:37:07] Walter Semkiw:  
-I'll give you. I mean, I have a kind of nice story of how karma works and why we can't know who we were before.
+I'll give you- I mean, I have a kind of nice story of how karma works and why we can't know who we were before.
 
 [01:37:16] Art Bell:  
 All right, fire away.
@@ -1536,13 +1530,13 @@ Yes.
 And he was talking to the mother who was still, you know, living. And the deceased son was apologizing that for what he did, and he said that he was with her when she took his ashes out on the water and spread them on the water, and that he saw her reading the note, and that her hands were shaking.
 
 [02:09:38] Art Bell:  
-No way he could have known this,
+No way he could have known this.
 
-[02:09:39] Art Bell:  
-Right? And and
+[02:09:40] Walter Semkiw:  
+Right. And the-
 
-[02:09:41] Art Bell:  
-The doctor, hold on, we'll come right back to that after the break, and maybe do some phone calls as well. I'm Art Bell. What do you think, folks? Interesting.
+[02:09:42] Art Bell:  
+Doctor, hold on, we'll come right back to that after the break, and maybe do some phone calls as well. I'm Art Bell. What do you think, folks? Interesting.
 
 [02:09:53] Art Bell:  
 I think so.
@@ -2400,10 +2394,7 @@ No, I don't. No, I don't.
 I heard it.
 
 [02:51:44] Caller 19 (Dave):  
-Uh huh. Seriously.
-
-[02:51:46] Caller 19 (Dave):  
-Don't be telling me that, Art. I know better. I'm a long-time listener. I wouldn't do that to you.
+Uh-uh. Seriously. Don't be telling me that, Art. I know better. I'm a long-time listener. I wouldn't do that to you.
 
 [02:51:50] Art Bell:  
 All right. Okay, back to you.

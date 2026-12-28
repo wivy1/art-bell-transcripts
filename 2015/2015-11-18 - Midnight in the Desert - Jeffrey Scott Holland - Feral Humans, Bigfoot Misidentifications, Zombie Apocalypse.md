@@ -2050,7 +2050,13 @@ You know what worries me? Somebody's going to kill somebody, and they're going t
 I've thought the same thing, Art.
 
 [02:01:46] Art Bell:  
-Really? See, it just shows you how far down the road of disconnect we have gone. We're all going to die. Yeah, you take care, my friend.
+Really? See, it just shows you how far down the road of disconnect we have gone. We're all going to die.
+
+[02:01:57] Caller 17 (William):  
+Very good, Art.
+
+[02:01:58] Art Bell:  
+Yeah, you take care, my friend.
 
 [02:01:59] Jeffrey Scott Holland:  
 It is only a matter of time, I think, until we hear of the zombie defense in court.

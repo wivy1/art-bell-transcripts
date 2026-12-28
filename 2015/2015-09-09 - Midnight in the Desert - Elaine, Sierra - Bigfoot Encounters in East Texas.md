@@ -155,7 +155,25 @@ Did he do any damage to your property?
 No, but he does a lot of pranks and stuff. He breaks light bulbs, and he puts handprints on the cars, and he leaves scats for me to see in my walkway. No matter, you know, it'll be 2 feet from tall grass, but he puts it right there where I'll see it.
 
 [00:17:31] Art Bell:  
-That's an incredible story. And so you've literally been living with this creature. I wonder if you have just sort of moved into, obviously, I guess, its home or its home area is a way to put it. Are you in a wooded area, Elaine, or what? Yeah. What's it like?
+That's an incredible story. And so you've literally been living with this creature. I wonder if you have just sort of moved into, obviously, I guess, its home or its home area is a way to put it.
+
+[00:17:47] Elaine:  
+I think-
+
+[00:17:47] Art Bell:  
+Are you in a wooded area, Elaine, or what?
+
+[00:17:50] Elaine:  
+Yeah.
+
+[00:17:50] Art Bell:  
+Yeah?
+
+[00:17:51] Elaine:  
+Yeah.
+
+[00:17:51] Art Bell:  
+What's it like?
 
 [00:17:51] Elaine:  
 I'm completely surrounded by forest. There's a small forest next to the road there where I saw him and his son-I guess you would call it his son.
@@ -1737,27 +1755,21 @@ Well, it sure is true that-
 Some of them do. Yeah, I think some of them migrate and some of them hang out. If they got a good spot, they stay there.
 
 [02:10:41] Caller 16 (Aaron):  
-Oh yeah.
-
-[02:10:42] Caller 16 (Aaron):  
-Why move if you know if there's-
+Oh yeah. Why move if, you know, if there's-
 
 [02:10:45] Art Bell:  
 Food.
 
-[02:10:46] Caller 16 (Aaron):  
-Sustenance in the area?
+[02:10:45] Caller 16 (Aaron):  
+Sustenance in the area? Food, why move?
 
-[02:10:47] Caller 16 (Aaron):  
-Food, why move?
+[02:10:47] Art Bell:  
+Yeah, that's right. All right.
 
-[02:10:48] Art Bell:  
-That's right.
+[02:10:49] Elaine:  
+Yeah.
 
-[02:10:49] Art Bell:  
-All right.
-
-[02:10:50] Caller 16 (Aaron):  
+[02:10:49] Caller 16 (Aaron):  
 Why move? Well, one thing I wanted to say before you-
 
 [02:10:52] Art Bell:  

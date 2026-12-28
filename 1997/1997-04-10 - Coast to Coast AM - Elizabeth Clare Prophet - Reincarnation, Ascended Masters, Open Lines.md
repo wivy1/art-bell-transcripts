@@ -125,7 +125,10 @@ Is there a war going on now?
 There are wars within our members. Like I could have a warring within my member where one part of me is at opposition to another part of me, and then there are threatenings of world war. There are always people on this planet.
 
 [00:14:23] Art Bell:  
-No, I meant on a spiritual plane. In other words, you mentioned like Armageddon in another dimension.
+No, I meant on a spiritual plane. In other words, you mentioned-
+
+[00:14:26] Elizabeth Clare Prophet:  
+You mean like Armageddon in another dimension?
 
 [00:14:30] Art Bell:  
 No, just a very strong present conflict between what whatever it is that creates evil now on Earth and our Creator. It seems like there's a war going on, and I sometimes think the dark forces are winning.

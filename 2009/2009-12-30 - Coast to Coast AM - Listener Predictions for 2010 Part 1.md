@@ -2459,10 +2459,10 @@ Hello. Hi, Art. Aloha from Hawaii.
 Oh, Hawaii again, eh?
 
 [02:26:11] Caller 53:  
-Yes, and I've got a prediction for you. I don't know if this would fall under the good prediction or bad prediction, but my prediction is that George Noory will be replaced as the host of Coast to Coast AM this year. I mean,
+Yes, and I've got a prediction for you. I don't know if this would fall under the good prediction or bad prediction, but my prediction is that George Noory will be replaced as the host of Coast to Coast AM this year. Coming year.
 
-[02:26:24] Art Bell:  
-George Noory, huh? Okay, George Noory is replaced. Okay, well, I used to get those all the time-people telling me that I'd get replaced or something or another would happen. Well, I'll put it down. It's number 51. Why is that? All right, thank you very much for the call. George Noory is replaced, number 51. These are predictions for the coming year. Whatever those predictions may be, we'll take them as long as they're legitimately made. First-time caller line, you're on the air.
+[02:26:23] Art Bell:  
+Mm. George Noory, huh? Okay, George Noory is replaced. Okay, well, I used to get those all the time-people telling me that I'd get replaced or something or another would happen. Well, I'll put it down. It's number 51. Why is that? All right, thank you very much for the call. George Noory is replaced, number 51. These are predictions for the coming year. Whatever those predictions may be, we'll take them as long as they're legitimately made. First-time caller line, you're on the air.
 
 [02:27:01] Caller 54 (Mike):  
 Hi, my name is Mike in Bend, Oregon.

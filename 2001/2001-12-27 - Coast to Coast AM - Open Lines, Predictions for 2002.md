@@ -619,10 +619,16 @@ No, no, I can't take that either. This is a prediction for this coming year.
 Oh, I don't have anything for this year.
 
 [00:56:09] Art Bell:  
-Oh, you don't? No. All right. Well, I appreciate the call. Thank you. And you also have hum on your phone. ID cards within five years. Well, I'm sorry. I'm only doing predictions for the coming year. This is the short term. So, first-time caller line. You're on the air.
+Oh, you don't?
+
+[00:56:10] Caller 10 (Jesse):  
+No.
+
+[00:56:11] Art Bell:  
+All right. Well, I appreciate the call. Thank you. And you also have hum on your phone. ID cards within five years. Well, I'm sorry. I'm only doing predictions for the coming year. This is the short term. So, first-time caller line. You're on the air. Hi.
 
 [00:56:31] Caller 11 (Al):  
-Hi. Hello.
+Hello.
 
 [00:56:32] Art Bell:  
 Hello.
@@ -1741,16 +1747,28 @@ Oh yes.
 Now, as far as a prediction for this year, I truly believe that, given a biblical insight into the scripture in Thessalonians that tells us when they cry peace and safety, sudden destruction will come upon them. Suddenly, yes, I do not believe that we're in that period in which we're going to have all of this gloom and doom. Therefore, therefore, we have to. You have to agree. We're in a state of heightened alert right now.
 
 [01:55:59] Art Bell:  
-I agree. I don't yet hear a prediction here, but well,
+Well, I agree.
 
-[01:56:04] Caller 25 (Austin):  
-Given that fact, I think that we're going to see some prosperity right around the corner. In fact, a tremendous upsurge in prosperity. I think that things are going to not only calm down, but actually speed up in terms of our economic growth. I think that we're going to see the deal with China result in that peace and safety that we were just talking about.
+[01:55:59] Caller 25 (Austin):  
+And- And-
+
+[01:56:00] Art Bell:  
+I don't yet hear a prediction here, but I agree.
+
+[01:56:03] Caller 25 (Austin):  
+Well, given that fact, I think that we're going to see some prosperity right around the corner. In fact, a tremendous upsurge in prosperity. I think that things are going to not only calm down, but actually speed up in terms of our economic growth. I think that we're going to see the deal with China result in that peace and safety that we were just talking about.
 
 [01:56:30] Art Bell:  
 All right, got it. Prosperity is just around the corner, and the deal with China is going to lead us there. Now, I don't know about that. I do know that, and I've spoken of this many times before. I was in China, you know, in Hong Kong, and then up into communist China. If you had been with me or seen what I had seen, it would have scared the you know what out of you, the amount of commerce going on there ought to be believed, not to be believed. Lines of trucks carrying goods, and I passed 40 miles of factories. You know, on either side of the street, factory after factory. It would remind you of the U.S. in the industrial, in the very height of the industrial age. You know, when all the steel mills were really cranking and everything. It would remind you of that. It was pretty scary stuff, considering the number of people in China, the abilities they have, and all the rest of it. We are either going to join them economically, are they, or they are going to pass like a turtle. We're going to be crawling along like a turtle, and they're going to go right past us. So something is going to have to happen, and it may be that George Bush has the vision somehow get along with China and have everybody economically prosper. That would be much better than the alternative, that's for sure. Wildcard line, you're on the air.
 
 [01:58:13] Caller 26:  
-Hello, Art. Hi. I think that we're going to see at least two, probably a lot more people get arrested and run through the wringer, very similar fashion to Kevin Mitnick and Dmitry Sklyarov.
+Hello, Art.
+
+[01:58:14] Art Bell:  
+Hi.
+
+[01:58:16] Caller 26:  
+I think that we're going to see at least two, probably a lot more people get arrested and run through the wringer, very similar fashion to Kevin Mitnick and Dmitry Sklyarov.
 
 [01:58:32] Art Bell:  
 So more, more hackers busted.

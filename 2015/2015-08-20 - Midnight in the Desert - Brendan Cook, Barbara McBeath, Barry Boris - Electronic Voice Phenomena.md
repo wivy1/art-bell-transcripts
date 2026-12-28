@@ -1176,11 +1176,11 @@ Well, it is disembodied for sure, right?
 [00:59:54] Brendan Cook:  
 I know. I was just hoping I could come up with some-
 
-[00:59:56] Brendan Cook:  
-Some other term
+[00:59:56] Art Bell:  
+Some other term?
 
 [00:59:57] Brendan Cook:  
-To say that.
+Way to say that.
 
 [00:59:58] Art Bell:  
 So the "let me go" part is going to be the disembodied one.

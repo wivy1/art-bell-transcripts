@@ -73,13 +73,16 @@ Yeah, but the numbers come in like also a much kinder, gentler number, you see.
 What do you mean?
 
 [00:27:04] Caller 1 (Frank):  
-Well, it's not as harsh as it seems, but what's going to happen is going to happen very soon. That's why it's coming very.
+Well, it's not as harsh as it seems, but what's going to happen is going to happen very soon. That's why
 
 [00:27:12] Art Bell:  
-Let's break it here on the show.
+Well, all right. What-
 
-[00:27:16] Art Bell:  
-What's going to happen?
+[00:27:13] Caller 1 (Frank):  
+it's coming very quick.
+
+[00:27:14] Art Bell:  
+Let's break it here on the show. What's going to happen?
 
 [00:27:18] Caller 1 (Frank):  
 Well, there's going to be an event.

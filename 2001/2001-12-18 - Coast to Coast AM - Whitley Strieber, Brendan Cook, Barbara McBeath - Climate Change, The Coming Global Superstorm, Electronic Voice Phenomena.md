@@ -621,13 +621,19 @@ A lot of sacrificing, and you know, this is a priority with us, and we set it as
 Oh.
 
 [00:56:44] Barbara McBeath:  
-It's not just merely a hobby. There's a real dedication and research that goes into this.
+It's not just merely a hobby. There's a real dedication and research that goes into this, and-
 
 [00:56:52] Art Bell:  
-And well, what do you want to know? What do the two of you want to know? I sort of articulated what I want to know. I want to know the nature of the other side. You two, at this point, as deep into it as you are, what are the questions that you're wanting to answer from your research?
+Well, what do you want to know? What do the two of you want to know? I sort of articulated what I want to know. I want to know the nature of the other side. You two, at this point, as deep into it as you are, what are the questions that you're wanting to answer from your research?
 
 [00:57:07] Brendan Cook:  
-Yeah, you know what we want to know is almost exactly what you just said. We want to understand the nature of what the other side is, as far as we can understand it. That's why we ask questions of what is it like on your side? Sure. Where are you at? You know, what do you see? That kind of thing.
+Yeah, you know what we want to know is almost exactly what you just said. We want to understand the nature of what the other side is, as far as we can understand it. That's why we ask questions of what is it like on your side?
+
+[00:57:21] Art Bell:  
+Sure.
+
+[00:57:21] Brendan Cook:  
+Where are you at? You know, what do you see? That kind of thing.
 
 [00:57:25] Art Bell:  
 You don't get a lot of detailed answers, do you?

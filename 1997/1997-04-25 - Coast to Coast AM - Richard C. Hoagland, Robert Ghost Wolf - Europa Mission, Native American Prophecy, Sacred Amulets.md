@@ -1138,6 +1138,9 @@ In coordination with the sound of the wind going through the trees. There's a lo
 [02:18:26] Art Bell:  
 What have you heard about that?
 
+[02:18:28] Robert Ghost Wolf:  
+Um, w-
+
 [02:18:28] Art Bell:  
 What do you mean the whales are turning?
 

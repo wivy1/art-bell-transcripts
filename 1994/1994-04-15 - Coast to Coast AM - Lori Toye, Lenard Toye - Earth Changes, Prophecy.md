@@ -1087,8 +1087,11 @@ Well, of course I did. Of course I did, because you know any kind of work like t
 [01:13:56] Art Bell:  
 I know.
 
-[01:13:57] Art Bell:  
-But everything's got to go go into a little box, Lori.
+[01:13:57] Lori Toye:  
+But-
+
+[01:13:58] Art Bell:  
+Everything's got to go into a little box, Lori.
 
 [01:14:01] Lori Toye:  
 That's right. That's right, and that's just control. That's just because this type of material shows shows a world totally out of control.
@@ -1157,10 +1160,7 @@ Hello. I saw your program on TV, and I'm up here in Truckee. We listen to KOH, a
 I'd say probably more like drowning looking at the map, but we'll ask Lori about it. Thank you. Lori, Nevada is to be ground zero for a meteor strike, a giant one, isn't it?
 
 [01:18:11] Lori Toye:  
-Right, that's what the prophecy state.
-
-[01:18:15] Lori Toye:  
-Also, what this caller, this gentleman, was just speaking about, were the series of islands in California. The Sierra Madres forming a series of islands, as I understood it.
+Right, that's what the prophecies state. Also, what this caller, this gentleman, was just speaking about, were the series of islands in California. The Sierra Madres forming a series of islands, as I understood it.
 
 These prophecies are real catalyzing, and what they do, what I've noticed is that they make you afraid. There's just no two ways about it.
 

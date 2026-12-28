@@ -176,13 +176,19 @@ Okay.
 It's like a trash can with the lid still on it.
 
 [00:25:30] Art Bell:  
-Okay, a trash can. I, you know, this is Rorschach stuff, but okay. Well, a trash can.
+Okay, a trash can. I, you know, this is Rorschach stuff, but okay.
+
+[00:25:34] Richard C. Hoagland:  
+Well-
+
+[00:25:35] Art Bell:  
+A trash can.
 
 [00:25:36] Richard C. Hoagland:  
-It's regular, it's regular geometry. It's got all.
+It's regular, it's regular geometry. It's got all kinds of-
 
-[00:25:38] Art Bell:  
-No number nine, brother. It's interesting. I grant you, but it's no number nine.
+[00:25:39] Art Bell:  
+It's no number nine, brother. It's interesting. I grant you, but it's no number nine.
 
 [00:25:44] Richard C. Hoagland:  
 Love number nine. You just like long engagements. That's why you mentioned the ring.
@@ -1956,10 +1962,13 @@ What do you mean, why? If I'm in a
 Talking about going into hell or something, I was talking about going into the woods at night.
 
 [03:13:52] Art Bell:  
-Well, a little bit more into the woods. Okay, don't you think?
+Well-
 
-[03:13:56] Art Bell:  
-Well, I was putting another spin on it.
+[03:13:54] Whitley Strieber:  
+It's a little bit more innocuous, don't you think?
+
+[03:13:54] Art Bell:  
+The woods, okay. Oh. Well, I was putting another spin on it.
 
 [03:13:59] Whitley Strieber:  
 Well, I know that, but there is no other spin, as far as I was concerned. That was how I was answering that question. I don't remember specifically talking to John Lear about it, but I did often and have often said that I would recommend going into the dark if you want to find out what the truth is, because the truth is in the dark.

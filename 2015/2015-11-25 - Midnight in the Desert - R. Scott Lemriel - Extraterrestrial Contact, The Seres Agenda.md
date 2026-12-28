@@ -776,13 +776,13 @@ No, I know that, but they may have elsewhere in other lives and other worlds bef
 I would also like to acknowledge that I kind of tend toward believing in reincarnation, and it doesn't always mean that you're reincarnated from a life that once was here on Earth. It could have been elsewhere. So that kind of makes sense to me.
 
 [01:10:39] R. Scott Lemriel:  
-Insightful, Art. You're very insightful.
+Very insightful, Art. You're very insightful.
 
 [01:10:41] Art Bell:  
-Not very.
+Not very, just a little.
 
 [01:10:42] R. Scott Lemriel:  
-Just a little. Evolved here. Do you ever notice? Yeah, you are. You ever notice how many species and insect life and mammalian life and types of human beings are on this planet?
+Nothing originally evolved here. Do you ever notice? Yeah, you are. You ever notice how many species and insect life and mammalian life and types of human beings are on this planet?
 
 [01:10:52] Art Bell:  
 Many, yes.
@@ -1406,16 +1406,34 @@ They wouldn't do anybody any good because number one, you couldn't prove they we
 Okay, I appreciate the answer. I have to say, you would make an absolutely fantastic lawyer or politician. Thank you, Art, for having me on. God bless.
 
 [01:54:45] Art Bell:  
-Yeah, okay, take care. See, that's you know, that's not an answer that pleased anybody, Scott. Look, I understand this information has been, I guess, imparted to you, and you're imparting it to all of us. But you know, when people ask for proof, you would think that if the Seres want us to know that all of this is true, and they're using you as either an ambassador, as you once were apparently, or a present time messenger, they would give you, I don't know, something that you could lay out so that what you, you know, say would really take with people, you know? Proof,
+Yeah, okay, take care. See, that's you know, that's not an answer that pleased anybody, Scott. Look, I understand this information has been, I guess, imparted to you, and you're imparting it to all of us. But you know, when people ask for proof, you would think that if the Seres want us to know that all of this is true, and they're using you as either an ambassador, as you once were apparently, or a present time messenger, they would give you, I don't know, something that you could lay out so that what you, you know, say would really take with people, you know? Proof.
 
 [01:55:32] R. Scott Lemriel:  
-Proof. We're getting to that. I hope. And he got off. He got a little anxious and got off before I could.
+Yeah.
 
-[01:55:39] Art Bell:  
+[01:55:32] Art Bell:  
+Proof.
+
+[01:55:33] R. Scott Lemriel:  
+We're getting to that.
+
+[01:55:34] Art Bell:  
+I hope.
+
+[01:55:34] R. Scott Lemriel:  
+And he got off. He got a little anxious and got off before I could answer-
+
+[01:55:38] Art Bell:  
 Well, I'm still here, so be my guest.
 
 [01:55:40] R. Scott Lemriel:  
-Here's the answer. Yes. Remember, I was telling you about a primordial connective word that, when you do it or send it out at a tone of your a comfortable tone of your choosing, you will notice that when you do it vibrates the cranium or the head upward only.
+Here's the answer.
+
+[01:55:41] Art Bell:  
+Yes.
+
+[01:55:41] R. Scott Lemriel:  
+Remember, I was telling you about a primordial connective word that, when you do it or send it out at a tone of your a comfortable tone of your choosing, you will notice that when you do it vibrates the cranium or the head upward only.
 
 [01:55:56] Art Bell:  
 Is that HU?
@@ -1739,10 +1757,10 @@ With that physical proof, well, maybe he hasn't received it yet. Scott hasn't re
 The first thing that's going to happen for your listeners and you, I can say from my experience, they're going to have experiences when they leave their body at night first, because they all do, even if they don't remember what it is they did when they come back.
 
 [02:12:23] Art Bell:  
-Well, see, again. You're going to perhaps a reasonable area to explain the extraordinary, and you're giving us the extraordinary, but saying, well, leave your bodies. Yeah, people, I think probably can leave their bodies. That's something humans probably can do, but that doesn't prove the
+Well, see, again. You're going to perhaps a reasonable area to explain the extraordinary, and you're giving us the extraordinary, but saying, well, leave your bodies. Yeah, people, I think probably can leave their bodies. That's something humans probably can do, but that doesn't prove the galactic-
 
 [02:12:41] R. Scott Lemriel:  
-Galactic. They don't bring back the awareness of it. That's part of the implants. Most people don't-
+No, because they don't bring back the awareness of it. That's part of the implants. Most people don't-
 
 [02:12:47] Art Bell:  
 Scott,

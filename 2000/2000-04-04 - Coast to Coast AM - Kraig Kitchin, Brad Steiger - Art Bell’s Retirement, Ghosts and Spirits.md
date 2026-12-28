@@ -1358,13 +1358,22 @@ But they need not be non-sentient beings; they just don't necessarily have to be
 That's closer to what I'm talking about, and you know, that's closer. Your other observation, I suppose, in a sense, you know.
 
 [01:43:58] Caller 6:  
-They're the extras in a movie.
+They're the extras in a movie. There you go.
 
-[01:43:59] Caller 6:  
-There you go; they're the extras,
+[01:43:59] Brad Steiger:  
+Ye-
 
-[01:44:01] Brad Steiger:  
-And or the extras in a dream. Exactly, isn't it fascinating when we have a dream of walking in a crowded street and we see thousands or hundreds or whatever people all supplied by our dream machinery? So again, it comes back. You know, when are we dreaming and when we're awake, and do we have some of these experiences while we're in a semi-trance state?
+[01:44:00] Caller 6:  
+They're the extras, and-
+
+[01:44:02] Brad Steiger:  
+Or the extras in a dream.
+
+[01:44:04] Caller 6:  
+Exactly.
+
+[01:44:04] Brad Steiger:  
+Isn't it fascinating when we have a dream of walking in a crowded street and we see thousands or hundreds or whatever people all supplied by our dream machinery? So again, it comes back. You know, when are we dreaming and when we're awake, and do we have some of these experiences while we're in a semi-trance state?
 
 [01:44:23] Caller 6:  
 Well, I'll turn loose the line. I enjoyed speaking with you.

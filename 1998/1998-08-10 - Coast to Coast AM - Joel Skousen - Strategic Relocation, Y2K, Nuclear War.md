@@ -1265,7 +1265,19 @@ Those people, frankly, need to be out of there if they're listening to me.
 By when?
 
 [01:36:58] Joel Skousen:  
-I wouldn't be living there by after 2004. I wouldn't be living in any of those cities. All right, I could help it.
+I wouldn't be living there by after 2004.
+
+[01:37:06] Art Bell:  
+All right.
+
+[01:37:07] Joel Skousen:  
+I wouldn't be living in any of those cities-
+
+[01:37:09] Art Bell:  
+All right.
+
+[01:37:09] Joel Skousen:  
+if I could help it.
 
 [01:37:09] Art Bell:  
 All right, you said where you wouldn't live. Where would you live?

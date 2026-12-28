@@ -638,10 +638,7 @@ I was shot four times.
 Wait. I don't frequently talk to people who were shot, even once, much less four times. How did that happen?
 
 [00:56:54] Caller 4 (Floyd Holmes):  
-Oh,
-
-[00:56:55] Caller 4 (Floyd Holmes):  
-I was waiting on the bus to go to work, and a guy came around the corner with a rifle, a .22 rifle, and shot me.
+Oh, I was waiting on the bus to go to work, and a guy came around the corner with a rifle, a .22 rifle, and shot me.
 
 [00:57:02] Art Bell:  
 Somebody you knew?
@@ -659,7 +656,19 @@ Okay. What ensued after that was, you know, pretty much blew my mind. I remember
 Well, first of all, you don't generally get shot four times and treated as an outpatient. Where were you shot?
 
 [00:57:55] Caller 4 (Floyd Holmes):  
-I was shot in the upper abdomen. One bullet. How how was it right over the rib cage? Yeah, how was it rib cage right over the heart and went out the side?
+I was shot in the upper abdomen. One bullet-
+
+[00:58:01] Art Bell:  
+How in the- how in the-
+
+[00:58:01] Caller 4 (Floyd Holmes):  
+Hit right over the rib cage.
+
+[00:58:03] Art Bell:  
+Yeah, how in the-
+
+[00:58:04] Caller 4 (Floyd Holmes):  
+Rib cage right over the heart and went out my side.
 
 [00:58:07] Art Bell:  
 Went out your side.

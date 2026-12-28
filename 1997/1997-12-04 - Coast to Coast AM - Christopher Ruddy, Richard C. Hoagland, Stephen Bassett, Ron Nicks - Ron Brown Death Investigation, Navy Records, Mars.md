@@ -1642,7 +1642,13 @@ Apparently, he thought better of it. He realized he couldn't eradicate the numbe
 But they're obviously, pretty skittish, and with good reason. I'm talking lately to a lot of skittish people, Richard, and you now too fall in that category. That's not demeaning in any way. It's just the way it is.
 
 [03:18:26] Richard C. Hoagland:  
-Well, I'm not. I am determined. I am extremely determined. Nothing is going to stop this investigation.
+Well, I'm not skittish.
+
+[03:18:26] Art Bell:  
+And David Oates-
+
+[03:18:27] Richard C. Hoagland:  
+I am determined. I am extremely determined. Nothing is going to stop this investigation.
 
 [03:18:32] Art Bell:  
 David Oates, as you know, and the audience doesn't know, has had some recent threatening troubles.
@@ -1798,13 +1804,19 @@ Hi, Art. This is John from Colorado Springs.
 Yes, sir.
 
 [03:24:03] Caller 4 (John):  
-I'd like to ask your guest, Richard. Have you ever heard of Alternative One, Two, and Three? Alternative Three.
+I'd like to ask your guest, Richard. Have you ever heard of Alternative One, Two, and Three?
+
+[03:24:08] Richard C. Hoagland:  
+I certainly have.
+
+[03:24:08] Caller 4 (John):  
+There's something called Alternative Three.
 
 [03:24:10] Richard C. Hoagland:  
 I certainly have.
 
 [03:24:11] Caller 4 (John):  
-I happen to find it interesting, and I that was I have never heard it being discussed on our show, and that would be very interesting the book and which was written by Leslie Watkins and that.
+I happen to find it interesting, and I that was I have never heard it being discussed on Art's show, and that would be very interesting the book and which was written by Leslie Watkins and that.
 
 [03:24:21] Richard C. Hoagland:  
 Well, I know a great deal about the background, the BBC April Fool's so-called documentary, the various hardcover publications that have been published, and I have in fact, like Ron, I've changed my opinion about Alternative Three, and in the next show that Art and I do, it turns out that some of what we're finding out feeds into that set of scenarios in an eerie fashion.

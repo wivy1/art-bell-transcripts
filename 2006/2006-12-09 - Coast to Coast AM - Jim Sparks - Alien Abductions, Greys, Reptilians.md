@@ -359,10 +359,7 @@ Well, it's a kind of like a harvest. They're harvesting energy, and the motivati
 Well, that's a common thought, certainly. I wish I had more time to spend with you. We've got a break coming up. This is going to be very interesting. Our guest coming up, Jim Sparks lives in the Nevada desert, my old stomping grounds. He works as a debt consultant. Born in 1954, he spent his early years in Florida. Sparks studied real estate at a community college in Florida, and then began working for a major condominium firm, who eventually moved him to Houston in 1979. After 12 years, he started J and J Properties, which is a natural land development company, which mostly operated in North Carolina. Sparks was now able to use his own philosophy, and forbade he actually would not allow, removing more trees than necessary from each lot. So I guess he's ecologically sensitive. At 34 years old, Sparks was happily married and financially successful. When his experiences with otherworldly beings began, life as he knew it began to unravel with these unexplained incidents. Now, 18 years later, Sparks has moved from resistor to cooperator and is sharing his experiences with others tonight with you. A conservationist at heart, Sparks encourages others to support their work being done by the Nature Conservancy to help save critical acreage in the Atlantic Forest region of South America. In a moment, a very unusual individual is going to take us in detail through his experiences. Coming up, Jim Sparks. As promised, Jim Sparks. Jim, welcome to Coast to Coast AM.
 
 [00:41:29] Jim Sparks:  
-Hey, it's great to be here, Art.
-
-[00:41:31] Art Bell:  
-Thanks.
+Hey, it's great to be here, Art. Thanks.
 
 [00:41:32] Art Bell:  
 You're very welcome. Thank you. I wonder why somebody of your stature, somebody who has been very financially successful, even if you had all of these experiences, which I don't doubt that you've had in such great detail, we're going to hear so much tonight, would have the cojones to come on a national radio program and talk about it.
@@ -1367,16 +1364,13 @@ They said you have to stop talking about it. And I was that's first words out of
 Yeah, that's odd. You'd think they'd take the opportunity to become violent.
 
 [02:52:51] Jim Sparks:  
-And I just let him go. And when I let him go, he just brushed himself off, and they continued to walk down the sidewalk, my sidewalk towards the car. And then they both turned around at the same time and said, "Stop talking about it." And then they got in their cars and when they left, or the car left. And then I can go on with this. I mean, I that's just another story in itself. I don't know if you want to hear it or not.
+And I just let him go. And when I let him go, he just brushed himself off, and they continued to walk down the sidewalk, my sidewalk towards the car. And then they both turned around at the same time and said, "Stop talking about it." And then they got in their cars and when they left, or the car left. And then I can go on with this. I mean, I that's just another story in itself. I don't know if you want to hear it or not further-
 
 [02:53:15] Art Bell:  
-For you went
-
-[02:53:16] Art Bell:  
-To the FBI.
+You went to the FBI.
 
 [02:53:16] Jim Sparks:  
-I did, and they followed me right straight over there. That was in Houston. I went into the office, and the way the office was set up over there, and I don't know if it's still the same now, but I can describe it. It was fenced, and I went. I parked inside the fenced area, and their car sat outside the fenced area, so they didn't even like budge from the FBI. They just sat out there in their car, and then I made some not nice gestures at them as I was going up the steps to the front door, like I got you now. I thought I did.
+Yeah. I did, and they followed me right straight over there. That was in Houston. I went into the office, and the way the office was set up over there, and I don't know if it's still the same now, but I can describe it. It was fenced, and I went. I parked inside the fenced area, and their car sat outside the fenced area, so they didn't even like budge from the FBI. They just sat out there in their car, and then I made some not nice gestures at them as I was going up the steps to the front door, like I got you now. I thought I did.
 
 [02:53:50] Art Bell:  
 So you got in. You got into the FBI building, and no doubt were given an appointment with an agent. Yeah. God, Jim, what did you say?

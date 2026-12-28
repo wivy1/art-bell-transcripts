@@ -71,7 +71,13 @@ Hello, Dave.
 I think I'm the one that sent you that Bin Laden thing.
 
 [00:11:59] Art Bell:  
-I think probably a number of people did. You mean Bin Laden Liquors? Yeah, yeah, a number of. It's like a lot of other things. Oh, did you happen to see CNN earlier tonight? They ran a story on all of the hoaxes, and the guy sitting on the supposed observation deck of the World Trade Center with the airplane coming-that was one of them.
+Well, I think probably a number of people did. You mean Bin Laden Liquors?
+
+[00:12:03] Caller 2 (Dave):  
+Yeah.
+
+[00:12:04] Art Bell:  
+Yeah, a number of- it's like a lot of other things. Oh, did you happen to see CNN earlier tonight? They ran a story on all of the hoaxes, and the guy sitting on the supposed observation deck of the World Trade Center with the airplane coming-that was one of them.
 
 [00:12:20] Caller 2 (Dave):  
 Oh yeah,
@@ -374,9 +380,15 @@ And I know you're probably still getting many of them, but I was wondering if yo
 Yes.
 
 [00:30:33] Caller 8:  
-Seem to be of baby boomer generation age. Now, now I don't want anyone getting upset about this, but it just seemed to me, and I didn't know whether you felt that way, not necessarily.
+Seem to be of baby boomer generation age. Now, now I don't want anyone getting upset about this, but it just seemed to me, and I didn't know whether you felt that way.
 
-[00:30:46] Art Bell:  
+[00:30:45] Art Bell:  
+Not necessarily.
+
+[00:30:45] Caller 8:  
+And if you did feel that way-
+
+[00:30:47] Art Bell:  
 Not necessarily. I thought that it was a pretty good demographic spread, actually.
 
 [00:30:51] Caller 8:  

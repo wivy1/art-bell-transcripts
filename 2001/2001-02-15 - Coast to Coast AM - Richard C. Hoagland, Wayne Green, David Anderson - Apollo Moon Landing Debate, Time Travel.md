@@ -2119,7 +2119,13 @@ Yes, how are you doing, Steven?
 Your name is Steven?
 
 [02:16:44] Caller 3 (David):  
-David. David. In South Dakota.
+David.
+
+[02:16:45] Art Bell:  
+David.
+
+[02:16:46] Caller 3 (David):  
+In South Dakota.
 
 [02:16:48] Art Bell:  
 Okay.

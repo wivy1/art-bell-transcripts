@@ -1624,7 +1624,19 @@ Good morning, Art. How are you this morning? Steve calling from Ecum Secum, Nova
 Oh, I'm fine.
 
 [01:26:00] Caller 23 (Steve):  
-Great. One thing your show is not, and that's boring. No, no, very interesting. Yep. But you know, the call just before the hour there, that fellow, you shouldn't have woke him up like that. That was pretty weird. I mean, it's like the connection was simply made by a third party.
+Great. One thing your show is not, and that's boring.
+
+[01:26:04] Art Bell:  
+No, no, it's not boring.
+
+[01:26:05] Caller 23 (Steve):  
+Very interesting.
+
+[01:26:06] Art Bell:  
+Yep.
+
+[01:26:07] Caller 23 (Steve):  
+But you know, the call just before the hour there, that fellow, you shouldn't have woke him up like that. That was pretty weird. I mean, it's like the connection was simply made by a third party.
 
 [01:26:24] Art Bell:  
 Sure, it was.
@@ -1834,10 +1846,28 @@ Yeah.
 Oh, then there's many questions that I have for you. First of all, how do you know that you are the Antichrist?
 
 [01:31:08] Caller 25:  
-How dare you? I do. Your preconceived notions of what the Antichrist is. I don't dare. Have a valuable opportunity to talk. I know. I was not even. I don't.
+How dare you?
+
+[01:31:09] Art Bell:  
+I dare.
+
+[01:31:10] Caller 25:  
+Your preconceived notions of what the Antichrist is.
+
+[01:31:13] Art Bell:  
+I don't dare.
+
+[01:31:14] Caller 25:  
+Have a valuable opportunity to talk.
+
+[01:31:19] Art Bell:  
+I don't.
+
+[01:31:19] Caller 25:  
+I was not even-
 
 [01:31:20] Art Bell:  
-You tell me.
+I don't. I don't. You tell me. You tell me.
 
 [01:31:21] Caller 25:  
 I was not even planning on coming out to talk to the public.

@@ -575,10 +575,10 @@ Curtis Sliwa. What about him?
 Well, he was looking for the cure for Art Bellitis. He had that whole thing going on.
 
 [00:37:37] Art Bell:  
-The cure for Art Bell-itis? Yeah.
+The cure for Art Bell-itis?
 
-[00:37:39] Caller 10 (James):  
-Do you remember his whole thing?
+[00:37:38] Caller 10 (James):  
+Yeah, do you remember his whole thing?
 
 [00:37:39] Art Bell:  
 Does he like itch?
@@ -1283,10 +1283,22 @@ And do you know what it was?
 Well, it actually looked like a gate that was sticking straight out from it, and I have no idea where it might have come from, but it was very clear to me.
 
 [01:17:00] Art Bell:  
-A gate is that? Yeah, a horse definitely would totally either freeze or stumble or try to jump or whatever if it perceived a gate in front of it.
+A gate. Is that right?
+
+[01:17:01] Ginny Porter:  
+It was. It was like-
+
+[01:17:02] Art Bell:  
+Yeah, a horse definitely would totally either freeze or stumble or try to jump or whatever if it perceived a gate in front of it. That's really interesting.
 
 [01:17:13] Ginny Porter:  
-And that's exactly what was happening. And the woman was just beside herself. Oh, that's interesting. And so what happened was, and we of course don't go into a lot of details, but in fact, a lot of times we don't even hear, you know, because everybody goes on their happy way and they feel much better. And then... and that's the way it should be because we don't want people tethered to us. But in this case, the woman did let us know that after the clearing, the horse went around the ring and did not even have any problems at all.
+And that's exactly what was happening. And the woman was just beside herself,
+
+[01:17:16] Art Bell:  
+Oh, that's interesting.
+
+[01:17:16] Ginny Porter:  
+because in- And so what happened was, and we of course don't go into a lot of details, but in fact, a lot of times we don't even hear, you know, because everybody goes on their happy way and they feel much better. And then... and that's the way it should be because we don't want people tethered to us. But in this case, the woman did let us know that after the clearing, the horse went around the ring and did not even have any problems at all.
 
 [01:17:42] Art Bell:  
 That's pretty impressive.

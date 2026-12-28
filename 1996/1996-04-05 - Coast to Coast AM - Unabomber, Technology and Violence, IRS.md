@@ -1813,13 +1813,31 @@ It's just an opinion I have.
 I see. All right. Well, in that case, he does have a real job. Okay.
 
 [01:58:24] Caller 30:  
-And I wanted to say one more thing to my friends in the background listening. Why don't you say hello to Phil and Phil and? Hello.
+And I wanted to say one more thing to my friends in the background listening. Why don't you say hello to Phil and-
 
 [01:58:36] Art Bell:  
-That's, that's his name? Phil and Phil and Phil Oh, Phil and Tony. Yeah,
+Phil and?
+
+[01:58:37] Caller 30:  
+Hello?
+
+[01:58:37] Art Bell:  
+That's, that's his name?
+
+[01:58:38] Caller 30:  
+Phil and Tony.
+
+[01:58:38] Art Bell:  
+Phil- Phil and- Phil and?
+
+[01:58:39] Caller 30:  
+Sorry.
+
+[01:58:40] Art Bell:  
+Oh, Phil and Tony.
 
 [01:58:40] Caller 30:  
-They're in the background listening.
+Yeah, they're in the background listening.
 
 [01:58:41] Art Bell:  
 Hello, Phil and Tony.
@@ -1843,13 +1861,13 @@ Yeah, this is Bob from Las Vegas.
 Hi, Bob.
 
 [01:59:17] Caller 31 (Bob):  
-I got a what
+I got a what if.
 
 [01:59:18] Art Bell:  
-If. What
+What if what?
 
 [01:59:20] Caller 31 (Bob):  
-If what? What if Taiwan went belly up and C. Crane brought those jobs back to America.
+What if Taiwan went belly up and C. Crane brought those jobs back to America?
 
 [01:59:25] Art Bell:  
 Well, C. Crane never took them out.

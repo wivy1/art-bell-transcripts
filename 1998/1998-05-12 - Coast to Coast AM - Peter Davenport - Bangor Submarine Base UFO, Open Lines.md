@@ -956,16 +956,22 @@ And so here it comes again. I wish we were together, huh?
 Here it goes.
 
 [01:14:50] Art Bell:  
-Listen carefully. Right after the leader. Oh God, that is what it says. This is like listening to David Oates in reverse speech. You know, you don't.
+Listen carefully. Right after the leader. Oh God, that is what it says. This is like listening to David Oates in reverse speech. You know, you don't-
 
-[01:15:12] Caller 6 (Sandy):  
-I know. Maybe you could reverse it. Exactly.
+[01:15:13] Caller 6 (Sandy):  
+I know. Maybe you could reverse it.
 
 [01:15:15] Art Bell:  
-No, it really sounds strange. Oh, Sandy.
+That's exactly what-
+
+[01:15:16] Caller 6 (Sandy):  
+I don't know. It really sounds strange.
+
+[01:15:19] Art Bell:  
+Oh, Sandy.
 
 [01:15:19] Caller 6 (Sandy):  
-Got that clicking noise in the back.
+You know, it's got that clicking noise in the back.
 
 [01:15:21] Art Bell:  
 Oh Sandy, rewind it one last time. There is no question about it. It says, "I wish we were together." Do you have any idea of who that is, Sandy?
@@ -1895,7 +1901,13 @@ I can't. I won't put you through that.
 You've got to admit though, and even New Yorkers probably have to admit, that New Yorkers are a bit of a different breed.
 
 [01:57:38] Caller 18 (Bronx Brother):  
-Yes, this is true. Very cosmopolitan to a certain degree.
+Yes, this is true.
+
+[01:57:40] Art Bell:  
+I mean, let us-
+
+[01:57:40] Caller 18 (Bronx Brother):  
+Very cosmopolitan to a certain degree.
 
 [01:57:43] Art Bell:  
 Cosmopolitan would be a word. Yes. I would say. I would say, if you're coming to New York City for the first time from Kansas.

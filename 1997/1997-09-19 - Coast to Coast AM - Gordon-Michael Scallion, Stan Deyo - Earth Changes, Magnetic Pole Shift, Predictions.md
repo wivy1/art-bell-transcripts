@@ -215,7 +215,13 @@ Fantastic. I'm just wondering about if you can help me out with this habit that 
 Yes.
 
 [00:29:23] Caller 4 (Rob):  
-But why is it that as soon as we pet a cat or touch a cat, their first instinct is to clean themselves to get our scent off of them? Isn't that kind of a double standard? No, you don't think so.
+But why is it that as soon as we pet a cat or touch a cat, their first instinct is to clean themselves to get our scent off of them? Isn't that kind of a double standard?
+
+[00:29:32] Art Bell:  
+No.
+
+[00:29:33] Caller 4 (Rob):  
+You don't think so?
 
 [00:29:33] Art Bell:  
 No, they are claiming you, in effect, as their territory. When they put their scent on you, they are claiming you as their territory. When you put your scent on them, you are in effect trying to claim them as your territory, and they are offended.

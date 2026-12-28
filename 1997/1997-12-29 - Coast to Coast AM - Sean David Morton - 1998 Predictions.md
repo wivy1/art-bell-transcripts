@@ -764,10 +764,10 @@ Yeah, well, that's just the baseline. I'm just, and that's mostly for economics 
 How accurate have you been?
 
 [00:57:12] Sean David Morton:  
-Oh my goodness! Well, let me see. I was on. Matter of fact, I was on your show in '93 when I predicted the Northridge quake. We published it in the newsletter. It was October 1st of 1993, where I gave the exact epicenter of the Northridge quake, gave the destruction zones where the where it was going to destroy along the 101 freeway. I missed the exact date of the quake by 10 days. I was off because I said it was going to the plateau. I was feeling was starting December 25th through January 7th, and then there was a plateau from January 7th through the rest of the month, and actually the quakes began on the 7th of January with quakes out in the Santa Monica Bay, which then built up to the Northridge quake.
+Oh my goodness! Well, let me see. I was on. Matter of fact, I was on your show in '93 when I predicted the Northridge quake. We published it in the newsletter. It was October 1st of 1993, where I gave the exact epicenter of the Northridge quake, gave the destruction zones where the where it was going to destroy along the 101 freeway. I missed the exact date of the quake by 10 days. I was off because I said it was going to the plateau. I was feeling was starting December 25th through January 7th, and then there was a plateau from January 7th through the rest of the month, and actually the quakes began on the 7th of January with quakes out in the Santa Monica Bay, which then built up to the Northridge quake. And of course-
 
 [00:57:54] Art Bell:  
-There's no question about it. You hit that one in the nose. Hold on, we are at the bottom of the hour. Sean David Morton is my guest. He is a prophet. Let that word stir what it may within you, and he will be back, and he will prophesy. This is Coast to Coast AM.
+There's no question about it. You hit that one on the nose. Hold on, we are at the bottom of the hour. Sean David Morton is my guest. He is a prophet. Let that word stir what it may within you, and he will be back, and he will prophesy. This is Coast to Coast AM.
 
 [00:58:34] Art Bell:  
 Predicted the Northridge earthquake. Why don't you roll over some of your other hits?
@@ -821,13 +821,19 @@ These are all people who contribute. Usually, how it works is that you know when
 All right, and for the benefit of the audience, your claimed accuracy rate, which you claim you can document, is about 85%.
 
 [01:05:29] Sean David Morton:  
-I it's tough. I don't know if I can claim a percentage. I mean, there's just certain things where you know you'll hit one prediction that's so right and so amazing, and then you'll have another you know another prediction that will be you know just flat out wrong, and you know you can go beat that with a stick and say, well,
+I it's tough. I don't know if I can claim a percentage. I mean, there's just certain things where you know you'll hit one prediction that's so right and so amazing, and then you'll have another you know another prediction that will be you know just flat out wrong, and you know you can go beat that with a stick and say, ah, you know-
 
-[01:05:46] Sean David Morton:  
-Give me an example of a flat-out wrong prediction.
+[01:05:46] Art Bell:  
+Well, give me an example of a flat-out wrong one that I can beat.
+
+[01:05:49] Sean David Morton:  
+A flat-out wrong prediction.
+
+[01:05:50] Art Bell:  
+Yeah.
 
 [01:05:50] Sean David Morton:  
-The flat out wrong prediction was the Peruvian hostage crisis was a classic. We saw a terrorist act in Peru.
+The flat-out wrong prediction was the Peruvian hostage crisis was a classic. We saw a terrorist act in Peru.
 
 [01:05:57] Art Bell:  
 Right.

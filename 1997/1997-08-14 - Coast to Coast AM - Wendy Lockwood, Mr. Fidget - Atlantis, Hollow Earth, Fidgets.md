@@ -2928,13 +2928,19 @@ Hi, Art.
 You're on the air with Mr. Fidget.
 
 [02:29:04] Caller 18 (Marcia):  
-Yes. This is Marcia from Fort Smith, Arkansas. Hi,
+Yes. This is Marcia from Fort Smith, Arkansas.
 
 [02:29:08] Art Bell:  
-Marcia.
+Hi, Marcia.
 
 [02:29:08] Caller 18 (Marcia):  
-Hi, Art. I wanted to say I saw you on TBS the other night. It was super because I have been working on my distant viewing, and I had a pretty accurate description of you physically before the show. Yeah. And all this is new. I've just been doing this the last.
+Hi, Art. I wanted to say I saw you on TBS the other night. It was super because I have been working on my distant viewing, and I had a pretty accurate description of you physically
+
+[02:29:21] Art Bell:  
+You did, huh?
+
+[02:29:21] Caller 18 (Marcia):  
+before the show. Yeah. And all this is new. I've just been doing this the last year.
 
 [02:29:25] Art Bell:  
 Most people say to me, "You don't look anything like I pictured you."

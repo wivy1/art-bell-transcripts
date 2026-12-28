@@ -1661,10 +1661,7 @@ I've got a fact I've got to read you. It's one line and it's just fascinating.
 Oh sure, fire away.
 
 [02:01:33] Richard C. Hoagland:  
-It says, Dear Art, your guest has entirely too much information to be on the up and up.
-
-[02:01:39] Art Bell:  
-What does this person mean?
+It says, Dear Art, your guest has entirely too much information to be on the up and up. What does this person mean?
 
 [02:01:42] Art Bell:  
 I don't know.

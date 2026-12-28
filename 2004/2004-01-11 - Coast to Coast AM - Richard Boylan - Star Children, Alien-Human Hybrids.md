@@ -264,10 +264,22 @@ Well, how y'all doing? It's the weekend, albeit the end of the weekend, but stil
 Buck naked, I ran across the house, pulled the uplink rack out of the closet where we keep it, and looked down. And I'll be damned. There was that cable pulled out. I reached down, put it in firmly once again, and success. And it's the reason I told that story is because there's one of those things that the mind works on all day long. It was bugging the you know what out of me, and I worked on it all day long. And then just that instant before full sleep, it hit me like a rock. I could see it. I ran across the house naked, pulled it out. What a sight, huh? And there was that connector not connected. Plugged it in, and all was well. And we plunge back into the unknown. First-time caller line, you are on the air. Hello.
 
 [00:25:28] Caller 3:  
-Hello, Art. Hi. I'm actually a many-time caller.
+Hello, Art.
 
-[00:25:32] Art Bell:  
-I'm sorry. You are? Yeah. Well, then you can't be on this line. You have violated the rules. You have violated severely the rules, and moreover, you have admitted you have violated the rules, which means that you must call another line. You can't call up on that line and have the first sentence out of your mouth be "I'm a many-time caller, Art." You know that's reserved for first-timers only. Wildcard line, you are on the air. Hello.
+[00:25:29] Art Bell:  
+Hi.
+
+[00:25:30] Caller 3:  
+And I'm actually a many-time caller. I'm sorry.
+
+[00:25:33] Art Bell:  
+You are?
+
+[00:25:34] Caller 3:  
+Yeah.
+
+[00:25:34] Art Bell:  
+Well, then you can't be on this line. You have violated the rules. You have violated severely the rules, and moreover, you have admitted you have violated the rules, which means that you must call another line. You can't call up on that line and have the first sentence out of your mouth be "I'm a many-time caller, Art." You know that's reserved for first-timers only. Wildcard line, you are on the air. Hello.
 
 [00:26:03] Caller 4:  
 Hi, is that me?

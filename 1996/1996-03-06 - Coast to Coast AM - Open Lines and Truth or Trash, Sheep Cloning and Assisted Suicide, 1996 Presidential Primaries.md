@@ -1744,7 +1744,13 @@ And caught both my knees in between the bumper of his rear bumper and my front b
 Oh
 
 [01:47:46] Caller 37 (Jim):  
-My knee cap actually dented the front bumper on the point of my car. I called my grandfather since I didn't want to get my folks involved. He took me to the ER and we had X-rays made, and there was no damage whatsoever. No damage? No damage at all.
+My knee cap actually dented the front bumper on the point of my car. I called my grandfather since I didn't want to get my folks involved. He took me to the ER and we had X-rays made, and there was no damage whatsoever.
+
+[01:48:07] Art Bell:  
+No damage?
+
+[01:48:08] Caller 37 (Jim):  
+No damage at all.
 
 [01:48:09] Art Bell:  
 Ooh, Jim, crushed by Christine. All right, that stand by, Jim. We're going to put you on hold there. Jim in Tupelo, Mississippi, crushed by Christine. You remember the movie Christine about the car, and no damage, and his knee put a dent in the other bumper. Truth or trash? What do you, the voting public, think? West of the Rockies, you're on the air.

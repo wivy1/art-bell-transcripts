@@ -86,10 +86,16 @@ Okay, there's two things I'm noticing about the people that seem to be seeing wh
 But they're really young child, like little child.
 
 [00:28:09] Art Bell:  
-You're saying you saw young child? No, I'm saying the people seeing these beings seem to be younger.
+You're saying you saw young child? No, I'm saying the people seeing these beings seem to be-
 
-[00:28:16] Caller 1:  
-Mm-hmm. Okay. Well, the other one, I was just going into my living room, looking out my sliding door, and it was just right out my sliding door. I guess, and my sliding door was slightly open.
+[00:28:15] Caller 1:  
+Young.
+
+[00:28:15] Art Bell:  
+Younger. Mm-hmm.
+
+[00:28:17] Caller 1:  
+Okay. Well, the other one, I was just going into my living room, looking out my sliding door, and it was just right out my sliding door. I guess, and my sliding door was slightly open.
 
 [00:28:26] Art Bell:  
 Yes.
@@ -497,16 +503,13 @@ Go.
 First, I had a 2050 headline for you.
 
 [00:41:59] Art Bell:  
-2050 headline.
-
-[00:42:00] Art Bell:  
-Yeah.
+2050 headline. Yes.
 
 [00:42:00] Caller 6 (Iron Mike):  
-Okay.
+Yeah.
 
 [00:42:00] Art Bell:  
-Go.
+Okay, go.
 
 [00:42:06] Caller 6 (Iron Mike):  
 Extinction of mankind due to overproduction of Soylent Green.
@@ -1649,7 +1652,7 @@ But I don't buy that because again, we're not all evil, and certainly there are 
 Yes,
 
 [02:24:02] Morgan Spence:  
-And I'm sure the bird goes and tells all the other little birds that these people, they're awful. They want to make slaves of us. They want to kill us. I don't know what they're doing to us, but it's terrible. It's horrible, and I don't like it. But the truth is, our intent in doing this is to protect them. And it seems to me that if an intelligent species of beings is watching us, to them we must look like we are extremely endangered as a species. Because look what we're doing to ourselves. Look what we're doing to each other. We've got all these diseases popping up. We've got people bombing buildings and all kinds of things happening that are just terrible, and that may ultimately be the end of our race if we aren't careful, and I believe that even though we don't want to believe this, you know we don't like to be controlled or influenced because it makes us angry. It's something we don't like. But the truth is, maybe they are doing something for our own good, much like we do things for the good of endangered species. And you know, we also influence reproduction. You know, I hear these stories of people who've been taken, and I've actually, I told you before when we spoke yesterday that I have had some experiences that I'm only willing to call dreams because not because I'm frightened of it being real. I almost wish it were and hope that it is real because it's certainly interesting, and I like to think that interesting things are real. Most
+And I'm sure the bird goes and tells all the other little birds that these people, they're awful. They want to make slaves of us. They want to kill us. I don't know what they're doing to us, but it's terrible. It's horrible, and I don't like it. But the truth is, our intent in doing this is to protect them. And it seems to me that if an intelligent species of beings is watching us, to them we must look like we are extremely endangered as a species. Because look what we're doing to ourselves. Look what we're doing to each other. We've got all these diseases popping up. We've got people bombing buildings and all kinds of things happening that are just terrible, and that may ultimately be the end of our race if we aren't careful, and I believe that even though we don't want to believe this, you know we don't like to be controlled or influenced because it makes us angry. It's something we don't like. But the truth is, maybe they are doing something for our own good, much like we do things for the good of endangered species. And you know, we also influence reproduction. You know, I hear these stories of people who've been taken, and I've actually, I told you before when we spoke yesterday that I have had some experiences that I'm only willing to call dreams because not because I'm frightened of it being real. I almost wish it were and hope that it is real because it's certainly interesting, and I like to think that interesting things are real. Most of the time.
 
 [02:25:33] Art Bell:  
 Rolling back for just a second. If this is going on, if some sort of beneficial action is taking place, then I wish they'd do a better job. Because if you look at present trends and behavior, there hasn't been very much modification on the positive side just yet.

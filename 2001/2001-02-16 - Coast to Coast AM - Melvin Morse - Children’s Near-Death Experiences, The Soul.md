@@ -779,7 +779,19 @@ So then you would imagine that there's a significant possibility that there is l
 Well, you'd have to either think it's some sort of final fireworks in which you sort of merge into this endless pattern. You know, after hearing these stories, these experiences for 15 years, I think the best thing I've heard is a sort of a Muslim concept that when you die, you're like a drop of water returning back to the ocean. You know that we're merging back with this universal energy pattern. But you know, I want to be quick to point out that I may not believe in life after death, but certainly I think near-death research tells us that people can communicate with people who have died, or people can have premonitions of the future.
 
 [00:58:17] Art Bell:  
-What now? Absolutely, uno momento. Sure, if you can communicate with somebody who has died, then there has to be life after death, or a consciousness. Excuse me, consciousness after death. Otherwise, that's not a real communication.
+What? What? Now wait a minute.
+
+[00:58:19] Melvin Morse:  
+Absolutely.
+
+[00:58:19] Art Bell:  
+No, no, uno momento.
+
+[00:58:21] Melvin Morse:  
+Sure.
+
+[00:58:21] Art Bell:  
+If you can communicate with somebody who has died, then there has to be life after death, or a consciousness. Excuse me, consciousness after death. Otherwise, that's not a real communication.
 
 [00:58:34] Melvin Morse:  
 It's timeless, Art. It's timeless. So the future and the past are meaningless in the context of something that's timeless.

@@ -469,10 +469,7 @@ They say that if I kill myself, that they will not harm my pregnant wife and kid
 That depends on your religious belief.
 
 [00:36:35] Caller 6 (Bill):  
-I wonder what Dr. Malachi might say.
-
-[00:36:38] Caller 6 (Bill):  
-That's all I have.
+I wonder what Dr. Malachi might say. That's all I had.
 
 [00:36:39] Art Bell:  
 I see. Well, I'll tell you what. I don't believe you. I don't believe you. I understand why you asked the question, but I don't believe a word of it. Foreign power. If he was working for, is telling him he must commit suicide. As long as he does, his pregnant wife will be spared. What would Father Malachi Martin say about that? I don't know what he'd say about that.
@@ -1647,7 +1644,7 @@ Hollywood.
 [01:41:10] Caller 22:  
 Yes.
 
-[01:41:11] Caller 22:  
+[01:41:11] Art Bell:  
 If she could.
 
 [01:41:13] Caller 22:  
@@ -1914,10 +1911,10 @@ I have clocks coming out of my ears.
 It's fun, isn't it? It's just amazing to sit there and look at these things and how they can keep track of time, and it's a mechanical invention that man came up with.
 
 [01:48:30] Art Bell:  
-Well, I have actually. Now that you've raised it, thank you. A question for the entire audience. Of my mighty collection of clocks, I have a number of them that are operated by you know like AA batteries or you know they're operated by batteries, and every now and then I have a failure, in the sense that it will lose up to half an hour. All of a sudden it will stop working. Now the only reason that I'm mentioning this to you is because all the clocks that are operated by batteries are affected in exactly the same way. In my home, it is a real oddity. It is as though I mean how can that be? These are independent power sources. Unless it's some sort of radiation, that's what I thought about. You know I'm a ham operator, and maybe some sort of radiation is affecting the electronic mechanism. That's possible, but it's happened on days when I have not been transmitting on short wave or anything else. And so I wonder if anybody out there has had a similar difficulty: battery-operated clocks suddenly failing for similar periods of time at exactly the same time. Just a question. First-time caller line. You're on the air.
+Well, I have actually. Now that you've raised it, thank you. A question for the entire audience. Of my mighty collection of clocks, I have a number of them that are operated by you know like AA batteries or you know they're operated by batteries, and every now and then I have a failure, in the sense that it will lose up to half an hour. All of a sudden it will stop working. Now the only reason that I'm mentioning this to you is because all the clocks that are operated by batteries are affected in exactly the same way. In my home, it is a real oddity. It is as though I mean how can that be? These are independent power sources. Unless it's some sort of radiation, that's what I thought about. You know I'm a ham operator, and maybe some sort of radiation is affecting the electronic mechanism. That's possible, but it's happened on days when I have not been transmitting on short wave or anything else. And so I wonder if anybody out there has had a similar difficulty: battery-operated clocks suddenly failing for similar periods of time at exactly the same time. Just a question. First-time caller line. You're on the air. Hi.
 
 [01:50:01] Caller 26 (Jeff):  
-Hi. Hi, Art. This is Jeff in Tri-City, Oregon.
+Hi, Art. This is Jeff in Tri-City, Oregon.
 
 [01:50:03] Art Bell:  
 Yes, sir.
@@ -2423,10 +2420,10 @@ Well, on the 30th of this month, we're going to be doing that. Major Dames is my
 I see. I'll look forward to that program, Art.
 
 [02:05:06] Art Bell:  
-I'm sure many will. All right, sir. Thank you. Oh, I'm sure there's going to be a lot of people. That is going to be very, very interesting. West of the Rockies, you're on the air.
+I'm sure many will. All right, sir. Thank you. Oh, I'm sure there's going to be a lot of people. That is going to be very, very interesting. West of the Rockies, you're on the air. Hi.
 
 [02:05:18] Caller 34:  
-Hi. Hi, Art. Ender here from San Francisco. I beg you to tell me what is the music you play every day at the beginning of the show.
+Hi, Art. Ender here from San Francisco. I beg you to tell me what is the music you play every day at the beginning of the show.
 
 [02:05:24] Art Bell:  
 It's called Midnight Express. It is from a movie of the same name.
@@ -2669,10 +2666,10 @@ No, it's not good. It's just a- it's another way of saying a bunch of baloney.
 Oh, okay. All right. All right. Well, I guess that's about it. But sure appreciate the time and look forward to the interview with Ed Dames.
 
 [02:15:57] Art Bell:  
-All right. Take care. Yes, on the 30th, Ed Dames. He's got a major announcement to make. We'll see what it is. First-time caller line, you're on the air.
+All right. Take care. Yes, on the 30th, Ed Dames. He's got a major announcement to make. We'll see what it is. First-time caller line, you're on the air. Hi.
 
 [02:16:11] Caller 38:  
-Hi. Hi, Art.
+Hi, Art.
 
 [02:16:12] Art Bell:  
 Yes.
@@ -2771,10 +2768,10 @@ Well, that's a that's an interesting explanation, except for the trees.
 Yeah, that's what I was saying. The trees.
 
 [02:19:43] Art Bell:  
-So I appreciate your submission, sir, but it does not explain the scorched, even broken and twisted trees, as so as though something came slamming down into the earth. West of the Rockies, you're on the air.
+So I appreciate your submission, sir, but it does not explain the scorched, even broken and twisted trees, as so as though something came slamming down into the earth. West of the Rockies, you're on the air. Hi.
 
 [02:19:57] Caller 40 (Jerry):  
-Hi. Hi. This is Art.
+Hi. Is this Art?
 
 [02:19:59] Art Bell:  
 I'm the only one here, sir.
@@ -2920,7 +2917,7 @@ Father Malachi Martin made a statement there as far as what he thought of the Bi
 I don't remember exactly what he said. Do you?
 
 [02:27:01] Caller 42:  
-Well, in essence, he was saying that you know God sort of dispersed his being and became the universe.
+Well, in essence, he was saying that you know God sort of dispersed his being and became the universe, if I understood it.
 
 [02:27:10] Art Bell:  
 Was that Malachi that said that? I thought it was somebody else. But that may be. No, I think that was somebody else.
@@ -4435,10 +4432,10 @@ Listen, I'm running out of time here.
 Okay, they brought the alphabet, Dogronieries. They may be the Phoenicians. In fact, may even have been down in Egypt.
 
 [03:26:38] Art Bell:  
-All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First-time caller line, you're on the air.
+All right, look, I gotta go. I gotta go. I gotta go. Thank you very much. You'll have to continue the tribe story later. First-time caller line, you're on the air. Hello.
 
 [03:26:48] Caller 63 (Henry):  
-Hello. Hi, this is Henry calling from Hawaii.
+Hi, this is Henry calling from Hawaii.
 
 [03:26:51] Art Bell:  
 Hello, Henry.

@@ -1727,7 +1727,7 @@ You know, and I would want to know: Is it physically possible to travel backward
 Let's come back to time travel, okay?
 
 [01:56:14] David Darling:  
-And then the second one would be: Do you believe there's a cosmic intelligence, or a god, or whatever you want to call it? You know, but some kind of omniscient being. You know, the designer, to use your own term. You know, that would be number two.
+Okay. And then the second one would be: Do you believe there's a cosmic intelligence, or a god, or whatever you want to call it? You know, but some kind of omniscient being. You know, the designer, to use your own term. You know, that would be number two.
 
 [01:56:29] Art Bell:  
 That's

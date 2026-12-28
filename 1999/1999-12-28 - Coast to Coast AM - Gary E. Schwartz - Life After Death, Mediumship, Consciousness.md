@@ -1073,10 +1073,10 @@ Right.
 But is it a static sort of memory that continues to exist with information up until the last moment of physical life? Is it that kind of memory, or is it, in fact, evidence of consciousness continuing after death? That's a biggie.
 
 [01:49:22] Gary E. Schwartz:  
-Yes, that's a biggie.
+Yes, it sure is.
 
-[01:49:24] Art Bell:  
-And you're telling me that there is consciousness that continues. I think that's what you're telling me.
+[01:49:23] Art Bell:  
+That's a biggie. And you're telling me that there is consciousness that continues. I think that's what you're telling me.
 
 [01:49:35] Gary E. Schwartz:  
 That's right. Not only does it

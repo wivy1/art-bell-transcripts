@@ -198,19 +198,22 @@ Well, we're remodeling.
 Remodeling. Okay.
 
 [00:24:05] Caller 4 (Fred):  
-Yeah. And he's making his presence more and more known.
+Yeah. And he's making his presence more and more known. There's somebody out there right now, and-
 
 [00:24:11] Art Bell:  
 Maybe he doesn't like your taste in remodeling.
 
 [00:24:14] Caller 4 (Fred):  
-This I know for a fact. Maybe somebody out there that -
+This I know for a fact.
 
-[00:24:18] Caller 4 (Fred):  
-Hello?
+[00:24:17] Art Bell:  
+Maybe he doesn't like-
 
-[00:24:19] Art Bell:  
-Can you hear me?
+[00:24:17] Caller 4 (Fred):  
+There's somebody out there that is-
+
+[00:24:18] Art Bell:  
+Hello? Can you hear me?
 
 [00:24:20] Caller 4 (Fred):  
 Yeah, I hear you.

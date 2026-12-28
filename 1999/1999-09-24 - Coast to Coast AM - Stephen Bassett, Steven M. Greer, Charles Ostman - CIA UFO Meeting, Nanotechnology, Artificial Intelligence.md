@@ -907,13 +907,13 @@ No,
 They're not. Absolutely, they're working on some kind of ultimate weapon.
 
 [01:32:19] Charles Ostman:  
-Yes, I know this, and I can tell you from personal knowledge
+Yes, I know this, and I can tell you from personal knowledge that is exactly right.
 
 [01:32:22] Art Bell:  
-That is weapons that might even target ethnic groups,
+Weapons that might even target ethnic groups, specific ethnic groups.
 
 [01:32:25] Charles Ostman:  
-Specific ethnic groups.
+Yes, this is correct.
 
 [01:32:26] Art Bell:  
 I mean, what

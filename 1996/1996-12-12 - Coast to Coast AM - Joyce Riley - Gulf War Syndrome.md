@@ -1005,7 +1005,19 @@ Oh come on!
 Absolutely, get it for yourself. It also states that the only thing that the DoD or their contractor must do is give 30 days' notice to the civilian authority that they are going to do the experiment.
 
 [01:45:16] Art Bell:  
-What? Well, what does that mean? That DoD contacts the local dog catcher and says, "This is your 30 day notice that we're going to be spraying some kind of aerosol over San Francisco or something." Good God! How can they possibly? Who authorized this?
+What? Well, what does that mean? That DoD contacts the local dog catcher and says, "This is your 30 day notice that we're going to be spraying some kind of aerosol
+
+[01:45:28] Joyce Riley:  
+That's correct.
+
+[01:45:28] Art Bell:  
+over San Francisco or something."
+
+[01:45:29] Joyce Riley:  
+That is correct.
+
+[01:45:29] Art Bell:  
+Good God! How can they possibly? Who authorized this?
 
 [01:45:33] Joyce Riley:  
 Well, it's United States Code annotated. I don't know who authorized it, but it's in the USCA, so you can all get it and download it yourself. I have found people that are incredibly appalled about this that didn't even know it in the government.

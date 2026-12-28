@@ -2585,11 +2585,11 @@ That would have been you. But I was very curious, and she seemed to be moving in
 [02:12:17] Art Bell:  
 Uh huh.
 
-[02:12:18] Art Bell:  
-And
+[02:12:18] Caller 28 (Mike):  
+And, um-
 
 [02:12:20] Art Bell:  
-You just stood there watching, saying, "Cool."
+And you just stood there watching, saying, "Cool."
 
 [02:12:24] Caller 28 (Mike):  
 We stood there. My one of my cousins left who hadn't seen it before. He ran away.
@@ -2598,7 +2598,7 @@ We stood there. My one of my cousins left who hadn't seen it before. He ran away
 Smart cousin. Yes.
 
 [02:12:30] Caller 28 (Mike):  
-That's my cousin. And my girlfriend was running too.
+The smart cousin. And my girlfriend was running too.
 
 [02:12:34] Art Bell:  
 Smart girlfriend.

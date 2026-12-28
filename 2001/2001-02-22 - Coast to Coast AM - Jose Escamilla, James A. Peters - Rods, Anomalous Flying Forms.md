@@ -2360,13 +2360,10 @@ But those have been basically of the same size and stature. But you know, you co
 Well, 4 feet is pretty big.
 
 [02:27:11] James A. Peters:  
-4 feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early '60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to.
+4 feet is huge. I mean, that's to me that's you're reaching at the very limits of credibility there. You know, when you start talking about something that big, that fast, and moving it, but again, that might be one thing about the cave is that it's such a remote environment. Until just very recently, only the local natives. I mean, it was wasn't discovered until the early '60s by scientists, and so it's left undisturbed. And maybe that's one place where the larger rods are allowed to kind of hang out.
 
 [02:27:39] Art Bell:  
-Like you grow big fish in certain areas.
-
-[02:27:41] Art Bell:  
-All right,
+Like you grow big fish in certain areas. All right.
 
 [02:27:41] James A. Peters:  
 And the other thing we don't know is how much the water is.

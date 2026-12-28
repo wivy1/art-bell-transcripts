@@ -281,7 +281,7 @@ Okay, and then I think he'll go to Cuba.
 Okay, now that's enough. I mean, if he makes Jerusalem, you win.
 
 [00:14:51] Caller 5 (Erin):  
-I know, but I.
+I know, but I just want to-
 
 [00:14:52] Art Bell:  
 And then if he goes to California from there, that's a double hitter.

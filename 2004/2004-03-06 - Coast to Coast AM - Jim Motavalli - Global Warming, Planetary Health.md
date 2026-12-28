@@ -445,13 +445,10 @@ Yes, sir.
 Have you tried adjusting the voltage coming off of this thing with a center tap, i.e., a potentiometer?
 
 [00:41:54] Art Bell:  
-No, I haven't done any of that yet. I was first horrified by the voltage, truly horrified because I thought it would damage my equipment. So the first goal was to get rid of the voltage, you know, send it to ground before it got in here to damage anything.
-
-[00:42:09] Art Bell:  
-Right,
+No, I haven't done any of that yet. I was first horrified by the voltage, truly horrified because I thought it would damage my equipment. So the first goal was to get rid of the voltage, you know, send it to ground before it got in here to damage anything. And-
 
 [00:42:09] Caller 9:  
-Right. But I'm just thinking if you can take a like a sliding center tap somewhere in the middle, and like if you can get like half that voltage of the 300,
+Right, right. But I'm just thinking if you can take a like a sliding center tap somewhere in the middle, and like if you can get like half that voltage of the 300,
 
 [00:42:18] Art Bell:  
 Yes,
@@ -1715,10 +1712,13 @@ We've talked about putting weapons in space of changing.
 Oh yes, all right. East of the Rockies, you're on the air with Jim Motavalli. Hello.
 
 [02:22:19] Caller 12 (David):  
-Hello. Hi. Hi.
+Hello.
+
+[02:22:20] Art Bell:  
+Hi.
 
 [02:22:21] Caller 12 (David):  
-This is David from Connecticut. I'm just a layman, and I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
+Hi. This is David from Connecticut. I'm just a layman, and I can even understand that the fossil fuels are dying out. We must have the knowledge and technology to build something better, and the question that I do have is that there's been ice ages over the millennium, surging back and forth, hot and cold, and then mini ice ages like in Britain. Do you know? Do you know if we are in a recession from an ice age?
 
 [02:22:53] Jim Motavalli:  
 Well, yes, we are in one. For the last 10,000 years, we've been in a recession from an ice age, and we could trigger another one. We were talking about that earlier. That some of the effects we're talking about could actually affect the climate in Western Europe, where it would plunge 10 degrees. It doesn't take a very large temperature change to affect an ice age.
@@ -1908,10 +1908,7 @@ Well, you said solutions, but what you've been giving me here sounds pretty. I d
 Well, no, but I just think we need to look at our consumption. A lot of what we do is waste, and I don't think our consumption patterns make us happy all the time.
 
 [02:39:15] Art Bell:  
-All right, people are waiting. First-time caller line, you're on the air with Jim Motavalli.
-
-[02:39:20] Art Bell:  
-Hello. Hello.
+All right, people are waiting. First-time caller line, you're on the air with Jim Motavalli. Hello. Hello.
 
 [02:39:22] Caller 15 (Tim):  
 Yes, Art. This is Tim from Los Angeles.

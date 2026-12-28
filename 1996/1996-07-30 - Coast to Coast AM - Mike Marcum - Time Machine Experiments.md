@@ -572,7 +572,7 @@ Right. So anyway, you never did get to do the big one. You would like to have, a
 Oh yeah.
 
 [00:21:09] Art Bell:  
-Yeah. And then at what point would you have thrown a biological entity through it? Let's say, let's just say that your experiment worked and the screw disappeared. That's what I do. I throw a screw through first, I think.
+Yeah. And then at what point would you have thrown a biological entity through it? Let's say, let's just say that your experiment worked and the screw disappeared. That's what I'd do. I'd throw a screw through first, I think.
 
 [00:21:23] Mike Marcum:  
 Yeah.
@@ -1018,7 +1018,7 @@ Oh no, I start small and get bigger as I go along.
 Yeah, but I mean, this is a massive change. What you're talking about now-these magnets, 10 feet and so-how about the grid that you're putting up? How tall is that going to be?
 
 [00:33:43] Mike Marcum:  
-Let's see. It's
+Let's see. It's about- I'd say it's about six feet.
 
 [00:33:51] Art Bell:  
 Tall enough for a man to walk through.
@@ -2171,7 +2171,13 @@ No, no, no, no. I mean his education.
 All right, Madman. Did you get through high school?
 
 [01:15:38] Mike Marcum:  
-Oh yeah. I was doing about. I was majoring electrical engineering for two years in college before I had to drop out. Oh know, learned by experiment.
+Oh yeah. I was doing about. I was majoring electrical engineering for two years in college before I had to drop out.
+
+[01:15:45] Art Bell:  
+Oh, okay.
+
+[01:15:45] Mike Marcum:  
+Besides that, most everything I know I've learned by experiment.
 
 [01:15:49] Art Bell:  
 All right, so you're an entrepreneur, self learned, mad scientist,
@@ -2875,7 +2881,7 @@ Well, I didn't really think I owe a lot of it, but I've heard some. Like one of 
 Yeah.
 
 [01:45:05] Mike Marcum:  
-But anyhow, okay, this was. This wasn't too long. I forgot the utility transformers. Basically, about a week later, we, me and let's see, one two, me and three others. Let's see. Yeah, me and three other friends were, basically, like partying. Okay, a friend of mine stands on the couch, reaches over the counter, get a beer. Okay, then they go back, and that was roughly 7 o'clock. Okay, at seven twenty, another friend of mine goes, "Hey, Mike, where's your couch?" And I wasn't. This was like in the room next to where I, like, the room over from where the room I was
+But anyhow, okay, this was. This wasn't too long after I got the utility transformers. Basically, about a week later, we, me and let's see, one two, me and three others. Let's see. Yeah, me and three other friends were, basically, like partying. Okay, a friend of mine stands on the couch, reaches over the counter, get a beer. Okay, then they go back, and that was roughly 7 o'clock. Okay, at seven twenty, another friend of mine goes, "Hey, Mike, where's your couch?" And I wasn't. This was like in the room next to where I, like, the room over from where the room I was
 
 [01:45:45] Art Bell:  
 Right?
@@ -3346,10 +3352,16 @@ Well, in the well, if I use like the tube within a tube version, basically of th
 He does have a point. I mean, what if the rubber suit literally melted into your skin? God.
 
 [01:58:51] Caller 25 (Brian):  
-Man, use Nomex. Just get one made. Have the zippers pulled out of an old flight suit, down military surplus. Hey, the other thing, I got to go real quick. I know you got a lot of people want to talk to you. Also, the videotape. I don't know. I can't remember exactly how videotape works, but with that type of magnetic field, you may not be able to get.
+Man, use Nomex. Just get one made. Have the zippers pulled out of an old flight suit, down military surplus. Hey, the other thing, I got to go real quick. I know you got a lot of people want to talk to you. Also, the videotape. I don't know. I can't remember exactly how videotape works, but with that type of magnetic field, you may not be able to get the videotape to work.
 
 [01:59:08] Art Bell:  
-Well, I'll tell you. I'll tell you what we'll do. We'll take videotape. We'll take digital cameras. We'll take. We'll take movie. We'll do it right.
+Well, I'll tell you. I'll tell you what we'll do. We'll take videotape. We'll take digital cameras. We'll take-
+
+[01:59:13] Caller 25 (Brian):  
+Yeah.
+
+[01:59:14] Art Bell:  
+We'll take movie. We'll do it right.
 
 [01:59:17] Caller 25 (Brian):  
 Yeah, and one last thing.
@@ -3394,19 +3406,28 @@ Yeah, Mike Marcum.
 M-A-R-K-U-M.
 
 [02:00:16] Mike Marcum:  
-C-U-M. M-A-R-C-U-M. Yeah, U-M. M-A-R-C-U-M.
+C-U-M.
 
-[02:00:18] Mike Marcum:  
-Yeah.
+[02:00:17] Art Bell:  
+M-A-R-C-U-M.
+
+[02:00:19] Mike Marcum:  
+Yeah, U-M.
 
 [02:00:20] Art Bell:  
+M-A-R-C-U-M.
+
+[02:00:22] Mike Marcum:  
+Yeah.
+
+[02:00:22] Art Bell:  
 Okay, and the address?
 
-[02:00:20] Mike Marcum:  
-Two hundred nine, one half.
+[02:00:24] Mike Marcum:  
+Two oh nine, one half.
 
-[02:00:24] Art Bell:  
-Two hundred nine and one half.
+[02:00:26] Art Bell:  
+Two oh nine and one half.
 
 [02:00:28] Mike Marcum:  
 South Thirteenth Street.

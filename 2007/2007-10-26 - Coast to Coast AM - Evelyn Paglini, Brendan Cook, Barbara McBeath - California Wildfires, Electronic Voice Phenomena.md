@@ -200,10 +200,7 @@ All right. As soon as you know, please get hold of me immediately, and we'll fin
 One more thing, Art, if I may.
 
 [00:18:46] Art Bell:  
-Yes.
-
-[00:18:47] Art Bell:  
-Oh, you certainly may.
+Yes. Oh, you certainly may.
 
 [00:18:48] Evelyn Paglini:  
 Please, for I'm from the state of Illinois originally, and from Chicago. And I had, I want to say this because I want anybody in the state of Illinois and anybody who thinks about this man to put a shield of protection around him, and that is Barack Obama.
@@ -215,7 +212,7 @@ Really.
 I feel that there is people out there. There are people out there that wish this man harm.
 
 [00:19:16] Art Bell:  
-Well, I a
+Well, I, um-
 
 [00:19:17] Evelyn Paglini:  
 Very serious harm.
@@ -269,10 +266,13 @@ Do you have any feeling at all, Evelyn, for the overall direction of the United 
 We will continue to be at war. I remember when we first went into Iraq, and I had said that we would be there more than five years. Everybody thought I was crazy, and now it's over five years, and it will continue, and we will still stay in the Middle East. We have to, and so war is going to escalate. But here in the United States, as well as throughout the world, what the nations of the world need to know is that we are also in a cleansing period, and these next five years are going to be tremendous for us. There's going to be an awful lot of changes that are going to be made, not just on the economic level, but physical changes to the planet, and so a lot of purification, a lot of cleansing is going to take place.
 
 [00:23:46] Art Bell:  
-And that involves a lot of natural disasters as well as man-made.
+And that involves a lot of, I don't know, despair and f-
 
-[00:23:52] Art Bell:  
-Okay, natural disasters, yeah,
+[00:23:49] Evelyn Paglini:  
+Natural disasters as well as man-made.
+
+[00:23:51] Art Bell:  
+Yeah. Okay, natural disasters, yeah.
 
 [00:23:53] Evelyn Paglini:  
 As well as man-made. I still feel that there is going to be a virus unleashed. I had mentioned that the last time we had talked. And that is part of the reason why I have been kind of under the weather. It seems like sometimes I need a brick to fall on my head to get the message right.

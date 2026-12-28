@@ -912,13 +912,13 @@ The same mission they're going to send to the moons of Mars. The idea was this p
 I understand.
 
 [01:20:53] Richard C. Hoagland:  
-Right, Tom? Yes,
+Right, Tom?
 
 [01:20:54] Tom Van Flandern:  
-That's right.
+Yes, that's right.
 
 [01:20:55] Richard C. Hoagland:  
-Now, one of these proposals from a very good group at JPL send an orbiter to Europa, which would carry along with the orbiter a 22-pound sphere of depleted uranium. All right, basically an iron ball.
+Now, one of these proposals from a very good group at JPL proposed to send an orbiter to Europa, which would carry along with the orbiter a 22-pound sphere of depleted uranium. All right, basically an iron ball.
 
 [01:21:15] Art Bell:  
 Right.

@@ -548,7 +548,13 @@ I stood up there, and I had done a year's worth of research on space tourism. I 
 Well, hotel management might apply eventually to space commerce.
 
 [00:55:32] David Livingston:  
-Well, it would, and hopefully, hotel management courses might soon be starting to teach space hotel management. Exactly, a fabulous course, and I have actually recommended that at some of my lectures as to how to facilitate getting space commerce going.
+Well, it would, and hopefully, hotel management courses might soon be starting to teach space hotel management.
+
+[00:55:39] Art Bell:  
+Exactly.
+
+[00:55:39] David Livingston:  
+That would be a fabulous course, and I have actually recommended that at some of my lectures as to how to facilitate getting space commerce going.
 
 [00:55:49] Art Bell:  
 All right.

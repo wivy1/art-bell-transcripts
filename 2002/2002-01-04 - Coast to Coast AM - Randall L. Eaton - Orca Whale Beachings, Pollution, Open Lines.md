@@ -967,7 +967,13 @@ Yes, that's correct. We trace our lineage back to Eve. We believe that Eve was t
 Yes.
 
 [01:29:46] Caller 10 (Deborah):  
-Along comes the friendly garden snake who enlightens her. Mm-hmm. And when the omnipotent God of Adam asks who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out, and there began the true schism between men and women.
+Along comes the friendly garden snake who enlightens her.
+
+[01:29:50] Art Bell:  
+Mm-hmm.
+
+[01:29:50] Caller 10 (Deborah):  
+And when the omnipotent God of Adam asks who gave him the fruit of the tree of knowledge, Adam did not hesitate to rat Eve out, and there began the true schism between men and women.
 
 [01:30:01] Art Bell:  
 He ratted her out.

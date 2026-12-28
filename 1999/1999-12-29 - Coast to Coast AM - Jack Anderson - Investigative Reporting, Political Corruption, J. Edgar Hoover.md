@@ -366,13 +366,19 @@ Well, he was afraid of that. Let me say this, Art, because I didn't mean to jump
 Yes, yes, you did.
 
 [00:48:27] Jack Anderson:  
-Well, I did, and I didn't. Because, Art, he started out to be a great man. He took a bunch of misfits and welded them into the most formidable law enforcement agency in our government and probably in the world. He deserves great credit for that. But he went too far.
+Well, I did, and I didn't. Because, Art, he started out to be a great man. He took a bunch of misfits and welded them into the most formidable law enforcement agency in our government and probably in the world. He deserves great credit for that.
 
-[00:48:50] Art Bell:  
-One of the things when?
+[00:48:47] Art Bell:  
+Mm-hmm.
+
+[00:48:48] Jack Anderson:  
+But he went too far. One of the things that he did-
+
+[00:48:51] Art Bell:  
+When? When? In other words-
 
 [00:48:53] Jack Anderson:  
-In other words, well, my first tangle with him, Art, was over the mafia. He said there was no mafia. He denied that it existed. I had evidence that it did exist. I went out to prove it, and I talked to I think over half of the mafia Godfathers. I met them in their lair.
+Well, my first tangle with him, Art, was over the mafia. He said there was no mafia. He denied that it existed. I had evidence that it did exist. I went out to prove it, and I talked to I think over half of the mafia Godfathers. I met them in their lair.
 
 [00:49:21] Art Bell:  
 May I ask you this? Why would he say there is no mafia? Why would he even say that?
@@ -546,7 +552,7 @@ Well, we had Nixon's aide, G. Gordon Liddy, who.
 Yes, is some story.
 
 [00:57:58] Jack Anderson:  
-He was in the recruiter's office. We're attending a staff meeting.
+He was in Magruder's office. We're attending a staff meeting.
 
 [00:58:05] Art Bell:  
 Jack, Jack, Jack, hold this story. It's too good. We're at the bottom of the hour. Let me take the break, and we'll be right back. It's a really good story. You're going to like this. Good morning, everybody.

@@ -1943,19 +1943,19 @@ Reincarnating,
 Reincarnating. You see, this here is what for the Bible refers to doctrines of demons, because if you reincarnate and go from one status to another, the same as they teach in the Hindu and all the other religions, then you have absolutely no need for a savior, because the savior come to save and seek the lost from death.
 
 [02:28:15] Art Bell:  
-Yeah. So, in other words, you find what she's saying to be an affront to your religious beliefs, sir.
+Yeah. So, in other words, you find what she's saying to be an affront to your religious beliefs, sir. Right?
 
 [02:28:22] Caller 8 (Jim):  
-Right? No, to the biblical teachings.
+No, to the biblical teachings.
 
 [02:28:25] Art Bell:  
 Well, okay, and your faith, right?
 
 [02:28:28] Caller 8 (Jim):  
-That's correct. Okay.
+That's correct. And-
 
 [02:28:30] Art Bell:  
-Well, I thought so. That's fair enough. What about that? I mean, there's a lot of people like that man, Nancy, who have a very strong faith. Faith, you know, something that you believe in, but you can't prove.
+Okay. Well, I thought so. That's fair enough. What about that? I mean, there's a lot of people like that man, Nancy, who have a very strong faith. Faith, you know, something that you believe in, but you can't prove.
 
 [02:28:46] Nancy Lieder:  
 Yes, and it is difficult, especially when you're. All religions of the world have a valid basis and violently disagree with each other. The Vedas have said that Jesus was indeed an immaculate conception, and was from someplace else, a very service to other oriented, and so was Muhammad, and so was Buddha, and thereafter their message got twisted, so that what you have, for instance, in the Catholic Church, with its difficulties today, dressed in gold and the like. This is not as Jesus taught. So there's a lot of changes in interpretations of the Bible and interpretations of the word of Jesus that is not what he intended.

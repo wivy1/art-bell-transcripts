@@ -2636,7 +2636,7 @@ Yeah, I- this could be an apocryphal story, but one guy claims that he threw his
 Oh, really?
 
 [02:56:15] Mel Waters:  
-And he swears- Well, the story is the guy that did it swears the dog actually came back to him, and he was-
+And he swears- Well, the story is the guy that did it swears the dog actually came back to him, and he was a hunt-
 
 [02:56:23] Art Bell:  
 Really?
@@ -2726,10 +2726,10 @@ Well, there may be, but we have not identified specifically where it is.
 Well, there aren't, as far as I could tell, too many big holes like that around, and so at least the people in my neck of the woods are familiar with it, and you know, I kind of almost expected to see a small party of people.
 
 [02:59:21] Art Bell:  
-Well, there may be now. I mean, you know, come daylight, there may be. But remember, folks, this is private property. This is Mel. This is
+Well, there may be now. I mean, you know, come daylight, there may be. But remember, folks, this is private property. This is Mel's hole.
 
 [02:59:29] Mel Waters:  
-It is posted, too.
+This is pri- It is posted, too.
 
 [02:59:31] Art Bell:  
 Oh, it is. All right. Well, there you are. So, without knowing exactly where it is, I wouldn't look for that to occur. But there is going to be substantial curiosity about it now, Mel.

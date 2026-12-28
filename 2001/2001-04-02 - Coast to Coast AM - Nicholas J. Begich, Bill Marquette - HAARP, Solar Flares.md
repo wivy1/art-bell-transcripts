@@ -1841,10 +1841,10 @@ Yeah, it's a copy of the U.S. Orion and the Navy's EP-3 ARIES.
 Oh, I see. All right.
 
 [02:41:25] Caller 15:  
-I'd say as a pilot of one of those, the contention that it ran into a fighter jet, regardless of being flown by a Chinese or not,
+I'd say as a pilot of one of those, the contention that it ran into a fighter jet, regardless of whether it's being flown by a Chinese or not-
 
 [02:41:37] Art Bell:  
-That makes a lot of sense to you.
+Doesn't make a lot of sense to you.
 
 [02:41:38] Caller 15:  
 It's like saying the Zamboni cut off my Ferrari.
@@ -1919,13 +1919,13 @@ Evil. And yeah, so that so for those two, I just learned to keep it quiet and do
 I don't know what I'm going to do about this. I've got to find somebody who knows about it. I appreciate your call, sir. And to my audience, I would- I guess I would ask if there is anybody out there who really knows about this phenomena and really has studied this phenomena. Anybody you could recommend to me as a guest on this phenomena? Email me at `artbell@mindspring.com`. `artbell@mindspring.com`, or if you are yourself, somebody who has investigated this phenomena, I want to talk to you. We've really opened a door here that is not going to close until we get some closure. East of the Rockies, you're on the air. Hi.
 
 [02:45:18] Caller 16:  
-Hi. Did you turn the radio off?
+Hi. Let me turn the radio off.
 
 [02:45:20] Art Bell:  
-Yes, indeed. Yeah, good.
+Yes, indeed.
 
 [02:45:21] Caller 16:  
-Hi, Art.
+Yeah, good. Hi, Art.
 
 [02:45:22] Art Bell:  
 Hi. Where are you? Where are you?

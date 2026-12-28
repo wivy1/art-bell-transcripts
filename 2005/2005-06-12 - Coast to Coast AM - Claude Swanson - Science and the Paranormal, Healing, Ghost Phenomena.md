@@ -130,13 +130,25 @@ Okay, Paula.
 But anyway, they said that something's happened up in South Dakota. They said a long time ago, a woman appeared to the tribes up there and said, "When she would return, a white buffalo would be born." Which three weeks ago, this happened, and all the tribes are heading to South Dakota.
 
 [00:20:24] Art Bell:  
-Actually, I thought there was one some time ago, and then I believe that it turned color.
+Actually, I thought there was one some time ago,
 
-[00:20:32] Caller 4 (Paula):  
+[00:20:26] Caller 4 (Paula):  
+Yeah, now another one.
+
+[00:20:26] Art Bell:  
+And then I believe that it turned color.
+
+[00:20:30] Caller 4 (Paula):  
 No, this one's just been born.
 
+[00:20:31] Art Bell:  
+So there's another one that's-
+
+[00:20:32] Caller 4 (Paula):  
+Yeah.
+
 [00:20:33] Art Bell:  
-So there's another one that's been born, and they're all headed up there.
+Been born, huh? And they're all headed up there.
 
 [00:20:37] Caller 4 (Paula):  
 Yeah, and they said the world. She said that the world was going to change, and that sort of worried me. I don't know if she means for the good or for the worse.

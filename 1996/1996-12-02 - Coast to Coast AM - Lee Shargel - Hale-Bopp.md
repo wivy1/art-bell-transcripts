@@ -446,13 +446,13 @@ Hi. Hi, Doctor. I would like to know from the descriptions we've had up to this 
 You're going to have to speak up, hon. It's kind of hard to hear you. Just go ahead and ask your question.
 
 [00:26:05] Caller 1:  
-Oh yes, I'd like to know if this, what do you call it, anomaly or the twin or the
+Oh yes, I'd like to know if this, what do you call it, anomaly or the twin or the companion-
 
 [00:26:12] Art Bell:  
 Companion or anomaly, whatever.
 
 [00:26:14] Caller 1:  
-Yeah, the Hale-Bopp. Yes, perhaps that anomaly is keeping Hale-Bopp from hurting Earth.
+Yeah, to Hale-Bopp. Yes, perhaps that anomaly is keeping Hale-Bopp from hurting Earth.
 
 [00:26:24] Art Bell:  
 Well, it's I believe not projected to hit Earth anyway. It's going to what? The closest approach, 123 million miles, or something like that.
@@ -857,7 +857,16 @@ Or underwater,
 Or underwater, and they're primarily nocturnal. Oh, and I'm sure that this didn't happen in one day. This happened over a long period of time, and the radiation level built up and became stronger and stronger and stronger. And the result was probably that the dinosaurs couldn't reproduce.
 
 [00:41:06] Caller 10 (John):  
-Could ever? Could is this like is this radiation wave? How many times does it hit the Earth? How many times does it hit the Earth? Yeah, has it hit? Maybe it hasn't hit the Earth yet.
+Could ever? Could is this like is this radiation wave? How many times does it hit the Earth?
+
+[00:41:13] Lee Shargel:  
+How many times does it hit the Earth?
+
+[00:41:15] Caller 10 (John):  
+Yeah, has it hit? Maybe- could it-
+
+[00:41:17] Lee Shargel:  
+It hasn't hit the Earth yet.
 
 [00:41:18] Art Bell:  
 No, he meant the dinosaur extinction that you talked about.

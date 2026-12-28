@@ -2162,10 +2162,7 @@ Well, he was on a track. Anyway, all right. Thank you very much for the call. No
 Hello.
 
 [03:01:17] Art Bell:  
-Going once, going twice, gone. First-time caller line, you're on the air.
-
-[03:01:20] Caller 25 (Anthony):  
-Hi.
+Going once, going twice, gone. First-time caller line, you're on the air. Hi.
 
 [03:01:21] Caller 25 (Anthony):  
 Yes, this is Anthony from Los Angeles.

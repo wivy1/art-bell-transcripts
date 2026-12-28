@@ -1786,7 +1786,7 @@ On your break.
 Yes.
 
 [01:21:38] Caller 27:  
-And they reported the missiles as being dummy missiles, and to me that seems a little different than inert because were a dummy missile.
+And they reported the missiles as being dummy missiles, and to me that seems a little different than inert because if it were a dummy missile-
 
 [01:21:46] Art Bell:  
 Well, that's what I was trying to point out. I mean, they thought 800 might have been brought down by a inert missile, one that just passed through it.
@@ -3635,13 +3635,31 @@ Hey, well, you know, your the airplane guy flies into Area 51.
 Yeah.
 
 [02:18:03] Caller 47 (Gorgon):  
-You know if you hear while he's talking, I'm sure I'm really surprised you haven't picked that up with your great ears. In the background, you can hear an airplane, and when. Well, I when he says he's going down in elevation or he's pushing the airplane, you can hear the acceleration.
+You know if you hear while he's talking, I'm sure I'm really surprised you haven't picked that up with your great ears. In the background, you can hear an airplane, and when-
+
+[02:18:12] Art Bell:  
+Well, I thought so too.
+
+[02:18:13] Caller 47 (Gorgon):  
+And when he says he's going down in elevation or he's pushing the airplane, you can hear the acceleration.
+
+[02:18:20] Art Bell:  
+So you bought it.
+
+[02:18:21] Caller 47 (Gorgon):  
+Um.
 
 [02:18:24] Art Bell:  
-So you bought it. Come on, you bought it or not?
+Come on.
 
-[02:18:26] Caller 47 (Gorgon):  
-Hard to say. Also,
+[02:18:24] Caller 47 (Gorgon):  
+Well.
+
+[02:18:25] Art Bell:  
+You bought it or not?
+
+[02:18:25] Caller 47 (Gorgon):  
+Hard to say. It's hard to say. Also,
 
 [02:18:27] Art Bell:  
 I mean, you're arguing in favor of its legitimacy.

@@ -1964,10 +1964,7 @@ Yeah, I get it. That helps to be able to talk to people. There's no question abo
 It did. It really did help.
 
 [01:58:42] Art Bell:  
-All right, let's go to Chase. I believe it is on Skype.
-
-[01:58:47] Caller 5 (Chase):  
-Hello.
+All right, let's go to Chase. I believe it is on Skype. Hello.
 
 [01:58:48] Caller 5 (Chase):  
 Hello. How are you guys?

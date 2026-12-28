@@ -1752,13 +1752,13 @@ Yeah. In other words, that it comes up. It was just- it was like the sun is chas
 All right. I appreciate the tip, and I'm sure a lot of people will go out this morning. In fact, shortly, really, and have that opportunity. It's what? Are you on the East Coast?
 
 [02:31:19] Caller 6 (Richard):  
-Yeah, I'm.
+Yeah, I'm-
 
 [02:31:20] Art Bell:  
-Yeah, you're Florida. Oh, that's right. You said Florida.
+Yeah, you're Flor- Oh, that's right. You said Florida.
 
 [02:31:21] Caller 6 (Richard):  
-West Coast of Florida.
+Yeah, well, it's the West Coast of Florida.
 
 [02:31:22] Art Bell:  
 West Coast. That's East Coast. All right. So that would be it's just a few minutes before five o'clock there right now.

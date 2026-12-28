@@ -330,10 +330,10 @@ Well, there are people that even without the THC content get put into altered st
 Right.
 
 [00:40:40] Art Bell:  
-All right. I do want to get the audience involved here shortly. One thing we haven't touched on at all, though, is the hemp seed nutrition aspect,
+All right. I do want to get the audience involved here shortly. What-
 
-[00:40:50] Art Bell:  
-And I think this is.
+[00:40:47] Chris Conrad:  
+One thing we haven't touched on at all, though, is the hemp seed nutrition aspect, and I think this is-
 
 [00:40:51] Art Bell:  
 Well, wait, wait, wait, wait! I want to touch on Arizona, California. Just passed this measure. The whole world seems like it's tumbling in. The federal government immediately said. I think Barry McCaffrey said the voters were asleep at the switch in California and Arizona when they voted for these initiatives, and it seems to me that's one of the worst statements I've ever heard from a public official. Asleep at the switch. In other words, they did not know what they were doing. How do you react to that?

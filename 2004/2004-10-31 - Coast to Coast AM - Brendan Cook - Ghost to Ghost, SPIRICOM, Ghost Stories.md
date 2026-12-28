@@ -346,11 +346,8 @@ There you have it. All right. Listen, I'm going to stop it there. There's an equ
 [01:00:04] Caller 1 (Gene):  
 Hello.
 
-[01:00:05] Caller 1 (Gene):  
-Hi.
-
 [01:00:05] Art Bell:  
-What is your first name?
+Hi. What is your first name?
 
 [01:00:07] Caller 1 (Gene):  
 I'm Gene.

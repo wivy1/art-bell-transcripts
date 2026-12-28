@@ -1002,10 +1002,16 @@ You there?
 Yeah, I'm here. I'm not necessarily happy with what I'm hearing from you, but I'm here.
 
 [01:27:43] Caller 13:  
-Well, I'm sorry that you're not happy.
+Well, I'm sorry that you're not happy. I mean, I'm-
 
-[01:27:44] Art Bell:  
-I mean, you're young, but what you're doing is indicting an entire people for what a fringe radical group has done. Now, there may be cause to, as the president said, go after the government that harbors these murderers, these terrorists. But that doesn't mean to go after a whole people as you would do there. That's exactly, frankly, what I've been talking about tonight, and others have been talking about tonight. God, that's dangerous. It's our primal selves. I understand that, but we can't do that. Not without being what they are, or turning ourselves into something other than what we thought we were or are, we've always had our hands open to the world's underprivileged. And I know it's not popular, politically popular these days to retain those sentiments, but they were written there for a reason. And if these terrorists manage to change us into a police state, so we're all safe for our own good, or they turn us into haters so much that we turn into a virtual lynch mob, then they have succeeded. I'm all for a heavy response, but an appropriate response.
+[01:27:47] Art Bell:  
+I mean, you're-
+
+[01:27:47] Caller 13:  
+I'm a true American.
+
+[01:27:49] Art Bell:  
+You're young, but what you're doing is indicting an entire people for what a fringe radical group has done. Now, there may be cause to, as the president said, go after the government that harbors these murderers, these terrorists. But that doesn't mean to go after a whole people as you would do there. That's exactly, frankly, what I've been talking about tonight, and others have been talking about tonight. God, that's dangerous. It's our primal selves. I understand that, but we can't do that. Not without being what they are, or turning ourselves into something other than what we thought we were or are, we've always had our hands open to the world's underprivileged. And I know it's not popular, politically popular these days to retain those sentiments, but they were written there for a reason. And if these terrorists manage to change us into a police state, so we're all safe for our own good, or they turn us into haters so much that we turn into a virtual lynch mob, then they have succeeded. I'm all for a heavy response, but an appropriate response.
 
 An appropriate response is to go after these people, Bin Laden and company, and kill them. Now, what might that mean? Let's fully understand what might that mean. Does that mean safe, easy? Let's push the button on cruise missiles. No, it means more than that. We've missed Bin Laden that way plenty of times. What we will have to do, if we really want to get him, is to go in and get him, to put U.S. Marines, as we always have, on the ground in Afghanistan, no small matter, and go and get him and kill him, or bring him back and put him on trial and kill him.
 

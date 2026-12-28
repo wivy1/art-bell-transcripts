@@ -1908,10 +1908,10 @@ Yeah, okay. And so then you can go into an environment, and so the answer to his
 Yeah, if he's within 2 or 3 feet of the camera, he may get a good reading. It may go over the top, and he may have it, but if he's reading it all the time, then you're picking up a lot of other stuff. You know, if you run a sniffer on 802.11, you'll generally have in a city about five or six access points come up, so they're all there.
 
 [02:23:20] Art Bell:  
-So if he were, for example, sniffing along his wall and that little device that he had went nuts and over the top, then of course he might have reason to believe that, huh, something's localized and right here in my wall, right? Yeah,
+So if he were, for example, sniffing along his wall and that little device that he had went nuts and over the top, then of course he might have reason to believe that, huh, something's localized and right here in my wall, right?
 
 [02:23:36] Roger Tolces:  
-He might tear his wall out for no reason. I've seen people do it. They call me. They call me and ask me why, and I say, well, you know, your my machine's a $32,000 one, and your machine's a $50 one. Well, that's the diff.
+Yeah, he might tear his wall out for no reason. I've seen people do it. They call me. They call me and ask me why, and I say, well, you know, your my machine's a $32,000 one, and your machine's a $50 one. Well, that's the diff.
 
 [02:23:48] Art Bell:  
 Okey-dokey. West of the Rockies, you're on the air with Roger Tolces. Hi.

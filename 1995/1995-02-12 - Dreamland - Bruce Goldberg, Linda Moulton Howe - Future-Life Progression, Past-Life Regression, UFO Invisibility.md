@@ -1147,7 +1147,13 @@ But the contacts, we're still going to have many contacts as we do now occasiona
 Do you believe that our government now knows they exist?
 
 [01:30:43] Bruce Goldberg:  
-Oh, absolutely. Are you kidding? I mean, between between the I mean, if the incidents in New Mexico don't scare people, or in Area 51, or I mean, I mean this the government cover-ups and the Roswell incident, and I mean this is it's almost makes me ashamed to be an American, you know. I mean, and I'm very patriotic. It's, it's - I work with ex - I work with people who retired from the government. Of course, I don't work with active agents, but I work with people who've been involved. And let me tell you something. The government has so many things that they could tell if and and and will not because they're afraid of a panic, which I think right now is about non-existent.
+Oh, absolutely. Are you kidding? I mean, between-
+
+[01:30:46] Art Bell:  
+I wouldn't kid you.
+
+[01:30:46] Bruce Goldberg:  
+Between the- I mean, if the incidents in New Mexico don't scare people, or in Area 51, or I mean, I mean this the government cover-ups and the Roswell incident, and I mean this is it's almost makes me ashamed to be an American, you know. I mean, and I'm very patriotic. It's, it's - I work with ex - I work with people who retired from the government. Of course, I don't work with active agents, but I work with people who've been involved. And let me tell you something. The government has so many things that they could tell if and and and will not because they're afraid of a panic, which I think right now is about non-existent.
 
 [01:31:19] Art Bell:  
 Well, I'll give you this, doctor. If our government was able to keep secret the fact that they fed radiation in milk to six-year-old children, they could certainly keep the other secret.
@@ -1467,7 +1473,10 @@ How do you know she's dead then?
 Because of news reports and that though. I mean, from what I understand, she died back in the '70s.
 
 [01:48:44] Bruce Goldberg:  
-Oh, this is a famous person or a person.
+Oh, this is a famous person or a person-
+
+[01:48:45] Caller 14 (Todd):  
+Mhm.
 
 [01:48:46] Bruce Goldberg:  
 Okay, I follow you. All right. Well, this person apparently is trying to communicate with you. Why I don't know yet. But is there some sort of an ending to this where something has happened recently that has changed this or completed this dream?
@@ -1479,24 +1488,18 @@ Well, the only thing I know is that something compelled me later that day to pla
 Mhm.
 
 [01:49:13] Caller 14 (Todd):  
-And I don't know why though, but something just compelled me to.
+And I don't know why though, but something just compelled me to have it played on the air.
 
 [01:49:15] Bruce Goldberg:  
-Well, this is like this is
-
-[01:49:16] Bruce Goldberg:  
-Like a medium of communication. Apparently, I think what you're having here is a little bit different than your usual dream.
+Well, this is like, this is like a medium of communication. Apparently, I think what you're having here is a little bit different than your usual dream.
 
 I think this person is actually quite possibly trying to communicate with you. What, what I can suggest, there is an out-of-body experience tape that- if you call my 1-800-527-6248 number-
 
 [01:49:34] Art Bell:  
-Slower, slower.
-
-[01:49:35] Art Bell:  
-Slower.
+Slower, slower, slower, slower.
 
 [01:49:36] Bruce Goldberg:  
-Slower. 1-800-527-6248. If you call that number, I'll send you information about both my books, Past Lives, Future Lives, and The Search for Grace.
+Okay. 1-800-527-6248. If you call that number, I'll send you information about both my books, Past Lives, Future Lives, and The Search for Grace.
 
 But also, there's an out-of-body experience tape, which will help you not only to facilitate your own out-of-body experiences, but this, along with the superconscious mind tape, can help you to access and to communicate on a two-way level with this probably departed spirit. I mean, this is a woman who actually clinically died a few years ago, or back in the '70s, I think you said. That you can actually communicate. I think this has got a lot of positivity for you here. I don't want you to be afraid of this at all.
 

@@ -373,10 +373,10 @@ Yes.
 Going to do some. No, I was interested in that guy. Just got through second ago. There are people there from Wisconsin to see you. Like I'm only three hours away, but this guy was like flew in to see you on the screen.
 
 [00:33:10] Art Bell:  
-There are people who flew as far as from as far as Seattle.
+There are people who flew as far as from as far as Seattle. Can you imagine that?
 
-[00:33:17] Caller 5 (James):  
-Can you imagine that? No. yeah, hey. When we never get a chance, how do we?
+[00:33:19] Caller 5 (James):  
+No. Yeah, hey. When- we never get a chance, do we?
 
 [00:33:24] Art Bell:  
 Well,

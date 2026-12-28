@@ -969,7 +969,13 @@ And the neighbor across the street, I saw her drive into her driveway. She pulle
 Yeah. All right. Well, thank you very much. That's very interesting. In other words, is that coming from? Is that an effect that you are simply noting or noticing, and a real effect produced by some external force, or is it something that's happening to just you? I don't know. We understand so very little about the nature of time itself, and whether it's nothing but our invention. In which case, to travel through our perceptions about time might not be so difficult. Not if you really understood it, huh? West of the Rockies, you're on the air. Hello.
 
 [01:25:24] Caller 6:  
-Hello. Hello. Oh hi. I'm calling from the high desert. I listen to KFI in Los Angeles.
+Hello?
+
+[01:25:25] Art Bell:  
+Hello!
+
+[01:25:25] Caller 6:  
+Oh, hi. I'm calling from the high desert. I listen to KFI in Los Angeles.
 
 [01:25:31] Art Bell:  
 Oh, the mighty 640.
@@ -1413,7 +1419,13 @@ Two three times a week, and I tried to explain it to a few people. And the only 
 And you explained that you told him about that.
 
 [01:48:20] Caller 12 (Gilbert):  
-Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24-hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was. It stopped when I was about 12 or 13 years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the '60s and '70s. Yeah, it's already like compared to today.
+Well, and I did. And he said, "Did you have migraines after this?" And I said, "Always, always within a day or so." And he said, "That was some type of premonition that you're having a migraine." I don't know to understand that doesn't make any sense to me. But I would always have migraines sometime within a 24-hour period after that. And I tell you, I'm shaking right now talking about this. But it stopped when I was-
+
+[01:48:43] Art Bell:  
+No, I understand.
+
+[01:48:45] Caller 12 (Gilbert):  
+It stopped when I was about 12 or 13 years old. Thank God and thank Jesus, you know, for whatever stopped it, because I probably would have lost it in today's world as fast things are moving today. You know, you know, it was a rather slow world in the '60s and '70s. Yeah, it's already like compared to today.
 
 [01:49:03] Art Bell:  
 That's right. It's like fast forward today.

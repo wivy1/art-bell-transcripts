@@ -901,8 +901,8 @@ Next weekend, let me check my calendar. I think I should be okay. I could come b
 [02:17:27] Art Bell:  
 I'd like.
 
-[02:17:28] Art Bell:  
-I would.
+[02:17:28] Charles Seife:  
+I would too.
 
 [02:17:29] Art Bell:  
 There's so much we've covered so much and not in enough detail. Let me check with my producer and see what I can do.

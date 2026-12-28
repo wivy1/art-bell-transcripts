@@ -1187,7 +1187,13 @@ Does NASA know about this, and if they do, why haven't they said anything?
 Oh, that's you know. In fact, let me enlarge on that. Last night we had Richard Hoagland on with regard to the loss of this, and Richard believes that. at the very highest level, or perhaps a cabal outside of NASA, is aware of some of the things you're talking about, Ed. That that some elements of our government or a government within a government are aware of these things. Is that anything you can speak to?
 
 [01:28:06] Edward A. Dames:  
-It's not. It's not necessarily necessarily a conspiracy, Art. My in my peregrinations in and out of Washington D.C. with various agencies, FAA, FBI, and other agencies in terms of mostly security, I have never come across an agency as top levels. Now I don't know if that's still the case, but when when I when I went in and out of those hall of halls, that it was unbelievable arrogance. It's like we're going to take the taxpayers' money and do whatever we want, however we want to do it. And I had a lot of grievance with the SETI program at the time and said they were doing it the wrong way. As you know, I'm a big proponent of O SETI, optical SETI, where lasers should be used rather than radio waves. We've talked about this.
+It's not. It's not necessarily necessarily a conspiracy, Art. My in my peregrinations in and out of Washington D.C. with various agencies, FAA, FBI, and other agencies in terms of mostly security, I have never come across an agency as arrogant as NASA. As- unbelievable arrogance at the top levels of NASA.
+
+[01:28:35] Art Bell:  
+Mm-hmm.
+
+[01:28:36] Edward A. Dames:  
+Now I don't know if that's still the case, but when when I when I went in and out of those hall of halls, that it was unbelievable arrogance. It's like we're going to take the taxpayers' money and do whatever we want, however we want to do it. And I had a lot of grievance with the SETI program at the time and said they were doing it the wrong way. As you know, I'm a big proponent of O SETI, optical SETI, where lasers should be used rather than radio waves. We've talked about this.
 
 [01:29:07] Art Bell:  
 Yes, and by the way, I of course have interviewed SETI people. In fact, the head of SETI, and they don't necessarily disagree with you, but what they suggest is SETI, of course, is no longer privy to government money. It's all private, and they only have so much money, and they can only concentrate in so many areas. And they don't disagree that laser would be a pretty good approach, Ed. They just don't have the money for it right now. I understand.
@@ -1265,16 +1271,16 @@ Have not remote viewed, nor have any of my students or graduates that I know of 
 Be an interesting project, though, wouldn't it?
 
 [01:34:19] Edward A. Dames:  
-I've always been drawn to Antarctica, as you know. It was once in the Paleozoic. I think it was
+I've always been drawn to Antarctica, as you know. It was once, in the Paleozoic, I think it was, a green continent.
 
 [01:34:30] Art Bell:  
-The way, folks, the Chernobyl reactor that they had restarted is now shut down. Apparently, they restarted the Chernobyl reactor and the last reactor they had there, and now they had a leak, a potentially dangerous leak, and it was shut down. Anything on the nuclear plants around the world, Ed, with regard to coming Earth changes and or just accidents? Nothing
+Mm-hmm. By the way, folks, the Chernobyl reactor that they had restarted is now shut down. Apparently, they restarted the Chernobyl reactor and the last reactor they had there, and now they had a leak, a potentially dangerous leak, and it was shut down. Anything on the nuclear plants around the world, Ed, with regard to coming Earth changes and or just accidents?
 
 [01:35:05] Edward A. Dames:  
-That I want to talk about right now.
+Nothing that I want to talk about right now.
 
 [01:35:08] Art Bell:  
-Really?
+Oh, really?
 
 [01:35:10] Edward A. Dames:  
 Yeah.
@@ -1282,10 +1288,7 @@ Yeah.
 There's. I've mentioned before that the first use of a nuclear weapon in anger will be North Korea, but there's a second use. There's a second incident that is actually an attack against a nuclear reactor, so it would be tantamount to a bomb in place. It's not a nuclear weapon, but the effects in terms of fallout are the same. But I really don't want to go into that.
 
 [01:35:39] Art Bell:  
-All right, Wildcard Line, you're on the air with Major Ed Dames.
-
-[01:35:43] Art Bell:  
-Hi.
+All right. Wildcard Line, you're on the air with Major Ed Dames. Hi.
 
 [01:35:43] Caller 5 (Dan):  
 Hi. Good morning, Art. Good morning, Ed. This is Dan in Virginia.
@@ -1631,41 +1634,83 @@ Well, Ingo Swann was a guy. He is essentially the Wright Brothers of remote view
 [01:50:45] Art Bell:  
 How do you think Ingo felt about that use of his discovery? I mean, I'll ask him. But I mean, what do you think?
 
-[01:50:55] Edward A. Dames:  
-I as my mentor at the time, felt actually patriotic. He felt like he was doing his patriotic duty. He had a lot of other feelings that are personal in nature, and I won't go into. But it was actually patriotism that that drove him. Okay. Felt like he was serving his country. Gotcha.
+[01:50:57] Edward A. Dames:  
+I think I- Ingo, as my mentor at the time, felt actually patriotic. He felt like he was doing his patriotic duty. He had a lot of other feelings that are personal in nature, and I won't go into. But it was actually patriotism that drove him.
 
-[01:51:22] Art Bell:  
-Wildcard line, you're on the air with Major Ed Dames and Art Bell. Good morning.
+[01:51:19] Art Bell:  
+Okay.
+
+[01:51:19] Edward A. Dames:  
+Felt like he was serving his country.
+
+[01:51:20] Art Bell:  
+Gotcha. Wildcard line, you're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [01:51:25] Caller 8 (Tim):  
-Yeah. Good morning, it’s Tim calling from Cold Lake, Alberta?
+Yeah. Good morning, it’s Tim calling from Cold Lake, Alberta, F-18 base.
 
 [01:51:28] Art Bell:  
-Hi, Jim.
+Hi. Hi, Jim.
+
+[01:51:29] Caller 8 (Tim):  
+Hey, Ed.
+
+[01:51:30] Edward A. Dames:  
+Hi.
 
 [01:51:30] Caller 8 (Tim):  
-Hey, Ed. Hi. I was on the last time you're on. I just want to go over this just skim on this because I do have a good question for you. But that missing air jet, remember it was? I threw it up there as a caveat for you, and you're going to take it. And then that morning. That's right. That's right.
+I was on the last time you're on. I just want to go over this just skim on this because I do have a good question for you. But that missing Learjet, remember it was- I threw it up there as a caveat for you, and you're going to take it. And then that morning-
+
+[01:51:43] Edward A. Dames:  
+That's right.
+
+[01:51:44] Art Bell:  
+That's right.
 
 [01:51:44] Edward A. Dames:  
-Strange. synchronistic thing, wasn't it?
+That was a strange synchronistic thing, wasn't it?
 
-[01:51:46] Caller 8 (Tim):  
-I mean, strange. Strange. That jet was lost. How long ago? Three, three years. Like over 1,000 days. So it'd be greater. The odds are greater than a thousand one that that would have been found. And it was
+[01:51:47] Caller 8 (Tim):  
+It was. It was-
+
+[01:51:47] Art Bell:  
+I mean, strange? Strange? That jet was lost how long ago?
+
+[01:51:50] Caller 8 (Tim):  
+Three, three years. Like over 1,000 days. So it'd be greater. The odds are greater than a thousand one that that would have been found.
 
 [01:51:56] Art Bell:  
-Found on the very night we talked about it. You're right.
+And it was found on the very night we talked about it. You're right. And-
 
 [01:51:59] Caller 8 (Tim):  
-Yeah. Well, yeah. Exactly. That morning was about three in the morning. It was found. I guess around close to noon that day. That's right. But hey, maybe if we talk about
+Yeah. Well, yeah. Exactly. That morning was about three in the morning. It was found, I guess, around close to noon that day.
+
+[01:52:04] Art Bell:  
+That's right.
+
+[01:52:04] Caller 8 (Tim):  
+But hey, maybe if we talk about-
 
 [01:52:06] Edward A. Dames:  
-Now, why did you ask that? I'm curious as to why you even asked
+Now, why did you ask that? I'm curious as to why you even asked that I look at that.
 
-[01:52:12] Caller 8 (Tim):  
-That. I look at that. Well, what prompted that? It was just in the back of my mind. I came across a website quite a while before that, and it kind of lodged in my mind, and it just you know was pushed out or came out. I don't know. It's nothing I really planned, but hey, maybe if we mention something. So maybe that was precognitive in nature. You
+[01:52:13] Caller 8 (Tim):  
+Well-
+
+[01:52:13] Edward A. Dames:  
+What prompted that?
+
+[01:52:14] Caller 8 (Tim):  
+It was just in the back of my mind. I came across a website quite a while before that, and it kind of lodged in my mind, and it just you know was pushed out or came out. I don't know. It's nothing I really planned, eh, but hey, maybe if we mention something-
+
+[01:52:27] Edward A. Dames:  
+So maybe that was precognitive in nature.
+
+[01:52:29] Caller 8 (Tim):  
+Yeah.
 
 [01:52:29] Edward A. Dames:  
-Ask the question. They are unconscious. It's like an iceberg, where our conscious awareness, the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many, many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
+You asked the question. See, our unconscious is like- it's like an iceberg, where our conscious awareness, the one that you're using right now, that part of your brain to listen to me and focus on what I'm saying, is only the tip of the iceberg. Our unconscious mind is all that surface area that that both the surface and the bulk below the liminal gate, and that is extremely knowledgeable about many, many things. Very very powerful. So we think we know a lot, but the unconscious portion of our mind is really the powerful one, and to be able to utilize that is what we teach people how to do.
 
 [01:53:10] Caller 8 (Tim):  
 Or yeah, sure. Or perhaps what's that old saying? Ask and Yeah, exactly.
@@ -1721,10 +1766,7 @@ Ed?
 Essentially, it's something that I think that individuals sporadically have known throughout history. And if one were to think about what it would be like to dump their ego completely, all the conceptions of what you think you are, and if you could look and perceive your own soul, just focus on that, your own soul. Get rid of all of your ego and all your preconceived notions about who you think you are. The soul is an embryo, like a baby. We think that we're this flesh and blood thing, this thinking mind. But the only thing is that's lasting is that soul. And if you expose that soul to its creator, if you can actively do this, using your heart and your mind, so to speak, expose it to the creator's love. We are pure light. We're like a star. We're almost as bright as a star. And I'll leave it at that for right now. But the potential is amazing. Has nothing to do with remote viewing. Has to do with an indomitable will to dump your ego and expose your soul to the creator, God, if you will.
 
 [01:57:43] Art Bell:  
-All right, that's West of the Rockies, you're on the air with Major Ed Dames.
-
-[01:57:48] Art Bell:  
-Hi.
+All right. That's a good answer. West of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [01:57:49] Caller 10:  
 Hi, Art.

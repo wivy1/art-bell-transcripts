@@ -515,7 +515,13 @@ He was on for, on for a number. Yeah, I haven't gone through the list, but I'd s
 Oh, really? I didn't have that in. I didn't remember that from my database.
 
 [00:50:58] Joseph McMoneagle:  
-This is Joe. I'd like to comment on my comment. All an exact quote for what I said.
+This is Joe. I'd like to comment on my comment.
+
+[00:51:01] Art Bell:  
+All right.
+
+[00:51:03] Joseph McMoneagle:  
+That's not an exact quote for what I said.
 
 [00:51:05] Art Bell:  
 All right.

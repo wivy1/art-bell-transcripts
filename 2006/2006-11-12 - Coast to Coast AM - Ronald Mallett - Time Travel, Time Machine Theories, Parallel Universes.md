@@ -519,7 +519,10 @@ Once again, Professor Ronald Mallett, Professor, if you could travel into the pa
 Yes, it would just be that it would be a weird sort of thing because, in a sense, right, you would be exactly you would be older, and you would actually have a younger version of yourself in that universe, you would have sacrificed yourself in your old universe because you would essentially no longer be a participant there, and that would be the sacrifice that you would have to make. In other words, I would now be in a universe in which my father would continue to live. It would be strange because he would be a younger man than myself, and he would live normally. And the version of me, the younger version of me, in that universe would live out a different life. I might act as an older uncle for him, or something like that, or you know, but a godfather or something. But the thing is that it would be I would be able to see how his life would have evolved if things had been changed.
 
 [01:24:03] Art Bell:  
-But from our point of view,
+But from our point of view-
+
+[01:24:03] Ronald Mallett:  
+But once again, it's a sacrifice.
 
 [01:24:05] Art Bell:  
 Yes, but from our point of view, you would disappear.

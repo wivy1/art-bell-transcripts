@@ -2591,19 +2591,37 @@ But every time I call the operator, some I can't get no operator.
 Sir, this is an emergency phone line. We can't call a taxi cab for you on this line.
 
 [01:40:49] Caller 12 (recording):  
-Well, what did that mean to the operator? To the police department. To the operator.
+Well, what the number is to a operator?
 
-[01:40:57] Art Bell:  
-Zero. Okay. Oh, jeez. The number for
+[01:40:50] Unknown Speaker 16 (recording):  
+To the police department?
+
+[01:40:52] Caller 12 (recording):  
+To a operator.
+
+[01:40:53] Unknown Speaker 16 (recording):  
+Zero.
+
+[01:40:55] Caller 12 (recording):  
+Okay.
+
+[01:41:00] Leland Gregory:  
+What's the-
+
+[01:41:01] Art Bell:  
+Oh, jeez.
 
 [01:41:02] Leland Gregory:  
-The operator. Yeah,
+The number for the operator.
 
 [01:41:03] Art Bell:  
-That's right. This should be my next book.
+Yeah, that's right.
 
-[01:41:06] Art Bell:  
-Yeah, what's the number for the operator?
+[01:41:04] Leland Gregory:  
+This should be my next book.
+
+[01:41:05] Art Bell:  
+Zero. Yeah, what's the number for the operator?
 
 [01:41:08] Leland Gregory:  
 Operator.
@@ -3757,7 +3775,13 @@ Okay, so we're gonna send the police out, all right? Well, since you had called,
 Oh, bye bye.
 
 [02:19:44] Leland Gregory:  
-That's an amazing one. Completely different reactions to that because when I was on the Today Show,
+Yep. That's an amazing one.
+
+[02:19:46] Art Bell:  
+It really is.
+
+[02:19:47] Leland Gregory:  
+Completely different reactions to that because when I was on the Today Show,
 
 [02:19:52] Art Bell:  
 Yeah,
@@ -3898,6 +3922,9 @@ All right, I've got another CD here called Stupid Crook Audio. We haven't done a
 You know, I don't know which one that would be.
 
 [02:26:52] Art Bell:  
+Um.
+
+[02:26:52] Leland Gregory:  
 I think that was something I sent you a long time ago.
 
 [02:26:54] Art Bell:  

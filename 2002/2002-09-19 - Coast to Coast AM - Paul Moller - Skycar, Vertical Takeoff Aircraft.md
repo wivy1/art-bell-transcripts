@@ -701,7 +701,13 @@ Okay, so that's fuel. If you were to get into your Skycar, let's say let's take 
 15 minutes to be precise.
 
 [01:17:57] Art Bell:  
-15, huh? Right. Oh God!
+15, huh?
+
+[01:17:58] Paul Moller:  
+Right.
+
+[01:17:59] Art Bell:  
+Oh God!
 
 [01:18:00] Paul Moller:  
 If you want to go maximum speed higher than that, but I'm giving you an efficient speed to operate at.

@@ -248,10 +248,10 @@ So it's as real as anything in the world. It's not a placebo. It's real.
 Hey, it's more real than anything in this world. We are. It's not faith. It's love. The love of ourselves and the love of someone else to give to someone else. Faith, having faith, is a belief system in something. I do not have to believe. I do not have to have faith. This night, as I lay in this room, knowing I'm going to get up and I'm going to make it again, and I'm going to come back caring more and loving more about people, and helping more in people facing these issues that I am now one of a begin looking at the ceiling. When you go before surgery and you're looking at the ceiling of a hospital, what you're looking at is an acoustical ceiling. That's what you're looking at.
 
 [00:26:57] Art Bell:  
-Yeah, that's your life. I mean, all you're seeing is
+Yeah, that's your life. I mean, all you're seeing is the ceiling.
 
-[00:27:00] Dannion Brinkley:  
-Haven't looked at one of these in a long time, Art, and I'm looking at one.
+[00:26:59] Dannion Brinkley:  
+That's heaven right there. Well, I haven't looked at one of these in a long time, Art, and I'm looking at one.
 
 [00:27:04] Art Bell:  
 Yeah, I remember. I think I told you, Dannion, 30 days on my back because of my back, and I learned every little tiny. I used to take Bic lighters, Dannion, and laying on my back, that was my only exercise. I'd throw a Bic lighter up and see if I could just knock one of those little curly things off. Yeah, I really do it. You start doing dumb stuff like that. You go. You're right. You go inside yourself.
@@ -1580,13 +1580,37 @@ All right. Which one?
 It was the one about us never going to the moon.
 
 [01:26:03] Art Bell:  
-Oh, yes. Uh huh. The debate. The debate. The great debate.
+Oh, yes.
+
+[01:26:04] Caller 8:  
+Uh huh.
+
+[01:26:05] Art Bell:  
+The debate. The great-
+
+[01:26:06] Caller 8:  
+The debate.
+
+[01:26:07] Art Bell:  
+The great debate.
 
 [01:26:08] Caller 8:  
 Who am I talking to?
 
 [01:26:09] Art Bell:  
-Who do you suppose you're talking to? Art. I'm the only one. Well, actually, I do have someone else here, but I'm normally the only one here. Okay, so I'm the only one you could talk to. The debate between Collier and Hoagland.
+Who do you suppose you're talking-
+
+[01:26:10] Caller 8:  
+This Art?
+
+[01:26:12] Art Bell:  
+I'm the only one. Well, actually, I do have someone else here, but I'm normally the only one here.
+
+[01:26:16] Caller 8:  
+Okay.
+
+[01:26:17] Art Bell:  
+So I'm the only one you could talk to. The debate between Collier and Hoagland.
 
 [01:26:21] Caller 8:  
 Collier, I was. Who's the one that was? No, well, I thought the name was James, and the other guy said he was
@@ -1619,10 +1643,10 @@ Oh, okay, but he was right there. Well, let me tell you what happened to me. I w
 How do you know the whole thing wasn't done in Burbank, right there by you?
 
 [01:27:09] Caller 8:  
-Well, I, to tell you the truth, I believe it was.
+Well, I, to tell you the truth, I believe it was. 'Cause I'll tell you what happened.
 
-[01:27:14] Art Bell:  
-I see. All right, go ahead.
+[01:27:15] Art Bell:  
+Oh, I see. All right, go ahead.
 
 [01:27:17] Caller 8:  
 I'll tell you what happened. So they get around to the guy to the modular going down the moon, and the man getting out, one small step for man, and all that garbage, right?
@@ -3776,10 +3800,16 @@ You know that's really rare. That is such an infrequent happening.
 Infrequent. I've never, in all my broadcast career, heard of it occurring ever, ever, ever, ever. And I've been in this business for 30 years now.
 
 [02:49:53] Caller 31:  
-Absolutely, absolutely. And considering the kind of money that's involved, I it really surprises me that you know something like this.
+Absolutely, absolutely. And considering the kind of money that's involved, I- it really surprises me that, you know, something like this-
 
 [02:49:59] Art Bell:  
-So my question is, could somebody have deliberately caused what occurred?
+So my question is-
+
+[02:50:00] Caller 31:  
+Is being taken lightly.
+
+[02:50:01] Art Bell:  
+My question is, could somebody have deliberately caused what occurred?
 
 [02:50:09] Caller 31:  
 How hard can it be? Someone's at the controls.
@@ -3851,7 +3881,25 @@ All right. Look, I've got somebody from Penthouse here. I'll ask for you. All ri
 Sure.
 
 [02:51:32] Art Bell:  
-All right. Thanks. I've had a bunch of people tell me that. Is there anything to that at all? Well, you are if you get closer. Have you heard that yourself? Tomorrow, all right, all right, all right. That'd be cool. Thanks. Yeah, I've heard that from a number of people that that issue was somehow recalled or called back. I don't know what the deal is, but there was a big article by Kathy Keeton, Bob Guccione's wife, about her cancer treatment. Of course, we had Bob Guccione on, and then we had Kathy Keeton on, and I got I don't know a dozen reports, a good dozen reports. Ad magazine. I had been called back. Curious, very curious, on a curious night. West of the Rockies, you're on the air. Hi.
+All right. Thanks. I've had a bunch of people tell me that. Is there anything to that at all?
+
+[02:51:39] Mark Ehrman:  
+Well, am I on the air?
+
+[02:51:41] Art Bell:  
+Um, you are if you get closer.
+
+[02:51:44] Mark Ehrman:  
+I, you know, I'm a freelance-
+
+[02:51:46] Art Bell:  
+Have you heard that yourself?
+
+[02:51:48] Mark Ehrman:  
+No, but I can find out, uh, tomorrow.
+
+[02:51:50] Art Bell:  
+Tomorrow. All right, all right, all right. That'd be cool. Thanks. Yeah, I've heard that from a number of people that that issue was somehow recalled or called back. I don't know what the deal is, but there was a big article by Kathy Keeton, Bob Guccione's wife, about her cancer treatment. Of course, we had Bob Guccione on, and then we had Kathy Keeton on, and I got, I don't know, a dozen reports, a good dozen reports, that magazine had been called back. Curious, very curious, on a curious night. West of the Rockies, you're on the air. Hi.
 
 [02:52:22] Caller 33:  
 Hi, Art.

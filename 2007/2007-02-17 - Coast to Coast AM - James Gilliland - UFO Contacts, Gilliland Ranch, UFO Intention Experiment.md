@@ -445,9 +445,9 @@ Exactly, but nowadays, you know, in the interest of national security, we really
 James, I'm with you all the way, but buddy, I just don't see it happening, and I don't see it. Certainly, it's not happening now. If you look around the world, and as far as the future is concerned, I would love to see it happen, but and I hate to be cynical, but we don't seem to be moving that way.
 
 [00:51:58] James Gilliland:  
-Yeah, I think we're going to get a little push in that direction here because you know we've shot a few things up and they just come right back down to the ground, and you know we've had missile silos totally decommissioned and by the
+Yeah, I think we're going to get a little push in that direction here because you know we've shot a few things up and they just come right back down to the ground, and you know we've had missile silos totally decommissioned and by the UFOs.
 
-[00:52:10] James Gilliland:  
+[00:52:10] Art Bell:  
 That is true.
 
 [00:52:11] James Gilliland:  

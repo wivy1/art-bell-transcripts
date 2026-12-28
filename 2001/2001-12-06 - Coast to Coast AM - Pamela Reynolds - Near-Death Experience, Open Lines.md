@@ -1616,7 +1616,13 @@ Wow. So, so in other words, you had a physical sense of all this, but no, no sig
 Well, not of my own body.
 
 [01:13:56] Art Bell:  
-Of your own body, others. I've got you. Okay.
+Of your own body.
+
+[01:13:56] Pamela Reynolds:  
+But I did see others.
+
+[01:13:57] Art Bell:  
+Oh, that's- I've got you. Okay.
 
 [01:13:58] Pamela Reynolds:  
 I was able to see others, but not myself.

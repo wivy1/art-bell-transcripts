@@ -1547,10 +1547,10 @@ That is correct, and I worked for- and Art, This base where I was stationed was 
 Really?
 
 [02:14:45] Caller 10:  
-And yes, it was unbelievable.
+And yes, it was unbelievable. And we all heard about this.
 
-[02:14:48] Art Bell:  
-And what kind of? Excuse me. What kind of activity?
+[02:14:49] Art Bell:  
+What kind of- Excuse me. What kind of activity?
 
 [02:14:54] Caller 10:  
 Without disclosing top secret information, obviously it's as John has been mentioning. He said the danger, our frequency, radio frequency, and all that good stuff. Well, that was part of our job to do that in that realm. So he is correct in the sense that what we are doing in the you know with messing with frequencies and whatnot, electronic frequency, yes, it is disturbing the however you want to call it our well-being for the future. And it's very complicated and it's very hard to try to explain. But he is correct. He is very correct. That evening was buzzing with activity. Activity meaning In electronic surveillance and activity was very, very, very busy, very acute.

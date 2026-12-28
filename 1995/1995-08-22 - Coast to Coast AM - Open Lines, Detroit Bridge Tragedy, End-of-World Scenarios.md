@@ -1620,10 +1620,22 @@ Right. This would help deplete the ozone, use up more kill more people.
 More trees, kill more people. Take care of the population explosion. It would also help the employment.
 
 [01:58:34] Art Bell:  
-More police, more ambulances, more hospital bills.
+More police, more ambulances,
+
+[01:58:36] Caller 22:  
+Right.
+
+[01:58:36] Art Bell:  
+More hospital bills.
 
 [01:58:37] Caller 22:  
-Right, more coroners. We would have to build more hospitals to contain all of the amputees. Great idea, huh?
+Right, more coroners.
+
+[01:58:39] Art Bell:  
+It'd be good.
+
+[01:58:39] Caller 22:  
+We would have to build more hospitals to contain all of the amputees. Great idea, huh?
 
 [01:58:48] Art Bell:  
 We could insist that every person who drives a car have a gun in their glove compartment.

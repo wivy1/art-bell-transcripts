@@ -792,10 +792,7 @@ All right, sir. Thank you, Sean. Are we going to be left alone? Are we the cause
 Well, when you're talking about left alone, I mean, I don't think the United States is going to be invaded. It's sort of like the story of the farmer that has a son who goes out and breaks his leg and becomes lame, and all the other people in the town say, "Oh, it's so terrible. What's happened to your son? Such an evil thing." And the farmer says, "Well, how do you know?" And the next day, the emperor comes and takes all the other sons in the town to go fight and die in a war, except the young, the one farmer's son because he's broken his leg. I see the natural catastrophes in the United States. Even though there's going to be a great deal of destruction, not a lot of loss of life at first because there's going to be warnings. The planet itself is going to begin to warn us to get out of harm's way. But the geological disasters are going to continue to bankrupt the federal government, continue to bankrupt state governments, and basically lead to a breakup of power, very much like the Black Plague did in Europe, breaking the hold that the Catholic Church had and centralized government had on Europe. I think you're going to see a political renaissance in the United States as the federal government begins to collapse, you're going to see a series of states begin to secede from the union, and I've been saying this since 1990 that it's going to be a foot race between Texas, Alaska, or Hawaii as to who is going to be the first state to actually say we've had enough, secede from the federal union, and actually become an independent independent country, an independent republic, and it will be this secession of the state that will then lead to a political, scientific, and cultural renaissance in America that has been unparalleled in hundreds of years.
 
 [01:17:47] Art Bell:  
-Well, that's quite a prediction. All right, Sean, let's take another call. Wildcard line, you're on the air with Sean Morton.
-
-[01:17:53] Art Bell:  
-Hello.
+Well, that's quite a prediction. All right, Sean, let's take another call. Wildcard line, you're on the air with Sean Morton. Hello.
 
 [01:17:54] Caller 2 (Sean):  
 Good morning, Art.
@@ -878,10 +875,13 @@ Yes, sir, and it's in the October issue of the Delphi Associates newsletter.
 That is impressive.
 
 [01:23:02] Sean David Morton:  
-And I'm as I said, I'm I'm. You'll have it in your hands tomorrow. I'm sorry I couldn't. I sent it off to you. It's
+And I'm as I said, I'm I'm. You'll have it in your hands tomorrow. I'm sorry I couldn't. I sent it off to you-
+
+[01:23:07] Art Bell:  
+It's quite all right.
 
 [01:23:07] Sean David Morton:  
-Quite all right. Mail today.
+Mail today.
 
 [01:23:08] Art Bell:  
 Quite all right.
@@ -1050,8 +1050,11 @@ Santa Maria, yes, sir.
 [01:40:00] Caller 3:  
 I've got a comment, a question, and a prediction.
 
-[01:40:02] Caller 3:  
-All right. He spoke of the Antichrist in the beginning of the show, and I believe, and my adrenaline is really pumping. I believe that he will come from the 11th nation to join the European Union, and can you elaborate on this? And my prediction is that China will form the biggest army we've ever seen and absorb North Korea, take over all of Asia, that Japan will be broken in half by an earthquake.
+[01:40:02] Art Bell:  
+All right.
+
+[01:40:04] Caller 3:  
+He spoke of the Antichrist in the beginning of the show, and I believe, and my adrenaline is really pumping. I believe that he will come from the 11th nation to join the European Union, and can you elaborate on this? And my prediction is that China will form the biggest army we've ever seen and absorb North Korea, take over all of Asia, that Japan will be broken in half by an earthquake.
 
 [01:40:33] Art Bell:  
 All right,
@@ -2332,10 +2335,10 @@ I just sent a fax to you for Sean.
 Yes, I got it, but sir, I'm you know I'm on the air and I just there's not an opportunity to pass along that info right now.
 
 [02:56:57] Caller 21 (Dan):  
-Okay, if you could relay that to him sometime tonight. That would
+Okay, if you could relay that to him sometime tonight. That would be greatly-
 
 [02:57:02] Art Bell:  
-Well, I guess Sean. We can just tell you right now. This man wants to get hold of you.
+Well, I guess, Sean, we can just tell you right now. This man wants to get hold of you.
 
 [02:57:06] Sean David Morton:  
 Okay.

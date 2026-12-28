@@ -470,7 +470,7 @@ But there've been so many people who have dealt with that program over the years
 All right. Before people think we're doing some sort of infomercial, we're not. You're not affiliated in any way with this company, right?
 
 [01:06:55] Dean Radin:  
-I'm not affiliated with them in any way. I just am appreciative that somebody had the business sense to make this thing into a little box so people can play with it. Because I get asked all the time by people, "How would I go about experimenting with this kind - with this concept?" And now there's a way. You go.
+I'm not affiliated with them in any way. I just am appreciative that somebody had the business sense to make this thing into a little box so people can play with it. Because I get asked all the time by people, "How would I go about experimenting with this kind - with this concept?" And now there's a way. You go to a company.
 
 [01:07:14] Art Bell:  
 Okay. Well, God bless them. All right. I want to know about it. So when you hook this thing up to your PC, what do you have? What are you seeing on the screen? What can you interpret from what you see? Well, first, what do you see on the screen? What does it do?

@@ -1171,11 +1171,8 @@ Green Bay.
 [01:33:10] Art Bell:  
 Green Bay, Wisconsin. All right. Go ahead.
 
-[01:33:13] Art Bell:  
-Okay. Go ahead.
-
-[01:33:16] Caller 4:  
-Hi, Art.
+[01:33:13] Caller 4:  
+Okay. Go ahead. Hi, Art.
 
 [01:33:17] Art Bell:  
 Go ahead, sir.

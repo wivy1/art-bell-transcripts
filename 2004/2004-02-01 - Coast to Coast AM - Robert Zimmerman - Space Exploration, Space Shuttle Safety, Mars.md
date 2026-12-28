@@ -2522,34 +2522,88 @@ To a certain extent, but you got to understand that there's a cycling going on. 
 Yes.
 
 [02:46:00] Robert Zimmerman:  
-There is a there is an atmosphere, and that atmosphere does slow the down. And they do decay. They go out of the orbit. So it's a process. You get some new ones, but you get and actually because of the issue, they're trying very hard not to add more junk. So because of that, I think if anything, the problem might actually be becoming less. But you know, it's something you have to be aware of because it's you know we used to just nonchalantly throw gloves away and stuff like that, and that's not really a good idea. And they know that now.
+There is an atmosphere, and that atmosphere does slow the objects down.
+
+[02:46:05] Art Bell:  
+Enough to eventually bring it down.
+
+[02:46:06] Robert Zimmerman:  
+And they do decay. They come out of the orbit. So it's a process. You get some new ones, but you get and actually because of the issue, they're trying very hard not to add more junk. So because of that, I think if anything, the problem might actually be becoming less. But you know, it's something you have to be aware of because it's you know we used to just nonchalantly throw gloves away and stuff like that, and that's not really a good idea. And they know that now.
 
 [02:46:26] Art Bell:  
 Because if a glove hit you hard enough, it would put a hole probably.
 
 [02:46:32] Robert Zimmerman:  
-Right, but you also have to recognize this that for example, if at the International Space Station a guy loses, actually this is a good case. There was in Mir, they were doing, they had a crane that they would move manually to move equipment and men from one point to the other on the surface of the thing, and it had little handles to do it. Yes. Yeah. One of those handles at one point floated away.
+Right, but you also have to recognize this that for example, if at the International Space Station a guy loses, actually this is a good case. There was in Mir, they were doing, they had a crane that they would move manually to move equipment and men from one point to the other on the surface of the thing.
+
+[02:46:47] Art Bell:  
+Yes.
+
+[02:46:48] Robert Zimmerman:  
+And it had little handles-
+
+[02:46:48] Art Bell:  
+Yes.
+
+[02:46:48] Robert Zimmerman:  
+To do it.
+
+[02:46:49] Art Bell:  
+Yeah.
+
+[02:46:49] Robert Zimmerman:  
+One of those handles at one point floated away.
 
 [02:46:52] Art Bell:  
 Really?
 
 [02:46:53] Robert Zimmerman:  
-Yes. And they actually had to postpone a repair mission because they had to send up another handle. Now that handle floated away, right? So you think, oh, it's dangerous, but in a sense it isn't because it's flying at approximately the same relative speed as Mir. Yes. So even if it laps Mir in orbit, it's going to be coming back at a relatively so slow speed. You could probably, if you saw it, you could just reach out and grab it again.
+Yes. And they actually had to postpone a repair mission because they had to send up another handle. Now that handle floated away, right? So you think, oh, it's dangerous, but in a sense it isn't because it's flying at approximately the same relative speed as Mir.
+
+[02:47:08] Art Bell:  
+Yes.
+
+[02:47:08] Robert Zimmerman:  
+So even if it laps Mir in orbit, it's going to be coming back at a relatively so slow speed. You could probably, if you saw it, you could just reach out and grab it again.
 
 [02:47:17] Art Bell:  
 That would be true for that spacecraft, but for another spacecraft, it could be a very, very different story. Could-
 
 [02:47:23] Robert Zimmerman:  
-That? Yes, actually, right. So, yeah, but you have to once again balance it. This is an issue that needs to be watched. I'm not trying to downplay it. It's just it's not as if you know you stand out there and you're going to be splattered like rain hitting you. It's not. I don't think the problem is that serious, but it is something that has to be taken seriously. And it's only in the recent years that they have finally.
+That? Yes, actually, right. So, yeah, but you have to once again balance it. This is an issue that needs to be watched. I'm not trying to downplay it. It's just it's not as if you know you stand out there and you're going to be splattered like rain hitting you. It's not. I don't think the problem is that serious, but it is something that has to be taken seriously. And it's only in the recent years that they have finally done that.
 
 [02:47:46] Art Bell:  
-Look, I'll talk to you about something that has to be taken seriously. The program is ending, so you've got a couple of books, and you've been a real trooper. Plug the hell out of your books. I mean, have at it. What should be? You've got several, right? So, what's your-
+Oh, look, I'll talk to you about something that has to be taken seriously. The program is ending, so you've got a couple of books, and you've been a real trooper. Plug the hell out of your books. I mean, have at it. What should be? You've got several, right? So-
+
+[02:47:59] Robert Zimmerman:  
+Yeah.
+
+[02:47:59] Art Bell:  
+What's your-
 
 [02:48:00] Robert Zimmerman:  
-Well, I mean, the most recent one, Leaving Earth. Yes. It's basically a history of space exploration since Apollo, and it's therefore it's about 80% Russian. And what it does is, I'm telling the history of space exploration in the context of why it was going on with the politicians on the ground. And so you see a cultural change in the United States and Russia. At the same time, you're learning how and what needs to be done to build interplanetary spaceships. And I cover that history very detailed. And some of the stories I told come right out of that book. My first book was Genesis. I told you some of that about Apollo 8 mission. Yes. And then I have an encyclopedia, which is basically a chronological encyclopedia of every single mission that went into space, not just simply science or manned, but also the military, the communication satellites, and what was learned or accomplished. So, example, you can find out when they when the GPS system was first installed in orbit. You can find out, you know, the first military surveillance photos that were taken.
+Well, I mean, the most recent one, Leaving Earth.
+
+[02:48:02] Art Bell:  
+Yes.
+
+[02:48:02] Robert Zimmerman:  
+It's basically a history of space exploration since Apollo, and it's therefore it's about 80% Russian. And what it does is, I'm telling the history of space exploration in the context of why it was going on with the politicians on the ground. And so you see a cultural change in the United States and Russia. At the same time, you're learning how and what needs to be done to build interplanetary spaceships. And I cover that history very detailed. And some of the stories I told come right out of that book. My first book was Genesis. I told you some of that about Apollo 8 mission.
+
+[02:48:31] Art Bell:  
+Yes.
+
+[02:48:32] Robert Zimmerman:  
+And then I have an encyclopedia, which is basically a chronological encyclopedia of every single mission that went into space, not just simply science or manned, but also the military, the communication satellites, and what was learned or accomplished. So, example, you can find out when they when the GPS system was first installed in orbit. You can find out, you know, the first military surveillance photos that were taken.
 
 [02:48:54] Art Bell:  
-I have a question for you: Is the space race, Robert, back on? Yeah. I mean, yeah, because we've got the Chinese out there and the Russians doing lots of work, and everybody jumping in. So, in way, the space race is reborn.
+I have a question for you: Is the space race, Robert, back on?
+
+[02:48:59] Robert Zimmerman:  
+Yes.
+
+[02:48:59] Art Bell:  
+I mean, yeah, because we've got the Chinese out there and the Russians doing lots of work, and everybody jumping in. So, in way, the space race is reborn.
 
 [02:49:09] Robert Zimmerman:  
 It's reborn, but the question is whether we are in it, and that is the big question. And I'm not sure Bush's plan. I haven't got a chance to talk about this, but I don't think Bush's plan is going to succeed tragically enough. I think its failure at this point is going to finally wake us up that we have to do things in a different way. And that's-

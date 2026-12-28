@@ -1003,10 +1003,16 @@ Okay, no, that's a fair point. Well, if I've done that, that was not intended. I
 Well, you may have assumed that, but when you speak in generalities, just like I've seen you numerous times try to bend over backwards when you see the invasion of the West in Europe, especially England, of Islamo fascist and Chauverday. What's Admon Chauverday? You guys have him on TV all the time, and we even have him on in the U.S. And yet, he's the most virulent Islamo fascist in the West.
 
 [01:46:14] Neil Sanders:  
-Yeah, but he's also almost per positive, like proven to be an MI5 asset. Like that's the point. He's stoking up this nonsense as part of the ongoing fear-based propaganda.
+Yeah, but he's also almost per positive, like proven to be an MI5 asset. Like that's the point. He's stoking up this nonsense-
 
-[01:46:25] Caller 1 (James):  
-By who?
+[01:46:23] Caller 1 (James):  
+Yeah.
+
+[01:46:23] Neil Sanders:  
+As part of the ongoing fear-based propaganda.
+
+[01:46:24] Caller 1 (James):  
+You say proven, but proven by who?
 
 [01:46:26] Neil Sanders:  
 Like nobody takes him seriously in England. Everybody basically assumes that he's a tool of the government,

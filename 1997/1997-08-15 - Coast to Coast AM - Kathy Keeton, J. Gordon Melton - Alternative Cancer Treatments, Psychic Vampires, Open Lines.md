@@ -179,7 +179,13 @@ Now, to be clear, Kathy, they said stage four. Now it began.
 That's pretty much the end of it.
 
 [00:10:53] Art Bell:  
-Stage four breast cancer. Whether or not you would have a mastectomy or anything else wouldn't matter because it was already throughout your entire body.
+Stage four breast cancer. Whether or not you would have a mastectomy or anything else wouldn't matter-
+
+[00:10:59] Kathy Keeton:  
+Stage five, you're dead.
+
+[00:11:00] Art Bell:  
+Because it was already throughout your entire body.
 
 [00:11:02] Kathy Keeton:  
 Yeah, I never had any kind of stuff like that, and I'm fine. My hair never fell out. It's luxuriant because hydrazine has the side effect of making your hair grow.
@@ -311,10 +317,16 @@ Do you know why? In other words.
 Because they are affected by the hydrazine. They destroy the effect of the hydrazine.
 
 [00:14:56] Art Bell:  
-Ah, so it simply is not effective if
+Ah, so it simply is not effective-
 
 [00:15:00] Kathy Keeton:  
-Take it, you're destroying the effects, and you can make yourself quite sick.
+Right.
+
+[00:15:00] Art Bell:  
+If you are-
+
+[00:15:01] Kathy Keeton:  
+If you take it, you're destroying the effects, and you could make yourself quite sick too.
 
 [00:15:03] Art Bell:  
 You remain on that diet now.

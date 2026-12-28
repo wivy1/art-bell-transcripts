@@ -1172,7 +1172,7 @@ Okay then. Okay then. Okay. Yeah. Okay. Okay then. Anne Marie in Daly City, Cali
 Now there's two ways of going about it.
 
 [01:32:47] Art Bell:  
-Our government actually is aware that political people could be influenced in such a manner. Why wouldn't the government be burning people like you at the stake?
+And our government actually is aware that political people could be influenced in such a manner. Why wouldn't the government be burning people like you at the stake?
 
 [01:32:57] Evelyn Paglini:  
 Well, first of all, they're not aware.

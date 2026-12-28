@@ -1148,11 +1148,20 @@ Do you have any idea? This is what I meant to ask. Why Mexico?
 [01:06:07] Joyce Murphy:  
 Why Mexico?
 
-[01:06:08] Joyce Murphy:  
-Because, well, it's a- not quite as expensive to go to Mexico.
+[01:06:08] Art Bell:  
+Why Mex-
 
-[01:06:13] Art Bell:  
-No, no, no. I don't mean from an expedition point of view. I mean, why so many?
+[01:06:08] Joyce Murphy:  
+Because, well, it's not quite as expensive to go to Mexico. We-
+
+[01:06:14] Art Bell:  
+No, no, no. I don't mean from an expedition point of view.
+
+[01:06:16] Joyce Murphy:  
+Yeah.
+
+[01:06:17] Art Bell:  
+I mean, why so many?
 
 [01:06:18] Joyce Murphy:  
 Why so many UFOs?

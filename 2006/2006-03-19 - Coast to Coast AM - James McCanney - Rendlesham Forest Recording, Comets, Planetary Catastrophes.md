@@ -2149,7 +2149,16 @@ Huh. You mean like the magnetic polarity?
 Well, it could either be a magnetic shift or something worse. But his question is a good one. Could it precipitate such a thing?
 
 [02:14:36] James McCanney:  
-Oh, absolutely. And what the Earth? Yeah. Yeah. Yeah. The Earth is structured. We have the magnetic, what we call the magnetic north pole, which is somewhat loosely coupled with the Earth. But the crust and mantle of the Earth ride over a viscous layer, which has actually been measured. It's not hypothetical. And then beneath that is the core. In this surface can slide over the lower layers, and that actually happens a lot of times during major earthquakes and plate shifting, etc. But the bottom line is, you have a large object coming by; it sets up a gravitational wave, which then can shift this whole surface kind of shell over the core, and then it redistributes. During this process, the core continues to spin at the same rate and direction that it was spinning before. So, and all of this then kind of locks back together after the event, and it's very clear that our old North Pole used to be somewhere in the state of Ontario. That's why the magnetic North Pole is trying to migrate up to where the real North Pole is right now. So this really takes Earth takes a very good jar, jarring and so to answer your question, both the magnetic pole and the celestial pole, which is the rotational pole, can change dramatically during one of these events.
+Oh, absolutely. And what- The Earth, the way it's struc-
+
+[02:14:38] Caller 15 (Jeff):  
+Yeah. Well, that's why I'm asking, yeah.
+
+[02:14:40] Art Bell:  
+Yeah.
+
+[02:14:40] James McCanney:  
+Yeah, the Earth is structured. We have the magnetic, what we call the magnetic north pole, which is somewhat loosely coupled with the Earth. But the crust and mantle of the Earth ride over a viscous layer, which has actually been measured. It's not hypothetical. And then beneath that is the core. In this surface can slide over the lower layers, and that actually happens a lot of times during major earthquakes and plate shifting, etc. But the bottom line is, you have a large object coming by; it sets up a gravitational wave, which then can shift this whole surface kind of shell over the core, and then it redistributes. During this process, the core continues to spin at the same rate and direction that it was spinning before. So, and all of this then kind of locks back together after the event, and it's very clear that our old North Pole used to be somewhere in the state of Ontario. That's why the magnetic North Pole is trying to migrate up to where the real North Pole is right now. So this really takes Earth takes a very good jar, jarring and so to answer your question, both the magnetic pole and the celestial pole, which is the rotational pole, can change dramatically during one of these events.
 
 [02:15:59] Art Bell:  
 All right. So that was a yes. Yes. East of the Rockies, you're on the air with James McCanney.

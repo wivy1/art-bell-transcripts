@@ -823,10 +823,7 @@ Don't tell me I've called tech support about two, three times in the last couple
 Call and they route— Dell Computer is doing it, AOL is doing it. They route your call directly to India.
 
 [01:22:30] Art Bell:  
-Satellite companies are doing it. It's amazing.
-
-[01:22:34] Sean David Morton:  
-Absolutely amazing.
+Satellite companies are doing it. It's amazing. Absolutely amazing.
 
 [01:22:35] Sean David Morton:  
 And they, you know, they and the thing about India and Pakistan specifically is they speak English. Obviously, they were a British colony for 150 years. They're very technical. They're very bright. They have a fabulous educational system because of the British colonization. And once again, you know, you don't really have a country unless you can enforce certain types of borders and.
@@ -1191,7 +1188,7 @@ Mankind, the betterment of them, I think, or their grip on the control of the pl
 Yes.
 
 [02:02:49] Sean David Morton:  
-And they would, for example, I mean, they would happily, you know, kill a third of the population if it meant them losing control through anything, through alternative medicine or alternative energy or any of the things that would empower us. Once again, it's all about the choke points of energy, information, and controlling energy, information, and food. Basically, those choke points and keeping their foot on that.
+And they would, for example, I mean, they would happily, you know, kill a third of the population if it meant them losing control through anything, through alternative medicine or alternative energy or any of the things that would empower us. Once again, it's all about the choke points of energy, information, and controlling energy, information, and food. Basically, those choke points and keeping their foot on that line of supply.
 
 [02:03:15] Art Bell:  
 You believe firm. You believe firmly that such a group exists.

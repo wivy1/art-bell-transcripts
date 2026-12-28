@@ -262,13 +262,19 @@ I mean, here in America, Sherry, here in America, you can proselytize. You can g
 And if you want that in your life, and if you believe that's what's right, fine. Just like if you want freedom and liberty in your country, and you believe it's the best thing in the world, going fine. That doesn't give you the right to inflict it on other people, and clearly it's not right for all people.
 
 [00:30:25] Art Bell:  
-My goodness. Well, all right. So if you were in charge, Sherry, you would
+My goodness. Well, all right. So if you were in charge, Sherry-
 
 [00:30:30] Caller 2 (Sherry):  
-I would clean up the trash in our own backyard,
+Mm-hmm.
 
-[00:30:32] Art Bell:  
-And you would not respond to this.
+[00:30:30] Art Bell:  
+You would not-
+
+[00:30:31] Caller 2 (Sherry):  
+I would clean up the trash in our own backyard first.
+
+[00:30:33] Art Bell:  
+And you would not respond to this?
 
 [00:30:35] Caller 2 (Sherry):  
 At this point, probably not.

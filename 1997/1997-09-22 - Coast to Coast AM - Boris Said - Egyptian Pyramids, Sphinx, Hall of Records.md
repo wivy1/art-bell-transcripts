@@ -278,7 +278,13 @@ Exactly, I think the thing, the one thing that's at the bottom of all of this is
 How can you imagine? Since you mentioned that, Boris, that I can certainly imagine in Egypt, for some reason that we might not imagine, they came up with the concept of the pyramids and built them somehow. All right, but the rest of the world, I mean, the rest of the world then was not even connected. So how could pyramids appear across the rest of the face of the globe?
 
 [00:44:40] Boris Said:  
-Well, it's a great question. If we're going to view the thing three-dimensionally, I mean, I heard you say that my good friend Michio Kaku is going to be on Wednesday night. Yes, he is. Believer in the fact that you cannot understand, you cannot understand the universe if you look at it as three dimensions. If you look at the drawings on the plains of Nazca and try and imagine how they could have been done by somebody on the ground. If you so many of the monuments of the on the world all over our world, had to have been done from, had to have been conceived from a height. Otherwise, how did they manage to make them? How do they manage to do these huge drawings that span miles, acres?
+Well, it's a great question. If we're going to view the thing three-dimensionally, I mean, I heard you say that my good friend Michio Kaku is going to be on Wednesday night.
+
+[00:44:51] Art Bell:  
+Yes, he is.
+
+[00:44:51] Boris Said:  
+He's a great believer in the fact that you cannot understand, you cannot understand the universe if you look at it as three dimensions. If you look at the drawings on the plains of Nazca and try and imagine how they could have been done by somebody on the ground. If you so many of the monuments of the on the world all over our world, had to have been done from, had to have been conceived from a height. Otherwise, how did they manage to make them? How do they manage to do these huge drawings that span miles, acres?
 
 [00:45:27] Art Bell:  
 I don't have a clue.

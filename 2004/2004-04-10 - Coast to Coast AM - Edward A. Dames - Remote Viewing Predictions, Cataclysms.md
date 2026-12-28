@@ -1112,10 +1112,10 @@ Well, the underground part is because of the high winds. That doesn't mean that 
 For how long?
 
 [01:39:10] Edward A. Dames:  
-A few weeks. I've talked to NOAA folks, and they've done some back-of-the-envelope calculations, and they say, well, we're looking at massive belts, big, big belts across places on the globe where winds will be sustained at 250, 300 miles an hour for.
+A few weeks. I've talked to NOAA folks, and they've done some back-of-the-envelope calculations, and they say, well, we're looking at massive belts, big, big belts across places on the globe where winds will be sustained at 250, 300 miles an hour for a couple of weeks.
 
 [01:39:30] Art Bell:  
-Yes, how did you approach NOAA with this? What did you say? Did you say, in the event of a wobble of the Earth or a magnetic pole reversal? I mean, what were you putting to them?
+How did- Yes, how did you approach NOAA with this? What did you say? Did you say, in the event of a wobble of the Earth or a magnetic pole reversal? I mean, what were you putting to them?
 
 [01:39:41] Edward A. Dames:  
 This was years ago when I was a spymaster. Yes. I had some scientists I was working with, and I approached NOAA. This one of the scientists who was helping me out. Obviously, I can't mention any names, and I said, "Look, this is unit." I'm. He was aware of the remote viewing unit, the psi spy unit, the military psi spy unit. I said, "We're looking at a pole shift of approximately 12 degrees." We actually did you know did some remote viewing, 12-degree pole shift. If the Earth suddenly shifted 12 degrees, what would be the effects on wind and water? And that's how those calculations came about. Now winds would pick up after about two days.

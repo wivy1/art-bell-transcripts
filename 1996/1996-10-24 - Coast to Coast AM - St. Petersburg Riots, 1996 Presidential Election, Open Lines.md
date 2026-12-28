@@ -1543,13 +1543,10 @@ Yeah, NASA. NASA was going to have some town meeting type things with people, so
 Oh yeah, sounds like a cover story to me.
 
 [01:23:55] Caller 23:  
-Well, no, it was on the radio, and it didn't sound far fetched at all. It just
+Well, no, it was on the radio, and it didn't sound far fetched at all. It just sounded like a...
 
 [01:23:59] Art Bell:  
-Sounded like oh, but what if NASA? Yeah, but sir, what if what, sir? What if NASA actually knows they're coming down this weekend in Montana?
-
-[01:24:09] Art Bell:  
-What better cover story could you have?
+Oh, but what if NASA? Well, yeah, but sir, what if... What, sir? What if NASA actually knows they're coming down this weekend in Montana? What better cover story could you have?
 
 [01:24:11] Caller 23:  
 I didn't say extraterrestrial. I did experimental aircraft.
@@ -3635,13 +3632,13 @@ Sure.
 I think that since these frogs are dying and are mutated, and we've got similar problems with birds, if we're smart, we will continue to investigate and try and find out why before we become as the frogs. Would that seem like a good idea to you?
 
 [02:46:20] Caller 49:  
-Oh, that would be the ultimate good idea. Yes. But I I would
+Oh, that would be the ultimate good idea.
 
-[02:46:26] Caller 49:  
-Caution everybody to what do you think this green meteor has
+[02:46:24] Art Bell:  
+Yes.
 
-[02:46:32] Caller 49:  
-Anything to do with the frogs losing legs? I hear some of these callers, and
+[02:46:25] Caller 49:  
+But I would caution everybody to... Do you think this green meteor has anything to do with the frogs losing legs? I hear some of these callers, and
 
 [02:46:39] Art Bell:  
 Well, see, that's the difference on my program as opposed to yours. I don't know when you're on the air.

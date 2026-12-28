@@ -362,13 +362,13 @@ Well, and I may have personal opinions as to why we might be there, but I would 
 Yeah.
 
 [00:31:00] Michael Badnarik:  
-But clearly, they are not a clear and present danger to us. In fact, I don't know any country around the world which is an imminent danger to the United States. And I think that we ought to have an exit strategy for Germany, Japan, and Korea. We've been, you know, those wars have been over for over 50 years. The Constitution allows us to do national defense. It does not give us the authority to do international offense. And
+But clearly, they are not a clear and present danger to us. In fact, I don't know any country around the world which is an imminent danger to the United States. And I think that we ought to have an exit strategy for Germany, Japan, and Korea. We've been, you know, those wars have been over for over 50 years. The Constitution allows us to do national defense. It does not give us the authority to do international offense. And I would...
 
 [00:31:30] Art Bell:  
-An awfully good point. It really doesn't, does it?
+That's an awfully good point. It really doesn't, does it?
 
 [00:31:32] Michael Badnarik:  
-Bringing our troops home from 135 countries around the world.
+I would start bringing our troops home from 135 countries around the world.
 
 [00:31:35] Art Bell:  
 Mm-hmm. Ah, so you would withdraw the majority of American foreign-based troops?

@@ -1665,12 +1665,9 @@ Right.
 All right, sir. Well, listen, I appreciate it, but I do still think you would have to make an exception to the free rule part, the free will part. Free rule. Well, really, the same thing. Free will. There'd have to be a big except. No religion. So that rips away a big part of the free will thing. There is an overall point to this, asking this question and getting these answers. And I wonder if it's dawned on you yet.
 
 [01:29:01] Art Bell:  
-First-time caller line, you're on the air. Hello.
+First-time caller line, you're on the air. Hello. Hello?
 
-[01:29:04] Caller 30 (Maurice):  
-Hello?
-
-[01:29:06] Caller 30 (Maurice):  
+[01:29:05] Caller 30 (Maurice):  
 Yes. Art?
 
 [01:29:06] Art Bell:  

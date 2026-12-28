@@ -508,7 +508,7 @@ I'm calling from KSRO, Santa or Santa Rosa. I actually live in Rohnert Park, Cal
 Yes, ma'am.
 
 [00:45:34] Caller 12:  
-About 50 miles north of the Bay. I'm calling because I've pretty well followed the tragedy of the six-year-old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It seems strange that a one-month-old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that.
+About 50 miles north of the Bay. I'm calling because I've pretty well followed the tragedy of the six-year-old for some time. And you know, there's one thing that a question that I have never been answered. Maybe somebody knows it. Where were the parents and or the caretakers of these children when this happened? It seems strange that a one-month-old child would not would be left unattended and no one heard it cry. No one heard it fall. No one heard of the assault on its little body. I find that rather shocking to me.
 
 [00:46:04] Art Bell:  
 Well, you said you've been following this very closely, so you should have those answers for us.
@@ -535,16 +535,16 @@ Are you a parent?
 I'm a parent and grandparent, both.
 
 [00:46:26] Art Bell:  
-Okay, well then you remember, I too was a parent. There are times, I guess, when you're in another room, another part of the house. I mean, would that
+Okay, well then you remember, I too was a parent. There are times, I guess, when you're in another room, another part of the house. I mean-
 
 [00:46:37] Caller 12:  
-Baby not cry? Would that baby not do? Would they not hear it thump on the floor. Did they not hear these?
+Would that baby not cry? Would that baby not do- Would they not hear it thump on the floor? Did they not hear these two talking?
 
 [00:46:43] Art Bell:  
-Maybe they covered. Maybe they covered its mouth. I mean, from what I've heard, they intended. And these other
+Maybe they covered. Maybe they covered its mouth. I mean, from what I've heard, they intended-
 
 [00:46:47] Caller 12:  
-Little boys.
+And these other little boys didn't talk?
 
 [00:46:48] Art Bell:  
 Excuse me. Excuse me. From what I heard, they intended to kill it. Right. That's what they're charging the six-year-old with. So if you're going to do that, you might cover up its little mouth, mightn't you?
@@ -2334,10 +2334,16 @@ Well, no, you can see that. It depends on how far out you are, of course. If you
 Yes, I do. The whole series, the KH series of satellites, I do believe they can look down and read license plates. A little unnerving. All right, wild card line. You're on the air with Doctor Edgar Mitchell. Good morning.
 
 [03:08:04] Caller 30 (Andy):  
-Good morning. Hello, Doctor Mitchell.
+Good morning.
+
+[03:08:05] Art Bell:  
+Hello.
 
 [03:08:05] Caller 30 (Andy):  
-Good morning, Art.
+Doctor Mitchell, good morning, Art.
+
+[03:08:06] Edgar Mitchell:  
+Good morning.
 
 [03:08:07] Art Bell:  
 Where are you, sir?

@@ -432,19 +432,19 @@ Precisely.
 And you know what's thrilling is that through these powerful particle accelerators, we can go back and duplicate those conditions that existed very early in the history of the universe, and put to the test our different particle creation models. And what's coming out of all of this is indeed we are getting a particle creation model that's consistent with the biblical creation story.
 
 [00:50:10] Art Bell:  
-Precisely. So, in other words, with the Big Bang,
+Precisely. So, in other words, you're-
+
+[00:50:11] Hugh Ross:  
+And it's consistent with the Big Bang.
 
 [00:50:13] Art Bell:  
-You're not concerned at all. In other words, you would consider it to be a verification of the process.
+You're not concerned at all. In other words, you would consider it to be a verification of the process. And-
 
 [00:50:18] Hugh Ross:  
-We would consider it a verification, correct?
-
-[00:50:21] Hugh Ross:  
-Huh.
+We would consider it a verification, correct.
 
 [00:50:21] Art Bell:  
-And wouldn't take a thing away from he who created it.
+Uh-huh. And wouldn't take a thing away from he who created it.
 
 [00:50:25] Hugh Ross:  
 Well, I mean, what's amazing is that we now have the capacity to look back in time and see what the creator did as early as ten to the minus eighteen seconds after the creation event. So we can get within a millionth of a trillionth of a second of the actual creation instant.
@@ -826,19 +826,16 @@ Carbon's the way it's got to go.
 Right. Only carbon of all the chemical elements is capable of forming long chain-like molecules and complex ring structures. Boron and silicon cannot do that. So, regardless of the atmosphere or the physical conditions, it's really a fundamental limitation of the chemistry that those particular elements can be involved in.
 
 [01:35:53] Art Bell:  
-All right. West of the Rockies, you're on the air with Dr. Ross and Rana.
+All right. West of the Rockies, you're on the air with Dr. Ross and Rana. Hi.
 
-[01:35:57] Caller 3:  
-Hi.
-
-[01:35:58] Art Bell:  
-Hello.
+[01:35:58] Caller 3:  
+Hello?
 
 [01:35:59] Art Bell:  
 Hello.
 
 [01:35:59] Caller 3:  
-Hi.
+Hi. Let's see, I-
 
 [01:36:00] Art Bell:  
 Where are you, sir?
@@ -955,10 +952,7 @@ If you account for abortion, otherwise within the U.S. the murder rate is actual
 That's true.
 
 [01:49:57] Art Bell:  
-So how do you reconcile that? In other words, if we were moving toward the final days and the signs we were seeing would be increased death by murder, then it should be pretty much across the board, shouldn't it? Or
-
-[01:50:10] Art Bell:  
-Signs not work that way.
+So how do you reconcile that? In other words, if we were moving toward the final days and the signs we were seeing would be increased death by murder, then it should be pretty much across the board, shouldn't it? Or do signs not work that way?
 
 [01:50:11] Hugh Ross:  
 Well, I'm not claiming that conditions have become as bad as they are in the days before the flood, I'm just saying that there's a trend in that direction. If you look at the murder rate, in terms of discounting abortions and saying, "Gee, murder's actually gone down." Yes. Well, the baby boomers have gotten older. I mean, the truth is most murders are committed by young men, and we don't have the same proportion of young men in the population that we had 10, 20 years ago.

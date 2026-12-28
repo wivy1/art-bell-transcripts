@@ -740,7 +740,13 @@ Well, that's true, but I would think I'm thinking it's probably some you know so
 And they were being kind of obvious,
 
 [00:53:53] Caller 2:  
-Right? That seems strange, but I watched it for a good five minutes. Fly third to the north and directly straight line to the south towards Tucson until it went out of the horizon. I would have thought I'd grab my video camera, you know. I, but I didn't even think, you know, didn't even.
+Right. That seems strange, but I watched it for a good five minutes fly clear to the north and directly straight line to the south towards Tucson until it went out of the horizon.
+
+[00:54:05] Art Bell:  
+All right.
+
+[00:54:05] Caller 2:  
+I wish I would have thought to grab my video camera, you know. I, but I didn't even think, you know, didn't even.
 
 [00:54:11] Art Bell:  
 Well, apparently, lots of people, or at least enough people, did grab video cameras, and there's plenty for footage circulating around. Although I must say, after the initial running of the footage, it's like you didn't see it again. And this is one of the more massive sightings anywhere in a long time. And suddenly, the footage kind of disappeared from the radar scopes. No pun intended.

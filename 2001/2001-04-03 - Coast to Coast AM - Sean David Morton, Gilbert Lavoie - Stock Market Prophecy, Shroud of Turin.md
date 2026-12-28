@@ -721,11 +721,17 @@ Right?
 [01:52:44] Gilbert Lavoie:  
 And you could create that argument, and I say, yeah, that's true. That could- that's very possible. So it could be any man from the point of view of the blood marks, as long as we you know we recognize that definitely there was a crucified man. Science brings us to that point, and believe me, I presented this to many physicians. I'm going to-I was just invited by another physician to a large physician group in Omaha, Nebraska. I'm going to this weekend, and I stand in front of physicians and audiences, thousands of people, presenting this. And there's no question; nobody ever asks me whether or not there was a crucified man when they see the forensics that I have to offer.
 
-[01:53:26] Gilbert Lavoie:  
-I think it's established.
+[01:53:26] Art Bell:  
+I think it's established, yes.
 
 [01:53:27] Gilbert Lavoie:  
-Yes, there's no question about it. Now the question is who is the man, and that individual is absolutely correct. It could be any man, except now we got to go to the image, and we just could start with just a couple of things about the image, realizing the blood marks are one event, and the blood actually soaks through to the back of the cloth. And some of my pictures in the website, and of course in my book, gives you an idea what that means. And but anyway, we'll just go right to the image itself, and we have to understand that a little bit. First of all, we have to establish what this image is, and the best way to do that is to now go to that first slide there that you look on your website, that that linen magnification. Got it. That's number 40.
+There's no question about it. Now the question is who is the man, and that individual is absolutely correct. It could be any man, except now we got to go to the image, and we just could start with just a couple of things about the image, realizing the blood marks are one event, and the blood actually soaks through to the back of the cloth. And some of my pictures in the website, and of course in my book, gives you an idea what that means. And but anyway, we'll just go right to the image itself, and we have to understand that a little bit. First of all, we have to establish what this image is, and the best way to do that is to now go to that first slide there that you look on your website, that that linen magnification.
+
+[01:54:16] Art Bell:  
+Got it.
+
+[01:54:17] Gilbert Lavoie:  
+That's number 40.
 
 [01:54:19] Art Bell:  
 Up at the top, right?

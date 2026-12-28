@@ -1370,10 +1370,10 @@ Well, you see, I disagree. Well, you see, we have to put threats. We have to put
 Yes.
 
 [01:58:13] Michio Kaku:  
-You know, it's a very thin atmosphere up there. We don't know precisely what's going to happen. There's no need to communicate with our nuclear submarines anymore because what are they going to fire at? So why are we continuing to try to communicate with nuclear subs when we don't really have to have super sophisticated
+You know, it's a very thin atmosphere up there. We don't know precisely what's going to happen. There's no need to communicate with our nuclear submarines anymore because what are they going to fire at? So why are we continuing to try to communicate with nuclear subs when we don't really have to have super sophisticated devices to-
 
 [01:58:30] Art Bell:  
-You know, I saw this wild story yesterday that, while we're I guess on the subject, North Korea is threatening to test a nuke for the world to see. They actually the Pyongyang News Agency gave this thing out this news conference apparently where they say they're about to demonstrate. I forget how they put it demonstrate their power or something or another, but it sure sounds like a test coming maybe above ground. Bad idea.
+Oh, you know, I saw this wild story yesterday that, while we're I guess on the subject, North Korea is threatening to test a nuke for the world to see. They actually the Pyongyang News Agency gave this thing out this news conference apparently where they say they're about to demonstrate. I forget how they put it demonstrate their power or something or another, but it sure sounds like a test coming maybe above ground. Bad idea.
 
 [01:58:59] Michio Kaku:  
 That's a bad idea. However, I think if you read the tea leaves and you ask yourself the question, what do the North Koreans want? What do they want anyway?

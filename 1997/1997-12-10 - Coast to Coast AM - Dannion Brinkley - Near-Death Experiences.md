@@ -1512,10 +1512,16 @@ And I can't think of any greater judgment than that which you would pass upon yo
 Absolutely. No question about it. And you are horrendous to yourself.
 
 [02:08:40] Art Bell:  
-I bet. East of the Rockies, you're on the air with Dannion Brinkley. Hello. Hello. Hi. Turn your radio off, please.
+I bet. East of the Rockies, you're on the air with Dannion Brinkley. Hello.
+
+[02:08:48] Caller 2 (Stephanie):  
+Hello?
+
+[02:08:49] Art Bell:  
+Hi. Turn your radio off, please.
 
 [02:08:51] Caller 2 (Stephanie):  
-Okay. Is that better?
+Oh, okay. Is that better?
 
 [02:08:52] Art Bell:  
 That's better.
@@ -1869,7 +1875,13 @@ At the Metaphysics Show?
 Yeah. Yeah. And I wanted to say, I...
 
 [02:24:35] Dannion Brinkley:  
-You still like me? Man, I still love you. What are you talking about? Thanks, Archer.
+You still like me?
+
+[02:24:36] Caller 5 (Archer):  
+Man, I still love you. What are you talking about?
+
+[02:24:38] Dannion Brinkley:  
+Thanks, Archer.
 
 [02:24:39] Caller 5 (Archer):  
 I prayed that you would live because we need you.

@@ -14,7 +14,13 @@ Hi, Art. I've never met Doug and Dave.
 Never been over there with the board and the chain, huh?
 
 [00:02:52] Linda Moulton Howe:  
-But so that our Dreamland listeners will understand, I had told you that I cringe every time someone says I'm an expert any one of these mysteries where we don't have any bottom line answers, and that I am fundamentally a journalist trying to get to the bottom and report facts, and so I do appreciate that change.
+But so that our Dreamland listeners will understand, I had told you that I cringe every time someone says I'm an expert
+
+[00:02:59] Art Bell:  
+It's true.
+
+[00:03:00] Linda Moulton Howe:  
+In any one of these mysteries where we don't have any bottom line answers, and that I am fundamentally a journalist trying to get to the bottom and report facts, and so I do appreciate that change.
 
 [00:03:13] Art Bell:  
 Sure. Okay. Well, you wouldn't object if we wanted to come take a look in your basement for some big boards and chains.

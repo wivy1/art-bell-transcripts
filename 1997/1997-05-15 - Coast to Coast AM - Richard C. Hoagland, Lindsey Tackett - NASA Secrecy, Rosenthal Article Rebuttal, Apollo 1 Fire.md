@@ -607,8 +607,14 @@ It's all right. Take your time.
 [01:01:33] Lindsey Tackett:  
 I'm sorry, Art, but his exact words were with regard to the two NASA people debating Richard and Dr. Van Flandern. Why should they? There's no reason to debate because there's nothing to it. Now, can you believe that?
 
-[01:01:50] Art Bell:  
-Well, I believe he said it. or what? I Dr. Van Flandern is a well-respected man with a well-respected model and a well-respected scientific question. What do you mean? There's nothing to it.
+[01:01:48] Art Bell:  
+Uh, no- well, I believe he said it. Or what? I-
+
+[01:01:53] Lindsey Tackett:  
+No, can you believe-
+
+[01:01:53] Art Bell:  
+Dr. Van Flandern is a well-respected man with a well-respected model and a well-respected scientific question. What do you mean? There's nothing to it.
 
 [01:02:01] Lindsey Tackett:  
 Well, he was saying, okay, again, I'll impose upon that point. He his words were something to the effect that when when I was at the press, remember, Richard? Are you there?

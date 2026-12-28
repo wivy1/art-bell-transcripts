@@ -1612,13 +1612,13 @@ The question, Michelle, went to others. In other words.
 Right.
 
 [01:35:10] Michelle LaVigne:  
-Well, you know, I don't really take surveys when I'm there. I don't ask people, "So do you believe in the Lord Jesus?"
+Well, you know, I don't really take surveys when I'm there. I don't ask people, "So do you believe in the Lord Jesus?" Or-
 
 [01:35:14] Art Bell:  
-That's
+That's fair.
 
 [01:35:15] Michelle LaVigne:  
-Mean, this is not the questions that are coming into my mind when I'm interacting with these people.
+I mean, this is not the questions that are coming into my mind when I'm interacting with these people.
 
 [01:35:19] Art Bell:  
 I'm with you. I just thought I'd clarify it, and you did. East of the Rockies. You're on the air with Michelle LaVigne. Hello.

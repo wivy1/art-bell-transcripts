@@ -468,7 +468,7 @@ I would like to address the two points. Here, number one, background on the comp
 I'd love to have Dr. West. I doubt that under the current conditions I'll be able to get him, but we'll get somebody good.
 
 [00:36:44] Caller 7:  
-Right. Way, is the type of person you would want on your ethics.
+Right. Or a bioethicist, by the way, is the type of person you would want on your ethics-
 
 [00:36:50] Art Bell:  
 Yeah, I don't really want a scientist. I don't. I don't really want a scientist because I think I, at least to some degree, understand what they have done. Right. I want to understand whether we should do it.

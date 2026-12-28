@@ -2470,10 +2470,7 @@ Right.
 It's very torturing.
 
 [03:06:42] Art Bell:  
-First-time caller line, you're on the air with Michael Theroux and Art Bell.
-
-[03:06:45] Art Bell:  
-Hi. Hello, hello.
+First-time caller line, you're on the air with Michael Theroux and Art Bell. Hi. Hello, hello.
 
 [03:06:48] Caller 16 (Dave):  
 Hello, hello.

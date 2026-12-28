@@ -708,13 +708,16 @@ There you go.
 When she lived in it 110 years ago, you go and you go to the cemetery in this small town in Ireland. Everybody there is buried there. She's never been there, you know. You and she's an everyday housewife and this kind of stuff. So what I look at is I say a lot of times the things that you're describing are really what happens. But then there are these specific cases that you know. How much evidence do you have to have to form a conclusion about it? And so when we talk about reincarnation, I have to begin to look and explore that as Dannion Brinkley. I know about death and I know about dying, and I know how you deal with issues facing those, and I write books about that.
 
 [01:30:05] Art Bell:  
-Well, as the late great Doctor Sagan said, though, Dannion,
+Well, as the late great Doctor Sagan said, though, Dannion, you-
 
 [01:30:10] Dannion Brinkley:  
 Yeah, but he had him a near-death experience just recently, though, Art.
 
-[01:30:13] Dannion Brinkley:  
-Well, I wonder what he would say now.
+[01:30:13] Art Bell:  
+Well-
+
+[01:30:14] Dannion Brinkley:  
+I wonder what he would say now.
 
 [01:30:17] Art Bell:  
 I wonder what he would say now. It is true. I too wish we could get a one-hour, a sort of afterlife speech from Doctor Sagan. Wouldn't that be something?

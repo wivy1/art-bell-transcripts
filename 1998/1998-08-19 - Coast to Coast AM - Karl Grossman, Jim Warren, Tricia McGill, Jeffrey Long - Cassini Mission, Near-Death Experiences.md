@@ -1292,10 +1292,22 @@ Our president.
 Oh, you mean Clinton? Yes, I think Clinton would prefer to fast forward, dear.
 
 [01:43:17] Art Bell:  
-All right, all right. Now look, we're going to start stepping into. I want to tell my audience, and I want to tell you all. I began to hear a couple of weeks ago, and I mentioned it on the air. I began to hear rumors of a drug that can produce. Did you two see Flatliners? Yes. Yes. You saw too, Doctor Long.
+All right, all right. Now look, we're going to start stepping into. I want to tell my audience, and I want to tell you all. I began to hear a couple of weeks ago, and I mentioned it on the air. I began to hear rumors of a drug that can produce- Did you two see Flatliners?
+
+[01:43:40] Tricia McGill:  
+Yes.
+
+[01:43:40] Jeffrey Long:  
+Yes.
+
+[01:43:41] Art Bell:  
+You saw it too, Doctor Long?
 
 [01:43:42] Jeffrey Long:  
 Yes, I did.
+
+[01:43:42] Tricia McGill:  
+Mm-hmm.
 
 [01:43:43] Art Bell:  
 You're going to have to stay good and close to that phone, Doctor.

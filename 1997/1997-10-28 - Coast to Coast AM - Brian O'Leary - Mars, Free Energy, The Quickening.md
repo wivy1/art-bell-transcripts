@@ -86,7 +86,13 @@ We're using oil like drunken sailors.
 Yeah.
 
 [00:12:55] Brian O'Leary:  
-We're drilling the living daylights out of the North Slope, the one remaining Caribou Sanctuary, for just another half a year of oil for the United States. So we have to change our ways, no question about it. Well, it's a $2 trillion infrastructure, and we're also dealing with global warming, which
+We're drilling the living daylights out of the North Slope, the one remaining Caribou Sanctuary, for just another half a year of oil for the United States. So we have to change our ways, no question about it.
+
+[00:13:12] Art Bell:  
+Well, I might- I might-
+
+[00:13:13] Brian O'Leary:  
+It's a $2 trillion infrastructure, and we're also dealing with global warming, which
 
 [00:13:21] Art Bell:  
 Ah yes, let's talk about that. There is a obviously with the use of fossil fuels, there is great controversy going on about global warming right now? Half the people I talk to say there is no such thing; it's a figment of our imagination. The other half seem to say global warming is going to account for weather changes, more severe El Ninos, and eventually something really horrible. Which camp are you in? Is global warming real or the figment of our imagination?

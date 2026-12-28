@@ -530,7 +530,13 @@ Well, it would be a guarantee of an income. You know, he made a big pitch.
 Well, not just that. I mean, but look at the reputation of Teller. I mean, there had to be a sort of an academic. Oh God, I kind of like to do this kind of draw.
 
 [00:56:09] Michio Kaku:  
-Ah, yeah. Well, you know, I went in eyes wide open. I knew his reputation, right? A lot of physicists hated his guts. They wouldn't shake his hand. But on the other hand, you know, he was the darling of the Pentagon, and had access to billions of dollars' worth of funds. You know, he created the Livermore National Laboratory just on the basis of his own reputation, basically, and convinced the government to fund the Livermore National Laboratory, which designs hydrogen warheads.
+Ah, yeah. Well, you know, I went in eyes wide open. I knew his reputation, right? A lot of physicists hated his guts. They wouldn't shake his hand. But on the other hand, you know, he was the darling of the Pentagon.
+
+[00:56:22] Art Bell:  
+Oh, yes.
+
+[00:56:22] Michio Kaku:  
+And had access to billions of dollars' worth of funds. You know, he created the Livermore National Laboratory just on the basis of his own reputation, basically, and convinced the government to fund the Livermore National Laboratory, which designs hydrogen warheads.
 
 [00:56:36] Art Bell:  
 Well, there you have it. So there must have been at least a bit of temptation, professionally and from a economic point of view.

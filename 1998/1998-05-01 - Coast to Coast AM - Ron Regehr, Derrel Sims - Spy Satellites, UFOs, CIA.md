@@ -1308,7 +1308,13 @@ That's better. That's better. What'd you do?
 I took the mouthpiece off and put it back on.
 
 [01:06:01] Art Bell:  
-Okay. Yeah, it's better. Definitely better. Good. Look, the rumor is that we have satellites either in polar orbits or geosynchronous orbits of some sort that can literally take photographs that would define something as closely as reading a license plate. That is the popular myth. Is it true? Yes. I knew it.
+Okay. Yeah, it's better. Definitely better. Good. Look, the rumor is that we have satellites either in polar orbits or geosynchronous orbits of some sort that can literally take photographs that would define something as closely as reading a license plate. That is the popular myth. Is it true?
+
+[01:06:28] Ron Regehr:  
+Yes.
+
+[01:06:29] Art Bell:  
+I knew it.
 
 [01:06:29] Ron Regehr:  
 It's true about the polar orbits or the elliptical orbit satellites. It's not true about the geosynchronous orbit.

@@ -546,10 +546,10 @@ Doctor. I've got a question, and maybe it's a larger question. If these devices 
 Yeah, it is very strange, Art, but when you get into it, and of course that's what my book is about. In fact, I talked about one financier, one potential financier of the project, and most most people in that world are waiting for commercial prototypes to become actually available. It's a chicken and the egg problem.
 
 [00:59:43] Art Bell:  
-Yeah, but all you'd have to do, Doctor, is hook up one house, disconnect the power, and say invite the press in, and say exactly.
+Yeah, but all you'd have to do, Doctor, is hook up one house, disconnect the power, and say- invite the press in, and say, "There it is."
 
 [00:59:52] Dr. Brian O'Leary:  
-And we're getting very much closer to that day, and so look for it in the news. So far, there's been pretty much a media blackout.
+Exactly. And we're getting very much closer to that day, and so look for it in the news. So far, there's been pretty much a media blackout.
 
 [01:00:00] Art Bell:  
 So you're saying it is going to happen?

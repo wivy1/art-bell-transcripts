@@ -1019,7 +1019,13 @@ Okay. The other idea that I had was, and I'm looking at the thinking that's goin
 Well, listen on the air. I'm going to repeat what I said a little while ago. I'm slowly. It's dawning on me that this is an Armageddon-like scenario. In Armageddon, the aliens landed and everybody sort of waited for demands. You know, they were killing people and blowing up cities and doing dastardly things to us, and no demands. They didn't want anything. They made no demands. They just wanted us dead. And despite the noises Bin Laden made about the Palestinians and the rest of it, it is my view that they just want us dead. Basically, they want us to no longer exist, like Israel. They want Israel dead. They don't want it to exist. They pretty much regard us as infidels. Don't want us to exist. They want us dead. And so, from my point of view, I want them dead. Whatever it takes. However, we have to do it. Do I think we're treading lightly? No, I think we're treading wisely at the moment. It looks to me like the president's doing a pretty damn good job in proceeding the way he is, I don't know how else you would proceed. But at some point, if the attacks on the United States continue and weapons of mass destruction are used, then I don't know that we would have any choice but to identify the likely suspects, as Chris Ruddy suggested, and do to them as they are doing to us. I don't know whether what other choice there would be. And then, of course, you have a much, much, much wider war. But that's really what war is all about. You know, there aren't a lot of rules in war. There aren't a lot of rules once it begins and gets out of control. It's what it is. It's war. It's you dead or them dead. So I think it's an Armageddon-like scenario. Personally, that's just my own personal opinion. Wildcard line, you're on the air. Hello.
 
 [02:00:08] Caller 6 (Nancy):  
-Hello. Hello. Hello. This is Nancy from Hawaii.
+Hello.
+
+[02:00:09] Art Bell:  
+Hello.
+
+[02:00:09] Caller 6 (Nancy):  
+Hello. This is Nancy Lee from Hawaii.
 
 [02:00:11] Art Bell:  
 Hi, Nancy.

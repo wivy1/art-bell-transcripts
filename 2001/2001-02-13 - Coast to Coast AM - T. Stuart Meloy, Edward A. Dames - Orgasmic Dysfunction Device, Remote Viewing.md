@@ -80,7 +80,13 @@ So, a stimulator like this is probably not something we would recommend.
 This would be somebody in true chronic, all the time kind of pain.
 
 [00:05:33] T. Stuart Meloy:  
-Correct. Generally, what we do as a first step after you know after we do a history and a physical exam and we try simpler things is to place just the electrodes through the needle. And then, as we take the needle out, and we have the one end of the electrodes coming out of the and we use that in a temporary fashion for two or three days, and let the patient go home. And in their home environment, we have them turn the power on and off, and they can change the pulse width and the frequency. And we let them determine whether or not this is something that truly helps them.
+Correct. Generally, what we do as a first step after you know after we do a history and a physical exam and we try simpler things is to place just the electrodes through the needle. And then, as we take the needle out, and we have the one end of the electrodes coming out of a hole in the skin.
+
+[00:05:59] Art Bell:  
+Ah.
+
+[00:06:00] T. Stuart Meloy:  
+And we use that in a temporary fashion for two or three days, and let the patient go home. And in their home environment, we have them turn the power on and off, and they can change the pulse width and the frequency. And we let them determine whether or not this is something that truly helps them.
 
 [00:06:20] Art Bell:  
 What percentage of people, as a matter of interest, are helped by this?

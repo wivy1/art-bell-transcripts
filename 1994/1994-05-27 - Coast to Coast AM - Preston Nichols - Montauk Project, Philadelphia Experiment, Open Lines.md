@@ -172,7 +172,7 @@ All right, Preston. I want you to hold on for a moment. We're going to take a br
 Okay.
 
 [00:11:22] Art Bell:  
-Right. You said you can't talk about the technical aspects of whatever allowed, you know, the biologically friendly fields to be applied. But can you talk about the technology that allows mind control, or is that one?
+Right. You said you can't talk about the technical aspects of whatever allowed, you know, the biologically friendly fields to be applied. But can you talk about the technology that allows mind control, or is that one and the same?
 
 [00:11:41] Preston Nichols:  
 Yes, because I did not sign for that. They use mind control to make anyone that worked on the project forget what they did.
@@ -749,7 +749,13 @@ But still, at Montauk, they used tremendous amounts of power because they were t
 Yes, but the original Philadelphia Experiment was, as you said, kind of a blunderbuss compared to what could be done today.
 
 [00:39:35] Preston Nichols:  
-Well, the Montauk Project was much more finesse. That's why Montauk Project controlled the vortex. They didn't control it from Philadelphia. They controlled it from Philadelphia was just another power source. That's all it was. Was an open-ended power source. They hadn't opened that.
+Well, the Montauk Project was much more finesse. That's why Montauk Project controlled the vortex. They didn't control it from Philadelphia. They controlled it from Montauk.
+
+[00:39:45] Art Bell:  
+Uh-huh.
+
+[00:39:46] Preston Nichols:  
+Philadelphia was just another power source. That's all it was. Was an open-ended power source. They hadn't opened that.
 
 All they did was just generate tons of power, put it out in the ether, and by gosh, by God, something happened.
 

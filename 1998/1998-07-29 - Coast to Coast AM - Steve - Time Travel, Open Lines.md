@@ -2435,10 +2435,22 @@ You are too kind, sir. Well, wanted to say, like I said, you were giving some po
 Oh yes.
 
 [02:28:57] Caller 22:  
-Yeah, the rumor has it was before you went to France. Yes. Week or two before him. Well, the official rumor-it's unofficial. I'm part of the CF. But the official rumor is that we got them. Wait a minute.
+Yeah, the rumor has it- well, it was before you went to France.
 
-[02:29:09] Art Bell:  
-What is the CF?
+[02:29:00] Art Bell:  
+Yes.
+
+[02:29:00] Caller 22:  
+Week or two beforehand.
+
+[02:29:02] Art Bell:  
+Yeah.
+
+[02:29:02] Caller 22:  
+Well, the official rumor- it's unofficial. I'm part of the CF. But the official rumor is that we got them. We can't find them.
+
+[02:29:08] Art Bell:  
+Wait a minute. What is the CF?
 
 [02:29:11] Caller 22:  
 Canadian Forces.

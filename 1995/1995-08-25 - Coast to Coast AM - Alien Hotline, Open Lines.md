@@ -145,8 +145,11 @@ Exactly.
 [00:24:53] Caller 2:  
 I came home that night and I ran to the fridge and grabbed the beer and I was listening to you and I went out on the deck. And this is really strange. And it looked like I saw. It was almost like three meteors or meteors with vapor trails on them.
 
-[00:25:10] Caller 2:  
-Really. And right after that is when that power surge. And I heard you come over the radio and said that you had a power surge.
+[00:25:10] Art Bell:  
+Really?
+
+[00:25:11] Caller 2:  
+And right after that is when that power surge- And I heard you come over the radio and said that you had a power surge.
 
 [00:25:15] Art Bell:  
 Well, yes, I did. And then, from of course, from all over the West, Canada, even Mexico, we began to get reports, and in fact, there were three meteors, and they were observed not just in Washington, but in California as well.
@@ -924,7 +927,10 @@ Really?
 Yep. It's unbeknownst to human beings, only us aliens know about it.
 
 [00:54:18] Art Bell:  
-Can you just tell us anything about it, or top secret? Our
+Can you just tell us anything about it, or-
+
+[00:54:21] Caller 11:  
+Top secret, Art.
 
 [00:54:22] Art Bell:  
 Top secret, naturally. All right. Can you tell me what this element or what this whatever it is that you need does for you?
@@ -3185,10 +3191,13 @@ Hello, Mickey again.
 Do you have time for my theory on Noah's Ark?
 
 [02:19:30] Art Bell:  
-No. No,
+No. No, I do. What is your-
 
-[02:19:32] Art Bell:  
-I do. What is your? I like the guy who just wrote to me and said, "What if it turns out to be a spaceship? Now that would be a problem."
+[02:19:36] Caller 36 (Mickey):  
+Well-
+
+[02:19:36] Art Bell:  
+I like the guy who just wrote to me and said, "What if it turns out to be a spaceship? Now that would be a problem."
 
 [02:19:41] Caller 36 (Mickey):  
 Yes. Well, at one time the Strait of Gibraltar was not there; it was closed off. Spain and Morocco were joined, and during the time when a lot of the water in on the Earth was frozen during an ice age, then the Mediterranean was almost like a desert. There was not very much water there at all, and then, with a global warming, the Black Sea filled very, very high, and then the Strait of Gibraltar broke through, or the Atlantic broke through, and this was such a deluge that it- if you look on the map, you can see some of the places where.

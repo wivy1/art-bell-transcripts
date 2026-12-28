@@ -1560,7 +1560,7 @@ Yeah,
 [01:34:00] Albert Taylor:  
 I came up with Verity Press publishing, which you know produced the first book, and that forced Verity Press publishing into bankruptcy. Times started getting even worse where I had all of a sudden I went from possibility of doing very well to having zero income. I mean, absolutely nothing. And over a period of two months after I got that letter, I had already separated from my family, was living in another place. I was sitting there two months later with an eviction notice, with the a letter from the repo man was looking for my car. I had a letter from the utilities people who were going to cut off my electricity in about a week or two.
 
-The gas.
+The gas was going to be cut off.
 
 [01:34:46] Art Bell:  
 We're talking about the bottom here.
@@ -2181,13 +2181,13 @@ Like what?
 You know, like how did what did I do in other like this one question came from a guy? What did I do in other lives that brought me to this point that I needed to commit murder or hurt this individual? Because what what he what he says and he said it to me in his letter was after the actual crime was committed, he felt as if he watched someone else do it, and now he was someone different and very remorseful. So he couldn't understand that what was guiding him to make this, to create, you know, to commit this heinous act.
 
 [02:15:55] Art Bell:  
-You and
+You and I-
 
 [02:15:55] Albert Taylor:  
-I, okay,
+Now he feels so different.
 
 [02:15:56] Art Bell:  
-Okay. You and I might have very different explanations for that.
+Okay, okay. You and I might have very different explanations for that.
 
 [02:16:00] Albert Taylor:  
 Very true, very true. But this is some of the questions that I get. Or what? What will happen to me right after I take the they in? They inject me with this chemical, and I leave the body for the last time, where I leave my body. What will happen to me?

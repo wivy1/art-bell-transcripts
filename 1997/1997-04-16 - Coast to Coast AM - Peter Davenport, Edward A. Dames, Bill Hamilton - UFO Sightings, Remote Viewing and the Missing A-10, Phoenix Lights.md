@@ -577,8 +577,17 @@ But we've been addressing the possibility of an external threat. I wonder if the
 [00:54:39] Art Bell:  
 Inside, as good as a speculation as any, and I should remind the audience at this point we are speculating with very little information. We do have some photographs that perhaps nobody else has right now, and the photographs, respectively, by the way, one came from a Navy military site, and the other came from the Washington educational site. The infrared photograph. So, they're up on the website now. You take a look and let us know what you think. West of the Rockies, you're on the air with Peter Davenport and Art Bell. Hi.
 
-[00:55:16] Caller 6 (Pete):  
-How y'all doing tonight? All right. My name's Pete. I'm calling from Woodby Island. I live right on the flight plan of the Air Force base here, the Navy base.
+[00:55:17] Caller 6 (Pete):  
+How y'all doing tonight?
+
+[00:55:18] Art Bell:  
+All right.
+
+[00:55:19] Peter Davenport:  
+We're doing well, sir.
+
+[00:55:19] Caller 6 (Pete):  
+My name's Pete. I'm calling from Whidbey Island. I live right on the flight plan of the Air Force base here, the Navy base.
 
 [00:55:28] Art Bell:  
 Yes.

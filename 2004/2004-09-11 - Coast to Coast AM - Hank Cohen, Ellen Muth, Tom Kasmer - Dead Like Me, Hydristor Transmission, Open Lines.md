@@ -1138,13 +1138,13 @@ Why did I get into radio? All right. If your radio's on in the background, turn 
 Okay.
 
 [01:13:58] Art Bell:  
-Sorry, that's going to have to serve as an answer. I hope it's a satisfactory one to you. But there, you know, now that I go back in my life and I look, I couldn't have done anything else. I have been so wrapped into every single aspect of radio, both the electronic side and the mic side, every side of radio. I've just been immersed in it all my life, and I can't even imagine doing anything else. So it's not like I grew up, you know, and got to a certain age and said, "Well, I think I'll go into radio." It was already decided, you know. It was just already happening. So that's almost impossible to answer the why of it. International line, you're on the air.
+Sorry, that's going to have to serve as an answer. I hope it's a satisfactory one to you. But there, you know, now that I go back in my life and I look, I couldn't have done anything else. I have been so wrapped into every single aspect of radio, both the electronic side and the mic side, every side of radio. I've just been immersed in it all my life, and I can't even imagine doing anything else. So it's not like I grew up, you know, and got to a certain age and said, "Well, I think I'll go into radio." It was already decided, you know. It was just already happening. So that's almost impossible to answer the why of it. International line, you're on the air. Hi.
 
 [01:14:43] Caller 3 (James):  
-Hi.
+Hi. How you doing?
 
 [01:14:44] Art Bell:  
-Hi. How you doing? Pretty well, sir. What is your first name?
+Pretty well, sir. What is your first name?
 
 [01:14:47] Caller 3 (James):  
 James.
@@ -2053,10 +2053,10 @@ What?
 Wasn't that a hundred years ago?
 
 [01:57:00] Art Bell:  
-Ago. Well, no, there's no time warp problem here for me with 9/11. I understand what you're suggesting, but no, it wasn't a hundred years ago. It was just a few years ago, sir. And again, I really am curious how many of the rest of you have seen the coverage that began yesterday, actually even the previous day, of the 9/11 events. And I'm wondering how you reacted to them, seeing them again. You know, mostly in between, we've stopped showing pictures of the planes going into the buildings. But of course, yesterday, for obvious reasons, CNN picked it up again and began doing it, and I reacted very strongly to it, very strongly, strongly enough that I said to myself, and I know my wife did too. You know, I can't watch this again. It kind of puts you back into it again. I understand it's very important, and believe me, I'll never forget September 11. Never ever. But to get yourself back in that emotional state, maybe it's too soon for that kind of thing for some of us. I just don't know. It's an interesting psychological study. West of the Rockies, you're on the air.
+Ago. Well, no, there's no time warp problem here for me with 9/11. I understand what you're suggesting, but no, it wasn't a hundred years ago. It was just a few years ago, sir. And again, I really am curious how many of the rest of you have seen the coverage that began yesterday, actually even the previous day, of the 9/11 events. And I'm wondering how you reacted to them, seeing them again. You know, mostly in between, we've stopped showing pictures of the planes going into the buildings. But of course, yesterday, for obvious reasons, CNN picked it up again and began doing it, and I reacted very strongly to it, very strongly, strongly enough that I said to myself, and I know my wife did too. You know, I can't watch this again. It kind of puts you back into it again. I understand it's very important, and believe me, I'll never forget September 11. Never ever. But to get yourself back in that emotional state, maybe it's too soon for that kind of thing for some of us. I just don't know. It's an interesting psychological study. West of the Rockies, you're on the air. Hi.
 
 [01:58:15] Caller 13 (Greg):  
-Hi. Hi, I'm Greg from Hollywood, California.
+Hi, I'm Greg from Hollywood, California.
 
 [01:58:17] Art Bell:  
 Yes, yes. Hi, Greg.

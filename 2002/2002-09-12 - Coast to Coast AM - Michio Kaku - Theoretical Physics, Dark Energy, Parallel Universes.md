@@ -461,10 +461,16 @@ Well, string theory would tell you where this bubble came from. Okay. Now the ob
 Yes.
 
 [00:57:03] Michio Kaku:  
-Then we may get a life raft, leave our universe, and go to another universe where it's a lot warmer and a lot more comfortable.
+Then we may get a life raft, leave our universe, and go to another universe where it's a lot warmer and a lot more comfortable
 
 [00:57:14] Art Bell:  
-And where you've got some neighbors.
+And where-
+
+[00:57:15] Michio Kaku:  
+Than in our dying universe.
+
+[00:57:16] Art Bell:  
+Where you've got some neighbors.
 
 [00:57:17] Michio Kaku:  
 Well, we have some neighbors, and it's a lot warmer.

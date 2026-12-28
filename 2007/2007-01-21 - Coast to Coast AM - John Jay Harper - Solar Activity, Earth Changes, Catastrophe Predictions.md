@@ -735,7 +735,13 @@ No, I do not, and I certainly believe in educating a public that is more than hu
 And for the record, that was S-H-I-F-T, shift, he said.
 
 [01:44:48] John Jay Harper:  
-P-A-S-T. Yes, and so we are going to see a crisis compounded by panic. I'm afraid, and I want to do what I can to prepare people for what I see is coming, and that's why I took 15 years to write my book. And I want to thank you, Art, for your show in 1999 with Joe Firmage. Joe Firmage gets a big pat on the back. He funded me for a year that really bought the computers, bought me the research documents, and everything that really led to the publication of my book in 2006. And it's because of shows like yours, Art, and I really feel we're having a we're really getting down to it tonight. I mean, we started at a mind to mind kind of level talking about this topic. I feel the heart to heart connection with you certainly, and I know there are millions of people out here tonight that really are wanting answers. They want to prepare for what's coming, and they want community back. They really want to feel connected, not only with nature but with one another. And I think this is such an important dialogue that we're having right now.
+And that was P-A-S-T.
+
+[01:44:50] Art Bell:  
+Yes.
+
+[01:44:50] John Jay Harper:  
+And so we are going to see a crisis compounded by panic. I'm afraid, and I want to do what I can to prepare people for what I see is coming, and that's why I took 15 years to write my book. And I want to thank you, Art, for your show in 1999 with Joe Firmage. Joe Firmage gets a big pat on the back. He funded me for a year that really bought the computers, bought me the research documents, and everything that really led to the publication of my book in 2006. And it's because of shows like yours, Art, and I really feel we're having a we're really getting down to it tonight. I mean, we started at a mind to mind kind of level talking about this topic. I feel the heart to heart connection with you certainly, and I know there are millions of people out here tonight that really are wanting answers. They want to prepare for what's coming, and they want community back. They really want to feel connected, not only with nature but with one another. And I think this is such an important dialogue that we're having right now.
 
 [01:45:57] Art Bell:  
 Well, I think the you know Katrina woke a lot of people up. A lot of people who were comfortably living with the concept that the government would rush in at the first sign of any catastrophic occurrence, whatever it might be, and save their butts. Katrina woke them up, and they watched on a daily basis people trying to survive in the New Orleans area without any help from anybody. Finally, shocked about it, it was a big controversy. But the end result was that I think an awful lot of people out there figured out they're going to have to stand on their own if something comes down.

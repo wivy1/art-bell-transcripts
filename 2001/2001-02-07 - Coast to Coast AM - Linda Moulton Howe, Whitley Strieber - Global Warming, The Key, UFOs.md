@@ -1106,19 +1106,22 @@ Hey, Whitley, I don't suppose you can get a picture of the claw.
 I will have absolutely. I'll have a picture of it. I can't. I don't have one now. No, but in a few days there will be a full study of it up on my website.
 
 [01:56:12] Art Bell:  
-Can't wait. West of the Rockies, you're on the air with Whitley Strieber and Art Bell.
+Can't wait. West of the Rockies, you're on the air with Whitley Strieber and Art Bell. Good morning.
 
-[01:56:19] Caller 8:  
-Good morning. Good morning. Welcome back, Art. We've been praying for you and your family, and...
+[01:56:18] Caller 8:  
+Good morning. Welcome back, Art.
+
+[01:56:21] Art Bell:  
+Thank you.
+
+[01:56:21] Caller 8:  
+We've been praying for you and your family, and I'm glad-
 
 [01:56:24] Art Bell:  
 Well, obviously, prayers work.
 
-[01:56:25] Art Bell:  
-Yeah, they do.
-
-[01:56:27] Caller 8:  
-Whitley, I wanted to ask you a couple questions. First of all, have you ever read any of the books of Kyle Griffith? Because what you're saying, the your visitor told you, sound remarkably like the writings of Kyle Griffith. I'll give you a couple points where that you seem to say he wrote a book, a supposedly channeled book called War in Heaven. And one of the things, of, I don't even know what to call it. But it's basically supposedly the truth about the other world. And one thing he says is souls are natural. They're actually physical objects, but in a higher dimension. They're kind of like they're almost the same as our physical bodies, but they're the extension of those into a higher dimension. Also, he says there are evil entities that capture souls and actually eat the souls. And that relates to the thing I've often heard Art talk about that when you die, don't go towards the light. The light's a trick. The light is what the evil entities put out. Okay. Kind of as bait.
+[01:56:25] Caller 8:  
+Yeah, they do. Whitley, I wanted to ask you a couple questions. First of all, have you ever read any of the books of Kyle Griffith? Because what you're saying, the your visitor told you, sound remarkably like the writings of Kyle Griffith. I'll give you a couple points where that you seem to say he wrote a book, a supposedly channeled book called War in Heaven. And one of the things, of, I don't even know what to call it. But it's basically supposedly the truth about the other world. And one thing he says is souls are natural. They're actually physical objects, but in a higher dimension. They're kind of like they're almost the same as our physical bodies, but they're the extension of those into a higher dimension. Also, he says there are evil entities that capture souls and actually eat the souls. And that relates to the thing I've often heard Art talk about that when you die, don't go towards the light. The light's a trick. The light is what the evil entities put out. Okay. Kind of as bait.
 
 [01:57:45] Art Bell:  
 Wait, don't say that Art said that. That's inaccurate. Art did not say that. Somebody that John Lear is acquainted with said that, and John Lear passed it on, and it's driven me batzoid ever since I heard it. Don't go to the light. Go to the darkness. It's a trick. But don't ever say Art said that because Art didn't. I guess there are some similarities, though, Whitley.

@@ -148,10 +148,10 @@ And we was going through time.
 Yes.
 
 [00:27:45] Caller 1 (Steve):  
-And we would stop occasionally through our trip. And this entity would stop. In what direction? Yes,
+And we would stop occasionally through our trip. And this entity would stop-
 
-[00:27:52] Art Bell:  
-There was a Christmas story about this. Now, what, what did you go forward or reverse in time?
+[00:27:51] Art Bell:  
+In what direction? Yes. Yeah, there was a Christmas story about this. Now, what, what did you go forward or reverse in time?
 
 [00:27:58] Caller 1 (Steve):  
 No, sir, we are going forward.
@@ -1655,10 +1655,7 @@ Yeah, well, maybe there's bones in the air too, you know, or in space. What I'm 
 Yes.
 
 [01:42:43] Art Bell:  
-They're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First-time caller line. You're on. Actually, time travel line. You're on the air.
-
-[01:43:14] Caller 18 (Steve):  
-Hello.
+They're in the catacombs. We know about that. So they're looking for something they haven't told us about, and it's pretty intriguing to imagine what that might be. Do I think it's as casual as any any astronomers' observation of the heavens? No, I think that the Vatican is driven by something specific. Now, I don't claim to know what that is, or even have a hint, but I think there's more to it than meets the eyepiece. First-time caller line. You're on. Actually, time travel line. You're on the air. Hello.
 
 [01:43:15] Caller 18 (Steve):  
 Hi, my name is Steve. I'm from New Jersey.
@@ -1667,13 +1664,13 @@ Hi, my name is Steve. I'm from New Jersey.
 Steve, turn your radio off, please.
 
 [01:43:19] Caller 18 (Steve):  
-Make a part.
+Ah, beg your pardon. Yeah.
 
 [01:43:20] Art Bell:  
-Very important thing to do when you call. We have a time delay here.
+Very important thing to do when you call. We have a time delay here. So-
 
 [01:43:23] Caller 18 (Steve):  
-So sorry about that.
+Sorry about that.
 
 [01:43:24] Art Bell:  
 All right, Steve, are you a time traveler?

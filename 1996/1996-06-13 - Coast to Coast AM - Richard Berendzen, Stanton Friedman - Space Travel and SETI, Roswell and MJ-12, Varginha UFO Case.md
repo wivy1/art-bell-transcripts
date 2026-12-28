@@ -1147,19 +1147,13 @@ Ah, Wisconsin.
 All right.
 
 [01:51:42] Caller 6:  
-Art, you just basically asked my question here, but I was wondering how large this last Japanese comet was. And well, they say what Hale-Bopp is supposed to be the size of a large city. Is it?
-
-[01:51:55] Art Bell:  
-Do
+Art, you just basically asked my question here, but I was wondering how large this last Japanese comet was. And well, they say what Hale-Bopp is supposed to be the size of a large city. Is it? Do you- Is that true?
 
 [01:51:56] Art Bell:  
-Oh, those are both good questions. Yes. How? What about the size of these two?
+Oh, those are both good questions. Yes. How- What about the size of these two, Doctor?
 
 [01:52:00] Richard Berendzen:  
-Well,
-
-[01:52:01] Richard Berendzen:  
-First of all, we have to define what we mean by the size of a comet. A comet has a nucleus, which is this frozen sort of dirty iceberg, and that's what you're referring to, and being typically the order of a few miles in diameter, it's about the size of a good-sized comet. Once the comet starts approaching the sun, though, it begins to defrost and it forms a coma, and that coma becomes substantially larger, and then it forms the long filamentary tail, which of course is the most dramatic part. So far as we can tell, Hale-Bopp is intrinsically a bigger comet than Hyakutake was, and given the amount of activity that it's already showing, this thing could be really quite dramatic. And it's not just a matter of seeing an impressive sight in the sky. Realize you're seeing an old ancestor coming back to visit us. It is the very stuff of which we ourselves are made, and more than half of the cells in our body, after all, is composed of water, and that water, in part, is a comet. So you're drinking a comet. We're made of this stuff, and comets, back in the formative days of the Earth, 4.5 billion years ago, pounded into this planet. We're really quite convinced of that. And some of those comets brought with them organic molecules, and we ourselves are in part are made not only of the water, but probably even of the organic stuff itself.
+Well, first of all, we have to define what we mean by the size of a comet. A comet has a nucleus, which is this frozen sort of dirty iceberg, and that's what you're referring to, and being typically the order of a few miles in diameter, it's about the size of a good-sized comet. Once the comet starts approaching the sun, though, it begins to defrost and it forms a coma, and that coma becomes substantially larger, and then it forms the long filamentary tail, which of course is the most dramatic part. So far as we can tell, Hale-Bopp is intrinsically a bigger comet than Hyakutake was, and given the amount of activity that it's already showing, this thing could be really quite dramatic. And it's not just a matter of seeing an impressive sight in the sky. Realize you're seeing an old ancestor coming back to visit us. It is the very stuff of which we ourselves are made, and more than half of the cells in our body, after all, is composed of water, and that water, in part, is a comet. So you're drinking a comet. We're made of this stuff, and comets, back in the formative days of the Earth, 4.5 billion years ago, pounded into this planet. We're really quite convinced of that. And some of those comets brought with them organic molecules, and we ourselves are in part are made not only of the water, but probably even of the organic stuff itself.
 
 [01:53:21] Art Bell:  
 Doctor, as a comet approaches our sun and this defrosting process begins, is there a possibility that a piece of it will break off? And if so, would that piece maintain roughly the same trajectory as the main comet, or could it assume a different trajectory?

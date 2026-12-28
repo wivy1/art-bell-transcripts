@@ -400,8 +400,11 @@ They both do it.
 [00:28:03] Art Bell:  
 They both do it?
 
+[00:28:04] Teresa Martino:  
+They both do it.
+
 [00:28:05] Art Bell:  
-Both do it. Okay.
+Okay.
 
 [00:28:06] Teresa Martino:  
 Yeah, they're both very, very family orientated.
@@ -2429,22 +2432,34 @@ Over 203 items were taken out by my sources.
 Oh my God!
 
 [02:51:09] Richard C. Hoagland:  
-And provided some of them were provided and one at the tune of about something what? Wait a minute, Larry.
+And provided, some of them were provided, and one-
 
-[02:51:17] Art Bell:  
-Hold it, hold it. Larry, did you say JPL?
+[02:51:12] Larry Hunter:  
+To JPL.
 
-[02:51:21] Art Bell:  
+[02:51:13] Richard C. Hoagland:  
+At the tune of about something, what, ten million dollars?
+
+[02:51:16] Art Bell:  
+Wait a minute, Larry. Hold it, hold it. Larry, did you say JPL?
+
+[02:51:20] Richard C. Hoagland:  
 Yes, he did.
 
-[02:51:22] Larry Hunter:  
-A one of them provided to JPL for 10 million bucks.
+[02:51:22] Art Bell:  
+One of them provided to JPL?
 
-[02:51:27] Richard C. Hoagland:  
-What? This is not small.
+[02:51:24] Larry Hunter:  
+For ten million bucks.
+
+[02:51:26] Art Bell:  
+What?
+
+[02:51:28] Richard C. Hoagland:  
+This is not small, Art.
 
 [02:51:29] Larry Hunter:  
-All right, I was told be careful; these people kill you.
+And I was told, "Be careful. These people will kill you."
 
 [02:51:32] Art Bell:  
 Well, I was asking about that very thing earlier, and you were giving me reassurances.

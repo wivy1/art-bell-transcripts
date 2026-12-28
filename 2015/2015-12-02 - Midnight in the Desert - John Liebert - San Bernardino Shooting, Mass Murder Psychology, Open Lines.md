@@ -587,7 +587,13 @@ In Syria, Bashar al-Assad.
 Yes.
 
 [00:58:55] Art Bell:  
-Yeah. Well, that you agree then? They or I'm sorry, you agree with the U.S. Who wants? Yeah, it's so mixed up. I'm sorry, I'm wrong. It's us. We want him out. The problem. Not just the only problem with that is okay. I want you to address something for me if you really feel that way. If we get rid of Assad, I think it's probably doable. We could do it, but shouldn't we first look next door to Iraq? Because we got rid of that guy, right? And how did that turn out for us?
+Yeah. Well, that you agree then? They or I'm sorry, you agree with the U.S. who wants-
+
+[00:59:02] Caller 7 (Roxanne):  
+No, I don't.
+
+[00:59:03] Art Bell:  
+Yeah, it's so mixed up. I'm sorry, I'm wrong. It's us. We want him out. The problem. Not just the only problem with that is okay. I want you to address something for me if you really feel that way. If we get rid of Assad, I think it's probably doable. We could do it, but shouldn't we first look next door to Iraq? Because we got rid of that guy, right? And how did that turn out for us?
 
 [00:59:33] Caller 7 (Roxanne):  
 Yes, but we didn't have Russia and China on the back door, did we? We didn't have World War Three ready to start, did we? You know, I live next to the missile silos. Yeah, if I see one of them boogers come up, I know it's the end. You know, so I'm not scared, but I'm seeing a lot of people on the internet talking about guns, talking about false flags.

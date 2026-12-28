@@ -400,7 +400,13 @@ I believe, as the Greek fathers and the church fathers taught, that we were crea
 In other words, that the soul was birthed at that moment.
 
 [00:34:49] Caller 3:  
-Yeah. Uh-huh. Yeah, and that's the way God created.
+Yeah.
+
+[00:34:51] Art Bell:  
+Uh-huh.
+
+[00:34:51] Caller 3:  
+Yeah, and that's the way God created.
 
 [00:34:54] Art Bell:  
 Would that be at the moment of conception or the moment of getting slapped on the butt?
@@ -961,7 +967,13 @@ Yeah, that's what I said about Y2K too. Thank goodness. But does that fit in wit
 Well, what may be losing it is the popular interpretations of our times about Nostradamus. But first, let before we get into that, one thing that people got to understand about what I do with prophecy, how I interpret it, is my understanding of prophecy is that it's there to warn us to do the right thing. I mean, there's two kinds of schools for prophets. Some people like to make prophecies just to be right, and that's all it's about for them. I'm not of that school. I'm about heeding these warnings, so that we can so we can avoid these things. We're supposed to make Nostradamus wrong, and I'd like that.
 
 [01:30:57] Art Bell:  
-But see, nobody likes that. It's really weird. Ego doesn't like that. It's like Y2K. People prepared, and they listened to the prophets of doom with regard to Y2K, and then when it did not happen, it's like they were angry.
+But see, nobody likes that. It's really weird.
+
+[01:31:00] John Hogue:  
+I know, that's the ego. The ego doesn't like that.
+
+[01:31:01] Art Bell:  
+It's like Y2K. People prepared, and they listened to the prophets of doom with regard to Y2K, and then when it did not happen, it's like they were angry.
 
 [01:31:13] John Hogue:  
 Well, this is yeah, I know, and I would say to those people, look inside and see what that what's going on there. What's this anti-life number going on there? The thing that I was very happy when these things come and go. I'd like to think that the debate concerning our future, when it becomes so pervasive, might have in some way influenced our FBI and our security systems and everybody in general to be a little more self reliant and prevent disasters. Well, I'm all for prevention. I hate hindsight and successful prophecies. Hate it. I'd love to see everything that's dire in my books never happen. And the way to do that is to look at the warnings and to see what we can do today to make that not happen. I mean, it was a year before all this happened, around August of '98, that I was invited by Unsolved Mysteries to come down to L.A. and tape this show with them, and I decided to do it because what I thought would be good. It had a lot to do with Y2K, even though mine was more specifically about Nostradamus,

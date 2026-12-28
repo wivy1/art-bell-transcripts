@@ -339,10 +339,16 @@ Nor would I. But I appreciate the question, and we'll mull it over. Malaysian fi
 Hello, Art.
 
 [00:37:30] Art Bell:  
-Hello. Oh yes, by all means.
+Hello.
 
-[00:37:34] Caller 5:  
-Okay.
+[00:37:30] Caller 5:  
+Let me turn off my radio.
+
+[00:37:32] Art Bell:  
+Oh yes, by all means.
+
+[00:37:33] Caller 5:  
+Darn thing. Okay.
 
 [00:37:35] Art Bell:  
 All right. Speak up, sir. It's hard to hear you.

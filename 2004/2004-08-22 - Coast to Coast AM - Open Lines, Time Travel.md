@@ -175,7 +175,13 @@ Sure. But so you can correlate that against what you actually observe and say, "
 Right, but you also get the sounds that aren't there.
 
 [00:40:30] Art Bell:  
-Who is it? Ain't it wonderful that we live in a free country still, sort of. Yes. Thank you, sir.
+Who is it? Ain't it wonderful that we live in a free country still-
+
+[00:40:38] Caller 3 (Kurt):  
+Right now, yeah.
+
+[00:40:38] Art Bell:  
+Sort of. Yes. Thank you, sir.
 
 [00:40:41] Caller 3 (Kurt):  
 Thank you, Art.
@@ -2140,10 +2146,13 @@ And you're saying in those areas in which you traveled in, that's where the expe
 Yes, experimentation with special aircraft with magnetic fields and everything else. There's a lot of information misinformation flowing around to keep people out of the areas and that stuff. Believe me, if anybody wants to go out there and even I, you know, think that they can get close.
 
 [02:39:03] Art Bell:  
-They can. And it's a very good. It's a very good. Yeah, I know. It's a very good way to end up either shot or in jail. Most likely in jail. That's the first order. And you just don't try to get close to these areas out in the desert. There are signs that say "deadly force authorized," and they are serious about that. Now, can you imagine that what he just said could be true? Yes. That they're experimenting with Tesla-like devices, perhaps that alter realities, alter time, alter our present circumstance in some manner. Sure, I can imagine that. East of the Rockies, you're on the air.
+They can. And it's a very good. It's a very good. Yeah, I know. It's a very good way to end up either shot or in jail. Most likely in jail. That's the first order. And you just don't try to get close to these areas out in the desert. There are signs that say "deadly force authorized," and they are serious about that. Now, can you imagine that what he just said could be true? Yes. That they're experimenting with Tesla-like devices, perhaps that alter realities, alter time, alter our present circumstance in some manner. Sure, I can imagine that. East of the Rockies, you're on the air. Hi.
 
-[02:39:45] Caller 26 (Linda):  
-Hi. Hello. Yes.
+[02:39:47] Caller 26 (Linda):  
+Hello?
+
+[02:39:47] Art Bell:  
+Hello. Yes.
 
 [02:39:48] Caller 26 (Linda):  
 Oh, hi. All right, this is Linda. I'm calling from Georgia. Can you tell?

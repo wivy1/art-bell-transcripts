@@ -515,7 +515,13 @@ It is.
 Yep. And a good example of that is a material that is made, a stain resistant material that is now, as we speak, being made and manufactured by Eddie Bauer, a subsidiary called Nano-Tex, and it is a stain-resistant material that's being put into clothing and sold and is used as well in upholstery. And what happens is that they've been able to chemically get these little groups of molecules to stand on end in thousands and thousands of tiny little hairs that, when they're all stuffed together on a surface, actually prevent stain material, you know, liquids and things like that, from getting a hold onto a material. And it actually sits on top of the material and then just just brushes off. So it's so small.
 
 [00:51:42] Art Bell:  
-It literally will not allow a stain to take hold. That's hard to contemplate. In other words, you've got a material, whatever it happens to be made out of, but because of the presence of this, a stain won't.
+It literally will not allow a stain to take hold.
+
+[00:51:49] Douglas Mulhall:  
+That's right.
+
+[00:51:49] Art Bell:  
+That's hard to contemplate. In other words, you've got a material, whatever it happens to be made out of, but because of the presence of this, a stain won't.
 
 [00:51:55] Douglas Mulhall:  
 Well, here's a good example. A lot of people have seen it. You've seen a bug standing on water.

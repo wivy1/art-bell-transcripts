@@ -290,7 +290,13 @@ Huh?
 And so nobody said anything. I have to admit that I had I made one of the monumental mistakes of my life, and Bob Lazar will never ever forgive me for this. But it's just my nature. When they asked for the driver's license, I said mine's in the trunk, and so we had to open the trunk with all the Geiger counter and film and everything in there. And anyway, after about an hour of hemming and hawing and not giving him an answer to anything, he said- and I'll remember this officer's name. It's a French name, and he still works up there for Lincoln County. And I see him occasionally from time to time. He said, "Look," said, "I don't know why I've been told to do this, but I've been told to let you guys go. So pack up your stuff and get out of here." So we packed up our stuff and left. And the next morning, Bob got a call from his boss.
 
 [00:41:10] Art Bell:  
-If I can stop you, John, do you think the reason you were let go is because of the Lazar name, right? Yeah, yeah, okay.
+If I can stop you, John, do you think the reason you were let go is because of the Lazar name?
+
+[00:41:16] John Lear:  
+Right.
+
+[00:41:17] Art Bell:  
+Yeah, yeah, okay. And then-
 
 [00:41:19] John Lear:  
 They didn't want anymore, so publicity. So the next morning, Bob gets a call from his boss and says, "Bob, don't go to work. I'm going to pick you up." And he picked him up, drove him up to Indian Springs, which is the center for all security for the test site. And they pulled him out of a car with a gun in his ear, and they said, "Bob, when we gave you this security clearance, it didn't mean you were supposed to tell all your friends about the flying saucers. Do you want to work here or not?" And he was noncommittal. He came home and you know told us about you know what happened, and I said he going back to work, and he said probably not. And I said why. He said the main reason is because the last time I went up, he said when I got on that the only thing I remember is getting on the 737 and getting off. I don't remember what I did up there. And he said I couldn't work under conditions like that.
@@ -530,7 +536,19 @@ This assumes that I really believe they would release it as opposed to killing m
 No, they wouldn't kill you if they were giving you a briefing. They just say here it is.
 
 [01:17:03] Art Bell:  
-No, I mean once I said no, yes or no. Well, I suppose no. Once I said no, then I'd have to be killed, wouldn't I? No, because other people have been killed. That was part of your briefing.
+No, I mean once I said no, yes or no. Well, I suppose no. Once I said no, then I'd have to be killed, wouldn't I?
+
+[01:17:10] John Lear:  
+No.
+
+[01:17:11] Art Bell:  
+Because-
+
+[01:17:11] John Lear:  
+No.
+
+[01:17:11] Art Bell:  
+Because other people have been killed. That was part of your briefing.
 
 [01:17:15] John Lear:  
 Yeah, but they quit that in 1972. Up until 1972, there was 572 people eliminated from the program because they disagreed with the way it was going. But after that, they don't kill them anymore. What they do, I don't know. I have you know suspicions of what they do, but
@@ -1427,10 +1445,7 @@ Yeah, it's been a long. It's been a long road. Thank you very much. I guess some
 Well, thank you very much for those kind comments. I can't believe it. I thought all I was going to get was flak tonight.
 
 [02:34:32] Art Bell:  
-No, no, you never know on these lines. You really, honestly, never know, John. First-time caller line. You're on the air with John Lear.
-
-[02:34:39] Caller 10 (Ronnie):  
-Hi.
+No, no, you never know on these lines. You really, honestly, never know, John. First-time caller line. You're on the air with John Lear. Hi.
 
 [02:34:40] Caller 10 (Ronnie):  
 Yes. Hello. Is this the first-time caller line?

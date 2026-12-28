@@ -434,13 +434,31 @@ Was that a little surprising in view of what we've discussed on this show and wh
 Yes. Well, I said, "Mom, is that you?" And she didn't say anything, and I was like, "Mom, what are you? Why are you wearing that?" And all of a sudden, she left. And I was had earlier.
 
 [00:41:14] Art Bell:  
-Wait a minute. Left in what manner? You mean just up and just kind of walked away?
+Wait a minute. Left in what manner? You mean just up and walk-
+
+[00:41:17] Caller 3:  
+She just kind of, um-
+
+[00:41:18] Art Bell:  
+Walked away?
 
 [00:41:18] Caller 3:  
 Moved down the hall and then disappeared.
 
 [00:41:22] Art Bell:  
-As in, sort of floating down the halls? Yeah. Didn't walk. That sounds right.
+As in, sort of floating down the halls?
+
+[00:41:23] Caller 3:  
+Yeah.
+
+[00:41:24] Art Bell:  
+Yeah, uh-huh.
+
+[00:41:24] Caller 3:  
+Didn't walk.
+
+[00:41:25] Art Bell:  
+That sounds very-
 
 [00:41:26] Caller 3:  
 Didn't walk. She kind of floated away.

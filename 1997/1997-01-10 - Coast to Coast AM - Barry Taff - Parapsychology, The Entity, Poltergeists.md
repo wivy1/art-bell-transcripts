@@ -932,8 +932,14 @@ And they're emitting light in only two directions.
 [01:26:01] Art Bell:  
 Now, let me ask you-
 
-[01:26:03] Barry Taff:  
-Down towards the rug, but not backwards towards the wall.
+[01:26:02] Barry Taff:  
+Towards the camera and down towards the rug,
+
+[01:26:04] Art Bell:  
+Right.
+
+[01:26:04] Barry Taff:  
+But not backwards towards the wall.
 
 [01:26:05] Art Bell:  
 Okay, that's what I wanted to ask you. There is light, obviously, being emitted toward what looks like a rug on the floor. That's what it is? Okay, that light is from those objects?

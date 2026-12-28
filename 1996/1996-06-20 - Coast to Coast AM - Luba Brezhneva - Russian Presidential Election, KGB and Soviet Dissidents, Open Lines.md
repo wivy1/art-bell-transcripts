@@ -1982,19 +1982,34 @@ And where does the buck stop?
 Yeah, but you know, I think talk radio is helping Bill Clinton because all these extremists get on the air and they start saying Clinton is a murderer, Clinton is a dope dealer, Clinton is this, Clinton has done everything from A to Z. Well, I actually not one.
 
 [02:36:17] Art Bell:  
-I agree with that. I well, I agree with that. As a matter of fact, thank you. You know, I think the Larry Nichols crowd is wrong, and I think I've said this many times before. I think that extremism is more harmful than it is helpful. There's plenty of real issues out there right now, and much as Doc may not think that the use of our national investigative agency, the FBI, to for political purposes, not a bother or not a sin. Maybe the American people agree with him, and maybe that's what's depressing me. But I do, on balance, agree that wielding unsubstantiated charges of murder and all the rest of it is not useful, not useful. But my God, look at the issue of these FBI files. That is useful. That's a real meaty issue. It's his administration, whether or not he's directly involved, and I would have some suspicion that he probably knew exactly what was going on. It's his administration, and much as liberals held, certainly Ronald Reagan, to blame for all the sins. My God, I remember the calls we would get. Ronald Reagan is the most corrupt. This, that he's had more officials indicted for this and that. Don't you remember that? That's one thing about having done this show for so many years. I've got a good long memory, like the GOP elephant. I remember all of that. So Bob Dole should be using this and using it now, and that he is not. I'm sorry. Foretells to me, the kind of campaign he's going to run. How many of you remember the Dukakis campaign? Take it on that cheek. Take it on that cheek. Never answer a charge. Never come back. Never get up and attack. And down he went like ten pins in front of a professional bowler. And then the Bush campaign, the second one, same deal, lackluster kind of campaign. Well, that's what I see with Bob Dole. I'm sorry, that's what I see. West of the Rockies, you're on the air. Oh,
+I agree with that. I well, I agree with that. As a matter of fact, thank you. You know, I think the Larry Nichols crowd is wrong, and I think I've said this many times before. I think that extremism is more harmful than it is helpful. There's plenty of real issues out there right now, and much as Doc may not think that the use of our national investigative agency, the FBI, to for political purposes, not a bother or not a sin. Maybe the American people agree with him, and maybe that's what's depressing me. But I do, on balance, agree that wielding unsubstantiated charges of murder and all the rest of it is not useful, not useful. But my God, look at the issue of these FBI files. That is useful. That's a real meaty issue. It's his administration, whether or not he's directly involved, and I would have some suspicion that he probably knew exactly what was going on. It's his administration, and much as liberals held, certainly Ronald Reagan, to blame for all the sins. My God, I remember the calls we would get. Ronald Reagan is the most corrupt. This, that he's had more officials indicted for this and that. Don't you remember that? That's one thing about having done this show for so many years. I've got a good long memory, like the GOP elephant. I remember all of that. So Bob Dole should be using this and using it now, and that he is not. I'm sorry. Foretells to me, the kind of campaign he's going to run. How many of you remember the Dukakis campaign? Take it on that cheek. Take it on that cheek. Never answer a charge. Never come back. Never get up and attack. And down he went like ten pins in front of a professional bowler. And then the Bush campaign, the second one, same deal, lackluster kind of campaign. Well, that's what I see with Bob Dole. I'm sorry, that's what I see. West of the Rockies, you're on the air.
 
 [02:38:40] Caller 30:  
-Art. Oh my God, I followed Doc Democrat.
-
-[02:38:44] Caller 30:  
-Are you there?
+Oh, Art. Oh my God, I followed Doc Democrat. Are you there?
 
 [02:38:46] Art Bell:  
 I'm here. I'm wondering if you regard it as an honor or?
 
 [02:38:49] Caller 30:  
-Oh, I do regard it as an honor because Doc Democrat is so wrong, and also, Art, you are following the wrong line, right here because Bob Dole knows exactly what he's doing. He's playing the high road right now, and then because what is it right now? Today is you know this is June. Yes, it is. When's the election? November. Yes, it is. There are several months to go.
+Oh, I do regard it as an honor because Doc Democrat is so wrong, and also, Art, you are following the wrong line, right here because Bob Dole knows exactly what he's doing. He's playing the high road right now.
+
+[02:39:02] Art Bell:  
+Mm-hmm.
+
+[02:39:03] Caller 30:  
+And then, because what is it right now? Today is, you know, this is June.
+
+[02:39:07] Art Bell:  
+Yes, it is.
+
+[02:39:08] Caller 30:  
+When's the election? November.
+
+[02:39:10] Art Bell:  
+Yes, it is.
+
+[02:39:11] Caller 30:  
+There are several months to go.
 
 [02:39:12] Art Bell:  
 Yes, there are.

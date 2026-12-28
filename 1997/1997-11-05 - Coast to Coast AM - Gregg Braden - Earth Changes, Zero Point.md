@@ -1106,13 +1106,19 @@ It is.
 You know, there's almost, and maybe you found this. I have not read your book, and maybe you found this with the people you were working with. There, almost universally, there seems to be a sense within people that time is speeding up. Have you found that in your?
 
 [01:39:40] Art Bell:  
-I've I found that. You see, every people aren't going to believe this, Gregg, but Gregg has not been a listener to the show. He might have heard a couple of tapes in the past or something. Is that right?
+I've I found that. You see, every people aren't going to believe this, Gregg, but Gregg has not been a listener to the show. He might have heard a couple of tapes in the past or something.
+
+[01:39:51] Gregg Braden:  
+That's what I've heard.
+
+[01:39:52] Art Bell:  
+Is that right?
 
 [01:39:52] Gregg Braden:  
 Yes.
 
-[01:39:54] Art Bell:  
-I've been hardly talking about anything else. Yes, that is the centerpiece of my book. That in every and now I'm a talk host, Gregg. I've been doing this program for 14 years, and it comes down to this: in every single aspect of human endeavor, political, economic, social behavior, the weather, the environment, the ecology of the earth, and I could go on and list a million different things that events are accelerating at an exponential rate, things are going faster and faster and faster. You can say, if you wish, time is moving faster, but events are quickening.
+[01:39:53] Art Bell:  
+Uh-huh. I've been hardly talking about anything else. Yes, that is the centerpiece of my book. That in every and now I'm a talk host, Gregg. I've been doing this program for 14 years, and it comes down to this: in every single aspect of human endeavor, political, economic, social behavior, the weather, the environment, the ecology of the earth, and I could go on and list a million different things that events are accelerating at an exponential rate, things are going faster and faster and faster. You can say, if you wish, time is moving faster, but events are quickening.
 
 [01:40:39] Gregg Braden:  
 Yes.

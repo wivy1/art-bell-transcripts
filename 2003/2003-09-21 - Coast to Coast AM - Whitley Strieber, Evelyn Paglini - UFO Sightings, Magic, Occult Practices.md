@@ -2057,7 +2057,7 @@ We'll see. My home is very active. Like I see the fairies. I get like I'll come 
 Do you have any negativity there also?
 
 [02:20:39] Caller 5 (Tammy):  
-No, see, my home is very positive. But
+No, see, my home is very positive, but my work is very negative.
 
 [02:20:41] Evelyn Paglini:  
 All right, then it's only you.
@@ -2311,7 +2311,10 @@ Did you say west of the Rockies?
 That's you, yes.
 
 [02:34:01] Caller 8 (Michael):  
-Oh yeah, hi. Hi.
+Oh yeah, hi.
+
+[02:34:02] Art Bell:  
+Hi.
 
 [02:34:02] Caller 8 (Michael):  
 This is Michael. I'm in Arizona.
@@ -2326,13 +2329,37 @@ I say this tongue in cheek all the time. I'm a recovering Catholic and a born ag
 Doors, yes.
 
 [02:34:40] Caller 8 (Michael):  
-And there was a specific case, and I hope the gal that asked-I believe it was a gal that asked this question-when she was young, they dabbled with the Ouija board. I hope that, Evelyn, that you can give her the answer she needs, an idea what she can do. Anyway, dabbled with the Ouija board, led an influence into the house or into their home or into their lives. Everything started going wrong. She's been having to deal with this for years. What when the mother found when they realized that there was a problem and that it came from the Ouija board, the mother simply tore up the board and threw it away. Right, it's understood, I believe, that one should burn the board.
+And there was a specific case, and I hope the gal that asked-I believe it was a gal that asked this question-when she was young, they dabbled with the Ouija board. I hope that, Evelyn, that you can give her the answer she needs, an idea what she can do. Anyway, dabbled with the Ouija board, led an influence into the house or into their home or into their lives. Everything started going wrong. She's been having to deal with this for years. What when the mother found when they realized that there was a problem and that it came from the Ouija board, the mother simply tore up the board and threw it away.
+
+[02:35:20] Evelyn Paglini:  
+Wrong.
+
+[02:35:21] Caller 8 (Michael):  
+It's understood, I believe, that one should burn the board.
 
 [02:35:24] Evelyn Paglini:  
 Absolutely.
 
 [02:35:25] Caller 8 (Michael):  
-Okay. Well, they didn't do that. The board is long gone. All right. The question is, how do you? Right. Evidently, the door is still open. How do you close the door? What would be a good thing for her to do?
+Okay. Well, they didn't do that. The board is long gone.
+
+[02:35:28] Art Bell:  
+All right.
+
+[02:35:28] Caller 8 (Michael):  
+The question is, how do you...
+
+[02:35:30] Art Bell:  
+Right.
+
+[02:35:30] Caller 8 (Michael):  
+Evidently, the door is still open.
+
+[02:35:32] Art Bell:  
+How do you...
+
+[02:35:33] Caller 8 (Michael):  
+How do you close the door? What would be a good thing for her to do?
 
 [02:35:36] Art Bell:  
 All right. All right. Very good. The Ouija board. Yes, indeed, that opens doors. And Evelyn, could something come through in an experience like that that would then be with you, unless you did something about it for the rest of your life?

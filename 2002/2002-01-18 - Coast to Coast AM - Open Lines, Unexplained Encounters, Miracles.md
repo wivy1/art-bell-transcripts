@@ -31,16 +31,13 @@ How are you tonight?
 I am spiffy.
 
 [00:28:29] Caller 1 (Dean):  
-Excellent.
-
-[00:28:30] Caller 1 (Dean):  
-You mentioned the miracle.
+Excellent. You'd mentioned the miracle.
 
 [00:28:31] Art Bell:  
-That's a tough.
+Oh.
 
-[00:28:32] Caller 1 (Dean):  
-That's a tough one, sir.
+[00:28:31] Caller 1 (Dean):  
+That's a tough one, sir. It's like-
 
 [00:28:33] Art Bell:  
 If you had you know one miracle, only one, now you could make it for yourself. You could make it for the world. Well, it's a miracle. It could be anything. Yes, sir. What would you go for?

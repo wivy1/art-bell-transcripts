@@ -1402,7 +1402,13 @@ You're talking into the phone, not the speaker. You don't have it on speakerphon
 Ah, no, I don't believe I do. Let me check.
 
 [01:24:46] Art Bell:  
-Yeah, check that out because that could be what's going on here. Never, never, never call us on a speakerphone. Make sure it's just set up like a regular phone. Well, I'm afraid he's pushed the wrong button and gone away. Oh, there you.
+Yeah, check that out because that could be what's going on here. Never, never, never call us on a speakerphone. Make sure it's just set up like a regular phone. Well, I'm afraid he's pushed the wrong button and gone away.
+
+[01:25:06] Caller 15:  
+Yeah, I-
+
+[01:25:07] Art Bell:  
+Oh, there you are.
 
 [01:25:09] Caller 15:  
 I'm not on speaker, so I guess it's just cutting out the way it is.

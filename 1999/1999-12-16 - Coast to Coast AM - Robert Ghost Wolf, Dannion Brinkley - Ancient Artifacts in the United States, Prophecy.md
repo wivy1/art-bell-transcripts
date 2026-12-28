@@ -1231,11 +1231,8 @@ Figuring that you're a thief.
 [01:14:14] Robert Ghost Wolf:  
 That I took this stuff from Egypt.
 
-[01:14:15] Robert Ghost Wolf:  
-Yeah, yeah.
-
-[01:14:17] Art Bell:  
-The only problem is it's not just from Egypt, but there's some ob some of this obviously is Egyptian. I mean, there's no question about it. Period.
+[01:14:15] Art Bell:  
+Yeah. Yeah, the only problem is it's not just from Egypt, but there's some ob some of this obviously is Egyptian. I mean, there's no question about it. Period.
 
 [01:14:25] Robert Ghost Wolf:  
 Oh, absolutely, and it's absolutely from the era of Ptolemy, which would be the whole line that came from Cleopatra and came when the Greek influence came in.

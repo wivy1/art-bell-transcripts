@@ -278,13 +278,25 @@ Number thirteen, killer whale killed by trainer. Now I have got a question mark 
 By the way, a lot of people Fast Blasting me, like this man from Portland, Oregon. This is Art. Welcome back. Good luck on quitting smoking. One positive thing in stopping smoking is your chances of supergluing your lip a lot lower. Others saying, Hey, Art, they say the drug Chantix makes you have bizarre and sometimes frightening dreams. Would be interested in your comments. That's from Santa Fe. Yes, one of those side effects of Chantix is clearly dreaming a lot, and I like a little slice of death when I go to sleep, and that's why I started Chantix and then stopped, because oh my God, I started dreaming like crazy. Well, that put me off for a few months, and I went back a second time to Chantix and said the hell with it. I want to quit smoking. It really does work. I'll put up with the dreams, and frankly, the dreams have not been bad. For the most part, they've been pretty good dreams. Not very many bad dreams at all, but a lot of them. So that is one side effect, and but one. There are a couple. So dreaming, yes, you'll have dreams. If you enjoy dreams, you're going to love Chantix because it'll just it'll cause you to just dream like crazy. So again, it's a thing though that you cannot just go and buy. You've got to get a doctor's prescription for Chantix. All right, let's go wildcard line one and say you're on the air.
 
 [00:25:56] Caller 6 (Yvonne):  
-Hi, Art. Hi. This is Yvonne from New York.
+Hi, Art.
+
+[00:25:58] Art Bell:  
+Hi.
+
+[00:25:58] Caller 6 (Yvonne):  
+This is Yvonne from New York.
 
 [00:26:00] Art Bell:  
 Hello, Yvonne.
 
 [00:26:01] Caller 6 (Yvonne):  
-I reached into my psychic center and I predict that in a major metropolitan area, possibly New York, there will be at least one helicopter crash into a building. It won't be a residential building. It'll either be a medical facility or business with
+I reached into my psychic center and-
+
+[00:26:04] Art Bell:  
+Thank you.
+
+[00:26:05] Caller 6 (Yvonne):  
+I predict that in a major metropolitan area, possibly New York, there will be at least one helicopter crash into a building. It won't be a residential building. It'll either be a medical facility or business with
 
 [00:26:24] Art Bell:  
 I see.

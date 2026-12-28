@@ -655,16 +655,34 @@ Of course, you were already feeling so rotten.
 Right. That's right. And so, I had to change very rapidly. But I was not a smoker. I was not a drinker. I abused my body in other ways by not sleeping and working all day and all night and things like that, but I didn't have all those other kinds of toxins in my body.
 
 [00:51:51] Art Bell:  
-All right, east of the Rockies, you're on the air with Doctor Day. Hello, how you doing? Okay, where are you?
+All right, east of the Rockies, you're on the air with Doctor Day. Hello.
+
+[00:51:54] Caller 5:  
+How you doing?
+
+[00:51:55] Art Bell:  
+Okay, where are you?
 
 [00:51:56] Caller 5:  
-I'm from Bloomington, Indiana.
+Calling from Bloomington, Indiana.
 
 [00:51:57] Art Bell:  
 Yes, sir.
 
 [00:51:58] Caller 5:  
-Doctor Day, I just wanted to call in and let you know I'm going through chemotherapy right now. I actually have Hodgkin's disease. I'm 23 years old and I've been vegan for four years. So I mean I haven't had meat or dairy for you know at least four years, and this just came up all of a sudden. I woke up one morning, I had a lump under the lump, known and above my clavicle. When I did the doctor had it checked out, turned out within the by the end of the week I found out that I did have a cancer. So basically, I'd read up to up till this point. I've read a lot of books about you know Diet for a New America by Doctor John- Neal Barnard and things like that.
+Doctor Day, I just wanted to call in and let you know I'm going through chemotherapy right now. I actually have Hodgkin's disease. I'm 23 years old and I've been vegan for four years. So I mean I haven't had meat or dairy for you know at least four years, and this just came up all of a sudden. I woke up one morning, I had a lump under the lymph node and above my clavicle. I went into the doctor, had it checked out, turned out within the by the end of the week I found out that I did have a cancer.
+
+[00:52:24] Lorraine Day:  
+Mm-hmm.
+
+[00:52:25] Caller 5:  
+So basically, I'd read up to up till this point. I've read a lot of books about you know Diet for a New America by Doctor John- Neal Barnard-
+
+[00:52:35] Lorraine Day:  
+Mm-hmm.
+
+[00:52:35] Caller 5:  
+And things like that.
 
 [00:52:36] Lorraine Day:  
 It's not just diet.

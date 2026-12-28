@@ -2234,7 +2234,25 @@ Well. So look, look. Somebody once sent out a false article about you, about me,
 But did this persist for months?
 
 [01:32:47] Art Bell:  
-Oh God, Richard, this thing has been going around for years now. What do you mean months? No, no. When I say it went around for years, it was a one-time shot. Oh, do you mean did the originate original? No, it was sent once and then.
+Oh God, Richard-
+
+[01:32:47] Richard C. Hoagland:  
+Every time-
+
+[01:32:48] Art Bell:  
+This thing has been going around for years now. What do you mean months?
+
+[01:32:51] Richard C. Hoagland:  
+No, no, no. When I say it went around for years, it was a one-time shot-
+
+[01:32:53] Art Bell:  
+Oh, do you mean did the originate- original-
+
+[01:32:55] Richard C. Hoagland:  
+The originator-
+
+[01:32:56] Art Bell:  
+No, it was sent once and then-
 
 [01:32:57] Richard C. Hoagland:  
 Yeah, exactly. Well, this is very different because every time this person logs on from ASU, our people can track the ISP codes. We know exactly almost which phone he's logging on from there at the university. Let me read you the email from Dr. Christensen that was sent to us a couple of days ago.

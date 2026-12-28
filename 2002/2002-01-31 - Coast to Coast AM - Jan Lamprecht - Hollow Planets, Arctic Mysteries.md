@@ -437,16 +437,25 @@ What I was looking at was, as I said here at the beginning, I was open to the id
 Yeah. Yeah.
 
 [00:47:24] Jan Lamprecht:  
-And so, one of the things, one of the reasons why I tackled this problem originally, was because I began to wonder if all this weirdness that we love so much, with UFOs and God knows all these different things, okay, I wondered if a lot of these things had a common origin, and I began, and that also added to this thinking of the Hollow Earth. I wondered if the weirdness wasn't so much out there as under here, and I began thinking of subterranean things and that sort of thing, and I even wondered, for example, take for example UFOs. People say, "well, if we're being visited by aliens, why doesn't the government just tell us?" And I used to wonder to myself, could it be that if you knew the truth, the truth would be so freaky that you would understand why they're covering it up to begin with? And I wondered, for example, you know, could be, could it be that UFOs actually come from the Earth, as bizarre as that sounds? You imagine?
+And so, one of the things, one of the reasons why I tackled this problem originally, was because I began to wonder if all this weirdness that we love so much, with UFOs and God knows all these different things, okay, I wondered if a lot of these things had a common origin, and I began, and that also added to this thinking of the Hollow Earth. I wondered if the weirdness wasn't so much out there as under here, and I began thinking of subterranean things and that sort of thing, and I even wondered, for example, take for example UFOs. People say, "well, if we're being visited by aliens, why doesn't the government just tell us?" And I used to wonder to myself, could it be that if you knew the truth, the truth would be so freaky that you would understand why they're covering it up to begin with? And I wondered, for example, you know, could be, could it be that UFOs actually come from the Earth, as bizarre as that sounds? You know, imagine-
 
-[00:48:27] Art Bell:  
-Not that bizarre. Imagine. No, no, no, no, no, not that bizarre. I hear that all the time on a program like this program. My question to you is, I mean, it's not even a question. Well, yeah, it's a question. You are trying to raise money to go to the Arctic. Now you wouldn't be trying to raise money to go there unless you thought there was something there.
+[00:48:26] Art Bell:  
+Not that bizarre.
+
+[00:48:26] Jan Lamprecht:  
+Imagine. Imagine.
+
+[00:48:28] Art Bell:  
+No, no, no, no, no, not that bizarre. I hear that all the time on a program like this program. My question to you is, I mean, it's not even a question. Well, yeah, it's a question. You are trying to raise money to go to the Arctic. Now you wouldn't be trying to raise money to go there unless you thought-
+
+[00:48:45] Jan Lamprecht:  
+There was something there.
 
 [00:48:46] Art Bell:  
 That's right. Isn't that right?
 
-[00:48:48] Jan Lamprecht:  
-That's exactly. So what I began to think about in a nutshell was that this polar hole idea of 2,000 miles across and all that sort of thing-that's nonsense. And I looked at every single photograph that anybody ever produced, and I've got them all reproduced in my book. I've got a beautiful collection of quote hollow Earth photographs. And the truth of the matter is, not one of them represents a hole. There is no hole. You can look on maps, you can look in photographs, you can look anywhere. There is no evidence whatsoever of a polar hole. But being open-minded to the possibility that things can be hidden deliberately from you, I began to investigate the possibility that maybe. Take for example cartography. If you go and get yourself any decent map, you will see on the bottom of it says, you know, maybe it's from the National Ocean Service or whatever. But then in the bottom it will say prepared by the prepared by a military department. I can't remember the exact name. It's something about a mapping department of the United States military.
+[00:48:47] Jan Lamprecht:  
+Right. That's exactly. So what I began to think about in a nutshell was that this polar hole idea of 2,000 miles across and all that sort of thing-that's nonsense. And I looked at every single photograph that anybody ever produced, and I've got them all reproduced in my book. I've got a beautiful collection of quote hollow Earth photographs. And the truth of the matter is, not one of them represents a hole. There is no hole. You can look on maps, you can look in photographs, you can look anywhere. There is no evidence whatsoever of a polar hole. But being open-minded to the possibility that things can be hidden deliberately from you, I began to investigate the possibility that maybe. Take for example cartography. If you go and get yourself any decent map, you will see on the bottom of it says, you know, maybe it's from the National Ocean Service or whatever. But then in the bottom it will say prepared by the prepared by a military department. I can't remember the exact name. It's something about a mapping department of the United States military.
 
 [00:49:56] Art Bell:  
 Yes.

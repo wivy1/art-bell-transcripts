@@ -195,10 +195,10 @@ Huh. Fascinating. We'll be right back.
 This is CBC.
 
 [00:28:24] Art Bell:  
-Good morning, everybody. Al Bielek in Phoenix is with us again. Al, that's just a little break for other stations to join the net.
+Good morning, everybody. Al Bielek in Phoenix is with us again. Al, that's just a little break for other stations to join the net. All right, Al.
 
-[00:28:31] Al Bielek:  
-All right, Al. That's a little side issue, but that comes into play when one considers the final results of the test on the Eldridge. But let's go back to the basic story here. Tesla was concerned because he knew with the amount of power that was involved that there would be serious problems with Navy personnel. He went to the Navy and asked for an extension of time. He says he was certain he could solve the problem, but he needed more time. And of course, he received the usual answer at that time: "There's a war on. You've got a test date and need it." So he had the choice of going ahead and hoping for the best, or, as he did choose, sabotage the test, detune the equipment so nothing happened and nobody was hurt. And of course he at that point.
+[00:28:33] Al Bielek:  
+That's a little side issue, but that comes into play when one considers the final results of the test on the Eldridge. But let's go back to the basic story here. Tesla was concerned because he knew with the amount of power that was involved that there would be serious problems with Navy personnel. He went to the Navy and asked for an extension of time. He says he was certain he could solve the problem, but he needed more time. And of course, he received the usual answer at that time: "There's a war on. You've got a test date and need it." So he had the choice of going ahead and hoping for the best, or, as he did choose, sabotage the test, detune the equipment so nothing happened and nobody was hurt. And of course he at that point.
 
 [00:29:17] Art Bell:  
 That was the first test, Alan, on the big ship.

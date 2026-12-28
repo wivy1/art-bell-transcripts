@@ -1385,13 +1385,31 @@ You kind of mentally write yourself off.
 Yeah. You'll find that it works a hell of a lot better than trying to get back to your nice, safe wife and kids and home and white picket fence and all that crap.
 
 [01:23:36] Art Bell:  
-You couldn't do it, and with do you have that all that crap? No. No picket fence, no wife, no family. To speak of.
+You couldn't do it, in the- with the- Do you have that, all that crap?
+
+[01:23:41] Gabriel:  
+No.
+
+[01:23:42] Art Bell:  
+No picket fence, no wife, no family to speak of?
 
 [01:23:48] Gabriel:  
 No.
 
-[01:23:48] Art Bell:  
-Direct family. I'm talking about you know like parents are dead. Parents are dead. Girlfriends? What about girlfriends?
+[01:23:49] Art Bell:  
+Direct family, I'm talking about, you know, like a wife.
+
+[01:23:51] Gabriel:  
+Parents are dead.
+
+[01:23:53] Art Bell:  
+Parents are dead.
+
+[01:23:55] Gabriel:  
+Mm-hmm.
+
+[01:23:55] Art Bell:  
+Girlfriends? What about girlfriends?
 
 [01:23:57] Gabriel:  
 There aren't too many of them that want to be around a guy that would rather clean his AR-15 and go out to dinner with him. I spend a very, very good portion of my time indoors. I train consistently. I read. I don't spend a whole lot of time socializing.
@@ -1403,10 +1421,16 @@ You got to figure at any moment and or all the time your life is in danger.
 It's funny that you mentioned that. I just had the unwary feeling that somebody was going to come through the door in the next couple of moments while I was on hold, and then you'd be dead air going back and say, "Where did he go?"
 
 [01:24:37] Art Bell:  
-Yeah. Well, you know, in view of what just happened to you, it's something you can't rule out, and so an obvious question you know, are you sitting there with it? You say when you're in this country, you're not armed. Aren't you sitting there with you? No, I'm not sitting there with a gun. You're crazy.
+Yeah. Well, you know, in view of what just happened to you, it's something you can't rule out, and so an obvious question you know, are you sitting there with a- You say when you're in this country, you're not armed. Aren't you sitting there with-
+
+[01:24:51] Gabriel:  
+No, I'm armed when I'm in this country.
+
+[01:24:51] Art Bell:  
+If you're not sitting there with a gun, you're crazy.
 
 [01:24:52] Gabriel:  
-It's you. You misdirected my words.
+No, it's- You misdirected my words. I-
 
 [01:24:55] Art Bell:  
 All right, you are sitting there with a gun, at least.
@@ -2132,10 +2156,10 @@ Yes, sir.
 I've done a lot of international travel. I've been around the world several times, so I've been through customs and immigration of you know about every country you can think of, including the roughest. You know, the communist Chinese, for example.
 
 [01:59:37] Gabriel:  
-I love the Chinese.
+I love the Chinese. I think they're great people.
 
-[01:59:38] Art Bell:  
-I think you love the Chinese. All right. Well, anyway, they've got some pretty tough customers over there. They look at you really carefully, and here's my point.
+[01:59:39] Art Bell:  
+You love the Chinese. All right. Well, anyway, they've got some pretty tough customers over there. They look at you really carefully, and here's my point.
 
 [01:59:48] Gabriel:  
 Yes.

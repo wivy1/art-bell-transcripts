@@ -2446,7 +2446,13 @@ Hi, Jo.
 Hi. I'm just so glad you called me. I can't believe it.
 
 [02:37:52] Art Bell:  
-Well, I'm doing that selectively. Doing that, looking at stories, and if they seem interesting, I'm calling a few people.
+Well, I'm doing that-
+
+[02:37:53] Caller 24 (Jo):  
+I love your show.
+
+[02:37:54] Art Bell:  
+Selectively doing that, looking at stories, and if they seem interesting, I'm calling a few people.
 
 [02:37:59] Caller 24 (Jo):  
 Well, this is so great. First of all, I guess to start the whole thing, I've been living in a- It's my dream home, and it was a home in Frewsburg, New York, which probably no one's ever heard of before because it's kind of like a Mayberry, and very small town, but beautiful community. And but it's been known to be haunted because it was built in 1840, and it's a part of the Underground Railroad, so it has the tunnels and the false fireplace.

@@ -1725,6 +1725,9 @@ Yeah, it's done so well. Yeah, yeah. I guess that's it. First-time caller line, 
 [01:49:39] Caller 2 (Ryan):  
 Hey, how's it going, Art?
 
+[01:49:40] Art Bell:  
+All right.
+
 [01:49:40] Caller 2 (Ryan):  
 This is Ryan in Tampa.
 
@@ -1738,7 +1741,13 @@ First of all, I'd like to just say you know everybody's welcoming you back. I've
 Thank you.
 
 [01:49:53] Caller 2 (Ryan):  
-But anyway, my question, actually, my question is, what does he think of Extra and Inside Edition, I guess, that are the tabloid television now? And my question also is, is why does it seem like when you're watching one, you flip over to the other one, and they almost have the exact same two stories, which I find, are they using the same writers, or are they buying the same story from somebody else? I mean, sometimes you just flip over and you're like, I just saw this story half hour ago.
+But anyway, my question, actually, my question is, what does he think of Extra and Inside Edition, I guess, that are the tabloid television now? And my question also is, is why does it seem like when you're watching one, you flip over to the other one, and they almost have the exact same two stories, which I find, are they using the same writers, or are they buying the same story from somebody else? I mean, sometimes you just flip over and you're like, I just saw this story-
+
+[01:50:21] Art Bell:  
+Yeah, that's a very good point.
+
+[01:50:21] Caller 2 (Ryan):  
+A half hour ago.
 
 [01:50:22] Art Bell:  
 Yeah, very good point. And he should be qualified to answer that, Burt.

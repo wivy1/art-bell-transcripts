@@ -242,7 +242,13 @@ Now this is a magnet with just one pole to it.
 That's right, just one north pole or one south pole, and you cannot get it by cracking a magnet in half.
 
 [00:29:17] Art Bell:  
-No, no, no, no. Right, right. And you say they might have photographed one. Yeah. How? Where? What? What did they find? Where did they find it?
+No, no, no, no.
+
+[00:29:17] Michio Kaku:  
+Two baby magnets if you do that.
+
+[00:29:18] Art Bell:  
+Right, right. And you say they might have photographed one. Yeah. How? Where? What? What did they find? Where did they find it?
 
 [00:29:26] Michio Kaku:  
 They had a track of a particle that went right through one of their emulsion films. A beautiful tracking. I've seen it, and it had had the characteristics of a one north pole. Just one north pole. However, no one has seen one since, and therefore that one photograph simply stands there in the archives of science. It was done by a reputable experimental physicist at Stanford University, who's still there, by the way. And well, we physicists believe though that there should be remnants of the early universe monopoles that are perhaps in the oceans, on the land, that we simply haven't picked up yet. And if we have a monopole like this, instead of spinning in the Earth's magnetic field, it'll glide. And if you can control the intensity of a north and a south, you could tack like a sailboat in the magnetic field of the galaxy, in the magnetic field of the Earth.
@@ -1722,6 +1728,9 @@ Well, at least that would quiet the debate. That is the speed with which it woul
 
 [03:10:26] Michio Kaku:  
 That's right.
+
+[03:10:28] Caller 8 (Jerry):  
+Hi, Art.
 
 [03:10:28] Art Bell:  
 West of the Rockies, you're on the air with Dr. Kaku. Hi, where are you, please? Hello. Yes, hello.

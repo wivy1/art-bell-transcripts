@@ -143,7 +143,13 @@ I'll hold that email. We're at the bottom of the hour. That's a good place to ha
 Once again, we have the R.J. Reynolds Tobacco Company in some markets taking out an ad in newspapers, in which they state, "If aliens are smart enough to travel through space, why do they keep abducting the dumbest people on Earth?" End quote. Peter Gersten is here talking with us about this. He is our nation's only real full-time UFO attorney, maybe the only one. Period, as far as I know. Peter, you say you heard from the man, Bob Bigelow, Robert Bigelow.
 
 [00:19:19] Peter Gersten:  
-I did. He issued a statement initially that made the mailing lists, and I responded to that statement, and in reply he stated in his email that I should ask them for an apology on behalf of all abductees everywhere and that they should acknowledge that they have no idea about anything related to UFO, alien abductions and whatever and possibly they might be open to funding research on the topic. Could you imagine that? No, I really funds alien abduction research.
+I did. He issued a statement initially that made the mailing lists, and I responded to that statement, and in reply he stated in his email that I should ask them for an apology on behalf of all abductees everywhere and that they should acknowledge that they have no idea about anything related to UFO, alien abductions and whatever and possibly they might be open to funding research on the topic. Could you imagine that? Winston cigarettes-
+
+[00:20:02] Art Bell:  
+No, I really-
+
+[00:20:03] Peter Gersten:  
+Funds alien abduction research.
 
 [00:20:06] Art Bell:  
 Well, this is so curious. So, so Bob wasn't so happy about this either.

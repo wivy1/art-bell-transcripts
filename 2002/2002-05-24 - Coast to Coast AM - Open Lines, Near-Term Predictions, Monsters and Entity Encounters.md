@@ -925,13 +925,13 @@ Yeah, see, I'm in northern Texas, so.
 Oh, I see.
 
 [01:05:53] Caller 9:  
-So it comes straight across us too. Yeah.
+So it comes straight across us too.
 
-[01:05:56] Art Bell:  
-All right, sir. Well, that's.
+[01:05:55] Art Bell:  
+Yeah. All right, sir. Well, that's a hell of a prediction.
 
-[01:05:59] Caller 9:  
-I do have a question for you, though.
+[01:05:58] Caller 9:  
+I do have, do have a question for you, though.
 
 [01:06:01] Art Bell:  
 Yes.

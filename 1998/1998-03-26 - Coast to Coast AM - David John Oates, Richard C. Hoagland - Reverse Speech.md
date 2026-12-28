@@ -743,34 +743,46 @@ Ken, your reversals finally did come through clear. I don't know what you did to
 Okay,
 
 [00:32:58] David John Oates:  
-One more before you go. Yes, would you be interested in starting up a local chapter of DORSA in Las Vegas? What DORSA is is the David Oates Reverse Speech Alliance. It's a series of chat clubs set up across the United States. It's been in formation for about a month now, and it's a group of researchers just like yourself who are getting together to look at all this stuff and to answer all these questions. And if you want to, there's a phone number I can give you to call for the local DORSA chapter. Well, actually, the national co coordinator is a chap called B.J. Bruchok, B-R-U-C-H-O-K, and you can call him at area code 360-766-296. That's 360-876-6296. And see, what I want to see happen is there's so many people like you who are really enthused and really excited about this. And currently, all our efforts are fragmented. You're doing your thing, I'm doing my thing, Joe Blow's doing his. If we can all come together under one national organization, DORSA, and let's pool our research results and resolve these questions. I mean, this is a very new field. Obviously, there is something there. After all my work, it's for 15 years. There's very strong and definitive evidence that this exists, but it's such a new field. All right, Ken. So much research left to be done.
+One more before you go. Yes, would you be interested in starting up a local chapter of DORSA in Las Vegas? What DORSA is is the David Oates Reverse Speech Alliance. It's a series of chat clubs set up across the United States. It's been in formation for about a month now, and it's a group of researchers just like yourself who are getting together to look at all this stuff and to answer all these questions. And if you want to, there's a phone number I can give you to call for the local DORSA chapter. Well, actually, the national co coordinator is a chap called B.J. Bruchok, B-R-U-C-H-O-K, and you can call him at area code 360-766-296. That's 360-876-6296. And see, what I want to see happen is there's so many people like you who are really enthused and really excited about this. And currently, all our efforts are fragmented. You're doing your thing, I'm doing my thing, Joe Blow's doing his. If we can all come together under one national organization, DORSA, and let's pool our research results and resolve these questions. I mean, this is a very new field. Obviously, there is something there. After all my work, it's for 15 years. There's very strong and definitive evidence that this exists, but it's such a new field.
+
+[00:34:32] Art Bell:  
+All right, Ken.
+
+[00:34:32] David John Oates:  
+So much research left to be done.
 
 [00:34:34] Art Bell:  
-All right, we're woefully short on time.
+All right.
+
+[00:34:34] Caller 1 (Ken):  
+Art?
+
+[00:34:34] Art Bell:  
+We're woefully short on time.
 
 [00:34:35] Caller 1 (Ken):  
-We got Woodlark reversal.
+Art? I got one last reversal.
 
 [00:34:37] Art Bell:  
-Yes,
+Yes.
 
 [00:34:37] Caller 1 (Ken):  
-This is the one that I believe. We're this. This right here is just do it, Ken. Okay, here we go. Listen, lots of safe areas in this world that they could begin moving the population to now, Art.
+This is the one that I believe. We're- This right here is-
 
-[00:34:53] David John Oates:  
-What he actually said is
+[00:34:43] Art Bell:  
+Just do it, Ken.
 
-[00:34:56] Caller 1 (Ken):  
-They're all lies because they shield it up in no room,
+[00:34:43] Caller 1 (Ken):  
+Okay, here we go. Listen.
 
-[00:35:01] David John Oates:  
-Room or womb, and they milk it. And here we go. Okay.
+[00:34:45] Unknown Speaker 1 (recording):  
+Lots of safe areas in this world that they could begin moving the population to now, Art.
 
-[00:35:08] Caller 1 (Ken):  
-Okay, that that was.
+[00:34:54] Caller 1 (Ken):  
+What he actually said is, "They're all lies because they shield it up in their room," room or womb, "and they milk it." And here we go. Okay.
 
 [00:35:15] Art Bell:  
-That that was very clear.
+Okay, that was very clear.
 
 [00:35:16] David John Oates:  
 Okay, well that's the one. They're one of the ones that I quoted too. If you recall, I that they're shooting off in a room. As I quoted that on your program, I don't hear that there's lies. I think that's unclear based on my opinion.

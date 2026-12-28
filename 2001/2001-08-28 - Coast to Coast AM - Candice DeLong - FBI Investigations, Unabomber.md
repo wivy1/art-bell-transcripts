@@ -1975,13 +1975,25 @@ So keep your eye on the ones you love, huh?
 [01:54:23] Candice DeLong:  
 Yep. Don't turn your back. Now.
 
-[01:54:26] Art Bell:  
-Well, yeah, but that all goes to motive. I mean, most murders are murders of passion, one way or the other. Right.
+[01:54:27] Art Bell:  
+Well, I- it all-
+
+[01:54:28] Candice DeLong:  
+Someone said to me-
+
+[01:54:28] Art Bell:  
+Yeah, but that all goes to motive. I mean, most murders are-
+
+[01:54:31] Candice DeLong:  
+Yeah.
+
+[01:54:31] Art Bell:  
+Murders of passion, one way or the other. Except-
 
 [01:54:32] Candice DeLong:  
-Anger, revenge.
+Right. Anger, revenge, jealousy.
 
-[01:54:33] Art Bell:  
+[01:54:34] Art Bell:  
 Except for the total sickos.
 
 [01:54:36] Candice DeLong:  

@@ -807,14 +807,26 @@ John. Okay, John and Ryan. You're both on the air. The debate's all yours.
 [01:18:29] Caller 16 (John):  
 Ryan, did you want to go first, or was it Brian? I'm sure.
 
-[01:18:31] Art Bell:  
-Why Don't you take the lead?
+[01:18:31] Caller 15 (Ryan):  
+Why don't you take the lead?
 
 [01:18:32] Art Bell:  
 It's Ryan.
 
 [01:18:33] Caller 16 (John):  
-It's Ryan. Excuse me. Yeah. I'll go the lead this way. I'm interested to know that you said you are Christian and things of that sort. Yes, I am. From my understanding of the Bible, and it's pretty much labeled out there pretty clearly that in God's eyes, two men being together is an abomination. Also, one of the reasons Sodom and Gomorrah were destroyed because of that practice becomes more and more pronounced. My feeling is somewhat is the ripple effect of society. The more things that you let get away, the more rules and rules that you start breaking, and you try to it just becomes more of a ripple effect where you lose your whole semblance of civilization. Or
+It's Ryan. Excuse me.
+
+[01:18:35] Caller 15 (Ryan):  
+Yeah.
+
+[01:18:35] Caller 16 (John):  
+I'll go the lead this way. I'm interested to know that you said you are Christian and things of that sort.
+
+[01:18:40] Caller 15 (Ryan):  
+Yes, I am.
+
+[01:18:42] Caller 16 (John):  
+From my understanding of the Bible, and it's pretty much labeled out there pretty clearly that in God's eyes, two men being together is an abomination. Also, one of the reasons Sodom and Gomorrah were destroyed because of that practice becomes more and more pronounced. My feeling is somewhat is the ripple effect of society. The more things that you let get away, the more rules and rules that you start breaking, and you try to it just becomes more of a ripple effect where you lose your whole semblance of civilization. Or
 
 [01:19:13] Caller 15 (Ryan):  
 You're bringing up another concept here, which is that freedom is safety. Freedom, everything this society does to make things free is to make things safe, and I don't agree with that. With freedom comes a certain responsibility, and safety does not equal freedom.

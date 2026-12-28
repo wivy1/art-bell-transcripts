@@ -1013,7 +1013,13 @@ Okay. So. So you say that that's proof. Are there other similar areas?
 Oh, we were talking about legends. Yes, they there there are many flood legends.
 
 [01:36:16] Art Bell:  
-No, no, no. I was asking briefly about craters. In other words, are there other similar areas, or is 24 North, 61 West distinctive enough that it's apart from everything else you would see at the ocean bottom?
+No, no, no. I was asking-
+
+[01:36:17] John Cogan:  
+Oh, I'm sorry.
+
+[01:36:18] Art Bell:  
+Briefly about craters. In other words, are there other similar areas, or is 24 North, 61 West distinctive enough that it's apart from everything else you would see at the ocean bottom?
 
 [01:36:29] John Cogan:  
 That's right. You just said it. It is. Yeah. It is. Very very striking. It's just a hole in the middle of nowhere. Okay.
@@ -1847,7 +1853,13 @@ What about this theory, John? That most of the large rocks that would possibly d
 That would be very true. Yes, the planet was originally built. The solar system's only 5 billion years old. It's a recycled star, and so actually, our solar system of the sun and nine planets was built by those planets sweeping up the debris in the area of their orbit, and so early on there was all sorts of impacts, and planet Earth had no life on it at all for the first 4 billion years. Life only appeared the last 1 billion year, and the earlier times was just one impact after another. So it's been slowing down tremendously. That's led to this theory of uniformism and so on, and the academians not being willing to believe that we could get hit by an asteroid and so on and so forth, because we tend to measure everything by our own little infinitesimal lifespan. And but you are absolutely right. The rate or the incidence of impact has slowed down to crawl as far as we're concerned, as opposed to what it was once upon a time.
 
 [02:30:51] Art Bell:  
-Well, Vietnam, our pilots called it the Golden BB. Is that right? Yeah, yeah. That that was what that that was. You know, some farmer out in the middle of a rice field, as you passed over, taking a shot with his rifle and just having one lucky right-on shot, and you know, so that could still happen to us, right?
+Well, Vietnam, our pilots called it the Golden BB.
+
+[02:30:56] John Cogan:  
+Is that right?
+
+[02:30:56] Art Bell:  
+Yeah, yeah. That that was what that that was. You know, some farmer out in the middle of a rice field, as you passed over, taking a shot with his rifle and just having one lucky right-on shot, and you know, so that could still happen to us, right?
 
 [02:31:12] John Cogan:  
 That's right.

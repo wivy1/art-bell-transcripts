@@ -218,10 +218,22 @@ Yes, sir.
 You mean like raising the minimum wage? Well, I mean it's not the job of government to prescribe wages in the private sector, with the exception of the minimum wage, and I even question that. So is that what you're talking about?
 
 [00:30:28] Caller 5:  
-Well, yes, sir. But you know, a lot of us do a little more work, heavy-duty work than a postal carrier. They know that a car costs $22,000, and the house is well. Then why don't you go apply for a postal job? Well, I do machinist work, and I wish that some of these companies would catch on. If they were made responsible for their actions, I think this country would have a little bit of money in their pockets.
+Well, yes, sir. But you know, a lot of us do a little more work, heavy-duty work than a postal carrier. They know that a car costs $22,000, and the house is fifty-
+
+[00:30:39] Art Bell:  
+Well, then why don't you go apply for a postal job?
+
+[00:30:42] Caller 5:  
+Well, I do machinist work, and I wish that some of these companies would catch on. If they were made responsible for their actions, I think this country would have a little bit of money in their pockets.
 
 [00:30:54] Art Bell:  
-Look, apply for a postal job. Are you a good shot? Pardon me. Are you a good shot?
+Look, apply for a postal job. Are you a good shot?
+
+[00:30:59] Caller 5:  
+Pardon me?
+
+[00:31:00] Art Bell:  
+Are you a good shot?
 
 [00:31:00] Caller 5:  
 Yes.
@@ -233,7 +245,13 @@ Are you?
 Yes, sir.
 
 [00:31:02] Art Bell:  
-Do you have any automatic weapons? Ah, just one. Just one. Apply to the post office, sir, and you know, lift yourself up by your bootstraps. East of the Rockies, you're on the air. Hello.
+Do you have any automatic weapons?
+
+[00:31:05] Caller 5:  
+Ah, just one.
+
+[00:31:06] Art Bell:  
+Just one. Apply to the post office, sir, and you know, lift yourself up by your bootstraps. East of the Rockies, you're on the air. Hello.
 
 [00:31:14] Caller 6:  
 Hey, Art, how's it going?
@@ -2588,10 +2606,7 @@ Yeah, I am. I mean, you know, when you had asked me before if I held the same fe
 Exactly. All right. First-time caller line, you're on the air with Caroline Davies. Hi.
 
 [02:30:33] Caller 35:  
-Yeah.
-
-[02:30:34] Caller 35:  
-Hi.
+Yeah, hi.
 
 [02:30:35] Art Bell:  
 Would you turn your radio off, please?
@@ -3956,7 +3971,7 @@ Well, let me see if I can get him to do it again.
 Yeah, go ahead.
 
 [03:19:41] Caller 58:  
-Here, talk to Art Bell. Talk. Hear it. Wait a minute. I talk. Talk to Art. Talk to Art. No, he's not doing it now, but he did it last time.
+Here, talk to Art Bell. Talk. Hear it. Wait a minute. I talk. Talk to Art. Talk to Art. No, he's not doing it now, but he did it last night.
 
 [03:19:52] Art Bell:  
 No, look, I heard it once.

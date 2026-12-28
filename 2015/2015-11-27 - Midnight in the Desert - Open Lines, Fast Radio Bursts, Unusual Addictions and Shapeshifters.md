@@ -226,16 +226,13 @@ So you would have to create that which you just saw destroyed to help people. Pr
 Yes, sir.
 
 [00:19:05] Art Bell:  
-All right, thank you very, very much for the call, and it does indeed qualify as weird. He would like a post-apocalyptic world, one in which there'd be Mad Max stuff going on, right? And one in which he could participate by probably putting on a cloak of some sort, perhaps with a big A on the chest, and run around and save you all from what would be coming. First-time caller line, you are on the air. Hello. Hello. Going once. Going twice. Washington. I know you're in Washington.
-
-[00:19:48] Caller 3:  
-Hello.
+All right, thank you very, very much for the call, and it does indeed qualify as weird. He would like a post-apocalyptic world, one in which there'd be Mad Max stuff going on, right? And one in which he could participate by probably putting on a cloak of some sort, perhaps with a big A on the chest, and run around and save you all from what would be coming. First-time caller line, you are on the air. Hello. Hello. Going once. Going twice. Washington. I know you're in Washington. Hello.
 
 [00:19:49] Caller 3:  
 Hello. How are you?
 
 [00:19:50] Art Bell:  
-Turn your device down and off, please. See, that's in the past. Sounds like about 30 seconds in the past. Can you get it turned off?
+Hi. Turn your device down and off, please. See, that's in the past. Sounds like about 30 seconds in the past. Can you get it turned off?
 
 [00:20:05] Caller 3:  
 Yeah, I can. I can turn my phone off. Yeah.

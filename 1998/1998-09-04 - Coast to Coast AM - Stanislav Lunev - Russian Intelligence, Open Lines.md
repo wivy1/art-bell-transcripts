@@ -815,7 +815,13 @@ Corrupted,
 Corrupted people, and with direct links with organized crime groups in Russia.
 
 [01:01:25] Art Bell:  
-Oh, that's a very good answer, actually. Were you a member? I'm sure you were of the Communist Party, right? Yes. Now that Russia is supposedly has many reforms and is much freer. Well, that's what they say. That's what they know. It's even worse than it was when you defected, and now the mafia in Russia seems to control almost everything. So, as bad as it was when you defected, now I think it is even worse. Do you agree?
+Oh, that's a very good answer, actually. Were you a member? I'm sure you were of the Communist Party, right?
+
+[01:01:33] Stanislav Lunev:  
+Yes.
+
+[01:01:35] Art Bell:  
+Now that Russia is supposedly has many reforms and is much freer. Well, that's what they say. That's what they know. It's even worse than it was when you defected, and now the mafia in Russia seems to control almost everything. So, as bad as it was when you defected, now I think it is even worse. Do you agree?
 
 [01:02:05] Stanislav Lunev:  
 I agree, Art, and you are right because I, in my memory, I return back from time to the mid of eighties, beginning of nineties, and I remember all our hopes for the future changes in Russia about some kind of reforms which could change Russian economy and change way of life for Russian people, but unfortunately nothing happened, and just now situation is becoming more and more difficult for Russian people, and actually much, much more dangerous for the international community. Danger which is coming from Russian Federation government activity.
@@ -959,7 +965,13 @@ I'm sure.
 But all breakthroughs in relations between America and former Soviet Union usually came from Republicans.
 
 [01:15:01] Art Bell:  
-It's true, isn't it? Yes. Yes. Many people would compare the personalities of Ross Perot and Boris Yeltsin.
+It's true, isn't it? Yes.
+
+[01:15:03] Stanislav Lunev:  
+Yes.
+
+[01:15:05] Art Bell:  
+Many people would compare the personalities of Ross Perot and Boris Yeltsin.
 
 [01:15:10] Stanislav Lunev:  
 I don't know. I can. I cannot. I cannot make this compare because Ross Perot is very responsible person and very intelligence, and how to compare him with Boris Yeltsin, I don't know.
@@ -1184,7 +1196,7 @@ Strong no. Because it's not in nature of Russian to lie, but it's nature of so-c
 New Russians.
 
 [01:40:56] Stanislav Lunev:  
-New Russians, time of the USSR destruction and creation of so-called democratic Russia, people which are people who follow example of their president and lie every other time when it's possible.
+New Russians, which appeared in time of the USSR destruction and creation of so-called democratic Russia, people which are people who follow example of their president and lie every other time when it's possible.
 
 [01:41:19] Art Bell:  
 So that is who I am dealing with: is the new Russians. I'm sure that is true. Are these the people in Russia now that we think of as the capitalists, the ones who are making money, the few that are making money?

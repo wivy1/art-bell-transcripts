@@ -865,10 +865,10 @@ On TV.
 Yeah. Yeah, and and you can see-is it water in a dish just getting sucked up?
 
 [00:41:20] John Hutchison:  
-Is that is that the one with the blue dish? Yes,
+Is that is that the one with the blue dish?
 
 [00:41:23] Art Bell:  
-Blue dish.
+Yes, blue dish, yes.
 
 [00:41:24] John Hutchison:  
 Yeah, that's one. That was one of the blue dish ones.

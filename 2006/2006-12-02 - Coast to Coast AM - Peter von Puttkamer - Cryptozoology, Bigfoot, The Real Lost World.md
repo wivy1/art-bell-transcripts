@@ -762,11 +762,11 @@ And what we figured out, and Hazel figured out, is that what we're seeing are th
 [01:45:58] Art Bell:  
 Now, that's weird.
 
-[01:45:59] Art Bell:  
-Growing,
+[01:46:01] Peter von Puttkamer:  
+So-
 
-[01:46:01] Art Bell:  
-In other words, these appear to be or seem to be solid in the sense of well, I don't know, like something that was. I don't even know what you're talking about. In other words, I can imagine what you're talking about, but I can't imagine how a spider web turns into that and then gets.
+[01:46:02] Art Bell:  
+Growing. In other words, these appear to be or seem to be solid in the sense of well, I don't know, like something that was. I don't even know what you're talking about. In other words, I can imagine what you're talking about, but I can't imagine how a spider web turns into that and then gets.
 
 [01:46:23] Peter von Puttkamer:  
 What you're seeing are giant, elongated, what look like sugar-coated formations hanging from the walls, and they get referred to as carrots too because they can kind of resemble that. But they're organic. I mean, they're they're. So the question was, are these microbes eating the spider webs? Is that what we're seeing? Are we seeing microbiology at work here? And as the spider webs are abandoned over time, that these colonies of micro macro life, as it were, microbiology starts growing down the spider web. So Hazel basically, you know, studied it and was actually quite blown away because what she's figured out, and this is what she's going back to find out more about, is that these are basically microbes that are eating the glass walls that is silica walls of the caves, and what we're seeing
@@ -992,8 +992,14 @@ If you actually have discovered something that feeds actually feeds on silica, i
 [02:08:45] Caller 5:  
 Hi.
 
-[02:08:46] Caller 5:  
-Hi there. I'm from Wisconsin. Here, I'm a truck driver.
+[02:08:46] Art Bell:  
+Hi.
+
+[02:08:46] Peter von Puttkamer:  
+Hi there.
+
+[02:08:47] Caller 5:  
+I'm from Wisconsin here. I'm a truck driver.
 
 [02:08:51] Art Bell:  
 Oh yes.

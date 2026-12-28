@@ -233,7 +233,13 @@ Well, we know our weather has definitely turned south on us. As a matter of fact
 Yeah, by doing this. And what we need, and it's the same thing that William Thomas needs, is we need to get air samples.
 
 [00:24:44] Art Bell:  
-Air samples uncontaminated by falling on the ground or even a building, for that matter.
+Air samples.
+
+[00:24:45] Mike Castle:  
+Somehow, some way.
+
+[00:24:47] Art Bell:  
+In other words, uncontaminated by falling on the ground or even a building, for that matter.
 
 [00:24:51] Mike Castle:  
 Yes, exactly.
@@ -365,10 +371,10 @@ All right, we'll look at that in a moment. Stay right there. I'm Art Bell. I tho
 Well, what I think is that I sent you a also a attachment to the thing I sent today on selenium.
 
 [00:40:21] Art Bell:  
-Yes, selenium.
+Yes.
 
-[00:40:24] Mike Castle:  
-In fact, that is a standard produces small amounts of ozone right there in your office if you use a copy machine.
+[00:40:23] Mike Castle:  
+Selenium, in fact, that is a standard material used in xerography, and it produces small amounts of ozone right there in your office if you use a copy machine.
 
 [00:40:38] Art Bell:  
 That's right. Actually, you can smell it.
@@ -942,7 +948,7 @@ Can you explain to the average person, William, what that marker means?
 It means that you don't have to do elaborate blood tests or even more sophisticated analysis. You could pass your blood sample under a black light, and it would literally glow. And if you knew what you were looking for, if you knew this marker had been placed in a biohazard sample, you would know that that person has that organism or organisms in their body from a very simple, very fast test. I think this was very telling that we have found that marker, and I might add that iron oxide is another marker that would show up in blood tests very easily and very readily. Again, I must emphasize these are from so far from low level sprays, and in a few instances, yes, from the so-called cobweb material, we have found biologicals in the cobweb material, obviously sprayed from higher altitudes. Primarily, though, we're looking at the deliberate low-level drop of cocktails of pathogens. I'm very concerned now at the epidemic rate in the United States. Monitoring the CDC's website, oh, it's horrible, and their official pronouncements. Well, if we look closely, and again, I'm looking at my own report here, just about to come go to press. The CDC is now reporting, Art and Mike, that the illnesses across the United States have been tested by the World Health Organization and the National Respiratory and Enteric Virus Surveillance System laboratories for influenza, and in the hardest hit areas, less than one in four patients are testing positive for influenza, and in most other areas, it's 2 to 15%, with a national average of just 10%. This is not repeat, not the flu, at least not the flu as we've known it.
 
 [01:32:57] Art Bell:  
-Holy smokes! What would I can see two different things going here. The low-level flights you're talking about, with the report that you're talking about, William, and then the high-level at altitude flights seem to be something else entirely. Are we talking about different things, or are these the same?
+Holy smokes! Holy smokes! What would justify- I can see two different things going here. The low-level flights you're talking about, with the report that you're talking about, William, and then the high-level at altitude flights seem to be something else entirely. Are we talking about different things, or are these the same?
 
 [01:33:20] William Thomas:  
 I believe they're different, and I believe that at least the chemtrail phenomena. And I just add quickly, photographs don't lie. My presentation, Chemtrails Over America, has 45 minutes of videotape and slides.

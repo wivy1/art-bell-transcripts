@@ -851,12 +851,28 @@ You don't know, no.
 What what what do you watch?
 
 [01:06:57] Art Bell:  
-News mostly. News mostly. Yeah. Are you a CNN junkie?
+News mostly.
 
-I am. Yes. It's on almost all the time. Actually.
+[01:06:58] Caller 13:  
+News mostly.
 
-[01:07:05] Caller 13:  
-What what would be your favorite CNN show?
+[01:06:59] Art Bell:  
+Yeah.
+
+[01:07:00] Caller 13:  
+Are you a CNN junkie?
+
+[01:07:01] Art Bell:  
+I am, yes.
+
+[01:07:03] Caller 13:  
+Um-
+
+[01:07:04] Art Bell:  
+It's on almost all the time, actually.
+
+[01:07:06] Caller 13:  
+What would be your favorite CNN show?
 
 [01:07:10] Art Bell:  
 I don't know. I watch frankly almost all of them. Favorite. You know, I like the new news team in the morning. The young Oriental gal and the blonde gal do a great job. In fact, CNN's anchors I think have matured tremendously. I appreciate your call, sir. Thank you. That's an interesting question. I thought the blonde icy one and the young Oriental cute one were a good mix. Then I like Bobbie Battista, and I really like her style with the anchor that she works with, and I can't think of his name either. But I think they're very good together, and they have really matured well. CNN presents on Sunday is consistently a good on the edge program. The political commentary they have is good. I'm yeah, I'm a CNN junkie, and when I can stand it, C-SPAN. But I get angry watching C-SPAN when I watch our political process in action, I get angry. I don't know about you, but it raises the hackles on my back to watch, and I actually end up getting angry. East of the Rockies, you're on the air. Hello.
@@ -2503,13 +2519,13 @@ Hi.
 Hello. Turn your radio off, please.
 
 [02:31:52] Caller 39:  
-Okay. Off.
+Okay.
 
-[02:31:53] Caller 39:  
-Hi.
+[02:31:54] Art Bell:  
+Off, off.
 
-[02:31:54] Caller 39:  
-I guess I'm listening to a different show.
+[02:31:55] Caller 39:  
+Hi. I guess I'm listening to a different show.
 
 [02:31:56] Art Bell:  
 No, you're not. We have a delay.

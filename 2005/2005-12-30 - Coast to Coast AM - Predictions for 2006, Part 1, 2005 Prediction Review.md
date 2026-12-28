@@ -364,10 +364,16 @@ And I have visions, and I don't ask for them. Matter of fact, I don't even like 
 Mount Rainier.
 
 [00:29:52] Caller 8 (Johnny):  
-Mount Rainier explodes and causes a great deal of destruction. And I don't like this vision. You know, it's not pleasant. But -
+Mount Rainier explodes and causes a great deal of destruction. And I don't like this vision. You know, it's not pleasant. But I-
 
 [00:30:02] Art Bell:  
-Is it, John? Is it a repetitive vision? Something of really?
+Is it, John, is it a repetitive vision? Something of-
+
+[00:30:05] Caller 8 (Johnny):  
+Yes.
+
+[00:30:06] Art Bell:  
+Really?
 
 [00:30:06] Caller 8 (Johnny):  
 Yes, and you know, it - I get sickened, you know, to my stomach. I feel ill after I have these visions.

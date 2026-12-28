@@ -851,7 +851,19 @@ Right.
 Well, my explanation is that you know everybody from Neil Armstrong on down has finally, after 30 years, figured out that they got took, that they were taken over, that there was a palace coup, and the masters who they thought they were serving in enlightenment, who were telling them it's not time yet? It's not time. They're not ready, but there will be time.
 
 [01:31:35] Art Bell:  
-Do you think that accounts for some of the curious statements made by a lot of the astronauts? Yeah. Particularly Neil Armstrong. Yeah. That seem designed to poke us and say, hey, you know, there's stuff I wish I could tell you, wondrous things out there that eventually you will find out about.
+Do you think that accounts for some of the curious statements made by a lot of the astronauts?
+
+[01:31:41] Richard C. Hoagland:  
+Yes.
+
+[01:31:41] Art Bell:  
+Particularly Neil Armstrong.
+
+[01:31:42] Richard C. Hoagland:  
+Yes.
+
+[01:31:43] Art Bell:  
+That seem designed to poke us and say, hey, you know, there's stuff I wish I could tell you, wondrous things out there that I- that eventually you will find out about?
 
 [01:31:56] Richard C. Hoagland:  
 Well, Neil Armstrong's classic. I actually ran the tape at Brevard. His classic comments at the White House two years ago at the 25th anniversary of the Apollo 11 landing on July 20th, the Osiris Resurrection date of 1969. Neil Armstrong started out his speech in the East Room of the White House, comparing himself and all the other astronauts to parrots. What do parrots do, Art? They basically tell you what other people tell them to say. That's right. They mimic.
@@ -1019,7 +1031,25 @@ It's eyewitness evidence. It's first person caller. At least give it that. He's 
 I have the tape of the first interview. They've never come and done a follow-up story. Okay, so Pat Robertson has passed around memos saying that we will never darken their door again. This reporter was forbidden from coming to Goddard to NASA to cover our presentation there. Now, this is one individual. I'm not saying that Pat Robertson speaks for Christians. I'm just saying that Pat Robertson, as an influential person who ran for president has a political perspective, which may or may not be theologically influenced, and he doesn't like this data.
 
 [01:41:22] Caller 1:  
-Wait a minute. Let me speak for myself then, as a born again Christian. Well, that's it. That's different. Okay, I am not afraid of any discovery that you supposedly have. You come on this program, you come with conjecture, as even Art has said. I want the evidence. I'm not afraid. I'm not living in 1500s or the 1400s where we thought we were the center of the universe and the sun revolved around us. I'm not afraid to know what you consider to be the truth. Good. I'm very glad you understand. Let me ask you questions. Let me ask a couple questions. Have you read? Have you read Monuments? I have read monuments, but let me ask you this question: Why don't you come on this program with some something more than conjecture, some proof? You're out there in the wind, coming with all this whatever you want to call it theory, these conspiracy issues about Kennedy and stuff that he's gone because he may have had the truth or been on to it. Come on. His father was a bootlegger who was involved in illegal transportation of alcohol, and he built an empire that was not based on corruption. And and you're gonna is that what you're trying to say the Masonry movement is about?
+Wait a minute. Let me speak for myself then, as a born again Christian. Well, that's it. That's different. Okay, I am not afraid of any discovery that you supposedly have. You come on this program, you come with conjecture, as even Art has said. I want the evidence. I'm not afraid. I'm not living in 1500s or the 1400s where we thought we were the center of the universe and the sun revolved around us. I'm not afraid to know what you consider to be the truth.
+
+[01:41:52] Richard C. Hoagland:  
+Good, and I'm very glad you aren't.
+
+[01:41:54] Caller 1:  
+But you've got to show it to me!
+
+[01:41:54] Richard C. Hoagland:  
+So let me ask you questions. Let me ask a couple of questions. Have you read-
+
+[01:41:57] Caller 1:  
+No!
+
+[01:41:57] Richard C. Hoagland:  
+Have you read Monuments?
+
+[01:41:59] Caller 1:  
+I have read Monuments, but let me ask you this question: Why don't you come on this program with some something more than conjecture, some proof? You're out there in the wind, coming with all this whatever you want to call it theory, these conspiracy issues about Kennedy and stuff that he's gone because he may have had the truth or been on to it. Come on. His father was a bootlegger who was involved in illegal transportation of alcohol, and he built an empire that was based on corruption. And you're gonna- is that what you're trying to say the Masonry movement is about?
 
 [01:42:37] Richard C. Hoagland:  
 I didn't say that.
@@ -1031,7 +1061,7 @@ Well, you said that Kennedy disappeared because he was on to something. He was o
 Have you been following the details of what we've been laying out?
 
 [01:42:53] Caller 1:  
-Yeah, I have been.
+Yeah, I have been, but you're giving me no proof.
 
 [01:42:54] Richard C. Hoagland:  
 Well, I don't think so, because it doesn't sound to me like you understand this incredibly interesting pattern we have discovered.

@@ -224,10 +224,16 @@ Sobbing, crying, everything that goes with him.
 Yeah, just and the guilt was extremely intense. We I went ahead and he agreed to the IADC procedure, and immediately these three people came to him.
 
 [00:27:43] George Noory:  
-And what him down, put him on a cot. How's that arranged?
+And what do you do, sit him down, put him on a cot? How's that arranged?
 
 [00:27:48] Allan Botkin:  
-No, he sits in a chair. All right. I generally do some standard EMDR at the very beginning. I have his eyes shifting back and forth while he's attending to certain aspects of this traumatic memory.
+No, he sits in a chair.
+
+[00:27:49] George Noory:  
+All right.
+
+[00:27:52] Allan Botkin:  
+I generally do some standard EMDR at the very beginning. I have his eyes shifting back and forth while he's attending to certain aspects of this traumatic memory.
 
 [00:28:02] George Noory:  
 All right.

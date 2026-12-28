@@ -2059,10 +2059,22 @@ And the phone company somehow got it screwed up and gave them one for free.
 It happens.
 
 [01:33:38] Art Bell:  
-Cool. That is cool. Just out of curiosity, you heard what I just said before you got on the air, right? About getting these all circuits are busy signals lately, right? Have you been getting that?
+Cool. That is cool. Just out of curiosity, you heard what I just said before you got on the air, right? About getting these all circuits are busy signals lately?
+
+[01:33:51] Caller 23 (Wayne):  
+Right.
+
+[01:33:51] Art Bell:  
+Have you been getting that?
 
 [01:33:52] Caller 23 (Wayne):  
-I've been getting a lot of those lately. Have you even calling eight hundred information? Yeah,
+I've been getting a lot of those lately.
+
+[01:33:54] Art Bell:  
+Have you?
+
+[01:33:55] Caller 23 (Wayne):  
+Even calling eight hundred information, yeah.
 
 [01:33:56] Art Bell:  
 I think we're uncovering something here. I appreciate your call, sir. I'm telling you, I'm telling you right now. This has not happened in previous years. I thought it was just me, but I suspect now it's not. What would be the cause of that? Changes. There they've made. They're making. There aren't that many more people. I don't think there are that many more phones. There are more phone companies and more area codes, and now it's harder to make your calls. Wonder what's going on. West of the Rockies, you're on the air. Hi,

@@ -449,13 +449,22 @@ But the acid test is not our opinions. It's going back and checking what's reall
 And it is reasonable to ask why we have not done that. Oh, there was a little satellite that orbited the moon. What was it about a year ago?
 
 [00:46:30] Richard C. Hoagland:  
-Two years ago,
+Two years ago.
 
 [00:46:30] Art Bell:  
-Called Clementine. Yes, took 2 million pictures.
+Two years ago.
+
+[00:46:30] Richard C. Hoagland:  
+Called Clementine.
+
+[00:46:31] Art Bell:  
+Yes.
+
+[00:46:31] Richard C. Hoagland:  
+Took 2 million pictures.
 
 [00:46:33] Art Bell:  
-Yes,
+Yes.
 
 [00:46:33] Richard C. Hoagland:  
 I've had people fax me and email me and whatever, telling me that these pictures are available on the web, and then they tell me that they're of horrible quality. In fact, one person went so far as to claim that they were of deliberate horrible quality.
@@ -763,16 +772,16 @@ Absolutely not. It was the clearest pictures I've ever seen, and the reflections
 So when Edgar Mitchell is here tomorrow night, you would suggest I ask him straight out.
 
 [01:00:09] Caller 2 (Charles):  
-Ask him what was in the reflection of his face mask. I mean, he was standing right next to.
+Ask him what was in the reflection of his face mask. I mean, he was standing right next to whoever he was.
 
 [01:00:15] Richard C. Hoagland:  
 Well, no, that was not Ed Mitchell. That was Alan Bean.
 
 [01:00:18] Caller 2 (Charles):  
-Oh, it was Alan Bean.
+Oh, it was Alan Bean. I'm sorry.
 
 [01:00:18] Richard C. Hoagland:  
-I'm sorry. Ed Mitchell is the wide angle photo showing him putting up the TV camera underneath this remarkable geometric bluish structure which arches overhead.
+Yeah. Ed Mitchell is the wide angle photo showing him putting up the TV camera underneath this remarkable geometric bluish structure which arches overhead.
 
 [01:00:30] Caller 2 (Charles):  
 Also, I was watching a video the other night of Infinity and Beyond, narrated by Patrick Stewart, which also shows distorted Earth coming up over the Moon. There was a small section in there that you might want to look at.
@@ -2692,10 +2701,22 @@ Really want to be over in the NASA ballpark. They want to be more credible than 
 Oh, I have arguments with him all the time about this kind of thing.
 
 [02:43:43] Richard C. Hoagland:  
-I mean, you know, he and Jerry Pournelle and Larry Niven and all those people that I know so well and have called my friends for years. I'm really astonished at how conservative and anal-retentive some of these folks are. Oh, absolutely, but that should not be an absolutely. They are supposed to be our early warning system. That's good, Richard.
+I mean, you know, he and Jerry Pournelle and Larry Niven and all those people that I know so well and have called my friends for years. I'm really astonished at how conservative and anal-retentive some of these folks are.
 
-[02:44:02] Art Bell:  
-Yeah, that's good. Make friends with them.
+[02:43:55] Caller 8 (Paul):  
+Oh, absolutely.
+
+[02:43:56] Richard C. Hoagland:  
+But that should not be an absolutely.
+
+[02:43:58] Caller 8 (Paul):  
+Yeah.
+
+[02:43:59] Richard C. Hoagland:  
+They are supposed to be our early warning system. It's almost like-
+
+[02:44:01] Art Bell:  
+That's good, Richard. Yeah, that's good. Make friends with them.
 
 [02:44:04] Richard C. Hoagland:  
 They well, they are my friends. They know this is what I think. You know.
@@ -3214,7 +3235,13 @@ Well, it's all right. Let me go back to the early part of the century. An astron
 Right.
 
 [03:08:17] Richard C. Hoagland:  
-And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next 10 to 40 million years, I underscore 40 million years, it will crash onto the surface of Mars. Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about 200,000 years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
+And it orbits 6,000 miles above Mars, so it was presumed that it would be flying around like clockwork. In fact, they found over the years that the predicted position of Phobos was slightly different than the observed position. When we got to the Viking era, when the Viking spacecraft, to leap to the end of the story, went to Mars and carried out its own photographic measurements by means of its cameras, and those were correlated with the Douglas and Sharpless observations, the telescopes from Earth, the discrepancy really became apparent, and it was obvious that Phobos is slowly spiraling in to where, in the next 10 to 40 million years, I underscore 40 million years, it will crash onto the surface of Mars.
+
+[03:09:07] Art Bell:  
+No kidding.
+
+[03:09:08] Richard C. Hoagland:  
+Now, the problem we have with this is that this means that the human race essentially is living in the last few ticks of the clock of the lifespan of a natural moon of the solar system, which is-it just can't happen. Statistically, it just doesn't make sense, unless, in our model, the technological civilization that came to Mars and put down the stuff at Cydonia and other places we see also gently moved a couple of asteroids from the belt into orbit around Mars to furnish them the raw materials to provide the stuff on the surface that was needed. And in that case, if you put the numbers in, it turns out that the rate of deceleration of Phobos, the spiraling in due to tidal effects, gives us a date when all that happened of about 200,000 years ago, which of course coincides beautifully with a number of other dates for when Cydonia died.
 
 [03:10:03] Art Bell:  
 All right, first-time caller line, you're on the air with Richard C. Hoagland.

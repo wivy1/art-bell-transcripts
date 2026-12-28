@@ -1376,7 +1376,13 @@ Art, I love your show. I've listened for about three years now. It's just wonder
 Thank you.
 
 [01:22:31] Caller 2 (Trish):  
-And James, I think what you do is so wonderful. I have a question. I lost someone several years ago. Suddenly, they died in their sleep. They weren't ill. There was no indication. I've always wondered about the consciousness or the effect of that suddenness when they died in moving on to the other world.
+And James, I think what you do is so wonderful.
+
+[01:22:35] James Van Praagh:  
+Oh, thank you.
+
+[01:22:35] Caller 2 (Trish):  
+I have a question. I lost someone several years ago. Suddenly, they died in their sleep. They weren't ill. There was no indication. I've always wondered about the consciousness or the effect of that suddenness when they died in moving on to the other world.
 
 [01:22:51] James Van Praagh:  
 It depends always on the type of death that happens, how the occurrence takes place. You see, the type of death it is. If it's a death like a sudden death, it's very different than someone who's been ill for a long period of time. In this situation, where this person died in their sleep, more than likely they would kind of have a. They'd wake up, and around them would be most relatives or friends who they knew on the earth, who they had a strong love bond with, a love you know very connected with, and they will greet them and bring them over. Many times it happens when people pass in their sleep.

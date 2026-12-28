@@ -386,16 +386,13 @@ That's right. But when I was in radio.
 Not a not a word about it.
 
 [00:15:45] Richard C. Hoagland:  
-Art, when I was in radio, I used to do radio when I was in the museum many, many moons ago. The station manager came down to me one day, and I was reading the weather, and he took me aside and he says, "Dick, Dick, no," I said, "What?" He says, "No, no, it's not partly cloudy.
+Art, when I was in radio, I used to do radio when I was in the museum many, many moons ago. The station manager came down to me one day, and I was reading the weather, and he took me aside and he says, "Dick, Dick, no," I said, "What?" He says, "No, no, it's not partly cloudy. It's partly sunny." And the reason was the spin.
 
-[00:16:02] Art Bell:  
-It's partly sunny."
+[00:16:05] Art Bell:  
+Yeah, well, yeah.
 
-[00:16:03] Richard C. Hoagland:  
-And the reason was the spin.
-
-[00:16:05] Richard C. Hoagland:  
-Yeah, well, partly sunny people go out and shop. Partly cloudy they stay home. So I learned very early on that weather, including interplanetary weather, can have a drastic economic effect on people.
+[00:16:06] Richard C. Hoagland:  
+Partly sunny, people go out and shop. Partly cloudy they stay home. So I learned very early on that weather, including interplanetary weather, can have a drastic economic effect on people.
 
 [00:16:17] Art Bell:  
 What was his advice to you?
@@ -549,6 +546,9 @@ Right. Okay.
 
 [00:23:39] Richard C. Hoagland:  
 They were claiming conservatively. The astrophysicist that John was talking to on CNN this afternoon said Boston. I'm thinking New York. I'm thinking you know 40, 45, you know 40 degrees around across the country. So a good swath of the country can see something interesting tomorrow night if it's clear.
+
+[00:23:57] Art Bell:  
+All right.
 
 [00:23:57] Richard C. Hoagland:  
 I would think.

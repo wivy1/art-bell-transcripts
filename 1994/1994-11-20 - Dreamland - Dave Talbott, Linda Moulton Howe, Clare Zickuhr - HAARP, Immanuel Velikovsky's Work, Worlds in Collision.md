@@ -715,10 +715,7 @@ Hello.
 Yes, hello.
 
 [01:13:34] Caller 8:  
-Yes,
-
-[01:13:37] Caller 8:  
-I have. Pardon?
+Yes, I have- Pardon?
 
 [01:13:39] Art Bell:  
 Go ahead.
@@ -771,7 +768,13 @@ Well, he claimed certain things that that the scientific community as a whole fe
 Science has always assumed in considering the planets that those bodies have moved on the same courses for many, many millions of years. Well, of course. Entire schools of science have actually been founded on those premises.
 
 [01:15:20] Art Bell:  
-Yes. Well, it would seem to me to support the biblical version of things, Dave. Yes. And you do agree with that? Now, as you know, the Bible claims that creation is not very old; that things were very different, not very long ago, cosmically, just a few thousand years. And this would tend to support that. Isn't that correct?
+Yes. Well, it would seem to me to support the biblical version of things, Dave, is-
+
+[01:15:26] Dave Talbott:  
+Yes.
+
+[01:15:27] Art Bell:  
+And you do agree with that? Now, as you know, the Bible claims that creation is not very old; that things were very different, not very long ago, cosmically, just a few thousand years. And this would tend to support that. Isn't that correct?
 
 [01:15:42] Dave Talbott:  
 Well, I don't think Velikovsky believed that he was supporting that kind of literal interpretation of the Old Testament and so on.

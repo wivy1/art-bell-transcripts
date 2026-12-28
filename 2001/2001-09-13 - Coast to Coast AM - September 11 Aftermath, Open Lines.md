@@ -1208,7 +1208,13 @@ Oh, I just turned my radio off. My name is Martin. I'm in Glendale.
 What can I do for you, Martin?
 
 [01:23:18] Caller 25 (Martin):  
-Well, I'm not so concerned anymore about what happened with all the bombing. What I'm really concerned about.
+Well, I'm not so concerned anymore about what happened with all the bombing. What I'm really concerned about-
+
+[01:23:29] Art Bell:  
+All what bombing, Martin?
+
+[01:23:31] Caller 25 (Martin):  
+Are- I guess that's how I think of it when I think-
 
 [01:23:35] Art Bell:  
 Martin, excuse me. What bombing are you referring to?

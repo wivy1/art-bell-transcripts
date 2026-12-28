@@ -49,6 +49,9 @@ I don't really feel old.
 [00:23:16] Art Bell:  
 Well, I admit, do you look old?
 
+[00:23:19] John Draper:  
+Uh...
+
 [00:23:22] Art Bell:  
 John, I'm not either. I'm still there's more kid in me than I would want to admit. It's just thinking about that many years ago we did the interview. Anyway, we need to begin at the beginning, and I know you've told the story a gazillion times to a gazillion people, but there are a gazillion people here now, and so why are you called? This good way to begin. Why are you called Captain Crunch?
 
@@ -323,19 +326,25 @@ And then people can't call out of Modesto.
 Only, only between the two cities. Other cities coming into Stockton and Modesto, it would probably work.
 
 [00:32:32] Art Bell:  
-But you were locking out entire areas, and you were doing this with purpose, or just
+But you were locking out entire areas, and you were doing this with purpose, or just to-
 
 [00:32:38] John Draper:  
-To? We didn't do it to be malicious. You were having fun. We did it to understand the system,
+We didn't do it to be malicious.
+
+[00:32:41] Art Bell:  
+You were having fun.
+
+[00:32:41] John Draper:  
+We did it to understand the system.
 
 [00:32:44] Art Bell:  
-And
+Ah.
 
 [00:32:44] John Draper:  
-Of course, we were very careful not to do it during times during peak calling
+And of course, we were very careful not to do it during peak calling times.
 
-[00:32:48] Art Bell:  
-Times. What What do you mean, we, Santa?
+[00:32:49] Art Bell:  
+What do you mean, we, Santa?
 
 [00:32:51] John Draper:  
 Oh, me and quite a few other friends that were hacking the system at the time.
@@ -698,22 +707,22 @@ Oh.
 But you see, the interview was very was done at a place where I called him, and I called him from a very remote phone. I don't believe the interview was tapped. Even if it was, I don't think there would have been any problem with me.
 
 [00:45:39] Art Bell:  
-Okay, at this point, you were not giving him your real name, right? Oh,
+Okay, at this point, you were not giving him your real name, right?
 
 [00:45:41] John Draper:  
-Absolutely no way.
+Oh, absolutely no way.
 
 [00:45:43] Art Bell:  
-Okay, well that's not so bad then. So you did an anonymous. I was still
+Okay, well that's not so bad then. So you did an anonymous-
 
 [00:45:46] John Draper:  
-Underground. I had not been busted.
+I was still underground. I had not been busted.
 
 [00:45:48] Art Bell:  
-All right. So you were just still Captain Crunch, period, and you were doing it. That was
+All right. So you were just still Captain Crunch, period, and you were doing it.
 
 [00:45:51] John Draper:  
-It. Yeah.
+That was it. Yeah.
 
 [00:45:52] Art Bell:  
 All right. Well, it's not so bad, I guess.
@@ -1187,10 +1196,10 @@ Good advice. So you shut your mouth.
 Pretty much.
 
 [01:00:09] Art Bell:  
-Uh huh. And then and so then they probably they sat you down and sweated you a little, didn't they? No,
+Uh huh. And then and so then they probably they sat you down and sweated you a little, didn't they?
 
 [01:00:15] John Draper:  
-They took me down to the Santa Clara County holding tank, and when the magistrate saw me, he or she rather basically released me on my own recognizance.
+No, they took me down to the Santa Clara County holding tank, and when the magistrate saw me, he or she rather basically released me on my own recognizance.
 
 [01:00:31] Art Bell:  
 Was that a good idea?
@@ -1202,16 +1211,22 @@ Well, I wasn't really a flight risk.
 Ah, so in other words, you didn't run away. That's what happened. No, you remained around. So you got released. All right, look, we're at the bottom of the hour. That's where we'll break and come back and resume Captain Crunch's story. John Draper, aka Captain Crunch, the man who had the phone company for some time by the throat. He is a legend, and he'll be back. This is CBC.
 
 [01:01:14] Art Bell:  
-Well, all right, back now to Captain Crunch, and here he was in the not so gentle hands, no doubt, of the FBI, and they had you in custody. They had you in pokey, in fact, right? Right. So, what happened?
+Well, all right, back now to Captain Crunch, and here he was in the not so gentle hands, no doubt, of the FBI, and they had you in custody. They had you in pokey, in fact, right?
+
+[01:01:33] John Draper:  
+Right.
+
+[01:01:34] Art Bell:  
+So, what happened?
 
 [01:01:37] John Draper:  
-So, well, I stayed in the holding tank about four
+So, well, I stayed in the holding tank about four hours.
 
 [01:01:40] Art Bell:  
-Hours.
+Yep. Bad place.
 
 [01:01:41] John Draper:  
-Yep. Then I got to see the magistrate in the morning.
+Then I got to see the magistrate in the morning.
 
 [01:01:44] Art Bell:  
 Yep.
@@ -1244,10 +1259,10 @@ Yeah.
 I only gave, I only showed him the arrest warrant and the police report that I was handed, which was public information knowledge anyway. I mean, they could have gotten it, and I found out later that it was okay to do. I went to my attorney's place who prepared the case, and they basically had.
 
 [01:03:00] Art Bell:  
-What did he say to you? Did he say, "Hey, John, you're screwed"? No,
+What did he say to you? Did he say, "Hey, John, you're screwed"?
 
 [01:03:04] John Draper:  
-He didn't. He said he was very methodical and very businesslike. He says, "Well, let's see what they got."
+No, he didn't. He said he was very methodical and very businesslike. He says, "Well, let's see what they got."
 
 [01:03:10] Art Bell:  
 Yeah.
@@ -1325,13 +1340,19 @@ If I pled guilty to one of the crimes.
 Possession?
 
 [01:04:29] John Draper:  
-No, I. On Title 18, Section 1343, fraud wire.
+No, I. On Title 18, Section 1343, fraud by wire.
 
 [01:04:33] Art Bell:  
-Fraud by what? What kind of fraud, then? Yeah,
+Fraud by wire. Wire fraud, they call it.
+
+[01:04:36] John Draper:  
+Yeah.
+
+[01:04:37] Art Bell:  
+I see.
 
 [01:04:37] John Draper:  
-I see. After I pled guilty to that, I was able to, in the five years, go and have it expunged from my record as part of the deal.
+So, after I pled guilty to that, I was able to, in the five years, go and have it expunged from my record as part of the deal.
 
 [01:04:51] Art Bell:  
 So it has now been expunged.
@@ -1367,16 +1388,19 @@ And so they, it was like I assumed that they probably contact me because they're
 Well, yeah, but that is what a lot of companies like that do. I mean, these days, the best of the computer hackers-a subject yet to be covered, really-are frequently hired by companies to protect them from their brother.
 
 [01:06:16] John Draper:  
-Yeah, they made a bad decision not to hire me, because if they would have hired me, I would have-I certainly would have signed a non-disclosure agreement. I certainly would have shut up. But instead, they threw me in jail, and while I was in jail, I was exposed to the kind of people that shouldn't have that kind of technology. And I had classes in jail. I taught everybody how to
+Yeah, they made a bad decision not to hire me, because if they would have hired me, I would have-I certainly would have signed a non-disclosure agreement. I certainly would have shut up. But instead, they threw me in jail, and while I was in jail, I was exposed to the kind of people that shouldn't have that kind of technology. And I had classes in jail. I taught everybody how to do it.
 
 [01:06:38] Art Bell:  
-Do it. You-you did what? You taught them in jail how to operate blue boxes and whistles and all that.
+You did what? You taught them in jail how to operate blue boxes and whistles and all that? Really?
 
 [01:06:45] John Draper:  
-Oh, everything they wanted to know. Oh, John.
+Oh, everything they wanted to know.
 
-[01:06:48] Art Bell:  
-I've heard that our penal institutions are the universities of crime.
+[01:06:47] Art Bell:  
+Oh, John. I've heard that our penal institutions are-
+
+[01:06:51] John Draper:  
+They're universities of crime.
 
 [01:06:53] Art Bell:  
 Universities of crime, and you were a professor.
@@ -1693,13 +1717,16 @@ People want their privacy, but at the same time, criminals can certainly communi
 Well, okay. Here's an old one. Maybe you can answer, Captain. One of the other whistles in use at the time. I don't know this to be true. He says the Oscar Wire
 
 [01:16:52] John Draper:  
-Oscar Mayer Wiener Whistle.
+Oscar Mayer Wiener Whistle, yeah.
 
 [01:16:53] Art Bell:  
 Yeah.
 
-[01:16:53] John Draper:  
-The Wiener Whistle is. Wait, wait a minute. Now he goes on. Lots of hot dogs were consumed by blind teenage kids in in search of that wonderful whistle. Dave in Bicyalia, California. True.
+[01:16:54] John Draper:  
+That is another whistle that-
+
+[01:16:55] Art Bell:  
+Wait, wait a minute. Now he goes on. Lots of hot dogs were consumed by blind teenage kids in search of that wonderful whistle. Dave in Visalia, California. True?
 
 [01:17:04] John Draper:  
 That is true.
@@ -2940,8 +2967,11 @@ Do you think that they occasionally listen to this or that?
 [01:57:39] John Draper:  
 Oh, I'm sure of it. I mean, but they're not going to tell anybody. Certainly not going to tell their boss. However, the phone company the phone company also has got a pretty effective, so they claim, a pretty effective way of monitoring their employees.
 
-[01:57:54] John Draper:  
-It's not uncommon for the phone company to monitor the operators and how they perform by doing spot check monitoring of calls.
+[01:57:52] Art Bell:  
+Well, you would think so.
+
+[01:57:52] John Draper:  
+For instance, it's not uncommon for the phone company to monitor the operators and how they perform by doing spot check monitoring of calls.
 
 [01:58:07] John Draper:  
 But they don't monitor the calls primarily to learn what people are talking about. They only monitor the calls along with to learn that the operator is doing her job correctly and that she's processing the calls fast enough.
@@ -5562,7 +5592,10 @@ I think that with the software programs out there now that prevent children gett
 Sure, it's really the only way. It's called personal responsibility.
 
 [03:16:26] Caller 45:  
-Yeah, exactly, and it should start in the home and with the family, and Listen,
+Yeah, exactly, and it should start in the home and with the family, and nowhere else.
+
+[03:16:31] Art Bell:  
+Well, that's right. Listen, um, let-
 
 [03:16:33] Caller 45:  
 I have a question for you, Art.

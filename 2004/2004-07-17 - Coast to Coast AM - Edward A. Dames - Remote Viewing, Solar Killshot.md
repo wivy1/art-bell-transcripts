@@ -674,10 +674,10 @@ Yeah.
 Afraid of and this fear born of what Ed?
 
 [01:02:13] Edward A. Dames:  
-Because this was outside the box, way outside the box.
+Because this was outside the box, way outside the box. In fact, it was nowhere near the box.
 
-[01:02:17] Art Bell:  
-In fact, Ed, were they afraid that their own minds were being read? I mean, fear this deep and primal has to come from something like that. I mean, it was
+[01:02:18] Art Bell:  
+Were they, were they- Ed, were they afraid that their own minds were being read? I mean, fear this deep and primal has to come from something like that. I mean, it was
 
 [01:02:27] Edward A. Dames:  
 No, no, what? Not on the part of the military. It was for Congress, though. The members of the Senate Intelligence Committee who were briefed, and I won't mention names, who were briefed on this the unit, they were afraid that some of their secrets and many of them had a lot to hide.

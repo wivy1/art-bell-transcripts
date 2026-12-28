@@ -1387,10 +1387,13 @@ I've noticed the difference in her voice. I'd say definitely with the new update
 If you had an opportunity, sir, if let's say you're dying, you've got a diagnosis really bad, something awful, and you're offered the opportunity to hook up your brain to a computer and to continue to live as long as you wish in the computer, would you accept that instead of the obvious alternative?
 
 [01:22:20] Caller 21 (Mario):  
-Very good question. It would depend, I think, on the quality of life.
+Very good question. It would depend, I think, on the quality of life. Because-
 
-[01:22:27] Caller 21 (Mario):  
-Well, the quality of life would be the senses that I have now.
+[01:22:27] Art Bell:  
+Well, the quality of life would be-
+
+[01:22:28] Caller 21 (Mario):  
+I have the senses that I have now?
 
 [01:22:31] Art Bell:  
 Well, it would be the internet. You would be hooked up to the internet.

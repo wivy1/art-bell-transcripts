@@ -1613,7 +1613,19 @@ I'm sorry.
 I knew through the night I've known that it was kind of useless because of the way you are. But-
 
 [02:37:48] Sean David Morton:  
-I'm trying to talk over it and it's- But as far as the Hopi prophecies coming true, that the ones that are left now have to do with the Lodge in the sky, which is now being completed about 2004 or so, and you know this great decision that has to come, where many people are going to have to make the decision as to whether or not to live more in tune with the Earth or else, and with themselves or you know face mass destruction if we make the choice to live more in tune with the Earth and they believe that the corn will grow again. That Maasaw returns, the Great White Brother, or as the Sioux believe, that it's going to be a woman, a female Messiah, the Great White Buffalo Calf Woman actually returns, and you know teaches us the ways of peace, and we all live happily ever after.
+I'm trying to talk over it and it's- But as far as the Hopi prophecies coming true, that the ones that are left now have to do with the Lodge in the sky, which is now being completed about 2004 or so, and you know this great decision that has to come, where many people are going to have to make the decision as to whether or not to live more in tune with the Earth-
+
+[02:38:07] Art Bell:  
+Or else.
+
+[02:38:07] Sean David Morton:  
+And with themselves or, you know, face mass destruction. If-
+
+[02:38:11] Art Bell:  
+Right.
+
+[02:38:12] Sean David Morton:  
+If we make the choice to live more in tune with the Earth, then they believe that the corn will grow again. That Maasaw returns, the Great White Brother, or as the Sioux believe, that it's going to be a woman, a female Messiah, the Great White Buffalo Calf Woman actually returns, and you know teaches us the ways of peace, and we all live happily ever after.
 
 [02:38:31] Art Bell:  
 All right, Sean, east of the Rockies, you're on the air with Sean David Morton. Hi.

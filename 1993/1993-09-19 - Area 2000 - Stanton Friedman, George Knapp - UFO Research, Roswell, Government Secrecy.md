@@ -109,9 +109,15 @@ Well, give me a couple of healthy directions to look, then, George. Where, if I 
 Lazar, basically. Lazar. Stan has had significant doubts about Lazar all the way along. He has done, I think, in fairness to him, he has done a lot more research than just about any of the other people who've been down on Lazar and the Area 51 story. In fact, I'm certain that he's done more. A lot of people have taken shots at this area, but have based it on nothing more than gut hunches or scuttlebutt or whatever. Stan has actually tried to do some work. We still have disagreements about the nature of his research and his findings, but as I said, I think that's really a fairly healthy thing for this kind of a field. He knows a lot about UFOs, as much as anyone in the world. I think no one has worked harder to add credibility to the field. I look forward to hearing him tonight, and I look forward to hearing him here in Las Vegas.
 
 [00:12:38] Art Bell:  
-Good enough, George. I really appreciate it. Okay, and filling in a little bit on the other side for Linda as well, in a way.
+Good enough, George. I really appreciate it.
 
-[00:12:44] Art Bell:  
+[00:12:41] George Knapp:  
+Okay.
+
+[00:12:41] Art Bell:  
+And filling in a little bit on the other side for Linda as well, in a way.
+
+[00:12:44] George Knapp:  
 We'll be back.
 
 [00:12:45] Art Bell:  
@@ -983,32 +989,23 @@ All right, we've got it. Good. Let's keep moving. Line three. Good evening. You'
 [01:34:26] Caller 7:  
 Good evening. I had a couple of questions concerning previous topics on the show: one UFO question, one physics. I'd like to ask your opinion of the Pope diary story and of Al Bielek.
 
-[01:34:43] Unknown Speaker 3:  
-I'm glad.
-
-[01:34:44] Art Bell:  
-Oh, I'm glad you asked about that. Let's start with the.
-
-[01:34:47] Caller 7:  
-I sent, I faxed to you, Stan, the Pope's predictions for 2000.
+[01:34:43] Art Bell:  
+I'm gla- Oh, I'm glad you asked about that. Let's start with the- I sent, I faxed to Sta- to you, Stan, the Pope's predictions for 2000.
 
 [01:34:55] Stanton Friedman:  
 Yeah, I read the story with interest, obviously, because if it's a legitimate story, it's very important. It's pretty dynamic stuff, to say the least, as you know.
 
-[01:35:05] Unknown Speaker 4:  
-Yes. Yes.
+[01:35:05] Art Bell:  
+Yes, indeed. Yes.
 
 [01:35:06] Stanton Friedman:  
 I at best put it in my gray basket. The world isn't black or white in my viewpoint. It's maybe most of the time it's gray, and I was struck that the tone of many parts of the article reflected that what I see in all Weekly World News, where we have authorities say it was 100% authentic, but they didn't mention the authority.
 
 [01:35:31] Art Bell:  
-But, you see the face in Mars picture from the Weekly?
+Yeah, d'you see the face in Mars picture from the Weekly?
 
-[01:35:34] Art Bell:  
-Yeah, yeah, there's a good example.
-
-[01:35:36] Stanton Friedman:  
-How about the Hillary Clinton holding an alien baby too?
+[01:35:34] Stanton Friedman:  
+Yeah, yeah, there's a good ex- How about the Hillary Clinton holding an alien baby too?
 
 [01:35:39] Art Bell:  
 Yeah, that was good.
@@ -1141,7 +1138,7 @@ All right.
 [01:39:51] Caller 10:  
 I wanted to ask him about men in black.
 
-[01:39:55] Unknown Speaker 5:  
+[01:39:55] Stanton Friedman:  
 Yeah.
 
 [01:39:55] Caller 10:  
@@ -1257,7 +1254,7 @@ Yeah, and also that all you got to do is accelerate protons. Well, that's a big 
 All right, we've hardly got any time left, and too many people who want to talk to you. Very quickly, line three, you're on the air with Stanton Friedman.
 
 [01:45:42] Caller 14:  
-I'm thinking of Al Bielek. How did it work?
+Hi, your opinion of Al Bielek. How did it work?
 
 [01:45:45] Art Bell:  
 Right, thank you. That was it.
@@ -1266,12 +1263,12 @@ Right, thank you. That was it.
 Yes, very quickly because we're about out of time. Al Bielek.
 
 [01:45:50] Stanton Friedman:  
-Listen to Al Bielek. I do not think he was reborn as a different person and that he got a Ph.D. from Harvard as Cameron in 1939. I think it's a phony baloney story.
+I've listened to Al Bielek. I do not think he was reborn as a different person and that he got a Ph.D. from Harvard as Cameron in 1939. I think it's a phony baloney story.
 
 [01:46:00] Art Bell:  
 You don't buy it.
 
-[01:46:01] Unknown Speaker 6:  
+[01:46:01] Unknown Speaker 3:  
 Al, please.
 
 [01:46:02] Art Bell:  
@@ -1295,5 +1292,5 @@ Thank you.
 [01:46:35] Art Bell:  
 Good evening, and I'm afraid everybody, that is it. The clock is the clock. We've got to go. We'll be back once again next Sunday evening at 8 o'clock with more Area 2000, 8 to 10 o'clock, right here. I'm Art Bell. Good evening.
 
-[01:46:53] Unknown Speaker 7 (recording):  
+[01:46:53] Unknown Speaker 4 (recording):  
 The preceding program was made possible by a grant from the Bigelow Foundation. This has been Area 2000, a program that introduces our listeners to the scientific approach for discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation, please call during the week between 9 a.m. and 5 p.m. Area code 702-456-1606. Ask for Angela Thompson. That's area code 702-456-1606. And be with us next Sunday evening at eight for another edition of Area 2000.

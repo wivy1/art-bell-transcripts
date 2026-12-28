@@ -1783,16 +1783,25 @@ No, I know that for a fact.
 [02:03:33] Art Bell:  
 For a fact.
 
-[02:03:34] Bob Lazar:  
-Yeah. I don't. I don't.
+[02:03:36] Bob Lazar:  
+Yeah. I don't. I don't. Well.
 
-[02:03:40] Art Bell:  
-Well. What? Why?
+[02:03:43] Art Bell:  
+Well? What? Why?
 
-[02:03:44] Art Bell:  
-No, go ahead. Just whisper it in my ear.
+[02:03:45] Bob Lazar:  
+I just-
 
-[02:03:47] Bob Lazar:  
+[02:03:47] Art Bell:  
+No, go ahead.
+
+[02:03:48] Bob Lazar:  
+Hmm.
+
+[02:03:49] Art Bell:  
+Just whisper it in my ear.
+
+[02:03:50] Bob Lazar:  
 Yeah, I pretty much know that for a fact.
 
 [02:03:56] Art Bell:  

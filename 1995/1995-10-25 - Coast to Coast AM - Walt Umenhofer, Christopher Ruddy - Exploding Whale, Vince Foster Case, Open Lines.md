@@ -164,7 +164,7 @@ Yeah, it was a huge mushroom cloud, and this thing was red and black and white, 
 Yes, it does that.
 
 [00:15:23] Walt Umenhofer:  
-And all of a sudden, everybody realized, "Oh God!"
+And all of a sudden, everybody realized, "Oh God! Here it comes!"
 
 [00:15:27] Art Bell:  
 In other words, they were blown to such a high altitude that the wind began to grab them.

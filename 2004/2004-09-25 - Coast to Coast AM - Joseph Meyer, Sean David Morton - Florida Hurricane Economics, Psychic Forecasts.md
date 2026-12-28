@@ -95,7 +95,13 @@ So some people, I heard some people on CNN saying it's better to wait. You might
 Well, through Hurricane Ivan, we had over 2 million people without power, and we were without power here for several days. And when the power did come on, it was really not too reliable. So I think so far with the storm having made landfall about two hours ago, we already have over 150,000 people without power.
 
 [00:09:48] Art Bell:  
-Oh, I've heard higher figures, perhaps than even that, and I guess it's going up by the minute. Most of the correspondents who were saying they were seeing, you know, transformers exploding, say now they're seeing them much further into the distance. So then, obviously, it's spreading, and the amount of geography in Florida covered by possible or probable even power outages is gigantic.
+Oh, I've heard higher figures, perhaps than even that, and I guess it's going up by the minute.
+
+[00:09:54] Joseph Meyer:  
+Yes, it is.
+
+[00:09:54] Art Bell:  
+Most of the correspondents who were saying they were seeing, you know, transformers exploding, say now they're seeing them much further into the distance. So then, obviously, it's spreading, and the amount of geography in Florida covered by possible or probable even power outages is gigantic.
 
 [00:10:12] Joseph Meyer:  
 Yes, it is. We have two main problems in Florida. Or number one, we have a shortage of building materials in which to make repairs, and secondly, we have a shortage of manpower in which to come ahead and facilitate those repairs. So the damage from the previous storms, in a lot of instances, has not been fully repaired.

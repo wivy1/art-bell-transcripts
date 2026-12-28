@@ -292,10 +292,10 @@ Well, it's in a it shows up in a government document, and it was like about thre
 Now, well, we didn't mention this where we first covered it, but when we go back to a specific document that we uncovered in the course of our research, and it was a book called "Unless Peace Comes," and within that book was a chapter written by Gordon J. F. MacDonald, who was a geophysicist at UCLA specializing in problems of warfare, and he was also a science advisor to Lyndon Baines Johnson, and the chapter he wrote for that book was called "How to Wreck Your Environment." Kind of a catchy name, I guess. But it was before the environmental movement. It was written in 1969, and he speaks very clearly and concisely about the use of small inputs to create large outputs. And what he describes in that particular chapter is triggering events that might cause earth movement, tidal waves, an Antarctic meltdown, in terms of as a weapon system. And he also discusses the ability to electronically stroke the ionosphere in a certain and specific way that would cause behavior modification over a very large geographic area. That's 1969 by a scientist who had world-renowned credibility and certainly credibility with the president of the United States at the time, Lyndon Johnson.
 
 [01:05:42] Art Bell:  
-All right, isn't that the possible equivalent of sneaking up behind a sleeping tiger and poking it with a stick? Yeah,
+All right, isn't that the possible equivalent of sneaking up behind a sleeping tiger and poking it with a stick?
 
-[01:05:48] Nicholas J. Begich:  
-The same idea. You know, it's a non-linear event, and let me describe a non-linear event because it's one of the things that the military is predicting in the course of their writings about HAARP. And a way to visualize it, a scientist named Al Zelinsky sent us this analogy recently, and what he said is, you know, stack or line up dominoes from where you're sitting all the way to Paris, and you hit the first one with a 10 gram weight, and the energy released as it travels along to Paris is much greater than 10 grams. But then he said, now picture that same set of dominoes with each domino say increasing a half a percent in size with each each successive domino, so that by the time you hit Paris, you've got one about the size of the Eiffel Tower crushing it. You still hit the first one with the 10 gram weight,
+[01:05:49] Nicholas J. Begich:  
+Yeah, the same idea. You know, it's a non-linear event, and let me describe a non-linear event because it's one of the things that the military is predicting in the course of their writings about HAARP. And a way to visualize it, a scientist named Al Zelinsky sent us this analogy recently, and what he said is, you know, stack or line up dominoes from where you're sitting all the way to Paris, and you hit the first one with a 10 gram weight, and the energy released as it travels along to Paris is much greater than 10 grams. But then he said, now picture that same set of dominoes with each domino say increasing a half a percent in size with each each successive domino, so that by the time you hit Paris, you've got one about the size of the Eiffel Tower crushing it. You still hit the first one with the 10 gram weight,
 
 [01:06:43] Art Bell:  
 And at the end you crush the Eiffel.
@@ -1317,7 +1317,13 @@ You can actually listen to the sounds of the Earth, and I must tell you, I have 
 Really?
 
 [02:58:33] Art Bell:  
-Yeah. I could describe it as it almost sounds like the Earth has gas.
+Yeah.
+
+[02:58:35] Caller 18 (Mister Nomad):  
+Do you think-
+
+[02:58:36] Art Bell:  
+I could describe it as it almost sounds like the Earth has gas.
 
 [02:58:41] Caller 18 (Mister Nomad):  
 You think this might be caused by the HAARP project?

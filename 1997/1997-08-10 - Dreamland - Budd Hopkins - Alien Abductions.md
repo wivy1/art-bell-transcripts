@@ -437,10 +437,10 @@ Fascinating.
 In Japanese, and it's been in Taiwan. Chinese on Taiwan, but the mainland Chinese are taking it now. So it's literally been a worldwide book, and of course, I just negotiated to have Ballantine continue issuing *Missing Time*, which is now 16 years old. So these books have had a tremendous readership, and I think that all of these things collectively have added up to a situation where the government or whatever the powers are or the more conservative side is are really having trouble putting this all away.
 
 [00:47:55] Art Bell:  
-How many books? How many books have you actually sold now altogether?
+How many books? How many books have you actually sold now altogether? Do you know?
 
 [00:47:58] Budd Hopkins:  
-That I do not know I'm a very poor business person. I have yet to master reading a royalty sheet, even if it's in English. But many many books.
+That I do not know. Actually, I'm a very poor business person. I have yet to master reading a royalty sheet, even if it's in English. But many many books.
 
 [00:48:13] Art Bell:  
 Yes. Probably millions.

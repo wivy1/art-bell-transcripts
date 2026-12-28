@@ -492,7 +492,13 @@ Yeah. So for example, when I would pop into view in front of Ford's Theater and 
 So is that you, in effect, creating a small paradox?
 
 [01:07:46] Andrew D. Basiago:  
-Well, I don't think we should think of the disparate timelines as paradoxical per se. I think we should think instead of the fact.
+Well, I don't think we should think of the disparate timelines as paradoxical per se. I think we should think instead-
+
+[01:07:52] Art Bell:  
+No?
+
+[01:07:52] Andrew D. Basiago:  
+Of the fact that the multiverse-
 
 [01:07:53] Art Bell:  
 Yes, but you've got change. You've got change.

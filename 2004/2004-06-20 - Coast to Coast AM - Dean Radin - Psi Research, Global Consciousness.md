@@ -343,10 +343,10 @@ I want to thank those truckers for knowing what they're doing because if he put 
 [00:28:29] Art Bell:  
 Gotcha. All right. Well, they do know what they're doing, and they're an amazing force out across this country. A lot of them listening to this program on a nightly basis, and I can tell you that for sure because no matter where I go with my RV when I'm in the RV, the truckers will recognize me, and of course the program. And I know darn well that if I were out there in the middle of the night driving out across the country, this is indeed what I would be listening to.
 
-West of the Rockies, you are on the air.
+West of the Rockies, you are on the air. Hi.
 
 [00:29:03] Caller 3 (Blair):  
-Hi. Hi, Art. How are you doing tonight? This is Blair in Sedona.
+Hi, Art. How are you doing tonight? This is Blair in Sedona.
 
 [00:29:05] Art Bell:  
 Blair, hi.

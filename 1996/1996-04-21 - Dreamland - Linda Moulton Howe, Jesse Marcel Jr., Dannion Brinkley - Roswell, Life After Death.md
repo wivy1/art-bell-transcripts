@@ -1251,11 +1251,8 @@ The same way with this issue, the same way with near-death experiences, the same
 [01:51:37] Art Bell:  
 All right, Dannion, first-time caller line. You're on the air with Dannion Brinkley. Hello.
 
-[01:51:41] Art Bell:  
-Hello.
-
 [01:51:41] Caller 4:  
-How are you, Art?
+Hello. How are you, Art?
 
 [01:51:42] Art Bell:  
 Just fine. Where are you?

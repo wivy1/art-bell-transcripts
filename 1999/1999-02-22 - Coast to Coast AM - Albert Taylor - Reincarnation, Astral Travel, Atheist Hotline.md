@@ -1564,7 +1564,13 @@ All right.
 There's got to be another explanation.
 
 [01:16:45] Art Bell:  
-Let's take what he was discussing or what I said. In other words, it is repeatable. OBEs are repeatable, right?
+Let's take what he was discussing or what I said. In other words, it is repeatable. OBEs are repeatable.
+
+[01:16:53] Albert Taylor:  
+Yeah.
+
+[01:16:54] Art Bell:  
+Right?
 
 [01:16:54] Albert Taylor:  
 Yes.
@@ -1573,7 +1579,13 @@ Yes.
 And they are verifiable.
 
 [01:16:56] Albert Taylor:  
-Yes. Robert Monroe did some excellent work on laboratory work that's documented in his first book, I believe, where he was able to affect some needles in another room, an isolated room, in an adjacent to where he was lying down. There's tons of other information on the subject where people have been able to recall information. In my book, I didn't know the woman slept separately than her husband. I didn't know she slept with a heating pad on her leg until I saw that, and then I verified it later. So I was amazed. This and the thing about this is, it's not a contemporary thing. It's not something that just popped up with New Age in the '90s or '80s. It's older than the hills, and people have been talking about this for a very, very long time. And they're talking about the same things today as they were talking about thousands of years ago. So it's a phenomenon that has been shrouded in categories like occult. It's been labeled with fear-based condemnations, like it's the work of the devil.
+Yes. Robert Monroe did some excellent work-
+
+[01:17:01] Art Bell:  
+He sure did.
+
+[01:17:01] Albert Taylor:  
+On laboratory work that's documented in his first book, I believe, where he was able to affect some needles in another room, an isolated room, in an adjacent to where he was lying down. There's tons of other information on the subject where people have been able to recall information. In my book, I didn't know the woman slept separately than her husband. I didn't know she slept with a heating pad on her leg until I saw that, and then I verified it later. So I was amazed. This and the thing about this is, it's not a contemporary thing. It's not something that just popped up with New Age in the '90s or '80s. It's older than the hills, and people have been talking about this for a very, very long time. And they're talking about the same things today as they were talking about thousands of years ago. So it's a phenomenon that has been shrouded in categories like occult. It's been labeled with fear-based condemnations, like it's the work of the devil.
 
 [01:18:06] Art Bell:  
 How do you know it isn't?
@@ -1814,6 +1826,9 @@ Yeah. Hi. This is, uh, Bob.
 
 [01:31:53] Albert Taylor:  
 Hello, Ed.
+
+[01:31:55] Caller 6 (Bob):  
+Hello?
 
 [01:31:55] Art Bell:  
 Hello.
@@ -2086,7 +2101,7 @@ Right.
 But you know, but I don't think we are as separate as we think we are from things that aren't human.
 
 [01:50:18] Caller 7 (John):  
-Right, they've got to be there though, I'm sure, because they have a personality. They might not be able to reason or talk, but you can tell that there's something in there, you know, especially when they give you those certain kinds of looks, like my cat does. It makes me think like there's a-
+Right, they've got to be there though, I'm sure, because they have a personality. They might not be able to reason or talk, but you can tell that there's something in there, you know, especially when they give you those certain kinds of looks, like my cat does. It makes me think like there's a person in there.
 
 [01:50:32] Art Bell:  
 Yeah, either that or we are attaching emotions and reactions to these animals that we should not be doing, and it's a human thing to do.

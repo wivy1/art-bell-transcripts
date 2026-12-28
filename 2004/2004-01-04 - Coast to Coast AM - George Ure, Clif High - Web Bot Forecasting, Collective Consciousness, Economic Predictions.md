@@ -512,13 +512,19 @@ Yeah, he's always dodging me.
 Well, I don't know.
 
 [00:31:37] Caller 7:  
-The cat is always, you know, finding different places to sleep
+And the cat is always-
+
+[00:31:38] Art Bell:  
+The cat-
+
+[00:31:38] Caller 7:  
+you know, finding different places to sleep because I do that.
 
 [00:31:39] Art Bell:  
-Because even the cat, huh? Well, I mean, they finally get fed up. It's like, hey, there's other places I can lay down.
+Even the cat, huh? Well, I mean, they finally get fed up. It's like, hey, there's other places I can lay down.
 
 [00:31:45] Caller 7:  
-But she always sleeps on my feet.
+Yeah. But she always sleeps on my feet.
 
 [00:31:47] Art Bell:  
 I see. Well, one of these times you're liable to propel her to the ceiling. All right. Well, listen, I really don't know what to tell you, and I don't know how to be of help to you, except I don't know, maybe you should wear gloves at night or something.
@@ -1700,7 +1706,13 @@ Huh. That's been your one instance of running into another entity, if you will.
 Correct. We've discovered no one else's code or software, but once the Chinese became aware of us, we were suddenly a little hot spot from all over the planet.
 
 [01:40:30] Art Bell:  
-And then the onslaught, I guess, huh? Correct. Was it your view that they were trying to that they recognized perhaps that you were not a large enough operation, and that attacking you electronically would prevent you from progressing?
+And then the onslaught, I guess, huh? They-
+
+[01:40:33] Clif High:  
+Correct.
+
+[01:40:33] Art Bell:  
+Was it your view that they were trying to- that they recognized perhaps that you were not a large enough operation, and that attacking you electronically would prevent you from progressing?
 
 [01:40:48] Clif High:  
 No, that was not my that's not my opinion. I think that what they were attempting to do was to probe and see exactly what I was doing. It's relatively rare to encounter other intelligent agents on the net and to be able to see that your source code, for instance, in this case, was taken. So they must have been rather startled, just as I was, and so I think they were just more curious as to well, what's this guy doing?

@@ -467,7 +467,19 @@ Yes, Reuters.
 Great, great. But how come you never told us that? And I had.
 
 [00:32:29] Art Bell:  
-Well, my dear, I have. You just, you might have missed it. I've been on the air for years and years and years. You're very welcome. You're very welcome. Sure, it was a Reuters story. Every now and then, I used to dig that story out and have the website post it. Quite a remarkable story, and I wonder what the Japanese. Well, when they get to the mantle, or even previous to getting to the mantle, between where we now stand and the mantle, is where the Siberians would have been. So the Japanese are going to drill right through hell. West of the Rockies, you're on the air. Hi.
+Well, my dear, I have.
+
+[00:32:30] Caller 7:  
+Well, I've missed it.
+
+[00:32:30] Art Bell:  
+You just, you might have missed it. I've been on the air
+
+[00:32:33] Caller 7:  
+Thanks a lot.
+
+[00:32:33] Art Bell:  
+for years and years and years. You're very welcome. You're very welcome. Sure, it was a Reuters story. Every now and then, I used to dig that story out and have the website post it. Quite a remarkable story, and I wonder what the Japanese. Well, when they get to the mantle, or even previous to getting to the mantle, between where we now stand and the mantle, is where the Siberians would have been. So the Japanese are going to drill right through hell. West of the Rockies, you're on the air. Hi.
 
 [00:33:05] Caller 8 (Brian):  
 Good evening, Art. Brian on KNZR from Bakersfield.
@@ -1820,16 +1832,16 @@ I guess there's that, but still, when you get down to the true, honest-to-God, s
 Yes.
 
 [01:56:36] Art Bell:  
-It demands...
+It demands
 
 [01:56:37] William A. Tiller:  
 No, I agree.
 
-[01:56:39] Art Bell:  
-The data that we now have that's in these books will slowly make a change.
+[01:56:38] Art Bell:  
+to be seen.
 
-[01:56:45] William A. Tiller:  
-There's no doubt of it in my mind. It just occurs more slowly than I would like.
+[01:56:39] William A. Tiller:  
+The data that we now have that's in these books will slowly make a change. There's no doubt of it in my mind. It just occurs more slowly than I would like.
 
 [01:56:51] Art Bell:  
 Well, you've filled in a few blanks for me about some of it that I certainly didn't know. I certainly didn't know about the through the Earth part, that it

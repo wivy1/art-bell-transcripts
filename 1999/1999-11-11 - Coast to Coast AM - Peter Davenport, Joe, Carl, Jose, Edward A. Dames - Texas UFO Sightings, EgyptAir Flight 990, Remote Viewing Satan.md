@@ -2555,8 +2555,8 @@ Right.
 [03:13:41] Caller 5 (Kyle):  
 And if you can't tell that, how about who killed JFK?
 
-[03:13:45] Art Bell:  
-I've talked about that on our show before.
+[03:13:47] Edward A. Dames:  
+I've talked about that on Art's show before.
 
 [03:13:49] Art Bell:  
 Yeah, but once again, why don't you give him what you got very quickly?

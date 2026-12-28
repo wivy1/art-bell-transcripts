@@ -119,7 +119,13 @@ Dead, you thought?
 Dead, absolutely.
 
 [00:09:56] Art Bell:  
-Then you also finally had time to notice an object hovering in the woods nearby, which we call the obelisk. A lot of people think, and I thought originally that it was some sort of transport craft, but obviously it wasn't big enough for that. A hovering obelisk- is that fair? Yeah, not obelisk. Sort of a- I don't know. How do you describe it?
+Then you also finally had time to notice an object hovering in the woods nearby, which we call the obelisk. A lot of people think, and I thought originally that it was some sort of transport craft, but obviously it wasn't big enough for that. A hovering obelisk- is that fair?
+
+[00:10:13] Jonathan Reed:  
+Yeah.
+
+[00:10:14] Art Bell:  
+Not obelisk. Sort of a- I don't know. How do you describe it?
 
 [00:10:16] Jonathan Reed:  
 Well, we coined the name obelisk because it's a marquise-type, diamond-shaped, laying it on its side. It was approximately 4 feet wide, two and a half to three feet high, and about nine, nine and a half feet long.

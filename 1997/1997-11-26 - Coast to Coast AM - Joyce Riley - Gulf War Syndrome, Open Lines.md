@@ -203,7 +203,19 @@ No, I can't. I try. I really try, but you know, there's it's so interesting that
 I know. No.
 
 [00:28:28] Art Bell:  
-Do the wild thing. It's 702-727-1295. Now, now wait a minute! Wait a minute! You can't say that on the air. Oh, rat. Well, you can't say that word on the air. That's a you know four letter word. That's one of the deadliest.
+Do the wild thing. It's 702-727-1295.
+
+[00:28:34] Caller 2 (Jessie):  
+Now, I have-
+
+[00:28:35] Art Bell:  
+Now wait a minute! Wait a minute! You can't say that on the air.
+
+[00:28:38] Caller 2 (Jessie):  
+Oh, rats.
+
+[00:28:40] Art Bell:  
+Well, you can't say that word on the air. That's a you know four letter word. That's one of the deadliest.
 
 [00:28:46] Caller 2 (Jessie):  
 Oh, really?
@@ -212,16 +224,22 @@ Oh, really?
 Oh, yeah. You can't.
 
 [00:28:48] Caller 2 (Jessie):  
-Oh, right. George Carlin
+Oh, right. George Carlin, all the things you can't say.
 
 [00:28:49] Art Bell:  
-All that's right.
+That's right.
 
 [00:28:49] Caller 2 (Jessie):  
-Okay, I got it. Well, okay. He gives me a hack. How's that?
+Okay, I got it. Well, okay. He gives me heck. How's that?
 
 [00:28:53] Art Bell:  
-He gives you. He gives you. Well, fertilizer would imply.
+He gives you-
+
+[00:28:53] Caller 2 (Jessie):  
+Is that better?
+
+[00:28:54] Art Bell:  
+He gives you- Well, fertilizer would imply.
 
 [00:28:57] Caller 2 (Jessie):  
 Yeah, it's a little beyond that. But the reason I've tried getting a hold of Whitley.

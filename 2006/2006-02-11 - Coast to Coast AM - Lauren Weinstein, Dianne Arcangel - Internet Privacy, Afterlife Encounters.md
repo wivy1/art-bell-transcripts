@@ -1605,7 +1605,13 @@ They just set their little recording device, their little recorder, and captured
 Well, that's exactly what might have been. I can clearly see in that area the people that I deal with these GIS people who are not profiteers. They don't write books. They don't take money for what they do. They're just fascinated with this. They're a group, and they do it. And the fact that they don't, you know, write books-no offense-or whatever, you know, gives them, in my mind, anyway, some credibility. They just do this and spend their own money on it. That's that. They've never, in all the years I've interviewed them, asked for a thing. So, you know, it's quite interesting. They tend to go to graveyards and prisons and mental hospitals, and so they get associated material that you would expect to get in those places. If in fact these tape loops that we were talking about earlier really are true.
 
 [02:03:22] Dianne Arcangel:  
-And perhaps maybe that's why they, and perhaps they are getting real spirit voices, and maybe that's why, because they're not going at it professionally, they're not out writing books, as you say, or taking money or charging for it or anything like that.
+And perhaps maybe that's why they, and perhaps they are getting real spirit voices, and maybe that's why, because they're not going at it professionally, they're not out writing books, as you say, or-
+
+[02:03:32] Art Bell:  
+No.
+
+[02:03:32] Dianne Arcangel:  
+Taking money or charging for it or anything like that.
 
 [02:03:35] Art Bell:  
 No.

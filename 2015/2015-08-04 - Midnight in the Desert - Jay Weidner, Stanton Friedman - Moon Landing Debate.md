@@ -1251,7 +1251,7 @@ That's quite all right, Charlie. Proceed.
 I'm with you, real quickly. Two comments. Gus Grissom, the Lemon Man, was murdered. And two things that Art knows about. Many things Art knows that he's smarter than his guests a lot of the time.
 
 [02:04:53] Art Bell:  
-No,
+No, I'm not.
 
 [02:04:54] Caller 6 (Charlie):  
 He keeps asking. Why do the astronauts who went to the moon keep saying they have no memories? Last thing, question. Are you two gentlemen exasperated with people who will not just build a door the same size as the ship, put on the suit, and try to get through it?

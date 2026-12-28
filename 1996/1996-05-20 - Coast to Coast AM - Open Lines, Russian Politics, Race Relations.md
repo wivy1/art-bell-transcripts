@@ -91,25 +91,28 @@ Okay. Thanks.
 Bye. West of the Rockies, you're on the air.
 
 [00:27:42] Caller 2 (Buzz the Radio Spy):  
-Good morning, Art.
-
-[00:27:43] Caller 2 (Buzz the Radio Spy):  
-Buzz the Radio Spy.
+Good morning, Art. Buzz the Radio Spy.
 
 [00:27:44] Art Bell:  
 Yes. How you doing, Buzz?
 
 [00:27:45] Caller 2 (Buzz the Radio Spy):  
-Oh, long time no talk. To indeed. Yes, and one of the things you mentioned is about the Eon-4.
+Oh, long time no talk to.
+
+[00:27:47] Art Bell:  
+Indeed.
+
+[00:27:48] Caller 2 (Buzz the Radio Spy):  
+Yes, and one of the things you mentioned is about the Eon-4.
 
 [00:27:54] Art Bell:  
 You bet.
 
 [00:27:55] Caller 2 (Buzz the Radio Spy):  
-And you did mention about hoax pages, and through Keith's work, you know my hoax page that I set up on April Fool's Day drew a lot of paranoid people. You know, so there are some out there. Have you,
+And you did mention about hoax pages, and through Keith's work, you know my hoax page that I set up on April Fool's Day drew a lot of paranoid people. You know, so there are some out there, and-
 
-[00:28:14] Art Bell:  
-Buzz? Have you gone to look at this yet?
+[00:28:13] Art Bell:  
+Have you- Buzz, have you gone to look at this yet?
 
 [00:28:16] Caller 2 (Buzz the Radio Spy):  
 No, I haven't, but I will as soon as the rush dies down. Probably about four a.m.
@@ -187,13 +190,13 @@ Yep. Well, it's also very cold.
 Yeah.
 
 [00:31:37] Art Bell:  
-I appreciate your call, sir. Thank you. Jacques Cousteau would be a lot of fun to have as a guest. Do you think he would open up and tell us what lies beneath the generally tranquil, tranquil surface of and very clear water of Lake Tahoe? Something down there west of the Rockies. You're on the air. Hi. Hi,
+I appreciate your call, sir. Thank you. Jacques Cousteau would be a lot of fun to have as a guest. Do you think he would open up and tell us what lies beneath the generally tranquil, tranquil surface of and very clear water of Lake Tahoe? Something down there. West of the Rockies. You're on the air. Hi.
 
 [00:31:59] Caller 4:  
-Art.
+Hi, Art?
 
 [00:31:59] Art Bell:  
-Yes.
+Hello. Yes.
 
 [00:32:00] Caller 4:  
 Yes.
@@ -771,10 +774,10 @@ Got A Question about the chupacabra.
 Yes, sir.
 
 [01:03:08] Caller 14 (Ed):  
-Does Anybody said what kind of Noise it makes, or does it
+Does anybody said what kind of noise it makes, or does it make noise or anything?
 
 [01:03:12] Art Bell:  
-Make noise or anything? They say it makes a very, very loud hissing noise, kind of like a jet plane almost.
+Yes. They say it makes a very, very loud hissing noise, kind of like a jet plane almost.
 
 [01:03:19] Caller 14 (Ed):  
 Huh. Okay. Thank you very much.
@@ -1404,10 +1407,10 @@ You're misinterpreting his Views. Why don't you read Darwin's theory? Why don't 
 Diwan doesn't dictate my, you know, you know my ideas and values. He's not my father.
 
 [01:30:03] Caller 23 (Douglas):  
-Why don't you look at the admissions test for the University of California? Why don't you take a look at
+Why don't you look at the admissions test for the University of California campuses?
 
-[01:30:08] Caller 24 (Curtis):  
-The Asians, pal? You want to get down to racism? Asians are supposedly superior and smarter than the white race. So why don't you why don't you explain that away?
+[01:30:07] Caller 24 (Curtis):  
+Why don't you take a look at the Asians, pal? If you want to get down to racism, Asians are supposedly superior and smarter than the white race. So why don't you why don't you explain that away?
 
 [01:30:17] Caller 23 (Douglas):  
 That's... That wasn't the issue.
@@ -2355,10 +2358,22 @@ Yeah, that's right. You're right. Yeah. And and
 Everybody's a constitutionalist.
 
 [02:11:10] Caller 34 (Mike):  
-Well, and I tell you, I've had a lot of spiritual growth myself in recent years, four years ago, my my 16-year-old son was killed in an accident. Sorry. And from that, though, I have gained so much knowledge of the other side, the spirit world, and what true unconditional love is. And I think Brad Steiger was talking how there is more good in the world, which welcomes more evil and more hate. And I think as there is more love in the world, there's also more hatred in the world.
+Well, and I tell you, I've had a lot of spiritual growth myself in recent years. Four years ago, my 16-year-old son was killed in an accident.
+
+[02:11:20] Art Bell:  
+I'm sorry.
+
+[02:11:21] Caller 34 (Mike):  
+And from that, though, I have gained so much knowledge of the other side, the spirit world, and what true unconditional love is. And I think Brad Steiger was talking how there is more good in the world, which welcomes more evil and more hate. And I think as there is more love in the world, there's also more hatred in the world.
 
 [02:11:49] Art Bell:  
-I believe there is. Thanks, Art. Thank Thank you, my friend. Take care. The amount of hatred in the world gives me actually. It gives me sorrow. I-that's all I can say. I'm sad about it. I won't even say I'm angry about it. The proper emotion is sadness. Just sad about it. Now, maybe on a different day, I'll feel a little better. I don't know, but listening to this just makes me sad. Doesn't even make me angry. It just makes me very, very sad because I know we're-we're going west of the Rockies. You're on the air. Hello.
+I believe there is.
+
+[02:11:51] Caller 34 (Mike):  
+Thanks, Art.
+
+[02:11:52] Art Bell:  
+Thank you, my friend. Take care. The amount of hatred in the world gives me actually. It gives me sorrow. I-that's all I can say. I'm sad about it. I won't even say I'm angry about it. The proper emotion is sadness. Just sad about it. Now, maybe on a different day, I'll feel a little better. I don't know, but listening to this just makes me sad. Doesn't even make me angry. It just makes me very, very sad because I know we're-we're going west of the Rockies. You're on the air. Hello.
 
 [02:12:34] Caller 35 (Leonard):  
 Yeah, this is Leonard. I'm calling from Anchorage.
@@ -2617,18 +2632,28 @@ You're surprised?
 I'm surprised. I'm amazed.
 
 [02:26:42] Art Bell:  
-Just didn't think it was out there,
+Just didn't think it was out there, huh?
 
 [02:26:44] Caller 39 (Adrian):  
-Huh?
-
 Well, a young lady from Kansas or Missouri somewhere. She said.
 
 [02:26:48] Art Bell:  
 Kansas City.
 
 [02:26:49] Caller 39 (Adrian):  
-Yeah, she had been robbed and and by blacks and I think she was concerned that the penitentiaries were full of a disproportionate amount of black people. There was someone from Oregon that thought that black people didn't want an education. It was from Fort Worth,
+Yeah, she had been robbed and-
+
+[02:26:51] Art Bell:  
+Mm-hmm.
+
+[02:26:51] Caller 39 (Adrian):  
+And by blacks and I think she was concerned that the penitentiaries were full of a disproportionate amount of black people.
+
+[02:27:01] Art Bell:  
+Mm-hmm.
+
+[02:27:02] Caller 39 (Adrian):  
+There was someone from Oregon that thought that black people didn't want an education. It was from Fort Worth,
 
 [02:27:07] Art Bell:  
 Right? I remember the calls.

@@ -669,16 +669,25 @@ Anything's possible. All right, your prediction now.
 My prediction, and another thing, this just came to me from the blue because I'm not necessarily a moon nut or a space. You know, it's not. I'm not an aficionado particularly, but I think there's going to be some evidence that's going to be leaked, and they're going to try to squelch it. But too many people will say, "What? I think there is a base on the moon." Now, when I talked to your call screener, I said the dark side of the moon, not the Pink Floyd, but but I think maybe what I really meant was the far side of the moon. Now I don't know. This is a base. I don't know if it's international or if it's ours, or if it's on ancient grounds.
 
 [00:58:32] Art Bell:  
-That's all right. Doesn't matter. We're going to go with base on moon revealed.
+That's all right. Doesn't matter. We're going to go with base on moon-
+
+[00:58:34] Caller 16 (Carol):  
+Okay.
+
+[00:58:34] Art Bell:  
+Revealed.
+
+[00:58:35] Caller 16 (Carol):  
+All right.
+
+[00:58:35] Art Bell:  
+All right?
 
 [00:58:36] Caller 16 (Carol):  
-All right,
+And Happy New Year, dear.
 
 [00:58:36] Art Bell:  
-All right. Thank you, dear.
-
-[00:58:38] Art Bell:  
-Happy New Year to you as well. Take care. Base on moon revealed. You know, that's not so far fetched. From the high desert in the great American Southwest, I'm Art Bell. I'm telling you, folks, I have been inundated. It's not just that one caller, Tom in New York City, said I agree with all the callers. You were always meant to come back to the U.S. I can't explain it, but when you said you were home, I knew it was right. This goes beyond the desire to have you here. You belong here. Welcome home, and God bless. Holly in Graham, Washington. I agree. Now that you're back, everything seems to be in order. All is right in the world again. Hi, and on and on and Jenna in Toronto. Greetings, Art. Like your caller said. I'm really glad you returned to the USA. Don't know why. Actually, that was going to be my prediction that you'll return to Nevada in the first quarter of 2007. And on and on and on. Just zillions of them. So I'm not. I'm not sure exactly what that's all about, but it's definitely happening. All right, we're going to take a break. Come back. More predictions for 2007 coming right up. You know, it's interesting. I'm going to have to call Bob Crane and get a CC Radio on the way here now. I left my CC Radios in the condo in Manila. I could only ship so much this time, and they're serious radios, and they've got a little heft to them. So I just realized, Airyn, Airyn's cooking, and she's in the kitchen. She said, "Hon, do you have a radio?" I looked around. I said, "My God, I don't." So I'll be calling Bob Crane and getting a CC Radio on the way. There's nothing that compares to a CC Radio, nothing at all. All right, let's see. Let's go to Buddy, who's been hanging there a long time. I think in Erie, Pennsylvania. You are on the air.
+All right. Thank you. Happy New Year to you as well. Take care. Base on moon revealed. You know, that's not so far fetched. From the high desert in the great American Southwest, I'm Art Bell. I'm telling you, folks, I have been inundated. It's not just that one caller, Tom in New York City, said I agree with all the callers. You were always meant to come back to the U.S. I can't explain it, but when you said you were home, I knew it was right. This goes beyond the desire to have you here. You belong here. Welcome home, and God bless. Holly in Graham, Washington. I agree. Now that you're back, everything seems to be in order. All is right in the world again. Hi, and on and on and Jenna in Toronto. Greetings, Art. Like your caller said. I'm really glad you returned to the USA. Don't know why. Actually, that was going to be my prediction that you'll return to Nevada in the first quarter of 2007. And on and on and on. Just zillions of them. So I'm not. I'm not sure exactly what that's all about, but it's definitely happening. All right, we're going to take a break. Come back. More predictions for 2007 coming right up. You know, it's interesting. I'm going to have to call Bob Crane and get a CC Radio on the way here now. I left my CC Radios in the condo in Manila. I could only ship so much this time, and they're serious radios, and they've got a little heft to them. So I just realized, Airyn, Airyn's cooking, and she's in the kitchen. She said, "Hon, do you have a radio?" I looked around. I said, "My God, I don't." So I'll be calling Bob Crane and getting a CC Radio on the way. There's nothing that compares to a CC Radio, nothing at all. All right, let's see. Let's go to Buddy, who's been hanging there a long time. I think in Erie, Pennsylvania. You are on the air.
 
 [01:00:41] Caller 17 (Buddy):  
 Hi, Art. I'm a long-time listener and first-time caller and a ham.
@@ -963,10 +972,7 @@ Well, oh really?
 Yeah, between between two nations, I'm not going to specify which ones because I don't want to be that specific. But I just have this ungodly horrible feeling that
 
 [01:17:24] Art Bell:  
-So
-
-[01:17:25] Art Bell:  
-Do I
+So do I.
 
 [01:17:26] Caller 23:  
 That there's going to be a limited nuclear exchange in 2007.
@@ -1397,7 +1403,10 @@ Yeah. Total economic collapse and money being worth nothing. Our money being wor
 They don't have baked potatoes in the
 
 [01:50:07] Caller 32 (Rosemary):  
-Oh no, you've Got to go to Wendy's. They make great baked potatoes, and also you can barbecue them. They're awesome barbecued in tin
+Oh no, you've Got to go to Wendy's. They make great baked potatoes, and also you can barbecue them. They're awesome barbecued in tinfoil.
+
+[01:50:15] Art Bell:  
+Yes.
 
 [01:50:15] Caller 32 (Rosemary):  
 She will flip out. And you know what? Part of that is hormonal because she's craving complex carbohydrates. Your body craves the right things. And I thought, so I'm sitting here not only praying for Airyn and giving you this dire, horrible thing, but I thought, I love her. I love her. I can see this little Eskimo running around in a Gore-Tex coat.
@@ -1691,13 +1700,28 @@ Well, that that's really that. That's that's. You're going to do that to me?
 Well, just to show you, I can do it. I can do a couple in a row.
 
 [02:04:57] Art Bell:  
-Ah, no, thank you. Oh no! All right, prediction number thirty-seven is
+Ah, no, thank you.
 
-[02:05:02] Caller 37 (Harlan):  
-Prediction.
+[02:04:59] Caller 37 (Harlan):  
+Oh no!
 
-[02:05:04] Caller 37 (Harlan):  
-Oh, would you like a different one?
+[02:05:00] Art Bell:  
+All right.
+
+[02:05:00] Caller 37 (Harlan):  
+Okay.
+
+[02:05:01] Art Bell:  
+Prediction number thirty-seven is-
+
+[02:05:01] Caller 37 (Harlan):  
+Different prediction.
+
+[02:05:03] Art Bell:  
+Uh-oh.
+
+[02:05:03] Caller 37 (Harlan):  
+Would you like a different one?
 
 [02:05:05] Art Bell:  
 No, no, I'll take that one. Only one prediction per person, and I didn't even like that one. I'm going to blow out my light bulbs.

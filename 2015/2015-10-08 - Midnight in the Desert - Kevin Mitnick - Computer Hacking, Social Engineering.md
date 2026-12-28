@@ -887,10 +887,10 @@ FBI. Okay. All right. You go to trial for what?
 I didn't go to trial for anything.
 
 [01:04:32] Art Bell:  
-Essentially, I
+Didn't go to trial for-
 
-[01:04:33] Kevin Mitnick:  
-Was arrested. I was put back into solitary confinement.
+[01:04:32] Kevin Mitnick:  
+Essentially, I was arrested. I was put back into solitary confinement.
 
 [01:04:36] Art Bell:  
 Back in solitary,

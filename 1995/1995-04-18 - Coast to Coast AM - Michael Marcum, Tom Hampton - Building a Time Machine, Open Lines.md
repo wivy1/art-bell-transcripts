@@ -4210,7 +4210,13 @@ Yeah. I don't know how long you've been, but when we got home here, you were, an
 Oh, he hasn't been on this morning, has he?
 
 [03:04:19] Caller 38:  
-Oh, no, I don't think so. And Charlie, and, and Leonard, and, you know, it's just fun to hear them, even though I don't always agree with what they say. I think Leonard has things pretty right because I think he reads his Bible a lot, and isn't too screwed up by-
+Oh, no, I don't think so. And Charlie, and, and Leonard, and, you know, it's just fun to hear them, even though I don't always agree with what they say. I think Leonard has things pretty right because I think he reads his Bible a lot, and-
+
+[03:04:34] Art Bell:  
+Mm-hmm.
+
+[03:04:35] Caller 38:  
+And isn't too screwed up by a lot of-
 
 [03:04:37] Art Bell:  
 Well, he occasionally may go off the extremist edge a little bit.

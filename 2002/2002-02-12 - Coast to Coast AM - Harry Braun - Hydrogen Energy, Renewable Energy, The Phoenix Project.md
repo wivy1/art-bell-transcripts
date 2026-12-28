@@ -1911,7 +1911,13 @@ Yeah, but it's still the slowly boiling frog syndrome. The air gets worse by the
 Well, all right. I'll tell you something, Harry. Conceptually, on the viability of what you're talking about, you have sold me. How's that?
 
 [01:56:13] Harry Braun:  
-Well, aren't that significant? We're halfway there now.
+Well, Art, that's significant.
+
+[01:56:14] Art Bell:  
+You've sold me.
+
+[01:56:15] Harry Braun:  
+We're halfway there now.
 
 [01:56:16] Art Bell:  
 We're halfway there. Here's something though. You have said that in order to implement this, we would have to, in some way, get the price of gasoline about where it is in Europe, say up to $5 a gallon, and that would push us into doing this. The problem is that in order to get the gas up to $5, that would mean raising the tax on gasoline, roughly that amount. That's the only way you could really do it, right?

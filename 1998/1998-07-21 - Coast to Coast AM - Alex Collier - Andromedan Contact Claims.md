@@ -841,7 +841,7 @@ There has been intervention.
 Yes, sir. And there will be more.
 
 [01:07:27] Art Bell:  
-All right. Let me be clear about this. You said these are Andromeda, in other words,
+All right. Let me be clear about this. You said these are Andromeda. In other words, they come from-
 
 [01:07:33] Alex Collier:  
 They're a human race. They're a human race that come from a solar system that is called Zenetae. It is a small solar system that circles that whose star circles around a larger star called Nirash in the Andromeda constellation.

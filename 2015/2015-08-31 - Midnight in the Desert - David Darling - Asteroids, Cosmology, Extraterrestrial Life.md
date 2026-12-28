@@ -1240,7 +1240,10 @@ Right. And so it is possible, and that's actually a mainstream idea that we may 
 [02:09:47] Art Bell:  
 There you go. All right. Hello there. You're on the air with Doctor Darling. Hello. Going once.
 
-[02:09:56] Caller 14:  
+[02:09:55] Caller 14:  
+Hello?
+
+[02:09:56] Art Bell:  
 Yes.
 
 [02:09:57] Caller 14:  
@@ -1257,6 +1260,9 @@ Right.
 
 [02:10:10] Caller 14:  
 I'm curious if the doctor would have anything to say regarding the repugnant conclusion or the paradox of life in and of itself being a value, and therefore having more and more children would be plus happiness for the people who are born. I'm not saying that I agree with that, but I'm just curious to hear what his take would be on that. Thank you.
+
+[02:10:34] Art Bell:  
+Mm-hmm. Doctor?
 
 [02:10:36] David Darling:  
 Well, I don't know what the limit is as to what the Earth can support, but there has to be a limit. The human population is growing quite rapidly. I'm not saying that's the cause of all the problems. I think the way that we live our lives, as well as the number of people, is a problem. We all use far too many resources than we need to. But I think more and more people, obviously, at some point, there has to be a limit to how many the Earth can sustain. And if it has too many, then that's not going to improve life for anyone.

@@ -115,13 +115,25 @@ Oh, that early Barnard transplant. No, what?
 Remember baboons?
 
 [00:25:20] Art Bell:  
-That's right. Because orangutans. Well, they're the closest to us. Yeah.
+That's right. Because baboons-
+
+[00:25:20] Caller 1 (George):  
+And orangutans?
+
+[00:25:21] Art Bell:  
+Well, they're the closest to us. Yeah.
 
 [00:25:22] Caller 1 (George):  
 Remember?
 
 [00:25:23] Art Bell:  
-Yeah. I do. So, oh, I see. I know exactly. You know where I'm headed? Yes, I do now.
+Yeah. I do. So, oh, I see. I know exactly-
+
+[00:25:26] Caller 1 (George):  
+You know where I'm headed?
+
+[00:25:27] Art Bell:  
+Yes, I do now.
 
 [00:25:28] Caller 1 (George):  
 I was wondering if anyone ever did a study that tried to figure out if that was the that could have been a potential or where AIDS may have jumped the species.
@@ -1506,7 +1518,13 @@ But he was doing his job again. He was asking a legitimate question: Are your ra
 Right?
 
 [01:30:30] William Thomas:  
-Sometimes three times or more repeat calls to these people. He also tried calling Logan in Boston, and he was shut down very quickly there, Art, because as you know, they've just arrested 15 security people with fake Social Security cards at Logan, hired before September 11th.
+Sometimes three times or more repeat calls to these people. He also tried calling Logan in Boston, and he was shut down very quickly there, Art, because as you know, they've just arrested 15 security people with fake Social Security cards at Logan,
+
+[01:30:46] Art Bell:  
+I am aware, yes.
+
+[01:30:47] William Thomas:  
+hired before September 11th.
 
 [01:30:48] Art Bell:  
 Correct. Yes, I know.
@@ -1752,7 +1770,13 @@ That's exactly right. That's exactly right. I've been putting up on my website a
 Yes, it should.
 
 [01:49:01] William Thomas:  
-It leads to a characteristic rainbow effect in the sky. Another red flag. It's highly refractive, nearly double the refractive or reflective, if you like, index of water, higher even than glass. So we have a brilliant white powder. Again, very reflective. It can create clouds at extremely low humidity. It can dry up precipitation, and as we mentioned, propagate radar and radio waves over land by inducing a condition called ducting. And basically, the way the scientists explained it, these particular chemtrails they're working on at the Tesla base there at Wright-Patterson are they form an antenna anywhere in the world? That's the exact quote. They're using exotic polymers manufactured right there in Ohio at two locations, tuned to specific frequencies. And this barium stearate, the soap, the soapy stearate, helps hold it all together in the air and suspended in the air. And some of this stuff is falling on Highway I-71.
+It leads to a characteristic rainbow effect in the sky. Another red flag. It's highly refractive, nearly double the refractive or reflective, if you like, index of water, higher even than glass. So we have a brilliant white powder. Again, very reflective. It can create clouds at extremely low humidity. It can dry up precipitation, and as we mentioned, propagate radar and radio waves over land by inducing a condition called ducting. And basically, the way the scientists explained it, these particular chemtrails they're working on at the Tesla base there at Wright-Patterson are they form an antenna anywhere in the world? That's the exact quote. They're using exotic polymers manufactured right there in Ohio at two locations, tuned to specific frequencies. And this barium stearate, the soap, the soapy stearate, helps hold it all together in the air and suspended in the air. And some of this stuff is-
+
+[01:50:10] Art Bell:  
+God, this is so interesting.
+
+[01:50:10] William Thomas:  
+It's falling on Highway I-71.
 
 [01:50:12] Art Bell:  
 Yeah, I know exactly what ducting is. A highway? I know exactly what ducting is-the phenomena of ducting. You were saying, falling on Highway 71.

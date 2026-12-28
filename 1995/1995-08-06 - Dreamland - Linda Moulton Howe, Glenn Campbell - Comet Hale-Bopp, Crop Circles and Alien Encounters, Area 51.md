@@ -723,10 +723,10 @@ No kidding.
 Now, okay.
 
 [01:02:15] Art Bell:  
-No kidding. That really is interesting. A flight simulator
+No kidding. That really is interesting. A flight simulator.
 
-[01:02:19] Glenn Campbell:  
-Story, but again, anyone can tell a story.
+[01:02:18] Glenn Campbell:  
+It is an interesting story, but again, anyone can tell a story.
 
 [01:02:22] Art Bell:  
 Well, okay. Now comes the assessment of Jarod. Is it? You you learn. You talk to this human being. He's in his seventies. How does he strike you?
@@ -1030,7 +1030,13 @@ Things are top secret, compartmentalized, which means that you have access only 
 In other words, it would be risking knowledge for no gain, and they don't do that.
 
 [01:19:24] Glenn Campbell:  
-They don't do that. Now, the other source, Jarod, says that what he has seen what is up there in that turret in the model that he was working with, and it's a navigation system. There are little windows along the side of that turret, and it's used to sight on stars or whatever.
+They don't do that. Now, the other source, Jarod, says that he has seen what is up there in that turret in the-
+
+[01:19:30] Art Bell:  
+Oh, no kidding.
+
+[01:19:31] Glenn Campbell:  
+In the model that he was working with, and it's a navigation system. There are little windows along the side of that turret, and it's used to sight on stars or whatever.
 
 [01:19:41] Art Bell:  
 And this is exactly how information is gathered, isn't it, Glenn? In other words, a piece here, a piece there, and you piece it all together.
@@ -1275,16 +1281,19 @@ Well, I think the interesting thing about it is that evidently Brown could never
 So, I think the thing about Lazar, if I understand, is he says that there's this element from some other planet that produces this tremendous amount of energy, and that seems to be the limiting factor. That-
 
 [01:28:53] Art Bell:  
-What element was that? Element
+What element was that?
 
 [01:28:54] Glenn Campbell:  
-115?
+Element 115.
 
 [01:28:55] Art Bell:  
 115\.
 
+[01:28:56] Glenn Campbell:  
+Yeah.
+
 [01:28:56] Art Bell:  
-Yeah, that's right.
+That's right.
 
 [01:28:56] Glenn Campbell:  
 Indeed, and in again true or false, he picked a very good a good element to be involved here because this is a gray area where we don't quite know where this what these elements do because we've never produced them here.
@@ -1740,16 +1749,16 @@ Hi. I was wondering when I get on the World Wide Web, I'm looking for Cammo Dude
 Cammo Dude.
 
 [01:49:44] Caller 19:  
-Yeah. You don't
+Yeah. You know what I'm talking about?
 
-[01:49:45] Caller 19:  
-Know is they have a web page.
+[01:49:45] Glenn Campbell:  
+I don't know as they have a web page.
 
 [01:49:49] Caller 19:  
 Okay. Can you get it from the web page?
 
 [01:49:50] Glenn Campbell:  
-Cammo Dude is our name for the security guys that hang out, hang out on the - along the border. We can because they're in camouflage fatigues, but I don't think you'll find them. They have their own web page.
+Cammo Dude is our name for the security guys that hang out, hang out on the - along the border. We can because they're in camouflage fatigues, but I don't think you'll find them- that they have their own web page.
 
 [01:50:03] Caller 19:  
 No, no, no. What I'm talking about is the manual that you had.

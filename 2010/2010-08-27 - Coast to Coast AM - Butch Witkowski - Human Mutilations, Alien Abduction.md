@@ -828,10 +828,7 @@ Through- sure, our toxins in the air or that that would take in the nuclear, you
 Yeah, exactly. Or are we in the process of changing this into a place that would not be habitable for them?
 
 [01:50:06] Butch Witkowski:  
-Right.
-
-[01:50:07] Butch Witkowski:  
-Yeah.
+Right. Yeah.
 
 [01:50:08] Art Bell:  
 Interesting. All right, let's go to a Wild Card line, I think. Oak Island, North Carolina, you're on the air.

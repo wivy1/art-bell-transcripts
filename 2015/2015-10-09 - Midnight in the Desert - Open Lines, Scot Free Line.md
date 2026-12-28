@@ -515,10 +515,16 @@ Okay. Well, you're closer to them. I was hoping, like, to see a craft or somethi
 Yeah, but I mean, what if you put a crack in the engine or something?
 
 [00:39:00] Caller 6 (Mark):  
-Oh. So you think I should not do it?
+Uh-oh. So you think I should not do it?
 
 [00:39:02] Art Bell:  
-No, my official position is you should not do it.
+No, I-
+
+[00:39:02] Caller 6 (Mark):  
+Is that your official position?
+
+[00:39:03] Art Bell:  
+My official position is you should not do it.
 
 [00:39:06] Caller 6 (Mark):  
 Okay, I respect you immensely.
@@ -2147,7 +2153,13 @@ But close enough for comfort.
 If there ever is a guardian angel out there,
 
 [01:55:39] Art Bell:  
-He must have been with you that day. He or she was with you that day. All right, got it. Oh, good lord! Can you imagine? Usually, if you're doing some stupid, idiotic, lame joke like that, you end up pulling the trigger. So you know you get the clicking sound, right? Only had he pulled that trigger, there wouldn't have been a click. There would have been a kaboom, and then there would have been well a trial. There would have been all kinds of trouble. That one goes down as a hot item as well for scot-free. Our Scot-Free line is area code 575-208-7787, and certainly is full. I mean, this is one that could go to next week. Felipe, you're on the air. Hello.
+He must have been with you.
+
+[01:55:40] Caller 25:  
+There was one on my shoulder that day.
+
+[01:55:41] Art Bell:  
+He or she was with you that day. All right, got it. Oh, good lord! Can you imagine? Usually, if you're doing some stupid, idiotic, lame joke like that, you end up pulling the trigger. So you know you get the clicking sound, right? Only had he pulled that trigger, there wouldn't have been a click. There would have been a kaboom, and then there would have been well a trial. There would have been all kinds of trouble. That one goes down as a hot item as well for scot-free. Our Scot-Free line is area code 575-208-7787, and certainly is full. I mean, this is one that could go to next week. Felipe, you're on the air. Hello.
 
 [01:56:29] Caller 26 (Felipe):  
 Hello. Let me turn off my device.

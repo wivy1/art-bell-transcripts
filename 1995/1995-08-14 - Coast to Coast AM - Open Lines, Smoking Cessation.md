@@ -2733,10 +2733,7 @@ Got me hooked about two months ago, and now I've got some.
 You have also a portable telephone, don't you?
 
 [02:24:44] Caller 38 (Mike):  
-Yes, I do. I can fix that if I
-
-[02:24:47] Caller 38 (Mike):  
-Answer. I got a real funny one for you.
+Yes, I do. I can fix that if I answer. I got a real funny one for you.
 
 [02:24:48] Art Bell:  
 All right.
@@ -3007,7 +3004,13 @@ Art, our local baseball team here in Seattle is giving the voters of our county 
 East of the Rockies, you're on the air. Hello.
 
 [02:35:04] Caller 41 (Roger):  
-Art. Yes. Roger in Greenwood Village, Colorado.
+Art?
+
+[02:35:05] Art Bell:  
+Yes.
+
+[02:35:05] Caller 41 (Roger):  
+This is Roger in Greenwood Village, Colorado.
 
 [02:35:07] Art Bell:  
 Yes, sir.

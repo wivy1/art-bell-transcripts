@@ -264,7 +264,13 @@ Okay.
 So now, again, to compound the situation and make it even more, you know, unusual, is that we had a navigation officer who was essentially a department head and two steps below the captain. There's the captain, the executive officer, and then there are department heads like the navigations officer, the weapons officer, the engineering officer. The navigation officer was an older gentleman who had been passed up for command. In other words, he was older than the captain, perhaps by 10 years, and he had been passed up for promotion and passed up for command of his own submarine. And he was kind of bitter about that. And he was not what I would call a very good officer. And in fact, I did not have a lot of respect for him, even though he was my superior. And he became very frightened. He assumed the worst, and you have to realize the situation was a lot more heated than any of you are aware of. You know what you heard in the media about what was going on was probably a fraction of what was really was going on.
 
 [00:29:17] Art Bell:  
-Well, I didn't know the Russians were particularly exercised over Muammar Gaddafi or what was occurring in Libya. I remember the strike, and I remember there was a lot of tension. But I don't particularly remember a whole lot of Russian public statements about it at the time.
+Well, I didn't know the Russians were particularly exercised over Muammar Gaddafi or what was occurring in Libya. I remember the strike, and I remember there was a lot of tension.
+
+[00:29:28] Officer X:  
+Right. Exactly.
+
+[00:29:28] Art Bell:  
+But I don't particularly remember a whole lot of Russian public statements about it at the time.
 
 [00:29:34] Officer X:  
 Exactly, and that you know is kind of my point in all this. A lot goes on that you know by necessity people are not aware of, shouldn't probably shouldn't be aware of, you know. And this was one of those situations. So when this officer, the senior officer, the navigation officer, became extremely frightened, he really assumed that the worst had happened.

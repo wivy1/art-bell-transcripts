@@ -55,7 +55,19 @@ A bang.
 A bang.
 
 [00:24:04] Art Bell:  
-You mean the kind of bang? Yeah, the kind that I was talking about that happened last night during the program.
+You mean the kind of bang, boom!
+
+[00:24:06] Caller 1 (Peter):  
+The whole house-
+
+[00:24:07] Art Bell:  
+That I was-
+
+[00:24:08] Caller 1 (Peter):  
+Yeah, the whole house shuddered.
+
+[00:24:08] Art Bell:  
+The kind- yeah, the kind that I was talking about that happened last night during the program.
 
 [00:24:13] Caller 1 (Peter):  
 Yes, matter of fact, I agree with Brad 100% in his finding.

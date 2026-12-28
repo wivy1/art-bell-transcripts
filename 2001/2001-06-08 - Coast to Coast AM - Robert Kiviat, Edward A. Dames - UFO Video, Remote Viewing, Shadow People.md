@@ -751,10 +751,10 @@ Yes, very large. They're on a square base. They're not. It isn't like the pyrami
 Oh my God! You know that's just like Mars.
 
 [01:11:35] Ed Dames:  
-Well, I can't speak for Mars right now, but I
+Well, I can't speak for Mars right now, but I can speak for-
 
 [01:11:40] Art Bell:  
-Can't speak for. At Cydonia, there are pyramids very much like the ones you're describing right now. Just as a matter of interest, so you're seeing pyramids below the water off Cuba.
+I understand, but at Cydonia, there are pyramids very much like the ones you're describing right now. Just as a matter of interest, so you're seeing pyramids below the water off Cuba.
 
 [01:11:52] Ed Dames:  
 One, perhaps two. We've locked onto one and perhaps two. What we'll do now is explore them in terms of: are they hollow? Or they actually structures gain some information about the culture that built them. I have some bad news about this, also.

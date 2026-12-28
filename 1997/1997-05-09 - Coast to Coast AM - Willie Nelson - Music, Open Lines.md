@@ -1221,10 +1221,7 @@ Okay. I first-I first was introduced to you. I'm the youngest of eight, and my s
 Well, see, now you're just gonna use his initials. Now you used his name already.
 
 [01:06:16] Caller 7 (Brian):  
-I didn't use his last name, did I?
-
-[01:06:22] Willie Nelson:  
-We know who you're talking about, don't we?
+I didn't use his last name, did I? We know who you're talking about, don't we?
 
 [01:06:24] Willie Nelson:  
 Yeah, we do.
@@ -1413,13 +1410,10 @@ All right.
 See there, you are, Willie. That's what I mean. When I said it's like you're an institution, that's what I meant. People like that. People who are going to play your music at their funeral, that kind of thing. That's If you stop and think about it, which I think it's better not to do, because it'll get to you after a while. But that's you know, it's like a lot of responsibility, huh?
 
 [01:13:10] Willie Nelson:  
-Well,
+Well, I agree with you. I don't think you're supposed to think about it. We've got a saying that we like to use out here. Is fortunately we're not in control.
 
-[01:13:11] Willie Nelson:  
-I agree with you. I don't think you're supposed to think about it. We've got a saying that we like to use out here. Is fortunately we're not in control.
-
-[01:13:19] Caller 9 (Tony):  
-You.
+[01:13:19] Art Bell:  
+Whew!
 
 [01:13:20] Caller 9 (Tony):  
 Oh.
@@ -1440,12 +1434,15 @@ East of the Rockies, you're on the air with Willie Nelson. Top of the morning to
 I'm Rob in Springfield.
 
 [01:13:44] Art Bell:  
-Springfield, Ohio.
+Springfield, uh-
 
-[01:13:46] Caller 10 (Rob):  
+[01:13:45] Caller 10 (Rob):  
 Ohio.
 
-[01:13:47] Art Bell:  
+[01:13:45] Art Bell:  
+Ohio, all right.
+
+[01:13:46] Caller 10 (Rob):  
 Yeah, there's quite a few Springfields, aren't there?
 
 [01:13:48] Art Bell:  
@@ -1649,8 +1646,11 @@ Hi.
 [01:20:07] Caller 12 (Cindy):  
 Hi, my name's Cindy, and I just can't believe I've got my two favorite men on the radio at the same time.
 
-[01:20:12] Art Bell:  
-How are you doing?
+[01:20:13] Willie Nelson:  
+Well, hello there.
+
+[01:20:13] Caller 12 (Cindy):  
+How you doing?
 
 [01:20:14] Art Bell:  
 Well, good morning to you, Temptation.
@@ -1833,10 +1833,10 @@ All right.
 I just thought I'd let you know that, and I can't believe I'm actually talking to you.
 
 [01:26:36] Willie Nelson:  
-Well, that's great. I appreciate it.
+Well, that's great. I appreciate it. Thank you.
 
-[01:26:37] Willie Nelson:  
-Thank you.
+[01:26:38] Caller 14:  
+Yeah.
 
 [01:26:38] Art Bell:  
 Well, record this and play it back in your log house.

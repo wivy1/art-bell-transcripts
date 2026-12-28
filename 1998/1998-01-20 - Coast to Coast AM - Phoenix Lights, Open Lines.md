@@ -428,6 +428,12 @@ Yep.
 Fog or smog?
 
 [00:25:30] Caller 4:  
+Fog.
+
+[00:25:30] Art Bell:  
+Fog. Okay.
+
+[00:25:32] Caller 4:  
 It had rained here like Saturday night.
 
 [00:25:35] Art Bell:  

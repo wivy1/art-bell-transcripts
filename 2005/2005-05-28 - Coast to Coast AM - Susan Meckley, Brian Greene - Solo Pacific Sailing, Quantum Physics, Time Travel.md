@@ -654,7 +654,13 @@ I mean, matter.
 That's right. So I absolutely always admit that as a possibility that God could be behind our understanding. But I guess what I think is unfortunate is when one uses gaps in our understanding, gaps in our understanding to say God must be the explanation for the gap. And the reason is because ultimately we do fill in the gaps. And when you fill in the gaps, you kind of begin to push God outside of the explanation, and a God of the gaps, as it is sometimes called, is a God that will always be sidelined because understanding and knowledge will always push the gaps away because our understanding always grows.
 
 [00:57:15] Art Bell:  
-Sure, sure. Well, do you have any other guesses? I mean, they could. Sure, from accident to, you know what?
+Sure, sure. Well, do you have any other guesses? I mean, they could ran-
+
+[00:57:20] Brian Greene:  
+How the universe began?
+
+[00:57:21] Art Bell:  
+Sure, from accident to, you know what?
 
 [00:57:25] Brian Greene:  
 Well, you have to ask. You know who was doing what when this accident took place, and that's a whole other arena to discuss. But I guess I would suggest that there's one possibility that has been floated, which is that in quantum physics, which we do believe is part of the fundamental nature of the universe, there are things called quantum fluctuations. That is, even in some very quiet, placid region of space, there's always sort of some sort of bubbling up of energy that comes into existence and quickly annihilates itself, leading back to this placid starting point with which you began. Now, it's possible. Some have suggested that maybe our entire universe started as a quantum fluctuation from nothing.

@@ -1349,7 +1349,7 @@ I'm sorry, Art, but basically the hole is not on their property.
 Okay.
 
 [00:52:53] Mel Waters:  
-I mean, basically their connection, you know, to get from the reservation or where the Indians are to the hole is they know.
+I mean, basically their connection, you know, to get from the reservation or where the Indians are to the hole is they know where it is.
 
 [00:53:01] Art Bell:  
 But you're telling me this hole is in my state.

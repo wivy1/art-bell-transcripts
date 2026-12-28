@@ -23,10 +23,22 @@ We do like that. Yeah, that's true. I've had a lot of bad luck with that lately.
 Oh, you'll enjoy him, Tex Mars. I've been on his program. He's really good.
 
 [00:11:17] Art Bell:  
-No, no, this is a different Mars. No, it's not Tex Mars. I listen. What do you think? What is your take? First of all, you heard me read these two stories. You understand the implication of these two stories together with regard to cloning and the switching of heads? Yes, sir. So before we dig into what we're really here for, what do you think about that?
+No, no, this is a different Mars. No, it's not Tex Mars. I listen. What do you think? What is your take? First of all, you heard me read these two stories. You understand the implication of these two stories together with regard to cloning and the switching of heads?
+
+[00:11:34] Kent Hovind:  
+Yes, sir.
+
+[00:11:36] Art Bell:  
+So before we dig into what we're really here for, what do you think about that?
 
 [00:11:40] Kent Hovind:  
-Well, the cloning, I think, has probably been going on much longer than most people realize. Whether we can do it is a different question than whether we should do it. Right. You know, we can make an atomic bomb and blow everybody up. Now, should we do it is another question. I think that the cloning has really little or nothing to do with the creation evolution topic because
+Well, the cloning, I think, has probably been going on much longer than most people realize. Whether we can do it is a different question than whether we should do it.
+
+[00:11:49] Art Bell:  
+Right.
+
+[00:11:50] Kent Hovind:  
+You know, we can make an atomic bomb and blow everybody up. Now, should we do it is another question. I think that the cloning has really little or nothing to do with the creation evolution topic because
 
 [00:12:01] Art Bell:  
 No it doesn't

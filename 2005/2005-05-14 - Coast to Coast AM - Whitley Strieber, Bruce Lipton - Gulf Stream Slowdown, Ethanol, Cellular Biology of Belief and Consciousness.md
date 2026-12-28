@@ -422,9 +422,15 @@ Okay, slow up. I really need to understand.
 Yeah.
 
 [00:54:02] Art Bell:  
-This is true? You're saying that a person with multiple personalities, one of them can have blue eyes, but when they switch personalities, actually it's documented the eyes
+This is true? You're saying that a person with multiple personalities-
 
-[00:54:10] Art Bell:  
+[00:54:05] Bruce Lipton:  
+Yeah.
+
+[00:54:05] Art Bell:  
+One of them can have blue eyes, but when they switch personalities, actually it's documented the eyes-
+
+[00:54:10] Bruce Lipton:  
 Change color right there in front of your face.
 
 [00:54:14] Art Bell:  

@@ -1016,10 +1016,16 @@ Otherwise, the tests were meaningless.
 Of course,
 
 [01:20:09] Stanton Friedman:  
-And the picture shows the crash test dummy actually being a little taller than he was, about 6 feet,
+And the picture shows the crash test dummy actually being a little taller than he was and weighing over-
 
-[01:20:15] Art Bell:  
-What? It was about six feet.
+[01:20:13] Art Bell:  
+About 6 feet, I think.
+
+[01:20:15] Stanton Friedman:  
+What?
+
+[01:20:16] Art Bell:  
+It was about six feet.
 
 [01:20:17] Stanton Friedman:  
 Yeah, yeah. I mean, it was the size of a pilot. Second thing, very interesting. He and his wife, before they were married, had been independently heard that bodies, alien bodies, had been brought into the base years earlier. He also pointed out something that gets to one of the guys would tell their wives and all that stuff. He had a job rating which was lousy, and it was because his boss didn't know what he was doing. He was working on something related to the U-2 project, and it was his boss's boss who corrected the rating because he knew what was going on. So it illustrates security, and if you talk to people who've had clearances, they understand that need to know. In other words, some people act as if you tell everybody and hope they won't talk. Well, you tell next week I'll be in Washington D.C. at the archives too, looking through newly declassified materials, and it'll be interesting, you know, to see what I see. People don't realize how much there's in old stuff. They think it's all declassified, you know, after 20 years, 30 years, whatever. It's not true.

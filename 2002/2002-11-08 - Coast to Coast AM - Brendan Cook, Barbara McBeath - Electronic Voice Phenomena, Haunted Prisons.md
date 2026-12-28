@@ -1721,7 +1721,10 @@ Oh, I thought it was a wonderful movie.
 Did you?
 
 [01:57:54] Barbara McBeath:  
-Yes, I thought it portrayed. Reality.
+Yes, I thought it portrayed
+
+[01:57:58] Art Bell:  
+Reality?
 
 [01:57:59] Barbara McBeath:  
 I thought it portrayed it very well.

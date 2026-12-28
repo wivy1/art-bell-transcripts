@@ -2081,13 +2081,37 @@ Yeah, I know it's hard to swallow, isn't it?
 It's very hard to swallow.
 
 [02:08:21] Art Bell:  
-So, okay, east of the Rockies. Good morning. You're on the air with Major Ed Dames. Hello. Hello. I can barely hear you, dear. So you're going to have to yell at us.
+So, okay, east of the Rockies. Good morning. You're on the air with Major Ed Dames.
+
+[02:08:27] Caller 22 (Michelle):  
+Hello.
+
+[02:08:27] Art Bell:  
+Hello. I can barely hear you, dear. So you're going to have to-
+
+[02:08:29] Caller 22 (Michelle):  
+Oh.
+
+[02:08:29] Art Bell:  
+Yell at us.
 
 [02:08:31] Caller 22 (Michelle):  
-Okay. Hi, Art. Good morning, Art. Good morning, Major Dames. Morning. This is Michelle in Chicago, and I had a quick question, actually, too, if I could. But the question I was really wondering about is during, or maybe before, after the kill shot event, are there going to be like you know people describe sacred cities forming or people coming together during?
+Okay. Hi, Art. Good morning, Art. Good morning, Major Dames.
+
+[02:08:35] Edward A. Dames:  
+Morning.
+
+[02:08:35] Caller 22 (Michelle):  
+This is Michelle in Chicago, and I had a quick question, actually, too, if I could. But the question I was really wondering about is during, or maybe before, after the kill shot event, are there going to be like you know people describe sacred cities forming or people coming together during?
 
 [02:08:56] Edward A. Dames:  
-No, no. That's going after a series of these kill shots, these solar flares, there's going to be a Mad Max scenario first for quite a while.
+No, no. That's going after a series of these kill shots, these solar flares, there's going to be-
+
+[02:09:00] Caller 22 (Michelle):  
+Yeah.
+
+[02:09:00] Edward A. Dames:  
+A Mad Max scenario first for quite a while.
 
 [02:09:09] Art Bell:  
 All right.

@@ -980,10 +980,10 @@ Yes, and all the popes have not read it, but our pope now, Pope John Paul, he co
 I would. Here's what I would say. I would say that if I'd be willing to bet you a substantial amount of money, or anybody else, that if we did have the third secret, it would describe what Lori and Scallion and so many others have said. I would bet a large amount of money on that.
 
 [01:28:08] Caller 4:  
-Exactly. The reason they say, from everything I've read and heard, the reason they haven't revealed it is the Pope says that he has a lot about communism and the takeover of communism and this third world order and all that. And for him to read that, that would just incite them to go ahead and do it. And he doesn't want to do that. And I can understand that. But that's what it is. It's fear. Like my whole family thinks I'm nuts. I believe these prophecies, so they just look at me like, okay. And some people just don't want-
+Exactly. The reason they say, from everything I've read and heard, the reason they haven't revealed it is the Pope says that he has a lot about communism and the takeover of communism and this third world order and all that. And for him to read that, that would just incite them to go ahead and do it. And he doesn't want to do that. And I can understand that. But that's what it is. It's fear. Like my whole family thinks I'm nuts. I believe these prophecies, so they just look at me like, okay. But they don't believe it.
 
-[01:28:40] Lori Toye:  
-To be inconvenienced by the idea of change.
+[01:28:38] Lori Toye:  
+And some people just don't want to be inconvenienced by the idea of change.
 
 [01:28:43] Caller 4:  
 That and they really, this is. I mean, you like my son's 17, and he has a tendency to believe it. But you've got to realize that to a lot of people, this is hopelessness. You're prophesying. I believe it. And Maria said, the world isn't going to end. It's going to be made new.

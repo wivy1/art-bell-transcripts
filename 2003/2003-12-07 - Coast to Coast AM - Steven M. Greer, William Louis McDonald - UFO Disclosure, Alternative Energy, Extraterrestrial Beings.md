@@ -1253,7 +1253,10 @@ It's my opinion that once our artificially intelligent machines are themselves f
 Makes us a valuable commodity. Wildcard line, you're on the air with Bill McDonald. Hello.
 
 [02:16:56] Caller 2 (Bob):  
-Hello. Yes, hello.
+Hello.
+
+[02:16:57] Art Bell:  
+Yes, hello.
 
 [02:16:58] Caller 2 (Bob):  
 Yeah, are you talking to me?
@@ -1601,13 +1604,19 @@ The evidence doesn't support the religious aspect. The evidence supports that th
 Thing is, though, I wouldn't use the word abducted, though, Bill. That's where we're getting into the difference. I don't think he was taken kicking and screaming. He was enlightened, and there's over 2,000 pages of information that was given to Billy Meier to disseminate to the planet about how we're screwing up the atmosphere, about spiritual information. He was not taken kicking and screaming with an anal probe shoved up, you know where. You know, he had an uplifting experience, and a lot of people don't want to confront that.
 
 [02:38:33] William Louis McDonald:  
-Okay, Dan, I promise you this, and I'll say this in front of 10 or 24 million listeners. I promise to keep an open mind in regards to this, and I promise to listen to people who tell me that they had an uplifting experience when they have an experience, because I know that they prefer to call it an experience as opposed to an abduction. But I've got to tell you, I prefer to err on the side of caution. I'm a military person by nature. I also have a thorough understanding of chimpanzees and how human beings are in the rough. And so, you know, I appreciate that
+Okay, Dan, I promise you this, and I'll say this in front of 10 or 24 million listeners. I promise to keep an open mind in regards to this, and I promise to listen to people who tell me that they had an uplifting experience when they have an experience, because I know that they prefer to call it an experience as opposed to an abduction. But I've got to tell you, I prefer to err on the side of caution. I'm a military person by nature. I also have a thorough understanding of chimpanzees and how human beings are in the rough. And so, you know, I- I just tend to have a more-
 
 [02:39:11] Caller 6 (Dan):  
-You have an open mind, Bill. I hope the aliens have as big open mind about us.
+And I appreciate that you have an open mind, Bill. And I hope the aliens-
+
+[02:39:14] William Louis McDonald:  
+I tend to have a more protective idea.
+
+[02:39:15] Caller 6 (Dan):  
+I hope the aliens have as big open mind about us.
 
 [02:39:18] Art Bell:  
-All right, all right. That's where I'm going to call to it. Thank you both very much. That was very interesting. There's some little schisms in the UFO community, aren't there, Bill?
+All right, all right. That's where I'm going to call a halt to it. Thank you both very much. That was very interesting. There's some little schisms in the UFO community, aren't there, Bill?
 
 [02:39:29] William Louis McDonald:  
 Well, it's more than little. See, people get really, really emotionally involved with their points of view.

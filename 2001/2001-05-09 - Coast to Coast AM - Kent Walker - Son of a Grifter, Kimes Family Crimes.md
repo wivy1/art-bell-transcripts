@@ -1298,7 +1298,13 @@ Yeah,
 I realize just how bad things were. You know, when you're in the middle of it, you don't really realize. I know, but I'm going to be okay.
 
 [01:38:05] Art Bell:  
-I you know I wrote a book about my own life, and mine is nothing compared to yours. And I and it was really, really painful to write. And I think most people, if they actually take the time to sit down and start writing about everything they've done in their life, or the high points, or the low points, or whatever-it's quite an experience. But for somebody like yourself, holy smokes!
+I you know I wrote a book about my own life, and mine is nothing compared to yours. And I-
+
+[01:38:10] Kent Walker:  
+Glad to hear that.
+
+[01:38:11] Art Bell:  
+And it was really, really painful to write. And I think most people, if they actually take the time to sit down and start writing about everything they've done in their life, or the high points, or the low points, or whatever-it's quite an experience. But for somebody like yourself, holy smokes!
 
 [01:38:29] Kent Walker:  
 Yeah, I agree.
@@ -2081,9 +2087,15 @@ Yeah, and as you pointed out earlier, I'm sure writing this was horrible. I mean
 Yeah, it's the joke I tell my friends. If I'd known I was going to write a book on my life, I would have taken better notes. To dig in pretty deep, and Mark and I a lot of drive-bys of my past, and tell one interesting experience in Palm Springs. We had a house, I think, on Twin Palms, and this house was a lot of events. I saw my mother threw a knife at my father, and it actually sticking her in his arm. In this house, and I walked. The house was vacant, and I guess I grifted. I probably broke a law, but I walked into the house. The doors were all open. I was in complete disarray, tatters. Look, I was about ready to be torn down. And I had to deal with the emotions that came. I didn't have the memories yet, and I think was the closest thing to an apparition all I ever see in my life because I felt every one of the fears and every one of the sadnesses, but I didn't have the memory to equate it to, and for a few minutes, and it kind of shook me up. Kind of shook me up a little bit.
 
 [02:33:17] Art Bell:  
-All right, let's go back to these calls. East of the Rockies. You're on the air with Kent Walker. Hello. Hello. Hi.
+All right, let's go back to these calls. East of the Rockies. You're on the air with Kent Walker. Hello.
 
-[02:33:26] Caller 10 (Susanna):  
+[02:33:25] Caller 10 (Susanna):  
+Hello.
+
+[02:33:26] Art Bell:  
+Hi.
+
+[02:33:27] Caller 10 (Susanna):  
 Thank God you're back, Art. That's all I have to say. I'm so grateful. Ken. By the way, I'm from Gainesville, Florida, and my name is Susanna. And what I called to talk about was the fact that there's an extended member of my family that I was close in age to, except he was a male, and I was related to the wife. And he was a sociopath. And what you're describing is very similar to his circumstance and the way he behaved, except it never went quite so far, because his wife was very strong, had been grounded and steeped in morality and religion, and knew where to call a halt. Everyone loved this man. There was no one who didn't love him. He had a, including me, he had a tremendous sense of fun. Business associates enjoyed his company, wanted to be with him. Bosses, co-workers, everybody, relatives loved him. She was looked at as the bad guy more than he was. She was the one that wanted to pour water on the fun, but fun for him always got out of hand, and he didn't have a feeling or an idea of no conscience. Where is it wrong? Why is it wrong? Oh, it's so much fun. What's wrong in that? Or it's an ends to a means, or it serves a good purpose, or there was always a justification that was stronger than any sense of guilt, any sense of guilt. It wasn't there, and I can really relate to the ninety days of the month you speak of, when things were really happy, and mom was the greatest mom in the world, and birthday party. Yes, I see this man. He could make parties wonderful for his wife. Then on the thirty-first day, come home with some outlandish scheme he had that would tear her up trying to squelch it, make sure it didn't happen. So, and he was also very good with doctors. He was capable of convincing doctors that he did have things he didn't. Or,
 
 [02:35:45] Kent Walker:  

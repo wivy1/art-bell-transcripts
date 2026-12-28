@@ -311,7 +311,13 @@ Yes, it's Lamphere. L-A-M-P-H-E-R-E. Thank you.
 I'll be darned. That was just a wild guess on my part. Very good. Very good. Lan, back in the '60s at Amarillo Air Force Base in Texas, when that base existed, a very good friend of mine, now a weatherman down in Lake Charles, Louisiana. Lynn Whitlake and myself used to chase tornadoes. Many of them right all the way up into Oklahoma. You know, severe thunder cells, waiting for tornadoes, and we caught many. And at that time, took eight millimeters stuff that we sold to local TV stations. And we did this in a Volkswagen. How we ever lived through that, I'll never know. But it was a great passion of mine. You are a storm chaser.
 
 [00:49:57] Lan Lamphere:  
-Yes, that's correct. I am a storm chaser. It's a crazy breed. Yeah, we are. The camaraderie among us is very intense.
+Yes, that's correct. I am a storm chaser. I, um-
+
+[00:50:00] Art Bell:  
+It's a crazy breed.
+
+[00:50:04] Lan Lamphere:  
+Yeah, we are. The camaraderie among us is very intense, to say the least.
 
 [00:50:13] Art Bell:  
 It's a compulsion. It's a passion, and there's no way that you can see cells building to 55 or 60 thousand feet without getting in a vehicle and moving.

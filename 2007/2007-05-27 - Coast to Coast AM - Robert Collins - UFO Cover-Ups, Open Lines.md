@@ -690,13 +690,13 @@ So, so each year the Red Book gets updated with a new annual report.
 All right. Let's go to direct knowledge that you have. You were at Wright-Patt. You know something about, and I've really always been curious about these underground vaults, these hangars, all these underground things that are said to be under Wright-Patterson, and what's hidden there. How much do you actually know about that, Robert?
 
 [00:55:04] Robert Collins:  
-Well, let me try to put it this way: we have enough information that if we had an interested party like Congress willing to investigate that, we could prove that those things are there in a matter of days.
+Well, let me try to put it this way: we have enough information that if we had an interested party like Congress willing to investigate that, we could prove that those things are there in a matter of days. All you have to do-
 
 [00:55:22] Art Bell:  
 How would you do that?
 
 [00:55:23] Robert Collins:  
-We'd have to do is knock down some concrete walls.
+All we'd have to do is knock down some concrete walls.
 
 [00:55:27] Art Bell:  
 Huh? Knock down some concrete walls and a heavily protected.

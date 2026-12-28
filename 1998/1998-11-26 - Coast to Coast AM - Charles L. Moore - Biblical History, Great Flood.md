@@ -2810,10 +2810,16 @@ And I've been a bit of a spiritual warrior for my entire life, ever since early 
 When you say you've heard this from inside sources, what do you mean?
 
 [02:52:41] Caller 22 (Mark):  
-Well, a friend of mine who knows certain people have said that actually, like Patsy on the radio that you spoke to earlier, had interview with one time, said that the true Satanists are in hiding at this point because they're planning getting guns together and getting food supplies, and they're basically going to try to attempt a final sort of battle, I guess, against goodness and righteousness. And he, my friend, actually believes in Jesus, you know, as the Christ. However, he still studies Wiccan, and he has, I guess, certain knowledge of people that have actually hidden out and are planning, really, to try to cause great chaos coming up in June. I was wondering if anybody, if the good doctor had heard anything about that, or you know, maybe just a word of warning to everybody to be a little bit prepared.
+Well, a friend of mine who knows certain people have said that actually, like Patsy on the radio that you spoke to earlier, had interview with one time, said that the true Satanists are in hiding at this point because they're planning getting guns together and getting food supplies, and they're basically going to try to attempt a final sort of battle, I guess, against goodness and righteousness. And he, my friend, actually believes in Jesus, you know, as the Christ. However, he still studies Wiccan, and he has, I guess, certain knowledge of people that have actually hidden out and are planning, really, to try to cause great chaos coming up in June. I was wondering if anybody, if the good doctor had heard anything about that, or you know, maybe just a word of warning to everybody to be a little bit prepared
 
 [02:53:46] Charles L. Moore:  
-Well, thank you. In South Carolina?
+Well, thank you.
+
+[02:53:46] Caller 22 (Mark):  
+in case something like that does happen.
+
+[02:53:48] Charles L. Moore:  
+You're in South Carolina?
 
 [02:53:50] Caller 22 (Mark):  
 North Carolina.

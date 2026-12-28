@@ -2255,19 +2255,25 @@ That's a fair point. Just as the ability to keep more fetuses alive have led to 
 Well, manageable maybe, but if you live here in Nevada, where I am, there's this little problem of all the waste from these nuclear plants that they're going to begin trucking into the side of a mountain where it's going to have to be kept safely for tens of thousands.
 
 [02:20:43] Bart Kosko:  
-Been out there? Yeah, come out yet?
+I've been out there. Yucca Mountain, yeah.
 
 [02:20:44] Art Bell:  
 Yes, yes. Well, so we feel a little disturbed about that out here. A first-time caller line. You're on the air with Professor Kosko. Hello.
 
-[02:20:52] Bart Kosko:  
+[02:20:52] Caller 3:  
 Hello?
 
 [02:20:53] Art Bell:  
 Hello. You're on the air, sir.
 
 [02:20:54] Caller 3:  
-Hi. How you doing? All right. All right. You should be on seven days a week, 24 hours a day.
+Hi. How you doing?
+
+[02:20:55] Art Bell:  
+All right.
+
+[02:20:56] Caller 3:  
+Art, you should be on seven days a week, 24 hours a day.
 
 [02:20:59] Art Bell:  
 Well, they'll get me in a machine if they can, and then anyway, go ahead, sir.

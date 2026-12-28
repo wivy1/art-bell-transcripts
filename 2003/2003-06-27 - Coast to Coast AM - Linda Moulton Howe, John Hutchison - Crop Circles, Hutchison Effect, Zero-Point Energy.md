@@ -1915,13 +1915,28 @@ That's fairly accurate. Using the old Egyptian technology, batteries and this ki
 Why would somebody want to, in essence, recreate the Ark of the Covenant? Wouldn't there be a certain inherent, very serious dangers in trying to even do that?
 
 [02:01:08] John Hutchison:  
-I think the dangers. Okay, I've been around hyper voltage circuits. Like, well,
+I think the dangers. Okay, I've been around hyper voltage circuits. Like-
 
 [02:01:13] Art Bell:  
-I don't mean sort of immediate electrical dangers. As I do the whole psychic realm of it.
+Well, I don't mean sort of immediate electrical-
+
+[02:01:17] John Hutchison:  
+Yeah.
+
+[02:01:17] Art Bell:  
+Dangers as I do the whole-
+
+[02:01:19] John Hutchison:  
+Psychic realm of it?
 
 [02:01:21] Art Bell:  
-Well, yeah, yeah, sure. Yeah, the Ark of the Covenant, after all.
+Well, yeah.
+
+[02:01:22] John Hutchison:  
+Yeah.
+
+[02:01:22] Art Bell:  
+Sure. Yeah, the Ark of the Covenant, after all.
 
 [02:01:25] John Hutchison:  
 Yeah, that's true, and there's that element too. That's where one has to have their mind sort of fine tuned to take this with great respect, and which I do. So I put out the question to experts what they feel about that. To well, I did send an email off to friend Colonel Alexander. What he'd feel about it?

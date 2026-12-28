@@ -202,10 +202,7 @@ Now, as far as I can figure out from his manifesto, he thinks that technology is
 No, well, that's not quite accurate. He thinks technology eventually will take us down. In other words, as we advance technologically, socially, we regress.
 
 [00:36:30] Caller 3 (Pete):  
-Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of living, like migratory nomadism and agriculture, and building of cities. When you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product.
-
-[00:37:05] Art Bell:  
-Okay.
+Well, that is kind of true, but we started it. Remember, a while back we discussed the different modes of living, like migratory nomadism and agriculture, and building of cities. When you build a city, it's almost like a nuclear reactor where you bring uranium atoms together. They exchange particles and produce heat. When you bring people together, get them to set aside some of their freedoms. They exchange information and ideas and produce technology as a product. Okay?
 
 [00:37:06] Art Bell:  
 Yes, I do.
@@ -214,12 +211,10 @@ Yes, I do.
 Now I'm thinking that the end result. Well, there's a number of ways of reforming that. One is to have a big population crash. That'll stop the reaction.
 
 [00:37:15] Art Bell:  
-Well, that'll stop a lot. Thank you, Pete. Look, let's make the case against technology. Much as I hate to do that, I understand to some degree what it is doing, it is depersonalizing society. In other words, in the good old days, people had to have contact with each other. You had to do that. Stories, news, current events, what was going on in the community, had to be relayed from person to person. This necessitated contact between people. For those who wanted to be informed or hear the latest rumor or whatever it was, there was social connection. With technology, the internet, things like Vidian, which I just dearly love, and I really think they're more positive than negative, but they do allow people to sequester themselves and not have the kind of social contact they once had. So that is certainly a possible downside to the technological revolution, and probably what the Unabomber, to some degree, was talking about. East of the Rockies, you're on the air.
-
-Hi, Cor,
+Well, that'll stop a lot. Thank you, Pete. Look, let's make the case against technology. Much as I hate to do that, I understand to some degree what it is doing, it is depersonalizing society. In other words, in the good old days, people had to have contact with each other. You had to do that. Stories, news, current events, what was going on in the community, had to be relayed from person to person. This necessitated contact between people. For those who wanted to be informed or hear the latest rumor or whatever it was, there was social connection. With technology, the internet, things like Vidian, which I just dearly love, and I really think they're more positive than negative, but they do allow people to sequester themselves and not have the kind of social contact they once had. So that is certainly a possible downside to the technological revolution, and probably what the Unabomber, to some degree, was talking about. East of the Rockies, you're on the air. Hi.
 
 [00:38:44] Caller 4 (Fred):  
-How you doing?
+Hello, Art. How you doing?
 
 [00:38:44] Art Bell:  
 I'm fine.
@@ -231,7 +226,13 @@ This is Fred from New Orleans.
 Hi, Fred.
 
 [00:38:48] Caller 4 (Fred):  
-How you doing? I think I was listening with a lot of interest. I thought things you were saying when you first came on about technology and whatnot. Yes. And I think it kind of clicked off in my head. Everything about it was that I think the thing about technology is that it's deceptive. It's basically I see it like a tool of separation. I think the more of it you have, it gives one a sense of power. I think ultimately a false sense of godhood.
+How you doing? I think I was listening with a lot of interest. I thought things you were saying when you first came on about technology and whatnot.
+
+[00:38:56] Art Bell:  
+Yes.
+
+[00:38:56] Caller 4 (Fred):  
+And I think it kind of clicked off in my head. Everything about it was that I think the thing about technology is that it's deceptive. It's basically I see it like a tool of separation. I think the more of it you have, it gives one a sense of power. I think ultimately a false sense of godhood.
 
 [00:39:16] Art Bell:  
 Well, it is power. Now I think you might be stretching it. Godhood, I don't know about that.
@@ -362,16 +363,25 @@ I've never heard of it before. In the '80s, my husband, ah, suffered a massive h
 I'm sorry.
 
 [00:52:39] Caller 7:  
-And we were waiting. We knew it was bad, and there wasn't much hope. But 15 days went by. He lingered, and we were in the lounge. No, he was in the intensive care, and we were in the lounge just across the hall from the intensive care, and just about one door down. Like you get the picture. Yes, sir.
+And we were waiting. We knew it was bad, and there wasn't much hope. But 15 days went by. He lingered, and we were in the lounge. No, he was in the intensive care, and we were in the lounge just across the hall from the intensive care, and just about one door down.
 
-[00:53:09] Caller 7:  
-I do.
+[00:53:05] Art Bell:  
+Mm-hmm.
+
+[00:53:06] Caller 7:  
+Like, you get the picture,
+
+[00:53:08] Art Bell:  
+Yes.
+
+[00:53:08] Caller 7:  
+Sir?
 
 [00:53:09] Art Bell:  
-Okay.
+I do, yes.
 
-[00:53:10] Caller 7:  
-So we were waiting patiently Because it was, we knew a very bad day might be the D day, and about three o'clock in the afternoon, the doctor opened the lounge door, walked in, and I looked up, and he just shook his head up and down, and turned and walked out. And as he did that, and you're going to be shocked when you hear this, my husband's soul came through that lounge, and we had the window opened in the lounge because at that time there was no air conditioning in the hospital at that particular hospital, and we had the window wide open, and it came right through, and it was about and right out the window. Went right out the window.
+[00:53:09] Caller 7:  
+Okay. So we were waiting patiently Because it was, we knew a very bad day might be the D day, and about three o'clock in the afternoon, the doctor opened the lounge door, walked in, and I looked up, and he just shook his head up and down, and turned and walked out. And as he did that, and you're going to be shocked when you hear this, my husband's soul came through that lounge, and we had the window opened in the lounge because at that time there was no air conditioning in the hospital at that particular hospital, and we had the window wide open, and it came right through, and it was about and right out the window. Went right out the window.
 
 [00:54:07] Art Bell:  
 Let me stop you, and ask you.
@@ -1032,31 +1042,25 @@ Well, you don't have to. I mean, it doesn't matter.
 [01:24:08] Caller 13 (Mike):  
 But what I'm saying is, this is how. If I was to pull this off myself, this is how I would pull it off, and it wouldn't take me much money to do it.
 
+[01:24:18] Art Bell:  
+Hmm.
+
 [01:24:19] Caller 13 (Mike):  
-I can get all the material.
-
-[01:24:20] Art Bell:  
-You can get all that material art.
-
-[01:24:22] Caller 13 (Mike):  
-Okay.
-
-[01:24:23] Art Bell:  
-You can find the people who will do it.
-
-[01:24:25] Caller 13 (Mike):  
-Now I can tell you this for fact. This is what I believe firmly. Okay, myself.
+I can get all the material. You can get all that material, Art. Okay? You can find the people who will do it. Now I can tell you this for fact. This is what I believe firmly. Okay, myself.
 
 [01:24:30] Art Bell:  
 Well, let us differentiate between what you're calling art. Let me tell you a fact, and then let me tell you what I believe is a fact. These are different.
 
 [01:24:37] Caller 13 (Mike):  
-All right.
-
-[01:24:38] Art Bell:  
-What I believe is a fact. I correct myself.
+All right. What I believe is a fact.
 
 [01:24:40] Art Bell:  
+Yes.
+
+[01:24:40] Caller 13 (Mike):  
+I correct myself.
+
+[01:24:41] Art Bell:  
 Yes. Quickly.
 
 [01:24:42] Caller 13 (Mike):  
@@ -1269,19 +1273,19 @@ Oh, absolutely! They'd be oh, absolutely they'd be after. Or people could say, "
 But we never want to believe that. So if there is a catastrophe, I would think technology would be the fall guy.
 
 [01:33:41] Caller 15 (Gary):  
-Well, sure. Why not go after the scientists? They speak a different language. They look weird. Some of them even live in the woods, and even though they don't build bombs, well, maybe they could. You know, they're out there. You know, living. They even cover their foul little white coated pockets with pen protectors and look different than the rest of us.
+Well, sure. Why not go after the scientists? They speak a different language. They look weird. Some of them even live in the woods, and even though they don't build bombs, well, maybe they could. You know, they're out there. You know, living-
 
-[01:33:59] Art Bell:  
-Yeah,
+[01:33:52] Art Bell:  
+They even cover their foul little white-coated pockets with pen protectors and look different than the rest of us.
 
 [01:33:59] Caller 15 (Gary):  
-Absolutely.
+Oh, yeah. Absolutely. And I say they speak a different language that not very many people understand.
 
-[01:34:00] Caller 15 (Gary):  
-I say they speak a different language that not many people understand.
+[01:34:03] Art Bell:  
+Yes. Uh-huh.
 
-[01:34:02] Art Bell:  
-Yes. Whether it's calculus or scientific jargon.
+[01:34:04] Caller 15 (Gary):  
+Whether it's calculus or scientific jargon.
 
 [01:34:06] Art Bell:  
 All right. Thank you very much for the call. There could be exactly that a counter revolution. I guess it really would be if you consider that the technology is now a revolution. It would be a big counter revolution, and of course Mao promoted that in China, and they literally hung people who wore glasses, figuring they were the readers. West of the Rockies, you're on the air. Hi.
@@ -1401,13 +1405,19 @@ Makes me look like Attila the Hun.
 So you don't want to associate yourself with his form of liberalism.
 
 [01:39:36] Caller 17 (Chet):  
-Not quite that far off the deep end. However, in Boulder, we are. You know, there are a lot of people concerned with animal rights and the ecology, et cetera. But the Earth First people, I have seen a booklet that they put out that showed with diagrams how to make a landmine with a shotgun shell for dirt bikes, motorcycles. Great. How to
+Not quite that far off the deep end. However, in Boulder, we are. You know, there are a lot of people concerned with animal rights and the ecology, et cetera. But the Earth First people, I have seen a booklet that they put out that showed with diagrams how to make a landmine with a shotgun shell for dirt bikes, motorcycles.
+
+[01:39:55] Art Bell:  
+Great.
+
+[01:39:55] Caller 17 (Chet):  
+You bury-
 
 [01:39:56] Art Bell:  
-Spike a tree?
+How to spike a tree?
 
 [01:39:57] Caller 17 (Chet):  
-You bury a shotgun shell in the trail.
+Mm-hmm. You bury a shotgun shell in the trail.
 
 [01:40:02] Art Bell:  
 Well, now let's not.
@@ -2265,7 +2275,10 @@ They're going to just do this on a small scale. Have they done it in any kind of
 They've done it on a very small scale. The scale is going to get much larger, and they're going to eventually be running power levels approaching 100 billion watts, and that's when they think that things like the weather will be affected. Human beings may be affected. That sort of thing.
 
 [02:12:56] Caller 28:  
-That sounds kind of strange, huh?
+That sounds kind of-
+
+[02:12:58] Art Bell:  
+Strange, huh?
 
 [02:12:59] Caller 28:  
 Yeah. What would be the motive?

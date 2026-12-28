@@ -1021,7 +1021,7 @@ Your conversation a few minutes ago very interesting. I'm a public school teache
 Sure. Sure. Oh, go ahead, Doctor.
 
 [02:02:22] John B. Alexander:  
-Well, two types of things. A natural remote viewer, McMoneagle, who had come into the program, who had experiences, and just it indicates somebody whom with whom you don't have to start with basic training and teaching them how to do it. What Ed Dames talks about and what evolved for a while in the program was something that Ingo Swann developed, where they set up a very sophisticated and hardcore training program, wherein you could take somebody who is not a natural and teach them how to acquire these skills. So the natural is somebody who just does it on their own. There's quite a controversy inside the community as to whether naturals or trained people were better, and I'll let that argument rage.
+Well, two types of things. A natural remote viewer, a guy like Joe McMoneagle, who had come into the program, who had experiences, and just it indicates somebody whom with whom you don't have to start with basic training and teaching them how to do it. What Ed Dames talks about and what evolved for a while in the program was something that Ingo Swann developed, where they set up a very sophisticated and hardcore training program, wherein you could take somebody who is not a natural and teach them how to acquire these skills. So the natural is somebody who just does it on their own. There's quite a controversy inside the community as to whether naturals or trained people were better, and I'll let that argument rage.
 
 [02:03:23] Art Bell:  
 Doctor, do you feel qualified? Now I'm going to have Ed Dames on. He's going to be coming on, as a matter of fact, on the 30th. Says he's got a big announcement.
@@ -1135,10 +1135,10 @@ Well, let's get to them then. Insidious systems like what?
 Oh, I was talking there. One of the sensitive systems we didn't talk about, or the whole field of biology. We have a conundrum arising therein. We have said we will not do biological warfare, and let's eliminate people. We're not going to talk about viruses or anything that attack people, but let's talk about material. There are bugs that will eat virtually anything. I used to be say, look at all the interesting things. I now say I don't know anything that we can't have some naturally occurring organism that will destroy it. Now on one hand we have a burgeoning biochemistry initiative because trash is a global problem. So we're looking at bugs that eat trash because they're good. On the other hand we're saying well we wouldn't use them for war. So you're actually developing the systems and the only thing we're discussing is whether or not you use them and under what circumstance. Now that's a classic where I say if well even if you don't want to develop it or use it you better understand it because other people might use them.
 
 [02:15:11] Art Bell:  
-Well you're exactly right. Give me an example of you say there are bugs that would eat trash. Interesting, but very scary. If you apply that technology to the battlefield, how would you apply that technology theoretically to the battlefield? Sure.
+Well you're exactly right. Give me an example of you say there are bugs that would eat trash. Interesting, but very scary. If you apply that technology to the battlefield, how would you apply that technology theoretically to the battlefield?
 
-[02:15:35] John B. Alexander:  
-The simplest thing is to look at oil. I mean, oil is a major reserve. Petroleum products are needed by all militaries to move.
+[02:15:33] John B. Alexander:  
+Well, the simplest- Sure, the simplest thing is to look at oil. I mean, oil is a major reserve. Petroleum products are needed by all militaries to move.
 
 [02:15:41] Art Bell:  
 Oh yes.

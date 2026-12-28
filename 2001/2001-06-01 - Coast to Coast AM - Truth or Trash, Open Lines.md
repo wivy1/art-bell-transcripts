@@ -5302,7 +5302,13 @@ No.
 Okay.
 
 [03:20:46] Caller 99 (Matt):  
-No. Hey, I remember Bugs. I used to call you a lot when Bugs was on the air. Do you remember that? Yeah, in fact, you might not remember me, but you got an obscure phone call in the off hours on a Thursday, shortly after Bugs was on the air, and I was telling you some things about.
+No. Hey, I remember Bugs. I used to call you a lot when Bugs was on the air.
+
+[03:20:52] Art Bell:  
+Do you remember that?
+
+[03:20:53] Caller 99 (Matt):  
+Yeah, in fact, you might not remember me, but you got an obscure phone call in the off hours on a Thursday, shortly after Bugs was on the air, and I was telling you some things about.
 
 [03:21:03] Art Bell:  
 Well, you tell this audience: is that a wild story or what?

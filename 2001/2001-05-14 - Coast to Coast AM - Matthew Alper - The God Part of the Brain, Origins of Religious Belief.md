@@ -18,10 +18,16 @@ Thank you, Art.
 It's been a while. Back? Yeah, it's been a while. You're in. You're in New York somewhere, aren't you?
 
 [00:07:22] Matthew Alper:  
+Uh-huh. Brooklyn.
+
+[00:07:23] Art Bell:  
 Brooklyn.
 
-[00:07:22] Art Bell:  
-Brooklyn. That's right. I'm curious, Matthew. You know, after writing the book you wrote and catching all the hell that you've caught, what was it like seeing the cover of Newsweek, seeing Newsweek come out with this? You must have flipped.
+[00:07:23] Matthew Alper:  
+Mm-hmm.
+
+[00:07:24] Art Bell:  
+That's right. I'm curious, Matthew. You know, after writing the book you wrote and catching all the hell that you've caught, what was it like seeing the cover of Newsweek, seeing Newsweek come out with this? You must have flipped.
 
 [00:07:40] Matthew Alper:  
 Well, the only reason I flipped was because I gave the author of that article, Sharon Begley, the editor, the science editor of Newsweek, my book three or four years ago, actually.

@@ -1372,8 +1372,14 @@ Well, wait a minute now, Vaughn. Hold on. Isn't it fair, Vaughn, to allow your p
 [02:01:49] Caller 1 (Vaughn):  
 Well, that's fine.
 
+[02:01:50] Art Bell:  
+Why not?
+
 [02:01:50] Caller 1 (Vaughn):  
-Why not? Right.
+Right.
+
+[02:01:51] Art Bell:  
+I mean-
 
 [02:01:51] Caller 1 (Vaughn):  
 No, I have no problem with that. The problem is, is that that doesn't prove that the object in the photo is actually a UFO from another planet.
@@ -1442,10 +1448,16 @@ Well, just one at a time. IIG West.
 `iigwest.org`.
 
 [02:04:55] Art Bell:  
-`iigwest.org`. So everybody can take a look at the photographs, Vaughn. I do think it's a good idea for you to allow those photographs, however and whatever they are, to be examined in the same way the Meier photographs were. I mean,
+`iigwest.org`. So everybody can take a look at the photographs, Vaughn. I do think it's a good idea for you to allow those photographs, however and whatever they are, to be examined in the same way the Meier photographs were. I mean, that's-
 
 [02:05:07] Caller 1 (Vaughn):  
-That works two ways. I agree with you. We don't have a problem with that, Vaughn. Do you believe to provide those negatives to us too,
+Okay, but that works two ways. And I agree with you. I am- We don't have a problem with that.
+
+[02:05:11] Michael Horn:  
+Vaughn, do you believe-
+
+[02:05:12] Caller 1 (Vaughn):  
+We expect him to provide those negatives to us too.
 
 [02:05:15] Michael Horn:  
 Vaughn. Did the bomb go off at Hiroshima, even though you weren't there to verify it? You know, you don't have credentials that that come anywhere near all of the experts who've done this. But if you want to focus on the physical evidence, step up to the plate, have the report that matches the kind of examination, duplicate the sounds, and produce the film with the two.

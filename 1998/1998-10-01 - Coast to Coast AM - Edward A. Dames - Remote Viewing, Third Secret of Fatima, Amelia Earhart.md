@@ -1257,7 +1257,7 @@ What's happening. A lot of things real fast.
 A lot of things real fast. Yes. All right. I want to begin to take calls. I think I have run through. Unless there's something you want to get on the air that I didn't manage yet to touch on, I tried to sort of fit all the important stuff in the front body of the program here. If there's anything I missed, lay it on us now because otherwise we'll go to calls.
 
 [01:43:50] Edward A. Dames:  
-Ah, there isn't anything except at some juncture. If I thought it might be interesting for you to know about Project Twinkle in 1952, the green fireballs that have been so prevalent.
+Ah, there isn't anything except at some juncture. If I thought it might be interesting for you to know about Project Twinkle in 1952, the green fireballs that have been so prevalent the last couple of weeks.
 
 [01:44:03] Art Bell:  
 Oh, you know, I want to know about that.

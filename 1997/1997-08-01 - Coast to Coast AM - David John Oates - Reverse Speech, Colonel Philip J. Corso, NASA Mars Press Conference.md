@@ -155,7 +155,13 @@ It was the husband and the wife and myself.
 Ah, huh. And so you had been recording, fooling around, just recording the conversation, and you played some of it back, and you found something that said, "Can you repeat what it said?"
 
 [00:15:07] David John Oates:  
-I, you know what, I can't actually remember. I, you use the famous four-letter word. It was very obvious, and actually, and I've made a. I was telling some of my friends about it the other day, and just commenting on reversals, and I've actually got a reversal here that talks about this specific incident. Really? Yeah, it's not the actual reversal I use, but it talks about this incident. So let me play that now, if I.
+I, you know what, I can't actually remember. I, you use the famous four-letter word. It was very obvious, and actually, and I've made a. I was telling some of my friends about it the other day, and just commenting on reversals, and I've actually got a reversal here that talks about this specific incident. And maybe-
+
+[00:15:34] Art Bell:  
+Really?
+
+[00:15:35] David John Oates:  
+Yeah, it's not the actual reversal I use, but it talks about this incident. So let me play that now, if I.
 
 [00:15:41] Art Bell:  
 Oh yes, by all means,
@@ -434,7 +440,13 @@ Oh yeah, I've. I haven't had confirmations. I've had unconfirmed rumours for qui
 For example, back prior to the Gulf War, when Saddam Hussein was being very belligerent, I would imagine if you could do some Iraqi reversals, he would be talking about peace in the region, and it would probably reverse too soon, Kuwait will be ours.
 
 [00:34:32] David John Oates:  
-Oh, well, actually, I've got some reversals. I did quite extensive analysis on Desert Storm back then, and they're actually up on my website in one of the archives. Really? Yeah, if you go to my website at `www.reversespeech.com`, that's reverse speech in one word, all lower case dot com, and go to the backtalk section. That's the old newsletter I used to put out, and there's several pages on reversals of Saddam Hussein, and I think the Iraqi ambassador and Bush and Cheney, and there's quite an extensive section back there.
+Oh, well, actually, I've got some reversals. I did quite extensive analysis on Desert Storm back then, and they're actually up on my website in one of the archives.
+
+[00:34:41] Art Bell:  
+Really?
+
+[00:34:41] David John Oates:  
+Yeah, if you go to my website at `www.reversespeech.com`, that's reverse speech in one word, all lower case dot com, and go to the backtalk section. That's the old newsletter I used to put out, and there's several pages on reversals of Saddam Hussein, and I think the Iraqi ambassador and Bush and Cheney, and there's quite an extensive section back there.
 
 [00:35:10] Art Bell:  
 I am constantly getting requests for you to reverse this person or reverse that person. Yeah. Do you have sort of a top ten list you keep of things you're going to go to work on?

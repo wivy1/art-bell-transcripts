@@ -842,7 +842,13 @@ Right,
 I think probably things are better if Director Mueller follows through on some of the things that he was suggesting. Things have got to be better, but there's other things that have to change for things to get better and stay better, and they have nothing to do with the things Mueller has put into place the last few weeks.
 
 [01:23:02] Art Bell:  
-Well, for as long as I can remember, between agencies, there's been traditional, very old pissing contests. I mean, it's our case, it's your case. We're taking the witness. You're taking the witness. Fights over leads and all the rest of it. I mean, it's really almost too much to believe that all of that psychology is just suddenly gone since nine eleven. And if it's not gone, then it's not fixed.
+Well, for as long as I can remember, between agencies, there's been traditional, very old pissing contests.
+
+[01:23:14] Candice DeLong:  
+Mm-hmm.
+
+[01:23:16] Art Bell:  
+Big time. I mean, it's our case, it's your case. We're taking the witness. You're taking the witness. Fights over leads and all the rest of it. I mean, it's really almost too much to believe that all of that psychology is just suddenly gone since nine eleven. And if it's not gone, then it's not fixed.
 
 [01:23:36] Candice DeLong:  
 Right. I think, like I said, Mueller has put some programs in place, some new programs that isn't going to change what you just touched on. Jurisdictional,

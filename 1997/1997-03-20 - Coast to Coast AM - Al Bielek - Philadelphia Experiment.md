@@ -372,7 +372,7 @@ They weren't really. Excuse me. They weren't really producing a static voltage p
 [00:25:22] Art Bell:  
 Right.
 
-[00:25:23] Art Bell:  
+[00:25:23] Al Bielek:  
 And I do not recall any figures on that, but this was a small ship, small test, was fairly low power.
 
 [00:25:29] Art Bell:  
@@ -1389,10 +1389,16 @@ That's a very good question, because while we were essentially responsible for t
 Disintegrated.
 
 [01:32:28] Art Bell:  
-Disintegrated. They disintegrated. Yes. Did they jump through those fields and you were in hyperspace?
+Disintegrated. They disintegrated?
 
-[01:32:36] Al Bielek:  
-There is nothing to hold the body together. Why we held together is still a mystery.
+[01:32:30] Al Bielek:  
+Yes.
+
+[01:32:31] Art Bell:  
+Did they jump-
+
+[01:32:31] Al Bielek:  
+Once you jump through those fields and you were in hyperspace, there is nothing to hold the body together. Why we held together is still a mystery.
 
 [01:32:43] Art Bell:  
 I wonder if some of that was controlled from Montauk somehow.

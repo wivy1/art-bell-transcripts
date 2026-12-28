@@ -1452,8 +1452,11 @@ Okay. Well, there's, there's really there's really a couple. One is a particular
 [02:33:10] Art Bell:  
 All right.
 
+[02:33:11] Caller 1 (Peggy):  
+They were-
+
 [02:33:11] Art Bell:  
-They were. Go ahead. Describe them.
+Go ahead. Describe them.
 
 [02:33:12] Caller 1 (Peggy):  
 Okay. They had these long brown hooded. I guess it looked like a robe or something. Went all the way down to their feet. And looked like a one-piece garment, hood, and they they their lower bodies were like heavier than their upper body. They were like I don't know like large behind and thighs, and they moved like their knees were permanently bent. So instead of like walking, they kind of shuffled and you know like rolled from side to side.

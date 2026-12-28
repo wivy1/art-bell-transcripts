@@ -98,13 +98,25 @@ Gee, Richard, it could be. And isn't supercooling a core part of a certain book 
 In other words, what people need to understand: we are not living in a steady state scenario. Just because this hasn't happened in historical memory doesn't mean it's not going to happen now or could happen in the future. So we need to pay attention to all these anomalies because obviously it's the anomalies that are telling you that something's wrong. You need to do something about it. Now, if it's not fossil fuels, if it's hyperdimensional physics, some people will say, "Well, hell, we can't do a damn thing about it." Wrong, paleface. There's a lot we can do about it, but we have to get the knowledge of the physics out from the black programs and out into the public domain so that mainstream science and mainstream technology can grapple with the tools that are adequate to handling a planet that basically wants to hiccup and maybe get rid of us.
 
 [00:05:57] Art Bell:  
-Hiccup and get rid of us. Well, you can really turn a phrase.
+Hiccup and get rid of us.
+
+[00:05:59] Richard C. Hoagland:  
+Well...
+
+[00:05:59] Art Bell:  
+You can really turn a phrase.
 
 [00:06:01] Richard C. Hoagland:  
 Well, to the planet is a hiccup. To us, it's kind of a really, really bad hair day.
 
 [00:06:06] Art Bell:  
-Ah, bad hair day. All right, now this is way out of your field, Richard. But are you sure? Yeah. Well, I am up in Oregon. They are really having a lot of extremely bizarre cattle mutilations, and I've been receiving some information. But there's a gag order in place. A gag order about what's going on up there.
+Ah, bad hair day. All right, now this is way out of your field, Richard. But...
+
+[00:06:12] Richard C. Hoagland:  
+Are you sure?
+
+[00:06:13] Art Bell:  
+Yeah. Well, I am. Up in Oregon, they are really having a lot of extremely bizarre cattle mutilations, and I've been receiving some information. But there's a gag order in place. A gag order about what's going on up there.
 
 [00:06:31] Richard C. Hoagland:  
 This is pretty creepy. This is pretty interesting. I've been following the cattle mutilations for oh, I guess what 20, maybe 25 years since the first ones were reported by the wire services back in the '70s.

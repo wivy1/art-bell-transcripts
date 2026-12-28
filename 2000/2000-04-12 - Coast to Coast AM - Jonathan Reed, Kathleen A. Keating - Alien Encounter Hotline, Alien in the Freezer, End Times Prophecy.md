@@ -2522,16 +2522,16 @@ It is `finalwarningthebook.com`.
 All right, very good. Here we go. First-time caller line. You're on the air with Kathleen Keating. Hi.
 
 [02:31:15] Caller 15 (Kevin):  
-Hi.
+Hi, Art.
 
 [02:31:16] Art Bell:  
 Hello.
 
 [02:31:17] Caller 15 (Kevin):  
-Hi.
+Hi. This is Kevin from Boston.
 
-[02:31:17] Art Bell:  
-Is it Kevin from Boston? Yes, Kevin.
+[02:31:19] Art Bell:  
+Yes, Kevin.
 
 [02:31:19] Kathleen Keating:  
 Hi, Kevin.

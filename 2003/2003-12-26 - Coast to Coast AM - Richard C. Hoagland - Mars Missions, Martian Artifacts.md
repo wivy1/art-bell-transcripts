@@ -2165,10 +2165,22 @@ Yeah.
 Welcome to the program.
 
 [02:12:15] Caller 1 (Mark):  
-I have a lot of things, but I guess I need to just narrow it down to one question, right? So, yeah, that highway coming from Cydonia, it really looks to me like erosion line. And I was wondering, you know, we've seen a lot of pictures of these.
+I have a lot of things, but I guess I need to just narrow it down to one question, right? So, yeah, that highway coming from Cydonia, it really looks to me like erosion line. And I was wondering, you know, we've seen a lot of pictures of these-
 
 [02:12:32] Art Bell:  
-You mean instead? Okay, instead of a highway, it looks more like erosion, as in water erosion, something like that, right? River. Okay, river. There you are, Richard.
+You mean instead of-
+
+[02:12:33] Caller 1 (Mark):  
+Erosion li-
+
+[02:12:34] Art Bell:  
+Okay, instead of a highway, it looks more like erosion, as in water erosion, something like that, right?
+
+[02:12:39] Caller 1 (Mark):  
+River.
+
+[02:12:40] Art Bell:  
+River. Okay, river. There you are, Richard.
 
 [02:12:42] Caller 1 (Mark):  
 And along that line, is there any kind of data as far as the gradient around that area? Could it just be a downhill slope, and that could be water or carbon dioxide?

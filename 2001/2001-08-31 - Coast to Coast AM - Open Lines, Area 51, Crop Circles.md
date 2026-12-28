@@ -3061,7 +3061,7 @@ Well, I've been out of the military for a very long time, and I've gotten in tou
 What do you think you brought aboard?
 
 [02:35:43] Caller 42 (Scott):  
-Oh, there's no doubt in my mind that it definitely was something not made on this earth. And if it was way more technical than I've ever saw in my life. And I've saw enough of these control panels and circuits coming on and off the ship that there ain't no way it could
+Oh, there's no doubt in my mind that it definitely was something not made on this earth. And if it was way more technical than I've ever saw in my life. And I've saw enough of these control panels and circuits coming on and off the ship that there ain't no way it could have been any type of aircraft.
 
 [02:36:00] Art Bell:  
 Do you have any idea what would have happened to it or where it was taken?

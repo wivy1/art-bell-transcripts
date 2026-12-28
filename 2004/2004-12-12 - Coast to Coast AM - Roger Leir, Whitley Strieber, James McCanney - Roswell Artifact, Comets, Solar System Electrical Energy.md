@@ -395,7 +395,13 @@ Well, either that or we'll get a picture of a mid level Chinese military guy hol
 That's been done, Art.
 
 [00:27:13] Art Bell:  
-All right, let's get back to our story of this piece because it wasn't over, was it? I mean, weird as it's. All right, what can continue then?
+All right, let's get back to our story of this piece because it wasn't over, was it? I mean, weird as it's-
+
+[00:27:19] Whitley Strieber:  
+Not by any means.
+
+[00:27:20] Art Bell:  
+All right, fi- what can- continue then?
 
 [00:27:23] Roger Leir:  
 Okay, that brings us up, Art, to the present time. I was approached a few months ago by a production company in the San Fernando Valley. It was pretty well known, and I don't think there's any problem mentioning their name. It was called Cosgrove/Meurer Productions.

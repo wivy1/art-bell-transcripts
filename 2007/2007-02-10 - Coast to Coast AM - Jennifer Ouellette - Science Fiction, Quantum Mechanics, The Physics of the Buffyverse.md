@@ -709,7 +709,13 @@ Well, there's probably a lot of reasons. I'm trying to think. I know I've heard 
 Huh? It feels awfully lonely.
 
 [00:56:18] Jennifer Ouellette:  
-I know. The cosmos is a big, cold place.
+I know.
+
+[00:56:21] Art Bell:  
+I would be-
+
+[00:56:21] Jennifer Ouellette:  
+The cosmos is a big, cold place.
 
 [00:56:23] Art Bell:  
 Yeah, I'd be so happy if we suddenly got any kind of a signal, anybody, anywhere out there.

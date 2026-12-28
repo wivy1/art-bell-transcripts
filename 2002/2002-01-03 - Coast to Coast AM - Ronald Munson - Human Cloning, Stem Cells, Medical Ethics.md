@@ -242,10 +242,10 @@ Well, I wouldn't say it's a tragic mistake. I think you're smart in not doing it
 Spit it out, sir.
 
 [00:26:27] Caller 2:  
-Yeah, right. Could actually do something to change the way people perceive reality. Could change the way people are locked into their little worlds of perceiving the world strictly in terms of a material, tactically manipulated universe. I mean, you could literally.
+Yeah, right. Could actually do something to change the way people perceive reality. Could change the way people are locked into their little worlds of perceiving the world strictly in terms of a material, tactically manipulated universe. I mean, you could literally do-
 
 [00:26:44] Art Bell:  
-I know that's a really lofty goal. There's no question about it, and you never know. I mean, you could be right, but the expert that you referred to also agreed with me that I was wise to be especially cautious about proceeding with this, he felt exactly the same way that I feel, and he is the expert. Now, what do you say to that?
+No, I know that's a really lofty goal. There's no question about it, and you never know. I mean, you could be right, but the expert that you referred to also agreed with me that I was wise to be especially cautious about proceeding with this, he felt exactly the same way that I feel, and he is the expert. Now, what do you say to that?
 
 [00:27:09] Caller 2:  
 I say you're absolutely right, and he's absolutely right. The way you, the way it was currently doing it, you're right. It's like taking a buckshot and trying to hit a feather. You're absolutely right. The way it was done, it proved not only to whoever was in the science community listening, but it proved to yourself that there's something there. So you're right. You've taken the first step to actually say, yeah, this is a phenomena that can be manipulated.
@@ -1649,7 +1649,19 @@ In principle, it's possible.
 If in fact that is true. Then would it not, again, benefit somebody with the ego to do it, to have their cells preserved as you would hamburger meat in the freezer?
 
 [02:17:28] Ronald Munson:  
-But what good would it do them? That's like saying, if we all had an identical twin and we died, we would still live on. But that's not true. Our genes would live on, but we wouldn't live on because our identity is more than our genes.
+But what good would it do them? That's like saying, if we all had an identical twin and we died, we would still live on. But that's not true.
+
+[02:17:39] Art Bell:  
+All right, that's garbage.
+
+[02:17:39] Ronald Munson:  
+Our genes would live on,
+
+[02:17:41] Art Bell:  
+Right.
+
+[02:17:41] Ronald Munson:  
+But we wouldn't live on because our identity is more than our genes.
 
 [02:17:45] Art Bell:  
 Yes, but I suppose we're going to do the experiment. Well, let's say that we had preserved some cells from Mr. Einstein.

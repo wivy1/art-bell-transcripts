@@ -670,7 +670,13 @@ Yeah, and actually, you turn on the fan?
 No.
 
 [00:43:45] Art Bell:  
-Okay. Interesting noise. All right, so look, I understand that you just have returned from what used to be the Soviet Union. You were in. Where were you?
+Okay.
+
+[00:43:45] Edward A. Dames:  
+There's nothing now. Silent.
+
+[00:43:47] Art Bell:  
+Interesting noise. All right, so look, I understand that you just have returned from what used to be the Soviet Union. You were in. Where were you?
 
 [00:44:01] Edward A. Dames:  
 Ukraine.

@@ -2007,25 +2007,46 @@ Well, he got he tried to do something with this, and they come in and confiscate
 Do you believe all this?
 
 [02:07:17] Caller 23:  
-I believe it. Yeah, I believe it. You do. And they made threats on him,
+Do I believe it? Yeah, I believe it.
+
+[02:07:19] Art Bell:  
+You do.
+
+[02:07:20] Caller 23:  
+And they made threats on him.
+
+[02:07:22] Art Bell:  
+Uh-huh.
 
 [02:07:22] Caller 23:  
-So he put out. Well,
+So he put out-
 
 [02:07:25] Art Bell:  
-They can't look. They can't kill you. You're on the phone.
+Well, they can't- look, they can't kill you. You're on the phone.
+
+[02:07:27] Caller 23:  
+Two different-
+
+[02:07:27] Art Bell:  
+So-
 
 [02:07:28] Caller 23:  
-Two different sets of the manuals for this.
+Two different sets of the manuals for this thing.
 
-[02:07:29] Art Bell:  
-Okay, so did you get one of them?
+[02:07:30] Art Bell:  
+Yeah. Okay, so did you get one of them?
 
 [02:07:32] Caller 23:  
 I don't know who has them.
 
 [02:07:34] Art Bell:  
-You don't. I know they exist. Oh darn! So, so in other words, somewhere out there, there's a way to turn water into gas.
+You don't.
+
+[02:07:34] Caller 23:  
+I know they exist.
+
+[02:07:35] Art Bell:  
+Oh darn! So, so in other words, somewhere out there, there's a way to turn water into gas.
 
 [02:07:39] Caller 23:  
 Yeah, they exist. I know they exist. Okay.

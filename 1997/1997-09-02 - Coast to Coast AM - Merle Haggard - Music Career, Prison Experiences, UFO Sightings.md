@@ -833,7 +833,7 @@ Let me ask. This is a theory. Do you think that that could be the results of pil
 Well, it could be, but they're not legally supposed to do that, of course, over U.S. airspace. So, I don't know.
 
 [01:26:45] Merle Haggard:  
-I can't think. I can't think of anything else. I can't imagine what they would be doing if they say they're blowing up old ammunition. You know that don't that that don't make sense. Why they would blow up old
+I can't think. I can't think of anything else. I can't imagine what they would be doing if they say they're blowing up old ammunition. You know, that don't make sense, why they would blow up old ammunition. I just really, I don't understand that.
 
 [01:27:05] Art Bell:  
 No, I think these are sonic booms, and I don't know where they're coming from. They're coming from the general direction west, northwest, I believe, of me. But that even that's hard to judge. It's really hard to judge because when it hits your house, you know, it just shakes the whole thing.

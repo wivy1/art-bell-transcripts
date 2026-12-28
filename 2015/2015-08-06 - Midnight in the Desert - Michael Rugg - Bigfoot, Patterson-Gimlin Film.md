@@ -1276,7 +1276,13 @@ Okay, fire away.
 Hello.
 
 [01:39:11] Art Bell:  
-Stop listening to that. Ask your question. I fear he's gonna- Go ahead. You've got to go. We're waiting. You're on the air. Go ahead. Three, two, one.
+Stop listening to that. Ask your question. I fear he's gonna-
+
+[01:39:19] Caller 4 (Charlie):  
+All right.
+
+[01:39:20] Art Bell:  
+Go ahead. You've got to go. We're waiting. You're on the air. Go ahead. Three, two, one.
 
 [01:39:30] Caller 4 (Charlie):  
 Let me try this with two or three- Let me try this with two or three conversations going on.
@@ -1777,10 +1783,22 @@ And I don't think that he is saying in his books that Bigfoot is stealing all th
 Sure.
 
 [02:06:03] Michael Rugg:  
-I think they're smart enough to leave us alone. That's what they've decided to do, and that's what they continue to do. Now, that's not to say there might be a rogue Bigfoot who's got a thorn up his rear end, or he has sexual desires for a particular person or something, and goes nuts. I mean, if people can do it, so could a Bigfoot. So I can't say it's never going to happen, but I just don't.
+I think they're smart enough to leave us alone. That's what they've decided to do, and that's what they continue to do. Now, that's not to say there might be a rogue Bigfoot who's got a thorn up his rear end, or he has sexual desires for a particular person or something, and goes nuts. I mean, if people can do it, so could a Bigfoot. So I can't say it's never going to happen, but I just don't think-
 
 [02:06:25] Art Bell:  
-All right, we're going to have him on the show. We'll ask about that. I promise. On Skype, somewhere or another, Alastair. Hello.
+All right, we're going to have him on the show. We'll ask about that.
+
+[02:06:27] Michael Rugg:  
+Yeah.
+
+[02:06:27] Art Bell:  
+I promise.
+
+[02:06:29] Michael Rugg:  
+Yeah.
+
+[02:06:29] Art Bell:  
+On Skype, somewhere or another, Alastair. Hello.
 
 [02:06:35] Caller 13 (Alastair):  
 Hey, Art.
@@ -2104,11 +2122,17 @@ Yes.
 [02:27:46] Caller 18 (Duke):  
 And I'm just saying that if that happened, you know, if that happened with the alien autopsy thing,
 
+[02:27:52] Michael Rugg:  
+Excuse me.
+
 [02:27:53] Art Bell:  
 Oh, you keep confusing them.
 
+[02:27:53] Caller 18 (Duke):  
+It could happen. It could happen. It could happen-
+
 [02:27:54] Art Bell:  
-Let's caller, caller, caller, caller.
+Let's- Caller, caller, caller, caller. Let's skip-
 
 [02:27:58] Michael Rugg:  
 You're misrepresenting what I said.

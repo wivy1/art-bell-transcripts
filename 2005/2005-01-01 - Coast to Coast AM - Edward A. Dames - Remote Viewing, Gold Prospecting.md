@@ -726,11 +726,14 @@ And it's just saturated with gold-bearing- with mineralized gold. So I look at m
 [00:52:42] Art Bell:  
 That wouldn't impress me at all, Ed.
 
+[00:52:44] Edward A. Dames:  
+No, no.
+
 [00:52:44] Art Bell:  
-Just dirt. No, it wouldn't impress me.
+Just dirt. No, it wouldn't.
 
 [00:52:46] Edward A. Dames:  
-I don't want to go into the mining business and leach out gold. You know, I just don't want to do that. Places to go and things to do. But I think many people would because it is-
+And I don't want to go into the mining business and leach out gold. You know, I just don't want to do that. Places to go and things to do. But I think many people would because it is-
 
 [00:52:57] Art Bell:  
 Whoever is doing that, you can be handled.

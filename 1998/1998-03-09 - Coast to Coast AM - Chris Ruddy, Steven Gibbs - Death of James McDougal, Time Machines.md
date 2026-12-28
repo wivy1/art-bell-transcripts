@@ -1601,7 +1601,13 @@ I see. All right.
 Got one of these cheapies.
 
 [01:33:14] Art Bell:  
-All right. I almost don't know what to say to you anymore. Oh, yes, I do. The one cool thing that I have, whether people want to get your machine or not, eventually, is you do have your catalog, Time Travel. Oh yeah. Now, if people want it, it's all of $1.
+All right. I almost don't know what to say to you anymore. Oh, yes, I do. The one cool thing that I have, whether people want to get your machine or not, eventually, is you do have your catalog, Time Travel.
+
+[01:33:24] Steven Gibbs:  
+Oh yeah. Yeah.
+
+[01:33:25] Art Bell:  
+Now, if people want it, it's all of $1.
 
 [01:33:27] Steven Gibbs:  
 Yeah.
@@ -1610,7 +1616,25 @@ Yeah.
 For the catalog, I've got one in my hands. How did they get it?
 
 [01:33:31] Steven Gibbs:  
-Oh, they just send $1 to Steven Gibbs, RR 1, Box 79, Clearwater. That's spelled C L W A T E R, yeah, and then Nebraska, that's abbreviated as NE, right, and then the zip is 68726, and my time machine sells for $360.
+Oh, they just send $1 to Steven Gibbs, RR 1, Box 79, Clearwater. That's spelled C L E A R-
+
+[01:33:46] Art Bell:  
+Right.
+
+[01:33:46] Steven Gibbs:  
+W A T E R.
+
+[01:33:47] Art Bell:  
+Yeah.
+
+[01:33:48] Steven Gibbs:  
+And then Nebraska, that's abbreviated as NE.
+
+[01:33:51] Art Bell:  
+Right.
+
+[01:33:52] Steven Gibbs:  
+And then the zip is 68726, and my time machine sells for $360.
 
 [01:33:59] Art Bell:  
 Ooh, that's pretty pricey.

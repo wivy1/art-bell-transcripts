@@ -1513,10 +1513,10 @@ Hi, Art. It's Sammy calling from Canada’s capital, Ottawa. Listening to you in
 Yes, sir.
 
 [02:11:25] Caller 13 (Sammy):  
-Two items tonight, if I
+Two items tonight, if I can?
 
-[02:11:27] Caller 13 (Sammy):  
-Can. Okay.
+[02:11:27] Art Bell:  
+Okay.
 
 [02:11:28] Caller 13 (Sammy):  
 Item one. I'm glad you mentioned the three-day wait on the problems with the satellites on the scanning and the problems with that.
@@ -1539,8 +1539,17 @@ Yes.
 [02:12:23] Caller 13 (Sammy):  
 While while this was happening, I was laughing because up here in Canada, a week before our big newscast on national television, the CBC national news
 
+[02:12:32] Art Bell:  
+Yes.
+
 [02:12:33] Caller 13 (Sammy):  
-Broadcast the three-day break about a week before. Sure. Not not only are you the last to know, but every other person in the world knows before you know. So if I were an American citizen, I'd be a little bit upset.
+Broadcast the three-day break about a week before.
+
+[02:12:38] Art Bell:  
+Sure.
+
+[02:12:38] Caller 13 (Sammy):  
+So not only are you the last to know, but every other person in the world knows before you know. So if I were an American citizen, I'd be a little bit upset.
 
 [02:12:48] Art Bell:  
 You're making a really good point, sir. I appreciate your call. Thank you. Yes. You know, not only are we the last to know. I mean, that's very serious. Isn't that interesting? I say again, of all of the Y2K problems that did not manifest themselves, you would think two areas-the two areas where we did get significant numbers of reports of problems-are where, in the nuclear power industry, one, and in the defense intelligence industry-I'll call it an industry-that for three days we were nearly blind. all because of Y2K. Now everybody's toaster seems to be doing okay, and VCRs, oh, they're trucking along. Even the majority of the PCs are okay. But in the two most critical areas a person could possibly imagine, they had trouble. That's worth a little thought. West of the Rockies. You're on the air.
@@ -1651,13 +1660,10 @@ AccuWeather, IonWeather has been making our weather with chemicals. It's been mo
 Why would the Italian real estate developers pick up Nazi technology to change the weather?
 
 [02:16:18] Caller 15:  
-Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they want certain area to build in, and now this is all over the United States. This is not just one place. They use single-engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he.
+Well, the Italian real estate developers they make the weather so that if they want a piece of, if they want a farm, if they want, see, they work like 5 to 10 years ahead of time, and when they want certain area to build in, and now this is all over the United States. This is not just one place. They use single-engine planes spraying chemicals to make the weather. So if the farmer can't get rain, he doesn't have any. He doesn't get any crops, and so therefore he has to sell the farm.
 
 [02:16:50] Art Bell:  
-So
-
-[02:16:51] Art Bell:  
-Somebody gets the farm. Yeah, I see. They, in other words, they drive you broke and they get the farm. Well,
+So they- so somebody gets the farm. Yeah, I see. They, in other words, they drive you broke and they get the farm. Well,
 
 [02:16:58] Art Bell:  
 It's conjecture right now about weather control. I thought very interesting conjecture about the chemtrails that we had last week. Very, very, very interesting. But I don't know about the Nazis and the Italians and the real estate people in Italy.
@@ -1681,7 +1687,7 @@ Yes, sir.
 [02:17:42] Caller 16 (Missing Learjet Tim):  
 I need new. I need new label or something. I don't know. This is getting worn out, isn't it?
 
-[02:17:46] Caller 16 (Missing Learjet Tim):  
+[02:17:46] Art Bell:  
 I don't know.
 
 [02:17:46] Caller 16 (Missing Learjet Tim):  
@@ -1699,7 +1705,13 @@ It would have to be awfully damn good to replace the Raider cheerleaders poster 
 Now, if you can top that, send it.
 
 [02:18:17] Caller 16 (Missing Learjet Tim):  
-It's you're going to have it either tomorrow or Monday. But it's an alien poster and it describes the only reason, the one and only reason they're here. And that is the well, they're only here for the beer.
+It's you're going to have it either tomorrow or Monday. But it's an alien poster and it describes the only reason, the one and only reason they're here.
+
+[02:18:27] Art Bell:  
+And that is?
+
+[02:18:28] Caller 16 (Missing Learjet Tim):  
+The- well, they're only here for the beer.
 
 [02:18:31] Art Bell:  
 The beer?
@@ -2080,13 +2092,37 @@ They covered it as they were saying it was the new stealth, but the picture was 
 All right, thank you. Well, it's stealth, all right. It doesn't make any noise. It doesn't fly. It's capable of actually floating. If that's the new stealth, then boy, we've really got ourselves a craft. I'll tell you. That's some kind of craft. East of the Rockies, you're on the air.
 
 [02:39:29] Caller 22 (John):  
-Yeah, hi, Art. This is John from New York, listening on WPHT, Philadelphia. Yes, sir. Yeah, shame on WABC for the tyranny of their call screeners Monday night. I was the second to last caller when you were on Sean Hannity's show. Yeah. And those people were so desperate to get anti-Art Bell callers on the air, it was nauseating. Another quick word about the jumbotron at Number One Times Square. I take the ABC network coverage, and they might have deleted the NBC logo.
+Yeah, hi, Art. This is John from New York, listening on WPHT, Philadelphia.
+
+[02:39:33] Art Bell:  
+Yes, sir.
+
+[02:39:34] Caller 22 (John):  
+Yeah, shame on WABC for the tyranny of their call screeners Monday night. I was the second to last caller when you were on Sean Hannity's show.
+
+[02:39:43] Art Bell:  
+Yeah.
+
+[02:39:43] Caller 22 (John):  
+And those people were so desperate to get anti-Art Bell callers on the air, it was nauseating. Another quick word about the jumbotron at Number One Times Square.
+
+[02:39:53] Art Bell:  
+Yes.
+
+[02:39:53] Caller 22 (John):  
+I taped the ABC network coverage, and they might have deleted the NBC logo.
 
 [02:39:59] Art Bell:  
 No, no, no, no, no. Wait a minute. Wait a minute. Hold it. It was CBS that did it.
 
 [02:40:03] Caller 22 (John):  
-Right, but as I was looking at it, I know that NBC has their logo up there because they pay big money to do it. I know. I'm gonna have to go back. I didn't notice that NBC logo up there when they were doing their shots of Number One Times Square.
+Right, but as I was looking at it, I know that NBC has their logo up there because they pay big money to do it.
+
+[02:40:09] Art Bell:  
+I know. Yeah.
+
+[02:40:10] Caller 22 (John):  
+Now I'm gonna have to go back, 'cause I didn't notice that NBC logo up there when they were doing their shots of Number One Times Square.
 
 [02:40:16] Art Bell:  
 Ooh.

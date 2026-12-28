@@ -541,10 +541,10 @@ Right, you know, all I can tell you about the case is supposedly that this lady 
 Now I'm worried
 
 [00:39:30] Preston Dennett:  
-Of people who got healed of chronic illness, or healed of cancer, or healed of all kinds of illnesses, colds, healed of just from being
+Of people who got healed of chronic illness, or healed of cancer, or healed of all kinds of illnesses, colds, healed of a hip injury.
 
 [00:39:42] Art Bell:  
-Out of their bodies.
+Just from being out of their bodies?
 
 [00:39:44] Preston Dennett:  
 Absolutely. Yeah. There's these energies on the other side. This is where your perfect body is. The astral body is the superior body. It doesn't age, and your physical body is kind of modeled after it. So you can actually reach these healing places and heal yourself of physical illness.

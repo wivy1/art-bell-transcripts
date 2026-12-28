@@ -154,7 +154,7 @@ But what the scientific evidence shows is that marijuana is much less addictive 
 Psychological addiction.
 
 [00:15:18] Billy Rogers:  
-Absolutely. But the vast majority of people who use marijuana, and 80 million Americans have tried marijuana. 80 million Americans haven't tried cocaine. 80 million Americans haven't tried heroin. So I think the evidence is pretty clear that marijuana is not a gateway drug, and that marijuana certainly is not as dangerous as drinking alcohol.
+Absolutely. But the vast majority of people who use marijuana, and 80 million Americans have tried marijuana. 80 million Americans haven't tried cocaine. 80 million Americans haven't tried heroin. So I think the evidence is pretty clear that marijuana is not a gateway drug, and that marijuana certainly is not as dangerous as drinking alcohol or smoking cigarettes.
 
 [00:15:41] Art Bell:  
 All right. Well, let's stay for a second. Let's stay with the question of marijuana, with alcohol, people some people get sad, some people get more people get bold, people drive horrendously. They, in other words, the effects of alcohol are pretty well known by everybody. You've got a lot of really nasty drunks. Generally, what are the effects of marijuana versus alcohol?

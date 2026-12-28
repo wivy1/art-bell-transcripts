@@ -1922,13 +1922,19 @@ First time. This is very popular, by the way. I have thousands of people from al
 And for those, of course, who don't join in, they'll have to go to re-education camps.
 
 [02:14:06] Aaron C. Donahue:  
-Well, yes, they will. That's for the new world order. Yes, I understand. In other words, people who don't participate or not involved with the spiritual movement, it can't be trusted. Yes, it'll be like that poor gentleman who's so sour and bitter.
+Well, yes, they will. That's for the new world order. Yes, I understand. In other words, people who don't participate or not involved with the spiritual movement, it can't be trusted.
+
+[02:14:18] Art Bell:  
+Yes.
+
+[02:14:18] Aaron C. Donahue:  
+It'll be like that poor gentleman who's so sour and bitter.
 
 [02:14:21] Art Bell:  
 So he-he's an example.
 
 [02:14:22] Aaron C. Donahue:  
-Disease, and he doesn't know yet, but he'll soon find out.
+His girlfriend gave him a disease, and he doesn't know yet, but he'll soon find out.
 
 [02:14:24] Art Bell:  
 Oh boy! So he's an example of somebody who'll be looking on the wrong side of the barbed wire.

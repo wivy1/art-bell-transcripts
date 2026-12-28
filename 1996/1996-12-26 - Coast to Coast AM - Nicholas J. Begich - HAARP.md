@@ -305,7 +305,10 @@ Well, good morning. My guest is Dr. Nick Begich. The subject is HAARP. That's H 
 I'm just a little north of Anchorage in a small community called Eagle River.
 
 [00:43:30] Art Bell:  
-Little oh, Eagle River. All right, it's a talk radio hotspot. By the way, that's great. A lot of us stay up all night.
+Little- Oh, Eagle River. All right, it's a talk radio hotspot, by the way.
+
+[00:43:34] Nicholas J. Begich:  
+Oh, that's great. A lot of us stay up all night.
 
 [00:43:37] Art Bell:  
 I guess so. Listen, have you been up to visit HAARP?

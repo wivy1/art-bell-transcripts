@@ -2872,7 +2872,7 @@ Yes, sir.
 Okay.
 
 [02:27:02] Caller 32:  
-After that guy said,
+After that guy said Barry Sanders was coming back.
 
 [02:27:04] Art Bell:  
 It wasn't like Jim Rome came to you in your sleep or something?

@@ -1387,10 +1387,10 @@ Okay, it's something that's been worrying me. How a lot of leaders, religious le
 Yeah,
 
 [02:37:30] Caller 3:  
-And I was wondering, is that like a big sign that it's coming now or soon? Yes,
+And I was wondering, is that like a big sign that it's coming now or soon?
 
 [02:37:37] Malachi Martin:  
-It is. That these main leaders or apostles or leaders in the world are ailing. It means for me, it's an indication of the end, the the end of an era, the beginning of a new era.
+Yes, it is. That these main leaders or apostles or leaders in the world are ailing. It means for me, it's an indication of the end, the the end of an era, the beginning of a new era.
 
 [02:37:54] Art Bell:  
 Well, he's right about that. Mother Teresa, of course, is ailing. The Pope.

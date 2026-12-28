@@ -212,7 +212,7 @@ Naturally, don't send cash. That goes without saying. And I want to remind you, 
 [00:30:18] Caller 3 (Leonard):  
 Good morning, Art.
 
-[00:30:19] Caller 3 (Leonard):  
+[00:30:19] Art Bell:  
 It's Leonard.
 
 [00:30:20] Caller 3 (Leonard):  

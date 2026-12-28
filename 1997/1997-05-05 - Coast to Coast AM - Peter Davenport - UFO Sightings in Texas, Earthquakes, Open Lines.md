@@ -2212,10 +2212,16 @@ No, we're technological wrecks.
 I know we are, and I, you know, I wish that it goes along with my comment about like the environment and how when we're starting new industries, I wish that we would think about the environment at the very beginning, like space. It goes along with that. We should really ask ourselves what is the benefit of this technology? Because you know, like the internet, there's all kinds of information out there, and you know what? I want to tell you something. 99% of it is useless.
 
 [02:01:16] Art Bell:  
-I I know useless junk. Thank you. She's absolutely right about that. You've got to learn how to. I think the answer is that you've got to learn how to manage the technology capability that you have. If you go to the internet, you incessantly visit chat rooms and read the unending garbage that is up there. It is, after a while, in control of you. If, on the other hand, you are selective about its use and use it as an information resource, as one would use a library, then you are its master, as opposed to the other way around. But there is a pretty good argument or discussion, I think, to be had about the value of technology and whether it really is helping our lives right now or it's more of a negative. And I'm really not sure what the answer is because a lot of people are so far buried into it. East of the Rockies, you're on the air.
+I I know useless junk. Thank you. She's absolutely right about that. You've got to learn how to. I think the answer is that you've got to learn how to manage the technology capability that you have. If you go to the internet, you incessantly visit chat rooms and read the unending garbage that is up there. It is, after a while, in control of you. If, on the other hand, you are selective about its use and use it as an information resource, as one would use a library, then you are its master, as opposed to the other way around. But there is a pretty good argument or discussion, I think, to be had about the value of technology and whether it really is helping our lives right now or it's more of a negative. And I'm really not sure what the answer is because a lot of people are so far buried into it. East of the Rockies, you're on the air. Hi.
 
-[02:02:18] Caller 37 (Jeff):  
-Hi, hi, Art. Hello. East of the Rockies, this is Jeff from Dover, Delaware.
+[02:02:19] Caller 37 (Jeff):  
+Hi, Art.
+
+[02:02:20] Art Bell:  
+Hello.
+
+[02:02:20] Caller 37 (Jeff):  
+East of the Rockies, this is Jeff from Dover, Delaware.
 
 [02:02:24] Art Bell:  
 Dover, Delaware.
@@ -2242,19 +2248,31 @@ Well, sure. I mean, 1210 from Philadelphia to where you are to be like one hop, 
 That's right. Okay, at least you know. Well, I digress. Let me get to the cat food thing.
 
 [02:03:49] Art Bell:  
-Oh yes, the important. May I suggest a? May
+Oh yes, the important-
+
+[02:03:51] Caller 37 (Jeff):  
+May I suggest a-
+
+[02:03:52] Art Bell:  
+Mouse-flavored cat food.
 
 [02:03:53] Caller 37 (Jeff):  
-I suggest another flavor? How about cat flavor? Have you ever noticed New York cat guy?
+May I suggest another flavor? How about cat flavor? Have you ever noticed- now, you're a cat guy.
 
 [02:03:59] Art Bell:  
 That's disgusting, sir. That's disgusting. That that that implies that cats would be cannibalistic.
 
 [02:04:06] Caller 37 (Jeff):  
-But that's really how they're always cleaning themselves, and you know they spend 23 hours a day. That's really disgusting.
+But-
 
-[02:04:14] Art Bell:  
-Cleaning oneself does not translate to eating oneself.
+[02:04:07] Art Bell:  
+That's really disgusting.
+
+[02:04:07] Caller 37 (Jeff):  
+How they're always cleaning themselves, and you know they spend 23 hours a day grooming.
+
+[02:04:13] Art Bell:  
+That's really disgusting. Cleaning oneself does not translate to eating oneself.
 
 [02:04:18] Caller 37 (Jeff):  
 Ah, very good, sir.

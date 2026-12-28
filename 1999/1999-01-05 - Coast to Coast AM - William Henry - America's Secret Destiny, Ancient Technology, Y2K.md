@@ -471,7 +471,13 @@ Oh, I'm not against basic preparations at all.
 Well, that's what they're selling, and they're doing it. There's no question about it. They're doing it because people are beginning to get frightened about what's coming, and maybe they have some cause to be.
 
 [00:36:03] Caller 6 (Jessie):  
-Well, anybody who isn't a little scared at this point is out of their mind.
+Well, anybody who isn't a little scared at this point is-
+
+[00:36:05] Art Bell:  
+Out of their mind.
+
+[00:36:05] Caller 6 (Jessie):  
+Head stuck in the sand.
 
 [00:36:06] Art Bell:  
 Yeah, that's exactly right. So, you know, actually, that's a pretty good idea. I think. Look, I don't know if people prepare and then nothing happens at all. When Y2K time comes, then that's great. That's great because, do you know? Let me give you an independent fact. There have been more disasters in this country this last year than in the previous many, many years. In other words, something's going on, and a lot of people are out of power. There's a lot of disaster going on, and having people prepared is a good thing.

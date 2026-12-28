@@ -2059,10 +2059,7 @@ Yes.
 And so the question was: Is there anything about the fact that we are earthbound with gravity, with conditions here on Earth, that inhibit it, or that might be enhanced by leaving it?
 
 [01:50:52] Beverly Jaegers:  
-Apparently
-
-[01:50:53] Beverly Jaegers:  
-Not. Actually, Mitchell was working with three receivers here on Earth. And one of them, of course, blurted out to the media and blew everything. But what was odd about that was that he was sending at other times than he had originally planned to send. Mentally, he was using a deck of Vina cards, which we consider not too good. And I could tell you why later if you want on. But he was sending at what Earth receivers would think was, say, 1:00 p.m. here. And indeed, because of the demands of being an astronaut, he couldn't take free time at that time, so he had to adjust that.
+Apparently not. Actually, Mitchell was working with three receivers here on Earth. And one of them, of course, blurted out to the media and blew everything. But what was odd about that was that he was sending at other times than he had originally planned to send. Mentally, he was using a deck of Vina cards, which we consider not too good. And I could tell you why later if you want on. But he was sending at what Earth receivers would think was, say, 1:00 p.m. here. And indeed, because of the demands of being an astronaut, he couldn't take free time at that time, so he had to adjust that.
 
 [01:51:36] Art Bell:  
 Right.
@@ -2960,17 +2957,14 @@ Yes, sir.
 [02:29:45] Caller 19 (Mark):  
 Ah, 620 WTMJ. Hey, I was just wondering. I'm a I'm going for John McCain myself, and I think he's going to be a good pick. And also, I'm one of them truck drivers too, one of the independents, and we're really losing our butts. Big time.
 
-[02:30:00] Art Bell:  
-Trucker?
+[02:29:59] Art Bell:  
+Oh, you're a trucker?
 
 [02:30:01] Caller 19 (Mark):  
 Yeah, you bet.
 
 [02:30:01] Art Bell:  
-The government has got
-
-[02:30:03] Art Bell:  
-To do something about that, like now.
+The government has got to do something about that, like now.
 
 [02:30:05] Caller 19 (Mark):  
 Oh yeah, they got to lower the tax or something.

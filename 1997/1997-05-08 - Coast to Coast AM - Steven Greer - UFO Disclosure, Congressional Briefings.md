@@ -62,10 +62,10 @@ Well, I wasn't there, but my staff said it was interesting. But basically, you k
 All right. Do you have any details on that signal received? For example, do you know what frequency range it might have been in?
 
 [00:09:10] Steven Greer:  
-That information I don't have right here in front of me. It was discussed, and the astronomer who was there certainly has that information, a great deal of it. He also confirmed to us that all of these signals that had come in were had been ruled out as being anything earth based, satellite, covert satellite, or natural from the known natural universe. So it's interesting that this has happened, as I mentioned several times. And okay,
+That information I don't have right here in front of me. It was discussed, and the astronomer who was there certainly has that information, a great deal of it. He also confirmed to us that all of these signals that had come in were had been ruled out as being anything earth based, satellite, covert satellite, or natural from the known natural universe. So it's interesting that this has happened, as I mentioned several times. And-
 
-[00:09:38] Art Bell:  
-Was this? You tell me when I can't probe. But was this a major university of some sort, Doctor, that received this astronomy?
+[00:09:37] Art Bell:  
+Okay, was this? You tell me when I can't probe. But was this a major university of some sort, Doctor, that received this astronomy?
 
 [00:09:48] Steven Greer:  
 Oh yes, this was the Harvard Observatory.

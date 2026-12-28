@@ -2345,10 +2345,7 @@ Yeah. How can that be possible?
 Well, it may be that this so-called planet-wide ocean or satellite-wide ocean that we've been talking about, that I was talking about, may not be planet-wide. There may actually be pieces of solid stuff sticking up, i.e., continents. In which case, we have an even more eerie analog to Earth in terms of Europa, and that portends a whole other discussion, which we have no time to get into tonight.
 
 [03:05:30] Caller 2 (Steve):  
-Sure.
-
-[03:05:31] Caller 2 (Steve):  
-Well, I hope to talk to you soon, and thank you, and thanks a lot, Art.
+Sure. Well, I hope to talk to you soon, and thank you, and thanks a lot, Art.
 
 [03:05:35] Art Bell:  
 Thank you, Steve. Take care. West of the Rockies, you're on the air with Richard C. Hoagland. Hi.

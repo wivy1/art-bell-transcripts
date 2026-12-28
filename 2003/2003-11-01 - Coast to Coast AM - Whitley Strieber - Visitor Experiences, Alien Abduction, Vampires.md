@@ -797,10 +797,28 @@ Yeah, well, that's typical of what happens. But my question is this: I'm not so 
 No, no, no. It definitely was not lightning. Occasionally, of course, electric lines falling will do it. But these were horrible. I've never in my life seen anything of this magnitude. God, it's just-it was unbelievable. All the channels out west, folks, were covering it in Southern California, just about full time.
 
 [00:58:53] Whitley Strieber:  
-Full time. Every single channel was covering it full time. It was a. Yeah. It was an unbelievable event, and you know, of course.
+Full time. Every single channel was covering it full time.
+
+[00:58:55] Art Bell:  
+Yeah.
+
+[00:58:56] Whitley Strieber:  
+It was a-
+
+[00:58:56] Art Bell:  
+Yeah.
+
+[00:58:56] Whitley Strieber:  
+It was an unbelievable event, and you know, of course.
 
 [00:58:59] Art Bell:  
-By the way, you're in Los Angeles, helping out or doing something for the Science Fiction Channel.
+By the way, you're in Los Angeles-
+
+[00:59:01] Whitley Strieber:  
+Yeah.
+
+[00:59:03] Art Bell:  
+Helping out or doing something for the Science Fiction Channel.
 
 [00:59:06] Whitley Strieber:  
 Yes, I am. I am working on a six-hour miniseries based on my two most recent vampire novels, *Last Vampire* and *Lilith's Dream*, and I am presently writing this.

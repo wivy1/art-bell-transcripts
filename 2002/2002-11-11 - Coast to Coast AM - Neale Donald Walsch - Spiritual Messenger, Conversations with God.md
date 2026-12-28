@@ -792,7 +792,7 @@ Who are you? Why don't you? Why don't you tell me who you are? What? What have I
 Did you see, Neale, a progression in your depression in the beginning when you just started to write? When you were down at the bottom of your life, and as you keep reading the pages that you had written, did you see a progression in your attitude or your philosophy?
 
 [01:40:31] Neale Donald Walsch:  
-Different things. I saw a change in my attitude almost immediately. I mean, within an hour of the very first experience that I was having on the very first night, my attitude changed from one of chronic depression, deep depression, and anger and frustration with life to one of peace and tranquility and almost a sense of what I want to call a soft joy. It wasn't even an excited kind of a joy. It was a joyfulness. It was just a soft, knowing joy that everything was going to be fine.
+Well, those are two different things. I saw a change in my attitude almost immediately. I mean, within an hour of the very first experience that I was having on the very first night, my attitude changed from one of chronic depression, deep depression, and anger and frustration with life to one of peace and tranquility and almost a sense of what I want to call a soft joy. It wasn't even an excited kind of a joy. It was a joyfulness. It was just a soft, knowing joy that everything was going to be fine.
 
 Everything always had been fine, and everything would be fine in the future. That everything was perfect, just the way it was rolling out, and that it was only my judgment about it that made it unbearable for me to experience. So my attitude changed on the first night. Now my, what was the second-?
 

@@ -845,7 +845,19 @@ Yeah.
 Okay. Well, now that we have done this, now that we've blown this guy high, as it were, what do you think will happen?
 
 [01:08:35] Jim Sanders:  
-I'm not optimistic tonight. I unless the public gets behind this thing, and it would literally have to be by the millions. Yeah, but what would they do? Extended period of time, nothing will happen. What would they do? This is the roadmap of what the government does. This isn't a unique experience.
+I'm not optimistic tonight. I unless the public gets behind this thing, and it would literally have to be by the millions.
+
+[01:08:44] Art Bell:  
+Yeah, but what would they do?
+
+[01:08:44] Jim Sanders:  
+And over an extended period of time, nothing will happen.
+
+[01:08:48] Art Bell:  
+What would they do?
+
+[01:08:49] Jim Sanders:  
+This is the roadmap of what the government does. This isn't a unique experience.
 
 [01:08:54] Art Bell:  
 Got it. Got it. Again, though, what would the public do? Assuming they look at your video and say, "Oh my God, it really is a shoot down." Yeah, part

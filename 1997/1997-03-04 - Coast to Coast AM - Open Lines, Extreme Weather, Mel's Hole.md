@@ -1041,10 +1041,10 @@ Yeah, an Arian Dyner ship is the triangular ship. It's 330 feet wide and 470 fee
 Uh-huh.
 
 [00:47:54] Caller 12:  
-They have another one called the Alien Reproduction Vehicle, which is the ARV
+They have another one called the Alien Reproduction Vehicle, which is the ARV Fluxliner, and that-
 
-[00:47:59] Art Bell:  
-Minute, wait a minute. Where are you getting this?
+[00:48:00] Art Bell:  
+Now, wait a minute, wait a minute. Where are you getting this?
 
 [00:48:04] Caller 12:  
 This guy called in. His name is Mark McCandlish.
@@ -2964,7 +2964,13 @@ Ah, yes, you told us long ago.
 No, you're wrong. It's because I am a goddess and I have no god to be my consort.
 
 [02:13:00] Art Bell:  
-You did call during our on the special goddess line long ago, didn't you? You are a goddess. A lot of people in the audience think of you as a goddess.
+You did call during our- on the special goddess line long ago, didn't you?
+
+[02:13:04] Caller 44 (Ten):  
+Yes, I did. Mm-hmm.
+
+[02:13:05] Art Bell:  
+You are a goddess. A lot of people in the audience think of you as a goddess.
 
 [02:13:07] Caller 44 (Ten):  
 Yes, well, and now they know that I'm suffering from godlessness. And you know why I'm suffering from godlessness?
@@ -3335,13 +3341,7 @@ I'm really impressed. But well, actually, I'm not really searching myself necess
 She intentionally. She intentionally, I'm convinced, sounds that way.
 
 [02:23:18] Caller 47:  
-Well, it's incredible. It's incredible.
-
-[02:23:20] Caller 47:  
-She keeps calling because I don't know,
-
-[02:23:22] Caller 47:  
-Special something.
+Well, it's incredible. It's incredible. Hope she keeps calling, 'cause I don't know, just has a little something.
 
 [02:23:23] Art Bell:  
 Do you know that some people have put ads in her local newspaper in her town, trying to get in contact with her?

@@ -44,7 +44,25 @@ Boy, oh boy, boy.
 I'm not sure where to begin tonight because we have a lot of ground to cover and a lot of new things and some important connections and threads to draw together.
 
 [00:06:25] Art Bell:  
-Can I ask? Can I ask you about a couple of small? No, sure. Relatively small thing. Yeah. Maybe it's not not so small. I'm getting inside source information that I'm not sure what to make of Richard about the state of the Mir space station. And so you know, there some people say no no problem, everything's okay. I have other sources, Richard, that are saying, "Hey, these guys are about to asphyxiate up there."
+Can I ask?
+
+[00:06:25] Richard C. Hoagland:  
+Go ahead.
+
+[00:06:25] Art Bell:  
+Can I ask you about a couple of small-
+
+[00:06:27] Richard C. Hoagland:  
+No, sure.
+
+[00:06:27] Art Bell:  
+Relatively small thing.
+
+[00:06:28] Richard C. Hoagland:  
+Yeah.
+
+[00:06:29] Art Bell:  
+Maybe it's not not so small. I'm getting inside source information that I'm not sure what to make of Richard about the state of the Mir space station. And so you know, there some people say no no problem, everything's okay. I have other sources, Richard, that are saying, "Hey, these guys are about to asphyxiate up there."
 
 [00:06:54] Richard C. Hoagland:  
 Well, they're not about to asphyxiate, but the station is old. It's been up there for you know 15, 20 years. It's been parts have been replaced. The Progress rockets carry replacement parts up when the crews go up. They carry replacement parts, but it's basically in need of repair. And the Soviet Union, now Russia, has been working its space program on a decreasing financial base because of the collapse of the Soviet Empire. And there are a lot of people on the ground who literally are not getting paychecks on a regular basis so that their space program can continue. So, you know, we are seeing a very remarkable cultural phenomenon, which is a former superpower attempting to maintain a a code co correspondence with us, who have a lot more money than they do, a lot more discretionary income, in an era when there is a radical reapportioning of resources in the former Soviet Union. So, at one level, I'm not surprised they've had problems. What is intriguing is the role that Mir is playing in the larger discussion and larger mystery and puzzle that we are attempting to figure out.
@@ -700,11 +718,11 @@ Yes.
 [01:02:16] Richard C. Hoagland:  
 What you find is that they have been deliberately tampered with.
 
-[01:02:21] Richard C. Hoagland:  
+[01:02:22] Art Bell:  
 What?
 
 [01:02:22] Richard C. Hoagland:  
-NASA is doing, and it is confounding that nobody in the mainstream community is in high dudgeon about this. Is that they are deliberately de-resing. That is, they are deliberately blurring the pictures, and then they are presenting them as compressed data files using the JPEG algorithm, which is a very lossy algorithm that produces all kinds of spurious noise into the image.
+What NASA is doing, and it is confounding that nobody in the mainstream community is in high dudgeon about this. Is that they are deliberately de-resing. That is, they are deliberately blurring the pictures, and then they are presenting them as compressed data files using the JPEG algorithm, which is a very lossy algorithm that produces all kinds of spurious noise into the image.
 
 [01:02:53] Art Bell:  
 Right.
@@ -1664,10 +1682,19 @@ Not from NASA, you ain't. Because NASA doesn't want you to know that comets are 
 Well, I'll buy that. I'm going to have to get Alan Hale on. I wonder what he'd say about this.
 
 [02:01:34] Richard C. Hoagland:  
-Well, obviously, what you want is other observatories putting photos on the net that confirm this.
+Well, obviously, what you want is other observatories putting photos on the net-
+
+[02:01:39] Art Bell:  
+Yeah.
+
+[02:01:39] Richard C. Hoagland:  
+That confirm this.
+
+[02:01:40] Art Bell:  
+Yep. Yep.
 
 [02:01:41] Richard C. Hoagland:  
-Yep. Yep. Now, the fact that this guy has got six images,
+Now, the fact that this guy has got six images,
 
 [02:01:43] Art Bell:  
 Weird,
@@ -1904,7 +1931,13 @@ And one of those would be 60 degrees,
 30, that kind of thing.
 
 [02:16:51] Art Bell:  
-Okay, so one happens to fall at Helsinki, and you find that. So all right, so we've got the president and Yeltsin meeting in Helsinki.
+Okay, so one happens to fall at Helsinki, and you find that-
+
+[02:16:54] Richard C. Hoagland:  
+You got it.
+
+[02:16:55] Art Bell:  
+So all right, so we've got the president and Yeltsin meeting in Helsinki.
 
 [02:17:00] Richard C. Hoagland:  
 Now there's nothing volcanic going on in Helsinki, but the latitude itself. In other words, if we're looking at a political statement,

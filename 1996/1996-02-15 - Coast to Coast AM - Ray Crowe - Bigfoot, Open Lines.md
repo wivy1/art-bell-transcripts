@@ -612,8 +612,8 @@ All right, Charlie. Thank you. My own personal view is that there are a number o
 [01:18:55] Caller 3:  
 Oh, yeah. Good morning, Art. Yeah. Thanks for the Fleetwood Mac bumper.
 
-[01:19:02] Caller 3:  
-Oh yeah.
+[01:19:02] Art Bell:  
+Oh, yes.
 
 [01:19:03] Caller 3:  
 That's a beautiful song.

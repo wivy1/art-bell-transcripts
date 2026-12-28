@@ -980,7 +980,7 @@ Heraclitus of Ephesus, he said that every 10,800 years, catastrophe destroys man
 Well, the only reason that I generally I do read books after I talk to guests, but the reason that I don't do it is because of, for example, right now, if you and I sit here and discuss something that we are both privy to because you wrote and I read your book, it leaves the audience out. Whereas when you stumble when you go plunging into these things that I don't understand, I stop and ask questions the way the audience would. Do you see what I mean?
 
 [00:51:27] Cynthia L. Turnage:  
-Yeah, I see what you mean. I understand. I'm just saying that now that you've talked to me,
+Yeah, I see what you mean. I understand. I'm just saying that now that you've talked to me, you really should read it.
 
 [00:51:30] Art Bell:  
 Now that I've talked to you, now that we've done a show, believe me, I need to read your book. Now, did you send me just one or did you send me the whole group?
@@ -2261,10 +2261,10 @@ Yeah. Hi, Art. I'd like to talk to you and your guest about you know there's a m
 Well, that yeah, there's a lot of evidence for that. I'm not going to say either way, but I kind of lean towards that. If it's not an artificial satellite drug in from someplace else, then you know it's been turned into one.
 
 [01:51:32] Caller 20:  
-Well, I have read reports that that there have been some kinds of research or scientific work that's been done that has never been released to us that will conclusively show that underneath the surface, it is not of- What am I trying to say? It is not a natural kind. Metallic.
+Well, I have read reports that that there have been some kinds of research or scientific work that's been done that has never been released to us that will conclusively show that underneath the surface, it is not of- What am I trying to say? It is not a natural kind of terrain.
 
-[01:51:52] Cynthia L. Turnage:  
-I've heard that it's like a big metallic ball, and it's got the dirt on top of it, and it's been like, terraformed or something to a certain degree.
+[01:51:50] Cynthia L. Turnage:  
+It's like a metallic- I've heard that it's like a big metallic ball, and it's got the dirt on top of it, and it's been like, terraformed or something to a certain degree.
 
 [01:52:01] Caller 20:  
 Yeah, exactly. That's what I'm saying. Yeah. It's a- I'm not saying there's styrofoam inside.

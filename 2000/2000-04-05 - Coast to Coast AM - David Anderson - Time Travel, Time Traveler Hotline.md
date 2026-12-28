@@ -2290,6 +2290,9 @@ All right, thank you very much for the call. I think I understand what she's say
 [02:22:50] Caller 10 (Jason):  
 Hi, Art.
 
+[02:22:51] Art Bell:  
+Hi.
+
 [02:22:51] Caller 10 (Jason):  
 This is Jason in Olympia, Washington.
 
@@ -2357,10 +2360,16 @@ Yeah, your anomalous power source is probably coming from a different time of yo
 It could be. It could be. We have. I have absolutely on that unexplained power that we're seeing. We know it's there. Either put it this way. We know a couple things. We either know that again. What we're seeing is when we create a field, we're not the power we're providing isn't enough to keep it open. So we either have equipment that's in error, which we've ruled out, or the laws of physics are wrong, which we don't think they are, or there's a power source coming from within the field, and you're very well right. Maybe it's coming from the power that we're injecting at other times into the field ourselves, and not from another universe. Who knows?
 
 [02:28:02] Caller 11:  
-We measure speed of light by.
+We measure speed of light by-
 
 [02:28:09] Art Bell:  
-Hello. Yes. What happened to him? I guess he went away. Oh well, we lost him. Doctor, have you ever, in a wild moment, wondered, sitting in the lab, whether one day you might, you know, get a knock at the door, and there is an old, gray, Dr. Anderson, saying, "You want a quantum leap?"
+Hello?
+
+[02:28:10] David Anderson:  
+Yes.
+
+[02:28:10] Art Bell:  
+What happened to him? I guess he went away. Oh well, we lost him. Doctor, have you ever, in a wild moment, wondered, sitting in the lab, whether one day you might, you know, get a knock at the door, and there is an old, gray, Dr. Anderson, saying, "You want a quantum leap?"
 
 [02:28:38] David Anderson:  
 I've wondered. I think one of my personality flaws and personality strengths is I'm a little too focused on my work. I live for my work, probably 12-16 hours a day.
@@ -2537,9 +2546,9 @@ Depending on where we're at in terms of accelerating, where we are in terms of w
 Boy, that's astoundingly large, and I guess that's got you thinking about all kinds of things.
 
 [02:41:02] David Anderson:  
-Oh yeah, the question is, you know, is this energy coming from hyperspace, from a parallel dimension? Is it? We could ask. We still ask the question: Is maybe are the laws of physics wrong? We don't like to think they are, but and we don't think they are. But,
+Oh yeah, the question is, you know, is this energy coming from hyperspace, from a parallel dimension? Is it? We could ask. We still ask the question: Is maybe are the laws of physics wrong? We don't like to think they are, but and we don't think they are, but-
 
-[02:41:17] David Anderson:  
+[02:41:17] Art Bell:  
 But they might be.
 
 [02:41:19] David Anderson:  

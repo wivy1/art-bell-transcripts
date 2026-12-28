@@ -500,7 +500,13 @@ Probably not, unless they were out over the middle of the ceiling. Granite actua
 So you could have crews upstairs digging with little picks and adzes in that dark, small, confined, terribly dusty, hot place, filling the bags, which was reason for those rooms, those enlargements. Then hauling them up to the next level chamber, and the tourists coming in down below, one flight down, would never even know it.
 
 [00:47:02] Tom Danley:  
-Oh, absolutely. The just the hole in the wall at the top of the grand gallery where you access the first layer, that's about 40 feet off the ground. So there, you know, and then that's they would through two 90 degree turns in the tunnel in order to get into that room, so it would be pretty secluded. I should mention too, there another location that I saw someone had been working, although I don't know if it was recently. Was in the Queen's Chamber. The as you enter into the room on the left side, there's what looks like the entryway to a room. There was so called niche. Yes, a niche, and that had a steel grate over it, which I didn't have nerve enough to remove. But the one of the instruments I had measures distances using sound, and that room I got the latest echo would put it at about 120 feet from there, and then the also in the Queen's chamber, I measured the length of the air passages or star shafts,
+Oh, absolutely. The just the hole in the wall at the top of the grand gallery where you access the first layer, that's about 40 feet off the ground. So there, you know, and then that's- they would have to go through two 90 degree turns in the tunnel in order to get into that room, so it would be pretty secluded. I should mention too, there another location that I saw someone had been working, although I don't know if it was recently. Was in the Queen's Chamber. The as you enter into the room on the left side, there's what looks like the entryway to a room. There was so called niche. Yes, a niche, and that had a steel grate over it, which-
+
+[00:47:52] Art Bell:  
+Right.
+
+[00:47:52] Tom Danley:  
+I didn't have nerve enough to remove. But the one of the instruments I had measures distances using sound, and that room I got the latest echo would put it at about 120 feet from there, and then the also in the Queen's chamber, I measured the length of the air passages or star shafts,
 
 [00:48:18] Richard C. Hoagland:  
 Including the critical southern one that Gantenbrink sent the robot up.
@@ -2621,13 +2627,19 @@ No, there are people all over the country listening. So I apologize if I sound n
 That's all right.
 
 [03:00:18] Caller 7:  
-Well, but I mean, I'm when you say flim flam,
+Well, but I mean, I- I'm going- I'd love to-
 
-[03:00:22] Richard C. Hoagland:  
-I am saying let's test the hypothesis. I'm going.
+[03:00:19] Richard C. Hoagland:  
+When you- when you- when you say flim flam, I am saying let's test the hypothesis.
 
 [03:00:25] Caller 7:  
-How can how do you trust someone who can't be wrong?
+I'm going- how can-
+
+[03:00:27] Richard C. Hoagland:  
+Sir, sir.
+
+[03:00:27] Caller 7:  
+How do you trust someone who can't be wrong?
 
 [03:00:29] Richard C. Hoagland:  
 What do you mean?

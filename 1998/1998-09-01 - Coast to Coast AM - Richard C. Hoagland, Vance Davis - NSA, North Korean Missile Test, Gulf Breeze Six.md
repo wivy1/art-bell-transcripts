@@ -863,7 +863,13 @@ Yes.
 A nuclear site near Tokyo.
 
 [00:46:54] Art Bell:  
-Then that's not trying to scare somebody. That's trying to kill a lot of people.
+Then that's not trying to scare somebody. That's trying to-
+
+[00:46:56] Vance Davis:  
+Yes, it is.
+
+[00:46:57] Art Bell:  
+Kill a lot of people.
 
 [00:46:59] Vance Davis:  
 Yes, and it would have. At the same time, the other one early on, which may still be part of a second stage.
@@ -961,14 +967,29 @@ Public is too uneducated to handle the truth. So they feed false truth and mix i
 [00:55:10] Art Bell:  
 Let's see, but for the sake of Richard, yeah, Richard, for the sake of this discussion, let's assume it's all true, and that there is this secret government within our government, one that would actually subvert the Constitution, our entire way of life, the USA, blah blah blah. There's no way that I could believe that this group would allow this kind of exposure without killing somebody.
 
+[00:55:39] Vance Davis:  
+And that's the chance, Art, I'm taking.
+
 [00:55:39] Richard C. Hoagland:  
-The problem is, when you create bodies-
+The problem is, when you create bodies, Art-
 
 [00:55:42] Art Bell:  
-I mean, I'm being as blunt as I can here,
+I mean, I'm-
+
+[00:55:42] Richard C. Hoagland:  
+You create-
+
+[00:55:43] Art Bell:  
+I'm being as blunt as I can here.
 
 [00:55:44] Richard C. Hoagland:  
-Arthur. When you create bodies, you create questions. Well, the key parameter is to keep questions from being asked, to relegate those of us who are pressing the envelope, seeking hard answers to the fringe, where they ignore
+Arthur. When you create bodies, you create questions.
+
+[00:55:48] Art Bell:  
+Well, look at-
+
+[00:55:49] Richard C. Hoagland:  
+The key parameter is to keep questions from being asked, to relegate those of us who are pressing the envelope, seeking hard answers to the fringe, where they ignore
 
 [00:55:59] Art Bell:  
 Every single day. I get email from a gazillion people giving me a list of the bodies around President Clinton. It's endless.

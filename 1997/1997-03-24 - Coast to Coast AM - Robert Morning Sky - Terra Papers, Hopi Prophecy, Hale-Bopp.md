@@ -1271,9 +1271,12 @@ Hi, Art. How are you doing tonight?
 Just fine. Where are you?
 
 [02:16:10] Caller 13:  
-I'm in Eagle Point, Oregon. Okay.
+I'm in Eagle Point, Oregon.
 
-[02:16:12] Caller 13:  
+[02:16:12] Art Bell:  
+Okay.
+
+[02:16:13] Caller 13:  
 I kind of went shopping around flea markets last Sunday, and I found two things that were of interest. One was a poster of the Pointer Sisters, an original playbill. Thought you might be interested in that.
 
 [02:16:27] Art Bell:  
@@ -2020,7 +2023,19 @@ Absolutely.
 Yeah, we are in strange times, very strange times. And for many, many, many, many months, I have quietly, secretly, been working on a book called The Quickening. I am told. not for you necessarily, but I'm going to get my first copies of the book on the 4th, on April 4th. Shortly thereafter, you're maybe even that day. I'm not sure. Got to talk to my publisher. You're going to be able to get copies of it. But between now and then, please do not call my publisher. Do not call my network. Do not fax me. I will let you know on the radio when it becomes available. And I think you will find it a very, very good read, well documented, and in it I lay out very specifically what the quickening is. It is chilling. It is true. It is controversial. It's hard hitting, and I think it's going to blow a lot of people away. And maybe it's going to begin to open some eyes. I don't know, but that's why I wrote it. First-time caller line, you're on the air. Hi. Hello there. No, I guess we missed you. East of the Rockies, you're on the air.
 
 [02:52:20] Caller 25 (JJ):  
-Hey, Art. This is JJ from Austin. Hi. How you doing? I was hoping I would have been able to get through with Robert on the air. I was wanting to ask him. I guess now I'll just ask you, what do you think of Carlos Castaneda, and the writings that he? From what point of view? Well, for one thing, as I understand it, the guy that introduced me to these books has recently told me that Carlos Castaneda has fallen in with some really dark forces, and no longer can anything that he says be taken seriously. But as I read these first three books, I kind of took them to.
+Hey, Art. This is JJ from Austin.
+
+[02:52:23] Art Bell:  
+Hi.
+
+[02:52:24] Caller 25 (JJ):  
+How you doing? I was hoping I would have been able to get through with Robert on the air. I was wanting to ask him. I guess now I'll just ask you, what do you think of Carlos Castaneda, and the writings that he- Are you- Yeah-
+
+[02:52:42] Art Bell:  
+From what point of view?
+
+[02:52:44] Caller 25 (JJ):  
+Well, for one thing, as I understand it, the guy that introduced me to these books has recently told me that Carlos Castaneda has fallen in with some really dark forces, and no longer can anything that he says be taken seriously. But as I read these first three books, I kind of took them to.
 
 [02:53:10] Art Bell:  
 Well, that might be also thought of as author envy.

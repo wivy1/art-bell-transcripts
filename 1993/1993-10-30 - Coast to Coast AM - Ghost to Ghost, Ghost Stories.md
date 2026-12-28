@@ -2320,13 +2320,16 @@ It, well, without a doubt, without a doubt, the whole thing was a big effect on 
 Well, I'm honored that you chose this moment to tell the story.
 
 [02:43:01] Caller 38:  
-It was it was it was a good time. Thank you.
+It was it was it was a good time. Thank you
+
+[02:43:06] Art Bell:  
+Thank you.
 
 [02:43:06] Caller 38:  
-Thank you for letting me say it.
+for letting me say it.
 
 [02:43:07] Art Bell:  
-Thank you. Have a good morning. You believe him? Did he sound crazy? Do you affect it? Oh, I suppose you might say that with the strain of war, combat, things like that might happen. Might be a mass hallucination, or more likely, not. Good morning, on the first caller line, you're on the air.
+Thank you. Have a good morning. You believe him? Did he sound crazy to you? Affected? Oh, I suppose you might say that with the strain of war, combat, things like that might happen. Might be a mass hallucination, or more likely, not. Good morning, on the first caller line, you're on the air.
 
 [02:43:32] Caller 39:  
 Hello. I'm calling from Mesa, Arizona.

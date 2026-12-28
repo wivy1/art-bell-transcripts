@@ -420,6 +420,9 @@ Oh, okay. I didn't know if they rose it back up or anything.
 [00:30:00] Art Bell:  
 Oh, you mean they keep dropping it for different times?
 
+[00:30:03] Caller 6:  
+Yeah.
+
 [00:30:03] Art Bell:  
 No, I don't. Well, you know, I don't know, but I don't think so.
 

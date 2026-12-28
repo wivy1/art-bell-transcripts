@@ -277,11 +277,20 @@ Yes, okay, now back to one thing. Can you tell me when you actually report? How 
 [00:29:43] Kal Korff:  
 Jim, there's more than one answer to that because there's a wide variety of pictures. Again, let me finish and please don't interrupt me.
 
+[00:29:49] Jim Dilettoso:  
+No, I didn't.
+
 [00:29:49] Kal Korff:  
 I'm trying not to interrupt you.
 
-[00:29:51] Jim Dilettoso:  
-I mean, can you tell me what hardware you use where and what software? That's very simple.
+[00:29:50] Jim Dilettoso:  
+I just asked that one question. I mean, can you tell me-
+
+[00:29:52] Kal Korff:  
+Jim, Jim, I can't- If I'm talking, I can't hear you.
+
+[00:29:52] Jim Dilettoso:  
+What hardware you use where and what software? That's very simple.
 
 [00:29:56] Kal Korff:  
 Excuse me, Art. I'm trying not to interrupt him, and I can't really hear him when he's interrupting me because I can't talk and listen at the same time.
@@ -917,10 +926,10 @@ Are we going to address the other issue, Art?
 We can get to it indeed, but let's take them one at a time. Did you say that?
 
 [01:26:44] Kal Korff:  
-I said that that I felt they were more objective. I did say that, and that is my personal opinion because what I have seen in the UFO field, Art, which does bother me, is that it used to be in the '70s that nobody had a problem with most UFO reports remaining unidentified. Okay, or rather, most UFO reports being honest, simple mistakes. What I've seen a lot of researchers now do is tend to defer to the UFO explanation as the default. When we have to be very careful. I don't have a problem with 5 or 10% of the reports being unexplained or worthy of scientific study. Most people make honest mistakes, report honestly what they think they saw, but not every UFO report is an extraterrestrial spacecraft. That the debris that was Russian rocket debris decaying. When he was convinced that those were UFO reports, well, I had a problem with that, and it did bother me that that position was taken, and I expressed that.
+I said that that I felt they were more objective. I did say that, and that is my personal opinion because what I have seen in the UFO field, Art, which does bother me, is that it used to be in the '70s that nobody had a problem with most UFO reports remaining unidentified. Okay, or rather, most UFO reports being honest, simple mistakes. What I've seen a lot of researchers now do is tend to defer to the UFO explanation as the default. When we have to be very careful. I don't have a problem with 5 or 10% of the reports being unexplained or worthy of scientific study. Most people make honest mistakes, report honestly what they think they saw, but not every UFO report is an extraterrestrial spacecraft. That the debris that was Russian rocket debris decaying. When he was convinced that those were UFO reports, well, I had a problem with that, and it did bother me that that position was taken, and I expressed that. But I also said, look-
 
 [01:27:42] Peter Davenport:  
-But I'm calling on another matter, and that was a matter less than five minutes ago. I heard you, Kal, state that you had talked to me. You had reported such and such to me and so on. I immediately went to the telephone. Let me finish my point, if you would please.
+I'm calling on another matter, and that was a matter less than five minutes ago. I heard you, Kal, state that you had talked to me. You had reported such and such to me and so on. I immediately went to the telephone. Let me finish my point, if you would please.
 
 [01:27:57] Kal Korff:  
 Sure.
@@ -932,19 +941,34 @@ I immediately went to the telephone because you and I have not talked since July
 Then what was the email to you, Peter? What was that?
 
 [01:28:14] Peter Davenport:  
-No, that was an email sent to me by another party who said this is what Kal Korff is saying.
+No, that was an email sent to me by another party who said this is what Kal Korff is saying about you.
 
 [01:28:18] Kal Korff:  
-I didn't send that to another party, Peter. Pardon? That email was sent to several people, one of which was you, and you never got back to me to say, Kal, which report
+I didn't send that to another party, Peter.
+
+[01:28:21] Peter Davenport:  
+Pardon?
+
+[01:28:22] Kal Korff:  
+That email was sent to several people, one of which was you, and you never got back to me to say, Kal, which report
 
 [01:28:29] Peter Davenport:  
-Was these guys to me. It was given to me by another person. You're dead wrong, and you stated less than 10 minutes ago on this program. Reported to me that is never the case.
+Was these guys to me. It was given to me by another person. You're dead wrong, and you stated less than 10 minutes ago on this program. Reported to me.
 
-[01:28:41] Kal Korff:  
-That is dead wrong, Peter. If you disagree with what I'm saying here, please state the precise date and time that we spoke, or under what conditions, and we will test that theory, Peter.
+[01:28:39] Kal Korff:  
+I did with-
+
+[01:28:39] Peter Davenport:  
+That is never the case. That is dead wrong.
+
+[01:28:42] Kal Korff:  
+Peter-
+
+[01:28:42] Peter Davenport:  
+If you disagree with what I'm saying here, please state the precise date and time that we spoke, or under what conditions, and we will test that theory.
 
 [01:28:54] Kal Korff:  
-I went ahead and made it very clear that I had communicated with you via email. It's an update. You can look at the archive.
+Peter, I went ahead and made it very clear that I had communicated with you via email. It's an update. You can look at the archive.
 
 [01:29:02] Peter Davenport:  
 That's not what I heard on the tape. That's not what I heard.
@@ -1733,7 +1757,13 @@ You lied when you said
 Whatever, Jim. Why don't you? Why don't you go ahead?
 
 [02:06:59] Jim Dilettoso:  
-You said that Tony Ortega's story alleged that I had swindled people out of millions of dollars, including Geordie Hormel, and you knew that when you wrote it, Jim. Why don't you stand by my story that came out days later? Let me continue here. To outright swindling Geordie Hormel to the tune of several million dollars, the reporter also proves, according to recent court records, no such thing in the story or exists in fact or in truth, Dilettoso and Village Labs have been running a scam all these years. There are no court records to any such thing, and you know it. And it is not in the story.
+You said that Tony Ortega's story alleged that I had swindled people out of millions of dollars, including Geordie Hormel, and you knew that when you wrote it.
+
+[02:07:09] Kal Korff:  
+Jim, why don't you quote-
+
+[02:07:10] Jim Dilettoso:  
+I stand by my story that came out days later. Let me continue here. To outright swindling Geordie Hormel to the tune of several million dollars, the reporter also proves, according to recent court records, no such thing in the story or exists in fact or in truth, Dilettoso and Village Labs have been running a scam all these years. There are no court records to any such thing, and you know it. And it is not in the story.
 
 [02:07:42] Art Bell:  
 If there are such court records, Kal, by all means, quote them now.
@@ -2132,7 +2162,7 @@ Yeah, I invite people listening to the show, and Art, you have 12 million viewer
 No, I. Well, they stare sometimes at the speaker grill, but they're mostly listeners. No, they're listeners.
 
 [02:25:21] Jim Dilettoso:  
-Go to your website. Their remembrance of my contact with them as
+To send to your website their remembrance of my contact with them as Dr. Dilettoso.
 
 [02:25:30] Kal Korff:  
 Okay, but then why did you misrepresent it to Underground Video and yet another interview, Jim? What's your explanation for that?

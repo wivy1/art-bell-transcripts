@@ -421,10 +421,16 @@ But but that's the next step.
 You no? Oh my! Yeah. Well, right. So's heroin from milk. Come on now. Have we really come to the point in this country where somebody can't say something like that? Oh, she's so cute without without without being accused of being a Packwood.
 
 [01:02:12] Caller 7 (Crystal):  
-Well, see, women though, you see, men don't understand. The majority of men don't understand that the women go in the workplace. They want to perform. They want to do a good job. And if men are just judging them on their looks, women are like a beauty contest every day of their lives. No men are always judging them. First thing on how they look. Oh, she's so cute, or whatever. You want to go in there and perform and do your job well. Well, go ahead. Well,
+Well, see, women though, you see, men don't understand. The majority of men don't understand that the women go in the workplace. They want to perform. They want to do a good job. And if men are just judging them on their looks, women are like a beauty contest every day of their lives. No men are always judging them. First thing on how they look. Oh, she's so cute, or whatever. You want to go in there and you perform and do your job well.
+
+[01:02:33] Art Bell:  
+Well-
+
+[01:02:34] Caller 7 (Crystal):  
+That's not- Go ahead.
 
 [01:02:35] Art Bell:  
-Look. Maybe she does a wonderful job. You know, and I'm not saying that she does not. I'm referring now to this little operator. She's probably even a model. I doubt she's. Maybe she is a real operator. I don't know. So who cares? But I mean, what's the matter with just saying she's cute?
+Well, look. Maybe she does a wonderful job. You know, and I'm not saying that she does not. I'm referring now to this little operator. She's probably even a model. I doubt she's. Maybe she is a real operator. I don't know. So who cares? But I mean, what's the matter with just saying she's cute?
 
 [01:02:53] Caller 7 (Crystal):  
 Because it judges the woman on her looks. And men, you know, do you want to be judged on your performance? That's the thing.
@@ -2346,10 +2352,7 @@ Hey, Art, have you heard the Mutual UFO Network?
 Of course.
 
 [02:30:14] Caller 33:  
-Okay, they're running a trip over here to Roswell on the 9th of September.
-
-[02:30:21] Caller 33:  
-To Roswell.
+Okay, they're running a trip over here to Roswell on the 9th of September? To Roswell?
 
 [02:30:23] Art Bell:  
 Yes.
@@ -2883,9 +2886,9 @@ And that's why he can't get elected. The people know what he stands for. I mean,
 Why do you think that the congressional rating for the Democrat Congress before we changed it around was even lower than that?
 
 [02:51:50] Caller 39 (Doctor Democrat):  
-Well, because people are going to complain about the establishment. I don't care who's in there. Right now, the people don't.
+Well, because people are going to complain about the establishment. I don't care who's in there. Right now, the people don't like the Republicans.
 
-[02:51:57] Art Bell:  
+[02:51:55] Art Bell:  
 Well, then apply that same philosophy to Newt Gingrich, then, and so there you are.
 
 [02:52:00] Caller 39 (Doctor Democrat):  

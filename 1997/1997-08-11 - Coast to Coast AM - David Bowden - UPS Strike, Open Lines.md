@@ -290,7 +290,10 @@ Hi. What do you do, sir?
 I'm a preloader slash air driver, and I've worked for UPS for like approximately 18 years.
 
 [00:36:30] Art Bell:  
-Preloader slash air driver.
+Preloader slash-
+
+[00:36:32] Caller 3:  
+Air driver.
 
 [00:36:33] Art Bell:  
 Air driver. What does that mean?

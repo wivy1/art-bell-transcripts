@@ -1274,10 +1274,10 @@ Yes.
 Was saying I was just driving home. It's almost the same here in Arizona. The denial until there were actual dead bodies in this case, and overwhelmingly so. There was a circuit board manufacturer that blew up in a minority neighborhood, which, of course, the neighborhood wasn't aware of what was being done in there. It created a massive fire four years ago. We now have about 40 people dead on the same street that was downwind from the fire,
 
 [01:40:23] Rodney Barker:  
-And
+Hmm.
 
 [01:40:24] Caller 10 (Ellen):  
-Eight right away when the people were let back into their area. It was a poor evacuation. didn't have one, basically-and they were let back in too soon. But they came back to their dead animals and dead plants on their lawn.
+And eight right away when the people were let back into their area. It was a poor evacuation coordination. They didn't have one, basically-and they were let back in too soon. But they came back to their dead animals and dead plants on their lawn.
 
 [01:40:41] Art Bell:  
 That-that's the kind of message.

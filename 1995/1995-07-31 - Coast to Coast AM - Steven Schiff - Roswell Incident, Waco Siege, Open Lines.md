@@ -2507,7 +2507,7 @@ Well, see-
 Only, only if it's pooled on the ground. If it's in aerosol form, in other words, a mist in the air. It's highly flammable.
 
 [02:54:47] Caller 25:  
-Yeah, and here's the fine point of the thing. When I talked to my brother, the chemist, he said, "Well, look," he says, "anything that displaces air could be termed a flame retardant. You could have pure nitrogen in there, and of course, you would asphyxiate on that." And he says, "In certain conditions," and he says it depends on what they're using it for, "as a solvent or possibly as a carrier of the gas." But the thing, you know, but this is how they try to twist things around, you know, as far as when they try to.
+Yeah, and here's the fine point of the thing. When I talked to my brother, the chemist, he said, "Well, look," he says, "anything that displaces air could be termed a flame retardant. You could have pure nitrogen in there, and of course, you would asphyxiate on that." And he says, "In certain conditions," and he says it depends on what they're using it for, "as a solvent or possibly as a carrier of the gas." But the thing, you know, but this is how they try to twist things around, you know, as far as when they try to make it-
 
 [02:55:18] Art Bell:  
 Well, I think today is going to be the day when we either get down to the truth of what happened at Waco, or we find out we're never going to.
@@ -2645,7 +2645,7 @@ That that didn't surprise me one little bit. Not I'm not saying this because of 
 Well, it's to a point now. I care much less about them than I do the relationship between the American people and what they perceive as their government. It's getting dangerous.
 
 [03:09:02] Caller 28:  
-Well, I think it'd be a lot more dangerous if people sat around thinking that they had a government they could trust when they don't. I mean, it's a lot better if they know the truth, if they if they have a realistic appraisal of what the government is, and if they sit-
+Well, I think it'd be a lot more dangerous if people sat around thinking that they had a government they could trust when they don't. I mean, it's a lot better if they know the truth, if they have a realistic appraisal of what the government is, and if they sit around there-
 
 [03:09:16] Art Bell:  
 In other words, it's cool if we know they're liars because we'll just accept them for that. No, that's not true, sir.

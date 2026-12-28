@@ -1613,7 +1613,13 @@ Has it occurred to you that perhaps one reason our government might not be using
 There was, I believe, some fear along that line. Yeah. In fact, you know, we did get raided a few times for some of the things that, for instance, Joe McMoneagle found out, drew the inside of the absolutely most top secret product that they were building, Area 51 type work, and actually drew an accurate picture of the inside of it.
 
 [01:53:40] Art Bell:  
-See, they would hate that.
+See, they-
+
+[01:53:40] Lyn Buchanan:  
+And as a result, we got raided.
+
+[01:53:42] Art Bell:  
+They would hate that.
 
 [01:53:43] Lyn Buchanan:  
 Oh yeah.
@@ -1625,10 +1631,10 @@ And as a result, what?
 We got raided.
 
 [01:53:46] Art Bell:  
-You got raided?
+You got rai- raided? Raided.
 
-[01:53:47] Lyn Buchanan:  
-Raided. Raided. They tried to arrest Joe and cart him off to jail for spying because they knew that no psychic could do anything like that, and sure enough, he did.
+[01:53:48] Lyn Buchanan:  
+They tried to arrest Joe and cart him off to jail for spying because they knew that no psychic could do anything like that, and sure enough, he did.
 
 [01:53:57] Art Bell:  
 Wow, I had never heard that.

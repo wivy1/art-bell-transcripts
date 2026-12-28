@@ -1322,7 +1322,13 @@ Yeah, that it was flying. That it had about a 15-foot wingspan, and that the bod
 Good, good. I've already got the squirrels coming around for fig bars, so we'll see what happens. I've been following up on it quite closely.
 
 [01:58:17] Art Bell:  
-I actually am serious about the fax I got. Are you? Yeah, doesn't mean it's true, but I did get it.
+I actually am serious about the fax I got.
+
+[01:58:20] Caller 17 (Sandy):  
+Are you?
+
+[01:58:21] Art Bell:  
+Yeah, doesn't mean it's true, but I did get it.
 
 [01:58:24] Caller 17 (Sandy):  
 Okay.

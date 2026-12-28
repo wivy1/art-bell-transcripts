@@ -883,16 +883,16 @@ That's called shelving it. They do that with radio programs sometimes. For examp
 Yeah, but that's that sort of thing happens, and that's in this case it was because of the some kind of connection that Ritzoli had to the church, according to what this man said. Although, my point is, this had nothing to do with anything. I don't think it had anything to do with any kind of secret government or anything. It was just something. It was unrelated persecution. But there's so much of it out there that whether the gasoline and the banks' activities were related or not, I don't know.
 
 [00:58:53] Art Bell:  
-Yeah, well, the gasoline and what we've heard so far tonight. This is really it sounds.
+Yeah, well, the gasoline and what we've heard so far tonight. This is really scary stuff.
 
 [00:58:58] Whitley Strieber:  
-It sounds related.
+It sounds- it sounds related. Yeah.
 
 [00:58:59] Art Bell:  
-Yeah, and I would
+And-
 
 [00:59:00] Whitley Strieber:  
-Say so.
+I would say so.
 
 [00:59:00] Art Bell:  
 And I thought that guy made a pretty good point. He said, "Look, when you get when it gets this serious, and people's lives are being threatened and their homes are being burned, what that means is that you're getting close to something."

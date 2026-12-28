@@ -41,7 +41,13 @@ This what kind of road was this? A country road?
 It was a, is a, like a highway.
 
 [00:02:21] Art Bell:  
-A highway? Yeah. You mean like a freeway or just sort of a highway? Highway.
+A highway?
+
+[00:02:22] Caller 1 (Rob):  
+Yeah.
+
+[00:02:22] Art Bell:  
+You mean like a freeway or just sort of a highway-highway?
 
 [00:02:26] Caller 1 (Rob):  
 Just like a two-lane road.
@@ -479,7 +485,13 @@ So you're mostly worried that you're going to get in trouble, I guess, right?
 Right.
 
 [00:13:07] Art Bell:  
-Your wife don't want to get locked up or not? Yeah, your wife feels the same way.
+Your wife feel-
+
+[00:13:08] Caller 1 (Rob):  
+I don't want to get locked up or noth-
+
+[00:13:09] Art Bell:  
+Yeah, your wife feel the same way?
 
 [00:13:10] Caller 1 (Rob):  
 Yeah, she's it's on the down low. No one knows about it, you know, because we tarped it over and then we just backed it in.
@@ -1529,10 +1541,7 @@ I think that's true. I think it's probably a mixture of different things going o
 I'll go for that.
 
 [01:08:45] Marilyn Schlitz:  
-But is that about people sending something to you, or is that about you being responsive in the same way you would if you were doing a remote viewing trial? Are you picking up on the information?
-
-[01:08:57] Art Bell:  
-Or is it both?
+But is that about people sending something to you, or is that about you being responsive in the same way you would if you were doing a remote viewing trial? Are you picking up on the information? Or is it both?
 
 [01:08:59] Art Bell:  
 I don't know, but the studies would seem to suggest that that can be accomplished whether or not the intended recipient is aware.

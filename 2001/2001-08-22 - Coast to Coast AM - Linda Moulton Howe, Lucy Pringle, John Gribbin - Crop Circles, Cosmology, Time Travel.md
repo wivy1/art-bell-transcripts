@@ -118,13 +118,31 @@ We estimate seven hours, Art.
 Seven hours, and that it was raining. It was spotted Sunday from the air. Do either one of you—let's just cut right to it—believe there's any way that man could have done this?
 
 [00:18:31] Lucy Pringle:  
-No, personally, I don't. And I've got a denial from the circle makers who say that they were not meaning the guys involved in the creation of Milk Hill formation, nor were any of the circle makers with whom they are in contact. Now they know all of them, but quite apart from that, one doesn't even need to have a denial because it just humanly would not be possible to create something so enormous and with that number of circles and with the precision, which I think Andreas will be talking about later.
+No, personally, I don't. And I've got a denial from the circle makers who say that they were not meaning the guys involved in the creation of Milk Hill formation, nor were any of the circle makers with whom they are in contact. Now they know all of them, but quite apart from that, one doesn't even need to have a denial because it just humanly would not be possible to create something so enormous and with that number of circles and with the precision-
+
+[00:19:02] Linda Moulton Howe:  
+And Lucy-
+
+[00:19:02] Lucy Pringle:  
+Which I think Andreas will be talking about later.
 
 [00:19:04] Linda Moulton Howe:  
-Linda. Yes, he will. And Lucy, what did the farmer Ron Reed say to you about being paid for anything?
+Yes, he will. And Lucy, what did the farmer Ron Reed say to you about being paid for anything?
 
 [00:19:12] Lucy Pringle:  
-Oh no, no, no. He's absolutely denied that, and he's also denied that to Polly Carson.
+Oh no.
+
+[00:19:12] Linda Moulton Howe:  
+Nothing?
+
+[00:19:13] Lucy Pringle:  
+No, no. He's absolutely denied that.
+
+[00:19:16] Linda Moulton Howe:  
+Yeah.
+
+[00:19:16] Lucy Pringle:  
+And he's also denied that to Polly Carson.
 
 [00:19:20] Art Bell:  
 Well, CNN was saying, you two, that in order for a man to have made this, they would have had to make one circle every 30 seconds or something like that, which obviously is totally, completely impossible.

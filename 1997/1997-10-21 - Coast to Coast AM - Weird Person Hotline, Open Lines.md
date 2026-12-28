@@ -1285,13 +1285,19 @@ Oh yes.
 I rented it 27 times.
 
 [01:17:04] Art Bell:  
-Really,
+Really?
 
 [01:17:04] Caller 13 (Teddy):  
-I find it mildly erotic. Really? I don't. No, I think that's normal, but I just think death. You
+I find it mildly erotic. And I-
+
+[01:17:06] Art Bell:  
+Really?
+
+[01:17:07] Caller 13 (Teddy):  
+I don't know. I think that's normal, but I just think death-
 
 [01:17:11] Art Bell:  
-Wait a minute. Wait a minute. You think death and Faces of Death was a videotape. For those who don't know, that depicted people dying in truly horrible, awful ways.
+You th- Wait a minute. Wait a minute. You think death and Faces of Death was a videotape. For those who don't know, that depicted people dying in truly horrible, awful ways.
 
 [01:17:20] Caller 13 (Teddy):  
 Oh, I loved it.
