@@ -556,10 +556,10 @@ San Diego.
 All right.
 
 [00:55:54] Caller 1:  
-What is not steam? One of the byproducts of any combustion fire is steam a byproduct of combustion?
+Is not steam one of the byproducts of any combustion fire?
 
-[00:56:06] Art Bell:  
-Is your question?
+[00:56:03] Art Bell:  
+Is steam a byproduct of combustion, is your question?
 
 [00:56:07] Caller 1:  
 Yeah. Is it not one of the major byproducts of any fossil fuel combustion?
