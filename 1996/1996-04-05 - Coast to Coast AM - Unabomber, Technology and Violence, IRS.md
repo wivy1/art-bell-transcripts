@@ -1271,10 +1271,10 @@ There is one of the people that's part of it was the CEO of Motorola. One of the
 Well, I know generally what the healthcare plan encompassed. Yes, one one card for all. In fact, I remember the president holding it up.
 
 [01:31:08] Caller 21:  
-Yeah. Yeah. But their plan was is eventually taking it into world healthcare. In the email I sent you the documents I pulled off from this guy's internet access. When
+Yeah. Yeah. But their plan was is eventually taking it into world healthcare. In the email I sent you the documents I pulled off from this guy's internet access.
 
 [01:31:20] Art Bell:  
-Did you When did you send the email?
+When did you send the email?
 
 [01:31:23] Caller 21:  
 It was later on this afternoon.

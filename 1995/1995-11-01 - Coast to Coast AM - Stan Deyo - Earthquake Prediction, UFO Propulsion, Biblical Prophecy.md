@@ -325,7 +325,7 @@ Correct.
 Something big.
 
 [00:33:46] Caller 4:  
-Right. Well, it'll be individual and period warning. Does that make sense?
+Right. Well, it'll be individual interior warning. Does that make sense?
 
 [00:33:50] Art Bell:  
 It does. Thank you. That's exactly what a lot of other people have said. In other words, everybody at the appointed time will know, and that seems a reasonable enough answer. I don't know that it is for me, but for many it is. Okay, back to the first-time caller line. You're on the air.
