@@ -805,10 +805,10 @@ Well, you see, that's the thing. That kind of metal made it possible for me to g
 Huh. Why did you go through?
 
 [00:59:08] Caller 10:  
-Because I was framed for a crime in my planet, and they sent me through this little words,
+Because I was framed for a crime in my planet, and they sent me through this little tripod kind of thing.
 
-[00:59:18] Art Bell:  
-You're being you're being punished.
+[00:59:16] Art Bell:  
+So, in other words, you're being you're being punished?
 
 [00:59:20] Caller 10:  
 Yes, I am.
