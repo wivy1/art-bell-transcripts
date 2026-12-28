@@ -2517,7 +2517,7 @@ Yeah, and I-I lose your radio signal about halfway home, so I get home and I bri
 Now that is quite a combination, having the audio coming from the computer and the photograph on the computer at the same time. Wow.
 
 [03:05:58] Caller 26:  
-Yeah. Well, I like I say, I lose the radio signal about halfway home, so I gotta boogie home and boot up the old internet so I can check you out there before you go to bed at night.
+Yeah. Well, like I say, I lose the radio signal about halfway home, so I gotta boogie home and boot up the old internet so I can check you out there before you go to bed at night.
 
 [03:06:08] Art Bell:  
 Oh, there you are. Actually, I don't go to bed right away because when you finish doing a program like this, you're really let's see how can I put it? The adrenaline is going at about a thousand miles an hour. Yeah,

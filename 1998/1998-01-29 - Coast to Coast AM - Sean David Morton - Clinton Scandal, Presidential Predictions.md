@@ -924,7 +924,7 @@ Ah, our new associates. No, I just wanted Art to loan me some money.
 No, my vibes are all good on this score. We're very, very proud to be part of Jacor and Company.
 
 [01:50:51] Sean David Morton:  
-I think it's just great that you're just getting the recognition that you deserve, and that you definitely are a you know a jewel in the crown of whatever company is going to be associated with you, Art, and I'm just, you know, I'm proudy, and I just hope your audience, yeah, just appreciates what an amazing and incredible service that you do, and you really are the best there is at what you do. And I'm not just stroking you because you're my pal. I'm just saying that, you know, you're just you're great at what you do, and I really appreciate you, and I'm glad everybody else does too.
+I think it's just great that you're just getting the recognition that you deserve, and that you definitely are a you know a jewel in the crown of whatever company is going to be associated with you, Art, and I'm just, you know, I'm proud of you, and I just hope your audience, yeah, just appreciates what an amazing and incredible service that you do, and you really are the best there is at what you do. And I'm not just stroking you because you're my pal. I'm just saying that, you know, you're just you're great at what you do, and I really appreciate you, and I'm glad everybody else does too.
 
 [01:51:16] Art Bell:  
 Thank you, my friend. East of the Rockies, you're on the air with Sean David Morton. Hello. Hello, hello.
