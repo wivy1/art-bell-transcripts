@@ -1433,7 +1433,10 @@ That's true, and that test has been reviewed by two of the top examiners in the 
 Well, with all the tests you guys have taken and passed with flying colors-not just barely passed, but with flying colors, right up at the top of the chart-I I kind of agree with Steve in Santa Barbara. I think it's time that Phil Klass went and took a test.
 
 [01:30:07] Mike Rogers:  
-Well, Phil might agree to take a test. That's the way he is. He'll say, "Oh, sure, no problem." But a year later, after actually getting him to do it by someone who was actually trying to get to what he's covered up, he's never going to do that.
+Well, Phil might agree to take a test. That's the way he is. He'll say, "Oh, sure, no problem." But a year later, after actually getting him to do it-
+
+[01:30:15] Travis Walton:  
+by someone who was actually trying to get to what he's covered up, he's never going to do that.
 
 [01:30:22] Art Bell:  
 All right. Please ask Travis and Mike if their book is going to be available in audio. Do you have any idea?

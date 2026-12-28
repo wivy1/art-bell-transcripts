@@ -3049,7 +3049,13 @@ Well, how far?
 36 AF.
 
 [03:12:22] Art Bell:  
-AF. AF. AF. Yes. After?
+AF?
+
+[03:12:26] Caller 30:  
+AF.
+
+[03:12:27] Art Bell:  
+AS? Yes. After?
 
 [03:12:30] Caller 30:  
 After start.
