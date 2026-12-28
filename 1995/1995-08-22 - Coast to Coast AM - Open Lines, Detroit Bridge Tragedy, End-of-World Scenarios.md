@@ -1890,7 +1890,7 @@ And true to life, there's the Wheel of Fortune.
 No.
 
 [02:14:54] Caller 26 (Dusty):  
-Yeah, believe it or don't. What have Travis done? I guess they're coming to town to film, so they painted the top of the needle to look like the wheel. Actually, yes, it would have been yesterday. It's the, the 22nd issue of the Tacoma News Tribune, section B, front page, big, big color picture.
+Yeah, believe it or don't. What a travesty. I guess they're coming to town to film, so they painted the top of the needle to look like the wheel. Actually, yes, it would have been yesterday. It's the, the 22nd issue of the Tacoma News Tribune, section B, front page, big, big color picture.
 
 [02:15:18] Art Bell:  
 You swear this?
