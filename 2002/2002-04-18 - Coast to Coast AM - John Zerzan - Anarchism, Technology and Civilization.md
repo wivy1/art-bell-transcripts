@@ -1244,7 +1244,10 @@ Yes.
 Well, it's another collection. Actually, none of these, virtually none of them, were written as books. But they're more collected essays, kind of things. Which, like Future Primitive is the other one, much like that, pieces that were written over like seven eight year period are collected in the book. So they cover a number of things, not just technology.
 
 [02:09:10] Art Bell:  
-But how did you write them? Did you scribble them while a candle burned in the background and in a little hut somewhere in Idaho? In a cave, right? With just a piece of carbon in a rock.
+But how did you write them? Did you scribble them while a candle burned in the background and in a little hut somewhere in Idaho?
+
+[02:09:19] John Zerzan:  
+In a cave, right? With just a piece of carbon in a rock.
 
 [02:09:25] John Zerzan:  
 Well, no, I don't have a word processor, but I have running water and a number of things like that, actually.
