@@ -2406,17 +2406,20 @@ It seems to me just like just going by my conscience, you know, is that if you l
 [02:18:15] Rodney:  
 And I've given thought to that, but then what's the consequences when I let it go?
 
-[02:18:19] Caller 12 (Dan):  
-He's got a point there. Well, you see, it's like it said it said that it well it itself claimed that it can leave any time,
+[02:18:19] Art Bell:  
+He's got a point there.
+
+[02:18:21] Caller 12 (Dan):  
+Well, you see, it's like it said it said that it well it itself claimed that it can leave any time,
 
 [02:18:27] Rodney:  
 Right?
 
 [02:18:27] Caller 12 (Dan):  
-But that may have been just something it said in desperation to get you to let you to let it go. Sure,
+But that may have been just something it said in desperation to get you to let it go.
 
 [02:18:32] Art Bell:  
-I'd say something like that, wouldn't you?
+Sure, I'd say something like that, wouldn't you?
 
 [02:18:34] Caller 12 (Dan):  
 If you were trapped, go ahead, turn it off. I'll stay. If he if you if he's trapped against its will, then it's sort of like putting somebody in prison, and you're not authorized to do it.

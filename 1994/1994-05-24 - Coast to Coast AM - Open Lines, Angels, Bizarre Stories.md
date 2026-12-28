@@ -1342,10 +1342,16 @@ Somehow, I guess. Yeah, but what I'm saying is, the some of the community blows 
 That's true.
 
 [01:31:06] Art Bell:  
-And and that is not in fact what's going on, is it?
+And that is not in fact what's going on, is it?
 
 [01:31:09] Caller 16 (Dave):  
-That's true. The reason I called, I just wanted to comment on that St. Louis call. Yes. Let's see what was I going to say about Hoagland. A couple nights ago, somebody mentioned Hoagland is supposed to make an announcement.
+That's true. The reason I called, I just wanted to comment on that St. Louis call.
+
+[01:31:14] Art Bell:  
+Yes.
+
+[01:31:17] Caller 16 (Dave):  
+Let's see what was I going to say about Hoagland. A couple nights ago, somebody mentioned Hoagland is supposed to make an announcement.
 
 [01:31:23] Art Bell:  
 Yes.

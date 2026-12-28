@@ -450,7 +450,7 @@ Yes, and they're questioning their own sanity about it, and it's that everything
 Well, it doesn't surprise me that, as you suggest, that technology is still being experimented with. If the original story was true, and I believe the photo of the experiment did indeed occur, I've always felt that nobody would just file that technology away and stop playing with it. So, you think that things are literally almost sort of blinking in and out?
 
 [00:52:13] Robert Ghost Wolf:  
-They are blinking in and out right now, and again, that's due to this vibratory rate that's increasing. And with the vibratory rate that's increasing, you you are getting you're getting dimensions and time continuums melting into each other. They're literally merging each other.
+They are blinking in and out right now, and again, that's due to this vibratory rate that's increasing. And with the vibratory rate that's increasing, you you are getting you're getting dimensions and time continuums melting into each other. They're literally merging into each other.
 
 [00:52:31] Art Bell:  
 Your name? How did you get it, Robert Ghost Wolf? What does it mean?
