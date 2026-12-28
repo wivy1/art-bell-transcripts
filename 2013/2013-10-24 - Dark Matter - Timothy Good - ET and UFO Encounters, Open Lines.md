@@ -739,7 +739,7 @@ Okay, because there's been a lot. I guess some activity up there with UFOs. Ther
 Are you talking about something that's current happening now?
 
 [01:32:26] Caller 1 (Pete):  
-Well, over the if you Google it, over the past you know several years, there's been different issues, or not issues, but you know sightings and claims that have been going on up there.
+Well, if you Google it, over the past you know several years, there's been different issues, or not issues, but you know sightings and claims that have been going on up there.
 
 [01:32:36] Art Bell:  
 Okay, are there any photographs to go with the claims?

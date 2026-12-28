@@ -79,7 +79,7 @@ Finally, when we moved from that duplex, it just went away. And then finally, as
 You know, I didn't know about all this stuff, and so I listened. Started listening to your show, and then I started hearing more about it, and I think, you know, one of these days, I'm going to call Art. I'm going to do it. Sure enough, I get in the first call.
 
 [00:11:20] Art Bell:  
-This was, well, the second call. This was your night then. Scratches. Wonder what that could be. Not say for sure that it's a ghost, but human scratches on the body just suddenly appearing, barely felt when they occur, but then turning up as big welts. East of the Rockies, good morning. You're on the air.
+This was, well, the second call. This was your night then. Scratches. Wonder what that could be. Not to say for sure that it's a ghost, but human scratches on the body just suddenly appearing, barely felt when they occur, but then turning up as big welts. East of the Rockies, good morning. You're on the air.
 
 [00:11:47] Caller 3:  
 Hi.

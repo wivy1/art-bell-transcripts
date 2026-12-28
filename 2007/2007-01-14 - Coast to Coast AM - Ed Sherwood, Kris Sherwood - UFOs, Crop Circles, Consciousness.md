@@ -782,7 +782,7 @@ We've made a great study or big study, I should say, of the possible design symb
 He would know.
 
 [01:32:29] Ed Sherwood:  
-He would know. Sure. We have studied the design symbolism of formations that we feel, by a preponderance of evidence, were non-man-made for years, and we have found things in them that are just startling. I mean, also scientific things, things that you would never think to find from a crop circle, things that teach us things, revelatory things, and information that no person could have come up with.
+He would know. And we have studied the design symbolism of formations that we feel, by a preponderance of evidence, were non-man-made for years, and we have found things in them that are just startling. I mean, also scientific things, things that you would never think to find from a crop circle, things that teach us things, revelatory things, and information that no person could have come up with.
 
 [01:33:00] Art Bell:  
 Okay. For example, you said scientific things. I'm interested. Like what?
