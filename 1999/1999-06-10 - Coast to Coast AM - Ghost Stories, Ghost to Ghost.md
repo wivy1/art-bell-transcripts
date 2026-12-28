@@ -1311,7 +1311,7 @@ Without- with no wires attached. There were no wires attached.
 Are you sure you heard the doorbell?
 
 [01:22:44] Caller 9:  
-I am. Am I sure I heard the doorbell?
+Am I sure I heard the doorbell?
 
 [01:22:47] Art Bell:  
 Yes.
