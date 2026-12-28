@@ -270,7 +270,7 @@ There are many who listen that way.
 And he was involved in our tethered satellite discussion.
 
 [00:18:14] Art Bell:  
-Uh huh. Standales in Australia, Arthur C. Clarke's in Sri Lanka. A lot of people of science, Richard, have picked up sticks and gone elsewhere. Why is that?
+Uh huh. Stan Deyo's in Australia, Arthur C. Clarke's in Sri Lanka. A lot of people of science, Richard, have picked up sticks and gone elsewhere. Why is that?
 
 [00:18:24] Richard C. Hoagland:  
 I know. Anyway.
