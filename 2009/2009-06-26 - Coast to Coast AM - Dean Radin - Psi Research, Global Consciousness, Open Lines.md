@@ -387,7 +387,7 @@ Yeah, yeah, and actually, Peter did a very interesting analysis where he went ba
 Oh, that's fascinating. Is it possible, Dean, that rather than reacting to individual or even mass consciousness, what we're getting are signals from the Earth itself?
 
 [00:55:19] Dean Radin:  
-Well, there is some evidence that geomagnetic-
+Well, there is some evidence that-
 
 [00:55:22] Art Bell:  
 Wait a minute. I'm sorry. I just answered my own question. You just told me that the ones that occur in the ocean are not reflected, so that would seem to suggest no, wouldn't it?
