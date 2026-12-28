@@ -1385,7 +1385,7 @@ It's not a kit that you can sequence your own DNA though, is it?
 No. What it does is it takes work units from Stanford University, processes them and adds them to what they believe to be the normal process for evolution. Are you familiar with that at all?
 
 [02:35:27] Jon Beckwith:  
-No, I'm not. Is this what is your question about it? Well, I can imagine some very interesting consequences. Is that in terms-
+No, I'm not. Is this what is your question about it? Well, I can imagine some very interesting consequences of that, in terms-
 
 [02:35:36] Caller 10 (Chuck):  
 Exactly. That's what my point is. I've been running it for about 18 months now, and Art Bell actually has a rather large group of folks. He has his own team, of which I'm one of them. That we just get work units from Stanford University, and they process them, and they make proteins. They design their own proteins.

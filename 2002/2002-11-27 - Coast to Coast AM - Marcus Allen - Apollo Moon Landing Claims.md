@@ -1408,7 +1408,7 @@ Anybody know what we do now?
 Yeah.
 
 [01:33:48] Marcus Allen:  
-Now you don't want to hear that,
+No, you don't want to hear that,
 
 [01:33:49] Art Bell:  
 Right?
