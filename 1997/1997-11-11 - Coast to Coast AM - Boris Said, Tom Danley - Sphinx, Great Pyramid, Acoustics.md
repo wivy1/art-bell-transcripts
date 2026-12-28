@@ -1478,13 +1478,13 @@ Yes, it is in part conjecture. Absolutely.
 Now, the fact that there is a chamber there is not conjecture.
 
 [02:36:25] Boris Said:  
-Not according to Tom Dobecki. All right. Believes it's there. He believes his instruments prove it. And again, you know that the government position is that they drilled holes in 1978. But I asked Zahi a straight question in Virginia Beach when he was speaking, and I said, "How deep were the holes?" And he said, "3 meters." Right?
+Not according to Tom Dobecki. All right. Believes it's there. He believes his instruments prove it. And again, you know that the government position is that they drilled holes in 1978. But I asked Zahi a straight question in Virginia Beach when he was speaking, and I said, "How deep were the holes?" And he said, "3 meters."
 
 [02:36:45] Art Bell:  
-That's correct.
+Right. That's correct. Yes.
 
-[02:36:45] Boris Said:  
-Yes, and that's not deep enough.
+[02:36:46] Boris Said:  
+And that's not deep enough.
 
 [02:36:47] Art Bell:  
 Well, right. East of the Rockies, you're on the air with Boris Said.

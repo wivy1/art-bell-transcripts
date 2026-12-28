@@ -620,7 +620,7 @@ I don't even know who I'm going to vote for. I you know I'm cast out now, like t
 Oh, I would be the most miserable person on earth. I love the sun. I'm.
 
 [01:03:15] Art Bell:  
-Why I know, but but what I'm asking is, what would you think had happened?
+Why I know, but what I'm asking is, what would you think had happened?
 
 [01:03:21] Caller 9:  
 Well, I would have thought that the world is going to end

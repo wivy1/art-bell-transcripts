@@ -1663,7 +1663,7 @@ Okay.
 And I had three things.
 
 [01:44:11] Art Bell:  
-All right. Turn turn your radio off. That's number one.
+All right. Turn your radio off. That's number one.
 
 [01:44:14] Caller 28:  
 Okay. Turn it down. Is that okay?

@@ -1465,7 +1465,7 @@ Yeah.
 The earthquakes. I'm going to reread the Scallion thing in this next hour. I suggest you do not miss it.
 
 [01:20:00] Caller 16 (Dominic):  
-I won't miss it. I like to see if you ever get that Mr. Lear on. He's a great, a great guest.
+I won't miss it. I like to see if you ever get that Mr. Lear on. He's a great guest.
 
 [01:20:06] Art Bell:  
 Well, it's been a long, long time.
