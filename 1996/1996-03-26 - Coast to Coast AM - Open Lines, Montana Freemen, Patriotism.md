@@ -1787,12 +1787,16 @@ Yes.
 And you have said more than once that you are a free and accepted Mason, and that you are ninety-ninth degree.
 
 [02:01:36] Art Bell:  
-Ninety-ninth degree Mason.
+Ninety-ninth degree.
 
-I bet you're not ninety-ninth degree, though. Well,
+[02:01:37] Caller 22 (Jim):  
+I am too a Mason.
+
+[02:01:38] Art Bell:  
+I bet you're not ninety-ninth degree, though.
 
 [02:01:39] Caller 22 (Jim):  
-I'm thirty-second. But what I was calling is, I was wondering if I faxed you a copy of my dues cards.
+Well, I'm thirty-second. But what I was calling is, I was wondering if I faxed you a copy of my dues cards.
 
 [02:01:48] Art Bell:  
 Yeah.
