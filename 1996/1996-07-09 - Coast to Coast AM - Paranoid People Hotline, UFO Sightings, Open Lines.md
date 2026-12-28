@@ -291,7 +291,19 @@ I'm one of those clowns that didn't turn the radio down yet. I'm sorry.
 It's all right.
 
 [00:33:05] Caller 4:  
-I just had to comment about the chupacabra last. I believe it's tomorrow night. It's six and eleven on the news on a Mexican station here in Los Angeles. It's Telemundo. Yeah, that's the one. Yes, oh, that one too. Okay.
+I just had to comment about the chupacabra last. I believe it's tomorrow night. It's six and eleven on the news on a Mexican station here in Los Angeles.
+
+[00:33:17] Art Bell:  
+It's Telemundo.
+
+[00:33:18] Caller 4:  
+Yeah, that's the one.
+
+[00:33:19] Art Bell:  
+Yes, they're-
+
+[00:33:19] Caller 4:  
+Oh, that one too. Okay. All right.
 
 [00:33:21] Art Bell:  
 See, I know all about it. Telemundo. You can get it on satellite if you've got dish system or whatever. And there's going to be a big report showing, even if you don't speak Spanish.
@@ -1609,8 +1621,11 @@ Yes, Chris.
 [01:20:22] Caller 23 (Chris):  
 Two things for you. Number one, did you happen to watch any C-SPAN this weekend?
 
-[01:20:29] Art Bell:  
-No, you did not.
+[01:20:28] Art Bell:  
+No.
+
+[01:20:29] Caller 23 (Chris):  
+You did not?
 
 [01:20:30] Art Bell:  
 No, what did I miss?
@@ -1993,7 +2008,13 @@ Well, you'll be glad to know that I've come up with a solution.
 Okay.
 
 [01:33:36] Caller 26:  
-All we have to do is set a trap and catch this guy that's pulling those cows'
+All we have to do is set a trap and catch this guy that's pulling those cows' fingers.
+
+[01:33:45] Art Bell:  
+Cows-
+
+[01:33:45] Caller 26:  
+Huh?
 
 [01:33:45] Art Bell:  
 Cows don't have fingers.

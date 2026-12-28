@@ -2519,13 +2519,31 @@ Oh, you bet. You bet, and within hours that fire was had started and there's not
 Is the fire out now?
 
 [02:40:39] Caller 3 (Tammy):  
-Yeah, and actually. In Toria? No, it was in Gaviota.
+Yeah, and actually-
 
-[02:40:44] Art Bell:  
-Gaviota, that's north, just north of Santa Barbara.
+[02:40:40] David B. Sereda:  
+Carpinteria?
+
+[02:40:41] Caller 3 (Tammy):  
+No, it was in Goleta.
+
+[02:40:43] David B. Sereda:  
+Goleta, okay.
+
+[02:40:43] Art Bell:  
+Goleta, that's north, just north of Santa Barbara.
+
+[02:40:44] Caller 3 (Tammy):  
+Yes.
+
+[02:40:46] Art Bell:  
+Well-
+
+[02:40:46] David B. Sereda:  
+Oh my God!
 
 [02:40:46] Caller 3 (Tammy):  
-Oh my God! Yeah, and I tell you, it's got to be. It has to have been seen by some astronomer, somebody, because when I seen it, it had probably a good minute before it got out of my vision. And actually, there's a hill that goes over the coast there, and I thought, oh my God, it went over there to this like the.
+Yeah, and I tell you, it's got to be. It has to have been seen by some astronomer, somebody, because when I seen it, it had probably a good minute before it got out of my vision. And actually, there's a hill that goes over the coast there, and I thought, oh my God, it went over there to this like the.
 
 [02:41:09] Art Bell:  
 Well, maybe in the center of that location where the fire occurred, somebody might want to take a stroll out and take a look for what might be there. That's.

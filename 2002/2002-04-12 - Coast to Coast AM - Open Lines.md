@@ -2447,7 +2447,7 @@ No worries. Anyways, what it is basically is we and the Soviets, up until this s
 I believe that is correct. Yes.
 
 [01:54:15] Caller 18 (Bill):  
-Right, and during Operation Greenhouse shot George, it was about 20 kilotons device boosted. It banged out at 65.
+Right, and for a basis, during the shot, during Operation Greenhouse shot George, it was about 20 KT device. Boosted, it banged out at 65.
 
 [01:54:31] Art Bell:  
 From 20 kilotons to 65 kilotons.

@@ -628,10 +628,7 @@ Kind of a crow's nest.
 No, I can picture it. I've seen the buildings.
 
 [00:42:26] Caller 9 (Andrew):  
-Okay.
-
-[00:42:27] Caller 9 (Andrew):  
-Well, we got in there, and the whole downstairs was all marble. I think it had been redone in the '20s and kind of Art Deco style, and there was dust and cobwebs everywhere. And we started setting up our equipment and looking around, and mostly, we were using the film as an excuse to goof off because it was just such a tremendously interesting playground, you know. And to have the keys to this place, I felt like I was getting away with something. But we started hearing banging noises coming from the upper floors, and we hadn't been up there yet, so we didn't know if anyone was in the building or not. And so we went up and checked it out. Two of us did, and we had our girlfriends there. They stayed downstairs. They didn't want to go up, and there was no one there. So we came back down. We looked in all the courtrooms, and believe me, the courtrooms were lavish. You know, dark varnished wood.
+Okay. Well, we got in there, and the whole downstairs was all marble. I think it had been redone in the '20s and kind of Art Deco style, and there was dust and cobwebs everywhere. And we started setting up our equipment and looking around, and mostly, we were using the film as an excuse to goof off because it was just such a tremendously interesting playground, you know. And to have the keys to this place, I felt like I was getting away with something. But we started hearing banging noises coming from the upper floors, and we hadn't been up there yet, so we didn't know if anyone was in the building or not. And so we went up and checked it out. Two of us did, and we had our girlfriends there. They stayed downstairs. They didn't want to go up, and there was no one there. So we came back down. We looked in all the courtrooms, and believe me, the courtrooms were lavish. You know, dark varnished wood.
 
 [00:43:28] Art Bell:  
 Oh, even- yeah, even modern courtrooms are that way, and all through the South they stay that way. I mean, they're really old, as you point out, heavy wood, carved wood. You really have the feeling of old, sure.
@@ -1177,7 +1174,13 @@ Oh, I don't think so. That's a conscious thing, definitely.
 But the light thing is, it's to the point where my wife believes it now because we can be at the mall and it'll happen, and she'll go to work. She says, "It doesn't happen when I'm not around you."
 
 [01:18:20] Art Bell:  
-Gotcha, sir. Listen, I gotta go. Okay, all right. Thank you. Thank you very much. Good night.
+Gotcha, sir. Listen, I gotta go. We're out-
+
+[01:18:22] Caller 15:  
+Okay, all right. Thank you.
+
+[01:18:23] Art Bell:  
+Thank you very much. Good night.
 
 [01:18:40] Caller 16:  
 I absolutely felt this wonderful love come through me, and so we walked out of the graveyard. It was probably about 4:30, maybe 5 o'clock in the evening, and we walk into the yard, and I'm still feeling all of these. And my husband goes to take a picture, and I thought, "Oh, maybe they'll show up." So I asked St. Michael to allow them to show up and to show up in this particular photograph. And the odd thing is, they did, but I didn't tell my husband. We got the film back about a year later.

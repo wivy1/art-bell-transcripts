@@ -644,10 +644,13 @@ He is saying one thing, but he's thinking something totally
 Exactly correct.
 
 [00:47:37] Art Bell:  
-Right,
+Right, right.
+
+[00:47:38] David John Oates:  
+And this is not-
 
 [00:47:38] Richard C. Hoagland:  
-Right, and this is that right there is a major clue. This is not what it appears to be.
+And that right there is a major clue. This is not what it appears to be.
 
 [00:47:42] David John Oates:  
 That first thing that hit me, Richard. You know, this is not normal for reverse speech. You normally have these direct complementary relationships, as you know. I've done these on your program many, many times, Art, and that's the first thing that convinced me about reverse speech back in the early days with this direct complementary relationship. But when you see these other agendas running, and you start to ask some questions, and then I got to this next third reversal here, and I was almost ready to ring Richard on this one. I was still wasn't. I don't think I rang until I got down to the sixth reversal. But this I'm about to play you raised many warning bells in my mind.
@@ -928,11 +931,14 @@ Handle Houston.
 [01:02:08] Art Bell:  
 That's that is it.
 
-[01:02:10] David John Oates:  
+[01:02:11] Kent (recording):  
 Handle Houston.
 
 [01:02:12] Art Bell:  
-Oh, that's it. They handle
+Oh, that's it. They handle Houston.
+
+[01:02:14] Kent (recording):  
+Handle Houston.
 
 [01:02:15] Richard C. Hoagland:  
 Now keep in mind that Houston was the day after the event that he was allegedly talking to us about occurred. On Tuesday on the 14th, the photos came in from the second strip over Cydonia.

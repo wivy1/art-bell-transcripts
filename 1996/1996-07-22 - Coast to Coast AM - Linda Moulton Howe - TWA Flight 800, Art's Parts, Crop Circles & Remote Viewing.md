@@ -1123,13 +1123,13 @@ What for Nevada?
 Yes, and on, and then on, that'd be on the front of the quarter. On the back of the quarter, we could have an image of the no, the White House blowing up. Oh, that's from ID4, you know. Yeah. Now, would that be a coin or what?
 
 [01:12:48] Caller 15 (Ralph):  
-Yeah. You was asking about the what would I know about if I knew about 20 years ago.
-
-[01:12:54] Caller 15 (Ralph):  
-I got a story for you.
+Yeah. You was asking about the what would I know about if I knew about 20 years ago? I got a story for you.
 
 [01:12:56] Art Bell:  
-All right. You're gonna laugh.
+All right.
+
+[01:12:57] Caller 15 (Ralph):  
+And you're gonna laugh.
 
 [01:12:57] Art Bell:  
 All right.
@@ -1144,7 +1144,10 @@ Teeth.
 Teeth.
 
 [01:13:05] Art Bell:  
-Oh. How easy they come out.
+Oh.
+
+[01:13:06] Caller 15 (Ralph):  
+How easy they come out.
 
 [01:13:07] Art Bell:  
 Nothing to laugh about there.
@@ -1466,7 +1469,7 @@ I'm in West Texas.
 [01:27:39] Art Bell:  
 West Texas.
 
-[01:27:41] Art Bell:  
+[01:27:41] Caller 19:  
 Yes, sir.
 
 [01:27:42] Art Bell:  
@@ -2294,13 +2297,13 @@ I just wanted to tell you that when you get to Oslo, there's so much to do. I'm 
 Oh, indeed, yes.
 
 [01:55:16] Caller 30 (Tom):  
-Oslo is a fun city. There's no traffic. The price of the petrol or the gasoline is so high that you don't have downtown traffic jams.
+Oslo is a fun city. There's no traffic. The price of the petrol or the gasoline is so high that you don't have downtown traffic jams. Have you been there before?
 
-[01:55:27] Art Bell:  
-Have you been there before? No, no. This is my first trip to Scandinavia.
+[01:55:28] Art Bell:  
+No, no. This is my first trip to Scandinavia, actually.
 
-[01:55:31] Caller 30 (Tom):  
-Actually, my wife has a Norwegian father, so we go back to visit her cousins.
+[01:55:32] Caller 30 (Tom):  
+My wife has a Norwegian father, so we go back to visit her cousins.
 
 [01:55:37] Art Bell:  
 Listen, we had a report that about two, three weeks ago, it was cloudy and raining. But I guess the weather has cleared across Scandinavia and is beautiful now.
@@ -2483,9 +2486,12 @@ Maybe the last one, the one at Stonehenge, has already been decoded to mean "Loo
 Yeah, I can't wait to get on the internet and see it, but I don't have a modem right now.
 
 [02:02:33] Art Bell:  
-Oh my! Hey, modems! Modems are getting really cheap. What?
+Oh my! Hey, modems! Modems are getting really cheap.
 
-[02:02:38] Art Bell:  
+[02:02:38] Caller 31 (John):  
+What?
+
+[02:02:39] Art Bell:  
 I said modems are getting really cheap now.
 
 [02:02:41] Caller 31 (John):  
@@ -2805,7 +2811,10 @@ You do great, and I'm gonna miss you when you're on vacation. But put some good 
 Oh, listen, listen. What they have got concocted for while I'm on vacation, you guys are gonna love.
 
 [02:14:49] Caller 37:  
-Great. I could. I couldn't believe I got a ring. Really?
+Great. I could. I couldn't believe I got a ring.
+
+[02:14:52] Art Bell:  
+Really?
 
 [02:14:53] Caller 37:  
 I almost hung up. I couldn't believe it.
@@ -3444,6 +3453,9 @@ That'd be great.
 All right, thank you. Courtney Brown was absolutely riveting, no question about it. And I took great care in the original broadcast to build the basis for what was coming. And as you probably heard, I kept steering Courtney away from releasing the information that I knew was coming too soon because it would not have been in the proper context, or received well, without an understanding of how he did what he did, so I laid a lot of groundwork. First-time caller line, you're on the air.
 
 [02:42:10] Caller 46:  
+Wow! Got through.
+
+[02:42:11] Art Bell:  
 Wow! Yes, you did.
 
 [02:42:13] Caller 46:  
@@ -4008,16 +4020,19 @@ Anyway, have you seen it operate, sir?
 Right. Yeah.
 
 [03:01:17] Art Bell:  
-It is amazing. Fantastic.
+It is amazing.
 
 [03:01:18] Caller 52 (Dan):  
-In fact, I tried it a couple of times myself.
+Fantastic. In fact, I tried it a couple times myself.
+
+[03:01:21] Art Bell:  
+Uh-huh.
 
 [03:01:22] Caller 52 (Dan):  
-Huh. I don't have one,
+I don't have one, but-
 
 [03:01:22] Art Bell:  
-But do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true.
+Do you know what I've heard? I've heard that if you put little, you know, on on the magnets that that actually levitate. If you put a little tiny anything on the edges of it evenly, kind of like a balanced tire, and you have a fan or a very slight breeze running, yeah, you can keep it levitating for days. That's true.
 
 [03:01:44] Caller 52 (Dan):  
 Yeah, and I think, well, I just you know, my postulation, but it, leave on without, it's based on the theory of chaos, you know.

@@ -388,7 +388,13 @@ We could talk about stock market and its indecipherable ups and downs, or we cou
 All right, back to it we go. Now, see, I've already screened out a whole bunch of calls on the vampire line-people that are not vampires. Anybody calling? I'm telling you, on that line, who is not a real serious attempt at being a vampire on my show. Is dog meat? They're more than vampire. I mean, they're just out of luck. For all I know, they are real, and they do suck souls. Who knows? East of the Rockies, you're on the air. Hello.
 
 [00:54:15] Caller 7 (Josh):  
-Hi. Hi. This is Josh from Wyoming, Michigan.
+Hi.
+
+[00:54:16] Art Bell:  
+Hi.
+
+[00:54:16] Caller 7 (Josh):  
+This is Josh from Wyoming, Michigan.
 
 [00:54:18] Art Bell:  
 Hello, Josh.

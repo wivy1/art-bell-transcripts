@@ -629,10 +629,40 @@ The Air Force.
 Oh, okay.
 
 [00:32:49] Art Bell:  
-You have to get it from the Air Force. Okay. It's a regular issue item. Okay, we'll have to call tomorrow.
+You have to get it from the Air Force.
 
-[00:32:55] Caller 8 (Rod):  
-What I was calling for is, when would you turn the radio off? Important. Yes. When Hale-Bopp was kind of leaving our skies, and it was in the ooh the northwest. Yes. Me, my mom, and my best friend went out to see it. Okay. Because we have like trees and everything around us, and that was our clearest spot.
+[00:32:50] Caller 8 (Rod):  
+Okay.
+
+[00:32:51] Art Bell:  
+It's a regular issue item.
+
+[00:32:52] Caller 8 (Rod):  
+Okay, we'll have to call tomorrow. What I was calling for is, when-
+
+[00:32:58] Art Bell:  
+Would you turn the radio off?
+
+[00:32:59] Caller 8 (Rod):  
+Yeah, just did that.
+
+[00:33:00] Art Bell:  
+Very important. Yes.
+
+[00:33:01] Caller 8 (Rod):  
+When Hale-Bopp was kind of leaving our skies, and it was in the, ooh, the northwest.
+
+[00:33:08] Art Bell:  
+Yes.
+
+[00:33:09] Caller 8 (Rod):  
+Me, my mom, and my best friend went out to see it.
+
+[00:33:13] Art Bell:  
+All right.
+
+[00:33:13] Caller 8 (Rod):  
+Okay. Because we have like trees and everything around us, and that was our clearest spot.
 
 [00:33:17] Art Bell:  
 Sure, damn. Sure.
@@ -647,7 +677,19 @@ Yeah.
 And I want to know if anybody else seen the little lights that was in the east and in the west sky. They were multicolored. They were not stars because they would fall and move back up and like move to the right and then right back to their original point, and they stayed there.
 
 [00:33:41] Art Bell:  
-Yeah, that's an optical illusion that occurs. Okay. Were seeing a star, and it happens frequently with Venus. It is misreported as moving. If you sit and stare at Venus, a very bright star, particularly when it's on the low to the horizon and there is a lot of atmosphere between you and outer space, Venus, as you stare at it, will actually begin to move up, down, sideways. Really, it's a bizarre optical illusion. But I do believe firmly what you were seeing were stars. I have no way of knowing that for sure. I'm just telling you that phenomenon does exist west of the Rockies. You're on the air. Hi. Hello. Hello. Turn off your radio.
+Yeah, that's an optical conclusion that occurs.
+
+[00:33:46] Caller 8 (Rod):  
+Okay.
+
+[00:33:47] Art Bell:  
+You were seeing a star, and it happens frequently with Venus. It is misreported as moving. If you sit and stare at Venus, a very bright star, particularly when it's on the low to the horizon and there is a lot of atmosphere between you and outer space, Venus, as you stare at it, will actually begin to move up, down, sideways. Really, it's a bizarre optical illusion. But I do believe firmly what you were seeing were stars. I have no way of knowing that for sure. I'm just telling you that phenomenon does exist. West of the Rockies, you're on the air. Hi. Hello?
+
+[00:34:33] Caller 9 (Dorothy):  
+Hello?
+
+[00:34:34] Art Bell:  
+Hello. Turn off your radio.
 
 [00:34:36] Caller 9 (Dorothy):  
 Okay. This is Dorothy from Wilsonville, and I want to know if you know about the six and a half hour coverage on PBS Friday, starting at noon, about the Pathfinder landing on Mars.

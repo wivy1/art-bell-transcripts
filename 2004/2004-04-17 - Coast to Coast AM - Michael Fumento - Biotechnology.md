@@ -2120,7 +2120,13 @@ Hi, Art.
 Hello. Yes, yes, yes. Proceed.
 
 [02:44:17] Caller 13:  
-Hi, I'm from Allentown, Pennsylvania. Love the show, Art, and glad to be on. Thank you. How about that? I have a question. How do I get information on where they're actually doing the clinical trials on prostate cancer research?
+Hi, I'm from Allentown, Pennsylvania. Love the show, Art, and glad to be on.
+
+[02:44:21] Art Bell:  
+Thank you. Happy to have you.
+
+[02:44:22] Caller 13:  
+I have a question. How do I get information on where they're actually doing the clinical trials on prostate cancer research?
 
 [02:44:29] Art Bell:  
 Good question. Actually, Michael, when somebody wants to learn the latest on you know whatever it is, like this for example, how do they do it?

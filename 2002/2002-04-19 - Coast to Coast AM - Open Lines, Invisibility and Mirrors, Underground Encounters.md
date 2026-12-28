@@ -512,13 +512,13 @@ You've got to be kidding!
 I don't know what else it could be.
 
 [00:43:46] Art Bell:  
-You know what my experience is? I'm gonna. I'll give you an honesty. I'll tell you how invisible I am. I here I am going down the highway, and this cop is doing. I think the speed limit was I forget sixty,
+You know what my experience is? I'm gonna. I'll give you an honesty. I'll tell you how invisible I am. Here I am going down the highway, and this cop is doing- I think the speed limit was, I forget, sixty, right?
 
-[00:43:58] Art Bell:  
-Right?
+[00:43:58] Caller 7 (Mary):  
+Mm-hmm.
 
 [00:43:59] Art Bell:  
-Mm-hmm. And I, I thought, ah, you know, you. I got in the left-hand lane, and I just slowly, slowly, slowly started passing him. I mean, I couldn't have been doing more than sixty-one or two miles an hour, and I finally got past when I turn the right signal light, and he puts on the bubble lights. Man pulls me over, and you know he said, "How stupid is that? Passing a cop doing the speed limit?" I said, "Yeah, but I was just barely, barely, barely passing." He said, "I don't care. I'm an officer of the law, and you passed me here." He gave me a ticket.
+And I thought, ah, you know, you. I got in the left-hand lane, and I just slowly, slowly, slowly started passing him. I mean, I couldn't have been doing more than sixty-one or two miles an hour, and I finally got past when I turn the right signal light, and he puts on the bubble lights. Man pulls me over, and you know he said, "How stupid is that? Passing a cop doing the speed limit?" I said, "Yeah, but I was just barely, barely, barely passing." He said, "I don't care. I'm an officer of the law, and you passed me here." He gave me a ticket.
 
 [00:44:35] Caller 7 (Mary):  
 That's not fun.
@@ -869,10 +869,7 @@ Thanks.
 Take care. Mirrors. A second, very live, obviously very lively topic. Pretty strange stuff, huh? What do you think it is about mirrors? First-time caller line. You're on the air. Hello.
 
 [01:07:57] Caller 9 (Mike):  
-Hi.
-
-[01:07:58] Caller 9 (Mike):  
-How are you? Mike in Tempe.
+Hi. How are you? Mike in Tempe.
 
 [01:08:00] Art Bell:  
 Mike, hi.
@@ -1022,19 +1019,22 @@ Well, yeah, but it's just you know people. Be careful.
 Now, did you hear what the man just said about the video camera?
 
 [01:13:41] Caller 10:  
-Yeah, I've seen that type of an effect
+Yeah, I've seen that type of an effect before.
 
 [01:13:44] Art Bell:  
-Before. I think most people have. But I think there is a relationship to what he just said and the effect of mirrors as well. Oh yeah, right. It's all
+I think most people have. But I think there is a relationship to what he just said and the effect of mirrors as well. Don't you? Don't you?
 
-[01:13:53] Caller 10:  
-All the same stuff.
+[01:13:52] Caller 10:  
+Oh yeah, right. It's all the same stuff.
 
 [01:13:54] Art Bell:  
-All the same stuff.
+All the same stuff. Yes.
+
+[01:13:55] Caller 10:  
+Yeah.
 
 [01:13:55] Art Bell:  
-Yes, except except perhaps when you do it with video, you enhance the effect even further, and maybe you're getting a look across some kind of barrier, and to be able to get a still image of that, pretty cool.
+Except perhaps when you do it with video, you enhance the effect even further, and maybe you're getting a look across some kind of barrier, and to be able to get a still image of that, pretty cool.
 
 [01:14:06] Caller 10:  
 Well, that's what I'm saying. Ouija boards, all that might be the same stuff. But anyway, on to the subject of Red Elk and inner earth and holes in the ground and stuff.
@@ -1049,19 +1049,28 @@ Yeah. You know, in the book of Revelation, when the fifth trumpet, when the fift
 From which
 
 [01:14:25] Caller 10:  
-From which locusts with scorpion-type stingers on them come out, and their job is not to attack trees and plants, but to attack people for five months. And I would be curious what Red Elk has to say about what these things might
+From which locusts with scorpion-type stingers on them come out, and their job is not to attack trees and plants, but to attack people for five months. And I would be curious what Red Elk has to say about what these things might be.
 
 [01:14:43] Art Bell:  
-Be to attack people for five months. That's
+To attack people for five months.
 
 [01:14:46] Caller 10:  
-What it says. They're not going to attack the trees and the plants like they would normally do, but they're going to go after people for five months. One, these are creatures coming out of the earth. Now, people might say, "Well, this is all figurative language."
+That's what it says. They're not going to attack the trees and the plants like they would normally do, but they're going to go after people for five months. One, these are creatures coming out of the earth. Now, people might say, "Well, this is all figurative language."
 
 [01:14:59] Art Bell:  
 Let me ask you a question.
 
+[01:15:00] Caller 10:  
+Sure.
+
 [01:15:01] Art Bell:  
-Sure. Let's say it's literal. Yeah. All right. How do you think the modern world today, now, would react to that occurrence? I mean, if a if biblical prophecy began to unfold, and here's this hole, and these locust things come out and begin attacking people, how do you think modern society would react to that? Number one, we'd call in the military.
+Let's say it's literal.
+
+[01:15:03] Caller 10:  
+Yeah.
+
+[01:15:03] Art Bell:  
+All right. How do you think the modern world today, now, would react to that occurrence? I mean, if a if biblical prophecy began to unfold, and here's this hole, and these locust things come out and begin attacking people, how do you think modern society would react to that? Number one, we'd call in the military.
 
 [01:15:26] Caller 10:  
 Yeah.
@@ -1738,12 +1747,11 @@ Yeah, it's too bad that one guy couldn't share well at all. He had done last Fri
 No doubt, sir. Thank you very much.
 
 [01:49:37] Caller 21:  
-Nice talking to you.
+Nice talking to you, Art.
 
-[01:49:42] Caller 21:  
+[01:49:38] Art Bell:  
 And to you.
 
-[01:49:44] Art Bell:  
 What?
 
 What do you say about that? What a talent, and what a waste of talent, you know, for a DVD disc. West of the Rockies, you're on the air. Good morning. Hello.
@@ -2777,8 +2785,11 @@ Also okay. Well, we'll have to hold it there. But that's a very interesting way 
 [02:45:31] Caller 31 (Mark):  
 Hi, Art.
 
+[02:45:32] Art Bell:  
+Hello.
+
 [02:45:33] Caller 31 (Mark):  
-Hello. How are you doing?
+How are you doing?
 
 [02:45:34] Art Bell:  
 Doing okay, sir. Where are you?

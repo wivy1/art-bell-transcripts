@@ -507,7 +507,13 @@ I've run into no problems with Emory. I don't know how much of it is because of 
 All right. Let us return now to remote viewing. You were telling us that in order to ensure that there's not a lot of false information flying about in the brains of these viewers, they are assigned targets by numbers. Now, I can't understand that. Okay. How how would a series so make me understand?
 
 [01:09:51] Courtney Brown:  
-Okay, that's fine. Well, this is what's called blind conditions. What we have is we have a target. Say the Great Wall of China, the Eiffel Tower, the assassination of JFK, St. Louis, whatever.
+Okay, that's fine. Well, this is what's called blind conditions. What we have is we have a target. Say the Great Wall of China, the Eiffel Tower, the assassination of JFK,
+
+[01:09:59] Art Bell:  
+Okay.
+
+[01:09:59] Courtney Brown:  
+The Arch of St. Louis, whatever.
 
 [01:10:00] Art Bell:  
 Yes.

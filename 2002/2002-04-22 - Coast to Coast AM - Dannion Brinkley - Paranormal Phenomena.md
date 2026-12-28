@@ -1260,10 +1260,10 @@ All right, but you didn't. So then, what happened?
 Well, I began to ascend. I began to the being was still with me, and I began to vibrate. And at that moment, there wasn't another Dannion Brinkley. I don't have a cognizant remember of me measuring the things around me in my personality from the time that that being, as though we were soaring, as though we were moving over like mountain ranges of the Andes or Sacramento Mountains or the Sierra Madre. You know, those beautiful, beautiful mountain peaks, and moving across them, and I could see what I call crystal cities. I have no other term for that, but they were cities that built of light. And as I got to enter The the one that was supposed to be mine, you know, like in my father's house, there are many mansions. Well, that's true, absolutely. I can tell everybody that when Jesus said that, he was telling you straight up.
 
 [01:22:41] Art Bell:  
-So, in the Crystal City, there was a crystal. There was a crystal structure for
+So, in the Crystal City, there was a crystal. There was a crystal structure for you.
 
 [01:22:46] Dannion Brinkley:  
-You. Yeah, it was the place where I had come from.
+Yeah, it was the place where I had come from.
 
 [01:22:49] Dannion Brinkley:  
 It either I belonged there, or it, you know, in the the Bible says they prepared it for me. But I believe that I belonged there before I'd ever come to life.
@@ -2418,10 +2418,10 @@ All right, you sift through them pretty fast. Don't try to fool me.
 Well,
 
 [02:40:14] Dannion Brinkley:  
-I watch you. People can tell when you get them. You what is so much fun about? Yeah, but
+I watch you. People can tell when you get them. You- what is so much fun about-
 
 [02:40:19] Art Bell:  
-See, Dan, no, Dan, no, that's not the way I do it. I don't get them. I let them get themselves.
+Yeah, but see, Dan, no, Dan, no, that's not the way I do it. I don't get them. I let them get themselves.
 
 [02:40:27] Dannion Brinkley:  
 Absolutely.
@@ -2475,10 +2475,13 @@ Take care. A wild card line. You're on the air with Dannion Brinkley. Where are 
 Yeah, Western New York.
 
 [02:42:52] Art Bell:  
-Okay. Okay.
+Okay.
 
-[02:42:54] Art Bell:  
-You have your name, sir.
+[02:42:53] Caller 14 (Sean):  
+Okay.
+
+[02:42:54] Dannion Brinkley:  
+Your name, sir?
 
 [02:42:56] Caller 14 (Sean):  
 Oh, this is Sean.

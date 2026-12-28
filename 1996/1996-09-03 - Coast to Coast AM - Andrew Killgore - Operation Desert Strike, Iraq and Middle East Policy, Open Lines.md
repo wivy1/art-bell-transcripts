@@ -2792,10 +2792,10 @@ No, but he said we're moving troops over there.
 Well, it wouldn't surprise me.
 
 [03:07:32] Caller 33:  
-And I heard
+And I heard that, uh-
 
 [03:07:32] Art Bell:  
-That massively, but I would imagine we're reinforcing as much as we can.
+I don't think massively, but I would imagine we're reinforcing as much as we can.
 
 [03:07:37] Caller 33:  
 Taking out these sites might be a precursor to an invasion. It might, because you're taking out the SAM sites.

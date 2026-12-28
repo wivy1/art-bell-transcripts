@@ -1789,7 +1789,13 @@ Mainly Rush Limbaugh hyping
 Them. huh. All right, first-time caller line. You're on the air with James Collier. Hello.
 
 [01:26:08] Caller 12:  
-Hi, Art. Hi. Enjoy your show.
+Hi, Art.
+
+[01:26:09] Art Bell:  
+Hi.
+
+[01:26:09] Caller 12:  
+Enjoy your show.
 
 [01:26:09] Art Bell:  
 Thank you.
@@ -2815,10 +2821,16 @@ All destroyed. No records.
 Yeah, it was at that time. It would have been very simple to rig the this particular election because.
 
 [02:14:59] Art Bell:  
-Well, I don't want you know Americans. I think are very much the way I am. They don't want to believe it. Don't want to believe it. I don't know that I do believe it. I believe that some goes on. We all know that. Whether it goes on to the degree charged in vote fraud or not, I hope not. I pray not. I assume that many of you will be electrified to the degree you'll grab a video camera and you will follow your election process next time, and so we will glean more west of the Rockies. You're on the air. Hi.
+Well, I don't want you know Americans. I think are very much the way I am. They don't want to believe it. Don't want to believe it. I don't know that I do believe it. I believe that some goes on. We all know that. Whether it goes on to the degree charged in vote fraud or not, I hope not. I pray not. I assume that many of you will be electrified to the degree you'll grab a video camera and you will follow your election process next time, and so we will glean more. West of the Rockies, you're on the air. Hi.
+
+[02:15:34] Caller 26 (John):  
+Hello, Art.
+
+[02:15:35] Art Bell:  
+Hello.
 
 [02:15:35] Caller 26 (John):  
-Hello, Art. Hello, John from Reno.
+This is John from Reno.
 
 [02:15:37] Art Bell:  
 Okay, turn your radio off, please.

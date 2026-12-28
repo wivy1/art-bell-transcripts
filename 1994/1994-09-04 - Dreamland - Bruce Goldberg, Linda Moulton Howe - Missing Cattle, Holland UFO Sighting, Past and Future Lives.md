@@ -10,15 +10,10 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 [00:00:30] Art Bell:  
 From the high desert, it's Sunday evening and it's another Dreamland. Good evening everybody, I'm Art Bell. We are going to go exploring about the possibility of a life after this life and after the next life, and before this life, and before that life, Doctor Bruce Goldberg is going to be our guest this morning on Dreamland. This morning, this evening, this evening. I guess in some areas I'll be right. This will be replayed, and it'll be morning. At any rate, it's awfully good to be here.
 
-Going back east now, as we always do. Our weekly reporter, the much renowned Linda Moulton Howe, and so back now to Philadelphia and Linda Moulton Howe. Linda, good evening. He says, "Hi, Linda."
+Going back east now, as we always do. Our weekly reporter, the much renowned Linda Moulton Howe, and so back now to Philadelphia and Linda Howe. Linda, good evening. He says, "Hi, Linda."
 
 [00:01:24] Linda Moulton Howe:  
-Yes.
-
-[00:01:25] Linda Moulton Howe:  
-Hi.
-
-Can you hear me? All right.
+Yes, hi. Can you hear me all right?
 
 [00:01:27] Art Bell:  
 I hear you just fine.
@@ -1478,13 +1473,20 @@ Turn, turn your radio off, ma'am.
 [01:59:52] Caller 16:  
 It is.
 
+[01:59:52] Bruce Goldberg:  
 Okay.
 
 [01:59:53] Caller 16:  
 I had to get to it first.
 
+[01:59:53] Art Bell:  
+Thank you.
+
 [01:59:54] Bruce Goldberg:  
 What's your question, ma'am?
+
+[01:59:54] Art Bell:  
+All right.
 
 [01:59:56] Caller 16:  
 I've had spirits in my house. I've had them for 23 years, and now they're gone. They're just gone. Where'd they go?

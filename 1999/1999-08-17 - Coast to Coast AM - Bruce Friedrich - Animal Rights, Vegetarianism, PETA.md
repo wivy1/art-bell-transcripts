@@ -1837,7 +1837,13 @@ Well, Anthony, for the same reason that you're made of meat. Human beings are ma
 I just really do draw a line. Even though I love animals, I have three cats and I love them. I dearly love them, but they are not the same thing as human beings. They are, they have personalities. I give you that. They have feelings. I believe they feel emotions, but I mean to compare that, for example, to a fish.
 
 [01:50:07] Bruce Friedrich:  
-Well, biologically and as you're aware, a cat is a mammal, and biologically and physiologically, cats and fish experience pain and pleasure in the same way.
+Well, biologically and phys-
+
+[01:50:08] Art Bell:  
+I mean, that's really pushing it.
+
+[01:50:10] Bruce Friedrich:  
+And as you're aware, a cat is a mammal, and biologically and physiologically, cats and fish experience pain and pleasure in the same way.
 
 [01:50:16] Art Bell:  
 Oh no!

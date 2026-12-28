@@ -73,10 +73,10 @@ If you could get a magnifying glass, and you said there's handwriting on the bac
 Oh yes.
 
 [00:25:42] Caller 1:  
-Basically, by looking at it. Yeah,
+Basically, by looking at it-
 
 [00:25:45] Art Bell:  
-I think you know. Obviously, a photographic expert could date this. I'm not that.
+Yeah, I think, you know. Obviously, a photographic expert could date this. I'm not that.
 
 [00:25:51] Caller 1:  
 If you could take a look at the ink though itself, you could do it yourself with a magnifying glass. Take a look at if it was a ballpoint pen, it would be kind of a long, smooth streak. If it was like one of the old quill type pens, you'll see a kind of jagged, dotted, almost pattern.
@@ -1921,13 +1921,16 @@ You're kidding?
 No.
 
 [02:03:59] Art Bell:  
-They now wait. They picked up a silicon-based microbe.
+They- now wait. They picked up a silicon-based microbe?
 
 [02:04:04] Caller 24 (Tucson John):  
 Microbe, and they described it as being similar to a tapeworm.
 
 [02:04:09] Art Bell:  
-Oh, that was in an AIDS patient, right?
+Oh, that was in an AIDS patient.
+
+[02:04:11] Caller 24 (Tucson John):  
+Right.
 
 [02:04:12] Art Bell:  
 Yes, sir. I am familiar with that story. Now, I had not heard the part about the silicon-based microbe.

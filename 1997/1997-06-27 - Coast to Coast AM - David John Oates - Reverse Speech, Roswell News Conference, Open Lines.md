@@ -1957,10 +1957,28 @@ Yes. Good evening, Art.
 Hi.
 
 [02:22:14] Caller 2 (Amadeus):  
-I'm a second time caller. My name is Amadeus. Amadeus.
+I'm a second time caller. My name is Amadeus.
+
+[02:22:16] Art Bell:  
+Armadeus?
+
+[02:22:17] Caller 2 (Amadeus):  
+Amadeus.
 
 [02:22:18] Art Bell:  
-Armadias. Armadias. Ama. Ama. A M A. Okay, I've got it now. Amadeus.
+Armadeus.
+
+[02:22:19] Caller 2 (Amadeus):  
+Ama.
+
+[02:22:20] Art Bell:  
+Ama.
+
+[02:22:21] Caller 2 (Amadeus):  
+A-M-A.
+
+[02:22:21] Art Bell:  
+Okay, I've got it now. Amadeus.
 
 [02:22:24] Caller 2 (Amadeus):  
 You got it. I wanted to ask you if you are aware that at one time Nikola Tesla paid for Marconi to come over to the United States when he was doing a lot of experimentations in wireless transmission.
@@ -2216,13 +2234,13 @@ And the codes, you know, although some of it could be considered hype, you know,
 Well. There are look. I think there are a lot of parallels to the way you become convinced that the whole reverse speech thing has something to it. It's more than just coincidence. It is congruent. As you look through the Bible codes, and you take my guest's take on it, which is that there's a very profound meaning that is intended to actually, if you follow it correctly, allow you to experience what is being said. That's a very profound way to look at, and it's a natural to me. It all fell into place with my guest explaining it in the first hour. I was going, huh? And then all of a sudden, it fell into place, and I understood what he was saying. For example, thank you very much. For example, in Genesis, we are told how our world came to be, how man came to be, how light came to be, how everything literally came to be. And it is suggested that the codes in the Bible, and I think that there is no question that there are codes. That's mathematically an established fact. That they are designed to allow you to actually live it, to understand it by living it and seeing it yourself. Very hard for me to explain here, but very profound. And we will indeed have Stan Tenen on again. Do the wild thing. It's 702-727-1295. Okay, we're going to have to eliminate that. The only thing we don't allow you to do is give your last name on the air. So let's try it again. Again, your name is Randy.
 
 [02:40:47] Caller 7 (Randy):  
-Yes, Randy. I'm calling from Grande Prairie, Alberta,
+Yes, Randy. I'm calling from Grande Prairie, Alberta, Canada.
 
 [02:40:50] Art Bell:  
-Canada. Okay, welcome to the program.
+Okay, welcome to the program.
 
 [02:40:52] Caller 7 (Randy):  
-Thank you. I just want to let you know I've been listening to your show. Actually, it was by accident since about March, and do some driving in my occupation. And late one night, I was looking for a station to listen to, and I heard your show, and been listening ever since.
+Thank you, Art. I just want to let you know I've been listening to your show. Actually, it was by accident since about March, and do some driving in my occupation. And late one night, I was looking for a station to listen to, and I heard your show, and been listening ever since.
 
 [02:41:07] Art Bell:  
 Well, that's how I get a lot of listeners by accident.

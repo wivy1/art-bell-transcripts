@@ -38,9 +38,9 @@ All of us.
 No, no, I'm serious. If that was the original reason, if the U.S. military actually established it to confuse the enemy, then who are we trying to confuse now? And if the answer is nobody major, then for God's sake, let's get rid of it.
 
 [00:22:12] Caller 1:  
-That's right. You know, with new modern-day technology like cell phones and atomic clocks, they all set themselves pretty much. So we'll probably pretty much not pay too much attention to it in the future. But like you, collecting vintage clocks or whatever.
+That's right. You know, with new modern-day technology like cell phones and atomic clocks, they all set themselves pretty much. So we'll probably pretty much not pay too much attention to it in the future. But like you, collecting vintage clocks or whatever, you have to go through the trouble.
 
-[00:22:25] Art Bell:  
+[00:22:21] Art Bell:  
 No, I don't collect vintage clocks, sir. I have atomic clocks, and they all do a great job of resetting themselves, but they are by no means, not even close, to being a healthy percentage of the totality of the clocks that I have. I'm sick to death of it.
 
 [00:22:41] Caller 1:  

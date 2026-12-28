@@ -731,9 +731,9 @@ It's limestone.
 It's limestone. It's not uncommon for deposits of limestone to have minor amounts of radioactivity associated with them.
 
 [01:39:54] Art Bell:  
-Totally freaked me out. I mean, I was told to try it and I did, and I said, oh.
+Totally freaked me out. I mean, I was told to try it and I did, and I said, "Oh, you've got to be kidding me."
 
-[01:39:59] Stan Tenen:  
+[01:40:00] Stan Tenen:  
 Well, this potential, and again, it's unconfirmed as far as I'm concerned. I'm from Missouri, and intellectually, I got to see it to believe it. But I'm taking your word for it.
 
 [01:40:10] Art Bell:  

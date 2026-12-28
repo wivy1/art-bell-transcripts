@@ -1444,10 +1444,19 @@ All right, Art. This is Joe, the Hollywood Conservative.
 All right.
 
 [01:41:14] Caller 22 (Joe):  
-I'm amazed that I finally got through. I've been listening for five years now, and this is the first time I've tried calling. Well, here you are, Art. What I wanted to talk about was an amazing movie I saw yesterday.
+I'm amazed that I finally got through. I've been listening for five years now, and this is the first time I've tried calling.
+
+[01:41:21] Art Bell:  
+Well, here you are.
+
+[01:41:22] Caller 22 (Joe):  
+Art, what I wanted to talk about was an amazing movie I saw yesterday.
 
 [01:41:26] Art Bell:  
-What Independence Day?
+What?
+
+[01:41:27] Caller 22 (Joe):  
+Independence Day.
 
 [01:41:28] Art Bell:  
 Oh, you saw the opening to Independence Day?
@@ -2493,7 +2502,13 @@ Yep.
 But but I like it. A chupacabra blowing up into a foul smelling mass of gas. First-time caller line, you're on the air.
 
 [02:38:23] Caller 38 (Terrence):  
-Hello, Art. Hi, Terrence in Eugene.
+Hello, Art.
+
+[02:38:24] Art Bell:  
+Hi.
+
+[02:38:24] Caller 38 (Terrence):  
+This is Terrence in Eugene.
 
 [02:38:25] Art Bell:  
 Hello.

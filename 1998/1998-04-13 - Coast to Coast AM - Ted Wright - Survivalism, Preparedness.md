@@ -1118,7 +1118,13 @@ That really is incredible.
 I know.
 
 [01:18:26] Art Bell:  
-And again, I go to the larger cities where, if you were to suddenly say, New York, you've got to evacuate right now or within the next five hours or twelve hours, it just couldn't be done, could it? Los Angeles, forget it.
+And again, I go to the larger cities where, if you were to suddenly say, New York, you've got to evacuate right now or within the next five hours or twelve hours, it just couldn't be done, could it?
+
+[01:18:41] Ted Wright:  
+No, it couldn't.
+
+[01:18:41] Art Bell:  
+Los Angeles, forget it.
 
 [01:18:42] Ted Wright:  
 So isn't it better to say New York? In case there's a spill, you've got seven nuclear plants in your state. In case spill, here's what you do.

@@ -2194,9 +2194,15 @@ Wow.
 Which says. Art, thanks for all your help, Zahi Hawass. I'm telling you, it's like finding a horse head in your bed.
 
 [02:51:52] Caller 26 (Brian):  
-Oh no! Here is it arrived. It arrived in a frame from Egypt. Jeez.
+Oh no!
 
-[02:52:00] Art Bell:  
+[02:51:55] Art Bell:  
+I'm serious, it arrived. It arrived in a frame from Egypt.
+
+[02:52:01] Caller 26 (Brian):  
+Jeez.
+
+[02:52:01] Art Bell:  
 Now.
 
 [02:52:01] Caller 26 (Brian):  

@@ -1588,17 +1588,17 @@ Yes, there is. I believe in God firmly, but again, my God is free of fears, and 
 [01:25:33] Art Bell:  
 I think he's more like the one that I believe in as well. East of the Rockies, you're on the air with Dr. Turi. Hello.
 
-[01:25:39] Louis Turi:  
-Hello. Hello.
+[01:25:39] Caller 22:  
+Hello.
 
-[01:25:41] Caller 22:  
+[01:25:40] Louis Turi:  
+Hello.
+
+[01:25:40] Art Bell:  
 Yes.
 
 [01:25:42] Caller 22:  
-Okay. You know,
-
-[01:25:43] Caller 22:  
-Do you want to personally be responsible for correcting Rush Limbaugh?
+Okay. You know, do you want to personally be responsible for correcting Rush Limbaugh?
 
 [01:25:47] Art Bell:  
 No, I don't want to. You already called. West of the Rockies, you're on the air.

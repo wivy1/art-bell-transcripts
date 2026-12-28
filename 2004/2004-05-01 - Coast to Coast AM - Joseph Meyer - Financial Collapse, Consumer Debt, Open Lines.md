@@ -200,7 +200,13 @@ Yes.
 Well, we should stop fiddling, as in arguing about what's causing it, and simply begin addressing the fact that it's happening, folks. The climate is undergoing a change and may in fact undergo a rapid change, and we should plan for it. That's all I'm saying, and I wish we would quit fiddling. Because that's what's stopping us from doing anything. We're paralyzed because we have to sit around arguing about what it is. I have no idea. Man's hand, not man's hand. Normal cyclical event, more solar output, whatever. It's underway. So let's stop fiddling and let's begin planning on how to survive it. East of the Rockies, you're on the air. Hello.
 
 [00:30:27] Caller 4 (Tom):  
-Hi, Art. Hi. Tom, Lafayette, Indiana, WIBC.
+Hi, Art.
+
+[00:30:28] Art Bell:  
+Hi.
+
+[00:30:28] Caller 4 (Tom):  
+Tom, Lafayette, Indiana, WIBC.
 
 [00:30:31] Art Bell:  
 Yes, sir.

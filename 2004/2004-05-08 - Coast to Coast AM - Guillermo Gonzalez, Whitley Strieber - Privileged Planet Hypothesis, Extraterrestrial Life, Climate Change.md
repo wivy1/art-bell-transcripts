@@ -996,7 +996,25 @@ Yes.
 And I don't think we would because consciousness, it's not our intelligence, is not the same as artificial intelligence. The operative word is artificial. There's something about self-awareness, about consciousness, that I don't think could be replicated by a computer program, no matter how sophisticated the computer program is, because it doesn't have self-awareness. So it doesn't know that it's thinking.
 
 [01:24:49] Art Bell:  
-You believe then that no matter how far we go, and we are moving very quickly along Moore's laws, the highway there, that one day there will be a machine that becomes self-aware. You just don't think that's, and I don't care how fast the processing or how good the storage. You don't think we'll ever get there.
+You believe then that no matter how far we go, and we are moving very quickly along Moore's laws, the highway there-
+
+[01:24:57] Guillermo Gonzalez:  
+Yeah.
+
+[01:24:57] Art Bell:  
+that one day there will be a machine that becomes self-aware. You just don't think that's-
+
+[01:25:03] Guillermo Gonzalez:  
+I don't-
+
+[01:25:03] Art Bell:  
+And I don't care how fast
+
+[01:25:05] Guillermo Gonzalez:  
+Right.
+
+[01:25:05] Art Bell:  
+the processing or how good the storage. You don't think we'll ever get there.
 
 [01:25:08] Guillermo Gonzalez:  
 No, I don't.
@@ -1950,13 +1968,19 @@ Oh, I was using a large telescope, a 4-meter telescope, to observe stars and glo
 And in all the telescope hours that you've spent, Professor, you've never seen anything that your brain was not able to quickly explain to you.
 
 [02:34:56] Guillermo Gonzalez:  
-If not quickly, at least with a little research, I was able to explain it.
+If not quickly, at least with a little research, I was able to explain it. Yeah.
 
-[02:35:01] Art Bell:  
-Yeah. Uh huh. All right. And I understand you have a cold. Yeah, you're getting over a cold.
+[02:35:03] Art Bell:  
+Uh-huh. All right. And I understand you have a cold.
 
-[02:35:09] Guillermo Gonzalez:  
-A cough got through, unfortunately.
+[02:35:07] Guillermo Gonzalez:  
+Yeah.
+
+[02:35:08] Art Bell:  
+You're getting over a cold or something like that.
+
+[02:35:08] Guillermo Gonzalez:  
+That was the first time a cough got through, unfortunately.
 
 [02:35:10] Art Bell:  
 Oh well, that's all right. Coughs are allowed. Colds are allowed. Wild card line. You're on the air with Professor Gonzalez. Hello.

@@ -20,10 +20,10 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 This thing on anarchy tonight should be really interesting because, you know, I this fellow has no computers, no electronics of any sort. I guess, in fact, no credit cards. It goes by bicycle. It has doesn't have a car. And on the other hand, I'm the exact opposite. I am enshrouded in technology. I love it. I love gadgets. I love cars. I love all that sort of stuff. And computers. Oh my! I have computers everywhere, and I wouldn't know what to do without them. He does, you know. He's a he corresponds with Kaczynski, and so it's going to be it's potentially very interesting. We'll see. Stay right where you are. Open lines are coming right up. Anything you want to say is fair game.
 
 [00:32:40] Art Bell:  
-All right, into the night of the unknown. Here we go. First-time caller line, you are on the air. Top of the morning,
+All right, into the night of the unknown. Here we go. First-time caller line, you are on the air. Top of the morning. Hello.
 
 [00:32:45] Caller 1 (John):  
-Hello. Hello, this is John from Canoga Park. How you are?
+Hello, this is John from Canoga Park. How are you, Art?
 
 [00:32:48] Art Bell:  
 I'm fine, John. What's up?
@@ -1196,13 +1196,13 @@ As a matter of fact, you've got several books. Let me see, Running on Emptiness.
 That's the brand new one from Feral House.
 
 [02:07:39] Art Bell:  
-The Pathology of Civilization, Future Primitive and Other Essays, Against Civilization: Readings and Reflections, Elements of Refusal, Questioning Technology: A Critical Anthology, and Questioning Technology: Tool, Toy, or Tyrant. That's one, two, three, four, five. My God, man, you've written six books.
+The Pathology of Civilization, Future Primitive and Other Essays, Against Civilization: Readings and Reflections, Elements of Refusal, Questioning Technology: A Critical Anthology, and Questioning Technology: Tool, Toy, or Tyrant. That's one, two, three, four, five. My God, man, you've written six books. I've only written four.
 
 [02:08:01] John Zerzan:  
-Actually the last two. That's just two titles for the same book, which is actually out of print. The Questioning Technology is out of print, but there are the other ones around.
+Well, actually, the last two. That's just two titles for the same book, which is actually out of print. The Questioning Technology is out of print, but there are the other ones around.
 
-[02:08:09] Art Bell:  
-Last five, anyway, right?
+[02:08:07] Art Bell:  
+Well, that's five. Well, that's five anyway, right?
 
 [02:08:11] John Zerzan:  
 Yeah,
@@ -1247,10 +1247,7 @@ Well, it's another collection. Actually, none of these, virtually none of them, 
 But how did you write them? Did you scribble them while a candle burned in the background and in a little hut somewhere in Idaho?
 
 [02:09:19] John Zerzan:  
-In a cave, right? With just a piece of carbon in a rock.
-
-[02:09:25] John Zerzan:  
-Well, no, I don't have a word processor, but I have running water and a number of things like that, actually.
+In a cave, right? With just a piece of carbon in a rock. Well, no, I don't have a word processor, but I have running water and a number of things like that, actually.
 
 [02:09:33] Art Bell:  
 Running water?

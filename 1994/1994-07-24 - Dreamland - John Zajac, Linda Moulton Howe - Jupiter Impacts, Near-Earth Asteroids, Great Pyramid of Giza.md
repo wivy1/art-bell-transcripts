@@ -37,7 +37,7 @@ Well, it's sobering, Linda. I've always thought that they did not know about thi
 [00:03:24] Linda Moulton Howe:  
 After it happened, that's right. And they also asked a question that I think everybody should also give some serious thought to in this universe we live in.
 
-What is more likely to kill you in a lifetime: a hurricane, a flood, a volcano, an earthquake, a lightning strike, poisonous snake, or a terrorist bomb? The answer is that more than any of those would be a comet or an asteroid smashing into the Earth. The odds are the same risk as flying in an airplane anywhere.
+What is more likely to kill you in a lifetime: a hurricane, a flood, a volcano, an earthquake, a lightning strike, a shark, a grizzly bear, a poisonous snake, or a terrorist bomb? The answer is that more than any of those would be a comet or an asteroid smashing into the Earth. The odds are the same risk as flying in an airplane anywhere.
 
 [00:04:02] Art Bell:  
 Wow.

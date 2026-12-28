@@ -150,7 +150,13 @@ I don't think that we'll not ever find the missing link. I just don't think that
 All right, that's fascinating. I do have a question, though. Is it possible, Jason, that if there was a... and by the way, I believe it could be true. There was some genetic modification achieved by a power that we don't understand. If that occurred, and I'm not a scientist, is it possible that a geneticist could uncover evidence that that occurred?
 
 [00:34:13] Jason Martell:  
-I think so, and as we you know further decode the human genome, I know that there's already lots of what they call junk DNA and things that in our DNA that they're just kind of scratching their head, going, "Well, you know, I guess it does something, but we don't really know."
+I think so, and as we you know further decode the human genome, I know that there's already lots of what they call junk DNA and things that
+
+[00:34:23] Art Bell:  
+That's right.
+
+[00:34:23] Jason Martell:  
+are in our DNA that they're just kind of scratching their head, going, "Well, you know, I guess it does something, but we don't really know."
 
 [00:34:28] Art Bell:  
 Right.
@@ -531,7 +537,7 @@ I'm sorry, Jason. Somebody just sent a wormhole message to me referring to you, 
 Oh God! I'm going to take that as a compliment, but you know,
 
 [01:14:42] Art Bell:  
-Well, you should, you should, you should. Somebody's got to research. It's funny. Sorry.
+Well, you should, you should, you should. Somebody's got to carry on the research. It's funny. Sorry.
 
 [01:14:49] Jason Martell:  
 It's all good. You know, I mean, Richard definitely is on to something there, and I think we're really not going to be able to answer these questions until we have an actual frame of reference from the surface of Mars, so that just like here on Earth, these monuments we're seeing aligned to astronomical points have math built into them. So I'm sure that if we ever actually go to Mars, some of these pieces are really going to stack up. I did your producer was nice enough to send the number nine image from your site.

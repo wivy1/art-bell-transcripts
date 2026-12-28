@@ -1285,10 +1285,19 @@ Colonel,
 Well, let me say just real quick. So during the course of discussions I had with him, 'cause I went up more than once, you first came up, and I told some of the stories to Attorney General Robert Kennedy. Now, I don't know this; I can't verify it. It was his affair, not mine. I think he discussed this with his brother, the president. So that's a story that I have to say of my relationship with the two Kennedys, and especially Attorney General Robert Kennedy. And all I have to say is I wish he had become president.
 
 [02:47:41] Art Bell:  
+Colonel, how old are you now?
+
+[02:47:43] Linda Moulton Howe:  
+Art?
+
+[02:47:44] Art Bell:  
 Linda, I wanted to ask the Colonel one other question very quickly.
 
-[02:47:47] Philip J. Corso:  
-What? Yes,
+[02:47:46] Linda Moulton Howe:  
+Yeah. Yeah.
+
+[02:47:49] Philip J. Corso:  
+Yes-
 
 [02:47:49] Art Bell:  
 Colonel, how old are you now?

@@ -1225,7 +1225,13 @@ I listen to your program just about every day, or every night, I mean. And one o
 Yes.
 
 [01:59:53] Caller 15 (Dave):  
-And I, like you, believe there's something happening. There is. world probably needs a sign of something good happening. Okay.
+And I, like you, believe there's something happening.
+
+[01:59:58] Art Bell:  
+There is.
+
+[01:59:58] Caller 15 (Dave):  
+But I also believe that the world probably needs a sign of something good happening. Okay.
 
 [02:00:05] Art Bell:  
 That'd be nice.
@@ -1508,7 +1514,13 @@ Art?
 Yes.
 
 [02:20:53] Caller 20:  
-The ozone problem. There's a lot of facts they don't tell you, and if you know them and you got common sense, you out. I disagree with a lot of these people, even that fax you read. Ozone is has a half life of 45 minutes. It's being created all the time by the sun and oxygen. The reason we have the ozone over the North Pole. You lived in Alaska, isn't it dark quite quite a few months of the year there?
+The ozone problem.
+
+[02:20:55] Art Bell:  
+Yeah.
+
+[02:20:55] Caller 20:  
+There's a lot of facts they don't tell you, and if you know them and you got common sense, you can figure it out. I disagree with a lot of these people, even that fax you read. Ozone is has a half life of 45 minutes. It's being created all the time by the sun and oxygen. The reason we have the ozone over the North Pole. You lived in Alaska, isn't it dark quite quite a few months of the year there?
 
 [02:21:28] Art Bell:  
 Absolutely.
@@ -2054,10 +2066,7 @@ I understand. Listen, killer show tonight. I had to stay up all night.
 Thanks for the call. All right, sir. Thank you. And listen tomorrow, and I'll get that on the air for you. I will. I will retrieve it. You guys have no idea. My room by the end of the night looks like a cyclone hit it. I mean, I've got paper everywhere. East of the Rockies, you're on the air. Hello.
 
 [02:47:44] Caller 28:  
-Yeah.
-
-[02:47:45] Caller 28:  
-Hi, Art.
+Yeah. Hi, Art.
 
 [02:47:45] Art Bell:  
 Hi.

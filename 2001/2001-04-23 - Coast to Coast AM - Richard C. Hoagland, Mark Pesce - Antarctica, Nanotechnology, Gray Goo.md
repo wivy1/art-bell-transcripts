@@ -2771,7 +2771,25 @@ It would depend on the scale of the nanite. Most nanites we think will be betwee
 Then my last question to you, Art, is: would you ask him if it could be sprayed in an aerosol form from an aerial tanker?
 
 [03:30:56] Art Bell:  
-Ah, sure. And for you, caller? Yes, sir. Regarding the signal? Uh-huh. Ah, we all know what it is. It's "Clap on, clap off." All right. Thank you. And later. I don't think you would have to go to the extreme of spraying the stuff from anything, would you? Or would there be instances where you would?
+Ah, sure. And for you, caller?
+
+[03:30:58] Caller 14 (John):  
+Yes, sir.
+
+[03:30:59] Art Bell:  
+Regarding the signal?
+
+[03:31:00] Caller 14 (John):  
+Uh-huh.
+
+[03:31:00] Art Bell:  
+Ah, we all know what it is. It's-
+
+[03:31:03] Caller 14 (John):  
+Clap on.
+
+[03:31:04] Art Bell:  
+Clap off. All right. Thank you. And later. I don't think you would have to go to the extreme of spraying the stuff from anything, would you? Or would there be instances where you would?
 
 [03:31:19] Mark Pesce:  
 Well, I guess it would depend on what your needs were. I mean, if there is an immediate problem and you wanted an immediate application, it's the same thing we use normal materials for. Use a spray when you want to apply something directly over a particular area, and then you know it's there, rather than waiting for it to find whatever its target is.

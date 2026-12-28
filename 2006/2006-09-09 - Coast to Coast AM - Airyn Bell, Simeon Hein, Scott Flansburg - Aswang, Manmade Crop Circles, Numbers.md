@@ -187,13 +187,19 @@ Sure.
 So we're walking up the street, and we're headed towards a bus stop, and we see a guy sitting there. So we both thought, oh, cool. There's somebody there, so maybe they know what time the bus is coming, and it's usually a good sign when you see somebody because that means the bus didn't just leave. So then, and I'm also thinking, well, you know, there's a lot of, I mean, I don't mean to be insensitive, but there's a lot of people who are kind of problematic riding buses. So I'm thinking, I hope this guy's not nuts, and I don't want to sit next to him on this bench, so I'm going to go sit on that wall, and the next minute he's gone.
 
 [00:18:31] Art Bell:  
-All right, here's the first question for you: Were you able to see this person in your head-on vision or just in your head?
+All right, here's the first question for you: Were you able to see this person in your head-on vision or just in your peripheral?
 
 [00:18:39] Caller 1:  
 Directly head-on. Both of us, me and my brother, were directly head-on, and we approached him for a good 10, 15 seconds, and then and I said, "Where'd that guy go?" And my brother said, "You saw it too, right?"
 
 [00:18:53] Art Bell:  
-Did you? And did you at any point take your eyes off him? Did he suddenly run away?
+Did you? And did you at any point take your eyes off him?
+
+[00:18:56] Caller 1:  
+I did for a second.
+
+[00:18:56] Art Bell:  
+Could he have suddenly run away?
 
 [00:18:58] Caller 1:  
 Yeah, I did. And when I looked back, he was gone. But my brother was staring at him, and my brother said he just kind of, he was kind of like doubled over, like he was. My brother said he looked like he was rolling a joint, and so my brother said he just kind of like fell forward and melted into the ground.

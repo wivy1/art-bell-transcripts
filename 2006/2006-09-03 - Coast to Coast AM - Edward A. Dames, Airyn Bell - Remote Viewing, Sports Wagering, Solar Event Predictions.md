@@ -25,10 +25,10 @@ Here's an interesting article. You all may recall the guest I've had many times 
 
 Bayer CropScience kept it a secret. What? That it's genetically modified, contaminated public food supplies. Its rice, that is to say, was contaminated. The government was only too happy to help. Last week, the U.S. Department of Agriculture announced that the U.S. commercial long grain rice supplies were are indeed contaminated with trace amounts of genetically engineered rice unapproved for human consumption. The genetically engineered rice, also known as LibertyLink LL601, its genetic code had been modified to provide resistance to herbicides and is illegal for marketing to humans because it has not undergone environmental and health impact reviews. And the Food and Drug Administration was field testing from 1998 to 2001 under permits granted by the USDA. But Bayer CropScience, the developer of the experimental rice, did not seek commercial approval for it. The contamination was only disclosed after Bayer notified the USDA itself. Currently, the government relies on self reporting. Self reporting from food companies to determine genetically engineered contamination, rather than a federal testing system. The USDA dismisses concerns that companies might not always self report or even be aware of their mistakes, which would lead to further undetected contamination or unapproved genetically engineered food, it appears a separate company. Now, listen carefully here. A separate company first detected the contamination in January of this year, and that Bayer may have known about the contamination since May. But the government was not notified until July 31st. It took another 18 days for the USDA to tell the public. Now, the Japanese almost immediately suspended any imports of rice from the United States. So it had fairly serious consequences. Japanese are not wild about importing rice from the United States anyway. They're very - what's right word? They're very sensitive about rice, it comprises about a third or so of their diet, as does the diet here in the Philippines. All right, we're going to take a break, and then we're going to do open lines for the next segment. Top of the hour, of course, Major Ed Dames. From Manila in the Philippines. I'm Art Bell.
 
-Oh my God, I've got some very sad breaking news for you at this hour. The Drudge Report is saying the following: Crocodile hunter Steve Irwin is dead. You know the guy, right, Steve Irwin? I think he's been on coast to coast. As a matter of fact, the crocodile hunter is dead. He was killed in a freak accident in Cairns. Police sources said today. It's understood he was killed by a stingray barb. Get this, that went through his chest and reportedly into his heart. He was swimming off the Low Isles at Port Douglas, filming an underwater documentary when the tragedy occurred. I'm reading this just as I'm getting it. The Queensland Ambulance Service was called at about 11:00 a.m. That would be Australian Eastern Time, and an emergency services helicopter was flown to the cruise boat on Bat Reef off the coast near Cairns, with a doctor and emergency services paramedic on board. Irwin had a puncture wound to the left side of his chest and was pronounced dead at the scene. Irwin's body is being flown to Cairns. His one report said that his American-born wife Terri was trekking on Cradle Mountain in Tasmania, and has yet to be told of her husband's death. I hope she's not listening to this. The Irwins have two children: a daughter, Bindi Sue Irwin, eight, and three-year-old son Robert Clarence Irwin. So, very, very, very sad indeed. He was an amazing guy, a funny guy, an entertaining guy, an educational guy, and he's gone. Gone at an awfully early age, and the world will be a sadder place without him. So sorry to hear about that again. Crocodile hunter Steve Irwin dead. He did die, of course, doing the kind of work that he does. But still, the world a far sadder place because of it. All right, to the lines we go. What a shocker! East of the Rockies, you're on the air.
+Oh my God, I've got some very sad breaking news for you at this hour. The Drudge Report is saying the following: Crocodile hunter Steve Irwin is dead. You know the guy, right, Steve Irwin? I think he's been on coast to coast. As a matter of fact, the crocodile hunter is dead. He was killed in a freak accident in Cairns. Police sources said today. It's understood he was killed by a stingray barb. Get this, that went through his chest and reportedly into his heart. He was swimming off the Low Isles at Port Douglas, filming an underwater documentary when the tragedy occurred. I'm reading this just as I'm getting it. The Queensland Ambulance Service was called at about 11:00 a.m. That would be Australian Eastern Time, and an emergency services helicopter was flown to the cruise boat on Bat Reef off the coast near Cairns, with a doctor and emergency services paramedic on board. Irwin had a puncture wound to the left side of his chest and was pronounced dead at the scene. Irwin's body is being flown to Cairns. His one report said that his American-born wife Terri was trekking on Cradle Mountain in Tasmania, and has yet to be told of her husband's death. I hope she's not listening to this. The Irwins have two children: a daughter, Bindi Sue Irwin, eight, and three-year-old son Robert Clarence Irwin. So, very, very, very sad indeed. He was an amazing guy, a funny guy, an entertaining guy, an educational guy, and he's gone. Gone at an awfully early age, and the world will be a sadder place without him. So sorry to hear about that again. Crocodile hunter Steve Irwin dead. He did die, of course, doing the kind of work that he does. But still, the world a far sadder place because of it. All right, to the lines we go. What a shocker! East of the Rockies, you're on the air. Hi.
 
 [00:22:42] Caller 1:  
-Hi. Hi, Art.
+Hi, Art.
 
 [00:22:43] Art Bell:  
 Hello.
@@ -283,10 +283,10 @@ All right. Well, I'm always willing to try something once, and so if it's Filipi
 Yeah, yeah. In the ingredients, it really says cheddar cheese.
 
 [00:36:14] Art Bell:  
-All right, you're on. I'll give it a try. Thank you very much. But I am a big, big fan of ice cream. In fact, right now I would say I've probably got about one and a half gallons of ice cream in the fridge awaiting me. First time call? No, no, no, no. Wildcard line. You're on the air.
+All right, you're on. I'll give it a try. Thank you very much. But I am a big, big fan of ice cream. In fact, right now I would say I've probably got about one and a half gallons of ice cream in the fridge awaiting me. First time call? No, no, no, no. Wildcard line. You're on the air. Hi.
 
 [00:36:31] Caller 6 (Tiff):  
-Hi. Hi, Art. Tiff from L.A.
+Hi, Art. Tiff from L.A.
 
 [00:36:33] Art Bell:  
 Hey, buddy.
@@ -1010,10 +1010,16 @@ How are you doing, Art?
 I'm fine.
 
 [02:09:38] Caller 10 (Sulaiman):  
-Good evening, there, Ed. This is Sulaiman, the world event psychic. I'm calling you from Vancouver, British Columbia, Canada, and I spoke with Ed all about a year ago when he was on your show, Art, when you were still in the states, and I had made some predictions then. And a third of one third of that prediction has taken place, and that was the scenario in the Middle East. And I wanted to let Ed know that I had access to one of his tapes, and it has enhanced my psychic abilities to where on May the 10th I had contacted Kofi Annan at the United Nations, predicting the scenario in the Middle East. And I wanted to let Ed know that his statements about North Korea and the Korean Peninsula is absolutely correct. It's the same vision that I had there in terms of a nuclear weapon being detonated on the Korean Peninsula, however, I did see China use Taiwan as a tool to get the United States involved in a war. Also, I wanted to ask Ed: I see Pakistan and India involved in a nuclear war, where Pakistan is going to initiate a nuclear attack, sneak attack against Pakistan along the Kashmir border. The other thing that I wanted to say to you, Ed, is that have you ever heard of an organization called the Committee at Residence that is much more powerful than Majestic Twelve? And the last thing I want to say,
+Good evening, there, Ed. This is Sulaiman, the world event psychic. I'm calling you from Vancouver, British Columbia, Canada, and I spoke with Ed all about a year ago when he was on your show, Art, when you were still in the states, and I had made some predictions then. And a third of one third of that prediction has taken place, and that was the scenario in the Middle East. And I wanted to let Ed know that I had access to one of his tapes, and it has enhanced my psychic abilities to where on May the 10th I had contacted Kofi Annan at the United Nations, predicting the scenario in the Middle East. And I wanted to let Ed know that his statements about North Korea and the Korean Peninsula is absolutely correct. It's the same vision that I had there in terms of a nuclear weapon being detonated on the Korean Peninsula, however, I did see China use Taiwan as a tool to get the United States involved in a war. Also, I wanted to ask Ed: I see Pakistan and India involved in a nuclear war, where Pakistan is going to initiate a nuclear attack, sneak attack against Pakistan along the Kashmir border. The other thing that I wanted to say to you, Ed, is that have you ever heard of an organization called the Committee at Residence that is much more powerful than Majestic Twelve? And the last thing I want to say, I think you're making a mistake-
 
 [02:11:05] Art Bell:  
-I think you're making one at a time. We'll never keep track of all this. Have you heard of that, Ed?
+All right, wait. One at a time. We'll never keep track of all this. Have you heard of that,
+
+[02:11:08] Caller 10 (Sulaiman):  
+Okay.
+
+[02:11:09] Art Bell:  
+Ed?
 
 [02:11:11] Caller 10 (Sulaiman):  
 I'm sorry.
@@ -1517,7 +1523,13 @@ How's it going?
 All right.
 
 [02:36:39] Caller 26 (Robert):  
-Hello. Hello. This is Robert.
+Hello.
+
+[02:36:40] Art Bell:  
+Hello.
+
+[02:36:41] Caller 26 (Robert):  
+This is Robert.
 
 [02:36:42] Art Bell:  
 Right. Yes, Robert. Go ahead.
