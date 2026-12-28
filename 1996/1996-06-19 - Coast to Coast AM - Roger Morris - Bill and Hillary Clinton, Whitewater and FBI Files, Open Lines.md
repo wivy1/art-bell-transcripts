@@ -2027,7 +2027,7 @@ I changed it to like the Price is Right or something, you know.
 Well, actually, Watergate was something like that. First-time caller line, you're on the air.
 
 [02:10:08] Caller 29 (Dean):  
-Wow, hard sell. I got through to you.
+Wow, Art Bell, I got through to you.
 
 [02:10:10] Art Bell:  
 Yes, you did. Where are you?
@@ -2039,7 +2039,7 @@ This is Dean Morris. Almost no last name. Dean in Blaine, Minnesota.
 Blaine, Minnesota.
 
 [02:10:18] Caller 29 (Dean):  
-Yeah, I'm a UPS driver, and I listen to most all in the night. A lot of us do, and we get pumped up listening to your stuff. I don't even know what to talk about now.
+Yeah, I'm a UPS driver, and I listen to you most all night. A lot of us do, and we get pumped up listening to your stuff. I don't even know what to talk about now.
 
 [02:10:28] Art Bell:  
 Well, I've got a question for you.
