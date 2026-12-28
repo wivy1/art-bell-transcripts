@@ -428,7 +428,13 @@ Question I have is eventually I want to retire out there, and I was wondering on
 In what categories?
 
 [00:38:11] Caller 4 (Al):  
-Well, anything of the unusual, for example. You know, I'm sure you've seen, you know, lights that.
+Well, anything of the unusual, for example. You know, I'm sure you've seen, you know,
+
+[00:38:16] Art Bell:  
+Yes.
+
+[00:38:16] Caller 4 (Al):  
+Lights that.
 
 [00:38:17] Art Bell:  
 The answer is a straight out, yes. All right, no question about it. Number one, I don't know, you could cover any category. Number one, our skies here are so gigantic, so big, so clear with such low humidity that on a summer night you have never in your life, if you're from a city, make it out here and see it sometime. It is the most breathtaking. I mean, from one horizon to the other goes the Milky Way, and the stars are so deep it's like you're in a new universe. It's an incredible place, the high desert.
