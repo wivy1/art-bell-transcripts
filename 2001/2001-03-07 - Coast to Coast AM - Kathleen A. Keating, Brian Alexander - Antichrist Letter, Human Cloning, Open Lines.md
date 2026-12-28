@@ -3500,7 +3500,13 @@ Yeah, well, I've lived here all my life, so I don't suppose I'm any different th
 So what else comes from Liverpool besides the Beatles? I mean, that's history, right? What have you done for us lately?
 
 [02:47:13] Caller 33 (Gary):  
-Well, for Americans, I don't think you'll know very much, but there's okay. You call it football. Oh yes, Liverpool Football Club.
+Well, for Americans, I don't think you'll know very much, but there's okay. You call it football.
+
+[02:47:19] Art Bell:  
+Oh yes.
+
+[02:47:20] Caller 33 (Gary):  
+Liverpool Football Club.
 
 [02:47:21] Art Bell:  
 I know England is pretty passionate about soccer, which you call football, of course, right?
