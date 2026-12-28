@@ -392,10 +392,10 @@ Wouldn't it be something?
 There might be a civilization under there.
 
 [00:50:54] Art Bell:  
-Wouldn't that be something? If all of a sudden, as things begin to warm and the ice melts, the tip of the old skyscrapers suddenly appeared. Exactly.
+Wouldn't that be something? If all of a sudden, as things begin to warm and the ice melts, the tip of the old skyscrapers suddenly appeared.
 
 [00:51:05] Caller 4 (John):  
-Well, hey, I love your show.
+Exactly. Well, hey, I love your show.
 
 [00:51:07] Art Bell:  
 Thanks for the call. Okay, you take care. West of the Rockies, you're on the air. Good morning.
