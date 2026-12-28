@@ -1824,7 +1824,7 @@ Oh, okay. Finches are pretty good, pretty smart in regard to you can train them,
 Really?
 
 [02:16:45] Todd Robbins:  
-And we're they want to expand a little bit, so we're talking with a guy who wants to train a vulture to do basically that same kind of act behind the bar, so that you know when a guy needs you know some sort of thing, the vulture will jump down and bring him along the bar, whatever he needs, and then we'll jump back to its perch. So we'll see if that ends up being a reality or not.
+And they want to expand a little bit, so we're talking with a guy who wants to train a vulture to do basically that same kind of act behind the bar, so that you know when a guy needs you know some sort of thing, the vulture will jump down and bring him along the bar, whatever he needs, and then we'll jump back to its perch. So we'll see if that ends up being a reality or not.
 
 [02:17:12] Caller 8:  
 That's pretty cool.
