@@ -373,13 +373,13 @@ Yes.
 Nice and dry and warm. Say, that big UFO in Georgia last night. I never heard nothing more about it. We tuned CNN.
 
 [00:32:36] Art Bell:  
-Well, then you weren't listening because I fell asleep.
+Well, then you weren't listening because-
 
-[00:32:40] Caller 5 (Bernie):  
-Oh, I see.
+[00:32:38] Caller 5 (Bernie):  
+I fell asleep.
 
-[00:32:41] Art Bell:  
-Yes, I came back on that. Apparently, was a false report.
+[00:32:40] Art Bell:  
+Oh, I see. Yes, I came back on that. Apparently, was a false report.
 
 [00:32:44] Caller 5 (Bernie):  
 Oh no.
