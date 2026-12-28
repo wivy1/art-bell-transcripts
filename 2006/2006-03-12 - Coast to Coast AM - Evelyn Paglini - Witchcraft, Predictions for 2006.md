@@ -1034,7 +1034,7 @@ Okay.
 The Dow Jones will not be able to stop the free fall.
 
 [01:04:27] Art Bell:  
-Okay, let's pin this one down. This fall, the market. I. I. Nobody likes to use the word crashes.
+Okay, let's pin this one down. This fall, the market. I- Nobody likes to use the word crashes.
 
 [01:04:34] Evelyn Paglini:  
 No, correction.
@@ -1046,7 +1046,7 @@ You're saying correction.
 Major correction.
 
 [01:04:38] Art Bell:  
-All right. If. If. And I don't know what it is right now. Somewhere around 11,000 something.
+All right. If- And I don't know what it is right now. Somewhere around 11,000 something.
 
 [01:04:42] Evelyn Paglini:  
 Yeah.
@@ -1064,7 +1064,7 @@ Okay. Well, the market can handle that. I think.
 Yeah, but that's the beginning.
 
 [01:04:53] Art Bell:  
-The. The beginning.
+The beginning?
 
 [01:04:53] Evelyn Paglini:  
 Yeah, because then money and credit is going to become very tight. And also, I want to mention, there's going to be a major increase in civil unrest, with riots breaking out in cities.
