@@ -365,7 +365,7 @@ And I have a little bit of a quickening deal for you. Recently, there was what l
 Yeah.
 
 [00:34:16] Caller 4 (Craig):  
-Recently, a couple days ago, not that fell into that category, and I had a question for you about remote viewing and where could one. to do this.
+Recently, a couple days ago, not that fell into that category, and I had a question for you about remote viewing and where could one learn to do this.
 
 [00:34:32] Art Bell:  
 All right. Well, we've had several people on, and we'll be repeating the Courtney Brown. Have you been keeping up on this remote viewing business, Stan?
