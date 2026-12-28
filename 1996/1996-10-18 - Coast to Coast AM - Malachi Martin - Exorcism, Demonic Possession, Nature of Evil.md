@@ -2116,7 +2116,19 @@ Course laughed.
 Yeah.
 
 [03:33:30] Art Bell:  
-I would like to ask you about something we've dealt with on this program several times. I know your background is in archaeology. That's right. So therefore, there have been many who have speculated and talked and thought about the pyramids, the Sphinx at Giza in Egypt. Yes, there is some work going on that may result in the opening of some secret passages below the Sphinx.
+I would like to ask you about something we've dealt with on this program several times. I know your background is in archaeology.
+
+[03:33:38] Malachi Martin:  
+That's right.
+
+[03:33:39] Art Bell:  
+So therefore, there have been many who have speculated and talked and thought about the pyramids, the Sphinx at Giza in Egypt.
+
+[03:33:48] Malachi Martin:  
+Yes.
+
+[03:33:49] Art Bell:  
+There is some work going on that may result in the opening of some secret passages below the Sphinx.
 
 [03:33:57] Malachi Martin:  
 Yes, I've read about this.
