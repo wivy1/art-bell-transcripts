@@ -1083,7 +1083,7 @@ Right. I bet you're armed to the teeth out there too.
 I am. You bet.
 
 [01:25:02] Tess Gerritsen:  
-So this the other thing that this writer said to me, which I found interesting, was she said that Nephilim. I think they're known for shape shifting.
+So, the other thing that this writer said to me, which I found interesting, was she said that Nephilim. I think they're known for shape shifting.
 
 [01:25:12] Art Bell:  
 Yes.
