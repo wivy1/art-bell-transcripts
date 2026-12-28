@@ -3401,7 +3401,13 @@ Oh yes.
 You know, I tried that today. It didn't work for me, but I'm planning to try it tomorrow.
 
 [03:08:50] Art Bell:  
-You tried to travel out of body? Yeah. Where were you trying to go?
+You tried to travel out of body?
+
+[03:08:52] Caller 42 (Anatoly):  
+Yeah.
+
+[03:08:52] Art Bell:  
+Where were you trying to go?
 
 [03:08:54] Caller 42 (Anatoly):  
 I don't know. Just wanted to escape. You know.
