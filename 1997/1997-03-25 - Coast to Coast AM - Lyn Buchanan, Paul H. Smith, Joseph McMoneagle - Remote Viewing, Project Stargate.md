@@ -113,7 +113,7 @@ That's what I was about to ask.
 Yeah. Never has been.
 
 [00:18:51] Paul H. Smith:  
-No, Lyn, let's be nice.
+No, let's be nice.
 
 [00:18:54] Lyn Buchanan:  
 If you can find someone who can do it 100% of the time, I will believe that the aliens are on the earth because they're not human.

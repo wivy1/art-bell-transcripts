@@ -431,7 +431,7 @@ Okay, so we're about the same age. You've been doing this all your life, then?
 Yes, I have.
 
 [00:42:57] Art Bell:  
-It'll be very, very interesting to talk to a researcher, especially for the first time, who and sort of see what your conclusions are after all these years.
+It'll be very, very interesting to talk to a researcher, especially for the first time, and sort of see what your conclusions are after all these years.
 
 [00:43:08] Dick Criswell:  
 Well, they have changed over the years. I mean, there's nothing that I have encountered that's concrete. It just seems to change.

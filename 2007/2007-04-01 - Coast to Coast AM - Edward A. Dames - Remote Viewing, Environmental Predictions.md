@@ -1183,7 +1183,7 @@ It could. It could. I mean, for me though, I mean, there's a lot of joy in what 
 Okay, well there you are, and couldn't those things? Couldn't they lead to a person becoming depressed? I mean, a lot of, after all, Ed, a lot of what you talk about is very depressing. A lot of what's actually happening right now is very depressing.
 
 [02:03:56] Edward A. Dames:  
-Well, the truth is the truth. I mean, we could put blinders on and prefer not to know and stay happy. You know, fiddle while Rome is burning. It's I just it's just a matter of opinion, Art.
+Well, the truth is the truth. I mean, we could put blinders on and prefer not to know and stay happy. You know, fiddle while Rome is burning. It's just a matter of opinion, Art.
 
 [02:04:10] Art Bell:  
 Okay. All right, John in Washington, you're on with Major Ed Dames.

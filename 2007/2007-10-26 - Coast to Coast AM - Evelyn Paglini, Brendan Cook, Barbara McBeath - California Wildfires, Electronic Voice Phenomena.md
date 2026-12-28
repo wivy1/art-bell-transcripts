@@ -2487,7 +2487,7 @@ Yes, I wanted to ask the GIS crew: Have they ever been to a hotel in Monterey th
 That's right.
 
 [02:19:01] Caller 11 (Corey):  
-A little bit later, but I remember going on a tour there, and I remember feeling the same kind of sensation there that I had felt when I was had my ghost phenomenon experience.
+A little bit later, but I remember going on a tour there, and I remember feeling the same kind of sensation there that I had felt when I had my ghost phenomenon experience.
 
 [02:19:16] Art Bell:  
 Okay, all right. Any hotels in the Monterey area?

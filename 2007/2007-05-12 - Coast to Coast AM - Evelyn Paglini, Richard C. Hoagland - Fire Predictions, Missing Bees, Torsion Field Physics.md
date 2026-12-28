@@ -1313,7 +1313,7 @@ Well, I think it's affecting everything. You know, remember the bees are a frequ
 Yes.
 
 [01:56:53] Richard C. Hoagland:  
-Yeah. Well, why do you think the coming solar cycle 24 is going to be a mind boggler? It's because the freak, the amplitude of energy coming into the solar system, gating in from hyperspace, which is what is causing the ripples on the pond. That's where the energy is coming from. Is opening wider and wider, and the amplitude of energy is getting higher and higher, and the frequency is going up. That's where your quickening comes in, and this affects you know a whole cascade of systems, not just weather. It affects sun, solar activity. It affects consciousness. Have you been noticing unusual sociological things lately? In, you know, when you watch television, when you watch you know,
+Yeah. Well, why do you think the coming solar cycle 24 is going to be a mind boggler? It's because the amplitude of energy coming into the solar system, gating in from hyperspace, which is what is causing the ripples on the pond. That's where the energy is coming from. Is opening wider and wider, and the amplitude of energy is getting higher and higher, and the frequency is going up. That's where your quickening comes in, and this affects you know a whole cascade of systems, not just weather. It affects sun, solar activity. It affects consciousness. Have you been noticing unusual sociological things lately? In, you know, when you watch television, when you watch you know,
 
 [01:57:38] Art Bell:  
 Yes.

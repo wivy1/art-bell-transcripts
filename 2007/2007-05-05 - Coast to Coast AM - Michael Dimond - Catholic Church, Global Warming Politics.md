@@ -1105,7 +1105,7 @@ Right.
 But you're putting that in a doctrine. You see.
 
 [02:09:24] Michael Dimond:  
-Well, no, it's something where Jesus Christ set up certain people in his church, and there are certain valid popes. And in certain rare situations, for example, there are extraordinary definitions of some issues on faith or morals, so that people know what they have to believe. Otherwise, everyone's just speculating as to what they believe. And you didn't have the Bible. Essentially, most people didn't have for the first 1,500 years. So, what did the people follow? That's why Christ, Jesus Christ, set up a church.
+Well, no, it's something where Jesus Christ set up certain people in his church, and there are certain valid popes. And in certain rare situations, for example, there are extraordinary definitions of some issues on faith or morals, so that people know what they have to believe. Otherwise, everyone's just speculating as to what they believe. And you didn't have the Bible. Essentially, most people didn't have it for the first 1,500 years. So, what did the people follow? That's why Christ, Jesus Christ, set up a church.
 
 [02:09:52] Caller 19 (Warren):  
 Yes, Jesus Christ set up His church, not the Pope's church, not the

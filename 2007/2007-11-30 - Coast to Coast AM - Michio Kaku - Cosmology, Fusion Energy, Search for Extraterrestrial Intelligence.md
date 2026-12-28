@@ -161,7 +161,7 @@ Oh no, no, I kept on looking up. I was running the ski lift at the time, and I c
 Well, why didn't you turn around, some people? What the hell's the matter with you? Look at that!
 
 [00:29:28] Caller 3 (Eric):  
-Yeah, I should really should have. But yeah, it was really amazing. It was so strange.
+Yeah, I really should have. But yeah, it was really amazing. It was so strange.
 
 [00:29:34] Art Bell:  
 Well, they're up there. I've had my own personal sighting, as most of you well know, and so they certainly are there. Great, big, gigantic triangular craft that are powered by well, we don't know, do we? Something that apparently defies gravity because there's no sound, there's no apparent propulsion system, nor are they going fast enough to traditionally, at least temporarily, escape gravity with the aerodynamic principles we're all well aware of. So, what the hell are they? On the wild card line, you are on the air. Hello.

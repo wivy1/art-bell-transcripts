@@ -473,7 +473,7 @@ Musk ox.
 I'm sorry.
 
 [00:53:01] Caller 6:  
-Stinky animal.
+They're a big stinky animal.
 
 [00:53:02] Art Bell:  
 The big stinky animal.
