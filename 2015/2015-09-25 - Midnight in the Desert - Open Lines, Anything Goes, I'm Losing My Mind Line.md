@@ -537,7 +537,7 @@ Michelle. I can barely hear you.
 Hi.
 
 [00:41:38] Art Bell:  
-Get okay. You're on some kind of a Michelle. Hold on. You're on a computer or something, right?
+Okay. You're on some kind of a Michelle. Hold on. You're on a computer or something, right?
 
 [00:41:43] Caller 8 (Michelle):  
 Yes.

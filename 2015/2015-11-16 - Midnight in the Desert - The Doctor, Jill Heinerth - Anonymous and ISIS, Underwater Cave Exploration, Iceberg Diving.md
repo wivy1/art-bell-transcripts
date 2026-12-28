@@ -533,7 +533,7 @@ Oh my God.
 Yeah, yeah. So you might want to rethink making that investment in a trip.
 
 [00:41:55] Art Bell:  
-Well, I just wanted to say, I you know, and that's why people do that. By the way, you know, people have got money who just want to say they stepped foot,
+Well, I just wanted to say, you know, and that's why people do that. By the way, you know, people have got money who just want to say they stepped foot,
 
 [00:42:03] Jill Heinerth:  
 Yeah.
