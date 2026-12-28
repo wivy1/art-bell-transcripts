@@ -1636,7 +1636,7 @@ Christopher Reeves, Jane Seymour. Man, what a movie!
 Yeah, I haven't seen that in a long time.
 
 [01:07:19] Art Bell:  
-I just there's something so utterly, incredibly romantic about the possibility of travel in time. I love it. I absolutely love it. Anyway, I appreciate the call.
+There's something so utterly, incredibly romantic about the possibility of travel in time. I love it. I absolutely love it. Anyway, I appreciate the call.
 
 [01:07:32] Caller 17 (Jason):  
 Also, a guest suggestion.

@@ -797,7 +797,13 @@ But it was about 10 feet wide. It kind of curved a little bit, and so I started 
 Right.
 
 [01:10:48] William H. Doleman:  
-One was I asked myself, okay, is this just a natural erosion channel? Uh huh. The desert is full of these things where you have, you know, you got nice grassland, and all of a sudden there's a little gully there.
+One was I asked myself, okay, is this just a natural erosion channel?
+
+[01:10:52] Art Bell:  
+Uh huh.
+
+[01:10:53] William H. Doleman:  
+The desert is full of these things where you have, you know, you got nice grassland, and all of a sudden there's a little gully there.
 
 [01:10:59] Art Bell:  
 Yeah, I'm here in Nevada. We have those.
