@@ -773,7 +773,7 @@ There was nothing really unusual about it, and in fact, this is what I'm trying 
 That we all have.
 
 [00:58:59] Dale Graff:  
-Yes, and there's nothing unusual about it. It's. I use terms like extending intuition, and what we're doing is making intuition more specific. We're capturing those basic impulses that we pick up through our psychic senses, and I do like the word psychic, even though a number of people, some of my colleagues, do not. We pick up these impressions through whatever the psychic mechanism is, and in the research community, this is referred to as psi, psi phenomenon. I like that term because it's very neutral.
+Yes, and there's nothing unusual about it. It's. I use terms like extending intuition, and what we're doing is making intuition more specific. We're capturing those basic impulses that we pick up through our psychic senses, and I do like the word psychic, even though a number of people, some of my colleagues, do not. We pick up these impressions through whatever the psychic mechanism is, and in the research community, this is referred to as psi, P-S-I, psi phenomenon. I like that term because it's very neutral.
 
 [00:59:29] Art Bell:  
 Is it real?
