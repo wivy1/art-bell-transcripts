@@ -2456,7 +2456,7 @@ Yeah,
 You mean ocean wave power, right?
 
 [02:23:41] Caller 19:  
-Well, me, my friends in high school, we tried making saltwater power because saltwater is acidic, so we just got two dissimilar metals, and we got actually a little bit of energy from it.
+Well, me and my friends in high school, we tried making saltwater power because saltwater is acidic, so we just got two dissimilar metals, and we got actually a little bit of energy from it.
 
 [02:23:51] Art Bell:  
 You get a little bit. Oh, I see. From dissimilar metals, yes, you do get a little bit of energy from it.

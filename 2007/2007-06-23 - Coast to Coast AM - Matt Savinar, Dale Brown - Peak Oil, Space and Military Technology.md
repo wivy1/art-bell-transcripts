@@ -386,10 +386,10 @@ Are you?
 No, I wish I was.
 
 [00:38:01] Art Bell:  
-All right, all right, but nevertheless, you think there's a part of the world where things are not going to go to hell in a handbasket along with the rest of the world?
+All right, all right, but nevertheless, you think there's a part of the world where things are not going to go to hell in a handbasket along with the rest of the world, obviously?
 
 [00:38:11] Matt Savinar:  
-Obviously, no. I think there's parts of the world that will be akin to the seventh level of hell, and there are parts that might that have a shot of being akin to the first or second level of hell. And my hope, and it's really just that at this point, is hope that I can get myself situated in a part of the world that's going to be in the first or second level of hell, as compared to the seventh level of hell.
+No. I think there's parts of the world that will be akin to the seventh level of hell, and there are parts that might that have a shot of being akin to the first or second level of hell. And my hope, and it's really just that at this point, is hope that I can get myself situated in a part of the world that's going to be in the first or second level of hell, as compared to the seventh level of hell.
 
 [00:38:30] Art Bell:  
 And you don't want to tell us where that is.

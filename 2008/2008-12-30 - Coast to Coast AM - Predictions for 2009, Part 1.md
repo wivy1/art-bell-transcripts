@@ -2431,7 +2431,13 @@ So it just came to you?
 I just know it's going to be.
 
 [02:19:12] Art Bell:  
-Everybody will suddenly sort of get a peaceful look on their face and get tired of all this and war no more.
+Everybody will suddenly sort of get a peaceful look on their face and -
+
+[02:19:16] Caller 44:  
+Get tired of all this.
+
+[02:19:18] Art Bell:  
+And war no more.
 
 [02:19:20] Caller 44:  
 Well, I don't know for no more, but it will happen.

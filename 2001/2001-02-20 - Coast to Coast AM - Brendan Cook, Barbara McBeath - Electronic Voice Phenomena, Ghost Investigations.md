@@ -1655,10 +1655,10 @@ Yeah, this is something that's just come up. We've just recently been asked to. 
 Yes.
 
 [01:32:39] Brendan Cook:  
-And we came up with some really interesting stuff in this house. And what's interesting is we have a picture on the website from a house that's not even two blocks away from there, that somebody had, you know, photographed and sent to us.
+And we came up with some really interesting stuff in this house. And what's interesting is we have a picture on the website from a house that's not even two blocks away from there, that somebody had, you know, photographed and sent to us. So we don't know if it's something about that area or-
 
-[01:32:55] Art Bell:  
-So we don't know if it's something about that area or maybe the ground.
+[01:32:58] Art Bell:  
+Maybe the ground.
 
 [01:33:00] Brendan Cook:  
 Well, and see, we've thought because it's on a fault line, and maybe there's some geophysical energy taking place that's maybe helping the stuff manifest. Or, I mean, who knows?
