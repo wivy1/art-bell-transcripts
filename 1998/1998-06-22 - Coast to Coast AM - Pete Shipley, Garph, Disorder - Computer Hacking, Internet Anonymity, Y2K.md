@@ -158,7 +158,7 @@ Some sort of vortex, something that causes you know bad stuff to happen.
 Yeah, but what kind of vortex? Something in space and time? Something probably magnetic? Something? Something from the Earth itself?
 
 [00:18:17] Caller 3 (Hans):  
-Well, that that would that would pretty much cover all of those. I mean, you know, the Earth itself and the magnetic. You know, definitely it's kind of all inter interrelated.
+Well, that would pretty much cover all of those. I mean, you know, the Earth itself and the magnetic. You know, definitely it's kind of all inter interrelated.
 
 [00:18:26] Art Bell:  
 And maybe something that we don't even begin to understand right now.
@@ -647,7 +647,7 @@ Yes.
 So that's.
 
 [00:50:10] Art Bell:  
-Oh no! I know. I know. I get I get periodic Reports on the measurements of how far the ice has retreated, and it's nearly evenly retreating over the entire globe.
+Oh no! I know. I know. I get periodic Reports on the measurements of how far the ice has retreated, and it's nearly evenly retreating over the entire globe.
 
 [00:50:26] Caller 9 (Steve):  
 Something. One of the your Dr. Rice on Friday an interesting gentleman to have on. It's quite interesting when you were asking him some of the questions, especially with regard to the face on Mars. His voice seemed to he started to stutter and stammer quite a bit, and

@@ -876,7 +876,7 @@ That companies are going to write that or put it into any kind of printed docume
 Are they going to do it?
 
 [01:32:16] Gary North:  
-Do I- do I think they're thinking of it?
+Do I think they're thinking of it?
 
 [01:32:18] Art Bell:  
 Yeah.

@@ -1531,7 +1531,7 @@ I'm not either.
 I just don't know.
 
 [01:43:09] Art Bell:  
-I'm not either. It just. I've been deep, deep in meditative thought about this, and there was a hurricane here recently, Bonnie, and people really enjoined me, use this, try it, do another experiment. I said no. I said no. I. I don't understand the dynamics of what we're doing well enough yet to know that trying something like that wouldn't turn out poorly. For example, and I gave an example. Suppose we were able actually to move a hurricane out to sea when it should have come on land.
+I'm not either. It just. I've been deep, deep in meditative thought about this, and there was a hurricane here recently, Bonnie, and people really enjoined me, use this, try it, do another experiment. I said no. I said no. I don't understand the dynamics of what we're doing well enough yet to know that trying something like that wouldn't turn out poorly. For example, and I gave an example. Suppose we were able actually to move a hurricane out to sea when it should have come on land.
 
 [01:43:46] Ed Dames:  
 Well, I remember I was listening that night to you.
@@ -1576,7 +1576,7 @@ Were they safe?
 Yes. Yes.
 
 [01:44:59] Caller 9 (Paula):  
-But in the, in the Western- when the Western tradition of hermetics, we do what we call is a tarot divination, and we do a certain tarot spread, and we ask the question, what will be the outcome if I do such and such? And that way you determine, you know, from the divine above, tell you yes or no. If you don't do a tarot divination, it's considered black magic.
+But in the Western- when the Western tradition of hermetics, we do what we call is a tarot divination, and we do a certain tarot spread, and we ask the question, what will be the outcome if I do such and such? And that way you determine, you know, from the divine above, tell you yes or no. If you don't do a tarot divination, it's considered black magic.
 
 [01:45:25] Art Bell:  
 Okay, but how do you how are you sure that you know where the answer is coming from? Is it coming from a divine place or is it coming from your own mind? How do you know?

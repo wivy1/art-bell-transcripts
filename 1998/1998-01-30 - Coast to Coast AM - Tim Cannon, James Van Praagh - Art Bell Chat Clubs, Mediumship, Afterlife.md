@@ -941,7 +941,7 @@ Sure.
 I think, and I know I can. In fact, that's all there is to it. I can telepathically talk to my wild cat, and he will suddenly just melt down and let me pet him, and is suddenly very calm, and this is normally a wild animal. And so somebody here, Irene in Montana, writes, "Art, please ask James if we will again see pets who have died and to whom we have been very, very attached."
 
 [00:59:29] James Van Praagh:  
-Yes, I mean, again, again, there's a chapter in my book about animals, and I can't tell you. I mean, it's so incredible the love bonds that that are there between the living and their pets. I mean, it's just incredible this bond.
+Yes, I mean, again, again, there's a chapter in my book about animals, and I can't tell you. I mean, it's so incredible the love bonds that are there between the living and their pets. I mean, it's just incredible this bond.
 
 [00:59:44] Art Bell:  
 Very strong.

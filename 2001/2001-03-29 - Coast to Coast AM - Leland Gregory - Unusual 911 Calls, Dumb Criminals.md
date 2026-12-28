@@ -1307,7 +1307,7 @@ That would be good.
 Okay, so you need the paramedics to respond to the [inaudible]?
 
 [00:49:35] Unknown Speaker 20 (recording):  
-Provided they got two bucks to lend me until I can get to the bank and get my nine hundred and twenty.
+Provided they got two bucks to lend me until I can get to the bank and get my 920.
 
 [00:49:41] Unknown Speaker 19 (recording):  
 Oh, yeah. You know what? That's not going to happen.

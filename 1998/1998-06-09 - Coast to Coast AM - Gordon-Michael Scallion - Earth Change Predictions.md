@@ -733,7 +733,7 @@ The map is 5 feet by 4 feet.
 Five feet out, giant.
 
 [01:48:55] Gordon-Michael Scallion:  
-And so many people have said, you know, why can't you just put it on an eight and a half by eleven? Well, on the website, you know, you get an idea of what it is, and you can literally see the impact of what I'm talking about. But when you talk about the world, it's very difficult because people really want to know where they are relative to the map.
+And so many people have said, you know, why can't you just put it on an 8.5 by 11? Well, on the website, you know, you get an idea of what it is, and you can literally see the impact of what I'm talking about. But when you talk about the world, it's very difficult because people really want to know where they are relative to the map.
 
 [01:49:14] Art Bell:  
 Of course.

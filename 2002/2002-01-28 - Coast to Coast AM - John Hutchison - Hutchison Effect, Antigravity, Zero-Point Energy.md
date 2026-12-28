@@ -287,7 +287,7 @@ And with also a couple of workers, scientists that worked with me, we set this l
 Yeah, but my God, whatever you would throw at these things, I can understand little pieces of tin or foil or something jumping around with great electrostatic prodding, but not things taking off into the air like this, John.
 
 [00:12:00] John Hutchison:  
-Oh, I know. We up to fifteen hundred pounds.
+Oh, I know. We up to 1,500 pounds.
 
 [00:12:03] Art Bell:  
 Oh, really?
@@ -371,13 +371,13 @@ We just put out X band radar at oh maybe roughly ten to, as I recall, a hundred 
 Good Lord, you had a whole soup of things, electromagnetic and otherwise, going on in there.
 
 [00:16:06] John Hutchison:  
-Quite a bit. I had at least in equipment weight from that time period by the moving company, twenty-two tons of stuff. Well, that's-
+Quite a bit. I had at least in equipment weight from that time period by the moving company, 22 tons of stuff. Well, that's-
 
 [00:16:16] Art Bell:  
-Twenty-two tons?
+22 tons?
 
 [00:16:18] John Hutchison:  
-Twenty-two tons. I peaked up at that level. Had so many different other, also other experiments running too.
+22 tons. I peaked up at that level. Had so many different other, also other experiments running too.
 
 [00:16:26] Art Bell:  
 John, if I might ask, equipment of this magnitude would take some amount of financing to put together.
@@ -514,7 +514,7 @@ Three feet
 Three feet movement. I said, "Gee, this is dangerous because the wires are coming to my place." So I went outside and looked, and I didn't see any car tangled in any guy wires. And people are starting to come out and look around, and I thought, "Oh, it could be the equipment, could it?" So I slammed the main breakers down. Once it did that, it stopped.
 
 [00:23:02] Art Bell:  
-Yeah, John, you only sort of know what you're doing, huh? In other words, you know you've learned how to fine tune frequencies and produce effects, but you're not totally sure, are you? What what this is all about?
+Yeah, John, you only sort of know what you're doing, huh? In other words, you know you've learned how to fine tune frequencies and produce effects, but you're not totally sure, are you? What this is all about?
 
 [00:23:21] John Hutchison:  
 Many things I'm not sure. It's always an exploration, and that's what makes, you know, life so interesting, is this ongoing exploration. I haven't got all the answers.
@@ -1080,10 +1080,10 @@ Just floating there, sitting there, floating. And you could actually take a inst
 Ah, this is just so absolutely incredible. Yeah, I guess how many people just flat, even though they see it, you know, even though they see it, well, they just don't believe it.
 
 [00:51:43] John Hutchison:  
-I don't know. People get very excited with it. I had a defense contracts lawyer friend who was just in Vancouver for a short time, who kept talking to me, and I was trying to show him that the results were going on. But he said, "I said, well, let's just shut it off now, okay?" And he said, "This is the most exciting thing I ever seen. Here's a hundred dollars.
+I don't know. People get very excited with it. I had a defense contracts lawyer friend who was just in Vancouver for a short time, who kept talking to me, and I was trying to show him that the results were going on. But he said, "I said, well, let's just shut it off now, okay?" And he said, "This is the most exciting thing I ever seen. Here's $100.
 
 [00:52:05] Art Bell:  
-Here's a hundred dollars."
+Here's $100."
 
 [00:52:06] John Hutchison:  
 He wasn't even looking in the target zone. Yeah, that's how some people react. Others, you know, the scientific teams will be very careful, look for any kind of trickery, and seal the area off, and then run all the tests and videotape on every angle, and use videos and Super 8 film, as such as the Canadian government guys did. Doctor Ali Kune, head of the Scientific Technical Intelligence Agency.

@@ -2021,7 +2021,7 @@ That, and I've been just fascinated with the show tonight, and I've got a couple
 Yes.
 
 [02:32:47] Caller 11 (Charlie):  
-About the rotating fields on on the on the transmitters, if you was to cross south of the equator, would the rotating fields need to go clockwise instead of counterclockwise?
+About the rotating fields on the transmitters, if you was to cross south of the equator, would the rotating fields need to go clockwise instead of counterclockwise?
 
 [02:33:00] Caller 11 (Charlie):  
 I know it sounds a little stupid, but

@@ -166,7 +166,7 @@ Yep. Wow. Okay. Now I don't know what they're protesting, and I don't know what 
 right?
 
 [00:20:06] Art Bell:  
-And scientists, I just really don't know what they're going to do. They're going to stand at the gate, and maybe somebody at the base will fly something for them. That that could make their day certainly.
+And scientists, I just really don't know what they're going to do. They're going to stand at the gate, and maybe somebody at the base will fly something for them. That could make their day certainly.
 
 [00:20:21] Caller 2 (Jack):  
 They could pass over everybody and shoot them with a beam or something.
@@ -979,7 +979,7 @@ And just a quick comment, a bit of a humorous comment about South Park, if I may
 Yes.
 
 [00:48:58] Caller 12 (Darren):  
-Okay. Being from Winnipeg, I found I found the part about you know how each episode Kenny gets killed.
+Okay. Being from Winnipeg, I found the part about you know how each episode Kenny gets killed.
 
 [00:49:05] Art Bell:  
 Yes.

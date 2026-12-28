@@ -169,7 +169,7 @@ You know it was a wonderful, wonderful thing when the 700 Remington with a 3.9 s
 At 50 years old, Not that I want to bring us forward very long, just for a moment, though. But at 50 years old, knowing what you did, how often do you reflect, reflect, and do you feel guilt? Do you have remorse for all of that now?
 
 [00:13:01] Dannion Brinkley:  
-Jesus Christ! Yes, I have to have remorse. You know, my basic personality, all these near-death experiences just tend to tend to to bend it a little. You know, I still have the basic personality, but all right, you couldn't have done what I did. You can't go back and look at it, even without the near-death experiences, as I've matured. You can't go back and not, no matter what you've been through, and see some of the things you did. Because I was a God. Have mercy. I mean, I did some things, knowing when we get through what happened in the near-death experience, but I did some stuff that you know, it was horrible, but it didn't really matter or was not too bad because of my intent, you know what I was really doing it for. I protected, but you know, in the course of doing that, like anything that does with war or just base of aggressive testosterone or anger or frustration with loss of friends or companions, you did some pretty horrible stuff.
+Jesus Christ! Yes, I have to have remorse. You know, my basic personality, all these near-death experiences just tend to bend it a little. You know, I still have the basic personality, but all right, you couldn't have done what I did. You can't go back and look at it, even without the near-death experiences, as I've matured. You can't go back and not, no matter what you've been through, and see some of the things you did. Because I was a God. Have mercy. I mean, I did some things, knowing when we get through what happened in the near-death experience, but I did some stuff that you know, it was horrible, but it didn't really matter or was not too bad because of my intent, you know what I was really doing it for. I protected, but you know, in the course of doing that, like anything that does with war or just base of aggressive testosterone or anger or frustration with loss of friends or companions, you did some pretty horrible stuff.
 
 [00:13:55] Art Bell:  
 Yeah.
@@ -247,7 +247,7 @@ Well, I have maybe, you know, in the last six years, I've grown a little hair, b
 Mm.
 
 [00:17:26] Dannion Brinkley:  
-I have definitely through the course of the last 25 years had some fit severe pain inflicted on me. I mean, the last place we were when we saw each other was was the third near-death experience. So that's another story.
+I have definitely through the course of the last 25 years had some fit severe pain inflicted on me. I mean, the last place we were when we saw each other was the third near-death experience. So that's another story.
 
 [00:17:41] Art Bell:  
 That's another story. Let's say let's stay with this one for now. So
@@ -349,7 +349,7 @@ And doing a TV show.
 I know, dying. It's dying.
 
 [00:20:16] Dannion Brinkley:  
-Lost everything, and what I went through in the course of understanding what people go through in the in the nation in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, that wasn't a near-death experience. That was a death experience.
+Lost everything, and what I went through in the course of understanding what people go through in the nation in the notion of pain and suffering and that kind of stuff did not compare, and still has not compared to what happened to me in that 28 minutes. Those 28 minutes, the first time, which was my first, that wasn't a near-death experience. That was a death experience.
 
 [00:20:41] Art Bell:  
 Yeah, a death experience. Now, slow up for a second, Dan. There was a lady who had a tumor in her brain, and 60 minutes did a piece on it. It's the most amazing thing you ever saw. Actually, it was a bulging blood vessel, is what it was, and there was no way they could operate on her because to do so would have killed her.
@@ -747,7 +747,7 @@ And I'm a reality based art. You know, I'm not light. You know, this stuff is re
 All right.
 
 [00:43:39] Dannion Brinkley:  
-So I'm trying to get a grip on it, but as the moments passed, an awareness, and I would say, if after a few moments, I don't know time frame because the place that you're loading in, or and the world that's below you, the time space differential shifts and changes to a whole other dimension. What may have taken minutes from the perspective, or seconds from perspective, from the from the physical that that body, the place where I was could have been it could have been nanoseconds, or it could have been months, depending on what I looked at.
+So I'm trying to get a grip on it, but as the moments passed, an awareness, and I would say, if after a few moments, I don't know time frame because the place that you're loading in, or and the world that's below you, the time space differential shifts and changes to a whole other dimension. What may have taken minutes from the perspective, or seconds from perspective, from the physical that that body, the place where I was could have been it could have been nanoseconds, or it could have been months, depending on what I looked at.
 
 [00:44:17] Art Bell:  
 When you think, yeah, when you think back on that time, do you think it was months compared to the physical reality going on below you?
@@ -1434,7 +1434,7 @@ Dan.
 Can I ask you a question, Art?
 
 [01:32:45] Art Bell:  
-After I ask you one, if you if you had forgiven yourself, if you hadn't made what you called your mistake, what and you had forgiven yourself, what do you think would have happened?
+After I ask you one, if you had forgiven yourself, if you hadn't made what you called your mistake, what and you had forgiven yourself, what do you think would have happened?
 
 [01:32:54] Dannion Brinkley:  
 I could have probably stayed. I could have probably stayed over there.
@@ -1917,7 +1917,7 @@ New York City Council delaying consideration of a bill that calls for the closin
 A State Department phone call came April 11th, and it led to the postponement of today's hearing on a bill to call for shutting down the PLO office on 65th Street. Council Speaker Gifford Miller says he did not bow to pressure from the Bush administration.
 
 [01:58:17] Gifford Miller:  
-I don't think it's a cave to to to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the conflict in Israel.
+I don't think it's a cave to respond to a request by the State Department that we help the Secretary Powell try to bring a resolution to the conflict in Israel.
 
 [01:58:31] Glenn Schuck:  
 Mayor Bloomberg has gone on record saying he would not support closing the mission. Glenn Schuck at City Hall in New York.
@@ -3225,7 +3225,7 @@ But this is who I am. But in my spiritual mission,
 That's what he meant.
 
 [03:16:49] Dannion Brinkley:  
-I couldn't really ask. I mean, you always need money, but you always need expertise and people to volunteer. But I am so close, and you know, like, I am so close. If I just stay out of my way and really put put out an effort with compassion, compassionate action is designed to take the centers into the VA and to create a study that I can take World War II veterans. They can go through this program. I believe that I can take a World War Two veteran and been in a German or Japanese prison camp and create a double-blind study and let a certain percentage go through the program and a certain percentage not go through the program. And I believe because this this this center, the center program will leave 17 to 22% faster. People who go through it will leave this world. A veteran would be able to let go because of what happens in the course of this program.
+I couldn't really ask. I mean, you always need money, but you always need expertise and people to volunteer. But I am so close, and you know, like, I am so close. If I just stay out of my way and really put put out an effort with compassion, compassionate action is designed to take the centers into the VA and to create a study that I can take World War II veterans. They can go through this program. I believe that I can take a World War Two veteran and been in a German or Japanese prison camp and create a double-blind study and let a certain percentage go through the program and a certain percentage not go through the program. And I believe because this center, the center program will leave 17 to 22% faster. People who go through it will leave this world. A veteran would be able to let go because of what happens in the course of this program.
 
 [03:17:47] Art Bell:  
 Yeah, if you can prove that, Dan, the funding would come. So, so that that double-blind test would be a good idea. Listen, I've got another question for you.
@@ -3858,7 +3858,7 @@ Oh really?
 Declawed gerbil. Declawed gerbil. There's no such thing.
 
 [03:53:18] Caller 27 (recording):  
-Oh yeah, we. It's a it's a rigorous process to get in.
+Oh yeah, we. It's a rigorous process to get in.
 
 [03:53:22] Art Bell (recording):  
 Yeah, I'm sure it is, and I'm sure a lot of your members end up in the hospital too. Goodbye. You're out of here. Mystical Order of the Declawed Gerbil, my butt. That I should have said.

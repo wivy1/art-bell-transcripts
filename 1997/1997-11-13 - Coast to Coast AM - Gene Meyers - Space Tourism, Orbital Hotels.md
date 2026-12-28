@@ -320,7 +320,7 @@ No, no, no, no.
 Most of the cruise lines are using Filipinos and Indonesians, and they're very- that's the whole cost down. And they're very efficient. I might add, they're very, very nice.
 
 [00:47:50] Gene Meyers:  
-Well, I kind of saw this as being an exclusively American project from beginning to end, and I you know bringing up passengers from other countries would certainly be practical, but I've spoken with a lot of high school kids around the country about this idea, and I've explained to them that that these stations would need you wouldn't have to be a rocket scientist to work up there. They would need gardeners, they would need chefs,
+Well, I kind of saw this as being an exclusively American project from beginning to end, and I you know bringing up passengers from other countries would certainly be practical, but I've spoken with a lot of high school kids around the country about this idea, and I've explained to them that these stations would need you wouldn't have to be a rocket scientist to work up there. They would need gardeners, they would need chefs,
 
 [00:48:16] Art Bell:  
 Sure,
@@ -839,7 +839,7 @@ So you'd in effect be leaving half of the shuttle system, the external tank, in 
 So you would have astounding space when you were done. You would if you were to count all the circle plus the spokes of this luxury cruise space station, how much square footage would you end up with?
 
 [01:33:57] Gene Meyers:  
-Well, the basic design here that that we looked at is a dozen in the ring, two more through the center, acting like a sort of an axle through a wheel. That's that would be the zero g section, and then we also wanted to have six more tanks that were floating free around the edges of the station, so that people could go out there and be in complete isolation. For these would be maybe a quarter of a mile away from the tank proper, and you would have these little almost van like you know shuttles that would carry people out there for a day or two, and then come back. So that whole complex of, and of course these free floating ones would have their own very small engines on them to make sure they didn't drift too far away. That whole complex of 20 ETs would have about 1.5 million cubic feet of interior space.
+Well, the basic design here that we looked at is a dozen in the ring, two more through the center, acting like a sort of an axle through a wheel. That's that would be the zero g section, and then we also wanted to have six more tanks that were floating free around the edges of the station, so that people could go out there and be in complete isolation. For these would be maybe a quarter of a mile away from the tank proper, and you would have these little almost van like you know shuttles that would carry people out there for a day or two, and then come back. So that whole complex of, and of course these free floating ones would have their own very small engines on them to make sure they didn't drift too far away. That whole complex of 20 ETs would have about 1.5 million cubic feet of interior space.
 
 [01:34:49] Art Bell:  
 Oh my God!
@@ -1541,7 +1541,7 @@ Hi.
 First of all, I got a conceptual idea that maybe I'd get Gene's take on it for the space station. In your opinion, Gene, why would it or wouldn't it be possible to design an inflatable space station specifically designed to absorb energy of, let's say, micro meteors and docking mishaps, not unlike the bulletproof vest that, for the most part, would essentially eliminate the weight load of earthbound takeoffs and delivery into orbital placency. And then I got another question.
 
 [02:37:07] Gene Meyers:  
-Well, there's been a number of studies done on inflatable stations. I think one problem that they're one one area that they're concerned with is the radiation protection you could get in any kind of an you know through any kind of an inflatable wall. It wouldn't have the mass that that a heavy external tank would have as far as. Well, if you didn't give it the mass, it wouldn't have it. Right, right, but you know that wouldn't be enough to slow down some of the you know the solar radiation that that is there in orbit.
+Well, there's been a number of studies done on inflatable stations. I think one problem that they're one one area that they're concerned with is the radiation protection you could get in any kind of an you know through any kind of an inflatable wall. It wouldn't have the mass that a heavy external tank would have as far as. Well, if you didn't give it the mass, it wouldn't have it. Right, right, but you know that wouldn't be enough to slow down some of the you know the solar radiation that that is there in orbit.
 
 [02:37:37] Art Bell:  
 Yeah, that's a very important point. You've got to be protected.
@@ -1982,7 +1982,7 @@ No question about hurting your joints, back problems. You know, there's a whole 
 Really, really.
 
 [03:14:14] Gene Meyers:  
-So you know, people with heart problems would certainly enjoy a stay up there. But also, quite a bit of heart surgery could be done in orbit. And you know, you'd have this period of low gravity where the heart could heal much faster than anything that would happen down here. In fact, David Adair pointed out that some of the astronauts on Skylab that were that had some serious scrapes on their arms were stunned to see that the skin healed in three or four days instead of the you know the three or four weeks that it would take down here, and no scar tissue formed. So there's some real stunning things that you know besides just the tourism aspects that that are possible up there.
+So you know, people with heart problems would certainly enjoy a stay up there. But also, quite a bit of heart surgery could be done in orbit. And you know, you'd have this period of low gravity where the heart could heal much faster than anything that would happen down here. In fact, David Adair pointed out that some of the astronauts on Skylab that were that had some serious scrapes on their arms were stunned to see that the skin healed in three or four days instead of the you know the three or four weeks that it would take down here, and no scar tissue formed. So there's some real stunning things that you know besides just the tourism aspects that are possible up there.
 
 [03:14:58] Art Bell:  
 All right, east of the Rockies, you're on the air with Gene Meyers. Good morning.
@@ -2168,7 +2168,7 @@ And my question is, he said that this thing will be the brightest thing in the s
 All right, that there is a reasonable question. How about an EPA impact study?
 
 [03:22:11] Gene Meyers:  
-Well, I don't think you'd have the problems from reflected starlight. They would be brighter than Venus. They certainly would not be as bright as the moon, and you'd have to get a very large number of them up there before you had any you know any actual problem. But one of the one of things would that's been suggested is that that the workers aboard a station like this could build these very large reflectors that would be put up in orbit, several miles across, and those could intentionally be aimed down on commercial forests in the nighttime, for instance, to allow the trees to mature four to five times faster than they normally do.
+Well, I don't think you'd have the problems from reflected starlight. They would be brighter than Venus. They certainly would not be as bright as the moon, and you'd have to get a very large number of them up there before you had any you know any actual problem. But one of the one of things would that's been suggested is that the workers aboard a station like this could build these very large reflectors that would be put up in orbit, several miles across, and those could intentionally be aimed down on commercial forests in the nighttime, for instance, to allow the trees to mature four to five times faster than they normally do.
 
 [03:22:51] Art Bell:  
 Wow!

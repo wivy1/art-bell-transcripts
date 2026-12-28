@@ -2420,7 +2420,7 @@ Yeah, wives are usually smarter.
 Yeah, this is the truth. Every time I talk to somebody about it, they say I'm crazy or something, you know. And me and my wife are the only ones that have seen this. And at that time,
 
 [03:20:20] Art Bell:  
-Is your is your wife with you?
+Is your wife with you?
 
 [03:20:22] Caller 26 (Pete):  
 No, we're separated now.
@@ -2543,7 +2543,7 @@ That's great. Well, maybe if I can get a copy of it, I'll send it to you because
 This song, right?
 
 [03:23:10] Caller 27 (Jessie):  
-Yeah, yeah, that song. And they did it. They just they just did a whole. They added a whole other level to it when they remixed it, and it was it was great.
+Yeah, yeah, that song. And they did it. They just did a whole. They added a whole other level to it when they remixed it, and it was great.
 
 [03:23:18] Art Bell:  
 I'd love to hear it. What's the name of the group again, please?
@@ -2720,7 +2720,7 @@ Has it occurred to you, or even crossed your mind, that yeah, maybe there is an 
 Well, I buy a bunch of stuff from the government. I buy all kinds of stuff.
 
 [03:26:59] Art Bell:  
-Yeah, I think I've got that. But I-I ask again, sir, has it occurred to you that what you're doing might be dangerous?
+Yeah, I think I've got that. But I ask again, sir, has it occurred to you that what you're doing might be dangerous?
 
 [03:27:07] Caller 28:  
 Well, what? Why would it be dangerous?

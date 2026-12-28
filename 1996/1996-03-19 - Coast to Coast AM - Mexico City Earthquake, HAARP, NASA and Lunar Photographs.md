@@ -1497,7 +1497,7 @@ Now that's not a bad name. I'll put that one down. Quark.
 Simply because it's a shooting particle.
 
 [01:38:24] Art Bell:  
-Shooting particle. Yeah, I, I, I'm afraid of what's going to happen when this cat. Now, see, this cat's going to be laid low for a little while because it has been modified. Ah. So when it gets home, it's not going to be feeling at the top of its game. But after it begins to regain its health, its wildness is no doubt going to come out, and how it's going to interact with these two very domesticated, fighting fur balls that I've got now, we'll see.
+Shooting particle. Yeah, I'm afraid of what's going to happen when this cat. Now, see, this cat's going to be laid low for a little while because it has been modified. Ah. So when it gets home, it's not going to be feeling at the top of its game. But after it begins to regain its health, its wildness is no doubt going to come out, and how it's going to interact with these two very domesticated, fighting fur balls that I've got now, we'll see.
 
 [01:38:53] Caller 24:  
 Well, mine were feral and quickly domesticated, but they're very smart.

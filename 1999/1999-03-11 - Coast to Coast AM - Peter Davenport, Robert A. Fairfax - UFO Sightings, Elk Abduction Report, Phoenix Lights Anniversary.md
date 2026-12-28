@@ -2996,7 +2996,7 @@ Yes, sir.
 And you were talking about a number of different things that I have a comment on. You're talking about taking it with you.
 
 [03:03:58] Art Bell:  
-Yeah, I don't know how I got off on that, but I. I guess I'm tired of people saying you can't. So.
+Yeah, I don't know how I got off on that, but I guess I'm tired of people saying you can't. So.
 
 [03:04:04] Caller 23 (David):  
 Well, I'm the shaman in San Diego that has written you a couple of faxes.

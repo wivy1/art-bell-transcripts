@@ -642,7 +642,7 @@ Yes, sir. I would like to share some information with you, if I could.
 Go ahead.
 
 [01:08:47] Caller 3:  
-I've been listening to your program for a few weeks now. I am a Hasidic Jew, and your guest mentioned ancient Hebrew. I studied ancient Hebrew in Jerusalem for six and a half years, and I've been studying ever since 1978. the Hasidic community has been informed by its spiritual leader, the Lubavitcher Rebbe, that the arrival of the biblically promised Messiah is imminent. He mentions this concept of quickening. Everyone is aware that there is the old expression of paradigm change going on. The Persian Gulf War was referred to in the Book of Prophets. The impact on planet Jupiter by the comet is referred to in the Kabbalah, which is the book of Jewish mysticism. And what is happening is that we are actually going into a transformation of beating swords into plowshares, and everyone is upgrading their spirituality. And this planet is going to become infused with an awareness of godliness.
+I've been listening to your program for a few weeks now. I am a Hasidic Jew, and your guest mentioned ancient Hebrew. I studied ancient Hebrew in Jerusalem for 6.5 years, and I've been studying ever since 1978. the Hasidic community has been informed by its spiritual leader, the Lubavitcher Rebbe, that the arrival of the biblically promised Messiah is imminent. He mentions this concept of quickening. Everyone is aware that there is the old expression of paradigm change going on. The Persian Gulf War was referred to in the Book of Prophets. The impact on planet Jupiter by the comet is referred to in the Kabbalah, which is the book of Jewish mysticism. And what is happening is that we are actually going into a transformation of beating swords into plowshares, and everyone is upgrading their spirituality. And this planet is going to become infused with an awareness of godliness.
 
 [01:09:46] Art Bell:  
 All right. Robert, that would be a different perspective, but again, it sounds like the same thing.
@@ -1249,7 +1249,7 @@ They're coming from the lower levels of existence, things that we have evolved b
 All right.
 
 [01:44:40] Robert Ghost Wolf:  
-It's the mergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was Time Magazine about they they they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
+It's the mergence of all things that's causing these things to reappear. I mean, I was just reading in the plane. I think it was Time Magazine about they have discovered living giant sloths in the Brazilian jungle. I mean, so these are not phenomenon anymore.
 
 [01:44:58] Art Bell:  
 All right, these lower levels or the higher ones, for that matter, are they as we understand them three-dimensional worlds?

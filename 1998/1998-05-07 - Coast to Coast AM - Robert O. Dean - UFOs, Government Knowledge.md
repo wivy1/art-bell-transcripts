@@ -314,7 +314,7 @@ Oh. Okay.
 So. So.
 
 [00:33:13] Caller 3 (Tim):  
-I. I read over him. That was the only one that really kind of concerned me. You know. So, I really appreciate it, Art. That's all I really wanted to know.
+I read over him. That was the only one that really kind of concerned me. You know. So, I really appreciate it, Art. That's all I really wanted to know.
 
 [00:33:20] Art Bell:  
 All right. Thank you very much. Now, I don't worry about all the stuff that is written. You know, if you're worried about that, you'd spend all your time worrying about it. It is done generally by small minds who have much too much time on their hands and generally are not employed legitimately. On the international line, you're on the air. Hello.
@@ -845,7 +845,7 @@ Listen, my friend, I have no doubt. I hope you will be on the air at least 10 ye
 Well, it may be you doing a tribute to me someday. So just bear that in mind.
 
 [00:55:23] Robert O. Dean:  
-And as I jokingly told you the last time, I- I plan to go home one day, but I hadn't been planning to get up a load to go tonight.
+And as I jokingly told you the last time, I plan to go home one day, but I hadn't been planning to get up a load to go tonight.
 
 [00:55:29] Art Bell:  
 I hear you. So
@@ -1415,7 +1415,7 @@ Art, they've been demonstrating deep interest in our nuclear capability at least
 I'm well aware of it.
 
 [01:30:52] Robert O. Dean:  
-And that that really shook things up.
+And that really shook things up.
 
 [01:30:54] Art Bell:  
 They actually shut all
@@ -1859,7 +1859,7 @@ And
 That's right. That's long before we had the movie, long before we had revelations about Operation Stargate in the military.
 
 [02:07:56] Robert O. Dean:  
-That's true. And I sat up like a you know like a bolt, and I thought, My God, in the fullness of time, the Stargate will open, and the children of the light will return home. So I started Stargate with that in mind. That that sounded very beautiful to me, and the motif and the logo and all is based upon that.
+That's true. And I sat up like a you know like a bolt, and I thought, My God, in the fullness of time, the Stargate will open, and the children of the light will return home. So I started Stargate with that in mind. That sounded very beautiful to me, and the motif and the logo and all is based upon that.
 
 [02:08:17] Art Bell:  
 All right, here's the fax. "Art, I believe I may shine some light on the reason that there is interest in our nuclear missile sites. I once read a book called the Neo-Tech Discovery. The book explained that any civilization whose technological ability reaches the point where they can traverse space time and or interdimensional travel will reach and go beyond something called a nuclear threshold. When any civilization reaches that threshold, they will either overcome it or destroy themselves. Perhaps they are testing us to see if we are capable of overcoming that threshold." That's from Mack in Jackson, Mississippi. That's pretty much what you said, isn't it?

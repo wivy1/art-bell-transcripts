@@ -1592,7 +1592,7 @@ Keeps her spirits high.
 All right. Well, listen on the radio. So that's a that's the result of a creative mind, eh?
 
 [02:39:45] Pat Fregia:  
-Yes, and her spirits are high. It keeps her light. It keeps her dancing through life with a positive attitude, and it's what her subconscious mind has done to bring her up to keep her lifted. Just a little bit of creativity like that gives her the message of keep light, gold. The gold is is a is a good color, very good color.
+Yes, and her spirits are high. It keeps her light. It keeps her dancing through life with a positive attitude, and it's what her subconscious mind has done to bring her up to keep her lifted. Just a little bit of creativity like that gives her the message of keep light, gold. The gold is a good color, very good color.
 
 [02:40:09] Art Bell:  
 Oh, that's good. East of the Rockies, you're on the air with the Dream Team. Good evening.

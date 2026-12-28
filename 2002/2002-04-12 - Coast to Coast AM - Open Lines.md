@@ -989,7 +989,7 @@ The cat. What's that? And nothing. I said, "What, really?"
 I'm picturing this one cat started a fight among the other three.
 
 [00:54:35] Caller 9 (Chuck):  
-Yeah, it's like he came in and just kind of stirred the pot up a little bit. So the cats were going crazy, and Chris, well, we call him Stav, but he ran in the other room, grabbed a blanket and came out, and we tried to separate the cats. Well, while we're trying to separate the cats, the orange one-he was like a little baby-he took off, and we're trying to separate the old. Now, at this point, this cat was probably about 13 years old. I mean, it was this old thing; it would lick itself and forget to pull its tongue, and it was-it was a mess. And it was sitting there. We were trying to separate them, and it was the big gray tabby. And this cat-we're trying to separate them, and the-
+Yeah, it's like he came in and just kind of stirred the pot up a little bit. So the cats were going crazy, and Chris, well, we call him Stav, but he ran in the other room, grabbed a blanket and came out, and we tried to separate the cats. Well, while we're trying to separate the cats, the orange one-he was like a little baby-he took off, and we're trying to separate the old. Now, at this point, this cat was probably about 13 years old. I mean, it was this old thing; it would lick itself and forget to pull its tongue, and it was a mess. And it was sitting there. We were trying to separate them, and it was the big gray tabby. And this cat-we're trying to separate them, and the-
 
 [00:55:11] Art Bell:  
 You mean like in a bar fight?
@@ -1313,7 +1313,7 @@ Yes. My former rank was full colonel.
 In what?
 
 [01:08:12] Caller 12:  
-At Roswell, at Area 51. You for eleven and a half years.
+At Roswell, at Area 51. You for 11.5 years.
 
 [01:08:17] Art Bell:  
 You worked at Area 51 underground, over the hill from me, or

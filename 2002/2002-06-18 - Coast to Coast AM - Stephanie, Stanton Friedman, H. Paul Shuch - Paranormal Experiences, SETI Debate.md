@@ -553,7 +553,7 @@ Oh wait, wait, wait, slow down. Let me first ask you: 21 years ago, you say your
 Twenty-four years.
 
 [00:28:32] Art Bell:  
-Twenty-four years. I'm sorry. In what manner? What was the manner of his death?
+24 years. I'm sorry. In what manner? What was the manner of his death?
 
 [00:28:35] Caller 3:  
 He had a boating accident on Sanibel Island, the Gulf of Mexico.
@@ -1658,7 +1658,7 @@ Well, no,
 And we also, but we also found out, and here's the key thing, that those calculations were actually somewhat off. There are no residuals, as they say, differences between observation and measurement. The calculations weren't up to snuff, and we can do a much better job today. So, I am not at all convinced that there's a planet out there, and certainly not one that's going to bother us next year or the year after or anytime.
 
 [01:49:36] Art Bell:  
-All right. Let me quickly read from abcnews dot com. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. This comes from two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long period comets that originate from an icy cloud of debris far, far beyond Pluto. "We were driven to this by rejecting everything else we could think of," according to the University of Louisiana physicist Daniel Whitmire.
+All right. Let me quickly read from abcnews dot com. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit 3 trillion miles away. This comes from two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long period comets that originate from an icy cloud of debris far, far beyond Pluto. "We were driven to this by rejecting everything else we could think of," according to the University of Louisiana physicist Daniel Whitmire.
 
 [01:50:19] H. Paul Shuch:  
 Well, that's interesting, Art, because that's consistent with the Nemesis theory that's been articulated for the last 25 years or so by Muller at the University of California at Berkeley.
@@ -2051,7 +2051,7 @@ Okay, Stan, you probably let me reset everything once again. Hold on, let's see 
 Yeah, I'm here.
 
 [02:15:02] Art Bell:  
-Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they they they stopped ICBMs here. They actually put Russians in launch condition, and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
+Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they stopped ICBMs here. They actually put Russians in launch condition, and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean.
 
 [02:15:45] Stanton Friedman:  
 I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so
@@ -2123,7 +2123,7 @@ Well, I, I...
 Even, or even the son of a bush.
 
 [02:20:53] Art Bell:  
-Well, I, I... I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it would have been any other president or will be any other president. That's what I'm asking. Do you believe that that that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
+Well, I, I... I didn't say they did, but George Bush may feel that way about it. In other words, whoever's running the biggest organization in the country is the one that's probably going to end up running things if everything unites. And so I'm not really. It could be any American president. I mean, America right now is the last standing superpower. So whether it's President Bush or it would have been any other president or will be any other president. That's what I'm asking. Do you believe that something could be staged for that express purpose for fattening the contractors for building space weapons for uniting the world, whatever?
 
 [02:21:37] H. Paul Shuch:  
 Well, it wouldn't be the first time that opportunists have taken advantage of an outside event to line their own pockets. And I think Steven Greer is right to the extent that we have the capacity for staging whatever event we wish. Now, whether he has inside information or not is another matter altogether. I think again, it falls into the area of interesting speculation.
@@ -2258,7 +2258,7 @@ Well, I'll see what I can do. Remember, Betty's in her eighties now.
 I'm well aware.
 
 [02:34:10] Stanton Friedman:  
-Yeah, not in great health. I know. But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct. I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was twenty-five to thirty-five times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
+Yeah, not in great health. I know. But I was the first to publish about the star map work that leads us back to Zeta Reticuli, and I want to correct. I made a a boo boo earlier. I said that from a planet around one of the two Zeta One or Zeta Two Reticuli, looking at the other, I said it was 25 to 35 times brighter than Sirius. What I meant was 25 to 30 times what I should have said, brighter than Venus, and 350 times as bright as Sirius.
 
 [02:34:37] Art Bell:  
 All right. Well, let's ask Dr. Shuch. Doctor, Zeta Reticuli really does seem like a fertile ground, and since you're separate from the SETI Institute and you have your fellow ham operators and members of the SETI League who are down under, why not send out a message that we want that looked at, and could they please point that direction and do some real careful listening?

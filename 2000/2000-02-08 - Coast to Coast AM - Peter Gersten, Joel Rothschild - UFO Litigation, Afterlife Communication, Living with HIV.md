@@ -627,7 +627,7 @@ And that's let me tell you, that's not the only type event that happened.
 No, no, we'll get to the others. But my answer to your question is no. A lot of things I can imagine could have happened, but to direct you next door to a trash can to get a note for a suicide for a body you were holding, no, not coincidence, definitely not. Might I ask why he decided to go early? Did he explain that in the note?
 
 [01:05:24] Joel Rothschild:  
-Well, he did. He he had he had lost a job. He had lost another friend of ours had just passed away, and he was tremendously fearful of losing me, and and I was very sick at the time, and got you. And he was depressed.
+Well, he did. He had lost a job. He had lost another friend of ours had just passed away, and he was tremendously fearful of losing me, and and I was very sick at the time, and got you. And he was depressed.
 
 [01:05:40] Art Bell:  
 Yeah.
@@ -821,7 +821,7 @@ That contact that night gave me the hope and the courage to go on living, and to
 Well, and taken with all the rest of it, too. Why are you? Why? How are you still alive today?
 
 [01:15:29] Joel Rothschild:  
-Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and I think a lot of it is miraculous.
+Great question. Very, very, very good question. I'll tell you, I don't believe art. Did any disease in the history of mankind has ever been a hundred percent fatal? I mean, there have been people that have come out of the Ebola comas and lived, and I think that part of surviving, and part of my surviving, is is achieving a state of forgiveness, being able to let go of things, reduce stress, strong inner will to live. I believe that this book is my purpose. I think I'm here to serve people with this book, and I think a lot of it is miraculous.
 
 [01:16:05] Art Bell:  
 Well, at some point, yeah, but that changed. In other words, at the point when you went down to Mexico and got the stuff for suicide with your friends, you obviously had a different mental state. Right.
@@ -1066,7 +1066,7 @@ Well, I think we all suffer. I think everybody, every human being suffers. I don
 There's meaning in the suffering.
 
 [01:34:12] Joel Rothschild:  
-Meaning and purpose. Purpose in the suffering. In every moment of life, and I don't think we're going to know it. I don't think we're going to know it from this plane of existence. I think we're grappling to know that there's something after this, and I think I think I think my book offers good documentation.
+Meaning and purpose. Purpose in the suffering. In every moment of life, and I don't think we're going to know it. I don't think we're going to know it from this plane of existence. I think we're grappling to know that there's something after this, and I think my book offers good documentation.
 
 [01:34:32] Art Bell:  
 You know, that's not the message I would have expected from him. I mean, he took his own life. So, the message I would have expected, or I would have expected, let's put it this way, your mind to generate, would have been one that justified his death. But that statement doesn't necessarily justify his death at all. To suggest that every moment of life, good, bad, or ugly, is precious and important.
@@ -1600,13 +1600,13 @@ Okay, I'm sorry. This is Chris in Seminole, Florida.
 Okay, Seminole, Florida. All right, go ahead, Chris.
 
 [02:09:15] Caller 6 (Chris):  
-Well, first, you're very fortunate. Just crossed my mind to say to to have seen to seen your lover's light after you've died or after he's died. In any case, I want to preface what I wanted to say here with you know that we need to understand the mechanics of of how of how creation works. I know you said there's some things that it's not important to know. Well, sometimes it is, but not maybe just not right now. I wanted to remark about my brother who committed suicide about 10 years ago.
+Well, first, you're very fortunate. Just crossed my mind to say to to have seen to seen your lover's light after you've died or after he's died. In any case, I want to preface what I wanted to say here with you know that we need to understand the mechanics of how creation works. I know you said there's some things that it's not important to know. Well, sometimes it is, but not maybe just not right now. I wanted to remark about my brother who committed suicide about 10 years ago.
 
 [02:09:45] Art Bell:  
 Yes.
 
 [02:09:45] Caller 6 (Chris):  
-And apparently he felt obligated to signal back. My mother and I, especially, and other members of my family saw lights, a sequence of lights of different colors going through different periods of time. And because the dead apparently can see into the future, we found that Bardo Thodol later on, and it says the the Tibetan Book of the Dead that Joel mentioned that he read earlier. And by the way, that means after death hearing, which you know implies the need to listen after you're dead to you know to progress spiritually. But in any case, we found that these the sequence of lights that we saw matched exactly the phases in the Tibetan Book of the Dead. And the Tibetan Book of the Dead also says that I believe this to be true. That during the first seven days or days, not literal days, but the days after death, that we go through meeting relatives and having a good time is basically having what we want, being able to create what we want, and then we go through. It transits into a period of seven days of meeting our conscience, which are in the form of wrathful and terrifying deities. They call them or demons or whatever. And it's important. The Tibetan Book of the Dead says, and I feel this to be true, to tell the dead to bless these and to recognize that they're reflections of our own soul as as soon as possible after death, and that's the whole purpose of the book is is to coach the dead into into into the light, so to speak. And you know, I just wanted to make the point, and Joel can respond to this that you know, find communicate telepathically with your dead. But I'm just I just don't think it's good to ask for the deceased to expend any extra energy, you know, for any any special any special things. And you know, what
+And apparently he felt obligated to signal back. My mother and I, especially, and other members of my family saw lights, a sequence of lights of different colors going through different periods of time. And because the dead apparently can see into the future, we found that Bardo Thodol later on, and it says the the Tibetan Book of the Dead that Joel mentioned that he read earlier. And by the way, that means after death hearing, which you know implies the need to listen after you're dead to you know to progress spiritually. But in any case, we found that these the sequence of lights that we saw matched exactly the phases in the Tibetan Book of the Dead. And the Tibetan Book of the Dead also says that I believe this to be true. That during the first seven days or days, not literal days, but the days after death, that we go through meeting relatives and having a good time is basically having what we want, being able to create what we want, and then we go through. It transits into a period of seven days of meeting our conscience, which are in the form of wrathful and terrifying deities. They call them or demons or whatever. And it's important. The Tibetan Book of the Dead says, and I feel this to be true, to tell the dead to bless these and to recognize that they're reflections of our own soul as as soon as possible after death, and that's the whole purpose of the book is is to coach the dead into into into the light, so to speak. And you know, I just wanted to make the point, and Joel can respond to this that you know, find communicate telepathically with your dead. But I'm just I just don't think it's good to ask for the deceased to expend any extra energy, you know, for any special things. And you know, what
 
 [02:11:47] Art Bell:  
 About what about making a pact though prior to death?
@@ -2051,7 +2051,7 @@ Yeah.
 From day one. So, did you birth this book with trepidation? Did you? Were you wondering how it would be received?
 
 [02:40:51] Joel Rothschild:  
-Wow! Can you imagine, Art? Do you know what it's like to tell the whole world you have AIDS? It's got to be, you know, if you can imagine how scary it is. I mean, and then to then to talk about these things. Yeah, I mean, tremendous trepidation.
+Wow! Can you imagine, Art? Do you know what it's like to tell the whole world you have AIDS? It's got to be, you know, if you can imagine how scary it is. I mean, and then to talk about these things. Yeah, I mean, tremendous trepidation.
 
 [02:41:07] Art Bell:  
 Is that something you kept secret for years and years? And
@@ -3065,7 +3065,7 @@ We all had reflective vest, and you know, twelve oh one, twelve oh two. Okay, ev
 Boy, talk about lucky.
 
 [03:21:09] Caller 29:  
-Oh come on, fess up. It was all-it was all just a big scam by the computer people and the people trying to sell food and survivalist stuff.
+Oh come on, fess up. It was all just a big scam by the computer people and the people trying to sell food and survivalist stuff.
 
 [03:21:19] Art Bell:  
 Well, you know that's one point of view. Another is that worldwide there was $250 billion spent on Y2K. Did you know that? That's that's with a B billion dollars. 250 billion.
@@ -3086,7 +3086,7 @@ Really?
 I just I don't know. I'm I think it was more made of it than was actually you know than it was made a mountain out of a molehill kind of. Because I mean the people that made the computers and stuff they knew about it long before it happened and surely has apparently worked out.
 
 [03:21:55] Art Bell:  
-Well, you know I mean even the even the greatest experts we had senators and people who had run committees on the thing they had no idea what was going to happen and said so.
+Well, you know I mean even the greatest experts we had senators and people who had run committees on the thing they had no idea what was going to happen and said so.
 
 [03:22:05] Caller 29:  
 Well, that you know politicians I mean you know they say one thing out of one side and the other out the other side. And I mean, you know how politicians are lying. You know how you can tell, right?

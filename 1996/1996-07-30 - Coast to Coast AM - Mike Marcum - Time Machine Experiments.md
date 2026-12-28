@@ -701,7 +701,7 @@ Basically, this. Now it's right.
 Will it be an electrical? In other words, do you move the field by alternately?
 
 [00:24:54] Mike Marcum:  
-Basically, it's kind of like you know, like the distributor cap in a in a car. Yeah. Yeah.
+Basically, it's kind of like you know, like the distributor cap in a car. Yeah. Yeah.
 
 [00:25:00] Art Bell:  
 Okay.
@@ -776,7 +776,7 @@ Basically, heck, I've had last time you showed. I had, well, I've had some help,
 How big a transformer do you have?
 
 [00:26:26] Mike Marcum:  
-Oh, it's well, they're quite large, but I got several of them because basically the total voltage I'm getting out of is three million. So.
+Oh, it's well, they're quite large, but I got several of them because basically the total voltage I'm getting out of is 3 million. So.
 
 [00:26:34] Art Bell:  
 Oh, Michael.
@@ -785,13 +785,13 @@ Oh, Michael.
 Yeah.
 
 [00:26:36] Art Bell:  
-Three million volts.
+3 million volts.
 
 [00:26:38] Mike Marcum:  
 Yeah, that's the basically that's all the generator runs entirely the entirely that transformers.
 
 [00:26:46] Art Bell:  
-Three million volts, and then you've got the
+3 million volts, and then you've got the
 
 [00:26:49] Mike Marcum:  
 Yeah, because I got the I got six meter one change four forty to five hundred thousand, but the current's like really tiny. That's.
@@ -863,7 +863,7 @@ Okay.
 One, basically, one of the electrodes is just like a straight piece, like a rod down the middle, and the other one is like a like a basically a screen mesh with a that's in a tube and it's around that with basically the electromagnets around that.
 
 [00:29:10] Art Bell:  
-Uh huh. And then you're going to apply three million volts to that.
+Uh huh. And then you're going to apply 3 million volts to that.
 
 [00:29:14] Mike Marcum:  
 Yeah.
@@ -884,7 +884,7 @@ Well, basically the people at the technical college and stuff, they think I'm a 
 So. So do a lot of us.
 
 [00:29:57] Mike Marcum:  
-Yeah. Yeah. Because well, on that three million volts, there's it's only three million, three milliamps, but at that voltage, it's more than enough to do you in.
+Yeah. Yeah. Because well, on that 3 million volts, there's it's only 3 million, three milliamps, but at that voltage, it's more than enough to do you in.
 
 [00:30:06] Art Bell:  
 So. Oh, like a French fried potato.
@@ -1953,7 +1953,7 @@ Well, what most physicists say now, in order to explore hyperspace or time, you 
 All right. Well, I appreciate that suggestion, but there are, in fact, indications. If you look at the Philadelphia Experiment, if you look at Lazar's work, there are indications that it can be done with much lower voltage if other factors are involved, like this large rotating magnetic field that Madman is talking about. Right, Madman?
 
 [01:09:39] Mike Marcum:  
-Yeah. Now the work got to use like in like megavolts, basically the guy I talked to says it worked best. Unfortunately, I can't generate that much right now, but it worked best. I had the forty million volts two phase. Now I'm having a heck of a time insulating three volts. No, three million volts.
+Yeah. Now the work got to use like in like megavolts, basically the guy I talked to says it worked best. Unfortunately, I can't generate that much right now, but it worked best. I had the 40 million volts two phase. Now I'm having a heck of a time insulating three volts. No, 3 million volts.
 
 [01:10:02] Art Bell:  
 I understand.
@@ -2099,13 +2099,13 @@ Well,
 My parts are at a university, and they're going to have a million volts applied to them, sir. So.
 
 [01:13:56] Caller 7 (Rick):  
-Well, he's got five million.
+Well, he's got 5 million.
 
 [01:13:59] Art Bell:  
-No, three million.
+No, 3 million.
 
 [01:14:01] Caller 7 (Rick):  
-Three million. Okay.
+3 million. Okay.
 
 [01:14:02] Art Bell:  
 Okay.
@@ -2465,7 +2465,7 @@ A ton or two a piece. And how many of them do you have?
 Six.
 
 [01:27:21] Art Bell:  
-Six. So here will be the three million volts. Here will be this incredible circle of magnets, seven circles. And then at some point, you are going to you're going to go through it. Now here's Dave in Houston, Texas. He says, "Madman, I have relatives in St. Joseph, Missouri. Is that far from you?"
+Six. So here will be the 3 million volts. Here will be this incredible circle of magnets, seven circles. And then at some point, you are going to you're going to go through it. Now here's Dave in Houston, Texas. He says, "Madman, I have relatives in St. Joseph, Missouri. Is that far from you?"
 
 [01:27:44] Mike Marcum:  
 That's why it's the town I'm in.
@@ -2824,7 +2824,7 @@ And then he goes on to suggest, also, Art. Since you're going to be there, why d
 Ah, heck, actually, the heck, I might. As long as it's tied to me, I might be able. That's one way to come back and stand, like stand the same universe, so to speak. Because I'm thinking, as long as you got some tether to you, and
 
 [01:43:27] Art Bell:  
-Sure, yeah. All right, and just one more thing, then we'll go back to the phones. Art, you might want to remind Madman. This is friendly advice, not to wear button fly jeans when he walks through his device. Metal buttons and three million volts do not mix. That's from Michael in West Seattle, and that of course would be a horrible tragedy, too, too horrible to even contemplate. So I mean, they are really right. You wouldn't want to wear a pair of pants with a metal fly or buttons. You're going to be want to dress. You're going to be want to want to be.
+Sure, yeah. All right, and just one more thing, then we'll go back to the phones. Art, you might want to remind Madman. This is friendly advice, not to wear button fly jeans when he walks through his device. Metal buttons and 3 million volts do not mix. That's from Michael in West Seattle, and that of course would be a horrible tragedy, too, too horrible to even contemplate. So I mean, they are really right. You wouldn't want to wear a pair of pants with a metal fly or buttons. You're going to be want to dress. You're going to be want to want to be.
 
 [01:44:00] Mike Marcum:  
 Actually, it's going to be like one. It'll probably be something like similar to a diver suit. Of what I'm thinking.

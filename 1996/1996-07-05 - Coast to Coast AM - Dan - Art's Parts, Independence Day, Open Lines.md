@@ -1341,7 +1341,7 @@ Yes, sir.
 And I haven't seen Independence Day yet. However, I must say that from what the previews see, that it seems to be well. I don't want to give away anything from what I know, but I haven't seen it. But it seems like to me that they've gotten away from appealing to a story. In a lot of the recent films that I've seen, because sci-fi is making a slight comeback on films, they've made a comeback towards appealing to popcorn eaters instead of making a good story like they did.
 
 [01:38:48] Art Bell:  
-Oh, I'm a I'm a popcorn eater.
+Oh, I'm a popcorn eater.
 
 [01:38:51] Caller 13 (Robert):  
 Oh, I know, I know, I know. But it seems like that in the past they didn't have to do that.

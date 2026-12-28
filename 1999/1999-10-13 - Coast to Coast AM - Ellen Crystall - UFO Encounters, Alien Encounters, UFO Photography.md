@@ -1793,7 +1793,7 @@ No, no, I was looking at the thing. I'm 100% sure. I was wide awake looking at t
 Yeah, you keep saying go down. That could mean crash or land.
 
 [02:11:21] Ellen Crystall:  
-No, land, land. I I saw it land.
+No, land, land. I saw it land.
 
 [02:11:23] Art Bell:  
 All right. You actually saw it touch the ground.
@@ -2814,7 +2814,7 @@ No.
 How do you know it was not a dream, as opposed to a real event?
 
 [03:27:17] Ellen Crystall:  
-Well, this this is one of the big myths, Homer's about the abduction. All the abductees, I mean, well, most of the abductees remember some aspect of their abduction. They know it wasn't a dream.
+Well, this is one of the big myths, Homer's about the abduction. All the abductees, I mean, well, most of the abductees remember some aspect of their abduction. They know it wasn't a dream.
 
 [03:27:34] Art Bell:  
 Yeah.

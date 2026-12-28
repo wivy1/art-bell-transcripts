@@ -2044,7 +2044,7 @@ Okay. The Lazar tape is TriDot Corporation. That's T-R-I-D-O-T Corporation, and 
 
 Don't look for the number because it's not in the book.
 
-It's $29.95 plus $3 in shipping and handling for the Lazar tape, where he describes his experiences with the back engineering on the on the Taj.
+It's $29.95 plus $3 in shipping and handling for the Lazar tape, where he describes his experiences with the back engineering on the Taj.
 
 [02:06:29] Art Bell:  
 All right, good. On the toll-free line, you're on the air. Good morning.

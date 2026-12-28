@@ -2417,7 +2417,7 @@ Oh no, it's real.
 It's that's what I try to tell Sal, my son, and you know, he says, "You're crazy."
 
 [02:38:07] Art Bell:  
-All right, sir. Thank you very much for the call. No, you're not crazy, and yes, it is real, and yes, that's why I had him on. As I told him, there are a lot of things proposed by state legislators, and in front of legislators that are crazy and will never get passed. This is not in that category. This is really happening, and that's why I had him on the air, on the on the wild card line. You're on the air. Good morning.
+All right, sir. Thank you very much for the call. No, you're not crazy, and yes, it is real, and yes, that's why I had him on. As I told him, there are a lot of things proposed by state legislators, and in front of legislators that are crazy and will never get passed. This is not in that category. This is really happening, and that's why I had him on the air, on the wild card line. You're on the air. Good morning.
 
 [02:38:33] Caller 32 (Tom):  
 Oh, hello, Mr. Art Bell. Let me kill my radio.

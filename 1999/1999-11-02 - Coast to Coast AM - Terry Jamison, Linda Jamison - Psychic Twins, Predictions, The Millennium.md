@@ -8,7 +8,7 @@
 From the High Desert and the Great American Southwest, I bid you all good evening, and/or good morning, and welcome to another edition of the largest overnight program in the world. That's true, largest overnight program in the world, stretching from the Tahitian and Hawaiian Islands out west eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Great to be here this morning, and I'm sort of just barely here. We had a wonderful trip to Mackinac Island for the Somewhere in Time reunion. It was wonderful, and I'm going to, if not tonight, then tomorrow night, maybe yet tonight. I'm going to just put on the videotape of the whole thing on streaming video. Now, do you have streaming video capability yet? No. Do you have a computer? Oh, well, all right. If you do, then go to my website `www.artbell.com` and download the G2 program. Come back to my website, click on streaming video, and here we'll be doing the show. You can actually see it as well as hear it. So I want to thank everybody at the Grand Hotel, everybody who had anything to do with the Samaritan Time Weekend. It was a blast. It was neat going to Michigan. As you know, I'm a ham operator. We took our little handhelds with us, and since we were flying at about 31,000 feet, three of us were hams. Why? We talked ourselves all the way to Michigan and back. Talked to hams all over the place. It was a lot of fun. You have no idea how well a little tiny handheld radio with a rubber duck will do at 31,000 feet. It's a real disproportionate advantage. Let's put it that way. I'll tell you another little secret. Cell phones work real well from airplanes too. Now, they say you can't use them, and I suppose I understand why. You probably bring up cell sites from here to Kalamazoo, literally, but it does work. For any of you who have ever wondered whether cell phones work on airplanes, the answer is yes. Will they let you do it on commercial airliners? No. Are you supposed to do it? Probably not. Does it work? Oh yes. In case you've ever wondered. Now, while we were at Mackinac Island, and just literally just hours prior to our return flight, we were on a Cessna Citation, by the way, with a twin-engine propjet. And just hours prior to our return, we got the word of Egypt Flight 990 going down. Just as we had had the news of the earlier plane tragedy prior to leaving, so it was a thoughtful thing. And earlier today, I've been looking at this Flight 990 thing for, you know, since it occurred, thinking really hard about it. And I'll tell you what my thinking was: that it would be almost impossible for a forward, you know, an aircraft moving forward at 33,000 feet at 550 miles an hour, probably in that area. Just virtually impossible for it to go from 33,000 feet at 550 miles per hour in the horizontal mode to into the ocean in 36 seconds. There are very, very, very few things that could do it. I think, though, that we now know what it was. Best guess, anyway, and I think it's really a good guess, and it's reinforced tonight. Earlier today, I read a Chicago Tribune story on 990, and I had Keith put a link up midday, about 2 o'clock this afternoon, I said, Keith, I think it was the reverser, the thrust reverser. Now you know what a thrust reverser is. I'm sure you do. Anybody who's ever taken a plane flight knows what it is. When you land, after the wheels have touched down, the thrust reversers are deployed, and it changes the direction of the thrust to slow the plane, kind of like downshifting in your car. It's kind of like that in a way, downshifting to come to a stop in your car. Not an exact parallel, but the best I can come up with. And they've had a real problem on seven six sevens with the thrust reversers, and they have an extensive article in the Chicago Tribune. We've got a link up now, and I think you'll find it very compelling with regard to the history of the seven six seven and the thrust reversers. Now, I was prepared to come on and say, "Look, this is Occam's razor. It's the most likely explanation for this, and so it's probably the one that is true." But then that was reinforced about an hour before coming on the air. CNN began to report that one of the crew members, this plane, of course, was in Los Angeles, originated, I guess, in Los Angeles, had ridden up or complained about the thrust reverser, that then was apparently deactivated on this flight in Los Angeles prior to going to New York. So I'm not saying that that cinches it, but the one thing that could do what I described-taking a 550-mile-per-hour aircraft in horizontal flight at 33,000 feet, putting it into the ocean that fast-would be the thrust thrust reverser. It would simply tilt it down. And my understanding is, if you read the Chicago Tribune article, that you have exactly six seconds to react if that occurs, and after six seconds, it cannot be recovered. In other words, you're going down. So, I think that that is exactly what occurred. And if I were a betting person, which I don't bet on these kind of things, of course, none of us do. I would certainly bet on that. We'll find out a tragedy, but it looks like one that we know about and we've seen before. If you read this Chicago Tribune article, I think you will find other alarming. What would be the right word? Alarming similarities between prior crashes and what went on here. Now nobody's going to know for sure until they get the black boxes and they're beeping and they're going to get them. The weather is bad in the area, so it's going to take a while. But with this additional story breaking tonight on CNN of somebody having written up the thrust reverser, which obviously, if it goes off in midair, it tries to make the jet go backwards. So the way to think about it, and it immediately stalls and goes into a dive, and that's of course exactly what occurred. We think one of the very few things that could take a jet going that fast and put it in the water that fast. Occam's razor, the most likely scenario. An odd thing happened after coming back from Mackinac. Why I slept up, you know, I really slept a lot. Got up today. Check this out, folks. For innocence for having this happen, did absolutely nothing to deserve this. I lounged around. I watched a football game we had taped on the weekend. Can't miss football after all. And part of a movie earlier today. In other words, I was basically inactive, taking it easy. Woke up tonight, and my back is having little spasms. Spasms of it. I haven't had this in a long time now, and it's for no reason. I mean, usually I can pin it down to something. This time, no reason at all, into spasms. So we'll see. The U.S. Air Force said Friday, this is Reuters, by the way, that it's going to be watching closely for any damage to U.S. missile warning communications and other military satellites when the Earth, that's us, passes through the Leonid meteor storm on November 17th. So it's coming. The storm, consisting of tiny sand-like particles traveling faster than 140,000 miles per hour, is essentially a cloud of the tail of space debris from Temple Tuttle, the comet. Although there was some concern when the Earth first passed through the comet's tail in 1998, the Air Force head scientist now expects this year to be the largest display from Temple Tuttle since 1966. So, November 17th should be a pretty cool day, and of course we'll have the cameras here monitoring for you, and we'll see what we can see, as we did last year. Now let's see what a lot of other stuff. Oh, by the way, in the next hour, I'm going to have some twins on Terry and Linda Jamison. They are not just twins, interesting enough, but they are psychic twins, very famous psychic twins, and they will be doing some predictions, some prophecy for you. And I thought that a pretty good time to talk about this kind of thing since we're headed for the millennium. There's going to be quite a bit of it. We always do our own personal prophetic utterances between Christmas and the New Year, and this will be a particularly enlarged version of that this year because, of course, we click over the 1,000-year mark. Can you imagine that? 1,000 years. This is now November, December, and then 2000. Think about that a little bit. We're going to turn the 1,000-year mark, and through generations and generations, there are not many people who get to do that. We are going to be that generation. We're going to see the 1,000-year mark clicked over, kind of like seeing your car click over to a million miles or something like that. Not that very many cars ever make it to a million miles. Maybe a hundred thousand would be more like it. And when that happens, you usually have mixed emotions, right? Your car has, on the one hand, made it a hundred thousand miles, but on the other hand, it may not make it much longer because a hundred thousand miles is the general useful life of most cars, and actually it exceeds some cars. So it may mean your car will die soon. It's kind of the way Millennium feels. Mixed emotions about it all. We'll be right back.
 
 [00:15:57] Art Bell:  
-Well, this comes under the category of one of the dumbest things I've ever seen, but funny. One of my listeners sent this to me in the upper left-hand corner of, I don't know, some kind of mail. This listener points out, circles the area which is in large bold print in the upper left-hand corner. It says, "Two thousand dollar fine or five years imprisonment or both. If any person, or both, if any person who interferes or obstructs delivery of this letter, or otherwise violates 18 United States Code 1702, ETS EQ, whatever that is, then below that it says C Title 18 Section 1708 U.S. Code, theft of U.S. mail is punishable by fines of up to two thousand dollars, five years in prison or both, and then in bold below that it says, to be opened by addressee only. And then, then you look at who it sent it. It's sent to Occupant, Route 4, Parsons, Kansas. That kind of warning, I've got this. I wish I could, I wish I could show it to you. Actually, I should, I should scan this and put it up on the website. Can you imagine that? A warning that this, this, I mean, this puts the warning under a mattress, makes it pale in comparison. And then the damn thing is addressed to occupant, not even a person by name. But you're going to jail forever if you disturb it. To be opened by addressee only, occupant. Who the hell's occupant? Well, all right. I've got a lot more here, and we'll hold this and kind of sprinkle it in as we move along tonight. Occupant. As you well know, there was some mindless violence that went on, just went on in Hawaii as well, and looks like they've got that under control. The shooting suspect in Hawaii, the Xerox so-called copier killer, who shot and killed seven coworkers, has surrendered, and we'll just have to figure out what was wrong here. If you can ever figure these out, and usually you can, it's a disgruntled employee they think who snapped suddenly for some reason, but you never really know. There, I call them headshakers. Over the years, I've never really understood. While you know, it's insufficient to say that somebody was a disgruntled worker. I mean, that's not enough. You don't go and kill seven coworkers because you are disgruntled, or at least a normal person does not. So to me, it is a headshaker, a sign, if you will, of the quickening. I heard them say, you know, we usually don't have this kind of violence in Hawaii, but I guess the mindless violence even can get to paradise. They said earlier. I guess so. West of the Rockies, you're on the air. Good morning.
+Well, this comes under the category of one of the dumbest things I've ever seen, but funny. One of my listeners sent this to me in the upper left-hand corner of, I don't know, some kind of mail. This listener points out, circles the area which is in large bold print in the upper left-hand corner. It says, "$2,000 fine or five years imprisonment or both. If any person, or both, if any person who interferes or obstructs delivery of this letter, or otherwise violates 18 United States Code 1702, ETS EQ, whatever that is, then below that it says C Title 18 Section 1708 U.S. Code, theft of U.S. mail is punishable by fines of up to $2,000, five years in prison or both, and then in bold below that it says, to be opened by addressee only. And then, then you look at who it sent it. It's sent to Occupant, Route 4, Parsons, Kansas. That kind of warning, I've got this. I wish I could, I wish I could show it to you. Actually, I should, I should scan this and put it up on the website. Can you imagine that? A warning that this, this, I mean, this puts the warning under a mattress, makes it pale in comparison. And then the damn thing is addressed to occupant, not even a person by name. But you're going to jail forever if you disturb it. To be opened by addressee only, occupant. Who the hell's occupant? Well, all right. I've got a lot more here, and we'll hold this and kind of sprinkle it in as we move along tonight. Occupant. As you well know, there was some mindless violence that went on, just went on in Hawaii as well, and looks like they've got that under control. The shooting suspect in Hawaii, the Xerox so-called copier killer, who shot and killed seven coworkers, has surrendered, and we'll just have to figure out what was wrong here. If you can ever figure these out, and usually you can, it's a disgruntled employee they think who snapped suddenly for some reason, but you never really know. There, I call them headshakers. Over the years, I've never really understood. While you know, it's insufficient to say that somebody was a disgruntled worker. I mean, that's not enough. You don't go and kill seven coworkers because you are disgruntled, or at least a normal person does not. So to me, it is a headshaker, a sign, if you will, of the quickening. I heard them say, you know, we usually don't have this kind of violence in Hawaii, but I guess the mindless violence even can get to paradise. They said earlier. I guess so. West of the Rockies, you're on the air. Good morning.
 
 [00:19:23] Caller 1 (Andy):  
 Hello. Andy from Clackamas, Oregon.
@@ -275,7 +275,7 @@ Well, you've seen, of course, the end of the Majestic 12 document.
 Yes, I have,
 
 [00:34:03] Caller 4 (Ron):  
-And it's in there. And and what's scary is it was written in 1989,
+And it's in there. And what's scary is it was written in 1989,
 
 [00:34:07] Art Bell:  
 And
@@ -581,10 +581,10 @@ And mine is a tiny bit higher, more of a soprano.
 Huh. That's right. All right, that'll work. Now, how old are you two?
 
 [00:49:48] Unknown Speaker 2:  
-We're actually forty-four.
+We're actually 44.
 
 [00:49:49] Art Bell:  
-Forty-four. Okay. Are you identical?
+44. Okay. Are you identical?
 
 [00:49:54] Unknown Speaker 2:  
 Yes, we are. We've been doing psychic work for the past 16 years, actually.
@@ -605,7 +605,7 @@ We live in the same house.
 Same house. All right. First of all, Most people in my audience, myself included, don't have a twin. So, the obvious question first: What's it like being a twin? Is it are there ups and downs to it? Good good things and bad things?
 
 [00:50:29] Unknown Speaker 2:  
-Yeah, it's a lot more difficult actually than people think, because you really have to define your own identity over time, and and many twins don't manage to do that. And it's a real I would say a real power struggle for a while.
+Yeah, it's a lot more difficult actually than people think, because you really have to define your own identity over time, and many twins don't manage to do that. And it's a real I would say a real power struggle for a while.
 
 [00:50:43] Art Bell:  
 Mm-hmm.
@@ -740,7 +740,7 @@ Right.
 But what did you do at the time when you got this?
 
 [00:58:27] Unknown Speaker 2:  
-Well, at the time we just received the information, and and we didn't really know when it was going to happen. We thought, well, it's going to happen soon, but you know, if you call the FBI, they're going to think you're a nut anyway.
+Well, at the time we just received the information, and we didn't really know when it was going to happen. We thought, well, it's going to happen soon, but you know, if you call the FBI, they're going to think you're a nut anyway.
 
 [00:58:39] Art Bell:  
 I know.
@@ -809,7 +809,7 @@ Do you ever see things that scare you?
 Yeah, I'm not so afraid now. I think what scares me the most is the murder cases because then you're always thinking you're a target for someone.
 
 [01:01:07] Unknown Speaker 5:  
-Yeah, not too many things scare us. We have to be honest. A lot of people have trouble even doing medium work or being involved in it, and we think it's quite fascinating. It's just another level of of being, of spiritual being.
+Yeah, not too many things scare us. We have to be honest. A lot of people have trouble even doing medium work or being involved in it, and we think it's quite fascinating. It's just another level of being, of spiritual being.
 
 [01:01:22] Art Bell:  
 Medium, medium work.
@@ -851,7 +851,7 @@ Yes, we do. We do feel it somatically, very much so. Yeah. Which is part of the 
 Yeah, I was going to say that's kind of good and bad. I mean, don't you come out of that sort of drained?
 
 [01:04:10] Unknown Speaker 2:  
-Oh, absolutely. That's the word I was going to use, Art. It's very draining, and people don't realize that because we're using all our energy, our psychic energy, to pull in this this higher vibration frequency, which is really about connecting. We're raising our vibration to the point where where we can bring in such a spirit, and it is very, very draining for us.
+Oh, absolutely. That's the word I was going to use, Art. It's very draining, and people don't realize that because we're using all our energy, our psychic energy, to pull in this higher vibration frequency, which is really about connecting. We're raising our vibration to the point where we can bring in such a spirit, and it is very, very draining for us.
 
 [01:04:34] Art Bell:  
 What do you say to fundamentalist Christians who would say to you, "You are false prophets. Any prophet that is not accurate 100% of the time-you've heard it a million times, I'm sure-is a false prophet."
@@ -917,7 +917,7 @@ Right.
 I'm-
 
 [01:11:03] Unknown Speaker 2:  
-I'm not sure. I try to, you know, abstain from judgment in the whole thing, but I don't, I don't really see a common cloning of individuals per se of people. More so, the body parts and diagnostic chambers, where health problems can be assessed and and headed off. At the past predicted, one interesting thing we did get was that there would be a two-way voice communication with other dimensions as early as 2030. A high-tech direct transmission of information from the astral realm that would enable us to communicate with UFOs and alien life.
+I'm not sure. I try to, you know, abstain from judgment in the whole thing, but I don't, I don't really see a common cloning of individuals per se of people. More so, the body parts and diagnostic chambers, where health problems can be assessed and headed off. At the past predicted, one interesting thing we did get was that there would be a two-way voice communication with other dimensions as early as 2030. A high-tech direct transmission of information from the astral realm that would enable us to communicate with UFOs and alien life.
 
 [01:11:46] Art Bell:  
 Wow, now that's really interesting. A lot of my guests feel that UFOs and other phenomena that we discuss on this program are commonly sourced in the astral realm, and we've always wondered when there will be, and if there ever could be a breakdown between the two, or even a communication established between the two. And you're telling me by 2030, we will have accomplished that.
@@ -986,7 +986,7 @@ Yes.
 It would change. It would also, though, have some other effects. For example, when a man dies and leaves his widow, she grieves for a period of time and then she gets remarried. Well, if she could still, you know, if she knew she could communicate to her ex, might that not sort of get in the way of?
 
 [01:15:31] Unknown Speaker 2:  
-Yes, it can, and it does. And we're mediums as well, and and mediums have experienced that problem because it people are not always encouraged by the ability to communicate with the dead.
+Yes, it can, and it does. And we're mediums as well, and mediums have experienced that problem because it people are not always encouraged by the ability to communicate with the dead.
 
 [01:15:44] Art Bell:  
 Well, that's right. And your dead partner might not be real wild about you flying around in your new little sports car from the insurance money and meeting some new guy.
@@ -1184,7 +1184,7 @@ I'm not sure. I believe it is more powerful.
 Ah.
 
 [01:24:34] Unknown Speaker 2:  
-There was a time when I used to say it was, but I've really broadened my scope. I think both of us have, and and I think there are many ways to achieve a goal, in this sense, and I, you know, for us, it certainly the practice of chanting has certainly opened us up to a greater awareness, and and probably is the reason we're psychics today.
+There was a time when I used to say it was, but I've really broadened my scope. I think both of us have, and I think there are many ways to achieve a goal, in this sense, and I, you know, for us, it certainly the practice of chanting has certainly opened us up to a greater awareness, and probably is the reason we're psychics today.
 
 [01:24:57] Art Bell:  
 But it's a it's simply another, altered state of altered consciousness that allows doors to be opened.
@@ -1202,7 +1202,7 @@ Good question.
 Yes, it is a good question, and I'm not sure that I know how to answer that.
 
 [01:25:42] Unknown Speaker 2:  
-I think it certainly is a very important thing that we're twins because we can each predict and coming up with the exact same times, years, dates, locales, countries, past life, future. We we have identical matching information. I mean, it's harder to dispute that. It's a verification, yeah, an instantaneous verification of the information coming through when the other gets the exact same thing.
+I think it certainly is a very important thing that we're twins because we can each predict and coming up with the exact same times, years, dates, locales, countries, past life, future. We have identical matching information. I mean, it's harder to dispute that. It's a verification, yeah, an instantaneous verification of the information coming through when the other gets the exact same thing.
 
 [01:26:13] Art Bell:  
 Have you ever wondered though whether the information that you're gleaning is not coming through one of you and being telepathically transferred to the other?
@@ -1679,7 +1679,7 @@ You're talking about Wicca or witchcraft?
 Yes, that's what he's talking about.
 
 [01:43:30] Unknown Speaker 25:  
-Well, I I don't know much about witchcraft. I personally have nothing against white magic. It doesn't interfere necessarily with the Buddhist practice. We we feel that there's no way that you can create harm through practicing Buddhism at all. So I don't see that practicing witchcraft is harmful unless it's black magic or something.
+Well, I don't know much about witchcraft. I personally have nothing against white magic. It doesn't interfere necessarily with the Buddhist practice. We feel that there's no way that you can create harm through practicing Buddhism at all. So I don't see that practicing witchcraft is harmful unless it's black magic or something.
 
 [01:43:57] Art Bell:  
 Very interesting. All right. First-time caller line. You're on the air with the Jamison twins. Hello.
@@ -1700,9 +1700,9 @@ Oh, that's a great question, actually.
 Both, both. Yeah. Okay. First of all, TWA eight hundred. Any thoughts on that one?
 
 [01:44:20] Unknown Speaker 27:  
-Well, we had a client on that flight, and and actually, we felt that there was a bomb very distinctly involved in that flight. And we, you know, for some reason, they're keeping it a secret. But but it's they have to know.
+Well, we had a client on that flight, and actually, we felt that there was a bomb very distinctly involved in that flight. And we, you know, for some reason, they're keeping it a secret. But but it's they have to know.
 
-They have to know. And and it's interesting because I say we had a client on the flight, and she communicated to us after it crashed because we're mediums. So she told us what happened.
+They have to know. And it's interesting because I say we had a client on the flight, and she communicated to us after it crashed because we're mediums. So she told us what happened.
 
 [01:44:50] Art Bell:  
 And you know, it's funny because TWA eight hundred aside, I've done a lot of programs on that. This latest crash seems to be thrust reverser problems. It really does look that way. TWA now. TWA, I'm wrong. CNN actually is now reporting that one of the flight crew reported one of the trouble with one of the thrust reversers in Los Angeles,
@@ -1951,7 +1951,7 @@ I don't actually.
 It's Sitchin's work. He thinks that the human race originated from the visitation of an alien race that lived on a planet that returns every how many years, sir?
 
 [01:56:28] Caller 20 (Mike):  
-Three thousand six hundred.
+3,600.
 
 [01:56:29] Art Bell:  
 3,600 years. Yes. Anything on that at all?
@@ -2086,7 +2086,7 @@ Yes, I've heard of it, of course, but I don't know.
 Yeah, I was just curious if you had heard anything about that at all.
 
 [01:59:59] Unknown Speaker 47:  
-Yeah, no, I I don't really see that as being a prominent occurrence in this coming millennium.
+Yeah, no, I don't really see that as being a prominent occurrence in this coming millennium.
 
 [02:00:05] Art Bell:  
 However, when I close my eyes, I do see a child in your life.
@@ -2830,7 +2830,7 @@ Yeah. It used to be a lot higher, and also along with that, we you now that that
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
-Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and and it had nothing to do with Ross Perot or some other high roller, you know. We finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
+Yeah, and so I told this lady in San Francisco, and she said, "Oh, that sounds like something Ross Perot would come up with." So she totally discounted it, and I thought, you know, we in Washington came up with it ourselves. It was an initiative, you know, and it had nothing to do with Ross Perot or some other high roller, you know. We finally got the bull by the horns, or something else, you know. And I just don't understand why people have to sit here and go, "Oh, Ross Perot, or Democrat, or Republican, or I mean, hey, we got our stuff together, you know."
 
 [02:27:34] Art Bell:  
 Sure.
@@ -3010,7 +3010,7 @@ All right. You bet. Take care.
 Bye.
 
 [02:33:14] Art Bell:  
-I I can't emphasize that enough. As far as I know, it's nothing, folks, except a rumor. But it's a strong and persistent one on the internet. Do I really think it will happen? Not sure.
+I can't emphasize that enough. As far as I know, it's nothing, folks, except a rumor. But it's a strong and persistent one on the internet. Do I really think it will happen? Not sure.
 
 [02:35:42] Art Bell:  
 Ah, good morning, everybody. Well, from Charlotte, North Carolina, Associated Press reports that the FBI is looking into religious extremists and others fearful of Armageddon and or a new world order, who may use millennium the millennium coming as a pretext for unleashing a wave of violence. FBI says we're not overreacting, we're not pushing the panic button, but we would be remiss if the U.S. did not prepare itself for this possibility. I agree. An abridged version titled "Project MEGIDDO" was released on the FBI's website Tuesday. Many extremist individual and groups place some significance on the next millennium, and as such, it will be it will present challenges to law enforcement at many levels, said the report. The significance is based primarily upon either religious beliefs relating to the apocalypse or political beliefs relating to the new world order conspiracy theory. In quotes. So they don't believe that, do you?

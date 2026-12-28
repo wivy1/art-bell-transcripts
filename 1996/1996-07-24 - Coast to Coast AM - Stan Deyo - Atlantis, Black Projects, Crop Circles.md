@@ -323,7 +323,7 @@ I'll pull it down and have a listen.
 All right, good. Yeah, by it's in the first half hour of Dreamland last Sunday. Let's go.
 
 [00:32:53] Stan Deyo:  
-Because I told you before, I really think that what you've got there is is is real parts from something at Roswell because In '62, I think it was, or '61, whenever I was talking that young fella in Dallas, his dad recovered something that had layers or pieces to it. Till I saw that in your report, till that last piece came in with a layered surface,
+Because I told you before, I really think that what you've got there is real parts from something at Roswell because In '62, I think it was, or '61, whenever I was talking that young fella in Dallas, his dad recovered something that had layers or pieces to it. Till I saw that in your report, till that last piece came in with a layered surface,
 
 [00:33:12] Art Bell:  
 Yes,
@@ -922,7 +922,7 @@ Yeah.
 I'm an Everglades enthusiast. Pretty big one. I'm there every day almost. And something I've noticed over the last two weeks to a month, something I can't explain is really heated water. Is this something I could feel? Is that possible?
 
 [01:13:55] Stan Deyo:  
-Yes. What you're talking about is probably hotter than the, than the, the norm.
+Yes. What you're talking about is probably hotter than the norm.
 
 [01:14:01] Caller 12:  
 Yeah, because I'm there every day. I noticed that.
@@ -1039,7 +1039,7 @@ Wow, boy, that's a whoever that is has done his homework. Yes, he's talking abou
 Stan, I've had this material for some time now. Unfortunately, I've managed before it got too public to get it scattered geographically and in various scientific hands, the question I've got for you is: What do you think they in quotes? How do you think they in quotes are going to react to this breaking story as it continues?
 
 [01:19:01] Stan Deyo:  
-Art, I'm not sure that they are going to be that unhappy about it. Really, I've maintained for some time that when the announcement does come of what's been covered up, it's going to have to be done in a manner to avoid, you know, the plebs picking up their pitchforks and storming on Washington. It's got to be done in a manner that they will accept the fact that they haven't been told for so long, as whatever excuse put forward is is is acceptable. And I think perhaps they may protest a bit. They may protest loudly, but I think they will let it come out in that respect and let the people think they've won the battle and feel justified or vindicated from it.
+Art, I'm not sure that they are going to be that unhappy about it. Really, I've maintained for some time that when the announcement does come of what's been covered up, it's going to have to be done in a manner to avoid, you know, the plebs picking up their pitchforks and storming on Washington. It's got to be done in a manner that they will accept the fact that they haven't been told for so long, as whatever excuse put forward is acceptable. And I think perhaps they may protest a bit. They may protest loudly, but I think they will let it come out in that respect and let the people think they've won the battle and feel justified or vindicated from it.
 
 [01:19:40] Art Bell:  
 Another question, Stan, might be: I wonder if they, in in our quotes, are the ones who sent it to me.
@@ -1138,7 +1138,7 @@ Well, no, I missed it too. I'm sitting here. Yeah, I'm sure that there must be s
 In fact,
 
 [01:25:27] Stan Deyo:  
-I'm looking at the thermal map, and while she was talking, I just ran today's change map for that area, and it's cooling down from something kind of a of a of a C, like a the letter C shape that's run through that region with a temperature increase next to a temperature decrease in the Solomon's. I wouldn't have picked that area from what I see today as extremely prone to a quake or volcano, but again, I must stress that area is really quite interesting because the activity seems to be the seismic activity seems to be about 600 miles down on the average, which makes it hard for us to detect it the way we're doing it. But people using magnetic fields can probably detect it better. I'm going to have to contact some people in the states and see what they have for that area.
+I'm looking at the thermal map, and while she was talking, I just ran today's change map for that area, and it's cooling down from something kind of a C, like a the letter C shape that's run through that region with a temperature increase next to a temperature decrease in the Solomon's. I wouldn't have picked that area from what I see today as extremely prone to a quake or volcano, but again, I must stress that area is really quite interesting because the activity seems to be the seismic activity seems to be about 600 miles down on the average, which makes it hard for us to detect it the way we're doing it. But people using magnetic fields can probably detect it better. I'm going to have to contact some people in the states and see what they have for that area.
 
 [01:26:17] Art Bell:  
 All right. Well, thank you. And so there you are. Apparently, there was some thermal heating, but Stan did not call that one. And I'm sorry to hear this has happened to your islands. I am curious, Jan. Very curious. How you managed to find our program there?

@@ -311,7 +311,7 @@ Absolutely right.
 I understand the timelines are difficult to call.
 
 [00:29:37] Lori Toye:  
-Yeah, and they are. And I I I've never, of course, I always hesitate to get into timelines because I think at one time we all felt well, 92 was going to be the year that we would see, you know, the tremendous changes, and then it's kind of backed up to 94, kind of goes into 2-year periods, and then 96. But when you're studying changes like this, and you begin to understand prophecy and how prophecy works, change is something that always starts from the inside out, and I think that we're already experiencing, as you have already commented, we're already experiencing a lot of the prelude to the more catastrophic change. And I think that that us observing that and awakening to that and understanding that is part of how maybe we can be part of a solution to not see this go so so so severely catastrophic.
+Yeah, and they are. And I've never, of course, I always hesitate to get into timelines because I think at one time we all felt well, 92 was going to be the year that we would see, you know, the tremendous changes, and then it's kind of backed up to 94, kind of goes into 2-year periods, and then 96. But when you're studying changes like this, and you begin to understand prophecy and how prophecy works, change is something that always starts from the inside out, and I think that we're already experiencing, as you have already commented, we're already experiencing a lot of the prelude to the more catastrophic change. And I think that that us observing that and awakening to that and understanding that is part of how maybe we can be part of a solution to not see this go so so so severely catastrophic.
 
 [00:30:28] Lori Toye:  
 But it is very true. I mean, look at the crime. That's incredible.
@@ -326,7 +326,7 @@ I mean, it's hard even to keep a spiritual loving focus. You know, when you unde
 I know that people like yourself like to be positive in nearly every aspect of what's going to occur. In other words, it will be in the end a good thing.
 
 [00:30:54] Lori Toye:  
-It is a good thing, and it's a duty, you know, to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a is a time of purification. It's a it's a time that that will make us better.
+It is a good thing, and it's a duty, you know, to state that. To you just can't, you know, tell people doom and gloom and give them no hope. But we also cannot be ostriches with our heads in the sand either, and we have to look at this right up front, right for what it is, and find the truth that it contains. It is a purification in a sense. This is a time of purification. It's a time that that will make us better.
 
 [00:31:24] Art Bell:  
 Purification. Your words seem to echo so closely Hopi prophecy.
@@ -1409,7 +1409,7 @@ Okay. Okay. So basically, again, the Canadian prophecies they talked about the w
 Okay.
 
 [01:39:09] Lori Toye:  
-During the times of changes, let's see here. A lot of the of the Canadian the North Lands, the Canadian North Lands, will melt during the times of changes, and so Canada it really remains as sort of a series of islands. It's a very unique configuration after the times of changes. Parts of Greenland also melt during the times of changes.
+During the times of changes, let's see here. A lot of the Canadian the North Lands, the Canadian North Lands, will melt during the times of changes, and so Canada it really remains as sort of a series of islands. It's a very unique configuration after the times of changes. Parts of Greenland also melt during the times of changes.
 
 [01:39:37] Art Bell:  
 I will come back in a moment, Lori, and we've got to pause here and ask you. With all of this melting, there are obvious questions about ocean levels and the coasts are going to be concerned. To get a free copy of her newsletter, call 1-800-930-1341. I'm Art Bell, and my guest is Lori Toye.
@@ -2162,7 +2162,7 @@ Yes, Lon Falkingham in Hanover, Ontario.
 Yes, sir.
 
 [02:26:40] Caller 19:  
-And I wanted to find out what was going to go on with Lori's idea. And I had Scallion's map here a little while ago, and it shows the Great Lakes being practically disappearing. And I live about two and a half hours north of Toronto and 30 kilometers, 30 miles from Lake Huron, and I just wondered what kind of conditions are going to be in our area.
+And I wanted to find out what was going to go on with Lori's idea. And I had Scallion's map here a little while ago, and it shows the Great Lakes being practically disappearing. And I live about 2.5 hours north of Toronto and 30 kilometers, 30 miles from Lake Huron, and I just wondered what kind of conditions are going to be in our area.
 
 [02:27:07] Lori Toye:  
 Well, again, those Great Lakes, they do flood. I would assume that that's from the overall global warming that is prophesied to happen during the times of changes. In fact, I think we're seeing some of that now with the flooding of the Mississippi and the Missouri rivers. But a lot of that area is going to be swampland, and then of course, then with the breaking of Lower Lake Michigan, that that opens up the whole Mississippi area to a huge bay. Now the same thing happens with the St. Lawrence River; it gets very huge and then it sort of erodes and breaks away and almost forms almost a bay-like area in there, in that area. I know that Montreal and Quebec, that Quebec is flooded over during the times of changes and so is Montreal, and I can't remember for certain, but I think Montreal is the one city that is flooded over and then rehabilitated after the times of changes.

@@ -489,7 +489,7 @@ It was a big story.
 Uh huh.
 
 [00:34:16] Bill Miller:  
-The image of the Virgin Mary appeared on this glass building, the glass face of the building, and nobody could explain it. And of course, the skeptics right away said, "It's well water on the on the glass," except that this image was three or four stories high, and just by chance, they had a convention of glass scientists from Pittsburgh Plate Glass, and these are the top guys in the industry. So the local newspaper loaded all these scientists onto the bus and brought them over to the Virgin Mary, you know, to see what they said, and they couldn't explain it. And these are the guys that, you know, are really into glass, and they could not explain how this was on there.
+The image of the Virgin Mary appeared on this glass building, the glass face of the building, and nobody could explain it. And of course, the skeptics right away said, "It's well water on the glass," except that this image was three or four stories high, and just by chance, they had a convention of glass scientists from Pittsburgh Plate Glass, and these are the top guys in the industry. So the local newspaper loaded all these scientists onto the bus and brought them over to the Virgin Mary, you know, to see what they said, and they couldn't explain it. And these are the guys that, you know, are really into glass, and they could not explain how this was on there.
 
 [00:34:52] Art Bell:  
 Are there any photographs of this?
@@ -1200,7 +1200,7 @@ In Nebraska.
 Oh, okay.
 
 [01:14:31] Caller 10 (Brad):  
-Yeah, here in the Big Plains. I had a theory on the on a spontaneous human combustion. You were saying that since the the body was 98 water, water is made up of hydrogen and oxygen. If you did have a substantial heat source, you might be able to break those down, and I believe hydrogen would be a real real goodie fuel source.
+Yeah, here in the Big Plains. I had a theory on the on a spontaneous human combustion. You were saying that since the body was 98 water, water is made up of hydrogen and oxygen. If you did have a substantial heat source, you might be able to break those down, and I believe hydrogen would be a real real goodie fuel source.
 
 [01:14:53] Art Bell:  
 Okay, fine. But where do you get that kind of ignition temperature?
@@ -1413,7 +1413,7 @@ Well, for those who you know, many messages come, or the messages come in many d
 Well, I'm, you know, I am not a Catholic. My wife is, but I can feel it. I can feel it, and I think most people can too. We're being sent a message, and obviously, in that case, it was a big one.
 
 [01:24:26] Caller 14:  
-And my question is, what are the coordinates for the or the general coordinates for the the Tampa Triangle?
+And my question is, what are the coordinates for the or the general coordinates for the Tampa Triangle?
 
 [01:24:33] Art Bell:  
 Oh, okay. Oh, that's a good, very good question, Captain. Can you tell us that roughly? What the coordinates are?

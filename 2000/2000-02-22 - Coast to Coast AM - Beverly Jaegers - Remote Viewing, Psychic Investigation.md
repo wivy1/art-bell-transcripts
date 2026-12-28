@@ -38,7 +38,7 @@ Oh, really?
 Yeah.
 
 [00:04:31] Art Bell:  
-Okay, well that that would that would account for some then of your favored bias toward the police. That's good.
+Okay, well that would account for some then of your favored bias toward the police. That's good.
 
 [00:04:36] Beverly Jaegers:  
 We consider it public service.
@@ -193,7 +193,7 @@ Yes.
 Are you sure about that?
 
 [00:09:33] Beverly Jaegers:  
-Well, that was the report. And what other reason was there for that curtain to slam like that? They were they were very interested in removing.
+Well, that was the report. And what other reason was there for that curtain to slam like that? They were very interested in removing.
 
 [00:09:40] Art Bell:  
 Okay, let's see what we're talking about when we talk about stopping the heart of a frog or any other heart, for that matter, is that telekinesis?
@@ -424,7 +424,7 @@ Yes.
 And when I took it, I started seeing these weird bushes with red berries and people picking them, and there weren't too many, and they were all dried up, and I didn't know what I was seeing. So I looked at him, and he was grinning from ear to ear. And he said, "Just go right on." He was a Texan, and so I did that. And when I got finished, I said, "Well, it looks like a crop's going to fail." I don't know what that could have to do with business. Then he told me that he was a futures investor.
 
 [00:22:06] Beverly Jaegers:  
-Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought two hundred contracts,
+Huh. And I didn't know futures from futons at the time, but I understood that if he bought them at today's price, that if the crop failed, then he should make some money. Big time. So he bought 200 contracts,
 
 [00:22:20] Beverly Jaegers:  
 $24,000. That's all the money he had in the world. And I was terrified because what if what if I was wrong? And so after a amount of time, they hadn't really moved yet, although it had. There had been a terrible freeze.
@@ -1141,7 +1141,7 @@ You don't either. So, in other words, you don't sit and talk to the dead.
 Oh, golly, no. No, no, no. That's not. That's not part of. No, we're not asked to do that. We don't want to do that. Just because someone has died doesn't mean they have become omniscient. We work a lot with scientists. We work a lot with crime. We work with Wall Street. We work with archaeology. We work with things like that that can be proven. You know, the only ten-they say we use 10% of our mind. Well, we're working with the other 10%.
 
 [01:07:06] Art Bell:  
-The other 10%. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are-we are more than just our physical.
+The other 10%. And nevertheless, you are aware that there is something that follows this physical existence. In other words, we are more than just our physical.
 
 [01:07:18] Beverly Jaegers:  
 This may sound strange to you, but the first time I ever saw a ghost, I had no idea it was a ghost. I had a friend that I was associated with in Cub Scouting, we were both grandmothers, and I was down at her house quite frequently. We were coordinating programs for the scouts, and whenever I was in her kitchen, there was always this gorgeous collie lying in the doorway. And one day, when I was down there, I mentioned to her that that was pretty one of the prettiest collies I'd ever seen. And she stopped cold and looked at me, and she said, "What collie?" And I said, "That one there."
@@ -2685,7 +2685,7 @@ Yeah, and you really do sound different on the phone than you do on the air.
 Of course.
 
 [02:20:15] Caller 15 (Mike):  
-To call to second the nomination for the Jimmy Buffett guy. If you could get Jimmy Buffett on, it would be incredible. This guy is a poet, a singer, a songwriter. He's been doing it for like a quarter century, and he flies all around the world in a World War II amphibious aircraft. And he's just an amazing guy. He's written three books, and if you if you were interested in Jimmy Buffett at all, and listen to some of his music,
+To call to second the nomination for the Jimmy Buffett guy. If you could get Jimmy Buffett on, it would be incredible. This guy is a poet, a singer, a songwriter. He's been doing it for like a quarter century, and he flies all around the world in a World War II amphibious aircraft. And he's just an amazing guy. He's written three books, and if you were interested in Jimmy Buffett at all, and listen to some of his music,
 
 [02:20:49] Art Bell:  
 I am, and I have.

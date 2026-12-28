@@ -981,7 +981,7 @@ At 281.
 Mm-hmm.
 
 [01:43:59] Joyce Riley:  
-587-5437. And by the way, there's been a coin minted, believe it or not, for the Gulf War illness. And on it, it says it's a it's a silver coin, and it says Desert Shield, Desert Storm, the Persian Gulf Experiment.
+587-5437. And by the way, there's been a coin minted, believe it or not, for the Gulf War illness. And on it, it says it's a silver coin, and it says Desert Shield, Desert Storm, the Persian Gulf Experiment.
 
 [01:44:15] Caller 10 (Jeff):  
 Okay.
@@ -2130,7 +2130,7 @@ Maybe, maybe, maybe we've already been gassed.
 Oh, that's possible.
 
 [03:00:30] Art Bell:  
-Gassed into not caring. I mean, somebody sent me a, a fax. Inevitably, no matter what you discuss, you get one like this, sir. It says something like, "Well, this is nothing new. You know, we've been gassing people for a long time. Why? I haven't known of a provision, a U.S. provision that allows the, the gassing experimentation, biological and chemical weapons on the civilian population. Oh, yeah, really? What else is new? Wildcard line, you're on the air. Hello.
+Gassed into not caring. I mean, somebody sent me a fax. Inevitably, no matter what you discuss, you get one like this, sir. It says something like, "Well, this is nothing new. You know, we've been gassing people for a long time. Why? I haven't known of a provision, a U.S. provision that allows the gassing experimentation, biological and chemical weapons on the civilian population. Oh, yeah, really? What else is new? Wildcard line, you're on the air. Hello.
 
 [03:01:00] Caller 37 (Mike):  
 Hi, Art. This is Mike in Kansas.
@@ -2142,7 +2142,7 @@ Yes, Mike.
 Yeah, I was going to call you up here a while back and tell you about this Title 50, but I wasn't too sure you would have believed me.
 
 [03:01:12] Art Bell:  
-I wouldn't have believed you. I said it on the air. Look, if one of you guys had called up and said, "Hey, do you know there's a a Title code here that allows U.S. government to gas its own people or whatever, experiment biologically and chemically on them," I'd have said, "You're out of here. You're out of your mind. Don't spread this kind of trash on the air." But I mean, here it is. You've read it. I take it.
+I wouldn't have believed you. I said it on the air. Look, if one of you guys had called up and said, "Hey, do you know there's a Title code here that allows U.S. government to gas its own people or whatever, experiment biologically and chemically on them," I'd have said, "You're out of here. You're out of your mind. Don't spread this kind of trash on the air." But I mean, here it is. You've read it. I take it.
 
 [03:01:35] Caller 37 (Mike):  
 Oh yes. But three, three real quick things I think people should realize is
@@ -2610,7 +2610,7 @@ I'll definitely have to call Sheldon back. Get him on the air right away.
 Keep up the good work, Art.
 
 [03:23:54] Art Bell:  
-Thanks for the call. You know, one thing you might do is to phone other talk shows. You know, I don't frequently say this, but call other talk shows. I mean, tell the talk host, "Hey, did you know that there is a provision in DOD that allows experimentation on civilian populations of chemical or biological agents? And you know they'll say, "Oh, come on, where'd you get that?" And then you can read it to them. I mean, the the word of this really ought to be spread. I think they'll just say, "There goes Art Bell again." First time caller line, you're on the air.
+Thanks for the call. You know, one thing you might do is to phone other talk shows. You know, I don't frequently say this, but call other talk shows. I mean, tell the talk host, "Hey, did you know that there is a provision in DOD that allows experimentation on civilian populations of chemical or biological agents? And you know they'll say, "Oh, come on, where'd you get that?" And then you can read it to them. I mean, the word of this really ought to be spread. I think they'll just say, "There goes Art Bell again." First time caller line, you're on the air.
 
 [03:24:39] Caller 47:  
 Yeah, hi, Art.
@@ -2664,7 +2664,7 @@ Very bad.
 Well, I don't know. Yeah, I didn't have any fear about it. It was just really fascinating. And when I put it up on the email list with other people, I received about five or six people that had the same kind of thing happen. One, especially from a guy named Dean in Arizona, mentioned that he was a college professor and he went down to a deal where where there was a like an Indian shaman or whatever, and what he did is he had like about 20 or so people in the room, and he rubbed like an eagle feather in his hand just back and forth, you know, like you would roll a cigarette or whatever in his hand, just really fast, and everybody in the room heard it, and they were all in kind of a meditative state. I'm just wondering, you know, maybe to toss it out on the old airwaves here, if if you know, because it seems that it's not that uncommon. So I thought maybe we could toss it out there and see if other people-
 
 [03:26:57] Art Bell:  
-Anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the- of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.
+Anybody else has experienced it. All right, sure, the beating of wings, the beating of wings. Any of the rest of you heard that? Not nearly so disturbing as the clump of the four horsemen, but disturbing nevertheless. East of the Rockies, you're on the air. Hello.
 
 [03:27:19] Caller 48 (Charles):  
 Good morning, Art.

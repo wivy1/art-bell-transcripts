@@ -2935,7 +2935,7 @@ That's what we were hoping, but that was sort of interesting. You were talking a
 Yeah, the big question is, are these soul spirits actually caught in a loop in a truly a damned loop to repeat an endless horrible death, or is it simply sort of a an echo of what did occur? Not truly a trapped soul, but just an echo. It's a very, very important question.
 
 [04:51:35] Caller 36 (John):  
-Well, what our experience seems to indicate, and what a lot of other cultures around the world believe, is that that they are there, but not trapped in the sense that they don't know what to do necessarily, but they're held there. It seemed like some of them still were holding onto the war. I mean, some of them were still, you know, I'm the Norseman. Of course. Yeah.
+Well, what our experience seems to indicate, and what a lot of other cultures around the world believe, is that they are there, but not trapped in the sense that they don't know what to do necessarily, but they're held there. It seemed like some of them still were holding onto the war. I mean, some of them were still, you know, I'm the Norseman. Of course. Yeah.
 
 [04:51:56] Art Bell:  
 And nothing changed from the instant they died.

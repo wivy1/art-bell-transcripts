@@ -11,7 +11,7 @@ Well, I was going to lead off with regular news this morning, but a good ham fri
 
 Headline is now showing on satellite TV: secret American spy photos. This is a lead story on Drudge, from the Guardian. European satellite TV viewers, brace yourself, folks, can watch live broadcasts of peacekeeping and anti-terrorist operations being conducted by the U.S. spy planes over the Balkans. Normally secret video links from the American spies in the sky have a serious security problem, a problem that will make it easier for terrorists to tune in to live video of U.S. intelligence activity than to get Disney cartoons or new release movies. For more than six months, six months, live pictures from manned spy aircraft and drones have been broadcast through a satellite over Brazil. The satellite Telstar 11 is a commercial TV relay. The U.S. spy plane broadcasts are not encrypted, meaning that anyone in the region with a normal satellite TV receiver can watch surveillance operations as they happen. The satellite feeds also have been connected to the internet, potentially allowing the missions to be watched from anywhere around the globe. 
 
-NATO officials, I'm jumping ahead, whose forces in the former Yugoslavia depend on the U.S. missions for intelligence, had first expressed disbelief at the reports. After inquiring, a NATO spokesman confirmed, quote, "We're aware that this imagery is put on a communication satellite. The distribution of this material is handled by the United States, and we're content that they're following appropriate levels of security," end quote. This lapse in U.S. security was discovered last year by a British engineer and satellite enthusiast, John Locker, and he went nuts. You know, he thought the U.S. had committed a deadly error, and he tried to tell everybody about it. They didn't want to listen. They just didn't want to listen. The flights conducted by U.S. Army and Navy units and AirScan Inc., a Florida-based private military company, are used to monitor terrorists and smugglers trying to cross borders, to track down arms caches, keep watches on suspect premises. The aircraft are equipped to watch at night using infrared, and we- quote, "We seem to be transmitting this information potentially straight to our enemies," said one U.S. military intelligence official who was alerted to the leak, adding, quote, "I'd be worried that using this information, the people we are tracking will see what we are looking at, and much more worryingly, what we are not looking at. This could let people see where our forces are and what they're doing. That's putting our boys at risk." So, in other words, it boils down to the fact that for six months, all the secret spy operations there have been on open satellite TV, washing over Europe. Holy mackerel! I know it's unbelievable, but it's from the Guardian in Great Britain, well respected, and it's a it's the number one item on on Matt Drudge's site. And I caught it just before airtime, thanks to a good friend of mine. Un unblinking, believable. Oh man! 
+NATO officials, I'm jumping ahead, whose forces in the former Yugoslavia depend on the U.S. missions for intelligence, had first expressed disbelief at the reports. After inquiring, a NATO spokesman confirmed, quote, "We're aware that this imagery is put on a communication satellite. The distribution of this material is handled by the United States, and we're content that they're following appropriate levels of security," end quote. This lapse in U.S. security was discovered last year by a British engineer and satellite enthusiast, John Locker, and he went nuts. You know, he thought the U.S. had committed a deadly error, and he tried to tell everybody about it. They didn't want to listen. They just didn't want to listen. The flights conducted by U.S. Army and Navy units and AirScan Inc., a Florida-based private military company, are used to monitor terrorists and smugglers trying to cross borders, to track down arms caches, keep watches on suspect premises. The aircraft are equipped to watch at night using infrared, and we- quote, "We seem to be transmitting this information potentially straight to our enemies," said one U.S. military intelligence official who was alerted to the leak, adding, quote, "I'd be worried that using this information, the people we are tracking will see what we are looking at, and much more worryingly, what we are not looking at. This could let people see where our forces are and what they're doing. That's putting our boys at risk." So, in other words, it boils down to the fact that for six months, all the secret spy operations there have been on open satellite TV, washing over Europe. Holy mackerel! I know it's unbelievable, but it's from the Guardian in Great Britain, well respected, and it's a it's the number one item on Matt Drudge's site. And I caught it just before airtime, thanks to a good friend of mine. Un unblinking, believable. Oh man! 
 
 U.S. Air Force MC-130H transport plane carrying 10 people crashed on takeoff in Afghanistan Wednesday. Now we have three Americans dead. Seven others escaped with rather minor injuries. A crash, the deadliest in the Afghan campaign since seven Marines were killed in January, did not appear to have been caused by hostile fire. The jury, in its seventh day of deliberating Arthur Andersen's obstruction of justice trial, said it was deadlocked. But the judge told them, "Get back to work. Anyway, don't care if you're deadlocked, really. Go back to work." And they said, "We're not able to reach a unanimous decision." But the you know the judge said, "Try harder, I guess." 
 
@@ -262,7 +262,7 @@ And the reason I asked about that was because I have since I've been listening t
 I suppose that's true. Yes.
 
 [00:32:35] Caller 4 (Brian):  
-Although I don't know exactly what you thought of the book, or if you felt that if if it had any credence, or if it was baloney.
+Although I don't know exactly what you thought of the book, or if you felt that if it had any credence, or if it was baloney.
 
 [00:32:46] Art Bell:  
 But I thought, if you want to know the truth, I thought both. You know, some of it I thought baloney. Some of it I give some credence to.
@@ -827,7 +827,7 @@ It was actually a sentence.
 That the absolute essentials for all the matter, everything that we experience, is latent within the vibratory cycles of light.
 
 [01:13:00] Art Bell:  
-Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was created, and and and there was a world, and this world was populated by you say dinosaurs and man at the same time. Ah, and and then and then I'm trying to get a concept of what was like pre-, pre-flood. In other words, was it all tropical? Were the climate different? Certainly, you've said and demonstrated, I think, that the pressure, the atmospheric pressure, was different. But what was world like?
+Oh, a single word, light. Okay. Ah, so then, ah, there there was, what was created, and there was a world, and this world was populated by you say dinosaurs and man at the same time. Ah, and and then and then I'm trying to get a concept of what was like pre-, pre-flood. In other words, was it all tropical? Were the climate different? Certainly, you've said and demonstrated, I think, that the pressure, the atmospheric pressure, was different. But what was world like?
 
 [01:13:38] Carl Edward Baugh:  
 Well, first of all, the dinosaurs in that world were absolutely necessary. When you take the increments, the parameters of that world, we know that we had additional atmospheric pressure. But when it was something else, NASA admits readily in their technical data that we're losing the Earth's electromagnetic field. The intensity of that field.
@@ -988,7 +988,7 @@ Until he died, yes, big girl, and she had not even reached her growth spurt yet 
 Wow.
 
 [01:22:30] Carl Edward Baugh:  
-Max Palmer was 8 feet 2 inches tall. His mother was five two. His father was maybe five six. That was aberrant, but the genetic potential is there. Now, there is a secondary. You ask how how tall was man? How big could man get?
+Max Palmer was 8 feet 2 inches tall. His mother was five two. His father was maybe five six. That was aberrant, but the genetic potential is there. Now, there is a secondary. You ask how tall was man? How big could man get?
 
 [01:22:50] Art Bell:  
 Right.
@@ -1605,7 +1605,7 @@ Yeah.
 But I asked him to check Art Bell, and amazingly, he found in the Book of Genesis in relation to some of the work we're doing, encoded your name, Art Bell, at 879 skip sequence, six letters, just all running together in the Hebrew, and the odds that that could be accidentally programmed there is 113.39 million to 1. Then I had him check radio and talk and show. All of those came in, broadcaster seven letters, 2.49 billion to 1 odds, premier, all of those. So you are encoded in the book of Genesis.
 
 [02:23:33] Art Bell:  
-All right, I'm going to stop you right there and just ask you another question. I'm not even going to respond to that. Considering that several species are being driven to extinction every day, and assuming that we have lost perhaps millions of species in the past, why are there so many species today? And and and back then, how did Moses squeeze them all on the ark? And if he did get them all on the ark, how did he tend to them during that long period when he had to?
+All right, I'm going to stop you right there and just ask you another question. I'm not even going to respond to that. Considering that several species are being driven to extinction every day, and assuming that we have lost perhaps millions of species in the past, why are there so many species today? And back then, how did Moses squeeze them all on the ark? And if he did get them all on the ark, how did he tend to them during that long period when he had to?
 
 [02:24:05] Carl Edward Baugh:  
 Now we're getting down to serious business. First of all, it wasn't Moses. That's a different name.
@@ -1800,7 +1800,7 @@ Oh, it's not. It's not the show that's on right now that I'm listening to.
 Yes, it is.
 
 [02:39:10] Caller 13:  
-Oh, it is. Okay, so oh, it's recorded ahead of time. Okay, I'm sorry. Okay, I have two questions. The first one, I don't understand why Noah used sets of twos, right? Because if if you were to like produce people or I mean animals,
+Oh, it is. Okay, so oh, it's recorded ahead of time. Okay, I'm sorry. Okay, I have two questions. The first one, I don't understand why Noah used sets of twos, right? Because if you were to like produce people or I mean animals,
 
 [02:39:27] Art Bell:  
 Dear, it takes two to tango. I mean, it's not

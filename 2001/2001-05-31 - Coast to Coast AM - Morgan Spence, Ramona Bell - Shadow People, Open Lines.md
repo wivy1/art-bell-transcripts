@@ -2729,7 +2729,7 @@ Not to worry. Well, I hope that I hope you can figure out what you're seeing. I 
 But this vortex thing-if you could really do some stuff on that, because like my research and my cross-referencing and everything-that's the one area I haven't really dabbled in, and I was just getting to hit to that. I just
 
 [03:25:11] Art Bell:  
-Well, it makes sense. Listen on the air. It makes sense. Vortices make sense. We live in a planet that where where magnetism and gravity are basic effects, like the wind and the rain. You know the elements. These are part of what we live with on Earth, and there are areas of anomalous behavior. And these areas of anomalous behavior, I think, like like the Bermuda Triangle, for example. These areas are not a surprise to me. It would be a surprise if we didn't have them. There are a lot of magnetically anomalous areas on the globe, and strange things do happen in these areas. On the international line, you're on the air. Where are you, please?
+Well, it makes sense. Listen on the air. It makes sense. Vortices make sense. We live in a planet that where magnetism and gravity are basic effects, like the wind and the rain. You know the elements. These are part of what we live with on Earth, and there are areas of anomalous behavior. And these areas of anomalous behavior, I think, like the Bermuda Triangle, for example. These areas are not a surprise to me. It would be a surprise if we didn't have them. There are a lot of magnetically anomalous areas on the globe, and strange things do happen in these areas. On the international line, you're on the air. Where are you, please?
 
 [03:26:09] Caller 18 (George):  
 Well, fabulous. This is George calling from Oslo, Norway.
@@ -2798,7 +2798,7 @@ Actually, it was it was for me it was extremely easy because for our university 
 you sound like you're next door.
 
 [03:29:18] Caller 18 (George):  
-Well, are you sound like like I'm talking to somebody just down the hall? It's just fabulous.
+Well, are you sound like I'm talking to somebody just down the hall? It's just fabulous.
 
 [03:29:23] Art Bell:  
 Precisely. I get calls that are much, much worse than this in quality that come from 25 miles away.

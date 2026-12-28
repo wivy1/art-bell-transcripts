@@ -245,7 +245,7 @@ A burn. I'm going to have to think about that one. A burn. All right, Whitley. H
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
-But we ought to play that Johnny Cash, “The Highwayman.” That's all about reincarnation, you know. It might even be what we're talking about right now. I don't know. They are here. They're with us, or we're with them. At any rate, we will be right back. It's an interesting little tidbit. Last night, prior to the program, I got a quick email from Jaime Maussan. Jaime is was the the anchor of the Mexican *60 Minutos*, and he said, "Hey, Art, you know, it's interesting that you should be coming back now." He said, "I don't I don't know about America," but he said, "Down here in Mexico, it's going crazy, and the Mexican press isn't, or the Mexican press rather, is reporting on it, but the American press isn't."
+But we ought to play that Johnny Cash, “The Highwayman.” That's all about reincarnation, you know. It might even be what we're talking about right now. I don't know. They are here. They're with us, or we're with them. At any rate, we will be right back. It's an interesting little tidbit. Last night, prior to the program, I got a quick email from Jaime Maussan. Jaime is was the anchor of the Mexican *60 Minutos*, and he said, "Hey, Art, you know, it's interesting that you should be coming back now." He said, "I don't I don't know about America," but he said, "Down here in Mexico, it's going crazy, and the Mexican press isn't, or the Mexican press rather, is reporting on it, but the American press isn't."
 
 [00:24:47] Whitley Strieber:  
 No,
@@ -254,7 +254,7 @@ No,
 And he was wondering if it was, you know, similar here, and so that was kind of interesting, and in a sort of a blind way, he just put a stamp on a lot of what you just said. It's going nuts down there.
 
 [00:24:58] Whitley Strieber:  
-Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the helicopter, the the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
+Ern, before we go on, I want to. People are writing me emails asking where to find this on my website. You know, the news changes every day on the site, and this is not today's news. They need to put British Columbia into the search engine, and the helicopter, the helicopter we're going to talk about, they need to put the word Brighton into the search engine, and they'll get all of those stories that way. But you know, I did not know until this moment that it's going so big down in Mexico. I knew about the UK. It's big in Canada, in the UK. It's happening across the US. There was even, as I said or alluded to earlier, a police helicopter taping a UFO in the UK. The jury is in on this stuff, and yet the American media is dead silent. I think it's a controlled media. I don't think it's really free anymore in any sense that we used to be. And one of the things that they don't like to talk about is this. And it could be, of course, that they don't want to talk about it because it's now obvious that they've been laughing about it for years and blowing it off, and that's wrong. They've made a mistake.
 
 [00:26:10] Art Bell:  
 Well, but see, that's the way all news departments treat it, Whitley, if a story like this comes in, it's used as a kicker. I don't care how serious it is. You know, somebody got abducted. They'll forget the burns and the marks and all the rest of it. It's just a kicker story. You know, something to make people laugh at the end of a newscast. That's all.
@@ -522,7 +522,7 @@ Is that wound in the principles, understandings, and teachings of? the practice,
 I believe that every tradition and culture, no matter what the religious teachings are, okay, have the spirit, the soul, and the reincarnation thereof.
 
 [00:48:21] Art Bell:  
-If I was a complete neophyte, which I'm not, because I have personal, close-in experience with the craft, as it were, but if if I were a complete neophyte and I and I said to you, "Come on, magic, give me a break. That stuff I see on TV or in the movies, magic is hooey. Magic is baloney. Magic is a carnival thing. It's not real. It's not real. Convince me. Convince me. It's real.
+If I was a complete neophyte, which I'm not, because I have personal, close-in experience with the craft, as it were, but if I were a complete neophyte and I and I said to you, "Come on, magic, give me a break. That stuff I see on TV or in the movies, magic is hooey. Magic is baloney. Magic is a carnival thing. It's not real. It's not real. Convince me. Convince me. It's real.
 
 [00:48:51] Evelyn Paglini:  
 Well, if you were talking about the stage magician, I would have to agree.
@@ -612,7 +612,7 @@ Here's an email I got from somebody earlier tonight, and they say that their lif
 I'll tell you. First of all, most people, after a period of time, will realize whether they're in a negative cycle or if they are under psychic attack. Your own inner being, your own senses, your skin acts like a radar. It will tell you. Your guts inside will tell you there's something wrong. This is not a cycle.
 
 [00:54:39] Art Bell:  
-Okay. Well, this person really, really does feel something is wrong. I mean, can you, you know, the the old songs and sayings about running into the wrong person and doing the wrong thing and having a spell put on you. These spells are real; they can be done.
+Okay. Well, this person really, really does feel something is wrong. I mean, can you, you know, the old songs and sayings about running into the wrong person and doing the wrong thing and having a spell put on you. These spells are real; they can be done.
 
 [00:54:54] Evelyn Paglini:  
 These spells are not only real; they are being done, have always been, and will continue to be by those practitioners who will want to harm another individual. Yes, they work.
@@ -813,7 +813,7 @@ Essential oils, another tool.
 Another tool. They are not only used for anointing, right? But they can be used for the consecration of your instruments, the consecration of the image candles that you would be using. They are worn. They are placed on your chakras in order to open up a specific area of your chakra, they are also used when you are going to call down, evoke, or invoke a deity, a spirit, an entity. So there's multi uses. Not only can you use them in the home to create an atmosphere to bring in a vibration, you can also use it to put again a protectant. Rosemary and rose geranium are excellent, as well as myrrh for a protectant. I mean, if you want to protect yourself from evil and negativity coming through, take any one of those oils I mentioned. Draw a circle, place a four quarter cross right in the center, and then state out loud and firmly that there is no evil or negativity that can cross this threshold, and do likewise by placing it, let's say, on the headboard of your bed or on the wall if you don't have a headboard. Once again, draw a circle, place a cross in the center of it, and then this time say there is no evil or negativity that can cross this barrier.
 
 [01:10:10] Art Bell:  
-I wonder sometimes how much evil there is. You know, I've interviewed some of the the real McCoy, best exorcists in the world, and many involved with the church, and they assure me that evil is not only all around us, Evelyn, but that it is on the increase.
+I wonder sometimes how much evil there is. You know, I've interviewed some of the real McCoy, best exorcists in the world, and many involved with the church, and they assure me that evil is not only all around us, Evelyn, but that it is on the increase.
 
 [01:10:30] Evelyn Paglini:  
 It is rampant.
@@ -1188,7 +1188,7 @@ Isn't a person likely to overdo it? I mean, you gave us cautions there. You don'
 You're not going to do it wrong because if you're coming from love, if you're coming from spirit, if you're coming from essence and balance, then what you are going to say to that person is that when you come to me, there is safety, there is goodness, there is protection, there is understanding, there is humor. In other words, you're drawing that person to you because you care, because you know you love them, and you want them to not have fear of being in love with you. So it's not going to go wrong unless you are forcing that individual.
 
 [01:35:32] Art Bell:  
-Well, that's kind of where I was going. In other words, when when you are when you have unrequited love, when you are just absolutely passionately consumed by somebody, what you envision and what you wish is liable to be way over the top in terms of what you need to do, isn't it?
+Well, that's kind of where I was going. In other words, when you are when you have unrequited love, when you are just absolutely passionately consumed by somebody, what you envision and what you wish is liable to be way over the top in terms of what you need to do, isn't it?
 
 [01:35:51] Evelyn Paglini:  
 Yes, and if you're a good practitioner and you're going against and out of balance, you will succeed.
@@ -2095,7 +2095,7 @@ Off? Attach itself to you, absolutely, especially while you're blossoming, while
 So not only what as you're healing yourself, you have to be you have to be more you have to be very careful of what's around.
 
 [02:22:20] Evelyn Paglini:  
-It's like taking a shower, honey. Once you remove a negativity and you start to open yourself and blossom, if you if if you walked outside, you'd catch a cold. So you have to towel dry and put something on. The removal of the negativity is one thing. You forgot to do the second. You forgot to put the shield up.
+It's like taking a shower, honey. Once you remove a negativity and you start to open yourself and blossom, if you walked outside, you'd catch a cold. So you have to towel dry and put something on. The removal of the negativity is one thing. You forgot to do the second. You forgot to put the shield up.
 
 [02:22:39] Caller 5 (Tammy):  
 Well, they don't tell you that, Neola.
@@ -2221,7 +2221,7 @@ Through their eyes, huh? Well, I'll tell you something. I have four cats. We hav
 And that's why magically they are used so often as protectant,
 
 [02:27:01] Art Bell:  
-Yes. So they can be your eyes, and and what else? I mean,
+Yes. So they can be your eyes, and what else? I mean,
 
 [02:27:08] Evelyn Paglini:  
 And they can also be like I had used before, the panther.

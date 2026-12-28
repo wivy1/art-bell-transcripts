@@ -2270,7 +2270,7 @@ With that
 With that man design.
 
 [02:40:07] Caller 3 (Susan):  
-There's one researcher in particular who who runs that circuit for us. Okay, but he didn't run it back to the heart. Yeah, I guess he did. Thank you. I'll let you go.
+There's one researcher in particular who runs that circuit for us. Okay, but he didn't run it back to the heart. Yeah, I guess he did. Thank you. I'll let you go.
 
 [02:40:15] Art Bell:  
 All right. Take care. Somebody, Todd in Nashville, Tennessee asks an interesting question, and that is, do you notice any difference between the effect of heart recipients and the effect of multiple-I mean, sometimes it's hearts and lungs and multiple organs. We're doing some amazing things. Is the effect at all magnified, or is there not enough research yet with multiple transplants?

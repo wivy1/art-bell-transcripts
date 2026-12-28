@@ -563,7 +563,7 @@ Well, in the case of Nikola Tesla, he found that because the Earth itself was in
 All right, that was the good Tesla. The bad Tesla that I've heard about actually claimed to be able to create earthquakes. In fact, there's some documentation indicating he did create an earthquake.
 
 [01:10:23] Mark McCandlish:  
-Well, there is a device. In fact, if you write for the catalog that's available from Tesla Society, based in Colorado Springs, you can get the original patents for the device, and it's actually a rather small device. It I think it involves a sort of solenoid type of mechanism, and the idea is that you say if you have a brick building, that brick building has a certain resonant frequency, and basically what this little device does is it's very much like a little electrically stimulated hammer that that will pound on the side of the building, and then it'll sit there and it'll listen for the echo of that sound to come resonating back to the point of origin, and the moment that it does, it will begin to time that echo so that each time the pulse goes out again, it also strikes another blow, and so that each time it goes out, it turns into a feedback loop where you're getting more and more energy that is being added to that pulse and that echo, and it begins to hit the resonant frequency of the entire building and will cause it to shatter just like a crystal glass.
+Well, there is a device. In fact, if you write for the catalog that's available from Tesla Society, based in Colorado Springs, you can get the original patents for the device, and it's actually a rather small device. It I think it involves a sort of solenoid type of mechanism, and the idea is that you say if you have a brick building, that brick building has a certain resonant frequency, and basically what this little device does is it's very much like a little electrically stimulated hammer that will pound on the side of the building, and then it'll sit there and it'll listen for the echo of that sound to come resonating back to the point of origin, and the moment that it does, it will begin to time that echo so that each time the pulse goes out again, it also strikes another blow, and so that each time it goes out, it turns into a feedback loop where you're getting more and more energy that is being added to that pulse and that echo, and it begins to hit the resonant frequency of the entire building and will cause it to shatter just like a crystal glass.
 
 [01:11:30] Art Bell:  
 Good Lord!
@@ -683,7 +683,7 @@ As you know, that it's like a big umbrella. You have all these vanes that go out
 Yep.
 
 [01:22:42] Mark McCandlish:  
-For 400 bucks, it'll put out almost half a million volts. Now, if you run that half a million volts through a Tesla coil, that jumps it up to over a million. Now you're really in business. And what you do is you have a rotating spark gap at the bottom of this central column that houses your Van de Graaff generator.
+For 400 bucks, it'll put out almost 500,000 volts. Now, if you run that 500,000 volts through a Tesla coil, that jumps it up to over a million. Now you're really in business. And what you do is you have a rotating spark gap at the bottom of this central column that houses your Van de Graaff generator.
 
 [01:23:02] Art Bell:  
 Yes, sir.
@@ -956,7 +956,7 @@ So the faster you go, the faster you go, and the less mass you have.
 True. Yeah. So it's basically just taking the whole idea that Einstein had and turning it on its head.
 
 [01:53:52] Art Bell:  
-All right. Very quickly, Art. I'm a W. I've got some comments about what has been mentioned about the Tesla coil. I built a Tesla coil when I was in the ninth grade, I took first place in our state science fair. My dad was a Ph.D. in EE and helped me. The actual transformer was easy to wind, but the important part was the oscillator. A Tesla coil is not just a transformer; it must be a virtually broadcast at close to radio frequency. When I fired up this coil, the output was over two million volts. I could hold it in my hand, and it would glow. During judging, people from as far away as five miles complained of TV and radio interference. From past shows, frequency and the bismuth metal layers. Mark's Van de Graaff generator will produce high voltage, but static charge is frequency independent. In other words, all over the place, and I doubt it would create the lift that he needs. He should drop the Van de Graaff idea and stick with the Tesla coil.
+All right. Very quickly, Art. I'm a W. I've got some comments about what has been mentioned about the Tesla coil. I built a Tesla coil when I was in the ninth grade, I took first place in our state science fair. My dad was a Ph.D. in EE and helped me. The actual transformer was easy to wind, but the important part was the oscillator. A Tesla coil is not just a transformer; it must be a virtually broadcast at close to radio frequency. When I fired up this coil, the output was over 2 million volts. I could hold it in my hand, and it would glow. During judging, people from as far away as five miles complained of TV and radio interference. From past shows, frequency and the bismuth metal layers. Mark's Van de Graaff generator will produce high voltage, but static charge is frequency independent. In other words, all over the place, and I doubt it would create the lift that he needs. He should drop the Van de Graaff idea and stick with the Tesla coil.
 
 [01:54:56] Mark McCandlish:  
 Well, I suppose the one point that he's missed here is that the electrical power that's going into the Tesla coil is first coming from the Van de Graaff generator, is going through the Tesla coil, which then steps up the voltage, and the voltage then goes from there to the capacitor section.
@@ -1613,7 +1613,7 @@ Did you discover this in a laboratory environment or mathematically?
 This is reviewing the information, you know, basic physics information.
 
 [02:40:05] Mark McCandlish:  
-Well, well, it is true that if a photon strikes certain materials, that it will basically decay or come apart, forming an electron and a positron, both of which have mass. So it does kind of make one wonder how can a particle with no mass or a quantum packet with no mass yield two smaller particles that that do have mass? It's an interesting.
+Well, well, it is true that if a photon strikes certain materials, that it will basically decay or come apart, forming an electron and a positron, both of which have mass. So it does kind of make one wonder how can a particle with no mass or a quantum packet with no mass yield two smaller particles that do have mass? It's an interesting.
 
 [02:40:29] Caller 13 (Carlos):  
 Well, it's because of the inertial field, you see, that they can interact with each other. It is because of the mass that the brute force mass particles have, that the lighter particles, such as photons, have, that make it possible for them to interact with each other, like two particles having mass and their inertial field forming a gravitational field between them.

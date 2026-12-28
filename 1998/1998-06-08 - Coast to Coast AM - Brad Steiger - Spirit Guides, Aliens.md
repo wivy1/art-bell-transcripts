@@ -1366,7 +1366,7 @@ Huh. Again, common thing, I guess.
 Yeah. It's becoming a common thing. And again, just think about this, because I can't give any definite know what the numbers mean. It may mean something to you, but I think what it is saying is pay attention. Now is the time. The time is now, and you know this is a time to be aware. This is a time to be really acutely perceptive of your environment and your opportunities. And I think we are approaching a time, a moment of truth, a moment of decision.
 
 [01:57:12] Caller 7 (Diesel):  
-Very true. I live by a little saying: recognize the now. And I always take time, you know, no matter how the day is going, just to kind of stop and just you know get out of that that number sequence that we've kind of created and just sort of watch the world go by.
+Very true. I live by a little saying: recognize the now. And I always take time, you know, no matter how the day is going, just to kind of stop and just you know get out of that number sequence that we've kind of created and just sort of watch the world go by.
 
 [01:57:29] Art Bell:  
 I wonder if maybe the numbers might have something to do, Brad, with the geometric patterns. If there might be a relationship.

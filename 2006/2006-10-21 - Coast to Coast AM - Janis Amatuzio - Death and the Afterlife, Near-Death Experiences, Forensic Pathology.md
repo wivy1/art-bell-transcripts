@@ -697,10 +697,10 @@ The long sleep. In other words, nothingness?
 Well, I can tell you after listening to families for as many years as I have, I have really begun to wonder if there isn't something else out there that is stunning. I've got to tell you, three weeks ago, I was lecturing on this subject to a group of cardiac arrest survivors. Now let me tell you what a scary audience, because these are the real deal. I mean, they came with their the paramedics who had resuscitated them, the cardiologists that had, you know, helped run the medical part of this. And I presented some of the stories and experiences that families have told me about. And a man came up to me. He must have been in his late sixties, early seventies. He had a name tag on that said "Pat - Survivor," and with tears in his eyes, he said, "How did you know?" And I looked at him, and he said, "You know, you got it right." And I said to him, "Tell me, how do you know?" And he said, "Doctor, I had a cardiac arrest on an airplane. I was gone eight and a half minutes before this." And he pointed to this big burly man next to him, this paramedic, shocked me, and the tears just streamed down his face. He was so emotional. He recomposed himself and he said, "May I tell you what it was like?" I said, "Oh, please do." He said, "Doc, you drop all religion like shedding your clothes." He said, "God isn't a man or a woman. God is bigger than that." And then he said, "I still resent coming back. It's so nice there." And he said, "You know, I saw my life, and I realized I have a mission, and that's why I'm back here." And I said, "Well, what is it?" He said, "I don't remember, but you know, it's supposed to be that way." He said, "You know, when you go there, you leave all man-made stuff behind."
 
 [01:07:27] Art Bell:  
-Oh, I can buy into that, but I let me stop you and ask you: Was this eight and one half minutes of clinical death?
+Oh, I can buy into that, but I let me stop you and ask you: Was this 8.5 minutes of clinical death?
 
 [01:07:37] Janis Amatuzio:  
-I believe this was eight and one half minutes of an abnormal cardiac rhythm, like ventricular fibrillation.
+I believe this was 8.5 minutes of an abnormal cardiac rhythm, like ventricular fibrillation.
 
 [01:07:43] Art Bell:  
 Oh, okay.

@@ -785,7 +785,7 @@ In other words, how far ahead is that? Because right now the signs, I mean, the 
 Yeah, I realize the canaries are dropping like flies. I realize that we've got global warming and there's chunks of ice, like you know, melting and breaking.
 
 [00:26:47] Art Bell:  
-Right. So so so then, when does it get better?
+Right. So then, when does it get better?
 
 [00:26:51] Caller 4:  
 The better part is around the corner, and I would say maybe in 10 years. What I saw was something that flashed upon me.
@@ -1760,7 +1760,7 @@ Yeah. Yeah.
 Which is very harmful to a living organism.
 
 [01:32:33] Art Bell:  
-Yeah. Well, when you tried it with plants, and then you said an organism, what what happened?
+Yeah. Well, when you tried it with plants, and then you said an organism, what happened?
 
 [01:32:38] David Anderson:  
 Well, what was interesting when we first did our experiment with plants, you know, we have a spherical field. When initially, when we started our experiment, only those seedlings that were located at the very core of the field survived the experiment. Now, as we get better and better with the field, you know, when we did our first test, we put we we used a set of seedlings that had a very predictable germination and life cycle, and we were able to demonstrate, you know, the acceleration and slowdown factor. But we also, at the same time, destroyed 90% of the sampling of seedlings that were inside the field, almost in every experiment.
@@ -2228,7 +2228,7 @@ Don't have it's not your classical plasma generator where you're going to have a
 Your con control system. It seems to me we must be a very interesting control. I was kind of wondering if you're employing a SQUID interface with any of this.
 
 [02:02:42] David Anderson:  
-No, but you're right. The control the the control interface is is probably when when you look at our research beyond beyond the theoretical and some of the experimental applications that we're doing. One of the biggest one of the most complicated parts of our system, honestly, is the control. I mentioned that we had six injector arrays, injectors around the field. They're actually injector sensor arrays. I'm trying to think if we have an image. We might have some images of that on our website. You might take a look there.
+No, but you're right. The control the the control interface is is probably when you look at our research beyond beyond the theoretical and some of the experimental applications that we're doing. One of the biggest one of the most complicated parts of our system, honestly, is the control. I mentioned that we had six injector arrays, injectors around the field. They're actually injector sensor arrays. I'm trying to think if we have an image. We might have some images of that on our website. You might take a look there.
 
 [02:03:09] Art Bell:  
 Young lady, may I ask you a question?
@@ -2264,7 +2264,7 @@ One of the questions I had is, are you seeing any residual field diffusion, in a
 Okay, when you say diffusion, I can interpret that a couple different ways. When you say the field, do you see the field spilling over or becoming unstable at specific parameters or interfaces?
 
 [02:04:41] David Anderson:  
-Yes. Yes, absolutely. And actually, this is the biggest area. Matter of fact, I hope it may be possible. If you have some experience in this area, you might send an email off to the side. But it's our greatest challenge right now. When we when we begin to across that boundary layer, when we create a retarded time rate on the other side of the layer, when we retard, that's where the field gets unstable, and we don't know why. What happens is, typically, let me say the boundary of the field has an outer diameter and inner diameter. What happens is when we retard the time rate so far, we get fluctuations in the inner diameter. When we get that fluctuation in the inner diameter, it essentially collapses when we retard the time rate too much, and that Doppler effect that is typically constrained in the thin boundary layer of the field now is extended across a wider area of the field closer to the center of the core. And when those when when our samples are inside the field and they're exposed to that part of the core, that is where they're damaged. They're damaged by the Doppler effect because anytime you have a time rate divergence, when you look at it, and you have a time rate divergence across a layer of space, it also has the effect of Doppler in both in an up and down direction depending on which way you're going and where you're modulating the field, and that's what we don't understand.
+Yes. Yes, absolutely. And actually, this is the biggest area. Matter of fact, I hope it may be possible. If you have some experience in this area, you might send an email off to the side. But it's our greatest challenge right now. When we when we begin to across that boundary layer, when we create a retarded time rate on the other side of the layer, when we retard, that's where the field gets unstable, and we don't know why. What happens is, typically, let me say the boundary of the field has an outer diameter and inner diameter. What happens is when we retard the time rate so far, we get fluctuations in the inner diameter. When we get that fluctuation in the inner diameter, it essentially collapses when we retard the time rate too much, and that Doppler effect that is typically constrained in the thin boundary layer of the field now is extended across a wider area of the field closer to the center of the core. And when those when our samples are inside the field and they're exposed to that part of the core, that is where they're damaged. They're damaged by the Doppler effect because anytime you have a time rate divergence, when you look at it, and you have a time rate divergence across a layer of space, it also has the effect of Doppler in both in an up and down direction depending on which way you're going and where you're modulating the field, and that's what we don't understand.
 
 [02:06:01] Caller 7 (Anne):  
 You're using just standard interferometric methods in controlling this, or is it a distributed system or a smart system, or using fuzzy logic?
@@ -2369,7 +2369,7 @@ I was wondering within the parameters of the device where you are finding troubl
 Okay, well that's enough. Let's hold it right there. A pulse to stabilize. Does that make any sense?
 
 [02:10:57] David Anderson:  
-Yeah, actually, actually we do that today. When I talk about modulating the field with our with with our laser array, we do have a pulse configuration employed today. All right, we're still experiencing many problems with stability when we retard or slow down the time rate.
+Yeah, actually, actually we do that today. When I talk about modulating the field with our with our laser array, we do have a pulse configuration employed today. All right, we're still experiencing many problems with stability when we retard or slow down the time rate.
 
 [02:11:11] Art Bell:  
 All right, what about transportation from one physical location to another, not just through time, but through space, obviously as well?
@@ -2480,7 +2480,7 @@ Actually, actually, technically, technically nothing. Technically, nothing would
 So, in other words, as you can take a revolver and put it to your head and blow yourself away and cease to exist in all practical ways.
 
 [02:18:12] David Anderson:  
-The only, the only, the only. First off, if if it's through relativistic physics, travel into negative time. If we accomplish that using relativistic physics, then there is no reason why you couldn't travel to the past and alter the past. Now, there is some speculation that says, well, if you do travel to the past, you end up in a parallel universe in a version of reality that's separate from the other parallel universe that's running on where you didn't go back.
+The only, the only, the only. First off, if it's through relativistic physics, travel into negative time. If we accomplish that using relativistic physics, then there is no reason why you couldn't travel to the past and alter the past. Now, there is some speculation that says, well, if you do travel to the past, you end up in a parallel universe in a version of reality that's separate from the other parallel universe that's running on where you didn't go back.
 
 [02:18:41] Art Bell:  
 Ah, so you won't disturb the timeline, the main timeline.

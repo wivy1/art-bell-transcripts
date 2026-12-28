@@ -1919,7 +1919,7 @@ Although I had a car that threw one when I was young.
 We, if I can build this thing to the commercial quality that we have every day in the automobile engine, we're going to have a device that has equal reliability. I mean, you can get 100, 200 thousand miles out of these engines these days.
 
 [01:39:27] Art Bell:  
-That's true. That's true. And but you know, I mean, the first application seems like the one you're working on, the backpack. But my God, James, how would you control? I mean, people right now bump into each other on sidewalks. They bump into each other in automobiles, and at the rate of fifty thousand or better a year, kill themselves in car crashes. If they were, if we were filling the sky like little bees from a hive,
+That's true. That's true. And but you know, I mean, the first application seems like the one you're working on, the backpack. But my God, James, how would you control? I mean, people right now bump into each other on sidewalks. They bump into each other in automobiles, and at the rate of 50,000 or better a year, kill themselves in car crashes. If they were, if we were filling the sky like little bees from a hive,
 
 [01:40:03] James Cox:  
 Incidentally, bees never collide. If you notice, bees have figured out how to do it. Humans ought to be able to do it.
@@ -2381,7 +2381,7 @@ Yes, then obviously
 $100 purchases each, I'd be in good shape.
 
 [01:58:49] Art Bell:  
-You'd be in good shape. All right, Fritz in Phoenix, Arizona says hi, Art. According to my math, the personal lifter should be able to lift one of the cement test blocks off the ground. Has he tried to lift anything lighter than one hundred and fifty pounds? And if not, why not?
+You'd be in good shape. All right, Fritz in Phoenix, Arizona says hi, Art. According to my math, the personal lifter should be able to lift one of the cement test blocks off the ground. Has he tried to lift anything lighter than 150 pounds? And if not, why not?
 
 [01:59:06] James Cox:  
 The answer is absolutely yes. I have levitated heavy mass or lighter masses completely off the ground.
@@ -2612,7 +2612,7 @@ Or IT, and incidentally, his access to the media by just offering a name. I'm go
 You need a snappy name.
 
 [02:07:39] James Cox:  
-And now we know what it is. It's called the Segway. And he says it cost him a hundred billion dollars to develop it. It goes 15 miles per hour. It's a scooter. I saw Vice President Cheney.
+And now we know what it is. It's called the Segway. And he says it cost him $100 billion to develop it. It goes 15 miles per hour. It's a scooter. I saw Vice President Cheney.
 
 [02:07:51] Art Bell:  
 Well, it's more than a scooter.

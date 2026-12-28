@@ -1256,7 +1256,7 @@ Oh, okay. Well, not too far from you, over in El Paso.
 El Paso, Texas.
 
 [01:45:00] Caller 6:  
-Yeah, I'm. I'm a dinosaur. I'm one of the programming dinosaurs Gary's talking about. Speaks COBOL, Assembler, Fortran, and all those dead languages. And believe me, he's understating the degree of the problem and what has happened over the last, in my case, 26 years. Some of us had the good sense to see what was coming, but in every case, we would get overruled, gone behind our backs, have the code ripped out, have the space ripped out, and it's just. I don't even know what the word I'm looking for is. Malicious negligence.
+Yeah, I'm a dinosaur. I'm one of the programming dinosaurs Gary's talking about. Speaks COBOL, Assembler, Fortran, and all those dead languages. And believe me, he's understating the degree of the problem and what has happened over the last, in my case, 26 years. Some of us had the good sense to see what was coming, but in every case, we would get overruled, gone behind our backs, have the code ripped out, have the space ripped out, and it's just. I don't even know what the word I'm looking for is. Malicious negligence.
 
 [01:45:43] Art Bell:  
 Well, programmers are pretty smart people. Shouldn't they have seen what would? I mean, even if you take it from after the punch card days and when we finally got into real computers, at that point, shouldn't the alarm bells have been going off?

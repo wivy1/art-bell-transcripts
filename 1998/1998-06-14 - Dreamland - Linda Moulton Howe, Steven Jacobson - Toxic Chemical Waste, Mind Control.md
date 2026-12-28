@@ -474,7 +474,7 @@ Sure can. You remember the radio broadcast? Well, of The War of the Worlds.
 Of course.
 
 [00:47:55] Steven Jacobson:  
-Okay, 1938. That that famous broadcast for your listeners who may not be familiar with it, it was H. G. Wells's, excuse me, War of the Worlds that Orson Welles adapted and dramatized as a news broadcast. It was presented as a news broadcast
+Okay, 1938. That famous broadcast for your listeners who may not be familiar with it, it was H. G. Wells's, excuse me, War of the Worlds that Orson Welles adapted and dramatized as a news broadcast. It was presented as a news broadcast
 
 [00:48:14] Art Bell:  
 With disclaimers.

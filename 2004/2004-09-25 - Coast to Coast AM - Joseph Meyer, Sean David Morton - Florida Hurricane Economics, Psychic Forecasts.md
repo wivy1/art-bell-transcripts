@@ -1665,7 +1665,7 @@ There are well, it's I'm good at this. It's one of the reasons why it survived s
 I remember that, and I remember a lot of people credited you very highly with that because I got a lot of those emails. So we ought to touch on the stock market. But one, just one other hard question. All right, your biggest failure, your biggest miss. What?
 
 [02:19:40] Sean David Morton:  
-Biggest miss. I think the biggest. I think it's let's well let's talk about the stock market. I think one of the things that I've gotten you know I got I've gotten wrong this year is that I thought that the I thought the market would go. I mean, it's not my biggest failure, but I mean, I thought that the market would go to eleven thousand and that we'd see a huge rally before the election,
+Biggest miss. I think the biggest. I think it's let's well let's talk about the stock market. I think one of the things that I've gotten you know I got I've gotten wrong this year is that I thought that the I thought the market would go. I mean, it's not my biggest failure, but I mean, I thought that the market would go to 11,000 and that we'd see a huge rally before the election,
 
 [02:19:57] Art Bell:  
 Right?

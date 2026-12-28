@@ -1879,7 +1879,7 @@ Yes, we did. We discussed with a couple officers. One of them, who was fairly hi
 Caller, you obviously are familiar with what this man was, what Vance was doing. Does what he's saying ring true to you?
 
 [01:36:17] Caller 7:  
-Yeah, it does. When you look at the people that are in that that business, sometimes they will buy their wits alone give America what it needs. This sounds like an instance where they weren't able to produce a product that would get submitted. Though it just wasn't in a format appropriate to the system.
+Yeah, it does. When you look at the people that are in that business, sometimes they will buy their wits alone give America what it needs. This sounds like an instance where they weren't able to produce a product that would get submitted. Though it just wasn't in a format appropriate to the system.
 
 [01:36:43] Art Bell:  
 Were you in a similar intelligence field in the military or out of it or in the NSA or whatever?

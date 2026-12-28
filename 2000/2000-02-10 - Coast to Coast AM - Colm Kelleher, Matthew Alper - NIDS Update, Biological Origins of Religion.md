@@ -286,7 +286,7 @@ This is such a mystery.
 Over over 50 years, yes.
 
 [00:31:09] Art Bell:  
-Such a complete mystery. It just leaves one boggled as you think about it, because you really run through the possibilities, and it just doesn't sound like our military. Even though we know the military is at Area 51, we know there there was there was a story indicating they moved, in fact, into Utah somewhere, and so this part of the country is active that way as well. It's just how do you tear all this apart and ever get to the bottom of it?
+Such a complete mystery. It just leaves one boggled as you think about it, because you really run through the possibilities, and it just doesn't sound like our military. Even though we know the military is at Area 51, we know there was a story indicating they moved, in fact, into Utah somewhere, and so this part of the country is active that way as well. It's just how do you tear all this apart and ever get to the bottom of it?
 
 [00:31:37] Colm Kelleher:  
 Well, we've got pretty reliable testimony, as I mentioned, going back to the 1940s and '50s, and the kinds of performances we're talking about that are that go back that far would probably be inconsistent with military technology. There is definitely you can make a strong argument in the late 1990s that the military would have very advanced technology, but the 1950s and the 1940s, and that these kinds of performances of hovering and these massive G forces that would kill a human being are probably not viable in the 1940s and '50s.
@@ -459,7 +459,7 @@ And the sales boosted dramatically the week that you were on Larry King Live and
 Well, that's right. I did, didn't I?
 
 [00:57:09] Matthew Alper:  
-My rating on Amazon went from like twenty thousand to like one thousand two hundred.
+My rating on Amazon went from like 20,000 to like 1,200.
 
 [00:57:15] Art Bell:  
 You're kidding.
@@ -474,7 +474,7 @@ You're kidding.
 You pulled me down many thousands, and then I sank back into the muck.
 
 [00:57:23] Matthew Alper:  
-But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like 400,000 books. So if you're still in the top fifty thousand, it's not that bad actually.
+But it's still selling reasonably well. That's actually not even that bad. It goes. They carry like something like 400,000 books. So if you're still in the top 50,000, it's not that bad actually.
 
 [00:57:34] Art Bell:  
 Oh no, that's right. And I mean, we'll probably take you right back up into the top hundred tonight. I would hope
@@ -573,7 +573,7 @@ These people paid cousins of theirs to like walk us through the jungles, like yo
 Oh, really?
 
 [01:04:06] Matthew Alper:  
-Yeah, yeah. It was it was scary. Said you know that there are border snipers and you know keep it down.
+Yeah, yeah. It was scary. Said you know that there are border snipers and you know keep it down.
 
 [01:04:14] Art Bell:  
 Oh God!
@@ -621,7 +621,7 @@ You are, after all. Yeah. Thank you.
 Our species.
 
 [01:06:14] Art Bell:  
-Our species. But you don't you don't you don't believe in a in in in a higher power.
+Our species. But you don't believe in a higher power.
 
 [01:06:22] Matthew Alper:  
 Well, what I'm suggesting is that we really have no verifiable evidence to believe in anything other than the fact that our brains are compelling us, and there is now hard evidence, which I will discuss as the show goes on, that there are parts of our brain, parts of our physiology, that do compel us to feel these sensations that we can we call we refer to as spiritual this sense of bliss of peace of tranquility often combined with complemented by another sensation we define as sort of a dissolution of our ego boundaries a sense of losing ourselves to a cosmic self
@@ -879,7 +879,7 @@ Okay, you've experienced a sensation that leads you to believe you've been out o
 Right. That's right.
 
 [01:15:09] Matthew Alper:  
-And like you don't have on you don't have on video, like you floating around the room and your wife saying, "Hey, pass me a you know glass of water," and you're
+And like you don't have on video, like you floating around the room and your wife saying, "Hey, pass me a you know glass of water," and you're
 
 [01:15:17] Art Bell:  
 No
@@ -1149,7 +1149,7 @@ Okay, this is this should be like right up your alley. This is like you know, sc
 This man was an atheist.
 
 [01:34:34] Matthew Alper:  
-Well, he was no. He was actually he was an agnostic. He had no formed opinion in his beliefs. That's how he stated it. He had his first religious experience, his first contact with God. He felt the first presence of God in his life. And it's probably as much as it might be dormant in my own brain, or by the fact that my logical centers have overwhelmed it. If I put on the same helmet and pointed it at that same place, I would have that that same experience. And I've even had experiences in my life during times of crisis or anxiety where I actually felt that draw of believing in something, and I felt it like a drug, like an like like like an opiate, you know, coming over me, and it was like, wow, what a sensation! And I thought to myself, wow, should I let myself go with this, or you know, and and given what I had known, I said, you know, I don't think I should because I don't want to go there. I'd rather I'd rather pull back, and I pulled myself away from that sensation. I said I resisted it. Now, a religious person would say I resisted God. Yes,
+Well, he was no. He was actually he was an agnostic. He had no formed opinion in his beliefs. That's how he stated it. He had his first religious experience, his first contact with God. He felt the first presence of God in his life. And it's probably as much as it might be dormant in my own brain, or by the fact that my logical centers have overwhelmed it. If I put on the same helmet and pointed it at that same place, I would have that that same experience. And I've even had experiences in my life during times of crisis or anxiety where I actually felt that draw of believing in something, and I felt it like a drug, like an like like like an opiate, you know, coming over me, and it was like, wow, what a sensation! And I thought to myself, wow, should I let myself go with this, or you know, and and given what I had known, I said, you know, I don't think I should because I don't want to go there. I'd rather pull back, and I pulled myself away from that sensation. I said I resisted it. Now, a religious person would say I resisted God. Yes,
 
 [01:35:44] Art Bell:  
 That's what I was about to say. Are you sure? Since I mean, wouldn't science demand that you go ahead and cross that threshold so that you can logically dissemble it and?
@@ -1179,7 +1179,7 @@ They're totally junkies. Religion's the opiate of the masses. Sure, why let go?
 It has another important. This is kind of on the sidetrack, but it's a very important aspect. It has a societal function. In other words, if people believe there is a creator and that there is a life following this one in which you will be accountable for things you have done in this life, then you are to some degree your your actions and the way you interact with society is to some degree controlled. Correct.
 
 [01:37:29] Matthew Alper:  
-Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the was the strongest reason that prompted natural selection to modify our brains in such a way. But it also is utilized to play a role in our social organization.
+Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think the predominant reason that we possess a spiritual function is to allow our species to cope with our awareness of death. We're the only self-conscious animal, and through that self-conscious awareness, we became the only animal aware of our own mortalities. That's why I believe was the strongest reason that prompted natural selection to modify our brains in such a way. But it also is utilized to play a role in our social organization.
 
 [01:38:02] Art Bell:  
 Okay, but if Matthew Alper's book suddenly went to number one on the New York Times bestseller list, it was embraced suddenly by millions of people. Wouldn't we have a Mad Max society on our hands?

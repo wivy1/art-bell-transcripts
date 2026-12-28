@@ -197,7 +197,7 @@ There's two issues here. First off, when you analyze a photograph, unfortunately
 Now, is this your scientific experience, or the advice to you of a consultant or two?
 
 [00:25:54] Kal Korff:  
-No, Jim. You know darn well, even with what you know about photography, that if you set your lens just one thirty second of an inch short of infinity, that if you have a large object and it is in focus, everything behind it will be in focus. So if you have a object,
+No, Jim. You know darn well, even with what you know about photography, that if you set your lens just 1/32 of an inch short of infinity, that if you have a large object and it is in focus, everything behind it will be in focus. So if you have a object,
 
 [00:26:13] Jim Dilettoso:  
 Is that your personal experience?
@@ -332,7 +332,7 @@ That's not the series we're talking about. I am confused, but I would just like 
 Good question.
 
 [00:31:39] Kal Korff:  
-It's a valid question, and again, I've already answered it, but I'll be happy to repeat it, Jim. If your lens is jammed, just a hair short of infinity, one thirty-second of an inch, the object has to be at least 50 feet away or 4 to 6 feet away to be in focus. Yes or no? Art, you'd have to look up the footnotes. I'm sorry, I don't have them handy,
+It's a valid question, and again, I've already answered it, but I'll be happy to repeat it, Jim. If your lens is jammed, just a hair short of infinity, 1/32 of an inch, the object has to be at least 50 feet away or 4 to 6 feet away to be in focus. Yes or no? Art, you'd have to look up the footnotes. I'm sorry, I don't have them handy,
 
 [00:32:01] Jim Dilettoso:  
 But exactly to measure the edges for its quality of focus and determine its degree of in focus and out of focus and determine that it's a small model. It's a simple question.
@@ -1313,7 +1313,7 @@ So they write you back, and they essentially said that roughly that know they we
 All right. In fact, your in fact your words, Kal. Let me read you your own words again from this same letter that you have told us you wrote. I care very much, you say, about the credibility of ufology. That's why, as an objective researcher, I call it as it is. Jim Dilettoso is a voting fraud and con artist. Case closed. His photo analyses are not scientific, and now they have been disproven yet again for the umpteenth time for nearly 20 years now. People are finally waking up to this fact. I am on other things, and it goes on from there. But clearly, clearly, you called him a fraud and a con artist. Are those your words?
 
 [01:43:36] Kal Korff:  
-Art, you know, those are my words. And if you, as you'll see in my book, which Jim has never disputed, according to him, he's never even opened. Okay. There are quotes from him claiming he says he has a PhD from McGill University. There's also a letter from McGill University saying Jim, don't interrupt me, please. Jim, don't interrupt me, please. Jim, please don't interrupt me. Okay. There's a quote, or there is a letter from McGill University that is a figure in the book that says that Jim has never attended the university, doesn't was not awarded a doctorate. Jim then said he had an honorary doctorate. I then checked that, and it turns out that that there's no evidence to support that, and that's what McGill says. And if you look at that illustration, you will see at the bottom that there is a computer file that's been opened because I'm not the only one that is called that university running down that issue. And the Tony Ortega article cites several people where their opinion of Jim is similar to what I have expressed.
+Art, you know, those are my words. And if you, as you'll see in my book, which Jim has never disputed, according to him, he's never even opened. Okay. There are quotes from him claiming he says he has a PhD from McGill University. There's also a letter from McGill University saying Jim, don't interrupt me, please. Jim, don't interrupt me, please. Jim, please don't interrupt me. Okay. There's a quote, or there is a letter from McGill University that is a figure in the book that says that Jim has never attended the university, doesn't was not awarded a doctorate. Jim then said he had an honorary doctorate. I then checked that, and it turns out that there's no evidence to support that, and that's what McGill says. And if you look at that illustration, you will see at the bottom that there is a computer file that's been opened because I'm not the only one that is called that university running down that issue. And the Tony Ortega article cites several people where their opinion of Jim is similar to what I have expressed.
 
 [01:44:37] Art Bell:  
 Did Kal? Did you have input to that article through Tony Ortega?

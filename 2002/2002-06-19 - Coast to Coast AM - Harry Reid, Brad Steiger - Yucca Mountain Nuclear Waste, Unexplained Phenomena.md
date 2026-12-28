@@ -500,7 +500,7 @@ No.
 I mean, look what. Look at the. From my perspective.
 
 [00:45:55] Art Bell:  
-Yeah, but I mean, all those years of essentially the same message, and we're still a tiny minority, is is my point. And and and technologically, zoom away we go. Element 92. I just finished talking to Senator Harry Reid before I had you on. Yeah, I hear about the storage and transportation. Even more scary part: the transportation, all this nuclear crap. So we're racing down this technological, perhaps suicidal, path, and the message, you know, that we are more than we are, and probably part of something much bigger. And I don't know that it's getting through.
+Yeah, but I mean, all those years of essentially the same message, and we're still a tiny minority, is is my point. And technologically, zoom away we go. Element 92. I just finished talking to Senator Harry Reid before I had you on. Yeah, I hear about the storage and transportation. Even more scary part: the transportation, all this nuclear crap. So we're racing down this technological, perhaps suicidal, path, and the message, you know, that we are more than we are, and probably part of something much bigger. And I don't know that it's getting through.
 
 [00:46:30] Brad Steiger:  
 It's much more than that, and it is getting through. I say, from my perspective, it has grown enormously.
@@ -1396,7 +1396,7 @@ Extremely thin.
 Yes.
 
 [01:31:51] Caller 1 (Dave):  
-And tonight, when you were telling your story, I was thinking the same thing myself because over all those years, I couldn't get you to give me any information on these people, on these hooded beings, even though you had a survey going with I think twenty five thousand.
+And tonight, when you were telling your story, I was thinking the same thing myself because over all those years, I couldn't get you to give me any information on these people, on these hooded beings, even though you had a survey going with I think 25,000.
 
 [01:32:05] Brad Steiger:  
 Yeah, yeah.
@@ -2296,7 +2296,7 @@ So Time Magazine has gone into a review as to what money President Bush took in 
 What are the options? What else could be done besides sending it out here to us.
 
 [02:12:46] Harry Reid:  
-Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, giving campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days. What we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So so so to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston, they're putting it in what they call dry cask storage containers. Scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting it.
+Let me say two things. First of all, these nuclear utilities, which have spent in the last three years $30 million lobbying Congress, giving campaign contributions, flying people to Las Vegas to take them up to Yucca Mountain for two hours and put them up here for three or four days. What we have found is that they say, well, we we have to have it in one spot, so bring it to Nevada. Well, that's so ridiculous. Of the approximately 110 generating facilities we have in America today, you're never going to get rid of the nuclear waste because they continue generating it. So to say, there's only going to be one spot is simply illogical. What do you do with it? Leave it where it is. That's what they're doing in various places around America today. Calvert Cliffs outside Boston, they're putting it in what they call dry cask storage containers. Scientists say it would be safe there for a hundred years. It's cheap. It would be easier to secure it there than trying to haul it. Each one of these containers would weigh 135 tons. It would take 100,000 truckloads, 20,000 train loads. That's 120,000 targets of opportunity for terrorists. So leave it where it is. It would be safe. It would be secure, and you wouldn't have to worry about transporting it.
 
 [02:14:05] Art Bell:  
 And that is a solution for at least the next 100 years. And of course, we're always looking to technology to save our butts somehow. So maybe by then we'd figure something out. Is that the idea?

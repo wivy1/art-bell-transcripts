@@ -1321,7 +1321,7 @@ I know. Anyway, let me just say on this Bill Clinton thing on welfare.
 By the way, you know when I was there, you know there's a photograph of me right in front of the Kremlin wall. And I. That's right. And the only graffiti that I saw on that entire wall said something like "Charlie was here."
 
 [01:48:05] Caller 19 (Charlie):  
-Yeah, right. Anyway, let me just say on this Clinton thing on on the on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that-
+Yeah, right. Anyway, let me just say on this Clinton thing on the welfare thing, it goes to show you that Bill Clinton is a guy with a backbone who will stand up to his own party, as opposed to Bob Dole, who couldn't even stand up to his own party on abortion. It goes to show you that-
 
 [01:48:26] Art Bell:  
 Well, I'm glad that you feel that way, but I'm going to ask you just like last time we talked about this subject. Do you agree with the president's decision to sign that welfare bill?
@@ -1633,7 +1633,7 @@ Prayer?
 The Bible, yeah. You know what I mean?
 
 [02:06:25] Art Bell:  
-No, it's a- it's a- it's a good argument. It's a good argument.
+No, it's a good argument. It's a good argument.
 
 [02:06:29] Caller 23 (Dave):  
 Right. And-

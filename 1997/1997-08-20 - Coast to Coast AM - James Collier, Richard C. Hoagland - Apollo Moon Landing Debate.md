@@ -771,7 +771,7 @@ I'm not asking the American people to believe anything. I want to move on a litt
 Before you move on, before you move on, Richard, I've got something to say to you. You, in effect, Richard, are asking the American people to believe that every bit as large a conspiracy occurred with as many people to hide from us the artifacts that are on the moon.
 
 [01:03:04] Richard C. Hoagland:  
-Not at all, because the number of people who were on the moon were twelve, and the number of people who handled the photographs in Houston were two or three. So we're talking fifteen people versus four hundred thousand.
+Not at all, because the number of people who were on the moon were twelve, and the number of people who handled the photographs in Houston were two or three. So we're talking 15 people versus 400,000.
 
 [01:03:14] James Collier:  
 No, we're talking only six people who could. Twelve people could ever prove they went to the moon.
@@ -1533,7 +1533,7 @@ Yeah, right. Well, here's the thing.
 Well, Jim, then let me ask you this: Do you think that Ed White did the space walk from the Gemini capsule on Gemini 4?
 
 [01:39:11] James Collier:  
-I don't know because I can't go any farther. But they're probably doing it now, so they probably figured it out. But in the space race of '65, which I'll get to later, and how this all started, I think the Russians fake that, and then the Americans took that clue, realizing they could do that and pull the wool over people's eyes, and therefore, by 1969, when they didn't have the technology to go to the moon, because I haven't even discussed the LEM yet, they said, "Hell, we're going to lose thirty billion dollars, and we're not going to do this." And the question is, Walter Cronkite and you had to have known that you knew it was faked in studios. You were a big science writer. The people at the Post and I-believe me-for people who have-I haven't even begun to give you the guns yet.
+I don't know because I can't go any farther. But they're probably doing it now, so they probably figured it out. But in the space race of '65, which I'll get to later, and how this all started, I think the Russians fake that, and then the Americans took that clue, realizing they could do that and pull the wool over people's eyes, and therefore, by 1969, when they didn't have the technology to go to the moon, because I haven't even discussed the LEM yet, they said, "Hell, we're going to lose $30 billion, and we're not going to do this." And the question is, Walter Cronkite and you had to have known that you knew it was faked in studios. You were a big science writer. The people at the Post and I-believe me-for people who have-I haven't even begun to give you the guns yet.
 
 [01:39:59] Richard C. Hoagland:  
 Jim, let me be clear. You are accusing me of knowing that NASA-they-you said that

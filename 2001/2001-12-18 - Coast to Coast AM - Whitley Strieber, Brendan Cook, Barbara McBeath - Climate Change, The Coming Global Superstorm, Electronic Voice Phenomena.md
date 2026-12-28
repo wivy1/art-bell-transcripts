@@ -372,7 +372,7 @@ Would not be expected.
 No,
 
 [00:30:52] Art Bell:  
-You know. Now I'll get-I'll get out on a limb a little bit, Whitley. Other than the scientific evidence, and now what-what these organizations are saying, all fine and well. But back when we wrote the book, I knew instinctually, emotionally-I don't know, maybe even psychically-as we're all psychic to some degree, not to any special degree in my case, thank you. But I just knew-I felt in my gut that we were on the verge of a gigantic weather change, and that's all emotional stuff, but it's important to me. I'm rarely wrong about these things, and I felt it so, so strongly, and I still do.
+You know. Now I'll get-I'll get out on a limb a little bit, Whitley. Other than the scientific evidence, and now what these organizations are saying, all fine and well. But back when we wrote the book, I knew instinctually, emotionally-I don't know, maybe even psychically-as we're all psychic to some degree, not to any special degree in my case, thank you. But I just knew-I felt in my gut that we were on the verge of a gigantic weather change, and that's all emotional stuff, but it's important to me. I'm rarely wrong about these things, and I felt it so, so strongly, and I still do.
 
 [00:31:40] Whitley Strieber:  
 Well, I have felt the sense of there being a change of some kind in the wind for a while. I have, I guess, when we were starting to go on the tour, and I was beginning to see this horrible weather in Europe, I wasn't really surprised.

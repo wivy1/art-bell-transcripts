@@ -623,19 +623,19 @@ How are you, Art?
 I'm just fine, thank you. Glenn, I'm really behind the curve on this whole cave in Illinois thing. I've been hearing about it from, I don't know, about 20 different sources now for a long time, and I don't know where it is, what it is, what's in it, how it was found, and I want to know all of that.
 
 [00:47:44] Glenn Kimball:  
-Well, we have to begin and figure out why I'm involved. Perhaps that would be a good place to start. As you well know, I've lived in South America for a long time, and having been familiarized some years ago with the earliest archaeology and anthropology of Bolivia and Peru, specifically, though there's extensive finds in Chile as well. That's something that you can never forget when you're up on the Altiplano, standing at Tiwanaku, and knowing that these people moved nine million pound stones, which are larger by several times over than the largest stones ever lifted in Egypt, and this is above the timberline at about 16,000 feet in some cases. And you ask yourself, what am I doing with this tremendous civilization here? This has got to be a story left untold.
+Well, we have to begin and figure out why I'm involved. Perhaps that would be a good place to start. As you well know, I've lived in South America for a long time, and having been familiarized some years ago with the earliest archaeology and anthropology of Bolivia and Peru, specifically, though there's extensive finds in Chile as well. That's something that you can never forget when you're up on the Altiplano, standing at Tiwanaku, and knowing that these people moved 9 million pound stones, which are larger by several times over than the largest stones ever lifted in Egypt, and this is above the timberline at about 16,000 feet in some cases. And you ask yourself, what am I doing with this tremendous civilization here? This has got to be a story left untold.
 
 [00:48:43] Art Bell:  
 How many pounds?
 
 [00:48:45] Glenn Kimball:  
-Nine million pound stones.
+9 million pound stones.
 
 [00:48:47] Art Bell:  
-Nine million pounds.
+9 million pounds.
 
 [00:48:49] Glenn Kimball:  
-Yes. For example, to give you some perspective of what that might be, the largest stone in the Khufu Pyramid on the Giza Plateau is the rose quartz stone, rose quartz… rose granite stone, excuse me, yeah, in the burial chamber. That's roughly 360,000 pounds. So when you're talking about a nine million pound stone, you're talking about a very big square rock. There is nothing in Egypt that compares to this rock.
+Yes. For example, to give you some perspective of what that might be, the largest stone in the Khufu Pyramid on the Giza Plateau is the rose quartz stone, rose quartz… rose granite stone, excuse me, yeah, in the burial chamber. That's roughly 360,000 pounds. So when you're talking about a 9 million pound stone, you're talking about a very big square rock. There is nothing in Egypt that compares to this rock.
 
 [00:49:18] Art Bell:  
 Well, they can't even explain what happened in Egypt. If you speak with Zahi Hawass over there, he will tell you straight out, "I know how the pyramids were built, or rather, who built them." But when you ask him how the stones were moved, he shrugs his shoulders and he says, "Oh, that is the mystery," you know, and he has no idea. So if he doesn't know how those were moved, 9 million pound stone, my God!
@@ -656,10 +656,10 @@ With the best current new technology, nobody can still do it, and that that prob
 What's amazing, though, Art, is that the larger stones are in the West, not in the East, and we have to ask ourselves what's going on here. If in fact the technology somehow floated from East to West, then you would presume that the technology would be a stronger technology in the Middle East. The reality is that it appears, from for all intents and purposes, that the technology began here and went east. Maybe because I'll give you another clue in Egypt. If you were to count the number of archaeological sites, this is a very simplistic way of looking at it, you would find some 1,200 sites in Egypt. But let's assume we're off by 7,000 sites, okay? Just to be ridiculous, all right. And suggest that we're somewhere around 8,000 sites. In Bolivia alone, there are 32,000 registered. They are all registered archaeological sites. 99% of which have never had a spade of dirt uncovered. That does not include Peru. That does not include Chile. That doesn't include any place else.
 
 [00:51:36] Art Bell:  
-What do we know about the dating? When do we think these nine million pound stones were moved?
+What do we know about the dating? When do we think these 9 million pound stones were moved?
 
 [00:51:42] Glenn Kimball:  
-The nine million pound stones have been estimated to be somewhere around 1200, 1800 BC. However, there are archaeological sites that are much earlier than that that are in the region as well. So when we're talking about the Egyptian pyramids, let's put this into some sort of a time frame here. We're talking about 2700 years BC. The nine million pound stones in America, around let's suggest that they're very old and they're 1800 years BC. So they're younger by about 900 years. However, the mining and the other kinds of processes that were going on in the West are even older than the dating of the pyramids. For example, are you there?
+The 9 million pound stones have been estimated to be somewhere around 1200, 1800 BC. However, there are archaeological sites that are much earlier than that that are in the region as well. So when we're talking about the Egyptian pyramids, let's put this into some sort of a time frame here. We're talking about 2700 years BC. The 9 million pound stones in America, around let's suggest that they're very old and they're 1800 years BC. So they're younger by about 900 years. However, the mining and the other kinds of processes that were going on in the West are even older than the dating of the pyramids. For example, are you there?
 
 [00:52:31] Art Bell:  
 Right here.

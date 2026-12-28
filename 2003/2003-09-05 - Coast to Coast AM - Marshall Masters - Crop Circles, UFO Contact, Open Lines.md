@@ -1735,7 +1735,7 @@ Yes, sir. And
 Lizard people.
 
 [01:41:46] Caller 18:  
-Yes, there's a whole race of people in our universe, and and it says it in the Bible. It says the dead are in deep anguish beneath the waters. Mm-hmm. Yep. And the earthquakes. Yes. Volcanoes.
+Yes, there's a whole race of people in our universe, and it says it in the Bible. It says the dead are in deep anguish beneath the waters. Mm-hmm. Yep. And the earthquakes. Yes. Volcanoes.
 
 [01:42:00] Art Bell:  
 Yes.
@@ -2098,7 +2098,7 @@ Well, I've never seen any military craft like that. So, but I always wondered wh
 We have seen two. One was a triangular craft which flew directly over our heads. The other was a disc, a very bright silver disc in the contrail of an airplane, which then eventually moved off to the south at a very rapid pace. So we've seen two. One one was triangular, dark, stealthy, totally quiet, and impossible-you know-defying gravity. Yeah,
 
 [02:01:56] Caller 22 (Joanne):  
-That's what I thought this was, and I was sitting on the hood of my car, and people are driving by, and no one else is stopping, and it's like, okay, you know, I just wish someone else had seen it with me, but but I still don't believe it was a military craft. I've never seen anything move like that, and I've seen Harriers do their vertical lift, and they're not silent. So,
+That's what I thought this was, and I was sitting on the hood of my car, and people are driving by, and no one else is stopping, and it's like, okay, you know, I just wish someone else had seen it with me, but I still don't believe it was a military craft. I've never seen anything move like that, and I've seen Harriers do their vertical lift, and they're not silent. So,
 
 [02:02:17] Art Bell:  
 Well, I appreciate your call and your comment. I too cannot. Well, I can't discount the possibility that it was a military craft. It could be, but I don't think that's what I saw. I mean, it could be, and that's just it's got to remain an open possibility. After all, I do live in an area where experimental craft are regularly exercised. We get to see them, so it could be, but I don't know. It was close to nothing that I can even imagine we actually have. Wildcard line, you're on the air. Hello.
@@ -2200,7 +2200,7 @@ Yes, Art. Thank you for letting me hold over during the break.
 You're very welcome. Continue on.
 
 [02:10:01] Caller 24 (Sean):  
-Yes, I'm very anxious to continue with my story. So anyway, my brother and I, we decided to grab our binoculars. We each had a pair, and I wanted to take mine along because I have a visual impairment. I have peripheral vision, but I don't have straight-ahead vision. It's called macular degeneration. I was born with it, but anyway. So we're walking down through the neighborhood, and I'm like, "Well, you know, how far away is this thing?" And he says, "Well, it was it was a good ways down." So I'd say we walked a good four or five blocks down through a fairly nice neighborhood, nice homes and such. Well, we got partway down, and he said, "There it is." And I said, "There, what is?" And I looked up, and I seen this thing, and I said, "What in the world is it?" I mean, it was. I would, if if I was guessing, I would estimate that it was probably about three or four hundred feet up, just hovering. I mean, not making a sound. And I looked at my brother, and I said, "Well, you know, describe it to me a little bit better, because you know, with a visual impairment, I wanted to be sure I was seeing what I was seeing." And he's got you know excellent vision, so he could tell me you know what he was seeing you know.
+Yes, I'm very anxious to continue with my story. So anyway, my brother and I, we decided to grab our binoculars. We each had a pair, and I wanted to take mine along because I have a visual impairment. I have peripheral vision, but I don't have straight-ahead vision. It's called macular degeneration. I was born with it, but anyway. So we're walking down through the neighborhood, and I'm like, "Well, you know, how far away is this thing?" And he says, "Well, it was it was a good ways down." So I'd say we walked a good four or five blocks down through a fairly nice neighborhood, nice homes and such. Well, we got partway down, and he said, "There it is." And I said, "There, what is?" And I looked up, and I seen this thing, and I said, "What in the world is it?" I mean, it was. I would, if I was guessing, I would estimate that it was probably about three or four hundred feet up, just hovering. I mean, not making a sound. And I looked at my brother, and I said, "Well, you know, describe it to me a little bit better, because you know, with a visual impairment, I wanted to be sure I was seeing what I was seeing." And he's got you know excellent vision, so he could tell me you know what he was seeing you know.
 
 [02:11:07] Art Bell:  
 Yes.

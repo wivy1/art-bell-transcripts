@@ -227,7 +227,7 @@ If we had gone, let's say, one of the technologies that Nikola Tesla had had our
 Sure.
 
 [00:31:58] Gordon-Michael Scallion:  
-This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, "Who built the Great Pyramid?" The response was, "Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the the islands, and he came and he to Egypt and acted as the the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
+This is from page 260 in Notes from the Cosmos. The question that I had asked my dream guide was, "Who built the Great Pyramid?" The response was, "Atlanteans, in conjunction with Egyptians and Dariens. Adarians were a group of people that occupied portions of Russia and China, and they had moved into that land somewhere around twelve thousand six hundred years ago. Egyptians were already there as a culture, and the Atlanteans began coming into that land because their own lands were were being destroyed slowly by earth changes, and so they had already been some some migrations into Egypt. And one of their prime spiritual leaders actually left Atlantis or Poseidia, specifically, which was one of the islands, and he came and he to Egypt and acted as the engineer for the site, and his name was Hermes. And Ra was one of the Dariens, and then there were the Egyptians, and so the combination of labor and engineering and technology came together to create this monument. The monument took a little less than a hundred years to construct. And then my next question was, how does this machine work? The machine's purpose, as constructed, was multiple in design, bending time was its focus.
 
 [00:33:47] Art Bell:  
 Bending time,
@@ -281,10 +281,10 @@ You know what?
 Technology has been. You know, my sources tell me that technology is better he discovered and it's been in use now for 30, 40 years.
 
 [00:38:51] Art Bell:  
-Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
+Again, Doctor Hawass at the pyramids. When you ask him about Atlantis, he goes, "Oh, baloney! Who built the pyramids? Well, the built pyramids, and he will demonstrate how that was done. But then, when you get to the point where you ask him, well, then, Doctor, how did they actually build the pyramids? And he just goes silent, and he goes, ah, but that is the great mystery, isn't it? We we have no idea how they did it. Well,
 
 [00:39:19] Gordon-Michael Scallion:  
-He is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna we're gonna we're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
+He is a politician. Yes, and I have had conversations with him, and he loves his country, and he loves what he does, and there is a very strong religious control over what he does. But regardless of that, this is all going to be coming out in the year 2000. We're gonna see short pieces of it because the entrance that they found under the Sphinx, and when they showed it on television, all you saw was nothing. Everything was removed. It was just a it was part of a sarcophagus there.
 
 [00:40:01] Art Bell:  
 That's right.
@@ -314,7 +314,7 @@ Below the ground, several hundred feet below the ground. And so, while the Great
 I know you do.
 
 [00:41:02] Gordon-Michael Scallion:  
-And and so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
+And so you know when I look at you know things, I look at from an engineering point of view to see how. And when you go in there and you look at it, I think even if you were a layperson, you would realize that it would be physically impossible for us to build that structure today. It'd be-it's just a physical impossibility.
 
 [00:41:21] Art Bell:  
 It is.
@@ -356,10 +356,10 @@ The the they're not. I don't believe they're into the control rooms yet. I belie
 Yes, we are.
 
 [00:47:30] Gordon-Michael Scallion:  
-And so, imagine a civilization that is advanced knows that there's great changes coming to the world, and that because they are spiritually based people, they want to leave something that's going to survive thousands of years, so that the people who come later, if they are intelligent enough to understand and read the messages, Can can gain from it, and so construction was was designed for that. And then in these rooms, they put history of their world, where they came from, archaeological items, various placemats, if you will, showing kind of recipes. These are in forms of tablets. I counted thirty-two in one room. Kind of look like a gold foil with an emerald cast to it, and they're all in symbolic form, like hieroglyphs. And so you've got these. They've got some of the tools. They've got the plans for how they built the device, and then they also lead to where you can find other things. So it's kind of like once you get into these halls, you start getting clues to the puzzle, and then you can then go to the next stage and find some more.
+And so, imagine a civilization that is advanced knows that there's great changes coming to the world, and that because they are spiritually based people, they want to leave something that's going to survive thousands of years, so that the people who come later, if they are intelligent enough to understand and read the messages, Can can gain from it, and so construction was designed for that. And then in these rooms, they put history of their world, where they came from, archaeological items, various placemats, if you will, showing kind of recipes. These are in forms of tablets. I counted thirty-two in one room. Kind of look like a gold foil with an emerald cast to it, and they're all in symbolic form, like hieroglyphs. And so you've got these. They've got some of the tools. They've got the plans for how they built the device, and then they also lead to where you can find other things. So it's kind of like once you get into these halls, you start getting clues to the puzzle, and then you can then go to the next stage and find some more.
 
 [00:49:05] Art Bell:  
-They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
+They nevertheless, however, didn't make it. I mean, they essentially became extinct, despite the spiritual and high technological level they had achieved with all their power, Tesla technology, and all the rest of it. They're not around. So when you get back, I want to ask Gordon whether there's information which many people believe in centers and in this library of knowledge yet to be uncovered, we think yet to be uncovered that would tell us how to save ourselves. How can we save ourselves if they were unable to save themselves?
 
 [00:49:59] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
@@ -446,7 +446,7 @@ It is part of it. It's according to the American Red Cross. This is the 1999 was
 They've had a lot of work lately.
 
 [01:03:35] Gordon-Michael Scallion:  
-Well, I mean, look at the you know we've got we've got the unbelievable floods that just occurred Venezuela. And we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and cyclones, and you know, and then the floods we had in North Carolina, and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
+Well, I mean, look at the you know we've got the unbelievable floods that just occurred Venezuela. And we have a count of you know twenty thirty thousand souls, and then if we look back, shortly after the time of the eclipse, we see the Turkey quake and cyclones, and you know, and then the floods we had in North Carolina, and even in your state. One of the things that I said last time I was on your show is that we would see water in Nevada, and so you had those conditions in North Carolina. So we're seeing all of this. The and of course if you look at you know what the media would tend to say is that well it was an El Nino and then it was a La Nina.
 
 [01:04:30] Art Bell:  
 I know,
@@ -512,7 +512,7 @@ That is my belief. There is currently no scientific evidence to support that. Th
 Right.
 
 [01:09:00] Gordon-Michael Scallion:  
-Which for the past 50 years has been, and when it gets to that point, it's at that point where it snaps, and and the and the magnetic field adjusts itself. It's like the Earth is a spinning gyroscope, and it wants to remains remains stable.
+Which for the past 50 years has been, and when it gets to that point, it's at that point where it snaps, and the magnetic field adjusts itself. It's like the Earth is a spinning gyroscope, and it wants to remains remains stable.
 
 [01:09:20] Art Bell:  
 The star track equivalent of shields down.
@@ -542,7 +542,7 @@ Well, that is not caused by global warming. I mean, I mean, it's just-it's just 
 Well, now you're right about that because they said the thickness of the ice at the Arctic is 40% less than two decades ago. Now, that-that's incredible. That's an incredible amount of fresh water suddenly going into the Arctic Ocean. That's just incredible amount. And
 
 [01:12:38] Gordon-Michael Scallion:  
-That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that the weather patterns that we have seen this year, which are off the charts, will continue next year and more so. We we've got a we've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
+That should continue to increase until until there's a until the Earth stabilizes itself again, and the stability would be that, just like a gyroscope, you know, it finds a new balancing point. Once it finds that balancing point, you know, it's okay. So, is it the end of the world? I don't think so, but I do believe that the weather patterns that we have seen this year, which are off the charts, will continue next year and more so. We've got a phenomena coming up here, which I'm sure you must have talked about on your show at one time, which is this planetary alignment that's coming up this spring,
 
 [01:13:28] Art Bell:  
 May 5th, 2000.
@@ -686,10 +686,10 @@ Really hard. Yes.
 Yeah.
 
 [01:29:31] Art Bell:  
-So, oh, by the way, Gordon, I meant to mention, it it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very, very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
+So, oh, by the way, Gordon, I meant to mention, it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very, very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
-Yeah, I. What one of the things I had said for for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
+Yeah, I. What one of the things I had said for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
 
 [01:30:30] Art Bell:  
 Oh.
@@ -901,7 +901,7 @@ And I believe it is the same thing. I believe it's the standing wave technology 
 That's correct.
 
 [01:55:30] Gordon-Michael Scallion:  
-And and so you know, there is a potential difference between the cloud and the earth, but the earth itself, as Tesla found out, is full of electricity. It's totally. I mean, we think of it as ground earth, but it's really relative to the atmosphere. It's highly charged, and we will use that technology, that magnetic field technology, to power devices in the future. That's that that will before the decade is out. That technology will be in place, and it could come earlier. Crises seems to bring on technology faster.
+And so you know, there is a potential difference between the cloud and the earth, but the earth itself, as Tesla found out, is full of electricity. It's totally. I mean, we think of it as ground earth, but it's really relative to the atmosphere. It's highly charged, and we will use that technology, that magnetic field technology, to power devices in the future. That's that that will before the decade is out. That technology will be in place, and it could come earlier. Crises seems to bring on technology faster.
 
 [01:56:05] Art Bell:  
 Yes, it does. We are in the longest sustained economic boom in our nation's history. We have never seen anything like it. People refer to it as now the endless, the endless economic boom. And is it really endless?
@@ -985,7 +985,7 @@ We need to look over a period of several months. See these. So there will be pro
 Obviously so, and it looks like the one thing that I was concerned about, which was the power, apparently, is going to be okay. It might even be a little early to say that, but it does look pretty much as though it's going to be okay. What about? I don't know whether you can look at this and whether you can see it, but human beings, our, you know, we're in a kind of a strange. A lot of crime is less has lessened, certain types of crime, but as you well know, our young people are just absolutely out of control. I mean, horrid things are happening, Gordon, and socially, what do you see ahead?
 
 [02:01:18] Gordon-Michael Scallion:  
-I see, I see some some major problems. There's a couple of things that are just, you know, really accelerating now. Manic depression, for example, is is is really raging.
+I see, I see some some major problems. There's a couple of things that are just, you know, really accelerating now. Manic depression, for example, is really raging.
 
 [02:01:36] Art Bell:  
 Did you see-
@@ -1009,7 +1009,7 @@ I know had gone down and I had an advanced class, and I had taken the code at ba
 Same here.
 
 [02:03:11] Gordon-Michael Scallion:  
-And and I understand that even that class is going to be discontinued.
+And I understand that even that class is going to be discontinued.
 
 [02:03:15] Art Bell:  
 Ah, that's right. It's all done by fellow hams now. Yeah. So things are rapidly changing, and they're trying to do this to draw people back into ham radio. And I hope they do it because we need a technical base in this country. People who know how to do things beyond pulling out one black box and putting in another black box to fix what's wrong. That's not a real technician. Right.
@@ -1147,7 +1147,7 @@ I hear this over and over again of how parents are learning from their children.
 Yes.
 
 [02:17:01] Gordon-Michael Scallion:  
-And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back 10 years, you know, or 20 years, I can just see we're like this freight train that's pulled out of the station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for 1,000 years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and and you do the seven-minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for 21 consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
+And not only you know computers that they can do you know young people can master computers at young ages five six seven you know it's more than that they have an understanding. There's a lot of prophecies if we look at biblical, Native American, almost any culture talks about this millennium of peace that's coming, which we have just entered, and you will in another hour or two. This period of time is-it's like the Earth gets bathed, if you will, in this spiritual matrix. And what it does is it floods you with this incredible energy, and then you have a choice: you can take the energy, take it in, and work with it, or you can deny it. And of course, this is true with anything in life. But the vibration of this Earth and the Sun and everything that's going on now is happening so fast. I mean, the changes that I've seen in the speed in the past two years is is is unbelievable, and if I look back 10 years, you know, or 20 years, I can just see we're like this freight train that's pulled out of the station, and now we're starting to really roll. What we have to do as once you become aware of something, there's various phases we go through. We can go through denial, we can go through anger, you know. Eventually, depending on our path, we come to acceptance. And there's only one thing that I have found that that we can really do as a society, and that is that we have to be constantly taking some time every day to kind of go inside and ask those questions that are important to us, and trust that there is a greater universe of intelligence. There is a God, and regardless of your race, your belief system, it's this universal force. And the window for communications with this force is opening up wide. And for 1,000 years, we're going to have this wide open window, where it is going to be easy for everybody to be a visionary, if we choose to take the time to listen. And that means that we can't one day say, "I'm too busy. I've got to do this." You have to make the time. It doesn't have to be much. I suggest in my courses, I tell my students take seven minutes a day, and in that seven minutes, get a notebook. Write down whatever questions. If your question, Karen, was that, you know, how can I be of service during these times to my family, to friends, to neighbors, and you do the seven-minute exercise, and you do it every day faithfully at the same time, it sets up a window of communications with spiritual forces. Those forces are within you and without you. It's a uniform energy system, and when you start hearing things at first, you'll be amazed, and you write them in your journal. And I find that if people do it for 21 consecutive days without missing a day or a time, That their intuition levels are off the charts. It's almost scary. I get letters from students saying, you know, I did this and now I'm really nervous, and that's when you really have to trust. You have to keep it going. If you miss a day in the 21 days, then you need to start all over again from day one.
 
 [02:20:34] Caller 2 (Karen):  
 Well, I understand what you mean by trust because I do trust that a grand creator does not make mistakes. So everything must be in place, and so I feel like if we can really draw on that, then we will be following the right lead.
@@ -2080,7 +2080,7 @@ The mid midnight blue or black, almost blue black color. It's really yeah.
 Those are nice vehicles.
 
 [03:13:51] Art Bell:  
-Oh, they are. But but they displace a lot.
+Oh, they are. But they displace a lot.
 
 [03:13:54] Caller 8 (David):  
 Well, I've got to get on this airplane. It leaves in 15 minutes. I've been a long-time listener of your show, and I just read your book. The your book you wrote with Whitley Strieber. Oh,
@@ -3441,7 +3441,7 @@ Well, everybody's always nervous about the Bay Area. Everybody's always nervous,
 To make this commercial-
 
 [04:13:19] Art Bell:  
-Okay, very good. We have got to get our little sound on there, and and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi.
+Okay, very good. We have got to get our little sound on there, and then we'll be back underway. Little sound, where are you? That's more like it. All right, west of the Rockies, you are on the air. Hi.
 
 [04:13:39] Caller 25 (Doug):  
 Hi, Art.
@@ -4938,7 +4938,7 @@ It had Lou Vega playing.
 Yes.
 
 [04:47:55] Caller 39:  
-I just thought I'd tell you he he did really terribly. He
+I just thought I'd tell you he did really terribly. He
 
 [04:47:59] Art Bell:  
 He did.
@@ -6543,7 +6543,7 @@ Oh yes.
 As to you living in the desert, she assumed that you had like dune buggies and stuff.
 
 [05:52:46] Caller 50:  
-She laughed. She she quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and he was going to send this guy home.
+She laughed. She quite frankly laughed a lot about the fact that you were going to send this Daryl guy from the TV station home. That's what she was telling all her friends. She says he could kick a toolbox clear across the floor, and he was going to send this guy home.
 
 [05:53:10] Art Bell:  
 And all right, sir, I've got a scoot. As a matter of fact, I didn't do a break, and I either catch up here, or they send somebody to get me. So let me take care of it.
@@ -6978,7 +6978,7 @@ Well, a lot of these things are done when there's something else taking up all t
 Well, it did. You're right, but in a way, it also it scared the hell out of me. I mean, here I was the night before, and the millennium was just breaking when Yeltsin went on TV and resigned, and do you think he resigned or was resigned?
 
 [06:12:53] Caller 57 (Olan):  
-Well, I think that he was resigned because they need to win that war in Chechnya and get those oil fields. And if if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, Russia.
+Well, I think that he was resigned because they need to win that war in Chechnya and get those oil fields. And if we're going to have a new world order next year, we need a younger, more energetic leader of the Soviet Union. I mean, Russia.
 
 [06:13:09] Art Bell:  
 We're not going to have a new world order.

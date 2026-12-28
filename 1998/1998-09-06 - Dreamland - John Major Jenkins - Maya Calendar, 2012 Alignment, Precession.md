@@ -119,7 +119,7 @@ Spiritually, but also in terms of their cosmological understanding of the nature
 Right?
 
 [00:16:02] John Major Jenkins:  
-They were interested in the sky as well. You bet. They were very interested in the pole star because to them, in the far northern latitudes, the pole star was sort of like that that magical place around which the entire sky revolves. To them, that was the cosmic center and heart of creation. But as people migrated southward into the Americas, that ancient belief in the pole star, as you might say, God or the center of creation changed, and the Maya, driven by this interest in identifying the true cosmic heart and source, eventually realized that it was this place along the Milky Way in the constellation Sagittarius.
+They were interested in the sky as well. You bet. They were very interested in the pole star because to them, in the far northern latitudes, the pole star was sort of like that magical place around which the entire sky revolves. To them, that was the cosmic center and heart of creation. But as people migrated southward into the Americas, that ancient belief in the pole star, as you might say, God or the center of creation changed, and the Maya, driven by this interest in identifying the true cosmic heart and source, eventually realized that it was this place along the Milky Way in the constellation Sagittarius.
 
 [00:16:51] Art Bell:  
 Did the Maya believe in what we call creation? Did they have a view?
@@ -152,7 +152,7 @@ What do you see happening? We won't even get to 2012, but what do you see happen
 I think in general those aspects of our civilization that are not aligned with, you might say the divine will or with the sources of life are going to fall away or be torn away? It's kind of like you know the cycles of birth and death. You know, during the winter, the a tree you know basically dies on some level, and all the leaves are blown away. All those things that are not aligned and no longer serve the purposes of life have to be shed. So that applies, I think, to our civilization and certainly our many, many institutions and fundamental assumptions in our culture that have served us for decades or centuries. But now, because the nature of humanity is changing so rapidly, things need to be reoriented.
 
 [00:20:17] Art Bell:  
-All right, let's think about it this way. We've got to, I guess, tiptoe around this a little bit. But if the tree, if we could think of this as a tree, and it's in full bloom right now, and there's six billion buds, but when the cycle changes, how many buds would you expect there to be?
+All right, let's think about it this way. We've got to, I guess, tiptoe around this a little bit. But if the tree, if we could think of this as a tree, and it's in full bloom right now, and there's 6 billion buds, but when the cycle changes, how many buds would you expect there to be?
 
 [00:20:42] John Major Jenkins:  
 As many buds as are healthy and vital, I would say.
@@ -164,7 +164,7 @@ The good, careful answer. But the analogy you used was a tree in winter that has
 Right.
 
 [00:21:04] Art Bell:  
-So I'm gonna revisit this question now, with the six billion buds we have now. When our tree lies barren, I'll let you fill in there.
+So I'm gonna revisit this question now, with the 6 billion buds we have now. When our tree lies barren, I'll let you fill in there.
 
 [00:21:17] John Major Jenkins:  
 Well, yeah, it's kind of like mixing metaphors. You could also look at this process as you know, humanity and consciousness. I believe, and I think the Maya were tuned into this understanding. Consciousness is something that the universe does, and so here we are approaching this blooming period, and when

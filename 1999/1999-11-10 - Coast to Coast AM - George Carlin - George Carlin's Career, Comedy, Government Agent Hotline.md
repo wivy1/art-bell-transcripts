@@ -1168,7 +1168,7 @@ As they say, and in fact, I had an album by that title at one time that did very
 I don't know if that was my attitude, but I did that too. I constantly asked irrelevant questions.
 
 [01:28:13] George Carlin:  
-Oh yes, or or in my case, a Catholic school pointed questions.
+Oh yes, or in my case, a Catholic school pointed questions.
 
 [01:28:17] Art Bell:  
 Pointed questions.
@@ -1210,7 +1210,7 @@ I can't believe that there's a man in the sky keeping score, who watches everyth
 Yeah. The fear God thing-I don't buy into that.
 
 [01:29:16] George Carlin:  
-Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and and that relieves you of responsibility. I don't believe that.
+Oh my! I mean, it's-it's. I think it's very limiting. I think the belief in God is a form of mental illness. It's a very limiting form of the intellect, the wonderful intellect that nature has given us. I use the word nature has given us is compromised by surrendering things to the will of God. You know that we don't have any say. Well, well, it didn't happen. My prayer didn't come through. It must be God's will, and that relieves you of responsibility. I don't believe that.
 
 [01:29:44] Art Bell:  
 But you think there is something. In other words, there is some sort of order, and that means there has to be something, right?
@@ -1612,7 +1612,7 @@ Well, I have a smattering of information and speculation from people who have ag
 That's right.
 
 [01:52:06] George Carlin:  
-And and therefore somewhat chaotic, but maybe containable. I'm just wondering where that line is after which it really begins to send us back a hundred years.
+And therefore somewhat chaotic, but maybe containable. I'm just wondering where that line is after which it really begins to send us back a hundred years.
 
 [01:52:18] Art Bell:  
 Well, I'll tell you where. If it would happen. Now, I don't know that it's going to, but we do know that there are hundreds of thousands of embedded chips. Now, that's not software.
@@ -1663,7 +1663,7 @@ Well, we know there is, and they know it too.
 Uh huh. That's why they're buying generators, huh?
 
 [01:53:13] Art Bell:  
-Well, listen. I've got a really nice generator here. Huh. And I didn't get worried until my power company came out and and came in and said, "Listen, would you tell us? Can we take a look at your generator system? We have a lot of customers asking about it." I said sure. I said let's trade a little bit of information. You tell me what kind of state you really think we're in. I want the real bottom line.
+Well, listen. I've got a really nice generator here. Huh. And I didn't get worried until my power company came out and came in and said, "Listen, would you tell us? Can we take a look at your generator system? We have a lot of customers asking about it." I said sure. I said let's trade a little bit of information. You tell me what kind of state you really think we're in. I want the real bottom line.
 
 [01:53:36] George Carlin:  
 Right.
@@ -1696,7 +1696,7 @@ Yeah, it's nice to consider. And I'm not even prepared, Art. You know, I have a 
 Yeah.
 
 [01:54:54] George Carlin:  
-And I can listen to that, and I can hear how bad it is. I don't care, Art. You see, I'm just a person who doesn't care about these things. I really don't care. I know that when things like an earthquake, like I say, when when the amusement park ride is out of your control, you have to just hold on and enjoy the ride. And I know that that is a possibility, as you say, between now and the spring. I'm just hoping that a lot of overseas, a lot of other countries get really chaotic.
+And I can listen to that, and I can hear how bad it is. I don't care, Art. You see, I'm just a person who doesn't care about these things. I really don't care. I know that when things like an earthquake, like I say, when the amusement park ride is out of your control, you have to just hold on and enjoy the ride. And I know that that is a possibility, as you say, between now and the spring. I'm just hoping that a lot of overseas, a lot of other countries get really chaotic.
 
 [01:55:20] Art Bell:  
 They're going to get hammered.
@@ -1705,7 +1705,7 @@ They're going to get hammered.
 Yeah,
 
 [01:55:22] Art Bell:  
-I had a guy who called me who said that he's looking around at everything that's happening on Earth right now, environmentally and every other way you can imagine, socially of the kids killing kids, all the rest of it, and he's saying, you know, Mother Earth is mad, and and she's she's going to do something. And I said, no, Mother Earth doesn't get mad; she gets even. And that's what I think. I think if things get out of balance,
+I had a guy who called me who said that he's looking around at everything that's happening on Earth right now, environmentally and every other way you can imagine, socially of the kids killing kids, all the rest of it, and he's saying, you know, Mother Earth is mad, and she's going to do something. And I said, no, Mother Earth doesn't get mad; she gets even. And that's what I think. I think if things get out of balance,
 
 [01:55:49] George Carlin:  
 Yeah,
@@ -1750,7 +1750,7 @@ Well, I drive home from here every time I leave here, and I leave here four or f
 Have you ever seen anything in that great sky that you cannot explain?
 
 [01:57:32] George Carlin:  
-No, you know, I'm a little disappointed in what we'll call the world of the paranormal or or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and you know, repeatable scientific experiments.
+No, you know, I'm a little disappointed in what we'll call the world of the paranormal or the extra normal or whatever is a proper way to phrase it. I kind of root for and I wish for a sighting, a visitation, an experience of a ghost or an afterlife or a previous life or something. I've never had any of them. I have a fairly good intellect and I'm very open to these things. I have my skepticism. I have that part. I do respect science and you know, repeatable scientific experiments.
 
 [01:58:06] Art Bell:  
 Are you really open to these things, though, or are you more of a control freak?
@@ -2035,7 +2035,7 @@ Well, that sounds as if he doesn't get much joy from the process that he's in. I
 Yes.
 
 [02:22:29] George Carlin:  
-I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But but it's a wonderful gift to have, and it's part of that paradox. Like I say, the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
+I get to have, even though I was a kind of a lonesome kid, and I love my lonership, and I love being alone in the world, and Sally and I love being a little small unit separated from the rest. But you know something? When I go into an airport or a restaurant or a hotel lobby, I have people who say nice things to me, who say, "I saw you in 1971. I saw you in 1965. Oh, my sister used to. She loved you. She's she passed away last year, and she just had your book next to her." All of these strange stories about how you touched people's lives, and I think of it as an extended family, for whom I don't have to buy Christmas gifts. They like me. I like them one at the time as I meet them. But it's a wonderful gift to have, and it's part of that paradox. Like I say, the cynic is really a disappointed idealist. Well, the loner is longing to belong to something. Somewhere in him there's the need to belong and be accepted. At least in my case, and I get a little of that. I get a lot of it.
 
 [02:23:30] Art Bell:  
 But kind of afraid too at the same time, right?
@@ -2287,7 +2287,7 @@ Yes, I've always said that's my goal, and I know that the brain. I learned somet
 Doesn't matter.
 
 [02:35:33] George Carlin:  
-Yeah, *Psycho-Cybernetics*, and and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put 94 years in there once because my uncle or great uncle, Uncle Martin, used. He was 94 and he was doing push-ups in my kitchen when I was a kid. And I said, "94 sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
+Yeah, *Psycho-Cybernetics*, and it said that the brain is a goal-seeking, problem-solving mechanism, and if you put in a problem and a goal, the brain will do everything it can to get there. So I put 94 years in there once because my uncle or great uncle, Uncle Martin, used. He was 94 and he was doing push-ups in my kitchen when I was a kid. And I said, "94 sounds good." And I know the kind of work that people like Linus Pauling and Philip Johnson and a number of other people have done in their nineties. And as long as I have my faculties, I expect to have this kind of energy and drive and stamina until then. And boy, it'd be nice if they came and give me that immortality.
 
 [02:36:15] Art Bell:  
 Yeah, but they really aren't. They're not just talking about immortality. They're talking about taking you back to your prime and stopping the aging process. Wow.
@@ -2497,7 +2497,7 @@ Old yuppieville suburb. But the comment I had was a, it's kind of weird the way 
 Right. That's right. Yes, that is right.
 
 [02:42:55] George Carlin:  
-Well, the thing about words is that they're arbitrary designations, and they freeze meaning. They don't allow for nuance or any sort of spectrum, and that's one of the difficulties and limitations of language. And then when you add religious superstition and fear, guilt, and shame of the human body, this is what religion has done to us in this area of obscenity. It has taken the human body, its functions concerning sex, and and as it happens, excretory procedures, and and assigned to it an evil, a bad attitude. I'm sorry, I'm not being too articulate about it.
+Well, the thing about words is that they're arbitrary designations, and they freeze meaning. They don't allow for nuance or any sort of spectrum, and that's one of the difficulties and limitations of language. And then when you add religious superstition and fear, guilt, and shame of the human body, this is what religion has done to us in this area of obscenity. It has taken the human body, its functions concerning sex, and as it happens, excretory procedures, and assigned to it an evil, a bad attitude. I'm sorry, I'm not being too articulate about it.
 
 [02:43:31] Art Bell:  
 Yes, you are.
@@ -2815,7 +2815,7 @@ Okay, so we've got to get down to it. So you left the organization with the purp
 Yeah.
 
 [03:04:12] Art Bell:  
-And and you got out from under, I take it, by turning the purple crystal back to them.
+And you got out from under, I take it, by turning the purple crystal back to them.
 
 [03:04:17] Caller 14:  
 Well, somehow everything that happens everywhere can be seen. I don't know what it is. I mean, I can't.

@@ -130,13 +130,13 @@ I do have a report that, if your listeners are interested in picking it up for m
 Can you? I take it you've seen them. Can you describe this alien body?
 
 [00:15:02] Sean David Morton:  
-It's approximately between eighteen and twenty-four inches tall.
+It's approximately between 18 and 24 inches tall.
 
 [00:15:04] Art Bell:  
 Uh-huh.
 
 [00:15:05] Sean David Morton:  
-Let me see. No, sorry. Did you say specifically? It's- well, okay, I've got the report here in front of me. Twenty-two inches tall.
+Let me see. No, sorry. Did you say specifically? It's- well, okay, I've got the report here in front of me. 22 inches tall.
 
 [00:15:12] Art Bell:  
 Mm-hmm.

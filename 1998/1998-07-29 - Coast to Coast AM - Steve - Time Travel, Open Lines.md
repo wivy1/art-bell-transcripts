@@ -2093,10 +2093,10 @@ I'm sorry. I'm still getting used to this change. It's a little bit different fr
 Where and when are you from?
 
 [02:13:16] Caller 20 (Krista):  
-It's. I'm trying to think of how to describe it in your terms. It's well, we don't really keep a time system anymore, as you refer to it. So it's a little bit difficult to describe. But probably about four thousand years from.
+It's. I'm trying to think of how to describe it in your terms. It's well, we don't really keep a time system anymore, as you refer to it. So it's a little bit difficult to describe. But probably about 4,000 years from.
 
 [02:13:31] Art Bell:  
-You're thinking you are from a. For our reference, you're four thousand years after the. After Christ.
+You're thinking you are from a. For our reference, you're 4,000 years after the. After Christ.
 
 [02:13:40] Caller 20 (Krista):  
 Yes.

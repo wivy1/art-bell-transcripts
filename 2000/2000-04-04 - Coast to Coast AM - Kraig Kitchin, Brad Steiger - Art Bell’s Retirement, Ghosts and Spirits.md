@@ -1343,7 +1343,7 @@ But if you have an accident with someone, and you get out and you talk and you e
 I am sure that some DMV people I've encountered have seemed somewhat soulless, but I think that's going a little far.
 
 [01:42:56] Caller 6:  
-Well, it's just a speculation. Well, no, it's not. It's not necessary for there to be six billion souls. So, and when he talked about-
+Well, it's just a speculation. Well, no, it's not. It's not necessary for there to be 6 billion souls. So, and when he talked about-
 
 [01:43:04] Art Bell:  
 Now, if you want to talk about IRS people, well, yeah, we all know we're talking serious lack of souls here.

@@ -674,7 +674,7 @@ Of course not. What I'm saying is there is a group, an institution, which is tra
 All right. All right. Then, then let me ask you this: Do you would this be fair to say that things were getting too hot, that people were beginning to get too close to possibly the truth, and somebody somewhere, I'm trying to think as you're thinking now, wanted to shut it down, and I think you're saying that they used the Heaven Gate suicides. We'll put that in quotes now as a means to shut that down. Is that what you're saying?
 
 [01:14:26] Richard C. Hoagland:  
-It's a possible hypothesis. I'm not saying that's what happened. I'm saying that we should be asking harder questions because look at the political boomerang effect. There was a very scathing piece written by a reporter for the Washington Post who, before this, was going to write a favorable story on serious extraterrestrial investigations. Yeah. You know, John Mack and others, and he wrote a scathing, ironic, you know, bitingly satirical report on four deluded people who who don't know the difference between comets and stars and stuff like that. In other words, it it it has it has made the subject cannon fodder once again. We've been taken almost back to the 1950s in terms of some people's perceptions.
+It's a possible hypothesis. I'm not saying that's what happened. I'm saying that we should be asking harder questions because look at the political boomerang effect. There was a very scathing piece written by a reporter for the Washington Post who, before this, was going to write a favorable story on serious extraterrestrial investigations. Yeah. You know, John Mack and others, and he wrote a scathing, ironic, you know, bitingly satirical report on four deluded people who who don't know the difference between comets and stars and stuff like that. In other words, it has made the subject cannon fodder once again. We've been taken almost back to the 1950s in terms of some people's perceptions.
 
 [01:15:13] Art Bell:  
 And and you believe on purpose, Richard. Hold tight. We're at the top of the hour. Rest. We will be back. My guest is Richard C. Hoagland. This is CBC.
@@ -1685,7 +1685,7 @@ And it was called a sane policy, but it was called MAD, Mutual Assured Destructi
 Yes.
 
 [02:19:41] Richard C. Hoagland:  
-Who was a quintessential example of a of a man of a madman out of control, wearing a business suit and smoking cigars, who appeared on a day-to-day basis to be totally sane, but in fact was totally insane, totally insane.
+Who was a quintessential example of a man of a madman out of control, wearing a business suit and smoking cigars, who appeared on a day-to-day basis to be totally sane, but in fact was totally insane, totally insane.
 
 [02:19:55] Art Bell:  
 Why do you say that?

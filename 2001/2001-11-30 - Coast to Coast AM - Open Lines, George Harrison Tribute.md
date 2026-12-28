@@ -2530,7 +2530,7 @@ Exactly. Yeah. Exactly.
 But it just you know you look at the memos and what have you. There was no well, you have to go in and give the state some money and.
 
 [02:30:39] Art Bell:  
-Yeah, I know, but I still think it's a small bitch. You know, really, I want to protect our right to have guns, but I really don't want bad people to have guns. If we can keep them out of their hands, then it's probably worth the twenty bucks or whatever.
+Yeah, I know, but I still think it's a small bitch. You know, really, I want to protect our right to have guns, but I really don't want bad people to have guns. If we can keep them out of their hands, then it's probably worth the 20 bucks or whatever.
 
 [02:30:53] Caller 36:  
 Well, then you know you go back to the three day deal gun fair. For what is that keeping out of anybody's hands?

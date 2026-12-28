@@ -696,7 +696,7 @@ They certainly have been. They certainly have been in the past, and that's how, 
 Isn't that something?
 
 [01:14:45] Bryan Sykes:  
-Yeah. And those chromosomes, those Y chromosomes, they're probably getting on for 400,000, half a million of these Y chromosomes. A lot of them, of course, in the United States and Canada, having come from this one man. So over the course of 700, 800 years, they've increased in frequency from one in the original man to getting on for half a million, and that's an incredible increase in any kind of evolutionary sense.
+Yeah. And those chromosomes, those Y chromosomes, they're probably getting on for 400,000, 500,000 of these Y chromosomes. A lot of them, of course, in the United States and Canada, having come from this one man. So over the course of 700, 800 years, they've increased in frequency from one in the original man to getting on for 500,000, and that's an incredible increase in any kind of evolutionary sense.
 
 [01:15:17] Art Bell:  
 Well, then, what's going wrong? I guess I, what's going wrong here? The Y's, it seems like, should be prolific, and to some degree, you can look at the real capital Y's out there, and they certainly seem to be doing their very best to proliferate.

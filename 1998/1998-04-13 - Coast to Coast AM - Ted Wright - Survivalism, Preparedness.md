@@ -725,7 +725,7 @@ Well, thank you. And I was maybe wondering if maybe I could get a hold of him an
 Well, I tell you what, I'll give James a call. Okay. All right. Thank you very much. We don't do those things on the air, however. When we have James on, we generally hold it to how he does what he does, and we talk about the topic generically. I think that people contacting their dead relatives, well, that's best left to you, and the medium, and not done in front of a national audience. However, James Van Praagh is one interesting fellow, no question about it. All right, we're going to break here at the top of the hour, and then Ted Wright. I'm Art Bell. This is Coast to Coast AM.
 
 [00:44:14] Art Bell:  
-Good morning, everybody. In a moment, Ted Wright, who has written a book called Wright's Complete Disaster Survival Manual, and it's good timing for that because once again today the tornadoes raged. We had the other day forty dead across the south in tornadoes, and I'm not sure we can argue about what's going on with the weather-El Nino-driven stuff, or a permanent change, or a temporary change. But the fact of the matter is, it's pretty bad out there. Now I live in the desert, where it ought to be pretty warm by now. Ought to be in the eighties, maybe even the low nineties. But you know what our daytime highs are? About fifty-five degrees, mid-fifties down into the mid-40s at night. The weather is wrong. That's for sure. And in a lot of places, the weather is deadly. So we'll talk to Ted Wright. His book, as a matter of fact, is a is recommended reading from FEMA. Ted has spent World War II in London during all the bombing, and of course, that will sharpen your survival instincts without question. And so he's got a lot to say about survival in bad situations. We'll cover a number of topics with Ted in a moment. Now, if you suffer arthritis, oh, there is one more item I want to get to you, and that is I have a whole raft of new photographs up on the website. Without one of them, by the way, is of the Dr. White experiments. Now, I want to warn you about that one. It's very graphic. Dr. White, you'll recall, was the man who was doing the monkey experiments with the heads. Well, we did obtain a photograph of those experiments, and it really is graphic, and it is on the website right now. Go take a look, but be warned-it's very, very graphic.
+Good morning, everybody. In a moment, Ted Wright, who has written a book called Wright's Complete Disaster Survival Manual, and it's good timing for that because once again today the tornadoes raged. We had the other day forty dead across the south in tornadoes, and I'm not sure we can argue about what's going on with the weather-El Nino-driven stuff, or a permanent change, or a temporary change. But the fact of the matter is, it's pretty bad out there. Now I live in the desert, where it ought to be pretty warm by now. Ought to be in the eighties, maybe even the low nineties. But you know what our daytime highs are? About 55 degrees, mid-fifties down into the mid-40s at night. The weather is wrong. That's for sure. And in a lot of places, the weather is deadly. So we'll talk to Ted Wright. His book, as a matter of fact, is a is recommended reading from FEMA. Ted has spent World War II in London during all the bombing, and of course, that will sharpen your survival instincts without question. And so he's got a lot to say about survival in bad situations. We'll cover a number of topics with Ted in a moment. Now, if you suffer arthritis, oh, there is one more item I want to get to you, and that is I have a whole raft of new photographs up on the website. Without one of them, by the way, is of the Dr. White experiments. Now, I want to warn you about that one. It's very graphic. Dr. White, you'll recall, was the man who was doing the monkey experiments with the heads. Well, we did obtain a photograph of those experiments, and it really is graphic, and it is on the website right now. Go take a look, but be warned-it's very, very graphic.
 
 [00:47:17] Art Bell:  
 Right, as I said, Ted suffered the bombing in London. That'll give you survival instincts for sure. As a civilian, he studied and became a physical therapist specializing in sports medicine. Was chosen as honorable team attendant to the British 1948 Olympic team. He excelled in his chosen profession for 30 years before retiring from the field to pursue other interests. Then there was a chance radio broadcast report of a small earthquake in Southern California, and all of a sudden, all of his wartime preparedness and search and rescue experiences came to the fore. And he wrote Wright's Complete Disaster Survival Manual is recommended reading by FEMA. He's currently working on two new manuscripts. First, an expose on the nuclear dangers in America, entitled "Chernobyl is Alive and Well in the Good Old USA." And the second book, "Hey Boomers, Life Begins at Fifty." He should know. He's currently 75 years of age. Here is Ted Wright. Ted, hi.
@@ -986,7 +986,7 @@ And I'm looking at the scale, and the scale is mR forward slash hour HR.
 Right. Right.
 
 [01:10:46] Art Bell:  
-And it's between zero and five hundred.
+And it's between 0 and 500.
 
 [01:10:50] Ted Wright:  
 Right.
@@ -2258,7 +2258,7 @@ I said they ark 6,000 years ago.
 Are you talking about Noah's ark?
 
 [02:22:33] Caller 21:  
-You are all six thousand years behind the times. And they've been building up cities for 6,000 years and tearing them down for 6,000 years. And that's not the worst of it.
+You are all 6,000 years behind the times. And they've been building up cities for 6,000 years and tearing them down for 6,000 years. And that's not the worst of it.
 
 [02:22:46] Art Bell:  
 I don't know what you're talking about.
@@ -2606,7 +2606,7 @@ Yes. Well, it worked for you, and now you're possibly a millionaire, aren't you?
 Well, I'm doing all right.
 
 [02:32:26] Caller 22 (Nathaniel):  
-I would say two hundred grand.
+I would say 200 grand.
 
 [02:32:28] Art Bell:  
 Well, guess whatever you want. Thank you very much for the call.

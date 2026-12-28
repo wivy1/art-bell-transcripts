@@ -314,7 +314,7 @@ Our longevity would- yeah, right.
 They kill people. Simple as that. They pay money and they have you killed.
 
 [00:27:52] Edward A. Dames:  
-Now, we could always- there would always be technical remote viewers in PSI TECH, both in Europe and in America, that could determine how I or one of my other employees was snuffed. But I prefer to stick with the- with the other projects and let the Drug Enforcement Agency handle the cartel.
+Now, we could always- there would always be technical remote viewers in PSI TECH, both in Europe and in America, that could determine how I or one of my other employees was snuffed. But I prefer to stick with the other projects and let the Drug Enforcement Agency handle the cartel.
 
 [00:28:14] Art Bell:  
 I fully understand. I fully understand. How busy are you folks now?

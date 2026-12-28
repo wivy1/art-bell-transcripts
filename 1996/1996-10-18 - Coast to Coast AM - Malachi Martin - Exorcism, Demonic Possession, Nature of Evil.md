@@ -1390,7 +1390,7 @@ Yeah,
 And I was wondering, is that like a big sign that it's coming now or soon?
 
 [02:37:37] Malachi Martin:  
-Yes, it is. That these main leaders or apostles or leaders in the world are ailing. It means for me, it's an indication of the end, the the end of an era, the beginning of a new era.
+Yes, it is. That these main leaders or apostles or leaders in the world are ailing. It means for me, it's an indication of the end, the end of an era, the beginning of a new era.
 
 [02:37:54] Art Bell:  
 Well, he's right about that. Mother Teresa, of course, is ailing. The Pope.
@@ -1585,7 +1585,7 @@ Yes, there is going to be one final clash, one final clash, and we're on our way
 How close to it do you think we are?
 
 [02:43:33] Malachi Martin:  
-Of course, Art. You and I know, as sensible men, it's very hazardous to guess at timings. Yes. The one thing that's difficult are dates and times and hours and places. But, but, given what is happening to the nations, given the existence now of the new world order as a fact of life and not a theory and not a plan for the future, and given the rising, see, are very disturbing things happening, men and women, negative things. We are approaching a point when something has to give, and it would seem to be on a global level, and would seem to finally involve spirit, morals, ethics. Finally, the final battle. So, what time? Well, I think that we're going to enter in these remaining years of this century. We're entering a period of severe chastisements, severe hardships throughout the cosmos, throughout our Earth, and I think that into the new century, the the 21st century, we're heading for a lot of confrontations And ending up in a short time with that final battle,
+Of course, Art. You and I know, as sensible men, it's very hazardous to guess at timings. Yes. The one thing that's difficult are dates and times and hours and places. But, but, given what is happening to the nations, given the existence now of the new world order as a fact of life and not a theory and not a plan for the future, and given the rising, see, are very disturbing things happening, men and women, negative things. We are approaching a point when something has to give, and it would seem to be on a global level, and would seem to finally involve spirit, morals, ethics. Finally, the final battle. So, what time? Well, I think that we're going to enter in these remaining years of this century. We're entering a period of severe chastisements, severe hardships throughout the cosmos, throughout our Earth, and I think that into the new century, the 21st century, we're heading for a lot of confrontations And ending up in a short time with that final battle,
 
 [02:45:05] Art Bell:  
 Doctor. With changes, Earth changes with things that will occur. It seems so unfair because when these changes begin, clearly those in third world nations, underdeveloped nations, will suffer and die at a disproportionate rate.
@@ -1825,7 +1825,7 @@ It's stronger than you. It's more intelligent than you.
 Okay.
 
 [03:12:31] Art Bell:  
-All right. Have a, have a good morning and stay safe. East East of the Rockies, you're on the air with Dr. Malachi Martin. Hi.
+All right. Have a good morning and stay safe. East East of the Rockies, you're on the air with Dr. Malachi Martin. Hi.
 
 [03:12:38] Caller 6 (Bill):  
 Hi. Good morning to both of you. Art, like I said, I'm sorry I hadn't been listening this morning, but I am taping it for later listening.

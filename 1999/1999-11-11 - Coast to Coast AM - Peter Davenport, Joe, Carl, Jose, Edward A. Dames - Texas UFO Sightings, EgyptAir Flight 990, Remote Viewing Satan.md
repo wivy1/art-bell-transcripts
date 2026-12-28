@@ -385,7 +385,7 @@ Yes, that's I was kind of laughing when you we'll call him Joe, but that is my n
 That is your...
 
 [00:27:19] Joe:  
-That's my that's my that's my first name. Yes.
+That's my first name. Yes.
 
 [00:27:24] Art Bell:  
 Not too many people, and we're really very thankful to the FAA for their sort of different attitude these days, and people like yourself in reporting these things at all. Things have really changed because there was a day when pilots, you know, for the for their jobs, really didn't report these things.
@@ -403,7 +403,7 @@ I the safety factor is the main thing I'm concerned with, and I'm sure the pilot
 Is there any way you can judge the relative speed of the object based on what they reported? Not- obviously not what you saw because you didn't see it.
 
 [00:28:20] Joe:  
-The only- the only report I have to go by is what you played two weeks ago from the pilot that called and I believe he said something to the effect of he was going 550 knots across the ground, and it just blew past him. Well, that's 3,000 knots, I would say.
+The only report I have to go by is what you played two weeks ago from the pilot that called and I believe he said something to the effect of he was going 550 knots across the ground, and it just blew past him. Well, that's 3,000 knots, I would say.
 
 [00:28:45] Peter Davenport:  
 Yeah, the there's some disagreement among the actual eyewitnesses, but certainly one you're correct, Joe. Certainly one of the crew members, his impression was was that this object was moving very fast, going from their 10 o'clock to their 11:30 position in a relatively short period of time. But we'll hear more on that subject from the pilots themselves when they come on after the top of the hour. I'm looking forward to that.
@@ -442,7 +442,7 @@ This incident to sort of fill in the gaps. The first tape I played was just the 
 Good.
 
 [00:30:35] Unknown Speaker 4 (recording):  
-Slightly southwest of Frankton, Missouri, a massive contrail and target. It says a puff of smoke with a puff of smoke to east, thought it was a missile. The second aircraft, this number at 37,000 feet, reported the same traffic on TCAS, but no visual. Position of second aircraft was approaching 270 or 250 radial and 20 miles off of an intersection down there called Welz. Pilots were pretty, pretty energetic, shall we say, about their their discussion. And of course, that's all on tape here at the center.
+Slightly southwest of Frankton, Missouri, a massive contrail and target. It says a puff of smoke with a puff of smoke to east, thought it was a missile. The second aircraft, this number at 37,000 feet, reported the same traffic on TCAS, but no visual. Position of second aircraft was approaching 270 or 250 radial and 20 miles off of an intersection down there called Welz. Pilots were pretty, pretty energetic, shall we say, about their discussion. And of course, that's all on tape here at the center.
 
 [00:31:18] Peter Davenport (recording):  
 If they got it on TCAS, the object must have had a transponder.
@@ -544,7 +544,7 @@ Good morning, everybody. Ed Dames is coming up shortly, but before that, we have
 It was on Tuesday morning, just about a little over two weeks ago. Tuesday morning, 26th of October, 1999. I think the first call was made at about 02:38 hours on the morning of that Tuesday.
 
 [00:41:16] Art Bell:  
-All right. What I want to do just before bringing them on, and by the way, they have never spoken to each other. As I as as I call them up, I find out they've never talked to each other, Peter.
+All right. What I want to do just before bringing them on, and by the way, they have never spoken to each other. As I call them up, I find out they've never talked to each other, Peter.
 
 [00:41:27] Peter Davenport:  
 Yeah.
@@ -675,7 +675,7 @@ We were at 37,000 feet that night, and the three lights that we saw appear to be
 Sure. Are you convinced, Captain, that what you saw were three separate aircraft, or is it possible you were seeing one craft of some type?
 
 [00:47:02] Captain Carl:  
-Well, I saw I saw the write up on Mr. Davenport's website, and it implied that there were that there was one object with three lights on it, a sizable object. That was not my impression. Having done lots of night air refueling and joined up on one or more tankers in formation, who had their lights on, that was my first impression. It appeared to be a flight of three tankers, if you will, Air Force tankers. And back in the days when I used to do that, we would often approach each other head on at altitude, and the tankers would be 1,000 feet higher than we would be, and they would have other lights illuminate, of course, for visibility to aid us in spotting the tankers for the rejoin, and then at about 9 miles or so, they would be at co-speed, generally in the neighborhood of 250 to 260 knots, and they would start a 180-degree turn, and we would join up behind them. That is again my first impression of what I saw: three large transport category airplanes with landing lights on. However, these lights were, I'd say, 30 to 40% brighter than what I was normally used to seeing, and that led me to believe that these airplanes, if they were in fact airplanes, were closer and certainly close enough for radar to have picked them up. And when they just turned and disappeared at three thirty in the morning my time or three forty in the morning my time, it's something you have a little time to talk about. So I thought I'd ask the center what they had out there just out of curiosity.
+Well, I saw the write up on Mr. Davenport's website, and it implied that there were that there was one object with three lights on it, a sizable object. That was not my impression. Having done lots of night air refueling and joined up on one or more tankers in formation, who had their lights on, that was my first impression. It appeared to be a flight of three tankers, if you will, Air Force tankers. And back in the days when I used to do that, we would often approach each other head on at altitude, and the tankers would be 1,000 feet higher than we would be, and they would have other lights illuminate, of course, for visibility to aid us in spotting the tankers for the rejoin, and then at about 9 miles or so, they would be at co-speed, generally in the neighborhood of 250 to 260 knots, and they would start a 180-degree turn, and we would join up behind them. That is again my first impression of what I saw: three large transport category airplanes with landing lights on. However, these lights were, I'd say, 30 to 40% brighter than what I was normally used to seeing, and that led me to believe that these airplanes, if they were in fact airplanes, were closer and certainly close enough for radar to have picked them up. And when they just turned and disappeared at three thirty in the morning my time or three forty in the morning my time, it's something you have a little time to talk about. So I thought I'd ask the center what they had out there just out of curiosity.
 
 [00:49:01] Art Bell:  
 You said a left turn.
@@ -717,7 +717,7 @@ I could see him. He would have to look backwards to see me.
 I see. And again, Captain Carl, you said left turn. So it either faded out, or made a left turn, or sort of started left and then faded.
 
 [00:50:08] Captain Carl:  
-Or your my impression was they appear to be what I would characterize as as tankers or transport category aircraft,
+Or your my impression was they appear to be what I would characterize as tankers or transport category aircraft,
 
 [00:50:18] Art Bell:  
 Except they weren't.
@@ -831,7 +831,7 @@ Faded together.
 Right.
 
 [00:55:34] Jose:  
-Well, the whole three, the the bright lights.
+Well, the whole three, the bright lights.
 
 [00:55:37] Captain Carl:  
 The bright lights faded all at the same time and consistent with a turn or a left turn of large airplanes. My question for Jose is: I'm not aware of any fighters that have landing lights. They're bright. Number one, number two. I'm not aware of any fighters, and I could be wrong. It could be my ignorance, but no fighters that I know, turn on their landing lights unless their landing gear is extended. And if they're 37,000 feet, their cruise speed would be so high
@@ -888,7 +888,7 @@ It wouldn't happen over Dallas.
 It wouldn't happen over Dallas, Texas, right? It would be over the Adriatic, you know, to deal with the Bosnian operation or something like that. You know, we would refuel out there and turn things off. But-
 
 [01:01:00] Art Bell:  
-Well, irresponsible, I guess, is a strong word. But in very busy airspace up at the altitude where you guys fly, it is sort of-it is sort of irresponsible, it seems to me. So as you point out, they'd probably be somewhere else. You seemed very anxious to have this reported. We talked to Joe, the air traffic controller, and he said you seemed very anxious to have this reported to somebody.
+Well, irresponsible, I guess, is a strong word. But in very busy airspace up at the altitude where you guys fly, it is sort of irresponsible, it seems to me. So as you point out, they'd probably be somewhere else. You seemed very anxious to have this reported. We talked to Joe, the air traffic controller, and he said you seemed very anxious to have this reported to somebody.
 
 [01:01:26] Captain Carl:  
 Well, Joe and I were talking about this while while you were on break, and I was interested in what we saw at first, and then I was I became very interested when I learned from ATC that they had nothing on radar, and the lights I saw were bright enough that if they were in fact tanker aircraft or transport category aircraft, they definitely would have been within 10 miles of us, and if that were the case, then they would have been, if not talking to the same controller I was talking to, they would have been talking to the guy in the next sector, and if my memory serves, neither the guy that we talked to or the guy in the next sector, which he checked with on the landline, had anything out there at all. And I seem to recall-I'm not sure if this is true or not-but I seem to recall that they checked the sector beyond that, even in that direction, and no one had anything on radar
@@ -906,7 +906,7 @@ Yeah. Doesn't bother me. We all saw something. We all have a pretty consistent v
 In your years of flying, have you seen anything like it before?
 
 [01:03:17] Captain Carl:  
-I never have. I've been doing this for about 31 years now, and I've never seen anything that I could label a UFO or or anything that couldn't be explained, at least you know, in some fashion. And when I called Mr. Davenport the other day, I think one of the first things I said to him is, "I said I never thought I'd be calling UFO Reporting Center Hotline, you know, because it's I'm not sure that I I believe in these kinds of things, but at the same time, I'm pretty open minded about just about everything, and I think there's a lot of things that are
+I never have. I've been doing this for about 31 years now, and I've never seen anything that I could label a UFO or anything that couldn't be explained, at least you know, in some fashion. And when I called Mr. Davenport the other day, I think one of the first things I said to him is, "I said I never thought I'd be calling UFO Reporting Center Hotline, you know, because it's I'm not sure that I believe in these kinds of things, but at the same time, I'm pretty open minded about just about everything, and I think there's a lot of things that are
 
 [01:04:01] Art Bell:  
 Possible. And U F I S.
@@ -921,7 +921,7 @@ Jose. How about you? Reporting these things, have you ever seen anything like th
 I've flown in the military. I've been flying military since '79, and I've never seen anything like this. Even though I've done a lot of refueling, done a lot of different things in the military, but I can honestly say, but at this altitude, what I saw was nothing I've ever seen, and we basically saw some type of shape. But if we do have it, why are we flying it over Dallas?
 
 [01:04:48] Art Bell:  
-Yeah, indeed, over Dallas. You said some sort of shape. Do you do you lean toward more more toward the possibility that this was one single object as opposed to three, Jose?
+Yeah, indeed, over Dallas. You said some sort of shape. Do you lean toward more more toward the possibility that this was one single object as opposed to three, Jose?
 
 [01:04:59] Jose:  
 Yes, I do. I I honestly do because, fact, the formation was so perfect. As the lights dimmed, you could actually see something-a faint outline.
@@ -1316,10 +1316,10 @@ Did you know this song was recently voted the greatest song of all time?
 [unclear: have]
 
 [01:38:15] Art Bell:  
-And I agree with that. If I'd have had to cast my vote, I'd have done that too. Welcome, Ed Dames is here, a remote viewer, Ed Dames, from PsiTech, private company. He was very much involved in the official U.S. government secret project, and when that terminated, they he formed a private company and now resides in Hawaii for reasons that will become apparent in a moment. We're going to ask about EgyptAir Flight 990. Pfizer will introduce a new drug that will treat dog breath. Once again, here's a major at Dames, Ed. The country has been gripped. CNN went into full-time coverage when the EgyptAir 990 went down. Originally, they thought it went straight down, 30 from 33,000 feet down to crash in the ocean in 36 seconds. Now, we have learned through radar data and the retrieval of the black box that this aircraft, for some absolutely mysterious reason, went from 33,000 feet down to 16, and then up to about 23, and then to the ocean. In other words, it did what the FAA called a controlled descent. They actually used those words and and and came down from 33,000 feet. Something you just don't do in a commercial airliner without notification of ground control and that sort of thing. And then plunged into the ocean. It actually also climbed from that altitude just prior to the plunge, so there is there is the autopilot disconnected. There is all kinds of mystery surrounding what the hell happened to EgyptAir 990. You've looked at it. What have you found?
+And I agree with that. If I'd have had to cast my vote, I'd have done that too. Welcome, Ed Dames is here, a remote viewer, Ed Dames, from PsiTech, private company. He was very much involved in the official U.S. government secret project, and when that terminated, they he formed a private company and now resides in Hawaii for reasons that will become apparent in a moment. We're going to ask about EgyptAir Flight 990. Pfizer will introduce a new drug that will treat dog breath. Once again, here's a major at Dames, Ed. The country has been gripped. CNN went into full-time coverage when the EgyptAir 990 went down. Originally, they thought it went straight down, 30 from 33,000 feet down to crash in the ocean in 36 seconds. Now, we have learned through radar data and the retrieval of the black box that this aircraft, for some absolutely mysterious reason, went from 33,000 feet down to 16, and then up to about 23, and then to the ocean. In other words, it did what the FAA called a controlled descent. They actually used those words and came down from 33,000 feet. Something you just don't do in a commercial airliner without notification of ground control and that sort of thing. And then plunged into the ocean. It actually also climbed from that altitude just prior to the plunge, so there is there is the autopilot disconnected. There is all kinds of mystery surrounding what the hell happened to EgyptAir 990. You've looked at it. What have you found?
 
 [01:40:45] Edward A. Dames:  
-Well, first I'd like to express my condolences to to the to those who lost loved ones aboard that plane, Art. And as many of your listeners know, we've got we we have a good example of the way that we attack a problem like this on our website. You remember the letters and the reports that we sent to the NTSB on TWA Flight 800, where we said that the air-driven pump in System Three, that is the right inboard engine, that the pump shattered, and the shrapnel punctured the fuel tank. That it was indeed a mechanical error.
+Well, first I'd like to express my condolences to those who lost loved ones aboard that plane, Art. And as many of your listeners know, we've got we we have a good example of the way that we attack a problem like this on our website. You remember the letters and the reports that we sent to the NTSB on TWA Flight 800, where we said that the air-driven pump in System Three, that is the right inboard engine, that the pump shattered, and the shrapnel punctured the fuel tank. That it was indeed a mechanical error.
 
 [01:41:24] Art Bell:  
 That's absolutely what you said. Yes, and that
@@ -1331,7 +1331,7 @@ Full report, along with our diagrams and descriptions, is available on our websi
 And that is, by the way, the most conventionally bought explanation for what happened. So, okay, that was flight 800. Now this one.
 
 [01:41:49] Edward A. Dames:  
-Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is retrieved,
+Now this one. So the way we, the way as as technical reporters, the way that we attack the problem is to simply look for this pattern of information, cause and effect. We know what the effect is. The effect is a crash, a crashed aircraft, and we're looking for the cause. And those two patterns of information are directly linked in the collective unconscious. So it's an easily searchable term, and it doesn't take a lot of skill to ferret out the answer. So EgyptAir Flight 990 crash, we and we're looking for the cause of that crash. That's how we search this. After about 45 minutes of work, we have an answer. The answer is that there was a very violent altercation in the cockpit. Art, one of the crew members, or it could have been a flight attendant. It was not a passenger. Attacked the pilot from behind. There was a very violent altercation that followed. Members of the crew tried to hold down a single individual, but the individual got up again and started and essentially went postal in the cockpit. That is why, when the cockpit voice recorder is retrieved,
 
 [01:43:04] Art Bell:  
 Wow,
@@ -1423,7 +1423,7 @@ We ran into a lot of things like that, and I don't think that any of it was disr
 Well, yeah, but you were always looking for any and guarding against any corruption of the data that you were receiving, and so this had to be a concern in that area, didn't it?
 
 [01:49:48] Edward A. Dames:  
-It was. This is a skill. It was a it was a breakthrough discovery. It was a top secret. We did not want the Russians to know how accurate we were, who we were, what we were doing. We talked about that in previous programs. And it, even though my attention was drawn to these Enigma, the thing that threw me was one particular class of enigma that appeared to influence the quality and substance of the data that we were downloading from our targets.
+It was. This is a skill. It was a breakthrough discovery. It was a top secret. We did not want the Russians to know how accurate we were, who we were, what we were doing. We talked about that in previous programs. And it, even though my attention was drawn to these Enigma, the thing that threw me was one particular class of enigma that appeared to influence the quality and substance of the data that we were downloading from our targets.
 
 [01:50:27] Art Bell:  
 And that was...
@@ -1447,7 +1447,7 @@ Yes.
 What is an angel, Ed?
 
 [01:51:19] Edward A. Dames:  
-It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is is populated by angels. We cannot distinguish the form of an angel, but we know that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
+It appears to be. They appear to be the way the church fathers describe them as individual rational entities without a form. We cannot distinguish, as remote viewers, we cannot distinguish the form of an angel. It appears to be in a dimension, in another dimension, perhaps the sixth dimension. Mind is the fifth. Maybe nominally we can say that dimension six is populated by angels. We cannot distinguish the form of an angel, but we know that there is a discrete intelligence involved, and that these are discrete entities. They appear to have access to our unconscious minds, not necessarily to manipulate, although sometimes they do that. But they're there and they're there constantly. We just did not know how omnipresent they are in our daily life because they are essentially invisible. Indeed, they're not even in our range of vision because they're in another dimension.
 
 [01:52:24] Art Bell:  
 What can you tell me about their function?
@@ -1724,7 +1724,7 @@ Yes, as a probable future. Yeah.
 Yeah.
 
 [02:13:48] Edward A. Dames:  
-And and it's tautological in nature. It's a paradox because by me doing that, if that's preordained, then I already know what the system knows, what I'm going to do, and what decisions I will make.
+And it's tautological in nature. It's a paradox because by me doing that, if that's preordained, then I already know what the system knows, what I'm going to do, and what decisions I will make.
 
 [02:14:02] Art Bell:  
 Exactly.
@@ -1736,7 +1736,7 @@ And therefore it's locked in concrete. So it really is a preordained.
 I don't know if I like that.
 
 [02:14:11] Edward A. Dames:  
-You would if you knew what the answer was. The you would if you did it? Because if you look, if if one does that as a remote viewer, one finds out what mankind really is. There's a secret. There's a grand secret here. There's a wonderful thing that we are that we don't know, and that's the discovery of doing something like that. We go our whole lives not knowing what we really are and what we're really capable of doing, and that's the secret that I found.
+You would if you knew what the answer was. The you would if you did it? Because if you look, if one does that as a remote viewer, one finds out what mankind really is. There's a secret. There's a grand secret here. There's a wonderful thing that we are that we don't know, and that's the discovery of doing something like that. We go our whole lives not knowing what we really are and what we're really capable of doing, and that's the secret that I found.
 
 [02:14:43] Art Bell:  
 That's a pretty serious secret. It
@@ -2191,7 +2191,7 @@ Do you think so?
 Yes, I do. I mean, I mean, there's going to be a moment in time where somebody pushes a button, Ed, and what I guess I'd like to know. We've discussed the way these things appear in time, and you've described it as kind of a giant spike. And I guess I want to know if there's a big spike when this guy pushes the button. That would answer a lot for us.
 
 [02:49:14] Edward A. Dames:  
-I I can I can look at that for you, and we can discuss it in the next millennium. And I think what you're worried about is what some people, but even physicists were worried about in the when the first atomic bomb was.
+I can look at that for you, and we can discuss it in the next millennium. And I think what you're worried about is what some people, but even physicists were worried about in the when the first atomic bomb was.
 
 [02:49:28] Art Bell:  
 Was they thought I might ignite the atmosphere?
@@ -2439,7 +2439,7 @@ Yes, ma'am.
 I have two questions for you, Ed. First of all, previously, you have mentioned the parameters for somebody who is blind taking this training, and also that you teach advanced techniques over the internet. To your knowledge, has anyone who is totally blind from birth been able to participate in that advanced training?
 
 [03:08:56] Edward A. Dames:  
-I have no feedback from the people who are blind who have bought purchased the tapes. There has to be an assistant in in in module one.
+I have no feedback from the people who are blind who have bought purchased the tapes. There has to be an assistant in module one.
 
 [03:09:07] Caller 3 (Alessandra):  
 Yeah, in the initial stages, I understand that. You have to have an assistant. But I was wondering if anybody was able to take the advanced training, and if there'd be a way to get some information on that.
@@ -2451,7 +2451,7 @@ I have not taught, to my knowledge, I have not taught a blind person advanced tr
 You imagine though it to be possible or not?
 
 [03:09:28] Edward A. Dames:  
-Oh, absolutely. I know I could do it in person. That's for sure. That that that would be a non problem. But the tapes would be a problem because I would not be able to oversee that and literally hold the hand of the person until they mastered the the stage one.
+Oh, absolutely. I know I could do it in person. That's for sure. That that that would be a non problem. But the tapes would be a problem because I would not be able to oversee that and literally hold the hand of the person until they mastered the stage one.
 
 [03:09:43] Caller 3 (Alessandra):  
 Even if they've been totally blind since birth.

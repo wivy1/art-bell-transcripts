@@ -230,7 +230,7 @@ Well, let me give you an example of what I call inadvertent mind control on the 
 Richard,
 
 [00:32:06] Richard C. Hoagland:  
-I have no idea where they are right now. Anyway, my my my my point was this: if you don't ask questions, if you don't go against the standard wisdom. You never learn anything. So I asked the question, and opened myself up, obviously, to the accusation that somehow I am linked. You know, this investigation is somehow linked to this particular group of individuals.
+I have no idea where they are right now. Anyway, my point was this: if you don't ask questions, if you don't go against the standard wisdom. You never learn anything. So I asked the question, and opened myself up, obviously, to the accusation that somehow I am linked. You know, this investigation is somehow linked to this particular group of individuals.
 
 [00:32:31] Art Bell:  
 Yes, Richard, but I said clearly last night, Richard, that you had had nothing to say about Heaven's Gate prior to the event. What you said came long after the event. There is no way you could be connected to the event itself. Period.
@@ -722,7 +722,7 @@ Well, I'm trying to think of exact quotes because there are so many of them. My 
 And Edgar Mitchell, he said, was.
 
 [01:09:50] Lindsey Tackett:  
-Doctor, doctor, his exact words were, "Doctor Mitchell," and and and here's the thing, Lord-I can't believe I almost forgot this-that all the people around him-he-he-he said out loud, "Edgar Mitchell." Did you just say Edgar Mitchell, Doctor Mitchell? And all the people started to laugh. All around him and the other booths started to laugh.
+Doctor, doctor, his exact words were, "Doctor Mitchell," and here's the thing, Lord-I can't believe I almost forgot this-that all the people around him-he-he-he said out loud, "Edgar Mitchell." Did you just say Edgar Mitchell, Doctor Mitchell? And all the people started to laugh. All around him and the other booths started to laugh.
 
 [01:10:10] Richard C. Hoagland:  
 This is at the AP in Washington.
@@ -1112,7 +1112,7 @@ That's right. That's that's
 Exactly in this case because sometimes of the excruciating experience I put your audience through. There's an awful lot of people in America who know exactly and remember exactly what I say, what I believe, what I distrust, what I suspect, what I will not put confidentiality. In other words, I try to stick to the facts. This article is such a blatant contradiction of the experience of your audience in terms of our discussions that it really does make a wonderful test case for the biases. Even if we didn't have Lindsey Tackett's reporting, that in fact Mr. Rosenthal is not only free with his opinions, he is proud of his opinions in his reporting. This is very strange.
 
 [01:41:00] Art Bell:  
-No, it's dangerous. I want to read something very quickly, then you can react to it after the bottom of the hour. It's from the Los Angeles Times. Dateline Florida: Astronaut's Widow Blasts NASA Probe. Now listen to this. Betty Grissom said her said her resignation from the U.S. Astronaut Hall of Fame, governing board, resulted from 30 years of frustration over the launch pad fire that killed her husband and two other Apollo One crewmen. At the heart of the issue was the board's decision not to induct Roger Chaffee, the junior member of that crew, because the January 1967 onboard fire killed him before he actually flew in space. "Quote: This might be the last straw," unquote, said Grissom, widow of space pioneer Virgil Gus Grissom. Grissom said NASA's investigation of the Apollo One fire was quote, a cover-up from the beginning, unquote. Led, she said, by many of the same astronauts now honored in the hall. Now, as we get down to content of cover-ups and lies and/or half-truths or things unsaid that amount to lies, I think that here is the widow of an American who died in a fire on the ground Apollo 1, who is now herself accusing NASA of a cover-up. And when we get back, we'll discuss this a little bit with Richard. I'm Art Bell. This is CBC.
+No, it's dangerous. I want to read something very quickly, then you can react to it after the bottom of the hour. It's from the Los Angeles Times. Dateline Florida: Astronaut's Widow Blasts NASA Probe. Now listen to this. Betty Grissom said her resignation from the U.S. Astronaut Hall of Fame, governing board, resulted from 30 years of frustration over the launch pad fire that killed her husband and two other Apollo One crewmen. At the heart of the issue was the board's decision not to induct Roger Chaffee, the junior member of that crew, because the January 1967 onboard fire killed him before he actually flew in space. "Quote: This might be the last straw," unquote, said Grissom, widow of space pioneer Virgil Gus Grissom. Grissom said NASA's investigation of the Apollo One fire was quote, a cover-up from the beginning, unquote. Led, she said, by many of the same astronauts now honored in the hall. Now, as we get down to content of cover-ups and lies and/or half-truths or things unsaid that amount to lies, I think that here is the widow of an American who died in a fire on the ground Apollo 1, who is now herself accusing NASA of a cover-up. And when we get back, we'll discuss this a little bit with Richard. I'm Art Bell. This is CBC.
 
 Attend to the letter I already read. A letter, I guess, a news article by Mrs. Grissom, and then I've got a letter for Richard, and we'll go back to the Rosenthal piece.
 
@@ -1420,7 +1420,7 @@ Now, however, if we're dealing with ritual magic, if we're dealing with warped a
 Well, I'm not sure what else she could be referring to? We already cover in the first part of this story the fact that Chaffee, ridiculous as it may sound, is not being inducted because he never flew. That does not appear to be what she refers to. Certainly, when she talks about the whole thing being a cover-up from the beginning.
 
 [01:58:48] Richard C. Hoagland:  
-See, the astronaut hall on there is is a is a brand new institution. It was formed in a kind of a private liaison with NASA, and I'm trying to remember. I think it was '88 or '89. It's a relatively new institution. It certainly doesn't go back 30 years, so it is not part of her indictment. She's talking about something much deeper and bigger and much more significant, which gets to the heart of what has our space program really been looking at?
+See, the astronaut hall on there is a brand new institution. It was formed in a kind of a private liaison with NASA, and I'm trying to remember. I think it was '88 or '89. It's a relatively new institution. It certainly doesn't go back 30 years, so it is not part of her indictment. She's talking about something much deeper and bigger and much more significant, which gets to the heart of what has our space program really been looking at?
 
 [01:59:17] Art Bell:  
 Yeah, you're right. She simply is expressing 30 years of frustration. That's correct over the launch pad fire.
@@ -2007,7 +2007,7 @@ Everybody does.
 For everybody, but I felt it was one of those things where no matter how much we would argue, we'd never get to the bottom of it. That there was no evidence that we could put our fingers on that it would you know the records were sealed. The mindset of the country at that time was radically different. Now everybody's asking questions about everything. Thank God.
 
 [02:32:45] Art Bell:  
-But but let me assure you, even if McVeigh is convicted and then finally executed after X number of appeals, there will still be people saying, "But where were the fingerprints on the key? Where were the fingerprints on the the rental sheet and all the of it. They're going to be asking those questions until you and I are long gone.
+But but let me assure you, even if McVeigh is convicted and then finally executed after X number of appeals, there will still be people saying, "But where were the fingerprints on the key? Where were the fingerprints on the rental sheet and all the of it. They're going to be asking those questions until you and I are long gone.
 
 [02:33:03] Richard C. Hoagland:  
 You are assuming it's a foregone conclusion. I think there are surprises. I think Stephen Jones is a decent attorney, and I was dumbfounded.

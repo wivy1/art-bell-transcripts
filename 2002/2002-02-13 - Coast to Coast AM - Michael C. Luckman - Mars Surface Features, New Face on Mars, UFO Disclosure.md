@@ -251,7 +251,7 @@ No, I didn't.
 Hey, this is Unbreakable all the way. Just like-
 
 [00:28:21] Caller 4:  
-I took twenty-five. I took a bottle of twenty-five, like sleeping tablets.
+I took 25. I took a bottle of 25, like sleeping tablets.
 
 [00:28:26] Art Bell:  
 Yeah.

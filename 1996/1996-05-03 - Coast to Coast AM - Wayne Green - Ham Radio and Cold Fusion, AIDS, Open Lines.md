@@ -83,7 +83,7 @@ And yeah, well, there's been some good news on sperm counts are up, brain cells 
 Well, there's a couple of reasons. Of course, it depends somewhat on your age, but it does make it so that it is one heck of a lot of fun to learn about electronics and electricity, and which provides one heck of a good career path these days for younger people, and for older people, it's a way to never have to ever be lonely again because you turn on the switch no matter where you are in the world, and you've got friends right there to talk to.
 
 [00:16:10] Art Bell:  
-Cuss, that's true. That really is true. I listen to a lot of people, older people, talking on seventy-five meters. You know, sometimes I'll just sit and listen, and it's obvious that these are people connecting with other people that otherwise would be home alone in front of a TV, not talking to a soul.
+Cuss, that's true. That really is true. I listen to a lot of people, older people, talking on 75 meters. You know, sometimes I'll just sit and listen, and it's obvious that these are people connecting with other people that otherwise would be home alone in front of a TV, not talking to a soul.
 
 [00:16:28] Wayne Green:  
 Well, loneliness. Sure, I don't know if you've ever felt it, but sometimes in the past, before we had little handy talkies that we could take along, I go to some city that I hadn't visited before, and I'd sit there in the hotel room and I'd say, "Boy, I wish I had somebody to talk to." Well, so I know what the feeling is, and it's a terrible feeling of loneliness. With amateur radio, if I have my little handy talkie along with me and it fits in my shirt pocket, no matter what city I'm in in the world, I have people to talk to right there.
@@ -896,13 +896,13 @@ We were getting reports up until just a little over a year ago, and then all of 
 Mm-hmm.
 
 [00:57:01] Wayne Green:  
-In an interview, and he held up a bottle about the size of a thermos bottle. And they said, "Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, "Oh, about ten thousand watts."
+In an interview, and he held up a bottle about the size of a thermos bottle. And they said, "Well, Dr. Fleischmann, you know how much power can you get out of that little thing?" And he says, "Oh, about 10,000 watts."
 
 [00:57:13] Art Bell:  
 What?
 
 [00:57:14] Wayne Green:  
-Well, that's enough to run a car. And they said, "Well, yes, but how often do you have to replenish the fuel in there?" He says, "Oh, about every ten to the fifth years, every hundred thousand years."
+Well, that's enough to run a car. And they said, "Well, yes, but how often do you have to replenish the fuel in there?" He says, "Oh, about every ten to the fifth years, every 100,000 years."
 
 [00:57:25] Art Bell:  
 It's just so disappointing, Wayne, that it's going to be a Toyota or whatever, and not a Chevy or a Ford.
@@ -2954,7 +2954,7 @@ And but at any rate, we had Bucky at a internet or primarily a national meeting 
 What is your IQ?
 
 [02:14:32] Wayne Green:  
-My IQ? Oh, about one hundred and seventy-five.
+My IQ? Oh, about 175.
 
 [02:14:35] Art Bell:  
 Is it really?
@@ -2963,7 +2963,7 @@ Is it really?
 Yeah.
 
 [02:14:38] Art Bell:  
-Another man with a very high IQ, one hundred and fifty plus, was a guy they're calling the Unabomber.
+Another man with a very high IQ, 150 plus, was a guy they're calling the Unabomber.
 
 [02:14:44] Wayne Green:  
 Mm-hmm.
@@ -4156,7 +4156,7 @@ And then I'd say there was probably 10 or 11 prints that were like four or five 
 Right,
 
 [02:55:33] Caller 30:  
-They went from big toe to little toe. They looked like a human print, but it was like maybe a size twenty six.
+They went from big toe to little toe. They looked like a human print, but it was like maybe a size 26.
 
 [02:55:40] Art Bell:  
 Holy mackerel!

@@ -1607,7 +1607,7 @@ It takes a moment for the momentum to catch up with the shell, and then the shel
 That's just like something that Gordon-Michael Scallion said when he described something that was going to occur to the Earth.
 
 [02:05:33] Ed Dames:  
-So these two things, and yes, I've said there's going to be a war in the Korean Peninsula. I stand by that, but there's going to be a lot of war. But these two things, these this milk problem and this particular geophysical event are very big things that that can that can change infrastructures and make us rethink and rearrange you know our cultural socioeconomic positions. They have impact, big impact, global impact, right away.
+So these two things, and yes, I've said there's going to be a war in the Korean Peninsula. I stand by that, but there's going to be a lot of war. But these two things, these this milk problem and this particular geophysical event are very big things that can change infrastructures and make us rethink and rearrange you know our cultural socioeconomic positions. They have impact, big impact, global impact, right away.
 
 [02:06:07] Art Bell:  
 But the timelines. Let's talk timelines for a second. You said well, a couple years, 3 years, 4 years, maybe even 10 years from the mark or from the Y2K mark might not be discernible. How far in the future could this be, or can you get a sense of when it's getting closer and closer, warmer and warmer, closer to the event?

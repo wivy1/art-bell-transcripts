@@ -1894,4 +1894,4 @@ Take care. Bye.
 Bye.
 
 [02:23:29] Art Bell:  
-That's Doctor Barry Taff. And again, to get a copy of this program, three and a half hours, I guess it was, eh? It's a 1-800-917-4278 beginning now.
+That's Doctor Barry Taff. And again, to get a copy of this program, 3.5 hours, I guess it was, eh? It's a 1-800-917-4278 beginning now.

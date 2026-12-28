@@ -224,7 +224,7 @@ Which was?
 80,000 feet?
 
 [00:10:07] Mel Waters:  
-Eight thousand times ten, or eight zero zero zeros over 80,000 feet. Something like 15 miles of line went into that hole.
+8,000 times 10, or eight zero zero zeros over 80,000 feet. Something like 15 miles of line went into that hole.
 
 [00:10:16] Art Bell:  
 There are people who have questioned. I mean, you had a little weight, of course, on the end.

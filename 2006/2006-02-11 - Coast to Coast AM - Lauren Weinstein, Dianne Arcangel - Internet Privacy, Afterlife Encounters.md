@@ -1932,7 +1932,7 @@ Okay, I have some extremely intense information that is like it's gonna set all 
 All right, well, we don't have a lot of time, so you're going to have to lay it on us.
 
 [02:21:23] Caller 6:  
-Okay, my sister gets visitings from people that die on a regular basis. There is, I mean, absolutely, positively, the truth. And the weird thing is so does my daughter, and my daughter is 30. My sister is forty-eight or whatever. I mean, I could go into like about a hundred stories.
+Okay, my sister gets visitings from people that die on a regular basis. There is, I mean, absolutely, positively, the truth. And the weird thing is so does my daughter, and my daughter is 30. My sister is 48 or whatever. I mean, I could go into like about a hundred stories.
 
 [02:21:50] Art Bell:  
 No, you -

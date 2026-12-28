@@ -1806,7 +1806,7 @@ Well, he's a Canadian. Canadians are very gracious. They're very calm. Oh yeah. 
 Well, I don't know which is worse: the seed, the fact that they never thought it through, or 5% royalty for the USDA in conjunction with Monsanto. But I mean, hey, we don't need to eat, do we?
 
 [02:19:49] Art Bell:  
-Have a good morning, y'all. He who controls the seed controls the food. Controls the world. Right? I mean that really is correct, isn't it? All right. By the way, since we're in open lines now, let me give out my international number. You can reach us worldwide, and I don't do this enough. At least I think you can. You know, we've been trying to get the phone companies straightened out. I apologize to those of you. And by the way, if you can't get us, send me some email, and say, look, from here I am west of the Rockies and I can't get in. Here I am east of the Rockies. Give us your location. I can't get in. But worldwide, you can get us. I think. You try it anyway. Be fun to hear from some exotic places. The international number. Well, what you do is you call call up and get the AT&T operator. You've got to ask for the AT&T operator, and then have her call 800-893-0903. That's 800-893-0903, and we'll grab it. And on that international line, you're on the air. Hello.
+Have a good morning, y'all. He who controls the seed controls the food. Controls the world. Right? I mean that really is correct, isn't it? All right. By the way, since we're in open lines now, let me give out my international number. You can reach us worldwide, and I don't do this enough. At least I think you can. You know, we've been trying to get the phone companies straightened out. I apologize to those of you. And by the way, if you can't get us, send me some email, and say, look, from here I am west of the Rockies and I can't get in. Here I am east of the Rockies. Give us your location. I can't get in. But worldwide, you can get us. I think. You try it anyway. Be fun to hear from some exotic places. The international number. Well, what you do is you call up and get the AT&T operator. You've got to ask for the AT&T operator, and then have her call 800-893-0903. That's 800-893-0903, and we'll grab it. And on that international line, you're on the air. Hello.
 
 [02:21:07] Caller 19 (Arnie):  
 Yes. Good morning, Art. Just a note on the international line.
@@ -1917,7 +1917,7 @@ I'm sure he's still listening.
 All right.
 
 [02:26:13] Art Bell:  
-All right. Thank you very much, and take care. Yeah, I, I, you know, we're just we're in a sort of a, I guess we're in a sort of a period of time when the human race is continually challenging its own existence. Oh, look at this! Are we scared yet? It's a newspaper article from the Iowa City, Iowa Press Citizen. Are we scared yet? The Iowa Army and Air National Guard are going to be ready to help local law enforcement at the beginning of the next year, just in case something might go wrong with all of our computers. Our ten thousand guardsmen will be on standby alert December thirty-first. It's the Y2K thing, you know. Computers can't read and blah blah. You know about all of that. What does it all mean? No one really knows. Answers range from no big deal to doomsday. So Iowa, I guess you have now joined the club of National Guard units being put on alert for what? West of the Rockies, you're on the air. Hi.
+All right. Thank you very much, and take care. Yeah, I, I, you know, we're just we're in a sort of a, I guess we're in a sort of a period of time when the human race is continually challenging its own existence. Oh, look at this! Are we scared yet? It's a newspaper article from the Iowa City, Iowa Press Citizen. Are we scared yet? The Iowa Army and Air National Guard are going to be ready to help local law enforcement at the beginning of the next year, just in case something might go wrong with all of our computers. Our 10,000 guardsmen will be on standby alert December thirty-first. It's the Y2K thing, you know. Computers can't read and blah blah. You know about all of that. What does it all mean? No one really knows. Answers range from no big deal to doomsday. So Iowa, I guess you have now joined the club of National Guard units being put on alert for what? West of the Rockies, you're on the air. Hi.
 
 [02:27:33] Caller 21 (Mark):  
 Yeah, hello, Art. This is Mark in Portland, Oregon.
@@ -2154,7 +2154,7 @@ I would never be without a pirate flag, my dear. Never, yes, of course I have it
 Good.
 
 [02:42:29] Art Bell:  
-I have spare pirate flags in case in case my pirate flag, of course, if it should be shredded, you've got to then dispose of it properly.
+I have spare pirate flags in case my pirate flag, of course, if it should be shredded, you've got to then dispose of it properly.
 
 [02:42:39] Caller 24 (Jennifer):  
 Uh huh.

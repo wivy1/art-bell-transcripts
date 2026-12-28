@@ -967,7 +967,7 @@ Well,
 Proof.
 
 [00:51:52] Art Bell:  
-You know, this really always begs from me a response that that I love so much.
+You know, this really always begs from me a response that I love so much.
 
 [00:51:58] Albert Taylor:  
 Oh, you want me to answer and then you go on, Art?
@@ -2437,7 +2437,7 @@ Not, no. They usually do covert things. That's a little blatant.
 A little blatant. Can you imagine waking up in, you know, a sleepy little town? There you are in the middle of the night, and you start hearing shots fired. You look out your window. There's guys rappelling out of black helicopters and throwing grenades, live grenades.
 
 [02:14:37] Albert Taylor:  
-You know, it's funny. You know, I've been watching. I was in the Air Force for a while, and I believe you were too. And I watched the Air Force's explanation of the Roswell incident, the last one. And I think they've gotten it. Is this is my opinion now? I'll probably have black helicopters knocking on my door here shortly. But I think they've gotten to the point where they're looking at the American public like you can't do anything about it, so you know we're not going to even try to hide what we're doing. You can't do anything about it because I mean telling us that that the Roswell crash was just a weather balloon when the Army Air Corps is the one who initiated the whole media coverage of the thing. They're the ones who called the local newspaper. The local newspaper didn't call them, and then turn around a couple days later and say that it didn't happen that way.
+You know, it's funny. You know, I've been watching. I was in the Air Force for a while, and I believe you were too. And I watched the Air Force's explanation of the Roswell incident, the last one. And I think they've gotten it. Is this is my opinion now? I'll probably have black helicopters knocking on my door here shortly. But I think they've gotten to the point where they're looking at the American public like you can't do anything about it, so you know we're not going to even try to hide what we're doing. You can't do anything about it because I mean telling us that the Roswell crash was just a weather balloon when the Army Air Corps is the one who initiated the whole media coverage of the thing. They're the ones who called the local newspaper. The local newspaper didn't call them, and then turn around a couple days later and say that it didn't happen that way.
 
 [02:15:28] Art Bell:  
 Roswell case closed, my foot. All they did was open it back up again.

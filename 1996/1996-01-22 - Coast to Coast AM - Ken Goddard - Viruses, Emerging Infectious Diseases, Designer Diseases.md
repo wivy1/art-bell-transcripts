@@ -46,7 +46,7 @@ And if you if you know, that's another one of these interesting aspects of DNA t
 Of do we? Because what happens if we don't die?
 
 [00:03:29] Art Bell:  
-I guess what I'm asking you is, that's a good question. What I'm asking you is, is it possible that of the five and three quarter billion people that are out there right now, there's one or two or ten walking around who've had that switch thrown by nature somehow?
+I guess what I'm asking you is, that's a good question. What I'm asking you is, is it possible that of the 5.75 billion people that are out there right now, there's one or two or ten walking around who've had that switch thrown by nature somehow?
 
 [00:03:47] Ken Goddard:  
 I would be skeptical, and then I'm skeptical predominantly because I'm so used to the con game in my work.

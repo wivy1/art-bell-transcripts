@@ -1467,7 +1467,7 @@ Now, when I was a child, however, I did read Edgar Cayce, and I read Nostradamus
 Well, that's a carefully constructed comment. Do you think that they had abilities that are presently still to this very day inexplicable scientifically?
 
 [01:47:08] Michio Kaku:  
-Well, it's hard to say. You know, science is based on reproducibility, and things that are not reproducible, we scientists are rather helpless. For example, if if the Big Bang only occurred once, said David Hume, the great philosopher, then how would scientists make any rational statements about it? Because it's not a reproducible event.
+Well, it's hard to say. You know, science is based on reproducibility, and things that are not reproducible, we scientists are rather helpless. For example, if the Big Bang only occurred once, said David Hume, the great philosopher, then how would scientists make any rational statements about it? Because it's not a reproducible event.
 
 [01:47:30] Art Bell:  
 Well, they don't make rational statements about it.

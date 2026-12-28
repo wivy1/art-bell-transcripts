@@ -393,10 +393,10 @@ And it's increasing. I mean, when you look historically back the last 20, 30 yea
 You're right.
 
 [00:44:14] Nicholas J. Begich:  
-It's getting worse and worse and worse. Now the question is: Here we are in Alaska with a with with up to one gigawatt on phase one, 1 billion watts, 4.7 billion watts on phase two, and a desired level according to government documents that we obtained to put this book together. They want to get up to one hundred billion watts. My God! The question is: where's the straw on that camel's back?
+It's getting worse and worse and worse. Now the question is: Here we are in Alaska with a with with up to one gigawatt on phase one, 1 billion watts, 4.7 billion watts on phase two, and a desired level according to government documents that we obtained to put this book together. They want to get up to 100 billion watts. My God! The question is: where's the straw on that camel's back?
 
 [00:44:38] Art Bell:  
-I want the average person out there, doctor, needs to understand how much power that is. Now, the strongest AM radio station that I transmit on legally in the U.S. is the big ones, you know, like KOMO, and there could be a whole list of them. Are fifty thousand watts? And you just said at the top of the project, they're going to be talking about a hundred billion watts.
+I want the average person out there, doctor, needs to understand how much power that is. Now, the strongest AM radio station that I transmit on legally in the U.S. is the big ones, you know, like KOMO, and there could be a whole list of them. Are 50,000 watts? And you just said at the top of the project, they're going to be talking about a hundred billion watts.
 
 [00:45:02] Nicholas J. Begich:  
 That's the desired level, according to the government record that we found, and that was in a document that the government, in the way they describe it, even denies that that got document exists, and yet we've got the copy of it. They consider it an unpublished document. Yes, yet it's 613 pages long. Wow! In the midst of that is this little section that sort of blazes out where it was from the working group sessions of the early scientific researchers that were putting HAARP together. It was a HAARP planning memorandum, and it was for internal use only. And we were able to get a copy of it. I don't want to really say how, but it wasn't classified. It was just they denied that it was published, and they said it was a technical memorandum. And we cite it in the book, and we make it available to media when they ask for it. But what you're talking about in those power levels is huge. I mean, when you're talking about even at the levels of say 4.7 gigawatts up to say 10 gigawatts, we had Princeton, New Jersey physicist Dr. Richard Williams comment in our book, and the way here's how he characterized it. Okay, and this makes it pretty pretty simple, I think. They referred to at one point to the need to go at least 100 dBW. One way to visualize this power level is that a 10 billion watt generator running continuously for one hour would deliver a quantity of energy equal to that of a Hiroshima sized atomic bomb.
@@ -593,7 +593,7 @@ as being one of the most secret companies in the U.S.
 I recall, yes.
 
 [01:08:33] Nicholas J. Begich:  
-It has $2.1 billion in annual sales, most of which 1.8 billion is for security agencies, CIA, NSA, military intelligence, and eight hundred million of that are black projects, so secret even the Congress doesn't know what they're for.
+It has $2.1 billion in annual sales, most of which 1.8 billion is for security agencies, CIA, NSA, military intelligence, and 800 million of that are black projects, so secret even the Congress doesn't know what they're for.
 
 [01:08:50] Art Bell:  
 Wow!

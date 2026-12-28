@@ -3100,7 +3100,7 @@ I'll say hieroglyphic-like, but more geometric patterns. There weren't large wal
 At some point in this much observation, at some point here, somebody must have begun to think not of this earth.
 
 [03:04:31] Caller 31 (Mark):  
-Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the planet. Essentially, we can we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
+Well, not not thinking out loud. You know, our training is such that we're going to go through the entire process, and we've got a computer that carries every schematic of everybody's aircraft, everybody's waterborne vessel on the planet. Essentially, we can put the shapes in. We can match it. We didn't get a match. To put it as simple as I can, there wasn't a match for the marking or the pattern or the shape. So at this point, we contacted the surface vehicle. We were ordered to return to the surface with the existing still photography and video we had, several million candlepowers of light. You understand the darkness at this depth. We returned to the surface, and essentially they they download, choose the video. They went through the process, and we were held up for an additional 12 hours about a marine archaeologist. And we took the marine archaeologist down on the second dive, and again a lot of drawings made. He was making some sketches. Had some information within his own computer.
 
 [03:05:47] Art Bell:  
 If
@@ -3118,7 +3118,7 @@ My job description was operate various equipment, mainly computer equipment that
 Okay, so you you were you were part of the crew and you were part of the analysis.
 
 [03:06:26] Caller 31 (Mark):  
-Part of the crew more than the analysis. We had we had individuals.
+Part of the crew more than the analysis. We had individuals.
 
 [03:06:31] Art Bell:  
 Okay, you excuse me, you didn't actually personally go down, or did you?
@@ -3193,7 +3193,7 @@ Right,
 Colonel.
 
 [03:11:32] Caller 31 (Mark):  
-Yeah, I said at the time it was it was Captain at the time.
+Yeah, I said at the time it was Captain at the time.
 
 [03:11:35] Art Bell:  
 At the time, all right.
@@ -3220,7 +3220,7 @@ Well, I know firsthand of that because what we were instructed to do again, this
 Right.
 
 [03:13:50] Caller 31 (Mark):  
-And the best we could do was go on size and approximate it to the closest known aircraft, which which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
+And the best we could do was go on size and approximate it to the closest known aircraft, which basically this thing was close to our own F-14. If you want to get a physical dimension of what this thing size wise. So what we rigged it for was enough lift to get that weight. We had thrusted away a lot of the silt mud from the vehicle still had a section, probably about eight foot, that was trapped or under a depth. It was more of an angle to it. So when we rigged it to bring it up rear first, use the best language I can. We were going to try to lift the rear end up and bring this thing up on an angle and try to keep everything intact and go.
 
 [03:14:38] Art Bell:  
 Yes, sir.
@@ -3253,7 +3253,7 @@ No,
 Our whole our whole mission, the whole we did things, brought up aircraft that didn't belong to us, brought up things or made dives on things that weren't ours. We pretty much that was an assumption any time we were out. Well, even if it was our vehicle, we weren't allowed to discuss.
 
 [03:16:10] Art Bell:  
-When you got this vehicle up, was it obvious in any way? I mean, was it was it obvious that it was not of this earth, or at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
+When you got this vehicle up, was it obvious in any way? I mean, was it obvious that it was not of this earth, or at least nothing that you all you you had wonderful records of everything that was, or at least known of at that time,
 
 [03:16:32] Caller 31 (Mark):  
 Right? There would be nothing cataloged as of '91. That I would say as of '91, and still as of 2001. Being familiar with current aircraft, that that it is even vaguely familiar with. There's not a cockpit to the vessel. It was a solid metallic form. When that part was removed from below the mud itself, and finally got to see, we trailed it as it you know as it ascended. We trailed up to follow the vessel, make sure we didn't lose any equipment in route, and have to do another recovery of the vessel because that happens on occasion. We will lose it,
@@ -3265,10 +3265,10 @@ Sure,
 When you initially move it. But this, had no type of cockpit or no type of window. It was just a skin. It was all all metallic, and the markings went from the midsection of the craft completely around 360. It wasn't a circular pattern, but if you say the the perimeter,
 
 [03:17:34] Art Bell:  
-Was it was it aerodynamic in the sense that we understand
+Was it aerodynamic in the sense that we understand
 
 [03:17:39] Caller 31 (Mark):  
-It was aerodynamic in the sense that it was triangular and it was if if the nose was flat, it did have a aerodynamic shape. It not only went up, I would describe as a porpoise head. If you go from the snout to the porpoise, it had the same pattern on the bottom. It was almost a perfect symmetric piece of metal with marking around the edge, and it was a just a triangular shape. But no glass, nothing that would appear to be a hatch or a cockpit of any type.
+It was aerodynamic in the sense that it was triangular and it was if the nose was flat, it did have a aerodynamic shape. It not only went up, I would describe as a porpoise head. If you go from the snout to the porpoise, it had the same pattern on the bottom. It was almost a perfect symmetric piece of metal with marking around the edge, and it was a just a triangular shape. But no glass, nothing that would appear to be a hatch or a cockpit of any type.
 
 [03:18:13] Art Bell:  
 Wow!
@@ -3868,7 +3868,7 @@ You made it onto the plane?
 Yes. And I was, I couldn't believe what happened. You know, I was just sitting there in the seat. I just picked the seat. You know, and just sat down. Like, whoa! I can't believe I just did that.
 
 [03:42:22] Art Bell:  
-Boy, that takes- that takes real- a real gigantic, monstrous cojones.
+Boy, that takes real- a real gigantic, monstrous cojones.
 
 [03:42:28] Caller 36:  
 Well, I was a crazy skier back in those days, so it was fun. You know.

@@ -776,7 +776,7 @@ Yeah.
 An ancient curse on the family.
 
 [01:14:01] Bob Larson:  
-Oh, very very frequently I run into these cases where, unbeknownst to the individual, somebody hundreds of years ago did something. Oftentimes there will be an ancient sacrifice. I remember one particular case: a woman of Hispanic descent. There was an ancient Aztec ancestor who wanted the power, sexual power over women, so he human sacrificed his own granddaughter. This is at least what the spirits said. Gave them the right, going back twenty-five generations.
+Oh, very very frequently I run into these cases where, unbeknownst to the individual, somebody hundreds of years ago did something. Oftentimes there will be an ancient sacrifice. I remember one particular case: a woman of Hispanic descent. There was an ancient Aztec ancestor who wanted the power, sexual power over women, so he human sacrificed his own granddaughter. This is at least what the spirits said. Gave them the right, going back 25 generations.
 
 [01:14:35] Art Bell:  
 I. Well, let's play this, and then I'll ask.
@@ -1196,7 +1196,7 @@ He claimed you, did you?
 No.
 
 [01:46:18] Bob Larson (recording):  
-Twenty-five generations.
+25 generations.
 
 [01:46:20] Brent (recording):  
 Yes.
@@ -1229,7 +1229,7 @@ What is the key to this curse? Come!
 He was dedicated to Satan for future generations.
 
 [01:46:57] Bob Larson (recording):  
-Twenty-five generations ago?
+25 generations ago?
 
 [01:46:59] Brent (recording):  
 Yes.
@@ -1241,7 +1241,7 @@ The bloodline was dedicated to the devil.
 Good Lord!
 
 [01:47:07] Bob Larson:  
-Twenty-five generations ago, he didn't know it. His family didn't know it. Studying for the ministry, this evil was down inside him, and it was violent, very violent.
+25 generations ago, he didn't know it. His family didn't know it. Studying for the ministry, this evil was down inside him, and it was violent, very violent.
 
 [01:47:22] Art Bell:  
 Ah, that's incredible. All right, let's take a few calls here through the top of the hour, and see what we get. Who knows? First-time caller line, you're on the air with Reverend Larson. Hello.

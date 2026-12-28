@@ -1707,7 +1707,7 @@ Stunningly,
 Question about it?
 
 [02:24:05] Richard C. Hoagland:  
-It's stunningly predictive and confirmatory. And the biggest part is that if you think forget all the other planets, all right, think of just the sun and the earth, okay. And let's pretend that there's a galaxy with stars light years away. You know, the center of the galaxy 26,000 light years away. It's got a four million solar mass black hole in it, right? That's the current theory,
+It's stunningly predictive and confirmatory. And the biggest part is that if you think forget all the other planets, all right, think of just the sun and the earth, okay. And let's pretend that there's a galaxy with stars light years away. You know, the center of the galaxy 26,000 light years away. It's got a 4 million solar mass black hole in it, right? That's the current theory,
 
 [02:24:29] Art Bell:  
 Right?

@@ -28,9 +28,9 @@ That's kind of the equivalent of the police going to pawn shops after a big burg
 Exactly.
 
 [00:02:20] Linda Moulton Howe:  
-Now, the president of the bank said, told me that he knows in his bank that he holds many invoices of cattle purchases by the rancher, Mr. Richardson, that would be equivalent to this number of animals. And he said that Mr. Richardson has been a rancher for 30 years and has developed a style of matching cows with their newborns as pairs, and then selling the cow and that calf, and that is his business. And that of the seventeen hundred, they were divided evenly between cows and their calves.
+Now, the president of the bank said, told me that he knows in his bank that he holds many invoices of cattle purchases by the rancher, Mr. Richardson, that would be equivalent to this number of animals. And he said that Mr. Richardson has been a rancher for 30 years and has developed a style of matching cows with their newborns as pairs, and then selling the cow and that calf, and that is his business. And that of the 1,700, they were divided evenly between cows and their calves.
 
-The sheriff did confirm it would have taken at least twenty-five double trailer trucks to have moved that many animals. And his problem is that they have not been able to come up with any evidence whatsoever that any kind of truck activity occurred in Waurika. And the sheriff is doubly puzzled because they have not been able to find evidence that there were that many cattle in this particular pasture. But there are mixed data on that. The banker says that he has seen the number of cattle that the rancher had reported, or some form thereof, and as of Friday, this remains a mystery. And I learned two other details.
+The sheriff did confirm it would have taken at least 25 double trailer trucks to have moved that many animals. And his problem is that they have not been able to come up with any evidence whatsoever that any kind of truck activity occurred in Waurika. And the sheriff is doubly puzzled because they have not been able to find evidence that there were that many cattle in this particular pasture. But there are mixed data on that. The banker says that he has seen the number of cattle that the rancher had reported, or some form thereof, and as of Friday, this remains a mystery. And I learned two other details.
 
 Two other ranchers in Waurika, Oklahoma, since the spring have respectively lost approximately 25 head of their animals, and they were reported to the bank, but they were not. They did not go into this kind of headline news. The assumption was that maybe they were rustled, but as of Friday, those cases had never been solved either, and those brands had never showed up in any of the sale barns. So as of this Labor Day weekend, the 1,700 animals are still a mystery at the sheriff's office and at the bank and Mr. Richardson's residence in Waurika, Oklahoma.
 
@@ -118,7 +118,7 @@ They were going together and coming apart.
 Yeah, well, there's three, and they're lengthwise. Now I'm getting three of them.
 
 [00:09:43] Jack Bushong (recording):  
-And I'm getting a third one now. And they're about, they're separated by about, looks like about five thousand feet in height, and about maybe...
+And I'm getting a third one now. And they're about, they're separated by about, looks like about 5,000 feet in height, and about maybe...
 
 [00:10:06] Unknown Speaker 2 (recording):  
 An officer just sent me a message here. He says...

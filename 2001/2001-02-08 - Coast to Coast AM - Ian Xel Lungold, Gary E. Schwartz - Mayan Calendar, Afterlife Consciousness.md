@@ -839,7 +839,7 @@ Now this hits you, and now what do you do? You process this information, and tha
 That was my yo.
 
 [00:58:14] Gary E. Schwartz:  
-Yeah, it was your yo, right? Now your yo is going to come back to me. It also takes time. So at time four, here's the key point. What am I responding to? What I'm responding to is A one B two. In other words, what I'm responding to is a history of myself as perceived and revised by you. So what comes out of me at time five is actually at time five is actually what we call A one B two A four. It's actually some combination of the state that I was in at time four, influenced by the state that I had been at time one, as modified by you. Now I'm going to send that back to you. So here's the critical thing: as long as you and I are connected in this feedback process, and this information does not completely degrade, what's going to happen? You're going to get an accumulation of information in this loop that is going to be continually revised through the process. So what's actually stored in the system is the relationship between you and me. You got it?
+Yeah, it was your yo, right? Now your yo is going to come back to me. It also takes time. So at time four, here's the key point. What am I responding to? What I'm responding to is A one B two. In other words, what I'm responding to is a history of myself as perceived and revised by you. So what comes out of me at time five is actually what we call A one B two A four. It's actually some combination of the state that I was in at time four, influenced by the state that I had been at time one, as modified by you. Now I'm going to send that back to you. So here's the critical thing: as long as you and I are connected in this feedback process, and this information does not completely degrade, what's going to happen? You're going to get an accumulation of information in this loop that is going to be continually revised through the process. So what's actually stored in the system is the relationship between you and me. You got it?
 
 [00:59:22] Art Bell:  
 Yeah, I think so. This is tougher than the Mayan calendar thing I just went through, but yes, I think I'm getting it.
@@ -1910,7 +1910,7 @@ Yes, I'm here.
 Okay, you might want to respond to what I just said. In other words, he's presented a significant amount of evidence, at least at some level, that consciousness does continue. Certainly, you both agree on the information. How can you so conclusively rule out that possibility?
 
 [02:30:52] Caller 3 (Michael):  
-I think your question is an excellent one. What I am actually doing is ruling out the scientific necessity or warrant for the second conclusion. By the way, because and let me give you let me give you an analogy that'll explain it for you very quickly. I'm in one room and I'm looking into another room. Now, let me say I have a friend here. I'm calling you from Norfolk, Virginia. But let me say I have a friend that's in Pahrump right now.
+I think your question is an excellent one. What I am actually doing is ruling out the scientific necessity or warrant for the second conclusion. By the way, because and let me give you an analogy that'll explain it for you very quickly. I'm in one room and I'm looking into another room. Now, let me say I have a friend here. I'm calling you from Norfolk, Virginia. But let me say I have a friend that's in Pahrump right now.
 
 [02:31:26] Art Bell:  
 All right.

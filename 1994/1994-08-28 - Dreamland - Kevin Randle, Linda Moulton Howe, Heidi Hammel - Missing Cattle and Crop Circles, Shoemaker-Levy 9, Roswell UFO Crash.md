@@ -96,7 +96,7 @@ Well, it suggests different atmospheric motion at those upper levels. It's not b
 And how long do you think, at this point, are these brighter spots on the surface of Jupiter going to last? Will it be a permanent one?
 
 [00:10:35] Heidi Hammel (recording):  
-Well, that's a that's a good question, and I don't think I can really answer that in any detail. We know the features are still there now. We just had some new data from the Hubble Telescope come down yesterday, and you can very clearly see them, and we can see them in ground-based images too. You don't need the Hubble to see them.
+Well, that's a good question, and I don't think I can really answer that in any detail. We know the features are still there now. We just had some new data from the Hubble Telescope come down yesterday, and you can very clearly see them, and we can see them in ground-based images too. You don't need the Hubble to see them.
 
 So we know that this stuff is still hanging around there now, a month more than a month afterwards. As to whether or not it's going to be permanent, we really don't know. We won't know that for a while. Maybe you know next year, if we see these things are fading rapidly, we'll be able to say yeah they're going to go away.
 

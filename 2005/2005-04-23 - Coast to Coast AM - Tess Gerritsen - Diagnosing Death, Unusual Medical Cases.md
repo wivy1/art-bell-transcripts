@@ -1871,7 +1871,7 @@ We're not. And compared to other countries, we are in pitiful shape.
 How does a country prepare for it?
 
 [02:05:48] Tess Gerritsen:  
-Well, okay, just take the country of Finland. All right, they have a population of 5 million people. They their government has decided that the pandemic is coming. Okay. They have stockpiled about one and a half million doses of something called Tamiflu, which is an antiviral.
+Well, okay, just take the country of Finland. All right, they have a population of 5 million people. They their government has decided that the pandemic is coming. Okay. They have stockpiled about 1.5 million doses of something called Tamiflu, which is an antiviral.
 
 [02:06:05] Art Bell:  
 I've heard that's the most effective against it. True.

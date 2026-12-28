@@ -92,7 +92,7 @@ Absolutely.
 So, in other words, that that could either it's going to be part of it.
 
 [00:03:49] Kevin Randle:  
-Yes. What I think my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found a hundred thousand cases or two hundred thousand cases, there's not much more that we can add to our knowledge. And I think we need to attempt to move ufology from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
+Yes. What I think my point of view has been, and I think is what we need to do in the UFO phenomena is elevate us from the amateur, if you will, as science in other realms have done. Move move ourselves up to the next level where we're looking at it with a more logical mind, looking at it more seriously than we have in the past. It's great to have the people out there chasing the lights in the sky, but after you've found 100,000 cases or 200,000 cases, there's not much more that we can add to our knowledge. And I think we need to attempt to move ufology from that realm to the next level, where we're doing conscious research and performing experimentation, if you will, looking for the hard physical evidence that the phenomenon actually exists. I mean, you know it exists. I know it exists. We've got to convince the journalistic community and the scientific community that this is something that deserves a good scientific look. And I don't think there's been a good scientific investigation of the UFO phenomenon since it began.
 
 [00:05:00] Art Bell:  
 Well, later we will talk of Dr. Steven Greer and his efforts and what you think of that and so forth. Let me turn for a second to René. René, you've got a segment coming up on the top ten UFO incidents, I guess, of all time.
@@ -314,7 +314,7 @@ Oh, that that aired on Strange Universe. Correct. And I think, again, I'm dubiou
 All right.
 
 [00:22:38] René Barnett:  
-Speaking Speaking of that alien interview, as it's called by Rocket Pictures, who who owns the full two minutes and fifty five seconds of available footage on that. We're doing a follow up on that next Tuesday on Strange Universe. Oh really? Right, and we're still continuing to continuing our investigation into that and seeking out any evidence that anyone might have to corroborate this or to disprove it. Okay.
+Speaking Speaking of that alien interview, as it's called by Rocket Pictures, who who owns the full 2 minutes and 55 seconds of available footage on that. We're doing a follow up on that next Tuesday on Strange Universe. Oh really? Right, and we're still continuing to continuing our investigation into that and seeking out any evidence that anyone might have to corroborate this or to disprove it. Okay.
 
 [00:23:09] Art Bell:  
 Another category, then, and this is probably the most important to me of them all, and it is hard physical evidence, evidence that can be examined, analyzed, and all the rest of it. Now, I happen to be in possession of something affectionately called Art's Parts, made up of two shipments. We got one of aluminum pieces, which are extremely pure, but not very interesting beyond the fact of their purity. The second shipment, though, was of material made up of bismuth and magnesium.
@@ -467,7 +467,7 @@ It started off with the UFO Casebook in 1989, and then UFO Crash at Roswell, whi
 All right, I've got a copy of Roswell, the movie. How accurate was it?
 
 [00:40:19] Kevin Randle:  
-What the director said to me was, "Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
+What the director said to me was, "Hey, it's a movie. They weren't making a documentary. They were making a film. If they could remain faithful to the truth, they did so, but they invented a interesting framework for the film. Jesse Marcel, the air intelligence officer, trying to piece together this story, which of course didn't happen in real life, but it was a way of bringing that information to the forefront. So they they attempted to remain faithful to the film. And if you look quickly, you can actually see me in that film.
 
 [00:40:54] Art Bell:  
 Oh, you're in there.
@@ -637,7 +637,7 @@ I think we take a look at the news media as a responsible entity, or the scienti
 They're going to go for somebody with a metal hat, a little twirly thing.
 
 [00:54:06] Kevin Randle:  
-And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in learning exactly what goes on in the UFO phenomena, you mentioned yourself the the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, 39 people are dead in Southern California. Right. And and that's no more fair than to blame the Catholic for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and so we get tarred with that brush, and nobody bothers in the journalistic community to understand that we're not responsible for that craziness.
+And so they can go back and and say and say, well, I don't believe in this stuff. Look what I found. Instead of instead of investing investing the time and the effort in learning exactly what goes on in the UFO phenomena, you mentioned yourself the Heaven's Gate event is linked directly to the flying to the UFO phenomenon as if we're somehow responsible. In fact, I saw Harlan Ellison on the Sci Fi Channel this Sunday lamenting the fact that all these crazy people believe in flying saucers and look what it got them. You know, 39 people are dead in Southern California. Right. And and that's no more fair than to blame the Catholic for the Guyana tragedy and Jim Jones, you know he was no more a Catholic or a Christian in the sense that the people at Heaven's Gate are ufologists, and so we get tarred with that brush, and nobody bothers in the journalistic community to understand that we're not responsible for that craziness.
 
 [00:55:07] Art Bell:  
 All right, well I want to talk to you about Heaven's Gate, and I want to talk to you about Dr. Steven Greer, who just recently made a very serious attempt, valiant attempt that really went nowhere in the press, and it should have. So stay right there, Kevin. We'll be back to you. It's the bottom of the hour. Once again, I'm Art Bell. We are talking ufology, the general state, I guess, of ufology in a way, with a man who should know about it, Kevin Randle. I'm Art Bell, and this is the American CBC Radio Network.
@@ -670,7 +670,7 @@ Which is one of the reasons I have an unlisted phone number. I don't want these 
 I understand.
 
 [00:58:18] Kevin Randle:  
-Yes. But that's it. The news media, unfortunately, has got to get their story right now, this minute, and tomorrow we'll have another one, and we have to get it right now, this minute. And they're not interested in what the truth is. I was at the offices of the Chicago Tribune, and the reporter told me never, never tell this story. We were talking about again the case at Roswell, and one of the editors says, "Well, I don't believe in that stuff." And I said, "Well, there's been a government cover-up, and I can prove it. I have the documentation. I mean, the documentation is there. I have a have a book coming out called Conspiracy of Silence, and the documentation is presented, and they're showing that there was an attempt to suppress UFO information. And the attitude of the editor, senior editors at the Chicago Tribune, is we don't care what the documentation says; we don't believe this stuff.
+Yes. But that's it. The news media, unfortunately, has got to get their story right now, this minute, and tomorrow we'll have another one, and we have to get it right now, this minute. And they're not interested in what the truth is. I was at the offices of the Chicago Tribune, and the reporter told me never, never tell this story. We were talking about again the case at Roswell, and one of the editors says, "Well, I don't believe in that stuff." And I said, "Well, there's been a government cover-up, and I can prove it. I have the documentation. I mean, the documentation is there. I have a book coming out called Conspiracy of Silence, and the documentation is presented, and they're showing that there was an attempt to suppress UFO information. And the attitude of the editor, senior editors at the Chicago Tribune, is we don't care what the documentation says; we don't believe this stuff.
 
 [00:59:08] Art Bell:  
 That's right. Well, and that's it.
@@ -694,7 +694,7 @@ But the press always tells the story the way they want to tell it, regardless of
 That's right, crazy.
 
 [01:00:07] Kevin Randle:  
-Same answer, just gave it a new name. But it's the same answer. The New York Times said, "Oh yeah, of course it's a it's a weather balloon." Didn't say to the people, "Well, gee, why couldn't Marcel and the boys at Roswell recognize a weather balloon when they saw it?" And if they couldn't recognize it, did you really want these guys with their fingers on the buttons?
+Same answer, just gave it a new name. But it's the same answer. The New York Times said, "Oh yeah, of course it's a weather balloon." Didn't say to the people, "Well, gee, why couldn't Marcel and the boys at Roswell recognize a weather balloon when they saw it?" And if they couldn't recognize it, did you really want these guys with their fingers on the buttons?
 
 [01:00:28] Art Bell:  
 Well, that's a good point. Doctor Steven Greer, I want to cover that subject. He recently went back to Washington and took some incredibly credible folks and provided testimony in an attempt to do exactly what we've been trying to do: legitimize the investigation, and I expected to see some pretty big headlines as a result of the Greer business. And there's been literally, unless you count the internet, nothing.
@@ -928,7 +928,7 @@ Oh, the UFO stories here about you know people actually seeing the stuff at nigh
 UFOs. First, I thought. Well, are you talking about the Arizona sightings now? Yeah. Now that you bring up the topic of UFOs here. All right. Again, the Arizona sightings. The investigation is ongoing. And I don't know where it's going to go. I mean, they offered up the whole flare business, Kevin, as an explanation. Does that fit with what you know?
 
 [01:23:01] Kevin Randle:  
-The The explanations being offered by the government rarely fits with what we know. They feel I guess they feel compelled to explain them as quickly as they possibly can, regardless of how ridiculous those explanations begin to look, and we can go back to the very earliest UFO sightings and see government attempts to explain these things away. Kenneth Arnold, which we were speaking about much, much earlier, I think the government and Donald Menzel, the Harvard astronomer who was the great debunker, offered six or seven different explanations. And when somebody found a particular explanation to be ridiculous, well Menzel had another one, including raindrops on the canopy of the aircraft drifting across the canopy, and that apparently Arnold was such an incompetent pilot he couldn't recognize moisture on the canopy of his aircraft.
+The explanations being offered by the government rarely fits with what we know. They feel I guess they feel compelled to explain them as quickly as they possibly can, regardless of how ridiculous those explanations begin to look, and we can go back to the very earliest UFO sightings and see government attempts to explain these things away. Kenneth Arnold, which we were speaking about much, much earlier, I think the government and Donald Menzel, the Harvard astronomer who was the great debunker, offered six or seven different explanations. And when somebody found a particular explanation to be ridiculous, well Menzel had another one, including raindrops on the canopy of the aircraft drifting across the canopy, and that apparently Arnold was such an incompetent pilot he couldn't recognize moisture on the canopy of his aircraft.
 
 [01:23:53] Art Bell:  
 All right, well that brings us to the great debate about disinformation, and I wonder what you believe. This is out on the fringe, but maybe it's not. There are immediate, sometimes ridiculous, multiple explanations for what something could be. ISTS 48 and the latest footage is a good example. Are there active agents, in your opinion, that are part of our government that are out there giving us disinformation, or are we actively doing that ourselves?
@@ -1432,7 +1432,7 @@ I, I actually, I spoke to Keyhoe twice.
 You did?
 
 [01:50:49] Kevin Randle:  
-Met him in person once and spoke to him on the telephone one time 20 years ago, when he had- he- his, his career was in the decline. And a number of the people from NICAP are still around. Dick Hall, for example, the Fund for UFO Research is still out running around loose in Maryland or Virginia.
+Met him in person once and spoke to him on the telephone one time 20 years ago, when he had- he- his career was in the decline. And a number of the people from NICAP are still around. Dick Hall, for example, the Fund for UFO Research is still out running around loose in Maryland or Virginia.
 
 [01:51:10] Art Bell:  
 Who would you pick to interview, since Major Keyhoe seems more or less unavailable?
@@ -1530,7 +1530,7 @@ Moon Dust was put together to recover returning space debris of foreign manufact
 We had a bunch of very interesting revelations that came one after the other. The microbial life on the Mars rock in the Mars rock, the water on the Moon that we discovered with SDI technology, and then of course NASA up on Nightline. This is where they're going to have a hard time jumping up and down about the pictures that they've got from Europa, where they believe there is a high probability that there could be life. I mean, they were just on Nightline jumping up and down about it.
 
 [01:56:40] Kevin Randle:  
-Well, what's interesting also, if you go back to the SETI program and Frank Drake's equation about is there life on other planets in the solar in the in the galaxy in our galaxy?
+Well, what's interesting also, if you go back to the SETI program and Frank Drake's equation about is there life on other planets in the solar in the galaxy in our galaxy?
 
 [01:56:53] Art Bell:  
 Yes.
@@ -1611,7 +1611,7 @@ And I think if we could see, then there would be objects behind that because eve
 Who knows? All right. Well, then, what is that going to do to the whole Big Bang theory? Does it mean there was more than one Big Bang? That there are other that there's there is something beyond? I mean, you have to imagine there is something beyond that 15 billion light year mark.
 
 [02:04:54] Kevin Randle:  
-And let's say we could see beyond that to twenty billion light years. Well, does that mean there's something beyond that? And then we start talking about the concept of infinity, which often boggles our minds.
+And let's say we could see beyond that to 20 billion light years. Well, does that mean there's something beyond that? And then we start talking about the concept of infinity, which often boggles our minds.
 
 [02:05:07] Art Bell:  
 Ah, indeed, mine included. East of the Rockies, you're on the air with Kevin Randle.
@@ -1734,7 +1734,7 @@ I think it's not only still going on; it's probably increased. And I've always s
 Right. Well, in that case, then I've made it. I've been called, and you know how I began to deal with it. People would call up and they'd say, "You're CIA, aren't you?" And I just finally I began to say, "Sure, so what?" And they go they go, "Okay, thank you, goodbye." I gave up on it. And
 
 [02:13:22] Kevin Randle:  
-And and the problem the problem also in the UFO field is is we I think Whitley Strieber has said it that we tend to eat our our young. Yes. And he is absolutely correct. I think there's no problem with disagreeing with one another. If for example Stan Friedman and I disagree on some aspects of the Roswell case, for example, I don't think there's a problem with us disagreeing about that because we agree on the basic premise that there was some kind of an extraterrestrial event.
+And and the problem the problem also in the UFO field is is we I think Whitley Strieber has said it that we tend to eat our young. Yes. And he is absolutely correct. I think there's no problem with disagreeing with one another. If for example Stan Friedman and I disagree on some aspects of the Roswell case, for example, I don't think there's a problem with us disagreeing about that because we agree on the basic premise that there was some kind of an extraterrestrial event.
 
 [02:13:55] Art Bell:  
 Yes.

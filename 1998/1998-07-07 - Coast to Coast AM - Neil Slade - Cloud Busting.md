@@ -1487,7 +1487,7 @@ You can't. There's. It's like driving backwards and forwards at the same time.
 I understand.
 
 [01:36:49] Neil Slade:  
-You can't do it. It's impossible. We were talking about- we had a little discussion about why negative psychic powers might work or why they don't work. And. And I. I. I agree with you to a certain extent that they can be used for good or evil. But the problem is when you start to use these kinds of powers for evil purposes, there's this automatic shut off that happens. And I'll. I'll explain this to you. If a person were to use telepathy, for example, to harm another person, that same telepathy would ensure that the evil doer empathically feels the other person's pain. Ouch. Okay, you can't make-
+You can't do it. It's impossible. We were talking about- we had a little discussion about why negative psychic powers might work or why they don't work. And I agree with you to a certain extent that they can be used for good or evil. But the problem is when you start to use these kinds of powers for evil purposes, there's this automatic shut off that happens. And I'll. I'll explain this to you. If a person were to use telepathy, for example, to harm another person, that same telepathy would ensure that the evil doer empathically feels the other person's pain. Ouch. Okay, you can't make-
 
 [01:37:32] Art Bell:  
 Hmm.

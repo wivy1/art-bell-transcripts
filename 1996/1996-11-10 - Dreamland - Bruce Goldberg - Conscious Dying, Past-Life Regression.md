@@ -41,7 +41,7 @@ Without the near-death part? This is the part where, for example, you know how p
 Yeah, but you're saying it is the identical experience minus the actual physical near death.
 
 [00:03:45] Bruce Goldberg:  
-That's correct. What it is is this is what you can do. Most people do not, but you can do this. And this is what the lamas in India and Tibet would do. When the the Tibetan Book of the Dead talked about this, is what the Egyptian Book of the Dead talked about. This is what Reiki masses offer the Christian masses.
+That's correct. What it is is this is what you can do. Most people do not, but you can do this. And this is what the lamas in India and Tibet would do. When the Tibetan Book of the Dead talked about this, is what the Egyptian Book of the Dead talked about. This is what Reiki masses offer the Christian masses.
 
 What this is really is a way of think of it as the ultimate of spiritual growth, like Buddha's enlightenment under the Bodhi tree. What this is is maintain the connection with the perfect part of your being, which we call the higher self, or clinically we call this the super conscious mind, and maintain that connection until that almost like a reflex response. Think of it as chemic Pavlovian responses here. At the moment of death, you will then maintain that connection, not just enter the white light as you hear about in near death and actual death experiences, but merge with the white light. Something you never hear about.
 
@@ -183,7 +183,7 @@ As one of his core experiences.
 That's right.
 
 [00:12:57] Bruce Goldberg:  
-And that's one that's been underrated. You don't hear about that as much as the white light in the tunnel and and the and the other aspects of it.
+And that's one that's been underrated. You don't hear about that as much as the white light in the tunnel and the other aspects of it.
 
 [00:13:03] Art Bell:  
 Well, that seems to come after that. In other words, there's a there's what I call paralysis. this numbness, this rushing, this loud noise. I've actually come to that point, but I'm kind of a control freak, and when I get there, I don't feel at all in control. I feel almost nauseated, and I pull back immediately from it.

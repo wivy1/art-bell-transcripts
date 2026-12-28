@@ -1793,7 +1793,7 @@ Yeah, yeah. Good point. Thank you.
 Thank you. Take care. I agree with that. I really agree with that. I'm not a churchgoer. We constructed the churches. We constructed the dogma for the most part, and all the little rules and the
 
 [03:33:51] Edward A. Dames:  
-All of them. I think that we harbor and here in the West a great dislike of Muslims, but the nowhere in the Quran and nowhere did you ever will you ever hear the and the prophets Muhammad's words the kind of thirst for blood that that we ascribe to the Muslim extremists today.
+All of them. I think that we harbor and here in the West a great dislike of Muslims, but the nowhere in the Quran and nowhere did you ever will you ever hear the and the prophets Muhammad's words the kind of thirst for blood that we ascribe to the Muslim extremists today.
 
 [03:34:22] Art Bell:  
 Ed, let me read this to you and ask you this question. It's one that's going to be on many minds out there. From Vancouver, BC, Dan asks: Does Ed think it possible that if Satan is such a powerful entity, that perhaps you, Ed, have been used as a puppet and fed false information? Now, that surely is something you must have considered.
@@ -1856,7 +1856,7 @@ to why I did this.
 Good.
 
 [03:37:24] Edward A. Dames:  
-As a- as a remote viewer,
+As a remote viewer,
 
 [03:37:26] Caller 4:  
 Uh-huh.

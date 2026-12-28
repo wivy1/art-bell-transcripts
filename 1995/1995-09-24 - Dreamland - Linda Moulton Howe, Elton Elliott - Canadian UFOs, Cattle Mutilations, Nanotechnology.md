@@ -548,7 +548,7 @@ This actually one that's being built. The government is paying Intel $25 million
 That will compute a trillion
 
 [00:43:42] Elton Elliott:  
-Operations per second. What it is actually is using the new Pentium Pro chip, and it's going to simply take and align around ten thousand of these chips in a parallel processing alignment.
+Operations per second. What it is actually is using the new Pentium Pro chip, and it's going to simply take and align around 10,000 of these chips in a parallel processing alignment.
 
 [00:44:00] Art Bell:  
 Elton, at some point there or in the future, do you consider it possible that we will, in effect, in effect, create a being, life?
@@ -934,7 +934,7 @@ A scanning tunneling microscope.
 Thank you.
 
 [01:08:13] Elton Elliott:  
-Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this computer technology, in terms of a in terms of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
+Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this computer technology, in terms of a in terms of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting 10,000 of these computers in parallel. What happens if you put a million of them together?
 
 [01:08:55] Art Bell:  
 On the wildcard line, you're on the air with Elton Elliott. Hi.

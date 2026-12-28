@@ -1059,7 +1059,7 @@ Yeah, Art. Yeah, I was wondering about that. That SOS. You know, it kind of made
 No, I don't know that. I don't know that to be true. Now, nobody ever got a recording of it. Nobody ever played it. No news organization ever got their hands on it. So I assume that it was a false report. Huh. Only on that basis. I look. Who knows?
 
 [01:04:34] Caller 13 (Ron):  
-Yeah. Yeah. You know, Art. Another thing too. I, I, I don't know if I misunderstood you or what about about the drug deal. Were you for it or against it or what, Art?
+Yeah. Yeah. You know, Art. Another thing too. I don't know if I misunderstood you or what about about the drug deal. Were you for it or against it or what, Art?
 
 [01:04:47] Art Bell:  
 Oh, I'm against legalizing drugs.
@@ -1172,7 +1172,7 @@ Yeah.
 And you can go and get the files you like. You can drag them over to the desktop and drag them into the folder. And you can open the file and you have everything right there.
 
 [01:09:27] Art Bell:  
-Oh, it's quite a drag. All right, sir. I appreciate your call. Yeah, look, I know. I just haven't paid in. You know, I haven't spent enough time with 95 yet. So it is more my problem than that of Windows 95. But like the guy says in the funny thing I play occasionally about Windows 95, why did they have to make it so complicated? I mean, it is-it really is for me complicated. 311 was so simple, and that just may be because I was very familiar with 311. But I still, at this very moment, say I like it better. And I really don't want to get into a big argument about Windows 95 and 311. I just don't want to do it. I have not yet crossed the threshold of even liking not Windows 95, much less loving it. Yes, it's possible to love computer programs. It's not like man, woman kind of love, but it's a love. And and and and I I don't even like it yet. East of the Rockies, you're on the air. Hello.
+Oh, it's quite a drag. All right, sir. I appreciate your call. Yeah, look, I know. I just haven't paid in. You know, I haven't spent enough time with 95 yet. So it is more my problem than that of Windows 95. But like the guy says in the funny thing I play occasionally about Windows 95, why did they have to make it so complicated? I mean, it is-it really is for me complicated. 311 was so simple, and that just may be because I was very familiar with 311. But I still, at this very moment, say I like it better. And I really don't want to get into a big argument about Windows 95 and 311. I just don't want to do it. I have not yet crossed the threshold of even liking not Windows 95, much less loving it. Yes, it's possible to love computer programs. It's not like man, woman kind of love, but it's a love. And I don't even like it yet. East of the Rockies, you're on the air. Hello.
 
 [01:10:27] Caller 15 (Doug):  
 Art, this is Doug in Jackson, Tennessee.
@@ -1354,7 +1354,7 @@ Yeah, look, wait a minute now.
 Okay.
 
 [01:17:02] Art Bell:  
-If if if I'm next week, I'm flying in a 747, right?
+If I'm next week, I'm flying in a 747, right?
 
 [01:17:05] Caller 16:  
 Right.
@@ -1651,7 +1651,7 @@ Oh, I have no problem with that. He is a politician. He is the quintessential po
 Yeah.
 
 [01:32:48] Art Bell:  
-And and and to be that, I'm sorry, but I think I've concluded or did a long time ago that you must lie. I don't think you can become president of the United States without lying.
+And to be that, I'm sorry, but I think I've concluded or did a long time ago that you must lie. I don't think you can become president of the United States without lying.
 
 [01:32:59] Caller 20:  
 Exactly.

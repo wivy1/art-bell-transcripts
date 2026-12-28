@@ -1337,7 +1337,7 @@ Is this the stuff you blow up somebody's nose?
 Yeah. That's right. You know, I'll tell you what, I collected that for the American Museum of Natural History, and it's in permanent display over there in the beautiful new Hall of South American Peoples. The how to, you know, the equipment used to make it as well as to use it, as well as the snuff itself. It's a very potent substance for communing with the spirit world. For let's say, breaching the dimensional barrier, if you happen to believe there are some, and if you don't, it's a very powerful tool for communing with deep parts of yourself.
 
 [01:59:02] Art Bell:  
-Do you believe that, Peter, that that there are multi dimensions?
+Do you believe that, Peter, that there are multi dimensions?
 
 [01:59:06] Peter Gorman:  
 Well, I think that I think there's life in everything. And do I know how to talk to a flower? No, but do I believe a flower's got you know some spirit or you know what I mean? Is it living? Yeah, and if it's living, I think it's got spirit. And so if it's got spirit, I should be able to communicate with it. I happen to be kind of an earthbound human. I've got a lot of good things going for me, but I don't normally know how to do that communication. So I think some of these things, some substances, particularly natural substances, seem to aid you to relaxing whatever it is that we hold up that that helps us to be human and you know protect ourselves day to day, but also keep us from interacting on other levels with some of these things. So I believe not only different dimensions of a sort, but particularly in the potential accessing of the spirits of other living things.

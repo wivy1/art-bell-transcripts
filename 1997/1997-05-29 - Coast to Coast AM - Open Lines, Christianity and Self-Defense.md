@@ -2248,7 +2248,7 @@ Others to call in.
 If anybody involved, yeah.
 
 [02:06:48] Art Bell:  
-All right, okay. There there is what we'll do. If anybody who was a part of this experiment, either as a subject or one of the ones doing the experiment, would like to come clean? You can fax me. You can email me. You can write to me. If you want to fax me, it's area code 702-727-8499, 702-727-8499. If you want to email me, it's artbell@aol.com. Artbell@aol.com. Or you can write to me at Art Bell, Post Office Box 4755, in Pahrump, P-A-H-R-U-M-P, Nevada, ZIP code 89041-4755. Ooh, that's really intriguing. I wonder if there could be a a chemical that would. I and there could be.
+All right, okay. There there is what we'll do. If anybody who was a part of this experiment, either as a subject or one of the ones doing the experiment, would like to come clean? You can fax me. You can email me. You can write to me. If you want to fax me, it's area code 702-727-8499, 702-727-8499. If you want to email me, it's artbell@aol.com. Artbell@aol.com. Or you can write to me at Art Bell, Post Office Box 4755, in Pahrump, P-A-H-R-U-M-P, Nevada, ZIP code 89041-4755. Ooh, that's really intriguing. I wonder if there could be a chemical that would. I and there could be.
 
 [02:08:00] Art Bell:  
 I'm not sure that I would enlist for a specified amount of money to take an unknown something or another. You know, pink bubbling stuff, whatever. I don't think so.

@@ -302,7 +302,7 @@ We didn't see that part. Like I said, we were ushering, and we I took shifts goi
 But all right, this is not a meteorite.
 
 [00:35:33] Caller 3 (Mike):  
-No, it was stationary. It just and it was extremely bright. We were comparing it to the street lights, and extreme. It would it would look like when you look at a stadium far away down the freeway. You know, you're coming up to a stadium. Right. See that bright glow, and it looks like a dot way off in the distance. Well, that's what it looked like. I repeat myself, but looked like stadiums. Well, took all the stadium lights and put in one giant ball, clustered together.
+No, it was stationary. It just and it was extremely bright. We were comparing it to the street lights, and extreme. It would look like when you look at a stadium far away down the freeway. You know, you're coming up to a stadium. Right. See that bright glow, and it looks like a dot way off in the distance. Well, that's what it looked like. I repeat myself, but looked like stadiums. Well, took all the stadium lights and put in one giant ball, clustered together.
 
 [00:36:00] Art Bell:  
 Oh, where are you now? At home?
@@ -2108,7 +2108,7 @@ KOMO News Talk 1000, KOMO, Seattle's news, traffic, and weather station.
 KOMO News Time 1:29. Good morning. I'm Eric Kirschner. A 29-year-old Sultan man accused of abducting and repeatedly raping a woman over a week's time has been slapped with drug charges. Russell Sturman is accused of possessing methamphetamine and growing marijuana in his home after he surrendered to police following a 21-hour standoff last week. The Seattle Supersonics have named Paul Westphal as their new head coach. Westphal, who signed a 4-year deal, replaces George Karl, who was fired after the Sonics were ousted by the Los Angeles Lakers in the Western Conference semifinals.
 
 [03:09:42] Paul Westphal (recording):  
-I hope that that my time as the coach is not going to be spent talking about how George did, because it's like I wasn't here.
+I hope that my time as the coach is not going to be spent talking about how George did, because it's like I wasn't here.
 
 [03:09:53] Eric Kirschner:  
 Westphal led the Phoenix Suns to the 1993 NBA Finals, where they were defeated by the Chicago Bulls in six games. In three and a half seasons at the helm of the Suns, Westphal amassed a 191-88 record. A Seattle attorney is steaming mad over Alaska Airlines' refusal to refund non-refundable tickets that are not used by passengers. Lem Howell says he got upset after his wife wasn't able to use a ticket and was denied a refund. He filed a class action lawsuit against the Seattle-based carrier.

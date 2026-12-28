@@ -1331,7 +1331,7 @@ That is, but that's not you. But it's some it's not the same object, though.
 I'm asking, sir, you're the one who saw it. Is it the same object in the picture on the page?
 
 [01:01:31] Caller 13 (Martin):  
-Well, I mean, I'm sorry, sir. Yeah, it's it's the it's it's it's similar the same object that that a that a man had caught on in Gulf Breeze.
+Well, I mean, I'm sorry, sir. Yeah, it's it's the it's it's it's similar the same object that a man had caught on in Gulf Breeze.
 
 [01:01:39] Art Bell:  
 All right. Well, what I would suggest to everybody out there is to go up and take a look at the website. It is one of the more specifically crisp, clear UFO objects ever captured on camera, Ringgold, Georgia. It's on my website. I'm Art Bell, and this is CBC.

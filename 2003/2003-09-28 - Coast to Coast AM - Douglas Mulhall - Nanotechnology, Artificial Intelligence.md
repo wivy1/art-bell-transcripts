@@ -131,7 +131,7 @@ Well, it's supposed to have been a Pierce-Arrow that used to be a brand of car b
 Well, you know there are so many myths that surround Tesla. You know, it's hard to know what's real and what's not. I know he was certainly working in these areas, but did he really get to the point where he developed a free free energy? Is a very strong phrase. I mean, free energy, in other words, straight out of the air, and you're you know you're doing zero to sixty in five point four or something. That's incredible.
 
 [00:28:06] Caller 2:  
-That well, if it's still around, it you know somebody might call call up and say, I've got a free energy car. By the way,
+That well, if it's still around, it you know somebody might call up and say, I've got a free energy car. By the way,
 
 [00:28:15] Art Bell:  
 If there really was such thing, my dear, you know that one of the major car companies long ago would have had it crushed down to something the size of a postage stamp.
@@ -248,7 +248,7 @@ Right.
 are going to save our butts. Well, you know, "don't depend on that" is what he's saying.
 
 [00:35:14] Caller 4 (Patrick):  
-I see. Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, "Stop or my God will crush your ship." And and they looked at him confused and said, "Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. Maybe it'll work.
+I see. Well, I've also run across some information that may or may not be true. Maybe okay. If you're an abductee, you can try this out, I guess. I read the story about a guy who was out in his lawn and he saw his wife being beamed up to a ship or something, and he yelled out, "Stop or my God will crush your ship." And they looked at him confused and said, "Well, okay." We then they dropped her. I guess they don't understand what God is or don't understand that whole thing. So I guess if you're a religious person or not, you can try it out. Maybe it'll work.
 
 [00:35:46] Art Bell:  
 Well, and they dropped her, huh?
@@ -728,7 +728,7 @@ Yeah. So the progress has been really tremendous.
 So, and what do you get with carbon nanotubes?
 
 [01:08:49] Douglas Mulhall:  
-You get tremendous strength and flexibility. You get basically about 30 times the tensile strength of steel. So suddenly, your you know 300-mile-wide base shrinks by a factor of 30, and things start to look practical all of a sudden. So a few years ago, NASA went, hey, we've got these carbon nanotubes, and suddenly you know this this may be feasible. So they started commissioning feasibility studies into it. And you know the original idea was that they were going to, as I said, build this huge thick elevator into space that would have these big machines running up and down it. And then last year, a scientist came along and said, well, wait a minute, why don't we try building the Wright brothers version instead? And what he envisaged was a thin ribbon about three feet wide and about the thickness of a sheet of paper, going up about 25,000 miles into geosynchronous orbit, and if that is feasible to build, then it'll only cost in the neighborhood of $6 billion to $10 billion. Keeping in mind that the International Space Station has already cost $100 billion.
+You get tremendous strength and flexibility. You get basically about 30 times the tensile strength of steel. So suddenly, your you know 300-mile-wide base shrinks by a factor of 30, and things start to look practical all of a sudden. So a few years ago, NASA went, hey, we've got these carbon nanotubes, and suddenly you know this may be feasible. So they started commissioning feasibility studies into it. And you know the original idea was that they were going to, as I said, build this huge thick elevator into space that would have these big machines running up and down it. And then last year, a scientist came along and said, well, wait a minute, why don't we try building the Wright brothers version instead? And what he envisaged was a thin ribbon about three feet wide and about the thickness of a sheet of paper, going up about 25,000 miles into geosynchronous orbit, and if that is feasible to build, then it'll only cost in the neighborhood of $6 billion to $10 billion. Keeping in mind that the International Space Station has already cost $100 billion.
 
 [01:10:09] Art Bell:  
 You betcha.
@@ -836,7 +836,7 @@ The big ship, you know, and a lot of other things that are.
 And a lot of navy admirals would say, you know, the end of our ships has been forecast now for several wars, and guess what? They're still there.
 
 [01:16:28] Douglas Mulhall:  
-Yeah, and also, you know, there might be nanotechnology-based defense systems that that can protect those ships, and you know we can get into that as well.
+Yeah, and also, you know, there might be nanotechnology-based defense systems that can protect those ships, and you know we can get into that as well.
 
 [01:16:37] Art Bell:  
 But there's nanomedicine. I'm trying to really stay on the lighter side of this. There is a very dark side to nanotechnology, and we'll get to it. But there's nanomedicine, and basically it is possible, isn't it, Douglas, to make little machines that would go, you know, kind of like one of the old movies where they shrunk down the submarine and injected it into somebody. You could shrink down a machine and literally inject it into somebody, and it would go to work in their body in var in various ways, right?
@@ -1025,7 +1025,7 @@ Well, how are they doing this? You still haven't told me. I mean, not really. I 
 They're making it out of the same chemicals that diamonds are made out of. They're actually using carbonoid nanostructures to build this. It's the same thing, and I'll just give you an example. The with the chemistry of nanotechnology, for example, when you take gold and you take it down to the nanoscale level, it becomes 1 million times more fluorescent than normal gold is, and that what that allows you to do when you put an electronic current into it is to develop these brilliant colors that change color instantly with an electronic current. So the reason I give that example is to show that when you get down to the nano scale, you can actually structure these materials physically differently so that they have a different chemical property. And what they've done with diamonds is basically to find the way to do that very cheaply. So they've taken the ingredients that go into diamonds and they have manufactured these diamonds, but and they've been able to do it for quite some time. But the key thing has been the cost, and what nanotechnology has allowed them to do is to structure the diamond in a way that they can mass manufacture it, and that's the key thing.
 
 [01:36:10] Art Bell:  
-So, I don't know if I still understand, and maybe you can't even tell me, but they're they're take they're they're creating some kind of carbon, nano carbon structure, and then what? There's some chemical reaction, and then suddenly you got a diamond.
+So, I don't know if I still understand, and maybe you can't even tell me, but they're take they're creating some kind of carbon, nano carbon structure, and then what? There's some chemical reaction, and then suddenly you got a diamond.
 
 [01:36:29] Douglas Mulhall:  
 Basically, it it with a high heat and pressure process, it precipitates as a crystal.
@@ -1040,7 +1040,7 @@ Actually. It it has it was. the way that I heard about it was if I can just say 
 Oh, for sure.
 
 [01:36:57] Douglas Mulhall:  
-They actually they they actually did a feature program about this, and it has been quite big news in the science magazines, the New Scientist and Discover magazine, and a lot of the scientific news services have carried this story. And it's really becoming quite large. And as I mentioned, De Beers, who are the diamond monopoly around the world, are a extremely worried about this. B trying to claim that they can actually tell the difference when actually they can't, because of course they're trying to hold on to their market.
+They actually did a feature program about this, and it has been quite big news in the science magazines, the New Scientist and Discover magazine, and a lot of the scientific news services have carried this story. And it's really becoming quite large. And as I mentioned, De Beers, who are the diamond monopoly around the world, are a extremely worried about this. B trying to claim that they can actually tell the difference when actually they can't, because of course they're trying to hold on to their market.
 
 [01:37:26] Art Bell:  
 Well, naturally, and there really is no difference.

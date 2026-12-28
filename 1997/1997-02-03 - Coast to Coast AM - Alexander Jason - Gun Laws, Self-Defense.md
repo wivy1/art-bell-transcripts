@@ -1133,7 +1133,7 @@ Yes. Now here's a guy who really got himself into trouble by talking. Instead of
 Sunk his case.
 
 [01:34:16] Alexander Jason:  
-So that's the kind of thing you want to avoid. And if you shoot somebody in a situation where you had to, you don't discuss the stuff about the. You know, there was a guy last week at a bar, and he said he'd get me, and and I said, "I if he ever did anything to me, I'd get him. I knew where he lived, and this is I thought it was him. And you make you get always involved stories, and you start thinking, oh, this is some kind of a feud going on. And if the guy laying on your kitchen floor is a criminal, was known to be a criminal, or just not known to anybody, that's one thing. If he's your brother-in-law, or he's a next-door neighbor, or he's your your wife's ex-boyfriend, there's a whole different story here going on. Whole different criteria going to be used.
+So that's the kind of thing you want to avoid. And if you shoot somebody in a situation where you had to, you don't discuss the stuff about the. You know, there was a guy last week at a bar, and he said he'd get me, and and I said, "I if he ever did anything to me, I'd get him. I knew where he lived, and this is I thought it was him. And you make you get always involved stories, and you start thinking, oh, this is some kind of a feud going on. And if the guy laying on your kitchen floor is a criminal, was known to be a criminal, or just not known to anybody, that's one thing. If he's your brother-in-law, or he's a next-door neighbor, or he's your wife's ex-boyfriend, there's a whole different story here going on. Whole different criteria going to be used.
 
 [01:34:56] Art Bell:  
 So what you say when the police arrive really is of prime importance.
@@ -1157,7 +1157,7 @@ And I was interested to hear him talk about the Black Talon, which is a particul
 Yeah, if they'd called it pink talon, it probably would have been fine.
 
 [01:35:55] Caller 6 (Dylan):  
-That's exactly right. But you know, on the subject of bullets, like like choice of ammunition, I'm wondering if the guest has a recommendation, for example, like the the Corbin hollow points or something else, as as he would choose. It's
+That's exactly right. But you know, on the subject of bullets, like like choice of ammunition, I'm wondering if the guest has a recommendation, for example, like the Corbin hollow points or something else, as as he would choose. It's
 
 [01:36:08] Art Bell:  
 True. We really have not talked about guns specifically. Alex, do you have any suggestions for the average homeowner?
@@ -1755,7 +1755,7 @@ You know.
 So the fact of the matter is, I believe the .22 is the weapon of choice for professional assassins. Is that true or a myth?
 
 [02:14:03] Alexander Jason:  
-It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what what what they get trained on in school, whatever their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
+It's generally a myth in that there are very few professional assassins, so it's really hard to say what they're what they get trained on in school, whatever their equipment load, because there's so few. The 22 was effective, and for that sort of thing, because you could make it subsonic. Yes, silencer is not really effective on a weapon unless it's a subsonic round. That the bullet itself goes less, a velocity's less than the speed of sound. Otherwise, it makes a sonic crack. So for that reason, you could take a 22, and 22 could also be very small. And for assassin, you could get right close to somebody. So you don't really need a big bullet if you're going to have proper placement right in the head. So it can work, but it's not. It's not really like anybody shot in the head with a 22 has to have been assassinated.
 
 [02:14:48] Art Bell:  
 All right, Wildcard Line, you're on the air with Alex Jason in San Francisco. Hi, where are you?
@@ -2049,7 +2049,7 @@ Well, I got to say one thing about guard dogs. I know there was a case where som
 All right, here's a question I'd like to ask you, which you're free not to answer, Alex. But somebody with your depth of knowledge of crime scenes, ballistics, all the rest of it, if you wanted to commit a murder and not be caught, could you?
 
 [02:32:49] Alexander Jason:  
-You have to be able to control all the variables, and that's very difficult to say that I'm going to control everything that that I'm gonna, no one will see what I do. No one will know what I do. It is possible, and it probably happens more often than we know. I mean, I got a lot of cases. A lot of cases. I I'm given that they want to know is this a suicide or a murder, and it's very difficult to tell. A lot of times I tell them, look, you you can't tell. It's consistent with either one, especially where you have the husband says that he came in, the wife is going to commit suicide. She had the gun to her head. He reached over and he grabbed the gun, tried to pull away from her, and she fired it.
+You have to be able to control all the variables, and that's very difficult to say that I'm going to control everything that that I'm gonna, no one will see what I do. No one will know what I do. It is possible, and it probably happens more often than we know. I mean, I got a lot of cases. A lot of cases. I'm given that they want to know is this a suicide or a murder, and it's very difficult to tell. A lot of times I tell them, look, you you can't tell. It's consistent with either one, especially where you have the husband says that he came in, the wife is going to commit suicide. She had the gun to her head. He reached over and he grabbed the gun, tried to pull away from her, and she fired it.
 
 [02:33:30] Art Bell:  
 Yeah.

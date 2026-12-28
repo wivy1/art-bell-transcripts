@@ -305,7 +305,7 @@ You know, Art, I've been through all that brain stuff doing stories with lightni
 I know. I know.
 
 [00:32:58] Dannion Brinkley:  
-It's child's play. I'm looking at more dimensions of stuff that I don't really understand. I don't really understand them, but it's pretty wild to see that that they exist in there and how wonderfully how wonderful it is. We must, as a Art Bell show, we must pick our subjects, we must plan our times, and we must send our love and our power and our strength to surround it, protect it, and help it grow. And we must plant it, and we must do this because I've never seen the outpouring of love that I've ever felt in my life for people saying thank you for doing it for something you've done to help me, and that one single part of it is the greatest transformation in me. But it's opening up whole dimensions of me. But if we can do it for me, we can do it for each other.
+It's child's play. I'm looking at more dimensions of stuff that I don't really understand. I don't really understand them, but it's pretty wild to see that they exist in there and how wonderfully how wonderful it is. We must, as a Art Bell show, we must pick our subjects, we must plan our times, and we must send our love and our power and our strength to surround it, protect it, and help it grow. And we must plant it, and we must do this because I've never seen the outpouring of love that I've ever felt in my life for people saying thank you for doing it for something you've done to help me, and that one single part of it is the greatest transformation in me. But it's opening up whole dimensions of me. But if we can do it for me, we can do it for each other.
 
 [00:33:55] Art Bell:  
 Yeah, I think you're right.
@@ -1061,7 +1061,7 @@ You have a certain destiny you're meant to fulfill, and if you leave prematurely
 I understand.
 
 [01:08:05] Caller 2:  
-But there are certain people that that can leave.
+But there are certain people that can leave.
 
 [01:08:11] Art Bell:  
 Let me see if I can ask this.

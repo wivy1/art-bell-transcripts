@@ -1120,7 +1120,7 @@ Yes, I do.
 All right. Now, the reason for your call.
 
 [00:58:13] Caller 14:  
-My reason reason to call you was I sent you a tape a few days ago, actually about a week ago.
+My reason to call you was I sent you a tape a few days ago, actually about a week ago.
 
 [00:58:20] Art Bell:  
 Yes.
@@ -1711,7 +1711,7 @@ They thought I was completely nuts. Well, they wouldn't take it at all.
 Well, of course they wouldn't take it. Why would they take it? I mean, this is something that was remote viewed, and the police-you know-police departments everywhere don't pay a lot of attention to what psychics or prophecies say. They just-they don't pay attention.
 
 [01:17:50] Caller 20:  
-Right. Well, I-I got the watch, the duty officer, and he just dissed me. So what I did is I sat down and I wrote a letter to the.
+Right. Well, I got the watch, the duty officer, and he just dissed me. So what I did is I sat down and I wrote a letter to the.
 
 [01:17:59] Art Bell:  
 Tell. Look, here's what you do. Tell him to call Curtis. Curtis Sliwa. He'll vouch for me.
@@ -2104,7 +2104,7 @@ At rather inflated prices, by the way. Well, and
 I have an advertiser, for example, North American Trading, and their prices, I think, are just about right. If you look at the price of an ounce of gold, and then you look at the, you know, they're graded. Coins are graded, you know, MS sixty, sixty two, three, four, and whatever, and they're pretty close to what it should be-an ounce of gold plus the grade.
 
 [01:35:23] Caller 24 (Nick):  
-Oh, I'm sure that knowing knowing your integrity with sponsors, I'm sure that your company's okay. But there are some out there. But the thing I wanted to mention about it was it-the thing that people should think about is that all the government has to do is the same thing they did back in 1933 and make gold illegal for private citizens to own or use as a means of exchange, and all this is going to be down the tube.
+Oh, I'm sure that knowing your integrity with sponsors, I'm sure that your company's okay. But there are some out there. But the thing I wanted to mention about it was it-the thing that people should think about is that all the government has to do is the same thing they did back in 1933 and make gold illegal for private citizens to own or use as a means of exchange, and all this is going to be down the tube.
 
 [01:35:49] Art Bell:  
 Why would they do that?

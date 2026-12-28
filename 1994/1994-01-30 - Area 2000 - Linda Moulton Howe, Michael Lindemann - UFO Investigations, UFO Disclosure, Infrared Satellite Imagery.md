@@ -728,7 +728,7 @@ Well, that that is the mission of disinformation, isn't it? In other words, they
 [01:01:41] Michael Lindemann:  
 I was absolutely right." But the beauty of this information, it was Churchill put it like this: "When the truth isn't worth enough, you surrender to the king." A big man of words, Winston. Okay, the man, of course, as the leader of Britain during World War Two, knew that mistakes are made, and I think that those are exactly the stakes, Art, and they are the stakes with respect to the UFO question.
 
-If indeed our supposition is correct, that UFOs have the capacity in their in their very existence to topple what we mean by consensus reality. By God, those are high stakes. And yes, they will tell every kind of lie imaginable.
+If indeed our supposition is correct, that UFOs have the capacity in their very existence to topple what we mean by consensus reality. By God, those are high stakes. And yes, they will tell every kind of lie imaginable.
 
 [01:02:20] Art Bell:  
 Well, one way I think I would do it if I were in the disinformation game would be, Michael, I'd stage some incredibly seemingly viable incident, and I would let the world focus attention on it for a little while, and then I would show it to be a hoax. And then worldwide, people would throw up their hands and they'd say, "Boy, what a bunch of junk!" And they'd mentally dismiss it.

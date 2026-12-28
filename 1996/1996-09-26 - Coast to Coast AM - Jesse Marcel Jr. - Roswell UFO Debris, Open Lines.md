@@ -1318,7 +1318,7 @@ Yeah, Jennifer, thank you.
 Okay.
 
 [01:18:05] Art Bell:  
-There were some tones, an auto dialer that broke into the middle of a conversation after two and a half hours, and Began to auto dial a certain number. We traced that number, or I should say, determined what that number was, and it yields a very strange tone, indeed. So something was in the middle of our line after two and a half hours of the line being open between Whitley Strieber and myself.
+There were some tones, an auto dialer that broke into the middle of a conversation after 2.5 hours, and Began to auto dial a certain number. We traced that number, or I should say, determined what that number was, and it yields a very strange tone, indeed. So something was in the middle of our line after 2.5 hours of the line being open between Whitley Strieber and myself.
 
 [01:18:35] Caller 9 (Nathan):  
 Oh, I see.

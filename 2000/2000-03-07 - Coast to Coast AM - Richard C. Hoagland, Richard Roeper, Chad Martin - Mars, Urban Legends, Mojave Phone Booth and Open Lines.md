@@ -965,7 +965,7 @@ Armstrong.
 Neil Armstrong, yes.
 
 [01:02:14] Richard Roeper:  
-And that that. For some reason, that one's really been making the rounds again lately. And big time. Yeah, we'll try to go through this delicately, Art. But the story basically is that when Neil Armstrong, when man walked on the moon back in 1969, of course, there was the famous saying that's a one small step for a man and one giant leap for mankind. That if you if you study the transcripts, that the next thing uttered by Neil Armstrong it was "Good luck, Mr. Gorsky," and then he goes on to talk about technical things up on the moon. And for years, people tried to dissect what did he mean with this "Good luck, Mr. Gorsky" deal. And there were theories that maybe that was a
+And that that. For some reason, that one's really been making the rounds again lately. And big time. Yeah, we'll try to go through this delicately, Art. But the story basically is that when Neil Armstrong, when man walked on the moon back in 1969, of course, there was the famous saying that's a one small step for a man and one giant leap for mankind. That if you study the transcripts, that the next thing uttered by Neil Armstrong it was "Good luck, Mr. Gorsky," and then he goes on to talk about technical things up on the moon. And for years, people tried to dissect what did he mean with this "Good luck, Mr. Gorsky" deal. And there were theories that maybe that was a
 
 [01:02:53] Art Bell:  
 Before we go on.
@@ -986,7 +986,7 @@ He did not. And in fact, I've obtained the NASA transcripts, and you know, your 
 That's right.
 
 [01:03:43] Richard Roeper:  
-And he said, "well, gosh, been so long. I'll finally tell the truth about this story." And the story goes that a young Neil Armstrong, growing up in Ohio, was playing ball in his backyard, and the ball went into the next door neighbor's yard. He hopped the fence, and the ball was right underneath the bedroom window of his next door neighbor. And when he went to pick up the ball, young Neil heard his neighbor, the male, asking his wife for a certain sexual favor, and her retort to him was, "You'll get that the day the kid next door walks on the moon." So that's why he said, "Good luck, Mr. Gorsky," because he said, "Okay, you're going to get lucky." Now, the reality is that there was never any such press conference where this question was asked, and that Neil Armstrong has never told the real story because there is no real story. and when I actually one of the fun things about this book was trying to track these down as best as I could. So I called NASA, and of course they'd heard the story before. And I happen to have Mr. Armstrong's home number, and he's kind of a he's kind of a press shy fellow. You know, to his credit, Neil Armstrong is not a guy who's done a lot of Pop Tart commercials and stuff. Over,
+And he said, "well, gosh, been so long. I'll finally tell the truth about this story." And the story goes that a young Neil Armstrong, growing up in Ohio, was playing ball in his backyard, and the ball went into the next door neighbor's yard. He hopped the fence, and the ball was right underneath the bedroom window of his next door neighbor. And when he went to pick up the ball, young Neil heard his neighbor, the male, asking his wife for a certain sexual favor, and her retort to him was, "You'll get that the day the kid next door walks on the moon." So that's why he said, "Good luck, Mr. Gorsky," because he said, "Okay, you're going to get lucky." Now, the reality is that there was never any such press conference where this question was asked, and that Neil Armstrong has never told the real story because there is no real story. and when I actually one of the fun things about this book was trying to track these down as best as I could. So I called NASA, and of course they'd heard the story before. And I happen to have Mr. Armstrong's home number, and he's kind of a press shy fellow. You know, to his credit, Neil Armstrong is not a guy who's done a lot of Pop Tart commercials and stuff. Over,
 
 [01:04:50] Art Bell:  
 He's actually kind of a mysterious fellow, and a lot he really is.
@@ -2190,7 +2190,7 @@ You do?
 All just over the millennium, yes. I have a lot more I want to put up, but I've been busy at work. There's a lot- I have a video-
 
 [02:10:35] Art Bell:  
-Oh, so you- so you do work then?
+Oh, so you do work then?
 
 [02:10:37] Chad Martin:  
 Yes, I'm a subcontractor, so I can work when I want. I just contract myself out to various companies, and-
@@ -2319,7 +2319,7 @@ Ah, you can't do that. I mean, the desert will kill you.
 Oh yes, it will. So
 
 [02:16:06] Art Bell:  
-What do what do you bring with you?
+What do you bring with you?
 
 [02:16:08] Chad Martin:  
 I bring a lot of potatoes, prepackaged snack foods, and dehydrated fruit and things like that, and lots and lots of water to cook and to bathe with. I just heat the water on the stove, and you know I'm out in the desert by myself, so I just strip down naked and
@@ -2697,7 +2697,7 @@ Yes. I just see them on holidays.
 And I take it that you've at least told your sisters what you do.
 
 [02:30:54] Chad Martin:  
-Oh yeah, they don't. Every time I leave the house, they they can't they can't believe what I'm going to do. When I came back from Japan, they cannot believe I mean what I told them I did over there. It was just for real.
+Oh yeah, they don't. Every time I leave the house, they can't believe what I'm going to do. When I came back from Japan, they cannot believe I mean what I told them I did over there. It was just for real.
 
 [02:31:05] Art Bell:  
 Yeah, I have some Japan stories myself.
@@ -3577,7 +3577,7 @@ I'm taking off my
 Clothes.
 
 [03:06:29] Caller 18 (Adam):  
-It's audible. You can you can hear it if you actually.
+It's audible. You can hear it if you actually.
 
 [03:06:32] Art Bell:  
 Well, that's audible.
@@ -3646,7 +3646,7 @@ That was a terrible movie. I thought Fear and Loathing in Las Vegas was a terrib
 Fear and Loathing in Las Vegas, Johnny Depp.
 
 [03:07:39] Art Bell:  
-Yeah, that that that was that was the awful movie, wasn't it?
+Yeah, that was the awful movie, wasn't it?
 
 [03:07:43] Caller 18 (Adam):  
 It's a great book, though.

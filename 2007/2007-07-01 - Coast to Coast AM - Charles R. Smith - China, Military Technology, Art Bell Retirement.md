@@ -716,7 +716,7 @@ Hmm.
 So, you know-
 
 [01:15:11] Art Bell:  
-Three, three thousand businesses owned by the Chinese army-
+Three, 3,000 businesses owned by the Chinese army-
 
 [01:15:15] Charles R. Smith:  
 In here in the United States. Their primary function is espionage, and we have the laws on the books right now to shut them down, send them home.
@@ -971,7 +971,7 @@ Well, we're also looking at other aspects of this. The low-level war is going to
 That I can clearly see, Charles. That I can clearly see happening.
 
 [01:36:07] Charles R. Smith:  
-To the aspect here is to spread us a little thinner, to make us think about places like Somalia and Sudan, and put put personnel that would be dedicated towards those things to pin us down. You're also going to see some additional operations here in the U.S. Just like the one that we uncovered when we picked up those two Chinese guys last year peddling surface-to-air missiles. That's happened before. We got two thousand fully automatic AK-47s back in '96. That was in L.A. And the two guys that were peddling that were direct representatives of Poly Technologies and China North Industries, companies owned by the Chinese Army. And they made it very clear that this was just a taste that they could give the agents who were running the deal. They could give them access to much more sophisticated weapons, such as surface-to-air missiles and RPG-7s.
+To the aspect here is to spread us a little thinner, to make us think about places like Somalia and Sudan, and put put personnel that would be dedicated towards those things to pin us down. You're also going to see some additional operations here in the U.S. Just like the one that we uncovered when we picked up those two Chinese guys last year peddling surface-to-air missiles. That's happened before. We got 2,000 fully automatic AK-47s back in '96. That was in L.A. And the two guys that were peddling that were direct representatives of Poly Technologies and China North Industries, companies owned by the Chinese Army. And they made it very clear that this was just a taste that they could give the agents who were running the deal. They could give them access to much more sophisticated weapons, such as surface-to-air missiles and RPG-7s.
 
 [01:37:15] Art Bell:  
 All right. Listen, when we get back after the break, we've got a break coming here pretty soon. You do know apparently quite a bit about U.S. technology, where we are, and what we're doing. Is there a new SR-71 Blackbird, or the next generation of what should have come after the SR-71? Do we have anything coming?
@@ -1397,7 +1397,7 @@ Sure, they could track the type of radiation it is, the isotope pattern, and all
 That's absolutely true.
 
 [02:19:55] Charles R. Smith:  
-Well, the caller has a point. Keep in mind, it was the COSCO ship, I believe. It was the Princess in LA Harbor that had a container full of two thousand AK-47s brought over with the blessing at the highest levels, and it was sold to an undercover agent who said they were going to be distributed to L.A. street gangs. These were fully automatic machine guns, and the guys who were offering the money-excuse me-who were offering the weapons were offering surface-to-air missiles, RPG-7s, and hand grenades, and anything else in the arsenal that these guys could buy.
+Well, the caller has a point. Keep in mind, it was the COSCO ship, I believe. It was the Princess in LA Harbor that had a container full of 2,000 AK-47s brought over with the blessing at the highest levels, and it was sold to an undercover agent who said they were going to be distributed to L.A. street gangs. These were fully automatic machine guns, and the guys who were offering the money-excuse me-who were offering the weapons were offering surface-to-air missiles, RPG-7s, and hand grenades, and anything else in the arsenal that these guys could buy.
 
 [02:20:47] Art Bell:  
 All right, Phil. Thank you. Thank you. Thank you very much for the call. And certainly, it's true. Bob in Fresno, you're on with Charles Smith,

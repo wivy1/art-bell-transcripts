@@ -266,7 +266,7 @@ And as I was driving around the curve, you have to go downhill and around a curv
 You slam on the brakes.
 
 [00:34:43] Caller 4:  
-I got rear-ended by two other cars, one of them being the security guard at the cemetery. I jumped out of the car, thinking, oh my god, I'm going to pay for this one through the nose. Went back to make sure the people in the other two cars were okay, and both of them said, well, that woman shouldn't have run out in front of in front of you like that. And I said, "well, you saw her too," and they said, "of course we saw her." And I said, "well, I don't really remember what she looked like." I knew what she looked like, but you know, I wanted to check things out.
+I got rear-ended by two other cars, one of them being the security guard at the cemetery. I jumped out of the car, thinking, oh my god, I'm going to pay for this one through the nose. Went back to make sure the people in the other two cars were okay, and both of them said, well, that woman shouldn't have run out in front of you like that. And I said, "well, you saw her too," and they said, "of course we saw her." And I said, "well, I don't really remember what she looked like." I knew what she looked like, but you know, I wanted to check things out.
 
 [00:35:13] Art Bell:  
 Now, when you went around to check the front of your car. There was, I take it, no woman.

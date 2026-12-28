@@ -1112,7 +1112,7 @@ That's right.
 Survival. Finger doesn't burn up.
 
 [01:27:15] Neil Slade:  
-Now, if your actions that that you take, as a result of let's say your precognition,
+Now, if your actions that you take, as a result of let's say your precognition,
 
 [01:27:29] Art Bell:  
 Yes,

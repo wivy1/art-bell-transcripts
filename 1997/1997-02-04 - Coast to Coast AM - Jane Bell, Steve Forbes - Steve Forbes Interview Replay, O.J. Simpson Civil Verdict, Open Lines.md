@@ -4275,7 +4275,7 @@ I think fascination with things of this kind began at an early age. Yes.
 Okay. I'll make sure I'll keep up the good work with my little boy then. I was wondering, is it all possible with the shuttles, the Apollos, and the Marinas, everything that are in the sky? Is there any way you can find out more about what each and every one represents or what effect they can have with our weather? Does undergoing these major weather changes if they have any effect? That this is sort of like the official. Well,
 
 [02:48:37] Art Bell:  
-What happens? What what what happens is you see every time they launch a shuttle.
+What happens? What happens is you see every time they launch a shuttle.
 
 [02:48:41] Caller 65:  
 Uh huh.

@@ -670,7 +670,7 @@ Sample was yeah attached to it. The muscle it's connected to this layer of skin,
 This one didn't have that red red color. In closer examination, there was another smaller fine muscle that was intersecting this occipital muscle, resembling what is called the temporal fascia muscle in the humans. The two are connected, and it was connected by tendons and fatty fibrous tissue. That that was similar to humans. That is very similar to humans.
 
 [01:09:26] Art Bell:  
-Very similar to humans. So similar, it would be it would be human.
+Very similar to humans. So similar, it would be human.
 
 [01:09:30] Harold Chacon:  
 Well, not necessarily, no, no, because the samples get some situations that probably resemble human skin. I understand arrangements, but not completely.
@@ -1036,13 +1036,13 @@ Right.
 That weigh about 800 pounds apiece. Right. That were gone. They were just gone. Things that I hadn't even unpacked for years. You know, you collect things like boxes of books that you had in school, they were gone. Everything was gone.
 
 [01:38:23] Robert Raith:  
-They they cleaned that house out,
+They cleaned that house out,
 
 [01:38:26] Art Bell:  
 Cleaned it out. Anything else you want to add, Larry?
 
 [01:38:30] Larry Arthur:  
-Not really. We had you know talked about calling the police and basically came to an agreement. And Jonathan was you know fair with me. I figured out what it looked like. My costs were involved, and and he covered that.
+Not really. We had you know talked about calling the police and basically came to an agreement. And Jonathan was you know fair with me. I figured out what it looked like. My costs were involved, and he covered that.
 
 [01:38:50] Art Bell:  
 And he covered it.
@@ -1183,7 +1183,7 @@ Okay, I can start at the beginning if you'd like.
 I would. MUFON is certainly a very well-respected organization, so you'll be adding quite a bit here. Go right ahead.
 
 [01:43:15] Shawn Atlanti:  
-Okay. Well, it started on October 19th, actually, when Rob, who is the director of San Diego UFO Society, came over to my house and mentioned that he knew somebody or knew of this story that somebody had some alien photos and alien video. You know, photos of an alien and and a craft. Okay,
+Okay. Well, it started on October 19th, actually, when Rob, who is the director of San Diego UFO Society, came over to my house and mentioned that he knew somebody or knew of this story that somebody had some alien photos and alien video. You know, photos of an alien and a craft. Okay,
 
 [01:43:36] Art Bell:  
 Right.
@@ -1240,7 +1240,7 @@ Excuse me. The public has not seen this video yet. They've seen the still photog
 Yeah.
 
 [01:45:22] Shawn Atlanti:  
-And and about 110 people saw it in San Diego March 14th, and it is very impressive and very impactful. And I think to really judge this whole story, someone really needs to see that. Okay, and meet Jonathan to really be a true judge.
+And about 110 people saw it in San Diego March 14th, and it is very impressive and very impactful. And I think to really judge this whole story, someone really needs to see that. Okay, and meet Jonathan to really be a true judge.
 
 [01:45:39] Art Bell:  
 Well, can you give people your impression of that video? In other words, what did you see? What did you hear?
@@ -1357,7 +1357,7 @@ And everything. And now you're having a lot of this analyzed, the photos and eve
 No.
 
 [01:52:18] Shawn Atlanti:  
-No. Or or there's not a string hanging down and-
+No. Or there's not a string hanging down and-
 
 [01:52:20] Art Bell:  
 No.
@@ -1432,13 +1432,13 @@ This is incredibly important information. Art, we are not alone in the universe.
 I admit it's strong evidence. Shawn, anything else that you would like to add?
 
 [01:55:28] Shawn Atlanti:  
-Well, I could add a couple more things. Sure, I I I do know that Jonathan goes through his periods of paranoia, you know, or what we'd call paranoia. Well, so yes, but
+Well, I could add a couple more things. Sure, I do know that Jonathan goes through his periods of paranoia, you know, or what we'd call paranoia. Well, so yes, but
 
 [01:55:40] Art Bell:  
 Some paranoia is justified, and with what he's been through.
 
 [01:55:44] Shawn Atlanti:  
-And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as a researcher.
+And he mentioned, you know, when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as a researcher.
 
 [01:56:20] Art Bell:  
 I understand, and these reactions were pretty much shared by the other MUFON members that saw it.
@@ -1522,7 +1522,7 @@ October 15th, 1996, I went for a day hike in the Cascade Mountain Range in Washi
 That's right.
 
 [02:03:36] Jonathan Reed:  
-But this was a little different. She took off and she was barking, really, really barking. There was an anger to the tone, and she went up a hill in front of me, and I lost sight of her. And I could still hear the barking going on, and the barking changed from just chasing something to almost being involved or being mauled by something. And at that point, I thought it's either a cat or a bear. And so I dropped my backpack, I grabbed a branch that was alongside of the trail, and I ran to the top of the ridge where I saw my dog involved with a fight with a creature. And what I saw was a vibrating, undulating surface that looked about the size of a small child, but yet it wasn't a child, and it was vibrating so fast that I could not see a definite outline of this being. I could just barely make out the shape, as if it was a vibrating shadow. My dog had a hold of its arm, its left arm, and was tearing at its left arm. And as I witnessed this, all of a sudden I saw this thing, like start to tear the head off of my dog, literally tearing her head, her her jaws apart, ripping her skull right in half. And at that moment, that thing turned around and looked at me, stopped vibrating for a moment, and then turned back and continued to do this, and I lunged forward, took that club or branch, and swung as hard as I could and knocked that thing about 4 or 5 feet back. Now that's essentially happened within 10 to 20 seconds, which some say, gee, that's that's not very very long. Well, it's an eternity when you're watching it.
+But this was a little different. She took off and she was barking, really, really barking. There was an anger to the tone, and she went up a hill in front of me, and I lost sight of her. And I could still hear the barking going on, and the barking changed from just chasing something to almost being involved or being mauled by something. And at that point, I thought it's either a cat or a bear. And so I dropped my backpack, I grabbed a branch that was alongside of the trail, and I ran to the top of the ridge where I saw my dog involved with a fight with a creature. And what I saw was a vibrating, undulating surface that looked about the size of a small child, but yet it wasn't a child, and it was vibrating so fast that I could not see a definite outline of this being. I could just barely make out the shape, as if it was a vibrating shadow. My dog had a hold of its arm, its left arm, and was tearing at its left arm. And as I witnessed this, all of a sudden I saw this thing, like start to tear the head off of my dog, literally tearing her head, her jaws apart, ripping her skull right in half. And at that moment, that thing turned around and looked at me, stopped vibrating for a moment, and then turned back and continued to do this, and I lunged forward, took that club or branch, and swung as hard as I could and knocked that thing about 4 or 5 feet back. Now that's essentially happened within 10 to 20 seconds, which some say, gee, that's that's not very very long. Well, it's an eternity when you're watching it.
 
 [02:05:40] Art Bell:  
 You bet.
@@ -1621,7 +1621,7 @@ Do it. Do it. Do it.
 Done. All right. All right, gentlemen, hold on. Keith, you heard the permission given, so go ahead as soon as you have received it, Keith. Go ahead and post the negatives. I don't know if that's even ever been done before, a scan of a negative, but I would like to prove to the audience that they are the legitimate negatives of the photographs that you can see the full photographs that are scanned perfectly. I think he says humbly, I've been scanning for quite a while now, but we're going to get the negatives up there. So there you've got it, you have it rather. And if you want to go to my website here in a few moments, those negatives will be available for you to see. So in a moment we're going to resume the story. Right, once again, everybody, the photographs and now the negatives as well, for whatever that's worth - I don't think we've ever done that before - are on my website or about to be at `www.artbell.com`. And by the way, my guests also have a website up. And before we resume the story, I want to get that address out. What what is that, Robert? What is the website you have?
 
 [02:16:15] Robert Raith:  
-`www.odysseylink.net`. `www.odysseylink.net`. Absolutely, it's a O D Y S S E Y L I N K. dot net, and and through there you can also order our book.
+`www.odysseylink.net`. `www.odysseylink.net`. Absolutely, it's a O D Y S S E Y L I N K. dot net, and through there you can also order our book.
 
 [02:16:37] Art Bell:  
 Yeah, you've got a book out finally.
@@ -2082,7 +2082,7 @@ One small one that sits alone by itself is a very similar shape to the obelisk c
 Uh-huh.
 
 [02:38:18] Jonathan Reed:  
-Has been found in Mexico, in Egypt, and in China. That symbol is very similar to the Ra symbol in the Egyptian hieroglyphs, which translates into many meanings. It means the letter R. It also means the the meaning of an exit or an entrance, or a communication from one point to another,
+Has been found in Mexico, in Egypt, and in China. That symbol is very similar to the Ra symbol in the Egyptian hieroglyphs, which translates into many meanings. It means the letter R. It also means the meaning of an exit or an entrance, or a communication from one point to another,
 
 [02:38:44] Art Bell:  
 Or a door,
@@ -2391,7 +2391,7 @@ We both went out to look again.
 To look again. Consistent story.
 
 [02:49:02] Jonathan Reed (recording):  
-And I figured, you know, you know, we we went out and looked. We did the same thing. I opened the freezer so that I could know that I was not imagining this.
+And I figured, you know, you know, we went out and looked. We did the same thing. I opened the freezer so that I could know that I was not imagining this.
 
 [02:49:13] Art Bell:  
 I'm playing this from a previous show.
@@ -2400,7 +2400,7 @@ I'm playing this from a previous show.
 The same thing happened. And when the freezer was opened, this thing let out a scream like I have never heard before. It literally, the force of the sound made you feel like something was pushing against your chest.
 
 [02:49:31] Robert Raith (recording):  
-The the air around it as it screams actually bubbles and moves.
+The air around it as it screams actually bubbles and moves.
 
 [02:49:37] Jonathan Reed (recording):  
 It felt like the air was moving.
@@ -2418,7 +2418,7 @@ Of course.
 So I took my camera and I took the recorder and I turned it on. And I again opened the freezer and that's when I recorded this sound.
 
 [02:50:03] Art Bell (recording):  
-Would you would you play the sound for us once again, please?
+Would you play the sound for us once again, please?
 
 [02:50:06] Jonathan Reed (recording):  
 Yes, I will. Hold on.
@@ -2458,7 +2458,7 @@ And you know, I'm thinking things are much calmer now. You know, I presented thi
 Yes.
 
 [02:51:26] Jonathan Reed:  
-Both on your forum and in person, and I'm a lot more relaxed. You know, I figure, okay, things are things are back to normal as far as I don't have to worry so much. Because he kind of let it out of the bag.
+Both on your forum and in person, and I'm a lot more relaxed. You know, I figure, okay, things are back to normal as far as I don't have to worry so much. Because he kind of let it out of the bag.
 
 [02:51:40] Art Bell:  
 Sure.
@@ -2754,7 +2754,7 @@ This has definitely been an ongoing situation. Jonathan has been abducted. He's 
 Shot.
 
 [03:08:16] Robert Raith:  
-He's been shot. All all manner of terroristic activities. And people say, "Well, why didn't you just run down to the police department and and turn in a report?"
+He's been shot. All all manner of terroristic activities. And people say, "Well, why didn't you just run down to the police department and turn in a report?"
 
 [03:08:28] Art Bell:  
 Yeah, right.
@@ -3096,7 +3096,7 @@ Yeah.
 And I am left with this legacy to know that because of what I did, I affected and impacted their lives, and that can't be changed. And at this point, I don't want to have them be gone for nothing. You know, I want this to mean something for what they at least tried to do for me. You know, and I don't care if anybody doesn't believe this, but I know a lot of people do. A lot of people have seen seen things like this, and are being quiet about it because they've been threatened, or they're scared to death, or it's about time somebody said this stuff is happening.
 
 [03:25:05] Art Bell:  
-Do you think the entire incident, Doctor, with the alien, when it began with your dog, if it had not begun that way, if if the alien had not been attacked by your dog, if the alien had not attacked back, if you hadn't reacted in the way you had, if everything had been different, and there had been an encounter, do you think it would have all come out in a different way?
+Do you think the entire incident, Doctor, with the alien, when it began with your dog, if it had not begun that way, if the alien had not been attacked by your dog, if the alien had not attacked back, if you hadn't reacted in the way you had, if everything had been different, and there had been an encounter, do you think it would have all come out in a different way?
 
 [03:25:30] Jonathan Reed:  
 Well, I definitely think it would have been different. But one of the biggest things that I've learned by talking to other people who have experienced similar things, and we're saying similar creatures and people who have been in the know of this information, like you know people like Whitley Strieber and Jaime Maussan from Mexico.

@@ -313,7 +313,7 @@ It is correct. We just asked them to remove the warhead on the missile that was 
 All right, Bob Bigelow is my guest. He's already in space, and he's about to go again shortly from the high desert. The both of us, actually, from the high desert. I'm Art Bell. Indeed, here I am. We're dealing with a missing cat. Yeti has somehow managed to escape, or he's hiding in a new place that we can't find. Listen, everybody, my guest is none other than Bob Bigelow. He is a private citizen in space, and it's going to be more than just Bob Bigelow in space. Eventually, there are plans, and if you look on the website, you'll see more than just sort of an artist's rendition of those plans. You'll see next to the real McCoy, and if we could show you the real McCoy, and I think Bob may have some photographs on his website of some of the satellites that he's got in orbit, or if he doesn't, he'll have them there soon, or get them to me, and I'll have them there. At any rate, in a moment, we'll continue with Bob Bigelow. Again, here's Bob Bigelow, Bob. So it's SS-18s, and it's kind of nice. I guess every one you launch is one that is no longer armed with nuclear warheads aimed this way.
 
 [00:41:46] Robert Bigelow:  
-That's right. We started with you know saying, okay, take about several those warheads off of this one over here, since it's aimed at Las Vegas, we'll begin there, and there's seven million tons of explosives. Not going.
+That's right. We started with you know saying, okay, take about several those warheads off of this one over here, since it's aimed at Las Vegas, we'll begin there, and there's 7 million tons of explosives. Not going.
 
 [00:42:00] Art Bell:  
 No, was that a joke, or did they actually remove the warheads that rained at Vegas?

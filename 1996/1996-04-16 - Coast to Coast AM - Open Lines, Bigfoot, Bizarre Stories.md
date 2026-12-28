@@ -1738,7 +1738,7 @@ Yeah, this is Sean from Copperopolis, California.
 Hi, Sean.
 
 [01:43:23] Caller 26 (Sean):  
-This is for Bugs. You know, I, I, I kind of think that if they were you know, find these and dig them up or whatever, that all hair would still wouldn't that still be there?
+This is for Bugs. You know, I kind of think that if they were you know, find these and dig them up or whatever, that all hair would still wouldn't that still be there?
 
 [01:43:38] Art Bell:  
 Not necessarily. Now I'm not an expert in how things decompose, but 23 years is a long time.

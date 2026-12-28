@@ -32,7 +32,7 @@ Prompted me to continue? You're- What your listeners can't see, Art, is where yo
 Sure.
 
 [00:07:34] Jim Forbes:  
-And I'm driving across the desert on Labor Day Sunday. It's 116 degrees, 10:30 at night, two and a half hours after the sun's gone down, and I'm coming into Baker, California, driving from Los Angeles or from Las Vegas to Los Angeles. And you come on the airwaves. My two young children are there, and I figure they're probably getting spooked. And I start to change the channel. "No, don't touch that, Dad."
+And I'm driving across the desert on Labor Day Sunday. It's 116 degrees, 10:30 at night, 2.5 hours after the sun's gone down, and I'm coming into Baker, California, driving from Los Angeles or from Las Vegas to Los Angeles. And you come on the airwaves. My two young children are there, and I figure they're probably getting spooked. And I start to change the channel. "No, don't touch that, Dad."
 
 [00:07:59] Art Bell:  
 Do you remember what I was talking about?

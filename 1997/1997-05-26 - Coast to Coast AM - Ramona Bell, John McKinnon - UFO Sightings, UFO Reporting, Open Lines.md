@@ -1010,7 +1010,7 @@ I've been in constant communication, trying to get some of the tapes back with t
 And oh, and do you have that list?
 
 [01:08:20] John McKinnon:  
-Well, I don't have the list with me. It was finally released at 4:30 on Friday afternoon, before the paper could publish it, and I was told by the reporter Mike Shaw from the Door County Advocate that it appeared to be written out at the last moment. Well, did he give them a handwritten notice that said something like shows had been cut off a minute short or some technical problem or something like that? That was appeared to be completely, you know, as part. You you're in this business, you know that you have technical difficulties at times.
+Well, I don't have the list with me. It was finally released at 4:30 on Friday afternoon, before the paper could publish it, and I was told by the reporter Mike Shaw from the Door County Advocate that it appeared to be written out at the last moment. Well, did he give them a handwritten notice that said something like shows had been cut off a minute short or some technical problem or something like that? That was appeared to be completely, you know, as part. You're in this business, you know that you have technical difficulties at times.
 
 [01:09:01] Art Bell:  
 Yes.

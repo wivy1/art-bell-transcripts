@@ -134,7 +134,7 @@ I can't see how I can't see how it wouldn't. It's a new medium, and I think news
 How do they do that? I for example rely heavily on electronic media, the internet, CNN for my news, so that I know what's going on, and I will absorb as much as I can just prior to my airtime. And if I read the newspaper, I'm reading about what occurred yesterday. A problem for newspapers is it hurting circulation?
 
 [00:18:23] Phillip H. Krapf:  
-I don't know if that is hurting circulation. All I know is I think there is a general trend for fewer and fewer people to get their news from newspapers. I don't know what the reasons are. If it's because people are too lazy to read. They're not interested in getting a more in depth coverage of the news. I don't know if it's because they're just too busy. It takes an awful lot of time to read a major metropolitan daily newspaper because they do cover stories in depth and it takes quite a an investment of time. I'm not even willing myself to put in that investment of time anymore. I used to be before because as I say, I was down there all day long and I had time to read the newspaper all day long. But even now, as I'm retired, when I'm retired, I don't spend the time with the newspaper, and I feel sometimes that the you know I get a little frustrated. I said, "Well, you get on with it? Get on with it. Get me to the point of the story." You know, so I get a little, I get a little impatient. I think the newspapers are going to have to change there.
+I don't know if that is hurting circulation. All I know is I think there is a general trend for fewer and fewer people to get their news from newspapers. I don't know what the reasons are. If it's because people are too lazy to read. They're not interested in getting a more in depth coverage of the news. I don't know if it's because they're just too busy. It takes an awful lot of time to read a major metropolitan daily newspaper because they do cover stories in depth and it takes quite a an investment of time. I'm not even willing myself to put in that investment of time anymore. I used to be before because as I say, I was down there all day long and I had time to read the newspaper all day long. But even now, as I'm retired, when I'm retired, I don't spend the time with the newspaper, and I feel sometimes that the you know I get a little frustrated. I said, "Well, you get on with it? Get on with it. Get me to the point of the story." You know, so I get a little impatient. I think the newspapers are going to have to change there.
 
 [00:19:39] Art Bell:  
 And what does that mean? Does that mean change?
@@ -1160,7 +1160,7 @@ Is that a question to me?
 I guess so. In other words, he's saying you hadn't read anything.
 
 [01:21:46] Phillip H. Krapf:  
-From what I have, from what I have read in the mainstream press, I have read only about this in the mainstream press and seen it on TV. I have not read anything.
+From what I have read in the mainstream press, I have read only about this in the mainstream press and seen it on TV. I have not read anything.
 
 [01:21:58] Art Bell:  
 In other words, you didn't go out of your way to study the you field of ufology and so forth.

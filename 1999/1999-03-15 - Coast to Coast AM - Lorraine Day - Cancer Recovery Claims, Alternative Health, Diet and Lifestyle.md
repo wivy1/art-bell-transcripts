@@ -1141,7 +1141,7 @@ Well, actually, the spiritual change started before I developed cancer, when I w
 Foxhole conversion.
 
 [01:43:00] Lorraine Day:  
-Well, it wasn't. I was- I was beginning my road before, but what I had to do, I had no place else to turn, because I knew everything every other doctor did, and I knew that chemotherapy and radiation never really cure you. All they can do is try to. See, chemotherapy is poison.
+Well, it wasn't. I was beginning my road before, but what I had to do, I had no place else to turn, because I knew everything every other doctor did, and I knew that chemotherapy and radiation never really cure you. All they can do is try to. See, chemotherapy is poison.
 
 [01:43:21] Art Bell:  
 Right.
@@ -2230,7 +2230,7 @@ Basically, all she did
 All she did was say how she cured herself of cancer.
 
 [02:47:37] Caller 23:  
-Precisely, what meat does is it overloads the system in digestion and takes away the energy from the body that that the body could be using to heal itself into the digestion.
+Precisely, what meat does is it overloads the system in digestion and takes away the energy from the body that the body could be using to heal itself into the digestion.
 
 [02:47:51] Art Bell:  
 Well, all I can say is it's a cruel trick of God, because I like my steaks. I as I was just saying, my hamburger boy. I've been a hamburger eater all my life. Give up hamburger and French fries? Oh man!

@@ -2788,7 +2788,7 @@ I can see that happening quite a bit. Although they, there are means to distingu
 Yeah, they're finally getting us on maps, I think, but I've been scared to death that I'm going to have a HARM missile coming down my throat.
 
 [02:11:19] Caller 23:  
-Well, one one thing I wanted to tell you that that I thought you might be interested in when you were cutting your satellite link was lost. Now I don't know if this happened, but I can tell you though it's quite easy to disrupt a satellite. You simply flood it with a higher powered signal on the same frequency range that that you're using. Okay, very easy to do. Yep, that would work. Transmitters are, in fact, it could be the government. It could be anybody. That would work. However, anybody with a higher gain antenna than you have would be able to do it.
+Well, one one thing I wanted to tell you that that I thought you might be interested in when you were cutting your satellite link was lost. Now I don't know if this happened, but I can tell you though it's quite easy to disrupt a satellite. You simply flood it with a higher powered signal on the same frequency range that you're using. Okay, very easy to do. Yep, that would work. Transmitters are, in fact, it could be the government. It could be anybody. That would work. However, anybody with a higher gain antenna than you have would be able to do it.
 
 [02:11:45] Art Bell:  
 Yeah, I know, but we're talking about fifty separate channels.

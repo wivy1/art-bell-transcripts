@@ -53,7 +53,7 @@ And yet, after all the pronouncements by Cap Weinberger of this being this great
 You actually interviewed the women. Must not have. Was that a hard duty? Well, yeah,
 
 [00:10:00] Rodney Barker:  
-I kept waiting for one of them to sort of run at me. No, it was interesting because it's certainly the the KGB people I worked with. One of the strategies that I use in my investigative research, Art, is to look for disgruntled ex employees, and that can be true for anything. And I mean, the people living on pensions over there with the KGB are disgruntled. Oh
+I kept waiting for one of them to sort of run at me. No, it was interesting because it's certainly the KGB people I worked with. One of the strategies that I use in my investigative research, Art, is to look for disgruntled ex employees, and that can be true for anything. And I mean, the people living on pensions over there with the KGB are disgruntled. Oh
 
 [00:10:22] Art Bell:  
 Yes.
@@ -851,7 +851,7 @@ If we do nothing at all, what'll happen?
 I think you're going to have we're going to have more and more of one of the long-standing things is we're talking about healthcare in this country, and I think you're going to have chronic problems. You're going to have acute problems. I think that it's going to have a major, major impact on North Carolina. I think it's going to its economy, its population is going to be affected. I mean, I hate to think about that, Art. I mean, it's only going to get worse and dramatically worse because I mean, point the critical point has been reached in North Carolina. I think it's the first in line for the way a lot of coastal states are going to be affected by these kinds of problems. And
 
 [01:14:14] Art Bell:  
-North Carolina now. The the East Coast as a whole, perhaps later. All right, Rodney, can you hold on?
+North Carolina now. The East Coast as a whole, perhaps later. All right, Rodney, can you hold on?
 
 [01:14:19] Rodney Barker:  
 I can.

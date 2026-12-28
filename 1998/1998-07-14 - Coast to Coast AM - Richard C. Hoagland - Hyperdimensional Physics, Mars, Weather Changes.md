@@ -1819,7 +1819,7 @@ And, uh, I was wondering, Richard, this is a question for you. Is there a anythi
 No.
 
 [01:50:49] Caller 4:  
-Uh, it's a variation that pilots use to correct for magnetic disturbance. You know, it's- it's along the idea that true north is- uh, magnetic north is not really at true north.
+Uh, it's a variation that pilots use to correct for magnetic disturbance. You know, it's along the idea that true north is- uh, magnetic north is not really at true north.
 
 [01:51:03] Richard C. Hoagland:  
 Right. The north magnetic pole is located somewhere around Hudson's Bay, as opposed to the actual inertial pole of the rotation of the Earth.

@@ -614,7 +614,7 @@ Well, that's been in the past, but I'm basing on my feeling that everybody is so
 Uh huh.
 
 [00:39:31] Caller 10 (Gary):  
-When it was that when the Dow was at four thousand four hundred.
+When it was that when the Dow was at 4,400.
 
 [00:39:33] Art Bell:  
 Listen, we'll have to stop there. I gotta go. Okay. All right. You have a good night. More predictions tomorrow night, and until the new year. So don't worry, you'll get yours in.

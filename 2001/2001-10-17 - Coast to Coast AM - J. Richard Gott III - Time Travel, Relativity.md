@@ -188,7 +188,7 @@ Listen, when you say postal bins, you mean like one of those canvas big postal b
 No, this is a- See how could I describe it? It's about I don't know, probably about 3 feet by 2 feet, you know, and you have to heft it on each side. It's got a holder on each side. That's a bin, and you can fit thousands of letters in a bin. And we get mail typically three or four bins at a time. Give you an idea.
 
 [00:24:03] Caller 4:  
-There are, you know, are no snail mail. That means your emails are going to jump by about fifty thousand at least.
+There are, you know, are no snail mail. That means your emails are going to jump by about 50,000 at least.
 
 [00:24:08] Art Bell:  
 Yeah, I know. I know, but I mean, under the circumstances, if you were national media, knowing what's going on, what would you do?
@@ -683,7 +683,7 @@ Well, this would take in this picture would take you to get up to this speed wou
 That's doable.
 
 [00:47:27] J. Richard Gott III:  
-That's doable. Yes, and it would take you about six years to slow back down to zero at the when you got to the star at the five hundred light years away. And then you'd accelerate back up for another six years, and then you'd slow back down for another six years. So the total trip would take you 24 years.
+That's doable. Yes, and it would take you about six years to slow back down to zero at the when you got to the star at the 500 light years away. And then you'd accelerate back up for another six years, and then you'd slow back down for another six years. So the total trip would take you 24 years.
 
 [00:47:45] Art Bell:  
 And you would arrive back on Earth when?
@@ -844,7 +844,7 @@ Sure.
 And he says there are many, no doubt, many Type Zero planets like ours, and we're on the cusp of becoming a Type One. But when you really pin the professor down, the odds of going from zero to Type One without blowing oneself up, igniting the planet with element 92 explosions, is very slim indeed. Very slim indeed. That's why I was asking whether you think the human animal. You said cockroaches will be here, but they'll probably make it through that kind of Armageddon, right?
 
 [01:00:56] J. Richard Gott III:  
-Well, well, yes. I mean, I think that there's a very interesting argument here. We're having this conversation in the United States of America, which happens to be the third largest country in the world in terms of population. You've got China with 1.2 billion and India with one billion, and we've got 300 million with the third largest. There's 190 countries in the world, and half of them, as half of them, have populations of less than 5.8 million, but you are not likely to come from one of those tiny little countries because most people don't live in them. They live in the populous countries, right? So only, oh, like 97% of the people in the world live in countries that are larger than the median in population.
+Well, well, yes. I mean, I think that there's a very interesting argument here. We're having this conversation in the United States of America, which happens to be the third largest country in the world in terms of population. You've got China with 1.2 billion and India with 1 billion, and we've got 300 million with the third largest. There's 190 countries in the world, and half of them, as half of them, have populations of less than 5.8 million, but you are not likely to come from one of those tiny little countries because most people don't live in them. They live in the populous countries, right? So only, oh, like 97% of the people in the world live in countries that are larger than the median in population.
 
 [01:01:52] Art Bell:  
 Okay.

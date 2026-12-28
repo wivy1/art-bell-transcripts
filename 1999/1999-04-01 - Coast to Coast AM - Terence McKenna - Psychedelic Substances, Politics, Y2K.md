@@ -375,7 +375,7 @@ I didn't.
 It really shows how quickly civilization would deteriorate if the power went off and people began to conclude it wasn't going to come on anytime soon, and people reverted to early animal states rather quickly, a matter of days, as you just said.
 
 [01:01:39] Terence McKenna:  
-Well, all you know, all these disaster scenarios raise the opportunity for people to imagine that civilization will just slide out from under us. I went through a flood in Northern California years ago, where the power was off for six and a half days, and it did.
+Well, all you know, all these disaster scenarios raise the opportunity for people to imagine that civilization will just slide out from under us. I went through a flood in Northern California years ago, where the power was off for 6.5 days, and it did.
 
 [01:01:59] Unknown Speaker 1 (recording):  
 Call us toll free at 1-800-618-8255.
@@ -1815,7 +1815,7 @@ I was in from '90- Let's see here, '91 until '94.
 So that was well after all these things that were charged about the '60s. But I'm sure you know all this work goes on. I mean, as Art said, these black budget agencies wouldn't be fulfilling the taxpayers' mandate if they weren't pursuing all these horrifying technologies and possibilities. This is always the argument.
 
 [02:58:31] Caller 18:  
-Yes, they continually do their little tricks and tricks of the trade. I was very aware of it due to some connections that I had prior to going in, and that's one of the reasons that I was in. And they, in fact, held me six and a half years illegally without due process of law.
+Yes, they continually do their little tricks and tricks of the trade. I was very aware of it due to some connections that I had prior to going in, and that's one of the reasons that I was in. And they, in fact, held me 6.5 years illegally without due process of law.
 
 [02:58:57] Art Bell:  
 Silence?

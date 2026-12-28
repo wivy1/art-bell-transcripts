@@ -192,7 +192,7 @@ Oh, sure, absolutely.
 But these people disappear. What happens to them?
 
 [00:21:17] George Noory:  
-I saw, I saw a movie, Lee. I saw a movie when I was a kid, and I do not know the name of the movie. It was a black and white movie but they said it was it was based on someone's life he invented a pill that you could drop into water and turn it into fuel and somebody said he disappeared and nobody ever saw him again. So I don't know. I don't know. Well, let's go now east of the Rockies, Troy, New York. Don, welcome to Coast to Coast. Hi, Don.
+I saw, I saw a movie, Lee. I saw a movie when I was a kid, and I do not know the name of the movie. It was a black and white movie but they said it was based on someone's life he invented a pill that you could drop into water and turn it into fuel and somebody said he disappeared and nobody ever saw him again. So I don't know. I don't know. Well, let's go now east of the Rockies, Troy, New York. Don, welcome to Coast to Coast. Hi, Don.
 
 [00:21:44] Caller 6 (Don):  
 How you doing?
@@ -416,7 +416,7 @@ Well, thank you. It's a pleasure having you on the program.
 Thank you very much. I'm calling along the same order as your wild card caller that was talking about the terrorism. I'm not looking for a conspiracy theory, but I don't know if you heard the CEO of American Airlines when he made his statement to the media this morning. He was going over the maintenance history of the plane. The first thing he said was, "This plane had level A maintenance November 11th." He said no year. He just said November 11th.
 
 [00:39:36] George Noory:  
-Well, what some people had had had assumed that meant yesterday.
+Well, what some people had assumed that meant yesterday.
 
 [00:39:42] Caller 11 (Marcia):  
 Yes, that's what I am assuming, since he did not specify a year, it had had level B maintenance, which is more intensive, in October, and it was scheduled for a full overhaul this coming June or July. It really is odd that he would have had the plane would have had the level A maintenance yesterday, and crashed just what two to three minutes after taking off this morning.
@@ -426,7 +426,7 @@ Well, and I'll tell you what's strange: the Airbus 300 is generally a very relia
 
 We're all paranoid about this, and you look at the irony of the fact that this would happen two months to a day after nine eleven. There are just too many strange things have happened, and one could assume, hey, something happened here. Maybe it wasn't an accident. But let's find out what happens first. The problem, as I see it, is this tremendous distrust of government that, no matter what they say, you're not going to believe them. And that's sad. It's sad that government can't convince us that whatever they say is accurate, is true. And it's sad that you and I have to always think that maybe, just maybe, we're not getting the real picture.
 
-Episodes like Roswell, and there are a lot of people who don't believe that Timothy McVeigh acted alone in Oklahoma City, and there are a lot of people who are upset about the way we handled Waco. When all these things occur, people tend to lose faith with government, and that's really, to me, that's the that's the sad part about it. Let's go to Chicago, first-time caller, Cliff. Welcome to Coast to Coast. Hi, Clifford.
+Episodes like Roswell, and there are a lot of people who don't believe that Timothy McVeigh acted alone in Oklahoma City, and there are a lot of people who are upset about the way we handled Waco. When all these things occur, people tend to lose faith with government, and that's really, to me, that's the sad part about it. Let's go to Chicago, first-time caller, Cliff. Welcome to Coast to Coast. Hi, Clifford.
 
 [00:42:54] Caller 12 (Cliff):  
 Hi, how are you?
@@ -618,7 +618,7 @@ And don't get too technical. All right,
 [01:03:13] Eugene Mallove:  
 This country has been working. A simple person. All right, this country has been working on a major project to tame what were thought to be the central reactions that are occurring in the core of stars, our sun, for example. And it's the same kind of reaction, generally speaking, that's in the hydrogen bomb, which of course is very powerful weapon. That's fusion, where you take light elements like hydrogen, use them together, and produce a heavier element such as helium, and they haven't succeeded. Of course, the hydrogen bomb is a success; it works. But taming it so that you can capture that kind of multi-million degree heat, a multi-million degree reaction in hot plasmas at hundreds of millions of degrees, and putting it in magnetic fields and so forth and so on, or shooting lasers at the various ways that they've tried in this high energy approach, that has never produced a practical reactor.
 
-It has produced lots of academic research, lots of billions of dollars of tax money, and it got nowhere and is getting nowhere. And as they say in a joke, hot fusion is the is the energy of the future and always will be. Okay.
+It has produced lots of academic research, lots of billions of dollars of tax money, and it got nowhere and is getting nowhere. And as they say in a joke, hot fusion is the energy of the future and always will be. Okay.
 
 [01:04:30] George Noory:  
 It's probably because they'll never be able to contain it.
@@ -747,7 +747,7 @@ And Gene, as as as we get that thought too, tell me and in the best words you ca
 I hope.
 
 [01:17:56] George Noory:  
-Okay. With the with the energy, the as we call Infinite Energy, which is the name of your magazine,
+Okay. With the energy, the as we call Infinite Energy, which is the name of your magazine,
 
 [01:18:05] Eugene Mallove:  
 Right?
@@ -1801,7 +1801,7 @@ You take the weight of the ocean.
 Yeah.
 
 [03:02:53] Caller 24 (Harvey):  
-And I got it from high to low tide of course, and it's it's a patent it's a U.S. Patent.
+And I got it from high to low tide of course, and it's a patent it's a U.S. Patent.
 
 [03:02:58] Eugene Mallove:  
 Sure.
@@ -1888,7 +1888,7 @@ You found a way to use the tides to generate energy.
 Right. Unlimited, unlimited energy. You don't need fossil. Well, it's
 
 [03:03:49] Eugene Mallove:  
-Not exactly. No, it is. It's very, very large. It's unlimited. What you're talking about is very large. In fact, tidal power has been speculated to be used, for example, in the Bay of Fundy up in Canada, where I think that's Canada, where you maybe it's Maine, no, it's Canada, I think, and the eastern coast. And this Bay of Fundy has huge tides, right? And if you dam it up, and you you know, so you catch the tide when it's in there, close it up, and then let the water fall down like a dam, so to speak. That's how you get energy, one way or the other. Whether your device is easy to use on lower heads of tide, or who knows?
+Not exactly. No, it is. It's very, very large. It's unlimited. What you're talking about is very large. In fact, tidal power has been speculated to be used, for example, in the Bay of Fundy up in Canada, where I think that's Canada, where you maybe it's Maine, no, it's Canada, I think, and the eastern coast. And this Bay of Fundy has huge tides, right? And if you dam it up, and you know, so you catch the tide when it's in there, close it up, and then let the water fall down like a dam, so to speak. That's how you get energy, one way or the other. Whether your device is easy to use on lower heads of tide, or who knows?
 
 But yes, there is a lot of tidal energy, but you need a lot of coast probably for what you're trying to do to make it work.
 
@@ -1943,7 +1943,7 @@ Well, okay. Anyway, what I wanted to really discuss with you just briefly is tha
 That's part of this Dennis Lee.
 
 [03:06:38] Caller 25 (Jack):  
-Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about 12 bucks, I think it was, and they apparently what they what they're what they're saying they're going to do is to go ahead and they're going to produce a 30-kilowatt generator and they.
+Yeah, well, I think Dennis Lee is just a front for it all. And the thing is, I was I put up about 12 bucks, I think it was, and they apparently what they what they're saying they're going to do is to go ahead and they're going to produce a 30-kilowatt generator and they.
 
 [03:06:57] Eugene Mallove:  
 Yeah, but this is this is nonsense.

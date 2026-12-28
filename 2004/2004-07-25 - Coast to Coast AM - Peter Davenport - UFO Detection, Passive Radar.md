@@ -308,7 +308,7 @@ Okay.
 All right.
 
 [00:38:01] Caller 7:  
-Oh, I want to talk about those radioactive materials they found in Iraq. Two thousand pounds and plus isotopes.
+Oh, I want to talk about those radioactive materials they found in Iraq. 2,000 pounds and plus isotopes.
 
 [00:38:09] Art Bell:  
 I've seen some things on the internet about that. I don't know the specifics, but they have found something.
@@ -1277,7 +1277,7 @@ I have not. In fact. I when I wrote my article in 1999 and submitted it to the M
 Right.
 
 [02:35:59] Peter Davenport:  
-They have been spending tens of millions, hundreds of millions, perhaps by now a billion dollars or more, listening into space, trying to document the existence of intelligent civilizations out in our galaxy and universe.
+They have been spending tens of millions, hundreds of millions, perhaps by now $1 billion or more, listening into space, trying to document the existence of intelligent civilizations out in our galaxy and universe.
 
 [02:36:15] Art Bell:  
 Correct.

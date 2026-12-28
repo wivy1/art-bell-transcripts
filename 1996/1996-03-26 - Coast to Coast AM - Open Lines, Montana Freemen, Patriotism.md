@@ -2440,7 +2440,7 @@ Good morning, everybody. You've connected with the real thing, open line, live, 
 No, I'm Bob in Chico.
 
 [02:24:37] Art Bell:  
-Oh, you're Bob and in in L.A. Jim. Jim. Okay, Bob and Jim. Subject: I I I just have one question before I let you resume, Bob. If I pay taxes and have a driver's license and go and pay my fees for my license plates and insurance and so forth, am I a patriot?
+Oh, you're Bob and in in L.A. Jim. Jim. Okay, Bob and Jim. Subject: I just have one question before I let you resume, Bob. If I pay taxes and have a driver's license and go and pay my fees for my license plates and insurance and so forth, am I a patriot?
 
 [02:25:00] Caller 24 (Bob):  
 Yes.
@@ -2590,7 +2590,7 @@ You drive a road art. You drive a road art, and you do thirty because they're no
 Well, okay.
 
 [02:29:34] Caller 24 (Bob):  
-We've had people get tickets for thirty-seven in a thirty-five mile an hour zone.
+We've had people get tickets for 37 in a 35 mile an hour zone.
 
 [02:29:38] Art Bell:  
 Well, there's a lot of reasons you get tickets. All right, gentlemen, thank you. Look, I'm sorry, but I just really can't follow that at all. There are laws. Yes, you're supposed to signal sufficiently before you make a turn. This is to prevent somebody from bumping into you, or conversely, it is to prevent somebody coming in the opposite direction from banging into you. Now I realize it is a letter of a law. You're also not supposed to make what are called rolling stops, which is not really a stop at all. Means you roll up to a stop sign, you kind of observe or think there is nobody coming in the opposite direction, so you don't stop, you keep going, you get a ticket. Tough. Those are the rules of the road. Thank God there are rules of the road. There's enough people getting slaughtered out there right now. You know if everybody went to court and argued that, well I turned on my turn signal. Well when the law says you should have had it on 100 feet earlier to protect the lives of either people behind you or people coming in the opposite direction, then damn it, that's the law, and I'm sorry, I'm sorry, I don't have a problem with that. Under what circumstances can I not be arrested when I'm following the law? How about that? See, that's the problem I've got with these so-called put it in quotes patriot groups. Everything is taken out to the absolute extreme. Well, there's a reason for the law. There's a reason why you're supposed to signal 100 feet before you turn. There's a reason that you're not supposed to go rolling through stop signs. And in each case, it does not necessarily include just your welfare.

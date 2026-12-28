@@ -166,7 +166,7 @@ No, we're a young country, Art, and I believe that these people, you know, they 
 Your genes are hanging their little chins on their chests.
 
 [00:22:18] Caller 2:  
-Well, I think the chemtrails do a good job with that. But at any rate, I just like to add really quickly. You know, ninety million buffalo later.
+Well, I think the chemtrails do a good job with that. But at any rate, I just like to add really quickly. You know, 90 million buffalo later.
 
 [00:22:24] Art Bell:  
 Yes,
@@ -733,7 +733,7 @@ Yeah, it's it. It can be done, but you must have the ethics to go with it. If yo
 So you know, down you're well aware of the Walmart restroom thing, right?
 
 [00:59:26] Caller 9:  
-You know, there are a lot of restrooms in this country that are along highways you could disappear into, and I'm only going to get into about ten thousand people disappear permanently every year.
+You know, there are a lot of restrooms in this country that are along highways you could disappear into, and I'm only going to get into about 10,000 people disappear permanently every year.
 
 [00:59:35] Art Bell:  
 Actually, it's a truth they do. I know they do, and it just can't be explained. You're going to want to read the article that is at `artbell.com` about this. Seriously,

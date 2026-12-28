@@ -2347,7 +2347,7 @@ Well, that's why this whole investigation is going to, like all the others they'
 Yeah, yeah. As far as the guy that called in the other night and said that you didn't do a good job interviewing interviewing Mr. Mitchell.
 
 [02:16:34] Art Bell:  
-Yes. Well, he didn't like the fact, if you recall, that I I I should have, he said, called Mr. Mitchell a liar.
+Yes. Well, he didn't like the fact, if you recall, that I should have, he said, called Mr. Mitchell a liar.
 
 [02:16:43] Caller 31:  
 Well, why didn't he get his own radio show?

@@ -3994,7 +3994,7 @@ All right. Good evening.
 Hello.
 
 [03:14:30] Caller 83:  
-Yes, sir. Kind of caught in the crossfire because I was listening to show on delay. I'm an airline pilot, and I'm kind of taken aback because of the the Ed Dames show of 30th of January. do you? I don't know. Excuse me, for you caught me completely off guard. I thought I had a lot more time. But in any case, what I'm wondering is, has Ed been on his thirtieth?
+Yes, sir. Kind of caught in the crossfire because I was listening to show on delay. I'm an airline pilot, and I'm kind of taken aback because of the Ed Dames show of 30th of January. do you? I don't know. Excuse me, for you caught me completely off guard. I thought I had a lot more time. But in any case, what I'm wondering is, has Ed been on his thirtieth?
 
 [03:15:07] Art Bell:  
 Yes.
@@ -4006,7 +4006,7 @@ Oh, he has. When?
 I don't remember the date. It was not that long ago. Why?
 
 [03:15:13] Caller 83:  
-Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a point. And I'm just wondering what your what your take on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
+Oh, okay. Because just having listened, I always thought of myself as rather a logical thinker, being in the business that I'm in, and having listened to that particular program, it did upset me to a point. And I'm just wondering what your take on Ed is, vis-a-vis when he was talking about the guy who did fake alien autopsy. He said this guy was probably P. T. Barnum. Ah, do you feel that way about Ed at all, or do you?
 
 [03:15:58] Art Bell:  
 That you mean that Ed's like P. T. Barnum?
@@ -4060,7 +4060,7 @@ Well, okay. The very last thing earlier when you were talking about the religiou
 Cloning,
 
 [03:17:04] Caller 83:  
-Right? Regarding that, you're talking about who hands out souls, if or or I should say on the portion of Christianity, but when you say with the the majority of the populace,
+Right? Regarding that, you're talking about who hands out souls, if or or I should say on the portion of Christianity, but when you say with the majority of the populace,
 
 [03:17:22] Art Bell:  
 You're beginning to drift on me, sir.

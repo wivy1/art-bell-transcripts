@@ -2330,7 +2330,7 @@ Yeah, a couple of questions, real quick. Have y'all ever recorded voices in the 
 Yeah, we have. And that's interesting because a lot of this doesn't is not audible at the time. There are times when we do hear it at the time, but that's extremely rare. But yes, we have recorded them in the regular human speech sound.
 
 [02:06:10] Caller 14 (Randy):  
-Okay. And what what type of software do y'all use for pulling the EVPs out?
+Okay. And what type of software do y'all use for pulling the EVPs out?
 
 [02:06:16] Art Bell:  
 What type of what, sir?

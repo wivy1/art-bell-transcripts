@@ -650,7 +650,7 @@ No, few tomatoes maybe, but you know, a few harangues and you know, a few petard
 Are we still in those cycles?
 
 [00:45:15] Sean David Morton:  
-Of course, there's not a single thing in the biblically you know whether or not it's you know UFO sightings you know that that were called angels at that time or prophecy or dreams. It's like in the Book of Luke where it says, "And there will be signs in the sun and in the moon and in the stars and on the earth, distress of nations with perplexity and the sea and the waves roaring." That's Luke twenty six twenty five.
+Of course, there's not a single thing in the biblically you know whether or not it's you know UFO sightings you know that were called angels at that time or prophecy or dreams. It's like in the Book of Luke where it says, "And there will be signs in the sun and in the moon and in the stars and on the earth, distress of nations with perplexity and the sea and the waves roaring." That's Luke twenty six twenty five.
 
 [00:45:40] Art Bell:  
 Where are we now in that cycle?
@@ -857,7 +857,7 @@ That in fact we live in a holographic universe where thought is the thing. That 
 All right.
 
 [01:10:18] Sean David Morton:  
-That I one of the predictions in the newsletters was that that a UFO mothership would fly over a major U.S. city in 1997. That happened the last time I was on your show, March 13th of '97, little time before last,
+That I one of the predictions in the newsletters was that a UFO mothership would fly over a major U.S. city in 1997. That happened the last time I was on your show, March 13th of '97, little time before last,
 
 [01:10:31] Art Bell:  
 It sure did.
@@ -959,7 +959,7 @@ Well, but it's a piece of cake. What they do is that it's a, it's basically a, y
 Absolutely, it's the same thing.
 
 [01:17:55] Sean David Morton:  
-It's a, it's an, it's a negative ion electromagnetic pulse that's sent down from space that just pushes the jet stream down, all these incredible winds that we're about to experience, all these winds that that are coming down. People don't realize that that the jet stream, 30,000 feet up or so, you know that wind is traveling, you know, 600 to 1,000 miles an hour already up in the- I mean, that's why it's called the jet stream. You go up there and the wind travels much more quickly at you know at 600 to, you know, about 800 miles an hour or so.
+It's a, it's an, it's a negative ion electromagnetic pulse that's sent down from space that just pushes the jet stream down, all these incredible winds that we're about to experience, all these winds that are coming down. People don't realize that the jet stream, 30,000 feet up or so, you know that wind is traveling, you know, 600 to 1,000 miles an hour already up in the- I mean, that's why it's called the jet stream. You go up there and the wind travels much more quickly at you know at 600 to, you know, about 800 miles an hour or so.
 
 [01:18:22] Art Bell:  
 We definitely need to talk about wind, Sean. Boy, there have been a lot of streams.
@@ -1496,7 +1496,7 @@ What they desperately want and need to do is number one, they want to repeal the
 So, you're really predicting volatility, but not collapse.
 
 [02:09:55] Sean David Morton:  
-Correct, but because they're going to take these actions towards it, the next thing is, and this is going to be the most important thing, what they desperately want to get their hands on. When I say they, the consortium that wants to centralize everything, the two biggest cash cows out there that that they want to get into is the mutual funds and Social Security.
+Correct, but because they're going to take these actions towards it, the next thing is, and this is going to be the most important thing, what they desperately want to get their hands on. When I say they, the consortium that wants to centralize everything, the two biggest cash cows out there that they want to get into is the mutual funds and Social Security.
 
 [02:10:16] Art Bell:  
 Sure.
@@ -1883,7 +1883,7 @@ Well, according to the Tibetans that I lived with in Nepal, yes, they said that 
 All right, are we the descendants of the biblical Adam and Eve, or are we the product of some sort of extraterrestrial intervention?
 
 [02:44:57] Sean David Morton:  
-Well, the you know the word Elohim means those who come from the sky, and the misnomer about Adam and Eve was that they were the first ones. They were the first progenitors of a specific race or class of people, whereas there were, you know, thousands, possibly millions of people on the planet at the time that Adam and Eve were actually bestowed and/or conveyed. As was when Cain went north to the land of Nod to take a wife, there had to be a land of Nod for him to go to. So, and there's a lot of misinterpretations about the recreation of the planet in Genesis that the Earth was without form and void, that it was a, you know, sort of a just kind of an icy sphere. When the Elohim or those who came from the sky decided to then recreate it to bring life back to the planet, so a lot of things about that in theology that that have been debated on for a while. But yes, I you know I do believe that humanity is a star spanning race and a star spanning species, and I do believe that super technology using humans have been using planet Earth for well on to 22 million years.
+Well, the you know the word Elohim means those who come from the sky, and the misnomer about Adam and Eve was that they were the first ones. They were the first progenitors of a specific race or class of people, whereas there were, you know, thousands, possibly millions of people on the planet at the time that Adam and Eve were actually bestowed and/or conveyed. As was when Cain went north to the land of Nod to take a wife, there had to be a land of Nod for him to go to. So, and there's a lot of misinterpretations about the recreation of the planet in Genesis that the Earth was without form and void, that it was a, you know, sort of a just kind of an icy sphere. When the Elohim or those who came from the sky decided to then recreate it to bring life back to the planet, so a lot of things about that in theology that have been debated on for a while. But yes, I you know I do believe that humanity is a star spanning race and a star spanning species, and I do believe that super technology using humans have been using planet Earth for well on to 22 million years.
 
 [02:46:02] Art Bell:  
 All right, east of the Rockies, you're on the air with Sean David Morton. Hello,

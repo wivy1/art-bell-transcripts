@@ -1725,7 +1725,7 @@ Right.
 That were making the low hums. Those are called time doors or time portals. The next time you're close to one, if they're going forward, they will unlock a picture for you of what is about to happen in your life. If they're going counterclockwise, there's a message coming to you from the past in a vision like this. Now-
 
 [01:55:47] Caller 11:  
-Even though there were, there were just so many of them?
+Even though there were just so many of them?
 
 [01:55:51] Patrick Quirk:  
 Yes, all you have to do is hold your hand out, and one will come to you.

@@ -3305,7 +3305,7 @@ You're claiming—hold it, hold it. You're claiming through your cell phone mise
 Yes. Oh, yes.
 
 [03:19:32] Art Bell:  
-In what in what direction?
+In what direction?
 
 [03:19:34] Caller 35:  
 I believe it's in the in a delayed sense. I don't believe that I've traveled in any direction. Just delayed it. I haven't. I don't know if we can get past that point. We can delay the time, but I maybe at a point maybe stand still and directional points. We can stop time enough to where we can get from one place to the other. I think minutely.
@@ -3536,7 +3536,7 @@ But there was something that I could feel. I can't. I don't know how to say it. 
 Of course.
 
 [03:25:51] Caller 37:  
-If that if if that could do that because it was weird because I had had some experience with that before, I'm not with anything like trying to overcome me, but controlling and directing my energy.
+If that could do that because it was weird because I had had some experience with that before, I'm not with anything like trying to overcome me, but controlling and directing my energy.
 
 [03:26:02] Art Bell:  
 Yes.
@@ -3590,7 +3590,7 @@ Yeah, but I was I mean it felt like remnant energy, but that like it almost had 
 Yes.
 
 [03:27:40] Caller 37:  
-If I mean I know that we're all create you know we all have electricity going through us, and that when you die that if if it can keep its form or it can still mutate or would it dissipate?
+If I mean I know that we're all create you know we all have electricity going through us, and that when you die that if it can keep its form or it can still mutate or would it dissipate?
 
 [03:27:52] Art Bell:  
 There are a lot of women who tell the story that you're now telling. They just they a lot of women don't want to talk about it publicly. You're rare.

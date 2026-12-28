@@ -266,7 +266,7 @@ If this were if he were I mean if you were he or if you wanted to drop off the f
 How frequently are ethics an issue in remote viewing? In other words, how many time, what percentage of the time when people or companies, individuals come to you and they want you to do a job, how many times does it appear to be an ethical problem to you?
 
 [00:31:10] Ed Dames:  
-It's an increasingly greater question. It was a non problem in the in when we were a military team. Our our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is. You're trying to
+It's an increasingly greater question. It was a non problem in the in when we were a military team. Our operations were our operations, and whether if we were remote viewing a terrorist or a foreign leader to drop a bomb on them, we would do it if we were remote viewing the location of a hostage to for Delta Force to free them. Then we would do it. We were always politically correct. Now, in the commercial environment, my company was founded in 1989. Ethics have been an increasingly graded concern, and what we found is that we've had to establish boundaries. Our own ethics come to play in this. For instance, we have some celebrities that we use as training targets because of the impact that the trainees receive when they see what the target is. You're trying to
 
 [00:32:11] Art Bell:  
 You're trying to prove this to the public, and that's why you're doing these high-profile things.
@@ -667,7 +667,7 @@ So these things are happening down here now, and there's actually a coup de grâ
 Sure.
 
 [01:05:32] Ed Dames:  
-And that's what we usually get, and that's what my professionals are trained to do, and that's what my students are trained to do too. That's the kind of thing that our home study course allows you to be capable of doing, gives you the skill to do that. In the case of Hale-Bopp, so it was supposed to be just another training target, but both the professionals and the students were describing something that was not quite natural associated with the comet, and when we put when we place that under scrutiny using our our our most skilled viewers, and I took me remember I took the best and the brightest from the military team with me, and I trained people far far better than what the military viewers were would ever were ever capable of doing. So we know what we're doing in this. We there are something awry with Hale-Bopp, and to wit the following: there is not a companion to Hale-Bopp, but there was, and may possibly be still something affixed to it, and that something is a cylindrical area of the comet, a cylindrical area that is hollow, and we do not know the scale on this. By the way, Art, we know that it's big, but we don't know how big of this cylindrical region. And in that cylindrical region, that is is a is a space, and in that space is our particles.
+And that's what we usually get, and that's what my professionals are trained to do, and that's what my students are trained to do too. That's the kind of thing that our home study course allows you to be capable of doing, gives you the skill to do that. In the case of Hale-Bopp, so it was supposed to be just another training target, but both the professionals and the students were describing something that was not quite natural associated with the comet, and when we put when we place that under scrutiny using our most skilled viewers, and I took me remember I took the best and the brightest from the military team with me, and I trained people far far better than what the military viewers were would ever were ever capable of doing. So we know what we're doing in this. We there are something awry with Hale-Bopp, and to wit the following: there is not a companion to Hale-Bopp, but there was, and may possibly be still something affixed to it, and that something is a cylindrical area of the comet, a cylindrical area that is hollow, and we do not know the scale on this. By the way, Art, we know that it's big, but we don't know how big of this cylindrical region. And in that cylindrical region, that is is a is a space, and in that space is our particles.
 
 [01:07:01] Art Bell:  
 Particles.
@@ -874,7 +874,7 @@ In the economic collapse and in the pathogen, 100%. Or I wouldn't be talking abo
 Boy, I didn't have a hint this one was coming, folks.
 
 [01:19:02] Ed Dames:  
-We'll have more information about the pathogen itself. We don't expect it- we we we do expect it to cut a swath across equatorial Africa first, and start there.
+We'll have more information about the pathogen itself. We don't expect it- we do expect it to cut a swath across equatorial Africa first, and start there.
 
 [01:19:13] Art Bell:  
 But it's airborne, so it'll be everywhere.
@@ -1102,7 +1102,7 @@ No, it's not that. There are some secret studies that go to the president, but t
 All right. With regard to what's going to occur first in Africa and then worldwide, what do you tell the individual? I mean, a lot of the people listening to me right now are in an apartment building in Chicago, or L.A., or San Diego, or wherever. You know, what does a person like that do? They don't. They don't. I live out in the country, Ed. I've got a well. I've got some self-sufficiency. We have
 
 [01:46:16] Ed Dames:  
-The bottom line here, the proverbial bottom line, as far as we're concerned, is we must corporately, as as as a nation, or if we can't do that, as as small groups of people protect our food crops from the ravages of weather and disease, that's what it boils down to. And we're going to have to start thinking about the technologies, and they're not complex, but they still have to be started now to do that. Aquaculture, those kinds of things.
+The bottom line here, the proverbial bottom line, as far as we're concerned, is we must corporately, as a nation, or if we can't do that, as as small groups of people protect our food crops from the ravages of weather and disease, that's what it boils down to. And we're going to have to start thinking about the technologies, and they're not complex, but they still have to be started now to do that. Aquaculture, those kinds of things.
 
 [01:46:47] Art Bell:  
 These are steps that are going to be taken, though, to keep 15% of the world's population alive.
@@ -1708,7 +1708,7 @@ I wanted to know. I was listening to a talk show one time. A caller called in an
 All right. In other words, pre-program your dreams.
 
 [02:20:46] Ed Dames:  
-I I I don't know specifically what the question is, but I think I can give you something that's interesting and that works very well. If you discipline your mind just before you go to sleep, if you push all the, I think I mentioned this before, Art. If you push all the other thoughts out of your mind and you frame a question, many of your listeners know this already. If you frame it just like you would frame a picture,
+I don't know specifically what the question is, but I think I can give you something that's interesting and that works very well. If you discipline your mind just before you go to sleep, if you push all the, I think I mentioned this before, Art. If you push all the other thoughts out of your mind and you frame a question, many of your listeners know this already. If you frame it just like you would frame a picture,
 
 [02:21:11] Art Bell:  
 Sure.
@@ -1762,7 +1762,7 @@ All right, I've got something for you, Ed. The amazing Randi has, as you know, o
 Yeah, it's a lot of money. Yep. Why not take up his challenge?
 
 [02:24:42] Ed Dames:  
-We picked up the gauntlet and let him know, and all the people in CSICOP know. But all their investors seem to have pulled out when they found out. Psi Tech said we can do it, and as some of your listeners know who have been on the web, Amazing Randi can't seem to respond to Psi Tech. What we think is happening is all the the CSICOP pledges who pledged $10,000 to $20,000 to support that.
+We picked up the gauntlet and let him know, and all the people in CSICOP know. But all their investors seem to have pulled out when they found out. Psi Tech said we can do it, and as some of your listeners know who have been on the web, Amazing Randi can't seem to respond to Psi Tech. What we think is happening is all the CSICOP pledges who pledged $10,000 to $20,000 to support that.
 
 [02:25:06] Art Bell:  
 Right.

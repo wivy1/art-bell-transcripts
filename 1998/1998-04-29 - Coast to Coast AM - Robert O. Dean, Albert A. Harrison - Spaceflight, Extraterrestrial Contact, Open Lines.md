@@ -71,7 +71,7 @@ Hey, I'm really glad to hear that.
 It was something else, you know.
 
 [00:13:34] Art Bell:  
-And between that, between that and ABC doing a story on head transplants.
+And between that and ABC doing a story on head transplants.
 
 [00:13:38] Caller 1 (Ken):  
 Yeah.
@@ -962,7 +962,7 @@ With the original sightings, I'm not sure that I recall the Roswell crash, but I
 Oh yes.
 
 [01:47:54] Albert A. Harrison:  
-And actually, I will say I had a conviction at the time that something might happen fairly soon. You know, 50 years has gone by and I'm still waiting. But yes, that that was a remarkable event of my childhood.
+And actually, I will say I had a conviction at the time that something might happen fairly soon. You know, 50 years has gone by and I'm still waiting. But yes, that was a remarkable event of my childhood.
 
 [01:48:07] Art Bell:  
 Well, we still argue about what occurred at Roswell, and of course, the Air Force, you will recall, I think about a year ago, held a news conference and tried to explain away what occurred at Roswell. And I thought did a terrible, terrible job of it. Do you think it possible that something indeed did occur at Roswell, and we still don't know the truth?
@@ -1118,7 +1118,7 @@ This is Hans in Seattle, Washington.
 All right.
 
 [01:57:37] Caller 10 (Hans):  
-And I've been listening to your program. I try and catch it as often as I can. Unfortunately, it doesn't happen as often as I'd like. But the professor, as I've been listening, sounds and I believe he said so as very much an optimist. And I would hope that he's correct, personally, because I'd hate to have to face down the barrel of a laser rifle at some point in time in the future. But I think, personally, to believe that everything is goodness and light out there is to set us up for disaster. Naive. Yes. Yeah. You know, you also said that that the world as you know society is as it is now is you know getting towards a better an enlightened place. You know, not as many wars and so on and so forth. And I'm looking around and I you know I watch the news and I see the deforestation of the rainforest. I see Bosnia. I see all this. You know.
+And I've been listening to your program. I try and catch it as often as I can. Unfortunately, it doesn't happen as often as I'd like. But the professor, as I've been listening, sounds and I believe he said so as very much an optimist. And I would hope that he's correct, personally, because I'd hate to have to face down the barrel of a laser rifle at some point in time in the future. But I think, personally, to believe that everything is goodness and light out there is to set us up for disaster. Naive. Yes. Yeah. You know, you also said that the world as you know society is as it is now is you know getting towards a better an enlightened place. You know, not as many wars and so on and so forth. And I'm looking around and I you know I watch the news and I see the deforestation of the rainforest. I see Bosnia. I see all this. You know.
 
 [01:58:36] Art Bell:  
 Well, we haven't even. You know what? You're right. I mean, we haven't really touched on the environmental business, but I would like to do that. Professor, how are you fixed for time?
@@ -1496,7 +1496,7 @@ It's possible. Of course, it's possible. But again, the point that I try to make
 Oh, you bet, and they're great people. But you know what? If contact were made, the first people to be consulted, I'm sure, would be the generals, the guys with the stars on their shoulders, and I wonder psychologically what we would expect from them.
 
 [02:29:23] Albert A. Harrison:  
-I think they're trained for the purpose of defense. And that security and military means are going to be two of the things that come come right to mind. And security should be, but maybe there's hopefully there's ways to communicate, negotiate, maybe that the it can be orchestrated in such a way that there doesn't have to be some kind of an explosion.
+I think they're trained for the purpose of defense. And that security and military means are going to be two of the things that come right to mind. And security should be, but maybe there's hopefully there's ways to communicate, negotiate, maybe that the it can be orchestrated in such a way that there doesn't have to be some kind of an explosion.
 
 [02:29:51] Art Bell:  
 All right, east of the Rockies, you are on the air with Professor Harrison and Art Bell. Hello.
@@ -1658,7 +1658,7 @@ And one of the main assumptions of the SETI community is that civilizations in t
 I agree with that scenario, Professor.
 
 [02:38:48] Albert A. Harrison:  
-Yeah, I agree with it too. And one of the phrases I think I use in the book is that we're not necessarily going to be the leaders in the dance, and that that there may be civilizations out there that are very well experienced at finding new civilizations and inducting them into the galactic club. And caller, Bob, I really appreciate your comments. They're very, very meaningful to me.
+Yeah, I agree with it too. And one of the phrases I think I use in the book is that we're not necessarily going to be the leaders in the dance, and that there may be civilizations out there that are very well experienced at finding new civilizations and inducting them into the galactic club. And caller, Bob, I really appreciate your comments. They're very, very meaningful to me.
 
 [02:39:14] Art Bell:  
 Well, he seemed to very much enjoy your book, and again, the book is After Contact: The Human Response to Extraterrestrial Life. Is it a big book, Doctor?
@@ -1937,7 +1937,7 @@ Okay. This, I mean, this is the first time I've really got to listen to your sho
 Ah, very sick, sir. Very. Yeah.
 
 [02:55:50] Caller 21:  
-Yeah. Okay. Yeah. I. I'm glad he's all right. We've. I've been praying for him and everything, and I heard him on your show one time, and that was last time I heard your show, and then tonight I was listening to it.
+Yeah. Okay. Yeah. I'm glad he's all right. We've. I've been praying for him and everything, and I heard him on your show one time, and that was last time I heard your show, and then tonight I was listening to it.
 
 [02:56:05] Art Bell:  
 Well, I'll tell you what. Give me a good big toot on the horn there.

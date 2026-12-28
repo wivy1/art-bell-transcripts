@@ -3220,7 +3220,7 @@ So you induce in them,
 You bet,
 
 [02:31:29] Art Bell:  
-A feeling that that you are really, really going fast, and they need to get out of your
+A feeling that you are really, really going fast, and they need to get out of your
 
 [02:31:33] Caller 26:  
 Way. Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late '70s and early '80s, there was eight shootings on the four hundred five.

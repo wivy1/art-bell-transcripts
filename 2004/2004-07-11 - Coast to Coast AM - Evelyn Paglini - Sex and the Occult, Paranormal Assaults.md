@@ -111,7 +111,7 @@ Hey, you know, talk about this election canceling. I just flashed on me a conspi
 Oh, of course. How could you not? Well, you know, they're going to. I'm telling you, this story is going to get blown wide open on every talk show from coast to coast all week long until you think you can't stand hearing about it anymore. It's going to be a big subject.
 
 [00:26:48] Caller 2 (Blair):  
-Well, in back in 2003, I recorded 20 seconds of Representative Jim McDermott from Washington, and he says that private military contractors get a free ride from Congress if the funding agreed upon by the lawmakers get this is under fifty million bucks. Thereby, he says, for forty nine million or less, there is no congressional oversight provided. Now, the Senate debated about this about three or four weeks ago about military private contractors in Iraq. Warner of Virginia was pro, and Leahy from Vermont was against, and that was on C-SPAN also. And so, all of a sudden, when you mentioned this, all of a sudden my brain went conspiracy, conspiracy, conspiracy.
+Well, in back in 2003, I recorded 20 seconds of Representative Jim McDermott from Washington, and he says that private military contractors get a free ride from Congress if the funding agreed upon by the lawmakers get this is under 50 million bucks. Thereby, he says, for 49 million or less, there is no congressional oversight provided. Now, the Senate debated about this about three or four weeks ago about military private contractors in Iraq. Warner of Virginia was pro, and Leahy from Vermont was against, and that was on C-SPAN also. And so, all of a sudden, when you mentioned this, all of a sudden my brain went conspiracy, conspiracy, conspiracy.
 
 [00:27:31] Art Bell:  
 Yeah, and that's what you're going to hear all week long, conspiracy, and it's just going to set them off, and maybe with some cause. I mean, doesn't it send a little bit of a chill down your spine to hear him even talking about that?
@@ -141,7 +141,7 @@ This is Stephen. Listen to you on WDAK in Columbus, Georgia.
 Yes, sir.
 
 [00:29:01] Caller 3 (Stephen):  
-I've got a cream Persian sitting on my desk, getting involved with my paperwork. I've got a little small, seven and a half week Chihuahua and a 90-pound Chow on the other side.
+I've got a cream Persian sitting on my desk, getting involved with my paperwork. I've got a little small, 7.5-week Chihuahua and a 90-pound Chow on the other side.
 
 [00:29:12] Art Bell:  
 Oh, gee.
@@ -159,7 +159,7 @@ Your weather great?
 It was perfect, and we did the choreography from the radio station. Everybody had speakers blaring, and we had one of the biggest celebrations on the West Coast. I mean, it's bigger than what they do in Las Vegas. People don't understand this little growing town of Pahrump. We're now, I think, according to New York Times, second fastest growing town in the U.S. Believe it or not, can you believe that? And we had this incredible fireworks display. It was awesome.
 
 [00:29:46] Caller 3 (Stephen):  
-Well, the gods above us, they granted us after twenty three straight days of rain here in the southeast, granted us two lovely days, the third and the fourth, and we got off about seventy displays.
+Well, the gods above us, they granted us after 23 straight days of rain here in the southeast, granted us two lovely days, the third and the fourth, and we got off about seventy displays.
 
 [00:29:59] Art Bell:  
 Well, without- Can you- listen, while we're on the subject of weather, loosely? Can you believe they're having tornadoes up in B.C.?
@@ -495,7 +495,7 @@ And we just got a call here. What the heck was it? A couple days ago, they got a
 That's right.
 
 [00:40:50] Caller 10 (Dave):  
-And it's incredible because it's where we were living was four and a half hours northwest of Edmonton.
+And it's incredible because it's where we were living was 4.5 hours northwest of Edmonton.
 
 [00:40:57] Art Bell:  
 Look, sir, it's the Midwest weather pattern moving north. Right. That's what's happening.

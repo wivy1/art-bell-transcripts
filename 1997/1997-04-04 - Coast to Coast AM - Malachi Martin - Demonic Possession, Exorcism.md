@@ -314,7 +314,7 @@ In modern America, that's probably right, unfortunately.
 That's right. So I mean, there's nothing personal about it, really, except there's the odd personal crime of assassination, crime passionnel. But there's hate there. But this, this is a peculiar thing. There's this, this demonic force, and you know it hates you and wants you dead, dead, dead, then and there.
 
 [00:31:12] Art Bell:  
-Is it your? What is it that it hates of you? Is it your, your faith in God? Is it your relative purity? What does this demon? What does the devil hate?
+Is it your? What is it that it hates of you? Is it your faith in God? Is it your relative purity? What does this demon? What does the devil hate?
 
 [00:31:28] Malachi Martin:  
 He hates the fact that you represent the power of Christ, because you're only operating on that with that strength. I have known people, unfortunately, psychiatrists, very learned men, intelligent men, rich men, mainly again men, not women. Women are far more cautious and far more primal in their instincts. But I've known men who have dared challenge the demon on their own strength, and they've always come off worst second best, because the demon knows when a priest is empowered to command it. And actually, Art, what happens in an exorcism is a series of commands. You never discuss anything with a demon.
@@ -1388,7 +1388,7 @@ People killing people, suicides, children tossing children out of windows, and a
 Every time that happens, I get a fax from a fellow named Mark, who declares himself to be an atheist, and he will inevitably say, "If God is so great and so powerful. Why in the world would He allow Hitler, for example, to murder over six million innocent people? And you just answered that question, didn't you?
 
 [02:06:54] Malachi Martin:  
-Yes, I did. And the point is, it's God's choice. I wouldn't have chosen it. Chosen it? I would not. But this is God's choice, and He is supreme. You know, there's a one scene in the death of Christ and the life and death of Christ when He was on His way to be crucified, and crucifixion was a nasty thing. But He met some women from Jerusalem along the way. They were crying because they knew He had cured their children and consoled them and spoken the words of wisdom. And He said, "Listen, don't cry for me. I'm the greenwood. You're the dry. And if they do this to me, what are they going to do to you? I mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the the whole Shoah, the the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
+Yes, I did. And the point is, it's God's choice. I wouldn't have chosen it. Chosen it? I would not. But this is God's choice, and He is supreme. You know, there's a one scene in the death of Christ and the life and death of Christ when He was on His way to be crucified, and crucifixion was a nasty thing. But He met some women from Jerusalem along the way. They were crying because they knew He had cured their children and consoled them and spoken the words of wisdom. And He said, "Listen, don't cry for me. I'm the greenwood. You're the dry. And if they do this to me, what are they going to do to you? I mean, it's a frightening thing for the gentle Christ to say that, and it's the truth. There are things that happen. We deplore them. I deplore the whole Shoah, the Holocaust. I deplore there's a little boy, Dayton Bennett, who was just beaten and starved by his mother progressively until finally she went to the hospital with a dead body. Now she's up and she's being hauled in, accused allegedly of murder, and it does seem to be that. Why did God allow that? And you know what a priest like me has to do in a case like that? What I say to Christ, please unite Dayton's, and I did. Dayton's sufferings with your sufferings to save souls.
 
 [02:08:19] Art Bell:  
 All right, Father, hold it right there. I want to remind everybody out there to get a copy of this program. You can call 1-800-917-4278. That's 1-800-917-4278. It will be a five-hour program. I'm Art Bell. This is CBC.
@@ -2342,7 +2342,7 @@ Because first of all, he is now a prisoner of God. Secondly, he only knows what 
 So, so then Lucifer is a tool of God.
 
 [02:55:50] Malachi Martin:  
-Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, "How goes it?" And he says, "Fine." And Satan says, "Well, you know, test yourself on Job. Oh, he serves you well because he's got bees and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be." And God says, "Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the that's the way God uses him. Does God use him as a tool? Yes, he does. He does. He does, because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
+Yep. Listen, when you have a moment, Art, open the Book of Job, the first page, first chapter. God is talking with his children, and Lucifer, Satan, as it's called there, passes by, and God says, "How goes it?" And he says, "Fine." And Satan says, "Well, you know, test yourself on Job. Oh, he serves you well because he's got bees and cattle and pigs and farms and children and he's prosperous. But you let me just touch him, and I'll show you how faithless he will be." And God says, "Okay, he's yours if you can take him." And it's a. By the way, most people don't know it. The Book of Job is a play. It was written as a play in South Semitic language, and it's and the Job's name, Job, the name itself means God loves him, Yahab, as they say in the South Semitic. Now, but that's the way God uses him. Does God use him as a tool? Yes, he does. He does. He does, because that's God's peculiar world. He wanted a world in which he could exercise mercy, and which he would be loved for himself, freely, by people who weren't robots and weren't slaves.
 
 [02:57:16] Art Bell:  
 All right, here's something I want to ask you. I've always wanted to ask a priest this, and-
@@ -2894,7 +2894,7 @@ Well, I was told that Lucifer can appear as an angel of light.
 That's right.
 
 [03:12:46] Caller 13 (Shane):  
-And I'm just wondering what your what your thoughts on the life of Knock and the-
+And I'm just wondering what your thoughts on the life of Knock and the-
 
 [03:12:50] Malachi Martin:  
 Oh, I firmly believe in the 1879 revelation of Knock. I firmly believe in it.
@@ -3242,7 +3242,7 @@ See,
 They were the biggest animals they knew: rhinoceros and elephants.
 
 [03:22:20] Caller 16:  
-The other thing I would I'd like to point out is I get a kick how scientists tend to downplay biblical biblical things in the the Bible, and then and then later come to be found to be true, like the Noah's Ark, and like they found the parting of the Red Sea to be actually a probable event.
+The other thing I would I'd like to point out is I get a kick how scientists tend to downplay biblical biblical things in the Bible, and then and then later come to be found to be true, like the Noah's Ark, and like they found the parting of the Red Sea to be actually a probable event.
 
 [03:22:43] Art Bell:  
 All right, I've got one to ask you about, Father. About sort of in that same spirit, and it is the following: We have now cloned a sheep.

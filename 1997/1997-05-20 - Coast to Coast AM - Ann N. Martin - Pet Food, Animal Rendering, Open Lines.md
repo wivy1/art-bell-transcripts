@@ -1015,7 +1015,7 @@ Oh, yeah. But see, that wasn't our choice, though.
 I know. No, nobody's blaming you, sir.
 
 [01:00:14] Caller 4:  
-No, that wasn't the renderers. We were just trying to discourage that process because the pet food companies got wind of it after a while. They they they wouldn't accept our product, so we had to discontinue taking the dogs and the cats.
+No, that wasn't the renderers. We were just trying to discourage that process because the pet food companies got wind of it after a while. They wouldn't accept our product, so we had to discontinue taking the dogs and the cats.
 
 [01:00:33] Art Bell:  
 All right. I appreciate the call, and Ann. Hold on for a moment. We'll do another half hour of calls. Did any of you know this was going on? Apparently, those like this gentleman who have worked in such plants, no. I sure didn't. I won't sleep as well. I wonder what we can do about it. And again, I ask, if anybody out there in the press with the proper body parts would contact Ann Martin. It sounds to me like you'd have quite a story.

@@ -396,7 +396,7 @@ Well, I agree, I agree, but I think that one of the things we have to remember i
 All right. Well, what- Right. But what about what about all of the years of reports of abductions? You know, if those are true, Kevin, that would seem to suggest that we are aware of what's going on, or maybe we've made a deal with the aliens or whatever it is, and they'd be very unlikely to reveal something like that.
 
 [00:36:02] Kevin Randle:  
-Oh, absolutely correct, and that may be part of our problem, or they haven't figured out the codes, if you will, of of the of the spacecraft. They don't know how to make it work yet. They don't know how to create the metal.
+Oh, absolutely correct, and that may be part of our problem, or they haven't figured out the codes, if you will, of the spacecraft. They don't know how to make it work yet. They don't know how to create the metal.
 
 If we- we, we have descriptions of metal at the debris field at Roswell that when you picked it up and you folded up into a ball, it would unfold itself without a sign sign of a crease. What does that do to the body shop? The next time you have a fender-bender in the car, you back up and the fender repairs itself. So there are all kinds of questions that that need to be addressed about what would be the ramifications after we learn the truth.
 
@@ -1941,7 +1941,7 @@ Tell me something. How much would it cost a family of four or six to go to a pro
 Yeah, well, it probably cost about. Well, I went to the Mariners game. It cost me $10 to go to the game to sit in the stand to see Griffey, and it was well worth the money to spend $10.
 
 [02:16:23] Art Bell:  
-So we're talking about individual. We're talking about we're talking about $60, at least $60 for a family.
+So we're talking about individual. We're talking about $60, at least $60 for a family.
 
 [02:16:29] Caller 26 (Richard):  
 Right, that's for the tickets.
@@ -2430,7 +2430,7 @@ Glad you're amused. So they'll be all right.
 They'll be allowed to persist, but I would say this much, and you'll probably say, well, this is horrible. This strikes at the very the very bedrock, the very foundation of our country. I say this, Art. Has our society truly become edified in the last 40 years through freedom of speech? Are we really that much better off than we were, say, for example?
 
 [02:37:06] Art Bell:  
-What about what about arresting what about arresting Rush?
+What about arresting Rush?
 
 [02:37:10] Caller 33 (Monarchist):  
 I think actually I would like to make Rush my sort of party sycophant. He could be the court jester in my court. He's got a flair for language—

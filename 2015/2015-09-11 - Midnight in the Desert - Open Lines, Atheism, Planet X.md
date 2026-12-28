@@ -1843,7 +1843,7 @@ Um.
 Yeah. Yeah, definitely.
 
 [01:25:22] Art Bell:  
-So you're ten, like ten thousand feet up above Mexico City.
+So you're ten, like 10,000 feet up above Mexico City.
 
 [01:25:26] Caller 22 (Stephen):  
 I'm sorry.

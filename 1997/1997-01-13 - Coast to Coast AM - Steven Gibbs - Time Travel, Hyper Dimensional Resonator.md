@@ -1446,7 +1446,7 @@ Yeah. Oh, I understand. Well, you know, if you've only got three in stock now- a
 The senior Democrat on the House Ethics Committee has turned over a tape of a controversial phone call made by House Speaker Newt Gingrich. A Florida couple says they made the tape and passed it on to Representative Jim McDermott. He's declined to comment on the matter, but Republicans aren't being so bashful.
 
 [01:13:19] Bill Paxon (recording):  
-This is a crime. Forty million Americans rely on the cellular phone every day for business or personal affairs. We just can't have citizens or members of our government abusing that process.
+This is a crime. 40 million Americans rely on the cellular phone every day for business or personal affairs. We just can't have citizens or members of our government abusing that process.
 
 [01:13:30] Unknown Speaker 3:  
 That's New York Republican Bill Paxon. Others are calling for McDermott's resignation.

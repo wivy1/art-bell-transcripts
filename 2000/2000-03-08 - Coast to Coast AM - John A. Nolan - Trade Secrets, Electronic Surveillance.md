@@ -1234,7 +1234,7 @@ And
 In the private sector, you operate outside as well. Oh,
 
 [01:13:24] John A. Nolan:  
-Absolutely. Today, we undertook two new projects in Eastern Europe. One in the Czech Republic and one in in the in the Slovak Republic, not unusual. And who are we using? We're using people who are former intelligence adversaries. Okay.
+Absolutely. Today, we undertook two new projects in Eastern Europe. One in the Czech Republic and one in the Slovak Republic, not unusual. And who are we using? We're using people who are former intelligence adversaries. Okay.
 
 [01:13:43] Art Bell:  
 Really?
@@ -1909,7 +1909,7 @@ And now, frankly, I haven't looked at them.
 You haven't looked?
 
 [01:47:29] John A. Nolan:  
-No, I'm sorry. I really haven't. I guess I guess that's a failure on my part.
+No, I'm sorry. I really haven't. I guess that's a failure on my part.
 
 [01:47:36] Art Bell:  
 Well, I'm going to look for you.

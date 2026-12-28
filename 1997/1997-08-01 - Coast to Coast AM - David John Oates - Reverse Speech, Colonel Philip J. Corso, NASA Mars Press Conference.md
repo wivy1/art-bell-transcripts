@@ -2454,7 +2454,7 @@ Good. Let's go and do it then.
 And if I can, I'll hunt you down.
 
 [02:41:52] David John Oates:  
-Oh boy, I better, you better get that investor's house now. Okay. Here's a, here's a fascinating reversal. It's not from a politician or anything. It just shows some of the just some of the interesting aspects of reverse speech. And the reversal is actually on me, and I'm with a client, and she's just telling me a couple of things about herself. And you'll hear me say two things. I say, oh really? And then I say, doing what?
+Oh boy, I better, you better get that investor's house now. Okay. Here's a fascinating reversal. It's not from a politician or anything. It just shows some of the just some of the interesting aspects of reverse speech. And the reversal is actually on me, and I'm with a client, and she's just telling me a couple of things about herself. And you'll hear me say two things. I say, oh really? And then I say, doing what?
 
 [02:42:24] Unknown Speaker 5 (recording):  
 Don't laugh, but when you said that word, reminds me of my first business.

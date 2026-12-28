@@ -18,7 +18,7 @@ As always, thank you, Art. It's delightful to be here. I'm looking forward to th
 And well, we've got a, you know, we've got a video, Peter, and that is above and beyond. I mean, how many people that ever see UFOs manage to get out a video camera, focus and go to it and get us something we can look at? Now, it's not a saucer with people waving at us, but it's pretty good stuff, folks. That's how I'd classify it, Peter. Wouldn't you?
 
 [00:05:04] Peter Davenport:  
-Yeah. In fact, in my opinion, Art, this video that's on your website is some of the best video I've seen probably in the nine and a half years since I first started as director here at the UFO Center. I didn't at first. I didn't really take note of the case. I got a call from Kim Shaffer back in Bristol, Tennessee. He said he had this. He sent a written report. And I we hear a lot of stories about people who have photographs of UFOs.
+Yeah. In fact, in my opinion, Art, this video that's on your website is some of the best video I've seen probably in the 9.5 years since I first started as director here at the UFO Center. I didn't at first. I didn't really take note of the case. I got a call from Kim Shaffer back in Bristol, Tennessee. He said he had this. He sent a written report. And I we hear a lot of stories about people who have photographs of UFOs.
 
 [00:05:36] Art Bell:  
 Sure.

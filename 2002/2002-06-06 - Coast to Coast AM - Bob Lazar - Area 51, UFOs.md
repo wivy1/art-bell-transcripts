@@ -2231,7 +2231,7 @@ Were you threatened outright?
 Oh, very much so. Yeah, and so was my wife's life. So I became very concerned about that.
 
 [01:58:29] Art Bell:  
-Do you- Do you actually care to tell us what they said to you? I mean, did they say, you know, you'll end up a lump in the desert like so many others, or you know,
+Do you actually care to tell us what they said to you? I mean, did they say, you know, you'll end up a lump in the desert like so many others, or you know,
 
 [01:58:37] Bob Lazar:  
 You know, there was a lot of fear present at the time, and I just I don't remember verbatim, you know, what tagline they used, but it did get my attention.
@@ -2486,7 +2486,7 @@ Not on the craft that I worked on at all. And you know, everybody's wanted to kn
 Sure.
 
 [02:15:19] Bob Lazar:  
-And you know, that's information I wasn't privy to. I would love to know too. Was this, you know, you hear so many stories in UFO lore about an alleged exchange of technology? You know, did this actually occur? And I've heard people say, well, you know, we know there are crash retrievals. We have inside information, and you can't tell me that somebody came from 30 light years in nine different advanced craft, and they all crashed. It just-it's not possible. So, you know, I could-I could certainly see the Roswell crash occurring, but I just don't believe that flying saucers come here from us a tremendous distance, and they just miscalculate the weather conditions, and they wind up crashing all over the place.
+And you know, that's information I wasn't privy to. I would love to know too. Was this, you know, you hear so many stories in UFO lore about an alleged exchange of technology? You know, did this actually occur? And I've heard people say, well, you know, we know there are crash retrievals. We have inside information, and you can't tell me that somebody came from 30 light years in nine different advanced craft, and they all crashed. It just-it's not possible. So, you know, I could certainly see the Roswell crash occurring, but I just don't believe that flying saucers come here from us a tremendous distance, and they just miscalculate the weather conditions, and they wind up crashing all over the place.
 
 [02:16:03] Art Bell:  
 Yeah, I agree. It doesn't make any sense. I hear you. What about? Did you ever learn anything of the material that the craft were made of? In other words, could you take a blowtorch and cut? Could you? Could you damage, dent, or otherwise bend, spindle, or mutilate the material the craft was made of at all?

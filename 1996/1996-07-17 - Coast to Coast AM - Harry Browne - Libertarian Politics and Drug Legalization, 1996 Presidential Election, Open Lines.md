@@ -1506,7 +1506,7 @@ Yes, we can talk about anything you want.
 The I've been a libertarian since college, 1957, and but I have the trouble as I get older. I'm 60 years old now. I'm having trouble with the naivete about it. In other words, is that is that we're talking about corporate America, which I love dearly, but we could do better. And the point is, though, is that the people that run corporate America are not steeped in objectivism and libertarianism, and so consequently, if they were allowed to do whatever they wanted to do, it wouldn't work. And I mean, it's too idealistic. We're too naive.
 
 [03:06:59] Art Bell:  
-I actually disagree with that, and I think Harry's answer to the man who challenged him, as you appear to be now, was was was faultless. I really do agree with that. I'm in favor of setting the private sector loose. I don't think corporations would suddenly reduce the masses to slave labor.
+I actually disagree with that, and I think Harry's answer to the man who challenged him, as you appear to be now, was faultless. I really do agree with that. I'm in favor of setting the private sector loose. I don't think corporations would suddenly reduce the masses to slave labor.
 
 [03:07:18] Caller 18:  
 No, no, I don't think they'll do that. I don't think they'll do that. But when you look at the excesses that they've done,
@@ -1773,7 +1773,7 @@ Right.
 Mm.
 
 [03:20:23] Caller 20:  
-Now $3,500 for six months of you know major surgery and six months of outpatient care, and then seven X-rays, an IV, no dope, no drugs, nothing like that, and it's going to cost me $5,000. You know, I mean, go figure. I mean, these hospitals jack up these prices. I hate I didn't get a chance to ask Mister Browne this, but what is? I mean, he wants to do something about illegals and aliens and stuff, but why doesn't he do something about these hospitals' price gouge? You know, that's that's a that's a bigger, more important question.
+Now $3,500 for six months of you know major surgery and six months of outpatient care, and then seven X-rays, an IV, no dope, no drugs, nothing like that, and it's going to cost me $5,000. You know, I mean, go figure. I mean, these hospitals jack up these prices. I hate I didn't get a chance to ask Mister Browne this, but what is? I mean, he wants to do something about illegals and aliens and stuff, but why doesn't he do something about these hospitals' price gouge? You know, that's a bigger, more important question.
 
 [03:20:55] Art Bell:  
 Well, his answer. All right. Well, all right, sir. His answer would be, if you get government out of the business of medical care and providing medical care, that the process of competition would lower the price, and he might be right. When it comes down to basic ideology, I really agree a lot more with Harry Browne than I do with anybody else that's running. Period. The only question that I have in my mind about Harry Browne is with regard to whether what he wants to do can still be done, 40 years ago in America, yes. Today, problematic. I'm not sure. That doesn't change the fact that I agree with a very great deal of what he had to say. Wildcard line, you're on the air. Hi.

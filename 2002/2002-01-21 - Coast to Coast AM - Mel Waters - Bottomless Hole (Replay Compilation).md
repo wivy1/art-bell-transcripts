@@ -1340,7 +1340,7 @@ Well, I remember when I was a kid, I used to like to throw, you know, throw stuf
 Never, never heard anything hit. I mean, if you hit the side, of course, but if you just drop it straight down,
 
 [00:38:54] Art Bell:  
-Straight down, yeah, nine and a half feet, go straight. Nine and a half feet is certainly large enough so that if you got in the center and dropped it straight down, it would go straight down, right?
+Straight down, yeah, 9.5 feet, go straight. 9.5 feet is certainly large enough so that if you got in the center and dropped it straight down, it would go straight down, right?
 
 [00:39:02] Mel Waters:  
 Yeah, you can just you know lean right over there and get it going straight down, you know. And as far as anything I can see, you know, visually, you know, with a you know halogens and flashlights,
@@ -2509,10 +2509,10 @@ All right,
 Gentlemen. How wide is that hole?
 
 [01:34:42] Mel Waters:  
-It's nine and three quarters feet.
+It's 9.75 feet.
 
 [01:34:47] Caller 20:  
-Nine and three quarters feet.
+9.75 feet.
 
 [01:34:48] Art Bell:  
 9 feet 9 inches in diameter. 9 feet 9 inches in diameter, he said.
@@ -3132,7 +3132,7 @@ Oh yeah, cows. I used to love. One of my favorite things to chuck in there was l
 If you and it was big enough so you could drop it. In other words, the hole. I take it for as far as one could see or hear, went straight down. It must have.
 
 [02:03:20] Mel Waters:  
-I would if I would hold something over like towards the center of the hole. I couldn't go all the way to the center because you know going by 9 feet across, that's more than four and a half feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
+I would if I would hold something over like towards the center of the hole. I couldn't go all the way to the center because you know going by 9 feet across, that's more than 4.5 feet across. But sure, if I held something out like the size of a picture tube, you know, 19-inch picture tube from an old TV set and drop that in there, I would never hear it hit anything. It would just fall
 
 [02:03:43] Art Bell:  
 And fall and fall and fall,

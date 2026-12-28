@@ -1971,7 +1971,7 @@ The Republicans didn't even draw a simple majority on the impeachment articles, 
 They were headed here, there, and everywhere, but in the end, they were going nowhere.
 
 [02:53:16] Unknown Speaker 8 (recording):  
-Going down to, to let Grandma see the, the baby. And it just... We bend backwards and everything to get in here for bad experience.
+Going down to let Grandma see the baby. And it just... We bend backwards and everything to get in here for bad experience.
 
 [02:53:26] Gil Fox:  
 That woman and hundreds of other people have been stranded around the country as American Airlines canceled thousands of flights over the past week or so. In Miami, they nearly had a riot when American canceled flights, and cruise lines in Florida say they had trouble with passengers not arriving or not having flights home. The pilots are in the midst of a pay dispute with American. You're listening to ABC News.

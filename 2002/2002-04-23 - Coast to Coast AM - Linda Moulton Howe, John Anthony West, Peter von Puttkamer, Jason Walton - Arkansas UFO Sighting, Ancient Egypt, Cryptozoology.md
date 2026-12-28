@@ -660,7 +660,7 @@ Yeah.
 Because there are other things going on in Egypt and the. Oh,
 
 [00:48:26] John Anthony West:  
-Nabta, yeah, but that's no secret. It's just-it's just hell to get to. It's way out by Abu Simbel and all the way out in the desert, so you know, it's not-it's not as though you can take a tourist bus out there.
+Nabta, yeah, but that's no secret. It's just hell to get to. It's way out by Abu Simbel and all the way out in the desert, so you know, it's not as though you can take a tourist bus out there.
 
 [00:48:38] Art Bell:  
 Ah, indeed.

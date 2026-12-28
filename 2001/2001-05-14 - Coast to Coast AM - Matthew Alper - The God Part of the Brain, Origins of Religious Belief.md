@@ -15,7 +15,7 @@ So, we've got this story from the Boston Globe, and we've got the cover of Newsw
 Thank you, Art.
 
 [00:07:18] Art Bell:  
-It's been a while. Back? Yeah, it's been a while. You're in. You're in New York somewhere, aren't you?
+It's been a while. Back? Yeah, it's been a while. You're in New York somewhere, aren't you?
 
 [00:07:22] Matthew Alper:  
 Uh-huh. Brooklyn.

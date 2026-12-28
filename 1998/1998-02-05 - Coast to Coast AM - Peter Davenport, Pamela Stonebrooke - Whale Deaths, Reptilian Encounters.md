@@ -458,7 +458,7 @@ It is, but you know, the thing is, Art, and since I had this experience and went
 I do. I mean, I that call after call of people. I mean,
 
 [00:53:17] Pamela Stonebrooke:  
-You wouldn't have believed the mail that I got, and plus the fact that that when I started researching, I realized there are a lot of other abductees who quietly mentioned this in a part of their book. Or you have to understand that sex is so repressed in our society, so you put sex in any context, it's taboo. Minus the fact that it's with an interdimensional being
+You wouldn't have believed the mail that I got, and plus the fact that when I started researching, I realized there are a lot of other abductees who quietly mentioned this in a part of their book. Or you have to understand that sex is so repressed in our society, so you put sex in any context, it's taboo. Minus the fact that it's with an interdimensional being
 
 [00:53:43] Art Bell:  
 Reptilian,
@@ -473,7 +473,7 @@ But here's the thing: sex is an integral part of the whole abduction phenomenon.
 Exactly.
 
 [00:53:55] Art Bell:  
-But let's face it, facts, folks. The facts are that that an awful lot of the abduction syndrome describes intense interest in human reproduction.
+But let's face it, facts, folks. The facts are that an awful lot of the abduction syndrome describes intense interest in human reproduction.
 
 [00:54:07] Pamela Stonebrooke:  
 Absolutely.
@@ -641,7 +641,7 @@ Well, I still get emails from that, and unfortunately, people don't have access 
 Oh well, I know they need to hear the story, and they're going to. But what I'm saying to everybody is, up on my website now is a picture of your reptilian friend.
 
 [01:02:38] Pamela Stonebrooke:  
-Right now, and I can tell you that it's not exact because I only described it for a quick 15 minutes to Kasara, but it is. It's very close. There are some differences, and I hope to have a better drawing in my, in my book. So just-
+Right now, and I can tell you that it's not exact because I only described it for a quick 15 minutes to Kasara, but it is. It's very close. There are some differences, and I hope to have a better drawing in my book. So just-
 
 [01:02:54] Art Bell:  
 Well, you're writing, you're writing a book.

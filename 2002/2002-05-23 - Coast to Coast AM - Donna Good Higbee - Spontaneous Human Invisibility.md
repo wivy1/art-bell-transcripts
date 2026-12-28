@@ -1307,7 +1307,7 @@ That's a whole reality, but there are those people out there who are really chan
 Mm.
 
 [02:01:12] Donna Good Higbee:  
-You know, making that a real attempt. And so I think if- if we can just get enough of those- hundredth monkey kind of thing-
+You know, making that a real attempt. And so I think if we can just get enough of those- hundredth monkey kind of thing-
 
 [02:01:19] Art Bell:  
 Yes.

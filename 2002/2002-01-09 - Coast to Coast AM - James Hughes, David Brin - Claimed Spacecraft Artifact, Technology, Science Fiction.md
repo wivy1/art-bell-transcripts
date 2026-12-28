@@ -173,7 +173,7 @@ Two days ago.
 Two days ago? Yeah. You just you went down to your safety deposit box and just said to yourself, you know, I haven't seen that piece of that UFO in a long time. I'm just going to take it out and take a look, or what?
 
 [00:13:20] James Hughes:  
-Well, no, we had a little meeting here. There was about six six people here who were interested in it, and we just haven't formed any formal group yet? But we wanted to see, and everybody we passed the piece around. Everybody looked at it and had an opinion. And as I say, my I have a theory that anti gravity gravity should have a layered structure. And when when I saw that this piece actually actually had a layered structure, I was amazed. Now the layered structure was suggested by someone on the telephone because of the ad. Somebody on the telephone called and said, "Have Have you considered a layered structure?" And I said, "My God!" I I thought, "my God, here I am, 44 years with this thing,
+Well, no, we had a little meeting here. There was about six six people here who were interested in it, and we just haven't formed any formal group yet? But we wanted to see, and everybody we passed the piece around. Everybody looked at it and had an opinion. And as I say, my I have a theory that anti gravity gravity should have a layered structure. And when I saw that this piece actually actually had a layered structure, I was amazed. Now the layered structure was suggested by someone on the telephone because of the ad. Somebody on the telephone called and said, "Have Have you considered a layered structure?" And I said, "My God!" I I thought, "my God, here I am, 44 years with this thing,
 
 [00:14:18] Art Bell:  
 Right?
@@ -274,7 +274,7 @@ Did you know? Did you know that?
 No, who is that?
 
 [00:20:35] Art Bell:  
-You mean who can do that? Labs can do it. They can actually determine if if these are things, if it's material that came from offworld. For example, that's how they know when they get a you know a Mars rock or something like that.
+You mean who can do that? Labs can do it. They can actually determine if these are things, if it's material that came from offworld. For example, that's how they know when they get a you know a Mars rock or something like that.
 
 [00:20:49] James Hughes:  
 Oh yeah, I know how NASA does that, but they but this was a levitating machine, so.
@@ -1213,7 +1213,7 @@ Twin,
 Identical twin. Now, an awful lot of the scenarios when I ask people to get specific, they say, "Well, all right, some rich guy may make a clone of himself. He's sixty years old. He has this twelve-year-old clone of himself in the basement, and he's he's cutting him open for spare parts that that will fit in perfectly without any rejection."
 
 [01:08:44] Art Bell:  
-Let's forget that horror scenario. Let's let's let's make it easy. Because we know
+Let's forget that horror scenario. Let's make it easy. Because we know
 
 [01:08:49] David Brin:  
 That that's already illegal.
@@ -2522,7 +2522,7 @@ And it's really just a great thing to be able to listen and keep your mind focus
 It's very kind. I agree with you. Driving all night is the only way to do it. Music will never cut it. You'll fall asleep eventually. Do you have a question for David?
 
 [02:34:21] Caller 6:  
-Ah well, I'm my my biggest question about aliens, I guess, would be if if they're so well known by our government, and our government knows, or is believed to know, so much about them. Why are they not more known to the general public?
+Ah well, I'm my my biggest question about aliens, I guess, would be if they're so well known by our government, and our government knows, or is believed to know, so much about them. Why are they not more known to the general public?
 
 [02:34:41] Art Bell:  
 All right. Well, actually, that's something we only sort of covered a little bit, or maybe didn't cover at all. And that is how much knowledge you think the government might have about aliens. I guess your answer would be none at all, because they aren't here, and they haven't made contact with us or them, meaning the government.

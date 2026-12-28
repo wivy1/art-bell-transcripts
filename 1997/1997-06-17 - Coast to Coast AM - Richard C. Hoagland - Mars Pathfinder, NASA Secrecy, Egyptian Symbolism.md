@@ -122,7 +122,7 @@ Happy birthday to you! Happy birthday to you! You know, I promised I would never
 Is is a tetrahed-
 
 [00:15:11] Richard C. Hoagland:  
-Of course, that's why there are 52 weeks in a year, and that's why there are fifty-two, octoons in the Mayan calendar, etc., and 52 playing cards in the deck, etc., etc.
+Of course, that's why there are 52 weeks in a year, and that's why there are 52, octoons in the Mayan calendar, etc., and 52 playing cards in the deck, etc., etc.
 
 [00:15:20] Art Bell:  
 So Bob Crane really was onto something.
@@ -949,7 +949,7 @@ Normal journeys to Mars take almost a year. This was an ultra fast mission. In f
 How did it do that?
 
 [01:15:54] Richard C. Hoagland:  
-Because it was going faster, and it's following a shorter arc. The Pathfinder spacecraft weighs less, you know, less mass than the Surveyor spacecraft. Surveyor spacecraft weighs about 2,000 pounds, and I think Pathfinder is down around six hundred or eight hundred, something like that.
+Because it was going faster, and it's following a shorter arc. The Pathfinder spacecraft weighs less, you know, less mass than the Surveyor spacecraft. Surveyor spacecraft weighs about 2,000 pounds, and I think Pathfinder is down around 600 or 800, something like that.
 
 [01:16:12] Art Bell:  
 Huh.
@@ -1095,7 +1095,7 @@ Art, Rich Carey here, 570 Wins WHNZ in Tampa Bay, Florida. My friend, I don't kn
 And we dig your gig. Happy birthday, Art, from Keith, your webmaster. May you have a million hits a day and no visits from the government.
 
 [01:28:46] Merle Haggard (recording):  
-Hold on a minute. This is Merle Haggard, the only one I know of that sings country music and listens to the Art Bell show. And I want to say happy birthday to you. I understand you're going to be fifty-two. That's a wonderful age. I wish I could be fifty-two again. But anyway, from everybody in my camp, we want to say happy birthday to Art Bell.
+Hold on a minute. This is Merle Haggard, the only one I know of that sings country music and listens to the Art Bell show. And I want to say happy birthday to you. I understand you're going to be 52. That's a wonderful age. I wish I could be 52 again. But anyway, from everybody in my camp, we want to say happy birthday to Art Bell.
 
 [01:29:09] Michael Harrison (recording):  
 Hey there, Art Bell. This is your friend Michael Harrison, editor of Talkers Magazine, the trade publication in talk radio, and also occasional weekend broadcaster on the Talk Radio Countdown Show heard across the nation. Taking this opportunity to wish you a very happy birthday, and certainly also to congratulate you on, according to our research, being the number four most listened to talk show host in America. And of course, you are getting kind of old, and if you're able to hang in there, maybe soon you'll be number three, two, and one. But you're definitely a testimony to how people can continue to live productive lives into their senior years. Nevertheless, I'm only kidding. Best wishes to you, continued success, and happy birthday, Art.

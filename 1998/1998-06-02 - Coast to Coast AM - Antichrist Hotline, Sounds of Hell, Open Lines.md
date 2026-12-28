@@ -2638,7 +2638,7 @@ You could not have light without darkness.
 Exactly. So you would be into the pain part and the darkness.
 
 [01:59:59] Caller 34 (Nick):  
-Well, not necessarily pain. It's just my plan versus his plan, and you see, in history of the past, when we part the veil and we go back beyond. Yes. We find that that there was one third of all the host of heaven that followed me. That's one third of all the souls who have ever been born into this world. That's a great number. Plus all the numbers who are just
+Well, not necessarily pain. It's just my plan versus his plan, and you see, in history of the past, when we part the veil and we go back beyond. Yes. We find that there was one third of all the host of heaven that followed me. That's one third of all the souls who have ever been born into this world. That's a great number. Plus all the numbers who are just
 
 [02:00:25] Art Bell:  
 About the number that elected our president. Actually, it really is.
@@ -2968,7 +2968,7 @@ Okay. Well, this is going to be untraditional. This might upset some people. Thi
 And?
 
 [02:12:00] Caller 35:  
-And I came up with, you know, I'm not sure if you're familiar with the actual verse in the Bible where that that quote is at, it happens to be in Revelation thirteen eighteen.
+And I came up with, you know, I'm not sure if you're familiar with the actual verse in the Bible where that quote is at, it happens to be in Revelation thirteen eighteen.
 
 [02:12:10] Art Bell:  
 Okay, what about it?
@@ -3124,7 +3124,7 @@ Good deal.
 All right.
 
 [02:14:37] Caller 36:  
-Eric Corley'd be interested. I got a couple other things for you. I live in Coupeville, where that that crop sort of rectangle appeared.
+Eric Corley'd be interested. I got a couple other things for you. I live in Coupeville, where that crop sort of rectangle appeared.
 
 [02:14:44] Art Bell:  
 Yes.
@@ -3580,7 +3580,7 @@ It's unbelievable.
 But true. Perhaps, perhaps, a sign of the times.
 
 [02:26:07] Caller 39:  
-And I don't have people. I don't have people. I don't have disciples. I don't have people walking around doing my, doing my deeds and doing all these other things. All I have is my father.
+And I don't have people. I don't have people. I don't have disciples. I don't have people walking around doing my deeds and doing all these other things. All I have is my father.
 
 [02:26:22] Art Bell:  
 So you're not. You're not. Well, you wouldn't be famous. You'd be infamous.
@@ -4048,7 +4048,7 @@ He's waiting to come into power, and the thing of it is, is his father was a sen
 Well, then, how do you account for his re-election?
 
 [02:38:17] Caller 41:  
-His re-election. By then, he had influenced the American people. We had bought the smoke and mirrors thing, you know, where he had, you know, fooled us. And so I, I, I'm glad I got through. I'm surprised I got through because I felt like, I really felt like I was being watched, and they were trying to prevent me at all costs from getting through and saying this on the air.
+His re-election. By then, he had influenced the American people. We had bought the smoke and mirrors thing, you know, where he had, you know, fooled us. And so I'm glad I got through. I'm surprised I got through because I felt like, I really felt like I was being watched, and they were trying to prevent me at all costs from getting through and saying this on the air.
 
 [02:38:41] Art Bell:  
 So what?

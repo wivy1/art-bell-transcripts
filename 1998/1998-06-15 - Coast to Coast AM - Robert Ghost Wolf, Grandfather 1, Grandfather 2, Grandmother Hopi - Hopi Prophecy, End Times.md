@@ -173,7 +173,7 @@ No.
 You're only concentrating on seismic events?
 
 [00:11:51] Robert North (recording):  
-No, no, no, we, we, we collect data from a network of radio-nuclide observatories as well. Once we have this information, then it will be published on our web page. We can't make any speculation to where this, where this might have come from.
+No, no, no, we, we, we collect data from a network of radio-nuclide observatories as well. Once we have this information, then it will be published on our web page. We can't make any speculation to where this might have come from.
 
 [00:12:12] Linda Moulton Howe (recording):  
 But, would you guys be doing investigation with people in Europe to TRY to come up with information to report?
@@ -449,7 +449,7 @@ You may.
 There's a lot of talk out now, and a lot of theories, and a lot of prophecies about these changes having dramatic effects on the configurations of the landmasses, that they will be tremendous cataclysmic changes. Does Grandfather, do the Hopi see this as happening in that manner? Will there be very dramatic earth changes that will cause the face of the earth as we know it to change dramatically?
 
 [00:53:03] Grandfather 2:  
-The Earth changes will take place in such a way that you know, the whole, this whole planet here will become a different type of planet, you know, because of the changes in itself. It happened before, like you know, we mentioned earlier that it did happen before that they went through these changes, and it was taught that that we weren't supposed to go back to the same routine that we had gone through in the past life, and it's you know, and that was the corruption that we were going through. This, what we're going through today, there's so much corruption out there, and these were the things that led us to these things, and even animals, insects, all of these things will all turn around on us, and you know they're going to just you know lead us to the same things again.
+The Earth changes will take place in such a way that you know, the whole, this whole planet here will become a different type of planet, you know, because of the changes in itself. It happened before, like you know, we mentioned earlier that it did happen before that they went through these changes, and it was taught that we weren't supposed to go back to the same routine that we had gone through in the past life, and it's you know, and that was the corruption that we were going through. This, what we're going through today, there's so much corruption out there, and these were the things that led us to these things, and even animals, insects, all of these things will all turn around on us, and you know they're going to just you know lead us to the same things again.
 
 [00:54:50] Robert Ghost Wolf:  
 So we're repeating history.
@@ -1232,7 +1232,7 @@ Yeah, well, I write a lot about that in my books. A lot about that kind of thing
 Well, then I'll have to pick that up. Thank you.
 
 [02:47:30] Art Bell:  
-All right, thank thank you very much, and take care. Wildcard line, you're on the air with Robert Ghost Wolf. Hello.
+All right, thank you very much, and take care. Wildcard line, you're on the air with Robert Ghost Wolf. Hello.
 
 [02:47:37] Caller 9:  
 Hello.

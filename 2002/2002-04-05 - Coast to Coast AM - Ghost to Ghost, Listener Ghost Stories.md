@@ -871,7 +871,7 @@ And that's what I'm thinking, but I'm like, no, that's not going because my mind
 And this is when your husband woke up.
 
 [01:20:50] Caller 6:  
-My husband woke up. He goes, "What's going on with you?" And I, and then it just-it just left.
+My husband woke up. He goes, "What's going on with you?" And I, and then it just left.
 
 [01:20:56] Art Bell:  
 And you just sort of flop back down.

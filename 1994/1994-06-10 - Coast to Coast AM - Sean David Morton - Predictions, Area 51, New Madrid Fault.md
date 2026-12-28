@@ -520,7 +520,7 @@ And at first, before I was writing the newsletter, I would write registered lett
 All right, I want to know a little bit about your background. You lived in a Tibetan monastery, and in fact, you lived in the Dalai Lama's compound, that's pretty wild stuff. How in the world did you get from that to where you are today?
 
 [00:52:35] Sean David Morton:  
-Well, it was it was a it was a very, very long journey, and it's just always been it's always been for me a constant seeking for what I felt was spiritual truth and spiritual reality. I was raised a good Irish Catholic. My parents then became Lutherans, and then from the time I was about 10 years old or so, I studied fundamentalist Christianity, basically taking apart the Bible in the original languages and actually going back to the church where I studied and completing a course to the satisfaction of the reverend there to actually get my degree in theology.
+Well, it was a very, very long journey, and it's just always been it's always been for me a constant seeking for what I felt was spiritual truth and spiritual reality. I was raised a good Irish Catholic. My parents then became Lutherans, and then from the time I was about 10 years old or so, I studied fundamentalist Christianity, basically taking apart the Bible in the original languages and actually going back to the church where I studied and completing a course to the satisfaction of the reverend there to actually get my degree in theology.
 
 [00:53:10] Sean David Morton:  
 And then I was in the business world for a long time, and I ran very popular nightclubs in Southern California, and I just I got really sick of it all. I just was finding that there was no that I wasn't getting the kind of spiritual fulfillment that I needed. That you know it was it was a very fast scene. It was a very fast lifestyle. A lot of beautiful women, and you know the whole Hollywood deal, which I just started to find completely vapid and vacuous.
@@ -716,7 +716,7 @@ Well, the problem is, is that is that this same source was telling me, and it wa
 I can tell you that this evening the tensions are up between North and South Korea. Both of their militaries are on heightened alert, and we're over there testing our anti-missile missile as best we can. They're exercising it like crazy, so something is about to pop.
 
 [01:10:54] Sean David Morton:  
-Well, it's oh goodness. I mean, all I can do is hope that is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very, very quickly.
+Well, it's oh goodness. I mean, all I can do is hope that it doesn't happen. I mean, I am seeing some kind of attack on Tokyo. I'm seeing. I mean, hopefully we'll be able to stop it. And this gets into a lot of the prophetic work that I was talking about and the fact that I've been seeing an attack, a bomb missing Tokyo, and destroying a building that's outside of Tokyo, and taking out a large region of a place called Mount Fujiyama. Wow! So things are things are going to get very nasty over there very, very quickly.
 
 [01:11:35] Art Bell:  
 All right, let's.
@@ -1806,7 +1806,7 @@ Yeah,
 They're talking about all this civil unrest. Yes. And the more I think about it, and I've had dreams related to this, I have a feeling that you're not going. If you try to win these wars physically, you're not. You're going. They're just going to beat you, and you're going to lose. I think the only way the good or the positive forces are going to win is to do it psychically.
 
 [02:18:51] Sean David Morton:  
-Well, wow, you've hit on a really excellent point because that's going to be a lot of what the future is going to be about. I would also say that it is our job to constantly work for the enlightenment of all sentient beings, and I take that vow very, very seriously. It is also the future has a lot to do with working for your own enlightened self-interest, but also a dog with no teeth is going to get kicked all day. So my suggestion is a well-armed populace is a is a populace that is can I say not exactly a wise populace, but the best defense against anybody any tyrant, any individual that's going to take away your rights.
+Well, wow, you've hit on a really excellent point because that's going to be a lot of what the future is going to be about. I would also say that it is our job to constantly work for the enlightenment of all sentient beings, and I take that vow very, very seriously. It is also the future has a lot to do with working for your own enlightened self-interest, but also a dog with no teeth is going to get kicked all day. So my suggestion is a well-armed populace is a populace that is can I say not exactly a wise populace, but the best defense against anybody any tyrant, any individual that's going to take away your rights.
 
 [02:19:34] Art Bell:  
 Sure, an armed populace. Sean, what is going to happen? Where is gun control going? What do we have to look forward to?

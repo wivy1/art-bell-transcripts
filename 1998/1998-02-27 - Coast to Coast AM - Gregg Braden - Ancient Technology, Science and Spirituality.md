@@ -341,7 +341,7 @@ No, I'm not familiar with his work.
 He thinks that we are 6,000 years old, not a year older. 6,000 years.
 
 [00:29:27] Gregg Braden:  
-You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly 6,000 years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back 35,000 years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only 8,000 years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that that we have behind us and carry it forward.
+You know, this is a synchronicity again, Art. I was just going to say those exact words because you add the implications. There are some belief systems that believe Earth is exactly 6,000 years old. And then we look at the Aboriginal oral traditions that go back many thousands of years. We look at their DNA that goes back 35,000 years. We look at the implications in our own history, and we believe that we're pretty liberal here in the West in some respects. And we look at what happened with John West and Robert Schoch trying to date the Sphinx at only 8,000 years old, and we're talking about now dating that pre ice age. The implications. I believe this is the generation where all this changes. That this is the generation where we are living the past paradigm, and we're developing a new one. And what's happening in the presence of one another in this generation, next generation, it'll be a little easier because the new ideas now have been offered. This is the generation. I think history will look back at this generation, Art, and they're going to say this is where the choices were made to embrace the inner technology rather than giving our power away to the machines that we've built. This is the generation that chose to really embrace the history and the heritage that we have behind us and carry it forward.
 
 [00:30:54] Art Bell:  
 Gregg, what social signs could you point to for me to substantiate that this generation is going to be the one?
@@ -1423,7 +1423,7 @@ Christianity.
 Fundamentalist. A fundamentalist Christian, right?
 
 [01:45:35] Caller 2 (Nancy):  
-And the point I think that that you have not gotten across to Hoagland and the rest is that it is not so much the creation part of it, but it is the fact of Jesus coming to Earth and being the only salvation. You know that when that part of it comes in, and anything that you attempt to read, if you're seeking truth, which we were, that doesn't run in that vein. And I mean, book burning-what a terrible thing! And when I look back on it and think that we allowed them to do this, it scares me to death. Because my husband and I are voracious readers, and then we're listening to your program. So obviously, you know where we are in our heads. But-
+And the point I think that you have not gotten across to Hoagland and the rest is that it is not so much the creation part of it, but it is the fact of Jesus coming to Earth and being the only salvation. You know that when that part of it comes in, and anything that you attempt to read, if you're seeking truth, which we were, that doesn't run in that vein. And I mean, book burning-what a terrible thing! And when I look back on it and think that we allowed them to do this, it scares me to death. Because my husband and I are voracious readers, and then we're listening to your program. So obviously, you know where we are in our heads. But-
 
 [01:46:20] Gregg Braden:  
 Who, who-
@@ -1528,7 +1528,7 @@ Art, I'm not arguing with what you're saying. I'm saying I agree that it's proba
 Well,
 
 [01:51:55] Gregg Braden:  
-I believe I don't think that that we collapse into anarchy. You know, that's I just don't think it would happen that way.
+I believe I don't think that we collapse into anarchy. You know, that's I just don't think it would happen that way.
 
 [01:52:03] Art Bell:  
 You don't.
@@ -2017,7 +2017,7 @@ Well, let me back up. When I when you say exceeded us, and we just barely touche
 Yes.
 
 [02:22:56] Gregg Braden:  
-Ancient tradition suggests that we have embarked upon a path they call the first path, where we forgot who we were, we forgot our relationship to our world, and we build external technology to remind us of that. So we have a very complex structure in our society. I believe that at least one of these technologies that predates us chose the second path that looked much less complex. They didn't have to have all the external machinery that that we do right now, and allowed them.
+Ancient tradition suggests that we have embarked upon a path they call the first path, where we forgot who we were, we forgot our relationship to our world, and we build external technology to remind us of that. So we have a very complex structure in our society. I believe that at least one of these technologies that predates us chose the second path that looked much less complex. They didn't have to have all the external machinery that we do right now, and allowed them.
 
 [02:23:33] Art Bell:  
 The question is, why aren't they still here?

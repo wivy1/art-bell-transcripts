@@ -155,7 +155,7 @@ Yeah, that is good. But that was two months ago. So when we search, our best wor
 Well, I know you've got modules out actually teaching the general public to do remote viewing, and we have discussed the advisability of having a nation full of remote viewers now, while you might not be able to devote your full-time attention to looking for backpack nukes, enough remote viewers out there in the general public, and who knows, we might get sort of an early warning from all kinds of people.
 
 [00:25:02] Ed Dames:  
-It would take with the training tapes that that are out on the streets with four months of committed work, about an hour a day every other day. That's what it takes to master those techniques. I would say if 10 to 20 people compare their results on a search using the proper cueing, and that's taught in the way to search the collective unconscious for a specific pattern, a nuclear weapon in the North American continent, present time.
+It would take with the training tapes that are out on the streets with four months of committed work, about an hour a day every other day. That's what it takes to master those techniques. I would say if 10 to 20 people compare their results on a search using the proper cueing, and that's taught in the way to search the collective unconscious for a specific pattern, a nuclear weapon in the North American continent, present time.
 
 [00:25:34] Art Bell:  
 Right.
@@ -179,7 +179,7 @@ Yes, we should. In order for the technologies to do it to mature enough to be ec
 So is there going to be more of it? I mean, we've got ninety, hundred-mile-an-hour winds in Northern California, knocking redwoods down like cordwood. It's the damnedest thing, Ed.
 
 [00:27:58] Ed Dames:  
-Well, I mentioned about the winds about a year ago that that the jet streams are becoming erratic, starting to slip and slide and drop down, and the winds would that the winds would be very high.
+Well, I mentioned about the winds about a year ago that the jet streams are becoming erratic, starting to slip and slide and drop down, and the winds would that the winds would be very high.
 
 [00:28:09] Art Bell:  
 You sure did.
@@ -410,7 +410,7 @@ Billy Meier, the beam ships that the infamous Billy Meier beam ships are hoaxes,
 Yes,
 
 [00:52:58] Ed Dames:  
-Are extremely interesting. They are absolutely alien in nature. In fact, they are openings, time space openings that lead back to a world, a gas giant. It's not. It's a planet that that is not anything like ours. And on this planet, directing this specific, let's call it a an opening, sort of an eye in the sky, it's a telescope through time and space that looks around down on the ground. Why in the world they took Carlos Diaz's backyard, I don't know. But these entities are. Do you know what a newt is?
+Are extremely interesting. They are absolutely alien in nature. In fact, they are openings, time space openings that lead back to a world, a gas giant. It's not. It's a planet that is not anything like ours. And on this planet, directing this specific, let's call it a an opening, sort of an eye in the sky, it's a telescope through time and space that looks around down on the ground. Why in the world they took Carlos Diaz's backyard, I don't know. But these entities are. Do you know what a newt is?
 
 [00:53:43] Art Bell:  
 No, I don't.
@@ -482,7 +482,7 @@ You and I have both seen the movie Contact with Jodie Foster.
 We sure have.
 
 [01:00:01] Ed Dames:  
-Years ago, my team wondered about how to actually establish contact, and we came to the conclusion about four years ago that the best way to actually establish contact-and this is something that that I wanted to do. This is something that that I wanted to do before I died, because it was an adventure. It's an adventure that I want, and many other people do too, I'm sure. Why try to second guess what the requirements for contact would be? In the movie Contact, a very interesting thing happened, and a federation that universe is teeming with life at various stages of evolution. A federation communicated a particular technology. Think of standardized technology or military specifications that were required to transport someone somewhere for contact.
+Years ago, my team wondered about how to actually establish contact, and we came to the conclusion about four years ago that the best way to actually establish contact-and this is something that I wanted to do. This is something that I wanted to do before I died, because it was an adventure. It's an adventure that I want, and many other people do too, I'm sure. Why try to second guess what the requirements for contact would be? In the movie Contact, a very interesting thing happened, and a federation that universe is teeming with life at various stages of evolution. A federation communicated a particular technology. Think of standardized technology or military specifications that were required to transport someone somewhere for contact.
 
 [01:00:57] Art Bell:  
 To build a machine.
@@ -611,7 +611,7 @@ Yeah, yes, it is. No question about it. We have though, and you do know somethin
 There have been several incidents like that, and there have been a number of incidents where this country has been very, very close to war, closer than the public knows. And that happens. It's a very scary place, this planet, and the Cold War was scary, and things are scarier now.
 
 [01:12:55] Art Bell:  
-Are we going to make it through it? I remember the last program you said finally you understood the nature of the discontinuity that that you saw.
+Are we going to make it through it? I remember the last program you said finally you understood the nature of the discontinuity that you saw.
 
 [01:13:08] Ed Dames:  
 That was the solar event that we're perceiving in the future that that annihilates a lot of life on Earth.
@@ -1550,7 +1550,7 @@ Anyways, the first question is, what's the major's view concerning AIDS? Ah. And
 And all right, both very good questions. First, let's tackle AIDS. Major, man-made? What do you know about AIDS? It's a likely target.
 
 [02:37:51] Ed Dames:  
-There was a contract that my company floated years ago, and in that contract, we were we did some exploratory work on the origin of AIDS. Right, it is not man-made. It is it actually was a simian virus, and researchers are now realizing that that it was in the simian community, the monkey community. But what we did was look at the origin of the AIDS virus. Now remember, as remote viewers, if we target AIDS, we're targeting the disease, an epidemiological thing, a topic.
+There was a contract that my company floated years ago, and in that contract, we were we did some exploratory work on the origin of AIDS. Right, it is not man-made. It is it actually was a simian virus, and researchers are now realizing that it was in the simian community, the monkey community. But what we did was look at the origin of the AIDS virus. Now remember, as remote viewers, if we target AIDS, we're targeting the disease, an epidemiological thing, a topic.
 
 [02:38:34] Art Bell:  
 Right.

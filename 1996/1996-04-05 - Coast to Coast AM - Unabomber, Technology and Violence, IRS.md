@@ -855,7 +855,7 @@ Sure.
 Wasn't in the military unit or anything, and within the first day, I was getting aspects of targets that were more than pure chance.
 
 [01:04:42] Art Bell:  
-All right. Well, look, I, I, I appreciate, I really appreciate the call. I wonder why they call them targets. Targets. You would think there would be another word that would more aptly describe somebody who's thinking you're trying to discern. ‘Hi, Art. Subject: Short Wave from Dennis in Kansas City. Art, forget all those Eastern European transmitters. Go out and build your own on top of Everest with 666 million watts and blow everybody away. After all, you are the Antichrist, right? Grin.’ Subject: Brando. Sounds like Brando wants to make mankind an offer they cannot refuse. Talk about ultimate control. I'm sure any government would love to have such technology. Complete mind control is what it would be, with never any fear the people would rebel. Wasn't that ever so true? Marlon Brando again talking about genetic research to remove violent tendencies from mankind. What do you think about that idea? Personally, it's what I think. In other words, I think with violence would go a lot of other characteristics that many of us cherish: drive, productivity, emotion. It would take wouldn't it sort of take the edge off just about all emotions, maybe even love, passion. Wouldn't all of that go with violent tendencies? It's sort of all meshed together in some God-given way. Wildcard line, you're on the air. Hello.
+All right. Well, look, I appreciate, I really appreciate the call. I wonder why they call them targets. Targets. You would think there would be another word that would more aptly describe somebody who's thinking you're trying to discern. ‘Hi, Art. Subject: Short Wave from Dennis in Kansas City. Art, forget all those Eastern European transmitters. Go out and build your own on top of Everest with 666 million watts and blow everybody away. After all, you are the Antichrist, right? Grin.’ Subject: Brando. Sounds like Brando wants to make mankind an offer they cannot refuse. Talk about ultimate control. I'm sure any government would love to have such technology. Complete mind control is what it would be, with never any fear the people would rebel. Wasn't that ever so true? Marlon Brando again talking about genetic research to remove violent tendencies from mankind. What do you think about that idea? Personally, it's what I think. In other words, I think with violence would go a lot of other characteristics that many of us cherish: drive, productivity, emotion. It would take wouldn't it sort of take the edge off just about all emotions, maybe even love, passion. Wouldn't all of that go with violent tendencies? It's sort of all meshed together in some God-given way. Wildcard line, you're on the air. Hello.
 
 [01:06:33] Caller 14 (Dan the Man):  
 Hello, Art Bell. Yes. This is Dan the Man.
@@ -2041,7 +2041,7 @@ You're welcome, sir. Have a good morning. East of the Rockies, you're on the air
 Hey, Art. You know, you were talking about take me to your leader, and who would you take?
 
 [02:08:00] Art Bell:  
-Yeah, if if if they landed the little gray guys and said, take us to your leader, who would they actually be led to?
+Yeah, if they landed the little gray guys and said, take us to your leader, who would they actually be led to?
 
 [02:08:08] Caller 35:  
 I'm thinking Ted Turner and Larry King.

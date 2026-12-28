@@ -1439,7 +1439,7 @@ Well, sir, it's a very short experience. I it's it began when I was like this yo
 Well, I don't mean to be rude, but after the first a couple of times, experiencing hell should have been enough. Well, in other words, that many times, sir.
 
 [02:19:19] Caller 10 (Howard):  
-Well, it wasn't a prolonged experience like like the last story, but
+Well, it wasn't a prolonged experience like the last story, but
 
 [02:19:23] Art Bell:  
 just a little bit of hell.
@@ -1466,7 +1466,7 @@ Well, that's even worse.
 Well,
 
 [02:20:14] Art Bell:  
-In other words, if if if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must have a lot of questions.
+In other words, if you don't know what you did to bring it on, and you kept getting five little samples, up to five samples of hell. You must have a lot of questions.
 
 [02:20:26] Caller 10 (Howard):  
 Well, the first time it occurred, it was because I kept asking God for it, and I was foolish. Last shouldn't have, but it kept happening anyway. And what occurred, that what happened was that. I don't,
@@ -1502,7 +1502,7 @@ Oh, the whirlpool. Yes, have you seen it?
 No, sir. I haven't. I should go to the San Diego newspapers and maybe on your website and look at it and see what we.
 
 [02:22:20] Art Bell:  
-This was this was shown, I guess, by Channel Eight in San Diego.
+This was shown, I guess, by Channel Eight in San Diego.
 
 [02:22:26] Caller 11:  
 Oh.
@@ -1583,7 +1583,7 @@ Called an incomplete burn. Right. No, that'll be familiar.
 Yes.
 
 [02:26:06] Caller 12 (Eric):  
-One thing I want to say, I have to back up. I've studied these things for 30 years. NDEs. I've got degrees in psychology. You name it. I am a real. You know, I'm off on a limb because I'm intensely interested in these things, and my professional or student colleagues never were. One thing struck me. I have to say, when when the Reverend Storm mentioned that he—and I took notes verbatim—quote, felt I'd gone down the sewer pipe of the universe. I was broken and torn. I and thought about his life.
+One thing I want to say, I have to back up. I've studied these things for 30 years. NDEs. I've got degrees in psychology. You name it. I am a real. You know, I'm off on a limb because I'm intensely interested in these things, and my professional or student colleagues never were. One thing struck me. I have to say, when the Reverend Storm mentioned that he—and I took notes verbatim—quote, felt I'd gone down the sewer pipe of the universe. I was broken and torn. I and thought about his life.
 
 [02:26:35] Art Bell:  
 Yes,

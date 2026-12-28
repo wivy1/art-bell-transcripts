@@ -391,7 +391,7 @@ What?
 In this timeline until we create it.
 
 [00:23:46] Fred Bell:  
-Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of of what time, you know, like the the reflection or the echo of time, and made a change back there. It would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
+Right. Exactly. Until the whole human the bulk of humanity creates it. And the same thing I found out. I didn't go in the past, but I also found out about the past. If you were to go back, let's say, and if you were to get in a time machine and go back in the past and try to get rid of Hitler, as an example, would that change today? No, it wouldn't, because only a small amount of energy has gone back into a reflection of what time, you know, like the reflection or the echo of time, and made a change back there. It would cause some changes in the present, but very few, and not not enough that anybody would notice, because the mass consciousness of energy is right here here and now.
 
 [00:24:28] Art Bell:  
 Why why have you not tried to go to the past?
@@ -1185,7 +1185,7 @@ Oh no! The only one I know is from the band, you know.
 Mhm. Oh, so you do know him?
 
 [01:04:43] Fred Bell:  
-Well, yeah, yeah. The the Grateful Dead people. Mhm. Yeah, yeah. I've met a few of those guys. I worked a number of years with a band called the Moody Blues. So.
+Well, yeah, yeah. The Grateful Dead people. Mhm. Yeah, yeah. I've met a few of those guys. I worked a number of years with a band called the Moody Blues. So.
 
 [01:04:53] Caller 1:  
 I see. But you never you never did any work with those, as far as you know. You were talking about musical instruments and the various places they can take you.
@@ -1299,7 +1299,7 @@ That sort of thing.
 Yeah.
 
 [01:09:33] Caller 3 (Chris):  
-And if you were to read the book, The Philadelphia Experiment by- let's see, William Moore and I forget the other guy's name right now, but anyway, it's out currently in paperback. It has been for a few years, and they go into some detail about this. I, for one, when I first heard of it, thought it was, you know, so- so much science fiction. It was a few lines in a book by Vincent H. Gaddis back in the- the '60s, and I thought, you know, it was a bunch of nonsense.
+And if you were to read the book, The Philadelphia Experiment by- let's see, William Moore and I forget the other guy's name right now, but anyway, it's out currently in paperback. It has been for a few years, and they go into some detail about this. I, for one, when I first heard of it, thought it was, you know, so- so much science fiction. It was a few lines in a book by Vincent H. Gaddis back in the '60s, and I thought, you know, it was a bunch of nonsense.
 
 [01:10:12] Art Bell:  
 No, no, no. I, you know, I've vacillated back and forth too about the Philadelphia Experiment. However, I've had too many people describe the essence of what the Philadelphia Experiment was, beginning with Al Bielek, and winding through people who describe different propulsion machines, and then people who, like yourself, Doctor Bell, who talk about time shifting, or time travel, or whatever you want to call it-
@@ -4131,7 +4131,7 @@ The very dry air of the desert is good for her.
 Well, you know what I've heard that the ocean air is a lot better for you.
 
 [03:04:10] Art Bell:  
-No. Whenever she goes toward the ocean, she gets attacks. So in her case, dry air is better, and that's she she she loves it here. As do I.
+No. Whenever she goes toward the ocean, she gets attacks. So in her case, dry air is better, and that's she loves it here. As do I.
 
 [03:04:21] Caller 51:  
 I see. Well, I have a son that has quite a few allergies.
@@ -4338,7 +4338,7 @@ You said the other day that someone asked you if you were going to buy the tapes
 The answer is, I'm thinking about it. I don't know if I want to remote view. I probably wouldn't even have to buy them. I'm sure Ed would send them if I asked. I'm thinking about it. That's my answer.
 
 [03:14:52] Caller 56 (Rob):  
-I mean, you can immediately prove to your best friend who says it's not true. My buddy Dirk, he says that you know it's not true. There's no way. It's just a just a gimmick. And I'm thinking, well, I'll get the tape for 250. You know, 300, 350 Canadian, whatever exchange is.
+I mean, you can immediately prove to your best friend who says it's not true. My buddy Dirk, he says that you know it's not true. There's no way. It's just a gimmick. And I'm thinking, well, I'll get the tape for 250. You know, 300, 350 Canadian, whatever exchange is.
 
 [03:15:08] Art Bell:  
 That's right. You guys have to pay a lot of extra money for tax, huh?

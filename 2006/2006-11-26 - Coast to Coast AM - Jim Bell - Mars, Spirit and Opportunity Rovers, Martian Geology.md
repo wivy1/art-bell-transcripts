@@ -488,7 +488,7 @@ Right. Or drive one over the lip of a crater, or down a steep mountain slope, an
 How far from the point of landing have they traveled? What is the furthest trip one of them has taken from its initial point of landing?
 
 [00:49:01] Jim Bell:  
-Yeah, they well put it in context the numbers. I'll tell you that we were hoping, we were hoping we could take either rover five or six hundred meters. You know, maybe up to a half a mile. That would have been incredibly successful. And Spirit, the Spirit rover, the first one that landed, has gone more than sixty-eight hundred meters, or nearly 4 miles of driving across the landing site.
+Yeah, they well put it in context the numbers. I'll tell you that we were hoping, we were hoping we could take either rover five or six hundred meters. You know, maybe up to a half a mile. That would have been incredibly successful. And Spirit, the Spirit rover, the first one that landed, has gone more than 6,800 meters, or nearly 4 miles of driving across the landing site.
 
 And the Opportunity rover has just passed 9,500 meters, or you know, more than 6 miles now, on the surface, and so, in that aspect of it, they've surpassed our wildest hopes as well.
 

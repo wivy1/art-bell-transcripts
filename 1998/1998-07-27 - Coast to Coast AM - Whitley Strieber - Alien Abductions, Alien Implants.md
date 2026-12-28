@@ -728,10 +728,10 @@ Oh, this is going to intrigue everybody, Art.
 How much?
 
 [00:34:48] Caller 8 (Mark):  
-Two hundred and fifty million dollars.
+$250 million.
 
 [00:34:52] Art Bell:  
-One hundred fifty million dollars. If you had two hundred and fifty million dollars,
+$150 million. If you had $250 million,
 
 [00:34:56] Caller 8 (Mark):  
 Yes, sir.

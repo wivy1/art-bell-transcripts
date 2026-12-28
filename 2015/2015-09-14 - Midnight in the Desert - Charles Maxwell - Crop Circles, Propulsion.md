@@ -86,7 +86,7 @@ Yeah, definitely. The expulsion cavities are pretty hard to fake. What we also g
 Oh, I'm very well aware. It's not conjecture. It's yeah. It's real. I'm convinced of that, and we so we don't have to spend a lot of time on that because I okay preaching to the choir. And I think most of the people out there would probably agree with me. There have been several, honestly, Charles, where I just went, no way, there's no way humans did that. Period. End of story. No tracks out. Very intricate. Never could have been done by humans. So okay, I'm with you.
 
 [00:13:55] Charles Maxwell:  
-This is what people have to understand is the English summertime. You have about four and a half hours of darkness in on the Wiltshire plains. Light and sound carry extremely well out there. So, for instance, if I use my cell phone in a field, you can see me almost a mile away at night.
+This is what people have to understand is the English summertime. You have about 4.5 hours of darkness in on the Wiltshire plains. Light and sound carry extremely well out there. So, for instance, if I use my cell phone in a field, you can see me almost a mile away at night.
 
 [00:14:14] Art Bell:  
 Yeah.
@@ -281,7 +281,7 @@ So you think this fertility thing just applies to crops?
 It applies to the crop, yes. But you could, I mean, theoretically, you could, you know, these energy fields can be beneficial for you too.
 
 [00:38:18] Art Bell:  
-Well, then it's been woefully overdone. We've six and a half billion people on the planet.
+Well, then it's been woefully overdone. We've 6.5 billion people on the planet.
 
 [00:38:25] Charles Maxwell:  
 Yeah, yeah, exactly. But that's why it's so interesting. You see, if we can find something that gives us an edge, where perhaps we can grow crops for you know easier, we can guarantee we can make some dent in the growing food.
@@ -539,7 +539,7 @@ Yes. I'm so sorry. It's at our website. The trailer is anyway `afieldfullofsecre
 All right, I'm going to play the trailer right now as we speak. I really do want to see this. I can't imagine what a decision to. How far do I have to wait, by the way, through this before I get to it?
 
 [00:58:23] Charles Maxwell:  
-I would say it's about a two and a half minute trailer. It would be the last minute.
+I would say it's about a 2.5-minute trailer. It would be the last minute.
 
 [00:58:28] Art Bell:  
 The last minute. Okay.
@@ -1105,7 +1105,7 @@ I know it is a lot of money, but it's not that hard. If you start building somet
 I mean, just I'll just speak on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
 
 [01:35:12] Art Bell:  
-I mean he blew a hundred and fifty grand of his own smoke.
+I mean he blew 150 grand of his own smoke.
 
 [01:35:16] Caller 8:  
 But can we prove that? Can we prove that?
@@ -1851,7 +1851,7 @@ Ah, anyway, I wanted to talk a second about ham radio and HAARP because I really
 I could not agree with you more. I absolutely agree with you. Conditions, if you want to call them that.
 
 [02:16:00] Art Bell:  
-Okay, I'm hearing that in the background very strongly. All right, I'm going to have to terminate because of that. But anyway, he's right. That man is absolutely right. Conditions have changed in a way that is kind of suspicious, frankly, of HAARP. I have never quite seen anything like it. For those of you who are not ham operators, this will not mean much to you. But 75 meters was an old, dependable amateur radio band, one in which you could go back night after night after night and talk to friends reliably in, you know, a 1,500 mile or less range, and that has changed. It is now true that seventy five meters is no longer reliable in that regard. It does what's called going long, and the people that you generally associate and be able to normally you're able to talk to them reliably are no longer there. In other words, you can no longer receive them.
+Okay, I'm hearing that in the background very strongly. All right, I'm going to have to terminate because of that. But anyway, he's right. That man is absolutely right. Conditions have changed in a way that is kind of suspicious, frankly, of HAARP. I have never quite seen anything like it. For those of you who are not ham operators, this will not mean much to you. But 75 meters was an old, dependable amateur radio band, one in which you could go back night after night after night and talk to friends reliably in, you know, a 1,500 mile or less range, and that has changed. It is now true that 75 meters is no longer reliable in that regard. It does what's called going long, and the people that you generally associate and be able to normally you're able to talk to them reliably are no longer there. In other words, you can no longer receive them.
 
 So I want to, even though he had that going in the background, I had to cut the call. The fact of the matter is that he's right. Something profound has changed about the lower frequencies of the amateur radio band. I don't know what that something is. I just know that it has changed. It began a few years ago, it could be associated with the sunspot cycle, I suppose, or it could be associated with HAARP, and a lot of ham operators blame it on HAARP. HAARP, by the way, has now been turned over from the military to a university, and what they're going to do with it, I'll have to wait to find out.
 

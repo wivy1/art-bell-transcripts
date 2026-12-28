@@ -1542,7 +1542,7 @@ Anger.
 Yeah, yeah.
 
 [02:20:08] Art Bell:  
-All the all the things that make us human.
+All the things that make us human.
 
 [02:20:11] Brad Steiger:  
 That's right.

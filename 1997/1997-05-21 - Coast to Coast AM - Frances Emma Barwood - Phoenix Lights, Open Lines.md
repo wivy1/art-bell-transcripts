@@ -431,7 +431,7 @@ I can only go by what the report says, and I would think that because of the des
 Sure.
 
 [00:34:01] Frances Emma Barwood:  
-And and this is real interesting. All these people hadn't talked because I asked them if they talked to Sky Watchers or MUFON or the U.S. the UFO Reporting Center. They had not, and some of them did towards the end. But the first ones that called me did not, and they said they didn't tell anybody because they were, you know, thought that people would think they were crazy. And they all said the same thing. It had three to seven lights. One person said maybe nine. They were amber or white. It was a triangle or boomerang shape. It was extremely enormous. They said somewhere the size of a football field up to one mile. It was at about a thousand to five thousand feet elevation altitude. But they all said the same thing: absolutely no noise. And man, that called me from Prescott Valley was outside with some friends, and he said that the way they noticed this thing was it had no lights on it; they were all off. They noticed because it's a higher altitude up there, and it blocked out the stars. And he said it was so huge that they just kept watching it, and it moved so slow, and no noise. He said, "We couldn't figure out what the heck was going on."
+And and this is real interesting. All these people hadn't talked because I asked them if they talked to Sky Watchers or MUFON or the U.S. the UFO Reporting Center. They had not, and some of them did towards the end. But the first ones that called me did not, and they said they didn't tell anybody because they were, you know, thought that people would think they were crazy. And they all said the same thing. It had three to seven lights. One person said maybe nine. They were amber or white. It was a triangle or boomerang shape. It was extremely enormous. They said somewhere the size of a football field up to one mile. It was at about 1,000 to 5,000 feet elevation altitude. But they all said the same thing: absolutely no noise. And man, that called me from Prescott Valley was outside with some friends, and he said that the way they noticed this thing was it had no lights on it; they were all off. They noticed because it's a higher altitude up there, and it blocked out the stars. And he said it was so huge that they just kept watching it, and it moved so slow, and no noise. He said, "We couldn't figure out what the heck was going on."
 
 [00:35:24] Art Bell:  
 All right, now that conflicts with a little bit of what I've heard. I heard the initial explanation was these were military flares.
@@ -539,16 +539,16 @@ Huh.
 He grabbed his wife and and said, "Let's get out of here." And they went outside, and he said it leveled off, and it kept coming, and it kept getting, you know, as it got closer, bigger and bigger and bigger. He said, it was absolutely humongous, and it went over him, and he said, "Absolutely no noise."
 
 [00:44:23] Art Bell:  
-Okay, this is not like some poor little fellow out in the middle of the desert where I am here, having some sort of encounter that he cannot explain. That happens all the time. It's one person, but here we're talking about a city. What is the rough population of Phoenix? It's around two million in the area, isn't it?
+Okay, this is not like some poor little fellow out in the middle of the desert where I am here, having some sort of encounter that he cannot explain. That happens all the time. It's one person, but here we're talking about a city. What is the rough population of Phoenix? It's around 2 million in the area, isn't it?
 
 [00:44:43] Frances Emma Barwood:  
-It's actually about one point four.
+It's actually about 1.4.
 
 [00:44:46] Art Bell:  
-One point four million.
+1.4 million.
 
 [00:44:47] Frances Emma Barwood:  
-The valley, the valley itself, which is the small city surrounding us, is a little over two million.
+The valley, the valley itself, which is the small city surrounding us, is a little over 2 million.
 
 [00:44:51] Art Bell:  
 There you are. So it was seen in that general area, wasn't it? In other words, it could have been seen if 2 million people had been out looking up at the sky. 2 million people could have seen it.
@@ -2472,7 +2472,7 @@ Hi. The only thing I know about the Sacramento thing is my sister took a teddy b
 Well, then that makes at least two of us, and you know the TV crew was here for some period of time, and
 
 [02:39:04] Caller 24:  
-What what did you say to make my sister throw a a teddy bear?
+What what did you say to make my sister throw a teddy bear?
 
 [02:39:09] Art Bell:  
 Ah, just usual stuff. People throw stuff at me all the time, sir.

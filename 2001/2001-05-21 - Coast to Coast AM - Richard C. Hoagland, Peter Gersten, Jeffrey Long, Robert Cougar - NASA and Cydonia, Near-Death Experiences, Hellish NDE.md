@@ -1723,7 +1723,7 @@ Yeah, hello. I'd like to comment on the last interview by Patch Adams. He seemed
 Even angry.
 
 [02:25:52] Caller 3:  
-It was. It was. It was. It was sad. I felt like saying when I heard that that other guy on the radio talk to you, I almost thought like maybe when he mentioned about mechanics, maybe he should be maybe he should he should put a website that says Stop Gearhead.com. Well,
+It was. It was. It was. It was sad. I felt like saying when I heard that that other guy on the radio talk to you, I almost thought like maybe when he mentioned about mechanics, maybe he should be maybe he should put a website that says Stop Gearhead.com. Well,
 
 [02:26:09] Art Bell:  
 you know, it's interesting the reaction that came to the Patch Adams interview, both positive and negative, and that's all I got, by the way, was positive and negative people who completely identified with him in every way, and those who reacted as that caller did, and found him to be bitter, angry, and to some degree, I suppose you might suggest that that's exactly what he was, bitter and angry, that he's been fighting this fight for so long and he's fed up with it, and he's had it, and he just let it go, he just let it rip, which was fine. I let him do that, and that's what I do with guests here generally. I let them go, I let them say what they want to say, and I want I let them deliver the message they want to deliver, and most notably, I don't try to save them from themselves. If you follow me, west of the Rockies, you're on the air. Good morning.

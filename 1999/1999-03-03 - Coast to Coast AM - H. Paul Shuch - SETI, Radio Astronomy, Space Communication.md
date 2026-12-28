@@ -1972,7 +1972,7 @@ Hi.
 Hi, Joe, we're getting it here too.
 
 [02:40:47] Caller 8 (Joe):  
-Yeah. Hi, Doctor. I have three and a half questions, Art. I got another one that came in. One is about flying, Doctor. I am visually impaired, and I've been estranged from my family. As you know, I believe that everything sighted persons should do, blind people, and with the technology should be able to do. I hope you, as an FAA instructor, will help open the doors with infrared and all this stuff for blind people to get get in the aviation industry, even as flight attendants, maybe even become. I know it sounds crazy, but this is a crazy world, and things are possible.
+Yeah. Hi, Doctor. I have three and a half questions, Art. I got another one that came in. One is about flying, Doctor. I am visually impaired, and I've been estranged from my family. As you know, I believe that everything sighted persons should do, blind people, and with the technology should be able to do. I hope you, as an FAA instructor, will help open the doors with infrared and all this stuff for blind people to get in the aviation industry, even as flight attendants, maybe even become. I know it sounds crazy, but this is a crazy world, and things are possible.
 
 [02:41:18] H. Paul Shuch:  
 Doesn't sound crazy at all. That's a wonderful idea, and … keep it in mind.

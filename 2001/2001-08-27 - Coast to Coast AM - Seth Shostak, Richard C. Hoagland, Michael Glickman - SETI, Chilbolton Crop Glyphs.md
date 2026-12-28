@@ -80,7 +80,7 @@ Exactly.
 How much in that?
 
 [00:03:52] Seth Shostak:  
-Well, it turns out to be that number is two trillion.
+Well, it turns out to be that number is 2 trillion.
 
 [00:03:56] Art Bell:  
 Oh my God!
@@ -170,7 +170,7 @@ Well,
 And where would it have passed?
 
 [00:09:00] Seth Shostak:  
-Yeah, it's 27 light years out. Okay, so you know 27 light years is fairly far. That's beyond the nearest star. The nearest star to us is four and a half light years. In fact, you know, after they turned off the transmitter, within one minute, this signal had passed the orbit of Mars, and after half an hour, it passed Jupiter, and you know, very quickly, it overtook the Pioneer 10 and 11 spacecraft. It overtook those probably within a couple of hours.
+Yeah, it's 27 light years out. Okay, so you know 27 light years is fairly far. That's beyond the nearest star. The nearest star to us is 4.5 light years. In fact, you know, after they turned off the transmitter, within one minute, this signal had passed the orbit of Mars, and after half an hour, it passed Jupiter, and you know, very quickly, it overtook the Pioneer 10 and 11 spacecraft. It overtook those probably within a couple of hours.
 
 [00:09:28] Art Bell:  
 Boy, that's something to think about, isn't it? Space travel versus travel at the speed of light.
@@ -382,7 +382,7 @@ Oh, oh, oh! You mean the government can't cover it up? Apparently, the farmer co
 Well, in other words, nobody could. Well, yeah, the farmer I think went after it, but in other words, you know what they're saying.
 
 [00:19:45] Seth Shostak:  
-Yes, you know I understand that, but if you know if you're worried about that, if you're worried that the message won't reach, you know everybody, then you could write it in the sky, or you could you know just burn it into the pavement of the local interstate. Right. I mean, there are lots of other things you could do, but the real point is, if you're going to burn any message, I mean, just try and picture this: you're in an alien parliament, right, 100 or 1,000 light years away, and trying to decide whether to spend a hundred thousand galactic credits to build this big spaceship with the burner on the bottom to send you know 100 or 1,000 light years to this little blue planet just to come down and carve graffiti in our wheat. You know, that's a really expensive proposition for very little gain. So I think that if that's all you wanted to do was give us a little bit of info, why not broadcast it to us? Because, you know, to begin with, you can pick that up anywhere on the planet and it's a heck of a lot cheaper.
+Yes, you know I understand that, but if you know if you're worried about that, if you're worried that the message won't reach, you know everybody, then you could write it in the sky, or you could you know just burn it into the pavement of the local interstate. Right. I mean, there are lots of other things you could do, but the real point is, if you're going to burn any message, I mean, just try and picture this: you're in an alien parliament, right, 100 or 1,000 light years away, and trying to decide whether to spend 100,000 galactic credits to build this big spaceship with the burner on the bottom to send you know 100 or 1,000 light years to this little blue planet just to come down and carve graffiti in our wheat. You know, that's a really expensive proposition for very little gain. So I think that if that's all you wanted to do was give us a little bit of info, why not broadcast it to us? Because, you know, to begin with, you can pick that up anywhere on the planet and it's a heck of a lot cheaper.
 
 [00:20:41] Art Bell:  
 If you had picked up the equivalent of this, Seth, this answer, but on radio somewhere up near hydrogen, you'd be jumping up and down now?

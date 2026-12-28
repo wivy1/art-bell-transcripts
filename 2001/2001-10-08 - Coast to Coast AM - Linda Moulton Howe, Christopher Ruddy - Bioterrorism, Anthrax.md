@@ -398,7 +398,7 @@ And the best thing we can do right now is bomb someone. And I think we're trying
 No, the camps are probably empty, and the people are probably in caves.
 
 [01:00:44] Christopher Ruddy:  
-And remember, each cruise missile I think costs about 500 million. Is it $5 million or something? I think it's five million. Huge.
+And remember, each cruise missile I think costs about 500 million. Is it $5 million or something? I think it's 5 million. Huge.
 
 [01:00:54] Art Bell:  
 I thought they were about a million apiece.

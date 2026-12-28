@@ -797,7 +797,7 @@ Yes, quite a bit. And there are a lot of people in Hollywood using human growth 
 So then there is some truth to all this. Sort of.
 
 [01:15:46] Ronald Klatz:  
-Well, there's a whole lot of truth to all this. Anti-aging is a really valid, hardcore medical science. The American Academy of Anti-Aging Medicine has been around for 10 years now, and in 10 years, we've grown from a society of twelve physicians in 1993 when we incorporated to twelve thousand five hundred doctors now in 70 countries around the world.
+Well, there's a whole lot of truth to all this. Anti-aging is a really valid, hardcore medical science. The American Academy of Anti-Aging Medicine has been around for 10 years now, and in 10 years, we've grown from a society of twelve physicians in 1993 when we incorporated to 12,500 doctors now in 70 countries around the world.
 
 [01:16:06] Art Bell:  
 Wow, that's a lot.
@@ -1119,7 +1119,7 @@ Yeah.
 And I'm not saying we can do it today, but if we, if somebody really wanted to, I bet it could be done within 20 years or less. It's already been done in monkeys.
 
 [01:33:33] Art Bell:  
-Well, you said grow another human body, which we can do with cloning. Okay, fine. But can you really grow a human body that's ready for another head, or do you have to take the head that that was with the clone?
+Well, you said grow another human body, which we can do with cloning. Okay, fine. But can you really grow a human body that's ready for another head, or do you have to take the head that was with the clone?
 
 [01:33:51] Ronald Klatz:  
 The well, there's a lot of ethical issues involved.
@@ -1342,7 +1342,7 @@ Yes, sir.
 I don't know that that will continue onward. I really haven't seen any good evidence to support that. Even the people who report near-death experiences, it's not at least what I've seen hasn't been overwhelming.
 
 [01:51:39] Art Bell:  
-Are you are you unsure enough, doctor, that if that moment was there for you and the opportunity to have your head transplanted to a brand new body, new immune system, workable everything came along. You'd go for it.
+Are you unsure enough, doctor, that if that moment was there for you and the opportunity to have your head transplanted to a brand new body, new immune system, workable everything came along. You'd go for it.
 
 [01:51:54] Ronald Klatz:  
 I'm sorry, I'm not sure about that.
@@ -1477,10 +1477,10 @@ Well, you're right, but that's another issue. But the point is, is that living l
 Nevertheless, doctor, at this point in this country, for example, where the growth is so low, as you point out, it's still voluntary. Now, if you got to virtual immortality, there'd have to be laws against procreation.
 
 [01:59:53] Ronald Klatz:  
-Well, maybe yes and maybe no. I'm not quite sure, but the trend has been in the first world to smaller and smaller families, and that is continuing, not discontinuing. As a matter of fact, in the third world now, as like the Asian countries start to rise in socioeconomic levels, their family, their their their their family groups are shrinking as well.
+Well, maybe yes and maybe no. I'm not quite sure, but the trend has been in the first world to smaller and smaller families, and that is continuing, not discontinuing. As a matter of fact, in the third world now, as like the Asian countries start to rise in socioeconomic levels, their family, their family groups are shrinking as well.
 
 [02:00:15] Art Bell:  
-If there was a sudden magic bullet elixir, do you think that if the government had an opportunity to stop it, stop it cold? I mean, a virtual immortality drug that they would indeed do so, or or would how would it happen politically? I mean, would would the would the politicians get a shot at it and their families and the richer people, the corporate giants in America?
+If there was a sudden magic bullet elixir, do you think that if the government had an opportunity to stop it, stop it cold? I mean, a virtual immortality drug that they would indeed do so, or or would how would it happen politically? I mean, would the politicians get a shot at it and their families and the richer people, the corporate giants in America?
 
 [02:00:42] Ronald Klatz:  
 You can bet that if it comes out of a major corporation.
@@ -1606,7 +1606,7 @@ Yes, I will.
 This is a big book. Okay, *Anti-Aging Revolution*. What? Give me a just a fingernail sketch of what I'll learn from this book.
 
 [02:03:42] Ronald Klatz:  
-Well, *The Anti-Aging Revolution*, you know, is the compilation of the latest information from the 12,000 members of the American Academy of Anti-Aging Medicine. So we talk about what are the what causes aging and how to interrupt it and how to form how to put together your own anti-aging medicine program. We talk about nutrients, exercise, diet. We also talk about drug therapies. We talk about how to find a doctor. We give the relevant websites that are out there, and this new book has a free interactive web program included, so you can use the book and you can have constant updates from the internet with this book. So it's really a fantastic fantastic deal, and it's over 600 pages. And if anyone doesn't like it, I'll give them their money back. You know, I have had I've sold over a million and a half books in my years. I have over 32 books in print, and I made this offer with all my books. You know how many books I've gotten returned?
+Well, *The Anti-Aging Revolution*, you know, is the compilation of the latest information from the 12,000 members of the American Academy of Anti-Aging Medicine. So we talk about what are the what causes aging and how to interrupt it and how to form how to put together your own anti-aging medicine program. We talk about nutrients, exercise, diet. We also talk about drug therapies. We talk about how to find a doctor. We give the relevant websites that are out there, and this new book has a free interactive web program included, so you can use the book and you can have constant updates from the internet with this book. So it's really a fantastic fantastic deal, and it's over 600 pages. And if anyone doesn't like it, I'll give them their money back. You know, I have had I've sold over 1.5 million books in my years. I have over 32 books in print, and I made this offer with all my books. You know how many books I've gotten returned?
 
 [02:04:42] Art Bell:  
 Oh no,
@@ -2172,7 +2172,7 @@ It's because people were old when they were 30. Well, heck, people ain't old ove
 Well, you really are right.
 
 [02:34:43] Ronald Klatz:  
-You know, so, so, you know, I think it's, I think it's, you know, it loses the point if you look at anti-aging medicine in terms of immortality. Let's look at anti-aging medicine in terms of eliminating the diseases of aging, and let's live healthy and happy and youthful and productive right up to the very end. And if you want that very end to be age 80, God bless you. If you want that that very end to be age 180, well, you know, you got my vote.
+You know, so, so, you know, I think it's, I think it's, you know, it loses the point if you look at anti-aging medicine in terms of immortality. Let's look at anti-aging medicine in terms of eliminating the diseases of aging, and let's live healthy and happy and youthful and productive right up to the very end. And if you want that very end to be age 80, God bless you. If you want that very end to be age 180, well, you know, you got my vote.
 
 [02:35:11] Art Bell:  
 And your research, or as much as you're going to be able to do with a limited resources you have. I really would have thought there would have been much more in the way of resources thrown into this, considering the interest that you know older people would have.
@@ -2501,7 +2501,7 @@ And also as an application.
 And so you wanted you wanted what an answer to whether it could be given in pill form?
 
 [02:48:51] Caller 13 (Kathy):  
-Well, yeah, that and also does it does does it apply to also the weight loss, including with the anti-aging and so forth, that type of thing?
+Well, yeah, that and also does it apply to also the weight loss, including with the anti-aging and so forth, that type of thing?
 
 [02:49:01] Art Bell:  
 All right, doctor, is it ever going to be a pill? Is it a pill now? Can it be a pill?

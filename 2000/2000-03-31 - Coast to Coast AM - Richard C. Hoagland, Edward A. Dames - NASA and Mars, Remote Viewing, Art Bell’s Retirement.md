@@ -286,10 +286,10 @@ And it's all over the internet. Well, two days afterwards, Dan Goldin, the head 
 Sure.
 
 [00:23:32] Richard C. Hoagland:  
-The Young Report basically says, and you can find this all over the web, that you know they skimped too much. You know, Sam, you made the pants not too long but too short, and they had too few managers, and they let all kinds of things go by that in the good old days they didn't. And for want of you know a nail of the shoe and the spacecraft and the mission and the country was lost. Isn't that terrible? So Goldin goes to JPL to basically lay out for his guys a pep talk and say, well, you know, you're the best and the brightest, and you're unique, and we need you, and you're going to help us fix this, and we'll go on to greater glory and greater heights. And frankly, it's only half a billion dollars, and so why should we?
+The Young Report basically says, and you can find this all over the web, that you know they skimped too much. You know, Sam, you made the pants not too long but too short, and they had too few managers, and they let all kinds of things go by that in the good old days they didn't. And for want of you know a nail of the shoe and the spacecraft and the mission and the country was lost. Isn't that terrible? So Goldin goes to JPL to basically lay out for his guys a pep talk and say, well, you know, you're the best and the brightest, and you're unique, and we need you, and you're going to help us fix this, and we'll go on to greater glory and greater heights. And frankly, it's only $500 million, and so why should we?
 
 [00:24:09] Art Bell:  
-Only half a billion.
+Only 500 million.
 
 [00:24:09] Richard C. Hoagland:  
 That's what he said.
@@ -445,7 +445,7 @@ Okay, that's my birthday.
 June 17th? Really?
 
 [00:32:05] Art Bell:  
-Yeah, June 17th. I'll be fifty-five and entitled to discounts in some places.
+Yeah, June 17th. I'll be 55 and entitled to discounts in some places.
 
 [00:32:11] Richard C. Hoagland:  
 Oh well, I passed that threshold slightly before you do. Okay. So anyway, June 17th and then September 13th, and this comes from our celestial mechanics expert, Doctor Thomas Van Flandern. So you can take that to the bank.

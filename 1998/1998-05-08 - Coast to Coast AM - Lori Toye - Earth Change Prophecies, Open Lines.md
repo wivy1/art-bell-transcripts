@@ -413,7 +413,7 @@ Yes, that was part of the prophecies of the I Am America map. It's interesting b
 I am at ground zero.
 
 [00:39:56] Lori Toye:  
-So it is prophesied that that it would impact someplace in the Nevada desert.
+So it is prophesied that it would impact someplace in the Nevada desert.
 
 [00:40:01] Art Bell:  
 Mm-hmm. Probably Pahrump.
@@ -1283,7 +1283,7 @@ You're on the new coastline.
 On the new coastline.
 
 [01:47:55] Art Bell:  
-Yeah, you are. You are. If you look at the map, you're on the new coastline. So you're on the. On the new high high high-priced property.
+Yeah, you are. You are. If you look at the map, you're on the new coastline. So you're on the new high high high-priced property.
 
 [01:48:03] Caller 7:  
 We're going to have beachfront property after all.
@@ -1751,7 +1751,7 @@ Oh, okay. All right.
 Answer is no.
 
 [02:27:25] Caller 12 (Robert):  
-All right. Well, what happened the other night? You really tickled my funny bone when you were playing that music, and then you paused when the music paused. That was so funny, I'll tell you. But you know, I started thinking after that that a tape or CDs where you with all of the different people and all of these events, placing music to it, what? Think about what that would do. Yeah, with all the listeners, you'd probably have sales of ten million or better.
+All right. Well, what happened the other night? You really tickled my funny bone when you were playing that music, and then you paused when the music paused. That was so funny, I'll tell you. But you know, I started thinking after that that a tape or CDs where you with all of the different people and all of these events, placing music to it, what? Think about what that would do. Yeah, with all the listeners, you'd probably have sales of 10 million or better.
 
 [02:27:57] Art Bell:  
 Ah.
@@ -2150,7 +2150,7 @@ Yeah, and the thing is, you know, you don't print those things up in the size an
 Of course not.
 
 [02:54:18] Caller 18 (Mark):  
-And there's two more things here. I was looking at our newspaper for Saturday, and they had some interesting vital statistics. There's a new BBC Seven Series program about humans, about the facts of life, and they say it's quite a paradox how we completely change from conception to birth. But for the average person, over a full lifetime, you'll get to kiss for two weeks. You'll be able to name 2,000 people and call one hundred and fifty of them friends. Have sex with five different people and fall in love twice. And one year that you're the exception is talk on the phone for two and a half years. I think you're going to blow that one away.
+And there's two more things here. I was looking at our newspaper for Saturday, and they had some interesting vital statistics. There's a new BBC Seven Series program about humans, about the facts of life, and they say it's quite a paradox how we completely change from conception to birth. But for the average person, over a full lifetime, you'll get to kiss for two weeks. You'll be able to name 2,000 people and call 150 of them friends. Have sex with five different people and fall in love twice. And one year that you're the exception is talk on the phone for two and a half years. I think you're going to blow that one away.
 
 [02:54:59] Art Bell:  
 Oh, I have long ago. I've done that one, Ian. I appreciate the call, sir. Thank you.

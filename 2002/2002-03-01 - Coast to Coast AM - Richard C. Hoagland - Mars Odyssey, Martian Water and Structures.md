@@ -1397,7 +1397,7 @@ Yeah, a honeycomb.
 It looks like an ancient Anasazi ruin, actually, boys and girls.
 
 [01:41:27] Art Bell:  
-Actually, it does. How- how big is what we're seeing?
+Actually, it does. How big is what we're seeing?
 
 [01:41:30] Richard C. Hoagland:  
 Okay.

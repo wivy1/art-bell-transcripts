@@ -2404,7 +2404,7 @@ Well, probably hydrogen in water.
 Well, it may have been. I don't recall. I wish I had listened closer. He said that he had been unable to get a patent in the United States, but that through NAFTA he had gotten a patent. He said also that his life had been threatened, and he said sounded like the release of this thing was imminent. But I never heard another word. I wonder if perhaps maybe any of your other viewers had heard something.
 
 [02:20:00] Art Bell:  
-All right, thank you. I generally don't have viewers; I have listeners. Some of them stare blankly at the grill on the radio, but mostly I have listeners. Now, everybody knows that guys who have designed carburetors that get a million miles to a gallon, guys who design cars that run on water or air, are all systematically tortured to death in the in in In the patent rooms of the large oil companies, they're strapped into chairs. Bamboo is shoved up their fingernails, and so forth and so on. And then, if that doesn't work, they try actual torture. And that's you know how it goes. So,
+All right, thank you. I generally don't have viewers; I have listeners. Some of them stare blankly at the grill on the radio, but mostly I have listeners. Now, everybody knows that guys who have designed carburetors that get a million miles to a gallon, guys who design cars that run on water or air, are all systematically tortured to death in the patent rooms of the large oil companies, they're strapped into chairs. Bamboo is shoved up their fingernails, and so forth and so on. And then, if that doesn't work, they try actual torture. And that's you know how it goes. So,
 
 [02:20:44] Caller 38 (Leon):  
 Hi. Hi, Art. Yes. Yeah, this is Leon from Eugene.

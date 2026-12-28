@@ -17,7 +17,7 @@ I'm doing real well. My wife just few minutes ago. I do the show from home, Will
 Yeah.
 
 [00:01:28] Art Bell:  
-And before we went on the air, she said, "Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine." Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When did it come to you?
+And before we went on the air, she said, "Well, the way you two guys feel about women, you ought to have you ought to hit it off just fine." Anyway, it's great to have you. And I guess what I would like to know, Willie, is about you. You know, I've achieved some success. I'm 51 years old now. Later in life, and people always think you know that it comes right away. When did it come to you?
 
 [00:01:57] Willie Nelson:  
 Honestly, when I first made a little money playing music, I felt like that I was successful. I've been doing a lot of hard work, like picking cotton, corn, and baling hay for a little money. When I first went out, and made $8 playing with this Bohemian polka band when I was like nine years old. I figured that I'd hit the big time, and I've been a star ever since.
@@ -227,7 +227,7 @@ Yeah,
 It's like nobody cares about life, or there are so many. There are fewer people now that that care at all about life, theirs or anybody else's. What is that from? Why is our society changing like this?
 
 [00:18:10] Willie Nelson:  
-Our values have changed. You know, the the do unto others, the golden rule, has sort of been forgotten. So I think that's what's happened.
+Our values have changed. You know, the do unto others, the golden rule, has sort of been forgotten. So I think that's what's happened.
 
 [00:18:22] Art Bell:  
 It's more like do unto others for they do unto you.
@@ -334,7 +334,7 @@ That I'm sure that's happened. Just because he was lied to and he couldn't belie
 Yeah. So somebody lines out some coke for him, and away he goes. You know, and that's that.
 
 [00:27:03] Willie Nelson:  
-Yeah, and I really believe it's wrong for a parent to stand there with a cigarette in your hand and a drink of you know whiskey in your hand and tell kids to put that joint down. You know, I mean, there's something. I mean, there's people dying all over the world from cigarettes and alcohol, and nobody yet has ever died or from from smoking pot.
+Yeah, and I really believe it's wrong for a parent to stand there with a cigarette in your hand and a drink of you know whiskey in your hand and tell kids to put that joint down. You know, I mean, there's something. I mean, there's people dying all over the world from cigarettes and alcohol, and nobody yet has ever died or from smoking pot.
 
 [00:27:26] Art Bell:  
 I believe that actually is accurate. That really is accurate. Nobody's died.
@@ -343,7 +343,7 @@ I believe that actually is accurate. That really is accurate. Nobody's died.
 No, unless a bale of it fell on him or something.
 
 [00:27:36] Art Bell:  
-If if if it were legalized, wouldn't that do an awful lot for the small farmer?
+If it were legalized, wouldn't that do an awful lot for the small farmer?
 
 [00:27:43] Willie Nelson:  
 It absolutely would. It would open up so many new ways for this guy to to make to make it. I mean, they've done nothing but take ways away from him. Now, Kentucky used to be the greatest hemp growing state that we had, and when you took that away from the farmers, what did they? Now that you know, they started growing tobacco, but but if they were allowed to grow hemp, they could make so much more
@@ -999,7 +999,7 @@ Get his job.
 I'd have to wait till he wasn't hungry.
 
 [00:57:26] Art Bell:  
-Willie, the the other people who work with you, like Gator, who listens to this program, thank you, Gator. They really they've got to be living the same kind of life you live, right? And they got to enjoy it like you do.
+Willie, the other people who work with you, like Gator, who listens to this program, thank you, Gator. They really they've got to be living the same kind of life you live, right? And they got to enjoy it like you do.
 
 [00:57:42] Willie Nelson:  
 Oh yeah, yeah. It's a very gypsy you know, lifestyle, and you have to love that.
@@ -1359,7 +1359,7 @@ And and we all do, not just people at the top. People at every level live throug
 Sure, it makes you a little more wary of what you do, or be beware of what you do. You don't really learn a lot, I guess. So I find myself making the same mistakes over and over again. In some instances,
 
 [01:11:41] Art Bell:  
-You know. You know, we were talking about reincarnation. Your place, your your place in this constantly reincarnating world. You figure you've been around a lot before. You're pretty new at this.
+You know. You know, we were talking about reincarnation. Your place, your place in this constantly reincarnating world. You figure you've been around a lot before. You're pretty new at this.
 
 [01:11:54] Willie Nelson:  
 I think I've been around a few times.
@@ -2257,7 +2257,7 @@ Well, first of all, let me see if this is the one this gentleman is talking abou
 Well, he's already gone. Oh,
 
 [01:47:36] Willie Nelson:  
-Okay. Well, in case it's the law that, as I understand it, it's the law that prohibits certain lyrics and ideas. It's a it's a horrible form of censorship. So naturally, I think anybody, any writer, anybody, any citizen, are to be against it.
+Okay. Well, in case it's the law that, as I understand it, it's the law that prohibits certain lyrics and ideas. It's a horrible form of censorship. So naturally, I think anybody, any writer, anybody, any citizen, are to be against it.
 
 [01:47:56] Art Bell:  
 How in the world can they? On what basis can they limit?

@@ -2990,7 +2990,7 @@ unless you're in sheep's clothing.
 Well, obviously, the—explain it is beyond words, but I can tell you this: that it's it's never-ending cycles of hunger. And
 
 [02:16:29] Art Bell:  
-Is your is your father still alive?
+Is your father still alive?
 
 [02:16:31] Caller 21:  
 I have not seen my father since that time.

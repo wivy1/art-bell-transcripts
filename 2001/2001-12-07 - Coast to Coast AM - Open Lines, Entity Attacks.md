@@ -2731,7 +2731,7 @@ No. Well, we moved from there, and we moved out of town.
 And when you moved, she did not follow.
 
 [02:14:52] Caller 25:  
-She did not follow. But a couple years later, we had moved back, and when we moved out, my brother-he wasn't old enough to walk or talk yet-and and we drove past the house as we're coming back into town.
+She did not follow. But a couple years later, we had moved back, and when we moved out, my brother-he wasn't old enough to walk or talk yet-and we drove past the house as we're coming back into town.
 
 [02:15:03] Art Bell:  
 Yes,

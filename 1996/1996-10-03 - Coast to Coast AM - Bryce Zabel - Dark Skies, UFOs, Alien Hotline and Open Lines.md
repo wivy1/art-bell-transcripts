@@ -92,7 +92,7 @@ Sure.
 What kind of reception did you get? Well,
 
 [00:12:47] Bryce Zabel:  
-I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years' worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons' worth of stories, wrote a timeline that went from seventy-five million BC to the year 2008, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the various networks we knew we had a pretty hot property.
+I got to tell you, we-that's kind of normally how you might sell a TV series. But everything about getting Dark Skies on the air has been a little different than what normally is the procedure. For example, when Brent and I decided to do this, one of my greatest concerns was that if we just simply went in and pitched kind of a cool UFO story, somebody could dismiss it by saying, "Well, that's really a terrific story, but you can never come up with five years' worth of stories for it." So Brent and I decided to work very hard to answer that objection. So we literally arced out five seasons' worth of stories, wrote a timeline that went from 75 million BC to the year 2008, and packaged it all up in this ultra classified briefing book. So by the time we actually and of course we sent that around to well actually Jeff Sagansky at Sony picked up on it right away and by the time we got to the various networks we knew we had a pretty hot property.
 
 [00:13:45] Art Bell:  
 Wait a minute, five five seasons in one book?
@@ -944,7 +944,7 @@ I guess we just hadn't gotten around to it. I don't claim to have invented Super
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
 
 [01:07:14] Bryce Zabel:  
-It's a it's a shocking amount that they develop every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and a lot of them are TV writers and trying to pitch shows to the network. The network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very, very difficult. And so you know, when once you get one on, you want to do everything you can to keep it on. That's for sure.
+It's a shocking amount that they develop every year. First of all, you know there's 10,000 members of the Writers Guild for just for an example, and a lot of them are TV writers and trying to pitch shows to the network. The network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is very, very difficult. And so you know, when once you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
 See, that's good. You just stopped a bunch of 18-year-olds from packing from your earlier statement.
@@ -962,7 +962,7 @@ Sure.
 How much money did it cost to get Dark Skies on the air?
 
 [01:08:42] Bryce Zabel:  
-Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and we probably spent over $6 million producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at twenty million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.
+Well, you know, every I suppose there are some accountants somewhere over at Sony that have the actual specific figures. I know that we were budgeted at the very high end of a two hour and we probably spent over $6 million producing our film, which is really nothing. I just read that you know John Travolta made a three-picture deal at 20 million apiece. So that means that for one for showing up for one picture, he's going to make three times what the entire Dark Skies pilot cost.
 
 [01:09:13] Art Bell:  
 All right. Well, here's a good question: If Dark Skies, after the end of the first season, is a big hit,
@@ -986,7 +986,7 @@ Sure.
 Any reaction to the recent news that Superman is marrying Lois Lane? Is that a mistake?
 
 [01:10:13] Bryce Zabel:  
-Well, you know, in the world of television, there is a sort of a phrase that you you you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years.
+Well, you know, in the world of television, there is a sort of a phrase that you have to keep up that unresolved sexual tension or UST, and that's what Lois and Clark have had for three seasons, and that's what Lois Lane and Clark Kent in the comic books have had for over 60 years.
 
 [01:10:32] Art Bell:  
 Exactly.
@@ -1418,7 +1418,7 @@ I don't think it's at all over because-
 No.
 
 [01:32:40] Art Bell:  
-The other day, for example, yesterday we went from 150 soldiers exposed to some sort of nerve agent in the Gulf War to about a hundred thousand.
+The other day, for example, yesterday we went from 150 soldiers exposed to some sort of nerve agent in the Gulf War to about 100,000.
 
 [01:32:51] Bryce Zabel:  
 Well, that's a great example of- so is it any more outrageous that they would have covered up a spacecraft that crashed in Roswell? In fact, it's far less outrageous.
@@ -2987,7 +2987,7 @@ And I was thinking that if everything is going in this circle and humans have al
 Well, soul catchers will be implants. There's no question about that. So your speculation is reasonable.
 
 [02:37:24] Caller 33:  
-So, and I just thought I'd just say that, and then and I was wondering I I I've been listening you for a couple of months now, and it seems like you have people who call in and harass you a lot. And I
+So, and I just thought I'd just say that, and then and I was wondering I've been listening you for a couple of months now, and it seems like you have people who call in and harass you a lot. And I
 
 [02:37:38] Art Bell:  
 No more than normal. I've been getting harassed like this for 13 years. I'm used to it.
@@ -4157,7 +4157,7 @@ And this is what our message has been saying over and over again. You just have 
 Okay.
 
 [03:14:57] Caller 51:  
-After receiving our message, you know now that you're not alone. We've been observing you for over 20,000 years before the death of your known savior. From the date on, and without your knowledge, we've been over time providing defense to your world. After the invasion of Jogan, which ended all but two young lifeforms on your sister planet Mars, thirteen hundred years ago, after the rebuilding of their Jogan Empire, massive invasions of thirteen sectors have ended in destruction to less advanced civilizations. Seventy six planets, which make up the United Planets to the Federation, is spread too thin among the stars. Your planet has proved to be to be advancing rapidly in knowledge and wise, wise creativity. We now call upon you to turn your attentions and resources to space technology.
+After receiving our message, you know now that you're not alone. We've been observing you for over 20,000 years before the death of your known savior. From the date on, and without your knowledge, we've been over time providing defense to your world. After the invasion of Jogan, which ended all but two young lifeforms on your sister planet Mars, 1,300 years ago, after the rebuilding of their Jogan Empire, massive invasions of thirteen sectors have ended in destruction to less advanced civilizations. 76 planets, which make up the United Planets to the Federation, is spread too thin among the stars. Your planet has proved to be to be advancing rapidly in knowledge and wise, wise creativity. We now call upon you to turn your attentions and resources to space technology.
 
 [03:15:50] Art Bell:  
 Are we now ready to join the Federation?

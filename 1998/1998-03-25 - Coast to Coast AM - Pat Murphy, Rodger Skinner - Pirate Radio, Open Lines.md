@@ -309,7 +309,7 @@ and three channels down the other way. Well, under my proposal, due to the fact 
 You're correct; they're not needed. Yes, you're right,
 
 [00:17:43] Rodger Skinner:  
-And this was proven as I point out in my petition. I took the time to do my homework, and I quoted from the short space grandfathered FM station proceeding of a couple years ago, whereby one engineering firm after another stated the same thing that that these rules are superfluous. In fact, you've had hundreds of full power stations operating for years nationwide on second and third adjacent channels that are currently taboo to a new station.
+And this was proven as I point out in my petition. I took the time to do my homework, and I quoted from the short space grandfathered FM station proceeding of a couple years ago, whereby one engineering firm after another stated the same thing that these rules are superfluous. In fact, you've had hundreds of full power stations operating for years nationwide on second and third adjacent channels that are currently taboo to a new station.
 
 [00:18:14] Art Bell:  
 All right, listen. We're running out of time. I want to ask you about something here, and it is the following: Have you considered the possibility of setting aside a certain portion of the spectrum, perhaps adjacent to the present FM band, or somewhere else in the VHF range, where you would allow people to put on broadcast stations, virtual anarchy, put on what you want, do what you want, in this spectrum only, and then begin to offer radios to people that would receive it. I mean, that is another possibility. Had you thought of that?
@@ -1870,7 +1870,7 @@ That's right.
 All right. If somebody came along with a big signal, not 20,000 watts, but big enough to be clobbering some of your coverage area with some sort of blasphemous pirate station, you'd, you, you'd, you'd really be ticked.
 
 [01:30:24] Pat Murphy:  
-Well, but I think that that the proper means of dealing with that would be what deal with it is a property right and go through a local court to actually counter that. I don't know that the FCC is serving the function that it was ever intended to do. I mean, they're getting into culture control, and I'm not a big Howard Stern fan. I do find him humorous at times.
+Well, but I think that the proper means of dealing with that would be what deal with it is a property right and go through a local court to actually counter that. I don't know that the FCC is serving the function that it was ever intended to do. I mean, they're getting into culture control, and I'm not a big Howard Stern fan. I do find him humorous at times.
 
 [01:30:50] Art Bell:  
 Ah, Howard's funny,

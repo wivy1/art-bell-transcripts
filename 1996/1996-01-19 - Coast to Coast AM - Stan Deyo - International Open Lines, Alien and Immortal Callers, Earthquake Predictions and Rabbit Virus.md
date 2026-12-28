@@ -3687,7 +3687,7 @@ Covered my face a lot.
 Do you have any idea what made you immortal?
 
 [03:01:23] Caller 32 (Gabriella):  
-I don't. That's the part that I I I want to. I'm trying to learn more about. I as I said before, I went into some sort of journey. I can I know that my soul or whatever it was in me went on a personal journey of some sort, and I came back with a message of some sorts. I really can't say, but I can tell you that there are other beings out there, and they're that are like myself.
+I don't. That's the part that I want to. I'm trying to learn more about. I as I said before, I went into some sort of journey. I can I know that my soul or whatever it was in me went on a personal journey of some sort, and I came back with a message of some sorts. I really can't say, but I can tell you that there are other beings out there, and they're that are like myself.
 
 [03:01:46] Art Bell:  
 I'm told that,

@@ -3699,7 +3699,7 @@ Come on, not at the range of an AR-15.
 It depends on the size of the magazine of how many rounds each weapon.
 
 [03:02:12] Caller 51 (Charlie):  
-Well, again, again, this is about taking a stand. You know something? You could go to Japan, for example, and you could say, "All right, everybody has a has a right to own a gun. Every you can own any type of gun you want, and you would still not have the amount of gun deaths that we have here. Why? Because it's the mentality of the people in this country, and that's what we want to change.
+Well, again, again, this is about taking a stand. You know something? You could go to Japan, for example, and you could say, "All right, everybody has a right to own a gun. Every you can own any type of gun you want, and you would still not have the amount of gun deaths that we have here. Why? Because it's the mentality of the people in this country, and that's what we want to change.
 
 [03:02:32] Caller 50 (Doctor Democrat):  
 Let me ask you a question, Charlie. Do you believe people have a right to bear arms?

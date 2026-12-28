@@ -767,7 +767,7 @@ White House is denying any involvement in the attempted coup of Venezuelan Presi
 It's only that Chavez was a great admirer of Fidel Castro, who the administration loathes, and of course the administration wasn't particularly happy when Chavez said yes, the bombing of the World Trade Center was an act of terrorism, but so was the bombing of Kabul, where a number of children, Afghan children, were killed by U.S. air bombs.
 
 [00:57:05] Jason Walker:  
-FDA has approved a drug that reduces the appearance of wrinkles. Botox, a low concentration preparation of botulism, and costs more than $400. Controversial treatment can last six to eight months. Actor Robert Urich has died of cancer. He starred in Vegas and Spencer for Hire. He was fifty-five. This is USA Radio News.
+FDA has approved a drug that reduces the appearance of wrinkles. Botox, a low concentration preparation of botulism, and costs more than $400. Controversial treatment can last six to eight months. Actor Robert Urich has died of cancer. He starred in Vegas and Spencer for Hire. He was 55. This is USA Radio News.
 
 [00:58:00] Jason Walker:  
 Record-breaking springtime heat in New York City.
@@ -1490,7 +1490,7 @@ You could certainly get to Mars, depending upon what kind of technology he's pus
 Sure.
 
 [01:44:02] Richard C. Hoagland:  
-He says the U.S. Navy has been operating nuclear-powered vessels since 1955. In that time, the Navy has sailed more than 120 million miles without incident, and has safely operated these efficient power generators for more than five thousand reactor years. And throughout that time, the Navy has designed more compact, safer, and more efficient reactors, which last the 40-year life of the vessels without refueling.
+He says the U.S. Navy has been operating nuclear-powered vessels since 1955. In that time, the Navy has sailed more than 120 million miles without incident, and has safely operated these efficient power generators for more than 5,000 reactor years. And throughout that time, the Navy has designed more compact, safer, and more efficient reactors, which last the 40-year life of the vessels without refueling.
 
 [01:44:33] Art Bell:  
 Yeah, but I will add this, Richard. There is a little difference. I mean, after all, you crack a bottle of champagne on a ship, and it slides into the water. It doesn't have to blast into space. There is that.

@@ -194,7 +194,7 @@ And I'll see just faces, random faces, and it's not faces. Yeah, they're like ec
 You're really-you're going to quit your job?
 
 [00:27:51] Caller 1:  
-Oh yeah. Well, I started my own company. It had-it had very little to do with what was going on.
+Oh yeah. Well, I started my own company. It had very little to do with what was going on.
 
 [00:27:55] Art Bell:  
 Oh, okay.
@@ -209,7 +209,7 @@ Maybe. Well, now wait a minute. Let's think about this causal relationship. You 
 Right.
 
 [00:28:15] Art Bell:  
-Has it-has it occurred to you that whatever entity is there is objecting to your leaving, having given notice?
+Has it occurred to you that whatever entity is there is objecting to your leaving, having given notice?
 
 [00:28:27] Caller 1:  
 This is exactly what I was thinking.
@@ -2178,7 +2178,7 @@ Well, one of the things I don't tell them unless they start asking me questions 
 Like what?
 
 [02:15:23] Albert Taylor:  
-You know, like how did what did I do in other like this one question came from a guy? What did I do in other lives that brought me to this point that I needed to commit murder or hurt this individual? Because what what he what he says and he said it to me in his letter was after the actual crime was committed, he felt as if he watched someone else do it, and now he was someone different and very remorseful. So he couldn't understand that what was guiding him to make this, to create, you know, to commit this heinous act.
+You know, like how did what did I do in other like this one question came from a guy? What did I do in other lives that brought me to this point that I needed to commit murder or hurt this individual? Because what he says and he said it to me in his letter was after the actual crime was committed, he felt as if he watched someone else do it, and now he was someone different and very remorseful. So he couldn't understand that what was guiding him to make this, to create, you know, to commit this heinous act.
 
 [02:15:55] Art Bell:  
 You and I-
@@ -2397,7 +2397,7 @@ All of $8. It's a good deal. It has an epilogue that brings it up to date that I
 Oh, no kidding.
 
 [02:32:13] Albert Taylor:  
-That I added to it, which is, it talks about the new book also To Hell and Back in it. The old hardbound hardback is still available. Soon to soon to not be available as soon as the paperback hits.
+That I added to it, which is, it talks about the new book also To Hell and Back in it. The old hardbound hardback is still available. Soon to not be available as soon as the paperback hits.
 
 [02:32:27] Art Bell:  
 So in other words, people would be actually wise if they can get the hardbound edition to grab that because it's not going to be around.
@@ -3515,7 +3515,7 @@ No. All right. So conversely, my bet would be that you're scared to death of you
 You bet I am.
 
 [03:26:04] Albert Taylor:  
-Well, you know, it's a it's a it's an experience that we have no conscious memory of. So it's very new. We don't know what's going to happen. It's like being on a roller coaster and you're coming to the edge of a cliff. You don't know what's down there. So that's when you start feeling all that exhilaration and that fear. But after many, and I, I, believe me, I was a big scary cat. I mean, I stayed. I went the first few times. I literally jumped out of my bed. I picked up all my covers and I went into the den and I stayed up all night long. So I, believe me, I understand fear. But after going to that door and checking it out many, many times, I became more relaxed, and I realized that the only negative experience I ever had was the only the fear that I brought into it. So it isn't necessarily the reality.
+Well, you know, it's an experience that we have no conscious memory of. So it's very new. We don't know what's going to happen. It's like being on a roller coaster and you're coming to the edge of a cliff. You don't know what's down there. So that's when you start feeling all that exhilaration and that fear. But after many, and I, I, believe me, I was a big scary cat. I mean, I stayed. I went the first few times. I literally jumped out of my bed. I picked up all my covers and I went into the den and I stayed up all night long. So I, believe me, I understand fear. But after going to that door and checking it out many, many times, I became more relaxed, and I realized that the only negative experience I ever had was the only the fear that I brought into it. So it isn't necessarily the reality.
 
 [03:26:51] Albert Taylor:  
 Well, it take. I can only say after a while, and and I've taught taught this to people all over the world. I've been in Greece, you name it, and it's all the same thing. After the people get used to it, it ceases to be a frightening experience.

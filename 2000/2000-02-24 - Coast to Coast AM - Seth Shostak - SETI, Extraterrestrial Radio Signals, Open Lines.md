@@ -1547,7 +1547,7 @@ Just not to see a Lucy, not to hear Lucy, just to pick up the carrier, so you kn
 Gotcha.
 
 [01:46:35] Seth Shostak:  
-And you'd need a couple of thousand acres covered with yagi antennas if you were 60 light years away. So that's a you know that's a pretty that's a pretty big antenna, of course. But it's not an impossible antenna. I mean, if you're serious about it, or if you've got this antenna in space or something, and you have some way of building really large antennas, you could do it, you could do it, but you would do much better at that distance to try and look for our military radars, which began to appear in the 1950s. They're a lot more conspicuous.
+And you'd need a couple of thousand acres covered with yagi antennas if you were 60 light years away. So that's a you know that's a pretty big antenna, of course. But it's not an impossible antenna. I mean, if you're serious about it, or if you've got this antenna in space or something, and you have some way of building really large antennas, you could do it, you could do it, but you would do much better at that distance to try and look for our military radars, which began to appear in the 1950s. They're a lot more conspicuous.
 
 [01:47:05] Art Bell:  
 So they'd probably notice those at 60 light years.
@@ -1715,7 +1715,7 @@ It's certainly possible. Yeah.
 Now,
 
 [01:56:40] Seth Shostak:  
-Mind you, it's not such a concern to me that signals that we're looking for here we assume are traveling at the speed of light, all right? Because you know, even even the farthest star in the Milky Way galaxy on the other side of the galaxy, right? The other side of town, as it were. The other side of town is a hundred thousand light years away, and you know that's that's a that's a bit of a distance. That's a
+Mind you, it's not such a concern to me that signals that we're looking for here we assume are traveling at the speed of light, all right? Because you know, even even the farthest star in the Milky Way galaxy on the other side of the galaxy, right? The other side of town, as it were. The other side of town is a hundred thousand light years away, and you know that's a bit of a distance. That's a
 
 [01:57:03] Art Bell:  
 100,000 years to get there at the speed. Yeah,
@@ -2146,7 +2146,7 @@ Yes. Okay. Well, as you know, I don't think they are here. It would be great if 
 You're right in that it has not happened so far. But couldn't you do the math on it and probably come up with some sort of number that would say it's as possible as our getting a signal from 100 light years away, or other numbers on your side?
 
 [02:25:04] Seth Shostak:  
-No, I I don't I don't know on what side the numbers are because unfortunately you know this is pretty hard to predict. It's kind of like you know asking Chris Columbus, what do you think the numbers are that you're going to run into a continent before you get to Japan? And there's no way he can really know that.
+No, I don't know on what side the numbers are because unfortunately you know this is pretty hard to predict. It's kind of like you know asking Chris Columbus, what do you think the numbers are that you're going to run into a continent before you get to Japan? And there's no way he can really know that.
 
 [02:25:24] Art Bell:  
 Okay, but you do concede that there have been some very high quality sightings by NORAD, by all kinds of legitimate organizations that are that observe this kind of thing, and they've seen things in the atmosphere that are simply unaccountable. I cannot be accounted for.

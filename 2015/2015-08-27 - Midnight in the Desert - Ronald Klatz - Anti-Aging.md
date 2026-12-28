@@ -386,7 +386,7 @@ That contrasts with women living in South Dakota, who happen to be American Indi
 Wow!
 
 [00:32:13] Ronald Klatz:  
-So that's a twenty-something, almost twenty-five-year anti-aging dividend.
+So that's a twenty-something, almost 25-year anti-aging dividend.
 
 [00:32:18] Art Bell:  
 Okay, now here's the problem I see with what you've said. I lived actually as much of my adult life in Asia, Japan, Okinawa, the Philippines, all Vietnam.
@@ -506,7 +506,7 @@ With an IV in your arm and a tube up your nose.
 Right, right, right.
 
 [00:36:49] Ronald Klatz:  
-You know, feeling and looking like a great 65-year-old when you're seventy-five, eighty-five, maybe ninety-five.
+You know, feeling and looking like a great 65-year-old when you're 75, 85, maybe 95.
 
 [00:36:56] Art Bell:  
 Sounding good. All right, let's discuss Lex, the wonder dog. Okay. That seems like quite a jump from where we just were, but I guess it relates somehow. How?

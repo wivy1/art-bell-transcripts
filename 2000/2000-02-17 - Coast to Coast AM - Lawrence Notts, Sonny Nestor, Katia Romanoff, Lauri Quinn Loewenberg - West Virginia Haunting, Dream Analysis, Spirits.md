@@ -704,7 +704,7 @@ I'm very doubtful.
 So you think it just might have been coincidence?
 
 [00:36:15] Lawrence Notts:  
-Yeah, I think that was coincidence. Their their main their main gig is to distress you till you can't sleep. During the day they don't mess with you, and whenever you try to lay down and get some rest of the night, that's that's when they start to-
+Yeah, I think that was coincidence. Their main gig is to distress you till you can't sleep. During the day they don't mess with you, and whenever you try to lay down and get some rest of the night, that's that's when they start to-
 
 [00:36:33] Art Bell:  
 Yeah, what they're doing, and then, uh-
@@ -833,7 +833,7 @@ I'm forty-nine.
 Forty-nine. During any of this, Lawrence, did you worry that you might get killed?
 
 [00:47:29] Lawrence Notts:  
-Well, yes, it was it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, "Don't take this as a joke." He said, "These things, when they show up, he said, 'They more showed up in the United States this year than ever before.' But he said, "When they get tired playing mind games with, he said, 'They'll kill you.'" He says, "It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, "Well, what can I do to save myself?" He said, "I can't guarantee you nothing, but wear a cross." He said, "Everybody messes with demon ghosts wears crosses." He said, "I can't guarantee it won't keep you alive, but he said, '
+Well, yes, it was frightful. After I talked to Todd Barker, I sort of tried to laugh it off, and he said, "Don't take this as a joke." He said, "These things, when they show up, he said, 'They more showed up in the United States this year than ever before.' But he said, "When they get tired playing mind games with, he said, 'They'll kill you.'" He says, "It's not unusual to have several people killed where these things is at." And that's that. gave me a new outlook on things, and I said, "Well, what can I do to save myself?" He said, "I can't guarantee you nothing, but wear a cross." He said, "Everybody messes with demon ghosts wears crosses." He said, "I can't guarantee it won't keep you alive, but he said, '
 
 [00:48:17] Art Bell:  
 No,
@@ -1148,7 +1148,7 @@ You're there. Okay. Obviously, I want to get both of your impressions, but Dr. K
 I've dealt with possessions, a few in my time, and exorcisms, only a few, but enough to be somewhat comfortable with the concept. But that scared me. I mean, I had, I had goosebumps. That was frightening. He was obviously under acute psychological distress from this, and of course, a depth psychologist would say it's his subconscious; he's projecting, blah blah blah. But as a parapsychologist, I do believe that these entities exist. My advice to him:
 
 [01:05:23] Art Bell:  
-Listen, I asked him about that. But you've got to bear in mind: in the first hour, that which you didn't hear was a friend of his that lives a few miles away. They've known each other since you know early school days. His friend sent me the email. I brought his friend on the air. His friend saw this stuff happen. It even it even happened to his friend.
+Listen, I asked him about that. But you've got to bear in mind: in the first hour, that which you didn't hear was a friend of his that lives a few miles away. They've known each other since you know early school days. His friend sent me the email. I brought his friend on the air. His friend saw this stuff happen. It even happened to his friend.
 
 [01:05:45] Katia Romanoff:  
 See, he's got a witness. Like you said, it should be documented.
@@ -1376,7 +1376,7 @@ He sounded so sincere.
 Yeah, I don't think I. I'm. I'm almost personally ruling that out. Just.
 
 [01:18:50] Katia Romanoff:  
-But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a- you're a healthy skeptic yourself. And that's that. Your skepticism helps you keep in touch, keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
+But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a healthy skeptic yourself. And that's that. Your skepticism helps you keep in touch, keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
 
 [01:19:22] Art Bell:  
 Oh yes. Well, look. When these things have happened to you. Your life changes. I mean, when you see certain things and certain things occur to you, which they have to me in my life. If you ignore them, you're an idiot.
@@ -3251,7 +3251,7 @@ Well, what's going on? What's going on right now? Here's why it bothered me. All
 Really,
 
 [03:15:54] Art Bell:  
-You know, I'd like to say I'm surprised and that's silly because they don't have tornadoes in Phoenix. To which I would now add, usually. Huh. I I appreciate I appreciate the call. I mean, what else can you say? Hi there, Wildcard Line. You're on the air.
+You know, I'd like to say I'm surprised and that's silly because they don't have tornadoes in Phoenix. To which I would now add, usually. Huh. I appreciate the call. I mean, what else can you say? Hi there, Wildcard Line. You're on the air.
 
 [03:16:11] Caller 11:  
 Oh, let me turn my radio down.

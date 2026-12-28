@@ -242,7 +242,7 @@ They use two tones out of six.
 So you began to get very interested, I presume, in, I mean, the word is hacking, in trying to figure out how the phone company worked. In the meantime, had you begun to make a whole lot of long distance calls and-
 
 [00:29:10] John Draper:  
-Initially, when I first discovered it, when- when the- when the idea occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long-distance calls. There's nobody to call. I mean, I-
+Initially, when I first discovered it, when the idea occurred to me, I just completely went off the wall. I was bouncing off the walls, real happy that I was able to do it. After about the first few calls, where I called a few of my buddies back in the Air Force that I knew, you know, it started getting old, and I just thought I just stopped making long-distance calls. There's nobody to call. I mean, I-
 
 [00:29:37] Art Bell:  
 In other words-
@@ -974,7 +974,7 @@ And so what you probably got was a one-way trunk where you could hear them, but 
 Exactly right. And so you had the ability somehow to...
 
 [00:53:30] John Draper:  
-Well, yeah, of course, with with with our with the technology that we had, if we had the ability of jumping in on a line if it's busy, it was the same kind of thing that the emergency operators used to tell the party
+Well, yeah, of course, with our with the technology that we had, if we had the ability of jumping in on a line if it's busy, it was the same kind of thing that the emergency operators used to tell the party
 
 [00:53:42] Art Bell:  
 Oh.
@@ -1409,7 +1409,7 @@ Universities of crime, and you were a professor.
 To some extent.
 
 [01:06:59] Art Bell:  
-Oh, gee. How long were you in in in school?
+Oh, gee. How long were you in school?
 
 [01:07:03] John Draper:  
 Well, I was sentenced to four months in
@@ -1831,7 +1831,7 @@ Wait, let me explain here. Okay, give me my chance.
 Okay.
 
 [01:19:43] John Draper:  
-All right. The second time, 1976 it was, I got visited by a very, very persistent individual down in the Los Angeles area, who just begged to come up and have me help him with his blue box. To get this guy off my back, I consented to having him come and visit me, provided that he would never bring the blue box in my presence or or keep it taken into my house for any reason. I agreed to meet him at at a at a place in a place far away from where I was.
+All right. The second time, 1976 it was, I got visited by a very, very persistent individual down in the Los Angeles area, who just begged to come up and have me help him with his blue box. To get this guy off my back, I consented to having him come and visit me, provided that he would never bring the blue box in my presence or or keep it taken into my house for any reason. I agreed to meet him at a place in a place far away from where I was.
 
 [01:20:21] Art Bell:  
 You were just going to talk to him.

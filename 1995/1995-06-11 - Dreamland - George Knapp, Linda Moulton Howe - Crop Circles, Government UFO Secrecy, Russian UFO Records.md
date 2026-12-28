@@ -364,7 +364,7 @@ Well, that message came through loud and clear. And you know, I've- I don't know
 
 George, hold on one moment. We'll be right back to you. That really is some story. You're listening to Dreamland.
 
-Many of you helped. We gave out phone numbers for C. Crane. You know, it's a brand new C. Crane Company catalog out finally. Seventy-nine pages of the- what I call the Bible of radio, and we got 6,000 calls. It was all that we could handle, and a lot of people missed it. So if you want a catalog now, tonight is your last chance. It must be postdated by tomorrow. Postdated by tomorrow.
+Many of you helped. We gave out phone numbers for C. Crane. You know, it's a brand new C. Crane Company catalog out finally. 79 pages of the- what I call the Bible of radio, and we got 6,000 calls. It was all that we could handle, and a lot of people missed it. So if you want a catalog now, tonight is your last chance. It must be postdated by tomorrow. Postdated by tomorrow.
 
 But here's the deal. Here's the deal. You write them a letter or a postcard. Simply request a catalog, and for your trouble, you will get a free catalog, and you will get a free little coupon worth $3.20 toward the purchase of anything at all in the catalog, and they'll include that just for your asking. So send a postcard or a letter or something to the Crane Company, C-R-A-N-E, Crane Company, Fortuna, California, F-O-R-T-U-N-A, F-O-R-T-U-N-A, Fortuna, California, zip code 95540-2350. That's the Crane Company, Fortuna, California, zip code 95540-2350.
 

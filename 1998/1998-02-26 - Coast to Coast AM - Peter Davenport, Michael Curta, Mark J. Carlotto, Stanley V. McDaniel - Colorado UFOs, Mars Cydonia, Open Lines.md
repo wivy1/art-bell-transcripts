@@ -656,7 +656,7 @@ It's a little hard to believe.
 Yeah, it is. It's pretty amazing, Mark.
 
 [01:04:05] Mark J. Carlotto:  
-Not really, Art, because scientists in a particular discipline subscribe to only those journals for that discipline, and the journals that that are read by the planetary scientists have rejected our papers, papers by myself, Brian O'Leary, and others. So what we've done over the years is we've published in other peer-reviewed journals that are outside of the planetary community, so they haven't read them, but they're there. They've been reviewed and they've gone through the same scrutiny that that their own publications have, but just simply in different journals.
+Not really, Art, because scientists in a particular discipline subscribe to only those journals for that discipline, and the journals that are read by the planetary scientists have rejected our papers, papers by myself, Brian O'Leary, and others. So what we've done over the years is we've published in other peer-reviewed journals that are outside of the planetary community, so they haven't read them, but they're there. They've been reviewed and they've gone through the same scrutiny that that their own publications have, but just simply in different journals.
 
 [01:04:42] Stanley V. McDaniel:  
 Now, Dr. Boyce, who was there at the meeting, Joseph Boyce, who's a planetary scientist, I believe he's in charge of a lunar mission right now. He was at the meeting, and Dr. Horace Crater put before him one of Mark Carlotto's very fine enhancements of the whole Cydonia area. It's the one that's on the cover of his new edition of his book. In fact, the color enhancement, and he pointed out that Dr. Boyce just kept looking at it for the whole hour we were there, like he'd never seen anything that good before?
@@ -3308,7 +3308,7 @@ Thank God.
 I don't need them. And most talk show hosts would find out they don't really need them.
 
 [03:21:03] Caller 25:  
-I wanted to say, isn't it ironic that that only the truth comes out at night through your show for the most part, and we're waiting for the truth to see the light of day.
+I wanted to say, isn't it ironic that only the truth comes out at night through your show for the most part, and we're waiting for the truth to see the light of day.
 
 [03:21:16] Art Bell:  
 Well, look, I don't know if it's the truth. What you have here is a true open forum. Now, what you have during a lot of other talk shows are two or three hours of agenda.

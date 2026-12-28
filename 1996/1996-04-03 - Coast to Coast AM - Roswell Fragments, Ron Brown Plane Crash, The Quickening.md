@@ -289,7 +289,7 @@ Yeah.
 But I think that's what makes this country great, is the fact that people are treated better in this country. The fact that we do look at justice in this country.
 
 [00:22:43] Art Bell:  
-You know, it really rankles me. I, I, I think lately you've been calling me up and agreeing with me just to rankle me, haven't you?
+You know, it really rankles me. I think lately you've been calling me up and agreeing with me just to rankle me, haven't you?
 
 [00:22:49] Caller 6 (Charlie Liberal):  
 No, I think there's a, I think that you and I tend to disagree more on the, not really on the social, the social end of it.

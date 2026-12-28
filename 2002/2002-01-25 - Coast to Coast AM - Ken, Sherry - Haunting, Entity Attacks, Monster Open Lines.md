@@ -761,7 +761,7 @@ Yeah, the hole's filled in.
 How much of a hole had you dug?
 
 [00:41:57] Ken:  
-I dug it like it's two and a half feet around by 3 feet
+I dug it like it's 2.5 feet around by 3 feet
 
 [00:42:00] Art Bell:  
 That's a big hole.
@@ -1456,7 +1456,7 @@ So this this was a good money-making venture for you.
 Well, I had the time of my life because I carved bone and ivory, and I-I got some just tons of neat material to work. And I did. I made it. I made a no. I made a couple thousand dollars, and I got some really good contacts. But I got word of mouth from my friend who is the fossil collector that they there were some the meat had been frozen and thawed, but they were able to inside one of the bones get some of these spore cells and cultivate them. So I just thought it was kind of going along. I tried to call you a couple times when you were talking about cloning, but
 
 [01:21:07] Art Bell:  
-Yeah how how how do you feel about being part of this? I mean,
+Yeah how do you feel about being part of this? I mean,
 
 [01:21:11] Caller 2 (Chuck):  
 Well, you know, I have real mixed feelings. I don't believe that humans should be cloned. I don't think it's something we need to do. And hopefully, maybe this research.
@@ -2479,7 +2479,7 @@ Yes, I recall.
 Okay, because I haven't heard those. I've heard the about the supernova, and he says it's 100 some days until something happens.
 
 [02:09:02] Art Bell:  
-Yeah. Well, why worry about that when I had a caller just a little while ago who said later today at six something or another six fifty-seven p.m. Pacific time, this big giant comet's coming by, and is going to cause massive electrical storms here on Earth and and and murder most electronic equipment.
+Yeah. Well, why worry about that when I had a caller just a little while ago who said later today at six something or another six fifty-seven p.m. Pacific time, this big giant comet's coming by, and is going to cause massive electrical storms here on Earth and murder most electronic equipment.
 
 [02:09:22] Caller 11:  
 Because he says our government diverted it. Our government can barely put a man on the moon. You know, I don't believe that we can divert comets.
@@ -2551,7 +2551,7 @@ Proceed.
 You know, they talk about ghosts. I got a belief that they're on a mission to either scare or a mission to save. And in my case, they saved me. By the way, I'm calling. I'm Dave from calling from Hawaii. And as a child, I was raised in Japan as a missionary kid, and we lived about a quarter mile from the railroad tracks. And it's back then it's those locomotives are huge, 100 feet long.
 
 [02:15:57] Art Bell:  
-What what what part of Japan were you in?
+What part of Japan were you in?
 
 [02:16:00] Caller 12 (Dave):  
 About 50 miles north of Tokyo.

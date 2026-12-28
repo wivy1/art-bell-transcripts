@@ -428,7 +428,7 @@ Yes, well there are a lot of specific questions that arise. There is no one obje
 Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that atmosphere?
 
 [01:04:03] Tom Van Flandern:  
-Well, to lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
+Well, to lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
 
 [01:04:37] Art Bell:  
 It is, but let us define big trouble. If we were hit by, say, an asteroid 5 miles wide made of very dense material, what would result be?

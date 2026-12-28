@@ -104,7 +104,7 @@ In other words, if you're producing a really dense current, you know, a very tre
 Right?
 
 [00:11:29] Charles Cagle:  
-Sometimes portions of that channel can become constricted, and but the process of constriction really deals with the fact that the charges are all attractively interacting one another. Now this goes against what people have been saying, you know, because you know you have a ham operator's license, and you know you had to study a certain amount of electronic theory and underlying the fundamental stone that underlies most modern physics is Coulomb's law. Well, it turns out that Coulomb's law isn't actually a general case; it's a special case, and it only deals with charges that that have lots of relative motion.
+Sometimes portions of that channel can become constricted, and but the process of constriction really deals with the fact that the charges are all attractively interacting one another. Now this goes against what people have been saying, you know, because you know you have a ham operator's license, and you know you had to study a certain amount of electronic theory and underlying the fundamental stone that underlies most modern physics is Coulomb's law. Well, it turns out that Coulomb's law isn't actually a general case; it's a special case, and it only deals with charges that have lots of relative motion.
 
 [00:12:20] Art Bell:  
 Okay, you're losing me a little.
@@ -1214,7 +1214,7 @@ Okay. And as for your guest, Charles, very interesting, very interesting subject
 I think that I understand the nature of your question. Yeah, if it began as a mile high at the shore, how worried should you be? How far inland?
 
 [01:34:09] Charles Cagle:  
-Well, you know, it really depends on what your shoreline looks like, what the continental shelf off of Massachusetts looks like, and the direction of the wave. And I really couldn't tell you if it hits the shore. You know, I'm not going to say that it's going to actually come ashore at a mile high. I'm saying that there are instances, and there are topographies or, you know, seafloor topographies that that are conducive to producing such waves when they come ashore. Now, whether that's true off of Massachusetts, I don't know. So, you know, you could, you might be safe, you know, along the seashore, or you might not be safe, you know, 50 miles inland, depending on what altitude you're at.
+Well, you know, it really depends on what your shoreline looks like, what the continental shelf off of Massachusetts looks like, and the direction of the wave. And I really couldn't tell you if it hits the shore. You know, I'm not going to say that it's going to actually come ashore at a mile high. I'm saying that there are instances, and there are topographies or, you know, seafloor topographies that are conducive to producing such waves when they come ashore. Now, whether that's true off of Massachusetts, I don't know. So, you know, you could, you might be safe, you know, along the seashore, or you might not be safe, you know, 50 miles inland, depending on what altitude you're at.
 
 [01:34:50] Art Bell:  
 Yeah, exactly. West of the Rockies, you're on the air with Charles Cagle. Good morning. Where are you, please?

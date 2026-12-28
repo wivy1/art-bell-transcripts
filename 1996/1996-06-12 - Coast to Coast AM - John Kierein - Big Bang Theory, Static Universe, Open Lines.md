@@ -713,7 +713,7 @@ Okay. The first part had to do with Freddie Hoyle's steady state theory, and Fre
 Like a spontaneous generation of hydrogen.
 
 [01:14:47] John Kierein:  
-Yeah, that's basically what he came up with. You know that I don't think I don't need those ideas when I use that the redshift is due to the Compton effect instead of the Doppler effect, and the universe is not stretching apart anymore, and so I don't have to introduce this concept, and I can still retain Fred's ideas of a perfect cosmological principle. The other part having to do with whether a heavier mass would produce a bigger shift, it turns out that the Compton effect is inversely proportional to the mass, and so it's a bigger effect for electrons than it is for more massive objects like protons and so forth, which is seventeen hundred and fifty times as big as an electron, or seventeen forty-seven, or whatever it is. And so the smaller particles, when they hit, when the photons hit them, actually pick up more energy than the heavier particles, and so therefore they produce the bigger red shift.
+Yeah, that's basically what he came up with. You know that I don't think I don't need those ideas when I use that the redshift is due to the Compton effect instead of the Doppler effect, and the universe is not stretching apart anymore, and so I don't have to introduce this concept, and I can still retain Fred's ideas of a perfect cosmological principle. The other part having to do with whether a heavier mass would produce a bigger shift, it turns out that the Compton effect is inversely proportional to the mass, and so it's a bigger effect for electrons than it is for more massive objects like protons and so forth, which is 1,750 times as big as an electron, or 1,747, or whatever it is. And so the smaller particles, when they hit, when the photons hit them, actually pick up more energy than the heavier particles, and so therefore they produce the bigger red shift.
 
 [01:15:49] Art Bell:  
 All right, caller?
@@ -1585,7 +1585,7 @@ Yes, sir.
 But if a roughly equal number of white churches and black churches have been burned in the South, and you consider that the black population is about between 10 and maybe 14% per capita, there's an awful lot more black churches burning than white.
 
 [02:14:20] Caller 24:  
-Oh, I agree. I think it's regardless. It's totally totally wrong. Period. But it was it's just something that has not been mentioned very much that they are also. I think a couple of days ago, what fifty-one, twenty-six black and twenty-five white.
+Oh, I agree. I think it's regardless. It's totally totally wrong. Period. But it was it's just something that has not been mentioned very much that they are also. I think a couple of days ago, what 51, 26 black and 25 white.
 
 [02:14:39] Art Bell:  
 Yep.

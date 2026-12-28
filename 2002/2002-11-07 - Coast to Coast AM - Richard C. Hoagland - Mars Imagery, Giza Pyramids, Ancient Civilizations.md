@@ -757,10 +757,10 @@ Of course.
 If this was a city on Mars, and you know, I think clearly, even I can concede that's what it was. When was it a city?
 
 [00:51:13] Richard C. Hoagland:  
-What a heck of a good question. That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of half a million to 300,000 years ago. It was not yesterday. And you know, when I initially proposed that,
+What a heck of a good question. That's why we have to go back. Our alignment data, the geometry that I've been talking about for years. If you stand in the center of the pyramid complex, which is off the frame to the left there, and you look across the face to that linear feature on the other side called the cliff, there is a solstice alignment. We're going to talk a bit about the solstices later on tonight, and that alignment says that that thing, whatever was done there, was done in the order of 500,000 to 300,000 years ago. It was not yesterday. And you know, when I initially proposed that,
 
 [00:51:55] Art Bell:  
-From 300,000 to a half million?
+From 300,000 to 500,000?
 
 [00:51:57] Richard C. Hoagland:  
 Somewhere in that order of magnitude, I'm betting closer to 300,000.
@@ -1372,7 +1372,7 @@ And what do you think? And when the clock gets to 2012, Richard, what happens?
 I don't know. I just know there's a clock. Now, Chris Carter, in his last X-Files episode, claimed that's when open contact is established. Given that the contact will probably come from members of our own family, meaning blood relations out there among the stars and planets, if the ruins we're looking at on Mars are what I think they are, I could see that there has to be foreshadowing. There has to be foundation laid. There has to be general cultural awareness of the possibility. Otherwise, there would be one hell of a shock.
 
 [01:19:47] Art Bell:  
-Well, let's look at Brookings for a moment. I can understand that if ships were, you know, to begin to land in our biggest cities all around the world, there would be panic on a level that would be unacceptable. Just about everybody who thought about it would think it would be unacceptable. On the other hand, if news of an ancient civilization a half million years ago that existed on Mars were suddenly to come to light, shocking and interesting and fascinating and intriguing and thought-provoking as that might be, there is nothing particularly threatening about a bunch of skeletons on Mars.
+Well, let's look at Brookings for a moment. I can understand that if ships were, you know, to begin to land in our biggest cities all around the world, there would be panic on a level that would be unacceptable. Just about everybody who thought about it would think it would be unacceptable. On the other hand, if news of an ancient civilization 500,000 years ago that existed on Mars were suddenly to come to light, shocking and interesting and fascinating and intriguing and thought-provoking as that might be, there is nothing particularly threatening about a bunch of skeletons on Mars.
 
 [01:20:27] Richard C. Hoagland:  
 No, what's threatening, Art, is the libraries.
@@ -1387,7 +1387,7 @@ It's only threatening. It's only threatening when we go, open the door, and beli
 Yes,
 
 [01:20:44] Richard C. Hoagland:  
-It's incredibly high tech. It's not like Sumer. It's not like Egypt. Those are pale copies. Those are echoes down through time by humans, by terrestrials on this planet, who were mimicking through myths and legends and their architecture, the wonders and the fabulous nature of what they'd heard about, or maybe even seen an archive picture buried somewhere here on Earth, because you can imagine if folks did come here en masse, you know, half a million years ago or three hundred thousand,
+It's incredibly high tech. It's not like Sumer. It's not like Egypt. Those are pale copies. Those are echoes down through time by humans, by terrestrials on this planet, who were mimicking through myths and legends and their architecture, the wonders and the fabulous nature of what they'd heard about, or maybe even seen an archive picture buried somewhere here on Earth, because you can imagine if folks did come here en masse, you know, 500,000 years ago or 300,000,
 
 [01:21:16] Art Bell:  
 Yes,
@@ -2122,7 +2122,7 @@ Yes, he's doing very well.
 We're getting close to that magic date of 2012, and I said one of the models is that that's the year we make contact. Another model is that that's the year when they finally admit what you and I are discussing right now, namely that we're a lot older and a lot more extraordinary than we think, and we have much deeper roots in time and space and history than anybody has dared to believe.
 
 [01:57:22] Art Bell:  
-Well, that's a kind of contact, and I would say that while that would shake up a lot of people, I think the world would probably be able to live with it. I mean, it's an ancient, dead civilization. Yes, it will cause us to have discussions about our own roots, but it's not going to tear society into little pieces. Knowing that something half a million years old and dead is on Mars,
+Well, that's a kind of contact, and I would say that while that would shake up a lot of people, I think the world would probably be able to live with it. I mean, it's an ancient, dead civilization. Yes, it will cause us to have discussions about our own roots, but it's not going to tear society into little pieces. Knowing that something 500,000 years old and dead is on Mars,
 
 [01:57:44] Richard C. Hoagland:  
 Unless there is technology there which could be extraordinarily important here, you know we tend to turn every high technology into a weapon system.

@@ -212,7 +212,7 @@ Yes.
 And she's obviously telling the truth because in reverse it says practically the same thing. The house is on fire. Our house is on fire. And again.
 
 [00:18:39] Art Bell:  
-That to me is impossible. I understand that it is what it is, David, But how can the same thing be said in reverse as is said forward? It has to reach some sort of emotional pitch that that you can barely imagine for that to occur. I guess.
+That to me is impossible. I understand that it is what it is, David, But how can the same thing be said in reverse as is said forward? It has to reach some sort of emotional pitch that you can barely imagine for that to occur. I guess.
 
 [00:18:55] David John Oates:  
 That's the point I'm making. High emotion.

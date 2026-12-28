@@ -8,7 +8,7 @@
 By coming up here in a moment is PsiTech Major Ed Dames. Major Ed Dames worked in the U.S. government project, secret black project, to remote view. It was a 20-year government project, and Major Dames was in it for a substantial amount amount of time, actually. And they called him during his tenure tenure there. They called him Doctor Doom eventually, because of some of the things that he began to report to his superiors. Now, Doctor Ed Dames, Major Ed Dames comes to us tonight on the heels of two really, really big hits, two big hits. One, EgyptAir Flight 990. He said there was an altercation in the cockpit. There was a man involved. That Flight 990 was killed. Remember that. Next week, there it was in the headlines. Then, of course, the Egyptian government got involved, and you just don't hear a lot about it anymore, do you? Have you noticed that? Have you noticed the news blackout on Flight 990 news? Well, it's political, folks. The Egyptian government doesn't like it. So he hit that one dead on. I mean, dead on. You may recall that he predicted on the last program the loss of the second Mars probe, the Mars Polar Lander. Said he said would be lost, and I'll be damned if it's not gone. As we know, yesterday's program with Richard Hoagland and of course the news from NASA, they have given up. It's lost in space, maybe, according to NASA. So that same Major Ed Dames is coming up in a few moments. Where we're going to go tonight, I have no idea. But with this kind of record, close in record, you know, predicting these close. I shouldn't say predicting because it's not prediction. Remote viewing is not prediction. It is viewing an event, past, present, or future. But with the short term, I mean, you got to give it to the guy. The short-term predictions. Damn it! There I go again. The short-term visions that'll work that have come to pass so quickly, where you have your neck so far out that it can be chopped off if you're wrong very quickly. With that kind of prediction, see?
 
 [00:02:55] Art Bell:  
-That's not prediction. With that kind of viewing under his immediate belts, you're going to want to be listening tonight to see what he has to say. Now, I want to give you my normal warning, and that is, they don't call him Doctor Doom for nothing. We're entering a tumultuous time toward the millennium. Things, stuff is going to happen, and you're going to be hearing about some of it tonight. Visions. Now, it's going to scare the hell out of a lot of you, and if you have children in the room, obviously get them out. If this sort of thing disturbs you and and it makes fixes it so you cannot sleep, then tune out. There are lots of places you can go across the radio dial where you'll hear friendly little. and fuzzy things that'll help you to sleep. This tonight will not be one of those places. That is my standard warning. Please observe it. Coming to us from the safe Hawaiian Islands, he has viewed that fact. Is Major Ed Dames, PsiTech's Major Ed Dames, who is a remote viewer. The company of PsiTech does have remote viewing training tapes. If you decide you would like to do this, we will tell you as the program progresses how you can get those. But here he is. Hey Ed, hello.
+That's not prediction. With that kind of viewing under his immediate belts, you're going to want to be listening tonight to see what he has to say. Now, I want to give you my normal warning, and that is, they don't call him Doctor Doom for nothing. We're entering a tumultuous time toward the millennium. Things, stuff is going to happen, and you're going to be hearing about some of it tonight. Visions. Now, it's going to scare the hell out of a lot of you, and if you have children in the room, obviously get them out. If this sort of thing disturbs you and it makes fixes it so you cannot sleep, then tune out. There are lots of places you can go across the radio dial where you'll hear friendly little. and fuzzy things that'll help you to sleep. This tonight will not be one of those places. That is my standard warning. Please observe it. Coming to us from the safe Hawaiian Islands, he has viewed that fact. Is Major Ed Dames, PsiTech's Major Ed Dames, who is a remote viewer. The company of PsiTech does have remote viewing training tapes. If you decide you would like to do this, we will tell you as the program progresses how you can get those. But here he is. Hey Ed, hello.
 
 [00:04:26] Edward A. Dames:  
 Aloha, Art.
@@ -233,7 +233,7 @@ Yes.
 What's going to happen?
 
 [00:17:33] Edward A. Dames:  
-Well, time the way mind is outside of time. Think of mind just for working theory purposes as the fifth dimension, time as the fourth dimension. So mind is looking down at this big flat plane of events. So one can look ahead and see the outcome of an event that's occurring now. Events really have a you know beginning and an end. So the event sort of stretched out in time. So what we do as remote viewers is look ahead along this event line and describe the outcome that the tail end of the event line. And in the case of let's say the Super Bowl, this this will- has to be one team, right?
+Well, time the way mind is outside of time. Think of mind just for working theory purposes as the fifth dimension, time as the fourth dimension. So mind is looking down at this big flat plane of events. So one can look ahead and see the outcome of an event that's occurring now. Events really have a you know beginning and an end. So the event sort of stretched out in time. So what we do as remote viewers is look ahead along this event line and describe the outcome that the tail end of the event line. And in the case of let's say the Super Bowl, this will- has to be one team, right?
 
 [00:18:17] Art Bell:  
 Right.
@@ -530,7 +530,7 @@ I don't want to mention the the the the the place though on on the. Okay, maybe
 We better not. I think we better not do that.
 
 [00:38:44] Edward A. Dames:  
-I. No, I'll talk about it, but I do not want to mention the city. I I will I will notify the appropriate authorities myself. I have my own contacts.
+I. No, I'll talk about it, but I do not want to mention the city. I will notify the appropriate authorities myself. I have my own contacts.
 
 [00:38:54] Art Bell:  
 All right, then let's leave. But the attack itself is. Let me tell the audience that I know where it's going to be. You have told me where it's going to be. So, with that in mind, maybe I ought to put this in a sealed envelope or something. I
@@ -542,7 +542,7 @@ I I wouldn't. I just don't want to talk about on the air. There's no need to fri
 But go ahead and tell us what it's going to be and
 
 [00:39:18] Edward A. Dames:  
-When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
+When. I stumbled across this in my work about a week ago. I did not want to look at. I was not involved in counterterrorism and predictive intelligence. This is what how remote viewing started in the military. It was a predictive intelligence tool. Intelligence is useless unless it's really a predictive tool. Who wants to know what happened after the fact? So we use this to take a look at what is going down out there in terms of potential enemies or threats, and PsiTech for a number of years, we looked at counterterrorism things, and I stumble across this one about a week ago. It involves an Islamic militant terrorist group that will... is planning with a very high likelihood, I might add, to employ rocket-propelled grenades and automatic weapons against a certain area of a North American city. The kill zone is one that is very well known. It's the center mass this kill zone where this ambush this ambush cable will take place is a very well known place. And since this is the Christmas season, I am not I just don't want to I don't want to put this out on the air, but it is important enough to have to notify certain authorities, and that's being done. I'll send you a copy of that.
 
 [00:40:57] Art Bell:  
 Well, I have enough right here with regard to what you sent me to put it in a sealed envelope. I'm not sure what I'll do with it. Maybe I'll mail it to Keith Rowland or something. I don't know. Somebody and just keep it and hold it because you have given me the location. Now there would be no service to the people to give them any more details. It would just panic people, and I don't want to do that. How significant? How serious? How many casualties? What kind of scale of incident are you talking about?
@@ -626,7 +626,7 @@ They know who I am, and they know who PsiTech is. Especially CIA. CIA has asked 
 Well, America has been almost unreasonably lucky with regard to the amount of domestic terrorism from foreign sources that we have suffered. I mean, it's been incredible. The FBI and the CIA have caught almost all of them with rockets and destructive devices of all kinds. You know, they've stopped people on the highway and the rest of it, and one has to wonder if it's been more than just blind luck and good hard work.
 
 [00:45:09] Edward A. Dames:  
-Both, both, but that can't go on forever, of course, and it hasn't. Oklahoma City and and the world, the trade center.
+Both, both, but that can't go on forever, of course, and it hasn't. Oklahoma City and the world, the trade center.
 
 [00:45:17] Art Bell:  
 That's true.
@@ -665,13 +665,13 @@ That's correct. So I want to cover just these few things for really the last tim
 And I know it's been true in past droughts that a cattle, of course, can no longer be supported, and when they can't be, they are slaughtered for their meat.
 
 [00:55:42] Edward A. Dames:  
-That's right, and there's going to be super droughts now, very, very quickly, and crops will fail very quickly, and as they do, the stresses on crops in terms of phytopathology and plant pathology, a lot of opportunistic microbial plant diseases will pop up and decimate crops. The things that are not crops that are not killed by drought will be decimated by microbial diseases, crop diseases and this is a very important consideration. That will happen fast, so and and soon. Yes, very soon. Beginning, beginning now, right now, and and it will increase on exponentially in the out years. In the next century, you can look for a return of another ice age in the northern hemisphere, and that you're right on the money if you wrote about that. I did not read your new book yet. I don't even know if it's out
+That's right, and there's going to be super droughts now, very, very quickly, and crops will fail very quickly, and as they do, the stresses on crops in terms of phytopathology and plant pathology, a lot of opportunistic microbial plant diseases will pop up and decimate crops. The things that are not crops that are not killed by drought will be decimated by microbial diseases, crop diseases and this is a very important consideration. That will happen fast, so and and soon. Yes, very soon. Beginning, beginning now, right now, and it will increase on exponentially in the out years. In the next century, you can look for a return of another ice age in the northern hemisphere, and that you're right on the money if you wrote about that. I did not read your new book yet. I don't even know if it's out
 
 [00:56:45] Art Bell:  
 On the stand. Probably can't get it yet. It's really not supposed to be out until December fourteenth, but that is what we wrote about it. Well,
 
 [00:56:53] Edward A. Dames:  
-That happens to be something that is that is that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
+That happens to be something that is a fait accompli in terms of remote viewing. That's on the horizon for the next century. Another ice age to follow this extreme drought.
 
 [00:57:07] Art Bell:  
 How far is it going to go in terms of human survival? In other words, how many of us are going to make it through to the other side? Is there any way to know that? There is,
@@ -683,7 +683,7 @@ But I've stopped doing that. I don't see any utility in it. It's just a statisti
 Food. And how how long should a person? be independent for for how long a period of time should we prepare?
 
 [00:57:54] Edward A. Dames:  
-I don't think that's the right question. I think the right the right question is how should we prepare? Because it looks like this is something that's not going away. That that it will that crop loss will be in the picture for a very long period of time. So we have to start thinking in terms of changing our diets. As I said, milk for babies is going to become a paramount importance. You know, mothers will really need to think about where how they're going to sustain their infants sooner than you think. And in terms of diseases, opportunistic diseases are going to just spread like wildfire because the ecology is so stressed. Because-
+I don't think that's the right question. I think the right question is how should we prepare? Because it looks like this is something that's not going away. That that it will that crop loss will be in the picture for a very long period of time. So we have to start thinking in terms of changing our diets. As I said, milk for babies is going to become a paramount importance. You know, mothers will really need to think about where how they're going to sustain their infants sooner than you think. And in terms of diseases, opportunistic diseases are going to just spread like wildfire because the ecology is so stressed. Because-
 
 [00:58:39] Art Bell:  
 Ed, are there too many of us? In other words, is-
@@ -971,7 +971,7 @@ Well, that's a good point. Hold it right there. We'll be right back. I'm Art Bel
 There's just been another, another school shooting, again and again and again and again. Whether it's an adult another student, our children are killing each other. Our adults are killing our children. What in the hell is going on? Is that something you've looked at? If you
 
 [01:15:11] Edward A. Dames:  
-Recall, yes. That is that was the that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
+Recall, yes. That is that was the incentive. Children killing children, an unprecedented thing. That was the incentive. Yes, sir. For why I looked in behind the scenes about a year year ago at the idea that there may be some outside force that's influencing people, and that inspired me to take a look and see if that was indeed the case. That's when I turned my attention to the idea of Satan.
 
 [01:15:45] Art Bell:  
 Recall, and I, you know, I just had to ask again because you said there's going to be a lot more of it, and unfortunately, you've been dead on on that one too. There's been a lot more of it, just unbelievable stuff. I, you almost cannot attribute it to anything but satanic influence. I mean, it just wouldn't happen. Children just don't go into a school and randomly start shooting their fellow students and teachers. It just doesn't happen. Except it's happening more and more. I don't know. All right. Anyway, I promise. So, first-time caller line, you're on the air with Major Ed Dames. Hi.
@@ -1193,7 +1193,7 @@ It's not. It's not necessarily necessarily a conspiracy, Art. My in my peregrina
 Mm-hmm.
 
 [01:28:36] Edward A. Dames:  
-Now I don't know if that's still the case, but when when I when I went in and out of those hall of halls, that it was unbelievable arrogance. It's like we're going to take the taxpayers' money and do whatever we want, however we want to do it. And I had a lot of grievance with the SETI program at the time and said they were doing it the wrong way. As you know, I'm a big proponent of O SETI, optical SETI, where lasers should be used rather than radio waves. We've talked about this.
+Now I don't know if that's still the case, but when I went in and out of those hall of halls, that it was unbelievable arrogance. It's like we're going to take the taxpayers' money and do whatever we want, however we want to do it. And I had a lot of grievance with the SETI program at the time and said they were doing it the wrong way. As you know, I'm a big proponent of O SETI, optical SETI, where lasers should be used rather than radio waves. We've talked about this.
 
 [01:29:07] Art Bell:  
 Yes, and by the way, I of course have interviewed SETI people. In fact, the head of SETI, and they don't necessarily disagree with you, but what they suggest is SETI, of course, is no longer privy to government money. It's all private, and they only have so much money, and they can only concentrate in so many areas. And they don't disagree that laser would be a pretty good approach, Ed. They just don't have the money for it right now. I understand.
@@ -1226,7 +1226,7 @@ Actually, maybe before we're done, if you get an opportunity. If not, then next 
 No, no.
 
 [01:31:25] Art Bell:  
-Because I remember you have said the Antichrist is alive. i think you said that yes yes so if you were to find it and put an X marks the spot, and and you were the one to give the Antichrist that information, well, wouldn't be good.
+Because I remember you have said the Antichrist is alive. i think you said that yes yes so if you were to find it and put an X marks the spot, and you were the one to give the Antichrist that information, well, wouldn't be good.
 
 [01:31:48] Edward A. Dames:  
 If it's meant to be found, it will be found.
@@ -1474,7 +1474,7 @@ To me paranoia is just nothing but including all possibilities in your thought p
 Yes.
 
 [01:41:08] Caller 6:  
-And there's a certain threshold at which it's not known or you can't- you can't view that. So couldn't it be that Ed could come on, or anybody could come on your show, or whose ever show, and say and suggest something, and then that might kind of subliminally-
+And there's a certain threshold at which it's not known or you can't view that. So couldn't it be that Ed could come on, or anybody could come on your show, or whose ever show, and say and suggest something, and then that might kind of subliminally-
 
 [01:41:28] Art Bell:  
 You mean a sug-
@@ -1730,7 +1730,7 @@ That's why I like my work so much.
 The, you know, just kind of leave that long because I've got a question. But maybe, perhaps, if we mention the Mars Polar Lander, because remember going to six day mode, safety mode, which would be today, Thursday, Thursday again. But it goes into safety mode. It had a hard landing or something. Today would actually be the last day when the safety mode would come off the six-day mode. So perhaps if we ask again, maybe it'll come on if it didn't burn up. But who knows? Well, if you listened earlier,
 
 [01:54:16] Edward A. Dames:  
-It appears to have burned up. It appears to have vaporized. No kidding. I did not use a team to work this. I worked it myself. So there's a 15% error rate when when you work as a remote viewer and you technical remote viewing. A single individual has a ten. A professional has a 10% error rate. A neophyte, with someone with less than six months of training, has about a 15 to 20% error rate. So I run about 10% error. So there's a 90% chance that it burned up in the atmosphere. If I were to have used three other viewers and controls, I could give you a 100% answer.
+It appears to have burned up. It appears to have vaporized. No kidding. I did not use a team to work this. I worked it myself. So there's a 15% error rate when you work as a remote viewer and you technical remote viewing. A single individual has a ten. A professional has a 10% error rate. A neophyte, with someone with less than six months of training, has about a 15 to 20% error rate. So I run about 10% error. So there's a 90% chance that it burned up in the atmosphere. If I were to have used three other viewers and controls, I could give you a 100% answer.
 
 [01:54:56] Art Bell:  
 Gotcha. East of the Rockies, you're on the air with Major Ed Dames. Where are you, please?
@@ -1742,7 +1742,7 @@ I'm in Charleston, South Carolina.
 All right.
 
 [01:55:03] Caller 9:  
-Ah, hey, yeah, I always like to like when you come on. I have one question. I hate to keep making you go back there, but I feel like maybe you're coming across wrong, and I wish you'd put me straight on this. And that concerns, you know, this experience where you're looking back on your life. I know in previous shows you you you know said that you were Christian and all, and and and what it sounds like know you you found the secret to life and and I can imagine like Jesus you know telling his followers and disciples the same thing and then say well but I'm not going to tell you because you got to buy my tapes and do your own work.
+Ah, hey, yeah, I always like to like when you come on. I have one question. I hate to keep making you go back there, but I feel like maybe you're coming across wrong, and I wish you'd put me straight on this. And that concerns, you know, this experience where you're looking back on your life. I know in previous shows you you you know said that you were Christian and all, and what it sounds like know you you found the secret to life and I can imagine like Jesus you know telling his followers and disciples the same thing and then say well but I'm not going to tell you because you got to buy my tapes and do your own work.
 
 [01:55:43] Edward A. Dames:  
 No, that's not what I'm saying.
@@ -1751,7 +1751,7 @@ No, that's not what I'm saying.
 No, that isn't what he said.
 
 [01:55:45] Caller 9:  
-No, I didn't think so, but but I don't know why it is that you leave us hanging.
+No, I didn't think so, but I don't know why it is that you leave us hanging.
 
 [01:55:50] Art Bell:  
 Well, first of all, Ed looking back on his own life and or the potential of Ed's life is not the same as you looking back on yours. So in a sense, so I guess in a sense, if you want to look back on yours using TRV and buying the tapes, yeah, be a good idea, right? But that isn't that is not at all.

@@ -1981,7 +1981,7 @@ Well, I mean, if a woolly mammoth dies after eats,
 Instantly frozen, sir. In an area where there was vegetation, and now there's nothing but thousands of feet of ice. I mean,
 
 [02:12:36] Caller 3:  
-Well, I mean, if a if if a woolly mammoth were walking along,
+Well, I mean, if a woolly mammoth were walking along,
 
 [02:12:40] Art Bell:  
 Yeah,

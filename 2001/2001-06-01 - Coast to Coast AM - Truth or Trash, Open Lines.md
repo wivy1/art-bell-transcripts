@@ -3919,10 +3919,10 @@ Huh. Okay, he mentioned about the ninja suit. Yes. Okay. Well, I'm actually rela
 Okay. Yes.
 
 [02:26:00] Caller 81:  
-And I, I had some, I had two situations where I saw the shadow people. I didn't even have a name for him before he had that story.
+And I had some, I had two situations where I saw the shadow people. I didn't even have a name for him before he had that story.
 
 [02:26:13] Art Bell:  
-Well, judging from the response, sir, the thousands of emails, and I mean thousands, they're still pouring in, totally out of control. Judging from the response, it was the same way for a lot of people. Obviously, in recent times, a lot of people have started seeing these, whatever, these these beings, whatever they are. I'm still not satisfied that we know. And it began a landslide. Now the skeptics would sit out there and say, "Well, while it was nothing but mass hysteria, you know, people piling on that kind of thing." I don't think that for a second. Believe me, I don't think that. We have stumbled into a real phenomena. There is no question about it. I think the only question is where is it going? Is it going to continue to intensify? And if so, we're in for quite a ride. West of the Rockies, you're on the air. Hello.
+Well, judging from the response, sir, the thousands of emails, and I mean thousands, they're still pouring in, totally out of control. Judging from the response, it was the same way for a lot of people. Obviously, in recent times, a lot of people have started seeing these, whatever, these beings, whatever they are. I'm still not satisfied that we know. And it began a landslide. Now the skeptics would sit out there and say, "Well, while it was nothing but mass hysteria, you know, people piling on that kind of thing." I don't think that for a second. Believe me, I don't think that. We have stumbled into a real phenomena. There is no question about it. I think the only question is where is it going? Is it going to continue to intensify? And if so, we're in for quite a ride. West of the Rockies, you're on the air. Hello.
 
 [02:27:13] Caller 82:  
 Ah, yes, I have a. We turn the radio down.
@@ -4165,7 +4165,7 @@ Yeah, I'm looking at God, stop. You know, she just she puts her arms cross her a
 Right.
 
 [02:39:52] Caller 84:  
-I'm going. What in what in that case? And and I go up to buy my newspaper. I end up buying a newspaper, and I go up to the guy, and the guy goes, "Do you know that was?" And I go, "No." She was that was Gillian Anderson. She just bought this magazine with her on the front cover. Go. No, you're kidding. And he goes, "No, come over here." I pick up the magazine from the newsstand. Maybe it's true.
+I'm going. What in what in that case? And I go up to buy my newspaper. I end up buying a newspaper, and I go up to the guy, and the guy goes, "Do you know that was?" And I go, "No." She was that was Gillian Anderson. She just bought this magazine with her on the front cover. Go. No, you're kidding. And he goes, "No, come over here." I pick up the magazine from the newsstand. Maybe it's true.
 
 [02:40:10] Art Bell:  
 She was trying to get a reaction from you.

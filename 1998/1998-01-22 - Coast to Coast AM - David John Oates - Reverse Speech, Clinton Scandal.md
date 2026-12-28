@@ -578,7 +578,7 @@ That is really really worries me. Now this next reversal, I'm going to play you.
 You know, it made a lot of people mad when I got elected president, and the better the country does, seems like the madder some of them get.
 
 [00:32:21] David John Oates:  
-Okay, first half is obvious. Second half is slightly metaphoric. There's actually three reversals here. Here's the first one: deserve to kill. I got a ram, and ram is an aggressive move or a stud-like attitude. You know, here we go. I've got it. And then he says straight afterwards, "Don't mess around to kill." And then there's a little then. I've there's about two seconds of gibberish that that I have cut out of the reversals. So don't mess around to kill. You tried to grab the neck. All right, I'm.
+Okay, first half is obvious. Second half is slightly metaphoric. There's actually three reversals here. Here's the first one: deserve to kill. I got a ram, and ram is an aggressive move or a stud-like attitude. You know, here we go. I've got it. And then he says straight afterwards, "Don't mess around to kill." And then there's a little then. I've there's about two seconds of gibberish that I have cut out of the reversals. So don't mess around to kill. You tried to grab the neck. All right, I'm.
 
 [00:33:08] Art Bell:  
 I'm not as clear on the word kill in the course of that.

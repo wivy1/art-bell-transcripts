@@ -580,7 +580,7 @@ Yeah. Yeah. Thing about a bed of nails is that if you were on a single point, th
 Well, sure, but
 
 [00:57:48] Todd Robbins:  
-And so it's counterintuitive. You're thinking that if you have 100 nails or 300 or 500 nails, it would make it five hundred times more difficult and more dangerous. And it's just the opposite because the fact is now your weight is spread out all over those all those points, and so there's not enough weight on any given point to cause a puncture into the skin. And you can even take it a step further and have someone stand on top of you. I know a performer, friend of mine, who does. He has seven people stand on top of him while lying down on a bed of nails.
+And so it's counterintuitive. You're thinking that if you have 100 nails or 300 or 500 nails, it would make it 500 times more difficult and more dangerous. And it's just the opposite because the fact is now your weight is spread out all over those all those points, and so there's not enough weight on any given point to cause a puncture into the skin. And you can even take it a step further and have someone stand on top of you. I know a performer, friend of mine, who does. He has seven people stand on top of him while lying down on a bed of nails.
 
 [00:58:22] Art Bell:  
 Really?

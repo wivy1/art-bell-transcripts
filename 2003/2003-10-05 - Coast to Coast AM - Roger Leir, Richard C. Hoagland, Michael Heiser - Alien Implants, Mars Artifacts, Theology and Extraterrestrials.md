@@ -206,7 +206,7 @@ Shaking shaking your head every now and then, like, oh yeah, I got it.
 Yeah, man, that's they're talking about multi-toss tests on this test and that.
 
 [00:19:33] Art Bell:  
-Yeah. Well, all right. Well, let's get to the bottom line because I do have a lot of other stuff I want to ask you about. I mean, the the bottom line here is
+Yeah. Well, all right. Well, let's get to the bottom line because I do have a lot of other stuff I want to ask you about. I mean, the bottom line here is
 
 [00:19:40] Roger Leir:  
 Okay. So we got a plan formulated to to what we were going to do is to get this results published in a small scientific journal that was peer reviewed, and then we talked about the criticism that we were going to get. We tried to obviate that and so on. You know, one jump ahead, and so things were going in that direction. We left the meeting and everybody was jazzed, and we thought we had the tiger by the tail on some you know very strange DNA. So, researcher number one, we'll call him, goes back to the lab and while NIDS is in the process of writing the article for the journal, my original friend decides to look at the RNA.
@@ -1268,7 +1268,7 @@ Yes,
 They're pretty jazzed, and a lot of people are resisting. You know what I found out over the years? Most people, regardless of their stripe, apart from you and me and thee, don't seem to really want to know. They really don't.
 
 [01:13:36] Art Bell:  
-Well, that'll be the subject for next hour. That's the next hour we get into stuff with Mike and and the and the God ET conference.
+Well, that'll be the subject for next hour. That's the next hour we get into stuff with Mike and the God ET conference.
 
 [01:13:43] Art Bell:  
 I did think, for example, when you showed me the cities buried just beneath the surface of Mars, that blew my mind, Richard.
@@ -1373,16 +1373,16 @@ If you had someone with cost-cutting ideas that wanted to do it and not make a l
 And in today's dollars,
 
 [01:17:05] Richard C. Hoagland:  
-It'd be around forty, fifty billion.
+It'd be around 40, 50 billion.
 
 [01:17:08] Art Bell:  
-Forty or fifty billion dollars.
+40 or 50 billion dollars.
 
 [01:17:09] Richard C. Hoagland:  
-Yeah, but we spend eighty-seven billion.
+Yeah, but we spend 87 billion.
 
 [01:17:12] Art Bell:  
-There you go, my friend. Well, see, that's what I said. I said, well, we went to Iraq, and you know, maybe we did. I mean, maybe it was one or the other, and I don't know that we've got another fifty billion to spare at the moment. So, I don't know, Richard. I don't know that.
+There you go, my friend. Well, see, that's what I said. I said, well, we went to Iraq, and you know, maybe we did. I mean, maybe it was one or the other, and I don't know that we've got another 50 billion to spare at the moment. So, I don't know, Richard. I don't know that.
 
 [01:17:30] Richard C. Hoagland:  
 But you don't spend it all in one year, and you don't send it someplace. This is the misimpression about spending money in space. Money spent in space is not sent into space. It's spent on the ground. It's spent employing all kinds of technicians from sea to shining sea, making things.
@@ -1571,7 +1571,7 @@ Well, you have to realize we have we actually have quite a mix here. It's kind o
 Oh,
 
 [01:30:21] Michael Heiser:  
-Yeah, yeah, 2 years ago actually. Someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you, almost two years ago now. And she told me that, "When I heard that show, I, I said, 'If I'm ever the head of this organization that I'm in now, I'm going to invite, you know, Mike Heiser to campus.'" And lo and behold, she became head of something called the Parkside Adult Student Alliance. And six or seven months ago, she sent me an email and invited me. And I thought that was great. You know, I accepted. But in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to to sort of take this show on the road?" And I and I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if, what if we could get Richard C. Hoagland here and a few other people? And here's the issue, you know, the whole thing about intersecting religion with the, these questions." And she just, she, she went for it immediately.
+Yeah, yeah, 2 years ago actually. Someone at the University of Wisconsin, the Parkside campus, heard our show, the one I did with you, almost two years ago now. And she told me that, "When I heard that show, I, I said, 'If I'm ever the head of this organization that I'm in now, I'm going to invite, you know, Mike Heiser to campus.'" And lo and behold, she became head of something called the Parkside Adult Student Alliance. And six or seven months ago, she sent me an email and invited me. And I thought that was great. You know, I accepted. But in the meantime, Richard and I started. We met over email, started corresponding a lot, and wound up in Roswell. And we were sitting there at dinner the last night of Ancient of Days, and Richard said, "Boy, wouldn't it be nice if we had a sort of a university context to sort of take this show on the road?" And I thought of her right away. So when I came back from Roswell, I got an email from her and actually called her on the phone. And her name's Donna. And I said, "Well, Donna, you know, I'd love to come. It's a wonderful offer, but what would you say to this idea?" And I said, "What if, what if we could get Richard C. Hoagland here and a few other people? And here's the issue, you know, the whole thing about intersecting religion with the, these questions." And she just, she, she went for it immediately.
 
 [01:31:45] Art Bell:  
 Well, she's a very smart lady. Yeah. Because this is, I think, the central core issue. We were discussing prior to your arrival the possibility that we've already been to Mars, for example. Not suggesting we have evidence that we have, but just you know perhaps perhaps so, and done in a clandestine way. Now why? And why don't we know about it? Well, because of this very reason we're about to discuss. I think it's a central core question that's going to have to be answered and resolved. But Mike, let me ask you just straight out: Do you think that there exists evidence of extraterrestrial presence, whether it's abductions or crop formations or other hard physical evidence, or maybe crashed aliens' bodies we still have from Roswell? In other words, do you think extraterrestrial presence is a reality?
@@ -1706,7 +1706,7 @@ Looks humanoid.
 I would agree that it's part of a number of people make that connection.
 
 [01:37:51] Richard C. Hoagland:  
-Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the '50s and '60s at Harvard. He basically coined the phrase: "If you if you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
+Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the '50s and '60s at Harvard. He basically coined the phrase: "If you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
 
 [01:38:18] Michael Heiser:  
 Right. It would. It would be. That's accurately stated. It would be the theological no-no. But what I'm saying is there's a logical disconnect there.
@@ -2015,7 +2015,7 @@ On Tuesday night here on Coast, George is going to have Hugh Ross on, and Hugh R
 Right.
 
 [01:55:15] Michael Heiser:  
-And and you know the audience will get a lot of stuff you know that that they may not be familiar with as far as that perspective of creationism. The other guy we we he's going to be at the panel. The other guy we have just finished a PhD at the University of Chicago in philosophy, and he critiqued the logic of evolutionary theory, common descent, and it's getting his. He's a creationist, but that dissertation is getting published by the University of Chicago, in their evolutionary monograph series.
+And and you know the audience will get a lot of stuff you know that they may not be familiar with as far as that perspective of creationism. The other guy we we he's going to be at the panel. The other guy we have just finished a PhD at the University of Chicago in philosophy, and he critiqued the logic of evolutionary theory, common descent, and it's getting his. He's a creationist, but that dissertation is getting published by the University of Chicago, in their evolutionary monograph series.
 
 [01:55:41] Art Bell:  
 Okay.
@@ -2045,7 +2045,7 @@ That's true.
 I get a lot of faxes, particularly after we do a show, of very dedicated, serious, honest folks trying to convert me.
 
 [01:56:29] Art Bell:  
-Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if if contact was made, if it was imminent, if it was here?
+Well, of course. Okay. Why do you two think the Brookings Institution concluded that it would be basically a social disaster if ET, if contact was made, if it was imminent, if it was here?
 
 [01:56:42] Michael Heiser:  
 It was 40 years ago.
@@ -2255,7 +2255,7 @@ We're not we're not shooting for the periphery. We're shooting for the middle.
 Okay,
 
 [02:07:00] Richard C. Hoagland:  
-A small percentage. You want the mainstream. You want the Episcopalians. You want the Methodists. You want the the Baptists. You want the Catholics. You don't need the so-called marginal groups at the edges of the bell curve.
+A small percentage. You want the mainstream. You want the Episcopalians. You want the Methodists. You want the Baptists. You want the Catholics. You don't need the so-called marginal groups at the edges of the bell curve.
 
 [02:07:12] Art Bell:  
 Well, even small margins,
@@ -2335,7 +2335,7 @@ And as missionary enterprises may have schools and a good deal of literature att
 I know that if someone actually said that on this program, they'd get a lot of really nasty emails.
 
 [02:13:24] Richard C. Hoagland:  
-This is a government document, circa 1959. Let me emphasize that. Here's the here's the part that's really intriguing, for them (meaning these fundamentalist anti-science sects, as used by NASA), the discovery of other life, rather than any other space product, would be electrifying, since the main ones, among these sects, are broadly international. In their scope and are in some places a news source, the principal distributors of mass media materials, an important source of value interpretation, a central social institution, an educational institution, and so on. Some scattered studies need to be made, both in their home centers and churches and their missions, in relation to attitudes about space activities and extraterrestrial life.
+This is a government document, circa 1959. Let me emphasize that. Here's the part that's really intriguing, for them (meaning these fundamentalist anti-science sects, as used by NASA), the discovery of other life, rather than any other space product, would be electrifying, since the main ones, among these sects, are broadly international. In their scope and are in some places a news source, the principal distributors of mass media materials, an important source of value interpretation, a central social institution, an educational institution, and so on. Some scattered studies need to be made, both in their home centers and churches and their missions, in relation to attitudes about space activities and extraterrestrial life.
 
 [02:14:20] Art Bell:  
 Yeah.
@@ -2383,7 +2383,7 @@ Not so.
 Absolutely, Mike. You want to tell them why?
 
 [02:17:04] Michael Heiser:  
-The the Koran of all the three major book religions, Judaism, Christianity, and Islam, the Koran is probably the clearest in allowing for other worlds.
+The Koran of all the three major book religions, Judaism, Christianity, and Islam, the Koran is probably the clearest in allowing for other worlds.
 
 [02:17:13] Richard C. Hoagland:  
 It allows for ETs, Art, right in the Koran.
@@ -2416,7 +2416,7 @@ Well, but but but by your very statements about how small their numbers are, and
 Well, I'm quite confident in that. I mean, that is the environment I initially, religiously speaking, came from. When I use the word marginalized, I'm referring to their numbers. I'm not referring to them as people or anything like that. I mean, my concern is with the broader evangelical world. Okay, they're going to the resistance is going to be there if, as I said, depending on how it's packaged. The Christian community, the academic Christian community, and there is a very large, active academic Christian community within the evangelical spectrum, has always adapted to things like this. Let me just give you an example: the whole quantum model, the whole quantum physics thing. Initially, when that came out, it was like, oh, this is just the boogeyman. This is just a tremendous threat. I mean, once people started thinking about it, they realized, wow, you know, this can really give us a lot of insight onto a number of theological issues. And once again, and I think the ET thing, if Richard's right, I mean, if this actually pans out into reality someday, once again, I think theism can sustain this. It has sustained many things. You know, from a theistic perspective, we believe that God is the creator. He knows how the universe ticks. We discover it, and we go on.
 
 [02:19:45] Art Bell:  
-Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, "Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.
+Well, a lot of this, though, gentlemen, is going to depend on how this occurs. And many qualified guests have said to me, "Okay, Art, fine. If we get a signal from 10,000 light years away, and that's announced to the world, the world will handle that reasonably well. Yes, there'll be a lot of speculation and nervousness and all that, but it'll be handled pretty well because it's 10,000 light years away, and we'll just have lots of questions about it, like we do about religion anyway. Now, however, if there is something really traumatic, like a real-time landing in Atlanta, for example, I mean, you know, something really serious, and we're presented with the fact, for example, that we've been authored and tampered with for some time now, and that our genetic fathers just walked down that corrugated, unknown metallic thing there from the saucer, and these are our fathers, these are our creators. That would not be handled so well.
 
 [02:20:51] Michael Heiser:  
 Well, the first question of thinking Christian is going to ask is, how do we know that? How do you prove that? And what I usually get is, oh, well, there's the genetic similarity. Oh well, there's a visual similarity. Oh well, there's this. Oh well, there's well. Hey, we got that on the planet Earth. And again, there's a logical disconnect to it. So even if there's a genetic similarity, that doesn't mean that that one species created another.
@@ -2620,7 +2620,7 @@ The University of Wisconsin. Where could that be?
 Well.
 
 [02:32:16] Michael Heiser:  
-There there are many campuses, so I guess we should clarify that.
+There are many campuses, so I guess we should clarify that.
 
 [02:32:19] Art Bell:  
 Yes, please.

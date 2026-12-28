@@ -1547,7 +1547,7 @@ Right, it kept doing this over and over again, and this person's writing it down
 Right.
 
 [01:27:20] Caller 12:  
-Well, about the fifth or sixth time, a friend of mine came in from the other room, and this was an extremely educated guy. He, this was a guy that scored fifteen hundred on his SATs, and he had happened to have been in Brazil for summer vacation the summer before, and had picked up some Portuguese while he was there. As soon as he came through the door, now. Neither of us know. I to this day do not know a word of Portuguese.
+Well, about the fifth or sixth time, a friend of mine came in from the other room, and this was an extremely educated guy. He, this was a guy that scored 1,500 on his SATs, and he had happened to have been in Brazil for summer vacation the summer before, and had picked up some Portuguese while he was there. As soon as he came through the door, now. Neither of us know. I to this day do not know a word of Portuguese.
 
 [01:27:49] Art Bell:  
 Yes,

@@ -1729,7 +1729,7 @@ And we're getting a really nice view of this comet up here.
 Like it's about an inch long in the sky to the naked eye. Would the view that far north, doctor, be any different?
 
 [01:53:26] Alan Hale:  
-It would be higher in the sky, and from that latitude, I believe it may be circumpolar. Now, it may not set. It may stay above the horizon all night. My My caller might be able to tell me that.
+It would be higher in the sky, and from that latitude, I believe it may be circumpolar. Now, it may not set. It may stay above the horizon all night. My caller might be able to tell me that.
 
 [01:53:37] Art Bell:  
 Can you see it all night long?
@@ -2032,7 +2032,7 @@ Are you aware that Caidin claims that was based on a real story or a real event?
 No, of course I was not aware of that. Well, you mean there really was a six million dollar man?
 
 [02:12:33] Caller 9 (Mark):  
-Well, on this on this thing, he claimed.
+Well, on this thing, he claimed.
 
 [02:12:36] Art Bell:  
 You know, you know something. Actually, six million dollars for a man is nothing. I mean, with inflation today, to create a man like that, you're talking billions, not millions.

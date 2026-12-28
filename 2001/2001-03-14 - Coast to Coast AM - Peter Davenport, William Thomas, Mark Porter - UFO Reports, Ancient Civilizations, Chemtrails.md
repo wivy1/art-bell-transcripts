@@ -1017,7 +1017,7 @@ $24.95.
 Same availability.
 
 [02:13:24] Art Bell:  
-All right, that's 1-800-898-0284. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a, what's a get hold of William type address?
+All right, that's 1-800-898-0284. Now, I want to do what I've always done when I have done shows with you, William, and that is, I want the regular press to have an opportunity to contact you, if they want to try and actually find write your conspiratorial story, if you want, but at least include the facts in your story, and if somebody in the press out there wants to do that, how do they get hold of you, William? What's a get hold of William type address?
 
 [02:13:55] William Thomas:  
 They can email me at willthomas@telus.net. That's t e l u s dot net. Will Thomas, one word, at Telus, t e l u s, dot net.
@@ -1173,7 +1173,7 @@ Yes, sir.
 Oh yeah. I heard you talking earlier about the Senate knowing about a lot of this.
 
 [02:23:50] Art Bell:  
-Congress, congressional testimony. Yes. Exactly. About about the American public having been exposed. Test dummies.
+Congress, congressional testimony. Yes. Exactly. About the American public having been exposed. Test dummies.
 
 [02:23:57] Caller 9:  
 Right.
@@ -1266,7 +1266,7 @@ to drop and confuse incoming missiles.
 That's right.
 
 [02:28:59] Caller 10 (John):  
-And I was just wondering if, if this aluminum powder, if there's some way they could be using it to test some sort of space-based tracking system, or some sort of radar tracking system that's ground-based.
+And I was just wondering if this aluminum powder, if there's some way they could be using it to test some sort of space-based tracking system, or some sort of radar tracking system that's ground-based.
 
 [02:29:10] Art Bell:  
 There's another one you can't rule out.

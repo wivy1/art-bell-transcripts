@@ -182,7 +182,7 @@ But depending on those ordinary human factors, which sometimes determine our fat
 Oh, isn't that interesting? So it's not psychotherapy, and it's not an exorcism.
 
 [00:18:57] Malachi Martin:  
-No, no, it's not. It's not. It's a spiritual treatment. See, but I don't want to be plunging into a description of it, which would take us the whole of our five or six hours together. They are really good, but if we have that much time, but I don't think you require that, or the questioner requires that. But no, there's more than hope. There's concrete. There are concrete steps to be taken. But as I say, it's a it's a treatment. It takes time and money and take convenience of location. You understand me?
+No, no, it's not. It's not. It's a spiritual treatment. See, but I don't want to be plunging into a description of it, which would take us the whole of our five or six hours together. They are really good, but if we have that much time, but I don't think you require that, or the questioner requires that. But no, there's more than hope. There's concrete. There are concrete steps to be taken. But as I say, it's a treatment. It takes time and money and take convenience of location. You understand me?
 
 [00:19:29] Art Bell:  
 Yes, of course I do.
@@ -600,7 +600,7 @@ I'm sorry.
 Therefore, you conclude there's no need for faith.
 
 [00:45:31] Edward A. Dames:  
-And personally, only personally, Father. Of course, I know. I know what you're saying is. And I'm I I I'm quite sure that you would not only take exception to that, but you could give me some good cases.
+And personally, only personally, Father. Of course, I know. I know what you're saying is. And I'm quite sure that you would not only take exception to that, but you could give me some good cases.
 
 [00:45:44] Malachi Martin:  
 No, not not exception. I don't it. I have no sort of horror or sudden say, oh my God! I have no reaction like that. I'm just fascinated by it all for the moment.
@@ -771,7 +771,7 @@ On the way.
 Uh-huh.
 
 [01:03:26] Edward A. Dames:  
-And because- and this caused a tremendous amount of grief. We we we actually had two individuals have heart attacks.
+And because- and this caused a tremendous amount of grief. We actually had two individuals have heart attacks.
 
 [01:03:36] Malachi Martin:  
 Ah, well-
@@ -1038,7 +1038,7 @@ All right, good. We will be back and we will do exactly that next. I'm Art Bell.
 Whatever about trying myself because I'm not a technician or haven't been trained in this, I don't regard it as essentially dangerous, and in fact, I think at this stage what we should do is sketch out where the discussion has arrived. Major Dames has outlined a very careful and tried and tested. I'm. I was going to use the word technique, but he will forgive me if it's not exactly that. And of course, that is not the exact word, but it's a method of exploring and remote viewing, especially with view to intelligence, military, and I suppose civilian, and also as regards human behaviour. Now, and he does. He has pointed out that they have learnt by bitter lessons that certain types of people, certain characters, are simply not fitted to be brought along this way because of the dire results that take place. And he didn't expand on that, and there's no need to. We can imagine what he means by it. The position of the exorcist, where we come in, is somebody who has gone off the rails, as it were, somebody who has not merely become frenetic, but does seem to be possessed, as the classical term has it. And in his terms, it is that the shadow has become completely all-powerful over a particular individual, and the simple technique we use is a technique of confrontation between the exorcist and the exorcise, the possessed person, the presumably possessed person, and that's the initial problem to find out is the person really possessed or is it something else? And the confrontation between the exorcist and the exorcise, and the exercise of authority over the shadow, and forcing the shadow by the authority of God of Christ to depart. That's roughly the area we have covered. And by the way, I must ask a simple, true question of spelling. I don't know how to spell PSI TECH. Is it C I T E X? Yes.
 
 [01:18:07] Edward A. Dames:  
-Father Martin, it's a it's a a transliteration of the Greek letter C P S I. Psi.
+Father Martin, it's a transliteration of the Greek letter C P S I. Psi.
 
 [01:18:15] Malachi Martin:  
 Oh, PSI TECH. And T E X is it?
@@ -1485,7 +1485,7 @@ That was going to be my next question: a net loss for all of those in the church
 Yes, because I know it's anecdotal to tell you about it, but I was a U.S. chaplain for the U.S. Air Force and with paratroopers in Turkey for a period of my life, and I used to go on long trips to the radar domes that the USA maintained around the Black Sea, listening to the Soviet broadcasts. And it was the time when there was great competition about space and missile development. And I remember there were long trips, and the men, the officers who drove me, always called it an 18 beer trip or a 30 beer 30 beer trip. We had 30 cans of beer because Turkey was terribly hot in summer. Oh yes.
 
 [01:50:09] Malachi Martin:  
-And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
+And but I remember talking to them and the chief chaplain with us in Incirlik. We were stationed in Incirlik at the base there in southern Turkey, southeastern Turkey. They, they, the chief chaplain was a Woody. He was a Protestant chaplain, a very decent fellow, married with children, and a very decent man, and very good to me. I was a minor chaplain, and I was a temporary chaplain, by the way. But I remember the men used to say to me, you know, they say, Father, look, having made a confession to me, made the confessions in the car, travelling around. If if you were like Woody, if you had a wife and went home at night to your wife and children, we wouldn't tell you all these stupid things. We couldn't, we wouldn't, we wouldn't trust you in the same way. It's not that we distrust Woody. We think he's a great guy, but and some of his own people, the Protestants in the forest here, have a great love for him, but they haven't got the same approach, the same intimacy with him as we have with you, because we know that you are ours, you belong to us in a special way. And I was only a parish priest temporarily and in various parts of my life, because I was generally in scholarly work or diplomatic work or something like that or teaching. But the times I was, the close, the close, the degree of closeness between a pastor and his people, behaving himself, hearing their confessions, serving them, baptizing them, and shaming them when they're sinful or say they're sinful, and helping them to die in God, the closeness is something unbelievable, Arch. It really is, and it's all, I think, influenced by the fact that you are totally at their disposal.
 
 [01:51:47] Art Bell:  
 So then there would be a degree of loss in that area.
@@ -2171,7 +2171,7 @@ With regard to at least at the microbial stage, the discovery of life on Mars.
 That's right. There's strong possibility that there was microbial life at that level. There was life.
 
 [02:19:48] Art Bell:  
-And and and kind of like with where there's smoke there's fire,
+And kind of like with where there's smoke there's fire,
 
 [02:19:51] Malachi Martin:  
 That's right.
@@ -2258,7 +2258,7 @@ I'll tell you. Did you ever kneel down and pray?
 Yes, I have.
 
 [02:21:39] Malachi Martin:  
-Well, I'll tell you, morning or night, once a day, it's a simple thing, and it's not a trick. It's just simply it's a it's a habit that can produce results. Kneel down, and address God, and say, Look, you want me, as your creature, to adore you and serve you on earth and give you glory. Send me somebody. Send me the means of knowing that. Ask him. Ask him, and he will send it, as sure as I'm speaking to you.
+Well, I'll tell you, morning or night, once a day, it's a simple thing, and it's not a trick. It's just simply it's a habit that can produce results. Kneel down, and address God, and say, Look, you want me, as your creature, to adore you and serve you on earth and give you glory. Send me somebody. Send me the means of knowing that. Ask him. Ask him, and he will send it, as sure as I'm speaking to you.
 
 [02:22:12] Caller 4 (Tim):  
 Okay.

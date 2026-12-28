@@ -762,7 +762,7 @@ Yep.
 I'm not aware of anything.
 
 [01:06:25] Art Bell:  
-Right, and everybody always wants to know where is all the dirt gone that was taken from these tunnels and all the rest of it. So you don't-that's not one of one of the things you lead give a lot of credence to.
+Right, and everybody always wants to know where is all the dirt gone that was taken from these tunnels and all the rest of it. So you don't-that's not one of the things you lead give a lot of credence to.
 
 [01:06:37] Don Berliner:  
 Oh, not at all.

@@ -638,7 +638,7 @@ Doctor. Yeah. So Dr. Sharp was actually the one that was in charge of this woman
 It's not-it's not important that you.
 
 [00:52:37] Tricia McGill:  
-It's not important, but anyway, the doctor actually heard all of this, and because she'd heard it so many times before, her curiosity was piqued. So she crawled out on the ledge to see if there was really, in fact, a tennis shoe there, with the right color and the right shape, and that everything was exactly the way the woman described. There was no way this woman could have floated. I mean, could have seen that or known about that tennis shoe because somebody probably dropped it from the roof. Now these are the kinds of things that I-I really take you know very seriously.
+It's not important, but anyway, the doctor actually heard all of this, and because she'd heard it so many times before, her curiosity was piqued. So she crawled out on the ledge to see if there was really, in fact, a tennis shoe there, with the right color and the right shape, and that everything was exactly the way the woman described. There was no way this woman could have floated. I mean, could have seen that or known about that tennis shoe because somebody probably dropped it from the roof. Now these are the kinds of things that I really take you know very seriously.
 
 [00:53:09] Art Bell:  
 I take them very seriously as well.

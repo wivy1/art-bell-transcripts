@@ -326,7 +326,7 @@ Commercial U.S. Patent 4,686,605.
 Yes.
 
 [00:30:33] William Thomas:  
-Now, this is for you, Art. This claims that directed energy beams of more than one billion watts can be used for quote patent quote altering the upper atmosphere wind patterns using plumes of atmospheric particles as a lens or focusing device. End quote to disturb weather thousands of miles away. You can get the full story on my website.
+Now, this is for you, Art. This claims that directed energy beams of more than 1 billion watts can be used for quote patent quote altering the upper atmosphere wind patterns using plumes of atmospheric particles as a lens or focusing device. End quote to disturb weather thousands of miles away. You can get the full story on my website.
 
 [00:30:56] Art Bell:  
 Oh my God! I assume that we are linked to your website.

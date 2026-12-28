@@ -329,7 +329,7 @@ Circumspect, yes, uh-huh. Because people have a career ahead of them.
 Let's say you would have had to say something like, "Well, there may have been a mistake made in the imaging."
 
 [00:28:33] Jim Berkland:  
-Well, a mistake like I discovered in 1979 that literally thousands of people died in the 1906 earthquake, and all of the textbooks were saying a few hundred. And I talked to five eyewitness accounts. One man was 102 years old. This was back in the early '80s. I got them all transcribed on oral interviews. I wrote a brief summary of this, submitted it to the state of California, and it was just sent back to me very quickly, saying they had the official numbers, and this was just too hypothetical. And but I've been vindicated. Just about three years ago, with the latest list of U.S. earthquakes, it says that the San Francisco earthquake caused at least 3,000 deaths. Well, I think it was more like ten thousand, but it's far better than the two hundred seventy-seven or the three hundred fifteen or the four hundred fifty-two or the four hundred ninety-eight that you see in official publications.
+Well, a mistake like I discovered in 1979 that literally thousands of people died in the 1906 earthquake, and all of the textbooks were saying a few hundred. And I talked to five eyewitness accounts. One man was 102 years old. This was back in the early '80s. I got them all transcribed on oral interviews. I wrote a brief summary of this, submitted it to the state of California, and it was just sent back to me very quickly, saying they had the official numbers, and this was just too hypothetical. And but I've been vindicated. Just about three years ago, with the latest list of U.S. earthquakes, it says that the San Francisco earthquake caused at least 3,000 deaths. Well, I think it was more like 10,000, but it's far better than the 277 or the 315 or the 452 or the 498 that you see in official publications.
 
 [00:29:29] Art Bell:  
 Yeah, you bet.
@@ -698,7 +698,7 @@ It's got two modes. It's got a wide angle scan, which has another set of detecto
 Yes, sir.
 
 [00:49:49] Richard C. Hoagland:  
-And the number of detector elements in the narrow angle array is two thousand forty eight.
+And the number of detector elements in the narrow angle array is 2,048.
 
 [00:49:53] Art Bell:  
 All right.
@@ -1589,7 +1589,7 @@ Yeah, I got that book right off, and I called him on one occasion when our power
 Yeah, yeah, and then he talks about this Professor Gordon MacDonald from the Institute of Geophysics at UCLA, and then this Professor MacDonald talks about using the environment as a weapon system and weather manipulation, climate modifications, polar ice cap melting, ozone depletion, and earthquake engineering.
 
 [01:48:35] Jim Berkland:  
-Well, Doctor McDonald, professor of philosophy at Sonoma State University, that's the name that I. It's about the HAARP, and I'm very, very suspicious about what the government tells me, tells us their plans are about HAARP. I do know when they first tried it, about a quarter the possible it's going to go to two billion watts, some incredible number. It when they did it, like a quarter, the power went off in about seven western states and parts of Alaska, and a an AWACS plane that was checking what happened to radar over the horizon, it crashed. And that's.
+Well, Doctor McDonald, professor of philosophy at Sonoma State University, that's the name that I. It's about the HAARP, and I'm very, very suspicious about what the government tells me, tells us their plans are about HAARP. I do know when they first tried it, about a quarter the possible it's going to go to 2 billion watts, some incredible number. It when they did it, like a quarter, the power went off in about seven western states and parts of Alaska, and a an AWACS plane that was checking what happened to radar over the horizon, it crashed. And that's.
 
 [01:49:15] Caller 5 (Howard):  
 Are you familiar with anything regarding the creation of earthquakes?

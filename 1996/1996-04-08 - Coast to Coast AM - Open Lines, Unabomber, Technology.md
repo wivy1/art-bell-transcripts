@@ -660,7 +660,7 @@ I'm in Belize on Caye Caulker.
 Ah, in Belize. Yes, sir. Well, that's absolutely excellent. This is our second call. Are you the man who called from Belize before?
 
 [01:08:08] Caller 10 (Bob):  
-Yes, yes. I, I, I have went down the bank. I thought I'd put a little, thought in your mind on the new beginning?
+Yes, yes. I have went down the bank. I thought I'd put a little, thought in your mind on the new beginning?
 
 [01:08:19] Art Bell:  
 Yes, sure.

@@ -1403,13 +1403,13 @@ All right. Well, there was also a NASA response to the program, which was kind o
 And they quoted this fellow.
 
 [02:20:05] Art Bell:  
-NASA put a put a site up. I guess the title of the program was "Did we go to the moon?" or something like that. And NASA put a site up that said, "Yes, we did." So it was it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
+NASA put a site up. I guess the title of the program was "Did we go to the moon?" or something like that. And NASA put a site up that said, "Yes, we did." So it was interesting. And even I, it kind of wiped the smirk off my face a little bit. It's too bad you didn't see it. There was, I thought, very credible evidence that photographs had been altered. I mean, there was simply no question about it. Now, it may have been done for aesthetics, but somebody who will alter something for aesthetics, you know, to show a little of the American, a bit of the American flag without a line running through it, or a piece of equipment without a line going through it, you know they're airbrushing. I mean, they're airbrushing.
 
 [02:20:53] Don Ecker:  
 Well, I had a former NASA employee by the name of Donna Tietze a few years ago go on the record emphatically that she witnessed airbrushing of anomalies out of photographs by NASA technicians. So I personally don't think there's any question that yes, they do. But when you come down to the moon program itself, you know, just for the fact of what they were going to show the public, they were going to show the public only their five star stuff.
 
 [02:21:22] Art Bell:  
-Or maybe they looked at the photographs, even the ones they released, the lower res, and they look at a photograph and they say, "Now look at this." Now you know if we if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
+Or maybe they looked at the photographs, even the ones they released, the lower res, and they look at a photograph and they say, "Now look at this." Now you know if we release this, Ecker and Hoagland are going to get it. You know what's coming, right? Let's let's rid this out of here, even if it just looks questionable. I'm actually joking, Don. Hi, East of the Rockies. You're on the air with Don Ecker and Art Bell.
 
 [02:21:47] Caller 3 (Julia):  
 Ah, good morning, gentlemen. This is Julia. I'm calling from Jamestown, PA.
@@ -1505,7 +1505,7 @@ Thank you.
 I had a real quick question for Don. I was looking at that the lunar O two image, and I saved it as a bitmap and went in with a program I got. I was looking at the left side. You got all these arrows up here in the right corner and the center top right, but there's no attention paid to the left side center of the screen. It looks like some kind of trail, and I wanted to know if maybe that was explained or if you knew what that was.
 
 [02:28:16] Don Ecker:  
-Which which photograph?
+Which photograph?
 
 [02:28:17] Caller 4:  
 The it's a lunar O two. I think that's what it's called.
@@ -1565,7 +1565,7 @@ Hello.
 Hello.
 
 [02:29:36] Caller 5:  
-Yeah. I have a book here. I don't know whether Don is familiar with it. Maybe had something to do with it. But it was it was a fellow took and researched a lot of things on the moon, and he said that there was water there, and he was there was greenery, but he also had a lot of pictures of domes inside of you know giant, you know I guess looked like craters, and I was wondering if Don had ever looked at any of those and and what-
+Yeah. I have a book here. I don't know whether Don is familiar with it. Maybe had something to do with it. But it was a fellow took and researched a lot of things on the moon, and he said that there was water there, and he was there was greenery, but he also had a lot of pictures of domes inside of you know giant, you know I guess looked like craters, and I was wondering if Don had ever looked at any of those and and what-
 
 [02:30:01] Don Ecker:  
 Lunar domes?
@@ -1586,7 +1586,7 @@ Yeah.
 It's it's a little little well, it's a little manual. It's just a lot of pictures and not not too much too many words, but
 
 [02:30:26] Don Ecker:  
-Right. That that particular book, Fred, of course, is no longer with us, but his son is still involved in the George Adamski Foundation. Now, the book that Fred Steckling wrote, where he identified areas on the moon with freestanding water, vegetation, and what have you, I'm sorry to say, was was very, very mistaken. A number of those photographs, if you look at them, they look like there are strips running through the photograph. As a matter of fact, the photograph of Tycho Crater that's up on our site is a photograph like that. You go up and you take a look at that. You'll see all these strips. Do you know what I'm referring to?
+Right. That that particular book, Fred, of course, is no longer with us, but his son is still involved in the George Adamski Foundation. Now, the book that Fred Steckling wrote, where he identified areas on the moon with freestanding water, vegetation, and what have you, I'm sorry to say, was very, very mistaken. A number of those photographs, if you look at them, they look like there are strips running through the photograph. As a matter of fact, the photograph of Tycho Crater that's up on our site is a photograph like that. You go up and you take a look at that. You'll see all these strips. Do you know what I'm referring to?
 
 [02:31:11] Caller 5:  
 Yeah.
@@ -1718,7 +1718,7 @@ But these things have. I mean, we're talking about real politics here. We're tal
 All right. Ah, let's try one other question, then back to the phones. And the other question is, if everything you believe about the moon is true, and NASA and our government know about it, how?
 
 [02:40:50] Don Ecker:  
-I don't think there's any there's any question about.
+I don't think there's any question about.
 
 [02:40:52] Art Bell:  
 All right. All right. Great. Okay. The question is, how do we? How do you plan, or how do we plan, to get them to fess up?
@@ -1865,7 +1865,7 @@ Good morning, Art, and Don. Good morning. As usual, it's a pleasure to listen to
 I am not recalling them right now. If you'll,
 
 [02:49:48] Caller 7:  
-They're they're they're from Polaroids.
+They're from Polaroids.
 
 [02:49:50] Art Bell:  
 Yes, if you will, if you would be so kind as to send them again and just mark them UFO photos, I'll be sure to look.

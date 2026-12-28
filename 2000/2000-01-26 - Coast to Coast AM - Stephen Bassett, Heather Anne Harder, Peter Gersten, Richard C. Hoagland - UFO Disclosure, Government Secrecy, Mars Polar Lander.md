@@ -708,7 +708,7 @@ Oh, there's going to be more. This list will probably expand to 30 or 40 questio
 He was a real member of the intelligence establishment. He was an advisor to President Eisenhower. And it's no shame to get up and read the question. Sure, they start
 
 [01:20:49] Stephen Bassett:  
-All the time. Now, but but let's not forget that there's still plenty going on in the UFO movement that will generate new questions. And one of those things, obviously, is Peter has been continuing lawsuits, and it's been a while. I wonder if you could give us an update of where the current lawsuits are, and if you've got any ideas for any immediate new ones. Right.
+All the time. Now, but let's not forget that there's still plenty going on in the UFO movement that will generate new questions. And one of those things, obviously, is Peter has been continuing lawsuits, and it's been a while. I wonder if you could give us an update of where the current lawsuits are, and if you've got any ideas for any immediate new ones. Right.
 
 [01:21:08] Peter Gersten:  
 First of all, I think you need 19.5 questions. 19.5, no question about that. If you have that number, then you can be sure that there will be asked. Well, in about 11 days, knock on wood, I will be appearing in the U.S. District Court in Phoenix, Arizona, to argue CAUS's position against the Department of Defense's motion to dismiss the lawsuit involving those objects that you saw, Art, triangles that fly in our skies.
@@ -1024,7 +1024,7 @@ And and possibly, and this is where it gets interesting. If it's possible to use
 Well, NASA, go ahead, Peter.
 
 [01:47:25] Peter Gersten:  
-Richard's idea last year to take a look at NASA was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with all these missions to Mars that are failing?
+Richard's idea last year to take a look at NASA was the inspiration to bring the lawsuit under Article Four, Section Four, because basically Richard said to me, Peter, you have to think creatively, and unfortunately at that time my focus wasn't with NASA; it was with the Department of Defense and alien abductions and so forth. But I think now I'm getting several emails from some of the CAUS members saying, why don't we take a look at NASA? You know, what's going on with all these missions to Mars that are failing?
 
 [01:47:57] Art Bell:  
 All right, listen, you guys, hold it, hold it, hold it. Top of the hour. Who's staying? Who's going?
@@ -1079,7 +1079,7 @@ You've got a bomb. We'll put the bomb on hold, and Stephen, go ahead.
 [01:52:08] Stephen Bassett:  
 Okay, let me clear out at Ground Zero here. A number of things. First of all, I've been informed by Robert Bletchman and Larry Bryant that the Secretary of State of the State of Missouri is just about to sign off on the language for the state ballot initiative, a UFO state ballot initiative there, which, as most of your listeners know, calls for congressional hearings through state election. As a result, then it formally begins. It's really underway. As of tonight, a temporary site for the state ballot initiative went up at the Paradigm Clock website. So someone can jump from your clock, go to the main page, and you'll see a button for the U.S. UFO State Ballot Initiative. That site is going to be beefed up over the next couple of weeks with lots of contact information and so forth. And eventually, we'll have a resting place at a high impact site. For now, the leader of the of that effort in Missouri is Bruce Widaman, W-I-D-M-A-N, and he can. For those who want to get out and get those signatures, and they don't need that many, give him a call, and he'd love to have your assistance. And that number is one eight four eight nine four UFO. 1-800-489-4UFO. Okay. So the state ballot now, and there's obviously a number of people running for Congress in Missouri. That obviously opens up the door for a lot of interesting questions there.
 
-The the other thing I want to mention is that is continuing to develop. It intends to make this question issue one of its major issues this year. It has received about $1,700 in contributions, and some people have said, "Well, told me that's not too much. Are you worried?" And I'm not. And the reason
+The other thing I want to mention is that is continuing to develop. It intends to make this question issue one of its major issues this year. It has received about $1,700 in contributions, and some people have said, "Well, told me that's not too much. Are you worried?" And I'm not. And the reason
 
 [01:53:54] Art Bell:  
 Are you hungry?
@@ -1327,7 +1327,7 @@ So I'm looking at this problem, and remember, we have been working quietly for w
 Oh, sure, sure,
 
 [02:05:09] Art Bell:  
-Sure. Tricky kind of scenario. But but here's here's my problem with it. Okay. If that's what they did, then they would declare it dead, and that would be the end of that. But here we have these this new little ray of hope that we may have been receiving some very weak.
+Sure. Tricky kind of scenario. But here's my problem with it. Okay. If that's what they did, then they would declare it dead, and that would be the end of that. But here we have these this new little ray of hope that we may have been receiving some very weak.
 
 [02:05:28] Richard C. Hoagland:  
 Well, remember, you're talking about they as if there's only options in this pie. There are warring camps. There's most of everybody, which are the quote good guys, the ones that still believe in the NASA Charter. Then there's a tiny group, maybe just two or three people, who know something more interesting, and they're the ones who can dictate things to happen. And the good guys don't even know that it's happened because they're not in the loop.
@@ -1985,7 +1985,7 @@ To not look at Venus.
 Now, what do you mean by that?
 
 [02:39:06] Caller 3 (Larry):  
-It's like they they get everyone to go to the mission to Mars to.
+It's like they get everyone to go to the mission to Mars to.
 
 [02:39:12] Art Bell:  
 Oh, I see. Oh, I see. All right. Why all the diversions? Why all of the concentration on Mars? Well, the obvious answer is it's closer.
@@ -2392,7 +2392,7 @@ He said from the get-go that this metric English nonsense was nonsense. That it 
 You're really something, Richard. I'll give you that. You're really something. Listen, I want to take a minute here at the end of the program to again give you a chance to urge people to download the questions or concoct one of your own and go to the meetings, call Larry King or whoever has the political candidates on, and ask the questions. Let's hit them with that once more.
 
 [03:01:29] Richard C. Hoagland:  
-You know, Art, with all due respect to you, you have an extraordinary reach. You have done something that hasn't been seen since Long John Nebel did it in the New York area. You have a lot of people focused on the search for truth and honesty. And if there's one thing this campaign season needs, it's a little more truth and honesty. The Art Bell audience can have enormous power by simply downloading these questions from your website or our website or Steve's website, and and you know go to your website and there's links to all this, and add your own and stand up in these open town meetings or phone Larry King or the other talk shows and simply keep asking the questions. The way things get done in this country is by repetition. Look at commercials, look at advertisements, over and over again the same stuff. If enough people in the Bell audience, the audience that counts, that makes the difference, which has demonstrably made a difference. If they begin asking these questions, there's no way this campaign is going to stay the same. No way.
+You know, Art, with all due respect to you, you have an extraordinary reach. You have done something that hasn't been seen since Long John Nebel did it in the New York area. You have a lot of people focused on the search for truth and honesty. And if there's one thing this campaign season needs, it's a little more truth and honesty. The Art Bell audience can have enormous power by simply downloading these questions from your website or our website or Steve's website, and you know go to your website and there's links to all this, and add your own and stand up in these open town meetings or phone Larry King or the other talk shows and simply keep asking the questions. The way things get done in this country is by repetition. Look at commercials, look at advertisements, over and over again the same stuff. If enough people in the Bell audience, the audience that counts, that makes the difference, which has demonstrably made a difference. If they begin asking these questions, there's no way this campaign is going to stay the same. No way.
 
 [03:02:25] Art Bell:  
 So again, let me give my little caveat. When you call in, and I really mean this, or when you're in an audience and the screener comes to you and asks what you're going to ask, which they will, before you get on the air or as you're sitting there waiting to ask a question, tell them you want to talk about campaign finance reform. Tell them you want to talk about social security funds. Tell them you want to talk about a tax cut, health care, anything. Lie. Do what they do, and then when you get the microphone, ask the question you want to ask. Now I've never asked my audience to do this before, but I think it's a reasonable tactic to get to the truth.

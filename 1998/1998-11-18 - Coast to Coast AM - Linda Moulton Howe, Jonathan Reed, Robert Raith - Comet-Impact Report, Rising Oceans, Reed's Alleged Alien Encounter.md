@@ -2366,7 +2366,7 @@ Yeltsin's latest health scare comes in the face of already scaled back public du
 A UN envoy is headed back to Baghdad as Iraq continues to criticize the chief UN weapons inspector and his demand for more documents related to weapons. More from ABC's Linda Albin in Baghdad.
 
 [03:05:57] Linda Albin:  
-No signs that Iraq is prepared to back down over UN weapons chief Richard Butler's request for documents, Iraq's foreign minister told a news conference here in Baghdad the documents were a figment of Butler's imagination, that Iraq had already provided UNSCOM with more than two million documents. Iraq's deputy prime minister Tariq Aziz contends Butler's demands for the documents are either intended to provoke an attack or to put off a promised Security Council review of Iraq's cooperation in the weapons destruction.
+No signs that Iraq is prepared to back down over UN weapons chief Richard Butler's request for documents, Iraq's foreign minister told a news conference here in Baghdad the documents were a figment of Butler's imagination, that Iraq had already provided UNSCOM with more than 2 million documents. Iraq's deputy prime minister Tariq Aziz contends Butler's demands for the documents are either intended to provoke an attack or to put off a promised Security Council review of Iraq's cooperation in the weapons destruction.
 
 [03:06:25] Dorothy McIntyre:  
 You're listening to ABC News.

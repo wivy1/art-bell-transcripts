@@ -419,7 +419,7 @@ Now, did these two women both have? I'm sorry, the woman and the man. Did they b
 No, they don't show the scoop marks. The lady has, but I didn't notice any on Pat. You could take a very small sample from anyone, anywhere, and culture it, and have this sort of thing. You wouldn't have to have a scoop mark per se, but many of the abductees, including myself, have them. And the only difference in me is I remember how I got mine when I was four years old.
 
 [00:37:29] Art Bell:  
-Do we have the ability, Doctor Leir, to duplicate what has just been described? In other words, could you take a foreign body and so coat it with the results that that we've just heard?
+Do we have the ability, Doctor Leir, to duplicate what has just been described? In other words, could you take a foreign body and so coat it with the results that we've just heard?
 
 [00:37:43] Roger Leir:  
 This would be in the form of an experiment, Art.

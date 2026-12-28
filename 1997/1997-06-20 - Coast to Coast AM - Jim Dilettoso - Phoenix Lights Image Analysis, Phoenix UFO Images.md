@@ -749,7 +749,7 @@ Once you have your flares, people can do that. Submit the papers.
 Yes. Anyone that has gotten a video taped off of these network programs can scan it into their computer and compare all the lights. They can run optical waveform modulation functions and see what is exaggerated.
 
 [01:07:27] Caller 1 (Richard Motzer):  
-Jim, you know that there's only 230 lines of resolution compared to four thousand thirty-five millimeter film. We have thirty-five-millimeter film, by the way, of this, and the person has now forbid me to show it to anybody. Jim has seen it. It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
+Jim, you know that there's only 230 lines of resolution compared to four thousand thirty-five millimeter film. We have 35-millimeter film, by the way, of this, and the person has now forbid me to show it to anybody. Jim has seen it. It's a structured object, not plasma gas. And all we need to do now is get another thirty-five print when they do another flare thing, and we have a hundred percent match. Okay. Laugh it off if you want.
 
 [01:07:56] Jim Dilettoso:  
 I'm not. I'm being very serious about what I'm doing, and I can't believe that a discussion about an event of this importance has deteriorated into this.

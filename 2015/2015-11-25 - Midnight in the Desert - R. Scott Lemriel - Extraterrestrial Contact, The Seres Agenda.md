@@ -992,7 +992,7 @@ How many?
 6 million.
 
 [01:30:23] Art Bell:  
-Yeah, I guess in a planet of almost seven billion, that might be true.
+Yeah, I guess in a planet of almost 7 billion, that might be true.
 
 [01:30:28] R. Scott Lemriel:  
 Yeah, but what was done to them? You wouldn't want to know about it.

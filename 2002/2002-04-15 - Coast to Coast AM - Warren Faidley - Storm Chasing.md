@@ -2372,7 +2372,7 @@ All right, I appreciate that information. I'll remember it too. First-time calle
 Good evening, sir. Good morning. Actually, it'd be now here in Iowa. Warren, I got a first time experience and a question for you. It was an evening many years back, driving from the Colorado River from Lake Havasu City down to Parker, and my dad and I decided to do a little storm chasing of our own. And we were driving through a monsoon storm that had been you know building up all day long, and was dissipating pretty good, we started following it, and it was heading you know along the river, and as we were going through it, my dad decided you know we better remove the coax off our two-meter antenna, our radio off the pickup truck we were driving there.
 
 [03:13:44] Art Bell:  
-That's a- that's a ham antenna, folks.
+That's a ham antenna, folks.
 
 [03:13:47] Caller 18:  
 Yeah.

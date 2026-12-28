@@ -1224,7 +1224,7 @@ Hello, Art. It's great to finally talk to you.
 Good to talk to you.
 
 [01:54:30] Caller 8:  
-I'm a relatively new fan. Let me tell you briefly. I just wanted to thank you for being such a positive influence on my life. About two and a half years ago, I was introduced to you by a relative of mine, and up until then, I was raised by an attorney, and you know they were church, they were Catholic and stuff. But I was pretty much an atheist, and I was reunited with a biological sister about two two years ago. And when I met this person, she was several years older than I was. We were both given up for adoption, and so when we finally met, she you know had you know she's got a couple kids. She's psychic, and she's been doing readings for people, and you know types that cloud busting, you name it.
+I'm a relatively new fan. Let me tell you briefly. I just wanted to thank you for being such a positive influence on my life. About 2.5 years ago, I was introduced to you by a relative of mine, and up until then, I was raised by an attorney, and you know they were church, they were Catholic and stuff. But I was pretty much an atheist, and I was reunited with a biological sister about two two years ago. And when I met this person, she was several years older than I was. We were both given up for adoption, and so when we finally met, she you know had you know she's got a couple kids. She's psychic, and she's been doing readings for people, and you know types that cloud busting, you name it.
 
 I mean, she's doing it, and I just thought she was kind of kooky. And she started to get me into it, and I took a look into this. And I used to work as a private investigator and a process server, so I pretty much had to be able to prove something to take a look at something, the more and more I looked at it, I found out my skill lied in healing work, and I've been working as a healer ever since. And I've pretty much left that line of work behind. And it's just so incredible that more people don't know about this, and that the people that are involved in this field are so divided with opinions on techniques or you know proper you know whatever you want to call it.
 
@@ -1488,7 +1488,7 @@ Oh, have you ever had him on?
 Oh yes.
 
 [02:10:25] Caller 13 (Andrew):  
-I've never heard him. I've listened for two and a half years.
+I've never heard him. I've listened for 2.5 years.
 
 [02:10:29] Art Bell:  
 Yes, we went through quite an odyssey with Mister Steadman.
@@ -1686,7 +1686,7 @@ Well, the book states oh, probably three or four hundred times that that he went
 But you know that just doesn't. I'm sorry, that's not logical to me. Maybe you can make it logical to me. But if by whatever name you pray to him and you're sincere and you love him, not using the name, then, would he really reject your pleas or your prayers based on the fact that you weren't saying his name right?
 
 [02:17:25] Caller 15:  
-Well, no, no. I mean, you could be in the wrong. You could be using the wrong name and still have your prayers answered, but that doesn't mean that when you come into a understanding of truth that you that you you should accept this truth and follow it. See, the thing about the about Buddha, you know, Muslim, all these other religions, the fact that the Bible has prophecies in it that have been fulfilled and very accurately.
+Well, no, no. I mean, you could be in the wrong. You could be using the wrong name and still have your prayers answered, but that doesn't mean that when you come into a understanding of truth that you should accept this truth and follow it. See, the thing about the about Buddha, you know, Muslim, all these other religions, the fact that the Bible has prophecies in it that have been fulfilled and very accurately.
 
 [02:17:59] Art Bell:  
 Well, there are other religions, sir. I appreciate your call that have had prophecy fulfilled very accurately as well. I don't know. We're off into territory that really tomorrow night it would be better served tomorrow night. A wild card line. You're on the air. Hi.
@@ -2064,7 +2064,7 @@ No, no, no, no. I said like Drano cleans your. Oh, like clean your sink.
 You're giving me a parallel.
 
 [02:31:26] Caller 21:  
-Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was it was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They were young again, and I asked them. I said, "Where were you at?"
+Yeah, vegetables clean your system and all that. I know. What I'm trying to get at is okay. The people who's been talking about things about a year ago, I had a dream, and my I was in a big house with my family as children again. It was beautiful, and I went to the left, and there's a white door, and I opened it and walked up the stairs, and there's people up there in this room. They were young again, and I asked them. I said, "Where were you at?"
 
 [02:31:56] Art Bell:  
 Yeah, I've always wondered about that.
@@ -2121,7 +2121,7 @@ There's those electrical wall socket testers, you know, they test the current an
 Now, you're telling me that you can turn on electric, 110-volt electric wall socket testers?
 
 [02:33:57] Caller 22:  
-No, no, just the just the amp readers.
+No, no, just the amp readers.
 
 [02:34:00] Art Bell:  
 But with a steady current or with just a momentary?

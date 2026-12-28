@@ -1012,13 +1012,13 @@ Yes.
 When you put in, say, the word Israel or the word atomic.
 
 [01:41:16] Art Bell:  
-Yes, let's assume it finds the word Israel every eighty-two letters.
+Yes, let's assume it finds the word Israel every 82 letters.
 
 [01:41:23] Sean David Morton:  
-Right. So every other letter that it spits out in eighty-two letters, let's say, and let's say it finds the word Israel comes out in eighty-two letters as I, and eighty-two letters as yes, and eighty-two letters as so every letter that comes out eighty-second every eighty-second.
+Right. So every other letter that it spits out in 82 letters, let's say, and let's say it finds the word Israel comes out in 82 letters as I, and 82 letters as yes, and 82 letters as so every letter that comes out eighty-second every eighty-second.
 
 [01:41:37] Art Bell:  
-Okay, but what I'm trying to understand? Okay, you shot in the word Israel and you found okay it comes up every eighty-two. Do you then look at every eighty-two prior to and following that word to get the rest of the story or what?
+Okay, but what I'm trying to understand? Okay, you shot in the word Israel and you found okay it comes up every 82. Do you then look at every 82 prior to and following that word to get the rest of the story or what?
 
 [01:41:50] Sean David Morton:  
 Yes, and then it spits out what appears that well a group of words, and this is where the interpretive process comes in. Yes, it puts out a group of words which are open to interpretation, of a sentence of certain things happening, or shall we say, a sentence of things about Israel, for example.

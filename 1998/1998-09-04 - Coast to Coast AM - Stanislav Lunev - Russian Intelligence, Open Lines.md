@@ -1580,7 +1580,7 @@ Yes, I think before we talk about learning more about the Soviet Union, I think 
 All right, I'll tell you what, sir. I think we hold it, hold it, hold it. We hold it, hold it. Stop, stop. Pause. Take a deep breath. We've got the thrust of your question. What you're saying to Stan is that you believe he is spreading propaganda and disinformation to create a threat to feed the military-industrial complex, ensuring it continues to get its money to build weapons systems isn't that right?
 
 [02:27:50] Caller 11:  
-He's been. I'm. I'm saying that he's not the first. This has been going on for the last 50.
+He's been. I'm saying that he's not the first. This has been going on for the last 50.
 
 [02:27:54] Art Bell:  
 Yeah, I got that. I got that. But you're saying he is one of those.
@@ -2591,7 +2591,7 @@ The obscurantism.
 So this it fits right into that same category.
 
 [03:29:32] Caller 25:  
-I called you the other night to tell you that that the experiments that you're doing, when it's done for love and for the no personal aggrandizement for the betterment of humanity. That no negative repercussions will ever come of that, ever. And I must enhance that. I tell you that most sincerely. And I also want to say that as I've watched you grow, and in your popularity and in your success, you have become more and more humble, and that is a very, very good sign. And I compliment you. And well,
+I called you the other night to tell you that the experiments that you're doing, when it's done for love and for the no personal aggrandizement for the betterment of humanity. That no negative repercussions will ever come of that, ever. And I must enhance that. I tell you that most sincerely. And I also want to say that as I've watched you grow, and in your popularity and in your success, you have become more and more humble, and that is a very, very good sign. And I compliment you. And well,
 
 [03:30:07] Art Bell:  
 thank you. In some ways, you really are correct. I'm more considerate. As a matter of fact, you know what? I don't even think it's proper that somebody in my position have any influence. And I do have influence, and that's wrong. I think it's wrong.

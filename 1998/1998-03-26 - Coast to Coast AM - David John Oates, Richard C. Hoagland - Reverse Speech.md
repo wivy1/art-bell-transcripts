@@ -2919,7 +2919,7 @@ I mean, I
 I'm sure that his research, with regard to these metaphors, is very interesting. But it's a lot deeper than this audience, and I include myself, is able to grasp and understand. And he does not sell reverse speech well to the general public when he uses metaphors.
 
 [02:35:33] Caller 7 (Melana):  
-Well, I'm skeptical, but at the same time, on the surface, intellectually, mechanically, I can say, okay, it's possible that in moments of that that you're thinking deeply and you're think that you may look for words that that have similar sounds reverse when they're reversed. But you can't arbitrarily assign a meaning. Nobody can do that. I think David's job should just be to point out the reversals. He may not even. He maybe should not even say what he thinks is being said.
+Well, I'm skeptical, but at the same time, on the surface, intellectually, mechanically, I can say, okay, it's possible that in moments of that that you're thinking deeply and you're think that you may look for words that have similar sounds reverse when they're reversed. But you can't arbitrarily assign a meaning. Nobody can do that. I think David's job should just be to point out the reversals. He may not even. He maybe should not even say what he thinks is being said.
 
 [02:36:11] Art Bell:  
 What or what it means?

@@ -2294,7 +2294,7 @@ Yeah, and they don't count them in the same place.
 No.
 
 [01:46:57] Caller 18:  
-They and and I saw a van full of votes going to a building. I inquired about it. They did not count votes there. I did that quite, you know, cleverly, I think. And I think it's a it's a it's a shame. What I want to ask you is this. Therefore, isn't it likely that the press and the media would know for sure and be able to say with certainty, Clinton? You got to give it to him. Clinton's going to win.
+They and and I saw a van full of votes going to a building. I inquired about it. They did not count votes there. I did that quite, you know, cleverly, I think. And I think it's a shame. What I want to ask you is this. Therefore, isn't it likely that the press and the media would know for sure and be able to say with certainty, Clinton? You got to give it to him. Clinton's going to win.
 
 [01:47:23] James Collier:  
 Yeah.

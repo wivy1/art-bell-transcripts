@@ -2330,7 +2330,7 @@ But not for Y2000. Here in the lag world, we just went through a
 Yeah. But my question went to specifically the fact that power company execs are going out buying generators. That's a little
 
 [02:07:43] Caller 12:  
-Well. If you notice everything you've been talking to, you've been talking to people about in Florida. You've been talking to people about up in the northern part of the country,
+Well. If you notice everything you've been talking to people about in Florida. You've been talking to people about up in the northern part of the country,
 
 [02:07:53] Art Bell:  
 Right?

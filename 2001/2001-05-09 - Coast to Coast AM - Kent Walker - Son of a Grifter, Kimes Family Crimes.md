@@ -2540,13 +2540,13 @@ No. Well, you know, there was some there was something very interesting recently
 Right
 
 [02:55:40] Art Bell:  
-Now, I, for one, not for one second, do I believe that that would occur. I, I think that if we were dumb enough to push the button,
+Now, I, for one, not for one second, do I believe that that would occur. I think that if we were dumb enough to push the button,
 
 [02:55:52] Caller 16:  
 some of us,
 
 [02:55:53] Art Bell:  
-we'd we'd go away in a puff of nuclear smoke. That's what I think. I don't think they'd intervene. I, I think there's a good, or maybe even better than even chance that they are here. I think we're we ought not be shooting at them. I don't think that's a good idea. We are. I told a reporter earlier today the same thing. Please don't shoot at them either. And that goes out to all of you and to our military. Bad idea. So I think there's a better than even chance they really are here, but I don't think they'd intervene. No,
+we'd we'd go away in a puff of nuclear smoke. That's what I think. I don't think they'd intervene. I think there's a good, or maybe even better than even chance that they are here. I think we're we ought not be shooting at them. I don't think that's a good idea. We are. I told a reporter earlier today the same thing. Please don't shoot at them either. And that goes out to all of you and to our military. Bad idea. So I think there's a better than even chance they really are here, but I don't think they'd intervene. No,
 
 [02:56:27] Caller 16:  
 not for the good of the good people here. I do believe myself that they would in the event of world catastrophe by nature or a nuclear war. Like your friends were on, they were talking about certain people entering another dimension and partaking of life there. I can't remember the two guys’ names.
@@ -2780,7 +2780,7 @@ Really?
 Yeah.
 
 [03:06:53] Art Bell:  
-So she, she, she liked the name Yeti too. She had the name Yeti.
+So she liked the name Yeti too. She had the name Yeti.
 
 [03:06:56] Caller 20 (Bernard):  
 Oh, yeah. We named the cat Yeti. It's a, one of the Himalayan Persian cat with a flat nose.
@@ -2915,7 +2915,7 @@ And this one gentleman called. He said he was an Antichrist, and he said the rea
 Yeah.
 
 [03:10:44] Caller 22 (Dan):  
-And what's so interesting or funny about that is, that's exactly what Christ believed. That's why he cried when they told him Lazarus has died. They said, "Your friend Lazar. If you would have been here," Martha said, "He wouldn't have died." And he he wept bitterly.
+And what's so interesting or funny about that is, that's exactly what Christ believed. That's why he cried when they told him Lazarus has died. They said, "Your friend Lazar. If you would have been here," Martha said, "He wouldn't have died." And he wept bitterly.
 
 [03:10:59] Art Bell:  
 Well, that's what my friend Matthew Alper thinks too, and he's going to be on the air with me here shortly.

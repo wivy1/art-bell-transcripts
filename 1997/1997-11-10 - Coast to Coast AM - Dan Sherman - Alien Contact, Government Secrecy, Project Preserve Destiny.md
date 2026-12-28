@@ -323,7 +323,7 @@ I haven't brushed the subject yet, though.
 All right. Anyway, that's what they told you occurred-that your mother had been abducted and that you had been genetically manipulated in the womb-and then I. Do you have any idea how many people were so manipulated?
 
 [00:25:15] Dan Sherman:  
-Well, no. I was led to believe that it was a lot. I mean, not just a handful of people. And I'm assuming they played some sort of statistical roulette, so to speak, because in order for them to get people into the program, you know, from the people that that were genetically managed, and then actually out of those people, all the ones that go into the military, and then out of those ones that go into the military, that happen to get into career fields that they can hold high-level security clearances and work on black projects around the gray project. I mean, you know, it's just a numbers game.
+Well, no. I was led to believe that it was a lot. I mean, not just a handful of people. And I'm assuming they played some sort of statistical roulette, so to speak, because in order for them to get people into the program, you know, from the people that were genetically managed, and then actually out of those people, all the ones that go into the military, and then out of those ones that go into the military, that happen to get into career fields that they can hold high-level security clearances and work on black projects around the gray project. I mean, you know, it's just a numbers game.
 
 [00:25:55] Art Bell:  
 All right, and again, the purpose of this manipulation, you were told, was so that communication would continue with this alien race, even if other electromagnetic means all failed.
@@ -2102,7 +2102,7 @@ Yeah. So I mean, you know, what do you think? What do you think of all that, tho
 Yep, it's a good overall question, and I suppose you can only speculate.
 
 [02:50:35] Dan Sherman:  
-I don't believe that. You know, there's so many different aspects of reality that that we have absolutely no clue even exists, and all we can see is what we can see. And sometimes we're not in the position to question what we can't see. So yeah, it's a very abstract idea of what's going on in the outer realm that we can't see. There's probably many different reasons why they're here that we don't know, and I don't know. Maybe even the government doesn't know. I don't know. Yeah, you can get off into so many different intangible discussions with that.
+I don't believe that. You know, there's so many different aspects of reality that we have absolutely no clue even exists, and all we can see is what we can see. And sometimes we're not in the position to question what we can't see. So yeah, it's a very abstract idea of what's going on in the outer realm that we can't see. There's probably many different reasons why they're here that we don't know, and I don't know. Maybe even the government doesn't know. I don't know. Yeah, you can get off into so many different intangible discussions with that.
 
 [02:51:25] Art Bell:  
 Exactly.
