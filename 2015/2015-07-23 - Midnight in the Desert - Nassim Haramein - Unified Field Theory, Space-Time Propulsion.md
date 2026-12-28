@@ -53,10 +53,10 @@ That's right.
 And it's an amazing setup. It's a little bit hard to navigate, but you get used to it.
 
 [00:15:04] Art Bell:  
-Yeah, that's okay. I just went down by the Seine and sat down with some nice French bread and some wine, and ah, huh. Anyway,
+Yeah, that's okay. I just went down by the Seine and sat down with some nice French bread and some wine, and ah, huh. Anyway, food.
 
-[00:15:13] Nassim Haramein:  
-Food for sure.
+[00:15:14] Nassim Haramein:  
+For sure.
 
 [00:15:14] Art Bell:  
 Yeah, down to business here. You're a physicist. Now, you don't have a doctorate. Many have compared you favorably with, for example, Tesla. You've been at. You've studied physics for 30 years, and so I guess the first and most obvious question is: What in the world led you into the field?
