@@ -1766,10 +1766,10 @@ I said he's not here, sir.
 Well, we could have a debate, and guess what the debate would be.
 
 [02:18:23] Art Bell:  
-I, I- what? I have no idea what. Okay,
+I, I- what? I have no idea what.
 
-[02:18:27] Caller 15:  
-I would tell him. I'd say, "Hey, Charlie, you know what, Charlie? We can't disagree unless you open up and tell us why you feel the way you do."
+[02:18:26] Caller 15:  
+Okay, I would tell him. I'd say, "Hey, Charlie, you know what, Charlie? We can't disagree unless you open up and tell us why you feel the way you do."
 
 [02:18:44] Art Bell:  
 Sir, he would shred you into little tiny pieces. You paused about three or four times there. He would have jumped in at any one of them and turned you into pure dog food.
