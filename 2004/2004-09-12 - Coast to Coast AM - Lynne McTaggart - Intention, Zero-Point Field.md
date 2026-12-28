@@ -1498,7 +1498,7 @@ Hi, Art. I just really wanted to mention about Uri Geller and myself. I've been 
 Hello. Okay. What about Uri Geller?
 
 [02:36:20] Caller 19 (Phil):  
-Well, she had mentioned the fact that he was pretty much able to bend spoons, and then he was able to do it in a scientific in front of the scientists, but not really in front of the video camera.
+Well, she had mentioned the fact that he was pretty much able to bend spoons, and then he was able to do it in front of the scientists, but not really in front of the video camera.
 
 [02:36:32] Art Bell:  
 Right.

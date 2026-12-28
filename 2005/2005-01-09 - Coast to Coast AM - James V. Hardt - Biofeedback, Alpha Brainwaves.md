@@ -44,7 +44,7 @@ Now we are going to be able to see it from Earth here, and that date was going t
 Well, I didn't hear that it would be July 4th. I'm well aware that we are going to smack into an asteroid at rather high speed for some sort of scientific purpose, but I wasn't aware it was on Fourth of July. I certainly wasn't aware that we'd be able to see it. But -
 
 [00:13:37] Caller 1 (Jamie):  
-Yeah, they announced it on Sundays.
+Yeah, they announced it on Sunday.
 
 [00:13:39] Art Bell:  
 That would be way cool.
