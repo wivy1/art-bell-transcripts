@@ -965,7 +965,7 @@ Well, they'll use excuses like repeatability, and of course, as far as current s
 It is repeatable, isn't it?
 
 [01:09:01] Cleve Backster:  
-Well, to see the phenomenon reacting to other to spontaneous, you know, different spontaneous reactions is very repeatable. But spontaneity is very, very important because once you have done something once, the second and third time it doesn't disturb the plant. And so when you design an experiment and you expect to get repeatability on the very same event,
+Well, to see the phenomenon reacting to, you know, different spontaneous reactions is very repeatable. But spontaneity is very, very important because once you have done something once, the second and third time it doesn't disturb the plant. And so when you design an experiment and you expect to get repeatability on the very same event,
 
 [01:09:23] Art Bell:  
 Wait a minute. The implication of that is the plant learns.
