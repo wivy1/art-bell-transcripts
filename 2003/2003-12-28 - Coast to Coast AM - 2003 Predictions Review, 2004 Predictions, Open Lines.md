@@ -354,8 +354,11 @@ And that is very abnormal for this part of the country.
 [00:18:53] Art Bell:  
 What is that Fahrenheit, roughly?
 
-[00:18:57] Caller 5 (Scott):  
-You know. I don't know the translation.
+[00:18:57] Art Bell:  
+Do you know?
+
+[00:18:58] Caller 5 (Scott):  
+I don't know the translation.
 
 [00:18:59] Art Bell:  
 Is it below three? It's below freezing, right?
