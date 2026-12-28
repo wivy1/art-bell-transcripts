@@ -2989,10 +2989,10 @@ I hear you.
 Okay. I can't. So, okay.
 
 [02:03:17] Art Bell:  
-Where are you from?
+Where are you?
 
 [02:03:18] Caller 34:  
-New Zealand.
+I'm talking from New Zealand.
 
 [02:03:19] Art Bell:  
 New Zealand. Okay. What you want to do is get good and close to the microphone on your computer.
