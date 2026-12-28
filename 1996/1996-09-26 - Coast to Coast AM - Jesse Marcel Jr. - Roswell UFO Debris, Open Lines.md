@@ -1393,7 +1393,7 @@ That'd be great.
 And I thought, you know, he said he was pretty accurate when he was doing that with.
 
 [01:20:42] Art Bell:  
-100\.
+100%.
 
 [01:20:44] Caller 10 (Steve):  
 Yeah. And maybe would it be possible that you could arrange that with him?
