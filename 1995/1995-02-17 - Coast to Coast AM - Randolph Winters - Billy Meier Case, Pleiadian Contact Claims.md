@@ -337,7 +337,7 @@ So we live in that fifth band, and what has happened is, as the universe evolves
 Yes.
 
 [00:25:07] Randolph Winters:  
-So, in effect, we have what a universe is, is an egg-shaped hologram divided up into different sections. The dimensions are in the fifth belt. The fifth belt, where we exist, is actually divided. You might say into, into dimensions, which are- a dimension is the division between the speed of particles, is a way of saying it.
+So, in effect, we have what a universe is, is an egg-shaped hologram divided up into different sections. The dimensions are in the fifth belt. The fifth belt, where we exist, is actually divided. You might say into dimensions, which are- a dimension is the division between the speed of particles, is a way of saying it.
 
 [00:25:30] Art Bell:  
 Randolph, is all this a creation?
@@ -346,7 +346,7 @@ Randolph, is all this a creation?
 Yeah, creation is the spiritual source that had an idea to make a universe.
 
 [00:25:40] Art Bell:  
-Otherwise, otherwise known as God.
+Otherwise known as God.
 
 [00:25:43] Randolph Winters:  
 Well, the Pleiadians say there's a difference between creation and what we perceive as a God. Now, creation, they say, is just the creational source that is the wisdom, the energy that has an idea to make a universe and is responsible for the creation of all matter, including us.

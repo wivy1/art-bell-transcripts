@@ -634,7 +634,7 @@ Certainly, if they had been interacting with our species for a long, long time, 
 Sure, they would use them.
 
 [00:47:56] Karla Turner:  
-Wherever they come from, if they came from another planet, if they came from another dimension, if they came from a dimension parallel to ours on this planet, those are all possibilities because we don't have any answers. And they certainly behave as if they dimensional hop. In a sense, they manipulate dimension. They manipulate time. There's no doubt about that. And their physical activities, as we've observed them, show they've manipulate spatially.
+Wherever they come from, if they came from another planet, if they came from another dimension, if they came from a dimension parallel to ours on this planet, those are all possibilities because we don't have any answers. And they certainly behave as if they dimensional hop. In a sense, they manipulate dimension. They manipulate time. There's no doubt about that. And their physical activities, as we've observed them, show they manipulate spatially.
 
 [00:48:19] Art Bell:  
 All right. In your book, Taken, you go into eight separate cases.
