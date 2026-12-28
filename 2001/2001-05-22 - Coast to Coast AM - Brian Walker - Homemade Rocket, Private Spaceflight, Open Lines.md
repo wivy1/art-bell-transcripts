@@ -3401,7 +3401,7 @@ The moon.
 How about Mars? Just a bigger rock, or do you think there might be some artifacts there?
 
 [03:18:05] Brian Walker:  
-We know. I'll tell you. I used to be real big believer in alien beings coming here, but over the past couple of years, I've tried to figure out exactly why would they do that. Anybody that could come here obviously has a technology that's so far in advance us, they wouldn't need to be probing us. I mean, what are they going to learn from us? And you know, it may maybe exist. I just don't tend to believe that anyone would have come the great vast distances to come here. And
+We know. I'll tell you. I used to be real big believer in alien beings coming here, but over the past couple of years, I've tried to figure out exactly why would they do that. Anybody that could come here obviously has a technology that's so far advanced above us, they wouldn't need to be probing us. I mean, what are they going to learn from us? And you know, it may maybe exist. I just don't tend to believe that anyone would have come the great vast distances to come here. And
 
 [03:18:36] Art Bell:  
 No, but it certainly is possible there was at one time life on Mars.
