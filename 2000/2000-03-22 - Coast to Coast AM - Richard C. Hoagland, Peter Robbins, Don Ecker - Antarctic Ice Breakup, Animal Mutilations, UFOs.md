@@ -464,7 +464,7 @@ Yeah, because it's rotation.
 Exactly. All right, listen.
 
 [00:23:12] Richard C. Hoagland:  
-But here's the problem. How do you know, effect preceding cause. You follow me? In other words, if you're assuming that this is all just in 3D, and you have a big flare, then you have effects in the solar system. That's fine. But in this case, you have effects before you have the ostensible cause.
+But here's the problem. How do you get, you know, effect preceding cause? You follow me? In other words, if you're assuming that this is all just in 3D, and you have a big flare, then you have effects in the solar system. That's fine. But in this case, you have effects before you have the ostensible cause.
 
 [00:23:32] Art Bell:  
 I also liked the solar winds stopping.
