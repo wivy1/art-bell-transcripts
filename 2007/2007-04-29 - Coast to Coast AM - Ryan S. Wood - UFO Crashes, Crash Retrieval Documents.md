@@ -490,7 +490,7 @@ I know, and what better validation that it is truly special?
 Well, that's the trouble. You do need better validation. We studied it. There's nothing like it on Earth. In fact, parts of it are not from Earth, clearly, and it can't be duplicated. But still, that's where it ends, Ryan.
 
 [01:11:48] Ryan S. Wood:  
-Yeah, I know. I the it's got to be compelling, and to make it compelling, it's got to be part of a craft. It's got to have hieroglyphics on it. It's got to be visually exciting for the media too, because having a bunch of PhD metallurgists debate something is about as exciting as watching paint dry.
+Yeah, I know. It's got to be compelling, and to make it compelling, it's got to be part of a craft. It's got to have hieroglyphics on it. It's got to be visually exciting for the media too, because having a bunch of PhD metallurgists debate something is about as exciting as watching paint dry.
 
 [01:12:12] Art Bell:  
 That's right.

@@ -1142,7 +1142,7 @@ His story was consistent over the years, but you had to believe he had to know m
 Did he ever allude to? Did he ever allude to what he signed?
 
 [01:52:13] Tom Carey:  
-No, no. After after we after we knew he signed it, we we didn't. You know, we just didn't ask him any more questions.
+No, no. After we knew he signed it, we didn't. You know, we just didn't ask him any more questions.
 
 [01:52:23] Art Bell:  
 You're talking about the affidavit now, right?

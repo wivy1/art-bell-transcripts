@@ -2587,7 +2587,7 @@ Absolutely.
 Okay. I wonder how serious it's going to get. I understand they're about to issue IOUs.
 
 [01:53:17] Caller 42 (John):  
-Yes, I've heard about that. It's I think it's $41 billion and counting.
+Yes, I've heard about that. I think it's $41 billion and counting.
 
 [01:53:23] Art Bell:  
 Let me ask you a question: if you were working for you know the state of California, how many IOUs could you take? Let's assume that you were paid what twice a month.

@@ -1263,7 +1263,7 @@ Sure.
 I have a question. I think you're both going to like. Have you tried using your camera to take pictures of your cats? Does it focus in on their faces, or is the ratio wrong? And I want to ask your guest if that doesn't work, are they working on something that will get kitty and doggy faces too in the little box?
 
 [02:01:54] Art Bell:  
-I will. I'll test it. I, you know, I can't answer that offhand. I'll give it a try.
+I will. I'll test it. You know, I can't answer that offhand. I'll give it a try.
 
 [02:01:59] Daniel H. Wilson:  
 Yeah, that would be very interesting to see if that works. I would say that that is a problem that you could solve with the same algorithms. The way that those things work is you sort of tell it you tell the learning algorithm what the answer pretty much is. You just give it an example of a face, and then you give it, you know, 1,000 examples of faces.

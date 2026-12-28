@@ -830,10 +830,16 @@ The answer is, we don't know.
 That's what I was thinking.
 
 [01:28:55] Art Bell:  
-It's kind of like the sun cycles. There, we don't know that the sun has officially begun a new cycle until about six or eight months after it's happened. So I suppose it's very much the same with a tipping point as far as the climate is concerned. We'll know about it, but probably only after it's happened.
+It's kind of like the sun cycle, sir. We don't know that the sun has officially begun a new cycle until about six or eight months after it's happened. So I suppose it's very much the same with a tipping point as far as the climate is concerned. We'll know about it, but probably only after it's happened.
 
 [01:29:14] Caller 13 (Don):  
-My contention is we're seeing it now. Okay. And my last point is technological innovation is economically driven. Would you say that we're more able to deal with catastrophic climate change now than in say 1900?
+My contention is we're seeing it now.
+
+[01:29:17] Art Bell:  
+Okay.
+
+[01:29:18] Caller 13 (Don):  
+And my last point is technological innovation is economically driven. Would you say that we're more able to deal with catastrophic climate change now than in say 1900?
 
 [01:29:35] Art Bell:  
 Yes, I would say we are. We probably are more equipped to move large numbers of people quickly if we have to.

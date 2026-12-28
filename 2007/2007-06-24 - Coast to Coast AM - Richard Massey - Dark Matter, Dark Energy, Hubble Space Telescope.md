@@ -611,7 +611,7 @@ Well, we're not quite sure who's winning the battle at the moment. It seems to b
 So, and yet things are moving away, right, Professor? I mean, or is that in doubt?
 
 [01:05:32] Richard Massey:  
-No, things are moving away. It just it depends how exactly how fast they're moving away, or how much they're accelerating away from us. And that we're not quite sure who's going to win in the end.
+No, things are moving away. It just depends exactly how fast they're moving away, or how much they're accelerating away from us. And that we're not quite sure who's going to win in the end.
 
 [01:05:44] Art Bell:  
 Oh well, all right. I've heard it said that things are accelerating away, meaning slowly, perhaps they're actually accelerating faster and faster. Is that true?
@@ -623,7 +623,7 @@ That's true. Yes.
 Huh?
 
 [01:05:59] Richard Massey:  
-It's not necessarily runaway yet, but it probably it could be.
+It's not necessarily runaway yet, but it probably could be.
 
 [01:06:05] Art Bell:  
 Yeah, in other words, there could come a time when it reaches a kind of a limit, and there's not enough attraction still there, and poof, off she goes.

@@ -763,7 +763,7 @@ Well, if we finally get it, we'll probably outsource it to Thailand.
 Well, that's always a possibility. But you know, Silicon Valley will be replaced. One day, we'll have a quantum valley, and we'll have quantum computing laptops, maybe. And the mantle will pass. And that's why nanotechnology is going to be so important in the future. We know that nanotechnology will make possible the next generation of computers in the post-Silicon era.
 
 [01:05:16] Art Bell:  
-And you see this around beginning around 2020, or the end of at least the end of silicon?
+And you see this beginning around 2020, or the end of at least the end of silicon?
 
 [01:05:21] Michio Kaku:  
 Yeah, that's right. In fact, I was in Seattle last month. I actually spoke before 4,000 Microsoft engineers. These are the cream of Microsoft engineers. I was a keynote speaker at their conference. Bill Gates spoke two days after me.

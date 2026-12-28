@@ -1163,7 +1163,7 @@ Oh, that's right! Some idiot tried to bond with panda. These are wild animals, r
 Really bit him. Okay, well, we really appreciate your call, all the way from China. Thank you very much. Let's go. Oh, I don't know. Let's go to Oregon and Neil. Good morning.
 
 [02:21:32] Caller 11 (Neil):  
-Good morning, gentlemen. Both myself and my friends do a lot of field study of interdimensional people that appear to exist in subdimensions of man's dimensions, where they can see us and do your now, touch us, and hear us, and we can interact with them, ask them questions, and get them to reply with, you know, simple branch breaks. And I wanted to see whether Michio can validate our field study.
+Good morning, gentlemen. Both myself and my friends do a lot of field study of interdimensional people that appear to exist in subdimensions of man's dimensions, where they can see us and touch us, and hear us, and we can interact with them, ask them questions, and get them to reply with, you know, simple branch breaks. And I wanted to see whether Michio can validate our field study.
 
 [02:22:00] Art Bell:  
 I have a feeling, probably not, but I mean, we can ask.
