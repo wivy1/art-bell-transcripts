@@ -2033,7 +2033,7 @@ Wow, Art Bell, I got through to you.
 Yes, you did. Where are you?
 
 [02:10:12] Caller 29 (Dean):  
-This is Dean Morris. Almost no last name. Dean in Blaine, Minnesota.
+This is Dean. Almost said my last name. Dean in Blaine, Minnesota.
 
 [02:10:17] Art Bell:  
 Blaine, Minnesota.
