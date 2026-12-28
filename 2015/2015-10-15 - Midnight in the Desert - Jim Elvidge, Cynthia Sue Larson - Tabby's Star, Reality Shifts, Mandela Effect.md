@@ -1081,7 +1081,7 @@ Not too much, but there's so much going on right now. It's amazing. Like I said,
 Right?
 
 [01:51:32] Cynthia Sue Larson:  
-Like between Earth and Mars, for example. But it just it seems like every year the distance between two entangled particles is getting farther and farther. You know, so I would expect if you can get to miles, then why not get from Earth to Mars?
+Like between Earth and Mars, for example. But it just seems like every year the distance between two entangled particles is getting farther and farther. You know, so I would expect if you can get to miles, then why not get from Earth to Mars?
 
 [01:51:46] Art Bell:  
 Sure, would be a great experiment for the you know the first manned Mars Martian mission. By the way, do you see The Martian?

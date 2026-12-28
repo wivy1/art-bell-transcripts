@@ -844,13 +844,13 @@ Of course,
 We're looking for things that are like planet Earth. But the fascinating thing is, and this is the great lesson of our search, and it's the great lesson of the explorers' search, is that you go looking for dinosaurs and you find a lost world. All right, but it's completely unexpected.
 
 [01:51:33] Art Bell:  
-No, no, no. This is really a big discovery. Yeah. So, so she's. When when will the next expedition possibly occur?
+No, no, no. This is really a big discovery. Yeah. So, so she's. When will the next expedition possibly occur?
 
 [01:51:44] Peter von Puttkamer:  
 Well, she's. I'm hoping that it's going to be within the next six months. I mean, I know.
 
 [01:51:51] Art Bell:  
-Do we get a good? Do we get a good look during this two-hour special at what you're talking about right now?
+Do we get a good look during this two-hour special at what you're talking about right now?
 
 [01:51:57] Peter von Puttkamer:  
 Absolutely, yeah.

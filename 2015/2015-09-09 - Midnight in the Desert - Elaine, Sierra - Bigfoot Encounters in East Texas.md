@@ -1833,7 +1833,7 @@ I don't go out there in the middle of the night looking for Bigfoot sitting in t
 It's only out at night, sir. You may have heard that earlier if you were listening.
 
 [02:14:14] Caller 18:  
-What about a night cam? I mean, we have so many cameras with night vision on.
+What about a night cam? I mean, we have so many cameras with night vision on them.
 
 [02:14:18] Elaine:  
 I don't. I don't. I don't. I don't. My camcorder was bought in '05, and that's about the best I've got. You know, I don't have fancy cameras.
