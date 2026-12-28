@@ -773,7 +773,7 @@ Great argument about that, but
 Well, okay,
 
 [01:36:49] Bruce Goldberg:  
-They weren't complete. They were completed in 2500 BC under Chephren. I'll grant you that, but they were started actually, and that that I will deal with in a. They were actually under the supervision of both extraterrestrials and time travelers. The pharaohs really had nothing to do with the building.
+They weren't complete. They were completed in 2500 BC under Chephren. I'll grant you that, but they were started actually, and that I will deal with in a. They were actually under the supervision of both extraterrestrials and time travelers. The pharaohs really had nothing to do with the building.
 
 [01:37:04] Art Bell:  
 All right, there's a lot of people on the line. Let's see if we can field a question or two before the bottom of the hour. First-time caller line. You're on the air with Dr. Bruce Goldberg. Hello. Hi. Hi. Where are you?
