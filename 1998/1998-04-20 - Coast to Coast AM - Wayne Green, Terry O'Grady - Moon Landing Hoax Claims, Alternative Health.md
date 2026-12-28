@@ -1698,7 +1698,19 @@ So they'll know Wayne Green, Hancock, New Hampshire, 03449.
 With Peterborough, I was getting mail to Wayne 03458. You know, just the zip code and Wayne, or the Science Man. It didn't make any difference.
 
 [01:23:53] Art Bell:  
-Green, do you know I've actually received mail? Radio guy in Nevada. Right now, how can mail possibly, possibly, Radio Guy Nevada? Right, not a town, not a zip code. Radio Guy Nevada.
+Green, do you know I've actually received mail? Radio guy in Nevada.
+
+[01:23:59] Wayne Green:  
+Right.
+
+[01:23:59] Art Bell:  
+Now, how can mail possibly, possibly, Radio Guy Nevada?
+
+[01:24:05] Wayne Green:  
+Right.
+
+[01:24:05] Art Bell:  
+Not a town, not a zip code. Radio Guy Nevada.
 
 [01:24:09] Wayne Green:  
 Right,
