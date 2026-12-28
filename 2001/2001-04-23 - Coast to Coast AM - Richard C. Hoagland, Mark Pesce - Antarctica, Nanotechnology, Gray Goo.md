@@ -2018,10 +2018,10 @@ If we were going to do some sort of Genesis project, I suppose is the best name 
 Wouldn't a purely rational intellect be frightening for humans? Very dangerous for humans.
 
 [02:26:11] Mark Pesce:  
-I think it would. I think that it would be given to making decisions that we would not normally be given to make, ethically, morally. I think that this is the issue that it would have its own set of ethics and morals.
+I think it would. I think that it would be given to making decisions that we would not normally be given to make, ethically, morally. I think that this is the issue that-
 
-[02:26:24] Art Bell:  
-It would have ethics and morals, but it's its own.
+[02:26:21] Art Bell:  
+It would have its own set of ethics and morals. It would have ethics and morals, but it's its own.
 
 [02:26:28] Mark Pesce:  
 It would be its own, and they would be alien to us because they wouldn't be influenced by the concerns that we would normally think of as being human concerns.
