@@ -809,7 +809,7 @@ Yeah, and it lasted for about two hours or three hours on, and then just went aw
 Yeah, and it was a quick little blip. But it happened in Russia on this little island, and there might be some damage. And oh, it was south in Japan. And I think that's what it was all about was a lot of Americans feel that you know we're akin to the Japanese, and that there's the the if it would them, affects us. Well, that's true. But there's also the rest of the world, you know, like Indonesia or South America, or you know, yes, Seattle. So to me, I think that there's just so much news media out there that sometimes they lose track of what's important. Whether it be the New Hampshire primary or an eight point two. To me, I feel the eight point two gets more more votes.
 
 [01:24:25] Art Bell:  
-Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, you can and not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
+Well, I know it would from you. It ought to get at least some votes. And because there's a big controversy going on about New Hampshire, Buchanan, not all other news of importance ought to be swamped and swept under the rug. And that's essentially what they did. The Indonesia earthquake, for example,
 
 [01:24:44] Charles Watson:  
 This was a monster, Art. I mean, and yet it wasn't covered at all. I find there was in my local paper, the Reno Gazette-Journal, it was the way back page. There's a little blurb, a couple columns large, and they showed a little map, and they had they didn't even have the epicenter in the right spot. It was near New Guinea,

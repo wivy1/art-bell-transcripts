@@ -904,7 +904,7 @@ Because see, there is circular.
 Right. Got that? That's fascinating. And it really is so close to remote viewing. If you just change the names, I mean, they say the same thing that present conditions travel into the past, travel into the future is all you know. Equally possible.
 
 [01:23:22] Sylvia Browne:  
-With Stanley Krippner, you know, he did a lot of that remote viewing many years ago. So he was way ahead of his time, and everybody said, "Oh, pooh."
+You know who started that was Stanley Krippner. You know, he did a lot of that remote viewing many years ago. So he was way ahead of his time, and everybody said, "Oh, pooh."
 
 [01:23:33] Art Bell:  
 What about Edgar Cayce? What was he doing? Same thing.
