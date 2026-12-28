@@ -1764,19 +1764,19 @@ The issue is that we need to connect up, and you're doing it. I mean, you you of
 And that was your mission: get the good news out.
 
 [02:03:54] Robert D. Miles:  
-No, that that wasn't my mission. My mission was to come back.
+No, that wasn't my mission. My mission was to come back.
 
 [02:03:58] Art Bell:  
 Yes.
 
 [02:03:58] Robert D. Miles:  
-And to actually write write the story, *SafeSpace*.
+And to actually write the story, *SafeSpace*.
 
 [02:04:03] Art Bell:  
 Right.
 
 [02:04:04] Robert D. Miles:  
-And the story is much more extensive than we've talked about. It it is developed to the point where the safe space one is built.
+And the story is much more extensive than we've talked about. It is developed to the point where the safe space one is built.
 
 [02:04:14] Art Bell:  
 Wait, wait a minute. Wait, wait, wait, wait. It's built.
