@@ -829,10 +829,10 @@ Now again, here I am. Good evening, Dreamland underway. Michael Lindemann is my 
 Yes, Sir Art.
 
 [01:24:49] Art Bell:  
-Sir Art. Sir
+Sir Art.
 
 [01:24:51] Michael Lindemann:  
-Art.
+Sir Art.
 
 [01:24:51] Art Bell:  
 Sir Art. Sir Art. Michael, we had Michael- Gordon-Michael Scallion on.
