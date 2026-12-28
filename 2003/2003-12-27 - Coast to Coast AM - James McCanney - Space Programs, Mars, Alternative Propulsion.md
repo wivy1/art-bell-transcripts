@@ -599,7 +599,7 @@ If you go down.
 I've already clicked on that, so.
 
 [00:52:40] James McCanney:  
-Okay, the first one is an artist's conception, of the of a shuttle-like craft that they decided not to build.
+Okay, the first one is an artist's conception of a shuttle-like craft that they decided not to build.
 
 [00:52:47] Art Bell:  
 I remember that they built a copy of our shuttle that never flew, right?

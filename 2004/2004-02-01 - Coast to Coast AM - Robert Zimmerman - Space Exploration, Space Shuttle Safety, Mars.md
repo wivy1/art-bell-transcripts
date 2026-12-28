@@ -236,7 +236,7 @@ Oh,
 They're nice rocks. There are even cliffs, and you know, areas that show possible weather wear, and all the rest of that, and that means water. So I'm not disappointed in the rocks.
 
 [00:19:11] Caller 5:  
-And what's your opinion on the what the soil up there? Doesn't it look like kind of clay or mud?
+And what's your opinion on the soil up there? Doesn't it look like kind of clay or mud?
 
 [00:19:16] Art Bell:  
 Really weird. It's totally weird. Could water be that close to the surface with that kind of texture? I don't know.
