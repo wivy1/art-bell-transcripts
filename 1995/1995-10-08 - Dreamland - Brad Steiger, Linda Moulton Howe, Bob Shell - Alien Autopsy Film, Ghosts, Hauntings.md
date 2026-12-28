@@ -1354,7 +1354,7 @@ Brad, I've got to ask you about something real serious, very serious. I have bee
 That's right.
 
 [01:34:59] Art Bell:  
-In the first time. In all of record, in all of record keeping, Brad.
+We have, and in all of record, in all of record keeping, Brad.
 
 [01:35:04] Brad Steiger:  
 That's right.
