@@ -317,7 +317,7 @@ Probably. In fact, you know, many of the films that we saw of, uh- for example, 
 I recall.
 
 [00:38:47] Mark McCandlish:  
-Well, if you- if you go back and you review any of those films, one of the things that you'll notice right away is the relative movement between the target and the vehicle that is shooting the video is almost nil. I mean, it's almost as though this vehicle, wherever it is, is almost hovering. And I think, personally, I think that's one of the big giveaways of the kind of platform that that video was shot from.
+Well, if you go back and you review any of those films, one of the things that you'll notice right away is the relative movement between the target and the vehicle that is shooting the video is almost nil. I mean, it's almost as though this vehicle, wherever it is, is almost hovering. And I think, personally, I think that's one of the big giveaways of the kind of platform that that video was shot from.
 
 [00:39:11] Art Bell:  
 Uh-huh.

@@ -87,7 +87,7 @@ And I I called my buddy who was on my left hand side now that I wanted to see th
 
 And and by this time, my friend who or my buddy who was standing to my left had turned around, and he was whatever he was looking at. He was looking at kind of sort of straight up, and his face was all pale, and his eyes were like fishbowl, and like he had had his jaw open, and and I was looking at him with like, something was draining sort of out of him, like he was in a kind of a trance look. So I shook him violently. I shook him real hard, and I told him, "Don't look, don't look." And when he when he came to, he he was saying, "What's going on?" What's- and I just told him, "Just take cover. Just take cover." And we started to run.
 
-And what and by this time, this ball of light, huge ball light, just showed up in the first building in front of us, and it was so bright it silhouetted all the frames of the glass and and the the scenes of the buildings, you could see it. It was that bright, and it was in the other side of this this building, and it was coming around this building,
+And what and by this time, this ball of light, huge ball light, just showed up in the first building in front of us, and it was so bright it silhouetted all the frames of the glass and the scenes of the buildings, you could see it. It was that bright, and it was in the other side of this this building, and it was coming around this building,
 
 and and at this time we saw the four people that was underneath the building, the first building, and we started screaming for them to to tell us what what was what was going on, what was this this ball light, and they were out, unconscious.
 
@@ -101,7 +101,7 @@ They didn't move. I know we were screaming out loud for that same guy who just j
 And did the light seem to respond in any way to the sound of your yell?
 
 [00:09:03] John T. Vasquez (recording):  
-No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when when it came about to the edge of the the first building, I I saw partially just the first edge of this thing, and it was so bright, I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
+No, it just kept, it just kept coming around the building. The first building, it just kept coming around the first building. And when it came about to the edge of the first building, I saw partially just the first edge of this thing, and it was so bright, I guess I got fixed on this light. And have you ever seen those those searchlights at a car sale?
 
 [00:09:34] Linda Moulton Howe (recording):  
 Sure, yeah, it's like looking right into one of them.
@@ -526,7 +526,7 @@ My hypnosis sessions with Dan Overlade revealed some new information, but not a 
 All right, I know that you've done some very interesting work in one rather sensitive area. I guess if we're going to follow on this business of genetic experimentation, and I know that aliens have been said to collect ovum and sperm and all the rest of it, and you tried to relate the times when you were abducted, or I suppose when others have been abducted, to your menstrual cycle, didn't you?
 
 [00:49:12] Katharina Wilson:  
-Right, right. Yeah. The the part- the the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
+Right, right. Yeah. The part- the research I did in the Researcher's Supplement was because I- well, I was one of these people that had a lot of monthly pain and it was pretty much debilitating for me, so there was no doubt doubt in my mind, you know, that I, you know, for my life, my life kind of revolved around either my migraine headaches or this other aspect of being a female.
 
 And so there was a lot of documentation done, you know, with that for medical purposes, and so it was easy for me to correlate when my experiences would happen as to the time of the month that they would happen.
 
@@ -588,7 +588,7 @@ I'm pretty much sure that I'm seeing hybrids with very human characteristics and
 Do you think they- do you think they're down here walking about?
 
 [00:54:13] Katharina Wilson:  
-I think it's possible. Yeah, I think it's probable. Probable. Probable. Yeah. After- well, you know, and that's not something I say lightly. It's something that maybe three years ago, if somebody had said this to me, I would have said, "No. I don't think it's probable." But the different the the different types of hybrids I've seen and how human they can look is just, and other people, you know, describing the same types of beings. I think it's probable. All right.
+I think it's possible. Yeah, I think it's probable. Probable. Probable. Yeah. After- well, you know, and that's not something I say lightly. It's something that maybe three years ago, if somebody had said this to me, I would have said, "No. I don't think it's probable." But the different types of hybrids I've seen and how human they can look is just, and other people, you know, describing the same types of beings. I think it's probable. All right.
 
 I've seen three, four different types of beings that I would classify as greys, very short, three-foot-tall, floating gray skin being to a seven-foot-tall gray being with the big head and the big round black eyes.
 
@@ -1283,7 +1283,7 @@ And how do I feel about it?
 Yes.
 
 [01:37:31] Katharina Wilson:  
-Well, gee, I am asking myself, did the radiation experiments ever end? Did that aspect of our government ever stop doing what it was doing to people? I mean, we, the the Tuskegee Institute, experimented on black men.
+Well, gee, I am asking myself, did the radiation experiments ever end? Did that aspect of our government ever stop doing what it was doing to people? I mean, we, the Tuskegee Institute, experimented on black men.
 
 [01:37:49] Art Bell:  
 That's right.
@@ -1683,4 +1683,4 @@ Thank you, Katharina. You take care.
 Okay.
 
 [02:02:43] Art Bell:  
-All right. That's going to do it, everybody. We are absolutely out of time. It has been, as always, a great pleasure. I would like to tell you to order a copy of this program. it was a very interesting program, or any Dreamland program we do, or to order a copy of our newsletter with your Visa and Mastercard, please call 1-800-917-4278. Let me give that number one more time. It's our new tape number, and for the newsletter as well, it's 1-800-917-4278. This has been Dreamland, a very different and unusual kind of program, and we will continue in this same vein with another guest next week, and I'll be promoting that guest on my on my my weekday show beginning Monday night, Tuesday morning through Friday night, Saturday morning, called Coast to Coast AM. Thank you all from High Desert. Good night.
+All right. That's going to do it, everybody. We are absolutely out of time. It has been, as always, a great pleasure. I would like to tell you to order a copy of this program. it was a very interesting program, or any Dreamland program we do, or to order a copy of our newsletter with your Visa and Mastercard, please call 1-800-917-4278. Let me give that number one more time. It's our new tape number, and for the newsletter as well, it's 1-800-917-4278. This has been Dreamland, a very different and unusual kind of program, and we will continue in this same vein with another guest next week, and I'll be promoting that guest on my weekday show beginning Monday night, Tuesday morning through Friday night, Saturday morning, called Coast to Coast AM. Thank you all from High Desert. Good night.

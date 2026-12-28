@@ -322,7 +322,7 @@ Yeah, so you hit the brakes obviously.
 Oh yes, definitely, and she started to like I don't know, just go into this crazy shaking motion, and like I don't know, I would almost blame it like I don't know. When you say something in my mind,
 
 [00:35:28] Art Bell:  
-When you hold it, slow down, slow down. When you say shaking, define that. What do you mean by what do you mean by shaking? You mean really fast back and forth?
+When you hold it, slow down, slow down. When you say shaking, define that. What do you mean by shaking? You mean really fast back and forth?
 
 [00:35:38] Caller 5 (Dustin):  
 Yeah, just like I don't know how to describe it. Like started moving backwards, and like the visage of her actually started to I don't know into like a glitch. I don't know

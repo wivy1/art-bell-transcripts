@@ -860,7 +860,7 @@ Well, that's another thing too. My electrodes are a little bit different. Basica
 Okay.
 
 [00:28:50] Mike Marcum:  
-One, basically, one of the electrodes is just like a just like a like a straight piece, like a rod down the middle, and the other one is like a like a basically a screen mesh with a that's in a tube and it's around that with basically the electromagnets around that.
+One, basically, one of the electrodes is just like a straight piece, like a rod down the middle, and the other one is like a like a basically a screen mesh with a that's in a tube and it's around that with basically the electromagnets around that.
 
 [00:29:10] Art Bell:  
 Uh huh. And then you're going to apply three million volts to that.

@@ -587,7 +587,7 @@ Why do you think- Okay, why do you think? Why do you think it would jump up on t
 I don't know. That's what I kind of wondered because we've had that story of the skunk ape around here for a long time, at least 20, 30 years that I've heard of. And well,
 
 [00:41:31] Art Bell:  
-You know, sometimes when you know, sometimes when you got a box and you've got a content, you want to eat something and it just won't come out, and you turn the box upside down and you shake it trying to get it out? Maybe-
+You know, sometimes when you got a box and you've got a content, you want to eat something and it just won't come out, and you turn the box upside down and you shake it trying to get it out? Maybe-
 
 [00:41:40] Caller 5:  
 I hope that's not what it was trying to do.
@@ -1448,7 +1448,7 @@ They call them arrows.
 Native Americans call them arrows?
 
 [01:33:49] Jose Escamilla:  
-Yeah, yeah. Standing Elk, who's one of the religious leaders of the Native Americans, you know the Sioux Indian tribes, he had told me that the elders said that these things are called arrows as far as they're concerned, and they are definitely of a spiritual nature, you know, according to their insights. Yeah, they said that the white rods are like our thoughts, no, like our prayers. The dark rods are like our thoughts, and they don't know what the red and orange ones are, you know. But that's the spiritual aspect, and you know, I you know I went through all aspects trying to find out what the hell we're dealing with, you know. Just recently, finally, after all these years, we've been doing this for seven years now. Cryptozoologists have finally acknowledged that this could be a type of creature or life form that exists among us. So, cryptozoologists are finally getting, you know, catching on, and eventually, hopefully, we'll get more scientific individuals involved.
+Yeah, yeah. Standing Elk, who's one of the religious leaders of the Native Americans, you know the Sioux Indian tribes, he had told me that the elders said that these things are called arrows as far as they're concerned, and they are definitely of a spiritual nature, you know, according to their insights. Yeah, they said that the white rods are like our thoughts, no, like our prayers. The dark rods are like our thoughts, and they don't know what the red and orange ones are, you know. But that's the spiritual aspect, and you know, I went through all aspects trying to find out what the hell we're dealing with, you know. Just recently, finally, after all these years, we've been doing this for seven years now. Cryptozoologists have finally acknowledged that this could be a type of creature or life form that exists among us. So, cryptozoologists are finally getting, you know, catching on, and eventually, hopefully, we'll get more scientific individuals involved.
 
 [01:34:49] Art Bell:  
 You know, we certainly need to. Now, I'm God. I'm looking at another video. This is completely awesome.
@@ -3785,7 +3785,7 @@ And what do engines put off? A lot of low-frequency vibration.
 You bet. I mean, it's just absolutely amazing.
 
 [03:23:28] Art Bell:  
-And a lot of and a lot of fast moving air.
+And a lot of fast moving air.
 
 [03:23:30] Caller 18 (Mike):  
 It's big and it's moving fast. Like I said, I've been sitting here watching them for about the last 45 minutes. I was amazed that I got through to the show and like I said, this is it's the most amazing thing I've ever seen.

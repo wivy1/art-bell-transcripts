@@ -63,7 +63,7 @@ It was shaped like an acorn. Everyone laughs the way I try to explain it. But to
 Well, what was the either off the record or other scuttlebutt about it when you were in the military?
 
 [00:09:21] Clifford Stone (recording):  
-I went ahead, and the individual that made it possible for me to see it was not a UFO guy. He did not believe in UFOs. Due to the job that he had, he had to be out there. But when he went out, his his function only required him to be there maybe 15, 20 minutes. I got to stay in the car parked outside of the fence line, but I could see the hangar where it went into real good from the fence line.
+I went ahead, and the individual that made it possible for me to see it was not a UFO guy. He did not believe in UFOs. Due to the job that he had, he had to be out there. But when he went out, his function only required him to be there maybe 15, 20 minutes. I got to stay in the car parked outside of the fence line, but I could see the hangar where it went into real good from the fence line.
 
 [00:09:49] Linda Moulton Howe (recording):  
 And this was at which military installation?

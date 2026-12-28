@@ -1770,7 +1770,7 @@ Remember. Yeah.
 Is that-
 
 [02:28:38] Malachi Martin:  
-It's not- no, it's not the- it's not the actual content of the letter. We have children killing children, unfortunately.
+It's not- no, it's not the actual content of the letter. We have children killing children, unfortunately.
 
 [02:28:49] Art Bell:  
 Yes.

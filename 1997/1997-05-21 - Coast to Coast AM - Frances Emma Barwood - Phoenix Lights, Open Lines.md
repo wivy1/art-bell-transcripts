@@ -2244,7 +2244,7 @@ You're going to bet on this one now, right?
 What kind of odds are we talking about here?
 
 [02:25:05] Caller 21 (Carl):  
-I don't know, but you're going to take you're going to take Silver Charm again.
+I don't know, but you're going to take Silver Charm again.
 
 [02:25:08] Art Bell:  
 You're going to win in the Belmont.

@@ -2098,7 +2098,7 @@ Well, I agree.
 Say, for instance, angels, or any subject you want to talk about. This all started when I was six years old, and I just kept shelving it and pushing it back and pushing it back and pushing it back. When I was introduced to your show, I thought, well, if I call enough, someone will say, "Hey, this guy needs to talk to so and so, or he has to go and see these people, and then he'll understand. Because I'm 57 years old, what's the point? You know what I mean? When would I ever use this kind of information? But I'm going to tell you a quick story that just gives you an idea. I've spoken to you before, and Barbara also. I was prompted to move to Florida. That mean I mean by that during meditations, inner voices, inner moving.
 
 [02:04:12] Art Bell:  
-Do you hear what- Do you hear what the last lady just said about Florida?
+Do you hear what the last lady just said about Florida?
 
 [02:04:16] Caller 26:  
 No.

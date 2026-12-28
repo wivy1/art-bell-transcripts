@@ -1343,7 +1343,7 @@ Yeah.
 Do you eat worms?
 
 [01:44:53] Caller 6:  
-I can look down at my-I can look down at my feathers.
+I can look down at my feathers.
 
 [01:44:56] Art Bell:  
 No, no, no.
@@ -1385,7 +1385,7 @@ And-
 This is serious, sir. Proceed.
 
 [01:45:12] Caller 6:  
-The thing is-The thing is that every now and-like, it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy.
+The thing is that every now and-like, it'll happen that I'm flying and then suddenly, it'll the realization will kick in that I'm not a bird, I'm a person, and I start falling towards the canopy.
 
 [01:45:25] Art Bell:  
 Mm.
@@ -1559,7 +1559,7 @@ Yeah.
 I cannot believe.
 
 [01:57:15] Art Bell:  
-When you dream that when you dream that you're driving, do you see the car or do you just feel the sensations that you are used to experiencing in life?
+When you dream that you're driving, do you see the car or do you just feel the sensations that you are used to experiencing in life?
 
 [01:57:28] Caller 7 (Faith):  
 I guess I feel the sensation of driving.

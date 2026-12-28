@@ -742,7 +742,7 @@ It is, in fact, unconstitutional.
 And it happened on-I saw it on CBS.
 
 [00:34:52] Art Bell:  
-What did they-what did they do to everybody who had a pet? Did they take their animals or what?
+What did they do to everybody who had a pet? Did they take their animals or what?
 
 [00:34:56] Caller 8 (Tina):  
 This is what happened. They went door to door.
@@ -943,7 +943,7 @@ Oh yeah.
 Yep.
 
 [00:48:17] Caller 12 (Darren):  
-And in case and in case when your guests do show up, I have a question.
+And in case when your guests do show up, I have a question.
 
 [00:48:23] Art Bell:  
 In case my guests,

@@ -211,7 +211,7 @@ So, is there any?
 By the way, I need to say I'm not representing the views of the FAA.
 
 [00:15:57] Art Bell:  
-That's fine. That's fine. But a relevant question here is: I'm really curious. Is there is there any official a way that you can, within the government itself, begin to take a report like this to a higher level, or any reason to, or any provision for doing that, or not?
+That's fine. That's fine. But a relevant question here is: I'm really curious. Is there any official a way that you can, within the government itself, begin to take a report like this to a higher level, or any reason to, or any provision for doing that, or not?
 
 [00:16:19] Joe:  
 Not that I know of.

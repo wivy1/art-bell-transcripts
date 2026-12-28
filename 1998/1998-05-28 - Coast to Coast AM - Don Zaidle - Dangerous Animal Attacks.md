@@ -2168,7 +2168,7 @@ You know, predatory animals are very astute at sizing up rivals to decide if the
 See,
 
 [02:29:51] Don Zaidle:  
-He thought he was. And he was sizing you up, and he decided he made the-he made the decision. He decided to do it. And by the way, for whatever reason, so disposed seem to just automatically recognize the females of our species as being more susceptible to attack than the males.
+He thought he was. And he was sizing you up, and he decided he made the decision. He decided to do it. And by the way, for whatever reason, so disposed seem to just automatically recognize the females of our species as being more susceptible to attack than the males.
 
 [02:30:11] Caller 14 (Catherine):  
 I had the sense that he thought I was his female; that he was in charge around here.

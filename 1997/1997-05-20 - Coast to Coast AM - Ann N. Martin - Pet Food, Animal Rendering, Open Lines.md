@@ -3079,7 +3079,7 @@ and until that moment,
 until that happened two years ago.
 
 [03:08:02] Art Bell:  
-All right. Well, there's quite a bit of evidence to support that. Thank you to support what you just said, and the 20/20 show last week. It was a very, very intriguing discussion, and it's underscored by the caller, who called before the bottom of the hour, who said, "Look, transplants are in a way like cannibalism," and I'm going to have to think that one over. In a lot of in a lot of ways, that's a fairly weighty argument. I'm just going to have to think about it. I don't have a ready answer. I'm sorry.
+All right. Well, there's quite a bit of evidence to support that. Thank you to support what you just said, and the 20/20 show last week. It was a very, very intriguing discussion, and it's underscored by the caller, who called before the bottom of the hour, who said, "Look, transplants are in a way like cannibalism," and I'm going to have to think that one over. In a lot of ways, that's a fairly weighty argument. I'm just going to have to think about it. I don't have a ready answer. I'm sorry.
 
 [03:08:35] Caller 36 (Phyllis):  
 Art.

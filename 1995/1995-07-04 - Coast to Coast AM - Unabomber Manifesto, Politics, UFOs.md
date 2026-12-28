@@ -355,7 +355,7 @@ Great, great.
 [00:47:20] Art Bell:  
 Actually, you know the picture that I took? I'll tell you, this will strike everybody as horrendously egotistical, but it was just meant to be funny.
 
-Ghost is now, as I told you, on the bathroom floor, with a newspaper down in the cage with food and water. So I went in and I put my foot on the cage and gave the fist of power sign, while my wife took a photograph. Maybe I'll put that one up on the... on the forum.
+Ghost is now, as I told you, on the bathroom floor, with a newspaper down in the cage with food and water. So I went in and I put my foot on the cage and gave the fist of power sign, while my wife took a photograph. Maybe I'll put that one up on the forum.
 
 [00:47:52] Caller 5 (Sam):  
 And unfortunately, yes, the UN did lead our parade here in Lexington.

@@ -1672,7 +1672,7 @@ Yes,
 Every indigenous medicine. What's the fourth chakra? The heart. What does Ayurvedic medicine, Chinese medicine, do? It takes the pulses and diagnosis by pulse. It's our modern mechanical medicine that is focused primarily on the brain running the body in a lethal alliance, and the heart is simply a pump sending blood.
 
 [02:04:07] Art Bell:  
-So, would you say that those who did that, who ate the heart for the energy, well, they could have been-they could have been right?
+So, would you say that those who did that, who ate the heart for the energy, well, they could have been right?
 
 [02:04:17] Paul Pearsall:  
 It's hard to say because I wonder. Certainly any-

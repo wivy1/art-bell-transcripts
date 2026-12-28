@@ -546,7 +546,7 @@ So to speak.
 Yes. Anyway, I'd like to make a comment here. I think the elections are really a big statement on responsibility and accountability with our government.
 
 [00:49:20] Art Bell:  
-Well, somebody called in just before the news with what I thought was a rather provocative question. They said, "Look, this is indeed a was a referendum on the president's job, and the the the grade is a failing grade on the first two years." While we don't have votes of confidence in this country, and the president is entitled to stay in office for two more years, the caller asked, "Should he be asked to resign?"
+Well, somebody called in just before the news with what I thought was a rather provocative question. They said, "Look, this is indeed a was a referendum on the president's job, and the grade is a failing grade on the first two years." While we don't have votes of confidence in this country, and the president is entitled to stay in office for two more years, the caller asked, "Should he be asked to resign?"
 
 [00:49:47] Caller 8:  
 Well, that's not. I think that there's a whole lot of people that would agree there, and that's not a bad idea at all. Except for the fact that what you're left with is probably worse than what you got now. If we ended up with Al Gore in office, it would be a big blunder.

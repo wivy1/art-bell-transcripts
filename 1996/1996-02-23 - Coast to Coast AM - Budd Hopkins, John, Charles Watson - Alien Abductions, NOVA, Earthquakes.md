@@ -192,7 +192,7 @@ What came out of the first session was that as I walked, as I approached my hous
 So you feel as though they induced this in you Suddenly and removed the fear.
 
 [00:30:17] John Velez:  
-Ah, yes. Some kind of some kind of control-mind control, emotional Control, maybe some kind of physical control. I don't pretend to know what exactly what's at work there, but there is definitely some kind of mind control or something at work there. My instinct was to turn and run as fast as I could, and I just couldn't move.
+Ah, yes. Some kind of control-mind control, emotional Control, maybe some kind of physical control. I don't pretend to know what exactly what's at work there, but there is definitely some kind of mind control or something at work there. My instinct was to turn and run as fast as I could, and I just couldn't move.
 
 [00:30:39] Art Bell:  
 There you go.

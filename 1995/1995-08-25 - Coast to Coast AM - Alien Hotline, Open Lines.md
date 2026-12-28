@@ -951,7 +951,7 @@ Aha! Well, then I see that our worlds have something in common. Yes, sir. I woul
 I will be here till we collect the liquid.
 
 [00:55:02] Art Bell:  
-The liquid, so it's a liquid agent. Ah, see, you gave that away. Bet you didn't mean to. How do- how do you- how do you get to it? I mean, do you drill underground?
+The liquid, so it's a liquid agent. Ah, see, you gave that away. Bet you didn't mean to. How do you get to it? I mean, do you drill underground?
 
 [00:55:14] Caller 11:  
 Well, we drill small holes and then shrink ourselves into a small capsule and take a little tube down. Are you with me, Art?
@@ -2128,7 +2128,7 @@ Does it endanger the patients?
 No, no.
 
 [01:38:57] Caller 24 (Kim):  
-We work in- we work in a department. We don't really deal with patients.
+We work in a department. We don't really deal with patients.
 
 [01:39:00] Art Bell:  
 This guy sent me a list the other night. Did you happen to hear it of ways that you can hurry the death of the earth?
@@ -4036,7 +4036,7 @@ Have you seen the photos?
 I've seen the photos.
 
 [03:02:43] Art Bell:  
-Then what do you- what do you- what do you think the American public will conclude?
+Then what do you think the American public will conclude?
 
 [03:02:48] Caller 49 (Don):  
 I don't know, Art. You know, I mean, average Joe Sixpack's got his head buried in the sitcoms every night, and I think he'd care less. But I'm just myself. I'm hoping that that enough people see this that that maybe they become interested, and we can start pushing for some answers. You know, Congressman Schiff out of New Mexico. I don't recall if he's the one behind the Roswell declaration or not.

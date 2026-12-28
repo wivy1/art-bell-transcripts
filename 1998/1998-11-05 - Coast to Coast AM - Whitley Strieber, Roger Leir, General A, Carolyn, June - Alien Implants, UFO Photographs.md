@@ -792,7 +792,7 @@ You mean you could actually visually- You could visually see it shrink?
 Visually, see it shrink, and I said, "Well, my gosh, you know what's going on here?" So when we finally did get it out and put it into the serum solution, I eagerly looked at it to see what was going to happen, and it was just like reconstituting something because it went back to its original size.
 
 [01:02:36] Whitley Strieber:  
-That's very, very strange. The object itself is made of what appeared under the electron microscope to be iron, surrounded by a- by an outer layer of iron phosphate, or ferrophosphate, which is not terribly unusual. It was a little strange that this outer layer didn't have any other chemicals from the body in it, but not- it was unusual.
+That's very, very strange. The object itself is made of what appeared under the electron microscope to be iron, surrounded by an outer layer of iron phosphate, or ferrophosphate, which is not terribly unusual. It was a little strange that this outer layer didn't have any other chemicals from the body in it, but not- it was unusual.
 
 [01:03:08] Art Bell:  
 Well, because the body's immune system, as I understand it, normally attacks a foreign object like that.

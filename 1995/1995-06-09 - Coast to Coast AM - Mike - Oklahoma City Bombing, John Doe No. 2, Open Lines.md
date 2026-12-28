@@ -2928,7 +2928,7 @@ All right. Now this is very important. In that same article, Art, of May the 15t
 Yes.
 
 [03:07:44] Caller 36 (Rick):  
-There's a bulletin, and here's a- here's a quote from Mister Gunderson, which he got from a-
+There's a bulletin, and here's a quote from Mister Gunderson, which he got from a-
 
 [03:07:49] Art Bell:  
 No, please, please don't. No, sir, please don't quote us. Just give us a sense of what he said.

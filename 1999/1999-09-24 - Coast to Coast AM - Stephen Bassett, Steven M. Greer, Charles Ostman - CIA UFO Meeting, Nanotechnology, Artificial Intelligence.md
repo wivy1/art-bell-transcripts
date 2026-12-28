@@ -1708,7 +1708,7 @@ Fine.
 I wanted to discuss. I missed part of your show today, but it had to do with DNA on getting rid of cancers and all that kind of stuff. What did he say about all that stuff?
 
 [02:53:55] Art Bell:  
-Well, he's talking about a nanotechnological molecular little thing that would vector into your system, for example, and tell the cells that are being cancerous stop that, turn off, switch off, Don't multiply out of out of control. Calm yourself down, or stop altogether. Whatever.
+Well, he's talking about a nanotechnological molecular little thing that would vector into your system, for example, and tell the cells that are being cancerous stop that, turn off, switch off, Don't multiply out of control. Calm yourself down, or stop altogether. Whatever.
 
 [02:54:25] Caller 5:  
 Now, they tested this in humans yet, or no?

@@ -260,7 +260,7 @@ Yes.
 Liquid would be more like a rock in a pond. It would produce sort of a...
 
 [00:27:24] Jan Lamprecht:  
-Well, in this case, what they say is there can never be there can never be a break because most earthquakes are caused by rocks suddenly fracturing.
+Well, in this case, what they say is there can never be a break because most earthquakes are caused by rocks suddenly fracturing.
 
 [00:27:35] Art Bell:  
 Yes,

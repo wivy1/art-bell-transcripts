@@ -1897,7 +1897,7 @@ Sure. Now, certainly, McDonald's is not the only one, but McDonald's claims to c
 Well, I'm not so sure about that because their Quarter Pounders are better, their hamburgers are better tasting. They have some formula that they use, or- Bruce-
 
 [01:56:32] Bruce Friedrich:  
-The way- the way they treat animals is abominable.
+The way they treat animals is abominable.
 
 [01:56:36] Art Bell:  
 Well, then why are Quarter Pounders so good?

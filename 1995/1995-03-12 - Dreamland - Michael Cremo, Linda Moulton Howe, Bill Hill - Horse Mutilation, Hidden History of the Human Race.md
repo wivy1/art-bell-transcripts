@@ -83,7 +83,7 @@ So we went back to the phone, called the sheriff's department, and a deputy come
 So it was as if the hide had been removed, hide-deep, down to the surface of the muscle, and that the surface hide of the penis was removed also.
 
 [00:06:05] Bill Hill (recording):  
-Right. It was just- the, the stomach hadn't been penetrated, hadn't gone into the stomach cavity or anything. It just took the the outside layer of skin off there.
+Right. It was just- the, the stomach hadn't been penetrated, hadn't gone into the stomach cavity or anything. It just took the outside layer of skin off there.
 
 So, my first impression when I saw the hole was that somebody shot it from the highway. And he's a buckskin horse and an elk colored. And during hunting season, we have a lot of accidents where cattle and horses are are shot, or sometimes it's just vandalism. So, when I saw the damage done to the horse, I thought it was strange that whoever, if somebody had shot it from a distance, that they would come up this close to our house and do what they did to the horse.
 
@@ -105,7 +105,7 @@ When I looked at it, I I didn't really realize it till I went up to the sheriff'
 And this removal of the hide.
 
 [00:08:46] Bill Hill (recording):  
-Plus the the removal of the hide. So my first thought was that it had been shot in the neck, and the head was taken to a veterinarian here, and they cut it off to examine it. And they X-rayed it, and they could find no bullet fragments or wadding from a shotgun shell or anything inside it.
+Plus the removal of the hide. So my first thought was that it had been shot in the neck, and the head was taken to a veterinarian here, and they cut it off to examine it. And they X-rayed it, and they could find no bullet fragments or wadding from a shotgun shell or anything inside it.
 
 The veterinarian that autopsy that said that she'd never seen anything like it. It definitely wasn't a gunshot wound. It only went into the neck about two to three inches, and the X-ray didn't show any lead fragments or anything where a bullet would have done any damage or broken up inside the neck.
 

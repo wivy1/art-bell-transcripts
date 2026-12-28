@@ -952,7 +952,7 @@ Good morning, everybody. Dr. Merkle is with us, Dr. Ralph Merkle, and we're talk
 Well, I think there's a fair argument that says that's true. I know that a lot of researchers in artificial intelligence are of the opinion that an appropriately programmed computer would be conscious, would be aware, and all of the other good things. Whether or not that's true in some ultimate sense is debated vigorously by philosophers and others.
 
 [01:02:00] Art Bell:  
-I take it that your take on this is it probably is not true. In other words, you mentioned we could have a we could have a intelligent computer that would not be conscious or would perhaps not yeah, would not have-
+I take it that your take on this is it probably is not true. In other words, you mentioned we could have a intelligent computer that would not be conscious or would perhaps not yeah, would not have-
 
 [01:02:14] Ralph Merkle:  
 You could have intelligence without consciousness, and depending on exactly what consciousness is, presumably you could have consciousness without intelligence. One might argue that there are people who demonstrate this today, but that's obviously not a deep philosophical argument.

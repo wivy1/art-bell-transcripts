@@ -1172,7 +1172,7 @@ How frequently might a prosecutor who uses polygraph information dismiss charges
 Well, I would estimate quite often. Just talking to the people that come from the various departments, because they trust the polygraph, they know it's had good success in the past, and they don't spend a lot of investigative time and money and so forth on a subject that you know passes the polygraph test.
 
 [01:21:28] Art Bell:  
-Well, is there a kind of individual, Cleve, and I've heard this from a lot of people over the years? You know, the kind of individual who virtually, virtually believes their own lies. I know that's tough to grasp, but you know, I'm told there are people who, who are that way. Is that the kind of person who,
+Well, is there a kind of individual, Cleve, and I've heard this from a lot of people over the years? You know, the kind of individual who virtually, virtually believes their own lies. I know that's tough to grasp, but you know, I'm told there are people who are that way. Is that the kind of person who,
 
 [01:21:50] Cleve Backster:  
 If a person truly believes the lie they're telling, there's no fear of detection. Therefore, the polygraph is not going to be effective in catching them.

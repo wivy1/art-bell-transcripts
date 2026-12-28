@@ -839,7 +839,7 @@ Well, I'm sure that's a problem that arises sometimes in this work. But when we'
 And so you verify that?
 
 [01:06:45] Mark Macy:  
-Well, if yeah, if we were trying if we were trying to capture voices on tape for a skeptical audience, of course we'd use a brand new tape that had never been used before.
+Well, if yeah, if we were trying to capture voices on tape for a skeptical audience, of course we'd use a brand new tape that had never been used before.
 
 [01:06:58] Art Bell:  
 And you have done that, and you have actually retrieved voices.

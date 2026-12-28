@@ -1327,7 +1327,7 @@ But you have an est. How are you going to establish that Mr. McVeigh is a prison
 Yes,
 
 [01:15:38] Caller 21:  
-You're going to have to establish that this gentleman is, quote, a prisoner of, quote, war. How do you plan on establishing that without getting your your legal behind laughed right out of the courtroom?
+You're going to have to establish that this gentleman is, quote, a prisoner of, quote, war. How do you plan on establishing that without getting your legal behind laughed right out of the courtroom?
 
 [01:15:50] Douglas Palaschak:  
 I'm saying he's in a de facto war. If it looks like a war and smells like a war,
@@ -2146,7 +2146,7 @@ Yes, Art. This is John from Lexington, Kentucky.
 Yes, sir.
 
 [01:55:58] Caller 36 (John):  
-I think what's been lost by Douglas is the the 16-year-old that called brought up the 51 days that Mr. Koresh could have brought his people out and faced a trial. If the point of it all is he was right, then we have to believe in our system. If we don't, and the conservative side, which I thought I was a member of, is going to take to terrorism, that I'm not sure I'm on the right side. I'll let David respond or Douglas respond.
+I think what's been lost by Douglas is the 16-year-old that called brought up the 51 days that Mr. Koresh could have brought his people out and faced a trial. If the point of it all is he was right, then we have to believe in our system. If we don't, and the conservative side, which I thought I was a member of, is going to take to terrorism, that I'm not sure I'm on the right side. I'll let David respond or Douglas respond.
 
 [01:56:31] Art Bell:  
 All right.

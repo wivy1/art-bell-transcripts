@@ -1708,7 +1708,7 @@ Yeah, I do not know the bishop down there if there's an official exorcist in tha
 He bends himself like kind of strange.
 
 [01:38:49] Malachi Martin:  
-Does he speak about a- does he speak about a companion?
+Does he speak about a companion?
 
 [01:38:52] Caller 4 (Alex):  
 Well, he tells me that he's talking to the person on the wall.

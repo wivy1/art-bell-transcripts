@@ -1551,7 +1551,7 @@ All right.
 That's how we can be reached during the working hours. We're closed right now because it's dark out here. You know, 1 o'clock in the morning in California.
 
 [01:21:08] Art Bell:  
-Yes, it is. I'm alternating between thinking that you're a sort of a strange kind of a genius and a kind of a a kind of a Timothy Leary sort of dude, but a scientist and sort of out way out on the edge. Does that characterize you?
+Yes, it is. I'm alternating between thinking that you're a sort of a strange kind of a genius and a kind of a Timothy Leary sort of dude, but a scientist and sort of out way out on the edge. Does that characterize you?
 
 [01:21:32] Fred Bell:  
 Yeah, I guess that's what I am. But I didn't really work at it. I just sort of ended up here.

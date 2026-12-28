@@ -2792,7 +2792,7 @@ I'm okay. You sound like you're in the depths of cell phone hell.
 Yes, evidently out here in the vast reaches of an Indian reservation. I'm a truck driver. I've tried a million times to get home.
 
 [02:57:16] Art Bell:  
-You know, you know, I should really I should really do an ad for some cell phone company, and you know, sort of not a real ad, but I would take audio clips just like this, and I would put it in there. And I do them all in.
+You know, you know, I should really do an ad for some cell phone company, and you know, sort of not a real ad, but I would take audio clips just like this, and I would put it in there. And I do them all in.
 
 [02:57:32] Caller 26:  
 Try get paid a lot of money for doing stuff like that.

@@ -1969,7 +1969,7 @@ Sounds to me like you're still talking about the same topic.
 Well, you know, God created man. Man was lonely. Asked God to create woman. Okay, fine. Everything's great and dandy. Man destroys God. Woman inherits the earth.
 
 [01:59:24] Art Bell:  
-All right, all right. Thank you. I there was a little bit somebody sent me last week which I really liked. It was a man having a conversation with God. Actually, it was Adam. Adam having a conversation with God, and he said, "God, I'm lonely. I'm lonely." God said, "I shall create for you the most beautiful, wondrous creature, attentive to your every need. As a matter of fact, Adam, she will think of your need before you even have it. She will anticipate and bring to you everything you want. She will be the perfect woman," Adam said. "Okay, cool. What do I need to What do I need to give up for this?" And God said, "Well, your left foot, your left hand, and your left testicle." And Adam thought very seriously about it for a while and said, "God, what can I get for a rib?" First-time caller line. You're on the air. Hello.
+All right, all right. Thank you. I there was a little bit somebody sent me last week which I really liked. It was a man having a conversation with God. Actually, it was Adam. Adam having a conversation with God, and he said, "God, I'm lonely. I'm lonely." God said, "I shall create for you the most beautiful, wondrous creature, attentive to your every need. As a matter of fact, Adam, she will think of your need before you even have it. She will anticipate and bring to you everything you want. She will be the perfect woman," Adam said. "Okay, cool. What do I need to give up for this?" And God said, "Well, your left foot, your left hand, and your left testicle." And Adam thought very seriously about it for a while and said, "God, what can I get for a rib?" First-time caller line. You're on the air. Hello.
 
 [02:00:27] Caller 22 (Rafael):  
 Hi. How you doing, Art?
@@ -2756,7 +2756,7 @@ But you have the right initials.
 Well, yeah. Well,
 
 [02:32:51] Art Bell:  
-What do you what do you what do you think about technology? Is it going too fast?
+What do you think about technology? Is it going too fast?
 
 [02:32:55] Caller 31 (Nate):  
 No, I've been in technology all my life,

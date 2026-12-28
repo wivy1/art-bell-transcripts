@@ -113,7 +113,7 @@ Well it lasts for a couple of weeks anyway but if you take and if you take a you
 What is our best guess, though? In other words, what are they doing with these living things?
 
 [00:18:26] David M. Jacobs:  
-Well, the other question you ask is, well, why are they doing why are they doing these fetuses? Now, even as I say this, you have to remember that this reproductive aspect has been noticed from the very beginning. It was there in the Antonio Villas Boas case of 1957. It was there in the Barney and Betty Hill case of 1961.
+Well, the other question you ask is, well, why are they doing these fetuses? Now, even as I say this, you have to remember that this reproductive aspect has been noticed from the very beginning. It was there in the Antonio Villas Boas case of 1957. It was there in the Barney and Betty Hill case of 1961.
 
 [00:18:46] Art Bell:  
 It's there in cattle mutilations.

@@ -2909,7 +2909,7 @@ You know, this is Jim, east of the hump from Pahrump.
 Ah, yes, sir.
 
 [02:21:00] Caller 35 (Jim):  
-Okay. You know, one of the one of the methods of—worst method of dying that I have yet to hear was just recently talked about here, I believe, last month. You remember the skydiving scuba diver?
+Okay. You know, one of the methods of—worst method of dying that I have yet to hear was just recently talked about here, I believe, last month. You remember the skydiving scuba diver?
 
 [02:21:19] Art Bell:  
 Yeah, I think that's a myth. A myth. It's running all over the internet. In fact, I wish people would stop sending it to me. It's like there's a fire going on. The helicopter goes in, dips down, grabs a bunch of water, and with it, a scuba diver.

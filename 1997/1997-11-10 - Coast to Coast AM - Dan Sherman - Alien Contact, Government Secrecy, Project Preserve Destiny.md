@@ -1313,7 +1313,7 @@ It's a very, very good correlation to it, and of course they touched on the I th
 Yeah.
 
 [01:50:59] Dan Sherman:  
-And in essence, that is what I'm going through with the public and who I talk to. One guy I talked to, he's a publisher of he's got a catalog of interesting books like this and he says, "oh you're just part of the you're just part of the crowd coming out with something that you can't prove. Why'd you even come out with this? You can't prove it." I said, "You know if we took that line of thought and we didn't have any proof of anything, and so those people don't come out with their story, that that's just ridiculous. It's really ridiculous to think that. I mean, you have to get some information out so that you can start putting pieces of the puzzle together. Yes, you're going to get bogus information. I mean, that just goes without saying, but that's not to say that nobody should come forward with their stories."
+And in essence, that is what I'm going through with the public and who I talk to. One guy I talked to, he's a publisher of he's got a catalog of interesting books like this and he says, "oh you're just part of the crowd coming out with something that you can't prove. Why'd you even come out with this? You can't prove it." I said, "You know if we took that line of thought and we didn't have any proof of anything, and so those people don't come out with their story, that that's just ridiculous. It's really ridiculous to think that. I mean, you have to get some information out so that you can start putting pieces of the puzzle together. Yes, you're going to get bogus information. I mean, that just goes without saying, but that's not to say that nobody should come forward with their stories."
 
 [01:51:47] Art Bell:  
 Fair enough. I mean, that's ridiculous. But again, to specifically cause you to answer that question, do you have one shred of physical evidence regarding your story?
@@ -1982,7 +1982,7 @@ Yes.
 And that's when you began to have reservations about what you were doing.
 
 [02:40:44] Dan Sherman:  
-Yes, and I'll be honest. I mean, I wasn't happy in the military and other aspects too. My job was great. I like my job, my regular job, but I just there were other aspects of it, and I did want to get out. But that was the straw that that hit the camel's back there. I mean, the whole abduction scenarios, and then I started feeling really, really bad about that. I started to get really depressed about it, and then the captain telling me that I wasn't getting out. That was just- was just a culmination, you know, of a lot of things.
+Yes, and I'll be honest. I mean, I wasn't happy in the military and other aspects too. My job was great. I like my job, my regular job, but I just there were other aspects of it, and I did want to get out. But that was the straw that that hit the camel's back there. I mean, the whole abduction scenarios, and then I started feeling really, really bad about that. I started to get really depressed about it, and then the captain telling me that I wasn't getting out. That was just a culmination, you know, of a lot of things.
 
 [02:41:21] Art Bell:  
 All right, Dan, we've got one more hour, and it's all yours if you want it. Can you handle another hour?

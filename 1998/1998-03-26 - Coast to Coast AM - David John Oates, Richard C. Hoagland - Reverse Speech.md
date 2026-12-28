@@ -302,7 +302,7 @@ Yes, I am. Hot Talk 105.1.
 Oh, that's the way to do a promo. All right, you. What are the right words? Do you want to challenge David Oates? And if so, on what basis?
 
 [00:19:51] Caller 1 (Ken):  
-Yes. Well, before I say I want to challenge Mr. Oates, I want to say it is a pleasure. It is a it is a tremendous pleasure to speak with Mr. Oates. I have no ill feelings about him. I think he's doing a good job, but I have to take him to task.
+Yes. Well, before I say I want to challenge Mr. Oates, I want to say it is a pleasure. It is a tremendous pleasure to speak with Mr. Oates. I have no ill feelings about him. I think he's doing a good job, but I have to take him to task.
 
 [00:20:08] Art Bell:  
 Okay, on what?
@@ -1828,7 +1828,7 @@ Sure.
 Okay, let me say this: there is a consistent theme through the reversals, all the reversals I have done on all the Mars missions. Of that, there's no doubt. I've got hundreds of reversals on the Mars missions, and they all have this undercurrent of this Egyptian metaphoric theme to them. I don't understand what that means. I don't understand. I draw on Richard because he's the only person I know who knows about Mars. I certainly don't. I stand by reverse speech. I stand by the fact that these phrases do exist. I stand by the fact that there is a spiritual side to the whole Mars mission. Now, when we move on the reversals on Ed Dames, you will see another consistent theme that is totally different to the Mars mission.
 
 [01:42:08] Art Bell:  
-All right, but did anybody out there see did anybody out there see Conspiracy Theory with Mel Gibson?
+All right, but did anybody out there see Conspiracy Theory with Mel Gibson?
 
 [01:42:15] David John Oates:  
 Oh yeah, I saw that.

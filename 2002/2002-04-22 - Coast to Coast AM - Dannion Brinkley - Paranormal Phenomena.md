@@ -154,7 +154,7 @@ Did some pretty dark stuff in the service, didn't you?
 Well, after out of the service, I mean, the service was only a training ground to bring you into whatever kind of program that they were working with at that time.
 
 [00:12:06] Art Bell:  
-It made you- It made you more proficient.
+It made you more proficient.
 
 [00:12:08] Dannion Brinkley:  
 Oh yeah, it gave and it gave me the thrill of a precision of executing where I would overpower an enemy at 600 yards.
@@ -421,7 +421,7 @@ $50 a week?
 Yeah. I do so much around here.
 
 [00:24:26] Art Bell (recording):  
-Oh, what do you what do you presently get?
+Oh, what do you presently get?
 
 [00:24:28] Caller 1 (recording):  
 $5.
@@ -1701,7 +1701,7 @@ How many predictions, roughly?
 Well, all right.
 
 [01:43:29] Dannion Brinkley:  
-But in 1993, in the Golan Heights, where they were manufacturing an airplane for the Chinese, an agreement was signed between the Chinese and the Israelis. But the factory was near the Golan Heights, so I may have missed it because I said it was Syrians in 1993 because it was the Golan Heights. And I don't even count those, Art. I don't count those. I just count the ones, and if it's cross-reference, it's about an 84 or 85% accuracy without me rationalizing anything. And I'm going to publish them and create a whole website about that because I need to get that out. But that's not the most important. The most important was that these were things that were guidelines that would tell me where I was in the course of what I didn't realize they were going to dump off on me to come back and to take these- the two- first two near-death experiences were really about the centers. You know, they weren't really- they weren't really interested in Dannion Brinkley. They were interested in-
+But in 1993, in the Golan Heights, where they were manufacturing an airplane for the Chinese, an agreement was signed between the Chinese and the Israelis. But the factory was near the Golan Heights, so I may have missed it because I said it was Syrians in 1993 because it was the Golan Heights. And I don't even count those, Art. I don't count those. I just count the ones, and if it's cross-reference, it's about an 84 or 85% accuracy without me rationalizing anything. And I'm going to publish them and create a whole website about that because I need to get that out. But that's not the most important. The most important was that these were things that were guidelines that would tell me where I was in the course of what I didn't realize they were going to dump off on me to come back and to take these- the two- first two near-death experiences were really about the centers. You know, they weren't really interested in Dannion Brinkley. They were interested in-
 
 [01:44:30] Art Bell:  
 No, Dan, you know, it had obviously already been decided that you were coming back, and that's-

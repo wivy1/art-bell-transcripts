@@ -1102,7 +1102,7 @@ I can accept that. All right, then for this, you obviously want the military to 
 Yes, presumably yes.
 
 [01:19:51] Art Bell:  
-What would be the what would be the first a type of corporation or application that you would pursue if it gets to that?
+What would be the first a type of corporation or application that you would pursue if it gets to that?
 
 [01:20:05] Ray Alden:  
 The commercial application for the actual cloaking or hiding of objects, other than the police, let's say, would be, for example, off the coast of Martha's Vineyard, out there in up in the northeast, there's a visionary that's got an idea of putting a whole bunch of wind generators out there in the ocean.

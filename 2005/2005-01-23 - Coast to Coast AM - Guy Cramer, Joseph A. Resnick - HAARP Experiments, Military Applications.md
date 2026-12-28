@@ -329,7 +329,7 @@ Well, since you're here, and since you wrote Sunstroke so long ago, to hear Sir 
 Yes, sir.
 
 [00:37:22] Art Bell:  
-Telling you that it's a reality that a private company, Gene Myers and other folks, have got it together, and they're going - they're going to do what you wrote about. Well, they're going to go the whole project to pull, you know, power out from space.
+Telling you that it's a reality that a private company, Gene Myers and other folks, have got it together, and they're going to do what you wrote about. Well, they're going to go the whole project to pull, you know, power out from space.
 
 [00:37:37] David Kagan:  
 Yeah, absolutely amazing. I am elated that finally a solar power satellite apparently is going to be getting off the ground. I wish them the best of luck. However, I just have a few quick comments to make on last night's show, if you don't mind.

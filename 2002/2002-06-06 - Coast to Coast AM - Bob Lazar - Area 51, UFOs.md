@@ -1907,7 +1907,7 @@ All three emitters.
 Yeah, which I found really interesting in itself. Which means that whatever civilization made these, it's almost as if there's, you know, it sounds crazy, but a factory that's producing these and subbing out the propulsion systems for different models of crafts. I mean, it almost sounds like a car.
 
 [01:40:07] Art Bell:  
-Well, that's how we- That's how we do it.
+Well, that's how we do it.
 
 [01:40:10] Bob Lazar:  
 But it was the identical system in all crafts.

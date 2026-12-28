@@ -1037,7 +1037,7 @@ Well, generally, it's always a certain amount of amusement.
 Your what?
 
 [02:10:25] Stephen Bassett:  
-Amusement. Yeah, it's- the smirk is the- is the fundamental human reaction to something uncomfortable and really fundamental.
+Amusement. Yeah, it's- the smirk is the fundamental human reaction to something uncomfortable and really fundamental.
 
 [02:10:37] Art Bell:  
 Yes.

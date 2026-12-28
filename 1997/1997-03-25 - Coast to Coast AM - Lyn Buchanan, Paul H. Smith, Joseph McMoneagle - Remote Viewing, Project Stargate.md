@@ -890,7 +890,7 @@ Not really. I think he was, I think he was set up for a trap and fell into it.
 I, uh, this is Joe. I, you know, I really enjoyed his book, Cosmic Voyage. I think it was a wonderful book. I guess one of my problems is whenever someone needs to use remote viewing to validate their perceptions in a way that that creates possible, possible irresponsible panic or problems with the listening viewers. Then, then I think they're possibly playing with some ethical boundaries that need to be underscored or looked at.
 
 [01:27:20] Art Bell:  
-All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the Look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?
+All right, Ed Dames has complained bitterly that Courtney Brown modified the original protocols that you all suggest you have maintained fairly closely the military protocols. And I would like to ask if there's any basis to that. But look, guys, we're at the top of the hour. Anybody here have to bail out or can you stick around a little bit?
 
 [01:27:39] Paul H. Smith:  
 I can stand for a while. I'll stand for it.

@@ -1367,7 +1367,7 @@ Through a computer.
 Yeah, the computer would be just like a telephone network connects one human to another in terms of speech. So the computer network, the internet, to connect people from nervous system to nervous system and brain to brain. So I think there's an awful lot we can do just by thinking about it.
 
 [01:41:08] Art Bell:  
-Yeah, you talk about posthumans. What kind of society posthumans would live in? What do you mean by What do you mean by posthumans? You mean your you or and or your successors? What do you mean?
+Yeah, you talk about posthumans. What kind of society posthumans would live in? What do you mean by posthumans? You mean your you or and or your successors? What do you mean?
 
 [01:41:21] Kevin Warwick:  
 Well, I think different people mean different things by it. I think there are some more philosophical views of it. My own view would be that the cyborg, an upgraded human with capabilities, I would see it more from the mental side, not the Six Million Dollar Man type thing with physical capabilities, but more with much much more mental capabilities. And the posthuman would be that simply cyborgs that have the ability to communicate by thinking to each other, have different senses that humans don't have, and because they have a brain linked to a computer, have the power of thinking in many, many dimensions, which humans are very much restricted to thinking in three or four dimensions.

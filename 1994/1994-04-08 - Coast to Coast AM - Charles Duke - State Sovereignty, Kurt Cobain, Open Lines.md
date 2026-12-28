@@ -3449,7 +3449,7 @@ Yeah, I was calling about the Mr. Duke, the representative Duke you had on there
 Yes.
 
 [03:24:30] Caller 53 (Mark):  
-I was so glad to hear somebody like him finally coming forward like that, and I kind of wanted to tie it in with the with the the Chicago thing they had going there.
+I was so glad to hear somebody like him finally coming forward like that, and I kind of wanted to tie it in with the Chicago thing they had going there.
 
 [03:24:41] Art Bell:  
 All right. I want to ask you a question. When you call, you've always got a lot of noise in the background. What is that?

@@ -89,7 +89,7 @@ In the dream?
 Yes. Mm-hmm.
 
 [00:09:37] Lori Toye:  
-No, no, it was just a dream where I saw it, and but like as I said before, it was very much like an infusion. It was-it was like spiritual information was being given to me that would later be retrieved.
+No, no, it was just a dream where I saw it, and but like as I said before, it was very much like an infusion. It was like spiritual information was being given to me that would later be retrieved.
 
 [00:09:57] Art Bell:  
 What would you say of the source that gave you this information? What today, if I were to ask you who gave you this information, what would your response be?

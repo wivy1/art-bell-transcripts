@@ -1268,7 +1268,7 @@ I see it.
 That is the- that is the-
 
 [01:14:28] Art Bell:  
-I'm on your- I'm on your website right now.
+I'm on your website right now.
 
 [01:14:30] Neil Slade:  
 Sure. That is the exact location and shape of the amygdala switch.
@@ -1481,7 +1481,7 @@ You're definitely into me, me, me. Now, extrasensory and paranormal abilities ar
 Well said. So in a moment of greed induced craps throwing, you're not very likely to be accessing those higher areas.
 
 [01:36:43] Neil Slade:  
-You can't. There's. It's like- it's like driving backwards and forwards at the same time.
+You can't. There's. It's like driving backwards and forwards at the same time.
 
 [01:36:48] Art Bell:  
 I understand.

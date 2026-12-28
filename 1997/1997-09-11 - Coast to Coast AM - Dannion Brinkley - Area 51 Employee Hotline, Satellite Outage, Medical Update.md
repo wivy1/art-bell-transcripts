@@ -86,7 +86,7 @@ Art, watch out! Try this one, Art. This is September. It was a thunderstorm this
 Wow.
 
 [00:12:23] Dannion Brinkley:  
-Now I've been through struck by lightning in 1975 and struck by lightning in 1978. I've been through dealing with being paralyzed and getting up over that, and struggling through two years of learning to walk and feed myself, and so much madness and struggling, and then trying to fulfill a vision and staying so driven, it's amazing what you see when you sit here, and so driven, and then to-to look at how much I've been gone through, and then here I come, September, and I'm almost right there again. It's like they never let me get over the fact that sometimes I might try to forget that this is what's really happening to me in my life.
+Now I've been through struck by lightning in 1975 and struck by lightning in 1978. I've been through dealing with being paralyzed and getting up over that, and struggling through two years of learning to walk and feed myself, and so much madness and struggling, and then trying to fulfill a vision and staying so driven, it's amazing what you see when you sit here, and so driven, and then to look at how much I've been gone through, and then here I come, September, and I'm almost right there again. It's like they never let me get over the fact that sometimes I might try to forget that this is what's really happening to me in my life.
 
 [00:13:08] Art Bell:  
 Did you think that you were going to live through this one, or were there moments?
@@ -623,7 +623,7 @@ Oh yes.
 So you're saying all of that is true?
 
 [00:48:50] Caller 1 (Steve):  
-Yes, but they-they remember all that comes from what they were thinking subconsciously, more or less, and it could get jumbled together. I'm not very familiar with that. I just heard it in passing at the time, but I don't recall that exactly.
+Yes, but they remember all that comes from what they were thinking subconsciously, more or less, and it could get jumbled together. I'm not very familiar with that. I just heard it in passing at the time, but I don't recall that exactly.
 
 [00:49:05] Art Bell:  
 Why would your bosses want this information now?
@@ -2501,7 +2501,7 @@ Yes.
 When it went off, what were you hearing?
 
 [02:00:26] Caller 16 (Barbara and Mark):  
-I was hearing the I was hearing the man talking, and he sounded like he was almost in tears.
+I was hearing the man talking, and he sounded like he was almost in tears.
 
 [02:00:33] Art Bell:  
 Yeah.

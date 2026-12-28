@@ -1444,7 +1444,7 @@ So there's no cosmic prohibition against using this kind of ability for profit, 
 Probably not. Probably not. I mean, I don't think I would not think there would be.
 
 [01:39:25] Art Bell:  
-Well, I've had an awful lot of people who claim to be in the psychic business or visionaries or I don't know any number of claims of extraordinary psi-type talent, Ed, and most of them say no, there is some sort of cosmic prohibition against profiting in some way from doing this, and that-that always seemed to be a sort of a big question mark with me. I mean, what the hell? It's just an ability. It's you know, it's neutral, right? It could be used for good or bad, or- What is going on here?
+Well, I've had an awful lot of people who claim to be in the psychic business or visionaries or I don't know any number of claims of extraordinary psi-type talent, Ed, and most of them say no, there is some sort of cosmic prohibition against profiting in some way from doing this, and that always seemed to be a sort of a big question mark with me. I mean, what the hell? It's just an ability. It's you know, it's neutral, right? It could be used for good or bad, or- What is going on here?
 
 [01:40:03] Unknown Speaker 1 (recording):  
 Your call cannot be completed as dialed.

@@ -878,7 +878,7 @@ Now I conclude from that that BATF misrepresented its mission to the military be
 I recall at the very beginning of the raid, the BATF, I think, was up for budgetary hearings. They were talking about possibly folding it into the FBI, and it was a critical moment for them. So they got a lot of photographers, and the Waco raid occurred.
 
 [01:08:34] Steven Schiff:  
-Well, the Davidians apparently, in one- in one point, were- learned this may have been coming because there was a news truck out there looking for the compound. Right. They could photograph this. Now, who do you think gave the word out to the news media? You know, come and come and watch this raid. I don't think it was the Davidian.
+Well, the Davidians apparently, in one point, were- learned this may have been coming because there was a news truck out there looking for the compound. Right. They could photograph this. Now, who do you think gave the word out to the news media? You know, come and come and watch this raid. I don't think it was the Davidian.
 
 [01:08:52] Art Bell:  
 One other thing, and then to the phones. It is this. I, being a talk host on so many radio stations nationwide, my fax machine hums, and a lot of the militia groups out there send each other faxes. I am the beneficiary, I guess, of a lot of these, and I can tell you, Congressman, there's a lot of building paranoia out there in the militia groups. You know, you'll see things like a red alert, red alert, BATF or FBI about to hit all militia groups or many militia groups. You know, just a lot of stuff that's feeding on itself with the militias.

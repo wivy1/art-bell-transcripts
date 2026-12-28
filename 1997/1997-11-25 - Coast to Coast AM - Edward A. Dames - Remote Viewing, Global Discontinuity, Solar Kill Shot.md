@@ -365,7 +365,7 @@ You think it's a crock.
 Yeah, big crock.
 
 [00:33:07] Art Bell:  
-I see. Well, you know what opinions you know what opinions are like, right?
+I see. Well, you know what opinions are like, right?
 
 [00:33:14] Caller 5 (Mike):  
 Yeah, yeah,
@@ -1514,7 +1514,7 @@ It could very well be. I mean, it's certainly terrestrial as well as extraterres
 Others may read it as God.
 
 [02:18:15] Edward A. Dames:  
-That's correct. Whatever it is, for us puny humans, those are the effects down here where the rubber meets the road. And I am a spiritual man. I think that in technical remote viewing, when we- when we have these controlled revelations that we have,
+That's correct. Whatever it is, for us puny humans, those are the effects down here where the rubber meets the road. And I am a spiritual man. I think that in technical remote viewing, when we have these controlled revelations that we have,
 
 [02:18:34] Art Bell:  
 Uh-huh.
@@ -1685,7 +1685,7 @@ Oh, I'm from the great city of Las Vegas, Nevada.
 All right. Over the hill.
 
 [02:32:03] Caller 10:  
-Yeah. All right. I have a question. Like it was kind of like with the submarine thing. I'm going to go into the Navy soon, and I decided to join for benefits, but anyway, I've had some dreams though, that that have that have told me that it's like great waves and great weather that are bound to come in my dreams. And I was wondering what Ed has to say about how close should he be to the sea, or how far away?
+Yeah. All right. I have a question. Like it was kind of like with the submarine thing. I'm going to go into the Navy soon, and I decided to join for benefits, but anyway, I've had some dreams though, that have told me that it's like great waves and great weather that are bound to come in my dreams. And I was wondering what Ed has to say about how close should he be to the sea, or how far away?
 
 [02:32:39] Art Bell:  
 Well, he said sea level, and then we said below sea level, and he said even better. So I guess that's your answer to that. With respect to dreams, Ed, when would you suspect that people will begin to have these mass dreams of this event?

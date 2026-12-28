@@ -368,7 +368,7 @@ Well, they are. They have a big army and a pretty good army in Iraq. I don't kno
 Well,
 
 [00:44:42] Andrew Killgore:  
-But I I don't I don't well I put it this way, I would be very reluctant to see Iraq destroyed militarily. They they need there need needs to be some sort of a balance in the whole Arab-Iranian context, and without the Iraqi army there and the Iraqi military, then you'd have to get the Egyptians and everyone else. Someone would show up that line so that the Iranians would not be able to push into Iraq or into Kuwait. So there, there is a there is a balance along there that I would be afraid to see overthrown.
+But I I don't I don't well I put it this way, I would be very reluctant to see Iraq destroyed militarily. They they need there need needs to be some sort of a balance in the whole Arab-Iranian context, and without the Iraqi army there and the Iraqi military, then you'd have to get the Egyptians and everyone else. Someone would show up that line so that the Iranians would not be able to push into Iraq or into Kuwait. So there, there is a balance along there that I would be afraid to see overthrown.
 
 [00:45:31] Art Bell:  
 Having said-

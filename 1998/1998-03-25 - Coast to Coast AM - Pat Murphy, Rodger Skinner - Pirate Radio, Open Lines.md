@@ -445,7 +445,7 @@ Elevator music.
 Ah, that's what you guys like to call it. Just people who have no, no, no. You no case, right? No case in real music kind of thing. And no, I most of the time, I if they were to break the door down, I would give the Funny Cookie Company the excuse that I'm running tests. I'm testing this exciter out here, which I did not connect the dummy load. Oops! I have to reconnect the antenna or something like that.
 
 [00:23:55] Art Bell:  
-Well, I've always I've always felt that the best defense is insanity. If you have commercial licenses, the best defense is insanity.
+Well, I've always felt that the best defense is insanity. If you have commercial licenses, the best defense is insanity.
 
 [00:24:07] Caller 2 (Gene):  
 Well,
@@ -2144,7 +2144,7 @@ Now, gentlemen, women, now you're really stepping on toes because what you're ta
 [01:42:05] Pat Murphy:  
 Oh, absolutely.
 
-I think I think to tell these people, yes, you can broadcast, but you can't generate the revenue for overhead is nonsense. It truly is nonsense. And to tell them, well, you can do it as a nonprofit. We know all the all the PBS and I call them the pleading broadcasting system stations are all tied into tax dollars, and not to mention the fact that they have to beg every five minutes for money to keep big brother. He's going on.
+I think to tell these people, yes, you can broadcast, but you can't generate the revenue for overhead is nonsense. It truly is nonsense. And to tell them, well, you can do it as a nonprofit. We know all the all the PBS and I call them the pleading broadcasting system stations are all tied into tax dollars, and not to mention the fact that they have to beg every five minutes for money to keep big brother. He's going on.
 
 [01:42:32] Art Bell:  
 Yeah, I know.
@@ -3009,7 +3009,7 @@ Yes.
 There's Radio Free Speech, which talks strictly about government and the limitation of the right of free speech. And in fact, it was that station that took something that Rush did. Look up. I guess this guy has to have no life because he took what had to be hours and hours of Rush programs and sliced them up to say what they have Rush say.
 
 [02:27:42] Art Bell:  
-So instead of- instead of Rush saying what he normally says, Rush was-
+So instead of Rush saying what he normally says, Rush was-
 
 [02:27:45] Pat Murphy:  
 The opposite. Yeah.

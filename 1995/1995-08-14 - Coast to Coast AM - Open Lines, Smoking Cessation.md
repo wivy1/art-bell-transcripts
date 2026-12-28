@@ -360,7 +360,7 @@ Yes, sir.
 Yeah, I just had a couple things there when you were talking about the kitty cats. There, I just want to say, you kind of got to earn their respect.
 
 [00:35:27] Art Bell:  
-Well, what I said was, that's how I feel about it. Dogs are easy. I mean, they like they like anybody, which is fine if you're just anybody. But I mean, if you- if you want to cultivate a delicate, complex relationship, right? Then you have a cat. Yes,
+Well, what I said was, that's how I feel about it. Dogs are easy. I mean, they like they like anybody, which is fine if you're just anybody. But I mean, if you want to cultivate a delicate, complex relationship, right? Then you have a cat. Yes,
 
 [00:35:49] Caller 5 (Tracy):  
 I have both dogs and cats. So
@@ -472,10 +472,10 @@ Well, I had a cocker spaniel, Art, and he was beautiful. I loved him, and he pas
 Last good ripe old age.
 
 [00:39:54] Caller 6:  
-Yeah, yeah. He lived a full life, and he died in my arms. And really, never, I've never had a cat. I've never had a cat, but the dog was always a puppy. Was always beside me when I'd walk in the door, and I could- I could thank him, you know, a week before that, and he would have still, you know, come back to me and started licking me all over, and I thought, as far as I'm concerned, dogs are man's best friend. Really, cats, they have their own little way. Although I've never had a cat, so I can't say.
+Yeah, yeah. He lived a full life, and he died in my arms. And really, never, I've never had a cat. I've never had a cat, but the dog was always a puppy. Was always beside me when I'd walk in the door, and I could thank him, you know, a week before that, and he would have still, you know, come back to me and started licking me all over, and I thought, as far as I'm concerned, dogs are man's best friend. Really, cats, they have their own little way. Although I've never had a cat, so I can't say.
 
 [00:40:33] Art Bell:  
-Well, see, there you are. All right, now you can listen on the air. I am a cat person. Actually, an animal person. I, I really, dogs are cool too. But they don't have the sophisticated finesse that a cat has. To be friends with a cat, you, well, it's more of a- It's really hard to describe. I don't even know why I'm trying to bother. But the relationship is more complex. Now, is that- is that one way to put it? Anybody, I'm going to get so much trouble here. Anybody can be friends with a dog. I mean, a dog is not really particular. A cat is particular. Either a cat likes you, or it does not like you. Dogs nearly always like you. Cats are more sensitive, intuitive, perceptive, clean. They are more choosy. Now, I know, and I don't really want to get into a big brouhaha this morning about dogs and cats. But that's basically what I've got to say about it. A cat, a cat is quite not so, not quite as pedestrian, let's say, as a dog is. We'll be right back.
+Well, see, there you are. All right, now you can listen on the air. I am a cat person. Actually, an animal person. I, I really, dogs are cool too. But they don't have the sophisticated finesse that a cat has. To be friends with a cat, you, well, it's more of a- It's really hard to describe. I don't even know why I'm trying to bother. But the relationship is more complex. Now, is that one way to put it? Anybody, I'm going to get so much trouble here. Anybody can be friends with a dog. I mean, a dog is not really particular. A cat is particular. Either a cat likes you, or it does not like you. Dogs nearly always like you. Cats are more sensitive, intuitive, perceptive, clean. They are more choosy. Now, I know, and I don't really want to get into a big brouhaha this morning about dogs and cats. But that's basically what I've got to say about it. A cat, a cat is quite not so, not quite as pedestrian, let's say, as a dog is. We'll be right back.
 
 [00:43:00] Art Bell:  
 Felix ruining a lot of vacations in Bermuda, then probably headed for the U.S. mainland. Another hurricane. It's going to be a long, long hurricane season, everybody.
@@ -814,7 +814,7 @@ The mighty KFAB listener. Hey, when the old Hale-Bopp happens to come by here in
 Yes.
 
 [00:57:44] Caller 13 (Bob):  
-It'd be- it'd be great if NASA get some little probe that since it's so big and if it doesn't hit the Earth, NASA could get some probe to shoot up there and land on it and just take a ride all around with it. Wouldn't that be wonderful?
+It'd be great if NASA get some little probe that since it's so big and if it doesn't hit the Earth, NASA could get some probe to shoot up there and land on it and just take a ride all around with it. Wouldn't that be wonderful?
 
 [00:57:57] Art Bell:  
 Yes. Somebody else called. We were just, of course, doing a what-if, but they said, "What if it really was headed to the Earth, and we could do nothing about it?" Well, then NASA should send up a probe and put a camera on it, so that we can watch it come toward Earth. Now, would that be dramatic or what?
@@ -1551,7 +1551,7 @@ Now that might help.
 Yeah, while I was on the phone or driving in the car, those times after a meal, I just stick that in my mouth.
 
 [01:30:34] Art Bell:  
-I have some. I do feel like Pavlov's dog whenever I- whenever I pick up the telephone.
+I have some. I do feel like Pavlov's dog whenever I pick up the telephone.
 
 [01:30:38] Art Bell:  
 I've got to have a smoke.
@@ -2052,7 +2052,7 @@ Oh man, I'll tell you, it's ridiculous. You know, we've got this judge here, the
 [01:54:41] Caller 30 (Chuck):  
 Okay.
 
-You know, first they said, like the lady said, you know, she didn't have to cut her hair. Then they cut down the physical requirements that she- that she had to do, you know, and all of this stuff. And it's just, oh man, you know, this it's unreal.
+You know, first they said, like the lady said, you know, she didn't have to cut her hair. Then they cut down the physical requirements that she had to do, you know, and all of this stuff. And it's just, oh man, you know, this it's unreal.
 
 [01:54:59] Art Bell:  
 I guess it was pretty hot there today, wasn't it?

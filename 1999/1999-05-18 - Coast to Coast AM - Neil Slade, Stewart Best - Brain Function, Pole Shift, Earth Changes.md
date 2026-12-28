@@ -2338,7 +2338,7 @@ I don't think so. Stewart?
 No, no, I would not agree with that either. This most of these prophecies are in fact future, or well, we're in some of them right now, but there's a difference between the end of the age and, like, AD 70. I know there are a lot of people who think that these all terminated in AD 70, but you can easily disprove that just by the language that's used.
 
 [02:29:51] Caller 6 (Tim):  
-Can I can I get my question about the Nostradamus?
+Can I get my question about the Nostradamus?
 
 [02:29:54] Art Bell:  
 Go go right ahead.

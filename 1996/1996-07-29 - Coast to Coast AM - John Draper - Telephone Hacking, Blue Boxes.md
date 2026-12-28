@@ -4063,7 +4063,7 @@ No, I'm not kidding. He has this giant diesel generator now, and I think Madman'
 Well, I do, but you know he's not going to get in trouble, is he?
 
 [02:31:13] Art Bell:  
-No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's right, but I'm sure he's going to he's going to step through it. Escape,
+No, because he's got now this giant generator. So he says I'm disconnected from the power company, and what I do is up to me. And he's right, but I'm sure he's going to step through it. Escape,
 
 [02:31:24] Caller 24:  
 Huh?

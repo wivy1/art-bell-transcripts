@@ -707,7 +707,7 @@ Boy, I could barely get that one forward.
 Sorry. I really?
 
 [00:38:59] Art Bell:  
-Yeah, Yeah, that that was hard to understand. Forward, that was a that was a poor audio clip, I guess.
+Yeah, Yeah, that that was hard to understand. Forward, that was a poor audio clip, I guess.
 
 [00:39:05] David John Oates:  
 Huh? Yeah, sounds quite clear here. It could be the phone lines. Well, look, well, let's play the reversal and see if and see if you can hear it anyway. We've got two reversals on this section, and one of them says, "Hear them wish to kill president," and the other one says, "Oswald ang ang angry." So you'll hear both of them together.

@@ -2506,7 +2506,7 @@ And in the old days, the water would run off. But remember, there's been a lot o
 But anybody obviously in a mobile home or a flimsy structure had better get to a shelter.
 
 [02:32:25] Lee Carle:  
-I think that's what the- what the government is saying. Governor Schneider and the rest of the people of VITEMA are telling people. For instance, I have a directive here. Commissioner of the Department of Property and Procurement, Alvin Davis, directs all drivers of special education vehicles to report to the department's motor pool on St. Thomas and St. Croix. Department of Public Works on St. John immediately. Education food service workers are asked to report to work, and a long list of items of that nature, so that those people would be available.
+I think that's what the government is saying. Governor Schneider and the rest of the people of VITEMA are telling people. For instance, I have a directive here. Commissioner of the Department of Property and Procurement, Alvin Davis, directs all drivers of special education vehicles to report to the department's motor pool on St. Thomas and St. Croix. Department of Public Works on St. John immediately. Education food service workers are asked to report to work, and a long list of items of that nature, so that those people would be available.
 
 We have a long list too of shelters that are available. Most of them are in schools, some large school complexes, such as Saint Anne's Church and Assembly of God, Nisky Moravian, Charlotte Amalie High School, and Saint Croix Central High School, and a number of locations there, two are, of course, set aside for these shelters.
 

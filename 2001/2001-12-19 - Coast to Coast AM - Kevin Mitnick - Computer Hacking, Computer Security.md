@@ -1142,7 +1142,7 @@ Oh, I think a lot of it. I think there's I think there was a from what I read, t
 And you know a lot of people don't.
 
 [01:51:52] Kevin Mitnick:  
-Yeah. In fact, I was with a guy in custody at the MDC since I was-I think I was the longest inmate there as a pretrial detainee. And this guy was arrested for committing some sort of fraud where thousands upon thousands of people were affected, and they would simply have a charge on their credit card for like $19.95, but it ended up being fraudulently billed to you know thousands of people's credit cards, and the guy you know literally made you know hundreds of thousands of dollars, and he was-I don't really-I don't really know the details of the case, but it was because you know most people don't really pay attention, so it's really time to pay attention to really protect your.
+Yeah. In fact, I was with a guy in custody at the MDC since I was-I think I was the longest inmate there as a pretrial detainee. And this guy was arrested for committing some sort of fraud where thousands upon thousands of people were affected, and they would simply have a charge on their credit card for like $19.95, but it ended up being fraudulently billed to you know thousands of people's credit cards, and the guy you know literally made you know hundreds of thousands of dollars, and he was-I don't really know the details of the case, but it was because you know most people don't really pay attention, so it's really time to pay attention to really protect your.
 
 [01:52:33] Art Bell:  
 It's the truth. It's the truth. You get your bill, and you sort of glance over it, and something $19.95. You might not even notice. You just sign it. You pay the bill.

@@ -1112,7 +1112,7 @@ Yes, I know that. But what is death, my friend? It's just a continuation of life
 Do you?
 
 [01:18:37] Red Elk:  
-Oh yes, I look like a short, squat, fat, beady-eyed, bald Irishman. My brother, on the other hand, he's the one that he's the one that looks red.
+Oh yes, I look like a short, squat, fat, beady-eyed, bald Irishman. My brother, on the other hand, he's the one that looks red.
 
 [01:18:49] Art Bell:  
 Well, how long has this been going on? This contact between our world and Number Five.

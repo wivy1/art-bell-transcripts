@@ -891,7 +891,7 @@ No, no, but that really is the test that anyone who is a Christian, a true Chris
 Okay.
 
 [01:16:57] Chet Snow:  
-You know, I'm just putting that out there in the same - in the same vein in the same light. So test anything, and I would say to someone who has a spiritual experience or spirit experiences or abduction experiences or whatever, test it against what happens in your life.
+You know, I'm just putting that out there in the same vein in the same light. So test anything, and I would say to someone who has a spiritual experience or spirit experiences or abduction experiences or whatever, test it against what happens in your life.
 
 [01:17:09] Art Bell:  
 Good enough. East of the Rockies, you're on the air with Dr. Chet Snow. Where are you calling from, please?

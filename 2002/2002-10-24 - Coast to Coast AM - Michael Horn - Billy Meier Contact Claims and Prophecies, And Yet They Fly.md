@@ -476,7 +476,7 @@ It's on the website.
 Yeah, and I don't know if you could detect that even in that playing, there were birds chirping in the background a little bit. But it's quite a curious thing. Now, again, people can say, "Well, it's you know anybody can do that." If you can make those sounds and have them read out in oscilloscopes and spectrum analyzers the way that this sound recording does, I think we'll all be very interested to see how it's-
 
 [00:43:08] George Noory:  
-How do you think- how do you think, Michael, they were generated? Was were the crafts spinning? Was or was it just emanating from the UFO?
+How do you think, Michael, they were generated? Was were the crafts spinning? Was or was it just emanating from the UFO?
 
 [00:43:17] Michael Horn:  
 Well, the craft generates sound. It was done deliberately. They are able to shield not only the ship from sight, but they can contain the sound vibrations of it. Apparently, there are parts of this that, you know, spin and, what do you call it, oscillate, perhaps great oscillations. And I don't know enough about specifically how they, you know, actually generate the sounds beyond that, but it is from the craft itself. And there were so many interesting parts of it. I wanted to drive around L.A. late at night with my windows and my car down and crank that, but I, you know, just for my own amusement. Because it's- when you listen to it- I've got a CD of it, so when you listen to it, it's almost hypnotic. You can hear these various shifts in the frequencies and the subtle sounds, and then you're hearing crickets in the middle of it and

@@ -832,7 +832,7 @@ After a while, and if there was that connection-a two-way connection between the
 I'm with you.
 
 [01:00:06] Ronald Klatz:  
-You would have immediate information to- immediate access to all information that existed on the planet, all information that existed throughout time. You'd be om- You'd be omnificent, yes?
+You would have immediate information to- immediate access to all information that existed on the planet, all information that existed throughout time. You'd be omnificent, yes?
 
 [01:00:18] Art Bell:  
 Yes.

@@ -2372,7 +2372,7 @@ Is it supposed to be worked off as it's given to you?
 Yes, it is.
 
 [02:36:07] Art Bell:  
-You know, I you know I understand that, but I also understand what that man was saying. Nothing ever has gone right in his life. I don't believe it. Karma. It's hard. Well, right, but it's hard to think ahead to the next lifetime. Things will be better in the next lifetime. That's hard to grasp. And so I understand people would want to shift it to another lifetime, and I think I also understand why that wouldn't be such a good idea. But in some cases, that might mean that you're just going to have a rough life. Yes, I mean that's what you're here to go through.
+You know, I understand that, but I also understand what that man was saying. Nothing ever has gone right in his life. I don't believe it. Karma. It's hard. Well, right, but it's hard to think ahead to the next lifetime. Things will be better in the next lifetime. That's hard to grasp. And so I understand people would want to shift it to another lifetime, and I think I also understand why that wouldn't be such a good idea. But in some cases, that might mean that you're just going to have a rough life. Yes, I mean that's what you're here to go through.
 
 [02:36:41] Evelyn Paglini:  
 You have made the choice, and that choice is the parents you came into, the environment as well as the financial environment that affords you the opportunity to present to your soul choices.

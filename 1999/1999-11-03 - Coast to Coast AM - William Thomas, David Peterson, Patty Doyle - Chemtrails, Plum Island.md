@@ -202,7 +202,7 @@ Yeah, yeah, yeah.
 Being careful not to prick their fingers because these pathogens in a level four have no known antidote.
 
 [00:25:49] Art Bell:  
-All right, we're probably going to have to get Patty Doyle on, but in a minute I think we're going to get the guest we have on. On the on the on the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
+All right, we're probably going to have to get Patty Doyle on, but in a minute I think we're going to get the guest we have on. On the pilot story, okay? Stay right there. William Thomas is my guest, and only in America, right?
 
 [00:26:08] Art Bell:  
 Are you listening? Well,
@@ -1060,7 +1060,7 @@ Have you ever heard of this, William?
 I certainly haven't. I'm listening with rapt attention, and again reminding myself that some of these animal diseases are transferable to humans.
 
 [01:44:50] Caller 4 (Diane):  
-Yes. Now, when I first heard about the encephalitis outbreak, I think the first the first people who became ill were in New York City, which is about 35, 40 miles away from where I'm living now. When it began to spread further, and then they were spraying. The first thought that came into my mind was this was something that escaped from Plum Island, and I began telling people about it. And of course, their reactions were, huh? But knowing the things that I know, my dad back in the '70s, you were talking about the outbreak a little while before you were talking about the outbreak. I remember that. My father said that everybody who worked there, they sent the workers home, and they all had to wear paper clothes when they left the island. And the animals that they had over there were all destroyed; they were incinerated.
+Yes. Now, when I first heard about the encephalitis outbreak, I think the first people who became ill were in New York City, which is about 35, 40 miles away from where I'm living now. When it began to spread further, and then they were spraying. The first thought that came into my mind was this was something that escaped from Plum Island, and I began telling people about it. And of course, their reactions were, huh? But knowing the things that I know, my dad back in the '70s, you were talking about the outbreak a little while before you were talking about the outbreak. I remember that. My father said that everybody who worked there, they sent the workers home, and they all had to wear paper clothes when they left the island. And the animals that they had over there were all destroyed; they were incinerated.
 
 [01:45:55] Art Bell:  
 God, I've never heard any of this.
@@ -1177,7 +1177,7 @@ Well, it hits me too that way, and it also hits me during the day. And the other
 In other words, disassociated different kinds of pains as a result of all this, William.
 
 [01:51:20] William Thomas:  
-Yes, unfortunately, I'm nodding my head to this conversation. One of the more recent symptoms symptoms of the chemtrails are hip problems and joint problems. And speaking of uncanny anticipation, the 1-800 I got flu numbers several months ago segued into 1-800 migraine numbers and intense rip out your eyes migraines have been associated with the more recent chemtrails. I know just outside of Vancouver, Canada, near where I'm speaking, painkillers were being stripped from the drugstore shelves, and then we began seeing you know 1-800 migraine number. Now we're finding symptoms of the joint problems and stiff necks, other symptom reminiscent of meningitis, and we are seeing meningitis vaccines being pushed and plugged on network television across the United States. You know you have to wonder is this is this a concerted effort to get people to take vaccines,
+Yes, unfortunately, I'm nodding my head to this conversation. One of the more recent symptoms symptoms of the chemtrails are hip problems and joint problems. And speaking of uncanny anticipation, the 1-800 I got flu numbers several months ago segued into 1-800 migraine numbers and intense rip out your eyes migraines have been associated with the more recent chemtrails. I know just outside of Vancouver, Canada, near where I'm speaking, painkillers were being stripped from the drugstore shelves, and then we began seeing you know 1-800 migraine number. Now we're finding symptoms of the joint problems and stiff necks, other symptom reminiscent of meningitis, and we are seeing meningitis vaccines being pushed and plugged on network television across the United States. You know you have to wonder is this a concerted effort to get people to take vaccines,
 
 [01:52:30] Art Bell:  
 I don't know. East of the Rockies, you're on the air with William Thomas and Art Bell. Good morning. Hello,
@@ -1390,7 +1390,7 @@ What I wanted to bring out, which he hasn't brought out, is this whole business 
 Yeah, emerging from labs.
 
 [02:04:25] Caller 10 (Gord):  
-That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
+That's where they're emerging from. If you look at it very closely, they cite Several factors as being dominant in the emerging scenario: the changing global climate, the increase in air traffic, and the disturbance of jungles by man's activity, bringing these things to the surface and whatnot. Now, if you look at that closely, we have Vietnam was a jungle that was severely disturbed, and there's a lot of air traffic out of there. There was no emerging viruses. Very strange. You think they could emerge from Vietnam, but they didn't. I think the reason was they didn't know how to emerge it back then. We didn't hadn't invented the methodology for these viruses to emerge. Certainly, we didn't have any. If you look at the climate climatological thing, all that really is is a shift of a fraction of a degree upwards in average annual temperatures. That's right. Yes, doesn't amount to a environmental change that would allow, say, an AIDS-like virus or a monkey virus or an Ebola virus to exist in say Toronto or northern Finland, and yet you're getting those diseases up there. Now we've always had terrible diseases coming out of jungles, but they don't spread. They people go there, they get them, and they get infected.
 
 [02:05:56] Art Bell:  
 But of course, one might argue we live in the jet age now.
@@ -1426,7 +1426,7 @@ Am I on?
 Yes.
 
 [02:08:33] Caller 11:  
-Okay. Good. Yeah, I've got your ender. The music that you that you play bumper music, you've collected it for the past hundred years, roughly. Now,
+Okay. Good. Yeah, I've got your ender. The music that you play bumper music, you've collected it for the past hundred years, roughly. Now,
 
 [02:08:48] Art Bell:  
 Yeah.
@@ -1504,7 +1504,7 @@ I believe they'll do it, Art. I believe it's also somewhat expensive, and if peo
 All right, wildcard line, you're on the air with William Thomas, and not a lot of time. Hi.
 
 [02:12:29] Caller 14:  
-Yes, good evening, Art. When I was in '68 in the military, green, green, the shamrock on the airplanes was the agency out of out of Mina, and my daughter has had the worst asthma. I live in the San Francisco Bay Area. She's nearly nearly died from it. She's been hospitalized ever since. In the last year, it has gone off the boards. I know. That's my statement.
+Yes, good evening, Art. When I was in '68 in the military, green, green, the shamrock on the airplanes was the agency out of Mina, and my daughter has had the worst asthma. I live in the San Francisco Bay Area. She's nearly nearly died from it. She's been hospitalized ever since. In the last year, it has gone off the boards. I know. That's my statement.
 
 [02:12:55] Art Bell:  
 All right. Well, I'll just take it at face value. I know it has. East of the Rockies, you're on the air with William Thomas.

@@ -128,7 +128,7 @@ Yeah, I would hope. I would hope that things are gradually getting better. If we
 Okay, that's fine. With today's electronic age, the internet, the Drudge Report that flashes across the internet before newspapers can even get hold of it. How do you see the whole industry changing? Is the internet going to affect adversely newspapers and broadcast media?
 
 [00:17:26] Phillip H. Krapf:  
-I can't see how I can't see how it wouldn't. It's a new medium, and I think newspapers are going to have to are going to have to adjust to accommodate that new medium. I think probably fewer and fewer people are reading newspapers. They're getting their information from other areas. So newspapers, I think, are you are I think they probably are changing. They're going to have to change in order to compete
+I can't see how I can't see how it wouldn't. It's a new medium, and I think newspapers are going to have to adjust to accommodate that new medium. I think probably fewer and fewer people are reading newspapers. They're getting their information from other areas. So newspapers, I think, are you are I think they probably are changing. They're going to have to change in order to compete
 
 [00:18:00] Art Bell:  
 How do they do that? I for example rely heavily on electronic media, the internet, CNN for my news, so that I know what's going on, and I will absorb as much as I can just prior to my airtime. And if I read the newspaper, I'm reading about what occurred yesterday. A problem for newspapers is it hurting circulation?
@@ -1313,7 +1313,7 @@ I'm not connected to the-
 Phone number.
 
 [01:31:43] Art Bell:  
-Ma'am, ma'am. Please hold on a second. Phillip, do you have a do you have a personal email address?
+Ma'am, ma'am. Please hold on a second. Phillip, do you have a personal email address?
 
 [01:31:49] Caller 1:  
 Thank you.

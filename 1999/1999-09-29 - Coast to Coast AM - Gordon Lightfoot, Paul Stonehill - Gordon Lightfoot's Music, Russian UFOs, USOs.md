@@ -56,7 +56,7 @@ No, I really, I was wanting to make my living at it. I think by the time I was a
 Your music to me-and I guess everybody judges it their own way, but it has a definite sort of spiritual or mystical leaning to it, and that must obviously that has to come from your life.
 
 [00:05:48] Gordon Lightfoot:  
-Well, those are pretty powerful words. Now, I don't-I don't know how mystical it is. It's just the way I do it, and try to make it flow.
+Well, those are pretty powerful words. Now, I don't know how mystical it is. It's just the way I do it, and try to make it flow.
 
 [00:06:03] Art Bell:  
 Spiritual, then. In other words, there's got to be something in Gordon Lightfoot's life that allows these kind of spiritual lyrics, like if you could read my mind. I mean, what inspired that? Can you tell me?

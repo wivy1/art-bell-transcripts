@@ -2509,7 +2509,7 @@ Oh, great, Rittmeister Gerhardt, conservative in California. I'm not bored with 
 Of course you aren't, Hype Meister.
 
 [02:53:07] Caller 37 (Gerhardt):  
-I'm bored with I'm bored with chupacabra hypes, you know.
+I'm bored with chupacabra hypes, you know.
 
 [02:53:14] Art Bell:  
 Right. Gengelmeister, correct.

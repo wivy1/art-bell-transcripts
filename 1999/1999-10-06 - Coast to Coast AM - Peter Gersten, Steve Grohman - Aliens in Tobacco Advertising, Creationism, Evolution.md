@@ -1751,7 +1751,7 @@ That's true. I've heard it. I was I had a couple of really quick holes to poke i
 Well, four of them actually, and on top of that, you can go look on the website and see the dinos.
 
 [01:53:50] Caller 6:  
-What that is, you have friends contacts in Australia. In Australia, that's known as a Jesus lizard. It flares its neck flaps out, which out, which help it in cooling and makes it look bigger to its enemies. Rears up on its hind legs, runs a little ways across water
+What that is, you have friends contacts in Australia. In Australia, that's known as a Jesus lizard. It flares its neck flaps out, which help it in cooling and makes it look bigger to its enemies. Rears up on its hind legs, runs a little ways across water
 
 [01:54:07] Art Bell:  
 like a dinosaur.

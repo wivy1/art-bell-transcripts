@@ -1960,7 +1960,7 @@ Well, I not right now. It's been proposed to me.
 Yes, something that you would do.
 
 [02:02:30] John Hutchison:  
-Yes, actually, I would do it. I respect the the I respect all beliefs. You know, I don't have anything against any belief systems, and I highly respect nature. So I keep myself. How can you describe it? Like humanitarian.
+Yes, actually, I would do it. I respect all beliefs. You know, I don't have anything against any belief systems, and I highly respect nature. So I keep myself. How can you describe it? Like humanitarian.
 
 [02:02:49] Art Bell:  
 This is the human. Well,
@@ -1975,7 +1975,7 @@ What if I'm kind of happy? You know, what if doing this had negative consequence
 Yeah.
 
 [02:03:06] Art Bell:  
-So you recreated and you hit it on the head. And what what about the possibility of unleashing something that?
+So you recreated and you hit it on the head. And what about the possibility of unleashing something that?
 
 [02:03:13] John Hutchison:  
 Well, Art, you know, it's it's. I believe a lot in the human mind too, and what they can conceive up. Like we're talking about either Zarg or the monsters from the Id. I think that's highly probable. Yeah. In PSI research and that, I've seen a lot of documentation. I have unclassified documents on PSI research done by Lieutenant Colonel Tom Bearden. And I would respect this thing very highly in doing it. But a lot of people advise me not to do it because of the political implications it might have.
@@ -2005,7 +2005,7 @@ Suppose I'm an angel. That's true. We do. Suppose I'm an angel, and I've got som
 Yeah, that's been the story for 23 years.
 
 [02:05:12] Art Bell:  
-And and why shouldn't it be?
+And why shouldn't it be?
 
 [02:05:13] John Hutchison:  
 Yeah, story. It's like we proved it many times to many scientific teams that thought it was amazing, filmed it, and then never seemed to come through on it.
@@ -2188,7 +2188,7 @@ Because I was thinking, in your defense, I mean, a lot of the stuff that Nikola 
 He was ridiculed the same way too,
 
 [02:15:09] Caller 1:  
-Very much so. And and that that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but you know, basically electrical engineers or anybody who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I I go to the, you know, your zero point, your `rumormillnews.com`.
+Very much so. And that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but you know, basically electrical engineers or anybody who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I go to the, you know, your zero point, your `rumormillnews.com`.
 
 [02:15:57] John Hutchison:  
 Oh, with the
@@ -2293,7 +2293,7 @@ That's `heffect@infinet.net`. H-E-F-F-E-C-T at `infinet.net`, right?
 Yeah. And also, there's a posting on rumor rumor mills.
 
 [02:18:43] Art Bell:  
-Okay. All right. So so these are ways to get the tape to contact you personally by email or to order it on the website, right?
+Okay. All right. So these are ways to get the tape to contact you personally by email or to order it on the website, right?
 
 [02:18:52] John Hutchison:  
 Yeah, yeah.
@@ -2338,7 +2338,7 @@ Hi. Actually, John, have you ever heard of a project called the Slipstream Proje
 Sounds familiar.
 
 [02:19:28] Caller 2:  
-Okay, it was a project which which involved. It was attempted quite a few times. What it involved was the Einstein-Rosen theory, the Einstein-Rosen bridge,
+Okay, it was a project which involved. It was attempted quite a few times. What it involved was the Einstein-Rosen theory, the Einstein-Rosen bridge,
 
 [02:19:41] John Hutchison:  
 Yeah,
@@ -2700,7 +2700,7 @@ Hey there. Hey, great to have you back, guys. Good to hear you.
 Thank you.
 
 [02:35:13] Caller 6:  
-Totally missed. I love George, but I love you better. Regarding the research that you're doing, Mr. Hutchison, when Tesla was doing his research regarding where zero-point energy comes from, or whatever, he stumbled onto something that I think they call it the the magic wave. I don't know. It was like radiant energy emanating or resonating from the sun at a frequency that I can't really recall. I don't remember if it was like 140 hertz or 1.4. I think there was a one and a four. The electronics engineer.
+Totally missed. I love George, but I love you better. Regarding the research that you're doing, Mr. Hutchison, when Tesla was doing his research regarding where zero-point energy comes from, or whatever, he stumbled onto something that I think they call it the magic wave. I don't know. It was like radiant energy emanating or resonating from the sun at a frequency that I can't really recall. I don't remember if it was like 140 hertz or 1.4. I think there was a one and a four. The electronics engineer.
 
 [02:35:48] Art Bell:  
 We just lost him.
@@ -2739,7 +2739,7 @@ Liquefies them?
 Right.
 
 [02:36:34] Art Bell:  
-Yeah. In other words, what what happens? Do you have much control? Have you been able to actually narrow it down to a specific application of energy for a specific effect?
+Yeah. In other words, what happens? Do you have much control? Have you been able to actually narrow it down to a specific application of energy for a specific effect?
 
 [02:36:47] John Hutchison:  
 Pretty well in the late '80s. I was very getting very very good at that area because I was replacing some of the Tesla technology with vacuum tube technology, where you hold a more stable frequency.

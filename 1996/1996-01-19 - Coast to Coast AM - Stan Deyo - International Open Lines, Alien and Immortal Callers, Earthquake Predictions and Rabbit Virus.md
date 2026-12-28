@@ -545,7 +545,7 @@ All right. The militia.
 Yeah.
 
 [00:54:16] Caller 6:  
-And we don't have we don't have the militia. And the other thing we don't have up in Canada is no no massive loss of life.
+And we don't have the militia. And the other thing we don't have up in Canada is no no massive loss of life.
 
 [00:54:24] Art Bell:  
 No Arctic no Arctic Circle protection force.

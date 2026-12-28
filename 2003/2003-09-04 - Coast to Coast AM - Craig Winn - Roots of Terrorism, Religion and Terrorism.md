@@ -566,7 +566,7 @@ I had instructions from the Mossad, which was don't do this.
 Well, yeah, but I mean, other than that,
 
 [01:01:31] Craig Winn:  
-No. They said, you know, if if you're convinced that you were you want to do this, all you're going to be able to go in with is a pen and paper. That's it. So from that point on, you are you are on your own. All we can do is is hope and pray that you are able to get out and that you get out before sunset.
+No. They said, you know, if you're convinced that you were you want to do this, all you're going to be able to go in with is a pen and paper. That's it. So from that point on, you are you are on your own. All we can do is is hope and pray that you are able to get out and that you get out before sunset.
 
 [01:01:53] Art Bell:  
 So, going through town, people pointing guns. Yeah,
@@ -596,7 +596,7 @@ All right, hold it right there. Well, how many of us would have the guts to do t
 Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
 
 [01:05:29] Art Bell:  
-The future won't last; it'll soon be your tomorrows. Ain't that the truth? Good morning, everybody. I'm Art Bell. My guest is Craig Winn, and of course I'm in for George Noory, who's taking a very deserved day off today, and actually tomorrow as well, when we'll be doing open lines tonight. We're going to talk about terrorism, specifically in Al Qaeda and the people that want to kill us. And aren't you curious why? Why they want us dead? I certainly am. The media, the American media, doesn't really cover that aspect of it. They just come. In fact, they want us dead. But why? The big why? That's what I hope we're going to learn tonight. Stay right where you are. So we have somebody here, Craig Winn, who went into the lair of the enemy and got to sit there for hours and hours with a pen and pad and ask questions of people like Al Qaeda, groups like Al Qaeda, and and and so you know, I guess what I would like to know, Craig, and maybe you had a lot of different ways of approaching it, and I certainly want to hear everything or the highlights of what they said to you, at least. But I mean, basically, I guess I'd like to know why they so want us dead.
+The future won't last; it'll soon be your tomorrows. Ain't that the truth? Good morning, everybody. I'm Art Bell. My guest is Craig Winn, and of course I'm in for George Noory, who's taking a very deserved day off today, and actually tomorrow as well, when we'll be doing open lines tonight. We're going to talk about terrorism, specifically in Al Qaeda and the people that want to kill us. And aren't you curious why? Why they want us dead? I certainly am. The media, the American media, doesn't really cover that aspect of it. They just come. In fact, they want us dead. But why? The big why? That's what I hope we're going to learn tonight. Stay right where you are. So we have somebody here, Craig Winn, who went into the lair of the enemy and got to sit there for hours and hours with a pen and pad and ask questions of people like Al Qaeda, groups like Al Qaeda, and so you know, I guess what I would like to know, Craig, and maybe you had a lot of different ways of approaching it, and I certainly want to hear everything or the highlights of what they said to you, at least. But I mean, basically, I guess I'd like to know why they so want us dead.
 
 [01:06:55] Craig Winn:  
 Yeah, that is the most important question, isn't it?
@@ -635,19 +635,19 @@ And the two lieutenants said, "And we were trained by the CIA in America, in Vir
 That figures.
 
 [01:09:47] Craig Winn:  
-And when I came back and was debriefed by the CIA, they said, "Yes, in fact, we did supply the the guns. We supplied them on orders from Bill Clinton, following the Oslo Accords. Yasser Arafat said, 'I'm going to need a police department
+And when I came back and was debriefed by the CIA, they said, "Yes, in fact, we did supply the guns. We supplied them on orders from Bill Clinton, following the Oslo Accords. Yasser Arafat said, 'I'm going to need a police department
 
 [01:10:01] Art Bell:  
 Mm.
 
 [01:10:01] Craig Winn:  
-To be able to hunt down the the terrorists and do my job.'
+To be able to hunt down the terrorists and do my job.'
 
 [01:10:04] Art Bell:  
 That's true.
 
 [01:10:04] Craig Winn:  
-And these terrorists are going to need to be trained, and so we provided the training, we provided the guns, and they used them to kill innocent people. So these guys said that we are part of what is currently the majority in the the Palestinian controlled areas, but he says we will not be the majority very long because the real crazies are growing very very fast, and there is so much money being thrown at them that they will very soon be the majority, and you Americans are so naive. You know so little about them, and when they become the majority here, which they will very very soon, there'll be nothing anyone can do. Now, when a group of people who have just killed at point blank range with automatic weapons 11 women and children, call another group of people crazy.
+And these terrorists are going to need to be trained, and so we provided the training, we provided the guns, and they used them to kill innocent people. So these guys said that we are part of what is currently the majority in the Palestinian controlled areas, but he says we will not be the majority very long because the real crazies are growing very very fast, and there is so much money being thrown at them that they will very soon be the majority, and you Americans are so naive. You know so little about them, and when they become the majority here, which they will very very soon, there'll be nothing anyone can do. Now, when a group of people who have just killed at point blank range with automatic weapons 11 women and children, call another group of people crazy.
 
 [01:10:54] Craig Winn:  
 You got to be worried, and you also have to be worried when your government, the government. You know, I was not there as a representative of America. I was there as an individual, but when still America is my country, I love America. When you're told that your country trained and equipped men who murdered innocent people, it hurts too. By the way, they said that the majority of their funding comes from America as well.
@@ -683,7 +683,7 @@ So the second group of terrorists had a had an entirely different agenda. Now th
 Well, there must be some difference because for Al Qaeda, the United States was and is a target. For these other groups, frequently it's just the Israelis. So, Al Qaeda's branched out a bit.
 
 [01:13:03] Craig Winn:  
-I, yes, clearly they they have different differing fields of interest, but they aren't... they are all singing from the same hymnal.
+I, yes, clearly they have different differing fields of interest, but they aren't... they are all singing from the same hymnal.
 
 [01:13:15] Art Bell:  
 All right, and then with respect to Al Qaeda, why do they want us dead? It's religiously based. Idea.
@@ -845,7 +845,7 @@ Interestingly enough, if you're a Christian or a Jew listening to this, neither 
 Nevertheless, with that line, you still managed to offend everybody across the board.
 
 [01:22:54] Craig Winn:  
-I'm certain that's true. Yeah. But but understand the definition of religion. Religion is not even in the Old Testament. The Old Testament is a covenant, which is a relationship. The New Testament, the Gospels, is a personal relationship with the Creator of the universe. It is neither is a religion. In fact, Christ Himself was anti-religious. Now, Islam was founded as a religion. The Quran uses religion throughout, and Muhammad says that he has that Allah chose the religion named submission for man. So in Islam, there is no choice. The only choice that exists is the choice that Allah makes. In fact, all Muslims, all people on the planet, according to the Hadith and the Quran, are born predestined to heaven and hell, and they say that 999 out of every 1,000 people are predestined born to be the faggots for hell's fires.
+I'm certain that's true. Yeah. But understand the definition of religion. Religion is not even in the Old Testament. The Old Testament is a covenant, which is a relationship. The New Testament, the Gospels, is a personal relationship with the Creator of the universe. It is neither is a religion. In fact, Christ Himself was anti-religious. Now, Islam was founded as a religion. The Quran uses religion throughout, and Muhammad says that he has that Allah chose the religion named submission for man. So in Islam, there is no choice. The only choice that exists is the choice that Allah makes. In fact, all Muslims, all people on the planet, according to the Hadith and the Quran, are born predestined to heaven and hell, and they say that 999 out of every 1,000 people are predestined born to be the faggots for hell's fires.
 
 [01:23:45] Art Bell:  
 Listen, we're coming up in a break very quickly. With what you know about Islam, is a war between Islam and Christianity, or Islam and the West, inevitable?
@@ -1055,13 +1055,13 @@ And the same thing is true with all these jihadists that have gone into Iraq to 
 All right, but I guarantee you, we're not going to go marching into Saudi Arabia and surround the oil fields and take them without a fight, or Syria, or I don't know Iran or any anywhere you want to talk about.
 
 [01:41:09] Craig Winn:  
-Right now, unfortunately, we actually abandoned Saudi Arabia when the the Fahd family would not allow us to use our bases and the largest. Yes,
+Right now, unfortunately, we actually abandoned Saudi Arabia when the Fahd family would not allow us to use our bases and the largest. Yes,
 
 [01:41:19] Art Bell:  
 Well, yes. If the truth were known, though, about where a lot of the money came from for the attack on 9/11, that nine, you know, on those buildings and on the Pentagon, the truth is a lot came out of Saudi Arabia, but nobody wants to talk about that. And
 
 [01:41:30] Craig Winn:  
-It's directly from the the Fahd family.
+It's directly from the Fahd family.
 
 [01:41:32] Art Bell:  
 Yeah, but nobody wants to talk about that, do they? I notice that hardly even gets grazed in the press around.
@@ -1310,7 +1310,7 @@ Refined, yes, into the fuel.
 If you have the science,
 
 [02:00:34] Craig Winn:  
-Yes, but but the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. The shorter the half-life, the more lethal the material. Strontium-90, cobalt-60, are great examples. One has a five-year half-life. The other is a 25-year half-life. If you were to take a coffee can size container of those two ingredients, which are very easy to come by. In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
+Yes, but the hardest part is not the science to make the bomb. It's getting the raw material to refine to make the fuel. That's the hard part. And when you have a nuclear reactor. That's the reason we wanted the nuclear reactors shut down in North Korea. That's the reason we have sent North Korea all of its oil and fuel for the last decade, is we didn't want them to fire up those nuclear reactors because we know what the daughter products are. The second form of daughter products is these very lethal forms of nuclear material. Two of them in particular have very short half-lives. The shorter the half-life, the more lethal the material. Strontium-90, cobalt-60, are great examples. One has a five-year half-life. The other is a 25-year half-life. If you were to take a coffee can size container of those two ingredients, which are very easy to come by. In fact, the United States alone has reported nearly 1,000 thefts just in the United States of this material.
 
 [02:01:38] Art Bell:  
 Sure.
@@ -1385,7 +1385,7 @@ Thank you. There wasn't the Russians weren't. There was no part of communism tha
 Yes, correct. And by the way, maybe you can settle that for us. We once heard a number, a specific number, with regard to the virgins one would potentially acquire going as a martyr. What is that number?
 
 [02:03:44] Craig Winn:  
-Okay. The the first of all, it's what's become a comic routine to talk about the the seventy two virgins.
+Okay. The the first of all, it's what's become a comic routine to talk about the seventy two virgins.
 
 [02:03:50] Art Bell:  
 Yeah, it is.
@@ -1400,7 +1400,7 @@ It would seem so wasteful.
 The fact is that the Quran itself is the place where the virgins are described. The in the Mecca surahs, Muhammad goes to great lengths to talk about how every martyr is going to get multiple virgins. He doesn't specify the number. Multiple virgins. They're perpetual virgins, by the way. They grow a new growth after they've been conquered, and that the rivers flow with wine. Now it's kind of interesting. Why would the reward in paradise be what Islam prohibits on earth?
 
 [02:04:22] Art Bell:  
-Going to have to I'm going to have to consider the the phrase perpetual virgin anyway. That just doesn't seem to work.
+Going to have to I'm going to have to consider the phrase perpetual virgin anyway. That just doesn't seem to work.
 
 [02:04:29] Craig Winn:  
 No, and these perpetual virgins are a special creation. They're not women from Earth. In fact, according to Mohammed, he went to hell and he saw that most of the inhabitants of hell were women, and they were women because they complained.
@@ -1625,7 +1625,7 @@ Well, yeah, but wait, just one moment.
 Yeah,
 
 [02:18:05] Art Bell:  
-That's an interesting idea which I've actually considered before. It really is an interesting idea. But when you have a religion which basically says all others of not of our religion are are not to be met with and accommodated, but killed. Now, when you have one group with that sort of attitude, that prevents the kind of summit that you'd like to put on.
+That's an interesting idea which I've actually considered before. It really is an interesting idea. But when you have a religion which basically says all others of not of our religion are not to be met with and accommodated, but killed. Now, when you have one group with that sort of attitude, that prevents the kind of summit that you'd like to put on.
 
 [02:18:28] Caller 9 (Michael):  
 No, actually, I am convinced from my own contact with radical fundamentalists that you can entice them into a debate forum on the pride that they have in their God an Elijah-type situation where he challenged the prophets of Baal, they will come to such a reasonable forum of debate and discussion to let the God who is God prove it and show that He is so.
@@ -1679,13 +1679,13 @@ Were more concerned about how our women dress than anything else.
 Okay, well, all right. Thank you very much. How about that, Craig?
 
 [02:20:45] Craig Winn:  
-Let me speak to several of those things. First is I am also an enemy of religion. I believe that religions are man-made constructs and that they do and encourage people to go off into war. And that said, Christianity nor is Judaism neither are religions. the The fact of the matter is that the Quran orders Muslims to wipe the non-Muslims out to the last, and therefore it is impossible to negotiate. Also, the greatest example in the Quran and what all Muslims use when they negotiate with non-Muslims is the Treaty of Hudaybiyyah. That's where Muhammad went to Mecca two years before his death. He signed a 10-year peace treaty with them that said that I will not attack you. The following year, he came down with 10,000 troops and conquered the town. And so the Quran says that any treaty between a Muslim and a non-Muslim is not binding on the Muslim, and it sets the example that Muslims should use negotiations to weaken non-Muslims so that they can conquer them. That's the reality of of of Islam. Now,
+Let me speak to several of those things. First is I am also an enemy of religion. I believe that religions are man-made constructs and that they do and encourage people to go off into war. And that said, Christianity nor is Judaism neither are religions. The fact of the matter is that the Quran orders Muslims to wipe the non-Muslims out to the last, and therefore it is impossible to negotiate. Also, the greatest example in the Quran and what all Muslims use when they negotiate with non-Muslims is the Treaty of Hudaybiyyah. That's where Muhammad went to Mecca two years before his death. He signed a 10-year peace treaty with them that said that I will not attack you. The following year, he came down with 10,000 troops and conquered the town. And so the Quran says that any treaty between a Muslim and a non-Muslim is not binding on the Muslim, and it sets the example that Muslims should use negotiations to weaken non-Muslims so that they can conquer them. That's the reality of of of Islam. Now,
 
 [02:21:49] Art Bell:  
 A curious reminiscent of the Cold War and what was said about communism, isn't it?
 
 [02:21:53] Craig Winn:  
-Yes. Now, also one of the things that's interesting is the Quran orders Muslims not to engage in debate with non-Muslims. It tells them that if a person comes and is exposing the the Quran, who is a non-Muslim, that they are to flee from them and take their families from them and not engage them in discussion. For if they engage them in discussion, they become one of them.
+Yes. Now, also one of the things that's interesting is the Quran orders Muslims not to engage in debate with non-Muslims. It tells them that if a person comes and is exposing the Quran, who is a non-Muslim, that they are to flee from them and take their families from them and not engage them in discussion. For if they engage them in discussion, they become one of them.
 
 [02:22:18] Art Bell:  
 So the religious summit idea is a non-starter.
@@ -1919,7 +1919,7 @@ Yes.
 Yeah. But what I'm concerned about is I think the press is very controlled. I know we're not getting the news correctly.
 
 [02:37:12] Craig Winn:  
-Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
+Yeah, it's not actually controlled, but the press all belongs to. They share a common sense that's part of this religion of political incorrectness, if you will. Right. Exactly. And because if you step an inch outside of the circle that of political correctness, You are publicly ostracized, kicked, raped by all these tolerant practitioners of political correctness. You become yesterday's news if you are in the mainstream media and you step outside of their circle. And so it's not so much a conspiracy or an organ. It's just they. If you want to prevail in the mainstream media, you got to play by their rules.
 
 [02:37:54] Art Bell:  
 Okay. Well, you haven't just stepped out of it. You've taken a giant leap.
@@ -2054,13 +2054,13 @@ The Bible itself says that there's going to be a false prophet in the end days. 
 There are many who could compare some general principles and morals dispensed in the Bible and the Quran and find similarities. Actually,
 
 [02:41:39] Craig Winn:  
-What happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, "By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The the God of the the Quran and the God of the Bible are are polar opposites.
+What happens is that the that about two thirds of the Quran is based upon a twisted version of the Talmud, particularly the Talmud as it does a commentary on the Torah, and Muhammad had these scriptures read to him. The Quran says, "By Jews, he paid the Jews for them. He twisted them to serve his interests, and so many of the stories, although they're twisted, are common. Although beyond the fact that there's common characters, there is nothing in terms of the moral lessons. There is nothing in common. The God of the Quran and the God of the Bible are polar opposites.
 
 [02:42:15] Art Bell:  
 So you don't you're not you're no friend of religion, huh?
 
 [02:42:18] Craig Winn:  
-No, I'm no friend of religion. I think religion has done a lot to harm man. But you know, for the atheist listening out there, the religions of man, communism has killed more people in the last 100 years than any of the false religions have. I believe that the Bible is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and and another totally one quarter of the Earth's population is wiped out in that war.
+No, I'm no friend of religion. I think religion has done a lot to harm man. But you know, for the atheist listening out there, the religions of man, communism has killed more people in the last 100 years than any of the false religions have. I believe that the Bible is the word of Yahweh, and I do think it is a prophetic book. As a matter of fact, the Bible itself predicts that all of the Islamic nations are going to join together, and they're going to wage war against Israel in the last days, and that as a result of that war, five out of every six Muslims are going to die, and another totally one quarter of the Earth's population is wiped out in that war.
 
 [02:42:57] Art Bell:  
 Do you think all of this prophecy is accurate?
@@ -2099,7 +2099,7 @@ Yes, I've got you.
 Craig, words that you or Dr. Bob Maury said that a billion dollars would be spent out of Saudi Arabia and the United States to spread the Muslim religion, and this is two ways: by building mosques and educating prisoners in the United States, prisoners to be disciples, and if that is the case, how will the millions of illegal immigrants in the United States play a role in terrorizing the United States? And what role are they doing in federal penitentiaries? Is it the militant Muslims that they're educating, or which branch?
 
 [02:44:36] Craig Winn:  
-Well, 80% of mosques in America are funded by and staffed by the Fahd family foundations. Which the Quran that I read from the on jihad is a quotation out of that. The reason they go into to prisons is they find a very ideal audience. The Quran says that booty is lawful and good, and it says that killing non-Muslims is good. And so, if thievery is good and killing is good, and you get babes in paradise if if you die, and you get to keep the booty if you live. You know, Islam is a pretty seductive religion if you're going into a prison.
+Well, 80% of mosques in America are funded by and staffed by the Fahd family foundations. Which the Quran that I read from the on jihad is a quotation out of that. The reason they go into to prisons is they find a very ideal audience. The Quran says that booty is lawful and good, and it says that killing non-Muslims is good. And so, if thievery is good and killing is good, and you get babes in paradise if you die, and you get to keep the booty if you live. You know, Islam is a pretty seductive religion if you're going into a prison.
 
 [02:45:10] Caller 14:  
 What about the millions of illegal immigrants? And when these guys get out of penitentiary, what kind of threat do they pose to us?
@@ -2120,7 +2120,7 @@ Yeah. Yes. The fourth reason that any country goes to war is because it serves t
 All right. I want to give you a chance because we're at the end of the program to go ahead and you know if somebody were to start out with Craig Winn, fascinated by what they heard tonight, wanting to know the truth, willing to read one of your books, which one ought to be first?
 
 [02:46:45] Craig Winn:  
-Well, I would I would read *Tea with Terrorists* because the most pressing issue is this this threat that that we face as a nation and as a world. And they can buy *Tea with Terrorists* at `Amazon.com`. It'd probably be the best place to go. And if they wish to contact me, they can contact me at `www.teawithterrorists.com`. And there's a lot on the book there. I think *In the Company of Good and Evil* would be an interesting read if people want to understand what's going wrong with corporate America. And *Prophet of Doom* won't be out for another probably six weeks, but when it is, that's for people who are very serious, who are willing to sit down and say, "I'm not going to trivialize this thing. I want to know everything. I want to know everything their scriptures say from creation all the way through terror. I want it put in order. I want all five books brought together. I really want to understand what what this doctrine itself teaches, and that'll be profitable when it's out here in about six weeks.
+Well, I would I would read *Tea with Terrorists* because the most pressing issue is this threat that we face as a nation and as a world. And they can buy *Tea with Terrorists* at `Amazon.com`. It'd probably be the best place to go. And if they wish to contact me, they can contact me at `www.teawithterrorists.com`. And there's a lot on the book there. I think *In the Company of Good and Evil* would be an interesting read if people want to understand what's going wrong with corporate America. And *Prophet of Doom* won't be out for another probably six weeks, but when it is, that's for people who are very serious, who are willing to sit down and say, "I'm not going to trivialize this thing. I want to know everything. I want to know everything their scriptures say from creation all the way through terror. I want it put in order. I want all five books brought together. I really want to understand what this doctrine itself teaches, and that'll be profitable when it's out here in about six weeks.
 
 [02:47:41] Art Bell:  
 And that's what that book will do for people. It's easily it's reasonable without studying all of those texts.

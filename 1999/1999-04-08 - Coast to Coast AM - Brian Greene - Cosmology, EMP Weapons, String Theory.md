@@ -140,7 +140,7 @@ Following is a confidence builder for you. It's an Associated Press story from A
 Yeah, you know, while that last cut is still fresh in our listeners' mind. I'd like to go to another one that came in just three days ago from close to home here, near Olympia, Washington, just south of Seattle, about oh an hour's drive or so. You'll probably recall the color that law enforcement officer cited. The orange ball of light was orange. Let me play another cut here. I think it's just about a minute and a half or so that came in three nights ago from Olympia, Washington. Gentleman and his girlfriend were out in a hot tub near Olympia, and they saw a cluster of objects go streaking overhead, headed west. And please make a note of the color that he describes. That here we go, Olympia, Washington. Right.
 
 [00:24:21] Unknown Speaker 2 (recording):  
-Was just I'm sitting out enjoying a night in the hot tub, looking up in the sky at the stars with my girlfriend, and we saw approximately six objects in the air, triangle, triangular in shape, and an orange. It looked to me like they were orange in color. They were moving very quickly, and they were they were changing positions like I've never seen before. Weaving in and out of each other and everything.
+Was just I'm sitting out enjoying a night in the hot tub, looking up in the sky at the stars with my girlfriend, and we saw approximately six objects in the air, triangle, triangular in shape, and an orange. It looked to me like they were orange in color. They were moving very quickly, and they were changing positions like I've never seen before. Weaving in and out of each other and everything.
 
 [00:24:47] Peter Davenport (recording):  
 And what direction were they going, please?

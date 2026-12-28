@@ -921,7 +921,7 @@ My feeling about the world is that it's falling apart. Is under some it's under 
 Oh well, that's
 
 [01:51:07] Caller 9:  
-I'm and I'm also I also agree with my with the with the Republican. I watch a lot of the I watch a lot of the a lot of the Fox News.
+I'm and I'm also I also agree with my with the with the Republican. I watch a lot of the Fox News.
 
 [01:51:23] Art Bell:  
 Mm-hmm.

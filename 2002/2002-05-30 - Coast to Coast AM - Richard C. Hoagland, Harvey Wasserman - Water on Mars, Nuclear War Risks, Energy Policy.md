@@ -967,7 +967,7 @@ Mm-hmm.
 I hate to be such a doomsayer, Art, but-
 
 [00:49:41] Art Bell:  
-And how about the- how about the immediate areas, the areas of warfare? For how long would- I mean, the millions, we know we've got the death count here if it happens, millions and millions and millions. But- but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
+And how about the immediate areas, the areas of warfare? For how long would- I mean, the millions, we know we've got the death count here if it happens, millions and millions and millions. But- but what about the region itself? The region certainly is going to be more heavily affected than we are by what the jet stream carries. So,
 
 [00:50:07] Harvey Wasserman:  
 Well, yeah,
@@ -1825,7 +1825,7 @@ Well, here's something to talk about. A year ago, when you were on this program,
 Oh yeah,
 
 [01:49:46] Art Bell:  
-Right, and others that were price fixing in the California deregulation crisis. You said, which you said was all fake. Is that now proven correct that it was all that it was all fake?
+Right, and others that were price fixing in the California deregulation crisis. You said, which you said was all fake. Is that now proven correct that it was all fake?
 
 [01:49:59] Harvey Wasserman:  
 Absolutely correct. I mean, and you know, you didn't have to be a crystal ball gazer to see that. I mean, we didn't know the exact mechanisms that they used, but we knew that the California energy crisis was completely contrived. There was never any point in the entire so-called shortage situation out there where Californians were consuming more electricity than there was in-state capacity to produce electricity. What was happening was that these guys were shutting down the plants for so-called maintenance. They were shipping power out of state and then shipping it back in-state at 10 times the price. They were playing all sorts of games. We knew they were doing it. We didn't have the smoking guns. Some of the stuff that they came up with that we found is stuff we couldn't have even dreamed up, like these dummy partnerships that they have. I mean, you really got to be out there to come up with this kind of stuff. But every conspiracy theory that we had about Enron and the manipulation of the California energy market, which has been used to justify the Bush energy plan was fake, false, fraudulent, illegal.
@@ -2167,7 +2167,7 @@ No, that is not somehow. There is natural radioactivity that's coming from the u
 And from the ground-
 
 [02:07:37] Caller 1 (Brian):  
-You have radio- radioactive emitters like uranium and plutonium.
+You have radioactive emitters like uranium and plutonium.
 
 [02:07:40] Harvey Wasserman:  
 That's right. But we have added tremendously to the amount of radiation in the atmosphere.

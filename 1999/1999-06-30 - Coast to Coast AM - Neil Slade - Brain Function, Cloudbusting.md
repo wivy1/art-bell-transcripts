@@ -565,7 +565,7 @@ So let's be sure-
 So we don't want to stimulate that part, and we know from at the brain lab when people did that deliberately, They got really, really weird.
 
 [00:39:02] Art Bell:  
-Can we- can we call this the American tickler?
+Can we call this the American tickler?
 
 [00:39:05] Neil Slade:  
 The American tickler, yeah, I like that. So you pretend you have a feather and you're tickling the front part.
@@ -592,7 +592,7 @@ And you want to pick out a cumulus cloud. It doesn't work when there's a lot of 
 But if it is a quiet, serene day-
 
 [00:40:31] Neil Slade:  
-When there's- when there's very little or no wind, is the best. No wind is- the cumulus clouds react to this type of experiment and thought process. If you try high cirrus clouds or thunderheads, it's difficult, if not impossible. But pick out a cumulus, like a white cotton candy, cotton ball type of cloud. So we know that people don't know what a cumulus cloud is. The cotton ball type of cloud.
+When there's very little or no wind, is the best. No wind is- the cumulus clouds react to this type of experiment and thought process. If you try high cirrus clouds or thunderheads, it's difficult, if not impossible. But pick out a cumulus, like a white cotton candy, cotton ball type of cloud. So we know that people don't know what a cumulus cloud is. The cotton ball type of cloud.
 
 [00:40:58] Art Bell:  
 Sure, sure, sure.

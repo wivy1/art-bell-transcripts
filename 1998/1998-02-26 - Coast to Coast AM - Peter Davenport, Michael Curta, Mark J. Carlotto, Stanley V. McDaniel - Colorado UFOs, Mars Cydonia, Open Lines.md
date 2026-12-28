@@ -2759,7 +2759,7 @@ All right, well, we'll do it.
 Okay, great.
 
 [03:02:13] Art Bell:  
-I'll see you later. We'll do it. Yeah, the Old Navy store thing-that was that was really something. I just I couldn't believe that. At least 50% of those who went into the store, even with their twirling mechanisms, got a reaction from the employees that indicated that Richard might be right. Really interesting. East of the Rockies, you're on the air.
+I'll see you later. We'll do it. Yeah, the Old Navy store thing-that was really something. I just I couldn't believe that. At least 50% of those who went into the store, even with their twirling mechanisms, got a reaction from the employees that indicated that Richard might be right. Really interesting. East of the Rockies, you're on the air.
 
 [03:02:41] Caller 20 (Marlene):  
 Yes, hello. Hello, Marlene calling from Milwaukee, Wisconsin.
@@ -2798,7 +2798,7 @@ No
 been affected by this?
 
 [03:03:51] Caller 20 (Marlene):  
-It's not that you can't see through it. It-it would be you know like there would be the color black, but then there would be a black velvet color. It's just a different density. I can't describe it any other way than that. But I can sense it before I notice it.
+It's not that you can't see through it. It would be you know like there would be the color black, but then there would be a black velvet color. It's just a different density. I can't describe it any other way than that. But I can sense it before I notice it.
 
 [03:04:07] Art Bell:  
 Is it—are, are you frightened of it?

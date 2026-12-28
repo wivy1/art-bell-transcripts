@@ -300,7 +300,7 @@ Well, I don't. I'm not saying that there is one all-encompassing or or
 Even many.
 
 [00:30:05] Jordan Maxwell:  
-Well, even many, but I do. If you will recall, Freemasonry, the the Grand Lodge Freemasonry, that which we call the Scottish Rite Freemasonry, has a symbol on their lodges, Ordo ab Chao, Order Out of Chaos, and the idea is that with the influence of powerful forces behind the scenes, you can bring order out of the chaos that we see.
+Well, even many, but I do. If you will recall, Freemasonry, the Grand Lodge Freemasonry, that which we call the Scottish Rite Freemasonry, has a symbol on their lodges, Ordo ab Chao, Order Out of Chaos, and the idea is that with the influence of powerful forces behind the scenes, you can bring order out of the chaos that we see.
 
 We know, for instance, that much of the is that we have in the streets and the crime that we have in this country is organized. It is - we even have a term, organized crime.
 

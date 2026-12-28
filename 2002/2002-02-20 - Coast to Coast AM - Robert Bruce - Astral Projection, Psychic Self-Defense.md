@@ -458,7 +458,7 @@ Yes.
 Okay, and most people don't realize how dangerous the people that in there are. The why.
 
 [00:38:30] Art Bell:  
-What is your- what is your point?
+What is your point?
 
 [00:38:32] Caller 8:  
 The point is the lower the intelligence of the individual.

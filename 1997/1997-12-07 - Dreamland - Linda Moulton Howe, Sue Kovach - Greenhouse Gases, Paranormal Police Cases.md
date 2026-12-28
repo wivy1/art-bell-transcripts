@@ -1259,7 +1259,7 @@ I'm in South Florida near Palm Beach.
 Near Palm Beach. All right. Did you expect, Sue, out of curiosity, that I would get this kind of a response?
 
 [01:31:18] Sue Kovach:  
-You know, I thought about maybe you might do something like that, and half of me said, "Oh yeah, there's a lot of there's a lot of guys out there wanting to get something off their chest." But then I wasn't sure. I'm not surprised. I'm not surprised.
+You know, I thought about maybe you might do something like that, and half of me said, "Oh yeah, there's a lot of guys out there wanting to get something off their chest." But then I wasn't sure. I'm not surprised. I'm not surprised.
 
 [01:31:34] Art Bell:  
 I guess I'm not either, except pleasantly. And I'm what I'm shocked at is that I didn't think of doing this years ago. All right, sir, you're back on the air again with us, and let's roll through this again. You're talking about a base where?

@@ -562,7 +562,7 @@ It is.
 It is.
 
 [00:45:09] Art Bell:  
-Because I care about because I care about the environment. That's disgusting, huh?
+Because I care about the environment. That's disgusting, huh?
 
 [00:45:13] Caller 10:  
 The Republicans have a Contract, Contract on America that you support, and they call for dismantling these environmental laws. See, see, you say, "Well, I'm an environment."
@@ -1707,7 +1707,7 @@ And I'm hearing a lot of static here. Are you getting it?
 No.
 
 [02:08:13] Caller 22 (Joe):  
-Okay, great. No. I think that I think that you're probably not a bad Christian. I think that you're probably just an intelligent man who knows enough to know that you don't have all of the answers, and you keep an open mind about whatever information there might be.
+Okay, great. No. I think that you're probably not a bad Christian. I think that you're probably just an intelligent man who knows enough to know that you don't have all of the answers, and you keep an open mind about whatever information there might be.
 
 [02:08:30] Art Bell:  
 Well, I hope that's true. Either that, or I'm somewhere between a bad Christian and the Antichrist.

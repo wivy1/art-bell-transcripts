@@ -385,7 +385,7 @@ And what did it say?
 Well, they didn't say what John F. Kennedy said to the airport. But it's funny that the Boston TV station now denies that they ever even made the report.
 
 [00:35:43] Art Bell:  
-Come on, don't make me beg here. What was the essence of the tape? What did what did you hear?
+Come on, don't make me beg here. What was the essence of the tape? What did you hear?
 
 [00:35:50] Caller 3 (Vince):  
 Well, they were going. The TV reporters at this Boston TV station were going on about this radio contact.
@@ -1799,7 +1799,7 @@ No, land, land. I I saw it land.
 All right. You actually saw it touch the ground.
 
 [02:11:27] Ellen Crystall:  
-Well, I saw it. Well, I say go down because well, I say go down because I saw it sink into the trees.
+Well, I saw it. Well, I say go down because I saw it sink into the trees.
 
 [02:11:35] Art Bell:  
 Gotcha.

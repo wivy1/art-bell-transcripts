@@ -17,7 +17,7 @@ What has several civilians in Alaska worry about, though, especially those resid
 Okay, here comes a report, folks.
 
 [00:02:50] Clare Zickuhr (recording):  
-But in a congressional budget request, the Senate subcommittee report noted that they wanted to increase the the money that they'd fund for HAARP in '96, and the reason was so that they could allow earth-penetrating tomography over most of the northern hemisphere. In effect, turning it into a powerful X-ray machine capable of scanning regions, looking for hidden tunnels and stuff like that.
+But in a congressional budget request, the Senate subcommittee report noted that they wanted to increase the money that they'd fund for HAARP in '96, and the reason was so that they could allow earth-penetrating tomography over most of the northern hemisphere. In effect, turning it into a powerful X-ray machine capable of scanning regions, looking for hidden tunnels and stuff like that.
 
 [00:03:21] Linda Moulton Howe (recording):  
 Over all of the North American hemisphere.
@@ -41,7 +41,7 @@ That's all I mean. That's the only way I relate to that word, right?
 And what
 
 [00:03:51] Clare Zickuhr (recording):  
-Would happen for you and I, lay people, you know, X-raying would be the the thing we would relate to that's similar. Although I'm sure this isn't radiation rays like a gamma ray.
+Would happen for you and I, lay people, you know, X-raying would be the thing we would relate to that's similar. Although I'm sure this isn't radiation rays like a gamma ray.
 
 [00:04:02] Linda Moulton Howe (recording):  
 Well, has any of the congressional discussion on this project, HAARP, discussed the impact of these strong electromagnetic focused beams bounced back or whatever on biological systems?
@@ -89,7 +89,7 @@ Yeah.
 And was this transmitter in your Alaska area built in one year between last spring and
 
 [00:06:45] Clare Zickuhr (recording):  
-Yes, the the antenna field. They started leveling that a year ago. You know, laying in gravel pad, flattening it, and all that sort of thing. The antenna substructures. I drove by them in August and took a sneak drive in there and looked at it. And when I was up that direction on vacation, and I have since seen air photos in a local news magazine from that area of more or less completed antenna field where they've got the actual crossed dipoles out there now.
+Yes, the antenna field. They started leveling that a year ago. You know, laying in gravel pad, flattening it, and all that sort of thing. The antenna substructures. I drove by them in August and took a sneak drive in there and looked at it. And when I was up that direction on vacation, and I have since seen air photos in a local news magazine from that area of more or less completed antenna field where they've got the actual crossed dipoles out there now.
 
 [00:07:25] Linda Moulton Howe (recording):  
 Now, how could they build all of this unless they were on some kind of land to begin with, without.

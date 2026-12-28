@@ -577,7 +577,7 @@ It did not happen.
 Well, World War Three didn't happen, and then-well,
 
 [00:53:00] Art Bell:  
-Yeah, yeah. But I-I mean, you predicted that for when?
+Yeah, yeah. But I mean, you predicted that for when?
 
 [00:53:05] Ed Dames:  
 No, it wasn't prediction. It was actually a remote as a spy. My job was to find out how they would hit us and first right, and that wasn't before my remote viewing days, so it started before remote viewing. I'm used to this, Art.

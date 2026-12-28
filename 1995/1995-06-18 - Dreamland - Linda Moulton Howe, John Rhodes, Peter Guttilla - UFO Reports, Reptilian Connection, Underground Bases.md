@@ -247,7 +247,7 @@ Yes, I have.
 And it supposedly got a dual purpose, and one is to heat up the ionosphere to see what will happen. I'm not sure about that one, and the other purpose supposedly is to try and map underground tunnels and caves, and I thought, underground tunnels and caves? Now, why are we wanting to look underground? What do we think is underground that we don't know about?
 
 [00:24:56] John Rhodes:  
-Apparently, there seems to be more underground that's worth looking at than above our heads in space with the NASA program. I've read about HAARP, and I've also looked into the shuttle- the shuttle bay experiments in which they were using ground-probing radar. They said to help study the Rwandan ape because of the war in Rwanda.
+Apparently, there seems to be more underground that's worth looking at than above our heads in space with the NASA program. I've read about HAARP, and I've also looked into the shuttle bay experiments in which they were using ground-probing radar. They said to help study the Rwandan ape because of the war in Rwanda.
 
 [00:25:17] Art Bell:  
 Right.
@@ -261,10 +261,10 @@ And that's right.
 [00:25:40] John Rhodes:  
 He's done a lot of studies on this and brought a lot of information forward to the public, declaring that the United States and other countries by now have very easily been able to penetrate the Earth with these thermonuclear boring machines that literally vitrify the rock, and what's left over is about 25% of mass. And since it's molten lava, they compress it towards the tunnel walls, and it permeates through the tunnel walls, creating a self-lined tunnel.
 
-This is- this is great when you look back at a lot of the old stories of people in caves and caverns. Even when you're talking about books like Etidorhpa and other stories like Smoky God, in which people talk about the hollow Earth, these stories were coming out long before we were even aware of the technology about glass-lined tunnels. And that's exactly what the technology is available today is to leave glass-lined tunnels behind. And these people reporting them way back in the last century.
+This is great when you look back at a lot of the old stories of people in caves and caverns. Even when you're talking about books like Etidorhpa and other stories like Smoky God, in which people talk about the hollow Earth, these stories were coming out long before we were even aware of the technology about glass-lined tunnels. And that's exactly what the technology is available today is to leave glass-lined tunnels behind. And these people reporting them way back in the last century.
 
 [00:26:36] Art Bell:  
-But these are- these are tunnels, John, that we would have created. So we would therefore, for the most part, know they are there, certainly at high government levels. The implication of HAARP is that we're looking for stuff that we don't know is there.
+But these are tunnels, John, that we would have created. So we would therefore, for the most part, know they are there, certainly at high government levels. The implication of HAARP is that we're looking for stuff that we don't know is there.
 
 [00:26:51] John Rhodes:  
 Right. Well, if it's very simple in terms, I mean, an engineering term, due to this technology to be able to burrow underground, then that leaves us a whole new issue. Not only would NORAD have to worry about missiles coming from overhead, from the north, and also be able to look out for any kind of missile attack from above. Now we've got a whole new issue about how do we prevent other countries or other species from burrowing under the ground into our continent, into the North American country, and coming near sensitive facilities or near sensitive government buildings.

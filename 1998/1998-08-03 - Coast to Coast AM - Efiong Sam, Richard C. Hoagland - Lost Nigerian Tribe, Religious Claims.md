@@ -2360,7 +2360,7 @@ You don't think it's going to happen?
 Not Clinton being our last president, no.
 
 [02:41:26] Art Bell:  
-No, do you think do you think Al Gore might be our last president?
+No, do you think Al Gore might be our last president?
 
 [02:41:29] Caller 19 (Bill):  
 No, I do not believe Al Gore is going to be our last president. I don't believe that we're going to be in the dark ages in the next 2,000 years.

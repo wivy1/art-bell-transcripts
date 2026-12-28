@@ -366,7 +366,7 @@ Occasionally, what will happen is that I'll if it's something very, very importa
 Sure.
 
 [00:32:56] Gordon-Michael Scallion:  
-You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the vision. Wait for it to occur three times and hope I have enough information.
+You know, sometimes I'll actually hear a voice, an inner voice in my head that will, in fact, on the April 22, '92 L.A. quake and the June 28, a voice told me a range of a week. It gave me a week range, and the same thing on Hurricane Andrew. So I had some kind of an inner voice said it's going to occur between this date and this date. That doesn't happen very often. It seems to happen, maybe one in a hundred times. Otherwise, I just have to really pay attention, write every detail I down I can about the vision. Wait for it to occur three times and hope I have enough information.
 
 [00:33:38] Art Bell:  
 All right, now comes one of those predictions that I warned everybody about. This is a shocker, and with the Richter scale reading of the earthquake in Japan in mind, tell us what you're predicting for the Palm Springs area.
@@ -422,7 +422,7 @@ Gordon, what's the range of damage? Can you tell us about that at all? The exten
 [00:38:43] Gordon-Michael Scallion:  
 I'm not sure that I even understand what I see. I can only describe what the what the what the vision that's indelibly marked in my brain because this particular quake of the prophecy in 1989 that was given to me was that there would be three quakes in California before even larger things happen. The first one, they said it would be, you know, about a six, and it would occur, you know, in the LA area, and I defined where it was, the magnitude and the epicenter. Then it said it would it would follow by a quake that would be larger in the seven range, and that would occur a few months later. And then the third one would be larger, which would be in the eight range, 8.3 range. Now that has not occurred yet. The first two quakes have occurred.
 
-So the the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
+So the one that I've been watching, or this this Palm Springs area quake, rips all the way to Bakersfield, so it goes from Palm Springs to Bakersfield. If you get your map out and draw a line between those two, you'll have a pretty good idea of the terror that I'm seeing. What I saw was that it was clearly Los Angeles, and I've been there a couple of times, and so I'm familiar with the city. And the thing that disturbed me was that when I saw the vision, all I could see was this glitter everywhere, and I thought it was water at first. I thought water had come in.
 
 [00:40:07] Art Bell:  
 Glitter.
@@ -764,7 +764,7 @@ Yeah, I think they give people 10 free hours, don't they?
 [01:16:38] Michael Lindemann:  
 Well, to start up, indeed you can look at you can join America Online for free for a month with 10 free hours to have a look around. And then if you want to go further with ISCNI, as Linda mentioned, she is one of a number of well-known researchers offering courses, classes, special private study groups for people who become our members. And all of that information, I don't want to take you know the hour talking about this. I greatly appreciate your willingness to let me say this on the air.
 
-But if anyone would like more information, there are two easy ways to reach us. If you are already online on the internet or on America Online, you can contact us at ISCNI. This is our this is our our internet address ISCNI at AOL dot com. If you are on America Online already, simply punch in ISC and ISCNI. That is our email address. If you're on the internet, ISCNI at AOL dot com.
+But if anyone would like more information, there are two easy ways to reach us. If you are already online on the internet or on America Online, you can contact us at ISCNI. This is our internet address ISCNI at AOL dot com. If you are on America Online already, simply punch in ISC and ISCNI. That is our email address. If you're on the internet, ISCNI at AOL dot com.
 
 And I would recommend when you send us email, say you heard about it on the Art Bell Show. We'd like to know that.
 

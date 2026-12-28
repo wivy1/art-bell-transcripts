@@ -114,7 +114,7 @@ Well, you had one the day before your quake.
 That's, that's true.
 
 [00:13:32] Jim Berkland:  
-Yes, about about a about a four magnitude, three point eight, I think. Same, practically same epicenter. Very shallow epicenter, foci too, or hypocenter.
+Yes, about a four magnitude, three point eight, I think. Same, practically same epicenter. Very shallow epicenter, foci too, or hypocenter.
 
 [00:13:42] Art Bell:  
 But no, but no, nobody said, "Oh my God, it's a foreshock! Look out!

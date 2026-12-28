@@ -134,7 +134,7 @@ No, it wasn't there yet.
 No.
 
 [00:15:33] Dannion Brinkley:  
-I only heard the I only heard the raindrops. When I heard the raindrops, I heard thunder way off in the distance, and I told Tommy, I said, Tommy, let's get off this phone. I'm not gonna, you know, your mother always told you don't talk on the phone when it's thundering and lightning.
+I only heard the raindrops. When I heard the raindrops, I heard thunder way off in the distance, and I told Tommy, I said, Tommy, let's get off this phone. I'm not gonna, you know, your mother always told you don't talk on the phone when it's thundering and lightning.
 
 [00:15:47] Art Bell:  
 That's right.

@@ -689,7 +689,7 @@ You know, Tesla was doing some interesting things. In fact, this whole basic tec
 All right, west of the Rockies, you're on the air with Dr. Nick Begich. Hi,
 
 [01:53:46] Caller 4:  
-Hi, Art. This is a this is a time programmer from Portland.
+Hi, Art. This is a time programmer from Portland.
 
 [01:53:49] Art Bell:  
 Yes, sir.

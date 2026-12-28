@@ -969,7 +969,7 @@ Oh God, no! I look forward to it.
 Oh, you know.
 
 [01:12:53] James Van Praagh:  
-Oh yeah, get out of this world, please. Yes, I look forward to it. I feel like I'll be going back home. That-that'll be home. I never felt like I belonged here. I just-it just-it definitely feels like I enjoy life, definitely. But it does feel like there's work here. I definitely feel like I'm in school and so forth.
+Oh yeah, get out of this world, please. Yes, I look forward to it. I feel like I'll be going back home. That'll be home. I never felt like I belonged here. I just-it just-it definitely feels like I enjoy life, definitely. But it does feel like there's work here. I definitely feel like I'm in school and so forth.
 
 [01:13:12] Art Bell:  
 So you understand that you are to remain here until.

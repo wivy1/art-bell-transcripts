@@ -529,7 +529,7 @@ What's that?
 I have now. This obviously has got to be a joke, of course. But it says here, dateline Redmond, Washington. World leaders reacted with stunned silence as Microsoft Corporation conducted an underground nuclear test at a secret facility in eastern Washington state. The device exploded at 9:22 a.m. Pacific time today. Was timed to coincide with talks between Microsoft and the U.S. Department of Justice over possible antitrust action. Then it supposedly quotes Mr. Gates here as saying, "Microsoft is going to defend its right to market its product by all necessary means."
 
 [00:32:58] Caller 7:  
-Well, he definitely has a lot of power, and the thing-the thing I-the thing that I think, though, is that I don't believe the Antichrist will know who he is. I believe he'll be more like a pawn.
+Well, he definitely has a lot of power, and the thing that I think, though, is that I don't believe the Antichrist will know who he is. I believe he'll be more like a pawn.
 
 [00:33:08] Art Bell:  
 But he might know. He might. He might sort of have, you know, the way you have a sense about things. See, that's why I think. When I open, what do you think will happen if I open the Antichrist line?
@@ -4267,7 +4267,7 @@ I came across something tonight when your show was on about the Antichrist, and 
 Well, I tell you, maybe not.
 
 [02:50:07] Caller 46:  
-Well, I was- I was sitting at a distance from my computer, listening to the different callers, and after the first caller,
+Well, I was sitting at a distance from my computer, listening to the different callers, and after the first caller,
 
 [02:50:14] Art Bell:  
 Yes,

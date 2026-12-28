@@ -2224,7 +2224,7 @@ Really?
 Yeah, that's what he said. Electronic trading, I guess, in markets and that kind of stuff.
 
 [03:18:07] Art Bell:  
-Yeah, but do you do you realize? I mean, that's not a ho hum thing.
+Yeah, but do you realize? I mean, that's not a ho hum thing.
 
 [03:18:10] Caller 18:  
 No, that's

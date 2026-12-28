@@ -610,7 +610,7 @@ Hello, Art. Hello, Chief.
 Hello.
 
 [01:05:28] Caller 2 (Kathy):  
-I live in the- I live in the Northeast. That's close to New York. We call it the tri-state area. We're not used to the weather that we've been having lately, and I'll explain. We've had some tremendous tornadoes. That is that's not like our weather. But back in 1985, I started to dream about the black clouds, and then I started to dream about the tornadoes.
+I live in the Northeast. That's close to New York. We call it the tri-state area. We're not used to the weather that we've been having lately, and I'll explain. We've had some tremendous tornadoes. That is that's not like our weather. But back in 1985, I started to dream about the black clouds, and then I started to dream about the tornadoes.
 
 [01:05:52] Arvol Looking Horse:  
 Uh-huh.

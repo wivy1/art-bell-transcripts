@@ -1853,7 +1853,7 @@ Very interesting. Very interesting.
 And when you talked about what you talked about with a mother and an infant, it suddenly flashed on me, and I recalled that one woman giving her life for her child.
 
 [02:07:08] Edward A. Dames:  
-Well, anyway, if it's not done at that window of opportunity, it will- There'll be another hot zone somewhere else, and if in the end, this is what has to occur for some- for a new level of- for a new level of contact and interaction with these people, and don't let Hollywood throw you a curve, because Hollywood has a way of, you know, the entertainment business of really embellishing.
+Well, anyway, if it's not done at that window of opportunity, it will- There'll be another hot zone somewhere else, and if in the end, this is what has to occur for some- for a new level of contact and interaction with these people, and don't let Hollywood throw you a curve, because Hollywood has a way of, you know, the entertainment business of really embellishing.
 
 [02:07:36] Art Bell:  
 Oh, I know.

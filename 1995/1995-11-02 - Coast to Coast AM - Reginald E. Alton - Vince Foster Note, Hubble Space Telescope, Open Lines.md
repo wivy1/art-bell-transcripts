@@ -771,7 +771,7 @@ Hey, I was wondering if I could get political on you for just a second.
 Sure.
 
 [00:57:38] Caller 9:  
-Hey, I was wondering. Well, I'm a... I'm a recent college graduate, and when I was in school, I found it very difficult to find time to stay caught up on political issues.
+Hey, I was wondering. Well, I'm a recent college graduate, and when I was in school, I found it very difficult to find time to stay caught up on political issues.
 
 [00:57:48] Art Bell:  
 Right.
@@ -2895,7 +2895,7 @@ I was just calling because it's interesting. You're talking about having a hard 
 Well, what do you have?
 
 [03:04:43] Caller 32:  
-Well, I've got. I don't know if you've seen it. There's a... There's a couple videos out that were made by Linda Thompson, on Waco.
+Well, I've got. I don't know if you've seen it. There's a couple videos out that were made by Linda Thompson, on Waco.
 
 [03:04:52] Art Bell:  
 You mean the same Linda Thompson that called for people to go marching on Washington and? Yeah, you know what's funny. And wait a minute. And have, have people's trials and hang congressmen from the street if they don't meet her demands?

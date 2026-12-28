@@ -1870,7 +1870,7 @@ The mouth or what would be the mouth on the face on Mars?
 Mm-hmm.
 
 [01:45:53] Art Bell:  
-They now have moving video of it chewing something. I'm just kidding you. We we yeah we had a couple we had a couple of fellas from NASA on, and I'm hoping that these gentlemen from NASA will agree to come back and. I don't want to use the word face off because that is not what I want it to be. I want it to be a good scientific discussion with the likes of Tom Van Flandern and perhaps Richard Hoagland, and who knows, maybe we could heal some wounds and get some real information without having a dogfight, and I think we could do that, so I'm hoping to hear from NASA.
+They now have moving video of it chewing something. I'm just kidding you. We we yeah we had a couple of fellas from NASA on, and I'm hoping that these gentlemen from NASA will agree to come back and. I don't want to use the word face off because that is not what I want it to be. I want it to be a good scientific discussion with the likes of Tom Van Flandern and perhaps Richard Hoagland, and who knows, maybe we could heal some wounds and get some real information without having a dogfight, and I think we could do that, so I'm hoping to hear from NASA.
 
 [01:46:33] Unknown Speaker 1 (recording):  
 First-time callers, call area 702-727-1222.

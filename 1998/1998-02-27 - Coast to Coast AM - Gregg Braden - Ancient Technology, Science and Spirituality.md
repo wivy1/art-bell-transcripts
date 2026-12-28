@@ -1390,7 +1390,7 @@ All right, it-
 I believe that's where we're all moving right now.
 
 [01:42:35] Art Bell:  
-A- a fax: "Art, your- your guest suggests that our DNA can possibly reconfigure itself."
+A fax: "Art, your guest suggests that our DNA can possibly reconfigure itself."
 
 [01:42:40] Gregg Braden:  
 Ah, precisely.

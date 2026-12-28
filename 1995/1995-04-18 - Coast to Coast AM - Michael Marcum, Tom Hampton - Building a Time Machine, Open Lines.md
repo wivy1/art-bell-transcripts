@@ -4342,7 +4342,7 @@ But my theory on the black helicopters is is that they help out the local police
 Well, I mean, you know, traditionally, local police and wousy federal agencies like BATF don't get along real well.
 
 [03:09:16] Caller 39 (Nan):  
-I don't think so, but I know that the the local police told me that the the NOPD told me that they didn't have any record of any federal activity, and I gave a call to-
+I don't think so, but I know that the local police told me that the NOPD told me that they didn't have any record of any federal activity, and I gave a call to-
 
 [03:09:27] Art Bell:  
 Of course, they don't.

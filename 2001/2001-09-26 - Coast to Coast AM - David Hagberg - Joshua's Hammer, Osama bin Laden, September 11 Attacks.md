@@ -1283,7 +1283,7 @@ That's because they don't checks and paper money is worthless. I mean, you know,
 But David, that's something you can understand. Americans can understand that they still want money. They want to sell their oil. That's good. That's probably not somebody who's going to use an atomic weapon. What scares the hell out of us about Osama is he's already shown us. He just wants us dead, and that's hard to deal with.
 
 [02:03:08] David Hagberg:  
-He wants us out of the Middle East. Period. If we get out of the Middle East, and he says he will end the he will end the jihad, I don't know if I believe that. But that's-
+He wants us out of the Middle East. Period. If we get out of the Middle East, and he says he will end the jihad, I don't know if I believe that. But that's-
 
 [02:03:18] Art Bell:  
 Well, I believe that almost every president for a long, long time now has said the United States would go to war to protect the oil flow from the Middle East, and I'm sure that is still true today.

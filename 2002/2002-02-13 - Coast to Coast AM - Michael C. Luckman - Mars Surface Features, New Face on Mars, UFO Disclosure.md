@@ -356,7 +356,7 @@ Have you taken it?
 No, I don't have any available yet. I just have.
 
 [00:31:40] Art Bell:  
-Are you going- are you going to take it if you get it?
+Are you going to take it if you get it?
 
 [00:31:44] Caller 5 (Dan):  
 I would test it.

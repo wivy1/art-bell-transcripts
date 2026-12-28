@@ -968,7 +968,7 @@ Right.
 And by the way, it would have about 10 times the inte- about 8 times the interior volume of the Freedom Space or the Alpha or the International Space Station that NASA is trying to build now.
 
 [01:50:18] Art Bell:  
-And- and as everybody listens to the figures here, remember the International Space Station is now said to cost about $80 billion. $80 billion, and we're talking about fractions. I mean fractions of that amount of money to get 300 people up there at a time,
+And as everybody listens to the figures here, remember the International Space Station is now said to cost about $80 billion. $80 billion, and we're talking about fractions. I mean fractions of that amount of money to get 300 people up there at a time,
 
 [01:50:35] Gene Meyers:  
 And it's private money. It's you know I think the taxpayers should support NASA as far as the deep space probes that they're doing and developing initial vehicles like the space shuttles, but then private industry should step in and take it over and run with it, and that's what's been lacking. There's no space line company the way there are airline companies. You know the aerospace companies build the airlines for Delta, and Delta is the one that figures out what the passengers want or the cargo people want, and you know takes the craft from the airline from the aerospace companies and markets it to the public. There's nothing like that in the space industry, right?

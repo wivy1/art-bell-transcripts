@@ -1681,7 +1681,7 @@ The answer is, and this is the first time I've discussed this anywhere. Apollo 1
 Yes.
 
 [01:47:25] Richard C. Hoagland:  
-In a in a in a in a basically a gas sphere, a titanium sphere of oxygen. When you open a sphere of liquid in a vacuum, the liquid will boil off. Right.
+In a basically a gas sphere, a titanium sphere of oxygen. When you open a sphere of liquid in a vacuum, the liquid will boil off. Right.
 
 [01:47:36] Art Bell:  
 Sure.

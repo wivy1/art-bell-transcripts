@@ -731,7 +731,7 @@ And at the night sometimes on my back, he takes them and he presses into my fles
 Are there physical marks left?
 
 [01:21:52] Caller 5:  
-I've had them on my arms sometimes, but on the back, I can't see my back, and I don't-I don't ask anybody to look at my back. But I feel I'm protected because what I feel is that they've been blunted, blunted. So I just feel a pressure, an irritating pressure of him trying really hard to hurt me and to work at it. But I feel-I feel I'm protected, and-and they don't go in.
+I've had them on my arms sometimes, but on the back, I can't see my back, and I don't-I don't ask anybody to look at my back. But I feel I'm protected because what I feel is that they've been blunted, blunted. So I just feel a pressure, an irritating pressure of him trying really hard to hurt me and to work at it. But I feel-I feel I'm protected, and they don't go in.
 
 [01:22:18] Art Bell:  
 Well, that's-
@@ -1787,7 +1787,7 @@ Yeah.
 Woke up in your hand?
 
 [02:27:05] Caller 19 (Sandy):  
-And so then I, I, I came to. My, my dog was whimpering and sniffing at me.
+And so then I came to. My dog was whimpering and sniffing at me.
 
 [02:27:14] Art Bell:  
 Well, hey, I'm with you. I'd faint too. I'd faint dead out.

@@ -179,7 +179,7 @@ Whoever can afford to fly an Apache attack helicopter.
 Well, let's see who would that be. Hey, listen, I want to ask you something. How does a CNN Science Features news producer get from CNN totally mainstream, albeit interesting science news to what you're talking about right now?
 
 [00:13:04] Marshall Masters:  
-Well, I got the DSL connection back in '99 and was just giving it a test spin, and decided to go for sites that would be colorful and not well designed. And so I was looking for prophecy sites. Came across the Millennium Group, and they were talking about Comet Lee at the time. And this was, as you recall, the the King of Terror.
+Well, I got the DSL connection back in '99 and was just giving it a test spin, and decided to go for sites that would be colorful and not well designed. And so I was looking for prophecy sites. Came across the Millennium Group, and they were talking about Comet Lee at the time. And this was, as you recall, the King of Terror.
 
 [00:13:28] Art Bell:  
 Sure.
@@ -392,7 +392,7 @@ Well,
 They're not going to lay down messages messages saying you die soon or something like that, right? They're not going to tip their hand. They're going to come at us easily and try to get followers and believers.
 
 [00:35:50] Marshall Masters:  
-Well, they're going to say that, but you know, when I looked at the the message and the Crabwood 2002 message and the word "believe," keep in mind, you go to church on Sunday, and how many times do you hear from the pulpit?
+Well, they're going to say that, but you know, when I looked at the message and the Crabwood 2002 message and the word "believe," keep in mind, you go to church on Sunday, and how many times do you hear from the pulpit?
 
 [00:36:03] Art Bell:  
 Lots of times.

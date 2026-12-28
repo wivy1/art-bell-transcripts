@@ -321,7 +321,7 @@ Right.
 Which he wants 50 million. The appraisal of the land is eight, and his costs are something more, and-
 
 [00:37:56] Art Bell:  
-Excuse me, was that fif- was that fifteen or fifty?
+Excuse me, was that fifteen or fifty?
 
 [00:37:57] Richard C. Hoagland:  
 Fifty. Five-zero.

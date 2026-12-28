@@ -871,7 +871,7 @@ Grant, it fits the entire thing in only 15 verses. There's 115. If we you know i
 Well,
 
 [01:44:01] Michael Heiser:  
-Let me. And there's just a vast there's just a vast amount of letter differences.
+Let me. And there's just a vast amount of letter differences.
 
 [01:44:05] Grant Jeffrey:  
 Why huge? Why would the Bible code phenomena be present? And basically, no one argues that these ELSs are not there. It's just whether they're statistically and purposely placed there statistically significant. Why would they be there and not in the Dead Sea Scroll variant?

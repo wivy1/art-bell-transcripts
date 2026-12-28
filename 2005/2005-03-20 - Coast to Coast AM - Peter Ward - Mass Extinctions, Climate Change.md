@@ -1835,7 +1835,7 @@ You know these big ones where we had that few days scare.
 Yep.
 
 [02:06:20] Art Bell:  
-Let's say it hadn't worked out the way it did, and the scientists dismissed it and said, "Oh no, it's going to miss." Well, suppose that object they were talking about instead actually was on a course for Earth and did hit Earth. What what would have happened? What was it? I remember it was a mile and something in size, right?
+Let's say it hadn't worked out the way it did, and the scientists dismissed it and said, "Oh no, it's going to miss." Well, suppose that object they were talking about instead actually was on a course for Earth and did hit Earth. What would have happened? What was it? I remember it was a mile and something in size, right?
 
 [02:06:39] Peter Ward:  
 Yep. Well, we probably would have lost about, oh, 5 to 10% of all species on the planet. We have pretty good models for size of asteroid versus the effects on it. So it wouldn't be anything like a dinosaur killer, too small for that. But certainly it would be big enough to, I would say, disrupt agriculture and probably probably take out human civilization. Be my guess.

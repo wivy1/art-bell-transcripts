@@ -1763,7 +1763,7 @@ Oh yeah.
 You know the two buildings collapse in New York, the Pentagon, and if something else of that magnitude or even worse, some sort of attack of mass destructive level were to occur here in the U.S., very quickly, even security could bring that.
 
 [03:22:15] Hal Lindsey:  
-All right, let me give you a scenario. You know how we are. I travel a lot, so you know how we-they try to-they try to screen people and they try to put them as you try to get on an airplane. Suppose everybody had a chip that told you everything about them.
+All right, let me give you a scenario. You know how we are. I travel a lot, so you know how we-they try to screen people and they try to put them as you try to get on an airplane. Suppose everybody had a chip that told you everything about them.
 
 [03:22:32] Art Bell:  
 Then they just line them up, read the chip.

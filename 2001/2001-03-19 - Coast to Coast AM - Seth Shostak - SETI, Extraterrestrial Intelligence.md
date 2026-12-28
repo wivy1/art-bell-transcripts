@@ -1243,7 +1243,7 @@ Yeah. Well, we get a lot of visitors down there. That's not something we've talk
 By the way, I'm dying to come down. So my wife and I are coming to Puerto Rico. We're going to come to Puerto Rico, and we're going. I presume we can get in and see the telescope.
 
 [01:21:30] Seth Shostak:  
-Well, anybody can go to the telescope. There's a big visitor center. But you know, I'd like to have you come down there when we're doing the experiment. I think that would be a lot of fun. You can sort of get behind the scenes tour. But you know, it's you know it's a national facility.
+Well, anybody can go to the telescope. There's a big visitor center. But you know, I'd like to have you come down there when we're doing the experiment. I think that would be a lot of fun. You can sort of get behind the scenes tour. But you know, it's a national facility.
 
 [01:21:42] Art Bell:  
 Can I crawl up to the LNA and hang off and go, "Yahoo!"

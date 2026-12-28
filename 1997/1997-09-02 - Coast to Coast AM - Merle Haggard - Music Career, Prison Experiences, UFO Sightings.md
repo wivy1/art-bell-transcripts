@@ -1043,7 +1043,7 @@ You know what I'm saying? But it like now you'd have to be talking about 60 or 7
 Really talking about a lot of money?
 
 [01:43:05] Merle Haggard:  
-On the- on the same rule, you know, scale.
+On the same rule, you know, scale.
 
 [01:43:09] Art Bell:  
 I suppose so.

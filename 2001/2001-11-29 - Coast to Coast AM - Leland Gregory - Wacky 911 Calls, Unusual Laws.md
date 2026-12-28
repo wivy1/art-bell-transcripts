@@ -353,7 +353,7 @@ If I knew the answer to this question that you're asking, now I'd probably you k
 You couldn't really say.
 
 [00:22:40] Art Bell:  
-Well, you asked me my opinion. I gave it to you. I said sure. I think they're still out there. Whether they're still using the same name or something else, I don't have a I don't have a clue. Anyway, that was your third question. I'm Art Bell. Thanks for the info on this song. For Hold On. Now you listen to this. Doesn't it seem like it ought to be called Hold On to What You Got? Listen carefully.
+Well, you asked me my opinion. I gave it to you. I said sure. I think they're still out there. Whether they're still using the same name or something else, I don't have a clue. Anyway, that was your third question. I'm Art Bell. Thanks for the info on this song. For Hold On. Now you listen to this. Doesn't it seem like it ought to be called Hold On to What You Got? Listen carefully.
 
 [00:23:12] Art Bell:  
 All right, I'm going to do a couple of other spots here because I totally blew off the last half hour's commercials. I just, you know, I get going on stuff and I forget what I'm doing. So let me do it now. Now, west of the Rockies, you are on the air. Hi.

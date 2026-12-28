@@ -547,7 +547,7 @@ But generally, they have more control over your motion than that.
 Well, this is becoming somewhat interesting. How long have you been that way?
 
 [00:32:14] Caller 5:  
-About two years. It's kind-it's kind of growing into me, sort of. It's.
+About two years. It's kind of growing into me, sort of. It's.
 
 [00:32:18] Art Bell:  
 That's the way it happens. It slowly comes on you. How about your? Are you married?
@@ -2482,7 +2482,7 @@ Roswell. Oh, of course I do. Yes.
 Yeah, that's all. That's all a bunch of hogwash. It's touch and go. It's not. The relationship was formed many years ago, and there have been aliens here. I guess aliens. People from other planets have visited this planet before, and the relationship was formed years ago. Well, this century, and it's not something where they're mingling with other citizens. It's not something where you have the Grays, so called, and they're mingling among other people or what have you. And it's a very ah, jeez, how can I say this?
 
 [01:52:13] Art Bell:  
-Let me let me tell you something. I had a line like this in a guy like you, who's much more excitable than you, not long ago, who called the show, and he was like you. He was kind of trying to get out, and he was really concerned about what was going on and trying to tell us, the guy was almost crying, screaming, and
+Let me tell you something. I had a line like this in a guy like you, who's much more excitable than you, not long ago, who called the show, and he was like you. He was kind of trying to get out, and he was really concerned about what was going on and trying to tell us, the guy was almost crying, screaming, and
 
 [01:52:34] Caller 20:  
 The forty-second phone call or what have you.
@@ -4216,7 +4216,7 @@ I see what you're saying. Yeah, I didn't think that out. Why couldn't you ask hi
 Yeah, but I don't know if that'd be absolute proof because you can get calendars going out, you know, way out. And if he was calling and faking the whole thing, then he'd be prepared and have a calendar. And I don't have a calendar, and I don't have the slightest idea whether he'd be right or wrong.
 
 [02:56:00] Caller 34:  
-Well, that's what I'm saying. I mean, you say, "Well, you know, I'm going to look into this," and then ask him if did the does the Earth shift on its axis? Ask him about that, and ask him if the Savior returned, you know, in the 2004, what like he's supposed to return? Ask him about that, and I mean, you-you really didn't come on him hard enough. You should have hopped on him a little harder. That's why I was kind of disappointed the way you know. I mean, if he was a time-that I didn't pin him down real hard. Yeah, you should have hopped on him. You said, "Look, you know, if it's the way you say that, what will be the harm of saying if the savior returned or not? What will be the harm of that?" I mean, no.
+Well, that's what I'm saying. I mean, you say, "Well, you know, I'm going to look into this," and then ask him if did the does the Earth shift on its axis? Ask him about that, and ask him if the Savior returned, you know, in the 2004, what like he's supposed to return? Ask him about that, and I mean, you really didn't come on him hard enough. You should have hopped on him a little harder. That's why I was kind of disappointed the way you know. I mean, if he was a time-that I didn't pin him down real hard. Yeah, you should have hopped on him. You said, "Look, you know, if it's the way you say that, what will be the harm of saying if the savior returned or not? What will be the harm of that?" I mean, no.
 
 [02:56:35] Art Bell:  
 Well, I don't like being rough on people. The way you say "hop," it sounds like you must be from Boston.

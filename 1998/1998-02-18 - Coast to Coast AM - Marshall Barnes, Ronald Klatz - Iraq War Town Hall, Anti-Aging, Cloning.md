@@ -239,7 +239,7 @@ All right. So we were talking about different people. Right.
 Okay. Yeah. But the CNN producer that had dealt with Rick Price and let him go back into the auditorium after the show was over, with he said, "Well, it's daytime TV, you know, and you know that's what happens." You know, but he-they were all in shock.
 
 [00:26:30] Art Bell:  
-Well, what would you imagine the reaction in Baghdad to be? What would you-what would you imagine the reaction in Washington?
+Well, what would you imagine the reaction in Baghdad to be? What would you imagine the reaction in Washington?
 
 [00:26:38] Marshall Barnes:  
 Well, I'm sure loved it. I mean, I'm sure he loved it. But see, the thing that he has to realize is this: just because there was a bunch of protest and some people were saying we shouldn't go to war and all that kind of stuff over this thing, he's got to realize is this: is that the majority of people in that auditorium pretty much want him dead. In other words, the CIA said, "Look, we're going to do a wet operation where we're going to have some guys go in there in the middle of the night and we're going to rig his vehicle so that when he you know goes for a drive the next time the axles go out and he wrecks and gets killed or something.
@@ -1331,7 +1331,7 @@ That was Dr. White from the Cleveland Clinic. He was one of the speakers at our 
 Yes, he was, and so he really did do that?
 
 [02:06:03] Ronald Klatz:  
-He really did do that. The research was really quite exciting because what it proves is is that is that head transplant is in fact possible, and his research would have continued except that there were some people who you know thought that it was wrong for on ethical grounds, and his funding got cut. This was in the 1970s, but he's planning on restarting that research overseas in the next year or so.
+He really did do that. The research was really quite exciting because what it proves is is that head transplant is in fact possible, and his research would have continued except that there were some people who you know thought that it was wrong for on ethical grounds, and his funding got cut. This was in the 1970s, but he's planning on restarting that research overseas in the next year or so.
 
 [02:06:32] Art Bell:  
 If you take that technology and where it might go, and then you look at some certain aspects of cloning technology, you're talking about practical immortality.

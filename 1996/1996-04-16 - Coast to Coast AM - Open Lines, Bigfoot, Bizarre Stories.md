@@ -1283,7 +1283,7 @@ Well, let the people know that they have civil rights.
 Right to enforce a law that will keep people from taking their civil rights.
 
 [01:17:07] Art Bell:  
-A law that will. I thought that was the bill of the bill of rights.
+A law that will. I thought that was the bill of rights.
 
 [01:17:15] Caller 16 (Paul):  
 Well, true, but this is out of the law books, *Crime and Punishment*.

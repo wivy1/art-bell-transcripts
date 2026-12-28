@@ -2600,7 +2600,7 @@ Because I and because of my involvement, like that I had with my sisters, with s
 Exactly, and
 
 [02:21:53] Caller 2 (Paunch):  
-That's how my and it was just a it was just a product procurement of a this and a this and a this and a this
+That's how my and it was just a product procurement of a this and a this and a this and a this
 
 [02:21:59] Gabriel:  
 And a this. It's the story of my life, sir.

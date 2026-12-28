@@ -1691,7 +1691,7 @@ Predicted terrorism to come to this country, and but you know I didn't think it'
 I didn't think it would have you know jeopardized the people who are behind this aren't thinking of much. I don't say a whole lot for people with that kind of vengeance in their minds. They don't belong in this world.
 
 [02:26:41] Art Bell:  
-Well, it's people for whatever reason, whether it's some vengeance against merging banks or railroad companies or some sort of political, more likely motivation behind it all. It's going to tear us to Tear us to pieces.
+Well, it's people for whatever reason, whether it's some vengeance against merging banks or railroad companies or some sort of political, more likely motivation behind it all. It's going to tear us to pieces.
 
 [02:27:04] Caller 19 (Dave):  
 Yeah, it's. I don't know. I love your show. I listen to you every night, and it's maybe maybe with people like you out there, maybe we can have some effect. Maybe you can make a make an influence or make a difference.

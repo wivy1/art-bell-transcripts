@@ -295,7 +295,7 @@ Ah, are you now? What do you know?
 Yeah, I.
 
 [00:37:51] Art Bell:  
-What do you know about what do you know about the city off the coast of Cuba?
+What do you know about the city off the coast of Cuba?
 
 [00:37:58] Caller 5 (Richard):  
 Nothing. I just came back from the Antarctic.
@@ -2524,7 +2524,7 @@ Now I don't. Okay, here's what I'm calling you about. I've got a little pig here
 She did.
 
 [02:39:45] Caller 42 (Jerry):  
-She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. Hannah the pig, Texas pig that's relocated to California. Come on, baby. Can you hear it all, baby? She's trying to- she's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
+She had some good food and she falls she's kind of a narcoleptic pig here if I can get her to- Her name's Hannah. Hannah the pig, Texas pig that's relocated to California. Come on, baby. Can you hear it all, baby? She's trying to eat the phone, actually. Okay, can- okay, well, she says- sometimes she says- she only says one thing. One time she said, I thought she said, "19.5," and we were going to call her Hoagland, but she- you know, but she- come on, baby, come on- but she says one thing, and if I can- hopefully. This is so embarrassing. I've heard everyone tonight try to get their animals to talk.
 
 [02:40:22] Art Bell:  
 And naturally your pig won't.

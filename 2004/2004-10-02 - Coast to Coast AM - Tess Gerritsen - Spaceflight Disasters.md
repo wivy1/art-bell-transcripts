@@ -1282,7 +1282,7 @@ Of course. Wouldn't a lot of these men then, given the opportunity, at virtually
 You mean? Well,
 
 [01:39:51] Art Bell:  
-I mean, do anything if if if you can be given certain proteins or I don't know shocks. There's a big movement, a medical movement in America now, this longevity movement.
+I mean, do anything if you can be given certain proteins or I don't know shocks. There's a big movement, a medical movement in America now, this longevity movement.
 
 [01:40:03] Tess Gerritsen:  
 Oh, to live forever.
@@ -1514,7 +1514,7 @@ And here's the part about the male fantasy that kind of creeps me out. I went on
 Oh man, that must have totally creeped you out.
 
 [01:54:35] Tess Gerritsen:  
-And I just thought, "Whoa, there are people out there who actually think the way my villain does." But you know, when when you think about-I'm not talking about crazy serial killers. I'm talking about sane ones. So there are a number who are perfectly sane.
+And I just thought, "Whoa, there are people out there who actually think the way my villain does." But you know, when you think about-I'm not talking about crazy serial killers. I'm talking about sane ones. So there are a number who are perfectly sane.
 
 [01:54:49] Art Bell:  
 Oh no, no, no. Maybe we better stop right there. What do you mean? There's a certain number that are. How how could it ever be sane to be a serial killer?
@@ -1682,7 +1682,7 @@ When somebody would die in the family, they would take the body.
 And so, like the cows, right?
 
 [02:04:36] Tess Gerritsen:  
-They would cook them and eat them. And so the women were catching. Probably somebody had died spontaneously of CJD. The women ate them, ate that that corpse. They got it, and they were in turn eaten. And by the time this disease had run its course in this tribe, fifty the the ratio of men to women was two to one.
+They would cook them and eat them. And so the women were catching. Probably somebody had died spontaneously of CJD. The women ate them, ate that that corpse. They got it, and they were in turn eaten. And by the time this disease had run its course in this tribe, fifty the ratio of men to women was two to one.
 
 [02:04:56] Art Bell:  
 Wow, you know we've had a number of guests on, Doctor. So I guess I've got to try this one on you, who suggests that CJD is much more common, and not diagnosed as cause of death in many cases, and so they try to build the case that there's CJD sort of all over the place, or there might be. I know crackpot theory, or is it more possible than we know?

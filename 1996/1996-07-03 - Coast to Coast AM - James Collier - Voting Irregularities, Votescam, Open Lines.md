@@ -3412,7 +3412,7 @@ To this very day.
 Yes, certainly is.
 
 [02:38:32] Art Bell:  
-I'm not all right. Well, I appreciate the call, but I'm not sure that I would that I would hunt hunt down specifically. I was never a really big Engelbert Humperdinck fan. You could say that. Actually, I would say that I was as much of a fan of Engelbert Humperdinck as I am of modern opera, which grates on my ear like somebody Running their fingernails down a blackboard, you know that sound, right? It's the way opera gets me, and Engelbert affected me the same way. This is CBC.
+I'm not all right. Well, I appreciate the call, but I'm not sure that I would hunt down specifically. I was never a really big Engelbert Humperdinck fan. You could say that. Actually, I would say that I was as much of a fan of Engelbert Humperdinck as I am of modern opera, which grates on my ear like somebody Running their fingernails down a blackboard, you know that sound, right? It's the way opera gets me, and Engelbert affected me the same way. This is CBC.
 
 [02:39:40] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.

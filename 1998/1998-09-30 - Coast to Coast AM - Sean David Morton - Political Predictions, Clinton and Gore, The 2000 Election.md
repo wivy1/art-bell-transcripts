@@ -2365,7 +2365,7 @@ Mm-hmm.
 And the other one would be Missoula, Montana, and the Deer Lodge Valley.
 
 [04:26:50] Sean David Morton:  
-Most of the- most of the major earth changes that are going to affect the United States, and when I say earth changes, it's partly political, but it's also part planetary, are going to hit the East Coast and the South first.
+Most of the major earth changes that are going to affect the United States, and when I say earth changes, it's partly political, but it's also part planetary, are going to hit the East Coast and the South first.
 
 [04:27:09] Caller 14:  
 Mm-hmm.

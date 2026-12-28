@@ -596,7 +596,7 @@ Yeah.
 Very very very clear.
 
 [00:58:22] David John Oates:  
-Yeah, just a wonderful reversal. And here's another one coming up. This is on the this is on the this is on the same kid, and this one he's talking about his dad, but not what you would expect. And we're going to run that forward now. We love daddy. We love daddy. And backwards he says we need dad home. We love daddy. We love daddy. We's very quick. We love daddy.
+Yeah, just a wonderful reversal. And here's another one coming up. This is on the same kid, and this one he's talking about his dad, but not what you would expect. And we're going to run that forward now. We love daddy. We love daddy. And backwards he says we need dad home. We love daddy. We love daddy. We's very quick. We love daddy.
 
 [00:59:02] Art Bell:  
 David, I've got to ask again because here it is again. I just don't understand this. That when you do babies, when you do children, we get this eerie, ethereal, weird sound that that comes from it, that just eat, you know. And people are going to suggest the ethereal sound comes from the fact that you're in a bathroom, you're getting an echo, but it just ain't so. Because I've heard you do adults in echoey rooms, right? And you don't get that same sound.

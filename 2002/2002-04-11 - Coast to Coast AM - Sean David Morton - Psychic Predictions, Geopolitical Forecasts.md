@@ -1472,7 +1472,7 @@ I'd say that's 100%. Because as I said,
 Really?
 
 [02:09:32] Sean David Morton:  
-That was not only - that was not only leaked to the press, but you know there was an article, a very extensive article on who they believed it was. As I said in American Free Press magazine.
+That was not only leaked to the press, but you know there was an article, a very extensive article on who they believed it was. As I said in American Free Press magazine.
 
 [02:09:42] Art Bell:  
 Well, I've been very aware of the stories. I read one on the air, but I just, you know, I wasn't really sure of the validity, and I didn't know how much confidence really to have in it. You're saying high confidence,

@@ -767,7 +767,7 @@ J.C., have you ever gotten back to the Book of Isaiah? And I paraphrase when it 
 That's the final days of Armageddon, and the days when things will be backwards and everything will be wrong. Women are not to be the rulers. See, women, like I'm trying to say-
 
 [00:20:52] Art Bell:  
-So you're not really- You're not really into goddesses, are you?
+So you're not really into goddesses, are you?
 
 [00:20:55] J.C.:  
 No. God is a man. God is not a mother.

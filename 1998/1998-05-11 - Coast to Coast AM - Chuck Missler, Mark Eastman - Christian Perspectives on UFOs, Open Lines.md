@@ -1045,7 +1045,7 @@ And in- and he- and aler- asserting that they, the Vatican- and the Vatican have
 Oh, yes.
 
 [01:14:51] Chuck Missler:  
-He made- he made an interesting slip of the tongue, because in alluding to one of the scientists, he called him an MJ12 scientist.
+He made an interesting slip of the tongue, because in alluding to one of the scientists, he called him an MJ12 scientist.
 
 [01:14:59] Art Bell:  
 He did?
@@ -1099,7 +1099,7 @@ And by the resources behind it-
 Believable.
 
 [01:17:23] Chuck Missler:  
-Should be not discernible as disinformation. So part of what one is faced with is putting together a perspective of multiple sources against the fabric of a world view or a background. And that doesn't- that doesn't sound very pragmatic.
+Should be not discernible as disinformation. So part of what one is faced with is putting together a perspective of multiple sources against the fabric of a world view or a background. And that doesn't sound very pragmatic.
 
 [01:17:39] Art Bell:  
 Well, I could give you a really good example of what I thought was disinformation. You remember the whole Hale-Bopp thing with Courtney Brown?

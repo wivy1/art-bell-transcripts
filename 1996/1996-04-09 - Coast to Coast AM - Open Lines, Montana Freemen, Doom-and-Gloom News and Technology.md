@@ -2168,7 +2168,7 @@ Okay. The caller you got earlier about that animal cruelty show that he saw on H
 Yes.
 
 [02:14:30] Caller 36:  
-Okay. There was a rabbi, a professor on there, and he he made he made a he made a reference of actually he the Asians who eat who eat the dogs and cats.
+Okay. There was a rabbi, a professor on there, and he made a reference of actually he the Asians who eat who eat the dogs and cats.
 
 [02:14:46] Art Bell:  
 Yes.

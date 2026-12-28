@@ -707,7 +707,7 @@ We and I didn't realize this was going to happen. We had done a number of experi
 Yeah.
 
 [00:54:37] Brad Steiger:  
-So you're really, I mean, talk about pressure. So I sent the subject to the host, who was taking over for the regular host to his home in Boston? Not only did the subject describe his home exactly, described and looked at the makes of the various utilities and so forth, but then all of a sudden it began to describe people coming in the front door, and a man thought his wife was alone home. During commercial, he called his wife because he said, "Those sounds like our - sounds like our friends from New Hampshire." And sure enough, at that very moment, these friends had dropped by unexpectedly while we were projecting our subject there.
+So you're really, I mean, talk about pressure. So I sent the subject to the host, who was taking over for the regular host to his home in Boston? Not only did the subject describe his home exactly, described and looked at the makes of the various utilities and so forth, but then all of a sudden it began to describe people coming in the front door, and a man thought his wife was alone home. During commercial, he called his wife because he said, "Those sounds like our friends from New Hampshire." And sure enough, at that very moment, these friends had dropped by unexpectedly while we were projecting our subject there.
 
 They challenged us then on another show, and they had experts in the audience to go back to Lincoln's Gettysburg Address, to send our subject back there and describe, and there are a number of Lincoln scholars, so any detail. Well, our subject came up with several details.
 

@@ -809,7 +809,7 @@ Doctor McDiviston, right?
 Yeah, Doctor Jacobs does not think that the Grays are warm, fuzzy, little, lovable creatures who have our best interests in mind. No, quite the contrary. And so I wonder what you think about.
 
 [01:22:47] Stuart Wilde:  
-Well, I would follow his I would follow his theory completely.
+Well, I would follow his theory completely.
 
 [01:22:49] Art Bell:  
 Oh, really?

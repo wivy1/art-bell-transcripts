@@ -1627,7 +1627,7 @@ My question is, it what you've said tonight seems to throw out the window all th
 Well, I don't know about that. It's a good question. Obviously, though, what's coming? This plant pathogen is engineered, engineered by some intelligence. So I'm not sure what goes out the window here. What does Ed?
 
 [02:16:43] Ed Dames:  
-We still there's a lot of there's a lot of folks out there. You'll see a lot more action in the skies and on the ground, but they'll be observing. My company still has an in-house project, and it's on the back burner for about a year. But would you like to know what that is?
+We still there's a lot of folks out there. You'll see a lot more action in the skies and on the ground, but they'll be observing. My company still has an in-house project, and it's on the back burner for about a year. But would you like to know what that is?
 
 [02:17:00] Art Bell:  
 Yes. Yes.

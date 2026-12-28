@@ -748,7 +748,7 @@ Okay, the same one. Okay. What about mummy hasn't flown?
 Mommy never. No. Yeah, I mean you just can't hear it.
 
 [00:54:53] David John Oates:  
-Look, let me pull up let me pull up a different one this time, okay?
+Look, let me pull up a different one this time, okay?
 
 [00:54:55] Art Bell:  
 All right, sure. Let's let's do that.

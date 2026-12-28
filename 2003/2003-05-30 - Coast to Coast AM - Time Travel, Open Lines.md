@@ -2027,7 +2027,7 @@ And he knew what had happened. Like you know, he wouldn't explain to me what it 
 You are possessed by an evil entity of some sort, and you are doing
 
 [02:03:23] Caller 20 (Dan):  
-Things to other, not just not just him, but to every padrino that's locally around this area that is on the good side of this religion. I know that it it's me, but it's not me. That that there's things there's been robberies. There's been
+Things to other, not just not just him, but to every padrino that's locally around this area that is on the good side of this religion. I know that it's me, but it's not me. That that there's things there's been robberies. There's been
 
 [02:03:42] Art Bell:  
 You know that sounds like the beginning of a legal defense to me. It's me, but it's not me.
@@ -2435,7 +2435,7 @@ Oh, no doubt.
 By whatever this was that he had, there was no trace of any of this machinery. I assume after his death that you were aware of.
 
 [02:18:19] Caller 22:  
-Well, no, not that I know of. And matter of fact, I inquired about it, and I said that I said I made up a story, and I just happened to say, you know, he he was he was like an electronics tech, and he had stuff in the garage. Does anybody know about that? And he said, no.
+Well, no, not that I know of. And matter of fact, I inquired about it, and I said that I said I made up a story, and I just happened to say, you know, he was like an electronics tech, and he had stuff in the garage. Does anybody know about that? And he said, no.
 
 [02:18:36] Art Bell:  
 Do you think he's really dead?

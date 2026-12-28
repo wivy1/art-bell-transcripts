@@ -203,7 +203,7 @@ It was disabled, could not deploy.
 Right, and if one had, it would have gone into a twirl.
 
 [00:21:56] Richard C. Hoagland:  
-It would have gone into a- into a spiral.
+It would have gone into a spiral.
 
 [00:21:58] Art Bell:  
 Yep.

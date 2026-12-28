@@ -1077,7 +1077,7 @@ One of the reasons, one of the things we always ask people to do is, when you're
 Tell me about what you think followed you.
 
 [01:25:18] Brendan Cook:  
-Well, me personally, I think it was just-I mean, it was just a ghost. I mean, that's all I can-that's all I can say. We had done an investigation, and I mean, it was no more than a few nights later that just weird things had started happening in my house, and I have never questioned that my house was haunted. I mean, it's never even crossed my mind. And you know, suddenly things were turning on, and you know, I'd find things broken in the living room. And
+Well, me personally, I think it was just-I mean, it was just a ghost. I mean, that's all I can say. We had done an investigation, and I mean, it was no more than a few nights later that just weird things had started happening in my house, and I have never questioned that my house was haunted. I mean, it's never even crossed my mind. And you know, suddenly things were turning on, and you know, I'd find things broken in the living room. And
 
 [01:25:50] Art Bell:  
 Is that when you decided to construct the disclaimer for "We're leaving now. Don't follow, please."

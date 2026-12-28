@@ -1163,7 +1163,7 @@ All right, we'll have you back at another time, more convenient to your day, and
 It's been my pleasure.
 
 [01:38:27] Art Bell:  
-Good luck with your good luck with your talk later, and don't forget, I want him on my show.
+Good luck with your talk later, and don't forget, I want him on my show.
 
 [01:38:32] Benjamin Creme:  
 Oh, I'll try to raise the talk.

@@ -511,7 +511,7 @@ In fact, I was just digging out some things here, and while we were on the comme
 You mentioned the rainforest, Lindsey. We're busily, I guess, destroying the rainforest, intruding on it. It's a double-edged sword, isn't it? In other words, a lot of cures could potentially come out of the rainforest. They're afraid of those being destroyed, but disease can also come out of the rainforest, can it?
 
 [00:46:35] Lindsey Williams:  
-That's what Newsweek magazine said on October the 10th, 1994. I quote: "Air travel creates a frightening factor. It took the Black Death seventeen years to travel the the fourteenth-century trade routes from China to Iceland, killing 25 million people. Today, a ten-hour flight from Bombay to London Airport, an infected person can make the journey without any showing any signs of the plague." And then, of course, when they get there, they- it appears.
+That's what Newsweek magazine said on October the 10th, 1994. I quote: "Air travel creates a frightening factor. It took the Black Death seventeen years to travel the fourteenth-century trade routes from China to Iceland, killing 25 million people. Today, a ten-hour flight from Bombay to London Airport, an infected person can make the journey without any showing any signs of the plague." And then, of course, when they get there, they- it appears.
 
 [00:47:08] Art Bell:  
 All right, but once again, Lindsey, that's with regard to how quickly it can spread. My question was about the rainforest, cutting it down, and my question is whether, inside the rainforest, as we approach new areas of the rainforest, are diseases present in there that man could suddenly contact that he never has before?

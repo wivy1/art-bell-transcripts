@@ -2741,7 +2741,7 @@ But I think why hasn't he caught fire? Because I think it shows you how extremis
 That's not altogether untrue, but the extreme of your party is just as far out there, Charlie.
 
 [02:04:18] Caller 26 (Charlie):  
-Well, all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as as far as the homes,
+Well, all I can say is that if you run a guy who's a who the first the first thing he's going to do is get get rid of one of the major tax deductions as far as the homes,
 
 [02:04:33] Art Bell:  
 Home mortgages, yeah,

@@ -2174,7 +2174,7 @@ I'm sorry. Oh, it's not a proud ignorance; it's just a real ignorance.
 Oh well, they're big time into cloning, and they may have somebody.
 
 [02:52:58] Ronald Munson:  
-Oh yes, I know who you- I know who you mean.
+Oh yes, I know who you mean.
 
 [02:53:00] Art Bell:  
 Yes. Okay.
