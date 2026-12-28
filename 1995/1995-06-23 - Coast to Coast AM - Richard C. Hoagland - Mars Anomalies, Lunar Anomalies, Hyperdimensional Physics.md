@@ -1796,7 +1796,7 @@ I know.
 Wrong.
 
 [01:43:29] Art Bell:  
-No, understand that.
+No, I understand that.
 
 [01:43:30] Richard C. Hoagland:  
 The mirror will have the flaw.
