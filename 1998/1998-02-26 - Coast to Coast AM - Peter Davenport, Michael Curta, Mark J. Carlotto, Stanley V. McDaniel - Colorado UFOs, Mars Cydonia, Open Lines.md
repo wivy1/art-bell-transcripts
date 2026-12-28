@@ -467,7 +467,7 @@ It's off now.
 It's off now.
 
 [00:46:39] Stanley V. McDaniel:  
-According to the latest NASA or JPL release, I should mention that right now the global surveyor is only able to take equatorial pictures around the equator of the planet and not up north where Cydonia would be.
+According to the latest NASA or JPL release, I should mention that right now the Global Surveyor is only able to take equatorial pictures around the equator of the planet and not up north where Cydonia would be.
 
 [00:46:54] Art Bell:  
 Right.

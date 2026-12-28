@@ -2393,7 +2393,7 @@ Ah, yes, I do.
 I was wondering if he had had any insight into that.
 
 [02:34:47] Art Bell:  
-That was Pamela Stonebrook, by the way.
+That was Pamela Stonebrooke, by the way.
 
 [02:34:50] Caller 7 (Rick):  
 Yeah, I've been listening to you about six years, and I just I get him, you know.

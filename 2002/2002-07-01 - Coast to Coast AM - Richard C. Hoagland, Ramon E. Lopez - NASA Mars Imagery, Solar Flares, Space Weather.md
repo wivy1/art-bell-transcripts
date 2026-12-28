@@ -197,7 +197,7 @@ Because we've invested as a country and as an agency, apparently the Bush admini
 Right?
 
 [00:17:11] Richard C. Hoagland:  
-Is dumb. They are taking every precaution to ensure that the global surveyor is in orbit, alive and well and healthy, so it can record and relay the telemetry from the landing rovers in January of 2004.
+Is dumb. They are taking every precaution to ensure that the Global Surveyor is in orbit, alive and well and healthy, so it can record and relay the telemetry from the landing rovers in January of 2004.
 
 [00:17:26] Art Bell:  
 I take it the reason we've not had telemetry previously is that there was no orbiting mothership, let's say, to relay that data, so that as it entered the atmosphere, well, of course we lose at that point the telemetry. But if you've got something in orbit directly above Mars, you get the telemetry.

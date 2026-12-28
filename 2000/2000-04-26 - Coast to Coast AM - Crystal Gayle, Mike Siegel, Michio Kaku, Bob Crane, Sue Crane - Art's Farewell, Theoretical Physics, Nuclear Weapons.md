@@ -2057,7 +2057,7 @@ Well, that's because you have to go into hyperspace. In hyperspace, you can stac
 
 So if you ask the question where are they, it's like a bug on a balloon saying where are the other balloons? And the bug can go anywhere on the balloon and say well I don't see anybody. There's nobody out there. There's just this one balloon, and meanwhile there could be millions of balloons out there.
 
-Okay, in fact there's a TV program called Sliders which talks about opening up wormholes between parallel universes. In the very first episode of Sliders, a boy reads a book and gets the idea. That book is my book. That's hyperspace. He's reading hyperspace in the first episode of Sliders. So they do in some sense occupy the same space, but it's in hyperspace. It's in the other dimension.
+Okay, in fact there's a TV program called Sliders which talks about opening up wormholes between parallel universes. In the very first episode of Sliders, a boy reads a book and gets the idea. That book is my book. That's Hyperspace. He's reading Hyperspace in the first episode of Sliders. So they do in some sense occupy the same space, but it's in hyperspace. It's in the other dimension.
 
 In H.G. Wells' famous novel The Invisible Man, the invisible man was blown in an explosion a few inches off our universe. So think of a tabletop with a man living just an inch off the surface. He would be invisible. The people on the tabletop could not see this invisible man floating just inches above the tabletop. He'd be floating in the fourth dimension, and that was the origin of invisibility in H.G. Wells' famous novel, The Invisible Man. That's why he was invisible.
 

@@ -2488,7 +2488,7 @@ All right. I think portion of it. I think we've got it all right. So how much of
 I think a very small percentage, but it would be irresponsible to pretend that it wasn't there. And I think one could say the same of the abduction reports. That certainly there may well be psychological explanations to some, but not all of those points. Picking up on your caller's first point, there's some very interesting potential research to be done. I guess between linkages in crop circle patterns, symbols seen by people on the side of UFOs, and some of the symbols reported by the abductees, and again, there's a whole symbology, as it were, a science of symbology, and some of the ancient patterns drawn.
 
 [02:28:53] Art Bell:  
-All right. Well, the title of your book is a good way to wrap it up. The title of your book is "Open Skies, Closed Minds." Open skies, closed minds. I love the title, buddy. We're out of time.
+All right. Well, the title of your book is a good way to wrap it up. The title of your book is "Open Skies, Closed Minds." Open Skies, Closed Minds. I love the title, buddy. We're out of time.
 
 [02:29:06] Nick Pope:  
 Okay. Well, it's been great to be on the show.

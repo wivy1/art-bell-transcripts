@@ -1934,7 +1934,7 @@ From Stephen.
 All right,
 
 [02:31:38] Art Bell:  
-From Stephen in San Diego, Mr. Morton began speaking about something he called the Bearded Star, Shoemaker Levy Nine, and how this prediction related to present-day events in Korea. He was sidetracked before he completed the thought and never got back to it. Please ask him to continue.
+From Stephen in San Diego, Mr. Morton began speaking about something he called the Bearded Star, Shoemaker-Levy Nine, and how this prediction related to present-day events in Korea. He was sidetracked before he completed the thought and never got back to it. Please ask him to continue.
 
 [02:31:51] Sean David Morton:  
 Okay. Myself and Robert Egan, who is the a very serious Nostradamus scholar, I jokingly call him Nostrababa affectionately. We basically have been able to unleash a large number of quatrains in the Nostradamus material that up until now haven't made any sense because nobody knew what the Bearded Star was. Everybody just assumed it was a comet, but when Nostradamus talks about a comet, he specifically says a comet, not a bearded star. Shoemaker-Levy 9 was discovered a year and a half ago, and it was just Shoemaker-Levy, and then it began to break up into pieces. It was Shoemaker-Levy 2, and then 9, and is now actually Shoemaker-Levy 24 because it's so many different pieces. Nostradamus specifically states that when the bearded star makes its run, that certain things will occur. One prophecy has already already happened. Nostradamus prophesied that the great star. All of this has already just happened. We have the great star burning for seven days. Is obviously a little bit of nuclear oomph in order to start a chain reaction, which could actually turn it into a second sun.

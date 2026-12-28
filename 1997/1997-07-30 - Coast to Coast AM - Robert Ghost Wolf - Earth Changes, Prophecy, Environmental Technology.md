@@ -133,7 +133,7 @@ Right.
 And we have all been waiting for this cycle to begin, and strangely, inexplicably, it has not begun. We are at the bottom, and we don't seem to be able to get off the bottom. So something's going on there too.
 
 [00:13:27] Robert Ghost Wolf:  
-And the thing to understand is that we every form of life on this planet is affected by vibration. To put it simply, scientists can tell what parasite is in your body by the frequency that it emits. They can tell where there's a problem in an organ based on the frequency. Sound technology has really grown. As a matter of fact, when I was in Roswell, I was listening to a man down there who maybe one day you might consider having on your show, David Edar. He's a rocket scientist. He just spoke before Congress about the project Star Wars.
+And the thing to understand is that we every form of life on this planet is affected by vibration. To put it simply, scientists can tell what parasite is in your body by the frequency that it emits. They can tell where there's a problem in an organ based on the frequency. Sound technology has really grown. As a matter of fact, when I was in Roswell, I was listening to a man down there who maybe one day you might consider having on your show, David Adair. He's a rocket scientist. He just spoke before Congress about the project Star Wars.
 
 [00:14:06] Art Bell:  
 Mm-hmm.

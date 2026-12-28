@@ -752,7 +752,7 @@ If those lab reports have come back to someone and exist, I haven't been able to
 Well, let me ask this, Linda. I know that in the past you've been involved with foundations that give grants for study in these kinds of areas domestically in this country and look at some cattle mutilations that sort of thing.
 
 [01:27:39] Linda Moulton Howe:  
-Yeah, about one year in '94, John Alchuler and I had a grant.
+Yeah, about one year in '94, John Altshuler and I had a grant.
 
 [01:27:44] Art Bell:  
 Okay, well, so there's no chance that money could be directed toward getting samples sent to a place where we could be damn sure we'd get a good report.

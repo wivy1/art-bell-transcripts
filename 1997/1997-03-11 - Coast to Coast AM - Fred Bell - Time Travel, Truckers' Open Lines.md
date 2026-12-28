@@ -4684,7 +4684,7 @@ Hey, Art, how you doing?
 Okay.
 
 [03:24:52] Caller 62:  
-Hey, great. Yeah, you know, not only you're talking to a trucker, but ex radio DJ and someone who's wearing Doctor Fred Bell's pleiadian necklace.
+Hey, great. Yeah, you know, not only you're talking to a trucker, but ex radio DJ and someone who's wearing Doctor Fred Bell's Pleiadian necklace.
 
 [03:25:02] Art Bell:  
 All right.

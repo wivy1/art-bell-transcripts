@@ -1124,7 +1124,7 @@ Hope your mom got my fax before she left.
 She did.
 
 [00:45:19] Caller 3 (Stan):  
-I'll just one question. I'll hang up and listen. And this is an incredible show. They just keep getting more intense, Art. If your guest could tell us what his take is on the story of Frank Strangus and Valthor and the crew people from Victor One, and I'll hang up and listen.
+I'll just one question. I'll hang up and listen. And this is an incredible show. They just keep getting more intense, Art. If your guest could tell us what his take is on the story of Frank Stranges and Valthor and the crew people from Victor One, and I'll hang up and listen.
 
 [00:45:37] Art Bell:  
 All right. Thank you. You know about Valthor and all the rest of that.

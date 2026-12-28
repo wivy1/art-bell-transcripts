@@ -1961,7 +1961,7 @@ Is there anything I can do as her friend?
 Yes. What? What I told you. To pray. Pray, as honey, prayer works.
 
 [03:15:38] Art Bell:  
-All right. Let's try this. Thank you, ma'am. Go ahead and give that a shot. In the meantime, Red Elk, I'll bet you know Pamela Stonebrook, don't you?
+All right. Let's try this. Thank you, ma'am. Go ahead and give that a shot. In the meantime, Red Elk, I'll bet you know Pamela Stonebrooke, don't you?
 
 [03:15:49] Red Elk:  
 Was I heard of her?
@@ -1973,7 +1973,7 @@ You never heard of her?
 No, sir.
 
 [03:15:52] Art Bell:  
-Okay, Pamela Stonebrook is somebody I initially interviewed some years ago.
+Okay, Pamela Stonebrooke is somebody I initially interviewed some years ago.
 
 [03:15:56] Red Elk:  
 The one with the painted hair.

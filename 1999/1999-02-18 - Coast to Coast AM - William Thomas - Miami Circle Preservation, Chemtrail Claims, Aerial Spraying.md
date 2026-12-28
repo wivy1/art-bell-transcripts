@@ -170,7 +170,7 @@ So striking. So I'm going to leave it really hanging 'till we go past the bottom
 So striking, hold it right there. All right Richard C. Hoagland and Robert Ghost Wolf are my guests. And guess what folks? WE WON. Thank you all so very much. WE WON, we saved, you saved, YOU SAVED the Miami Circle. I'm Art Bell. This is Coast to Coast AM.
 
 [00:14:50] Art Bell:  
-We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghost Wolf, Harvey Ghost Wolf, that things gonna taste, that's gonna taste horrible. Absolutely horrible, I do know there is really a Harvey Ruben and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right, and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
+We have WON! The Miami Circle is safe and you did it. Thank you all. What a pleasure to be able to announce the Miami Circle is saved. Richard calls it appropriately, "The Miami Miracle." All right, we'll get back to Richard C. Hoagland and Robert Ghost Wolf, Harvey Ghost Wolf, that things gonna taste, that's gonna taste horrible. Absolutely horrible, I do know there is really a Harvey Ruvin and I'm not going to get over that for years and years and years. Listen! Tomorrow night Gary North is going to be here and he's going to scare the hell out of you. And I'm telling you right, and I'm going to scare the hell out of you. I'm coming to some serious frightening realizations about Y2K. Both Y2K the REALITY and Y2K the SOCIAL PROBLEM and we'll talk about that tomorrow night.
 
 [00:15:47] Art Bell:  
 Richard C. Hoagland and once again Harvey Ghost Wolf. Robert Ghost Wolf really.
@@ -374,7 +374,7 @@ Yeah, I know now that there is.
 Of consciences on opposite sides of this content.
 
 [00:31:02] Art Bell:  
-There is a Harvey Ruben.
+There is a Harvey Ruvin.
 
 [00:31:04] Richard C. Hoagland:  
 And I would like to have Deeda, my friend Deeda who is the Mayan Shaman on, with her incredible lyrical voice that she lifted in song in the council chamber in an ancient traditional chant that rang down through time and touched hearts.

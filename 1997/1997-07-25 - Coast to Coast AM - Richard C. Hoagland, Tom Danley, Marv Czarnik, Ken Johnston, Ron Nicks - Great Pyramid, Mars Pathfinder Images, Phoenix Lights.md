@@ -2474,7 +2474,7 @@ Hey, I got two quick questions here, and then I'll listen off the air so somebod
 It's a meter to maybe 2 meters, something like that.
 
 [02:52:24] Caller 3 (Steve):  
-Okay. How does the high res tech camera system on, you know, Pathfinder compared to the global Surveyor's cameras, and two, how do Pathfinder's high res cameras compare to the '60s high res Lunar Orbiter cameras?
+Okay. How does the high res tech camera system on, you know, Pathfinder compared to the Global Surveyor's cameras, and two, how do Pathfinder's high res cameras compare to the '60s high res Lunar Orbiter cameras?
 
 [02:52:42] Richard C. Hoagland:  
 Ah, those are good technical questions, and frankly, I haven't had time to sit down and actually do the numbers. I could ballpark them off the top of my head. This whole new technology, the super resolution Bayesian statistical technology group at Ames. Yes. If you take a number of low res frames, Art, and put them together in the computer, you can synthesize a high res picture, and the increase, the improvement is about ten to one with the best data. That means that Global Surveyor, if it took enough pictures of the face, of course they're telling us they can't. Of Cydonia, we could composite them in the computer using this technology, and instead of a meter, we could get down to maybe a tenth of a meter, which is what a few inches, right? That should tell us something. We could do the same thing over these pyramids, photograph the Pathfinder landing site if Malin will permit, and look at very high resolution down on these things to correlate what the surface lander is seeing with what the orbital view is at a much higher res, even without the super resolution technology.

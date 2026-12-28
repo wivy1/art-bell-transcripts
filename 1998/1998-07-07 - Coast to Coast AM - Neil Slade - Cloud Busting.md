@@ -170,7 +170,7 @@ That's correct. Yes.
 Well, maybe there's something to it that we still don't have any idea about.
 
 [00:16:51] Art Bell:  
-Well, that may be absolutely right. He's got a good point. In fact, what occurred, according to the scientists, is that the atmosphere, such as it is of Mars, really suddenly expanded for some indiscernible reason. And it may be the sun. It may be who knows what. But it expanded and actually hurt the solar panel, as he pointed out, of the global surveyor. So now they have to be very careful. Hello, there.
+Well, that may be absolutely right. He's got a good point. In fact, what occurred, according to the scientists, is that the atmosphere, such as it is of Mars, really suddenly expanded for some indiscernible reason. And it may be the sun. It may be who knows what. But it expanded and actually hurt the solar panel, as he pointed out, of the Global Surveyor. So now they have to be very careful. Hello, there.
 
 [00:17:25] Caller 3 (Matt):  
 Hey, hi, Art.

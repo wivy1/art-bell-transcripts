@@ -612,7 +612,7 @@ Yeah.
 I sort of knew something of it, but not. You know, we kept things kind of confidential regarding that. It's deadly.
 
 [00:43:07] Art Bell:  
-All right. Anyway, look, you've got all kinds of intriguing books and movies underway. What is what is the final warning, and what is it all about?
+All right. Anyway, look, you've got all kinds of intriguing books and movies underway. What is what is The Final Warning, and what is it all about?
 
 [00:43:20] Kathleen A. Keating:  
 Well, I could start with accidents that aren't really accidents that have been happening, but I think if I have a moment here, I'd like to preface what I'm going to say before I answer the question, Father Martin detailed a lot of this stuff in his books, and of course on your show Art, and the things that he saw for us in the future, and because of that, we were privy to some information that we would not normally know, and the stuff really affects each one of us to the point that nothing is going to be the same very shortly for any of us, no matter what we do.

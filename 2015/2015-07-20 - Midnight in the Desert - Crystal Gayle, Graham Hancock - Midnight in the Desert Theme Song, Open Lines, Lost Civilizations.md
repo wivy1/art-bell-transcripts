@@ -1483,7 +1483,7 @@ Okay, great, great. I'm sure I can figure out from that. And where's your wife f
 She is. No, she's from there now. Now, anyway, we've got a guest. So, do you have a question?
 
 [02:50:36] Caller 7 (Pete):  
-Quick question for Graham. I love traveling, and I love old temple complexes. I've been to the pyramids in Egypt. I've been to Chichen Itza, Tikal, Java, Prambanan, some places like that, Thailand, Angkor Wat.
+Quick question for Graham. I love traveling, and I love old temple complexes. I've been to the pyramids in Egypt. I've been to Chichén Itzá, Tikal, Java, Prambanan, some places like that, Thailand, Angkor Wat.
 
 [02:50:50] Graham Hancock:  
 Have you been to Borobudur in Java?

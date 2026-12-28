@@ -2127,7 +2127,7 @@ And I still don't fully understand what prayer is. I just know it works, Dan.
 Me, I-
 
 [02:16:49] Art Bell:  
-Your books are they? Which I'm sitting here holding, for example, at Peace in the Light.
+Your books are they? Which I'm sitting here holding, for example, At Peace in the Light.
 
 [02:16:56] Dannion Brinkley:  
 Yeah.
