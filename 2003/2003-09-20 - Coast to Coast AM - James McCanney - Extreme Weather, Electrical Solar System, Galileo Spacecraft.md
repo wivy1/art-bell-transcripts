@@ -1201,10 +1201,10 @@ Yes, yes, it has, it has, and the Russians did a very interesting experiment in 
 Very near the end of the disk or the edge of the disk, all the way around.
 
 [01:43:54] James McCanney:  
-Right, and so the solar flaring, the fusion, the solar corona, which is almost relativistic speed electrons whizzing around the sun with no physical means of keeping them there. All of this is related to a very super atom type of state that the sun is and this is very volatile. We've seen comets come in, and like back in the '98, when those two comets came in, and I remember you had it posted on your web page. Even those that tremendous flare, one of them went through.
+Right, and so the solar flaring, the fusion, the solar corona, which is almost relativistic speed electrons whizzing around the sun with no physical means of keeping them there. All of this is related to a very super atom type of state that the sun is and this is very volatile. We've seen comets come in, and like back in the '98, when those two comets came in, and I remember you had it posted on your web page. Even those that tremendous flare, one of them-
 
 [01:44:30] Art Bell:  
-You know what? There's no question about it. Comets, either doing close passes or impacting with the sun, just are spectacular events that cause big events on the sun, don't they?
+Went through. You know what? There's no question about it. Comets, either doing close passes or impacting with the sun, just are spectacular events that cause big events on the sun, don't they?
 
 [01:44:43] James McCanney:  
 Yes, and they're not unrelated, like some scientists would have you think. They're very related, and so my belief with the sun is that. By the way, the other thing I look at are the number of comets coming in and where they're coming from in this past year, from about February, and we have just been barraged by comets coming from the south, and that has told me that there's an entourage of things coming in, and it tells me that something big possibly may be coming in from the south, carrying all the stuff with it, and we're just seeing the beginnings of this. So,

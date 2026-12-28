@@ -3437,10 +3437,10 @@ Yep. And one of the things we wanted to do was to challenge those people who are
 Yeah.
 
 [02:29:48] Richard C. Hoagland:  
-To go to the web, download the duplicate of the image that Keith got, which is a TIFF file. Right. Both TIFF files, but almost eight meg. The larger original,
+To go to the web, download the duplicate of the image that Keith got, which is a TIFF file. Right. Both TIFF files, but almost eight meg.
 
-[02:29:59] Art Bell:  
-Yes.
+[02:29:58] Art Bell:  
+The larger original, yes.
 
 [02:29:59] Richard C. Hoagland:  
 A large original. Download it. Go to the ENVI website, the Research Systems Inc. out of Boulder, out of Colorado, and download their software. Contact them, get a license to process using the same techniques that Keith used, and let's compare results. We will publish on Enterprise anybody's results on this data, side by side by side by side. And my bet is that the professionals are going to say this is real data. It shows unbelievable things.
