@@ -614,7 +614,13 @@ Yep.
 Yeah.
 
 [01:03:00] Art Bell:  
-I don't even know who I'm going to vote for. I you know I'm cast out now, like the sun didn't come up. Hey, if the sun didn't come up in the morning, what would you think?
+I don't even know who I'm going to vote for. I, you know, I'm...
+
+[01:03:03] Caller 9:  
+Neither do I.
+
+[01:03:04] Art Bell:  
+I'm cast out now, like the sun didn't come up. Hey, if the sun didn't come up in the morning, what would you think?
 
 [01:03:10] Caller 9:  
 Oh, I would be the most miserable person on earth. I love the sun. I'm.

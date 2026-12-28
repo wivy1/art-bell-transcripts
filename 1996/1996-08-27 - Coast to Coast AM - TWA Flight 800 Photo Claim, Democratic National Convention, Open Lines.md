@@ -521,10 +521,10 @@ Well, I'll be a son of a gun! Inspired to dial forth, no doubt, by the ongoing s
 Yes, sir. Unequivocally, the newscast carried all the Republican convention while he was gone, from opening minute to closing minute.
 
 [01:02:38] Art Bell:  
-They did.
+They did? You mean...
 
 [01:02:39] Caller 14:  
-You mean surely every night?
+Surely, every night.
 
 [01:02:41] Art Bell:  
 The network spent 30 minutes on it every night.
@@ -536,10 +536,10 @@ I watch ABC and CBS.
 I had heard that Ted Koppel packed up his bags and left.
 
 [01:02:51] Caller 14:  
-That's because the Republicans didn't have anything to say, anything to show
+That's because the Republicans didn't have anything to say, anything to show us.
 
 [01:02:53] Art Bell:  
-Us. Oh. Listen. Do you want to hold through the break here?
+Oh. Listen. Do you want to hold through the break here?
 
 [01:02:57] Caller 14:  
 I'll do you that favor.
