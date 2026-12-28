@@ -1791,7 +1791,13 @@ Yeah.
 And I really appreciate your wisdom. And what I like about you is how you suspend judgment and just let a person talk and share their view. And later you say, "Well, I'm not sure. I don't know." And I think it's a wonderful quality.
 
 [01:46:59] Art Bell:  
-Well, thank you. Do you? Do you know this man?
+Well, thank you. Thank you. Do you-
+
+[01:47:01] Caller 12:  
+I like your laugh.
+
+[01:47:03] Art Bell:  
+Do you know this man?
 
 [01:47:04] Caller 12:  
 No, I live in Santa Cruz. Probably seen him before. He looks like one of many of us. I'm just a struggling artist myself. I guess he makes things. We've seen him before.
