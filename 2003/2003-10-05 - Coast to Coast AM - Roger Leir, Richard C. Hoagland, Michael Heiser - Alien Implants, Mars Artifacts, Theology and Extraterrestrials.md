@@ -800,10 +800,10 @@ Seven to fifteen.
 A really bright area is 20%.
 
 [00:57:12] Art Bell:  
-20%, and yet what we have on the eastern face here of the face is ninety one over
+20%, and yet what we have on the eastern face here of the face is ninety one?
 
 [00:57:19] Richard C. Hoagland:  
-99%.
+Over 99%.
 
 [00:57:20] Art Bell:  
 Over 99%. That's like
