@@ -2079,10 +2079,10 @@ Hi. I'm listening to you on WPHT out of Philadelphia.
 Philadelphia.
 
 [03:06:27] Caller 20:  
-It's been a long time since you had Robert Wood or Ryan Wood on the show concerning the new MJ12 documents. That's true.
+It's been a long time since you had Robert Wood or Ryan Wood on the show concerning the new MJ12 documents.
 
-[03:06:35] Art Bell:  
-You know, they have gone to ground. I mean,
+[03:06:34] Art Bell:  
+That's true. You know, they have gone to ground. I mean,
 
 [03:06:38] Art Bell:  
 I have not heard one word about them. I'm kind of really glad you brought them up. That was a major program,
