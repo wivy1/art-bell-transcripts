@@ -2834,7 +2834,7 @@ Hello. How you doing?
 How am I doing? I'm doing okay.
 
 [03:00:05] Caller 38 (Mark):  
-Oh boy, I can't believe I got that. That sounds like everybody else. That is Mark from Wichita.
+Oh boy, I can't believe I got that. I sound like everybody else. That is Mark from Wichita.
 
 [03:00:11] Art Bell:  
 Yes, Mark.
