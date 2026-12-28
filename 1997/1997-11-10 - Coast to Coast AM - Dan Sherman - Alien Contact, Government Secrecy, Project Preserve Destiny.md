@@ -1766,7 +1766,7 @@ I don't think that I would have been in a position to be involved with gray proj
 Okay. East of the Rockies, you're on the air with Dan Sherman. Hi.
 
 [02:29:57] Caller 10:  
-Hi, Art Bell. My question for it's kind of a two-parter. One is he aware of more than one alien race, and two is he aware of any kind of hierarchy or ordered structure within that alien race?
+Hi, Art Bell. My question for Dan is, it's kind of a two-parter. One is he aware of more than one alien race, and two is he aware of any kind of hierarchy or ordered structure within that alien race?
 
 [02:30:13] Dan Sherman:  
 Questions.

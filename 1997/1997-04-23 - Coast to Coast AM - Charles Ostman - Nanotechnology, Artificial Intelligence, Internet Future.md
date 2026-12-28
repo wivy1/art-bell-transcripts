@@ -1939,7 +1939,7 @@ That's exactly right.
 Anyway, caller, go ahead.
 
 [02:13:56] Caller 12:  
-Well, look, I'm really I like to make a couple comments to start off, and one of them is I think it is really very important that we use our technology to enrich the quality of our lives.
+Well, look, I'd really like to make a couple comments to start off, and one of them is I think that it is really very important that we use our technology to enrich the quality of our lives.
 
 [02:14:11] Charles Ostman:  
 I couldn't agree more.
