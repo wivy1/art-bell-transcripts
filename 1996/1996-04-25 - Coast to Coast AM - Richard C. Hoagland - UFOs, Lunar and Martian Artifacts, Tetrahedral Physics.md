@@ -2507,7 +2507,7 @@ Well, thank you.
 Yes, my question was on transistors and Roswell. If there was any connection that has been looked into.
 
 [02:36:28] Art Bell:  
-In other words, okay. Let me translate that. Roswell, 1947. Then the advent of transistors and a technological revolution at a pace that is hard to account for in any terrestrial way. That would be about the translation of that question is: There any connection, do you suppose, Richard?
+In other words, okay. Let me translate that. Roswell, 1947. Then the advent of transistors and a technological revolution at a pace that is hard to account for in any terrestrial way. That would be about the proper translation of that question. Is there any connection, do you suppose, Richard?
 
 [02:36:49] Richard C. Hoagland:  
 Well, I mean, this is an interesting idea. It's certainly something that should be asked of people like you know Ed Mitchell tomorrow night. Let me give you an analog. All right, we went to the moon 30 years ago,
