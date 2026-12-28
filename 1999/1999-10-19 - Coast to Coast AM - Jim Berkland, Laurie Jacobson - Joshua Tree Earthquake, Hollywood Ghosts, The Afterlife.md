@@ -2760,7 +2760,13 @@ So I'm so glad you survived your earthquake.
 We did. Yeah. But believe me, it's indelibly imprinted in my brain forever.
 
 [03:21:16] Caller 19 (Paul):  
-Yeah, yeah. It's so you know I always find when you describe things, I get a real sense of what they were like. And when you were describing, you know, things waving through. Oh yeah. That's for 45 seconds. That that would be a long time.
+Yeah, yeah. It's so you know I always find when you describe things, I get a real sense of what they were like. And when you were describing, you know, things waving through.
+
+[03:21:25] Art Bell:  
+Oh yeah.
+
+[03:21:26] Caller 19 (Paul):  
+That's for 45 seconds. That that would be a long time.
 
 [03:21:29] Art Bell:  
 It was a long time.
