@@ -1899,8 +1899,11 @@ Okay, all right, Tiffin, Ohio. You're on with Seth. Hi.
 [02:11:22] Caller 17:  
 Yeah. Good evening, gentlemen. Yes, I got a real quick question for Seth. Of if he's ever heard of the Black Knight satellite that's supposedly orbiting the Earth, and you know, has he seen anything or know anything about it?
 
-[02:11:35] Art Bell:  
-I don't know. What do you know about it, caller?
+[02:11:35] Seth Shostak:  
+I don't know.
+
+[02:11:37] Art Bell:  
+No? What do you know about it, caller?
 
 [02:11:39] Caller 17:  
 Well, it's just been on different talk shows before. Supposedly, it's this ancient satellite, black satellite that's orbiting backwards from all the other ones from pole to pole, and you know, it's supposedly supposed to be there. They've got pictures of it and stuff. So, you know, I just wonder if Seth knew anything about it.
