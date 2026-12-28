@@ -2634,7 +2634,13 @@ No.
 In your dreams? And after that, I had sat down and I had drew these drawings, and they're black and white, my graphics, but they have UFOs. I mean, it's just incredible. It looked like a draftsman did it, and I've never drew in my whole life. And I took it to Sydney University to a professor of art, and he couldn't believe that they were done. I had never, I mean, not even sick people, you know, and I drew these drawings. And do you collect like any kind of artwork or anything? Do people like to have any drawings that you've collected before?
 
 [03:12:03] Ellen Crystall:  
-From people who have had experience? Yeah, yeah, I have tons of pieces of artwork from.
+From people who have had experience?
+
+[03:12:05] Caller 9 (Claudia):  
+Yeah.
+
+[03:12:06] Ellen Crystall:  
+Yeah, I have tons of pieces of artwork from.
 
 [03:12:09] Caller 9 (Claudia):  
 You do?
