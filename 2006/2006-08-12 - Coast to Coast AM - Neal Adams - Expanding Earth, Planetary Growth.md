@@ -348,7 +348,7 @@ Well, I wouldn't necessarily call it a belief. I mean, I'm nor am I the first on
 Actually, there's good reason to believe that if you look at them and you push them together in your mind, they do in fact fit.
 
 [00:46:36] Neal Adams:  
-In fact, they do. And you know what I did when about 40 years ago, I pushed them together on the other side, and they fit together on the other side too. And so did Samuel Warren Carey, a geologist from Australia. He pushed them together on the other side, and they fit. And he said, you know what, that crust that we call the upper tectonic plate of all those continents is between one and five billion years old, and underneath the ocean, that plate that makes the lower ocean, that deep ocean plate, is only at the most 200 million years old. The continents are between one and five billion years old, and that ocean plate is only, at the most, 200 million years old. In some places, that coast, that undersea, was made yesterday.
+In fact, they do. And you know what I did when about 40 years ago, I pushed them together on the other side, and they fit together on the other side too. And so did Samuel Warren Carey, a geologist from Australia. He pushed them together on the other side, and they fit. And he said, you know what, that crust that we call the upper tectonic plate of all those continents is between 1 and 5 billion years old, and underneath the ocean, that plate that makes the lower ocean, that deep ocean plate, is only at the most 200 million years old. The continents are between 1 and 5 billion years old, and that ocean plate is only, at the most, 200 million years old. In some places, that coast, that undersea, was made yesterday.
 
 [00:47:28] Art Bell:  
 So that implies what to you that something big?

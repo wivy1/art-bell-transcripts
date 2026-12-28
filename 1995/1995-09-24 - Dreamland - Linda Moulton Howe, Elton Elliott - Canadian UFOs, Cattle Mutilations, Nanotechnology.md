@@ -128,7 +128,7 @@ Oh, the tongue and the jaw, like all the meat back on the jaw and the back end o
 How long have you been ranching and farming in this same farm area?
 
 [00:11:27] Unknown Speaker 1 (recording):  
-Since about 1970 or 71.
+Since about 1970 or '71.
 
 [00:11:30] Linda Moulton Howe (recording):  
 Okay, so at least 25 years in the same farm.

@@ -319,13 +319,13 @@ Electronic voice phenomena is a voice that you do not hear at the time being rec
 All right, and so that the audience understands the protocol you use is very stringent. You only if you're using tape, I know that you only use tape that has never been recorded on before. Correct?
 
 [00:41:02] Barbara McBeath:  
-That's correct. It's too easy for the voices to bleed into each other, and so we always use new tapes. Although now I have graduated to a micro cassette recorder, but digital.
+That's correct. It's too easy for the voices to bleed into each other, and so we always use new tapes. Although now I have graduated to a microcassette recorder, but digital.
 
 [00:41:17] Art Bell:  
 Or digital. Oh, congratulations! You finally made the jump, huh?
 
 [00:41:22] Barbara McBeath:  
-Well, only because I can't find a good micro cassette.
+Well, only because I can't find a good microcassette.
 
 [00:41:25] Art Bell:  
 I see. Well, I know there was a big debate between yourself and Brendan about the advocacy of using digital recording, but it appears as though digital recording works just fine, number one.
@@ -876,7 +876,7 @@ Yes.
 Dot com, and there people can hear many, many, many of these. Many of them done on previous programs and so forth. Correct.
 
 [01:22:24] Barbara McBeath:  
-Yes, and but I wanted to mention on these two that we played from the cemetery, just to talk about the difference in quality, both of those were recorded on micro cassette recorders, and you can hear the noise in it so loud, and the digital ones are so much clearer. It's just unbelievable in the quality and the difference.
+Yes, and but I wanted to mention on these two that we played from the cemetery, just to talk about the difference in quality, both of those were recorded on microcassette recorders, and you can hear the noise in it so loud, and the digital ones are so much clearer. It's just unbelievable in the quality and the difference.
 
 [01:22:50] Art Bell:  
 There's no question about it. Now, I gave you the reaction of a guy from Detroit. He was angry. All he said was pure BS, and he spelled it out all the way. I just obviously won't repeat it here. You get a lot of email, Barbara. How many of them are respond with anger?

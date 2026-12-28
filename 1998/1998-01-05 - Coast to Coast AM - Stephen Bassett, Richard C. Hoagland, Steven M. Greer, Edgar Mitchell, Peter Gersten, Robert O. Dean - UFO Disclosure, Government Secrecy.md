@@ -367,7 +367,7 @@ You may recall.
 Do you know what year that-
 
 [01:09:01] Steven M. Greer:  
-I believe that was '95. I'd have to look at my diary. I have like a five-hundred-page diary that I've kept on all these things.
+I believe that was '95. I'd have to look at my diary. I have like a 500-page diary that I've kept on all these things.
 
 [01:09:07] Art Bell:  
 Now, this was Mr. Rockefeller requesting the information to give to the president at a summer vacation retreat.
@@ -962,7 +962,7 @@ Well, we're going to go into court first. The moon's going to take at least a ye
 How much? How much, Peter?
 
 [02:32:30] Peter Gersten:  
-12 million. Translunar research, who I believe has been on Art's show in the past, have been involved over the last few months with Dick Rutan's balloon flight. So they haven't been able to give this project the necessary time and attention. But $12 million. What we need is the $20,000 that you're talking about placing the ad to fund a video, a promo video similar to the type of show and tell she had on Contact to raise money. The $20,000 will get us the video. We can duplicate the video. We can pass it among all the so-called armchair enthusiasts who listen to the program. Who say, "Fine, might sign a petition." The time has come to put their money where their mouth is. In other words, if they believe that we have a right to know, we don't have to rely on the government. Let's find out ourselves.
+12 million. Translunar research, who I believe has been on Art's show in the past, have been involved over the last few months with Dick Rutan's balloon flight. So they haven't been able to give this project the necessary time and attention. But $12 million. What we need is the $20,000 that you're talking about placing the ad to fund a video, a promo video similar to the type of show and tell she had on Contact to raise money. The $20,000 will get us the video. We can duplicate the video. We can pass it among all the so-called armchair enthusiasts who listen to the program, who say, "Fine, might sign a petition." The time has come to put their money where their mouth is. In other words, if they believe that we have a right to know, we don't have to rely on the government. Let's find out ourselves.
 
 [02:33:16] Stephen Bassett:  
 Technically, he's absolutely right. Bill Gates could go to the moon.

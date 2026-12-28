@@ -473,7 +473,7 @@ Very soon, and Africa first, and then in the Caribbean and Latin America, becaus
 As you have always said, Ed. Hold on, we're at the bottom of the hour. We will be right back. This is Coast to Coast AM.
 
 [00:53:06] Unknown Speaker 2 (recording):  
-Broadcasting to twenty states and five Canadian provinces with fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
+Broadcasting to twenty states and five Canadian provinces with 50,000 watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
 
 [00:53:20] Art Bell (recording):  
 Leaping. This is Art Bell live on AM 1500 KSTP.

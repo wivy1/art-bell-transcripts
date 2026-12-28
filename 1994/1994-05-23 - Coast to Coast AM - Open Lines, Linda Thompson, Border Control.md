@@ -436,7 +436,7 @@ Good morning, Art.
 Good morning to you.
 
 [00:25:44] Caller 7 (Bob):  
-I wish I didn't even be on with you right now because I'm normally a day shift worker, but I'm homesick with a chicken pox, so I can stay up late.
+I wish I didn't even be on with you right now because I'm normally a day shift worker, but I'm home sick with a chicken pox, so I can stay up late.
 
 [00:25:51] Art Bell:  
 Oh, the chicken pox.

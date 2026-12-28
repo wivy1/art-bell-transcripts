@@ -3566,7 +3566,7 @@ Right.
 And they were seeing lights.
 
 [02:49:19] Robert Salas:  
-They were seeing some very strange lights, and they didn't believe they were airplanes. And so he was just wanted to report that, and I didn't pay give it much attention. Although he sounded very serious, he didn't sound like he was joking at all. And but we hung up, and then about five ten minutes later he called back, and this time he was very frightened. I could tell by his voice he was very frightened, agitated. He said there was a UFO directly in front of the gate, the main gate of this facility upstairs.
+They were seeing some very strange lights, and they didn't believe they were airplanes. And so he was just wanted to report that, and I didn't pay give it much attention. Although he sounded very serious, he didn't sound like he was joking at all. And but we hung up, and then about five, ten minutes later he called back, and this time he was very frightened. I could tell by his voice he was very frightened, agitated. He said there was a UFO directly in front of the gate, the main gate of this facility upstairs.
 
 [02:50:07] Art Bell:  
 That would get your attention.

@@ -1295,7 +1295,7 @@ That is a quarantine.
 The fix is in, and the question now is only how does the American people get control, not only of its space program but control of its government?
 
 [01:22:06] Art Bell:  
-All right. What job? What slot does Van Flandrin actually fill with regard to the Mars mission underway right now?
+All right. What job? What slot does Van Flandern actually fill with regard to the Mars mission underway right now?
 
 [01:22:14] Richard C. Hoagland:  
 Okay. Tom- I'm glad you brought that up because you made it. You slightly misspoke a few minutes ago. Tom is not officially connected with NASA. Tom was the former head of the celestial mechanics branch for the U.S. Naval Observatory. He participated in many important projects, most significant of which was the search for Planet X, the planet beyond Pluto, and he was indirectly involved with the discovery of the moon Charon, in orbit of Pluto, by Christy back in 1978. He has left the government. Tom runs a private research think tank called the Meta Research Foundation in Washington, D.C.

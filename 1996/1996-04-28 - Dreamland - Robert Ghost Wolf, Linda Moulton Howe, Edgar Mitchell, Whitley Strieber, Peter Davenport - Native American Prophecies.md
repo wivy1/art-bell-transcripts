@@ -191,7 +191,7 @@ From our vantage point, they certainly seem to be coming more and more bizarre a
 Oh boy!
 
 [00:20:20] Peter Davenport:  
-When the crew was describing to the center what the object was doing, the air traffic controllers could see it doing the same movements on radar. That was Friday night, just a few minutes before midnight, East Coast time. That was over Phillipsburg, Pennsylvania, out in the center part of the state, north of Altoona.
+When the crew was describing to the center what the object was doing, the air traffic controllers could see it doing the same movements on radar. That was Friday night, just a few minutes before midnight, East Coast time. That was over Philipsburg, Pennsylvania, out in the center part of the state, north of Altoona.
 
 [00:20:39] Art Bell:  
 All right, Peter, we don't have a lot of time, so

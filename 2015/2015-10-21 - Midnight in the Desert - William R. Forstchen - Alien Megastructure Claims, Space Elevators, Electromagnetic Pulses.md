@@ -122,10 +122,10 @@ The one that's technologically superior will almost inevitably, even if they hav
 Yeah, right. I mean, we like to nation build. Maybe they like to, you know, planet build.
 
 [00:29:27] William R. Forstchen:  
-Well, it'll be fun to watch the planet building from fifteen hundred light years away as we figure it out.
+Well, it'll be fun to watch the planet building from 1,500 light years away as we figure it out.
 
 [00:29:32] Art Bell:  
-Well, here's one little problem I see. As you just mentioned, fifteen hundred light years out, there they are, 1,500 years ago, harnessing the power of a sun because that's what we're seeing, 1,500 years ago. So if they were doing that, then oh, just imagine what they're doing now. I mean, just even if you project technology increase at only the pace of us, right? Look at the last-I don't care-50 years. Where were we then? Where are we now? In fact, that's a big deal going on right now. Today is supposed to be some special day. It's what did the president call it, or the White House? I think it's the- What do they call it? Anyway, it's about that movie, Back to the Future, right? So, oh
+Well, here's one little problem I see. As you just mentioned, 1,500 light years out, there they are, 1,500 years ago, harnessing the power of a sun because that's what we're seeing, 1,500 years ago. So if they were doing that, then oh, just imagine what they're doing now. I mean, just even if you project technology increase at only the pace of us, right? Look at the last-I don't care-50 years. Where were we then? Where are we now? In fact, that's a big deal going on right now. Today is supposed to be some special day. It's what did the president call it, or the White House? I think it's the- What do they call it? Anyway, it's about that movie, Back to the Future, right? So, oh
 
 [00:30:31] William R. Forstchen:  
 Yes, October 21st, 2015 is supposed to be the day from Back to the Future.
@@ -194,7 +194,7 @@ The concept of a space elevator. God, the math for it was worked out by Tsiolkov
 Was that twenty two thousand three hundred
 
 [00:35:39] William R. Forstchen:  
-Twenty two thousand and several hundred miles?
+22,000 and several hundred miles?
 
 [00:35:42] Art Bell:  
 Okay.
@@ -1388,7 +1388,7 @@ All right, got it. Hold it. We'll be right back. This is Midnight in the Desert.
 Midnight matters are best handled by those that understand how to move in the darkness, like Art Bell. To call the show, please dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [02:00:20] Art Bell:  
-To paraphrase one of my own commercials, downside, it looks like these shots were fired at the structure that I'm in. Upside, I'm still here. So good, good evening, everybody. Had some nights on radio, I'll tell you. Doctor William Forstchen, going to learn to pronounce that eventually. Is my guest, and he's a guest on any number of subjects, including space elevators. He calls it pillar to the sky. Doesn't matter. You get the idea, right? On EMPs and their effects, and he's got one line in here, Professor. It says you describe an EMP attack as a first strike weapon, right? I surely understand what a first strike weapon means, but certainly the Russians, for example, or the Chinese, would not use an EMP weapon as a first strike weapon because it would not stop retaliation from us, which would mean the end of their countries, and then ultimately, I'm sure, the end of the world. But I mean, first strike weapon.
+To paraphrase one of my own commercials, downside, it looks like these shots were fired at the structure that I'm in. Upside, I'm still here. So good, good evening, everybody. Had some nights on radio, I'll tell you. Doctor William Forstchen, going to learn to pronounce that eventually, is my guest, and he's a guest on any number of subjects, including space elevators. He calls it pillar to the sky. Doesn't matter. You get the idea, right? On EMPs and their effects, and he's got one line in here, Professor. It says you describe an EMP attack as a first strike weapon, right? I surely understand what a first strike weapon means, but certainly the Russians, for example, or the Chinese, would not use an EMP weapon as a first strike weapon because it would not stop retaliation from us, which would mean the end of their countries, and then ultimately, I'm sure, the end of the world. But I mean, first strike weapon.
 
 [02:01:44] William R. Forstchen:  
 Both with Russia and China, we're back to the MAD paradigm.

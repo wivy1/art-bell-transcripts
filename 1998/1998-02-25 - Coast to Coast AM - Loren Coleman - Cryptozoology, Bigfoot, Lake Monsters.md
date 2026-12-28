@@ -1406,7 +1406,7 @@ Now I have a stroke, so you have to kind of put up with me here.
 You're doing fine.
 
 [01:34:10] Caller 12 (Martha):  
-I was kidnapped at a young age and kept in the closet, or in the closet until out grew the closet, and they left the door open. Used to keep my arms with handcuffs, so they left the door open and I went outside. I didn't know very much.
+I was kidnapped at a young age and kept in the closet, or in the closet until outgrew the closet, and they left the door open. Used to keep my arms with handcuffs, so they left the door open and I went outside. I didn't know very much.
 
 [01:34:36] Art Bell:  
 Wait, wait, wait. May I help you, already, Martha? Who kidnapped you?

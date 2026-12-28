@@ -845,7 +845,7 @@ Right.
 Doesn't mean he can't operate in that area and recruit people who are inside of that terrorist group to work for him. But even being in that area to recruit those assets is going to put him, the CIA officer, at tremendous risk. You're really going to be hanging out on the end of branches, and trust me, there are plenty of guys in the outfit who are more than willing to do that tomorrow, but somebody is going to have to stand up and say that they're politically standing behind that, taking the risk, you know, and that's not where we are. When you get risk aversion, then everybody's going to draw back.
 
 [01:42:16] Art Bell:  
-Right. I had what I guess is a crazy idea. I got so frustrated at the whole damn ISIS thing that I said, why don't we offer a five thousand dollar reward for every ISIS body that somebody drags to a reception point in Iraq. I that comes from frustration. Now, is that a crazy idea?
+Right. I had what I guess is a crazy idea. I got so frustrated at the whole damn ISIS thing that I said, why don't we offer a $5,000 reward for every ISIS body that somebody drags to a reception point in Iraq. I that comes from frustration. Now, is that a crazy idea?
 
 [01:42:44] Charles Faddis:  
 Well, I don't think that I would vote for putting out bounties to start with. You'd probably have a lot of bodies showing up, and then you have some question as to whether they were all ISIS guys.

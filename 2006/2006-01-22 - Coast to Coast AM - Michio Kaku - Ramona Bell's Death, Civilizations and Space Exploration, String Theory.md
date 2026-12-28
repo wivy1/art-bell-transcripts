@@ -237,7 +237,7 @@ And that'll cause an existential shock when people look up at the night sky and 
 Well, I'm not going to be shocked at all. But there are a lot of people who think that life is very rare. In fact, so rare that, well, frankly, we have not yet connected with anybody at the SETI level. We've not received the real signal yet, as far as I know. And these people can make a fairly strong case. That'll make you wonder, anyway, that there might not be others. Life may be so rare that maybe we're it.
 
 [01:00:40] Michio Kaku:  
-Yeah, I don't believe that. If you have a bunch of ants in the country, and they're trying to observe workers building a ten-lane super highway next door.
+Yeah, I don't believe that. If you have a bunch of ants in the country, and they're trying to observe workers building a ten-lane superhighway next door.
 
 [01:00:51] Art Bell:  
 Yes.

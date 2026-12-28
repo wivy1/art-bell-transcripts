@@ -619,7 +619,7 @@ Anyway, let me tell you one more. Oh no, wait. We're running short on time. I do
 Sure.
 
 [00:52:24] Art Bell:  
-If you were walking down a road and you saw a pair of bodiless boots walking toward you. What would you do?
+If you were walking down a road and you saw a pair of bodiless boots walking toward you, what would you do?
 
 [00:52:32] Caller 5 (George):  
 I'd run the other way.
@@ -1792,7 +1792,7 @@ Whatever career highs one would get from this.
 Yeah. And I'm still sort of nervous. I'm thinking, well, I said, okay, since since you can't tell me the address, could you just like come outside and read me the address? Oh, he said I don't like to venture outside. No. Well, okay. I thought, all right. He's been really nice to me as far as he can be. Apparently, he just got a. I said, you really can't tell me the address.
 
 [01:37:41] Art Bell:  
-My point of view, he already knows that you're sightless, and he's trying to scare the hell out of you. Is what it sounds like.
+My point of view, he already knows that you're sightless, and he's trying to scare the hell out of you, is what it sounds like.
 
 [01:37:46] Caller 14:  
 I wasn't sure, but see, I still thought it was a real person.

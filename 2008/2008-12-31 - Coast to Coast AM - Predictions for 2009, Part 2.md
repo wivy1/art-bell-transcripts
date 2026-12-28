@@ -1243,7 +1243,7 @@ And you think that'll be what the New Madrid?
 I don't know what fault line it falls on.
 
 [01:03:50] Art Bell:  
-Right, but it'll be north east. So you dream about that, huh?
+Right, but it'll be northeast. So you dream about that, huh?
 
 [01:03:54] Caller 22:  
 I dream about it. I woke up the other night in a cold sweat thinking about it, and I live in a house that was built in 1924, and I actually woke up thinking the thing it was happening. Honest to God, and I believe this is going to happen before October. Honest to God,

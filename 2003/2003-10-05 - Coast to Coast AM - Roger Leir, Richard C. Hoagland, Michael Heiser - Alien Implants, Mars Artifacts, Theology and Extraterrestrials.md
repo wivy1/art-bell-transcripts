@@ -1706,7 +1706,7 @@ Looks humanoid.
 I would agree that it's part of a number of people make that connection.
 
 [01:37:51] Richard C. Hoagland:  
-Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the 50s and 60s at Harvard. He basically coined the phrase: "If you if you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
+Well, I'm talking fairly like George Gaylord Simpson, who was a huge big biologist back in the '50s and '60s at Harvard. He basically coined the phrase: "If you if you threw the dice again, you might get intelligence, but it wouldn't look anything like us." And that has been the canonical standard. Finding a human face on Mars means it's humanity somewhere involved, and that would be the theological no-no, a la Mister Bell.
 
 [01:38:18] Michael Heiser:  
 Right. It would. It would be. That's accurately stated. It would be the theological no-no. But what I'm saying is there's a logical disconnect there.
@@ -2189,7 +2189,7 @@ Meteorology, meteorological satellites, seeding of hurricanes, urban development
 But as part of it.
 
 [02:04:27] Richard C. Hoagland:  
-As part of it, there is a section on NASA and the subject of extraterrestrial life, and it did two things that were stunning. It predicted that NASA, in the next 20 years, which remember from 59, 69, that's 79, 1979, would find evidence of ruins elsewhere in the solar system, either on the Moon, Mars, or Venus. It didn't say may; it said would. And then it said that the implications of this were that serious consideration should be given to the role of the discovering scientists in making this information known. I believe that Stanley Kubrick and Arthur Clarke's film *2001* was written as a response to Brookings.
+As part of it, there is a section on NASA and the subject of extraterrestrial life, and it did two things that were stunning. It predicted that NASA, in the next 20 years, which remember from '59, '69, that's '79, 1979, would find evidence of ruins elsewhere in the solar system, either on the Moon, Mars, or Venus. It didn't say may; it said would. And then it said that the implications of this were that serious consideration should be given to the role of the discovering scientists in making this information known. I believe that Stanley Kubrick and Arthur Clarke's film *2001* was written as a response to Brookings.
 
 [02:05:18] Art Bell:  
 Well, I'm not sure if you covered this well enough. Exactly, I mean it predicted that it would have extremely serious impact on.

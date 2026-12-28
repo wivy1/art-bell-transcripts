@@ -1552,7 +1552,7 @@ Correcto.
 Nice part of the world.
 
 [02:38:15] Caller 3:  
-Yes, sir. I may have misheard your guest. I thought he said maybe you know the math, 250,000 geniuses or people born every day, and there's eight million geniuses living on the world at this time. I'll disagree with that. I only count four in the entire existence of human beings. But the two questions I have is in his remote viewing, does he see the theory of evolution, A.K.A. the theory of natural selection, or creationism as the beginning of human life? And secondly, does he see the human race in the corporal form as lasting forever?
+Yes, sir. I may have misheard your guest. I thought he said maybe you know the math, 250,000 geniuses or people born every day, and there's 8 million geniuses living on the world at this time. I'll disagree with that. I only count four in the entire existence of human beings. But the two questions I have is in his remote viewing, does he see the theory of evolution, A.K.A. the theory of natural selection, or creationism as the beginning of human life? And secondly, does he see the human race in the corporal form as lasting forever?
 
 [02:39:01] Art Bell:  
 All right. Both fair questions, I suppose. Are you able to say anything about the concept of creation versus evolution?

@@ -1496,7 +1496,7 @@ That's cynical humor.
 It's the echo principle.
 
 [02:00:02] Art Bell:  
-Yeah. It also says here, Mount Rainier in Washington will break up the Cascade ranges. The Pacific rim will shift into little islands. All ocean forms will be extinguished. All of this will throw.
+Yeah. It also says here, Mount Rainier in Washington will break up the Cascade ranges. The Pacific Rim will shift into little islands. All ocean forms will be extinguished. All of this will throw.
 
 [02:00:16] Robert Ghost Wolf:  
 We are looking right now, because to some people that might they might say, well, that's a pretty wild supposition. But you know, we can go back to 1980s when Jacques Cousteau, who they took off the air after he took his stand, turned around and said, 80% of the life in the Mediterranean is dead. 70% of the life in the Atlantic is dead.

@@ -1368,7 +1368,7 @@ Important question: how many are there?
 We don't know the exact number, but there are many. Uh, but it's not gonna cause a population problem, it's sort of --
 
 [02:21:11] Art Bell:  
-We have five billion plus on our planet. Are we talking, tens of thousands, millions --
+We have 5 billion plus on our planet. Are we talking, tens of thousands, millions --
 
 [02:21:17] Courtney Brown:  
 We're probably talking enough to populate a reasonable city.

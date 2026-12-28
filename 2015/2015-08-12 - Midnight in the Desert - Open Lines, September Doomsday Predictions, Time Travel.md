@@ -1725,7 +1725,7 @@ Like you know, all of a sudden it's August. It was just Christmas. It seems like
 Yeah,
 
 [01:19:10] Caller 14 (Pete):  
-And I remember when I started feeling this. I lived in California at the time, and some old timers down on the boat. I lived on a boat. Would tell me it's just because you're getting old.
+And I remember when I started feeling this. I lived in California at the time, and some old timers down on the boat - I lived on a boat - would tell me it's just because you're getting old.
 
 [01:19:20] Art Bell:  
 Well, but there is something to that.
@@ -2484,7 +2484,7 @@ Mhm.
 I got a wonderful shock earlier. I got a check from London, from Barclays Bank, and I, you know, when I looked, I thought, eh, you know, $390. What's that, right?
 
 [01:54:38] Caller 22 (Nicholas):  
-It's a dollar fifty-six.
+It's $1.56.
 
 [01:54:39] Art Bell:  
 You bet it is, boy. I went to the bank and I went, yeah, hey. So, God bless the pound.

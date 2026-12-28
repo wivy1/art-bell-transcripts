@@ -653,7 +653,7 @@ Because I mean, I explained a one is the end is nigh. It doesn't get any worse t
 Oh well. All right then. I was just adding these zeros or one, trying to be optimistic here in some fashion.
 
 [00:40:33] Art Bell:  
-You mean leaving like a thousandth of a something? I have to have ten percent open.
+You mean leaving like a thousandth of a something? I have to have 10% open.
 
 [00:40:40] Caller 12:  
 Exactly, I need some shred of hope here. By the way, I was kind of curious in reading about the nuclear waste, which would be placed in Nevada. Did they not just have an earthquake that went that would have been direct?
@@ -1795,7 +1795,7 @@ Yes, I'd like to ask the guest. He seemed to have left out the military threat, 
 Okay. There's China. There's Cuba. There's North Korea, and then there's the terror mongers. But yeah, okay. You wanna talk about China or even even even Russia for that matter?
 
 [02:19:25] Gerald Celente:  
-Well, you know, they're minimal threats compared to you know who we are and what we have, and we have a military budget around $400 billion. You know, I think China's is around 17 to 20 billion now, maybe 35, depending on whose number you look at. And Russia, of course, is probably down in under $10 billion. I mean, they're no match. And I always get a kick out of you know, like you know, the North Korea has missiles. So what? You know, we got the thirty thousand of them, and we can make the country dust in six seconds.
+Well, you know, they're minimal threats compared to you know who we are and what we have, and we have a military budget around $400 billion. You know, I think China's is around 17 to 20 billion now, maybe 35, depending on whose number you look at. And Russia, of course, is probably down in under $10 billion. I mean, they're no match. And I always get a kick out of you know, like you know, the North Korea has missiles. So what? You know, we got the 30,000 of them, and we can make the country dust in six seconds.
 
 [02:20:01] Art Bell:  
 Well, the ones that would worry about that would be the South Koreans.

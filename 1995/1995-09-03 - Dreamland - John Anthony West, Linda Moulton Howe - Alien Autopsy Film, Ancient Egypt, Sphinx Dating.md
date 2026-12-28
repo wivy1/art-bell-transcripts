@@ -141,7 +141,7 @@ I can't repeat it.
 He said,
 
 [00:17:09] Barry Goldwater (recording):  
-"Don't ever ask me that again, and don't ever talk about it to anybody. I don't want to hear you ever mention it." Now I, I can't - I won't sit here and say I believe in UFOs, but I can tell you this: there's about two billion planets in this universe that we know about. How many other universes are there? We don't know. Nobody can tell me that this is the only planet of two billion on which there are living things like people.
+"Don't ever ask me that again, and don't ever talk about it to anybody. I don't want to hear you ever mention it." Now I, I can't - I won't sit here and say I believe in UFOs, but I can tell you this: there's about 2 billion planets in this universe that we know about. How many other universes are there? We don't know. Nobody can tell me that this is the only planet of 2 billion on which there are living things like people.
 
 [00:17:54] Art Bell:  
 All right, well there you've got it. In the words of Barry Goldwater, no more an urban legend. Now you know he said it. Imagine that as a response to a U.S. senator from a U.S. Air Force general. Imagine that.

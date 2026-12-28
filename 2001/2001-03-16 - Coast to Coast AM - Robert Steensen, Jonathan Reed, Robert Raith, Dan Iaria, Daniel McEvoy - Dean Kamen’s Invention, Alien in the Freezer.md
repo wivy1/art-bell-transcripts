@@ -2351,7 +2351,7 @@ Not at this time, Art. I he's on in years. His wife has passed away, and at this
 He doesn't want to be assaulted by the press.
 
 [03:14:14] Daniel McEvoy:  
-Absolutely not, and that was one of the rules that we made in beginning the investigation. That I would respect the confidentiality of the people that I spoke to.
+Absolutely not, and that was one of the rules that we made in beginning the investigation: that I would respect the confidentiality of the people that I spoke to.
 
 [03:14:24] Art Bell:  
 All right,

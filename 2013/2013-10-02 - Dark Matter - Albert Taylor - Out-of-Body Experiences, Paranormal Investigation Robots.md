@@ -1106,7 +1106,7 @@ Well, that's a good question, but you got to remember, at least you don't have t
 Okay, so like it would then capture a Bigfoot attack, then.
 
 [02:50:16] Albert Taylor:  
-Yes, and that's what I was sharing with Art earlier. Is even if it gets destroyed, it's going to be the best 30 seconds you've ever seen in your life.
+Yes, and that's what I was sharing with Art earlier, is even if it gets destroyed, it's going to be the best 30 seconds you've ever seen in your life.
 
 [02:50:24] Caller 9:  
 Yeah, because I don't know if you saw. There's a picture on the website of a of like a Bigfoot face, and it's just it's incredible.

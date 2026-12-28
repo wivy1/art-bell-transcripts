@@ -488,7 +488,7 @@ Well, he basically felt that tomorrow never comes, and the past is dead, and you
 Wow.
 
 [00:54:27] John Hogue:  
-Three hundred and fifty of which are in English, and I have perused through all of them and gathered. What I usually do in my work is I gather anything that's prescient or prophetic, and I put it on a little card. I have this big wall in my flat where where I have it's all cork, and I just pin them all up on the wall, and then I use use my bit of dyslexia in a way that's very helpful, and that is that you can see things vertically and backwards and forwards a lot easier when you're a bit dyslexic.
+350 of which are in English, and I have perused through all of them and gathered. What I usually do in my work is I gather anything that's prescient or prophetic, and I put it on a little card. I have this big wall in my flat where where I have it's all cork, and I just pin them all up on the wall, and then I use use my bit of dyslexia in a way that's very helpful, and that is that you can see things vertically and backwards and forwards a lot easier when you're a bit dyslexic.
 
 [00:55:02] Art Bell:  
 So, if a large event occurs, you go to the wall.
@@ -562,7 +562,7 @@ We're actually having angel mania across America right now.
 [00:59:39] John Hogue:  
 It's one of the many symptoms of kind of, you know, some somewhat authentic and mostly mass hysterical events that are going to be common in the next seven or so years concerning millennial feelings.
 
-Now, certainly, I- my own studies of the occult and astral projection. I mean, at one time, I was even one of the fifty thousand or so white mice in the experiment that Robert Monroe was doing with the Gateway Program.
+Now, certainly, I- my own studies of the occult and astral projection. I mean, at one time, I was even one of the 50,000 or so white mice in the experiment that Robert Monroe was doing with the Gateway Program.
 
 [01:00:14] Art Bell:  
 Oh, I know all about- I interviewed Robert.

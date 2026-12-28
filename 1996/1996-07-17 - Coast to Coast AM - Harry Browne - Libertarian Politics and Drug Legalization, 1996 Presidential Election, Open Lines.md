@@ -1785,7 +1785,7 @@ Yes, I'm calling from Tucson.
 Yes, sir.
 
 [03:21:55] Caller 21:  
-Yes. I had a few things I wanted to talk about. First of all, it was relating to I called a few Dreamland ago. about the men in black phenomena. I was just wondering if you ever had any experience with that, or if you know anybody who has.
+Yes. I had a few things I wanted to talk about. First of all, it was relating to I called a few Dreamland ago about the men in black phenomena. I was just wondering if you ever had any experience with that, or if you know anybody who has.
 
 [03:22:08] Art Bell:  
 No.

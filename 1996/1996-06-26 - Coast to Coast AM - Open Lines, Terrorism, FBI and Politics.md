@@ -1258,7 +1258,7 @@ I don't blame him. I don't blame him. People have called me and said, "Thank you
 [01:23:35] Art Bell:  
 And I bid you a very good morning. I'm Art Bell, and this is Coast to Coast AM. We are talking of many things. Actually, in a way, politics once again, but from a different slant. I'm kind of just all disgusted with everybody politically today. I watched the hearings yesterday, such as they were, in and out, preempted consistently on CNN by scenes of the president repeating again and again and again and again, saying, "When you attack one American, you attack them all." While true, didn't need to be said that many times. Didn't need to interrupt the hearing that many times. I saw that crater in Saudi Arabia about 25 times during the time I should have been able to see the hearings. And what I did see of the hearings, I thought was ridiculous, ridiculous. I never did really find out, and I've had a lot of different stories on who did hire Mr. Livingstone, who yesterday, right in the middle of hearings, resigned from his White House position, followed by a statement of surprise, possibly even shock, from the White House.
 
-Right, Art. I'm reviewing a tape of today's hearing. It is Representative Christopher Shays, Republican of Connecticut, which asked the question of Mr. Livingstone and Mr. Kennedy, "Who hired you, Mr. Livingstone?" He replied, "Mr. Kennedy, Shays, Mr. Kennedy, did you hire Mr. Livingstone?" Kennedy implied it was Vince Foster who hired Livingstone. The heated exchange took three minutes, thirty-two seconds. At one point, Shays says, "Mr. Kennedy, I will use all of my time for you to answer this one simple question." And so, apparently, it really, really never did get get answered, unless you want to believe that it was Vince Foster.
+Right, Art. I'm reviewing a tape of today's hearing. It is Representative Christopher Shays, Republican of Connecticut, which asked the question of Mr. Livingstone and Mr. Kennedy, "Who hired you, Mr. Livingstone?" He replied, "Mr. Kennedy, Shays, Mr. Kennedy, did you hire Mr. Livingstone?" Kennedy implied it was Vince Foster who hired Livingstone. The heated exchange took 3 minutes, 32 seconds. At one point, Shays says, "Mr. Kennedy, I will use all of my time for you to answer this one simple question." And so, apparently, it really, really never did get get answered, unless you want to believe that it was Vince Foster.
 
 And I marvelled. I absolutely marvelled. Now, you see, I never saw that part. I guess I didn't stay up late enough to see the part where they finally asked Mr. Livingstone. But I was wondering why didn't they do that at the beginning? They asked everybody else who absolutely refused to answer with a yes or no. Every one, every last one of them, to the extreme frustration of the chairman, who was going nuts, and then getting criticised because he was going nuts, trying to get a yes or no answer out of somebody. And so the whole thing was a charade. And then CNN made it more of a charade, in my opinion, by cutting out constantly to go and review things that we had seen 43 times already. So I was pretty angry yesterday, and that's probably reflected in what I'm saying this morning. I'm not happy. I'm not happy. Not a happy camper. 
 
@@ -2427,7 +2427,7 @@ Yeah, they had this thing on TV one time, and the Starlite- it's like some sort 
 Yeah.
 
 [02:36:12] Caller 36 (Karen):  
-And it can't be destroyed. And supposedly, like NASA offered him like sixteen million for the copyright on it.
+And it can't be destroyed. And supposedly, like NASA offered him like 16 million for the copyright on it.
 
 [02:36:23] Caller 36 (Karen):  
 It's kind of interesting. I don't know. I've never heard of anything since then.
@@ -2556,7 +2556,7 @@ We're hoping that the senior management of the HMOs will find themselves cut by 
 Well, you do the real research and the real science, and you'll get people to look. But it's not going to be cheap.
 
 [02:40:40] Caller 38 (Terrence):  
-No, I we've calculated, done the numbers, and that's about seventeen million to do ten conditions.
+No, I we've calculated, done the numbers, and that's about 17 million to do ten conditions.
 
 [02:40:45] Art Bell:  
 I bet.

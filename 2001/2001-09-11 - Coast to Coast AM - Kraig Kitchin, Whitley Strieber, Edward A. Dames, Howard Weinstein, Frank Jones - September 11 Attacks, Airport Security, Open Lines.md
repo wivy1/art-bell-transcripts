@@ -1438,7 +1438,7 @@ On MSNBC earlier today, they said when they built them, they were tested to with
 So I had heard, yes.
 
 [01:58:16] Caller 23 (Brandi):  
-The ones that we have now are bigger, and they learned from the bombing in '93 that what they need to do is hit in the middle and then destabilize the middle so that the weight of the top brings it down, plus the there was enough fuel. It was pretty much you know a flying bomb, and they fly it into it and they start this huge fire. And once the temperature gets to eight or nine hundred degrees in there, then the structural steel begins to get-
+The ones that we have now are bigger, and they learned from the bombing in '93 that what they need to do is hit in the middle and then destabilize the middle so that the weight of the top brings it down, plus the there was enough fuel. It was pretty much you know a flying bomb, and they fly it into it and they start this huge fire. And once the temperature gets to 8 or 9 hundred degrees in there, then the structural steel begins to get-
 
 [01:58:46] Art Bell:  
 Right.

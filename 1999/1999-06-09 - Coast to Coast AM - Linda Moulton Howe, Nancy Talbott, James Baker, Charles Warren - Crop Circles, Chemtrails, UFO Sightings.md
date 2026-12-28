@@ -202,7 +202,7 @@ Right, and these contrails, well, at least the contrails that form the checkerbo
 Most planes are up at about 33,000 feet, somewhere in that vicinity. You would estimate these to be how much lower?
 
 [00:27:53] Charles Warren:  
-I would say that these were between 15 and 19,000.
+I would say that these were between 15 and 19 thousand.
 
 [00:27:57] Linda Moulton Howe:  
 Now, Chuck, did you try to get in touch with any airport or agency about this strange pattern?

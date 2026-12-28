@@ -794,7 +794,7 @@ Hello, this is Fritz calling.
 When Shirley MacLaine's five-hour television special Out on a Limb was aired way back in January of '87, some of her highlights was astral projection. It did make a lot of waves. Of course, her book with the same title did make the radio and television interview circuit years before that, and many, many millions of people were exposed to the OBE subject. Now, Robert, we need another catalyst to push that subject to the people's attention. After all, they could join the Cosmic College for free.
 
 [01:10:18] Robert Monroe:  
-Yes, indeed. Well, we have not made a big point of being widely known yet. We did a slight study to indicate how many people users have been used as a method that we have available and put forth out of demand, but not out of advertising. And we figure that there have been a little over two and a half million users of these various types of exercises on tape that we put out through the years. And these are a means of beginning to do the very things that you're talking about,
+Yes, indeed. Well, we have not made a big point of being widely known yet. We did a slight study to indicate how many people users have been used as a method that we have available and put forth out of demand, but not out of advertising. And we figure that there have been a little over 2.5 million users of these various types of exercises on tape that we put out through the years. And these are a means of beginning to do the very things that you're talking about,
 
 [01:11:08] Art Bell:  
 Mr. Monroe. I recall he mentioned Shirley MacLaine.

@@ -427,7 +427,7 @@ Right. I wonder. You know, every time I see it, and I get a lot of emails, so I 
 I wonder too. But you know, as familiar as the pigeon drop thing is, and this year we're still seeing them at different banks and savings and loans around town near Anethas, and you know, it makes you wonder: how do people continue to fall for this stuff,
 
 [00:40:08] Art Bell:  
-I don't know, but they do. If they send out one million, you just know two people are going to go for it, sir.
+I don't know, but they do. If they send out 1 million, you just know two people are going to go for it, sir.
 
 [00:40:14] Caller 8:  
 Absolutely,
@@ -565,7 +565,7 @@ Well, no bobcat would bring anywhere from three to seven hundred dollars. That p
 Yeah, that's not bad.
 
 [00:48:06] Bugs:  
-And a coyote is bringing like forty, fifty bucks apiece, and then we'd go out. And to be honest with you, we it was a little more than a hobby. We were real serious about it, right? And we hunted many, many nights all over this country.
+And a coyote is bringing like 40, 50 bucks apiece, and then we'd go out. And to be honest with you, we it was a little more than a hobby. We were real serious about it, right? And we hunted many, many nights all over this country.
 
 [00:48:20] Art Bell:  
 Were you making your living that way then?
@@ -2434,7 +2434,7 @@ All right. How much is it?
 Hell, I don't know what they're charging right now. I have no idea. I think it's ten ninety or ten dollars. I believe it is.
 
 [02:34:19] Art Bell:  
-All of ten bucks. All right.
+All of 10 bucks. All right.
 
 [02:34:20] Robert W. Morgan:  
 Yeah.
@@ -3034,7 +3034,7 @@ Exactly. Well, it was their hunting grounds. You know, we put up no trespassing 
 Caller, yes.
 
 [03:02:12] Caller 15:  
-Well, you know, we heard some sounds the first night there. We heard it sounded like a mountain lion. Is what we thought they were. Approximately four or five of them that surrounded us in this high country basin, and after upon seeing that mule deer bucket and getting dispatched of that easily, and these creatures weren't small. At first, we thought it was a bear, but when it stood erect and picked this mature buck up that probably weighed two fifty, and put it over its shoulder, I would estimate that they were probably eight and a half feet tall. Both of them, dark haired. That's all we can tell.
+Well, you know, we heard some sounds the first night there. We heard it sounded like a mountain lion, is what we thought they were. Approximately four or five of them that surrounded us in this high country basin, and after upon seeing that mule deer bucket and getting dispatched of that easily, and these creatures weren't small. At first, we thought it was a bear, but when it stood erect and picked this mature buck up that probably weighed two fifty, and put it over its shoulder, I would estimate that they were probably eight and a half feet tall. Both of them, dark haired. That's all we can tell.
 
 [03:02:52] Art Bell:  
 Did you happen to take a look at the pictures on my website?
@@ -3148,7 +3148,7 @@ Rocks and rubber bullets. Look, we'll really get off. We start down the road.
 I get you in all kinds of trouble.
 
 [03:06:20] Art Bell:  
-Yes, absolutely, you do. I'll go to the next line. Is what I'll do. Wildcard line, you're on the air with Robert W. Morgan. Hello.
+Yes, absolutely, you do. I'll go to the next line, is what I'll do. Wildcard line, you're on the air with Robert W. Morgan. Hello.
 
 [03:06:27] Caller 16 (Emily):  
 Hello.
@@ -3559,7 +3559,7 @@ All right, Robert. What a program, huh?
 Yeah, we have some fun, don't we?
 
 [03:33:12] Art Bell:  
-Well, guess that's one way to put it. All right, the number for the incredible cassette that Robert has available is 1-888-295-2787. That's 1-888-295-2787. Ten bucks or something worth every penny. Robert, thank you so much for being here.
+Well, guess that's one way to put it. All right, the number for the incredible cassette that Robert has available is 1-888-295-2787. That's 1-888-295-2787. 10 bucks or something worth every penny. Robert, thank you so much for being here.
 
 [03:33:33] Robert W. Morgan:  
 Anytime.

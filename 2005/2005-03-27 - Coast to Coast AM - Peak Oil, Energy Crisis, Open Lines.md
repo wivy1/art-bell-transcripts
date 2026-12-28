@@ -1003,7 +1003,7 @@ Hey, you know, I was-I think it was Alex Jones on his website. I was reading tha
 Yes, probably true.
 
 [01:17:02] Caller 14:  
-And he quoted, I believe, it was something like two point one million barrels a day that they use. And I thought that was rather interesting because, you know, you talked about going to war over oil. I think we, depending on who's in office, who the president is, I think they do it in a heartbeat.
+And he quoted, I believe, it was something like 2.1 million barrels a day that they use. And I thought that was rather interesting because, you know, you talked about going to war over oil. I think we, depending on who's in office, who the president is, I think they do it in a heartbeat.
 
 [01:17:23] Art Bell:  
 So do I.

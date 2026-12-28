@@ -62,7 +62,7 @@ Well, some are secrets, but the thing is, is that some can be grown here in the 
 See, you're not exactly opening up with me here.
 
 [00:23:29] Caller 1 (Greg):  
-Okay, there's certain plants that are known, but are not grown in the United States yet. But the thing is, is that they grow them in other parts of the world. I mean, the thing is, is that here's the difference between, say, the way that bio diesel is made now. That's used as heat. We don't use the heat process. We use a chemical process.
+Okay, there's certain plants that are known, but are not grown in the United States yet. But the thing is, is that they grow them in other parts of the world. I mean, the thing is, is that here's the difference between, say, the way that biodiesel is made now. That's used as heat. We don't use the heat process. We use a chemical process.
 
 [00:23:53] Art Bell:  
 Okay.

@@ -744,7 +744,7 @@ That's right. We're going to cross that path.
 I understand.
 
 [01:13:10] Earl Crockett:  
-Okay. The Earth may- the path may be- have been 77 million. It may have been five million. It may have been some million. But we'll cross that path at the point that we're going to cross that path sometime in September area.
+Okay. The Earth may- the path may be- have been 77 million. It may have been 5 million. It may have been some million. But we'll cross that path at the point that we're going to cross that path sometime in September area.
 
 [01:13:26] Art Bell:  
 Yes.

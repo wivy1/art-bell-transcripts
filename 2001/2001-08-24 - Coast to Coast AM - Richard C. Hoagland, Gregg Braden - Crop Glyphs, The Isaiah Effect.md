@@ -227,7 +227,7 @@ Now look at the scale of people. You know, there's five foot, six foot people.
 Yeah, I see them in there. Yeah.
 
 [00:10:29] Richard C. Hoagland:  
-Now what? What the photographer did, Mr. Mallet did, is he stood right on the tram line, which is the center line.
+Now what? What the photographer did, Mr. Mallett did, is he stood right on the tram line, which is the center line.
 
 [00:10:34] Art Bell:  
 Yes.
@@ -1097,7 +1097,7 @@ Well, it does look different, and this is where my. The bulk of my adult life ha
 Right.
 
 [00:59:45] Gregg Braden:  
-And as we begin to the aging process that begins at birth, we begin to lose the qualities of that fifth element of DNA, and that many researchers now are believing is is responsible for the aging and diseaseing that we're seeing. So up to 6% of the cytosine bases at birth are of this fifth type of DNA. And this glyph is showing an altered DNA. And if we look at this as an embryonic image rather than as an alien or an off planet image, it may be telling us something very important about ourselves. And this context, when we look back at the glyphs that have occurred primarily in England and all over the world since 1994, there is a recurrent theme. Whether it's through the language of electronics or sacred geometry or planetary science and cosmology, all of them keep pointing back to us, telling us something about ourselves. And I think this particular glyph may just be a Rosetta stone of glyphs. And once we understand this, I think the others are going to make tremendously more sense to us.
+And as we begin to the aging process that begins at birth, we begin to lose the qualities of that fifth element of DNA, and that many researchers now are believing is is responsible for the aging and diseasing that we're seeing. So up to 6% of the cytosine bases at birth are of this fifth type of DNA. And this glyph is showing an altered DNA. And if we look at this as an embryonic image rather than as an alien or an off planet image, it may be telling us something very important about ourselves. And this context, when we look back at the glyphs that have occurred primarily in England and all over the world since 1994, there is a recurrent theme. Whether it's through the language of electronics or sacred geometry or planetary science and cosmology, all of them keep pointing back to us, telling us something about ourselves. And I think this particular glyph may just be a Rosetta stone of glyphs. And once we understand this, I think the others are going to make tremendously more sense to us.
 
 [01:01:03] Art Bell:  
 Well, with the intricate detail and sublime differences between what was sent and what has been received and now recognized as received, it almost seems impossible to me that human beings could have done this. I suppose it's got to be within the realm of possibility. But for me, it's easy, much easier to believe it's either A, alien, or B, a message from time, either our own far past or our own distant future, or I don't know, almost anything other than a couple of guys with boards and chains. I just, I don't buy that. Do you?

@@ -380,7 +380,7 @@ No sharks.
 Hm.
 
 [00:18:10] Richard C. Hoagland:  
-Meaning it melted and under the twenty-four pounds, you know. Tell you what, everybody does an experiment now. You get a candle out and you get a plastic soda straw, and you put the soda straw so that the candle is in the middle of it. And when it's beginning to melt, you pull the soda straw apart.
+Meaning it melted and under the 24 pounds, you know. Tell you what, everybody does an experiment now. You get a candle out and you get a plastic soda straw, and you put the soda straw so that the candle is in the middle of it. And when it's beginning to melt, you pull the soda straw apart.
 
 [00:18:27] Art Bell:  
 Right.

@@ -973,7 +973,7 @@ And it's not easy to jam, and they work pretty good on low power. But once again
 Well, it is, and so my question was simply: Is there any expectation that technology is going to improve, and it will get better?
 
 [01:17:30] Roger Tolces:  
-I think the more they saturate us with the cell sites, and the better the links, then the better the quality. But the price to be paid for that is that you're putting all this 2.4 gigahertz and or actually 1.960 gigahertz and 800 800 megahertz up against your brain, and the more you put this stuff in the environment, the more you're going to suffer physically.
+I think the more they saturate us with the cell sites, and the better the links, then the better the quality. But the price to be paid for that is that you're putting all this 2.4 gigahertz and or actually 1.960 gigahertz and 800, 800 megahertz up against your brain, and the more you put this stuff in the environment, the more you're going to suffer physically.
 
 [01:17:56] Art Bell:  
 Well, okay, let's jump on that one. I have heard many rumors that one gig and up would be dangerous to the human brain. What do you really think, Roger? Do you really think it is that dangerous that people need to be alarmed about it and not use a cell phone unless there is an emergency? That kind of alarm, do you think, or what?

@@ -452,7 +452,7 @@ The first autopsy, I have not myself seen yet. I have talked to quite a few peop
 All right. But- and yet you've seen an additional what, 18 minutes, in which you've seen what you call wreckage.
 
 [00:24:59] Bob Shell:  
-The wreckage itself is only about two and a half minutes worth film.
+The wreckage itself is only about two and a half minutes' worth film.
 
 [00:25:03] Art Bell:  
 About two and a half minutes.
@@ -1798,7 +1798,7 @@ Yes, sir. Because all that stuff went through the project coordination officer o
 Right?
 
 [01:49:44] Art Bell:  
-All right, caller. Thank you. There is that, isn't there, Bob? Do you think there might be a way to press the government to open what's at Wright Pat?
+All right, caller. Thank you. There is that, isn't there, Bob? Do you think there might be a way to press the government to open what's at Wright-Patt?
 
 [01:49:55] Bob Shell:  
 Well, one of the first things I did when I got the cameraman's statement and access to some information from the cameraman, which has not been made public yet, was to take the information provided by the cameraman and use it as the basis to file a large number of Freedom of Information Act requests.
@@ -2423,7 +2423,7 @@ Well, actually, we have a newscast that comes up at about six thirty. That's whe
 In fact, the governor made a decision after receiving the reports and indicating that preparations in the Virgin Islands should be completed before 5 a.m. Tuesday. That's this morning when the 50 mile an hour winds are expected to reach Saint Croix and impact Saint Thomas. According to the Weather Service, the onset of the 50 mile an hour winds for the territory are expected around 12 noon today, and at that time all residents should remain indoors in shelters. 75 mile an hour winds will begin to affect the territory at 4 p.m. today.
 
 [02:25:01] Lee Carle:  
-Art, I'm reading from an official communique from Government House and from Governor Roy Schneider. The Red Cross has begun preparing shelters for evacuation process. Shelters on Saint Croix will be open at 4 a.m. That's this morning already for those voluntarily choosing to evacuate their homes. Saint Thomas shelters are open at six o'clock this morning. That's a twenty-five minutes or so away. And on Saint John, the shelters are open at 7 a.m.
+Art, I'm reading from an official communique from Government House and from Governor Roy Schneider. The Red Cross has begun preparing shelters for evacuation process. Shelters on Saint Croix will be open at 4 a.m. That's this morning already for those voluntarily choosing to evacuate their homes. Saint Thomas shelters are open at six o'clock this morning. That's a 25 minutes or so away. And on Saint John, the shelters are open at 7 a.m.
 
 [02:25:27] Lee Carle:  
 Of course, for those of you who don't know the Caribbean and know the American Virgin Islands, Saint John is our smaller island, more pristine. But there are a number of residents there, of course, and they're listening right now, as well as Saint Croix and all of the islands.
@@ -2799,7 +2799,7 @@ All right
 at the map up there to figure out, you know, who was how close and where she's at? Nome is just as far as Fairbanks and Anchorage.
 
 [02:49:38] Art Bell:  
-Right, but KFAR in Fairbanks is on 660 on the dial with ten with ten thousand watts. Oh,
+Right, but KFAR in Fairbanks is on 660 on the dial with ten with 10,000 watts. Oh,
 
 [02:49:46] Caller 22:  
 by the way, that's the thing I really enjoyed about it. I was tuning at about 9 o'clock Saturday night.

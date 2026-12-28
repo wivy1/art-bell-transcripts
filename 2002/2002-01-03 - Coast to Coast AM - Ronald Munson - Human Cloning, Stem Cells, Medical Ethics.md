@@ -1646,7 +1646,7 @@ Well,
 In principle, it's possible.
 
 [02:17:13] Art Bell:  
-If in fact that is true. Then would it not, again, benefit somebody with the ego to do it, to have their cells preserved as you would hamburger meat in the freezer?
+If in fact that is true, then would it not, again, benefit somebody with the ego to do it, to have their cells preserved as you would hamburger meat in the freezer?
 
 [02:17:28] Ronald Munson:  
 But what good would it do them? That's like saying, if we all had an identical twin and we died, we would still live on. But that's not true.

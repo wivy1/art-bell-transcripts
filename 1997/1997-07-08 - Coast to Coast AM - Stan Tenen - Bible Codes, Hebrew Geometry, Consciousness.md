@@ -1367,7 +1367,7 @@ Well, yeah, I was hoping that Art would give me an opportunity to give out infor
 All right, go right through that. Yes, do it now.
 
 [02:39:51] Stan Tenen:  
-Okay. Well, best and easiest way is if you can get up on the internet. We have a website. It's the normal prefixes, and then www. Meru, M-E-R-U, Mary Edward Raygun Upside. Dot org, O-R-G. We're a nonprofit, so we get an org designation.
+Okay. Well, best and easiest way is if you can get up on the internet. We have a website. It's the normal prefixes, and then www.meru, M-E-R-U, Mary Edward Raygun Upside. Dot org, O-R-G. We're a nonprofit, so we get an org designation.
 
 [02:40:12] Caller 7 (John):  
 Right.

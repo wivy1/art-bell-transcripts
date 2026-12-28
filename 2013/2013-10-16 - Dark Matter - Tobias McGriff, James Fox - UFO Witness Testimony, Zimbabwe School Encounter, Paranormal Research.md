@@ -891,7 +891,7 @@ I licensed footage from Out of the Blue for that special.
 Yeah, and there's some pretty credible evidence that he was asked to back off on multiple occasions. And you know, one month later, he's you know diagnosed with cancer. Admittedly, he was a smoker, but or had been. He was a former smoker, but
 
 [02:18:48] Art Bell:  
-Actually he had restarted. Is what happened. He went on the air and explained that during 9/11 he restarted.
+Actually he had restarted is what happened. He went on the air and explained that during 9/11 he restarted.
 
 [02:18:56] Tobias McGriff:  
 Yeah, so I mean, but there's, but I do find it, I do find it odd, especially when James talks about the preponderance of evidence. When you put that against so many other people that have all of a sudden developed cancer, when they start digging into these kinds of things, you have to wonder. Well, I do anyway.

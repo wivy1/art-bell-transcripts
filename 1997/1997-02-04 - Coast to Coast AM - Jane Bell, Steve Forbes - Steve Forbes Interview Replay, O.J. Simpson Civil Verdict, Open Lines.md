@@ -280,7 +280,7 @@ And so you couple that, as a matter of fact, that Clinton had not increased taxe
 The president will give his State of the Union address tonight. I am told that one of the things he will propose is a $98 billion tax cut for American families. And the Republicans initially seemed to say, hey, right on, but now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?
 
 [00:27:53] Steve Forbes (recording):  
-Well, you always have to read the fine print with this president, and there are a lot of small tax increases apparently that they're going to propose, tens of billions of dollars worth, and also too we do need a cut in the capital gains tax if we're to have this economy continue to grow and create new jobs.
+Well, you always have to read the fine print with this president, and there are a lot of small tax increases apparently that they're going to propose, tens of billions of dollars' worth, and also too we do need a cut in the capital gains tax if we're to have this economy continue to grow and create new jobs.
 
 [00:28:13] Art Bell (recording):  
 All right. Well, in that category, he is apparently going to propose up to a $500,000 one-time capital gains tax cut for the sale of a house.
@@ -5235,7 +5235,7 @@ With a psych background, I'm sure you're going to stay on top of it.
 Well, I'll certainly see what I can do.
 
 [03:24:39] Caller 80 (Don):  
-And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in '88. Back then it was like less than 5,000 people. I know it's up to around twenty-eight thousand.
+And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in '88. Back then it was like less than 5,000 people. I know it's up to around 28,000.
 
 [03:24:53] Art Bell:  
 23,000, according to the newspaper last week.

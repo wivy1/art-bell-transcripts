@@ -1215,7 +1215,7 @@ I mentioned once more my 800 number for ordering the books. It's 800-715-9993, a
 Okay, to the phones we go. First-time caller line, you're on the air with Dr. LaViolette. Hi.
 
 [02:17:40] Caller 1 (Mitch):  
-Hello, Art. This is Mitch in Reno, listening to seven eighty on K H.
+Hello, Art. This is Mitch in Reno, listening to 780 on K H.
 
 [02:17:42] Art Bell:  
 Yes, sir.

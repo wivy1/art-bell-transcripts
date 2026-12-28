@@ -462,7 +462,7 @@ And people reported something truly bizarre. I have no reason to believe at this
 Let me just play, if I may, a short one-minute cut of what was reported to us tonight, the 2nd of February, from northeastern Seattle. Here we go.
 
 [00:31:18] Unknown Speaker 2 (recording):  
-Point Way and 65th Street in Seattle. In Seattle, and I was in my living room and heard such a huge roaring noise, not a thumping, but a very huge roaring noise, so loud that I stepped out onto my deck. At which point I saw two craft flying south-south east. My deck also faces south-south east. These two craft were flying so low and so close together, and they were both identical-looking, cigar-shaped, with white flashing lights at the tip of the cigar shape, both tips, both ends of the cigar shape, and four or five lights in the center, also white but not flashing. And above the center of each craft, their red flashing lights above the center of each craft.
+Point Way and 65th Street in Seattle. In Seattle, and I was in my living room and heard such a huge roaring noise, not a thumping, but a very huge roaring noise, so loud that I stepped out onto my deck. At which point I saw two craft flying south-southeast. My deck also faces south-southeast. These two craft were flying so low and so close together, and they were both identical-looking, cigar-shaped, with white flashing lights at the tip of the cigar shape, both tips, both ends of the cigar shape, and four or five lights in the center, also white but not flashing. And above the center of each craft, their red flashing lights above the center of each craft.
 
 [00:32:22] Peter Davenport:  
 That's what was reported.
@@ -1731,7 +1731,7 @@ Yes.
 Did you hear? She of course she was coming home from church on a bicycle, got slammed by a truck and thrown 60 feet. She was dead,
 
 [01:46:36] Art Bell:  
-And she went to. You know, do I want to say hell? She saw. She said. Parts of the place that she went to. Had to be hell. And she was also with the light. It was a remarkable, remarkable thing to hear that interview, and. She talked about. Agonizing thousands and millions of bodies and agony and that sort of thing. Is. Is that the hell you think you know?
+And she went to. You know, do I want to say hell? She saw. She said. Parts of the place that she went to had to be hell. And she was also with the light. It was a remarkable, remarkable thing to hear that interview, and. She talked about. Agonizing thousands and millions of bodies and agony and that sort of thing. Is. Is that the hell you think you know?
 
 [01:47:12] Kathleen A. Keating:  
 It is. It's perpetual. There have been visionaries that have written extensive documents on hell. They've been permitted to see it, and the torture that goes there is just incredible. You know, you would think that people like Hitler that ended up there-I mean, this one author or seer has talked about it-that he is punished even more in hell because of all the people he killed that went to heaven. There's that kind of-it's-and that's what we're dealing with the antichrist. There is so much evil that we as human beings cannot comprehend.

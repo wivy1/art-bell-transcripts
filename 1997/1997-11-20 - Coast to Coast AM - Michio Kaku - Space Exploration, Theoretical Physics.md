@@ -1574,7 +1574,7 @@ Yeah. So I agree.
 Otherwise, there's 185 Hitlers running around.
 
 [02:53:01] Art Bell:  
-Well, rest easy. Then we're well on our way. Is what I would say. We have gone from, of course, economies lead political change, and if you look at the way our economies have developed, we have gone from trading with the guy next door to towns trading with each other, counties, cities, states, regions, and now nations. The progression is obvious and well documented, and political change will follow close behind. Would you agree, Doctor?
+Well, rest easy. Then we're well on our way, is what I would say. We have gone from, of course, economies lead political change, and if you look at the way our economies have developed, we have gone from trading with the guy next door to towns trading with each other, counties, cities, states, regions, and now nations. The progression is obvious and well documented, and political change will follow close behind. Would you agree, Doctor?
 
 [02:53:35] Michio Kaku:  
 Yes, and I think the emergence of the European Union is an example of how nations will put aside historic animosities that go back 10,000 years, back to the last ice age, in fact, because they realize their economic survival depends upon grouping together with the euro currency and stuff. So I think that. Well, I'm not sure what governmental form it's going to take. All I'm saying is that you can see the beginnings of a planetary civilization on the Earth, whether it's one world or many worlds, who knows? But we can see the beginnings of a planetary culture, planetary internet, planetary communication systems, planetary trading blocs, and I think that's where the Earth is inevitably going to go simply by looking at the laws of physics.

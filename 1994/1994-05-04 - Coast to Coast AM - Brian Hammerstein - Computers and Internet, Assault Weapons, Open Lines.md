@@ -523,16 +523,16 @@ All right.
 Yes, I think that's just starting up. I think that there is at least one academic institution that is offering college credit over the phone, and the kind of computer that I'd recommend you get is one of those new subnotebooks that are under 4 pounds, and that would be very convenient for you being in the service. You could take it anywhere.
 
 [00:39:49] Art Bell:  
-I don't know what those are. Sub note. I know what a laptop is, Brian. What's a sub notebook?
+I don't know what those are. Sub note. I know what a laptop is, Brian. What's a subnotebook?
 
 [00:39:55] Brian Hammerstein:  
-Well, as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the sub notebook.
+Well, as the portable computers have decreased in size, the manufacturers have had to invent new names to differentiate the new smaller ones from the previous the older ones. First, we had the luggable. Then we had the laptop. Then we had the notebook, and now we have the subnotebook.
 
 [00:40:09] Art Bell:  
 Oh, wow!
 
 [00:40:10] Brian Hammerstein:  
-And the sub notebook computers are typically under 4 pounds. They are smaller than a sheet of paper, and they're quite delightful if you're traveling a great deal.
+And the subnotebook computers are typically under 4 pounds. They are smaller than a sheet of paper, and they're quite delightful if you're traveling a great deal.
 
 [00:40:23] Art Bell:  
 That smaller than a sheet of paper?
@@ -723,9 +723,9 @@ They profiled Ebola. It's a horrible disease, and it's already apparently broken
 
 And they showed a lab where they're experimenting with Ebola, and they're looking at Ebola and other things like Ebola. And a couple of times they thought that it got out; it just about got loose in Washington D.C. And the only thing that saved us was that this particular strain of Ebola killed monkeys, and for some indiscernible reason, not humans. Had it been the variety that was in Zaire that killed humans, we all might not be here right now. This is kind of like hearing about the comet that just missed Earth a couple of days ago. It's nice to hear about it, but my God, that was frightening. I wonder if any of you saw that program. Remarkable, just really a remarkable program. Kind of shook me up. I knew it was out there, I didn't know it was that bad.
 
-Consider the following: They're now saying as many as 500,000 people may be dead in Rwanda. Have you seen the pictures? It's incredible. People floating down rivers like logs, going down a logging river, three hundred thousand may have escaped into neighboring countries. The border is now closed. The killing continues. It's so bad, bodies have polluted the water. Still, the West does not act. What do you have to say about that?
+Consider the following: They're now saying as many as 500,000 people may be dead in Rwanda. Have you seen the pictures? It's incredible. People floating down rivers like logs, going down a logging river, 300,000 may have escaped into neighboring countries. The border is now closed. The killing continues. It's so bad, bodies have polluted the water. Still, the West does not act. What do you have to say about that?
 
-Do you know that in Rwanda, in four, well, no, maybe I should put it the other way around. In Bosnia, in the two years of the war, in the two years of the war, there may have been two hundred thousand killed. In four weeks in Rwanda, there were 250,000 or more killed. The killing is going on at that rate right now. It is genocide in the truest form. And I just don't know what to say about it. I on the one hand I don't think we should be intervening because it's not our business. Awful as it is, it's not our business. But it does cast a great shadow across what we claim to be our business in Bosnia. If it is the moral aspect of it, not allowing the slaughter of human beings to go on, and if that is the measure of why we're doing something about Bosnia, then why are we not doing something about Rwanda, which is much, much worse? And the answer to that question, I think, is a little bit painful and one that people have a hard time dealing with.
+Do you know that in Rwanda, in four, well, no, maybe I should put it the other way around. In Bosnia, in the two years of the war, in the two years of the war, there may have been 200,000 killed. In four weeks in Rwanda, there were 250,000 or more killed. The killing is going on at that rate right now. It is genocide in the truest form. And I just don't know what to say about it. I on the one hand I don't think we should be intervening because it's not our business. Awful as it is, it's not our business. But it does cast a great shadow across what we claim to be our business in Bosnia. If it is the moral aspect of it, not allowing the slaughter of human beings to go on, and if that is the measure of why we're doing something about Bosnia, then why are we not doing something about Rwanda, which is much, much worse? And the answer to that question, I think, is a little bit painful and one that people have a hard time dealing with.
 
 Now, Michael Fay, very quickly, you may have heard the Singapore government has reduced the punishment from six lashes down to four lashes. Now, Doc Democrat and some others have been coming on here telling me for some time now that the American public has changed its mind and that the latest surveys show the American people are horrified at the prospect of poor Michael Fay being lashed, slashed with a cane in public. In fact, according to the NBC Wall Street Journal poll, most recent, 51% of all the American people say it is acceptable and appropriate that Michael Fay be caned. Only 43% of the American people say the punishment is too harsh. So think about that a little bit. It may be a little, I suppose, a bit of a reaction of the American people to the kind of crime that's going on here in America. It is awful, and people are frustrated, angry, and they're ready to go for solutions like this. And I just wonder whether we ought not bring something like this back here in marathon. I really mean that too. Bring it back.
 
@@ -3876,10 +3876,10 @@ Monday night on CBS News with Connie Chung and Dan Rather.
 Yes.
 
 [03:10:28] Caller 53:  
-They had a fellow on that was talking about the fact that Clinton has made a deal with China to import nine hundred thousand assault weapons.
+They had a fellow on that was talking about the fact that Clinton has made a deal with China to import 900,000 assault weapons.
 
 [03:10:43] Art Bell:  
-Nine hundred thousand assault weapons
+900,000 assault weapons
 
 [03:10:50] Caller 53:  
 Per year.
@@ -3924,7 +3924,7 @@ My senators.
 What did they? And what did they say?
 
 [03:11:32] Caller 53:  
-The office clerk took my opinion. So I said, I don't want to just say I'm against banning guns. I feel this way. Both Congress, the Senate, and the President took an oath to uphold and defend the Constitution, and that I was particularly interested in the Second Amendment and the Fourth Amendment, and I wanted them to know I was extremely upset. And what was the idea that Clinton is importing for trade reasons and political reasons nine hundred thousand assault weapons?
+The office clerk took my opinion. So I said, I don't want to just say I'm against banning guns. I feel this way. Both Congress, the Senate, and the President took an oath to uphold and defend the Constitution, and that I was particularly interested in the Second Amendment and the Fourth Amendment, and I wanted them to know I was extremely upset. And what was the idea that Clinton is importing for trade reasons and political reasons 900,000 assault weapons?
 
 [03:12:18] Art Bell:  
 Well, I'm personally shocked and saddened by hearing this.

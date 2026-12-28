@@ -585,7 +585,7 @@ Art. Yes, I suppose we could say that. Yes.
 Just picked this story up tonight off `msnbc.com`. Headline: Two shipments of deadly flu missing. WHO says. Let's see. I haven't even read this myself. Health experts have destroyed two thirds of the specimens of a killer influenza virus sent as part of a routine test kit around the world. But we're still trying to trace two shipments that were supposed to go to Mexico and Lebanon. In other words, they're lost. The World Health Organization has been urging thousands of labs in 18 countries which received vials of the nearly 50-year-old H2N2 virus to please destroy the samples amid fears of a global pandemic, should the virus be released? Now, this rises to the top of the "I can't believe it" scale. The whole thing-it's
 
 [01:00:57] Ronald Klatz:  
-A major oops-and one has to wonder if it's really an oops, or if it's a, you know, or if there is something a little bit more malignant behind it. First of all, why would the World Health Organization, through laboratories in the United States, by the way, this all came out of the U.S. Why they would send to four thousand different laboratories a virus sample? Originally, these virus samples were supposed to be used for calibrating viral laboratories around the world, so the you know to test them to see that they had adequate proficiency in detecting you know one virus or another.
+A major oops-and one has to wonder if it's really an oops, or if it's a, you know, or if there is something a little bit more malignant behind it. First of all, why would the World Health Organization, through laboratories in the United States, by the way, this all came out of the U.S. Why they would send to 4,000 different laboratories a virus sample? Originally, these virus samples were supposed to be used for calibrating viral laboratories around the world, so the you know to test them to see that they had adequate proficiency in detecting you know one virus or another.
 
 [01:01:44] Art Bell:  
 Right. I want to be clear on this. In the story, it says they sent the killer influenza virus as part of a routine test kit. Yes. Now that that implies just what you said, but it shouldn't have been the really horrible form of. No. It shouldn't have been this virus at all, right?
@@ -603,7 +603,7 @@ But supposedly these these not only did they send this previously killer virus o
 And if it hadn't been discovered,
 
 [01:02:55] Ronald Klatz:  
-Well, if it, we still don't know what the the you know the long-term sequela of this thing is. I mean, because certainly, it's and it's not just two labs that have not returned the samples or have lost their samples. There's only there's still a third of those four thousand labs that have not you know checked in yet. So who knows how many samples it could be, but if it was not discovered and people did not take adequate precautions with this material, it's very possible that it could have escaped the laboratory, created a new outbreak of influenza that would not have been you know recognized initially and could have been quite you know could have spread quite wide and quite far. This is the Asian flu that back in nineteen. something, right? '57, 1957. The Asian flu was responsible for one to four million deaths worldwide.
+Well, if it, we still don't know what the the you know the long-term sequela of this thing is. I mean, because certainly, it's and it's not just two labs that have not returned the samples or have lost their samples. There's only there's still a third of those 4,000 labs that have not you know checked in yet. So who knows how many samples it could be, but if it was not discovered and people did not take adequate precautions with this material, it's very possible that it could have escaped the laboratory, created a new outbreak of influenza that would not have been you know recognized initially and could have been quite you know could have spread quite wide and quite far. This is the Asian flu that back in nineteen something, right? '57, 1957. The Asian flu was responsible for 1 to 4 million deaths worldwide.
 
 [01:03:54] Art Bell:  
 Wow!
@@ -714,7 +714,7 @@ So I made Chicago the target. Now here's a whopper of a question for you. If you
 Yes,
 
 [01:14:11] Art Bell:  
-And picked up the Sun Times,
+And picked up the Sun-Times,
 
 [01:14:13] Ronald Klatz:  
 Okay,

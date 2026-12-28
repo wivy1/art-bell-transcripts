@@ -86,7 +86,7 @@ That's right.
 And that sound is one of them. It curls my hair. It truly, truly curls my hair. All right, Linda. Look, we're way short on time here, so give us your address, your eight hundred number, that kind of stuff.
 
 [00:14:36] Linda Moulton Howe:  
-And I thank you and look forward to people writing me at Linda Moulton Howe, Post Office Box five thirty eight, in Huntingdon Valley, Pennsylvania, zip code one nine zero zero six, Post Office Box five three eight, Huntingdon spelled H U N T I N G D like Dreamland O N Valley P A zip code one nine zero zero six and the toll free eight hundred number for information about the books and videos that I have produced is 800-707-9993. That's 800-707-9993.
+And I thank you and look forward to people writing me at Linda Moulton Howe, Post Office Box 538, in Huntingdon Valley, Pennsylvania, zip code one nine zero zero six, Post Office Box five three eight, Huntingdon spelled H U N T I N G D like Dreamland O N Valley P A zip code one nine zero zero six and the toll free eight hundred number for information about the books and videos that I have produced is 800-707-9993. That's 800-707-9993.
 
 [00:15:34] Art Bell:  
 All right, Linda, that that was a wonderful report. I'm so glad I got it on tape. I'm going to do a Halloween show.

@@ -327,7 +327,7 @@ Putting four to the north, four southeast, and west.
 Yes.
 
 [00:22:14] Caller 4 (Mark):  
-The three tribes that are set off to the east, where the sun comes up first, are one hundred eighty-six thousand four hundred. Does that ring a bell with you?
+The three tribes that are set off to the east, where the sun comes up first, are 186,400. Does that ring a bell with you?
 
 [00:22:23] Art Bell:  
 Speed of sound.
@@ -5368,13 +5368,13 @@ Yeah, it's really weird.
 Hmm.
 
 [03:21:53] Caller 73 (Kate):  
-Says that he has, like, says that the Bible gives forty-two signs of the Antichrist,
+Says that he has, like, says that the Bible gives 42 signs of the Antichrist,
 
 [03:21:58] Art Bell:  
 Mm-hmm.
 
 [03:21:59] Caller 73 (Kate):  
-and he has twenty-seven of them. Kind of weird, huh? Even talks about Hale-Bopp in it.
+and he has 27 of them. Kind of weird, huh? Even talks about Hale-Bopp in it.
 
 [03:22:04] Art Bell:  
 He's not the one. He's not the one. I'm the one. I am the one.

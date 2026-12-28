@@ -314,7 +314,7 @@ Yeah. I had gone to schools. I had gone to schools and it sponsored by you know 
 Well, I'm sure that it was. So you really let go. I mean, how seriously did you let go?
 
 [00:38:50] Caller 1 (Jim):  
-It was a couple of things. Actually, it wasn't just one. I always say I kind of laugh now. I say I chewed out the boss one too many times. I. Would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted-
+It was a couple of things. Actually, it wasn't just one. I always say I kind of laugh now. I say I chewed out the boss one too many times. I would let it. I would let it out, no matter who was there, who it was, I didn't play the political game. I spoke my mind, and that's just not accepted-
 
 [00:39:10] Art Bell:  
 Anymore.
@@ -3473,7 +3473,7 @@ Yes, sir.
 Now I want to discuss the nature of a curse a little bit. There are those who say that you can only be cursed if you believe that a curse will work. In other words, if I say this is all balderdash, and you're full of it. And there's no way anybody can put a curse on me, and I firmly believe that. Then I cannot be cursed. Is that true, or is a curse a real thing that can occur to you, whether or not you believe in it?
 
 [03:02:23] Evelyn Paglini:  
-If the practitioner is that good, you can be a thousand miles away or ten thousand miles away. You can believe it or not believe it, and it will reach you. It depends on their power and how they can concentrate it as a laser beam and send it to you. A curse is usually acquired because somebody is either seeking revenge.
+If the practitioner is that good, you can be 1,000 miles away or 10,000 miles away. You can believe it or not believe it, and it will reach you. It depends on their power and how they can concentrate it as a laser beam and send it to you. A curse is usually acquired because somebody is either seeking revenge.
 
 [03:02:45] Art Bell:  
 Yes.

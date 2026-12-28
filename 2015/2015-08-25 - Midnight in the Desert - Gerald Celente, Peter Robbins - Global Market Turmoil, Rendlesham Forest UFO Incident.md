@@ -428,7 +428,7 @@ Yeah, I know. But they don't like to say that in America because the elderly loo
 Very eastern of you.
 
 [00:41:11] Gerald Celente:  
-Well, it's it was very every body up until one, you know, up until things started changing, there was always a deep respect for the ancestors, and I really think it ended with our generation really killed it. I mean, there was no such thing as teenagers in the '30s. They didn't call kids teenagers, and it wasn't things weren't youth oriented.
+Well, it's it was very everybody up until one, you know, up until things started changing, there was always a deep respect for the ancestors, and I really think it ended with our generation really killed it. I mean, there was no such thing as teenagers in the '30s. They didn't call kids teenagers, and it wasn't things weren't youth oriented.
 
 [00:41:33] Art Bell:  
 You know, I don't even know what did they call them in the '30s?

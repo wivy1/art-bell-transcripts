@@ -2251,7 +2251,7 @@ Do you want to come talk to us? Is there something you'd like us to know?
 Not really. Not really. That's again, though, a direct response, isn't it? Is there something you want us to know? Not really. So things are just going along as they are over there. Nothing the living need to know about.
 
 [02:08:37] Brendan Cook:  
-Now, and you know what's interesting? Barbara brought this up tonight to me. This was recorded at a-it's a place in Salt Lake called. This Is The Place Heritage Park. It was the original Mormon. Well,
+Now, and you know what's interesting? Barbara brought this up tonight to me. This was recorded at a-it's a place in Salt Lake called This Is The Place Heritage Park. It was the original Mormon. Well,
 
 [02:08:50] Barbara McBeath:  
 They have a big monument

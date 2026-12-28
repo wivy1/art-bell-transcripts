@@ -1234,7 +1234,7 @@ Thank you.
 For you.
 
 [01:25:36] Caller 2 (Gary):  
-Yeah, this is one of my favorite subjects. I was back in. I've had like four out-of-body experiences. The first one was back in 1996 or 97, and I was having that sleep paralysis thing with the vibration, and I was always be terrified. It happened periodically throughout my life, and then I actually heard your program, and I forget who you had on there, but he was saying about directing your energy
+Yeah, this is one of my favorite subjects. I was back in. I've had like four out-of-body experiences. The first one was back in 1996 or '97, and I was having that sleep paralysis thing with the vibration, and I was always be terrified. It happened periodically throughout my life, and then I actually heard your program, and I forget who you had on there, but he was saying about directing your energy
 
 [01:26:10] Art Bell:  
 Yes

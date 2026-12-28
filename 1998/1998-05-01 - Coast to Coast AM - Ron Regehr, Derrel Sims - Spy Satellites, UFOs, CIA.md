@@ -3303,7 +3303,7 @@ Okay, let me add to that. At the point that he broke away from the group that he
 Certainly.
 
 [03:19:34] Derrel Sims:  
-This is an intelligence problem. Is what I'm saying. They knew all along, and this was not to be reported. And the question where that craft went down, if anyone out there in the audience will watch and look at that situation carefully, and where it landed, and why, and the location, everything, you'll come up with a story that will, I assure you, be equal to something that the intelligence community has.
+This is an intelligence problem, is what I'm saying. They knew all along, and this was not to be reported. And the question where that craft went down, if anyone out there in the audience will watch and look at that situation carefully, and where it landed, and why, and the location, everything, you'll come up with a story that will, I assure you, be equal to something that the intelligence community has.
 
 [03:20:00] Art Bell:  
 You know more about this than you can say,

@@ -578,7 +578,7 @@ Well, I'll tell you what, I'm a pilot. I have a pilot's license. I've been a pil
 Sure.
 
 [00:56:38] Merle Haggard:  
-So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, or rather my nephew, was in the back seat, and he and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about 10 minutes it came at us and then it just kind of seeming seemed to be about fifteen hundred feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
+So, and in my half slumber, half state of slumber, I saw this light begin to fill the cockpit, and I thought, well, a car is going to pass us. And then I realized I was in an airplane. My son, or rather my nephew, was in the back seat, and he and I both turned around and we looked and we saw this enormous searchlight that just seemingly it was like upon us and then we realized that it wasn't even anywhere close yet. And for about 10 minutes it came at us and then it just kind of seeming seemed to be about 1,500 feet above us. It shot over us at an enormous speed, and it's hard to see light when there's nothing for light to shine against. But the light was so bright we could see that light shining out into the darkness, but we couldn't tell what was behind it. It came directly over the top of the airplane.
 
 [00:57:41] Art Bell:  
 Yeah, it couldn't have been another aircraft conventional.
@@ -1007,7 +1007,7 @@ That's that, and that takes you all the way through every name there is. We've s
 And how many records is that? Do you know?
 
 [01:40:51] Merle Haggard:  
-I have no idea. I know that we probably only got paid for the tip of the iceberg. You know, I'm. How can we fight the corporate attorneys that were already ready for us before we got there? You know what I'm saying? I mean, if they paid me for two million pieces, they probably sold thirty.
+I have no idea. I know that we probably only got paid for the tip of the iceberg. You know, I'm. How can we fight the corporate attorneys that were already ready for us before we got there? You know what I'm saying? I mean, if they paid me for 2 million pieces, they probably sold thirty.
 
 [01:41:12] Art Bell:  
 I interviewed Willie Nelson, as you know. You're good. I think you're pretty good friends with Willie, aren't you?

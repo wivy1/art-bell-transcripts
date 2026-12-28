@@ -722,7 +722,7 @@ I didn't forget. And when you brought up the cosmic dust thing, it reminded me o
 Yeah.
 
 [00:54:45] Art Bell:  
-I've got a picture up. If you get a chance, I don't know if you've seen it. I just put just per chance, you know, I went and got a picture of today's sun, the way it looks today. When basically what we should see is a nice, quiet disk. Instead, this thing is riddled with active sunspots. These things are monsters. I mean, Jupiter-sized, many, many times the size of Earth.
+I've got a picture up. If you get a chance, I don't know if you've seen it. I just put just perchance, you know, I went and got a picture of today's sun, the way it looks today. When basically what we should see is a nice, quiet disk. Instead, this thing is riddled with active sunspots. These things are monsters. I mean, Jupiter-sized, many, many times the size of Earth.
 
 [00:55:08] Whitley Strieber:  
 Oh yeah, they are monsters, and they are. Incidentally, earlier in the show, you're talking about people saying, talking about how the sun's color has changed.
@@ -1376,7 +1376,7 @@ So yeah. So anyway, this particular morning, I knew they were there. I had I was
 Yes. Yes.
 
 [01:39:07] Whitley Strieber:  
-This voice says, "When I stopped, I hesitated," and this voice says, "Come on, come on." And you know, I was not going to go another step closer after hearing that voice. It was a tough, tough voice, and I thought to myself, "If I go down to where that voice is, I'm not coming back." And I got a family to keep. I can't do that. And I turned around, and I went back to the house. And when I put my hand on the doorknob to open the door and go in the house. There were three cries from down in those woods that haunt me to this day. I have-they were the most beautiful, most complex, richest sounds I have ever heard in my life. I have never heard an opera singer. I have never heard sounds like that. Ever since, they were incredible sounds.
+This voice says, "When I stopped, I hesitated," and this voice says, "Come on, come on." And you know, I was not going to go another step closer after hearing that voice. It was a tough, tough voice, and I thought to myself, "If I go down to where that voice is, I'm not coming back." And I got a family to keep. I can't do that. And I turned around, and I went back to the house. And when I put my hand on the doorknob to open the door and go in the house, there were three cries from down in those woods that haunt me to this day. I have-they were the most beautiful, most complex, richest sounds I have ever heard in my life. I have never heard an opera singer. I have never heard sounds like that. Ever since, they were incredible sounds.
 
 [01:40:13] Art Bell:  
 No. Oh,

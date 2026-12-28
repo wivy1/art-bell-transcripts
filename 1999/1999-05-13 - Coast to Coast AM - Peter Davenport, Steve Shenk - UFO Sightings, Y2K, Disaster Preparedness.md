@@ -2531,7 +2531,7 @@ He says, despite its collapsed economy and struggle to feed its own population, 
 Oh yeah.
 
 [03:04:49] Caller 19 (Dave):  
-To pursue now, hold on here, and to pursue a policy of confrontation with South Korea and its neighbors. More than one million North Korean soldiers serve on active duty. The vast majority deployed within hours of the DMZ in Seoul. So, I mean, with all of this thing coming together, do you think maybe we're on the brink of the unthinkable here? Taking all these things into consideration.
+To pursue now, hold on here, and to pursue a policy of confrontation with South Korea and its neighbors. More than 1 million North Korean soldiers serve on active duty. The vast majority deployed within hours of the DMZ in Seoul. So, I mean, with all of this thing coming together, do you think maybe we're on the brink of the unthinkable here? Taking all these things into consideration.
 
 [03:05:10] Art Bell:  
 I'll say this: We've always thought that it was unthinkable because it would be suicidal.

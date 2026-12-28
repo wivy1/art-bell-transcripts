@@ -289,7 +289,7 @@ And that, I guess, is where I should stop and ask you, what was your father's na
 My father's name? You know, my father died when I was young, and I did not know him. I was passed on and essentially adopted by another individual. That is one of the mysteries of my life. I did not know his name. In fact, I can only guess at it.
 
 [00:33:07] Art Bell:  
-Then your adopted father, his name. I read in the beginning of the Terra Papers that an individual. I guess I'm going to have to resort to that. had an encounter with what he thought were star people.
+Then your adopted father, his name. I read in the beginning of the Terra Papers that an individual, I guess I'm going to have to resort to that, had an encounter with what he thought were star people.
 
 [00:33:24] Robert Morning Sky:  
 That's correct.

@@ -1172,7 +1172,7 @@ Right.
 And there was, I don't want to say demonic, but that's kind of what it was. I mean, we had a lot.
 
 [01:28:35] Jimmy Chunga:  
-You got to remember, Art, Brendan is the skeptic. He tells you, he'll tell you, he'll tell all of your millions of listeners that you know that he doesn't feel a thing. But as somebody that's empathic and somebody that that works with him all the time, he feels things regularly. This was a very dark house. Still is a very dark house. This family, this poor family, I'm reluctant to even talk about it. Has been chased to three different homes over the past 10 years, and whatever this thing is, keeps following them. And we, it's we're still investigating this as we're talking to you now. An investigation is ongoing with this poor family.
+You got to remember, Art, Brendan is the skeptic. He tells you, he'll tell you, he'll tell all of your millions of listeners that you know that he doesn't feel a thing. But as somebody that's empathic and somebody that that works with him all the time, he feels things regularly. This was a very dark house. Still is a very dark house. This family, this poor family, I'm reluctant to even talk about it, has been chased to three different homes over the past 10 years, and whatever this thing is, keeps following them. And we, it's we're still investigating this as we're talking to you now. An investigation is ongoing with this poor family.
 
 [01:29:17] Art Bell:  
 Did they invite you specifically?

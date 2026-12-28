@@ -1447,7 +1447,7 @@ I can't. I would do a lousy, lousy job.
 Mm-hmm.
 
 [01:21:07] Art Bell:  
-If I had somebody to draw what I told them to draw. I think we could do it.
+If I had somebody to draw what I told them to draw, I think we could do it.
 
 [01:21:12] Caller 22 (Tony):  
 Oh, great!

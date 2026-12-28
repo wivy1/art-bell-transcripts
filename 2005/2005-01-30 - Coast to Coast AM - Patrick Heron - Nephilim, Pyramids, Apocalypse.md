@@ -536,7 +536,7 @@ No, I don't, Art, and I'll tell you why. Scores, if not hundreds, of books have 
 Okay.
 
 [00:48:56] Patrick Heron:  
-And what I've done is I've taken a lot of the information that a lot of these other authors have provided, like for instance Graham Hancock. He wrote a, he's written several books, and I think he sold about five and a half million books. And his famous blockbuster was Fingerprints of the Gods.
+And what I've done is I've taken a lot of the information that a lot of these other authors have provided, like for instance Graham Hancock. He wrote a, he's written several books, and I think he sold about 5.5 million books. And his famous blockbuster was Fingerprints of the Gods.
 
 [00:49:10] Art Bell:  
 I have interviewed him many times.
@@ -659,7 +659,7 @@ Well, I believe it was built by the Nephilim. Now, the Nephilim, there's a lot o
 That's right.
 
 [01:00:41] Patrick Heron:  
-But when you go and study the appearance of these guys throughout the scriptures. By the way, the Hebrew word for angel is mal'ak, and the Greek word is aggelos, and a better translation would be messenger or agent. And when you study the appearance of these guys, and that word appears over 300 times in Scripture, they always appear as men. They look like men. They're dressed like men. They've been mistaken as men. They have eyes, ears, nose. They eat. They drink. Excuse me. And apparently, they can have sex with women. And we're told in Genesis 6:4 that these men. Now, the difference is that they're spirit men. You and I are flesh and blood. These guys are spirit. Whatever that is, we don't know what spirit is, but it transcends the boundaries of physical science. And these guys fell to earth in the dim, distant past, some five and a half thousand years ago.
+But when you go and study the appearance of these guys throughout the scriptures. By the way, the Hebrew word for angel is mal'ak, and the Greek word is aggelos, and a better translation would be messenger or agent. And when you study the appearance of these guys, and that word appears over 300 times in Scripture, they always appear as men. They look like men. They're dressed like men. They've been mistaken as men. They have eyes, ears, nose. They eat. They drink. Excuse me. And apparently, they can have sex with women. And we're told in Genesis 6:4 that these men. Now, the difference is that they're spirit men. You and I are flesh and blood. These guys are spirit. Whatever that is, we don't know what spirit is, but it transcends the boundaries of physical science. And these guys fell to earth in the dim, distant past, some 5,500 years ago.
 
 [01:01:34] Art Bell:  
 They were cast out, were they not?

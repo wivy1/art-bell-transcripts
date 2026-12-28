@@ -550,7 +550,7 @@ No, not really. There are a lot of bizarre objects out there. You know, we were 
 Oh, they're fascinating.
 
 [01:02:24] Richard Berendzen:  
-Unbelievable, extraordinary, and talking about what happens if you were to hit one. If you were to take a piece of a neutron star the size of your fist, and suspend it over the Earth and break the suspension. Then it would rush towards the center of the Earth. It would crash through your floor. It would rush through the granite underneath you. It would just keep plunging through the Earth because its density would be so much greater than that of the Earth. It would move with the same freedom that your hand moves through the air right in your room. It would go right through the center of the Earth, rush all the way to the far side of the Earth, say to China, turn around and bounce back because of the gravitational tug. Be like a big yo-yo going up and down.
+Unbelievable, extraordinary, and talking about what happens if you were to hit one. If you were to take a piece of a neutron star the size of your fist, and suspend it over the Earth and break the suspension, then it would rush towards the center of the Earth. It would crash through your floor. It would rush through the granite underneath you. It would just keep plunging through the Earth because its density would be so much greater than that of the Earth. It would move with the same freedom that your hand moves through the air right in your room. It would go right through the center of the Earth, rush all the way to the far side of the Earth, say to China, turn around and bounce back because of the gravitational tug. Be like a big yo-yo going up and down.
 
 [01:03:01] Art Bell:  
 That would be very bad. How fast does a neutron star spin? And as it spins, it generates, does it not, radio waves?
@@ -1666,7 +1666,7 @@ Yes, I was down there. Now I should stress because I had several phone calls of 
 So you were just lucky.
 
 [02:39:11] Stanton Friedman:  
-Well, yeah, the timing was lucky. I'd been planning. I'd been invited to this conference in Curitiba, Brazil, which is a couple hundred miles from Sao Paulo, many months ago, and I'd agreed to go down and to give a talk. You know, crash flying saucers, all that jazz.
+Well, yeah, the timing was lucky. I'd been planning. I'd been invited to this conference in Curitiba, Brazil, which is a couple hundred miles from São Paulo, many months ago, and I'd agreed to go down and to give a talk. You know, crash flying saucers, all that jazz.
 
 [02:39:31] Art Bell:  
 Sure.
@@ -1851,7 +1851,7 @@ Front page story on the local paper. Curitiba is a city of well over 1 million n
 Big city, yeah.
 
 [02:52:14] Stanton Friedman:  
-Yeah, and not far from Sao Paulo and so forth. And see, my picture was on the front page with a CD-ROM I'm holding up about UFOs. John Carpenter was pictured on the front page on a different day, and we asked people to translate, of course. It was not silly season hits Curitiba. It was taken very seriously, and so I'm optimistic that more information will come forward. A book is probably in there for somebody down there, because there are so many different strands of what was going on and where it was going on. And incidentally, Art, I'd like to make an offer. I've got a two-page report from a English language, actually by an American who lives down there, on the Varginha case. This just came out a couple weeks ago, and I'd be happy to send a copy if people will send me a self-addressed, stamped, numbered ten envelope. And you can imagine if I had to write all the envelopes and put all the postage on, it's an enormous chore. A copy of this two-page article about Varginha. I'll have a list of my books and papers and about the CD-ROM and all that stuff too. But
+Yeah, and not far from São Paulo and so forth. And see, my picture was on the front page with a CD-ROM I'm holding up about UFOs. John Carpenter was pictured on the front page on a different day, and we asked people to translate, of course. It was not silly season hits Curitiba. It was taken very seriously, and so I'm optimistic that more information will come forward. A book is probably in there for somebody down there, because there are so many different strands of what was going on and where it was going on. And incidentally, Art, I'd like to make an offer. I've got a two-page report from a English language, actually by an American who lives down there, on the Varginha case. This just came out a couple weeks ago, and I'd be happy to send a copy if people will send me a self-addressed, stamped, numbered ten envelope. And you can imagine if I had to write all the envelopes and put all the postage on, it's an enormous chore. A copy of this two-page article about Varginha. I'll have a list of my books and papers and about the CD-ROM and all that stuff too. But
 
 [02:53:25] Art Bell:  
 But what's known about the incident down there? You've got a two-page report. You're willing to give it to him?
@@ -2127,7 +2127,7 @@ All right. Well, the aluminum portions were fairly shiny, and the bismuth and ma
 Good morning, Art, longtime listener, and I must tell you that today's show has been one of the best that I've heard so far. I would like to, if possible, get some information from Stan in regards to this story out of Brazil. I myself am Portuguese, speak Portuguese, and read Portuguese, and am interested in trying to obtain this story that he's referring to from there, he mentioned a magazine that featured, I believe, a six-page story on this.
 
 [03:09:00] Stanton Friedman:  
-I can tell you the name of that and the date. It's Isto É, and pardon my pronunciation, I S T O E. Isto É magazine, which is published in São Paulo, it was the May 22nd issue, and I can even give you an address for the magazine. I don't know the cost of the magazine, to be, to tell you the truth. It's rua William Spears, one thousand. Strange name for a Brazilian street, Lapa, L A P A. E P colon o five o six seven dash nine hundred, Sao Paulo, S P. That's the state for the listeners, Brazil. And that was the May 22nd issue. Now I don't know whether that magazine might be available at foreign publications or a library in the area.
+I can tell you the name of that and the date. It's Isto É, and pardon my pronunciation, I S T O E. Isto É magazine, which is published in São Paulo, it was the May 22nd issue, and I can even give you an address for the magazine. I don't know the cost of the magazine, to be, to tell you the truth. It's rua William Spears, one thousand. Strange name for a Brazilian street, Lapa, L A P A. E P colon o five o six seven dash nine hundred, São Paulo, S P. That's the state for the listeners, Brazil. And that was the May 22nd issue. Now I don't know whether that magazine might be available at foreign publications or a library in the area.
 
 [03:10:00] Caller 9:  
 I really don't know. I have daily contact with journalists out of Brazil. This is I have heard of the story, so I'm I believe I can get it directly from them. The city in which that this transpired in, I heard you mention it. I am not familiar with the city.

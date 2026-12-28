@@ -17,7 +17,7 @@ Yeah, there's one more thing, everybody. We've got a new webcam up, a new webcam
 In the meantime, a federal mediator is working with U.S. West and Union negotiators in Denver to try and head off the strike of 33,000 telephone workers, and the world's longest yard sale goes on despite the deaths of two people along its route in Tennessee. This is USA Radio News. If you drive a Nissan, listen up. USA's John Scott reports that Nissan has announced a voluntary safety recall.
 
 [00:02:23] John Scott:  
-The recall is for all 1995, 96, 97, and some 98 Sentra and 200SX vehicles. Nissan says the recall is designed to prevent windshield wiper failure. The automaker says on the affected Sentras and 200SXs, water may enter a windshield wiper arm linkage ball joint, and could result in gradual wear over a period of time inside that joint.
+The recall is for all 1995, '96, '97, and some '98 Sentra and 200SX vehicles. Nissan says the recall is designed to prevent windshield wiper failure. The automaker says on the affected Sentras and 200SXs, water may enter a windshield wiper arm linkage ball joint, and could result in gradual wear over a period of time inside that joint.
 
 [00:02:45] Art Bell:  
 Okay, confirming, we are indeed on `broadcast.com`. I'm getting calls. Thank you all. Stand by. Linda Moulton Howe up first from Philadelphia, as usual, and then Dr. Barry Taff, who is probably the world's expert on ghosts. If there can be such a thing, an expert on ghosts, he's the one. Coming up on broadcast.

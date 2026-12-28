@@ -404,7 +404,7 @@ All right?
 That's quite a lot of people that have visited your website there. That's...
 
 [00:39:06] Art Bell:  
-Oh, that's right. I didn't even say anything. We crested the four million mark since the first of the year, and I think we're 50 or 60 thousand past that now.
+Oh, that's right. I didn't even say anything. We crested the 4 million mark since the first of the year, and I think we're 50 or 60 thousand past that now.
 
 [00:39:15] Caller 4 (Ken):  
 Wow.

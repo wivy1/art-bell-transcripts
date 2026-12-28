@@ -200,7 +200,7 @@ So the phenomenon is very bizarre. It's very difficult to describe. Four months 
 All right. You had a couple of reports. Do you want to go ahead and try and air one of those?
 
 [00:24:20] Peter Davenport:  
-Let me play just a brief report we took on the 15th of March this year. This comes from a retired senior airline pilot who saw something very close to the nation's capital, and it's very interesting. Here we go. About 40 seconds worth of report.
+Let me play just a brief report we took on the 15th of March this year. This comes from a retired senior airline pilot who saw something very close to the nation's capital, and it's very interesting. Here we go. About 40 seconds' worth of report.
 
 [00:24:36] Art Bell:  
 All right. Now from Peter Davenport.
@@ -1205,7 +1205,7 @@ Well, consider that at the moment of creation, whatever that might be, and now w
 That's true.
 
 [01:26:12] Elaine Stevens:  
-But we don't really have the whole history of the world. We have little ten thousand year gaps in the history of the world.
+But we don't really have the whole history of the world. We have little 10,000-year gaps in the history of the world.
 
 [01:26:21] Art Bell:  
 Boy, it's true.

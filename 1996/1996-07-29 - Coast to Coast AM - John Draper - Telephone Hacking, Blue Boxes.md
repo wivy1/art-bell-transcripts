@@ -2113,13 +2113,13 @@ You may have launched his interest. No, but you may have launched his interest f
 That could have very well launched his interest in that in that general
 
 [01:33:14] Art Bell:  
-Direction. Sure, sure. By the way, everybody, the web page is now fully back up, and it's got a link to Captain Crunches. So if you want to go up on my web page, you will see a link already installed going to Captain Crunches. And to give you some idea of the traffic we take, Captain, over a typical weekend we take about a quarter million hits.
+Direction. Sure, sure. By the way, everybody, the web page is now fully back up, and it's got a link to Captain Crunches. So if you want to go up on my web page, you will see a link already installed going to Captain Crunches. And to give you some idea of the traffic we take, Captain, over a typical weekend we take about 250,000 hits.
 
 [01:33:31] Caller 2 (Steve):  
-Yeah, my website's been averaging about a thousand hits an hour.
+Yeah, my website's been averaging about 1,000 hits an hour.
 
 [01:33:35] Art Bell:  
-About a thousand an hour. Okay, I'm
+About 1,000 an hour. Okay, I'm
 
 [01:33:38] Caller 2 (Steve):  
 Sure the well can

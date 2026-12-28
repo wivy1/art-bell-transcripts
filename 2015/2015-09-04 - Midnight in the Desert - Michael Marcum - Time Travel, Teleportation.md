@@ -281,7 +281,7 @@ I paid a co, basically a friend slash coworker of mine. He had a pickup truck, s
 Oh
 
 [00:21:47] Michael Marcum:  
-Yeah, they weigh like three hundred, two hundred twenty, two hundred fifty, and three hundred fifty pounds each, so they're not light.
+Yeah, they weigh like 300, 220, 250, and 350 pounds each, so they're not light.
 
 [00:21:54] Art Bell:  
 How did you even get them up on the truck? I guess it took how many of you?
@@ -341,7 +341,7 @@ Yeah, I mean, kind of, sort of. Basically, one of them I couldn't use with the r
 Well, now tell people a transformer of this sort that goes on a pole typically converts. It's about 14,000, 15,000 volts. You know, it depends on what kind of pole it is.
 
 [00:24:19] Michael Marcum:  
-Yeah, well, that's why. Yeah, I mean, that's the reason I couldn't use one of them, so I ended up converting it into a piggy bank. So. Because it was an old one. I mean, it was only rated at twenty four hundred volts, and I had twenty four hundred volt lines in forever.
+Yeah, well, that's why. Yeah, I mean, that's the reason I couldn't use one of them, so I ended up converting it into a piggy bank. So. Because it was an old one. I mean, it was only rated at 2,400 volts, and I had 2,400-volt lines in forever.
 
 [00:24:32] Art Bell:  
 Yeah.
@@ -1031,19 +1031,19 @@ Oh, it was basically, going from memory, I would say about the outer diameter of
 Really.
 
 [00:56:04] Michael Marcum:  
-35 feet off the ground, basically. Well, 3 million volts is difficult to insulate. Now, basically, having the... That was actually part of the reason for the 24-phase stuff, because basically adjacent phases are a lot less voltage than three million.
+35 feet off the ground, basically. Well, 3 million volts is difficult to insulate. Now, basically, having the... That was actually part of the reason for the 24-phase stuff, because basically adjacent phases are a lot less voltage than 3 million.
 
 [00:56:18] Art Bell:  
 Sure.
 
 [00:56:18] Michael Marcum:  
-But in reference to ground, it's still 3 million volts. So and 3 million volts would jump twenty feet, twenty seven feet. So.
+But in reference to ground, it's still 3 million volts. So and 3 million volts would jump 20 feet, 27 feet. So.
 
 [00:56:24] Art Bell:  
-Oh my God! So thirty, thirty five feet, you say above?
+Oh my God! So 30, 35 feet, you say above?
 
 [00:56:29] Michael Marcum:  
-Yeah, yeah, it was raised, the whole the whole contraption where well the hot part of it was yeah thirty five feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
+Yeah, yeah, it was raised, the whole the whole contraption where well the hot part of it was yeah 35 feet off the ground off the floor. So. And the thing itself was fifteen. Basically, from the bottom of it to the top of it was about 15 feet. So.
 
 [00:56:44] Art Bell:  
 So these people and you could observe these animals disappearing and then find them, and when you found them, were they intact?

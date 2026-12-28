@@ -230,7 +230,7 @@ We all know he is. Well, you know, you look at it like this: there's stuff going
 Hold that thought for a moment because I've got to get something on the air. Dannion Brinkley is my guest. A brand new tomb. Yes, I've heard something about that. Now, very quickly, there is a bulletin for all areas of the Pacific Basin except California, Oregon, Washington, British Columbia, and Alaska. A tsunami watch is in effect. Okay, for New Zealand, New Caledonia, Cook Islands, American Samoa, Fiji, Western Samoa, French Polynesia, other areas of the Pacific as well. An earthquake, preliminary magnitude 8.1, occurred 25th, 25 March, 03:13 Universal Time, exactly where it was suggested that it occurred, and so Jim Berkland is correct. We have had the- well, it's been 18 months since we've had anything of this size-an 8.1 earthquake-and that is a tsunami watch, not a warning. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
 [00:17:48] Unknown Speaker 1 (recording):  
-The station that launched a broadcasting empire, fifty thousand watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
+The station that launched a broadcasting empire, 50,000 watts of Twin Cities radio. You're listening to AM 1500 KSTP, St. Paul, Minneapolis.
 
 [00:18:00] Unknown Speaker 2 (recording):  
 -teen hundred KSTP.

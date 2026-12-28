@@ -1358,7 +1358,7 @@ Well, all right. What I'm going to do right now is I'm going to talk to a fellow
 Yes.
 
 [01:44:35] Art Bell:  
-Joe, because what we are about to discuss potentially, and if you tell me not to do it, we will not do it. Is in the blacked out portion of the fax from the Wave Rider. I thought I better scare you. Scare you? I've already done that. I bet I better get from you, in effect, permission to discuss what you have written in this fax because it does reveal a portion of the blacked out part of the Wave Rider's communication.
+Joe, because what we are about to discuss potentially-and if you tell me not to do it, we will not do it-is in the blacked out portion of the fax from the Wave Rider. I thought I better scare you. Scare you? I've already done that. I bet I better get from you, in effect, permission to discuss what you have written in this fax because it does reveal a portion of the blacked out part of the Wave Rider's communication.
 
 [01:45:07] Caller 11 (Joe):  
 No, I think actually that it's important to do that now.

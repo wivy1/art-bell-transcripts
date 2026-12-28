@@ -640,7 +640,7 @@ I have a really good memory.
 Oh.
 
 [00:36:09] Art Bell:  
-And that of course was a gentle reference to build up of sexual tension.
+And that of course was a gentle reference to buildup of sexual tension.
 
 [00:36:14] Brittany Petros:  
 Yes, breaking the seal.

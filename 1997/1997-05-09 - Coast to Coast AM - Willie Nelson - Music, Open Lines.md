@@ -110,7 +110,7 @@ She's a great. She's beautiful. Yeah.
 Oh, she certainly is. And so I guess that's right. Word. I've got a lot of admiration for women too. All right. You're doing a lot of work for the American farmers. What really is the situation now with a small family farmer, I mean things are really changing, aren't they?
 
 [00:08:18] Willie Nelson:  
-Well, yeah. Let me give you an example of what they once were. We used to have over 8 million small family farmers, and this was like 40 years ago. Now we're down to less than 2 million small family farmers, and we're losing five hundred a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're all- everybody's losing land.
+Well, yeah. Let me give you an example of what they once were. We used to have over 8 million small family farmers, and this was like 40 years ago. Now we're down to less than 2 million small family farmers, and we're losing 500 a week. We had a couple of thousand black minority landowners and farmers left, and a couple of years they won't be any of those left. Native Americans are losing land. We're all- everybody's losing land.
 
 [00:08:54] Art Bell:  
 Yeah.
@@ -128,7 +128,7 @@ And that was, that was what it was all about from the beginning, is to get the l
 Yeah, you think that was a large orchestrated movement?
 
 [00:09:53] Willie Nelson:  
-Yeah, and it's still going on. That's why we're still losing five hundred a week. That's why the farmer is not making enough money to make his payments. That's how you take something away from somebody is to cut their income where they you know where they can't make their payments.
+Yeah, and it's still going on. That's why we're still losing 500 a week. That's why the farmer is not making enough money to make his payments. That's how you take something away from somebody is to cut their income where they you know where they can't make their payments.
 
 [00:10:08] Art Bell:  
 All right, we're a big country, and our country seems like it feeds a lot of the rest of the world. These big corporate farms achieve some of that. There are some people out there who might say, if the small American farm, you know, family farm goes away, it won't affect them. They'll continue to eat. Why should the American people care?

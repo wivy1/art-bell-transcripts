@@ -910,7 +910,7 @@ The twister came from a line of severe thunderstorms that moved across Virginia 
 That man does not need to be on the streets if it's fifteen, thirty, a hundred years from now, and he's still alive. There's no doubt in my mind that he would do it again.
 
 [00:48:10] Joe Vaughn:  
-Kos is fifty-two. Four of his victims testified they were molested more than thirteen hundred times over a five-year period. The Dallas Diocese last month reached a $7.5 million settlement in a civil case filed by 11 former altar boys. You're listening to ABC News.
+Kos is 52. Four of his victims testified they were molested more than 1,300 times over a five-year period. The Dallas Diocese last month reached a $7.5 million settlement in a civil case filed by 11 former altar boys. You're listening to ABC News.
 
 [00:48:25] Unknown Speaker 2 (recording):  
 KOMO News Talk 1000, Seattle's news, traffic, and weather station, and the home of Dr. Laura.
@@ -1717,7 +1717,7 @@ Well, just take a wild guess. What number keeps coming up?
 Thirteen.
 
 [01:37:47] Caller 15 (Larry):  
-No, no, nineteen point five.
+No, no, 19.5.
 
 [01:37:49] Art Bell:  
 Oh my God!
@@ -1726,7 +1726,7 @@ Oh my God!
 Don't you love it?
 
 [01:37:54] Art Bell:  
-Nineteen. Are you serious? Nineteen point five.
+Nineteen. Are you serious? 19.5.
 
 [01:37:56] Caller 15 (Larry):  
 At least that's the case on the Canadian National Railways. I don't know if that's the practice everywhere, but that's what it is up here.

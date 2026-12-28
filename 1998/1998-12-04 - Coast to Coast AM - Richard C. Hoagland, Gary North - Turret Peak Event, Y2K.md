@@ -1185,7 +1185,7 @@ Yeah.
 Nationwide, people went out bought toilet paper. It was bereft on the shelves. You couldn't buy toilet paper, and it was a damn joke.
 
 [01:11:34] Gary North:  
-The same rumor got started in Japan in the '70s with exactly the same result, and that's the problem. Now there's going to come the critical mass, and it's not going to take a hundred million households. It's going to take, systematically speaking, probably two million, about the size of your audience.
+The same rumor got started in Japan in the '70s with exactly the same result, and that's the problem. Now there's going to come the critical mass, and it's not going to take 100 million households. It's going to take, systematically speaking, probably 2 million, about the size of your audience.
 
 [01:11:56] Art Bell:  
 Well, listen, we need to talk about that. My audience is somewhere between 6 and 12 million. The low estimates are 6 million. The high estimates are 12 to 15 million. So, we better be careful what we do here.
@@ -1847,7 +1847,7 @@ Hey, I bought four Baygen radios last week, and I'm using it as an example. Let 
 Yep.
 
 [02:10:05] Gary North:  
-And I think shortwave communications will be vital. People are going to want to know what in the world is happening, and a Baygen radio is perfectly good way to do it. Now you know why it won't work, Art, because you can't make six million Baygen radios over the weekend. So only a handful of a handful of a handful can even do it, even if they decide to do it.
+And I think shortwave communications will be vital. People are going to want to know what in the world is happening, and a Baygen radio is perfectly good way to do it. Now you know why it won't work, Art, because you can't make 6 million Baygen radios over the weekend. So only a handful of a handful of a handful can even do it, even if they decide to do it.
 
 [02:10:25] Art Bell:  
 I know.

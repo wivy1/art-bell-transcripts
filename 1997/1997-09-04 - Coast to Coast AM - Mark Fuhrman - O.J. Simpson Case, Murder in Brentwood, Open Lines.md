@@ -116,7 +116,7 @@ Well, I think the first thing is I really saw the trend when I first went into a
 Sure.
 
 [00:11:20] Mark Fuhrman:  
-Kids that maybe weren't great students or didn't have a great home life, or they were criminals already, they grouped together and called themselves gangs for nothing more than protection and courage, and it became a neighborhood thing. But with the onset of crack cocaine, all the rules changed, and those rules became money was no object. Before in 1977, you would have gang members with single barrel shotguns that were sawed off, single barrel 22s, Saturday night specials. By 1983, 84, 85, we're seeing gang members with AK-47s and 5,000 rounds, very expensive handguns, and they wouldn't keep them. They just drop them wherever they were. They had no problem leaving their weapons. They had more. We had a real money problem, and then there was no more neighborhood or territorial issue. This was making money, which started gang wars, which started people joining gangs for protection and then power, and just it just toppled over itself. It was just incredible.
+Kids that maybe weren't great students or didn't have a great home life, or they were criminals already, they grouped together and called themselves gangs for nothing more than protection and courage, and it became a neighborhood thing. But with the onset of crack cocaine, all the rules changed, and those rules became money was no object. Before in 1977, you would have gang members with single barrel shotguns that were sawed off, single barrel 22s, Saturday night specials. By 1983, '84, '85, we're seeing gang members with AK-47s and 5,000 rounds, very expensive handguns, and they wouldn't keep them. They just drop them wherever they were. They had no problem leaving their weapons. They had more. We had a real money problem, and then there was no more neighborhood or territorial issue. This was making money, which started gang wars, which started people joining gangs for protection and then power, and just it just toppled over itself. It was just incredible.
 
 [00:12:34] Art Bell:  
 So the whole nature of gangs changed, and cocaine did that.
@@ -266,7 +266,7 @@ Takes its toll.
 There's been a change when you first went in '75 and even earlier than that. You know, if a guy was gonna down on his luck or something, he was gonna go knock over a Seven Eleven or a little store. I tell this story a lot because it's true. He'd walk in, stick a gun in the guy's face, say, "Give me your cash." The guy'd give him the cash, shaking, and he'd back out of the store, get in a getaway car, and take off. Today, it doesn't happen quite that way. He goes in with a gun, points it at the guy, demands the cash, gets the cash, and as an afterthought, puts a bullet in the guy's head. Life has cheapened.
 
 [00:29:31] Mark Fuhrman:  
-It has cheapened, and I'm not going to blame it on anything, but I'm going to tell you the one thing that that I see in 20 years on the police force, from 75 to 95, I think that I could safely say to date, I saw the biggest change in law enforcement, at least in the city of Los Angeles, and a lot of things contributed to that, and I think one is the media. You know, the movie The Wild Bunch. I think that came out in about seventy-five, seventy-six, seventy-seven.
+It has cheapened, and I'm not going to blame it on anything, but I'm going to tell you the one thing that that I see in 20 years on the police force, from '75 to '95, I think that I could safely say to date, I saw the biggest change in law enforcement, at least in the city of Los Angeles, and a lot of things contributed to that, and I think one is the media. You know, the movie The Wild Bunch. I think that came out in about seventy-five, seventy-six, seventy-seven.
 
 [00:30:04] Art Bell:  
 Right.
@@ -359,7 +359,7 @@ Yeah, and a lot of people criticize that, but it does go on. Again, I've got one
 Yep. Yep, been there.
 
 [00:42:02] Art Bell:  
-Yeah, you're- Such a good career to end in such a difficult way for you. We'll get to that, but before we do, I want to ask you about the New York thing, the plunger business, the Haitian. Johnnie Cochran, you know, has taken this one up. Fifty-three million dollars, I think, may be involved or more. I don't know.
+Yeah, you're- Such a good career to end in such a difficult way for you. We'll get to that, but before we do, I want to ask you about the New York thing, the plunger business, the Haitian. Johnnie Cochran, you know, has taken this one up. $53 million, I think, may be involved or more. I don't know.
 
 [00:42:27] Mark Fuhrman:  
 Johnnie who?
@@ -929,7 +929,7 @@ But Mr. Fuhrman went out of his way to prove that this black man was innocent, a
 All right, well that brings up a really good topic, Mark. Might as well cover this. Again, I told you I dispatched in Monterey County and Seaside was my particular duty. And Seaside was a rough town. It's a rough town. It's got a high percentage black population. There's a lot of crime there, really a lot of crime, and it's a really thin blue line because if you're out there on the street and you're seeing black crime all the time, pretty soon you begin to associate black with crime. Now, how do you prevent yourself from going over the line? And your natural disgust with the amount of crime going on and who's committing it becoming racism, because that does happen to a lot of cops.
 
 [01:48:12] Mark Fuhrman:  
-Well, you know what? First, the caller's memory was very well. The name of that suspect was Eric Harris, and he was a black man, and the victim of the homicide was a white man, and he was shot eight times, and you know everything pointed to Eric Harris, and I just had this gut feeling after hours of interrogation that he knew, but he wasn't the shooter, and I went out and I set out to find out. Who it was, and I put the word on the street, and I got an informant to tell me who the real shooter was. I made arrangements to keep it confidential. The informant says I won't testify. They witnessed the shooting. I went to great lengths to conceal their identity. Even had them go up freight elevators at the police station for a polygraph. They passed the polygraph. I let Eric Harris go. I knew who the suspect was. The case is still open because by that time the evidence during the search warrant of the true suspect, we could not find the evidence. He would not break. I know the man. He was a suspect in a homicide that I turned another homicide detective onto a year and a half before this. So this is a good case, and the prosecution knew about this.
+Well, you know what? First, the caller's memory was very well. The name of that suspect was Eric Harris, and he was a black man, and the victim of the homicide was a white man, and he was shot eight times, and you know everything pointed to Eric Harris, and I just had this gut feeling after hours of interrogation that he knew, but he wasn't the shooter, and I went out and I set out to find out who it was, and I put the word on the street, and I got an informant to tell me who the real shooter was. I made arrangements to keep it confidential. The informant says I won't testify. They witnessed the shooting. I went to great lengths to conceal their identity. Even had them go up freight elevators at the police station for a polygraph. They passed the polygraph. I let Eric Harris go. I knew who the suspect was. The case is still open because by that time the evidence during the search warrant of the true suspect, we could not find the evidence. He would not break. I know the man. He was a suspect in a homicide that I turned another homicide detective onto a year and a half before this. So this is a good case, and the prosecution knew about this.
 
 [01:49:35] Art Bell:  
 Well, that's what I was about to say. All right, so
@@ -2258,13 +2258,13 @@ Okay, KXTK is our Des Moines affiliate.
 Yeah.
 
 [03:45:35] Art Bell:  
-Nine forty on the dial. Ten thou-
+940 on the dial. Ten thou-
 
 [03:45:36] Caller 15 (Jerry):  
 Uh-huh.
 
 [03:45:37] Art Bell:  
-Ten thousand watts, big time.
+10,000 watts, big time.
 
 [03:45:38] Caller 15 (Jerry):  
 Yes. And I tried to get your book at Borders Bookstore, Hardy Har.

@@ -1940,7 +1940,7 @@ Have all that. Yeah, we. Oh, you do. We've done all that. Yeah, we have the Star
 You give out then? Go ahead and give out.
 
 [02:25:12] Lloyd Pye:  
-Sure. Anybody that would like to contribute, it's to the Starchild Project, care of the Truth Seeker Foundation. There's a one eight hundred number 1-800-551-5328, or you can just send a contribution, however small, whatever size, to Box Two Eight Five Five Zero, Two Eight Five Five Zero, San Diego, California Nine Two One Nine Eight. So that would be a check made out or any donation, no cash, please check to the Starchild Project, care of the Truth Seeker Foundation, Box Twenty Eight Five Five Zero, Two Eight Five Five Zero, San Diego Nine Two One Nine Eight. Or you can call 1-800-551-5328.
+Sure. Anybody that would like to contribute, it's to the Starchild Project, care of the Truth Seeker Foundation. There's a one eight hundred number 1-800-551-5328, or you can just send a contribution, however small, whatever size, to Box Two Eight Five Five Zero, Two Eight Five Five Zero, San Diego, California Nine Two One Nine Eight. So that would be a check made out or any donation, no cash, please check to the Starchild Project, care of the Truth Seeker Foundation, Box 28550, 28550, San Diego Nine Two One Nine Eight. Or you can call 1-800-551-5328.
 
 [02:26:07] Art Bell:  
 All right, I know a bunch of people with a lot of money. $20,000 on the one hand is a lot of money. On the other hand, not.

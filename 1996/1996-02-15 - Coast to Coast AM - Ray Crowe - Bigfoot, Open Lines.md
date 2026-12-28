@@ -1568,7 +1568,7 @@ No.
 No. Okay. Good. Or else I'm hearing somebody else talk or something.
 
 [02:23:16] Caller 18 (Dave):  
-No, we were listening to the radio. Yeah, I got it turned down though. Anyway, anyhow, Talk Six Fifty over here in Sacramento is pulling some kind of a infomercial after your break at 3 o'clock.
+No, we were listening to the radio. Yeah, I got it turned down though. Anyway, anyhow, Talk 650 over here in Sacramento is pulling some kind of a infomercial after your break at 3 o'clock.
 
 [02:23:28] Art Bell:  
 Uh huh.

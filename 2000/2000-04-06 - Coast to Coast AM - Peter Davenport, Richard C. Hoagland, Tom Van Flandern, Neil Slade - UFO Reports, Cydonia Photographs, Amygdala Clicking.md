@@ -626,7 +626,7 @@ All right, listen, Joe. Thank you, my friend.
 You bet.
 
 [00:24:41] Art Bell:  
-And good night. Okay, that's Joe, and now somebody named Bosco. He's actually from Sierra Leone, so he'll have a little bit of an accent. But Mr. This Bosco, I'm sorry, I almost gave his name. Is a high school teacher. Is that correct, Peter?
+And good night. Okay, that's Joe, and now somebody named Bosco. He's actually from Sierra Leone, so he'll have a little bit of an accent. But Mr. This Bosco-I'm sorry, I almost gave his name-is a high school teacher. Is that correct, Peter?
 
 [00:25:01] Peter Davenport:  
 That's correct, and he's got a good science background. And he, like our guest Joe, just today apparently saw his first UFO. And I would like our listeners to hear this gentleman describe in his own words what he saw this afternoon, the 6th of April, apparently on the outskirts of Dallas, Texas.

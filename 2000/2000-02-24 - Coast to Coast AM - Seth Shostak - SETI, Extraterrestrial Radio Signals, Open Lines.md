@@ -1169,10 +1169,10 @@ And they decided, as sort of a kind of almost a stunt, but in any case, as part 
 Hmm.
 
 [01:25:27] Seth Shostak:  
-To the dish. Yeah, million watt. And by the way, when you combine that with the gain of this antenna, which we discussed earlier, that means it's equivalent to roughly a ten trillion watt transmitter.
+To the dish. Yeah, million watt. And by the way, when you combine that with the gain of this antenna, which we discussed earlier, that means it's equivalent to roughly a 10 trillion watt transmitter.
 
 [01:25:39] Art Bell:  
-Ten trillion watts.
+10 trillion watts.
 
 [01:25:41] Seth Shostak:  
 Yeah, it's, you know, it's a lot of power. I hope no birds were flying over the telescope when this thing was on because-
@@ -1247,7 +1247,7 @@ No, because probably for political reasons, it was aimed at a star cluster calle
 21,000 light-years away.
 
 [01:30:16] Seth Shostak:  
-You know, that's a heck of a distance. That's farther away. That's more miles than I have on my Honda. Let me put it that way. 21,000 light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's twenty six light years away.
+You know, that's a heck of a distance. That's farther away. That's more miles than I have on my Honda. Let me put it that way. 21,000 light years. Now that signal, of course, is it was broadcast in 1974. So what is that? That's 26 light years away.
 
 [01:30:28] Art Bell:  
 Oh no!
@@ -1361,7 +1361,7 @@ Well, I guess you could make that argument. I should mention the other reason th
 Right.
 
 [01:34:51] Seth Shostak:  
-Then that means that the nearest other civilization is roughly a thousand light years away. Maybe five hundred, maybe seven hundred, but you know, hundreds of light years, maybe a thousand light years away.
+Then that means that the nearest other civilization is roughly a thousand light years away. Maybe 500, maybe 700, but you know, hundreds of light years, maybe a thousand light years away.
 
 [01:35:01] Art Bell:  
 This, folks, just simply means if you were to try to travel there, it would take you, going at the speed of light, 1,000 years to get there.

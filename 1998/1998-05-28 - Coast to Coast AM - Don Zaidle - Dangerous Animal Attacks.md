@@ -425,10 +425,10 @@ Yes. Dogs in the United States alone, by the way, dogs are the most dangerous la
 They are.
 
 [00:33:17] Don Zaidle:  
-They kill more people on an annual basis than any other animal. In the United States alone, there in any given year there will be anywhere from two to five million people injured by dogs.
+They kill more people on an annual basis than any other animal. In the United States alone, there in any given year there will be anywhere from 2 to 5 million people injured by dogs.
 
 [00:33:32] Art Bell:  
-Two to five million.
+2 to 5 million.
 
 [00:33:33] Don Zaidle:  
 Of that number, anywhere from three quarters of a million to a million will be serious enough to require emergency room medical care. Of those, probably, I don't have the exact statistics in front of me, but if I remember correctly, anywhere from twenty-five to a hundred thousand of those will be in a category that would be called a concerted attack, as opposed to just a bite. Okay, in other words, we're talking about a persistent, multiple bite, attempting to kill type of attack.

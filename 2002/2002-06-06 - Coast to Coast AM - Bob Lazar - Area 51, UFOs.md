@@ -1016,7 +1016,7 @@ That's really cool. How much thrust?
 You know, that was about 2,000 pounds.
 
 [00:53:38] Art Bell:  
-Two thousand
+2,000
 
 [00:53:38] Bob Lazar:  
 For a 1,600-pound car. That was

@@ -1722,7 +1722,7 @@ Yeah, in Hermosa Beach, right?
 Hermosa Beach. How does one get a hold of you as an independent writer to submit stuff to you?
 
 [02:21:54] Sean David Morton:  
-Just you can submit it through the website at DelphiAssociates dot org. We love printing articles from people, you know, from you know all different walks. Okay, that's the best way to do it. My email's on there. It's not like I am hard to get a hold of.
+Just you can submit it through the website at `delphiassociates.org`. We love printing articles from people, you know, from you know all different walks. Okay, that's the best way to do it. My email's on there. It's not like I am hard to get a hold of.
 
 [02:22:07] Art Bell:  
 All right,

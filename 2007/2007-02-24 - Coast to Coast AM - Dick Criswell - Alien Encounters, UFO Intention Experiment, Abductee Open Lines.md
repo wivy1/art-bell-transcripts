@@ -1148,7 +1148,7 @@ Huh. Did you hear what was in the chemtrails according to the newspaper up in Io
 Something about boron or something like that.
 
 [01:25:33] Art Bell:  
-How about this? In addition to whatever the military had in there, there were six bacteria, including anthrax and pneumonia. Nine chemicals, including acetylene chloride. Twenty-six heavy metals, including arsenic, gold, lead, mercury, silver, uranium, and RMC, whatever that is. Four molds and fungi. Seven viruses. Two cancers. Two vaccines. Two sedatives. And a partridge in a pear tree, or whatever. And so, you know, really, whatever this is, it's not good.
+How about this? In addition to whatever the military had in there, there were six bacteria, including anthrax and pneumonia. Nine chemicals, including acetylene chloride. 26 heavy metals, including arsenic, gold, lead, mercury, silver, uranium, and RMC, whatever that is. Four molds and fungi. Seven viruses. Two cancers. Two vaccines. Two sedatives. And a partridge in a pear tree, or whatever. And so, you know, really, whatever this is, it's not good.
 
 [01:26:10] Caller 13:  
 I can tell. I just I heard from it heard about it from a friend about two years ago, actually, and he told me about it. And he said, "Watch for it, man." And I, you know, at first I thought he was crazy. And after a while, I actually started noticing stuff. And now I've got a whole bunch of pictures of this taking place in the sky. And I mean, I notice it. It's. I mean, it's distinct patterns. You see them.

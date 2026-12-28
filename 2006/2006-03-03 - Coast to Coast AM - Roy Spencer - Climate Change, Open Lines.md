@@ -554,7 +554,7 @@ Right.
 Which is sort of borne out. But when you're even if there are just natural climate fluctuations going on, these things have a long timescale. In other words, once you get into a warm period, you're going to be warm for years on end. So it's a pretty easy bet to say we're going to stay above normal for a while. But yeah, he's it's risky business to predict climate, and he's so far probably done a better job than anybody.
 
 [00:52:33] Art Bell:  
-All right, you have worked a little bit with passive microwave remote sensing techniques. There's somebody with an idea. You know, when you talk about energy, I mean, even our president came out recently said we're addicted to oil. We certainly are. There are all kinds of ideas out there about how to collect and transport energy. And one of the wilder ones, but maybe not too wild. You might want to comment. Is to put solar collection in space, and then microwave what's collected back to Earth.
+All right, you have worked a little bit with passive microwave remote sensing techniques. There's somebody with an idea. You know, when you talk about energy, I mean, even our president came out recently said we're addicted to oil. We certainly are. There are all kinds of ideas out there about how to collect and transport energy. And one of the wilder ones, but maybe not too wild, you might want to comment, is to put solar collection in space, and then microwave what's collected back to Earth.
 
 [00:53:07] Roy Spencer:  
 Yeah, there's there's there's yeah, and I know there's people working on that. There's two major problems. One is the extra expense of putting that solar collector into orbit?

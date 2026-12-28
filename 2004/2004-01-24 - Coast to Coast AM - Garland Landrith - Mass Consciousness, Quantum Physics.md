@@ -430,7 +430,7 @@ No, no, no, no. I'm not necessarily saying there are conspiracies, but
 Well, there are.
 
 [00:29:45] Caller 8:  
-But we should only, but we shouldn't only talk about what the thinking is and what's going on in this country. Is what I'm trying to say.
+But we should only, but we shouldn't only talk about what the thinking is and what's going on in this country, is what I'm trying to say.
 
 [00:29:54] Art Bell:  
 I don't know the French. The French, and you brought them up. They're so self-centered. They probably would think UFOs, if they did land would only land in Paris anyway.

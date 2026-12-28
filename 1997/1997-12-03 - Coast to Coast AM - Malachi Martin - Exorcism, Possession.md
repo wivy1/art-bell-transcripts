@@ -1645,7 +1645,7 @@ Apartment 2A as in Apple.
 Oh yeah.
 
 [01:36:54] Malachi Martin:  
-Then I download all my messages, my email, continuously. I don't answer them all because sometimes they exceed three hundred a week.
+Then I download all my messages, my email, continuously. I don't answer them all because sometimes they exceed 300 a week.
 
 [01:37:07] Art Bell:  
 I understand.

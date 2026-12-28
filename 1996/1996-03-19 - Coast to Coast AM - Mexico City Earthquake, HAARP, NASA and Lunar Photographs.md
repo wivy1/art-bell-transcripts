@@ -678,7 +678,7 @@ Oh, absolutely. Yeah, and the weirdest thing was is that I was doing two houses 
 I'm glad you could take us with you.
 
 [00:57:26] Caller 11 (Rich):  
-Well, I'm listening to you on my, ATS 818 CS and I'm talking with a 900 cycle from Bob Crane's place. So
+Well, I'm listening to you on my, ATS-818CS and I'm talking with a 900 cycle from Bob Crane's place. So
 
 [00:57:37] Art Bell:  
 Very good. All right, my friend. Thank you.

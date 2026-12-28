@@ -287,7 +287,7 @@ Well, they're going to be better than Viking and a little bit worse than Global 
 Oh, really?
 
 [00:22:36] Richard C. Hoagland:  
-Oh yeah. In terms of resolution, they're somewhat better than Viking. They're about thirty twenty meters something like that, and Global Surveyor is one point five. But to make up for that, they are in multispectral color. And remember what I said a few days ago: if you take a picture of Cydonia and you get metal and you get anomalous composition of stuff down there from the multispectral,
+Oh yeah. In terms of resolution, they're somewhat better than Viking. They're about thirty twenty meters something like that, and Global Surveyor is 1.5. But to make up for that, they are in multispectral color. And remember what I said a few days ago: if you take a picture of Cydonia and you get metal and you get anomalous composition of stuff down there from the multispectral,
 
 [00:22:59] Art Bell:  
 Yeah.
@@ -1079,7 +1079,7 @@ Right, and they feel they can do it through a civil war. Now, meanwhile, over in
 Right.
 
 [01:32:49] Howard Bloom:  
-Well, according to him, his name is Fazlur Rehman. Fazlur Rehman made a statement the other day that was not very well publicized in the West, unfortunately. What did he say? He said, "In America, we have six million Muslims now. In England, we are the second biggest religion and about to become the biggest religion. We have another five to six million Muslims in France. It is time for those Muslims to arise. It is time for them to arise in a civil war. It is time for them to oppose the unjust and tyrannical governments currently empowered." Now, do you know what unjust and tyrannical means in fundamentalist Islam terms?
+Well, according to him, his name is Fazlur Rehman. Fazlur Rehman made a statement the other day that was not very well publicized in the West, unfortunately. What did he say? He said, "In America, we have 6 million Muslims now. In England, we are the second biggest religion and about to become the biggest religion. We have another 5 to 6 million Muslims in France. It is time for those Muslims to arise. It is time for them to arise in a civil war. It is time for them to oppose the unjust and tyrannical governments currently empowered." Now, do you know what unjust and tyrannical means in fundamentalist Islam terms?
 
 [01:33:33] Art Bell:  
 Well, I know what it means to me.
@@ -1267,7 +1267,7 @@ Yes, in my opinion, it would be the best thing for us to do because any way you 
 Yes,
 
 [01:53:18] Howard Bloom:  
-The absolute passion for vengeance that you're feeling right now, and we have because we have four to six thousand martyrs. But we, if we deal with things in a slightly more civilized way, we can calm things down. The trick is to come out as an intact society when this is all over, with everything that's of value to us intact.
+The absolute passion for vengeance that you're feeling right now, and we have because we have 4 to 6 thousand martyrs. But we, if we deal with things in a slightly more civilized way, we can calm things down. The trick is to come out as an intact society when this is all over, with everything that's of value to us intact.
 
 [01:53:40] Art Bell:  
 It's really interesting to listen to you. I know you are absolutely correct about what you're saying, and that really is having a fight with my, you know, hot steel between the eyes idea.

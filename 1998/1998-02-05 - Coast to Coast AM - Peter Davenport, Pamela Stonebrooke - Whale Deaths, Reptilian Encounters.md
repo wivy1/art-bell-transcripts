@@ -119,7 +119,7 @@ Oh, they were strapping forty-fives to their snouts. Maybe that was dolphins. I'
 I will indeed.
 
 [00:18:06] Art Bell:  
-All right, but why would the military hold on to thirteen pilot whales for thirteen or fourteen for thirteen months and then haul them a hundred and fifty miles out to sea and dump them in the ocean? We have the photographs. Go take a look.
+All right, but why would the military hold on to thirteen pilot whales for thirteen or fourteen for thirteen months and then haul them 150 miles out to sea and dump them in the ocean? We have the photographs. Go take a look.
 
 [00:20:02] Art Bell:  
 The whale, keepers of our planet's history, their journey here has come to an end. Awaken beckons their sounds to the many, for the dolphins and whales are leaving. Upon higher octaves, they begin their sojourn. For us, cry not as we lay ashore, with great tails bidding farewell, they salute, playing in the waters of Terra no more. Will there ever be another magnificence so profound? By Marianne. We'll get back to Peter Davenport in a moment. Peter Davenport, back again, and you know, the more I think about this, Peter, the less sense it makes. Our U.S. military, our Air Force, simply wouldn't do this.

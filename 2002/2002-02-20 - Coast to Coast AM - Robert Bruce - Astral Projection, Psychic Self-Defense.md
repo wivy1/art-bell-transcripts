@@ -218,7 +218,7 @@ Yeah, well, everybody pretty much knows where it is.
 Yes, they do.
 
 [00:29:20] Art Bell:  
-All right, sir. I appreciate the call. Thank you. I- We have created this problem for ourselves in this country with nuclear power plants, and imagine the cost now of what a to build a new nuclear plant in the age of terrorism, in the age of airplanes crashing into things. The cost, the additional cost, and there's bound to be some of guarding these plants. Is going to drive the cost of nuclear power even further away from reality. So, first-time caller line, you're on the air. Hello.
+All right, sir. I appreciate the call. Thank you. I- We have created this problem for ourselves in this country with nuclear power plants, and imagine the cost now of what a to build a new nuclear plant in the age of terrorism, in the age of airplanes crashing into things. The cost, the additional cost, and there's bound to be some, of guarding these plants is going to drive the cost of nuclear power even further away from reality. So, first-time caller line, you're on the air. Hello.
 
 [00:29:56] Caller 4:  
 Hello.
@@ -1412,7 +1412,7 @@ Hi there.
 We're back.
 
 [02:18:16] Art Bell:  
-Well, something just blew us completely apart. Is what happened.
+Well, something just blew us completely apart, is what happened.
 
 [02:18:21] Robert Bruce:  
 Why did the seller play?

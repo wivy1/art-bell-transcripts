@@ -1152,7 +1152,7 @@ Yeah, well, you know where they are now, don't you? Wright-Patterson Air Force B
 Could be.
 
 [01:15:25] Art Bell:  
-Appreciate the call, sir. Thank you. Everything like that goes to Wright Pat, doesn't it? East of the Rockies, you're on the air. Good morning.
+Appreciate the call, sir. Thank you. Everything like that goes to Wright-Patt, doesn't it? East of the Rockies, you're on the air. Good morning.
 
 [01:15:37] Caller 16 (Rebecca):  
 Good morning. This is Rebecca from Arkansas.

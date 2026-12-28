@@ -2042,7 +2042,7 @@ Yes.
 Well, there's several very interesting books asking what is the carrying capacity of the planet in terms of the number of humans, and of course the answer is variable depending on what sort of standard of living that you want. One of the ways that you can think about it is your consumption of calories and in wheat equivalents is the way the scientists do it. But to me, the most limiting factor of all is going to be fresh water.
 
 [02:49:04] Art Bell:  
-Well, also they make the argument, maybe properly so, with regard to geography versus number of people. They say there's plenty of room yet. Don't be silly, but they don't talk about feeding all these people and providing services and you know cars and houses and all the things that people want for all these people, exactly. One, one more quick thing. Peter in Colorado Springs, Colorado asks: In light of the vast climatic changes before the appearance of man, and the fact that some ninety percent of greenhouse gases are natural phenomena, how can the four or five percent he says that man produces make any difference at all?
+Well, also they make the argument, maybe properly so, with regard to geography versus number of people. They say there's plenty of room yet. Don't be silly, but they don't talk about feeding all these people and providing services and you know cars and houses and all the things that people want for all these people, exactly. One, one more quick thing. Peter in Colorado Springs, Colorado asks: In light of the vast climatic changes before the appearance of man, and the fact that some 90% of greenhouse gases are natural phenomena, how can the 4 or 5% he says that man produces make any difference at all?
 
 [02:49:50] Peter D. Ward:  
 Yeah, it's a great question. And one of the spookiest things that I find very counterintuitive is that how could carbon dioxide, which makes up such a tiny percentage of the atmosphere, produce such gigantic climate change?
@@ -2081,7 +2081,7 @@ Mostly nitrogen, a little bit of oxygen, and a tiny, tiny bit. So we are simply 
 Really?
 
 [02:52:10] Peter D. Ward:  
-You know how uncomfortable one hundred and twenty is. You can still get a little bit higher, but much higher than that,
+You know how uncomfortable 120 is. You can still get a little bit higher, but much higher than that,
 
 [02:52:15] Art Bell:  
 Not much.

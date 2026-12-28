@@ -2327,7 +2327,7 @@ What do you mean, we? It's our probably our, some of our children and grandchild
 That was my question.
 
 [02:37:29] Edward A. Dames:  
-Yes, we get to join the club, and that's one of the reasons I spend a lot of time teaching children. Is because a lot of those will be around when I won't be around, and they'll be joining the club. And it's give them some tools to get a jump start.
+Yes, we get to join the club, and that's one of the reasons I spend a lot of time teaching children, is because a lot of those will be around when I won't be around, and they'll be joining the club. And it's give them some tools to get a jump start.
 
 [02:37:45] Art Bell:  
 East of the Rockies, you're on the air with Major Ed Dames. Hi.

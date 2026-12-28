@@ -642,7 +642,7 @@ It's turned into mass production, and they have some of these beekeeping farms h
 That's right.
 
 [00:49:48] Richard C. Hoagland:  
-There are six legs sticking up in the air, and that was such an image. I mean, if you were to kill the bees in an average hive, you'd have 30, 40, 50,000 bodies.
+There are six legs sticking up in the air, and that was such an image. I mean, if you were to kill the bees in an average hive, you'd have 30, 40, 50 thousand bodies.
 
 [00:50:01] Art Bell:  
 Right.

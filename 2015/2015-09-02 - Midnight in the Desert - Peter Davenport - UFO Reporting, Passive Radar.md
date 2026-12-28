@@ -1061,7 +1061,7 @@ That's right.
 You do the mathematical process of cross correlation, and it gives you a lag. That is how much time occurs between the reference signal and the signal that you've just picked up, and then of course that corresponds to range. That's how you passive radar normally operates. And what I was going to propose to Peter was I think there are several ways. I believe in your paper, you estimated it would take $8 million to get a system going, wasn't that right, Peter?
 
 [02:05:22] Peter Davenport:  
-No, no. The outside expense of the prototype would be seven hundred and fifty thousand, and it could be as little as a third of that, two hundred and fifty thousand, to build a prototype. If we could partner with somebody who has access to good programmers.
+No, no. The outside expense of the prototype would be 750,000, and it could be as little as a third of that, 250,000, to build a prototype. If we could partner with somebody who has access to good programmers.
 
 [02:05:40] Caller 1:  
 Yeah. Well, programming with passive radar is extremely important. No two ways about it.

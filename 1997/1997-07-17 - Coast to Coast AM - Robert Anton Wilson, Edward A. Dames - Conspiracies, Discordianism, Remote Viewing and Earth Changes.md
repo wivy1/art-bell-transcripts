@@ -2026,7 +2026,7 @@ So in other words, there's an environmental milestone that marks the beginning o
 There's an ensemble of data points that mark the beginning of a global economic collapse. Most of them are associated with starving starvation and weather, not necessarily in that order. In fact, it's the reverse order: weather and starvation, and that will lead to disease. Ecologic. We're facing a global ecological collapse, and that will eventually in a global economic collapse. Well, particularly in the, I think the center of mass of that will be late spring next year.
 
 [02:09:16] Art Bell:  
-The stock market just went crashing through the eight thousand point day before yesterday, I believe. I mean, remarkable. It just seems like interest rates are low. The economy is chugging along. They're talking about the deficit being taken care of by the strong economy. The market's way up. Interest rates are down.
+The stock market just went crashing through the 8,000 point day before yesterday, I believe. I mean, remarkable. It just seems like interest rates are low. The economy is chugging along. They're talking about the deficit being taken care of by the strong economy. The market's way up. Interest rates are down.
 
 [02:09:36] Ed Dames:  
 And the flowers are changing color in New Zealand.

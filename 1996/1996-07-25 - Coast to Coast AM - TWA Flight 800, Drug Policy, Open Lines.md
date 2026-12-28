@@ -3667,7 +3667,7 @@ You know, I wasn't going to say that part. All right, look, I've got to go.
 Okay, nice talking to you.
 
 [02:41:52] Art Bell:  
-Take care, Portland. I mean, KEX at 1190. Come on, folks, fifty thousand watts. Fifty thousand watts. Now, KOMO’s fifty from Seattle, and I'm sure they pour right over Portland like a great blanket. But KEX, I mean, we're talking tooth filling stuff here. You could pick it up on a tooth filling.
+Take care, Portland. I mean, KEX at 1190. Come on, folks, 50,000 watts. 50,000 watts. Now, KOMO’s fifty from Seattle, and I'm sure they pour right over Portland like a great blanket. But KEX, I mean, we're talking tooth filling stuff here. You could pick it up on a tooth filling.
 
 [02:42:15] Unknown Speaker 1 (recording):  
 First-time callers, area 702-727-1222.
@@ -4168,7 +4168,7 @@ Oh, that's terrible, sir.
 Well, what can I tell you, Art? I enjoy your program. I've been a big fan of archaeology and the unknown for years and years. I will continue to listen to your show. Keep up the good work, and Godspeed on your trip.
 
 [03:00:28] Art Bell:  
-Thank you, my friend. Take care. What we try to do is ask the questions and deal with the things that I guess everybody wants to deal with. So, there you are. "Dear Art. I would like to hear your opinion on Prime Star versus Dish." Well, I've seen them all. I like Dish. Period. I mean, to me, it's a walk away, easy choice. Again, Crane handles those. We haven't really begun. What we're doing. Well, I don't even want to talk about it a lot. But if you want to ask Crane about Dish, ask him. West of the Rockies, you're on the air. Hi.
+Thank you, my friend. Take care. What we try to do is ask the questions and deal with the things that I guess everybody wants to deal with. So, there you are. "Dear Art. I would like to hear your opinion on PrimeStar versus Dish." Well, I've seen them all. I like Dish. Period. I mean, to me, it's a walk away, easy choice. Again, Crane handles those. We haven't really begun. What we're doing. Well, I don't even want to talk about it a lot. But if you want to ask Crane about Dish, ask him. West of the Rockies, you're on the air. Hi.
 
 [03:01:13] Caller 49 (Sean):  
 Art Bell, this is Sean in Albuquerque.

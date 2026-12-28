@@ -289,7 +289,7 @@ Yes, I have never you've never allowed me to speak about my cause. I run CLAMP, 
 So you're leading a sort of a charge against?
 
 [00:23:56] Caller 3 (J.C.):  
-Yes, I am. The Christian Legion against media pornography and Hollywood is the strong hold of the pornographers, and there's more pornografization in our media than just sex. If you've ever seen the food shows that are coming out of Hollywood, where they garnish all this food and dress it up, make it look all succulent and everything.
+Yes, I am. The Christian Legion against media pornography and Hollywood is the stronghold of the pornographers, and there's more pornografization in our media than just sex. If you've ever seen the food shows that are coming out of Hollywood, where they garnish all this food and dress it up, make it look all succulent and everything.
 
 [00:24:12] Art Bell:  
 Get back to sex for a second. Do you honestly think sex is? I mean, sex has a place, right, JC? No. Even you've probably had, haven't you had sex?

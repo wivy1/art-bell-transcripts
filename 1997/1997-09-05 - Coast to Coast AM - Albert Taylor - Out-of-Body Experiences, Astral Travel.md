@@ -651,7 +651,7 @@ You feel like you can't breathe. You feel like some like something's weighing on
 Is it, for example, I have flying dreams and I love them. Is it possible, in soul travel, to essentially fly?
 
 [01:14:28] Albert Taylor:  
-Yes. Oh, definitely. That's the biggest part of all of it. Is flying around and seeing things that you never would imagine.
+Yes. Oh, definitely. That's the biggest part of all of it, is flying around and seeing things that you never would imagine.
 
 [01:14:37] Art Bell:  
 There seem to be limitations with what we understand with regard to the speed of light and travel to any place significant. Yeah, we can get to the moon, and we might eventually get to Mars. That'll be a strain, but going any farther, really rough. Now, I have frequently thought that one manner of space travel might be your discipline of soul travel.
@@ -744,7 +744,7 @@ Oh yes.
 I used to think that was a hoax back then. I thought, oh yeah, he hired a bunch of people out in the audience have bent keys in their pockets, but after I started exploring this particular thing, because once you get into this, you'd be surprised how many other avenues and books open up. But once I started exploring it, I went to one of these sessions. It's called a PK party for psychokinetic energy party. And during that party, there were about 30 of us who had spoons in our hands. And the person went through the guidelines of how to do it, and eventually we were to attempt to bend these spoons. Now the friend of mine that I was with actually bent their spoon. I didn't bend my spoon because I was too busy looking at everyone else. But my friend bent the spoon, and I was shocked at that because I knew this person. If it had been anyone else, I would have thought it was probably part of the gimmick. But I asked this person. I said, "Wait a minute! I know you. How did you do that?" And the person replied to me, "I just believed that I could."
 
 [01:24:19] Art Bell:  
-Well, I don't dismiss that at all. I've interviewed a number of very legitimate scientists, including Dr. Holland from PEAR Inc., who did a lot of the work at Princeton. And it would appear as though this sort of thing is absolutely possible. Absolutely possible. He talked a little bit about spoon bending, and he hedged a little bit, suggesting that some of it is hoax. But he said, "I did it myself." And it wasn't
+Well, I don't dismiss that at all. I've interviewed a number of very legitimate scientists, including Dr. Haaland from PEAR Inc., who did a lot of the work at Princeton. And it would appear as though this sort of thing is absolutely possible. Absolutely possible. He talked a little bit about spoon bending, and he hedged a little bit, suggesting that some of it is hoax. But he said, "I did it myself." And it wasn't
 
 [01:24:52] Albert Taylor:  
 Right. It convinced me.

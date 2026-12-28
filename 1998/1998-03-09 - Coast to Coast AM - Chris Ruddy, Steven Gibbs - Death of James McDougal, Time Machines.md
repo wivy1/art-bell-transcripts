@@ -575,10 +575,10 @@ Well, it's sort of, kind of like passed me into the universal consciousness, whi
 When I first had you on, you told me you had a time travel catalog, and I thought how cool. And it is. I mean, to have a time travel catalog, even if you're not going to get a machine on your coffee table, I thought it'd be really cool. I mean, what else did you get for a time travel catalog last time you were on?
 
 [00:41:02] Steven Gibbs:  
-Oh God, I can't even number it. Oh geez, it must have been over three thousand.
+Oh God, I can't even number it. Oh geez, it must have been over 3,000.
 
 [00:41:08] Art Bell:  
-Three thousand. You offer this time travel catalog for what? Dollars still. $1. It is still $1. So inflation has not hit time. No. All right. I took in this time travel catalog. You of course go into a great explanation about what it is, blah blah blah. But you also have a drawing. I would call it a drawing. It's not exactly a schematic. It's more of a drawing of this. Like a typewriter.
+3,000. You offer this time travel catalog for what? Dollars still. $1. It is still $1. So inflation has not hit time. No. All right. I took in this time travel catalog. You of course go into a great explanation about what it is, blah blah blah. But you also have a drawing. I would call it a drawing. It's not exactly a schematic. It's more of a drawing of this. Like a typewriter.
 
 [00:41:40] Steven Gibbs:  
 Yeah, yeah. I would have had a photocopy done of the machine, but that was simpler.

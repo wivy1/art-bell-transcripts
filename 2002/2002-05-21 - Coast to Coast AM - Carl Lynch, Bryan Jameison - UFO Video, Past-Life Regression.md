@@ -74,7 +74,7 @@ Right.
 And there was apparently that moment for you, Carl.
 
 [00:23:20] Carl Lynch:  
-Oh yeah. And the other thing, it was in night shot mode as well, and that's why it's green.
+Oh yeah. And the other thing, it was in NightShot mode as well, and that's why it's green.
 
 [00:23:27] Art Bell:  
 Okay.
@@ -2201,7 +2201,7 @@ That's remarkable, and it answers so many questions if it's true, all right, hol
 Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:16:49] Art Bell:  
-Once again, Bryan Jameison, his book, The Search for Past Lives. If you want to know more about it, go to my website artbell dot com. Tonight's guest, and you'll find all the material right there, and point you toward Amazon dot com where you can do a lot of reading about all of this. Bryan, I want to understand this walk in thing just maybe a little bit better. If I think I heard you, but did you say that this means that you just virtually instantly reincarnate. You die and then you pick a new.
+Once again, Bryan Jameison, his book, The Search for Past Lives. If you want to know more about it, go to my website `artbell.com`. Tonight's guest, and you'll find all the material right there, and point you toward Amazon dot com where you can do a lot of reading about all of this. Bryan, I want to understand this walk in thing just maybe a little bit better. If I think I heard you, but did you say that this means that you just virtually instantly reincarnate. You die and then you pick a new.
 
 [02:17:22] Bryan Jameison:  
 Well, this one woman that I referred to did, but in my case it was, and it's pretty common. There was a severe trauma, and the soul that was in here before, okay, had done whatever it was going to do and was going to leave, and there was an agreement made at soul level between the soul that I am now and the soul that used to be in this body, where it was a good body. Why waste it? And so we just switched. It was like changing drivers on a trip. So I inherited all the garbage incurred in this lifetime by this particular entity. So all that it was like buying somebody's used computer, you know. So the question was then to go in and debug it, clean it up, and so you could use it again. So that's basically what happens.

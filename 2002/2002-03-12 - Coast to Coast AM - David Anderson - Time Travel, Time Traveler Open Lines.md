@@ -1631,7 +1631,7 @@ Oh, actually, we we that's a very accurate statement today, even without any kno
 All right. Here's the next question I want to ask you. We'll leave the field for a moment, and let me ask you: How do you prove that you have accelerated or decelerated time? How do you do that within this field?
 
 [01:23:13] David Anderson:  
-We've done it. We've done it with I'll say three ways, and we're underway with our fourth way right now. The first thing that we did in 1997 and 98 was to do a lot of work when we brought our first time warp field generator online. It was small, but it was enough to do the first experiments. We were able to demonstrate it with clocks, or let's just say reference clocks. Okay. One clock outside of the field, one clock inside of the field.
+We've done it. We've done it with I'll say three ways, and we're underway with our fourth way right now. The first thing that we did in 1997 and '98 was to do a lot of work when we brought our first time warp field generator online. It was small, but it was enough to do the first experiments. We were able to demonstrate it with clocks, or let's just say reference clocks. Okay. One clock outside of the field, one clock inside of the field.
 
 [01:23:39] Art Bell:  
 Right.

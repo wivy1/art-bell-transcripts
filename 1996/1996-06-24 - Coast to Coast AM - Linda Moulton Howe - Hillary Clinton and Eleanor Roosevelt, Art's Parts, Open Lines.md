@@ -31,7 +31,7 @@ Top of the morning to you, everybody. Here's an interesting little item. From ti
 
 Hey Art, I've got an idea. Maybe Hillary should contact Vince Foster. I'm sure he'd have a few enlightening words for her. Martin in Morro Bay.
 
-Then just one more item, and we will open the lines. In the beginning, God created heaven and earth. Quickly, he was faced with a class action suit for failure to file an environmental impact statement. He was granted a temporary permit for the project, but was stymied with a cease and desist order for the earthly part. Appearing at the hearing, God was asked why he began his earthly project in the first place. He replied that he just liked to be creative. Then God said, "Let there be light." Officials immediately demanded to know how the light would be made. Would there be strip mining? What about thermal pollution? God explained the light would come from a huge ball of fire. God was granted provisional permission to make light, assuming that no smoke would result from the ball of fire, that he would obtain a building permit, and to conserve energy, would have the light out half the time. God agreed, said he'd call the light day and the darkness night. Officials replied that they were not interested in semantics. God said, let the earth bring forth green herb, and as many seed. The EPA agreed so long as native seed was used. Then God said, let waters bring forth creeping creatures having life, and the fowl that may fly over the earth. Officials pointed out this would require approval from the Department of Game, coordinated with the Heavenly Wildlife Federation, and certain societies. Well, everything was okay until God said he wanted to complete the project in six days. Officials informed him it would take at least two hundred days to review the application and the environmental impact statement. After that, there would be a public hearing. Then there would be ten to twelve months before. At this point, God created hell. That.
+Then just one more item, and we will open the lines. In the beginning, God created heaven and earth. Quickly, he was faced with a class action suit for failure to file an environmental impact statement. He was granted a temporary permit for the project, but was stymied with a cease and desist order for the earthly part. Appearing at the hearing, God was asked why he began his earthly project in the first place. He replied that he just liked to be creative. Then God said, "Let there be light." Officials immediately demanded to know how the light would be made. Would there be strip mining? What about thermal pollution? God explained the light would come from a huge ball of fire. God was granted provisional permission to make light, assuming that no smoke would result from the ball of fire, that he would obtain a building permit, and to conserve energy, would have the light out half the time. God agreed, said he'd call the light day and the darkness night. Officials replied that they were not interested in semantics. God said, let the earth bring forth green herb, and as many seed. The EPA agreed so long as native seed was used. Then God said, let waters bring forth creeping creatures having life, and the fowl that may fly over the earth. Officials pointed out this would require approval from the Department of Game, coordinated with the Heavenly Wildlife Federation, and certain societies. Well, everything was okay until God said he wanted to complete the project in six days. Officials informed him it would take at least 200 days to review the application and the environmental impact statement. After that, there would be a public hearing. Then there would be ten to twelve months before. At this point, God created hell. That.
 
 So there you have it. I have more, but not more time, so I'll slip some of the rest of this in as we go. Anything you would like to comment on? Any topic you would like to bring up is just fine with me.
 
@@ -1729,7 +1729,7 @@ You know about the population explosion, right?
 Yeah.
 
 [01:37:53] Art Bell:  
-There are five and a half billion people on the planet now.
+There are 5.5 billion people on the planet now.
 
 [01:37:58] Caller 28 (Jay):  
 Yeah.
@@ -2578,7 +2578,7 @@ Wow!
 With just and of course the big thing is cost, but with any kind of agricultural enterprise, you're always going to have cost as a factor, and over the long term, if you'll average out the cost of pumping that water from 300 feet down, it sure does equal out. And most states have already implemented flow meters on the irrigation wells, and so it's being dealt with. And yes, the aquifer is dropping, and yes, rainfall, even though we've received some relieving rains, we're still way, way behind for the year. But we have the technology to deal with it. If people will just embrace it and accept the fact that we've got to start living a little differently.
 
 [02:09:05] Art Bell:  
-All right, sir. I appreciate the call. I don't think that the tapping of very deep aquifers, three hundred feet and more down, would be but a stopgap measure. If there really was a change, that, in other words, man's attempt to keep the Midwest from turning into a desert would absolutely fail, in my opinion, absolutely fail. If it is going to change, if the nature of the climate across the Midwest farm belt is going to change, then I assure you, trying to pump from deep aquifers is not going to save us. I assure you, those levels would quickly fall, and at any rate, without rainfall to bolster them, they would not be available very long. And I assure you, nature would win that war.
+All right, sir. I appreciate the call. I don't think that the tapping of very deep aquifers, 300 feet and more down, would be but a stopgap measure. If there really was a change, that, in other words, man's attempt to keep the Midwest from turning into a desert would absolutely fail, in my opinion, absolutely fail. If it is going to change, if the nature of the climate across the Midwest farm belt is going to change, then I assure you, trying to pump from deep aquifers is not going to save us. I assure you, those levels would quickly fall, and at any rate, without rainfall to bolster them, they would not be available very long. And I assure you, nature would win that war.
 
 Wildcard line, you're on the air. Hello.
 
@@ -2863,7 +2863,7 @@ Well, yeah. Okay, you got me there.
 I don't have you. The Bible has you. How do you know it to be true?
 
 [02:18:37] Caller 49:  
-Well, well, one thing you have to think about is that God does not live in this. His time is not our time, nor is our time his time. He like one of his days is like equal to something like twenty thousand of our years.
+Well, well, one thing you have to think about is that God does not live in this. His time is not our time, nor is our time his time. He like one of his days is like equal to something like 20,000 of our years.
 
 [02:18:53] Art Bell:  
 How do you know?

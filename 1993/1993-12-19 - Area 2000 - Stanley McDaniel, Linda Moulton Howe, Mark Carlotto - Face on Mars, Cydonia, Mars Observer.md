@@ -10,7 +10,7 @@ To contact the Bigelow Foundation during the work week, call Angela Thompson bet
 [00:00:19] Art Bell:  
 Good evening, everybody. Welcome to another edition of Area 2000. Sunday 8 o'clock is when it happens. I'm Art Bell in behalf of the Bigelow Foundation that makes this program possible. And I think you're going to find it indeed a fascinating one this morning.
 
-We've done a number of programs on Mars and on the artifacts that may or may not be on Mars. And this morning we have Professor Stanley McDaniel. Who was Chuck Blackman's partner, of course. McDaniel was put that got all this going, and so we'll see if we can get to the bottom of it.
+We've done a number of programs on Mars and on the artifacts that may or may not be on Mars. And this morning we have Professor Stanley McDaniel, who was Chuck Blackman's partner, of course. McDaniel was put that got all this going, and so we'll see if we can get to the bottom of it.
 
 As is the case, just about every program, we're going to go all the way first, though, back to Philadelphia, Pennsylvania, where we're going to get yet another glimpse into another reality, Glimpses of Other Realities. It's a segment. Her name is Linda Moulton Howe, very popular, and so now all the way back to Philadelphia, Pennsylvania, and good evening, Linda.
 

@@ -644,7 +644,7 @@ Because it was nine months between, you know.
 I see.
 
 [00:35:01] Caller 5 (Carol):  
-Anyway, I said to her, "Three months you've been having trouble with your phone lines," and she said, "Yes, in fact, I'm surprised you got through today." And I said, "We aren't having a little Y2 K problem already, are we?"
+Anyway, I said to her, "Three months you've been having trouble with your phone lines," and she said, "Yes, in fact, I'm surprised you got through today." And I said, "We aren't having a little Y2K problem already, are we?"
 
 [00:35:18] Art Bell:  
 And?

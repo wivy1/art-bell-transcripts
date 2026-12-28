@@ -2231,7 +2231,7 @@ Okay.
 You slept in geography class.
 
 [02:00:52] Caller 30:  
-Yeah. I mean, I don't know my north, south, east, and west of the Rockies. Is what I'm saying.
+Yeah. I mean, I don't know my north, south, east, and west of the Rockies, is what I'm saying.
 
 [02:00:58] Art Bell:  
 Well, the lines are restricted, so you can only get through where you're supposed to. Anyway, anyway, you were in a laundromat.

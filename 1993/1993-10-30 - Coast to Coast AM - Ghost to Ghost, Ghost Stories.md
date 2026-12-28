@@ -22,7 +22,7 @@ Pat Dennis, a former Mizpah waitress, is one who has personally seen the keno bo
 
 George Tully, a former slot mechanic for the Mizpah, has seen that board light up. The keno board. It would start playing a game. Usually, it would happen during the graveyard shift. All of a sudden, the numbers would start lighting up as if a game were being played. You get about twenty numbers. They'd stay up for a while, then all go out. It happened three times one night. He added that the controls for the keno board, get this, were removed in 1979 when the hotel went under- underwent reconstruction. There are no controls for the board, he said.
 
-Waitress Linda Evans has had direct experiences with the Lady in Red. She's always been kind to me, but she doesn't like men. she said. Evans tells a tale of horror involving her son and grandson. Her son was 26. The grandson 13 at the time. I was in the employees section resting. I'd had only two hours sleep and I was exhausted. My son and grandson arrived and I opened the door for them. They just stood there staring beyond me. They looked as if they were in a trance. I asked them if they were coming in. They just stood and stared. I finally turned around and looked behind me, but I didn't see anything. I turned back to them and my grandson said, "That's the first time I ever saw a person without a head." The boy told her they saw a woman dressed in red walk across the room and through a wall. She was holding her head in her hands. They both said they saw the same thing.
+Waitress Linda Evans has had direct experiences with the Lady in Red. She's always been kind to me, but she doesn't like men. she said. Evans tells a tale of horror involving her son and grandson. Her son was 26. The grandson 13 at the time. I was in the employees section resting. I'd had only two hours' sleep and I was exhausted. My son and grandson arrived and I opened the door for them. They just stood there staring beyond me. They looked as if they were in a trance. I asked them if they were coming in. They just stood and stared. I finally turned around and looked behind me, but I didn't see anything. I turned back to them and my grandson said, "That's the first time I ever saw a person without a head." The boy told her they saw a woman dressed in red walk across the room and through a wall. She was holding her head in her hands. They both said they saw the same thing.
 
 He also tells the story of a band that had been contracted by the Mizpah. They heard stories about the Lady in Red, decided to hold a party in their room. During the party, they began asking for her, a sort of seance. The lady not only appeared to them, but bothered them for the rest of the week. She wouldn't leave them alone.
 
@@ -1223,7 +1223,7 @@ I mean, I honestly don't know. I honestly feel that something kept me from being
 Something wanted to warn you.
 
 [01:34:33] Caller 20 (Tom):  
-Yes, it sent these two guys away. Is what happened.
+Yes, it sent these two guys away, is what happened.
 
 [01:34:37] Art Bell:  
 That's quite a story. Thank you.

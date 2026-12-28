@@ -5,7 +5,7 @@
 **Topics:** Nostradamus, Prophecies  
 
 [00:00:03] Art Bell:  
-Nostradamus: The Complete Prophecies, the first examination of all fourteen hundred and seventy-seven prophecies and prophetic letters of Nostradamus, and now, due to be released in May and June of '97, I already have my copy right here. The Millennium Book of Prophecy, and it examines not just Nostradamus, though it does that in detail, but Edgar Cayce and so many others-a sort of compilation of all of those who have seen. Here is John Hogue. John, welcome to the program.
+Nostradamus: The Complete Prophecies, the first examination of all 1,477 prophecies and prophetic letters of Nostradamus, and now, due to be released in May and June of '97, I already have my copy right here. The Millennium Book of Prophecy, and it examines not just Nostradamus, though it does that in detail, but Edgar Cayce and so many others-a sort of compilation of all of those who have seen. Here is John Hogue. John, welcome to the program.
 
 [00:00:46] John Hogue:  
 It's great to be on, Art.
@@ -44,7 +44,7 @@ Yes, and I think we all have different ways that happens to us. Some people have
 All right, Nostradamus, is there some way to assign a batting average if you can do that to Nostradamus with regard to his prophecies to date?
 
 [00:03:47] John Hogue:  
-Well, yes, in a way, he's a very unique character in the realm of prophecy because, unlike any other tradition or author of prophecies, he made great efforts to obscure himself. And it wasn't just for the difficulties that he had as a man living in the High Renaissance Counter Reformation period, where there's a lot of religious intolerance. It was also a setup to create a device, if you will, that keeps us arguing and discussing and wondering and scratching our heads about his prophecies. So to give a an idea of how accurate he has been is difficult because to give you one example of in his own time he became famous for predicting the death of his king King Henry the Second of France with such a well-known prophecy he was sort of like Jeane Dixon predicting Kennedy years before his assassination sure and he was even called to the court to explain himself he left with his head on his shoulders so obviously he explained himself well and although we don't have a record of what he actually said to the king there are enough prophecies in his writings that show that he made about 20 predictions concerning an alternative future for Henry the Second where he would unite France and northern Italy and become the second Charlemagne of Europe. Now he didn't do any of that, but he did die in the jousting accident, which makes me think that one of the aspects of Nostradamus's obscurity has not been thought of often by scholars: is that Nostradamus is writing quantum futures. That the eight hundred or nine hundred of his prophecies that seem impossibly open to interpretation of obscurity could have been quite clear to us today if Henry had not died in the jousting accident. For instance, if he hadn't died, the House Valois might have lived 100 years. There would not have been a French Revolution or Napoleon. And Napoleon not existing would not have created the situation that created Adolf Hitler and the German unification, and so on and so on. All the things that we hold as our history would have been completely eradicated by one choice of a major leader 400 years ago.
+Well, yes, in a way, he's a very unique character in the realm of prophecy because, unlike any other tradition or author of prophecies, he made great efforts to obscure himself. And it wasn't just for the difficulties that he had as a man living in the High Renaissance Counter Reformation period, where there's a lot of religious intolerance. It was also a setup to create a device, if you will, that keeps us arguing and discussing and wondering and scratching our heads about his prophecies. So to give a an idea of how accurate he has been is difficult because to give you one example of in his own time he became famous for predicting the death of his king King Henry the Second of France with such a well-known prophecy he was sort of like Jeane Dixon predicting Kennedy years before his assassination sure and he was even called to the court to explain himself he left with his head on his shoulders so obviously he explained himself well and although we don't have a record of what he actually said to the king there are enough prophecies in his writings that show that he made about 20 predictions concerning an alternative future for Henry the Second where he would unite France and northern Italy and become the second Charlemagne of Europe. Now he didn't do any of that, but he did die in the jousting accident, which makes me think that one of the aspects of Nostradamus's obscurity has not been thought of often by scholars: is that Nostradamus is writing quantum futures. That the 800 or 900 of his prophecies that seem impossibly open to interpretation of obscurity could have been quite clear to us today if Henry had not died in the jousting accident. For instance, if he hadn't died, the House Valois might have lived 100 years. There would not have been a French Revolution or Napoleon. And Napoleon not existing would not have created the situation that created Adolf Hitler and the German unification, and so on and so on. All the things that we hold as our history would have been completely eradicated by one choice of a major leader 400 years ago.
 
 [00:06:17] Art Bell:  
 How far through Nostradamus's predictions are we? If you look at the complete timeline, how far through have we gone?
@@ -370,13 +370,13 @@ I just wanted to tell them that I'm sitting here in Ohio in the snow belt and it
 60 degrees in Ohio?
 
 [00:47:16] Caller 2 (Steve):  
-Yep, it was 60 degrees yesterday, and it was about fifty-eight today.
+Yep, it was 60 degrees yesterday, and it was about 58 today.
 
 [00:47:20] Art Bell:  
 Well, where John Hogue is in Seattle, it looks like Ohio.
 
 [00:47:25] John Hogue:  
-Yeah, I know what it should be. Yeah, it was twenty-five last night. Now it's forty-five. No, all in Seattle. Yeah, it's just just within 12, 15 hours, it did a dramatic change, and again, very greenhouse effect in quality.
+Yeah, I know what it should be. Yeah, it was 25 last night. Now it's 45. No, all in Seattle. Yeah, it's just just within 12, 15 hours, it did a dramatic change, and again, very greenhouse effect in quality.
 
 [00:47:40] Caller 2 (Steve):  
 Well, that's all I wanted to say.

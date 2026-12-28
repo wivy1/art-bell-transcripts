@@ -1333,7 +1333,7 @@ It is. The sun is now starting to set.
 Actually, it's starting to go down now. Okay, all right. Well, what's up?
 
 [02:01:26] Caller 11:  
-Well, I'm really sorry that through tomorrow didn't get through here first. Hopefully, more will come in. Ghost stories are, or spirit stories, might be more accurate. Are very much a part of the culture here, and are experienced very regularly on island. They're usually referred to as the taotaomona, which I believe, literally translated, means the original ones.
+Well, I'm really sorry that through tomorrow didn't get through here first. Hopefully, more will come in. Ghost stories are - or spirit stories, might be more accurate - are very much a part of the culture here, and are experienced very regularly on island. They're usually referred to as the taotaomona, which I believe, literally translated, means the original ones.
 
 [02:01:56] Art Bell:  
 Oh, isn't that interesting? I lived on Okinawa for 10 years, and that was a very, very haunted island. There's something about islands, huh?

@@ -230,7 +230,7 @@ Wedge of some sort. With no, no physical attributes, just like almost smooth. No
 Can you give me any estimate in feet?
 
 [00:40:44] Devin Ryan (recording):  
-Thirty five, thirty eight.
+35, 38.
 
 [00:40:49] Linda Moulton Howe (recording):  
 35 to 38 feet. Now, are we talking about an equilateral triangle or an isosceles?
@@ -638,7 +638,7 @@ They're literally talking to constituents about UFOs and how wacky Frances is fo
 Yes, indeed.
 
 [01:19:51] Richard C. Hoagland:  
-Now the reason that I wanted to do a program on this is not only because I think Frances is someone too valuable to lose, but I want to see if the people of Phoenix are bright enough to figure out that if she wins tomorrow, we all win. The idea of asking questions, win. The idea of defending your constituent curiosity and basically well-being, because whatever you might think of what happened in Phoenix in March. The fact is that from uncounted witnesses, something a mile wide, hanging a thousand feet, fifteen hundred feet above the city, was totally ignored by all the official authorities, save Frances Barwood, and that means that somebody's not taking care of the citizens of Phoenix, Arizona, except Frances, who's trying to and is being castigated for simply doing her job.
+Now the reason that I wanted to do a program on this is not only because I think Frances is someone too valuable to lose, but I want to see if the people of Phoenix are bright enough to figure out that if she wins tomorrow, we all win. The idea of asking questions, win. The idea of defending your constituent curiosity and basically well-being, because whatever you might think of what happened in Phoenix in March. The fact is that from uncounted witnesses, something a mile wide, hanging 1,000 feet, 1,500 feet above the city, was totally ignored by all the official authorities, save Frances Barwood, and that means that somebody's not taking care of the citizens of Phoenix, Arizona, except Frances, who's trying to and is being castigated for simply doing her job.
 
 [01:20:41] Art Bell:  
 Richard, what is the current status of the investigation of what occurred on March 13th? Has there been any follow-up? Do we know anything new at all?
@@ -920,7 +920,7 @@ All right.
 You had- when we last talked, you had said that Senator McCain was, how should I say, reestablishing his primacy with the Air Force by demanding a fuller explanation or some kind of investigation. Where does that stand right now?
 
 [02:02:21] Frances Emma Barwood:  
-That's at a total standstill, and we have not gotten a response back from his office. But I still have faith that we will. He had stated that if they came back saying they would not investigate, that he would then re ask and go and push harder. And so we're waiting now to see if that's what he has done, and I'm hoping that he will.
+That's at a total standstill, and we have not gotten a response back from his office. But I still have faith that we will. He had stated that if they came back saying they would not investigate, that he would then reask and go and push harder. And so we're waiting now to see if that's what he has done, and I'm hoping that he will.
 
 [02:02:46] Richard C. Hoagland:  
 Well, needless to say, if you win tomorrow or today, it would not hurt.

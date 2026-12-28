@@ -909,7 +909,7 @@ Well, yeah, but are you?
 Yeah, I understand.
 
 [01:34:56] Art Bell:  
-But are you listening carefully? He's talking about Nanotechnology, things that would allow you to, in essence, be revived. I mean, look, ma'am, if you think about the amount of scientific medical advance in the last 30 years, and you project that for a hundred or two hundred, imagine what's going to be possible.
+But are you listening carefully? He's talking about Nanotechnology, things that would allow you to, in essence, be revived. I mean, look, ma'am, if you think about the amount of scientific medical advance in the last 30 years, and you project that for 100 or 200, imagine what's going to be possible.
 
 [01:35:23] Caller 4 (Nova):  
 Okay.

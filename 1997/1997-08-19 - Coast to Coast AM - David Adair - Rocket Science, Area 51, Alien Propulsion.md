@@ -1574,7 +1574,7 @@ Right. Regional Science Fair for containment of a fusion using a using instead o
 Oh, that's neat.
 
 [02:06:20] Caller 1:  
-And I worked with a professor, with a doctor, was a research at Standard Oil of Indiana. Okay. Research lab was in Whiting, Indiana, at the time. Doctor R. E. Proops. He was working only as a front for Standard Oil to exchange business exchange industrial secrets. He was German. He worked on the atomic bomb. Sounds familiar. And he's deceased since March of '83. But he and I worked very closely. He secured patents, international patents in German, for me, and we worked on this project from 1967, 68 to 69. I know what you went through. I never got as far as you got.
+And I worked with a professor, with a doctor, was a research at Standard Oil of Indiana. Okay. Research lab was in Whiting, Indiana, at the time. Doctor R. E. Proops. He was working only as a front for Standard Oil to exchange business exchange industrial secrets. He was German. He worked on the atomic bomb. Sounds familiar. And he's deceased since March of '83. But he and I worked very closely. He secured patents, international patents in German, for me, and we worked on this project from 1967, '68 to '69. I know what you went through. I never got as far as you got.
 
 [02:07:20] Art Bell:  
 So you believe him, caller?

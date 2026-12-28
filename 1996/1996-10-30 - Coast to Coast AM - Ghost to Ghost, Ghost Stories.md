@@ -70,7 +70,7 @@ Yes.
 And I called her up and I said, "Turn on the TV. The guy who disappeared on this, this is him."
 
 [00:14:11] Art Bell:  
-There he is. All right. Thank you very much for that. Well, exactly. So he proves my point. You see, people, souls - maybe we ought to call them souls - who are abruptly terminated when even they don't expect it, don't seem able to find their way to where they ought to be going. Instead, they remain, or seem to remain, acting out as if from the damned. This surprising end to their life, like a big tape loop. I guess all we can hope for them is that it's not really them. That it's some sort of weak echo. Of an unexpected death, first-time caller line. You're on the air. Hi.
+There he is. All right. Thank you very much for that. Well, exactly. So he proves my point. You see, people, souls - maybe we ought to call them souls - who are abruptly terminated when even they don't expect it, don't seem able to find their way to where they ought to be going. Instead, they remain, or seem to remain, acting out as if from the damned. This surprising end to their life, like a big tape loop. I guess all we can hope for them is that it's not really them. That it's some sort of weak echo of an unexpected death. First-time caller line. You're on the air. Hi.
 
 [00:15:09] Caller 2 (Fred):  
 Hey, Art.

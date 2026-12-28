@@ -1099,25 +1099,25 @@ Yes.
 You're suggesting the entire ionosphere could be charged hard enough, high enough, well enough to destroy an ICBM or many of them coming through it.
 
 [01:22:32] Guy Cramer:  
-Well, with three billion watts of energy at HAARP alone, and HAARP's not the only one up there.
+Well, with 3 billion watts of energy at HAARP alone, and HAARP's not the only one up there.
 
 [01:22:38] Art Bell:  
 Do you know the current status with regard to HAARP and power output? Where are they? Do you know?
 
 [01:22:44] Guy Cramer:  
-I know they were getting close to that three billion watts, Joe. Do you?
+I know they were getting close to that 3 billion watts, Joe. Do you?
 
 [01:22:50] Joseph A. Resnick:  
 It's on the website. If the reader or listeners would like to go to the website, and HAARP is pretty good at keeping up data.
 
 [01:23:00] Art Bell:  
-Gee, last I heard, they were around a billion watts. I didn't know they were so anywhere near three billion. My God, that's a lot of power. Wow.
+Gee, last I heard, they were around a billion watts. I didn't know they were so anywhere near 3 billion. My God, that's a lot of power. Wow.
 
 [01:23:10] Guy Cramer:  
 Your microwave oven produces a thousand watts.
 
 [01:23:14] Art Bell:  
-Yeah. Thank you. That gives everybody some little idea of the scale of everything here. A thousand watts compared to what? Three billion watts effective, I guess. That's now I've heard it said by some people that I've interviewed on the subject of HAARP that HAARP could literally burn a hole in the ionosphere. Is that an accurate analogy?
+Yeah. Thank you. That gives everybody some little idea of the scale of everything here. A thousand watts compared to what? 3 billion watts effective, I guess. That's now I've heard it said by some people that I've interviewed on the subject of HAARP that HAARP could literally burn a hole in the ionosphere. Is that an accurate analogy?
 
 [01:23:38] Guy Cramer:  
 It could create a hole. Yeah,
@@ -1435,7 +1435,7 @@ There is a patent that the company actually that designed HAARP holds. That pate
 Yes.
 
 [01:42:01] Guy Cramer:  
-And HAARP itself likely has some things it can do that we're not fully aware of yet. There is a link on the website that shows what a cut a grape cut in half placed in a microwave oven of 1,000 watts gives off basically ball lightning, and it'll give off maybe fifteen large pulses of ball lightning. Now, if you multiply that by three million times, you have HAARP, and we show on there that you just need a larger grape in order to produce this.
+And HAARP itself likely has some things it can do that we're not fully aware of yet. There is a link on the website that shows what a cut a grape cut in half placed in a microwave oven of 1,000 watts gives off basically ball lightning, and it'll give off maybe fifteen large pulses of ball lightning. Now, if you multiply that by 3 million times, you have HAARP, and we show on there that you just need a larger grape in order to produce this.
 
 [01:42:35] Art Bell:  
 God.
@@ -2425,7 +2425,7 @@ No, huh?
 My first response would be ever's a long time. Presently, I see no, no problem. At least what I'm exposed to.
 
 [02:28:48] Art Bell:  
-And at these power levels, at three, they're really at. You know for sure they're at the three billion watt level?
+And at these power levels, at three, they're really at. You know for sure they're at the 3 billion watt level?
 
 [02:28:55] Guy Cramer:  
 No, we don't know that for certain. But I had heard that they were up to or getting very close to full capacity.
@@ -2731,7 +2731,7 @@ Oh, you'd probably fry most of the electrical components on the aircraft.
 You would upset. You may cause an electrical anomaly to occur. I don't think that fry is necessarily the correct terminology.
 
 [02:44:50] Guy Cramer:  
-Well, at three billion watts,
+Well, at 3 billion watts,
 
 [02:44:52] Joseph A. Resnick:  
 That's assuming. No, the question was an operation was not an operational system. The question was flying over the phased array network.

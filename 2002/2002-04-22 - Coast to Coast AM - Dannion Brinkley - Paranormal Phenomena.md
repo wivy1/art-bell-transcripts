@@ -223,7 +223,7 @@ Right, and threw me in the air, suspended me in the air, and slammed me down on 
 You caught fire, right?
 
 [00:15:46] Dannion Brinkley:  
-Well, they estimated that it was 180,000 volts that had passed through that line. The ampage they couldn't tell, but a strike of bolt of lightning can go from one volt to fifty thousand volts with a hundred thousand amperes in 1.2 seconds.
+Well, they estimated that it was 180,000 volts that had passed through that line. The ampage they couldn't tell, but a strike of bolt of lightning can go from 1 volt to 50,000 volts with 100,000 amperes in 1.2 seconds.
 
 [00:16:05] Art Bell:  
 Well, there were enough amperes. If it welded after going through your body, if it welded nails to the floor nails or to the floor,
@@ -1605,7 +1605,7 @@ So when these beings appeared, each one of them had their own radiance, and then
 And what were you seeing? What were these boxes showing?
 
 [01:39:24] Dannion Brinkley:  
-They were just you know the twelve boxes of knowledge. What I now know was a future event. You know what a future events that would occur, but it wasn't the most important part of the event. Although I you know that's why I'm doing dannion dot com so I can publish these 500 pages of this.
+They were just you know the twelve boxes of knowledge. What I now know was a future event. You know what a future events that would occur, but it wasn't the most important part of the event. Although I you know that's why I'm doing `dannion.com` so I can publish these 500 pages of this.
 
 [01:39:42] Art Bell:  
 But you were shown the future, weren't you?
@@ -1683,13 +1683,13 @@ Next 25 years.
 Chernobyl
 
 [01:42:23] Dannion Brinkley:  
-And. And listen, what I did is what I'm doing is dannion dot com, the thing that when people come on your website that goes to mine.
+And. And listen, what I did is what I'm doing is `dannion.com`, the thing that when people come on your website that goes to mine.
 
 [01:42:30] Art Bell:  
 Right.
 
 [01:42:31] Dannion Brinkley:  
-I started to build dannion dot com because I took these predictions and had them cross referenced with people who are experts in being able to find data and support our rejection. And I have like five or 600 pages of newspapers that these computers that read every newspaper in the world and they cross-reference the predictions and so for people just stay come come on your thing Art and go to dannion dot com.
+I started to build `dannion.com` because I took these predictions and had them cross referenced with people who are experts in being able to find data and support our rejection. And I have like five or 600 pages of newspapers that these computers that read every newspaper in the world and they cross-reference the predictions and so for people just stay come come on your thing Art and go to `dannion.com`.
 
 [01:42:58] Art Bell:  
 How many predictions, roughly?
@@ -2190,7 +2190,7 @@ Well, to a certain point, thank God. Now I only know 90% of everybody's business
 Yeah.
 
 [02:20:27] Dannion Brinkley:  
-I could do. I could change and put my hand over watches and, like, LED watches, not like, you know, like making watches stop or start. It'd have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what Dannion dot com is about, and that's what you allow me to talk about. I- because it-
+I could do. I could change and put my hand over watches and, like, LED watches, not like, you know, like making watches stop or start. It'd have to be electronic. But those things have subsided. But the intuitive thing is, since I focus so much in end of life care, I believe that I can teach people how to do what I do. That's what `dannion.com` is about, and that's what you allow me to talk about. I- because it-
 
 [02:20:51] Art Bell:  
 How do you think that you can really teach people to do what you do without them having had the profound experience that you-
@@ -2214,7 +2214,7 @@ Well, maybe not.
 There's got to be such a big difference.
 
 [02:21:34] Dannion Brinkley:  
-Well, it is a big difference. But you, there are times like now with Compassion in Action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, Art. You know, twenty-seven thousand hours, my people put in, in VAs and places across America. That's 27,130.3 documented hours. There's another thirty-four thousand that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, a hospice volunteer for 24 years because I know that's where I am the closest to that world out there.
+Well, it is a big difference. But you, there are times like now with Compassion in Action. There's 4,800 of them, and the stories that they tell me that the things that happen to them, and they have to come and tell Daddy, you know, have to come and run it by me, and these are the people who really get out every day, hundreds of hours, Art. You know, 27,000 hours, my people put in, in VAs and places across America. That's 27,130.3 documented hours. There's another 34,000 that can't come under the criteria, you know. But the basis of what they have achieved and why, because like me, a hospice volunteer for 24 years because I know that's where I am the closest to that world out there.
 
 [02:22:20] Art Bell:  
 I understand. You hear the passion about all this, folks. What- again, I'm- well, I want to ask you, Dan. What is your current condition? How are your blood levels?
@@ -2460,7 +2460,7 @@ As you were there going through the stuff, what Compassion in Action is... Now f
 I will.
 
 [02:42:01] Dannion Brinkley:  
-But what I try to do is to train people. You know, after three near-death experiences and being around, you know, I spent 8,000 hours and I've been at the bedside of 296 people, and I study it and I can take those things and help people just like what you're saying. So you can deal with that because if you are able to deal with that, you can really live life. You can explore things like what Art talks about, and you have time for your own personal self because you're not so caught up in it. And that's what I'm really all about. Go to Dannion dot... Go to Art Bell, Dannion dot com, and then comp... Then just push up CIA Compassion in Action, and it'll take you to where you can sign up and who and what you look at and all that stuff.
+But what I try to do is to train people. You know, after three near-death experiences and being around, you know, I spent 8,000 hours and I've been at the bedside of 296 people, and I study it and I can take those things and help people just like what you're saying. So you can deal with that because if you are able to deal with that, you can really live life. You can explore things like what Art talks about, and you have time for your own personal self because you're not so caught up in it. And that's what I'm really all about. Go to Dannion dot... Go to Art Bell, `dannion.com`, and then comp... Then just push up CIA Compassion in Action, and it'll take you to where you can sign up and who and what you look at and all that stuff.
 
 [02:42:43] Caller 13 (Marlee):  
 Well, thank you so much.
@@ -2613,7 +2613,7 @@ Thank you.
 I wonder, Dannion. I believe I've been called to do something here, and I heard a little bit of mention about you had a couple of years when first it was very difficult and to even be exposed to others and such. And I'm having difficulty, and I have a pretty clear vision of what to do, but I can't seem to get it done.
 
 [02:47:35] Dannion Brinkley:  
-Well, I feel the same way. I've been at this for 25 years, but you see, remember, I'm living proof in the books that I write and the stuff that I do that you can get it done. I want to have a life. I have given. I'm 50 years old. I've given 25 years of my life to fulfill a project. I am within fingertips of accomplishing it, and I have the data in front of me. And I decided that you know I talked to people, and the way I want to do it is to put it out on the web, Dannion dot com, and I'm going to build this and explain everything and put it out there. And if I now heard that you can even talk on the internet,
+Well, I feel the same way. I've been at this for 25 years, but you see, remember, I'm living proof in the books that I write and the stuff that I do that you can get it done. I want to have a life. I have given. I'm 50 years old. I've given 25 years of my life to fulfill a project. I am within fingertips of accomplishing it, and I have the data in front of me. And I decided that you know I talked to people, and the way I want to do it is to put it out on the web, `dannion.com`, and I'm going to build this and explain everything and put it out there. And if I now heard that you can even talk on the internet,
 
 [02:48:10] Art Bell:  
 You can, caller. What's preventing you from?
@@ -2688,7 +2688,7 @@ Two nine eight zero two.
 Two nine eight oh two.
 
 [02:49:24] Dannion Brinkley:  
-And go to Dannion dot com, and, and just keep coming back to Dannion dot com if you have a computer and compassionate, CIA is already up. But you'll see the headings of where I want to take all of them.
+And go to `dannion.com`, and, and just keep coming back to `dannion.com` if you have a computer and compassionate, CIA is already up. But you'll see the headings of where I want to take all of them.
 
 [02:49:36] Art Bell:  
 Yeah, I understand. Dannion Brinkley, Post Office Box, one nine one nine, as they'd say in.
@@ -3537,7 +3537,7 @@ And I was from Aiken, South Carolina, and I had seen enough of the world, and I'
 Right?
 
 [03:37:38] Dannion Brinkley:  
-16 countries by then, and I knew the ropes. You know, I wasn't just some dummy. I'd been in the street, and I had seen a lot of stuff and perpetrated a lot of cosmic stuff. You know, okay, so I had to have the mentality to even get as well as I did, and with the help of Paul Perry, I broke them down into boxes. It was like three hundred and twenty-one things, and you know, I wrote notebooks on this crap.
+16 countries by then, and I knew the ropes. You know, I wasn't just some dummy. I'd been in the street, and I had seen a lot of stuff and perpetrated a lot of cosmic stuff. You know, okay, so I had to have the mentality to even get as well as I did, and with the help of Paul Perry, I broke them down into boxes. It was like 321 things, and you know, I wrote notebooks on this crap.
 
 [03:38:02] Caller 23:  
 Right.
@@ -3651,7 +3651,7 @@ You know, but death. You are a chosen spiritual being, even in that damn gas sta
 Oh, yeah.
 
 [03:41:50] Dannion Brinkley:  
-And you chose to come here. Listen, you chose to come here, and you were chosen to come here. Yeah. And what is the greatness about us is we endure the style of character of the spiritual beings that we are, as we enter this earth plane, our style is we can endure, and maybe we were supposed to be gold miners, but we some hellacious, powerful, mighty spiritual gold miners. And as we sit here tonight, suicide is out of the question. But no one is condemned for it. Only the best of the best even got here to start with. And what really goes wrong with us is we're not going to fail what we came here for. We're not going to fail that. But we have failed to find a system that we can recognize this in which we would call religions. And then we have to figure out what we want to do. You choose to come, and are chosen to come. And all my lectures and what I'm right about, and what this next book and hope everybody waits for this next book. It'll be done. It's the last of the light books, and it's explaining all this stuff, Art, and then you know just dannion dot com. But we have to get our job done, and not judge anyone in suicide because that person just couldn't hack it, or whatever it was that against them they chose to leave. They don't get condemned for that, and we don't have to worry about that. We're punishing ourselves because we're staying. This is our job, and we will get it done. And the time is now.
+And you chose to come here. Listen, you chose to come here, and you were chosen to come here. Yeah. And what is the greatness about us is we endure the style of character of the spiritual beings that we are, as we enter this earth plane, our style is we can endure, and maybe we were supposed to be gold miners, but we some hellacious, powerful, mighty spiritual gold miners. And as we sit here tonight, suicide is out of the question. But no one is condemned for it. Only the best of the best even got here to start with. And what really goes wrong with us is we're not going to fail what we came here for. We're not going to fail that. But we have failed to find a system that we can recognize this in which we would call religions. And then we have to figure out what we want to do. You choose to come, and are chosen to come. And all my lectures and what I'm right about, and what this next book and hope everybody waits for this next book. It'll be done. It's the last of the light books, and it's explaining all this stuff, Art, and then you know just `dannion.com`. But we have to get our job done, and not judge anyone in suicide because that person just couldn't hack it, or whatever it was that against them they chose to leave. They don't get condemned for that, and we don't have to worry about that. We're punishing ourselves because we're staying. This is our job, and we will get it done. And the time is now.
 
 [03:43:16] Art Bell:  
 All right, about the machines.
@@ -3822,10 +3822,10 @@ Yep.
 We're out of time. So, Dannion Brinkley, P.O. Box one nine one nine, Aiken. That's A I K E N, South Carolina, zip code two nine eight zero two. One more time, P.O. Box one nine one nine Aiken, South Carolina two nine eight zero two. And your email address is Dannion at mailexcel dot com. Right.
 
 [03:50:46] Dannion Brinkley:  
-Yep. And Dannion dot com.
+Yep. And `dannion.com`.
 
 [03:50:48] Art Bell:  
-And of course your website at Dannion dot com. All right, my friend, we have done it. You made it all the way through.
+And of course your website at `dannion.com`. All right, my friend, we have done it. You made it all the way through.
 
 [03:50:54] Dannion Brinkley:  
 All right, thanks. And next week is National Volunteer Week, so everybody volunteer and help someone, and Art thanks and have me back sometime.
@@ -3840,7 +3840,7 @@ All right, good night everybody, and good night Bulldog.
 There you are. See you later. That's Dannion Brinkley, and there's his story for you. All right, folks, that's it. Tomorrow night is open lines, and we're gonna-I don't know-we'll just fool around with all kinds of things. A typical Friday night, Saturday morning, or now maybe there's no such thing as typical here. I don't know, but that's it for tonight from the High Desert, where the winds bloweth. I'm Art Bell, and I'm gonna bloweth away out of here. Ta-ta.
 
 [03:51:50] Art Bell (recording):  
-Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to artbell dot com, hit the library link to the secure server to order. Call now 1-888-727-5505.
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Grays at New Mexico military bases, lizard people under the Denver Airport, green children, robot cats. What on earth am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. If you can believe that, in the April issue of After Dark, subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get two free issues, fourteen for the price of twelve. The number to subscribe is 1-888-727-5505. Or log on to `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [03:52:48] Unknown Speaker 6 (recording):  
 One thing's for certain, anything can happen on Coast to Coast AM. No ands, ifs, or buts about it.

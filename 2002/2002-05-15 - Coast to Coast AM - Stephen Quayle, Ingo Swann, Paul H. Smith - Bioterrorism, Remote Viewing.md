@@ -107,7 +107,7 @@ Right.
 People have got to take heads up. Getting to the, you know, the whole issue of agricultural terrorism and the water situation. You know, as water becomes more difficult to get, you know, the drought that's pretty much hitting us now in various parts of the country. I think people have just got to understand that they can no longer go through life basically as you know, just saying, well, that's over there or that's over there, that's here or there, but it's not right now in my backyard. It can be in their backyard, and they've gotta-
 
 [00:30:27] Art Bell:  
-The drought, Stephen, is a big under told story right now. There're beginning to be some stories, but believe me, this country is experiencing an extremely serious drought. Emergencies are being called every day in new places, and it's under reported. We're in a serious drought.
+The drought, Stephen, is a big under told story right now. There're beginning to be some stories, but believe me, this country is experiencing an extremely serious drought. Emergencies are being called every day in new places, and it's underreported. We're in a serious drought.
 
 [00:30:46] Stephen Quayle:  
 We are, and just the seismic activity. San Francisco yesterday, up in Oregon today, a 4.2 earthquake. But people can't equate earthquakes with the changing availability of water in the underground aquifers. And one of the things that people monitor is not only the temperature of the well, but the water levels in their well. And I can tell you this: not only will a drought be taking place that's going to be just very devastating, but with the seismic activity, will come a great displacement of the various water tables. And I think that's what's really going to happen. Getting to the 9/11 story, that should be tantamount the biggest wake-up call to this country that you're not going to be told unless you know they're listening to Coast to Coast. They're not going to be told. The American people aren't going to be told what's really going on. The warnings were there, and the big question that everyone should answer is why were there no airplanes in the sky that day, and why according to standard operational procedures of NORAD and the U.S. Air Defense Command and everything else, why were there no aircraft? Then there were plenty of time to intercept those aircraft from the time they knew that the distress calls were made. See this thing about what the White House knew, in my opinion, it's going to get to be a bigger and bigger story.
@@ -350,7 +350,7 @@ And if they want, if they wanted to be trained, they'd probably make a good trai
 That's a good answer. That's a good answer.
 
 [00:52:59] Ingo Swann:  
-You know, people have to want to do it. We found that people should be reasonably intelligent and not slow learners. But we had one slow learner who it just took more time to train. Who got the gist of it very well after a time. So it's if you want to, then that's a good place to start. It doesn't matter if you're a natural psychic or not.
+You know, people have to want to do it. We found that people should be reasonably intelligent and not slow learners. But we had one slow learner who it just took more time to train, who got the gist of it very well after a time. So it's if you want to, then that's a good place to start. It doesn't matter if you're a natural psychic or not.
 
 [00:53:25] Art Bell:  
 At what point in your life, Ingo, did you realize that you had psychic ability?

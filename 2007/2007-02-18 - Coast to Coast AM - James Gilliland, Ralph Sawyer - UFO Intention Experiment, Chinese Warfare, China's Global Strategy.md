@@ -222,7 +222,7 @@ I can't believe I got through. That was crazy. Hey, I was going to ask you about
 Not at all.
 
 [00:27:20] Caller 4:  
-Enceladus or Enceladus, I think that's how it's pronounced anyway. Is leaving a jet stream of oxygen through space.
+Enceladus or Enceladus, I think that's how it's pronounced anyway, is leaving a jet stream of oxygen through space.
 
 [00:27:29] Art Bell:  
 Oxygen.
@@ -1426,7 +1426,7 @@ Yeah, that's kind of what I'm elaborating on. That guy was talking last night. I
 Okay, forget that guy. You're a personal experiencer, so you tell me your experience. Are they good guys or bad guys?
 
 [02:19:17] Caller 26:  
-Well, I've experienced Grays. Is what I've experienced, and I've been on steel slabs, and I've been probed, and-
+Well, I've experienced Grays, is what I've experienced, and I've been on steel slabs, and I've been probed, and-
 
 [02:19:26] Art Bell:  
 Oh yeah. Well, I think we heard from you just a little earlier. West of the Rockies, You're on the air.

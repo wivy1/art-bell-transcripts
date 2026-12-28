@@ -704,10 +704,10 @@ It is, and in fact, you can work it out. I mean, you know, we've been broadcasti
 How far away is Alpha Centauri?
 
 [00:42:38] Seth Shostak:  
-Oh, that's about four and a half light years.
+Oh, that's about 4.5 light years.
 
 [00:42:40] Art Bell:  
-Four and a half light years. Yeah, that's if we were on Alpha Centauri with a decent-sized dish, and we were pointed our way, back toward us right now. What would we be getting?
+4.5 light years. Yeah, that's if we were on Alpha Centauri with a decent-sized dish, and we were pointed our way, back toward us right now. What would we be getting?
 
 [00:42:53] Seth Shostak:  
 You'd mostly you'd be getting military radar. That I mean that would be the most obvious signal, and so that would tell you something about us. It-

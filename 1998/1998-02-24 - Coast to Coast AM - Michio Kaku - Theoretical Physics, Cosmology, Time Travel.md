@@ -461,7 +461,7 @@ A few billion.
 A few billion.
 
 [00:36:14] Art Bell:  
-Well, they're talking about fifteen billion, twenty billion. Something.
+Well, they're talking about 15 billion, 20 billion. Something.
 
 [00:36:17] Michio Kaku:  
 The edge of the universe, the edge of the visible universe is about 15 billion light years away, and at that point, you would see a wall of light. You would see a wall of light beyond which you cannot see. However, microwave radiation.

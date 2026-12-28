@@ -1006,7 +1006,7 @@ Right, as you if you take a heavy vehicle like a semi, tractor trailer, a big tr
 Oh, yeah.
 
 [01:40:09] Caller 6:  
-So the ice has to be just the right thickness, and it has to be good hard ice. It can't be dirty ice. It has to be clean. But because of the warming, more and more, it's not an option, and we're wondering if you know in another five ten years, if we're going to even be able to do it at all.
+So the ice has to be just the right thickness, and it has to be good hard ice. It can't be dirty ice. It has to be clean. But because of the warming, more and more, it's not an option, and we're wondering if you know in another five, ten years, if we're going to even be able to do it at all.
 
 [01:40:23] Art Bell:  
 So good question. Thank you. I guess a lot of the world and the way we do things, if these changes continue, no matter what's causing them, our habits are going to have to become very modified. The way we do things, it's all going to have to become modified because of the weather changes, whatever it is that's causing them. Now he mentioned broadcast, gazillion cell phones, bless their distorted little hearts. Broadcast facilities, the amount of RF in the air itself. This is something that I've asked experts on this sort of thing about before, and they sort of say, "No, not really." That all of these transmissions, for the most part, excluding HAARP now, are very dispersed, and because they are so dispersed, they don't really have a specific effect. Maybe they have some kind of general effect, Jim, but not as specific. Now, HAARP is designed to have an absolutely specific, gigantic effect. You just

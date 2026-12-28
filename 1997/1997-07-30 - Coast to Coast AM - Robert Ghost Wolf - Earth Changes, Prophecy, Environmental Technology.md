@@ -1598,7 +1598,7 @@ U.S. Ambassador Richard Holbrooke, who brokered the agreement that ended the Bos
 A State Department announcement said that Richard Holbrooke will be part of an interagency mission led by Robert Gelbard, the administration's point man for the Balkans. The mission will visit Bosnia, Serbia, and Croatia. Holbrooke left government service in February of '96, but the administration has become increasingly anxious about the slow progress of implementing the Dayton Peace Agreement since it was signed in December of '95 in Paris. Jon Decker, USA Radio News, Washington.
 
 [03:56:54] Heather Fraley:  
-The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least 10 times from 1994 to 96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
+The White House disclosed yesterday that an Asian tycoon who gave the Democratic Party hundreds of thousands of laundered dollars visited the White House at least 10 times from 1994 to '96. Senator Fred Thompson has responded by suspending his policy of cooperating with the White House concerning campaign fundraising. USA News.
 
 [03:57:45] Heather Fraley:  
 NASA says astronaut Wendy Lawrence will not replace Michael Foale aboard the Russian Mir space station in September. NASA's John Lawrence, who is no relation, says she's too small for the suit to be used in the spacewalk to fix one of Mir's modules.

@@ -1453,7 +1453,7 @@ Yeah, no, I didn't call her chick. But you know, I was like, "Excuse me, ma'am, 
 Yes.
 
 [01:35:20] Caller 20:  
-And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real smart." So I talked to her, and she did this equation and came up with 222 days left. So then I went home. I looked on my calendar from May 22nd to the end of the year. Yes. There was exactly 222 days left in the year 2004. And then the really ironic part is that if you take 2004 and you divide it into 222, you get point 11, or 11 minutes. Okay.
+And she looked at me dumbfounded and said, "Talk to my girlfriend. She's real smart." So I talked to her, and she did this equation and came up with 222 days left. So then I went home. I looked on my calendar from May 22nd to the end of the year. Yes. There was exactly 222 days left in the year 2004. And then the really ironic part is that if you take 2004 and you divide it into 222, you get .11, or 11 minutes. Okay.
 
 [01:35:50] Art Bell:  
 Yeah.

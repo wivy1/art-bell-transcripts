@@ -1143,7 +1143,7 @@ You know, here's the irony: is that even if you had a perfect surveillance socie
 Now, what, for example, would you imagine things had been would have been like if let's say Richard Nixon had had at his disposal the kind of system that's being lashed together right now?
 
 [01:44:15] Howard Rheingold:  
-Well, see, that's the problem. Is once you lash one of these systems together, it's in place. We don't know whether we're going to trust the government five years from now, 10 years from now, or 20 years from now.
+Well, see, that's the problem is once you lash one of these systems together, it's in place. We don't know whether we're going to trust the government five years from now, 10 years from now, or 20 years from now.
 
 [01:44:29] Art Bell:  
 Right.

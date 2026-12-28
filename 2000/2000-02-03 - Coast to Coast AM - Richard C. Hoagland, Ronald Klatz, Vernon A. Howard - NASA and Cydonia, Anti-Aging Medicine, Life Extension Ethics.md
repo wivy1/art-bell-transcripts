@@ -1186,7 +1186,7 @@ Oh, oh, that brings up kind of an interesting ethical question for you, Doctor. 
 Well, I think you are a Howard Hughes type.
 
 [01:44:34] Art Bell:  
-No, I'm not. No, I'm not. No, I'm not. Let's say I had billions of dollars, and I don't. Okay. And let's say I came to you privately and sat down in front of your desk, and I said, "Look, Doctor, I've got all the money you're ever going to need for the research you're doing. But I want you to keep me alive for at least 150 years. I want you to do everything in your power to do that. And here's three billion dollars or ten billion dollars.
+No, I'm not. No, I'm not. No, I'm not. Let's say I had billions of dollars, and I don't. Okay. And let's say I came to you privately and sat down in front of your desk, and I said, "Look, Doctor, I've got all the money you're ever going to need for the research you're doing. But I want you to keep me alive for at least 150 years. I want you to do everything in your power to do that. And here's $3 billion or $10 billion.
 
 [01:45:03] Ronald Klatz:  
 Done deal, Art.
@@ -1660,7 +1660,7 @@ Well, then we're going to have to leave the planet, and hopefully, you know, you
 Get us out of here, huh?
 
 [02:15:26] Ronald Klatz:  
-Yeah, they're going to have to come across with ways to you know find new worlds to colonize because you know Earth's carrying capacity is probably ten billion or less, and we're getting pretty close to that right now.
+Yeah, they're going to have to come across with ways to you know find new worlds to colonize because you know Earth's carrying capacity is probably 10 billion or less, and we're getting pretty close to that right now.
 
 [02:15:40] Vernon A. Howard:  
 Well, let me interject something here. In general, Ron, I would agree with you. I mean, as an individual, but I can understand the gentleman's concern, and I can see it both as a theological and as a metaphysical matter and a moral matter and I think that there are millions of people who might agree with him. Now, a lot of this has to do with education, and I'm not saying I'm not condescending in saying let's educate people out of their religious persuasions and so on. But there are many, many similar conceptual standoffs, moral standoffs that one can anticipate as the technology gets ever more sophisticated. And many of these problems do not have technological medical solutions because they are moral, conceptual, religious problems to the people who are confronting the technology. And I'm not saying which way it should go, but I'm simply saying these problems are very real, and the speaker's question beautifully illustrates it.
@@ -1750,7 +1750,7 @@ Well, I don't think we know very much about Methuselah in his 969 years. I mean,
 It's simple for a doctor. A doctor takes an oath to extend life and the quality of life as best he can, and he must do that. That's what a doctor does. But somewhere that collides, particularly in anti-aging, that that collides with the rest of a lot of the rest of the world.
 
 [02:28:37] Vernon A. Howard:  
-Well, I have a bit of a reservation about the idea of a hundred years of youth. If if what Dr. Klatz was referring to earlier as practical immortality, meaning somewhere in the vicinity of one hundred twenty, one hundred fifty years,
+Well, I have a bit of a reservation about the idea of a hundred years of youth. If if what Dr. Klatz was referring to earlier as practical immortality, meaning somewhere in the vicinity of 120, 150 years,
 
 [02:28:52] Art Bell:  
 Sure.
@@ -2001,7 +2001,7 @@ Well, he ended up with a stroke, and I rehabilitated him from the stroke. But th
 Okay, but doesn't that kind of beg the question that we were discussing earlier about the quality of life in the latter years? We don't put down people, look, not yet anyway.
 
 [02:52:17] Ronald Klatz:  
-Well, no, we don't. But I mentioned earlier about these senior athletes. What we're seeing is is that in our oldest old, the people who are senior athletes and the people who are age one hundred and beyond. By the way, there are now 70,000 Americans age one hundred and beyond. They're the fastest growing segment of our population, by the way, and in these people who are-
+Well, no, we don't. But I mentioned earlier about these senior athletes. What we're seeing is is that in our oldest old, the people who are senior athletes and the people who are age 100 and beyond. By the way, there are now 70,000 Americans age 100 and beyond. They're the fastest growing segment of our population, by the way, and in these people who are-
 
 [02:52:37] Art Bell:  
 Well, that's too many to announce on the Today Show, and they've stopped announcing them, by the way.

@@ -47,10 +47,10 @@ And then broke up about halfway.
 How many pieces?
 
 [00:03:34] Ken Henriksson (recording):  
-Thirty-six.
+36.
 
 [00:03:35] Linda Moulton Howe (recording):  
-Thirty-six pieces. You could count them?
+36 pieces. You could count them?
 
 [00:03:38] Ken Henriksson (recording):  
 Well, 45 seconds is a long time.

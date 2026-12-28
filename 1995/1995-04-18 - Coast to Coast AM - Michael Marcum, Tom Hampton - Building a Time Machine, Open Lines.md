@@ -151,7 +151,7 @@ Yeah, until it got roughly 20,000 volts.
 Yeah.
 
 [00:08:12] Art Bell:  
-So you went from a hundred and ten to twenty thousand.
+So you went from 110 to 20,000.
 
 [00:08:15] Michael Marcum:  
 Yeah, roughly.
@@ -1986,7 +1986,7 @@ Yeah. Heck, I don't think they're all going to come at once, and, like-
 Yes.
 
 [01:17:09] Michael Marcum:  
-Ten thousand people come to my house at once. Don't think that's going to happen.
+10,000 people come to my house at once. Don't think that's going to happen.
 
 [01:17:12] Art Bell:  
 Well, I wouldn't rule it out.

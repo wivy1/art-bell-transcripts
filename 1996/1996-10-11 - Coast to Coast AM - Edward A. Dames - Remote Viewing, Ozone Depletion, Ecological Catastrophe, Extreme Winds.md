@@ -407,13 +407,13 @@ There's one more thing I might mention, at the risk of losing any more credibili
 Hale-Bopp is going to make it's big, dramatic appearance NEXT SPRING!
 
 [03:27:16] Edward A. Dames:  
-Yes. There may be something that splinters off from that. Are you familiar with what Eric Von Daniken has called the "Black Band," in the Peruvian highlands? A pock-marked band that goes across the Andes?
+Yes. There may be something that splinters off from that. Are you familiar with what Erich von Däniken has called the "Black Band," in the Peruvian highlands? A pock-marked band that goes across the Andes?
 
 [03:27:41] Art Bell:  
 No, I'm not. I'm sorry.
 
 [03:27:44] Edward A. Dames:  
-It's a band of about one meter wide by one meter deep, circled in the Earth. This band is, I would say, about 30-40 feet wide & stretches for kilometers & kilometers across the top of the Andes. That has kept Von Daniken awake for ages trying to figure out what caused that. We remote-viewed that & that was part of a comet that was ice particles. Large ice particles, chunks of ice, that splintered off from a comet, attained homogeneity in size, & shear force, & with some kind of atmospheric shear force, laid that down in a very thin sheet along the Andes. That's why there's no impression of metal or drilling for those holes & remains such an enigma. But, that's what ice can do, when it's laid down like that & splits off from a comet. That was, essentially, a piece of a comet that hit Earth.
+It's a band of about one meter wide by one meter deep, circled in the Earth. This band is, I would say, about 30-40 feet wide & stretches for kilometers & kilometers across the top of the Andes. That has kept von Däniken awake for ages trying to figure out what caused that. We remote-viewed that & that was part of a comet that was ice particles. Large ice particles, chunks of ice, that splintered off from a comet, attained homogeneity in size, & shear force, & with some kind of atmospheric shear force, laid that down in a very thin sheet along the Andes. That's why there's no impression of metal or drilling for those holes & remains such an enigma. But, that's what ice can do, when it's laid down like that & splits off from a comet. That was, essentially, a piece of a comet that hit Earth.
 
 [03:29:31] Art Bell:  
 All right, Ed. Hold it right there. We're at the bottom of the hour. We'll be right back to you. My guest is Major Ed Dames, Psi-Tech's Ed Dames & there will be more. Stay right where you are.

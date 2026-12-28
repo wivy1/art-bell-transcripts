@@ -160,7 +160,7 @@ But let's go back again to Time magazine. Time magazine in their article on Sept
 That's true.
 
 [00:14:18] Lindsey Williams:  
-Diarrhea way up at the top with three million two hundred thousand. Tuberculosis three million. Hepatitis, malaria, measles, all are before the AIDS death rate. So we have some mutated forms of bugs out there, and of course the one most startling now is a new book written called "The Hot Zone," talking about Ebola. These are much more drastic than the AIDS subject and are killing many, many more people every year. So we had best figure out a way to do something with that immune system before one of these gets out of hand.
+Diarrhea way up at the top with 3.2 million. Tuberculosis 3 million. Hepatitis, malaria, measles, all are before the AIDS death rate. So we have some mutated forms of bugs out there, and of course the one most startling now is a new book written called "The Hot Zone," talking about Ebola. These are much more drastic than the AIDS subject and are killing many, many more people every year. So we had best figure out a way to do something with that immune system before one of these gets out of hand.
 
 [00:14:52] Art Bell:  
 All right, Lindsey, do you remember the movie that ran, I believe, on HBO called "And the Band Played On"? Did you happen to see that?
@@ -238,7 +238,7 @@ Okay, here it is, out of the Arizona Republic, July 1, 1994.
 Right.
 
 [00:20:34] Lindsey Williams:  
-It's from Geneva, Switzerland. It's a UN quote. It says the estimated number of full-blown AIDS cases worldwide increased to four million from two point five million in the past 12 months. That's World Health Organization quote. That's drastic.
+It's from Geneva, Switzerland. It's a UN quote. It says the estimated number of full-blown AIDS cases worldwide increased to 4 million from 2.5 million in the past 12 months. That's World Health Organization quote. That's drastic.
 
 [00:20:52] Art Bell:  
 That's worldwide, right?
@@ -1507,7 +1507,7 @@ Well, you do know the story that was written up in Time magazine about Westminst
 Infected a bunch of people.
 
 [01:59:12] Lindsey Williams:  
-the native land. Four hundred young people, 30% of the school came down with it,
+the native land. 400 young people, 30% of the school came down with it,
 
 [01:59:17] Art Bell:  
 My God.

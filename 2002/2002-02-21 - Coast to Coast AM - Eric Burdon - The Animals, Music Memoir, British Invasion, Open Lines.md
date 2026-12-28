@@ -1184,7 +1184,7 @@ Where was I?
 Were you his junkie partner?
 
 [01:19:31] Eric Burdon:  
-No, no. I mean, I never ever used heroin. I would never ever use heroin. And I think that that is to jump from Jimi and that period of time to the present day, I think that's one of the biggest problems we face in the world today. Is that every government and you know every political entity they all look at the word drugs and they lump it all together in one piece and say drugs are bad. Period.
+No, no. I mean, I never ever used heroin. I would never ever use heroin. And I think that that is to jump from Jimi and that period of time to the present day, I think that's one of the biggest problems we face in the world today is that every government and you know every political entity they all look at the word drugs and they lump it all together in one piece and say drugs are bad. Period.
 
 [01:20:05] Art Bell:  
 Yeah, I know.

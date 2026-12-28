@@ -17,7 +17,7 @@ Great to have you on the program.
 Thank you.
 
 [00:10:16] Art Bell:  
-I want to talk to you a little bit since you worked for such a high profile. I mean, it is one of the nation's great newspapers: the New York Times, the Washington Post, Los Angeles Times, the Chicago Sun Times, I guess they're the cream of the crop, aren't they?
+I want to talk to you a little bit since you worked for such a high profile. I mean, it is one of the nation's great newspapers: the New York Times, the Washington Post, Los Angeles Times, the Chicago Sun-Times, I guess they're the cream of the crop, aren't they?
 
 [00:10:33] Phillip H. Krapf:  
 It ranks right up there, yes.

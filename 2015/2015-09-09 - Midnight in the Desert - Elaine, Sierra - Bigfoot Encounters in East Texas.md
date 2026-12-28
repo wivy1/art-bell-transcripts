@@ -577,7 +577,7 @@ Skin or hair?
 The same color. The hair would have been like an off white, like a dirty. I even told her one time maybe he came in from somewhere else and he lives here and got dirty, you know, because he's no longer white. He's like off gray or sooty or dirty because he's just you know they get so dirty and sweaty down here. He was like, it was a grayish white color.
 
 [00:44:18] Art Bell:  
-I can't, you know, especially with the violence that has happened. albeit maybe another Bigfoot, that would just scare the hell out of me. I mean, to have it appear at the bathroom window, or the bedroom window, or any window, would do me in. Do you have the same feeling of the trepidation, the fear that your mom does that it's you know dangerous?
+I can't, you know, especially with the violence that has happened, albeit maybe another Bigfoot, that would just scare the hell out of me. I mean, to have it appear at the bathroom window, or the bedroom window, or any window, would do me in. Do you have the same feeling of the trepidation, the fear that your mom does that it's you know dangerous?
 
 [00:44:47] Sierra:  
 Yeah, because sometimes I don't go outside anymore after a certain time, and I used to always go work on my cars. You know, there's no problem to go out to your garage in Hawaii at one in the morning. There was no change in how you felt. Right. But here, you go outside. It's spooky, and you know it's something genuinely real, and it's scary enough to make you want to go back inside, and just not not even want to go out late because of everything from the disappearances you hear to what it's. I no longer want to just go down a back road because you just never know.

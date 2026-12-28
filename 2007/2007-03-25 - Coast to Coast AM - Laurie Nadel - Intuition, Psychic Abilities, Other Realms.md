@@ -764,7 +764,7 @@ I've seen orbs, and I've we excuse me. There were actually orbs visible at dusk 
 What do you think they are?
 
 [01:41:45] Laurie Nadel:  
-I think their presences of I think that they are non physical, energetic presences that are again signs or communications or contact that are not of the physical world. I've read interpretations that say that they are made out of plasma gases, but I don't know that anybody. I think that that's a theory. I don't know that anyone's actually you know taken an orb to a laboratory.
+I think their presences of I think that they are nonphysical, energetic presences that are again signs or communications or contact that are not of the physical world. I've read interpretations that say that they are made out of plasma gases, but I don't know that anybody. I think that that's a theory. I don't know that anyone's actually you know taken an orb to a laboratory.
 
 [01:42:21] Art Bell:  
 The temptation, of course, is to say you know I've heard people say, well they are the souls

@@ -635,7 +635,7 @@ And in order to be safe, they had to put their spacesuits on.
 That's right.
 
 [00:53:46] Marcus Allen:  
-And one of the shots. This is a very, very small shot. Was as they were getting into their spacesuits, of zipping them up. Now there was no reason to have that shot in the film at all. The point I'm making is that how can you pressurize a zipper?
+And one of the shots, this is a very, very small shot, was as they were getting into their spacesuits, of zipping them up. Now there was no reason to have that shot in the film at all. The point I'm making is that how can you pressurize a zipper?
 
 [00:54:03] Art Bell:  
 Well, you probably can't.

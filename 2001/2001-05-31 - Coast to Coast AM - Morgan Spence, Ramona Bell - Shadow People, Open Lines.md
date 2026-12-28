@@ -1310,7 +1310,7 @@ And so you've got to have this REM, or you will literally die. It's only because
 Oh no, that that makes all the logic in the world.
 
 [01:48:04] Morgan Spence:  
-Sure, and then, so you need that sleep, and that's why you're jumping into REM so quickly, and therefore you're not getting a chance to get into the paralization mode before it happens.
+Sure, and then, so you need that sleep, and that's why you're jumping into REM so quickly, and therefore you're not getting a chance to get into the paralyzation mode before it happens.
 
 [01:48:16] Art Bell:  
 You're absolutely correct, Doctor. Hold on, we're at the bottom of the hour. Recently, I've for that reason begun to modify my sleep a little bit. So I sleep at night now for a much longer period, just have a little nap during the day. Try it sometime. These hours are strange. All you need is the right job. Do an all-night radio show, and then try to nap during the morning and the late day, and do business during the middle of the day ain't easy.
@@ -2474,7 +2474,7 @@ I think there is, but you don't hear so much about it. There is one show here; i
 Yes.
 
 [03:07:35] Caller 15:  
-And they recently had a priest on. It was talking about cults, and it really surprised me. So that there are a tenet cult in Spain. There's like 40,000 members, and he said, like in Italy, there are like forty thousand different types of cults, or something like that. Just this huge amount. I was like, what? And I couldn't believe it. And he said that they really don't have the church doesn't have like the power really against them to do anything. And I was really surprised. I thought Spain, being it's like 99% Catholic, that there would be, and you don't hear about like things like strange killings or anything. But the man went on to talk about certain things that have happened, but you just don't read about them. So I don't know if it's you know what can you say if it's true if it's not true, but I'm sure it's there. It's everywhere.
+And they recently had a priest on. It was talking about cults, and it really surprised me. So that there are a tenet cult in Spain. There's like 40,000 members, and he said, like in Italy, there are like 40,000 different types of cults, or something like that. Just this huge amount. I was like, what? And I couldn't believe it. And he said that they really don't have the church doesn't have like the power really against them to do anything. And I was really surprised. I thought Spain, being it's like 99% Catholic, that there would be, and you don't hear about like things like strange killings or anything. But the man went on to talk about certain things that have happened, but you just don't read about them. So I don't know if it's you know what can you say if it's true if it's not true, but I'm sure it's there. It's everywhere.
 
 [03:08:29] Art Bell:  
 Well, we've had a number of people, including the late Father Malachi Martin, who had a lot of things to say about the Catholic Church that were pretty shocking, involving what's going on, and so it really doesn't surprise me. It really doesn't surprise me. But I'm glad to hear you say it.

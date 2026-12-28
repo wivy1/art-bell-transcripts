@@ -748,7 +748,7 @@ And I have to say, the first time I listened to Coast to Coast AM, I get it thro
 While you were listening to Coast to Coast?
 
 [00:58:39] Caller 14 (Kevin):  
-Well, I was I got into Coast to Coast AM after through my pals on my friends on Pal Talk, and they sent me a link for some of the shows, and I invoked a demon when I was listening to Pal Talk, and his name is J C.
+Well, I was I got into Coast to Coast AM after through my pals on my friends on Paltalk, and they sent me a link for some of the shows, and I invoked a demon when I was listening to Paltalk, and his name is J C.
 
 [00:58:54] Art Bell:  
 All right, thank you very much for the call. That's not exactly a ghost story, although there's a little bit of terror certainly involved in it. J. C. This is Coast to Coast AM. We'll be right back.

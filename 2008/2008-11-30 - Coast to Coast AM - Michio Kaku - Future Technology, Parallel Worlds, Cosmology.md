@@ -227,7 +227,7 @@ Right?
 And it locked onto an object that you could not see with the naked eye at all because it was over the horizon radar. And we put our missiles and bombers on alert. And then a few minutes later, the moon came up. God, we actually locked onto the moon by accident. So, and again, India and Pakistan have a system that is much more primitive than what we had with the Soviet Union. We had 30-minute warning.
 
 [00:45:35] Art Bell:  
-Right, exactly, right. We had what twenty five thirty minutes, I believe, before anything would actually detonate. That's right. So, so we had a little time to try and reason and look into and make sure it really was the make sure it was the real thing. So there is not that there they're virtually right next to each other,
+Right, exactly, right. We had what twenty five, thirty minutes, I believe, before anything would actually detonate. That's right. So, so we had a little time to try and reason and look into and make sure it really was the make sure it was the real thing. So there is not that there they're virtually right next to each other,
 
 [00:45:58] Michio Kaku:  
 Right? They're eyeball to eyeball, and they have nuclear weapons, and they are on launch on warning, tripwire status, and a bird, a thunderstorm, an itchy finger could literally set off one of the hot zones on the planet Earth right now, and it's horrible to contemplate this, but that's just the way it is.

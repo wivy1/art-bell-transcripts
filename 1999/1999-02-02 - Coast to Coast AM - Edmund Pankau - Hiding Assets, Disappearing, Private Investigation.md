@@ -1785,7 +1785,7 @@ They are begging for Americans with technical skills. Everybody here can turn on
 Oh, I would. I would be a star on the field.
 
 [01:34:28] Edmund Pankau:  
-If you can work or program computers. Then you've got a job. You have, you know, the skills that we take for granted. Down there, you become a self-employed person with a built-in, you know.
+If you can work or program computers, then you've got a job. You have, you know, the skills that we take for granted. Down there, you become a self-employed person with a built-in, you know.
 
 [01:34:41] Art Bell:  
 That's fascinating. Ed, hold on a moment. We'll be right back.

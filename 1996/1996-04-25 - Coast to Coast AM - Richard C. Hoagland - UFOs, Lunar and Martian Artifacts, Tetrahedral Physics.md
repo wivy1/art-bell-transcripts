@@ -684,7 +684,7 @@ Good.
 All right.
 
 [00:54:49] Richard C. Hoagland:  
-The address is www. Enterprise Mission. All one word. Enterprise Mission. Lowercase.
+The address is www.enterprisemission. All one word. Enterprise Mission. Lowercase.
 
 [00:54:58] Art Bell:  
 Dot com. Okay. And so you can get get to it directly that way, or you can go directly, or you can go
@@ -1171,7 +1171,7 @@ Looked awfully similar in terms of the actual hardware produced to this tethered
 Right.
 
 [01:20:10] Richard C. Hoagland:  
-In other words, just schematically, what Tesla was working on you know since 60, 70, 80 years ago, and what NASA put up in orbit, you know, a few weeks ago, looked eerily similar. The difference, of course, was scale, because they were in space. NASA could produce a Tesla system that was 13 miles long. The one at Colorado Springs was only a few hundred feet high. The tower that he tried to produce over here on Long Island was, you know, going to be a couple of hundred feet high, but located on Earth at exactly the same latitude as the major pyramid of the Cydonia complex on Mars, 40.868 degrees north latitude. So you begin to perceive that there were people, giants in physics and engineering, in the last century and earlier in the century, that had either figured things out, had put the pieces together, had decoded ancient documents from a long time ago, and tried to bequeath us this extraordinary, stunning advance in unified field theory and hyperdimensional physics in the way the universe works. And something happened when Tesla died. The story is told that the FBI moved in before the body was even cold, and literally confiscated all his papers. Why? What could they possibly have thought was in those documents that would have affected national security in 1942? I think that's when he died in 42. forty-two.
+In other words, just schematically, what Tesla was working on you know since 60, 70, 80 years ago, and what NASA put up in orbit, you know, a few weeks ago, looked eerily similar. The difference, of course, was scale, because they were in space. NASA could produce a Tesla system that was 13 miles long. The one at Colorado Springs was only a few hundred feet high. The tower that he tried to produce over here on Long Island was, you know, going to be a couple of hundred feet high, but located on Earth at exactly the same latitude as the major pyramid of the Cydonia complex on Mars, 40.868 degrees north latitude. So you begin to perceive that there were people, giants in physics and engineering, in the last century and earlier in the century, that had either figured things out, had put the pieces together, had decoded ancient documents from a long time ago, and tried to bequeath us this extraordinary, stunning advance in unified field theory and hyperdimensional physics in the way the universe works. And something happened when Tesla died. The story is told that the FBI moved in before the body was even cold, and literally confiscated all his papers. Why? What could they possibly have thought was in those documents that would have affected national security in 1942? I think that's when he died in '42. forty-two.
 
 [01:21:45] Art Bell:  
 Of course, maybe they didn't know,
@@ -1192,7 +1192,7 @@ Well, let's see. They're trying to raise a total of $81 million toward $200 mill
 Okay, no, they are holding that very close to the vest. What's interesting, of course, is that the Japanese have funded their own unmanned missions to the moon a couple three years ago, even before Clementine, the first return to the moon after the U.S. manned missions, the Apollo missions in 1972 in December of Apollo 17, was an unmanned mission that was sent in 1990, I believe, by among others one of the Japanese car companies.
 
 [01:24:23] Art Bell:  
-All right. Yeah, I there are lots of questions about that. The rovers it says here will begin at the Apollo 11 site, travel a thousand kilometers to visit the wreckage of the Ranger 8 probe and the Surveyor 5 spacecraft.
+All right. Yeah, I there are lots of questions about that. The rovers it says here will begin at the Apollo 11 site, travel 1,000 kilometers to visit the wreckage of the Ranger 8 probe and the Surveyor 5 spacecraft.
 
 [01:24:37] Richard C. Hoagland:  
 Okay,
@@ -1833,7 +1833,7 @@ No, he said this.
 He said this. He said that.
 
 [01:54:31] Art Bell:  
-All right, listen. We're coming to the top of the hour. I want to. We've got to get to the phones, but I want to read this to you. Art sixty is an interesting number for other reasons. Remember the twelfth planet. We have sixty seconds per minute, sixty minutes per hour, that would be thirty six hundred seconds per hour. Sixty cycles of sixty cycles. thirty six hundred. Yep. Man is
+All right, listen. We're coming to the top of the hour. I want to. We've got to get to the phones, but I want to read this to you. Art sixty is an interesting number for other reasons. Remember the twelfth planet. We have sixty seconds per minute, sixty minutes per hour, that would be 3,600 seconds per hour. Sixty cycles of sixty cycles. 3,600. Yep. Man is
 
 [01:54:56] Richard C. Hoagland:  
 Onto it, or woman.
@@ -2345,7 +2345,7 @@ No, not quite. What I said was that the reports of course corrections, as far as
 Right. Okay.
 
 [02:28:08] Richard C. Hoagland:  
-This thing is on a trajectory as Keplerian as every other comet. All right, a body flying through space around the sun like the planets. What I said was unusual this early, which was two astronomical units farther out than Jupiter. All right, an AU is the Earth Sun distance. That means two times ninety-three million miles, so it's one hundred and eighty million miles beyond Jupiter's distance, which is half a billion miles from the sun.
+This thing is on a trajectory as Keplerian as every other comet. All right, a body flying through space around the sun like the planets. What I said was unusual this early, which was two astronomical units farther out than Jupiter. All right, an AU is the Earth Sun distance. That means two times 93 million miles, so it's 180 million miles beyond Jupiter's distance, which is half a billion miles from the sun.
 
 This thing was exhibiting such outgassing and such activity that the question I had was, where's the energy coming from? What is making it hot out there, causing the gas to escape, causing it to be visible?
 
@@ -3139,7 +3139,7 @@ That's right. You got to have it on the. In other words, the sphere has to rotat
 Right.
 
 [03:04:04] Richard C. Hoagland:  
-And you could put the tetrahedron anywhere inside, and there would be no magic nineteen point five. It's all in relation to the spinning rotational axis. The physics is all keyed to rotation. That's why the non-rotating gyros in Apollo 13 are a major clue.
+And you could put the tetrahedron anywhere inside, and there would be no magic 19.5. It's all in relation to the spinning rotational axis. The physics is all keyed to rotation. That's why the non-rotating gyros in Apollo 13 are a major clue.
 
 [03:04:19] Art Bell:  
 Ah ah ah ah ah! All of a sudden, that makes sense.

@@ -1580,10 +1580,10 @@ But we know they do. You honest guys, if you just realize that maybe it's not at
 I don't suppose you know what the UHF frequencies are.
 
 [02:20:21] Richard C. Hoagland:  
-Of course, it's four hundred and one megahertz.
+Of course, it's 401 megahertz.
 
 [02:20:23] Art Bell:  
-Four hundred one even?
+401 even?
 
 [02:20:24] Richard C. Hoagland:  
 Yeah, well, not even, but in other words, the actual frequency is published on the on the in the San Jose Mercury News, and there is a website which is out of Stanford, which I will put up on our site and on your site that gives the actual technical specs of the Mars Relay Experiment, which is what this is officially called.

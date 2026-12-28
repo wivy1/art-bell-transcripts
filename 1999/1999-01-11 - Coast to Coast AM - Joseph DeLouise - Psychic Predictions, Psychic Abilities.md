@@ -680,10 +680,10 @@ So you don't see tragedy for the stock market. You just see sort of a correction
 Right.
 
 [00:55:31] Art Bell:  
-There was one day where two thousand points would have been the end.
+There was one day where 2,000 points would have been the end.
 
 [00:55:35] Joseph DeLouise:  
-Well, that's true, but I think even three thousand and four thousand is not the end. It's just a temporary correction.
+Well, that's true, but I think even 3,000 and 4,000 is not the end. It's just a temporary correction.
 
 [00:55:43] Art Bell:  
 Some would say an opportunity.

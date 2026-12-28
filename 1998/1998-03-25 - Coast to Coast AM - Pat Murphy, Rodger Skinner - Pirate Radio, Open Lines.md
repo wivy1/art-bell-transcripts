@@ -339,7 +339,7 @@ You know, I know it's just, but you know, kind doom the whole whole idea here. I
 It might, but on the other hand, it would get the big money interests broadcasters, who are going to fight this tooth and nail. You know they are.
 
 [00:19:34] Rodger Skinner:  
-Well, are we really going to put them out of business? Are the big hundred thousand watt stations here in the Miami area going to go out of business if I put on a nine hundred watt station? I don't think so.
+Well, are we really going to put them out of business? Are the big 100,000-watt stations here in the Miami area going to go out of business if I put on a 900-watt station? I don't think so.
 
 [00:19:45] Art Bell:  
 Well, I've been around too long. I don't think so either. But do you? Have you seen advertising?
@@ -800,7 +800,7 @@ And to me, it's unimaginable to have been a technician at the Heathkit company, 
 West of the Rockies, you're on the air. Hi.
 
 [00:37:36] Caller 5 (Hurricane Frank):  
-Hi, Art. This is Hurricane Frank in San Diego, but I'm listening to you on KFRE, fifty thousand watts of microphone melting power.
+Hi, Art. This is Hurricane Frank in San Diego, but I'm listening to you on KFRE, 50,000 watts of microphone melting power.
 
 [00:37:45] Art Bell:  
 From Fresno, on 940 in Fresno.
@@ -2179,7 +2179,7 @@ So off we went, and I built. I was always the engineer for these things, mind yo
 Sure,
 
 [01:45:46] Art Bell:  
-clear frequency at that time, and we went on the air, and we were on the air 24 hours a day, seven days a week for one year, playing oldies. Everybody on Amarillo Air Force Base listened, most everybody. Now we were about 40 miles, 35, 40 miles at least, from the city of Amarillo, that a town, city of about oh, I don't know, one hundred and fifty thousand.
+clear frequency at that time, and we went on the air, and we were on the air 24 hours a day, seven days a week for one year, playing oldies. Everybody on Amarillo Air Force Base listened, most everybody. Now we were about 40 miles, 35, 40 miles at least, from the city of Amarillo, that a town, city of about oh, I don't know, 150,000.
 
 [01:46:11] Pat Murphy:  
 Sure.
@@ -2458,7 +2458,7 @@ I lived in a residential neighborhood in Las Vegas. I and a friend of mine built
 
 And I took a single a channel seven modulator. A channel seven modulator, which was really designed for cable use, and took a line amplifier, cable line amplifier, a big one, and opened that sucker all the way up. Put a dipole up about 25 feet, and went on the air on channel seven, full color and video, and we played movies, and we played movies and played movies, and you could see that sucker two miles away.
 
-Quite clearly, this was before cable really actively came to Las Vegas, and so a lot of people found us and they watched, and we had my friend did the in front of the camera work. I did the camera work and all the technical stuff, and he sat there with a paper bag over his head. And we had a computer, a little Commodore 64, at the time generating our phone number. Check this out, generating our phone number on the bottom of the screen, and we were taking requests for movies, and then we would play the movies, and we would take calls, and all of this went on for about three or four weeks until one day the phone rang, and it was the Las Vegas Review Journal, and they said we understand you have this wonderful new TV station on. I said, what us?
+Quite clearly, this was before cable really actively came to Las Vegas, and so a lot of people found us and they watched, and we had my friend did the in front of the camera work. I did the camera work and all the technical stuff, and he sat there with a paper bag over his head. And we had a computer, a little Commodore 64, at the time generating our phone number. Check this out, generating our phone number on the bottom of the screen, and we were taking requests for movies, and then we would play the movies, and we would take calls, and all of this went on for about three or four weeks until one day the phone rang, and it was the Las Vegas Review-Journal, and they said we understand you have this wonderful new TV station on. I said, what us?
 
 We we have nothing here, nothing. Well, we'd like to come out and take some photos and do a story. Oh my God! You know, I had licenses at that time, and so needless to say, it was all down and gone the next day. But I mean, we'd take on-the-air calls and put my home phone number up there. So I have pirated just about everywhere one can pirate, and so I have a lot of sympathy for what we're talking about right now.
 
@@ -3078,7 +3078,7 @@ And I'll tell you, it is some of the most entertaining stuff that you will ever 
 We know about the big bust in Florida. What happens otherwise? I mean, are there how many pirates would you estimate AM and FM across the country? Might there be?
 
 [02:29:36] Pat Murphy:  
-Oh goodness! Well, we know that there's at least 200 active shortwave pirates. I would have to quadruple that for FM because there's no way of knowing how many. Just looking at the number of busts that there had been in the past couple of years for the FM's, and these are the guys that operate what they call 24 seven, 24 hours a day, seven days a week. It's got to be eight hundred to a thousand. Has to be.
+Oh goodness! Well, we know that there's at least 200 active shortwave pirates. I would have to quadruple that for FM because there's no way of knowing how many. Just looking at the number of busts that there had been in the past couple of years for the FM's, and these are the guys that operate what they call 24 seven, 24 hours a day, seven days a week. It's got to be 800 to 1,000. Has to be.
 
 [02:30:03] Art Bell:  
 How many get busted?

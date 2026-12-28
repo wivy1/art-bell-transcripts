@@ -1453,7 +1453,7 @@ Great. I've got a great date from Hell story for you.
 All right.
 
 [01:09:46] Caller 17:  
-Me and a girlfriend. This is a few years after high school. Had met these two guys and decided we were going to go to a party with them.
+Me and a girlfriend-this is a few years after high school-had met these two guys and decided we were going to go to a party with them.
 
 [01:09:52] Art Bell:  
 Yeah.

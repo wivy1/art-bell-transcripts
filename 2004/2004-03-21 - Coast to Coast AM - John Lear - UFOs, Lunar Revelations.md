@@ -161,7 +161,7 @@ Walked into his house there, and at that time he looked out the back. He said, "
 Still, though, there wasn't anything direct for you. I mean, all those years flying, and you never saw anything.
 
 [00:17:45] John Lear:  
-Only once that I remembered much later, and that was in 1966. I was making a long leisurely afternoon descent into Los Angeles from back east, and over Palm Springs, I had started my descent out of 41,000, and I guess I was like 35 or 34,000 descending, and from I'm going westbound from left to right. This object went in front of the airplane, and I just told the copilot, said, "Look, that's an M2-F2, the lifting body."
+Only once that I remembered much later, and that was in 1966. I was making a long leisurely afternoon descent into Los Angeles from back east, and over Palm Springs, I had started my descent out of 41,000, and I guess I was like 35 or 34 thousand descending, and from I'm going westbound from left to right. This object went in front of the airplane, and I just told the copilot, said, "Look, that's an M2-F2, the lifting body."
 
 [00:18:18] Art Bell:  
 Right.

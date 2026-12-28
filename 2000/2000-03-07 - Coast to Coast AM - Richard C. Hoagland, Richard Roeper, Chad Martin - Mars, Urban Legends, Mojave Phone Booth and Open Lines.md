@@ -66,7 +66,7 @@ Brian De Palma. Brian De Palma. Eminent director, you know, who's done all kinds
 Well, but Mr. De Palma is now and has been refusing all interviews with regard to the movie, right?
 
 [00:06:38] Richard C. Hoagland:  
-Well, this started Sunday night. The source that we're going to be quoting, which I do not want to name until Thursday night because he's still digging for information, and I think that they will talk more freely if they don't hear his name bandied about on the Art Bell show. Has been providing us information based on a series of interviews that were conducted Sunday and Monday at the press junket where Disney Touchstone flies press from all over the country, television, international print press to Hollywood for special screenings of the film.
+Well, this started Sunday night. The source that we're going to be quoting, which I do not want to name until Thursday night because he's still digging for information, and I think that they will talk more freely if they don't hear his name bandied about on the Art Bell show, has been providing us information based on a series of interviews that were conducted Sunday and Monday at the press junket where Disney Touchstone flies press from all over the country, television, international print press to Hollywood for special screenings of the film.
 
 [00:07:13] Art Bell:  
 Yes.

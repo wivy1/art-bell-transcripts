@@ -535,7 +535,7 @@ The craft wasn't much bigger than the elk. The elk is-we're talking about a 500-
 Oh, that's pretty big.
 
 [00:45:31] Robert A. Fairfax:  
-Yeah, it stands four and a half feet at the shoulder and about six and a half feet from nose to tail.
+Yeah, it stands 4.5 feet at the shoulder and about 6.5 feet from nose to tail.
 
 [00:45:37] Art Bell:  
 Now this is a pretty wild story, folks. Let's go back to the beginning. How many people, pray tell, saw this?
@@ -2343,7 +2343,7 @@ Oh, I'm sorry. I did report at the beginning of the program. He is doing much be
 Oh yeah.
 
 [02:33:50] Art Bell:  
-So if you go to my website, you will see a photograph of Richard C. Post-operative, looking a little worse for the wear, to be sure. Not quite in the dapper category, you know. I mean that you open up your chest and stuff, and you're not that too dapper a day or so later. And let me tell you a little story at the expense of Keith Rowland, my webmaster. Some of you who may have gone to my website earlier tonight saw something that I think should be returned to the website. A gentleman, a very kind gentleman, I'd have to get on my site to recall his name. Keith could tell me. Was at the hospital and took some photographs of Richard. And scanned them and got them in so that we could have them tonight. They are on there now, or at least one is.
+So if you go to my website, you will see a photograph of Richard C. Post-operative, looking a little worse for the wear, to be sure. Not quite in the dapper category, you know. I mean that you open up your chest and stuff, and you're not that too dapper a day or so later. And let me tell you a little story at the expense of Keith Rowland, my webmaster. Some of you who may have gone to my website earlier tonight saw something that I think should be returned to the website. A gentleman, a very kind gentleman-I'd have to get on my site to recall his name; Keith could tell me-was at the hospital and took some photographs of Richard. And scanned them and got them in so that we could have them tonight. They are on there now, or at least one is.
 
 Now, the first photograph he did a little enhancement of, and as a natural artifact of the enhancement, there was a halo over Richard's head. I say again, a natural artifact of the enhancement. Now, I got a lot of email about it saying, "Oh my God, there's a halo on Richard's head." And so I, Keith mentioned it to me, and I said, "Come on, Keith, put it back. Let's see it." He said, "Well, I don't have it anymore." He said, "I don't want to answer all the questions." So, Keith claims he doesn't have the photo any longer, but it was up earlier tonight for a short while, and I guess it really looked like Richard had a halo. I said, "Oh, come on, put it back." He said, "No." So he's not going to put it back, I guess. I would like myself to have seen that. Though, as well as I know Richard, a halo is rather unlikely. I mean, I could think of a lot of things, but a halo? But then you never know. With so many people sending him so much energy, you just never know. So I really would like to see the photograph, but I guess there's going to be no chance. Keith has his feet in concrete on this one. He said I'd have to answer all the email. International line, you're on the air. Hello.
 

@@ -293,7 +293,7 @@ Oh, it doesn't matter. Let us discuss it anyway. Now, do you think that they are
 Yeah, to some extent.
 
 [00:30:34] Art Bell:  
-So do I. Do you think that the number of cases now hundreds, when you count all I'm hearing about across the country, would be? I mean, they're going to come forward with a microbiologist of some sort soon, if they do run the story. Who will say we all carry this, and this number of cases is not unreasonable for this time of year, and it just condition. Do you are are you going to believe him when he says that?
+So do I. Do you think that the number of cases now hundreds, when you count all I'm hearing about across the country, would be? I mean, they're going to come forward with a microbiologist of some sort soon, if they do run the story, who will say we all carry this, and this number of cases is not unreasonable for this time of year, and it just condition. Do you are are you going to believe him when he says that?
 
 [00:31:01] Caller 4 (Steve):  
 No. Yeah, because, like I said, I have read that story, and I, I, you know, it's very realistic as far as what we're hearing today, and it was written at least three or four years ago.

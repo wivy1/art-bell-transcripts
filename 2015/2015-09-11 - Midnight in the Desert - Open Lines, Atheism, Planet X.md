@@ -225,7 +225,7 @@ Yes, sir.
 Okay, Ronald. Lay out your case, Mike. Feel free to interrupt when he starts getting silly. We're going to die on the 23rd, so that's how many days from now? That's not many, huh?
 
 [00:13:49] Caller 5 (Ronald):  
-No, not many. In fact, my wife and I have been researching this for many months now, and we are getting out of we're getting out of Los Angeles, California, and heading up towards Mount Shasta on the 13th because we believe the window. is going to be well. It's going to hit on the 23rd, and on about the 25th or 26th, the dust is going to settle, and then things will kind of be back to normal around the 28th. But the asteroid is supposed to hit Puerto Rico on the 23rd.
+No, not many. In fact, my wife and I have been researching this for many months now, and we are getting out of we're getting out of Los Angeles, California, and heading up towards Mount Shasta on the 13th because we believe the window is going to be well. It's going to hit on the 23rd, and on about the 25th or 26th, the dust is going to settle, and then things will kind of be back to normal around the 28th. But the asteroid is supposed to hit Puerto Rico on the 23rd.
 
 [00:14:17] Art Bell:  
 Mike, you're breathing into the phone there.
@@ -252,7 +252,7 @@ Can I ask a question? Just clarify this thing that's going to hit us. How can yo
 That was exactly my question. It was going to come out. Thank you, Mike.
 
 [00:14:59] Caller 5 (Ronald):  
-Well, I've been watching a lot of documentaries and videos on YouTube and reading a lot of different information that say that most of it agrees that the area that it's going to hit is going to be Puerto Rico on the 23rd, and it's supposed to split the United States in half. Some conspiracy theorists think that it might be a Tesla ray that's going to strike instead as part of a government, you know, whatever the global military-industrial complex is doing. But I think it's going to be an asteroid. So does my wife, because one hit Russia in 2014 or 13, last year, and then one, and then one just hit Iran this year.
+Well, I've been watching a lot of documentaries and videos on YouTube and reading a lot of different information that say that most of it agrees that the area that it's going to hit is going to be Puerto Rico on the 23rd, and it's supposed to split the United States in half. Some conspiracy theorists think that it might be a Tesla ray that's going to strike instead as part of a government, you know, whatever the global military-industrial complex is doing. But I think it's going to be an asteroid. So does my wife, because one hit Russia in 2014 or '13, last year, and then one, and then one just hit Iran this year.
 
 [00:15:42] Art Bell:  
 Yes.

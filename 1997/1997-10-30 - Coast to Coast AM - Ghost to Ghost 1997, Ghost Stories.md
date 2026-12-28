@@ -334,7 +334,7 @@ A jury has been selected for the trial of Oklahoma City bombing suspect Terry Ni
 The El Nino situation that exists today is indeed being blamed for everything, and yet we have to be very careful that we don't overattribute meteorological and hydrological events to this particular pattern.
 
 [00:58:51] Jason Walker:  
-President Clinton is stepping up his efforts to win special authority to negotiate trade deals in preparation for votes in Congress next week on the legislation. Mr. Clinton will argue for fast track trade negotiation authority in a speech later Friday in Florida. Ford is recalling more than a million vehicles for safety reasons, including F Series full size pickups, Expeditions, and Navigators. This is USA Radio News. Representatives of the Chinese government joined Secretary of Commerce William Daley on Capitol Hill Thursday to sign a deal in which Beijing will purchase at least 50 jetliners from Boeing.
+President Clinton is stepping up his efforts to win special authority to negotiate trade deals in preparation for votes in Congress next week on the legislation. Mr. Clinton will argue for fast track trade negotiation authority in a speech later Friday in Florida. Ford is recalling more than 1 million vehicles for safety reasons, including F Series full size pickups, Expeditions, and Navigators. This is USA Radio News. Representatives of the Chinese government joined Secretary of Commerce William Daley on Capitol Hill Thursday to sign a deal in which Beijing will purchase at least 50 jetliners from Boeing.
 
 
 
@@ -2052,7 +2052,7 @@ The Pentagon says military action against Iraq remains a definite possibility be
 Not ruling out any options at this stage, and the message to Iraq, and in particular to Saddam Hussein, who takes these decisions, is that the rest of the world cannot sit by idly while Iraq develops its weapons of mass destruction.
 
 [03:57:12] Jason Walker:  
-British Foreign Office Minister Derek Fatchett. This is USA Radio News. The Senate yesterday voted to overturn President Clinton's use of the line item veto on thirty four military construction projects. That story from USA's Jon Decker.
+British Foreign Office Minister Derek Fatchett. This is USA Radio News. The Senate yesterday voted to overturn President Clinton's use of the line item veto on 34 military construction projects. That story from USA's Jon Decker.
 
 [03:58:29] Jon Decker:  
 The vote was 69 to 30, and it's more than the two-thirds that would be needed to reinstate the projects. But the matter now goes to the House, where overturning the president's action is less certain. House Republicans don't want to be seen as opposing the power they just granted the president. The president's vetoes affect facilities in 24 states and would save $287 million. Jon Decker, USA Radio News, Washington.

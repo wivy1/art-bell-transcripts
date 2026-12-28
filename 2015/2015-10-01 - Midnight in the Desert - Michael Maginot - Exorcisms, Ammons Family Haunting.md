@@ -1156,7 +1156,7 @@ Well, there is also the probably the other aspect because it also affects the ho
 Right. So did they dig?
 
 [02:17:04] Michael Maginot:  
-And so they so we first of all got a dog, and the dog didn't react to anything. So we then started to dig, and about there seems to be two levels, about 2 feet deep and two and a half feet deep. So, the 2 feet deep would have meant the second thing that was buried, and it was coming up with things kind of relating to an older woman.
+And so they so we first of all got a dog, and the dog didn't react to anything. So we then started to dig, and about there seems to be two levels, about 2 feet deep and 2.5 feet deep. So, the 2 feet deep would have meant the second thing that was buried, and it was coming up with things kind of relating to an older woman.
 
 [02:17:33] Art Bell:  
 What?
@@ -1174,7 +1174,7 @@ But it was kind of old. It was very plain as far as cottony. You know, it was in
 Right,
 
 [02:18:20] Michael Maginot:  
-And then we found also the third thing was this red looked like a top of a tea kettle, and we were looking for the you know container, but we didn't find anything there. So there was three objects that seemed to be to an older woman. Then we went about two and a half feet deep.
+And then we found also the third thing was this red looked like a top of a tea kettle, and we were looking for the you know container, but we didn't find anything there. So there was three objects that seemed to be to an older woman. Then we went about 2.5 feet deep.
 
 [02:18:44] Art Bell:  
 Yes,

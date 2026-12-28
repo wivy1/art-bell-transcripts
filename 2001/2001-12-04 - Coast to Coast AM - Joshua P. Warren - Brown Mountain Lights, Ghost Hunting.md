@@ -1772,7 +1772,7 @@ Okay, go.
 How much chance do you think there really is that we will be contacted?
 
 [02:18:27] Leonard Nimoy (recording):  
-There are something like four billion stars in our galaxy alone. There are billions of other galaxies. Each of those stars are potential suns just like ours. And that means that if one out of every million of those stars has planets around it-
+There are something like 4 billion stars in our galaxy alone. There are billions of other galaxies. Each of those stars are potential suns just like ours. And that means that if one out of every million of those stars has planets around it-
 
 [02:18:46] Ross Mitchell (recording):  
 Dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.

@@ -1514,7 +1514,7 @@ No, neither. I don't really give much significance to dreams, but it scared the 
 Yeah, yeah.
 
 [01:45:31] Caller 10 (Deborah Ann):  
-It's literally been a reoccurring thing from about four years old till in my thirties. I have it like every I don't know five ten years or so. Well, every five years or so.
+It's literally been a reoccurring thing from about four years old till in my thirties. I have it like every I don't know five, ten years or so. Well, every five years or so.
 
 [01:45:44] Art Bell:  
 Do you shy away from high places?

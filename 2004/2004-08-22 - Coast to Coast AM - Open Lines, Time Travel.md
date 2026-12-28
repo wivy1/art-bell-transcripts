@@ -1795,7 +1795,7 @@ Not that I've experienced. Some of the ill effects that I've heard of, which is 
 That would be bad.
 
 [02:18:05] Caller 23:  
-Yeah, it's more getting stuck in a magnetic stream outside the stratosphere, or you know, you kind of pull in on the wrong spot. Is what they're explaining to me. I don't understand a lot of what I did or how I did it, you know, or how it worked. All I know is I turned it on. I said, "What the heck? Let's try it." And I came out in about 1993.
+Yeah, it's more getting stuck in a magnetic stream outside the stratosphere, or you know, you kind of pull in on the wrong spot, is what they're explaining to me. I don't understand a lot of what I did or how I did it, you know, or how it worked. All I know is I turned it on. I said, "What the heck? Let's try it." And I came out in about 1993.
 
 [02:18:27] Art Bell:  
 I'm trying to even imagine what it would be like to jump 20 years. I mean, the technology and the world would have changed so much in 20 years that it'd be almost hard to get around.

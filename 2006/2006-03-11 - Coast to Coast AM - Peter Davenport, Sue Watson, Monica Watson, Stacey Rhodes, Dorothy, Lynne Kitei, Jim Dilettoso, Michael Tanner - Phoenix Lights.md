@@ -1463,10 +1463,10 @@ No, I could not. But when you look at the pictures themselves, and anybody that'
 Where can they see them?
 
 [01:34:52] Lynne Kitei:  
-Exciting. My website is www. The Phoenix Lights. Plural. The Phoenix Lights. One word. Dot net. Make sure it's dot net.
+Exciting. My website is www.thephoenixlights. Plural. The Phoenix Lights. One word. Dot net. Make sure it's dot net.
 
 [01:35:02] Art Bell:  
-Www. The Phoenix Lights. Plural. Dot net. Dot net.
+www.thephoenixlights. Plural. Dot net. Dot net.
 
 [01:35:07] Lynne Kitei:  
 And they can also take a peek at the two-minute trailer of our documentary as well, which I'll talk about in a sec. But it's really changed my life.

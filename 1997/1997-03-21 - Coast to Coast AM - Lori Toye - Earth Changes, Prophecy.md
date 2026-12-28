@@ -2297,7 +2297,7 @@ Really?
 Mm-hmm.
 
 [02:31:13] Art Bell:  
-Well, there's. Believe me, a lot of listeners in Kansas City right now. What do you mean, the center of fire?
+Well, there's, believe me, a lot of listeners in Kansas City right now. What do you mean, the center of fire?
 
 [02:31:18] Lori Toye:  
 Well, in the prophecies, they said that that was going to be a sort of a major spiritual area after the times of changes, and that the prophecies for Kansas City is that it would be sort of like a intergalactic portal, and that in that area, that that would be an area where we would have maybe intercolonization between our world and other systems, other worlds. Almost like I guess I could sort of imagine like the bar in Star Wars or something like that. But very interesting prophecy that somewhat correlates that Omaha, Nebraska prophecy.

@@ -899,10 +899,10 @@ Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midni
 Linda Godfrey is here, and we are talking about creatures. And we've got a lady, Abby, on the phone, who was driving along at how many miles an hour, Abby? When this happened, can you tell me?
 
 [01:32:49] Caller 4 (Abby):  
-Yeah, I was going about sixty-five.
+Yeah, I was going about 65.
 
 [01:32:51] Art Bell:  
-Fifty-five. Okay, so you were going good and fast. Yeah. And this creature, six feet in size, smacks into the side of your car. That's where we were, and and Linda, that's incredible. And you're telling me, I don't want to say it's normal, but you've had other reports.
+55. Okay, so you were going good and fast. Yeah. And this creature, six feet in size, smacks into the side of your car. That's where we were, and and Linda, that's incredible. And you're telling me, I don't want to say it's normal, but you've had other reports.
 
 [01:33:13] Linda S. Godfrey:  
 Yeah, it happens fairly frequently, and you know, it's just inexplicable as to why they would want to take such a chance with themselves. Most wild animals will try and just go across the road and get away from you. There are also those who cross in front of the car, almost as if they're sort of daring it to stop or playing a game with it too.
@@ -1100,7 +1100,7 @@ It was, yeah, it was just outside when he was coming in. This guy came in late a
 Well, that's where the jokes stop. When you actually have an experience like that, the jokes stop, and you become different. Yeah,
 
 [01:49:22] Linda S. Godfrey:  
-That's really true. And I have such a great respect for all the people who come forward and share their stories. And if I would love also if you'd like to send this one to me, and I don't mind giving my email, it's just lindagodfrey99 at gmail dot com, or you can go to lindagodfrey dot com and find the link to send me that. But I would really love to have that report.
+That's really true. And I have such a great respect for all the people who come forward and share their stories. And if I would love also if you'd like to send this one to me, and I don't mind giving my email, it's just lindagodfrey99 at gmail dot com, or you can go to `lindagodfrey.com` and find the link to send me that. But I would really love to have that report.
 
 [01:49:42] Art Bell:  
 We've had actually a pretty good number of pretty good reports. Short the Italian tonight, they've been very good.

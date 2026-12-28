@@ -443,7 +443,7 @@ I'm sorry. I'm sitting there thinking in visual terms.
 Yes, I understand.
 
 [00:35:35] Mark Smith:  
-When you look at a dead body, it is like a wax figure. There is no anima, there is no spirit happening there at all. I had the, I guess the chance. I guess is the best word I can use to actually witness my mother die. It's been almost a year to today. I walked into the room or I should say, I tried to walk into the room, and was almost thrown back by what I saw because I was able to see her aura literally falling apart. It was like cheese cloth. It became, you know, holy, W-H, you know, O-L-Y. It weren't. It had just holes in it. It was starting to evaporate even as I looked at it.
+When you look at a dead body, it is like a wax figure. There is no anima, there is no spirit happening there at all. I had the, I guess the chance. I guess is the best word I can use to actually witness my mother die. It's been almost a year to today. I walked into the room or I should say, I tried to walk into the room, and was almost thrown back by what I saw because I was able to see her aura literally falling apart. It was like cheesecloth. It became, you know, holy, W-H, you know, O-L-Y. It weren't. It had just holes in it. It was starting to evaporate even as I looked at it.
 
 [00:36:26] Art Bell:  
 Wow.

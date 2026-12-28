@@ -2297,7 +2297,7 @@ Well, you know, it's a job I love doing. You know -
 Obviously, yes.
 
 [02:31:10] Scott Stevens:  
-I enjoy it. The sky is a great place to. It's different every time you look up, and I think that's what I enjoy about it. Is that every day is just a little bit different. We have these long stretches like we're going into in this week out west, where the storms are being split and the drought will go on. The snowpack will continue to be down another 5% or 8% between this week and next week, there just isn't any change. It's status quo.
+I enjoy it. The sky is a great place to. It's different every time you look up, and I think that's what I enjoy about it, is that every day is just a little bit different. We have these long stretches like we're going into in this week out west, where the storms are being split and the drought will go on. The snowpack will continue to be down another 5% or 8% between this week and next week, there just isn't any change. It's status quo.
 
 [02:31:33] Art Bell:  
 Well, caller, I bet you'll not be looking at his weather quite the same way ever again as you watch, huh?

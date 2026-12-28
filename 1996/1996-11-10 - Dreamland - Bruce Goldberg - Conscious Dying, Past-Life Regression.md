@@ -1484,7 +1484,7 @@ I I think most. You're describing something. Again, that would be one thing I wo
 Let's talk a little bit about UFOs. You mentioned them earlier in the program. You seem to scoff a little bit at them, and now you mentioned them as if, well, maybe that's an explanation.
 
 [01:14:27] Bruce Goldberg:  
-Oh, if you got the impression, we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have done seventy five UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997
+Oh, if you got the impression, we've done past interviews. If you got the impression that I scoff at UFOs, do not. I have done 75 UFO abduction as far as the regressions are concerned, and I am on the list of I believe in UFOs, and you can put that in your Guinness Book of Records. Oh, absolutely. What What I'm saying is that what I said was that the UFO ice as I was referring to was I went to a UFO West convention a couple of years ago, and they were talking about July of 1997
 
 [01:14:52] Art Bell:  
 Right.

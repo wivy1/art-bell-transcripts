@@ -538,7 +538,7 @@ Yeah. Well, as he retired, he told a congressional committee. He says, "You have
 Right.
 
 [00:23:57] Robert O. Dean:  
-And Inman himself said, "You've got a bunch of cowboys running out of control. They're spending fifty billion a year of black budget money where there's no oversight and no accountability, and we've got some Star Wars weapons that really work out there. Yeah, and some of these idiots have been popping off at some of these visitors, and it's a damned frightening situation.
+And Inman himself said, "You've got a bunch of cowboys running out of control. They're spending 50 billion a year of black budget money where there's no oversight and no accountability, and we've got some Star Wars weapons that really work out there. Yeah, and some of these idiots have been popping off at some of these visitors, and it's a damned frightening situation.
 
 [00:24:19] Art Bell:  
 Well, it has to lead to a conversation about who they are.
@@ -2177,7 +2177,7 @@ They're probably going to push my nose into the wall.
 Tell them again, as I've told them many times, that this is no joking matter. This is no laughing matter, and get away with a damn ridicule. And let's address this intelligently.
 
 [02:04:09] Art Bell:  
-Well, what I mean is, though, if you really are going to, on your demise, have a mailing, it ought to go to the media. Maybe it ought to go to me. I don't know. Maybe it ought to go to the L.A. Times, the New York Times, Chicago Sun Times.
+Well, what I mean is, though, if you really are going to, on your demise, have a mailing, it ought to go to the media. Maybe it ought to go to me. I don't know. Maybe it ought to go to the L.A. Times, the New York Times, Chicago Sun-Times.
 
 [02:04:23] Robert O. Dean:  
 Well, let me tell you something. Just from the comment you just made, some of it's going to go to you. I can arrange that tomorrow.
@@ -2469,7 +2469,7 @@ Then of course there's Roswell. There's crashes that I know have occurred in Sou
 We're running out of storage space.
 
 [02:20:13] Art Bell:  
-I was going to about say there's got to be this giant junkyard of ET artifacts, some levels below Wright-Pat somewhere.
+I was going to about say there's got to be this giant junkyard of ET artifacts, some levels below Wright-Patt somewhere.
 
 [02:20:21] Robert O. Dean:  
 We got so much hardware stashed here and there that we really are running out of storage space. Art, there's a point I wish to make, if I may.

@@ -895,7 +895,7 @@ So I hope you're right. All right, buddy. Thank you so very much, and take care.
 Help me! It's coming!
 
 [00:59:22] Unknown Speaker 3 (recording):  
-The Circle. 1959. Russian Mountains. Nine dead students. The greatest unsolved mystery. And now, for your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com, search The Circle, and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history, jump into The Circle.
+The Circle. 1959. Russian Mountains. Nine dead students. The greatest unsolved mystery. And now, for your contribution on `kickstarter.com`, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to `kickstarter.com`, search The Circle, and donate today. Your contribution will expose the truth about nine brutal student deaths in the Dyatlov Pass. Again, go to `kickstarter.com`, search The Circle, make history, jump into The Circle.
 
 [01:00:13] Unknown Speaker 1:  
 WBCQ, Monticello, Maine, USA.
@@ -1507,7 +1507,7 @@ Do you find it aggravating to wait for your slow flow gravity filter to produce 
 Monster, help me! It's coming!
 
 [01:37:22] Unknown Speaker 3 (recording):  
-The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery, and now through your contribution on Kickstarter dot com, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to Kickstarter dot com and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to Kickstarter dot com, search The Circle, make history. Jump into The Circle.
+The Circle. 1959. Russian mountains. Nine dead students. The greatest unsolved mystery, and now through your contribution on `kickstarter.com`, the truth will be revealed in The Circle. A paranormal thriller from an award-winning director based on true events. Go to `kickstarter.com` and search The Circle and donate today. Your contribution will expose the truth about nine brutal student deaths at the Dyatlov Pass. Again, go to `kickstarter.com`, search The Circle, make history. Jump into The Circle.
 
 [01:38:50] Ross Mitchell:  
 Midnight in the Desert is a wild trek across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
@@ -1807,7 +1807,7 @@ I'm fine. You're also on with Redacted.
 Redacted. Okay. Hello. Good afternoon. Good evening. Good afternoon. Whatever time zone you're in. I'm so glad I got through.
 
 [01:56:30] Art Bell:  
-That's the sound of internet trouble. Is what that is.
+That's the sound of internet trouble, is what that is.
 
 [01:56:35] Caller 15:  
 I hear you fine. Can you still hear me?

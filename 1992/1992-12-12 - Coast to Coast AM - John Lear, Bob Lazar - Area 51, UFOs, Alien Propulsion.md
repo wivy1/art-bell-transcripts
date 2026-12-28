@@ -2538,7 +2538,7 @@ Well, no, that's fine. My question though is, are you familiar with the Rainbow 
 Just vaguely. From is that the stuff that Al Bielek talks about?
 
 [03:26:49] Caller 26:  
-Exactly. You know the Philadelphia Experiment. Now, what I wanted to-I mean-I've been reading these books, talking about that, and the things are just so fantastic in there that he traveled 40 years into the future from 1943 to 1983, and then back again to 43. And this is all a result of attempts to make a battleship or a destroyer, I guess it was, invisible-the USS Olympus-and as a result, not only did it become invisible, but it went through time and space. And so I was wondering what your opinion on that is, or if you have one at all on his credibility.
+Exactly. You know the Philadelphia Experiment. Now, what I wanted to-I mean-I've been reading these books, talking about that, and the things are just so fantastic in there that he traveled 40 years into the future from 1943 to 1983, and then back again to '43. And this is all a result of attempts to make a battleship or a destroyer, I guess it was, invisible-the USS Olympus-and as a result, not only did it become invisible, but it went through time and space. And so I was wondering what your opinion on that is, or if you have one at all on his credibility.
 
 [03:27:31] Art Bell:  
 All right, thank you.

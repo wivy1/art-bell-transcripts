@@ -747,16 +747,16 @@ Well, it almost seemed to have worked that way in the first Iraq War, but of cou
 Absolutely, absolutely. We start something and we don't finish it the right way. And when you're talking about war, there's only one way to do it: you go in and you win. You give them everything. If I was president, I would go into Iraq. I would just absolutely just obliterate any and all of our enemies, and then I would go into Syria and Iran. I wouldn't even wait. I don't want to see Israel or some other country get nuked before we kind of wake up and go, "Gee, maybe we should kind of get ourselves together here." It's too late. You don't wait for somebody to come and punch you in the mouth, knock out six of your teeth. You know, and you full well know he said he was going to do it. I mean, come on.
 
 [01:47:17] Art Bell:  
-You're going to be labeled a war monger.
+You're going to be labeled a warmonger.
 
 [01:47:19] Caller 6 (Bruce):  
-I am a war monger, but you know what? If you look at the history of the world, and you know history, I could tell. And you were around during Vietnam, and I was too. We're trying to reinvent the wheel as if nothing happened before we were born, and that is the biggest mistake. And I'm kind of playing along with you with war monger. If somebody wants to kill you,
+I am a warmonger, but you know what? If you look at the history of the world, and you know history, I could tell. And you were around during Vietnam, and I was too. We're trying to reinvent the wheel as if nothing happened before we were born, and that is the biggest mistake. And I'm kind of playing along with you with warmonger. If somebody wants to kill you,
 
 [01:47:41] Art Bell:  
 Yes.
 
 [01:47:42] Caller 6 (Bruce):  
-And you want to defend your life. Either you have a moral obligation to defend your life. If you don't, it's immoral. So it's not a war monger. We're not going around starting wars. I mean, you know, we have people on this earth that want us dead. So what do we do? Wait till they kill half of us, and the other half will wake up and go, oh, maybe we should do something, or should we just go in and wipe them the hell out.
+And you want to defend your life. Either you have a moral obligation to defend your life. If you don't, it's immoral. So it's not a warmonger. We're not going around starting wars. I mean, you know, we have people on this earth that want us dead. So what do we do? Wait till they kill half of us, and the other half will wake up and go, oh, maybe we should do something, or should we just go in and wipe them the hell out.
 
 [01:48:00] Art Bell:  
 I'm not sure. I'm not sure, Bruce. I'm not sure how this kind of thinking develops and is propagated. But I agree with you completely. Thank you very, very much for the call. And I know there are going to be many on the other side. And I would like to hear them. I would like to hear the justification for dropping our arms in place and leaving, or any form thereof, which would mean, I suppose, the Iraqization of the war, which we're beginning to do right now. You know, turning over more and more of the responsibility to the Iraqis. That's the same game we played in Vietnam, turning over more of the responsibility for fighting the North Vietnamese to the South Vietnamese, who collapsed nearly before the last helicopter got the last American off the last building in Saigon at the very end, so I don't know. West of the Rockies, you are on the air. Hi.
@@ -1335,7 +1335,7 @@ Well, Art, I would say hello from your friendly northerly neighbor, but I guess 
 Okay.
 
 [02:28:35] Caller 14 (Alan):  
-I'd like to make a comment to he thou dubbed war monger, and yes, he said that the U.S. Army is undefeatable. Have the ashes from the former White House fallen already?
+I'd like to make a comment to he thou dubbed warmonger, and yes, he said that the U.S. Army is undefeatable. Have the ashes from the former White House fallen already?
 
 [02:28:46] Art Bell:  
 Well, the United States, the United States, 1912, sir. The United States military, if it decided to use all of its force, is clearly undefeatable.

@@ -1960,7 +1960,7 @@ I concur. It is, but the wild ride. This might be the first wave, and then we mi
 Right.
 
 [03:00:43] John Hogue:  
-In 2010 through 12, and then it comes really dynamite stuff happening in the what I call the Roaring Twenty Twenties. So, yeah, we it's it started in July of 1999, and now we're on the roller coaster ride. And I mean, but ultimately, we were talking way back about in the first hour about what a what a sacred what a what an amazing place America is. What a great hope for the world. Of course,
+In 2010 through '12, and then it comes really dynamite stuff happening in the what I call the Roaring Twenty Twenties. So, yeah, we it's it started in July of 1999, and now we're on the roller coaster ride. And I mean, but ultimately, we were talking way back about in the first hour about what a what a sacred what a what an amazing place America is. What a great hope for the world. Of course,
 
 [03:01:14] Art Bell:  
 Yes.

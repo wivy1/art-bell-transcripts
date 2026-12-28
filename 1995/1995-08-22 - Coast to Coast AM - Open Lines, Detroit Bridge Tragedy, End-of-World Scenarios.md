@@ -313,7 +313,7 @@ I heard the story about how people believe that they may have found Noah's Ark o
 Yeah. Oh, yes.
 
 [00:37:20] Caller 5:  
-Okay. Now, did I hear you correctly when you said that satellites found it, like in 1947 or 48?
+Okay. Now, did I hear you correctly when you said that satellites found it, like in 1947 or '48?
 
 [00:37:27] Art Bell:  
 No, I said there was an earthquake on the very day of the creation of the nation of Israel in '48, and that then later they found the ark through satellite imagery years later.
@@ -382,7 +382,7 @@ Well, that part we may never know about, but I mean, well -
 I don't necessarily mean physically. I mean, being around her.
 
 [00:39:28] Art Bell:  
-That's right. I mean, I my attitude is more power to him. And frankly, at eighty nine with a billion, I might do it myself.
+That's right. I mean, I my attitude is more power to him. And frankly, at 89 with a billion, I might do it myself.
 
 [00:39:34] Caller 6:  
 Yes.
@@ -867,7 +867,7 @@ It began in Detroit with a traffic accident, ended with a young woman terrified 
 
 82% of the American people say they want their children to go to college, but 30% think - only 30%, rather - think they can afford to send their children to college.
 
-Then there is the death in Texas story, not taxes, Texas. The young model and the old billionaire. This is an 89-year-old guy, dead now, J. Howard Marshall, an oil tycoon down in Texas, worth they said about $1 billion. 89 years old. At eighty-nine, he married a 26-year-old, easy ten - I mean, beautiful woman, just beautiful, God, beautiful model actress. There was a five-year courtship, an eleven-month marriage, $1 million given to her in jewelry, 50,000 a month in expenses, and now, of course, everybody in the family is going to fight. I guess his son, by previous marriage, got power of attorneys, cut her off, and there'll be a big fight and probably a settlement. But you know, when I think about this story, I think the 89-year-old guy with the $1 billion - you know, maybe in his eighty-eighth year, he decided, "What the hell? Let's have some fun. I've got a billion. I want a twenty-six-year-old." And maybe it was true love, and maybe it was for money, and you know, I don't know that I care. It was his money. He did what he wanted to do with it. If it had part of the, you know, and I'm sure some of the enticement was the money. So what? So what? He says the guy did what he wanted to do, and it's his life and his money. That's my attitude.
+Then there is the death in Texas story, not taxes, Texas. The young model and the old billionaire. This is an 89-year-old guy, dead now, J. Howard Marshall, an oil tycoon down in Texas, worth they said about $1 billion. 89 years old. At 89, he married a 26-year-old, easy ten - I mean, beautiful woman, just beautiful, God, beautiful model actress. There was a five-year courtship, an eleven-month marriage, $1 million given to her in jewelry, 50,000 a month in expenses, and now, of course, everybody in the family is going to fight. I guess his son, by previous marriage, got power of attorneys, cut her off, and there'll be a big fight and probably a settlement. But you know, when I think about this story, I think the 89-year-old guy with the $1 billion - you know, maybe in his eighty-eighth year, he decided, "What the hell? Let's have some fun. I've got a billion. I want a 26-year-old." And maybe it was true love, and maybe it was for money, and you know, I don't know that I care. It was his money. He did what he wanted to do with it. If it had part of the, you know, and I'm sure some of the enticement was the money. So what? So what? He says the guy did what he wanted to do, and it's his life and his money. That's my attitude.
 
 Then people started sending me stories of more child tragedies, you know, to make my day. Nine-year-old boy in Portland killing his five-year-old sister with daddy's hunting rifle. First they thought it was accidental. Now police have charged the boy with murder. Another case in Southern Washington, about same time, where two young children got their parents' Magnum out, a .357, playing Nintendo, a fight. One shot the other with the .357. And I've got more, but I just - I don't want to read them. It's like I've had it. If this is not the quickening, the one we had the other day, the five, the five-year-old little girl who had her eyes glued shut by daddy with superglue, that was nice. The mother who threw her baby out of the window in Chicago. The woman in Detroit that I just told you about, the mother in South Carolina.
 

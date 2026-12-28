@@ -2230,7 +2230,7 @@ I know that I know that I saw this article. And yet, have you ever heard anythin
 No. And it was going to be parked where?
 
 [02:11:03] Caller 12 (Roger):  
-It would be. It would be the structure would be filled with this gas, and so that it would be lighter than, basically, not lighter than air, but it would be easy to elevate up to a sub orbit.
+It would be. It would be the structure would be filled with this gas, and so that it would be lighter than, basically, not lighter than air, but it would be easy to elevate up to a suborbit.
 
 [02:11:28] Art Bell:  
 You know, tomorrow night's going to be really interesting. James McCanney is going to be here. He's a physicist and he's had decades in promoting, among other things, and we're going to talk of many things, his view of what comets are-not the dirty snowballs that NASA has been always saying they, you know, they thought they were, knew they were really - and now Project Stardust is done. We have obtained material from a comet tail. We have it back. We've analyzed it, and so it's going to be a hell of a night to have McCanney on the air, and that'll be tomorrow night. Tonight, Nick Pope in Great Britain, and Nick, welcome back.

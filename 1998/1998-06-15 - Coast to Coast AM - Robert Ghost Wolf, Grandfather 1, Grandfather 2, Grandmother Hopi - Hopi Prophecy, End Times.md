@@ -386,7 +386,7 @@ Actually, there are a few that he thinks are important things that will be comin
 So that you were just able to plant the corn up in Hopi land just a few days ago, like a week or so ago, because of the weather.
 
 [00:42:03] Grandfather 2:  
-Yes, people have just started to do those things, and it comes up, but the winds are drying them up, and then the weather has been erratic, like I said, and it's been very cold, and it's been you know actually they get frost bitten, like it's kind of like a frostbitten effect on it that it burns it up.
+Yes, people have just started to do those things, and it comes up, but the winds are drying them up, and then the weather has been erratic, like I said, and it's been very cold, and it's been you know actually they get frostbitten, like it's kind of like a frostbitten effect on it that it burns it up.
 
 [00:42:40] Art Bell:  
 Yes, yes. We are having the same thing here in Nevada, a kind of a frostbite. You are exactly right. We're having the same thing here with things that we have planted in the ground in Nevada, as though they were frostbitten, but I think affected by the winds as well.
@@ -1091,7 +1091,7 @@ All right, Robert, hold on. We're going to take a break here. Once again, for my
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:39:10] Art Bell:  
-Good morning. This was just filed with the Associated Press today. From India, there were no salt workers left today in the western port, which produces tons of tabletop staple. Hundreds of laborers were killed by a cyclone. Others fled to nearby villages, and thousands remain missing. A week after the storm. One worker said the numbers are mind-boggling. At least 10,000 and up to 14,000 people have disappeared without a trace. The number of people missing and feared dead, as estimated by Oxfam and other relief agencies, was much higher than the 300 that were originally reported. So there you have it. As many as 10 to 14,000 people have literally disappeared in India. We'll get back to Robert Ghost Wolf and your questions in a moment. Once again, back to Robert Ghost Wolf. Robert, welcome back.
+Good morning. This was just filed with the Associated Press today. From India, there were no salt workers left today in the western port, which produces tons of tabletop staple. Hundreds of laborers were killed by a cyclone. Others fled to nearby villages, and thousands remain missing. A week after the storm. One worker said the numbers are mind-boggling. At least 10,000 and up to 14,000 people have disappeared without a trace. The number of people missing and feared dead, as estimated by Oxfam and other relief agencies, was much higher than the 300 that were originally reported. So there you have it. As many as 10 to 14 thousand people have literally disappeared in India. We'll get back to Robert Ghost Wolf and your questions in a moment. Once again, back to Robert Ghost Wolf. Robert, welcome back.
 
 [02:40:27] Robert Ghost Wolf:  
 Here we go.

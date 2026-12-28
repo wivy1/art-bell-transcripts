@@ -31,7 +31,7 @@ John Lear, John Lear is an airline captain. John has flown 160 different types o
 
 Lear held 18 world speed records in the Learjet, including speed around the world, and holds the most FAA airmen certificates issued to a single individual, which include the airline transport rating, flight instructor, ground instructor, navigator, flight engineer, flight dispatcher, airframe and power plant mechanic, control tower operator, and parachute rigger.
 
-He's been a commercial pilot for 30 years, and has been flying for 35. He holds the Professional Air Traffic Controllers Award for outstanding airmanship, presented in 1968, he's flown missions worldwide for various government agencies. Flew in Southeast Asia between 1967 and 73, and has flown extensively in Europe, the Middle East, Afghanistan, the Far East, and Africa. As a non-sked pilot, he has over 16,000 hours of flight time, of which over 12,000 hours are in jets.
+He's been a commercial pilot for 30 years, and has been flying for 35. He holds the Professional Air Traffic Controllers Award for outstanding airmanship, presented in 1968, he's flown missions worldwide for various government agencies. Flew in Southeast Asia between 1967 and '73, and has flown extensively in Europe, the Middle East, Afghanistan, the Far East, and Africa. As a non-sked pilot, he has over 16,000 hours of flight time, of which over 12,000 hours are in jets.
 
 Lear's father, of course, was William P. Lear Sr., who not only helped develop the first car radio, the eight-track stereo, the automatic pilot for fighter aircraft, but who developed the Learjet, one of the first and most successful of all business jet aircraft. Lear studied industrial design at the Art Center College in Los Angeles, and was a state senate candidate in Nevada, 1980.
 
@@ -391,7 +391,7 @@ So then, unless it was close and bright, you probably wouldn't see it.
 [00:39:04] John Lear:  
 No, you really wouldn't. And the only time that I ever saw anything, and it's still interesting these days when I think about this incident, it never occurred to me.
 
-I was in a Learjet. It was in the afternoon. I was descending from over Palm Springs. I was on a flight from Wichita to Los Angeles. I was descending through about eighteen thousand. Oh, I see. How high would I have been?
+I was in a Learjet. It was in the afternoon. I was descending from over Palm Springs. I was on a flight from Wichita to Los Angeles. I was descending through about 18,000. Oh, I see. How high would I have been?
 
 [00:39:26] Art Bell:  
 John, John, John, John, John. I've never heard this story. So hold this story. We're now at the top of the hour. When we come back, we'll tell the story.

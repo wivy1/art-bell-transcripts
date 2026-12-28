@@ -524,7 +524,7 @@ Are you in contact with these people? Do you get a report on the research?
 I'm not. My friend Mark does it all the time. He travels around the world, does it, and there's a book out about it. Yes, I mean I don't get on a regular basis, but I just call him up and talk to him.
 
 [00:37:46] Art Bell:  
-Well, it might make sense if what you're saying is true, about a simple difference in frequency. Being the answer, then electronically there could eventually be a door opened. Is that a door we really want to open?
+Well, it might make sense if what you're saying is true, about a simple difference in frequency being the answer, then electronically there could eventually be a door opened. Is that a door we really want to open?
 
 [00:38:01] James Van Praagh:  
 I think so. I think we could afford to open that door because, look what we would have to learn. And by learning more about the spirit world, we learn more about the physical world, how to treat each other here, and that's really what the most important thing is. I mean that's really what it's all about, isn't it?

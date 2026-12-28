@@ -1966,7 +1966,7 @@ Right. Well, yeah. It depends on how consciously aware you are. You can be in a 
 And how many times, when you've had a collective experience like the one he described, does the other person come back and say, "Well, yeah, I had the same dream, or I was there."
 
 [01:55:18] Albert Taylor:  
-Yeah, just like I mentioned in the doctor, when I was at the foot of her bed, right? She thought she had a dream with me standing at the foot of her bed. It just depends on her level of awareness and consciousness. If she's at a conscious level, she will remember the out-of-body experience just as well as I am. And if she's at a super conscious level, she will remember that and everything that it meant.
+Yeah, just like I mentioned in the doctor, when I was at the foot of her bed, right? She thought she had a dream with me standing at the foot of her bed. It just depends on her level of awareness and consciousness. If she's at a conscious level, she will remember the out-of-body experience just as well as I am. And if she's at a superconscious level, she will remember that and everything that it meant.
 
 [01:55:40] Art Bell:  
 Now that you've got several years of this under your belt, Albert, you said you still at least once a week.

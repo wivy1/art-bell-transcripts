@@ -179,7 +179,7 @@ Yeah, that was a year ago. It's interesting to hear that voice from the past bec
 All right. Well, let's address one of those. When I was at Giza, Dr. Hawass took me to the base of one of the pyramids where he had several workers, and he said, "Art, I am going to show you how the Egyptians built the pyramids." Upon which he said, "Look at this one-ton or five-ton stone limestone. I can't remember what it was." And a worker got up on top of this rock, giant rock, and started pounding on it and pounding on it all the way around until, incredibly, it cracked right in half in front of my eyes. I've got it on video, and he said, "Art, that is how the pyramids were built."
 
 [00:35:16] Graham Hancock:  
-Yes, the only problem is that there's two and a half million blocks like that, and they're raised to a height of 450 feet above the ground with absolute spot-on modern scientific precision to north, south, east, and west. That would be a trick that nobody today could pull off. But of course, we agree. When I say we, I mean myself, John West, Robert Bauval, and others. We disagree fundamentally with Zahi Hawass and the Egyptologists over this issue. We think the pyramids are an enormous mystery, and we think that any rational and reasonable human being should see that immediately. But we're glad that the level of debate on this has now stopped being a series of vituperative personal attacks and has moved on to the level of serious discussion involving serious academics and ourselves in looking in depth at this issue and trying to present our case jointly in front of the public.
+Yes, the only problem is that there's 2.5 million blocks like that, and they're raised to a height of 450 feet above the ground with absolute spot-on modern scientific precision to north, south, east, and west. That would be a trick that nobody today could pull off. But of course, we agree. When I say we, I mean myself, John West, Robert Bauval, and others. We disagree fundamentally with Zahi Hawass and the Egyptologists over this issue. We think the pyramids are an enormous mystery, and we think that any rational and reasonable human being should see that immediately. But we're glad that the level of debate on this has now stopped being a series of vituperative personal attacks and has moved on to the level of serious discussion involving serious academics and ourselves in looking in depth at this issue and trying to present our case jointly in front of the public.
 
 [00:36:10] Art Bell:  
 Well, do you think if the age of these artifacts and now new ones, I believe, discovered south to the south,
@@ -233,7 +233,7 @@ Hear you again.
 I would very much now like to allow you to talk to some of the people out there that have a lot of questions. We've got an awful lot. Boy, how many books have you sold, Graham?
 
 [00:43:41] Graham Hancock:  
-Well, Fingerprints of the Gods actually has actually sold four and a half million copies.
+Well, Fingerprints of the Gods actually has actually sold 4.5 million copies.
 
 [00:43:47] Art Bell:  
 Wow! Around the world. That's absolutely astounding.
@@ -371,7 +371,7 @@ Well, we don't really know how long this has been going on. It's written that si
 Right. My drafting eleven teacher told me that the pyramids, from where he stood and understood, could only have been built from the top down.
 
 [00:54:32] Graham Hancock:  
-Well, yeah, I find that difficult to see how that could be. I must say, the issue of putting the cladding on is another matter. I think there's no doubt that the pyramid was built from the base up, as far as the core structure of the pyramid goes, which is the structure that we see today, the two and a half million gigantic blocks that make up the body of the pyramid. But the issue of the cladding, the covering of the pyramid, which fell off in antiquity, is another matter, and much does suggest that that must have been laid in place from the top down.
+Well, yeah, I find that difficult to see how that could be. I must say, the issue of putting the cladding on is another matter. I think there's no doubt that the pyramid was built from the base up, as far as the core structure of the pyramid goes, which is the structure that we see today, the 2.5 million gigantic blocks that make up the body of the pyramid. But the issue of the cladding, the covering of the pyramid, which fell off in antiquity, is another matter, and much does suggest that that must have been laid in place from the top down.
 
 [00:55:10] Art Bell:  
 Now, while I realize, Graham, that you have a sort of a new communication with Zahi Hawass, I've got to ask about this. When I was in Egypt, I asked Zahi about the allegation that he will invite various institutions and groups to Egypt to do ground penetrating radar work and all other sorts of work, and then just when they find something, that's the moment that somehow or another they manage to get kicked off the plateau. And a lot of people feel the work then goes on in secret. Now, of course, he said that's asinine and ridiculous. What do you say?

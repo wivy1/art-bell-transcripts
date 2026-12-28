@@ -2219,7 +2219,7 @@ Well, can I make one more quick comment?
 Very quickly,
 
 [02:27:34] Caller 32 (Marcus):  
-You made a there was a guy that you had on your show last night talking about he's basically sick about African Americans saying they want you know. compensation for slavery and a blah, blah, blah, and he said something about he was Irish or whatever, and he was brought over, you know how his people were oppressed too. But you cannot compare indentured servitude to slavery. You just can't do it because in indentured servitude, at least you had the option of saying, "I will come," you know, you pay my passage to America, I'll work for you for five or six years or whatever. And so that there's just no comparison to be made, and I think that that's a joke.
+You made a there was a guy that you had on your show last night talking about he's basically sick about African Americans saying they want, you know, compensation for slavery and a blah, blah, blah, and he said something about he was Irish or whatever, and he was brought over, you know how his people were oppressed too. But you cannot compare indentured servitude to slavery. You just can't do it because in indentured servitude, at least you had the option of saying, "I will come," you know, you pay my passage to America, I'll work for you for five or six years or whatever. And so that there's just no comparison to be made, and I think that that's a joke.
 
 [02:28:14] Art Bell:  
 And that's a good point.

@@ -2120,7 +2120,7 @@ Oh, is it? Oh yeah. All right, number six.
 Can I explain it to you, sir? So you'll know what you need to do.
 
 [01:28:05] Unknown Speaker 11 (recording):  
-I know what I do. You're ripping me off, and I didn't deserve it because I didn't do nothing wrong. Your police set that pipeline driving right back forth to get someone in the forty miles of whatever frig it is. I never saw the sign. I saw it fifty five, and I was doing fifty seven. That's all I know. Now just give me the damn thing, and I'll look at the date. If I'm working, I'll pay the fine because I can't afford to take a day off. And if I'm not working, I plead not guilty because I know too well I'm not guilty. Just give me the damn thing. Let me get out of here.
+I know what I do. You're ripping me off, and I didn't deserve it because I didn't do nothing wrong. Your police set that pipeline driving right back forth to get someone in the forty miles of whatever frig it is. I never saw the sign. I saw it 55, and I was doing 57. That's all I know. Now just give me the damn thing, and I'll look at the date. If I'm working, I'll pay the fine because I can't afford to take a day off. And if I'm not working, I plead not guilty because I know too well I'm not guilty. Just give me the damn thing. Let me get out of here.
 
 [01:28:31] Unknown Speaker 10 (recording):  
 Well, I need you to do a sign of the X so I can explain this to you.
@@ -3665,7 +3665,7 @@ Don't give grandma the wrong copy.
 You've got to specify which one you want.
 
 [02:16:41] Leland Gregory:  
-Yeah. Well, I mean, when you go to the website at realwacky dot com, there's two different, completely different audio CDs. One is censored, and one is uncensored.
+Yeah. Well, I mean, when you go to the website at `realwacky.com`, there's two different, completely different audio CDs. One is censored, and one is uncensored.
 
 [02:16:49] Art Bell:  
 Okay. All right. While we're here, we've got to do the one, the gagged guy.
@@ -4141,7 +4141,7 @@ Yeah.
 So lots of stupidity occurs there.
 
 [02:30:46] Leland Gregory:  
-Hopefully, if someone's got anything for me, I would be glad to take it. Just go to realwacky dot com and go scroll down to the bottom of the page where it says press information. Click for click on Leland.
+Hopefully, if someone's got anything for me, I would be glad to take it. Just go to `realwacky.com` and go scroll down to the bottom of the page where it says press information. Click for click on Leland.
 
 [02:30:56] Art Bell:  
 What would happen? What makes you decide suddenly, for example, to oh, the workplace would be good. I mean, what brings that on?
@@ -4332,7 +4332,7 @@ I it was like in two thousand,
 Two thousand,
 
 [02:36:05] Leland Gregory:  
-And it's just done great. It's I think we sold about fifteen or twenty thousand units, and just a lot of people are getting a lot of enjoyment. I get a lot of dispatchers call back saying they'll put it on at a party, you know, because it's censored, so it's safe and just gets a lot of fun response.
+And it's just done great. It's I think we sold about 15 or 20 thousand units, and just a lot of people are getting a lot of enjoyment. I get a lot of dispatchers call back saying they'll put it on at a party, you know, because it's censored, so it's safe and just gets a lot of fun response.
 
 [02:36:22] Art Bell:  
 I'm sure to be great at a party. How could anybody listen to that whole? I've been sitting here thinking about Katie Couric and trying to figure out how anybody could not laugh during that thing. Now,

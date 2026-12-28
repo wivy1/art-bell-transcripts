@@ -1087,7 +1087,7 @@ Meteorology, meteorological satellites, seeding of hurricanes, urban development
 But as part of it,
 
 [01:50:20] Richard C. Hoagland (recording):  
-As part of it, there's a section on NASA and the subject of extraterrestrial life, and it did two things that were stunning. It predicted that NASA in the next 20 years, which remember from 59, 69, that's 79, 1979, would find evidence of ruins elsewhere in the solar system, either on the Moon, Mars, or Venus. It didn't say may. It said would, and then it said that the implications of this were that serious consideration should be given to the role of the discovering scientists in making this information known, I believe that Stanley Kubrick and Arthur Clarke's film 2001 was written as a response to Brookings.
+As part of it, there's a section on NASA and the subject of extraterrestrial life, and it did two things that were stunning. It predicted that NASA in the next 20 years, which remember from '59, '69, that's '79, 1979, would find evidence of ruins elsewhere in the solar system, either on the Moon, Mars, or Venus. It didn't say may. It said would, and then it said that the implications of this were that serious consideration should be given to the role of the discovering scientists in making this information known, I believe that Stanley Kubrick and Arthur Clarke's film 2001 was written as a response to Brookings.
 
 [01:51:13] Art Bell (recording):  
 Well, I'm not sure if you covered this well enough. Exactly, I mean it predicted that it would have extremely serious impact on.
@@ -1354,7 +1354,7 @@ We were lynching human beings.
 Oh yes,
 
 [02:06:09] Richard C. Hoagland (recording):  
-People were running around in sheets. We just defeated a guy over on the other side of the world that slaughtered six million of a particular race.
+People were running around in sheets. We just defeated a guy over on the other side of the world that slaughtered 6 million of a particular race.
 
 [02:06:17] Art Bell (recording):  
 That's right.

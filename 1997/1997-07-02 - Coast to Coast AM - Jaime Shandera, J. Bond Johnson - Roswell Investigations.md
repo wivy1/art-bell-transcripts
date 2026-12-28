@@ -908,7 +908,7 @@ All right, we'll pick it up on that point after the bottom of the hour, and that
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:07] Art Bell:  
-Tell me, do you think truth matters? Does it matter to you? Does it matter less and less or more and more after 50 years? Jaime Shandera is my guest. He's a investigative journalist. Has been so for about 30 years, working very hard on Roswell. Also with me, Dr. J. Bond Johnson, who was the photographer then for the Fort Worth Star Telegram and took pictures of the materials that had been flown from Roswell to Fort Worth, and then I guess ultimately on to Wright Pat. I will get back to them in a moment. Back to my guest now, and Jaime, are you there?
+Tell me, do you think truth matters? Does it matter to you? Does it matter less and less or more and more after 50 years? Jaime Shandera is my guest. He's a investigative journalist. Has been so for about 30 years, working very hard on Roswell. Also with me, Dr. J. Bond Johnson, who was the photographer then for the Fort Worth Star Telegram and took pictures of the materials that had been flown from Roswell to Fort Worth, and then I guess ultimately on to Wright-Patt. I will get back to them in a moment. Back to my guest now, and Jaime, are you there?
 
 [01:45:03] Jaime Shandera:  
 Yes, I am.
@@ -1382,7 +1382,7 @@ All right.
 So, if those bodies then are being discovered by this second team, and it's being detailed that you know the first stuff that there was no, you know, no power supply, no nothing being discovered, but then the main part of the craft and bodies are being discovered, two and a half or so miles away, where Venture wouldn't have seen it because the terrain out there you can't see two and a half miles, you know, in flat land. So he wouldn't have seen the craft. He wouldn't see any of those things, nor had any reason to go in that direction to look for it. So what happens all of a sudden is when you take the signposts in the case. Now signposts are extremely important if you can find them because it gives you something to anchor where you're going from. So you had to get to that signpost and you can back up from it. Now logic tells you that if it's 6 o'clock in Fort Worth time, the lid, the shroud of secrecy descended for all time on the subject of UFOs, bodies, craft, and everything else. It had to be a momentous moment because I've been able to track it to the Washington Post, the New York Times, and all the rest of them. They say that even at a certain hour, a press blackout descended on Roswell. Well, now all of the attention had already been diverted away from Roswell, but why would they have to put a press blackout on it at that point? Because that's where all the activity seemed to be emanating from.
 
 [02:17:27] Art Bell:  
-Now, all right. What proof do we have of that activity? In other words, we should assume, I would assume, that after the good doctor took his photographs and the rest of the materials got on an airplane by courier and went to Wright Pat, is that correct?
+Now, all right. What proof do we have of that activity? In other words, we should assume, I would assume, that after the good doctor took his photographs and the rest of the materials got on an airplane by courier and went to Wright-Patt, is that correct?
 
 [02:17:45] Jaime Shandera:  
 Right. It was called Wright Field at the time.
@@ -1934,7 +1934,7 @@ Yes, and the fully intact, just left for us to claim, and apparently what our br
 All right, it's a hell of a statement to make, Jaime. What? How do you back that up? How do you know?
 
 [03:04:49] Jaime Shandera:  
-Well, we've got testimony from specific individuals, and apparently, if you're familiar with the Cash-Landrum case out of Texas around 1980 81, where the three generations of one family were on their way back from some road outside of Dallas somewhere.
+Well, we've got testimony from specific individuals, and apparently, if you're familiar with the Cash-Landrum case out of Texas around 1980, '81, where the three generations of one family were on their way back from some road outside of Dallas somewhere.
 
 [03:05:06] Art Bell:  
 Yes.

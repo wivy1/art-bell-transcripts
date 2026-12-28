@@ -1163,7 +1163,7 @@ Well, no,
 They said the point is. Detail. Of course, we want the message out, dear man in Kentucky. Of course, we want the people to read our message. Why the hell would you have a magazine or a radio program for that matter? But we're certainly not on easy street. And frankly, I'd rather have zero salary and have cold fusion and new energy work than to have a large salary and have it not work, so that's what I say to that gentleman. I'd rather depend on greed. I do depend on greed. Problem with cold fusion?
 
 [02:00:09] Art Bell:  
-No, he's complaining about you're not giving any. You did a big build up, and then you didn't give us any.
+No, he's complaining about you're not giving any. You did a big buildup, and then you didn't give us any.
 
 [02:00:13] Eugene Mallove:  
 Oh, sure, he wants the machine. This is the real thing. This is just like Park of the American Physical Society. The same echo. Show us the car that works, okay?

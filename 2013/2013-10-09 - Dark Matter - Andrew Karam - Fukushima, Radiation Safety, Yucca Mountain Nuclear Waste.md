@@ -23,7 +23,7 @@ Oh, I have thought of a fix for some of our phone troubles. My board op back in 
 
 Well, looking very briefly at the news, Congress now has a 5% approval rating. I believe that's an all time low. 5%, government still closed. 5% approval rating, and CNN actually said earlier they suggested it possibly may be lower than the approval ra- rating in America. Al-Qaeda.
 
-Let's see, a charity. This is sad. Is now having to pay military death benefits, and they will continue to do so until government resumes, which hopefully will be shortly. We're cutting aid to Egypt. Well, we can use the money, right? We can apply it toward whatever is going on right now.
+Let's see, a charity - this is sad - is now having to pay military death benefits, and they will continue to do so until government resumes, which hopefully will be shortly. We're cutting aid to Egypt. Well, we can use the money, right? We can apply it toward whatever is going on right now.
 
 NASA's Jupiter-bound spacecraft was making going around the Earth, slingshotting around the Earth. Actually, headed toward Jupiter, and you know you gain speed by slingshotting around a planet. In this case Earth, but as she came around the bend, she went into safe mode, and that's what you do when there's a problem on board. So they're trying to figure that out right now. Hopefully it's going to be all right. You don't want to hear about a spacecraft that costs, well, big bucks.
 
@@ -817,9 +817,9 @@ I just can't give you a good answer on that.
 Well, let's talk about the EPA's number. I mean, they say 1 million years. It's got to be kept safe for 1 million years. Why does it have to be kept safe for 1 million years, or even 100,000?
 
 [01:20:29] Andrew Karam:  
-That's a really good question, and I, in all honesty, I think that that comes out to be well. Well, first of all, the hundred thousand years. That number was chosen because it was felt that after 100,000 years, the radioactivity in the nuclear waste will have decayed to the point where really it will not pose a risk. Because yeah, like I mentioned before, ten half lives, you're down to about 0.1% of radioactivity that you started with. Well, for a low level or a low amount of radioactivity, ten half lives will do the trick, but for a lot of radioactivity, you might want to go a lot more than that. And so people went through; they did the calculations as far as how much radioactivity is in the radioactive waste, and they said, okay, after a hundred thousand years, this should be at the point where it really does not pose a significant risk to people.
+That's a really good question, and I, in all honesty, I think that that comes out to be well. Well, first of all, the 100,000 years. That number was chosen because it was felt that after 100,000 years, the radioactivity in the nuclear waste will have decayed to the point where really it will not pose a risk. Because yeah, like I mentioned before, ten half lives, you're down to about 0.1% of radioactivity that you started with. Well, for a low level or a low amount of radioactivity, ten half lives will do the trick, but for a lot of radioactivity, you might want to go a lot more than that. And so people went through; they did the calculations as far as how much radioactivity is in the radioactive waste, and they said, okay, after a hundred thousand years, this should be at the point where it really does not pose a significant risk to people.
 
-And again, I'm using kind of a weasel word. I'm saying significant. What's significant to me might not be significant to somebody else, and vice versa. But they calculated some numerical risk estimate, and they say, okay, when it gets down to this point where it poses this level of risk, you know, whether it's one in a million or one in ten million or whatever, at that point, then it should be all right. So that's where the hundred thousand years came from.
+And again, I'm using kind of a weasel word. I'm saying significant. What's significant to me might not be significant to somebody else, and vice versa. But they calculated some numerical risk estimate, and they say, okay, when it gets down to this point where it poses this level of risk, you know, whether it's one in a million or one in ten million or whatever, at that point, then it should be all right. So that's where the 100,000 years came from.
 
 Where the million years came from, a lot of that I think was more politics than it was science. People were saying, "Okay, and so we're going to take the number that you chose. We're going to give ourselves a safety factor of ten because if it's going to be safe at a hundred thousand years, then it will be ultra safe at a million years. So that's maybe that's what we ought to do."
 
@@ -1635,7 +1635,7 @@ Yeah, we're again talking in the tens of billions of dollars. So if they decide,
 I see.
 
 [02:15:38] Andrew Karam:  
-You know, the easy way to do it would be, well, actually, the cheapest way to do it would be just to put a big fence up around an area and say, okay, nobody goes in here for three hundred years. If they decide that's not acceptable, the next easiest way to do it would be the equivalent of sweeping it under the rug, truck in a lot of dirt and pour the dirt on top of it and just cover it up. But that's probably not an acceptable way to do it because the contamination is still there.
+You know, the easy way to do it would be, well, actually, the cheapest way to do it would be just to put a big fence up around an area and say, okay, nobody goes in here for 300 years. If they decide that's not acceptable, the next easiest way to do it would be the equivalent of sweeping it under the rug, truck in a lot of dirt and pour the dirt on top of it and just cover it up. But that's probably not an acceptable way to do it because the contamination is still there.
 
 The most thorough way to do it would be to say, okay, we're just going to scrub down everything that's above what was here before the accident, and we're just going to haul that away and find some place to bury it, and then we're going to replace the topsoil because, of course, if you take it down below the living part of the soil, then you're just left with minerals and that won't grow very much. So, but that would be the most thorough, but also the most expensive.
 
@@ -1686,7 +1686,7 @@ I used to live in northern Japan. I was stationed at Misawa Air Base in northern
 
 And then my question was about future technologies. I was kind of curious what you thought about, like using some form of molten sodium or something, using almost like a dynamo effect instead of nuclear energy, using a dynamo.
 
-And my last comment, sorry, I'm kind of trying to get all this out there real quick. Is the 51s wouldn't let me get away without saying I am SteelBot. So thank you for Spooky Matter.
+And my last comment, sorry, I'm kind of trying to get all this out there real quick, is the 51s wouldn't let me get away without saying I am SteelBot. So thank you for Spooky Matter.
 
 [02:19:07] Art Bell:  
 You're very welcome. That's a internet nickname. All right. So the fear factor, Andy. That's worth a conversation for sure. The fear factor.

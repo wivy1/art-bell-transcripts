@@ -2002,7 +2002,7 @@ They're the ones that have been documenting it for you. All right, I see.
 Yeah.
 
 [01:33:16] Caller 7 (Frode):  
-John, I wondered if I could ask you something. In my correspondence with you, I discussed the Kolsky Frost effect. I believe it was 1965 or 56. I don't remember. Polish researcher Kolsky Frost. They did this microwave HF field levitation of a crystal device.
+John, I wondered if I could ask you something. In my correspondence with you, I discussed the Kolsky Frost effect. I believe it was 1965 or '56. I don't remember. Polish researcher Kolsky Frost. They did this microwave HF field levitation of a crystal device.
 
 [01:33:42] John Hutchison:  
 Okay, I'm familiar with that.

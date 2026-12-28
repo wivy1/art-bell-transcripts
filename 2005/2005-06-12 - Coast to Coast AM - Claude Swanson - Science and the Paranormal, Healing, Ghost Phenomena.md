@@ -1528,7 +1528,7 @@ I'm just very pessimistic, you know, and thinking like you do, you know. Well, e
 No, it was dramatic.
 
 [01:41:56] Claude Swanson:  
-It was dramatic, but I think the best cases and there's been a lot of them done. I talk about some of them in the book. Are the remote healing where there are either you know non-human subjects who don't know what to expect, or in the good randomized studies where they're humans but they don't know what's being done to them. So again, the placebo is kind of you know canceled out there.
+It was dramatic, but I think the best cases - and there's been a lot of them done. I talk about some of them in the book - are the remote healing where there are either you know non-human subjects who don't know what to expect, or in the good randomized studies where they're humans but they don't know what's being done to them. So again, the placebo is kind of you know canceled out there.
 
 [01:42:18] Art Bell:  
 Well, I'll tell you. Until I understood the possible, or even now I think probable, power of consciousness, Doctor, I really thought this healing stuff was a bunch of bunk. Honestly, but you know it explains it. I mean, if there can be this effect that we're talking about, it's not placebo. It's real, and we're getting enough proof now that it's real from the hardcore scientific community -

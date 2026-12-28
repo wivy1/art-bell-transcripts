@@ -419,7 +419,7 @@ Huh.
 It kills everything.
 
 [00:44:30] Art Bell:  
-You know, putting hydrogen peroxide on a cut. Well, that's something we used to do a long time ago, and it would bubble up and kill all the bacteria. That's right. But there's some interaction when it passes through the ultraviolet light. There's a very bright ultraviolet light in there, and then it has some action on the water molecule itself. It's all Greek to me, Mike. I'm not a chemist, but it's a cleansing process, and I guess that's kind of what we're talking about. What might be occurring above our heads, or what they might be trying to do, but you sound suspicious of the viability of doing it the way they're doing it with apparently what they're doing it with. And so again, I want to appeal to the audience. What we really need, I think, is a jet. We need somebody to volunteer a Lear jet to go up and get actual samples of this stuff, whatever it is, clean samples. Bring it down and analyze it. I'm not sure what we do after that, but at least it's a step in the right direction. It would make a big difference, wouldn't it, Mike?
+You know, putting hydrogen peroxide on a cut. Well, that's something we used to do a long time ago, and it would bubble up and kill all the bacteria. That's right. But there's some interaction when it passes through the ultraviolet light. There's a very bright ultraviolet light in there, and then it has some action on the water molecule itself. It's all Greek to me, Mike. I'm not a chemist, but it's a cleansing process, and I guess that's kind of what we're talking about. What might be occurring above our heads, or what they might be trying to do, but you sound suspicious of the viability of doing it the way they're doing it with apparently what they're doing it with. And so again, I want to appeal to the audience. What we really need, I think, is a jet. We need somebody to volunteer a Learjet to go up and get actual samples of this stuff, whatever it is, clean samples. Bring it down and analyze it. I'm not sure what we do after that, but at least it's a step in the right direction. It would make a big difference, wouldn't it, Mike?
 
 [00:45:44] Mike Castle:  
 Absolutely, and we can make a an intelligent determination once we found out exactly all the components of what's there. Maybe the things that we had been thrown up on the wall and postulated, deceiving about this. Maybe that's just a piece of it. But I think that if we could do that, and, Art, if I can say, I'll comment. I've listened to you for a couple of years now, and I think, and my hat's off to you, your guest last night, Wayne Green. I really loved that. That was really cool.
@@ -467,7 +467,7 @@ Yeah, let's see if I've got it right. E-K-I-M-C-A-S-T-L-E at yahoo dot com.
 Correct.
 
 [00:48:50] Art Bell:  
-All right. So we are really, really, really asking anybody with a Lear jet.
+All right. So we are really, really, really asking anybody with a Learjet.
 
 [00:48:56] Mike Castle:  
 Art, we'd even, in fact, we'd even consider a Citation.

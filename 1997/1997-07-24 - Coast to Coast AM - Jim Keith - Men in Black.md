@@ -149,7 +149,7 @@ All right, here's a mystery for you, Jim. You've seen, I'm sure, coverage of the
 Oh yes, sure.
 
 [00:19:28] Art Bell:  
-I had a newspaper person down in Arizona sent me a story of his, indicating that some flight or squadron of planes had been flying over Phoenix that night, and this explains everything. The problem is that nobody, the military, the flight controllers at the Phoenix tower, saw anything on radar, and so it's pretty good example. I mean, here you've got an area of two and a half million people and a gigantic sighting above that city that lasted not for a split second, for 106 minutes. Now, what does that tell us? Are they trying to? What are they trying to do? Are they trying to provoke us?
+I had a newspaper person down in Arizona sent me a story of his, indicating that some flight or squadron of planes had been flying over Phoenix that night, and this explains everything. The problem is that nobody, the military, the flight controllers at the Phoenix tower, saw anything on radar, and so it's pretty good example. I mean, here you've got an area of 2.5 million people and a gigantic sighting above that city that lasted not for a split second, for 106 minutes. Now, what does that tell us? Are they trying to? What are they trying to do? Are they trying to provoke us?
 
 [00:20:19] Jim Keith:  
 You know, I don't claim to be an expert on that Arizona triangle, but here's what I do know: is as you well know, Art, there have been literally thousands of sightings of this triangular craft worldwide. Yes. Going back to about 1990, there were about 2,000 sightings in Belgium. Now, in fact, one of the places where this triangular craft is most often seen is around secret testing bases in California, particularly down by Lancaster.

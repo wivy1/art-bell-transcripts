@@ -326,7 +326,7 @@ Woven. Yes, what you're seeing there is something that is really unique, and tha
 All right, go right ahead.
 
 [01:10:02] Gilbert Lavoie:  
-What we're what's happening there is that's actually at 64 times magnification, right over the nose. That particular, we're right, we're really deep into the cloth, right over an image area, and I think probably one of the most fascinating things before we get there is really just to talk about. And those images are sort of not in the order that probably would best be to approach this. But probably on my website, if people can get to it, shroudofjesus dot com. Or actually, you have the two pictures there, a little further down, and that's the positive and negative picture of the man of the shroud. As I say, the face of the man of the shroud. Do you see those?
+What we're what's happening there is that's actually at 64 times magnification, right over the nose. That particular, we're right, we're really deep into the cloth, right over an image area, and I think probably one of the most fascinating things before we get there is really just to talk about. And those images are sort of not in the order that probably would best be to approach this. But probably on my website, if people can get to it, `shroudofjesus.com`. Or actually, you have the two pictures there, a little further down, and that's the positive and negative picture of the man of the shroud. As I say, the face of the man of the shroud. Do you see those?
 
 [01:10:48] Art Bell:  
 All right, now I'm on your website right now, so I made it. Others can make it. Where should I go? I'm on the front page.

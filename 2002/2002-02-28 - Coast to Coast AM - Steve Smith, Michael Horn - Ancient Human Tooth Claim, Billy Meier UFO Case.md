@@ -668,7 +668,7 @@ Yeah, I hear you. All right, now before we get to that, on my site right now, pe
 Well, you know, And Yet They Fly, my book website. We already took some of the nice clear photos out of the book and a couple of the pages and put it in the gallery there. They will be able to jump around from there. They can go to the Billy Meier dot com website. There's an abundance. Even Jim Dilettoso's web. Pardon me, James Deardorff's website there has links to photos. So there's plenty of that. You know, Meier's taken hundreds of these things.
 
 [01:07:55] Art Bell:  
-Okay, now wait a minute. I'm on and yet they fly dot com. Right. Oh, where is oh photo gallery? Okay, what a dummy. Right below this, I see it. Photo gallery and oh yes, oh yes. Click on an image to enlarge. These are spectacular photographs, folks. And I of course it's bogging down because everybody in the world is going up there right now.
+Okay, now wait a minute. I'm on `andyettheyfly.com`. Right. Oh, where is oh photo gallery? Okay, what a dummy. Right below this, I see it. Photo gallery and oh yes, oh yes. Click on an image to enlarge. These are spectacular photographs, folks. And I of course it's bogging down because everybody in the world is going up there right now.
 
 [01:08:16] Michael Horn:  
 Well, there's over 70 in the book. These you can tell from the book you have in your hands. They're nice color plates. It's not a cheap production. They've got over 70 color photos in there, and not only do they have color photos of the ships, which are outstanding, some of the landing tracks, the beam weapon that they loaned him.

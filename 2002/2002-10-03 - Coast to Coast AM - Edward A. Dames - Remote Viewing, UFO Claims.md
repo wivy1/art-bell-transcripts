@@ -1963,7 +1963,7 @@ Turn the oceans into cesspool. If the Earth is conscious, you know there may be 
 It will react.
 
 [02:25:22] Edward A. Dames:  
-It is reacting. Is what I'm saying. I'm submitting to you that this is a reaction of the Earth to what's going on.
+It is reacting, is what I'm saying. I'm submitting to you that this is a reaction of the Earth to what's going on.
 
 [02:25:34] Art Bell:  
 That's pretty frightening stuff. The one thing remote viewing always has a very hard time with is setting timelines. But obviously, for this something this catastrophic, people want to know when they're going to begin to see it. Do you have any idea?

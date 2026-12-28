@@ -404,7 +404,7 @@ This is Nobel laureate world-class, dynamite, into orbit, globalistic kind of st
 Okay. I have no explanation.
 
 [01:04:43] Richard C. Hoagland:  
-The neat thing here is tonight you and I can create a revolution. Just between the two of us, and a few million of our closest friends. Because out there tonight, all across America, are, hopefully, eager curious people, some of whom are in government labs, some of whom are in private labs, some of whom who know people in labs, some who have brothers and sisters and fathers and mothers who work in labs, and all of whom have kids who are in school, and if tomorrow, beginning tonight and through tomorrow, I don't get a series of faxes and posts on the Website, and you too, of people desperately, eagerly pounding on our door saying, "How do we do this? How do we do this?" then I'm going to go into storm windows. Because this is warp drive. This is Star Trek kind of stuff. This is liberation of the human family from the tyranny and bondage of gravity to planet earth, and if nobody sits up and takes notice and salutes, then you and I are in the wrong business.
+The neat thing here is tonight you and I can create a revolution. Just between the two of us, and a few million of our closest friends. Because out there tonight, all across America, are, hopefully, eager curious people, some of whom are in government labs, some of whom are in private labs, some of whom who know people in labs, some who have brothers and sisters and fathers and mothers who work in labs, and all of whom have kids who are in school, and if tomorrow, beginning tonight and through tomorrow, I don't get a series of faxes and posts on the Website, and you too, of people desperately, eagerly pounding on our door saying, "How do we do this? How do we do this?" then I'm going to go into storm windows. Because this is warp drive. This is Star Trek kind of stuff. This is liberation of the human family from the tyranny and bondage of gravity to planet Earth, and if nobody sits up and takes notice and salutes, then you and I are in the wrong business.
 
 [01:05:56] Art Bell:  
 It's also energy independence.
@@ -1040,7 +1040,7 @@ I was very interested in Richard's comments on conductivity and the use of the t
 West of the Rockies.
 
 [02:19:20] Caller 2:  
-I would like to know the implication of E=MC2. What would be the implications on mass in the E=MC2, the energy change?
+I would like to know the implication of E = mc². What would be the implications on mass in the E = mc², the energy change?
 
 [02:19:29] Richard C. Hoagland:  
 Well since there is no such thing in the hyperdimensional model as constants, they are a function of external parameters, like angular momentum. It means that at any one moment that you are measuring these so-called constants, in the next moment they will have changed measurably.

@@ -38,7 +38,7 @@ External tank.
 External tank, thank you. Use on the shuttle, basically, and take it into space instead of letting it crash back to Earth, and put them together, and literally create a tourist haven in space that would carry at any given time 300 tourists, and that the shuttles could be built at just a fraction of the current cost to take them back and forth, and to help construct more of these Disneylands in space, and I spent hours talking to him about the concept. And so, because of your background, first thing I want to ask you about is: Is it really possible?
 
 [00:07:45] David Adair:  
-Oh, absolutely. It's an idea that's over 20 years old. First, I came out with Martin Marietta, the contractor that is building the external tanks, and they showed that on a technological level, it's extremely doable. That thing, that tank, is a good name for it. It's built like an army tank. It is so strong. It holds a half a million gallons of liquid hydrogen, liquid oxygen, and you can imagine at six pounds per gallon how much weight that thing can hold. So therefore, it's extremely strong structure.
+Oh, absolutely. It's an idea that's over 20 years old. First, I came out with Martin Marietta, the contractor that is building the external tanks, and they showed that on a technological level, it's extremely doable. That thing, that tank, is a good name for it. It's built like an army tank. It is so strong. It holds 500,000 gallons of liquid hydrogen, liquid oxygen, and you can imagine at six pounds per gallon how much weight that thing can hold. So therefore, it's extremely strong structure.
 
 [00:08:24] Art Bell:  
 Right.
@@ -596,7 +596,7 @@ See, when the thing exploded, the external tank when it ruptured with the SRB go
 Wow!
 
 [00:40:34] David Adair:  
-So, the long-range Air Force cameras took this picture. So anyhow, the thing went tumbling away from there, and so it's on free fall. Now it's gone free fall quite a while, good eight twelve minutes. They were quite a ways up, and in free fall, what are astronauts used to working in? Weightless environment. Correct. They're in free fall. They're in a weightless environment. These are trained professionals, except for the schoolteacher. Everybody was a veteran astronaut there with hours in space, and what we found was OBAs were not torn off the wall. Those are oxygen breathing apparatuses. The OBAs were removed from their racks, and they had put their OBAs on so they could breathe, 'cause they have lost internal oxygen pressurization. And the next thing that we found is that the medical kits were not torn from the back of the seats; they had been removed. They were fixing each other up, 'cause the shrapnel coming through there must have been like being in a closet with a chainsaw. So these people are wounded and injured, but they're professionals, and that and even if you have a leg or arm blown off in a weightless environment, you can move around a lot easier.
+So, the long-range Air Force cameras took this picture. So anyhow, the thing went tumbling away from there, and so it's on free fall. Now it's gone free fall quite a while, good eight, twelve minutes. They were quite a ways up, and in free fall, what are astronauts used to working in? Weightless environment. Correct. They're in free fall. They're in a weightless environment. These are trained professionals, except for the schoolteacher. Everybody was a veteran astronaut there with hours in space, and what we found was OBAs were not torn off the wall. Those are oxygen breathing apparatuses. The OBAs were removed from their racks, and they had put their OBAs on so they could breathe, 'cause they have lost internal oxygen pressurization. And the next thing that we found is that the medical kits were not torn from the back of the seats; they had been removed. They were fixing each other up, 'cause the shrapnel coming through there must have been like being in a closet with a chainsaw. So these people are wounded and injured, but they're professionals, and that and even if you have a leg or arm blown off in a weightless environment, you can move around a lot easier.
 
 [00:41:48] Art Bell:  
 Yep.
@@ -704,7 +704,7 @@ It's numbers, aren't? Seven people versus maybe 400,000 over in Orlando.
 What would happen? What would happen if the shuttle, let's say, the destruct thing didn't work and the shuttle came down on Orlando?
 
 [00:52:04] David Adair:  
-Well, you're looking at let's see, for no shorter distance than a B from the Cape to Orlando, it still would be carrying a half a million gallons of liquid hydrogen, liquid oxygen. Each solid rocket booster has three and a half million pounds of solid propellant. The equivalent weight of three and a half statute of liberties in each one. So let's see, no, it's a total eleven. So okay, it's five and a half million pounds. So you have eleven million pounds of solid rocket fuel, a half a million gallons liquid oxygen, liquid hydrogen. You have the potential explosive warhead of almost a five megaton warhead.
+Well, you're looking at let's see, for no shorter distance than a B from the Cape to Orlando, it still would be carrying 500,000 gallons of liquid hydrogen, liquid oxygen. Each solid rocket booster has 3.5 million pounds of solid propellant. The equivalent weight of three and a half statute of liberties in each one. So let's see, no, it's a total eleven. So okay, it's 5.5 million pounds. So you have 11 million pounds of solid rocket fuel, 500,000 gallons liquid oxygen, liquid hydrogen. You have the potential explosive warhead of almost a five megaton warhead.
 
 [00:52:44] Art Bell:  
 Wow.
@@ -1214,7 +1214,7 @@ Yeah, it was a little bit different. And but you know, it's not like I invented 
 That's correct.
 
 [01:19:24] David Adair:  
-Wernher von Braun was an extremely good salesman in that area, and that's what we bought into. We've been there ever since. But there are 57 other engines, and I just picked one of the other 57 not to build. That's it. It's just that simple, you know, no big deal. And so I just decided I thought that the one that I could do was the electromagnetic fusion. Now the problem is is containing the field, and that's where I did run into problems. I ran into mathematical problems because you have to build a mathematical algorithm models to perpetuate these fields, and it got difficult because see, this is 1968, 67, 69, and there are no laptop computers, no CD-ROMs, no hard drives, no faxes, no modems, no cellular phones, no pagers, no beepers, none of this stuff. All I got to work with is pencil, paper, and chalkboards and a thing called a slide rule. Remember that?
+Wernher von Braun was an extremely good salesman in that area, and that's what we bought into. We've been there ever since. But there are 57 other engines, and I just picked one of the other 57 not to build. That's it. It's just that simple, you know, no big deal. And so I just decided I thought that the one that I could do was the electromagnetic fusion. Now the problem is is containing the field, and that's where I did run into problems. I ran into mathematical problems because you have to build a mathematical algorithm models to perpetuate these fields, and it got difficult because see, this is 1968, '67, '69, and there are no laptop computers, no CD-ROMs, no hard drives, no faxes, no modems, no cellular phones, no pagers, no beepers, none of this stuff. All I got to work with is pencil, paper, and chalkboards and a thing called a slide rule. Remember that?
 
 [01:20:20] Art Bell:  
 Yes, I do.
@@ -1253,7 +1253,7 @@ Oh no.
 So they sent me to. We put the thing on a track and trailer. A lowboy, and my dad drove the thing down to. He and I drove it down to Wright-Patterson Air Force Base in Dayton, Ohio.
 
 [01:21:35] Art Bell:  
-Wright-Pat.
+Wright-Patt.
 
 [01:21:36] David Adair:  
 Yeah, because that's well, it's right there. We were in Melbourne, Ohio, right. You know, Dayton, Ohio, just a little ways from us.
@@ -1331,7 +1331,7 @@ But there he was getting off a black airplane. All right, we will pick up on the
 To talk with Art Bell from west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, dial 1-800-618-8255. That's 1-800-618-8255. Now again, here's Art.
 
 [01:26:22] Art Bell:  
-Well, once again, here I am. My guest is a rocket scientist, David Adair, and we're right in the middle of his story, his Area 51 story. We'll get back to him in a moment. All right, back now to David Adair, who built a rocket as a youngster, and then actually built a fusion rocket, a fusion powered rocket. That congressman came up with money for him to build. You know, get the parts and do the work, and then he made a connection in the Air Force with General LeMay, and he took this rocket and they transported him from Wright-Pat down to White Sands, where he's about he's unloading the rocket, and here comes this black airplane, which lands, and that's kind of where we are right now. I just got a fax from Stan in Los Angeles, who said, "Who says, Art, in 1980, ABC World News announced that TRW was awarded a contract way back then to build a fusion engine." I had no idea. Anyway, so here we are at White Sands, and here comes this German fellow getting off the plane, this black, unmarked, no doubt plane, who was, again, who was he?
+Well, once again, here I am. My guest is a rocket scientist, David Adair, and we're right in the middle of his story, his Area 51 story. We'll get back to him in a moment. All right, back now to David Adair, who built a rocket as a youngster, and then actually built a fusion rocket, a fusion powered rocket. That congressman came up with money for him to build. You know, get the parts and do the work, and then he made a connection in the Air Force with General LeMay, and he took this rocket and they transported him from Wright-Patt down to White Sands, where he's about he's unloading the rocket, and here comes this black airplane, which lands, and that's kind of where we are right now. I just got a fax from Stan in Los Angeles, who said, "Who says, Art, in 1980, ABC World News announced that TRW was awarded a contract way back then to build a fusion engine." I had no idea. Anyway, so here we are at White Sands, and here comes this German fellow getting off the plane, this black, unmarked, no doubt plane, who was, again, who was he?
 
 [01:27:44] David Adair:  
 Dr. Arthur Rudolph.

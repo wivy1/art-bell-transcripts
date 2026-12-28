@@ -1637,7 +1637,7 @@ We had a standard cover story. Now, when it goes into this kind of condition of 
 Yeah. Back now to the sightings there in Arizona, and let's talk a little bit about the military response there. What was the chronology of that like? I know at first they said flares. Did the military story change, or what's chronology there? Because obviously you're going to be in contact with the military.
 
 [01:55:43] Bill Hamilton:  
-Well, this is very interesting because one of the producers from Strange Universe contacted a colonel out at Luke Air Force Base, and he was trying to give the story that some crazy pilot was up there with a light rig, and he was maneuvering his plane between radar coverage. And this didn't sound right. So the very next day, Tom King called Luke out there, and the story he got. Eventually, he talked to a colonel as well. Was as far as they were concerned, these lights that were being reported above Phoenix were remain unidentified, and that MUFON was investigating it, and they had nothing to do with it.
+Well, this is very interesting because one of the producers from Strange Universe contacted a colonel out at Luke Air Force Base, and he was trying to give the story that some crazy pilot was up there with a light rig, and he was maneuvering his plane between radar coverage. And this didn't sound right. So the very next day, Tom King called Luke out there, and the story he got - eventually, he talked to a colonel as well - was, as far as they were concerned, these lights that were being reported above Phoenix were remain unidentified, and that MUFON was investigating it, and they had nothing to do with it.
 
 [01:56:35] Art Bell:  
 They had no confirmation, radar, or otherwise.

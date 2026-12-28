@@ -658,7 +658,7 @@ I see.
 But this composite material came from Area 51. They were the only people who could work it. They were the only ones who could build it, and it was kept under armed guard when it traveled between the two places.
 
 [00:28:58] Art Bell:  
-I know an attorney. This is something that eventually is going to be public if it is not already, and it is to some degree. Who is representing a number of workers at Area 51 who worked with very exotic materials and claim got sick. Now, the government is trying very hard not to allow this lawsuit to proceed because it would open up a can of alien worms, or worse, at Area 51. Are you aware of that?
+I know an attorney - this is something that eventually is going to be public if it is not already, and it is to some degree - who is representing a number of workers at Area 51 who worked with very exotic materials and claim got sick. Now, the government is trying very hard not to allow this lawsuit to proceed because it would open up a can of alien worms, or worse, at Area 51. Are you aware of that?
 
 [00:29:30] Caller 5:  
 I heard of it. NPR ran a series on that not too long ago.

@@ -49,7 +49,7 @@ That's it. Just give us your best shot. All right, dear. Thank you.
 You're welcome.
 
 [00:08:54] Art Bell:  
-Take care. And oh, sorry, I didn't mean to cut you off. Listen, just one more item before I progress. There is a picture for the new year up there right now. That is my little souvenir. That's actually it's a picture of myself and Airyn. You'll recognize the background as my office, my little broadcast area here in Nevada. And so there you have it, folks. I called her my little souvenir last night, just joking, and she said, "No, I'm not a souvenir. That's like a take home." And I said, "Well, what did I just do? I just brought you home, right?" She said, "No, I'm not a souvenir," and she isn't indeed. Although she's more than I deserve. She's really a sweetheart. That's Airyn, and actually, her strictly her name is it's A I R Y N for those of you who might be wondering about that. And again, the way she got that name is it was supposed to be Irene with the traditional spelling of Irene, and most Filipinos have Americanized first names. However, the German priest who baptized her changed the spelling of Irene to A I R Y N, which would be sort of the German spelling, I guess, of Irene. And I look at it. Even other Filipinos look at it and say Aaron, so I sort of nicknamed her Aaron, and she likes it, and so that's what I call her. And there she is in her little Eskimo outfit. Even seventy degrees, keeping the house at seventy or seventy-two, is still cold for her. Now she doesn't normally wear that around the house, but I told you. I think I mentioned the other night that she she was she she's got this really cute little Eskimo outfit. We had seen a movie called Snow Walker. If you get an opportunity, I actually ballyhooed that movie the night we watched. I think I told you about it when I was in the Philippines. And if you get a chance, see it. It's a remarkable movie, and the little Eskimo gal in Snow Walker. At one point, this little gal and a fella had crashed in an airplane. It's one of those survival movies. It was a wonderful one, by the way. Snow Walker, don't forget it. It's an older movie, and she was referring to a little animal that they could catch and eat to stay alive. And she just kind of took two fingers along the ground and went like that to demonstrate it, and that just tickled Airyn to death. And so that's kind of a private little joke between us, Eskimo, west of the Rockies. Ryan in Malibu, California. You are on the air.
+Take care. And oh, sorry, I didn't mean to cut you off. Listen, just one more item before I progress. There is a picture for the new year up there right now. That is my little souvenir. That's actually it's a picture of myself and Airyn. You'll recognize the background as my office, my little broadcast area here in Nevada. And so there you have it, folks. I called her my little souvenir last night, just joking, and she said, "No, I'm not a souvenir. That's like a take home." And I said, "Well, what did I just do? I just brought you home, right?" She said, "No, I'm not a souvenir," and she isn't indeed. Although she's more than I deserve. She's really a sweetheart. That's Airyn, and actually, her strictly her name is it's A I R Y N for those of you who might be wondering about that. And again, the way she got that name is it was supposed to be Irene with the traditional spelling of Irene, and most Filipinos have Americanized first names. However, the German priest who baptized her changed the spelling of Irene to A I R Y N, which would be sort of the German spelling, I guess, of Irene. And I look at it. Even other Filipinos look at it and say Aaron, so I sort of nicknamed her Aaron, and she likes it, and so that's what I call her. And there she is in her little Eskimo outfit. Even 70 degrees, keeping the house at 70 or 72, is still cold for her. Now she doesn't normally wear that around the house, but I told you. I think I mentioned the other night that she she was she she's got this really cute little Eskimo outfit. We had seen a movie called Snow Walker. If you get an opportunity, I actually ballyhooed that movie the night we watched. I think I told you about it when I was in the Philippines. And if you get a chance, see it. It's a remarkable movie, and the little Eskimo gal in Snow Walker. At one point, this little gal and a fella had crashed in an airplane. It's one of those survival movies. It was a wonderful one, by the way. Snow Walker, don't forget it. It's an older movie, and she was referring to a little animal that they could catch and eat to stay alive. And she just kind of took two fingers along the ground and went like that to demonstrate it, and that just tickled Airyn to death. And so that's kind of a private little joke between us, Eskimo, west of the Rockies. Ryan in Malibu, California. You are on the air.
 
 [00:11:53] Caller 2 (Ryan):  
 Welcome back to the states.
@@ -644,7 +644,7 @@ Okay.
 Now your prediction.
 
 [00:44:35] Caller 14:  
-Yes, sir. Gold will break through one thousand.
+Yes, sir. Gold will break through 1,000.
 
 [00:44:38] Art Bell:  
 Oh my God! Really?
@@ -1998,7 +1998,7 @@ How old is she?
 Thank you.
 
 [02:13:13] Art Bell:  
-Twenty-two, almost twenty- March first, twenty-three.
+22, almost twenty- March first, 23.
 
 [02:13:19] Caller 50 (Neil):  
 Hmm. How old a gentleman are you?
@@ -2013,7 +2013,7 @@ What do you think?
 You said you were retired three times.
 
 [02:13:26] Art Bell:  
-Yeah, that's right. I'm sixty-one.
+Yeah, that's right. I'm 61.
 
 [02:13:28] Caller 50 (Neil):  
 My!
@@ -2022,13 +2022,13 @@ My!
 Goodness.
 
 [02:13:29] Caller 50 (Neil):  
-She's twenty-two and you're sixty-one. A thirty-nine-year difference.
+She's 22 and you're 61. A 39-year difference.
 
 [02:13:32] Art Bell:  
 That's it.
 
 [02:13:33] Caller 50 (Neil):  
-Thirty-eight years' difference.
+38 years' difference.
 
 [02:13:33] Caller 50 (Neil):  
 Well, there's hope-
@@ -2037,7 +2037,7 @@ Well, there's hope-
 Yeah, I know.
 
 [02:13:35] Caller 50 (Neil):  
-Still hope left for me. I'm looking for somebody. I'm fifty-seven.
+Still hope left for me. I'm looking for somebody. I'm 57.
 
 [02:13:38] Art Bell:  
 Uh huh. Well, good luck. This happened in a strange, unusual way, and it you know it just happened, and it's real, and that's all I can tell you. And it is a-
@@ -2274,7 +2274,7 @@ Maybe a bit of both.
 Do you believe Do you believe global warming is real, or do you think it's just a fabrication?
 
 [02:28:41] Caller 54 (Curtis):  
-Well, after what was it, thirty eight thousand football fields that chunk of or that ice shelf that broke off of Baffin Island, or
+Well, after what was it, 38,000 football fields that chunk of or that ice shelf that broke off of Baffin Island, or
 
 [02:28:48] Art Bell:  
 Right.

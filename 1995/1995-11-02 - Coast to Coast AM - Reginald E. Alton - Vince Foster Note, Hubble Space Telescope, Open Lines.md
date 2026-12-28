@@ -33,7 +33,7 @@ As a matter of fact, there is a new report out on drugs, and we might talk a lit
 [00:21:03] Art Bell:  
 How you doing, everybody?
 
-I'm Art Bell. There was earlier today the most incredible, absolutely incredible Hubble shot. It paid for Hubble. As far as I'm concerned, I've never seen anything like it, and I'm down on my hands and knees begging one of you who has a good quality photograph of this new Hubble shot to send it to me in GIF form. Email it to me. I really, really, really want a good quality copy of this photograph. What am I talking about? I bet a lot of you saw it. It was on all of the networks. But Hubble managed to get this amazing picture of something occurring 7,000 light-years from here. And we have always wondered how stars are formed. How does a sun get to be a sun? Where does it come from? Where does the, the energy to create this incredible continuing a reactive mass? Where does it come from? Well, they got a picture of it happening. The picture shows, for those of you that have not been lucky enough to see it yet, these gigantic towers of gas and dust and debris and energy. These incredible towers, six trillion miles long. Now, the numbers begin to faze you a little bit. Six trillion miles long, and then out at the end or tips of these giant towers, you were actually able to see the birth of stars. It's... it almost... it looked like a tree trunk, a gigantic tree trunk, with things budding at the end of it. And the things bud. This is my description. The things budding at the edge of the branches are stars. It is a photograph, in my opinion, of the process of creation. And so, if any of you have a good quality shot, if it's out on the internet or somewhere, grab it, please, and send it to me in GIF form. We'll get it up on the bulletin board as well. It is just absolutely... it was awesome. I wonder what the rest of you thought.  
+I'm Art Bell. There was earlier today the most incredible, absolutely incredible Hubble shot. It paid for Hubble. As far as I'm concerned, I've never seen anything like it, and I'm down on my hands and knees begging one of you who has a good quality photograph of this new Hubble shot to send it to me in GIF form. Email it to me. I really, really, really want a good quality copy of this photograph. What am I talking about? I bet a lot of you saw it. It was on all of the networks. But Hubble managed to get this amazing picture of something occurring 7,000 light-years from here. And we have always wondered how stars are formed. How does a sun get to be a sun? Where does it come from? Where does the, the energy to create this incredible continuing a reactive mass? Where does it come from? Well, they got a picture of it happening. The picture shows, for those of you that have not been lucky enough to see it yet, these gigantic towers of gas and dust and debris and energy. These incredible towers, 6 trillion miles long. Now, the numbers begin to faze you a little bit. 6 trillion miles long, and then out at the end or tips of these giant towers, you were actually able to see the birth of stars. It's... it almost... it looked like a tree trunk, a gigantic tree trunk, with things budding at the end of it. And the things bud. This is my description. The things budding at the edge of the branches are stars. It is a photograph, in my opinion, of the process of creation. And so, if any of you have a good quality shot, if it's out on the internet or somewhere, grab it, please, and send it to me in GIF form. We'll get it up on the bulletin board as well. It is just absolutely... it was awesome. I wonder what the rest of you thought.  
 
 I just got this fax. Dear Art. I know you've been watching CBS lately. No, you know why I watch CBS? Because of stupid baseball. NBC was running baseball and preempting the news and it was really ticking me off, so I had to watch CBS. I'm going back to NBC as my prime source. Anyway, Steve goes on. This is a Steve. You have to bear that in mind. "I was wondering if you saw the piece NBC did about the recent Hubble photos of what can best be described as a massive dust cloud. The object over 7,000 light years away has a large abstract form. From it, tiny droplets, roughly the same size as our solar system, would form and drift out into free space. In so many words, scientists equate this to the hatching of stars. The cloud itself was an amazing image. I personally don't believe in God, but this entity had a certain godlike feel to it." I don't know what to say, Steve. I, you're a Steve too, and I have to agree with you. It was just absolutely nothing short of awesome, and I really, really, really want a copy of it. So hopefully somebody will fire me one.  
 
@@ -861,10 +861,10 @@ Well, I'm an engineer. I had a first-class radio telephone license when I was 13
 How many watts did you say your FM is going to be?
 
 [01:01:13] Art Bell:  
-Six thousand big ones.
+6,000 big ones.
 
 [01:01:15] Caller 10:  
-Six thousand. Are you going to use an SCA also?
+6,000. Are you going to use an SCA also?
 
 [01:01:18] Art Bell:  
 I think so. Yeah.
@@ -1253,19 +1253,19 @@ Oh well, then I would say call up WTIC and say, "Hey, you guys, check this out. 
 Yeah, I sure will do that. And I wondered if you ever heard any more. By the way, when I was in Hawaii, I heard you talking about the fellow that I think his name was Marky Markle.
 
 [01:22:07] Art Bell:  
-Oh no, you're talking about. I got news for you, Madman Markham. That's who you're talking about.
+Oh no, you're talking about. I got news for you, Madman Marcum. That's who you're talking about.
 
 [01:22:13] Caller 15:  
-Markham, right?
+Marcum, right?
 
 [01:22:13] Art Bell:  
-Markham. Do you know who called me earlier today?
+Marcum. Do you know who called me earlier today?
 
 [01:22:16] Caller 15:  
 Yes.
 
 [01:22:17] Art Bell:  
-Madman Markham.
+Madman Marcum.
 
 [01:22:18] Caller 15:  
 Wonderful. What's he up to now?
@@ -2763,7 +2763,7 @@ He sure did.
 He said no, and that's a perfectly good reason why he likes President Clinton, having been in Vietnam myself for 18 months and two other wars. He I think he fits right up there with Willie.
 
 [02:57:47] Art Bell:  
-Appreciate your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25,000 Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.
+Appreciate your call, sir. Thank you. It would take an unusual person, which President Clinton is, to be able to order 20, 25 thousand Americans to go stand in Bosnia in the middle of the landmines and all the danger, when he was not himself willing to fight in a war which, though very controversial, arguably had more national security reasons to be fought than what we're going to have to do in Bosnia. It would truly take a person with malleable principles. How's that, malleable principles, to be able to give such an order west of the Rockies, you're on the air. Hello.
 
 [02:58:43] Caller 30 (Joseph):  
 Hi, Art. This is Joseph from Arroyo Grande.

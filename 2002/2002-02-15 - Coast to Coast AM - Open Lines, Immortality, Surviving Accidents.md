@@ -2437,7 +2437,7 @@ Yes, this is John from St. Louis on Big 550 AM, KTRS.
 KTRS. Yes, sir.
 
 [02:25:43] Caller 31 (John):  
-You had that Mark Hazlewood. It was a very interesting show, and I was wondering if you had any more information. He was saying about this. Yeah. They plan to go to Canada, but they didn't say where at in Canada. Would be a safe place in Canada because it's such a large country.
+You had that Mark Hazlewood. It was a very interesting show, and I was wondering if you had any more information. He was saying about this. Yeah. They plan to go to Canada, but they didn't say where at in Canada would be a safe place in Canada because it's such a large country.
 
 [02:26:04] Art Bell:  
 Well, go north, young man. Go north. I guess that's the message. How far? I don't know, and I don't know. You know, there has been no mainstream scientific evidence to back up what he's saying, but at some point, if what he's saying is true, there certainly will be. It will not be able to be ignored any longer, and he's sort of dated that for us. So we'll see.
@@ -3064,7 +3064,7 @@ And that is?
 Get out there and ask questions. Get out there and seek and find. And that's kind of what I've been doing. I got into some what they call Kundalini yoga, learned how to control the nightmares, the dreams, the flashbacks, post-traumatic stress disorder, and learned how to turn my life around. Mind you, it took getting shot up a few times, blown up a few times, one avalanche. I got scooted out of the way.
 
 [02:50:48] Art Bell:  
-Well, maybe that's the lesson you're supposed to learn. Is how to control all of that.
+Well, maybe that's the lesson you're supposed to learn, is how to control all of that.
 
 [02:50:54] Caller 40 (Derek):  
 Well, we have, I think, but unfortunately, I think sometimes you have to pay a price really appreciate the lesson.

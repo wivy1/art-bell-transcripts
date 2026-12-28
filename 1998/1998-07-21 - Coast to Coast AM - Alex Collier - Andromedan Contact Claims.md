@@ -904,7 +904,7 @@ And it's adding a holographic imprint, which is encompassing not only the 11, bu
 So you use the term the quickening. So then the process the virtual process of creation, and that's what that is, continues.
 
 [01:11:19] Alex Collier:  
-Yes, sir. It sure does. Because that's what we do. That's what all of us do, whether we're on Earth or on other planets. Is we create. That's how we discover who we are. The problem is, if you don't manage your consciousness, you'll create something you may not be happy with.
+Yes, sir. It sure does. Because that's what we do. That's what all of us do, whether we're on Earth or on other planets, is we create. That's how we discover who we are. The problem is, if you don't manage your consciousness, you'll create something you may not be happy with.
 
 [01:11:43] Art Bell:  
 Yeah. Well, we may be in this dimension doing that right now, creating something that we're not so happy with.

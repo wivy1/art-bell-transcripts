@@ -1500,7 +1500,7 @@ Could be.
 Maybe even more.
 
 [02:00:27] Art Bell:  
-All right. All right. From Roswell, Gene in Roswell, he says, "Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their very large array up the road from us?"
+All right. All right. From Roswell, Gene in Roswell, he says, "Here in Roswell, we've been living with denial since 1947. It'll be 55 years this Fourth of July, like being eligible for senior discounts. If what was proposed in the Brookings report is to be the real reason for non-disclosure of the evidence gathered here in forty-seven? Why wouldn't the same hold true for withholding any contacts or communication received by SETI at their Very Large Array up the road from us?"
 
 [02:00:58] Seth Shostak:  
 Right. Well, two things, Gene. First off, that Very Large Array up the road from you, there in lovely Socorro, it's actually not in Socorro, but that's the nearest town of any size. Right. About an hour's drive outside of Socorro, the Very Large Array, and that was also in the movie Contact, by the way. It's not very good for doing SETI. It's the wrong kind of instrument for doing SETI. It was used for SETI in the movie because it's very photogenic, and but it's actually not used for SETI. But any other question is.

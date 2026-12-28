@@ -1321,7 +1321,7 @@ That was after we went down the elevator shaft, an elevator several levels to th
 Oh.
 
 [01:28:17] Al Bielek:  
-And we were approached by this elderly civilian who introduced himself as Doctor John von Neumann, and we didn't believe him. He says, "Well, you're in no longer 1943 or 1983, and as since she had come the hard way and was 40 years older, and we had arrived quickly and were not 40 years older, but we didn't believe them. But nevertheless, they gave us the cook's tour of the underground. We saw all kinds of modern electronic equipment, like IBM 360 and 370 computers, which did not exist in 43. The hard disk drives, tape drives, large screen video displays, graphic displays.
+And we were approached by this elderly civilian who introduced himself as Doctor John von Neumann, and we didn't believe him. He says, "Well, you're in no longer 1943 or 1983, and as since she had come the hard way and was 40 years older, and we had arrived quickly and were not 40 years older, but we didn't believe them. But nevertheless, they gave us the cook's tour of the underground. We saw all kinds of modern electronic equipment, like IBM 360 and 370 computers, which did not exist in '43. The hard disk drives, tape drives, large screen video displays, graphic displays.
 
 [01:29:00] Art Bell:  
 Your eyes, your eyes must have been wide open.

@@ -143,13 +143,13 @@ No.
 No, not contact.
 
 [00:15:37] The Amazing Kreskin:  
-I've never, and I and by the way, before people start misinterpreting me, I, as I said every night, not only here at the Silverton but in concerts around the country since March, I am long convinced that there is intelligence beyond this earth here, and God forbid, Art, we're the only intelligence. God, heaven forbid, that we're the only intelligence on Earth. I just can't conceive. At the furthermore, I've spent too much time. It will be in about three months. It has been estimated by the airline people that I will have flown three million miles, which is more than any commercial pilot in this country or Canada.
+I've never, and I and by the way, before people start misinterpreting me, I, as I said every night, not only here at the Silverton but in concerts around the country since March, I am long convinced that there is intelligence beyond this earth here, and God forbid, Art, we're the only intelligence. God, heaven forbid, that we're the only intelligence on Earth. I just can't conceive. At the furthermore, I've spent too much time. It will be in about three months. It has been estimated by the airline people that I will have flown 3 million miles, which is more than any commercial pilot in this country or Canada.
 
 [00:16:19] Art Bell:  
 Really,
 
 [00:16:19] The Amazing Kreskin:  
-I've spent an awful lot of time over those three million miles. Now, I don't want to get anybody.
+I've spent an awful lot of time over those 3 million miles. Now, I don't want to get anybody.
 
 [00:16:23] Art Bell:  
 Do you really like flying that much? Can I explain? I've I'm coming to hate it. I mean, 15 hours to the Orient, for example. 15-hour plane flights really suck.
@@ -350,7 +350,7 @@ Yeah. Yes. Yes. You said something very. But by the way, I got a kick out of thi
 I have a little complaint, Kreskin. You know, all the movies that I've seen, or so many movies from Hollywood, in the movies and in stories, and now in your prediction, Nevada always gets screwed. I don't. I'm telling you, they blew up Pahrump where I live here in Mars Attacks. You remember Mars Attacks? Oh my God! Nevada is always either blown up with a nuclear weapon or the place where the aliens come. But you know something? We're tired of it to some degree, and now here comes your prediction. Maybe the largest sighting in all of history or the last 100 years. That's really, really serious stuff.
 
 [00:36:40] The Amazing Kreskin:  
-But you know, Nevada and Las Vegas and the state has survived. I happen to have. I say to people, as and you know, three million miles is a lot of flying. By the way, and you will sympathize with this. My secretary, some months ago, the phone rang. I'm only home four days a month, and she's laughing. And I said, "What are you laughing at, Diane?" She says, "What's the airlines?" I say, "What's so funny?" She's and I won't mention which airline. They've all been good to me. She says they called and they said, "You've got enough frequent flyers to go around the world, you know, twenty thirty times. It wouldn't cost you anything." I said, "Diane, for a vacation, I don't want to go on a plane around the world. I live in airplanes."
+But you know, Nevada and Las Vegas and the state has survived. I happen to have. I say to people, as and you know, 3 million miles is a lot of flying. By the way, and you will sympathize with this. My secretary, some months ago, the phone rang. I'm only home four days a month, and she's laughing. And I said, "What are you laughing at, Diane?" She says, "What's the airlines?" I say, "What's so funny?" She's and I won't mention which airline. They've all been good to me. She says they called and they said, "You've got enough frequent flyers to go around the world, you know, twenty thirty times. It wouldn't cost you anything." I said, "Diane, for a vacation, I don't want to go on a plane around the world. I live in airplanes."
 
 [00:37:20] Art Bell:  
 So what do you do for a vacation?

@@ -263,7 +263,7 @@ Okay.
 Yep.
 
 [00:25:18] Caller 3 (Greg):  
-If you're on that planet and you're looking at the face, it would be basically straight up and down with the orientation of the planet. When the planet goes into or the Mars rotates and has a shadow that crosses the planet. The shadow itself is going to divide that face in half twice a Martian day.
+If you're on that planet and you're looking at the face, it would be basically straight up and down with the orientation of the planet. When the planet goes into or the Mars rotates and has a shadow that crosses the planet, the shadow itself is going to divide that face in half twice a Martian day.
 
 [00:25:41] Art Bell:  
 That's right. And everything else passes.

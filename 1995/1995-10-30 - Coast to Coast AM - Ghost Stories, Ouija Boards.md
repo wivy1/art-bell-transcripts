@@ -1934,7 +1934,7 @@ Oh, wonderful! KVEG.
 KVEG.
 
 [02:09:35] Art Bell:  
-The Big Eight Four O.
+The Big 840.
 
 [02:09:36] Caller 20 (Samantha):  
 I love it.

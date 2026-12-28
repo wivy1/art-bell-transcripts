@@ -20,7 +20,7 @@ I'm very happy to have you. With your background, perhaps you would take a momen
 Well, I have, Art. Actually, in 1990, I left the corporation that actually built the probes that are doing the photography. They, the Martin Marietta Aerospace, had built the Viking probes back in the '70s, right? In '76, and they're playing a key role in this most recent mission. And what I have to confess is, from my location, I was unable to find this last hour's interview, so I'm kind of curious now, just from listening to you, what kind of what was the gist of the interview? What was happening with this latest?
 
 [00:06:12] Art Bell:  
-Well, Dr. Malin indicated that it would be for him a high point in his career were he able to image Cydonia and prove, for example, that the face on Mars is not a natural thing, and that he would boy get it out automatically like this. He said, in my opinion, it's going to be about one in fifty million that it's not natural, and he said that'd be like hitting the $50 million lottery. Now, when you listen to other scientists, Gregg, they come up with numbers almost as strong on the other side, you know, indicating that the work they have done, very extensive with what we have, indicates there's a very little chance that these objects are natural at all.
+Well, Dr. Malin indicated that it would be for him a high point in his career were he able to image Cydonia and prove, for example, that the face on Mars is not a natural thing, and that he would boy get it out automatically like this. He said, in my opinion, it's going to be about one in 50 million that it's not natural, and he said that'd be like hitting the $50 million lottery. Now, when you listen to other scientists, Gregg, they come up with numbers almost as strong on the other side, you know, indicating that the work they have done, very extensive with what we have, indicates there's a very little chance that these objects are natural at all.
 
 [00:07:04] Gregg Braden:  
 Oh, how interesting!
@@ -767,7 +767,7 @@ They had a Soviet defector who was in charge of biological weapons production an
 That's right.
 
 [00:54:46] Gregg Braden:  
-He said there were to inoculate the interviewer asked a question. Can't we inoculate ourselves against these? He said to do that, you would have to inoculate yourself, our entire Western or you know global civilization against at least 52 viruses and bacteria. And he said no one right now can survive fifty-two immunizations. This is the crux of the whole conversation that we're having here.
+He said there were to inoculate the interviewer asked a question. Can't we inoculate ourselves against these? He said to do that, you would have to inoculate yourself, our entire Western or you know global civilization against at least 52 viruses and bacteria. And he said no one right now can survive 52 immunizations. This is the crux of the whole conversation that we're having here.
 
 [00:55:15] Art Bell:  
 Yeah.
@@ -889,7 +889,7 @@ Free newsletter and there's an article in the current one discussing this very t
 Oh, I should say so. So again, folks, let me help you out. I know people ran for paper and pencil and stuff. Free newsletter, free, free, free. 1-800-637-5222. And I bet it's already busy. Books and tapes, including Awakening to Zero Point. That's a very popular book. How many books have you sold?
 
 [00:59:38] Gregg Braden:  
-You know, it's interesting, Art. We've done very little advertising. We've got about sixty thousand in print right now.
+You know, it's interesting, Art. We've done very little advertising. We've got about 60,000 in print right now.
 
 [00:59:43] Art Bell:  
 I believe that.

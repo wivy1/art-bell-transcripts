@@ -1156,7 +1156,7 @@ The actual file for this press release is Cydonia dot HTML.
 No kidding.
 
 [01:13:28] Richard C. Hoagland:  
-So although they kind of try to obscure it. In the first paragraph, they do say that they will attempt to take several images of features of public interest ranging from the Mars Pathfinder and Viking mission landing sites to the Cydonia region. Now, what's really interesting at the bottom of this release, down at the bottom of the first page, it says the Mars Pathfinder and Viking landers are very small targets to image, even at the closest distance possible, because they are the smallest objects that the camera can see. The Cydonia features, on the other hand, are hundreds to thousands of times larger, and the camera should be able to capture some of the features in that area.
+So although they kind of try to obscure it, in the first paragraph, they do say that they will attempt to take several images of features of public interest ranging from the Mars Pathfinder and Viking mission landing sites to the Cydonia region. Now, what's really interesting at the bottom of this release, down at the bottom of the first page, it says the Mars Pathfinder and Viking landers are very small targets to image, even at the closest distance possible, because they are the smallest objects that the camera can see. The Cydonia features, on the other hand, are hundreds to thousands of times larger, and the camera should be able to capture some of the features in that area.
 
 [01:14:08] Art Bell:  
 Yes, I'm reading along with you.

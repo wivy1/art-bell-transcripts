@@ -738,7 +738,7 @@ All right. Well, we'll get further into that. It was kind of a side topic from w
 [01:20:55] Caller 1:  
 Yes, Mr. Deetken, I'm interested in whether in Project Argus, you had more fully explored the Star Wars technology, microwaves or lasers as possibly being a cause of the crop circles, and whether. Now you mentioned that the you determined that excess energy would have to be involved, which would have killed mice and hedgehogs.
 
-But I understand that there is a very finely focused, finely tuned technology involved with the Star Wars technology, which would be able, perhaps, by computerized programs, to create interweaving or multi layer multi layering. And I'm interested in what you you've explored this more deeply, and again, I'm interested in what Mr. Bell's reaction is to the first question. And I'll hurry up and let you answer.
+But I understand that there is a very finely focused, finely tuned technology involved with the Star Wars technology, which would be able, perhaps, by computerized programs, to create interweaving or multilayer multilayering. And I'm interested in what you you've explored this more deeply, and again, I'm interested in what Mr. Bell's reaction is to the first question. And I'll hurry up and let you answer.
 
 [01:21:52] Art Bell:  
 All right, thank you. All right, well, that would divert us entirely from where we are to talk about the Bobby Ray Inman business. So let's just focus, Chad, if we can, on his question to you, and that is the Star Wars technology aspect. How hard did you look at that?

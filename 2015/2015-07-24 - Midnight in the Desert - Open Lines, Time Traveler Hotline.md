@@ -1644,7 +1644,7 @@ All right. I will be listening, definitely.
 Great.
 
 [01:34:16] Art Bell:  
-Thank you very, very much for the call. Take care. And what I'm going to do, I hardly know what I'm doing. Is go to my time traveler line and say you're on midnight. Hello. Hello. Going once.
+Thank you very, very much for the call. Take care. And what I'm going to do-I hardly know what I'm doing-is go to my time traveler line and say you're on midnight. Hello. Hello. Going once.
 
 [01:34:32] Caller 16 (Kedor):  
 Hello.

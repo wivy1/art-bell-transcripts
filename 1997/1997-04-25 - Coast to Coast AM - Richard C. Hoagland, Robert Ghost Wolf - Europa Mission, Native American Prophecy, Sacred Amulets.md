@@ -2260,7 +2260,7 @@ And how do we go about getting that?
 All right, one more time. Here we go.
 
 [04:19:47] Robert Ghost Wolf:  
-Okay, they can contact us at the website, which is www. Wolf Lodge, one word, dot org, O-R-G, www.wolflodge.org. They can call 509-623-2496. That's 509-623-2496, or 509-465-1606. 509-465-1606. and when you pick up the phone, you'll hear magical intricacies. They handle all the ordering for me.
+Okay, they can contact us at the website, which is www.wolflodge, one word, dot org, O-R-G, www.wolflodge.org. They can call 509-623-2496. That's 509-623-2496, or 509-465-1606. 509-465-1606. and when you pick up the phone, you'll hear magical intricacies. They handle all the ordering for me.
 
 [04:20:20] Art Bell:  
 All right. Wildcard line, you're on the air with Robert Ghost Wolf. Hi.

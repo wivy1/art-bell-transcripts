@@ -1160,7 +1160,7 @@ And good or bad, if they make money, they work. They keep making more. If they d
 I know.
 
 [01:59:39] Barry Taff:  
-And it gets to the point of such absurdity where, like, there was a flap in Michigan back in 1995 or 94.
+And it gets to the point of such absurdity where, like, there was a flap in Michigan back in 1995 or '94.
 
 [01:59:45] Art Bell:  
 I have a tape, yeah.

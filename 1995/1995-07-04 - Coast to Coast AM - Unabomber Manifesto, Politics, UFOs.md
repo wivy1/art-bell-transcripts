@@ -1267,7 +1267,7 @@ Not not really.
 Well, I thought the parallel you were drawing was the trade war and the peace talks versus the current possible trade war and into a hot war?
 
 [01:47:16] Caller 18:  
-No, no, I don't think they want that. I think it'll be turning back into a trade war. Is what I'm thinking.
+No, no, I don't think they want that. I think it'll be turning back into a trade war, is what I'm thinking.
 
 [01:47:21] Art Bell:  
 I see.

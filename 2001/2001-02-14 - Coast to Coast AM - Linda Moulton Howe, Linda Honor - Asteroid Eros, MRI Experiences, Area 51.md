@@ -2246,7 +2246,7 @@ No, my back still hurts though.
 Oh, I see.
 
 [03:24:53] Art Bell:  
-My MRI, sir. Thank you very much. Was my back. So I suppose they were not irradiating my head. Now I've had some pretty abnormally normal experiences with my backs, but nothing paranormal. East of the Rockies, you're on the air.
+My MRI, sir - thank you very much - was my back. So I suppose they were not irradiating my head. Now I've had some pretty abnormally normal experiences with my backs, but nothing paranormal. East of the Rockies, you're on the air.
 
 [03:25:12] Caller 16:  
 Hi. Hi.

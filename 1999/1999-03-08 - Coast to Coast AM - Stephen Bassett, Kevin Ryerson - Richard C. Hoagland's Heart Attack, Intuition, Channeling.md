@@ -335,7 +335,7 @@ All right, we've got a break here. We're at the top of the hour, so you get a go
 [01:07:54] Art Bell:  
 A 25-mile piece of ice broke free in the Antarctic. The story: satellite images revealing that a section of ice about 25 miles long broke away from the Antarctic Peninsula, confirming an earlier warning by British experts that it was under threat.
 
-Ice shelves have been in rapid retreat for the past few decades, apparently in response to a regional climate warming of two and a half degrees centigrade, or 4.5 degrees Fahrenheit, since the 1940s. Images taken in February and March were compared by the University of Colorado, uh, at Boulder. Uh, that's the National Snow and Ice Data Center. And, um, the image of February 26 shows much of the ice already to be gone. The March 23rd image made it crystal clear that a significant portion of that ice shelf had broken off.
+Ice shelves have been in rapid retreat for the past few decades, apparently in response to a regional climate warming of 2.5 degrees centigrade, or 4.5 degrees Fahrenheit, since the 1940s. Images taken in February and March were compared by the University of Colorado, uh, at Boulder. Uh, that's the National Snow and Ice Data Center. And, um, the image of February 26 shows much of the ice already to be gone. The March 23rd image made it crystal clear that a significant portion of that ice shelf had broken off.
 
 Now, here's another story for you to consider, to file away in your gray baskets, as, uh, Stanton would say. The world's glaciers are melting quicker than scientists thought, a leading researcher said yesterday. They are disappearing in Europe, the U.S., Africa, Russia, China and New Zealand. A project to gather global information about glaciers shows that many have already vanished, and they are disappearing in the Alps, the Pyrenees and the Rockies. In Spain, the number of glaciers has dropped from 27 to 13 since 1980.
 
@@ -438,7 +438,7 @@ And all of this causes Hawass to go straight through the roof whenever you menti
 Yes, you know, he's a great storyteller. I mean, you know, he's you know, he looked, you know, he looked great as kind of an Indiana Jones there when he was crawling around in the tombs. You know, and I admire that kind of diligence.
 
 [01:20:21] Art Bell:  
-Oh, he's hard to follow. I chased him around Giza myself and almost had my own heart attack. Now, watching that little gal and others chase him around was kind of humorous. Reminded me of when I was there. You're right. He's kind of an Indiana Jones kind of guy. But I'll tell you this: if he made this is my own personal belief, he'd really take me on for it. But if he made a discovery of really earth-shattering significance. Trust me, it wouldn't be on Fox.
+Oh, he's hard to follow. I chased him around Giza myself and almost had my own heart attack. Now, watching that little gal and others chase him around was kind of humorous. Reminded me of when I was there. You're right. He's kind of an Indiana Jones kind of guy. But I'll tell you this: if he made this is my own personal belief, he'd really take me on for it. But if he made a discovery of really earth-shattering significance, trust me, it wouldn't be on Fox.
 
 [01:20:53] Kevin Ryerson:  
 I would have to agree because the very tunnel that he spoke of that remained unexcavated, that he kind of courteously acknowledged, you know, when being challenged, the fact that everything that he has discovered that he's speaking of as his greatest discoveries and his greatest adventures was described in intimate detail by Edgar Cayce some 50 or 75 years before.
@@ -1223,7 +1223,7 @@ I have to admit, I didn't hear much of the show, but I did hear the notions that
 Yes, sir.
 
 [02:12:42] Caller 11:  
-And I really, I don't think that that can really be held forth, and for a couple of reasons. One is simply the age of this rock. Too many upheavals, too much, too much history in the earth before there was a spiritual being anywhere near it. You know, three and a half billion years.
+And I really, I don't think that that can really be held forth, and for a couple of reasons. One is simply the age of this rock. Too many upheavals, too much, too much history in the earth before there was a spiritual being anywhere near it. You know, 3.5 billion years.
 
 [02:13:05] Art Bell:  
 Yes, there's always been change.

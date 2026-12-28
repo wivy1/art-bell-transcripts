@@ -791,7 +791,7 @@ It does, Jon.
 You're talking about the precession of the equinoxes, but that's
 
 [00:49:25] Josh Grindlay:  
-That's exactly what I'm talking about. That's what makes the North Star no longer the North Star. The ancient Egyptians didn't have a north star to line up north on building the great pyramids. The north star was way off. Polaris, rather, the star was there, of course, but it was no longer lined up with the spin axis of the earth. All of this is well known.
+That's exactly what I'm talking about. That's what makes the North Star no longer the North Star. The ancient Egyptians didn't have a north star to line up north on building the great pyramids. The North Star was way off. Polaris, rather, the star was there, of course, but it was no longer lined up with the spin axis of the earth. All of this is well known.
 
 [00:49:46] Jon the Morgile:  
 So you were around back then.
@@ -2245,7 +2245,7 @@ Like from continent to continent.
 I'm still not sure about that one. Otherwise, no, I didn't buy any of it. That one I'm going to have to give a little thought. That it seemed like that might have made a little sense to me, but I mean, after all, the Earth is turning in one direction, the plane going in the other direction.
 
 [02:13:02] Caller 11 (Don):  
-Oh, there was another point about like you couldn't fly a plane. You couldn't get a flight from, say, South America to South Africa, or from South Africa to Australia. You would always have to go to the Northern Hemisphere and connect somewhere in the Northern Hemisphere, like Dubai or in the UK, and then fly to your location in the Southern Hemisphere. And then if you looked at it on the flat Earth map, it would make sense because it would go in a straight line. But on the spherical map on the globe, it has to sort of go zigzag up and down, up to the northern hemisphere, and that seemed a bit odd.
+Oh, there was another point about like you couldn't fly a plane. You couldn't get a flight from, say, South America to South Africa, or from South Africa to Australia. You would always have to go to the Northern Hemisphere and connect somewhere in the Northern Hemisphere, like Dubai or in the UK, and then fly to your location in the Southern Hemisphere. And then if you looked at it on the flat Earth map, it would make sense because it would go in a straight line. But on the spherical map on the globe, it has to sort of go zigzag up and down, up to the Northern Hemisphere, and that seemed a bit odd.
 
 [02:13:36] Art Bell:  
 Right.

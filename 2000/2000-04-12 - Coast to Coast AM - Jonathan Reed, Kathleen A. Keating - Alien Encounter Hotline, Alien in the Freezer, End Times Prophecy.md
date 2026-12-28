@@ -1379,7 +1379,7 @@ And that there would be fights over that, that they were merely to be harvested.
 It does, and just because we can't see them yet doesn't mean that the fight isn't there between the good and evil. We will see it all. We'll see them all in their ugliness and their horror, and we will see the guardian angels that are good, and we will see that we are the prize in the middle.
 
 [01:16:19] Art Bell:  
-The Church of England. I read a story the other night. The Church of England. I thought it was strange. Has upgraded hell. In other words, for a while it was thought of as not so much a real place, I guess. But they said, "No, hell, we are now going to insist is the fiery place that we all have thought about, the place of torture that we all have thought about, the worst thing you can possibly imagine. There is a real hell, and that is our new position or our present position, whatever."
+The Church of England. I read a story the other night. The Church of England - I thought it was strange - has upgraded hell. In other words, for a while it was thought of as not so much a real place, I guess. But they said, "No, hell, we are now going to insist is the fiery place that we all have thought about, the place of torture that we all have thought about, the worst thing you can possibly imagine. There is a real hell, and that is our new position or our present position, whatever."
 
 [01:16:56] Kathleen Keating:  
 Well, that's an advancement, isn't it? I guess.
@@ -2069,7 +2069,7 @@ We are the prize. Our souls are prized by both sides.
 What is a soul?
 
 [01:57:04] Kathleen Keating:  
-A soul. I touched on this lightly. Is an entity that God created before we were born, and when we were conceived, that soul entered the body. The soul grows. It looks like us. And Catherine Emmerich mentioned that the soul, right at death, would be hovering above the body, tied with like a thread. And as the body dies, and that thread is broken, and the soul either ascends to God or descends to hell. It feels. It loves. It changes. It grows.
+A soul - I touched on this lightly - is an entity that God created before we were born, and when we were conceived, that soul entered the body. The soul grows. It looks like us. And Catherine Emmerich mentioned that the soul, right at death, would be hovering above the body, tied with like a thread. And as the body dies, and that thread is broken, and the soul either ascends to God or descends to hell. It feels. It loves. It changes. It grows.
 
 [01:57:42] Art Bell:  
 Have you always truly believed this, Kathleen, or have you ever wondered? You must have at times whether at death it's simply ashes to ashes, lights out, black velvet, good night, end of story.
@@ -2492,7 +2492,7 @@ But put a medal on them, and they'll be fine. God will take care of them.
 All right.
 
 [02:29:56] Kathleen Keating:  
-All right. I had a thing before I get five thousand emails tomorrow. I've been asked to do a newsletter, that would go beyond the book, and I know to stop the emails from coming. I will go ahead with it. I found a publisher to put it out at cost.
+All right. I had a thing before I get 5,000 emails tomorrow. I've been asked to do a newsletter, that would go beyond the book, and I know to stop the emails from coming. I will go ahead with it. I found a publisher to put it out at cost.
 
 [02:30:10] Art Bell:  
 Really?

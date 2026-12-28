@@ -1749,10 +1749,10 @@ Just fascinating, and I hope that you can, you know, have more people on like th
 Well, I go in cycles. I do things in cycles. I don't know why I do that. Maybe life is a big cycle, and for a while I have guests on, then I don't have guests on, then I do, and goes back and forth.
 
 [02:27:23] Caller 5:  
-Well, I could have listened a couple more hours with Mister Barenson.
+Well, I could have listened a couple more hours with Mister Berendzen.
 
 [02:27:26] Art Bell:  
-Well, I know you could go, Professor Barenson. You could go on forever, sure.
+Well, I know you could go, Professor Berendzen. You could go on forever, sure.
 
 [02:27:30] Caller 5:  
 Yes.

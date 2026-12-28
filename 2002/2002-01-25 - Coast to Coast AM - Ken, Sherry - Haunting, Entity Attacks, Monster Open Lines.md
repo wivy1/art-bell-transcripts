@@ -2384,7 +2384,7 @@ And I I art I was so flipped I could not reach out and touch that doorknob and s
 And he's going to go catch the bat.
 
 [02:03:10] Caller 10 (David):  
-Yes, he did. He brought it downstairs about five ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about 15 feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their bones are so fragile; you'll break them.
+Yes, he did. He brought it downstairs about five, ten minutes later. I was sitting at the kitchen table, ramrod upright. I mean, I wasn't moving. He said, "I'm going to release it out in the backyard." My brother loves animals. He said, "Come on along." I said, "There's no way." And he said, "Well, it's more afraid of you are than a bit. It's an old wives' tale about them landing in your hair, which I knew." I went out there, tipped the he tipped the bag over. I was standing back about 15 feet. Well, first it was upright; the bat wouldn't leave. Then he tipped the bag over in the grass, and the bat. I guess it's got little claws on its wings or something. He was telling me you have to be really careful of them because their bones are so fragile; you'll break them.
 
 [02:03:46] Art Bell:  
 Right.

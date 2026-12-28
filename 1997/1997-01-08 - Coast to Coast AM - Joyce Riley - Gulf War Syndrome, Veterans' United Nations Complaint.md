@@ -1693,7 +1693,7 @@ What I was thinking was, is the body, your aura expands when some sort of traged
 Yeah.
 
 [02:14:30] Caller 23 (Rob):  
-And then what, like a ripple effect in water happens that it bounces off of a dimensional wall and then bounces back. Is what my theory was.
+And then what, like a ripple effect in water happens that it bounces off of a dimensional wall and then bounces back, is what my theory was.
 
 [02:14:42] Art Bell:  
 Well, I'm not sure what a ghost is, and we could talk a little bit about that. Thank you on the show if anybody would like to.

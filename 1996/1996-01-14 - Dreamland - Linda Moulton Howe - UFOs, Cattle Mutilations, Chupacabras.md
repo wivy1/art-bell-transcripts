@@ -14,7 +14,7 @@ Well, what bothers me is I think the earlier facts are hit it on the head. They 
 Well, because Jupiter, the Jupiter effect in this solar system, it can pull things in or have some other kinds of effect, and they have to get these things past Jupiter before they really, really can determine it finally. So that's what's been happening.
 
 [00:01:05] Art Bell:  
-Well, I wish they'd said that before it passed Jupiter's effect. You know, it was as though they were saying, "We know for sure that it's going to be one to one point five AU."
+Well, I wish they'd said that before it passed Jupiter's effect. You know, it was as though they were saying, "We know for sure that it's going to be 1 to 1.5 AU."
 
 [00:01:17] Linda Moulton Howe:  
 Right.

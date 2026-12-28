@@ -1326,7 +1326,7 @@ My name is John. I'm calling from New York City, Art.
 Hello, John.
 
 [01:15:26] Caller 2 (John):  
-And I could confirm this from a different slant. There's an astronomer in New Jersey. His name is Bill Donahue. He has a website called Hidden Meanings dot com where he's been following this Pegasus for about a good year now.
+And I could confirm this from a different slant. There's an astronomer in New Jersey. His name is Bill Donahue. He has a website called `hiddenmeanings.com` where he's been following this Pegasus for about a good year now.
 
 [01:15:39] Art Bell:  
 A year?

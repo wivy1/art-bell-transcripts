@@ -866,7 +866,7 @@ Okay, radio is one of those open forums where you don't lay things out ahead of 
 I'm still here.
 
 [01:07:35] Art Bell:  
-Good. Okay. Let's see if we've got Vicki. Vicki Noratuk. I hope I've got that right. Is a performing musician and singer. She plays the piano and Appalachian autoharp. Wow. She performs in clubs and with bands. Entertains nursing home residents and has been blind since birth. Welcome, Vicki.
+Good. Okay. Let's see if we've got Vicki. Vicki Noratuk-I hope I've got that right-is a performing musician and singer. She plays the piano and Appalachian autoharp. Wow. She performs in clubs and with bands. Entertains nursing home residents and has been blind since birth. Welcome, Vicki.
 
 [01:07:55] Vicki Noratuk:  
 Thank you so much.

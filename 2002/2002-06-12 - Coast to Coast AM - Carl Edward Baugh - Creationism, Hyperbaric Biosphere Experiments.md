@@ -1166,7 +1166,7 @@ It but it is consistent with the data, and that's what Dr. William Wray found. I
 But remember, the dinosaurs died. I mean, universally, science says, sixty some odd million years ago, right?
 
 [01:36:13] Carl Edward Baugh:  
-Sixty-four million, according to standard theory.
+64 million, according to standard theory.
 
 [01:36:15] Art Bell:  
 There you are.
@@ -1278,7 +1278,7 @@ Well, let's explore that microbial life in its basic form is bacterial. That's t
 Okay.
 
 [01:52:17] Carl Edward Baugh:  
-But now microbiologists are finding what's called irreducible complexity. Most of those little microbes, those little bacteria, have a little flagellum. That little flagellum is so tiny that eight million of them would fit in the dimension of a human hair. Yet it has a shaft, a universal joint, a rotor, a stator, bushings, and it runs by energy. It can reverse itself counterclockwise or clockwise. It can get
+But now microbiologists are finding what's called irreducible complexity. Most of those little microbes, those little bacteria, have a little flagellum. That little flagellum is so tiny that 8 million of them would fit in the dimension of a human hair. Yet it has a shaft, a universal joint, a rotor, a stator, bushings, and it runs by energy. It can reverse itself counterclockwise or clockwise. It can get
 
 [01:52:50] Art Bell:  
 Okay, but it's okay. Let's say we go to Mars, which we're getting ready to do, I do believe, and we find at least microbial life. Is that how is that going to sit with you?
@@ -1476,7 +1476,7 @@ Because he had a choice, and he made the wrong choice.
 I know, but if he was using so much of his brain,
 
 [02:05:48] Carl Edward Baugh:  
-He wasn't using much of it at that time. But it was there for him to use. All 200 billion brain cells, each with an average of fifty thousand neuron connections to other brain cells. So what that actually means is, when you add, when you multiply all the factors, that gives you eight billion quadrillion years to use your brain capacity, and now a publishing neurologist at the University of Arizona has found that every one of those neuron connections has the potential computing potential of a desktop computer, desktop, not laptop, meaning that that brain that we have, were it not for the rest of the body dying off so early, that brain that we have was designed to go on forever, assimilating information and functioning.
+He wasn't using much of it at that time. But it was there for him to use. All 200 billion brain cells, each with an average of 50,000 neuron connections to other brain cells. So what that actually means is, when you add, when you multiply all the factors, that gives you eight billion quadrillion years to use your brain capacity, and now a publishing neurologist at the University of Arizona has found that every one of those neuron connections has the potential computing potential of a desktop computer, desktop, not laptop, meaning that that brain that we have, were it not for the rest of the body dying off so early, that brain that we have was designed to go on forever, assimilating information and functioning.
 
 [02:06:40] Art Bell:  
 Too bad our bodies are not. Doctor, hold on. We're at the top of the hour. I promise we'll be more into the phones this coming hour from the High Desert. I'm Art Bell. This is Coast.
@@ -1656,7 +1656,7 @@ Okay, let's address that. John Woodmorappe, a friend of mine, published an entir
 So you're saying they essentially slept through the trip.
 
 [02:26:25] Carl Edward Baugh:  
-Essentially slept through the trip, but I've done research on Noah's Ark. Ed Davis, who died recently, saw Noah's Ark in 1943, or claims to have seen it in 43. The description is that actually there were portholes for refuse disposal, and you take three men, four men, including Noah, Shem, Ham, and Japheth, his sons, and their abilities to shovel the poop of creatures in a stupor, and the potential is absolutely there.
+Essentially slept through the trip, but I've done research on Noah's Ark. Ed Davis, who died recently, saw Noah's Ark in 1943, or claims to have seen it in '43. The description is that actually there were portholes for refuse disposal, and you take three men, four men, including Noah, Shem, Ham, and Japheth, his sons, and their abilities to shovel the poop of creatures in a stupor, and the potential is absolutely there.
 
 [02:27:02] Art Bell:  
 All right, all right, hold on, Dr. Baugh. This is incredible stuff. You've got to admit, and I guess it's all right back where we started from, and we will be back.

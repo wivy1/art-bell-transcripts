@@ -77,7 +77,7 @@ Yeah, absolutely. Television, and you go and scramble for those the next day and
 Really?
 
 [00:07:47] Bryce Zabel:  
-And in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a twenty-one share, which would make you a total hit in the United States, and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain.
+And in Great Britain, for example, where they basically put a show on and leave it on, and we have, I believe, Monday night at nine o'clock is our timeslot in Great Britain. Last I heard, we had a 21 share, which would make you a total hit in the United States, and even in Great Britain, our numbers are as strong as the ER numbers are in Great Britain.
 
 [00:08:08] Art Bell:  
 So, here's what everybody's going to want to know.

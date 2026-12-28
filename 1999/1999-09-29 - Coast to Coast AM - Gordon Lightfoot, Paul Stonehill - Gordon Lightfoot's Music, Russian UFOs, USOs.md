@@ -482,7 +482,7 @@ Yeah.
 It's a tough problem.
 
 [00:34:23] Gordon Lightfoot:  
-It's been here for five billion years. So what is it? Four and a half billion years.
+It's been here for 5 billion years. So what is it? 4.5 billion years.
 
 [00:34:29] Art Bell:  
 So they say. Yes, indeed. You wrote for Barbra Streisand.
@@ -512,7 +512,7 @@ Yeah, it was related to me by the engineer, the next day I was quite amused. I t
 He didn't say why.
 
 [00:35:27] Gordon Lightfoot:  
-He said I can't sing this. So you know you have a thirty-five-piece orchestra and everything sitting there. I was not there for that. I got there the next night and he was doing Stevie Wonder's You Are the Sunshine of My Life.
+He said I can't sing this. So you know you have a 35-piece orchestra and everything sitting there. I was not there for that. I got there the next night and he was doing Stevie Wonder's You Are the Sunshine of My Life.
 
 [00:35:44] Art Bell:  
 Really?

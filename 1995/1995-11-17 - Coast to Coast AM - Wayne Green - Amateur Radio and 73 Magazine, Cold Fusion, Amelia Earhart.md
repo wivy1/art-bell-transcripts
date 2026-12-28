@@ -458,7 +458,7 @@ Oh, by far,
 Yeah. Yeah, sure. Had gone along with the Federal Communications Commission, or even convinced them-I'm not sure which way-to take my privileges as a general class ham and reduce them and create new classes of license. I was so angry. I was so angry, Wayne, when I came back that I used to go on twenty meters and do broadcast anti-ARRL broadcasts. I was so angry at the league, and I remain angry. Dropped my membership, and I'm still angry about that to this day. I mean, I would go make broadcasts on twenty meters. I was so
 
 [00:27:34] Wayne Green:  
-Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors by the name of Mort Kahn W2KR and he was a multi millionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right-
+Well. That was the greatest catastrophe in the history of amateur radio, and it's interesting how it came about. They had one of the board of directors by the name of Mort Kahn W2KR and he was a multimillionaire as a result of having sold his transmitting manufacturing company to Otis Elevator and so he sat on his yacht out in Long Island Sound and became the Hudson Division director from that position he got the the general manager of ARRL fired and right-
 
 [00:28:18] Unknown Speaker 1 (recording):  
 First-time callers call area 702-727-1222.
@@ -1213,7 +1213,7 @@ John, John, John. I'm trying to get my guest back.
 Okay, I'm sorry.
 
 [01:21:20] Art Bell:  
-I've got to go, John. Thank you very much. Have a good morning. I'm trying to get my guest back online. Is what I'm trying to do. Wayne, are you there?
+I've got to go, John. Thank you very much. Have a good morning. I'm trying to get my guest back online, is what I'm trying to do. Wayne, are you there?
 
 [01:21:27] Wayne Green:  
 I am here.
@@ -1531,7 +1531,7 @@ Yes, let me get the radio turned on here, Art.
 Turn it off, please.
 
 [01:32:37] Caller 6:  
-Yes. Good morning, Art, Wayne. I have a question. Perhaps Wayne can follow up on his. I mean, he's quite a fellow at paraphrasing his books. At the ways to cut the federal government back 50%, and with this thing on the Congress not decided, and I understand the people of the country would just as soon see the non essentials cut out. I wonder if he could paraphrase his book.
+Yes. Good morning, Art, Wayne. I have a question. Perhaps Wayne can follow up on his. I mean, he's quite a fellow at paraphrasing his books. At the ways to cut the federal government back 50%, and with this thing on the Congress not decided, and I understand the people of the country would just as soon see the nonessentials cut out. I wonder if he could paraphrase his book.
 
 [01:33:03] Art Bell:  
 All right.

@@ -2483,7 +2483,7 @@ Right. And what I was going to tell you is that my son called me. He's stationed
 Well, whatever it is, there's got to be some kind of answer out there because what's going on is not normal. And instead of being critical, I would think that people presented with this would take the opportunity to do some investigative work on their own, instead of criticizing as irresponsible anybody who would suggest that there might be something going on. What do you think? First-time caller line, you're on the air. Hello.
 
 [03:23:35] Caller 25 (Mark):  
-Hi there, Art. This is Mark KB3CZD in Phillipsburg, Pennsylvania.
+Hi there, Art. This is Mark KB3CZD in Philipsburg, Pennsylvania.
 
 [03:23:40] Art Bell:  
 Well, I'm going to have to bleep that out now. Let it go. What the hell?
@@ -2543,7 +2543,7 @@ I know a lot of people around here have been sick lately. I took sick about a mo
 I'm aware.
 
 [03:25:29] Caller 25 (Mark):  
-So, well, hey, really enjoying your show this evening, and keep up the good work. We love you here in Phillipsburg.
+So, well, hey, really enjoying your show this evening, and keep up the good work. We love you here in Philipsburg.
 
 [03:25:34] Art Bell:  
 Take care, sir.

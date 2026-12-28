@@ -2317,7 +2317,7 @@ Ah, if the sweet point isn't reached someplace in, or you know between 2,000 and
 Well, some dishes will work higher in frequency better than others. The answer is you use your dish on whatever frequency it works and hope for the best.
 
 [03:03:26] Caller 13 (John):  
-Yeah, but I would kind of go for the up to about 3,000, but maybe two to 3,000. I think would be best for the home dish. You know,
+Yeah, but I would kind of go for the up to about 3,000, but maybe 2 to 3 thousand. I think would be best for the home dish. You know,
 
 [03:03:33] H. Paul Shuch:  
 Great if you've got the equipment, go for it.
@@ -2818,7 +2818,7 @@ Yeah, we talked about that earlier. I've got an AOR 3000. You could use one of t
 If your scanner has single sideband mode, it'll work pretty well. If it has FM, it probably wouldn't be suitable. And the reason is FM receivers have limiters which clamp the signal level, and that's great for listening to FM broadcasts, but not very good for interstellar communication.
 
 [03:24:14] Caller 19 (Steve):  
-Well, we're in there a twenty-three-centimeter converter. Hey, Art, I have a question for you, real quick.
+Well, we're in there a 23-centimeter converter. Hey, Art, I have a question for you, real quick.
 
 [03:24:18] Art Bell:  
 Very quickly, sir.

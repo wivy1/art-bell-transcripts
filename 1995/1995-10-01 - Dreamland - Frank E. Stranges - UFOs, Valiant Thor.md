@@ -305,7 +305,7 @@ And when I. Let me just jump ahead to the following Monday. When I got off the p
 Right.
 
 [00:24:39] Frank E. Stranges:  
-And they grilled me for nearly three hours. Finally one special agent said, "Well, they must have visualized something on his shirt because they've seen so many hundreds, maybe thousands of people going back and forth everyday." Now let's get back to the second door. I got in there, walked down the corridor right behind her. She pointed to the outer office. She said, "He's in there." Alright. She said, "God bless you. I'll see you in church tonight." And I said, "I sure hope so." My hand was on the handle, on that door handle, no markings on the door, no number, no ID whatsoever. And the thought struck me, "How do I get out of here?" Then when I swung around and caught up with her and she said, "Do the same thing you did coming in." Which I did. I went back to the door. Opened the door very cautiously. Walked into that room and straight ahead there were two Air Force officers sitting at two flat top desks pushed together and there was a Sergeant in the right hand corner typing. They ignored me as though I were non existent. I coughed. I cleared my throat. I shuffled my feet. I shut the door behind me again. They paid me no mind whatsoever. And then without warning, toward my right, behind me toward my right, here comes the man whose picture I'd been carrying with me for quite a long time. And he's got his right hand outstretched. And he says to me, "Hello Frank. How are you?" Well, Art, started the biggest adventure of my life. And it's just continued. It continues to this day. When he was gone. He left on March 6th, 1960. The same place on the outskirts of Alexandria, Virginia, where his craft touched down. And all this has been written up in Blue Book.
+And they grilled me for nearly three hours. Finally one special agent said, "Well, they must have visualized something on his shirt because they've seen so many hundreds, maybe thousands of people going back and forth everyday." Now let's get back to the second door. I got in there, walked down the corridor right behind her. She pointed to the outer office. She said, "He's in there." Alright. She said, "God bless you. I'll see you in church tonight." And I said, "I sure hope so." My hand was on the handle, on that door handle, no markings on the door, no number, no ID whatsoever. And the thought struck me, "How do I get out of here?" Then when I swung around and caught up with her and she said, "Do the same thing you did coming in." Which I did. I went back to the door. Opened the door very cautiously. Walked into that room and straight ahead there were two Air Force officers sitting at two flat top desks pushed together and there was a Sergeant in the right hand corner typing. They ignored me as though I were nonexistent. I coughed. I cleared my throat. I shuffled my feet. I shut the door behind me again. They paid me no mind whatsoever. And then without warning, toward my right, behind me toward my right, here comes the man whose picture I'd been carrying with me for quite a long time. And he's got his right hand outstretched. And he says to me, "Hello Frank. How are you?" Well, Art, started the biggest adventure of my life. And it's just continued. It continues to this day. When he was gone. He left on March 6th, 1960. The same place on the outskirts of Alexandria, Virginia, where his craft touched down. And all this has been written up in Blue Book.
 
 [00:27:15] Art Bell:  
 Wait, wait, wait, wait. He, I got lost after you greeted him. What did he do?
@@ -2345,10 +2345,10 @@ That's nice.
 OK. Yeah. I wanted to say I think I'm in agreement with you in what you were saying earlier when you said a third of the angels were thrown out of Heaven and then made into devils.
 
 [02:21:42] Frank E. Stranges:  
-That's right. Cast down into the planet earth.
+That's right. Cast down into the planet Earth.
 
 [02:21:47] Caller 19:  
-They come now. OK, here. My theory has been for years that we, that this, the planet earth here is Hell. We are in Hell. We are the people who were thrown to Hell. We just weren't told, uh, told that. But we are suffering in Hell right now. So that to me would make sense.
+They come now. OK, here. My theory has been for years that we, that this, the planet Earth here is Hell. We are in Hell. We are the people who were thrown to Hell. We just weren't told, uh, told that. But we are suffering in Hell right now. So that to me would make sense.
 
 [02:22:18] Frank E. Stranges:  
 You can't tell that to people who are vacationing in Hawaii.
@@ -2357,7 +2357,7 @@ You can't tell that to people who are vacationing in Hawaii.
 No.
 
 [02:22:26] Frank E. Stranges:  
-And other places of the world. You see, Wernher von Braun was asked a question many years ago by one of our committee members, "Sir," he said, before he passed away, "what is your opinion of life on earth as opposed to life on other planets?" Well, he stroked his chin and he said, "Man would have to be an egotistical fool to think he's the only living creature in the entire universe." And he went on to say that, "It's my humble opinion that the planet earth is the insane asylum of the universe."
+And other places of the world. You see, Wernher von Braun was asked a question many years ago by one of our committee members, "Sir," he said, before he passed away, "what is your opinion of life on earth as opposed to life on other planets?" Well, he stroked his chin and he said, "Man would have to be an egotistical fool to think he's the only living creature in the entire universe." And he went on to say that, "It's my humble opinion that the planet Earth is the insane asylum of the universe."
 
 [02:23:18] Art Bell:  
 Hmm.

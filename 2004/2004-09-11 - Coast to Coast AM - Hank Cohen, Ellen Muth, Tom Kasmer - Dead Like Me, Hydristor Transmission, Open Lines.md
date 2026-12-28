@@ -1444,7 +1444,7 @@ Are they coming? They're not coming to get you, huh?
 No, they're coming to take me away, haha.
 
 [01:25:01] Art Bell:  
-That's it. That's what it was. Oh, you've got your lyrics down, that's for sure. Remember that? They're coming to take me away, huh? Well, be careful who you tell about the voices. Would be my advice, or they will be coming to get you. As far as being abnormal, I don't know. I mean, you were just basically telling me you could control your own thoughts. That's not so abnormal. We'll be right back.
+That's it. That's what it was. Oh, you've got your lyrics down, that's for sure. Remember that? They're coming to take me away, huh? Well, be careful who you tell about the voices, would be my advice, or they will be coming to get you. As far as being abnormal, I don't know. I mean, you were just basically telling me you could control your own thoughts. That's not so abnormal. We'll be right back.
 
 [01:26:27] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.

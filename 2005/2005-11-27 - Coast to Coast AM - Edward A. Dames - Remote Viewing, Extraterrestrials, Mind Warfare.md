@@ -648,7 +648,7 @@ Yeah.
 Zarqawi. It's gold bars.
 
 [00:50:04] Edward A. Dames:  
-This one it looks like a Black Bart robbery that we're on to an actual strongbox, and I have two team members who already went on the recon, matched our photographs, our sketches to the area. So we're going back en masse as a team to find this gold, and that'll be right after my clinic in January 20, 21st, 22nd in Nevada, in Las Vegas. So we're looking at probably the first week of February as an entire team to go on site for this strong box. So I apologize it's taken so long. Mostly just mistakes, lessons learned in the field.
+This one it looks like a Black Bart robbery that we're on to an actual strongbox, and I have two team members who already went on the recon, matched our photographs, our sketches to the area. So we're going back en masse as a team to find this gold, and that'll be right after my clinic in January 20, 21st, 22nd in Nevada, in Las Vegas. So we're looking at probably the first week of February as an entire team to go on site for this strongbox. So I apologize it's taken so long. Mostly just mistakes, lessons learned in the field.
 
 [00:50:46] Art Bell:  
 Well, if you really took them off the gold project, I understand why they're ticked at you.
@@ -2064,7 +2064,7 @@ We have not, and I have no desire to do that unless somebody asks me to for a go
 Yeah, you know it's going to be bad.
 
 [02:04:05] Edward A. Dames:  
-I have. I mean, I have a pet. The gold. I. Why should I pull my team and I away from that when we need to go out and get that strong box? That's a good thing.
+I have. I mean, I have a pet. The gold. I. Why should I pull my team and I away from that when we need to go out and get that strongbox? That's a good thing.
 
 [02:04:14] Art Bell:  
 Well, you know, you need to show up here with the gold.

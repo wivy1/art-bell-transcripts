@@ -242,7 +242,7 @@ Well, but let me say, but you bring up a good point. Yes, I definitely no one's 
 That's right.
 
 [00:17:38] Bruce Goldberg:  
-And I will acknowledge that as I have publicly for twenty-some-odd years. However, this is the other factor here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste all the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a super conscious mind tap, as I call it. I will do a self hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep. Because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without-
+And I will acknowledge that as I have publicly for twenty-some-odd years. However, this is the other factor here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste all the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a superconscious mind tap, as I call it. I will do a self hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep. Because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without-
 
 [00:18:20] Art Bell:  
 Hmm.
@@ -550,7 +550,7 @@ Well, but let me say, but you bring up a good point. Yes, I definitely no one's 
 That's right.
 
 [00:47:29] Bruce Goldberg:  
-And I will acknowledge that as I have publicly for twenty-some-odd years. However, this is the other factor here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a super conscious mind tap, as I call it. I will do a self-hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep, because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without-
+And I will acknowledge that as I have publicly for twenty-some-odd years. However, this is the other factor here. When I go to the East Coast, if I'm doing like a TV interview in New York or Chicago, what I will do is I don't like to take a day off and travel. I will always take overnight flight, the red eye flights, as they call them. And what I do is I don't sleep on the plane. I can sleep anywhere, but what I do to rest myself and not have to waste the time because the five-hour flight is really not enough for a full sleep cycle, I will just go into an alpha level. I will use self hypnosis. I will do like a superconscious mind tap, as I call it. I will do a self-hypnotic experience for maybe about an hour and a half, which is equivalent to about six hours of sleep, because every minute in hypnosis or alpha is equivalent to three to four earth minutes, and therefore I get all the rest I need without-
 
 [00:48:11] Art Bell:  
 Hmm.
@@ -592,7 +592,7 @@ Okay. Well, first, one of the keys that I use is naturally the history of you ha
 Now you're talking. But
 
 [00:57:18] Bruce Goldberg:  
-He did he did it. It was reported about 1986 or 87 in the Wall Street Journal of all places, which is fully documented.
+He did he did it. It was reported about 1986 or '87 in the Wall Street Journal of all places, which is fully documented.
 
 [00:57:24] Art Bell:  
 Really?
@@ -1035,7 +1035,7 @@ Um, we we kind of left off at the top of the hour, in the middle of this. In oth
 Well, I can, I can speak for myself, and in fact, you know, when I tape, I do a lot of, as you know, television interviews and radio interviews where I do live regressions on the air and live on tape as well on television. And what I do is, and I love doing that because it shows that it's like you know, it's like being in court. The way I do not ask leading questions. In fact, I will say, where are you? What do you perceive? I don't say you're in 1820 in an English carriage right now, aren't you? See, that's leading. What I I simply say, where are you? What's going on? What do you see? What do you perceive? What's what's happening? And I just ask them the questions, and they give me the answers. So in reality, now, am I thinking? Am I tuning into them psychically? I'll tell you right now, no, because I never get any visions or any intonations what a patient is going to tell me. Patients very often will read my mind. In fact, that telepathy is one of the characteristics of a medium level hypnotic trance.
 
 [01:17:23] Bruce Goldberg:  
-But I can say right now, I do not see auras. I don't have a silver veil over my eyes. I don't have any experience other than strictly clinical, just asking the questions and of course doing the what we call the super conscious mind tap, where I'm training them to access their own higher self. Because the purpose of what I'm doing here is really empowerment. That's why I dislike a lot of the other approaches that are very codependently oriented. Here, what I'm doing is training the patient to be totally independent of me in the shortest amount of time and to go on with their lives and actually to create and maximize their own destiny in the shortest period of time.
+But I can say right now, I do not see auras. I don't have a silver veil over my eyes. I don't have any experience other than strictly clinical, just asking the questions and of course doing the what we call the superconscious mind tap, where I'm training them to access their own higher self. Because the purpose of what I'm doing here is really empowerment. That's why I dislike a lot of the other approaches that are very codependently oriented. Here, what I'm doing is training the patient to be totally independent of me in the shortest amount of time and to go on with their lives and actually to create and maximize their own destiny in the shortest period of time.
 
 [01:17:55] Art Bell:  
 You say you can do that. You've done that on television, right?
@@ -1384,7 +1384,7 @@ Sure.
 Well, okay.
 
 [01:44:53] Bruce Goldberg:  
-Well, first of all, the process of hypnosis is you can identify driving in your car in the freeway or highway and being in a daydream level where you pass by exits that you have done on routine trips and not realize where you are, but not get into an accident. Then you can relate to what hypnosis is like. It's a daydream state. What I do with the patient after I explain what I'm doing first, I get a history from them, what their goals are, and then I describe the techniques that we're going to be using with them, and then I guide them into the initial hypnotic level. Then we'll do usually an age regression and past life regression on the first session, and then we'll follow it up with super conscious mind taps, and then we'll end the therapy with doing progressions into the future of this life, and if the patient is interested, we go into future lives too.
+Well, first of all, the process of hypnosis is you can identify driving in your car in the freeway or highway and being in a daydream level where you pass by exits that you have done on routine trips and not realize where you are, but not get into an accident. Then you can relate to what hypnosis is like. It's a daydream state. What I do with the patient after I explain what I'm doing first, I get a history from them, what their goals are, and then I describe the techniques that we're going to be using with them, and then I guide them into the initial hypnotic level. Then we'll do usually an age regression and past life regression on the first session, and then we'll follow it up with superconscious mind taps, and then we'll end the therapy with doing progressions into the future of this life, and if the patient is interested, we go into future lives too.
 
 [01:45:33] Art Bell:  
 Get all that?

@@ -1206,7 +1206,7 @@ And folks, you know, they take the old refrigerator and they do things like stic
 Right.
 
 [01:18:36] Richard Perez:  
-So we went energy shopping for a refrigerator on the internet, and we paid very close attention to the Energy Star labels and the tests on these refrigerators, we wound up with a 27 cubic foot refrigerator that, in our application, uses 1.5 to 1.6 kilowatt hours of electricity a day. And this is a, you know, in terms of solar electricity, it's about four modules worth of electricity.
+So we went energy shopping for a refrigerator on the internet, and we paid very close attention to the Energy Star labels and the tests on these refrigerators, we wound up with a 27 cubic foot refrigerator that, in our application, uses 1.5 to 1.6 kilowatt hours of electricity a day. And this is a, you know, in terms of solar electricity, it's about four modules' worth of electricity.
 
 [01:19:06] Art Bell:  
 1.5 kilowatts per day. Can you compare that then to the one you had? Well, no, not the one you had, but let's say one that's 15 or 20 years old.

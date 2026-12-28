@@ -1235,7 +1235,7 @@ That was the original thinking, right? That when remember the internet was origi
 Wow.
 
 [02:09:05] Michio Kaku:  
-So you know it was very depressing when I was first on the internet years and years ago, realizing that this was the doomsday telephone system. I was used to rebuild chemical factories and rebuild hospitals after World War II. It was the doomsday device. And then the Cold War ended, and all of a sudden the Pentagon and the National Science Foundation decided to simply let it loose. And that's why we have the internet. Is because the Soviet Union broke up. If the Soviet Union had not broken up, it would still be the top-secret device for scientists to communicate with each other.
+So you know it was very depressing when I was first on the internet years and years ago, realizing that this was the doomsday telephone system. I was used to rebuild chemical factories and rebuild hospitals after World War II. It was the doomsday device. And then the Cold War ended, and all of a sudden the Pentagon and the National Science Foundation decided to simply let it loose. And that's why we have the internet, is because the Soviet Union broke up. If the Soviet Union had not broken up, it would still be the top-secret device for scientists to communicate with each other.
 
 [02:09:45] Art Bell:  
 So, from the seeds of doomsday comes possibly the salvation of humanity.

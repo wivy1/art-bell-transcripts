@@ -173,7 +173,7 @@ Uh huh. Yes. Oh yes. We're famous for it. And the question is, do we ever learn 
 Well, I don't think this is going to go away. Let's put it that way. Again, these are ideals. The world, unfortunately, the world economy does not offer a lot of hope for young people, particularly from the Middle East and some of these other countries, or Middle Eastern people living in Europe, for that matter, and so the recruitment ability of organizations like ISIS or Al Qaeda or you name it-I mean, it doesn't really matter. The whole point is that those young people are frustrated, they're angry, and they're easily motivated to do terrible things, in the belief that they're somehow participating in something romantic, something that's a grand cause and something heroic, and as long as that exists, that's not going to go away.
 
 [00:26:10] Art Bell:  
-Well, again, without respect to a discussion about. Mr. Snowden. Do you think that the twitters of the world should be asked not to propagate this stuff?
+Well, again, without respect to a discussion about Mr. Snowden. Do you think that the twitters of the world should be asked not to propagate this stuff?
 
 [00:26:24] Richard S. Hahn:  
 I don't know how you do that.

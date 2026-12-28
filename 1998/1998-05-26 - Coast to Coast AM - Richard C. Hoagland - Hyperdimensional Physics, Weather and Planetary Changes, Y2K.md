@@ -143,7 +143,7 @@ Yeah, but Richard, they didn't say we presume it was 12 billion light years away
 Because the Big Bang model says if you get that redshift, it has to be due to distance of 12 billion light years. Now,
 
 [00:10:42] Art Bell:  
-Or they didn't say probably. They said twelve billion light years.
+Or they didn't say probably. They said 12 billion light years.
 
 [00:10:47] Richard C. Hoagland:  
 Because everyone in the mainstream community, except people like Tom Van Flandern, assumed the Big Bang is correct. I happen not to. There's a guy who wrote a book called The Big Bang Never Happened, who you should have on your show.
@@ -947,7 +947,7 @@ Okay, we can't get to Mexico right away. We got to start with this the solar mod
 Correct.
 
 [01:08:58] Richard C. Hoagland:  
-Those connections are in the hyperdimensional model, absolutely accurate, and they're based on the idea that if the sun is not a thermonuclear furnace, if in fact its real energy supply is hyper-dimensional. Then you look at the equations and you say, "Okay, what fuels this burning center of the system? This gas ball which is incandescent." And it turned out turns out it is the rotation of the planets around the sun. Now that may sound absolutely silly, because the planets weigh nothing compared to the mass of the sun, right?
+Those connections are in the hyperdimensional model, absolutely accurate, and they're based on the idea that if the sun is not a thermonuclear furnace, if in fact its real energy supply is hyper-dimensional, then you look at the equations and you say, "Okay, what fuels this burning center of the system? This gas ball which is incandescent." And it turned out turns out it is the rotation of the planets around the sun. Now that may sound absolutely silly, because the planets weigh nothing compared to the mass of the sun, right?
 
 [01:09:40] Art Bell:  
 Right.
@@ -1193,7 +1193,7 @@ Linked to other planets, linked to the sun. I mean, you're looking. If you could
 I've heard that, yes.
 
 [01:22:49] Richard C. Hoagland:  
-South Pacific. Yes, well, there has been a huge volcanic field, an incredible eruption discovered by the underwater guys at Lamont-Doherty and other you know deep sea geophysical institutions. Guess where it lives. Where? Nineteen point five south
+South Pacific. Yes, well, there has been a huge volcanic field, an incredible eruption discovered by the underwater guys at Lamont-Doherty and other you know deep sea geophysical institutions. Guess where it lives. Where? 19.5 south
 
 [01:23:08] Art Bell:  
 At where?

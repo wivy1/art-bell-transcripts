@@ -394,7 +394,7 @@ They said it was boring. They said there wasn't enough dialogue. There was some 
 Of course.
 
 [00:22:29] Richard C. Hoagland:  
-And it represents the first major Hollywood reaction. One hundred twenty million is not you know pocket change.
+And it represents the first major Hollywood reaction. 120 million is not you know pocket change.
 
 [00:22:35] Art Bell:  
 No.

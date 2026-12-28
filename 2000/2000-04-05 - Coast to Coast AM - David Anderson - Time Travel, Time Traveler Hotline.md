@@ -2840,7 +2840,7 @@ Oh, probably.
 Is even a better question. I'm not sure. I'm not so sure if I would necessarily agree with that. I do like I said I've spent, Art, I've spent way too much time living in the world of math and physics and analytical science so it's hard for me to talk about some of the other questions but I firmly believe with my little bit of experience in the more of the metaphysical side and the human studying of the human mind that we will see achievement of time travel and other types of capability in the human mind using the human mind at the same time we're seeing more hardware scientific vehicles.
 
 [03:09:40] Art Bell:  
-Yeah, I see the way you're moving, but I mean, if the theory that the universe is an informational construct. Would be accurate, then perhaps a quantum computer could move around in it very easily.
+Yeah, I see the way you're moving, but I mean, if the theory that the universe is an informational construct would be accurate, then perhaps a quantum computer could move around in it very easily.
 
 [03:09:55] David Anderson:  
 It's possible. It's very possible. It might open up new avenues, and I know there's research going on, but you know, I'm not sure. I'm not much more familiar with it than that. I apologize, Art.

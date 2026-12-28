@@ -580,7 +580,7 @@ Did it shiver?
 And the door frame shook.
 
 [00:44:29] Art Bell:  
-Hoo hoo hoo hoo! Ha ha ha ha! I, you know, it would have been so cool to see that. Thank you very much. You know, on video or something. Usually, it's a person in the throes of being occupied by an evil entity of some sort, and it's usually sort of tossed by the priest, right? When it touches somebody with the devil in there, you're on the air. This is Dark Matter. Hello, hello, hello. No, you're not. They got shy, and we just missed them. Is what happened. Hello, you're on the air, Dark Matter.
+Hoo hoo hoo hoo! Ha ha ha ha! I, you know, it would have been so cool to see that. Thank you very much. You know, on video or something. Usually, it's a person in the throes of being occupied by an evil entity of some sort, and it's usually sort of tossed by the priest, right? When it touches somebody with the devil in there, you're on the air. This is Dark Matter. Hello, hello, hello. No, you're not. They got shy, and we just missed them, is what happened. Hello, you're on the air, Dark Matter.
 
 [00:45:11] Caller 12:  
 Hi, Art. Mr. Roswell, see you.
@@ -691,7 +691,7 @@ Oh, it's Premiere Radio.
 Yeah, yeah. And is there any chance that you would be able to get that back? In any way whatsoever?
 
 [00:49:25] Art Bell:  
-No, no way, no way. In fact, they won't even stop playing my Saturday show If they keep playing my Saturday show, I'm gonna sort of keep. I'm gonna send them email and email and email until they tag it with for modern, up to date material. Please tune to Sirius XM 109 after the Saturday show. You know,
+No, no way, no way. In fact, they won't even stop playing my Saturday show. If they keep playing my Saturday show, I'm gonna sort of keep. I'm gonna send them email and email and email until they tag it with for modern, up to date material. Please tune to Sirius XM 109 after the Saturday show. You know,
 
 [00:49:45] Caller 14 (Andy):  
 I would actually love it if you had a 24/7 Art Bell channel on Sirius where you played your live shows, a mix of the old shows. I think would be great.
@@ -1458,7 +1458,7 @@ I've been really curious about this whole Planet X thing. I mean, if Planet X wa
 Well, you don't see the whole planet. You just see, you know, it's like a light, you know. I mean, it's really small, but when you take it when you take the picture, you can see that. Now then, then a few months later, which about two or three months ago, I forget what the guy's name, but he said if you take the picture and get there's a dormant sun with it, and so I was look I was thumbing through my pictures that I got, and I can understand where he was talking about the dormant sun because I have about six of them, and you know, and it's up there. All you got to do, and if you want to Google it, go Google and punch in Planet X. It'll tell you all about that, you know.
 
 [01:38:29] Art Bell:  
-Oh, I know, and I don't. I'm not buying it. I'm sorry. I've been hearing about Planet X since I could read, and that would be a while. People believing that there is a Planet X, and people like this last gentleman who think that Planet X is just basically sitting there in full view. I'm sorry, sir. I just don't buy it. I just don't buy it. Now, could there be a Planet X that would be a rogue planet and would enter our system and cause havoc. Yes, that's certainly a possibility. Astronomically, it's a possibility. But is there a planet X just hanging out there in our system right now? No. No, I don't think so. I just don't think so. You're on Dark Matter. Hello.
+Oh, I know, and I don't. I'm not buying it. I'm sorry. I've been hearing about Planet X since I could read, and that would be a while. People believing that there is a Planet X, and people like this last gentleman who think that Planet X is just basically sitting there in full view. I'm sorry, sir. I just don't buy it. I just don't buy it. Now, could there be a Planet X that would be a rogue planet and would enter our system and cause havoc. Yes, that's certainly a possibility. Astronomically, it's a possibility. But is there a Planet X just hanging out there in our system right now? No. No, I don't think so. I just don't think so. You're on Dark Matter. Hello.
 
 [01:39:26] Caller 29 (John):  
 Hi, Art Bell. How are you?

@@ -29,7 +29,7 @@ All right.
 He worked in with a heavy background research and development.
 
 [00:06:22] Art Bell:  
-All right. Let's see if we can bring him on, Colonel. Are you there? Oh, I fear that we have lost the colonel, and I suspect, Doctor, that what they're doing is changing his phone out as we requested they do, and it may be we're trying to get a better connection. Anyway, I've got a little bit more on the colonel, and I'd like to read it. Former intelligence officer, yes. Part of the Allied occupation forces in Rome from 1944 through 47. At the end of World War II, Operation Paperclip, which brought German rocket scientists to the United States during the Korean War, he served under General MacArthur, and from 1953 through 57 as a member of the National Security Council under President Eisenhower. All of this, by the way, once again, ladies and gentlemen, has been very, very carefully checked out. It was in 1961 that Colonel Corso was appointed chief of the Army's Foreign Technology Division by Lieutenant General Arthur Trudeau. You just heard about that. There, he worked in research and development (R&D), translating classified weapons design plans into defense contracts. It was then, on a certain fateful day, as the colonel tells it, that a file cabinet was wheeled into his office, the contents of which he was asked to examine by Trudeau. Corso was advised the contents were not "quote run-of-the-mill foreign stuff," unquote, and was suggestively told to research the Roswell file before writing up his summary. Among the items in the cabinet, the colonel says he found a mysterious shoebox of tangled wires, a dull grayish silvery foil-like swatch of cloth that he was unable to fold, bend over, tear, or wad up, but that bounced right back into its original shape without any crease. I wonder if any of you recall from the movie that exact description visually. You saw that material in the movie Roswell, and though it was a dramatic reenactment, that was obviously very much like is we have described here. And that is just the beginning. So there are many, many questions. We're going to take an additional break here because we're going to try to get the colonel back on the line again and see if the hotel has his telephone situation worked out. So we'll do that, and with fingers crossed, Colonel Corso, when we return. All right. I think that we may have accomplished our goal. I certainly hope so. I believe now in Las Vegas. Here is Colonel Corso. Are you there, Colonel? He says now we've lost him again. I do not understand that. All right. Let's hold on. Dr. Alexander, are you still there? So we've lost Doctor Alexander as well. Well, well, well. I wonder what's going on here with our telephone system. Doctor, are you there? We may be having difficulties, folks, with our phone system. We're going to try all of this one more time and take one more break and try and get this done. Let's try this one more time, Colonel Corso. Are you there?
+All right. Let's see if we can bring him on, Colonel. Are you there? Oh, I fear that we have lost the colonel, and I suspect, Doctor, that what they're doing is changing his phone out as we requested they do, and it may be we're trying to get a better connection. Anyway, I've got a little bit more on the colonel, and I'd like to read it. Former intelligence officer, yes. Part of the Allied occupation forces in Rome from 1944 through '47. At the end of World War II, Operation Paperclip, which brought German rocket scientists to the United States during the Korean War, he served under General MacArthur, and from 1953 through '57 as a member of the National Security Council under President Eisenhower. All of this, by the way, once again, ladies and gentlemen, has been very, very carefully checked out. It was in 1961 that Colonel Corso was appointed chief of the Army's Foreign Technology Division by Lieutenant General Arthur Trudeau. You just heard about that. There, he worked in research and development (R&D), translating classified weapons design plans into defense contracts. It was then, on a certain fateful day, as the colonel tells it, that a file cabinet was wheeled into his office, the contents of which he was asked to examine by Trudeau. Corso was advised the contents were not "quote run-of-the-mill foreign stuff," unquote, and was suggestively told to research the Roswell file before writing up his summary. Among the items in the cabinet, the colonel says he found a mysterious shoebox of tangled wires, a dull grayish silvery foil-like swatch of cloth that he was unable to fold, bend over, tear, or wad up, but that bounced right back into its original shape without any crease. I wonder if any of you recall from the movie that exact description visually. You saw that material in the movie Roswell, and though it was a dramatic reenactment, that was obviously very much like is we have described here. And that is just the beginning. So there are many, many questions. We're going to take an additional break here because we're going to try to get the colonel back on the line again and see if the hotel has his telephone situation worked out. So we'll do that, and with fingers crossed, Colonel Corso, when we return. All right. I think that we may have accomplished our goal. I certainly hope so. I believe now in Las Vegas. Here is Colonel Corso. Are you there, Colonel? He says now we've lost him again. I do not understand that. All right. Let's hold on. Dr. Alexander, are you still there? So we've lost Doctor Alexander as well. Well, well, well. I wonder what's going on here with our telephone system. Doctor, are you there? We may be having difficulties, folks, with our phone system. We're going to try all of this one more time and take one more break and try and get this done. Let's try this one more time, Colonel Corso. Are you there?
 
 [00:10:17] Philip J. Corso:  
 I'm here.
@@ -314,7 +314,7 @@ Yes. I do know. I asked when I came out. I asked the sergeants on the guard that
 Right.
 
 [00:31:34] Philip J. Corso:  
-I asked, and they said, "Well, they said we talked to the drivers. It came from an air base in New Mexico. There was five trucks, and they were heading for Wright Patterson Air Force Base. The boys were-they had a driver and a co-driver, each truck, and the boys, the soldiers, told the sergeants that, and they reported that back to me. It was on its way. Remember, in those days, about one of the only cross country roads was Route 40.
+I asked, and they said, "Well, they said we talked to the drivers. It came from an air base in New Mexico. There was five trucks, and they were heading for Wright-Patterson Air Force Base. The boys were-they had a driver and a co-driver, each truck, and the boys, the soldiers, told the sergeants that, and they reported that back to me. It was on its way. Remember, in those days, about one of the only cross country roads was Route 40.
 
 [00:32:05] Art Bell:  
 Right.
@@ -1232,7 +1232,7 @@ No, and I did get a letter from, and I don't think he's-if I tell his name-he's 
 Mm-hmm.
 
 [01:30:05] Philip J. Corso:  
-And Wright Pat people were confirmed that finally they said we filled in some of the holes that we were we wondered about all our lives.
+And Wright-Patt people were confirmed that finally they said we filled in some of the holes that we were we wondered about all our lives.
 
 [01:30:16] Art Bell:  
 John-
@@ -1337,7 +1337,7 @@ Colonel, if you had not written this book, you're 82. You're not going to be aro
 Well, I think that most of them are gone, really. Now, remember, most of the people that were working with me were my age. They all had been honed in combat, and that's how we were able to keep the secret. There was a certain affinity between us, and I think that they're mostly all gone because good percentage of them were older than I was. In fact, in the testimony when I testified in front of Congress on missing prisoners, why I told because the families were sitting there. I said that when I met the boys, if them and John come across, they were younger than me. Maybe and I'm 82, and I'm still here. Maybe some of them are still alive. Of course, it was a long shot, but at least it was some hope for the families.
 
 [01:37:08] Art Bell:  
-Sure. At one time, Barry Goldwater asked General LeMay about seeing the secret room, some secret room at Wright Pat Air Force Base.
+Sure. At one time, Barry Goldwater asked General LeMay about seeing the secret room, some secret room at Wright-Patt Air Force Base.
 
 [01:37:19] Philip J. Corso:  
 Yeah.
@@ -1475,7 +1475,7 @@ Well, you there's another thing. Would you have to split the military up? Which 
 That's a good point.
 
 [01:46:28] Philip J. Corso:  
-Because we were the opinion, we were military. We wanted it out, and we gave it out. Some of the Air Force people the same way. Other factions in there don't want to put it out because they're afraid of being labeled kooks and so forth. But I think that gradually some of the new developments I've seen, I think refer back. Now that wing that B two flies, there must be something on anti gravity in there that I know about. But I'm not sure that because I haven't seen it myself. See, and I never bothered. If it's classified, I'm not cleared any longer. I can't go and find out about it. But sometimes I hear from friends of mine.
+Because we were the opinion, we were military. We wanted it out, and we gave it out. Some of the Air Force people the same way. Other factions in there don't want to put it out because they're afraid of being labeled kooks and so forth. But I think that gradually some of the new developments I've seen, I think refer back. Now that wing that B-2 flies, there must be something on anti gravity in there that I know about. But I'm not sure that because I haven't seen it myself. See, and I never bothered. If it's classified, I'm not cleared any longer. I can't go and find out about it. But sometimes I hear from friends of mine.
 
 [01:47:12] Art Bell:  
 You know, when you were given this file cabinet, how long did it take for you to realize what you had on your hands?
@@ -2779,7 +2779,7 @@ Impossible.
 Right, right. So their protection for their technology.
 
 [03:14:03] Art Bell:  
-No, there. It's impossible not to listen to the colonel. and come away. Well, for me, come away believing him.
+No, there. It's impossible not to listen to the colonel and come away. Well, for me, come away believing him.
 
 [03:14:15] Caller 19:  
 Absolutely, a tremendous enlightening.

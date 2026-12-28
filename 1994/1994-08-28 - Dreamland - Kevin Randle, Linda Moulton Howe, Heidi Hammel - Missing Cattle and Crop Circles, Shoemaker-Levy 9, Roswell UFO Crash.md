@@ -399,10 +399,10 @@ General Exon told us some things that, when he first told us them, weren't that 
 Now, with the discovery of the 4602nd, at that point it would have been the 1127th Air Activities Group and Project Moon Dust. That information becomes extremely important because it's clear that the people Exon was talking about were working with the, the 1127th- seventh Air Activities Group.
 
 [00:33:01] Art Bell:  
-So nobody knew that that group was at Wright Pat.
+So nobody knew that that group was at Wright-Patt.
 
 [00:33:04] Kevin Randle:  
-The group was not at Wright Pat. They were at Fort Belvoir, Virginia, in the Washington, D.C., area. They came into Wright-Patterson. He provided them with a Wright-Patterson Air Force airplane. He said they would come in civilian clothes on commercial airliners and then go out investigate the UFOs. So if you had a smart, smart-aleck reporter who tried to trace these guys back, he could trace them back to Wright-Patterson, home of Project Blue Book, and everybody's happy.
+The group was not at Wright-Patt. They were at Fort Belvoir, Virginia, in the Washington, D.C., area. They came into Wright-Patterson. He provided them with a Wright-Patterson Air Force airplane. He said they would come in civilian clothes on commercial airliners and then go out investigate the UFOs. So if you had a smart, smart-aleck reporter who tried to trace these guys back, he could trace them back to Wright-Patterson, home of Project Blue Book, and everybody's happy.
 
 [00:33:27] Art Bell:  
 And that's where it would stop. All right, hold on just a moment, Kevin Randle. We'll be right back to you.

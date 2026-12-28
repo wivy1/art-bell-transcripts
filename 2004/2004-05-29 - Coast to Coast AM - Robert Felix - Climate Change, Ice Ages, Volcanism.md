@@ -938,7 +938,7 @@ During the eruption of Toba, which was a supervolcano like Yellowstone, three-qu
 Three out of four.
 
 [01:32:56] Robert Felix:  
-Three out of four of all plants in the northern hemisphere. So one of the first things I would do is start stockpiling food. As a government, I'd be stockpiling food. As an individual, I'd be stockpiling food. That would be very important because there will be no food supply for a while if this happens. And but then so that's just the first phase, and then you start getting all that snow and all of the cold and all of the rain that's coming with it. It would be just so tough to survive it. It would also almost make your movie look preferable.
+Three out of four of all plants in the Northern Hemisphere. So one of the first things I would do is start stockpiling food. As a government, I'd be stockpiling food. As an individual, I'd be stockpiling food. That would be very important because there will be no food supply for a while if this happens. And but then so that's just the first phase, and then you start getting all that snow and all of the cold and all of the rain that's coming with it. It would be just so tough to survive it. It would also almost make your movie look preferable.
 
 [01:33:42] Art Bell:  
 Yeah. Apparently, it would be much worse than the scenario of a virtual new ice age starting out as it did in The Day After Tomorrow.
@@ -2129,7 +2129,7 @@ I was wondering if I don't know if you're familiar with Earthship style housing.
 I am.
 
 [02:44:05] Caller 16:  
-Yes. I was wondering if Robert knew about that kind of housing. If it was say in the southern Mount Southern Rockies, like down in the Four Corners area. Do you think that would survive that sort of a catastrophe?
+Yes. I was wondering if Robert knew about that kind of housing. If it was say in the southern Mount Southern Rockies, like down in the Four Corners area, do you think that would survive that sort of a catastrophe?
 
 [02:44:24] Art Bell:  
 Well, I would think that the Southwest being relatively okay, at least perhaps so, with what Robert has said, that that kind of housing might be very efficient, right?
