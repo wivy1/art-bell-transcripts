@@ -1967,7 +1967,10 @@ Well, why aren't there more?
 Well, what happened and what was told in there, and when you read the conversations, it goes down conversationally. Meier had problems inside the ship because of some kind of fields that were fogging his film. He did take pictures, and they are on the website, some of them, from one of the ships successfully of two other disks above Switzerland, where he's in the air at about 30,000 feet or whatever it is, 10,000 feet, I don't know. And there's two other craft outside the window of the ship. He has pictures taken in space. He, but again, some of these there's pictures where I can say, okay.
 
 [02:38:12] Art Bell:  
-Well, he could be inside the craft taking a picture of other craft hovering nearby. How come he couldn't photograph inside?
+Well, he could be inside the craft taking a picture of other craft hovering nearby.
+
+[02:38:18] Michael Horn:  
+How come he couldn't photograph inside?
 
 [02:38:19] Michael Horn:  
 Yes. What what the way they did it is they put the camera from if I'm recalling this correctly up to a screen that was showing the outside and he got some clear shots. There may be in Billy's possession some photos of the interiors that he hasn't released. Maybe they're on.

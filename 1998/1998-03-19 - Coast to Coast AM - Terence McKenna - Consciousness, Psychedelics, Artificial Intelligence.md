@@ -139,7 +139,13 @@ Hi. Ah, finally got in.
 You have hum on your phone.
 
 [00:40:08] Caller 2 (Mike):  
-No, it's is it gone now? No. Oh. Art, can you hear me clearly?
+No, it's is it gone now?
+
+[00:40:10] Art Bell:  
+No.
+
+[00:40:10] Caller 2 (Mike):  
+Oh. Art, can you hear me clearly?
 
 [00:40:12] Art Bell:  
 Oh, you're on a portable phone.
