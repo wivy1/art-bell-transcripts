@@ -1216,7 +1216,7 @@ Oh man!
 It is the cheapest kind you can buy.
 
 [01:24:30] Art Bell:  
-It gets a. It gets five stars. Whatever it is.
+It gets five stars. Whatever it is.
 
 [01:24:34] Caller 25:  
 Right on there. I appreciate that, Art. Art, thanks for taking my call. Are you doing? We're still doing the predictions, right?
