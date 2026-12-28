@@ -374,7 +374,7 @@ So it's not the first time this equipment has been there. It's the first time it
 Oh, I understand. What? How in the world have you suddenly regained access to Arecibo?
 
 [00:27:08] Seth Shostak:  
-Well, we, you know, make a request. If there's a long history there, and a lot of it has to do with the fact that this was a NASA program. But you know, we generally speaking rent time on these telescopes. We pay the observatories for the time.
+Well, we, you know, make a request. There's a long history there, and a lot of it has to do with the fact that this was a NASA program. But you know, we generally speaking rent time on these telescopes. We pay the observatories for the time.
 
 [00:27:23] Art Bell:  
 Just like Jodie.

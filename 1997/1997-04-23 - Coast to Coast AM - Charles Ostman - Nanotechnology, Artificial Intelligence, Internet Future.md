@@ -2938,7 +2938,7 @@ All right. This is all kind of overwhelming information.
 Yes.
 
 [03:10:56] Caller 26 (Chris):  
-And being somewhat computer illiterate, it even is more so. But no, just wondering. being able to replicate a lot of things, like we was talking about meat.
+And being somewhat computer illiterate, it even is more so. But I was just wondering, being able to replicate a lot of things, like we was talking about meat.
 
 [03:11:08] Art Bell:  
 Yes.
@@ -2950,7 +2950,7 @@ For instance, wouldn't that make a lot of things obsolete?
 Yes.
 
 [03:11:14] Charles Ostman:  
-I mean, we could discuss that earlier, if that's true.
+I mean, we had discussed that earlier. That's true.
 
 [03:11:15] Art Bell:  
 Yes, it would make. Actually, it would make eventually, at its ultimate, the entire industrialized society.
