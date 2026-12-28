@@ -485,7 +485,7 @@ Yes, I have seen the series and the film. I've also seen very many other reptili
 Yeah, but
 
 [00:46:09] John Rhodes:  
-Small and not intimidating,
+Very small and not intimidating,
 
 [00:46:11] Art Bell:  
 Or even cute. You know, they managed to get E.T. cute,
