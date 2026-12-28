@@ -540,10 +540,10 @@ Yes,
 They mentioned very clearly in the abstract of the paper that most likely what this drive does is that it's pushing against the vacuum fluctuations at the quantum level and here we are right back to some of the equations I wrote that describes matter in that way.
 
 [01:10:17] Art Bell:  
-Okay, please repeat.
+Okay, please repeat. NASA said?
 
 [01:10:21] Nassim Haramein:  
-NASA said that basically what happens is that the density gradient, the change in density from the front of the cone to the back of the cone of this little drive is creating a flow in the structure of space-time in the fluctuations of the vacuum at the quantum level around it. You can think of it as like a fluid.
+That basically what happens is that the density gradient, the change in density from the front of the cone to the back of the cone of this little drive is creating a flow in the structure of space-time in the fluctuations of the vacuum at the quantum level around it. You can think of it as like a fluid.
 
 [01:10:47] Art Bell:  
 Well, there's no minor matter at all. In fact, if you were in space, you would just check me if I'm wrong here. But if what you say is true, you would continually accelerate, right?
