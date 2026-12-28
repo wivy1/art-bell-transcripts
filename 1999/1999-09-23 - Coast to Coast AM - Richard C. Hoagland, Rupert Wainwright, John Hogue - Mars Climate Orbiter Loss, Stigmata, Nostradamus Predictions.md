@@ -402,7 +402,7 @@ No,
 I knew nothing of this, folks.
 
 [00:32:11] Richard C. Hoagland:  
-Tonight, no, the arches know nothing about it.
+Tonight, no, Art's known nothing about it.
 
 [00:32:13] Art Bell:  
 Yeah, that's right. Nothing.
