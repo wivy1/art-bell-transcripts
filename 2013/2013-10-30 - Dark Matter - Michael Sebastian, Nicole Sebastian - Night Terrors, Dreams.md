@@ -1978,7 +1978,7 @@ Anyway, first-time caller, and I've just started listening as well. Love the sho
 Thank you.
 
 [03:08:56] Caller 17 (Heather):  
-My yeah, you're welcome. My question is, they've talked about connecting to past lives, and as well as dreams that are prophesizing future events. But I'm wondering if you can actually connect with future lives as well.
+Yeah, you're welcome. My question is, they've talked about connecting to past lives, and as well as dreams that are prophesizing future events. But I'm wondering if you can actually connect with future lives as well.
 
 [03:09:12] Art Bell:  
 Ooh,
