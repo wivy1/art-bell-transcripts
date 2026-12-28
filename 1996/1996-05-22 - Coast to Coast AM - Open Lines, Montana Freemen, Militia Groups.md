@@ -1257,7 +1257,7 @@ I do.
 Oh, pretty neat stuff, huh?
 
 [01:31:39] Art Bell:  
-Yes, and I'm utterly keeping my mouth shut about it. Thank you very much for the call. Yes, I do. It is. It is. Well, I, I really, really, really can't say anything. I want that motion picture to be a surprise for everybody, and it's going to be. It's definitely going to be. Yeah, individual action, individual responsibility as well, individual freedom, and free men.
+Yes, and I'm utterly keeping my mouth shut about it. Thank you very much for the call. Yes, I do. It is. It is. Well, I really, really, really can't say anything. I want that motion picture to be a surprise for everybody, and it's going to be. It's definitely going to be. Yeah, individual action, individual responsibility as well, individual freedom, and free men.
 
 [01:32:20] Caller 15:  
 Hello there.

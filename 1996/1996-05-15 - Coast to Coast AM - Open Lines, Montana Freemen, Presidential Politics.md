@@ -2443,7 +2443,7 @@ Yeah, that was great.
 Your head is now immortalized.
 
 [02:21:31] Caller 38 (Leon):  
-Yeah, sure it is. Well, I took I took. I'm off work tonight. I usually I work night. I took the magazine to work last night and showed all the guys I work with, and they everybody got a big laugh. I'll tell you. Yeah. Did
+Yeah, sure it is. Well, I took. I'm off work tonight. I usually I work night. I took the magazine to work last night and showed all the guys I work with, and they everybody got a big laugh. I'll tell you. Yeah. Did
 
 [02:21:45] Art Bell:  
 They recognize your head?

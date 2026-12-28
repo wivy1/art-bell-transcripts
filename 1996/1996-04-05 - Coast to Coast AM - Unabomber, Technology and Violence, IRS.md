@@ -1280,7 +1280,7 @@ Did you When did you send the email?
 It was later on this afternoon.
 
 [01:31:25] Art Bell:  
-Well, I'll get it in the morning then. Thank you very much. I'll look forward to that. One world, one card. Healthcare for all. Charge to Uncle Sam. Yes, sir, Easer. Sounds like a good idea. Implementation to begin after Marlon Brando's genome revision. Wildcard line, you're on the air. Hello.
+Well, I'll get it in the morning then. Thank you very much. I'll look forward to that. One world, one card. Healthcare for all. Charge to Uncle Sam. Yes, siree, sir. Sounds like a good idea. Implementation to begin after Marlon Brando's genome revision. Wildcard line, you're on the air. Hello.
 
 [01:31:51] Caller 22 (Russ):  
 Hi, Art. Hello. This is Russ in Los Angeles.
