@@ -3735,7 +3735,7 @@ How you doing?
 Well, I have to tell you, I've been better and I've been worse, but I've never been quite the same.
 
 [03:00:40] Caller 24 (Zach):  
-Okay, that's a good answer, and that's what I expected from you. That was the answer I expected, which is you know, cool.
+Okay, that's a good answer, and that's what I expected from you. Seriously, that was the answer I expected, which is you know, cool.
 
 [03:00:48] Mr. Fidget:  
 Let me ask you a question.
