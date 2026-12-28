@@ -1018,7 +1018,11 @@ No, no, no. I was asking briefly about craters. In other words, are there other 
 [01:36:29] John Cogan:  
 That's right. You just said it. It is. Yeah. It is. Very very striking. It's just a hole in the middle of nowhere. Okay.
 
-Yeah. It and it's probably you know two thirds of all the asteroids that have ever hit the Earth have hit the ocean because the ocean's two thirds of the surface of the Earth,
+[01:36:36] Art Bell:  
+Yeah.
+
+[01:36:37] John Cogan:  
+It and it's probably you know two thirds of all the asteroids that have ever hit the Earth have hit the ocean because the ocean's two thirds of the surface of the Earth,
 
 [01:36:47] Art Bell:  
 Makes sense.
