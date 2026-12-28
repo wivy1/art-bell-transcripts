@@ -1225,7 +1225,7 @@ Big number, huh?
 Yeah, especially what's it been like, couple months?
 
 [01:14:42] Art Bell:  
-Yeah, well, I made it up. You know, I the truth is, I have absolutely no idea. A lot of people, sir. A lot of people.
+Yeah, well, I made it up. You know, the truth is, I have absolutely no idea. A lot of people, sir. A lot of people.
 
 [01:14:53] Caller 19:  
 Oh man! Oh, one more quick question.
