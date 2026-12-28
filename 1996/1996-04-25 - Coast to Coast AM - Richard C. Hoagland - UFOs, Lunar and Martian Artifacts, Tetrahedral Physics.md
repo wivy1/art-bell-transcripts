@@ -3220,7 +3220,7 @@ And it orbits 6,000 miles above Mars, so it was presumed that it would be flying
 All right, first-time caller line, you're on the air with Richard C. Hoagland.
 
 [03:10:06] Caller 13 (Jim):  
-My radio dial.
+My radio down?
 
 [03:10:07] Art Bell:  
 Yes, turn it down, please,
