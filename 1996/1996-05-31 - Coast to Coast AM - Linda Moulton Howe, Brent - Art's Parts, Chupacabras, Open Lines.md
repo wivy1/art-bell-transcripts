@@ -1340,7 +1340,7 @@ Oh, he's just a loser who makes fun of Art and all the listeners. Anyways, Linda
 Yes, there absolutely is. They look a lot alike. West of the Rockies, you're on the air with Linda Moulton Howe.
 
 [01:52:36] Caller 15 (Mike):  
-Hi, Eric. My name is Mike, and my request is to. Not too long ago, I heard you talking with a person, a caller, about a Jacques Cousteau report of a animal similar to the chupacabra on an island. Do you remember that?
+Hi, Art. My name is Mike, and my request is to. Not too long ago, I heard you talking with a person, a caller, about a Jacques Cousteau report of a animal similar to the chupacabra on an island. Do you remember that?
 
 [01:52:55] Linda Moulton Howe:  
 Are you referring to my report?
