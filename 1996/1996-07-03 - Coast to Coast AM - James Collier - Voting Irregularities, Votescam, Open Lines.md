@@ -1162,7 +1162,16 @@ All right.
 And my name is Craig, and I've been an election worker. And I guess I got to find out where they're paying $50 an hour because we get about $5, a little over $5 an hour here.
 
 [01:10:26] James Collier:  
-Not too. What kind of equipment do you use? Paper ballots and pencils. Well, you don't have that thing. Yeah, you got an honest election, probably. I think so.
+Not too. What kind of equipment do you use?
+
+[01:10:29] Caller 5 (Craig):  
+Paper ballots and pencils.
+
+[01:10:31] James Collier:  
+Well, you don't have that thing. Yeah, you got an honest election, probably.
+
+[01:10:35] Caller 5 (Craig):  
+I think so.
 
 [01:10:36] Art Bell:  
 So you're saying they're not all crooked.

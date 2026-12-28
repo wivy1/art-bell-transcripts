@@ -2501,13 +2501,7 @@ Open toad.
 Open toad. Thanks, Barb.
 
 [02:22:43] Caller 45 (Barb):  
-So cheer up. You only got a few
-
-[02:22:45] Art Bell:  
-More minutes.
-
-[02:22:46] Caller 45 (Barb):  
-It'll be better tomorrow.
+So cheer up. You only got a few more minutes. It'll be better tomorrow.
 
 [02:22:47] Art Bell:  
 It it well, it's already a little better, Barb. It's like I hit bottom, and and I and I feel better.
