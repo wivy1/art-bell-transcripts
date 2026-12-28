@@ -1660,7 +1660,19 @@ Okay, and
 Then on such a regular basis that people are almost bored by it.
 
 [02:20:25] Caller 26 (Rob):  
-Yeah, and they're also in what Virginia. Mm-hmm. Yeah, and then Nevada. Mm-hmm. Okay, well, anyways, the theory I got is that okay in Mexico City they have like really bad smog, right?
+Yeah, and they're also in what, Virginia?
+
+[02:20:27] Art Bell:  
+Mm-hmm.
+
+[02:20:28] Caller 26 (Rob):  
+Yeah, and then Nevada?
+
+[02:20:30] Art Bell:  
+Mm-hmm.
+
+[02:20:31] Caller 26 (Rob):  
+Okay, well, anyways, the theory I got is that okay in Mexico City they have like really bad smog, right?
 
 [02:20:37] Art Bell:  
 Yes.
