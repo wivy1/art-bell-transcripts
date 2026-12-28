@@ -427,7 +427,7 @@ But the marvelous thing has been that I've had an opportunity to meet with inter
 Given an opportunity to start all over again, would you pursue the same path?
 
 [00:44:24] Leo Sprinkle:  
-Well, yes. I had a UFO sighting when I was a college student in 1949 at the University of Colorado, and my buddy and I, we didn't know what we were seeing. We tried to think of it as an airplane or a helicopter, and it shattered my notion of Western science. I... To see a flying saucer in daylight was... I hadn't been looking at people who claimed to see UFOs.
+Well, yes. I had a UFO sighting when I was a college student in 1949 at the University of Colorado, and my buddy and I, we didn't know what we were seeing. We tried to think of it as an airplane or a helicopter, and it shattered my notion of Western science. I... To see a flying saucer in daylight was... I had been looking at people who claimed to see UFOs.
 
 [00:44:48] Art Bell:  
 Yes.
