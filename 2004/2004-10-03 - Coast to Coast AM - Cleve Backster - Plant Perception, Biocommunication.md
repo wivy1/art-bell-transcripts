@@ -707,13 +707,13 @@ Cleve, is this repeatable?
 The idea of people being able to see this event on the polygraph, hundreds of people have done that.
 
 [00:53:16] Art Bell:  
-Okay, because okay. So then let's talk for a second. Let's say this is absolute science. I mean, it's absolutely real, which is what you're telling me.
+Okay. So then let's talk for a second. Let's say this is absolute science. I mean, it's absolutely real, which is what you're telling me.
 
 [00:53:25] Cleve Backster:  
 Absolutely.
 
 [00:53:26] Art Bell:  
-Then, what do you attribute the spike to? Other, I mean, we can bandy around things like, well, the plant read my mind.
+Then, what do you attribute the spike to? I mean, we can bandy around things like, well, the plant read my mind.
 
 [00:53:36] Cleve Backster:  
 Yes.
