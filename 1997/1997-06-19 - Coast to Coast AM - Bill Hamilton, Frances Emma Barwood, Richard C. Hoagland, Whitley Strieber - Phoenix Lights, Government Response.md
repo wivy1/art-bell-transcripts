@@ -572,7 +572,7 @@ I found the exception that didn't work.
 Pathfinder suddenly didn't work. For it to arrive on July 4th, didn't fit. Nothing fit. Nothing worked. For it to work, Pathfinder would have to arrive, not on the 4th, but on the 20th. And you said last night.
 
 [01:01:18] Richard C. Hoagland:  
-Well, I ran the 20th, and this is why I ran the 20th, because everything else about Pathfinder is tetrahedral. It is the encapsulation, the epitomization, of this whole nineteen point business.
+Well, I ran the 20th, and this is why I ran the 20th, because everything else about Pathfinder is tetrahedral. It is the encapsulation, the epitomization, of this whole 19.5 business.
 
 [01:01:30] Art Bell:  
 Yes, sir.
