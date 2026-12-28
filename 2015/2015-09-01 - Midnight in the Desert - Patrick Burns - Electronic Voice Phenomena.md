@@ -1509,7 +1509,7 @@ Yes. Yes.
 The voices were kind of squeaky.
 
 [01:47:36] Patrick Burns:  
-Those are when you're hearing that trickling sound. That's a that's. Those are called artifacts. When you apply noise reduction to an audio file to clean it up to get rid of some of that background hiss, it's not 100% effective, and you will have remnants that that remain that are called artifacts. It doesn't remove all the voice, and it can very, very frequently sound like water running, or it'll sound like wind chimes, or like you said, birds chirping.
+Those are when you're hearing that trickling sound. Those are called artifacts. When you apply noise reduction to an audio file to clean it up to get rid of some of that background hiss, it's not 100% effective, and you will have remnants that that remain that are called artifacts. It doesn't remove all the voice, and it can very, very frequently sound like water running, or it'll sound like wind chimes, or like you said, birds chirping.
 
 [01:48:05] Art Bell:  
 Marcy, what are you listening on?

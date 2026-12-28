@@ -1207,7 +1207,7 @@ Actually, I'm in Phelan, California.
 Okay.
 
 [01:18:30] Caller 1:  
-And my, I actually have two questions. Is that all right?
+And I actually have two questions. Is that all right?
 
 [01:18:32] Art Bell:  
 Sure.

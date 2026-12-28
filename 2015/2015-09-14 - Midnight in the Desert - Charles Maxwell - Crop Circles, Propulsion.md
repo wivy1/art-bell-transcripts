@@ -524,7 +524,7 @@ Okay, so I'm headed my own website right now. I'm going to click on your picture
 Yeah. So I believe what you're looking at is 2009, the sanctuary, and it's called the sanctuary because it came down next to a very old little stone monument that's in a field known as the sanctuary. So that one had blown nodes. Very interesting.
 
 [00:57:36] Art Bell:  
-Very interesting indeed. However, I what would I have to do now to see the rendering, the final rendering that came from.
+Very interesting indeed. However, what would I have to do now to see the rendering, the final rendering that came from.
 
 [00:57:49] Charles Maxwell:  
 What do you mean for your own? If you wanted to do it at home, you would just need simple Autodesk software.
