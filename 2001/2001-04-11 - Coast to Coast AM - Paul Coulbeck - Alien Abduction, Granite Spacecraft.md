@@ -2369,7 +2369,7 @@ This is George up in Toronto.
 Yes. Oh, you're in Toronto.
 
 [02:23:53] Caller 8 (George):  
-I'm in Toronto, and storms are starting to move in right now. Thunder and lightning all over the place. One thing I want to welcome you back in your ways.
+I'm in Toronto, and storms are starting to move in right now. Thunder and lightning all over the place. One thing I want to welcome you back on the airwaves.
 
 [02:24:04] Art Bell:  
 Oh, thank you.
