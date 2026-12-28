@@ -1514,13 +1514,7 @@ Not necessarily constitute permission for us to proceed because we still know ce
 Well, you're not going, Jack. You're not going to make it through this process without breaking open the whole.
 
 [02:35:28] Jack Shulman:  
-Of course, you're right.
-
-[02:35:30] Art Bell:  
-So you're going to have to blow it wide open.
-
-[02:35:32] Jack Shulman:  
-We're not only going to blow it wide open, but I'm beginning. You know, I get a little bit feisty every once in a while, and I'm beginning to think maybe we should start taking a look at some of the things that might take us either too long or not be as valuable, and just start releasing them.
+Of course, you're right. So you're going to have to blow it wide open. We're not only going to blow it wide open, but I'm beginning. You know, I get a little bit feisty every once in a while, and I'm beginning to think maybe we should start taking a look at some of the things that might take us either too long or not be as valuable, and just start releasing them.
 
 [02:35:44] Linda Moulton Howe:  
 Well, Jack, do you have any way of conclusively proving right now that you are dealing with non-human advanced technology?
