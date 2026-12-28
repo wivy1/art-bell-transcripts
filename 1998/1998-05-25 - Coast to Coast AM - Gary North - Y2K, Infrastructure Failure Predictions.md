@@ -1943,7 +1943,7 @@ It is impossible, sir.
 It is not impossible.
 
 [02:34:00] Gary North:  
-They would have done it. It cannot be done in the time remaining.
+If it were not impossible, they would have done it. It cannot be done in the time remaining.
 
 [02:34:04] Caller 14 (Grant):  
 Okay, are we talking about a government conspiracy here too?
