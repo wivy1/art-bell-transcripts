@@ -692,7 +692,13 @@ And at one point, a full apparition formed-a body, a full, well, not full-bodied
 You saw this.
 
 [01:09:57] Barry Taff:  
-We all saw this. You all fired off hundreds and hundreds of frames of film. This was before there were portable video equipment, so we didn't have that.
+We all saw this.
+
+[01:09:58] Art Bell:  
+You all saw-
+
+[01:09:59] Barry Taff:  
+[unclear] fired off hundreds and hundreds of frames of film. This was before there were portable video equipment, so we didn't have that.
 
 [01:10:06] Art Bell:  
 Might a person ask how the hell you managed to stand there with an apparition right in front of you? Now, I understand that you're professionals, but even at that, how do you stand your ground? I'd be gone.
