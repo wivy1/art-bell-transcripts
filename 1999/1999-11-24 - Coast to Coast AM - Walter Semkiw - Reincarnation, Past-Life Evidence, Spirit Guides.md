@@ -98,7 +98,7 @@ Well, sir. Sir, where you have big skies, you have big contrails.
 Contrails,
 
 [00:20:03] Art Bell:  
-You know it. Yeah. And it's still ongoing. In fact, actually, in Montana, I would think with the view and vista you have, you could see the contrails slowly oozing from the sky for literally hundreds of miles.
+You know it. Yeah. And it's still ongoing. In fact, actually, in Montana, I would think with the view and vista you have, you could see the chemtrails slowly oozing from the sky for literally hundreds of miles.
 
 [00:20:17] Caller 1 (Mike):  
 I got to tell you something interesting. I got the notion of how to get some public officials' attention. I went to the Flathead County Sheriff's Department and asked to speak to their emergency response coordinator.

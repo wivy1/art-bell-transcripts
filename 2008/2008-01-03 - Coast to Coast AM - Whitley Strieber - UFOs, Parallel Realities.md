@@ -305,7 +305,7 @@ Hey, how's it going?
 Very well, sir.
 
 [00:29:42] Caller 4:  
-You're an environmentalist. What did you say?
+You're an environmentalist, would you say?
 
 [00:29:44] Art Bell:  
 I would say yes.

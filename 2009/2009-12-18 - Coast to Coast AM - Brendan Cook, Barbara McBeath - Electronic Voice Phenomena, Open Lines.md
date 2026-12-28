@@ -62,7 +62,7 @@ There's one other note here, and that is, Art, are you set up to receive Fast Bl
 Tomorrow night, Ian Punnett is going to be filling in for. Well, he's not filling in for anybody. He's just tomorrow night. So, Ian Punnett, hi there, buddy. What do you got online for tomorrow night?
 
 [00:21:57] Ian Punnett:  
-Hey, Art. Of you- of all the many things you've done in all of these many years, have you ever written a novel?
+Hey, Art. Of all the many things you've done in all of these many years, have you ever written a novel?
 
 [00:22:05] Art Bell:  
 No, and I'm sorely tempted, Ian.

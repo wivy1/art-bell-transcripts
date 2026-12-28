@@ -42,10 +42,10 @@ Your dog.
 Oh, we haven't named her yet.
 
 [00:19:25] Caller 1:  
-Well, I thought I'd suggest a name, Nevada Bell, with an E on the end, Bell with an E. Yeah.
+Well, I thought I'd suggest a name, Nevada Bell, with an E on the end, Bell with an E.
 
 [00:19:29] Art Bell:  
-Bell. Yeah. That's you know a lot of people suggested the name Bell. Actually, she's doing really well. You know, we went out and we bought her a doghouse, a prefab doghouse. Oh boy. And what she's been doing, we've got some construction going on here in our yard, and we checked the doghouse earlier tonight. And she loves it. She stays in there when it's rainy or windy or you know at night. She goes into her doghouse, loves it. But we checked her doghouse, and there were there was every manner of construct. There was a hammer in there. There was a big ball of twine in there. There were just about you know there she's stealing things from these construction guys, and putting them in her doghouse as a cache of whatever mercy. So she's doing fine.
+Yeah, Belle, like the Memphis Belle. Yeah. That's you know a lot of people suggested the name Bell. Actually, she's doing really well. You know, we went out and we bought her a doghouse, a prefab doghouse. Oh boy. And what she's been doing, we've got some construction going on here in our yard, and we checked the doghouse earlier tonight. And she loves it. She stays in there when it's rainy or windy or you know at night. She goes into her doghouse, loves it. But we checked her doghouse, and there were there was every manner of construct. There was a hammer in there. There was a big ball of twine in there. There were just about you know there she's stealing things from these construction guys, and putting them in her doghouse as a cache of whatever mercy. So she's doing fine.
 
 [00:20:25] Caller 1:  
 Art, yes, you get that cassette I sent you?

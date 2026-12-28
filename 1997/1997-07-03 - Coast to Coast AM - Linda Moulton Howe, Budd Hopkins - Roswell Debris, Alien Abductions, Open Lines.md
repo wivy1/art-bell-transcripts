@@ -666,7 +666,13 @@ All right, listen, we're at the top of the hour. Okay, it's been a long break. C
 Well, actually, if I could give the phone back to Linda here, I tell you why I'm really running out of steam fast.
 
 [01:26:34] Art Bell:  
-All right, I understand. Very long day. All right, let's take this up another time. All right, let's indeed do that. In fact, I think we've got you scheduled for a Dreamland somewhere down the line. Budd, thank you, and if you would hand the phone back to Linda, we'll check with her when we come back at the top of the hour.
+All right, I understand.
+
+[01:26:35] Budd Hopkins:  
+Very long day. All right, let's take this up another time.
+
+[01:26:37] Art Bell:  
+All right, let's indeed do that. In fact, I think we've got you scheduled for a Dreamland somewhere down the line. Budd, thank you, and if you would hand the phone back to Linda, we'll check with her when we come back at the top of the hour.
 
 [01:26:48] Budd Hopkins:  
 Well, I certainly shall, and I really appreciate this. Thank you very much,
