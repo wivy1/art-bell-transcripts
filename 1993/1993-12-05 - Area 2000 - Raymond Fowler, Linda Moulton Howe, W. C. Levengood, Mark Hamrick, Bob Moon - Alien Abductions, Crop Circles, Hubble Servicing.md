@@ -165,7 +165,7 @@ Is that better?
 As a matter of fact, it is.
 
 [00:17:45] Raymond Fowler:  
-Can we go again a little bit? Oh, we'll better leave it alone, I guess.
+Here we go again a little bit. Oh, we'll better leave it alone, I guess.
 
 [00:17:48] Art Bell:  
 Okay. Well, we'll see if it clears up. If it doesn't, at some point I'll simply redial the number and we'll reconnect, Ray. Welcome to the program.

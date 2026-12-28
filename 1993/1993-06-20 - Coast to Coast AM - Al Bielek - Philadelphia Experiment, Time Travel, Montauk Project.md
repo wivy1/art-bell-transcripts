@@ -976,10 +976,10 @@ Portland,
 Oregon. Okay. Any other questions?
 
 [01:39:59] Caller 5:  
-Ah, that's fine.
+Ah, that's fine. Thanks very much.
 
 [01:40:01] Art Bell:  
-Thanks very much. Thank you very much, and good morning. This, yes, you're beginning to get a bit metaphysical on us now, Al, but you say I'm sure it all winds together.
+Thank you very much, and good morning. This, yes, you're beginning to get a bit metaphysical on us now, Al, but you say I'm sure it all winds together.
 
 [01:40:11] Al Bielek:  
 It all locks together, but I'll try to keep it to hard science and things which are directly observable.
