@@ -387,7 +387,7 @@ Well, there's another direction we could be heading to. I mean, and I think that
 Yes, yes, yes, yes.
 
 [01:05:01] Jim Elvidge:  
-I don't know that they will still be sentient in the sense that we are. They because there was a good paper written recently by I can't remember the name of the individual.
+I don't know that they will still be sentient in the sense that we are. Because there was a good paper written recently by I can't remember the name of the individual.
 
 [01:05:14] Art Bell:  
 It doesn't matter as long as they think they're sentient.

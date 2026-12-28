@@ -2523,7 +2523,7 @@ And when you have that, there's enough information in a perspective picture of t
 You know that actually makes sense. In other words, we rarely, almost never, see a directly looking down photograph, do we?
 
 [02:28:14] Caller 29:  
-Yes, but if you the thing is, if you reconstruct the straight looking down photograph,
+Yes, but the thing is, if you reconstruct the straight looking down photograph,
 
 [02:28:18] Art Bell:  
 I get it. Yeah, yeah, yeah, yeah. I get it.
