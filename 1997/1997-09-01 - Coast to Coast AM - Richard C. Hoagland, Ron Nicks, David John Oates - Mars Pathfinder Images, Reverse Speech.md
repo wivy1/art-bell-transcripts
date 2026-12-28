@@ -242,13 +242,13 @@ All right. Well, read your book and maybe do an interview with you.
 All right. Yeah, I think you probably would after you read the book, sir.
 
 [00:30:12] Art Bell:  
-All right. Thank you very much and take care. It seems to me you cannot have your a godly cake and eat it too. In this case, if there is a code there and that code was put in there by man, then the words had to be manipulated by man. Am I wrong? East of the Rockies, you're on the air. Good morning. Good morning, Earl. It's great to have you back on the air for us.
+All right. Thank you very much and take care. It seems to me you cannot have your a godly cake and eat it too. In this case, if there is a code there and that code was put in there by man, then the words had to be manipulated by man. Am I wrong? East of the Rockies, you're on the air. Good morning.
 
-[00:30:40] Caller 4 (Earl):  
-Good to be here.
+[00:30:38] Caller 4 (Earl):  
+Good morning, Earl. It's great to have you back on the air for us.
 
-[00:30:41] Art Bell:  
-You're on.
+[00:30:40] Art Bell:  
+Good to be here. You're on.
 
 [00:30:42] Caller 4 (Earl):  
 One question I keep in the website. It looks fantastic the way that you worked it.
