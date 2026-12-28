@@ -821,7 +821,7 @@ Okay, I'm yelling.
 All right. Good.
 
 [01:36:32] Caller 6 (Peter):  
-All right. I listened to your show on Dreamland with Stan Johnson.
+Art, I listened to your show on Dreamland with Stan Johnson.
 
 [01:36:40] Art Bell:  
 Yes.

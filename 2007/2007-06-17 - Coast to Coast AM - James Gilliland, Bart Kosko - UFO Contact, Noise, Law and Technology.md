@@ -1066,7 +1066,7 @@ Well, and Einstein shared your intuition. I think I understand that. You know, w
 Do you have any sense of how these two particles act in concert without communication that we're able to detect?
 
 [01:50:08] Bart Kosko:  
-I can give you the mathematically. I can do it over the phone, but I understand mathematically. Intuitively, I really don't. You just you learn the properties of entanglement, what to expect, how to manipulate the equations, and you know that to the extent these things have been tested or approximately tested, it's come up so far so good. But I don't think anyone has that what we'd all like to see that next layer down, so called hidden variables explanation of it.
+I can give you the mathematical - I can do it over the phone, but I understand mathematically. Intuitively, I really don't. You just you learn the properties of entanglement, what to expect, how to manipulate the equations, and you know that to the extent these things have been tested or approximately tested, it's come up so far so good. But I don't think anyone has that what we'd all like to see that next layer down, so called hidden variables explanation of it.
 
 [01:50:31] Art Bell:  
 There's got to be something somewhere. There just has to be.

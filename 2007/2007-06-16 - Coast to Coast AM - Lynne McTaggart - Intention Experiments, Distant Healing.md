@@ -1392,7 +1392,7 @@ Isn't that something? Isn't that something?
 Yeah, so I thought that was really interesting. It was all about being, you know, all about sort of a coherence of an energy coherence, basically with the whole community. I did want to say something about this sort of mental rehearsal. What's interesting to me is that it seems in sport the brain is a little bit dumb, if you will. I mean, it's an amazing organism, but it can't distinguish between action and thought. And so they found in studies that when somebody has a mental rehearsal of something, that signals the same muscles in the body as if you were actually carrying out the sport itself. And so that's why these sports champions do this because it's like they lay down the tracks ahead of time. They lay down the neuronets ahead of time, and that their body works faster then when they're actually going through the sport.
 
 [02:09:57] Art Bell:  
-Make makes absolute sense to me, Bob in California. You're on with Lynne McTaggart. Good morning.
+Makes absolute sense to me, Bob in California. You're on with Lynne McTaggart. Good morning.
 
 [02:10:03] Caller 12 (Bob):  
 Well, good morning, Art and Lynne. My question is about entanglement theory, but I just wanted to say we just sort of proved a thing here, projected intention. Did you hear that I was hung up on when I first called in and redialed and got through?

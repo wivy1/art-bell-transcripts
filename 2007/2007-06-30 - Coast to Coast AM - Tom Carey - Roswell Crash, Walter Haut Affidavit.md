@@ -620,7 +620,7 @@ Yes, exactly. And along the way, three occupants were blown out and landed two a
 Tom, how detailed a description of the occupants do we have? What what what is the best?
 
 [01:11:13] Tom Carey:  
-They're they're all they are all the same.
+They are all the same.
 
 [01:11:16] Art Bell:  
 They're all the same.
@@ -635,7 +635,13 @@ How many witnesses are we talking about when you say they're all the same? How m
 Oh, geez, I'd have to sit down. I mean, it's like over 10, maybe 20. I'd have to sit down and just add them up.
 
 [01:11:40] Art Bell:  
-10 to 20, somewhere in there. That's a lot of people. Yes. All right. Can you give me your best shot at describing what they described, please?
+10 to 20, somewhere in there. That's a lot of people.
+
+[01:11:42] Tom Carey:  
+Yes.
+
+[01:11:43] Art Bell:  
+All right. Can you give me your best shot at describing what they described, please?
 
 [01:11:49] Tom Carey:  
 Yes. Three and a half to four feet tall, maybe 40 pounds. Very frail, but the overwhelming, the overriding feature is the large head. Everyone describes a large, hairless head, shaped like an inverted pear or an inverted egg. Slightly slanted eyes, not like these big black ovals that you see, you know, in the abduction
