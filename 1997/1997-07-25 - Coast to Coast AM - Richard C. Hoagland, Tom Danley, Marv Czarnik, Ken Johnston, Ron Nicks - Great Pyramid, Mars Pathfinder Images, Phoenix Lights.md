@@ -1145,7 +1145,7 @@ I've had phone calls coming in from the people out here, both us and our sister 
 Oh my. Can you guess an altitude?
 
 [01:44:12] Caller 1 (John):  
-Ah, I would say cloud cover is probably around seven thousand. It's pretty high clocked over here.
+Ah, I would say cloud cover is probably around seven thousand. It's pretty high cloud cover here.
 
 [01:44:17] Richard C. Hoagland:  
 Now, how do we know they're not coming from the ground?
