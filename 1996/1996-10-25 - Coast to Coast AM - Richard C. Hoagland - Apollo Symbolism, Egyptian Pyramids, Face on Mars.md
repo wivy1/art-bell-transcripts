@@ -1369,11 +1369,8 @@ So he's there,
 [01:38:01] Richard C. Hoagland:  
 And the fact that he has not responded as he said he would means, as George used to say, that he may be in deeper doo doo than he thought.
 
-[01:38:09] Art Bell:  
-And
-
 [01:38:11] Richard C. Hoagland:  
-I warned him. And you see, the problem of being a prophet is that people don't listen to you. It's very difficult sometimes to know what's going to happen because you know you keep being told, "Oh, come on, it can't be that way."
+And I warned him. And you see, the problem of being a prophet is that people don't listen to you. It's very difficult sometimes to know what's going to happen because you know you keep being told, "Oh, come on, it can't be that way."
 
 [01:38:23] Richard C. Hoagland:  
 You're seeing things. You're one of those conspiracy theorists. Well, the history of the human race is the history of conspiracy. That's what's so disingenuous about all the discussion of conspiracy these days by the mainstream is because we wouldn't be here without conspiracy. There are positive and negative conspiracies. Conspiracy simply means to breathe together, conspirituto.

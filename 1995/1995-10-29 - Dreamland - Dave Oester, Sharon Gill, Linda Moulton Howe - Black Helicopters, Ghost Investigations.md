@@ -462,7 +462,7 @@ Sure.
 When we go into a place to investigate, now we're amateurs, okay? We learn all the time as we, every time we do an investigation, we learn a little bit more. We take in with us the electromagnetic field meter. We take in a sound level meter for measuring your sub-audio ranges, and then the higher end. We also take in a temp - a thermometer that will measure instead of a digital readout, because you do get a temperature drop or an increase in temperature whenever an entity is present.
 
 [00:31:52] Art Bell:  
-Typically, one, or is there a typical?
+Typically what? Or is there a typical?
 
 [00:31:55] Dave Oester:  
 There isn't really a typical. I recall one story when we were down at the Liberty Theater in Astoria that has three ghosts that haunts them, and upstairs balcony and one of the chairs with wooden arms. Whenever someone sits in it, those arms get extremely hot, and so there the temperature increases, and yet down in the basement, when you're down there, and we'd go down there to change the infrared film, it was - it got extremely cold, the point where you felt like the chills were coming on.
