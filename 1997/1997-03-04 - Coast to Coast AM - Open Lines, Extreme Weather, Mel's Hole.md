@@ -3496,7 +3496,7 @@ The Magic Christian. Calling you from San Buenaventura. The good trip.
 Ah, yes, sir.
 
 [02:31:27] Caller 50 (Magic Christian):  
-Ventura by the sea. First of all, I want correct a mistake that I made when I talked to you last night.
+Ventura by the sea. First of all, I want to correct a mistake that I made when I talked to you last night.
 
 [02:31:32] Art Bell:  
 You made a mistake.

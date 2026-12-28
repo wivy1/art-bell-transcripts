@@ -2756,7 +2756,7 @@ They could be tumbling,
 Spinning, tumbling.
 
 [03:11:43] Caller 14:  
-Yeah, that's definitely. Stay stationary and back at the Hale-Bopp.
+Yeah, that's what it is. Would it stay stationary in back of Hale-Bopp?
 
 [03:11:47] Richard C. Hoagland:  
 Well, it would only appear stationary for a few moments, but as remember, they're moving at six thousand miles an hour, twenty-two thousand three hundred. So

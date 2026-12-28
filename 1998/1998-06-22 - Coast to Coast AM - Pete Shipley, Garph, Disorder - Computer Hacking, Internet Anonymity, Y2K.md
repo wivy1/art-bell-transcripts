@@ -5264,7 +5264,7 @@ All right. Thanks.
 Yeah. Listen, I was just wondering. When are you going to have Loreena McKennitt on? If any news about that.
 
 [04:46:11] Art Bell:  
-She is taking about a six-month hiatus. Which I completely and absolutely understand. You get to the point with the press where you've had it up to here and you can't handle anymore. And so she's taking about six months off. She had a really grueling tour.
+She is taking about a six-month hiatus. Which I completely and absolutely understand. You get to the point with the press where you've had it up to here and you can't handle it anymore. And so she's taking about six months off. She had a really grueling tour.
 
 [04:46:28] Caller 51 (Alex):  
 Oh.
