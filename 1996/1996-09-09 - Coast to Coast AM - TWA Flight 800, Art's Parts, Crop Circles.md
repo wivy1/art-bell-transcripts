@@ -1344,7 +1344,7 @@ A djed pillar.
 A djed pillar.
 
 [01:18:02] Caller 16:  
-Yes, it has. It's a tall pillar. They had ceremonies and festivals for raising the djed pillar, and Osiris is said to have raised the jet pillar.
+Yes, it has. It's a tall pillar. They had ceremonies and festivals for raising the djed pillar, and Osiris is said to have raised the djed pillar.
 
 [01:18:13] Art Bell:  
 What is it?
