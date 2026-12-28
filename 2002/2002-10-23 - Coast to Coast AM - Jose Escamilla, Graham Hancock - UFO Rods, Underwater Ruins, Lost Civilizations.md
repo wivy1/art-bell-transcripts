@@ -543,7 +543,7 @@ I'm absolutely 100% certain, and so are many scientists that this is a man-made 
 Who were the Jomon?
 
 [01:12:45] Graham Hancock:  
-Well, the Jomon are they're recognised by archaeologists as mysterious in one respect. They are thought to have been rather simple hunter-gatherers, but 16,000 years ago they were the first people in the world to invent pottery, and that has always been an oddity. Why would hunter-gatherers, at a very supposedly a very simple level of development, have come up with this invention, the very useful invention to mankind, at least 5,000 years before anybody else known to history did so?
+Well, the Jomon, they're recognised by archaeologists as mysterious in one respect. They are thought to have been rather simple hunter-gatherers, but 16,000 years ago they were the first people in the world to invent pottery, and that has always been an oddity. Why would hunter-gatherers, at supposedly a very simple level of development, have come up with this invention, the very useful invention to mankind, at least 5,000 years before anybody else known to history did so?
 
 [01:13:13] Art Bell:  
 Well, because after you've hunted and gathered, you've got to put it in something.

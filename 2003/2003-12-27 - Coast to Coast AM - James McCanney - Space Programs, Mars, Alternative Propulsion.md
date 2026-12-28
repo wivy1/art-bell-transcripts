@@ -1187,7 +1187,7 @@ So we're talking vast, a vast, and that's just a dribble of the energy we're tal
 Yes, but is the ionosphere directly feeding that hurricane with the amount of power, or is the Earth dynamic really what's providing all the energy differential? You know, the hot and the cold air and the whole mass. In other words, it might get started from there, but certainly it is not directly and totally fed from there.
 
 [01:34:08] James McCanney:  
-Well, there's a lot of confluence of energy sources, let's say, but it's the major source of energy has to be that that source of electrical current because we see these elves and sprites above thunderstorms and hurricanes.
+Well, there's a lot of confluence of energy sources, let's say, but it's the major source of energy has to be that source of electrical current because we see these elves and sprites above thunderstorms and hurricanes.
 
 [01:34:28] Art Bell:  
 We do indeed,

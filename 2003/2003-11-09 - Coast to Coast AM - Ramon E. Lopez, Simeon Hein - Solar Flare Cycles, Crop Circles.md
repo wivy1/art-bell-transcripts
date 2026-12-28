@@ -88,7 +88,7 @@ Yeah, I just saw it recently, and I thought, you know, when I got it, I thought,
 It was a goof. I enjoyed watching the movie, but I've got to tell you, the science was all wrong. All wrong. All wrong. Well, the unobtainium. Part of my pleasure was sort of laughing at some of the stuff. I mean, it's kind of cool to have people talking about space weather and magnetospheres and such in science fiction movies, but unfortunately, they got the science all wrong. But there's a lot.
 
 [00:12:35] Art Bell:  
-Let's try a question then, based perhaps on a little bit of that. When, let's say, we have one of these mega flares and she's pointed right at Earth, and boom, it hits the Earth, and it hits the magnetic field. What does it when it hits the magnetic field? What does that do to the magnetic field when it really gets hit hard?
+Let's try a question then, based perhaps on a little bit of that. When, let's say, we have one of these mega flares and she's pointed right at Earth, and boom, it hits the Earth, and it hits the magnetic field. When it hits the magnetic field, what does that do to the magnetic field when it really gets hit hard?
 
 [00:12:54] Ramon E. Lopez:  
 Well, it compresses the Earth's magnetic field, but that's not really. It's not the actual pressure of the blast that's important. It's a more subtle thing. It's how much magnetic field is in the cloud that came from the sun, and what direction was that magnetic field pointing?

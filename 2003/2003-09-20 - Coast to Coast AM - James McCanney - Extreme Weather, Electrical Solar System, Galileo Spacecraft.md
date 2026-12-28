@@ -727,7 +727,7 @@ Actually, yes. And the situation is the just as with the situation in the Northe
 They haven't known about sprites too long. These are these vertical, sort of really weird, like lightning bolts that go right up through the ionosphere, and they're seen by spacecraft, right?
 
 [01:12:23] James McCanney:  
-Right. Yeah, they're very powerful. They're they're sometimes have X-rays in them.
+Right. Yeah, they're very powerful. They sometimes have X-rays in them.
 
 [01:12:27] Art Bell:  
 Well, all right. Let's test your theory for a second. If the Earth's weather only had the light of good old Sol to drive its weather or to provide the energy, which is of course not your theory, but rather traditional theory. Then, what do you think our weather would be like if we only had the power of the sun, whatever that happens to be, to drive our weather? What would it be like as opposed to what we have?

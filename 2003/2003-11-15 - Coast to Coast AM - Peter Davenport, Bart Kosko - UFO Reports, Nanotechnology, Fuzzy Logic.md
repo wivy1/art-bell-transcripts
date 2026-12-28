@@ -143,7 +143,7 @@ Uh huh. That's pretty close, all right.
 Yeah.
 
 [00:16:53] Art Bell:  
-So they were they moved then away from you at, I don't know. It's hard to guess speeds, of course, but I mean, were they moving fast or?
+So they moved then away from you at, I don't know. It's hard to guess speeds, of course, but I mean, were they moving fast or?
 
 [00:17:02] Caller 1 (Jeffrey):  
 No, it wasn't streaking across the sky. It was drifting the way that, you know, one of the things I thought it was, or I tried to think it was, was perhaps like a flock of geese, except of course they were lights, but had that motion, that sort of movement of speed that you would see birds moving across the sky. So not incredibly fast at all, no streakiness.
