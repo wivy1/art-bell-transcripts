@@ -299,10 +299,10 @@ To study a particular problem.
 Yes, oh, I do understand.
 
 [00:33:21] Don Savage:  
-To have the first crack at looking at this data and publishing a paper before someone else can just can can grab the stuff and publish something that they have toiled their entire life to do. That in other words, it's a brief period of time, and then all of that that data is available to the scientific community worldwide, and the raw data. Anyone, it's in the data archives for anyone that you know has an interest in that
+To have the first crack at looking at this data and publishing a paper before someone else can just can can grab the stuff and publish something that they have toiled their entire life to do. That in other words, it's a brief period of time, and then all of that that data is available to the scientific community worldwide, and the raw data. Anyone, it's in the data archives for anyone that, you know, has an interest in that to go research it.
 
 [00:33:52] Art Bell:  
-To go research it. Okay, but Don, from a public relations point of view, do you understand the public's complaint that that is grant money that goes to those scientists, public money? You are a public organization, and the public, you know, is going to be suspicious of these six month to one year periods of exclusivity when they don't get to see the images. I mean, do you understand why the public has questions about that?
+Okay, but Don, from a public relations point of view, do you understand the public's complaint that that is grant money that goes to those scientists, public money? You are a public organization, and the public, you know, is going to be suspicious of these six month to one year periods of exclusivity when they don't get to see the images. I mean, do you understand why the public has questions about that?
 
 [00:34:25] Don Savage:  
 Well, I think that by and large, most members of the public don't have a lot of concern about that. I think there that there are you know there there have been a few people that have expressed some concern about that. But if you look at the rewards of the science that you get from this and the cost savings, what you have primarily is a system of science that we have had in place in this country for a number of years. It's that is working extremely well and returning some. As Ray said, we're in a golden age of discovery in astronomy. This kind of system works very well for us to get the most for the money out of these missions to immediately provide data from these particular scientists who in many cases have put together an instrument that is a brilliant instrument. It's patentable. It's got you know their own special design to answer these very difficult questions. I mean we've done most of the easy work in astronomy. We're now at the stage where some of these questions just cannot be answered by inexpensive means. It's a very big challenge for us to try to put together a mission for a very modest amount of money that's going to do anything useful. And to do that, we rely on the ingenuity of scientists and engineers and these teams of in many cases grad students that work with these brilliant scientists to build these instruments for us for a very modest cost is is going to unlock the secrets of the universe and to then just say okay we want you just to give that to us and you know then just stand back and maybe your competitor and some other institution will publish a paper before you get a chance to even you know have a reasonable amount of time to look at your own you know not I wouldn't say your own data but look at this data and have a good shot at it to write a paper publish a paper and get some credit for all the work and years of efforts that you put into this you know those kinds of things do happen, unfortunately, and and it is.
@@ -944,10 +944,7 @@ It's getting weird out there. Winnipeg threatened with flooding. People up there
 Hi, Art. This is Dan M. Connel from California.
 
 [02:17:20] Art Bell:  
-Yes, sir.
-
-[02:17:21] Caller 4 (Dan):  
-Hi.
+Yes, sir. Hi.
 
 [02:17:22] Caller 4 (Dan):  
 Hi. I was just sitting here thinking with what happened up in Yuba City.
@@ -1058,10 +1055,10 @@ Ah, your your. I was just listening to your interview with NASA, and you did ver
 Thank you.
 
 [02:24:43] Caller 8 (Mike):  
-I can't wait to hear what Hoagland. I was wondering, you know, you advertise that
+I can't wait to hear what Hoagland- I was wondering, you know, you advertise that DHEA?
 
 [02:24:49] Art Bell:  
-DHEA. Yes.
+Yes.
 
 [02:24:50] Caller 8 (Mike):  
 Have you done any? I know the front page of the R J the other day had pros and cons on it, and I guess the government's doing a whole blitz on it.
@@ -1133,16 +1130,16 @@ That's very interesting.
 Well, I appreciate your comment. I appreciate your call, sir. Thank you. And good morning, west of the Rockies. You're on the air. Good morning.
 
 [02:28:59] Caller 10 (Jeff):  
-Hi, Art. I was listening to the NASA interview, and I was just, you know, I just couldn't believe a lot of what I was hearing. First of all, the whole UFO phenomenon, you know, I mean they failed to look at this as having anything to do with E T S or anything. Instead, they're looking at a
+Hi, Art. I was listening to the NASA interview, and I was just, you know, I just couldn't believe a lot of what I was hearing. First of all, the whole UFO phenomenon, you know, I mean they failed to look at this as having anything to do with E T S or anything. Instead, they're looking at a dumb rock.
 
-[02:29:22] Art Bell:  
-Dumb rock. Okay, I'm not sure that's fair. Listen, I've got a break. Can you hold on?
+[02:29:23] Art Bell:  
+Okay, I'm not sure that's fair. Listen, I've got a break. Can you hold on?
 
 [02:29:26] Caller 10 (Jeff):  
-Yes.
+Yes, yes.
 
 [02:29:27] Art Bell:  
-Yes. All right, stand by. We'll bring you back right after the break. This is CBC.
+All right, stand by. We'll bring you back right after the break. This is CBC.
 
 [02:30:03] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.

@@ -859,19 +859,25 @@ I know that it sure does seem weird, since I haven't been following weather patt
 All right, first-time caller line. You're on the air with George Knapp.
 
 [01:10:02] Caller 7:  
-Hi. Hi. I have a question for George, and I have. I'd like to just tell Art that I did see also when I lived in Tonopah. I lived- sorry.
+Hi. Hi. I have a question for George, and I have. I'd like to just tell Art that I did see also when I lived in Tonopah. I lived- sorry. I live there.
 
 [01:10:18] Art Bell:  
-I live there. All right, turn your radio off, sir.
+All right, turn your radio off, sir.
 
 [01:10:20] Caller 7:  
 Turn your radio down.
 
-[01:10:20] Art Bell:  
-No, turn it off. Ah. Otherwise, it'll confuse you.
+[01:10:21] Art Bell:  
+No, turn it off.
+
+[01:10:22] Caller 7:  
+Ah.
+
+[01:10:23] Art Bell:  
+Otherwise, it'll confuse you.
 
 [01:10:24] Caller 7:  
-Okay, Mr. Bell.
+Okay, is this Mr. Bell?
 
 [01:10:26] Art Bell:  
 Yes. Mm-hmm.

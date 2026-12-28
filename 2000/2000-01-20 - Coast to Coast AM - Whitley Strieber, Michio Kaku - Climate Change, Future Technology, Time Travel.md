@@ -70,10 +70,10 @@ I think it's a good thing. These glasses will also recognize people's faces. How
 In other words, in your glasses, you'll have like a little heads-up display where you'll see this face, and there'll be a sort of a little flashing “suck up” sign above it.
 
 [00:12:47] Michio Kaku:  
-That's right. That's right. Exactly. That's the way it's going to be. And so when somebody comes,
+That's right. That's right. Exactly. That's the way it's going to be. And so when somebody comes up to you-
 
 [00:12:52] Art Bell:  
-I know. But the boss is going to have a pair of glasses, and it's going to have a heads-up display saying, he's coming to suck up. He's coming to suck up.
+Yeah, I know. But the boss is going to have a pair of glasses, and it's going to have a heads-up display saying, he's coming to suck up. He's coming to suck up.
 
 [00:12:59] Michio Kaku:  
 That's right. A little radar inside his glasses, warning him.
@@ -759,7 +759,7 @@ That's right. The Earth would be incompatible with life because of the fact that
 Ah.
 
 [00:53:11] Michio Kaku:  
-It was attracted by the black hole, and the crust of the Earth probably would not be able to withstand these kinds of tidal forces, and yeah, the Earth itself would probably be ripped apart. So it wouldn't be very pretty if we got too close.
+It was attracted by the black hole, and the crust of the Earth probably would not be able to withstand these kinds of tidal forces, and yeah, the Earth itself would probably be ripped apart. So it wouldn't be very pretty if we got too close to one of these damn things.
 
 [00:53:25] Art Bell:  
 And so there goes another potential Type One.

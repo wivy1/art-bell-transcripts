@@ -346,6 +346,9 @@ Okay, fine. Let me continue my description here. The if we look to the east end 
 [00:35:16] Richard C. Hoagland:  
 Right. We have the green books.
 
+[00:35:18] Edgar Mitchell:  
+From one end to the other.
+
 [00:35:18] Richard C. Hoagland:  
 We're in the process of acquiring those pans.
 
@@ -815,10 +818,7 @@ Sprayed up in a kind of a semi-hemispherical in inverse dome structure. I think 
 Exactly. In other words, in other words, if you slam a rock into the water, a wall comes up from that. Correct. Yep. Yep. Okay.
 
 [01:15:24] Richard C. Hoagland:  
-Now let me dispose of that.
-
-[01:15:26] Richard C. Hoagland:  
-It's a good idea, but no cigar, because in order for that to freeze and to remain visible, the physics of the impact would have to be totally different. I mentioned the laboratory data and whatever, and Ed and I are in total agreement. That really cannot explain what we're seeing.
+Now let me dispose of that. It's a good idea, but no cigar, because in order for that to freeze and to remain visible, the physics of the impact would have to be totally different. I mentioned the laboratory data and whatever, and Ed and I are in total agreement. That really cannot explain what we're seeing.
 
 [01:15:47] Art Bell:  
 All right.

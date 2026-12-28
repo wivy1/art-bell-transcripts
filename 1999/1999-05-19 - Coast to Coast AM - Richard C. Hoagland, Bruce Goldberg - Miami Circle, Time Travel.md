@@ -722,7 +722,7 @@ All right. The second model, a main model, if you will, is Kip Thorne. Of course
 Right.
 
 [00:42:08] Bruce Goldberg:  
-Okay. Now, how do we have black holes? Well, they're theoretical models until a woman from UCLA by the name of Andrea Ghez from UCLA, using the Keck Observatory on Mauna Kea, I assume that's Hawaii.
+Okay. Now, how do we have black holes? Well, they're theoretical models until a woman from UCLA by the name of Andrea Ghez, G-H-E-Z, from UCLA, using the Keck Observatory on Mauna Kea, I assume that's Hawaii.
 
 [00:42:24] Art Bell:  
 Mm-hmm.
@@ -887,10 +887,10 @@ Yes.
 Really?
 
 [00:55:12] Bruce Goldberg:  
-Yes, that's her name. Now you worked out these mathematical models, and what you also did was very interesting. You discovered through your own research that you predicted the earthquake. Now let me show you how this correlates to your life today and your main interest today, and other than time travel, but also you know what's going to happen, right? Y2Ks and-
+Yes, that's her name. Now you worked out these mathematical models, and what you also did was very interesting. You discovered through your own research that you predicted the earthquake. Now let me show you how this correlates to your life today and your main interest today, and other than time travel, but also you know what's going to happen, right? Y2Ks and all kinds of-
 
 [00:55:30] Art Bell:  
-Of course.
+Of course. Of course.
 
 [00:55:31] Bruce Goldberg:  
 You knew there was going to be an earthquake, and you knew it was going to be in the center of the continent of Atlantis, which was in the Pacific Ocean. So you wanted to let the people know to get them out of there. Well, nobody wanted to hear it. You know, they just said, you know, Drako, get a life, whatever.
@@ -929,7 +929,7 @@ Well, you know, think of it though. Look at the logic here. You're involved. You
 Oh no, no. Look, it all fits.
 
 [00:58:30] Bruce Goldberg:  
-It doesn't fit. The biggest picture about the future. With all due respect, some of the pessimism about things like governments and things like that.
+It doesn't fit. The biggest picture about the future. With all due respect, some of the pessimism about things like governments and things like that, and I don't blame you.
 
 [00:58:36] Art Bell:  
 Oh, absolutely. I mean, you've got it all nailed, and-
@@ -2386,17 +2386,23 @@ Okay. The albums are all on the website. These are six cassette albums. They're 
 [02:15:17] Caller 12 (Matt):  
 Okay, and also time travel is something that I've been interested in for a few years. Ever since I first heard Einstein's theory on it. What I wonder is, is it possible for you to go? I understand that it's possible for it to go back in time.
 
-[02:15:40] Art Bell:  
-Okay.
+[02:15:40] Bruce Goldberg:  
+Right.
 
 [02:15:40] Caller 12 (Matt):  
+Okay.
+
+[02:15:40] Bruce Goldberg:  
 And forward.
 
-[02:15:41] Art Bell:  
-Okay, and sideways.
+[02:15:41] Caller 12 (Matt):  
+Okay.
+
+[02:15:42] Bruce Goldberg:  
+And sideways.
 
 [02:15:43] Caller 12 (Matt):  
-Well, yeah, possible to change your history in this plane by changing certain events?
+Well, yeah, but is it possible to change your history in this plane by changing certain events in the past?
 
 [02:15:55] Bruce Goldberg:  
 Okay, the answer is actually yes. Time travelers have informed me that there is no such thing as history. I made this point very clearly in our last interview on July 26th in detail, but I'll just briefly summarize it. What we know of history: when you wake up in the morning, you assume that everything is nice and accurate, and all the reporters spent all their night drinking coffee and smoking cigarettes and getting the news and thing. But what you don't know is that time travelers can alter anything anytime they want. You wake up, you think everything is normal, but in reality, it's different than it was the day before. But you don't know that because when you change the space-time continuum, it's like you can't put the toothpaste back in the tube. So we have no idea what history is. We think we do. It's like we think we know what time is. We haven't the slightest idea. When you cross into spirit, if you have a near-death experience or a regular out-of-body experience, or what I call my conscious out-of-body experience, is another technique I talk about. It's a different mentality. You then see what reality is. You see what the truth is. The truth shall set you free. And what that means is get rid of the physical body and you're free. But what we think of as time and history is a joke.

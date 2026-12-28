@@ -1943,10 +1943,22 @@ Hey, Art, this is Steve, and I'm calling from Louisiana.
 Hey there.
 
 [01:53:30] Caller 19 (Steve):  
-I didn't find anything odd about your guest. I mean, I hear Republican whitejocks on the radio all day.
+I didn't find anything odd about your guest.
+
+[01:53:33] Art Bell:  
+Okay.
+
+[01:53:33] Caller 19 (Steve):  
+I mean, I hear Republican whack jobs on the radio all day.
 
 [01:53:39] Art Bell:  
-Well, it wasn't so much his politics at all, as it was the disjointed manner in which the presentation was made.
+Well,
+
+[01:53:40] Caller 19 (Steve):  
+But that's not the reason I was-
+
+[01:53:40] Art Bell:  
+It wasn't so much his politics at all, as it was the disjointed manner in which the presentation was made.
 
 [01:53:49] Caller 19 (Steve):  
 Well, he sure seemed to have a problem with Democrats. But the reason I was calling, as long as a kid growing up here in the '70s and '80s, I used to lie on my back and watch the military plane fly over, and they would leave a contrail, and the contrail looked to be about 2 inches trailing behind the plane, and you could tell they were military planes because

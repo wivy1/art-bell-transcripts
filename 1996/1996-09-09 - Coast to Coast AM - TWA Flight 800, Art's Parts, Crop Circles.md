@@ -1518,7 +1518,19 @@ It's off.
 That's good. You're on.
 
 [01:36:17] Caller 19:  
-Yes, I was just calling to say about the 800 flight.
+Yes, I was just calling to say-
+
+[01:36:18] Art Bell:  
+You're gonna have to get into your phone and speak up nice and loud 'cause I can barely hear you.
+
+[01:36:22] Caller 19:  
+Okay, how's that?
+
+[01:36:23] Art Bell:  
+Better.
+
+[01:36:24] Caller 19:  
+Listen, I was just calling to say about the 800 flight.
 
 [01:36:28] Art Bell:  
 Yes.
@@ -1719,7 +1731,19 @@ Really?
 She said that they ate a car in Florida.
 
 [01:43:57] Art Bell:  
-Chupophobia, I guess that would be, huh? And anyway, I was wondering if that's not true. They didn't eat a car. Look, can you hold on? Yes. All right, good. Stay right there, please.
+Chupophobia, I guess that would be, huh?
+
+[01:44:00] Caller 22 (Cletus):  
+And anyway, I was wondering if you could-
+
+[01:44:00] Art Bell:  
+No, they didn't. That's not true. They didn't eat a car. Look, can you hold on?
+
+[01:44:05] Caller 22 (Cletus):  
+Yes.
+
+[01:44:05] Art Bell:  
+All right, good. Stay right there, please.
 
 [01:45:51] Art Bell:  
 It is, and I have a man on the line with a chupacophobic wife. Chupophobia. That's what it would have to be called. Afraid to go out of the house because of the chupacabra. Are you still there, sir?
@@ -2712,7 +2736,13 @@ Missouri. I thought so. And you're not registered in even one state. Harry Brown
 Sure.
 
 [02:27:33] Art Bell:  
-All right, then stay there. Yeah, I know you would. Stay there. All right. Here is my offer. I want somebody now on the far right. Any line. All. Everybody else, hang up. Stop calling. Don't call. We're going to do a debate, and we're going to do it with the. I guess I better be careful. We're going to do it with this man from Missouri. Calls himself the. What is it? The something social. Kansas City Socialist. Is that what you are?
+All right, then stay there.
+
+[02:27:35] Caller 32 (Socialist from Kansas City):  
+I'd love to have it.
+
+[02:27:36] Art Bell:  
+Yeah, I know you would. Stay there. All right. Here is my offer. I want somebody now on the far right. Any line. All. Everybody else, hang up. Stop calling. Don't call. We're going to do a debate, and we're going to do it with the. I guess I better be careful. We're going to do it with this man from Missouri. Calls himself the. What is it? The something social. Kansas City Socialist. Is that what you are?
 
 [02:28:05] Caller 32 (Socialist from Kansas City):  
 I'm the Socialist from Kansas City.

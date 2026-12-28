@@ -767,10 +767,7 @@ From the high desert, this is Coast to Coast AM. My guest is Michael Horn, and w
 Plejarens. Plejarens. Yeah. Yeah.
 
 [01:16:27] Art Bell:  
-Okay. So. Pleijer. What's in the name? But the point is, Pleiadians, whatever, they're extraterrestrials,
-
-[01:16:34] Art Bell:  
-And they're in contact and have been for a long, long time now with this Swiss farmer.
+Okay. So. Pleijer. What's in the name? But the point is, Pleiadians, whatever, they're extraterrestrials, and they're in contact and have been for a long, long time now with this Swiss farmer.
 
 [01:16:40] Michael Horn:  
 Six years.

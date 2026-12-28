@@ -2653,10 +2653,13 @@ Good morning, Art.
 Good morning.
 
 [02:39:41] Caller 37:  
-Art,
+Art, I'm a truck driver.
 
-[02:39:42] Caller 37:  
-I'm a truck driver. Okay. And every time I come home, my sister, my sister-in-law has something new to tell me. And a couple weeks ago, they were looking through Time Magazine or Newsweek, and there was something about a scientist said that in the year 2000, such a date, there was going to be some kind of solar flare that was going to basically shut down everything electrical on the planet.
+[02:39:43] Art Bell:  
+Okay.
+
+[02:39:44] Caller 37:  
+And every time I come home, my sister, my sister-in-law has something new to tell me. And a couple weeks ago, they were looking through Time Magazine or Newsweek, and there was something about a scientist said that in the year 2000, such a date, there was going to be some kind of solar flare that was going to basically shut down everything electrical on the planet.
 
 [02:40:02] Art Bell:  
 Well, now I don't know about that, but there is predicted to be solar activity around the year 2000 that will be threatening to long electric lines, satellites, that sort of thing. Yes.

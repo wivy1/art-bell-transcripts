@@ -232,7 +232,13 @@ Sure.
 I believe quite possibly Mel's Hole could be connected with those cities that they found that been underwater for about eleven hundred and fifty years,
 
 [00:33:43] Art Bell:  
-Or much longer. Eleven thousand five hundred. Eleven thousand five hundred. Yes.
+Or a lo- much longer, actually.
+
+[00:33:44] Caller 3 (Alan):  
+I'm sorry, eleven thousand five hundred.
+
+[00:33:45] Art Bell:  
+Eleven thousand five hundred, yes.
 
 [00:33:46] Caller 3 (Alan):  
 Right for that possible early civilization. As far as you were talking, is their technology, and this is something I like. You, I'm a skeptic. I don't take anything 100%, but I sure like to look at the possibilities.
@@ -658,10 +664,22 @@ Oh, the LED light! Aren't they amazing?
 They are so. This is the best gift I've ever gotten, and ever since you have been talking about it, I've bugged. My birthday just passed, and I've bugged my twin brother to death to get me this radio while they still had it for $99.95.
 
 [00:56:32] Art Bell:  
-Good for you. They're gone now, so you got one while they were hot and there. Thank you, my friend. Take care. Yes, they are amazing. LED lights are amazing. Period. I think that very soon the old-fashioned flashlight is just going to pass from existence. You know the bulbs, the big current draw, the batteries, all the rest of it is just going to sort of pass from existence, and people will no longer use them. West of the Rockies, you're on the air. Hello. Hello. Yes, sir.
+Good for you. They're gone now, so you got one while they were hot and there. Thank you, my friend. Take care. Yes, they are amazing. LED lights are amazing. Period. I think that very soon the old-fashioned flashlight is just going to pass from existence. You know the bulbs, the big current draw, the batteries, all the rest of it is just going to sort of pass from existence, and people will no longer use them. West of the Rockies, you're on the air. Hello. Hello?
 
-[00:57:04] Caller 9:  
-Yes, that would be me. How you doing?
+[00:57:01] Caller 9:  
+Hello?
+
+[00:57:02] Art Bell:  
+Yes, sir.
+
+[00:57:03] Caller 9:  
+Art?
+
+[00:57:04] Art Bell:  
+Yes, that would be me.
+
+[00:57:05] Caller 9:  
+How you doing?
 
 [00:57:06] Art Bell:  
 All right.

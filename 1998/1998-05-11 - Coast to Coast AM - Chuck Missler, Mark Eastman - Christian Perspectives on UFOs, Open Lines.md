@@ -506,7 +506,13 @@ Uh-huh. But that would require a world tax.
 No, no. The International Space Station is already international.
 
 [00:32:15] Art Bell:  
-Well, yeah, but I mean, how many? How many? That's right. How many countries can have astronauts up there at one time?
+Well, yeah, but I mean, how many coun-
+
+[00:32:17] Caller 6 (Morgan):  
+You know, we are paying for most of it.
+
+[00:32:18] Art Bell:  
+How many? That's right. How many countries can have astronauts up there at one time?
 
 [00:32:23] Caller 6 (Morgan):  
 Seven, I believe.

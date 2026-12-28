@@ -515,10 +515,7 @@ I guess you- Well, you are if you're going to make a prophecy.
 A beginner.
 
 [00:35:21] Art Bell:  
-A beginner prophet.
-
-[00:35:22] Art Bell:  
-All right. What is your prophecy?
+A beginner prophet. All right. What is your prophecy?
 
 [00:35:24] Caller 8:  
 Pakistan and Sri Lanka will be the first nations to send off nuclear weapons.

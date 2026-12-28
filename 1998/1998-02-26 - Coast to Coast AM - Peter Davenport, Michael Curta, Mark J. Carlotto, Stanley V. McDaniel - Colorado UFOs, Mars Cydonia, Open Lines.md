@@ -1205,10 +1205,16 @@ You have a cat? The cat's not on your lap, is it?
 No.
 
 [01:42:32] Art Bell:  
-All right. Now that's a very important thing because look, everybody, this is a warning out there. Get any cats that are on your lap off your lap right now. Swing that cat out.
+All right. Now that's a very important thing because look, everybody, this is a warning out there. Get any cats that are on your lap off your lap right now.
 
-[01:42:39] Caller 4:  
-You ready? Yeah, man.
+[01:42:40] Caller 4:  
+Swing that cat out.
+
+[01:42:41] Art Bell:  
+You ready?
+
+[01:42:42] Caller 4:  
+Yeah, man.
 
 [01:42:42] Art Bell:  
 All right, here it goes. That's it.
@@ -1721,7 +1727,13 @@ Hello.
 I guess I got an old program on here.
 
 [02:22:08] Art Bell:  
-Really? Yeah. How could an old program be responding to you like this?
+Really?
+
+[02:22:09] Caller 13:  
+Yeah.
+
+[02:22:10] Art Bell:  
+How could an old program be responding to you like this?
 
 [02:22:13] Caller 13:  
 I don't know.

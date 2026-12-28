@@ -894,7 +894,13 @@ How long ago?
 Yep.
 
 [01:38:01] Albert Taylor:  
-I'd say a little, or maybe about two years ago. Two years ago? Yeah, about two years ago.
+I'd say a little, or maybe about two years ago.
+
+[01:38:04] Art Bell:  
+Two years ago?
+
+[01:38:05] Albert Taylor:  
+Yeah, about two years ago.
 
 [01:38:06] Art Bell:  
 Has there been such a drastic change?

@@ -1044,13 +1044,10 @@ I believe in God.
 You believe in God?
 
 [00:31:29] Morgan:  
-Yes, I do.
+Yes, I do. And the devil.
 
-[00:31:30] Art Bell:  
-And the devil
-
-[00:31:31] Caller 4 (Kurt):  
-Thinks about you drinking blood and stuff. All this
+[00:31:30] Caller 4 (Kurt):  
+What do you think he thinks about you drinking blood and stuff? All this
 
 [00:31:34] Art Bell:  
 He couldn't be that. He couldn't be that. Well, I don't know. You wouldn't think he'd be that happy about it, though.
@@ -1716,10 +1713,16 @@ A lot. Since there are will be a lot of people who will not know what we really 
 Well, that's one of the things I did my survey on. I was fascinated with the what were the common common phenomena associated with it.
 
 [00:56:00] Art Bell:  
-Oh, all right. Well, tell them about your survey. I guess how many people did you? May I ask?
+Oh, all right. Well, tell them about your survey. I guess how many people did you, may I ask, for the survey?
 
 [00:56:06] William Buhlman:  
-Sure. Yeah, the survey I started it. It was, of course, published in my first book, and then I put it on my website, which is linked to yours.
+Oh, sure. Yeah, the survey I started it. It was, of course, published in my first book, and then I put it on my website,
+
+[00:56:12] Art Bell:  
+Yes.
+
+[00:56:12] William Buhlman:  
+Which is linked to yours.
 
 [00:56:14] Art Bell:  
 Yes.

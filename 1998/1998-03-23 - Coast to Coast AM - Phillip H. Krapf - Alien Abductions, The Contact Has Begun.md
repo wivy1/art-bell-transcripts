@@ -1220,10 +1220,10 @@ I don't. I take their word for it. They treated me with compassion, with conside
 Of course. Oh, yes. Of course. I have that crowd. They're here. Believe me. So, but I mean, aside from that, I'm asking about your own. Here, you are a newspaper editor, surely, as you listened to them, as you dialogued with them, as you got this indoctrination, you called it, you were judging their credibility as you went along. Sure, obviously.
 
 [01:24:57] Phillip H. Krapf:  
-Sure, I accepted what they told me. I can't make it any simpler than that. I trust them. It's just I size them up, just as people do with other people who you're going to trust.
+Sure, I accepted what they told me. I can't make it any simpler than that. I trust them. It's just I size them up, just as people do with other people. Who are you going to trust? Who are you going to believe?
 
 [01:25:14] Art Bell:  
-Enough answers. Enough answers. Sure. All right. One more from Campbell, California. Art, did these creatures? Word he used. Eat anything or drink anything? Did they consume anything while you were there?
+Fair answer. That's a fair enough answer, sure. All right. One more from Campbell, California. Art, did these creatures? Word he used. Eat anything or drink anything? Did they consume anything while you were there?
 
 [01:25:27] Phillip H. Krapf:  
 They did not. They told me that they have one meal every 36 hours. We're talking here about Earth hours, of course, because they describe their planet. Their planet is like I forget exactly how much larger than Earth. It's a little bit farther away from their sun than ours is, so the heat is about the same. Their rotation or revolution-I forget which one that would be. Their days are 55 hour Earth hours long. Their years are approximately 1,000 Earth days long. I think I put this on the calculator one time, and I figured out that they have 400 and some 55 Earth hour days in their year, and I think I figured out. I'm getting a little groggy here. I've been up since six o'clock this morning. Where was I going with this thing?

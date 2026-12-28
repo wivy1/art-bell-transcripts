@@ -1211,13 +1211,19 @@ Okay.
 I'm going to try it.
 
 [01:26:48] Caller 12 (Mr. Fidget):  
-I sent you a custom built one that has incremental coverings on the ring, and you'll see what I mean.
+I sent you a custom built one that has incremental coverings on the ring, and you'll see what I mean, and-
 
-[01:26:55] Caller 12 (Mr. Fidget):  
-All right, listen, I gotta go.
+[01:26:54] Art Bell:  
+All right. All right, listen, I gotta go. I gotta go.
 
 [01:26:57] Caller 12 (Mr. Fidget):  
-Art Bell, it's been a pleasure. God bless you. Take care. Bye bye.
+Art Bell, it's been a pleasure. God bless you.
+
+[01:26:59] Art Bell:  
+Take care.
+
+[01:26:59] Caller 12 (Mr. Fidget):  
+Bye bye.
 
 [01:27:00] Art Bell:  
 I wonder where I'm going to go. Back 20 or 30 years, or forward. The

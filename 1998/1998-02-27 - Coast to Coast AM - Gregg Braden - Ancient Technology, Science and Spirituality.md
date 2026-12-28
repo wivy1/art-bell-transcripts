@@ -187,11 +187,11 @@ You do?
 [00:18:06] Gregg Braden:  
 To society as we know it today.
 
-[00:18:08] Gregg Braden:  
+[00:18:08] Art Bell:  
 Yes, sir.
 
 [00:18:09] Gregg Braden:  
-So a key portion, and this is where I believe so much of the discussion about this time in history is being overlooked. A key portion of these texts was regarding what today we might call an inner technology. It's the technology to literally, it's the technology to intentionally change body chemistry, to intentionally change genetic ordering, intentionally shift immunity within our bodies.
+So a key portion, Art, and this is where I believe so much of the discussion about this time in history is being overlooked. A key portion of these texts was regarding what today we might call an inner technology. It's the technology to literally, it's the technology to intentionally change body chemistry, to intentionally change genetic ordering, intentionally shift immunity within our bodies.
 
 [00:18:43] Art Bell:  
 Oh, all of these things. Yes, I know, but these imply a very technologically advanced ancient civilization.

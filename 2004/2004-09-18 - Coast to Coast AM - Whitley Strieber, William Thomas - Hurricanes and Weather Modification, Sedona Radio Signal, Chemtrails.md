@@ -35,12 +35,22 @@ The Chinese are, if you can believe this, they have a plan in place to move Beij
 You're telling me they have a plan to move the city of Beijing?
 
 [00:08:45] Whitley Strieber:  
-Move Beijing? Yes.
+To move Beijing, yes.
 
-That's whether they'll have to execute this plan or not. I don't know, but they do have one.
+[00:08:46] Art Bell:  
+That's incredible.
+
+[00:08:47] Whitley Strieber:  
+Whether they'll have to execute this plan or not, I don't know, but they do have one.
 
 [00:08:52] Art Bell:  
-Huh. Well, incredible. Yes, it is. We have a plan to move the Earth. Actually, NASA had this plan to move the Earth-you know-if global warming gets too out of hand, that was one plan that somebody came up with that was a legit plan in NASA to have an asteroid.
+Huh. Well-
+
+[00:08:53] Whitley Strieber:  
+Is that incredible?
+
+[00:08:54] Art Bell:  
+Yes, it is. We have a plan to move the Earth. Actually, NASA had this plan to move the Earth-you know-if global warming gets too out of hand, that was one plan that somebody came up with that was a legit plan in NASA to have an asteroid.
 
 [00:09:08] Whitley Strieber:  
 Kind of a big rocket, Art.

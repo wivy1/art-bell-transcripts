@@ -582,6 +582,9 @@ Why this obviously is an increase in very recent years, the last you know severa
 [00:57:10] Caller 8:  
 Why?
 
+[00:57:11] Art Bell:  
+Mm-hmm.
+
 [00:57:13] Caller 8:  
 I think I'm not sure exactly.
 
@@ -1694,6 +1697,9 @@ Well, why do we have laws against drugs? Now, why do we have them?
 
 [02:11:08] Caller 24 (BJ):  
 Are you asking me?
+
+[02:11:10] Art Bell:  
+Mm-hmm.
 
 [02:11:10] Caller 24 (BJ):  
 The decision was made incorrectly. I think it began back in the '30s when we decided that we were going to regulate that which hadn't been regulated, nor had the lack of regulation.

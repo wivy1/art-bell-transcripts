@@ -443,7 +443,16 @@ Well, that's all right. You know,
 My hard feeling was, and again, this goes to the heart of why I think there's been some misunderstanding, partly because of the promotional campaign. I think there are some people that are saying, well, you know, doggone it, that just that muddies the waters because that that's not what we believe the historical record about Roswell really suggests. And to those people, I say, I you know, I understand that. I've read I've read the same materials that you've read. Our intent is to Is to not only send up American history by giving alternative interpretations, but also to throw some changeups out there in the field of UFOs, and the concept here is again there may be core truth to a lot of what we're talking about, but what the series is about is an alternative history, which is a dramatic genre of its own kind, and that I think that we're being fairly faithful to the rules of alternative history.
 
 [00:37:57] Art Bell:  
-The most successful series, Star Trek, a good example. Yes. Evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies having to evolve as a series?
+The most successful series, Star Trek, a good example.
+
+[00:38:00] Bryce Zabel:  
+Yes.
+
+[00:38:00] Art Bell:  
+Uh, evolved, and I was a big Trekkie. I don't think I missed one of them. Evolved and changed, and do you anticipate that for Dark Skies-
+
+[00:38:10] Bryce Zabel:  
+Having to evolve as a series?
 
 [00:38:11] Art Bell:  
 Yes, absolutely.
@@ -629,12 +638,15 @@ Yeah,
 When you get in the middle of the part where you're explaining how the where the ganglion is, take their hand and put it on the back of your head and trap it there very lightly, and then and right when you get to the good part, telling how it comes out of the mouth and everything, turn around neck like you're gonna bite them, scare the crap out of them.
 
 [00:49:11] Art Bell:  
-Yeah, it would do that. All right, thank you very much, and I've got to tell you, Bryce, when before the advertising began, so I might know what it would be about. NBC sent me a videotape that has all kinds of stuff at the beginning saying you will not divulge this, you cannot keep this, you must send this back. You know, Bryce, I'm not going to send it back. Doggone it,
+Yeah, it would do that. All right, thank you very much, and I've got to tell you, Bryce, when before the advertising began, so I might know what it would be about. NBC sent me a videotape that has all kinds of stuff at the beginning saying you will not divulge this, you cannot keep this, you must send this back. You know, Bryce, I'm not going to send it back.
 
 [00:49:32] Bryce Zabel:  
-Art! Just keep the damn thing.
+Doggone it, Art! Just keep the damn thing.
 
-[00:49:34] Art Bell:  
+[00:49:35] Art Bell:  
+I plan to.
+
+[00:49:36] Bryce Zabel:  
 They can't tell you what to do.
 
 [00:49:37] Art Bell:  

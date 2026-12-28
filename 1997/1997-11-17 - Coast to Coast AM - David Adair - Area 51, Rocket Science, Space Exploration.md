@@ -884,7 +884,13 @@ Yeah, the first rocket that I built, the very first one I ever launched, I was 1
 Oh my God!
 
 [00:58:52] David Adair:  
-And it burned a hole in the yard back there, about half the size of a football field. Burnt the grass to the roots, and that thing was screaming to the sky. My mother came running out the backyard, and I had some friends standing there with me, and I turned around, they were gone. We weren't even allowed to play with matches at that age. And here, this thing's going to blow the fireball the size of a football field in it. My mother's seeing this thing just rocking. I got an altitude reading on it now. People ask, well, how? How you got the equipment for an altitude reading? Yeah, how? It's so simple, Art. You build, you grab a piece of little plywood.
+And it burned a hole in the yard back there, about half the size of a football field. Burnt the grass to the roots, and that thing was screaming to the sky. My mother came running out the backyard, and I had some friends standing there with me, and I turned around, they were gone. We weren't even allowed to play with matches at that age. And here, this thing's going to blow the fireball the size of a football field in it. My mother's seeing this thing just rocking. I got an altitude reading on it now. People ask, well, how? How you got the equipment for an altitude reading?
+
+[00:59:24] Art Bell:  
+Yeah, how?
+
+[00:59:25] David Adair:  
+It's so simple, Art. You build, you grab a piece of little plywood.
 
 [00:59:29] Art Bell:  
 Yeah.

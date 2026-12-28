@@ -3513,8 +3513,8 @@ This is Lou in Hayward.
 [03:12:20] Art Bell:  
 Hey, Lou.
 
-[03:12:21] Art Bell:  
-Yeah, I heard on a newscast today that that the Hayward Fault is showing a lot of shadowing, which is a
+[03:12:21] Caller 55 (Lou):  
+Yeah, I heard on a newscast today that the Hayward Fault is showing a lot of shadowing, which is a
 
 [03:12:26] Art Bell:  
 They say that the they say the Hayward Fault, sir, has gone from slipping very slowly to literally, their words, lunging. So the Hayward Fault may be about to let go.

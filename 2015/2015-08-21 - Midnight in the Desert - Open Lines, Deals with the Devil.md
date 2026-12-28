@@ -31,7 +31,7 @@ Oh, okay. I can't say it here then.
 No, you can't. Not unless you made it. Did you? You sound like you might have made a deal. Did you?
 
 [00:10:10] Caller 1:  
-No, no. I.
+No, no. I just wanted to say that.
 
 [00:10:11] Art Bell:  
 Oh, come on now. Come on. You dialed the number. You must have made a deal. Think back in. Think back in your life. Now there was never a time when you said, "Oh God, no matter who it is, I don't care. I'll make a deal." If I get so and so.

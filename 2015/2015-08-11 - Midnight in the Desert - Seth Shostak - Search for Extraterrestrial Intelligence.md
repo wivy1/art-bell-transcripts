@@ -705,8 +705,8 @@ Just a couple of things. I didn't get your name.
 [00:53:14] Art Bell:  
 Mario.
 
-[00:53:16] Seth Shostak:  
-Oh, Mario,
+[00:53:16] Caller 1 (Mario):  
+Oh, Mario.
 
 [00:53:17] Seth Shostak:  
 Mario. Okay, are you super? Okay, Mario. I- Well, you're absolutely right about that. That means that if it was from 1 million light years away, that the signal was sent 1 million years ago, and that means that they would have had to have developed you know powerful radio transmitters 1 million years before we did. That's not impossible. You know, the universe is 13 billion years old. The Earth is 4.5 billion years old. In other words, the universe has been here three times as long as the Earth has. So most of the stars out there are billions of years older than our own. So you know what the heck? Why couldn't they be 1 million years more advanced? But
@@ -877,13 +877,10 @@ A type of interdimensional being. And so my question to him is, what does he thi
 No, no, no! Don't go away yet. Actually, I'm glad you have asked this question now, Seth. You're listening with very powerful dishes and computers, looking at millions of frequencies. But how can you rule out the possibility that the communication will come in some way that we simply don't expect? Maybe even one like she's talking about right now.
 
 [01:02:35] Seth Shostak:  
-Well, I don't know the details of the ghost boxes. I have to say, I don't have one in my home. But in terms of could it come, you know, in a different way? Could a signal?
+Well, I don't know the details of the ghost boxes. I have to say, I don't have one in my home. But in terms of could it come, you know, in a different way? Could a signal- could the proof show up-
 
-[01:02:44] Seth Shostak:  
-Could the proof come through a ghost box?
-
-[01:02:47] Art Bell:  
-I mean, really?
+[01:02:45] Art Bell:  
+Come through a ghost box? I mean, really?
 
 [01:02:48] Seth Shostak:  
 Well, maybe I should look into them.

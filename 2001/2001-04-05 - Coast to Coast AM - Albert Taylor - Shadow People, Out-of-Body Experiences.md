@@ -1638,7 +1638,13 @@ Maybe not. Maybe it was the incomplete experience.
 I have run into somebody recently, and it's rare that someone gets nauseous. But I just ran into this person. I think within the last 24 to 48 hours, that out getting nauseous and having a stomach problem. But like I said, that is out of 100 people, that's maybe 1%.
 
 [01:39:01] Art Bell:  
-So if you're actually out there traveling, do you throw? No. Usually, if- do you, like, toss astral chunks?
+So if you're actually out there traveling, do you throw- Do you- Did you toss-
+
+[01:39:05] Albert Taylor:  
+No. It's usually if the-
+
+[01:39:06] Art Bell:  
+Do you, like, toss astral chunks?
 
 [01:39:10] Albert Taylor:  
 I haven't seen any yet. Not that I want to.

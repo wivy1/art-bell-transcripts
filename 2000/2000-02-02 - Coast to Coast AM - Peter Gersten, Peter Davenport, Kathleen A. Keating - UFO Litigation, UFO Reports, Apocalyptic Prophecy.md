@@ -30,13 +30,11 @@ Do you have some that are fairly local, Peter?
 [00:03:54] Peter Gersten:  
 Some people, you mean?
 
-Yes, some of the.
+[00:03:55] Art Bell:  
+Yes, some of the-
 
 [00:03:55] Peter Gersten:  
-Yeah,
-
-[00:03:56] Peter Gersten:  
-Definitely. I should have at least a couple dozen people there that have seen the object in '97.
+Oh, yeah, definitely. I should have at least a couple dozen people there that have seen the object in '97.
 
 [00:04:01] Art Bell:  
 Yes. So, what do you think? I mean, all of a sudden, your foot, in a way, is in the door-the door that has been slammed in your face so many times.

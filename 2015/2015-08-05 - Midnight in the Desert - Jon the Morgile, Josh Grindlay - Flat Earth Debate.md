@@ -2143,6 +2143,9 @@ I will definitely do that.
 That'd be like doing me a friend. All right, thank you very, very much for calling and take care, all the way from Japan. Wow. Okay. It's hard to know where to go, but Scott is my guy, and that's where I'm going. Scott, hi. Hello, Scott.
 
 [02:09:53] Caller 11 (Don):  
+Hello, Art?
+
+[02:09:53] Art Bell:  
 Yes.
 
 [02:09:54] Caller 11 (Don):  

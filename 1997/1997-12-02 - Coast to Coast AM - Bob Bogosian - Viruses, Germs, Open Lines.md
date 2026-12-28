@@ -114,7 +114,19 @@ Okay.
 Yeah, I think people ought to consider that there's a money aspect to his programs.
 
 [00:16:12] Art Bell:  
-Oh, he admits it. Yeah. I mean, nobody's hiding it. There definitely is. He's selling videotapes that teach you how to remote view, and he's charging for them. And he readily says so.
+Oh, he admits it.
+
+[00:16:13] Caller 2 (John):  
+Yeah, he's-
+
+[00:16:14] Art Bell:  
+I mean, nobody's hiding it. There definitely is. He's selling videotapes that teach you how to remote view, and he's charging for them.
+
+[00:16:21] Caller 2 (John):  
+Yeah.
+
+[00:16:21] Art Bell:  
+And he readily says so.
 
 [00:16:23] Caller 2 (John):  
 Yeah, I agree. He says so, but he didn't say so on the air on how much they cost. The first one is just about $50 for the first two hours.

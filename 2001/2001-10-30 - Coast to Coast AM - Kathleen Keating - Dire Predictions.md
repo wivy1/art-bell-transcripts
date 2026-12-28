@@ -2120,9 +2120,9 @@ Oh yeah, yeah, you can feel it sometimes, but that's okay. That's no big deal. I
 All right. First-time caller line, you're on the air with Kathleen Keating and Art Bell. Hello.
 
 [01:55:28] Caller 21 (Father Frank):  
-Good morning, Art. Good morning, Art. Good morning, Kathleen. How are you?
+Good morning, Art. Good morning, Kathleen. How are you?
 
-[01:55:30] Art Bell:  
+[01:55:30] Kathleen Keating:  
 Good morning.
 
 [01:55:31] Caller 21 (Father Frank):  
@@ -2132,7 +2132,7 @@ My name is Father Frank. I'm a priest stationed in northeastern Nebraska. I usua
 Right.
 
 [01:55:39] Caller 21 (Father Frank):  
-Art, I'm glad you're back. Is under control.
+Art, I'm glad your back is under control.
 
 [01:55:43] Art Bell:  
 Thank you.
@@ -2269,11 +2269,17 @@ Yes, yes, on the horns of a dilemma, to be sure. Okay, well, we'll find out, I g
 [02:01:03] Caller 24 (Henry):  
 Morning, Art.
 
+[02:01:04] Art Bell:  
+Good morning, sir.
+
 [02:01:04] Caller 24 (Henry):  
 Good morning, Kathleen.
 
+[02:01:05] Kathleen Keating:  
+Morning.
+
 [02:01:05] Caller 24 (Henry):  
-Morning. This is Henry listening to Tucson 790 KNST.
+This is Henry listening in Tucson, 790 KNST.
 
 [02:01:08] Art Bell:  
 Yes, sir.

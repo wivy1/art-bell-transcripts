@@ -80,7 +80,13 @@ Boings out.
 Yeah, you know, so that's one of the it's a Russian some I don't know who wrote this, but I know who wrote it, but it's a Russian theory that the moon is hollow, and they have a whole bunch of reasons why.
 
 [00:24:02] Art Bell:  
-Well, maybe the Earth is hollow. No. Well, what do you mean? No? How do you know?
+Well, maybe the Earth is hollow.
+
+[00:24:05] Caller 1:  
+No.
+
+[00:24:05] Art Bell:  
+No- well, what do you mean, no? How do you know?
 
 [00:24:07] Caller 1:  
 Well, I think they know it's not.
@@ -362,13 +368,19 @@ And it's also a hi-fi deck, so I don't know if he knows that, but it just came o
 Well, that's absolutely excellent, thank you. Because you could record an entire news conference and then sit there and listen to it all backwards and pick out the reversals one at a time at your leisure. It's really not that easy, though. Have you tried? You've got to listen very, very, very carefully. The reversals come, and they are of a slightly different nature than the rest of the what appears to be gibberish. Fascinating. West of the Rockies, you're on the air,
 
 [00:32:32] Caller 5:  
-Huh? Hi.
+Hi. Better I close this radio off.
 
-[00:32:35] Art Bell:  
-Better I close this radio off.
+[00:32:36] Art Bell:  
+Uh, that's good.
+
+[00:32:36] Caller 5:  
+Is this Art?
+
+[00:32:37] Art Bell:  
+Yes.
 
 [00:32:38] Caller 5:  
-Oh, this. Yes. Yeah, I'm a retired aerospace design engineer, and I worked on maybe a dozen or more major programs: space probes, Venus, Mars landers, shuttle proposals, and advanced aircraft. And so have a lot of my friends, and we've worked for many major companies. And once in a while, we get together and compare notes. And what bothers me, the listening to this UFO stuff for maybe a year or more on your show, what bothers me, no aerospace design engineers that worked on programs have been talking. Just about everybody else has been talking, and it just sort of got me bugged to where I got a call.
+Yeah, I'm a retired aerospace design engineer, and I worked on maybe a dozen or more major programs: space probes, Venus, Mars landers, shuttle proposals, and advanced aircraft. And so have a lot of my friends, and we've worked for many major companies. And once in a while, we get together and compare notes. And what bothers me, the listening to this UFO stuff for maybe a year or more on your show, what bothers me, no aerospace design engineers that worked on programs have been talking. Just about everybody else has been talking, and it just sort of got me bugged to where I got a call.
 
 [00:33:25] Art Bell:  
 Well, you're retired now, so why don't you spill? Right. So why don't you spill the beans? And the Cold War is supposedly over, and a lot of the secrecy was due to the Cold War.

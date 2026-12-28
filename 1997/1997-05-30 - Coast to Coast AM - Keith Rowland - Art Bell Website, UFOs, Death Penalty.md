@@ -593,7 +593,13 @@ Well, you've got to now listen to me.
 Yes, sir.
 
 [00:33:10] Art Bell:  
-On the radio, you're getting the full spectrum of my voice, my natural voice. Absolutely. But you see, on a telephone, you're limited to about three kilohertz, which makes it sound like a tin can. I mean, that's the way a phone works.
+On the radio, you're getting the full spectrum of my voice, my natural voice.
+
+[00:33:19] Caller 8 (Gary):  
+Absolutely.
+
+[00:33:20] Art Bell:  
+But you see, on a telephone, you're limited to about three kilohertz, which makes it sound like a tin can. I mean, that's the way a phone works.
 
 [00:33:31] Caller 8 (Gary):  
 Okay. Well, if you'll allow me, I have a few comments and maybe a suggestion if I can. Yeah. One beam beam from Texas, and I'm a former Marine and a former police officer, and everything. On the death penalty, people need to put this thing into perspective. They go to the movies and they see the villain in the movies, and they see the guy do the bad things, and then finally the bad guy gets his just desserts at the end of the movie. Well, if you could go out to each and individual crime scene out here and somehow or another make a videotape of what went on exactly at this crime scene and present it to the public, I have a feeling that everybody would change their mind about capital punishment.
@@ -608,7 +614,7 @@ It kind of seems like money kind of sets a trend, doesn't it? And I have a feeli
 Now the question is: Is Hollywood reflecting reality, or is it driving it? I think it's a, I think it's an incurable marriage. An incurable marriage. It's a very good question, isn't it? Is Hollywood reflecting reality, in other words, in the real world, more often than not, or as often as not, people get away with crime, don't they? So you might suggest that Hollywood is only reflecting contemporary reality, or you might suggest Hollywood is driving it. Which do you suppose is true? East of the Rockies, you're on the air.
 
 [00:35:41] Caller 9 (Tweety):  
-All right.
+Art.
 
 [00:35:41] Art Bell:  
 Yes, turn your radio off, please.
@@ -620,13 +626,25 @@ It turned off, Art.
 That's good.
 
 [00:35:46] Caller 9 (Tweety):  
-This is Tweety in Peoria, Illinois. Tweety. Tweety.
+It is off. This is Tweety in Peoria, Illinois.
+
+[00:35:49] Art Bell:  
+Tweety?
+
+[00:35:50] Caller 9 (Tweety):  
+Tweety.
 
 [00:35:50] Art Bell:  
-That's not your real name. Ah, no, that's a nickname. There is no parent who would do that on purpose to a child.
+That's not your real name.
 
-[00:35:56] Caller 9 (Tweety):  
-Nah, that's true. That's true. Suggestion for you, Art.
+[00:35:52] Caller 9 (Tweety):  
+Ah, no, that's a nickname.
+
+[00:35:53] Art Bell:  
+There is no parent who would do that on purpose to a child.
+
+[00:35:57] Caller 9 (Tweety):  
+Nah, that's true. That's true. I got a suggestion for you, Art.
 
 [00:36:02] Art Bell:  
 I'm listening.

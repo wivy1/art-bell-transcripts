@@ -149,10 +149,16 @@ Right.
 Then I could simply do that and go through 45 minutes of protocols to establish basic identities of the people or persons who did that. I do not need a target reference number to do but when I task this task out to my professional viewers, or I use it for a training target and instruction, then I assign it a random number so that the student or the professional does not know what the target is consciously. That keeps conscious awareness out of the picture, and so I use it as a control measure. That's all
 
 [00:22:05] Art Bell:  
-There. There are, and I know you're a stickler for controls. And then these various people are given this target reference number. They independently view the target. If I stop me when I got it wrong, and the results, in order for your company to issue a known result or something you've got 100% confidence in. all six or eight have to come back with the same or nearly the same result, or how do you assess that? No,
+There. There are, and I know you're a stickler for controls. And then these various people are given this target reference number. They independently view the target. If I stop me when I got it wrong, and the results, in order for your company to issue a known result or something you've got 100% confidence in. all six or eight have to come back with the same or nearly the same result, or how do you assess that?
 
-[00:22:38] Ed Dames:  
-No, that's that is not right. Only two. We only need mutually corroborating data from two remote viewers, two trained remote viewers. That's it. Because the training is so rigorous, and we can trust the results, that the controls are built into that regard. When two remote viewers, two graduates, produce the same results working independently,
+[00:22:37] Ed Dames:  
+No, no, that's - that is not right.
+
+[00:22:39] Art Bell:  
+All right.
+
+[00:22:39] Ed Dames:  
+Only two. We only need mutually corroborating data from two remote viewers, two trained remote viewers. That's it. Because the training is so rigorous, and we can trust the results, that the controls are built into that regard. When two remote viewers, two graduates, produce the same results working independently,
 
 [00:23:01] Art Bell:  
 Right?
@@ -1234,10 +1240,7 @@ Of course, it's not very pretty there now.
 It's not pretty there now. But one can imagine, were it really to get out of control, Ed, you're right. It'd be like Mad Max.
 
 [01:53:16] Ed Dames:  
-That's why I'm leaving town,
-
-[01:53:20] Ed Dames:  
-Art.
+That's why I'm leaving town, Art.
 
 [01:53:20] Art Bell:  
 How far out of town are you going?

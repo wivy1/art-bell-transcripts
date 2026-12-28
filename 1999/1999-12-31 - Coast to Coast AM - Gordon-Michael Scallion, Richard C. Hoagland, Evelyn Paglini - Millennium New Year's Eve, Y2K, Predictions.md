@@ -1056,9 +1056,10 @@ Okay, you're a little hard to hear, so yell at us.
 [02:10:31] Caller 1 (Donna):  
 Happy New Year to you both.
 
-[02:10:33] Caller 1 (Donna):  
+[02:10:33] Art Bell:  
 Thank you.
 
+[02:10:34] Caller 1 (Donna):  
 It's a real pleasure and privilege to get through. And my questions are about the visions in the future. By the way, I'm from San Diego.
 
 [02:10:47] Art Bell:  
@@ -1854,7 +1855,13 @@ So you have noise.
 Well, unless I position the radio just right, stand on one foot and kind of point my head towards the south. Anyway, I was able to hear, and it was extraordinary what Scallion was saying, which comes, as you know, from his visions and his sources and what we have figured out from the science and the due diligence and the elbow grease, and there's an extraordinary overlay, Art. I was absolutely fascinated, and in the coming weeks and months, as we do these things, as we get ready and post things on the web, people will be able to see a remarkable correlation between some of the things the Scallion was saying tonight and some of the real history that we are unearthing as part of the Enterprise Science Do It By The Numbers research.
 
 [03:06:25] Art Bell:  
-All right, listen, Richard. Wonderful having you here. The new millennium is about to crash upon your head. There. Would you like to make a prediction for the year 2000? A prediction? Yeah, sure.
+All right, listen, Richard. Wonderful having you here. The new millennium is about to crash upon your head there. Would you like to make a prediction for the year 2000?
+
+[03:06:35] Richard C. Hoagland:  
+A prediction?
+
+[03:06:36] Art Bell:  
+Yeah, sure.
 
 [03:06:37] Richard C. Hoagland:  
 Well, given the fact that we can now substantiate that this year is not arbitrary. In other words, everyone thinks, and you know, getting into calendar stuff tonight was much too complicated. But go to the web and take a look at that tetrahedral ball in Times Square.
@@ -2192,8 +2199,11 @@ Yeah.
 [03:23:44] Art Bell:  
 When?
 
+[03:23:45] Caller 9 (Tyler):  
+And, uh-
+
 [03:23:46] Art Bell:  
-During this next year.
+During this next year?
 
 [03:23:47] Caller 9 (Tyler):  
 Yes, sir.
@@ -6758,13 +6768,10 @@ Same to you.
 This is Barney in balmy Downtown Fairbanks, Alaska. Yeah. I have a prediction. I believe that you and Ramona will be involved in a highly successful business venture centered around the design and marketing of a line of clothing, casual clothing.
 
 [06:05:37] Art Bell:  
-Really? Yeah, based on the Night People theme.
+Really?
 
-[06:05:40] Art Bell:  
-I think
-
-[06:05:41] Caller 53 (Barney):  
-Will be very popular with the younger generation. I really just have a gut feeling it is going to be.
+[06:05:38] Caller 53 (Barney):  
+Yeah, based on the Night People theme. And I think it'll be very popular with the younger generation. I really just have a gut feeling it is going to be.
 
 [06:05:47] Art Bell:  
 Well, Ramona might certainly do something like that, but when it comes to me and clothing, if I didn't have Ramona, I'd be wearing the same thing every day.
@@ -7130,13 +7137,10 @@ West of Fairbanks. Oh man, you are out in the middle of nowhere.
 Yeah. Well, I live on a fly-in remote lake. In fact, there's I don't have anybody around me right now for 10 miles away.
 
 [06:15:40] Art Bell:  
-So you're using what?
+So you're using what? You obviously don't have a telephone there.
 
-[06:15:43] Art Bell:  
-You obviously don't have a telephone there. No,
-
-[06:15:46] Caller 59 (Ron):  
-Actually, you know, I used to have a radio telephone, and I bought this cell phone, and I bounce off of the mountain and pick the signal up from the tower here at Fairbanks.
+[06:15:45] Caller 59 (Ron):  
+No, actually, you know, I used to have a radio telephone, and I bought this cell phone, and I bounce off of the mountain and pick the signal up from the tower here at Fairbanks.
 
 [06:15:56] Art Bell:  
 No kidding.

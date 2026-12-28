@@ -1859,10 +1859,7 @@ Predisposed, yeah.
 Yes.
 
 [02:19:38] Art Bell:  
-Okay. West of the Rockies, you are on the air with Bruce Moen.
-
-[02:19:42] Caller 4:  
-Hi.
+Okay. West of the Rockies, you are on the air with Bruce Moen. Hi.
 
 [02:19:44] Caller 4:  
 I'm in Tucson, Arizona.

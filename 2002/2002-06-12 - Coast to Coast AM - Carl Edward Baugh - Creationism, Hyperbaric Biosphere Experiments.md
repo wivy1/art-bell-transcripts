@@ -1886,13 +1886,19 @@ The greatest thing I ever. I love it.
 All right. Well, that was a good ad for it. Do you have a question, ma'am?
 
 [02:42:38] Caller 14 (Macy):  
-No, except well, not really. I won't take up any more of your time, but I'll call you back, Art. And I've got a fantastic story for you that
+No, except well, not really. I won't take up any more of your time, but I'll call you back, Art. And I've got a fantastic story for you that I'll tell you.
 
 [02:42:44] Art Bell:  
-I'll tell you. You take care, and thanks for the endorsement.
+All right. You take care, and thanks for the endorsement.
 
 [02:42:47] Carl Edward Baugh:  
-She was very gracious. I didn't invite that plug, but I appreciate her calling.
+Oh, she was very gracious.
+
+[02:42:49] Art Bell:  
+She sure was.
+
+[02:42:49] Carl Edward Baugh:  
+I didn't invite that plug, but I appreciate her calling.
 
 [02:42:52] Art Bell:  
 Oh, absolutely! First-time caller line. You're on the air with Doctor Baugh. Hello.

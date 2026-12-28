@@ -629,25 +629,19 @@ I think we also differ on the MJ12 document. We believe that the document itself
 All right, good enough. Back to the lines on the toll-free line. You're on the air with Kevin Randle. Good evening. Hello.
 
 [00:51:47] Caller 4 (Allison):  
-Hi,
+Hi, yes.
 
 [00:51:48] Art Bell:  
-Yes. Yes, ma'am. Turn your radio off, please.
+Yes, ma'am. Turn your radio off, please.
 
-[00:51:50] Art Bell:  
+[00:51:50] Caller 4 (Allison):  
 Turn your radio off.
 
 [00:51:51] Art Bell:  
-Off.
+Off. Good. Thank you.
 
 [00:51:51] Caller 4 (Allison):  
-Hi,
-
-[00:51:52] Art Bell:  
-Yes.
-
-[00:51:52] Caller 4 (Allison):  
-I had a question for Kevin Randle.
+Hi, yes. I had a question for Kevin Randle.
 
 [00:51:55] Art Bell:  
 Sure. Where are you calling from?

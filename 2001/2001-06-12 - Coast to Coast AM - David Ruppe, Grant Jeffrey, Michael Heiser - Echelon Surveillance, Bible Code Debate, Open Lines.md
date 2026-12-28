@@ -2947,7 +2947,13 @@ Okay. We don't have to talk about Bible code today, right? Open mind.
 No, of course. You can talk about anything you want.
 
 [04:38:05] Caller 22:  
-Okay. Great. All right. Here's my question. Is it possible? If he hasn't answered it already, the next time you have Ed Dames on, or even the next remote viewer that you mentioned earlier. Yes. If there's anything anybody can do to keep from being spied on by a remote viewer, I mean now when I walk down the street and get that funny feeling of being watched, I have to wonder, is there a remote viewer looking at me? You know, are there these invisible eyes in the sky watching what I'm doing?
+Okay. Great. All right. Here's my question. Is it possible? If he hasn't answered it already, the next time you have Ed Dames on, or even the next remote viewer that you mentioned earlier,
+
+[04:38:15] Art Bell:  
+Yes.
+
+[04:38:15] Caller 22:  
+Can- if there's anything anybody can do to keep from being spied on by a remote viewer, I mean now when I walk down the street and get that funny feeling of being watched, I have to wonder, is there a remote viewer looking at me? You know, are there these invisible eyes in the sky watching what I'm doing?
 
 [04:38:32] Art Bell:  
 Well, though, but if you listen to programs done with remote viewers, it's not like they're watching you on a spy camera or something. Remote viewers take on targets. Now, I suppose that you could be a target for a remote viewer, but I don't think the information would be particularly specific. In other words, a remote viewer might be able to sit in Moscow and draw you, or draw you doing something that you're doing.

@@ -263,7 +263,13 @@ Yeah, I'll say.
 And this guy was sitting in on the meeting, and this is a man who is actually also interviewed in this book. And what's fascinating about it is that that is a position that you could understand in the '40s and '50s, and you know, in the era when you're like, good for GM, is good for America, yada yada yada. But good lord, now we're facing global warming, both polar ice caps melting. Yes. We're going to be running out of fuel. And here's the thing: if we announce this year and let out of the box these secret technologies, which we can now prove exist through the testimony we have, the documents we have, the scientists we have on board, it'll take four years at least to retool things to start manufacturing the darn things, and another 10 to 20 years to get them into the hood of your car and in your house. In that amount of time, we're that's about when we're going to be out of a reasonable supply of oil to meet a growing world demand anyway, so it's not-it's a win-win-win situation. But you're right; it's a big change, and it's a big infrastructure and geopolitical change. And I think that's one of the things that scares those who are the keepers of the secret. But you know, I think we have to look at the future more with hope than with fear.
 
 [00:40:03] Art Bell:  
-Maybe it would be-maybe it would be easier, Doctor, to try and calculate the point in time at which oil would begin to be not so viable anymore. And that probably-well, you think so?
+Maybe it would be-maybe it would be easier, Doctor, to try and calculate the point in time at which oil would begin to be not so viable anymore. And that probably-
+
+[00:40:14] Steven M. Greer:  
+We've passed that point.
+
+[00:40:15] Art Bell:  
+Well, you think so?
 
 [00:40:17] Steven M. Greer:  
 Yes, sir. We've already passed it. You see, it's like most things. It's like the frog being boiled in a pot. Doesn't know he's cooked until it hits 212, and there it is.
@@ -1262,7 +1268,7 @@ All right. Also, this whole thing with the phenomena of the kidnappings and the 
 Well, you know, I asked—maybe you can try and answer a question, as long as you've been doing this, that I asked Dr. Greer. And that was: Is there any reason that you can imagine would be so profound that a government agent or the president himself could lay out for you that would cause you to say, "Well, you know what? You're right. If this was revealed, the world would come to a screeching halt and end." Is there anything you can think of that would be so profound that it would have you agreeing? Yes, we've got to keep this secret. Oh God, we've got to keep it secret.
 
 [01:57:09] Caller 10:  
-No, I like to see it open more. You know, as much as that we know, I think everything should be revealed, so that you know we could take whatever kind of information that we could have and use it. You know, obviously, they've given us the craft. Supposedly, whatever we have down craft or whatever, you know, because I mean, they could have picked the stuff up, picked up the debris if they wanted. It's almost like they left it there on purpose. You know, I'm for disclosure. You know, I mean, don't get me wrong, but I still say that the phenomena is up to whatever's out there.
+No, I don't agree with that at all. No, I like to see it open more. You know, as much as that we know, I think everything should be revealed, so that you know we could take whatever kind of information that we could have and use it. You know, obviously, they've given us the craft. Supposedly, whatever we have down craft or whatever, you know, because I mean, they could have picked the stuff up, picked up the debris if they wanted. It's almost like they left it there on purpose. You know, I'm for disclosure. You know, I mean, don't get me wrong, but I still say that the phenomena is up to whatever's out there.
 
 [01:57:50] Art Bell:  
 Whoever they are, all right. I get what you're saying. That it's not our choice to make. And I guess he's suggesting that yes, our government knows, yes, our government is in possession of artifacts and maybe even beings, but that it's not our choice to make. That's an interesting train of thought, isn't it? That it's not our choice to make. I don't think I feel that. I think you know I'm just a willful old American, but I think it is our choice to make, or at least we're going to make a strong run at it here. West of the Rockies, you're on the air.

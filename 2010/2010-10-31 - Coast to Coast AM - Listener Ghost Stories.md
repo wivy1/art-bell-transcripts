@@ -833,7 +833,10 @@ And none of this scares you?
 Oh no, no, no! No! I was so tickled. In fact, I could tell you it got. I hate to say this, mother. Mother knew I was psychic when I was six. I started having dreams that came true after a very high fever. I had German measles, and
 
 [01:37:00] Art Bell:  
-We're way short on time, so we've got to scoot.
+All right, we're way short on time, so we've got to scoot.
+
+[01:37:02] Caller 19 (Catherine):  
+Oh, I'm sorry.
 
 [01:37:03] Art Bell:  
 That's all right.
@@ -1176,13 +1179,7 @@ Well, I just have a story. My friend committed suicide about two and a half year
 Right. Well, I guess a lot of things are never to be known. We our brains try and associate them with things that make sense, and so we make that association. So it could be that, or it could be simple coincidence that you saw this. Who knows? All right, Wildcard Line, you are on the air. Good morning. Not a lot of time before the break. Fort Myers, Florida. Hello.
 
 [02:14:53] Caller 31 (Elaine):  
-Oh, hello.
-
-[02:14:54] Caller 31 (Elaine):  
-Hi.
-
-[02:14:55] Caller 31 (Elaine):  
-I couldn't hear you. My name's Elaine. Are you? I have a story.
+Oh, hello. Hi. I couldn't hear you. My name's Elaine. Are you? I have a story.
 
 [02:14:59] Art Bell:  
 Yes, go ahead, Elaine.

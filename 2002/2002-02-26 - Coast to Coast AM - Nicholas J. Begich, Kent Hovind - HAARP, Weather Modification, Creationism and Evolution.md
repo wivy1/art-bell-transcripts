@@ -638,6 +638,9 @@ Well, okay. Okay, but if you understand, then explain to me how that would be.
 Sure. The word replenish back in the 1600s meant fill.
 
 [00:50:07] Art Bell:  
+Mm.
+
+[00:50:07] Kent Hovind:  
 That's all it meant.
 
 [00:50:08] Art Bell:  
@@ -2681,19 +2684,25 @@ Yeah, now if you're in Canada, the 877 won't work. It's just 850 as the area cod
 All right.
 
 [02:29:52] Kent Hovind:  
-Outside the U.S., 850. Website is `drdino.com`. D-R-D-I-N-O dot com.
+Outside the U.S., 850. Website is `drdino.com`. D-R-D-I-N-O.
+
+[02:29:57] Art Bell:  
+Dot com.
+
+[02:29:58] Kent Hovind:  
+Right.
 
 [02:29:58] Art Bell:  
 Good enough. Listen, my friend, thank you so much for being here.
 
-[02:30:01] Kent Hovind:  
-All right.
+[02:30:00] Kent Hovind:  
+Hey, thanks so much. All right.
 
 [02:30:02] Art Bell:  
-Have a good night. We'll do it again. All right.
+Have a good night. We'll do it again.
 
-[02:30:04] Kent Hovind:  
-Bye bye.
+[02:30:03] Kent Hovind:  
+All right. Bye bye.
 
 [02:30:05] Art Bell:  
 Take care. He sounds every bit as lively as he did years ago, maybe even a little more so. It's been a pleasure. It really has. Tomorrow night, William Thomas contrails. For now, I'm Art Bell from the High Desert. Ta-ta.

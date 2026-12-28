@@ -1091,7 +1091,7 @@ Well, I was just going to say I'm actually really glad we did that because I don
 [01:15:06] Art Bell:  
 No, not in real time.
 
-[01:15:07] Art Bell:  
+[01:15:07] Brendan Cook:  
 Yeah.
 
 [01:15:08] Art Bell:  

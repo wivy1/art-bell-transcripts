@@ -513,16 +513,22 @@ But I want to get a different one. I'm really not very happy with the functions 
 I see. But well, Brendan, I thought you were using digital.
 
 [00:51:30] Brendan Cook:  
-No, no. This is the digital. The digital that Barbara just bought
+No, no. This is the digital. The digital that Barbara just bought,
 
-[00:51:33] Brendan Cook:  
-That she refuses to use.
+[00:51:34] Art Bell:  
+Oh.
 
-[00:51:35] Brendan Cook:  
+[00:51:34] Brendan Cook:  
+That she refuses to use,
+
+[00:51:35] Art Bell:  
+Oh.
+
+[00:51:36] Brendan Cook:  
 Is the same one that I'm using.
 
-[00:51:37] Art Bell:  
-I've got you all right. Now there must be an internal schism on this subject, and I'm sure you've had long discussions about it. But there is a big difference between tape noise and between digital, which is virtually silent, making any voice you have to bring out much easier to get out and clearer. I remember when I began to suggest it to you, and you both went, and then finally you sort of slid into it. But and you found the voices there. Now, is there any difference? And here's where I bet the schism is in the number of voices that you capture on tape versus those you capture digitally.
+[00:51:36] Art Bell:  
+I s- I've got you. All right. Now there must be an internal schism on this subject, and I'm sure you've had long discussions about it. But there is a big difference between tape noise and between digital, which is virtually silent, making any voice you have to bring out much easier to get out and clearer. I remember when I began to suggest it to you, and you both went, and then finally you sort of slid into it. But and you found the voices there. Now, is there any difference? And here's where I bet the schism is in the number of voices that you capture on tape versus those you capture digitally.
 
 [00:52:18] Brendan Cook:  
 You know, I would have to say now, I think we do get more voices from the digital recorder, and I'm not sure if that's because we are getting more voices or it's easier to hear the voices that are there, compared to analog recorders, where you'll miss a voice every once in a while because the quality is just so crap.

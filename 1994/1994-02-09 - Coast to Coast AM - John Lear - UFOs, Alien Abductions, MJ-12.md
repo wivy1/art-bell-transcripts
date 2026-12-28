@@ -2010,10 +2010,10 @@ Do you mean to write to me?
 Yeah, to the network. Yes, sir.
 
 [02:05:12] Art Bell:  
-Well, the network is in a separate place than I am. Do you want in Oregon?
+Well, the network is in a separate place than I am. Do you want-
 
 [02:05:15] Caller 28:  
-Yes.
+In Oregon, yes.
 
 [02:05:16] Art Bell:  
 Yo, in Oregon.

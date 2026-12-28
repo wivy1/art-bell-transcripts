@@ -1397,7 +1397,7 @@ Nonlinear. I finally got Van Flandern, who was heavily involved with the NBS in 
 But again, how can you not? How can you be sure that it is not cyclic?
 
 [01:36:43] Richard C. Hoagland:  
-Well, it probably is on this long-term cyclic basis of the physics that I've been talking about. But 20 seconds-I mean, when you take into account the mass of the Earth and the rate slowing is a prodigious, humongous, incredible amount of energy, which should have gone somewhere-vaporized a continent or something. All right, we're not talking trivial change. 20 seconds on a planet the size of the Earth,
+Well, it probably is on this long-term cyclic basis of the physics that I've been talking about. But 20 seconds-I mean, when you take into account the mass of the Earth and the rate that it's spinning, that amount of slowing is a prodigious, humongous, incredible amount of energy, which should have gone somewhere-vaporized a continent or something. All right, we're not talking trivial change. 20 seconds on a planet the size of the Earth,
 
 [01:37:16] Art Bell:  
 Right?

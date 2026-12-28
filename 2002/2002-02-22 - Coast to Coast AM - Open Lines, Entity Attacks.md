@@ -616,7 +616,19 @@ Hello, John. How are you?
 I was disconnected on your first-time caller line when you had the trouble. Does that mean I can't use it now?
 
 [00:58:38] Art Bell:  
-No, no, no, no, no, no. The trouble eclipses all else. Okay. Perfectly. What you are, first-time caller? Yes. Okay. Well, that's fine. Go right ahead.
+No, no, no, no, no, no. The trouble eclipses all else. You're-
+
+[00:58:43] Caller 10 (John):  
+Okay.
+
+[00:58:44] Art Bell:  
+Perfectly- What, you are a first-time caller?
+
+[00:58:46] Caller 10 (John):  
+Yes.
+
+[00:58:46] Art Bell:  
+Okay. Well, that's fine. Go right ahead.
 
 [00:58:49] Caller 10 (John):  
 Okay, I just wanted to mention about Caprice, our Siamese cat. Here, when we first got her, she that sock thing. She actually ate the whole sock.
@@ -1504,10 +1516,7 @@ Well, there's nothing between you and the satellite delivering it to you, sir. S
 That's right. I mean, it's great, and I think they're wonderful, and I'm. Some day you'll be able to get them just by going down and buying one, but now you have to search and wait and wait and wait. It was a nightmare, but anyway.
 
 [01:30:47] Art Bell:  
-It's almost like you've got to know somebody.
-
-[01:30:49] Art Bell:  
-Anyway, what's up?
+It's almost like you've got to know somebody. Anyway, what's up?
 
 [01:30:50] Caller 18:  
 Okay, it's kind of a long story, but anyway, you've talked a lot about being able to being scared about what you do with moving weather and doing this and doing that.

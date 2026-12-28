@@ -91,9 +91,9 @@ I can't imagine how you would do that.
 Nor can I.
 
 [00:14:30] Gregory Paxson:  
-Really?
+Really. It's just-
 
-[00:14:31] Gregory Paxson:  
+[00:14:31] Art Bell:  
 Nor can I.
 
 [00:14:33] Gregory Paxson:  
@@ -1211,7 +1211,13 @@ And if you could get me under, I bet that's what you'd find out. And I have a mi
 Well, well, you notice not everybody has that.
 
 [01:19:43] Art Bell:  
-Yeah, I've noticed. I've definitely noticed. Yes,
+Yeah, I've noticed.
+
+[01:19:43] Gregory Paxson:  
+You have it.
+
+[01:19:44] Art Bell:  
+I've definitely noticed. Yes.
 
 [01:19:46] Gregory Paxson:  
 And you've known people who have attractions to other parts of the world that are pretty strong, and they can't explain it, but they have it.
@@ -1630,13 +1636,7 @@ Understood.
 And yet, when people describe coming out of their bodies, and I ask them to look at their body and answer questions about the room they're in or the situation they're in, it's most often indoors, and then describe exiting the room. They can see without eyes, without a brain, they can think, and without a physical body, they have a sense of location and space.
 
 [01:40:41] Art Bell:  
-The soul,
-
-[01:40:43] Gregory Paxson:  
-Yeah.
-
-[01:40:44] Art Bell:  
-It's the soul.
+The soul. Yeah. It's the soul.
 
 [01:40:44] Gregory Paxson:  
 The soul is conscious and capable.

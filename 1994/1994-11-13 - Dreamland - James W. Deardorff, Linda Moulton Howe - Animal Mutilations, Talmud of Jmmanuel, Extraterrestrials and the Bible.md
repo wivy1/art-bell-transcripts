@@ -217,8 +217,11 @@ Billy Meier.
 [00:21:30] James W. Deardorff:  
 Billy Meier.
 
+[00:21:31] Art Bell:  
+Uh-huh.
+
 [00:21:32] James W. Deardorff:  
-Huh. And that got me interested in looking into more and more things, and I came across this document called the Talmud of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more of the ring of truth to it.
+And that got me interested in looking into more and more things, and I came across this document called the Talmud of Jmmanuel. Its translation, anyhow. And at that time, it was still only in German language, and we're struggling to translate it into English. But it purports to be the true teachings of Jesus. I know there's a lot of channelings around that purport to do the same thing, and they all differ from one another. But this one has much more of the ring of truth to it.
 
 [00:22:04] Art Bell:  
 How did you, Jim? How did you come upon this document? How did you get it?
@@ -1535,13 +1538,16 @@ Hi, I was wondering if Professor Deardorff or you have ever heard of anything su
 No, and what does this have to do with the subject we're discussing?
 
 [01:51:53] James W. Deardorff:  
-So actually, I've never even heard of this Phrack Magazine, but anyone who wants to tune right into Internet and tune into their alternate UFO section can say whatever they want, of course, and everyone's free then to read it and comment upon it. Don't have to be a hacker for that.
+So actually, I've never even heard of this Phrack Magazine, but anyone who wants to tune right into Internet and tune into their alternate UFO section can say whatever they want, of course, and everyone's free then to read it and comment upon it.
 
-[01:52:11] James W. Deardorff:  
-Huh.
+[01:52:09] Art Bell:  
+Mm-hmm.
+
+[01:52:09] James W. Deardorff:  
+Don't have to be a hacker for that.
 
 [01:52:11] Art Bell:  
-Toll-free line. You're on the air with Professor Deardorff. Hello.
+Uh-huh. Toll-free line. You're on the air with Professor Deardorff. Hello.
 
 [01:52:14] Caller 20:  
 Hello.

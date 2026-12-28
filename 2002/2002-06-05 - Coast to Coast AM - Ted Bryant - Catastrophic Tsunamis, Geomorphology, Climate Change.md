@@ -1006,7 +1006,7 @@ No.
 Is there any effect? No. That wasn't happening.
 
 [02:01:39] Art Bell:  
-No. No. No.
+No. No. Oh, no. No policy changes.
 
 [02:01:41] Ted Bryant:  
 So I tend to believe. Hey, you can say anything you want. If people are willing to believe you, and they calm down and go away, hey, that's great. But just because you say something doesn't mean anything changes.
@@ -1045,13 +1045,16 @@ That's okay. I mean, I get wild questions from students, and I get wild question
 How often do you teach?
 
 [02:03:05] Ted Bryant:  
-I've just finished my teaching. We go through about 16 weeks twice a year, and we're fairly intense. We don't do a lot of volume teaching, but we take a course, and we're responsible for the lecturing and the practicals and the organization of it, and so it allows me to put a fairly good effort into the class, and I quite enjoy teaching. And yeah, this year's class wasn't the best. It sort of was one that brought you down to mediocrity, no matter how much you tried to enthuse them. But I like teaching.
+I've just finished my teaching. We go through about 16 weeks twice a year, and we're fairly intense. We don't do a lot of volume teaching, but we take a course, and we're responsible for the lecturing and the practicals and the organization of it, and so it allows me to put a fairly good effort into the class, and I quite enjoy teaching. And yeah, this year's class wasn't the best. It sort of was one that brought you down to mediocrity, no matter how much you tried to enthuse them.
 
-[02:03:40] Ted Bryant:  
+[02:03:38] Art Bell:  
 Really?
 
-[02:03:40] Art Bell:  
-You would think, in the way that you are able and have discussed things on tonight's program, that you would absolutely catch their interest, and I don't see how they could not, you know, listen to every word you say.
+[02:03:39] Ted Bryant:  
+But I like teaching.
+
+[02:03:41] Art Bell:  
+Really? You would think, in the way that you are able and have discussed things on tonight's program, that you would absolutely catch their interest, and I don't see how they could not, you know, listen to every word you say.
 
 [02:03:56] Ted Bryant:  
 You're being complimentary, thank you. Students here are very parochial. I've actually had more international students. About 10% of my class this year was international study abroad students, mainly from the United States. They're pretty loyal because they're the bright students and they're here to learn. But a lot of our local students are parochial. They're interested in their part-time job and they've got other interests, and so they weigh up a lecture against a commitment for some extra cash on the job, and they take the job.

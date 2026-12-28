@@ -1753,7 +1753,13 @@ Yeah. Hello.
 Am I on the air?
 
 [02:16:15] Art Bell:  
-You certainly are. When you hear that boing sound, that means you're on the air.
+You certainly are.
+
+[02:16:16] Caller 11:  
+Oh my goodness.
+
+[02:16:17] Art Bell:  
+When you hear that boing sound, that means you're on the air.
 
 [02:16:20] Caller 11:  
 I want to stay anonymous. I don't like getting in fights, but I think Peter's a great guy, and I think you're beating a dead horse. You've said enough derogatory things about him, but anyway,

@@ -132,10 +132,10 @@ True,
 Honestly.
 
 [00:29:38] Caller 3 (Charlie):  
-Well, I just think the hidden agenda, the important issue in the secular world that we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's just my thought. I think it's a it's a wonderful way to get the bills paid. For no, I
+Well, I just think the hidden agenda, the important issue in the secular world that we have to face every day, is the fact it's the burden of the costs of the disease of AIDS. Okay, that's just my thought. I think it's a wonderful way to get the bills paid for people.
 
 [00:29:56] Art Bell:  
-Don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
+No, I don't. You know what? It was spread early on with homosexuals because of the nature of the sex act, but it's well entrenched in the heterosexual population as well now, and I don't think you can co-associate the two particularly anymore. So again, I suppose that gay people have to be safe the way heterosexual people have to be, and I don't think that I believe in a God that would send somebody who is gay from birth to hell. I don't. I just don't believe in that kind of a vengeful God. Well, there's only one God, Art. I know. I'll see the emails. It's one God, and it doesn't matter what you believe. I just don't think the God that I think of would do that. Boy, could I be wrong, huh? I'm big a lot of scores. West of the Rockies, you're on the air, huh?
 
 [00:30:57] Caller 4 (Sean):  
 Hello, Art.

@@ -695,7 +695,13 @@ If it is happening, we still are not completely clear on why. There are a lot of
 Oh, we did.
 
 [00:49:41] Robert Zimmerman:  
-And that was done on 60 Minutes, and that was a perfect example of misstating what is known because the meteorologists are very clear on this. Hurricanes have very clearly followed a 40-year cycle since they've been studying them. They go up and they go down. You have heavy seasons and you have light periods.
+And that was done on 60 Minutes, and that was a perfect example of misstating what is known.
+
+[00:49:46] Art Bell:  
+Well, not exactly.
+
+[00:49:46] Robert Zimmerman:  
+Because the meteorologists are very clear on this. Hurricanes have very clearly followed a 40-year cycle since they've been studying them. They go up and they go down. You have heavy seasons and you have light periods.
 
 [00:49:58] Art Bell:  
 Un momento, Robert. Un momento. They did happen to mention that the ocean temperatures in that area are higher than they've ever recorded. Now -
@@ -1478,6 +1484,9 @@ Yes.
 
 [01:57:03] Robert Zimmerman:  
 We have to try to deal with it.
+
+[01:57:04] Art Bell:  
+Uh-huh.
 
 [01:57:04] Robert Zimmerman:  
 I agree. We adapt.

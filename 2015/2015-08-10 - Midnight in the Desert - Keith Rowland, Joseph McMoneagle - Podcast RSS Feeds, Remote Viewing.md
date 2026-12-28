@@ -1300,10 +1300,7 @@ Okay, all right, hold it there. We are so time-starved. Joe McMoneagle is my gue
 Uh-huh.
 
 [01:51:24] Art Bell:  
-All right, so many to talk to you. Somebody named Trey on Skype.
-
-[01:51:28] Caller 4 (Trey):  
-Hello.
+All right, so many to talk to you. Somebody named Trey on Skype. Hello?
 
 [01:51:29] Caller 4 (Trey):  
 Hey, Art, Joe, and BellGab.

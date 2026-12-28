@@ -90,10 +90,16 @@ Yeah. Now I realized that.
 That didn't. I had the flu too, buddy. When I came over here, you can't take an international plane flight like this without coming. And I had a bad case of the flu, and then several colds. And I still crave cigarettes, so I'm sorry it didn't work for me. I'm glad it worked for you.
 
 [00:30:36] Caller 2 (Russ):  
-Well, did you have the flu though? I mean, I know you said you were.
+Well, did you have the flu though? I mean, I know you said you were sick.
 
 [00:30:38] Art Bell:  
-Oh, I had the flu. Full blown. Oh, yeah. I had a temperature for days and days. Yes, I had the flu.
+Oh, I had the flu.
+
+[00:30:38] Caller 2 (Russ):  
+Did you have the full-blown flu?
+
+[00:30:39] Art Bell:  
+Oh, yeah. I had a temperature for days and days. Yes, I had the flu.
 
 [00:30:44] Caller 2 (Russ):  
 Wow.
@@ -110,11 +116,17 @@ This is well. I'm not sure. Getting no, I still smoked when I had the flu. How's
 [00:31:47] Caller 2 (Russ):  
 That's terrible. Yeah, I
 
-[00:31:48] Caller 2 (Russ):  
-Don't see
+[00:31:48] Art Bell:  
+Yeah, I know.
 
 [00:31:48] Caller 2 (Russ):  
-How you could even crave it because I like I said, I was totally shocked. I wasn't craving at all.
+I don't see how you could even crave it because I
+
+[00:31:50] Art Bell:  
+I'm weird.
+
+[00:31:50] Caller 2 (Russ):  
+Like I said, I was totally shocked. I wasn't craving at all.
 
 [00:31:53] Art Bell:  
 I'm told that the nicotine habit is three or four times more potent than the heroin habit, which must make it one of the most addicting substances in the entire world. Remember that day when all the cigarette presidents, company presidents, sat there, CEOs, and said, one by one, no, it's not addictive. Not addictive. Our cigarettes are not addictive. Bull stuff. Yeah. I appreciate the call, sir. I no. When I had the flu, I still wanted to smoke. Now, I did during the flu and during colds recognize the damage that cigarettes were doing, because of course, when you have the flu or a cold, you have additional lung problems, and so it exacerbates the problem anyway. So I'm well on my way. I'm doing pretty well, but I guess what I'm doing is trading the addiction of cigarette smoking for the addiction of chewing nicotine gum, and I'm getting concerned. They don't seem to sell nicotine gum here. I've tried, and I will continue trying to locate it, but I haven't found it yet. Wildcard line two, you're on the air.

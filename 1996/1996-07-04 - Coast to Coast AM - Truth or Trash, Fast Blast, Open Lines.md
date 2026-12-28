@@ -728,7 +728,13 @@ Okay.
 Take care. Again, the only line now that you can call to tell a Truth or Trash story is 702-727-1222. All other lines are devoted to panel renderings. On my Truth or Trash line, you're on the air.
 
 [00:39:13] Caller 19 (Greg):  
-Hi, Art. Hello. It's Grand Rapids, Greg.
+Hi, Art.
+
+[00:39:14] Art Bell:  
+Hello.
+
+[00:39:15] Caller 19 (Greg):  
+It's Grand Rapids, Greg.
 
 [00:39:16] Art Bell:  
 Grand Rapids.
@@ -1876,7 +1882,13 @@ This happened in California about the early 1990s in a high desert area near Vic
 Sure.
 
 [01:25:48] Caller 50 (Cindy):  
-And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and and it kind of makes everything. Sure. Okay, that's what it looked like. But there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. So I could hear his truck real close, but I still couldn't see it.
+And so on this particular day, we had argued in the morning before he went to work. When it was time for him to come back from work, I was sitting in my truck and I dozed off. And then the sound of his truck coming woke me up. And so I, you know, a little groggy. I'm waking up. I looked outside and everything was kind of glowed like yellow orange. You know, like when there's a fire and it kind of makes everything-
+
+[01:26:11] Art Bell:  
+Sure.
+
+[01:26:12] Caller 50 (Cindy):  
+Okay, that's what it looked like. But there was no fire. And for some reason, everything just looked strange. But I couldn't quite place my put my finger on it. So I could hear his truck real close, but I still couldn't see it.
 
 And I saw the dust rising off the road, but I couldn't see the truck. So I had to, I had to tinkle. But for some reason, I was afraid to get out of my truck. I opened the door and I had my.
 

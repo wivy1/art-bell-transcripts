@@ -724,13 +724,31 @@ Well, you know, the media plays up a lot of the exciting things and the bad thin
 You're a hopeful man. West of the Rockies, you're on the air with Edgar Cayce, and not a lot of time. Hello.
 
 [01:01:58] Caller 4 (Steve):  
-Yes, this is Steve from San Diego. Yes, sir. I'd like to talk to you, Mr. Cayce. Quick preface: Your father's legacy followed me around for about five years as a teenager before I finally got around to reading the biography. But wanted to know in the biography there are two paranormal experiences that powers that were mentioned for your father as a child. One was that he could put books for his schoolwork under his pillow and read them at night while he was asleep, and the other was that he had sprite or pixie type of play friends.
+Yes, this is Steve from San Diego.
+
+[01:02:00] Art Bell:  
+Yes, sir.
+
+[01:02:01] Caller 4 (Steve):  
+I'd like to talk to you, Mr. Cayce. Quick preface: Your father's legacy followed me around for about five years as a teenager before I finally got around to reading the biography. But wanted to know in the biography there are two paranormal experiences that powers that were mentioned for your father as a child. One was that he could put books for his schoolwork under his pillow and read them at night while he was asleep, and the other was that he had sprite or pixie type of play friends.
 
 [01:02:38] Art Bell:  
 All right, Mr. Cayce.
 
 [01:02:40] Edgar Evans Cayce:  
-Of course, this was before my time, and these are stories I've heard that he could see people when he was a child that other people couldn't see. He had playmates that other people couldn't see, but he did have that experience of being able to memorize or by sleeping on a book, dismemorizing the contents, and he did turn from a poor student into a very good student with that ability. Mr. Cayce, again, this was before I was born, so I can't mystify it. I understand a lot of stories have been told about that, and I've heard Dad tell it.
+Of course, this was before my time, and these are stories I've heard that he could see people when he was a child that other people couldn't see. He had playmates that other people couldn't see, but he did have that experience of being able to memorize or by sleeping on a book, dismemorizing the contents, and he did turn from a poor student into a very good student with that ability.
+
+[01:03:07] Art Bell:  
+Mr. Cayce-
+
+[01:03:07] Edgar Evans Cayce:  
+This- here again, this was before I was born, so I can't-
+
+[01:03:10] Art Bell:  
+I understand. Mr. Ca-
+
+[01:03:11] Edgar Evans Cayce:  
+Testify it. I understand a lot of stories have been told about that, and I've heard Dad tell it.
 
 [01:03:15] Art Bell:  
 Mr. Cayce, do you have children?

@@ -2501,7 +2501,13 @@ Yes.
 God, it was a horrible name to grow up with. I wanted to change it. I really did for a long time. I wasn't happy.
 
 [02:41:55] Art Bell:  
-Well, it was my nickname. It wasn't. Really? Yeah. I take it that you're tagged with this like permanently.
+Well, it was my nickname. It wasn't-
+
+[02:41:57] Caller 19 (Trey):  
+Really?
+
+[02:41:57] Art Bell:  
+Yeah. I take it that you're tagged with this like permanently.
 
 [02:42:00] Caller 19 (Trey):  
 Yeah, it's my real official name.

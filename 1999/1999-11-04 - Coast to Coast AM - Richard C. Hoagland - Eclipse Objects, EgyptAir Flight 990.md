@@ -220,7 +220,10 @@ That's pretty convergent and overlapping data. In other words, you don't have ju
 [00:22:26] Art Bell:  
 All right.
 
-Well, let's for the sake of the discussion assume that's correct. and and it's not skin track.
+Well, let's for the sake of the conversation assume that it's correct.
+
+[00:22:27] Richard C. Hoagland:  
+Which means I think we can pretty much- And it's not skin track.
 
 [00:22:31] Art Bell:  
 Okay, but what?
@@ -373,7 +376,7 @@ Now I'm telling you, mankind has taken a giant step in reverse. What idiots deve
 Made them sound like crap? I mean, why would they release? There ought to be some kind of consumer mass action we could all take. I own a couple of digital phones too. They sound like, you know, crap. I mean, if they were not ready to properly move into the digital world, then they should have stayed analog until they got it right. But no, they sold us millions of these pieces of crap that sound like they're a throwback to. I mean, I mean, if Bell had told Watson to come into the other room and it sounded like that, he probably wouldn't have continued. East of the Rockies, you're on the air. Hello. Well, that was
 
 [00:32:48] Art Bell:  
-Another. There, see? There was another one. That was a trucker somewhere, and obviously, we lost him or he lost the cell site just as the air, punctuating my point. West of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. International line, you're on the air. Good morning.
+Another. There, see? There was another one. That was a trucker somewhere, and obviously, we lost him or he lost the cell site just as he went on the air, punctuating my point. West of the Rockies, you're on the air. Hi. Hello. Going once, going twice, gone. International line, you're on the air. Good morning.
 
 [00:33:11] Caller 2 (Eric):  
 Hi, Art. It’s Eric, calling from Winnipeg, Manitoba, or formerly known as Ground Zero.

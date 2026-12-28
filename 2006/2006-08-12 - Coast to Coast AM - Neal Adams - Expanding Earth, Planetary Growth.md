@@ -83,7 +83,13 @@ Well, you may if you wish. Anything else?
 Yeah. Did you have to convert to Catholicism to marry your wife?
 
 [00:24:18] Art Bell:  
-No. No, and I have not yet converted to Catholicism. I'm really considering it very heavily. I went to my first Catholic mass several weeks ago, and there's every possibility that I may convert.
+No.
+
+[00:24:19] Caller 2:  
+Do you plan-
+
+[00:24:19] Art Bell:  
+No, and I have not yet converted to Catholicism. I'm really considering it very heavily. I went to my first Catholic mass several weeks ago, and there's every possibility that I may convert.
 
 [00:24:33] Caller 2:  
 Because I heard you talking about the family life over there. Do you plan on propagating?

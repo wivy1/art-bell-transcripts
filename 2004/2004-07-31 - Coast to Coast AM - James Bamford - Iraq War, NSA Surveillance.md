@@ -1181,7 +1181,7 @@ Well, these neoconservatives felt that they these neoconservatives want the Midd
 Well, it's not working.
 
 [01:55:41] James Bamford:  
-Well, of course it's not. It was a fallacy from the very beginning by people who had really no.
+Well, of course it's not. It was a fallacy from the very beginning by people who had really no sense of what they were doing.
 
 [01:55:47] Art Bell:  
 I mean, if that really, really was it, if that really was it, it sure as hell isn't working. We're not making friends.

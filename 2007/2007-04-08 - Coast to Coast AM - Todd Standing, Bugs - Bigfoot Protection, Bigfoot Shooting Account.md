@@ -1099,7 +1099,13 @@ Todd, are you personally 100% convinced that Bigfoot is absolutely real?
 Yes, I am. Like I again, it's so hard for me to give up my skepticism. But if I've been fooled, then the First Nations have been fooled. Then it goes back like this hoax is just bigger than anything that I could ever possibly imagine. So I have to say that as skeptical as I like to be, and I never there is no 100% with anything. I you know there we could be so many things could be deceived. So many things can be pulled over eyes. And but I would say that God, I'm 99.9% sure that these animals are absolutely real, and I believe. No, you know what? That's a lie. I'm 100% sure after what I've experienced, even beyond what I can tell the public. From what I've seen, this is just. There's no way. This is 100% real, and I am 100% a believer.
 
 [01:38:15] Art Bell:  
-Todd. How much do you? Yeah. How much do you know, Todd, that you cannot share publicly?
+Todd, how much do you-
+
+[01:38:15] Todd Standing:  
+It's hard for me to come to terms with that.
+
+[01:38:17] Art Bell:  
+Yeah. How much do you know, Todd, that you cannot share publicly?
 
 [01:38:22] Todd Standing:  
 I would say a significant amount. If people, you know, what? If people really look at my research, look at my chronicles, start reading things, you can really deduce a lot more out of it. Because again, this isn't some mythical kind of legendary impossibility. If you really read my research and you really take into account the things that I talk about, you'll start to ask the right questions. And if you just think for a moment, you'll get the answers.

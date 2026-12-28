@@ -95,16 +95,16 @@ Well, there are a number of opinions about that among our members and experts an
 I'd be inclined to agree with you. Now, this gets a little gory, and people can have either their entire body frozen at no doubt a greater expense, or they can have their head frozen. And we'll talk about why somebody would want to do that. But is that basically correct?
 
 [00:16:30] Brian Shock:  
-Yes, that's correct. Our company offers either a whole body or what we call neuro suspension, head only
+Yes, that's correct. Our company offers either a whole body or what we call neuro suspension, head only suspension.
 
 [00:16:37] Art Bell:  
-Suspension.
+Neuro suspension.
 
 [00:16:38] Brian Shock:  
-Neuro
+Mm-hmm.
 
-[00:16:38] Art Bell:  
-Suspension. I want to refer back to a story that I saw on 60 Minutes. I'm pretty sure it was. It was a remarkable story, Brian. One in which there was a woman. I don't know if you saw it, with an embolism in her brain. And you know that's a bulged out vein. I'm not a doctor, but there was a big bulge in there, and of course it was in danger of bursting. And they could not operate on this woman because they were almost certain that if they opened up her cranium. Blood pressure and so forth and everything going on, it would burst and she would die instantly. So they concocted a scheme to lower her body temperature and actually drain her body of all of its blood, which they did. And of course, when they drained all the blood, the bulge decreased, and they were able to go in and surgically remove it and sew it back up again. And then they warmed her blood back up and put it in her body. But the bottom line is, and she came back alive. The bottom line is, for a period of about 45 minutes. The big question is: there was no heartbeat, there was no brain activity, nothing was going on. She was dead, and yet they were able to bring her back after lowering her body temperature and then raising it again as her blood was put back in. So where was that woman for 45 minutes?
+[00:16:41] Art Bell:  
+I want to refer back to a story that I saw on 60 Minutes. I'm pretty sure it was. It was a remarkable story, Brian. One in which there was a woman. I don't know if you saw it, with an embolism in her brain. And you know that's a bulged out vein. I'm not a doctor, but there was a big bulge in there, and of course it was in danger of bursting. And they could not operate on this woman because they were almost certain that if they opened up her cranium. Blood pressure and so forth and everything going on, it would burst and she would die instantly. So they concocted a scheme to lower her body temperature and actually drain her body of all of its blood, which they did. And of course, when they drained all the blood, the bulge decreased, and they were able to go in and surgically remove it and sew it back up again. And then they warmed her blood back up and put it in her body. But the bottom line is, and she came back alive. The bottom line is, for a period of about 45 minutes. The big question is: there was no heartbeat, there was no brain activity, nothing was going on. She was dead, and yet they were able to bring her back after lowering her body temperature and then raising it again as her blood was put back in. So where was that woman for 45 minutes?
 
 [00:18:25] Brian Shock:  
 Well, I'm actually glad you brought that up. Incidentally, that's called hypothermic arrest surgery, and I'm quite familiar with it, as you can imagine. And it's actually being pioneered at the Barrow Neurological Clinic in Phoenix, very near us. Anyway, though.

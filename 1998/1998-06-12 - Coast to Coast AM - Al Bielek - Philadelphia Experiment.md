@@ -1877,10 +1877,10 @@ Your dad?
 I believe so.
 
 [01:53:12] Art Bell:  
-Well, why do you believe that? Did he tell you that?
+Well, why do you believe that? Did he tell you that, or-
 
-[01:53:17] Caller 19 (Joe):  
-Well, he- that I had no idea what he was talking about, and then I started listening to your show, and someone on your show, I think it was some old colonel or something, he was about my dad's age, and he said something was quote unquote exactly what my dad said. He was in a hospital, after having been on the navy.
+[01:53:14] Caller 19 (Joe):  
+Well, he told me a lot of facts that I had no idea what he was talking about, and then I started listening to your show, and someone on your show, I think it was some old colonel or something, he was about my dad's age, and he said something was quote unquote exactly what my dad said. He was in a hospital, after having been on the navy.
 
 [01:53:41] Art Bell:  
 In the navy, could it have been Al Bielek?

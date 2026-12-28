@@ -412,16 +412,37 @@ Exactly.
 What did you? Can you tell us where did you go? What did you determine? What did you feel and see? And was it a material like world or an esoteric? Tell me.
 
 [00:38:52] Albert Taylor:  
-Okay. In the beginning, in the beginning, I would just rise up out of the body and I would float by the ceiling, or I would float down to the floor and go through my house, through the different rooms. Or and then I started getting braver and braver because at first I didn't know what was going on. But then I would go. I would think about a person that I knew, and I would go to their house. With your beginning, all right, the physical.
+Okay. In the beginning, in the beginning, I would just rise up out of the body and I would float by the ceiling, or I would float down to the floor and go through my house, through the different rooms. Or and then I started getting braver and braver because at first I didn't know what was going on. But then I would go. I would think about a person
+
+[00:39:11] Art Bell:  
+But with-
+
+[00:39:12] Albert Taylor:  
+That I knew, and I would go to their house.
+
+[00:39:14] Art Bell:  
+With your-
+
+[00:39:14] Albert Taylor:  
+In the beginning,
+
+[00:39:15] Art Bell:  
+All right.
+
+[00:39:15] Albert Taylor:  
+That was a physical world.
 
 [00:39:16] Art Bell:  
 All right, all right. But I've got to pin it down to something I understand. When you were out of your body,
+
+[00:39:20] Albert Taylor:  
+Mm-hmm.
 
 [00:39:20] Art Bell:  
 Do you see things still?
 
 [00:39:21] Albert Taylor:  
-Definitely.
+Oh, definitely.
 
 [00:39:22] Art Bell:  
 Do you perceive that you have a body?

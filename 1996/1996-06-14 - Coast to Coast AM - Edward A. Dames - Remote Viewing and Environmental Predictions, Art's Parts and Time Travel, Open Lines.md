@@ -1391,10 +1391,10 @@ Take care. I talked to Keith, and the links were in 30 minutes after the show be
 Good morning, Mr. Bell.
 
 [02:12:32] Art Bell:  
-Good
+Good morning to you.
 
 [02:12:33] Caller 2:  
-Morning to you. This in Nashville.
+This in Nashville.
 
 [02:12:34] Art Bell:  
 Yes, sir.
@@ -1475,16 +1475,16 @@ Would you get? Would you do that?
 And then I would do everything I could to avoid that situation.
 
 [02:14:26] Art Bell:  
-I was going to say on the appointed day. I'm sure you would try to be away from the major highways and so forth. I
+I was going to say on the appointed day. I'm sure you would try to be away from the major highways and so forth.
 
 [02:14:33] Caller 2:  
-Don't think I'd walk out of the house.
+I don't think I'd walk out of the house.
 
 [02:14:34] Art Bell:  
 Not to mention work.
 
 [02:14:36] Caller 2:  
-Yeah.
+Yeah. Absolutely.
 
 [02:14:36] Art Bell:  
 Well, see, you'd probably sit in there in your living room and figure I'm safe, and some total out of control truck would come careening down the road through your living room, take you out and plow through the other side.
@@ -1827,16 +1827,22 @@ Okay, I'll check it out. Anyway, what I'd like to say is one question for you. W
 I don't do prophecy. He does, and it's no, that's not even accurate. He doesn't do prophecy. I guess it sounds like prophecy. It's not though. Thank you. I don't know who's got control of Lake Mead. What do I know? Right now, the government. Later, who knows? East of the Rockies, you're on the air. Top of the morning.
 
 [02:30:18] Caller 7 (Mike):  
-Morning, Art. Hi, Mike and Blair.
+Morning, Art.
+
+[02:30:19] Art Bell:  
+Hi.
+
+[02:30:19] Caller 7 (Mike):  
+Mike in Blair.
 
 [02:30:20] Art Bell:  
-Blair, Nebraska.
+Blair, Nebraska?
 
 [02:30:21] Caller 7 (Mike):  
 That's right. That's right.
 
-[02:30:23] Art Bell:  
-Hi.
+[02:30:22] Art Bell:  
+Hi. Hi there.
 
 [02:30:23] Caller 7 (Mike):  
 Very sobering show tonight, Art.
@@ -2036,63 +2042,69 @@ Yeah, that's right. Yeah.
 Okay.
 
 [02:36:19] Art Bell:  
-Thank you, Peoria. Peoria, west of the Rockies. You're on the air. Hello,
+Thank you, Peoria. Peoria, west of the Rockies. You're on the air.
 
-[02:36:26] Caller 11 (Larry):  
-Larry. Hello. Nice to talk to you, my friend.
+[02:36:25] Caller 11:  
+Hello, Art.
+
+[02:36:26] Art Bell:  
+Hello.
+
+[02:36:26] Caller 11:  
+Nice to talk to you, my friend.
 
 [02:36:28] Art Bell:  
-I can I can sort of barely hear you. I hear you, but not real well. So get it get.
+I can sort of barely hear you. I hear you, but not real well. So get it- get-
 
-[02:36:32] Caller 11 (Larry):  
+[02:36:32] Caller 11:  
 It's nice to talk to you, my friend.
 
 [02:36:34] Art Bell:  
 And to you. Where are you?
 
-[02:36:35] Caller 11 (Larry):  
+[02:36:35] Caller 11:  
 I'm in Colorado, K H O W.
 
 [02:36:37] Art Bell:  
 K H O, KHOW in Denver. Yes.
 
-[02:36:40] Caller 11 (Larry):  
-Right. I owe you an apology. I the one that suggested you look at the movie The Ten Commandments with the Gabriel's horn, and I mistakenly said Jericho horn.
+[02:36:40] Caller 11:  
+Right. I owe you an apology. I was the one that suggested you look at the movie The Ten Commandments with the Gabriel's horn, and I mistakenly said Jericho horn.
 
 [02:36:53] Art Bell:  
 Oh, well, that is exactly where I got my horn, but
 
-[02:36:56] Caller 11 (Larry):  
+[02:36:56] Caller 11:  
 Oh, I know.
 
 [02:36:57] Art Bell:  
 That, but I, I re,
 
-[02:36:58] Caller 11 (Larry):  
+[02:36:58] Caller 11:  
 I
 
 [02:36:59] Art Bell:  
 Reprocessed, processed it considerably.
 
-[02:37:02] Caller 11 (Larry):  
+[02:37:02] Caller 11:  
 Well, I didn't mean the Jericho part.
 
 [02:37:04] Art Bell:  
 It's a good horn, isn't it? I mean, you've got to admit, Gabriel's horn is not easy to nail down.
 
-[02:37:12] Caller 11 (Larry):  
+[02:37:12] Caller 11:  
 No,
 
 [02:37:13] Art Bell:  
 It's not an easy one, but I got it. I really got it. I mean, this is-
 
-[02:37:16] Caller 11 (Larry):  
+[02:37:16] Caller 11:  
 Well, I just felt that one was right. Plus, that movie had just been on that week.
 
 [02:37:20] Art Bell:  
 Oh.
 
-[02:37:20] Caller 11 (Larry):  
+[02:37:20] Caller 11:  
 For Passover.
 
 [02:37:21] Art Bell:  

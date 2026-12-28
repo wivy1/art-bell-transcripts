@@ -2055,8 +2055,11 @@ You do.
 [01:58:03] Albert Taylor:  
 Definitely.
 
+[01:58:04] Art Bell:  
+You do.
+
 [01:58:04] Albert Taylor:  
-You do. It just depends on what your intentions are as to what manifests. You can have remote viewing from an altered state. You can have an out-of-body experience from an altered state. It depends on you.
+It just depends on what your intentions are as to what manifests. You can have remote viewing from an altered state. You can have an out-of-body experience from an altered state. It depends on you.
 
 [01:58:14] Art Bell:  
 What about drugs?

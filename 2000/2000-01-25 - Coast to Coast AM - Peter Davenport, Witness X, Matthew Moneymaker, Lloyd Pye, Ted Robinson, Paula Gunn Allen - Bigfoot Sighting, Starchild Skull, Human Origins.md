@@ -350,16 +350,13 @@ Oh yeah, I think it did take a pretty good sized round to bring something like t
 Uh huh. But nevertheless, did you sit with it?
 
 [00:19:14] Witness X:  
-Did I sit with
+Did I sit with what?
 
 [00:19:15] Art Bell:  
-What? Yeah, as you with your gun.
+Yeah, as you- with your gun.
 
 [00:19:17] Witness X:  
-Oh yeah, it was right there beside me.
-
-[00:19:19] Witness X:  
-I was just waiting for something to crash through the door or the window, you know.
+Oh yeah, it was right there beside me. I was just waiting for something to crash through the door or the window, you know.
 
 [00:19:25] Art Bell:  
 Yeah. Well, see, you did. I hate to say it, but exactly what I would have done. I would have panicked. I would not have confronted the animal. I might have thought about a camera, but I'm not so sure that I'd have had the guts to, you know, to do it. So you really did exactly what I would have done. I want to thank you for coming out in the middle of the night in the cold to tell this story. When I know you really didn't want to tell it at all in the first place anyway, did you?
@@ -821,16 +818,16 @@ Even two skulls. She brought through customs.
 Right. Well, apparently customs was not as thorough then as they are today, and apparently she just put them in with the laundry and got them through somehow. They certainly didn't have scanners like they have now. It would have had to been done by hand. The family comes through. The little girl's got her bag. Yeah. You know, you can assume they just waved everybody through. I don't know what to tell you, Art. This is the story we have.
 
 [00:58:29] Art Bell:  
-I'm with you.
+I'm with you. All right.
 
 [00:58:30] Lloyd Pye:  
-All right. Have to go with. All right.
+We have to go with it.
 
-[00:58:31] Lloyd Pye:  
-So so
+[00:58:31] Art Bell:  
+All right. So-
 
 [00:58:32] Lloyd Pye:  
-She sneaks them back in. She keeps them her whole life. And as she's nearing death, she asks an American friend of hers, a man, if he will take the skulls for her and just keep them for whatever reason. And he says yes, he would. Well, his wife apparently did not like having two a cardboard box with two skulls in the garage.
+So she sneaks them back in. She keeps them her whole life. And as she's nearing death, she asks an American friend of hers, a man, if he will take the skulls for her and just keep them for whatever reason. And he says yes, he would. Well, his wife apparently did not like having two a cardboard box with two skulls in the garage.
 
 [00:58:52] Art Bell:  
 I'm with you.
@@ -908,7 +905,13 @@ Where can I see a photograph of this?
 You can go to www.starchildproject.
 
 [01:02:06] Art Bell:  
-Hold it. That's a lot. Do we have a link? Yes, on our
+Hold it, hold it. That's a lot. Do we have a link
+
+[01:02:11] Lloyd Pye:  
+Yes.
+
+[01:02:11] Art Bell:  
+On our page right now?
 
 [01:02:12] Lloyd Pye:  
 Starchildproject.

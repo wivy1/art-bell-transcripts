@@ -527,10 +527,7 @@ Yeah, right.
 To make us all feel safe.
 
 [00:36:39] Caller 8:  
-They treat us all like mushrooms.
-
-[00:36:41] Caller 8:  
-You know, they grow mushrooms in the dark, and you know what they feed them.
+They treat us all like mushrooms. You know, they grow mushrooms in the dark, and you know what they feed them.
 
 [00:36:44] Art Bell:  
 Yeah, yeah.
@@ -1234,19 +1231,19 @@ Well, I think we should certainly be thought about.
 [01:56:01] Art Bell:  
 East of the Rockies, you're on the air with Professor Dixon in Hawaii. Hello.
 
-[01:56:06] Caller 14 (Eric):  
-Hi, Eric.
+[01:56:06] Caller 14:  
+Hi, Art.
 
 [01:56:06] Art Bell:  
 Hi, where are you?
 
-[01:56:08] Caller 14 (Eric):  
+[01:56:08] Caller 14:  
 Michigan.
 
 [01:56:09] Art Bell:  
 Michigan, all right.
 
-[01:56:09] Caller 14 (Eric):  
+[01:56:09] Caller 14:  
 Yep. I was wondering if you have heard of any experiments going on with particle beams in Area 51, or any
 
 [01:56:18] Art Bell:  
@@ -1994,7 +1991,13 @@ All right. So, hello from Cairo, Egypt, huh?
 Yes.
 
 [02:35:49] Art Bell:  
-All right. You have a good vacation.
+All right.
+
+[02:35:49] Caller 24 (Danae):  
+Thanks a lot, Art.
+
+[02:35:50] Art Bell:  
+You have a good vacation.
 
 [02:35:52] Caller 24 (Danae):  
 I will.

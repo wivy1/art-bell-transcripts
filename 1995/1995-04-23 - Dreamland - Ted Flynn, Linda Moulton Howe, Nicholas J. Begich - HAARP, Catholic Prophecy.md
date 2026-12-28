@@ -676,19 +676,22 @@ And the rapture is actually a word that is really not used in Catholic circles a
 Okay, well let's forget the word then. We'll update it and use a Perotism, the great sucking sound in which
 
 [01:04:18] Ted Flynn:  
-Sucking sound going north rather than south. Yeah,
+Sucking sound going north rather than south.
 
 [01:04:21] Art Bell:  
 You got it.
 
 [01:04:21] Ted Flynn:  
-Yeah, hopefully, but
+Yeah.
 
-[01:04:24] Art Bell:  
-Do you?
+[01:04:22] Art Bell:  
+Yeah.
 
-[01:04:26] Art Bell:  
-But from a Catholic perspective...
+[01:04:22] Ted Flynn:  
+Hopefully, but-
+
+[01:04:25] Art Bell:  
+Do you- but from a Catholic perspective...
 
 [01:04:27] Ted Flynn:  
 From a Catholic perspective, there you know, there is a second coming, which is spoken about in the creed and is spoken about in scripture. It's absolutely there. Whether or not there is a rapture to where two go, or you know, one go with you know one being left, I don't know. But it is not something that is generally bandied about in any of the messages in scripture. But or I'm sorry, it is in scripture where somebody goes, you know, to heaven as such.

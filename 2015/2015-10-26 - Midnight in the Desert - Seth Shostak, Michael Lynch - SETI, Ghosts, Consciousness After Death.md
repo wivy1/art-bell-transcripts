@@ -541,7 +541,7 @@ Now she says that is clear, but she's not talking to us, even though we're talki
 Was this EVP recorded?
 
 [00:49:55] Michael Lynch:  
-Yes, yes, it was. It's on the Dave Glover 97.1 website. He has reactivated all of our past investigations, and we have all the EVPs there. You may have to-
+Yes, yes, it was. It's on the Dave Glover 97.1 website. He has reactivated all of our past investigations, and we have all the EVPs there. You may have to, you know, scroll around a little bit.
 
 [00:50:09] Art Bell:  
 Oh man, you really, really should have told me about this before airtime. I would have put-

@@ -2527,10 +2527,31 @@ A little cash, a little support, maybe, huh?
 A little support, you know. You know, some of us like to eat, and we like to pay the rent. Our magazine, by the way, which is 29.95, does not support itself. Okay, we could use...
 
 [03:47:44] Caller 30 (Stephen):  
-That's off the subject, but a couple nights ago, you guys. This is way off the subject, but you had a show where you talked about a conspiracy that we never landed people on the...
+That's off the subject, but a couple nights ago, you guys. This is way off the subject, but you had a show where you talked about a conspiracy that we never landed people on the moon.
 
-[03:48:00] George Noory:  
-Those programs? I doubt that very much. I think we went. I think I don't think I know. Oh, I know we went. You know, I've talked to, like Edgar Mitchell. I believe him. He's an astronaut. He was there. Let's go to some more callers, if we can. First-time caller out there, also out there in Kansas City. Kevin, you're on Coast to Coast. Good morning, Kevin.
+[03:48:00] Eugene Mallove:  
+Oh.
+
+[03:48:01] George Noory:  
+We've had those-
+
+[03:48:01] Caller 30 (Stephen):  
+And, uh-
+
+[03:48:02] George Noory:  
+We've had those programs.
+
+[03:48:03] Eugene Mallove:  
+I doubt that very much.
+
+[03:48:05] George Noory:  
+I think we went. I think we-
+
+[03:48:07] Eugene Mallove:  
+I don't think, I know.
+
+[03:48:07] George Noory:  
+Steve, thanks for your- Oh, I know we went. You know, I've talked to, like Edgar Mitchell. I believe him. He's an astronaut. He was there. Let's go to some more callers, if we can. First-time caller out there, also out there in Kansas City. Kevin, you're on Coast to Coast. Good morning, Kevin.
 
 [03:48:22] Caller 31 (Kevin):  
 Good morning.

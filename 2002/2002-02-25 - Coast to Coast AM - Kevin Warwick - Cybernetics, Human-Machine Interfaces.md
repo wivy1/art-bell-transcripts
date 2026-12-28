@@ -730,7 +730,13 @@ Right. Well, very much so. I think is what we are doing in a lot of sectors. Yes
 Much better. Yes. Well, then, isn't there some danger that if a machine were to acquire more intelligence than ours, and we bestow upon it the ability to make decisions, it will start to make decisions that it considers perhaps even for our own best benefit, but not a decision that we would necessarily make. In other words, they could become dangerous to humanity.
 
 [00:59:11] Kevin Warwick:  
-I think almost surely, if they're looking for, it wouldn't take long for the decisions to be for the best of the machine in its own right. Therefore, that could be most likely. It would be against humans before too long. I mean, that was my book, In the Mind of the Machine, which was out in '98. I think only in the UK. So I think people in the US have not had the pleasure of spending evenings reading it. But that's really what that was about: looking realistically at how that is quite likely to come about, going the way we're going. Yeah.
+I think almost surely, if they're looking for, it wouldn't take long for the decisions to be for the best of the machine in its own right. Therefore,
+
+[00:59:22] Art Bell:  
+Oh, really?
+
+[00:59:22] Kevin Warwick:  
+That could be most likely. It would be against humans before too long. I mean, that was my book, In the Mind of the Machine, which was out in '98. I think only in the UK. So I think people in the US have not had the pleasure of spending evenings reading it. But that's really what that was about: looking realistically at how that is quite likely to come about, going the way we're going. Yeah.
 
 [00:59:46] Art Bell:  
 So the decisions then would begin to shift toward the machine's self-interest or preservation.

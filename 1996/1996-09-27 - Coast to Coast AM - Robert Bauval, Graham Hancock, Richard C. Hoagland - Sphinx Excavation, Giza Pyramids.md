@@ -242,10 +242,10 @@ Well, but the circumstances are there are no fetters.
 But I will be able to clarify why Zahi Hawass is making public statements that this entire project does not exist anymore, whereas Joseph Schor, according to you, is making statements to you which you have been given carte blanche to broadcast that it is going ahead. This is a very bizarre contradiction, one of many contradictions surrounding these monuments, which make it impossible for the public to know exactly what's going on.
 
 [00:31:22] Richard C. Hoagland:  
-Well, but the way they're going to know is if one of us or two of us or all of us are there to report.
+Well, but the way they're going to know is if one of us or two of us or all of us are there to report what in fact is going on.
 
 [00:31:27] Graham Hancock:  
-I think that it should not be a matter for us. Actually, it should be a matter for the world's media to be present. I don't think Richard C. Hoagland is actually enough here. I think that we need the entire media of the world present every instant of this opening, and nothing less will do.
+Well, I think that it should not be a matter for us. Actually, it should be a matter for the world's media to be present. I don't think Richard Hoagland is actually enough here. I think that we need the entire media of the world present every instant of this opening, and nothing less will do.
 
 [00:31:42] Richard C. Hoagland:  
 Well, I think that there are.

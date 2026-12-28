@@ -260,10 +260,7 @@ Okay.
 Bless your heart. I'll look forward to next week's report.
 
 [00:23:46] Linda Moulton Howe:  
-Okay. And
+Okay.
 
 [00:23:47] Art Bell:  
-Stay away from the chief of commerce.
-
-[00:23:49] Art Bell:  
-Thank you, and good night, Linda. Coming up next.
+And stay away from the Chupacabras. Thank you, and good night, Linda. Coming up next.

@@ -2095,10 +2095,10 @@ No, no, no, no. I've got it.
 Well, I'm dying to know the first two hours of the show.
 
 [01:38:31] Art Bell:  
-All right, thank you very much. We'll see if we can get hold of him. West of the Rockies, you're on the air with Art Ma Bell. Hi. Hello there. Going once, twice, three times gone. First-time caller line. You're on the air.
+All right, thank you very much. We'll see if we can get hold of him. West of the Rockies, you're on the air with Art Ma Bell. Hi. Hello there. Going once, twice, three times gone. First-time caller line. You're on the air. Hi.
 
 [01:38:43] Caller 31 (Gary):  
-Hi. Hi, Art.
+Hi, Art.
 
 [01:38:45] Art Bell:  
 Hello.
@@ -2400,10 +2400,10 @@ Well, and I might be the result of that, huh?
 You know, you're my favorite alien.
 
 [01:44:42] Art Bell:  
-Yes. I understand where that question is going. I-
+Yes. I understand where that question is going.
 
-[01:44:47] Art Bell:  
-What was the other thing you-
+[01:44:47] Jane Bell:  
+I- and what was the other thing you-
 
 [01:44:50] Art Bell:  
 Let's see. What did she ask?
@@ -2535,10 +2535,10 @@ Yeah, they go to court. That's right. So it wasn't a big deal then.
 I didn't think so.
 
 [01:47:41] Art Bell:  
-Or at least it was just handled between men and women. All right, first-time caller line. You're on the air with Art and Ma Bell.
+Or at least it was just handled between men and women. All right, first-time caller line. You're on the air with Art and Ma Bell. Hi.
 
 [01:47:49] Caller 38 (Skip):  
-Hi. Hi. How you doing? This is Skip calling from Madison, Wisconsin.
+Hi. How you doing? This is Skip calling from Madison, Wisconsin.
 
 [01:47:52] Art Bell:  
 Hi, Skip. Yes, welcome.
@@ -2709,7 +2709,13 @@ What do you imagine it to be, since you don't know?
 Well, I really had no clue.
 
 [01:55:53] Art Bell:  
-No clue? No clue. If you'll listen toward the end of the week, you'll hear a good explanation. Ed Dames. We'll repeat. All right.
+No clue?
+
+[01:55:54] Caller 40:  
+No clue.
+
+[01:55:54] Art Bell:  
+If you'll listen toward the end of the week, you'll hear a good explanation. Ed Dames will repeat. All right?
 
 [01:55:58] Caller 40:  
 Okay.
@@ -4875,7 +4881,19 @@ No, Nevada has a very generally low unemployment rate, and I believe that Nevada
 Okay. Well, I just wanted to try to get a picture of where you were, really.
 
 [03:08:13] Art Bell:  
-Well, if you can close your eyes and see real desert, high mountains, and lots of cactus. That's us. Okay. All right. Take care. Oh, we're out here in the middle of the serious desert, or as it was put on Strange Universe, my neighbors are lizards and I forget what else. Coyotes. Wildcard line, you're on the air.
+Well, if you can close your eyes and see real desert, high mountains, and lots of cactus. That's us.
+
+[03:08:20] Caller 74 (John):  
+Okay.
+
+[03:08:21] Art Bell:  
+All right.
+
+[03:08:21] Caller 74 (John):  
+Thanks a lot, Art.
+
+[03:08:22] Art Bell:  
+Take care. Oh, we're out here in the middle of the serious desert, or as it was put on Strange Universe, my neighbors are lizards and I forget what else. Coyotes. Wildcard line, you're on the air.
 
 [03:08:40] Caller 75 (Don):  
 Hi. Hi, Art. This is Don in Campbell, California, and I would just like to say to a lady that called about an hour ago or so about the Constitution giving us a certain right. In her case, it was the right to keep and bear arms.

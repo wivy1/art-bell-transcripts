@@ -514,13 +514,19 @@ Yes, Art and Whitley. It's been an absolutely incredible program. I'm calling fr
 No.
 
 [00:28:08] Caller 3 (Ben):  
-Another thing I wanted to say was just that I think we're all tending to focus too much on trying to get approval from these very same sources, with this belief that somehow this will give us, the people that perceive this thing in a different sort of way, more credence. We don't need their approval. We need to go ahead, and they're the caboose in this whole thing. We can march ahead, and it really doesn't matter whether they approve or agree or not. You know, I'm tired of holding back to wait for these cabooses to catch up to us. Yeah, but we need to make the train longer. I think left behind in the dust. So be it. So what? Third thing I just want to mention really quickly is back maybe half an hour ago, as I was listening to you folks, my mind all of a sudden flashed on something that I've heard in the past. An author, Zecharia Sitchin, has written a number of books. I've never read any of them, much to my regret. But I've heard him interviewed a number of times, and he seems to talk about some kind of a planet-like object that returns to the to this region of space. The you know this region around Earth about once every 3,000 years. All right,
+Another thing I wanted to say was just that I think we're all tending to focus too much on trying to get approval from these very same sources, with this belief that somehow this will give us, the people that perceive this thing in a different sort of way, more credence. We don't need their approval. We need to go ahead, and they're the caboose in this whole thing. We can march ahead, and it really doesn't matter whether they approve or agree or not. You know, I'm tired of holding back to wait for these cabooses to catch up to us.
 
-[00:29:35] Art Bell:  
-Sir. We'll hold it there. Go ahead,
+[00:28:50] Whitley Strieber:  
+Yeah, let's- We need to make the train longer, I think, at this point.
+
+[00:28:51] Caller 3 (Ben):  
+Let them go at their own speed. If they get left behind in the dust, so be it. So what? Third thing I just want to mention really quickly is back maybe half an hour ago, as I was listening to you folks, my mind all of a sudden flashed on something that I've heard in the past. An author, Zecharia Sitchin, has written a number of books. I've never read any of them, much to my regret. But I've heard him interviewed a number of times, and he seems to talk about some kind of a planet-like object that returns to the to this region of space. The you know this region around Earth about once every 3,000 years.
+
+[00:29:34] Art Bell:  
+All right, sir. We'll hold it there. Go ahead, Whitley.
 
 [00:29:36] Whitley Strieber:  
-Whitley. Everybody who has not read Zecharia Sitchin's book, The Twelfth Planet, ought to go out and pick up a copy, or go to the library and get a copy and read it. I've been reading it all week, and I have to tell you, if he's right about this, he is absolutely one of the geniuses of the age. But in any case, it's an absolutely fascinating read that enables you to open your mind to the possibility that this object may be something returning, rather than something coming for the first time. A fascinating possibility.
+Yeah. Everybody who has not read Zecharia Sitchin's book, The Twelfth Planet, ought to go out and pick up a copy, or go to the library and get a copy and read it. I've been reading it all week, and I have to tell you, if he's right about this, he is absolutely one of the geniuses of the age. But in any case, it's an absolutely fascinating read that enables you to open your mind to the possibility that this object may be something returning, rather than something coming for the first time. A fascinating possibility.
 
 [00:30:10] Art Bell:  
 All right, east of the Rockies, you're on the air with Whitley Strieber and Art Bell. Hi.

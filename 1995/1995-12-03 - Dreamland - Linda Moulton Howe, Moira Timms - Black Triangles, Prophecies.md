@@ -962,13 +962,19 @@ But I know Edgar Cayce also did say that, and I can tell you what that is based 
 Oh no! I was just wondering if you would ask Gordon-Michael or Edgar Cayce, were he alive, why they would give out this information.
 
 [01:24:57] Moira Timms:  
-Well, because the point on the planet that is exactly opposite turns out to be the Fiji Basin in the Southwest Pacific.
+Well, because the point on the planet that is exactly opposite turns out to be the Fiji Basin in the Southwest Pacific. You see?
 
-[01:25:06] Moira Timms:  
-You see, oh yeah, I do.
+[01:25:06] Art Bell:  
+Mm-hmm. Oh yeah, I do.
 
-[01:25:09] Moira Timms:  
-Remembering from the conversation with Richard C. Hoagland, yes, he was talking about. I mean, I'm paraphrasing a late person's language here. That's fine. The way I understood it was like at 19.5 degrees above or below the equator is where interdimensional stuff comes into the system of a revolving sphere, or goes out. So what? The place that is opposite Etna, being the Fiji Basin, is 19.5 degrees. That is the largest subduction zone in the Pacific. One plate folds under another. So 19.5 above the equator is the Hawaiian Islands, where the biggest outpouring of volcanic
+[01:25:08] Moira Timms:  
+And remembering from the conversation with Richard Hoagland,
+
+[01:25:13] Art Bell:  
+Yeah.
+
+[01:25:13] Moira Timms:  
+he was talking about. I mean, I'm paraphrasing a late person's language here. That's fine. The way I understood it was like at 19.5 degrees above or below the equator is where interdimensional stuff comes into the system of a revolving sphere, or goes out. So what? The place that is opposite Etna, being the Fiji Basin, is 19.5 degrees. That is the largest subduction zone in the Pacific. One plate folds under another. So 19.5 above the equator is the Hawaiian Islands, where the biggest outpouring of volcanic
 
 [01:25:53] Art Bell:  
 Again correct

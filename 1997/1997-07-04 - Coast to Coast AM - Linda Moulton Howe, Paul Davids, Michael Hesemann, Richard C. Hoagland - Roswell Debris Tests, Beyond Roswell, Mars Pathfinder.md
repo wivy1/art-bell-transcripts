@@ -581,7 +581,7 @@ You know the ones which look like a man signing a theater. Okay. And both he saw
 Well, I'm looking forward to interviewing Colonel Corso. I, if you interviewed him, I want to ask you a question. Toward the end of an interview on Dateline, NBC, Colonel Corso said something about a time machine or time travel. Did you ask him about that?
 
 [01:13:31] Michael Hesemann:  
-I did. Professor Hermann Oberth, the teacher of Wernher von Braun, the man who brought the Americans to the moon. Professor Hermann Oberth told him that he believes it is not really a spaceship, meaning something which went through the three-dimensional time-space continuum, but these objects are rather a type of time machine which travels beyond the fourth dimension and would travel through some kind of let me say hyperspace outside of.
+I did. Professor Hermann Oberth, the teacher of Wernher von Braun, the man who brought the Americans to the moon. Professor Hermann Oberth told him that he believes it is not really a spaceship, meaning something which went through the three-dimensional time-space continuum, but these objects are rather a type of time machine which travels beyond the fourth dimension and would travel through some kind of let me say hyperspace outside of the time-space continuum.
 
 [01:14:07] Art Bell:  
 Oh no, I understand. So that's what he meant.
@@ -1619,7 +1619,13 @@ All right, Wildcard Line, you're on the air with Richard C. Hoagland. Hi.
 Yes, hi. I agree with you, Richard C. Hoagland, 100% for this reason: I don't think you're really paying as much attention as you should to the deaths. Now it seemed that that happened in England, that they had a real weird stretch of murders of high what physicists in their science project. Back in the 1980s. Right. And these deaths, if you stop and think about it, why would they happen unless they were going to cover up something? And I think that just as this major was it Major Danes can stand right there in front of you and lie, and the majority of people believe him. Let's face it.
 
 [02:31:20] Art Bell:  
-Well, ma'am. Wait a minute, ma'am. Ma'am. What did Major Dames lie about?
+Well, ma'am.
+
+[02:31:20] Caller 3:  
+I think that the same thing can be done.
+
+[02:31:21] Art Bell:  
+Wait a minute. Ma'am, ma'am, ma'am, ma'am. What did Major Dames lie about?
 
 [02:31:27] Caller 3:  
 The now is it? I mean, I might have the wrong name. The man.
@@ -1775,13 +1781,37 @@ Yeah.
 So let's find out from David what they're really thinking.
 
 [02:40:04] Art Bell:  
-But I mean, there is, of course, a political, gigantic political aspect to all this. I saw, I think it was Goldin or his boss on CNN said, "I gotta go. The vice president's waiting for me." That was Goldin. Yeah, that was that Goldin. And so the vice president, it seems to me, was already there, and wasn't he
+But I mean, there is, of course, a political, gigantic political aspect to all this. I saw, I think it was Goldin or his boss on CNN said, "I gotta go. The vice president's waiting for me."
+
+[02:40:19] Richard C. Hoagland:  
+That was Goldin.
+
+[02:40:20] Art Bell:  
+Yeah, that- was that Goldin?
+
+[02:40:21] Richard C. Hoagland:  
+Yeah.
+
+[02:40:21] Art Bell:  
+And so the vice president, it seems to me, was already there, and wasn't he, physically?
 
 [02:40:29] Richard C. Hoagland:  
 No, he was on the phone. Remember, they were going to the auditorium to von Karman to wait for the phone call.
 
 [02:40:34] Art Bell:  
-No, I know, but I mean, he the vice president had to have been in the area because no, no, no, no, he was. Goldin was going to go talk to him on the phone. Okay, Washington. All right, I see. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
+No, I know, but I mean, he- the vice president had to have been in the area because-
+
+[02:40:37] Richard C. Hoagland:  
+No, no, no, no, no. He was going to be on the phone.
+
+[02:40:39] Art Bell:  
+Goldin was going to go talk to him on the phone. Okay.
+
+[02:40:40] Richard C. Hoagland:  
+From Washington.
+
+[02:40:41] Art Bell:  
+All right, I see. All right, west of the Rockies, you're on the air with Richard C. Hoagland. Hi.
 
 [02:40:46] Caller 4:  
 Hi, I got a question for Richard.

@@ -1876,8 +1876,11 @@ Yeah.
 [02:01:00] Caller 29 (Anti-Extremist):  
 Okay, and also once you have
 
+[02:01:02] Art Bell:  
+But in-
+
 [02:01:02] Caller 29 (Anti-Extremist):  
-Technology,
+Technology. Go ahead.
 
 [02:01:03] Art Bell:  
 No matter how stealthy they tried to make the B-2, sir, it is seen on radar. So that's what I meant when I said it didn't fully work, and there have been a lot of tests with the B-2, and it has not been able. But then, on the other hand, I haven't seen one. How about the rest of you? Have any of you seen any B-2s? So maybe maybe it does work. Maybe they don't have the same kind of stealth system. System, maybe they've got the Klingons' cloaking system. Okay, here are two contrasting faxes on the Michael New thing. "Dear Art Bell, you pompous realist! How dare you bring into the Michael New discussion military law and the duty of an enlisted man? Don't you realize that in the modern world, the feelings and desires of the individual supersede the unfair rules that society imposes upon us? Why, the next thing you know, you'll be advocating self-sacrifice for a higher ideal. Shame on you!" That's from Martin in Alameda. And then this Art, you keep saying we just don't get it about Michael New. Guess we must be stupid out here. I think we do. He did not follow an order, and yes, he should be court-martialed. But he knew, no pun intended, I'm sure, that under those circumstances, he challenged U.N. authority versus our constitutional authority. I think your initial statement is: should we be discussing? Is he a hero, Joe at KCMO? No, Joe. I don't think so. Not my estimation. I, to me, somebody who disobeys a lawful order is not a hero. Now I realize, to some who would call themselves and do patriots, it is a very patriotic, proper thing to do. But if you want to argue Constitution, then you've got to understand that under the Constitution, we can make treaties and they are the supreme law of the land. And if you want to change some, you change the treaty. You don't say no, sir. I'm not going to do that. We'll be right back.
@@ -2423,16 +2426,22 @@ Hi, Art. You know the Michael New thing. The New American December issue has got
 Yes, I know.
 
 [02:32:45] Caller 36:  
-And the North Atlantic Treaty, NATO treaty, specifies that the alliance exists to serve the purposes and principles of the United Nations, and recognizes the primary responsibility of the Security Council for the maintenance of international peace.
+And the North Atlantic Treaty, NATO treaty, specifies that the alliance exists to serve the purposes and principles of the United Nations, and recognizes the primary responsibility of the Security Council for the maintenance of international peace and security.
 
 [02:33:03] Art Bell:  
-Ma'am, the whole point here is that if you wish to change this, you don't do it as a GI refusing a lawful order.
+Ma'am, the whole point here is that if you wish to change this,
+
+[02:33:06] Caller 36:  
+Right.
+
+[02:33:06] Art Bell:  
+You don't do it as a GI refusing a lawful order.
 
 [02:33:09] Caller 36:  
-No, he has no right. I always thought he had a right, but he. The thing is, I think our military people aware of this particular United Nations. Well,
+No, he has no right. I always thought he had a right, but he- The thing is, I think, are our military people aware of this particular United Nations participation-
 
 [02:33:18] Art Bell:  
-There's a lot. Okay, there's a lot of people that are not aware. Thank you of a lot of things, and they are. It is a very populist thing right now to say, "Yeah, good for Michael Newb and yeah, refuse that order." Well, to me, he is not a hero. He is simply somebody who's going to be court-martialed and probably go to the brig. To some people, I guess he's a hero, not to me. And I still say that those who think he is a hero don't get it, and they don't get it because they've never, never have been in the military and don't understand the military. Wildcard line, you're on the air. Hi.
+Well, there's a lot. Okay, there's a lot of people that are not aware. Thank you of a lot of things, and they are. It is a very populist thing right now to say, "Yeah, good for Michael Newb and yeah, refuse that order." Well, to me, he is not a hero. He is simply somebody who's going to be court-martialed and probably go to the brig. To some people, I guess he's a hero, not to me. And I still say that those who think he is a hero don't get it, and they don't get it because they've never, never have been in the military and don't understand the military. Wildcard line, you're on the air. Hi.
 
 [02:33:58] Caller 37:  
 Hi, Art. How's it going?

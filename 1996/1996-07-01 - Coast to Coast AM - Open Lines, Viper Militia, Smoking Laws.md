@@ -1462,11 +1462,20 @@ Are you?
 [01:45:03] Caller 22 (Dave):  
 Yeah.
 
+[01:45:04] Art Bell:  
+Well, I'm sure-
+
 [01:45:04] Caller 22 (Dave):  
 Well, I live out on the airbase.
 
 [01:45:06] Art Bell:  
-I'm sure you're glad of that. Yeah. All right. Thank you very much for the call. They were interviewing people, you know, in the Phoenix neighborhood, and they were not surprised. One guy said, "I've seen people coming and going with guns and all the rest of it." And I told my wife I wouldn't be surprised, but it was some kind of militia. Well, it was. East of the Rockies, you're on the air. Good morning. Where are you, please?
+I'm sure you're glad of that.
+
+[01:45:08] Caller 22 (Dave):  
+Yeah.
+
+[01:45:09] Art Bell:  
+All right. Thank you very much for the call. They were interviewing people, you know, in the Phoenix neighborhood, and they were not surprised. One guy said, "I've seen people coming and going with guns and all the rest of it." And I told my wife I wouldn't be surprised, but it was some kind of militia. Well, it was. East of the Rockies, you're on the air. Good morning. Where are you, please?
 
 [01:45:31] Caller 23:  
 Good morning, Providence, Rhode Island.

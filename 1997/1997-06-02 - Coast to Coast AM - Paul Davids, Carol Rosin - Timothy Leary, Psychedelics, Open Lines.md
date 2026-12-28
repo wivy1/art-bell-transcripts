@@ -1339,10 +1339,10 @@ Good morning, Art.
 Good morning. Your first name is?
 
 [02:09:14] Caller 8 (Nick):  
-Nick. Nick.
+Nick.
 
 [02:09:15] Art Bell:  
-Nick. Are you on a portable phone?
+Nick. Nick, are you on a portable phone?
 
 [02:09:17] Caller 8 (Nick):  
 Yeah, I am.
@@ -1410,8 +1410,14 @@ This is Carol, KPAY. Are you talking to our lovely show? I'm against the death p
 [02:10:16] Art Bell:  
 You're against it. All right, great. Well, here's what is your first name again?
 
-[02:10:22] Caller 10 (Carol):  
-Carol. Carol. Carol. Yeah, my book, and happy birthday.
+[02:10:20] Caller 10 (Carol):  
+Carol.
+
+[02:10:22] Art Bell:  
+Carol?
+
+[02:10:23] Caller 10 (Carol):  
+Carol. Yeah, my book, and happy birthday.
 
 [02:10:26] Art Bell:  
 Well, it's not my birthday yet.
@@ -2469,7 +2475,7 @@ Well, I'm one of those people with a computer that isn't all that powerful, so I
 Partner? What partner?
 
 [03:03:58] Caller 25 (Jim):  
-The lady that sort of hangs around into your place every once in a while. Her wife.
+The lady that sort of hangs around into your place every once in a while. Your wife!
 
 [03:04:03] Art Bell:  
 Yeah, yeah, yeah, yeah.
@@ -2481,13 +2487,25 @@ At any rate, I'm calling. My name is Jim. I'm calling from Vancouver.
 Yes, Jim.
 
 [03:04:10] Caller 25 (Jim):  
-You know, first of all, I just wanted to commend you on all of your shows. Well, they're different. I just started listening to you a couple of weeks ago.
+You know, first of all, I just wanted to commend you on all of your shows.
+
+[03:04:16] Art Bell:  
+Well, they're different.
+
+[03:04:17] Caller 25 (Jim):  
+I just started listening to you a couple of weeks ago.
 
 [03:04:19] Art Bell:  
 Really?
 
 [03:04:20] Caller 25 (Jim):  
-Yeah. And I haven't really turned it off since.
+Yeah. And-
+
+[03:04:21] Art Bell:  
+A newbie.
+
+[03:04:21] Caller 25 (Jim):  
+I haven't really turned it off since.
 
 [03:04:25] Art Bell:  
 Well, what I try to do, Jim, is to consistently make the program different and unexpected, not only for the sake of the audience, but for my own sanity.

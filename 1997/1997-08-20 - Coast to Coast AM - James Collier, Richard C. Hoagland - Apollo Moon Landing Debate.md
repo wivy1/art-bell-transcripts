@@ -2968,8 +2968,8 @@ That does not prove we didn't go to the moon.
 [03:16:08] James Collier:  
 It didn't take the rover there, which made Apollo 15, 16, and 17 a fraud.
 
-[03:16:13] Richard C. Hoagland:  
-Equivalent to not going to the moon.
+[03:16:12] Richard C. Hoagland:  
+Is that equivalent to not going to the moon?
 
 [03:16:14] James Collier:  
 Well, I don't care. That may be true. Now,

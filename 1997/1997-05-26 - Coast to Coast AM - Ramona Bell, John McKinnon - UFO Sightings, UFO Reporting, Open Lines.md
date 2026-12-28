@@ -374,10 +374,19 @@ Yeah, well, it did look silver.
 Yeah, it was kind of more of a flat look. I was having more trouble with the sun maybe than you were.
 
 [00:30:24] Ramona Bell:  
-Well, we moved to the shade when we first noticed it so we could see it.
+Well, we moved to the shade when we first noticed it so we could see it better.
 
-[00:30:30] Art Bell:  
-Yeah, we moved into the shade of the house, right? Yeah, but you saw the object, the cylindrical object.
+[00:30:28] Caller 4:  
+Really?
+
+[00:30:29] Art Bell:  
+Yeah, we moved into the shade of the house, right?
+
+[00:30:30] Caller 4:  
+Okay. Yeah, we- yeah.
+
+[00:30:31] Art Bell:  
+But you saw the object, the cylindrical object?
 
 [00:30:34] Caller 4:  
 Yeah, and to me, it looked it was it didn't have round corners, but it was long and rectangular, cylindrical, and yeah, it was really tailing pretty far behind the whatever the jet was, and as it went toward you, toward the northwest, over Potosi and over Mount Charleston, it seemed to speed up a little bit.

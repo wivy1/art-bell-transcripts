@@ -2279,7 +2279,7 @@ Yeah, he says, "You blind guides, you would strain at a gnat, and swallow a came
 The only camel I knew about was something about pulling a camel through a eye of a needle, or I don't know something. East of the Rockies, you're on the air. Hello.
 
 [03:27:25] Caller 19 (Joe):  
-Hey, Art. How you doing?
+Hey, Art. How you doing tonight?
 
 [03:27:26] Art Bell:  
 I'm doing all right.
@@ -2288,16 +2288,22 @@ I'm doing all right.
 Haven't spoke you for a long time, Joe, from WRKO, Boston.
 
 [03:27:30] Art Bell:  
-Boston,
+Boston. Yes.
 
 [03:27:31] Caller 19 (Joe):  
-Yes. Only have you on the four hours. We're disappointed. We can't get you on the full five hours.
+Only have you on the four hours. We're disappointed. We can't get you on the full five hours.
 
 [03:27:36] Art Bell:  
 Well, life's a rock. Then you know.
 
 [03:27:38] Caller 19 (Joe):  
-Few things I wanted to bring up. One, before you left the air, you mentioned the death of one of the astronauts, Conrad and Bruce McCandless, and you said you would tell us, and I've been waiting. And you said I would tell you what? What happened to McCandless and more about Conrad's death?
+Few things I wanted to bring up. One, before you left the air, you mentioned the death of one of the astronauts, Conrad and Bruce McCandless, and you said you would tell us, and I've been waiting. And you-
+
+[03:27:50] Art Bell:  
+Said I would tell you what?
+
+[03:27:51] Caller 19 (Joe):  
+What happened to McCandless and more about Conrad's death?
 
 [03:27:54] Art Bell:  
 No, I think that you're referring to somebody else. It was not me. I'm sorry, wasn't me. It may have been one of the hosts that was in, and you've got them confused, but that was not me. Certainly was not me. West of the Rockies, you're on the air. Hello. I didn't push the button. There we go. West of the Rockies, you're on the air. Hello.
@@ -2321,7 +2327,13 @@ Well, now that you're back, I mean that was one of the things I was really hopin
 Oh yes.
 
 [03:28:53] Caller 20:  
-Well, it is a psychedelic. Oh sure. Well, I didn't know for sure.
+Oh, it is a psychedelic?
+
+[03:28:54] Art Bell:  
+Oh, sure.
+
+[03:28:55] Caller 20:  
+Oh, I didn't know for sure.
 
 [03:28:56] Art Bell:  
 Yeah, absolutely.

@@ -495,8 +495,11 @@ I agree. Oh.
 [00:57:23] Rupert Sheldrake:  
 Secondly, it's not something you can explain in terms of the regular senses because this works even through plate glass windows, one-way mirrors,
 
+[00:57:31] Art Bell:  
+Right.
+
 [00:57:31] Rupert Sheldrake:  
-where you can rule out all the normal sensory clues.
+Where you can rule out all the normal sensory clues.
 
 [00:57:34] Art Bell:  
 Right.

@@ -560,13 +560,13 @@ In the desert,
 Right.
 
 [00:49:36] James Payne (recording):  
-It's news to me. I, I frankly would would see if you can get in touch with the metallurgist at Sandia National Laboratories. And you're asking if I know what this is?
+It's news to me. I, I frankly would would see if you can get in touch with the metallurgist at Sandia National Laboratories. And you're asking me if I know what this is, or-
 
-[00:49:46] James Payne (recording):  
-Yeah. I have no idea.
+[00:49:47] Linda Moulton Howe (recording):  
+Yeah.
 
-[00:49:49] James Payne (recording):  
-But I mean, I could make some wild guesses, but I really don't know.
+[00:49:48] James Payne (recording):  
+I have no idea. But I mean, I could make some wild guesses, but I really don't know.
 
 [00:49:53] Linda Moulton Howe (recording):  
 Do you know anybody who manufactures with bismuth and magnesium like this?
@@ -1313,14 +1313,23 @@ Very well, thank you.
 [01:23:53] Caller 22:  
 Well, I'll tell you, I feel so lucky getting a hold of you. If I had money and lived in Vegas, I'd be betting it right now.
 
+[01:23:59] Art Bell:  
+Okay.
+
 [01:23:59] Caller 22:  
-You're a hard got to get through to.
+You're a hard guy to get through to.
 
 [01:24:00] Art Bell:  
 Yes, sir. What? Where are you, by the way?
 
 [01:24:03] Caller 22:  
-Well, I live in the country. I guess the town you might know would be Nebraska City. Sure. South of Omaha, 50, 60 miles.
+Well, I live in the country. I guess the town you might know would be Nebraska City.
+
+[01:24:08] Art Bell:  
+Sure.
+
+[01:24:09] Caller 22:  
+South of Omaha, 50, 60 miles.
 
 [01:24:11] Art Bell:  
 Oh, absolutely.

@@ -536,13 +536,7 @@ You're absolutely correct. The production values are utterly superior. So my con
 That's correct. Anybody that we have not called or faxed, and that's about 2,000 people. The reason we had to do that was because we had to pull the plug on our original distributor, who we found less than scrupulous. We cannot work with someone we can't trust.
 
 [00:49:11] Art Bell:  
-And so all of that took time, and then finally you had to start even filling the orders and eating some of what was not sent out by somebody else. And so anyway, that all that baloney aside, the tapes thankfully are out, and they are incredible. And so let's begin at the beginning. Give us, as usual, I always have to ask for it because there's a lot of new listeners out there.
-
-[00:49:36] Ed Dames:  
-Ed,
-
-[00:49:36] Art Bell:  
-What is technical remote viewing? What is remote viewing?
+And so all of that took time, and then finally you had to start even filling the orders and eating some of what was not sent out by somebody else. And so anyway, that all that baloney aside, the tapes thankfully are out, and they are incredible. And so let's begin at the beginning. Give us, as usual, I always have to ask for it because there's a lot of new listeners out there, Ed. What is technical remote viewing? What is remote viewing?
 
 [00:49:42] Ed Dames:  
 You were mentioning natural psychics, and in fact, as many people would agree, this is an innate ability. In fact, it's our birthright. It's very much like language. Is a potential, but it must be learned. And remote viewing, the way we do it, very structured, has to, like language, be learned. It's a taught skill. The discovery, in other words, this a good analogy would be the syntax and grammar for the way that unconscious mind communicates information to conscious awareness. That discovery was made in 1983 in a laboratory, and we took that into the deep dark world of military intelligence and began to develop it as a military intelligence collection tool. And it took a number of years to get it to the point where it was consistent enough to be employed to support military operations, and but it remained a top-secret technique until Psi Tech in 1989 took it public.

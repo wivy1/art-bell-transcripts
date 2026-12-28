@@ -149,7 +149,13 @@ Saying you can't bring that down from satellite into my state.
 Well, that's community standards really apply more to television, to radio, books, and magazines, but it could not apply to the internet. And the, according to the Supreme Court, the internet represents the widest possible public forum, and therefore is the most blessed with respect to the First Amendment.
 
 [00:10:46] Art Bell:  
-Well, you're certainly correct, and it might as well be because they couldn't stop it. It's such an interweaving of connections that if you were to stop one connection, another one comes through, and so forth, and so on, and so forth, and so on. It's simply too big. You can't pull enough plugs to stop it. Anyway, Listen, the reason that I really want to have you here has to do with your personal life, your wife had, or has, cancer. When did you find out about that?
+Well, you're certainly correct, and it might as well be because they couldn't stop it. It's such an interweaving of connections that if you were to stop one connection, another one comes through, and so forth, and so on, and so forth, and so on. It's simply too big. You can't pull enough plugs to stop it. Anyway.
+
+[00:11:05] Bob Guccione:  
+Absolutely correct, yeah.
+
+[00:11:06] Art Bell:  
+Listen, the reason that I really want to have you here has to do with your personal life, your wife had, or has, cancer. When did you find out about that?
 
 [00:11:20] Bob Guccione:  
 She was first diagnosed two years ago, and she was diagnosed with late stage four breast cancer. Now stage four means terminal. If you're stage four, you there's no hope for you. In the lymph system, that kind of thing. Well, it had metastasized throughout her lymph nodes. It went into her liver, her stomach, pancreas, and elsewhere into her bones, ribs, and so on. And the doctor who diagnosed it described it as galloping breast cancer because he said six weeks earlier. Now this is incredible. Six weeks earlier, Kathy had had a by her private physician and by a gynecologist, and in both instances they found her clear. No, she's very health conscious, and she does she goes for regular checkups.
@@ -320,7 +326,7 @@ Get in touch with us. If you get in touch with General Media, and we'll handle a
 What you really want, though, are honest tests.
 
 [00:31:22] Bob Guccione:  
-Absolutely, we want the government to invest as little as $5 million. Never mind the billions of billions that they've invested in cancer research, in their own special kind of cancer research, mind you, they don't use any alternative remedies, they haven't looked at anything else.
+Absolutely, we want the government to invest as little as $5 million. Never mind the billions and the hundreds of billions that they've invested in cancer research, in their own special kind of cancer research, mind you, they don't use any alternative remedies, they haven't looked at anything else.
 
 [00:31:43] Art Bell:  
 And the incidence of cancer per capita has increased

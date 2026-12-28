@@ -2322,7 +2322,13 @@ I got a feeling they got something to do with that bombing.
 Oh, oh, not the bombing.
 
 [03:22:19] Caller 30:  
-Hey, did you hear about that girl that got caned in Tennessee? No Tennessee court.
+Hey, did you hear about that girl that got caned in Tennessee?
+
+[03:22:24] Art Bell:  
+No.
+
+[03:22:24] Caller 30:  
+Tennessee court?
 
 [03:22:25] Art Bell:  
 No.

@@ -251,7 +251,13 @@ Oh, there are. It's Vince in Chicago.
 Yay, Vince.
 
 [00:36:14] Caller 6 (Vince):  
-Hear the lie with Satellite Seven. I think those reversals that Richard and David worked on last week definitely. There's something going on there. I just, they just all mean so much. The source of denial. The metaphors. I think Richard really strung them together quite well. I know some people might not, that haven't been following this whole investigation of the Enterprise Mission, might not get it. But I got the aha that Richard was talking about. No, off subject, maybe not. I know it's so hard to get through to Richard when he's on, but you know you mentioned a little bit about the JFK assassination.
+Hear the lie with Satellite Seven. I think those reversals that Richard and David worked on last week definitely. There's something going on there. I just, they just all mean so much. The source of denial. The metaphors. I think Richard really strung them together quite well. I know some people might not, that haven't been following this whole investigation of the Enterprise Mission, might not get it. But I got the aha that Richard was talking about.
+
+[00:36:42] Art Bell:  
+No, so did I.
+
+[00:36:45] Caller 6 (Vince):  
+This might be a little off subject, maybe not. I know it's so hard to get through to Richard when he's on, but you know you mentioned a little bit about the JFK assassination.
 
 [00:36:55] Art Bell:  
 I mentioned that Sarah McClendon wrote that there were two things that the president wanted to know when he got into office. One was about JFK, and the other was about UFOs.
@@ -584,7 +590,7 @@ I haven't a clue what he means by that. Okay. All right. Let's not get digressed
 Okay.
 
 [01:04:20] Richard C. Hoagland:  
-What I want to do is two things now. Now that we got about 20 minutes, I want to read you a story from the Chronicle by David Perlman, who is a longtime I covered a lot of NASA together back when I was doing that, you know, as part of the Cronkite team. And Larkeridge is part of a freelance group.
+What I want to do is two things now. Now that we got about 20 minutes, I want to read you a story from the Chronicle by David Perlman, who's a longtime colleague. He and I covered a lot of NASA together back when I was doing that, you know, as part of the Cronkite team. And Larkeridge is part of a freelance group.
 
 [01:04:37] Art Bell:  
 Right.

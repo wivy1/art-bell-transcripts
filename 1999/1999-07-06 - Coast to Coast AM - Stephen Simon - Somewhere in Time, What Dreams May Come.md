@@ -1591,16 +1591,13 @@ Thank you very much.
 Yeah, I was really glad that there was a movie like that finally in the theaters.
 
 [02:13:15] Stephen Simon:  
-Oh, thank you.
+Oh, thank you. I'm-
 
-[02:13:15] Caller 11:  
-I'm-
+[02:13:16] Caller 11:  
+Um.
 
 [02:13:16] Stephen Simon:  
-We're grateful for that.
-
-[02:13:17] Caller 11:  
-Thank you.
+We're grateful for that. Thank you.
 
 [02:13:18] Caller 11:  
 You're welcome. Let me just tell you a quick story. I'm in the process now of toying with the idea of actually writing a book about my experiences about fate and destiny. When I was 15, I had a dream about the two people that would play major roles in my life, and one of them actually I met when I was 18, and these are soulmates. And have you guys ever seen the movie Made in Heaven?

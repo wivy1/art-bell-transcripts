@@ -566,8 +566,24 @@ And I opened my eyes or tried to open my eyes, and my vision started to just kin
 [00:51:59] Budd Hopkins:  
 Well, this is something that should definitely be looked into, and we have some people in Portland. You're very fortunate to be in the city where there's a very sensitive investigator, whose name I don't want to give over the air here.
 
-This is what I would suggest you do: if you write to me, this is the address for anyone who wants to describe an experience. Just write to me, care of IF. Just the initials IF stands actually for Intruders Foundation, but just say IF. Okay. Box 30233. Okay. And that's New York, New York, and the zip is 10011. Okay.
+This is what I would suggest you do: if you write to me, this is the address for anyone who wants to describe an experience. Just write to me, care of IF. Just the initials IF stands actually for Intruders Foundation, but just say IF.
 
+[00:52:31] Caller 1:  
+Okay.
+
+[00:52:32] Budd Hopkins:  
+Box 30233.
+
+[00:52:35] Caller 1:  
+Okay.
+
+[00:52:36] Budd Hopkins:  
+And that's New York, New York, and the zip is 10011.
+
+[00:52:43] Caller 1:  
+Okay.
+
+[00:52:44] Budd Hopkins:  
 Now, if you write to me and you, we will put you in touch with a very skilled and helpful and very very warm person, an investigator in the Portland area who has had these experiences herself, and she has a support group and people who can be of help. But your experience should very definitely be looked into.
 
 [00:53:03] Art Bell:  
@@ -644,8 +660,11 @@ You mean you had a missing missing memory about a book, right?
 [00:57:17] Caller 3 (Bill):  
 Yeah, about your book. About your book. No, my question is, brief. I want to know if you think that we have experimental aircraft that flies as fast as the speed of light.
 
-[00:57:32] Caller 3 (Bill):  
-All right, all right. Mr. Bell's guess.
+[00:57:32] Art Bell:  
+All right, all right.
+
+[00:57:33] Caller 3 (Bill):  
+Mr. Bell's guess.
 
 [00:57:35] Budd Hopkins:  
 I would doubt that very seriously. I'm not a scientist, and but I would doubt very seriously if we have anything that remotely approaches the speed of light.

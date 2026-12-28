@@ -425,10 +425,10 @@ You mean doing all those dumb basic things?
 Yeah. Yeah. Really.
 
 [00:41:01] Art Bell:  
-All right. Thank you. Yeah, you're so exactly right. I mean, look around you. Come on, wake up and look around you and look at what's going on. And if basic survival protection, I mean, going crazy with it. Nobody has to jump into fatigues or anything. But if you don't have a little bit of food on hand, emergency supplies of some kind, and light and radio, blah blah blah, then you're crazy. In this day and age, you're absolutely crazy. You just don't care. And actually, you know what? I do understand that. There really are some people who don't want to think about it, don't care, and are basically saying to themselves, "If it happens, then I just might as well go." You know, they have that attitude. It is an attitude. East of the Rockies, you're on the air.
+All right. Thank you. Yeah, you're so exactly right. I mean, look around you. Come on, wake up and look around you and look at what's going on. And if basic survival protection, I mean, going crazy with it. Nobody has to jump into fatigues or anything. But if you don't have a little bit of food on hand, emergency supplies of some kind, and light and radio, blah blah blah, then you're crazy. In this day and age, you're absolutely crazy. You just don't care. And actually, you know what? I do understand that. There really are some people who don't want to think about it, don't care, and are basically saying to themselves, "If it happens, then I just might as well go." You know, they have that attitude. It is an attitude. East of the Rockies, you're on the air. Hi.
 
-[00:41:52] Caller 7 (Santos):  
-Hi. Hi. This is Santos.
+[00:41:53] Caller 7 (Santos):  
+Hi. This is Santos.
 
 [00:41:55] Art Bell:  
 Santos, where are you, Santos?

@@ -452,7 +452,19 @@ My guess would be they would be aborted.
 Yes. So the problem that I have personally ethically with that is that I really don't believe that life should be created knowing that you know the majority of
 
 [00:27:23] Art Bell:  
-There are so yeah there are so many ethical and moral problems with this. It just swims in them, hon. I have real problems with it.
+There are so-
+
+[00:27:24] Caller 6:  
+what's created would be killed.
+
+[00:27:26] Art Bell:  
+Yeah, there are so many ethical and moral problems with this.
+
+[00:27:28] Caller 6:  
+Mm-hmm.
+
+[00:27:29] Art Bell:  
+It just swims in them, hon. I have real problems with it.
 
 [00:27:34] Caller 6:  
 Yes. Well, that was just the one thing that I did want to bring up in case anyone wasn't informed to that fact because I hadn't been either.
