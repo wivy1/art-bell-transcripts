@@ -2021,7 +2021,7 @@ Well, I hate to inject politics, but it's unavoidable. I mean, we are not implem
 Well, my personal view is that it would not be a smart thing to impose, essentially hundreds of billions of dollars' worth of taxes on our economy to deal with an issue that still, scientifically, we have not worked through completely. I think that that additional study is needed, and eventually we might have to try to do some kind of remediation to deal with.
 
 [02:40:16] Art Bell:  
-What do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late.
+What do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late?
 
 [02:40:26] Ramon E. Lopez:  
 I my personal feeling is that right now it's not necessarily the time to have a major restructuring of our economy to deal with this issue. I mean, that's that's a but that. See, now I've stepped away from myself as a scientist, and I'm talking as just an ordinary citizen with political views.

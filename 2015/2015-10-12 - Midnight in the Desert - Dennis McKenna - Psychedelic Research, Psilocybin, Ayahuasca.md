@@ -290,7 +290,7 @@ Are we talking about a near-death experience or something just similar to it? Ha
 Well, it certain- depends on the drug in a certain sense. I mean, DMT, which is a close relative of psilocybin, but much more short-acting and much, much more reality-altering, I guess you could say. DMT at high doses does actually resemble the near-death experience in remarkable ways. Psilocybin doesn't get you quite that far, but it does put you into a profound state, and the outcome that we're observing with the patients, the terminal patients that take this is not so much that they've experienced death and that they, you know, are prepared for it. It's more that it's more like a realization that they're no longer obsessed with their death. You know, they come away with it with the realization: well, okay, I'm alive now. I'm alive in this moment. Why not focus on that and not be preoccupied with death? And I think that's the meaningful, you know, outcome for these people. They stop worrying. Yeah, death is there, but I'm here now. You know,
 
 [00:35:08] Art Bell:  
-Would you extend that? Would you extend that to say, yeah, death is there, but there may well be, or I may have had a glimpse of something beyond.
+Would you extend that? Would you extend that to say, yeah, death is there, but there may well be, or I may have had a glimpse of something beyond?
 
 [00:35:18] Dennis McKenna:  
 Yes, exactly that too. That may be, but I'm reassured that death is there. That's not necessarily the end. You know, it's a transition, and whether that's true or not doesn't really matter. The important thing is it's it matters to them. You know, it helps them cope with what's happening to them.

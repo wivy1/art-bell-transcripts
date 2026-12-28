@@ -2406,7 +2406,7 @@ Extinct means nothing in our memory.
 No. Well, it's got an even better name. He's toxicod.
 
 [02:00:38] Art Bell:  
-No, thank you. Why can't they give these mountains decent names, like Steve.
+No, thank you. Why can't they give these mountains decent names, like Steve?
 
 [02:00:46] Caller 27:  
 Yeah, I don't like the way you're picking on that Steve.

@@ -487,7 +487,7 @@ It doesn't involve chickens.
 Thank you. All right, let's hear it.
 
 [00:35:48] Caller 11:  
-I was stationed at Altus Air Force Base, working there as a firefighter in the Air Force. When one day, a full bird colonel came into the fire department, sat us all down, and said, "Gentlemen, we have a situation. We may or may not be getting an in-flight emergency at this base. That would be an off-base emergency. It won't be something on the base. It'll be definitely off base.
+I was stationed at Altus Air Force Base, working there as a firefighter in the Air Force. When one day, a full bird colonel came into the fire department, sat us all down, and said, "Gentlemen, we have a situation. We may or may not be getting an in-flight emergency at this base. That would be an off-base emergency. It won't be something on the base. It'll be definitely off base."
 
 [00:36:18] Art Bell:  
 Okay.

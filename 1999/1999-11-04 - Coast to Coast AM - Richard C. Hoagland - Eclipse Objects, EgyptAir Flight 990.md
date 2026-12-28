@@ -334,7 +334,7 @@ Baked his dead pet mouse in a microwave oven and described the animal's meltdown
 Wrote in saying, "Stop this disgusting show." Others pointed out that dead, and it's no different than cooking a raw piece of meat.
 
 [00:30:07] Art Bell:  
-Stephen explained that his pet mouse, Lockie, had died suddenly before, just before he offered to cremate it in the microwave for live radio. So it was freshly dead. He had one problem. He tried to clean the microwave out before his mom got home, but he didn't get to all of the remains. His mom found many of them, and Stephen is in big, big time trouble. You might imagine poor taste. Why would you run that live on radio. I mean, we all know what happens when you put something in microwave oven. Just you know, anything that was
+Stephen explained that his pet mouse, Lockie, had died suddenly before, just before he offered to cremate it in the microwave for live radio. So it was freshly dead. He had one problem. He tried to clean the microwave out before his mom got home, but he didn't get to all of the remains. His mom found many of them, and Stephen is in big, big time trouble. You might imagine poor taste. Why would you run that live on radio? I mean, we all know what happens when you put something in microwave oven. Just you know, anything that was
 
 [00:30:54] Art Bell:  
 A pet. All right, we're going to take some calls here, live, unscreened,

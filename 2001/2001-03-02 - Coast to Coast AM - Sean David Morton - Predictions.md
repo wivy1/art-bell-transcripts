@@ -1199,7 +1199,7 @@ Oh, absolutely. It's.
 That gives people a little comfort.
 
 [02:04:39] Sean David Morton:  
-It's you know prophecy as anybody you know who I hope studies this field will tell you prophecy and prediction is the single hardest thing to do. And in regards to remote viewing, I haven't seen anybody successfully remote view. Well, I can't say successfully remote view because how can you prove any of it? You know how can you prove any prophecy and prediction until the prophecy and the prediction itself actually does come true.
+It's you know prophecy as anybody you know who I hope studies this field will tell you prophecy and prediction is the single hardest thing to do. And in regards to remote viewing, I haven't seen anybody successfully remote view. Well, I can't say successfully remote view because how can you prove any of it? You know how can you prove any prophecy and prediction until the prophecy and the prediction itself actually does come true?
 
 [02:05:05] Art Bell:  
 That's correct.

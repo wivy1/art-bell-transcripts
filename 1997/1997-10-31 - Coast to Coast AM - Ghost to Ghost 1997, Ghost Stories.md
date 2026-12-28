@@ -583,7 +583,7 @@ Down to her shoulders. She popped her head out, and she had short brown, kind of
 Yeah.
 
 [01:08:22] Caller 6 (Sherry):  
-And I stared, you know, and I kind of froze, and I just stared and looked, and then she turned her head and looked at me, and she we kind of eye to eye, you know, and she went back in the closet, and I just, I mean, I woke him up. I said, "Ed, wake up, wake up!" I just saw the most strange thing. I know I saw it, and he said, "What was it? What'd she look like?" He, I told him. He says, "Oh, don't worry about her." He said, "She's real nice." He said, "When I built this room, she, I saw her when I finished the closet." He said, "she walked in there. But what we figured out, what he said, why she was there, was this house was built by her father when she got married, and the man left her, and she committed suicide in the attic.
+And I stared, you know, and I kind of froze, and I just stared and looked, and then she turned her head and looked at me, and she we kind of eye to eye, you know, and she went back in the closet, and I just, I mean, I woke him up. I said, "Ed, wake up, wake up!" I just saw the most strange thing. I know I saw it, and he said, "What was it? What'd she look like?" He, I told him. He says, "Oh, don't worry about her." He said, "She's real nice." He said, "When I built this room, she, I saw her when I finished the closet." He said, "she walked in there." But what we figured out, what he said, why she was there, was this house was built by her father when she got married, and the man left her, and she committed suicide in the attic.
 
 [01:09:15] Art Bell:  
 Great. And so she was in your closet.

@@ -252,7 +252,7 @@ Well, he said there was an evangelist by the name of Grant came to town and held
 Oh.
 
 [00:31:07] Caller 3 (Leonard):  
-So his wife asked him if he wanted to go to that, and he said no, he didn't. He was busy. He wasn't on the go. Come to the last night of the meeting, and she kind of liked to go again. He said, "Yeah, he'd go to the last meeting." So the evangelist Grant, in the process of getting ready to sing a song, he says, "Now I'm going to sing this song, and when I say the word Jesus, if there's anybody in the crowd wants to get rid of the cigarette habit, you stand up, pick up your pack of cigarettes out of your pocket, and throw them at me as hard as you can throw them.
+So his wife asked him if he wanted to go to that, and he said no, he didn't. He was busy. He wasn't on the go. Come to the last night of the meeting, and she kind of liked to go again. He said, "Yeah, he'd go to the last meeting." So the evangelist Grant, in the process of getting ready to sing a song, he says, "Now I'm going to sing this song, and when I say the word Jesus, if there's anybody in the crowd wants to get rid of the cigarette habit, you stand up, pick up your pack of cigarettes out of your pocket, and throw them at me as hard as you can throw them."
 
 [00:31:35] Caller 3 (Leonard):  
 So he said the evangelist sang the song, and he was a good singer.
@@ -1545,7 +1545,7 @@ Well, I have been in touch with some people there in Colorado concerning some of
 All right.
 
 [01:56:36] Charles Duke:  
-Well, you know, I hear different reactions from other representatives who are not in Colorado, and some say, "Oh my God, no! I do not wish to take on the federal government. I'm not that strong. You know, I'm not that bold. And you know, where's my box that I can crawl in and suck my thumb?
+Well, you know, I hear different reactions from other representatives who are not in Colorado, and some say, "Oh my God, no! I do not wish to take on the federal government. I'm not that strong. You know, I'm not that bold. And you know, where's my box that I can crawl in and suck my thumb?"
 
 And you know, I'm making fun of them a little bit, but it is not necessarily a timid thing that we do here. I think we're really trying to we're trying to assert something that is very fundamental and almost primal in nature.
 

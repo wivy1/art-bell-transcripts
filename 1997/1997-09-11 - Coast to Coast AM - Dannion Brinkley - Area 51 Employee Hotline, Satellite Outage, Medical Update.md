@@ -4022,7 +4022,7 @@ Okay, I listen. I appreciate the call. I'm sorry you lost everything on your dri
 I've got it backed up on disk. That's no big deal. But I'm just letting you know, I've seen what EMP can do.
 
 [02:58:03] Art Bell:  
-Well, I just got handed a fax from Buzz in California that says, "Art, don't know if you heard the comment. The caller who claimed to be a gap fixer, but he said that you were pulsed.
+Well, I just got handed a fax from Buzz in California that says, "Art, don't know if you heard the comment. The caller who claimed to be a gap fixer, but he said that you were pulsed."
 
 [02:58:18] Caller 34 (Bill):  
 Uh-huh.

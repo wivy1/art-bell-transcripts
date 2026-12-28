@@ -1421,7 +1421,7 @@ If there is this other side that I just cast some doubt on a little while ago, w
 We look like us. We're in glorified body. I think that goes very much along with Christ saying to Magdalene, "Don't touch me yet. I'm not of this earth, but she's-he certainly looks real. We're glorified. In fact, my when my guide said to me, "I'm more real than you are," I thought, "What the hell is that about?" Because she said to me, "You know, you're actually ghost in our world. We're the real world. You're the world of the unreality." And you know, when you touch yourself, you say, "Well, look, I'm molecularly solid, for God's sake." But apparently, they are more solid and real than we are. And I think more than anything, as I get older, I realize that my molecular structure is not as solid as I would like it to be.
 
 [01:57:36] Art Bell:  
-Have you ever? This comes from a listener, Mark in Tucson, Arizona. Have you ever been concerned because there is the possibility, you know, that you have been deceived in some manner by some negative force, a demon, even.
+Have you ever? This comes from a listener, Mark in Tucson, Arizona. Have you ever been concerned because there is the possibility, you know, that you have been deceived in some manner by some negative force, a demon, even?
 
 [01:57:51] Sylvia Browne:  
 Oh, yeah, I've heard that before.

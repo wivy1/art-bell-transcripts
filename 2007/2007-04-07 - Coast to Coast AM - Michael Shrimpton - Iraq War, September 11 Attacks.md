@@ -572,7 +572,7 @@ Absolutely.
 All right, then here they come. Jamie in California, you're on with Michael Shrimpton.
 
 [02:00:17] Caller 8 (Jamie):  
-Good evening, gentlemen. Good evening, hi. I got a question. What your? Isn't that true that when after 9/11, when the planes were grounded, all planes flights planes were grounded here in the United States, that we let or not, but the Bush administration let the Bin Laden, some of the Bin Laden family, fly out of this country.
+Good evening, gentlemen. Good evening, hi. I got a question. What your? Isn't that true that when after 9/11, when the planes were grounded, all planes flights planes were grounded here in the United States, that we let or not, but the Bush administration let the Bin Laden, some of the Bin Laden family, fly out of this country?
 
 [02:00:44] Michael Shrimpton:  
 Jamie, that is right. Some of the Bin Laden family were allowed to fly out of the United States. That decision was taken from memory by Richard Clarke, who was the Democrat appointee. He was a hangover from the Clinton administration, and my understanding is that those flights were essentially authorized by the first President Bush, not the President. I don't think the reporting lines went to the White House on that decision. I may be wrong, but that's my understanding.

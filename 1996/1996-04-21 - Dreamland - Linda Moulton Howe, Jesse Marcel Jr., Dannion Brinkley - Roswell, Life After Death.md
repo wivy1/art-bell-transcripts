@@ -506,7 +506,7 @@ That's exactly what it is.
 Right.
 
 [00:53:13] Dannion Brinkley:  
-And we have to alert people to that, because I believe, Art, that without us establishing our freedom in our own medical treatment and what we go after, we were losing a battle that is one of the serious, most important quality battles for the quality of human dignity that will ever come about. And do you know also that one of my predictions that that came about that I had was where America would be.
+And we have to alert people to that, because I believe, Art, that without us establishing our freedom in our own medical treatment and what we go after, we were losing a battle that is one of the serious, most important quality battles for the quality of human dignity that will ever come about. And do you know also that one of my predictions that that came about that I had was where America would be?
 
 [00:53:42] Art Bell:  
 Yes, that that is what I want to ask you about.
@@ -1082,7 +1082,7 @@ Yeah, no kidding. They. I mean, how dare they?
 That's what you know what art. That's what I like about you and your listeners, and that's what I like because we. It's these are my kind of people. I am in the world as I look at it to try to strengthen the of the final days. Because guess who they're talking about? They're talking about our moms and our dads. They're talking about our aunts and uncles and their brothers and sisters. And for me, because I know what it's like to die, I know what it's like to face death, I know what it's like to see the other side. I know what it's like to come back. So I have brothers and sisters I've never met, but in the same place I am. And since I'm not afraid of it, and I do this every day, I'm around people every day. So I am really good and knowledgeable about all the tricks that they use, what they're trying to do, and how they're trying to do it to control us. And once they can control that with psychological natures of fear-based patterned psychology.
 
 [01:39:36] Art Bell:  
-All right, hold it right there, Dannion. Was achieved through the basics: medical care, access to medical care, food. shelter. If they control those things, they control you. Man, what a night! Dannion Brinkley, just back from Peru by hours, is my guest, and he'll be right back.
+All right, hold it right there, Dannion. Was achieved through the basics: medical care, access to medical care, food, shelter. If they control those things, they control you. Man, what a night! Dannion Brinkley, just back from Peru by hours, is my guest, and he'll be right back.
 
 [01:40:09] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. Early in the program, call toll free 1-800-618-8255 one eight hundred six one eight. Time caller. Three code 702-727-1222. Seven zero two. Seven five.

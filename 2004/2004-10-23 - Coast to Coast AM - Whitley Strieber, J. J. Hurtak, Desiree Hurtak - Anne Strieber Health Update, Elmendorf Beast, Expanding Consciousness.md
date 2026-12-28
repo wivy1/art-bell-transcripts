@@ -146,7 +146,7 @@ I think I've experienced it this week because I, my wife, it's as if she has wat
 In Anne's case, was there anything ahead of what happened? Was there? Oh, gee, I've got a headache, or I feel dizzy, or you know, any? No, huh? I mean, it just happened, and she fell.
 
 [00:12:24] Whitley Strieber:  
-There was a little bit of she was fatigued the two days before, but it was not like you know, it wasn't significant. I mean, we take a long hour walk every day, and a vigorous one, and she was wanting to walk 45 minutes instead of an hour. But who would think that this minor little fatigue had to do with a dangerously catastrophic illness about to blow up in our faces.
+There was a little bit of she was fatigued the two days before, but it was not like you know, it wasn't significant. I mean, we take a long hour walk every day, and a vigorous one, and she was wanting to walk 45 minutes instead of an hour. But who would think that this minor little fatigue had to do with a dangerously catastrophic illness about to blow up in our faces?
 
 [00:12:49] Art Bell:  
 Yeah, that was it. No warning, and that's the way it can happen. And so live life every moment as you get it.

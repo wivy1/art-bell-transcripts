@@ -110,7 +110,7 @@ So, in other words, you're under recall because you voted affirmatively without 
 That's correct.
 
 [00:13:19] Art Bell:  
-Surely your constituents understand, or do they not? Or are they just now hearing? In other words, how big an issue has this been in Phoenix? Do the people understand the chronology of how it occurred.
+Surely your constituents understand, or do they not? Or are they just now hearing? In other words, how big an issue has this been in Phoenix? Do the people understand the chronology of how it occurred?
 
 [00:13:33] Frances Emma Barwood:  
 Some of them do because it appeared in what they kind of call our tabloid type paper, which is the New Times. And you know, some people tend to disregard that, but a portion of it is you know heavy political things.

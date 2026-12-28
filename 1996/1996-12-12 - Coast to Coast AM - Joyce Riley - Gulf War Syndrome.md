@@ -182,7 +182,7 @@ Treason.
 According to Article Three, Section Three, Paragraph One of the Constitution.
 
 [00:29:11] Art Bell:  
-I've got a fax here from a less than sensitive listener named Ben who says simply, "War as hell, war as hell. In other words, people are injured or killed in all wars, and he's suggesting this is just war.
+I've got a fax here from a less than sensitive listener named Ben who says simply, "War as hell, war as hell." In other words, people are injured or killed in all wars, and he's suggesting this is just war.
 
 [00:29:27] Joyce Riley:  
 Well, you know that's interesting, and that's what we thought with Vietnam War. And I must say that when Agent Orange was the issue, I bought into the media hype that gee, the guys went over there, they got a rash on their feet, they came home, they wanted some compensation. Come on, guys, get a life. Well, that's what they tried to do the Gulf War veterans also. But you see, our families did not agree to this, and our children did not agree to be born with Goldenhar syndrome with no arms, no legs.

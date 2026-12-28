@@ -2557,7 +2557,7 @@ Mm-hmm.
 And then exposure to a lot of fraud and nonsense that I personally experienced. Just trying all kinds of wacky things just to see what works.
 
 [02:47:10] Art Bell:  
-Was there any moment when you had an epiphany and you just said suddenly, my God, I'm a skeptic.
+Was there any moment when you had an epiphany and you just said suddenly, my God, I'm a skeptic?
 
 [02:47:19] Michael Shermer:  
 Really, more, my God, I'm a scientist, or I'm, I want to take a scientific perspective. And it wasn't a moment; it was a lot of moments. Really, in graduate school, I was taking a course on evolutionary theory that met Tuesday nights from seven to ten, and then the class adjourned after that and went to the local bar, where we sat and had adult beverages and talked about you know the Big Bang and God and religion and so

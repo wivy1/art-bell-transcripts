@@ -2577,7 +2577,7 @@ Well, the Biefeld-Brown effect has been known since the '30s, and you know the f
 It's entirely possible. It's entirely possible. I just don't rule that out at all.
 
 [02:08:01] Caller 31 (Don):  
-Another thing I was wondering is if it's you know like our Germans are better than your Germans syndrome after World War II where we had you know certainly like von Braun and others and they had theirs. Perhaps some of the technology was coming from that section, and that's why foreign technology division wound up with a lot of it. although it could be really foreign, you know, Andromeda or father.
+Another thing I was wondering is if it's you know like our Germans are better than your Germans syndrome after World War II where we had you know certainly like von Braun and others and they had theirs. Perhaps some of the technology was coming from that section, and that's why foreign technology division wound up with a lot of it, although it could be really foreign, you know, Andromeda or father.
 
 [02:08:27] Art Bell:  
 It it well, it could be all of the above are possible, and we'll just keep pressing until we find out. Either that, or we will never find out.

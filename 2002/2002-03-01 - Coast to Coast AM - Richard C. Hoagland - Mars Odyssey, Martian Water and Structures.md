@@ -1724,7 +1724,7 @@ See?
 Yeah.
 
 [01:50:07] Richard C. Hoagland:  
-Okay. Now this was from the Soviets. So the THEMIS guys, Christensen and NASA, they've known what was there. What are the odds on a planet which has 15 million square miles, that they will take a picture over the hill from the Soviet picture exactly 13 years ago, and hold a press conference 13 years ago to the hour from the ones the Soviets held, talking about the same kind of stuff.
+Okay. Now this was from the Soviets. So the THEMIS guys, Christensen and NASA, they've known what was there. What are the odds on a planet which has 15 million square miles, that they will take a picture over the hill from the Soviet picture exactly 13 years ago, and hold a press conference 13 years ago to the hour from the ones the Soviets held, talking about the same kind of stuff?
 
 [01:50:33] Art Bell:  
 It does look like a city, Richard. I'm used to looking at NOAA photographs, and you can enlarge them, and that's just what it looks like when you see a big city like.

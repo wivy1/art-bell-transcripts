@@ -1178,13 +1178,13 @@ When the fact was, she did love me and had stuck by me for 20 years, and it's li
 Yes.
 
 [01:48:07] Howard Storm:  
-And so I said, "Is there going to be a nuclear war?" And they said, "Absolutely not." And I said, "Well, why not?" And they said, "God's not going to allow it." And I said to them, "I said, you guys don't get it. There's like 40,000 nuclear weapons.
+And so I said, "Is there going to be a nuclear war?" And they said, "Absolutely not." And I said, "Well, why not?" And they said, "God's not going to allow it." And I said to them, "I said, you guys don't get it. There's like 40,000 nuclear weapons."
 
 [01:48:20] Art Bell:  
 You really said that to them?
 
 [01:48:22] Howard Storm:  
-Yeah. Well, I was really comfortable with. I mean, these people were good. You know, these are really. And I said, "There's 40,000 weapons poised and ready to go. And even if no one actually planned a nuclear war, it's just inevitable that somebody's going to accidentally set something off, and then there's going to be a nuclear exchange, and the whole earth is going to be an island. I said, it's not going to happen. God's not going to allow it. I said, so is God going to take God's hand and just like stop the missiles when they're launched? I said, if that's what it's going to take, God will do it. And they said, the planet doesn't belong to people. I said, the planet and all that's in it belongs to God, and God cares about all the creatures in the world, not just people. And God's not going to allow human beings to destroy the Earth. And I was like, oh, okay, you know.
+Yeah. Well, I was really comfortable with. I mean, these people were good. You know, these are really. And I said, "There's 40,000 weapons poised and ready to go. And even if no one actually planned a nuclear war, it's just inevitable that somebody's going to accidentally set something off, and then there's going to be a nuclear exchange, and the whole earth is going to be an island." I said, it's not going to happen. God's not going to allow it. I said, so is God going to take God's hand and just like stop the missiles when they're launched? I said, if that's what it's going to take, God will do it. And they said, the planet doesn't belong to people. I said, the planet and all that's in it belongs to God, and God cares about all the creatures in the world, not just people. And God's not going to allow human beings to destroy the Earth. And I was like, oh, okay, you know.
 
 [01:49:16] Art Bell:  
 Good answer again. If true, Reverend, hold on. We're at the bottom of the hour. Oh, this is really getting good. So he actually had the opportunity to ask questions, and one of them was about nuclear war. We will continue with all of this in a moment. My guest is the Reverend Howard Storm. He's in Kentucky right now and has a church in Norwood, Ohio. We'll be right back.

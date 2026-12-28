@@ -1908,7 +1908,7 @@ Oh, that's unfortunate.
 Yeah. So she and at the moment she has nowhere else to be.
 
 [02:34:47] Art Bell:  
-Now these photos went up on the website earlier in the day, and I got several photographs, who said they thought the photographs emails about photographs, which said that they thought it was somehow thought it was your house, Laurie, and they said, "Why don't you tell this woman when you get around the area tonight? Clean up, clean up your damn house.
+Now these photos went up on the website earlier in the day, and I got several photographs, who said they thought the photographs emails about photographs, which said that they thought it was somehow thought it was your house, Laurie, and they said, "Why don't you tell this woman when you get around the area tonight? Clean up, clean up your damn house."
 
 [02:35:10] Laurie Jacobson:  
 It's not my house.

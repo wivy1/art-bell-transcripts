@@ -1326,7 +1326,7 @@ Yes. And actually, I've always thought of the NFP mentality, natural family plan
 There you are.
 
 [01:38:03] Malachi Martin:  
-So I mean, you know, between that and the actual contraceptive mentality, which says we shall use the condom or we shall use, you know, the intrauterine. apparatus or the pills. De facto, the intention is the same. However, some moralists and some church authorities would allow you use the natural family planning because it is within the movement of nature. It's within the prescriptions of nature. I don't hold that, but that's merely my personal interpretation. But I'm rather rigid on this matter. So, what is the answer? Don't laugh at me when I say it. Don't do it. It's hard.
+So I mean, you know, between that and the actual contraceptive mentality, which says we shall use the condom or we shall use, you know, the intrauterine apparatus or the pills. De facto, the intention is the same. However, some moralists and some church authorities would allow you use the natural family planning because it is within the movement of nature. It's within the prescriptions of nature. I don't hold that, but that's merely my personal interpretation. But I'm rather rigid on this matter. So, what is the answer? Don't laugh at me when I say it. Don't do it. It's hard.
 
 [01:38:51] Art Bell:  
 Just don't do it.

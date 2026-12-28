@@ -2629,7 +2629,7 @@ But no one, you know, this is something new, and this has got ramifications that
 Are you getting a lot of questions from your clients about Y2K?
 
 [02:59:17] Edmund Pankau:  
-Yes, I am, and they're asking me, you know, how can they go lower tech? How can they put their assets and themselves in a situation that if there is a problem that they can deal with it, that they can you know put their arms around it and solve the problem.
+Yes, I am, and they're asking me, you know, how can they go lower tech? How can they put their assets and themselves in a situation that if there is a problem that they can deal with it, that they can you know put their arms around it and solve the problem?
 
 [02:59:40] Art Bell:  
 And what do you tell them?

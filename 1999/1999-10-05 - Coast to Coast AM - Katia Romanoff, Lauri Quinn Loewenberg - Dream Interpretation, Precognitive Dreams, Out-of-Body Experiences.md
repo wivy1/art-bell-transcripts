@@ -731,7 +731,7 @@ That's not necessarily time travel. You know all the different theories of time 
 So you're bending of time, and then you can get into well, what is time really?
 
 [01:17:46] Art Bell:  
-Yes, we could, and maybe we should, because look, this was an event that had not yet occurred. It was in the future. Now, how could I possibly know an event in the future unless the nature of time is not quite what we think it to be.
+Yes, we could, and maybe we should, because look, this was an event that had not yet occurred. It was in the future. Now, how could I possibly know an event in the future unless the nature of time is not quite what we think it to be?
 
 [01:18:03] Lauri Quinn Loewenberg:  
 Right.

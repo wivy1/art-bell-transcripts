@@ -568,7 +568,7 @@ Boy, it's a hell of a way to have to establish credibility.
 We can do it. We can do it in a minor way too by finding missing people and reconstructing murder events, predicting the death of embryos, the dropping of the jet stream. It builds up.
 
 [00:54:24] Art Bell:  
-All right, I thought there were two good questions asked in the videotape, and so I will reask them here. One is, somebody said the pathogen business. Is it possible that that it is will occur or is occurring in some other timeline that that you're looking what you're looking at and getting regarding the pathogen will occur on you know some in some other dimension, some other alternative earth or time.
+All right, I thought there were two good questions asked in the videotape, and so I will reask them here. One is, somebody said the pathogen business. Is it possible that that it is will occur or is occurring in some other timeline that that you're looking what you're looking at and getting regarding the pathogen will occur on you know some in some other dimension, some other alternative earth or time?
 
 [00:54:53] Edward A. Dames:  
 What we're talking about, I understand the question, but as a simple man, I am telling you that this is the kind of in terms of a military operation or a commercial operation, this is right around our corner, not another corner. This is going to happen. We will see it with our eyes. That it is not a moving target in terms of what we're looking at in our future. No, we're not talking about another timeline. Unfortunately, we're talking about our timeline, the one that we're on.

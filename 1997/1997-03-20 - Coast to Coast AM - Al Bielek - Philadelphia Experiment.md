@@ -80,7 +80,7 @@ Right.
 How were they at that time approaching it technically? Do you know?
 
 [00:09:17] Al Bielek:  
-Yes, technically the approach then was the same as later on, at least during and through the end of World War II. There was a very complex system involving an understanding mathematically of the interrelationship between electric fields, magnetic fields, the gravity field, and is a field, and the time field, which is also a field effect. And how do they interact? And can you manipulate one by manipulating the other three.
+Yes, technically the approach then was the same as later on, at least during and through the end of World War II. There was a very complex system involving an understanding mathematically of the interrelationship between electric fields, magnetic fields, the gravity field, and is a field, and the time field, which is also a field effect. And how do they interact? And can you manipulate one by manipulating the other three?
 
 [00:09:45] Art Bell:  
 All right, go through those again for me, if you would, please.
@@ -865,7 +865,7 @@ They gave us a go-ahead at a specified time and proceed with the test. So we had
 Can you describe the procedure you went through to crank this thing up?
 
 [00:57:03] Al Bielek:  
-Well, there were several pieces of equipment we had to turn on in sequence, and bring the power level up on the generators, which was the magnetic field rather slowly. And when everything was up to a proper level, then what happened to those who were viewing it from the carrier deck, which you saw this very strange rotating field, sort of glistening. And it's hard to describe exactly, but you saw this thing rotating, and the next thing you know, the ship fades out, and you don't see anything. except a waterline.
+Well, there were several pieces of equipment we had to turn on in sequence, and bring the power level up on the generators, which was the magnetic field rather slowly. And when everything was up to a proper level, then what happened to those who were viewing it from the carrier deck, which you saw this very strange rotating field, sort of glistening. And it's hard to describe exactly, but you saw this thing rotating, and the next thing you know, the ship fades out, and you don't see anything except a waterline.
 
 [00:57:39] Art Bell:  
 You know, you know, on a hot summer day when you're looking down a road, it looks like you're seeing water, and you're seeing a little ripple effect coming up.

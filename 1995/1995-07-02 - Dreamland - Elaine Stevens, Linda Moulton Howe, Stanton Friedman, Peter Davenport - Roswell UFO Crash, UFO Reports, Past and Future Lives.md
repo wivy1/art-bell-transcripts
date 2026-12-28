@@ -111,7 +111,7 @@ Good evening, Art. How are you?
 Fine, very well indeed.
 
 [00:15:36] Peter Davenport:  
-Delightful to be back, and it's always a privilege to be on Dreamland. It's a high honor to be addressing so many of our countrymen. on this most uniquely American holiday.
+Delightful to be back, and it's always a privilege to be on Dreamland. It's a high honor to be addressing so many of our countrymen on this most uniquely American holiday.
 
 [00:15:48] Art Bell:  
 Peter, I, the holiday began, I guess, really with my program Friday night, Saturday morning, the regular syndicated program I do. The whole night, Peter, was filled with UFO reports. Something's going on out there.

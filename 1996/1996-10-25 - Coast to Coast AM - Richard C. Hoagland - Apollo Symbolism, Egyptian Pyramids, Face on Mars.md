@@ -578,7 +578,7 @@ And in fact, there are tunnels and chambers that friends of mine have actually e
 Wow. To
 
 [00:42:38] Richard C. Hoagland:  
-Yep, because they have been flooded by water from the Nile rising. General water table elevation. is not, however, what is responsible for the erosion of the Sphinx. So we know that there's a lot of stuff under there. You know, to get back to our central theme.
+Yep, because they have been flooded by water from the Nile rising. General water table elevation is not, however, what is responsible for the erosion of the Sphinx. So we know that there's a lot of stuff under there. You know, to get back to our central theme.
 
 [00:42:56] Art Bell:  
 Yes.

@@ -17,7 +17,7 @@ Great to have you. How's retirement?
 Well, it's pretty hectic. I don't think I ever even consider retirement yet. I got more on my plate now than I did when I was on the job. I think.
 
 [00:05:50] Art Bell:  
-Yeah, I know the feeling. I used to work at a radio station, Mark, and then they built me a studio here at home, and they said, "Gee, you'll have so much time. You're not commuting 120 miles anymore, and now I'm where everybody can find me, and I have no time.
+Yeah, I know the feeling. I used to work at a radio station, Mark, and then they built me a studio here at home, and they said, "Gee, you'll have so much time. You're not commuting 120 miles anymore," and now I'm where everybody can find me, and I have no time.
 
 [00:06:04] Mark Fuhrman:  
 And you have no place to hide.
@@ -1115,7 +1115,7 @@ So, you know, it's used both ways, and I think that's the problem. With I think 
 Mm-hmm. If you did a traffic stop and you found somebody in possession of a small amount, typically would you take the time to bust them for that, write them a ticket, or what?
 
 [02:11:51] Mark Fuhrman:  
-Well, that was you know, putting me in that position was a long time ago when, you know, when I first came on the department, it was still a felony. A no choice, Mister Mayor. You have a choice. I think it would depend on who I'm dealing with. Am I dealing with some kids? Am I dealing with, you know, working people? Am I dealing with a good citizen, or am I dealing with a convict that I'll do anything to be able to take him out of circulation, to be able to see what he's up to, why he's there.
+Well, that was you know, putting me in that position was a long time ago when, you know, when I first came on the department, it was still a felony. A no choice, Mister Mayor. You have a choice. I think it would depend on who I'm dealing with. Am I dealing with some kids? Am I dealing with, you know, working people? Am I dealing with a good citizen, or am I dealing with a convict that I'll do anything to be able to take him out of circulation, to be able to see what he's up to, why he's there?
 
 [02:12:23] Art Bell:  
 So you make those kind of judgments in the street.

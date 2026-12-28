@@ -632,7 +632,7 @@ Well,
 So that's why I say the probability is pretty much zero that it's going to be dangerous.
 
 [01:26:02] Art Bell:  
-Do you ever worry that one day you'll wake up and you'll suddenly hear from some astronomer somewhere that oh my God we've just spotted two black holes within our area of responsibility, that appear to be headed for each other.
+Do you ever worry that one day you'll wake up and you'll suddenly hear from some astronomer somewhere that oh my God we've just spotted two black holes within our area of responsibility, that appear to be headed for each other?
 
 [01:26:19] Michio Kaku:  
 Well, I would worry more that they find a black hole that's headed our way that's wandering. Wandering black holes, as we discussed earlier, have been discovered, and they give you no warning. They creep up on you, and we were tracking one right now as it goes across the Milky Way galaxy, and that's kind of scary stuff because you would have no warning that a black hole is about to eat up your entire solar system. It would eat up the Earth and not even burp. It would eat up the Sun for that matter, and we have very little warning because it's invisible. The only way we know that these wandering black holes exist is because starlight is distorted as it moves, sort of like the predator when the predator in the movie moves across the background, it kind of distorts the background a little bit.
@@ -1187,7 +1187,7 @@ Vibrating strings. Professor, back up just a little bit. String theory. Can you 
 Well, first go to my website because I have articles on this. It's `mkaku.org`, `m-k-a-k-u.org`. We think that if you had a super microscope and compare into the electron or a neutrino, you would just see a rubber band. A rubber band, and it vibrates in one way, and we call that an electron. You tweak it, and it turns into a neutrino. You tweak it again, it turns into a quark. You tweak it again, and it turns into the hundreds of subatomic particles that we have discovered so far. So, musical notes-that's what we think neutrons and protons are, just different kinds of musical notes. So, physics is basically the laws of harmony of these vibrating rubber bands. Chemistry is, I think, what the melodies you can play on these vibrating strings. The universe is a symphony of strings, and the mind of God-the mind of God that Einstein wrote about eloquently for 30 years of his life-the mind of God is cosmic music resonating through 11-dimensional hyperspace. So, we actually have a candidate for the mind of God.
 
 [02:18:48] Art Bell:  
-So should I think of these strings like a I don't know like a harp, you know, parallel strings, parallel universes.
+So should I think of these strings like a I don't know like a harp, you know, parallel strings, parallel universes?
 
 [02:18:57] Michio Kaku:  
 We are what you see around us is the lowest octave, but there's a higher octave, and the higher octave we think is dark matter. So, what is dark matter? This invisible thing that holds the galaxy together. We think dark matter is nothing but a higher vibration, a higher vibration of the string. So, everything you see around you is basically the lowest vibration, and that's called the standard model. But beyond the standard model, the next set of vibrations we think is dark matter, and we think dark matter makes up most of the universe. So high school textbooks are wrong when they say the universe is mainly made out of atoms. Atoms only make up about 4% of the universe.

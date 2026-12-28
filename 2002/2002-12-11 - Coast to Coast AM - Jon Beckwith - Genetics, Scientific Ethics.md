@@ -653,7 +653,7 @@ So if a genetic testing van rolls into Pahrump, Nevada, and I have the opportuni
 One should be very careful about it. I mean, the problem with this is, of course, that that genetic test and the information you get from it could turn out to be very helpful to you. It may convince you to alter your lifestyles so that you have a better chance of surviving for a longer time. So the genetic information, at least in some cases, can be useful to you. In other cases, it can't at the present time because we don't have treatments or ways of avoiding problems.
 
 [01:17:54] Art Bell:  
-Well, at present levels of technology, should such van roll in? Would I be wiser to take that test or to say no, thank you.
+Well, at present levels of technology, should such van roll in? Would I be wiser to take that test or to say no, thank you?
 
 [01:18:03] Jon Beckwith:  
 I think if you can take the test, you should take it. If there is some reason to think that they, first of all, that the information would be useful to you, but in addition, I think one should look very carefully into who, what kind of privacy is associated with that information.

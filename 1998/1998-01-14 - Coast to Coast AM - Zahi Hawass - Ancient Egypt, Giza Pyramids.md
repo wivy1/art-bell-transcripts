@@ -59,7 +59,7 @@ So there could be something there that I would have certainly missed?
 I am sure of that.
 
 [00:04:53] Art Bell:  
-Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul, the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx.
+Ah. All right. In Graham Hancock's book, Zahi Hawass was quoted as saying that the Sphinx is the soul, the soul of Egypt. Doctor Hawass is portrayed as a man who derides the Edgar Cayce prophecies regarding the Sphinx. Wouldn't it be in his interest to find nothing that would prove the Egyptians did not build the Sphinx?
 
 [00:05:20] Zahi Hawass:  
 Oh, do you mean that maybe something like this would be found?

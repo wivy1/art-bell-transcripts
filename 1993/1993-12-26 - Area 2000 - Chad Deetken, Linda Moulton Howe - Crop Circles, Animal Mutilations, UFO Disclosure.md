@@ -85,7 +85,7 @@ Yeah, and in the long run, here we are sitting at the transition of centuries, a
 All right, Linda, as always, a wonderful report, and you generated plenty of questions with it too, things to think about.
 
 [00:21:50] Linda Moulton Howe:  
-Well, and when you start with Chad, who is a true friend and colleague, this spillover to the crop circles raises this interesting question that Colin Andrews, George Wingfield, and others three, four years ago said: Why is it that the English army seems to be, and that's not proven, but seems to be involved with creating hoaxes in the crop circles in order to convince the rest of the world that there's nothing to this phenomenon but a hoax? We know that the science says the hoax does not answer it. Why would the English military have been called into action to create something to cover it up.
+Well, and when you start with Chad, who is a true friend and colleague, this spillover to the crop circles raises this interesting question that Colin Andrews, George Wingfield, and others three, four years ago said: Why is it that the English army seems to be, and that's not proven, but seems to be involved with creating hoaxes in the crop circles in order to convince the rest of the world that there's nothing to this phenomenon but a hoax? We know that the science says the hoax does not answer it. Why would the English military have been called into action to create something to cover it up?
 
 [00:22:35] Art Bell:  
 You've really caught me by surprise. English army? How is the English army? How are they or were they involved, Linda?

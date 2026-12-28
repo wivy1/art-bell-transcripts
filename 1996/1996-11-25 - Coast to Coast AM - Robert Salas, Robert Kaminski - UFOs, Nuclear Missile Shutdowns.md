@@ -580,7 +580,7 @@ Well, I've also done one with Sightings.
 Sightings.
 
 [00:32:12] Robert Salas:  
-And that should be aired. probably around the first part of next year.
+And that should be aired probably around the first part of next year.
 
 [00:32:18] Art Bell:  
 Ah, so we're out ahead of Sightings. Good. Listen, the documents that you got back from the Freedom of Information request that you made-right-are those available?

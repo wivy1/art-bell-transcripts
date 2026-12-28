@@ -749,7 +749,7 @@ Now that's a very important statement. We're going to cover that in quite a bit 
 Right.
 
 [01:02:14] Art Bell:  
-So they're doing even weirder stuff than that. So who's to say that some of what you're running into might not have come from, I don't know, some government secret lab somewhere.
+So they're doing even weirder stuff than that. So who's to say that some of what you're running into might not have come from, I don't know, some government secret lab somewhere?
 
 [01:02:27] Roger Leir:  
 Well, let's look at the practicality of the situation. We all know that you know you could go to Oak Ridge Labs and you can buy any cockamamie isotope you want to get if you got the money to pay for it.

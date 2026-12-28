@@ -389,7 +389,7 @@ And you know, I've worked moonbounce, so I know what it sounds like.
 Well, are you going back to when they originally did it, or going back to coverage? You know, a video that you've seen since, because obviously they could have taken the delay out for presentation purposes later.
 
 [00:23:12] Wayne Green:  
-Mm-hmm. Right. Yeah, that's possible. One other factor, or a number of other factors. Sure. A ham friend of mine, who has written articles for me and I've known for many years, wrote and said, "Look, that I was the head of data processing for NASA back in the '70s, and that I was looking through one of the storerooms one day, looking for a tape that I could use, and I found one and I put it on to see what was on it.
+Mm-hmm. Right. Yeah, that's possible. One other factor, or a number of other factors. Sure. A ham friend of mine, who has written articles for me and I've known for many years, wrote and said, "Look, that I was the head of data processing for NASA back in the '70s, and that I was looking through one of the storerooms one day, looking for a tape that I could use, and I found one and I put it on to see what was on it."
 
 [00:23:47] Art Bell:  
 Yes.
@@ -3183,7 +3183,7 @@ Yep. Well, of course, I you know started out publishing ham magazines. Well, did
 But our educational system is not turning out people who have inculcated to them the kind of drive that it takes to go after all these things.
 
 [02:30:15] Wayne Green:  
-Well, we have an educational system, and I can go on for hours about that. That was developed on purpose by our religious leaders about 150 years ago to provide just that kind of a result. They took the Prussian military schools and replicated them over here, and then when the industrial revolution came along, they said, "Boy, this is great! We're able to take people, all kinds of people, and turn them out to be exactly the same. This is just what we need to run in our factories. But again, we're still doing it.
+Well, we have an educational system, and I can go on for hours about that. That was developed on purpose by our religious leaders about 150 years ago to provide just that kind of a result. They took the Prussian military schools and replicated them over here, and then when the industrial revolution came along, they said, "Boy, this is great! We're able to take people, all kinds of people, and turn them out to be exactly the same. This is just what we need to run in our factories." But again, we're still doing it.
 
 [02:30:56] Art Bell:  
 To believe this, it requires a belief in a gigantic, horrible conspiracy.

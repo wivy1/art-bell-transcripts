@@ -827,7 +827,7 @@ Right.
 DNA is computer tape, right? Instead of zeros and ones, it is ATCG, right? ATCG are four letters that corresponds to four amino acids, and so the computer tape would read instead of zero zero zero one one one one one, it would read AAA TTT GGG.
 
 [01:20:08] Art Bell:  
-But what is so elegant about the DNA configuration that you would see it as the basis for a computational system.
+But what is so elegant about the DNA configuration that you would see it as the basis for a computational system?
 
 [01:20:18] Michio Kaku:  
 Oh, because these zeros and ones represent numbers as well as instructions, and you can take DNA and let certain segments of DNA equal zero, other segments equal one. So this computer tape of ATCGATCG can be transformed into zero zero one one zero zero one one, and so this is how we take DNA, treat it as computer tape, cut it up, reformulate it, and allow it to make calculations.

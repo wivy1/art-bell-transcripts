@@ -704,7 +704,7 @@ Now, every day, the Okinawan press, the television stations would go out and the
 Yes, that's the standard procedure. That's the way governments work. That's the way military works. And anyone who's ever been involved in any intelligence agency will tell you that that's one of the first lessons that they learn is that if you deny things often enough, people will believe the denial, and that's the objective.
 
 [01:05:12] Art Bell:  
-Well, precisely. What is is it Linda Cortile, is that is is or is it Linda Cort, I guess Tile or Teal.
+Well, precisely. What is is it Linda Cortile, is that is is or is it Linda Cort, I guess Tile or Teal?
 
 [01:05:20] Marc Davenport:  
 It's not her real name. Budd Hopkins gave her that name to protect her true identity. Cortila, I think, is the way he pronounced.

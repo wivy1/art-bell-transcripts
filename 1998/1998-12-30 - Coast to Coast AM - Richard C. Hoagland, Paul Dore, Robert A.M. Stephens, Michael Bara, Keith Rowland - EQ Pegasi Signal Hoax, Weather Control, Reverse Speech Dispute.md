@@ -293,7 +293,7 @@ No.
 Okay. So why has Terry T. Rogers got an email on his website, which states that is why I said December the seventh? Now, who could that be?
 
 [00:15:35] Richard C. Hoagland:  
-Well, I have not followed Mister Rogers' website. In fact, I understand now his website has disappeared. What does that have to do with weeks earlier you telling Peter Gersten in print that you thought I was somehow behind this, which is ludicrous, absolutely ludicrous.
+Well, I have not followed Mister Rogers' website. In fact, I understand now his website has disappeared. What does that have to do with weeks earlier you telling Peter Gersten in print that you thought I was somehow behind this, which is ludicrous, absolutely ludicrous?
 
 [00:15:54] Paul Dore:  
 Well, that's well, answer the question.

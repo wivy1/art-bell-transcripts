@@ -1126,7 +1126,7 @@ I see. All right, I've got it. Very good. Thank you.
 Thank you.
 
 [01:25:32] Art Bell:  
-Take care. So lift all of the oceans and the ice caps. That would be something. What do you think we would find under the very deepest recesses of the ice, where they can only you know even core partially down. They can't go all the way. What do you think might be under some ancient civilization buried suddenly by ice? Probably. First-time caller line. You're on the air. Hi.
+Take care. So lift all of the oceans and the ice caps. That would be something. What do you think we would find under the very deepest recesses of the ice, where they can only you know even core partially down? They can't go all the way. What do you think might be under some ancient civilization buried suddenly by ice? Probably. First-time caller line. You're on the air. Hi.
 
 [01:26:02] Caller 22 (The Hammer):  
 Hi. How are you doing?

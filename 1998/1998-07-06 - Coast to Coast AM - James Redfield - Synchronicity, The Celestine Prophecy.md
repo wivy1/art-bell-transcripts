@@ -1967,7 +1967,7 @@ Ah, yes. I detect you're in a truck right now.
 Yep. Well, you have a good evening.
 
 [02:37:17] Art Bell:  
-All right. Thank you very much. Take care. A lot of truckers out there. We're going to do a night with truckers one night. I don't know when it's going to be exactly, but we're going to do that. As we are going to do a board op show pretty soon too. A lot of things in the works. We're also going to do a confession line. That's going to be pretty soon, maybe later on in the week. Not sure. I thought a confession line would be fun. What do you think would happen if I open a line, and I just give people an opportunity to confess something they have never told anybody else, something they really want off their chest. It'd be fun. West of the Rockies, you're on the air. Hello.
+All right. Thank you very much. Take care. A lot of truckers out there. We're going to do a night with truckers one night. I don't know when it's going to be exactly, but we're going to do that. As we are going to do a board op show pretty soon too. A lot of things in the works. We're also going to do a confession line. That's going to be pretty soon, maybe later on in the week. Not sure. I thought a confession line would be fun. What do you think would happen if I open a line, and I just give people an opportunity to confess something they have never told anybody else, something they really want off their chest? It'd be fun. West of the Rockies, you're on the air. Hello.
 
 [02:37:57] Caller 21 (Mark):  
 Hello, Art.

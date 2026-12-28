@@ -983,7 +983,7 @@ Okay, well I'm glad that we got a chance to address that. Now back to Hale-Bopp 
 Okay, Mr. Cooper.
 
 [01:17:48] Richard C. Hoagland:  
-Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning. why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same-
+Yeah, Mr. Cooper, when he rose above the signal to noise. First of all, Bill's background is fascinating. Naval intelligence. All right, that will become very, very apparent later on this morning: why naval intelligence is a key to solving finally to cracking this puzzle wide open. All right, he says something in that book, Pale Horse, which is the most perceptive thing he said. You can discount all the rest. He said after Roswell, which has been discussed on this show many, many times, people up to and including astronauts, Ed Mitchell, raised in Roswell, raises Roswell now to a new level, citing it as most likely to have happened, i.e., alien spacecraft crashes, U.S. government picks up pieces, hides same-
 
 [01:18:37] Art Bell:  
 Yep.

@@ -1974,7 +1974,7 @@ It will be with
 Somebody of the opposite sex.
 
 [02:12:39] Caller 49 (Jack):  
-Yeah, I think so. I'm not sure actually, but it will be. either someone they work with, or someone like that they would cause a conflict of interest, or something.
+Yeah, I think so. I'm not sure actually, but it will be either someone they work with, or someone like that they would cause a conflict of interest, or something.
 
 [02:12:53] Art Bell:  
 Okay, all right. It is duly recorded as number one oh one. First-time caller line, Neil in Springfield, Ohio. Welcome.

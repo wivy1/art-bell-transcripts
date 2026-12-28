@@ -494,7 +494,7 @@ They were very simple. There were no complex patterns, and then in 1990, suddenl
 Sure.
 
 [01:16:05] Robert Morning Sky:  
-And I thought, you know, what is interesting here is that the arrival of the Hale-Bopp comet was seven years after the crop circles began to get very dramatic. One of the circles, which or patterns, which seemed to be extremely out of place. It was out of context. It was extraordinary. as extraordinary to me as the Mandelbrot set, some of the other formations that have occurred. But one of the most dramatic was a series of snails. They were very clearly a snail with an elongated head and a tail and-
+And I thought, you know, what is interesting here is that the arrival of the Hale-Bopp comet was seven years after the crop circles began to get very dramatic. One of the circles, which or patterns, which seemed to be extremely out of place. It was out of context. It was extraordinary, as extraordinary to me as the Mandelbrot set, some of the other formations that have occurred. But one of the most dramatic was a series of snails. They were very clearly a snail with an elongated head and a tail and-
 
 [01:16:45] Art Bell:  
 Yes.

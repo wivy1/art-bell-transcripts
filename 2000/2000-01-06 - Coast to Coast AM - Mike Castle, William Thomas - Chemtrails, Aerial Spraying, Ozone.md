@@ -1014,7 +1014,7 @@ Three million trees.
 Here it is. Paris, AFP, reporting: three hundred million trees down in French storms. A catastrophe, in quotes. Yeah. It says two storms, which devastated France last week, destroyed about three hundred million trees, according to the National Forestry Office. It is a catastrophe, without president- precedent, rather, and that's the a quote from the ONF's technical director there.
 
 [01:41:09] Mike Castle:  
-Well, the point I'm going to make, Art, was that you know, three hundred million trees. How can you possibly constitute that into loss of a organism that does one thing to live and that absorbs CO2 and gives off oxygen. That would in fact have a major effect on the CO2 that is going to in fact be free in the atmosphere to be the continuum of the greenhouse gas process.
+Well, the point I'm going to make, Art, was that you know, three hundred million trees. How can you possibly constitute that into loss of a organism that does one thing to live and that absorbs CO2 and gives off oxygen? That would in fact have a major effect on the CO2 that is going to in fact be free in the atmosphere to be the continuum of the greenhouse gas process.
 
 [01:41:39] Art Bell:  
 Well, a lot of people would say and both, but yeah, both of you could comment on this. A lot of people suggest that the ozone loss cannot possibly have an effect on global warming or on our weather. I've heard that argument.

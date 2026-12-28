@@ -2337,7 +2337,7 @@ Why are the two of you? I'm curious. Why are the two of you deciding to come for
 Derrel, you want to have that one first?
 
 [02:24:45] Derrel Sims:  
-Well, okay. I was asked that question by a movie producer just recently. I can imagine. Wants to. There's an offer to make a movie based on some of the things I'm relating here in my life. And basically, what it amounts to is, he said, "Why are you coming forward with this kind of information? Why are you putting this finally in a book after 34 years of investigations, why are you coming forward with physical evidence? And he said, and I understand that there's a lot better evidence that you have, even than implants, as great as that stuff is. Why? And I said, well, I didn't think until this year that I could really make a case. I said, I think we can now.
+Well, okay. I was asked that question by a movie producer just recently. I can imagine. Wants to. There's an offer to make a movie based on some of the things I'm relating here in my life. And basically, what it amounts to is, he said, "Why are you coming forward with this kind of information? Why are you putting this finally in a book after 34 years of investigations, why are you coming forward with physical evidence?" And he said, and I understand that there's a lot better evidence that you have, even than implants, as great as that stuff is. Why? And I said, well, I didn't think until this year that I could really make a case. I said, I think we can now.
 
 [02:25:33] Art Bell:  
 I know that you work closely with Dr. Roger Leir, and we've had him on the air. And you told me something the other day, something that Dr. Leir is into that is new. What's he doing?

@@ -1910,7 +1910,7 @@ Bottom of the hours. Hold that thought. We'll be right back. Otherwise, it's goi
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers 702-727-1222, 702-727-1222 or use the wildcard line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [02:28:03] Art Bell:  
-Sean Morton is my guest. Hi everybody, I'm Art Bell. This is Coast to Coast AM, and yes, this is some heavy stuff-prediction, prophecy-and I don't know what to say. Just keep listening. If you're so inclined, if it scares you, turn it off. Here is a Sean, if you're there. Here is a fax. Hello, Art. Would you please ask your guest the following question: Did Lee Harvey Oswald killed Kennedy.
+Sean Morton is my guest. Hi everybody, I'm Art Bell. This is Coast to Coast AM, and yes, this is some heavy stuff-prediction, prophecy-and I don't know what to say. Just keep listening. If you're so inclined, if it scares you, turn it off. Here is a Sean, if you're there. Here is a fax. Hello, Art. Would you please ask your guest the following question: Did Lee Harvey Oswald killed Kennedy?
 
 [02:28:33] Sean David Morton:  
 No. Actually, can I expand on that just a bit?

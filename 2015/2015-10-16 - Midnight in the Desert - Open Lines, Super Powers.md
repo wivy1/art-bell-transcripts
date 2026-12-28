@@ -277,7 +277,7 @@ Yeah. Hi, Art. I had another comment, which is about you mentioned taking a long
 Oh yes.
 
 [00:29:19] Caller 5 (Mark):  
-But do you know that by definition every ride on Amtrak is a long ride because the train goes so slow.
+But do you know that by definition every ride on Amtrak is a long ride because the train goes so slow?
 
 [00:29:26] Art Bell:  
 Yeah, yeah, yeah. Well, this was the Canadian National Railway, and trust me, the scenery was so beautiful you didn't care about the speed.

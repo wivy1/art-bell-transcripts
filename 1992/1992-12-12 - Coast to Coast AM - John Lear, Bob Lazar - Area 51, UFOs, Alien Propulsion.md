@@ -92,7 +92,7 @@ Wouldn't that make sense?
 Yeah, I think it would.
 
 [00:15:25] Art Bell:  
-Okay, I've got a number of other things I want to cover with you. The Associated Press a couple of days ago, John, reported on a very close call for Earth. At first, I thought that it was an old report, but then they began to say, "As we slept last night, a 2-mile-wide asteroid passed within 2,000,000 miles of Earth, which they considered to be just close within a cosmic blink. And I note that in all of these, and there have been several instances like this lately, John. They always tell us about it after it has passed.
+Okay, I've got a number of other things I want to cover with you. The Associated Press a couple of days ago, John, reported on a very close call for Earth. At first, I thought that it was an old report, but then they began to say, "As we slept last night, a 2-mile-wide asteroid passed within 2,000,000 miles of Earth," which they considered to be just close within a cosmic blink. And I note that in all of these, and there have been several instances like this lately, John. They always tell us about it after it has passed.
 
 Can John, can you hold on a sec? We've got to do a break. Stand by. We'll get back to John Lear in just a moment. This is CBC and BRN.
 
@@ -271,7 +271,7 @@ Okay, Project Grudge, I believe, is a project that endeavors to what? Just
 [00:34:04] John Lear:  
 It's a collection of reports of sightings, and it was supposedly canceled by the Air Force in 1949 in favor of Project Blue Book. But in fact, it still continued. But anyway, he was able to document that yes, some of this stuff was true. So because he was so well schooled, he had at least two degrees, master's degrees, both of which were, I believe, from MIT, and because he had very powerful friends, namely Dr. Teller, he was able to get a job at EG&G local, or at least be interviewed by EG&G here in Las Vegas, and get a job up at the Nevada Test Site, specifically S-4, where they kept these saucers.
 
-And I'll never forget the night that he first came to my house. It was December 6, 1988. He sat down and I'm writing out some checks, and he says, "John, I saw a disc today." And I said, "What?" And he said, "I saw a disc." And I said, "Theirs or ours?" And he said, "Theirs." And I said, "Oh my gosh, did you go to the test site?" And he said, "Yeah." And I said, "Well, you know, what are you doing here? Don't jeopardize your clearance. You know, just find out what's going on and then tell us what. Now he says you've taken a lot of flack over this, and I wanted to tell you that I saw it. It's all true. I know what the state of the technology is. It's not ours. It came from somewhere else, and that was about it.
+And I'll never forget the night that he first came to my house. It was December 6, 1988. He sat down and I'm writing out some checks, and he says, "John, I saw a disc today." And I said, "What?" And he said, "I saw a disc." And I said, "Theirs or ours?" And he said, "Theirs." And I said, "Oh my gosh, did you go to the test site?" And he said, "Yeah." And I said, "Well, you know, what are you doing here? Don't jeopardize your clearance. You know, just find out what's going on and then tell us what." Now he says you've taken a lot of flack over this, and I wanted to tell you that I saw it. It's all true. I know what the state of the technology is. It's not ours. It came from somewhere else, and that was about it.
 
 He worked up there for about four months until one night he invited us out to look at one of the test site, one of the test flights. And this was like April 6th of 1989. We were on legal. We were legally on BLM land watching this thing, but we got caught by security guards up there who harassed us for a little while. And the upshot of the thing was that they called him in the next day, and he decided not to go back to work.
 
@@ -294,7 +294,7 @@ All right. I remember, John, an NBC report one night. I think it was Connie Chun
 I don't remember that specific one, but there have occasionally been reports like that. But you don't usually see it on the major networks in a news format. You usually see it on the shows like Sightings and Unsolved Mysteries and that type of stuff.
 
 [00:38:44] Art Bell:  
-All right. What does John know? It goes on in the fax about the daily visit of a UFO in Mexico City. It's been going on for a couple of years now, and the only TV show to air this has been Sightings. What gives? Does he know why the news media has been kept quiet about this one.
+All right. What does John know? It goes on in the fax about the daily visit of a UFO in Mexico City. It's been going on for a couple of years now, and the only TV show to air this has been Sightings. What gives? Does he know why the news media has been kept quiet about this one?
 
 [00:39:02] John Lear:  
 I don't think. Again, I don't think the news media is kept quiet. There's certainly a lot of film where it started is about six months ago. There was an eclipse of the sun that could be viewed from Mexico City, and it just happened. Everybody had his video camera out filming the eclipse of the sun. Well, for some reason, there happened to be a lot of flying saucers out, and they got tremendous shots of these things. There was over 100 videotapes collected by Lee Elders, who went down there and started contacting everybody that had them. He worked with the essentially the Mike Wallace of the 60 Minutes of Mexico, and they collected this, brought it back, and put it on Sightings. But as far as major networks, you know what you want them to do. Say, you know, here's a flying saucer. It's been seen in Mexico City. You know.
@@ -1279,7 +1279,7 @@ Yeah?
 It could. Yes. It has been done. I mean, we don't. I don't know whether we possess the technology to do it, but certainly someone has it.
 
 [01:58:11] Art Bell:  
-Would you endeavor do it.
+Would you endeavor do it?
 
 [01:58:15] John Lear:  
 It's interesting how it works. You could do go forward, but then you'd have to come back. So I don't know whether, unless I could come back, whether I'd want to go forward in time.

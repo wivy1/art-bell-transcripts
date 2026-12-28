@@ -1522,7 +1522,7 @@ Well,
 Let's face it. If it would give you in your career a really serious edge, it might not be something that you would talk about with your colleagues or those who are presently teaching you. You wouldn't talk about it, but you would sure as heck use it.
 
 [01:26:51] Caller 1:  
-Yeah, yeah, yeah. How how would I go about you know learning how to do this? How would I you know tap into that source. All right. I don't know how.
+Yeah, yeah, yeah. How how would I go about you know learning how to do this? How would I you know tap into that source? All right. I don't know how.
 
 [01:27:01] Art Bell:  
 It's a good basic question. And in other words, if she wanted to learn, Beverly, start to learn. Where does a person begin? How?

@@ -578,7 +578,7 @@ I do not believe that the Bible I believe teaches there are two cases where the 
 There are those who say the Antichrist is alive on Earth now. Do you believe that may be so?
 
 [00:56:20] Bob Larson:  
-I believe indeed it may be so. Though I think that kind of speculation is a little dangerous because you know we don't want to get ourselves into a trap. If he isn't of causing people to fall away from faith when he didn't show up, but personally, just in my historical view of culture and life as it is, and in my view as an exorcist, I have to believe that he is the outbreak of evil that we see now. You alluded to it earlier. I mean, when was there a time when people would go postal when you know your worker on the computer next door walks in the following day and puts a bullet through your brain.
+I believe indeed it may be so. Though I think that kind of speculation is a little dangerous because you know we don't want to get ourselves into a trap. If he isn't of causing people to fall away from faith when he didn't show up, but personally, just in my historical view of culture and life as it is, and in my view as an exorcist, I have to believe that he is the outbreak of evil that we see now. You alluded to it earlier. I mean, when was there a time when people would go postal when you know your worker on the computer next door walks in the following day and puts a bullet through your brain?
 
 [00:57:00] Art Bell:  
 Only now,
@@ -995,7 +995,7 @@ Yeah. Yeah, I.
 You know, I had a number of questions popping up on my computer screen about people speaking in languages. There you are. Oh my! In every case so far, I would have to say, you know, if somebody's faking this, I can't even imagine how they could do that. These voices do not sound human.
 
 [01:31:50] Bob Larson:  
-Well, and keep in mind, you're hearing just a handful of hundreds of examples, and a small portion of what may have gone on for an hour, and that this has been witnessed hundreds of times in scores of cities all over America in front of thousands and thousands of people. I it amuses me when people say, "Oh, you know, he these people are paid actors, or he sets these people up because the infrastructure to organize all of that in all these cities would be monumental and impossible. And after all of this time and the thousands of people, somebody surely would have broken the silence by now and said, "Oh, this was an actor."
+Well, and keep in mind, you're hearing just a handful of hundreds of examples, and a small portion of what may have gone on for an hour, and that this has been witnessed hundreds of times in scores of cities all over America in front of thousands and thousands of people. I it amuses me when people say, "Oh, you know, he these people are paid actors, or he sets these people up" because the infrastructure to organize all of that in all these cities would be monumental and impossible. And after all of this time and the thousands of people, somebody surely would have broken the silence by now and said, "Oh, this was an actor."
 
 [01:32:32] Art Bell:  
 Sure, oh, absolutely.

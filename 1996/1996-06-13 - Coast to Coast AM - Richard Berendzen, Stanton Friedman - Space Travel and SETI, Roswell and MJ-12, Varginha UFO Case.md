@@ -824,7 +824,7 @@ From the Great American Southwest, I bid you good morning. I'm Art Bell. My gues
 Sure.
 
 [01:21:48] Art Bell:  
-Shamelessly, but you're fascinating. Here are a couple of kind of far-out questions by fax. One is: It is interesting. Is it possible that Nostradamus and others in his category, in your view, could possibly see events ahead in time, things that lie ahead for us.
+Shamelessly, but you're fascinating. Here are a couple of kind of far-out questions by fax. One is: It is interesting. Is it possible that Nostradamus and others in his category, in your view, could possibly see events ahead in time, things that lie ahead for us?
 
 [01:22:10] Richard Berendzen:  
 No, I certainly don't think so. I know that there are people who do believe that, there are many books that have been written about it. But what you don't normally hear about are all the predictions that Nostradamus or anyone else made that didn't work.

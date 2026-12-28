@@ -358,7 +358,7 @@ Right,
 Thinness. They had to thin your blood.
 
 [00:33:50] Dannion Brinkley:  
-Well, they have to put it to where it won't clot. See, your blood has clotting capabilities, and that's a lot to do with what heart disease is and heart problems. And like where a lot of Americans are, I had to experience that, so that I knew how to talk about love in the heart and the body. I get really philosophical now, Art, because after this third one, there are things that I can just forget and really put into my life a focus in a place of where I don't have to wonder about it. I know after the third time that's how it works. Now, how can I best put this information out so that people can use it and grow from it in their everyday lives and not have to die to it three times like the fool I am keeps having to.
+Well, they have to put it to where it won't clot. See, your blood has clotting capabilities, and that's a lot to do with what heart disease is and heart problems. And like where a lot of Americans are, I had to experience that, so that I knew how to talk about love in the heart and the body. I get really philosophical now, Art, because after this third one, there are things that I can just forget and really put into my life a focus in a place of where I don't have to wonder about it. I know after the third time that's how it works. Now, how can I best put this information out so that people can use it and grow from it in their everyday lives and not have to die to it three times like the fool I am keeps having to?
 
 [00:34:34] Art Bell:  
 When you returned the first time, you had psychic ability thrust upon you.

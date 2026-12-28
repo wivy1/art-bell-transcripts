@@ -965,7 +965,7 @@ Would you really want to do that?
 Well, I think they should have just let it. He's lucky really to be alive because that cop during that chase saved his life. He was going to kill himself.
 
 [01:04:22] Art Bell:  
-Well, you know what? Most people with a gun in their hands and the will to kill themselves. do. You know what I'm saying?
+Well, you know what? Most people with a gun in their hands and the will to kill themselves do. You know what I'm saying?
 
 [01:04:34] Caller 13 (Curtis):  
 Yeah, and I'm wondering why that was never let into evidence, that phone call, because he sounded guilty.

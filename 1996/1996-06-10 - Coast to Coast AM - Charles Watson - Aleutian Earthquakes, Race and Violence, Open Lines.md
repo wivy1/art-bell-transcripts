@@ -3215,7 +3215,7 @@ In what way we're superior?
 Yes.
 
 [02:53:37] Caller 38 (Steve):  
-Intellectually, academically, innovatively. politically, spiritually.
+Intellectually, academically, innovatively, politically, spiritually.
 
 [02:53:48] Art Bell:  
 So, in almost every way.

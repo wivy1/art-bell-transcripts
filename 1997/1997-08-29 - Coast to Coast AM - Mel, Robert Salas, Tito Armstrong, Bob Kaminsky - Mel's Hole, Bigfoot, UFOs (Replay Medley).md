@@ -1706,7 +1706,7 @@ Mm-hmm. And of course, real quick, rationalized in your mind, it's just a tree. 
 Of course.
 
 [01:16:24] Caller 13 (Dan Doty):  
-And then I brought it back, and there's just an empty space between the trees where this thing was. They said, "Oh my God! It is! It was one of them.
+And then I brought it back, and there's just an empty space between the trees where this thing was. They said, "Oh my God! It is! It was one of them."
 
 [01:16:30] Art Bell:  
 Did you see it well enough to describe it at that point, or were you in shock?

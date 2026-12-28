@@ -56,7 +56,7 @@ Join the rest of our folks who were out there doing their demonstrating thing. W
 Yes,
 
 [00:08:04] Richard C. Hoagland:  
-You have rainstorms, and in fact that was part of the weather front that precluded the launch on Wednesday. The demonstration had dwindled from about fifty some people down to maybe a dozen. who was still there waiting for us to show up, which we did. And one of those people was the head of security for the Kennedy Space Center, who, when I got out of the car after a few minutes, came up to me and asked me if he could have my autograph. And I thanked him for being very gracious to our people. And he was dressed all in black with a very bright, shiny gold-looking badge.
+You have rainstorms, and in fact that was part of the weather front that precluded the launch on Wednesday. The demonstration had dwindled from about fifty some people down to maybe a dozen who was still there waiting for us to show up, which we did. And one of those people was the head of security for the Kennedy Space Center, who, when I got out of the car after a few minutes, came up to me and asked me if he could have my autograph. And I thanked him for being very gracious to our people. And he was dressed all in black with a very bright, shiny gold-looking badge.
 
 [00:08:42] Art Bell:  
 Man in black.

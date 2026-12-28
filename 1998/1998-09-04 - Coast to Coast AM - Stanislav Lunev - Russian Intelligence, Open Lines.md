@@ -1196,7 +1196,7 @@ No, just now there are tens of thousands of people who are existing on so-called
 Jurassic Park style,
 
 [01:42:14] Stanislav Lunev:  
-Yes. They of course trying to make business by cheating people, lying somewhere and everywhere and to everybody. But what can you expect from country which under control of more than strange government, under control of absolutely unresponsible people.
+Yes. They of course trying to make business by cheating people, lying somewhere and everywhere and to everybody. But what can you expect from country which under control of more than strange government, under control of absolutely unresponsible people?
 
 [01:42:39] Art Bell:  
 Well, we hear rumors in the United States of 100 Russian suitcase-sized nuclear weapons. That 100 of those are someplace, and of course, with all the money trouble in Russia, we worry that other nuclear weapons have left Russia and are going to the hands of terrorists around the world. Do you believe that is happening?

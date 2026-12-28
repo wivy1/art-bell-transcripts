@@ -1295,7 +1295,7 @@ That's a good question, and I don't have the numbers to answer it tonight. We're
 Right.
 
 [01:31:19] Richard C. Hoagland:  
-And that's not easy because NASA's got some of this data, and the strong suspicion is that NASA knows, or some part of NASA knows this, and is hiding those numbers and that evidence as well as images of artificial stuff. So it's very hard to get good trustworthy data. Let me give you an example. How many times have you had people come on your show and talk about the changing Schumann resonance. Gregg Braden.
+And that's not easy because NASA's got some of this data, and the strong suspicion is that NASA knows, or some part of NASA knows this, and is hiding those numbers and that evidence as well as images of artificial stuff. So it's very hard to get good trustworthy data. Let me give you an example. How many times have you had people come on your show and talk about the changing Schumann resonance? Gregg Braden.
 
 [01:31:44] Art Bell:  
 Many times.

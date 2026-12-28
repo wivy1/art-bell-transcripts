@@ -82,7 +82,7 @@ Well, my reaction is I wasn't too impressed with it. It seems like debunking is 
 Yep.
 
 [00:06:36] Robert Raith:  
-I've never heard about it. You know, Bob Kiviat did mention it on the show. How? I mean, how do I know exactly and truly, what relationship it had with the actual alien autopsy that we all viewed and the one that we all know about.
+I've never heard about it. You know, Bob Kiviat did mention it on the show. How? I mean, how do I know exactly and truly, what relationship it had with the actual alien autopsy that we all viewed and the one that we all know about?
 
 [00:06:53] Art Bell:  
 That's correct. Doctor?

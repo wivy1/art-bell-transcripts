@@ -1869,7 +1869,7 @@ Oh, really?
 Originally, yep.
 
 [01:47:48] Caller 26 (Paul):  
-Well, and I guess Chris had a whole bunch of surprises when he landed here because you know the way I understand it is the Indians, the Native Americans, populated the land and they landed at Plymouth Rock and they said, "Move over, move over, and move over, and move over, move over, and ended up over on Alcatraz.
+Well, and I guess Chris had a whole bunch of surprises when he landed here because you know the way I understand it is the Indians, the Native Americans, populated the land and they landed at Plymouth Rock and they said, "Move over, move over, and move over, and move over, move over," and ended up over on Alcatraz.
 
 [01:48:03] Caller 26 (Paul):  
 Well,
@@ -2468,7 +2468,7 @@ Yeah, absolutely.
 All right, good. Both of you stay right there, and we'll be right back. This should be interesting. Boy, it's some country we've got on our hands today, Ed.
 
 [02:19:00] Art Bell:  
-Now here's a little love letter from the other side, Senor Bell. It says, "Now you know what us minorities have been complaining about for more than 10,000 years. We have taken white men's jobs, their women, and even part of their country, but they won't change their hateful ways. PSAs don't seem to help either. They're closed-minded and intolerant, and it can't be tolerated. After hearing this show tonight, seems like total extermination of the white race is the only solution for racism, bigotry, and anti-Semitism. Do you see any other way? The Jews have the right idea. Are we ready to fire up the ovens, Bonus Deus, Pedro? From Alaska and LA, you're back on the air again.
+Now here's a little love letter from the other side, Senor Bell. It says, "Now you know what us minorities have been complaining about for more than 10,000 years. We have taken white men's jobs, their women, and even part of their country, but they won't change their hateful ways. PSAs don't seem to help either. They're closed-minded and intolerant, and it can't be tolerated. After hearing this show tonight, seems like total extermination of the white race is the only solution for racism, bigotry, and anti-Semitism. Do you see any other way? The Jews have the right idea. Are we ready to fire up the ovens, Bonus Deus, Pedro?" From Alaska and LA, you're back on the air again.
 
 [02:19:43] Caller 35 (Leonard):  
 Yeah, you started to make a statement there. I'd like for you to go ahead and make your point. Hello,

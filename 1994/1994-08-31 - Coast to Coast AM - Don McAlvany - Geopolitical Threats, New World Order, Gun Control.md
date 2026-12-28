@@ -767,7 +767,7 @@ Part of the agenda of the establishment has been to normalize relations with Cub
 I think that out of this whole thing could come negotiations between the Clinton State Department and the Castro government, and that before it's all over, I think that this thing could go the opposite direction, and you could see a relaxing of tensions between Cuba and America, and indeed an opening up of relations between the two. That is one of their goals. I know that that is one of the goals of the Clinton administration.
 
 [01:31:28] Art Bell:  
-Well, isn't it a little strange that we're going to go to New York and negotiate with Castro one subject only, supposedly, and that is getting Castro to, in effect, clamp down and and stop what's going on.
+Well, isn't it a little strange that we're going to go to New York and negotiate with Castro one subject only, supposedly, and that is getting Castro to, in effect, clamp down and and stop what's going on?
 
 [01:31:40] Don McAlvany:  
 And stop the people from getting out.

@@ -593,7 +593,7 @@ With whole sections of the Great Lakes actually freezing. That's what will happe
 Extremes on both ends
 
 [01:44:19] Sean David Morton:  
-And of course, and as this swings back and forth, it's going to affect the food supply directly. I mean, and nobody's really talking about what's going to happen with food. And I mean, how many times can you have these farmers just get kicked in the teeth over and over and over again and lose, you know, lose bees.
+And of course, and as this swings back and forth, it's going to affect the food supply directly. I mean, and nobody's really talking about what's going to happen with food. And I mean, how many times can you have these farmers just get kicked in the teeth over and over and over again and lose, you know, lose bees?
 
 [01:44:36] Art Bell:  
 Well, that's right. I mean, we feed ourselves and we feed the world.

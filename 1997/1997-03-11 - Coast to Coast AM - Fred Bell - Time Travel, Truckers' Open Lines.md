@@ -798,7 +798,7 @@ That's where they began to they began to make these magnetic readings on the shi
 Right?
 
 [00:45:43] Fred Bell:  
-And changes. over a distance over a distance of the ship during this condition. In other words, maybe the first 2 feet of the ship would be a certain Gauss reading, and the next 10 feet would be another Gauss reading.
+And changes over a distance over a distance of the ship during this condition. In other words, maybe the first 2 feet of the ship would be a certain Gauss reading, and the next 10 feet would be another Gauss reading.
 
 [00:45:55] Art Bell:  
 Ah huh.

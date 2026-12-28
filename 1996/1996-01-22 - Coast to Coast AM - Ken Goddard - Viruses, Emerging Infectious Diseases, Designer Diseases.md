@@ -1599,7 +1599,7 @@ Well, I- let me add an added part to this whole thing, which-
 Remembering you've got to live in Oregon.
 
 [01:07:10] Ken Goddard:  
-Oh yeah, that's sure. They know how to find me here. There's an interesting twist to all that, which is the barred owl. The barred owl is a bigger, faster, stronger owl, sort of a turbo owl, if you will. And if we do nothing, absolutely nothing as humans, the barred owl is probably going to drive the spotted owl to extinction. by mating with it and creating hybrids, or just simply driving out the territory. So one of the interesting questions should we be out there as federal wildlife law enforcement officers, our shotguns shooting every barred owl we can to protect one endangered species and thereby create another one?
+Oh yeah, that's sure. They know how to find me here. There's an interesting twist to all that, which is the barred owl. The barred owl is a bigger, faster, stronger owl, sort of a turbo owl, if you will. And if we do nothing, absolutely nothing as humans, the barred owl is probably going to drive the spotted owl to extinction by mating with it and creating hybrids, or just simply driving out the territory. So one of the interesting questions should we be out there as federal wildlife law enforcement officers, our shotguns shooting every barred owl we can to protect one endangered species and thereby create another one?
 
 [01:07:52] Art Bell:  
 Ah, well, actually, there is a little politician in you, isn't there?

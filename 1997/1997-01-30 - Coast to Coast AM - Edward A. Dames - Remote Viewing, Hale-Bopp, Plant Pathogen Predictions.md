@@ -1981,7 +1981,7 @@ Might be.
 The efficacy of that, then? I mean, you must have considered it.
 
 [02:32:06] Ed Dames:  
-Yes, I have. But why should that 5% stop the 95% from having survival information for themselves and their family.
+Yes, I have. But why should that 5% stop the 95% from having survival information for themselves and their family?
 
 [02:32:20] Art Bell:  
 That's a good answer. Wildcard line, you're on the air with Major Ed Dames. Good evening, morning, actually. Hello.

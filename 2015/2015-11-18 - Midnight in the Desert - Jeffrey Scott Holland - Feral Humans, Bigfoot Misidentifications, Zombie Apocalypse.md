@@ -947,7 +947,7 @@ Two, and it applies to Friday night, Saturday morning, and so you're telling me 
 Yeah, yeah, I kind of broke that rule a little bit, so I was having trouble linking up to. But I was hearing two different shows at the same time, and one was talking about the zombie apocalypse, and while I heard you talking about the you know being in the top 25.
 
 [01:14:31] Art Bell:  
-Well, do you realize being in the impaired condition that you're in right now, if there was a zombie apocalypse, you sir would be one of its first victims.
+Well, do you realize being in the impaired condition that you're in right now, if there was a zombie apocalypse, you sir would be one of its first victims?
 
 [01:14:41] Caller 5:  
 Actually, I believe the zombie apocalypse has been upon us for quite a while. Every time I see a new iPhone released, I know we're in the zombie apocalypse.

@@ -1088,7 +1088,7 @@ And trying to arrange bond for one of the Freemen here, so they have written at 
 Okay, that's a specific. Beyond that, no driver's licenses, no license plates, no paying federal income tax.
 
 [01:23:47] Caller 15:  
-Well, that's what the check was. There was one of the Freemen that live in the county here had been cited on numerous traffic violations. no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to post his bond here in this county.
+Well, that's what the check was. There was one of the Freemen that live in the county here had been cited on numerous traffic violations: no license plates, like what you say, and fake driver's license or no driver's license or whatsoever, and they did in fact pass a bad check or attempt to post his bond here in this county.
 
 [01:24:14] Art Bell:  
 Well, what is your attitude about what they're doing? Simple, straightforward. They are breaking the law.

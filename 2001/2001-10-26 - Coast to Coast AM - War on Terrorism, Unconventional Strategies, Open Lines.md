@@ -184,7 +184,7 @@ Well, yeah, that's what I mean, us. Yes. Well, load the aircraft carriers with c
 Another dung drop.
 
 [00:18:30] Caller 3 (Tom):  
-But this one would be literal, since they have decidedly declared holy war on us. Why should we be respectful of their religious ethic, such as it is.
+But this one would be literal, since they have decidedly declared holy war on us. Why should we be respectful of their religious ethic, such as it is?
 
 [00:18:42] Art Bell:  
 Pork, pork fat.

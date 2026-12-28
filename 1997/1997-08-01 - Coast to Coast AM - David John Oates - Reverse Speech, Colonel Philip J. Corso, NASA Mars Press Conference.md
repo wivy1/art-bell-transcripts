@@ -2287,7 +2287,7 @@ Oh yeah. Well, here's one I found on Hillary Clinton on the Larry King show, and
 We're also very pleased by everything that he's been able to do, and we've loved being here. So you know, it's kind of Washington way. Balances it way. It helps out.
 
 [02:31:22] David John Oates:  
-And she says, "Bless the ale. This is the life.
+And she says, "Bless the ale. This is the life."
 
 [02:31:26] Hillary Clinton (reversed recording):  
 Bless the ale. This is no idea. Bless the ale. This the life,

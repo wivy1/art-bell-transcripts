@@ -824,7 +824,7 @@ So you had some of the best minds in the world at that time working on the proje
 [00:59:31] Al Bielek:  
 That is correct, and the Institute was renowned then for being a think tank. It is no longer. It is. We'll go into what it does now. It's still there. It still exists, but it is not doing the same kind of work. It did many research projects at that time, privately funded. The invisibility study was supported by Navy grants and research money, but it was a private research project and was not classified at that time.
 
-By 1936, they had their first hardware test, was partly successful. which was enough indication that they were getting results to continue their research in that direction. And they continued with this until 1940, when they had a fully successful test at the Brooklyn Navy Yard with a small tender.
+By 1936, they had their first hardware test, was partly successful, which was enough indication that they were getting results to continue their research in that direction. And they continued with this until 1940, when they had a fully successful test at the Brooklyn Navy Yard with a small tender.
 
 [01:00:12] Art Bell:  
 Well, I assume before they tested on a ship that they were testing on smaller objects in a lab environment, isn't that correct?

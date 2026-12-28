@@ -725,7 +725,7 @@ My God, what a terrible responsibility to be the last one to speak the language 
 She's yes, it is.
 
 [00:53:29] Art Bell:  
-Listen, I want to run something by you that somebody sent me, and I can't get out of my mind. You just spoke about all the problems going on in the schools and with the young people, and somebody faxed last night. Why is it not reasonable to consider that the behavior of the whales and the dolphins, seemingly suicidal, inexplicable, beaching themselves, killing themselves? They're mammals. Why is it not reasonable to conclude that we are being affected by whatever it is that's affecting them.
+Listen, I want to run something by you that somebody sent me, and I can't get out of my mind. You just spoke about all the problems going on in the schools and with the young people, and somebody faxed last night. Why is it not reasonable to consider that the behavior of the whales and the dolphins, seemingly suicidal, inexplicable, beaching themselves, killing themselves? They're mammals. Why is it not reasonable to conclude that we are being affected by whatever it is that's affecting them?
 
 [00:54:06] Robert Ghost Wolf:  
 Are you asking me why it's not conceivable?

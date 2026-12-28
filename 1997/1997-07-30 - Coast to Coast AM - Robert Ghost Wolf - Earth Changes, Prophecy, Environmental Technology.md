@@ -205,7 +205,7 @@ And they're saying, well, they're becoming vicious. They're fighting with each o
 There is a true, profound, basic change going on,
 
 [00:21:38] Robert Ghost Wolf:  
-And one of the things that I remember a Hopi elder saying to me once. He said, "One day when the final day is coming, says you'll be taking a picnic, and the rabbits will turn around and attack you. And it was just a few weeks ago that we heard a story about some children down in Arizona being attacked by coyotes. I mean, it's never been heard of. Coyotes usually a mile away from people.
+And one of the things that I remember a Hopi elder saying to me once. He said, "One day when the final day is coming, says you'll be taking a picnic, and the rabbits will turn around and attack you." And it was just a few weeks ago that we heard a story about some children down in Arizona being attacked by coyotes. I mean, it's never been heard of. Coyotes usually a mile away from people.
 
 [00:22:00] Art Bell:  
 Oh, they don't like people at all. The coyotes out here, the yotes out here, are very shy, and they will go way out of their way to get out of your way, or at least that's the way it's always been. And I hope it stays that way here because we got a lot of them. Robert, hold on, we're at the bottom of the hour. When we come back, I want to ask you about something called the ghost dance. All right?

@@ -67,7 +67,7 @@ Why do you think something that is a story and making headlines there in this ar
 Because that 1991 tabloid story about Doug and Dave being the answer to the crop circle mystery that was carried by all of our networks and CNN and Time and Newsweek and The New York Times and all of that, accepted that those two old men were responsible for the mystery when it was very clear that since the phenomenon was worldwide, had been reported in up to 20 some countries in 1990, I think it was, yeah, the year 1990 and going into 1991, those two men were not responsible for the entire phenomenon. But the media bought that story, and once the media quote mainstream media has bought the hoax theory, then they don't go back to cover it.
 
 [00:07:15] Art Bell:  
-Well, isn't it worth asking Linda, why we have these serious questions, formations, cattle mutilations, all the rest of it that absolutely cannot be explained, and the media deals with those stories, and then along comes one hoax story, they buy it hook, line, and sinker.
+Well, isn't it worth asking Linda, why we have these serious questions, formations, cattle mutilations, all the rest of it that absolutely cannot be explained, and the media deals with those stories, and then along comes one hoax story, they buy it hook, line, and sinker?
 
 [00:07:34] Linda Moulton Howe:  
 Right, and it's like one of the ranchers in Alabama last year that I interviewed for my new documentary said to me, "It's denial, Linda. Denial is a coping mechanism for people. It's much easier to deny it than it is to face the fact that some very strange kind of intelligence is interacting with our planet."

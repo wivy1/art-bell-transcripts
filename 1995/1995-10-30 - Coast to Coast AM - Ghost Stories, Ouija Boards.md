@@ -2882,7 +2882,7 @@ You're an agnostic.
 No, an agnostic is just a gutless atheist. I've always thought. But I'm listening to your show again, and this is bringing up stuff that there's things I don't know.
 
 [02:47:01] Art Bell:  
-Yeah, that's the whole point. I mean, how can you listen to this? You know, these are serious stories. As you know, I treat it seriously, and so my callers do. And how can you listen to this and not become a gutless atheist.
+Yeah, that's the whole point. I mean, how can you listen to this? You know, these are serious stories. As you know, I treat it seriously, and so my callers do. And how can you listen to this and not become a gutless atheist?
 
 [02:47:18] Caller 28:  
 Well, yeah, exactly right. I don't believe everyone who calls your show is a liar. They're not. These things are stuff that happen.

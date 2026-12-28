@@ -850,7 +850,7 @@ But that isn't the theory of the steady state theorem. Is that everything should
 Yes, indeed, things are changing. But as I explained, it doesn't totally rule out the steady state theory. I mean, there could be oscillations within oscillations, and so forth.
 
 [01:30:29] Adair Butchins:  
-That is interesting because it brings us to the theory of inflation. That is a very interesting point. If you want me to go on about inflation. that does give some kind of oscillation, and it brings us back to the steady state theorem, but in a completely different way.
+That is interesting because it brings us to the theory of inflation. That is a very interesting point. If you want me to go on about inflation, that does give some kind of oscillation, and it brings us back to the steady state theorem, but in a completely different way.
 
 [01:30:59] Art Bell:  
 You seem to be describing all of these theories very elegantly, but I haven't yet reached and understood why you wrote about them all. What point you're trying to make, or what you personally believe, or what you were trying to drive home with the book that you wrote? What conclusions were you coming to?

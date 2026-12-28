@@ -332,7 +332,7 @@ Well, do you get what I where I'm going here?
 I understand where you're coming from.
 
 [00:44:27] Art Bell:  
-How do we know that people don't get stop, turn around, face the monster, as you have instructed, and get torn from limb to limb, and we simply read about them next day as the poor soul who died in their sleep.
+How do we know that people don't get stop, turn around, face the monster, as you have instructed, and get torn from limb to limb, and we simply read about them next day as the poor soul who died in their sleep?
 
 [00:44:41] Jim Fregia:  
 They died a horrible death.

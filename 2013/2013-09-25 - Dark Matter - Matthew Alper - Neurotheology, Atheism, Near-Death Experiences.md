@@ -626,7 +626,7 @@ Right, right. Well, they're as spiritual as everyone, and even for instance in C
 So it's like you know, you can only suppress instinct so far. Eventually, the animal in man will emerge somehow, and this is part of the animal man to be a religious animal.
 
 [01:06:35] Art Bell:  
-You've got your first love letter here. T wants to know. I'd like to know. Is it a prerequisite of atheism to be such a condescending, self-righteous ass.
+You've got your first love letter here. T wants to know. I'd like to know. Is it a prerequisite of atheism to be such a condescending, self-righteous ass?
 
 [01:06:48] Matthew Alper:  
 No, that's just me.

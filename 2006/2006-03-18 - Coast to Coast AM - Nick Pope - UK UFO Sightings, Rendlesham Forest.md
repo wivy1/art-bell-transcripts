@@ -1972,7 +1972,7 @@ Yeah, that's entirely correct. Yes, there are various things that I can't go int
 Correct. There's no implication through that. I assume you were never briefed at any time during your tenure about the existence or even the possibility of extraterrestrial intelligence outside of our Earth, through physical or tangible or communicative evidence.
 
 [01:56:24] Nick Pope:  
-No, I never had a briefing that said we know these things are real. I never was shown any artifact and was told this came from a craft. Now, I did have a briefing where certainly some people in the Defence Intelligence Staff spoke quite openly about the possibilities of these things being extraterrestrial, but they didn't. That briefing was not given from a point of view of we know, but it was more a speculative look. What else could it be with some of these things.
+No, I never had a briefing that said we know these things are real. I never was shown any artifact and was told this came from a craft. Now, I did have a briefing where certainly some people in the Defence Intelligence Staff spoke quite openly about the possibilities of these things being extraterrestrial, but they didn't. That briefing was not given from a point of view of we know, but it was more a speculative look. What else could it be with some of these things?
 
 [01:57:00] Art Bell:  
 Well, you said there was somebody in your position previous to yourself, right?
@@ -2134,7 +2134,7 @@ I wonder. I wonder. I wonder, Nick, if you had seen one and you had become publi
 Yes, I don't know, but of course I'm not doing that job now. So, you know, it would be interesting to see.
 
 [02:06:43] Art Bell:  
-Do you think you could have if you had seen something, for example, as that caller has seen, and I have seen at that, you know, that close, so that you were really seeing it.
+Do you think you could have if you had seen something, for example, as that caller has seen, and I have seen at that, you know, that close, so that you were really seeing it?
 
 [02:06:53] Nick Pope:  
 Yes.

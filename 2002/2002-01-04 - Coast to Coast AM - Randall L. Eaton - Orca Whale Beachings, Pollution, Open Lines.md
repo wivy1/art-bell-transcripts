@@ -1912,7 +1912,7 @@ Oh, hello. If I were the devil, question? I'd command a bunch of fools and brain
 Well, that seems like such a specific action, you know.
 
 [02:08:49] Caller 28 (Keith):  
-Yeah. A question for you. Have these captured Taliban, Al Qaeda? Why don't we chain them up and haul them off to New York and have them clear every piece of Ground Zero. Well, other firefighters do it, and you know.
+Yeah. A question for you. Have these captured Taliban, Al Qaeda? Why don't we chain them up and haul them off to New York and have them clear every piece of Ground Zero? Well, other firefighters do it, and you know.
 
 [02:09:06] Art Bell:  
 Well, they're having enough trouble. It seems to me right now with the Taliban, much less turning them loose in New York. You know, they're rioting and killing people where they're being held now. So I wouldn't think I'd take them to New York.

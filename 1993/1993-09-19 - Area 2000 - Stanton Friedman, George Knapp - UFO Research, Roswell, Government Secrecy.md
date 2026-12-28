@@ -652,7 +652,7 @@ All right. Okay. Let's separate the question. Certainly, there are loads of pilo
 Any physical effects?
 
 [01:08:25] Stanton Friedman:  
-No, that's what I'm trying to think about. Other than the psychological problem. Well, I'll give you an example. A pilot told me that he had a sighting when he was flying an airplane, a helicopter rather, in Vietnam. It circled around their helicopter several times, quite spectacular, and he reported it. And then the big shot, high-ranking officer, comes to him a couple days later and said, "You didn't see anything the other day, did you?" "Yes, I did. I reported. You didn't hear me. You didn't see anything the other day, did you?" And they go back and forth, and finally he gets the picture. "You like flying?" "Yes, sir." "You didn't see anything, did you?
+No, that's what I'm trying to think about. Other than the psychological problem. Well, I'll give you an example. A pilot told me that he had a sighting when he was flying an airplane, a helicopter rather, in Vietnam. It circled around their helicopter several times, quite spectacular, and he reported it. And then the big shot, high-ranking officer, comes to him a couple days later and said, "You didn't see anything the other day, did you?" "Yes, I did. I reported. You didn't hear me. You didn't see anything the other day, did you?" And they go back and forth, and finally he gets the picture. "You like flying?" "Yes, sir." "You didn't see anything, did you?"
 
 Now, and of course he finally said no. Psychological trauma from that, but in terms of physiological effects directly associated with observing a flying saucer, not that I'm aware of offhand, a bright light.
 

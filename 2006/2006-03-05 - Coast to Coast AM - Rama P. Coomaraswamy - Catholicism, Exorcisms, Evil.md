@@ -275,7 +275,7 @@ Yes, sir.
 I wanted to refresh your memory about a few things. Last week with Aaron Donahue revealing that remote viewing was done with Luciferian help and demonic help. I just wanted to point out to you all those years ago when you first started interviewing Malachi Martin. The year would have been 1996. I remember where I was standing in my kitchen when Malachi Martin revealed that he had been called to the Pentagon on one of your interviews. He said that they had called him. Yes, he knew about remote viewing. They had called him to the Pentagon many times to do exorcisms from what some of those chaps had got from their demonic interaction. You recall this?
 
 [00:22:31] Art Bell:  
-Well, do you- do you recall the, well, I don't want to say debate, but discussion we had between Major Ed Dames and Malachi and Father Martin.
+Well, do you- do you recall the, well, I don't want to say debate, but discussion we had between Major Ed Dames and Malachi and Father Martin?
 
 [00:22:39] Caller 5:  
 Well, my cat just opened the door. He is so smart, Art. You know, I don't like cats, but I'm listening to you all those years about cats. I've got a cat that can open doors. He can close doors. He'll sit down and give you his paw, and he'll talk to you.
@@ -1187,7 +1187,7 @@ Just to use a good Jewish word.
 You don't stray away from controversy at all, do you?
 
 [01:18:51] Rama P. Coomaraswamy:  
-Well, I guess I can't avoid it. The other thing about the new mass is that it's simply read as the history of the institution. You read it; it's like reading a story. And you know, every time you read the scriptures, and it talks about the the Last Supper, you don't. That's not a mass. There is no. There is no real action, no real sacrifice in the new mass, and so the mass. is just not effective in doing what it's meant to do.
+Well, I guess I can't avoid it. The other thing about the new mass is that it's simply read as the history of the institution. You read it; it's like reading a story. And you know, every time you read the scriptures, and it talks about the the Last Supper, you don't. That's not a mass. There is no. There is no real action, no real sacrifice in the new mass, and so the mass is just not effective in doing what it's meant to do.
 
 [01:19:37] Art Bell:  
 And how did it get changed?

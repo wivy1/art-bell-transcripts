@@ -1131,7 +1131,7 @@ Hey, Gordon.
 Hi, Karen.
 
 [02:15:48] Caller 2 (Karen):  
-I'm so glad you're on. Thank you. I really am. In a nutshell, you're putting so much together, but my question is, how do we pack our nutshell? I mean, all of this that you're telling us. How do we draw it all together, and kind of you know put together what we had before, what you said about the pyramid, in material, technology, spirit. How can we, in baby steps, like one, two, three, keep this going? Now that we have an understanding of it, we need to apply whatever we're made of to make this come about, and it may be baby steps, but we can kind of lay a better path for those children you're talking about. And I have witnessed some of these children that you're talking about. That's why I'm asking: How do we assist our future generations? So that nothing fizzes. We don't want to go backwards.
+I'm so glad you're on. Thank you. I really am. In a nutshell, you're putting so much together, but my question is, how do we pack our nutshell? I mean, all of this that you're telling us. How do we draw it all together, and kind of you know put together what we had before, what you said about the pyramid, in material, technology, spirit? How can we, in baby steps, like one, two, three, keep this going? Now that we have an understanding of it, we need to apply whatever we're made of to make this come about, and it may be baby steps, but we can kind of lay a better path for those children you're talking about. And I have witnessed some of these children that you're talking about. That's why I'm asking: How do we assist our future generations? So that nothing fizzes. We don't want to go backwards.
 
 [02:16:42] Gordon-Michael Scallion:  
 I don't think we will go backwards. I think it's a natural process. One of the things that I hear parents telling me is that that their children, ages you know three years old, four years old, are really becoming the parents.
@@ -1758,7 +1758,7 @@ It really felt like a planet, Art.
 Together,
 
 [03:00:40] Richard C. Hoagland:  
-It really was one. And everybody's saying, "Oh, we're making such a big deal of a trivial date change. It's arbitrary anyway. If we have time, I want to go into a couple of reasons why. Apparently, it's not arbitrary. But the thing that came across today was everybody kind of. I mean, the last time I saw an event like this, it was in the control room with forty-two screens, sitting behind Cronkite, watching Neil and Buzz and those guys land on the moon, because the planet was one doing one thing, thinking one thought.
+It really was one. And everybody's saying, "Oh, we're making such a big deal of a trivial date change. It's arbitrary anyway." If we have time, I want to go into a couple of reasons why. Apparently, it's not arbitrary. But the thing that came across today was everybody kind of. I mean, the last time I saw an event like this, it was in the control room with forty-two screens, sitting behind Cronkite, watching Neil and Buzz and those guys land on the moon, because the planet was one doing one thing, thinking one thought.
 
 [03:01:13] Art Bell:  
 You're right.

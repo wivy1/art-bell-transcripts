@@ -2476,7 +2476,7 @@ Hello there. I was wondering if you've ever incorporated color into your equatio
 What do you mean color?
 
 [02:23:13] Caller 3:  
-Just maybe using. a beam of light through a colored glass or something like that.
+Just maybe using a beam of light through a colored glass or something like that.
 
 [02:23:24] Art Bell:  
 So color in the equation somehow.

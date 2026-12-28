@@ -623,7 +623,7 @@ I'm sorry about that. We had a for some reason we had a disconnect, a great misu
 Yes.
 
 [02:00:42] Art Bell:  
-With you, with reference to past elections, but. obviously, from that remark, you probably believe there has been voter fraud.
+With you, with reference to past elections, but obviously, from that remark, you probably believe there has been voter fraud.
 
 [02:00:51] John Hogue:  
 Well, no, actually, personally, I'm not so sure as much as Democrats are screaming about. But I don't think, for instance, a lot of people think that Ohio was fudged, and I I don't I'm not really thinking that there's always fraud in elections. But I don't think it swayed it that much. But that's my opinion. I do think, though, that if with the spread of non verifiable voting, electronic voting, the danger is takes no prophet to say that the danger with this very polarized political climate in America is that if you see the status quo pretty much being the same, with only a few seats shifting back and forth, but not really changing the status quo, and that's when I would say, "Hey, this North America is looking more and more like South America in its political world arena."

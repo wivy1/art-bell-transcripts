@@ -738,7 +738,7 @@ All right, thank you. Let's take them one at a time. The question about the pres
 [01:09:59] John Lear:  
 Well, first of all, the United States press is more ignorant than the average individual.
 
-The gentleman caller cites Watergate. If he knew anything about Watergate, as a matter of fact, I use this example for people who say, "Well, why didn't the press, you know, they uncovered Watergate?" And I say, "Really? What do you think they uncovered?" And they said, "Well, there was these two reporters for the Washington Post that did it." And I said, "Who were the reporters?" And they say, "Well, Bob Woodward and Carl Bernstein, right? And I say, well, do you know what their backgrounds were? Well, they were just a couple of college kids. And I say, you would you be surprised if I told you that Bob Woodward spent six years in naval intelligence working directly for Alexander Haig? That well, I didn't know that.
+The gentleman caller cites Watergate. If he knew anything about Watergate, as a matter of fact, I use this example for people who say, "Well, why didn't the press, you know, they uncovered Watergate?" And I say, "Really? What do you think they uncovered?" And they said, "Well, there was these two reporters for the Washington Post that did it." And I said, "Who were the reporters?" And they say, "Well, Bob Woodward and Carl Bernstein, right?" And I say, well, do you know what their backgrounds were? Well, they were just a couple of college kids. And I say, you would you be surprised if I told you that Bob Woodward spent six years in naval intelligence working directly for Alexander Haig? That well, I didn't know that.
 
 [01:10:46] Art Bell:  
 Well, that's what I'd have to say, John. I didn't know that. You're just telling me that
@@ -1253,7 +1253,7 @@ Second of all, without getting very in depth at all about religion, because I kn
 All right, that's a reasonable question, sir. John, do these beings themselves have a religious faith that we are aware of?
 
 [01:35:43] John Lear:  
-Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, Oh God, help me! God, God, please help me!
+Well, in answer to your question, let me tell you what Whitley Strieber said about that when he was abducted, and he's absolutely horrendously terrified, and he's screaming and he's saying, "Oh God, Oh God, help me! God, God, please help me!"
 
 And the little grays are looking down, and they very coolly they said, "Why do you call for their God? For your God? There's only us up here."
 

@@ -1592,7 +1592,7 @@ Right. I agree. That should not be the intent. Obviously, any God-fearing people
 And this is war.
 
 [02:17:36] Caller 21:  
-Yes. And how are we going to go after Bin Laden without causing a an army of his forces to continue to barrage this country and only this country, but the rest of God-fearing people on this planet to line up and do exactly what these people have done.
+Yes. And how are we going to go after Bin Laden without causing a an army of his forces to continue to barrage this country and only this country, but the rest of God-fearing people on this planet to line up and do exactly what these people have done?
 
 [02:17:55] Art Bell:  
 You know. What is your since you're in the city? What is your sense of how the city's doing now?
