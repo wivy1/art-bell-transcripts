@@ -627,7 +627,7 @@ That's right, and we don't even know if the physics of large earthquakes even pe
 I know they
 
 [00:48:25] John Dvorak:  
-Right.
+The physics of it. Right.
 
 [00:48:26] Art Bell:  
 They've set up lasers looking across mountain ranges and looked for movement, and they've done all these different things, and so you just can't predict.

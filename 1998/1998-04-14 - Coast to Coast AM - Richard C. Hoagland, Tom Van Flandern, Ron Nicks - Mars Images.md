@@ -1274,7 +1274,13 @@ The answer to your surprise, Clinton going to NASA? I think he's listening to th
 That's one of them. Maybe.
 
 [02:17:36] Caller 3:  
-And the other answer to your Mister Bell is the first man when he went to the Mars when they put on Mars. How would he feel like? No new taxes, no bills, and no return ticket. Yeah, well, that's true. Anyway, I do have a question to Richard, if I may, Richard.
+And the other answer to your Mister Bell is the first man when he went to the Mars when they put on Mars. How would he feel like? No new taxes, no bills, and no return ticket.
+
+[02:17:50] Art Bell:  
+Yeah, well, that's true.
+
+[02:17:52] Caller 3:  
+Anyway, I do have a question to Richard, if I may, Richard.
 
 [02:17:55] Richard C. Hoagland:  
 Sure.
