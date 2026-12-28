@@ -2697,10 +2697,10 @@ Maybe Judge Crater, Amelia Earhart. I mean, now that'd be some some list.
 Yeah, sure would be.
 
 [02:40:10] Art Bell:  
-Next week, hear what really happened from Amelia Earhart. That'd
+Next week, hear what really happened from Amelia Earhart. That'd be cool.
 
 [02:40:15] Caller 45:  
-Be cool. I'll tune in when I'm there.
+I'll tune in when I'm there.
 
 [02:40:17] Art Bell:  
 Maybe I'll make a list, a wish list of guests. You know, and we'll see what happens.

@@ -2207,7 +2207,7 @@ It really looks as if the moon is our flywheel that keeps us from flopping aroun
 Indeed. All right.
 
 [03:00:16] Peter D. Ward:  
-Good this for the moon.
+Goodness for the moon.
 
 [03:00:17] Art Bell:  
 Wildcard line, you're on the air with Professor Ward. Good morning.

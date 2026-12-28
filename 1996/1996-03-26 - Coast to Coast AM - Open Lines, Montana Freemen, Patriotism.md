@@ -57,10 +57,10 @@ Hi, I'm calling from Pahrump.
 From where?
 
 [00:26:06] Caller 2:  
-From Pahrump. Pahrump. Pahrump.
+From Pahrump.
 
-[00:26:08] Art Bell:  
-Here in town?
+[00:26:07] Art Bell:  
+Pahrump. Pahrump. Here in town?
 
 [00:26:09] Caller 2:  
 I'm in town.
