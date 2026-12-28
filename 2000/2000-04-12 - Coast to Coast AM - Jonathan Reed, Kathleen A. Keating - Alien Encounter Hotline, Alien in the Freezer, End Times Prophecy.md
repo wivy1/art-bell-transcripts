@@ -194,7 +194,7 @@ Hello, Art.
 Hi.
 
 [00:11:19] Caller 2 (Mark):  
-Hi, Art. This is Mark from Anthony's, California.
+Hi, Art. This is Mark from Encinitas, California.
 
 [00:11:22] Art Bell:  
 Yes, Mark.
