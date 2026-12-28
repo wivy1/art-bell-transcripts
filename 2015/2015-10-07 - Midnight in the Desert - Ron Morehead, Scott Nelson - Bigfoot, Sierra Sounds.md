@@ -947,10 +947,10 @@ Yeah, holy moly! I guess, Scott, in that, not a lot for you to decipher, huh?
 No, unless you know that we have to assume that there, there's some meaning in the, there's some purpose as to why they would crack the rocks in that way. So there has to be some meaning, but not necessarily linguistic.
 
 [01:18:58] Art Bell:  
-Well, communicative, possibly, but not linguistic.
+Well, communicative, possibly, but not linguistic. Absolutely. Yes.
 
-[01:19:01] Scott Nelson:  
-Absolutely. Yes. Right. Yeah. Right.
+[01:19:02] Scott Nelson:  
+Right. Yeah. Right.
 
 [01:19:03] Art Bell:  
 What about you, Ron? Any guesses about what rock cracking might mean?
