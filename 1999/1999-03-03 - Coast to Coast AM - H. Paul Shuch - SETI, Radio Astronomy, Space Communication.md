@@ -2608,7 +2608,13 @@ Converter, $200. So you're out of pocket $500. Now you need the two-meter ham re
 I have nothing.
 
 [03:18:42] H. Paul Shuch:  
-Okay. Ham flea market, 100 bucks. Does that sound right to you, Art?
+Okay.
+
+[03:18:43] Caller 18 (Gary):  
+Just a computer.
+
+[03:18:43] H. Paul Shuch:  
+Ham flea market, 100 bucks. Does that sound right to you, Art?
 
 [03:18:46] Art Bell:  
 About right. Yes.
