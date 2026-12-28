@@ -2141,7 +2141,13 @@ Yep.
 Go ahead.
 
 [02:27:42] Caller 16:  
-Yeah, I heard you earlier on the show. You were a little distressed about a caller claiming the world is flat or something. No, claiming we hadn't been to the moon, and I. Oh, okay.
+Yeah, I heard you earlier on the show. You were a little distressed about a caller claiming the world is flat or something.
+
+[02:27:49] Edgar Mitchell:  
+No, claiming we hadn't been to the moon, and I-
+
+[02:27:51] Caller 16:  
+Oh, okay.
 
 [02:27:52] Edgar Mitchell:  
 After 25 years, I get a little.

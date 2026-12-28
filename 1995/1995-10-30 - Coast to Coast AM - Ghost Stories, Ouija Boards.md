@@ -2374,7 +2374,13 @@ In, I'm sorry. Into a what?
 A pizza.
 
 [02:29:43] Art Bell:  
-Oh, a pizza. A restaurant. I understand. Okay. Into a restaurant.
+Oh, a pizza.
+
+[02:29:44] Caller 24:  
+A restaurant.
+
+[02:29:44] Art Bell:  
+I understand. Okay. Into a restaurant.
 
 Interesting
 

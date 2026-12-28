@@ -113,7 +113,7 @@ Well, in most cases, the press came to me. In this case, Things were piling up t
 Yes.
 
 [00:09:44] Jim Berkland:  
-And we had things like deer clustering around a house with a whole herd of deer coming without fear of people. We had a little hamster that was very friendly suddenly bit the ham that fed it.
+And we had things like deer clustering around a house with a whole herd of deer coming without fear of people. We had a little hamster that was very friendly suddenly bit the hand that fed it.
 
 [00:09:56] Art Bell:  
 Really.

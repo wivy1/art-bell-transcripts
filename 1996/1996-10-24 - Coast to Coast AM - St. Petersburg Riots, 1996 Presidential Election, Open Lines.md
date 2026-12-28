@@ -3314,7 +3314,13 @@ Tyrannosaurus rex.
 Okay. Okay.
 
 [02:38:44] Art Bell:  
-Ravaged a lot of this north central part of the country. Okay. No, the whole thing was a put-on. Some radio station up there got the cooperation of a museum in putting together a hoax for a promotion.
+Ravaged a lot of this north central part of the country.
+
+[02:38:48] Caller 48:  
+Okay.
+
+[02:38:49] Art Bell:  
+No, the whole thing was a put-on. Some radio station up there got the cooperation of a museum in putting together a hoax for a promotion.
 
 [02:38:59] Caller 48:  
 Oh, okay.
