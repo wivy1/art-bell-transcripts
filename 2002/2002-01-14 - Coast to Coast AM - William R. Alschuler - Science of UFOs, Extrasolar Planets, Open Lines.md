@@ -1669,7 +1669,13 @@ Is that particular idea feasible?
 Yes.
 
 [01:54:37] William R. Alschuler:  
-No one knows how to do it. Right. In effect, I think that that idea was an idea for creating a wormhole connection between one place in the universe and another.
+No one knows how to do it.
+
+[01:54:40] Art Bell:  
+Right.
+
+[01:54:41] William R. Alschuler:  
+In effect, I think that that idea was an idea for creating a wormhole connection between one place in the universe and another.
 
 [01:54:48] Art Bell:  
 That's right.
