@@ -1312,7 +1312,7 @@ When?
 No, what do you do when it gets to be minus forty?
 
 [01:34:54] Caller 20:  
-Ah, go inside a football-sized domes and water parks, indoor water parks. Escape room, basically. And the trip to Nevada really helped.
+Ah, go inside a football-sized domes and water parks, indoor water parks. Escape from it, basically. And the trip to Nevada really helped.
 
 [01:35:05] Art Bell:  
 Yes. Do you come down here every now and then?
