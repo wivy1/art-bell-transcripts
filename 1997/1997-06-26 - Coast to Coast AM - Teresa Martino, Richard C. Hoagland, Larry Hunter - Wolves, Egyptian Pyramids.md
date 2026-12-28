@@ -1097,7 +1097,7 @@ Teresa, how are you this evening?
 Good.
 
 [01:09:45] Caller 5:  
-Yeah, Art, it's a pleasure to get through to you. I can't believe it. I've been listening to you since January. There have been many topics that I've really tried to call all night to get through to you and haven't been able to. I pull for Federal Express.
+Or this morning? Yeah, Art, it's a pleasure to get through to you. I can't believe it. I've been listening to you since January. There have been many topics that I've really tried to call all night to get through to you and haven't been able to. I pull for Federal Express.
 
 [01:10:02] Art Bell:  
 Oh yes, between Fort Wayne and Indianapolis. Now they don't call themselves Federal Express anymore. FedEx. FedEx. That's right. They don't want to be confused with the government.
