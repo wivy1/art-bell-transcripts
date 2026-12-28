@@ -1098,7 +1098,7 @@ But, no, you can't. Before they exclaim that, "Yeah, that's so," they should try
 It's very, very difficult. Mathematicians have some angles in. They have some ways of controlling infinities, and they in fact have theories of infinities. Around the turn of the century, a German mathematician, Georg Cantor, showed that there are different levels of infinity, which in itself is totally baffling.
 
 [01:24:19] Art Bell:  
-Well, it's almost sound. It almost sounds ridiculous. Different levels of infinity. How could that possibly be? The moment you get to a level of infinity, that's it.
+Well, it almost sounds ridiculous. Different levels of infinity. How could that possibly be? The moment you get to a level of infinity, that's it.
 
 [01:24:29] Charles Seife:  
 Well, there are in fact infinities bigger than other infinities, bigger than other infinities, and there's an infinity of infinities. He mathematically proved it. This is incontrovertible fact. So long as you believe the axioms of mathematics, this is true. It's the difference between the number line one, two, three, four, five, six, all the natural numbers. That's one level of infinity. All those numbers are infinite. But if you take the full real line, all the decimal numbers, all the irrational numbers, pi, square root of two, add those, that's a higher level of infinity than just one, two, three, four, five, six, seven, eight, nine. It's really hard to grasp, but it's all true. And once you've worked with it for a while, it's almost as if there's no other way it could be. It makes perfect sense.

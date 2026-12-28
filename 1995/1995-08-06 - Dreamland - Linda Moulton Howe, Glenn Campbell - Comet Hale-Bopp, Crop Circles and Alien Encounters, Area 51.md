@@ -1093,7 +1093,7 @@ Okay.
 I was very-
 
 [01:21:15] Art Bell:  
-Turn your radio on.
+Turn your radio off.
 
 [01:21:16] Caller 6:  
 Okay.
