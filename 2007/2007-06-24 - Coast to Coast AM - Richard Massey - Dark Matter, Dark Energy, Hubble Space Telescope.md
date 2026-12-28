@@ -1163,7 +1163,7 @@ That's just incredible. I mean, it's incredible to imagine that this dark matter
 This is what yeah it's simultaneously really exciting and fundamentally important, but then frustratingly invisible. So it's a great challenge, and really you know it's really this is why it's so exciting that we get to map out this really important thing that most of the universe is made of. But we don't know anything about it, so it's all new territory, and we can have fun exploring it.
 
 [01:54:56] Art Bell:  
-Well, it's obviously related to gravity, but in some way that we don't understand. It has to be in some way that we don't understand because it's such a large force, and yet barely or not even measurable, barely measurable. I it just I can't get my mind around it. It holds everything together on the one hand, but we can't get our hands on it on the other hand.
+Well, it's obviously related to gravity, but in some way that we don't understand. It has to be in some way that we don't understand because it's such a large force, and yet barely or not even measurable, barely measurable. I can't get my mind around it. It holds everything together on the one hand, but we can't get our hands on it on the other hand.
 
 [01:55:22] Richard Massey:  
 Right? No, it's frustrating.
