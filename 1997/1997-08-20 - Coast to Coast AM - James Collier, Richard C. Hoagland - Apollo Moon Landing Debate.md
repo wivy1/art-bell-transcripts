@@ -732,13 +732,13 @@ No, we're not. Well, okay, let's move on, and we'll get out of this.
 No, James, you can't move on. You make the statement that we were on the moon at high noon
 
 [01:01:47] James Collier:  
-Because I got video math that proves that their shadow is not even their own length.
+Because I got video from NASA that proves that their shadow is not even their own length.
 
 [01:01:52] Richard C. Hoagland:  
 But that's because you're trying to interpret the photographs without a full data set.
 
 [01:01:57] James Collier:  
-Oh come on, let me do on a little farther.
+Oh come on, let me move on a little farther.
 
 [01:02:01] Art Bell:  
 Richard, it is an interesting question. If the shadow is virtually non-existent or very tiny, that means does it not that the sun is roughly above you?
