@@ -1520,10 +1520,10 @@ Kansas City, of course. Yes. Welcome to the program.
 Thank you. I was wondering something about this gold thing. Now, I have a nonprofit organization that I'm trying to get off the ground, and I was wondering if it was okay or legal for nonprofit organizations to invest in gold and silver.
 
 [01:36:55] Art Bell:  
-Oh, that's an interesting question.
+Oh, that's an interesting question. Is it?
 
 [01:36:58] Andrew Gause:  
-Is it a nonprofit organization? I assume you mean chartered under the IRS code.
+A nonprofit organization? I assume you mean chartered under the IRS code.
 
 [01:37:04] Caller 14 (Steve):  
 Exactly.

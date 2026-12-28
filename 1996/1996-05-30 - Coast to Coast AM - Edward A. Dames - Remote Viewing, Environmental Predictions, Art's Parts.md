@@ -1386,10 +1386,10 @@ No, I'm in Nebraska.
 Nebraska. Yeah. I saw the ones. Oh my God.
 
 [02:27:14] Caller 18:  
-That same cell came right over us too. Well, while we were having tornado watches or warnings, I saw the film on the TV set about those. In Colorado.
+That same cell came right over us too. Well, while we were having tornado watches or warnings, I saw the film on the TV set about those.
 
-[02:27:24] Art Bell:  
-Oh, that must have been great.
+[02:27:23] Art Bell:  
+In Colorado? Oh, that must have been great.
 
 [02:27:25] Caller 18:  
 Oh yeah, I went out south of town. When I hear the sirens, I get in my car and head for the storm. You know. And we had a baseball sized hail here.
