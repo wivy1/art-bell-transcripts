@@ -71,10 +71,10 @@ Yes, and how? What sort of derisive life he would be leading?
 That's right. He would have disappeared out of the pond and simply rematerialized someplace else.
 
 [00:15:39] Art Bell:  
-Right.
+Right. Right.
 
 [00:15:40] Michio Kaku:  
-Right. Now we, as beings in hyperspace, looking down on the fish, say, "Well, these fish are silly. They're simply two-dimensional things. Why don't they realize that the universe is obviously in hyperspace? We would have the powers of a god. We'd be able to lift fish out of the pond, put them back anywhere else, whereupon they would rematerialize out of nowhere. We could reach into safes and take out gold. It would be child's play to reach into any sealed container and take out the gold. Now, the revolution in physics in the last oh 10 years has been the realization that we are the fish. We spend our life smugly, arrogantly, in three dimensions, moving forward, backward, left, right, up, down,
+Now we, as beings in hyperspace, looking down on the fish, say, "Well, these fish are silly. They're simply two-dimensional things. Why don't they realize that the universe is obviously in hyperspace? We would have the powers of a god. We'd be able to lift fish out of the pond, put them back anywhere else, whereupon they would rematerialize out of nowhere. We could reach into safes and take out gold. It would be child's play to reach into any sealed container and take out the gold. Now, the revolution in physics in the last oh 10 years has been the realization that we are the fish. We spend our life smugly, arrogantly, in three dimensions, moving forward, backward, left, right, up, down,
 
 [00:16:26] Art Bell:  
 Yes,

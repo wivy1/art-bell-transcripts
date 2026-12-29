@@ -854,7 +854,13 @@ It's right on the beach, and yes, indeed, it could be everywhere. In fact, when 
 Yes.
 
 [01:53:53] Art Bell:  
-So this is so horrible that it's actually hard to talk about.
+So this is-
+
+[01:53:57] Paul Gunter:  
+Right.
+
+[01:53:57] Art Bell:  
+-so horrible that it's actually hard to talk about. But-
 
 [01:53:59] Paul Gunter:  
 I try to keep a. I try to be an optimist about this. I'm concerned though because of the institutionalized lying that comes out of this industry. That
@@ -1495,7 +1501,7 @@ Yeah. All right. How about this? Since we're talking about radical solutions, ho
 A lot of radioactivity.
 
 [03:14:03] Art Bell:  
-Oh yeah, yeah, lots. But again, the dilution factor,
+Oh yeah, yeah, lots of it. But again, the dilution factor,
 
 [03:14:08] Paul Gunter:  
 And then the biomagnification factor. I mean, you don't.

@@ -29,7 +29,7 @@ That is correct. The complication is the early spring weather pattern of 2001, w
 Lee, if there's ever been a worry about cyanide in cherry trees, why in the world would thoroughbred farm raisers have so many trees on them to begin with?
 
 [00:06:16] Lee Townsend (recording):  
-That is a good question. Many of trees are, I suspect, outside the fence line of the farm. Most trees on farms and pastures that I've seen have been fenced off so that the animals don't have direct access to the trees and furlings themselves.
+That is a good question. Many of trees are, I suspect, outside the fence line of the farm. Most trees on farms and pastures that I've seen have been fenced off so that the animals don't have direct access to the trees and foliage themselves.
 
 [00:06:38] Linda Moulton Howe (recording):  
 Well, then that even reduces further the likelihood of any kind of direct contact between the horses and the caterpillars.
@@ -473,10 +473,10 @@ Yes.
 Confirmed that about a month ago in mid-April, a set of images was acquired. And so that seems to confirm that they are moving in pursuance to the FACETS' request.
 
 [00:30:35] Art Bell:  
-Right, but what happened with Ah?
+Right, but what happened with respect-
 
-[00:30:38] Richard C. Hoagland:  
-I was told by again this political source that a snafu developed.
+[00:30:37] Richard C. Hoagland:  
+Ah! I was told by again this political source that a snafu developed.
 
 [00:30:43] Art Bell:  
 Snafu.
@@ -551,13 +551,19 @@ Pretty good. Pretty good, Richard.
 We have his son who takes office, and within days of taking office, I get a call from my associate that says they are thinking seriously about moving ahead with the manned mission to Mars because of what's on Mars, meaning artifacts. And at some point, now my source and I discussed this, and we looked at the possibilities of yes, possibilities no, and there would have to be something in between. You can't just have an announcement in July. By the way, you know the date when this announcement might be made, July 20. You cannot have between December of 2000 and July 20th of 2001, 2001. Everybody, this a stunning step function. This falling off the edge of the cliff into free fall, without something happening in the interim, in between. You have to get pregnant. So what's going on with NASA and with Weiler and with us and this set of images and this imminent press conference? Somehow dealing with the face on Mars fits into the larger picture. Everyone,
 
 [00:34:13] Art Bell:  
-Do you expect the announcement of the press conference tomorrow will cover the subject material? In other words, that they're going to say.
+Do you expect the announcement of the press conference tomorrow will cover the subject material? In other words, that they're going to say-
 
-[00:34:21] Richard C. Hoagland:  
-And the reason I was given is that they want to sensitize everyone to see how the wind blows, how Dan Rather treats it, how Peter Jennings treats it, how CNN treats it. It gives them several days to process and to show up.
+[00:34:20] Richard C. Hoagland:  
+It will have to. And the reason I was given is that they want to sensitize everyone to see how the wind blows, how Dan Rather treats it, how Peter Jennings treats it, how CNN treats it. It gives them several days to process and to show up.
 
 [00:34:34] Art Bell:  
-Well, again, I say from my reasoning. Again, is they don't need a second press conference to say this is nothing. They've already done that.
+Well, again, I say from my reasoning. Again, is they don't need a second press conference to say-
+
+[00:34:41] Richard C. Hoagland:  
+Pooh-pooh.
+
+[00:34:41] Art Bell:  
+This is nothing. They've already done that.
 
 [00:34:45] Richard C. Hoagland:  
 Yep.

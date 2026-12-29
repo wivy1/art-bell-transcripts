@@ -1212,7 +1212,13 @@ Yes, Art. It's a pleasure to talk to you.
 Hey, happy to have you.
 
 [02:01:52] Caller 9 (Kent):  
-Found your show by accident about two weeks ago, and I haven't missed one since. Anyway, I got a question for James.
+Found your show by accident about two weeks ago, and I haven't missed one since.
+
+[02:01:57] Art Bell:  
+Thank you.
+
+[02:01:57] Caller 9 (Kent):  
+Anyway, I got a question for James.
 
 [02:01:59] James Gilliland:  
 Yes.
@@ -1263,7 +1269,7 @@ Yes.
 If you speak an extraterrestrial language, say something.
 
 [02:05:34] Caller 10 (Solomon):  
-All right, I will, and I want your listeners to concentrate on this because every time I do it, everybody sees something different. But I'll do it.
+All right, I will, and I want your listeners to concentrate on this because every time I do it, everybody sees something different. But I'll do it now.
 
 [02:05:43] Art Bell:  
 Proceed.
@@ -1419,13 +1425,19 @@ Shauna.
 Shauna. Shauna. You went out with your husband, and you saw what?
 
 [02:15:25] Caller 14 (Shauna):  
-He said he saw something. He yelled at me to come out, and just bright flash, bright streak right over the house.
+He said he saw something. He yelled at me to come out, and just bright flash, bright streak right over the house. I don't know.
 
 [02:15:35] Art Bell:  
 And you saw it. You saw it as well.
 
 [02:15:37] Caller 14 (Shauna):  
-Yeah, yeah. And I don't, you know, I don't know if I can ask him if- know, like a falling star or shooting star or something like that, could actually be, you know, could have been a UFO. I don't know. It was pretty amazing.
+Yeah, yeah. And I don't, you know, I don't know if I can ask him if, you know, like a falling star or shooting star or something like that-
+
+[02:15:52] Art Bell:  
+Uh-huh.
+
+[02:15:52] Caller 14 (Shauna):  
+Could actually be, you know, could have been a UFO. I don't know. It was pretty amazing.
 
 [02:15:59] Art Bell:  
 What did it look like to you, Shauna?

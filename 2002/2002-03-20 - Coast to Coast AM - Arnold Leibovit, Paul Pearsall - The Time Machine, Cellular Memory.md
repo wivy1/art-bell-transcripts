@@ -452,7 +452,19 @@ No, it's incredible. I when they released that film originally, was it an immedi
 The original?
 
 [00:33:51] Art Bell:  
-Yeah, the original. No. I mean, it's obviously a classic now. No. It wasn't a big smash.
+Yeah, the original.
+
+[00:33:52] Arnold Leibovit:  
+No.
+
+[00:33:53] Art Bell:  
+I mean, it's obviously a classic now.
+
+[00:33:55] Arnold Leibovit:  
+No.
+
+[00:33:55] Art Bell:  
+Was it a- it wasn't a big smash hit?
 
 [00:33:57] Arnold Leibovit:  
 It was not a smash. In fact, it didn't have a big premiere. Alan Young is a friend of mine who was Filby in the original, who has a cameo in the new film. Told me that he didn't even know the film opened. He had to go to some theater in the Valley, San Fernando Valley.
@@ -1768,7 +1780,13 @@ Really?
 Absolutely. So we're saying that's why we want to study this. But our answer to this is, please understand what we're saying. We're talking about transplant, but we're also saying that the heart is a miraculous organ. We are already exchanging our consciousness with one another all the time. That heart consciousness. You can't tell me, Art, that even over the phone, 1,000 miles away, when you're talking to a guest, that you don't have some kind of sense of the energy. If I can use that word.
 
 [02:07:08] Art Bell:  
-Oh no, I do. I do. I'll hold it right there. We'll be right back. Doctor Paul Pearsall is my guest. Ah, this is remarkable. I'm Art Bell. Good morning.
+Oh no, I do.
+
+[02:07:09] Paul Pearsall:  
+Going on.
+
+[02:07:10] Art Bell:  
+I do. I'll hold it right there. We'll be right back. Doctor Paul Pearsall is my guest. Ah, this is remarkable. I'm Art Bell. Good morning.
 
 [02:09:28] Art Bell:  
 You probably never heard anything like this, which is a good thing. I'm Art Bell, and Dr. Paul Pearsall will be right back. Once again, Dr. Paul Pearsall, Doctor, I'm getting a lot of questions on the computer screen that sort of follow where we were going with, you know, the discussion of consciousness, which for many people will automatically flow into the word soul, and so a lot of people are asking questions like, what if by using another person's organ, the soul of that other person essentially remains until the death of the recipient? Has this ever been discussed? It's touchy ground, I know.
@@ -2447,10 +2465,10 @@ Oh, ʻO wau kekahi. Art, this is probably the best show, and I've listened for y
 And doctor, and today's I guess it was today's Advertiser, this lady who has very kindly donated a kidney.
 
 [02:43:10] Paul Pearsall:  
-Oh, I see. I didn't get to read the article.
+Oh, I saw it. I didn't get to read the article. I saw it.
 
 [02:43:12] Caller 5:  
-I saw. She's on Maui, and she just felt that she should feed back into the system, and she volunteered her kidney to anyone who could need one. And sure enough, there's a fellow on Maui who needs one, compatible, and the surgery is going to be performed at St. Francis in the next couple of days.
+She's on Maui, and she just felt that she should feed back into the system, and she volunteered her kidney to anyone who could need one. And sure enough, there's a fellow on Maui who needs one, compatible, and the surgery is going to be performed at St. Francis in the next couple of days.
 
 [02:43:29] Paul Pearsall:  
 Isn't that something? And what a fortunate person! Because with a loving lady like that, just think of the energy she's going to - he's going to be getting.

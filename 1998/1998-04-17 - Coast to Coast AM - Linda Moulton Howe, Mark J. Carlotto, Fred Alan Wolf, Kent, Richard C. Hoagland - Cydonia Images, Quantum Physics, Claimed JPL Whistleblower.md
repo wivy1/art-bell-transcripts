@@ -1396,7 +1396,19 @@ Well, it was a it was almost a direct over overlook. It was almost a direct over
 Not at a 45-degree angle.
 
 [01:49:34] Kent:  
-No, no, no, not at a 45-degree angle. I mean, if you looked at this picture, I mean, you know, you put a mask down on a sandbox, yes, sir. And you take a picture of it, and maybe you're just off center just a little bit. You take a picture of this, and there it is.
+No, no, no, not at a 45-degree angle. I mean-
+
+[01:49:39] Art Bell:  
+Was it, was it-
+
+[01:49:39] Kent:  
+I mean, if you looked at this picture, I mean, you know, you put a mask down on a sandbox.
+
+[01:49:45] Art Bell:  
+Yes, sir.
+
+[01:49:45] Kent:  
+And you take a picture of it, and maybe you're just off center just a little bit. You take a picture of this, and there it is.
 
 [01:49:51] Art Bell:  
 And there it was, huh? In great relief. In other words, you could see it quite clearly.
@@ -1444,10 +1456,16 @@ You're saying it was a building minus a roof.
 Yes, and there was one of the walls had been knocked out. Like say if you went inside and had a sledgehammer or something and was knocking out the wall, there was like a rock of you know there was rocks that was coming out from that wall.
 
 [01:52:08] Art Bell:  
-I got.
+My God.
 
 [01:52:09] Kent:  
-That were laid down and they were screwed out all over the place.
+That were laid down and they were-
+
+[01:52:11] Art Bell:  
+All right.
+
+[01:52:11] Kent:  
+-screwed out all over the place.
 
 [01:52:12] Art Bell:  
 All right. So it was not there was nothing ambiguous about it. In other words, you know that you were looking at a structure minus a roof and part of a one wall.
@@ -1999,13 +2017,25 @@ Well, it was a it was almost a direct overlook. Was almost a direct overlook. Th
 Not at a 45-degree angle.
 
 [02:25:06] Kent (recording):  
-No, no, no, not at a 45-degree angle. I mean, was it? If you looked at this picture, I mean, you know, you put a mask down on a sandbox, and you take a picture of it, and maybe you're just off center just a little bit. You take a picture of this, and there it is.
+No, no, no, not at a 45-degree angle. I mean-
+
+[02:25:10] Art Bell (recording):  
+Was it, was it-
+
+[02:25:10] Kent (recording):  
+I mean, if you looked at this picture, I mean, you know, you put a mask down on a sandbox.
+
+[02:25:16] Art Bell (recording):  
+Yes, sir.
+
+[02:25:16] Kent (recording):  
+And you take a picture of it, and maybe you're just off center just a little bit. You take a picture of this, and there it is.
 
 [02:25:23] Art Bell (recording):  
 And there it was, huh? In great relief. In other words, you could see it quite clearly.
 
 [02:25:28] Kent (recording):  
-Oh yes, definite mean there was a picture. You know, Frankenstein's head is very, very flat, and then there was like a headdress right there, and then you come down, you got the eyebrows there, and then you got two eye sockets there, you got the nose, you got the two holes there where the nostrils go, and then you got the mouth, and it was a there was a I'd say a mediocre chin on it, and then high cheekbones,
+Oh yes, definite, definitely. I mean, there was a picture. You know, Frankenstein's head is very, very flat, and then there was like a headdress right there, and then you come down, you got the eyebrows there, and then you got two eye sockets there, you got the nose, you got the two holes there where the nostrils go, and then you got the mouth, and it was a there was a I'd say a mediocre chin on it, and then high cheekbones,
 
 [02:25:58] Art Bell (recording):  
 And two photographs of the face.
@@ -2047,13 +2077,25 @@ Yes, and there was one of the walls had been knocked out. Like say, if you went 
 My God.
 
 [02:27:20] Kent (recording):  
-That were laid down and they were screwed out all over the place.
+That were laid down and they were-
+
+[02:27:22] Art Bell (recording):  
+All right.
+
+[02:27:22] Kent (recording):  
+-screwed out all over the place.
 
 [02:27:23] Art Bell (recording):  
 All right. So it was not there was nothing ambiguous about it. In other words, you know that you were looking at a structure minus a roof and part of a of one wall.
 
 [02:27:32] Kent (recording):  
-Oh yeah, that's a no brainer. Okay. And then a few of the other photographs had had what looks like pyramidal structures. The maintenance tech guy made even a comment. He says, you know, if you look at these pictures real good, it looks like they took pictures of Egypt. And I looked at it. And I says, "Well, Egypt's not red, is it?" And so, and at that time, I didn't know what I was looking at. And about that time, you know, when we're looking at the pictures, I heard, "And oh my God!" And there was one of the bigwigs. He was standing right there in the doorway. And then he said, "Oh my God!" Again. And now we were like five or six paces away from the doorway.
+Oh yeah, that's a no brainer.
+
+[02:27:35] Art Bell (recording):  
+Okay.
+
+[02:27:35] Kent (recording):  
+And, and then a few of the other photographs had had what looks like pyramidal structures. The maintenance tech guy made even a comment. He says, you know, if you look at these pictures real good, it looks like they took pictures of Egypt. And I looked at it. And I says, "Well, Egypt's not red, is it?" And so, and at that time, I didn't know what I was looking at. And about that time, you know, when we're looking at the pictures, I heard, "And oh my God!" And there was one of the bigwigs. He was standing right there in the doorway. And then he said, "Oh my God!" Again. And now we were like five or six paces away from the doorway.
 
 [02:28:29] Art Bell (recording):  
 And he was out the door.
@@ -2254,7 +2296,13 @@ No, no, no! Don't do that. But I mean, if you were to try and contact him privat
 Can I tell you something?
 
 [02:40:24] Art Bell (recording):  
-Sure,
+Sure.
+
+[02:40:25] Kent (recording):  
+Art?
+
+[02:40:25] Art Bell (recording):  
+Sure.
 
 [02:40:28] Kent (recording):  
 Here, back in July of last year, there was I mean things were really busy around there. I mean they were right there around 24 hours around the clock, and we were rather and I had come in and I was on I had got sent out on a courier, and I had come back and I immediately went into the break room, and there was two gentlemen sitting there and they were looking at a another photograph just like the ones that I had rolled up, and they were looking at a some kind of a some kind of a halfway structure or something that had crumbled down.

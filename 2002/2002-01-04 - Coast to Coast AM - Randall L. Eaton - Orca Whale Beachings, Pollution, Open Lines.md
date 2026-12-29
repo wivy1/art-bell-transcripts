@@ -58,10 +58,7 @@ That's right.
 Navigation, that kind of thing, yeah.
 
 [00:06:31] Randall L. Eaton:  
-Exactly. But the thing is that no one still can explain why it is they would throw themselves up on shore. I mean, even if your directions your bearings are wrong, certainly a whale knows that land does not see.
-
-[00:06:44] Art Bell:  
-I mean, it doesn't account for the fact that…
+Exactly. But the thing is that no one still can explain why it is they would throw themselves up on shore. I mean, even if your directions your bearings are wrong, certainly a whale knows that land is not sea. I mean, it doesn't account for the fact that…
 
 [00:06:47] Art Bell:  
 And air sure ain't water. Yeah, as we know that if we go underwater and don't come back up, we drown and die.
@@ -199,7 +196,13 @@ I haven't seen that, but if it is, I'm glad.
 Yeah, the Navy has in fact admitted it.
 
 [00:22:24] Randall L. Eaton:  
-Right. I think it's undeniable. I don't think they can hold that position much longer. There's just too much evidence to the contrary, right? Well, that's good in a way. I hope that contributes to getting that program shut down. On to this, you asked these questions about suicide, and I thought I should throw in a couple things. In our previous talks, I mentioned to you that in Puget Sound, for a number of years, they captured all the orcas for the world's aquariums from the mid-'60s to the mid-'70s. And I happened to run into Jerry Brown, an Athabaskan Indian, who was the head diver on all those capture efforts during that decade. And he showed me the movies which he took of every single capture of orca whales in that 10-year period. And I had my mind blown when I looked at it because when they finally got the orcas inside of the nets, big seine nets, and sometimes they fail completely in an effort that took several days and cost hundreds of thousands of dollars. But when they finally had a few perched up in the net, and they lowered these steel capture cages down in the water, I saw divers jump in the water, swim over to an orca, which is the world's largest living predator, and certainly can kill anything in and around the sea with impunity. Here's a 200-pound man swims over and puts his hand on the pectoral fin of an orca and guides it into the steel capture cage. Now at that point, that in itself is absolutely astounding to me. Obviously the orca is going along with this; has never been touched by a human, surely prior to that date, that moment, and would go into the capture cage. Now they lifted some of the orcas out. This is how they would separate the orcas they wanted to keep, which were primarily youngsters, from the orcas they wanted to release, and they would leave the ones they inside the net that they wanted to keep and send off to some aquarium. Well, some of the orcas, when they got inside that steel capture cage, even though they didn't resist the diver at all whatsoever, that led him into it, right, would let their air out, drop to the bottom of the cage, and be dead within a matter of seconds.
+Right. I think it's undeniable. I don't think they can hold that position much longer. There's just too much evidence to the contrary.
+
+[00:22:30] Art Bell:  
+Right.
+
+[00:22:31] Randall L. Eaton:  
+Well, that's good in a way. I hope that contributes to getting that program shut down. On to this, you asked these questions about suicide, and I thought I should throw in a couple things. In our previous talks, I mentioned to you that in Puget Sound, for a number of years, they captured all the orcas for the world's aquariums from the mid-'60s to the mid-'70s. And I happened to run into Jerry Brown, an Athabaskan Indian, who was the head diver on all those capture efforts during that decade. And he showed me the movies which he took of every single capture of orca whales in that 10-year period. And I had my mind blown when I looked at it because when they finally got the orcas inside of the nets, big seine nets, and sometimes they fail completely in an effort that took several days and cost hundreds of thousands of dollars. But when they finally had a few perched up in the net, and they lowered these steel capture cages down in the water, I saw divers jump in the water, swim over to an orca, which is the world's largest living predator, and certainly can kill anything in and around the sea with impunity. Here's a 200-pound man swims over and puts his hand on the pectoral fin of an orca and guides it into the steel capture cage. Now at that point, that in itself is absolutely astounding to me. Obviously the orca is going along with this; has never been touched by a human, surely prior to that date, that moment, and would go into the capture cage. Now they lifted some of the orcas out. This is how they would separate the orcas they wanted to keep, which were primarily youngsters, from the orcas they wanted to release, and they would leave the ones they inside the net that they wanted to keep and send off to some aquarium. Well, some of the orcas, when they got inside that steel capture cage, even though they didn't resist the diver at all whatsoever, that led him into it, right, would let their air out, drop to the bottom of the cage, and be dead within a matter of seconds.
 
 [00:24:37] Art Bell:  
 What?
@@ -247,7 +250,13 @@ Yeah. And this was the first orca that the attempt was ever made on back in the 
 Why had they made the decision to release? Just out curiosity.
 
 [00:27:25] Randall L. Eaton:  
-No, that's a perfectly good question. The owner, and this is a much to his credit, I think, the owner felt that even though that orca, that that particular orca, Haida, was definitely his bread and butter, the biggest attraction by far at his aquarium, that he felt that the he had so much admiration for Haida and for other orcas, he felt it was right to release him. He had the right intentions, no doubt. Right. The problem was that, according to Teresa St. John, he didn't want to go, and she told him that, and he listened, but he didn't take her seriously. The next day, they came in to release him out into the Sound, and he was dead in his pool.
+No, that's a perfectly good question. The owner, and this is a much to his credit, I think, the owner felt that even though that orca, that that particular orca, Haida, was definitely his bread and butter, the biggest attraction by far at his aquarium, that he felt that the he had so much admiration for Haida and for other orcas, he felt it was right to release him. He had the right intentions, no doubt.
+
+[00:27:49] Art Bell:  
+Right.
+
+[00:27:50] Randall L. Eaton:  
+The problem was that, according to Teresa St. John, he didn't want to go, and she told him that, and he listened, but he didn't take her seriously. The next day, they came in to release him out into the Sound, and he was dead in his pool.
 
 [00:28:10] Art Bell:  
 Wow.
@@ -1621,7 +1630,13 @@ No. Ah, I would imagine that a lawyer's point of view is hip, hip, hooray. You k
 Yeah, that's what I thought would make it interesting because kept running into some kind of like dead ends there last night. You know, some of the subjects with the your guest, and I thought, wow, the lawyer's point of view might be interesting.
 
 [01:47:20] Art Bell:  
-Well, the legal point of view, in other words, right? Well, a lawyer is no, you would go to perhaps a constitutional scholar, yeah, for an opinion of that sort. Thank you very much. But going to a lawyer is like going to the devil. You know, he'll talk about the subject, but he's a hired gun, and he will go out and, if he's fulfilling his obligation, defend to the very best of his ability either side of the question. That's what they do. By some, it is considered to be sort of devilish work. Actually, very devilish. First-time caller line, you're on the air. Hello.
+Well…
+
+[01:47:21] Caller 18:  
+The legal point of view, in other words, right?
+
+[01:47:23] Art Bell:  
+Well, a lawyer is… No, you would go to perhaps a constitutional scholar, yeah, for an opinion of that sort. Thank you very much. But going to a lawyer is like going to the devil. You know, he'll talk about the subject, but he's a hired gun, and he will go out and, if he's fulfilling his obligation, defend to the very best of his ability either side of the question. That's what they do. By some, it is considered to be sort of devilish work. Actually, very devilish. First-time caller line, you're on the air. Hello.
 
 [01:48:10] Caller 19 (Darren):  
 Hi. This is Darren. I'm from Lafayette, Louisiana.
@@ -1684,10 +1699,16 @@ Oh yes. Thank you. Yeah, I've noticed the delay. Okay, first you mentioned somet
 Yeah, but that would be counterproductive. If you cloned homosexuals to the point where there were, you know, whatever we have now, what 10%, something like that.
 
 [01:50:52] Caller 20 (Adam):  
-Yes, there would be estimated.
+Yes, there would be no…
+
+[01:50:53] Art Bell:  
+Is estimated. There would be no…
+
+[01:50:55] Caller 20 (Adam):  
+No reproduction.
 
 [01:50:56] Art Bell:  
-There would be no reproduction. No reproduction. Yeah, well, with no reproduction though, there would be no new meat, no new souls, sir. And with no new souls, there wouldn't be anything to be in contention over.
+No further… Yeah, well, with no reproduction though, there would be no new meat, no new souls, sir. And with no new souls, there wouldn't be anything to be in contention over.
 
 [01:51:09] Caller 20 (Adam):  
 That would be my first choice, though.
@@ -2614,7 +2635,25 @@ Yeah, just to be informal.
 Okay.
 
 [02:25:34] Caller 35 (Brother Bill):  
-First of all, I'd like to say God bless you for your endeavor to seek truth, and I'd just like to touch on a couple of things right quick on the surface. Okay. One, you had a caller saying you asked him where hell was according to the Bible. Yes. And hell is related to in the Bible as being in the center of the earth in Ephesians the fourth chapter. That's it. It relates to He that ascended. I know it. Into the heavens first descended into the lower parts of the earth to take captivity captives. There you are. We can also go back into the Old Testament when Moses prayed to God and it said the earth opened itself up and swallowed them into the pit.
+First of all, I'd like to say God bless you for your endeavor to seek truth, and I'd just like to touch on a couple of things right quick on the surface.
+
+[02:25:44] Art Bell:  
+Okay.
+
+[02:25:44] Caller 35 (Brother Bill):  
+One, you had a caller saying you asked him where hell was according to the Bible.
+
+[02:25:49] Art Bell:  
+Yeah.
+
+[02:25:50] Caller 35 (Brother Bill):  
+And hell is related to in the Bible as being in the center of the earth in Ephesians the fourth chapter.
+
+[02:25:57] Art Bell:  
+I see.
+
+[02:25:58] Caller 35 (Brother Bill):  
+It relates to He that ascended. I know it. Into the heavens first descended into the lower parts of the earth to take captivity captives. There you are. We can also go back into the Old Testament when Moses prayed to God and it said the earth opened itself up and swallowed them into the pit.
 
 [02:26:16] Art Bell:  
 That's right. I remember that.

@@ -501,10 +501,10 @@ Well, I understand the wrong issue, and I understand that would be wrong for you
 Yes,
 
 [00:38:26] Caller 11 (Trinity):  
-Just because something's wrong for one person again.
+Just because something's wrong for one person, again, yes-
 
 [00:38:28] Art Bell:  
-Yes, well, that's the conclusion I came to. Yes,
+Well, that's the conclusion I came to. Yes,
 
 [00:38:31] Caller 11 (Trinity):  
 Right. But it's the I heard a caller say something about it being a money issue or something like that.
@@ -3414,13 +3414,25 @@ Well, I knew that was coming. I had to be right here at the end of the show. The
 I get it daily, sir. I get it daily.
 
 [02:51:01] Art Bell:  
-You do.
+I'm sure you do.
 
 [02:51:02] Jan Newcombe Hodges:  
 Yep.
 
+[02:51:02] Art Bell:  
+In your emails.
+
 [02:51:02] Caller 25 (Lady of Knik):  
-Well, everybody's fulfilling prophecy. You know, go for it. Yep.
+Well, everybody's fulfilling prophecy. You know,
+
+[02:51:05] Jan Newcombe Hodges:  
+Yep.
+
+[02:51:05] Caller 25 (Lady of Knik):  
+Go forth.
+
+[02:51:06] Jan Newcombe Hodges:  
+Yep.
 
 [02:51:06] Art Bell:  
 Yep.

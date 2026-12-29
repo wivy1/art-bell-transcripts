@@ -772,7 +772,7 @@ Oh, I've got it. Yes.
 And yeah, I wanted to let your listeners know that yeah, it's out on the market now and for $8.99, and they can call me at five-
 
 [00:53:07] Art Bell:  
-No, no, no, no, no.
+No, no, no, no, no. No.
 
 [00:53:08] Caller 13 (Thomas):  
 No.
@@ -3379,13 +3379,13 @@ Yeah.
 Yeah.
 
 [02:10:03] Art Bell:  
-Yeah. Should be,
+Yeah. Yeah, see-
 
 [02:10:04] Caller 42 (Kansas Core Conservative):  
-But
+Could be, but I bet you-
 
 [02:10:04] Art Bell:  
-I bet you. I'm telling you, the real reason that men can't have many, many wives is simple, true human behavior. That you know there would be, there would be murders, there would be killings, there would be. It would make today's typical family dispute look like a kindergarten battle. Trust me.
+I'm telling you, the real reason that men can't have many, many wives is simple, true human behavior. That you know there would be, there would be murders, there would be killings, there would be. It would make today's typical family dispute look like a kindergarten battle. Trust me.
 
 [02:10:25] Caller 42 (Kansas Core Conservative):  
 Well, I think if you tried that with American women, you're probably right. The Mormons back in the old days-they were importing women by the bushel basketful from Europe. Yeah, I think you might be able to get away with that with some Oriental women.

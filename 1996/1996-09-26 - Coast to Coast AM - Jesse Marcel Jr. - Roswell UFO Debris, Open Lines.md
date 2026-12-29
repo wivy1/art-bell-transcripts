@@ -263,7 +263,7 @@ Do you recall? You must have hefted one or picked one up in your hand.
 Oh yeah. Yeah.
 
 [00:15:12] Art Bell:  
-Was it heavy as in iron?
+Was it heavy as in iron, or-
 
 [00:15:15] Jesse Marcel Jr.:  
 No, no. It was a very light. You know, I don't recall any weight to it or mass to it at all. Just being like this, like feather. You know, I don't remember something that wasn't there though. I mean, but in my recollection, it was a very light light structure.
@@ -1387,7 +1387,13 @@ Oh, I see.
 Okay, that's it.
 
 [01:18:38] Caller 9 (Nathan):  
-Interesting. Okay. Well, in fact, there was a Whitley Strieber symposium up in Austin that I was going to go to. I heard about that. Did you heard of it? Here, had you heard about that?
+Interesting.
+
+[01:18:39] Art Bell:  
+Yes.
+
+[01:18:39] Caller 9 (Nathan):  
+Okay. Well, in fact, there was a Whitley Strieber symposium up in Austin that I was going to go to. I heard about that. Did you heard of it? Here, had you heard about that?
 
 [01:18:46] Art Bell:  
 No.
@@ -2985,7 +2991,7 @@ I don't know. I'm not- I don't listen to the- I actually-
 Do you believe? Do you believe that animals become as species become extinct?
 
 [02:26:34] Caller 28:  
-Yeah.
+Yeah, certainly.
 
 [02:26:34] Art Bell:  
 You do. You do believe that?
@@ -3246,10 +3252,10 @@ But this thing left scratch marks on his deck, and they published a picture whic
 Really?
 
 [02:43:05] Caller 31 (Corky):  
-And later, the dogs. They noticed in the morning the dogs were unresponsive to light, and he said they seemed to be heavily sedated. Oh. And they took the dogs to the vet, and one of them had a cut about an inch and a half on his back
+And later, the dogs. They noticed in the morning the dogs were unresponsive to light, and he said they seemed to be heavily sedated. Oh. And they took the dogs to the vet, and one of them had a cut about an inch and a half on his back leg.
 
 [02:43:20] Art Bell:  
-Leg. Wow.
+Wow.
 
 [02:43:21] Caller 31 (Corky):  
 But that's pretty much what the newspaper had to say.

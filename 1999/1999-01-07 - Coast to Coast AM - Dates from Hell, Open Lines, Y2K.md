@@ -2596,10 +2596,16 @@ Huh?
 Isn't that kind of weird?
 
 [01:52:52] Art Bell:  
-Ah, yes. Although I've heard weirder. Yeah. I've heard stories about that go way beyond that, where the presence actually grabs you. Now, how would that be? Eh,
+Ah, yes. Although I've heard weirder.
+
+[01:52:56] Caller 29:  
+Yeah.
+
+[01:52:56] Art Bell:  
+I've heard stories about that go way beyond that, where the presence actually grabs you. Now, how would that be?
 
 [01:53:05] Caller 29:  
-That'd be pretty weird too.
+Eh, that'd be pretty weird too.
 
 [01:53:07] Art Bell:  
 Or presses you down into the bed, beginning to smother you. And they look up, and you know what they see?

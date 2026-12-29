@@ -793,13 +793,19 @@ We did. We set this problem up the way that we do in technical remote viewing to
 Right.
 
 [01:10:33] Ed Dames:  
-And this we did. So the good news is, and fascinating news is, that Miss Zelitsky has what she says she has. She has what NASA has so often called non-fractal images. These are artificial structures. There is a tremendous amount of rubble, heavy-duty rubble at the 2,200 feet level. But more, and in that rubble, is at least one, possibly two. At least we locked onto one or two. My colleagues and I, very large pyramids that are still that are intact. There's a lot of rubble on this plain, but the pyramids are intact.
+And this we did. So the good news is, and fascinating news is, that Miss Zelitsky has what she says she has. She has what NASA has so often called non-fractal images. These are artificial structures. There is a tremendous amount of rubble, heavy-duty rubble at the 2,200 feet level. But more, and in that rubble, is at least one, possibly two. At least we locked onto one or two. My colleagues and I, very large pyramids that are still that are intact. There's a lot of rubble on this plain, but the pyramids are intact, Art.
 
 [01:11:18] Art Bell:  
-Are pyramids?
+Pyramids?
 
 [01:11:19] Ed Dames:  
-Yes, very large. They're on a square base. They're not. It isn't like the pyramids that you see in Egypt on the Giza Plateau, where the pyramid goes down and meets the ground. Yes. These two pyramids are on a square base, raised base.
+Yes, very large.
+
+[01:11:20] Art Bell:  
+At 2,200 feet down.
+
+[01:11:20] Ed Dames:  
+They're on a square base. They're not. It isn't like the pyramids that you see in Egypt on the Giza Plateau, where the pyramid goes down and meets the ground. Yes. These two pyramids are on a square base, raised base.
 
 [01:11:33] Art Bell:  
 Oh my God! You know that's just like Mars.
@@ -940,10 +946,16 @@ When did that happen, Ed?
 About two years ago.
 
 [01:21:56] Art Bell:  
-Two years ago?
+Two years ago? I'll be damned.
 
-[01:21:57] Ed Dames:  
-Oh, damned. Yeah, but we'd be glad to do it again, Art. You know why? Because it's fun.
+[01:21:58] Ed Dames:  
+Yeah, but we'd be glad to do it again, Art. You know why?
+
+[01:22:02] Art Bell:  
+Well-
+
+[01:22:02] Ed Dames:  
+Because it's fun. Not for the money.
 
 [01:22:02] Art Bell:  
 I have repeatedly invited the amazing, not so amazing, Randi onto the program, and he has consistently, as you well know, refused.
@@ -1102,7 +1114,13 @@ Yeah, it's not. It is paranormal, for lack of a better word, and it is creepy. B
 Ed, and it can be photographed. Can I ask you anything about the nature of this projection or this poltergeist? In other words, can something like this actually harm a child? Or since the child is in effect projecting the energy that allows it, would it? I'm not even sure of what I'm asking. Ed, I guess I'm asking if it can be dangerous in any way.
 
 [01:40:29] Ed Dames:  
-Only the no, it doesn't have a mind of its own. It's just energy. It can be dangerous only to the extent that, in certain cases, I mean, knives and forks and spoons have flown across the room, right? Because energy has lifted it up.
+Only the no, it doesn't have a mind of its own. It's just energy. It can be dangerous only to the extent that, in certain cases, I mean, knives and forks and spoons have flown across the room.
+
+[01:40:41] Art Bell:  
+Right.
+
+[01:40:41] Ed Dames:  
+Because energy has lifted it up.
 
 [01:40:43] Art Bell:  
 That's right.
@@ -1135,7 +1153,13 @@ Two hours. Okay. Well, the underwater city thing is a classic RV target. So easi
 Yes.
 
 [01:41:55] Art Bell:  
-A real thing. You're trying to you're not imagine God. You're trying to detect, perceive, duplicate on paper what really is down there, but it's a real thing, just like you're looking for a gas canister, which you did in the military for in Iraq. It's a real thing, so piece of cake compared to.
+A real thing. You're trying to you're not imagine God. You're trying to-
+
+[01:42:01] Ed Dames:  
+Perceive.
+
+[01:42:01] Art Bell:  
+Detect, perceive, duplicate on paper what really is down there, but it's a real thing, just like you're looking for a gas canister, which you did in the military for in Iraq. It's a real thing, so piece of cake compared to.
 
 [01:42:16] Ed Dames:  
 Yes, compared to this, one in fact, one could not even tackle this. Even as a you would have to be a teacher, an actual technical remote viewer teacher, go all the way through the institute's courses in order to handle something like this. It is not easy. It's not a beginning technical remote viewing project like the underwater structures are. They are very easy to do.
@@ -1501,7 +1525,13 @@ I wouldn't do that with a person's soul.
 Do you think there's any? Well, do you think there's any chance, Ed, that you will be able to get one in a box?
 
 [02:06:01] Ed Dames:  
-Oh, well, we're going to have to study this. I'm going to call in my A team. We're going to sit down and we're going to grab for instance.
+Oh, well, we're going to have to study this. I'm going to call in my A team. We're going to sit down and, and-
+
+[02:06:07] Art Bell:  
+All right.
+
+[02:06:07] Ed Dames:  
+We're gonna, we're gonna grab, for instance-
 
 [02:06:08] Art Bell:  
 I think you would, Ed. We got to go. We will be back. We'll talk a little bit about the weather. I'm telling you, they're saying they're going underwater in Houston. It's just one current example. And by the way, our affiliate in Houston is off the air, covering what's going on down there. That's how serious it is. So we'll talk about the weather and what's happening in a minute with Major Ed Dames. Well, in a few minutes, we'll be right back.

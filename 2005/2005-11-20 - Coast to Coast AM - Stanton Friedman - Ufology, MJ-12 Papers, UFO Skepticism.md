@@ -1028,7 +1028,13 @@ Okay.
 And then he neglected to mention another agreement we had, which is that he challenged me about one of the MJ-12 documents, the Cutler-Twining memo, a one pager that mentions NSC MJ-12, National Security Council MJ-12 Special Studies Project. And of course, he said it's obviously a phony, and he pointed out, as of course I had already noted, that it was done in the large pica type, but it should have been done in the small elite type, because the National Security Council and the White House used elite type. And he could prove it with these nine documents that he had obtained by mail. He of course never been to the Eisenhower Library, and this was 1954 while Eisenhower was president. And he challenged me. He offered me $100 each for every genuine letter, memo, et cetera, done in the same size and style type as the Cutler-Twining memo. Unfortunately, he set a limit of 10.
 
 [01:38:32] Art Bell:  
-Oh, I see. And did you make all 10?
+Oh, I see.
+
+[01:38:34] Stanton Friedman:  
+And, uh-
+
+[01:38:35] Art Bell:  
+Did you make all 10?
 
 [01:38:35] Stanton Friedman:  
 Oh, I sent him 14.

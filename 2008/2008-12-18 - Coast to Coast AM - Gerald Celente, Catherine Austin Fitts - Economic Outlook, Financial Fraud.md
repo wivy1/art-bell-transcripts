@@ -51,7 +51,13 @@ No, that was '07, 101 years ago. This is- I'm talking about the one we're going 
 Right. They called it the Panic of '07. We called it a year ago the Panic of '08.
 
 [00:09:22] Art Bell:  
-Okay. Yeah. Why not?
+Okay.
+
+[00:09:22] Gerald Celente:  
+And-
+
+[00:09:22] Art Bell:  
+Yeah. Why not?
 
 [00:09:23] Gerald Celente:  
 Well, that's you know, so that's what it seems like. It's been the financial panic, and the financial panic, of course, will go into the next phase,

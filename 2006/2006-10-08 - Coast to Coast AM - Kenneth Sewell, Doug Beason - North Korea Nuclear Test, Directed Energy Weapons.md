@@ -341,10 +341,10 @@ Around 19, 18 kilotons, up around on the order of 20 kilotons.
 20 kilotons, and again, the estimations are perhaps 400 kilotons for this, or less for this device just set off in North Korea.
 
 [00:55:27] Doug Beason:  
-Well, I think yeah, I can't really comment on the yield, but 400 kilotons is it would be incredibly high. And in fact, I think what I might have seen on CNN was actually 400 tons, and not 400 kilotons,
+Well, I think yeah, I can't really comment on the yield, but 400 kilotons is it would be incredibly high. And in fact, I think what I might have seen on CNN was actually 400 tons, and not 400 kilotons, which is-
 
 [00:55:41] Art Bell:  
-Which is really
+Really?
 
 [00:55:42] Doug Beason:  
 Yeah, that's right. Which, and in fact, from what I've seen on the news services, they were quoting senior intelligence officials as saying it's more than a fizz than a pop, which would lead me to believe, again from unclassified sources, that they might not have gotten quite the yield that they were expecting.
@@ -572,7 +572,7 @@ Right. Without revealing directly any knowledge you might have about this specif
 There are the way things like this typically work, or that you want to be able to make the best assessments from the available data, and those assessments again are all collected, and the analysts give their best judgments, and then you get a judgment from the what we call the community, which is used and presented to various decision makers. Some people have criticized that judgment in the past. For example, the intelligence community, the way that they judged the existence of weapons of mass destruction back with Iraq, there was a lot of criticism now even about the methodology that the way that that data was presented that is was it tainted by people having they were prejudging the data and so I just don't want to speculate on what the what will come out of this process not at this point.
 
 [01:28:10] Art Bell:  
-Okay, but
+Okay, um.
 
 [01:28:13] Doug Beason:  
 But I tell you if you know taking off my Los Alamos hat and stepping back and looking at all the data that's coming out it's pretty tough not to be convinced that something pretty serious happened.

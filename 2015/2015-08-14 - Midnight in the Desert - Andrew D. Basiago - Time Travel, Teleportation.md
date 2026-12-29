@@ -623,16 +623,16 @@ Right.
 And I said, Mr. Connison, whose name I clearly remembered from my dad's talking about him and meeting him on the project. I said, "I'm going to write a book, tell it all, and try to get it made into a major motion picture." And this is a direct quote from a career engineer at the Ralph M. Parsons Company, who I'm alleging was involved in the time travel.
 
 [01:24:24] Art Bell:  
-Now, can you understand that people listening to this right now might also consider that as a motivation for you to be telling, in quotes, a story book,
+Now, can you understand that people listening to this right now might also consider that as a motivation for you to be telling, in quotes, a story. Book,
 
 [01:24:34] Andrew D. Basiago:  
-Well,
+Well, no, no, no, no.
 
 [01:24:34] Art Bell:  
 Motion picture?
 
 [01:24:36] Andrew D. Basiago:  
-This is what. Well, hold on. This is what Con- Well, I was. I've held off on completing my book and seeking, selling my movie rights or producing my story for 15 years. So I think I've earned my props in terms of not privateering. But imagine,
+This is what Con- Well, hold on. This is what Con- Well, I was. I've held off on completing my book and seeking, selling my movie rights or producing my story for 15 years. So I think I've earned my props in terms of not privateering. But imagine,
 
 [01:24:49] Art Bell:  
 Oh, you've earned your props tonight, right here. You've earned your props. Don't worry about that. This story is told in a way that is very, very believable. I'm just saying people might look at it that way, Andrew, that you're going to write a book, perhaps have a movie, and they'll look at that as motivation.
@@ -771,7 +771,19 @@ All right.
 I encountered you when I was in Project Pegasus, and I've been waiting 15 years to tell you.
 
 [01:42:15] Art Bell:  
-Well, I'll tell the audience, and I don't think I've really told anybody that I know of, except some close friends a long time ago. I worked for ITT in Nutley, New Jersey. I was a technician, and I was checking waveguide for a government project, rather secret government project, actually. So that's the truth. I don't exactly remember what you just said about the children and about my expletive, but I indeed worked for ITT in Nutley, New Jersey. So, oh my God, I just. Okay, that's a bomb. That's a bombshell. Okay. Okay. Yeah, I'm going to break it here because how the hell could he know that?
+Well, I'll tell the audience, and I don't think I've really told anybody that I know of, except some close friends a long time ago. I worked for ITT in Nutley, New Jersey. I was a technician, and I was checking waveguide for a government project, rather secret government project, actually. So that's the truth. I don't exactly remember what you just said about the children and about my expletive, but I indeed worked for ITT in Nutley, New Jersey. So, oh my God, I just-
+
+[01:42:54] Andrew D. Basiago:  
+So, Art-
+
+[01:42:55] Art Bell:  
+Okay, that's a bomb. That's a bombshell.
+
+[01:42:57] Andrew D. Basiago:  
+Okay. Okay.
+
+[01:42:59] Art Bell:  
+Yeah, I'm going to break it here because how the hell could he know that?
 
 [01:43:05] Art Bell:  
 But I was working for ITT in Nutley, New Jersey. At the time, I lived in Newark, New Jersey, with my dad, and commuted by bus to Nutley. I was checking waveguide for SWR for those of you who know what that means, and working in vans that were- You know, I don't want to talk a lot about this because I don't know. I do know a lot of it was classified, and I don't know how much I can actually talk about. But yes, he dropped a quantum bombshell on me. There's no question about that, and I'm giving it as much thought as I can, trying to decide how he knows this. Andrew, you're back on the air.
@@ -872,17 +884,20 @@ So the president has not publicly affirmed his involvement. He is now commander 
 [01:51:08] Art Bell:  
 All right, Lawrence, you're on the air with Andy. Where are you calling from, please?
 
-[01:51:15] Caller 3 (Lawrence):  
+[01:51:13] Caller 3 (Lawrence):  
+Hello, Art.
+
+[01:51:15] Art Bell:  
 Hello.
 
 [01:51:17] Art Bell:  
 Yes, where are you?
 
 [01:51:18] Caller 3 (Lawrence):  
-Yes, where-
+Hello?
 
 [01:51:18] Art Bell:  
-You're on the air? Where are you?
+Yes, where- You're on the air. Where are you?
 
 [01:51:20] Caller 3 (Lawrence):  
 I live in London.
@@ -1127,9 +1142,15 @@ Hi.
 By the way, that caller who was talking about the blacksmith was making a joke about a Back to the Future movie, the final Back to the Future movie, where he went and he talked about having a train. He was yanking your chain.
 
 [02:13:53] Art Bell:  
-Yeah, well, I can't resist.
+Yeah, well, they can't resist.
 
 [02:13:54] Andrew D. Basiago:  
+I ha-
+
+[02:13:55] Art Bell:  
+Yeah, yeah.
+
+[02:13:55] Andrew D. Basiago:  
 I haven't seen it, so I can't comment.
 
 [02:13:57] Caller 11:  

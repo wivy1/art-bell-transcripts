@@ -656,10 +656,10 @@ Yes.
 Okay, there you are, my friend. Yeah. Listen, Jeff, I really thank you for the report on how it's going there. Stay in touch with us.
 
 [00:26:09] Caller 1 (Jeff):  
-All right, Art.
+All right, Art. Thank you.
 
 [00:26:10] Art Bell:  
-All right. Thank you. Take care. There's New Hampshire. So what we'd like to be able to do, Steven, is call on you from time to time when we have questions about things in the weather, and I guess that's going to be more and more as we go on here.
+All right. Take care. There's New Hampshire. So what we'd like to be able to do, Steven, is call on you from time to time when we have questions about things in the weather, and I guess that's going to be more and more as we go on here.
 
 [00:26:25] Steven M. Sambol:  
 I think so. If there's just a couple of things I might mention, Art.
@@ -1394,7 +1394,19 @@ No, I don't.
 And you may not want to go there.
 
 [01:13:02] Art Bell:  
-I may go there, but I want to talk to you privately because I don't blame you. Oh God! I don't blame you. So there's actually a phone number for the Antichrist's organization.
+I may go there, but I want to talk to you privately before we go there.
+
+[01:13:06] Kathleen A. Keating:  
+No, I don't blame you.
+
+[01:13:07] Art Bell:  
+Oh God!
+
+[01:13:08] Kathleen A. Keating:  
+I don't blame you.
+
+[01:13:08] Art Bell:  
+So there's actually a phone number for the Antichrist's organization.
 
 [01:13:13] Kathleen A. Keating:  
 Yeah, several of them. I mean, they're all over the world.
@@ -3914,7 +3926,13 @@ Well, I think it may seem like a good thing in the beginning, but I think that w
 I think so too. First-time caller line, you're on the air with Kathleen Keating. Hello.
 
 [03:13:53] Caller 25 (Michael):  
-Kathleen. Yeah. Hey, how are you doing? This is Michael in El Paso, Texas, at the moment. I'm a truck driver, and of course, I just came out of Laredo, Texas, this afternoon. And with what you guys were talking about on the Mexican border, you know, NAFTA has just given an influx of trucks, Mexican trucks into the United States to actually run the whole state, and you know, I mean, this is thousands of trucks coming across our borders every day. So what you're saying kind of it's alarming to me.
+Kathleen?
+
+[03:13:54] Kathleen A. Keating:  
+Yeah.
+
+[03:13:55] Caller 25 (Michael):  
+Hey, how are you doing? This is Michael in El Paso, Texas, at the moment. I'm a truck driver, and of course, I just came out of Laredo, Texas, this afternoon. And with what you guys were talking about on the Mexican border, you know, NAFTA has just given an influx of trucks, Mexican trucks into the United States to actually run the whole state, and you know, I mean, this is thousands of trucks coming across our borders every day. So what you're saying kind of it's alarming to me.
 
 [03:14:31] Kathleen A. Keating:  
 Well, it's very alarming. I talked to a former customs agent, John Carman. I think Art's talked to him too. At least John mentioned that he's been down there, and they're just letting trucks and everything else through without being stopped, and that's a very dangerous situation for us.

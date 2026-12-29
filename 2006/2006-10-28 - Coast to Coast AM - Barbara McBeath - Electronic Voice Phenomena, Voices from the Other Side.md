@@ -757,25 +757,40 @@ Well, this was in the middle of winter, and when we go to cemeteries, we take ou
 A GIS style picnic 1:30 in the morning in the middle of the cemetery. Okay, here we go. Listen carefully.
 
 [01:14:58] Jenny Nielsen (recording):  
-Did you just pull the blanket?
+Did you just pull on the blanket?
 
-[01:15:12] Barbara McBeath (recording):  
+[01:15:00] Barbara McBeath (recording):  
 No.
 
-[01:15:12] Unknown Speaker 2 (recording):  
+[01:15:01] Unknown Speaker 2 (recording):  
 I did.
 
-[01:15:12] Jenny Nielsen (recording):  
+[01:15:02] Jenny Nielsen (recording):  
 Did you feel like a tug?
 
-[01:15:12] Barbara McBeath (recording):  
+[01:15:04] Barbara McBeath (recording):  
 No.
 
-[01:15:12] Unknown Speaker 2 (recording):  
+[01:15:07] Unknown Speaker 2 (recording):  
 I did. I did.
 
+[01:15:12] Barbara McBeath:  
+Now this was-
+
 [01:15:12] Art Bell:  
-Now this was. It was the "I did" part that was the voice from the other side, right? And that was clearly a child's voice. All right. After the break, we'll play that one again for you. Again, I'm chilled by the fact that there are so many child's voices involved in all of this. We're listening to the Ghost Investigators Society latest. By the way, you can get historical GIS recordings on their website. We'll tell you all about it.
+It was, it was the "I did" part that
+
+[01:15:15] Barbara McBeath:  
+Right.
+
+[01:15:16] Art Bell:  
+was the voice from the other side, right?
+
+[01:15:17] Barbara McBeath:  
+Right. And it sounded like a little child.
+
+[01:15:17] Art Bell:  
+And that was clearly a child's voice. All right. After the break, we'll play that one again for you. Again, I'm chilled by the fact that there are so many child's voices involved in all of this. We're listening to the Ghost Investigators Society latest. By the way, you can get historical GIS recordings on their website. We'll tell you all about it.
 
 [01:15:45] Art Bell:  
 It is a very good day to you all from here in Manila. To the north of us, a storm is screaming toward Luzon. And if you go to the `coasttocoastam.com` website, you can see its storm track and the intensity. It's intensifying rapidly. Here in Manila, we've got kind of a strange fog haze, something ahead of the storm. As I mentioned earlier, kind of the you know the still, the quiet before the storm, if you will. My guest is Barbara McBeath from the GIS. That's the Ghost Investigators Society. They do recordings of, if you will, ghosts, something from the other side. We'll get back to it if you'll just stay right there.
@@ -1703,11 +1718,23 @@ Me too. I know what they aren't. And in the beginning, when we started dealing w
 [02:16:54] Barbara McBeath:  
 That's correct.
 
-[02:16:55] Art Bell:  
-I mean, so we have whatever it is, it's real.
+[02:16:54] Art Bell:  
+Or even close.
+
+[02:16:55] Barbara McBeath:  
+I mean-
+
+[02:16:56] Art Bell:  
+So-
+
+[02:16:56] Barbara McBeath:  
+We have recorded-
+
+[02:16:56] Art Bell:  
+Whatever it is, it's real.
 
 [02:16:58] Barbara McBeath:  
-Well, I don't know, Art. It's a kind of a sad situation for many souls.
+Well, I don't know, Art. It's kind of a sad situation for many souls.
 
 [02:17:09] Art Bell:  
 It is. All right, here we go. A lot of people want to talk to you. Let's go to the wildcard line and say hi. You're on the air with Barbara.
@@ -1853,14 +1880,23 @@ I'm beginning to wonder.
 [02:25:59] Barbara McBeath:  
 I do think that there are times when family members come to us for certain reasons, but I don't believe that they. This is just my own belief now. I don't believe that they always stay as a ghost. A ghost is usually experienced by many different people over a period of time. There's been recorded, documented hauntings that have taken place for hundreds of years in certain locations. I would hate to think that my loved ones were stuck here as ghosts.
 
-[02:26:35] Caller 16 (Paula):  
-Yeah. Well, as many people as you have taped, I'm just beginning to wonder.
+[02:26:35] Art Bell:  
+Yeah, me too.
+
+[02:26:36] Caller 16 (Paula):  
+Well, as many people as you have taped, I'm just beginning to wonder.
+
+[02:26:40] Art Bell:  
+Yeah.
 
 [02:26:40] Barbara McBeath:  
-Well, especially the children.
+Well-
+
+[02:26:40] Caller 16 (Paula):  
+I mean, especially the children.
 
 [02:26:42] Barbara McBeath:  
-Yes, I know.
+Yes, I know. I know.
 
 [02:26:43] Caller 16 (Paula):  
 That's really got me upset.

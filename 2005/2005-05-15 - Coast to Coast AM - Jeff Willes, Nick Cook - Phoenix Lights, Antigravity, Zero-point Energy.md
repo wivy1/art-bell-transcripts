@@ -418,10 +418,10 @@ In reference to Phoenix Lights.
 Yes, sir.
 
 [00:33:05] Caller 4 (Scott):  
-You, the other gentleman, feels it's not of this origin, yet you feel that it is some form of domestic. And my question -
+You- the other gentleman feels it's not of this origin, yet you feel that it is some form of domestic. And my question is-
 
 [00:33:11] Art Bell:  
-No, no, no, no, no, no. Let's be very careful. I think there's about a 50-50, maybe 60-40 probability in favor of it being U.S. experimental aircraft. But when I say 60-40, the 60 is in favor of extraterrestrial because these things do things that, sir, we just don't have yet.
+No, no, no, I- no, no, no. Let's be very careful. I think there's about a 50-50, maybe 60-40 probability in favor of it being U.S. experimental aircraft. But when I say 60-40, the 60 is in favor of extraterrestrial because these things do things that, sir, we just don't have yet.
 
 [00:33:36] Caller 4 (Scott):  
 Indeed. What I let's say it is not of this origin. Why always Phoenix? I mean,
@@ -970,16 +970,16 @@ She does. This was a contract. In fact, she was paid. Her company was paid $500,
 And exactly how far along do we know her to be?
 
 [01:24:45] Nick Cook:  
-Well. This is an interesting one because I met and interviewed her at this conference in Washington two years ago. But and she was quite forthcoming. She didn't want to discuss her military work. She struck me as an enlightened individual who would like her work to be done for peaceful purposes. But she's caught between the devil and the deep blue sea, in that she knows that the best, perhaps the only means of short-term funding is through the military. But what she was saying was that she was very close to developing hardware, and that this
+Well. This is an interesting one because I met and interviewed her at this conference in Washington two years ago. But and she was quite forthcoming. She didn't want to discuss her military work. She struck me as an enlightened individual who would like her work to be done for peaceful purposes. But she's caught between the devil and the deep blue sea, in that she knows that the best, perhaps the only means of short-term funding is through the military. But what she was saying was that she was very close to developing hardware, and that this hardware-
 
 [01:25:27] Art Bell:  
-Anti-gravity hardware?
+Anti- anti-gravity hardware?
 
 [01:25:29] Nick Cook:  
-Yeah, this is a force field beam, what Podkletnov terms a pulsed anti-gravitational beam, to which would which she was saying would generate 11 kilowatts of energy. Now, in an initial application, that's quite a lot, but in it.
+Yeah, this is a force field beam, what Podkletnov terms a pulsed anti-gravitational beam, to which would which she was saying would generate 11 kilowatts of energy. Now, in an initial application, that's quite a lot, but in its ultimate ap-
 
 [01:25:54] Art Bell:  
-Well, it is, but with what kind of input to achieve this?
+Well, it is, but, but with what kind of input to achieve this?
 
 [01:26:00] Nick Cook:  
 You are you're talking about a jolt of electricity into the influence of the superconducting disc of a couple of million volts, so

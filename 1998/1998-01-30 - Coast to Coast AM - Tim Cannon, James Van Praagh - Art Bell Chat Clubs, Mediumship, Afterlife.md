@@ -452,7 +452,13 @@ Homes, there's exactly right meadows, schools, halls of learning made of mother 
 All right, let me tell you how really limited I am. All right, I can conceive of heaven. I can conceive of a wonderful place, but it does not include wings flitting about on clouds, soft harp music. It includes some rather, as I think about it now, James, some rather earthly kinds of things. It includes women. It includes the NFL. It includes beer. It includes radio. It includes all the things that I love. And if those things aren't there, then that wouldn't be heaven for me. So,
 
 [00:30:09] James Van Praagh:  
-You got it right. What is what you make it? Heaven is your own consciousness.
+You got it right.
+
+[00:30:10] Art Bell:  
+What do I-
+
+[00:30:10] James Van Praagh:  
+Heaven's what you make it. Heaven is your own consciousness.
 
 [00:30:13] Art Bell:  
 Really?
@@ -635,7 +641,13 @@ You bet, that would be hell.
 So I mean, do you find people in that sort of a condition?
 
 [00:38:35] James Van Praagh:  
-I'm sure I do. A lot of times I find people. Yes, that's when I tell people who I'm sitting with to, you know, now it's up to you to forgive this person. Send them forgiveness. Send them floods of love. Tell them, you know, it's okay. You know, you forgive them, and because it'll help them to forgive themselves. You see, it'll help the spirit to forgive themselves and move on. You know, and they have to realize they're not perfect. And I find this especially true in suicides. I find that many of those who pass on find it very, very difficult to, you know, they see what they've done, and I have a whole chapter in the book about it, and it's awful. There was one suicide
+I'm sure I do.
+
+[00:38:36] Art Bell:  
+Oh, you do.
+
+[00:38:36] James Van Praagh:  
+A lot of times I find people. Oh yes, and that's when I tell people who I'm sitting with to, you know, now it's up to you to forgive this person. Send them forgiveness. Send them floods of love. Tell them, you know, it's okay. You know, you forgive them, and because it'll help them to forgive themselves. You see, it'll help the spirit to forgive themselves and move on. You know, and they have to realize they're not perfect. And I find this especially true in suicides. I find that many of those who pass on find it very, very difficult to, you know, they see what they've done, and I have a whole chapter in the book about it, and it's awful. There was one suicide
 
 [00:39:09] Art Bell:  
 Is not painless.
@@ -722,7 +734,13 @@ Why in and out?
 In and out of the head. It's adjusting itself to the new vibration of the body. Usually, it's working things out, and it goes in and out. It'll come out of the head area.
 
 [00:42:41] Art Bell:  
-So then, at the moment, what's the lesson that closes the baby? At the moment of conception, the spirit is not inculcated.
+So then, at the moment-
+
+[00:42:42] James Van Praagh:  
+What's the last thing that closes in the baby?
+
+[00:42:44] Art Bell:  
+At the moment of conception, the spirit is not inculcated.
 
 [00:42:50] James Van Praagh:  
 Correctly, that's correct. Huh, that's correct.
@@ -1952,10 +1970,7 @@ You, we do judge ourselves, and I think we believe that we see if we've earned t
 Nobody's going to be any harsher, I think.
 
 [01:40:32] James Van Praagh:  
-No one but ourselves.
-
-[01:40:34] Art Bell:  
-Very, very true.
+No one but ourselves. Very, very true.
 
 [01:40:36] Art Bell:  
 It's a horrifying thought.
@@ -2225,7 +2240,13 @@ Ah. Ah, good question. I once did. I used to work with the police, and I had to 
 Oh my God,
 
 [01:51:33] James Van Praagh:  
-Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, "You think this was a suicide?" And he says, "It was not a suicide." And she was shocked. And said, "What are you talking about?" I said, "Well, your husband is talking to me that there were two men responsible for his death." And I said, "He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, "Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him. Wow. Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men, and they're now serving jail time.
+Bury them and put leaves on top and boulders. I stopped doing that, but that was that, and I stopped doing it. I couldn't take it. It was too much for me. There was one situation I did a reading with, which was very very interesting. There was a someone that came to me, and it was the lady and her husband died. Now I didn't know this, but he came through. I said, "You think this was a suicide?" And he says, "It was not a suicide." And she was shocked. And said, "What are you talking about?" I said, "Well, your husband is talking to me that there were two men responsible for his death." And I said, "He's talking about diamonds, and there was a fight about diamonds, and you found him in a field, didn't you?" She says, "Yes." And there was a gun. Yes. What happened was this man, as we found out, was working. He worked in a jewelry exchange, and two coworkers were in some kind of a cahoots, and they killed him.
+
+[01:52:28] Art Bell:  
+Wow.
+
+[01:52:29] James Van Praagh:  
+Made it look like a suicide, and it's the information that was gathered from that. The police listened to it, and they were able to apprehend the two men, and they're now serving jail time.
 
 [01:52:39] James Van Praagh:  
 So isn't that wild?

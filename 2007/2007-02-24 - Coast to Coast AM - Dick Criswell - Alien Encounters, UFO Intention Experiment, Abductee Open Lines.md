@@ -1436,7 +1436,7 @@ No, no, no.
 These people who call and report these things?
 
 [01:40:54] Caller 20:  
-No. Well, the, yeah, I guess that's part of it. I'm more curious. You know, I question my sanity.
+Yes. No. Well, the, yeah, I guess that's part of it. I'm more curious. You know, I question my sanity.
 
 [01:41:04] Art Bell:  
 All right, let me ask you a question, caller. How sure are you of what you experienced?
@@ -2171,7 +2171,13 @@ Yeah.
 I got scared. I just no way. You know what? It's you know what I think. We're crying wolf here. That was a bad idea, Art, because you know I felt real bad. I got scared. I went inside. I said, What are we doing? You know, we're making these things come here. They're probably there in case some sort of natural disaster or something. We know we need help from these individuals, but I looked on the internet because this is ridiculous. UFO like a jellyfish. I typed in UFO and jellyfish, and guess what? They exist.
 
 [02:28:15] Art Bell:  
-Oh, I know. I know. Listen, it's like we set something loose. It's going crazy out there. So yeah, I you know I don't know if it was a good idea or a bad idea. I don't. Based on what we've seen so far, it's not a bad idea in the sense that I haven't heard of any negative encounters as a result of it. I've just heard of lots of things in our sky suddenly being seen, lots and lots of things suddenly being seen. Now, it could be the result of just asking people to look in the sky. I cannot dismiss that, or it could be that we really generated something that's still ongoing. First-time caller line, you're on the air.
+Oh, I know. I know. Listen, it's like we set something loose. It's going crazy out there. So-
+
+[02:28:22] Caller 34:  
+Yeah.
+
+[02:28:23] Art Bell:  
+I, you know, I don't know if it was a good idea or a bad idea. I don't. Based on what we've seen so far, it's not a bad idea in the sense that I haven't heard of any negative encounters as a result of it. I've just heard of lots of things in our sky suddenly being seen, lots and lots of things suddenly being seen. Now, it could be the result of just asking people to look in the sky. I cannot dismiss that, or it could be that we really generated something that's still ongoing. First-time caller line, you're on the air.
 
 [02:28:57] Caller 35 (Chris):  
 Art Bell, this is Chris from Murfreesboro, Tennessee.

@@ -725,7 +725,13 @@ Go ahead.
 Okay, well, I'm interested in what you've written about CSICOP, and also I wonder if you're familiar with the latest that CSICOP is saying about the media about buying up the media.
 
 [00:56:04] Robert Anton Wilson:  
-It's called Psi-cop, by the way. Psi-cop. Psi-cop. It's a pun on psi-cop, like
+It's called Psi-cop, by the way.
+
+[00:56:06] Caller 4 (Dan):  
+Psi-cop.
+
+[00:56:07] Robert Anton Wilson:  
+Psi-cop. It's a pun on psi-cop, like
 
 [00:56:11] Caller 4 (Dan):  
 Like the cops are going to take. Yeah.
@@ -1717,7 +1723,13 @@ Yes, sir.
 Okay, really important to do that.
 
 [01:50:24] Caller 22 (Mike):  
-I wanted to ask you a question. That's a portable phone. Yeah, and it's not a VTech.
+I wanted to ask you a question.
+
+[01:50:27] Art Bell:  
+That's a port- portable phoneness.
+
+[01:50:29] Caller 22 (Mike):  
+Yeah, and it's not a VTech.
 
 [01:50:31] Art Bell:  
 Obviously.
@@ -2389,7 +2401,13 @@ Not now. You know we. You've got it. It isn't very long until a race like ours r
 All right, Ed. I interviewed Terence McKenna, brilliant guy in Hawaii, and I gave him the classic line. I said, "Well, if there is time travel, then where are the time travelers?" Mr. McKenna's response to that was, I thought, brilliant. He said, "At the moment, time travel is invented; they'll be here." What would your response to that be? In other words, if there is ever to be time travel, then where are they?
 
 [02:35:42] Ed Dames:  
-Psi Tech has a capstone project. It's called Project Starman, and it deals with those kinds of issues. And I'll need more time to go into that with you. Okay. But it does deal with that.
+Psi Tech has a capstone project. It's called Project Starman, and it deals with those kinds of issues. And I'll need more time to go into that with you.
+
+[02:35:54] Art Bell:  
+Okay.
+
+[02:35:55] Ed Dames:  
+But it does deal with that.
 
 [02:35:56] Art Bell:  
 All right. Space. Mir is just one catastrophe after another. The Mir space station. Have you looked at that at all?
@@ -2674,10 +2692,10 @@ And some things are quite clear. I mean, some things really are quite clear, and
 Exactly. I do agree with you. I wish you would ask him further about a little more on Roswell, and there was another question I wanted. I'm going to have to fax you some more questions to ask him. If you're going to have him on again, all right? Because it would be interested interesting to hear some of the other you know more details about Mars, more details about some of these current mysteries that are going on. I would like you to ask him one thing. My brother was killed on the Liberty, and I called you about that once. And we always want to know why Israel did it, and Israel always refused to say there was anything but a tragic accident, which we know it was deliberate. I always want to know. The crew wants to know too. Why did Israel actually attack?
 
 [02:54:29] Art Bell:  
-It is my view that it was deliberate. I thank you. I think there is no question about it. Not in my mind. It was deliberate. Read the book, and I think there's no way you can come away with any other view of what occurred to the Liberty, no way. Now there are probably many things that we don't know, and it's not like our behinds are that pure, and we may have been up to all kinds of no good. I really don't know. But with respect to whether or not it was deliberate, I think there was knowledge and it was deliberate. That's my view. It was too extensive, too ongoing. Anyway, I don't want to get into a big debate about the Liberty. That's something we can do on another night with a guest. First-time caller line, you're on the air.
+It is my view that it was deliberate. I thank you. I think there is no question about it. Not in my mind. It was deliberate. Read the book, and I think there's no way you can come away with any other view of what occurred to the Liberty, no way. Now there are probably many things that we don't know, and it's not like our behinds are that pure, and we may have been up to all kinds of no good. I really don't know. But with respect to whether or not it was deliberate, I think there was knowledge and it was deliberate. That's my view. It was too extensive, too ongoing. Anyway, I don't want to get into a big debate about the Liberty. That's something we can do on another night with a guest. First-time caller line, you're on the air. Hi.
 
-[02:55:20] Caller 28:  
-Hi. Yeah, I was wondering if Ed Dames still.
+[02:55:21] Caller 28:  
+Yeah, hi. I was wondering if Ed Dames still.
 
 [02:55:26] Art Bell:  
 Wait, you cut out there. If Ed Dames what?
@@ -3066,13 +3084,25 @@ Yeah.
 Would you not, if you had enough power behind your sight, be able to see him wave as he waves?
 
 [03:14:32] Art Bell:  
-No. Not later. No. No. You no. You could only see him wave after the appropriate interval dictated by the constant speed of light. It's not a variable.
+No.
+
+[03:14:33] Caller 31 (John):  
+Not later.
+
+[03:14:33] Art Bell:  
+No. No. You could- no. You could only see him wave after the appropriate interval dictated by the constant speed of light. It's not a variable.
 
 [03:14:44] Caller 31 (John):  
 Okay, then that means if you're looking through Hubble at an astronaut and he waves, then what you're seeing is the past. Because
 
 [03:14:54] Art Bell:  
-That's correct. That's correct, as dictated by the constant, which is the speed of light. Okay, which means I'm not saying that they're. Listen, I appreciate that. There's no point in going further down that road. It's a constant. You can't substitute a V there without coming up with more evidence, a chain of logic to support it, and you have not done so. The power of the tool that visualizes makes absolutely no difference whatsoever. You will simply see a better image of something occurring at a very fixed a time from the moment it occurred, depending on the distance, as dictated by the constant speed of light. East of the Rockies, you're on the air. Good morning.
+That's correct. That's correct, as dictated by the constant, which is the speed of light.
+
+[03:14:59] Caller 31 (John):  
+Okay, which means-
+
+[03:15:00] Art Bell:  
+I'm not saying that they're. Listen, I appreciate that. There's no point in going further down that road. It's a constant. You can't substitute a V there without coming up with more evidence, a chain of logic to support it, and you have not done so. The power of the tool that visualizes makes absolutely no difference whatsoever. You will simply see a better image of something occurring at a very fixed a time from the moment it occurred, depending on the distance, as dictated by the constant speed of light. East of the Rockies, you're on the air. Good morning.
 
 [03:15:40] Caller 32 (Jaden):  
 Hello, Mr. Bell.

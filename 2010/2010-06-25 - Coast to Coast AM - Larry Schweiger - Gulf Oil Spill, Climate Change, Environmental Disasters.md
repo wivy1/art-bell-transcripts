@@ -132,7 +132,7 @@ Well, I'm sure there's a lot of reasons for that kind of behavior, but you know 
 Well, actually, the whole world's addicted to oil, and China is just the latest to join the club. We're all addicted to oil, and that's because we haven't done anything else yet to speak of. I mean, it's a tiny, tiny, tiny percentage. Anything else, whatever other kind of fuel you're talking about, there's some dabbling out there, but mainly the world is still using oil. So it's not just the U.S. It's everybody. And you're right when you ask them to possibly change something, people hate change. I guess, don't they?
 
 [00:25:34] Larry Schweiger:  
-They do, and I think it as our society gets older, I think it's harder for us to change. And so, you know, you find among young people an understanding that we need to move to a new energy source, that we need to develop electric cars, and move more to mass transportation systems that are driven by electric and that sort of thing. And it's the older, particularly the older generation, that really has great difficulty in seeing the needed changes. And you know, I-
+They do, and I think it as our society gets older, I think it's harder for us to change. And so, you know, you find among young people an understanding that we need to move to a new energy source, that we need to develop electric cars, and move more to mass transportation systems that are driven by electric and that sort of thing. And it's the older, particularly the older generation, that really has great difficulty in seeing the needed changes. And you know, I hope-
 
 [00:26:06] Art Bell:  
 And that explodes his anger. Okay, all right, Larry, let's go back to the Gulf for a second. So, yes, you've had a presence down there for a long time. Of course, you would. It's ecologically very delicate, very important, very important area. This last time you went down and you looked at the spill and you looked at the figures and what's going on currently. I mean, obviously, you came away with impressions, and I'd like to hear those.
@@ -684,7 +684,7 @@ But I do too. Congratulations on your family. And there are some crazy rumors go
 What?
 
 [02:08:12] Caller 4:  
-That helicopters are flying over and picking up dolphins. That this thing is much worse than we're being told. And good morning, Larry. I wanted to get your take on it, Art, because you always got the you always get your finger on the pulse of this stuff. And you know, are we being told everything? What's going on?
+And that helicopters are flying over and picking up dolphins. That this thing is much worse than we're being told. And good morning, Larry. I wanted to get your take on it, Art, because you always got the you always get your finger on the pulse of this stuff. And you know, are we being told everything? What's going on?
 
 [02:08:33] Larry Schweiger:  
 Well, I think it's a really good question. You know, BP has gotten basically permission to create the zones around their activities where they can basically control those who are on the water. I've encountered this in several locations now in our travels, where you know BP doesn't want the media to see the cleanup operations. They don't want us. They don't want them to be near the oiled birds, and obviously they want to try to hide the number of species that are dying and are being contaminated.
@@ -756,7 +756,7 @@ Well, all right. Once again, and quickly back to the phones. Wildcard line. Good
 Good morning, Art. What an honor and privilege it is to speak with you again, my friend. This is TJ, K7CD, and I'd like-
 
 [02:20:24] Art Bell:  
-You ought not identify yourself in that manner, but go right ahead.
+Okay. You ought not identify yourself in that manner, but go right ahead.
 
 [02:20:30] Caller 7 (TJ):  
 Thank you, Art. And listen, I'd like to draw your recollection briefly to November of 2003, just prior to the presidential election, when you had hosted on KNYE a talk show where specifically we discussed whether or not we should be formulating a national energy policy in the United States. And then during that show, you afforded me the great opportunity to be able to discuss with you, as well as with Jim and Greg, this very specific discussion. And I had promoted the fact that the administration then, as well as previous administrations, has been negligent in the United States presidency. That they should form the equivalent of a Manhattan Project to quickly identify and develop alternate forms of fuel energy for the United States, so as to get us off the dependency of Middle Eastern oil, not just for economic reasons, but for national security reasons.

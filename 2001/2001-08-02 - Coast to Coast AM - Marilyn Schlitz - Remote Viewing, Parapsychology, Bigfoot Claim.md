@@ -248,7 +248,7 @@ Yeah.
 Uh-huh. So, is this creature? Was it obviously dead?
 
 [00:06:08] Caller 1 (Rob):  
-I'm not sure. We put we got hair samples in that. We drug it back into the woods. I told my wife take the car, go get the jeep, because the jeep has a winch.
+I'm not sure, Art. We put... We got hair samples in that. We drug it back into the woods. I told my wife take the car, go get the jeep, because the jeep has a winch.
 
 [00:06:19] Art Bell:  
 Right.
@@ -695,25 +695,37 @@ Certainly, certainly, yes. With respect to Robert W. Morgan, you bet it will. Wi
 Yeah, that'd be the yeah the only right thing to do. You know.
 
 [00:18:45] Art Bell:  
-I would start. I would call a veterinarian and say, "Can I speak to you confidentially?" You know, kind of like a professional relationship. Somebody to their lawyer, somebody to their doctor, that kind of thing. Right. And will you keep my confidence? And once the vet says yes, then I would explain your story just the way you did to me.
+I would start. I would call a veterinarian and say, "Can I speak to you confidentially?" You know, kind of like a professional relationship. Somebody to their lawyer, somebody to their doctor, that kind of thing.
+
+[00:18:56] Caller 1 (Rob):  
+Right.
+
+[00:18:57] Art Bell:  
+And will you keep my confidence? And once the vet says yes, then I would explain your story just the way you did to me.
 
 [00:19:04] Caller 1 (Rob):  
 Mm.
 
 [00:19:05] Art Bell:  
-And I would think a veterinarian would probably jump at the opportunity. Perhaps. Right.
+And I would think a veterinarian would probably jump at the opportunity. Perhaps.
+
+[00:19:11] Caller 1 (Rob):  
+Right.
+
+[00:19:12] Art Bell:  
+You know...
 
 [00:19:12] Caller 1 (Rob):  
 You know of any veterinarians that would keep it confidential?
 
 [00:19:16] Art Bell:  
-I would say you're going to have to look in your local telephone book there. Okay.
+I would say you're going to have to look in your local telephone book there.
 
 [00:19:20] Caller 1 (Rob):  
-I think some veterinarians might freak out and call the police. Then I'll be in trouble.
+Okay. I think some veterinarians might freak out and call the police. Then I'll be in trouble, you know?
 
 [00:19:26] Art Bell:  
-You know. You know, I don't think so. We really went through this with another case, and in your case, you didn't shoot the animal. But
+You know, I don't think so. We really went through this with another case, and in your case, you didn't shoot the animal. But
 
 [00:19:35] Caller 1 (Rob):  
 I hit it awful hard, and it almost put the car to a dead stop. That you know.
@@ -1745,7 +1757,7 @@ Well, Dean Radin, who I think you've had on your show, Dean Radin is a scientist
 Yeah, we've got a link up. You just go to tonight's guest, and the link will be right there.
 
 [01:16:21] Marilyn Schlitz:  
-That's great.
+Oh, great. That's great.
 
 [01:16:21] Art Bell:  
 But what's there? What are the tests?

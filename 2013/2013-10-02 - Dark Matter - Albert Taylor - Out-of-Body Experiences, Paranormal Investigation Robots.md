@@ -884,7 +884,19 @@ It is. It's amazing.
 All right. Anyway, go ahead. I just was curious.
 
 [02:19:49] Caller 3:  
-Yeah, I have a pretty basic, simple question. I like tinkering with electronics. Not that I'm really good at it, but I can fiddle with things till I blow something up. A lot of times when there's a haunting site, you hear people talking about the camera's battery went dead and circumstances like that. Obviously, that doesn't affect your robots.
+Yeah, I have a pretty basic, simple question. I like tinkering with electronics. Not that I'm really good at it, but I can fiddle with things till I blow something up. A lot of times when there's a haunting site, you hear people talking about the camera's battery went dead and
+
+[02:20:07] Art Bell:  
+Mm-hmm.
+
+[02:20:07] Caller 3:  
+Circumstances like that. Obviously,
+
+[02:20:09] Art Bell:  
+Oh, good point.
+
+[02:20:10] Caller 3:  
+That doesn't affect your robots.
 
 [02:20:13] Art Bell:  
 Or does it? That's a very good question.

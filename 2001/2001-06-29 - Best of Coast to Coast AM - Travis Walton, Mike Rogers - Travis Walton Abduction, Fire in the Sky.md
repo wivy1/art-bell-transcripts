@@ -1356,10 +1356,10 @@ Well, it is widely regarded as one of the best documented cases ever. There's no
 It didn't happen like that with me. I wasn't the brother-in-law he called. Again, like I said earlier, they kind of used my character throughout the movie for a lot of things, even though I was present throughout this entire time and a kind of a lead character in the thing. They gave me the role of doing certain things like calling the police initially, and then again, being the one that Travis called from telephone booth. You know.
 
 [01:19:39] Art Bell:  
-Right. No, I understand that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?" Right.
+Right. No, I understand that you were not the one called, but surely somebody at some point picked up the phone, called you, and said, "Guess what?"
 
-[01:19:45] Mike Rogers:  
-Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he was actually had already been transported down to Phoenix and was beginning the process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him. I didn't even know that he was returned for almost a whole day after he had actually been returned, nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was thrilled. I was relieved. You know, and
+[01:19:44] Mike Rogers:  
+Right. Well, see, this is where I kind of got left out. Everything that happened when Travis's brother and brother-in-law went out and picked him up, he was actually had already been transported down to Phoenix and was beginning the process of being analyzed by doctors and hypnotists and psychotherapists and every every expert that they could throw at him. I didn't even know that he was returned for almost a whole day after he had actually been returned, nobody had even told me for a long time. Of course, when I did learn of it, you know, I was elated. I was thrilled. I was relieved. You know, and
 
 [01:20:28] Travis Walton:  
 You see, what happened at the time was my brother had been watching what had been happening to my mother and the way the police and the media were just unmerciful. You know, she'd had to be sedated and the kinds of things that were being done to the family and in the community and everything. And they just felt that, you know, he said that mob is not going to get hold of this guy.

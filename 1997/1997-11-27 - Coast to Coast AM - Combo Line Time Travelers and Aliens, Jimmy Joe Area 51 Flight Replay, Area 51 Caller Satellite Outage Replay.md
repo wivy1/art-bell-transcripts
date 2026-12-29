@@ -2173,7 +2173,7 @@ It's toxic shock syndrome.
 Toxic shock syndrome on a house.
 
 [01:43:20] Caller 19 (Rebecca):  
-Yep. And I know you don't believe me, but this is really weird. So I don't even care. But I've been automatic writing all night long, I know that you might not even believe in that.
+Yep. And I know you don't believe me, but this is really weird. So I don't even care. But I've been automatic writing all night long, and I know that you might not even believe in that, and I-
 
 [01:43:32] Art Bell:  
 And you've been writing about what? The blotches?
@@ -3928,7 +3928,13 @@ I know. I know. It's at the hundred bucks. You know, with the rebate and all tha
 I mean, what are you waiting for? Nineteen ninety-five.
 
 [02:42:42] Caller 31 (Mike):  
-I was waiting for it to go to maybe seventy-five. But anyway, acronym for your dog maybe a TIDRO. Turn your dang radio down or off or whatever. TIDRO. And another thing, I just wanted to. Have you noticed that there's a wash, a wave of these the alien face that's inundating car TV ads on the TV. Oh yeah, yeah. You just see aliens everywhere you look.
+I was waiting for it to go to maybe seventy-five.
+
+[02:42:45] Art Bell:  
+Yeesh.
+
+[02:42:46] Caller 31 (Mike):  
+But anyway, acronym for your dog maybe a TIDRO. Turn your dang radio down or off or whatever. TIDRO. And another thing, I just wanted to. Have you noticed that there's a wash, a wave of these the alien face that's inundating car TV ads on the TV. Oh yeah, yeah. You just see aliens everywhere you look.
 
 [02:43:12] Art Bell:  
 Yes, yes.

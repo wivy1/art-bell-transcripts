@@ -302,7 +302,7 @@ Well, what kind of testing is that? What are they trying to do exactly?
 Well, you know, I guess a lot of it is new sonar-related stuff in various ways to either, you know, find submarines and that sort of thing. It's ongoing, and I suppose, you know, their argument certainly would be that it's necessary for national security that we do this sort of thing, that we test these sorts of things out. And I understand the other side of it as well, the concern for the mammals. I was watching a very interesting. My God, I love the Discovery Channel. What a wonderful channel that is. I was watching a special on the Florida, on the state of Florida, up in the Panhandle. They've got these natural springs, and divers were going down to a depth of about 300 feet, and then diving for miles and miles and miles under these caves of incredibly fresh water. Now, just one little worrisome thing, though, that seems to be driving them ever so harder. Now, there's no farming in the area that could contribute toxins, and yet they're now measuring these toxins at just unprecedented levels in the water, and they have no idea where they could come from. And so, they're trying to trace these underground tunnels. Divers risking their lives going 300 feet down, and then through tunnels from which there would be no escape should your equipment in any way at all malfunction. And they're trying to figure out how these toxins. I mean, normally the water in these tunnels would take millions and millions, or tens of millions of years, to get down there in the first place. And it's clean, but it's got these toxins. Well, the mystery is where are they coming from? And I suppose what effect are they having? West of the Rockies, you're on the air. Hello.
 
 [00:37:54] Caller 6 (Steve):  
-Hi.
+Hi, Art.
 
 [00:37:55] Art Bell:  
 Yes.
@@ -1232,13 +1232,19 @@ Okay.
 Hold on number two. Russell?
 
 [02:26:36] Russell Targ:  
-The remote viewers would say that you give all the meaning to your experience that there is. That is, reality has certain elemental aspects, but beyond, and that's what the remote viewer wants to describe. Beyond that, there's all the problems of your conditioned awareness, where you tend to name things and describe it from your past experience, your past suffering, your past teaching, so I could say that's why adults are better remote viewers than children. Children may be more psychic, but adults have the vocabulary and the discipline and skill to be able to say, "I'm looking at something that looks like a cylinder. There's a line halfway up, and it looks blue," rather than saying it's a glass of water.
+The remote viewers would say that you give all the meaning to your experience that there is. That is, reality has certain elemental aspects, but beyond, and that's what the remote viewer wants to describe. Beyond that, there's all the problems of your conditioned awareness, where you tend to name things and describe it from your past experience, your past suffering, your past teaching, so I could say that's why adults are better remote viewers than children. Children may be more psychic, but adults have the vocabulary and the discipline and skill to be able to say, "I'm looking at something that looks like a cylinder. There's a line halfway up,
+
+[02:27:22] Art Bell:  
+Sure.
+
+[02:27:22] Russell Targ:  
+and it looks blue," rather than saying it's a glass of water.
 
 [02:27:27] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [02:27:28] Russell Targ:  
-Yeah. So the objective reality is a complicated issue for the remote viewer because the remote viewer wants to deal with the very simplest aspects of reality and avoid the meaning.
+So the objective reality is a complicated issue for the remote viewer because the remote viewer wants to deal with the very simplest aspects of reality and avoid the meaning.
 
 [02:27:47] Art Bell:  
 Does that feel like your question got answered?

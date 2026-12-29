@@ -1082,7 +1082,13 @@ As the power of infinity, that is the amount of energy, Art, in hyperdimensional
 All right, and I guess here's where David comes back in. Are you saying, David, that we're now seeing on all planetary bodies that we're able to observe sufficiently an increased energy level output? I think I've got that right. You're certainly saying yes. The answer is yes. Where do you think this is headed?
 
 [01:32:48] David Wilcock:  
-Well, I want to. You know, I want to give fair airtime to my hypothesis as well as Richard's because I think both of us are on the right track.
+Well, I want to-
+
+[01:32:51] Art Bell:  
+You know, go ahead.
+
+[01:32:51] David Wilcock:  
+I want to give fair airtime to my hypothesis as well as Richard's because I think both of us are on the right track.
 
 [01:32:58] Art Bell:  
 All right, but you differ apparently. Let's hear how.
@@ -1307,13 +1313,19 @@ All right. I have more trouble with symbology, and I don't always.
 Well, let me finish.
 
 [01:54:43] Art Bell:  
-See it like I don't, you know. See the stuff. I see the rocks.
+See it like-
+
+[01:54:44] Richard C. Hoagland:  
+Let me finish.
+
+[01:54:44] Art Bell:  
+I don't, you know, see the stuff. I see the rocks.
 
 [01:54:47] Richard C. Hoagland:  
 We all want rumors of a feud to start. Let me finish.
 
-[01:54:49] Art Bell:  
-Sure.
+[01:54:48] Art Bell:  
+All right. Sure.
 
 [01:54:51] Richard C. Hoagland:  
 When I started looking at the celestial mechanics, because remember, in our model of the physics, it's all tied to celestial positions within and around the solar system.
@@ -1805,10 +1817,10 @@ That have lived in a little bubble of technology and light in the middle of such
 Yes.
 
 [02:21:45] Richard C. Hoagland:  
-Mars is far more benign than the Antarctic.
+Mars is far more benign than the Antarctic. Why?
 
 [02:21:50] Art Bell:  
-Why? But still not a cakewalk.
+But still not a cakewalk.
 
 [02:21:52] Richard C. Hoagland:  
 But with proper technology and all the money they can pick from your pocket and mine that no one ever is tracking, a few, 1,000, 10,000, 100,000, whatever number you think is the few, could keep the human race alive when the rest of it goes to heck in a handbasket.
@@ -1838,13 +1850,31 @@ David, do you agree with all of that for the most part, or if you disagree, wher
 I see that, for example, you've probably heard about this Area 51 scientist, Dr. Dan Burisch.
 
 [02:24:00] Art Bell:  
-Yes, but I followed that trail, David, and I'm not at all satisfied with the genuine aspect of that. I talked to the people. Okay, I think the first thing is-
+Yes, but I followed that trail, David, and I'm not at all satisfied
+
+[02:24:08] Richard C. Hoagland:  
+Neither am I.
+
+[02:24:09] Art Bell:  
+With the genuine aspect of that.
+
+[02:24:09] David Wilcock:  
+Well, okay, okay.
+
+[02:24:11] Richard C. Hoagland:  
+I think the first thing is-
+
+[02:24:12] Art Bell:  
+I talked to the people.
 
 [02:24:13] David Wilcock:  
-You got to hear where I was going.
+You got to hear where I was going, though.
 
-[02:24:14] Art Bell:  
-I think the first thing is. Well, I'd love to hear where you're going, and will in a second, I'm just telling you that I interviewed some people who were supposedly in communication with this man, and I did not find reliable or test-worthy any of what was said to me. But having said that, and I really wanted to say it, go ahead and say what you were going to say.
+[02:24:14] Richard C. Hoagland:  
+I think the first thing is-
+
+[02:24:15] Art Bell:  
+Well, I'd love to hear where you're going, and will in a second, I'm just telling you that I interviewed some people who were supposedly in communication with this man, and I did not find reliable or test-worthy any of what was said to me. But having said that, and I really wanted to say it, go ahead and say what you were going to say.
 
 [02:24:37] David Wilcock:  
 Well, I just wanted to point out that if anything of what he said is true, that an article that I wrote is one of only about two website links that he uses in his summaries. So, what that that kind of was a big event for me because I realized if this guy is for real, then the stuff that Richard and I are working on is cutting edge even for them. So the intel that you and the audience are hearing tonight is as hot, as cutting edge, as fresh as if you were in Area 51, sitting in a small little briefing room and had access to this compartmentalized information. They don't know that the physics can make a difference. The *Alternative 3*, the three alternatives that they had are ridiculous. We're talking about like blowing holes in the atmosphere to let the heat out. All you have to do in order to understand how this physics works is basically get down to what's really happening at the quantum level. How is matter created?
@@ -1988,13 +2018,25 @@ Oh yes, he's been hot on it for a while.
 Probably this, it's probably the same one that Doctor Eugene Mallove was talking about?
 
 [02:37:31] Richard C. Hoagland:  
-No, it's not. Well, this one works.
+No, it's not.
+
+[02:37:32] David Wilcock:  
+Well-
+
+[02:37:32] Richard C. Hoagland:  
+This one works.
 
 [02:37:33] David Wilcock:  
 Well, that's the thing. I just wanted to say that I saw a film of a guy.
 
 [02:37:37] Richard C. Hoagland:  
-And this is not just a device. It is a physics of a multiple series of devices, including, Art, one that produces anti-gravitational effects.
+And this is not just a device. It is a physics
+
+[02:37:42] David Wilcock:  
+Right.
+
+[02:37:42] Richard C. Hoagland:  
+Of a multiple series of devices, including, Art, one that produces anti-gravitational effects.
 
 [02:37:49] Art Bell:  
 Are you two talking about the same device?

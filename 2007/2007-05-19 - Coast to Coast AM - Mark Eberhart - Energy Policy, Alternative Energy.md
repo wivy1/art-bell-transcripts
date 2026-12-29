@@ -429,10 +429,10 @@ I'm trying to call Art Bell.
 You've got Art Bell. Turn your radio off, please.
 
 [00:27:41] Caller 10:  
-Okay, I shall. I'm on the internet, so I'll turn right down.
+Okay, I shall. I'm on the internet, so I'll turn right down. Okay.
 
 [00:27:46] Art Bell:  
-Okay. Okay. Got it?
+Okay. Got it?
 
 [00:27:52] Caller 10:  
 Yeah, we're down.
@@ -1499,7 +1499,7 @@ Caller, do you know what kind of RF field was involved?
 It's it. All it says is that it's an external RF generator that the inventor John Kanzius had invented, and he's using nanoparticles. He was in radio broadcasting for over 35 years, and he has cancer. And just by accident, in sitting at his house, he realized that he could heat up nanoparticles with this external RF generator, and they're able to place these nanoparticles in the cancer cells and destroy just the cancer cell.
 
 [02:05:02] Art Bell:  
-That's fascinating. Can you get me something on that? An email? Can you perhaps get a local story that's written and forwarded to me?
+That's fascinating. Can you get me something on that? An email? Can you perhaps get a local story that's written and forward it to me?
 
 [02:05:09] Caller 23 (Jim):  
 Yeah, I. Do you want the web address for the?
@@ -1688,7 +1688,7 @@ Yes, this is Dick in Bailey, in the mountains of Colorado, not east of them or w
 Yeah.
 
 [02:19:51] Art Bell:  
-All right. Is that a question?
+All right. That's a good question.
 
 [02:19:53] Mark Eberhart:  
 In fact, a number of, and that's what we call solar thermal, as opposed to solar voltaics. And there are a number of power plants that basically do it that way. I believe are located in Nevada. I believe in Arizona as well, and they don't heat steam. What they do is they heat an oil, and that oil is then moved into a heat exchanger. And this is very cost competitive right now as a way to make electricity.

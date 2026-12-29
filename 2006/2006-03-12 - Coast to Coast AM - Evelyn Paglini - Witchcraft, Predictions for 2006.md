@@ -929,10 +929,22 @@ I would move, or I would make sure that I got prepared. You saw what happened to
 Well, let me tell you this, Evelyn. I watched with morbid fascination. I, Ramona, and myself tracked these hurricanes. We watched them, and literally had the Weather Channel going on all the time. And then when they were hitting between Fox and CNN, I mean, we were just absolutely riveted. And Evelyn, I've got to tell you, some of these hurricanes, in their formative stage, and as they moved from like Category 1s or even tropical storms all the way to Cat 5 hurricanes, did some of the weirdest damn things I've ever seen. Hurricanes, and I know the meteorologists probably will write to me and say you're crazy. But I saw some jogs that were taken that were almost paranormal. They were so weird. I saw some intensities build that almost had to be paranormal. They were so fast and so violent.
 
 [00:55:02] Evelyn Paglini:  
-And that's what you're going to have again this season and next season. Huh. And next winter, this nation will not have a mild season as we have this year. I want people to look forward to bitter cold, and it's going to begin late fall, and it's going to stay cold. There's going to be record snowfalls. There is going to be whiteouts, naturally power outages, closing of airports, many flight delays, and what I'm really worried about is travelers being stranded for hours.
+And that's what you're going to have again this season and next season.
+
+[00:55:09] Art Bell:  
+Huh.
+
+[00:55:11] Evelyn Paglini:  
+And next winter, this nation will not have a mild season as we have this year. I want people to look forward to bitter cold, and it's going to begin late fall, and it's going to stay cold. There's going to be record snowfalls. There is going to be whiteouts, naturally power outages, closing of airports, many flight delays, and what I'm really worried about is travelers being stranded for hours.
 
 [00:55:49] Art Bell:  
-And so you believe this sort of thing is going to go on for you mentioned two years. Yeah, is will it end then or change? Or
+And so you believe this sort of thing is going to go on for- you mentioned two years.
+
+[00:55:56] Evelyn Paglini:  
+Yeah.
+
+[00:55:57] Art Bell:  
+Is it- will it end then or change? Or-
 
 [00:56:00] Evelyn Paglini:  
 I've only pulled it out to 2007-2008 winter, and I don't like the 2006-7, and I don't like the 2007-2008. I did not go any further than that. I felt that this was enough of a edge to get people prepared.
@@ -1426,8 +1438,11 @@ And they're that far underground. There, I mean, there are not many people like 
 [01:19:22] Evelyn Paglini:  
 Well, that's because again, most people want to consider that they are only practicing white magic, so that the normal population will not fear them.
 
+[01:19:32] Art Bell:  
+Well-
+
 [01:19:32] Evelyn Paglini:  
-They tell it like it is.
+I tell it like it is.
 
 [01:19:33] Art Bell:  
 Witches probably have a good reason for not causing that kind of fear around. I mean, after all, they really did get burned. At you know, they burned a lot of witches. Right?
@@ -1972,8 +1987,11 @@ Oh, that's wild!
 [01:44:01] Evelyn Paglini:  
 And when we put out the call, it is answered. I am speaking on the 1944, especially because in both instances, in 1940 as well as in 1944, my own family was involved, and so I speak from knowledge.
 
+[01:44:22] Art Bell:  
+Uh-huh.
+
 [01:44:23] Evelyn Paglini:  
-Huh. So yes, mass consciousness has been done, but again, Art, you're talking about a specific night where all have come together as one, focused their attention on a specific target,
+So yes, mass consciousness has been done, but again, Art, you're talking about a specific night where all have come together as one, focused their attention on a specific target,
 
 [01:44:39] Art Bell:  
 The night of the witch,
@@ -2192,10 +2210,13 @@ Okay.
 Glad to meet you.
 
 [01:59:05] Caller 15:  
-Nice to meet you too. Yes, I have a question art for Evelyn.
+Nice to meet you too. Yes, I have a question, Art, for Evelyn.
 
-[01:59:10] Caller 15:  
-Huh. I my cat. I had two of them that died in the near past, but I have another cat here. She's about two, and she's quite a character. But she's really friendly and very talkative. But one person that came to help me in the house here, knocked on the door and she hissed. And the woman came in, and she started screaming and was attacking her. And now she's been here about three, four times, and I go through the same thing with her.
+[01:59:10] Art Bell:  
+Uh-huh.
+
+[01:59:11] Caller 15:  
+I- my cat. I had two of them that died in the near past, but I have another cat here. She's about two, and she's quite a character. But she's really friendly and very talkative. But one person that came to help me in the house here, knocked on the door and she hissed. And the woman came in, and she started screaming and was attacking her. And now she's been here about three, four times, and I go through the same thing with her.
 
 [01:59:40] Art Bell:  
 All right, hold it right there. I, I, I would only say to you, ma'am, that if one of my cats did that to somebody who came in my house, I would invite them out.

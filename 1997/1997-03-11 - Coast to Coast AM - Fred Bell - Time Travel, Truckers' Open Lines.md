@@ -2781,10 +2781,22 @@ Yeah, it's a Chilean rose. It's really beautiful. It's a rose-haired, and actual
 Does it? How does a? Excuse me. How does a tarantula express affection?
 
 [02:15:18] Caller 17 (Kate):  
-Well, I don't know. You know, you bring it cactus, and you think, oh, you know, it's hungry, and yeah, you kind of think of it like your cat or your dog or whatever, because you think, I don't know, you just think that they're like waiting for you or whatever, because it's so sweet and it just just. Wait!
+Well, I don't know. You know, you bring it cactus, and you think, oh, you know, it's hungry, and yeah, you kind of think of it like your cat or your dog or whatever, because you think, I don't know, you just think that they're like waiting for you or whatever, because it's so sweet and it just sits there and-
 
-[02:15:32] Art Bell:  
-Wait! Wait! Wait! Wait! How do you know that a tarantula? I'm serious about this. Is sweet, or that that it loves you, or that it even cares about you?
+[02:15:30] Art Bell:  
+Wait! Wait! Wait! Wait! Wait! How do you know that a tarantula - I'm serious about this - is sweet,
+
+[02:15:35] Caller 17 (Kate):  
+Yeah.
+
+[02:15:35] Art Bell:  
+Or that it loves you,
+
+[02:15:37] Caller 17 (Kate):  
+Well-
+
+[02:15:37] Art Bell:  
+Or that it even cares about you? I mean-
 
 [02:15:41] Caller 17 (Kate):  
 I know that's the problem. What's really docile is actually what the term actually would be, because I got this book and it says that your tarantula doesn't love you; it doesn't have any affection at all. The only reason it doesn't bite you is because it like senses the chemicals in your skin and it recognizes that you would not make a tasty meal. This is the only reason it doesn't bite me.

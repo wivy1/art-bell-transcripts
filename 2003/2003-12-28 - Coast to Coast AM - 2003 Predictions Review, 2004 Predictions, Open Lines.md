@@ -571,7 +571,7 @@ How old are you talking about?
 I'm 39.
 
 [00:26:26] Art Bell:  
-Okay. No, no, not how old are you? How old is civilization? Are you talking about?
+Okay. No, no, not how old are you? How old a civilization are you talking about?
 
 [00:26:31] Caller 6 (AJ):  
 How old?
@@ -790,7 +790,13 @@ I had heard you. It was a rebroadcast, I believe, when you first mentioned that 
 Wait a minute. You're only allowed one prediction now, so don't launch into more than one.
 
 [00:34:06] Caller 8 (James):  
-Okay. Well, well, this is how I got to my prediction. Okay. See, it was the morning that the earthquake happened in Iran, and I was on MSNBC.
+Okay. Well, well, this is how I got to my prediction.
+
+[00:34:08] Art Bell:  
+Okay.
+
+[00:34:09] Caller 8 (James):  
+See, it was the morning that the earthquake happened in Iran, and I was on MSNBC.
 
 [00:34:13] Art Bell:  
 Yes.
@@ -2839,13 +2845,25 @@ You think the next pope will be a Freemason?
 I think it's very, very much possible.
 
 [02:05:36] Art Bell:  
-Well, that would certainly be that'd be controversial, all right, and it would take people who believe the kind of stuff you believe and set you right on end. I mean, if they ushered the pope up and he had his, you know, the ring on, huh, you'd just go right through the roof, wouldn't you?
+Well, that would certainly be that'd be controversial, all right, and it would take people who believe the kind of stuff you believe and set you right on end. I mean, if they ushered the pope up and he had his, you know, the ring on-
+
+[02:05:50] Caller 35 (Chad):  
+Uh-huh.
+
+[02:05:50] Art Bell:  
+You'd just go right through the roof, wouldn't you?
 
 [02:05:52] Caller 35 (Chad):  
 Yeah.
 
 [02:05:55] Art Bell:  
-All right. Okay, I've got it. Thank you very much. All right, I'll just put down next pope very controversial. Well, I suppose all popes are to some degree controversial. But you heard what he was talking about. Wildcard line, you're on the air. Hello.
+All right. Okay, I've got it. Thank you very much.
+
+[02:05:57] Caller 35 (Chad):  
+All right. Thanks a lot, Art.
+
+[02:05:59] Art Bell:  
+All right, I'll just put down next pope very controversial. Well, I suppose all popes are to some degree controversial. But you heard what he was talking about. Wildcard line, you're on the air. Hello.
 
 [02:06:08] Caller 36 (Chris):  
 Hello. Chris from York, Pennsylvania. How you doing?
@@ -2893,10 +2911,10 @@ Yes, I like that one. That's a good one. Ah, yeah. I'm putting it down right now
 And what number is that one?
 
 [02:06:47] Art Bell:  
-It's number thirty-five. Thirty-five.
+It's number thirty-five.
 
-[02:06:50] Caller 36 (Chris):  
-Wow. Okay.
+[02:06:49] Caller 36 (Chris):  
+Thirty-five. Wow. Okay.
 
 [02:06:51] Art Bell:  
 All right. Later.
@@ -3469,13 +3487,31 @@ Oh, you really think so?
 Oh yeah, I really do. I think people are going to start to understand that the health effects of it, the environmental effects of eating animals, the moral impact of it, how it leads to violence, domestic violence, abuse.
 
 [02:37:14] Art Bell:  
-Oh no, see that's a stretch. War.
+Oh no, see that's a stretch.
 
 [02:37:16] Caller 44 (Rick):  
-Well, a lot of aggression. War. Yeah.
+War.
+
+[02:37:17] Art Bell:  
+Well-
+
+[02:37:17] Caller 44 (Rick):  
+A lot of aggression.
+
+[02:37:18] Art Bell:  
+War? War?
+
+[02:37:19] Caller 44 (Rick):  
+Yeah.
 
 [02:37:20] Art Bell:  
-You mean? I think that eating meat leads to war. You think that if we had not eaten meat, that we would not have invaded Iraq?
+You mean-
+
+[02:37:20] Caller 44 (Rick):  
+I think that eating meat leads to war.
+
+[02:37:21] Art Bell:  
+You mean if you- You think that if we had not eaten meat, that we would not have invaded Iraq?
 
 [02:37:28] Caller 44 (Rick):  
 I think that in general there wouldn't be as much war. Yeah, I really do. I think that human beings are affected.

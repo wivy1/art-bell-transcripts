@@ -431,10 +431,16 @@ Right.
 They can also go to my web page, which by the way does not have the photo images, just articles that I've written. But they can email me at `www.ruddynews.com`. R-U-D-D-Y news, `ruddynews.com`, all one word, `ruddynews.com` and I believe we have a link to your page as well.
 
 [00:40:27] Art Bell:  
-All right. That, `www.ruddynews`.
+All right. That's `www.ruddynews.com`.
 
-[00:40:33] Christopher Ruddy:  
-I would hope and encourage people, and I know I've been on your program, I believe at least twice before. Right, my book, The Strange Death of Vincent Foster, is in bookstores across the country, and I believe it's a how-to manual on how the government engages in cover-ups, and it's been selling very strongly around the country precisely because the media is not telling the public the full facts on cases like this.
+[00:40:32] Christopher Ruddy:  
+Right. And I would hope and encourage people, and I know I've been on your program, I believe at least twice before.
+
+[00:40:38] Art Bell:  
+Right.
+
+[00:40:39] Christopher Ruddy:  
+My book, The Strange Death of Vincent Foster, is in bookstores across the country, and I believe it's a how-to manual on how the government engages in cover-ups, and it's been selling very strongly around the country precisely because the media is not telling the public the full facts on cases like this.
 
 [00:40:59] Art Bell:  
 Well, the media is easily befuddled, but when they are presented with hard visual evidence, then Chris, there are those out there who get brave and will take it on, and I think that you have sufficient evidence in this Brown case to demand an investigation, and any a journalist worth his salt who doesn't investigate this is part of the problem.
@@ -731,10 +737,10 @@ Which it is, yes,
 A latitude which is incredibly significant in our research. As you will hear as the morning progresses,
 
 [01:23:00] Art Bell:  
-And put straight on, landed right in the middle of what is left of a debris field of an ancient civilization,
+And put straight on, landed right in the middle of what is left of a debris field of an ancient civilization, yes?
 
 [01:23:07] Richard C. Hoagland:  
-Yes, which some of which appears to have been tossed out, or eroded out, or exploded out by catastrophic processes from those two peaks, which are not peaks at all, which look in fact like vast enclosed former condominiums that are called technically arcologies for architectural ecology. That's a term coined by the architect Paolo Soleri some years ago in Italy.
+Which some of which appears to have been tossed out, or eroded out, or exploded out by catastrophic processes from those two peaks, which are not peaks at all, which look in fact like vast enclosed former condominiums that are called technically arcologies for architectural ecology. That's a term coined by the architect Paolo Soleri some years ago in Italy.
 
 [01:23:32] Art Bell:  
 I have a piece of breaking news from the New York Times in front of me, which says the Pathfinder robot uncovered evidence that Mars was once warm, moist, and very much like Earth, much more like Earth than its forbidding surface might now suggest. All of this is, quote, "a shot in the arm for the possibility of finding evidence of life" on the Red Planet, according to one researcher. "The body of evidence returned by Pathfinder is suggestive that conditions had been conducive for the formation of life early in Mars' history."
@@ -1690,13 +1696,13 @@ Well, there are two examples. The other night you had Commander Donaldson on, an
 Yes, sir.
 
 [03:01:06] Richard C. Hoagland:  
-That the FAA should have sent out nationwide directives, actually worldwide directives, for corrective action on center fuel tanks. Did you notice, Art, the day after your show?
+That the FAA should have sent out nationwide directives, actually worldwide directives, for corrective action on center fuel tanks. Did you notice, Art, the day after your show with Donaldson,
 
 [03:01:16] Art Bell:  
-Yes, I noticed. Donaldson, I noticed.
+Yes, I noticed. I noticed.
 
 [03:01:18] Richard C. Hoagland:  
-The FAA sent out those directives.
+The FAA sent out those directives?
 
 [03:01:20] Art Bell:  
 I sure did.
@@ -2059,10 +2065,16 @@ Is part of the archival record trail, which is being methodically destroyed.
 Destroyed. All right, my friend, we are woefully out of time. If you would please give your address one more time. These are not tax deductible contributions. Be aware of that. But if you want to help out, how do they do it?
 
 [03:26:29] Richard C. Hoagland:  
-Send us check, whatever amount please, to the Enterprise Mission P.O. Box 1130. That's 1-1-3-0. Placitas, P-L-A-C-I-T-A-S, New Mexico 87043. And our fax number. If you just want to wish us good luck, we certainly appreciate that too. Yeah. 505-771-0820.
+Send us check, whatever amount please, to the Enterprise Mission P.O. Box 1130. That's 1-1-3-0. Placitas, P-L-A-C-I-T-A-S, New Mexico 87043. And our fax number. If you just want to wish us good luck, we certainly appreciate that too.
+
+[03:26:50] Art Bell:  
+Yeah.
+
+[03:26:51] Richard C. Hoagland:  
+Seven, uh, 505-771-0820.
 
 [03:26:56] Art Bell:  
-All right. Listen, my friend, that's it for tonight. We are Canadian in the West friends would say, out of time. So, as always, it's not goodbye, but until next time, when you will, if necessary, name names.
+All right. Listen, my friend, that's it for tonight. We are, as my Canadian in the West friends would say, out of time. So, as always, it's not goodbye, but until next time, when you will, if necessary, name names.
 
 [03:27:13] Richard C. Hoagland:  
 Yes, sir.

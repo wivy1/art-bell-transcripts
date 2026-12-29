@@ -356,7 +356,7 @@ Were you in the morgue? Where were you?
 No, I was still laying there on a table, but they were over sucking fluid out of my son and taking care of my baby, trying to revive him because he was born dead. So they brought him back.
 
 [00:34:14] Art Bell:  
-Smokes.
+Ho- smokes.
 
 [00:34:15] Caller 3 (Diana):  
 Yeah, they were all busy with him.
@@ -686,10 +686,10 @@ Well, nevertheless, yes, nevertheless, you are a theoretical physicist. What can
 Well, I'll tell you the only thing that I and that sounds perhaps like a strange remark, but the only thing that I could think of is something which has not been recognized yet by my mainstream physics, and that's what we call free energy. Free energy is something which it's sort of a new concept. There's some other physicists sort of propagating this, and it's supposed to be a source of energy which is actually that we're not aware of at this point in time. Basically, it says you that one cup of vacuum, if you want that one cup of nothing, you know, if you just would pump out all the air out of a little cup of coffee, and all the coffee and everything, then there's something that actually is left behind. It's called ether, and it has an extremely high energy density, and you could actually get the energy out. I think that one coffee cup has enough to evaporate all the Earth's oceans, something like that. There's a huge amount of energy. Anyway, that's a very controversial theory, but on the other hand, it has many interesting aspects.
 
 [00:58:54] Art Bell:  
-So, so
+So, so actually-
 
 [00:58:54] Eltjo Haselhoff:  
-Actually, the joke in the door I made was, well, if this energy comes from nowhere, because that's what it does, and it's so much energy, because it's a lot of energy, who knows? Perhaps it's free energy, but I don't. I wouldn't know any mechanism supported by mainstream physics that would explain this.
+The joke in the door I made was, well, if this energy comes from nowhere, because that's what it does, and it's so much energy, because it's a lot of energy, who knows? Perhaps it's free energy, but I don't. I wouldn't know any mechanism supported by mainstream physics that would explain this.
 
 [00:59:09] Art Bell:  
 So, in other words, if this were a court atmosphere and you were a witness, and I were a I was a lawyer, and I was requiring of you a direct answer. The answer is there is nothing in conventional physics that supports this, and yet we know that we know it's true that there are self-sustaining plasma balls. It's now been proven. So there's something out there we really don't know, huh?

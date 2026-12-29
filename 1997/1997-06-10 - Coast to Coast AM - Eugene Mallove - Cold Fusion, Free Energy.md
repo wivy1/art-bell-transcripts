@@ -1145,10 +1145,10 @@ Well, let me comment in general about new physics theories. I think we are indee
 All right. Well, let me ask the inevitable, and it is from Bridget in Durham, Oregon. Won't the international oilmen slash bankers either refuse to fund cold fusion projects or manage to sabotage them through adverse publicity and worse, unless they can manufacture a method of recouping their losses?
 
 [01:49:34] Eugene Mallove:  
-The oil cartels. The writing is on the wall for them. They're dead. Okay, they're going to be dead. The oh, their only hope at this point, in my opinion, is to join in and become investors in the whole cold fusion new energy field.
+Mm-hmm. The oil cartels. The writing is on the wall for them. They're dead. Okay, they're going to be dead. The oh, their only hope at this point, in my opinion, is to join in and become investors in the whole cold fusion new energy field.
 
 [01:49:52] Art Bell:  
-You can't beat them, join.
+You can't beat them, join them.
 
 [01:49:53] Eugene Mallove:  
 You have to. They'll have to. Anyone who does not will be going against the grain. Every once in a while in history, the critical mass of intelligence and data come together, as has come in cold fusion, and washes away the old. You're not going to have horse and buggies being the dominant form of transportation when you have automobiles, and you're not going to have trains being the dominant form when you have airplanes.
@@ -1544,7 +1544,13 @@ We have massive amounts of nuclear waste presently, generally being stored in wa
 Yes,
 
 [02:22:42] Art Bell:  
-And in some cases even above ground. Now, how quickly, how efficiently, if it began to work, could cold fusion begin to eat this stuff up.
+And in some cases even above ground.
+
+[02:22:44] Eugene Mallove:  
+Mm-hmm.
+
+[02:22:45] Art Bell:  
+Now, how quickly, how efficiently, if it began to work, could cold fusion begin to eat this stuff up.
 
 [02:22:56] Eugene Mallove:  
 Well, my based on what I've seen already of the data of two independent companies now doing this very same thing. Okay,

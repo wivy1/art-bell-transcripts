@@ -64,13 +64,31 @@ They got all we got was that they thought maybe there were deer hunters in there
 Yeah, well, still, if you know there's a gun at the call. Your heads up. All right.
 
 [00:04:25] Caller 1 (Dave):  
-Well, absolutely. Yeah, we didn't. We weren't going to venture actually into the woods until we figured out what we had. So we got there and we were standing along the edge of the wood line, trying to listen to see if we heard voices or, you know, movement or anything in the woods. And after a few minutes, I heard as clear as day, no question about it, the sound of a small child laughing. And I immediately turned my flashlight on and I started looking. It sounded like it came in from just a few feet inside the wood line, and I could see probably 15, 20 feet into the wood line. Right. And I'm looking, and I don't see anything, and I don't hear any movement, no leaves rustling, no nothing. And when I had turned my light on, Joe had turned his on at the same time. And I asked him, I said, "Did you hear what I just heard?" And he looked at me and he said, "I think so. It sounded like a little kid laughing."
+Well, absolutely. Yeah, we didn't. We weren't going to venture actually into the woods until we figured out what we had. So we got there and we were standing along the edge of the wood line, trying to listen to see if we heard voices or, you know, movement or anything in the woods. And after a few minutes, I heard as clear as day, no question about it, the sound of a small child laughing. And I immediately turned my flashlight on and I started looking. It sounded like it came in from just a few feet inside the wood line, and I could see probably 15, 20 feet into the wood line.
+
+[00:05:04] Art Bell:  
+Right.
+
+[00:05:06] Caller 1 (Dave):  
+And I'm looking, and I don't see anything, and I don't hear any movement, no leaves rustling, no nothing. And when I had turned my light on, Joe had turned his on at the same time. And I asked him, I said, "Did you hear what I just heard?" And he looked at me and he said, "I think so. It sounded like a little kid laughing."
 
 [00:05:24] Art Bell:  
 Last thing you'd expect to find in the woods late at night.
 
 [00:05:27] Caller 1 (Dave):  
-Exactly. So I said, "Okay." So we looked around a little bit, and we didn't see anything. Hung around for maybe another 10 minutes, and nothing came of the call. So we left, and we had referred to it a couple of times over the years, you know, just kind of jokingly. Well, fast forward ahead to about four months ago, Joe and another officer got called back to the same estate, this time for an alarm at the main house, they got there and they were met by the caretaker, who explained that the power line had been cut to the house and that's why the alarm had gone off. And they were standing outside talking to him. Right. And Joe was. They were near the woods, and Joe was kind of looking around a little uneasy. And the other officer, Ron, asked him what the problem was, and Joe said, "These woods just kind of give me the creeps," and that was all he said. And the caretaker looked at him and kind of chuckled and said, "Why have you heard the kids laughing at you from the woods?"
+Exactly. So I said, "Okay." So we looked around a little bit, and we didn't see anything. Hung around for maybe another 10 minutes, and nothing came of the call. So we left, and we had referred to it a couple of times over the years, you know, just kind of jokingly. Well, fast forward ahead to about four months ago, Joe and another officer got called back to the same estate, this time for an alarm at the main house, they got there and they were met by the caretaker, who explained that the power line had been cut to the house and that's why the alarm had gone off.
+
+[00:06:04] Art Bell:  
+Mm-hmm.
+
+[00:06:04] Caller 1 (Dave):  
+And they were standing outside talking to him.
+
+[00:06:07] Art Bell:  
+Right.
+
+[00:06:08] Caller 1 (Dave):  
+And Joe was. They were near the woods, and Joe was kind of looking around a little uneasy. And the other officer, Ron, asked him what the problem was, and Joe said, "These woods just kind of give me the creeps," and that was all he said. And the caretaker looked at him and kind of chuckled and said, "Why have you heard the kids laughing at you from the woods?"
 
 [00:06:22] Art Bell:  
 Oh, really?
@@ -2563,7 +2581,13 @@ So I wake up and have an attack of what appears to be sleep paralysis, which I'm
 I am.
 
 [02:22:05] Caller 30:  
-And I had never had this happen to me before. Kind of, you know, unfamiliar with it. And I battled with this for about five minutes, and then fell immediately back into a deep sleep. Into this sleep, I was in this dream state where I was in like a grayish, like hallway, and I saw my grandfather who had committed suicide when I was about six months old, and I went to approach him and hug him, and he pops me right in the nose. Oh, bloodies my nose in the dream, and we're struggling, and a woman in a blue gown came and got this, got my grandfather off of me, and told me it's going to be okay. She's just confused. I'm so sorry. Wow. So when I wake up, I snap immediately, back just completely awake, not the least bit tired, and there's my ex-girlfriend, and she is bawling. I mean, completely in tears. Couldn't get a word out of her for an hour, and finally, when I did get a word out of her, she said, "What does she mean that I'm confused?" And I said, "What are you talking about?" She said, "I heard her voice through you, and I heard a groan." And at that moment, Art, my nose gushed blood.
+And I had never had this happen to me before. Kind of, you know, unfamiliar with it. And I battled with this for about five minutes, and then fell immediately back into a deep sleep. Into this sleep, I was in this dream state where I was in like a grayish, like hallway, and I saw my grandfather who had committed suicide when I was about six months old, and I went to approach him and hug him, and he pops me right in the nose. Oh, bloodies my nose in the dream, and we're struggling, and a woman in a blue gown came and got this, got my grandfather off of me, and told me it's going to be okay. She's just confused. I'm so sorry.
+
+[02:22:52] Art Bell:  
+Wow.
+
+[02:22:52] Caller 30:  
+So when I wake up, I snap immediately, back just completely awake, not the least bit tired, and there's my ex-girlfriend, and she is bawling. I mean, completely in tears. Couldn't get a word out of her for an hour, and finally, when I did get a word out of her, she said, "What does she mean that I'm confused?" And I said, "What are you talking about?" She said, "I heard her voice through you, and I heard a groan." And at that moment, Art, my nose gushed blood.
 
 [02:23:24] Art Bell:  
 Oh my God!

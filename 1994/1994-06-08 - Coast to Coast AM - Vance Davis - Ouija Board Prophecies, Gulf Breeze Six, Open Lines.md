@@ -1363,10 +1363,13 @@ No, I didn't. I heard it was 7.5 on the Richter scale.
 Yes, and it was 400 miles underground. I wonder if that might relate to the June 9 thing that people have been talking to.
 
 [00:55:17] Art Bell:  
-Oh, brother!
+Oh, brother! Who knows?
 
 [00:55:19] Caller 3:  
-Who knows? Might be the beginning of something. I'm scared. It could be.
+Might be the beginning of something. I'm scared to death.
+
+[00:55:21] Vance Davis:  
+It could be. This-
 
 [00:55:22] Art Bell:  
 I do want to ask. Have you too, before I mentioned it this evening, sir, have you heard about this June 9 date?
@@ -3045,8 +3048,14 @@ Ah, Pahrump, Nevada. Glad to meet you.
 [01:59:54] Caller 21:  
 KOH.
 
+[01:59:56] Art Bell:  
+My house.
+
 [01:59:56] Caller 21:  
-My house. I got a assembly bill here from California.
+I got a assembly bill here from California.
+
+[02:00:01] Art Bell:  
+Hmm?
 
 [02:00:02] Caller 21:  
 It is number 3103.
@@ -3923,7 +3932,19 @@ Right.
 So, no, not really.
 
 [02:37:37] Caller 31 (Dan):  
-Yeah. Okay. Well. All right. As usual, a good show. All right, thanks for good work.
+Yeah. Okay. Well.
+
+[02:37:39] Art Bell:  
+All right.
+
+[02:37:39] Caller 31 (Dan):  
+As usual, a good show, and-
+
+[02:37:41] Art Bell:  
+All right, thank-
+
+[02:37:41] Caller 31 (Dan):  
+Keep up the good work.
 
 [02:37:42] Art Bell:  
 Thank you very much for the call. All right. So what I recommend to you is get a tape of that program. That program with Richard C. Hoagland yesterday was in totality so important that and there was so much information in it that what I recommend to you is getting a copy of the program.

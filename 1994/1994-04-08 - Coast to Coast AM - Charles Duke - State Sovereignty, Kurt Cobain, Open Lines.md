@@ -1380,8 +1380,12 @@ Right.
 [01:42:55] Caller 15:  
 Is that right? Okay.
 
-Well, I was thinking. You know, I think that what you're saying is very interesting. I think that it's very positive in the sense that we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak. Right.
+Well, I was thinking. You know, I think that what you're saying is very interesting. I think that it's very positive in the sense that we've all got to get back to local power as opposed to being reliant too heavily on federal power. You know, for providing for us. I mean, we need we need we need to be more responsible for ourselves, so to speak.
 
+[01:43:18] Charles Duke:  
+Right.
+
+[01:43:18] Caller 15:  
 And I wanted to make a suggestion.
 
 [01:43:20] Charles Duke:  
@@ -1740,7 +1744,19 @@ That makes sense. Can you tell me how I can get some more information on on so t
 All right, that's a good timely question. Thank you. And why don't you do it this time if you have it, Representative Duke?
 
 [02:04:15] Charles Duke:  
-Okay. The address to write is the Tenth Amendment Committee, and that's PO Box 1001. That's Denver, Colorado.
+Okay.
+
+[02:04:15] Art Bell:  
+I've got-
+
+[02:04:16] Charles Duke:  
+The address to write
+
+[02:04:17] Art Bell:  
+Yes.
+
+[02:04:17] Charles Duke:  
+is the Tenth Amendment Committee, and that's PO Box 1001. That's Denver, Colorado.
 
 [02:04:34] Art Bell:  
 Is it Denver or or?
@@ -3019,7 +3035,13 @@ Well, maybe it's not too horrible a way to go. It's a horrible thing to do. I im
 Yeah, it's really a pity that the family really have to suffer.
 
 [03:00:34] Art Bell:  
-I mean, it's almost like a disease, rock staritis. Yeah. They get famous. They get money. They get they get crazy.
+I mean, it's almost like a disease, rock staritis.
+
+[03:00:37] Caller 42:  
+Yeah.
+
+[03:00:38] Art Bell:  
+They get famous. They get money. They get they get crazy.
 
 [03:00:41] Caller 42:  
 Yeah, it's too bad. It's just like some of the Star athletes, basketball, football.

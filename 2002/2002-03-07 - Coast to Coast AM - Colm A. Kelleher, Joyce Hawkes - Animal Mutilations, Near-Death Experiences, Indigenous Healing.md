@@ -611,7 +611,13 @@ It doesn't absorb it. It has nothing in there that actually absorbs that wavelen
 Okay, well then the cells that lay beneath. What unusual properties do they have that did absorb that energy?
 
 [00:54:14] Joyce Hawkes:  
-The melanin in those cells, the pigment in those cells absorbs in that wavelength. Yeah.
+The melanin in those cells, the pigment in those cells
+
+[00:54:19] Art Bell:  
+Melanin, all right.
+
+[00:54:20] Joyce Hawkes:  
+Absorbs in that wavelength. Yeah.
 
 [00:54:21] Art Bell:  
 Wow.

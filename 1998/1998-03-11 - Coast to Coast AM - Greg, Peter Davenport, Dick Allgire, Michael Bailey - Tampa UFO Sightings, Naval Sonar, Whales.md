@@ -674,7 +674,19 @@ Right.
 But we're getting a lot of calls like that. That seems to me, from a statistical point of view, that seems to be a very unusual phenomenon.
 
 [01:02:38] Art Bell:  
-Well, as a matter of fact, a large object can even enter the atmosphere, spend a little time in, and go right out again. The one you want to worry about is one coming in 2028 that we just discovered tonight. Yeah. This one, this baby, 1997 XF11, is one mile wide, and may hit Earth.
+Well, as a matter of fact, a large object can even enter the atmosphere, spend a little time in, and go right out again.
+
+[01:02:46] Peter Davenport:  
+Right.
+
+[01:02:46] Art Bell:  
+The one you want to worry about is one coming in 2028 that we just discovered tonight.
+
+[01:02:50] Peter Davenport:  
+Yeah.
+
+[01:02:51] Art Bell:  
+This one, this baby, 1997 XF11, is one mile wide, and may hit Earth.
 
 [01:03:00] Peter Davenport:  
 That would be a good one.

@@ -574,6 +574,9 @@ Yes.
 [00:55:25] Andrew Killgore:  
 So a person of incredible ruthlessness.
 
+[00:55:29] Art Bell:  
+Mm-hmm.
+
 [00:55:30] Andrew Killgore:  
 A kind of madman, really. Although with a certain obviously ability to surround himself with this kind of security, where he has dominated a nation of 20 million people now for how many years has he been there? Well, he's been more or less a dominant force for 25 years.
 
@@ -1331,10 +1334,10 @@ And when you attack defenseless people, then somebody has to come to their rescu
 All right, but just one little fly in that ointment, and that is that the defenseless people are still being attacked in northern Iraq, and his force is 40,000 men and tanks and armor and artillery and all that stuff. They're all there.
 
 [01:48:41] Caller 12:  
-Well,
+Well, we can rat-
 
 [01:48:41] Art Bell:  
-We can unimpeded by our action.
+Un- un- unimpeded by our action.
 
 [01:48:44] Caller 12:  
 Well, we can ratchet the action up. In other words, we can show him that we're serious, and then we can slowly ratchet it up, and then eventually he'll get the message. In other words, if we did it all at one time, then there'd be people criticizing us for just you know butchering a lot of troops and innocent people. But this way, we can knock out his installations first. If that doesn't do it, we can ratchet the action up. We don't have to do it in a week. Okay,
@@ -2141,7 +2144,7 @@ Hello, Art.
 Hi.
 
 [02:31:20] Caller 23 (Ryan):  
-How you doing, Stevie?
+How you doing this evening?
 
 [02:31:21] Art Bell:  
 I'm okay.
@@ -2339,13 +2342,13 @@ That took four days to sign. That those things.
 Well, you want to drag it out for full effect.
 
 [02:34:56] Caller 25 (Ed):  
-Right. You want to get writer's cramp, in other words. Well.
+Right. You don't want to get writer's cramp, in other words.
 
 [02:35:00] Art Bell:  
-So then,
+Well-
 
-[02:35:01] Caller 25 (Ed):  
-Then you get on a choo-choo train.
+[02:35:00] Caller 25 (Ed):  
+So then you- then you get on a choo-choo train.
 
 [02:35:03] Art Bell:  
 Yeah.
@@ -2357,10 +2360,10 @@ You ride around for four days.
 Yeah.
 
 [02:35:06] Caller 25 (Ed):  
-CNN breaks in whenever he pulls into a stop, and you know, breaking news. Here we have a president who has a big lead, and he wants to freeze that lead? Okay, no,
+CNN breaks in whenever he pulls into a stop, and you know, breaking news. Here we have a president who has a big lead, and he wants to freeze that lead. Okay?
 
 [02:35:19] Art Bell:  
-I realize the political aspect of this.
+No, I, I, I realize the political aspect of this.
 
 [02:35:21] Caller 25 (Ed):  
 All the time that he's signing bills and riding the train, and he's getting intelligent reports on Saddam moving tanks and troops up north.
@@ -2531,13 +2534,19 @@ Do you think anything could be tied with the results of the government coming up
 Well, let me address that a little bit. No, I don't think so. However, it now is obvious that our troops were exposed to chemical agents, not chemical agents, at least as far as we know, that were dispersed intentionally by Iraq, but by chemical agents that were blown up with our ordnance. Now, my recollection is, scientists said, "Well, if you use a certain kind of weapon, producing a certain kind of heat, there will not be a dispersement of these chemical weapons; they will be virtually incinerated." I guess it didn't work out that way, and scientists weren't all right. If the news had broken during the Iraq War that chemical agents that our that our troops were exposed to chemical agents, then there would have been very little political alternative other than to use a weapon of mass destruction, and that is exactly what they warned about. By the way, they privately told Iraq, "You use chemicals, we'll use nukes." They flat told him that, and that was a fairly common knowledge at the time of that conflict. So, if word had gotten out that our troops were exposed, we would not have known for sure that it was not an intentional act on the part of the Iraqis, and that might have forced the use of some sort of nuclear device. Wildcard line, you're on the air. Hello.
 
 [02:50:48] Caller 29:  
-Yeah, 270 plus affiliates for phone lines that I got through.
+Yeah, 270 plus affiliates, four phone lines, and I got through.
 
 [02:50:53] Art Bell:  
 279, actually.
 
 [02:50:54] Caller 29:  
-279\. Yeah. Well, you go, boy. Had a question and a comment.
+279\.
+
+[02:50:55] Art Bell:  
+Yeah.
+
+[02:50:56] Caller 29:  
+Well, you go, boy. Had a question and a comment.
 
 [02:51:00] Art Bell:  
 Yes, sir.
@@ -3002,10 +3011,10 @@ Hi, Art. How you doing?
 Okay.
 
 [03:14:39] Caller 36:  
-I'm calling from Salt Lake, where your Chupacabra affiliate just was. And now,
+I'm calling from Salt Lake, where your Chupacabra affiliate just was. And, uh-
 
 [03:14:45] Art Bell:  
-Is that a talented group of people up there, or what?
+Now, is that a talented group of people up there, or what?
 
 [03:14:48] Caller 36:  
 Yeah. By the way, the guy's name is Robert Lund, who did the song. Oh, super talented guy.

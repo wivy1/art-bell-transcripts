@@ -1801,13 +1801,25 @@ Well, that is certainly our hope. Now, our technical advisor, Sir Arthur C. Clar
 So it could, but it. What do you think he based that on?
 
 [02:26:26] H. Paul Shuch:  
-On his novel. Two thousand one, the space Odyssey. That's a favorite number of Arthur's.
+On his novel.
+
+[02:26:28] Art Bell:  
+On his novel?
+
+[02:26:28] H. Paul Shuch:  
+Two thousand one, the space Odyssey.
+
+[02:26:29] Art Bell:  
+What, two thousand one?
+
+[02:26:29] H. Paul Shuch:  
+That's a favorite number of Arthur's.
 
 [02:26:30] Art Bell:  
 Yes, I know.
 
 [02:26:33] H. Paul Shuch:  
-Actually, he was hoping, and a long time ago, in fact, in 1968, when the film Two Thousand One: Space came out. Sir Arthur, who incidentally has post-polio syndrome, and is not in the best of health, although his mind is amazingly sharp. Well, Arthur, who's now confined to a wheelchair, said back 30 years ago that he hoped he'd be around to see 2001. Last month, or in January, two months ago, Arthur turned 81, and he emailed me. He says, "I'm now becoming more optimistic. I think I'm going to make it to 2001 after all."
+Actually, he was hoping, and a long time ago, in fact, in 1968, when the film Two Thousand One: Space Odyssey came out. Sir Arthur, who incidentally has post-polio syndrome, and is not in the best of health, although his mind is amazingly sharp. Well, Arthur, who's now confined to a wheelchair, said back 30 years ago that he hoped he'd be around to see 2001. Last month, or in January, two months ago, Arthur turned 81, and he emailed me. He says, "I'm now becoming more optimistic. I think I'm going to make it to 2001 after all."
 
 [02:27:06] Art Bell:  
 Well,
@@ -2035,7 +2047,13 @@ I'd like to talk with you someday off the air if I ever if you ever give a numbe
 Well, actually, sir, they do, and Paul, I'm sure you're familiar, aren't you, with some organizations that specifically?
 
 [02:41:48] H. Paul Shuch:  
-It's a group called Handy Hams that does just that. They modify ham radio equipment for the visually impaired. They're doing a wonderful job. They actually adapt equipment for people with a variety of disabilities. I have a disabled son, so I'm certainly somewhat attuned to this concern. And yes, ham radio is a wonderful way of opening the horizons for people with various disabilities or, or what I like to call, physical limitations, because they're not limited, they're not disabled, they just don't have all the physical capacities. I think you'd agree with that, wouldn't you?
+There's a group called Handy Hams that does just that.
+
+[02:41:50] Art Bell:  
+Yeah, exactly.
+
+[02:41:50] H. Paul Shuch:  
+They modify ham radio equipment for the visually impaired. They're doing a wonderful job. They actually adapt equipment for people with a variety of disabilities. I have a disabled son, so I'm certainly somewhat attuned to this concern. And yes, ham radio is a wonderful way of opening the horizons for people with various disabilities or, or what I like to call, physical limitations, because they're not limited, they're not disabled, they just don't have all the physical capacities. I think you'd agree with that, wouldn't you?
 
 [02:42:15] Art Bell:  
 Absolutely.
@@ -2716,10 +2734,16 @@ Hey, do I need a license?
 No, absolutely not, Gary. You're just listening to signals from the stars. No license required.
 
 [03:20:02] Caller 18 (Gary):  
-Okay, good enough. What about does this beta program you're working on to connect to everybody? Does that can you read everybody's hard drive? I mean,
+Okay, good enough. What about does this beta program you're working on to connect
+
+[03:20:14] H. Paul Shuch:  
+Yes.
+
+[03:20:14] Caller 18 (Gary):  
+to everybody? Does that can you read everybody's hard drive? I mean,
 
 [03:20:18] H. Paul Shuch:  
-No.
+No. What happens-
 
 [03:20:19] Caller 18 (Gary):  
 I don't mean to be paranoid, but I'm just.

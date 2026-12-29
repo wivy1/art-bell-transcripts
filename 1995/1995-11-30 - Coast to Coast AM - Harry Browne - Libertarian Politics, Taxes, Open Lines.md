@@ -427,6 +427,9 @@ And you would have to get them to go along with that, Harry. How would you do th
 [00:56:04] Harry Browne:  
 You mean to take away this power from the politicians to be able to hold these hearings and say, "Come on up here and tell me what you're going to do for me before I give you an exemption from this new tax."
 
+[00:56:13] Art Bell:  
+Mm-hmm.
+
 [00:56:13] Harry Browne:  
 You mean that sort of thing?
 
@@ -506,10 +509,10 @@ In other words, it's going to grow right back again. And I take it you agree wit
 Absolutely, Ralph Klein, the premier in Alberta, who has done so much to actually reduce the size of the Albertan government in Canada, not just slow its growth but to reduce its size, said, "You cannot jump over a canyon in two leaps." You have to do it at once because the everybody in Washington has a vested interest in seeing that this does not work. And so, if you do it in a half-hearted way, if you do it in a slow way, they will make sure that it does not work and that you get the blame for it and not the government. Look at the savings and loan scandal. So many people think that was from deregulating savings and loans. Well, in fact, they were barely deregulated at all. They were still subject to massive regulation by the government. But what happened was when the combination of the changes in laws created the incentive for savings and loans to start speculating like crazy.
 
 [01:07:11] Art Bell:  
-Then
+Mm-hmm.
 
 [01:07:12] Harry Browne:  
-It was the free market that took the blame for it. When in fact it was government deposit insurance that was at the root of the savings and loan scandal.
+Then it was the free market that took the blame for it. When in fact it was government deposit insurance that was at the root of the savings and loan scandal.
 
 [01:07:18] Art Bell:  
 It was indeed. All right, one more and then back to the phones. Somebody who says, "Wow, I've just discovered I'm a dyed-in-the-wool libertarian." So far, I haven't disagreed with one thing. But here's a question: Our government possesses, I believe, and I think it's true, many secrets. The program I do, Mr. Browne, is a very eclectic kind of program. We might talk about UFOs every now and then. In fact, on television, it's almost like we're being prepped to receive some sort of information that the government may have been holding for years. It's not such a far-out concept when one listens to Hazel O'Leary saying, "Yes, we gave plutonium to children," and that kind of thing. The JFK assassination: a lot of secrets in the government over many years. If you were to get to the White House, what would you do with those?
@@ -779,7 +782,7 @@ Denver, Colorado.
 Denver. Oh, good. All right.
 
 [01:33:45] Caller 4:  
-Cahal.
+KHOW.
 
 [01:33:45] Art Bell:  
 Yes, sir.
@@ -1261,8 +1264,8 @@ Boy, I tell you, I heard him on C-SPAN tonight. I went down to check it. I copy 
 [02:15:47] Art Bell:  
 I hit him with all
 
-[02:15:49] Caller 12:  
-Man for the job.
+[02:15:48] Caller 12:  
+He's the only man for the job.
 
 [02:15:49] Art Bell:  
 Yeah, I hit him with all kinds of rapid fire questions for about an hour. As a matter of fact, you can get a copy of that program, sir.
@@ -1502,7 +1505,7 @@ Problem.
 Yes.
 
 [02:27:00] Caller 15:  
-How did that end up?
+How, how did that end up?
 
 [02:27:02] Art Bell:  
 Well, you know, people reported in the west and southwest, most specifically, large deviations.
@@ -1593,6 +1596,9 @@ Yes, sir.
 
 [02:35:54] Caller 16 (Phil):  
 Ah, listen to your guest tonight.
+
+[02:35:57] Art Bell:  
+Mm-hmm.
 
 [02:35:57] Caller 16 (Phil):  
 Didn't have too much use for his politics.
@@ -1692,7 +1698,10 @@ Are you just regular Steve or a Steve?
 [02:43:12] Caller 18 (Steve):  
 I'm just a Steve.
 
-[02:43:14] Caller 18 (Steve):  
+[02:43:15] Art Bell:  
+Mm-hmm.
+
+[02:43:15] Caller 18 (Steve):  
 I've been listening to you for a few years now, and finally got through. And I was-I just heard that caller from California that was talking about evolution.
 
 [02:43:27] Art Bell:  

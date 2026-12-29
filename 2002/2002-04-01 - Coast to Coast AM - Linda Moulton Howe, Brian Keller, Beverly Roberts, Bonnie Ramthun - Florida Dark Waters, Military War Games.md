@@ -1205,13 +1205,13 @@ I personally don't agree with that.
 You don't. You don't.
 
 [01:30:23] Bonnie Ramthun:  
-Nope. Nope. Because we really didn't have a mutual assured destruction. They did. They targeted our civilian centers because they're, you know, that's their.
+Nope. Nope. Because we really didn't have a mutual assured destruction. They did. They targeted our civilian centers because they're, you know, that's their-
 
 [01:30:31] Art Bell:  
-And you're saying
+And you're saying we do, we-
 
 [01:30:32] Bonnie Ramthun:  
-We do we?
+Their political system.
 
 [01:30:33] Art Bell:  
 You're saying we didn't target Moscow.
@@ -1958,7 +1958,13 @@ Hopefully, yes.
 Yeah, I really do. And unless some miracle occurs and somebody gets a nice, he slips in the shower.
 
 [02:09:31] Art Bell:  
-Slips in the shower. Yeah. Well, we've been hoping for that for a long time. Now, I understand why they did not go in and finish the job during the Gulf War because they wanted to keep Saddam down but not out. They were almost worried about who might come after Saddam, and they were worried about Iran coming in. And you know they had a lot of reasons, geopolitical reasons, for not finishing the job. I guess, but in retrospect, we really should have gone in there and finished, eh?
+Slips in the shower. Yeah. Well, we've been hoping for that for a long time.
+
+[02:09:35] Bonnie Ramthun:  
+Yeah.
+
+[02:09:36] Art Bell:  
+Now, I understand why they did not go in and finish the job during the Gulf War because they wanted to keep Saddam down but not out. They were almost worried about who might come after Saddam, and they were worried about Iran coming in. And you know they had a lot of reasons, geopolitical reasons, for not finishing the job. I guess, but in retrospect, we really should have gone in there and finished, eh?
 
 [02:10:03] Bonnie Ramthun:  
 I think so, but I'm not again. I'm not aware of all the different reasons that they chose not to do so, and I don't know if we are going to go in again and take care of the job this time. I have hopes. I have suppositions based on playing enough games to know that when you get a bad guy of this magnitude,

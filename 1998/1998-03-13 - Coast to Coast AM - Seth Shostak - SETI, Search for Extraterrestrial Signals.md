@@ -476,19 +476,19 @@ Yeah, that's a pulsar.
 Yeah, I'm sorry, pulsar. Right. How far? How many? How many degrees would you move the dish you've got right now before you lost that signal?
 
 [00:30:13] Seth Shostak:  
-Oh well, you just see those things are all like little pinpricks, and you're covering it with a big spot of a beam, if it were as it were. So you have to move them sort of the diameter of your own beam. So what that means is the antenna we have now. If we were to pick up a signal now, suppose we picked up a signal that we thought maybe this is it, maybe this is a big one.
+Oh well, you just see those things are all like little pinpricks, and you're covering it with a big spot of a beam, if it were as it were. So you have to move them sort of the diameter of your own beam. So what that means is the antenna we have now. If we were to pick up a signal now, suppose we picked up a signal that we thought maybe this is it, maybe this is the big one.
 
 [00:30:32] Art Bell:  
-Thump,
-
-[00:30:33] Seth Shostak:  
-Thump,
-
-[00:30:33] Art Bell:  
 Thump.
 
 [00:30:33] Seth Shostak:  
-We want to know. So we move the antenna. Well, a half a degree, and then the signal should go away because if you move it a half a degree, it's no longer in the beam.
+And-
+
+[00:30:33] Art Bell:  
+Thump, thump.
+
+[00:30:33] Seth Shostak:  
+We want- we want to know. So we move the antenna. Well, a half a degree, and then the signal should go away because if you move it a half a degree, it's no longer in the beam.
 
 [00:30:44] Art Bell:  
 Ah, so that finally answers my question about beamwidth. It is really rather narrow.
@@ -1979,7 +1979,13 @@ Well, they just discovered it was in the papers today. Found a galaxy that's abo
 Oh my gosh! And you're estimating that to be what? About 15 billion years.
 
 [02:05:27] Seth Shostak:  
-That's a good number. Yeah, somewhere between 10 and 15 billion years. So this is 95% of the way back to that.
+That's a good number. Yeah, somewhere between 10 and 15 billion years.
+
+[02:05:30] Art Bell:  
+Wow!
+
+[02:05:30] Seth Shostak:  
+So this is 95% of the way back to that.
 
 [02:05:32] Art Bell:  
 And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM.
@@ -2144,7 +2150,7 @@ There absolutely is. I'll give it to you right now.
 All right.
 
 [02:17:41] Seth Shostak:  
-It's the SETI Institute, and that's at 2035 Landings, as in aircraft landings drive, and that's in Mountain View, which is two words: Mountain View, California nine four zero four
+It's the SETI Institute, and that's at 2035 Landings, as in aircraft landings drive, and that's in Mountain View, which is two words: Mountain View, California nine four zero four three.
 
 [02:18:00] Art Bell:  
 The zip code again.
@@ -2375,10 +2381,10 @@ I don't. I really don't. But you know, I.
 You think it's just curiosity.
 
 [02:35:36] Seth Shostak:  
-I think that
+I think that, yes.
 
 [02:35:37] Caller 11 (Donna):  
-Yes, goodheartedness.
+Goodheartedness?
 
 [02:35:38] Seth Shostak:  
 Indeed, I think that these people who are you know are interested in sort of the big picture kind of experiments people can do, and that they see that this is something for the first time in the whole history of humankind, we might be able to answer the question whether we have cosmic company, and they find that an interesting question to answer.

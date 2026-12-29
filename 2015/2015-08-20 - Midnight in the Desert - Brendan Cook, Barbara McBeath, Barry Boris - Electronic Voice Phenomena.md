@@ -344,10 +344,19 @@ I would say if there's an evil ghost, it was an evil person when it was alive. M
 Well, I'm going to say that I bet it's getting less and less rare because there's plenty evil people around.
 
 [00:19:39] Barbara McBeath:  
-A lot of wicked people around.
+There's an awful lot of wicked people around.
+
+[00:19:41] Brendan Cook:  
+Wow, Barb.
 
 [00:19:42] Art Bell:  
-Wow. Point exactly. Yeah. So I didn't mean to push you into a point of view, but Brendan, I think you think there are evil ones, right?
+My point exactly.
+
+[00:19:44] Barbara McBeath:  
+Yeah.
+
+[00:19:44] Art Bell:  
+So I didn't mean to push you into a point of view, but Brendan, I think you think there are evil ones, right?
 
 [00:19:51] Brendan Cook:  
 Well, I do. You know, I mean, last time I checked, Jeffrey Dahmer existed, and he was pretty wicked. I'm not saying he's a ghost, but how many other Jeffrey Dahmers are there?
@@ -769,10 +778,16 @@ I don't know. I can almost hear chains rattling.
 Yeah, but you kind of can, which is you know, and here's the thing that I think we recorded in '97, somewhere around there.
 
 [00:38:17] Barbara McBeath:  
-Is one of our
+Is one of our first ones.
 
 [00:38:18] Art Bell:  
-Boy? That's old. Yeah. So that was recorded probably with some sort of analog device, right?
+Boy, that's old.
+
+[00:38:19] Brendan Cook:  
+Yeah.
+
+[00:38:19] Art Bell:  
+So that was recorded probably with some sort of analog device, right?
 
 [00:38:23] Brendan Cook:  
 Exactly. Yeah. No, without a doubt, it was analog.
@@ -1354,10 +1369,10 @@ Yeah.
 Okay. Alrighty. Two questions from the internet, if we could please. I get these, and they're pretty good ones. This one comes, I guess, relayed from Twitter from Darren. Do EVPs ever contain useful information? I don't know what they mean by useful, but you know,
 
 [01:04:20] Brendan Cook:  
-Contemporary?
+Contemporary? Yeah.
 
 [01:04:22] Art Bell:  
-Yeah. Yeah. Well, no, not contemporary. Useful information like, your chair is weak and will break soon. I just made that up. I mean, something.
+Yeah. Well, no, not contemporary. Useful information like, your chair is weak and will break soon. I just made that up. I mean, something.
 
 [01:04:35] Brendan Cook:  
 Sure, there are cases where they.

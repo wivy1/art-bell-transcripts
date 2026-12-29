@@ -98,10 +98,10 @@ All right, you must have been what, a teen at that point, or how old?
 Oh boy, since I was born in '51, let me think. Probably 12, between 12 and 16, probably.
 
 [00:13:18] Art Bell:  
-Very impressionable age. Yes.
+Very impressionable age.
 
-[00:13:21] John Shepherd:  
-Very. And of course, there was first flying saucers. There was all this other stuff about, you know, alien visitors of one form or another, and that really was fun. I mean, I had my imagination going, but what really I think what really gelled it, okay, were the Dexter and Ann Arbor sightings in the mid '60s. That was the final straw. That really got interesting for me. That...
+[00:13:20] John Shepherd:  
+Yeah. Very. And of course, there was first flying saucers. There was all this other stuff about, you know, alien visitors of one form or another, and that really was fun. I mean, I had my imagination going, but what really I think what really gelled it, okay, were the Dexter and Ann Arbor sightings in the mid '60s. That was the final straw. That really got interesting for me. That...
 
 [00:13:50] Art Bell:  
 Those were particularly interesting sightings, and I briefly looked before I went on the air because I have a tape of some air traffic people talking about them, all kinds of confirmation. The guy sitting in front of the radar screen talking about it. I've got all of that on tape.
@@ -1120,17 +1120,14 @@ About five minutes from Manastash Ridge.
 [01:40:07] Art Bell:  
 All right.
 
-[01:40:08] Art Bell:  
-And I understand it was pronounced Manastash.
+[01:40:08] Caller 7:  
+And, uh...
+
+[01:40:09] Art Bell:  
+I understand it was pronounced Manastash.
 
 [01:40:12] Caller 7:  
-Manastash.
-
-[01:40:12] Art Bell:  
-Yes.
-
-[01:40:13] Caller 7:  
-Manastash Ridge.
+Manastash. Yes, Manastash Ridge.
 
 [01:40:15] Art Bell:  
 All right.
@@ -1172,10 +1169,7 @@ You... with you, it's a flashlight.
 Yeah, yeah. I just go out the same time, same place, same code on the flashlight, and they contact, and I see them right away. I've gotten them within 15 feet of me.
 
 [01:41:39] Art Bell:  
-Huh?
-
-[01:41:40] Art Bell:  
-That's a tribute to Eveready.
+Huh? That's a tribute to Eveready.
 
 [01:41:42] Caller 8 (Jason):  
 Yeah. Anyway, go out in the field and try that.
@@ -1292,10 +1286,19 @@ Okay.
 If you would be interested, I can pass it on to you later.
 
 [01:48:03] Art Bell:  
-All right. That's fine.
+All right.
+
+[01:48:04] Caller 10 (Ron):  
+And, uh...
 
 [01:48:04] Art Bell:  
-In fact, send me some email or something.
+That's fine. In fact,
+
+[01:48:05] Caller 10 (Ron):  
+Yeah.
+
+[01:48:05] Art Bell:  
+send me some email or something.
 
 [01:48:08] Caller 10 (Ron):  
 Okay. Now I have one more thing.
@@ -1406,13 +1409,10 @@ All right. Well, what is it?
 Okay, you know, light years away, trillions of miles away.
 
 [01:53:32] Art Bell:  
-No.
+Yeah, yep, yep, yep.
 
-[01:53:33] Art Bell:  
-Okay. Okay.
-
-[01:53:34] Caller 12 (Bill):  
-The point is, since many of these beings, specifically the grays or the reptoid creatures or whatever, they're all humanoid, not human exactly, but humanoid in appearance. Humanoid. The same shape, two arms, two legs,
+[01:53:33] Caller 12 (Bill):  
+Okay. The point is, since many of these beings, specifically the grays or the reptoid creatures or whatever, they're all humanoid, not human exactly, but humanoid in appearance. Humanoid. The same shape, two arms, two legs,
 
 [01:53:48] Art Bell:  
 Yeah.
@@ -1490,12 +1490,21 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Yesterday I read you 39 reasons why dogs are better than women. So today, from San Diego, I have received 39 reasons why cats are better than men. This is not going to be easy for me to read, but in all fairness, I will. Cats only purr when you stroke them. Cats clean themselves. The only toys that cats want are catnip mice. It's okay to neuter them. They'll warm your cold feet without complaining. Their whiskers won't scratch your face. They sit on your lap, and only shed fur. The worst pest they carry is fleas. The worst mess they make is in their litter box. If you put them out at night, they never complain about it in the morning. You know they trust you when they let you scratch their tummies. They don't complain about eating dinner out of a can. You don't have to remind them to wear their coat. They never have to ask for directions. When they do go hunting, you never have to clean their prey. They don't mind wearing collars. They bite if they love you. They... this one really hurts. They don't know how to open superglue. You can carry them outside the bedroom if they snore. When they run around, you don't have to divorce them. They only growl at you when you really deserve it. They can think for themselves. They won't starve if you have to be away for a couple of days, and you don't come home to a sink full of dirty dishes. It's okay to let them follow their instincts. It's okay to engage in petting someone else's cat. If they bring you a dead present, you don't have to pretend you like it. That one hurts too. Cats are never late for dinner. Their friends are not rats. They don't take it personally if you have a headache. You aren't disappointed if your cat doesn't remember your birthday. The cat never leaves the toilet seat up. That one hurts too. They never have to say they're sorry. You can ignore a cat if it plays with its food. Cats are more sensitive to your moods. Oh, that one cuts deeply. Cats are more sensitive to your mood. Your cat falls asleep on the TV, not in front of it. Ooh. Your cat won't get upset if you turn off the football game. Cats don't care how much you spend when you go shopping. And finally, your cat never tells you how to improve your driving. I suppose, in all fairness, I had to read that. East of the Rockies, you're on the air. Hello.
 
 [02:10:36] Caller 14:  
-Hello
+Hello.
 
 [02:10:37] Art Bell:  
-There. Yes. All right.
+Hello there.
 
-[02:10:43] Art Bell:  
+[02:10:38] Caller 14:  
+Hello, Art?
+
+[02:10:39] Art Bell:  
+Yes.
+
+[02:10:40] Caller 14:  
+Art?
+
+[02:10:40] Art Bell:  
 Yes. Yes. All right. Well, goodbye. West of the Rockies, you're on the air. Hello.
 
 [02:10:50] Caller 15:  
@@ -1549,8 +1558,11 @@ Absolutely.
 [02:12:00] Caller 15:  
 Wow, that's pretty neat. Hate when that happens, though.
 
-[02:12:03] Caller 15:  
-Well, I also wanted to compliment Keith on his web page.
+[02:12:03] Art Bell:  
+Well.
+
+[02:12:04] Caller 15:  
+I also wanted to compliment Keith on his web page.
 
 [02:12:07] Art Bell:  
 It is a good one.
@@ -2392,19 +2404,13 @@ If they're not doing it now.
 Well, I say let's start with the plant eaters, okay?
 
 [02:56:32] Caller 31:  
-Absolutely.
-
-[02:56:33] Art Bell:  
-The little ones.
+Absolutely. The little ones.
 
 [02:56:34] Art Bell:  
 No flesh eaters. No Tyrannosaurus rexes, that sort of thing.
 
 [02:56:38] Caller 31:  
-Yeah.
-
-[02:56:38] Art Bell:  
-Let's go with the little ones too.
+Yeah. Let's go with the little ones too.
 
 [02:56:40] Art Bell:  
 No, no raptors.
@@ -2603,6 +2609,9 @@ A liquid form of what?
 
 [03:04:00] Caller 34:  
 Oh, it's a... you got two magnets. You got salt water.
+
+[03:04:03] Art Bell:  
+Yeah.
 
 [03:04:04] Caller 34:  
 You got a container, and you run all your grounds into the positive side of this unit.

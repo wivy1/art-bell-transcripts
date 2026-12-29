@@ -498,7 +498,7 @@ Oh yeah, that's -
 Brought on the chuckle.
 
 [01:12:11] Ronald L. Mallett:  
-But still, all you have to do is think about the CERN. CERN is the cooperation between the United. It's you know Switzerland, Germany, you know France, in the United States. You know, so it is possible if they feel like they want to do it.
+But still, all you have to do is think about the CERN. CERN is the cooperation between the United. It's you know Switzerland, Germany, you know France, and the United States. You know, so it is possible if they feel like they want to do it.
 
 [01:12:31] Art Bell:  
 Okay, Professor, just for fun, let us imagine that you get the twisting you want, that you can pass information into the past, and that you decide to pass, just as an example, information on how to cure a disease that we now know how to cure, thereby saving the lives of millions of people in the past.
@@ -976,8 +976,8 @@ And what you do is the top of this. Remember, the laboratory is moving in space,
 [01:57:40] Caller 5 (Michelle):  
 Right. But what if you were to actually physically move the device to another place? I guess is the question. Would it have to be stationary in one place?
 
-[01:57:48] Ronald L. Mallett:  
-Wherever the device is, it's going to be where the slink. I mean, in other words, the loops are going to be adjusted to wherever you move the device. It doesn't matter.
+[01:57:47] Ronald L. Mallett:  
+It doesn't matter. Wherever the device is, it's going to be where the slink. I mean, in other words, the loops are going to be adjusted to wherever you move the device. It doesn't matter.
 
 [01:57:59] Caller 5 (Michelle):  
 Okay.
@@ -1106,7 +1106,7 @@ And the final question is: There's a popular British sci-fi show that you may ha
 Doctor Who?
 
 [02:02:44] Caller 7 (Josh):  
-Point. Yes, Doctor Who. I'm a huge fan.
+Fixed point. Yes, Doctor Who. I'm a huge fan.
 
 [02:02:48] Ronald L. Mallett:  
 Yeah.

@@ -575,10 +575,7 @@ Yes.
 And that unfortunately represents optimism when compared to Gary North, I'm hoping that will be followed by no more than a couple of months of moderate chaos, where we'll have something more equivalent to a third world economy, where the phones work sometimes but not always, the lights work sometimes but not always, until things really stabilize. But if we have those two things to begin with, then I don't see how we can possibly avoid a major league recession, if not depression, and that's what people are predicting in a variety of different forms. Gary North's scenario is kind of the you know the worst end of the scale. But people like Dr. Edward Yardeni, the chief economist at Deutsche Morgan Grenfell, is also predicting a 70% chance of a national recession, a global recession, actually.
 
 [01:04:32] Art Bell:  
-God.
-
-[01:04:34] Art Bell:  
-All right. I guess we, in a way, this is the right time for this question. Please ask Ed if everything goes down, January 1, 2000. Worst happens. Due to the problem not being fixed, and you say it can't be fixed in time, and then finally, some at some later date, they fix it six months, a year later. Can everything start back up again and business run as it once was, or is there some possibility it virtually will simply stay down? I don't want to say forever, but good portion of our adult lifetimes, how about that?
+God. All right. I guess we, in a way, this is the right time for this question. Please ask Ed if everything goes down, January 1, 2000. Worst happens. Due to the problem not being fixed, and you say it can't be fixed in time, and then finally, some at some later date, they fix it six months, a year later. Can everything start back up again and business run as it once was, or is there some possibility it virtually will simply stay down? I don't want to say forever, but good portion of our adult lifetimes, how about that?
 
 [01:05:18] Edward Yourdon:  
 Well, I think we're completely in the range of speculation there, but it depends, I think, on just how long a period and how pervasive a form of disruption we have. You know, when I've said that it cannot be fixed in time at this point, I want people to realize that we're not really talking about an all or nothing proposition. We will manage to get probably 75% of the computers in this country fixed. You know, it's a question of whether the glass is half full or half empty, and it's a question of whether we get 75% or 80% or 90%, because that'll have a lot of impact in terms of this question you've just raised. If we manage to get all but 10% of the utilities fixed and running, and all but 10% of the banks, et cetera, then I would imagine a period of chaos, followed eventually by return to normal. With as I was saying earlier, nothing worse than a great depression. If we only get 75%, or 60%, or 50% of the banks and the utility companies and the phone companies repaired, there is clearly some risk that we might not get back, you know, for the rest of our lifetime. I mean, I'm hoping very much that that won't be the case, but there's no way that I can prove it one way or the other.
@@ -734,10 +731,10 @@ Yeah, it could even be a year. I mean, there's only two ways. This signal has to
 Right.
 
 [01:15:51] Art Bell:  
-But so your answer to me as a broadcaster is
+But so your answer to me as a broadcaster is, plan a vacation?
 
-[01:15:55] Edward Yourdon:  
-Plan a vacation. Yeah. I mean, I think that this is a prudent form of insurance. There's no guarantee that any of this is absolutely going to go wrong, but I think there's enough of a chance that you know this is the equivalent of putting on seatbelts and getting airbags and making sure that your insurance policy is paid and up to date.
+[01:15:56] Edward Yourdon:  
+Yeah. I mean, I think that this is a prudent form of insurance. There's no guarantee that any of this is absolutely going to go wrong, but I think there's enough of a chance that you know this is the equivalent of putting on seatbelts and getting airbags and making sure that your insurance policy is paid and up to date.
 
 [01:16:19] Art Bell:  
 By the way, you know what the backup is for me getting my signal to the uplink point, New Jersey.
@@ -1118,7 +1115,13 @@ Well, our entire economic system is all psychology, isn't it?
 Yeah.
 
 [01:50:00] Art Bell:  
-So. Confidence game. Well, confidence game. Yeah, that we have confidence, and so that's probably why they're making the kind of announcement that they're making now. You know, they're listening to you now in New York City, intently, of course, and that's where you moved from. I take it New York City is not exactly the place you'd want to be. Maybe in the middle of Times Square, whooping it up with a group, huh? January 1st, 2000.
+So.
+
+[01:50:00] Edward Yourdon:  
+Confidence game.
+
+[01:50:01] Art Bell:  
+Well, confidence game. Yeah, that we have confidence, and so that's probably why they're making the kind of announcement that they're making now. You know, they're listening to you now in New York City, intently, of course, and that's where you moved from. I take it New York City is not exactly the place you'd want to be. Maybe in the middle of Times Square, whooping it up with a group, huh? January 1st, 2000.
 
 [01:50:28] Edward Yourdon:  
 Well, you know the biggest concern that I think we have to have here is not just New York City, but all of the cities across the northern belt of North America. So it's Boston, Chicago, Minneapolis, all the Canadian cities have the obvious dilemma that if things go wrong, it's going to be in the middle of winter. It's going to be very cold. You know, New York is a terrific city. I lived there for 30 years, and New York has managed to put up with a lot of problems, but only usually one problem at a time. You know, the subways go on strike. Well, you know, people get along, but if we have this combination of problems all occurring simultaneously in any of the big cities, well, I lived in New York in 1977 in July when the lights went out and the looting began about five minutes later.
@@ -1304,16 +1307,22 @@ Well, actually, you should be able to get on the internet. If they're a reputabl
 And or if you get a letter from them saying we have a committee working on the problem.
 
 [02:06:56] Edward Yourdon:  
-Yeah.
+Yeah. Right. Right.
 
 [02:06:57] Art Bell:  
-Right. Right. All right. First-time caller line, you're on the air with Ed Yourdon. Good morning. Hello.
+All right. First-time caller line, you're on the air with Ed Yourdon. Good morning. Hello.
 
 [02:07:03] Caller 3 (Marcia):  
 Hello.
 
 [02:07:03] Art Bell:  
-Hello, you're on the air. Hi.
+Hello, you're on the air.
+
+[02:07:04] Caller 3 (Marcia):  
+Hi.
+
+[02:07:05] Art Bell:  
+Hi.
 
 [02:07:05] Caller 3 (Marcia):  
 Hi, Ed. Hi, Art.
@@ -1349,7 +1358,10 @@ Okay, yeah, good question.
 Yeah, I mean, we keep throwing around this whole-
 
 [02:07:51] Art Bell:  
-No, there's a fine. No, you get a fine answer. Just pause for a second.
+No, there's a fine- No, you'll get a fine answer. Just pause for a second. Listen.
+
+[02:07:55] Caller 3 (Marcia):  
+Okay.
 
 [02:07:55] Edward Yourdon:  
 Sure. Well, whether it's water delivery or electricity or anything else, the thing we're concerned about, generally speaking, is that a lot of these devices and systems, manufacturing distribution systems and so on, have got these little microchips, the same kind of thing that you got in your digital watch or in your microwave oven, it's a literally a little chip, you know, the size of your thumbnail, that has computer logic to do whatever the designers wanted it to do. One of the common functions is that they keep track of how long it's been since the device was calibrated, or how long it's been since it coordinated the date and time with some other device, or when it's supposed to open a valve or close a valve, or how long it's supposed to keep the valve open.

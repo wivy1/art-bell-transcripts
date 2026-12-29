@@ -152,7 +152,13 @@ So that was my first rocket at age 12, and I started the whole thing, I guess, a
 So sort of, son, you need your own house. We can't use.
 
 [00:17:16] David Adair:  
-Well, as a matter of fact, my dad moved me out of the basement the very next day, and he we overhauled a big garage that was about 1,000 yards from the house, and he told my mother, "Well, if anything goes bad, he won't launch and blow the house up and take us with it. It'll just be a crater where the shop was. We'll just erect a stone there. A memorial there for David. Yeah, this is where David there once was.
+Well, as a matter of fact, my dad moved me out of the basement the very next day, and he we overhauled a big garage that was about 1,000 yards from the house, and he told my mother, "Well, if anything goes bad, he won't launch and blow the house up and take us with it. It'll just be a crater where the shop was. We'll just erect a stone there."
+
+[00:17:35] Art Bell:  
+A memorial there for David.
+
+[00:17:36] David Adair:  
+Yeah, this is where David Adair once was.
 
 [00:17:39] Art Bell:  
 Yeah.
@@ -656,7 +662,13 @@ I forgot to tell you. Remember, we're lightening the load, right?
 Right.
 
 [00:50:08] David Adair:  
-We took. We had three O-rings. They took out two sections of the O-rings. Right. It says triple redundant. You only have one ring now.
+We took. We had three O-rings. They took out two sections of the O-rings.
+
+[00:50:12] Art Bell:  
+Right.
+
+[00:50:12] David Adair:  
+Instead of triple redundant, you only have one ring now.
 
 [00:50:16] Art Bell:  
 Great.
@@ -767,16 +779,22 @@ Yes, sir.
 Okay, center hangar where I had my little ride, and
 
 [00:54:49] Art Bell:  
-You now wait. Let's back up here. Okay. How does anybody ever get into Area 51?
+You now wait. Let's back up here.
 
-[00:54:55] David Adair:  
-It's a long story. You got time? Well,
-
-[00:54:58] Art Bell:  
+[00:54:52] David Adair:  
 Okay.
 
-[00:55:00] David Adair:  
-Here we go. Remember, I was building all these rockets.
+[00:54:53] Art Bell:  
+How does anybody ever get into Area 51?
+
+[00:54:55] David Adair:  
+It's a long story. You got time?
+
+[00:54:58] Art Bell:  
+Well, I've... yeah.
+
+[00:54:59] David Adair:  
+Okay, here we go. You remember I was building all these rockets?
 
 [00:55:04] Art Bell:  
 Yes.
@@ -863,7 +881,25 @@ The one in the center would appear to be, and I'm only guessing, a little larger
 It is.
 
 [01:03:31] Art Bell:  
-That's the one you're referring to, right? Right. All right. All right. So anyway, we'll take it from where we were. Okay. There you are with the calculations. You're talking about this new rocket motor. Right. And how do you get from there to Area 51?
+That's the one you're referring to, right?
+
+[01:03:32] David Adair:  
+Right.
+
+[01:03:34] Art Bell:  
+All right. All right. So anyway, we'll take it from where we were.
+
+[01:03:37] David Adair:  
+Okay.
+
+[01:03:38] Art Bell:  
+There you are with the calculations. You're talking about this new rocket motor.
+
+[01:03:43] David Adair:  
+Right.
+
+[01:03:43] Art Bell:  
+And how do you get from there to Area 51?
 
 [01:03:46] David Adair:  
 Okay. Before I continue, I was going to say you just said something about losing weight. I don't know if you really want to do that, Art, because see, mass floats better in water. With 300% increase in rain coming your way, you might want to consider that.
@@ -1529,7 +1565,13 @@ Yeah, indicted indeed. Has anybody now? Now that you're public, since you went i
 Not a single threat. Nothing. I haven't had one threat. I'm not being observed. Not being tracked. I never bought into paranoia crap. Anyhow, and gloom and doom and all this despair and conspiracy and stuff. I don't think it's happening.
 
 [01:56:45] Art Bell:  
-What do you mean you don't buy into it? You walked into one of the biggest ones. Okay. You might as well be Mel Gibson.
+What do you mean you don't buy into it? You walked into one of the biggest ones.
+
+[01:56:49] David Adair:  
+Okay.
+
+[01:56:50] Art Bell:  
+You might as well be Mel Gibson.
 
 [01:56:52] David Adair:  
 I know. I don't think no. I was born in West Virginia. I'm a hillbilly, for God's sake. But no, no no hero anything here. It's just common human nature. We always are so quick to assume that it's just evil and they plot and they conspire. You know, they're human beings. They make mistakes, and they're trying to deal with a very difficult problem and a PR nightmare, and they're trying to figure a way to get out of this thing. And the walls are still closing in. And it's like I asked one congressman to, you know, I've never seen Congress and the senators so anxious about this. You're squirming like worms out there. When I'm telling you this story, I got a feeling somebody's coming to dinner. It's not Sidney Poitier, right? I said, are you guys looking for a welcome wagon hostess? You know, I think there's something happening. They're being pressed by something, and they've got bigger fish to fry than me.
@@ -1607,7 +1649,7 @@ All right, David. We're at the top of the hour. When we come back, I would love 
 Ah well, I've lived it, so it doesn't seem that big a deal to me.
 
 [02:00:59] Art Bell:  
-Well, it does to me. Hold on, and we'll let the audience ask questions. Holy macker! Independence Day times, dude. We'll be right back.
+Well, it does to me. Hold on, and we'll let the audience ask questions. Holy macker! Independence Day times two. We'll be right back.
 
 [02:01:49] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1721,7 +1763,13 @@ No, I don't know of any AIs that exist right now.
 Well, I think maybe Visa uses it to make credit applications. But go ahead.
 
 [02:10:19] David Adair:  
-The closest thing I know of is Georgia Tech doing the Star Wars defense mechanisms in their computer acquisition. They're pushing harder than anybody I've ever seen. They've got to have it, or their system's not going to work. Yeah. And they told me it's a pencil problem at this point. It's not a hardware problem.
+The closest thing I know of is Georgia Tech doing the Star Wars defense mechanisms in their computer acquisition. They're pushing harder than anybody I've ever seen. They've got to have it, or their system's not going to work.
+
+[02:10:32] Caller 2 (Jim):  
+Yeah.
+
+[02:10:32] David Adair:  
+And they told me it's a pencil problem at this point. It's not a hardware problem.
 
 [02:10:37] Caller 2 (Jim):  
 Are you familiar with Turing? The Turing question?
@@ -2798,7 +2846,7 @@ Wish I could see one.
 I've seen a couple of craft, David. I've seen two, and you know, I don't. I couldn't sit here and tell you exactly what I saw, other than it was technology that either was a generations and generations beyond what we have announced we have, or it was from somewhere else. I don't know. You know, they didn't drag anything along with them that explained all that to me. I just saw it.
 
 [03:14:06] David Adair:  
-The owner's manual didn't drop out on.
+The owner's manual didn't drop out on you.
 
 [03:14:09] Art Bell:  
 Yeah, there you go. And I take it on that big engine, it didn't either.

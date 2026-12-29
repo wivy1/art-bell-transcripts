@@ -595,7 +595,13 @@ And they always protect. They always guard. They guard places where supernatural
 Obviously.
 
 [01:00:46] Robert Ghost Wolf:  
-So, we're crawling through the rocks, having fun, slipping and sliding, bringing a camera crew with us. At one point, we realized it was ridiculous to bring all the equipment up because there was no way we could carry it. We brought video cams and everything, but you couldn't get up there with them. Huh? So, next time we'll have to bring people to carry them, I guess. As we move down, this is where I found what I felt. If I had only come to find this, it would have been worth the whole trip. And what I'm looking at as I'm getting in front of the Griffin and climbing up the hill, and right before me is a Sphinx.
+So, we're crawling through the rocks, having fun, slipping and sliding, bringing a camera crew with us. At one point, we realized it was ridiculous to bring all the equipment up because there was no way we could carry it. We brought video cams and everything, but you couldn't get up there with them.
+
+[01:01:02] Art Bell:  
+Huh.
+
+[01:01:03] Robert Ghost Wolf:  
+So, next time we'll have to bring people to carry them, I guess. As we move down, this is where I found what I felt. If I had only come to find this, it would have been worth the whole trip. And what I'm looking at as I'm getting in front of the Griffin and climbing up the hill, and right before me is a Sphinx.
 
 [01:01:31] Art Bell:  
 Yeah, folks, there's no question about it. In fact, here's a fax just in. I asked people to do this on purpose to go up there and look before we told them what it was. Art, wow! We see the sphinx. This is incredible. This is a 13-year-old from Vancouver, B.C.
@@ -1474,7 +1480,19 @@ Yes.
 And I'm just amazed. And I was wondering if, like, well, I know you talked about how big they were, but compared to the other pictures, the archangel Gabriel looks to me like it's a lot bigger than the rest of them. I was wondering if that was kind of true or not.
 
 [02:14:47] Robert Ghost Wolf:  
-It's pretty big, but it's pretty high up, and I couldn't get to it. Okay. So I can only do a guesstimation, and I could be off by 15 feet, 20 feet, a guesstimation. Looking at it from the angle that we looked at it, the interesting thing to me about the archangel is, if we look really at the face of it, at the face of it, it's like almost identical to the face on Mars. It is. It's very definite too. I mean, it's not an accident.
+It's pretty big, but it's pretty high up, and I couldn't get to it.
+
+[02:14:50] Caller 9 (Dan):  
+Okay.
+
+[02:14:51] Robert Ghost Wolf:  
+So I can only do a guesstimation, and I could be off by 15 feet, 20 feet, a guesstimation. Looking at it from the angle that we looked at it, the interesting thing to me about the archangel is, if we look really at the face of it, at the face of it, it's like almost identical to the face on Mars.
+
+[02:15:09] Caller 9 (Dan):  
+It is. It's very definite too. I mean-
+
+[02:15:14] Robert Ghost Wolf:  
+It's not an accident.
 
 [02:15:16] Art Bell:  
 And our caller, the Sphinx, is there any question about that?
@@ -2248,7 +2266,13 @@ I'm in Sacramento.
 And have you seen these photographs?
 
 [03:01:58] Caller 23:  
-Absolutely. And they're incredible. They're apt. I mean, I think people are getting hung up on the terms that Robert gave them because he just anointed them with terms that he was compelled with, and so people are going there and they're looking for a sphinx. And in regard to the people that couldn't make it out or said they couldn't see it, you might want to, or let's advise them to look to the side of the rock where the face is on the side and not directly straight on. Look, trying to make something out of the shadows directly straight on. Right. If you look to the side of the rock, it's absolutely perfectly crystal clear. And the other thing that I really quick wanted to say was earlier. Art, you had said `wolflodge.com`, and it's `wolflodge.org`.
+Absolutely. And they're incredible. They're apt. I mean, I think people are getting hung up on the terms that Robert gave them because he just anointed them with terms that he was compelled with, and so people are going there and they're looking for a sphinx. And in regard to the people that couldn't make it out or said they couldn't see it, you might want to, or let's advise them to look to the side of the rock where the face is on the side and not directly straight on. Look, trying to make something out of the shadows directly straight on.
+
+[03:02:32] Art Bell:  
+Right.
+
+[03:02:32] Caller 23:  
+If you look to the side of the rock, it's absolutely perfectly crystal clear. And the other thing that I really quick wanted to say was earlier. Art, you had said `wolflodge.com`, and it's `wolflodge.org`.
 
 [03:02:45] Art Bell:  
 Thank you.

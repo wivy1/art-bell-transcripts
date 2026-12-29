@@ -1223,19 +1223,19 @@ Yes, I was wondering if you two guys had interviewed the man from Arizona, part 
 You mean Travis?
 
 [02:46:45] Caller 5 (Lance):  
-Ever spoken?
+If y'all had ever spoken?
 
 [02:46:46] James Fox:  
 Sure.
 
 [02:46:47] Caller 5 (Lance):  
-Yes.
+Yes. Yes.
 
 [02:46:49] Art Bell:  
-Yes. I interviewed Travis. I had an extensive interview with Travis. If that's what you are talking about.
+I interviewed Travis. I had an extensive interview with Travis. If that's what you are talking about.
 
 [02:46:55] Caller 5 (Lance):  
-Yeah, I'll just you know, if y'all had interviewed him, what y'all thought about that, and any information that y'all my story might have to tell or from that.
+Yeah, I'll just you know, if y'all had interviewed him, what y'all thought about that, and any information that y'all might- story you might have to tell or from that interview.
 
 [02:47:03] Art Bell:  
 Okay. All right. All right. Well, I had, as I mentioned, a very extensive, long interview with Travis Walton. His story is compelling. His story, I believe, is real. I don't know what else to say about it. You know, there were a number of people given lie detector tests. Gentlemen, do you have any comment on the Travis Walton story?

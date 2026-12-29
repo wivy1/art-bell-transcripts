@@ -1586,13 +1586,25 @@ See, I could play part of a telephone dialogue between myself and Konstantin Rau
 Okay.
 
 [02:04:36] Mark Macy:  
-It'll take a while to cue that up. Okay. Yeah, just a second.
+It'll take a while to cue that up.
+
+[02:04:38] Art Bell:  
+Okay.
+
+[02:04:39] Mark Macy:  
+Yeah, just a second.
 
 [02:04:39] Art Bell:  
 No problem.
 
 [02:04:40] Mark Macy:  
-Okay. No problem. In the meantime, I should point out I was going to mention that the technical development for this the for this project, the actual ITC expertise, I guess, technical expertise is about 100% on the spirit side right now. We don't really have the technology on Earth to make this happen without the help of very advanced beings who have a lot of knowledge on this subject. So for that reason, I think it's the unfoldment of ITC on Earth is a pretty safe bet right now. It's in the hands of beings who really want it to unfold on Earth for the good of humanity. In other words,
+Okay.
+
+[02:04:40] Art Bell:  
+No problem.
+
+[02:04:41] Mark Macy:  
+In the meantime, I should point out I was going to mention that the technical development for this the for this project, the actual ITC expertise, I guess, technical expertise is about 100% on the spirit side right now. We don't really have the technology on Earth to make this happen without the help of very advanced beings who have a lot of knowledge on this subject. So for that reason, I think it's the unfoldment of ITC on Earth is a pretty safe bet right now. It's in the hands of beings who really want it to unfold on Earth for the good of humanity. In other words,
 
 [02:05:24] Art Bell:  
 So that we might know there is something else, so that we might change the way we live our lives. They want this veil to drop.
@@ -2201,10 +2213,16 @@ Hello, Brian.
 Yeah, my question for Mark is, well, it's not very basic. Me being a practicing shaman, I was wanting to ask something about the individuality I was talking about earlier. Now, individuality to humans is very evident. Our ties to everything in the world and in the universe is not very evident in our physical bodies. You're right. Do you think that when you talk to somebody that's closer to the God force or whatever, do you think that they're picking up since they're more evident of the ties that maybe they've not lost their individuality, but they're processing all this new information that is like categorized into a file in their mind or whatever from the collective consciousness, that kind of thing. Well, yeah. Well, it may not be so evident since they've got all these extra things that they're processing. You know that it may be harder to find their individuality. They may still exist, you know, because it's very important to be individual. It is for us here. Yeah, and I believe it is on the other side too. You know what people call it?
 
 [03:05:26] Art Bell:  
-Maybe to achieve this kind of communication, one has to actually work at being individual as hard as one has to work at being involved in the collective on this side.
+Maybe to achieve this kind of communication, one has to actually work at being individual as hard as one has to work at being involved in the collective on this side. How about that?
 
 [03:05:38] Caller 14 (Brian):  
-How about that? It makes sense. Well, you know, we have ties to the collective over here, and I'm sure they're individual over there. But they're not easy. Well, yeah, true. You know, I was just wanting to see if you could expound on that for me.
+It makes sense. Well, you know, we have ties to the collective over here, and I'm sure they're individual over there.
+
+[03:05:44] Art Bell:  
+But they're not easy.
+
+[03:05:45] Caller 14 (Brian):  
+Well, yeah, true. You know, I was just wanting to see if you could expound on that for me.
 
 [03:05:50] Art Bell:  
 All right, Mark.
@@ -3347,10 +3365,16 @@ Thank you very much. Good night to you.
 Oh, good night.
 
 [04:21:43] Art Bell:  
-Take care. East of the Rockies, you're on here.
+Take care. East of the Rockies, you're on the air. Hi.
 
-[04:21:45] Caller 29 (Scott):  
-Hi, I heard. Hello, yes. Well, I'd like to say that I love your program.
+[04:21:47] Caller 29 (Scott):  
+Hi, Art.
+
+[04:21:48] Art Bell:  
+Hello, yes.
+
+[04:21:49] Caller 29 (Scott):  
+Well, I'd like to say that I love your program.
 
 [04:21:51] Art Bell:  
 Thank you.
@@ -3596,9 +3620,21 @@ Oh well, yeah, well, except for Challenger, yeah.
 Well, of course, yes.
 
 [04:33:01] Caller 34 (Rob):  
-Art, you know, I think that black helicopter. Yes, that was the black ops guys wishing you a happy birthday.
+Art, you know, I think that black helicopter-
+
+[04:33:03] Art Bell:  
+Yes.
+
+[04:33:04] Caller 34 (Rob):  
+That was the black ops guys wishing you a happy birthday.
 
 [04:33:06] Art Bell:  
+You think so?
+
+[04:33:06] Caller 34 (Rob):  
+Probably.
+
+[04:33:07] Art Bell:  
 You think so?
 
 [04:33:08] Caller 34 (Rob):  

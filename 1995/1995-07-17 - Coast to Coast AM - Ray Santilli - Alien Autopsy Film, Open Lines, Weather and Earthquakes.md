@@ -316,10 +316,10 @@ Got a couple calls from my friends over the weekend wondering why I was bleeped 
 Oh yes.
 
 [00:38:35] Caller 5 (Jerry):  
-And I apologize if. Well,
+And I apologize if-
 
-[00:38:37] Art Bell:  
-the reason is because that constitutes, Jerry, a personal attack.
+[00:38:36] Art Bell:  
+Well, the reason is because that constitutes, Jerry, a personal attack.
 
 [00:38:40] Caller 5 (Jerry):  
 That's what I wanted to clarify. Where does libel start and truth begin? And
@@ -343,7 +343,7 @@ That's cool too. There's a but there's it would take too long to explain, Jerry.
 Well, I apologize, but I stand by my statement. Friday,
 
 [00:39:25] Art Bell:  
-that's not.
+That's fine.
 
 [00:39:25] Caller 5 (Jerry):  
 I called about what's happening on the 50th anniversary recognitions of what happened in Japan.
@@ -1166,13 +1166,7 @@ I work at night. I listen to it at work, and then I go home and go to bed.
 Yes.
 
 [01:13:57] Caller 16 (Kevin):  
-That I've had nightmares about UFOs.
-
-[01:14:01] Art Bell:  
-Oh
-
-[01:14:02] Caller 16 (Kevin):  
-God.
+That I've had nightmares about UFOs. Oh God.
 
 [01:14:03] Art Bell:  
 That's because we have an agenda.
@@ -1726,7 +1720,7 @@ Yeah. Here, I'll just turn my radio down.
 Thank you.
 
 [01:43:29] Caller 23 (Christopher):  
-Just with that.
+Just a sec.
 
 [01:43:32] Art Bell:  
 Boy, we come in very well in Dawson Creek.
@@ -2361,10 +2355,10 @@ A couple of things. First of all, I watch Meet the Press on Sunday, and as I was
 Yes, but yeah, you're absolutely right. I mean, you heard me with an earlier caller, I'm sure, say that actually I found myself in agreement with Mr. Specter, Senator Specter, save his views on his pro-abortion views, save that. But there's something about Arlen Specter that I don't particularly like. I don't know what it is.
 
 [02:05:18] Caller 30:  
-Well, that's vague. I mean, it is vague. No,
+Well, that's vague. I mean-
 
-[02:05:20] Art Bell:  
-You're right.
+[02:05:19] Art Bell:  
+It is vague. No, you're right.
 
 [02:05:21] Caller 30:  
 Can't be the way he looks. That would be absurd, you know. It has to be, you know. I hope you can pinpoint that. I know it's not the way he looks because that doesn't sound like something you would take into consideration.
@@ -3617,7 +3611,7 @@ Well, look, in many ways, yes, I agree with that.
 And I also don't want to interrupt myself.
 
 [03:15:00] Art Bell:  
-Well, all right,
+Well, all right. Thank you.
 
 [03:15:00] Caller 46:  
 But I'm saying, you know, I remember what you said also the other day about them being hardworking people, and that's one thing I always talk about. You know, that that is well, that sir, because
@@ -3653,7 +3647,7 @@ Yeah, where are you calling from, sir?
 From Orting, Washington. This is Dave.
 
 [03:16:45] Art Bell:  
-Hi, Dave.
+All right. Hi, Dave.
 
 [03:16:45] Caller 47 (Dave):  
 How are you doing today?

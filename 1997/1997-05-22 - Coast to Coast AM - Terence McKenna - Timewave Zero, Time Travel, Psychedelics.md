@@ -928,7 +928,13 @@ Well, it's interesting. I would have thought, as you suggested, that everybody d
 So then, are we to presume that those who do not dream have not sufficiently evolved?
 
 [01:38:58] Terence McKenna:  
-Well, I wouldn't put it that way. Too cruel, huh? You know, everybody has different genetic strengths and differences. Maybe they've got a hell of a backswing. I don't know.
+Well, I wouldn't put it that way. I'd just say-
+
+[01:39:00] Art Bell:  
+Too cruel, huh?
+
+[01:39:02] Terence McKenna:  
+You know, everybody has different genetic strengths and differences. Maybe they've got a hell of a backswing. I don't know.
 
 [01:39:09] Art Bell:  
 Or to be fair, perhaps we could suggest they are the ones who have evolved past the need for it. I want to be kind to them, Terence.
@@ -1081,10 +1087,16 @@ Hi, Art.
 Hi. Where are you?
 
 [01:50:44] Caller 5:  
-I actually am also from San Francisco. Okay. So it seems to be San Francisco night for the last few callers. Well,
+I actually am also from San Francisco.
 
-[01:50:50] Art Bell:  
-I'm not surprised.
+[01:50:46] Art Bell:  
+Okay.
+
+[01:50:47] Caller 5:  
+So it seems to be San Francisco night for the last few callers.
+
+[01:50:49] Art Bell:  
+Well, I'm not surprised.
 
 [01:50:51] Terence McKenna:  
 Nor am I.
@@ -1432,7 +1444,19 @@ Hi. This is Dan from Northern California.
 Hi, Dan.
 
 [02:16:57] Caller 11 (Dan):  
-Hi. Quick question, Terence. Yeah. In your book, Food of the Gods, talked about early protohominids encountering, you know, psychotropic plants. I guess psilocybin.
+Hi. Quick question, Terence.
+
+[02:16:59] Terence McKenna:  
+Yeah.
+
+[02:16:59] Caller 11 (Dan):  
+In your book, Food of the Gods,
+
+[02:17:02] Terence McKenna:  
+Uh-huh.
+
+[02:17:02] Caller 11 (Dan):  
+talked about early protohominids encountering, you know, psychotropic plants. I guess psilocybin.
 
 [02:17:09] Terence McKenna:  
 Right.
@@ -1486,7 +1510,13 @@ All right, it does indeed, and people should understand that with the volume you
 Well, I'm worried they may toss you after this one. But if you're there, I'll be here.
 
 [02:20:53] Art Bell:  
-All right, Terence. Done. Okay. Thank you, my friend.
+All right, Terence. Done.
+
+[02:20:54] Terence McKenna:  
+Okay.
+
+[02:20:55] Art Bell:  
+Thank you, my friend.
 
 [02:20:56] Terence McKenna:  
 Bye bye.
@@ -1558,7 +1588,13 @@ That is not to condone it.
 Yeah. Okay. I just want to say that the his idea and also the remote viewers' idea of this thing about this new age coming in 2012 or whatever it's bunk. Do you? I just think it's bunk.
 
 [02:26:51] Art Bell:  
-Really? And the only time we'll tell. If somebody came on and said that a very religious person were to come on, and to say the Lord is going to return in 2012, would you be calling and saying what bunk?
+Really?
+
+[02:26:52] Caller 13 (Don):  
+And only time will tell.
+
+[02:26:52] Art Bell:  
+If somebody came on and said that a very religious person were to come on, and to say the Lord is going to return in 2012, would you be calling and saying what bunk?
 
 [02:27:07] Caller 13 (Don):  
 Yes, I would, because no man knows a day and hour.
@@ -1716,8 +1752,8 @@ You. How come you always say that?
 [02:32:22] Art Bell:  
 I don't know.
 
-[02:32:24] Caller 16 (Ten):  
-Just.
+[02:32:23] Caller 16 (Ten):  
+Just, just-
 
 [02:32:24] Art Bell:  
 I guess it's a- it's like a knee-jerk reaction.

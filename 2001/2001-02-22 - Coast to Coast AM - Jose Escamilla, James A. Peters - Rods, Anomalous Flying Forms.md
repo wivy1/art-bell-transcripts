@@ -500,7 +500,13 @@ You could say that it's an inner knowing, and I've had experience working with t
 Okay. Well, you could say that.
 
 [00:37:08] Caller 3:  
-Yeah. But this is my reality.
+Yeah.
+
+[00:37:09] Art Bell:  
+But-
+
+[00:37:09] Caller 3:  
+This is my reality.
 
 [00:37:10] Art Bell:  
 All right. Well, and I honor your reality. What am I going to say? I don't know what the rods are. I can't go out on that kind of limb. I don't know that they're spiritual. I don't know that they're healing things. I don't know that they're some sort of. They're not some sort of other-dimensional insect. They're not a terrestrial insect. There's proof of that up there. See, that's another thing about rods. He's got a lot of people say, "Okay, fine. It was an insect. Your camera operating at the speed and aperture setting, and so on and so on. It was an insect." Well, they've got proof up there that it's not an insect. They show an insect, and then a rod, and then an insect, and a bird, and then a rod. In moving video, go take a look for yourself. I'm telling you, this is very, very convincing stuff. On the international line, you're on the air. Hello.

@@ -835,10 +835,7 @@ I wouldn't go back.
 Well, I must say, I am with you, and I would have been the person first saying, "We're out of here."
 
 [01:00:54] Caller 12:  
-Yeah.
-
-[01:00:55] Caller 12:  
-Well, it happened for like two weeks before any of us ever mentioned it to each other. We'd all been having like little episodes separately, and then me- my mother and I were sitting there one night, and I said, "What's going on?" And this cabinet door was opening and closing in the kitchen.
+Yeah. Well, it happened for like two weeks before any of us ever mentioned it to each other. We'd all been having like little episodes separately, and then me- my mother and I were sitting there one night, and I said, "What's going on?" And this cabinet door was opening and closing in the kitchen.
 
 [01:01:08] Art Bell:  
 Oh boy!
@@ -1546,6 +1543,9 @@ Well, tell it, and we'll let you know.
 [01:42:11] Caller 21 (Mick):  
 In the summer of '77, I woke up about 2:30 in the morning because my girlfriend was out of bed. So I walked into the living room to find out what was wrong, and she was sitting on the couch, naked, with her knees pulled up under her chin and her eyes about the size of saucers, and looking at me like I'd grown three or four extra heads.
 
+[01:42:30] Art Bell:  
+Mm.
+
 [01:42:31] Caller 21 (Mick):  
 So I said, you know, "What's wrong? What's going on?" She says, "Don't do that to me." Well, it took a little while, but she finally told me that what had happened was she heard me talking, and she thought it was in my sleep. She rolled over towards me and she said, "You're as stiff as this coffee table and as cold as an ice box." I said, "What do you mean?" She says, "I don't know." I said, "I got up and took a look, and you're laying there in bed, stiff. Your mouth's a little bit open, but your lips aren't moving, and you're carrying on a conversation with a little boy and a woman, and I can hear them talking back to you, and you're talking to a third person, another woman, but I can't hear her."
 
@@ -1638,6 +1638,9 @@ Yes, sir.
 
 [01:51:50] Caller 23 (Farrell):  
 When I was probably 15, this about your ghost story things, obviously. My parents built a brand-new, brand-new house in southeast Missouri, a town called Dexter, and it was a completely brand-new house, landscaping from the top to bottom. And after the house was built, we proceeded to do the landscaping, and as we were digging in the backyard for rose gardens and flower gardens and things of that nature, we kept digging up all these horseshoes and all these bits of pieces of machinery. My father asked some people in town, you know, exactly if they knew what the history of the area that we lived in was, and we discovered that the home site that our house was built upon was previously an old farmhouse, circa 1890, 1900, something in that effect.
+
+[01:52:44] Art Bell:  
+Mm-hmm.
 
 [01:52:45] Caller 23 (Farrell):  
 So one day we were back there helping my father dig some rose gardens, and I unearthed a piece of a- it actually was the handle of what appeared to be a teacup, and I didn't think much of it, so I threw it over to the side and I kept digging, and I kept digging up all these different pieces. So eventually, I discovered that I had a multitude of these pieces, so I put them all together and washed them off, and I virtually had an entire teacup, and I washed them off, glued them together, and it was a very fine piece of porcelain china, had a nice floral pattern, etc. So I took it in the house. I thought, well, this is kind of neat, you know, as kind of an artifact or- so to speak.
@@ -2013,6 +2016,9 @@ Hi, Bill.
 
 [02:14:59] Caller 29 (Bill):  
 Hi. I've heard a lot of really crazy, fantastic tales tonight, but mine's kind of pretty much down-to-earth. Thing that maybe a first timer might understand. When I lived in Lawrence, Kansas, I lived in a house that was said to have been haunted, and my roommate told me about, you know, kind of strange poltergeist-type episodes and things.
+
+[02:15:18] Art Bell:  
+Mm-hmm.
 
 [02:15:18] Caller 29 (Bill):  
 And one night I was sitting in this large room with a bunch of friends of mine, and my- one of my friends, my roommate, had been without studying, and I thought he came home, and I saw him walk past the door, and I was going to, like, play a trick on him, you know, kind of pat him on the back or jump on him or something.
@@ -2862,10 +2868,10 @@ Well, okay. Well, I took the picture of him down there, and he was waving, and I
 Well, these scouts went in there, and we left. Okay. Well, the next day, and Jim never really got- He was rather angry with me for the whole thing, and the next day, Mom came out, and I was out raking the leaves, and she says, “What happened yesterday?”
 
 [03:01:06] Art Bell:  
-And-
+Mm-hmm.
 
 [03:01:07] Caller 42:  
-I said, “Well, what do you mean?” She goes, “Well, because Jim just- we we heard a report on the radio about a woman that was killed, and he, well, there's a woman that was killed, and she was taken out, and apparently she was left in the in- in this cave,” and I just went dead inside, and I asked him about it later, and he said, “Well, it’s no- nothing. Forget about it.” Well, I asked Mom about it later. I said, “What? What? What did you hear on the radio?”
+And I said, “Well, what do you mean?” She goes, “Well, because Jim just- we we heard a report on the radio about a woman that was killed, and he, well, there's a woman that was killed, and she was taken out, and apparently she was left in the in- in this cave,” and I just went dead inside, and I asked him about it later, and he said, “Well, it’s no- nothing. Forget about it.” Well, I asked Mom about it later. I said, “What? What? What did you hear on the radio?”
 
 [03:01:39] Art Bell:  
 Okay, we've got to rush to a conclusion.
@@ -3007,13 +3013,13 @@ Hi, Art, this is Kirk in Medford, Oregon.
 Hello, Kirk. What's- what do you have for us?
 
 [03:12:05] Caller 46 (Kirk):  
-Well, I've had some strange things happen to me in mid-'50s. We lived in a house in California on Garden Grove Avenue,
+Well, I've had some strange things happen to me in mid-'50s. We lived in a house in California on Garden Grove Avenue.
 
-[03:12:17] Caller 46 (Kirk):  
-And-
+[03:12:17] Art Bell:  
+Mm-hmm.
 
 [03:12:18] Caller 46 (Kirk):  
-I was a kid of maybe about 10, 11, and I had had trouble like going in the bedroom. It seems that things happened, and I was uncomfortable, and I, you know, I just was afraid to go in this bedroom we had in this house. I didn't like it.
+And I was a kid of maybe about 10, 11, and I had had trouble like going in the bedroom. It seems that things happened, and I was uncomfortable, and I, you know, I just was afraid to go in this bedroom we had in this house. I didn't like it.
 
 And one night, one night, my grandparents came over. They- we had dinner and such. And just as they were leaving, I just happened to walk by my bedroom. I was getting ready to go to bed, and I saw a curtain move. And just out of the corner of my eye, you know, and I had a bad feeling. And I looked over, and I could hardly believe my eyes. And I didn't want to go. I didn't want to go in the bedroom, but it turned out was time to go to bed, so we did. And when I went in there, no sooner had I been on the bed for more than two or three minutes, it seemed unreasonably dark, and I started to panic. And I noticed my window being open, a slight breeze coming in, and it was unreasonably cold. And with no warning, this unusual, ghost-like being floated through the window, and I got the impression that it was female. I don't know why. It had white hair that almost looked like straw, and I tried so hard to scream. And an odd sensation. I know I was awake. I wasn't dreaming because, you know, I was aware of-
 

@@ -521,7 +521,13 @@ Well, you have free will, but God has His own plan.
 So you think God then tugs on strings, and we are like but marionettes dancing.
 
 [00:30:54] Caller 7:  
-No, but he also whether or not you have faith is up to you.
+No.
+
+[00:30:54] Art Bell:  
+But he also-
+
+[00:30:55] Caller 7:  
+And whether or not you have faith is up to you.
 
 [00:30:57] Art Bell:  
 Oh, you're certainly right about that. Thank you. I choose, I think, not to believe that, and in other words, that we are virtually marionettes dancing at the end of God's string, and He's smiling as He pulls the various cords, and that free will is just an illusion. I think there really is free will, and that allows for these horrid, inexplicable, otherwise things to happen. And if you assume the other that it's God's will, that everything that happens is God's will, then you're going to have a hard time explaining to yourself why he's doing some of the things he's doing. Much easier to believe that it's us. West of the Rockies, you're on the air.

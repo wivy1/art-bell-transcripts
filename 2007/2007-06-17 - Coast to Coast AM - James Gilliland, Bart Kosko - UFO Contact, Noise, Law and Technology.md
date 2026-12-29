@@ -134,10 +134,10 @@ Well, I don't know. I have an understanding of how it works. It taps into zero p
 So do they frequently go back home? In other words, do they traverse the space between here and the Pleiadian system back and forth, or
 
 [00:15:29] James Gilliland:  
-Yeah,
+Yes.
 
 [00:15:29] Art Bell:  
-Are yes,
+Are- yes?
 
 [00:15:30] James Gilliland:  
 Yes, and they can do it in a moment. They can jump. You know, they don't really fly necessarily. We have a lot of footage of them here appearing, and a jet will vector in on them and come zinging right in on them, and all of a sudden they just disappear, and the jet goes by, and they reappear right and fly up at the tailpipe. You know, so
@@ -842,11 +842,15 @@ Right.
 They come in the absolute cutting edge and kind of beyond the cutting edge of biotech. You know, as the last 10 or so years, you can now get patents on software, strange new business methods. The latest thing, for example, if you're a lawyer and you get the American Bar Association's journal, the big story. And one of the big stories in there is the fact that part of your legal practice can be patented now.
 
 [01:28:12] Art Bell:  
-Oh. How could that be?
+Huh.
 
-[01:28:14] Bart Kosko:  
+[01:28:12] Bart Kosko:  
+And so how can that be?
+
+[01:28:14] Art Bell:  
 Yeah.
 
+[01:28:14] Bart Kosko:  
 But you can do it in terms of how you fund. Somebody got a patent on how you fund a certain type of tax shelter involving trusts. It's for rich people, and if you funded that tax shelter with certain types of stock options, well, you know, somebody you have to pretty much get a license. And there's something like 50 or so pending patents have actually been issued on that, and 100 or so, nearly 100 pending, to deal with all that. The backlog is huge. It has only increased. There was an effort to speed up patents that might be involved in the war on terrorism, but I don't think it's going very far. It's understaffed. It's underpaid. You know, it is a government bureaucracy. I mean, they mean well. I do think they have a lot of talented people. And when the patents come in, they do assign it to different groups. And you know, in other words, goes to the biotech group or goes to the medical group or the chemistry group. A lot of that overlaps.
 
 [01:29:01] Art Bell:  
@@ -1048,10 +1052,16 @@ You could run all those underground computers at Fort Meade at the National Secu
 Right, right. I guess that's great for the military, but I mean, for the people listening right now, what kind of products can they expect that will change their lives?
 
 [01:45:15] Bart Kosko:  
-In the case of nanotech, I think ultimately we have devices that would enable you to build things, or at least to compute things. But to build things, out of them, the classic sci-fi example is you take a bunch of dirt, throw it into the nano machine, heat it up with some energy, give it instructions, and like Aristotle, who said you can combine a blueprint with cement and get a building, out pops a hamburger. I mean, that kind of thing. I mean, that's a bit off, and there's all kind of problems overcome in the atoms, but the first order, we can strengthen materials so that you don't have to worry about a side impact collision in a car, for example.
+In the case of nanotech, I think ultimately we have devices that would enable you to build things, or at least to compute things. But to build things out of matter. The classic sci-fi example is you take a bunch of dirt, throw it into the nano machine, heat it up with some energy, give it instructions, and like Aristotle, who said you can combine a blueprint with cement and get a building, out pops a hamburger. I mean, that kind of thing. I mean, that's a bit off, and there's all kind of problems overcome in the atoms, but the first order, we can strengthen materials so that you don't have to worry about a side impact collision in a car, for example.
 
 [01:45:51] Art Bell:  
-Well, wait, come back to the hamburger. Yeah, I like burgers. What, what would, how would that work? I mean, remember Star Trek with the replicator?
+Well, wait, come back to the hamburger.
+
+[01:45:53] Bart Kosko:  
+Yep.
+
+[01:45:53] Art Bell:  
+I like burgers. What, what would, how would that work? I mean, remember Star Trek with the replicator?
 
 [01:46:03] Bart Kosko:  
 Yes.
@@ -1177,7 +1187,7 @@ Since you're involved in science and the law, and we're coming up to a break her
 That's a great point. It goes to the question of intent. So much the law turns on your brain state. For example, if you punch someone, that's a battery, but you have to show that harmful or offensive touching was intentional-that you either desired that outcome or knew to what the law calls a substantial certainty that it will occur. Now, let's suppose you do the same fist, you hit the person, cause the same damage, break the same nose, but you didn't intend to. You were just being careless. Well, then we either have regular negligence or we have a slightly higher level of gross negligence, be recklessness, and it's important because if it's regular negligence, you have to show damages. Where you go to get those? If it's gross negligence, you can get punitive damages, and it may be even beyond that. It may have been an involuntary. You may have had epilepsy, so there'd be no criminal culpability. There may still be some civil culpability. So if you could get insight into that, what someone really thought, man, it would just be great for contract law. It would also help a lot, I think, on issues of criminal law. And it's not hard to envision a society where we trust the government with the inevitable implants or backups that we have, or maybe not this society, but in others. And when there's an accident, when there's a dispute, let's go to the video, so to speak.
 
 [02:01:28] Art Bell:  
-Bart, Bart, what?
+Mm. Bart, Bart, what- what is it?
 
 [02:01:30] Bart Kosko:  
 I mean, here's another example. It would add all too much force to the notion of a hate crime.
