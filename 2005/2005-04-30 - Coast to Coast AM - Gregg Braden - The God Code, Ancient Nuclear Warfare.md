@@ -998,7 +998,7 @@ But I guess I was saying, if it was Joshua, then it really couldn't be Buddha, c
 Well, it could. From this perspective, it couldn't. And -
 
 [01:24:24] Art Bell:  
-There you are. It couldn't. Thank you.
+Well, there you are. It couldn't. Thank you. So -
 
 [01:24:25] Gregg Braden:  
 In the translations, I want to be very clear about this. When we're translating into the alphabets, the alphabets precede the tradition. So the alphabet, the Hebrew language, for example, the ancient Hebrew letters precedes the tradition. If we're going in those of our listeners who are familiar with the text of the Kabbalah, there are three key books that make up what we call the Kabbalah today. Two of them are very common; have been translated into English frequently. The Midrash and the Zohar. The third book is so mystical, many scholars say don't even bother with it. It's too mystical to even make sense.
@@ -1142,7 +1142,25 @@ Well, I'm perfectly willing then to believe that this message translates to some
 Well, I believe it does. If we already believe there's something out there, and this is, I've had the opportunity, Art, in the last couple of years, I've been on every continent of the earth, with the exception of Antarctica, and we haven't done any book tours in Antarctica. And what people have said to me, either directly or through the translators, they're not surprised by this message. There's always been a sense that something like this exists. What is exciting to them is that once we see the methodology, we can't argue that it's there. We don't know why it's there or how it got there.
 
 [01:38:32] Art Bell:  
-Well, it's there. What you mean, we Tonto? Now that's going to be a very important point. You have found this. How much collaboration has there been from peers? You know, peer review. I mean, how much? How many other people have looked at this?
+Well -
+
+[01:38:33] Gregg Braden:  
+It's there.
+
+[01:38:34] Art Bell:  
+What you mean, "we," Tonto? Now that's going to be a very important point. You have found this.
+
+[01:38:39] Gregg Braden:  
+Mm-hmm.
+
+[01:38:40] Art Bell:  
+How much collaboration has there been from peers? You know, peer review.
+
+[01:38:47] Gregg Braden:  
+Sure.
+
+[01:38:47] Art Bell:  
+I mean, how much? How many other people have looked at this?
 
 [01:38:50] Gregg Braden:  
 Okay, I am no, and I'll be the first to say this right off. I said earlier in the program, I'm no expert in genetics, microbiology, or linguistics. I've worked in those fields enough to know how they interact and to be able to do what I've done. Once I had begun the work with this message, I had to seek out experts in the field to either validate or shoot the holes in the places where I was wrong.
@@ -2018,13 +2036,7 @@ I've got one question that probably won't be too popular with a bulk of the list
 Okay. Well, I think he admitted that could be so in the beginning of the show.
 
 [02:49:45] Caller 20 (Gregg):  
-Yeah, and that and well, maybe was the race civilization in India that destroyed itself. Okay. And
-
-[02:50:01] Gregg Braden:  
-Sorry.
-
-[02:50:02] Caller 20 (Gregg):  
-And I guess the rhetorical question was for the events in India with elephants bursting into flames and birds turning to ash. How did anyone survive to give those accounts?
+Yeah, and that and well, maybe was the race civilization in India that destroyed itself. Okay. And, sorry. And I guess the rhetorical question was for the events in India with elephants bursting into flames and birds turning to ash. How did anyone survive to give those accounts?
 
 [02:50:16] Art Bell:  
 Well, I don't think they did, right, Gregg?

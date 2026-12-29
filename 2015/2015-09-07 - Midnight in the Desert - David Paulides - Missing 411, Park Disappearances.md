@@ -388,7 +388,13 @@ Well, was it your name that got the inattention?
 We hadn't even been in there. We were standing outside, and they walked in.
 
 [00:39:36] Art Bell:  
-All right, then let me circle. Let y'all let me circle back to the question. Since you've written these books, with respect to you, how has the National Park Service been treating you? They can't be happy.
+All right, then let me circle-
+
+[00:39:37] David Paulides:  
+Daughter and the mom.
+
+[00:39:38] Art Bell:  
+Let, yeah, let me circle back to the question. Since you've written these books, with respect to you, how has the National Park Service been treating you? They can't be happy.
 
 [00:39:52] David Paulides:  
 Well, no. I mean, we continue to file Freedom of Information Act requests for reports on missing people inside their park.
@@ -397,7 +403,13 @@ Well, no. I mean, we continue to file Freedom of Information Act requests for re
 Right.
 
 [00:40:01] David Paulides:  
-They classified me last year as what's called a commercial requester. I've never heard that before, and because of that, they quadrupled the fees that they would charge the normal public for anything I wanted. As an example, there was a incident where a park ranger disappeared in Rocky Mountain National Park. Disappeared for 10 days, he was found dead. I made a request for that report. They said it was going to cost me $7,500.
+They classified me last year as what's called a commercial requester.
+
+[00:40:06] Art Bell:  
+Hmm.
+
+[00:40:06] David Paulides:  
+I've never heard that before, and because of that, they quadrupled the fees that they would charge the normal public for anything I wanted. As an example, there was a incident where a park ranger disappeared in Rocky Mountain National Park. Disappeared for 10 days, he was found dead. I made a request for that report. They said it was going to cost me $7,500.
 
 [00:40:29] Art Bell:  
 My God, what? Whatever happened to law enforcement cooperation?
@@ -1099,7 +1111,13 @@ David,
 It's all national park. It's their jurisdiction. They have the police department. They have the authority. They take it.
 
 [01:53:29] Caller 8:  
-Is there a department actually trained to handle an investigation like that, just like a local law enforcement agency would be? I kind of look at law enforcement guys. Go ahead. Go ahead. I'm sorry.
+Is there a department actually trained to handle an investigation like that, just like a local law enforcement agency would be? I kind of look at a park ranger-
+
+[01:53:36] David Paulides:  
+They're law enforcement guys.
+
+[01:53:38] Caller 8:  
+Go ahead. Go ahead. I'm sorry.
 
 [01:53:40] Art Bell:  
 Yeah.
@@ -1267,7 +1285,13 @@ Yeah.
 Wow. Really. All right. His second question. I think we just sort of answered that a moment ago, or the best we could. If they don't have an answer, then I guess they're just going to say leave it alone. I want to come back to your current investigation, which is moving into urban areas, and again, you said it's mostly young men, and then many times they end up later just floating in the water. Whereas most crimes, most violent crimes, are actually committed by men, young men, and generally against women. So this kind of runs against the grain, doesn't it?
 
 [02:07:59] David Paulides:  
-You know, there's a it does. There's a series of disappearances and deaths in Manchester, England, and the men disappeared and they were found in the canals of the city. And you could Google Manchester canal deaths and see. And the community it's still happening right now, and the community was is up in arms because there's a lot that have disappeared since 2009 and been found in the canals under the same exact conditions that I write about in this last book. Namely, many times they can't determine the cause of death. In every instance, there's no witness to what happened. It doesn't make a lot of sense because a lot of those canals, you can stand up in them. They call them the pusher. Some people think that the people were just pushed in, but you got to apply logic to that. So what? You're pushed in the water just because you hit the water doesn't mean you're dead.
+You know, there's a it does. There's a series of disappearances and deaths in Manchester, England, and the men disappeared and they were found in the canals of the city. And you could Google Manchester canal deaths and see. And the community it's still happening right now.
+
+[02:08:21] Art Bell:  
+Mm-hmm.
+
+[02:08:22] David Paulides:  
+And the community was is up in arms because there's a lot that have disappeared since 2009 and been found in the canals under the same exact conditions that I write about in this last book. Namely, many times they can't determine the cause of death. In every instance, there's no witness to what happened. It doesn't make a lot of sense because a lot of those canals, you can stand up in them. They call them the pusher. Some people think that the people were just pushed in, but you got to apply logic to that. So what? You're pushed in the water just because you hit the water doesn't mean you're dead.
 
 [02:08:56] Art Bell:  
 No.
@@ -1360,7 +1384,7 @@ Absolutely, I'm one of these guys that has an open mind on that stuff, and I hav
 Well, it is, and they might come up with something that might lead us somewhere, because boy, you know the person who wrote the thing about getting getting frustrated-they really are right. I mean, you have described accurately all of these incredible cases that have absolutely no answer, or if they do have an answer, it's one that leads us down a path that, well, you can't talk about really. Frustrating. Hello there, you're on the air with David.
 
 [02:15:13] Caller 15:  
-Well, Art.
+Hello, Art?
 
 [02:15:13] Art Bell:  
 Yes. Hello.

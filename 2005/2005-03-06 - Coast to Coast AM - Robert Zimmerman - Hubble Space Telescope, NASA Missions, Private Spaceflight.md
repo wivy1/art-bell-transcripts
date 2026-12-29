@@ -572,7 +572,7 @@ Yeah, the pictures that are on the computer on Richard Hoagland's page.
 Oh, I remember. Yes.
 
 [00:38:16] Caller 13 (Gene):  
-Yeah, and I sent them to him. And if you -
+Yeah, and I sent them to him. And if you would do me a big favor-
 
 [00:38:19] Art Bell:  
 And how did he react?
@@ -2342,7 +2342,7 @@ There is a there has been an aggressive effort, paid both actually by NASA and t
 Well, I was just wondering why they so often find out about them only after they have passed. You see that
 
 [02:51:41] Robert Zimmerman:  
-In the more recent years that's been going down, and it's more likely they've been coming up with a lot of asteroids that they see from a distance, figure out the orbit, and realize that they have a probability of maybe hitting us in 30 years. They then do further studies and realize no, they're not going to hit us. And there have been a lot more of those kind of results in the last, like, 10 years.
+In the more recent years that's been going down, and it's more likely they've been coming up with a lot of asteroids that they see from a distance, figure out the orbit, and realize that they have a probability of maybe hitting us in 30 years. They then do further studies and realize no, they're not going to hit us. And there have been a lot more of those kind of results in the last, like, two or three years.
 
 [02:52:01] Art Bell:  
 And I would expect that. Yes.

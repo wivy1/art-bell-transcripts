@@ -994,7 +994,13 @@ Much like with IBM, and then from that point forward, you would essentially be t
 Well, yes, yes to the brain, but more towards the intention itself. It's not the brain so much as the mind, the mind of the intender. Yeah.
 
 [01:53:40] Art Bell:  
-All right, all right. Intention. Let me stick for just one moment with intention. I interview people like Evelyn, Doctor Evelyn Paglini. She is a witch, and when I have her on the program, Doctor Radin, she talks all the time about how the importance of intention. You know, they make all kinds of claims that a witch can do this or a witch can do that or actually cast a spell on somebody and that it's all wrapped around intention and I'm sure this is something that mainstream, you know, science certainly scoffs at a lot but it sure is in the same ballpark if you'll pardon the expression as what you've been talking about tonight.
+All right.
+
+[01:53:41] Dean Radin:  
+You know -
+
+[01:53:41] Art Bell:  
+All right. Intention. Let me stick for just one moment with intention. I interview people like Evelyn, Doctor Evelyn Paglini. She is a witch, and when I have her on the program, Doctor Radin, she talks all the time about how the importance of intention. You know, they make all kinds of claims that a witch can do this or a witch can do that or actually cast a spell on somebody and that it's all wrapped around intention and I'm sure this is something that mainstream, you know, science certainly scoffs at a lot but it sure is in the same ballpark if you'll pardon the expression as what you've been talking about tonight.
 
 [01:54:19] Dean Radin:  
 Yeah, intention at - intention and attention seem to be the key. That's true. When you look at the, say, Patanjali's *Yoga Sutras*, written over 5,000 years ago, the whole process of meditation is essentially an attention training process, and the wisdom of the yogic masters basically said that if you learn to train your attention to a certain degree, eventually you learn how to calm your mind and your body becomes calm. That's like stage one. 
@@ -1022,7 +1028,7 @@ Okay. Well, I know there's been a whole bunch of experiments done that claim tha
 The clinical trials are actually the jury is out. I would say some of those studies have worked. There are two large studies recently: one at Duke University and one at Harvard University that did not work.
 
 [01:57:16] Art Bell:  
-There,
+Huh.
 
 [01:57:17] Dean Radin:  
 There are hand waving explanations, perhaps, as to why they didn't work. But the fact is that professional prayers were told to pray for certain people, and they did not get significantly better. In fact, in the study in Harvard, the people who were being prayed for, and they were told that they were being prayed for, they did significantly worse. So the jury is out when it comes to praying for health, but when you come into the laboratory under much better controlled conditions, the jury is in when it comes to whether or not one person's intention can affect another person's physiology.

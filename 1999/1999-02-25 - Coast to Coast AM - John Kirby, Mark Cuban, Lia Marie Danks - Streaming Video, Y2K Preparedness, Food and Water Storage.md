@@ -1995,7 +1995,19 @@ There are such remedies, and that's a good idea.
 Yeah.
 
 [01:43:40] Lia Marie Danks:  
-Yeah, I do advocate in my book that everyone have alternative references and become skillful in using tinctures and herbal preparations. They've worked for centuries. They're just not terribly effective at a quick pace for violent infections.
+Yeah, I do advocate in my book that everyone have alternative references-
+
+[01:43:46] Caller 6 (Tina):  
+Right.
+
+[01:43:46] Lia Marie Danks:  
+And become skillful in using tinctures and herbal-
+
+[01:43:49] Caller 6 (Tina):  
+Yeah.
+
+[01:43:49] Lia Marie Danks:  
+Preparations. They've worked for centuries. They're just not terribly effective at a quick pace for violent infections.
 
 [01:43:57] Caller 6 (Tina):  
 Right.

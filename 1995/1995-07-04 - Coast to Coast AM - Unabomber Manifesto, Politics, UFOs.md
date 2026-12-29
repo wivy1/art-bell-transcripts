@@ -689,10 +689,10 @@ I mean, what do you type to get to my group? Is what I'm asking.
 What do I type? I think it was art, a r t, dash bell, and you always have to put a little number before it, so it's like number sign art dash bell.
 
 [01:14:42] Art Bell:  
-I see. And
+I see.
 
 [01:14:42] Caller 9 (Paul):  
-That's how they find their way into your group. How did you get get the cat? By the way, I only started listening to you about 20 minutes ago.
+And that's how they find their way into your group. How did you get the cat, by the way? I only started listening to you about 20 minutes ago.
 
 [01:14:49] Art Bell:  
 Well,

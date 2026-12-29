@@ -755,7 +755,13 @@ Well, he mentioned the term goodwill, and that that certainly is a part of it. B
 Well, well, he's not here. Apparently, it was in his home.
 
 [00:59:56] Sue Kovach:  
-Oh, okay, okay. What I'm told is that because a ghost is really a lost soul, the soul of somebody who has died and is basically in denial of that death, they return to favorite places, a house, a restaurant, hotels. You always hear about hotels and restaurants being haunted by ghosts.
+Oh, okay, okay. What I'm told is that because a ghost is really a lost soul, the soul of somebody who has died and is basically in denial of that death,
+
+[01:00:14] Art Bell:  
+Hmm.
+
+[01:00:16] Sue Kovach:  
+They return to favorite places, a house, a restaurant, hotels. You always hear about hotels and restaurants being haunted by ghosts.
 
 [01:00:25] Art Bell:  
 Yes, we have them here in my state. We have a haunted hotel to the north of us. We have, Sue, legal brothels in Nevada. They're legal, and there's a long tradition for them here, and there is also a long tradition of hauntings in them. Strange, huh?

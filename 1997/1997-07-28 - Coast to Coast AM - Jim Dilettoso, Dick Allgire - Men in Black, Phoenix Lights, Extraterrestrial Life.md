@@ -2177,7 +2177,13 @@ I would not characterize it in that way. I felt that they knew that I knew how t
 In other words, everybody understood who they were talking to.
 
 [02:02:06] Jim Dilettoso:  
-Everybody understood each other. And I've been in some very.
+Everybody understood each other.
+
+[02:02:08] Art Bell:  
+Huh.
+
+[02:02:09] Jim Dilettoso:  
+And I've been in some very -
 
 [02:02:14] Art Bell:  
 So what are you going to do?

@@ -125,10 +125,16 @@ Okay, okay, but yeah, we have to really change our outlook in life and start get
 The only thing that'll take is trust. Money, money will do what money does. Yeah, it will invest if it trusts. The trouble is, right now, it doesn't trust our businesses.
 
 [00:16:16] Caller 3 (Joe):  
-Well, look at WorldCom. Look what happened today. Look what we found out. Yeah, and they've done that since '92, haven't they? I heard on the another station that when Bush's father was involved, they looked at it and there were problems then in corporations. So we have to trust each other. We have to change our attitudes, our hearts, but our hearts.
+Well, look at WorldCom. Look what happened today. Look what we found out. Yeah, and they've done that since '92, haven't they? I heard on the another station that when Bush's father was involved, they looked at it and there were problems then in corporations.
+
+[00:16:29] Art Bell:  
+Uh-huh.
+
+[00:16:30] Caller 3 (Joe):  
+So we have to trust each other. We have to change our attitudes, our hearts, but our hearts.
 
 [00:16:35] Art Bell:  
-Well, as I said, I was actually looking for something realistic, and I once again am being sort of facetious here. So four and a two so far, not too good. I, you know, the president is never going to talk people into trusting. In the business world, money will move, you know, at its own pace, and the trust will have to come because horrendous things happen to the people who have done these things. And so the president, yeah, called for harsher penalties, and they're going to have to start slapping handcuffs on people and putting them away for a long period of time, and that has not traditionally been done because most of these people are pretty, you know, close to the power base, and they just get treated differently. Say anything else would be a lie. West of the Rockies, you're on the air.
+Mm-hmm. Mm-hmm. Well, as I said, I was actually looking for something realistic, and I once again am being sort of facetious here. So four and a two so far, not too good. I, you know, the president is never going to talk people into trusting. In the business world, money will move, you know, at its own pace, and the trust will have to come because horrendous things happen to the people who have done these things. And so the president, yeah, called for harsher penalties, and they're going to have to start slapping handcuffs on people and putting them away for a long period of time, and that has not traditionally been done because most of these people are pretty, you know, close to the power base, and they just get treated differently. Say anything else would be a lie. West of the Rockies, you're on the air.
 
 [00:17:34] Caller 4:  
 Art, Art, I've got a great trend to keep an eye on.
@@ -671,7 +677,13 @@ Hi.
 I would give it a. I don't know if I'll accept this as a number, but my number would be 0.00001.
 
 [00:40:16] Art Bell:  
-No, I'd have to call. Okay. For my purposes, I'm going to call it a one.
+No, I'd have to call that...
+
+[00:40:17] Caller 12:  
+Okay.
+
+[00:40:18] Art Bell:  
+For my purposes, I'm going to call it a one.
 
 [00:40:21] Caller 12:  
 Okay. For your purposes.
@@ -682,8 +694,14 @@ Because I mean, I explained a one is the end is nigh. It doesn't get any worse t
 [00:40:28] Caller 12:  
 Oh well. All right then. I was just adding these zeros or one, trying to be optimistic here in some fashion.
 
-[00:40:33] Art Bell:  
-You mean leaving like a thousandth of a something? I have to have 10% open.
+[00:40:35] Art Bell:  
+You mean leaving like a thousandth of a, of a...
+
+[00:40:38] Caller 12:  
+Something. I have to have...
+
+[00:40:39] Art Bell:  
+10% open?
 
 [00:40:40] Caller 12:  
 Exactly, I need some shred of hope here. By the way, I was kind of curious in reading about the nuclear waste, which would be placed in Nevada. Did they not just have an earthquake that went that would have been direct?
@@ -806,9 +824,15 @@ No, no, no. It was when globalization really started to take hold. You see, when
 Please.
 
 [00:54:18] Gerald Celente:  
-We call it the five O's. The first one is overproduction. Worldwide, there's overproduction. I could get anything you could get made anyplace else, and then the second one is overcapacity. They've done it. I go now into a store, a Marshalls. I'll buy a Donna Karan shirt that has a $58 retail value that was made in Kazakhstan, and now it's selling for $12 with that little red tag on it. Here's the difference. In the old days, when I was a kid, I used to hear no one has the skilled workforce of the American worker. Well, guess what? That's not true anymore. Number two is when I was a kid and coming from a large family of seven children. When you bought something inexpensive in the stores, it was cheap. It was made cheap. It looked cheap. Now you can buy good at a low price. The third O is overpopulation. If you start from whenever zero was and go to 1920, there were 2 billion people. Now we have 6 billion people. What that means with overpopulation is you have a nearly infinite supply of cheap labor, according to the World Bank, widely.
+We call it the five O's. The first one is overproduction. Worldwide, there's overproduction. I could get anything you could get made anyplace else, and then the second one is overcapacity. They've done it. I go now into a store, a Marshalls. I'll buy a Donna Karan shirt that has a $58 retail value that was made in Kazakhstan, and now it's selling for $12 with that little red tag on it. Here's the difference. In the old days, when I was a kid, I used to hear no one has the skilled workforce of the American worker. Well, guess what? That's not true anymore. Number two is when I was a kid and coming from a large family of seven children. When you bought something inexpensive in the stores, it was cheap. It was made cheap. It looked cheap. Now you can buy good at a low price. The third O is overpopulation. If you start from whenever zero was and go to 1920, there were 2 billion people. Now we have 6 billion people. What that means with overpopulation is you have a nearly infinite supply of cheap labor, according to the World Bank,
 
 [00:55:27] Art Bell:  
+Yeah, but I mean...
+
+[00:55:27] Gerald Celente:  
+hardly a left-wing...
+
+[00:55:28] Art Bell:  
 But you know, you know what you're saying. It sounds kind of good in a way. I mean, if we can continue to be the masters of information technology, and we can sort of continue to-I don't know how else to put it-rule the world more or less, then you know, goods are cheap and plenty, and that's a good thing, isn't it?
 
 [00:55:49] Gerald Celente:  
@@ -860,10 +884,10 @@ So there is no new economy. The old fundamentals don't go away. And what we're s
 Well, what's the matter with the rise in nationalism? What does
 
 [00:59:40] Gerald Celente:  
-Nothing's wrong with it?
+Nothing's wrong with it.
 
 [00:59:41] Art Bell:  
-What does it say?
+What does it say to you?
 
 [00:59:42] Gerald Celente:  
 All we're saying is what it's going to signal is a closing of this global economy. We see when times are good, you can paper over, you know, differences between friends and foes.
@@ -1256,9 +1280,12 @@ There may well be, and we think that's where it's going to happen because I ment
 Yes,
 
 [01:29:31] Gerald Celente:  
-This is not a democracy that we're living in. We're living in a plutocracy. A plutocracy, by definition, is a government controlled by the wealthy, and that's not a radical statement. That's a fact. Right here in New York, we have Mayor Bloomberg. What did it cost him? $77 million to run for mayor. We can't run for office of any national stature unless we're very rich or suck up to those who run us as their front man or woman, you know, kind of like the old days with the you know the cattle rancher putting up the mayor of the town.
+This is not a democracy that we're living in. We're living in a plutocracy. A plutocracy, by definition, is a government controlled by the wealthy, and that's not a radical statement. That's a fact. Right here in New York, we have Mayor Bloomberg. What did it cost him? $77 million to run for mayor. We can't run for office of any national stature unless we're very rich or suck up to those who run us as their front man or woman, you know, kind of like the old days with the you know the cattle rancher putting up the mayor of the towns.
 
-[01:30:11] Gerald Celente:  
+[01:30:12] Art Bell:  
+Uh, you read...
+
+[01:30:13] Gerald Celente:  
 So they're going to fight to get the country back.
 
 [01:30:16] Gerald Celente:  
@@ -1432,6 +1459,9 @@ And there, there it was, right over in the area where they had searched again an
 They don't know who did it to Chandra Levy. Read my lips: no new taxes. I promise to put Social Security in lockbox. I didn't have sex with that woman, Monica Lewinsky. I have a little problem believing in a lot of this stuff.
 
 [01:44:12] Art Bell:  
+It sounds like...
+
+[01:44:12] Gerald Celente:  
 I don't know who did it.
 
 [01:44:14] Art Bell:  
@@ -1608,8 +1638,11 @@ And I became so despondent by seeing these terrible trends developing, and on th
 [01:59:03] Art Bell:  
 Do you understand why people you know get angry? I mean, they. I mean, after all, you're talking about their lives. You're talking about their future and the future of their children, and these are things that are pretty close to home for everybody, and when you start talking about trends, the way you have been, sure, you really you tick some people off, no question about it.
 
-[01:59:23] Art Bell:  
-Yeah, that's how they respond. When people are fearful, in order to handle that, their brain converts that fear to anger.
+[01:59:23] Gerald Celente:  
+Yeah.
+
+[01:59:24] Art Bell:  
+That's how they respond. When people are fearful, in order to handle that, their brain converts that fear to anger.
 
 [01:59:32] Gerald Celente:  
 Precisely, and it's the old shoot the messenger story.

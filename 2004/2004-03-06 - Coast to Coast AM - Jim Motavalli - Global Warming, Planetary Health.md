@@ -1024,7 +1024,16 @@ Ninety eight.
 98%. 98%.
 
 [01:23:29] Jim Motavalli:  
-I wouldn't say will. I say does because you can buy them in six states.
+I wouldn't say will. I say does because
+
+[01:23:31] Art Bell:  
+Does.
+
+[01:23:31] Jim Motavalli:  
+You can buy them in, in six states.
+
+[01:23:36] Art Bell:  
+Um...
 
 [01:23:36] Jim Motavalli:  
 And you know, I even talked to environmental audiences, people who are very savvy environmentally, and they know all about hybrid cars. They know all about electric cars. They don't know anything about PZEVs.
@@ -1797,11 +1806,8 @@ I'm calling from Albuquerque, and I haven't heard yet, unless I missed it, any d
 
 And then in the Christian Science Monitor, they had an article on coal, which is reprinted in the Albuquerque Tribune. And even the environmental people that thought they were up on everything were astonished. There are 94 coal-fired electric power plants planned for 36 states, and the reason for all of this-we're being dragged, according to the Sierra Club, back into the 19th century in our use of coal, because natural gas. It said in four years, the price of it is roughly tripled, so that the power companies can't make any money at all out of this.
 
-[02:26:45] Jim Motavalli:  
-All right.
-
 [02:26:45] Art Bell:  
-Well, let me back up a little bit with what you said. She mentioned methane, and indeed, I've seen a number of articles. They make a joke out of it. You know, I mean, there's cows out there emitting a lot of methane, and you wouldn't think that that would be a big factor, but wrong. It apparently is. What do you know about that, Jim?
+All right. Well, let me back up a little bit with what you said. She mentioned methane, and indeed, I've seen a number of articles. They make a joke out of it. You know, I mean, there's cows out there emitting a lot of methane, and you wouldn't think that that would be a big factor, but wrong. It apparently is. What do you know about that, Jim?
 
 [02:27:04] Jim Motavalli:  
 Yes, the caller is exactly right. Methane is a serious global warming gas, and indeed cows are an emitter. A significant, I think, 20% of methane is from cows, and I don't think this is the major global warming gas. Certainly, carbon dioxide is the major global warming gas and the major thing we have to worry about. But there are other global warming gases, and methane is one of them.
@@ -2160,7 +2166,7 @@ Oh, yes. Am I on?
 You're on.
 
 [02:48:47] Caller 20:  
-Oh, best to her wonderful, wonderful show.
+Oh, bless your heart. Wonderful, wonderful show.
 
 [02:48:50] Art Bell:  
 Thank you.
@@ -2220,7 +2226,7 @@ Am I on?
 You're on.
 
 [02:51:14] Caller 21:  
-Say hi. I'm calling because of two solutions. One, Jim, get your book to those two major daytime talk show hosts, producers, because Mr. Rush Limbaugh's weakest part of his stuff is the science and environment and so forth. And also Sean Hannity. Also, the Senate committee, George Allen is from Virginia, and some of these other guys, they only will respond really to maybe a major insurance lobbyist, which you said the reinsurance Swiss Re would be concerned. So I kind of think if we could get some of these larger bodies of people to lean on these Senate committees, such as the Environment and Public Works, John Warner's...
+Okay, hi. I'm calling because of two solutions. One, Jim, get your book to those two major daytime talk show hosts, producers, because Mr. Rush Limbaugh's weakest part of his stuff is the science and environment and so forth. And also Sean Hannity. Also, the Senate committee, George Allen is from Virginia, and some of these other guys, they only will respond really to maybe a major insurance lobbyist, which you said the reinsurance Swiss Re would be concerned. So I kind of think if we could get some of these larger bodies of people to lean on these Senate committees, such as the Environment and Public Works, John Warner's...
 
 [02:52:00] Art Bell:  
 Ma'am, we're out of time, so we might get there. What about that, Jim?

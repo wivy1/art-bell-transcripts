@@ -44,7 +44,13 @@ Fishing line, yeah.
 Fishing line into the hole.
 
 [00:00:29] Robert McCallum:  
-Yeah. No, I don't. I don't remember the exact number, but there's lots of stories. Lots of people have gone up there with fishing poles and fishing line and things to try to find the bottom. I don't. I don't know what's the deepest anybody's gone in there, but I'm pretty much going by what I've found to be government records that people have told me about. The second survey, they went down to 1,400 feet and ran out of line.
+Yeah. No, I don't. I don't remember the exact number, but there's lots of stories. Lots of people have gone up there with fishing poles and fishing line and things to try to find the bottom. I don't. I don't know what's the deepest anybody's gone in there, but I'm pretty much going by what I've found to be government records that people have told me about.
+
+[00:00:51] Art Bell:  
+Mm-hmm.
+
+[00:00:51] Robert McCallum:  
+Um, the second- the second survey, they went down to 1,400 feet and ran out of line.
 
 [00:00:57] Art Bell:  
 And ran out of line.
@@ -119,10 +125,10 @@ Oh wow!
 Yeah.
 
 [00:03:36] Art Bell:  
-Now that just makes no sense at all. If there's a hole adjacent to the lake so close, you can see it in the photograph. The dye, surely that hole, you would imagine, would have to be connected in some way directly to the water source.
+Now that just makes no sense at all. If there's a hole adjacent to the lake so close, you can see it in the photograph. The dye, surely that hole, you would imagine, would have to be connected in some way directly to the- the water source.
 
 [00:03:53] Robert McCallum:  
-Well, the water isn't really stagnant either.
+Well, and the water isn't really stagnant either.
 
 [00:03:56] Art Bell:  
 It's not.
@@ -260,7 +266,7 @@ Well, I don't know. It's got water in it, so it could be a well.
 I suppose so. But the obvious conclusion that anybody would make is that the water would be coming from the water level in the lake adjacent to it, which obviously is not the case.
 
 [00:09:08] Robert McCallum:  
-Well, the water level on the hole is actually I would make a rough guess and say it's about 100 feet higher in the hole than it is the lake.
+Well, the water level on the hole is actually I would- I would make a rough guess and say it's about 100 feet higher in the hole than it is the lake.
 
 [00:09:17] Art Bell:  
 Good Lord.

@@ -816,13 +816,13 @@ This is Rita in Seattle.
 Hi, Rita.
 
 [01:29:31] Caller 2 (Rita):  
-Hi, and I'm listening to you on KOMO.
+Hi, and I'm listening to you on KOMO, K-O-M-O.
 
-[01:29:34] Art Bell:  
-Right.
+[01:29:33] Art Bell:  
+Right. Right.
 
 [01:29:36] Caller 2 (Rita):  
-Right. Mr. Tenen.
+Mr. Tenen?
 
 [01:29:37] Stan Tenen:  
 Yeah.

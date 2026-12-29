@@ -625,7 +625,13 @@ We now, of course, have very good facial recognition software.
 Ah, you know, it's okay. It's not that great. They tried to. It's not general purpose, right? It's really good if you limit the domain. Again, so speech face recognition works really well if you. There's this program out there that will label all your photos. You know, so you give it all your digital photos, and it goes through there and puts the writes the name of everybody that's in the photo, so you can say, "show me all the pictures of me and Grandma." You know.
 
 [00:58:09] Art Bell:  
-Okay, I've got a really dumb question. Maybe you can answer this. Okay. Newer, they're newer cameras. I bought a camera in the Philippines when I was there, and it's incredible. It if there's a human in the frame when you're about to take the picture, it puts a little square around the human's face.
+Okay, I've got a really dumb question. Maybe you can answer this.
+
+[00:58:12] Daniel H. Wilson:  
+Okay.
+
+[00:58:12] Art Bell:  
+Newer, they're newer cameras. I bought a camera in the Philippines when I was there, and it's incredible. It if there's a human in the frame when you're about to take the picture, it puts a little square around the human's face.
 
 [00:58:26] Daniel H. Wilson:  
 It's called a bounding box. Yeah.
@@ -1503,10 +1509,10 @@ And it happens, you know, that electrical activity happens for a reason. So if y
 Now that would have application for example, flying an airplane.
 
 [02:09:37] Daniel H. Wilson:  
-Well,
+Well, yeah.
 
 [02:09:38] Art Bell:  
-Yeah, and having much faster reactions than you could possibly have using your hand.
+And having much faster reactions than you could possibly have using your hand.
 
 [02:09:43] Daniel H. Wilson:  
 Yeah, you know, I write a little science fiction in my spare time, and this stuff is really interesting. Actually, I just wrote a thing for another thing for Popular Mechanics, where at the University of Washington, a kid there used a version of this non-invasive, it's just a skull cap with electrodes on it. He didn't actually poke a hole in his head, and he used that in order to control a humanoid robot to tell it really high-level commands where to go, what to do. But he was controlling it with his mind. It was pretty interesting. The way it worked was it actually looked for a surprise reflex. So you have to think of what you want it to do, and then it says everything that it can do. And whenever it says the thing you're thinking of, you have an automatic sort of startled moment where you go, "That's what I was thinking," and it notices that. Pretty cool.

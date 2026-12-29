@@ -1604,16 +1604,28 @@ Hello.
 Hello.
 
 [02:27:58] Caller 9:  
-Yes, doctor, this is a great experience for me to be on the air with Art and you talking about such significant changes that are coming about in this area. Are you aware of Mr. Joseph Newman and his theory of gyroscopic- gyros- gyroscopic particles.
+Yes, doctor, this is a great experience for me to be on the air with Art and you talking about such significant changes that are coming about in this area. Are you aware of Mr. Joseph Newman-
+
+[02:28:14] Eugene Mallove:  
+Oh, yes.
+
+[02:28:14] Caller 9:  
+And his theory of gyroscopic- gyros- gyroscopic particles.
 
 [02:28:20] Eugene Mallove:  
-Right.
+Right. Yes, indeed.
 
 [02:28:21] Caller 9:  
-Yes, indeed. I'm very sorry to mispronounce that.
+I'm very sorry to mispronounce that.
 
-[02:28:23] Eugene Mallove:  
-Right. That's right. I am familiar with Joseph Newman. In fact, I recently met him at the Fourth International New Energy Symposium in Denver. Joseph Newman was seriously abused by the system. There's absolutely no doubt about it. He should have been granted a patent. There was clear evidence that he had an important process. How real it was remains still remains somewhat of a mystery to me. We did write an article about him and his travails. I respect him. I think my own humble opinion is that he was so abused by the system that he kind of went off the deep end a bit and got very angry and is kind of being, in a way, his own worst enemy today. But I wish him well. One thing I know for sure: his theory, whether right or wrong, in my own opinion, I'm not so sure about it, but I'm sure he would be very sure about it. I do believe that other devices are ratifying what he said. That is at least ratifying the performance.
+[02:28:22] Eugene Mallove:  
+Yes. Right.
+
+[02:28:25] Art Bell:  
+That's all right.
+
+[02:28:25] Eugene Mallove:  
+I am familiar with Joseph Newman. In fact, I recently met him at the Fourth International New Energy Symposium in Denver. Joseph Newman was seriously abused by the system. There's absolutely no doubt about it. He should have been granted a patent. There was clear evidence that he had an important process. How real it was remains still remains somewhat of a mystery to me. We did write an article about him and his travails. I respect him. I think my own humble opinion is that he was so abused by the system that he kind of went off the deep end a bit and got very angry and is kind of being, in a way, his own worst enemy today. But I wish him well. One thing I know for sure: his theory, whether right or wrong, in my own opinion, I'm not so sure about it, but I'm sure he would be very sure about it. I do believe that other devices are ratifying what he said. That is at least ratifying the performance.
 
 [02:29:24] Art Bell:  
 You can understand the frustration that would finally drive somebody off the deep end. You can understand that.

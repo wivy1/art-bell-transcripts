@@ -500,7 +500,13 @@ Ah, you're under strain. You're under strain.
 I, Howe, I'm affixing a citizen's arrest against you. You have the right to remain silent. Anything you say can't be used against you in the courts of God. You hear me?
 
 [02:43:34] Art Bell:  
-Oh, JC, JC, of all times that you could show up.
+Oh, JC.
+
+[02:43:36] Caller 1 (J. C.):  
+You're double dipping!
+
+[02:43:37] Art Bell:  
+JC, of all times that you could show up.
 
 [02:43:41] Caller 1 (J. C.):  
 When you've got this wealthy woman on who just will not stop the flap trap. If you can tell her to take a breath or ah impart wisdom, but what I'm trying to do is to effect a citizen's arrest on you. Turn yourself in immediately, Mister Bell. I hear it.

@@ -388,12 +388,15 @@ Well, I once had Agent X on the show. All right, thank you very much, Agent X. I
 Good evening, Art.
 
 [00:39:13] Art Bell:  
-Good evening, Chris in Salt Lake City.
+Good evening.
+
+[00:39:14] Caller 5 (Chris):  
+Chris in Salt Lake City.
 
 [00:39:15] Art Bell:  
 Hi, Chris.
 
-[00:39:15] Caller 5 (Chris):  
+[00:39:17] Caller 5 (Chris):  
 Two questions, or actually one question and a comment.
 
 [00:39:20] Art Bell:  
@@ -1079,7 +1082,13 @@ Oil didn't... You know where the oil came from? Look at a map of the oil deposit
 Yes.
 
 [01:11:55] Caller 12:  
-And you'll see that, that all that stuff was deposited by an asteroid, a real high hydrocarbon asteroid grazing the Earth.
+And you'll see that, that all that stuff was deposited by an asteroid, a real high hydrocarbon asteroid—
+
+[01:12:05] Art Bell:  
+What?
+
+[01:12:06] Caller 12:  
+—grazing the Earth.
 
 [01:12:08] Art Bell:  
 Oh, come on now.
@@ -3149,11 +3158,8 @@ My book.
 [03:10:48] Caller 33 (Dan):  
 You got it.
 
-[03:10:49] Art Bell:  
-And
-
-[03:10:52] Caller 33 (Dan):  
-I'm not going to rush into it. I'm going to take it a little bit at a time, sort of savor it like a fine wine.
+[03:10:51] Caller 33 (Dan):  
+And I'm not going to rush into it. I'm going to take it a little bit at a time, sort of savor it like a fine wine.
 
 [03:11:00] Art Bell:  
 Well, I will ask you only this tonight: Is it a beautiful book or what?

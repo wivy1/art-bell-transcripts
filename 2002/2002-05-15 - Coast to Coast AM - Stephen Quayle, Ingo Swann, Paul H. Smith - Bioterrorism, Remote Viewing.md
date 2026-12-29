@@ -1184,7 +1184,13 @@ Well, is there a discipline, either one of you, for connecting more of these syn
 Well, I've never smelled success myself. If I had, I'd have probably not done remote viewing at all. Look, you can train anything. We have one constant factor that's been with our species since as long as we know it, and that we have a mind and we have a brain, but we also have awareness and attention. And anything that gets into the cortex has to be a strong enough signal to get through all of the filters and things that these signals have to get through. And if it gets through those, then it becomes a blip at the base of consciousness. Consciousness in the cortex. The cortex then builds a simulation of what it thinks this blip means. After the simulation is built, then we become aware of it, and then we can see it or decode it or recognize it for what it's worth. And it's pretty sure that this is how consciousness is formed. It's formed after the fact of all of these other processes.
 
 [02:12:50] Art Bell:  
-Although more times than not, that little blip is rejected entirely or not digested in any meaningful way. Correct?
+Although more times than not, that little blip is rejected entirely or not digested-
+
+[02:12:55] Ingo Swann:  
+Yeah, ten-
+
+[02:12:55] Art Bell:  
+In any meaningful way. Correct?
 
 [02:12:58] Ingo Swann:  
 Ten million of them are rejected every second. So-

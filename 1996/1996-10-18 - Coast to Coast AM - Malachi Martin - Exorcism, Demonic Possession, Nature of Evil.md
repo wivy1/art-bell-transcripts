@@ -1336,7 +1336,13 @@ So human love by itself is insufficient.
 It's insufficient. It can be ridiculed and mocked and imitated and reproduced falsely. When it is an echo of divine love, then it's divine.
 
 [02:19:19] Art Bell:  
-Speaking of false things, Doctor, is it possible or probable that a person taking drugs is more susceptible to the possibility of possession?
+Speaking of false things, Doctor, is it possible or probable that a person taking drugs -
+
+[02:19:26] Malachi Martin:  
+Mm-hmm.
+
+[02:19:27] Art Bell:  
+- is more susceptible to the possibility of possession?
 
 [02:19:31] Malachi Martin:  
 Yes, yes. In fact, there's a twist to that I'd like to give to it. You can, through exorcism, be rid of a drug habit, because many, in many cases, not all, I'm sure, but in many cases, the lapse into a drug habit, the adoption of a drug habit, is the result of satanic influence, demonic activity. What you can get rid of it.
@@ -2611,7 +2617,19 @@ What about those people that suffer physical maladies that are terminal and horr
 I know, I know.
 
 [03:41:05] Art Bell:  
-Simply want out? And I've thought about this and talked about it on the radio as it talks over many years. And my position was always sort of whose life is it anyway? I'll be in control of my own life. Nobody will tell me what to do. My wife told me, Doctor, "Don't do it. Even if you're suffering, you are meant to go through this. And if you don't go through it, something terrible is going to happen." So, and those words have rung in my ears for years.
+And simply want out? And I've thought about this and talked about it on the radio as a talk host over many years. And my position was always sort of whose life is it anyway? I'll be in control of my own life.
+
+[03:41:16] Malachi Martin:  
+Yeah.
+
+[03:41:17] Art Bell:  
+Nobody will tell me what to do. My wife told me, Doctor,
+
+[03:41:21] Malachi Martin:  
+Yes.
+
+[03:41:21] Art Bell:  
+"Don't do it. Even if you're suffering, you are meant to go through this. And if you don't go through it, something terrible is going to happen." So, and those words have rung in my ears for years.
 
 [03:41:33] Malachi Martin:  
 I know, and, Art, they ring in my ears now that you've said them, and I won't forget them. They've been said to me on other occasions by other people for other reasons, for the same reasons. The I don't know. I really don't know, Art, in the whole of human history that I have read and talked about and inquired into, I don't know of any explanation justifying human suffering, except the sufferings of Jesus Christ on His cross. If I can identify with His sufferings, in spite of my cancer, in spite of my arthritis, in spite of my AIDS, if I have these things, if I can identify with His sufferings, I can merit.

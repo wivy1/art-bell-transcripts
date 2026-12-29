@@ -106,7 +106,13 @@ Were you surprised, Jose, when Ed Dames came on the program? I'm sure that it fi
 Yeah, and you know, I got tons of emails, you know, the following day. Hey, Ed Dames. Ed Dames said on Art Bell last night that he had, you know, remote-viewed rods and that he definitely knew how to you know how to bring them in and things like this. I don't know the full story.
 
 [00:08:23] Art Bell:  
-Well, what he said was even more direct than that. He said "Rods, Art, are a living - are an actual living organism coexisting with us on the planet," which is exactly what you have always said to me, Jose.
+Well, what he said was even more direct than that. He said "Rods, Art, are a living - are an actual living organism coexisting with us on the planet."
+
+[00:08:35] Jose Escamilla:  
+Wow.
+
+[00:08:36] Art Bell:  
+Which is exactly, exactly what you have always said to me, Jose.
 
 [00:08:41] Jose Escamilla:  
 Yes.

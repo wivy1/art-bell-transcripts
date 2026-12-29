@@ -686,10 +686,10 @@ The book here a couple of years ago to, or the manuscript at the time to Granite
 Maybe it was good for you. I've written books, and it's very cathartic to read a book to write a book. It really is to go back over the experiences. It's very cathartic. It's good for you. Anyway, you explained that you were trained by the Greys, and have had dealings with the reptilians. Now, whatever you can, just for a moment,
 
 [01:23:40] Jim Sparks:  
-Sure,
+Sure, sure.
 
 [01:23:41] Art Bell:  
-Sure, stop and describe these two creatures and the differences between them and what you think of them. I'd appreciate.
+Stop and describe these two creatures and the differences between them and what you think of them. I'd appreciate.
 
 [01:23:47] Jim Sparks:  
 Sure, the Greys are non emotional. They're like I just mentioned earlier. They're totally telepathic. They think at least a hundred times faster. They process information. Hundred times faster. That's another reason why it's difficult. You just can't have a conversation with them. The Greys also, when one thing about a human being is that we all have our false faces or our facade, which is perfectly normal. Meaning that if I first meet you, I don't know you, and I put up sort of a fence until I get to know you, and then I kind of let my guard down if I feel comfortable. Well, with these guys, when they communicate, they rip right through it, and they know everything about you. And I'm talking about the way the Greys are. Then I'm going to talk about the reptilians because I think the reptilians get a bad rap. Am I okay with the details so far?
@@ -704,10 +704,10 @@ Okay. One thing about the Greys also is they radiate an energy that is miserably
 All right.
 
 [01:25:50] Jim Sparks:  
-And then in a lot of cases, now you're paralyzed as they get closer. Then you'll black out. It took me years, years to overcome that sensation. And the best way to describe it would be, it's not from this world. And okay, is
+And then in a lot of cases, now you're paralyzed as they get closer. Then you'll black out. It took me years, years to overcome that sensation. And the best way to describe it would be, it's not from this world. And it's-
 
 [01:26:06] Art Bell:  
-Is that the only way that you were able to discern the difference in social status or rank, if you will, among the greys?
+Okay, is, is, is that the only way that you were able to discern the difference in social status or rank, if you will, among the greys?
 
 [01:26:14] Jim Sparks:  
 Absolutely, because we're talking many hundreds of abductions. I know it sounds like a lot, unreal, but it is. And different ways to get one to cooperate was a lower ranking one would do his methods with his horrible feeling energy, and if you resisted it, a more authoritative figure would come in. And even as that one was entering the room, the next thing you know, your heart felt like it was going to stop, your breathing was short, your back stiffened up, you were scared to death, and as he got closer, you could tell the rest of them were in submission to this individual. And then he would-they they like to look over your head because again, for those first six years, I was always sitting on this thing, and they would look over the usually the my right hand side of my head, and as they would stare over my head, it made it nearly impossible by what they were radiating to resist whatever they wanted to be done as this thing progressed. And then they'd walk out of the room. They'd come in, make their entrance, get it done, and walk out. And then the lower ranking ones would go about the whatever task that they wanted to do with you.
@@ -875,10 +875,13 @@ All right, all right, Jim. Look, you're Jim Sparks. You're a real estate guy, a 
 Well, later on, as I learned, they track family lines from day one. That's one strong thing. Now another, for whatever reason, and I can get into how I was shown that because I used to scream that out, "Why me? Why me?" a lot too. And I, I again, I did a good session and I got my answers. Kind of neat the way they showed it. And another, as it came out later, when I started having a few experiences with reptilians or the scale, the scaly guys, bumpy heads and stuff, that what they, that's what they, they're you know they give you corny answers sometimes, and they're so corny and they're so simple, but they're so pure and true. At first you just go, "Oh, come on," and then when you think about it, it's us that you know diversifies off of facts or goes on, diversifies, goes off of facts, goes out on wings. But they did make contact with power leaders and power brokers and things of that nature. And the response... I'm sorry, did I?
 
 [01:45:17] Art Bell:  
-No, I said. Oh, I mean.
+No, I said, "Oh." I mean-
 
 [01:45:18] Jim Sparks:  
-Oh yeah, yeah, yeah. About that.
+Oh yeah, yeah, yeah.
+
+[01:45:18] Art Bell:  
+What do you know about that?
 
 [01:45:19] Jim Sparks:  
 Yeah, and the response was, what they did was made money and weapons with it. You know, so they gave technology. Look, I'm not going to go into conspiracy stuff and things of that nature, because these experiences I've seen human beings, I've seen military individuals on board, and I-
@@ -902,10 +905,10 @@ Which we break regularly,
 According to them. Yeah,
 
 [01:46:33] Art Bell:  
-And
+Um.
 
 [01:46:34] Jim Sparks:  
-It's the same stuff. I hate to say: greed, money, power, weapons.
+And it's the same stuff. I hate to say: greed, money, power, weapons.
 
 [01:46:41] Art Bell:  
 God. Can you recall any specific military officials you saw on board?
@@ -1442,13 +1445,10 @@ You were contacted by the government, weren't you?
 Yeah, they came to my door.
 
 [02:49:49] Art Bell:  
-Who came to your? Who? Who exactly came to your?
+Who came to your- Who, who exactly came to your door?
 
 [02:49:51] Jim Sparks:  
-Well,
-
-[02:49:52] Jim Sparks:  
-I had an experience where, well, there for several months, there they kept watching. I mean, they were blatant about it. It wasn't like I couldn't see it going on. They followed, and I wasn't just paranoid. Okay, and again, I think you're getting to know me by now that I look at things as they are. I don't swing too far to the left or the right, and and if something may be from paranoia from all of this, and I'm really strong about making sure it's not before I presume or assume that it is a case and it is. And when there's a white four door sedans sitting in front of your across the street from your house near the woods with two guys in it taking two twelve hour shifts for weeks and months on end, you kind of get the feeling that when you get in your car and they follow you, that somebody's watching you. Okay.
+Well, I had an experience where, well, there for several months, there they kept watching. I mean, they were blatant about it. It wasn't like I couldn't see it going on. They followed, and I wasn't just paranoid. Okay, and again, I think you're getting to know me by now that I look at things as they are. I don't swing too far to the left or the right, and and if something may be from paranoia from all of this, and I'm really strong about making sure it's not before I presume or assume that it is a case and it is. And when there's a white four door sedans sitting in front of your across the street from your house near the woods with two guys in it taking two twelve hour shifts for weeks and months on end, you kind of get the feeling that when you get in your car and they follow you, that somebody's watching you. Okay.
 
 [02:50:44] Art Bell:  
 All right, but when they actually actually contacted you,
@@ -1655,16 +1655,19 @@ Yes, blackout periods would be when you're being pulled. Blackout periods would 
 Well, is it possible that while you were out, that they were doing experiments or trying to implant you with chips?
 
 [03:11:57] Jim Sparks:  
-Oh, sure. You know, sure.
+Oh, sure.
+
+[03:11:58] Caller 10 (Donnie):  
+Huh.
+
+[03:11:58] Jim Sparks:  
+You know, sure.
 
 [03:12:01] Caller 10 (Donnie):  
 Well, that's not good.
 
 [03:12:02] Art Bell:  
-No,
-
-[03:12:03] Art Bell:  
-That's not good. Have you been tested? Have you had any MRIs, that kind of thing, done?
+No, that's not good. Have you, have you been tested? Have you had any MRIs, that kind of thing, done?
 
 [03:12:08] Jim Sparks:  
 Well, you know, I I had I was having headaches that I thought were unrelated, or I was anyway. I was going. I had a I was getting migraines at one period. I don't get them anymore, and it was. I never got them most of my life, but there was like a six-month period where I was literally getting migraines. I went in for an MRI, and when the physician came out, that looked it over, he noticed that there were round balls or nodules in my nasal passage near you know the right deep inside there, like three of them. And look, again, I don't get overdramatic. I don't get over scared. I don't panic. I don't this and that. He said, he says, I'm not quite sure what it is. I think it's benign, but he says I'd like to keep an eye on that just to see what they do. Like to see if they grow or whatever. They just look a little strange to me. So this is what I came to to answer that question. I don't care.

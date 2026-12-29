@@ -2730,10 +2730,13 @@ Yes, sir.
 [02:03:19] Caller 33 (Corey):  
 630 K-, 630 KHOW. Yeah, it's kind of a let you know my prediction on the end of the earth.
 
-[02:03:25] Art Bell:  
+[02:03:28] Art Bell:  
 Ah, the way it will all end. Yes.
 
 [02:03:28] Caller 33 (Corey):  
+I think you're kind of-
+
+[02:03:31] Caller 33 (Corey):  
 I think you're kind of on the right point where you know where you said about the diseases. My opinion is it's all in the hands of mankind. Meaning, I think we're going to end the earth by terrorist attacks, violent hate crimes, that kind of thing, long before any meteor hits the earth or aliens attack us. That's my opinion on the end of the earth.
 
 [02:03:55] Art Bell:  

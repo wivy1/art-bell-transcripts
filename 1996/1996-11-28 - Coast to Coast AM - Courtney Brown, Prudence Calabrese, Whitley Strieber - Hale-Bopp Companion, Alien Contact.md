@@ -254,7 +254,10 @@ Our internet site is www.farsight, F-A-R-S-I-G-H-T, dot org, O-R-G. And the poin
 That's what the whole show is about. Yes, the world is about to cave in on you, doctor, since you are the holder of the information. For now, in other words, you know the university professor's name. I don't, by the way. So don't anybody come after me. I don't know his name, and don't want to know right now. But he will come forward, in all probability, next week. You spoke with him at some length, did you not?
 
 [00:29:52] Courtney Brown:  
-We here have been in contact with him and have had hours and hours of contact with him, going over all of the stuff. He's been very generous with his time, explaining and generous with some, not all, of his evidence. And it's not just his evidence. Astronomers never work alone.
+We here have been in contact with him and have had hours and hours of contact with him, going over all of the stuff. He's been very generous with his time, explaining and generous with some, not all, of his evidence. And it's not just his evidence. Astronomers never work
+
+[00:30:13] Art Bell:  
+Alone.
 
 [00:30:13] Courtney Brown:  
 Alone, they have huge, they have big teams that they do things. And this person, if you want to use the word you used before, among the astronomical community is in the top of the heap. He's the best of the best. He is. He's been in the teams. Prudence will tell you more about it. But he's a true pioneer. He's been involved with successful efforts to discover planets around distant solar systems. He's the best of the best, and Prudence will tell you more about him without giving an identification of him. We'll tell you more about We know now, and we recognize that all the listeners are still saying, but we still have to believe Courtney Brown, Prudence Calabrese. We still have to believe the Farsight Institute, and we say we recognize that's true, but we are telling you now that on our side, as researchers, as scientists, we have received received the corroboration, the verification that indeed what at least a significant amount of information that we have put up on the website, on our results from Hale-Bopp are indeed true. It may be that all the other results are true as well. We just haven't received confirmation from everything. There's only so much an astronomer has access to. I mean, telescopes, radio, and light. But that was sufficient to verify that in fact we were absolutely correct. The object is under artificial control. It is.
@@ -677,7 +680,10 @@ I'm here, Art.
 Good. She is in Atlanta, and I'm going to give you a little bit of raw reaction that we're getting from the audience. Okay. For example, Art, we at the IR, the Art Bell IRC channel, are all just about saying this must be definitely a hoax, simply because of the moral necessity of showing the photographs on the net, grossly outweighing the need for one man's reputation. If this were me, I would with no question post these and show the world the proof of the existence of others. If not, this will just become another Roswell. Let's address that. Number one, what are the moral imperatives? This is very serious information, Prudence, and what are the moral imperatives? Is this man's reputation more important than getting this out right away? I've got the photographs. You've got them. Professor Brown has got them. Just about everybody's got them, and we're not releasing them. So we really need to address that. Where are the moral imperatives?
 
 [01:04:17] Prudence Calabrese:  
-Well, it's always a tough call to make, and it's something that journalists, for example, have to do all the time because they have all sorts of sources that that are secret that they do not disclose because of what could potentially happen to the source. But sometimes a journalist will come up with a piece of information from a source that he or she doesn't want to disclose, and they feel that this information is so important that they need to put it out there right away. No matter what.
+Well, it's always a tough call to make, and it's something that journalists, for example, have to do all the time because they have all sorts of sources that that are secret that they do not disclose because of what could potentially happen to the source. But sometimes a journalist will come up with a piece of information from a source that he or she doesn't want to disclose, and they feel that this information is so important that they need to put it out there right away.
+
+[01:04:47] Art Bell:  
+No matter what. Yeah.
 
 [01:04:48] Prudence Calabrese:  
 No matter what. And one of the reasons for doing this is the hope that other people with this same type of information will come forward, because then they'll feel that they're not alone. So that's one of our hopes: is that other scientists out there who have observed strange things with Hale-Bopp will come forward after hearing this information.
@@ -764,10 +770,13 @@ That's correct.
 And so this is coming from another unidentified, but reliable source. I'll put a question mark at the end of that.
 
 [01:09:42] Prudence Calabrese:  
-Yeah, we believe it's a reliable source. We this is someone who's unknown to us, but that's known to this astronomer, and apparently it is a professional, a degree professional who has tracked this signal on two different occasions, and I believe that they're now trying to decode it.
+Yeah, we believe it's a reliable source. We this is someone who's unknown to us, but that's known to this astronomer, and apparently it is a professional, a degree professional who has tracked this signal on two different occasions, and I believe that they're now trying to
+
+[01:10:03] Art Bell:  
+Decode it.
 
 [01:10:04] Prudence Calabrese:  
-Decode it exactly.
+Decode it, exactly.
 
 [01:10:05] Art Bell:  
 So they obviously have tapes of this.
@@ -1190,7 +1199,7 @@ I'm calling from Santa Fe, New Mexico.
 Yes.
 
 [01:37:52] Caller 4:  
-Jim, turn it on. I would like to give some information on what I have remote viewed about the companion that is traveling with Hale-Bopp.
+Jim, turn it off. I would like to give some information on what I have remote viewed about the companion that is traveling with Hale-Bopp.
 
 [01:38:02] Art Bell:  
 Where did you train for remote viewing?
@@ -1453,7 +1462,7 @@ Hello. This is Chris from Port Townsend, Washington.
 Yes, sir.
 
 [01:53:49] Caller 8 (Chris):  
-I'm calling only for the first part to talk about a caller you had before the last break that spoke that she could remote you.
+I'm calling only for the first part to talk about a caller you had before the last break that spoke that she could remote view.
 
 [01:53:57] Art Bell:  
 Yes.
@@ -1720,13 +1729,7 @@ Yeah.
 Of a gray.
 
 [02:22:11] Whitley Strieber:  
-Of an a.
-
-[02:22:11] Art Bell:  
-Yeah,
-
-[02:22:12] Whitley Strieber:  
-Absolutely.
+Of an a- yeah, absolutely.
 
 [02:22:12] Art Bell:  
 All right. I just got this, Whitley, and I want you to listen to it. Then we'll talk about the photograph. It's on my web page, by the way, if you want to see it. As a graphics expert with five years' experience in high-end image manipulation software, I took the liberty of digitally enhancing Whitley's gray, in quotes, alien picture in an attempt to glean more information about the image, because the photograph on your website was compressed for the web, either by GIF or JPEG, probably I was not able to absolutely ascertain the validity of the photo. However, using enlargement and high contrast pass techniques, I am able to ascertain the following from the photograph: one, the lighting gradients indicate that the light source is emanating from a single bright point, such as a flash, that it is roughly at the gray's eye level and roughly 3 to 4 feet away. Two, the reflection in the dark eyes appears to be the source of light spoken of above. Three, the pixel value intensity of the reflection in the dark eyes, indicates the eyes have an unusually high reflectivity, well above 95%. The shape of the reflection in the eyes suggests that the shape of the eyes are very evenly curved. Four, although the picture has JPEG and GIF compression artifacts, the actual grain of the photograph appears to be random. This does indicate that the source, the picture, was most likely originally chemically developed. In other words, not digitally created or manipulated. So there, you've got a professional rendering on that photograph. What can you tell us about that photograph, Whitley?
@@ -2227,16 +2230,16 @@ Yeah, but in the end, this is not about Mr. President. It's about Bill.
 It isn't. It's about Bill. And fortunately, when you look at the big picture, the great majority of people are going to be handling this, and a very small minority in very good suits are going to be terrified.
 
 [03:09:34] Art Bell:  
-All right. Well, it's not just a metaphor. The government is real, and they do have real powers. Real
+All right. Well, it's not just a metaphor. The government is real, and they do have real powers.
 
 [03:09:39] Whitley Strieber:  
-Powers and real problems.
+Real powers and real problems.
 
 [03:09:41] Art Bell:  
-And how do you suspect they will react? Not well, obviously. Well,
+And how do you suspect they will react? Not well, obviously.
 
 [03:09:46] Whitley Strieber:  
-I think it was two summers ago. Laurance Rockefeller took Clinton and his and Hillary out to his ranch and sat them down and said, "What is going on here?" And they replied to him, "We don't want to talk about it again. Don't bring it up anymore." And that was that. And that is not that they have to do something.
+Well, I think it was two summers ago. Laurance Rockefeller took Clinton and his and Hillary out to his ranch and sat them down and said, "What is going on here?" And they replied to him, "We don't want to talk about it again. Don't bring it up anymore." And that was that. And that is not that they have to do something.
 
 [03:10:11] Art Bell:  
 Let me be clear, Laurance Rockefeller. You say,
@@ -2310,11 +2313,11 @@ Hello, John.
 [03:13:58] Caller 15 (John):  
 How you doing tonight?
 
-[03:13:59] Art Bell:  
-Very good. Or
+[03:13:59] Whitley Strieber:  
+Very good.
 
-[03:14:00] Caller 15 (John):  
-At least in the morning here.
+[03:13:59] Caller 15 (John):  
+Or at least in the morning here.
 
 [03:14:01] Art Bell:  
 Yes.
@@ -2353,10 +2356,10 @@ Well, don't send me anything that's classified.
 All right, I got you. As for the show tonight, really, really interesting about this object. I'm not quite sure what it is. And as for the people who are involved in this case, I mean, we're talking about something that that is unknown and has some intelligence. I'm a little bit lost right now with this because I haven't looked into this or heard any of this. And
 
 [03:15:19] Whitley Strieber:  
-You probably have about as much information as everybody else
+You probably have about as much information as everybody else does.
 
-[03:15:22] Caller 15 (John):  
-Does. But I'm trying to understand exactly. I mean, does this has to do with also the possibility of people involved with abduction cases?
+[03:15:24] Caller 15 (John):  
+But I'm trying to understand exactly. I mean, does this has to do with also the possibility of people involved with abduction cases?
 
 [03:15:34] Whitley Strieber:  
 We have no idea if it's connected.

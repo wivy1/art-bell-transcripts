@@ -221,10 +221,22 @@ Cows, yes.
 Last cow put down. Whoppers no longer offered at $19.99.
 
 [00:23:47] Art Bell:  
-I suppose by then they might be. Huh. I would think so.
+Nineteen ninety-nine. I suppose by then they might be.
 
 [00:23:50] Caller 4 (Eric):  
-Fries for about $6.95. Secondly, Art, you've done quite a bit of study revolving the pyramids. Yes. In fact, you're probably one of the only few people that's actually lied in the sarcophagus, which I caught the picture back a couple years ago.
+Oh, I would think so.
+
+[00:23:51] Art Bell:  
+Fries for about $6.95.
+
+[00:23:51] Caller 4 (Eric):  
+Secondly, Art- Secondly, Art, you've done quite a bit of study revolving the pyramids.
+
+[00:24:01] Art Bell:  
+Yes.
+
+[00:24:01] Caller 4 (Eric):  
+In fact, you're probably one of the only few people that's actually lied in the sarcophagus, which I caught the picture back a couple years ago.
 
 [00:24:08] Art Bell:  
 You saw that photo, huh?

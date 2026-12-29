@@ -694,8 +694,8 @@ Another important critical element is silicon. So, anyway, that's one thing. The
 [00:31:34] Art Bell:  
 And in the field version,
 
-[00:31:37] Richard C. Hoagland:  
-Field version, it's 21 billion and change.
+[00:31:36] Richard C. Hoagland:  
+In the field version, it's 21 billion and change.
 
 [00:31:42] Art Bell:  
 Oh, really?
@@ -1142,7 +1142,7 @@ Precisely.
 And those three planets, in ancient traditions, there's a long history in some traditions suggesting that's actually our original home, if we can say that without even having laid the foundation.
 
 [00:57:05] Art Bell:  
-No, we can say that.
+No, we can say that honestly.
 
 [00:57:07] Gregg Braden:  
 And I think that says volumes right there, and we probably will tie back into that in just a little while. The image of the body itself, and I heard Richard's program from last night. One was called the pinhead image, and one was the larger.
@@ -1895,16 +1895,16 @@ Okay. What this is now that we've spoken about NASA's VP8 analyzer, and we've ta
 Right,
 
 [02:24:49] Gregg Braden:  
-And the image you're looking at is the result of that experiment. And what it's showing very clearly is that the image is not truncated; that there is a tremendous amount of information that is contained in that shroud. It could not be painted. It could not be hoaxed. It's not body oils. And very interesting, scientists I'm working with right now, and from the 1978 Shroud of Turin research project, that's a STURP study, are saying that they're rather than saying what the shroud is, what they're saying right now is that there is no scientific evidence that prevents the shroud from being authentic, and the dating fiasco. I think that's a subject of an entirely different program. But we know that there were tremendous errors in the dating process, and I believe that shroud will probably be redated sometime in the next year or so. I think the church will allow that. But so what that image is showing that there is there are quantum implications and holographic principles that are embodied in the face of the image of the shroud, and there are other images where the entire body, Art, has been run through the VP-8 analyzer. So we know a tremendous amount about the man in the shroud from this VP-8 analyzer. We know he was five feet eleven inches tall. He weighed about 178 pounds. Tremendous amount of blood on the shroud. It's human type AB positive, and from that we can infer just tremendous amounts of information about the man in the shroud. And but
+And the image you're looking at is the result of that experiment. And what it's showing very clearly is that the image is not truncated; that there is a tremendous amount of information that is contained in that shroud. It could not be painted. It could not be hoaxed. It's not body oils. And very interesting, scientists I'm working with right now, and from the 1978 Shroud of Turin research project, that's a STURP study, are saying that they're rather than saying what the shroud is, what they're saying right now is that there is no scientific evidence that prevents the shroud from being authentic, and the dating fiasco. I think that's a subject of an entirely different program. But we know that there were tremendous errors in the dating process, and I believe that shroud will probably be redated sometime in the next year or so. I think the church will allow that. But so what that image is showing that there is there are quantum implications and holographic principles that are embodied in the face of the image of the shroud, and there are other images where the entire body, Art, has been run through the VP-8 analyzer. So we know a tremendous amount about the man in the shroud from this VP-8 analyzer. We know he was five feet eleven inches tall. He weighed about 178 pounds. Tremendous amount of blood on the shroud. It's human type AB positive, and from that we can infer just tremendous amounts of information about the man in the shroud. And it may-
 
 [02:26:26] Art Bell:  
-Just to nail this down, so I know, no pun intended, that blood is not got recoverable DNA, does it?
+But just to nail this down, so I know, no pun intended, that blood is not got recoverable DNA, does it?
 
 [02:26:36] Gregg Braden:  
 It has fragment of DNA,
 
 [02:26:37] Art Bell:  
-Right?
+Right. Fragmented.
 
 [02:26:38] Gregg Braden:  
 And in 1978, the way the blood was lifted from the shroud, the DNA, the science of DNA was not very advanced in 1978. DNA forensics analysis,

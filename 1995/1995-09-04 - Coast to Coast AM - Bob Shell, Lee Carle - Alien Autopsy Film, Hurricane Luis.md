@@ -621,7 +621,13 @@ Oh yeah.
 You know, I- you told me at the beginning of the show you were once CIA for a short time, and that that is not relevant to this at all. But maybe, maybe you can comment on that aspect of it. In other words, having been on the inside, is that something that you would consider likely or not? I
 
 [00:34:29] Bob Shell:  
-I don't consider it likely. I consider it possible. Possible. I'd say it's fairly remote because I think there would be easier ways to scare the Russians and in more productive ways. So I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
+I don't consider it likely. I consider it possible.
+
+[00:34:32] Art Bell:  
+Possible.
+
+[00:34:33] Bob Shell:  
+I'd say it's fairly remote because I think there would be easier ways to scare the Russians and in more productive ways. So I don't really know how likely that scenario is. I think it fits pretty low on the likelihood scale at this point.
 
 [00:34:47] Art Bell:  
 Well, I would have to agree because we were at, obviously, the beginning of the nuclear age, and if you wanted to scare the Russians, we had some pretty real things to scare them with.
@@ -1398,7 +1404,11 @@ No. They came in a highly sophisticated craft, but we don't know if they built t
 [01:20:02] Caller 7:  
 I see. So maybe they're not that intelligent.
 
-Maybe anyway, if they had any reasonable, how do we say reconnaissance of the Earth, then they could have. You know, we just had World War II, and, you know that was very, very brutal war. Certainly, if they had any reconnaissance of us, they would have known we were brutal individuals.
+[01:20:05] Art Bell:  
+Maybe.
+
+[01:20:05] Caller 7:  
+Anyway, if they had any reasonable, how do we say, reconnaissance of the Earth, then they could have. You know, we just had World War II, and, you know that was very, very brutal war. Certainly, if they had any reconnaissance of us, they would have known we were brutal individuals.
 
 Having known that, then it looks like there would have been some sort of contingency for a crash scenario on their part. You know, what to do in this situation? Should we crash? Should we be shot down? It seems to me that merely they're laying up against their ship, crying, clutching something. That would seem to me to be more of a- not a primitive. You know, it seems very primitive to me.
 
@@ -1601,7 +1611,13 @@ All right. Well, my answer to that would be no, because while you might certainl
 Well, it's a little bit outside of the realm of something I can comment on as an expert, because it doesn't seem likely to me. And there have been these suggestions from the very beginning that this is a human suffering from some rare genetic disorders. But the particular combination of disorders you'd have to have to create something this bizarre is just mind-boggling. And then to create- to have three of them with exactly the same set of genetic disorders is just out of the question, I would think.
 
 [01:34:10] Art Bell:  
-The numbers would be big in your work with the FBI or any other government agency? Have you had occasion to previously analyze film of a dissection or of medical things?
+The numbers would be big.
+
+[01:34:12] Bob Shell:  
+Right.
+
+[01:34:12] Art Bell:  
+In your work with the FBI or any other government agency, have you had occasion to previously analyze film of a dissection or of medical things?
 
 [01:34:30] Bob Shell:  
 Not, not in connection with any of the government agencies. I have done this sort of thing for some police departments and that sort of thing.
@@ -1919,7 +1935,13 @@ Exactly.
 There's two possibilities there. The one possibility someone has suggested is this is something that our people put on the eyes to keep them from drying out prior to the autopsy, and that, that is a valid suggestion. Although I can't find anybody in the medical community who knows of a use of a material that looks like what we're seeing in this film.
 
 [01:54:09] Art Bell:  
-Clearly, the doctor seems to understand that it is just some sort of covering and just reaches down and plucks it off. Now, right. It was suggested this was not the first autopsy.
+Clearly, the doctor seems to understand that it is just some sort of covering and just reaches down and plucks it off. Now,
+
+[01:54:18] Bob Shell:  
+Right.
+
+[01:54:18] Art Bell:  
+it was suggested this was not the first autopsy.
 
 [01:54:21] Bob Shell:  
 It was not chronologically. It was the second chronologically.
@@ -2701,7 +2723,13 @@ Yeah, I need more proof on these aliens. So I'm going to submit this idea. You k
 Yes,
 
 [02:44:38] Caller 21:  
-could these alien type people have been Nazi experiments, you know, genetic or something on humans? Well, they did a lot of in the war.
+could these alien type people have been Nazi experiments, you know, genetic or something on humans, which
+
+[02:44:45] Art Bell:  
+Well, they-
+
+[02:44:45] Caller 21:  
+they did a lot of in the war?
 
 [02:44:46] Art Bell:  
 They could have been, ma'am. Thank you. I look, it. I, I don't challenge anybody's faith, ma'am. And if you want to, I would never challenge a blind faith in God. That is your business. I, I. But I would say that it begins to sound like you're grasping at straws. You know, Mengele's trainees transferred to the U.S. constructing beings and that sort of thing. To me, at this point, with what we've heard, I'm sorry, but it seems far less logical to me than what appears to be obvious at the moment. This whole thing may turn out to be a big fake and fraud, but if it is, it's the biggest fake, the best done fraud ever perpetrated on the people of the world in the history of the world. So either way, it's a gigantic story. I'm not affirming that this was an alien. I'm leaning that way, but I'm not affirming it. Don't let your faith be shaken. Don't let this shake your faith. Don't feel the need to reach out and grasp for an explanation. Stand by your faith. That's all I can say. That's all I would say. And I'm not. I'm not here to trample on anybody's faith. Thank you very much. West of the Rockies, you're on the air.
@@ -2836,10 +2864,16 @@ All right
 at the map up there to figure out, you know, who was how close and where she's at? Nome is just as far as Fairbanks and Anchorage.
 
 [02:49:38] Art Bell:  
-Right, but KFAR in Fairbanks is on 660 on the dial with ten with 10,000 watts. Oh,
+Right, but KFAR in Fairbanks is on 660 on the dial
+
+[02:49:44] Caller 22:  
+Oh-
+
+[02:49:44] Art Bell:  
+with ten- with, with 10,000 watts.
 
 [02:49:46] Caller 22:  
-by the way, that's the thing I really enjoyed about it. I was tuning at about 9 o'clock Saturday night.
+Oh, by the way, that's the thing I really enjoyed about it. I was tuning at about 9 o'clock Saturday night.
 
 [02:49:52] Art Bell:  
 Yes, sir.
@@ -3047,8 +3081,8 @@ You have a good morning.
 
 And that's why I keep preaching to people about battery-operated radios. You don't realize what you need until you need it, and then of course, generally by then it's too late. But you need to have. I don't care where you are, Midwest, East Coast, Hurricane Country, Earthquake Country. You should have some kind of battery- battery-operated radio. You need to have the minimal survival items around the house: water, a portable water. You need to have some sort of emergency medical kit. This is not a guy in fatigues preaching to you about some great war that's coming. It's just that times are changing, and things are quickening, and prudent steps make sense. So take my advice and get yourself a decent radio, decent flashlight, decent emergency power. Do what you can do as you can do it. Be prepared. You know the old Boy Scout thing.
 
-[02:58:52] Art Bell:  
-Here, hi.
+[02:58:50] Art Bell:  
+East of the Rockies, you're on the air. Hi.
 
 [02:58:53] Caller 25:  
 Yeah, good morning, Art.
@@ -3204,7 +3238,13 @@ Oh, but that's still, believe me, that's a lot more than we had on before.
 Yes, I realize that, and I appreciate that.
 
 [03:03:49] Art Bell:  
-They, you see, they have a contractual obligation to go to another program at 3 a.m. in the morning. Now, right. Maybe one day that will change, but for now, to get be able to get Dreamland on and to be able to get, let's see, one, two, three, four hours of the program every night is a great improvement.
+They, you see, they have a contractual obligation to go to another program at 3 a.m. in the morning. Now,
+
+[03:03:55] Caller 26:  
+Right.
+
+[03:03:55] Art Bell:  
+maybe one day that will change, but for now, to get be able to get Dreamland on and to be able to get, let's see, one, two, three, four hours of the program every night is a great improvement.
 
 [03:04:08] Caller 26:  
 I totally agree with you. I have one of an idea on the alien thing. If you would like to hear it,
@@ -3531,10 +3571,10 @@ And that photographer not only would his name be known to government, but is a p
 Well, that's hard to believe. I mean, that that was such a big thing to have only one photographer.
 
 [03:14:14] Caller 29 (Ed):  
-There were over 50 cameras involved. But can I quote my reference here to you? It says his he's been interviewed in his book, and he says. Okay,
+There were over 50 cameras involved. But can I quote my reference here to you? It says his he's been interviewed in his book, and he says-
 
 [03:14:22] Art Bell:  
-Well, but you're building on a base that I'm unable to verify. I don't recall Bob Shell is having said that.
+Okay, well, but you're building on a base that I'm unable to verify. I don't recall Bob Shell is having said that.
 
 [03:14:28] Caller 29 (Ed):  
 Well, and maybe if you would like, I can give you the name that, uh, was

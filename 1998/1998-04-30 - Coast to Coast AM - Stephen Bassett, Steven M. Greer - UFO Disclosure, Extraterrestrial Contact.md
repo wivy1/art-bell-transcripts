@@ -2138,13 +2138,25 @@ Yeah,
 Or the credentials of the individual, the more it has to be fake. And if it's not, if it is refutable, then you simply refute it. The issue isn't one of evidence or even logic. It is the risk reward factor that every person and institution calculates equations that they run in their brain as they decide whether they want to contemplate this. And since it's not life and death at this moment, Now, if we are building up a militarized posture towards space, and if we are engaging these entities in a hostile way, that I will remind the audience again that all those Star Wars ray guns and stuff is all nonsense. You don't need those kinds of things to deal with planets that are being difficult. You simply use simple propulsion type technology, and you simply reroute a meteor the size of Montana and you plop it in the Pacific Ocean. So if we are doing that, then it could very well be life and death, and it's one of those things. It's like World War II and a lot of other things. Everything seemed fine until it wasn't, and then a nightmare descended.
 
 [03:11:10] Art Bell:  
-That's interesting. You would mention that because I've been tracking the Hollywood output with a reality and reality seems to either coincide with or conveniently precede Hollywood output. A big new movie coming out is called Deep Impact.
+Well, it's interesting you would mention that because I've been tracking the Hollywood output with a reality and reality seems to either coincide with or conveniently precede Hollywood output.
+
+[03:11:26] Stephen Bassett:  
+Yeah.
+
+[03:11:27] Art Bell:  
+A big new movie coming out is called Deep Impact.
 
 [03:11:29] Stephen Bassett:  
 Oh yeah,
 
 [03:11:30] Art Bell:  
-I have no further comment. First time in Meteor City this year, folks. Yeah, first-time caller line. You're on the air with Stephen Bassett and Art Bell. Hi.
+I have no further comment. First time -
+
+[03:11:32] Stephen Bassett:  
+It's Meteor City this year, folks, for whatever it's worth.
+
+[03:11:34] Art Bell:  
+First - yeah, first-time caller line. You're on the air with Stephen Bassett and Art Bell. Hi.
 
 [03:11:38] Caller 8 (Ian):  
 Hi, this is Ian from Calaveras County, California.

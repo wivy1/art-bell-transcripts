@@ -1563,8 +1563,8 @@ I live for the day.
 [03:17:31] Art Bell:  
 You do. Okay. Well, the day may come very soon. Then, in your life, you may not have to wait that long.
 
-[03:17:38] Paul Gunter:  
-I will. I wait with bated breath.
+[03:17:37] Paul Gunter:  
+Oh. I will. I wait with bated breath.
 
 [03:17:43] Art Bell:  
 Bated breath, perhaps slightly polluted, but bated. All right, Tom in Virginia, you are on the air.
