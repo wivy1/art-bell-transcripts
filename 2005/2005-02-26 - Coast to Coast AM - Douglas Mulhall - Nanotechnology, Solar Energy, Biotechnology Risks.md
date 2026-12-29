@@ -1055,7 +1055,7 @@ It's actually- it's just unbelievable news. Are you sure?
 You mean, am I sure that I'm reading it?
 
 [01:31:20] Art Bell:  
-Are you- Well, yes. Well, I'm sure you're reading it too. I'm not-
+Are you sure? Well, yes. Well, I'm sure you're reading it too. I'm not-
 
 [01:31:23] Douglas Mulhall:  
 I know. That's exactly why I phoned up the company because when I read this in one newspaper coming out of India, I thought, wait a minute.

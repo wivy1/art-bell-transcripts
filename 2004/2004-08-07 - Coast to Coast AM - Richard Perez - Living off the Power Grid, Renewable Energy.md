@@ -151,7 +151,7 @@ Well, that's you, but that's pretty common knowledge, really. I mean, you don't 
 Well, it just intrigues me because I never hear this ever mentioned on the news.
 
 [00:18:05] Art Bell:  
-Well, I'm afraid Art just doesn't want to hear about that.
+Well, I'm afraid Art just don't want to hear about that.
 
 [00:18:08] Caller 1:  
 Oh, well, okay, all right.
