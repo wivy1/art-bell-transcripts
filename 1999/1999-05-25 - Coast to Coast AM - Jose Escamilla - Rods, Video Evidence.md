@@ -1669,13 +1669,7 @@ Okay.
 Jose, what would happen if a person, while yawning, or perhaps singing with their mouth wide open, should inhale and swallow a rod?
 
 [01:37:51] Jose Escamilla:  
-They'll hit the high C.
-
-[01:37:53] Art Bell:  
-So
-
-[01:37:54] Jose Escamilla:  
-Hit that octave. I mean, my goodness, you know, I'd love video of that one. That's what I'm going to say.
+They'll hit the high C. They'll hit that octave. I mean, my goodness, you know, I'd love video of that one. That's what I'm going to say.
 
 [01:38:00] Art Bell:  
 Yeah. So you don't have any videos of people swallowing rods?

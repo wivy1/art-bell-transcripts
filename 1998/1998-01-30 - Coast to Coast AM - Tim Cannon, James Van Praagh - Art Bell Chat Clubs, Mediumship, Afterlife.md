@@ -2513,10 +2513,16 @@ Very good question.
 Yes, a very good question. And let me mention the first divorce. Remember, you're down here to learn lessons, okay? It might be karmic, which means you might have to come back from a past incarnation to work things out with that person. I was married, and I went through a divorce, and I knew I had to go through that marriage. I knew I had to, and I knew it when it was finished. It was finished. I learned as much as I could in that experience. It was time for me to move on, or her to move on. You're, you know, just because you're married doesn't mean you have to stay married your whole life. If you learned the lesson you're supposed to learn from that person as much as you can, it would hinder your growth if you stayed married.
 
 [02:02:14] Caller 14 (Dave):  
-But in the afterworld, right? What would the bonding of those souls be? Would you be right?
+But in the afterworld,
+
+[02:02:15] James Van Praagh:  
+Right.
+
+[02:02:15] Caller 14 (Dave):  
+What would the bonding of those souls be? Would you be-
 
 [02:02:17] James Van Praagh:  
-So let me. I'm going to go on to that. I've had many experiences where I've had sessions where I've had like children come. Their both parents have died. The parents were married for 50 or 60 years, and I would say to them, "Your mother and father are not together." And they say, "What are you talking about? They were loved, you know, 50 years, for God's sake." But no, they go to that level which is right for them, and when they've passed over, they're found that they were not at the same level. They might love each other, and that love still continues, but it doesn't mean they live together over there. You understand what I'm saying?
+Right. So let me- I'm going to go on to that. I've had many experiences where I've had sessions where I've had like children come. Their both parents have died. The parents were married for 50 or 60 years, and I would say to them, "Your mother and father are not together." And they say, "What are you talking about? They were loved, you know, 50 years, for God's sake." But no, they go to that level which is right for them, and when they've passed over, they're found that they were not at the same level. They might love each other, and that love still continues, but it doesn't mean they live together over there. You understand what I'm saying?
 
 [02:02:49] Caller 14 (Dave):  
 Yes, I do.

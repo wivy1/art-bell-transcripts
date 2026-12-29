@@ -121,10 +121,7 @@ It is 12 p.m. or should I say a.m.?
 12 a.m. That's pretty cool because it's 7:16 here.
 
 [00:16:47] Caller 2:  
-Oh wow.
-
-[00:16:48] Art Bell:  
-It's very early there.
+Oh wow. It's very early there.
 
 [00:16:50] Art Bell:  
 It's also very wrong, my friend. Absolutely wrong. It would have to be 12:16. Going like the wind, my friend. Not even a very good accent, frankly. As they go, so coming up in a moment is Loyd Auerbach. He should be an extremely interesting guest, and you, with your accent, ought to be ashamed of yourself. I'm Art Bell, this is Dark Matter.
@@ -669,8 +666,14 @@ And a lot of stuff came out of Russia that indicated the Russians were working o
 [01:02:05] Art Bell:  
 Okay.
 
-[01:02:05] Loyd Auerbach:  
-And there was research that was done according to the Russian generals who submitted this stuff, and there was a scientist involved in the project too. But the interesting thing that came up as I'm reading this, the scientist who's involved said, "Yes, we tested a lot of this stuff out, and none of it worked." So people, but people were still being encouraged by the government to try to invent psychotronic generators, and they would drop by the lab and they'd come to the reception desk and say, "I have a psychotronic generator. It works. You should test it and make use of it." I'm being a good you know good Soviet citizen, and they take the box and they say, "Thank you very much." And as soon as the person left, they'd toss it into a storeroom because none of them worked.
+[01:02:06] Loyd Auerbach:  
+And there was research that-
+
+[01:02:07] Art Bell:  
+All right.
+
+[01:02:07] Loyd Auerbach:  
+There was research that was done according to the Russian generals who submitted this stuff, and there was a scientist involved in the project too. But the interesting thing that came up as I'm reading this, the scientist who's involved said, "Yes, we tested a lot of this stuff out, and none of it worked." So people, but people were still being encouraged by the government to try to invent psychotronic generators, and they would drop by the lab and they'd come to the reception desk and say, "I have a psychotronic generator. It works. You should test it and make use of it." I'm being a good you know good Soviet citizen, and they take the box and they say, "Thank you very much." And as soon as the person left, they'd toss it into a storeroom because none of them worked.
 
 [01:02:44] Art Bell:  
 If you don't mind, let's define this. When you say psychotronic generator, is that right?
@@ -697,7 +700,13 @@ Right,
 Their heart or do things. So that's what we were hearing was coming out of Russia.
 
 [01:03:46] Art Bell:  
-Okay, okay. Was there any record at all of success? In other words, did anybody kill? Nobody killed a frog.
+Okay, okay. Was there any record at all of success? In other words-
+
+[01:03:53] Loyd Auerbach:  
+Not, not really.
+
+[01:03:53] Art Bell:  
+Did anybody kill- Nobody killed a frog.
 
 [01:03:57] Loyd Auerbach:  
 Well, these guys didn't talk about that. I did hear from another researcher that supposedly they did stop the heart of a frog, but it was only once. And it's like you know, we hear that we have this The Men Who Stare at Goats thing, right?
@@ -1534,10 +1543,7 @@ Well, well, first, when people talk about ghosts or seeing a ghost or having an 
 Right,
 
 [02:09:02] Loyd Auerbach:  
-And either at the moment of death or within a few days, it's usually within 48 to 72 hours, but it can be for a week or so. They report seeing him, seeing her, smelling their perfume. They report an encounter, and it's really kind of a last goodbye kind of encounter. It's I'm stopping by to say goodbye. That's thousands and thousands and thousands of people over. I mean, over the last 130 years of my field, it's tens of thousands, if not millions, of people who have these who we've actually that we've heard about. So many people have these experiences around the world. So you know, I'm with you on that for sure. And it may depend on the person and how many people they need to say goodbye to. And it's probably up to them, how long they stay.
-
-[02:09:46] Loyd Auerbach:  
-My friend Martin Caidin, who had done the PK work that I worked with, always kidded me. He ended up with terminal cancer. He outlasted what the Mayo Clinic said he would live by over a year and a half. He was pissed off at them for telling him how long he had to live, and he had always he said, "I'm going to come back and haunt you." And I kind of wish he did. And so after he died, I kind of you know expected him to see him or have an experience in the first couple days, and nothing happened. Nothing happened for a week. Week and a half goes by. I was driving to the Oakland airport early in the morning to fly up to Portland, Oregon, for some business. And my new car, the car was only a couple of months old, still smelled like a new car, filled up with the smell of stinky cigar smoke, which I recognized as his, and I felt a presence sitting in the passenger seat. And I, you know, had a conversation. I knew it was him, and I had a conversation, said my goodbyes, and it disappeared. This was at 7 o'clock in the morning. I get up to Portland. I call one of Marty's pilot friends, who I knew pretty well, who's living in New Jersey. I'd met the guy a bunch of times in Florida when I visited Marty, and as I say, "Hey, Bob, it's Loyd Auerbach," and he says, "Loyd, you must be psychic." And of course, I said, "Yes, I am." Well, why do you think that, Bob? He says, "Because Caidin was with me this morning," and he proceeded to talk about flying his Cessna at around ten o'clock in the morning Eastern time, about 10:10. His cockpit filled up with a smell of stinky cigar smoke, and he described exactly the same experience I had 10 minutes later than me. So it was 10:10 Eastern Time, which is 7:10 Pacific. And then he said he had spoken to another pilot friend of Marty's, who apparently at 10:20 Eastern Time had the exact same experience. And over the next couple of weeks, Bob and I spoke to a number of other people. It was probably a couple dozen people had the exact experience, either in a car or in a plane.
+And either at the moment of death or within a few days, it's usually within 48 to 72 hours, but it can be for a week or so. They report seeing him, seeing her, smelling their perfume. They report an encounter, and it's really kind of a last goodbye kind of encounter. It's I'm stopping by to say goodbye. That's thousands and thousands and thousands of people over. I mean, over the last 130 years of my field, it's tens of thousands, if not millions, of people who have these who we've actually that we've heard about. So many people have these experiences around the world. So you know, I'm with you on that for sure. And it may depend on the person and how many people they need to say goodbye to. And it's probably up to them, how long they stay. My friend Martin Caidin, who had done the PK work that I worked with, always kidded me. He ended up with terminal cancer. He outlasted what the Mayo Clinic said he would live by over a year and a half. He was pissed off at them for telling him how long he had to live, and he had always he said, "I'm going to come back and haunt you." And I kind of wish he did. And so after he died, I kind of you know expected him to see him or have an experience in the first couple days, and nothing happened. Nothing happened for a week. Week and a half goes by. I was driving to the Oakland airport early in the morning to fly up to Portland, Oregon, for some business. And my new car, the car was only a couple of months old, still smelled like a new car, filled up with the smell of stinky cigar smoke, which I recognized as his, and I felt a presence sitting in the passenger seat. And I, you know, had a conversation. I knew it was him, and I had a conversation, said my goodbyes, and it disappeared. This was at 7 o'clock in the morning. I get up to Portland. I call one of Marty's pilot friends, who I knew pretty well, who's living in New Jersey. I'd met the guy a bunch of times in Florida when I visited Marty, and as I say, "Hey, Bob, it's Loyd Auerbach," and he says, "Loyd, you must be psychic." And of course, I said, "Yes, I am." Well, why do you think that, Bob? He says, "Because Caidin was with me this morning," and he proceeded to talk about flying his Cessna at around ten o'clock in the morning Eastern time, about 10:10. His cockpit filled up with a smell of stinky cigar smoke, and he described exactly the same experience I had 10 minutes later than me. So it was 10:10 Eastern Time, which is 7:10 Pacific. And then he said he had spoken to another pilot friend of Marty's, who apparently at 10:20 Eastern Time had the exact same experience. And over the next couple of weeks, Bob and I spoke to a number of other people. It was probably a couple dozen people had the exact experience, either in a car or in a plane.
 
 [02:11:36] Art Bell:  
 Okay, I have a question for you. You said you had a conversation with him.
@@ -2107,10 +2113,7 @@ You've been most generous. Third question: Is there any evidence of any psychic 
 Oh.
 
 [02:54:37] Loyd Auerbach:  
-Well, definitely animals.
-
-[02:54:38] Loyd Auerbach:  
-Yeah, I mean, people have definitely had real encounters with their ghosts, ghosts of their deceased pets and such. And there's, you know, I have to take every pet psychic or animal psychic with a grain of salt because I mean, I don't believe that my animals are thinking in complete sentences, frankly. But there definitely is there's literature that goes back actually the late 1900s, late actually 19th century with animal ghosts and animal encounters and such. And there's also those incidences of animals trailing people who have moved their owners who were accidentally left them behind or on purpose left them behind across the country and being able to show up 3,000 miles later at the new house with no and the family flew there, you know, so there's nothing that could have followed in that way. So there's some form of psychic trailing you might say that's going on with that. You know, we don't know what to do about when people say that they're in communication with extraterrestrials because we can't prove it one way or the other. There's no way for us to do anything with that.
+Well, definitely animals. Yeah, I mean, people have definitely had real encounters with their ghosts, ghosts of their deceased pets and such. And there's, you know, I have to take every pet psychic or animal psychic with a grain of salt because I mean, I don't believe that my animals are thinking in complete sentences, frankly. But there definitely is there's literature that goes back actually the late 1900s, late actually 19th century with animal ghosts and animal encounters and such. And there's also those incidences of animals trailing people who have moved their owners who were accidentally left them behind or on purpose left them behind across the country and being able to show up 3,000 miles later at the new house with no and the family flew there, you know, so there's nothing that could have followed in that way. So there's some form of psychic trailing you might say that's going on with that. You know, we don't know what to do about when people say that they're in communication with extraterrestrials because we can't prove it one way or the other. There's no way for us to do anything with that.
 
 [02:55:35] Art Bell:  
 All righty. What about evil entities?
@@ -2284,10 +2287,10 @@ Yes, sir, I am.
 Okay, turn your audio down just a little bit because you're distorting.
 
 [03:09:38] Caller 10 (Bram):  
-Okay, let me bump that down a bit there. Okay,
+Okay, let me bump that down a bit there. Okay.
 
-[03:09:41] Art Bell:  
-Way better. Yes.
+[03:09:40] Art Bell:  
+That's way better. Yes.
 
 [03:09:42] Caller 10 (Bram):  
 Okay, so I have a question for your guest. Okay, we all know that a ghost is supposedly a the you know the disembodied spirit of a person. But what happens for those kinds that are non sentient? You know, the kind that seem to appear at a specific time in a specific location. They do an action and they disappear and they don't interact with other people. What do you think those are? You think they're like a quantum echo or something like this?

@@ -1210,11 +1210,14 @@ All right.
 [01:23:38] Gillian Holloway:  
 You're welcome.
 
-[01:23:39] Art Bell:  
-Bye, bye, Sean. Yes, thank you for making the call.
+[01:23:38] Art Bell:  
+Thank you.
 
-[01:23:41] Art Bell:  
-Let's go all the way to Australia because I know this is Jazmunda.
+[01:23:38] Gillian Holloway:  
+Bye-bye, Sean.
+
+[01:23:39] Art Bell:  
+Yes, thank you for making the call. Let's go all the way to Australia because I know this is Jazmunda.
 
 [01:23:47] Caller 4 (Jazmunda):  
 Hi, Art.
@@ -1838,10 +1841,13 @@ So if you want to have a dream like that again, there's no special key to it. I'
 Yeah, that's not a common request, but I think that you could, you know, just ask for your dreams to have more of an edge, and that would be a place to start. If you wanted to look at some of your edgy material.
 
 [01:52:20] Art Bell:  
-Yeah, I see. Well, this show, fall asleep with this show, should do the job.
+Yeah, I see. Well, this show, fall asleep with this show, should do the job. Scott.
+
+[01:52:26] Gillian Holloway:  
+Yeah.
 
 [01:52:26] Art Bell:  
-Scott. Hello, Scott on Skype.
+Hello, Scott on Skype.
 
 [01:52:29] Caller 12 (Scott):  
 Hey, great show. I'm glad I don't have the dreams of the last guy.
@@ -2299,25 +2305,37 @@ Exactly.
 It's when dreams recur over the lifespan, then they're more about an enduring question that we're trying to solve. We're trying to find the answer to a puzzle that we're taking with us throughout our life. So it doesn't mean it's something real, real bad by any means, but it does mean it's something that it's worth your while if you could resolve it. It would improve matters. So the discovery of something in a house that leads to a room or something that's unusual-that's a very, very common theme. And we believe that the house represents yourself and your life, and this secret thing represents something in your life that you would be better off to bring out into the light of day. Again, it's usually not a secret skeleton in your closet. It's just usually something that's been relegated to the margins because we get really busy and we've learned how to cope in a certain way. So it might help to think about your life for the last 20 years, and if there's a question that you just haven't had time to deal with, it's usually a matter of time and priorities, not a matter of horrific secrets.
 
 [02:15:03] Caller 16 (Andrew):  
-Certainly,
+Certainly.
 
 [02:15:04] Art Bell:  
-Okay,
+Okay?
+
+[02:15:04] Gillian Holloway:  
+Okay?
 
 [02:15:04] Caller 16 (Andrew):  
-Okay. Thank you.
+Thank you.
 
 [02:15:06] Gillian Holloway:  
-All right. Thanks for calling.
+All right.
+
+[02:15:06] Art Bell:  
+Right.
+
+[02:15:06] Gillian Holloway:  
+Thanks for calling.
 
 [02:15:07] Art Bell:  
-You're very welcome.
+You're very welcome. Let's go here, I guess, to Portland, Oregon, KXL territory. Hi.
 
-[02:15:08] Art Bell:  
-Let's go here, I guess, to Portland, Oregon, KXL territory.
+[02:15:13] Caller 17:  
+Hi, Art. How's it going?
 
-[02:15:14] Caller 17:  
-It's going well. I have a question. I had a few dreams where it is a reoccurring or stacking-up dream where I'm in one dream and it leads into the next and the next, but it's by traumatic endings. Like, say, I had the one where like you're in a car with somebody and they crash and then you go flying and then you hit something, but instead of waking up, you wake up in the dream into another dream, and then it goes into like I'm drowning or I'm underwater, and I am navigating, and it's like my family's there and it's like my friends and all this stuff, but it goes into like five dreams in one dream.
+[02:15:14] Art Bell:  
+It's going well.
+
+[02:15:17] Caller 17:  
+I have a question. I had a few dreams where it is a reoccurring or stacking-up dream where I'm in one dream and it leads into the next and the next, but it's by traumatic endings. Like, say, I had the one where like you're in a car with somebody and they crash and then you go flying and then you hit something, but instead of waking up, you wake up in the dream into another dream, and then it goes into like I'm drowning or I'm underwater, and I am navigating, and it's like my family's there and it's like my friends and all this stuff, but it goes into like five dreams in one dream.
 
 [02:16:02] Art Bell:  
 Holy mackerel!
@@ -2352,8 +2370,8 @@ Thank you.
 [02:18:20] Art Bell:  
 Thank you. All right. So let's go to. Is it Ren? Is that correct? Hello, Ren.
 
-[02:18:30] Caller 18 (Ren):  
-Ren.
+[02:18:29] Caller 18 (Ren):  
+Yes. Ren.
 
 [02:18:31] Art Bell:  
 R E N is Ren, right?

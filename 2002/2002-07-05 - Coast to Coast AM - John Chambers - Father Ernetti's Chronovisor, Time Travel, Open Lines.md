@@ -1855,11 +1855,14 @@ There's another wall at 2012.
 [02:03:54] Caller 15 (Robert):  
 The end of the Mayan calendar.
 
-[02:03:55] Caller 15 (Robert):  
+[02:03:55] Art Bell:  
 Yes.
 
-[02:03:55] Art Bell:  
-Huh. Is there any detail with regard to particularly the future that you can tell me?
+[02:03:55] Caller 15 (Robert):  
+Yeah.
+
+[02:03:56] Art Bell:  
+Uh-huh. Is there any detail with regard to particularly the future that you can tell me?
 
 [02:04:07] Caller 15 (Robert):  
 Yes.

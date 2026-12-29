@@ -277,22 +277,16 @@ Texas.
 Mhm.
 
 [00:31:18] Art Bell:  
-All right. Well, okay.
+All right. Well, she's-
 
 [00:31:20] Caller 4 (Darlene):  
-There's a-
+Okay, there's a-
 
 [00:31:20] Art Bell:  
 She's a Kentucky girl, you know.
 
 [00:31:22] Caller 4 (Darlene):  
-Yeah, that's the best place to be from.
-
-[00:31:24] Art Bell:  
-Okay.
-
-[00:31:26] Caller 4 (Darlene):  
-In that there was some pages I had written that made no sense to me on some paper, and I wanted you to like let Richard Hoagland or one of them guys read it to make sense.
+Yeah, that's the best place to be from. Okay. In that there was some pages I had written that made no sense to me on some paper, and I wanted you to like let Richard Hoagland or one of them guys read it to make sense.
 
 [00:31:41] Art Bell:  
 I will see what I can do, but I guarantee you it's still there.
@@ -2626,6 +2620,9 @@ Yes.
 
 [03:11:33] Caller 13:  
 Did he say Armenia?
+
+[03:11:34] Whitley Strieber:  
+Yes.
 
 [03:11:34] Art Bell:  
 Yes.

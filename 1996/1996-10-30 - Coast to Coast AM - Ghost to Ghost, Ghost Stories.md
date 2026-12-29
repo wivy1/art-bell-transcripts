@@ -2496,10 +2496,10 @@ I could see around the room.
 And so then you began to sense light.
 
 [02:07:21] Caller 27 (Heather):  
-Yes. The light was too bright. We had a candle, you know, prerequisite for the Ouija board. Of course.
+Yes. The light was too bright. We had a candle, you know, prerequisite for the Ouija board.
 
-[02:07:26] Art Bell:  
-Yes.
+[02:07:25] Art Bell:  
+Of course. Yes.
 
 [02:07:27] Caller 27 (Heather):  
 We had a candle, and the light seemed so bright, even to me, myself, and the spirit was complaining about it being so bright, asking her to blow it out. And then she did, and as that happened, I look over to the side of the room and I see my father standing there, who died when I was 2 years old. So I go over to give my father a hug because you know I've never even actually known him.
@@ -3388,7 +3388,13 @@ Understood.
 [02:42:03] Caller 36 (Forrest):  
 So, about 20 or 30 miles down the road, as he was driving along, he spots another fellow standing alongside the road. This guy knew the area real well. He did not turn back on himself or get lost. He pulls over. Here we go again. The guy comes over the car. Officer rolls down the opposite window. The guy looks inside the patrolman's car, and he realizes it's the same guy.
 
-He looks at him. You know, it's kind of taken aback. Decides, hey, what's up with this? Gets out of his car, turns the lights on. You know, walks around the car, proceeds to want to interrogate this fellow further, and he's just gone. Gone. He's just not there.
+He looks at him. You know, it's kind of taken aback. Decides, hey, what's up with this? Gets out of his car, turns the lights on. You know, walks around the car, proceeds to want to interrogate this fellow further, and he's just gone.
+
+[02:42:43] Art Bell:  
+Gone.
+
+[02:42:43] Caller 36 (Forrest):  
+He's just not there.
 
 [02:42:45] Art Bell:  
 True story?
@@ -3592,10 +3598,10 @@ Oh, that's weird.
 And I have a 2-year-old myself, and I know that's like impossible, but she would go through these weird things that were going on. The she wouldn't. The kids would never wake up at night, a 5-year-old and 2-year-old, which I think is very odd myself because I have children.
 
 [02:51:15] Art Bell:  
-Yes.
+Yes. Yes.
 
 [02:51:17] Caller 39 (Marcy):  
-Yes. And several things would happen, and this you know grew more and more, and she grew more and more uneasy about babysitting there. And one night, she decided to give the children a bath because they really needed a bath. You know, the mother had changed, the kids had changed, the house had changed. Everything was kind of yuck, and so she gave the kids a bath. And she washed the little boy in the tub, and the little girl who was 2 years old was petrified of being washed, and she was washed in the sink because she could sit in there and it was easier for her to handle the little girl.
+And several things would happen, and this you know grew more and more, and she grew more and more uneasy about babysitting there. And one night, she decided to give the children a bath because they really needed a bath. You know, the mother had changed, the kids had changed, the house had changed. Everything was kind of yuck, and so she gave the kids a bath. And she washed the little boy in the tub, and the little girl who was 2 years old was petrified of being washed, and she was washed in the sink because she could sit in there and it was easier for her to handle the little girl.
 
 [02:51:50] Art Bell:  
 Okay, we've got to hurry.

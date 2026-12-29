@@ -379,7 +379,7 @@ That's all right.
 Although one time we did hear, I didn't talk about a shower once, but that was a little bit of a different story. But and the hybrids have to eat, whereas the gray aliens absorb nutrients through their skin, and most hybrids absorb nutrients through their skin. The ones who get more and more human have to eat through their mouths. So there's got to be food-like substance made for them, and when they come down here, they have to have already purloined, gotten clothes to make them look normal and average here. Usually taken from people's rooms, I must say. In one session I did, this guy recognized a shirt that had been missing from his closet, and there was this hybrid walking around with his shirt.
 
 [00:57:30] Art Bell:  
-Oh, wonderful!
+Holy mackerel!
 
 [00:57:31] David Jacobs:  
 Now that's only the only time that ever happened. But-

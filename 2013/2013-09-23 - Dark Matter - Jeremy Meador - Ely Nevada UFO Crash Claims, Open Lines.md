@@ -620,7 +620,13 @@ Don't email them to me. Email them to Keith Rowland, webmaster at `artbell.com`.
 All right, I'll send those.
 
 [01:01:50] Art Bell:  
-All you've got to do is put webmaster at `artbell.com`. Okay.
+All you've got to do is put webmaster at
+
+[01:01:54] Jeremy Meador:  
+Mm-hmm.
+
+[01:01:54] Art Bell:  
+`artbell.com`. Okay?
 
 [01:01:57] Jeremy Meador:  
 All right.
@@ -1238,7 +1244,13 @@ And am I speaking with Mister Art Bell?
 You are.
 
 [01:52:20] Caller 1 (Teresa Freilicher):  
-Oh, okay. I just sent you a message via the wormhole at explaining trying to tell you about an episode that happened in the late '50s. There were three of us: Mary Jane Robinson, her mother Dorothy Robinson, and myself. In rural Pennsylvania, Shippensburg, and we went shopping at a mall. Mary was getting ready to go to nursing school, and she was buying a few things. And the stores closed at ten, and we were coming back to Shippensburg. And Mary hated driving on the Interstate 81, so we always took the rural back roads. And it was a perfectly clear night, a million stars visible, and some moonlight, and it was just you know a lovely drive. And out of nowhere, there were these lights that came up behind us. And Mary thought somebody wanted to pass, and she put her arm up out and you know and said, "Pass." And she slowed down, and they didn't pass. And but they were close, and it was annoying her. So she stopped the car, and she said, she said, "I want to find out what's going on." And her mother said, "Mary, don't get out of this car. Don't just stop. Let them go. Ignore them." And she said, "No." She said, "Maybe something's wrong." Ever the caregiver, the nurse, Mary.
+Oh, okay. I just sent you a message via the wormhole.
+
+[01:52:28] Art Bell:  
+Ah.
+
+[01:52:28] Caller 1 (Teresa Freilicher):  
+And explaining, trying to tell you about an episode that happened in the late '50s. There were three of us: Mary Jane Robinson, her mother Dorothy Robinson, and myself. In rural Pennsylvania, Shippensburg, and we went shopping at a mall. Mary was getting ready to go to nursing school, and she was buying a few things. And the stores closed at ten, and we were coming back to Shippensburg. And Mary hated driving on the Interstate 81, so we always took the rural back roads. And it was a perfectly clear night, a million stars visible, and some moonlight, and it was just you know a lovely drive. And out of nowhere, there were these lights that came up behind us. And Mary thought somebody wanted to pass, and she put her arm up out and you know and said, "Pass." And she slowed down, and they didn't pass. And but they were close, and it was annoying her. So she stopped the car, and she said, she said, "I want to find out what's going on." And her mother said, "Mary, don't get out of this car. Don't just stop. Let them go. Ignore them." And she said, "No." She said, "Maybe something's wrong." Ever the caregiver, the nurse, Mary.
 
 [01:53:59] Art Bell:  
 So

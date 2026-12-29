@@ -98,10 +98,10 @@ We have a genuine mystery here. I just got a fax from Dean in Hawaii, and I'll r
 I am in Woodland Hills, California, a suburb of Los Angeles, which has not yet fallen into the ocean.
 
 [00:11:03] Art Bell:  
-And so we're all glad to hear. We're trying to track this. Not that it is your field, but well,
+And so we're all glad to hear. We're trying to track this. Not, not, not that it is your field, but-
 
 [00:11:09] Bruce Goldberg:  
-Actually, actually, this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe you could do a new book and call it The Art of Expose.
+Well, actually, actually, this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe you could do a new book and call it The Art of Expose.
 
 [00:11:25] Art Bell:  
 Yeah, no kidding.
@@ -416,13 +416,10 @@ All right.
 I will. And happy Thanksgiving to you and to everyone, and to all of our new radio stations.
 
 [00:37:43] Art Bell:  
-Indeed. And to you, Jim. Thank you very much. And both of you, take care. That's Linda Moulton Howe, and it's certainly good to have her on the program. Running very short on time for about, oh well, I don't know, several months now. Anyway, we've been telling you about the new currency that is on the way, North American. From
-
-[00:38:03] Art Bell:  
-The king.
+Indeed. And to you, Jim. Thank you very much. And both of you, take care. That's Linda Moulton Howe, and it's certainly good to have her on the program. Running very short on time for about, oh well, I don't know, several months now. Anyway, we've been telling you about the new currency that is on the way, North American-
 
 [00:38:15] Ross Mitchell (recording):  
-Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the seven zero two area code. Now again, here's Art Bell.
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First-time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. 727-1295 in the seven zero two area code. Now again, here's Art Bell.
 
 [00:38:46] Art Bell:  
 We have a genuine mystery here. I just got a fax from Dean in Hawaii, and I'll read it to you verbatim: "Aloha, Art. Just wanted to let you know, I've heard nothing about the 8.5 reported quake on Friday night, Saturday morning. Now I heard it via the ABC news feed. Yet when I called their office in New York, they denied making the report. I did hear it. So did many others. What was it? Any clues?" No, Dean. I've got and I saved on purpose the Reuters report that I got. You'll hear it on the show following this one as it came in from so many people. It is the oddest earthquake sort of you know you don't want to use the word cover up, but I'm telling you all right now something very weird occurred with the report of this quake. Incidentally, I did hear it after finishing the show Friday night, Saturday morning. I heard it on the Associated Press as well, so I've got it from at least four, three or four major news sources, and I've got it from all of you who you know heard it on so many sources. So I don't know what the deal is. I'm just a talk show host. I take reports. I've got news sources, and I've got all of you. So something occurred, and something's going on that they're not telling us about. I don't know what it is. When we come back, Dr. Bruce Goldberg. We all know that information. Dr. Bruce Goldberg, who is a dentist, a hypnotherapist, an author, a parapsychologist, he has written a book called "The Search for Grace." It was turned into a TV movie. I know a lot of you may have seen it. A very well-documented case of murder and reincarnation. Dr. Goldberg has a very wide, wide expanse of experience in these areas, and so let us go to Dr. Goldberg now, who is located. Let me find out where he is. Dr. Goldberg, where are you?
@@ -431,12 +428,10 @@ We have a genuine mystery here. I just got a fax from Dean in Hawaii, and I'll r
 Hi, I'm in Woodland Hills, California, a suburb of Los Angeles, which has not yet fallen into the ocean.
 
 [00:40:53] Art Bell:  
-And so we're all glad to hear. We're trying to track this. Not, not, not that it is your field, but well,
+And so we're all glad to hear. We're trying to track this. Not, not, not that it is your field, but-
 
 [00:41:00] Bruce Goldberg:  
-Actually,
-
-I think this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe, maybe you could do a new book and call it The Art of Expose.
+Well, actually, actually, this does fit in, and I'll show you how we can do this. We can all do a remote viewing last Friday night and see what happened. The I don't know what's going on with that either, because you told me that earlier this evening. I hadn't heard of it, but then again, I'm not a news hound. But maybe, maybe you could do a new book and call it The Art of Expose.
 
 [00:41:16] Art Bell:  
 Yeah, no kidding.
@@ -844,13 +839,13 @@ Fine.
 Yes, I am a prophetess, and I am very prophetic. I'm in L.A. Times, San Diego Union, U.S.A. Today, and the Blade Citizen. I saw Dr. Goldberg in March this year, and he is an excellent doctor. He is excellent. He told when he did the past life regression on me, it showed that I was a high priestess back in the Egyptian days.
 
 [01:07:37] Bruce Goldberg:  
-Oh, I remember that.
+Oh, I remember that. Yes, yes.
 
 [01:07:38] Caller 4 (Diane):  
-Yes, yes. Yes, and that also I was a singer, a lawyer, and also a judge.
+Yes, and that also I was a singer, a lawyer, and also a judge.
 
-[01:07:42] Bruce Goldberg:  
-You may have known. Oh, he was the electronic expert of my Atlanta.
+[01:07:44] Bruce Goldberg:  
+You may have known Art. He was the electronic expert of Atlantis.
 
 [01:07:48] Bruce Goldberg:  
 He was the one who caused the blowup for the last time it went down. But that's beside the point.
@@ -859,13 +854,13 @@ He was the one who caused the blowup for the last time it went down. But that's 
 Absolutely. I just went up to Washington D.C. here recently and was at United Nations conference. I'm also known as a visionary. And when we had some speakers up there, you know, FDR, they spoke about FDR and of course Elizabeth or Eleanor Roosevelt. And FDR was clairvoyant, and I saw several things as speakers were speaking there.
 
 [01:08:15] Bruce Goldberg:  
-You have a question, Diana.
+Did you have a question, Diane?
 
 [01:08:16] Caller 4 (Diane):  
 I beg your pardon?
 
 [01:08:17] Bruce Goldberg:  
-Did you have a question?
+Did you have a question now?
 
 [01:08:19] Caller 4 (Diane):  
 No, I just wanted to tell Art that I had seen you and that I there are definitely parallel universes. I do use your tapes, Doctor, and the ones for relaxation and also for you know for the you know going into a trance. I do that.

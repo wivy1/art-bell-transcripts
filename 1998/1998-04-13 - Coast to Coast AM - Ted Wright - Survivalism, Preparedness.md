@@ -1547,10 +1547,10 @@ We don't.
 Considering it's going to be right next to me at Yucca Mountain, in all probability, I'm really wild about hearing all this. Wildcard line, you're on the air with Ted Wright. Hello. Hello there.
 
 [01:43:54] Caller 11:  
-Yeah.
+Yeah, hi.
 
 [01:43:54] Art Bell:  
-Hi. Hi.
+Hi.
 
 [01:43:56] Caller 11:  
 Oh, it's the first-time caller line.
@@ -1559,7 +1559,7 @@ Oh, it's the first-time caller line.
 Well, whatever. You're on the wild card line. Doesn't matter, sir. You're on the air.
 
 [01:44:01] Caller 11:  
-This again, and we're you know 100 miles near Hanford.
+Okay. Yeah, I'm in Spokane, and we're, you know, 100 miles near Hanford.
 
 [01:44:04] Ted Wright:  
 Ah.
@@ -2771,7 +2771,13 @@ Yes.
 Yeah, this is Goldie from Courtenay, BC, and I was wondering if what you thought of Jerry Springer and his producers. Do you think that they're aliens? Because who else would let that kind of crap on TV?
 
 [02:37:05] Art Bell:  
-Well, I don't know. I don't watch Jerry Springer. I understand Jerry of recent days has made a vow to stop having. They have physical fights on that program, and he said he's going to try and stop that. I've never. I think I saw it on some CNN coverage, and you know they showed a little bit of Springer. I don't watch that stuff. I don't watch it. East of the Rockies, you're on the air. Hello. Hello. Turn your radio off, please.
+Well, I don't know. I don't watch Jerry Springer. I understand Jerry of recent days has made a vow to stop having. They have physical fights on that program, and he said he's going to try and stop that. I've never. I think I saw it on some CNN coverage, and you know they showed a little bit of Springer. I don't watch that stuff. I don't watch it. East of the Rockies, you're on the air.
+
+[02:37:33] Caller 24:  
+Hello.
+
+[02:37:34] Art Bell:  
+Hello. Turn your radio off, please.
 
 [02:37:36] Caller 24:  
 Oh yeah, okay, I got you. All right, Art Bell.
@@ -3362,7 +3368,7 @@ It might be.
 I mean, when you think about it, if you're God, it's one of the tools you have at hand.
 
 [02:54:12] Caller 32 (Doran):  
-Correct. Heard? I mean, is there any explanation on what these green meteors or whatever?
+Correct. Have you heard any- I mean, is there any explanation on what these green meteors or whatever?
 
 [02:54:20] Art Bell:  
 Well, look. The traditional explanation is that you know certain chemicals will burn certain colors as they enter the atmosphere, and I'm sure that is true for a majority of things that enter our atmosphere. Certain mineral or chemical will burn a certain color, but we are having a very unusual amount of green fireballs. And do I have an explanation for it? No. Am I suspicious? Yes. I think it's proper to call everything that we don't understand, but that we see, a meteor. No, I'm very much against that because you don't really know until you have recovered something, and you can see it's a rock, and then you can say, "Oh yeah, it's a meteor." See, here it is. Otherwise, you don't know what it is. First-time caller line, you're on the air. Hi.
@@ -3629,7 +3635,13 @@ Well,
 Only a couple of people.
 
 [03:02:35] Art Bell:  
-Well, let's find out. All right. All right. All right. I hereby declare my first-time caller line to be an Illuminati line. Let's test the theory. Are there any Illuminati members out there? Particularly members that would like to tell all. If you are a member of the Illuminati, call now. Area code 702-727-1222. Illuminati members only. Now this requires the cooperation of the audience. All right, we're going to test and see if there are any Illuminati out there. I promised to do this for a while, so why not now? See, it's ringing now. Do you suppose that's an Illuminati guy on there or gal? Let's find out. Hello there, on my Illuminati line, you're on the air. Hello. See, it's not an Illuminati person. Somebody just doing it. Try again. On my Illumina, no. See, they hung up. See, that's why I have a hard time with these things. Try it again. On my Illuminati line, you're on the air. Hello.
+Well, let's find out. All right?
+
+[03:02:41] Caller 35:  
+All right.
+
+[03:02:41] Art Bell:  
+All right. I hereby declare my first-time caller line to be an Illuminati line. Let's test the theory. Are there any Illuminati members out there? Particularly members that would like to tell all. If you are a member of the Illuminati, call now. Area code 702-727-1222. Illuminati members only. Now this requires the cooperation of the audience. All right, we're going to test and see if there are any Illuminati out there. I promised to do this for a while, so why not now? See, it's ringing now. Do you suppose that's an Illuminati guy on there or gal? Let's find out. Hello there, on my Illuminati line, you're on the air. Hello. See, it's not an Illuminati person. Somebody just doing it. Try again. On my Illumina, no. See, they hung up. See, that's why I have a hard time with these things. Try it again. On my Illuminati line, you're on the air. Hello.
 
 [03:03:52] Caller 36:  
 Yes.

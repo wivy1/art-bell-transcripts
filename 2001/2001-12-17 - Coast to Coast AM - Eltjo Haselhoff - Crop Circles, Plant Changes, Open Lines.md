@@ -362,7 +362,13 @@ Ho- smokes.
 Yeah, they were all busy with him.
 
 [00:34:17] Art Bell:  
-Yeah, but you went code blue there. They had to be paying attention to you.
+Yeah, but you went code blue there. They had
+
+[00:34:19] Caller 3 (Diana):  
+Yeah.
+
+[00:34:19] Art Bell:  
+To be paying attention to you.
 
 [00:34:20] Caller 3 (Diana):  
 No, they gave up on me. They considered me dead and gone.

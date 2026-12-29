@@ -1383,7 +1383,7 @@ Right.
 And so I was able to go back and look at it frame by frame by frame, and it was a whiz banger.
 
 [02:16:13] Caller 25:  
-Right. And it traveled from east to east. I looked at the map, and I looked at my daughter said it's taped in Seattle. When they do tape the night-
+Right. And it traveled from east to east. I looked at the map, and I looked at- My daughter said it's taped in Seattle, when they do Grey's Anatomy.
 
 [02:16:21] Art Bell:  
 Well, Seattle is the setting. If it's actually, I'm not sure if it's actually filmed in Seattle, but that's you know, Seattle Grace is the hospital, where it supposedly all happens.
