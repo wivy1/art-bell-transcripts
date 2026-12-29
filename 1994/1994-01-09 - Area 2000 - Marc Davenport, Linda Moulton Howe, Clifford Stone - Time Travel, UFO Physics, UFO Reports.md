@@ -250,16 +250,16 @@ Next week, if one of my sources is available, I think what I'm going to do, sinc
 Bentwaters appears to be a serious enough incident that it launched a number of researchers I know into looking into all of this. It's apparently that solid. Linda, we'll look forward to hearing from you next week, same time, same station.
 
 [00:22:52] Linda Moulton Howe:  
-All right,
+All right, Art.
 
 [00:22:53] Art Bell:  
-All right. All right, take care. Thank you.
+All right, take care. Thank you.
 
 [00:22:54] Linda Moulton Howe:  
 Yeah. Bye bye.
 
 [00:22:55] Art Bell:  
-All right, that's Linda Moulton Howe, and consistently fascinating reports. And now Marc Davenport. He is a lifelong student of UFO phenomena, has researched UFOs and abductions intensively for 20 years. He studied chemical engineering at the University of Missouri at Rolla, worked as a manufacturing engineer for a number of years before becoming a full-time freelance writer in 1985.
+All right, that's Linda Howe, and consistently fascinating reports. And now Marc Davenport. He is a lifelong student of UFO phenomena, has researched UFOs and abductions intensively for 20 years. He studied chemical engineering at the University of Missouri at Rolla, worked as a manufacturing engineer for a number of years before becoming a full-time freelance writer in 1985.
 
 He is the author of several books, including *Visitors from Time* (which we will discuss extensively this morning): *The Secret of the UFOs*, which is the first in-depth analysis of evidence that UFOs warp space-time. His articles have appeared in several popular magazines, including Analog Science Fiction, Science Fact, UFO Universe, and UFO Magazine. He lectures on and debates the subject of UFOs and abductions, edits works by other ufologists, and has appeared on numerous radio and television programs. Editor and co-founder.
 

@@ -461,7 +461,13 @@ That's the Society for Planetary SETI Research, by the way, SPSR.
 Oh, really?
 
 [00:48:50] John Brandenburg:  
-We met with Carl Pilcher and Joe Boyce, and they were both very cordial, and we had a very constructive meeting. And it almost seemed as though NASA proper, and JPL is just a contractor to NASA. It's actually not NASA. Was kind of giving orders to JPL, and JPL was saying, "We'll take pictures the way we like." And
+We met with Carl Pilcher and Joe Boyce, and they were both very cordial, and we had a very constructive meeting. And it almost seemed as though NASA proper, and JPL is just a contractor to NASA.
+
+[00:49:06] Art Bell:  
+Right.
+
+[00:49:06] John Brandenburg:  
+It's actually not NASA. Was kind of giving orders to JPL, and JPL was saying, "We'll take pictures the way we like." And
 
 [00:49:17] Art Bell:  
 Well, that was where I was going next. It seems like, and I have a lot of people suggesting there is a big rift between NASA and JPL.
@@ -838,8 +844,11 @@ Drives him nuts, and JPL is actually acting like that, as if they're. It is as i
 [01:11:04] Art Bell:  
 Dead Mars, Dying Earth. Dead Mars is essentially dead now, right?
 
+[01:11:10] John Brandenburg:  
+Yes.
+
 [01:11:12] Monica Rix Paxson:  
-Yes, it is, and yet it is still a question.
+It is, and yet it is still a question.
 
 [01:11:16] John Brandenburg:  
 I'm sure there's bacteria, living bacteria.
@@ -1565,22 +1574,28 @@ Oh no.
 And it seems it was kind of an out of the blue statement. It was kind of weird. But you know, the anyway, the people who discovered life on Mars, and I do believe they did discover it. By the way, it looks to me like the evidence is getting overwhelming.
 
 [01:53:11] Art Bell:  
-That they are
+That they-
 
 [01:53:11] John Brandenburg:  
-From Houston.
+They're from Houston.
 
 [01:53:12] Art Bell:  
 That they did discover it.
 
-[01:53:13] John Brandenburg:  
-Yes. They in the meteorites.
+[01:53:14] John Brandenburg:  
+Yeah.
 
-[01:53:15] Art Bell:  
-Oh, I see. Yes, and
+[01:53:15] Monica Rix Paxson:  
+Yes.
 
-[01:53:18] John Brandenburg:  
-So gee, going to Mars in 10 years now. I've heard people at NASA tell me that they're absolutely going to Mars. In fact, one person said that they've been told that they have to finish the space station halfway before they can talk about a Mars mission.
+[01:53:15] John Brandenburg:  
+They, in the meteorites.
+
+[01:53:16] Art Bell:  
+Oh, I see. Yes. Mm-hmm.
+
+[01:53:17] John Brandenburg:  
+And so gee, going to Mars in 10 years now. I've heard people at NASA tell me that they're absolutely going to Mars. In fact, one person said that they've been told that they have to finish the space station halfway before they can talk about a Mars mission.
 
 [01:53:36] Art Bell:  
 Yes,
@@ -1612,11 +1627,20 @@ Did you ever read the Brookings Report?
 [01:54:16] John Brandenburg:  
 Yes, I did.
 
-[01:54:17] Art Bell:  
-You did. How much? That was written in 1960.
+[01:54:17] Monica Rix Paxson:  
+Yes.
+
+[01:54:18] Art Bell:  
+You did. How much-
+
+[01:54:19] John Brandenburg:  
+That was written in 1960.
+
+[01:54:21] Art Bell:  
+I know.
 
 [01:54:21] John Brandenburg:  
-I know. Maybe things have progressed.
+Maybe things have progressed.
 
 [01:54:22] Art Bell:  
 Maybe. Maybe.

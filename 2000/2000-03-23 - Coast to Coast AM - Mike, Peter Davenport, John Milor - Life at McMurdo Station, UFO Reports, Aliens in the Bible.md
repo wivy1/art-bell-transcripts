@@ -2303,7 +2303,13 @@ In all probability, actually.
 It's unbelievable. I don't know how many people die, how many times to get through?
 
 [02:42:42] Art Bell:  
-A few. Now, the first thing you should do is turn your radio off.
+A few.
+
+[02:42:44] Caller 7:  
+That's right.
+
+[02:42:45] Art Bell:  
+You- now, the first thing you should do is turn your radio off.
 
 [02:42:47] Caller 7:  
 Okay.

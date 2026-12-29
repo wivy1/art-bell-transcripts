@@ -272,19 +272,25 @@ Sure.
 If you would respond directly, what do you think this Catholic priest means when he said it's nitroglycerin for the soul. What did he mean?
 
 [00:36:46] Courtney Brown:  
-Because what you're doing, in the in the again, this is our view at the Farsight Institute of what the military people, their approach of the military approach. Not a criticism. All right, that's
+Because what you're doing, in the in the again, this is our view at the Farsight Institute of what the military people, their approach of the military approach. Not a criticism.
 
-[00:36:57] Art Bell:  
-Fine.
+[00:36:56] Art Bell:  
+All right.
+
+[00:36:56] Courtney Brown:  
+It's our opinion.
+
+[00:36:56] Art Bell:  
+No, that's fine.
 
 [00:36:58] Courtney Brown:  
 What he's talking about, in my view, as I interpret it, is that you're using the soul to extract information and to advance something in the physical.
 
 [00:37:09] Art Bell:  
-And
+Mm-hmm.
 
 [00:37:10] Courtney Brown:  
-It's supposed to be the reverse. The physical is supposed to enhance the evolution of the soul. And when you use the soul to spy on people, to track down terrorists, to target people for bombing, for extracting information, whatever, you're using it to advance the physical realm, and you're short circuiting your own physical life, growth, evolutionary experience, and that's exactly opposite of what it should be done. And what it potentially could result in is someone thinking that they're different from, better than, whatever you know, the others that surround them, and then producing a a you know a personality manifestation that would not necessarily be healthy for this lifetime. I should add that there's a book out that just came out by David Morehouse called "Psychic: The Psychic Warrior."
+And it's supposed to be the reverse. The physical is supposed to enhance the evolution of the soul. And when you use the soul to spy on people, to track down terrorists, to target people for bombing, for extracting information, whatever, you're using it to advance the physical realm, and you're short circuiting your own physical life, growth, evolutionary experience, and that's exactly opposite of what it should be done. And what it potentially could result in is someone thinking that they're different from, better than, whatever you know, the others that surround them, and then producing a a you know a personality manifestation that would not necessarily be healthy for this lifetime. I should add that there's a book out that just came out by David Morehouse called "Psychic: The Psychic Warrior."
 
 [00:38:00] Art Bell:  
 Yes,
@@ -1736,10 +1742,10 @@ Well, one thing this object is not is a piece of that comet, right?
 Oh, absolutely. It's not a piece of the comet. It's actually emitting light. It's not reflecting light, and it's very bright. And the light, as we mentioned earlier in the show, is completely uniform. It's it's.
 
 [02:44:50] Art Bell:  
-Doctor, how can it be? when when you say it is emitting light, not reflecting light. It's like
+Doctor, how can it be? when when you say it is emitting light, not reflecting light?
 
-[02:44:58] Courtney Brown:  
-It's like the sun, or it's like a light bulb.
+[02:44:57] Courtney Brown:  
+Like, it's like the sun, or it's like a light bulb.
 
 [02:45:00] Art Bell:  
 Okay.

@@ -1956,10 +1956,10 @@ Well, a long time no hear from you, actually.
 Alrighty. Yeah, I was gonna tell you, you know, this technology thing and all that.
 
 [02:01:22] Art Bell:  
-Yes.
+Yes. Yes.
 
 [02:01:23] Caller 24 (Italian Stallion):  
-Yes. I think what's really ruining, I think at the acceleration where, you know, the technology seems like it's like the quaking. It's accelerating faster and faster.
+I think what's really ruining, I think at the acceleration where, you know, the technology seems like it's like the quaking. It's accelerating faster and faster.
 
 [02:01:35] Art Bell:  
 Yes.
@@ -2225,22 +2225,22 @@ Kingdom City, Missouri.
 Yes.
 
 [02:10:36] Art Bell:  
-I was gonna. I was gonna just guess the next call was gonna come from Kingdom City. Oh
+I was gonna. I was gonna just guess the next call was gonna come from Kingdom City.
 
 [02:10:42] Caller 28:  
-Really?
+Oh, really?
 
 [02:10:42] Art Bell:  
 No, I'm kidding. Welcome to the show. What's up?
 
 [02:10:46] Caller 28:  
-Are we live?
+Are we live? On-
 
 [02:10:48] Art Bell:  
-On. I am now. I don't know about your condition. No,
+I am. Now, I don't know about your condition.
 
 [02:10:52] Caller 28:  
-I mean, what's your time out there?
+No, I mean, what's your time out there?
 
 [02:10:56] Art Bell:  
 Not the same as your time there. It's let's see, 3:09 and 35 seconds.
@@ -2408,7 +2408,13 @@ I know, but it makes that choice possible where it did not before.
 Yes, but the control is still yours.
 
 [02:17:33] Art Bell:  
-Absolutely. Absolutely.
+Absolutely.
+
+[02:17:33] Caller 29:  
+Not technology.
+
+[02:17:35] Art Bell:  
+Absolutely.
 
 [02:17:36] Caller 29:  
 You know, and I think that's one of the main things that I hear when I heard little snippets out of his manifesto. He definitely sounds like somebody who feels out of control.

@@ -290,10 +290,10 @@ You know, in terms of this type of technology, absolutely yes. Because the milit
 Publicly. Publicly.
 
 [00:30:21] Nicholas J. Begich:  
-Yeah. But bureaucracies function apart from the leadership to one level, and that is when you get deep enough in bureaucracies, the research, the programs, and the preparedness, the machine kind of runs on. It's just too big, and as a consequence, you've got a direction has already been set of preparedness because everyone who is who understands what's happening climate wise agrees that the changes are here and they're not going away in the short run. And so it's not you know it's not a time to get all panicky and uptight. It's a time to say okay, given this, and we know it's happened historically. Let's get our best minds together to say first of all, what
+Yeah. But bureaucracies function apart from the leadership to one level, and that is when you get deep enough in bureaucracies, the research, the programs, and the preparedness, the machine kind of runs on. It's just too big, and as a consequence, you've got a direction has already been set of preparedness because everyone who is who understands what's happening climate wise agrees that the changes are here and they're not going away in the short run. And so it's not you know it's not a time to get all panicky and uptight. It's a time to say okay, given this, and we know it's happened historically. Let's get our best minds together to say first of all,
 
 [00:31:04] Art Bell:  
-Can we do?
+What can we do?
 
 [00:31:04] Nicholas J. Begich:  
 What can we do that makes sense? And then secondly, if there's technological applications that can be applied, let's see if there's a way to do that.
@@ -1398,7 +1398,13 @@ I show it to my friends, and let them have coffee.
 Can I be your friend? In other words, I really would like to see what you've captured.
 
 [02:03:09] Caller 2 (Al):  
-Would you prefer VHS or DVD? Oh well, now I can send you a DVD, and then that way.
+Would you prefer VHS or DVD?
+
+[02:03:14] Art Bell:  
+Oh, well, now-
+
+[02:03:15] Caller 2 (Al):  
+I can send you a DVD, and then that way.
 
 [02:03:17] Art Bell:  
 What a nice choice, DVD. I think.
@@ -1716,7 +1722,7 @@ I can't tell you exactly on that. From the photos that I've seen, if I believe c
 So, like, I mean, about approximately, about how much of a swath would they have, you know, in order to -
 
 [02:19:30] Glenn Steckling:  
-They can vary the - you know, like with the Clementine that they sent up there, they have taken it and put it in different sections so as they radar map and photomap the topography, then they do that in sweeps and with each adjustment of orbit they are able to cover the entire circumference.
+Well, they can, they can vary the - you know, like with the Clementine that they sent up there, they have taken it and put it in different sections so as they radar map and photomap the topography, then they do that in sweeps and with each adjustment of orbit they are able to cover the entire circumference.
 
 [02:19:48] Art Bell:  
 By the way, Glenn, just so there's no mistake about it, I do believe quite firmly that we went to the moon. However, there are there's a large body of people out there that don't believe we went to the moon, and they can make, if you listen to them, a fairly compelling case. In other words, they can cite quite a bit of evidence that worries you, and the only reason I mention that is because you are presenting some fairly compelling evidence regarding anomalies on the moon.

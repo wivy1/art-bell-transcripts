@@ -1303,7 +1303,13 @@ And I'll never forget it. That we had other interesting happenings in that house
 Well, this has been sphincter tightening enough for me.
 
 [01:37:17] Caller 21 (John):  
-Yeah, oh yeah, this is a really great show. I want to get off the air and listen some more.
+Yeah, oh yeah, this is
+
+[01:37:18] Art Bell:  
+Oh, gee.
+
+[01:37:18] Caller 21 (John):  
+a really great show. I want to get off the air and listen some more.
 
 [01:37:21] Art Bell:  
 All right, thank you. Have a good morning. Oh boy, that's pretty descriptive, like a window. like that. That's the kind of thing will put you on your knees for a while. Line three, you're on the air.

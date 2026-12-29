@@ -1046,7 +1046,13 @@ It's energy hog city. There's no question about it, and I can't do without it. S
 I understand.
 
 [01:22:22] Art Bell:  
-I have replaced my light bulbs. I do the best I can, but there are high current devices here that I can't avoid.
+I have replaced my light bulbs. I do the best I can, but there are high current devices here
+
+[01:22:28] Matthew Stein:  
+Right.
+
+[01:22:28] Art Bell:  
+that I can't avoid. Period.
 
 [01:22:29] Matthew Stein:  
 Well, you're in the business.

@@ -1090,7 +1090,7 @@ You do.
 Yeah.
 
 [01:05:39] Art Bell:  
-Yeah. They they're very. My feelings about religion are very simple. I really don't care to crush or try to crush anybody's faith, and I don't do that. And I feel that evolution and the concept of a creator can well go hand in hand.
+Yeah, they- they- they're very s- my feelings about religion are very simple. I really don't care to crush or try to crush anybody's faith, and I don't do that. And I feel that evolution and the concept of a creator can well go hand in hand.
 
 [01:05:53] Wayne Green:  
 Right. Well, prayer works, and so you know that you know that's a given. We don't know why it works, but we know it works. In my list, pardon me, in my guide to books here, quite a number have to do with health. Many have to do with education, and even some have to do with making money, and that's one of the things that I think your listeners would be really interested in is learning more about how to be healthy, wealthy, and maybe even wise. Why not?
@@ -2226,16 +2226,10 @@ Right, because we see-
 I alternate between. There is insufficient evidence to indicate the continuing process of evolution. We're not, haven't observed it long enough, and I have not ruled out the possibility that we have gone as far as we're going, and we are beginning to devolve. You got an argument for that?
 
 [01:56:25] Wayne Green:  
-No, that's nothing that you can argue one way or the other.
-
-[01:56:28] Art Bell:  
-Really?
-
-[01:56:28] Wayne Green:  
-That's right.
+No, that's nothing that you can argue one way or the other, really.
 
 [01:56:29] Art Bell:  
-That's right. I may have a lot of evidence on my side too.
+That's right. That's right. I may have a lot of evidence on my side too.
 
 [01:56:32] Wayne Green:  
 Right, because well, we have too little data on that. We only have a couple thousand years or so of recorded information, and things haven't changed much in that time.
@@ -2690,10 +2684,16 @@ Well, you can't control it, and I don't know any good answer to it. But I, when 
 It almost makes me think. But then you've also got to look at Sarajevo, and you've got to look at Tiananmen Square, and you've got to look at all the places where people were not armed and were rolled over,
 
 [02:15:17] Wayne Green:  
-and Burma and so forth.
+and- and Burma and so forth.
 
 [02:15:18] Art Bell:  
-Yeah. Nice. Yeah.
+Yes.
+
+[02:15:19] Wayne Green:  
+Right.
+
+[02:15:19] Art Bell:  
+Yes.
 
 [02:15:19] Wayne Green:  
 But I also look at the situation of where does gun control stop? Now, does that mean that I should not be able to have a flamethrower? Does that mean that I should not be able to have napalm?
@@ -3776,7 +3776,7 @@ Well, I did my homework, and you haven't read the book.
 No, I haven't read the book. I mean, I think that was a fair thing to do to open the line for dentists.
 
 [02:57:12] Wayne Green:  
-Oh, sure. No, I was glad to hear that because that's not my opinion. It's not just the opinion of Doctor Meinig, and so forth. But Doctor William Douglass has been saying this for quite some time, and coming up with one proof after another.
+Sure. Oh, sure. No, I was glad to hear that because that's not my opinion. It's not just the opinion of Doctor Meinig, and so forth. But Doctor William Douglass has been saying this for quite some time, and coming up with one proof after another.
 
 [02:57:27] Art Bell:  
 I've got a lot of mercury in there, I know, and I've got a lot of root canals because I'm going through my-
@@ -3977,7 +3977,13 @@ From Philadelphia.
 Philadelphia, with Wayne Green.
 
 [03:05:15] Caller 13:  
-Yeah. Yeah. Hi, Wayne. Hi. I appreciate all your information. I just there are two things I want to say. I want to say. One is that you know when I hear things, if they come from you or they come from anybody, you know I just look at them and I make up my own mind and you know I just listen to all the sides. I just know there's a lot of stuff that, in my own experience, I'm sure you know has some truth to it. And I wanted to ask you, you know, what's the best way, in your opinion, to fight this whole medical problem? I don't even know anybody who's sick. I just it just bothers me incredibly that when people come up with possible cures for things that they can't, you know, that they get shut down or nobody can hear anything about it, and everybody says, oh no, that doesn't work. And I hear it all the time, and
+Yeah. Yeah. Hi, Wayne.
+
+[03:05:17] Wayne Green:  
+Hi.
+
+[03:05:17] Caller 13:  
+Yeah, I appreciate all your information. I- I- I was just- there are two things I want to say. One is that you know when I hear things, if they come from you or they come from anybody, you know I just look at them and I make up my own mind and you know I just listen to all the sides. I just know there's a lot of stuff that, in my own experience, I'm sure you know has some truth to it. And I wanted to ask you, you know, what's the best way, in your opinion, to fight this whole medical problem? I don't even know anybody who's sick. I just it just bothers me incredibly that when people come up with possible cures for things that they can't, you know, that they get shut down or nobody can hear anything about it, and everybody says, oh no, that doesn't work. And I hear it all the time, and
 
 [03:06:07] Wayne Green:  
 I got an answer for you.

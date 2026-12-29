@@ -1983,7 +1983,13 @@ Well, that's exactly right. And so, what you try to do is you hold it, sir. You 
 Well, goodness. I mean, I'm a rather hawkish dove, a hawkish left winger, but I'm no fan of China. But I, I personally, I'd have withdrawn their most favored nation trading status long ago.
 
 [03:05:15] Art Bell:  
-Well, maybe, maybe, sir, maybe. All right, thank you. Maybe you would have, but there would go your influence. Look, I'm not entirely unsympathetic to this decision by the president, being a difficult one. It is. There's no easy answer here. China is a power. China cannot be ignored. It's a nuclear power. China is soon to be an economic power that would scare the hell out of you if you ever saw it. China does things on a scale that, frankly, for most Americans, it's just unimaginable. If you ignore China, you definitely do it at your own peril.
+Well, maybe,
+
+[03:05:16] Caller 26:  
+And-
+
+[03:05:16] Art Bell:  
+Maybe, sir, maybe. All right, thank you. Maybe you would have, but there would go your influence. Look, I'm not entirely unsympathetic to this decision by the president, being a difficult one. It is. There's no easy answer here. China is a power. China cannot be ignored. It's a nuclear power. China is soon to be an economic power that would scare the hell out of you if you ever saw it. China does things on a scale that, frankly, for most Americans, it's just unimaginable. If you ignore China, you definitely do it at your own peril.
 
 If you cast off all influence over China, the odds are she's going to react and do things that will very much displease you. On the other hand, if she's going to do things that are going to end up with Iran getting a nuclear missile capable of landing a warhead in the U.S. of A., well, it's a tough call, is what I'm trying to say - a very, very tough call. And while I'm kind of joking about the president's political dilemma domestically, the international one with China is no joke, and I'm not even sure I know what the right answer is. It's going to take a little bit of thought. You don't give up your influence just like that, because that's the only hope you've got. On the other hand, when you have determined that you absolutely can have no influence and what China is doing is directly detrimental to this country's national security, then you do what you have to do.
 

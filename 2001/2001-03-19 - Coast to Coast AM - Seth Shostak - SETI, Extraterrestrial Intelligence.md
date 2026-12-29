@@ -2145,7 +2145,13 @@ Well, I mean, you know, I use that as an example. Yes, an actual GPS transmitter
 Yeah, if it's intended for contact, then it's probably going to have some instruction that would deal with the 2,000-year problem.
 
 [02:03:53] Seth Shostak:  
-It might. If there's a way to deal with that, it might indeed. And it might say, by the way, here's a map of all the civilizations in your neck of the woods, and you might want to try talking to somebody a little closer than we are.
+It might. If there's a way to deal with that, it might indeed.
+
+[02:03:56] Art Bell:  
+All right.
+
+[02:03:56] Seth Shostak:  
+And it might say, by the way, here's a map of all the civilizations in your neck of the woods, and you might want to try talking to somebody a little closer than we are.
 
 [02:04:06] Art Bell:  
 Mm-hmm.

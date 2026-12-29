@@ -507,10 +507,10 @@ Uh huh. How much of an effect on sea level?
 Well, so the total amount of ice that's contained in the West Antarctic Ice Sheet is between 5 and 6 meters of global sea level rise. If all of that were to convert to sea level,
 
 [01:01:20] Art Bell:  
-5 to 6 meters. Right.
+5 to 6 meters.
 
-[01:01:22] Christina L. Hulbe:  
-So
+[01:01:21] Christina L. Hulbe:  
+Right. So
 
 [01:01:23] Art Bell:  
 A lot of cities would be underwater.
@@ -1903,10 +1903,16 @@ Okay, let me caution you and everybody else not to adopt. See how can I put this
 Hi, Mr. Bell. I'll be brief as I can. I wanted to give some food for thought. Last night there was a slight blurb on the air about, I guess, in England they put forth a story about the CIA releasing the anthrax virus.
 
 [02:44:40] Art Bell:  
-That's right. Well, they didn't say CIA. Well, I know what they suggested. And I've got it here, and I'll read it tomorrow night when we have the time. That that there was a top scientist in this country. It's a BBC News story that they theorize went berserk and released that they actually did a study on, you know, what would happen if you sent anthrax through the mail, the cross contamination, all the rest of it, and that the whole thing went madly out of control, and some top scientists did something awful. Yeah.
+That's right. Well, they didn't say CIA. Well, I know what they suggested. And I've got it here, and I'll read it tomorrow night when we have the time. That that there was a top scientist in this country. It's a BBC News story that they theorize went berserk and released that they actually did a study on, you know, what would happen if you sent anthrax through the mail, the cross contamination, all the rest of it, and that the whole thing went madly out of control, and some top scientists
+
+[02:45:10] Caller 29 (Chris):  
+Right.
+
+[02:45:10] Art Bell:  
+Did something awful. Yeah.
 
 [02:45:12] Caller 29 (Chris):  
-An interesting theory. I wanted to bring up a couple points, and one, I guess, in chronological order that I've heard them in, and one was during the time of the anthrax outbreaks via the mail, there were a lot of top microbiological scientists in the United States that were disappearing without any kind of explanation. They were being abducted.
+An interesting theory. I wanted to bring up a couple points, and one, I guess, in chronological order that I've heard them in, and one was during the time of the anthrax outbreaks via the mail, there were a lot of top microbiological scientists in the United States that were disappearing without any kind of explanation. They were being abducted, and they
 
 [02:45:35] Art Bell:  
 That's correct. Yes.

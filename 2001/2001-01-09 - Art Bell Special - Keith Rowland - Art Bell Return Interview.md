@@ -107,7 +107,7 @@ No, I hardly ever listened, Keith. In fact, even when I was on the air and had t
 Okay, that's understandable. So, well, what started convincing you that you should or would or could come back after all this?
 
 [00:06:30] Art Bell:  
-About two months ago, Premiere came to me and asked me if I'd be willing to come back. They obviously had been following what had been going on with what took me off the air, and they knew that some of those things had been alleviated. And the program, to be honest with you, had lost a considerable amount of audience and certainly a considerable number of very important affiliates: Los Angeles, Chicago, New York, and so forth. And so they wanted me back, and we sat down and we negotiated. There's a little statement up on the website about my return, which refers to the negotiation as “bloody.” Well, it really wasn't bloody, but they came in and they sat down. Premiere came and sat down and said, “Well, what's it going to take?” And I said, “Well, I don't want any more money.” And they said, “What? What? You don't want more money?” “No.”
+About two months ago, Premiere came to me and asked me if I'd be willing to come back. They obviously had been following what had been going on with what took me off the air, and they knew that some of those things had been alleviated. And the program, to be honest with you, had lost a considerable amount of audience and certainly a considerable number of very important affiliates: Los Angeles, Chicago, New York, and so forth. And so they wanted me back, and we sat down and we negotiated. There's a little statement up on the website about my return, which refers to the negotiation as “bloody.” Well, it really wasn't bloody, but they came in and they sat down. Premiere came and sat down and said, “Well, what's it going to take?” And I said, “Well, I don't want any more money.” And they said, “What? What? You don't want more money?”
 
 [00:07:28] Keith Rowland:  
 Well, that'll put a squash to those rumors that you were holding out.
@@ -185,10 +185,34 @@ Couldn't do it without her, Keith, and I wouldn't even try. Wouldn't even try.
 Well, so is the setup the same here in the studio? You're still going to run your own board, do your own commercials, everything. How's it going to be any different?
 
 [00:11:48] Art Bell:  
-Well, all my... Oh, absolutely. I've dusted, knocked the dust off most of this stuff, and we're going to use it all, and we're going to come back and do it just exactly the way we did it. I'll run my own commercials. I'll run my own bumper music. I'll run my own telephone calls, unscreened. Yeah, all the same.
+Well, all my... Oh, absolutely. I've dusted, knocked the dust off most of this stuff, and
+
+[00:11:55] Keith Rowland:  
+Uh-huh.
+
+[00:11:56] Art Bell:  
+We're going to use it all, and
+
+[00:11:58] Keith Rowland:  
+Uh-huh.
+
+[00:11:58] Art Bell:  
+We're going to come back and do it just exactly
+
+[00:11:59] Keith Rowland:  
+Right.
+
+[00:11:59] Art Bell:  
+The way we did it. I'll run my own commercials. I'll run my own bumper music.
+
+[00:12:02] Keith Rowland:  
+Right.
+
+[00:12:02] Art Bell:  
+I'll run my own telephone calls, unscreened. Yeah, all the same.
 
 [00:12:06] Keith Rowland:  
-Well, I see a little upgrades in here though. You've got, what, a new CD player here for the fantastic bumper music we're going to be hearing?
+Yeah. Well, I see a little upgrades in here though. You've got, what, a new CD player here for the fantastic bumper music we're going to be hearing?
 
 [00:12:12] Art Bell:  
 That's it. I've got a new CD player. Yeah.
@@ -449,7 +473,19 @@ People do that though; they assign labels. And with me, it is the paranormal. Bu
 Yeah. Well, speaking of weird, interesting things, you just showed me today. You've got a picture that's come in from some anomaly out in the desert.
 
 [00:24:50] Art Bell:  
-Well, you were here. You were here. I think when my friend came and my friend, another ham operator here in town, found a circle out in the desert among probably hundreds of square miles of shrubbery - an area, perfect circle, nearly about 200 feet in diameter - with nothing in it, nothing growing. I mean, the growth everywhere else, but in this circle, nothing grows. And so he brought back a soil sample. He tested it for alkaline content, and it was okay for that. He brought it over to me. I happen to have a device to test for radiation, and we did, and it was far above background, and so today he came over and borrowed the device, went back, measured the circle, and it is... I'll be damned if it's not radioactive. So something out there, and we have a satellite picture. We actually went back to the TerraServer and looked at a satellite picture about 15 years old, and that circle was there. It's been there for 15 years and nothing grows. Nothing grows. So something was there, Keith, and the background radiation above background level is very apparent.
+Well, you were here. You were here. I think when my friend came and my friend, another ham operator here in town, found a circle out in the desert among probably hundreds of square miles of shrubbery - an area, perfect circle, nearly about 200 feet in diameter - with nothing in it, nothing growing. I mean, the growth everywhere else, but in this circle, nothing grows. And so he brought back a soil sample. He tested it for alkaline content, and it was okay for that. He brought it over to me. I happen to have a device to test for radiation, and we did, and it was far above background, and so today he came over and borrowed the device, went back, measured the circle, and it is... I'll be damned if it's not radioactive. So something out there, and we have a satellite picture. We actually went back to the TerraServer and looked at a satellite picture about 15 years old, and that circle was there. It's been there for 15 years and nothing grows.
+
+[00:25:54] Keith Rowland:  
+Mmm.
+
+[00:25:55] Art Bell:  
+Nothing grows. So something was there, Keith.
+
+[00:25:59] Keith Rowland:  
+Mmm. Wow.
+
+[00:25:59] Art Bell:  
+And the background radiation above background level is very apparent.
 
 [00:26:05] Keith Rowland:  
 Well, I hope it's something we'll pursue and bring on the air and talk about, and we'll have some pictures on the website, huh?

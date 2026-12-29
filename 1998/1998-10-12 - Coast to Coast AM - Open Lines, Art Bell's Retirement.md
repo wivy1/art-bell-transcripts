@@ -650,8 +650,8 @@ It's gangs-
 [00:42:39] Art Bell:  
 It's gangs, yeah. That's right. It's black on black, black on white. You name it. It's a mixture of whoever's got the bucks that you can hit on the head. So people try to turn it into something racial. It's not. It's just crime.
 
-[00:42:51] Caller 6:  
-It was - my father did investment banking and was all over Africa, and Nigeria was so bad that in the harbors you had to have armed guards on your ships
+[00:42:50] Caller 6:  
+Art, it was - my father did investment banking and was all over Africa, and Nigeria was so bad that in the harbors you had to have armed guards on your ships
 
 [00:43:05] Art Bell:  
 Yep.

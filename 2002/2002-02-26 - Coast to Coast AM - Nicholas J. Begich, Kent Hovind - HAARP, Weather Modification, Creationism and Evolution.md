@@ -1697,7 +1697,10 @@ The second one is how did the Earth become the center of the universe, and the s
 Well, first, the church that did that is a far cry different from the church that I would belong to. Okay, and the people who have questioned, you know, established dogma have often encountered, you know, pretty harsh resistance. Same thing today when you question evolution, which is the current established dogma, you know, you lose your job, you lose your government grants, you know lose your teaching position. It's pretty incredible the persecution in America against those who dare to question this evolution mentality. As far as the Earth being the center, I taught Earth science for 15 years as one of the sciences I taught, and there's no question we're the third planet out. You know, the Sun is the center of our little solar system. I don't think anybody knows exactly where the center of the universe is. Of course, from our perspective, we see stars about the same all directions. So maybe we are the center. I don't know.
 
 [01:39:49] Caller 8:  
-Okay. Well, my point being, sir, is that you made a statement that the book is either going to be a good book or it's going to be a bad book. Right.
+Okay. Well, my point being, sir, is that you made a statement that the book is either going to be a good book or it's going to be a bad book.
+
+[01:39:57] Art Bell:  
+Right.
 
 [01:39:57] Kent Hovind:  
 Yeah. Oh yeah.

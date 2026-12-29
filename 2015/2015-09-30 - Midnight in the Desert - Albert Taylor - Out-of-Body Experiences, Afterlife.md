@@ -750,7 +750,13 @@ As a matter of fact. Yeah, I didn't tell you. We didn't. I. That's. I didn't kno
 So you're now telling me you? You wait a minute. You telling me you can have an OBE and go into the same territory you would go into with an NDE?
 
 [01:06:25] Albert Taylor:  
-An NDE takes you a little further, but the everybody exits in that lower level.
+An NDE takes you a little further, but the...
+
+[01:06:30] Art Bell:  
+Oh.
+
+[01:06:30] Albert Taylor:  
+I mean, everybody exits in that lower level.
 
 [01:06:34] Art Bell:  
 Oh well,

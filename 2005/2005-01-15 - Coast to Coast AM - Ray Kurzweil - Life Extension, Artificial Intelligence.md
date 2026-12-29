@@ -1869,10 +1869,10 @@ Yeah. Okay. Without commenting on that specific allegation -
 Well, I -
 
 [02:45:41] Art Bell:  
-Ray, surely he's right about one thing: there will be radical groups as these new technologies unfold that will be truly radically opposed to their implementation. And so, how do you comment on that? How do you feel about that?
+Ray, surely he's right about one thing: there will be radical groups as these new technologies unfold that will be truly radically opposed to their implementation. And so, how do you comment on that? How do you feel about that? I mean -
 
 [02:45:59] Ray Kurzweil:  
-I mean, we have a long history of medical progress, and we've -
+Well, I mean, we have, we have a long history of medical progress, and we've -
 
 [02:46:05] Art Bell:  
 And controversy.

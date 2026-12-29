@@ -1483,7 +1483,7 @@ There are a lot of candidates out there. You've got Cardinal Martini, who is qui
 But aren't most popes, by definition of liberalism, regarded generally as liberal? just by the very definition of liberalism.
 
 [01:27:49] Kathleen A. Keating:  
-No, they're not. I mean, inherently, maybe they are to some extent, but not to the point of saying to all Catholics, okay, we were wrong about birth control. Go ahead and use it.
+No, they're not. I mean, inherently, maybe they are to some extent, but not to the point of saying to all Catholics, okay, we were wrong about birth control. Go ahead and use it. That's what-
 
 [01:28:00] Art Bell:  
 Oh no, not to that point. Not not with regard to church dogma. No.
@@ -1527,10 +1527,10 @@ They think so. He said that.
 According to this person, yes. Now I don't know whether that's true or not, but you know his history. You know that things happened to him.
 
 [01:31:20] Art Bell:  
-Oh yes.
+Oh yes. Oh yes.
 
 [01:31:22] Kathleen A. Keating:  
-Oh yes. And so I wouldn't rule it out at all.
+And so I wouldn't rule it out at all.
 
 [01:31:26] Art Bell:  
 No, I don't rule out anything. I've learned not to rule out anything. Your book, The Final Warning, has the subtitle "Your Survival Guide to the New Millennium."
@@ -2946,7 +2946,7 @@ Before the popes, before Pope John XXIII, and the sixth, and now Pope John II.
 Mm hmm.
 
 [02:45:24] Caller 12 (Gabriel):  
-They're all in contradiction, and you must believe that there is no salvation out of the Church that Christ gave to Saint Peter on the rock. Correct.
+They're all in contradiction, and you must believe that there is no salvation out of the Church that Christ gave to Saint Peter on the rock. Correct?
 
 [02:45:34] Kathleen A. Keating:  
 Say that again.
@@ -2994,10 +2994,10 @@ Yes, they say that God knows what's in a man's heart.
 That's right.
 
 [02:46:23] Caller 12 (Gabriel):  
-But also this, all that's been talked about, Art, and I think you'll find this interesting about the so-called anomalies, okay? And everything that's been going on has been handed down by the church for over 2,000 years. And any other church came about after the Reformation and Henry VIII. So there's the history, and the church has never hidden anything. The mystical body of Christ has never changed. Do you agree? But the people inside the church have changed. Correct.
+But also this, all that's been talked about, Art, and I think you'll find this interesting about the so-called anomalies, okay? And everything that's been going on has been handed down by the church for over 2,000 years. And any other church came about after the Reformation and Henry VIII. So there's the history, and the church has never hidden anything. The mystical body of Christ has never changed. Do you agree? But the people inside the church have changed. Correct?
 
 [02:46:58] Kathleen A. Keating:  
-The church itself, the magisterium of the church, has never changed.
+The church itself, the magisterium of the church, has never changed. People have changed.
 
 [02:47:02] Caller 12 (Gabriel):  
 Yes, the mystical body of Christ.

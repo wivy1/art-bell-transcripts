@@ -37,7 +37,13 @@ Yeah, it's indeed true that the talk about that AI will come is already very old
 All right. How? But you mentioned Siri. How advanced is Siri?
 
 [00:05:43] Marcus Hutter:  
-So that's an interesting question. So the interesting thing is that many things we believed to be very hard to achieve in AI, so things we thought you know, require a lot of intelligence and therefore should be hard to solve, turned out to be rather easy. I don't want to oversimplify, but one of the first big successes was Deep Blue, playing chess on a grandmaster level. And I mean, chess was the Drosophila par excellence for intelligence. And so this problem has been solved only 20 years ago. On the other hand, simple things like speech recognition, right? Every child with you know five years of age or so can understand speech. Took much longer to solve or get algorithms which work reasonably well. And so your question was how complicated this algorithm is. Yeah, it's hard to put a number on it. But so it turns out that the good old-fashioned approach to AI, where you design a system particularly to solve a certain problem, has limitations. I can come to the details later. And the more modern approach, which is called the machine learning approach, where you design actually in a sense a very dumb system, like a baby, and then you train it to learn or acquire a certain skill. So that this approach is much more flexible.
+So that's an interesting question.
+
+[00:05:47] Art Bell:  
+Hmm.
+
+[00:05:48] Marcus Hutter:  
+So the interesting thing is that many things we believed to be very hard to achieve in AI, so things we thought you know, require a lot of intelligence and therefore should be hard to solve, turned out to be rather easy. I don't want to oversimplify, but one of the first big successes was Deep Blue, playing chess on a grandmaster level. And I mean, chess was the Drosophila par excellence for intelligence. And so this problem has been solved only 20 years ago. On the other hand, simple things like speech recognition, right? Every child with you know five years of age or so can understand speech. Took much longer to solve or get algorithms which work reasonably well. And so your question was how complicated this algorithm is. Yeah, it's hard to put a number on it. But so it turns out that the good old-fashioned approach to AI, where you design a system particularly to solve a certain problem, has limitations. I can come to the details later. And the more modern approach, which is called the machine learning approach, where you design actually in a sense a very dumb system, like a baby, and then you train it to learn or acquire a certain skill. So that this approach is much more flexible.
 
 [00:07:09] Art Bell:  
 Is that really the- is that the right word, Professor? "Train it." That implies the learning process.
@@ -574,7 +580,13 @@ But many, many times, Professor, cases are won or lost. I'll say won in this cas
 I'm not so sure whether it could not make it.
 
 [01:01:11] Art Bell:  
-Really? I mean, he had a very difficult childhood. He was whipped by his dad when he was five years old. So it's no wonder he did what he did, right?
+Really?
+
+[01:01:15] Marcus Hutter:  
+I mean-
+
+[01:01:16] Art Bell:  
+He had a very difficult childhood. He was whipped by his dad when he was five years old. So it's no wonder he did what he did, right?
 
 [01:01:28] Marcus Hutter:  
 Yeah, but this is. I think the relation between certain behaviors and certain histories, and emotional, say, significance or strength, could be learned by a machine learning system and then exploited. Once you tell the system, you know that a jury is much more sensitive to the emotional part than to the factual part, or so. I don't claim, you know, like with lawyers. I mean, most lawyers, you know, are not really emotionally involved in the case; they just present it in a way. It's like robots, right, presenting an emotional case to get the jury on their side.
@@ -610,7 +622,13 @@ Especially if it has sensors, so you will have the feeling that this external kn
 It atrophied anyway.
 
 [01:05:09] Marcus Hutter:  
-So have we now eliminated or destroyed humanity, or not, or have we just evolved to a higher intelligence in this scenario?
+So have we now eliminated or destroyed humanity, or not, or have we just evolved to a higher intelligence
+
+[01:05:19] Art Bell:  
+Ah, yes.
+
+[01:05:20] Marcus Hutter:  
+in this scenario?
 
 [01:05:21] Art Bell:  
 Okay. Well, what specifically do you think Hawking is concerned about?
@@ -862,10 +880,10 @@ Yes, I agree. Most plausible is not because there's no experiment, no motivation
 Well, professor, you brought up the word, not me. Soul.
 
 [01:34:46] Marcus Hutter:  
-Which word?
+Which word? Soul, okay.
 
 [01:34:47] Art Bell:  
-Soul. That soul word. That soul word. So you dismiss the concept of a soul as understood in the popular world?
+That soul word. That soul word. So you dismiss the concept of a soul as understood in the popular world?
 
 [01:35:03] Marcus Hutter:  
 Yeah, I'm not sure what the soul actually is. I mean, it usually has a religious connotation. I mean, I don't dismiss the concept of consciousness and self-awareness and qualia, but as explained before, this seems to be emergent phenomena. I mean, it is still absolutely fascinating, and I don't want to downplay this phenomenon.

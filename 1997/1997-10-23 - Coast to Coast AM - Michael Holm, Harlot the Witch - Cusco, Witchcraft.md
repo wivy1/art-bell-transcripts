@@ -1739,7 +1739,13 @@ I know right now both sides are sniffing each other out. But where's you drawing
 Well, hon, the lines we're going to draw are these. We will clean the field of the middle, in order to establish the ultimate battleground between God and Satan. Everyone else in the middle will be not only not crushed by the hand of God, but will be crushed by Satan. We want to destroy the middle, wipe it out, and in the end, you will be crushed in order for us to establish the battleground to take on God face to face.
 
 [02:30:45] Caller 13 (Tara):  
-I do have a question. What? So do you think there are only Christians and Satanists? What about Hindus, ma'am, who are in for the light?
+I do have a question. What? So do you think there are only Christians and Satanists? What about Hindus-
+
+[02:30:51] Harlot the Witch:  
+Ma'am.
+
+[02:30:52] Caller 13 (Tara):  
+who are in for the light?
 
 [02:30:54] Harlot the Witch:  
 Let me tell you something. This is nothing new. There is only one evil and one good. And when until the world begins to wake up to it, hey, that's just the way it is. I prefer people who proclaim God over people who practice an evil art and not accept the Father of it. I'd rather sit down and have a decent dinner and a casual conversation with a preacher of a holy faith than to sit down with people who practice magic, but are not willing to accept the consequences. Nor the father, the one true father of all evil, and magic is evil, in any way you look at it. If any way, hon, it is not a natural thing. It is not a natural human trait to want to practice magic. It's not. You have to be willing to accept the consequences of what you're doing.
@@ -2045,10 +2051,16 @@ Well, I had a sister practically taken the same way from my mother.
 Oh, okay. So we have a common ground here. The only thing that I can see here in the differ to differentiate make this different is that if my son would have been given his father justification, so be it. But my son did not.
 
 [02:48:59] Caller 15 (Naomi):  
-How can a five-year-old give anybody any justification? How can a small child give anybody any justification?
+How can a five-year-old give anybody any justification?
+
+[02:49:03] Harlot the Witch:  
+Ma'am.
+
+[02:49:03] Caller 15 (Naomi):  
+How can a small child give anybody any justification?
 
 [02:49:06] Harlot the Witch:  
-I know where you're going here. I know where you're going here, and I'm going to tell the entire world right now. I do not. I repeat, I do not harm children. I believe firmly that my son, if he had given justification to my ex, I didn't say he did. If he could have, if he would have, so be it.
+Ma'am, I know where you're going here. I know where you're going here, and I'm going to tell the entire world right now. I do not. I repeat, I do not harm children. I believe firmly that my son, if he had given justification to my ex, I didn't say he did. If he could have, if he would have, so be it.
 
 [02:49:32] Art Bell:  
 Her question was how could a five-year-old give such a justification?

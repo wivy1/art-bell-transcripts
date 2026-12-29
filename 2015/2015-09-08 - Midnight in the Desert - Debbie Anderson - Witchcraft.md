@@ -1241,10 +1241,22 @@ It doesn't necessarily have to be that we have some dreadful character flaw that
 Many of us do.
 
 [01:18:39] Debbie Anderson:  
-Buddhists, well, yes, many of us do, and yes, but it's not necessarily what it's about. It's about whatever lessons we've decided that we need to learn. And
+Buddhists, well, yes, many of us do, and yes, but it's not necessarily what it's about. It's about whatever lessons we've decided that we need to learn.
+
+[01:18:52] Art Bell:  
+All right.
+
+[01:18:52] Debbie Anderson:  
+And
 
 [01:18:53] Art Bell:  
-All right, but here's the problem with reincarnation. Since nobody has seemingly any sort of conscious memory of a prior life, how is a lesson learned or even remembered?
+All right, but here's,
+
+[01:18:54] Debbie Anderson:  
+We come back.
+
+[01:18:54] Art Bell:  
+Here's the problem with reincarnation. Since nobody has seemingly any sort of conscious memory of a prior life, how is a lesson learned or even remembered?
 
 [01:19:08] Debbie Anderson:  
 I would say that I disagree with you on not remembering a previous life, at least parts of it. When I met Fred, as far as I knew, that was the first time I'd ever laid eyes on him in this lifetime. But I knew him, and I there is no question in my mind, but that we have been together for many, many lifetimes.
@@ -2467,7 +2479,13 @@ I'm one of them.
 I think that again, this is something. What are you personally attracted to?
 
 [02:13:00] Art Bell:  
-Well, it's with reference to the time that I tried it, I was attracted to the novelty of giving it a try. Now, the clear intent is to have somebody from beyond communicate with you.
+Well,
+
+[02:13:00] Debbie Anderson:  
+It's-
+
+[02:13:01] Art Bell:  
+With reference to the time that I tried it, I was attracted to the novelty of giving it a try. Now, the clear intent is to have somebody from beyond communicate with you.
 
 [02:13:14] Debbie Anderson:  
 Yes,

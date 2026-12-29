@@ -896,7 +896,19 @@ Okay, and what we did as part of science, because this is what science is, is sp
 I remember what you predicted, Richard.
 
 [01:12:34] Richard C. Hoagland:  
-So we said that the water that we would find on Mars would be concentrated in two regions around the equator on opposite sides of the planet.
+Okay.
+
+[01:12:34] Art Bell:  
+So, go ahead.
+
+[01:12:34] Richard C. Hoagland:  
+We said that the water that we would find on Mars-
+
+[01:12:37] Art Bell:  
+Yep.
+
+[01:12:38] Richard C. Hoagland:  
+Would be concentrated in two regions around the equator on opposite sides of the planet.
 
 [01:12:45] Art Bell:  
 That's correct.

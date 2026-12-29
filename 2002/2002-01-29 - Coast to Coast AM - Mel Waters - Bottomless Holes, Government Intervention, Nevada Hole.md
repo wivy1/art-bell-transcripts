@@ -1493,10 +1493,10 @@ But something created before Roosevelt would even died. You know, when they crea
 Should have made the deal the day before.
 
 [01:17:05] Mel Waters:  
-He should have made the deal.
+He should have made the deal. Well, well.
 
 [01:17:07] Art Bell:  
-Well, well, so now, so somehow, do you remember where you got these coins?
+So, so now, so somehow, do you remember where you got these coins?
 
 [01:17:15] Mel Waters:  
 Yeah, they were on my property.
@@ -1955,7 +1955,13 @@ Oh, they're the best in the world.
 They are. They actually are.
 
 [01:33:00] Mel Waters:  
-Delivered apparently to the same warehouse a number of crated instruments, large crated instruments from Lawrence Livermore Laboratory,
+Delivered apparently to the same warehouse a number of crated instruments, large crated instruments
+
+[01:33:09] Art Bell:  
+Mm-hmm.
+
+[01:33:09] Mel Waters:  
+From Lawrence Livermore Laboratory,
 
 [01:33:13] Art Bell:  
 Oh, gee.
@@ -2282,10 +2288,10 @@ Clank. Nothing. You know, we repeat the experiment. Clank. Nothing. Nothing. Not
 Oh, Mel.
 
 [01:42:09] Mel Waters:  
-This is what I'm telling you about right now is that this one here is so different from the one that I had in Ellensburg, like totally different, mostly because of this metal around it.
+This is what I'm telling you about right now is that this one here is so different from the one that I had in Ellensburg, like totally different, mostly because of this metal around it. But I-
 
 [01:42:22] Art Bell:  
-Well, when you touch the metal, does it feel metallic? Is it cold as metal?
+Well, when you touch the metal, does it feel metallic? Is it cold as metal would-
 
 [01:42:29] Mel Waters:  
 Oh, this wow, this is interesting because a lot of the fellows that are there and there was five of us that you know towards the end of it we started with two and we ended up with five. But what they say when they were up there, even in the winter time, they can like put their tent and sleeping bag right up against it, keep them nice and warm.
@@ -2618,7 +2624,7 @@ I took nothing with me, Art. I would not. What is the word? This is theirs for n
 What about noise? Did at any point did it make any noise?
 
 [01:56:19] Mel Waters:  
-No, we never. During this process that we went through, it made no noise at all. It made no noise, and we did not notice anything. From the surface, anything particularly unusual, okay? At all, I mean, there was you know it's just.
+No, we never. During this process that we went through, it made no noise at all. It made no noise, and we did not notice anything. From the surface, anything particularly unusual, okay? At all, I mean, there was, you know, it's just... but-
 
 [01:56:41] Art Bell:  
 Were there any markings on this metal that were discernible? In other words, anything marked or scratched in English or any other language?
@@ -3290,7 +3296,7 @@ So this thing is lying on the ground, and we're all looking at this thing here, 
 In other words, intelligently.
 
 [02:23:44] Mel Waters:  
-Yes. Yes. We must have been there just absolutely transfixed by this. I'll call it a creature now, for like two hours. Just.
+Yes. Yes. We must have been there just absolutely transfixed by this. I'll call it a creature now, for like two hours. Just, we were-
 
 [02:23:55] Art Bell:  
 And what was it doing during those two hours? I mean,
@@ -3368,7 +3374,19 @@ And so we were all just moved, just drained. I'm drained telling you this, Art, 
 You realize it? It sounds like an unbelievable tale from Alien or something. I mean, it sounds
 
 [02:29:20] Mel Waters:  
-Well, I don't know what it sounds like. You know, my. All I can do now is to relay it, and then try to stand back from it.
+Well, I don't know what it sounds like. You know, my. All I can do now
+
+[02:29:29] Art Bell:  
+Is tell it.
+
+[02:29:29] Mel Waters:  
+Is to relay it,
+
+[02:29:31] Art Bell:  
+Yep.
+
+[02:29:31] Mel Waters:  
+And then, and then, and then try to stand back from it.
 
 [02:29:34] Art Bell:  
 Right. Question for you, Mel. Does anybody have any photographs of this hole?

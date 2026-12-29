@@ -158,7 +158,19 @@ I think you're going to see the magnetic shield begin to oscillate. It's going t
 I would like to ask something. How did you actually perceive, for example, the events that we just had in the last couple of weeks? When you originally saw them, how did you see them? How does that process actually happen? Do you sit down and sort of do automatic writing and come up with a picture of the sun and the earth, or what? What are the clues that bring you to these conclusions?
 
 [00:29:38] Edward A. Dames:  
-It isn't automatic writing. It's the it's remote viewing. It's technical and it's rigorous and it's disciplined remote viewing, and it ends up being sketches of the sun and the earth, this big glob like a lava lamp glob coming down from the sun, and then I have to figure out what that glob is? What is this? Is this a comet? Is this something else? And that's where the problem lies, because when you're dealing with something that an amateur like me has no real knowledge of solar physics, I have a problem. And we're dealing with events now in the future that even geophysics has never seen before. Totally unknown things are going to be seen. Things in the sky that we've never seen before, because it's never been anything like this.
+It isn't automatic writing. It's the it's remote viewing. It's technical and it's rigorous and it's disciplined remote viewing, and it ends up being sketches of the sun and the earth,
+
+[00:29:50] Art Bell:  
+Uh-huh.
+
+[00:29:50] Edward A. Dames:  
+this big glob like a lava lamp glob
+
+[00:29:53] Art Bell:  
+Yes.
+
+[00:29:53] Edward A. Dames:  
+coming down from the sun, and then I have to figure out what that glob is? What is this? Is this a comet? Is this something else? And that's where the problem lies, because when you're dealing with something that an amateur like me has no real knowledge of solar physics, I have a problem. And we're dealing with events now in the future that even geophysics has never seen before. Totally unknown things are going to be seen. Things in the sky that we've never seen before, because it's never been anything like this.
 
 [00:30:29] Art Bell:  
 Ed, could you take as an assignment? Is there any way that you can work on finding out the dynamics behind what's happening right now?
@@ -491,7 +503,7 @@ So here's a big one for you. Just try and answer it if you can. Does the fact th
 That I would have to say it goes both ways. Before we leave prayer, there was another study in this published in the Southern Medical Journal back in 1988 where
 
 [00:53:44] Art Bell:  
-Professor, I'm sorry, I've got to stop you again. I this what do you mean it goes both ways? I'm sorry. Let's finish that up. Do you mean to say that on the one hand God hears it and acts, and on the other hand it's just a force that works?
+Professor, I'm sorry, I've got to stop you again. What do you mean it goes both ways? I'm sorry. Let's finish that up. Do you mean to say that on the one hand God hears it and acts, and on the other hand it's just a force that works?
 
 [00:53:58] M. R. Franks:  
 What I think it is both a force that works. I think consciousness or mind has the ability to influence the future. You have it, I have it. God has a lot more of it than you or I ever could dream of having, and therefore God can hear prayers and answer them. But that doesn't prevent our acting on reality by the process of mere thought alone.

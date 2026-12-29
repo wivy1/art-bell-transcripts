@@ -668,10 +668,10 @@ That's a very good question. I have in this particular case, I did not. However,
 Would you describe it as neutral, or did it have evil intent? I have to use these words for the audience, or was it?
 
 [01:16:08] Paul F. Eno:  
-Of course, of course. Well, again, morality and evil intent-these are-I hate to use the term relative, but they really are. This thing was-I mean, does a mosquito consider itself evil when it bites you or gives you-you know-no, just
+Of course, of course. Well, again, morality and evil intent-these are-I hate to use the term relative, but they really are. This thing was-I mean, does a mosquito consider itself evil when it bites you or gives you-you know-
 
 [01:16:25] Art Bell:  
-Hungry.
+No, just hungry.
 
 [01:16:26] Paul F. Eno:  
 Or whatever. It was neutral. It was neutral.
@@ -686,7 +686,13 @@ It was. It was. I've seen. I've seen. I think there are a number of species of t
 Can you describe to whatever physical vision you had of these things when they were sort of halfway there? What were you seeing?
 
 [01:17:19] Paul F. Eno:  
-Well, in the Bridgeport case and in a number of cases since then, I've seen them in different ways. I'm primarily a feeler of these things. In other words, I'm very good at telling where they are and this sort of just by feeling the electrical energies and this sort of thing.
+Well, in the Bridgeport case and in a number of cases since then, I've seen them in different ways. I'm primarily a feeler of these things. In other words,
+
+[01:17:28] Art Bell:  
+Yes.
+
+[01:17:29] Paul F. Eno:  
+You know, I'm very good at telling where they are and this sort of just by feeling the electrical energies and this sort of thing.
 
 [01:17:33] Art Bell:  
 Right,
@@ -985,10 +991,10 @@ Entirely possible. When we get a working quantum computer, it may answer questio
 Well, I don't pretend to know how it works, but that's what he's doing.
 
 [01:54:39] Art Bell:  
-But
+Uh-huh.
 
 [01:54:40] Paul F. Eno:  
-But again, yeah, it's the thing is people have criticized me for trying to explain everything, and I say, you know, everything has an explanation. But it's do we have the guts to accept the explanations? Because that's where the real wonder lies.
+But, but again, yeah, it's, it's - see, the thing is people have criticized me for trying to explain everything, and I say, you know, everything has an explanation. But it's do we have the guts to accept the explanations? Because that's where the real wonder lies.
 
 [01:54:56] Art Bell:  
 How does all of this square? All you've learned, and now obviously all you believe, Paul. How does this square with the traditional religious background? Any problems?

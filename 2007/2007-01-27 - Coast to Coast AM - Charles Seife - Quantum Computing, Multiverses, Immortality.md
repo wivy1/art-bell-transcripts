@@ -1208,7 +1208,7 @@ That's true. That's true.
 Oh, okay. So, what about the theory of walk-ins? How does that fit into the universe?
 
 [02:09:14] Art Bell:  
-I don't believe in that either.
+Doesn't believe in that either.
 
 [02:09:16] Caller 9 (Julia):  
 Really?

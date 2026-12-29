@@ -1202,7 +1202,13 @@ Hey, welcome back. It's great to hear you again, Whitley. Good to talk with you.
 Enlighten me.
 
 [02:25:14] Caller 13 (Stan):  
-I was an air traffic controller for the U.S. Air Force at Lajes Field in the Azores during the Arab-Israeli War, and we were supplying airplanes and munitions and all kinds of supplies to reinforce the Israel during that war, and everything had to go through the Azores because our European partners told us we couldn't fly through there. And during the entire airlift, we had no less than one and sometimes multiple UFO visits every day. Wow! I mean, wow! We were sending out. You know, they were following our jets coming in on final approach, and you know, I literally several times turned jets around to try to chase them. And
+I was an air traffic controller for the U.S. Air Force at Lajes Field in the Azores during the Arab-Israeli War, and we were supplying airplanes and munitions and all kinds of supplies to reinforce the Israel during that war, and everything had to go through the Azores because our European partners told us we couldn't fly through there. And during the entire airlift, we had no less than one and sometimes multiple UFO visits every day.
+
+[02:25:53] Art Bell:  
+Wow!
+
+[02:25:54] Caller 13 (Stan):  
+I mean, wow! We were sending out. You know, they were following our jets coming in on final approach, and you know, I literally several times turned jets around to try to chase them. And
 
 [02:26:07] Art Bell:  
 Sir, is there? Excuse me. Is there anything recorded of this? Are there any records of all this that a person could get? freedom of information. Whatever.

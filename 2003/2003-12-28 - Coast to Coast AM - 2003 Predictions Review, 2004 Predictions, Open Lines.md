@@ -853,7 +853,13 @@ Began actually doing nights, and then I did the morning show for KENI in Anchora
 Yeah, that's the station I listen to, KENI.
 
 [00:38:05] Art Bell:  
-That's our baby. Yes. All right. So, well, hey, how's the weather in Alaska?
+That's our baby.
+
+[00:38:06] Caller 9 (Fred):  
+Yes.
+
+[00:38:06] Art Bell:  
+All right. So, well, hey, how's the weather in Alaska?
 
 [00:38:09] Caller 9 (Fred):  
 Well, it was cold the past two or three nights, but it's going to warm up tomorrow. It's supposed to be in the 30s in the daytime tomorrow.
@@ -2017,10 +2023,22 @@ Yes, Waterworld definitely. Yes, I think you know we might be headed in that kin
 Do you have any friends named Noah?
 
 [01:32:54] Caller 25 (Jessica):  
-Noah, no. No, that I don't.
+Noah, no.
 
-[01:32:56] Art Bell:  
-All right, listen. Thank you for the call and your business. You too. Duly recorded as number twenty-four. Anybody else see Waterworld out there? You remember that? A world made of nothing but water. A time when, well, could it happen? I don't know. Wild card line, you're on the air. Hi.
+[01:32:55] Art Bell:  
+No, huh?
+
+[01:32:56] Caller 25 (Jessica):  
+No, that I don't.
+
+[01:32:58] Art Bell:  
+All right, listen. Thank you for the call, and your prediction is -
+
+[01:33:00] Caller 25 (Jessica):  
+Thank you. Have a great night.
+
+[01:33:01] Art Bell:  
+You too. Duly recorded as number twenty-four. Anybody else see Waterworld out there? You remember that? A world made of nothing but water. A time when, well, could it happen? I don't know. Wild card line, you're on the air. Hi.
 
 [01:33:20] Caller 26 (Susan):  
 Hi, Art.
@@ -2128,10 +2146,16 @@ But that will be the day.
 That's what you're saying.
 
 [01:36:04] Caller 26 (Susan):  
-That's what happens.
+Let's see what happens.
 
 [01:36:05] Art Bell:  
-All right, good enough. Okay. It's number twenty-five. Thank you. But I'll tell you, if I were, if our fate as a planet depended upon our behavior, our ethical, moral behavior, well, see you on the other side, baby. East of the Rockies, you're on the air.
+All right, good enough.
+
+[01:36:06] Caller 26 (Susan):  
+Okay.
+
+[01:36:07] Art Bell:  
+It's number twenty-five. Thank you. But I'll tell you, if I were, if our fate as a planet depended upon our behavior, our ethical, moral behavior, well, see you on the other side, baby. East of the Rockies, you're on the air.
 
 [01:36:28] Caller 27 (Ramona):  
 Hi.
@@ -3010,7 +3034,13 @@ Well, you know, really from a technology standpoint, I really see the mark of th
 How will we know?
 
 [02:14:28] Caller 38 (Matt):  
-It's already here. It's already here. There's already been. They're already implementing chips in people. They're doing experiments. That is true. I read that they're not. It was Time or Newsweek magazine that they're putting chips in people the size of a grain of rice.
+It's already here. It's already here. There's already been. They're already implementing chips in people. They're doing experiments.
+
+[02:14:36] Art Bell:  
+That is true.
+
+[02:14:37] Caller 38 (Matt):  
+I read that they're not. It was Time or Newsweek magazine that they're putting chips in people the size of a grain of rice.
 
 [02:14:44] Art Bell:  
 Yeah.
@@ -3562,7 +3592,13 @@ Well, I think it's enormous. I think we're destroying the earth. I think we're i
 And if you were in charge, what would you mandate?
 
 [02:41:12] Caller 44 (Rick):  
-Well, I don't know about mandate, but I would try to teach people that there's a better way to live, and they'd be happier and healthier. They'd feel more vital if they got away from eating so much meat, animal product.
+Well, I don't know about mandate, but I would try to teach people that there's a better way to live, and they'd be happier and healthier. They'd feel more vital if they got away from eating so much -
+
+[02:41:23] Art Bell:  
+Meat.
+
+[02:41:23] Caller 44 (Rick):  
+Animal product.
 
 [02:41:24] Art Bell:  
 All right. Well, I've got it. Thank you. It's the standard meat argument, I guess. They'd have to stop first, or I'm not going for it. And then even then, I'm not going for it anyway. So I guess we just rampage right over their lettuce-eating butts, right? Wildcard line, you're on the air. Hello.
@@ -3709,7 +3745,7 @@ Are you going to? Yeah. Don't read to me at all. Are you telling me the seven se
 Well, sir, I actually believe that four of them have already been opened. We're going through the process right now of opening the fifth, and as soon as Saddam Hussein, Osama bin Laden, and as it says in the Bible, their fellow servants and their brethren that should be killed, they will that were they should this should be fulfilled.
 
 [02:45:39] Art Bell:  
-All right, I got it. Thank you. Quick. I got it. We're going to. We're about to be reading a page or two of the Bible there. Well, seven, the seven seals being opened. That we are at number five right now, and I do suppose that it could be interpreted that way by somebody who reads the Bible. That some number of things have already occurred that would lead them to believe that maybe- You're on the air, West of the Rockies. Hi.
+All right, I got it. Thank you. Click. I got it. We were gonna - we're about to be reading a page or two of the Bible there. Well, seven, the seven seals being opened. That we are at number five right now, and I do suppose that it could be interpreted that way by somebody who reads the Bible. That some number of things have already occurred that would lead them to believe that maybe- You're on the air, West of the Rockies. Hi.
 
 [02:46:10] Caller 47:  
 Hello, Art.

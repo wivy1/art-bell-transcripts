@@ -628,10 +628,10 @@ It's very. I am so very, very proud of the research that we have produced, and t
 All right. Well, if I can draw any comfort from any of this, then it wouldn't be me. They're constantly calling me the Antichrist. So,
 
 [00:59:04] Robert Morning Sky:  
-Oh, I would wear that proudly, sir. Oh,
+Oh, I would wear that proudly, sir.
 
 [00:59:08] Art Bell:  
-Look. One more question, then back to the phones. It is about your fellow Native Americans. I mean, you're definitely outside the teepee on this one, and I wonder how other Native Americans that you have spoken with react to your information.
+Jeez. Ah, look. One more question, then back to the phones. It is about your fellow Native Americans. I mean, you're definitely outside the teepee on this one, and I wonder how other Native Americans that you have spoken with react to your information.
 
 [00:59:32] Robert Morning Sky:  
 Well, I was extremely surprised, but again, very, very proud to just recently, just two weeks before the excuse me after the accident occurred, I had been invited to attend a gathering of elders. Based the premise of the conference was to talk about the star knowledge, about the wisdom of star beings, etc.

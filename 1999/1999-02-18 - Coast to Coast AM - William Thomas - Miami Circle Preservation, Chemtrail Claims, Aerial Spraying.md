@@ -983,7 +983,13 @@ I'm doing all right. You're going to have to yell at us. You're not very loud. W
 I'm in Alaska.
 
 [01:37:53] Art Bell:  
-Alaska. What part? Well, turn your radio off, sir.
+Alaska. What part?
+
+[01:37:55] Caller 2:  
+Well...
+
+[01:37:58] Art Bell:  
+Turn your radio off, sir.
 
 [01:37:59] Caller 2:  
 Okay, hold on.

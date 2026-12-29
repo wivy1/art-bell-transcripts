@@ -317,10 +317,22 @@ Broken legs? Homesickness. Don't forget that.
 Oh, homesickness. That's right.
 
 [00:27:43] Richard C. Hoagland:  
-You know, and head injuries. Remember the firefighter interviewed by New Zealand television who had head injuries but appeared totally unmarked, unblemished, coherent?
+You know, and head injuries. Remember the firefighter interviewed by New Zealand television who had head injuries but appeared totally unmarked, unblemished,
+
+[00:27:49] Art Bell:  
+Yes.
+
+[00:27:49] Richard C. Hoagland:  
+coherent?
 
 [00:27:50] Art Bell:  
-Yes, everything under the sun. Oh, oh, Richard. By the way, I have- you're going to love this. "Hey, Art. Tom from Lakewood, Colorado, Denver. I just watched on Fox 13 News the doctor walked away when the plane landed- a plane landed in Chile. He said he felt okay. Said he had a great flight. Strange. Very strange."
+Yes.
+
+[00:27:51] Richard C. Hoagland:  
+Everything under the sun.
+
+[00:27:51] Art Bell:  
+Oh, oh, Richard. By the way, I have- you're going to love this. "Hey, Art. Tom from Lakewood, Colorado, Denver. I just watched on Fox 13 News the doctor walked away when the plane landed- a plane landed in Chile. He said he felt okay. Said he had a great flight. Strange. Very strange."
 
 [00:28:14] Richard C. Hoagland:  
 I watched this live on CNN this afternoon through videophone. They had it from Punta Arenas, which is the little point in Chile where the airplane touched down when they left the British base of Rothera on the continent.

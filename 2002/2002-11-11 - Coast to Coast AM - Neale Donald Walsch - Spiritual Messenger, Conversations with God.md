@@ -67,10 +67,10 @@ Hello.
 You are there.
 
 [00:17:27] Caller 1:  
-Okay.
+Okay, good.
 
 [00:17:28] George Noory:  
-Good. Yeah.
+I hope. Yeah. Where are you calling from?
 
 [00:17:28] Caller 1:  
 This is Coast to Coast. The Kingdom of Nye. AM 640.
@@ -117,7 +117,7 @@ They transmute into human form, human appearance. I suggest my companion, the ot
 Why do you think you're dreaming this?
 
 [00:20:00] Caller 1:  
-Well, I think it just shows that I'm ambivalent towards you. See, there's a different attitude. They're fearful, and I'm trying to cooperate with them. But I think it shows that I'm basically ambivalent towards ETs.
+Well, I think it just shows that I'm ambivalent toward- You see, there's a different attitude. They're fearful, and I'm trying to cooperate with them. But I think it shows that I'm basically ambivalent towards ETs.
 
 [00:20:12] George Noory:  
 How do you know?
@@ -1428,7 +1428,13 @@ Yeah, it occurs daily, and I deflect it by honoring the person who's doing the a
 That the variance in our beliefs does not have to bring violence to our lives. We can walk hand in hand, my friend, down the same path, even though we believe different things. Want to travel with me? And most people, not all, but most people, smile at me and say, "You know, you're hard to argue with."
 
 [03:43:19] George Noory:  
-Let's go to the wild card call now. Welcome to Coast to Coast. Hi. Hello.
+Let's go to the wild card call now. Welcome to Coast to Coast. Hi.
+
+[03:43:24] Caller 14 (Jake):  
+This is-
+
+[03:43:24] George Noory:  
+Hello.
 
 [03:43:25] Caller 14 (Jake):  
 This is Jake.

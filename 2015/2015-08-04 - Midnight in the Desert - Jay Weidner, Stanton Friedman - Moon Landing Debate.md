@@ -424,13 +424,19 @@ And one of the things I did in the three months that they were kind enough to ke
 Does that propulsion get us from here to the moon?
 
 [00:48:15] Stanton Friedman:  
-No, it doesn't. That's what I was because it creates ionized air plasma. Meteors do it all the time, you know.
+No, it doesn't. That's what I was because it creates ionized air plasma. Meteors do it all the time-
+
+[00:48:23] Art Bell:  
+Right.
+
+[00:48:23] Stanton Friedman:  
+You know.
 
 [00:48:24] Art Bell:  
 Right.
 
 [00:48:24] Stanton Friedman:  
-Right. And so there was even a study showing if you went to Mars, when you came back, if you used magneto aerodynamic control instead of retro rockets, you'd save weight. Of course, we haven't gone to Mars. Well, maybe somebody says we have. I guess some people are saying we have.
+And so there was even a study showing if you went to Mars, when you came back, if you used magneto aerodynamic control instead of retro rockets, you'd save weight. Of course, we haven't gone to Mars. Well, maybe somebody says we have. I guess some people are saying we have.
 
 [00:48:43] Art Bell:  
 Let's not take on Mars yet.

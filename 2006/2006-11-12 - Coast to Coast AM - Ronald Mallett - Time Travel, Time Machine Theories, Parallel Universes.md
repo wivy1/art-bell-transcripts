@@ -491,11 +491,17 @@ That suggests an absolute, unlimited number of universes, right?
 [01:16:39] Ronald Mallett:  
 Absolutely, exactly. For every possible alternative, there is a separate universe, and all of these universes are happening in different spaces. The space is technically called a superspace, where all these universes are happening. So there can be an unlimited number of them because they're not crowding each other. Now, the thing is that how does this apply to time travel? Well, if you and this was actually studied by a physicist at Oxford University, David Deutsch, looking at how quantum theory would affect these paradoxes. Suppose that you went back into the past. As soon as you arrive in the past, there would be a split in the universe. There would be two universes. You, for example, would find yourself emerging in a universe in which you could actually see yourself going into the machine. But there would be another universe in which you don't see that. Okay, so there are actually two separate universes. Now, the new universe, in other words, this gets around the so-called notion of the grandfather paradox, where you go back and
 
-[01:17:44] Art Bell:  
+[01:17:17] Art Bell:  
 Kill your grandfather.
 
-[01:17:46] Ronald Mallett:  
-Kill your grandfather, and or the way that I like to think of it, the more milder form is you go back and prevent your grandfather from getting married, for example, and you know, and if he doesn't get married, then he doesn't have your you know your father or mother, and they don't have you, so you know you shouldn't be around. But if you go back into the past, what the parallel universe theory says is that as soon as you arrive in the past, there would be a split. There would be a universe in which you, in fact, would be in a universe where you would have see your grandfather, and you could prevent his marriage. You would now find yourself in a very strange universe in which you were never born, but you are there. But the other universe, you would not have you emerging and affecting your grandfather, and that universe does give rise to you. The notion here is that you can go back into the past and change the past, but the past you change is not the past that you came from.
+[01:17:18] Ronald Mallett:  
+Kill your grandfather, and- or the way that I- I like to think of it, the more milder form is you go back and prevent your grandfather from getting married, for example, and you know, and if he doesn't get married, then he doesn't have your you know your father or mother, and they don't have you, so you know you shouldn't be around.
+
+[01:17:35] Art Bell:  
+Poof. That's right.
+
+[01:17:36] Ronald Mallett:  
+But if- if you go back into the past, what the parallel universe theory says is that as soon as you arrive in the past, there would be a split. There would be a universe in which you, in fact, would be in a universe where you would have see your grandfather, and you could prevent his marriage. You would now find yourself in a very strange universe in which you were never born, but you are there. But the other universe, you would not have you emerging and affecting your grandfather, and that universe does give rise to you. The notion here is that you can go back into the past and change the past, but the past you change is not the past that you came from.
 
 [01:18:45] Art Bell:  
 The past you change is not the past you came from. So from that moment of change forward, everything would be different.

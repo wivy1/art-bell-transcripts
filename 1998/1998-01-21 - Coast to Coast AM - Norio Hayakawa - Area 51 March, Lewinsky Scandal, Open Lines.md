@@ -50,10 +50,10 @@ I believe that is true. Yes,
 Yes, and you know, one of the most interesting of this strange craft over Phoenix is that the Air Force, and it is my belief, personal belief, that it could have very well been one of our new startling series of aircraft that are presently going through more development in Area 51.
 
 [00:05:19] Art Bell:  
-Well, after all, they did develop the F-117. They did develop the B-2. They've developed all sorts of things up there. Now, a lot of people in recent days, Norio, have suggested that Area 51 is no more. That they have taken all the secret black budget stuff out of Area 51 and moved it into Utah.
+Well, after all, they did develop the F-117. They did develop the B-2. They've developed all sorts of things up there. Now, a lot of people in recent days, Norio, have suggested that Area 51 is no more. That they have taken all the secret black budget stuff out of Area 51 and moved it into Utah. I'm sure-
 
-[00:05:45] Norio Hayakawa:  
-I'm sure, I sure heard those reports, but it is, I believe, a hundred percent that that is not.
+[00:05:46] Norio Hayakawa:  
+I sure heard those reports, but it is, I believe, a hundred percent that that is not.
 
 [00:05:54] Art Bell:  
 You think, in fact, Area 51 is expanded?
@@ -89,13 +89,13 @@ And this is going to be a peaceful gathering of citizens and take place right at
 What is- I understand. What is the goal of the gathering?
 
 [00:08:27] Norio Hayakawa:  
-Well, Art, one of the goals. There are several goals, and one of the main goals is to have a spontaneous gathering of people and to bring to the attention of the news media, particularly the plight of former Area 51 workers and their families' plea. And their plea is, you know, for the cure of illnesses that were caused by long-term exposure highly toxic chemicals without their knowledge, while working at Area 51.
+Well, Art, one of the goals. There are several goals, and one of the main goals is to have a spontaneous gathering of people and to bring to the attention of the news media, particularly the plight of former Area 51 workers and their families' plea. And their plea is, you know, for the cure of illnesses that were caused by long-term exposure highly toxic chemicals without their knowledge, while working at Area 51, and-
 
 [00:09:05] Art Bell:  
 There is an ongoing lawsuit. I'm sure you're aware of it.
 
-[00:09:11] Norio Hayakawa:  
-Is an ongoing lawsuit. In fact, there was this hearing again in San Francisco in November, and nothing came out of it. But apparently, the there was a presidential determination, actually a presidential determination equivalent to an executive order. And so, in October, Mr. Clinton signed an executive order concerning the lawsuit, and the result, of course, is that there cannot be concerning environmental statutes at that location only at that location.
+[00:09:08] Norio Hayakawa:  
+It is an ongoing lawsuit. In fact, there was this hearing again in San Francisco in November, and nothing came out of it. But apparently, the there was a presidential determination, actually a presidential determination equivalent to an executive order. And so, in October, Mr. Clinton signed an executive order concerning the lawsuit, and the result, of course, is that there cannot be concerning environmental statutes at that location only at that location.
 
 [00:09:53] Art Bell:  
 Not security.
@@ -152,10 +152,16 @@ I just noticed. It says the event will start at 6 a.m. on Saturday, June 6th, ri
 Yes.
 
 [00:12:58] Art Bell:  
-So that's six on the sixth day of the month.
+So that's six on the sixth day of the month. Six-
 
-[00:13:02] Norio Hayakawa:  
-That is correct, Art. Six, six, six. Exactly, and the reason for the symbolism is that I really take symbology as pretty important, and looking in the past history, there's a lot of symbology used, even biblical symbology. For example, about exactly 222 years ago, the so-called Illuminati network was said to have started in Europe in actually on May 1st of 1776. And strangely enough, again, it may be a coincidence, numerical coincidence, but we will be celebrating the 222nd anniversary of both the May Day, the alleged beginning of the Illuminati movement, and also the July 4th this year will be the 222nd anniversary. So again, this may be just a coincidence, but the interesting thing, Art, is that beginning this year, 1998, 1999, and the year 2000, these 3 years all have the 666 symbology in it.
+[00:13:03] Norio Hayakawa:  
+That is correct, Art.
+
+[00:13:04] Art Bell:  
+Six, six, six.
+
+[00:13:06] Norio Hayakawa:  
+Exactly, and the reason for the symbolism is that I really take symbology as pretty important, and looking in the past history, there's a lot of symbology used, even biblical symbology. For example, about exactly 222 years ago, the so-called Illuminati network was said to have started in Europe in actually on May 1st of 1776. And strangely enough, again, it may be a coincidence, numerical coincidence, but we will be celebrating the 222nd anniversary of both the May Day, the alleged beginning of the Illuminati movement, and also the July 4th this year will be the 222nd anniversary. So again, this may be just a coincidence, but the interesting thing, Art, is that beginning this year, 1998, 1999, and the year 2000, these 3 years all have the 666 symbology in it.
 
 [00:14:30] Art Bell:  
 And so you intentionally did this thing.
@@ -197,7 +203,7 @@ Well, that's the big question. Did you know that we have technology in the milit
 Yes.
 
 [00:17:56] Norio Hayakawa:  
-And I think I'm sure you've read about it, but Pentagon just recently announced its new information war and high-ups holographic technology and programs.
+And I think I'm sure you've read about it, but Pentagon just recently announced its new information war and psyops holographic technology and programs.
 
 [00:18:13] Art Bell:  
 I was aware that we had developed some of that technology. Listen, do you want to hold on, Norio?

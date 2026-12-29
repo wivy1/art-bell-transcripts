@@ -449,7 +449,7 @@ Oh boy!
 And it was while he was on the approach to the airport, and I think it was December '95 that the order went out to stop the hotels here from flashing them about.
 
 [00:52:03] Art Bell:  
-I refuse to believe that our military is not, if it is an effective weapon, working really hard on laser technology to blind the other guy's pilots.
+Mm-hmm. I refuse to believe that our military is not, if it is an effective weapon, working really hard on laser technology to blind the other guy's pilots.
 
 [00:52:18] John B. Alexander:  
 Well, let me address that because there are things that can be done with lasers with that are eye safe. In other words, rather than working on blinding the pilot per se against the eyeballs, you can take a wave laser, use it against the cockpit. And as you know, inside the cockpit there really are little tiny fractures. So as the light hit, it diffracts, meaning the pilot cannot see outside. I haven't damaged his eyeballs or not, but these are bright enough, and we did this when I was at Los Alamos. That you can, you're familiar with the heads-up display or the HUD.

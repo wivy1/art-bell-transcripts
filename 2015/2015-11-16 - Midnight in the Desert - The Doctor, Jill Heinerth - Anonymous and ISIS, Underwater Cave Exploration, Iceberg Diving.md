@@ -692,13 +692,25 @@ Mm-hmm.
 All right, hold tight. We're at a short break. Holy mackerel! What an interview! You ever heard anything like this before? Jill Heinerth is my guest, and she is a diver, a underwater cave diver, and she did underwater cave diving on a place called Ice Island. Now this was a giant state-sized piece that calved off the Ross Ice Shelf, and she was in water that was a tenth of a degree from freezing. That would be the freezing temperature of salt water. Unbelievable. So I've been in a cruise ship, Jill, when there were like I think 30-foot waves, and you know the crew was getting sick. Nobody- you could walk down the aisles. Everybody was in their room tossing their cookies. So how in the world? How did your team do? I let me ask that. Going down with 60-foot to up to 100-foot waves, I can't even imagine.
 
 [00:48:10] Jill Heinerth:  
-No, it's terrifying, really. I mean, we had some crises where you know fuel tanks that were lashed to the deck broke free and were sliding around, and you know you're submarining off of every wave. It's terrifying. Yeah.
+No, it's terrifying, really. I mean, we had some crises where you know fuel tanks that were lashed to the deck broke free and were sliding around, and you know you're submarining off of every wave.
+
+[00:48:25] Art Bell:  
+Yeah.
+
+[00:48:26] Jill Heinerth:  
+It's terrifying. Yeah.
 
 [00:48:28] Art Bell:  
 Did most of the crew manage not to get seasick? They'd done it before.
 
 [00:48:33] Jill Heinerth:  
-Oh no, everybody got sick. Yeah, there's no way around it. Everybody got sick and everybody got injured. Yeah, you can't even go to the bathroom without getting injured.
+Oh no, everybody got sick. Yeah.
+
+[00:48:35] Art Bell:  
+Everybody.
+
+[00:48:35] Jill Heinerth:  
+There's no way around it. Everybody got sick and everybody got injured. Yeah, you can't even go to the bathroom without getting injured.
 
 [00:48:45] Art Bell:  
 Oh, let's not even talk about that. But yes, I have a clear picture in my mind that won't go away now. So, Ice Island. Okay, there's a lady on the radio, ham operator. How does that help you know when you've arrived where you want to be?
@@ -2313,7 +2325,16 @@ Huh. Wow.
 It could be walked.
 
 [02:25:55] Jill Heinerth:  
-I don't know about that. There are some pretty significantly long dry lava tubes in Hawaii, but don't know about any that connect the islands.
+I don't know about that.
+
+[02:25:56] Art Bell:  
+Really?
+
+[02:25:56] Caller 10:  
+Always wanted to know.
+
+[02:25:57] Jill Heinerth:  
+There are some pretty significantly long dry lava tubes in Hawaii, but don't know about any that connect the islands.
 
 [02:26:06] Caller 10:  
 Bummer. They said you could walk-

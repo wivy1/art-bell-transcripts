@@ -3403,7 +3403,13 @@ Ah, well, I faxed you about that man you had on, and I've heard you. It's not th
 Ah, maybe he was.
 
 [02:45:21] Caller 26 (Curtis):  
-Right. So we all have that. We could all do that if we want. Whatever. I had a-
+Right. So we all-
+
+[02:45:21] Art Bell:  
+Who knows?
+
+[02:45:22] Caller 26 (Curtis):  
+We all have that. We could all do that if we want. Whatever. I had a-
 
 [02:45:26] Art Bell:  
 Let me hear you do it.

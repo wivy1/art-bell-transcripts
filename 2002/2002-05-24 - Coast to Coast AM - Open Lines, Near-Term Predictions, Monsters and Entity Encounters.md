@@ -199,13 +199,19 @@ Yes, hi. My name is Mark, and I'm calling from Bradley, Illinois. I'm listening 
 Ah, the big monster in Chicago.
 
 [00:35:30] Caller 3 (Mark):  
-Yeah. Yes. You may not remember it, but I talked to you back on Halloween last year.
+Yeah.
+
+[00:35:31] Art Bell:  
+Yes.
+
+[00:35:32] Caller 3 (Mark):  
+You may not remember it, but I talked to you back on Halloween last year.
 
 [00:35:35] Art Bell:  
-Really?
+Oh, really?
 
 [00:35:36] Caller 3 (Mark):  
-Yeah, Halloween.
+Yeah, Halloween 2001.
 
 [00:35:37] Art Bell:  
 Must've been a Ghost to Ghost show.
@@ -466,10 +472,16 @@ Okay. All right.
 But what happened with the doctor? He told her that he did not want to speak to me on the phone.
 
 [00:48:02] Art Bell:  
-That he wanted you to come. Yeah.
+That he wanted you to come.
+
+[00:48:02] Caller 5 (Terry):  
+Yeah. So-
+
+[00:48:03] Art Bell:  
+Yeah.
 
 [00:48:03] Caller 5 (Terry):  
-So anyway, the next, and knowing that he worked for Area 51 for over 10 years, I knew not to call him Art. I knew it.
+So anyway, the next, and knowing that he worked for Area 51 for over 10 years, I knew not to call him, Art. I knew it.
 
 [00:48:11] Art Bell:  
 Then why'd you call him?
@@ -1402,16 +1414,16 @@ Well, I would like to say that I am surprised and shocked, but I'm not. The worl
 This is, I mean, this is widely reported by reputable news agencies that maybe would steer clear of anything that seems a little bit
 
 [01:31:40] Art Bell:  
-Paul Harvey
+Paul Harvey had it on.
 
 [01:31:41] Caller 13:  
 Way too extreme.
 
 [01:31:42] Art Bell:  
-Paul Harvey had it on. It was on Paul Harvey earlier,
+Paul Harvey had it on. It was on Paul Harvey earlier.
 
 [01:31:46] Caller 13:  
-Exactly.
+Yes, exactly.
 
 [01:31:46] Art Bell:  
 Yeah. All right, sir, I appreciate the call. Thank you very much. Yeah, it was non-human blood. I mean, here's a guy, a bouncer, big guy, I guess, stabbed in the street, lying in a pool of what should have been his own blood. Right? When you're stabbed when you're alive, you bleed out. So there's always a pool of blood unless the body's moved, and it's non-human blood. So what are the possibilities? Well, that he was stabbed somewhere else, brought here, dumped, and animal blood was substituted because you know after you've been dead for a while, your heart stops, you're not bleeding anymore, so the body could have been moved and then animal blood added. But that seems pretty exotic stuff, you know, to occur in the street. You know, a dumping of that sort. That's one possibility. Another is that something killed this man that was non-human. Not likely in London. And the third possibility is that the victim himself was not human. And I guess we're going to have to wait for the DNA test. That takes a while. Wildcard line, you're on the air. Good morning.
@@ -1729,16 +1741,22 @@ Now you've got to admit, that sounds pretty wild.
 It sounds very wild, but I she's had contact with spirits, I guess, for several years now. So I guess the only thing I could do is take her word on it.
 
 [01:46:20] Art Bell:  
-She is not carrying Napoleon's child, is she? I mean, that would be news for the world. No.
+She is not carrying Napoleon's child, is she? I mean, that would be news for the world.
+
+[01:46:24] Caller 15:  
+No.
+
+[01:46:24] Art Bell:  
+No, huh?
 
 [01:46:25] Caller 15:  
-No, I don't think so.
+No, I don't think so. But just-
 
 [01:46:27] Art Bell:  
-But did you believe her?
+Did you believe her?
 
 [01:46:30] Caller 15:  
-Was a little hard to hear at first, but I think eventually it just became such a factor in her life. She couldn't focus on her schoolwork. She couldn't focus on really anything because this was bothering her so much.
+It was a little hard to hear at first, but I think eventually it just became such a factor in her life. She couldn't focus on her schoolwork. She couldn't focus on really anything because this was bothering her so much.
 
 [01:46:48] Art Bell:  
 That's incredible. See if you can get her to call me.

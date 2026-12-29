@@ -164,7 +164,13 @@ Okay. Well,
 That's contrary to what I read here. It said toxicology came up empty.
 
 [00:29:07] Butch Witkowski:  
-Right. Yeah. There were first. She said there were two autopsies. Nothing was found. Toxicology revealed nothing. No, it did not reveal anything. But the toxicology that's done at a post, which is like a preliminary, would be like in a drunk driver case. The blood alcohol would be taken. That would be done right there at the hospital.
+Right. Yeah. There were first. She said there were two autopsies. Nothing was found. Toxicology revealed nothing. No, it did not reveal anything. But the toxicology that's done at a post, which is like a preliminary-
+
+[00:29:28] Art Bell:  
+Mm-hmm.
+
+[00:29:29] Butch Witkowski:  
+Would be like in a drunk driver case. The blood alcohol would be taken. That would be done right there at the hospital.
 
 [00:29:34] Art Bell:  
 Sure.
@@ -388,7 +394,13 @@ Okay, now the reference to vital reaction means. Well, let's put it. If I was a 
 Sure, and if it's postmortem, there's no blood moving, so you're not going to get much bleeding.
 
 [00:51:49] Butch Witkowski:  
-Exactly correct. Well, this guy, this, as they're describing the wounds, they're also describing putting in vital reaction. Now, when they say that, that means that this guy was alive when this was done.
+Exactly correct.
+
+[00:51:50] Art Bell:  
+Mm-hmm.
+
+[00:51:50] Butch Witkowski:  
+Well, this guy, this, as they're describing the wounds, they're also describing putting in vital reaction. Now, when they say that, that means that this guy was alive when this was done.
 
 [00:52:06] Art Bell:  
 My God.
@@ -837,10 +849,10 @@ And yet earlier you suggested they were studying things like Alzheimer's and so 
 Yeah, I think they're studying a lot. I think it's not just. I guess the problem I have with the studying is that they keep studying the same thing over and over and over. It'd be different if all of a sudden we started finding or learning that the brains were missing. You know, okay, that's another story. But these are the same things: the tongues, the jaws, the throats, the ears, the eyes, the sexual organs, the intestines, anus. It's the same thing. It does not change. There is no change in any case.
 
 [01:49:19] Art Bell:  
-Right. Well, okay. There are some who speculate with regard to cattle mutilations and human ones that perhaps what they're doing is monitoring our environment
+Right. Well, okay. There are some who speculate with regard to cattle mutilations and human ones that perhaps what they're doing is monitoring our environment through-
 
 [01:49:32] Butch Witkowski:  
-Through- sure, our toxins in the air or that that would take in the nuclear, you know- are they getting ready to come to this planet and they want to check us out and check out you know what we're going to be like or is this going to be a place that they could survive or they could even visit without you know the War of the Worlds type of- they get a flu virus and they all die?
+They could be. Sure, our toxins in the air or that that would take in the nuclear, you know- are they getting ready to come to this planet and they want to check us out and check out you know what we're going to be like or is this going to be a place that they could survive or they could even visit without you know the War of the Worlds type of- they get a flu virus and they all die?
 
 [01:50:00] Art Bell:  
 Yeah, exactly. Or are we in the process of changing this into a place that would not be habitable for them?

@@ -1046,13 +1046,7 @@ Right. Regulators.
 Equipment and other things I guess too?
 
 [00:55:37] Stuart H. Rodman:  
-Other things which are very important to know about.
-
-[00:55:40] Art Bell:  
-Yes.
-
-[00:55:41] Stuart H. Rodman:  
-We all understand the concept of a surge protector now.
+Other things which are very important to know about. Yes. We all understand the concept of a surge protector now.
 
 [00:55:43] Art Bell:  
 Sure.
@@ -1334,19 +1328,25 @@ Well, if- Now for years and years that was no problem. In fairness, NERC points 
 It's just put another way, electric companies tend to use the same vendors and equipment.
 
 [01:04:52] Stuart H. Rodman:  
-Right. Exactly.
+Right. Exactly. I think-
 
 [01:04:53] Art Bell:  
-I think sure.
+Sure.
 
 [01:04:54] Stuart H. Rodman:  
 Exactly. Exactly.
 
 [01:04:54] Art Bell:  
-Okay. You probably see that in many industries.
+Okay.
 
-[01:04:57] Stuart H. Rodman:  
-So having said that, right, the common mode failure, though, the common mode failure is the ultimate nightmare as far as the operation of the power grid next year. If it turns out that, for instance, that there are components like undetected. They go undetected by the best efforts of all the people that are out there trying to find them.
+[01:04:55] Stuart H. Rodman:  
+You probably see that in many industries.
+
+[01:04:57] Art Bell:  
+So having said that-
+
+[01:04:58] Stuart H. Rodman:  
+Right. The common mode failure, though, the common mode failure is the ultimate nightmare as far as the operation of the power grid next year. If it turns out that, for instance, that there are components like undetected. They go undetected by the best efforts of all the people that are out there trying to find them.
 
 [01:05:21] Art Bell:  
 And then, surprise, surprise!

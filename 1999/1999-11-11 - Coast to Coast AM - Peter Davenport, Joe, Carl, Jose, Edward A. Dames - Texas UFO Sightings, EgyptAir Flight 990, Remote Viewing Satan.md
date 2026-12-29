@@ -906,7 +906,19 @@ At all. Captain, how do you feel about reporting? Both of you feel about reporti
 I do not. Personally, I do not.
 
 [01:02:49] Captain Carl:  
-Yeah. Doesn't bother me. We all saw something. We all have a pretty consistent view as to what it was. existed or it didn't exist? And say what you will, but we saw the objects, and nobody knows what they were, and nobody has anything on radar.
+Yeah.
+
+[01:02:51] Jose:  
+I don't know.
+
+[01:02:51] Captain Carl:  
+Doesn't bother me. We all saw something. We all have a pretty consistent view as to what it was.
+
+[01:03:00] Art Bell:  
+Mm-hmm.
+
+[01:03:01] Captain Carl:  
+It either existed or it didn't exist. And say what you will, but we saw the objects, and nobody knows what they were, and nobody has anything on radar.
 
 [01:03:13] Art Bell:  
 In your years of flying, have you seen anything like it before?
@@ -1368,12 +1380,10 @@ Now this one. So the way we, the way as as technical reporters, the way that we 
 Wow,
 
 [01:43:05] Edward A. Dames:  
-You'll hear that on the recorder. That should be retrievable, and as soon as the seas reach lower levels, because it's
+You'll hear that on the recorder. That should be retrievable, and as soon as the seas reach lower levels, because it's high season.
 
 [01:43:15] Art Bell:  
-High season.
-
-All right, here's a question for you, and this calls for speculation, unfortunately. If that's what occurred, will they, assuming they recover the cockpit voice recorder, would they release that Ed or not?
+Got it, but all right, here's a question for you, and this calls for speculation, unfortunately. If that's what occurred, will they, assuming they recover the cockpit voice recorder, would they release that Ed or not?
 
 [01:43:33] Edward A. Dames:  
 Actually, that's an interesting question. My fiance asked me that yesterday, and I think that the answer is yes because we're dealing with the safety of passengers. If something breaks on an aircraft, the airline industry needs to know that, and people need to know that so that that that fix is occurs.
@@ -1913,7 +1923,7 @@ All right. Can they plunge right into chat?
 They can.
 
 [02:24:24] Art Bell:  
-All right. And last night, I had George Carlin on.
+All right. Ed, last night, I had George Carlin on. And...
 
 [02:24:31] Edward A. Dames:  
 Oh, I heard.

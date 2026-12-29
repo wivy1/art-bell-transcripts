@@ -237,16 +237,22 @@ Not all, because I'm still in consultation with the Almighty. But I can give you
 So wait a minute. Let me understand. I have listeners. Anyway, I want to understand. You're saying you're in contact with God.
 
 [00:26:19] Caller 2 (The Prophet):  
-Yes, sir, and you can be too.
+Yes, sir.
 
 [00:26:20] Art Bell:  
-And God, God is well. Okay, I hear you. God is explaining all of this to you personally.
+Uh-huh.
+
+[00:26:20] Caller 2 (The Prophet):  
+And you can be too.
+
+[00:26:20] Art Bell:  
+And God, God is- well, Okay, I hear you. God is explaining all of this to you personally.
 
 [00:26:26] Caller 2 (The Prophet):  
 Yes, sir.
 
 [00:26:27] Art Bell:  
-Huh. Okay, then I have a couple of questions for you.
+Uh-huh. Okay, then I have a couple of questions for you.
 
 [00:26:30] Caller 2 (The Prophet):  
 Certainly.
@@ -2047,7 +2053,13 @@ Well, right now we do, but as you're pointing out, there's a kind of criminal el
 Well, Oppenheimer played the science game.
 
 [01:59:29] Hank Wesselman:  
-Yeah. Right. The religion game. All right, the religion game is under siege right now because it's being exposed for what it is.
+Yeah.
+
+[01:59:30] Art Bell:  
+Right?
+
+[01:59:30] Hank Wesselman:  
+Now the religion game. All right, the religion game is under siege right now because it's being exposed for what it is.
 
 [01:59:37] Art Bell:  
 Well, but see, the religious, the religion game, seems to be part of the. Well, just listen to this, and we'll come back and talk about it. The religion game.

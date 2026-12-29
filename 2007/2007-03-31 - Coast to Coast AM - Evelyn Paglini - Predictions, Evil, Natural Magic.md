@@ -693,10 +693,16 @@ There, if they have a very good, strong faith, okay. And I don't care what the t
 A spell and a curse-they're synonyms, same thing.
 
 [01:03:40] Evelyn Paglini:  
-Ah, well, yeah, it can be depending on who the person is that's performing it. They can be exchanged, yeah.
+Ah, well, yeah, it can be depending on who the person is that's performing it.
+
+[01:03:48] Art Bell:  
+Okay.
+
+[01:03:48] Evelyn Paglini:  
+They can be exchanged, yeah.
 
 [01:03:50] Art Bell:  
-Can a
+Can a curse-
 
 [01:03:51] Evelyn Paglini:  
 But a curse normally, honey, can be generational. Where a spell normally will only last a particular length of time.
@@ -1065,10 +1071,10 @@ Yeah, but be careful. Make sure that you have justice on your side because it'll
 All right, I'm Art Bell. We'll be right back. My guess is we don't change too many minds. There's a lot of people in the audience who know magic works, and then there's another group out there who thinks it's just so much bunk, and they probably aren't going to change their mind. I suppose we'll make a difference at the periphery, perhaps you know, out at the edges a little bit. My guest is Dr. Evelyn Paglini, and her website that would be the place to go if you have a computer at `www.mysticalblend.com`. M-Y-S-T-I-C-A-L-B-L-E-N-D dot com. Now there are potions and there are rituals and there are instructions and it's all up there. Otherwise we'll get those numbers out to you again, so get a paper and a pencil handy. This woman knows what she's talking about. We'll be right back. It's such a basic question and it never occurred to me. It's been so long since we've had Evelyn on the air with us. Dale in Hawaii asks simply, "Please ask Evelyn, what exactly is magic?"
 
 [01:35:54] Evelyn Paglini:  
-Magic is the uses of energies, vibrations and forces and the manipulation of those in order to get a result. So you're
+Magic is the uses of energies, vibrations and forces and the manipulation of those in order to get a result. So you're using nature-
 
 [01:36:07] Art Bell:  
-So, in other words, it's and that's, I guess, why they call it practical magic.
+So, in other words, it's and that's, I guess, why they call it practical magic, huh?
 
 [01:36:11] Evelyn Paglini:  
 Yeah, you're using nature and the elements, which is the energies and forces and vibrations of the universe, and you're manipulating and controlling them. You are bending them to your will, and you're focusing them in order to obtain a desired result.
@@ -1956,10 +1962,10 @@ Well, I'll tell you again. The course, the mind development course that I have, 
 Thank you.
 
 [02:32:26] Art Bell:  
-We've got to go. Thank you. Have a wonderful night, Evelyn.
+We've got to go. Thank you. Have a wonderful night, Evelyn. Talk to you next time.
 
 [02:32:30] Evelyn Paglini:  
-Talk to you next time. Thank you so much. Bye-bye.
+Thank you so much. Bye-bye.
 
 [02:32:31] Art Bell:  
 That, ladies and gentlemen, is Evelyn Paglini from the High Desert. Tomorrow night, Ed Dames. You remember about the bees, right? Good night from the High Desert.

@@ -2910,7 +2910,13 @@ Yes.
 And if you're aware, there's two hurricanes that have just gone through the Philippines and right inland and wiped the dickens out of the coast there. And what was happening was these- whatever was making this heat was producing the cyclonic or hurricane winds, and of course went right through that whole area. So we saw that.
 
 [02:38:37] Art Bell:  
-Now that's down close to you. Can I ask you, Stan? I had a report that the typhoon, really, you guys down there have typhoons. Yeah. That the typhoon that was headed for the Philippines at one point had sustained winds of 180 miles an hour. Is that correct?
+Now that's down close to you. Can I ask you, Stan? I had a report that the typhoon, really, you guys down there have typhoons.
+
+[02:38:47] Stan Deyo:  
+Yeah.
+
+[02:38:47] Art Bell:  
+That the typhoon that was headed for the Philippines at one point had sustained winds of 180 miles an hour. Is that correct?
 
 [02:38:55] Stan Deyo:  
 It could be. I'd have to check the links on that. On my web page, I do have a link that goes into the whole American tornado and earthquake and hurricane watch, and you can actually plug in and get the track and velocity of it as every report comes in, plus some of the satellite photos of it.

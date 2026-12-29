@@ -440,13 +440,25 @@ Oh, I know a lot about it. My book, Extraterrestrials Are on the Moon, is actual
 Well, now let me stop you. Richard Hoagland-again, I can see his name is going to come up a lot-has done the same measurements, not in Babylonian cubits, but using other means of measurement, and has come up with what I consider to be almost indisputable evidence that there is a mathematical relationship between these artifacts up there.
 
 [00:21:13] Cynthia L. Turnage:  
-Oh, I agree. I know I studied Hoagland's work, you know, extensively. I agree with his findings entirely. But I'm just saying that they can also be measured in Babylonian cubits. Just because.
+Oh, I agree. I know I studied Hoagland's work, you know, extensively. I agree with his findings entirely. But I'm just saying that they can also be measured in Babylonian cubits.
+
+[00:21:23] Art Bell:  
+In Babylonian cubits.
+
+[00:21:25] Cynthia L. Turnage:  
+Just because-
 
 [00:21:25] Art Bell:  
 What is a Babylonian cubit compared to an inch or a foot or a yard?
 
+[00:21:31] Cynthia L. Turnage:  
+It's 18 inches.
+
+[00:21:33] Art Bell:  
+18.
+
 [00:21:33] Cynthia L. Turnage:  
-It's 18 inches. 18. And it's also the measuring system that the Bible says is used in heaven, and heaven is planet Nibiru. So here we've got, you know, Sitchin talked about in his book Genesis Revisited how that was probably a base. Mars.
+And it's also the measuring system that the Bible says is used in heaven, and heaven is planet Nibiru. So here we've got, you know, Sitchin talked about in his book Genesis Revisited how that was probably a base. Mars.
 
 [00:21:48] Art Bell:  
 Wait, wait, wait! You're getting too far ahead of me.
@@ -2777,13 +2789,25 @@ All right, it is `www.fastlane.net/~normw/` is that right?
 Yeah, and I'm still gonna send you some of those photos, okay?
 
 [02:08:46] Art Bell:  
-Oh, not only okay, whatever you do, don't not send them. All right,
+Oh, oh, not only okay, whatever you do, don't not send them. All right, you send-
 
 [02:08:53] Cynthia L. Turnage:  
 You still want my book War in Heaven?
 
 [02:08:55] Art Bell:  
-Yes, I do, and I will scan those photographs, and I promise you, and the audience that I will get them up there. All right. Okay. West of the Rockies, you're on the air with Cynthia Turnage. Hi.
+Yes, I do.
+
+[02:08:56] Cynthia L. Turnage:  
+Okay.
+
+[02:08:56] Art Bell:  
+And I, and I will scan those photographs, and I promise you, and the audience that I will get them up there. All right?
+
+[02:09:01] Cynthia L. Turnage:  
+Okay.
+
+[02:09:02] Art Bell:  
+West of the Rockies, you're on the air with Cynthia Turnage. Hi.
 
 [02:09:05] Caller 26:  
 Yes. How you doing, Art?

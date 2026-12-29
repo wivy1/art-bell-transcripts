@@ -1303,7 +1303,7 @@ Okay, but in doing so, you would reveal the-
 Well, you'd reveal that you had the longitudinal waves, and obviously you'd weaponize them.
 
 [01:17:35] Richard C. Hoagland:  
-Well, wait a minute. You wouldn't have to because you see, space science is kind of unpredictable. And I talked to Tom Van Flandern, who of course is one of our celestial mechanics experts. He and Don Yeomans at JPL are having this interesting little food fight because Tom is thinking that the severe part of the storm will be this year, and Yeomans is saying it's going to be next year, November '99. It's kind of like comets. Remember how many comets that come around the sun are that kind of have fizzled?
+Well, wait a minute. You wouldn't have to because you see, space science is kind of unpredictable. And I talked to Tom Van Flandern, who of course is one of our celestial mechanics experts. He and Don Yeomans at JPL are having this interesting little food fight because Tom is thinking that the severe part of the storm will be this year, and Yeomans is saying it's going to be next year, November '99. It's kind of like comets. Remember how many comets that come around the sun, Art, that kind of have fizzled?
 
 [01:18:02] Art Bell:  
 Yes. Oh yes.
@@ -1858,7 +1858,7 @@ Did that.
 Tom, let me stop you and ask you a question. It seems like the right place to ask it. Somebody in email sent me a summary, or said there is a website with a summary of your contributions and claims. And one of the claims, according to that site, is that the Russian scalar electromagnetic weapons appear to be involved in UFO abductions and reports of cattle mutilations?
 
 [02:06:13] Tom Bearden:  
-Well, no, I don't think the scalar weapons are involved in that. By the way, the Russians call them energetics weapons, and what they are involved in - they definitely generated the Gulf War syndrome, in my opinion. I think I can generate the mechanism that did that, and I think the signatures are there. So
+Well, no, I don't think the scalar weapons are involved in that. By the way, the Russians call them energetics weapons, and what they are involved in - they definitely generated the Gulf War syndrome, in my opinion. I think I can generate the mechanism that did that, and I think the signatures are there. So they-
 
 [02:06:31] Art Bell:  
 Anyway, it was not done-

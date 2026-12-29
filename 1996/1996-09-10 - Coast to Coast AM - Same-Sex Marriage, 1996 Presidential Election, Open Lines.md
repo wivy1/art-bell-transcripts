@@ -31,7 +31,7 @@ How you doing?
 Fine.
 
 [00:25:09] Caller 1 (Stu):  
-Yeah, this is Stu from El Paso. Hey, you know, my-I don't know what political persuasion you are. I can't really, really figure it out.
+Yeah, this is Stu from El Paso. Hey, you know, my-I don't know what political persuasion you are. I can't really, really figure you out.
 
 [00:25:20] Art Bell:  
 Figure it out? I don't know either.
@@ -145,10 +145,10 @@ Yeah,
 It's unbelievable.
 
 [00:28:50] Art Bell:  
-I know. Well, there's a lot of unbelievable stuff. I appreciate your call, sir. Yeah,
+I know. Well, there's a lot of unbelievable stuff. I appreciate your call, sir. Thank you.
 
 [00:28:54] Caller 1 (Stu):  
-I appreciate your taking it.
+Yeah, I appreciate your taking it.
 
 [00:28:55] Art Bell:  
 You take care. What I hope and what I believe are two different things, and I was trying to tell you what I really think is going to happen. And I don't think Harry Browne and I don't think Ross Perot are going to be in the debates this year. And I'm sure Harry Browne hopes he's going to be in the debates, and you should not let up your efforts to get him in the debates. But the fact that he has secured a position on this program on the 25th, the date of the debates, I think tells you how he feels about the possibility. And so there's reality, and then what you hope. Listen, one other little item here. Also tonight on my web page is a diagram of the lights that formed while a photographer took video of them. The lights had formed. Well, yes, lights had formed and then produced, supposedly, on videotape, and lots of people have now seen it. In nine seconds, a crop circle. If you want to see that crop circle, the nine-second beauty, with the measurements and the reference to the lights and all the rest of it, it's also up on the web page. And by the way, in talking to Dr. Courtney Brown earlier in the day, he said, "Be sure and go take a look at his website, because in the last few days it has been modified, and he's got all kinds of newer, really cool stuff on his website." I did not get an opportunity to go in there and look myself. We have a jump-off point, so for whatever you would like to do, go up to my page and from there jump to Courtney's and take a look. The address for those of you that might not have it is `www.artbell.com`. `www.artbell`, no space dot com, easy to get to. All right, back to the phones. West of the Rockies, you're on the air. Hi. I guess you're not. East of the Rockies, you're on the air. Good morning.
@@ -186,8 +186,8 @@ Is Pat Choate from Texas?
 [00:31:48] Caller 2 (Russ):  
 Yeah, I heard he was. Yeah.
 
-[00:31:51] Art Bell:  
-I was not aware of that.
+[00:31:50] Art Bell:  
+Hmm. I was not aware of that.
 
 [00:31:52] Caller 2 (Russ):  
 Something to ponder, I guess.
@@ -412,10 +412,10 @@ You didn't know that?
 No.
 
 [00:39:27] Art Bell:  
-Oh man! Listen, I'm at the top of the hour, so I've got to go. I appreciate your call. All right? Okay.
+Oh man! Listen, I'm at the top of the hour, so I've got to go. I appreciate your call. All right?
 
 [00:39:31] Caller 5:  
-Take care.
+Okay, take care.
 
 [00:39:32] Art Bell:  
 Yeah, you take care.
@@ -1462,10 +1462,16 @@ Okay, Max. You know, maybe you're like, it's hard to say. You know, you might ha
 Listen, listen, you two, we're out of time. Do you both agree that obviously it's not time yet?
 
 [02:00:44] Caller 19 (Cheryl):  
-Well, obviously, I agree with that. I doubt it. I,
+Well,
+
+[02:00:44] Caller 18 (Max):  
+Obviously.
+
+[02:00:45] Caller 19 (Cheryl):  
+I agree with that. I doubt if Max-
 
 [02:00:46] Caller 18 (Max):  
-I, I do. I do, Art. I do.
+I, I, I do. I do, Art. I do.
 
 [02:00:48] Art Bell:  
 All right. I thank you both for the call. It was really, really a good discussion. Thank you. It's probably going to happen. It may not be time yet, and the court may settle all of that soon, anyway. This is the CBC Radio Network.
@@ -1534,7 +1540,7 @@ Well, I just think it's view now is, after like being 44, I just consider we wen
 You're evading the question.
 
 [02:10:39] Caller 20 (Joseph):  
-Oh, what's that? Oh, what they would say? I,
+Oh, what's that? Oh, what they would say? I, I agree with-
 
 [02:10:43] Art Bell:  
 You know, we're talking about the religious view versus perhaps the legal view. Legally, abortion is perfectly all right in America, and as the facts are here said, conservative and liberal courts have both alike ruled that it shall remain legal. And if a woman has a right to choose whether or not to kill a fetus, why shouldn't she be able to choose her partner in marriage?

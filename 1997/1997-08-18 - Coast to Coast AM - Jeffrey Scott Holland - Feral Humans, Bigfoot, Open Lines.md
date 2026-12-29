@@ -392,8 +392,14 @@ Okay, and then he saw an object really speed by.
 [00:39:29] Caller 5:  
 Right. And I was curious if anybody else seen the same thing.
 
-[00:39:35] Art Bell:  
-Did you ask the audience? Well, we just did.
+[00:39:34] Art Bell:  
+Um.
+
+[00:39:36] Caller 5:  
+Could you ask the audience?
+
+[00:39:36] Art Bell:  
+Well, we just did.
 
 [00:39:37] Caller 5:  
 Oh, I'm sorry.

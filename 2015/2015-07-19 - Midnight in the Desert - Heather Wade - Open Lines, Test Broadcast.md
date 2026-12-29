@@ -192,8 +192,8 @@ Tell everybody how much better it sounds when you use a headphone mic.
 [00:27:08] Caller 2 (James):  
 Oh, it's great. I feel like I am talking to you on the phone, but I've got stereo and I can hear you in my left and hear you in my right. I've got my hands free, so I can continue to do what I'm doing at the moment, which is I'm supposed to be repairing some mobile phones because that's what I do. I work for myself as well.
 
-[00:27:26] Art Bell:  
-You repair mobile phones?
+[00:27:27] Art Bell:  
+You- wait a minute, wait a minute. You- you repair mobile phones?
 
 [00:27:30] Caller 2 (James):  
 I do. Yes.

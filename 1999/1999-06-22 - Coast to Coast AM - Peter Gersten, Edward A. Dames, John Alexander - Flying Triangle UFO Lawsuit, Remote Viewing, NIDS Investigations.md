@@ -1598,7 +1598,7 @@ Yeah, and those are good people. They are unimpeachable observers. Robert Bigelo
 All right, the bait.
 
 [01:46:24] Edward A. Dames:  
-Okay, the bait. What we're dealing with, it's not a matter of technology. It's- contact's not about technology. It's about meanings and values. They're looking for the right response on our part before they come forward a little bit closer to us and allow any higher degree of contact.
+Okay, the bait. What we're dealing with, it's not a matter of technology. It's- contact's not about technology. It's about meanings and values. They're looking for the right response on our part before they come forward a little bit closer to us and allow any higher degree of contact. Okay?
 
 [01:46:44] Art Bell:  
 Intellectual or spiritual response, what?
@@ -2135,7 +2135,13 @@ Ergot. And if you eat grass heads or grain heads that are contam- like maize or 
 Then it's part of the food chain.
 
 [02:26:49] Edward A. Dames:  
-Well, no, no, no. Actually, no. They have not just hallucinogenic effects, but there is a gangrenous effect that- actually, this is unbelievable, but it actually happens. You can check with veterinarians. The limbs fall off at the joints.
+Well, no, no, no. Actually, no. They-
+
+[02:26:52] Art Bell:  
+Oh?
+
+[02:26:52] Edward A. Dames:  
+They, they have not just hallucinogenic effects, but there is a gangrenous effect that- actually, this is unbelievable, but it actually happens. You can check with veterinarians. The limbs fall off at the joints.
 
 [02:27:10] Art Bell:  
 What?

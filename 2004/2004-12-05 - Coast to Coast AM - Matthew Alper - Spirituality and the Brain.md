@@ -492,7 +492,7 @@ Hey, I've got a very simple question concerning the TiVo and the-
 Okay. Yes.
 
 [00:39:23] Caller 5 (Jeff):  
-Anyways, if it's going to be wrong for us to go ahead and fast forward past the question of the commercials?
+Anyways, if it's going to be wrong for us to go ahead and fast forward past the commercials?
 
 [00:39:29] Art Bell:  
 Yeah, that's what they're saying. Yeah.
@@ -2126,7 +2126,13 @@ I don't know if we do either. We can try. Where are you?
 Is this Art?
 
 [02:30:21] Art Bell:  
-Yeah. Yes. Where are you?
+Yes, yes, yes.
+
+[02:30:22] Caller 10:  
+Oh.
+
+[02:30:22] Art Bell:  
+Where are you?
 
 [02:30:23] Caller 10:  
 Manitoba.

@@ -2705,13 +2705,22 @@ I just wanted to. I know you don't like scripture, Art, but I'm a Christian.
 It's not that I don't like scripture. Is just that I figure scripture is for Sunday, you know.
 
 [02:19:41] Caller 9:  
-Gotcha. But what I thought I'd mention real quick is, like, I mean, I'm a Christian, and I'd like to speak up for all the true Christians that, you know, I'd like to apologize on behalf because, like, I mean, anyone that calls themselves a Christian and goes around threatening people, Pamela, isn't doing what they're supposed to be doing anyway.
+Gotcha. But what I thought I'd mention real quick is, like, I mean, I'm a Christian, and I'd like to speak up for all the true Christians that, you know, I'd like to apologize on behalf because, like, I mean, anyone that calls themselves a Christian and goes around threatening people, Pamela,
+
+[02:19:55] Pamela Stonebrooke:  
+And judging.
+
+[02:19:55] Caller 9:  
+Isn't doing what they're supposed to be doing anyway.
 
 [02:19:58] Art Bell:  
-And she said, "And judging, and judging."
+And she said, "And judging."
+
+[02:20:00] Pamela Stonebrooke:  
+I agree.
 
 [02:20:00] Caller 9:  
-No, that's totally incorrect, and that's not right. And on behalf of all true Christians, I'd like to, you know, apologize for that.
+And judging. No, that's totally incorrect, and that's not right. And on behalf of all true Christians, I'd like to, you know, apologize for that.
 
 [02:20:06] Pamela Stonebrooke:  
 Oh well, thank you.

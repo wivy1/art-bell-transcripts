@@ -134,7 +134,19 @@ Michael, let me stop you and ask you how if they didn't speak that way, how did 
 They spoke logically and precisely. It wasn't without warmth. They greeted each other with friendliness. For the longest time, it was there wasn't much of a sense of humor present in it. Billy elicited exhibited his own humor, and they didn't quite get it for the longest time, quite literally. But they spoke directly, and what I was going to say is, the only time I ever saw in print any of these ETs use the word, the two words, "I believe." There was one occasion I can remember when the man that is, you know, supposedly a leader of their race, who's called Ptaah, same name as the ancient Egyptian god, he said to Billy, "I believe the person you're thinking of is named such and such." Other than that, they only spoke of what they knew and what they didn't know.
 
 [00:17:43] Art Bell:  
-All right, let's get to the why of it. Why Billy Meier, for example, instead of the head of Switzerland or the head of the United States, president or you know, Russia or whatever, why not a world leader? Why? Why this man? Why a Swiss guy living a rural lifestyle? Why him?
+All right, let's get to the why of it. Why Billy Meier, for example, instead of the head of Switzerland or the head of the United States, president or you know, Russia or whatever.
+
+[00:17:53] Michael Horn:  
+Sure.
+
+[00:17:53] Art Bell:  
+Why not a world leader? Why?
+
+[00:17:56] Michael Horn:  
+Why this man?
+
+[00:17:56] Art Bell:  
+Why a Swiss guy living a rural lifestyle? Why him?
 
 [00:18:04] Michael Horn:  
 Well, there's actually a host of reasons, but let me say that in addition to Billy, there were five other people who were selected as potentially being able to do this "quote unquote" mission. They either declined, or died, or were killed in car accidents, or what have you. There were a total of six people. Meier was one, and probably the main candidate. And the reason, and I'm just going to tell it again. This is going to be speculative. So for anybody who wants to scratch their head around this point, these people have conveyed in the material that reincarnation is a fact of life. I like to say there's a bumper sticker that would say, "Reincarnation. Don't worry about dying. You'll live through it." So they kind of hold this philosophy. We live millions of times. We have no recall, for the most part, of any of these experiences. And what we do is come back time and time and time again to evolve, to learn new lessons. And they claim to have the ability to track that essential part that reincarnates, that they call the human spirit, not the soul, but the human spirit.

@@ -862,7 +862,7 @@ Yeah, I - things like that when they happen are very unfortunate.
 Mm-hmm.
 
 [01:23:01] Nick Pope:  
-But I have - that bureaucracy wins over conspiracy every time. And the truth of it is that within government, just the same as within society as a whole, in business, in family affairs, people make mistakes, and I tend to be more charitable towards that.
+But I have - that bureaucracy wins over conspiracy every time. And the truth of it is that within government, just the same as within society as a whole, in business, in family affairs, people make mistakes, and I tend to be more charitable towards that because I think, you know-
 
 [01:23:22] Art Bell:  
 Well, that's because you're in government. You're a bureaucrat.

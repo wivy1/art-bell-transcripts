@@ -1097,10 +1097,22 @@ No, that's true. I self I had a little self exile job there, which really I was,
 But there wouldn't be any other reason for that exile, would there? That you can't talk about beyond.
 
 [00:58:46] Chuck Barris:  
-No, it's just something you don't talk. I just don't talk about that. Huh. I'm sorry, Art. I mean, I don't want to be a bad interview,
+No, it's just something you don't talk. I just don't talk about that.
+
+[00:58:51] Art Bell:  
+Uh-huh.
+
+[00:58:52] Chuck Barris:  
+I'm sorry, Art. I mean,
+
+[00:58:53] Art Bell:  
+No, it's all right. I-
+
+[00:58:53] Chuck Barris:  
+I don't want to be a bad interview, but-
 
 [00:58:55] Art Bell:  
-But you know, there's ways to talk about things without really talking about them, anyway. And I was just wondering, could we imagine that there might be reasons for your exile?
+You know, there's ways to talk about things without really talking about them, anyway. And I was just wondering, could we imagine that there might be reasons for your exile?
 
 [00:59:05] Chuck Barris:  
 No, not really.
@@ -2525,7 +2537,13 @@ Is assassination a justified?
 Absolutely. Absolutely. The president, I believe today or yesterday, declared that the CIA is allowed to kill al Qaeda. The there was a an executive order two nine three three three or something like that Reagan instituted that said there should be there will be no more assassinations of foreign whatever. And but this has been apparently rescinded by the president. I do believe there's a it's a necessity. It's got to be. It's tit for tat. I mean, you can't fight a war without this kind of war without this kind of stuff.
 
 [02:18:09] Art Bell:  
-Well, it would appear as though we have an enemy who really doesn't want a lot from us. Despite the fact that they're probably picking up on the Palestinian question, they really that's not really the central core. They just want us dead, pretty much. Yeah. They want us to die, and there's you know there's no bargaining here. They just want to kill us, and so I mean I don't know how else you deal with somebody who wants to kill you other than to get to them first.
+Well, it would appear as though we have an enemy who really doesn't want a lot from us. Despite the fact that they're probably picking up on the Palestinian question, they really that's not really the central core. They just want us dead, pretty much. And
+
+[02:18:22] Chuck Barris:  
+Yeah.
+
+[02:18:23] Art Bell:  
+they want us to die, and there's you know there's no bargaining here. They just want to kill us, and so I mean I don't know how else you deal with somebody who wants to kill you other than to get to them first.
 
 [02:18:32] Chuck Barris:  
 That's right.

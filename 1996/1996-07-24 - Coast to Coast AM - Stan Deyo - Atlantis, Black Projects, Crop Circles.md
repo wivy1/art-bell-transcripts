@@ -1141,10 +1141,10 @@ Moorea.
 Moorea. I'm sorry about that.
 
 [01:22:35] Caller 14 (Jan):  
-Moorea. It means yellow lizard. Does it
+Moorea. It means yellow lizard.
 
-[01:22:37] Art Bell:  
-Really? All right. Could you give us an update? What has happened there in Tahiti? What 4 to 6 meter waves?
+[01:22:38] Art Bell:  
+Does it really? All right. Could you give us an update? What has happened there in Tahiti? What 4 to 6 meter waves?
 
 [01:22:50] Caller 14 (Jan):  
 Yes, they came from the south, from the Roaring Forties, down at the fortieth parallel. Came up through the Austral Islands, which are the islands to the south of Tahiti and French Polynesia. And it was last Thursday, the 18th, Thursday, Friday, and Saturday, this past weekend. While we were watching the opening of the Olympic Games, part of our island was being destroyed.
@@ -3435,7 +3435,7 @@ So you think they're
 And then they have their money in the Atlanta Olympics. So yeah.
 
 [02:53:15] Art Bell:  
-Don't know.
+I don't know.
 
 [02:53:16] Caller 48:  
 You don't know.

@@ -555,10 +555,10 @@ Well, that makes it convenient, I guess. Did you meet at a vampire gathering of 
 Oh, no! I met her at a club, and I knew from the moment I saw her that I had known her before, and that was in fact, the case. We had incarnated into this life to meet each other.
 
 [00:18:05] Art Bell:  
-So you saw and saw red.
+It's like you saw her and saw red.
 
 [00:18:08] Morgan:  
-Yes.
+Yes. Mm-hmm.
 
 [00:18:11] Art Bell:  
 Yes. Do you think that? So, so you then do think that we are mortal beings? That even your vampire lusting body will pass away in the normal human lifespan, or do you think is there some reason to believe that the ingestion of blood and whatever all will bring some kind of immortality to you? That you will live a longer natural lifespan?
@@ -714,7 +714,7 @@ Yes.
 Well, first of all, before we dive into the phones here, there are a lot of people who have questions for you. Obviously,
 
 [00:24:22] Morgan:  
-Sure.
+I'm sure.
 
 [00:24:23] Art Bell:  
 Oh, sure. You know, is there anything about vampirism that we haven't covered that people should know that's important?
@@ -914,8 +914,11 @@ I see. That's a lot to say all at once. All right.
 [00:28:00] Caller 2 (Illuminati Resistance):  
 Have you encountered any vampire hunters?
 
+[00:28:03] Art Bell:  
+Ah.
+
 [00:28:05] Morgan:  
-Ah. I've been warned of them, and I have heard of them, and I've certainly researched them.
+I've been warned of them, and I have heard of them, and I've certainly researched them.
 
 [00:28:09] Art Bell:  
 Now, why do you say that, sir? You say that like you might either be or know about vampire hunters.

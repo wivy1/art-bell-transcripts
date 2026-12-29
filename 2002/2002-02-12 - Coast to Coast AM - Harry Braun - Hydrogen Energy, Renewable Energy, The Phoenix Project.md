@@ -51,7 +51,13 @@ That's an excellent theory, sir, and goes with the same one that suggests when a
 Yeah.
 
 [00:12:59] Art Bell:  
-And that's not all that hard to do, frankly, for an advanced civilization of some sort, then poof, they're gone. Yeah, really. Yeah.
+And that's not all that hard to do, frankly, for an advanced civilization of some sort, then poof, they're gone.
+
+[00:13:07] Caller 1:  
+Yeah, really.
+
+[00:13:08] Art Bell:  
+Yeah.
 
 [00:13:08] Caller 1:  
 Well, also real quick, I got a suggestion for a guest.
@@ -862,7 +868,19 @@ To produce.
 There isn't any free lunch in energy.
 
 [00:59:33] Art Bell:  
-Well, all right then. The only other way to look at this is dollars that I can see. Yeah. You're talking about 45 kilowatts of power, a couple and a half gallons of water, whatever, to produce the equivalent of one gallon of gasoline.
+Well, all right then. The only other way to look at this is dollars
+
+[00:59:38] Harry Braun:  
+Yes.
+
+[00:59:38] Art Bell:  
+that I can see.
+
+[00:59:39] Harry Braun:  
+Yes.
+
+[00:59:40] Art Bell:  
+You're talking about 45 kilowatts of power, a couple and a half gallons of water, whatever, to produce the equivalent of one gallon of gasoline.
 
 [00:59:47] Harry Braun:  
 Yes.
@@ -919,7 +937,13 @@ That's exactly right.
 Gotcha. Okay, so you're contending then that the power plants at night could produce hydrogen at what sort of rate? I'm trying to get some idea of exactly what this would really cost.
 
 [01:01:45] Harry Braun:  
-Well, it would certainly be in the one to two cent per kilowatt hour range, and in many cases it would be less than that. But it's important to point out, Art, that we can't. I don't want to mislead you that the existing power plants can carry the day. They can't. And your point about do we need a lot more electricity is right on the money. You're exactly right. Right. It does mean that to shift from oil to hydrogen, we would have to literally triple our electrical production output in this country over what it is now.
+Well, it would certainly be in the one to two cent per kilowatt hour range, and in many cases it would be less than that. But it's important to point out, Art, that we can't. I don't want to mislead you that the existing power plants can carry the day. They can't. And your point about do we need a lot more electricity is right on the money. You're exactly right.
+
+[01:02:05] Art Bell:  
+Right, sure.
+
+[01:02:05] Harry Braun:  
+It does mean that to shift from oil to hydrogen, we would have to literally triple our electrical production output in this country over what it is now.
 
 [01:02:14] Art Bell:  
 What?
@@ -1834,7 +1858,13 @@ I know.
 And every day, Art, if all those cars and trucks were running on hydrogen, it would be like living on a mountaintop in L.A. What's that worth?
 
 [01:44:30] Art Bell:  
-Would you imagine that the? How would you imagine, for example, right now, I receive my power here at home, or at least most Americans do, anyway, by three lines that come zipping down the side of the road, and as you pointed out earlier, make a lot of electrical noise. Yeah. How would you imagine my house would run in a hydrogen world?
+Would you imagine that the? How would you imagine, for example, right now, I receive my power here at home, or at least most Americans do, anyway, by three lines that come zipping down the side of the road, and as you pointed out earlier, make a lot of electrical noise.
+
+[01:44:51] Harry Braun:  
+Yeah.
+
+[01:44:52] Art Bell:  
+How would you imagine my house would run in a hydrogen world?
 
 [01:44:57] Harry Braun:  
 Well, GM builds a little fuel cell that they're already developing. You put it in your house, and then the basic hydrogen you can make at night. In the middle of the night, you buy a little electrolyzer, which is the fuel cell that works backwards. Goes in your garage, for example, and in the middle of the night it makes hydrogen, and then fills up the tank. And when you get up in the morning, you drive off with your car filled up.
@@ -1951,7 +1981,13 @@ Conservative, I would say.
 On the spectrum. You see, when you, the moment that you said it's not worth going after the oil in Alaska, my computer lit up with "Oh, just another liberal, another liberal, another liberal." Does that surprise you?
 
 [01:50:22] Harry Braun:  
-No, it doesn't. And that's some people feel that same way about nuclear power. That if you're not supporting nuclear power, you're automatically a liberal. Right. But I'm an energy analyst, is what I do, and I'm only making the point that there isn't enough oil in Alaska to carry this country for very long.
+No, it doesn't. And that's some people feel that same way about nuclear power. That if you're not supporting nuclear power, you're automatically a liberal.
+
+[01:50:31] Art Bell:  
+Right.
+
+[01:50:31] Harry Braun:  
+But I'm an energy analyst, is what I do, and I'm only making the point that there isn't enough oil in Alaska to carry this country for very long.
 
 [01:50:39] Art Bell:  
 Perhaps you can answer. I hear so many estimates of how much oil there really is. Let's see what Harry thinks. In other words, I remember being told a few years ago, in 40 to 45 years or less, at present rates of usage, present rates, mind you, not once the Chinese get their BMWs, but present rates, all the oil will be gone, gone. Now, what do you know about that?

@@ -460,7 +460,13 @@ As I said, I am intently, intently interested in the nature of time, and I would
 Well, actually, the ultimate time machine is the human being.
 
 [00:40:35] Art Bell:  
-The human being, yeah, true. But using that discipline, right?
+The human being.
+
+[00:40:37] Joseph McMoneagle:  
+Right.
+
+[00:40:37] Art Bell:  
+Yeah, true. But using that discipline, right?
 
 [00:40:42] Joseph McMoneagle:  
 Well, actually, what I mean by that is, in the context in which I understand time, I don't believe that there's a past except that which we create. I think we live in a very immediate past of our own creation. There's no such thing as the present, and the future is purely a result of our actions today. So, in effect, we as the ultimate time machine are creating this illusion of time and living within it.
@@ -738,8 +744,8 @@ Right, and perhaps part of that group were safely transported to Earth at some p
 [01:08:42] Art Bell:  
 You seem like a really careful, well-grounded person. As I ask you various questions, offering other more mundane possibilities for what otherwise seems to be a psychic event, and yet you seem pretty sure about this, about Cydonia, about the inhabitants.
 
-[01:09:03] Joseph McMoneagle:  
-Well, and of course, I'm saying that that's my personal conviction, which doesn't make it right. I also say in Mind Trek where I give the actual descriptions and transcripts and whatnot taken from the session that is for all intents and purposes I'm creating science fiction. Until someone actually goes and lands at Cydonia and walks in those ruins, it's an impossibility to say whether it's right or wrong.
+[01:09:02] Joseph McMoneagle:  
+Well, well, and of course, I'm saying that that's my personal conviction, which doesn't make it right. I also say in Mind Trek where I give the actual descriptions and transcripts and whatnot taken from the session that is for all intents and purposes I'm creating science fiction. Until someone actually goes and lands at Cydonia and walks in those ruins, it's an impossibility to say whether it's right or wrong.
 
 [01:09:32] Art Bell:  
 All right, somebody writes, "I'm on the East Coast. It's going on three o'clock in the morning here, and I've got to be to work by eight. It's killing me. Would you ask Joe please for any predictions or knowledge he has for the new millennium?" I have talked to some remote viewers, Joe, who say there's almost a block at some point in the future as they try to look past some point.

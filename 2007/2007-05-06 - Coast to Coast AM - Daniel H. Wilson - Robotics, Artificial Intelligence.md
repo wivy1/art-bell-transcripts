@@ -782,7 +782,13 @@ Well, no, he'll now. Depending on how complicated the robot is, he may the guy i
 I-
 
 [01:16:03] Daniel H. Wilson:  
-So that he can do something like dexterous manipulation is really tough for things that are slippery or things that are deformable. Right. So washing dishes is pretty tough. There's a robot that can do it, but it has to have specially colored dishes, and it uses plastic dishes for obvious reasons. But you know why do all the research? Why not just have a guy put his hands in some gloves and let a human do it? You know. So this is the idea at Anybots. The problem is that there's a there are human eyes behind you know the robot cameras, and that's kind of scary.
+So that he can do something like dexterous manipulation is really tough for things that are slippery or things that are deformable.
+
+[01:16:11] Art Bell:  
+Right.
+
+[01:16:12] Daniel H. Wilson:  
+So washing dishes is pretty tough. There's a robot that can do it, but it has to have specially colored dishes, and it uses plastic dishes for obvious reasons. But you know why do all the research? Why not just have a guy put his hands in some gloves and let a human do it? You know. So this is the idea at Anybots. The problem is that there's a there are human eyes behind you know the robot cameras, and that's kind of scary.
 
 [01:16:40] Art Bell:  
 It is.
@@ -958,7 +964,19 @@ You know, I recently moved, but when I was doing my research, I did live and I d
 How smart!
 
 [01:28:11] Daniel H. Wilson:  
-So what? What my house specialized in was really using non-invasive sensors, so sensors that don't bother people. And what I stuck to was anything that you can find in a public restroom. So when you stick your hand under the you know under the faucet and the water comes out. That's a sensor, you know. That's detecting your presence. So motion detectors, contact switches. I filled my house up with those, and then I put in a learning algorithm that could learn to spot when it was me, when it was my roommates, when it was just the dog. We tended to find that the dog would place itself equidistant between all the people in the house and just create this noisy data that was just awful because it was systematically noisy. It's pretty easy to get rid of noise if it's random, you know. Right. So what happens is it has to be really smart about predicting things because I'm not giving it a lot of data. I'm not giving it, for instance, a camera image of my face because that's just never going to you know people it's never going to fly, especially in the bathroom. So what I found with this research is that it's completely possible to do it. And what I really found personally is that you know humans, myself included, are just so predictable. We put our socks on in the same order every day.
+So what? What my house specialized in was really using non-invasive sensors, so sensors that don't bother people. And what I stuck to was anything that you can find in a public restroom. So when you stick your hand under the you know under the faucet and the water comes out. That's a sensor, you know. That's detecting your presence. So motion detectors, contact switches. I filled my house up with those, and then I put in a learning algorithm that could learn to spot when it was me, when it was my roommates, when it was just the dog. We tended to find that the dog would place itself equidistant between all the people in the house and just create this noisy data that was just awful because it was systematically noisy. It's pretty easy to get rid of noise if it's random, you know.
+
+[01:29:00] Art Bell:  
+Right.
+
+[01:29:01] Daniel H. Wilson:  
+So, so what happens is it has to be really smart about predicting things because I'm not giving it a lot of data. I'm not giving it, for instance, a camera image of my face because that's just never going to you know people it's never going to fly, especially in the bathroom. So what I found with this research is that it's completely possible to do it. And what I really found personally is that you know humans, myself included, are just so predictable. We put our socks on in the same order
+
+[01:29:31] Art Bell:  
+Sure.
+
+[01:29:31] Daniel H. Wilson:  
+every day.
 
 [01:29:32] Art Bell:  
 Sure, we do.
@@ -1118,7 +1136,13 @@ That is a really practical aspect, actually, of having a smart house. Is it can 
 They have refrigerators now that tell you when to restock, and I suppose that could be turned against you somehow. Anyway, let's move on. Your latest book is about technology that never was, and there's a lot of that. And the jetpack certainly is one of them. Where in the world are our jetpacks? We were supposed to have them by now, and I thought they were cool then. I think they're cool now. Why don't we have them?
 
 [01:43:04] Daniel H. Wilson:  
-Yeah, the jetpack, first of all, is key, and it's also a metaphor for all the other technology that you know we kind of thought that we would have. Right, jetpacks. You know, so the lowdown on the jetpack, really quick. 1961, guy named Wendell Moore gets an Army grant. He's got some money. He's working for Bell Aerosystems, so he's working for an aerospace company, and he has money, and he's got the facilities, and he builds the Bell Rocket Belt, and it only takes him about a year. And essentially, what he did was he took a small rocket lift device, type of rocket that's used on airplane wingtips to maneuver really high up where there's not much air. Right. And he stuck it on his back and tested it himself with a tether, and he flew right for 30 seconds.
+Yeah, the jetpack, first of all, is key, and it's also a metaphor for all the other technology that you know we kind of thought that we would have. Right, jetpacks. You know, so the lowdown on the jetpack, really quick. 1961, guy named Wendell Moore gets an Army grant. He's got some money. He's working for Bell Aerosystems, so he's working for an aerospace company, and he has money, and he's got the facilities, and he builds the Bell Rocket Belt, and it only takes him about a year. And essentially, what he did was he took a small rocket lift device, type of rocket that's used on airplane wingtips to maneuver really high up where there's not much air.
+
+[01:43:48] Art Bell:  
+Right.
+
+[01:43:49] Daniel H. Wilson:  
+And he stuck it on his back and tested it himself with a tether, and he flew right for 30 seconds.
 
 [01:43:55] Art Bell:  
 Right.
@@ -1687,7 +1711,13 @@ And when you have a system that just has to recognize anybody who's going to cal
 And there's maybe there's just something about his voice that is so far out of the general realm that the computer is taught that you can't hear him.
 
 [02:26:13] Daniel H. Wilson:  
-One thing I find that people do is they'll talk really slowly. If, for instance, it's not recognizing you, you might talk really slow. The problem is that works for babies, humans, and that's what we're programmed to do to help little kids learn how to speak. But it does not help the robots because they have not been trained to recognize slow motion speech. Right. And if you get angry too, if you start putting emotion into your voice, again, that's going to really lower the accuracy.
+One thing I find that people do is they'll talk really slowly. If, for instance, it's not recognizing you, you might talk really slow. The problem is that works for babies, humans, and that's what we're programmed to do to help little kids learn how to speak. But it does not help the robots because they have not been trained to recognize slow motion speech.
+
+[02:26:34] Art Bell:  
+Right.
+
+[02:26:34] Daniel H. Wilson:  
+And if you get angry too, if you start putting emotion into your voice, again, that's going to really lower the accuracy.
 
 [02:26:41] Art Bell:  
 Okay. Actually, voice recognition software. I recall it had to be eight, seven or eight years ago. I got a program that would presumably type as you spoke, and yes, you had to It had a recommended text, a very long text that you had to speak and speak and speak and speak, and it never did really work quite right, to be honest with you. And how far have they come with that? Is it better now?

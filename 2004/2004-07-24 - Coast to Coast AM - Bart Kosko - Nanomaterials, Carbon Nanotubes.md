@@ -785,13 +785,13 @@ How many years might we be from something of that magnitude?
 You know, I don't think that one's that hard. I mean, it's easy for me to say, but that's within people's grasp right now. It's on a drawing board. Actually, some patents I understand have been filed. I don't know if they have issued on that attempt to program matter usually with what's called an artificial atom, but that I think is the issue is whether it's economically feasible, and that's a tougher call.
 
 [01:22:39] Art Bell:  
-Ah, well, if it's doable, it's laboratory
+Ah, well, if it's doable, though-
 
 [01:22:43] Bart Kosko:  
-Feasible.
+It's laboratory feasible.
 
-[01:22:45] Art Bell:  
-Huh. Well, then eventually it's probably going to be economically-
+[01:22:44] Art Bell:  
+Uh-huh. Well, then eventually it's probably going to be economically-
 
 [01:22:49] Bart Kosko:  
 Probably will. Yeah.
@@ -1421,13 +1421,19 @@ No doubt. Well, then, if there's no doubt, then that sort of makes a case. I mea
 And I am all for reasonable steps to catch that, but I really doubt that the kind of efforts here that apply the U.S. citizens primarily, ability to search their stuff and look at it, is going to make a big difference. That with you can do all that you want, and they're still going to find that people really dedicated will find the holes and poke through them, and it'll keep. In fact, there's a terrible incentive set up here for terrorists to kind of sit back and watch the Americans self-regulate. To be a suicide bomber, you just schedule three or four of these in effect in a row, and when you're done, America is substantially less free than was before. Even though that loss of freedom may have very little to do with increased security.
 
 [02:25:39] Art Bell:  
-The fact that we have not yet faced suicide bombers astounds me, frankly. Yeah. That it has not happened already,
+The fact that we have not yet faced suicide bombers astounds me, frankly.
+
+[02:25:44] Bart Kosko:  
+Yeah.
+
+[02:25:44] Art Bell:  
+That it has not happened already, and-
 
 [02:25:46] Bart Kosko:  
-And other than 9/11,
+Other than 9/11, but-
 
 [02:25:48] Art Bell:  
-But oh, absolutely no. I thought that would be certainly a logical follow-up to 9/11, or at least one of them. One of the possibilities for terrorists, and so I'm quite surprised it has not occurred yet. So it probably will occur, as you mentioned, a big attack.
+Oh, absolutely. No, I thought that would be certainly a logical follow-up to 9/11, or at least one of them. One of the possibilities for terrorists, and so I'm quite surprised it has not occurred yet. So it probably will occur, as you mentioned, a big attack.
 
 [02:26:02] Bart Kosko:  
 And if you look at the British, for example, they had years of bombings from the Irish terrorists, and they got rational after a while. Maybe they overacted at first, but they got used. They still are. We really are not used to it. I think we, it was a terrible thing that happened 9/11. I think it's great that we have the 9/11 Commission and making appropriate changes to the security structure and information sharing. And most of the proposals I saw look quite reasonable in there. But at the same time, it's not likely to prevent I think smart terrorists from creating very newsworthy events, especially if they have an incentive to do so to get us to restrict our own liberties.

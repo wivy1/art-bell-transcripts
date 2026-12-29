@@ -191,7 +191,13 @@ That kind of thing,
 Of course.
 
 [00:26:51] Richard C. Hoagland:  
-Was the mysterious appearance of isotopes, nuclear materials in the experiments that were not there in the beginning, right? And they discovered that what was happening, and this went all the way from University of Texas to Los Alamos to France to Japan, that they were getting nuclear transmutation.
+Was the mysterious appearance of isotopes, nuclear materials in the experiments that were not there in the beginning.
+
+[00:27:01] Art Bell:  
+Right.
+
+[00:27:02] Richard C. Hoagland:  
+And they discovered that what was happening, and this went all the way from University of Texas to Los Alamos to France to Japan, that they were getting nuclear transmutation.
 
 [00:27:14] Art Bell:  
 Got it.
@@ -854,7 +860,13 @@ Saturn. There is an aurora that was first seen, this glowing, luminous energy, s
 Wow.
 
 [01:20:11] Richard C. Hoagland:  
-These are global changes of geological proportion, occurring in just years, Art,
+These are global changes
+
+[01:20:12] Art Bell:  
+Yeah.
+
+[01:20:13] Richard C. Hoagland:  
+of geological proportion, occurring in just years, Art,
 
 [01:20:19] David Wilcock:  
 Yeah.
@@ -959,10 +971,22 @@ Yes, right.
 Lofted a couple hundred feet in the air.
 
 [01:24:35] Art Bell:  
-Not a couple hundred feet. 78, 75 feet and 68 feet, respectively, but a mile of wire. Okay.
+Not a couple hundred feet. 78,
 
-[01:24:42] Richard C. Hoagland:  
-You have got a conductor suspended above the planet on a rotating ball, you have a miniature free energy N machine generator. Because it has nothing to do with air electricity.
+[01:24:37] Richard C. Hoagland:  
+Okay.
+
+[01:24:38] Art Bell:  
+75 feet and 68 feet,
+
+[01:24:39] Richard C. Hoagland:  
+Okay.
+
+[01:24:40] Art Bell:  
+respectively, but a mile of wire, yes.
+
+[01:24:41] Richard C. Hoagland:  
+Okay. You have got a conductor suspended above the planet on a rotating ball, you have a miniature free energy N machine generator. Because it has nothing to do with air electricity.
 
 [01:24:57] Art Bell:  
 I know.
