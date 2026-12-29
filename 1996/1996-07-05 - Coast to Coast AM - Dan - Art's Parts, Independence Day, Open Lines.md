@@ -751,7 +751,13 @@ Diamagnetic material will basically not do that, and it won't work like a piece 
 What could you imagine the purpose of layering it with magnesium?
 
 [01:03:19] Dan:  
-Well, magnesium is a much lighter material. Yes. Bismuth is a very, very heavy material. It's only you know two protons less than lead in weight basically.
+Well, magnesium is a much lighter material.
+
+[01:03:22] Art Bell:  
+Yes.
+
+[01:03:23] Dan:  
+Bismuth is a very, very heavy material. It's only you know two protons less than lead in weight basically.
 
 [01:03:29] Art Bell:  
 Right.
@@ -1806,7 +1812,7 @@ Okay.
 Eight four nine nine.
 
 [01:56:47] Art Bell:  
-Yes, sir. Thank you very much. Have a good morning. You take care. And my email address is `artbell@aol.com`. That's `artbell@aol.com`. Easy, huh? No space in the art. space in the art bell. You can put a space in there if you're on AOL. If you're coming at it from anywhere else on the internet, no space. Art Bell at `aol.com`. East of the Rockies, you're on the air. Good morning.
+Yes, sir. Thank you very much. Have a good morning. You take care. And my email address is `artbell@aol.com`. That's `artbell@aol.com`. Easy, huh? No space in the Art Bell. You can put a space in there if you're on AOL. If you're coming at it from anywhere else on the internet, no space. Art Bell at `aol.com`. East of the Rockies, you're on the air. Good morning.
 
 [01:57:32] Caller 22 (Aaron):  
 Hello, my name is Aaron. I'm from Nashville.
@@ -2426,7 +2432,25 @@ If I had been involved, I would have.
 And that is now what I am coming to believe, and Linda Moulton Howe is coming to believe, is what we have-that we have parts from that.
 
 [02:27:25] Caller 30 (Dave):  
-In fact, Mac Brazel's son, Bill Brazel, picked up a number of parts, and was later talking to somebody about it in a bar in Corona. Yeah. And within 24 hours, he was visited by military intelligence demanding the whole cigar box full.
+In fact, Mac Brazel's son, Bill Brazel, picked up a number of parts, and was later talking to somebody about it in a bar in Corona.
+
+[02:27:32] Art Bell:  
+Yeah.
+
+[02:27:33] Caller 30 (Dave):  
+And within 24 hours,
+
+[02:27:34] Art Bell:  
+I bet.
+
+[02:27:34] Caller 30 (Dave):  
+he was visited by military intelligence
+
+[02:27:36] Art Bell:  
+That's right.
+
+[02:27:36] Caller 30 (Dave):  
+demanding the whole cigar box full.
 
 [02:27:38] Art Bell:  
 Yes, sir. I appreciate the call. I well understand that a lot of that went on. There are so many eyewitnesses to that, so many that it's obvious something real occurred there, and that parts of it would have made it out also highly probable. Anyway, back to the phones. First-time caller line, you're on the air.

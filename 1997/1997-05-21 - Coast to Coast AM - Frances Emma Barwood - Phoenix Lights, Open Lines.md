@@ -404,7 +404,13 @@ And life goes on.
 That's right.
 
 [00:30:02] Art Bell:  
-All right. So you went in and you requested they investigate publicly. Requested that they investigate what occurred in Phoenix, and you got a deathly silence, I guess. And you got people saying you shouldn't be bringing this subject up. And then what?
+All right. So you went in and you requested they investigate-
+
+[00:30:07] Frances Emma Barwood:  
+Mm-hmm.
+
+[00:30:07] Art Bell:  
+-publicly. Requested that they investigate what occurred in Phoenix, and you got a deathly silence, I guess. And you got people saying you shouldn't be bringing this subject up. And then what?
 
 [00:30:19] Frances Emma Barwood:  
 Well, you know, little odds and ends, little snickers and stuff like that. Which I, you know, that I understand that. But you know, it came out that I asked about UFOs, and I never ever said that. What I said was there were these lights that were over Phoenix and traveling very slow. And you know, they're not investigating. We should look into it. Now, I would think, you know, being the city, that at least there would be some concern as to if okay if this was an airplane and it was you know in our airspace over populated area where it shouldn't be something's wrong here we have to look into it.
@@ -803,7 +809,13 @@ I'm in Phoenix.
 In Phoenix, all right.
 
 [00:55:08] Caller 3 (Scott):  
-Sorry, this is Scott in Phoenix, Glendale, actually. I have a pretty dark, dark neighborhood. I live in the Union Hills, 35th Avenue area, which Frances would be familiar with.
+Sorry, this is Scott in Phoenix.
+
+[00:55:10] Art Bell:  
+Yes, sir.
+
+[00:55:10] Caller 3 (Scott):  
+Glendale, actually. I have a pretty dark, dark neighborhood. I live in the Union Hills, 35th Avenue area, which Frances would be familiar with.
 
 [00:55:19] Frances Emma Barwood:  
 Yes.

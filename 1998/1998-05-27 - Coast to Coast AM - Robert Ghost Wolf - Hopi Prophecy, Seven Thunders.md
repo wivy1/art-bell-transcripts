@@ -317,7 +317,13 @@ Yeah, I think death. I think it's death.
 It might be in a way. Look, it's as good a conclusion to come to as any other. Absolutely.
 
 [00:29:03] Caller 4:  
-But I enjoy your show. You know, I don't want to leave on a bad note. Okay. But the other thing about the Y2K.
+But I enjoy your show. You know, I don't want to leave on a bad note.
+
+[00:29:08] Art Bell:  
+Okay.
+
+[00:29:08] Caller 4:  
+But the other thing about the Y2K.
 
 [00:29:12] Art Bell:  
 Yes.

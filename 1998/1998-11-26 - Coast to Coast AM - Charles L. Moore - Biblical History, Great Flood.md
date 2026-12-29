@@ -1978,7 +1978,13 @@ And you see, you have good questions.
 Thank you. Is there one true church, like the Mormons say there is?
 
 [02:03:59] Charles L. Moore:  
-Well, let me tell you about that. The only true church is the Church of Humpty Dumpty. Now let me tell you what I mean by that. The story of Humpty Dumpty sitting on the wall is, of course, the good news is he was once all together on the wall. The bad news is that he's fallen off and gone to a thousand pieces, and the politicians can't put him back together. All right. Now what we need to do is to realize that in our hearts, we all have the power to time travel, as it were, back to that place where Humpty Dumpty was on the wall, and that's the true church, and that's the origin. And this is what we all have in common. And the good news is, we have the power to do that. And if the world is to be saved from its confusion, it will be because on the Hundredth Monkey Internet, we help each other do exactly that, and quit fighting about what we differ about, and understand how real that agreement truly is in the nature and the function of the universe.
+Well, let me tell you about that. The only true church is the Church of Humpty Dumpty. Now let me tell you what I mean by that. The story of Humpty Dumpty sitting on the wall is, of course, the good news is he was once all together on the wall. The bad news is that he's fallen off and gone to a thousand pieces, and the politicians can't put him back together.
+
+[02:04:22] Art Bell:  
+Mm.
+
+[02:04:23] Charles L. Moore:  
+All right. Now what we need to do is to realize that in our hearts, we all have the power to time travel, as it were, back to that place where Humpty Dumpty was on the wall, and that's the true church, and that's the origin. And this is what we all have in common. And the good news is, we have the power to do that. And if the world is to be saved from its confusion, it will be because on the Hundredth Monkey Internet, we help each other do exactly that, and quit fighting about what we differ about, and understand how real that agreement truly is in the nature and the function of the universe.
 
 [02:05:06] Art Bell:  
 All right, first-time caller line. You're on the air with Father Moore. Hi.
@@ -2492,7 +2498,13 @@ Father, I'm a former Catholic who embraced Islam, and I'm also an amateur astron
 Ah.
 
 [02:33:32] Caller 18:  
-Can you tell me, Father? I agree with you on Paul. I actually believe that Paul was an enemy of Christ. Paul being a Greek, and I believe that he is the one who deified Christ to the point where they made him the Son of God.
+Can you tell me, Father? I agree with you on Paul. I actually believe that Paul was an enemy of Christ. Paul being a Greek, and I believe that he is the one who deified Christ-
+
+[02:33:45] Charles L. Moore:  
+That's right.
+
+[02:33:46] Caller 18:  
+-to the point where they made him the Son of God.
 
 [02:33:48] Charles L. Moore:  
 That's right.
@@ -2963,7 +2975,7 @@ Thank you. Well, if I can be of any service to you when you're here, I'd be glad
 Okay, I appreciate the offer. Thank you.
 
 [03:02:46] Caller 23 (Wayne):  
-And happy Thanksgiving to all Americans down there.
+Yeah. And happy Thanksgiving to all Americans down there.
 
 [03:02:50] Art Bell:  
 Thank you.
@@ -3167,7 +3179,19 @@ Okay, and that's very close to what I was taught, and I was taught, you know, at
 Yes.
 
 [03:13:18] Caller 26 (Matt):  
-He was very strict, and what he taught is that every person is made in the image and the likeness of God, and based on how we live our lives, we are a reflection of God, and we should be able to see God in each one of ourselves, based on how we live our lives and how we treat one another.
+He was very strict, and what he taught is that every person is made in the image and the likeness of God,
+
+[03:13:25] Charles L. Moore:  
+Yes.
+
+[03:13:25] Caller 26 (Matt):  
+and based on how we live our lives, we are a reflection of God,
+
+[03:13:29] Charles L. Moore:  
+Yes.
+
+[03:13:29] Caller 26 (Matt):  
+and we should be able to see God in each one of ourselves, based on how we live our lives and how we treat one another.
 
 [03:13:36] Charles L. Moore:  
 That's right. In other words, what I say is this: each of us has an obligation to so experience the Creator that we cause a good reputation for the Creator to occur in all we contact.

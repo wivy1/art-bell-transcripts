@@ -1022,7 +1022,7 @@ At any rate, this is a lot of what they say. You know that Mother Earth is virtu
 And she's going to shift and shake all of it off and move to a different position to rest and connect her harmonic balance again.
 
 [00:56:47] Art Bell:  
-You know, all things tend to come back into balance.
+You know, all things tend to come back into balance. Somebody was saying that earlier.
 
 [00:56:49] Dallas Thompson:  
 Well, yeah, basically every human cycle has encountered a catastrophe at the end of the cycle.
@@ -1030,8 +1030,8 @@ Well, yeah, basically every human cycle has encountered a catastrophe at the end
 [00:56:58] Art Bell:  
 Mm-hmm.
 
-[00:56:59] Dallas Thompson:  
-We're next.
+[00:57:00] Dallas Thompson:  
+And we're next.
 
 [00:57:02] Art Bell:  
 We're next, huh?
@@ -1091,7 +1091,13 @@ That's the million dollar question that you know a lot of people would have. But
 But basically, we're going to go back to I don't know, back to the basics, back to almost the caveman times.
 
 [00:59:31] Dallas Thompson:  
-It's actually right. Well, not to that primitive. We will actually have advanced technology behind comprehension. All tribes of old have had advanced technology.
+It's actually, um-
+
+[00:59:33] Art Bell:  
+Right?
+
+[00:59:34] Dallas Thompson:  
+Well, yeah, not to that primitive. We will actually have advanced technology behind comprehension. All tribes of old have had advanced technology.
 
 [00:59:44] Art Bell:  
 Well, in this new world, it doesn't sound like we're going to have cars.

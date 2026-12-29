@@ -513,21 +513,19 @@ You're so smart, Art.
 [00:40:08] Art Bell:  
 No, I'm not. I'm just asking.
 
-[00:40:10] Diana Fairechild:  
-Even some of the airlines pay
+[00:40:12] Diana Fairechild:  
+Even some of the airlines pay bonuses.
 
-[00:40:12] Art Bell:  
-Bonuses?
-
-[00:40:16] Diana Fairechild:  
-Bonuses.
-
-Mm-hmm.
-
-[00:40:16] Art Bell:  
+[00:40:15] Art Bell:  
 Bonuses?
 
 [00:40:17] Diana Fairechild:  
+Mm-hmm.
+
+[00:40:17] Art Bell:  
+Bonuses? To save-
+
+[00:40:18] Diana Fairechild:  
 Financial bonuses to save fuel.
 
 [00:40:21] Art Bell:  
@@ -2449,10 +2447,10 @@ They lowered a microphone.
 Yeah, I'll tell you what. That was an Associated Press story, and they lowered a microphone in, and they heard the screaming, agonized sounds of thousands of people in agony. They said that was an actual AP story. Now it may have turned out to have been not true, but AP ran that story.
 
 [02:22:46] Caller 16 (Brad):  
-So I don't know. I mean, maybe it's the entrance to hell. I don't know. There's-
+So I don't know. I mean, maybe it's the entrance to hell. I don't know.
 
 [02:22:53] Mel Waters:  
-There's no- there isn't even an echo that comes out of this. I mean, you don't even hear anything.
+Uh, there- there's- there's no- there isn't even an echo that comes out of this. I mean, you don't even hear anything.
 
 [02:22:57] Caller 16 (Brad):  
 And plus, that would- I mean, and as far as the animals not wanting to go near it, you know.

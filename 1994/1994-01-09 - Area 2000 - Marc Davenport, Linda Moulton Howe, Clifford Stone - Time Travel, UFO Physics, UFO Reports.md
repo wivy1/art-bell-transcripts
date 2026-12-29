@@ -371,7 +371,13 @@ What's your feeling regarding his credibility?
 [00:31:36] Marc Davenport:  
 Well, I was unable to meet him when I was here. I was hoping to meet him, but he didn't come to the presentation, and I didn't get a chance to meet him. But I do know that some very good experts have studied some of the photographs that he has taken and have pronounced them genuine as much as they're able to do. Bruce Maccabee has looked at these things and has said that he can't figure out how these things could have been faked.
 
-And of course, we have lots of other photographs here in this same area that were taken by other citizens here who some of them didn't even know Ed Walters, and they were taken with different cameras at different times, and they look the same. And we also have a great deal of testimony from people that they have seen things here on a number of different occasions. I mentioned a while ago that one couple here, the Morrisons, have seen UFOs on 180 different occasions. Wow! So that's and on most of those occasions, Ed Walters was not anywhere near.
+And of course, we have lots of other photographs here in this same area that were taken by other citizens here who some of them didn't even know Ed Walters, and they were taken with different cameras at different times, and they look the same. And we also have a great deal of testimony from people that they have seen things here on a number of different occasions. I mentioned a while ago that one couple here, the Morrisons, have seen UFOs on 180 different occasions.
+
+[00:32:36] Art Bell:  
+Wow!
+
+[00:32:37] Marc Davenport:  
+So that's- and on most of those occasions, Ed Walters was not anywhere near.
 
 So yes, I'm convinced that they are seeing something here now. Does anyone know what these are? It's that these things are sort of military craft that's highly secret and that we don't know about. They could be alien. They could be something else that we're unable to even conjecture what they are.
 

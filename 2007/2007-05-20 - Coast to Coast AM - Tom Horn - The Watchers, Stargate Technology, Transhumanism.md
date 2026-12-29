@@ -904,10 +904,10 @@ Well, here's what Isaiah 13:1, 3, 9 says in the Septuagint version: the vision w
 Thank you.
 
 [01:33:40] Tom Horn:  
-But I can only. I'm sorry, Art.
+But I can only. I'm sorry, Art. I- you know.
 
 [01:33:45] Art Bell:  
-No. Okay, let's try and do this without Bible quotes.
+Okay, let's try and do this without Bible quotes.
 
 [01:33:48] Tom Horn:  
 Oh, I understand.

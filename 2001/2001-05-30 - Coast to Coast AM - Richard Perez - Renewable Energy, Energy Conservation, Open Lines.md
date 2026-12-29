@@ -86,13 +86,13 @@ Hi.
 Can I tell you a kitty kitty survival story?
 
 [00:16:35] Art Bell:  
-A cat survival story?
+A cat survival story? Yes.
 
 [00:16:36] Caller 2:  
-Yes. Sure.
+Uh-huh.
 
 [00:16:37] Art Bell:  
-Go ahead.
+Sure. Go ahead.
 
 [00:16:38] Caller 2:  
 Okay. Recent move. People going in and out of the house, leaving the door open, and I pleaded with them to shut it because I had a spooky cat.
@@ -1022,10 +1022,7 @@ Why then? Why? What do you think?
 Blackouts.
 
 [01:04:41] Art Bell:  
-Black-? Oh, oh, well then we do agree.
-
-[01:04:44] Richard Perez:  
-No, no, no, no. I think the blackouts have everybody interested.
+Black-? Oh, oh, well then we do agree. No, no, no, no. I think the blackouts have everybody interested.
 
 [01:06:27] Art Bell:  
 Oh no, I agree with Richard. If you actually experience a blackout, you get really interested really fast. But that's not the majority of the nation just yet. It's a lot in California, and so those of you in California know when, without warning, it just goes out. Your house is like a tomb. Now, in parts of California, the temperatures reach life-threatening heights. I mean, they really do, life-threatening. You literally in the California desert, as well as the Nevada desert, you can't live. You just can't live. And with these sort of triple-digit temperatures beginning to spread like locusts, then the blackouts are going to spread like locusts too. And as they occur, I'm telling you just, if you want to know what it's like, I used to say this to everybody: just go outside if you know what you're doing and throw the main breaker on your house and turn off all the power and go back inside. It's like a tomb. If it's at night, it's exactly like a tomb. It's really frightening, and so that gets your attention very, very fast, and you begin thinking about energy independence like that. So Richard's, of course, correct. But the second and very good motivator also is when you open up your electric bill and you go, "Oh my God, what's happened here?" And all of a sudden, it doesn't fit into the budget the way it used to. That's the second big eye opener. We'll get right back to Richard Perez, who is editor in chief and publisher of Home Power Magazine. He's been doing it a lot longer than the new guy.

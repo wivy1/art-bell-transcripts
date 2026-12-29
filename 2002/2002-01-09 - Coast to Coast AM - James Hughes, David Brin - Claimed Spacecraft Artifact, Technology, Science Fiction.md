@@ -610,7 +610,7 @@ Okay, sure, no problem. I'll put Jim back on.
 Okay, very good. Okay, James.
 
 [00:29:40] James Hughes:  
-Yeah. Hi, Arthur.
+Yeah. Hi, Art.
 
 [00:29:41] Art Bell:  
 Hi there. Okay, good. Well, then he knows exactly what to send me because I'm sure that everybody would like a look at this. Okay. For again, 44 years, a Jim. That's sure a long time. And I I did people come to you and say, look, bring it out. We're going to have a meeting. We want to see what you've got. Or, I mean, I still don't quite understand how, after all this time, and why, you decided to suddenly bring it out.
@@ -946,7 +946,19 @@ That's right. And at the end of the day, you simply download the golem's memory.
 Does the resulting short-term memory have self-awareness?
 
 [00:48:06] David Brin:  
-Oh yes, in fact, as a matter of fact, in the novel, I take the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery. I love those. The detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
+Oh yes.
+
+[00:48:07] Art Bell:  
+It does?
+
+[00:48:08] David Brin:  
+In fact, as a matter of fact, in the novel, I take the detective. It's a it's a it's a detective story. It's it has all the rhythms of a noir murder mystery.
+
+[00:48:17] Art Bell:  
+Uh-huh.
+
+[00:48:17] David Brin:  
+I love those. The detective basically makes three or four copies at the beginning of the day, and I follow several of them. And he notes wryly that a number of his dittos have been shot and killed and drowned over the years.
 
 [00:48:34] Art Bell:  
 Really?
@@ -1518,13 +1530,25 @@ Well, it pretty much has to be. For one thing, take a look at time. There is abo
 But how do you know we are considered an idyllic atmosphere by somebody who may live on a planet that has life based on an entirely different, you know, not not like ours at all?
 
 [01:29:51] David Brin:  
-Well, actually, the oxygen atmosphere, the chlorophyll way of building up sugars, the
+Well, actually, the oxygen atmosphere, the chlorophyll way of building up sugars, the-
 
 [01:30:00] Art Bell:  
-We think of it as the best, of course.
+Yeah, we think-
+
+[01:30:00] David Brin:  
+The amino-
+
+[01:30:01] Art Bell:  
+We think of it as the best, of course, but-
 
 [01:30:02] David Brin:  
-Well, the amino acids that we use in our DNA happen to be the 20 amino acids that show up in every laboratory trial with every type of reducing atmosphere. Zapping it with electricity, zapping it with lightning, zapping it with ultraviolet rays-all of these experiments show that almost every type of watery environment that has energy coming into it and some kind of carbon and nitrogen in it will make amino the 20 amino acids that we use.
+Well, the amino acids that we use in our DNA
+
+[01:30:05] Art Bell:  
+Mm-hmm.
+
+[01:30:06] David Brin:  
+happen to be the 20 amino acids that show up in every laboratory trial with every type of reducing atmosphere. Zapping it with electricity, zapping it with lightning, zapping it with ultraviolet rays-all of these experiments show that almost every type of watery environment that has energy coming into it and some kind of carbon and nitrogen in it will make amino the 20 amino acids that we use.
 
 [01:30:34] Art Bell:  
 So then, I guess you would speculate then that any life that was found would be in some way familiar or similar to ours.

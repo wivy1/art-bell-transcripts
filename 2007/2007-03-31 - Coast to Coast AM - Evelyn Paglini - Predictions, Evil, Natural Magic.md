@@ -100,7 +100,13 @@ Real quick, are you familiar with who Chuck Shramek was, a AM news guy in Housto
 Of course, I'm familiar with Chuck Shramek, late Chuck Shramek. He's the one who really began all the talk about Hale-Bopp.
 
 [00:17:27] Caller 3:  
-Yeah, and the chemtrails and all. I thought it was kind of strange. I live in the area, so I would listen to him every day. And what? Towards the last two weeks, he was on the air. The other DJs were saying, you know, oh, that's a bunch of hogwash. He ends up getting sick, and then two weeks later, wow, he kicked the bucket. I just thought that was rather odd how that all went down. Myself.
+Yeah, and the chemtrails and all. I thought it was kind of strange. I live in the area, so I would listen to him every day. And what? Towards the last two weeks, he was on the air. The other DJs were saying, you know, oh, that's a bunch of hogwash.
+
+[00:17:45] Art Bell:  
+Uh, well.
+
+[00:17:45] Caller 3:  
+He ends up getting sick, and then two weeks later, wow, he kicked the bucket. I just thought that was rather odd how that all went down. Myself.
 
 [00:17:55] Art Bell:  
 Well, it was odd. You're right, and I'm not implying that there was anything untoward about his passing, but yeah, he was very much ahead of his time in a lot of ways, and that that does tend to happen to people who get ahead of their time with something or another, or at least it seems to. East of the Rockies, you're on the air.
@@ -163,7 +169,25 @@ Right.
 And they talk about the fact that a similar thing happened in France in I don't know 2001 2003 something like that, and that Bayer, the company that did the product, the pesticide thing.
 
 [00:21:16] Art Bell:  
-See, this is all speculation because they don't really know. It's not nailed down yet. So there's, everybody's speculating.
+See, this is all speculation-
+
+[00:21:17] Caller 5:  
+Right.
+
+[00:21:17] Art Bell:  
+Because they don't really know. It's not nailed-
+
+[00:21:18] Caller 5:  
+Right.
+
+[00:21:18] Art Bell:  
+Down yet. So there's-
+
+[00:21:19] Caller 5:  
+Mm-hmm.
+
+[00:21:19] Art Bell:  
+Everybody's speculating, yeah.
 
 [00:21:21] Caller 5:  
 Right. Yeah. And so that's all that they're saying that the people Bayer would not admit that they were responsible, but they did pay the French when their bee industry collapsed because of the use of that pesticide, which they then took off the market. Anyway, I was just going to let you know that that's an article that's there that has some information about the problem. But I, like I say, I don't personally know anything about the bees.
@@ -723,7 +747,19 @@ Absolutely, that is knowing beyond a shadow of a doubt. The entire event.
 That's true.
 
 [01:07:39] Evelyn Paglini:  
-That's right. That's precognition. Very different. There is no-
+That's right.
+
+[01:07:39] Art Bell:  
+And that's that-
+
+[01:07:39] Evelyn Paglini:  
+That's precognition.
+
+[01:07:41] Art Bell:  
+Okay, so-
+
+[01:07:41] Evelyn Paglini:  
+Very different. There is no-
 
 [01:07:43] Art Bell:  
 Premonition is much lighter.
@@ -1392,10 +1428,16 @@ Great, thank you so much.
 You're welcome. All right, Patty. Thank you very much for the call. Hope you made note of how to get in contact. Kelly in San Antonio, Texas. Your turn with Evelyn.
 
 [02:03:18] Caller 17 (Kelly):  
-Hi, Art. It's a pleasure. Another woman asked the same question earlier, but I need to ask it for myself as well. If you feel as though someone has crossed you or has done one of these diabolical rituals against you, you mentioned the mirror protection. Correct.
+Hi, Art. It's a pleasure. Another woman asked the same question earlier, but I need to ask it for myself as well. If you feel as though someone has crossed you or has done one of these diabolical rituals against you, you mentioned the mirror protection. Correct?
 
 [02:03:40] Evelyn Paglini:  
-Yes. However, what I would suggest, honey, understand, you may or may not know or be sure of the individual that you believe has done something to you. The way I have designed the ritual called psychic self-defense is that the most important thing is to take off what has been placed upon you, what's blocking and stopping you. Secondary is to send it back to the sender. And the way I have situated this ritual, only the person doing the sending, only the person sending the harm to you, is the recipient of it. That's why I call it a boomerang. And then what happens is you put a shield of protection around you that is impenetrable, so that nothing that is negative is ever able to come into you again. And that's what you need to do.
+Yes. What I would-
+
+[02:03:41] Caller 17 (Kelly):  
+However-
+
+[02:03:42] Evelyn Paglini:  
+What I would suggest, honey, understand, you may or may not know or be sure of the individual that you believe has done something to you. The way I have designed the ritual called psychic self-defense is that the most important thing is to take off what has been placed upon you, what's blocking and stopping you. Secondary is to send it back to the sender. And the way I have situated this ritual, only the person doing the sending, only the person sending the harm to you, is the recipient of it. That's why I call it a boomerang. And then what happens is you put a shield of protection around you that is impenetrable, so that nothing that is negative is ever able to come into you again. And that's what you need to do.
 
 [02:04:31] Caller 17 (Kelly):  
 Okay. However, Evelyn, and, I respect your knowledge and everything, but I don't believe in sending evil back.
@@ -1419,7 +1461,13 @@ Pardon me?
 I said that's- I said she doesn't want to be proactive. She doesn't want it to go back to the person. So what you're saying is, what you're giving her is just virtually self-defense.
 
 [02:05:07] Evelyn Paglini:  
-Right. Cleansing. Absolutely. Cleansing. Just to remove it from her.
+Right. Cleansing. Absolute cleansing.
+
+[02:05:09] Caller 17 (Kelly):  
+Right.
+
+[02:05:09] Evelyn Paglini:  
+Just to remove it from her.
 
 [02:05:11] Caller 17 (Kelly):  
 And I know I have to be quick. Could you give me a reading real quick, at all?

@@ -2460,7 +2460,13 @@ Of himself?
 Of himself, but the personality of the clone took his bad side, and and the language was just terrible, cursing all the time.
 
 [01:54:10] Art Bell:  
-This is working up to a very, very old joke about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
+This is working up to a very, very old joke-
+
+[01:54:15] Caller 34 (Ben):  
+Oh.
+
+[01:54:15] Art Bell:  
+-about pushing a clone down the steps. An obscene clone. Don't tell me that joke, and don't anybody send it to me anymore. I've got a thousand copies of it.
 
 [01:54:22] Caller 34 (Ben):  
 Okay, Art. I'm sorry about that. I enjoy your show, and I'm going to send you some info. I ran into an organization over 25 years ago.
@@ -4715,7 +4721,19 @@ Yeah.
 And and quarter pounders.
 
 [02:59:52] Caller 64 (Chris):  
-And not quarter pounders. You have to stay away from those. And I'm not even a vegetarian. I think that
+And not quarter pounders.
+
+[02:59:54] Art Bell:  
+Mm-hmm.
+
+[02:59:54] Caller 64 (Chris):  
+You have to stay away from those.
+
+[02:59:56] Art Bell:  
+No.
+
+[02:59:56] Caller 64 (Chris):  
+And I'm not even a vegetarian. I think that
 
 [02:59:59] Art Bell:  
 There there is something unique about a McDonald's quarter pounder. Nothing else tastes like it. I mean, there are other good hamburgers, and I'm a connoisseur of hamburgers. But there is a specific quarter pounder taste that I have never, nobody has ever matched it.

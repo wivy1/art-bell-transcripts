@@ -34,7 +34,13 @@ Yeah, and then and then it's going to flood, and the satellites will come down. 
 How did this come to you?
 
 [00:08:18] Caller 1 (Nancy):  
-How did this come to me? I'm pretty psychic. I tell my family all kinds of stuff, and they sit and laugh at me. So
+How did this come to me? Um-
+
+[00:08:20] Art Bell:  
+How did- yes, mm-hmm.
+
+[00:08:20] Caller 1 (Nancy):  
+I'm pretty psychic. I tell my family all kinds of stuff, and they sit and laugh at me. So
 
 [00:08:28] Art Bell:  
 I don't laugh at these things. I, in fact, I'm, you know, I wanted to ask because I'm really hoping that the majority of the audience tonight does dig down into their psychic center to give us these predictions, and if they do, we're going to do really well.

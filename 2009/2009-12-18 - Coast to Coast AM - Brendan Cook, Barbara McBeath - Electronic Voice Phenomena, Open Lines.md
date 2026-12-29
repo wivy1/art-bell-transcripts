@@ -1768,7 +1768,19 @@ None of us will really know until the time's up, our time. But when you listen t
 Once again, Barbara McBeath and Brendan Cook, and they live in Utah. They simply go out and record at various locations the kind of things that you've been hearing this night, and offer them up for your consideration. And that's exactly what it is. It's your consideration. What you think they are, I'm very interested in what you think they are. Dan in La Mesa, California. Welcome.
 
 [02:18:43] Caller 6 (Dan):  
-Hi, Art. I'm very excited to be calling. This is the first time I've ever called on the show before. So, I know what tracks number 14 and 15 are. They're both in Polish, and the first one is a Christmas song in Polish, and the second one is the Polish national anthem. And I know this because, yeah, my when I was a kid, I'm 32 years old, and when I was a kid, my mom is full Polish, and she taught us myself and my two brothers and sister taught us how to sing these songs for Christmas time and just to kind of get our heritage type thing. And I had to do a double take when I turned the radio on and I heard that playing. And then when you played it again, it was totally clear to me that the number 14, the female that's singing, she's singing a Christmas song, and then the second one, the male singing the Polish national anthem.
+Hi, Art.
+
+[02:18:45] Art Bell:  
+Hi.
+
+[02:18:45] Caller 6 (Dan):  
+Very excited to be calling. This is the first time I've ever called on the show before. So, I know what tracks number 14 and 15 are. They're both in Polish, and the first one is a Christmas song in Polish, and the second one is the Polish national anthem. And I know this because-
+
+[02:19:04] Art Bell:  
+Really?
+
+[02:19:05] Caller 6 (Dan):  
+Yeah, my- when I was a kid, I'm 32 years old, and when I was a kid, my mom is full Polish, and she taught us myself and my two brothers and sister taught us how to sing these songs for Christmas time and just to kind of get our heritage type thing. And I had to do a double take when I turned the radio on and I heard that playing. And then when you played it again, it was totally clear to me that the number 14, the female that's singing, she's singing a Christmas song, and then the second one, the male singing the Polish national anthem.
 
 [02:19:41] Art Bell:  
 What?

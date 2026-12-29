@@ -1936,7 +1936,13 @@ Well, you know, I think what got my attention more than anything else during the
 Yeah.
 
 [01:32:12] Art Bell:  
-And two thirds of the Arctic wasn't there anymore? I mean, they showed a picture. I think it was from what, '91, and then '90-whatever, '97 or whatever.
+And two thirds of the Arctic wasn't there anymore?
+
+[01:32:17] Caller 25 (Jessica):  
+Yeah.
+
+[01:32:17] Art Bell:  
+I mean, they showed a picture. I think it was from what, '91, and then '90-whatever, '97 or whatever.
 
 [01:32:24] Caller 25 (Jessica):  
 Yeah.
@@ -2014,7 +2020,13 @@ Okay, then let's try it from this perspective. You said that we would be at a cr
 Yes.
 
 [01:34:51] Art Bell:  
-The implication is that we could do something to change it. I mean, if it's as massive as something from space, like a big rock, or weather changes that are happening, you really think that's in our control to change?
+The implication is that we could do something to change it. I mean, if it's as massive as something from space, like a big rock,
+
+[01:34:59] Caller 26 (Susan):  
+Uh-huh.
+
+[01:34:59] Art Bell:  
+or weather changes that are happening, you really think that's in our control to change?
 
 [01:35:06] Caller 26 (Susan):  
 It's going to depend on people's attitudes, how they look at things.
@@ -3529,7 +3541,13 @@ You're some wife. Okay, so let's have it.
 Okay. He predicts that they're going to send a probe to Mars that will be sent there for the intent to grab up material and bring back to the Earth, and it's going to have microorganisms in it that, upon coming back to Earth, will be released like a plague.
 
 [02:42:44] Art Bell:  
-Wow. So, well, right. I mean, there's every possibility that there's cellular level life on Mars. There, every possibility. And your husband thinks we're going to send a probe there, and we're going to get some, bring it back here, and it's going to come down like the 1918 flu or worse.
+Wow.
+
+[02:42:45] Caller 45:  
+Mm-hmm.
+
+[02:42:46] Art Bell:  
+So, well, right. I mean, there's every possibility that there's cellular level life on Mars. There, every possibility. And your husband thinks we're going to send a probe there, and we're going to get some, bring it back here, and it's going to come down like the 1918 flu or worse.
 
 [02:43:06] Caller 45:  
 Worse, yeah. Because he doesn't think that we'll have any defenses against anything.

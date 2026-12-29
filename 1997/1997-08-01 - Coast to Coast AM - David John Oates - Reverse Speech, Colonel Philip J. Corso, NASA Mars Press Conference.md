@@ -1399,7 +1399,13 @@ And when you consider the implication, I mean, I firmly believe it. It will take
 Well, let us continue with what we have left of Colonel Corso.
 
 [01:40:10] David John Oates:  
-Okay, all right. Now this next reverse was very significant, considering the fact that Colonel Corso claims that a lot of the things that he found laid the foundation stone for most of our technological society. Now, and in this one, he's talking about. He's just talking about. What he's generally doing. He talks about integrated circuits, right at the very end.
+Okay, all right. Now this next reverse was very significant, considering the fact that Colonel Corso claims that a lot of the things that he found laid the foundation stone for most of our technological society now.
+
+[01:40:26] Art Bell:  
+That's right.
+
+[01:40:27] David John Oates:  
+And in this one, he's talking about, he's just talking about what he's generally doing. He talks about integrated circuits, right at the very end.
 
 [01:40:34] Art Bell (recording):  
 Never actually transferred materials.
@@ -2634,7 +2640,13 @@ No offense, but a lot of Australians are difficult enough to hear forwards.
 Oh, I understand that. He's doing remarkably well just to get me here.
 
 [02:43:37] Art Bell:  
-I have the same problem with the British, particularly when I'm watching and the Irish. Oh, the Irish give me fits.
+I have the same problem with the British,
+
+[02:43:40] David John Oates:  
+Oh, really?
+
+[02:43:41] Art Bell:  
+Particularly when I'm watching, and the Irish. Oh, the Irish give me fits.
 
 [02:43:45] David John Oates:  
 Huh.
@@ -2700,7 +2712,13 @@ And backwards, she says, "The house is on fire. Our house is on fire." I mean, e
 And you know, it also had the ethereal sound to it again.
 
 [02:44:56] David John Oates:  
-Right. We see we're into a highly emotional situation. The right brain clicks in, and you know that's a very interesting observation. You can actually tell by the tonal quality of the reversal what type of conversation it's coming from. You'll typically notice that reversals that are left brain or coming from the media or someone reading a script have this robotic, mechanical sound to it. And as soon as you get into the emotional type situation, you get this etheric sound. And that's one of the things I teach in my classes is how to tell. You can actually once you get really good at this, you can actually tell what part of the mind it's coming from by its tone. And I've noticed about eight different tonal types so far, and yeah, I haven't even gotten into those intricacies in your program, but I cover that great in with a in great depth in my class.
+Right. Well, see, we're into a highly emotional situation again.
+
+[02:45:01] Art Bell:  
+I should say.
+
+[02:45:01] David John Oates:  
+The right brain clicks in, and you know that's a very interesting observation. You can actually tell by the tonal quality of the reversal what type of conversation it's coming from. You'll typically notice that reversals that are left brain or coming from the media or someone reading a script have this robotic, mechanical sound to it. And as soon as you get into the emotional type situation, you get this etheric sound. And that's one of the things I teach in my classes is how to tell. You can actually once you get really good at this, you can actually tell what part of the mind it's coming from by its tone. And I've noticed about eight different tonal types so far, and yeah, I haven't even gotten into those intricacies in your program, but I cover that great in with a in great depth in my class.
 
 So okay, let me just move on down the list here, and oh look, here's one of my favorite ones. I play this on the most programs I'm on, and it's a Bill Clinton denying charges of moral dishonesty. I'm sure I played it on your program before.
 

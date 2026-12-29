@@ -907,8 +907,8 @@ Well, okay.
 [01:27:05] T. Lee Baumann:  
 I mean, I just try to keep an open mind. I don't rule out anything that we cannot disprove, and I don't think we can disprove that.
 
-[01:27:14] Art Bell:  
-But you can you take can you take part of it and say I believe this, and then sort of reject or not fully embrace other parts of it.
+[01:27:13] Art Bell:  
+Mm-hmm. But you, can you take, can you take part of it and say I believe this, and then sort of reject or not fully embrace other parts of it?
 
 [01:27:28] T. Lee Baumann:  
 I try not to reject any idea. You know, I find even blatant lies probably have some truth in them. You know, I think that's certainly extreme. But you know, often when you read about some of these stories in the newspaper, and you say, "You know, I know that's not true." Usually, I find that there might be some small phrase in there which probably is true.

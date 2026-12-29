@@ -937,7 +937,13 @@ It's way past depression. It's way past diabetes. It's way past all of the other
 Cancer. You mentioned cancer. It's way past cancer. We've had an explosion in cancer, 300%, something like that in men. But it's way past that. It's way past everything.
 
 [02:16:27] William Louis McDonald:  
-Yeah. Well, part of the problem with cancer, Art, and a lot of people don't realize this. And also, UFO community. Hey, everybody's dying of cancer. Let me explain something to everybody. If you live long enough, you have a fifty-fifty shot at getting cancer anyway. Death by natural causes includes a lot of cancers, and the older you get, the higher the odds that your death by natural causes will be cancer. All of these old retirees in the Air Force and in the military, and everybody who's been in the UFO community, a lot of them were smokers, and as they get older, they get cancer. Cancer is a direct effect or a direct effect of old age.
+Yeah. Well, part of the problem with cancer, Art, and a lot of people don't realize this. And also, UFO community. Hey, everybody's dying of cancer. Let me explain something to everybody. If you live long enough, you have a fifty-fifty shot at getting cancer anyway. Death by natural causes includes a lot of cancers,
+
+[02:16:46] Art Bell:  
+Of course.
+
+[02:16:46] William Louis McDonald:  
+and the older you get, the higher the odds that your death by natural causes will be cancer. All of these old retirees in the Air Force and in the military, and everybody who's been in the UFO community, a lot of them were smokers, and as they get older, they get cancer. Cancer is a direct effect or a direct effect of old age.
 
 [02:17:09] Art Bell:  
 No, I couldn't agree more with you. East of the Rockies, you're on the air with Bill McDonald, Laura, I think in Cincinnati.

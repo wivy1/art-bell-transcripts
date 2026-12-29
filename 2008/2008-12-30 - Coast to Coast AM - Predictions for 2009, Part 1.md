@@ -977,7 +977,13 @@ Yeah, yeah.
 What are you predicting for '09?
 
 [01:08:21] Caller 18 (Keith):  
-Well, this is another bad one, Art. Of course. I don't. I'm sorry. This hopefully, well, not hopefully, it'd be bad, I guess. But that would put me at 11 for 11, and I know this to be a fact. And the way you look around the world, I don't know how this would be measured. This is going to be the year of the homicide.
+Well, this is another bad one, Art.
+
+[01:08:23] Art Bell:  
+Of course.
+
+[01:08:24] Caller 18 (Keith):  
+I don't. I'm sorry. This hopefully, well, not hopefully, it'd be bad, I guess. But that would put me at 11 for 11, and I know this to be a fact. And the way you look around the world, I don't know how this would be measured. This is going to be the year of the homicide.
 
 [01:08:43] Art Bell:  
 Year of the homicide.

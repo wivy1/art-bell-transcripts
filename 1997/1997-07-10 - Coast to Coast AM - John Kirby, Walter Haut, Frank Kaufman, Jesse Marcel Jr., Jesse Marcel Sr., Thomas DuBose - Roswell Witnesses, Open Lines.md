@@ -500,7 +500,13 @@ Well, the next witness I was going to talk about and have excerpts from is a gen
 Yes.
 
 [00:47:48] John Kirby:  
-Frank is a person who claims to have been called to clean up the debris site, actually the impact site, just north of Roswell, and he'll describe the bodies, et cetera, et cetera. Just want to talk about Frank a bit. I first met him back in 1994, and that was when Kevin Randle, Don Schmitt, and Phil Klass, and several others and myself were down in Roswell with the CBS 48 Hours crew.
+Frank is a person who claims to have been called to clean up the debris site, actually the impact site,
+
+[00:47:56] Art Bell:  
+Yes.
+
+[00:47:57] John Kirby:  
+just north of Roswell, and he'll describe the bodies, et cetera, et cetera. Just want to talk about Frank a bit. I first met him back in 1994, and that was when Kevin Randle, Don Schmitt, and Phil Klass, and several others and myself were down in Roswell with the CBS 48 Hours crew.
 
 [00:48:12] Art Bell:  
 Right.
@@ -2576,13 +2582,25 @@ Um, calling in regards to well, mainly about HAARP, but the those bands that one
 Right?
 
 [02:51:46] Caller 22:  
-And the few articles that I've read about HAARP, it's if you go to I don't know if it's actually the what university it was, but anyhow, it's a joint university and U.S. military project where they're actually they state in their the release that it's for communication purposes with submarines.
+And the few articles that I've read about HAARP, it's if you go to I don't know if it's actually the what university it was, but anyhow, it's a joint university and U.S. military project
+
+[02:52:03] Art Bell:  
+Mm-hmm.
+
+[02:52:03] Caller 22:  
+where they're actually they state in their the release that it's for communication purposes with submarines.
 
 [02:52:12] Art Bell:  
-Yes. But do you believe that the dark side of it is the fact that they?
+Yes.
 
-[02:52:19] Caller 22:  
-A lot of people believe that it can actually be used. Well, what they do is they heat up parts of the ionosphere.
+[02:52:13] Caller 22:  
+But-
+
+[02:52:14] Art Bell:  
+Do you believe that?
+
+[02:52:15] Caller 22:  
+The dark side of it is the fact that they- a lot of people believe that it can actually be used. Well, what they do is they heat up parts of the ionosphere.
 
 [02:52:26] Art Bell:  
 They're going to actually heat it and blow a hole in it.

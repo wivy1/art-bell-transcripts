@@ -1618,16 +1618,16 @@ Hi. Yeah. I was just. I was listening to the show tonight. It was a great show.
 Thank you.
 
 [02:29:56] Caller 15 (Dave):  
-And I was wondering if, you know, I'm kind of looking at it as far as other life being out there, and does this necessarily mean that maybe you know with the NASA and the new discoveries being made, would this you know basically know the thought that there is other life out there, or are we just you know is not
+And I was wondering if, you know, I'm kind of looking at it as far as other life being out there, and does this necessarily mean that maybe you know with the NASA and the new discoveries being made, would this you know basically know the thought that there is other life out there, or are we just, you know, is-
 
 [02:30:22] Art Bell:  
-At all.
+Not at all.
 
 [02:30:23] Caller 15 (Dave):  
-This is all no,
+This is all, okay.
 
 [02:30:24] Art Bell:  
-Not at all.
+Not, no, not at all.
 
 [02:30:25] Caller 15 (Dave):  
 Okay, great. Yeah, because I've been reading a lot of things as far as life living in you know deep in the ocean without direct you know sun sunlight.

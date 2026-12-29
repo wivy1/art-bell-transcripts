@@ -530,7 +530,13 @@ We don't discuss religion at all much. There is...
 Broom closet?
 
 [00:34:46] Debbie Anderson:  
-The broom? No, it's not the broom closet. No, it's known that we're witches, and as a matter of fact, I sent out an email today. Once it came up on your website that I was going to be on this evening to all the members of my lodge, saying I'm going to be on Art Bell. I'm so excited, and please, if you happen to be up at midnight, it would be great if you tuned in and listened. But we really, one of the things that makes some of the French order, Masonic groups different is we accept atheists with open arms as well as people who have a religious belief, and it doesn't matter what the religious belief is or the lack thereof. We're all brothers and sisters.
+The broom? No, it's not the broom closet. No, it's known that we're witches, and as a matter of fact, I sent out an email today. Once it came up on your website that I was going to be on this evening to all the members of my lodge, saying I'm going to be on Art Bell. I'm so excited, and please, if you happen to be up at midnight, it would be great if you tuned in and listened. But we really, one of the things that makes some of the French order, Masonic groups different is we accept atheists with open arms as well as people who have a religious belief.
+
+[00:35:26] Art Bell:  
+Mm-hmm.
+
+[00:35:27] Debbie Anderson:  
+And it doesn't matter what the religious belief is or the lack thereof. We're all brothers and sisters.
 
 [00:35:34] Art Bell:  
 All right, you said you would go to your cat if you wanted.
@@ -554,10 +560,46 @@ No.
 Do witches believe in the devil?
 
 [00:35:59] Debbie Anderson:  
-No, the devil is very much a creation of dualistic religions like Judaism, Christianity, Islam, Zoroastrianism. You know, you've got this good-bad dichotomy going on in all of those faiths. We are, you know, there is good and bad in all of us. The prime example that I like to use is: Are you talking about Benedict Arnold, the American traitor, or Benedict Arnold, the British hero? Same guy, same actions.
+No, the devil is very much a creation of dualistic religions like Judaism, Christianity, Islam, Zoroastrianism.
+
+[00:36:12] Art Bell:  
+Mm-hmm.
+
+[00:36:13] Debbie Anderson:  
+Yeah, you've got this good-bad dichotomy going on in all of those faiths. We are, you know, there is good and bad in all of us. The prime example that I like to use is: Are you talking about Benedict Arnold, the American traitor, or Benedict Arnold, the British hero?
+
+[00:36:35] Art Bell:  
+Mm-hmm.
+
+[00:36:35] Debbie Anderson:  
+Same guy.
+
+[00:36:36] Art Bell:  
+Yeah.
+
+[00:36:36] Debbie Anderson:  
+Same actions.
 
 [00:36:37] Art Bell:  
-I did a show with Blanche Barton. You know about that? I think Church of Satan, high priestess, Church of Satan. She considers herself a witch. Do you consider her to be one?
+Yeah. Yep. I did a show with Blanche Barton. You know about that?
+
+[00:36:42] Debbie Anderson:  
+Yes.
+
+[00:36:42] Art Bell:  
+I think
+
+[00:36:43] Debbie Anderson:  
+Yes.
+
+[00:36:44] Art Bell:  
+Church of Satan, high priestess,
+
+[00:36:46] Debbie Anderson:  
+Yes.
+
+[00:36:46] Art Bell:  
+Church of Satan. She considers herself a witch. Do you consider her to be one?
 
 [00:36:52] Debbie Anderson:  
 I don't consider her to be a witch because I don't see a spiritual aspect to what she does or what she believes. And I there's there is woefully little that any of us agree on what witchcraft is or what makes a witch. But I think we're all pretty much we're all unanimous in that idea that there has to be a spiritual element there. And I don't see it with her. I thought she was a fantastic guest.
@@ -1133,7 +1175,13 @@ I'm sorry?
 A spirit can be trapped?
 
 [01:10:20] Debbie Anderson:  
-Yes, yes. A spirit can feel that he or she has unfinished business and for some reason wants to finish it now as opposed to coming back with the people that they have unfinished business with, I believe in group reincarnation, not individual. You know, we come back together.
+Yes, yes. A spirit can feel that he or she has unfinished business and for some reason wants to finish it now as opposed to coming back with the people that they have unfinished business with.
+
+[01:10:35] Art Bell:  
+All right.
+
+[01:10:36] Debbie Anderson:  
+I believe in group reincarnation, not individual. You know, we come back together.
 
 [01:10:45] Leo Ashcraft:  
 Dark Matter News. I'm Leo Ashcraft. Only mere weeks after the devastating explosion in the port city of Tianjin, a fourth chemical plant in China has gone up in flames. This time in the eastern province of Xinjiang, in Lishui City, the chemical plant, as of now, housing unknown pollutants, was destroyed, shaking more than just the surrounding structures' foundations. For a country still trying to recover from the August 12th explosions in Tianjin, which killed at least 160 people and rattled the political landscape of the communist state. This new explosion, being the fourth chemical plant storage facility destroyed in just under a month, certainly strikes one as an odd series of events. The most recent explosion, occurring around 2300 local time, hasn't claimed any immediate victims. Although information regarding chemicals stored at the facility has been all but non-existent, and only time will tell the full extent of the contamination. As a result of the explosions and raising concerns over safety practices in inspection of places storing hazardous chemicals in Beijing, was issued, unearthing safety issues at 85 out of 124 sites and resulting in two emergency factory closures. Conspiracy theories abound, from civil strife to the explosions being tied to the current devaluation of the yuan and the repercussions that it holds on the global economy. And if you're like most people, you're probably still in a state of shock due to the awe-inspiring images and videos captured of the Tianjin explosions. And now the rest of these events are simply shockwaves reverberating from an epicenter of chaos and catastrophe. What do you think? Are these mere coincidences, or is foul play at hand? Staff writer King Slayer has prepared an extensive article which goes into detail on all of these explosions that's happened last month and now through this month, with many photos as well. Check it out. Be sure to comment. Let us know what you think at `darkmatternews.com`. Our next groundbreaking article comes in from Haunted Skeptic, and she says scientists may have just photographed alien life for the first time. This came in last night, just under the wire. We couldn't make it to air, so we're excited to bring you the story today. It's about an exploratory project in Derbyshire involving powerful magnets launched into the stratosphere, and they allegedly revealed scientific proof positive that alien life exists outside of Earth. This not only resonates with the panspermia theory that life on Earth came from other parts of the galaxy, but also suggests that alien life could be raining down on Earth from particles accumulated in our atmosphere all of the time. Professor Milton Wainwright of the University of Buckingham Center for Astrobiology explained to the Sunday Express that these particle masses are too big to have been carried up from Earth, and like the alien life forms that we find, must be incoming to Earth from space. He says, as far as we can tell, the particle has no relation to anything found on Earth. The structure apparently exists in amorphous form, latched onto a grain of salt discovered with several rare elements. But the professor leaves us with this warning. He says it is permitted nowadays to assert that comets and meteorites delivered the chemical building blocks of life to form a primordial soup from which life originated on the Earth some 4 billion years ago. He says the idea of life originating on the Earth in some primordial soup is deeply rooted in the religious and scientific culture of the Western world. Adding, we note that with rapidly growing evidence that all points to the existence of extraterrestrial life. It would be unwise to ignore the facts. Wrong ideas have crippled science in the past. If we are not vigilant, it could happen again, and this time around, the societal and economic consequences could be more disastrous. Well, what do you think of this astonishing news? Do you think that this could support the idea that other complex, intelligent life might exist? I'm Leo Ashcraft, Dark Matter News.
@@ -2392,7 +2440,19 @@ Oh, absolutely.
 Is it is it advisable?
 
 [02:12:06] Debbie Anderson:  
-Oh, I think it's advisable. Yes, especially in this young lady's case where she's got these questions that are clearly causing her a great deal of grief. All right. Answers are always a good thing, even if the answer is that there was, in fact, some you know the circumstances were very bad. But at least she'll have answers.
+Oh, I think it's advisable. Yes, especially in this young lady's case where she's got these questions that are clearly causing her a great deal of grief.
+
+[02:12:18] Art Bell:  
+All right.
+
+[02:12:18] Debbie Anderson:  
+Answers are always a good thing, even if the answer is that there was, in fact, some, you know,
+
+[02:12:23] Art Bell:  
+Yeah.
+
+[02:12:24] Debbie Anderson:  
+the circumstances were very bad. But at least she'll have answers.
 
 [02:12:27] Art Bell:  
 All right. Let me flip the question a little bit. Is it advisable to communicate with the dead using something like a Ouija board?

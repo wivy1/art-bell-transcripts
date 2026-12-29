@@ -638,7 +638,13 @@ Yeah.
 So what was happening?
 
 [01:00:46] Laura Lee Mistycah:  
-No, I'm trying to remember because this has been like 10 years or 12. This was like in 2001 or something. It was a long time ago. So part of us were in a circle out under the full moon, right? Classic. And all of a sudden, because I had thought several times, I said, "You know, Ronnie, people say, 'Have you ever seen a ghost?'" And I'm like, "Not really." But when we were at the Amargosa, all of a sudden, from behind, they had like an old gas station that wasn't used anymore. This guy was kind of lurking around there and acting really funny. I thought, "Who is that weird guy?" And then all of a sudden, he starts making a beeline over toward our circle. Now, now, who's going to do that? I mean, you know, we're obviously doing some kind of a ceremony, and he just makes a beeline over and starts yelling and talking about just incidental things that you know. Hey, how are you doing? What's going on here? So the woman that was the manager of the hotel, she said, "I'm going to go take care of him. It's Eduardo. You guys do not break the circle. Do not stop doing what you're doing." So she goes and says, "Oh, hi, Eduardo. Let me take in. We'll get you a cup of coffee." And she's talking to him, and we're like, "Okay, foo. We're glad that that disturbance is over, and we carry on." Well, the interesting thing is, one of the members of our group was sitting in front of the hotel, just kind of watching everything. He didn't want to be a part of this because it kind of scared him.
+No, I'm trying to remember because this has been like 10 years or 12. This was like in 2001 or something. It was a long time ago. So part of us were in a circle out under the full moon, right? Classic. And all of a sudden, because I had thought several times, I said, "You know, Ronnie, people say, 'Have you ever seen a ghost?'" And I'm like, "Not really." But when we were at the Amargosa, all of a sudden, from behind, they had like an old gas station that wasn't used anymore. This guy was kind of lurking around there and acting really funny. I thought, "Who is that weird guy?" And then all of a sudden, he starts making a beeline over toward our circle. Now, now, who's going to do that? I mean, you know, we're obviously doing some kind of a ceremony, and he just makes a beeline over and starts yelling and talking about just
+
+[01:01:42] Ronnie Rennae Foster:  
+Crazy things.
+
+[01:01:42] Laura Lee Mistycah:  
+incidental things that you know. Hey, how are you doing? What's going on here? So the woman that was the manager of the hotel, she said, "I'm going to go take care of him. It's Eduardo. You guys do not break the circle. Do not stop doing what you're doing." So she goes and says, "Oh, hi, Eduardo. Let me take in. We'll get you a cup of coffee." And she's talking to him, and we're like, "Okay, foo. We're glad that that disturbance is over, and we carry on." Well, the interesting thing is, one of the members of our group was sitting in front of the hotel, just kind of watching everything. He didn't want to be a part of this because it kind of scared him.
 
 [01:02:24] Art Bell:  
 So how many members of your group are there?
@@ -860,10 +866,16 @@ He was an atheist, so we tried Archangel Michael and we tried Sananda, who peopl
 I'll tell you, if you ever encounter Matthew Alper, you're going to have a time on your hands. In other words, if somebody, I get it. If somebody is an atheist, if they simply don't believe one way or the other, as a ghost, as somebody stuck here, they're not going to be interested in an invitation to go elsewhere at all.
 
 [01:16:54] Laura Lee Mistycah:  
-You're so right. No, unless we've had atheists go with their pets that have crossed over. There,
+No.
 
-[01:17:02] Ronnie Rennae Foster:  
-They'll go with their dog. And you know what we did with this guy? It was like a I don't know an insight. I guess the angels just fed this to me. We brought back his mother. As she came back, we were able to see the story of this absolutely horrible person. She had died when he was 10 years old, and his father was a drunk, and the father hated this child. Right, he would beat the child with a belt and beat him and wouldn't feed him. A dog got better treatment than this poor child, and so this hardened this child, and he grew up with this hatred and this loathing of humanity, and gave that all back to everybody else. But when and he looked, oh my God, Art, To see the visual of him-he was, he like his skin was all peeling, and he was just drooling, and he looked like a demon. He-that's what he looked like. If I would think a demon was anything, it would be him. When his mother came back, all of a sudden his whole demeanor changed. He softened up. He became loving. He actually turned into a 10-year-old child. This horrible, vile, spitting demon turned into a 10-year-old child.
+[01:16:54] Ronnie Rennae Foster:  
+You're so right.
+
+[01:16:54] Laura Lee Mistycah:  
+Not unless we've had atheists go with their pets that have crossed over. They'll go with their dog.
+
+[01:17:04] Ronnie Rennae Foster:  
+And you know what we did with this guy? It was like a I don't know an insight. I guess the angels just fed this to me. We brought back his mother. As she came back, we were able to see the story of this absolutely horrible person. She had died when he was 10 years old, and his father was a drunk, and the father hated this child. Right, he would beat the child with a belt and beat him and wouldn't feed him. A dog got better treatment than this poor child, and so this hardened this child, and he grew up with this hatred and this loathing of humanity, and gave that all back to everybody else. But when and he looked, oh my God, Art, To see the visual of him-he was, he like his skin was all peeling, and he was just drooling, and he looked like a demon. He-that's what he looked like. If I would think a demon was anything, it would be him. When his mother came back, all of a sudden his whole demeanor changed. He softened up. He became loving. He actually turned into a 10-year-old child. This horrible, vile, spitting demon turned into a 10-year-old child.
 
 [01:18:33] Art Bell:  
 Yeah, moms will do that to you. Dare I ask how you bring somebody who has ascended back?
@@ -1843,8 +1855,8 @@ Pretty well, thank you.
 [02:22:08] Caller 6 (Rob):  
 Yeah, I have a question there. Do you ladies pick up on any spirits from the hollow earth?
 
-[02:22:17] Art Bell:  
-No,
+[02:22:17] Ronnie Rennae Foster:  
+No. The hollow earth.
 
 [02:22:18] Laura Lee Mistycah:  
 The hollow earth.
@@ -2458,10 +2470,22 @@ What, what, what y'all were just saying about the ghosts, you know, not necessar
 No, no, no, no, no, no. Don't get it mixed up. They said there are no good ghosts.
 
 [03:03:30] Caller 16 (Don):  
-Well, okay, right, right, right. But they're coming across on the EVPs with the child's voice looking for help because you know, as humans, you know, we're going to help a child in a heartbeat, whereas you know, an adult, you know, yeah, we're still going to help them, but you know, we're naturally drawn to help the young even more, and maybe that's why more of the EVPs seem to come across as a child's voice. It's just something to think about now.
+Well, okay, right, right, right. But they're coming across on the EVPs with the child's voice looking for help because you know, as humans, you know, we're going to help a child in a heartbeat, whereas you know, an adult, you know, yeah, we're still going to help them, but you know, we're naturally drawn to help the young even more, and maybe that's why more of the EVPs seem to come across as a child's voice. It's just something
+
+[03:04:04] Art Bell:  
+Okay.
+
+[03:04:05] Caller 16 (Don):  
+to think about now.
 
 [03:04:06] Art Bell:  
-No, it is something to think about. Hold on, gals, do you think that might be so? I did say there's a disproportionately large number of children's voices involved with the EVPs. Could that be the reason? Because we are more inclined to help the young.
+No, it is, it is something to think about. Hold on, gals,
+
+[03:04:09] Caller 16 (Don):  
+Okay.
+
+[03:04:09] Art Bell:  
+do you think that might be so? I did say there's a disproportionately large number of children's voices involved with the EVPs. Could that be the reason? Because we are more inclined to help the young.
 
 [03:04:20] Ronnie Rennae Foster:  
 That's absolutely true. Yeah, we are, but I also think there's sometimes a little bit of a distortion and a frequency because you're going from one dimension into another in that EVPs, and sometimes what sounds like a child's voice may not necessarily be one. You know, it just it kind of depends. I don't know.

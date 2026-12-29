@@ -805,7 +805,13 @@ Oh, yes. Oh, where are you?
 In Tennessee.
 
 [00:48:01] Art Bell:  
-In Tennessee. I didn't think they allowed atheists in Tennessee.
+In Tennessee.
+
+[00:48:02] Caller 1:  
+Yeah.
+
+[00:48:02] Art Bell:  
+I didn't think they allowed atheists in Tennessee.
 
 [00:48:04] Caller 1:  
 Oh well, I guess I'm the exception.
@@ -1693,7 +1699,7 @@ Okay.
 I bet you missed this show.
 
 [01:19:45] Albert Taylor:  
-It's Dr. Malachi Martin.
+It's Dr. Malachi Martin. I mean-
 
 [01:19:47] Art Bell:  
 No. Oh no. No, no, no, no, no. See, you're anticipating what I was going to say.
@@ -1702,7 +1708,13 @@ No. Oh no. No, no, no, no, no. See, you're anticipating what I was going to say.
 Okay.
 
 [01:19:53] Art Bell:  
-I interviewed a young lady named Sarah, Albert. She. It took 2 hours. She described the most detailed, compelling, real NDE to me that I have ever heard, short of Dannion Brinkley's. Now, Dannion was a miserable little bastard, who got struck by lightning.
+I interviewed a young lady named Sarah,
+
+[01:19:56] Albert Taylor:  
+Uh-huh.
+
+[01:19:57] Art Bell:  
+Albert. She- it took 2 hours. She described the most detailed, compelling, real NDE to me that I have ever heard, short of Dannion Brinkley's. Now, Dannion was a miserable little bastard, who got struck by lightning.
 
 [01:20:14] Albert Taylor:  
 Right.
@@ -1996,7 +2008,13 @@ Then I'll give you a lot of money. Not just to show me the spoon. I want to see 
 Oh, you know, Art, I can give. We can. I. There's so much information on PK parties and demonstrations like this where you can actually do this.
 
 [01:42:16] Art Bell:  
-In fact, you know what, Al? I'm going to have moving video, streaming video, maybe by the end of this week, and so I'm going to put a spoon on camera, and I'm going to try to get millions of minds to twist that sucker.
+In fact, you know what, Al? I'm going to have moving video.
+
+[01:42:20] Albert Taylor:  
+Mm-hmm.
+
+[01:42:20] Art Bell:  
+Streaming video, maybe by the end of this week, and so I'm going to put a spoon on camera, and I'm going to try to get millions of minds to twist that sucker.
 
 [01:42:31] Albert Taylor:  
 That'd be a very interesting test.
@@ -2638,7 +2656,7 @@ Right.
 A lot of these things are going to be at a lower level because they're not as evolved.
 
 [02:20:18] Caller 12 (Dave):  
-Sure. Yes, I believe that we have.
+Sure. Yes, I do believe that we have.
 
 [02:20:20] Albert Taylor:  
 So you may not encounter them when you have an out-of-body experience.
@@ -2710,7 +2728,7 @@ I hear you. I know. No.
 And you know, money was not an object.
 
 [02:21:36] Art Bell:  
-I know. I know. But listen to where I'm going with this.
+I know. I know. But listen to where- listen to where I'm going with this.
 
 [02:21:39] Caller 12 (Dave):  
 Yeah.

@@ -1405,7 +1405,13 @@ Well, that's one of the things this conference on the weekend is going to do. I 
 I know.
 
 [01:25:21] Richard C. Hoagland:  
-Too much secrecy run amuck. Steven Greer and I have been in very close consultation in the last few weeks. On Friday night, you're going to have him on the show talking about another area of secret technology where Tom Bearden has exquisite experience and expertise: the so-called myth of free energy. Tom?
+Too much secrecy run amuck. Steven Greer and I have been in very close consultation in the last few weeks. On Friday night, you're going to have him on the show
+
+[01:25:31] Art Bell:  
+That's right.
+
+[01:25:32] Richard C. Hoagland:  
+talking about another area of secret technology where Tom Bearden has exquisite experience and expertise: the so-called myth of free energy. Tom?
 
 [01:25:43] Tom Bearden:  
 Well, yes, you. As a matter of fact, the common assumption in electrodynamics is you can freely change the energy of a system anytime you want to. They call that regauging. And if you look in the Bible, so to speak, for Classical Electrodynamics by Jackson, you find out they did that. As a matter of fact, to get the systems where you wouldn't have free energy, they regauged the system twice to force it into equilibrium, and that's what they put out the modified equations. You look right in Jackson and see. It's called applying the Lorentz conditions. Lorentz taught us how to do that.

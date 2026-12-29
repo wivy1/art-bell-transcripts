@@ -1076,16 +1076,22 @@ I just I have scratched my head. I've tried to dig holes in what you all do, and
 Yeah.
 
 [01:03:00] Art Bell:  
-That you're sure you're not doing something useless.
+So that you're sure you're not doing something useless.
 
 [01:03:03] Barbara McBeath:  
-Yeah.
+Yes.
 
-[01:03:03] Art Bell:  
-Oh yeah. Yeah.
+[01:03:03] Brendan Cook:  
+Oh yeah. Yeah, definitely.
 
 [01:03:04] Barbara McBeath:  
-Definitely. Because you know we've put in a lot of time and money into this, and after the investigation, like Brendan says, the investigation isn't over because we still have hours of recordings to go over. Go over and not to mention plus the videos.
+Yes, because you know we've put in a lot of time and money into this, and after the investigation, like Brendan says, the investigation isn't over because we still have hours of recordings to-
+
+[01:03:20] Art Bell:  
+Go over.
+
+[01:03:20] Barbara McBeath:  
+Go over and not to mention plus the videos.
 
 [01:03:24] Brendan Cook:  
 I mean, we do. We invest too much time and too much money in this for us to just accept anything that we come across and say, Yeah, that's what that is.

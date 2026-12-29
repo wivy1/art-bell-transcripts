@@ -2134,7 +2134,13 @@ So you think consciousness continues after physical death?
 Yeah, it precedes physical life and it continues after physical life. It's neither created nor destroyed. It's energy.
 
 [02:43:08] Art Bell:  
-Well, energy changes. Energy is certainly not destroyed. There's no question about that. But whether it exists in a form that we would recognize as consciousness or not, I think is an open question.
+Well, energy -
+
+[02:43:09] Alan Vaughan:  
+It just changes.
+
+[02:43:10] Art Bell:  
+Energy is certainly not destroyed. There's no question about that. But whether it exists in a form that we would recognize as consciousness or not, I think is an open question.
 
 [02:43:21] Alan Vaughan:  
 Well, it certainly is a very open scientific question. Absolutely, there's great debate about it, and I think there will be. But from a, these scientists are arguing from a logical point of view. That is to say, without having any experience of what they're talking about. But people, you know, I wrote the book. I wrote the chapter on psychics in Edgar Mitchell's handbook called Psychic Exploration.

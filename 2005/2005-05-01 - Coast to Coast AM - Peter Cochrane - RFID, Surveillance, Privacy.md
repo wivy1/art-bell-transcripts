@@ -1395,7 +1395,13 @@ It's Jim in Los Angeles on KFI.
 Yes, sir.
 
 [02:20:32] Caller 14 (Jim):  
-And I'd like to share a concern with the guest and see if they've already been there in the UK. And that has to do with a situation we have sometimes in America, where private information gathered through various means ends up in places that the citizen wouldn't prefer. Either because the, for instance, a phone company sells for a price that a person's bill or records, or recently there was a hack where there were many, many thousands of records released to the wrong place.
+And I'd like to share a concern with the guest and see if they've already been there in the UK. And that has to do with a situation we have sometimes in America, where private information gathered through various means ends up in places that the citizen wouldn't prefer.
+
+[02:20:54] Art Bell:  
+Mm-hmm.
+
+[02:20:55] Caller 14 (Jim):  
+Either because the, for instance, a phone company sells for a price that a person's bill or records, or recently there was a hack where there were many, many thousands of records released to the wrong place.
 
 [02:21:10] Art Bell:  
 Right,

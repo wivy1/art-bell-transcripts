@@ -113,7 +113,13 @@ Who launched their own investigation.
 The people at MSNBC were very, very helpful.
 
 [00:10:11] Richard C. Hoagland:  
-And I won't use his name because he may want to write this under his own name. So. Yep. The point is, we had a number of different people investigating from a number of different directions, calling JPL, calling people in the personnel department, calling subcontractors, looking through the website. The bottom line was we could turn up nothing on a Kent Smith. More interesting, my friend in Hawaii turned up by going through the mailing departments and the supervisors in charge of couriers and all that. That there was no documentation sent either to the UN, to Langley, or to NASA headquarters on the 14th. Certainly not photographs, and certainly not by FedEx. So that part of his story, apart from his identity, did not apparently check out. And because my friend's pretty good and was able to reach several different levels and talk to people who were just they're doing their jobs, seemed increasingly unlikely that there had been some kind of curtain or screen dropped around this whole thing, and it became more likely that there were major problems with Kent's story. In the meantime, I think it was Monday night that he called, and he was in a really desperate panic. In fact, he was in such a panic that I know you talked to him, and you can confirm that he sounded really on the edge. Right?
+And I won't use his name because he may want to write this under his own name. So.
+
+[00:10:16] Art Bell:  
+Yep.
+
+[00:10:17] Richard C. Hoagland:  
+The point is, we had a number of different people investigating from a number of different directions, calling JPL, calling people in the personnel department, calling subcontractors, looking through the website. The bottom line was we could turn up nothing on a Kent Smith. More interesting, my friend in Hawaii turned up by going through the mailing departments and the supervisors in charge of couriers and all that. That there was no documentation sent either to the UN, to Langley, or to NASA headquarters on the 14th. Certainly not photographs, and certainly not by FedEx. So that part of his story, apart from his identity, did not apparently check out. And because my friend's pretty good and was able to reach several different levels and talk to people who were just they're doing their jobs, seemed increasingly unlikely that there had been some kind of curtain or screen dropped around this whole thing, and it became more likely that there were major problems with Kent's story. In the meantime, I think it was Monday night that he called, and he was in a really desperate panic. In fact, he was in such a panic that I know you talked to him, and you can confirm that he sounded really on the edge. Right?
 
 [00:11:45] Art Bell:  
 Yeah, I got a call from him about 30 seconds before I went on the air, and he was just outright panic. There's no other word for it. I mean, he was in a in an outright panic.
@@ -143,7 +149,25 @@ That I was going to get to that.
 We will protect you.
 
 [00:13:02] Richard C. Hoagland:  
-I offered him my hospitality. Yes. I said, "I hope you're not allergic to cats because I've got three." And well, I was doing anything to try to get him to come back down to the human level because this guy sounded on the edge of forever. He really sounded like somebody who's poised to jump off a bridge. I agree. And that kind of caught him up. And he said, "He says you're really serious about this." I said, "Absolutely," and I had Nick and Dana here, and I said, "You show up. Don't tell me when, what flight, whatever, or what bus. I said you show up and call me, and we'll have you picked up. I said you will be absolutely safe here. Nobody is going to pull anything if you're here. Nobody.
+I offered him my hospitality.
+
+[00:13:04] Art Bell:  
+Yes.
+
+[00:13:04] Richard C. Hoagland:  
+I said, "I hope you're not allergic to cats because I've got three." And well, I was doing anything to try to get him to come back down to the human level because this guy sounded on the edge of forever.
+
+[00:13:14] Art Bell:  
+Yes.
+
+[00:13:14] Richard C. Hoagland:  
+He really sounded like somebody who's poised to jump off a bridge.
+
+[00:13:17] Art Bell:  
+I agree.
+
+[00:13:19] Richard C. Hoagland:  
+And that kind of caught him up. And he said, "He says you're really serious about this." I said, "Absolutely," and I had Nick and Dana here, and I said, "You show up. Don't tell me when, what flight, whatever, or what bus. I said you show up and call me, and we'll have you picked up. I said you will be absolutely safe here. Nobody is going to pull anything if you're here. Nobody.
 
 [00:13:41] Art Bell:  
 Right.
@@ -209,7 +233,13 @@ Well, remember the other night how I told you when his friend was supposed to fa
 Yep.
 
 [00:18:13] Richard C. Hoagland:  
-And they didn't get faxed. Yep. And he had gone back to his apartment with Kent somewhere in New England.
+And they didn't get faxed.
+
+[00:18:14] Art Bell:  
+Yep.
+
+[00:18:15] Richard C. Hoagland:  
+And he had gone back to his apartment with Kent somewhere in New England.
 
 [00:18:19] Art Bell:  
 Yes.
@@ -785,10 +815,10 @@ Yeah, exactly.
 See a war. This is not a courier who is telling a story about pictures.
 
 [00:52:19] Art Bell:  
-Right. All right.
+Right.
 
 [00:52:20] David John Oates:  
-Now, the next reversal I want listeners out there to hear this. Anyone knows what this word means? I would love to know. This is you may remember in other programs I've done with you, Art. I've found references that I didn't know what they meant. Like we found Rubber Duck or Mike Tyson that someone called in, punch drunk.
+All right. Now, the next reversal I want listeners out there to hear this. Anyone knows what this word means? I would love to know. This is you may remember in other programs I've done with you, Art. I've found references that I didn't know what they meant. Like we found Rubber Duck or Mike Tyson that someone called in, punch drunk.
 
 [00:52:41] Art Bell:  
 Yes,
@@ -890,13 +920,13 @@ Okay, all right. We are looking now at this one here.
 One of the walls has been knocked out. Like, say, if you went inside and had a sledgehammer or something and was knocking out the wall, there was like a rock of, you know, there was rocks that was coming out from that wall.
 
 [00:55:51] David John Oates:  
-And the reverse, a lot documented here, as I may still see it. I may still see it. I may still see it. Oh yeah, that's very clear.
+And the reversal I've documented here as "I may still see it." I may still see it. I may still see it. Oh yeah, that's very clear. I may still see it.
 
 [00:56:01] Art Bell:  
-I may still see it.
+Yes, it is.
 
 [00:56:02] David John Oates:  
-Yes, it is. Okay. Now that's a possible future. That one is related to the photograph, but it's a future tense possibility. It's not a present tense reality. If you understand what I'm saying, this is. I would say if this is indeed talking about the pictures, he has not seen them if they indeed do exist. But he may. I. I don't know. You know.
+Okay. Now that's a possible future. That one is related to the photograph, but it's a future tense possibility. It's not a present tense reality. If you understand what I'm saying, this is. I would say if this is indeed talking about the pictures, he has not seen them if they indeed do exist. But he may. I. I don't know. You know.
 
 [00:56:30] Art Bell:  
 All right.
@@ -1067,7 +1097,13 @@ All right, let's hear it.
 Yes, I did. Yes, I yes I did. And he said it doesn't matter. You should have just put the picture back in there. We don't need. We don't. He said, "No, not him." Now the other bigwig that I heard down there in the cafeteria, we don't need the American public looking at these pictures.
 
 [01:06:04] David John Oates:  
-We don't need the American public looking at these pictures. And backwards, it's a very long reversal. They see it on you, being naughty when they grabbed her ship. An unusual reversal, but it's a pattern that got me going. The her ship, we've had her on the NASA reversals and ship as well. Art, I'm sorry, the reversal is art. They see it on you, being naughty when they grabbed her ship. Art, they see it on you, being naughty when they grabbed her ship. Wow, hear that?
+We don't need the American public looking at these pictures. And backwards, it's a very long reversal. They see it on you, being naughty when they grabbed her ship. An unusual reversal, but it's a pattern that got me going. The her ship, we've had her on the NASA reversals and ship as well. Art, I'm sorry, the reversal is art. They see it on you, being naughty when they grabbed her ship. Art, they see it on you, being naughty when they grabbed her ship.
+
+[01:06:37] Art Bell:  
+Wow.
+
+[01:06:37] David John Oates:  
+You hear that?
 
 [01:06:38] Art Bell:  
 Yes.
@@ -1277,7 +1313,13 @@ Of course not.
 Let us get a picture that Kent claims he saw. One that looks roughly right down on the face.
 
 [01:18:57] Richard C. Hoagland:  
-Well, again, now given our understanding of who this person is and his involvement in something much deeper, the way you hook people with a lie, Art, as you know, is to mix it with the truth. Sure. And what we found out as part of David's work and as part of our own, you know, investigative work, this was a lie concealing some truths, and the important truths are still to be unveiled. So all I can say is, stay tuned.
+Well, again, now given our understanding of who this person is and his involvement in something much deeper, the way you hook people with a lie, Art, as you know, is to mix it with the truth.
+
+[01:19:11] Art Bell:  
+Sure.
+
+[01:19:12] Richard C. Hoagland:  
+And what we found out as part of David's work and as part of our own, you know, investigative work, this was a lie concealing some truths, and the important truths are still to be unveiled. So all I can say is, stay tuned.
 
 [01:19:28] Art Bell:  
 Well, I look. My attitude is once a person is known to have lied to you, that you should disbelieve based on that. Whatever else they tell you, however, it might be interesting if Kent really is coming clean, based on what you said out of sort of a guilty conscience, because you offered him safe harbor. Then maybe he would like to let us know who really is behind this. Maybe he'd like to give us names. Maybe he'd like to give us documentation. And maybe there's cheese on the moon. Ha ha ha ha! I don't know.

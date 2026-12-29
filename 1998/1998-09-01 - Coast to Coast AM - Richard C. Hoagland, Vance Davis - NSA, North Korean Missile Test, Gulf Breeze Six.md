@@ -244,11 +244,23 @@ You bet.
 [00:11:31] Richard C. Hoagland:  
 To this gorgeous mountaintop, 7,000 feet, you know, where the wind is blowing about 50 miles an hour tonight. We're caught between two cyclonic events: a would-be hurricane called Earl in the Gulf of Mexico, and ironically enough, a friend of mine called me a few minutes ago and said there is a tropical. I'm sorry, a cyclone. The ones in the Pacific are called cyclones.
 
-[00:11:56] Art Bell:  
-Typhoons, actually
+[00:11:54] Art Bell:  
+Typhoon-
+
+[00:11:54] Richard C. Hoagland:  
+About to-
+
+[00:11:55] Art Bell:  
+Typhoons, actually. Cyclones.
+
+[00:11:56] Richard C. Hoagland:  
+Huh?
+
+[00:11:57] Art Bell:  
+Typhoons.
 
 [00:11:57] Richard C. Hoagland:  
-Cyclones typhoons. The typhoons. That's right. Cyclones are big lows coming up the west coast about to land, called Isis. All right, so we're in the wind between Isis and Earl.
+Typhoons, that's right. Cyclones are big lows coming up the west coast about to touch land, called Isis. All right, so we're in the wind between Isis and Earl.
 
 [00:12:09] Art Bell:  
 Yeah, so the weather guys are messing with you too, huh?
@@ -1070,7 +1082,19 @@ Let me.
 So if they would do that, then they would certainly dispatch Vance Davis without blinking twice, correct?
 
 [00:56:18] Vance Davis:  
-And they didn't. Let me bring up something that happened that changed our case. I believe, Art and Richard very much in 1990. What? We were not. We were in solitary confinement. We were kept in cages that were not used for years. And I guarantee you, we were not going to be heard from, seen, because we were not allowed to make phone calls to our family, to friends, anybody. We were muffled, completely and utterly. Now, as this thing you look at, oh yeah, their intelligence, they're going to be questioned, okay? But the something happened in Fort Benning, Georgia, that changed the whole process. A certain media, a cameraman from CNN, climbed over a high security fence in Fort Benning, Georgia, to get photographs of us.
+And they didn't. Let me bring up something that happened that changed our case. I believe, Art and Richard very much in 1990.
+
+[00:56:26] Art Bell:  
+What?
+
+[00:56:27] Vance Davis:  
+We were not. We were in solitary confinement. We were kept in cages that were not used for years. And I guarantee you, we were not going to be heard from, seen, because we were not allowed to make phone calls to our family, to friends, anybody. We were muffled, completely and utterly.
+
+[00:56:48] Art Bell:  
+Mm-hmm.
+
+[00:56:49] Vance Davis:  
+Now, as this thing you look at, oh yeah, their intelligence, they're going to be questioned, okay? But the something happened in Fort Benning, Georgia, that changed the whole process. A certain media, a cameraman from CNN, climbed over a high security fence in Fort Benning, Georgia, to get photographs of us.
 
 [00:57:11] Art Bell:  
 Really?
@@ -1651,10 +1675,16 @@ No, because they left us alone. In fact, we had a sergeant. That's a good questi
 Soap deal?
 
 [01:24:11] Vance Davis:  
-Yeah, you put a soap in a sock and you beat the hell out of the person. Yeah. And it doesn't leave any marks.
+Yeah, you put a soap in a sock and you beat the hell out of the person.
+
+[01:24:16] Art Bell:  
+Yeah.
+
+[01:24:16] Vance Davis:  
+And it doesn't leave any marks.
 
 [01:24:18] Art Bell:  
-Yeah.
+Yep. Yeah.
 
 [01:24:18] Vance Davis:  
 That was stopped immediately by a colonel, and said, "You will not touch these soldiers. No one will discuss with them, talk to them, or anything." All we were in three days of interrogation, Christine, and on that third day, a phone call came in. This is a true story. It can be corroborated. That a white call a call from the White House came in to Fort Benning, Georgia, and the investigators were told to wrap it up and end it. That we were being released.

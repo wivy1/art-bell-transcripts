@@ -635,7 +635,13 @@ And we had the meditators send intention in a zigzag effect. You know, 10 minute
 Now, again, let me understand the algae, the person, they were all stressed in one way or the other, and so they gave off more of this measurable light.
 
 [00:52:06] Lynne McTaggart:  
-Exactly, and our intention was to lower it.
+Exactly.
+
+[00:52:07] Art Bell:  
+Okay.
+
+[00:52:07] Lynne McTaggart:  
+And our intention was to lower it.
 
 [00:52:10] Art Bell:  
 To lower it. In other words, to calm the plants or people.

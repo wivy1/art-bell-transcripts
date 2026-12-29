@@ -319,7 +319,13 @@ When did I have Chuck on?
 Or Craig Roberts? I'm sorry.
 
 [00:36:00] Art Bell:  
-Ah, different story. Yeah. Y'all, Craig would be fun to have back.
+Ah, different story.
+
+[00:36:02] Caller 5 (James):  
+Yeah.
+
+[00:36:03] Art Bell:  
+Yeah, Craig would be fun to have back.
 
 [00:36:05] Caller 5 (James):  
 Yeah, because I read his book, you know, that The Medusa File. It was out.
@@ -478,7 +484,13 @@ Electronic clone of the former Art Bell.
 Yeah. You know, isn't that too much?
 
 [00:40:23] Caller 7:  
-It's pretty good. That's you know the evil part of the World Wide Web. Anybody can say anything they want to and blow it all out of proportion.
+It's pretty good. That's you know the evil part of the World Wide Web. Anybody can say anything they want to and
+
+[00:40:32] Art Bell:  
+That's right.
+
+[00:40:32] Caller 7:  
+blow it all out of proportion.
 
 [00:40:34] Art Bell:  
 That's right.
@@ -1141,10 +1153,16 @@ No, not now. You know, I up to about a year ago was thinking this was just some 
 As I said earlier tonight, all the officials commenting on this only talk about very carefully, only speak about gas. They don't talk about biological. Yes.
 
 [01:26:03] Caller 14 (Craig):  
-Well, I think that's the other scary thing is they don't want to admit the troops on the ground had no defense against biological weapons. The normal NBC gear, your MOPP suit and whatnot, can't defend against that. Yep.
+Well, I think that's the other scary thing is they don't want to admit the troops on the ground had no defense against biological weapons. The normal NBC gear,
 
-[01:26:15] Art Bell:  
-Know, and I think it was used. That's just my opinion, and I went through this earlier. I mean, we all know what Saddam is like. He'll have relatives shot in the head.
+[01:26:10] Art Bell:  
+Yep.
+
+[01:26:10] Caller 14 (Craig):  
+your MOPP suit and whatnot, can't defend against that.
+
+[01:26:13] Art Bell:  
+Yep. I know, and I think it was used. That's just my opinion, and I went through this earlier. I mean, we all know what Saddam is like. He'll have relatives shot in the head.
 
 [01:26:25] Caller 14 (Craig):  
 Well, this is a guy who basically got the power because he was nothing more than what we'd consider a mafia hitman,
@@ -4522,7 +4540,13 @@ No, it wasn't.
 It is essentially a blank slate. Yes.
 
 [03:34:12] Caller 87 (Tim):  
-No, a zygote is formed when a male and female sex cells join together into one cell.
+No, a zygote is formed when a male and female sex cells join
+
+[03:34:15] Art Bell:  
+Yes.
+
+[03:34:16] Caller 87 (Tim):  
+together into one cell.
 
 [03:34:17] Art Bell:  
 But it was emptied.

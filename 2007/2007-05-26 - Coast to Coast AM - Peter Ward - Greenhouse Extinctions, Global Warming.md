@@ -182,7 +182,13 @@ Well, you all had a guest on named Lev Navrozov a couple years ago. George was t
 Hold that thought, sir. We're at a break point here. I'm going to hold you through the break because that's what I really want to hear from anybody who has a good idea how we get out of there with our skins. I'm Art Bell. It is. I am, and it's my pleasure to be here. When I said with our skins intact, I guess I meant our national honor. We really aren't going to get out of there with our skins intact. In fact, thousands of them have already been taken. So it's I've I've sat and I've thought about this war and thought about it and thought about it. And there's got to be a way to win it and be done, or get out and just conclude it was a bad idea to begin with. I'm not sure. Anyway, we'll get back to our caller in a moment. Just very briefly on the Chad photo, yeah, I know the fact that appears there doesn't automatically mean that it's fake at all. It's a very, very interesting photograph. My only comment on it would be, and it certainly is clear, that it looks more terrestrial than it does extraterrestrial. But you've got to admit, boy, they're good photographs. I guess people have been able to duplicate it. The problem is, we're in the day and age when you can duplicate anything, when there's virtually no way to ensure that a photograph is the real McCoy anymore. I don't care what it is, even photographs of little green guys and little gray guys and all the rest of it and craft. It's I'm afraid we've entered an age where, well, they used to be Polaroids, right? And you could almost bank on a Polaroid being real. That day's now gone. All right, let's bring back our first-time caller line and say you've had a few minutes to think it over. How would you end this? How would you? What kind of exit strategy at this point would you come up with?
 
 [00:22:07] Caller 4 (Mike):  
-Well, Art, that really leaves one at a loss. And yes, I have had some time to think it over as to whether we could end this gracefully, as you were asking. Yes. I really am at a loss for that. It seems to me that the best thing is to contemplate is what is the worst case scenario consequence if and when we do leave, because obviously that region of the world is essential; it supplies a fair enough share of petroleum to the rest of the world. That if it were to fall into disarray, that it would have lasting geopolitical consequences.
+Well, Art, that really leaves one at a loss. And yes, I have had some time to think it over as to whether we could end this gracefully, as you were asking.
+
+[00:22:18] Art Bell:  
+Yes.
+
+[00:22:19] Caller 4 (Mike):  
+I really am at a loss for that. It seems to me that the best thing is to contemplate is what is the worst case scenario consequence if and when we do leave, because obviously that region of the world is essential; it supplies a fair enough share of petroleum to the rest of the world. That if it were to fall into disarray, that it would have lasting geopolitical consequences.
 
 [00:22:44] Art Bell:  
 Okay, well, you and I are on the same page. I have no idea at this point how it can be ended, and I think that's why I've said in the past, you know, we're there, right or wrong, and I guess wrong, based on the information that got us there. That was all wrong, but we are there. And about the best argument you can make for continuing in any way at all is that we're probably killing people who, given enough time, would figure out a way to come to the United States and kill as many of us as they could. Wildcard line, you're on the air. Hi.
@@ -1496,7 +1502,7 @@ I think that that agriculture is having, and we're so highly regulated in indust
 All right, caller, we don't have a lot of time here, so I've got to kind of get your question.
 
 [02:15:31] Caller 24 (Edward):  
-Okay. Well, I'd like to see how much research he has done in this, and if he's even looked at this proposition. And how fast blasted you are in the first hour? I do have a solution on the Iraq deal.
+Okay. Well, I'd like to see how much research he has done in this, and if he's even looked at this proposition. And I fast blasted you, Art, in the first hour. I do have a solution on the Iraq deal.
 
 [02:15:44] Art Bell:  
 All right. All right, professor.

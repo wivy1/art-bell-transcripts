@@ -263,7 +263,7 @@ Yep, yep, yep.
 And I tell you, the guy that you really need to have on your show in these days, I don't never heard you actually talk about him. Maybe you have, but a guy named Amory Lovins from the Rocky Mountain Institute.
 
 [00:28:18] Art Bell:  
-No, haven't heard of him.
+Mm-hmm. No, haven't heard of him.
 
 [00:28:20] Caller 6 (Gary):  
 Well, he's got his own think tank. He wrote a number of books over the years. Maybe 20 years ago, he wrote a book called Soft Energy Paths, trying to convince government to convert to you know, bio-friendly energy systems, and well, the government is a mule. It's an oil mule, and

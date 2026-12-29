@@ -352,7 +352,13 @@ Right. Let me give you an example of that. That brings us to the fourth source. 
 Yes.
 
 [00:32:25] Edgar Evans Cayce:  
-Another way of looking at it is to think of it that we live in a three-dimensional world. For example, if you take a point and move it in a direction not contained within itself, you get a line. That's one direction, one dimension. It's infinitely long, but it has no width. Yes. Move the line at right angles to itself, you get a plane, two-dimensional. It's not has no thickness, but it's infinitely long and wide. You move the plane at right angles to itself, you get a cube, three-dimensional world. That's the kind we live in.
+Another way of looking at it is to think of it that we live in a three-dimensional world. For example, if you take a point and move it in a direction not contained within itself, you get a line. That's one direction, one dimension. It's infinitely long, but it has no width.
+
+[00:32:41] Art Bell:  
+Yes, sir.
+
+[00:32:41] Edgar Evans Cayce:  
+Move the line at right angles to itself, you get a plane, two-dimensional. It's not has no thickness, but it's infinitely long and wide. You move the plane at right angles to itself, you get a cube, three-dimensional world. That's the kind we live in.
 
 [00:32:57] Art Bell:  
 Right.

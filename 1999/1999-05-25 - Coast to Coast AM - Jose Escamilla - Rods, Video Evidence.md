@@ -1834,13 +1834,16 @@ Yeah.
 Yeah. In other words, the evidence is so strong in this video that it does demand - it absolutely demands study.
 
 [01:47:00] Jose Escamilla:  
-It demands scientific study.
+It demands scientific scrutiny.
+
+[01:47:01] Caller 12 (Dennis):  
+They exist, but what are they?
 
 [01:47:03] Art Bell:  
-What are they?
+Yeah.
 
 [01:47:03] Jose Escamilla:  
-Yeah. Yeah. What the heck are we dealing with here? You know.
+Yeah. What the heck are we dealing with here? You know.
 
 [01:47:06] Art Bell:  
 All right. West of the Rockies, you're on the air with Jose Escamilla. Hi.

@@ -451,10 +451,10 @@ Which is also highly populated and could very well be a place where we might get
 Well, wouldn't for example you mentioned be very difficult to get one in? How about sailing one in?
 
 [00:53:23] Fred Alan Wolf:  
-Well, again the problem the whole problem is can you get something in without detecting it? And because these things are detectable, they have signatures. They don't just sit there idly. So
+Well, again the problem the whole problem is can you get something in without detecting it? And because these things are detectable, they have signatures. They don't just sit there idly.
 
 [00:53:39] Art Bell:  
-You couldn't bring an atomic bomb in in the hold of a ship, encased in lead or something like that?
+So you couldn't bring an atomic bomb in in the hold of a ship, encased in lead or something like that?
 
 [00:53:47] Fred Alan Wolf:  
 Well, then you know the more you have it encased, the less likely it's. I mean the whole idea of an explosion is to have it explode.
@@ -1177,7 +1177,7 @@ Yes.
 We're getting on the brink of making a HAL. Artificial intelligence now, with the understanding of quantum computers and how they work, is really going to be where there's going to be this huge break where there's going to be actually a guy in that machine that's going to talk to you.
 
 [01:43:32] Art Bell:  
-How close do you think we are to what we classically understand? Is in fact, what's the definition of artificial intelligence?
+How close do you think we are to what we classically understand? Is in fact, what's the definition of artificial intelligence? Let's begin there.
 
 [01:43:42] Fred Alan Wolf:  
 Well, it- I would use what has been popularly called the test that was designed by a guy that first came up with artificial intelligence definitions. I can't think of his name right now.

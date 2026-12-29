@@ -908,10 +908,10 @@ Yet there's not one datum of physical evidence currently existing, and we now kn
 I totally agree. What's your point, though? I don't see the connection here between.
 
 [01:19:22] Richard C. Hoagland:  
-My point
+My point is this.
 
 [01:19:23] Edgar Mitchell:  
-Is this: you're making.
+That you're making.
 
 [01:19:24] Richard C. Hoagland:  
 My point is this: you have come out championing. I mean, you just said it a moment ago that we're pushing close to the smoking gun on Roswell, where there isn't one scintilla of physical evidence that has survived, and yet on the lunar data where there's all kinds of physical evidence and we can really solve this with a relatively short fuse, you're telling me that we don't have enough to even make a plausible case for artificial structures.

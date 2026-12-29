@@ -1811,19 +1811,22 @@ And was moving roughly south. Is it closer to the North North America? Is it clo
 No, it's really just kind of off. Let's just say it's east of Cuba, and it goes out into the ocean about a third of the way toward the far side.
 
 [02:23:31] Caller 14:  
-Well, given that and the size of the incoming object, you would think a good thump on the Mid-Atlantic floor, and that would account for Cuba sinking, as well as many other islands.
+Well, given that and the size of the incoming object, you would think a good thump on the Mid-Atlantic floor, and that would account for Cuba sinking, as well as many other islands subsiding.
 
 [02:23:43] Art Bell:  
-That's why I asked about sinking, and possibly even what was called Atlantis.
+That's why I asked about Cuba. Yeah, and, and possibly even what was called Atlantis.
 
-[02:23:48] Caller 14:  
+[02:23:48] John Cogan:  
 That's right.
 
-[02:23:49] Art Bell:  
-Sure.
+[02:23:48] Caller 14:  
+Yeah. Sure, sure, sure.
 
-[02:23:50] Caller 14:  
-Absolutely. Well, is there any deflection downward in the Mid-Atlantic Ridge as you follow it north to south? Does that subside In relation to it, that would be something I'm very curious about. Mid-Atlantic Ridge is kind of like a spine of the Earth, much like the Rockies down through the Andes.
+[02:23:49] John Cogan:  
+Absolutely.
+
+[02:23:51] Caller 14:  
+Well, is there any deflection downward in the Mid-Atlantic Ridge as you follow it north to south? Does that subside In relation to it, that would be something I'm very curious about. Mid-Atlantic Ridge is kind of like a spine of the Earth, much like the Rockies down through the Andes.
 
 [02:24:14] Art Bell:  
 It is kind of like that.

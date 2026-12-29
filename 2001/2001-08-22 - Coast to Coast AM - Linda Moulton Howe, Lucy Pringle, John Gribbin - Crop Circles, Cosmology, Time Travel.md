@@ -1998,16 +1998,16 @@ and circle around. There's six inside of there on the show. There's seven.
 Okay,
 
 [02:45:22] Caller 18 (Jerry):  
-That's really about the only difference. And
+That's really about the only difference.
 
 [02:45:26] Art Bell:  
-on the face,
+And on the face?
 
 [02:45:27] Caller 18 (Jerry):  
-on the face is a face. I mean, you can just by. I mean,
+On the face is a face. I mean, you can just by. I mean, you can-
 
-[02:45:33] Art Bell:  
-you yeah, it hits you right in the face, doesn't it? There's no question about it.
+[02:45:34] Art Bell:  
+Yeah, it hits you right in the face, doesn't it? There's no question about it.
 
 [02:45:37] Caller 18 (Jerry):  
 That's for sure. That thing just, I mean, you you. I zoomed back on my monitor. I have a 19-inch monitor, and I zoomed back on it, and I was just like, "Whoa!"
@@ -2943,12 +2943,12 @@ And I heard Elvis sing it live at the International back in 1971.
 It's unlike any other song he did.
 
 [03:24:30] Caller 30 (Stan):  
-Great. Yeah. It's great. Great show. Really like to listen to you very much. About the crop circles. I was at the Venice Boardwalk a couple weeks ago, and this girl had this T-shirt on, and it had these five aliens. And she
+Great. Yeah. It's great. Great show. Really like to listen to you very much. About the crop circles. I was at the Venice Boardwalk a couple weeks ago, and this girl had this T-shirt on, and it had these five aliens.
 
-[03:24:46] Art Bell:  
-Actually she was actually wearing it.
+[03:24:47] Art Bell:  
+And she actually, she was actually wearing it?
 
-[03:24:48] Caller 30 (Stan):  
+[03:24:49] Caller 30 (Stan):  
 Yes, and this was a cartoon like these aliens, and they all had lawnmowers, and they were cutting in a crop circle. I thought it was so funny. If I could get a copy of that, I'll send it out to you.
 
 [03:25:01] Art Bell:  

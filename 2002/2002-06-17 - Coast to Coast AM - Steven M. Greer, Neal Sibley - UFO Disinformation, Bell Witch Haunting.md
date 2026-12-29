@@ -373,7 +373,7 @@ This goes on. This is just getting started. This this goes on for four years.
 Four years.
 
 [00:53:15] Neal Sibley:  
-Yes, four years, and very shortly after the first year, it began. Well, at that point, John Bell began to come down with some type of physical disorder. He had difficulty swallowing, and he had difficulty chewing. It was a nervous disorder. Of course, you can imagine one's nerves would start to.
+Yes, four years, and very shortly after the first year, it began. Well, at that point, John Bell began to come down with some type of physical disorder. He had difficulty swallowing, and he had difficulty chewing. It was a nervous disorder. Of course, you can imagine one's nerves would start to wear thin.
 
 [00:53:35] Art Bell:  
 Yeah, you'd be an absolute wreck if this was escalating, and and when it began to attack your children.
@@ -385,7 +385,13 @@ Yeah, that that would certainly make things intimidating. Of course, they could 
 Well, that's exactly where I was going.
 
 [00:53:56] Neal Sibley:  
-Well, what I was going to say, I'm getting ahead of myself here, but when when this entity, what they did was they asked a preacher to finally to visit the home and to pray for him because they knew that after the first year they were this thing wasn't going away on its own.
+Well, what I was going to say, I'm getting ahead of myself here, but when when this entity, what they did was they asked a preacher-
+
+[00:54:03] Art Bell:  
+To exorcise?
+
+[00:54:03] Neal Sibley:  
+Finally to visit the home and to pray for him because they knew that after the first year they were this thing wasn't going away on its own.
 
 [00:54:10] Art Bell:  
 So what happened?
@@ -1682,7 +1688,7 @@ Yeah, I know. So am I. And then...
 So as I progress writing the script, I begin to things start getting stranger and stranger. Shall we say?
 
 [02:01:50] Art Bell:  
-No, specifically say. Since we're now getting to the first person stuff, in other words, stuff you experienced yourself.
+No, specifically say. Since we're now getting to the first person stuff, in other words, stuff you experienced yourself, right?
 
 [02:01:56] Neal Sibley:  
 Yeah, this is really what this show is all about.

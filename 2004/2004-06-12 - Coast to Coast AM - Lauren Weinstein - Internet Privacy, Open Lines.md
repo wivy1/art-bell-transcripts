@@ -1772,7 +1772,13 @@ All right, no good question, spyware, Lauren. Let's cover it.
 Yeah, spy spyware broadly defined is any software that's in your computer that is sending information out to someone else somewhere, without your knowledge and/or permission.
 
 [02:26:18] Art Bell:  
-Right. What's common?
+Right.
+
+[02:26:19] Lauren Weinstein:  
+Um, and-
+
+[02:26:20] Art Bell:  
+What's common?
 
 [02:26:21] Lauren Weinstein:  
 And what's common is especially the most common, perhaps you could say, the most benign version of these is systems where you get some software that says it's free, but it gives you ads that are relevant to you, perhaps. But the way it determines that is by tracking what websites you visit, sending that information off over the internet to some server somewhere, where decisions are made about what ads to send back to you. That's perhaps the most benign, though a lot of people find that very objectionable. Anyway,

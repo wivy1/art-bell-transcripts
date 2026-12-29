@@ -1340,7 +1340,13 @@ If you were president,
 Our president.
 
 [01:43:11] Tricia McGill:  
-Oh, you mean Clinton? Yes, I think Clinton would prefer to fast forward, dear.
+Our- oh, you mean Clinton?
+
+[01:43:15] Art Bell:  
+Yes, I mean Clinton.
+
+[01:43:15] Tricia McGill:  
+I think Clinton would prefer to fast forward, dear.
 
 [01:43:17] Art Bell:  
 All right, all right. Now look, we're going to start stepping into. I want to tell my audience, and I want to tell you all. I began to hear a couple of weeks ago, and I mentioned it on the air. I began to hear rumors of a drug that can produce- Did you two see Flatliners?
@@ -1688,7 +1694,13 @@ I did. I did.
 Did you whisper?
 
 [02:02:54] Tricia McGill:  
-But you know what? I don't care. It's out. Yeah. You know, let me ask Jeff to take over from here because he's got some information on that.
+But you know what? I don't care. It's out.
+
+[02:02:57] Art Bell:  
+Yeah.
+
+[02:02:57] Tricia McGill:  
+You know, let me ask Jeff to take over from here because he's got some information on that.
 
 [02:03:03] Art Bell:  
 You may have whispered that in my ear.
@@ -1925,10 +1937,22 @@ He said, "Why don't you try it?"
 Yes, exactly.
 
 [02:16:07] Tricia McGill:  
-Uh-uh, not me. That's right.
+You said, "Uh-uh, not me.
 
 [02:16:08] Art Bell:  
-I'm not going to do it. That's right. That's right. That's right. And I've come to the stage before where I've felt the buzzing and felt paralyzed, and it actually nauseates me. I'm maybe such a control freak. I'm not sure, but I almost feel nauseated, and I snap myself back right away. I hated it.
+That's right.
+
+[02:16:09] Tricia McGill:  
+I'm not going to do it.
+
+[02:16:09] Art Bell:  
+That's right.
+
+[02:16:09] Tricia McGill:  
+No way."
+
+[02:16:10] Art Bell:  
+That's right. That's right. And I've come to the stage before where I've felt the buzzing and felt paralyzed, and it actually nauseates me. I'm maybe such a control freak. I'm not sure, but I almost feel nauseated, and I snap myself back right away. I hated it.
 
 [02:16:27] Tricia McGill:  
 Oh, that's too bad.
@@ -2966,10 +2990,10 @@ But you know what? I'm thinking of that, and honestly, who's using the fear of d
 Oh please, no.
 
 [03:03:23] Tricia McGill:  
-Is it the hospitals, the doctors? No.
+Is it the hospitals, the doctors?
 
 [03:03:25] Art Bell:  
-Half the time, when you consider the Clinton thing, you want to die. No, it's no, it's religion. And that's, in other words, the fear of the wrath of God, the fear of hell and brimstone, the fear of, let's face it, the fear of hell.
+No. Half the time, when you consider the whole Clinton thing, you want to die. No, it's no, it's religion. And that's, in other words, the fear of the wrath of God, the fear of hell and brimstone, the fear of, let's face it, the fear of hell.
 
 [03:03:43] Tricia McGill:  
 Well, now some I have to admit, some religions do still go back on that old what I call fire and brimstone stuff.

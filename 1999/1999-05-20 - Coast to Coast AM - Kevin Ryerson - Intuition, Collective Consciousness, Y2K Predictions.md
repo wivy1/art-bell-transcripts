@@ -62,7 +62,13 @@ That's what we have to hope for, right?
 I think so, and it could be that the only way out is in here in this particular case to actually embrace these whole series of crises. And I think the thing that's the most disturbing of all is, as you say, if Y2K has suddenly disappeared.
 
 [00:08:43] Art Bell:  
-You know, isn't that odd? I mean, January 1st of '99, it began on CNN at the stroke of midnight. Boy, there were more Y2K stories than Carter had little liver pills, and then it just went on and on and on, and then boom, like an axe, somebody cut it all off. Now, does that mean that all the worries are now not worries? Everything has been solved and everything is just spiffy, or does it mean they have concluded that to not exacerbate the problem, it is now time to stop talking about it because those who are going to prepare have already done so, and those who haven't, it's too late?
+You know, isn't that odd? I mean, January 1st of '99,
+
+[00:08:47] Kevin Ryerson:  
+Mm-hmm.
+
+[00:08:47] Art Bell:  
+it began on CNN at the stroke of midnight. Boy, there were more Y2K stories than Carter had little liver pills, and then it just went on and on and on, and then boom, like an axe, somebody cut it all off. Now, does that mean that all the worries are now not worries? Everything has been solved and everything is just spiffy, or does it mean they have concluded that to not exacerbate the problem, it is now time to stop talking about it because those who are going to prepare have already done so, and those who haven't, it's too late?
 
 [00:09:18] Kevin Ryerson:  
 I think it borders on the second perspective. It's very typical of the government that once an issue has defined itself per se, once they begin to realize perhaps the extent of it, they have a tendency to clamp down on the information or try to control the information, and so therefore it's a little bit the classic ostrich effect. If you don't talk about it, maybe it won't be as bad, or it's not really trusting the citizenry's full capacity to simulate the impact of what Y2K and these phenomena may be, and then, quite frankly, be able to do something about it-not within a governmental context, but within an individual context.
@@ -407,7 +413,13 @@ But again, are we not being led by our engorged noses by our very own government
 I would agree with that. In particular, I go back to my original thesis as to the issue of emotional intelligence. That if our entire model is "I think, therefore I am," in other words, our entire existence is based on that model of logic, which completely discounts the value of the ability to feel and to know that the emotions of other people are equally valid. The higher you get into what you might consider to be the elite, the educational, academic elite of our culture, the more you have to adapt to that model of thinking. And then, in turn, if we abandon our ability to acknowledge our own ability to think and come up with our own solutions, and we turn towards those elite institutions for problem-solving models that are devoid of the very essence to develop a value system that works, you know, on a fully intricate and human scale, we are only further intensifying this addiction to looking towards solutions that are guaranteed to be dysfunctional.
 
 [00:56:42] Art Bell:  
-You remember "Where have you gone, Joe DiMaggio?" Well, that's what we have today. I mean, everything's gone. Every institution, everything we once believed in, has turned out to have an Achilles' heel. All our heroes seem to be gone. All our examples seem to be gone, and we seem to be wandering aimlessly.
+You remember "Where have you gone, Joe DiMaggio?"
+
+[00:56:45] Kevin Ryerson:  
+Mm-hmm.
+
+[00:56:45] Art Bell:  
+Well, that's what we have today. I mean, everything's gone. Every institution, everything we once believed in, has turned out to have an Achilles' heel. All our heroes seem to be gone. All our examples seem to be gone, and we seem to be wandering aimlessly.
 
 [00:57:04] Kevin Ryerson:  
 Well, I think that that's one of the things that Joseph Campbell talked about: is the idea that we need to build a new inner mythic archetype. That this is an opportunity to discover new archetypal energies for ourselves. That our emotions are energies, and the word dharma means the energy that does the work, and that we need to rediscover that core energy that does the work. And then these extraordinary changes occurring in climates, government, you know, every planetary institution will be able to, if you will, self-correct. Maybe come online, and then a new potential can open up for humanity.
@@ -704,7 +716,37 @@ Basically, my belief is that we are spiritual beings who are here to experience 
 I agree.
 
 [01:10:24] Kevin Ryerson:  
-Yeah, I subscribe to the idea that you know there was one collective consciousness we'd called the deity. There were creative acts on the part of that deity, but over a span, as the Hindus believe, over billions of years, it's called Brahma wakes and Brahma sleeps, and that is the expansion and contraction of the universe. But then I believe that as souls, we are co-creators with that original collective consciousness, and that we're here to diversify the creation, and that when we are working with light, we're cooperating with the ecology, and new life is emerging. When we are not practicing that, or we are fundamentally unconscious of our nature, then we end up with some of the results like we've been discussing on this show. You know the type of crisis that's occurring in the ecology, and the crisis that's occurring in our human community. They are not disconnected.
+Yeah, I subscribe to the idea that you know there was one collective consciousness we'd call the deity.
+
+[01:10:30] Caller 3 (Paul):  
+Mm-hmm.
+
+[01:10:30] Kevin Ryerson:  
+There were creative acts on the part of that deity,
+
+[01:10:33] Caller 3 (Paul):  
+Mm-hmm.
+
+[01:10:33] Kevin Ryerson:  
+but over a span, as the Hindus believe, over billions of years,
+
+[01:10:37] Caller 3 (Paul):  
+Mm-hmm.
+
+[01:10:37] Kevin Ryerson:  
+it's called Brahma wakes and Brahma sleeps,
+
+[01:10:40] Caller 3 (Paul):  
+Okay.
+
+[01:10:40] Kevin Ryerson:  
+and that is the expansion and contraction of the universe. But then I believe that as souls, we are co-creators with that original collective consciousness, and that we're here to diversify the creation, and that when we are working with light, we're cooperating with the ecology, and new life is emerging.
+
+[01:10:59] Caller 3 (Paul):  
+Mm-hmm.
+
+[01:10:59] Kevin Ryerson:  
+When we are not practicing that, or we are fundamentally unconscious of our nature, then we end up with some of the results like we've been discussing on this show. You know the type of crisis that's occurring in the ecology, and the crisis that's occurring in our human community. They are not disconnected.
 
 [01:11:15] Caller 3 (Paul):  
 Absolutely, I've always agreed. I mean, I agree with you 100%, Kevin. I believe that we are spiritual, and we came into the flesh either to learn or to experience this life or this life form.
@@ -1154,7 +1196,19 @@ I didn't run across Out on a Limb until just over a year ago.
 Mm-hmm.
 
 [01:44:06] Caller 8 (Marsha):  
-And for a year and a half prior to that time, I had been experiencing quite a bit of what Shirley went through without the travel and without the study, everything I've learned has hit me between the eyes like a two-by-four. And you were talking earlier about reincarnation.
+And for a year and a half prior to that time, I had been experiencing quite a bit of what Shirley went through
+
+[01:44:14] Kevin Ryerson:  
+Mm-hmm.
+
+[01:44:14] Caller 8 (Marsha):  
+without the travel and without the study, everything I've learned has hit me between the eyes like a two-by-four.
+
+[01:44:20] Kevin Ryerson:  
+Mm. Mm.
+
+[01:44:22] Caller 8 (Marsha):  
+And you were talking earlier about reincarnation.
 
 [01:44:26] Kevin Ryerson:  
 Yes.
@@ -1181,7 +1235,13 @@ Uh-huh.
 If we choose the life we are to live, did not each one of those people who died, then choose that end?
 
 [01:45:04] Kevin Ryerson:  
-Well, the theory of reincarnation in general says that people have a choice in their lives, which also meant the perpetrators of the incident, you know, had choices that they could have made. Also, in other words, they could have exercised free will and come into some type of consciousness. The classic thing is that illness happens in the world when good people take no action. Also, I'd like to point out there were a number of heroic individuals, the young woman who, when literally staring death in the face, you know, chose to express her belief in the deity, in God, so therefore heroic choices are available to us also, and I think that's one of the things we can focus on when we subscribe to these kinds of belief in reincarnation.
+Well, the theory of reincarnation in general says that people have a choice in their lives, which also meant the perpetrators of the incident, you know, had choices that they could have made. Also, in other words, they could have exercised free will and come into some type of consciousness. The classic thing is that illness happens in the world when good people take no action. Also, I'd like to point out there were a number of heroic individuals, the young woman who, when literally staring death in the face, you know, chose to express her belief in the deity, in God,
+
+[01:45:46] Caller 8 (Marsha):  
+Yes.
+
+[01:45:46] Kevin Ryerson:  
+so therefore heroic choices are available to us also, and I think that's one of the things we can focus on when we subscribe to these kinds of belief in reincarnation.
 
 [01:45:57] Caller 8 (Marsha):  
 Okay, well, I've been bothered by that one for the last month. Torn between, well, you know, this is what they chose. There is a reason for this, and then seeing the turmoil that has been kept going.
@@ -1847,7 +1907,13 @@ Okay. First of all, I want to ask you, Mr. Bell, what is the name of that Egypti
 Well, there are several pieces. They are by Loreena McKennitt, who is Canadian, and there is no music like it in the world. I'm in love with it.
 
 [02:22:03] Caller 15 (Lori):  
-Okay, okay, Mr. Ryerson. A couple of people have beat me to this, asking about life purpose. But now I've known for a very long time, I might say, over half my life, what my passion was and what I've always wanted to do, which is in entertainment. I haven't had any real success in doing that, but yet that feeling that this is what I'm supposed to be doing does not leave me for one moment.
+Okay, okay, Mr. Ryerson. A couple of people have beat me to this, asking about life purpose.
+
+[02:22:11] Kevin Ryerson:  
+Mm-hmm.
+
+[02:22:11] Caller 15 (Lori):  
+But now I've known for a very long time, I might say, over half my life, what my passion was and what I've always wanted to do, which is in entertainment. I haven't had any real success in doing that, but yet that feeling that this is what I'm supposed to be doing does not leave me for one moment.
 
 [02:22:32] Kevin Ryerson:  
 Mm-hmm.

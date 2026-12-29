@@ -629,7 +629,13 @@ You bet. The faster they go, the lighter they get. They reach a point of zero ma
 Doctor, I know you've been working on this for years and years, and you've been talking about it on this program and many other places for years. Why now? Why May 9th at the National Press Club in Washington? What's the timing?
 
 [01:45:02] Steven M. Greer:  
-Well, the timing is that we were finally able to find enough supporters and benefactors to go around and interview and process. You know, this has been a massive undertaking. I don't know if- I mean, I'm making light of the fact that I've had to almost single-handedly go all over the world and interview these witnesses. We've had to. It's a massive amount of just out-of-pocket expenses, and this, by the way, with no paid staff. So we've just- it's taken us this long to get all this done. And once we got it done, we said, you know, "You can't make the perfect the enemy of the good." And we're not perfect. This- we would like to have a lot of things that we don't have. We haven't had the level of funding we need. We're doing this on less than 10% of our original estimated budget. I'll tell you that. So it's been a strain. I mean, it's been a huge strain on me and my wife and family. I know. We're going to do it, and we feel that we simply can't wait any longer. That the world needs to have the truth.
+Well, the timing is that we were finally able to find enough supporters and benefactors to go around and interview and process. You know, this has been a massive undertaking. I don't know if- I mean, I'm making light of the fact that I've had to almost single-handedly go all over the world and interview these witnesses. We've had to. It's a massive amount of just out-of-pocket expenses, and this, by the way, with no paid staff. So we've just- it's taken us this long to get all this done. And once we got it done, we said, you know, "You can't make the perfect the enemy of the good." And we're not perfect. This- we would like to have a lot of things that we don't have. We haven't had the level of funding we need. We're doing this on less than 10% of our original estimated budget. I'll tell you that. So it's been a strain. I mean, it's been a huge strain on me and my wife and family.
+
+[01:45:52] Art Bell:  
+I know.
+
+[01:45:52] Steven M. Greer:  
+But we're going to do it, and we feel that we simply can't wait any longer. That the world needs to have the truth.
 
 [01:45:58] Art Bell:  
 Doctor, we're out of time, and you're just beginning. I wish you all the luck in the world. We'll have you back, of course, again, Dr. Greer. Thank you.

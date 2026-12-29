@@ -2064,13 +2064,19 @@ Oh, Art, this is Jake from Houston.
 Yes.
 
 [02:39:40] Caller 35 (Jake):  
-I was listening to your show on the way home, and all these people-you you know, sending condolences out. When I got home, I was walking into the house. I live about a half mile from downtown Houston, and three military jets flew over the city, and that was kind of eerie. Seeing the
+I was listening to your show on the way home, and all these people-you you know, sending condolences out. When I got home, I was walking into the house. I live about a half mile from downtown Houston, and three military jets flew over the city.
+
+[02:39:55] Art Bell:  
+Uh-huh.
+
+[02:39:55] Caller 35 (Jake):  
+And that was kind of eerie. Seeing the-
 
 [02:39:58] Art Bell:  
-That's about all that's flying right now, right?
+That's about all that's flying right now.
 
-[02:40:02] Caller 35 (Jake):  
-And I also want to say I have a nephew who is in the Marines. He is a Marine Security Services in Seattle, at a Navy base there, and we're behind our soldiers 110%. And another caller is saying the young people don't understand what's going on. Well, I'm 35, and I have a seven-year-old who today, when he came home, was crying because he didn't want his cousin going to war, which really, I hadn't had a chance to sit down and talk to him before then, but until after he got home. So I think our young people, even a seven-year-old, knows what's going on, and that a battle is a war. It may be imminent in a very near future, and so.
+[02:40:00] Caller 35 (Jake):  
+Right. And I also want to say I have a nephew who is in the Marines. He is a Marine Security Services in Seattle, at a Navy base there, and we're behind our soldiers 110%. And another caller is saying the young people don't understand what's going on. Well, I'm 35, and I have a seven-year-old who today, when he came home, was crying because he didn't want his cousin going to war, which really, I hadn't had a chance to sit down and talk to him before then, but until after he got home. So I think our young people, even a seven-year-old, knows what's going on, and that a battle is a war. It may be imminent in a very near future, and so.
 
 [02:40:49] Art Bell:  
 I've been trying in my mind to imagine how this might happen. We are not as the terrorists are. We don't kill innocent people. We don't bomb cities, right?

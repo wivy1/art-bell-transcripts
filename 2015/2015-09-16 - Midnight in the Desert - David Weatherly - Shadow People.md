@@ -1108,7 +1108,19 @@ Yeah, I'm calling all the way from Australia, actually in Melbourne.
 Melbourne, Australia. Okay.
 
 [02:04:35] Caller 11 (Mario):  
-Yeah, yeah. I thought I'd share with you guys my story. It occurred when I was a kid, and to give you a bit of pre-content, a bit of pre-story, before I went to sleep, I actually had some newspapers at the end of my bed on the floor, just looking through them, whatnot. And anyway, went to bed and woke up quite late in the night, and I heard some rustling, and I couldn't think of what it was, and then I sort of started thinking about it, and then it's like sounds like paper, and I look to where the sound was, which was just at the end of my bed, and I see this hooded figure, and it kind of looked like Darth Maul, you know that guy from Star Wars, just all black and clearly stood out from everything else in the room. And it, I just froze, like literally, like as if someone dumped you in a bath that's just full of ice, and you know you got like lemons in your mouth, just literally froze.
+Yeah, yeah. I thought I'd share with you guys my story. It occurred when I was a kid, and to give you a bit of pre-content, a bit of pre-story, before I went to sleep, I actually had some newspapers at the end of my bed on the floor, just looking through them, whatnot. And anyway, went to bed and woke up quite late in the night, and I heard some rustling, and I couldn't think of what it was, and then I sort of started thinking about it, and then it's like sounds like paper, and I look to where the sound was, which was just at the end of my bed, and I see this hooded figure, and it kind of looked like Darth Maul, you know that guy from Star Wars?
+
+[02:05:19] Art Bell:  
+Yes.
+
+[02:05:20] Caller 11 (Mario):  
+Just all black and clearly stood out from everything else in the room. And it,
+
+[02:05:25] Art Bell:  
+Yeah.
+
+[02:05:25] Caller 11 (Mario):  
+I just froze, like literally, like as if someone dumped you in a bath that's just full of ice, and you know you got like lemons in your mouth, just literally froze.
 
 [02:05:36] Art Bell:  
 Right.

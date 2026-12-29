@@ -831,10 +831,10 @@ You really only have 50 left.
 We really only have 50 left.
 
 [02:33:18] Art Bell:  
-Well, my advice to you is to, if you're talking about ordering manuscripts, there's no point in giving out an address. They're
+Well, my advice to you is to, if you're talking about ordering manuscripts, there's no point in giving out an address.
 
 [02:33:27] Robert Ghost Wolf:  
-Probably gone already.
+They're probably gone already.
 
 [02:33:29] Art Bell:  
 Yeah, that's my point. So we can certainly give out your address so they can contact you for any other reason. But I'm saying all the manuscripts are going to be gone before the show's over.
@@ -1974,10 +1974,10 @@ Hi, my name is Tom. I'm calling from Northwestern, or North, yeah, Northwestern 
 Hi, Tom.
 
 [04:39:33] Caller 17 (Tom):  
-Hi. I called you before, and I wanted to ask Mister Ghost Wolf if he's ever heard of Mary Summer Rain. Probably sure he has. Yes, sir. She works with the rights of the teachings that she received from a American Native American prophet named No Eyes. I'm
+Hi. I called you before, and I wanted to ask Mister Ghost Wolf if he's ever heard of Mary Summer Rain. Probably sure he has. Yes, sir. She works with the rights of the teachings that she received from a American Native American prophet named No Eyes.
 
 [04:39:54] Robert Ghost Wolf:  
-Very familiar with them.
+I'm very familiar with them.
 
 [04:39:55] Caller 17 (Tom):  
 Okay, and I wanted to know what he had thought of her and her well the writings.

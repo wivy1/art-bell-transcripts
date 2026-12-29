@@ -623,11 +623,23 @@ With her being in my proximity and me being in her presence.
 [00:57:36] Art Bell:  
 Okay. Again, a question: If there was going to be a manifestation in front of somebody like this, the beginning of an experience. Think, folks. What do you think would relax the person more-to see some gray thing with weird eyes pop suddenly in front of you, some little typical gray alien, or a beautiful woman? Answer's easy, right? Beautiful woman every time.
 
-[00:58:06] Robert D. Miles:  
-I agree. Yeah.
+[00:58:08] Robert D. Miles:  
+I agree.
 
-[00:58:07] Art Bell:  
-So that. Agree more with. What was your state of mind during this? I mean, were you frightened? Were you intrigued? Were you what?
+[00:58:09] Art Bell:  
+Yeah.
+
+[00:58:09] Robert D. Miles:  
+Yeah.
+
+[00:58:09] Art Bell:  
+So that-
+
+[00:58:10] Robert D. Miles:  
+I agree more with you.
+
+[00:58:10] Art Bell:  
+What was your state of mind during this? I mean, were you frightened? Were you intrigued? Were you what?
 
 [00:58:15] Robert D. Miles:  
 Well, first of all, I said, and I said it out loud, "I must be hallucinating or dreaming. This can't be real." And she said, "Yes, it is."

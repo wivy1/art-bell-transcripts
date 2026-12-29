@@ -1038,10 +1038,10 @@ Well, she said her answer surprised me because she's a scientist like myself, an
 Okay, that's you know that's an absolutely fair comment. But on the other hand, look at where they have gone and what we have thus far discovered. We have found rocks. Now, why is the area where they presently have gone, which by the way is 19.5 degrees, why is that more interesting than something that would potentially be shown to be from some previous civilization, which would change, of course, everything?
 
 [01:54:42] Michio Kaku:  
-Well, the Mars landers have landed in Utopia Plain, Planitia Plain, and Mars Valley, mainly because they're flat and there's no gigantic craters and valleys and stuff like that to interfere with. They're also in the middle of flood plains where you can actually pick up perhaps debris from water. So that's one reason why they focused on these rock formations. But let me say that if that face on Mars looked like a lobster or an octopus, I would really be quite startled. But it looks too much like a human. And like I said before, the human face is largely an accident because all you have to have is stereo eyes to create intelligence with an opposable thumb. Right.
+Well, the Mars landers have landed in Utopia Plain, Planitia Plain, and Mars Valley, mainly because they're flat and there's no gigantic craters and valleys and stuff like that to interfere with. They're also in the middle of flood plains where you can actually pick up perhaps debris from water. So that's one reason why they focused on these rock formations. But let me say that if that face on Mars looked like a lobster or an octopus, I would really be quite startled. But it looks too much like a human. And like I said before, the human face is largely an accident because all you have to have is stereo eyes to create intelligence with an opposable thumb, right?
 
 [01:55:26] Art Bell:  
-Yes.
+Mm-hmm. Yes.
 
 [01:55:27] Michio Kaku:  
 Those are the ingredients of intelligence: language and opposable thumb of some sort, and eyes of some sort, and the arrangement of our nose. You know, like for example, whales. Whales breathe at the top of their head, for God's sake, and they're mammals, just like us. They're very close to us. We split off from them maybe 100 million years ago. They breathe at the top of their head, for God's sake, right? So, if we were to see a face on Mars that didn't look like our face, but had obviously a regular feature to it, I would be stunned. But it's too much like a human face.
@@ -1341,10 +1341,10 @@ And there's something I've nicknamed soap suds.
 Right. That's correct.
 
 [02:24:27] Caller 4:  
-Yeah. I was wondering if there were, you know, oh, oh, and then Twistor. I don't know. I think that was in the 1960s. I don't know if it's still out. That died out.
+Yeah. I was wondering if there were, you know, oh, oh, and then Twistor. I don't know. I think that was in the 1960s. I don't know if it's still out.
 
 [02:24:34] Michio Kaku:  
-Right.
+That died out. Right.
 
 [02:24:35] Caller 4:  
 Yeah. I was wondering if there were any others or.

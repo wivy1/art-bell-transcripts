@@ -1094,7 +1094,19 @@ Yes, some of them, the island, the volcanoes on the island of Reunion.
 How do you account for that kind of difference, though, in the amount of iridium?
 
 [01:42:25] Robert Felix:  
-It apparently depends on how deep in the earth the lava came from, and so I would assume that the bigger the volcano, the deeper it comes from. Yeah. That is, it is still up in the air.
+It apparently depends on how deep in the earth the lava came from, and so I would assume that the bigger the volcano, the-
+
+[01:42:34] Art Bell:  
+The deeper.
+
+[01:42:35] Robert Felix:  
+Deeper it comes from, yeah.
+
+[01:42:38] Art Bell:  
+Huh.
+
+[01:42:38] Robert Felix:  
+That is, it is still up in the air.
 
 [01:42:41] Art Bell:  
 Do you at all speculate on the cause of volcanic activity of suddenly becoming, in other words, of the planet suddenly getting a lot of volcanic activity? Why?
@@ -1763,7 +1775,13 @@ Oh, thank you.
 It's kind of alarming, but I'm with you guys 100%. I'm a longtime listener, and I just wanted to know if the scenario you're talking about does that have to do solely with Yellowstone blowing up, or and if Yellowstone blows up, am I safe in Palm Springs, or should because the United States is
 
 [02:22:27] Art Bell:  
-All right? Well, hold it. Wait, wait for your answer. Let's see. Okay. Does well? No. The larger picture on the ice age. Well, does it have to do with it, Robert?
+All right? Well, hold it. Wait, wait for your answer. Let's see.
+
+[02:22:30] Caller 11 (Dennis):  
+Okay.
+
+[02:22:30] Art Bell:  
+Does- well, no, the larger picture on the ice age. Well, does it have to do with it, Robert?
 
 [02:22:39] Robert Felix:  
 No, Yellowstone doesn't. You know, Yellowstone has not had a major eruption in 640,000 years.
@@ -1796,7 +1814,13 @@ And I guess massive extinctions on Earth. Period.
 Yeah, it would be an extinction event, but I would still think that Palm Springs, any of those places. I'm thinking under for a normal ice age, going as far south only as Oregon would be.
 
 [02:24:24] Art Bell:  
-You know, I a big difference. It's the best time I've ever had, Robert. In the movie The Day After Tomorrow, this area would be oh I don't know, relatively okay, and I'm not giving away too much here. Yes. And usually, my city, you know, just over the hill here, Las Vegas, it's destroyed right off the bat. But lately, there's been better news for the American Southwest, and I'm grateful, great, very grateful for that fact.
+You know, I a big difference. It's the best time I've ever had, Robert. In the movie The Day After Tomorrow, this area would be oh I don't know, relatively okay, and I'm not giving away too much here.
+
+[02:24:38] Robert Felix:  
+Yes.
+
+[02:24:39] Art Bell:  
+And usually, my city, you know, just over the hill here, Las Vegas, it's destroyed right off the bat. But lately, there's been better news for the American Southwest, and I'm grateful, great, very grateful for that fact.
 
 [02:24:53] Robert Felix:  
 Yeah, I think the American Southwest will be fine. I think any place south of North Carolina should be fine. So, there's a lot of places. During the last ice ages, the tropics were only about four degrees colder than right now. So, there's a lot of hope. There's a lot of places.
