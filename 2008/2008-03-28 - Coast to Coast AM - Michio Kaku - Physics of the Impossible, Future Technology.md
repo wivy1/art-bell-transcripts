@@ -856,7 +856,13 @@ I'd seriously consider the option of living forever. If the other option was to 
 And by the way, Professor, there was a fascinating story. I actually touched on it in the first hour. A Dr. Taylor, a brain scientist, who actually had an extremely serious stroke, and she had the opportunity to study her own brain. I mean, being a brain scientist, study her own brain, watch as her own brain began to shut down until all she had left was right brain, and she actually described it as euphoric at one point. That she was relieved of all the brain clutter, all the oh, I don't know the emotional clutter of years and years and years. That all dropped away, and it was euphoric, she said.
 
 [01:11:11] Michio Kaku:  
-Oh, I see. But you know, the next step in brain science is going to be telepathy, as I mention in my book. Telepathy, not the telepathy that you get at a circus, but the telepathy that we can begin to duplicate with MRI scans. For example, this already exists. When you tell a lie, it takes more energy because you have to know the truth, you have to cover up the truth, and you have to know the consequences of covering up the truth and implications, so you don't contradict other facts.
+Oh, I see. But you know, the next step in brain science is going to be telepathy, as I mention in my book.
+
+[01:11:19] Art Bell:  
+Telepathy.
+
+[01:11:20] Michio Kaku:  
+Not the telepathy that you get at a circus, but the telepathy that we can begin to duplicate with MRI scans. For example, this already exists. When you tell a lie, it takes more energy because you have to know the truth, you have to cover up the truth, and you have to know the consequences of covering up the truth and implications, so you don't contradict other facts.
 
 [01:11:40] Art Bell:  
 Right.
@@ -964,7 +970,13 @@ Ah, yes.
 And many of the familiar landmarks, especially in Florida, are going to be underwater.
 
 [01:20:40] Art Bell:  
-Yes. So, again, the question is: with all these wonderful things on the horizon, they look awfully far out there when you look at the pace of deteriorating climate.
+Yes. So, again, the question is: with all these wonderful things on the horizon-
+
+[01:20:45] Michio Kaku:  
+Mm-hmm.
+
+[01:20:46] Art Bell:  
+They look awfully far out there when you look at the pace of deteriorating climate.
 
 [01:20:51] Michio Kaku:  
 Mm-hmm. That's right. I think every climatologist underestimated the rapidity with which the seasons are changing, rapidity with which the polar regions are changing, the recession of glaciers is changing, the migration of insects is changing, the certain areas becoming more desert and extreme swings of the weather. Who would have thought that 10 years ago? All the predictions 10 years ago were much, much too conservative as we now know.
@@ -1708,7 +1720,13 @@ Hi, Art. It's great to hear you again.
 Thank you,
 
 [02:31:19] Caller 16 (Scott):  
-Professor Kaku. I know. I think I have a theory about why your book is doing so well. As your appearances on television, you explain the universe in a way that we can understand it.
+Professor Kaku. I know. I think I have a theory about why your book is doing so well.
+
+[02:31:25] Michio Kaku:  
+Mm-hmm.
+
+[02:31:25] Caller 16 (Scott):  
+It's as your appearances on television, you explain the universe in a way that we can understand it.
 
 [02:31:33] Michio Kaku:  
 Oh, well, thank you.

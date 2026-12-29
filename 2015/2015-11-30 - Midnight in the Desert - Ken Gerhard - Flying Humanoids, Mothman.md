@@ -355,13 +355,19 @@ Well, that's one of the questions I get asked the most because there seem to be 
 Right.
 
 [00:57:28] Ken Gerhard:  
-So it's a vampire-like creature, and of course, the initial descriptions that came out of Puerto Rico and other Latin American countries describe this kind of a gargoyle-type creature, bipedal with a reptilian quality and giant eyes. Right.
+So it's a vampire-like creature, and of course, the initial descriptions that came out of Puerto Rico and other Latin American countries describe this kind of a gargoyle-type creature, bipedal with a reptilian
+
+[00:57:40] Art Bell:  
+That's right.
+
+[00:57:40] Ken Gerhard:  
+quality and giant eyes, right?
 
 [00:57:43] Art Bell:  
 Right.
 
 [00:57:45] Ken Gerhard:  
-Here in Texas, over the past oh decade or so, there have been other animals that have been turning up that have been referred to as chupacabras. They always make it into the newspaper onto the local news channel. Now, I've examined about a half dozen of these animals myself, the remains of these animals, and they are essentially they are grotesque looking canids or dog-like animals. They are completely hairless. They have kind of a rough hide type covering, almost like an elephant. In many cases, they have abnormally large teeth, canine teeth or fangs, long claws,
+But here in Texas, over the past oh decade or so, there have been other animals that have been turning up that have been referred to as chupacabras. They always make it into the newspaper onto the local news channel. Now, I've examined about a half dozen of these animals myself, the remains of these animals, and they are essentially they are grotesque looking canids or dog-like animals. They are completely hairless. They have kind of a rough hide type covering, almost like an elephant. In many cases, they have abnormally large teeth, canine teeth or fangs, long claws,
 
 [00:58:22] Art Bell:  
 Right.
@@ -921,7 +927,13 @@ Which I believe is the false vampire bat, is only you know less than a foot acro
 Okay.
 
 [01:51:11] Ken Gerhard:  
-The suggestion that Mothman might be a giant bat doesn't really
+The suggestion
+
+[01:51:12] Art Bell:  
+All right, I think we-
+
+[01:51:12] Ken Gerhard:  
+that Mothman might be a giant bat doesn't really
 
 [01:51:15] Art Bell:  
 No.

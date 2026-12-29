@@ -1493,7 +1493,7 @@ Uh-huh. Figures. So theirs work and ours won't, and our submarines won't be able
 Precisely
 
 [01:48:44] Caller 9 (Kyle):  
-Our missiles won't be 100% compliance.
+Our missiles won't be Y2K compliant.
 
 [01:48:46] Joel Skousen:  
 Precisely.
@@ -2000,7 +2000,13 @@ First, I'll assume his religious philosophy because it dovetails with Bible prop
 Bye bye. Well, I'm going to forget about the Antichrist thing. I stop denying all that kind of stuff. It doesn't work. But with respect to her first two questions, she assumed your religious conviction. I assume you're a Mormon.
 
 [02:23:45] Joel Skousen:  
-I am. Yes. I do believe in you know Bible prophecy and consider myself somewhat of a post-millennialist, meaning that, or post-tribulation, meaning that I don't think the Second Coming is coming until after you know the world goes through a great deal of tribulation, which I think this nuclear problem is one of those.
+I am. Yes.
+
+[02:23:46] Art Bell:  
+Okay.
+
+[02:23:46] Joel Skousen:  
+I do believe in you know Bible prophecy and consider myself somewhat of a post-millennialist, meaning that, or post-tribulation, meaning that I don't think the Second Coming is coming until after you know the world goes through a great deal of tribulation, which I think this nuclear problem is one of those.
 
 [02:24:05] Art Bell:  
 With regard to the attacks on our embassies in Africa, any comments?

@@ -1279,10 +1279,10 @@ Okay, caller, a lot to tackle there. Psychedelics. I don't know, doctor, whether
 Yes, I have several comments actually. One, I think there could be a very rational argument that some drugs do indeed help reduce the veil that separates us, perhaps, from our creator, and that's why we're seeing the light. So, so I could see that as one valid argument. Whether that's the actual answer, I don't know. And the second comment is that obviously that's one reason why people who do not believe that the NDE is a part of the future afterlife is, you know, their conviction that drugs are causing the experience, and that is where I would refute that argument because so many people have the same experience who have received no drugs, and similarly have had also no anoxia or.
 
 [02:10:43] Art Bell:  
-I actually, though, Doctor, people who have taken some of these psychedelics report remarkably similar experiences. Yes,
+I actually, though, Doctor, people who have taken some of these psychedelics report remarkably similar experiences.
 
-[02:10:54] T. Lee Baumann:  
-Exactly.
+[02:10:53] T. Lee Baumann:  
+Yes, exactly.
 
 [02:10:54] Art Bell:  
 Remarkably similar. And his other comment was about the darkness. If light, in a sense, represents God, then what does darkness represent?

@@ -835,7 +835,13 @@ Well, the Taoist and the you know in the Far East, you know everyone's heard of 
 Yes.
 
 [00:53:30] Neil Slade:  
-About and what that has to do with is channeling the sexual cosmic Kundalini energy that resides, they say, in the base of the spine. Okay. And by certain meditative exercises.
+About and what that has to do with is channeling the sexual cosmic Kundalini energy
+
+[00:53:38] Art Bell:  
+Mm-hmm.
+
+[00:53:38] Neil Slade:  
+That resides, they say, in the base of the spine. Okay. And by certain meditative exercises.
 
 [00:53:46] Art Bell:  
 Yes.
@@ -1216,7 +1222,13 @@ Okay. The mammals added on another layer called the mammal brain.
 Right. I understand that.
 
 [01:08:47] Neil Slade:  
-Now, as we get to more intelligent mammals, this mammal portion of the brain expands into a cortex, cerebrum type of, we call it the cortex or cerebrum.
+Okay. Now, as we get to more intelligent mammals, this mammal portion of the brain expands
+
+[01:08:54] Art Bell:  
+Mm.
+
+[01:08:55] Neil Slade:  
+Into a cortex, cerebrum type of, we call it the cortex or cerebrum.
 
 [01:09:01] Art Bell:  
 No, I've got all that.

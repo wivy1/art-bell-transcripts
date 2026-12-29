@@ -427,8 +427,11 @@ But do you say you've never had an OBE, but that's what-that's basically what yo
 [00:28:30] Art Bell:  
 Well, you're telling me that flying dreams are OBEs.
 
-[00:28:35] Rob MacGregor:  
-Quite often. They can be, and not necessarily. But when you have these flying dreams, is there a sense that you've done this before and that it's easy, and how come you can't remember this? Has that ever occurred to you?
+[00:28:35] Trish MacGregor:  
+Quite often.
+
+[00:28:36] Rob MacGregor:  
+They can be, and not necessarily. But when you have these flying dreams, is there a sense that you've done this before and that it's easy, and how come you can't remember this? Has that ever occurred to you?
 
 [00:28:55] Art Bell:  
 I don't think so. Generally, I don't reference, for example, in one dream other dreams or the sense that I've done this before.

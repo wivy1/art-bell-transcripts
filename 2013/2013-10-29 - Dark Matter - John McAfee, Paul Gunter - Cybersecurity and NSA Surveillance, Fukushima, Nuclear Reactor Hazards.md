@@ -448,7 +448,13 @@ Well, I guess I can read pretty carefully between those lines. Do you think that
 Yeah, absolutely. That's one of the things that we do less of than almost any other developed country is travel. You know, we with of course America is a large, beautiful place, and there's a lot to see here: Grand Canyon, Rocky Mountains, two oceans. But really, until we see how other people live in their daily lives, the way their governments are structured, their transportation system, their food, we can't really appreciate or disappreciate our own country. And also, when Americans travel, unlike other countries, we expect everybody to be American and to speak English, and to accommodate to our needs. But the world doesn't work that way. The Japanese don't come over here and expect us to speak Japanese. Neither do the Russians or anyone else. They take the good graces to learn the language and try to speak it, no matter how poorly. We don't do that. We have an arrogance which is not deserved.
 
 [00:46:08] Art Bell:  
-Do you think we become soft, John? Well, you're the same age I am, so you can kind of look at it and judge for yourself. I again, I go back to Philippines. That's where I was. Those people can be completely flooded. Their families are waist deep or neck deep in water. And John, when the cameras come around, you know, to show the terrible tragedy, they smile and wave at the camera. They're happy people, no matter what.
+Do you think we become soft, John?
+
+[00:46:14] John McAfee:  
+Well-
+
+[00:46:14] Art Bell:  
+You're the same age I am, so you can kind of look at it and judge for yourself. I again, I go back to Philippines. That's where I was. Those people can be completely flooded. Their families are waist deep or neck deep in water. And John, when the cameras come around, you know, to show the terrible tragedy, they smile and wave at the camera. They're happy people, no matter what.
 
 [00:46:34] John McAfee:  
 Because they're still alive, they're still breathing. They understand the value of that. Well, here, you know, in America, if you're online in a chat room and someone types something unpleasant to you might complain about it for hours. I mean, that's the difference here. We have had life too good, too plentiful, too cushy for too long, and it can't last forever. And so, I think we are unprepared as a society for the real world as it is experienced by other people, like the Philippines, any third world country. The poverty. I've never been to the Philippines, but in Belize and Central America, poverty is endemic. There's not a child below the middle class that has not suffered hunger at some point in their life, even to the point of losing their hair. Very common. That doesn't happen in America. Nobody goes hungry here, really. Even the street people. We throw away food from restaurants that would feed an army. So we've had it too good, and I think a healthy dose of reality is in store for us.
@@ -656,10 +662,16 @@ Please do.
 These are again, we're talking about not just a single unit. We're talking about six units. We're talking about a common pool there on the site for all six units. So there's a tremendous. This is a very old nuclear power plant. There's lots of nuclear waste in the that you know we've got three reactors. The cores have left the vessel. They burned through the bottom of the vessel. We don't really know where they are because it's the radioactive environment even fries robots that TEPCO has been trying to send in there.
 
 [01:23:46] Art Bell:  
-Really? I had not heard that.
+Really?
 
-[01:23:48] Paul Gunter:  
-Yep, they have been sending very innovative robotic machinery sensors in there to get a picture, to get a reading, and these things don't return. I mean, we have opened a door to hell that cannot be easily closed, if ever. And this is, you know, so we've got those three cores that are melting. They could be somewhere in the concrete basement, burning their way through. They could have already burned through and entered into the ground. They, you know, they hopefully have formed a huge solid elephant foot of highly radioactive material that's cooled down in there. But we don't know.
+[01:23:46] Paul Gunter:  
+So-
+
+[01:23:46] Art Bell:  
+I had not heard that.
+
+[01:23:47] Paul Gunter:  
+They- yep, they have been sending very innovative robotic machinery sensors in there to get a picture, to get a reading, and these things don't return. I mean, we have opened a door to hell that cannot be easily closed, if ever. And this is, you know, so we've got those three cores that are melting. They could be somewhere in the concrete basement, burning their way through. They could have already burned through and entered into the ground. They, you know, they hopefully have formed a huge solid elephant foot of highly radioactive material that's cooled down in there. But we don't know.
 
 [01:24:39] Art Bell:  
 So you mean, Paul? I'm sorry to interrupt. You mean that even with robotic help, they don't know where the cores are?
@@ -1033,10 +1045,10 @@ Hello.
 I have a- Hello, I have a question regarding Japanese culture. I mean, everyone's told not to stir up any problems or say anything wrong about what's going on with Fukushima. But when will the Japanese government really realize that this could be worse? I mean, it probably is worse than Chernobyl.
 
 [02:18:41] Paul Gunter:  
-You know, we've. I was just in Japan in December of 2012, and I understand your question on the culture of authority, of recognizing and obeying authority. I mean, we have it to a degree here in the United States, and it's instilled, and you know, in society to obey. But the Japanese have a high regard for authority and discipline. But you know, we're seeing demonstrations now, forty, fifty thousand people, sixty thousand people out in the streets. Even-
+You know, we've. I was just in Japan in December of 2012, and I understand your question on the culture of authority, of recognizing and obeying authority. I mean, we have it to a degree here in the United States, and it's instilled, and you know, in society to obey. But the Japanese have a high regard for authority and discipline. But you know, we're seeing demonstrations now, forty, fifty thousand people, sixty thousand people out in the streets, defying authority.
 
 [02:19:29] Art Bell:  
-Even the Japanese have their limits.
+Even- even the Japanese have their limits.
 
 [02:19:31] Paul Gunter:  
 Absolutely, and they're recognizing now that the spread of this nuclear threat, and you know, as well as the fact that there is no real cleaning up of Fukushima because they're going to bring it to somebody else's place. So, what the Japanese have recognized is that cleanup is really a misnomer for trans contamination of Fukushima. You know, they've got tens of thousands of blue tarped piles of dirt that have been bulldozed to concentrate, you know, to pull the cesium-137, scrape it off the ground, and you know, somebody's plan is to take that somewhere else, but nobody wants it.

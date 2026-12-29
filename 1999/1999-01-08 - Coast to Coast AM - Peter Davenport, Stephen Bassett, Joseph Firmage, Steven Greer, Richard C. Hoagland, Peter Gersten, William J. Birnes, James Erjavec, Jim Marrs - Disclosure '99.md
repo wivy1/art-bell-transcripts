@@ -80,7 +80,13 @@ Yeah.
 A lot of listeners there, so you will get response.
 
 [00:10:00] Peter Davenport:  
-We have taken, we've had a lot of reports from Northern California in past years. I don't know why that's the case, but at one time we probably got more calls from California than we got from Washington, and I suspect we're more well known in Washington than we are down even in Northern California. But let me play about a two-minute audio cut, if I may, and it'll give our listeners some idea of what was seen tonight, reportedly over Chico or close to Chico, California, and after the cut, we'll then discuss it. There we go. It's about two minutes. Cut.
+We have taken, we've had a lot of reports from Northern California in past years. I don't know why that's the case, but at one time we probably got more calls from California than we got from Washington, and I suspect we're more well known in Washington than we are down even in Northern California. But let me play about a two-minute audio cut, if I may, and it'll give our listeners some idea of what was seen tonight, reportedly over Chico or close to Chico, California, and after the cut, we'll then discuss it.
+
+[00:10:32] Art Bell:  
+All right.
+
+[00:10:32] Peter Davenport:  
+Here we go. It's about two minutes. Cut.
 
 [00:10:34] Art Bell:  
 Go.
@@ -1477,7 +1483,13 @@ If you pay it back, it.
 But you were because you begin paying on it right away, and you're paying on it as you go. Of course, if you go broke and you default, but let's say that you're an honorable person, you continue to pay your debts, and even though, and my point then is that the people we have to look beyond the scientists and beyond the administrators. We have to look to the people who really are controlling and running this country. And I think there's a very good reason that this country is now in what $8 trillion in debt, you know, because there are people who make money off of debt.
 
 [02:55:57] Art Bell:  
-Well, that's how the whole nation runs. That's right, Jim. No question about that. James Erjavec, it has been certainly a pleasure having you on. And would you like to plug The Case for the Face or anything else as we leave this segment?
+Well, that's how the whole nation runs.
+
+[02:55:59] Jim Marrs:  
+That's right.
+
+[02:56:00] Art Bell:  
+Jim, no question about that. James Erjavec, it has been certainly a pleasure having you on. And would you like to plug The Case for the Face or anything else as we leave this segment?
 
 [02:56:12] James Erjavec:  
 Okay, yeah, Case for the Face one more time. Available at Amazon.com. It's worth the read. I mean, and there are other papers on various other websites that you know have papers that can add to what we've already got in The Case for the Face. I mean, the research continues.

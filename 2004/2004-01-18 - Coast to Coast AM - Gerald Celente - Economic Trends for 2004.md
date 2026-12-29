@@ -704,7 +704,7 @@ What potential wild cards?
 Well, the potential wild card is that there could be, and there probably will be, another terrorist attack, as we were warned by the by Tom Ridge, the head of Homeland Security, in the Orange Alert, an attack at equal to or greater than 9/11. When something like that happens, the nation will again rally behind the president, and something could happen so heinous that all of a sudden, the people are gung ho again for another round of a military might.
 
 [00:55:36] Art Bell:  
-How much of a chance do you attach to that heinous act you just mentioned?
+How much of a chance do you attach to that heinous act you just mentioned? I mean, how-
 
 [00:55:43] Gerald Celente:  
 I think there's a better than 90% chance of-
@@ -713,7 +713,13 @@ I think there's a better than 90% chance of-
 Really.
 
 [00:55:48] Gerald Celente:  
-Oh yeah, really. You're waging a war.
+Oh yeah.
+
+[00:55:49] Art Bell:  
+Really. I mean-
+
+[00:55:50] Gerald Celente:  
+You're waging a war.
 
 [00:55:51] Art Bell:  
 You're talking about maybe a dirty bomb or a biological attack, a significant biological attack, something really horrible,
@@ -2615,7 +2621,13 @@ Yeah, I seal them tight.
 Do you think that our political structure has the cojones to do something of that order?
 
 [02:48:57] Gerald Celente:  
-Well, it's not. It's not that. That's not the issue. The issue is it's the same reason why we do manufacturing cheaply overseas. So rather than doing manufacturing cheaply overseas, we bring in overseas here and get work done cheaply.
+Well, it's not. It's not that. That's not the issue. The issue is-
+
+[02:49:01] Art Bell:  
+Well.
+
+[02:49:01] Gerald Celente:  
+It's the same reason why we do manufacturing cheaply overseas. So rather than doing manufacturing cheaply overseas, we bring in overseas here and get work done cheaply.
 
 [02:49:14] Art Bell:  
 Uh huh.

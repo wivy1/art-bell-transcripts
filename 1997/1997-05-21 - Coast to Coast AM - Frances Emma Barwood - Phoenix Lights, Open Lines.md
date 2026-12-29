@@ -89,13 +89,13 @@ So, and we can see that in higher up government, a lot of times. So, you know, e
 Now, is it reciprocal? In other words, when you ask questions, either across of other city council members or of the mayor, do you get the kind of straight answers that you dish out to your constituents?
 
 [00:11:00] Frances Emma Barwood:  
-That's a difficult question.
+That's a difficult question. You know-
 
-[00:11:02] Art Bell:  
-You know, feel free not to answer any one that I ask you.
+[00:11:05] Art Bell:  
+Feel free not to answer any one that I ask you.
 
 [00:11:06] Frances Emma Barwood:  
-I'll end up probably with a little figure with stick pins in it tomorrow. But I sometimes get the runaround, and you know I realize that you know people have their jobs to do and they try to do them as best they can and sometimes that means maybe not saying everything because if the public knew everything they'd be maybe upset with some things. I feel that if everything is out there, nothing can come back and bite you.
+Well, you know, I'll end up probably with a little figure with stick pins in it tomorrow. But I sometimes get the runaround, and you know I realize that you know people have their jobs to do and they try to do them as best they can and sometimes that means maybe not saying everything because if the public knew everything they'd be maybe upset with some things. I feel that if everything is out there, nothing can come back and bite you.
 
 [00:11:36] Art Bell:  
 I feel the same way, exactly the same way. And if it does, at least you've been righteously bitten and you can walk away with a head held high.
@@ -494,7 +494,7 @@ They would have done it. But still, the quest for knowledge alone seems to be ge
 No.
 
 [00:38:08] Art Bell:  
-You never said spaceship. But I noticed that the Arizona Republic headlines it a probe of UFOs is grounded. Staff tells councilwoman Phoenix can't investigate UFO sightings. UFO is plastered all over the article.
+You never said spaceship. But I noticed that the Arizona Republic headlines it "City probe of UFOs is grounded." Staff tells councilwoman Phoenix can't investigate UFO sightings. UFO is plastered all over the article.
 
 [00:38:29] Frances Emma Barwood:  
 I think that it's you know the old how do we sell newspapers type thing, and you know I wish that first of all the Republic did not even cover it until five days after, and I mean it was all on all the TV shows.

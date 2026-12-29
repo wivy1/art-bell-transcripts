@@ -1767,8 +1767,17 @@ Oh, Texas on my international line. Not supposed to be, but you're here. All rig
 [02:37:43] Caller 13:  
 I want to ask Charles what he thinks of, or if he knows about the glass tubes that have been seen on Mars.
 
-[02:37:55] Art Bell:  
-Oh, the glass tubes. Yeah. Yes, yes, yes. I'm sure you've seen the Hoagland photographs, haven't you? I call them that.
+[02:37:57] Art Bell:  
+Oh.
+
+[02:37:57] Charles Shults III:  
+Oh, the glass tubes.
+
+[02:37:59] Caller 13:  
+Yeah.
+
+[02:37:59] Art Bell:  
+Yes, yes, yes. I'm sure you've seen the Hoagland photographs, haven't you? I call them that.
 
 [02:38:02] Charles Shults III:  
 Yes, I've seen a number of those, and one of the most outstanding images of the glass tubes I looked at. It turns out the light is coming from the bottom of the image. If you turn it upside down, you see that this particular one is a valley with a whole range of dunes running across it.

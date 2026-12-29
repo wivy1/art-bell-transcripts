@@ -745,10 +745,16 @@ All right, but
 And it's the religion of Antichrist.
 
 [01:30:46] Art Bell:  
-But yes, but the you mentioned the spirit of the Antichrist, but the spirit of the Antichrist eventually is to be embodied in the body of a man. Yes.
+But yes, but the you mentioned the spirit of the Antichrist, but the spirit of the Antichrist eventually is to be embodied in the body of a man, yes?
 
 [01:30:56] Michael Dimond:  
-Well, yeah, yes, there'll be one final Antichrist, but it doesn't mean that there won't be many people who actually are.
+Well, yeah, yes, there'll be one final Antichrist, but it doesn't mean that there won't be many people who actually-
+
+[01:31:02] Art Bell:  
+Mm-hmm.
+
+[01:31:03] Michael Dimond:  
+Are promoting-
 
 [01:31:03] Art Bell:  
 Well, that's the one I was asking about. Is it your view that he lives now?
@@ -1549,13 +1555,19 @@ He did not establish a church.
 No,
 
 [02:31:27] Caller 24 (John):  
-He had brothers and sisters. His mother was not a virgin.
+He had brothers and sisters.
+
+[02:31:28] Michael Dimond:  
+He absolutely did establish a church.
+
+[02:31:29] Caller 24 (John):  
+His mother was not a virgin.
 
 [02:31:32] Michael Dimond:  
-Yes, his mother was.
+Yes, his mother was a virgin.
 
 [02:31:33] Caller 24 (John):  
-Sex with Mary Magdalene,
+He had sex with Mary Magdalene.
 
 [02:31:35] Michael Dimond:  
 As predicted in Isaiah, a virgin shall conceive.
@@ -1563,8 +1575,8 @@ As predicted in Isaiah, a virgin shall conceive.
 [02:31:39] Caller 24 (John):  
 So what? I don't care if it was predicted in Isaiah. What about James?
 
-[02:31:43] Michael Dimond:  
-Because you don't care about the truth.
+[02:31:42] Michael Dimond:  
+Well, right, because you- because you don't care about the truth.
 
 [02:31:45] Caller 24 (John):  
 What about James, brother of Jesus?

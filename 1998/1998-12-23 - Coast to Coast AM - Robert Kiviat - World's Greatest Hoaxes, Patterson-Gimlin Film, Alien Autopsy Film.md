@@ -47,7 +47,7 @@ And one thing I like to think of - the thing I was going to give you a little bi
 Okay, but just before we do-
 
 [00:04:08] Robert Kiviat:  
-No, let me finish. The idea of optically using pixels per se,
+You know, the idea- Let me finish. The idea of optically using pixels per se,
 
 [00:04:14] Art Bell:  
 Yes.
@@ -278,7 +278,7 @@ Again, no known photographer, no known point of origin, no provenance. Again, Ar
 Hmm.
 
 [00:14:14] Robert Kiviat:  
-And there's another one allegedly shot. I'm going to say roughly in the Ohio area. We're not going to even get near. Can I prove it's Michigan? Can I prove it's Ohio? I don't know the provenance on that film. It looks like a Bigfoot lost in the woods. It's very, very. It is interesting in many ways. Sometimes even scary, and other times humorous. It's a very funny, interesting moment in terms of seeing how the Patterson film seems to have created a cottage industry, if you will of Bigfoot videos and films. So again, it does indeed show us all. I think that you have to be very careful when you see films as evidence of something scientific. We don't know if you could actually call this scientific evidence what we're revealing in our show on Bigfoot, but I will say this: forensically, it would be added to an evidentiary base. Let's say at a trial, if you were trying to, like, let's say it's just hypothetical, put the Patterson film's authenticity on the stand, and that may be coming an issue, maybe down the road with the alien autopsy. I don't know, but there are people who feel right now that there are some parallels between things like the Patterson film and the alien autopsy.
+And there's another one allegedly shot. I'm going to say roughly in the Ohio area. We're not going to even get near. Can I prove it's Michigan? Can I prove it's Ohio? I don't know the provenance on that film. It looks like a Bigfoot lost in the woods. It's very, very. It is interesting in many ways. Sometimes even scary, and other times humorous. It's a very funny, interesting moment in terms of seeing how the Patterson film seems to have created a cottage industry, if you will of Bigfoot videos and films. So again, it does indeed show us all. I think that you have to be very careful when you see films as evidence of something scientific. We don't know if you could actually call this scientific evidence what we're revealing in our show on Bigfoot, but I will say this: forensically, it would be added to an evidentiary base. Let's say at a trial, if you were trying to, like, let's say it's just a hypothetical, put the Patterson film's authenticity on the stand, and that may be coming an issue, maybe down the road with the alien autopsy. I don't know, but there are people who feel right now that there are some parallels between things like the Patterson film and the alien autopsy.
 
 [00:15:31] Art Bell:  
 Well, all right, what do you think about all of the sightings of Bigfoot? Before we leave that, I mean, there have been literally thousands of sightings.

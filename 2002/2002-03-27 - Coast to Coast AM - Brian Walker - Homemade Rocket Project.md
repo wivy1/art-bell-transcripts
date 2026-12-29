@@ -743,13 +743,13 @@ Well, the capsule portion on top is 27 inch diameter, six and a half feet tall, 
 Yeah, but that's like a that's what you just described size wise is about a coffin.
 
 [01:10:58] Brian Walker:  
-Well, I don't particularly like that.
+Well, I don't particularly like that word.
 
 [01:11:01] Art Bell:  
-That may not be a good analogy, but it doesn't need to be.
+That may not be a good analogy, but the-
 
 [01:11:04] Brian Walker:  
-It's like being in a phone booth. Okay, it's like being in a phone booth.
+It doesn't need to be. It's like being in a phone booth. Okay, it's like being in a phone booth.
 
 [01:11:07] Art Bell:  
 Okay, we'll use phone booth.
@@ -2375,7 +2375,13 @@ Well, to a certain extent, yes, but then to another extent, I'm going to be rely
 Yeah, but you'll have video recorders.
 
 [02:31:49] Brian Walker:  
-Yes, but those things are things that could fail and not affect the actual outcome of the flight. For instance, the engine controls, the you know the fuel flow that goes to the motor and everything else like that. These are not dependent upon sensitive electronic circuitry. The idea here is to. Again, I'm not attempting to go orbital.
+Yes, but those things are things that could fail and not affect the actual outcome of the flight. For instance, the engine controls, the you know the fuel flow that goes to the motor and everything else like that. These are not dependent upon sensitive electronic circuitry. The idea here is to- There again,
+
+[02:32:11] Art Bell:  
+Keep it simple.
+
+[02:32:11] Brian Walker:  
+I'm not attempting to go orbital.
 
 [02:32:13] Art Bell:  
 I understand. Keep it simple.
@@ -2606,7 +2612,7 @@ And yeah, there's they can go right through `rocketguy.com`, and I get the email
 Well, that alone will keep you out of space.
 
 [02:42:03] Brian Walker:  
-Yeah, that's taken a huge amount of time. But the fact is, it's something that you know this has become part of this program is doing this, and people send me some incredibly uplifting.
+Yeah, that's taken a huge amount of time. But the fact is, it's something that you know this has become part of this program is doing this, and people send me some incredibly uplifting emails.
 
 [02:42:19] Art Bell:  
 Has it happened at all, Brian? That occasionally you've had terrible misgivings, you've been ready to throw in the project, but you know that if you do, this be it's so public now. People are so depending on you for whatever perverted reason they have to go ahead and do what you've said you're going to do. That is a lot of pressure. A lot of pressure.

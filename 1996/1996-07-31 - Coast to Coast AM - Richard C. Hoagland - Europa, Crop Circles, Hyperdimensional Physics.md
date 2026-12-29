@@ -472,7 +472,13 @@ Faster and higher grew grew in the vertical.
 [00:28:50] Richard C. Hoagland:  
 Grew in the vertical, and it grew into a certain geometric configuration. Really, geometry.
 
-Now, 20 years. We fast forward the film. What we have are crops, plants, relatives of lawn grass, lying down in extraordinary geometric patterns. True. Well, the connecting glue here is that Bruce DePalma conducted the first hyperdimensional experiments, which were a clue to me that biology is affected by rotating systems. And I have the visual proof that 20 years before we posited the theory.
+Now, 20 years. We fast forward the film. What we have are crops, plants, relatives of lawn grass, lying down in extraordinary geometric patterns.
+
+[00:29:12] Art Bell:  
+True.
+
+[00:29:13] Richard C. Hoagland:  
+Well, the connecting glue here is that Bruce DePalma conducted the first hyperdimensional experiments, which were a clue to me that biology is affected by rotating systems. And I have the visual proof that 20 years before we posited the theory.
 
 [00:29:32] Art Bell:  
 How then would you transfer that knowledge, or would you dare, to a theory regarding the formation of the circles?

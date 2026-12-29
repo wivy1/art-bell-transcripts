@@ -1154,10 +1154,10 @@ Yeah.
 Explanation, please. What is that?
 
 [01:54:25] Evelyn Paglini:  
-Well, that's when you use. See, there's an old tradition that the shadow is still a part of the soul, the essence of the soul, because it is us. And if you use shadow, you can use it as a
+Well, that's when you use. See, there's an old tradition that the shadow is still a part of the soul, the essence of the soul, because it is us. And if you use shadow, you can use it as a... ah.
 
-[01:54:44] Art Bell:  
-Ah. You're actually talking about somebody's shadow, right?
+[01:54:46] Art Bell:  
+You're actually talking about somebody's shadow, right?
 
 [01:54:48] Evelyn Paglini:  
 Yes, or creating a shadow by using a figure or a doll or a sculpture of an animal, and you target an individual. I'm telling you something that is very old and most people do not know about, Art. You always do this to me.

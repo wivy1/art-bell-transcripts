@@ -4548,9 +4548,15 @@ All right.
 Oh, man.
 
 [04:35:18] Art Bell:  
-That one's got you, huh? Oh man, you're gonna be sick.
+That one's got you, huh?
 
-[04:35:24] Caller 33:  
+[04:35:23] Caller 33:  
+Oh, man.
+
+[04:35:24] Art Bell:  
+You're gonna be sick.
+
+[04:35:25] Caller 33:  
 Yeah, I know.
 
 [04:35:29] Art Bell:  
@@ -7188,7 +7194,13 @@ Yeah. Well, when the sunspots increase, doesn't radio waves propagation increase
 Yes, as a general rule, as the number of sunspots increase, propagation gets better and better on the short wave bands. Yes.
 
 [06:09:53] Caller 56 (Sean):  
-I prediction. I predict that there is going to be more and more UFO sightings and possible landings.
+Mm-hmm.
+
+[06:09:53] Art Bell:  
+Mm-hmm.
+
+[06:09:54] Caller 56 (Sean):  
+I, uh, prediction. I predict that there are going to be more and more UFO sightings and possible landings.
 
 [06:10:02] Art Bell:  
 Well, I'd agree with that. More UFO sightings and maybe a landing, huh?

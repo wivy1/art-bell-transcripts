@@ -620,10 +620,10 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Ah, Brandy, what a fine wife you'd make. And indeed, one day Brandy got married. She was a fine figure of a woman with a great personality. But then years later, Brandy turned into a horrible, shrieking shrew of a bitch, and you had to get away from her. Having been away from the ocean for a while, how would you do it? Well, my guest is going to come on and tell you. He's the author of Hide Your Assets and Disappear. I love that title. He's actually a PI, Edmund J. Pankau. And I may be slaughtering his name. I hope not. I'll tell you more about him in a minute. All right. I hope that Premiere executives, Jacor, Clear Channel are listening very carefully this morning. Edmund J. Pankau, have a dry sense of humor, is one of the nation's top ten private investigators. He has also become recognized as one of the most informed financial and asset recovery experts in the country. His expertise has prompted many clients in industry and government to utilize his investigative talents to document fraud, locate and recover hidden assets. Now he's a best-selling author and renowned public speaker. In his fifth book, Hide Your Assets and Disappear, he's taken an about-face approach to his search and recovery techniques that he has taught to thousands at seminars and spelled out in fine detail in his bestseller. Check It Out. In other words, I guess he has tracked people down for most of his adult life, and so he would be the ideal guy to tell you how you could not get tracked down, right? He is an associate editor for PI Magazine, private investigator and contributing writer to International Living. He writes regularly for numerous financial and investigative trade journals, authored several award-winning books on privacy and investigation, which include, of course, Check It Out: Everyone's Guide to Investigation. How to Make $100,000 a Year as a Private Investigator. That sounds like fun. Wonder if that is fun work. His experiences in numerous high-profile cases have been featured in such national publications as Time, Business Week, People, USA Today, New York Times. He's been interviewed on literally hundreds of local and syndicated radio talk shows, including ABC's 20/20, Larry King Live, BBC London, and so forth and so on. Let's see. He has investigated some of the highest-profile cases in American history, located the hidden assets of foreign dignitaries, bank embezzlers, celebrities, and politicians. Oof! Has served as an expert witness in many precedent-setting court cases and trials, resulting in the recovery of millions of dollars for his clients. He's a graduate of Florida State University's School of Criminology, the founder and director of the Pankau Consulting, an international investigative agency headquartered in Houston, Texas, which is where he is. Welcome to the show.
 
 [00:43:40] Edmund Pankau:  
-Thank you very much.
+Thank you very much, Art.
 
 [00:43:41] Art Bell:  
-All right, Edmund. Gee, you began, I guess, as an investigator, hunting folks down and recovering fortunes. And how long have you spent on that?
+Edmund. Gee, you began, I guess, as an investigator, hunting folks down and recovering fortunes. And how long have you spent on that?
 
 [00:43:57] Edmund Pankau:  
 Well, I've really been doing this now more than 25 years. I started as many people as a private investigator doing the same thing that everybody else does: is making movies of errant spouses and filming insurance cases.
@@ -982,13 +982,19 @@ That includes a maid.
 Wow.
 
 [01:02:02] Edmund Pankau:  
-The food there is cheaper, especially if you eat native, and it's healthier. You eat a lot of rice. You eat a lot of fish. You don't have you know Biggie burgers, and-
+The food there is cheaper, especially if you eat native, and it's healthier. You eat a lot of rice. You eat a lot of fish.
+
+[01:02:10] Art Bell:  
+Uh-huh.
+
+[01:02:11] Edmund Pankau:  
+You don't have, you know, Biggie burgers, and you live-
 
 [01:02:16] Art Bell:  
 They must have Belize burgers.
 
 [01:02:18] Edmund Pankau:  
-They have Belize burgers, I'm sure. But you live better, healthier. My neighbors down there, everybody there asks no questions and tells a few lies. But they all
+They have Belize burgers, I'm sure, yeah. But you live better, healthier. My neighbors down there, everybody there asks no questions and tells a few lies. But they all
 
 [01:02:32] Art Bell:  
 And the Belize government welcomes this.
@@ -1333,10 +1339,10 @@ Well, I was about to say, why? Why would you be involved? Because people can, ri
 Yes.
 
 [01:14:44] Art Bell:  
-So.
+So. So.
 
 [01:14:46] Edmund Pankau:  
-So. Well, the thing is, many bankruptcies are set up. Many bankruptcies are done with the intent to commit fraud, and I won't say many as a percentage, but in numbers, if only 1 in 10 is set up that way, that's still a pretty high number.
+Well, the thing is, many bankruptcies are set up. Many bankruptcies are done with the intent to commit fraud, and I won't say many as a percentage, but in numbers, if only 1 in 10 is set up that way, that's still a pretty high number.
 
 [01:15:08] Art Bell:  
 That is a high number, yes. And do you think an honest assessment would be that it's about 1 in 10 that are absolute frauds?
@@ -1710,7 +1716,7 @@ Nothing traceable.
 Yeah, nothing traceable. So, you know, that's a whole different world. You could do that, and you know, poof, you're gone. But if you want to have an existence, then you've got to do things that keep you in the system.
 
 [01:32:00] Art Bell:  
-Yeah, as hard a creature as he was, he lived what he preached.
+Yeah, as horrid a creature as he was, he lived what he preached.
 
 [01:32:05] Edmund Pankau:  
 Mm-hmm. And see, as I said, three can keep a secret if two of them are dead. His own brother turned him in because he recognized his writing style.

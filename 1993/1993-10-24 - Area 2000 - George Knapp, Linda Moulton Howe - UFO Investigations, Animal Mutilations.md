@@ -1270,13 +1270,13 @@ Well, again, that gets a little far afield from what I know to be supportable. I
 You think this thing could have a lot of that disinformation in it?
 
 [01:38:39] George Knapp:  
-I don't- I'm not sure I want to give it that label. I know the guy who puts this stuff out. He's an interesting man who has extensive military contacts. I'll just leave it at that. Okay.
+I don't- I'm not sure I want to give it that label. I know the guy who puts this stuff out. He's an interesting man who has extensive military contacts. I'll just leave it at that.
 
-[01:38:51] Caller 15:  
-All right.
+[01:38:50] Caller 15:  
+Okay.
 
 [01:38:51] Art Bell:  
-Thank you, caller, and good evening. Line three. Hello there, Kate. On line three, you're on the air with George Knapp.
+All right. Thank you, caller, and good evening. Line three. Hello there, Kate. On line three, you're on the air with George Knapp.
 
 [01:38:58] Caller 16:  
 Okay. I gotta have a little quote here for you. There is no proof, there are no authorities, whatever, no president, academy, court of law, Congress or Senate on this earth has the power or the knowledge to decide what will be the knowledge of tomorrow. That was Wilhelm Reich.

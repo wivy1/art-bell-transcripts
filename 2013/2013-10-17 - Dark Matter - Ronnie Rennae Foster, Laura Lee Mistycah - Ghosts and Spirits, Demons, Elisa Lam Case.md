@@ -1289,7 +1289,13 @@ Well, it depends on who you are. That's one of the reasons Ronnie and I work so 
 Sasquatches.
 
 [01:48:01] Laura Lee Mistycah:  
-Sasquatches, right? And they had been killed for their fur, and then they were trapped in this lake, and I was just appalled. And these poor little Sasquatch spirits had to have somebody help them cross, and I had to go find out where their home was.
+Sasquatches.
+
+[01:48:03] Art Bell:  
+Right.
+
+[01:48:03] Laura Lee Mistycah:  
+And they had been killed for their fur, and then they were trapped in this lake, and I was just appalled. And these poor little Sasquatch spirits had to have somebody help them cross, and I had to go find out where their home was.
 
 [01:48:23] Art Bell:  
 Well, in life, if you'll excuse me, in life, Sasquatches are about 8 feet tall, generally described as.
@@ -1910,7 +1916,7 @@ Oh my! Well, it's not hell, though, right?
 No, no, it's not hell, and it's and the earth really is not hollow. But there are subterranean levels that go down. Some people think they're under lakes in Alaska. I mean, I've heard a lot of under Mount Shasta. You know, the Middle Earth people, but it's not like they're down. You know the Earth is molten lava. I mean that's science. We may be a little on the woo woo side, but we believe in science.
 
 [02:23:29] Art Bell:  
-A little on the woo woo side, huh? Oh, you girls are-
+A little on the woo woo side, huh? Oh, you girls are all right.
 
 [02:23:33] Laura Lee Mistycah:  
 Okay, a big on the woo woo side. Okay.

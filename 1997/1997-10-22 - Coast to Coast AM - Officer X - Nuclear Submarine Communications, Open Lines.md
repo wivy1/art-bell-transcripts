@@ -1806,10 +1806,10 @@ Yeah.
 However, the little tiny rabbits, you know, those little tiny fuzzy things, they can get under there. They can get under. But there, we've got a nice second fence around our garden area.
 
 [02:15:37] Caller 13 (Dan):  
-Ah
+Ah, yeah.
 
 [02:15:37] Art Bell:  
-Yeah. So once they get in here, there's not a hell of a lot they can do.
+So once they get in here, there's not a hell of a lot they can do.
 
 [02:15:40] Caller 13 (Dan):  
 Huh. Interesting. So you, yeah, you solved it. I was always wondering what you did.

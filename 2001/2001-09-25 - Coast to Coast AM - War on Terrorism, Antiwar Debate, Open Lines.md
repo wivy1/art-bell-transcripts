@@ -245,13 +245,19 @@ That's true. And well, you know, let's put it in historical perspective. I mean,
 So, well, yeah, I think to some degree that was absolutely true, of course, and almost every president we've ever had has said straight out we would go to war to protect the oil.
 
 [00:16:51] Caller 2 (Michael):  
-Right. Well, my point is, okay, we spent $50 billion on chasing a band of, you know, I'll give it a high estimate, a band of 5,000 individuals worldwide that are, you know, ramshackle in caves or hiding out in villages, what have you.
+Right. Well, my point is, okay, we spent $50 billion on chasing a band of, you know, I'll give it a high estimate, a band of 5,000 individuals worldwide that are, you know, ramshackle in caves or hiding out in villages,
+
+[00:17:10] Art Bell:  
+Right. Right.
+
+[00:17:11] Caller 2 (Michael):  
+what have you.
 
 [00:17:11] Art Bell:  
 Right.
 
 [00:17:12] Caller 2 (Michael):  
-Right. Let's spend 50 billion bucks on starting to get off oil, we can do it. We have the technology here.
+Let's spend 50 billion bucks on starting to get off oil, we can do it. We have the technology here.
 
 [00:17:18] Art Bell:  
 Well, I agree with that. I mean, absolutely agree with that. But if you don't go after these people, aren't the odds pretty good they're going to either do that or something even more awful soon again?
@@ -1012,7 +1018,13 @@ Hello.
 Hi.
 
 [00:49:43] Caller 9 (Ashley):  
-Wow. I really wasn't going to get involved in the debate between whether we should or should not go to war. But after hearing that guy, I can't help it.
+Wow. I really wasn't going to get involved in the debate between whether we should or should not go to war.
+
+[00:49:51] Art Bell:  
+Mm-hmm.
+
+[00:49:51] Caller 9 (Ashley):  
+But after hearing that guy, I can't help it.
 
 [00:49:53] Art Bell:  
 Here you are.
@@ -1447,10 +1459,16 @@ You are. They are not.
 Pardon me.
 
 [01:05:01] Caller 10 (Brian):  
-You are. They are not. They don't want peace. They would. You know, I honestly believe that if we
+You are. They are not. They don't want peace.
 
-[01:05:06] Caller 11 (Tony):  
-Backed out of Israel?
+[01:05:04] Caller 11 (Tony):  
+They would-
+
+[01:05:05] Caller 10 (Brian):  
+They want the destruction of the world.
+
+[01:05:05] Caller 11 (Tony):  
+You know, I honestly believe that if we backed out of Israel and we tried to-
 
 [01:05:08] Caller 10 (Brian):  
 They want to get to the next life faster, as fast as they can possibly make it.
@@ -3113,7 +3131,13 @@ How do you know he's never tried?
 Oh please, people have had peace talks left and right. North and South Korea-they've been talking peace for 20 years, and they're still at each other's throats. Yeah, don't you get it? It's beyond that. You have to take a stand against these guys, and do your best to keep them out of the country and to fight them where they live.
 
 [02:10:06] Caller 24 (Tim):  
-And that will do what? That will do what?
+And that will do what?
+
+[02:10:06] Caller 25 (Brad):  
+That's all that's gonna work.
+
+[02:10:08] Caller 24 (Tim):  
+That will do what? That will do what?
 
 [02:10:08] Caller 25 (Brad):  
 That's all that-that's all that men understand.

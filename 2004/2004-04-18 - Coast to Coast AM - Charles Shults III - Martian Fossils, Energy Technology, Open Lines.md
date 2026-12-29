@@ -23,7 +23,13 @@ Well, I imagine it doesn't happen every day.
 No, it doesn't. And how? Tell me. I mean, how? What? How did you come to be knighted?
 
 [00:05:18] Charles Shults III:  
-Well, there's a fellow by the name of Dr. Nelson Ying, and he is a baron in Scotland by right of purchasing a large tract of land, which comes with a title. Right. Under the terms of the Magna Carta, he is allowed to knight people into his service. In this case, for some research that he paid for, one of the honors bestowed upon me was being knighted and receiving a five-year grant to fund my research.
+Well, there's a fellow by the name of Dr. Nelson Ying, and he is a baron in Scotland by right of purchasing a large tract of land, which comes with a title.
+
+[00:05:26] Art Bell:  
+Right.
+
+[00:05:26] Charles Shults III:  
+Under the terms of the Magna Carta, he is allowed to knight people into his service. In this case, for some research that he paid for, one of the honors bestowed upon me was being knighted and receiving a five-year grant to fund my research.
 
 [00:05:37] Art Bell:  
 Excellent. Well, you know, we're here to talk about what I call sand dollars. Okay. But, but, but, after reading what I just read about you, after we get to that, if you wouldn't mind, I have a few questions about some of the work that you've done. I think that would be fascinating. I mean, you're just into a million fields here that I'm highly curious about. So, can I pummel you with a few questions about that afterwards?
@@ -182,7 +188,13 @@ Genesis is quite literal about how it all happened, and it didn't say a darn wor
 Well, that's true, but you have to understand that a lot of people think of God as creating just the Earth and just life on it. But to me, that would be a very limited view of a God. For me, a God would be capable of creating billions of planets with life.
 
 [00:18:44] Art Bell:  
-But, Sir Charles, you have a wide-ranging mind, obviously there, and but there are people who believe, and I'm not saying they're narrow. It's just what they believe, and there are a lot more than you know. We're talking to them right now, Sir Charles, right all the way through the Bible Belt, and they take the Bible very literally, very literally. And I understand that. I understand that. So the fact that life was on Mars, that's going to be big news, no question about it, and that might be the chief reason. That might be the reason. What do you think?
+But, Sir Charles, you have a wide-ranging mind, obviously there, and but there are people who believe, and I'm not saying they're narrow. It's just what they believe, and there are a lot more than you know. We're talking to them right now, Sir Charles, right all the way through the Bible Belt, and they take the Bible very literally, very literally.
+
+[00:19:03] Charles Shults III:  
+And I understand that. I understand that.
+
+[00:19:04] Art Bell:  
+And so, so the fact that life was on Mars, that's going to be big news, no question about it, and that might be the chief reason. That might be the reason. What do you think?
 
 [00:19:17] Charles Shults III:  
 You may have a very good point there, and I'm sure that has a bearing on the issue, but when you really come down to it, you can't use religion to hide the facts. I don't know if any religion that in any reasonable sense would say, "Well, what we're declaring is right. Pay no attention to those facts over there." And I know that it has happened in the past.
@@ -1859,13 +1871,19 @@ Both sides.
 Well, I guess more specifically, what is the other side?
 
 [02:16:02] Caller 8:  
-Well, like in my son's case, he's 11. He is quite a bit like the oh, what was that movie? I can't think of it now. But anyway, the one with Dustin Hoffman, Rain Man. Yeah, that was it, Rain Man.
+Well, like in my son's case, he's 11. He is quite a bit like the oh, what was that movie? I can't think of it now. But anyway, the one with Dustin Hoffman, Rain Man.
+
+[02:16:19] Art Bell:  
+Yes.
+
+[02:16:19] Caller 8:  
+Yeah, that was it, Rain Man.
 
 [02:16:20] Art Bell:  
-Rain Man.
+Rain Man, yes.
 
 [02:16:20] Caller 8:  
-Yes. My son is very much like that with numbers, but has difficulty speaking, and he lives like in his own world, so to speak. Males have more severe autism than females. Anyway, getting back to what it was exactly I was calling about, both of my parents worked for the government. My mother worked for NASA and other aerospace industries.
+My son is very much like that with numbers, but has difficulty speaking, and he lives like in his own world, so to speak. Males have more severe autism than females. Anyway, getting back to what it was exactly I was calling about, both of my parents worked for the government. My mother worked for NASA and other aerospace industries.
 
 [02:16:47] Art Bell:  
 Yes.

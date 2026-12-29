@@ -638,7 +638,13 @@ Well, that they want me to contact the person? Otherwise, they would have left i
 Yeah, you see, here we go. I think occasionally, Peter, that these FOIA requests succeed because the government has decided they actually want this information out. So they take the request as an opportunity to supply information instead of having a press conference.
 
 [00:34:59] Peter Gersten:  
-I think you're correct. They did that in the CIA case in 1978. Yeah. You know, they did exactly that, and they wanted the documents out. They had them. It was a public relations problem because everybody knew they had them. So this was the way to get them out. That's what I'm hoping for. As long as there's a you know a legal remedy that I can pursue, I'll pursue it. You know that's what I do. That's what I'm here to do. That's what CAUS is all about. I have a professional responsibility. Every once in a while, it conflicts with my you know personal preferences, and that's the problem.
+I think you're correct. They did that in the CIA case in 1978.
+
+[00:35:03] Art Bell:  
+Yeah.
+
+[00:35:03] Peter Gersten:  
+You know, they did exactly that, and they wanted the documents out. They had them. It was a public relations problem because everybody knew they had them. So this was the way to get them out. That's what I'm hoping for. As long as there's a you know a legal remedy that I can pursue, I'll pursue it. You know that's what I do. That's what I'm here to do. That's what CAUS is all about. I have a professional responsibility. Every once in a while, it conflicts with my you know personal preferences, and that's the problem.
 
 [00:35:30] Art Bell:  
 Well, tell you what, I'm going to have Peter Davenport on the program Thursday night, Friday morning. I believe, I'm pretty sure that that's what I set up. He's coming back from New Jersey, and I'm going to have him on the program, and I am going to discuss all this with him and get his take on it. So,

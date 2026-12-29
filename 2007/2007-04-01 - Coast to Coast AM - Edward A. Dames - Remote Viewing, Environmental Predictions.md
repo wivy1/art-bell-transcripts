@@ -117,10 +117,10 @@ Yeah.
 Right. I think well, preferably they should just go ahead and clone humans because it's the far more worthless species than any other animal. But hey, Art, I think honestly you're going to have what much more than one child to carry on. I hope so. Anyway.
 
 [00:23:07] Art Bell:  
-Well, you never know.
+Well, you never know, but certainly-
 
 [00:23:09] Caller 3:  
-But maybe Cornelius would be a good name.
+Maybe, maybe Cornelius, Cornelius would be a good name.
 
 [00:23:12] Art Bell:  
 Cornelius?

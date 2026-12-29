@@ -1351,7 +1351,13 @@ Yes, sir.
 And I think it's tied directly in with this hybrid thing.
 
 [02:15:23] Art Bell:  
-So do I. Yeah. I've got this feeling that early on they were looking at mammals, specifically cows, and the reproductive system and all the rest of it. And that if you remember, that's exactly one of the main areas of interest. Those areas were cut out. You'll recall.
+So do I.
+
+[02:15:24] Caller 13:  
+Yeah.
+
+[02:15:25] Art Bell:  
+I, I, I've got this feeling that early on they were looking at mammals, specifically cows, and the reproductive system and all the rest of it. And that if you remember, that's exactly one of the main areas of interest. Those areas were cut out. You'll recall.
 
 [02:15:41] Caller 13:  
 Right.

@@ -1742,10 +1742,16 @@ Yep.
 In 1960.
 
 [01:28:07] Art Bell:  
-Yeah, that's true. That's true. Yeah, you know,
+Yeah, that's true. That's true. Yeah.
 
 [01:28:09] Caller 8:  
-I don't think VCRs were out there. Oh, you're well. You know, at least I didn't have one.
+You know, I don't even think VCRs were out then.
+
+[01:28:12] Art Bell:  
+Oh, you're abs- Well.
+
+[01:28:13] Caller 8:  
+You know, at least I didn't have one.
 
 [01:28:15] Art Bell:  
 Right, I understand.

@@ -272,16 +272,22 @@ Uh huh.
 They had a group of sensors that picked up his holographic thought patterns, processed through a very large computer system, and then put it into a modified radar transmitter. That's where I came into the picture. So I was the one who was in charge of modifying the radar transmitter.
 
 [00:16:20] Art Bell:  
-Oh, that's incredible. Oh, I see. All right, so that's how you got into this. Yeah, you were actually
+Oh, that's incredible. Oh, I see. All right, so that's how you got into this.
+
+[00:16:23] Preston Nichols:  
+Yeah.
+
+[00:16:23] Art Bell:  
+You were actually-
 
 [00:16:24] Preston Nichols:  
-Essentially built a mind amplifier.
+They essentially built a mind amplifier.
 
 [00:16:26] Art Bell:  
-Yeah, I understand a mind amplifier,
+Yeah, I understand. A mind amplifier, and you-
 
 [00:16:28] Preston Nichols:  
-And you led to all sorts of things, including mind control, precipitation of objects. You know, there was all sorts of things that were done from this.
+And that led to all sorts of things, including mind control, precipitation of objects. You know, there was all sorts of things that were done from this.
 
 [00:16:37] Art Bell:  
 Well, let's say-
@@ -2191,7 +2197,13 @@ No, the lady's got a lot of guts, and she's serious. You know how Russia more or
 Yes.
 
 [01:44:34] Caller 19 (Bob):  
-Because of the, you know, the socialism, the communism. And you hear, I don't know about yourself, but I listen to a lot of talk radio shows, and I hear a lot of the Western states are talking about possible, possibly, maybe if it continues to go in the route that it's going, as far as the federal government getting more and more power over the states, talking about seceding from the union. Yeah. Do you think it's ever going to get to that where we seriously?
+Because of the, you know, the socialism, the communism. And you hear, I don't know about yourself, but I listen to a lot of talk radio shows, and I hear a lot of the Western states are talking about possible, possibly, maybe if it continues to go in the route that it's going, as far as the federal government getting more and more power over the states, talking about seceding from the union.
+
+[01:44:58] Art Bell:  
+Yes.
+
+[01:44:58] Caller 19 (Bob):  
+Do you think it's ever going to get to that where we seriously?
 
 [01:45:02] Art Bell:  
 Yes, I do. Yes, I do. I think that the sovereignty movements, these Tenth Amendment movements, and possibly secession movements are beginning to coalesce, and there's going to be a breaking point and a crunch point with the federal government. When that will come and what issue it will be over, I cannot tell you, but I tell you it's coming.

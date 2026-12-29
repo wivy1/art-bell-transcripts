@@ -148,7 +148,13 @@ He says, he says it was entirely his idea, and that nobody pressured him, nobody
 Leslie, this is just asking for your opinion as a reporter. But you know the reason he gave is he didn't want to panic the populace. Okay, fair enough. And I, you know, I think that something like that could panic the populace if the government had hardcore evidence that something from somewhere else was in our skies at any given time. Is it your opinion that for the very same reason they would probably make the very same decision?
 
 [00:18:09] Leslie Kean:  
-Yes, Art. It actually. I. And I don't know if that's your opinion, but yes, it is my opinion. It is. And there may even be some wisdom in that opinion. You know, I don't know.
+Yes, Art. It actually. I. And I don't know if that's your opinion, but yes, it is my opinion. It is that,
+
+[00:18:15] Art Bell:  
+Mine too.
+
+[00:18:15] Leslie Kean:  
+And there may even be some wisdom in that opinion. You know, I don't know.
 
 [00:18:19] Art Bell:  
 There may be. There may be.
@@ -1161,7 +1167,13 @@ All right, let's say chemicals. All right.
 Yeah,
 
 [02:06:07] Dominick Attisani:  
-I have. Yeah. More in my later years than my younger years, which is, I think, different than many of my age group, specifically in research. Ayahuasca, I've used. Let's see, upwards of 40 times, mostly in experimental contexts in Brazil. As part of the work we did with the Lucidity Institute. Right now, It's unpublished. We were trying to determine whether there was a real close correlation between lucid dreaming and the ayahuasca experience, in specific, because when you read the descriptions of the ayahuasca experience, it's usually said to be dreaming while awake, which is the superficial description we use of what lucid dreaming is. Right. In fact, the experiences are similar but not the same. And when using ayahuasca or the other chemicals, you tend to have less control. Actually, I like to make the metaphorical comparison to something like I would do in deep meditation or using the Monroe technology, where it's sort of like gently floating down a stream on a metaphorical leaf, right, down a current very, very gently. Where the ayahuasca experience is more like being in a whitewater raft, trying to hold on for dear life with your paddles.
+I have.
+
+[02:06:08] Art Bell:  
+You have.
+
+[02:06:08] Dominick Attisani:  
+More in my later years than my younger years, which is, I think, different than many in my age group, specifically in research. Ayahuasca, I've used. Let's see, upwards of 40 times, mostly in experimental contexts in Brazil. As part of the work we did with the Lucidity Institute. Right now, It's unpublished. We were trying to determine whether there was a real close correlation between lucid dreaming and the ayahuasca experience, in specific, because when you read the descriptions of the ayahuasca experience, it's usually said to be dreaming while awake, which is the superficial description we use of what lucid dreaming is. Right. In fact, the experiences are similar but not the same. And when using ayahuasca or the other chemicals, you tend to have less control. Actually, I like to make the metaphorical comparison to something like I would do in deep meditation or using the Monroe technology, where it's sort of like gently floating down a stream on a metaphorical leaf, right, down a current very, very gently. Where the ayahuasca experience is more like being in a whitewater raft, trying to hold on for dear life with your paddles.
 
 [02:07:27] Art Bell:  
 Yeah,

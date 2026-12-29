@@ -213,8 +213,14 @@ You're right. Along the way, I had.
 [00:28:02] Art Bell:  
 I got you. Okay. I, in other words, you were expecting probably to be fighting off some animal, including your dog.
 
-[00:28:09] Jonathan Reed:  
-Right. Exactly. To detangle her from some kind of animal.
+[00:28:08] Jonathan Reed:  
+I was gonna, right. Exactly. To detangle her
+
+[00:28:11] Art Bell:  
+Okay.
+
+[00:28:11] Jonathan Reed:  
+From some kind of animal.
 
 [00:28:14] Art Bell:  
 Got it.
@@ -1600,7 +1606,19 @@ Yes.
 Dr. Harold Chacon, he's a microbiologist, right?
 
 [02:05:23] Jonathan Reed:  
-Harold Chacon is a microbiologist. Oh, I'm sorry. Immun, he's an immunologist. Is actually what he is. He deals with biology and immunology and little things, microscopic things, and all those kind of virusy things.
+Harold Chacon is a microbiologist and
+
+[02:05:26] Art Bell:  
+Oh, I'm sorry.
+
+[02:05:27] Jonathan Reed:  
+Immun, he's an immunologist is actually what he is.
+
+[02:05:29] Art Bell:  
+Okay.
+
+[02:05:30] Jonathan Reed:  
+He deals with biology and immunology and little things, microscopic things, and all those kind of virusy things.
 
 [02:05:42] Art Bell:  
 Okay.
@@ -2056,7 +2074,31 @@ And it was over this case, huh?
 Well, as far as I can tell from all the publications, talking with all the prominent researchers in the field, that's the sense I get, and it's because there's so much here, it's so deep that others just want to skim off the top, and you know the and the other correlation I think is money. Through this, we've never in 15 years have never taken money from anyone. We did it for free. We gave books for free. We handed them out to free, and this goes from California to Seattle, all the way down throughout Mexico, down into Central America, and then into South America. And it was so big, and the reception was so great that we didn't have to sell any books. You know, it didn't matter.
 
 [02:36:24] Art Bell:  
-I hear you gave books away just because. Dan, sorry. Go ahead. You're an ex-Army Ranger, close combat weapons specialist, paratrooper, awarded many credits of valor and honor in your service. Thank you for your service to the country. By the way,
+I hear you.
+
+[02:36:24] Dan McEvoy:  
+We gave books away just because.
+
+[02:36:26] Art Bell:  
+Dan.
+
+[02:36:27] Dan McEvoy:  
+I'm sorry, go ahead.
+
+[02:36:27] Art Bell:  
+Dan, you're an ex-Army Ranger,
+
+[02:36:30] Dan McEvoy:  
+Yes.
+
+[02:36:30] Art Bell:  
+Close combat weapons specialist, paratrooper,
+
+[02:36:32] Dan McEvoy:  
+Yes, sir.
+
+[02:36:33] Art Bell:  
+Awarded many credits of valor and honor in your service. Thank you for your service to the country. By the way,
 
 [02:36:39] Dan McEvoy:  
 You're quite welcome.

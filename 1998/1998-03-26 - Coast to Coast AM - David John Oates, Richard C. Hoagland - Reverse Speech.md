@@ -2017,7 +2017,7 @@ Now that's what causes my light bulb to go off.
 Right. Well, the difference is you're dealing with technicians, PR people, versus a priest, a high priest. Malin isn't somebody they just brought in off the street. Malin has been involved in this all his professional life, going back through Caltech with other people that he was undergraduate student under, et cetera, et cetera.
 
 [01:44:20] Art Bell:  
-So the high priest is giving us Shakespeare.
+So the high priest is giving us Shakespeare in reverse.
 
 [01:44:23] Richard C. Hoagland:  
 No, he is giving us ancient Egyptian religion.

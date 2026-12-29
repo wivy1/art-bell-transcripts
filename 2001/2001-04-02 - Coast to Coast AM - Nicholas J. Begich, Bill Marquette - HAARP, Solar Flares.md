@@ -1469,7 +1469,13 @@ Okay, now I have throughout my life, I've caught those glimpses here and there. 
 I know everybody kept it to themselves until I opened it up, and now I don't know how to stop it, and I don't know how to address it, and where do I get an expert?
 
 [02:23:57] Caller 10 (Chris):  
-Well, here's one thing I would say. Okay, now. When I was much younger, I used to take a lot of psychedelics. Okay, and I've never seen a shadow person under the influence of LSD or psilocybin or mescaline. Nothing like that. Okay. However, I did take what was called the witch's drug, belladonna, one time. Okay. Ah yes. And I saw a whole world of shadow people. Okay. And I'm wondering if it was an altered state in which you know it's a specific, very specific altered state.
+Well, here's one thing I would say. Okay, now. When I was much younger, I used to take a lot of psychedelics. Okay, and I've never seen a shadow person under the influence of LSD or psilocybin or mescaline. Nothing like that. Okay. However, I did take what was called the witch's drug, belladonna, one time. Okay.
+
+[02:24:15] Art Bell:  
+Ah yes.
+
+[02:24:16] Caller 10 (Chris):  
+And I saw a whole world of shadow people. Okay. And I'm wondering if it was an altered state in which you know it's a specific, very specific altered state.
 
 [02:24:29] Art Bell:  
 Well, of course you know what people would say, but I would be quick to say, sure, it's possible. Maybe it opens the door for that sort of thing, and maybe you were just having utter delusions, you know, for taking the drug. Who knows? It could be. It could be either way. I still, I'm really troubled. I've had, I'm telling you, I've had thousands of emails now on this, and I don't know what to do about it. But I've got to do something. On the international line, you're on the air. Good morning. Where are you, please?
@@ -1493,7 +1499,13 @@ If I did, it would have been from Eugene, Oregon. I've been listening to you sin
 How hard is it to get the internet in Hong Kong to be able to listen to this?
 
 [02:25:23] Caller 11 (Ben):  
-Oh, easy. I use a RealPlayer. I've got you know, from that on the web. Tune in on my Macintosh. Very simple. I was about to leave the office.
+Oh, easy. I use a RealPlayer. I've got you know, from that on the web. Tune in on my Macintosh. Very simple.
+
+[02:25:32] Art Bell:  
+I was told-
+
+[02:25:32] Caller 11 (Ben):  
+I'm about to leave the office.
 
 [02:25:34] Art Bell:  
 Yeah, I was. Oh, I see. It's a what afternoon there or something?

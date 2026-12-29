@@ -839,7 +839,13 @@ Right. Well, so number one, you've got to have fission weapons. And I don't know
 The pessimist, I mean, six months to a year.
 
 [01:13:48] Art Bell:  
-Oh, you are a pessimist. Yeah. So this deal we just cut will not prevent that.
+Oh, you are a pessimist.
+
+[01:13:50] William R. Forstchen:  
+Yeah.
+
+[01:13:51] Art Bell:  
+So this deal we just cut will not prevent that.
 
 [01:13:57] William R. Forstchen:  
 This deal we just cut is Munich for 2015. This deal that we cut is like going to the Japanese in the spring of 1941 and saying, "Hey, we got half a dozen extra aircraft carriers. You want to buy them?" This deal we cut is a nightmare.
@@ -971,7 +977,13 @@ It has mostly pain because the main effect, the negative effect of CMEs, is that
 The magnetosphere.
 
 [01:25:06] Art Bell:  
-Right now, in the last couple of years, few years, I've been hearing about our magnetic field weakening. Yes. Resent? Have you heard that?
+Right now, in the last couple of years, few years, I've been hearing about our magnetic field weakening.
+
+[01:25:15] William R. Forstchen:  
+Yes.
+
+[01:25:15] Art Bell:  
+Does that reson- have you heard that?
 
 [01:25:18] William R. Forstchen:  
 Yeah.
@@ -1229,7 +1241,25 @@ Armageddon.
 Yes.
 
 [01:44:15] Art Bell:  
-Yeah, they want to start the end. I know. Yeah, yeah, that's correct. And the article you references, you read it, you'll understand. North Korea is somewhere in the middle, or somewhere that we don't know about. This guy is. They're in the twilight zone. Just nuts. Yeah. Yeah. When the problem in this life is that if somebody is willing to lose their life to get to you or anybody else, including presidents, if they'll give their own life to do it, the odds of success are pretty high. Unfortunately.
+Yeah, they want to start the end. I know.
+
+[01:44:17] William R. Forstchen:  
+Yeah. Yeah.
+
+[01:44:18] Art Bell:  
+That's correct. And the article he references, if you read it, you'll understand. North Korea is somewhere in the middle, or somewhere that we don't know about. This guy is-
+
+[01:44:29] William R. Forstchen:  
+They're in the twilight zone.
+
+[01:44:30] Art Bell:  
+Just nuts.
+
+[01:44:31] William R. Forstchen:  
+Yeah.
+
+[01:44:32] Art Bell:  
+Yeah, when- the problem in this life is that if somebody is willing to lose their life to get to you or anybody else, including presidents, if they'll give their own life to do it, the odds of success are pretty high. Unfortunately.
 
 [01:44:49] William R. Forstchen:  
 Yes.
@@ -1487,7 +1517,25 @@ Yes. Okay, you can hear me.
 I do.
 
 [02:03:07] Caller 5 (Michelle):  
-Sorry, I'm on 4G, so I'm gonna try and get talk to you. It's a really big honor for me to talk to you, Doctor Forstchen. Thank you. I actually was a student of yours about 15 years ago, and I've been wanting to try and talk to you for years now. I've heard you on the radio on other shows. Oh my God. Always blown me away. But I was in your classroom. I have two things I want to tell you. I was in your classroom on September 11th. Oh my God. I will never forget what you said that day. You said that we were all just shell shocked, and you said that every nation goes through a crisis like this at some point in their history, and how we respond to it will define us as a nation.
+Sorry, I'm on 4G, so I'm gonna try and get talk to you. It's a really big honor for me to talk to you, Doctor Forstchen.
+
+[02:03:16] William R. Forstchen:  
+Thank you.
+
+[02:03:17] Caller 5 (Michelle):  
+I actually was a student of yours about 15 years ago, and I've been wanting to try and talk to you for years now. I've heard you on the radio on other shows.
+
+[02:03:27] William R. Forstchen:  
+Oh my gosh.
+
+[02:03:28] Caller 5 (Michelle):  
+Always blown me away. But I was in your classroom. I have two things I want to tell you. I was in your classroom on September 11th.
+
+[02:03:36] William R. Forstchen:  
+Oh my gosh.
+
+[02:03:37] Caller 5 (Michelle):  
+And I will never forget what you said that day. You said that we were all just shell shocked, and you said that every nation goes through a crisis like this at some point in their history, and how we respond to it will define us as a nation.
 
 [02:03:55] Art Bell:  
 Wow.
@@ -1808,7 +1856,13 @@ An interesting open question, to be sure. Boy, there are so many threats, aren't
 We didn't get to One Year After.
 
 [02:17:08] Art Bell:  
-One Year After, last month. Yeah. So, folks, enjoy those books, Professor. Obviously, we'll have you back again because we didn't cover everything. In fact, I led you astray.
+One Year After.
+
+[02:17:09] William R. Forstchen:  
+Came out last month. Yeah.
+
+[02:17:10] Art Bell:  
+Yeah. So, folks, enjoy those books. Professor, Obviously, we'll have you back again because we didn't cover everything. In fact, I led you astray.
 
 [02:17:21] William R. Forstchen:  
 I loved it.

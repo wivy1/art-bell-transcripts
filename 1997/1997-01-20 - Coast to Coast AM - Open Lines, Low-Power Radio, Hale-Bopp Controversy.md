@@ -2376,7 +2376,13 @@ I disagree.
 Well, he said he- his people remotely reviewed, remotely viewed this thing out by the comet.
 
 [02:02:54] Art Bell:  
-Okay, I'm not specifically defending Courtney Brown's remote viewing. No. I'm saying that I think remote viewing itself that there is something valid, something to it.
+Okay, I'm not specifically defending Courtney Brown's remote viewing.
+
+[02:02:56] Caller 31 (Terry):  
+No.
+
+[02:02:57] Art Bell:  
+I'm saying that I think remote viewing itself that there is something valid, something to it.
 
 [02:03:03] Caller 31 (Terry):  
 Okay. Have you ever attempted it yourself?
@@ -2930,7 +2936,13 @@ Yes.
 On the attached file it says what the time was.
 
 [02:25:09] Art Bell:  
-All right, that'll make it easy. Yeah. All right.
+All right, that'll make it easy.
+
+[02:25:11] Caller 41:  
+Yeah.
+
+[02:25:11] Art Bell:  
+All right.
 
 [02:25:12] Caller 41:  
 Okay.

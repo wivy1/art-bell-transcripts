@@ -268,7 +268,13 @@ All right. Well, listen. I will take under advisement your idea to do sort of a 
 Thank goodness for fast blast. I mean, how cool is this? Breaking news, folks, from the Associated Press: Space probes that visited Mars 30 years ago might have stumbled upon alien microbes on the red planet and inadvertently killed them, according to a scientist theorizing in a paper released Sunday today, the problem was the Viking space probes of 1976 and seven looking for the wrong kind of life and then not recognizing it. The researcher said in a paper presented at the meeting of the American Astronomical Society in Seattle. Yikes! This new report, based on a more expansive view of where life can take root, may have NASA looking for a different type of Martian life form when its next Mars spacecraft is launched later this year. Wow! Last month, scientists excitedly reported the new photographs of Mars showed geologic changes that certainly suggest water occasionally flows there. Even now, the most tantalizing sign that Mars is in fact hospitable to life. So, in other words, we may have found life and accidentally killed it. Back to open lines in a moment. By the way, I'm getting a lot of fast blasts asking how's my wife doing. Airyn's doing just fine. She's enjoying herself. I managed to get God bless DirecTV. I managed to get a special world dish. Now they can install that, and if you're from another country somewhere, you should know that they're able to install a special satellite dish, and it picks up all the Philippine networks. So she gets at least six or seven Philippine TV stations. The one she would normally watch, which is amazing to me-absolutely amazing! What a world we live in. And moreover, earlier in the day today, she found Philippine Radio. It also comes along, I guess, with the Philippine package, and we were able to listen to 101.9, which was indeed our favorite radio station in Manila. All of that coming right from the sky-simply, absolutely amazing to me. Simply amazing. Let's go to the international line, Chris in Alberta, Canada. Hi.
 
 [00:23:03] Caller 3 (Chris):  
-Yeah. Hey, Art. I had a question about the Area 51 caller about I don't know four or five years ago, a long time ago, and if that radio transmission was in fact cancelled by government intercept. Was that verified, or do you know anything about that?
+Yeah. Hey, Art. I had a question about the Area 51 caller about I don't know four or five years ago, a long time ago, and-
+
+[00:23:12] Art Bell:  
+Yes.
+
+[00:23:13] Caller 3 (Chris):  
+If that radio transmission was in fact cancelled by government intercept. Was that verified, or do you know anything about that?
 
 [00:23:23] Art Bell:  
 I know a whole lot about it. Now you're referring really to two different things. During the call from that Area 51 caller, we lost our satellite link, is what happened.

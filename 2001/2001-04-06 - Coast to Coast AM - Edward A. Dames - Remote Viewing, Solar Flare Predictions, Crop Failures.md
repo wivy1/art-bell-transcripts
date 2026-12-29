@@ -1289,7 +1289,13 @@ And to actually probably drive somebody to assassinate Castro.
 Something like that. You got it.
 
 [01:34:00] Art Bell:  
-Yeah, it makes sense. Well, the CIA must have more fun.
+Yeah, it makes sense.
+
+[01:34:02] Edward A. Dames:  
+Well-
+
+[01:34:03] Art Bell:  
+The CIA must have more fun.
 
 [01:34:05] Edward A. Dames:  
 I don't want to go into anything beyond that story, but I want to set the stage for this skunk ape phenomenon.
@@ -1949,10 +1955,22 @@ Well, you know the Chinese very well.
 I know them very well, and the problem is that our current president is not educated in the culture and mores of that people, and I don't think he could ever possibly understand it. It's sort of like when I was younger, my Navajo friends we'd hang out together, but it was you never knew what was going on in the red man's mind as a white man. We just couldn't do it, you know. It was a different world, and that's the way it is, you know, between the so-called yellow race and us. Even though when you're ensconced down in there, and it's very difficult. Those cross-cultural meanings just don't. That's why jokes don't translate work very well from language to language.
 
 [02:15:46] Art Bell:  
-No, they don't work. They don't. It's true.
+No, they don't.
+
+[02:15:46] Edward A. Dames:  
+They don't work.
+
+[02:15:47] Art Bell:  
+They don't. It's true.
 
 [02:15:48] Edward A. Dames:  
-Because the common denominators are not so common in terms of the entire culture. But that is the it's a difficult culture to understand. Face means a whole lot.
+Because the common denominators are not so common
+
+[02:15:54] Art Bell:  
+Hmm.
+
+[02:15:54] Edward A. Dames:  
+in terms of the entire culture. But that is the it's a difficult culture to understand. Face means a whole lot.
 
 [02:16:03] Art Bell:  
 Yes, yes, it does, and that's what I wanted to ask you. In other words, in your view, would the communist Chinese lie about this? They're claiming that our plane did it. They want an apology.

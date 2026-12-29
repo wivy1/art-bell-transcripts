@@ -212,13 +212,19 @@ Yeah. Right now I'm in L.A.
 L.A. Lucky you. All right. Well, so much for our dangerous childhoods, I guess. When you grew up, David, what did you become?
 
 [00:22:30] David Adair:  
-Now, I make a living at the TTC, which is a technology transfer consultant. And what that is, I take space technology, it's designed and used in space.
+Right now, I make a living as a TTC, which is a technology transfer consultant. And what that is, I take space technology, it's designed and used in space.
 
 [00:22:45] Art Bell:  
 Sell it to the communist Chinese?
 
 [00:22:48] David Adair:  
-No. No. I redesign it and put it into commercial applications.
+No.
+
+[00:22:48] Art Bell:  
+No?
+
+[00:22:48] David Adair:  
+I redesign it and put it into commercial applications.
 
 [00:22:52] Art Bell:  
 I see.
@@ -443,16 +449,28 @@ Well, it wouldn't think of it as killing and destroying, though.
 Ah, well, that's an assumption we could make at this point. I believe what's going to happen-they'll become a sub-class people in our race, where we have Japanese, Chinese, Blacks, Hispanics, AIs, and they'll just become grouped right in there with the rest of us. And I think they'll have a more of a tendency to try to figure out what's going on and figure out the problems. And they probably could ask some really potent questions that'd be very difficult to answer. For instance, why do we spend 75% of our resources in military systems designed to blow ourselves into oblivion. That's not very logical, is it?
 
 [00:35:18] Art Bell:  
-Well, no, it isn't. That's where I was going. And so it would ask the question, and eventually, if an artificial intelligence got control of the web, it literally would have access to and control of all that machinery.
+Well, no, it isn't. That's where I was going.
+
+[00:35:22] David Adair:  
+Right.
+
+[00:35:22] Art Bell:  
+And so it would ask the question, and eventually, if an artificial intelligence got control of the web,
+
+[00:35:31] David Adair:  
+Mm-hmm.
+
+[00:35:32] Art Bell:  
+It literally would have access to and control of all that machinery.
 
 [00:35:37] David Adair:  
 Right.
 
 [00:35:38] Art Bell:  
-Let's see. What's happening
+Let's see.
 
-[00:35:39] David Adair:  
-Is you're interjecting your emotions in there, and you're making conclusions and jumping to an assumption, which we haven't been able to prove on either side that these machines will be hostile or malevolent. I think they're going to be just the opposite. I just I'm on the positive side of the technology wave. I'm just not going to believe things are going to be instead of a Terminator machine coming at you. It's going to be more of a type of machine that can solve a lot of our problems, and it's going to be more probably caring because logic will dictate. In pure logic, you just don't kill for the fun of it, like we do.
+[00:35:38] David Adair:  
+What's happening is you're interjecting your emotions in there, and you're making conclusions and jumping to an assumption, which we haven't been able to prove on either side that these machines will be hostile or malevolent. I think they're going to be just the opposite. I just I'm on the positive side of the technology wave. I'm just not going to believe things are going to be instead of a Terminator machine coming at you. It's going to be more of a type of machine that can solve a lot of our problems, and it's going to be more probably caring because logic will dictate. In pure logic, you just don't kill for the fun of it, like we do.
 
 [00:36:15] Art Bell:  
 I don't think that pure logic thinks of it as killing them.
@@ -1934,7 +1952,13 @@ Only about nine months ago.
 Where?
 
 [02:30:16] David Adair:  
-It was in Nashville, North Carolina. Nashville. Nashville, yeah, and of all things, I went in on a friend of mine who is a professional videographer was setting cameras and lights up for something called Eckankar, which is some kind of
+It was in Asheville, North Carolina.
+
+[02:30:19] Art Bell:  
+Asheville.
+
+[02:30:20] David Adair:  
+Asheville, yeah, and of all things, I went in on a friend of mine who is a professional videographer was setting cameras and lights up for something called Eckankar, which is some kind of
 
 [02:30:34] Art Bell:  
 I know what that is, yes,

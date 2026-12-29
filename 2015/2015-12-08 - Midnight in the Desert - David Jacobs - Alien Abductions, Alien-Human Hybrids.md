@@ -1094,7 +1094,13 @@ Yeah.
 Is that hubrid likely to I don't know if I ought to use the word fall in love with obtain an Earth person for a mate? And if so, where does the reproduction go there?
 
 [01:55:37] David Jacobs:  
-Yeah. The question is this: If a hubrid mates with a an abductee or a non-abductee, what is the offspring going to be like?
+Yeah. The question is this: If a hubrid mates with a an abductee or a non-abductee,
+
+[01:55:47] Art Bell:  
+Mm-hmm.
+
+[01:55:49] David Jacobs:  
+what is the offspring going to be like?
 
 [01:55:52] Art Bell:  
 Yes.

@@ -465,7 +465,13 @@ Correct. I think a lot of the saucers, or at least the physical stuff, has actua
 You think wherever it is right now, it is going to continue?
 
 [00:43:22] Sean David Morton:  
-Oh yes. Oh yes. Oh yes, and it has because it has a lot to do with. Like I said, we've set up an entire moon program. I believe we do have bases that go back and forth to the moon.
+Oh yes.
+
+[00:43:23] Art Bell:  
+Oh yes.
+
+[00:43:23] Sean David Morton:  
+Oh yes, and it has because it has a lot to do with. Like I said, we've set up an entire moon program. I believe we do have bases that go back and forth to the moon.
 
 [00:43:31] Art Bell:  
 All right. On that note, we're going to have to pause for the news at the top of the hour. We'll be back. Okay. Sean Morton, stay right where you are. Everybody else, freeze. Here comes some information, and we'll be right back.
@@ -2695,7 +2701,13 @@ I just like to say to start out with Sean, you sound great. I've heard a lot of 
 Well, thanks, Andy. I've well, I you know I walk my talk.
 
 [03:09:29] Caller 26 (Andy):  
-It sure seems like it. Thanks. A couple of comments that are along the lines. Here, I live in Santa Barbara, but I listen a lot of LA stations. I don't know if you've caught last night Channel Five ten o'clock news. They had a story about March and Norton Air Force Base.
+It sure seems like it.
+
+[03:09:30] Sean David Morton:  
+Thanks.
+
+[03:09:30] Caller 26 (Andy):  
+A couple of comments that are along the lines. Here, I live in Santa Barbara, but I listen a lot of LA stations. I don't know if you've caught last night Channel Five ten o'clock news. They had a story about March and Norton Air Force Base.
 
 [03:09:46] Sean David Morton:  
 Right,

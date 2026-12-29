@@ -442,7 +442,13 @@ At the time of this one in '76, went to Wright-Patterson. This was the only case
 Okay, what about one close to home here? Something near Devils Hole, Nevada, right?
 
 [01:05:09] Ryan S. Wood:  
-Yeah, yeah. This is one of the new 10 or so that I'm working on. The story here, right right on the border of the California-Nevada near Devils Hole, which is where the Death Valley National Monument is. It's just up the road from Pahrump there.
+Yeah, yeah. This is one of the new 10 or so that I'm working on. The story here, right right on the border of the California-Nevada near Devils Hole, which is where the Death Valley National Monument is.
+
+[01:05:32] Art Bell:  
+Mm-hmm.
+
+[01:05:33] Ryan S. Wood:  
+It's just up the road from Pahrump there.
 
 [01:05:36] Art Bell:  
 That's right.
@@ -541,19 +547,25 @@ Well, it may be just that one lie has, you know, grown and grown and grown over 
 Right?
 
 [01:15:18] Art Bell:  
-It's been lie upon lie upon lie upon lie, and I guess at some point the government cannot afford the additional loss of. I mean, already,
+It's been lie upon lie upon lie upon lie, and I guess at some point the government cannot afford the additional loss of- I mean, already the-
 
 [01:15:30] Ryan S. Wood:  
-Yeah, that's right.
+Credibility.
 
-[01:15:32] Art Bell:  
-Already, the people in this country don't find their government all that credible, and this would perhaps be the last plug out of the ship that sinks it. I don't know.
+[01:15:31] Art Bell:  
+Yeah, that's right. Already, the people in this country don't find their government all that credible, and this would perhaps be the last plug out of the ship that sinks it. I don't know.
 
 [01:15:43] Ryan S. Wood:  
 Yeah, I don't know, and it's important to realize that it's not your congressman who knows, and it may not even be the director of Central Intelligence Agency, and it may be inside compartmentalized programs that are so deeply obscured and sensitive that it's hard to really pin down somebody that is responsible. I mean, really, is it a secret government that's doing this? I don't know, but I wouldn't be surprised if they were aware of it and doing their best to stay involved because it's the energy technology alone and the antigravity technology. If they've reverse engineered it, is extremely powerful for whoever controls it from a military point of view, and as recently former Canadian Defense Minister Hellyer pointed out, this could be the solution to global warming and all sorts of other challenges our planet faces.
 
 [01:16:55] Art Bell:  
-That is certainly correct. I interviewed Colonel Corso many times, fortunately before he passed, and I believed him. Now it was his contention that we have slowly integrated alien technology into our industry. Do you think that is true? And if so, what kind of technology do you think we can attribute to well elsewhere?
+That is certainly correct. I interviewed Colonel Corso many times, fortunately before he passed,
+
+[01:17:03] Ryan S. Wood:  
+Mm-hmm.
+
+[01:17:04] Art Bell:  
+And I believed him. Now it was his contention that we have slowly integrated alien technology into our industry. Do you think that is true? And if so, what kind of technology do you think we can attribute to well elsewhere?
 
 [01:17:24] Ryan S. Wood:  
 Yeah, right. I think the short answer is yes. We have it's another whole book that I've been putting off, but I've been collecting information, tentatively titled "Purloined Progress." But the one that comes to mind that's mentioned in the Majestic Documents is a description of fiber optics in 1947, where it wasn't patented until 1954. And this is not to demean the importance and value of all the hardworking engineers and scientists that further developed fiber optics to bring it to the point it is today, or the laser, or the integrated circuit, or night vision goggles, or the host of other technologies that are suspect. There's loads of hard work that went into making those all happen from our terrestrial point of view. But the seed, the kernel, the starting point, the aha moment has its origin in viewing the future and seeing the alien artifact in essence, and that's all it takes. Really, sometimes is to know something is possible.
@@ -946,10 +958,10 @@ Well, going public is a tricky thing. What you need to do is to have multiple cr
 Mm-hmm.
 
 [01:57:00] Ryan S. Wood:  
-and you need to think about who the counter arguments or people would be. Who would CNN draw on? Who would the other major media draw on to rebut or provide perspective, and make sure that they're already on in your camp?
+and you need to think about who the counter arguments or people would be. Who would CNN draw on? Who would the other major media draw on to rebut or provide perspective, and make sure that they're already on in your camp, and-
 
 [01:57:23] Art Bell:  
-And are you truly confident enough in the major media? You can mention CNN or Fox or any group you wanted. The major networks. Are you confident enough in the major media in America that you would go to them and feel that they would handle it honestly?
+Are you truly confident enough in the major media? You can mention CNN or Fox or any group you wanted. The major networks. Are you confident enough in the major media in America that you would go to them and feel that they would handle it honestly?
 
 [01:57:44] Ryan S. Wood:  
 No, I'm. I think they would be as tongue in cheek as they have been with most things.
@@ -973,7 +985,13 @@ Yeah, O'Hare. That was a great case. You know, lots of witnesses, as cell phone 
 Ryan, that's true. Now, as much damage as the media may do, they don't nearly do as much damage as ufology does to itself. And you kind of took a shot across the bow of Dr. Greer a little while ago. You know, when you're not on the radio and when ufology people get together, they are so destructive of each other that one wonders how it survives at all.
 
 [02:00:38] Ryan S. Wood:  
-Well, I don't think it's that bad. I mean, I've been to MUFON conferences and been speaking all around. I mean, there are heated debates here and there, and that happens. But
+Well, I don't think it's that bad. I mean,
+
+[02:00:41] Art Bell:  
+Oh, yes it is.
+
+[02:00:41] Ryan S. Wood:  
+I mean, I've been to MUFON conferences and been speaking all around. I mean, there are heated debates here and there, and that happens. But
 
 [02:00:57] Art Bell:  
 Heated debates are fine, but when it degenerates into personal attacks, which inevitably it does, I've watched. I've watched it over the years, Ryan. Ufology just decimates itself; it really does.

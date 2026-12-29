@@ -1264,22 +1264,22 @@ Well, no, I, I meant-
 Medicine to be able to make up a story like that.
 
 [01:34:46] Art Bell:  
-No, no, Katharina, I meant the- about-
+No, no, Katharina, I meant the-
 
 [01:34:48] Katharina Wilson:  
-My father.
+About my father?
 
 [01:34:49] Art Bell:  
-No, Katharina, the black child that-
+No, Katharina, the black child that you saw.
 
-[01:34:52] Katharina Wilson:  
-Oh, the black child.
+[01:34:51] Katharina Wilson:  
+Oh, the black child. Mm-hmm.
 
 [01:34:53] Art Bell:  
 Yes.
 
 [01:34:53] Katharina Wilson:  
-Well, I've seen a lot of children. Several, I- well, two I know were mine. I recognize them. They recognize me, and they weren't completely human children, but yeah, I don't know. I think that that there is-
+Mm-hmm. Well, I've seen a lot of children. Several, I- well, two I know were mine. I recognize them. They recognize me, and they weren't completely human children, but yeah, I don't know. I think that that there is-
 
 [01:35:13] Art Bell:  
 So you- so then, Katharina, you've been a surrogate mother for aliens three times.

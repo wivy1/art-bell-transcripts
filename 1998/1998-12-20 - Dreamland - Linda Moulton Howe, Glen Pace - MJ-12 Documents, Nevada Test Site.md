@@ -143,7 +143,13 @@ Huh?
 Cape Girardeau.
 
 [00:17:49] Glen Pace (recording):  
-He didn't say where it was. He just said from the Ozarks. He said in the early '40s, and then I heard you guys mention that the other night. I'm going, "That's what the hell he was talking about."
+He didn't say where it was. He just said from the Ozarks. He said in the early '40s.
+
+[00:17:54] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:17:54] Glen Pace (recording):  
+And then I heard you guys mention that the other night. I'm going, "That's what the hell he was talking about."
 
 [00:17:58] Linda Moulton Howe (recording):  
 Right, Cape Girardeau, Missouri, 1941.
@@ -152,10 +158,10 @@ Right, Cape Girardeau, Missouri, 1941.
 Yeah.
 
 [00:18:03] Linda Moulton Howe (recording):  
-Well-
+Well, what-
 
 [00:18:03] Glen Pace (recording):  
-Wherever that is, I don't even know.
+So wherever that is, I don't even know, but-
 
 [00:18:05] Linda Moulton Howe (recording):  
 Well, what did Otto Kraus and the MJ-12 person say about that Missouri craft and the others?
@@ -167,7 +173,13 @@ Well, they evidently got something that was very enlightening to the whole- to t
 Mm-hmm.
 
 [00:18:50] Glen Pace (recording):  
-And they never would talk about that. And I asked him a couple questions. I said, "Well, how do they fly this thing? How do they fly it? It's magnetic. How do they make it go?" He says, "Well-" I said- oh, I asked him, "How do they go east to west?" You know, because in my simple knowledge back then, you know, the magnetic lines I knew run north and south. I could see them going north and south. I couldn't understand how they go east to west. And he goes, "Well, in simple terms," he said, "it's like what happens if you take a magnet and you reverse it and try to push it together?" I said, "It slipped sideways." He said, "It's the same principle," and he said that they had, you know, something else. He said that it rang a bell to me when I heard Lazar talking the other night. He was talking about some substance that powered this craft that was in the collector or in the power source or whatever, and it was a number.
+And they never would talk about that. And I asked him a couple questions. I said, "Well, how do they fly this thing? How do they fly it? It's magnetic. How do they make it go?" He says, "Well-" I said- oh, I asked him, "How do they go east to west?" You know, because in my simple knowledge back then, you know, the magnetic lines I knew run north and south. I could see them going north and south. I couldn't understand how they go east to west. And he goes, "Well, in simple terms," he said, "it's like what happens if you take a magnet and you reverse it and try to push it together?" I said, "It slips sideways." He said, "It's the same principle."
+
+[00:19:22] Linda Moulton Howe (recording):  
+Hmm.
+
+[00:19:23] Glen Pace (recording):  
+And he said that they had, you know, something else. He said that it rang a bell to me when I heard Lazar talking the other night. He was talking about some substance that powered this craft that was in the collector or in the power source or whatever, and it was a number.
 
 [00:19:49] Linda Moulton Howe (recording):  
 Element 115.
@@ -272,7 +284,7 @@ Did you ever see any craft on the ground or up close?
 No. No, because every time we went to Area 51 or those areas, they took us in vans with no windows, and when you got there, you were inside a building, and you got out, and you went and did what the hell you went there for, and they put you back in there, and you left like that.
 
 [00:24:11] Linda Moulton Howe (recording):  
-Mm-hmm.
+Mm-hmm. And-
 
 [00:24:12] Glen Pace (recording):  
 And the way I saw them was through the binoculars from the areas that I could observe that area.
@@ -299,10 +311,10 @@ I didn't know.
 Very few people- yeah, it's amazing.
 
 [00:24:49] Art Bell:  
-What an interview!
+What an interview, yeah.
 
 [00:24:51] Linda Moulton Howe:  
-Yeah. Very few people knew anything about a 1941 disc retrieval in the Ozarks, and in the newly released documents that we've talked about with Bob and Ryan Wood, in what is called the MJ-12 White Hot Intelligence Assessment, dated September 19, 1947, it says, quote, "Based on all available evidence collected from recovered exhibits currently under study" - and it names approximately 10 or 12 different organizations studying the craft - "these are deemed extraterrestrial in nature. This conclusion was reached as a result of comparisons of artifacts from the Missouri discovery in 1941. The technology is outside the scope of United States science, even that of German rocket and aircraft development." And on the next page, it says, "Even the recovery case of 1941 did not create a unified intelligence effort to exploit possible technological gains, with the exception of the Manhattan Project," which was the project to develop the atomic bomb. "We now have an opportunity to extend our technology beyond the threshold that we have achieved. Aside from technological gains, we face an even greater challenge: that of learning the intent of such a presence. There are questions that remain unanswered, such as: What forces face us? What kind of defense do we have? Where do they come from? And what kind of weapons do they possess?" And that is 1947 questions and thinking based on the 1941 craft that they were comparing to several vehicles retrieved from New Mexico from 1947 on. And I think here for the first time is a man who was there in the Aztec-Farmington area when all of those crafts flew over and knew from a newspaper that his own parents read to him that there was a craft retrieval by military forces in that area in 1952, and someone has worked very hard to keep everyone from knowing that the Aztec crash is real.
+Very few people knew anything about a 1941 disc retrieval in the Ozarks, and in the newly released documents that we've talked about with Bob and Ryan Wood, in what is called the MJ-12 White Hot Intelligence Assessment, dated September 19, 1947, it says, quote, "Based on all available evidence collected from recovered exhibits currently under study" - and it names approximately 10 or 12 different organizations studying the craft - "these are deemed extraterrestrial in nature. This conclusion was reached as a result of comparisons of artifacts from the Missouri discovery in 1941. The technology is outside the scope of United States science, even that of German rocket and aircraft development." And on the next page, it says, "Even the recovery case of 1941 did not create a unified intelligence effort to exploit possible technological gains, with the exception of the Manhattan Project," which was the project to develop the atomic bomb. "We now have an opportunity to extend our technology beyond the threshold that we have achieved. Aside from technological gains, we face an even greater challenge: that of learning the intent of such a presence. There are questions that remain unanswered, such as: What forces face us? What kind of defense do we have? Where do they come from? And what kind of weapons do they possess?" And that is 1947 questions and thinking based on the 1941 craft that they were comparing to several vehicles retrieved from New Mexico from 1947 on. And I think here for the first time is a man who was there in the Aztec-Farmington area when all of those crafts flew over and knew from a newspaper that his own parents read to him that there was a craft retrieval by military forces in that area in 1952, and someone has worked very hard to keep everyone from knowing that the Aztec crash is real.
 
 [00:27:10] Art Bell:  
 All right, Linda, we're woefully out of time. Remarkable report. I want more people to come forward. You do?

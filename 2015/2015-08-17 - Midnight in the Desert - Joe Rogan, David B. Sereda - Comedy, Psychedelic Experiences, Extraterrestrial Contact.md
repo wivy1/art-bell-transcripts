@@ -436,7 +436,7 @@ Ah, that's what I was going to ask. So Altered States, and maybe even more alter
 Yeah, well, some people like to. I personally am a big fan of consuming cannabis and then getting in there, especially eating it. But some people like to do it with all kinds of different stuff, mushrooms. Lilly was a big fan of ketamine. He used to take ketamine and then climb into the tank.
 
 [00:34:27] Art Bell:  
-That's another hard hit, boy.
+That's another hard hit, boy. Ketamine.
 
 [00:34:28] Joe Rogan:  
 Yeah, that's a little beyond my reach. That one's that's a spooky one. But the idea being is that when the mind has no internal or it was no external information coming at it,

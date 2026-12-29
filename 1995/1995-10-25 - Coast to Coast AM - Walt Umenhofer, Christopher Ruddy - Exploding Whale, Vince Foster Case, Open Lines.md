@@ -38,16 +38,19 @@ In November,
 Yeah.
 
 [00:08:27] Art Bell:  
-Well, I guess that's why Channel Two is doing the big special on it. 25 years ago. What in the world happened back then? I mean, we know this. I saw it on TV. A gigantic whale washed ashore. Where? In
+Well, I guess that's why Channel Two is doing the big special on it. 25 years ago. What in the world happened back then? I mean, we know this. I saw it on TV. A gigantic whale washed ashore. Where?
 
 [00:08:43] Walt Umenhofer:  
-In Florence, Oregon.
+In, in Florence, Oregon.
 
 [00:08:45] Art Bell:  
-Florence. The coast.
+Florence.
 
-[00:08:48] Art Bell:  
-Huh. And so somehow, I don't know where you entered the picture. I mean, did you see the whale and know about the whale before you?
+[00:08:46] Walt Umenhofer:  
+The coast.
+
+[00:08:47] Art Bell:  
+Uh-huh. And so somehow, I don't know where you entered the picture. I mean, did you see the whale and know about the whale before you?
 
 [00:08:56] Walt Umenhofer:  
 What What happened, Art? Is is at that time time, I worked for a national company, and we had a plant here in Springfield, Oregon. And we were planning to build a kind of a satellite plant in the Florence area to utilize all the wood waste from the mills in that area down there. And why I went to Florence in the first place, we didn't want anybody to know we were down there. We were down there looking for property, so we didn't want it. You know how property goes when they know you're looking for property. All of a sudden, becomes a lot more expensive.
@@ -1372,10 +1375,22 @@ Yeah, I've heard you.
 But damn it! Look look here. We're talking about something more serious, and I'd be doing the same thing if this was George Bush or even Ronald Reagan. I don't I don't give a damn who's in office. This is past politics. We're talking about crime.
 
 [01:46:22] Caller 13 (Jeff):  
-Yeah, this is way this is worse politics than I think we've ever had in this country. And if it really if he they prove him really to be involved in Vince Foster's death. It will really be a black eye to the trust we have in that office. It will really.
+Yeah, this is way this is worse politics than I think we've ever had in this country. And if it really if he they prove him really to be involved in Vince Foster's death. It will really be a black eye to the trust we have in that office. It will really-
 
 [01:46:39] Art Bell:  
-Well, it's got a black eye already. It'll be a blacker eye. Yeah. And you know, for the sake of our country, I tell you, the people and the government are moving away from each other about as fast as the militias and the government are moving toward each other. And if we don't start telling the truth and pursuing the truth as a nation, we're that's it, baby.
+Well, it's got a black eye already.
+
+[01:46:40] Caller 13 (Jeff):  
+It'll hurt.
+
+[01:46:41] Art Bell:  
+It'll be a blacker eye.
+
+[01:46:43] Caller 13 (Jeff):  
+Yeah.
+
+[01:46:43] Art Bell:  
+And you know, for the sake of our country, I tell you, the people and the government are moving away from each other about as fast as the militias and the government are moving toward each other. And if we don't start telling the truth and pursuing the truth as a nation, we're that's it, baby.
 
 [01:47:06] Caller 13 (Jeff):  
 Yeah, we've got to come out and say, if you know, the press as well is going to have to say, well, hey, we might not like it, but this is how it is. Let's report it. That's going to have to happen.

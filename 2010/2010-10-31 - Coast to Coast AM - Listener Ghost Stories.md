@@ -562,10 +562,10 @@ It happens every now and then. As I said, the ghost in the machine. You know, wh
 Well, if you don't have a UPS backup, you might have some power fluctuations too over there. You never can tell. But anyway, my experience happened actually there in the Philippines, in Bayawan City, which is in Negros Oriental.
 
 [01:06:50] Art Bell:  
-Uh huh. Down in Mindanao.
+Uh huh. Down in Mindanao. Mhm.
 
-[01:06:52] Caller 12 (Scott):  
-Mhm. Well, yeah, it's but anyway, I had a girlfriend over there, staying in her house, and I always wanted to walk across this rice field, which they had a path and a little bridge and stuff like that out over to the ocean. And she's like, "No, no, no, no, no." The mumu, which is witch, you know, that's their name for witch. I said, "Oh, come on, I'll be fine." She goes, "No, no, no." I said, "Okay, we'll go tonight." No, no, no. So we ended. I talked her into going over there, and we walked down this path, and we got to a little wooden bridge. She goes, "Oh, look at the little fishes!" So we both got on our hands and knees on this little bridge, looking this like little pool off to the side of the stream at the fish, and all of a sudden there was a third image behind us, like another person. I whipped around, and of course the image was gone. And at that time, I fell in the water. She grabbed a hold of me and fell in the water at the same time. She says, "Well, what was that? What did you whip around for?" You know, so I told her. She goes, "Well, that was probably my grandmother." I said, "No, your grandmother." And she goes, "Yeah." She goes, "She's been known to be seen around here." So I didn't think much of it. And I said, "Okay, you know, her and her mumu and her grandma and all this stuff." So later that evening, after having much too much Tanduay, which is the number one rum, we - the houses are very close together, and right next to her place, probably there's probably about six-foot span between the walls is her cousin Marvin's. So I had to get up out of bed and go to the bathroom, and yeah, a little nightlight on. So I'm going to the bathroom, and there's the little window with the grill and stuff like that. And I kind of peered over to see if you know anybody was up at Marvin's or if they were looking over or whatever. And all of a sudden, this image appears again in the window, and it starts merging through the wall. And I'm going, "What? Who are you? Get out of here!" You know, I'm still drunk on Tanduay, you know. And after a couple of these shouts, you know, stuff like that. About that time, the door opens to the CR, which is comfort room or bathroom, for those who don't know. And I was so startled that I whipped around, and of course, it was my girlfriend. Except, she startled me in the middle of, you know, going to the bathroom. So, guess what? She got soaked. But anyway, that was my story. Didn't have much experience of that anymore, but it was kind of interesting.
+[01:06:53] Caller 12 (Scott):  
+Well, yeah, yeah, it's- but anyway, I had a girlfriend over there, staying in her house, and I always wanted to walk across this rice field, which they had a path and a little bridge and stuff like that out over to the ocean. And she's like, "No, no, no, no, no." The mumu, which is witch, you know, that's their name for witch. I said, "Oh, come on, I'll be fine." She goes, "No, no, no." I said, "Okay, we'll go tonight." No, no, no. So we ended. I talked her into going over there, and we walked down this path, and we got to a little wooden bridge. She goes, "Oh, look at the little fishes!" So we both got on our hands and knees on this little bridge, looking this like little pool off to the side of the stream at the fish, and all of a sudden there was a third image behind us, like another person. I whipped around, and of course the image was gone. And at that time, I fell in the water. She grabbed a hold of me and fell in the water at the same time. She says, "Well, what was that? What did you whip around for?" You know, so I told her. She goes, "Well, that was probably my grandmother." I said, "No, your grandmother." And she goes, "Yeah." She goes, "She's been known to be seen around here." So I didn't think much of it. And I said, "Okay, you know, her and her mumu and her grandma and all this stuff." So later that evening, after having much too much Tanduay, which is the number one rum, we - the houses are very close together, and right next to her place, probably there's probably about six-foot span between the walls is her cousin Marvin's. So I had to get up out of bed and go to the bathroom, and yeah, a little nightlight on. So I'm going to the bathroom, and there's the little window with the grill and stuff like that. And I kind of peered over to see if you know anybody was up at Marvin's or if they were looking over or whatever. And all of a sudden, this image appears again in the window, and it starts merging through the wall. And I'm going, "What? Who are you? Get out of here!" You know, I'm still drunk on Tanduay, you know. And after a couple of these shouts, you know, stuff like that. About that time, the door opens to the CR, which is comfort room or bathroom, for those who don't know. And I was so startled that I whipped around, and of course, it was my girlfriend. Except, she startled me in the middle of, you know, going to the bathroom. So, guess what? She got soaked. But anyway, that was my story. Didn't have much experience of that anymore, but it was kind of interesting.
 
 [01:09:19] Art Bell:  
 Well, just remember, alcohol is more dangerous to your health, according to a brand new study. By the way, you ought to go up to the Associated Press and get that story before somebody yanks it more dangerous than crack cocaine and heroin and you name it. The most dangerous drug is kind of the way I interpret it. That's quite a story, and I doubt that the powers that be will allow it to remain that long in the news, so I would grab it while you can. And speaking of while you can, let's take a break. We'll be right back.
@@ -949,19 +949,16 @@ Does he remember all of that?
 I don't think he remembers any of it. I haven't talked to him since her and I got divorced.
 
 [01:45:37] Art Bell:  
-Well, I'm not surprised, particularly about the conditions you described. There is, for some reason, severe, temperature drops are associated with spirits, and I firmly believe that. Witness the story I told you all yesterday. I firmly believe that. Okay, let's see where are we going? I think this might be the international line. You're on the air. Hello?
+Well, I'm not surprised, particularly about the conditions you described. There is, for some reason, severe, temperature drops are associated with spirits, and I firmly believe that. Witness the story I told you all yesterday. I firmly believe that. Okay, let's see where are we going? I think this might be the international line. You're on the air. Hello? East of the Rockies. Okay.
 
-[01:46:03] Art Bell:  
-East of the Rockies.
-
-[01:46:04] Caller 22:  
-Okay.
+[01:46:06] Caller 22:  
+Hello.
 
 [01:46:06] Art Bell:  
-East of the Rockies.
+East of the Rockies. Hello.
 
-[01:46:07] Caller 22:  
-Hello, can you hear me, Art?
+[01:46:08] Caller 22:  
+Can you hear me, Art?
 
 [01:46:09] Art Bell:  
 I hear you. Yes.

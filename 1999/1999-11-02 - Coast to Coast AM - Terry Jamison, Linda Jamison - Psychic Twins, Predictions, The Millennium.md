@@ -2224,7 +2224,13 @@ Well, that's actually, sir, that's a reaffirmation. They already had done carbon
 Right. Well, and then they say that by today it will go beyond that even.
 
 [02:02:53] Art Bell:  
-Yep, that's right. No, I'm well aware of that. Thank you. And that's a new report out today, but it's sort of a reaffirmation of an old report. Do you gals know what the Miami Circle is?
+Yep, that's right.
+
+[02:02:54] Caller 25 (Jim):  
+Right.
+
+[02:02:54] Art Bell:  
+No, I'm well aware of that. Thank you. And that's a new report out today, but it's sort of a reaffirmation of an old report. Do you gals know what the Miami Circle is?
 
 [02:03:02] Unknown Speaker 53:  
 No.

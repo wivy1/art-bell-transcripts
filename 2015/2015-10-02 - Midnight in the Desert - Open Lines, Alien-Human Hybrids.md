@@ -696,10 +696,28 @@ No, all right. Then tell me about her.
 Okay. Okay. Here's the thing. She is a person. She acts like a person. She, you know, she's a hardworking woman. She has a great job. She is a person. Thing of the matter. Fact of the matter is, is the type of alien she is. Her species sends people, sends their kind. I'm trying to say the right nomenclature. Down to earth, and basically in human form, but spiritually, and it's not like appearance-wise, but spiritually, the soul, the brain, the inner workings, the inner tubing, if you will, that's all alien.
 
 [00:42:20] Art Bell:  
-The inner tubing. That is what you said. I want to get. You don't have to get any more graphic than that. Yeah. The inner tubing. Okay. Wow. You know,
+The inner tubing. That is what you said.
+
+[00:42:24] Caller 10:  
+I don't want to get-
+
+[00:42:25] Art Bell:  
+You don't have to get any more graphic than that.
+
+[00:42:28] Caller 10:  
+Yeah.
+
+[00:42:28] Art Bell:  
+The inner tubing.
+
+[00:42:29] Caller 10:  
+Yeah.
+
+[00:42:29] Art Bell:  
+Okay. Wow.
 
 [00:42:31] Caller 10:  
-I'm trying to speak radio lingo.
+You know, I'm trying to speak radio lingo.
 
 [00:42:33] Art Bell:  
 I'm starting to get scared. Inner, inner. Yikes.
@@ -812,11 +830,11 @@ Yeah.
 [00:45:53] Art Bell:  
 All right. All right. So I've got to leave the line.
 
-[00:45:56] Caller 10:  
-But
+[00:45:55] Caller 10:  
+She's a beautiful woman, Art.
 
-[00:45:57] Art Bell:  
-But, bleed green. My God. This is Midnight in the Desert. I'm Art Bell. You imagine that, Gerber green. Ah, from the high desert, it just keeps coming.
+[00:45:56] Art Bell:  
+But, but, bleed green. My God. This is Midnight in the Desert. I'm Art Bell. You imagine that, Gerber green. Ah, from the high desert, it just keeps coming.
 
 [00:46:40] Ross Mitchell (recording):  
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
@@ -1548,16 +1566,16 @@ Dark.
 Dark, huh? Foreboding.
 
 [01:18:17] Caller 20:  
-Black, almost like black.
+Black, almost like black, yeah.
 
 [01:18:19] Art Bell:  
 Black, black eyes. Really? Doesn't this, I mean, don't you sometimes go to bed and look over and go?
 
 [01:18:31] Caller 20:  
-Yeah,
+Yeah, exactly.
 
 [01:18:34] Art Bell:  
-Exactly. Exactly, huh?
+Exactly, huh?
 
 [01:18:35] Caller 20:  
 Yeah, when she whapped me with a pillow, or just well, getting too hot. I've been touched by a hand that was about 200 degrees at night.

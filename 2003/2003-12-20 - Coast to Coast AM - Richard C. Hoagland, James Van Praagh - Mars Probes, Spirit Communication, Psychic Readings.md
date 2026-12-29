@@ -1448,10 +1448,10 @@ Yeah, but I've seen people over the years, many years, just because they have th
 Well,
 
 [01:20:54] James Van Praagh:  
-I think the gurus and all that. I just, you know, anyone that puts me on a pedestal or says that better, I just jump right off that because I don't want to be there. That's not who I am. I'm here to learn too. I'm here to learn my lessons. It's just maybe a little more sensitive than most people. And if I can share something or teach people or help people with what I do, then that's fine. But it doesn't necessarily mean that I'm more evolved than someone else. I listen more. I see more. Maybe. Right.
+I think the gurus and all that. I just, you know, anyone that puts me on a pedestal or says that better, I just jump right off that because I don't want to be there. That's not who I am. I'm here to learn too. I'm here to learn my lessons. It's just maybe a little more sensitive than most people. And if I can share something or teach people or help people with what I do, then that's fine. But it doesn't necessarily mean that I'm more evolved than someone else. I listen more. I see more, maybe.
 
-[01:21:22] Art Bell:  
-Do you think, without naming any names, that these other mediums that we just sort of spoke of really have the talent? And your accusation is that they just may not be using it in, oh, I don't know, the best way or most evolved way. Or do you think there's frauds?
+[01:21:16] Art Bell:  
+All right. Do you think, without naming any names, that these other mediums that we just sort of spoke of really have the talent? And your accusation is that they just may not be using it in, oh, I don't know, the best way or most evolved way. Or do you think there's frauds?
 
 [01:21:43] James Van Praagh:  
 Oh, I think there are frauds in every single field, not only mediumship, but I think every field out there, there are frauds.
@@ -1892,10 +1892,10 @@ Oh, you're a Gemini.
 Yes, sir.
 
 [01:52:32] James Van Praagh:  
-Okay, okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. Yeah.
+Okay, okay. So you're a Gemini, ruled by Mercury, same way. Okay. So both communicators, but let me analyze this a little bit, because I hate there are some things that are put out there now, and I hate looking at it. Says psychic medium. Well, that's an oxymoron because every medium is a psychic. It's the same thing.
 
-[01:52:47] Art Bell:  
-It's the same thing.
+[01:52:44] Art Bell:  
+Yeah, yeah, yeah.
 
 [01:52:48] James Van Praagh:  
 But let me say something. Because people say, well, what's the difference between a psychic and a medium? The thing is, every single person is born with a sixth sense. It's just part of who we are. We're aware of the five senses, but there is a sixth sense. There is a psychic or intuition. We all are born with a soul, and the language of the soul, the essence of the soul, the nature of the soul is intuition. That's just part of us. So that is a part of every single person. We're born with that. Yes, some people are more aware of it than others. Some people are more sensitive and psychic, if you want to call it that, than others. So they're able to perceive things and see things and know things before they happen.
@@ -3050,7 +3050,10 @@ You know, there's a lot of people who have been predicting doomsday forever, and
 Creates some wonderful fearful things, doesn't it?
 
 [02:46:33] Caller 14:  
-I know, but how come some people are able to just go on, and then some people, when they hear this stuff, they get caught up and they feel paralyzed. Yeah.
+I know, but how come some people are able to just go on, and then some people, when they hear this stuff, they get caught up and they feel paralyzed.
+
+[02:46:40] Art Bell:  
+Yeah.
 
 [02:46:43] James Van Praagh:  
 You know, it really goes into what's going on with themselves. I really believe that. I think there's a macrocosm. I think there's a microcosm, and I think it's reflective of what's going on within themselves, what's their fear base, what's their loving base. Where are they? Where are they at? Consciously, where's their awareness?

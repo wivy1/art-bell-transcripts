@@ -638,7 +638,7 @@ The Miami Herald.
 Miami Herald literally printed a story listing the hospital where I was recuperating. I'm not quite sure why anybody would do that, but that was their call.
 
 [00:27:33] Art Bell:  
-So-
+So, have you-
 
 [00:27:34] Richard C. Hoagland:  
 We had to set up a screening system so that key calls could get through. Apparently, a situation I never had to face before. But in these screened calls, a few days ago, I began getting information from, you know, Native Americans that, "Hey, Hoagie, you've been hit. You know, you were targeted. Somebody don't like you."

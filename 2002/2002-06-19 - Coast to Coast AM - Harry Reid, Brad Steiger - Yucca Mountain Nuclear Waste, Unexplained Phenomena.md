@@ -566,7 +566,13 @@ There is increasing evidence, Brad, with a city about 2,200 feet under the water
 And that's been the subject of you know *Mysteries of Time and Space*, which came out about the same time. That is my second strongest passion. Is worlds upon worlds there were before Adam was? That our civilization has been cyclical. Not only these phenomena we're talking about are cyclical, but our civilization has been cyclical, and that there was, it appears, a race of giants in prehistoric times.
 
 [00:49:07] Art Bell:  
-Okay, what's the giants, huh? What's the best evidence for this kind of claim?
+Okay, what's the- giants, huh?
+
+[00:49:11] Brad Steiger:  
+Mm-hmm.
+
+[00:49:11] Art Bell:  
+What's the best evidence for this kind of claim?
 
 [00:49:16] Brad Steiger:  
 Skeletal remains all over the world of entities 7 to 12 to 18 feet tall, found in when they're digging mines, when they're digging wells, when they're digging walls, they've been found all over the world. All over the world.
@@ -1205,10 +1211,7 @@ I call it technology, but it's you know not technology as we know it.
 No, no. Or he tapped in as we're just talking to that great unconscious which has all secrets.
 
 [01:23:27] Art Bell:  
-Oh, yeah.
-
-[01:23:28] Art Bell:  
-That's right.
+Oh, yeah. That's right.
 
 [01:23:28] Brad Steiger:  
 But he did it.
@@ -2329,10 +2332,10 @@ I don't suppose you make an appearance, even a cameo or whatever, in special, do
 Well, yeah, I would say so.
 
 [02:04:54] Art Bell:  
-Oh, you do. So, as interview style, or yes,
+Oh, you do. So, as interview style, or-
 
 [02:04:59] Brad Steiger:  
-Yes.
+Yes. Yes. Yes.
 
 [02:05:00] Art Bell:  
 Oh, well, that makes it even more and more interesting.
@@ -2574,7 +2577,13 @@ About gosh, I don't know, Senator. It might have been a year ago on Good Morning
 Mean to reduce the impact of radiation?
 
 [02:30:18] Art Bell:  
-To actually reduce, yes, radiation in this material.
+To actually reduce, yes, radiation. Mm-hmm.
+
+[02:30:22] Harry Reid:  
+Yes.
+
+[02:30:22] Art Bell:  
+In this material.
 
 [02:30:23] Harry Reid:  
 There are really some interesting things going on, and that's why I mentioned Domenici and I are going to spend some of our taxpayers' monies during the next couple years to find out about them. They're all- they're- as a result of the Star Wars program, there's been a lot of work done by scientists dealing with accelerators, and they believe that there's every- there's no question in my mind that the scientists are right who say that we no longer have to worry about nuclear waste the way we did in the past because, through the accelerators that have already been developed, you can knock out a lot of the bad things in nuclear waste within a matter of days, not 10,000 years. And so that- we're going to work on that. That's- transmutation is one of the things it's called.

@@ -220,7 +220,13 @@ We don't have them."
 Well, this what do I think this Iran? Now I'm not old. I am. It was way before my time.
 
 [00:17:36] Art Bell:  
-Oh, that's a good question. Iran. Yeah, I think we go to war with Iran.
+Oh, that's a good question. Iran.
+
+[00:17:38] Caller 3 (Jeff):  
+Yeah, I think-
+
+[00:17:38] Art Bell:  
+You think we're going to go to war with Iran?
 
 [00:17:40] Caller 3 (Jeff):  
 I think there's a little bit more of a world consensus with Iran than there was with Iraq, because even France and Germany is on board with Iran, and they were against us with Iraq.
@@ -2498,7 +2504,7 @@ Good morning, gentlemen. I'm interested to know what information you can share w
 Okay, war gaming. Has there been any interference or any observation made at war games?
 
 [02:22:57] Nick Pope:  
-Not as well. No. Hang on. Let me correct that. Yes, of course. There's been a long history of close association between UFO sightings and military bases. In terms of military exercises, yes. I guess the story of Operation Mainbrace in the '50s is fairly well known. That UFOs were detected in a big NATO exercise, and I'm aware of a case more recently involving a British Navy ship, HMS Manchester, which was again on a NATO exercise up, I think, with the Norwegians and some other nations on what's called a JMC, a Joint Maritime Course, the regular naval exercise that NATO does. And again, there were sightings of UFOs there. As to any interference, I'm not aware of that. And as for an actual war zone, of course, I've seen reports in the literature, but I haven't seen any official reports relating to Iraq or the Falklands or anything like that. I mean, I guess the point I would make is, of course, there are an awful lot of things flying around, everything from aircraft to missiles, triple A. So there's kind of a lot of a lot of things in the sky, anyway.
+Not as f- Well, no. Hang on. Let me correct that. Yes, of course. There's been a long history of close association between UFO sightings and military bases. In terms of military exercises, yes. I guess the story of Operation Mainbrace in the '50s is fairly well known. That UFOs were detected in a big NATO exercise, and I'm aware of a case more recently involving a British Navy ship, HMS Manchester, which was again on a NATO exercise up, I think, with the Norwegians and some other nations on what's called a JMC, a Joint Maritime Course, the regular naval exercise that NATO does. And again, there were sightings of UFOs there. As to any interference, I'm not aware of that. And as for an actual war zone, of course, I've seen reports in the literature, but I haven't seen any official reports relating to Iraq or the Falklands or anything like that. I mean, I guess the point I would make is, of course, there are an awful lot of things flying around, everything from aircraft to missiles, triple A. So there's kind of a lot of a lot of things in the sky, anyway.
 
 [02:24:24] Art Bell:  
 All right, good enough. Wildcard line, you're on the air with Nick Pope. Good morning.

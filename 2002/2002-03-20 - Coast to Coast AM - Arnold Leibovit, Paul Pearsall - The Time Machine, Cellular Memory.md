@@ -812,13 +812,25 @@ That's right. That's why I'm so appreciative to have the time to share this beca
 And I'm going to tell you something. As somebody who does a nightly talk show, I'm a little disappointed in some ways in the American media because what I'm finding, and of course I deal with stories, you know, that are out on the edge of every field. Right. I'm finding that I'm getting more interesting current data from the BBC than I am from American major outlets of a similar size. I mean, it's not even a close call. They're all over a lot of stories, and it just I'm kind of sorry I have to go to the BBC to get these things. I wish I could be getting them from CBS and NBC. And
 
 [01:00:24] Paul Pearsall:  
-Well, you're right. They were the first ones to pick this up. There you are. To Oxford to present it. There you are. Over there for four years.
+Boy, you're right, Art. They were the first ones to pick this up.
+
+[01:00:26] Art Bell:  
+There you are.
+
+[01:00:26] Paul Pearsall:  
+To Oxford to present it.
+
+[01:00:27] Art Bell:  
+There you are.
+
+[01:00:27] Paul Pearsall:  
+I'd been over there for four years.
 
 [01:00:29] Art Bell:  
-Yeah.
+Yeah. There, there you are.
 
 [01:00:30] Paul Pearsall:  
-There you are, the first mainland show to cover this topic in any detail with me.
+Yes, this is the first mainland show to cover this topic in any detail with me.
 
 [01:00:35] Art Bell:  
 You're kidding.
@@ -1438,7 +1450,13 @@ It was an image, a perception of the heart. It wasn't something that you would s
 Of course.
 
 [01:39:38] Paul Pearsall:  
-Brilliant, careful researcher. Yes. Again, hundreds upon hundreds of cases, interesting to me and you, clearly, because these were children. These weren't people saying, "I was a form... I was Napoleon in a former life."
+Brilliant, careful researcher.
+
+[01:39:40] Art Bell:  
+Yes.
+
+[01:39:41] Paul Pearsall:  
+Again, hundreds upon hundreds of cases, interesting to me and you, clearly, because these were children. These weren't people saying, "I was a form... I was Napoleon in a former life."
 
 [01:39:51] Art Bell:  
 That's right. I know.
@@ -1585,10 +1603,25 @@ I'll take as many as you can give me. That's incredible. I mean, I yes, I'll tak
 I should finish the tape part because the recipient's father. Then remember, I tried to interview somebody as many people as I could. For the recipient's father of Danielle was a college chemistry professor, and and here's what he said. I'm reading right off the tape a manuscript. Until she got sick, Danielle was what you might call a real hell-raiser. She had been hyperactive all through school until she got really really sick. But after her transplant, she became much quieter and calmer than she ever was before. She said she felt like she had fallen in love with her donor. She had lots of energy, but she was more reflective and introspective somehow. She wanted to get guitar lessons and begin writing songs. That was really not at all like her. She would have made fun of that. When we saw the pictures of her donor, I saw my daughter grab her chest with both hands, smile, and break into tears. It was like she was greeting someone she had known forever. I know this is all weird and stupid stuff. Probably just a real strange string of remarkable coincidences. Coincidences, but it is pretty interesting stuff, isn't it? He asked.
 
 [01:53:51] Art Bell:  
-Interesting. I guess that's mild. Good enough. Yes. You know, then that brings up this question. Somebody asked it on the computer. I've got a computer next to me, and they pepper me with questions. These-that's a lovely story, of course, but not all donors are nice people.
+Interesting.
 
-[01:54:10] Art Bell:  
-Uh-huh. Sometimes donors are really nasty people who get hit by cars, or you know, shot because they were involved in something awful, or you know, who knows why people. And then, and and so, have you run into any cases where the effects, the transference, whatever it is, the consciousness that's transferred is not welcome because the person who made the donation wasn't a good person?
+[01:53:52] Paul Pearsall:  
+I guess that's mild.
+
+[01:53:53] Art Bell:  
+Not good enough. Yes. You know, then that brings up this question. Somebody asked it on the computer. I've got a computer next to me, and they
+
+[01:54:00] Paul Pearsall:  
+Yeah.
+
+[01:54:01] Art Bell:  
+pepper me with questions. These-that's a lovely story, of course, but not all donors are nice people.
+
+[01:54:10] Paul Pearsall:  
+Uh-huh.
+
+[01:54:11] Art Bell:  
+Sometimes donors are really nasty people who get hit by cars, or you know, shot because they were involved in something awful, or you know, who knows why people. And then, and and so, have you run into any cases where the effects, the transference, whatever it is, the consciousness that's transferred is not welcome because the person who made the donation wasn't a good person?
 
 [01:54:40] Paul Pearsall:  
 Sometimes, and it's interesting. Before I answer your question completely, this controversy really came up because they were in some states contemplating that prisoners who had committed pretty bad crimes, if they would donate an organ - not the heart, of course - but an organ, could buy time off their sentence or avoid the death sentence. Then the question became: Would you want the kidney of a mass murderer, for example? Well, when you talk to people who are dying, they'll say, "Give me a kidney."
@@ -2318,7 +2351,13 @@ I think you're right, and I hope I'm not embarrassing Art here, but I do believe
 Oh, wonderful!
 
 [02:39:41] Paul Pearsall:  
-And he's a very careful researcher who has identified what you're talking about in terms of when we fully really concentrate. You know, I always tell my patients that you know you're healthy if you can stop thinking without falling asleep. You know what I mean by that. Yes. And when you do that, the areas of the brain that make you selfish, separate you from other people, shut down, and you feel at one with everything. And I'm sure Art’s show will be will be doing
+And he's a very careful researcher who has identified what you're talking about in terms of when we fully really concentrate. You know, I always tell my patients that you know you're healthy if you can stop thinking without falling asleep. You know what I mean by that?
+
+[02:39:55] Caller 3 (Susan):  
+Yes.
+
+[02:39:55] Paul Pearsall:  
+And when you do that, the areas of the brain that make you selfish, separate you from other people, shut down, and you feel at one with everything. And I'm sure Art’s show will be will be doing
 
 [02:40:06] Caller 3 (Susan):  
 With that

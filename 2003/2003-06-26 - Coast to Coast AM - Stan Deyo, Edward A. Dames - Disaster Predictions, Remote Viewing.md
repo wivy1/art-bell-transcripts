@@ -928,10 +928,22 @@ That's a good start. Yeah, and it's easier to teach children. It's more difficul
 Is it really always a good thing, Ed, to know the future?
 
 [01:29:49] Edward A. Dames:  
-I'm not saying that they should know the future. They need to know where water is. Yeah,
+I'm not saying that they should know the future.
+
+[01:29:51] Art Bell:  
+No, I'm just-
+
+[01:29:51] Edward A. Dames:  
+They need to know where water is.
 
 [01:29:53] Art Bell:  
-I'm just asking you. Oh, I see. You're laying into the practical aspect of it, where you could find water or do other some other thing that would save your own life?
+Yeah, I'm just asking you. Oh, I see. You're laying into the practical aspect of it.
+
+[01:29:57] Edward A. Dames:  
+Yeah.
+
+[01:29:57] Art Bell:  
+Where you could find water or do other some other thing that would save your own life?
 
 [01:30:02] Edward A. Dames:  
 Yeah, or simple things like you know solving a problem, going right brain. I'm working with a very famous scientist in Japan right now, who has hundreds of thousands of young students that he's taught photo reading to, and we're working hand in hand in Japan and in China to teach young people these skills. And I want to do the same thing in America, this is my home country.

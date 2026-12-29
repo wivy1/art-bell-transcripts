@@ -713,7 +713,13 @@ Yeah.
 So if we were to draw a 27-light-year circle around Earth,
 
 [00:29:50] Richard C. Hoagland:  
-That's a lot of stars. Now it was beamed in one direction, and there are. It was a very narrow beam width because the Arecibo telescope has a very narrow beam width, so there wasn't much chance of intercepting any other star in between. I mean, if anybody intercepted this, they were sitting in a spaceship, parked with a little radio receiver, picking it up. Okay. Yes. It's not a. It's not another star system. No, this is about us. Let me finish the point on Cydonia.
+That's a lot of stars. Now it was beamed in one direction, and there are. It was a very narrow beam width because the Arecibo telescope has a very narrow beam width, so there wasn't much chance of intercepting any other star in between. I mean, if anybody intercepted this, they were sitting in a spaceship, parked with a little radio receiver, picking it up. Okay?
+
+[00:30:09] Art Bell:  
+Yes.
+
+[00:30:09] Richard C. Hoagland:  
+It's not a. It's not another star system. No, this is about us. Let me finish the point on Cydonia.
 
 [00:30:14] Art Bell:  
 Yes.

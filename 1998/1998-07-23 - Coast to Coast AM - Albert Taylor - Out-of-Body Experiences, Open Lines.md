@@ -1082,7 +1082,13 @@ Yeah, I got a couple of questions, Doctor Taylor. Ever since I was young, I had 
 Mm-hmm.
 
 [01:23:54] Caller 11 (Dan):  
-And you know during sleep and then I'd just sort of jerk.
+And you know during sleep and
+
+[01:23:58] Albert Taylor:  
+Right.
+
+[01:23:58] Caller 11 (Dan):  
+then I'd just sort of jerk.
 
 [01:24:01] Albert Taylor:  
 Right. Right when you're dropping off to sleep or just waking up.
@@ -1100,7 +1106,19 @@ Oh yeah. I've had that.
 Right. That's related to it.
 
 [01:24:11] Caller 11 (Dan):  
-Oh yes. Definitely. I kind of got sensation that's coming back into my body and it just kind of jerks.
+Oh yeah, that's what I thought.
+
+[01:24:11] Albert Taylor:  
+Definitely.
+
+[01:24:12] Caller 11 (Dan):  
+I kind of got the sensation I was coming back into my body and
+
+[01:24:16] Albert Taylor:  
+Mm-hmm.
+
+[01:24:16] Caller 11 (Dan):  
+it just kind of jerks.
 
 [01:24:17] Albert Taylor:  
 Yeah. Well, then that may very well have been that.
@@ -2897,10 +2915,10 @@ We're like an ongoing accident in the nighttime.
 Yeah. That's well. Accident's the wrong word to use. I pull a gas tanker.
 
 [02:54:40] Art Bell:  
-Oh, I see. Yes.
+Oh, I see.
 
 [02:54:41] Caller 35 (John):  
-So just on the.
+Yeah, so just on the- on the-
 
 [02:54:43] Art Bell:  
 So you try to avoid that word.
@@ -3478,14 +3496,14 @@ So we ought to be able, if they could get her, she get her hands on that. I woul
 [03:15:14] Art Bell:  
 Well, I thought there was a fair amount of evidence, not only that they definitely recorded the transient. You heard the report, but that aircraft that were also in the vicinity ended up reporting electrical difficulties and failed systems.
 
-[03:15:32] Caller 45 (Phil):  
-Was that a military plane that was having a problem? I think it was a P-3
+[03:15:31] Caller 45 (Phil):  
+Yeah, wasn't that a military plane that was having a problem?
 
 [03:15:35] Art Bell:  
-Yeah.
+I think it was a P-3, yeah.
 
 [03:15:36] Caller 45 (Phil):  
-Yeah. See, I think they may have been testing something. The P-3 was supposed to be there, and some maybe something went off course. You maybe something disrupts TWA 800.
+Yeah. See, I think they may have been testing something. The P-3 was supposed to be there, and some maybe something went off course. You know, maybe something disrupted TWA 800.
 
 [03:15:48] Art Bell:  
 Anything's possible.

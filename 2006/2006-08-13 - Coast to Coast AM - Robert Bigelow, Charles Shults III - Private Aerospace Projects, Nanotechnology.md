@@ -507,7 +507,7 @@ Well, wouldn't we almost have to inculcate into such a machine what we know of t
 Well, it would, but understand that a machine that's capable of understanding what those laws mean might decide not to follow them. I think that the only safe way to do it is to incorporate some sort of a dead man switch in it, where you literally can deactivate it remotely.
 
 [01:07:59] Art Bell:  
-Huh. Yeah. But of course, such a machine would be perhaps so bright that it would have a way around that. I mean, it's just - It's a really scary proposition putting that kind of power in a machine's hands.
+Uh-huh. Yeah. But of course, such a machine would be perhaps so bright that it would have a way around that. I mean, it's just - It's a really scary proposition putting that kind of power in a machine's hands.
 
 [01:08:10] Charles Shults III:  
 Yes, it is. But you know, it's like many of the things we do; they creep up on us. We accept a little here and a little there, and before you know it, the full-blown problem is sitting in our laps.

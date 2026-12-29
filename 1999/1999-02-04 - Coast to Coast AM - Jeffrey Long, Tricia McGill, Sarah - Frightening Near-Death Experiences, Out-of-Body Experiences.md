@@ -532,7 +532,13 @@ Strict?
 No.
 
 [00:33:22] Art Bell:  
-No. No. So,
+No.
+
+[00:33:22] Sarah:  
+No.
+
+[00:33:23] Art Bell:  
+So,
 
 [00:33:24] Sarah:  
 Which is a really rather gentle sect, as far as the sects go, I think.

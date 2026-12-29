@@ -109,7 +109,7 @@ I have 16 different mounted posses. I have diving posses. I have executive posse
 All right. Well, one of your detractors, I suppose, is somebody who wrote in The Arizona Republic. I'm sure you've seen the article called "General Arpaio: The Cameras Are Waiting," and the allegation was that in the area where you're now going, according to the author, there is no crime, he says.
 
 [00:07:50] Joe Arpaio:  
-Yeah, we've had 20 murders here in the past year and a half. We just had six murders here in the last six months. In fact, there was a dead body found two days, two nights ago, two blocks from where we're- where I'm talking to you here at our command center. So if, you know, it's 21 murders. It's not a crime problem? I don't know what this guy Montini is talking about.
+Yeah, we've had 20 murders here in the past year and a half. We just had six murders here in the last six months. In fact, there was a dead body found two days, two nights ago, two blocks from where we're- where I'm talking to you here at our command center. So if, you know, 21 murders is not a crime problem, I don't know what this guy Montini is talking about.
 
 [00:08:15] Art Bell:  
 Mm-hmm. All right. Are you presently in your vehicle, or are you in a command center, a building?
@@ -457,7 +457,7 @@ Well, do you think that the supervisors might have looked at what you're doing a
 No, they know. First of all, I have 1,000 detention officers in jail. I have 130 vacancies. I can't use the posse to fill those positions. The posses do not do not replace the deputy. They support the deputies. I still need deputies. I'm short 25 deputies.
 
 [00:25:41] Art Bell:  
-Well, I understand, but I was just talking about their attitude.
+Well, I understand, but I was just talking about their attitude that they-
 
 [00:25:43] Joe Arpaio:  
 Oh, no, they don't even think of it that way. In fact, they never even came out publicly and thanked me for using the posse and saving $8 million last year. But I don't need their thanks. The 1,000 people in jail, I'm saving the county millions and millions and millions of dollars. But I don't need their thanks. The only people that I'm concerned with is the public, the people that I, you know, I took an oath of office to protect and defend.
@@ -891,7 +891,13 @@ Yep. Thank you very much for the call. Wild Card line, you're on the air with Sh
 Oh, this is Bill from Mesa.
 
 [00:49:48] Art Bell:  
-Mesa. Yeah. Mesa, Mesa. All right. Go ahead.
+Mesa?
+
+[00:49:49] Caller 11 (Bill):  
+Yeah.
+
+[00:49:49] Art Bell:  
+Mesa, Mesa. All right. Go ahead.
 
 [00:49:52] Caller 11 (Bill):  
 Yeah, I was like wanted to ask the sheriff what's his opinion of all this network news that he's getting. Do you think it's going to help with his job?

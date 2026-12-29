@@ -1448,7 +1448,13 @@ Yes, and there and some of the microscopic analysis of this shows dried red bloo
 Well, you know, we're beginning to have inhalation anthrax cases that are completely off the wall. I mean, a lady in her mid nineties in rural Connecticut. Give me a break.
 
 [01:35:35] Sean David Morton:  
-She's a Lundgren, I think, or Ottilie Lundgren.
+She's a Lundgren, I think,
+
+[01:35:37] Art Bell:  
+Yes.
+
+[01:35:37] Sean David Morton:  
+Or Ottilie Lundgren.
 
 [01:35:38] Art Bell:  
 Poor lady. Yes, and others, you know, who have had no contact. It just doesn't make sense.

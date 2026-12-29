@@ -952,11 +952,14 @@ You know you can.
 [01:33:10] Dannion Brinkley:  
 But what I mean is, but we're going to get to talk to people. People are going to ask questions.
 
+[01:33:14] Art Bell:  
+That's right. That's right.
+
 [01:33:15] Dannion Brinkley:  
-That's right.
+Okay.
 
 [01:33:16] Art Bell:  
-That's right. Okay, could it happen that you apparently heartbells suck someday?
+Could it happen that you apparently heartbells suck someday?
 
 [01:33:20] Dannion Brinkley:  
 Oh, it's there now. Look at remote viewing. Look at what's happening with remote. We're remote healing. Look at the work that Raymond Moody's doing in studies of psychomanteums and the ancient Greek oracles. Look at the work that that regression therapy as a therapeutic modality is into place, and the results of that in dealing with chronic psychological problems. The fact that you had a past life that's possibly affecting this. The work that Brian Weiss is doing. Look at what James and Sally Redfield are doing. I mean, these are like good friends of mine. Look at Larry Dossey putting prayer and medicine back in the earth. Oh, it's true.

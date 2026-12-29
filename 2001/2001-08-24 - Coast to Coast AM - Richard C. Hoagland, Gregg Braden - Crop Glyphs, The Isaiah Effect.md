@@ -767,7 +767,13 @@ If you look at the dots under the hominid in the glyph version, there are three 
 Right,
 
 [00:33:23] Richard C. Hoagland:  
-Then it would be Mercury, Venus. Then you get three of them. Normally people are saying, okay, you got Earth, Mars, and Jupiter. Right. And the four dots around it represent the four moons, the Galilean moons. Then you have Saturn, Uranus, Neptune, and Pluto. I have a little different take. All right. If this in fact is past if it's ancient stuff, if the primitive hominid face. Remember the primitive face, Art?
+Then it would be Mercury, Venus. Then you get three of them. Normally people are saying, okay, you got Earth, Mars, and Jupiter.
+
+[00:33:31] Art Bell:  
+Right.
+
+[00:33:31] Richard C. Hoagland:  
+And the four dots around it represent the four moons, the Galilean moons. Then you have Saturn, Uranus, Neptune, and Pluto. I have a little different take. All right. If this in fact is past if it's ancient stuff, if the primitive hominid face. Remember the primitive face, Art?
 
 [00:33:51] Art Bell:  
 No question.
