@@ -682,13 +682,7 @@ Well, the well-dressed man of the future may not be dressed at all.
 Well, that's right. So the movies always had it a little backwards. Fascinating. Now, how far out on the horizon, if nanotechnology comes along, well, and it seems to be doing that, how far out on the horizon might some of this really begin to manifest itself? Invisibility, for example?
 
 [00:54:32] Michio Kaku:  
-Okay. Well, the key to creating flexible materials, different shapes that can change, different colors would be nanotechnology. Another application of nanotechnology is teleportation.
-
-[00:54:46] Art Bell:  
-Aha!
-
-[00:54:47] Michio Kaku:  
-And now we're getting into the big leagues.
+Okay. Well, the key to creating flexible materials, different shapes that can change, different colors would be nanotechnology. Another application of nanotechnology is teleportation. Aha! And now we're getting into the big leagues.
 
 [00:54:49] Art Bell:  
 I just read the book Jumper.

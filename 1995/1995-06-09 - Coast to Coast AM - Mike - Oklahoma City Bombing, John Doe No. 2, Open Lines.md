@@ -348,7 +348,7 @@ Just hours ago.
 Yes, sir.
 
 [00:28:20] Art Bell:  
-How many witnesses altogether, Mike, have identified this man the way you suggest he's been identified? You know, in large lineups.
+Mm-hmm. How many witnesses altogether, Mike, have identified this man the way you suggest he's been identified? You know, in large lineups.
 
 [00:28:33] Mike:  
 I'd say at least three that have been able to come on camera or willing to come on camera. Both, you know, unidentified, of course. There have been others that have not wanted to come on camera at all, and we, of course, protect their identity.
@@ -2599,7 +2599,13 @@ Oh, and what were those?
 Well, for one thing, when he was talking about John Doe number three,
 
 [02:47:24] Art Bell:  
-Oh, I kind of drew that out of him. In other words, he did say yes that there was a conversation between what their suspect John Doe number two and somebody else of Arabic, parent Arabic, or foreign descent, and that they spoke in a foreign language. Correct.
+Oh, I kind of drew that out of him. In other words, he did say yes that there was a conversation between what their suspect John Doe number two and somebody else of Arabic, apparent Arabic, or foreign descent,
+
+[02:47:37] Caller 30:  
+Okay.
+
+[02:47:37] Art Bell:  
+And that they spoke in a foreign language. Correct?
 
 [02:47:40] Caller 30:  
 Okay. The next thing is something that just doesn't make sense. Now, in Oklahoma, almost everybody's part American Indian. The FBI sketches of John Doe number two have definitely straight hair, and he appears to be at least partially American Indian. The guy they're talking about, there's no resemblance. The hair is different. It's curly. It's a coarser texture. It doesn't match.
@@ -2710,10 +2716,10 @@ Well, now, that's- you know, that's what I told- the, the facts are that it wasn
 Clinton wants to get this meeting at a senior citizens rally. That could get pretty ugly.
 
 [02:57:01] Art Bell:  
-Well, that'd be all right. That'd be all right. I'd love seeing both in a forum where-
+Well, that'd be all right. That'd be all right. I'd- I'd love to see them both in a forum where they-
 
 [02:57:05] Caller 31:  
-They- it'd be a setup.
+It'd be- it'd be a setup.
 
 [02:57:07] Art Bell:  
 Well, we'll see. Yeah, I'm- either way, I'm going to look forward to it. And as I said, try and catch Newt Gingrich Sunday on Meet the Press. He's a very bright guy. Now, maybe he'll fall down on his- you know, won't live up to his billing. But I would say to all of you who want to know about Gingrich, watch him on Meet the Press this Sunday, and watch him under pressure and see how he does. And I will be too. And we'll, you know, we'll see what we think.
@@ -3445,7 +3451,13 @@ And I did it back when it was real gravel.
 Oh, really? Wow!
 
 [03:27:47] Art Bell:  
-Yeah. Anyway, so I know where you are up there in the middle of nowhere. What's going on? What's going on?
+Yeah. Anyway, so I know where you are up there in the middle of nowhere. What's going-
+
+[03:27:52] Caller 45 (Christopher):  
+Oh, wow!
+
+[03:27:53] Art Bell:  
+What's going on?
 
 [03:27:53] Caller 45 (Christopher):  
 Anyways, what I was calling about is to just let you know that I can pick you up every night on KOMO.

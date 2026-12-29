@@ -3187,10 +3187,16 @@ And most of the people disagreed with the opening of the seal hunt in the ice fl
 Well, I guess we're not really loved up there a whole lot, huh?
 
 [03:26:16] Caller 33 (Jonathan):  
-Oh no, you guys are liked. It's just that it seems that like all of us Canadians know tons of stuff about America, yet most Americans don't.
+Oh no, you guys are liked. It's just that it seems that like all of us Canadians know tons of stuff about America.
+
+[03:26:24] Art Bell:  
+And Americans don't-
+
+[03:26:24] Caller 33 (Jonathan):  
+Yet most Americans seem-
 
 [03:26:26] Art Bell:  
-Why do you think that is, anyway?
+No, I- I- why do you think that is, anyway?
 
 [03:26:28] Caller 33 (Jonathan):  
 I don't know.

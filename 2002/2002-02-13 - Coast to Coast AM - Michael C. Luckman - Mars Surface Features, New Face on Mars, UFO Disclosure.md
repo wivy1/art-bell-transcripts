@@ -1791,7 +1791,13 @@ Yeah. So I called Art
 King Face, I think, Crown Face. Yeah.
 
 [01:51:23] Richard C. Hoagland:  
-I called Art, and I kind of didn't tell him what I saw. I wanted him to find it for himself, and he didn't tell me. I had to hear this on the air that he's getting a lot of fast blasts of other people around the country. That's the beauty of this audience who are seeing it. So I now have my independent confirmation. I'm not crazy, and I'm seeing what I'm seeing. And to me,
+I called Art, and I kind of didn't tell him what I saw. I wanted him to find it for himself, and he didn't tell me. I had to hear this on the air that he's getting a lot of fast blasts of other people around the country. That's the beauty of this audience who are seeing it.
+
+[01:51:39] Art Bell:  
+All right.
+
+[01:51:39] Richard C. Hoagland:  
+So I now have my independent confirmation. I'm not crazy, and I'm seeing what I'm seeing. And to me,
 
 [01:51:45] Art Bell:  
 All right. Describe what you're seeing.
@@ -1920,10 +1926,40 @@ Well, did you see it, or did someone bring it to your attention?
 Yeah, no, no, I saw it myself. I saw it myself, and I think it's highly significant.
 
 [01:53:40] Richard C. Hoagland:  
-Why don't you think? Why don't in your blurb on your website? Why don't you make you know any kind of mention of it then? Because this is the significance. One face you can dismiss, but a composite species consistent with the other face at Cydonia relating to somebody tinkering with the human species, doing what Sitchin and others have talked about.
+Why don't you think? Why don't in your blurb on your website? Why don't you make you know any kind of mention of it then? Because this is the significance. One face you can dismiss, but a composite species consistent with the other face
+
+[01:53:54] Art Bell:  
+Yeah.
+
+[01:53:54] Richard C. Hoagland:  
+at Cydonia
+
+[01:53:55] Art Bell:  
+Yeah.
+
+[01:53:55] Richard C. Hoagland:  
+relating to somebody tinkering with the human species,
+
+[01:54:00] Art Bell:  
+Mm-hmm.
+
+[01:54:00] Richard C. Hoagland:  
+doing
+
+[01:54:01] Michael C. Luckman:  
+Yeah.
+
+[01:54:01] Richard C. Hoagland:  
+what Sitchin and others have talked about.
 
 [01:54:03] Michael C. Luckman:  
-Yeah, yeah. No, Tom and I have discussed the second face, and Tom and I have discussed the second face, and he believes, as apparently you do, that it definitely adds. You know, from a technical standpoint, it definitely adds to the fact that it has to be artificial.
+Yeah, yeah. No, Tom and I have discu- have discussed the second face.
+
+[01:54:05] Richard C. Hoagland:  
+That's the key excitement here. Huh?
+
+[01:54:08] Michael C. Luckman:  
+And Tom and I have discussed the second face, and he believes, as apparently you do, that it definitely adds. You know, from a technical standpoint, it definitely adds to the fact that it has to be artificial.
 
 [01:54:20] Art Bell:  
 Well, yeah, when you when the possibility of this occurring by chance in two separate locations-

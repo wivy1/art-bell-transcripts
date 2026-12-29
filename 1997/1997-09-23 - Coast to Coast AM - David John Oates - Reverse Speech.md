@@ -1401,7 +1401,13 @@ Well, they can't. They had no basis, and they were essentially saying that I, th
 I see.
 
 [00:59:40] David John Oates:  
-I told them that they were not the great person they thought they were. The woman claimed I insulted her and was rude and unsympathetic.
+I told them that they were not the great person they thought they were. The woman claimed I insulted her and was rude and
+
+[00:59:48] Art Bell:  
+I see.
+
+[00:59:48] David John Oates:  
+and unsympathetic.
 
 [00:59:50] Art Bell:  
 When we come back, we're at the bottom of the hour. I would like to hear what the judge had to say about that one.
@@ -2829,7 +2835,13 @@ Then we're done. And the purpose of this test is very simply to discount the ide
 Yes, of course.
 
 [02:05:08] David John Oates:  
-Reverse speech is real and it does exist, and I think we can disprove projection fairly, fairly easily. One of the reasons why I'm doing this is a major university in Australia has just come out with a report on reverse speech, and it's the first negative report to be issued yet. And which most and most of the reports and independent studies have all been very positive to reverse speech. But they're claiming that it is through suggestion only that people hearing the phrases. So we intend to combat that and do our official test of our own. We've got two universities in San Diego who have agreed to run it, and this is the first of it. So we have one last example left. And this is a musical piece. And does this say, "Wolf in white van, you're a quiet man," or that's vets still in Nam. And again. And forwards.
+Reverse speech is real and it does exist, and I think we can disprove projection fairly, fairly easily. One of the reasons why I'm doing this is a major university in Australia has just come out with a report on reverse speech, and it's the first negative report to be issued yet. And which most and most of the reports and independent studies have all been very positive to reverse speech. But they're claiming that it is through suggestion only that people hearing the phrases. So we intend to combat that and do our official test of our own. We've got two universities in San Diego who have agreed to run it, and this is the first of it.
+
+[02:05:49] Art Bell:  
+All right.
+
+[02:05:49] David John Oates:  
+So we have one last example left. And this is a musical piece. And does this say, "Wolf in white van, you're a quiet man," or that's vets still in Nam. And again. And forwards.
 
 [02:06:24] Art Bell:  
 Okay. Well, good luck to them because I couldn't get that one.
@@ -2958,7 +2970,7 @@ How many floors up were you?
 Only one, but you know, I don't want to even fall one. You know, my daughter just fell off a brick wall.
 
 [02:15:41] Art Bell:  
-Oh no! I can almost see the headline now: Reverse Speech Guru breaks neck in shortfall from balcony.
+Oh no! I can almost see the headline now: Reverse Speech Guru breaks neck in short fall from balcony.
 
 [02:15:48] David John Oates:  
 Right, yeah. Well, I didn't have any security people with me on that night, and knowing you know, I wasn't going to pat him down myself.
@@ -3159,7 +3171,13 @@ Well, Australia has a different moral standard than America. The bigger and loud
 The more beer you can drink, the more votes you can get. All right.
 
 [02:27:09] David John Oates:  
-But he actually ran for election this time on the basis that he'd given up drinking. So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
+But he actually ran for election this time on the basis that he'd given up drinking.
+
+[02:27:15] Art Bell:  
+I see.
+
+[02:27:16] David John Oates:  
+So he just won, and someone, a reporter, sarcastically asked him, "Well, how do you plan to celebrate?" And this was his answer.
 
 [02:27:22] Unknown Speaker 14 (recording):  
 Thank you, then. What is your celebration plan now?

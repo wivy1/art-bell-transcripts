@@ -976,10 +976,10 @@ All right.
 The biggest river in the state of Texas that I guess you might say is the Red River. This Elm Creek is a branch off of the Red River of the state of Texas.
 
 [01:13:12] Art Bell:  
-Okay. That's the only sound? Actually, you heard that scream sound, but other than that, you heard a growling. Well, you would describe as Art.
+Okay. That's the only sound? Actually, you heard that scream sound, but other than that, you heard a growling? Well, you would describe as-
 
 [01:13:23] Bugs:  
-I don't know whether it was a growling or a rustling or something, but something got our attention in those bushes.
+Art, I don't know whether it was a growling or a rustling or something, but something got our attention in those bushes.
 
 [01:13:32] Art Bell:  
 Now, when they moved, you said they moved on two feet, or seemed to walk on two feet, hunched over or straight up.

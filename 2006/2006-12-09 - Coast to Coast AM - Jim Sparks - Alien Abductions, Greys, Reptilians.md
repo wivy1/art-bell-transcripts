@@ -190,10 +190,10 @@ Well, some propose that I know that there will be a great cataclysmic shift, whi
 All right. What percentage of your abductions do you think you recall?
 
 [00:30:15] Caller 2:  
-I would say probably about 15 to 20%. I'm sure it's happened so many times that I can't recall, and I've had I've been lucky enough to recall some of them. But I think most of the time my the slate is wiped clean, and I'm not intended to remember. No. Okay.
+I would say probably about 15 to 20%. I'm sure it's happened so many times that I can't recall, and I've had I've been lucky enough to recall some of them. But I think most of the time my the slate is wiped clean, and I'm not intended to remember. Nor, nor-
 
-[00:30:32] Art Bell:  
-All right. Well, listen. Thank you very much. The difference with the guest I have coming on tonight, one, he has no reason, no motivation to be telling the story he's going to tell at all tonight. He's financially well off. He was successful in business, and then boom, all of this came out of nowhere. And the other difference is he recalls about vividly about 90% of the abduction procedures that were done, and what the creatures looked like, and all the rest of it. So it should be a very instructive evening. Let's go to Tacoma, Washington, and Melvin. You're on the air, Melvin.
+[00:30:31] Art Bell:  
+Okay. All right. Well, listen. Thank you very much. The difference with the guest I have coming on tonight, one, he has no reason, no motivation to be telling the story he's going to tell at all tonight. He's financially well off. He was successful in business, and then boom, all of this came out of nowhere. And the other difference is he recalls about vividly about 90% of the abduction procedures that were done, and what the creatures looked like, and all the rest of it. So it should be a very instructive evening. Let's go to Tacoma, Washington, and Melvin. You're on the air, Melvin.
 
 [00:31:16] Caller 3 (Melvin):  
 Yes. How you doing?
@@ -223,7 +223,13 @@ You know, that's true.
 You know, why wouldn't we think we went went to Mars already? You know what I mean?
 
 [00:32:05] Art Bell:  
-Well, none that claimed that we actually did it. Right. Exactly. We've seen plenty of science fiction, and we've been to Mars and well beyond, sir. But you know, I'm sorry, I don't. How old are you?
+Well, none that claimed that we actually did it.
+
+[00:32:08] Caller 3 (Melvin):  
+Right, exactly, but-
+
+[00:32:08] Art Bell:  
+We've seen plenty of science fiction, and we've been to Mars and well beyond, sir. But you know, I'm sorry, I don't. How old are you?
 
 [00:32:16] Caller 3 (Melvin):  
 I'm 35.
@@ -1613,7 +1619,13 @@ Here's what you do. I know we're running out of time. I didn't mean to cut you. 
 No, I finished my statement. Yes.
 
 [03:09:27] Jim Sparks:  
-Just a hint on one of the things that can be done. Why are those people? This is coming from again. Let's say higher minds. I don't want to say bigger minds that can simulate more data than than I can, than we can, and understand it and process it, come up with solutions. Why are those people doing that? You have to ask yourself survival. So, what would it take for them to be somewhere else? Money. Okay. So, if if for example, silly, and you know what, and their business practices that were related to me seems so silly and stupid. Like I said, some of the things they talk about are so corny. But then I start thinking about it, and I over weeks and months and sometimes years, and I go, man, that's the answer. Because let's say I'm a landlord in Central or South America, so to speak. I'm a and I've got I control 500 million acres of rainforest. I'm just making something up, okay? Now this is my land, okay? I'm the government. I'm this. I'm that. I'm whatever. What would be the wildest hopes and dreams that I think that I money that I can get for this property, this resource?
+Just a hint on one of the things that can be done. Why are those people? This is coming from again. Let's say higher minds. I don't want to say bigger minds that can simulate more data than than I can, than we can, and understand it and process it, come up with solutions. Why are those people doing that? You have to ask yourself survival. So, what would it take for them to be somewhere else? Money.
+
+[03:09:53] Art Bell:  
+Money.
+
+[03:09:54] Jim Sparks:  
+Okay. So, if if for example, silly, and you know what, and their business practices that were related to me seems so silly and stupid. Like I said, some of the things they talk about are so corny. But then I start thinking about it, and I over weeks and months and sometimes years, and I go, man, that's the answer. Because let's say I'm a landlord in Central or South America, so to speak. I'm a and I've got I control 500 million acres of rainforest. I'm just making something up, okay? Now this is my land, okay? I'm the government. I'm this. I'm that. I'm whatever. What would be the wildest hopes and dreams that I think that I money that I can get for this property, this resource?
 
 [03:10:39] Jim Sparks:  
 Simple, double what they want. Double it, buy it, double it.

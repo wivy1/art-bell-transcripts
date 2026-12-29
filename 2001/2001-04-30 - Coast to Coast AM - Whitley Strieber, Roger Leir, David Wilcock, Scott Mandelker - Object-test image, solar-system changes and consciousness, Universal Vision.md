@@ -368,7 +368,13 @@ I have, Art. I have what's left.
 What's left?
 
 [00:29:00] Whitley Strieber:  
-He brought us one, anyway- he talks about X-ray diffraction- that we tested in an X-ray diffraction device for 24 hours, and the device could not pick up its existence at all, and yet we knew it was iron because we had done an SEM, used a scanning electron microscope on it.
+He brought us one, anyway- he talks about X-ray diffraction- that we tested in an X-ray diffraction device for 24 hours, and the device could not pick up its existence at all.
+
+[00:29:19] Art Bell:  
+What?
+
+[00:29:19] Whitley Strieber:  
+And yet we knew it was iron because we had done an SEM, used a scanning electron microscope on it.
 
 [00:29:29] Art Bell:  
 Right.
@@ -449,7 +455,7 @@ You are right. There have been problems.
 All I'm asking is: will it? Will this object be safe?
 
 [00:33:47] Whitley Strieber:  
-I don't know the answer. You?
+I don't know the answer. Do you, Roger?
 
 [00:33:48] Roger Leir:  
 No, I don't either. But I know the, you know, individual is well aware of potentiality. So-

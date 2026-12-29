@@ -251,7 +251,13 @@ Yeah yeah they're they're the greats, all right.
 And so in working with them and in going out and meeting some very credible witnesses, such as you know state troopers people who are professional, you know, wildlife officers-and know what big game looks like-and when they tell you they saw a creature that is man-like, it's hair-covered, it smelled bad, it was, you know, standing on the road in front of their patrol car, and they could clearly see the eyes and the intelligence in the eyes, but they knew it wasn't a bear and they knew it wasn't human. That I tend to believe a guy who's been a state trooper for 20 years telling me this-he's got nothing to gain by it. You know what I mean?
 
 [00:47:05] Art Bell:  
-I too tend to absolutely believe them. They're trained observers. Yes. However, Peter, there is another part of me that is concerned that we don't have any hard evidence yet.
+I too tend to absolutely believe them. They're trained observers.
+
+[00:47:10] Peter von Puttkamer:  
+Yeah.
+
+[00:47:10] Art Bell:  
+However, Peter, there is another part of me that is concerned that we don't have any hard evidence yet.
 
 [00:47:18] Peter von Puttkamer:  
 Sure.
@@ -260,13 +266,28 @@ Sure.
 There, there might be some hair that somebody's analyzed. There might be this or that. But, you know, we by now it seems to me in the hunt for Bigfoot, we ought to have, we ought to have a dead Bigfoot,
 
 [00:47:31] Peter von Puttkamer:  
-Right.
-
-[00:47:32] Art Bell:  
-Well, of course.
+Right. Well, of course.
 
 [00:47:33] Art Bell:  
-Unless unless Peter, they're not fully in. I how would I put it? Fully in this dimension is that a way to put it?
+Unless-
+
+[00:47:34] Peter von Puttkamer:  
+Yeah.
+
+[00:47:35] Art Bell:  
+Unless, Peter,
+
+[00:47:36] Peter von Puttkamer:  
+Mm-hmm.
+
+[00:47:37] Art Bell:  
+they're not fully in- I- how would I put it? Fully in this dimension?
+
+[00:47:42] Peter von Puttkamer:  
+Yeah.
+
+[00:47:42] Art Bell:  
+Is that a way to put it?
 
 [00:47:43] Peter von Puttkamer:  
 Yes, there is. There is a I would say a following, a group of the Bigfoot believers that you know would put him into, you know, another dimension. I tend to certainly all the old time hunters I was with believed in very much bigfoot on the ground and a flesh and blood creature, and people like Peter Byrne, you know, who you know began hunting the yeti with Tom Slick in 1956 in Nepal. And this guy is a professional game hunter, and he's hunted tigers and elephants in India. And you know, he has an explanation, you know, and he talks about big animals, of course, particularly in the tropics. Just you know, after four or five days, they're basically gone, and even the bones are broken down within a year and eaten by you know rodents and everything else. So you know, you don't find skeletons of black bears in the forest. People don't you don't find skeletons of big predators.
@@ -629,7 +650,13 @@ All right, look. You just said something. We have to follow up right away. Yes, 
 Well, we of course you know as we as I said we we were we're looking for very very huge creatures as were the original explorers. I mean, they went there. Yes, they went there to gather plants. They went there to mark the boundaries. But they also were looking and expecting dinosaur-like creatures when they got to the top. When we got to the top, what we found was one of the most amazing landscapes on the planet. It was described by the explorers as a fantasy land. It's like a set from Star Trek. There's windswept geological formations that look like predatory dinosaurs, among other things, incredible creatures and shapes, and even as you scale, and all the time as you're climbing up, the Indians are telling you, you know, if you're talking, I'm a director and I'm yelling at my crew or something, and and they're going, you know, the native people are getting upset because you're upsetting the spirits on this mountain, and they don't want to. And
 
 [01:31:03] Art Bell:  
-And again, so the audience understands. Yeah. When you say the top, you're talking about an elevation of 9,000 plus feet.
+And again, so the audience understands.
+
+[01:31:05] Peter von Puttkamer:  
+Yeah.
+
+[01:31:05] Art Bell:  
+This- when you say the top, you're talking about an elevation of 9,000 plus feet. Is that correct?
 
 [01:31:11] Peter von Puttkamer:  
 That's right.
@@ -883,7 +910,19 @@ Of course,
 We're looking for things that are like planet Earth. But the fascinating thing is, and this is the great lesson of our search, and it's the great lesson of the explorers' search, is that you go looking for dinosaurs and you find a lost world. All right, but it's completely unexpected.
 
 [01:51:33] Art Bell:  
-No, no, no. This is really a big discovery. Yeah. So, so she's. When will the next expedition possibly occur?
+No, no, no. This is
+
+[01:51:34] Peter von Puttkamer:  
+Yeah.
+
+[01:51:34] Art Bell:  
+really a big discovery.
+
+[01:51:36] Peter von Puttkamer:  
+Yeah.
+
+[01:51:37] Art Bell:  
+So, so she's- When, when will the next expedition possibly occur?
 
 [01:51:44] Peter von Puttkamer:  
 Well, she's. I'm hoping that it's going to be within the next six months. I mean, I know.
@@ -1190,7 +1229,13 @@ And they just sort of get put up on the shelf because they simply can't be expla
 Right. Well.
 
 [02:23:37] Art Bell:  
-So, I mean, if you're a person who's collected a sample like this, and you send it off to the lab, I've had this done myself, and I know, and you get an anomalous result of some sort, it doesn't mean that you just stumbled into the Holy Grail because they simply say, well, it's not of this earth, or we don't know, or whatever. Yeah. But that then it gets put up on the shelf.
+So, I mean, if you're a person who's collected a sample like this, and you send it off to the lab, I've had this done myself, and I know, and you get an anomalous result of some sort, it doesn't mean that you just stumbled into the Holy Grail because they simply say, well, it's not of this earth, or we don't know, or
+
+[02:23:56] Peter von Puttkamer:  
+Yeah.
+
+[02:23:56] Art Bell:  
+whatever. But that then it gets put up on the shelf.
 
 [02:24:00] Peter von Puttkamer:  
 Yeah, doesn't fit the criterion. Well, certainly as far as Bigfoot, you know, it is. It does cross over with a lot of other stories and legends. Certainly in Quebec, you know, you've got loup-garou. It's a werewolf, you know, belief, and in South America, you know, one of the theories about the Deeds, these Bigfoot-like creatures that are said to be down there, that they get stories about giant sloths, and these creatures get mixed up. That there's a, you know, giant sloths were 15 to 20 feet high. They're even bigger than Bigfoot, and 5,000 pounds. pounds.
@@ -1325,10 +1370,10 @@ Okay, whether they could even survive outside of this little environment that th
 Yeah, they might speed up in light or something like that. You know, I mean, that would be the horror story part of it. It would be sort of like gray goo kind of a scenario with the nanotechnology, you know.
 
 [02:37:35] Art Bell:  
-Okay, Peter. Again, of course, you can't bring samples out, but I wonder if in this next expedition, the one funded by NASA, they would bring-I would think-they would very much want to bring some of these microbes that eat silica back.
+Okay, Peter. Again, of course, you can't bring samples out, but I wonder if in this next expedition, the one funded by NASA, they would bring-I would think-they would very much want to bring some of these microbes that eat silica back. Yes?
 
-[02:37:51] Peter von Puttkamer:  
-Yes. Sure. I mean, it's going to be tested, and you know, I would say-I mean, I could ask Hazel some more about this, but I mean, they-you know-rock-eating bacteria exist all over the planet. I mean, we're surrounded by it, and you know it hasn't killed us off yet. And I mean, there's a lot more organic things in our environment that are much more dangerous than something like this. Even man-made things in our environment, such as secondhand smoke and asbestos in buildings and environmentally, you know, hazardous buildings with new building materials.
+[02:37:53] Peter von Puttkamer:  
+Sure. I mean, it's going to be tested, and you know, I would say-I mean, I could ask Hazel some more about this, but I mean, they-you know-rock-eating bacteria exist all over the planet. I mean, we're surrounded by it, and you know it hasn't killed us off yet. And I mean, there's a lot more organic things in our environment that are much more dangerous than something like this. Even man-made things in our environment, such as secondhand smoke and asbestos in buildings and environmentally, you know, hazardous buildings with new building materials.
 
 [02:38:36] Art Bell:  
 Peter, we've got to stop there. We're absolutely out of time. Your special December 10, Animal Planet, 8 p.m. local time. Everybody, watch it. If you're not interested from what you've heard, then you just weren't listening. Peter, thank you for being on the program.

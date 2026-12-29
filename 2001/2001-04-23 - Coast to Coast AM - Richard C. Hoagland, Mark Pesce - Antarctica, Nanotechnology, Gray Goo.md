@@ -335,7 +335,19 @@ And why won't we say what's wrong with these people that are coming back?
 Exactly.
 
 [00:20:10] Art Bell:  
-All right, everybody, hold on. So you see what I mean when I say something is really wrong at the bottom of the world. I think if you follow the trail, and you're welcome to, we'll give you some websites. You'll find out yourself. I'm Art Bell. Once again, here's Richard C. Hoagland. Richard, the stories that have been coming out of the Antarctic have been incredibly inconsistent. Doctor sick. Then there was a story saying doctor passed a gallstone. He's okay. Yep. But now we have to go down for another reason. The mission changes, and then the number of people that are supposedly ill goes from one to four to five, and now we find out a total of 11 or 12 are coming out. I mean, it's unheard of. Something absolutely is happening now. Dan in Dallas, Texas, obviously thinks the way you do. He Fast Blasts me the following: "It's a cover story. They found proof of ETs."
+All right, everybody, hold on. So you see what I mean when I say something is really wrong at the bottom of the world. I think if you follow the trail, and you're welcome to, we'll give you some websites. You'll find out yourself. I'm Art Bell. Once again, here's Richard C. Hoagland. Richard, the stories that have been coming out of the Antarctic have been incredibly inconsistent. Doctor sick. Then there was a story saying doctor passed a gallstone.
+
+[00:20:40] Richard C. Hoagland:  
+Yep.
+
+[00:20:41] Art Bell:  
+He's okay.
+
+[00:20:42] Richard C. Hoagland:  
+Yep.
+
+[00:20:43] Art Bell:  
+But now we have to go down for another reason. The mission changes, and then the number of people that are supposedly ill goes from one to four to five, and now we find out a total of 11 or 12 are coming out. I mean, it's unheard of. Something absolutely is happening now. Dan in Dallas, Texas, obviously thinks the way you do. He Fast Blasts me the following: "It's a cover story. They found proof of ETs."
 
 [00:21:12] Richard C. Hoagland:  
 Well, I don't know whether I'd say ETs, but I think they found proof of a former epoch of human high-tech civilization.
@@ -2144,7 +2156,7 @@ Yes, this is Jim in L.A., 640 KFI area.
 That's the way. I love people doing promos for their radio stations. Everybody do it. All right, go ahead, sir.
 
 [02:27:39] Caller 3 (Jim):  
-Yeah. Oh, good to have you back. All right, Mark. I was wondering. I was at Disneyland with my wife. Well, this is back in the early '70s, and at their, I guess they call it the Haunted Castle, where they have these holograms or whatever you call them.
+Yeah. Oh, good to have you back, Art. Mark, I was wondering. I was at Disneyland with my wife. Well, this is back in the early '70s, and at their, I guess they call it the Haunted Castle, where they have these holograms or whatever you call them.
 
 [02:27:55] Mark Pesce:  
 Yes.
@@ -2561,7 +2573,13 @@ Legos, huh? Legos. All right. Listen, Mark, we're at a junction point where I al
 Los Angeles.
 
 [02:59:52] Art Bell:  
-You're in L.A. I am. All right. I always ask my guests right here whether they want to do the final hour or they've done too much and they're ready to rest. You don't sound ready to rest.
+You're in L.A.
+
+[02:59:53] Mark Pesce:  
+I am.
+
+[02:59:53] Art Bell:  
+All right. I always ask my guests right here whether they want to do the final hour or they've done too much and they're ready to rest. You don't sound ready to rest.
 
 [03:00:03] Mark Pesce:  
 No, you've got my wheels turning.

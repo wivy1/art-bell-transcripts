@@ -1127,7 +1127,13 @@ You think you saw Bigfoot?
 I know I did.
 
 [01:35:10] Art Bell:  
-Robert, any questions for Jeff? Oh, I see what happened. All right, we've lost Robert. All right, we'll listen, Jeff. Thank you. I can't thank you enough for coming on the air. Very brave of you to come on the air. Thank you so much.
+Robert, any questions for Jeff? Oh, I see what happened. All right, we've lost Robert. All right, well, listen, Jeff.
+
+[01:35:18] Jeff:  
+Okay.
+
+[01:35:18] Art Bell:  
+Thank you. I can't thank you enough for coming on the air. Very brave of you to come on the air. Thank you so much.
 
 [01:35:24] Jeff:  
 Art, it's been a pleasure. Thank you very much.

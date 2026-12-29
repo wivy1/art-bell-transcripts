@@ -1816,7 +1816,13 @@ I saw him recently, and though he looked frail, he looked like he was hanging in
 Oh, he's wonderful. His sense of humor is as dry a wit as ever.
 
 [02:27:18] Art Bell:  
-He's in, of course, Sri Lanka. Yes. Do you communicate with him at all?
+He's in, of course, Sri Lanka.
+
+[02:27:20] H. Paul Shuch:  
+Yes.
+
+[02:27:21] Art Bell:  
+Do you communicate with him at all?
 
 [02:27:22] H. Paul Shuch:  
 We email. I've never had a chance to actually visit him. I'd like to get to Colombo someday, but it's kind of off the beaten path.
@@ -1921,10 +1927,19 @@ Hi, Andy.
 Good, doctor. I got a question. About eight years ago, I was listening to a radio show. This was when I lived in Michigan, and the subject was UFOs, and they were talking about how if extraterrestrials at all picked up anything, they would pick up signals that we put out like 40 and 50 years ago, like say old episodes of Lucy or old war news thing. Have you heard anything like that?
 
 [02:36:14] H. Paul Shuch:  
-Oh yes, Andy. Absolutely. There's been a lot of speculation that civilizations out 40, 50 light years away might be watching our early television broadcasting. I don't completely believe that, and I'll tell you why. Through the interstellar medium, what survives is the carrier. What's lost is the intelligence. So, what they will be able to detect is that yes, we use radio or we use television. But in terms of information content and in terms of being able to actually watch the shows, highly unlikely. Granted, there may be more advanced civilizations out there with technology that we can't begin to imagine. But at least in terms of technology that we can predict, Andy, it's very unlikely that they'll be able to watch our programs. Maybe that's a good thing because if they only see a carrier, they will assume it's intelligent. If they see the programming, they will probably assume quite the opposite. No.
+Oh yes, Andy. Absolutely. There's been a lot of speculation that civilizations out 40, 50 light years away might be watching our early television broadcasting. I don't completely believe that, and I'll tell you why. Through the interstellar medium, what survives is the carrier. What's lost is the intelligence. So, what they will be able to detect is that yes, we use radio or we use television. But in terms of information content and in terms of being able to actually watch the shows, highly unlikely. Granted, there may be more advanced civilizations out there with technology that we can't begin to imagine. But at least in terms of technology that we can predict, Andy, it's very unlikely that they'll be able to watch our programs. Maybe that's a good thing because if they only see a carrier, they will assume it's intelligent. If they see the programming, they will probably assume quite the opposite.
+
+[02:37:04] Art Bell:  
+No.
 
 [02:37:04] Caller 7 (Andy):  
-One last question. Yes. In your opinion, I notice you may not. I don't know if you like to answer this, but in your opinion, when do you think? I mean, you know, I'm only 31, but in the last 10 years, the realization and awareness of all this is getting more and more through the growth of technology.
+One last question?
+
+[02:37:06] H. Paul Shuch:  
+Yes.
+
+[02:37:06] Caller 7 (Andy):  
+In your opinion, I notice you may not. I don't know if you like to answer this, but in your opinion, when do you think? I mean, you know, I'm only 31, but in the last 10 years, the realization and awareness of all this is getting more and more through the growth of technology.
 
 [02:37:22] H. Paul Shuch:  
 Yes.

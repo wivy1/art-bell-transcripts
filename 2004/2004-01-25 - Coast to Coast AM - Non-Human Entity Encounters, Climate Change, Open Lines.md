@@ -906,7 +906,13 @@ Nothing. See what I mean? What do you mean on Mars?
 Yes.
 
 [01:09:52] Art Bell:  
-Of course not on the moon. I mean, there's no atmosphere. Yeah, of course. But on Mars, we haven't had a good enough look yet to really make any determination about Mars. But no, nothing's walked up to the screen.
+Of course not on the moon. I mean, there's no atmosphere.
+
+[01:09:55] Caller 12 (Terry):  
+Yeah, of course.
+
+[01:09:56] Art Bell:  
+But on Mars, we haven't had a good enough look yet to really make any determination about Mars. But no, nothing's walked up to the screen.
 
 [01:10:03] Caller 12 (Terry):  
 Oh, I know that.

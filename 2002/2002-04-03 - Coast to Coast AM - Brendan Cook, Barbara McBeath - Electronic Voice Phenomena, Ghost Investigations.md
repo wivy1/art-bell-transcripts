@@ -470,7 +470,7 @@ Lights that.
 The answer is a straight out, yes. All right, no question about it. Number one, I don't know, you could cover any category. Number one, our skies here are so gigantic, so big, so clear with such low humidity that on a summer night you have never in your life, if you're from a city, make it out here and see it sometime. It is the most breathtaking. I mean, from one horizon to the other goes the Milky Way, and the stars are so deep it's like you're in a new universe. It's an incredible place, the high desert.
 
 [00:38:48] Caller 4 (Al):  
-Now, how far am I? To give me like a rough estimate from like Area 51, I know you're real close. Am I now, Logandale, Overton? I'm near Lake Mead. Is that east or west?
+Now, how far am I? To give me like a rough estimate from like Area 51, I know you're real close. Am I now, Logandale, Overton? I'm near Lake Mead. Is that east or west of where you're at?
 
 [00:38:59] Art Bell:  
 Well, you're pretty close. I've been up in the Overton area. We spent a couple nights in Overton, so that's you know I say Las Vegas. And to answer the second part of your question, you're pretty you're close enough. Let's put it that way. To answer the second part of your question, sir.

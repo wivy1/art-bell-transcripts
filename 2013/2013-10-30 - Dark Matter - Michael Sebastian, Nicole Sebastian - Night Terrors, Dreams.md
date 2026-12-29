@@ -691,7 +691,13 @@ Sure, and there are astral police, just like there, and they're a replica, if yo
 Jail. So you're really out of my element now. I had no idea there were MIBs on the other side. I've never seen such things, so I wouldn't know. So you could actually be saved by one of these astral police, or if they don't arrive in time, God knows what could happen to you. Probably only God.
 
 [01:16:07] Michael Sebastian:  
-Yeah, and you know you could take a scenario where something seriously, some sort of serious harm occurs to you while traveling in the astral dimension or the astral body, and some people awaken from a night terror or a terrifying dream of some sort, and they actually have marks on their body. It's unusual, but not that unusual. Yeah.
+Yeah, and you know you could take a scenario where something seriously, some sort of serious harm occurs to you while traveling in the astral dimension or the astral body, and some people awaken from a night terror or a terrifying dream of some sort, and they actually have marks on their body. It's unusual,
+
+[01:16:34] Art Bell:  
+I know.
+
+[01:16:35] Michael Sebastian:  
+but not- but not that unusual. Yeah.
 
 [01:16:37] Art Bell:  
 Oh no, I've heard of this. Oh no, I'm very aware. Can you do the equivalent of calling? I mean, if you're in the astral plane, can you call 911?
@@ -1466,10 +1472,10 @@ And right before I right before they hit the overpass in my dream, I was banging
 Well-
 
 [02:24:58] Caller 5 (Dave):  
-And-
+And I- I-
 
 [02:24:58] Art Bell:  
-I - folks, would you say he's having a prophetic dream, or what does that sound like?
+Folks, would- would you say he's having a prophetic dream, or what does that sound like?
 
 [02:25:04] Caller 5 (Dave):  
 I don't know what the dream meant, but now every time we go under overpasses, even if it's 20 feet tall, I'm still afraid that we're going to hit it.
@@ -2122,7 +2128,13 @@ It depends on what snakes means to the dreamer. In other words, some people have
 I think I'm more in the fear and loathing category. All righty, Pennsylvania and Steve. Hi, Steve.
 
 [03:13:31] Caller 19 (Steve):  
-Hi, Art. I got a couple of different experiences that have happened to me. By the way, it's a privilege to talk to you. I love your show. I'm an over-the-road truck driver.
+Hi, Art. I got a couple of different experiences that have happened to me. By the way, it's a privilege to talk to you. I love your show.
+
+[03:13:41] Art Bell:  
+Thank you.
+
+[03:13:41] Caller 19 (Steve):  
+I'm an over-the-road truck driver.
 
 [03:13:43] Art Bell:  
 A truck driver. Imagine that. Imagine that. Hi.

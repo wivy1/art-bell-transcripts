@@ -789,7 +789,7 @@ Then next thing he does is he puts a plot on this site, a JIF file, or is it a G
 I always call it a GIF file, but it's really JIF. I'm always corrected about it.
 
 [01:09:12] Seth Shostak:  
-Really? Okay. Well, I'll stand corrected. I'll sit corrected here. He puts on a GIF file, but on it, that particular plot doesn't have the characteristics of what's called a drift scan. We discussed this the other night, that the signal should go up and then come back down as you know the star drifts through the telescope's beam. Okay. And Chip Cohen, a fellow at Boston University who's very, very knowledgeable about SETI, points this out on the you know the SETI League's group site, and suddenly another GIF is posted where it does go up and down, right? But then it's pointed out, well, yes, but the Doppler shifts are the wrong way, and suddenly a third GIF is put up there with the right Doppler shifts. Now, if you look on that GeoCities site where you see the original plots, there's one for October 22nd and one for October 23rd, and I encourage all, you know, all your listeners to go check that out. And if they just look a little bit carefully, they'll see that they're both the same plot, just shifted vertically by, I don't know, 30 or 50 pixels. That's not hard. You can see that, you know, just right on your screen. That's not hard to see.
+Really? Okay. Well, I'll stand corrected. I'll sit corrected here. He puts on a JIF file, but doggone it, that particular plot doesn't have the characteristics of what's called a drift scan. We discussed this the other night, that the signal should go up and then come back down as you know the star drifts through the telescope's beam. Okay. And Chip Cohen, a fellow at Boston University who's very, very knowledgeable about SETI, points this out on the you know the SETI League's group site, and suddenly another GIF is posted where it does go up and down, right? But then it's pointed out, well, yes, but the Doppler shifts are the wrong way, and suddenly a third GIF is put up there with the right Doppler shifts. Now, if you look on that GeoCities site where you see the original plots, there's one for October 22nd and one for October 23rd, and I encourage all, you know, all your listeners to go check that out. And if they just look a little bit carefully, they'll see that they're both the same plot, just shifted vertically by, I don't know, 30 or 50 pixels. That's not hard. You can see that, you know, just right on your screen. That's not hard to see.
 
 [01:10:21] Art Bell:  
 Mr. Benton's, though, is the 29th.
@@ -876,10 +876,10 @@ Okay.
 So that's another datum point there.
 
 [01:14:10] Art Bell:  
-It is, but if there's any way possible that you can encourage anybody to look - I mean, there's enough here that I sure would like to see this confirmed or knocked down. Right.
+It is, but if there's any way possible that you can encourage anybody to look - I mean, there's enough here that I sure would like to see this confirmed or knocked down.
 
-[01:14:21] Seth Shostak:  
-Well, I think everybody feels that way.
+[01:14:22] Seth Shostak:  
+Right. Well, I think everybody feels that way. No doubt about that.
 
 [01:14:25] Art Bell:  
 Well, let me put it this way to you: if you, right this very moment, had access to a good-sized reflector, wouldn't you be pointed over there?

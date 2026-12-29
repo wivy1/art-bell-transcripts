@@ -1060,10 +1060,10 @@ You, you can try.
 And brilliance and good thinking here. Is there any way that this man could be put in school and maybe further educated? He said he had gone two years, I think, to some college.
 
 [01:06:26] Art Bell:  
-Yeah,
+Yeah, yeah, yeah.
 
 [01:06:26] Caller 16:  
-Yeah, yeah. Uh huh. Could we all get together and get this man an education and maybe he could actually do something with this? The fact that he likes,
+Uh huh. Could we all get together and get this man an education and maybe he could actually do something with this? The fact that he likes,
 
 [01:06:38] Art Bell:  
 Ma'am, maybe he will. I mean, what if? Look, I tend not to look down my nose on people doing. It's like Spaceship Al. He's building a saucer.
@@ -1180,7 +1180,13 @@ Okay.
 Okay. We'll hold on while you do that. All right. The eternal, everlasting instruction: turn off your radio.
 
 [01:09:50] Caller 18:  
-That's a good one. Yeah. Anyway, I don't. Nevada legalized ladies being topless in society since they legalized gambling.
+That's a good one.
+
+[01:09:52] Art Bell:  
+Yeah.
+
+[01:09:53] Caller 18:  
+Anyway, I don't- Nevada legalized ladies being topless in society since they legalized gambling.
 
 [01:10:08] Art Bell:  
 Yeah.
@@ -1741,7 +1747,13 @@ Right in the middle of it all, aren't you?
 Don't you love it?
 
 [01:27:10] Art Bell:  
-Well, I'm glad you've got a sense of humor about it. You guys are about to wash away, aren't you?
+Well, I'm glad you've got a sense of humor about it.
+
+[01:27:12] Caller 25:  
+I do.
+
+[01:27:12] Art Bell:  
+You guys are about to wash away, aren't you?
 
 [01:27:14] Caller 25:  
 I am about to wash away. I'm alone. I'm here. The lights keep going on and off, and finally, I found my way from my hospital bed, hospital bed, Art, to find some swab sticks and light them and light my candles. There wasn't one damn match in the house.
@@ -2824,7 +2836,13 @@ I kind of like it this way too. But my town is the fastest-growing town in Nevad
 Why is that?
 
 [01:53:32] Art Bell:  
-Hell, I don't know. Oh. Guess people getting sick of California. I guess I don't know.
+Hell, I don't know.
+
+[01:53:33] Caller 38 (Wayne):  
+Oh.
+
+[01:53:33] Art Bell:  
+Guess people getting sick of California. I guess I don't know.
 
 [01:53:36] Caller 38 (Wayne):  
 Yeah, I can kind of see where they that come from.
@@ -2962,7 +2980,13 @@ We were going to call you en masse and be the largest group that had ever called
 There's just one little hitch in that. We weren't live last night.
 
 [01:55:27] Caller 39 (Tim):  
-I know. We figured that out real quick. Yeah. No, we planned ahead, but it didn't work out. So what we did was we watched the Strange Universe segment that you were on.
+I know. We figured that out real quick.
+
+[01:55:29] Art Bell:  
+Yeah.
+
+[01:55:29] Caller 39 (Tim):  
+No, we planned ahead, but it didn't work out. So what we did was we watched the Strange Universe segment that you were on.
 
 [01:55:36] Art Bell:  
 I see.

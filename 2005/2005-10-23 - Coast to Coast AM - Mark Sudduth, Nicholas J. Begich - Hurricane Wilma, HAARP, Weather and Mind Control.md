@@ -1428,10 +1428,10 @@ Oh, I heard it was actually being used here as well.
 Yeah, you know, so you know, when you start thinking about this, is like the most profound technology devised. When you look at a publication by the U.S. Army War College, it was called an article called "The Mind Has No Firewalls" back in ninety-, I believe it was '98.
 
 [02:29:00] Art Bell:  
-The mind has no firewalls. Right.
+The mind has no firewalls.
 
 [02:29:02] Nicholas J. Begich:  
-It was a reprint of an earlier article by a military journal in Russia called Orienteer, and it talked about being able to utilize all kinds of methods. In fact, I'll read the one-liner out of this that kind of summarizes what's here. And it says, "A psychotronic generator, which produces a powerful electromagnetic emanation, capable of being sent through telephone lines, TV, radio, network supply pipes, and incandescent lamps. The signal would manipulate the behavior of those in contact with the signal." In other words, just using those things to carry a signal in, you can manipulate anyone in close proximity to those energy sources.
+Right. It was a reprint of an earlier article by a military journal in Russia called Orienteer, and it talked about being able to utilize all kinds of methods. In fact, I'll read the one-liner out of this that kind of summarizes what's here. And it says, "A psychotronic generator, which produces a powerful electromagnetic emanation, capable of being sent through telephone lines, TV, radio, network supply pipes, and incandescent lamps. The signal would manipulate the behavior of those in contact with the signal." In other words, just using those things to carry a signal in, you can manipulate anyone in close proximity to those energy sources.
 
 [02:29:39] Art Bell:  
 Gotcha. Here comes a quick one. Maybe east of the Rockies, you're on the air with Dr. Begich. Hello.

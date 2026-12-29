@@ -74,6 +74,12 @@ What kind of instructions do they give you when you're on the way to McMurdo abo
 Well, the most important thing that we get for down here is drink lots of water. Not only is McMurdo Antarctica, the coldest continent, it's also the driest. It is desert here, and dehydration just really aggravates any of the other things you might be suffering from because of the cold.
 
 [00:06:57] Art Bell:  
+Did you say-
+
+[00:06:58] Mike:  
+So they try to get us-
+
+[00:06:59] Art Bell:  
 Did you say desert?
 
 [00:07:02] Mike:  
@@ -965,7 +971,13 @@ Demonic, yes, the big ugly Christians.
 Can you give me an example of what you would consider demonic? Something that would be said to you or.
 
 [01:17:12] John Milor:  
-Okay. If a spirit appears and wants to continue to have an ongoing rapport with someone, it seems to indicate that that's okay. Well, the Bible clearly indicates that necromancy is a forbidden art. It's something that should not be practiced, and primarily because of demonic influences.
+Okay. If a spirit appears and wants to continue to have an ongoing rapport with someone,
+
+[01:17:25] Art Bell:  
+Yes.
+
+[01:17:25] John Milor:  
+It seems to indicate that that's okay. Well, the Bible clearly indicates that necromancy is a forbidden art. It's something that should not be practiced, and primarily because of demonic influences.
 
 [01:17:37] Art Bell:  
 So, in other words, an ongoing dialogue or a request for one

@@ -1459,7 +1459,19 @@ Good morning, everybody. My guest is Gerald Celente, one of our nation's top tre
 When the bullet hits bone, that's when you'll know. Good morning, everybody. We'll get back to Gerald Celente directly. Gerald Celente is my guest. His book, by the way, you can zip over to on my website. What Zizi Gave Honeyboy, unusual title, a true story about love, wisdom, and the soul of America. That is a very unusual. What Zizi Gave Honeyboy. Give me a brief rundown on that book, Gerald.
 
 [01:48:25] Gerald Celente:  
-Well, Zizi's my 86-year-old Italian aunt, and I put a human face on trends by listening to her. And she's been around, and she sees life the way it was and what it has become. And she calls me Honeyboy. And what inspired me to write the book, different than my other books, was that one day I was washing the dishes in her sink. She always prepares meals for me, and she's telling me to sit down. I'm her guest. She could hardly walk, but you know, she's a very generous old woman. And as I'm washing the dishes, she said to me, "You know, Gerald, I listened to the news all day yesterday. What a bunch of you fill in the word. They must think we're all morons." And I saw these words coming from this kind old woman's face, and I realized the wisdom that our so many of our elders have in this country, and how it's really pushed aside as I again look at the media today with the moronic news, you know, aimed for the young audience. And I thought it's really important for us to understand that a generation is leaving that had their foot in the really the ancient past in so many ways. You know, they were doing things in her little village in Italy the way they were doing them in the medieval days, and now you fast forward in just a short amount of time, and it's you know genetic engineering, cloning, space travel. So this generation has a lot to offer, a lot to look at, and again, it begs the question: Are we really better off today for all the progress that we've made, considering the values that we've lost?
+Well, Zizi's my 86-year-old Italian aunt, and I put a human face on trends by listening to her. And she's been around, and she sees life the way it was and what it has become. And she calls me Honeyboy. And what inspired me to write the book, different than my other books, was that one day I was washing the dishes in her sink. She always prepares meals for me, and she's telling me to sit down. I'm her guest. She could hardly walk, but you know, she's a very generous old woman. And as I'm washing the dishes, she said to me, "You know, Gerald, I listened to the news all day yesterday. What a bunch of you fill in the word. They must think we're all morons." And I saw these words coming from this kind old woman's face, and I realized the wisdom that our so many of our elders have in this country, and how it's really pushed aside as I again look at the media today with the moronic news, you know, aimed for the young audience. And I thought it's really important for us to understand that a generation is leaving that had their foot in the really the ancient past in so many ways. You know, they were doing things in her little village in Italy the way they were doing them in the medieval days, and now you fast forward in just a short amount of time, and it's you know genetic engineering, cloning,
+
+[01:49:52] Art Bell:  
+Oh yeah.
+
+[01:49:52] Gerald Celente:  
+Space travel.
+
+[01:49:53] Art Bell:  
+Sure.
+
+[01:49:54] Gerald Celente:  
+So this generation has a lot to offer, a lot to look at, and again, it begs the question: Are we really better off today for all the progress that we've made, considering the values that we've lost?
 
 [01:50:07] Art Bell:  
 Well, there's another theory, and I'll run this by you, and this is kind of my theory, but I think that and I'm how old was Zizi?

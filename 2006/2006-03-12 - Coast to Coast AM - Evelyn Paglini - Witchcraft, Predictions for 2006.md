@@ -425,7 +425,13 @@ This is Ellen, and I'm in Nebraska.
 Hello, Ellen.
 
 [00:25:09] Caller 7 (Ellen):  
-I'm calling because I had a vision that I am concerned might come true, and I don't usually have this kind of a vision. I saw a big cargo ship in a river, and to the left of it, to the west of it, was a building about six floors high and two, if not three, blocks long. And suddenly, the shore end of the building just totally collapsed, and the rest of it collapsed in that direction.
+I'm calling because I had a vision that I am concerned might come true, and I don't usually have this kind of a vision.
+
+[00:25:18] Art Bell:  
+Mm-hmm.
+
+[00:25:19] Caller 7 (Ellen):  
+I saw a big cargo ship in a river, and to the left of it, to the west of it, was a building about six floors high and two, if not three, blocks long. And suddenly, the shore end of the building just totally collapsed, and the rest of it collapsed in that direction.
 
 [00:25:45] Art Bell:  
 Wow.
@@ -617,7 +623,13 @@ And I was in the white light for a little bit, and then I came back trying to ge
 You know why that is really so interesting? Because it would be my theory, and I believe it's the theory of many, ma'am, that if you pass to the other side, there is no time. So if you had sort of a living NDE, then I can understand the cessation of time. Maybe there was a little hiccup in something, and you got to experience something special. Who knows?
 
 [00:32:16] Caller 9 (Amy):  
-That's what it felt like. Something strange just stopped, and I wasn't sure if I was having a near-death experience or if it was sleep paralysis. Because when I tried to wake up, I couldn't move, and it took a while for me to be able to move my arms and my legs. But slowly, the feeling came back in.
+That's what it felt like. Something strange just stopped, and I wasn't sure if I was having a near-death experience or if it was sleep paralysis.
+
+[00:32:23] Art Bell:  
+Right.
+
+[00:32:24] Caller 9 (Amy):  
+Because when I tried to wake up, I couldn't move, and it took a while for me to be able to move my arms and my legs. But slowly, the feeling came back in.
 
 [00:32:32] Art Bell:  
 Sounds like paralysis. All right, and okay. Thank you very much, and especially the time kind of stuttering and stopping is weird. Now, who is to say? Who is to say whether what she just told us is just a description of you know sleep paralysis, which we know does occur, and who's to say that it wasn't absolutely real, and that these things, as described, are not absolutely real. None of us can say that. Wildcard line, you're on the air. Hi,

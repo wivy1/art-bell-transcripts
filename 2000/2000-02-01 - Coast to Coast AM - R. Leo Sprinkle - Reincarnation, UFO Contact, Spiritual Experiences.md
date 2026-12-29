@@ -1281,7 +1281,7 @@ If it's on `amazon.com`, we've got a link to it right now. So that's one way you
 Soul Samples, personal explorations in reincarnation and UFO experiences, and my office address is one zero five South Fourth Street in Laramie, Wyoming eight two zero seven zero.
 
 [01:53:29] Art Bell:  
-Okay, there are going to be a lot of people. You're going to get a lot of feedback from this program, Professor. No question about it. So it takes a while. I take it to respond. Do you do you still accept? I don't know if patience is the right word.
+Okay, there are going to be a lot of people. You're going to get a lot of feedback from this program, Professor. No question about it. So it takes a while. I take it to respond. Do you do you still accept? I don't know if patients is the right word.
 
 [01:53:47] R. Leo Sprinkle:  
 I call them clients.
@@ -1290,10 +1290,10 @@ I call them clients.
 Clients?
 
 [01:53:49] R. Leo Sprinkle:  
-Yes.
+Yeah.
 
 [01:53:49] Art Bell:  
-Yes. Yes. You do that.
+Yes. Yes. Uh-huh. You do that?
 
 [01:53:50] R. Leo Sprinkle:  
 Yes, I do. It's a limited private practice, but sometimes people will come from other states and spend a day or so, and we'll go through ET encounters or past lives or both, depending upon their interests, and some people find very helpful. Other people are interested in past life readings, and I do that long distance or a sitting session and get information that I don't know whether it's knowledge or not. I don't know whether it's true or not, but many people say that the information is helpful in getting a kind of a sketch of their plans and their activities in this lifetime and the spiritual journey that they're on.
@@ -1905,13 +1905,19 @@ Yeah, we've had double whammies with the
 I know
 
 [02:22:49] Caller 16 (James):  
-Hurricanes and now the snowstorm. I know.
+Hurricanes and now the snowstorm.
 
 [02:22:51] Art Bell:  
-It's like, what is it? Bad weather. Turn your radio off there. First of all, that's important.
+I know. It's like, what is it? Bad weather. Turn your radio off there. First of all, that's important.
 
 [02:22:56] Caller 16 (James):  
-It's muted down. Muted all the way down. Down.
+It's muted down.
+
+[02:22:58] Art Bell:  
+Mute it all the way down.
+
+[02:23:00] Caller 16 (James):  
+Down.
 
 [02:23:00] Art Bell:  
 It's like your area of North Carolina is a magnet for terrible weather. Whether it's a hurricane or in the winter time, it's a snowstorm or an ice storm. It comes right at you.

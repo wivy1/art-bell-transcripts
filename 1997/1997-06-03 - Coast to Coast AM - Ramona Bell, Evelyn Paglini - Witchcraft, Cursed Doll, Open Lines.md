@@ -431,7 +431,7 @@ You're a witch.
 Well, sort of.
 
 [01:01:27] Art Bell:  
-What do you mean, sort of? Now.
+Well, what do you mean, sort of, now?
 
 [01:01:30] Caller 3:  
 Well, I'm a psychic energy worker, and I change realities for people often.
@@ -1346,7 +1346,7 @@ You're welcome.
 And you call us again.
 
 [01:39:48] Caller 11:  
-Enjoyed the show. I did.
+And I enjoyed the show. I did.
 
 [01:39:49] Art Bell:  
 Thank you.
@@ -3434,10 +3434,16 @@ Right.
 You don't want to hear me sing.
 
 [02:55:58] Caller 29:  
-Oh. I'm a pretty good singer myself, actually. I was singing a few days.
+Oh. I'm a pretty good singer myself, actually. I was thinking about sending you a tape.
 
 [02:56:02] Art Bell:  
-Oh, really? Well, then, what? Do do a couple verses for me. Let me hear it.
+Are you? Oh, really?
+
+[02:56:04] Caller 29:  
+Well, you know.
+
+[02:56:04] Art Bell:  
+Well, then, what? Do do a couple verses for me. Let me hear it.
 
 [02:56:07] Caller 29:  
 Well, let me hear. Oh God, I'm on my computer here. Let me shut down for a second.

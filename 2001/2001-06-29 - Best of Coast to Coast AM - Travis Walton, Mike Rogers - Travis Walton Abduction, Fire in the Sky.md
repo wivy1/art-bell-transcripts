@@ -1787,10 +1787,10 @@ I'm here.
 Good. And Mike?
 
 [01:45:49] Mike Rogers:  
-Yeah, I'm here.
+Yeah, I'm here, Art.
 
 [01:45:50] Art Bell:  
-Are? Excellent. We've got good connections with you both. I think the best way to do this, since you've got to realize a lot of people will never have heard the other program, is to let you, Mike, begin the story. If you could both give us sort of the short version of Fire in the Sky. In other words, what happened? When did it happen? How did it come about?
+Excellent. We've got good connections with you both. I think the best way to do this, since you've got to realize a lot of people will never have heard the other program, is to let you, Mike, begin the story. If you could both give us sort of the short version of Fire in the Sky. In other words, what happened? When did it happen? How did it come about?
 
 [01:46:14] Mike Rogers:  
 Well, it came about in November of 1975. I had a crew of men working up there on the high rim, the Mogollon Rim, running directly through Arizona. And what we were doing was TSI contracting from the Forest Service timber stand improvement work that followed up the logging contracts, and I had six guys working for me that day. Travis Walton was one of them. We worked almost until dark. We actually worked until after sunset.

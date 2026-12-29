@@ -1016,7 +1016,19 @@ Okay. What good they gonna do us to drill in Alaska if we're going to give 90% o
 Well,
 
 [01:41:08] Caller 6 (Rick):  
-I know. I know it's a round and round cycle. Yeah. You explain, but other than that, is they do there? Is there any other sense in it?
+I know. I know it's a round and round cycle.
+
+[01:41:10] Art Bell:  
+Yeah.
+
+[01:41:10] Caller 6 (Rick):  
+Like you explain,
+
+[01:41:11] Art Bell:  
+Yeah.
+
+[01:41:11] Caller 6 (Rick):  
+But other than that, is they do there? Is there any other sense in it?
 
 [01:41:15] Art Bell:  
 Don't know. I don't know. I wish that I don't. I don't properly understand how it all works. There are people who could try and explain it, but I mean, I basically look. I agree with you. If we drill in Alaska and the oil goes to Japan, how the hell does that help us?
@@ -1106,7 +1118,13 @@ Yes. Hi, Art.
 Hi.
 
 [01:47:35] Caller 8:  
-I'm listening in Charleston, South Carolina. Well, good. 4:30 a.m. And as usual, you're keeping me up much later than I ought to be.
+I'm listening in Charleston, South Carolina.
+
+[01:47:38] Art Bell:  
+Well, good.
+
+[01:47:38] Caller 8:  
+4:30 a.m. And as usual, you're keeping me up much later than I ought to be.
 
 [01:47:44] Art Bell:  
 It is late in Charleston, yes.

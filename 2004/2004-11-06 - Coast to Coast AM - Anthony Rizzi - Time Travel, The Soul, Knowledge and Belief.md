@@ -416,7 +416,13 @@ I'm in Baton Rouge, Louisiana.
 Baton Rouge, Louisiana. All right. We've been honored to have a number of theoretical physicists on the show. I assume you're familiar with Dr. Kaku.
 
 [00:47:23] Anthony Rizzi:  
-Oh, sure am. String theory.
+Oh, sure am. Yeah.
+
+[00:47:23] Art Bell:  
+Uh-huh.
+
+[00:47:24] Anthony Rizzi:  
+String theory.
 
 [00:47:26] Art Bell:  
 Well, string theory indeed. Well, there's a good question. How do you feel about string theory?
@@ -533,7 +539,13 @@ And at some certain speed, then we do begin to encounter a type of time travel, 
 Well, no. So that's that. In time travel, you're talking about bending of the space. That- do you want to go into that now? The time travel part.
 
 [00:54:36] Art Bell:  
-I wouldn't be adverse to that at all. The bending of the space.
+I wouldn't be adverse-
+
+[00:54:36] Anthony Rizzi:  
+Okay.
+
+[00:54:37] Art Bell:  
+-to that at all. The bending of the space.
 
 [00:54:40] Anthony Rizzi:  
 The bending of the space. So what happens in the time travel, is the equations incorporate time into the equations for the first time. Sort of in Newtonian physics, time was kind of a side thing, and Newton says time just flows uniformly. He just really doesn't worry about it. But Einstein, for the first time, brings time into it because we know everything that happens happens in time, and so this what happens is in mathematically is that two- it's like a line that gets bent into a circle. So you take two ends of a line and you connect them up and you make a circle.
@@ -737,7 +749,13 @@ I'm a very skeptical person. I like to get proof before I hold something to be t
 Well, then, how do you manage to make it through life as a theoretical physicist, dealing in almost exclusively theoretically on things that are not yet proven?
 
 [01:12:20] Anthony Rizzi:  
-Well, well, in other words, you allow yourself to brainstorm these things, but you want to bring them back down to some kind of experimental or theoretical basis.
+Well, well, in other words, you allow yourself to brainstorm these things, but you want to bring them back down to-
+
+[01:12:26] Art Bell:  
+Mm-hmm.
+
+[01:12:27] Anthony Rizzi:  
+To some kind of experimental or theoretical basis at some point.
 
 [01:12:32] Art Bell:  
 Yes. Well, one of the great people who did that was Einstein. Do you ever wonder, or maybe we do have, and we just don't know it, but do we have a man today alive of the caliber of Einstein's thinking?

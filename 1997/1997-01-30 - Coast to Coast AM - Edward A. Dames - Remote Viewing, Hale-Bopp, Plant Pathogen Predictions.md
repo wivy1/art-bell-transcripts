@@ -1120,7 +1120,13 @@ Do you want me to answer that?
 Mm-hmm.
 
 [01:43:10] Ed Dames:  
-This deals with what in-house we call the discontinuity. I we we've used topical search terms like the rapture, the quickening, things like that. But I've mentioned this before that remote viewers run up against a point where things change dramatically and globally, and it is all at once. And I can give you my best guess about what that is, because we've explored it. We geophysical parameters, biophysical parameters, trying to discern what the heck is happening. And that we have a working hypothesis now, and the working hypothesis, and it's that only, by the way, it may be something that's truly beyond our ken, is that time changes, that there is an event that that is global, that something happens to the world that makes all the event timelines change.
+This deals with what in-house we call the discontinuity. I we we've used topical search terms like the rapture, the quickening, things like that. But I've mentioned this before that remote viewers run up against a point where things change dramatically and globally, and it is all at once. And I can give you my best guess about what that is.
+
+[01:43:39] Art Bell:  
+All right.
+
+[01:43:39] Ed Dames:  
+Because we've explored it. We geophysical parameters, biophysical parameters, trying to discern what the heck is happening. And that we have a working hypothesis now, and the working hypothesis, and it's that only, by the way, it may be something that's truly beyond our ken, is that time changes, that there is an event that that is global, that something happens to the world that makes all the event timelines change.
 
 [01:44:12] Art Bell:  
 That's the spiritual event.
@@ -2521,7 +2527,13 @@ Oh, we've gone forward. Let's go backwards.
 All right.
 
 [02:58:26] Caller 23 (Joe):  
-We talked time travel the last while. One of the spots I'd like to go to is the grassy knoll in Dallas. Have you been there, Ed? Who did it?
+We talked time travel the last while. One of the spots I'd like to go to is the grassy knoll in Dallas.
+
+[02:58:33] Art Bell:  
+Mm-hmm.
+
+[02:58:34] Caller 23 (Joe):  
+Have you been there, Ed? Who did it?
 
 [02:58:35] Ed Dames:  
 Actually, one of the military team members, one of the first of this country's remote viewers, Mel Riley and I did that together. Mel, who works for my company, just had a heart attack three days ago. He's going undergoing bypass surgery. He and I remote viewed the Kennedy assassination. Yes.

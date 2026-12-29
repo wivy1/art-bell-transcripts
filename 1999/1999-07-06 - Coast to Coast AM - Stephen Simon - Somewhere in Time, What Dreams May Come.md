@@ -1297,9 +1297,15 @@ Oh, very good.
 And you missed me.
 
 [01:48:20] Caller 7 (Mark Diorio):  
-Very good. Well, I'm on Undernet. We're a little weirder over there on Undernet.
+Very good. Well, I'm on Undernet.
 
-[01:48:25] Stephen Simon:  
+[01:48:22] Art Bell:  
+Oh, I see.
+
+[01:48:22] Caller 7 (Mark Diorio):  
+We're a little weirder over there on Undernet.
+
+[01:48:25] Art Bell:  
 No question.
 
 [01:48:25] Caller 7 (Mark Diorio):  

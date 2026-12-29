@@ -973,7 +973,7 @@ Oh, yeah, yeah.
 Very precise cuts, organs removed. Incredible things. We can see no other explanation.
 
 [01:20:52] Don Berliner:  
-Well, Linda, what's your take on that? I'm not, but again, I don't see much in the way of more proof. Again, there have been sightings in the same general area, but not very good sightings, and not sightings that have produced much information. And so, until there's better evidence, I can't say that there is a connection. But it again is a fascinating mystery unto itself.
+Well, Linda is the expert on that. I'm not, but again, I don't see much in the way of more proof. Again, there have been sightings in the same general area, but not very good sightings, and not sightings that have produced much information. And so, until there's better evidence, I can't say that there is a connection. But it again is a fascinating mystery unto itself.
 
 [01:21:19] Art Bell:  
 It is indeed. Line three. Good evening. You're on the air with Don Berliner.
@@ -1256,13 +1256,13 @@ Oh boy!
 And when it turned, it this straight part, you know, the triangle part, there was a bank of lights that went on.
 
 [01:36:31] Art Bell:  
-All right. Thanks for the report,
+All right. Thanks for the report.
 
-[01:36:32] Caller 13 (Leota):  
-Bob. Right.
+[01:36:33] Caller 13 (Leota):  
+Bye-bye.
 
 [01:36:34] Art Bell:  
-Bye. That was another report. They're just- they're constant, Don.
+Right. Bye. That was another report. They're just- they're constant, Don.
 
 [01:36:39] Don Berliner:  
 Yeah.

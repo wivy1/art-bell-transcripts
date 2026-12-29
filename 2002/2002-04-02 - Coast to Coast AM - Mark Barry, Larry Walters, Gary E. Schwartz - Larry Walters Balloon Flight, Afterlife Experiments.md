@@ -1020,13 +1020,25 @@ You would get a disproportionate response from my audience.
 Oh, absolutely.
 
 [01:00:00] Art Bell:  
-I mean, in my mind, you've got to commission like a Roper survey or something like that, and do it of the- ultimately you want to get-
+I mean, in my mind, you've got to commission like a Roper survey or something like that, and do it of the-
+
+[01:00:06] Gary E. Schwartz:  
+Ultimately you want to get-
+
+[01:00:06] Art Bell:  
+Of the general population.
 
 [01:00:07] Gary E. Schwartz:  
-Ultimately you want to get a random sample.
+Ultimately you want to get a random sample. That's for sure.
 
 [01:00:09] Art Bell:  
-That's right. Absolutely. But I mean, even with my program, you know, we get telephone reports of how many people try to reach a show like when I'm doing an open line show on ghosts, and the numbers are in the hundreds of thousands.
+That's right. That's right.
+
+[01:00:10] Gary E. Schwartz:  
+Absolutely.
+
+[01:00:10] Art Bell:  
+But I mean, even with my program, you know, we get telephone reports of how many people try to reach a show like when I'm doing an open line show on ghosts, and the numbers are in the hundreds of thousands.
 
 [01:00:23] Gary E. Schwartz:  
 Wow.

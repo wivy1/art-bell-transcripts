@@ -236,13 +236,13 @@ Oh yeah, and then on top of that, what happened was the media quickly started. I
 Oh, by the way, you and I were talking about different people. I was talking about a darker man. In fact, I believe a black man who was interviewed by CNN after the event.
 
 [00:26:04] Marshall Barnes:  
-Oh yeah, there was no black guy that was taken out of the auditorium by force. Yeah. Okay.
+Oh yeah, there was no black guy that was taken out of the auditorium by force.
 
-[00:26:08] Art Bell:  
-All right. So we were talking about different people. Right.
+[00:26:07] Art Bell:  
+Yeah, okay. All right. So we were talking about different people.
 
 [00:26:11] Marshall Barnes:  
-Okay. Yeah. But the CNN producer that had dealt with Rick Price and let him go back into the auditorium after the show was over, with he said, "Well, it's daytime TV, you know, and you know that's what happens." You know, but he-they were all in shock.
+Right. Okay. Yeah. But the CNN producer that had dealt with Rick Price and let him go back into the auditorium after the show was over, with he said, "Well, it's daytime TV, you know, and you know that's what happens." You know, but he-they were all in shock.
 
 [00:26:30] Art Bell:  
 Well, what would you imagine the reaction in Baghdad to be? What would you imagine the reaction in Washington?
@@ -2234,10 +2234,28 @@ Yes. Good evening, Art. Good to speak to you and Dr. Klatz. My name is George. I
 Ah, very good.
 
 [03:03:30] Caller 8 (George):  
-I just have a couple questions for Dr. Klatz. I didn't catch the first couple hours, but I wasn't sure if you talked about the telomeres. I'm not sure if that's no, but we should we will telomeres. If that's directed directly with some researchers in Texas, and supposedly they have some enzymes that can lengthen these.
+I just have a couple questions for Dr. Klatz. I didn't catch the first couple hours, but I wasn't sure if you talked about the telomeres. I'm not sure if that's-
+
+[03:03:41] Art Bell:  
+No, but I- we should- we will. Telomeres.
+
+[03:03:44] Caller 8 (George):  
+If that's directed directly with the- some researchers in Texas, and supposedly they have- they have some enzymes that can lengthen these,
 
 [03:03:54] Art Bell:  
-I understand the biological clock. Yeah, the telomeres, I believe, as we age, get shorter, and they're out at the end of chromosomes or something. Is that right at the end of the DNA strands or something? Thank you. Yes.
+I understand the-
+
+[03:03:54] Caller 8 (George):  
+Possibly the biological clock.
+
+[03:03:55] Art Bell:  
+Yeah, the telomeres, I believe, as we age, get shorter, and they're out at the end of chromosomes or something. Is that right?
+
+[03:04:02] Caller 8 (George):  
+Right at the end of the DNA strands or something.
+
+[03:04:05] Art Bell:  
+Thank you. Yes.
 
 [03:04:05] Ronald Klatz:  
 Yes. They're very much like the ends of your shoelaces. The little plastic tips on the end that keep the shoelaces from fraying.
@@ -2309,7 +2327,13 @@ Ask your doctor if he's a member of the American Academy of Anti-Aging Medicine,
 Oh no, I understand, but I mean, if I want a, I want to get out of my doctor's office with a prescription for anti-aging hormone. Yes. So what do I say to him, other than have him call and join? If I just want to get out of there with a prescription.
 
 [03:08:44] Ronald Klatz:  
-Well, probably the best way to get on a program of anti-aging therapy is to contact the academy and find a physician. We have several hundred doctors who are practicing this way. Oh. Go to one of them already, and if you can't find a doctor in your area who's practicing anti-aging medicine, then go out and get a copy of a book called "Stopping the Clock" or "Grow Young with HGH Human Growth Hormone." Both those books are by me. I hate to recommend my book.
+Well, probably the best way to get on a program of anti-aging therapy is to contact the academy and find a physician. We have several hundred doctors who are practicing this way.
+
+[03:08:53] Art Bell:  
+Oh.
+
+[03:08:53] Ronald Klatz:  
+Go to one of them already, and if you can't find a doctor in your area who's practicing anti-aging medicine, then go out and get a copy of a book called "Stopping the Clock" or "Grow Young with HGH Human Growth Hormone." Both those books are by me. I hate to recommend my book.
 
 [03:09:08] Art Bell:  
 Oh, you should have said something a long time ago.
@@ -2324,7 +2348,13 @@ Well, yes, yes, you should. Okay, the names of the books again, please.
 Are "Grow Young with HGH Human Growth Hormone,"
 
 [03:09:21] Art Bell:  
-Right? That's by HarperCollins, right?
+Right.
+
+[03:09:22] Ronald Klatz:  
+That's by HarperCollins.
+
+[03:09:22] Art Bell:  
+Right.
 
 [03:09:23] Ronald Klatz:  
 Or by me, Dr. Ron Klatz, with HarperCollins, and the other book is "Stopping the Clock" by Bantam. It's in paperback.

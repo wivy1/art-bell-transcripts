@@ -2090,10 +2090,10 @@ Ah, indeed. Well, not me. You are.
 Oh yeah. I mean, we are.
 
 [01:44:46] Art Bell:  
-Yeah.
+Yeah. That's right.
 
 [01:44:46] Caller 28 (Max):  
-That's right. All right. Here's what I'm looking at. South America is going to surprise the economic world by a number of countries creating their own euro-style currency.
+All right. Here's what I'm looking at. South America is going to surprise the economic world by a number of countries creating their own euro-style currency.
 
 [01:45:01] Art Bell:  
 Well, there's already a euro.

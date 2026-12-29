@@ -811,7 +811,7 @@ Well, by consciousness and by energy forces, basically.
 I see.
 
 [00:47:59] Claude Swanson:  
-So. I think that this is what is the frontier right now for people who are looking at this is that how can our scientific laws be altered by these forces?
+So. I think that this is what is the frontier right now for people who are looking at this is that how can our scientific laws be altered by these forces? I think-
 
 [00:48:12] Art Bell:  
 Well, how can they? I still don't know. I mean, I don't understand. 1,000 degrees, 2,000 degrees. That's what the temperature is. It has to virtually cook human flesh.
@@ -1360,7 +1360,13 @@ So I probably electromagnetic and acoustic. Probably there's a variety of differ
 Yes.
 
 [01:30:24] Claude Swanson:  
-And he was very skeptical. "Oh no, you never can photograph a ghost. They never show up. All I get are these darn little balls of light flying around." And he has lots of good orb photographs.
+And he was very skeptical. "Oh no, you never can photograph a ghost. They never show up. All I get are these darn little balls of light flying around."
+
+[01:30:32] Art Bell:  
+Mm-hmm.
+
+[01:30:33] Claude Swanson:  
+And he has lots of good orb photographs.
 
 [01:30:35] Art Bell:  
 Darn little balls of light. Well, do you? How much do you think you know about the nature of these orbs? I mean, you're saying you believe them to be souls.
@@ -1786,7 +1792,13 @@ And good evening, Doctor.
 Evening.
 
 [01:55:36] Caller 16 (Kevin):  
-I had two questions. One was I wondered what your opinion about Kirlian photography, and I also wondered if you'd ever read any of the teachings of the sage from India that came in the 1920s, Paramahansa Yogananda.
+I had two questions. One was I wondered what your opinion about Kirlian photography,
+
+[01:55:41] Claude Swanson:  
+Uh-huh.
+
+[01:55:42] Caller 16 (Kevin):  
+And I also wondered if you'd ever read any of the teachings of the sage from India that came in the 1920s, Paramahansa Yogananda.
 
 [01:55:51] Claude Swanson:  
 Oh yes.

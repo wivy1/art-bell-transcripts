@@ -294,10 +294,16 @@ Well, what else?
 What other measure would you use? It's like outsider art, you know. Like there's lots of painters and artists who do things just for the fun of it, just for the beauty of it, you know. And a hoax can be a beautiful thing, you know the way that certain people look at those kinds of things. It's just its own reward.
 
 [00:38:59] Art Bell:  
-Well, all right. Here's another one. Then, if they were hoaxing this, and let's say they were fundamentalist religious people trying to lead the world into believing that there's a life after this one, you know, believe me, they wouldn't hoax some of the disturbing things that are said during these EVPs. They would. They would very much slant it toward. You know, I'm in heaven. It's wonderful. God and Jesus are here with me as well as my relatives. That's not what we're getting.
+Well, all right. Here's another one. Then, if they were hoaxing this, and let's say they were fundamentalist religious people trying to lead the world into believing that there's a life after this one, you know, believe me, they wouldn't hoax some of the disturbing things that are said during these EVPs. They would. They would very much slant it toward. You know, I'm in heaven.
+
+[00:39:25] Caller 5:  
+Yeah. Yeah, right.
+
+[00:39:26] Art Bell:  
+It's wonderful. God and Jesus are here with me as well as my relatives. That's not what we're getting. So I don't know.
 
 [00:39:34] Caller 5:  
-So I like the stuff. You know, the scary stuff. I'm just like real skeptical. I'd like to see hear more.
+Yeah, I like the stuff. You know, the scary stuff. I'm just like real skeptical. I'd like to see hear more.
 
 [00:39:41] Art Bell:  
 I am too. I listen. I'm with you. But this is the best that I've seen of what we do in this area. I think it's very convincing. So, I'll grill them pretty hard tonight. All right?
@@ -509,14 +515,29 @@ Every other one is digital.
 [00:54:43] Art Bell:  
 All right. It seems like you made that switch, I don't know, two or three years ago. Is that correct, or began to?
 
+[00:54:49] Barbara McBeath:  
+Yes.
+
 [00:54:49] Brendan Cook:  
-Yes. Well, I did, and not all of us, but most of the members slowly followed, and Barbara was the last one to hold out.
+Well, I did, and I...
+
+[00:54:51] Barbara McBeath:  
+Not all of us, but...
+
+[00:54:52] Brendan Cook:  
+Most of the members slowly followed, and Barbara was the last one to hold out.
 
 [00:54:57] Art Bell:  
 Barbara, have you finally given up the ghost?
 
 [00:55:00] Barbara McBeath:  
-I almost. I found a nice recorder, a digital recorder, not too long ago, that is easy for me to use and understand.
+I almost. I found a nice recorder, a digital recorder, not too long ago,
+
+[00:55:07] Art Bell:  
+Go ahead.
+
+[00:55:07] Barbara McBeath:  
+that is easy for me to use and understand.
 
 [00:55:10] Art Bell:  
 Well, all right. The concern was as follows: we all thought, I think many of us thought that the way the voices were getting on these recorders was with the tape head. You've got a magnetic pickup, and we thought, well, maybe it's imprinting, if not by the microphone, then directly onto the magnetic tape head, and so there was some concern that switching to digital would produce fewer or even zero results. That didn't turn out to be the case, and I'm wondering what you all attribute that to. What does that mean?
@@ -831,7 +852,13 @@ All right, all right. So now to our first new recording. And this takes, by the 
 Oh yes.
 
 [01:14:53] Art Bell:  
-Trying to decide what it's saying, and to some degree, it's subjective, and because you say it's saying that doesn't make it true, right? It could be something close. You could be wrong about what's being said.
+Trying to decide what it's saying, and to some degree, it's subjective, and because you say it's saying that doesn't make it true, right?
+
+[01:15:01] Brendan Cook:  
+That's correct.
+
+[01:15:01] Art Bell:  
+It could be something close. You could be wrong about what's being said.
 
 [01:15:05] Brendan Cook:  
 Oh, it is. It's definitely subjective.
@@ -1500,7 +1527,13 @@ The length of it, for one. It's almost 2 minutes long.
 Oh my goodness!
 
 [01:54:41] Brendan Cook:  
-And at the time this was recorded, nobody was in the room. What had happened is I had been recording at the upper level of this mental hospital for a while, and my battery started going low on my laptop.
+And at the time this was recorded, nobody was in the room. What had happened is I had been recording at the upper level of this mental hospital for a while,
+
+[01:54:53] Art Bell:  
+Right.
+
+[01:54:54] Brendan Cook:  
+and my battery started going low on my laptop.
 
 [01:54:56] Art Bell:  
 Right.

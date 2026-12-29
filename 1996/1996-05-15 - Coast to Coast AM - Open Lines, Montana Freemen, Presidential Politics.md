@@ -2302,7 +2302,7 @@ Ooh, wimp, wimp, wimp.
 You know something? I'm really.
 
 [02:10:09] Art Bell:  
-This has got to be a rough day for you, and I can tell by the way you're starting out the conversation that you got a little case of the nerves. That laugh too. That laugh sounds a little.
+This has got to be a rough day for you, and I can tell by the way you're starting out the conversation that you got a little case of the nerves. That laugh too. That laugh sounds a little nervous.
 
 [02:10:20] Caller 36 (Charlie):  
 Let me tell you something. Here's Bob Dole. He's totally frustrated in the polls, and basically he's too. He knows he's too tied in with the Republican Congress, which is extremely unpopular, and they have been branded and framed as being extremists, which they are. They're extremists, and so he now is trying to frame himself as being an outsider. Now, what does he think, people are stup—well,
@@ -3061,10 +3061,10 @@ And to their children.
 Yes.
 
 [02:44:49] Caller 45 (Carla):  
-And all the things of being from Oklahoma City and the bombing. Some of the stories were that the FBI and ATF and there was one man on that top floor in the building, and the whole seventh floor was cleared out before the bomb went off. And the American people are paranoid. Yes, but there are there are many reasons and evidence of. Oh
+And all the things of being from Oklahoma City and the bombing. Some of the stories were that the FBI and ATF and there was one man on that top floor in the building, and the whole seventh floor was cleared out before the bomb went off. And the American people are paranoid. Yes, but there are, there are many reasons and, and evidence of why.
 
 [02:45:14] Art Bell:  
-Look, look, yeah. Nobody, thank you. Nobody is saying that we should take our eyes off the federal government. I'd be the last one to say that. We have to keep our eyes on them. It's our job, and not all they have done is correct by a long shot. But it can go too far. The paranoia can easily, and in fact, is and has gone too far, and it's overdone. Not everybody has their phone tapped. Not everybody has to fear the federal agents coming to their door. Not everybody has to fear saying the wrong thing on a talk show and having the guys in the suits show up. It doesn't work that way. And that's what that caller was saying. He was just gone way too far. Now, does our government mix itself up in things it ought not be mixed up in? Carry sting operations too far? Even at times itself do things that are not legal?
+Oh, no, look, look, yeah. Nobody, thank you. Nobody is saying that we should take our eyes off the federal government. I'd be the last one to say that. We have to keep our eyes on them. It's our job, and not all they have done is correct by a long shot. But it can go too far. The paranoia can easily, and in fact, is and has gone too far, and it's overdone. Not everybody has their phone tapped. Not everybody has to fear the federal agents coming to their door. Not everybody has to fear saying the wrong thing on a talk show and having the guys in the suits show up. It doesn't work that way. And that's what that caller was saying. He was just gone way too far. Now, does our government mix itself up in things it ought not be mixed up in? Carry sting operations too far? Even at times itself do things that are not legal?
 
 [02:46:16] Art Bell:  
 Yeah, they do. But by and large, the average citizen does not, on a daily basis, have to sit and tremble at the prospect of the guys in suits descending on them to do them harm. It is the great exception, not the rule. And to listen to some people, it is the rule. You can't speak up. You can't say anything, and the feds are going to get you. Well, no, they're not. No, they're not. And this talk show proves it night after night after night. Wildcard line, you're on the air.
@@ -3697,7 +3697,13 @@ Yeah, definitely.
 All right, thanks for the call, and you can tell it scares liberals. It really does. The tone of Charlie's call, even Elizabeth's well modulated tone, seemed a little stressed tonight. West of the Rockies, you're on the air.
 
 [03:13:28] Caller 56:  
-Hi, Art. Hello. you know something? You're going to think I'm crazy, but I'm still not convinced that the Freemans have done anything wrong.
+Hi, Art.
+
+[03:13:30] Art Bell:  
+Hello.
+
+[03:13:32] Caller 56:  
+You know something? You're going to think I'm crazy, but I'm still not convinced that the Freemans have done anything wrong.
 
 [03:13:38] Art Bell:  
 Well, you know the best way to test that is in a courtroom. Yeah.

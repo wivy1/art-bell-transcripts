@@ -1889,7 +1889,13 @@ That's a very good point. Go to a shelter. Well, what do they mean by go to a sh
 We don't know. That's crazy. That's crazy. So, yeah, grab that Isis Unveiled, and it's not as crazy as it sounds.
 
 [02:12:14] Art Bell:  
-All right. All right. I appreciate it. Take care. And as I said, yes, if Maitreya's coming, why I want to have Maitreya on my program. But he's already been booked by a major network. Darn. Of course, I understand. I guess you know if one of the big three gives you the opportunity, you've got to go that way. But they'll probably chicken out anyway. So maybe we'll get lucky. West of the Rockies. You're on the air. Hello.
+All right.
+
+[02:12:16] Caller 18 (Tracy):  
+Okay.
+
+[02:12:16] Art Bell:  
+All right. I appreciate it. Take care. And as I said, yes, if Maitreya's coming, why I want to have Maitreya on my program. But he's already been booked by a major network. Darn. Of course, I understand. I guess you know if one of the big three gives you the opportunity, you've got to go that way. But they'll probably chicken out anyway. So maybe we'll get lucky. West of the Rockies. You're on the air. Hello.
 
 [02:12:44] Caller 19 (Scott):  
 Yeah, Art. This is Scott from Denver calling 630 KHOW.

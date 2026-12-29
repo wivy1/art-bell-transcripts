@@ -3272,10 +3272,16 @@ I'm amazed. I can't believe what's happening to this.
 I can't wait till that book gets on the New York Times bestseller list, and you're beating his picture book that he's got out. Have you seen that?
 
 [02:50:14] Art Bell:  
-His picture. Imus has a picture book.
+His picture b- Imus has a picture book?
 
 [02:50:16] Caller 39:  
-Yeah. No, he has a picture book. He does. He has a picture. He went into the desert and took a bunch of pictures of some rocks and stuff.
+Yeah.
+
+[02:50:17] Art Bell:  
+No, I haven't seen it.
+
+[02:50:18] Caller 39:  
+He has a picture book. He does. He has a picture. He went into the desert and took a bunch of pictures of some rocks and stuff.
 
 [02:50:24] Art Bell:  
 Really?

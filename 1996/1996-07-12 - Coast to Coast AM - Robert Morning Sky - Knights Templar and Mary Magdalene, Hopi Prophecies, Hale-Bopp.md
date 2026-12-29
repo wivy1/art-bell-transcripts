@@ -128,10 +128,10 @@ Yeah.
 Right.
 
 [00:11:25] Art Bell:  
-So even at this moment, while you say you're not exactly in hiding, you're not exactly announcing where you are. Oh, absolutely.
+So even at this moment, while you say you're not exactly in hiding, you're not exactly announcing where you are.
 
-[00:11:34] Robert Morning Sky:  
-That's correct. That's correct. Yeah. We have an office number that people can reach us and pass on information, but I'm keeping my whereabouts just essentially quiet. I just would, you know, like the time to consider what I want to do in the future. As a matter of fact, I got to tell you that I only answered started answering phone calls today, and you were the first one we took. So I got to say your timing is quite miraculous.
+[00:11:32] Robert Morning Sky:  
+Oh, absolutely. That's correct. That's correct. Yeah. We have an office number that, you know, people can reach us and pass on information, but I'm keeping my whereabouts just essentially quiet. I just would, you know, like the time to consider what I want to do in the future. As a matter of fact, I got to tell you that I only answered started answering phone calls today, and you were the first one we took. So I got to say your timing is quite miraculous.
 
 [00:12:01] Art Bell:  
 They say timing is everything.
@@ -826,7 +826,13 @@ It's a very good question, and it's actually the question that began my career a
 I had Graham on last night.
 
 [01:13:29] Robert Morning Sky:  
-Oh, he's a fantastic man. I really admire his work. But essentially, what the evidence is continuing to suggest that somewhere in mankind's evolution, it was tampered with by beings from again, whether one calls them the heavens, the stars, whatever one chooses. And I absolutely agree with the premise that our research up until less than two months ago was all headed in that direction to try to portray this very same story to try to document this story. I simply could not foresee that in trying to bring it into contemporary times, so that we could address you know whether or not mankind has been tampered with in the past. How does that reflect on our present-day situation? I could not foresee that that would lead us to the Templar Knights, and again, just as a teaser, the Templar Knights do draw, and the family behind them do draw their origins from a divine essence in the stars. So I mean, the link is there.
+Oh, he's a fantastic man. I really admire his work. But essentially, what the evidence is continuing to suggest that somewhere in mankind's evolution, it was tampered with by beings from again, whether one calls them the heavens, the stars, whatever one chooses. And I absolutely agree with the premise that our research up until less than two months ago was all headed in that direction to try to portray this very same story to try to document this story. I simply could not foresee that in trying to bring it into contemporary times, so that we could address you know whether or not mankind has been tampered with in the past. How does that reflect on our present-day situation? I could not foresee that that would lead us to the Templar Knights, and
+
+[01:14:15] Art Bell:  
+Mm-hmm.
+
+[01:14:16] Robert Morning Sky:  
+And again, just as a teaser, the Templar Knights do draw, and the family behind them do draw their origins from a divine essence in the stars. So I mean, the link is there.
 
 [01:14:32] Art Bell:  
 Hey, yeah. So there is not, in your mind, conflict with all your years of research.
@@ -1319,7 +1325,19 @@ I'd like to ask Mister Morning Sky about the Holy Blood and Holy Grail. And ther
 The priest' name was Bérenger Saunière. He was a very odd individual, a priest that was assigned to essentially the outskirts, the perimeters of France. He was assigned to this parish, and prior to his arrival, he was very poor. He had difficulty surviving, but in attempting to rebuild a chapel, a church that was in his domain, the story is that he discovered in the ruins of this church several parchment scrolls, and on these scrolls was a genealogy. approached his superior, a cardinal, who, excuse me, a bishop, who then instructed him to go to Paris. I believe to speak to some Holy Church authorities there. They examined the parchments. When he came back to his tiny little parish, he was suddenly a very wealthy man. A bank in Paris assigned him an agent to take care of his business affairs. He was a very enigmatic priest who went from extraordinary poverty to extreme wealth. One of the most curious things about him is that when he passed away on January the 17th, he was 65 years, I believe, 65 years of age. He was quite healthy. As a matter of fact, his village had just toasted his good health and how extremely healthy he was for a man of his age. However, he suddenly dies on January 17th of a stroke, and the mystery is deepened when it is uncovered in Holy Blood and Holy Grail. It is uncovered that his housekeeper, the woman who worked for him, ordered his coffin five days before his death. Yet his heart attack, his stroke, was an accident, and so the mystery deepens about Saunière. And it appears, at least from what they are suggesting, the information that's coming out is that he accidentally discovered these scrolls that lead us to believe that there is a secret genealogy of the family of Jesus. I agree with the authors of the book Holy Blood, Holy Grail that this appears to be a deliberate manipulation of the fact that there is a deliberate effort to release this genealogy in what more dramatic way than to have a priest discover them in the ruins of a church.
 
 [01:47:38] Art Bell:  
-Robert, I had a very interesting show last night, and we were talking about the Sphinx, and we had revealed to us the fact, leaked to us, I guess, the fact that there are nine chambers that have just been discovered below the Sphinx. Graham Hancock believes there will be information contained therein that will change the nature of the world. Everything we believe, every path we have been on, he believes will be called into question as having been the wrong path. Meaning we're still on the wrong path now. I agree. You know, I've had a feeling you were going to. Let us delve into that when we come back from the high desert. You're listening to live talk radio. Well, all right. Robert Morning Sky is my guest. He's not been pulling any punches, so I'm not going to either. Art, there is documented proof that Christ existed. The Crusaders, Knights Templar, Knights Malvin, Knights... It came along in the 10th century. The Knights Templar are still carrying a grudge because Pope Clement V was persuaded to abolish the order, gave their wealth to the King of France. Be careful, Art. You are talking to an anti-Christ. I am part Indian Cherokee, and those Indians have weird beliefs. By the way, I believe the saying is, "If you divulge any secrets that you have learned here, may your bowels be ripped from your body and shoved down your throat." Otherwise, I take it, Robert, you're having a good day.
+Robert, I had a very interesting show last night, and we were talking about the Sphinx, and we had revealed to us the fact, leaked to us, I guess, the fact that there are nine chambers that have just been discovered below the Sphinx. Graham Hancock believes there will be information contained therein that will change the nature of the world. Everything we believe, every path we have been on, he believes will be called into question as having been the wrong path. Meaning we're still on the wrong path now.
+
+[01:48:25] Robert Morning Sky:  
+I agree.
+
+[01:48:25] Art Bell:  
+You know, I've had a feeling you were going to.
+
+[01:48:28] Robert Morning Sky:  
+Mm-hmm.
+
+[01:48:28] Art Bell:  
+Let us delve into that when we come back from the high desert. You're listening to live talk radio. Well, all right. Robert Morning Sky is my guest. He's not been pulling any punches, so I'm not going to either. Art, there is documented proof that Christ existed. The Crusaders, Knights Templar, Knights Malvin, Knights... It came along in the 10th century. The Knights Templar are still carrying a grudge because Pope Clement V was persuaded to abolish the order, gave their wealth to the King of France. Be careful, Art. You are talking to an anti-Christ. I am part Indian Cherokee, and those Indians have weird beliefs. By the way, I believe the saying is, "If you divulge any secrets that you have learned here, may your bowels be ripped from your body and shoved down your throat." Otherwise, I take it, Robert, you're having a good day.
 
 [01:49:47] Robert Morning Sky:  
 I'm having a very good day, sir. And one of the things that I am most pleased about in response to the fact is that those things that we've been talking about tonight are in full public view. Other authors have written about them, and so I am revealing no secret. I am simply taking pieces and putting them together and saying, "Take a look at how they fit."
@@ -2113,7 +2131,7 @@ Actually, no, it was the first time I ever heard of the night. This is the secon
 All right. Do you have a specific question?
 
 [02:32:27] Caller 37:  
-Could this is night Templar just turned on a little? Could they be? I was wondering, could they be satanic?
+Could this is Knight Templar- I just turned it on a while ago. Could they be? I was wondering, could they be satanic?
 
 [02:32:33] Art Bell:  
 Satanic?

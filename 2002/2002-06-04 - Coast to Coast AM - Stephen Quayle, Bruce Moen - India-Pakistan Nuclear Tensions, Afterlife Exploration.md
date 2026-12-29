@@ -359,7 +359,7 @@ That you that you didn't answer my question. So answer it. Should we love those 
 Yes.
 
 [00:35:48] Art Bell:  
-Bull. We should kill those people, Steve Bruce. We should kill those people.
+Bull. We should kill those people, Ste- Bruce. We should kill those people.
 
 [00:35:56] Bruce Moen:  
 Well, that may be the most unconditionally loving thing we can do. Can you believe that?
@@ -1010,7 +1010,7 @@ Oh, they do.
 Oh, yes. There are many, many of these belief system territories. Any belief system held by a group can create a reality in this area of our afterlife. We're talking about the second area.
 
 [01:16:10] Art Bell:  
-And and could your sentence to hell, let's say Thief's Hell, be eternal?
+And and could your sentence to hell, let's say Thieves' Hell, be eternal?
 
 [01:16:18] Bruce Moen:  
 Could it be eternal?
@@ -1379,7 +1379,13 @@ Oh no, I meant recent conversations.
 Yes,
 
 [01:41:02] Art Bell:  
-You have. If anybody would try and reach back and have a conversation, it would certainly be Robert.
+You have.
+
+[01:41:04] Bruce Moen:  
+Um, I-
+
+[01:41:05] Art Bell:  
+If anybody would try and reach back and have a conversation, it would certainly be Robert.
 
 [01:41:12] Bruce Moen:  
 Yes, he's certainly one of the people that I would say is still interested and active in his own way.

@@ -113,13 +113,19 @@ As prep for drilling, ultimately someday into the oceans of Europa.
 Yes.
 
 [00:10:48] Richard C. Hoagland:  
-He said on the record that for the last several decades, the National Security Agency, you know, the deepest, darkest, blackest agency, you know, had been-
+He said on the record that for the last several decades, the National Security Agency, you know, the deepest, darkest, blackest agency, you know-
 
 [00:10:59] Art Bell:  
-In the white- the whitest place in the world.
+Had been in the white- the whitest place in the world.
 
 [00:11:01] Richard C. Hoagland:  
-Had been in the whitest place in the world doing what? You know, as I said to Mike Bara the other day, what have they been doing? You know, getting microdots off penguins?
+Had been in the whitest place in the world.
+
+[00:11:02] Art Bell:  
+Yeah.
+
+[00:11:03] Richard C. Hoagland:  
+Doing what? You know, as I said to Mike Bara the other day, what have they been doing? You know, getting microdots off penguins?
 
 [00:11:08] Art Bell:  
 I know it is. I mean, why would you take an NSA asset, and I think that's what they call them, and put this person, or persons, in the Antarctic, where they would have to suffer through a long, boring, dark winter for what?

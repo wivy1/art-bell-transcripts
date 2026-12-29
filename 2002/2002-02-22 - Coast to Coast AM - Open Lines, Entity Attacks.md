@@ -562,7 +562,7 @@ Yeah. Oh yes.
 I believe him.
 
 [00:52:15] Art Bell:  
-Oh well, I absolutely thank you. I absolutely believed Colonel Corso as well. Now there was a remarkable man for whom nobody has any explanation. Nobody shoots any big holes in what the colonel said. What the colonel said stands. He is now, of course, passed away, as you probably know. But fortunately, he wrote a book about what he did before he passed. And I've never heard any challenge to any of that which he claimed. Not a shred. Wildcard line, you're on the air. Hello.
+Oh well, I absolute- thank you. I absolutely believed Colonel Corso as well. Now there was a remarkable man for whom nobody has any explanation. Nobody shoots any big holes in what the colonel said. What the colonel said stands. He is now, of course, passed away, as you probably know. But fortunately, he wrote a book about what he did before he passed. And I've never heard any challenge to any of that which he claimed. Not a shred. Wildcard line, you're on the air. Hello.
 
 [00:52:55] Caller 9:  
 Hello, Art.
@@ -1423,7 +1423,7 @@ Oh really?
 I think that's what he announced, isn't it? When he left, that he was going to go do a morning show, I believe, at KSTP in St. Paul, Minneapolis.
 
 [01:23:44] Caller 16 (Dennis):  
-St. Paul, Minneapolis.
+St. Paul, Minneapolis. Wow.
 
 [01:23:45] Art Bell:  
 Yeah.
@@ -2107,10 +2107,10 @@ Yeah, well, this went on and happened really all over the house. But it would ha
 Shake.
 
 [01:47:00] Caller 22:  
-Shake. Tremble a little bit, and I was so scared and so just like paralyzed. I couldn't move. I couldn't wait. No.
+Shake. Tremble a little bit, and I was so scared and so just like paralyzed. I couldn't move. I couldn't wake-
 
 [01:47:09] Art Bell:  
-Okay. Are you sure that it was just your bed shaking? That the floor itself was not shaking.
+Now, okay. Are you sure that it was just your bed shaking? That the floor itself was not shaking.
 
 [01:47:16] Caller 22:  
 No, no, it was just the bed.

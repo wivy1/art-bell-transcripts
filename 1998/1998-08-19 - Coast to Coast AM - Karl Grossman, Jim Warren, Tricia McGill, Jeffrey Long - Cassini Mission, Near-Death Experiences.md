@@ -320,7 +320,13 @@ I think the key here, as you were mentioning before, is what now have been if th
 Yeah.
 
 [00:33:44] Karl Grossman:  
-What now have been the consequences in terms of radiation and what we need to do. I mean, I'm getting denials. The Air Force is saying no, and this one's saying no, and so forth. But what we need are people to call their congresspeople tomorrow morning. And, I mean, this is obviously a national security issue, but I think the public health and welfare have to override in this type of situation.
+What now have been the consequences in terms of radiation and what we need to do. I mean, I'm getting denials. The Air Force is saying no, and this one's saying no, and so forth.
+
+[00:33:55] Art Bell:  
+Yeah.
+
+[00:33:56] Karl Grossman:  
+But what we need are people to call their congresspeople tomorrow morning. And, I mean, this is obviously a national security issue, but I think the public health and welfare have to override in this type of situation.
 
 [00:34:07] Art Bell:  
 Well, yeah, I agree. If there was an RTG, and this guy again claims to be a project manager,
@@ -3074,7 +3080,13 @@ Right, the control is.
 Dennis's point.
 
 [03:05:18] Tricia McGill:  
-Yeah, but see, I, I, my issue with that is that I was thinking in my own current life and those of the people I associate with, we are not held in any kind of a grip by any organized religion. However, I do realize that some people are. Okay. And that's sad.
+Yeah, but see, I, I, my issue with that is that I was thinking in my own current life and those of the people I associate with, we are not held in any kind of a grip by any organized religion. However, I do realize that some people are.
+
+[03:05:35] Art Bell:  
+Okay.
+
+[03:05:36] Tricia McGill:  
+And that's sad.
 
 [03:05:37] Art Bell:  
 Okay, Wildcard Line, you're on the air. Good morning. Where are you, please?
@@ -3098,7 +3110,13 @@ Yes, I don't want to discount any of the OBE or religious aspects of the NDEs, b
 I think so. I think so. But that's me. I've had my OBE, so I'm a believer. I haven't had an NDE, so I don't know what happens after you die. I have hopes and wishes, but I sure as hell don't know.
 
 [03:06:25] Jeffrey Long:  
-Well, I think, Art, there can be a consciousness after you clinically die, and I think if you have that consciousness, it's going to remain in the source of the consciousness, and that is the brain and in your physical body. You know, the stories we've shared with you involve people that have very clearly seen and heard things that are geographically removed from where their physical body is, that were later verified by people.
+Well, I think, Art, there can be a consciousness after you clinically die, and I think if you have that consciousness, it's going to remain in the source of the consciousness, and that is the brain and in your physical body. You know, the stories we've shared with you involve people that have very clearly seen
+
+[03:06:42] Art Bell:  
+Sure.
+
+[03:06:43] Jeffrey Long:  
+and heard things that are geographically removed from where their physical body is, that were later verified by people.
 
 [03:06:49] Art Bell:  
 I agree. It's very impressive.

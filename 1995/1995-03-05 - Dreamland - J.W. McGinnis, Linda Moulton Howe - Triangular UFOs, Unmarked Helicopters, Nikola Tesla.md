@@ -219,7 +219,19 @@ Well, with this device that Tesla had, he lowered it down into the water with ju
 His mother was right on the spot. She saw what he did, and I mean, she hailed it right off because she knew herself that nobody had ever done this before. And this was when he was five years old. With the encouragement that she gave him, he became the greatest inventor the world has ever seen.
 
 [00:23:52] Art Bell:  
-So that's how it began. There's a lot of myth, I think, around Nikola Tesla. I will have people that will call my shows all the time, Mr. McGinnis, and they will say Tesla did this or did that, attributing incredible things to him. Yes. What, in fact, is true about Nikola Tesla? They will say, for example, he invented a way that everybody in the world could receive electrical power through the air.
+So that's how it began. There's a lot of myth, I think, around Nikola Tesla. I will have people that will call my shows all the time, Mr. McGinnis, and they will say Tesla did this or did that, attributing incredible things to him.
+
+[00:24:07] J.W. McGinnis:  
+Yes.
+
+[00:24:07] Art Bell:  
+What, in fact, what, in fact, is true about Nikola Tesla?
+
+[00:24:11] J.W. McGinnis:  
+Well-
+
+[00:24:11] Art Bell:  
+They will say, for example, he invented a way that everybody in the world could receive electrical power through the air.
 
 [00:24:20] J.W. McGinnis:  
 Well, there's two different schools of thought on that, and he had two distinct, different ways of transmitting this electricity, not necessarily through the air all the time, but through the earth itself.
@@ -716,7 +728,13 @@ And then he also had a small little wand device that had a caduceus coil on it. 
 Oh, of course.
 
 [00:57:01] J.W. McGinnis:  
-Snakes going up. Yes. Crisscross each other.
+Snakes going up.
+
+[00:57:02] Art Bell:  
+Yes.
+
+[00:57:02] J.W. McGinnis:  
+They crisscross each other.
 
 [00:57:03] Art Bell:  
 Yes, sir.

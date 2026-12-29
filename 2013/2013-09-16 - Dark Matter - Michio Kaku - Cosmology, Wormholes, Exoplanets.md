@@ -1040,7 +1040,13 @@ We can do it right.
 Uh-huh. What about the Russians?
 
 [02:03:45] Michio Kaku:  
-Oh yeah, the Russians can do it as well, right? They have physicists there as well.
+Oh yeah, the Russians can do it as well, right?
+
+[02:03:48] Art Bell:  
+Right, okay.
+
+[02:03:48] Michio Kaku:  
+They have top physicists there as well. Right.
 
 [02:03:50] Art Bell:  
 All right, humor me then. Without giving me classified information, how many, how powerful in I don't know kilotons, megatons, could a device that would fit in a briefcase be?

@@ -1558,7 +1558,7 @@ Have you read the article I keep touting?
 No, I haven't done that yet.
 
 [02:02:29] Art Bell:  
-All right, I recommend you-
+All right, I recommend you do it.
 
 [02:02:30] Caller 14:  
 But bringing up that, there was something I read about some government documents. I believe it might be Robert O. Dean who talks about his work with the government or something. But there were supposedly some files under- uncovered concerning UFOs, etc., and how they've in the documents said something about humans being containers.

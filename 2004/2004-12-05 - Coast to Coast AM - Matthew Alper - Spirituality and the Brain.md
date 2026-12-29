@@ -2408,13 +2408,37 @@ Here's probably a hard question for you.
 Okay.
 
 [02:47:09] Art Bell:  
-Since you've studied religion and with your position on the God part of the brain, what religion do you think most appropriately services the God part of the brain?
+Since you've studied religion-
+
+[02:47:12] Matthew Alper:  
+Mm-hmm.
+
+[02:47:12] Art Bell:  
+And with your position on the God part of the brain-
+
+[02:47:15] Matthew Alper:  
+Mm-hmm.
+
+[02:47:16] Art Bell:  
+What religion do you think most appropriately services the God part of the brain?
 
 [02:47:28] Matthew Alper:  
-Most appropriately services the God part of the brain.
+Most appropriately services-
 
 [02:47:30] Art Bell:  
-That's right. The need for worship. What of the religions that you've looked at? What most?
+The God part of the brain. That's right.
+
+[02:47:31] Matthew Alper:  
+Well, I-
+
+[02:47:31] Art Bell:  
+The need, the need for worship. What-
+
+[02:47:33] Matthew Alper:  
+Right. Well-
+
+[02:47:33] Art Bell:  
+Of the religions that you've looked at? What most?
 
 [02:47:37] Matthew Alper:  
 Well, see the fact that they all come from that part. They all equally serve it to whatever cultural manifestation they create.

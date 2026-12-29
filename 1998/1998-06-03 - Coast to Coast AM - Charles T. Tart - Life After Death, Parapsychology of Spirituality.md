@@ -98,13 +98,13 @@ Well, if you look at these stage one rapid eye movement brainwave periods, they 
 Well, can you give me an actual time? In other words, is there even an average in a measured dream, a REM state? A dream would last roughly how long?
 
 [00:09:16] Charles T. Tart:  
-Again, it depends on the time of the night. You know, 5 to 10 minutes for that first one that starts 90 minutes in, but by the last one of the night, it may last 30 to 40 minutes. So you can have a good long dream.
+Again, it depends on the time of the night. You know, 5 to 10 minutes for that first one that starts 90 minutes in, but by the last one of the night, it may last 30 to 40 minutes.
 
-[00:09:26] Art Bell:  
-Yeah.
+[00:09:25] Art Bell:  
+So you can have a good long dream.
 
-[00:09:27] Charles T. Tart:  
-Oh yeah. Now there's actually been some very special research to calibrate the time even more precisely. There's another altered state of consciousness called lucid dreaming. When I describe it, I bet a lot of listeners will realize it.
+[00:09:26] Charles T. Tart:  
+Yeah. Oh yeah. Now there's actually been some very special research to calibrate the time even more precisely. There's another altered state of consciousness called lucid dreaming. When I describe it, I bet a lot of listeners will realize it.
 
 [00:09:39] Art Bell:  
 Okay, before we leave, though, before we leave the actual measurement of this REM state, how are you able to discern that a person is actually dreaming during the entire measured REM period?

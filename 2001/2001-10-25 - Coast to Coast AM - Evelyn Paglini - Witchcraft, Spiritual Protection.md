@@ -2321,7 +2321,25 @@ Oh, hello. Hi. Third time's a charm. Yes, Doctor Paglini.
 Yes.
 
 [02:03:32] Caller 21:  
-I've been raised in a Christian fundamental background, and I will say that the Bible stories, especially from the Old Testament, have in recent years taken on new meaning for me. And I think I don't know. It just seems like there's a lot that they don't tell us in our basic fundamental faith. When you look back in the Old Testament about Joshua marching around Jericho and it falling, and Daniel in the lion's den, and different things, there are all these interventions that were done, and Christ even had, you know, in the New Testament had his miracles, and it does teach us many things that you've talked about, like we're in a battle against principalities and spirits, and teaches us how to tune more to pray together is good, and I've learned to pray to bind the enemy and use oil. Excellent. Excellent. And these are all, but these are kind of like almost some people in some of the fundamental groups kind of think of as heresy. And I, but I'm open-minded, and I don't I believe it all works together. My main question and my curiosity is why do you feel you have to use candles and certain oils? I mean, I believe in putting like olive oil around and things like that, but to go through the ritual of a candle with a certain color.
+I've been raised in a Christian fundamental background, and I will say that the Bible stories, especially from the Old Testament, have in recent years taken on new meaning for me. And I think I don't know. It just seems like there's a lot that they don't tell us in our basic fundamental faith. When you look back in the Old Testament about Joshua marching around Jericho and it falling, and Daniel in the lion's den, and different things, there are all these interventions that were done,
+
+[02:04:05] Evelyn Paglini:  
+Mm-hmm.
+
+[02:04:05] Caller 21:  
+And Christ even had, you know, in the New Testament had his miracles, and it does teach us many things that you've talked about, like we're in a battle against principalities and spirits, and teaches us how to tune more to pray together is good, and I've learned to pray to bind the enemy and
+
+[02:04:27] Evelyn Paglini:  
+Excellent.
+
+[02:04:27] Caller 21:  
+use oil.
+
+[02:04:28] Evelyn Paglini:  
+Excellent.
+
+[02:04:29] Caller 21:  
+And these are all, but these are kind of like almost some people in some of the fundamental groups kind of think of as heresy. And I, but I'm open-minded, and I don't I believe it all works together. My main question and my curiosity is why do you feel you have to use candles and certain oils? I mean, I believe in putting like olive oil around and things like that, but to go through the ritual of a candle with a certain color.
 
 [02:04:57] Art Bell:  
 It's a really good question. Yeah, why? What is the meaning of candles that are certain colors and the oils and all of the trappings that seem to go with this, Evelyn? What? What? Why do those help? Why do those? Why are those part of it?

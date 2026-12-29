@@ -2395,7 +2395,13 @@ I'm sitting here listening to your show, and at the same time, I'm reading a boo
 Tesla?
 
 [02:05:03] Caller 9:  
-Tesla technology. Yeah. And it's about the High Frequency Active Auroral Research Project.
+Tesla technology.
+
+[02:05:04] Art Bell:  
+Yes.
+
+[02:05:05] Caller 9:  
+And it's about the High Frequency Active Auroral Research Project.
 
 [02:05:08] Art Bell:  
 Oh, like HAARP, you mean?

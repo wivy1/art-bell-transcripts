@@ -672,7 +672,13 @@ Absolutely, and they're going to be able, you know, keep in mind that that it's 
 Is it environmentally friendly, by the way?
 
 [01:03:27] Nicholas J. Begich:  
-Well, this is hard hard to say. I mean, I don't think first of all, no one has seen any environmental assessments on any of this technology because it's all classified in such ways you're not going to see it. That's problematic because we really don't know you know what happens when you miss. Obviously, you know what happens if something gets in the way. I mean, there's a lot of things that have to be considered in looking at these systems. When you look at HAARP, for instance, and its potential impact on weather systems and human physiology, both-you know-these are the things that we think need some open discussion before we start to deploy the systems. Assuming we're solving one problem, maybe creating even more immediate and serious problems.
+Well, this is hard hard to say. I mean, I don't think first of all, no one has seen any environmental assessments on any of this technology because it's all classified in such ways you're not going to see it. That's problematic because we really don't know you know what happens when you miss. Obviously, you know what happens if something gets in the way. I mean, there's a lot of things that have to be considered in looking at these systems. When you look at HAARP, for instance, and its potential impact on weather systems
+
+[01:03:56] Art Bell:  
+Yes.
+
+[01:03:56] Nicholas J. Begich:  
+and human physiology, both-you know-these are the things that we think need some open discussion before we start to deploy the systems. Assuming we're solving one problem, maybe creating even more immediate and serious problems.
 
 [01:04:10] Art Bell:  
 Nick, our weather is already turning really bad on us now. Could it be that HAARP is an attempt at remediation? Have you considered that? I mean, all possibilities remain open.
@@ -948,7 +954,13 @@ I agree with that. I don't think we're going to stop the proliferation of them. 
 Well, excuse me, but what are the- Just let's imagine an electromagnetic weapon that could produce a state of anarchy. Could suddenly sweep over people and they wouldn't even know it. They'd just be angry. They'd want to kill. They'd who knows. They'd you know, Mad Max scenario that would produce that kind of scenario in states or even across the United States. If that was in the hands of somebody else, they would use it. And I'm curious, Doctor, what would be a defense against that?
 
 [01:50:46] Nicholas J. Begich:  
-For individuals, I don't think there is any. I mean, if if a government were to, because the carriers you use are any number of carriers, so you would have to be able, you know, to monitor, you know, a lot of things. It's not as just a simple zero in on this carrier and zero in on this frequency.
+For individuals, I don't think there is any. I mean, if if a government were to, because the carriers you use are any number of carriers,
+
+[01:50:55] Art Bell:  
+Yes.
+
+[01:50:55] Nicholas J. Begich:  
+so you would have to be able, you know, to monitor, you know, a lot of things. It's not as just a simple zero in on this carrier and zero in on this frequency.
 
 [01:51:05] Art Bell:  
 Right.
@@ -1329,7 +1341,7 @@ Yeah. We and we touch on it throughout because the whole idea, what's happening,
 Oh yes.
 
 [02:32:49] Nicholas J. Begich:  
-But all three of these converge, and when they converge, you end up with a mixing of technologies that make a quantum leap above the sum their total. I mean, it's an incredible leap when those technologies combine. And you look at things like the most powerful desktop computers being a thousand times more powerful, or conversely, the miniaturization of computer computing power down to the size of a grain of rice from what you currently have on your desktop. Is all is all on the horizon, or already breadboarded by somebody?
+But all three of these converge, and when they converge, you end up with a mixing of technologies that make a quantum leap above the sum of their total. I mean, it's an incredible leap when those technologies combine. And you look at things like the most powerful desktop computers being a thousand times more powerful, or conversely, the miniaturization of computer computing power down to the size of a grain of rice from what you currently have on your desktop. Is all is all on the horizon, or already breadboarded by somebody?
 
 [02:33:25] Art Bell:  
 Exactly. All right, east of the Rockies, you are on the air with Dr. Nick Begich.

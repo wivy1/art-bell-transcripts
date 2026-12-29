@@ -49,7 +49,13 @@ Boy, though, I tell you, with your track record, it just-it wouldn't make-it doe
 We're thinking about it.
 
 [00:07:16] Art Bell:  
-You're thinking about it. Did the first one? It made $185 million. That's a lot of money, but they don't say how much you spent on it.
+You're thinking about it. Did the first one? It made $185 million. That's a lot of money.
+
+[00:07:23] Chris Carter:  
+Yeah.
+
+[00:07:23] Art Bell:  
+But they don't say how much you spent on it.
 
 [00:07:26] Chris Carter:  
 The- I think the total cost of the movie, just production and everything involved in that, was something like $63 million or $64 million or $65 million.
@@ -1516,7 +1522,13 @@ You mean my tests?
 Yes.
 
 [01:49:45] Uri Geller:  
-Oh, they were. You know, I did the test under laboratory control conditions, so no one can say, "Oh, I hoodwinked the scientist." Some skeptics still say that, but for what? But my tests were published in Nature magazine, the most prestigious scientific magazine in the world, and that was enough for me to be validated. But going back to Princeton, you know, here is a man that for 11 years took ordinary human beings, not Uri Gellers, and he discovered that ordinary people, like everyone out there, could influence random numbers on computers, and that validated PK psychokinesis. Now it's very hard today to take this power and use it in tangible manners, in constructive manners, because it's just the beginning. But I guarantee you that 25,000 years from now we will be using telepathy and we will be using psychokinesis. And probably 100,000 years from now there will be no more airplanes. You will walk into some kind of a tank, you will press a button, your body will dematerialize from Los Angeles and appear in Sydney, Australia.
+Oh, they were. You know, I did the test under laboratory control conditions, so no one can say, "Oh, I hoodwinked the scientist." Some skeptics still say that, but for what? But my tests were published in Nature magazine, the most prestigious scientific magazine in the world, and that was enough for me to be validated. But going back to Princeton, you know, here is a man that for 11 years took ordinary human beings, not Uri Gellers, and he discovered that ordinary people, like everyone out there, could influence random numbers on computers.
+
+[01:50:21] Art Bell:  
+Yes.
+
+[01:50:21] Uri Geller:  
+And that validated PK psychokinesis. Now it's very hard today to take this power and use it in tangible manners, in constructive manners, because it's just the beginning. But I guarantee you that 25,000 years from now we will be using telepathy and we will be using psychokinesis. And probably 100,000 years from now there will be no more airplanes. You will walk into some kind of a tank, you will press a button, your body will dematerialize from Los Angeles and appear in Sydney, Australia.
 
 [01:50:59] Art Bell:  
 IBM is working on it now.
@@ -1699,7 +1711,13 @@ They're not really different things, though, are they?
 But they happened. Are this thing occurred to me? What am I going to hide it? Am I going to avoid talking about it because other people will make fun out of me.
 
 [02:06:03] Art Bell:  
-No, and I think this all this power and all these things we're talking about come from one single source, whatever that is. I'm very hesitant to say what it is. I'm I don't know.
+No, and I think this all this power and all these things we're talking about come from one single source, whatever that is.
+
+[02:06:11] Uri Geller:  
+Mm-hmm.
+
+[02:06:11] Art Bell:  
+I'm very hesitant to say what it is. I don't know.
 
 [02:06:15] Uri Geller:  
 Yes, and you know, Art, there is a very slight similarity in your website and mine. Is that I use the SETI@home screensaver.

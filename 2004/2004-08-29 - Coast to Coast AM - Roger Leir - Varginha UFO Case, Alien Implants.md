@@ -1343,7 +1343,7 @@ I've been to Brazil many, many times, and I've been talking at UFO conclave down
 Why and who?
 
 [01:42:26] Roger Leir:  
-Well, some of the researchers didn't want me going there for whatever the reasons. There was many rumors that the Brazilian military had frightened everybody to death. They didn't want outsiders into the area. I heard stories that the areas of interest were not accessible anymore. That the three girls weren't there. Other witnesses wouldn't talk. Just all kinds of rumors and stuff. And so I kept insisting. And so it was set up. Of course, my quest was to go there to look for physical evidence.
+Well, some of the researchers didn't want me going there for whatever the reasons. There was many rumors that the Brazilian military had frightened everybody to death. They didn't want any outsiders into the area. I heard stories that the areas of interest were not accessible anymore. That the three girls weren't there. Other witnesses wouldn't talk. Just all kinds of rumors and stuff. And so I kept insisting. And so it was set up. Of course, my quest was to go there to look for physical evidence.
 
 [01:43:02] Art Bell:  
 Physical evidence, sure.

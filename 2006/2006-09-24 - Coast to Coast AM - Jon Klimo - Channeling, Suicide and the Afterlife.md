@@ -987,7 +987,7 @@ Then he smiled at me, and he said something like, "Your name stands for somethin
 Yes.
 
 [02:14:09] Caller 12:  
-And I was just sitting there going, "Yes, yes, I understand. I know. I know."
+And I was just sitting there going, "Yes, yes, I understand. I know. Mm-hmm. I know."
 
 [02:14:13] Jon Klimo:  
 Mm-hmm.
@@ -1032,13 +1032,13 @@ Correct.
 You get there, and then you can - there'll be an email contact point there.
 
 [02:15:42] Jon Klimo:  
-Right.
+Right. Right.
 
 [02:15:43] Art Bell:  
-Right. A lot of people are going to contact you, and they're going to have questions for you.
+A lot of people are going to contact you, and they're going to have questions for you.
 
 [02:15:46] Jon Klimo:  
-Our listener still there?
+Is- is our listener still there?
 
 [02:15:48] Art Bell:  
 No, no, we're coming up on a break right now.

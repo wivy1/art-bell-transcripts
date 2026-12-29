@@ -89,7 +89,13 @@ Even then, at first, it only would seem to be a dot of light, almost a star. It 
 And my girlfriend was looking at it through binoculars. She was going berserk over what she was seeing, and I could see it with my eyes. I was just trying to get it focused with the camera.
 
 [00:24:04] Art Bell:  
-Oh, I understand. That's hard to do at night. It's really hard to do. And so, you finally obviously got it focused, and then if I know the camera you have, so you have a really good zoom, right? Mechanical and then digital, right?
+Oh, I understand. That's hard to do at night. It's really hard to do. And so, you finally obviously got it focused, and then if I know the camera you have, so you have a really good zoom.
+
+[00:24:18] Carl Lynch:  
+Right.
+
+[00:24:18] Art Bell:  
+Mechanical and then digital, right?
 
 [00:24:20] Carl Lynch:  
 Right. That's right.

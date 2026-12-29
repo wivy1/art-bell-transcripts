@@ -776,10 +776,10 @@ I would say there'd be a yes from even many of the New Age types. Why, Ed, are y
 Easy for you to understand. I fell in love with a very beautiful young Ukrainian girl with a very beautiful young daughter, and that's my new home. Wherever she is, that's my home.
 
 [01:44:38] Art Bell:  
-Love over safety, right?
+Love over safety.
 
-[01:44:41] Edward A. Dames:  
-It comes first. Life.
+[01:44:40] Edward A. Dames:  
+Right. It comes first. Life is-
 
 [01:44:42] Art Bell:  
 Actually, I do understand that, Ed. I really do. So that's the answer. So these solar flares, we are at the tipping point polarity-wise on the sun, and you feel that as the next cycle begins, it's going to start very quickly and it's going to be very big.
@@ -971,7 +971,7 @@ Yeah, I'm sure. Especially, I am a province girl. We do believe we can really he
 All right. So one night, this aswang attacked your house. This was from what? From some - the people are aswang also, is that right?
 
 [02:01:02] Airyn Bell:  
-Yeah, there are people in the morning, but at night they become some creature. I don't know what really the face, but we do believe they are real because we can. All of us know many people heard and also some of our neighbors see.
+Yeah, they are people in the morning, but at night they become some creature. I don't know what really the face, but we do believe they are real because we can. All of us know many people heard and also some of our neighbors see.
 
 [02:01:21] Art Bell:  
 So you actually - some of your neighbors have actually seen this aswang?

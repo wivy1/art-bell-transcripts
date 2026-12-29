@@ -512,10 +512,10 @@ All right, we're going to get to calls shortly, but this is from Diane in Southe
 I think I know what Diane's talking about. If I understand that correctly, it can either-I've seen instances where those were taken to be an indication of the presence of a departed loved one or a superior spiritual being, and possibly something else, but usually one or the other.
 
 [00:58:23] Art Bell:  
-Huh? I've heard people talk of blue-white flashes,
+Huh? I've heard people talk of blue-white flashes.
 
-[00:58:27] John Ronner:  
-Or speckled light, or sometimes balls of light, and so on that will appear.
+[00:58:28] John Ronner:  
+Mhm. Or speckled light, or sometimes balls of light, and so on that will appear.
 
 [00:58:32] Art Bell:  
 Exactly.
@@ -938,7 +938,7 @@ Yeah.
 But there is a dark side, John. There are people publishing books, relating stories told with much more hesitantly about going to hell.
 
 [01:31:15] John Ronner:  
-Yeah, there was a lot of criticism, Art. You know, of the near-death experience some years back. It became kind of all the rage. You might have even treated the subject on your own program. The criticism was, well, the near-death experience is just too warm and fuzzy. Everybody's having a wonderful time, you know. Isn't anybody isn't anybody having a bad time in the afterlife? And there was a lot of examination about that issue in different programs. So I think what has happened. Well, first of all, let me say this: What's so bad about the overwhelming or the great majority of average people who are neither Al Capone or Mother Teresa having a rather pleasant time of it in the afterlife? If we live in a-
+Mhm. Yeah, there was a lot of criticism, Art. You know, of the near-death experience some years back. It became kind of all the rage. You might have even treated the subject on your own program. The criticism was, well, the near-death experience is just too warm and fuzzy. Everybody's having a wonderful time, you know. Isn't anybody isn't anybody having a bad time in the afterlife? And there was a lot of examination about that issue in different programs. So I think what has happened. Well, first of all, let me say this: What's so bad about the overwhelming or the great majority of average people who are neither Al Capone or Mother Teresa having a rather pleasant time of it in the afterlife? If we live in a-
 
 [01:31:54] Art Bell:  
 Oh, nothing.

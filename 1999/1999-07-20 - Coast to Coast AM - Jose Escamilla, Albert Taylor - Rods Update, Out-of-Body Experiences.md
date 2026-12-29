@@ -370,7 +370,13 @@ He's rather circumspect and intriguing when he talks about- He went to the White
 Or at least that's how he presents it. How he presents himself.
 
 [00:50:24] Art Bell:  
-That's how he presents himself. That's right.
+That's how he presents himself.
+
+[00:50:25] Albert Taylor:  
+Right.
+
+[00:50:26] Art Bell:  
+That's right.
 
 [00:50:27] Albert Taylor:  
 Right.
@@ -694,7 +700,13 @@ Correct. Yes.
 So what happens is you're giving your consciousness something to hang on to while the body falls asleep. It's kind of like when you're on the freeway. I've mentioned this before. When you're driving and maybe you've been tired, and no matter how you try to stay awake, for a brief second you nod out at the wheel.
 
 [01:14:06] Art Bell:  
-That's right, and you jerk back and you go-
+That's right, and you jerk back and you-
+
+[01:14:08] Albert Taylor:  
+Right.
+
+[01:14:08] Art Bell:  
+And you go-
 
 [01:14:10] Albert Taylor:  
 No matter how hard you try-
@@ -703,7 +715,7 @@ No matter how hard you try-
 You say- Actually, you usually say the same thing that pilots are said to say just before they crash.
 
 [01:14:17] Albert Taylor:  
-Right. So that's you're trying to induce in a safe environment, and you're trying. You're laying in your bed. You don't have to worry about jerking back awake and finding yourself doing 70 on the wrong side of the freeway or whatever.
+Right. So that's what you're trying to induce in a safe environment, and you're trying. You're laying in your bed. You don't have to worry about jerking back awake and finding yourself doing 70 on the wrong side of the freeway or whatever.
 
 [01:14:29] Art Bell:  
 Well, these experiences do occur on the cusp of sleep, don't they?
@@ -1246,13 +1258,19 @@ And I recommend try as many things as you can until you find something that feel
 Have you tried some of the Monroe techniques?
 
 [01:39:08] Albert Taylor:  
-I've listened to the Hemi-Sync in the very beginning tapes.
+I've listened to the Hemi-Sync in the very beginning-
+
+[01:39:11] Art Bell:  
+Yes.
+
+[01:39:11] Albert Taylor:  
+Tapes.
 
 [01:39:12] Art Bell:  
 Yes.
 
 [01:39:12] Albert Taylor:  
-Yes. It definitely got me into a very relaxed state. I definitely got the vibration and things like that. But me, unfortunately, I was using a cassette tape recorder.
+It definitely got me into a very relaxed state. I definitely got the vibration and things like that. But me, unfortunately, I was using a cassette tape recorder.
 
 [01:39:21] Art Bell:  
 Right.

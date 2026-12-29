@@ -770,12 +770,18 @@ Sure.
 Is it very interesting? So, what do you think you saw?
 
 [00:47:55] Joshua P. Warren:  
-Well, we are certainly familiar with the traditional aircraft, with you know airplanes or satellites for that matter and things which travel horizontally so to speak across the sky but we have never seen anything quite like that and of course I wouldn't even begin to speculate but I will tell you about some of the tales that I have been told regarding UFO activity in that area and see if perhaps our sighting fits in.
+Well, we are certainly familiar with the traditional aircraft, with you know airplanes or satellites for that matter and things which travel horizontally so to speak across the sky but we have never seen anything quite like that and of course I wouldn't even begin to speculate but I will tell you about some of the tales that I have been told regarding UFO activity in that area, and then you-
+
+[00:48:20] Art Bell:  
+Sure.
+
+[00:48:21] Joshua P. Warren:  
+See if perhaps our sighting fits in.
 
 [00:48:23] Art Bell:  
-Sure. Sure.
+Sure.
 
-[00:48:23] Joshua P. Warren:  
+[00:48:24] Joshua P. Warren:  
 A lot of people believe that Brown Mountain is actually hollow or at least it has hollow portions and the interior of the mountain serves as some sort of an alien landing base.
 
 [00:48:33] Art Bell:  
@@ -1475,10 +1481,10 @@ At the same time, if there was proof that there is no such thing as life after d
 Well, I do think there are consequences for actions, and this may seem pretty far out to you, but I remember reacting really strongly when the Taliban some months ago blew up the two gigantic Buddhas. Do you remember that?
 
 [01:55:57] Joshua P. Warren:  
-Yes.
+Yes, uh-huh. Yeah.
 
 [01:55:59] Art Bell:  
-Yes. And just look what's happened.
+And just look what's happened.
 
 [01:56:01] Joshua P. Warren:  
 Oh yeah, yeah. There you go. Well, really, you know, you can look at ideas of consequence in many ways, but basically it boils down to: for every action, there's an opposite but equal reaction, and you can, you know, that's how we view it scientifically. You can also call that karma. You know, if you're a Christian, you can say, "Well, you know, Jesus says you reap what you sow." But it boils down to the same concept. For every action, there's an opposite but equal reaction. And I think that ultimately, somehow, that applies to all aspects of the universe, including how we behave.
@@ -1625,13 +1631,13 @@ Oh wow, there's no telling. And as a matter of fact, I was speaking with an edit
 Boy, it sure wouldn't surprise me, caller. Thank you. It wouldn't surprise me a bit. I mean, after all, if there is anything to this, and if there is anything to the fact that a spirit may well be confused and sort of in a transition period, especially when it just instantly dies unexpectedly, then surely in that area you would expect there to be a lot of inexplicable things going on, wouldn't you?
 
 [02:07:34] Joshua P. Warren:  
-Yes, absolutely. And I'm sure at some point I will probably investigate that area. You know, I would want to certainly wait until it was a less sensitive subject as right now.
+Yes, absolutely. And I'm sure at some point I will probably investigate that area. You know, I would want to certainly wait until it was a less sensitive subject than it is right now.
 
 [02:07:45] Art Bell:  
-Yes.
+Yes. Yes.
 
-[02:07:46] Joshua P. Warren:  
-Yes. But you know, just like battlefields, places where thousands of people die in short periods of time.
+[02:07:47] Joshua P. Warren:  
+But you know, just like battlefields, you know, places where thousands of people die in short periods of time.
 
 [02:07:53] Art Bell:  
 Yes, but a battlefield. Even though I understand it would be very likely a haunted place, if you're in battle, you have some expectation, I suppose, of getting killed.

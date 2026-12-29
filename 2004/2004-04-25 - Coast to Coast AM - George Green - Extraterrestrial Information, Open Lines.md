@@ -929,7 +929,13 @@ All right. Well, I want to start. There's a few things I want to get here. If yo
 Yes, they are just like humans.
 
 [00:58:34] Art Bell:  
-Just like humans. Then how do you know they were ETs?
+Just like humans.
+
+[00:58:36] George Green:  
+They are.
+
+[00:58:36] Art Bell:  
+Then how do you know they were ETs?
 
 [00:58:41] George Green:  
 Well, I don't know. I guess you could just say they're just humans communicating, but they had the spacecraft and they had all this other technology.
@@ -1367,10 +1373,22 @@ Yes.
 I was invited. I was invited to a meeting in Aspen, Colorado, and I came up to Aspen with my two daughters. And I walked in the room. They said, "We want you to be the finance chairman for the next president of the United States."
 
 [01:19:26] Art Bell:  
-Oh. That's pretty heavy. And whose campaign were they?
+Oh. And-
+
+[01:19:27] George Green:  
+That's pretty heavy, isn't it?
+
+[01:19:28] Art Bell:  
+Whose campaign were they?
+
+[01:19:30] George Green:  
+Jimmy Carter.
+
+[01:19:31] Art Bell:  
+Jimmy Carter.
 
 [01:19:32] George Green:  
-Jimmy Carter. Two years before he was even, he happened to be sleeping on a couch in New York City, waiting for his meeting with David Rockefeller. I'm in Aspen with some of the world leaders,
+Two years before he was even, he happened to be sleeping on a couch in New York City, waiting for his meeting with David Rockefeller. I'm in Aspen with some of the world leaders,
 
 [01:19:44] Art Bell:  
 And they asked you to be the financial chairman. And what did you say?

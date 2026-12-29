@@ -934,13 +934,25 @@ Art, are you looking, by the way, at the?
 Yes, I have a question. Sure, Rick in Washington, Illinois. Please let the audience know that Hebrew is read from right to left.
 
 [01:40:44] Michael Heiser:  
-That is correct. Correct.
+Mm-hmm.
+
+[01:40:45] Art Bell:  
+That is correct?
+
+[01:40:46] Michael Heiser:  
+Mm-hmm. Correct.
 
 [01:40:47] Art Bell:  
-Okay. I just people who are going to the page, I think, should understand that.
+Okay. I just- people who are going to the page, I think, should understand that.
 
 [01:40:52] Michael Heiser:  
-The same scribes who wrote the great- who copied the Great Isaiah Scroll used the same spelling conventions as the one who did Isaiah B, which is far less complete. Isaiah, the great Isaiah scroll, is the one that I took the example from, and that is within the Masoretic tradition. Well, is your contention that we're not talking about different text families? We're not talking about word disagreements between text families. We're talking about letter differences, which is crucial for the code. And I think that the Dead Sea Scrolls, particularly this example, is completely undermining the point.
+The same scribes who wrote the great- who copied the Great Isaiah Scroll used the same spelling conventions as the one who did Isaiah B, which is far less complete. Isaiah, the great Isaiah scroll, is the one that I took the example from, and that is within the Masoretic tradition.
+
+[01:41:09] Grant Jeffrey:  
+Well, is your contention that-
+
+[01:41:09] Michael Heiser:  
+We're not talking about different text families. We're not talking about word disagreements between text families. We're talking about letter differences, which is crucial for the code. And I think that the Dead Sea Scrolls, particularly this example, is completely undermining the point.
 
 [01:41:26] Grant Jeffrey:  
 Is your contention that in the Torah that it's also that you've got a hopeless degree of variance between the Dead Sea Scrolls and the Masoretic in the Torah?
@@ -2605,10 +2617,16 @@ Yeah, it's off.
 Okay.
 
 [04:06:37] Caller 12 (Tom):  
-I'm Tom from L.A. on KFI.
+I'm Tom from L.A. on-
 
 [04:06:40] Art Bell:  
-KFI. You bet.
+KFI.
+
+[04:06:40] Caller 12 (Tom):  
+We get on KFI.
+
+[04:06:41] Art Bell:  
+You bet.
 
 [04:06:41] Caller 12 (Tom):  
 Yeah. Hey, Art. I got an idea for you for like a segment on your show.

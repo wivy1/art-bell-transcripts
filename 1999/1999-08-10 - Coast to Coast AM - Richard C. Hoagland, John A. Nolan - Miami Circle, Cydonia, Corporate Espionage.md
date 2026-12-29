@@ -506,10 +506,22 @@ I've been reading it.
 What is interesting to me is if you actually look at the plot of these objects, by the time the Earth physically sails into the Beta Taurid stream, which is November 5th and 6th, this comet Lee will be like a harbinger moving through Pegasus. Remember Pegasus last year?
 
 [00:32:20] Art Bell:  
-Well, comets are harbingers. Yes.
+Well,
+
+[00:32:21] Richard C. Hoagland:  
+Remember the-
+
+[00:32:21] Art Bell:  
+Com- comets are harbingers, yes.
 
 [00:32:23] Richard C. Hoagland:  
-Yes. Remember the remarkable morass we got ourselves into with Pegasus?
+Yes.
+
+[00:32:23] Art Bell:  
+Of change.
+
+[00:32:24] Richard C. Hoagland:  
+Remember the remarkable morass we got ourselves into with Pegasus?
 
 [00:32:28] Art Bell:  
 Yes.

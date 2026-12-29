@@ -354,14 +354,11 @@ And why did they have it? They had it because there had been a previous civiliza
 [00:18:23] Albert Taylor:  
 Right. And the forbidden artifact was a doll that said "Mama" when humans didn't speak in that particular time period.
 
-[00:18:31] Art Bell:  
-Right.
-
 [00:18:31] Albert Taylor:  
-I remember.
+Right, I remember.
 
 [00:18:32] Art Bell:  
-Well, and so it's entirely possible that there is such old ancient knowledge that we are forbidden to know because of some reason, just like that. Isn't it possible?
+Oh yeah. And, and so it's entirely possible that there is such old ancient knowledge that we are forbidden to know because of some reason, just like that. Isn't it possible?
 
 [00:18:45] Albert Taylor:  
 It is very possible. As a matter of fact, if you look at a lot of the ancient wonders such as Stonehenge and the pyramids and a lot of things like that, and even I believe they found a bead that the hole drilled in the bead was so perfect you'd have to have almost a laser to be able to accomplish it. So there's a lot of things today we cannot explain. I saw them trying to build a replica of Stonehenge with all the weight that it had going on, and it was almost a catastrophe. And we had to use modern equipment to even get close to it.
@@ -2611,10 +2608,16 @@ You know, we haven't proved yet that what we're measuring is the soul leaving. S
 What's your thought on it? And the reason I'm asking is because I do believe that we have a soul, and I do believe there's an afterlife, and I do believe there's a lot more than.
 
 [02:18:11] Art Bell:  
-I tend toward believing all of that myself, sir, and I also believe that animals
+I tend toward believing all of that myself, sir,
 
-[02:18:17] Caller 12 (Dave):  
-Don't you down deep don't you just you don't you know I'm not a real religious guy, Art, but
+[02:18:14] Caller 12 (Dave):  
+Yeah.
+
+[02:18:14] Art Bell:  
+and I, I also believe that animals-
+
+[02:18:16] Caller 12 (Dave):  
+But Art, don't you, don't you down deep don't you just you don't you know I'm not a real religious guy, Art, but
 
 [02:18:22] Art Bell:  
 No same here.
@@ -3002,6 +3005,9 @@ Wow.
 
 [02:33:44] Caller 15 (Scott):  
 And they, well, you've had your OBE?
+
+[02:33:49] Albert Taylor:  
+Yes.
 
 [02:33:49] Art Bell:  
 That's it.

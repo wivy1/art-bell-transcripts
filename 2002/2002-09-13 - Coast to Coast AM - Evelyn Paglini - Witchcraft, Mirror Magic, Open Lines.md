@@ -95,10 +95,16 @@ So what I would suggest is that the UN should issue a resolution demanding that 
 No. Or what?
 
 [00:26:54] Caller 2 (Bruce):  
-Or what? Or we'll put together a coalition of forces and send them in and depose your leader, which is what you guys want to do in Iraq, and the reason that I think that we should do that is because I'm one of those people who believes what's good for the goose is good for the gander. So put that in your pipe and smoke it.
+Or what? Or we'll put together a coalition of forces and send them in and depose your leader, which is what you guys want to do in Iraq, and the reason that I think that we should do that is because I'm one of those people who believes what's good for the goose is good for the gander.
+
+[00:27:07] Art Bell:  
+Well.
+
+[00:27:07] Caller 2 (Bruce):  
+So put that in your pipe and smoke it.
 
 [00:27:10] Art Bell:  
-All right, nice. Why not? We'll smoke on that one for a while. The world invades the U.S. The U.N. demands that we sign the Kyoto Accord. I mean, it's not like a mandatory thing. You could either sign or not. I mean, that was rule, right? We didn't sign. That's okay. Might not be okay in terms of what it causes if what he believes is true is true. But having the U.N. with an invasion force coming in, I don't think so. I don't think so. You know what I have to say about the U.N.? I think the U.N. building is really nice in New York. It's a very cool building. If you look at the UN, it's a nice building. That's about all I can say about the UN. West of the Rockies, you're on the air. Hello.
+All right, thanks. Why not? We'll smoke on that one for a while. The world invades the U.S. The U.N. demands that we sign the Kyoto Accord. I mean, it's not like a mandatory thing. You could either sign or not. I mean, that was rule, right? We didn't sign. That's okay. Might not be okay in terms of what it causes if what he believes is true is true. But having the U.N. with an invasion force coming in, I don't think so. I don't think so. You know what I have to say about the U.N.? I think the U.N. building is really nice in New York. It's a very cool building. If you look at the UN, it's a nice building. That's about all I can say about the UN. West of the Rockies, you're on the air. Hello.
 
 [00:27:54] Caller 3 (Andrea):  
 Hi, this is Andrea in Montrose, California.
@@ -1364,7 +1370,13 @@ Right.
 Then what you need to do is a cleansing, and even if you don't know who the person that is sending this negativity to you, you can still do a reversal, where that person who is doing the sending is going to get it back.
 
 [01:41:37] Art Bell:  
-All right. Well, here's a question you might want to struggle with a little bit. The average listener out there right now. Let's say they buy into this generally. If somebody with your talents, Evelyn, were going after somebody out in this audience in a negative manner, if you set out to go after somebody in this audience, an amateur, somebody who perhaps believes but doesn't know what the hell they're doing, really. That'd be the average listener tonight. If you went after them, could they prevent you from coming after them, or would you get them?
+All right. Well, here's a question you might want to struggle with a little bit. The average listener out there right now. Let's say they buy into this generally. If somebody with your talents, Evelyn,
+
+[01:41:50] Evelyn Paglini:  
+Mm-hmm.
+
+[01:41:51] Art Bell:  
+were going after somebody out in this audience in a negative manner, if you set out to go after somebody in this audience, an amateur, somebody who perhaps believes but doesn't know what the hell they're doing, really. That'd be the average listener tonight. If you went after them, could they prevent you from coming after them, or would you get them?
 
 [01:42:12] Evelyn Paglini:  
 Okay, if they you're talking that I don't have no justification.

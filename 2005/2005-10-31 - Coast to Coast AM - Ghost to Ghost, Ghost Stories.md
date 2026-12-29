@@ -1318,16 +1318,28 @@ Right.
 We go in and open up the door, and in the middle of the room is this Big Bird, you know, back way back when they had Big Birds that would talk, and I'm sure they still have them, and a Teddy Ruxpin that would tell stories. Okay, well they were carrying on. It was like they were talking to one another, and so me and her start laughing. It's like, oh, you've left the toys on, you know, you're scared for nothing. We go into the room to turn them off, and it's at that point that we realize they're not on; their little thing is on off, and to top that up, it has no batteries in it.
 
 [01:11:20] Art Bell:  
-Uh huh. Oh my God! And these, so these toys have animated and are in some sort of dialogue with each other. That's what.
+Uh huh. Oh my God! And these, so these toys have animated and are in some sort of dialogue with each other. And-
 
 [01:11:28] Caller 13 (Kela):  
-Yeah.
+That's what- Yeah.
 
 [01:11:29] Art Bell:  
 No batteries. No on switch. Nothing. Huh.
 
 [01:11:31] Caller 13 (Kela):  
-Right. Okay. Like I'm not a scaredy cat, Art. Maybe I should be, but I'm not. It really, you know, I kept thinking, I have something to do. It's a new toy. They, you know, some kind of manufacturing thing.
+Right.
+
+[01:11:32] Art Bell:  
+Uh.
+
+[01:11:33] Caller 13 (Kela):  
+Okay.
+
+[01:11:34] Art Bell:  
+Mm.
+
+[01:11:34] Caller 13 (Kela):  
+Like I'm not a scaredy cat, Art. Maybe I should be, but I'm not. It really, you know, I kept thinking, I have something to do. It's a new toy. They, you know, some kind of manufacturing thing.
 
 [01:11:45] Art Bell:  
 Yeah.

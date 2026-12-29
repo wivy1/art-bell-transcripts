@@ -2861,7 +2861,7 @@ But Bonnie, what if there is a some sort of attack from Iraq and we attack back?
 I don't think that we would see a cascade effect in those situations. You really see a cascading effect where you're going into countries, not our country, but some other countries like India and Pakistan or China and Russia attacking each other. What do they call that? The bear and the dragon.
 
 [02:45:46] Art Bell:  
-Yeah, or again in the Middle East. Now you've got to consider a possibility, Bonnie.
+Yeah, or again in the Middle East. Now you've got to consider a possibility, Bonnie, that-
 
 [02:45:50] Bonnie Ramthun:  
 Oh, Israel. Yeah.

@@ -633,10 +633,10 @@ Oh, that was 800.
 Yeah, 800. Right, and she had heard rumors. There had been the rumor mill going around Europe at the time that that was going to be a target. And as it turns out, it was just an explosive fuel tank. The best they can figure. The CIA did do scenarios, computer simulations on that.
 
 [00:54:31] Art Bell:  
-I wonder how really sure we are that that was not a terrorist attack.
+I wonder how really sure we are that that was not a terrorist attack. You know-
 
 [00:54:37] David Hagberg:  
-You know how sure can you be of anything except death and taxes? I guess the best studied opinion that we have is that the fuel tank, the fumes of fuel tank exploded-and we're going through a number of scenarios now to try to stop it. Like putting nitrogen gas, pumping nitrogen gas as the fuel tank and airplane empties, put nitrogen gas in. It's inert.
+We don't. You know, how sure can you be of anything except death and taxes? I guess the best studied opinion that we have is that the fuel tank, the fumes of fuel tank exploded-and we're going through a number of scenarios now to try to stop it. Like putting nitrogen gas, pumping nitrogen gas as the fuel tank and airplane empties, put nitrogen gas in. It's inert.
 
 [00:55:01] Art Bell:  
 I know, but you know, looking back, David, there were an awful lot of people who saw a missile. There were even some photographs.
@@ -1209,13 +1209,13 @@ I was in Vietnam.
 Uh-huh. Well, I guess you do know about Vietnam? We were winning the war. We were winning the war. If it was being allowed to fight, we were terrorizing the VC out there in the bush, and we were winning that way. Once we stopped fighting that way, once we started fighting a European war of attrition, we lost. We the Americans didn't have the will to keep going with that.
 
 [01:46:11] Art Bell:  
-Well, your will is sapped away pretty quickly when you have a president like Johnson. I have a lot of anger, kind of anger.
+Well, your will is sapped away pretty quickly when you have a president like Johnson. I have a lot of, lot of anger, pent-up anger.
 
 [01:46:21] David Hagberg:  
-I have. I had for years and years lots and lots of shame, and I mean it was just burning. And see, I can get my aggressions out by writing book scenarios and having the good guys win and maybe even evil stupid presidents or stupid military commanders get their comeuppance at the end and
+I have. I had for years and years lots and lots of shame, and I mean it was just burning. And see, I can get my aggressions out by writing book scenarios and having the good guys win and maybe even evil stupid presidents or stupid military commanders get their comeuppance at the end, and, and, and-
 
-[01:46:43] Art Bell:  
-And yeah, well, as prophetic as it's been, you probably ought to take up golf.
+[01:46:45] Art Bell:  
+Yeah, well, as prophetic as it's been, you probably ought to take up golf.
 
 [01:46:48] David Hagberg:  
 Well, just finishing a novel now. If it turns out that-

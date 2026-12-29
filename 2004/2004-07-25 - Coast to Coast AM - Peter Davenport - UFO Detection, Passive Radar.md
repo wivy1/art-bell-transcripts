@@ -422,7 +422,13 @@ Very good point.
 Also, a bad time to fly. I mean, if you are a UFO and you don't want to be spotted, a very bad time to fly. If you do want to be spotted, and that's something I'm sure we'll discuss whether or not they really want to be seen, then it'd be a great time to fly because everybody's looking up.
 
 [00:50:05] Peter Davenport:  
-Absolutely. Yep. Something very similar happened just 7 years ago. I remember the date. It was Friday, the Fourth of July, 1997. The first report we got that evening was from an FAA air traffic controller in Paducah, Illinois, just on the south side of the Ohio River. He said he was in the tower, he was on duty at Paducah Airport, looking north, and he saw a dramatic fireball come straight down in the northern sky from his vantage point, straight down in the night sky, and he braced himself for an explosion. In point of fact, that object appears to have leveled out when it got close to the ground, and it streaked across Illinois. It streaked across Missouri, where it is reported by many people to have stopped, and then it disappeared to wherever it was headed, but these events are taking place all the time. It is subject that you and I have discussed now for almost a decade. Is why is the press not covering these events? Why do they not touch the subject of ufology? That is even more interesting to me than the issue of UFOs themselves.
+Absolutely.
+
+[00:50:06] Art Bell:  
+Yep.
+
+[00:50:07] Peter Davenport:  
+Something very similar happened just 7 years ago. I remember the date. It was Friday, the Fourth of July, 1997. The first report we got that evening was from an FAA air traffic controller in Paducah, Illinois, just on the south side of the Ohio River. He said he was in the tower, he was on duty at Paducah Airport, looking north, and he saw a dramatic fireball come straight down in the northern sky from his vantage point, straight down in the night sky, and he braced himself for an explosion. In point of fact, that object appears to have leveled out when it got close to the ground, and it streaked across Illinois. It streaked across Missouri, where it is reported by many people to have stopped, and then it disappeared to wherever it was headed, but these events are taking place all the time. It is subject that you and I have discussed now for almost a decade. Is why is the press not covering these events? Why do they not touch the subject of ufology? That is even more interesting to me than the issue of UFOs themselves.
 
 [00:51:25] Art Bell:  
 It is interesting, and they do, of course, to some degree cover it. Television needs pictures, you know, and sometimes, and lately, I guess, with all the camcorders, we've been getting more pictures than we used to. But they, number one, they need pictures.
@@ -1156,8 +1162,8 @@ Well, the question, though, is whether we know we have these things. But should 
 [02:20:31] Caller 13 (Steve):  
 Absolutely. But we have the technology, just as you are talking about this evening, to receive the signals and observe these things.
 
-[02:20:39] Art Bell:  
-Sure.
+[02:20:38] Art Bell:  
+Sure. Sure.
 
 [02:20:39] Caller 13 (Steve):  
 The technology is there. The U.S. military and intelligence are already using that. They know. They're just not telling us.

@@ -80,13 +80,22 @@ Well, my history in the church generally was that I became at 18. I entered a re
 Father, that's very interesting. What you have just described, I'm sure, is was even tougher than certainly what I went through. I was in the Air Force and I went through basic training at Lackland, and their job was to almost try and break you. Maybe that's the wrong way to put it. In other words, they would instill in you discipline, and if you could not conform, you were out of there.
 
 [00:10:26] Malachi Martin:  
-You had to go. I know. It's the same. It was the same thing basically in basic training. For instance, the first job I had, it was always physical labor with an amount of spiritual reading and contemplation. The first physical job I had, I was cleaning 300 glasses, tumblers, you know, for drinking water.
+You had to go. I know. It's the same. It was the same thing basically in basic training. For instance, the first job I had, it was always physical labor with an amount of spiritual reading and contemplation. The first physical job I had, I was cleaning 300 glasses, tumblers, you know, for drinking
+
+[00:10:44] Art Bell:  
+Sure.
+
+[00:10:44] Malachi Martin:  
+Water.
 
 [00:10:45] Art Bell:  
-Sure. Sure.
+Sure.
 
 [00:10:45] Malachi Martin:  
 And have you ever tried to clean 300 glasses by hand? No dishwasher. This is all done by hand.
+
+[00:10:52] Art Bell:  
+Huh.
 
 [00:10:52] Malachi Martin:  
 And in the middle of that labor, it was a labor. The a young novice, like me, but a second year man, came in and said, "Brother Martin, you need it outside in the garden." So, usefully, I went outside in the garden, and I was given a hoe. And the paths were grown with moss, and I was ordered to clean paths. In the middle of that, Brother Walsh, the master of works, the other novice, came and said, "Brother Martin, what are you doing here?" I said, "I'm hoeing the moss." He said, "Didn't I tell you to clean the glasses this morning?" I got my first reaction was, "Yes, but."
@@ -1667,10 +1676,16 @@ I think that something will take place. I don't know. I'm not a prophet.
 A week to 10 days-that's a short call. Wildcard line, you're on the air with Father Martin. Hi.
 
 [02:26:35] Caller 3:  
-Hi. Superb program this evening, Art. Thank you, Father Martin.
+Hi. Superb program this evening, Art.
+
+[02:26:38] Art Bell:  
+Thank you.
+
+[02:26:38] Caller 3:  
+Father Martin.
 
 [02:26:39] Malachi Martin:  
-Sir,
+Sir?
 
 [02:26:40] Caller 3:  
 Are you familiar with a book of Enoch? It was translated by the Archbishop of Cashel, Richard Laurence.
@@ -2414,10 +2429,10 @@ Even older people rebel.
 Of course, but young people above all. There's a period of rebellion.
 
 [02:57:56] Art Bell:  
-Above all, yes, sir. So, you know, there's some probably some substance to that, and I wonder how the church looks at that. In other words, do they worry that they create a temptation by? Yes,
+Above all, yes, sir. So, you know, there's some probably some substance to that, and I wonder how the church looks at that. In other words, do they worry that they create a temptation by-
 
 [02:58:10] Malachi Martin:  
-By suppression.
+Yes, by suppression.
 
 [02:58:11] Art Bell:  
 Yes, sir.

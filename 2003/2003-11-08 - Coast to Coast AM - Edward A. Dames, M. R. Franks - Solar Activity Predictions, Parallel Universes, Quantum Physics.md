@@ -830,7 +830,31 @@ Awareness of self, absolutely. Awareness of self.
 I began to conclude, Professor, through a series of experiments that scared even me that there is, there does appear to be a power, a very great power, perhaps much greater than I understand, associated with mass consciousness, with mass concentration on an event occurring. Now, for all I know, it could be that one consciousness concentrating on that event could have as much influence on that event occurring as millions doing it. I don't know. Do you?
 
 [01:19:16] M. R. Franks:  
-I don't. I can't say with precision if the one consciousness had tremendous powers in that regard. For example, to multiply loaves and fishes, then in that case, yes. Otherwise, others of us may not have developed those abilities. But certainly, Jesus. There's no limit to where consciousness can go. To which of the parallel universes?
+I don't. I can't say with precision if the one consciousness had tremendous powers in that regard. For example, to multiply loaves and fishes, then in that case, yes. Otherwise, others of us may not have developed those abilities. But-
+
+[01:19:43] Art Bell:  
+Jesus-
+
+[01:19:44] M. R. Franks:  
+Certainly-
+
+[01:19:44] Art Bell:  
+Jesus-
+
+[01:19:45] M. R. Franks:  
+There's no limit to where consciousness-
+
+[01:19:47] Art Bell:  
+Yeah.
+
+[01:19:47] M. R. Franks:  
+Can go-
+
+[01:19:48] Art Bell:  
+Yes.
+
+[01:19:48] M. R. Franks:  
+To which of the parallel universes?
 
 [01:19:50] Art Bell:  
 Jesus performed miracles.

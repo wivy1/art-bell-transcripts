@@ -827,10 +827,16 @@ Yes. Yes, that's what I'm saying.
 And he will use as tools.
 
 [01:01:58] Edward A. Dames:  
-It. It.
+It. It. I'm not sure if they have sexes.
 
-[01:01:59] Art Bell:  
-I'm not sure if they have sexes. It. It. Thank you. Will use as tools the dark side of man. And I remember you talking about a bio warfare or chemical lab.
+[01:02:00] Art Bell:  
+It.
+
+[01:02:01] Edward A. Dames:  
+It.
+
+[01:02:01] Art Bell:  
+It. Thank you. Will use as tools the dark side of man. And I remember you talking about a bio warfare or chemical lab.
 
 [01:02:14] Edward A. Dames:  
 Yes. Well, we've done much more work on this since the last program because we and it, we get to see it in all its blazing glory now, and it is a brilliant, elegant plan. And but once again, it's humans being manipulated unwittingly. Some key humans because the these supernatural forces are capacity constrained. They do not have that many assets, so they really have to use them wisely. And in this case, it's a brilliant, brilliant plan. As a former tactician, military tactician, I have to say this is a very admirable, elegant plan, and it is in fact a good way to orchestrate Armageddon. And it's probably not stoppable. But I'm going to lay it out for you.

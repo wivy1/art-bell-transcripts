@@ -1093,7 +1093,13 @@ Maybe in a way it is. Maybe in a way it is. I've thought about it, you know, a m
 I wouldn't tell you to talk about it if you didn't want. I just like I wasn't even thinking so much about the Iraq conflict, but what you mentioned, how, like you got burnt in Vietnam and a lot of your friends, and then you juxtaposed it with what's happening in Iraq, and that really, you know, that really clarified the whole thing, you know, and that's why I mentioned that.
 
 [01:06:14] Art Bell:  
-Well, it is very clear for me. You don't go to war halfway. Yeah. Period. That's it. I mean, you don't go to war lightly. You don't do it easily. You don't provoke it just so that you can accomplish something. And I think that's what we're doing. And then most of all, when you finally do go to war, if you do, then you don't pull any punches.
+Well, it is very clear for me. You don't go to war halfway.
+
+[01:06:17] Caller 10:  
+Yeah.
+
+[01:06:18] Art Bell:  
+Period. That's it. I mean, you don't go to war lightly. You don't do it easily. You don't provoke it just so that you can accomplish something. And I think that's what we're doing. And then most of all, when you finally do go to war, if you do, then you don't pull any punches.
 
 [01:06:34] Caller 10:  
 Right. Yeah. You totally destroyed that whole containment theory.
@@ -3241,10 +3247,16 @@ Yeah, they're laughing. All right, you call us when you get free, and we will co
 Good morning, Mr. Art Bell. My name is Morris, and I'm calling you from Vancouver, British Columbia.
 
 [02:25:27] Art Bell:  
-Yes, how are you?
+Yes, Morris.
 
-[02:25:28] Caller 25 (Morris):  
-I'm fine, Mr. Art Bell. I'm a landlord and I'm doing very well here. And I'd like to talk to you on the subject of mind control. This is a very subject dear to me because due to this control of the mind, I've lost my family and millions of dollars, and it's holding me back from doing such a lot of things more because I'm a very active fellow.
+[02:25:27] Caller 25 (Morris):  
+How are you?
+
+[02:25:28] Art Bell:  
+I'm fine.
+
+[02:25:29] Caller 25 (Morris):  
+Mr. Art Bell, I'm a landlord and I'm doing very well here. And I'd like to talk to you on the subject of mind control. This is a very subject dear to me because due to this control of the mind, I've lost my family and millions of dollars, and it's holding me back from doing such a lot of things more because I'm a very active fellow.
 
 [02:25:54] Art Bell:  
 Well, are you suggesting your mind was controlled?

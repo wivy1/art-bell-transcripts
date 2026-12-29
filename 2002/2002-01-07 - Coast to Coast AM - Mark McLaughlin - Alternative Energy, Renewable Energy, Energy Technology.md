@@ -1025,7 +1025,13 @@ Something that would threaten the oil companies. Would that be national security
 I wouldn't surprise me if it was. Wouldn't surprise me if it was. We live and breathe oil in this country. It's in our blood.
 
 [01:10:09] Art Bell:  
-Oil in our blood. Yes, I suppose. All right, let's turn our attention for a minute to things that we know are out there. I have other energy sources where I live here. I have wind energy, and I have solar energy, and-
+Oil in our blood. Yes, I suppose. All right, let's turn our attention for a minute to things that we know are out there. I have other energy sources where I live here. I have wind energy.
+
+[01:10:29] Mark McLaughlin:  
+Mm-hmm.
+
+[01:10:29] Art Bell:  
+And I have solar energy, and-
 
 [01:10:31] Mark McLaughlin:  
 At your house, you mean?

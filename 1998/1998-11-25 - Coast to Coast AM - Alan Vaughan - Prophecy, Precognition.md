@@ -1207,7 +1207,13 @@ And more recently, I felt that it would be like centered maybe like 100 or so mi
 And do you actually predict magnitudes?
 
 [01:36:08] Alan Vaughan:  
-Well, I did. I did in one case. Yeah. Well, I called it a moderate. I predicted a moderate quake that would occur in the month of June, and this was like six months in advance. And this is to a reporter doing a story on me, and the newspaper, you know, did a front page story on it. They called it a moderate earthquake, but it was centered exactly where I said it would be. I mean, nobody was injured, but it was, you know, the correspondence of those details. Or I thought fulfilled the prediction pretty well, but this is the first time I've ever predicted a major earthquake that would kill people and damage buildings and leave things a mess.
+Well, I did. I did in one case. Yeah. Well, I called it a moderate. I predicted a moderate quake that would occur in the month of June, and this was like six months in advance.
+
+[01:36:19] Art Bell:  
+Mhm.
+
+[01:36:19] Alan Vaughan:  
+And this is to a reporter doing a story on me, and the newspaper, you know, did a front page story on it. They called it a moderate earthquake, but it was centered exactly where I said it would be. I mean, nobody was injured, but it was, you know, the correspondence of those details. Or I thought fulfilled the prediction pretty well, but this is the first time I've ever predicted a major earthquake that would kill people and damage buildings and leave things a mess.
 
 [01:36:53] Art Bell:  
 And this one you predict to be about a hundred miles from.
@@ -1354,7 +1360,13 @@ Right.
 And so I mean that's part of the problem that the earthquakes are caused in different ways. So what my hope is is that scientists, seismic scientists, will start taking this seriously, and instead of you know standing there with their arms folded and peering down over their glasses at these people they call themselves psychics, being judgmental, that they'll try to work with them so as to create a new science of seismology. I think there's so much more to be learned, and that the present physical methods have petered out. They just you know don't seem to go anywhere.
 
 [01:45:11] Art Bell:  
-Well, the big problem, of course, is repeatability. The scientists they want repeatability. They if they see it happen once, they say, "interesting."
+Well, the big problem, of course, is repeatability.
+
+[01:45:15] Alan Vaughan:  
+Absolutely.
+
+[01:45:15] Art Bell:  
+The scientists, they, they want repeatability. They, if they see it happen once, they say, "Hmm, interesting."
 
 [01:45:20] Alan Vaughan:  
 Yeah. Well-
@@ -1591,7 +1603,13 @@ And I feel that war is going to be brought under control. That you'll have you k
 Well, the trouble is we've got to keep stepping and stepping and stepping.
 
 [02:03:02] Alan Vaughan:  
-That's right. It's part of, I would say, the evolution of human consciousness. The things are actually a lot better now than they were, or say, 1,000 years ago, for instance, where war was the accepted way, and this wasn't any concept of life without war.
+That's right. It's part of, I would say, the evolution of human consciousness. The things are actually a lot better now than they were, or say, 1,000 years ago, for instance,
+
+[02:03:16] Art Bell:  
+Mhm.
+
+[02:03:18] Alan Vaughan:  
+where war was the accepted way, and this wasn't any concept of life without war.
 
 [02:03:26] Art Bell:  
 So you think wars will be fewer?

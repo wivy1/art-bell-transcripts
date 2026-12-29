@@ -1400,7 +1400,13 @@ You know, it's like the frog in the pot.
 Yes, yes, yes, exactly.
 
 [01:22:03] Jim Bell:  
-Well, actually, a guy who actually helped me on the book. He's a noted economist here in San Diego. His name is Dr. Alan Gin. He's a professor at USD University. And I came to him with this idea, and I, you know, I had I don't even know how to do a spreadsheet on a computer, and so he basically plotted in the numbers to do this, you know, to do the spreadsheet to represent what we were talking about, and also Dr. Heather Honea, who's her specialty is marketing, but she has a PhD in economics at San Diego State University. You know, so they, you know, these people are basically volunteering their time, and they're you know very, you know, I mean, I feel honored that they would put the time in.
+Well, actually, a guy who actually helped me on the book. He's a noted economist here in San Diego. His name is Dr. Alan Gin. He's a professor at USD University.
+
+[01:22:15] Art Bell:  
+Uh-huh.
+
+[01:22:16] Jim Bell:  
+And I came to him with this idea, and I, you know, I had I don't even know how to do a spreadsheet on a computer, and so he basically plotted in the numbers to do this, you know, to do the spreadsheet to represent what we were talking about, and also Dr. Heather Honea, who's her specialty is marketing, but she has a PhD in economics at San Diego State University. You know, so they, you know, these people are basically volunteering their time, and they're you know very, you know, I mean, I feel honored that they would put the time in.
 
 [01:22:45] Art Bell:  
 Well, I'm glad they did. Did they make any such prediction about you know as we continue to cascade up where all of this takes off?

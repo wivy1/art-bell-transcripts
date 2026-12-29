@@ -538,7 +538,7 @@ Well, it's so far in our future that other terrible things would happen before t
 Is there a way, Doctor, to measure the rate of expansion and whether it's actually slowing?
 
 [01:02:33] Janna Levin:  
-Absolutely, and interestingly enough, it's getting faster.
+Absolutely, and interestingly enough, it's getting faster. The univer-
 
 [01:02:39] Art Bell:  
 So I've heard.

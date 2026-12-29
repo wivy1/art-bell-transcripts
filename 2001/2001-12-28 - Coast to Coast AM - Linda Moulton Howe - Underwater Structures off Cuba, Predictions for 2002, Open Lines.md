@@ -2179,10 +2179,16 @@ Oh yes, Lord.
 How are you?
 
 [02:01:59] Caller 23:  
-I'm not too bad. First, I have to ask you, do you rate for last year's predictions? Do you write the names down with the prediction?
+I'm not too bad. First, I have to ask you, do you write- for last year's predictions, Do you write the names down with the prediction?
 
 [02:02:05] Art Bell:  
-The people's names? No, absolutely not. I'm taking them on the air, just the way you hear me taking them right now.
+The people's names?
+
+[02:02:06] Caller 23:  
+Mm-hmm.
+
+[02:02:06] Art Bell:  
+No, absolutely not. I'm taking them on the air, just the way you hear me taking them right now.
 
 [02:02:11] Caller 23:  
 Okay.

@@ -311,7 +311,7 @@ The yet, the yet that I use to qualify our earlier discussion, it means that the
 All right. Well, my understanding is remote viewing looks into both the past and the future with as much ease as the present. So the question was, is one gonna get loose?
 
 [00:20:53] Edward A. Dames:  
-I have not looked. I'm too concerned with the now to be to mess around with the future. And the future is there's paradoxes out there on the horizon too. So I concentrate on the present time. I have my team do.
+I have not looked, Art. I'm too concerned with the now to be to mess around with the future. And the future is there's paradoxes out there on the horizon too. So I concentrate on the present time. I have my team do.
 
 [00:21:06] Art Bell:  
 Do you have any idea what a paradox would produce? When you talk to Dr. Michio Kaku, he believes that a paradox, if actually done, would simply create another universe where that paradox would play out in its own way.
@@ -434,7 +434,7 @@ How quickly is it actually going to lead to serious agricultural problems?
 That's very fast. And we're talking many, many, many people dying of starvation. Many more than are dying presently in Africa, for instance. Water, for instance, well, particular the water is the problem. It's there's just not going to be water where it used to be. Nations will fight over water.
 
 [00:27:24] Art Bell:  
-I can see that coming. I can see fights over water. Maybe even wars over water. I don't know, but certainly it is the absolute basic thing that man must have before anything else. You've got to have water.
+Mm-hmm. I can see that coming. I can see fights over water. Maybe even wars over water. I don't know, but certainly it is the absolute basic thing that man must have before anything else. You've got to have water.
 
 [00:27:41] Edward A. Dames:  
 We've looked at it as a commodity that's readily available for centuries, and that's going to change. We won't be talking petroleum in the future. We'll be talking water.
@@ -767,7 +767,13 @@ That's right. That there's a correspondence between the movements of the planets
 Is it changing?
 
 [00:53:07] Richard Tarnas:  
-Yes. There's several quite good programs that have emerged that in England at Bath Spa University in Bath, England. There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance liberal -
+Yes. There's several quite good programs that have emerged that in England at Bath Spa University in Bath, England.
+
+[00:53:18] Art Bell:  
+Really?
+
+[00:53:18] Richard Tarnas:  
+There's a program there, and here in the United States, I and Stanislav Grof have been teaching courses in this at the California Institute of Integral Studies, as well as at Pacifica. There's also a Kepler College in Seattle, Washington, that has built a whole kind of classic Renaissance liberal -
 
 [00:53:42] Art Bell:  
 So what's old is -
@@ -776,7 +782,13 @@ So what's old is -
 Education that's centered on astrology, much as it was.
 
 [00:53:47] Art Bell:  
-Uh huh. So what's old is new. In other words, it's back in vogue to be studied. I've been to the Vatican, and I remember walking in a very important building, and at the Vatican, and seeing this giant monster globe that was divided into the signs of the zodiac, Richard, and it stopped me in my tracks. I went, "My God, I'm in the Vatican, and here are the astrological signs on a giant globe," and it just hit me like a rock. So, it's always been with us, hasn't it?
+Uh huh. So what's old is new. In other words, it's back in vogue to be studied. I've been to the Vatican, and I remember walking in a very important building, and at the Vatican, and seeing this giant monster globe that was divided into the signs of the zodiac, Richard, and it stopped me in my tracks. I went, "My God, I'm in the Vatican, and here are the astrological signs on a giant globe," and it just hit me like a rock.
+
+[00:54:26] Richard Tarnas:  
+Mm.
+
+[00:54:27] Art Bell:  
+So, it's always been with us, hasn't it?
 
 [00:54:30] Richard Tarnas:  
 That's right, and it was actually taught in the medieval Catholic universities as an essential part of the. Usually, the medical faculty was the one that was teaching it, and then, definitely in the Renaissance, of course, it just saturated the artistic sensibility at that time. So you're right. It's always been with us in one form or another. And the emperors and the popes always had their astrologers. But I think the question as to whether the planets rule us is a fundamental one because the issue of determinism or fatalism, where somehow where the planets are when we're born, fundamentally rules our existence in a way that we're unable to you know do anything about. Or the idea that where the planets are at any given time affects me or affects the world in such a way that we're sort of helpless puppets.
@@ -2009,7 +2021,19 @@ Art, manifesting. I've listened to you for years, and manifesting is all due to 
 There is no choice; it has to be continued with. It's just a matter of how we do it. Anyway, go ahead.
 
 [02:25:40] Caller 11:  
-And then, for a doctor, Michel Gauquelin was a French scientist who did statistical studies for many years, and he has great statistics on the various signs and what they're capable of. And I was my question is this: the moon is a timer, so are the slow-moving planets. We astrologers use them as timers, and Nostradamus used mostly eclipses and fixed stars. Have you yourself studied anything or done much investigation, because we know that the solar eclipses and the fixed stars also play a major part in understanding astrology and how it works?
+And then, for a doctor, Michel Gauquelin was a French scientist who did statistical studies
+
+[02:25:48] Richard Tarnas:  
+That's right.
+
+[02:25:48] Caller 11:  
+For many years, and he has great statistics
+
+[02:25:52] Richard Tarnas:  
+Yes.
+
+[02:25:52] Caller 11:  
+On the various signs and what they're capable of. And I was my question is this: the moon is a timer, so are the slow-moving planets. We astrologers use them as timers, and Nostradamus used mostly eclipses and fixed stars. Have you yourself studied anything or done much investigation, because we know that the solar eclipses and the fixed stars also play a major part in understanding astrology and how it works?
 
 [02:26:26] Richard Tarnas:  
 Okay, yeah, I think. And my research has focused on the outer planet alignments and also what are called transits to the natal chart. I believe that there is a great deal of value in studying eclipses, as you were saying, and you also brought up the Gauquelin evidence, which is their research was quite extraordinary, using thousands and thousands of birth charts in a very rigorous way, and it has withstood numerous replications. So that's the one set of statistical, quantitative method experiments that has stood up to time over and over again, and it stands as a kind of anomaly for the mainstream scientific community as it's tried to reject it because it's very good science, it's very rigorously done, and has continued to be replicated.

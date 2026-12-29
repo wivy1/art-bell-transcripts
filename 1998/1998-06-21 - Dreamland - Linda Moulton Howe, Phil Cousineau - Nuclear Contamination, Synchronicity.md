@@ -491,7 +491,7 @@ What?
 Now just imagine being somewhere 1,000 miles from home and hearing Art Bell. Art Bell has a stick stuck in his head. Phil Cousineau. That would get your attention, right?
 
 [00:52:20] Art Bell:  
-Yes, it would.
+Yes, it would. Uh-huh.
 
 [00:52:21] Phil Cousineau:  
 So she jumped up from the couch that she was sitting in, and she looks over and she sees that two young boys, two young or teenagers have carried in a teenage girl who's had an accident on the conference grounds, and she fell and she had a stick poked through her head.

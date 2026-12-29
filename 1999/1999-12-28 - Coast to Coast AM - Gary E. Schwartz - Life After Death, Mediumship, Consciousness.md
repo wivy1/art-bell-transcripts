@@ -848,13 +848,19 @@ When we applied that decision rule, lo and behold, we discovered that there was 
 What kind of statistical data?
 
 [01:28:11] Gary E. Schwartz:  
-Well, what you do is you do what are called statistics. In other words, you do.
+Well, what you do is you do what are called statistics. In other words, you do what are called p-values.
 
 [01:28:15] Art Bell:  
-Right. Oh, now I understand. I mean, how much of a how much of an effect was there?
+All right. No, no, I understand. I mean, how much of a-
 
-[01:28:19] Gary E. Schwartz:  
-Yes, sir. There was a difference of about an hour and a half between the two clocks, between increase and decrease. So it was small but reliable. Now here's the interesting thing: she goes to sleep at night. So these are very tentative, obviously. She goes to sleep at night, but before she goes to sleep at night, she says, "Henry," she said, "Here I am." By the way, it's the first experiment she's ever done in her life, and she's in her seventies. She says, Henry. She said, Oh, I wish that this that the clock had had an AM/PM light working. I wish, you know, could you quote give me a sign? She goes to sleep. Of course, we don't know that she's done this. She wakes up at four o'clock in the morning to go to the bathroom, and she discovers that the AM/PM light is flashing.
+[01:28:18] Gary E. Schwartz:  
+How much of an effect was there?
+
+[01:28:19] Art Bell:  
+Yes, sir.
+
+[01:28:20] Gary E. Schwartz:  
+There was a difference of about an hour and a half between the two clocks, between increase and decrease. So it was small but reliable. Now here's the interesting thing: she goes to sleep at night. So these are very tentative, obviously. She goes to sleep at night, but before she goes to sleep at night, she says, "Henry," she said, "Here I am." By the way, it's the first experiment she's ever done in her life, and she's in her seventies. She says, Henry. She said, Oh, I wish that this that the clock had had an AM/PM light working. I wish, you know, could you quote give me a sign? She goes to sleep. Of course, we don't know that she's done this. She wakes up at four o'clock in the morning to go to the bathroom, and she discovers that the AM/PM light is flashing.
 
 [01:29:02] Art Bell:  
 Oh.

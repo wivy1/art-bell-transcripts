@@ -456,7 +456,13 @@ Well, it's a common feeling, but remember, it takes a million fours to equal one
 Oh, yes. Oh, yes.
 
 [00:32:13] Jim Berkland:  
-the nearly complete eclipse of the sun passing over the Blue Mosque in Istanbul, and five days later, the Blue Mosque was shaken by the 7.5. And you know, I was mentioning about those quakes that are marching across Turkey.
+the nearly complete eclipse of the sun passing over the Blue Mosque in Istanbul,
+
+[00:32:18] Art Bell:  
+I saw that, yes.
+
+[00:32:18] Jim Berkland:  
+and five days later, the Blue Mosque was shaken by the 7.5. And you know, I was mentioning about those quakes that are marching across Turkey.
 
 [00:32:27] Art Bell:  
 Right.

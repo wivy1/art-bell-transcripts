@@ -614,7 +614,19 @@ Okay. Isn't it odd? Doesn't it strike you as odd that when you get to the Christ
 Yes.
 
 [00:56:20] Michael Heiser:  
-Okay, so people are running around, you know, in this era, they don't know what to think of the Christians yet. You know, what are you guys? Are you know are you polytheists or you're monotheists? They were willing. The Christians were willing to be put to death by the Romans. This is actually part of where my dissertation is. They were willing to be put to death to be to remain a monotheist, despite the fact that they worship the God of Israel and Christ as God. To them, it was no contradiction. Okay, we what we have done in Western religion is we have articulated a concept of monotheism that is not on Semitic terms. Okay, you have a high God. You know, of course, out of this comes binitarianism. You have, you know, two beings at the same level, and that is in the Old Testament. It's very easy to show. I actually did this one time without knowing it. I was teaching a group of Jewish people. We went through some angelic passages in the Old Testament, and showing them binitarianism in the Old Testament, kind of freaked them out. It took me by surprise too when I found out who they were.
+Okay, so people are running around, you know, in this era, they don't know what to think of the Christians yet. You know, what are you guys? Are you know are you polytheists or you're monotheists? They were willing. The Christians were willing to be put to death by the Romans. This is actually part of where my dissertation is.
+
+[00:56:35] Art Bell:  
+Mm-hmm.
+
+[00:56:36] Michael Heiser:  
+They were willing to be put to death to be to remain a monotheist, despite the fact
+
+[00:56:43] Art Bell:  
+Mm-hmm.
+
+[00:56:44] Michael Heiser:  
+that they worship the God of Israel and Christ as God. To them, it was no contradiction. Okay, we what we have done in Western religion is we have articulated a concept of monotheism that is not on Semitic terms. Okay, you have a high God. You know, of course, out of this comes binitarianism. You have, you know, two beings at the same level, and that is in the Old Testament. It's very easy to show. I actually did this one time without knowing it. I was teaching a group of Jewish people. We went through some angelic passages in the Old Testament, and showing them binitarianism in the Old Testament, kind of freaked them out. It took me by surprise too when I found out who they were.
 
 [00:57:24] Art Bell:  
 What I've said about Brookings is that I think it's as true today as it was the day it was written. Now
@@ -1670,7 +1682,13 @@ I have two questions. First of all, I really appreciate Mike's tone and attitude
 Not familiar with it.
 
 [02:33:15] Caller 11:  
-He basically says that the entire Jesus story is mythology based on Orpheus and Dionysus from you know ancient mythologies going back to you know very ancient times, and that basically the entire story is plagiarized from other stories and other settings, you know, from Plato to you know fill in the blank. And I'm wondering if you haven't looked into that, if at some point if you could just jot the name down, there's a whole user group out there in the net, the Jesus Mysteries.
+He basically says that the entire Jesus story is mythology based on Orpheus and Dionysus
+
+[02:33:24] Michael Heiser:  
+Mm-hmm.
+
+[02:33:24] Caller 11:  
+from you know ancient mythologies going back to you know very ancient times, and that basically the entire story is plagiarized from other stories and other settings, you know, from Plato to you know fill in the blank. And I'm wondering if you haven't looked into that, if at some point if you could just jot the name down, there's a whole user group out there in the net, the Jesus Mysteries.
 
 [02:33:50] Michael Heiser:  
 Mm-hmm.

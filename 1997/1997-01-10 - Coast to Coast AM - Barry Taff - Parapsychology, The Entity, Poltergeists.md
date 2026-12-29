@@ -765,10 +765,16 @@ No. Up until that time, of course, it was. But since then, we've had cases that 
 Oh. Oh. There's going to be a video.
 
 [01:11:11] Barry Taff:  
-Right. It was called An Unknown Encounter, which is the video, which chronicled and documented our investigation of the San Pedro case, which began in, again, August, for some reason that month is important to us, of 1989. And it was a spectacular case. What happened? A woman, actually, a woman named Susan Castaneda called me and told me she had a friend that was plagued with all sorts of paranormal experiences that were traumatizing her. But she was so concerned about our attitude that she, our belief that she might be crazy, she didn't want to talk to us. So she finally got up enough courage to call back after, you know, peripheral conversations, and we made an appointment to come out and talk to her. And we went out there, San Pedro. It was August 8th, 1989, and she was in a strange relationship from her husband. She had two very young children, babies essentially, and a little turn-of-the-century sort of house on 11th Street in San Pedro. And we walked in the house, and there was that same rotten smell, that same odor of decomposing organic matter that was present in The Entity, and also something else that was present in The Entity: a sense of overpressure. The best way to describe this would be if you go down in a deep pool or go scuba diving, the pressure you feel around your head and your ears as you go deeper in the water.
+Right. It was called An Unknown Encounter, which is the video, which chronicled and documented our investigation of the San Pedro case, which began in, again, August, for some reason that month is important to us, of 1989. And it was a spectacular case. What happened? A woman, actually, a woman named Susan Castaneda called me and told me she had a friend that was plagued with all sorts of paranormal experiences that were traumatizing her. But she was so concerned about our attitude that she, our belief that she might be crazy, she didn't want to talk to us. So she finally got up enough courage to call back after, you know, peripheral conversations, and we made an appointment to come out and talk to her. And we went out there, San Pedro. It was August 8th, 1989, and she was in a strange relationship from her husband. She had two very young children, babies essentially, and a little turn-of-the-century sort of house on 11th Street in San Pedro. And we walked in the house, and there was that same rotten smell, that same odor of decomposing organic matter that was present in The Entity, and also something else that was present in The Entity: a sense of overpressure. The best way to describe this would be if you go down in a deep pool or go scuba diving, the pressure you feel around your head and your ears
+
+[01:12:33] Art Bell:  
+Sure.
+
+[01:12:33] Barry Taff:  
+as you go down deeper in the water.
 
 [01:12:34] Art Bell:  
-Sure. Sure.
+Sure.
 
 [01:12:34] Barry Taff:  
 And that is a very common effect we've seen in many cases.
@@ -780,7 +786,13 @@ Is that measurable?
 No.
 
 [01:12:40] Art Bell:  
-But it's just something you feel.
+But you-
+
+[01:12:40] Barry Taff:  
+No.
+
+[01:12:41] Art Bell:  
+It's just something you feel.
 
 [01:12:42] Barry Taff:  
 It's a subjective experience. If you bring in, you know, devices to measure the barometric pressure, it doesn't show anything. But it's a demonstrable effect in terms of pretty much everyone senses it, and we don't know what this is. But everyone like holds their nose and blows to equal the pressure in their Eustachian tube. So we don't know what that is. Anyway, we interviewed the woman named Jackie Hernandez, and she told us of seeing a disembodied head in the attic, seeing several full, you know, blown male apparitions wearing clothes like from the late '40s, early '50s, gasoline attendant clothes, tucked in high-water, you know, pants, plaid shirts, and they were very ugly-looking men. And she was at her wit's end. Objects are being thrown about the house, fires are breaking out, furniture being moved around.
@@ -1834,7 +1846,13 @@ Yes.
 I don't know anything about- what are you talking-
 
 [02:19:26] Barry Taff:  
-That- where people claim their hand isn't their own and it sort of does things uncontrollably? When there's a disease, I only know just very little about that, so I really can't comment.
+That- where people claim their hand isn't their own and it sort of does things uncontrollably?
+
+[02:19:31] Caller 10 (Brian):  
+When there's a disease-
+
+[02:19:33] Barry Taff:  
+I only know just very little about that, so I really can't comment.
 
 [02:19:37] Art Bell:  
 All right, wild card line. You're on the air with Doctor Taff. Hello.

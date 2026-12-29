@@ -291,7 +291,7 @@ But before they went offline, they did, they say, detect this signal. Now,
 And that's on our website.
 
 [00:17:54] Art Bell:  
-Again, 30. That's right. It is 30 minutes ahead of air time. We got another fax which I quickly sent to you, and we'll cover that when we get back. How's that?
+Again, 30 m- That's right, it is. 30 minutes ahead of air time. We got another fax which I quickly sent to you, and we'll cover that when we get back. How's that?
 
 [00:18:04] Richard C. Hoagland:  
 Okay.
@@ -1027,7 +1027,7 @@ Remarkable. All right, doctor, stand by. We're already at the bottom of this par
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:59:10] Art Bell:  
-My guest is Dr. Jeffrey Mishlove. We're talking now about Ted Owens, man studied for 20 years, who could point a finger and bring a bolt of lightning. Do you believe that? He claimed to be in communication with aliens. We'll talk more about it in a moment. Back to Dr. Jeffrey Mishlove. So he pointed his finger and, boom! Lightning.
+My guest is Dr. Jeffrey Mishlove. We're talking now about Ted Owens, a man studied for 20 years, who could point a finger and bring a bolt of lightning. Do you believe that? He claimed to be in communication with aliens. We'll talk more about it in a moment. Back to Dr. Jeffrey Mishlove. So he pointed his finger and, boom! Lightning.
 
 [00:59:35] Jeffrey Mishlove:  
 Yeah.

@@ -1276,7 +1276,7 @@ Does it?
 Yes, it does.
 
 [01:29:43] Art Bell:  
-The glue that holds things.
+The glue that holds things together?
 
 [01:29:44] Caller 12 (Thomas):  
 Yeah, glues everything together.

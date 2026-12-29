@@ -158,7 +158,13 @@ I didn't strike nothing with my right hand.
 Was the pressure still on your left hand?
 
 [00:06:13] Lawrence Notts:  
-It released when I grabbed it. It released off my left hand. My left wrist.
+It released when I grabbed for it. It released off my left hand.
+
+[00:06:18] Art Bell:  
+All right.
+
+[00:06:18] Lawrence Notts:  
+My left wrist.
 
 [00:06:20] Art Bell:  
 All right. It was kind of then. Hello there. I'm here.

@@ -1429,7 +1429,7 @@ And and and to press ahead. I think you would fully agree with me that other peo
 So, Doctor Klatz, when you have the seminars with other doctors like Doctor Howard, and you get to this part of the discussion, does your side of the table tend to go yeah, yeah, yeah?
 
 [01:55:44] Ronald Klatz:  
-Not quite sure how to answer that.
+Not quite sure how to answer that, Art.
 
 [01:55:46] Art Bell:  
 Well, that's probably because the answer is yeah, yeah, yeah. It's inevitable. I know we're going to go plunging ahead. We're doing it on every front. The internet. We live in a .com world right now, and you just said the anti-aging revolution will make that look like kids' stuff. So
@@ -2007,7 +2007,7 @@ I'll get that fixed first thing in the morning. I suppose that there's just too 
 Well, it's a telling thing, isn't it? In other words, as much as we sit here and fret about the social consequences, individually offered the opportunity, people are going to take it every time. Every every time, right, Doctor Howard?
 
 [02:46:07] Vernon A. Howard:  
-Yes, I do think so. Yes, it's self-interest.
+Yes, I do think so, yes. Yes, it's self-interest.
 
 [02:46:12] Art Bell:  
 Yes, it is. It's how we elect presidents. You know, we check our wallet, right, and then we vote.

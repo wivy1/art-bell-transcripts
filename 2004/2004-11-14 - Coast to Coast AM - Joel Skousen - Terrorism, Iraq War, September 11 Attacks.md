@@ -1026,8 +1026,14 @@ Why not? I mean, that's what it adds up to.
 [01:24:34] Joel Skousen:  
 I'm saying there are elements in the government, what we might call a dark side of government. I mean, we've known this has been for years, from the OSS to the CIA to the infighting between naval intelligence and OSS and CIA and FBI. I mean, there are dark side elements. I mean, look at the-
 
-[01:24:50] Art Bell:  
-That's not just dark. It's black. I mean, it's as dark as you can get. To imagine that our own government would kill its own citizens. That's what it boils down to. Our own government killing its own citizens. Isn't that where it goes?
+[01:24:46] Art Bell:  
+That's not just dark. It's black.
+
+[01:24:49] Joel Skousen:  
+Of course.
+
+[01:24:49] Art Bell:  
+I mean, it's as dark as you can get. To imagine that our own government would kill its own citizens. That's what it boils down to. Our own government killing its own citizens. Isn't that where it goes?
 
 [01:25:02] Joel Skousen:  
 Yeah, and the evidence points to the fact that our own government agents took out President Kennedy. I mean, they were the ones who covered it up.
@@ -1405,7 +1411,13 @@ It's been a while.
 Anyway, what's up?
 
 [01:58:55] Caller 14 (Jim):  
-Well, my name is Jim. I'm calling from Gastonia, North Carolina. I love your show, Joel. You are doing a service for everybody, Art. You are and have been doing the best service that any human can, making sure the truth gets out.
+Well, my name is Jim. I'm calling from Gastonia, North Carolina. I love your show.
+
+[01:58:57] Art Bell:  
+Thank you.
+
+[01:58:57] Caller 14 (Jim):  
+Joel, you are doing a service for everybody. Art, you are and have been doing the best service that any human can, making sure the truth gets out.
 
 [01:59:07] Art Bell:  
 Thank you.
@@ -1749,11 +1761,17 @@ I'm saying the government certainly knew that there was something going on in te
 [02:18:23] Art Bell:  
 Yeah, I mean, but that would be the same as being an accomplice to murder, Joel. If you aid and abet in a deed of that sort-
 
-[02:18:32] Joel Skousen:  
+[02:18:31] Joel Skousen:  
 Absolutely.
 
+[02:18:31] Art Bell:  
+In the criminal world,
+
+[02:18:32] Joel Skousen:  
+Sure.
+
 [02:18:33] Art Bell:  
-In the criminal world, then you are charged with murder to the same degree as a person who pulled the trigger, right?
+then you are charged with murder to the same degree as a person who pulled the trigger, right?
 
 [02:18:40] Joel Skousen:  
 So I don't know why, if we're talking about evidence, we're in completely different universes. We don't have explanations for all of these, Art, but I don't think we're
@@ -2034,7 +2052,13 @@ Right. And there does seem to be a if it's government, they seem to offer their 
 [02:38:05] Art Bell:  
 All right, why?
 
-[02:38:07] Caller 21 (Scott):  
+[02:38:05] Caller 21 (Scott):  
+Just-
+
+[02:38:06] Art Bell:  
+I'm sorry.
+
+[02:38:06] Caller 21 (Scott):  
 By evidence of like things that have come about, like things that go about over the years, and then they find out later. Oh, after all the evidence overwhelms them, and they can't refute it, like lead in the paint, asbestos in parts of our houses, lead in our drinking pipes, mercury in fillings, and recently the Vioxx, you know, that has killed people. You know, and the FDA's there to protect us, and you know, and who's doing this? You know, who's
 
 [02:38:41] Art Bell:  
@@ -2043,8 +2067,8 @@ All right. I asked- all right. Thank you. I asked that question earlier, and we 
 [02:38:50] Joel Skousen:  
 I'm saying we have. I had personal evidence that Rockefeller seemed to be a person who could give orders to high placed international officials.
 
-[02:39:00] Art Bell:  
-That was the answer. Okay, Wildcard line, you're on the air with Joel Skousen. Hello.
+[02:38:59] Art Bell:  
+Mm-hmm. That was the answer. Okay, Wildcard line, you're on the air with Joel Skousen. Hello.
 
 [02:39:05] Caller 22:  
 Yes. Good morning. I'm on the East Coast here, so it's a little earlier than probably where you're at.

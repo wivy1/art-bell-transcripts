@@ -377,11 +377,23 @@ Thank you. Tonight's secret numbers are seventeen, eighteen, and twenty-one. Tha
 [00:25:47] Caller 3 (Charles):  
 17, 18, and 21.
 
-[00:25:47] Art Bell:  
-That's right. Doggone near forgot that. Thank you.
+[00:25:49] Art Bell:  
+That's right.
 
-[00:25:53] Caller 3 (Charles):  
-Yeah. Anyway, the Masonic business. Yeah. Well, I know a thirty-third degree Mason.
+[00:25:49] Caller 3 (Charles):  
+Very good.
+
+[00:25:50] Art Bell:  
+Doggone near forgot that. Thank you.
+
+[00:25:51] Caller 3 (Charles):  
+Yeah.
+
+[00:25:52] Art Bell:  
+Anyway, the Masonic business.
+
+[00:25:54] Caller 3 (Charles):  
+Yeah. Well, I know a thirty-third degree Mason.
 
 [00:25:58] Art Bell:  
 Yes.
@@ -1634,19 +1646,7 @@ Right.
 Jennings or whatever.
 
 [01:21:28] Stuart H. Rodman:  
-Right.
-
-[01:21:29] Art Bell:  
-They have.
-
-[01:21:29] Stuart H. Rodman:  
-Yes,
-
-[01:21:30] Art Bell:  
-They just.
-
-[01:21:30] Stuart H. Rodman:  
-That's true. I don't think that they're as widely read or viewed, and I think another possible problem is that most of the people within the industry itself are people that probably could come forward and talk about their experiences, and they could come forward and say, "Hey, I'm a credible person. Listen to me. I work in the electric industry, and I want you to know these things."
+Right. They have- Yes, they just- That's true. I don't think that they're as widely read or viewed, and I think another possible problem is that most of the people within the industry itself are people that probably could come forward and talk about their experiences, and they could come forward and say, "Hey, I'm a credible person. Listen to me. I work in the electric industry, and I want you to know these things."
 
 [01:21:55] Art Bell:  
 Well, I think you know. I'll tell you what I can do. I can when I open lines here. I can open lines for people in the electric industry.

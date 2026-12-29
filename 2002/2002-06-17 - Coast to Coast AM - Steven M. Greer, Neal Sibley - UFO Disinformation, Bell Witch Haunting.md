@@ -845,11 +845,11 @@ Well, I mean, well, all right.
 [01:16:07] Neal Sibley:  
 You know, they killed the witch, but they didn't. They didn't kill the flying monkeys. They left the flying monkeys out there.
 
-[01:16:11] Art Bell:  
-That's right.
+[01:16:10] Art Bell:  
+Yeah. That's right. That's right. That's right.
 
 [01:16:12] Neal Sibley:  
-That's right. They should have killed the flying monkeys.
+Should have killed the flying monkeys.
 
 [01:16:13] Art Bell:  
 So the paranormal in general is not your thing.
@@ -1065,7 +1065,13 @@ You know, that brings back the i the the one argument I can never get past and I
 Well, it's going to make a little bit more sense tonight.
 
 [01:27:13] Art Bell:  
-Is it really okay? Well, let's rock then. I would love to understand how God's will is is in any way relates to that which He gave us, which is free will. Either we have free will or we don't. So let's so anyway continue. Maybe all this will come together. You've got a lot to pull together here, partner.
+Is it really? Okay.
+
+[01:27:14] Neal Sibley:  
+Yeah.
+
+[01:27:14] Art Bell:  
+Well, let's rock then. I would love to understand how God's will is is in any way relates to that which He gave us, which is free will. Either we have free will or we don't. So let's so anyway continue. Maybe all this will come together. You've got a lot to pull together here, partner.
 
 [01:27:32] Neal Sibley:  
 Okay. So I've seen a lot. So anyhow, it also you know it covered a lot of ground, but it also what I thought was interesting is it it interesting is that it. It demonstrated that how a spirit, such as itself, which was created as a spirit, it was never a human. It was created by God as a spirit. In other words, the angels, and then the fallen angels, which were demons, were all created by God as spirits.
@@ -1619,7 +1625,7 @@ Okay, remember John Bell and the entire family were considered a fine Christian 
 Indeed,
 
 [01:57:07] Neal Sibley:  
-He was in church every Sunday. Here's the thing. He had sexually molested Betsy.
+He was in church every Sunday. Here's the thing. He had sexually molested Betsy. He had everybody fooled,
 
 [01:57:12] Art Bell:  
 What? Oh my God!
@@ -2107,8 +2113,14 @@ Uh huh. And what percentage of the population would you estimate that to be?
 [02:32:54] Neal Sibley:  
 Well, there's one less now after my experience. Tell you that. Okay, now, let me give you a quote from this thing that made, which, and again, this was given to John Bell Jr. and and was not revealed until 1934 in the book that was published by Dr. Charles Bailey Bell,
 
+[02:33:15] Art Bell:  
+Yes, sir.
+
+[02:33:15] Neal Sibley:  
+His grandson.
+
 [02:33:16] Art Bell:  
-His grandson. Yes, sir.
+Yes, sir.
 
 [02:33:17] Neal Sibley:  
 Okay. This is a quote now from this thing. A spirit such now it's going to explain what it is, and you know, we got to be careful with this thing because we, you know, I'm looking for this thing to deceive me, you know, at every bend, you know. But anyhow, I want to give you this.

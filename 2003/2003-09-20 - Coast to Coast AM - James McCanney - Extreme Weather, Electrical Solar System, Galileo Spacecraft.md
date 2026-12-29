@@ -221,7 +221,13 @@ Hello, Art. My name is Caleb. I'm calling from Birmingham, Alabama. I'm listenin
 Are you? Well, relax. Your telephone line, though, is kind of bad. It's crackling and crunching. Oh. Anyway, Birmingham. Okay. Well, welcome. What's up?
 
 [00:35:35] Caller 4 (Caleb):  
-Well, I've talked to you two years ago, about three or four times, but I just wanted to... Actually, I called to thank you. About last March, a Friday night last March, you had a guest on talking about reincarnation or something.
+Well, I've talked to you two years ago, about three or four times, but I just wanted to... Actually, I called to thank you. About last March, a Friday night last March,
+
+[00:35:47] Art Bell:  
+Yeah.
+
+[00:35:48] Caller 4 (Caleb):  
+you had a guest on talking about reincarnation or something.
 
 [00:35:50] Art Bell:  
 Oh yes.
@@ -1481,7 +1487,7 @@ And this is your pipe that's sticking up in the air, 200 feet, and around that y
 All right, here's my question, James. Why haven't you, or somebody who you've been able to engage and believe all of this, built something like this to demonstrate it, or is that a good way to get yourself killed?
 
 [02:03:43] James McCanney:  
-Well. It's a good way to get in trouble in this country. Actually, the best place to do this is at the equator because there you're dealing. See now, when Tesla did his tower, he did it in, I believe, New Jersey and Colorado, and there you're dealing with the reverse situation where the electrons are coming out of the ground. It's a very inefficient process, and what I've understood now is that the best place to do this would be at the equator because the electrons are up in the ionosphere, and you're dragging them down. A much cleaner situation, and then you would trunk this up to the northern latitudes. Now, I might add that I've done this in the laboratory. there's easy to do in a laboratory. In fact, it is.
+Well, yes, it's a good way to get in trouble in this country. Actually, the best place to do this is at the equator because there you're dealing. See now, when Tesla did his tower, he did it in, I believe, New Jersey and Colorado, and there you're dealing with the reverse situation where the electrons are coming out of the ground. It's a very inefficient process, and what I've understood now is that the best place to do this would be at the equator because the electrons are up in the ionosphere, and you're dragging them down. A much cleaner situation, and then you would trunk this up to the northern latitudes. Now, I might add that I've done this in the laboratory. there's easy to do in a laboratory. In fact, it is.
 
 [02:04:33] Art Bell:  
 I mean, it is. I guess I had to say it that way. Come on, you're talking about demonstrating more output in a device than input, which is a claim made by many, and as far as I know, not demonstrated by anybody.

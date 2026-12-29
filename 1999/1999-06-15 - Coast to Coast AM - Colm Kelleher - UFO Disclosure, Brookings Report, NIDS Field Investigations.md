@@ -818,7 +818,19 @@ I could give a brief description of actually what happened. Just picture a long 
 Oh, okay.
 
 [01:11:15] Colm Kelleher:  
-So one of the television cameras is pointing towards the other pole, and the other two are pointing in other directions. We found that one of the cameras, one of the telephone poles, lost power very, very suddenly at about 8:30 one night, just as it was beginning to get dark, but definitely not nowhere near dark. And it lost power without any obvious reason. Upon investigation, it became obvious that the wiring to the camera had been fairly violently ripped out, and the wiring had been attached to the telephone pole, ascending by pretty well half a roll of duct tape. You know the sticky duct tape.
+So one of the television cameras is pointing towards the other pole, and the other two are pointing in other directions. We found that one of the cameras, one of the telephone poles, lost power very, very suddenly at about 8:30 one night, just as it was beginning to get dark, but -
+
+[01:11:42] Art Bell:  
+Mm-hmm.
+
+[01:11:43] Colm Kelleher:  
+Definitely not nowhere near dark.
+
+[01:11:45] Art Bell:  
+Mm-hmm.
+
+[01:11:46] Colm Kelleher:  
+And it lost power without any obvious reason. Upon investigation, it became obvious that the wiring to the camera had been fairly violently ripped out, and the wiring had been attached to the telephone pole, ascending by pretty well half a roll of duct tape. You know the sticky duct tape.
 
 [01:12:10] Art Bell:  
 Of course.
@@ -1263,6 +1275,9 @@ Sure.
 
 [01:49:44] Caller 4:  
 Doctor, If you were hard pressed, do you have any sort of hypothesis or even just an opinion as to what these beings are?
+
+[01:49:50] Art Bell:  
+Mm-hmm.
 
 [01:49:53] Colm Kelleher:  
 I'd be really hard pressed to come up with an explanation, except that if we can get maybe a few more cases that we can get into with that are meaty, maybe we can come up with some explanations. But I think right now talking about dimensional doorways or you know tunnels into another dimension may be just our way of cataloging something we don't understand.

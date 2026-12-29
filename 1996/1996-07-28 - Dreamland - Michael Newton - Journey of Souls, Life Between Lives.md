@@ -89,7 +89,13 @@ That's a good generalization. You know, Art, you're getting into the area of evi
 Absolutely.
 
 [00:09:31] Michael Newton:  
-I mean, you can say, well, wait a minute, Charlie Manson killed fewer people. Therefore, is this young man from Kentucky more evil? Well, no, because the intent, the premeditation, wasn't there. So there, we have to make a delineation because all of us engage in wrongdoing in all sorts of ways in our lives. So this aspect of punishment comes in, and we can talk about that little later in terms of karma and so on. But I would just like to just add this one thing at this point in terms of abnormal human behavior. I've found that less competent, less experienced souls that are married to a human mind which has, for example, abnormal brain chemistry or a lot of trauma in terms of their emotional development, are less proficient in handling the dark side of the human mind. So that in fact their imperfections are more magnified because they're not as experienced as souls. So that's another variable we need to consider.
+I mean, you can say, well, wait a minute, Charlie Manson killed fewer people. Therefore, is this young man from Kentucky more evil? Well, no, because the intent, the premeditation, wasn't there.
+
+[00:09:44] Art Bell:  
+Mm-hmm.
+
+[00:09:44] Michael Newton:  
+So there, we have to make a delineation because all of us engage in wrongdoing in all sorts of ways in our lives. So this aspect of punishment comes in, and we can talk about that little later in terms of karma and so on. But I would just like to just add this one thing at this point in terms of abnormal human behavior. I've found that less competent, less experienced souls that are married to a human mind which has, for example, abnormal brain chemistry or a lot of trauma in terms of their emotional development, are less proficient in handling the dark side of the human mind. So that in fact their imperfections are more magnified because they're not as experienced as souls. So that's another variable we need to consider.
 
 [00:10:40] Art Bell:  
 Is there any way to know how many incarnations one, on average, would experience before one would expect a decision, self, or otherwise, to in effect graduate?
@@ -787,7 +793,13 @@ Thanks. I wanted to know your first the two parts of my question. Is there any w
 That is a good question.
 
 [01:06:19] Michael Newton:  
-Well, let me just answer that very quickly. Yeah. What you need to do is write me in care of the publisher, and that address is in the first couple of pages of the book. And you must always include a self-addressed stamped envelope because I'm just overcome by mail. I can't tell you the hundreds of letters I get every week. And to be honest with you, I've been reduced to sending out form letters, in many cases because I just can't keep up with it. But they handle my mail for me. The address is in there. Just make sure you include a self-addressed stamped envelope, and I'll do my best to get back to you.
+Well, let me just answer that very quickly.
+
+[01:06:21] Caller 4:  
+Yeah.
+
+[01:06:22] Michael Newton:  
+What you need to do is write me in care of the publisher, and that address is in the first couple of pages of the book. And you must always include a self-addressed stamped envelope because I'm just overcome by mail. I can't tell you the hundreds of letters I get every week. And to be honest with you, I've been reduced to sending out form letters, in many cases because I just can't keep up with it. But they handle my mail for me. The address is in there. Just make sure you include a self-addressed stamped envelope, and I'll do my best to get back to you.
 
 [01:06:51] Art Bell:  
 All right.

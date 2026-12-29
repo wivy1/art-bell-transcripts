@@ -11,7 +11,7 @@ I'm going to be doing something this morning that's way ahead of time. I'm going
 In fact, it wasn't a reference to the men in black. It was a reference to black operations, undisclosed government operations that that are that are funded covertly. Better that he would have been talking about the men in black, but unfortunately not.
 
 [00:01:29] Art Bell:  
-Huh. Well. I gave you my little scenario of what I thought the Men in Black might be. Last night I had Colonel Philip Corso on, and no matter what you believe about Philip Corso, it's hard to not be moved. And did you happen to hear the program?
+Uh-huh. Well, I gave you my little scenario of what I thought the Men in Black might be. Last night I had Colonel Philip Corso on, and no matter what you believe about Philip Corso, it's hard to not be moved. And did you happen to hear the program?
 
 [00:01:47] Jim Keith:  
 In fact, I didn't.
@@ -275,7 +275,7 @@ When we get back, I want to ask you how you go about collecting Men in Black sto
 It sounds right on the mark, really. No pun intended. But there are dozens of these things, and you get that same sort of thing in the 1700s with you know people. Well, for instance, during the plagues in the Middle Ages, there were literal armies of men in black manifesting back then. Sometimes they had sort of medieval trappings about them. They'd be carrying sides. They'd be seen before outbreaks of the plague. These guys have been around for a while.
 
 [00:35:04] Art Bell:  
-Before outbreaks of plague,
+Excuse- before outbreaks of plague?
 
 [00:35:07] Jim Keith:  
 Exactly.

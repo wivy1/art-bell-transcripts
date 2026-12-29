@@ -397,7 +397,13 @@ You have four. I have three. And earlier in my life, and I had some cats that di
 Yes.
 
 [00:29:11] Art Bell:  
-They get thinner and thinner and finally die. And when I detected that in my cat. I took it to the vet, and the vet, of course, put it to sleep. And I suppose you're going to tell me that that cat with feline leukemia was rendered.
+They get thinner and thinner and finally die.
+
+[00:29:13] Ann N. Martin:  
+Yes.
+
+[00:29:13] Art Bell:  
+And when I detected that in my cat. I took it to the vet, and the vet, of course, put it to sleep. And I suppose you're going to tell me that that cat with feline leukemia was rendered.
 
 [00:29:26] Ann N. Martin:  
 It could very well be. It depends. Was it? Do you know if your vet was having them incinerated?
@@ -559,7 +565,13 @@ And what they do is they begin killing fish by the millions. And then there's on
 Yes.
 
 [00:38:01] Art Bell:  
-And I don't know why what you're telling me in mad cow disease reminds me of that. I guess in the broader sense, Ann, I'm beginning to conclude that there's something ready to bite us in the butt for every wrong, horrible thing we do, and this sounds like another one of those.
+And I don't know why what you're telling me in mad cow disease reminds me of that. I guess in the broader sense, Ann, I'm beginning to conclude that there's something ready to bite us in the butt for every wrong, horrible thing we do.
+
+[00:38:20] Ann N. Martin:  
+Uh-huh.
+
+[00:38:21] Art Bell:  
+And this sounds like another one of those.
 
 [00:38:22] Ann N. Martin:  
 Agreed. Agreed. I, as far as the dogs with this disease, I'm concerned, there has been a case reported in Norway, but they haven't finished the autopsy on this dog. But it looks as if it may have died of mad cow.
@@ -628,7 +640,19 @@ Livestock feed. So in other words, this is being turned into livestock feed as w
 Yes.
 
 [00:44:42] Art Bell:  
-And again, we've been touching on mad cow disease and a lot of other things. Hey, I've got an article here, Ann. It says this. This came from the mad cow disease website. Huh. Recycled pets and potential for TSE amplification, assuming that a tiny fraction of cats with BSE, FSE ever get diagnosed as such, which is quite an assumption. No diagnosis at all is most likely. There would indeed be a potential for recycling the disease should these infected cats be non-discriminantly rendered for pet food.
+And again, we've been touching on mad cow disease and a lot of other things. Hey, I've got an article here, Ann. It says this. This came from the mad cow disease website.
+
+[00:44:55] Ann N. Martin:  
+Uh-huh.
+
+[00:44:56] Art Bell:  
+Recycled pets and potential for TSE amplification.
+
+[00:45:01] Ann N. Martin:  
+Yes.
+
+[00:45:01] Art Bell:  
+Assuming that a tiny fraction of cats with BSE, FSE ever get diagnosed as such, which is quite an assumption. No diagnosis at all is most likely. There would indeed be a potential for recycling the disease should these infected cats be non-discriminantly rendered for pet food.
 
 [00:45:21] Ann N. Martin:  
 Right.
@@ -2738,16 +2762,22 @@ That's what I said.
 I've heard you talking about this. I didn't get to turn in tune in for the first two three hours.
 
 [02:41:07] Art Bell:  
-Oh, I see.
+Oh, I see. Okay.
 
 [02:41:08] Caller 29 (Chris):  
-Okay, but anyway, Dateline covered it. I don't know if you've.
+But anyway, Dateline covered it. I don't know if you've.
 
 [02:41:12] Art Bell:  
 Oh, mad cow disease, sir, has been all over the media.
 
 [02:41:15] Caller 29 (Chris):  
-Right. I don't know if you've covered this, though. They stated this was near the beginning of April that neither heat nor radiation nor cold would destroy mad cow disease or mad sheep disease. Is in this country, but and also someone mentioned recombinant bovine growth hormone, bGH or bGH, and all that.
+Right. I don't know if you've covered this, though. They stated this was near the beginning of April that neither heat nor radiation nor cold would destroy mad cow disease or mad sheep disease is-
+
+[02:41:30] Art Bell:  
+That's right.
+
+[02:41:30] Caller 29 (Chris):  
+is in this country, but and also someone mentioned recombinant bovine growth hormone, bGH or bGH, and all that.
 
 [02:41:39] Art Bell:  
 Yes, sir.
