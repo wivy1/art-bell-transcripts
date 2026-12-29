@@ -710,7 +710,7 @@ Lento.
 Lento.
 
 [00:58:52] Caller 8 (Lento):  
-Fairly common name, and about 30 years from now, 20, 25 years from now.
+It's a fairly common name, and about 30 years from now, 20, 25 years from now.
 
 [00:58:57] Art Bell:  
 Lento, huh?
@@ -1919,7 +1919,7 @@ Yes.
 And can you?
 
 [01:58:20] Caller 19 (Zivia):  
-Presently here, I've been here nine years.
+And I'm presently here. I've been here nine years.
 
 [01:58:22] Art Bell:  
 Can you give us some sense of, let's see, how to put it? Can you give us some sense of what our future is to be? I'll just come right out with it and ask, I guess,

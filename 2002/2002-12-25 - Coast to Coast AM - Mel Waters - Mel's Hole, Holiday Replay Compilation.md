@@ -401,13 +401,13 @@ Oh yeah, when you were there.
 I would contact you from time to time there just to let you know I was okay.
 
 [00:16:43] Art Bell:  
-And you were in Australia. I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young,
+And you were in Australia. I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young-
 
 [00:16:58] Mel Waters:  
-Very Australian, yes,
+Yes. Very nubile.
 
-[00:17:00] Art Bell:  
-And just having a nice life,
+[00:16:58] Art Bell:  
+Australian, yes, and just having a nice life,
 
 [00:17:02] Mel Waters:  
 Combing my beard and all that stuff.

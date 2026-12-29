@@ -68,7 +68,13 @@ Supposedly there is a fourth dimension of time, which Einstein gave us via gener
 I did early on. Yes.
 
 [00:05:57] Richard C. Hoagland:  
-Okay. Well, I caught it. It's a good term. You were into the scalar phase of your discussions at the point I caught you, right? And then the other thing that Tom did was he introduced me to the real Maxwell, James Clerk Maxwell, who can be considered the father of modern non-relativistic physics. I mean, if you say the name Einstein, everybody thinks relativity. But when you say to most technical people and physicists and engineers the name Maxwell, they think of everything up to Einstein. So those two people are kind of like the super icons of the foundation of the world we think we inhabit in terms of science. Well, Tom introduced me to some pretty interesting things about Maxwell that I didn't know, and I'm sure that most other physicists don't know, namely that the Maxwell that we read about is not the Maxwell that really existed. It is a version. It is a kind of a 2-D cardboard cutout of the extraordinary, multi-dimensional universe that Maxwell and his colleagues were playing with, imagining, working with, trying to model, trying to predict scientific facts from.
+Okay. Well, I caught you when you were-
+
+[00:05:58] Tom Bearden:  
+It's a good term.
+
+[00:05:59] Richard C. Hoagland:  
+You were into the scalar phase of your discussions at the point I caught you, right? And then the other thing that Tom did was he introduced me to the real Maxwell, James Clerk Maxwell, who can be considered the father of modern non-relativistic physics. I mean, if you say the name Einstein, everybody thinks relativity. But when you say to most technical people and physicists and engineers the name Maxwell, they think of everything up to Einstein. So those two people are kind of like the super icons of the foundation of the world we think we inhabit in terms of science. Well, Tom introduced me to some pretty interesting things about Maxwell that I didn't know, and I'm sure that most other physicists don't know, namely that the Maxwell that we read about is not the Maxwell that really existed. It is a version. It is a kind of a 2-D cardboard cutout of the extraordinary, multi-dimensional universe that Maxwell and his colleagues were playing with, imagining, working with, trying to model, trying to predict scientific facts from.
 
 [00:07:06] Art Bell:  
 Well, even modern-day theoretical physicists, best minds in the nation like Michio Kaku, who I interview all the time, almost thinks that a number of universes or parallel universes are passé. I mean, he's so accepted the fact that they exist.
@@ -685,13 +691,13 @@ Sure.
 You remember that big panic they had about an object that was going to hit Earth in what twenty something or another?
 
 [00:41:22] Richard C. Hoagland:  
-No, the comet Swift-Tuttle in 2161.
+No, the comet Swift-Tuttle in 2161, yeah.
 
-[00:41:25] Art Bell:  
-Yeah. Right. Okay.
+[00:41:26] Art Bell:  
+Right. Okay. And-
 
-[00:41:27] Richard C. Hoagland:  
-Found by Brian Marsden at Harvard.
+[00:41:28] Richard C. Hoagland:  
+Announced by Brian Marsden at Harvard.
 
 [00:41:29] Art Bell:  
 Yeah, and everybody went into a great panic, and the day after they said, "No, no, no, we're wrong."

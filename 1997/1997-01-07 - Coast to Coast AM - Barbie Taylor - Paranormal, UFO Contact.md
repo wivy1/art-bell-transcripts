@@ -1133,7 +1133,7 @@ A target.
 A target. That would be a good way to put it. And the person is taught in a very specific way how to tune into this, and they frequently will use drawing as well because that gets you much more into your right brain process, the more creative, intuitive aspect of your mind. And people are coming up with remarkable, remarkable information. And when you have several different people doing the very same thing who don't even connect with each other, they seem to be able to come up with very specific results.
 
 [01:44:16] Art Bell:  
-Right? And that then can be scientifically verified as a real process. When we come back, we'll find out whether it could be applied to say the stock market or the horses, as that caller suggested. Right after this.
+The same result. Right. And that then can be scientifically verified as a real process. When we come back, we'll find out whether it could be applied to say the stock market or the horses, as that caller suggested. Right after this.
 
 [01:44:45] Art Bell:  
 Well, all right. Back now to Dr. Barbie Taylor, and Doctor, I know you've got a book coming out. It's not out yet, right?

@@ -1307,7 +1307,7 @@ Now that's really low.
 Well, I had made a
 
 [00:51:18] Art Bell:  
-Take a person's teeth, but you take your belt buckle.
+Take a person's teeth, but you take their belt buckle.
 
 [00:51:20] Mel Waters:  
 Well, well, it was just you know I had everything else, and I there was another belt buckle on here, is dope, but I'd made a belt buckle out of a silver fork, eating fork.

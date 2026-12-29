@@ -638,7 +638,13 @@ Over the McMurdo base.
 Really?
 
 [00:30:55] Richard C. Hoagland:  
-Now, guess what happened? They found the guy who done the poster. Yes. And who apparently was promulgating this rumor.
+Now, guess what happened? They found the guy who done the poster.
+
+[00:30:59] Art Bell:  
+Yes.
+
+[00:30:59] Richard C. Hoagland:  
+And who apparently was promulgating this rumor.
 
 [00:31:03] Art Bell:  
 Yes.
@@ -980,7 +986,19 @@ You mean so if I say, "Hey, book, it's bedtime," my book then becomes a bed?
 Becomes the bed. Or perhaps the bookcase flows into your bed. The book becomes the bedspread.
 
 [00:53:58] Art Bell:  
-Really? Let me yank you back a little bit to today. This is the BBC News, published- well, as a matter of fact, it was about a year ago, even two years ago. A "Biological computer born." That's the headline. "Biological computer born." At the moment, the device can perform simple sums. The team calls the novel calculator the Leechulator. Yes. You know about this? Yes. Their aim is to devise a new generation of fast and flexible computers that can work out for themselves how to solve a problem, rather than having to be told exactly what to do. Now, this is a computer made out of leeches.
+Really? Let me yank you back a little bit to today. This is the BBC News, published- well, as a matter of fact, it was about a year ago, even two years ago. A "Biological computer born." That's the headline. "Biological computer born." At the moment, the device can perform simple sums. The team calls the novel calculator the Leechulator.
+
+[00:54:26] Mark Pesce:  
+Mm-hmm. Yes.
+
+[00:54:27] Art Bell:  
+You know about this?
+
+[00:54:28] Mark Pesce:  
+Yes.
+
+[00:54:28] Art Bell:  
+Their aim is to devise a new generation of fast and flexible computers that can work out for themselves how to solve a problem, rather than having to be told exactly what to do. Now, this is a computer made out of leeches.
 
 [00:54:41] Mark Pesce:  
 Yes.
@@ -1052,7 +1070,13 @@ Who has made this?
 This is MIT's Artificial Intelligence Lab.
 
 [00:58:15] Art Bell:  
-And so they put together a gang of processors. Yes. And they've got this thing now.
+And so they put together a gang of processors.
+
+[00:58:18] Mark Pesce:  
+Yes.
+
+[00:58:20] Art Bell:  
+And they've got this thing now.
 
 [00:58:22] Mark Pesce:  
 They've had it for two years.
@@ -1274,7 +1298,13 @@ Well, at this point in science, if you think about it, when we work with biology
 Right?
 
 [01:21:03] Mark Pesce:  
-We have a very highly contained environment where we're dealing with things that are possibly radically infectious or radically transformative to the environment. Yes. And so it may very well be that intelligence research, when it reaches that level, will need to be done in the same sort of clean room environment.
+We have a very highly contained environment where we're dealing with things that are possibly radically infectious or radically transformative to the environment.
+
+[01:21:12] Art Bell:  
+Yes.
+
+[01:21:13] Mark Pesce:  
+And so it may very well be that intelligence research, when it reaches that level, will need to be done in the same sort of clean room environment.
 
 [01:21:20] Art Bell:  
 Well, I would- I frequently remind people that when we set off the first atomic bomb, there was a considerable amount of mainstream scientific opinion that the atmosphere would burn up. Yes. That actual, but yet they pushed the button anyway. Yes. Yes.

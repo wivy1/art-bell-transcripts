@@ -479,7 +479,13 @@ Well, don't mistake the word channel for channelers.
 Right.
 
 [01:04:38] Ingo Swann:  
-No, I am not. In information theory doesn't refer to meaning of anything. It refers to the clarity of a channel that carries the information. So you have noisy channels and you have not noisy channels. And our discovery process during the SRI period was to deal with the channels and the noise in them, so we could get more signal, clear signal. There are two kinds of signals, it turns out, and one is the first kind is based in physicality, like you can remote view a building and say, okay, this is- there's a building there, and it has some stuff in it and things like that, and you can see how you- this is functioning. If you went to this place, you could see there was a building, right? Sure. But what are the people inside of it doing? You know, you can have all kinds of buildings, but you don't know exactly what they're doing inside of it. And the doing part, well, this is a mental thing. This belongs to the mind. And so we can call the physical signals as tangible information about tangible factors. But what people are doing and what they're thinking and what their goals and motivations are, is not physical. No, mental.
+No, I am not. In information theory doesn't refer to meaning of anything. It refers to the clarity of a channel that carries the information. So you have noisy channels and you have not noisy channels. And our discovery process during the SRI period was to deal with the channels and the noise in them, so we could get more signal, clear signal. There are two kinds of signals, it turns out, and one is the first kind is based in physicality, like you can remote view a building and say, okay, this is- there's a building there, and it has some stuff in it and things like that, and you can see how you- this is functioning. If you went to this place, you could see there was a building, right?
+
+[01:05:27] Art Bell:  
+Sure.
+
+[01:05:28] Ingo Swann:  
+But what are the people inside of it doing? You know, you can have all kinds of buildings, but you don't know exactly what they're doing inside of it. And the doing part, well, this is a mental thing. This belongs to the mind. And so we can call the physical signals as tangible information about tangible factors. But what people are doing and what they're thinking and what their goals and motivations are, is not physical. No, mental.
 
 [01:05:58] Art Bell:  
 Yes.
@@ -929,7 +935,13 @@ Right.
 If we were totally connected, yes.
 
 [01:52:52] Ingo Swann:  
-Yes, but the surprising aspect of this is this was known since the 1950s, by the way. Wow. So, if you can get information bits into your cortex, which is, you know, this is the outer part of the brain which wraps around the back of your head and across the top of the head, and it's just a layer of neurons and synapses and things like that. If you took it out and unfolded it all together, it'd be about 21 square feet. Anyhow, this is where our perceptions are made, and where the perceptions are made about based upon the information bits. The few, very few information bits that get through to the cortex. When you have an unusual situation, such as your high fever and things like that, probably your perceptual connection to your physical universe declines just a bit.
+Yes, but the surprising aspect of this is this was known since the 1950s, by the way.
+
+[01:52:59] Art Bell:  
+Wow.
+
+[01:53:00] Ingo Swann:  
+So, if you can get information bits into your cortex, which is, you know, this is the outer part of the brain which wraps around the back of your head and across the top of the head, and it's just a layer of neurons and synapses and things like that. If you took it out and unfolded it all together, it'd be about 21 square feet. Anyhow, this is where our perceptions are made, and where the perceptions are made about based upon the information bits. The few, very few information bits that get through to the cortex. When you have an unusual situation, such as your high fever and things like that, probably your perceptual connection to your physical universe declines just a bit.
 
 [01:53:47] Art Bell:  
 It sure did.
@@ -1166,7 +1178,13 @@ Bizarre and wonderful things, mathematical calculations that it would take the v
 Well, you know, I mean, you know, you have to think from the species level downwards, not from the individual level upwards. Nothing can happen in us and to us as an individual unless it's already encoded. Its potentials are already encoded into our species profile, and so people who are not operating on their sociological software programming like autistic people are probably getting information bits about these other things right along. We could do that too, hypothetically, anyway.
 
 [02:15:45] Paul H. Smith:  
-In fact, you know, autism actually has a sort of indirect, remote viewing connection here. Sure. Having been one that's gone through Ingo's training program, and I can attest the how effective it was. There's an interesting piece of scientific writing about autism that suggested that maybe the reason you have these savants who are autistic is that they aren't distracted by all the conscious processes that get in, you know, that are going on in the normal, average, everyday person.
+In fact, you know, autism actually has a sort of indirect, remote viewing connection here.
+
+[02:15:49] Ingo Swann:  
+Sure.
+
+[02:15:51] Paul H. Smith:  
+Having been one that's gone through Ingo's training program, and I can attest the how effective it was. There's an interesting piece of scientific writing about autism that suggested that maybe the reason you have these savants who are autistic is that they aren't distracted by all the conscious processes that get in, you know, that are going on in the normal, average, everyday person.
 
 [02:16:17] Art Bell:  
 Uh-huh.
@@ -1211,7 +1229,13 @@ Well, then wouldn't it be fair to say that psychically, man has probably in the 
 You know, I don't think "devolved" is the right word, and that's been proposed. People said, "Well, we've devolved, and we're not as good as we used to be." But the way natural selection works, you only devolve if a particular characteristic isn't is negative. You know, if it's neutral, if you're not using it, it may go away if you lose some other kind of genetic characteristic. But if it isn't a negative to your survival, it doesn't go anywhere. It just may be sublimated or suppressed in some respect to that degree. So I don't think we've actually devolved. I think we just need to reawaken what's there. We've just been sleeping for so long.
 
 [02:20:51] Ingo Swann:  
-I agree. Our species genome carries all these things. You can imagine this great board of switches. Our genome has millions of them, and all but 10% of them are switched off. Yes. In order to make us fit into this very limited social context that we're forced to live within, and they switch them back on again. That's all. Anything can be trained. Anything that can be nurtured is nurturing as a form of training. You can nurture these things.
+I agree. Our species genome carries all these things. You can imagine this great board of switches. Our genome has millions of them, and all but 10% of them are switched off.
+
+[02:21:05] Art Bell:  
+Yes.
+
+[02:21:06] Ingo Swann:  
+In order to make us fit into this very limited social context that we're forced to live within, and they switch them back on again. That's all. Anything can be trained. Anything that can be nurtured is nurturing as a form of training. You can nurture these things.
 
 [02:21:23] Art Bell:  
 All right. I wonder how the two of you feel about- I interviewed a professor in Great Britain. Oh, I don't know. It was a month ago, maybe, who's just had a chip implanted in his arm. Now,

@@ -789,7 +789,13 @@ So for this election coming up for 2006, there's still going to be a lot of trou
 Gosh, it's almost enough. I mean, listening to you tonight on these various topics, it's almost enough that if you didn't absolutely depend on it, you just wouldn't do these electronic things for fear. For fear.
 
 [01:56:21] Lauren Weinstein:  
-Well, I mean, you don't have to. You don't have to pull the plug on everything. But I guess what irritates me the most is in so many of these situations, it doesn't take rocket science to deal with these problems. A lot of them are obvious on even minimally reasonable inspection or thinking about it in the first place. But unfortunately, the powers that be and the forces that are in play are often such that we like I said, we take the shortcuts and we take the cheap way out. And so systems that are doomed to fail and that are obvious that there were. I mean, even before these tests on the e-voting, I mean, from a purely theoretical standpoint, you look at e-voting and you know there's going to be problems. Just about the only thing that could possibly be worse is internet voting, where you have people trying to vote on their PCs, and we know how secure they are. But there's people still pushing that concept too.
+Well, I mean, you don't have to. You don't have to pull the plug on everything. But I guess what irritates me the most is in so many of these situations, it doesn't take rocket science to deal with these problems. A lot of them are obvious on even minimally reasonable inspection or thinking about it in the first place. But unfortunately, the powers that be and the forces that are in play are often such that we like I said, we take the shortcuts and we take the cheap way out. And so systems that are doomed to fail and that are obvious that there were. I mean, even before these tests on the e-voting, I mean, from a purely theoretical standpoint, you look at e-voting and you know there's going to be problems. Just about the only thing that could possibly be worse is internet voting, where you have people trying to vote on their PCs, and we know how -
+
+[01:57:10] Art Bell:  
+Yeah.
+
+[01:57:10] Lauren Weinstein:  
+Secure they are. But there's people still pushing that concept too.
 
 [01:57:14] Art Bell:  
 I know, I know. Is it alive? I was about to ask. Is it alive? And obviously, apparently, so.

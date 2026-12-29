@@ -2871,13 +2871,7 @@ Okay, let me throw this question at you. I know you're interested in the ideas o
 How do you know they don't? In other words, as they have traveled in time, right? What gives you the idea they would be necessarily visible in this dimension to us at all?
 
 [02:58:44] Caller 47 (Mark):  
-Yes, I can
-
-[02:58:44] Art Bell:  
-Just a second.
-
-[02:58:45] Caller 47 (Mark):  
-Well, that's what I'm asking you. What would be your idea?
+Yes, I can-just a second. Well, that's what I'm asking you. What would be your idea?
 
 [02:58:49] Art Bell:  
 Well, you said why aren't they showing up at historical events now? And I said what makes you think you could see them?

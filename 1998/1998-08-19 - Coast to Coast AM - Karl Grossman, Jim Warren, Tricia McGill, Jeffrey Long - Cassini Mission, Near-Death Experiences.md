@@ -1658,7 +1658,7 @@ This is what I'm getting repeatedly. It's kindness. It's selfless acts of love. 
 I absolutely agree with you, and I think that love. I know it sounds trite, but
 
 [02:02:21] Tricia McGill:  
-Not.
+No, it's not.
 
 [02:02:22] Art Bell:  
 But the truth is that love really is. I think I don't even know what to say about it. All right, I'm going to leave that subject for a second, and again, Dr. McGill, you did earlier today. I'm sure you'll now recall in the conversation suggest that you were would give this drug a try or wanted to give this drug a try or.

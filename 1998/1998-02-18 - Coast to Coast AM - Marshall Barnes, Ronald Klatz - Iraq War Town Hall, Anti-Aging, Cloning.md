@@ -1010,7 +1010,7 @@ I'm being very blunt here, of course, but I mean it does for many boil down to m
 Clearly, but anti-aging medicine is becoming a is a national issue. It's a question of it's a national, it's an issue of national defense and national security, anti-aging medicine. Because if we don't embrace the anti-aging lifestyle, if we don't embrace the anti-aging technology, our nation is doomed to become a nation of nursing homes. When in the year 2025, there will be two 65-year-olds for every young teenager in America. The baby boomers are such a large cohort of the population; they will suck up every dime of social services that are out there and literally bankrupt America unless we change the paradigm of aging. And as a matter of fact, I was in Washington D.C. giving this testimony before members of Congress and their staff, you know, through the National Defense Council Foundation in Washington, and we were talking about this as a national issue of national defense.
 
 [01:38:54] Art Bell:  
-Well, that's one side of it, but there is national defense on the other side of the argument as well, and that is exhibited by somebody just faxing me. Could you ask Dr. Klatz about immortality and its possible conflict with the already exponential population growth?
+Well, that's one side of it, but there is national defense on the other side of the argument as well, and that is exhibited by somebody just sent me a fax. Could you ask Dr. Klatz about immortality and its possible conflict with the already exponential population growth?
 
 [01:39:12] Ronald Klatz:  
 Oh, I love that.

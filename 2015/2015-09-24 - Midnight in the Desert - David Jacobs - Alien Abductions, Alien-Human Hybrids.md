@@ -290,7 +290,13 @@ Right. Well, the point is that that soporific aspect of these of the accounts is
 I hear it. You're getting a phone call, right?
 
 [00:39:59] David Jacobs:  
-I don't know, unknown name and an unknown number, and I'm going to pull this thing out. 1 o'clock in the morning, almost. Somebody's calling. Yes. Anyway, so, you have to have that constant sense of people having the same experiences over and over and over again, no matter who they are. That's very important because it validates everybody. In 2003, I began to hear something I'd never heard before,
+I don't know, unknown name and an unknown number, and I'm going to pull this thing out. 1 o'clock in the morning, almost. Somebody's calling.
+
+[00:40:11] Art Bell:  
+Yes.
+
+[00:40:13] David Jacobs:  
+Anyway, so, you have to have that constant sense of people having the same experiences over and over and over again, no matter who they are. That's very important because it validates everybody. In 2003, I began to hear something I'd never heard before,
 
 [00:40:31] Art Bell:  
 And? That was?

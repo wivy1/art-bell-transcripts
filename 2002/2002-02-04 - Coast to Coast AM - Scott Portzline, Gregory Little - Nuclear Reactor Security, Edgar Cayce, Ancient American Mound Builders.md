@@ -374,13 +374,13 @@ Absolutely, and that fits into this.
 Really,
 
 [00:24:35] Gregory Little:  
-Orion's Belt is seen in many, many mound alignments in the United States as well as in Central America. Orion,
+Orion's Belt is seen in many, many mound alignments in the United States as well as in Central America.
 
 [00:24:42] Art Bell:  
-Orion,
+Orion, Orion, Orion.
 
-[00:24:42] Gregory Little:  
-Orion. That's right, and Orion's Belt, that's part of that. Part of this is the connection to Atlantis and Cayce, the pyramids at Giza, and the fact that they were aligning the stars. Cayce's the first to say that the Hall of Records he talked about. He was the first one to discuss that. In fact, there's a Hall of Records in Central America, according to Cayce, and we know the site where it is, but no one has ever found it yet. Although Brigham Young University has been looking the past few years.
+[00:24:43] Gregory Little:  
+That's right, and Orion's Belt, that's part of that. Part of this is the connection to Atlantis and Cayce, the pyramids at Giza, and the fact that they were aligning the stars. Cayce's the first to say that the Hall of Records he talked about. He was the first one to discuss that. In fact, there's a Hall of Records in Central America, according to Cayce, and we know the site where it is, but no one has ever found it yet. Although Brigham Young University has been looking the past few years.
 
 [00:25:10] Art Bell:  
 Oh, have they?
@@ -985,7 +985,13 @@ In what capacity?
 I ran drug and alcohol treatment programs, and then worked for the bureau, the Federal Bureau Prisons, as a consultant. And then worked in mental health in prisons. And then from 1990 to the present, have spread a specific treatment program that I helped design, called what's called Moral Reconation Therapy.
 
 [01:06:41] Art Bell:  
-Have you seen people like Manson's? You know, I've seen. Yeah. I've seen interviews with Manson, and
+Have you seen people like Manson's? You know, I've seen-
+
+[01:06:44] Gregory Little:  
+Oh, yeah.
+
+[01:06:45] Art Bell:  
+I've seen interviews with Manson, and
 
 [01:06:47] Gregory Little:  
 I've got Manson's MMPI in my office here.
@@ -1585,7 +1591,13 @@ Well, what about a wheel for making pottery?
 Well, I'm I can't.
 
 [01:36:10] Caller 6 (Eric):  
-That's a basic technology. Absolutely. Why would you lose it?
+That's a basic technology.
+
+[01:36:11] Gregory Little:  
+Absolutely.
+
+[01:36:12] Caller 6 (Eric):  
+Why would you lose it?
 
 [01:36:14] Gregory Little:  
 Absolutely. I mean, what? So what are you asking me?
@@ -1597,7 +1609,13 @@ Well, it seems very unlikely that if these were pre-Semitic people who had the t
 Well, I won't tell you that they didn't. I don't know. I don't. Well, I know. Let me tell you this. I know a lot of things have been recovered at sites. Watson Brake is the oldest mound site known in America now. Watson Brake dates to roughly 3,400 BC and 875 small blocks, which archaeologists are clueless about what they could be, are virtually identical to the Semitic payim. You know, you familiar with those? The payim, P-A-Y-I-M. They are small blocks that were used as counterweights for trading. And the blocks that were found at Watson Brake, 875 of them, are virtually identical in size and shape to the Semitic payims. Plus, Watson Brake is in the shape of a circle, circular encampment.
 
 [01:37:20] Art Bell:  
-All right. Well, in the interest of time, we're going to have to move on. Sure. I appreciate the call.
+All right. Well, in the interest of time, we're going to have to move on.
+
+[01:37:22] Caller 6 (Eric):  
+Sure.
+
+[01:37:23] Art Bell:  
+I appreciate the call.
 
 [01:37:24] Caller 6 (Eric):  
 Sure.

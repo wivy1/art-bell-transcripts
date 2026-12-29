@@ -347,7 +347,19 @@ Well, my program, of course, acts, you know.
 Well, of course it does.
 
 [00:29:51] Art Bell:  
-You know, it's kind of a lightning point for this. Yeah, it's the catalyst. So you're going to hear about it here first, and then elsewhere. So we both began getting news of this at about the same time.
+You know, it's kind of a lightning point for this.
+
+[00:29:53] Brad Steiger:  
+Yeah, it's the catalyst.
+
+[00:29:54] Art Bell:  
+So you're going to hear about it here first,
+
+[00:29:57] Brad Steiger:  
+Right.
+
+[00:29:57] Art Bell:  
+and then elsewhere. So we both began getting news of this at about the same time.
 
 [00:30:02] Brad Steiger:  
 About the same time, yeah, about the same time. And here again, then this is obviously now another cycle, because these things come in cycles. Whatever we're talking about, it comes in a cycle. I've been getting a lot of reports, and this is strange, you know. Here again, of a ghost in a plaid shirt, blue jeans, and like work boots, showing up in bedrooms, showing up when people are hunting. They get a tap on the shoulder. Here's this fellow. They see it out again, a blond kind of nice-looking guy, and they see him for just a flash, and he's gone. Now again, that has to be some kind of symbol that has to be some kind of archetype that someone call them. I call them the other because I don't know what to call them. But the other is obviously communicating that particular image right now. The glowing ball. I am convinced is a means of transportation, or maybe the entity itself as the entity really looks.

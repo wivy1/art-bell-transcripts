@@ -217,25 +217,25 @@ No, I know I didn't get through.
 Oh, I see.
 
 [00:32:14] Caller 4:  
-But right as I hung up, I heard you actually picking me up, and then I heard you get to the air.
+But right as I hung up, I heard you actually picking me up, and then I heard you get dead air.
 
-[00:32:18] Art Bell:  
-Oh, that's right.
+[00:32:17] Art Bell:  
+Oh, that's right. Yes.
 
 [00:32:18] Caller 4:  
-I went to the Rockies.
+On West of the Rockies. Wow.
 
-[00:32:18] Art Bell:  
-Wow. Yes, yes, yes,
+[00:32:19] Art Bell:  
+Yes, yes, yes, yes.
 
 [00:32:21] Caller 4:  
 Twice. And people complain about being able to get on your show. Two, twice in the last two or three minutes, I got through. So, anyway, how will the world end? Do you think with a bang or a whimper? A bang or a whimper?
 
 [00:32:33] Caller 4:  
-It's a philosophical question.
+It's a philosophical question, I know.
 
 [00:32:35] Art Bell:  
-I know. I'm not even sure it's going to end.
+I'm not even sure it's going to end.
 
 [00:32:39] Caller 4:  
 Well, it's just okay. One quick thing on your cat. How about the name Moon Shadow?

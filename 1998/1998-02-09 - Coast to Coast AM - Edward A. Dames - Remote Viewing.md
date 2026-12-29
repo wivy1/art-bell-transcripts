@@ -446,7 +446,19 @@ I don't know, Art. I'm not sure what's going on in terms of NASA.
 In other words, have we been told by somebody or in some way to stay here?
 
 [00:55:29] Ed Dames:  
-In a certain way, yes. The project that PSI TECH did for the Russians, 1989. The Russian government wanted to know what happened to their Phobos 2 spacecraft, the second in a series of spacecraft that went to Mars. Correct. We did that, and we found, as I've reported so often, that that spacecraft was actually intercepted by robotic vehicles and decommissioned. Inadvertently, it appeared, but we're not sure at this juncture. It was taken out. The same thing happened to Earth's to America's Mariner probe.
+In a certain way, yes. The project that PSI TECH did for the Russians, 1989. The Russian government wanted to know what happened to their Phobos 2 spacecraft,
+
+[00:55:43] Art Bell:  
+Oh.
+
+[00:55:43] Ed Dames:  
+the second in a series of spacecraft that went to Mars.
+
+[00:55:46] Art Bell:  
+Correct.
+
+[00:55:47] Ed Dames:  
+We did that, and we found, as I've reported so often, that that spacecraft was actually intercepted by robotic vehicles and decommissioned. Inadvertently, it appeared, but we're not sure at this juncture. It was taken out. The same thing happened to Earth's to America's Mariner probe.
 
 [00:56:11] Art Bell:  
 Oh well, we've got a new one up there now, which has entered Mars orbit is aerobraking, and Tom Van Flandern, who's responsible, I guess, for a lot of the imaging they're going to do, has been warning people that if they're able to image, in his opinion, the Cydonia region once again, there is going to be proof positive, in his opinion, that these objects are not natural objects-the face on Mars, the various things that are around the face-that these are not natural, and that it is going to destroy a lot of paradigms and cause a lot of trouble.
@@ -1313,7 +1325,19 @@ Okay. Thank you.
 All right. Thank you.
 
 [01:56:22] Ed Dames:  
-In the early in the '60s, it was thought that there was. In fact, I as a student assumed that there were energetics involved. But when we realized that we were perceiving matter faster than light could send it to us. We were receiving data faster than light that faster than the speed of light. We realized that something may be wrong. If you're familiar with the idea of scalars, oh yes, in electromagnetic theory, think of this as a field or a scalar wave. If you must think of it as a wave, think of it as a scalar wave and not a vector.
+In the early in the '60s, it was thought that there was. In fact, I as a student assumed that there were energetics involved. But when we realized that we were perceiving matter faster than light could send it to us. We were receiving data faster than light that faster than the speed of light. We realized that something may be wrong. If you're familiar with the idea of scalars,
+
+[01:56:44] Art Bell:  
+Oh, yes.
+
+[01:56:45] Ed Dames:  
+in electromagnetic theory,
+
+[01:56:45] Art Bell:  
+Sure, sure.
+
+[01:56:46] Ed Dames:  
+think of this as a field or a scalar wave. If you must think of it as a wave, think of it as a scalar wave and not a vector.
 
 [01:56:57] Art Bell:  
 All right, El Nino. It really has turned out to be a billion-dollar baby. I mean, it's awful, Ed. The weather is absolutely horrendous. Scientists said that El Nino was a lessening; that there wouldn't be very much impact at all. Now we know that certainly is not true. The storms are lined up like so many soldiers out there, smashing into the West Coast, continuing east, giving everybody a billion-dollar headache. Is this just a short-term phenomenon, or is it going to keep getting worse?
@@ -1343,7 +1367,13 @@ It's been completed.
 Is there going to be a module three?
 
 [01:59:21] Ed Dames:  
-There is not. We do not. We are the company is becoming overcome by events. Module three is were a series of professional technical tapes designed for specific areas: law enforcement, military intelligence, medical field, those kind of things. Professionals. That's right. What we're doing now is we're teaching professionals of free of charge on our website. We're using the website as a platform to teach advanced training for individuals who learn module one and to master those, and then we're teaching the specifics on the website.
+There is not. We do not. We are the company is becoming overcome by events. Module three is were a series of professional technical tapes designed for specific areas: law enforcement, military intelligence, medical field, those kind of things.
+
+[01:59:37] Art Bell:  
+Professionals.
+
+[01:59:38] Ed Dames:  
+That's right. What we're doing now is we're teaching professionals free of charge on our website. We're using the website as a platform to teach advanced training for individuals who learn module one and to master those, and then we're teaching the specifics on the website.
 
 [01:59:59] Art Bell:  
 Okay, a total of how many tapes, Ed?

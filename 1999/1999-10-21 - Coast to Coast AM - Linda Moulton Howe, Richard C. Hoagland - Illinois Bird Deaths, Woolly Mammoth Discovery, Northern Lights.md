@@ -245,13 +245,13 @@ And it gets more dinosaurs.
 Dinosaurs.
 
 [00:15:13] Richard C. Hoagland:  
-Well, I mean, the problem with dinosaurs, at least the conventional problem, is you're dealing with creatures that are at a minimum 65 million years
+Well, I mean, the problem with dinosaurs, at least the conventional problem, is you're dealing with creatures that are at a minimum 65 million years of age.
 
 [00:15:23] Art Bell:  
-Of age.
+That's right.
 
 [00:15:24] Richard C. Hoagland:  
-That's right. And the problem there is the viability of actual blood cells. I mean, you can't clone a fossil because you're basically substituting minerals for the active organic ingredients in the cell structures.
+And the problem there is the viability of actual blood cells. I mean, you can't clone a fossil because you're basically substituting minerals for the active organic ingredients in the cell structures.
 
 [00:15:36] Art Bell:  
 Unless they can find one that got roughly instantly frozen in the same way this mammoth did.

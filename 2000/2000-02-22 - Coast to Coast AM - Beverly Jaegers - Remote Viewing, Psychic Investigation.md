@@ -3135,10 +3135,10 @@ All right, thank you. Really. All right. I will take a look as soon as I get off
 Hello.
 
 [02:34:06] Art Bell:  
-Yes.
+Yes, hello.
 
 [02:34:06] Caller 22 (Marcus):  
-Hello. Ah, Art.
+Ah, Art.
 
 [02:34:07] Art Bell:  
 Yes.

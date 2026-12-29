@@ -1316,7 +1316,7 @@ Greetings, gentlemen. Hello, Art. And I first off want to wish you a happy, safe
 Thank you.
 
 [02:11:01] Caller 14 (Mark):  
-You're very welcome, and really enjoyed the Roswell show from a couple of minutes ago. That was outstanding.
+You're very welcome, and really enjoyed the Roswell show from a couple nights ago. That was outstanding.
 
 [02:11:07] Art Bell:  
 Thank you.

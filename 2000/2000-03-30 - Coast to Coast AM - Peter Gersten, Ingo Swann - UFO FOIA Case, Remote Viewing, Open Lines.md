@@ -143,7 +143,13 @@ Well, it certainly establishes that if they don't, they're idiots.
 Well, that is true, and it establishes that they have to. In other words, this is not something that's only being tested over Area 51 or at altitudes no one can detect or satellite detection that we don't know about. This is something that is being seen in populated areas over the last 20 years by thousands of people.
 
 [00:10:32] Art Bell:  
-Here, here. Look here. If it's not the U.S. government, I mean, if it is the U.S. government, and they're flying as you pointed out over populated areas, which they certainly are, then you know you don't do that with secret big anti-gravitic type craft. If you're the U.S. government, if you want to fight to keep a secret, it just doesn't make sense. So there's only one other option, and they should know about that too.
+Hear, hear.
+
+[00:10:33] Peter Gersten:  
+How can they not know?
+
+[00:10:34] Art Bell:  
+Look here. If it's not the U.S. government, I mean, if it is the U.S. government, and they're flying as you pointed out over populated areas, which they certainly are, then you know you don't do that with secret big anti-gravitic type craft. If you're the U.S. government, if you want to fight to keep a secret, it just doesn't make sense. So there's only one other option, and they should know about that too.
 
 [00:11:07] Peter Gersten:  
 You know, I've gotten emails that says, well, maybe it's not the Department of Defense. Maybe there's another agency higher up that all the information is directed to, and the Department of Defense doesn't have any or doesn't retain any, and it's just filtered upward.

@@ -664,10 +664,10 @@ Ah, my my, Odyssey began March 6th, 1996, in New Orleans, at a place called the 
 That's where you met somebody, I take it.
 
 [01:01:54] Caller 11 (Wade):  
-Ah, just the most amazing place, most amazing thing that ever happened to me. What
+Ah, just the most amazing place, most amazing thing that ever happened to me. You know, I-
 
-[01:02:00] Art Bell:  
-Was it? Tell us.
+[01:01:59] Art Bell:  
+Well, what was it? Tell us.
 
 [01:02:02] Caller 11 (Wade):  
 Walked in, beautiful gals, white skin, black lips, dark eyes, dark hair, and it was you know four flights up, and it was the most amazing club I've ever been into, and things started to happen from there, and it's been-
@@ -1210,16 +1210,16 @@ It's true.
 And I personally am very cautious with AIDS and don't believe too much of what the CDC says. Speaking of AIDS, not to get off the vampire thing, but
 
 [01:25:35] Art Bell:  
-Well, no, I think it's very important because I would. It
+Well, no, I think it's very important because I would-
 
 [01:25:36] Caller 15:  
-Is.
+It is.
 
 [01:25:37] Art Bell:  
-I would think that that it really would have put a cramp in the style of a lot of vampires. It has.
+I would think that that it really would have put a cramp in the style of a lot of vampires out there.
 
 [01:25:44] Caller 15:  
-I mean, I mean, I personally know one that died from AIDS.
+It, it has. I mean, I mean, I personally know one that died from AIDS.
 
 [01:25:48] Art Bell:  
 A vampire.
@@ -2134,10 +2134,10 @@ But this is something not to even mess around with, though.
 I'm not messing around with it. You did.
 
 [02:03:09] Caller 24:  
-Yeah, I did, and I know what it does. And it's not a lot of people go into it for the game of it. It's not
+Yeah, I did, and I know what it does. And it's not- A lot of people go into it for the game of it. It's not a game.
 
 [02:03:20] Art Bell:  
-A game. It's not a game.
+It's not a game.
 
 [02:03:21] Caller 24:  
 No, it's not.
@@ -3328,10 +3328,10 @@ Yes, sir.
 You talk about downloading, you know, on the internet.
 
 [02:48:49] Art Bell:  
-Yes. Did you
+Yes. Mm-hmm.
 
 [02:48:51] Caller 40 (Glenn):  
-Say a twenty-eight eight is the best thing to use? The fourteen four is it quick enough to download it all?
+Did you say a twenty-eight eight is the best thing to use? The fourteen four is it quick enough to download it all?
 
 [02:48:56] Art Bell:  
 No, you can use fourteen four. There's still a lot of people out there with 1,200 baud modems, that kind of thing. That's a no-no.
@@ -4030,10 +4030,10 @@ Okay. You call up. You call Bill Wattenburg this next weekend and tell him you l
 Hi. Yeah. You're right about the pyramid. They said that they did not pour molds or anything.
 
 [03:20:53] Art Bell:  
-That's
+That's right.
 
 [03:20:53] Caller 53:  
-Right. And about the head and the beard. They said that the word beard derived from something meaning head, and they mistook it for head.
+And about the head and the beard. They said that the word beard derived from something meaning head, and they mistook it for head.
 
 [03:20:59] Art Bell:  
 Ah, good, good, because I wouldn't touch that one with a ten foot pole.

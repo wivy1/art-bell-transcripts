@@ -724,7 +724,13 @@ So you think yeah, there's that danger of it being turned into a religion. You t
 It seems that way. I know there are some still working with governments, and there are some governments that are actually being contacted. We're not hearing about it yet, but a lot of governments are actually blowing the lid off. But I think France is releasing a lot of their information. Brazil, Mexico, definitely. It seems a lot of the other countries are saying, "Okay, enough of the cover up. You know, we have to start bringing this information out." And you know, even people within the Black Project are starting to release a lot of information, and they're kind of you know shooting it out through different avenues.
 
 [01:11:07] Art Bell:  
-Even the skeptics, it seems to me, James, have got to wonder. I mean, the most dramatic encounters, the most dramatic landings or shootdowns, including Roswell. You would think these records would be carefully maintained, and yet they are strangely disappeared. And this happens in case after case after case. When Congressman Schiff went after the records, they were-I forget what the official response was-something about they were all destroyed or something like that. Well, this happens once maybe, but again and again and again. No way. So obviously, our governments know a great deal more than they have told us.
+Even the skeptics, it seems to me, James, have got to wonder. I mean, the most dramatic encounters, the most dramatic landings or shootdowns, including Roswell.
+
+[01:11:20] James Gilliland:  
+Mm-hmm.
+
+[01:11:21] Art Bell:  
+You would think these records would be carefully maintained, and yet they are strangely disappeared. And this happens in case after case after case. When Congressman Schiff went after the records, they were-I forget what the official response was-something about they were all destroyed or something like that. Well, this happens once maybe, but again and again and again. No way. So obviously, our governments know a great deal more than they have told us.
 
 [01:11:53] James Gilliland:  
 Oh, they definitely do. Paul Hellyer, who was the Canadian former defense minister, he was at the Hawaii conference where I spoke, and after I gave my presentation, he came up and he shook my hand. He goes, "Thank you so much." He goes, "That was very enlightening," and he just loved all the information I was giving him-the different types of beings and why they're here. And you know, he talked about-

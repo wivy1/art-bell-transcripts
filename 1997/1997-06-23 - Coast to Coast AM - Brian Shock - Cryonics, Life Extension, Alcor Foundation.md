@@ -1164,7 +1164,7 @@ Well, he doesn't. He doesn't. Is that correct, Brian? In other words, you're not
 No, no, certainly I wouldn't think to do that.
 
 [01:54:34] Art Bell:  
-Excuse the pun. I didn't really.
+Excuse the pun. I didn't really mean it that way.
 
 [01:54:35] Brian Shock:  
 Yeah, no, no, no. I understand. We're dealing with the religious issue here.
@@ -2234,10 +2234,22 @@ Well, there's lots of things we mess with that we don't understand. That's how w
 We're not talking about an invention here, though.
 
 [02:50:51] Art Bell:  
-All right. Then what about a scientist who has already cloned a lamb, and heaven knows, probably out there cloning people right now? Would say.
+All right. Then what about a scientist who has already cloned a lamb, and heaven knows, probably out there cloning people right now? Would you say-
 
-[02:51:01] Caller 21 (Ernie):  
-Agree with that either. Ah, I don't think that's right. Ah, just don't feel that we're. I think we're into an area that is going to be regretful in the future. I think.
+[02:51:02] Caller 21 (Ernie):  
+Well, I don't agree with that either.
+
+[02:51:03] Art Bell:  
+Ah.
+
+[02:51:04] Caller 21 (Ernie):  
+I don't think that's right.
+
+[02:51:05] Art Bell:  
+Ah.
+
+[02:51:05] Caller 21 (Ernie):  
+Just don't feel that we're- I think we're into an area that is going to be regretful in the future. I think.
 
 [02:51:12] Art Bell:  
 Okay, you have every right to feel that way, and I'm sure that you are joined by many, many other people. And I don't know how you answer somebody like that, Brian. How do you?

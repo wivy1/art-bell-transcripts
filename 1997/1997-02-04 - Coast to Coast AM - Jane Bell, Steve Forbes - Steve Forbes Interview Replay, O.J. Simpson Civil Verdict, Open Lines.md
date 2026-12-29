@@ -3009,10 +3009,10 @@ Oh yeah, or even parts of their body, you know, organs and what they would do fo
 Well, I don't know if it'd be great for the clonee.
 
 [02:03:59] Caller 46 (Katie):  
-Well, well, plus
+Well, well, if you could just-
 
 [02:04:00] Art Bell:  
-Plus plus plus. Really, what is a clone? In other words, would we regard a clone as a being without a soul, not a human?
+Well, plus, plus, plus. Really, what is a clone? In other words, would we regard a clone as a being without a soul, not a human?
 
 [02:04:09] Caller 46 (Katie):  
 Well, it depends on whether it was alive. But if you could just clone an organ, that would be great, right?
@@ -4800,7 +4800,7 @@ Ah, okay. Well, thank you very much.
 You might get a chance to see that sometime.
 
 [03:04:11] Art Bell:  
-All right, thank you. So the new EBS dictates, as of January 1, include the possibility of an asteroid headed toward Earth. Isn't that something? You're going to be hearing a lot about asteroids in the coming month or two. Believe me, and I still can't help but wonder how the people at NBC-it is NBC-it's running that-feel about the headlines about the asteroid, the near-Earth asteroid. They're still not sure about. They must just be jumping up and down in not so silent joy over the news, because imagine what it's going to do for that movie. Or was it? Wildcard line, you're on the air. Hi.
+All right, thank you. So the new EBS dictates, as of January 1, include the possibility of an asteroid headed toward Earth. Isn't that something? You're going to be hearing a lot about asteroids in the coming month or two. Believe me, and I still can't help but wonder how the people at NBC-it is NBC, isn't it?-that's running that-feel about the headlines about the asteroid, the near-Earth asteroid. They're still not sure about. They must just be jumping up and down in not so silent joy over the news, because imagine what it's going to do for that movie. Or was it? Wildcard line, you're on the air. Hi.
 
 [03:05:01] Caller 73 (Andy):  
 Yeah, how you doing, Art?

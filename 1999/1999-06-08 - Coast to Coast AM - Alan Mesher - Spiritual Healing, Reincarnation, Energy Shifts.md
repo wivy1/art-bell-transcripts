@@ -58,10 +58,16 @@ Yes, I am. And-
 All right.
 
 [00:30:27] Caller 1 (Torin):  
-And I've been thinking about the whole Y2K and everything that's been going on, as far as all of the paranormal activity in the way of all the sightings of black triangles and just putting everything together.
+And I've been thinking about the whole Y2K and everything that's been going on, as far as all of the paranormal activity in the way of all the sightings of black triangles and-
 
 [00:30:39] Art Bell:  
-All right. Yes.
+All right.
+
+[00:30:40] Caller 1 (Torin):  
+Just putting everything together.
+
+[00:30:41] Art Bell:  
+Yes.
 
 [00:30:42] Caller 1 (Torin):  
 And it seems to me like we, you know, we are headed for something. Nobody really knows what.

@@ -245,7 +245,25 @@ Does she now consider that to be a good thing?
 Initially, it was very frightening because when you're out of body, you're very, you know, it's a it's not like being in the physical, just floating above the body. You are completely weightless. You many many avenues open up to you. Many, many sensations, many, many feelings, voices. You can see things. I mean, it can be terribly overwhelming if it's your first time. So initially, yes, it was very frightening to her.
 
 [00:34:35] Art Bell:  
-All right. Let us describe the lower level. It is possible, Al. Mm. And correct me if I'm wrong, but to travel within the boundaries of this world. Yeah. I mean, for example, to go to Paris. Oh yes. The south of France, perhaps sounds good. Or wherever you want to travel, you can physically actually go there. And what, when you are in that condition on this plane, do you see? Do you see things as I see them now? I'm looking at my cart, machines, my tape player, my cup of coffee with a straw in it, my board. Do you see things that way?
+All right. Let us describe the lower level. It is possible, Al. Mm. And correct me if I'm wrong, but to travel within the boundaries of this world.
+
+[00:34:45] Albert Taylor:  
+Yeah.
+
+[00:34:45] Art Bell:  
+I mean, for example, to go to Paris.
+
+[00:34:47] Albert Taylor:  
+Oh yes.
+
+[00:34:48] Art Bell:  
+The south of France, perhaps
+
+[00:34:50] Albert Taylor:  
+Mm-hmm.
+
+[00:34:50] Art Bell:  
+sounds good. Or wherever you want to travel, you can physically actually go there. And what, when you are in that condition on this plane, do you see? Do you see things as I see them now? I'm looking at my cart, machines, my tape player, my cup of coffee with a straw in it, my board. Do you see things that way?
 
 [00:35:12] Albert Taylor:  
 You have the capability of seeing things exactly as you see them in the physical body and more. For instance, one of the early experiments that I did is I came out of body, and it's in my book too. And I heard the shower going on in the hallway in the bathroom down the hallway. As I began, just floating in my bedroom, the door was closed. As I began to focus on the sound that I heard out down the hallway, the door and the wall that separated me from the bathroom ceased to be an obstacle, meaning I could see through it. Then I could see the door, and eventually the door of the bathroom ceased to be an obstacle, and I could see through it too, and actually see the shower curtains in the other bathroom. But if I chose to, I could even regress and go back and pay more attention to the walls, and I would see the walls. You can get to the point where you can either pay full attention to the physical plane, where you see everything there is, and you even see auras off of almost everything, or you can raise your vibrational rate where you don't perceive anything physical. And there's no hard line, meaning that it's either or. There's the smooth transition where you can just go to seeing incredible things that you never would have dreamed of. So yes, you can see the physical. You can, and you know what? The thing about it, though, the physical. Everybody says, well, why don't you go here? Why don't you go check out this? One person said, why don't you go see what secret documents the Russians have and all that.
@@ -296,7 +314,13 @@ Yes.
 Yes. Yes. Who's doing that? When's it going to be? What's going on?
 
 [00:40:31] Albert Taylor:  
-You know it's funny, really funny, Art. I have done, I think I've done your program, Coast to Coast, and Dreamland, and numerous other programs. This was the first time that I'd ever gotten a briefing before coming on the air. This never happened. I was told what I should say and what I should not say, but I will say this: there are four major studios looking at Soul Traveler right now. We are negotiating with all of them. Everyone is very enthusiastic. This whole ball of wax, this whole thing. I wrote the screenplay, and I wrote it since the last time I spoke to you and I did your show, and it was because of your show, Art. So I want to thank you for that. Sure. While doing Dreamland, I was approached by a movie. I can mention their name, Amberwave Media, on the East Coast, and they're the ones who suggested and was were very interested in doing a feature film regarding my book. They wanted me to work with a screenwriter, but what after work after doing after writing this and it's not just something I've written. It's something I believe and I practice.
+You know it's funny, really funny, Art. I have done, I think I've done your program, Coast to Coast, and Dreamland, and numerous other programs. This was the first time that I'd ever gotten a briefing before coming on the air. This never happened. I was told what I should say and what I should not say, but I will say this: there are four major studios looking at Soul Traveler right now. We are negotiating with all of them. Everyone is very enthusiastic. This whole ball of wax, this whole thing. I wrote the screenplay, and I wrote it since the last time I spoke to you and I did your show, and it was because of your show, Art. So I want to thank you for that.
+
+[00:41:15] Art Bell:  
+Sure.
+
+[00:41:16] Albert Taylor:  
+While doing Dreamland, I was approached by a movie. I can mention their name, Amberwave Media, on the East Coast, and they're the ones who suggested and was were very interested in doing a feature film regarding my book. They wanted me to work with a screenwriter, but what after work after doing after writing this and it's not just something I've written. It's something I believe and I practice.
 
 [00:41:44] Art Bell:  
 I understand.
@@ -560,7 +584,13 @@ Well, the thing that I found out, and I have a feeling that heaven or nirvana or
 There are those, Al, who would say the kinds of things that you are talking about sound not so much godly as they do, you know.
 
 [00:58:27] Albert Taylor:  
-Mm-hmm. I would say, yeah, probably a few people would. The thing about this, though, is is you know our country is based on a lot of Christian beliefs and dog dogmas. Yes. And somewhere in the past, and I don't know for what reason, sex and sexual drive and things like that was pretty much labeled a no no.
+Mm-hmm. I would say, yeah, probably a few people would. The thing about this, though, is is you know our country is based on a lot of Christian beliefs and dog dogmas.
+
+[00:58:40] Art Bell:  
+Yes.
+
+[00:58:40] Albert Taylor:  
+And somewhere in the past, and I don't know for what reason, sex and sexual drive and things like that was pretty much labeled a no no.
 
 [00:58:50] Art Bell:  
 That's right.
@@ -819,7 +849,13 @@ Great question. What I did after that is I tried to bend another spoon the same 
 Yes.
 
 [01:26:35] Albert Taylor:  
-And it fractured and showed stress marks that the other spoon, the spoon that I warm formed, because that's what it's called, warm forming. Right. I warm formed it. It bent like it was melted, like it was soft, and then it resolidified. So the difference between the two of them was dramatic. Yes. Dramatic. One was fractured and fatigued in a lot of different areas and showed stress and cracks. The other one was not at all. It just it melted and it bent in a curl.
+And it fractured and showed stress marks that the other spoon, the spoon that I warm formed, because that's what it's called, warm forming. Right. I warm formed it. It bent like it was melted, like it was soft, and then it resolidified. So the difference between the two of them was dramatic.
+
+[01:26:53] Art Bell:  
+Hmm.
+
+[01:26:54] Albert Taylor:  
+Dramatic. One was fractured and fatigued in a lot of different areas and showed stress and cracks. The other one was not at all. It just it melted and it bent in a curl.
 
 [01:27:04] Art Bell:  
 All right. With regard to soul travel, when we come back after the top of the hour, I want to ask you about a couple of things. One, because of the limitations of light speed, we really can't go visit other places. Does soul travel enable one to beat the speed of light?
@@ -960,7 +996,13 @@ Oh, major, major. My life two years ago is nothing like my life now. I'm single 
 Yes.
 
 [01:38:26] Albert Taylor:  
-And I said, "Well, I tried, but the thing that I found out is it had very little to do with me. It was part of another soul's experience. And this soul that I was involved with, it was part of their experience, so this had to happen for this particular soul to evolve. I just happened to be involved in that too, so it did have major impact on me. And because I watched the little telltale signs of it manifest, and when I'd see something, I'd go, "Oh no, I have to do something about that," and I try to avoid it. Sure. Then something else would happen to solidify the direction that it was going. And I have to tell you, there was nothing I could do.
+And I said, "Well, I tried, but the thing that I found out is it had very little to do with me. It was part of another soul's experience. And this soul that I was involved with, it was part of their experience, so this had to happen for this particular soul to evolve. I just happened to be involved in that too, so it did have major impact on me. And because I watched the little telltale signs of it manifest, and when I'd see something, I'd go, "Oh no, I have to do something about that," and I try to avoid it.
+
+[01:39:02] Art Bell:  
+Sure.
+
+[01:39:03] Albert Taylor:  
+Then something else would happen to solidify the direction that it was going. And I have to tell you, there was nothing I could do.
 
 [01:39:09] Art Bell:  
 Have you ever wondered, Al, if it was not a self-fulfilling prophecy?
@@ -984,7 +1026,13 @@ Oh yes.
 And call them up and say, look, dummy, go over to corner L four, and at the bottom of the pile somewhere you'll find my box.
 
 [01:40:53] Albert Taylor:  
-Oh, definitely, definitely. Really? I've had people find lost keys. Yeah, definitely. You could do a lot of things. That you know, and you don't have to travel out of body to do these things. And all you have to do is right before. I'm not saying this 100%, but these are the places the people who've tried this and have had positive results. Is right before going to sleep. Request. I'd like to know what the answer to a particular problem or where a particular item is.
+Oh, definitely, definitely.
+
+[01:40:55] Art Bell:  
+Really?
+
+[01:40:56] Albert Taylor:  
+I've had people find lost keys. Yeah, definitely. You could do a lot of things. That you know, and you don't have to travel out of body to do these things. And all you have to do is right before. I'm not saying this 100%, but these are the places the people who've tried this and have had positive results. Is right before going to sleep. Request. I'd like to know what the answer to a particular problem or where a particular item is.
 
 [01:41:25] Art Bell:  
 Okay.
@@ -2174,7 +2222,25 @@ Hi. It's a pleasure to talk to both of you. Art, I love your show.
 Thank you.
 
 [02:56:52] Caller 13 (Dan):  
-I got a couple. I'd like to share a couple of experiences I've had kind of along this, and I always never really thought much about it. I'm Native American, so I don't know if that I'm. I seem to be kind of more spiritual than most people. I'm. I'd give you that. And I during about a six-month period, I started having really intense dreams and kind of like what the one of the callers said previously about a black figure during these experiences. I started experiencing this through, like I said, a series of dreams that lasted about three months, and they were a lot more than dreams, and they all varied. I actually could have swore I've talked to people that were deceased and deceased. Yes. Mm-hmm. And I total strangers. Mm-hmm. And I thought it was really odd that you know they said, well, you know, we're dead, I was amazed by this, and they told me that in the afterlife that it the existence of it was whatever you wanted, whatever you can imagine that was the existence. Right. And I thought that was really odd, you know. I told my mom about it, and you know she's very spiritual as well. So, you know she told me that I communicated with the deceased. Well, you know, so that was just one of these strange dreams I had. I taught myself to fly in my dreams, and that kind of started out this whole series of dreams was teaching myself to fly because this black figure would chase me.
+I got a couple. I'd like to share a couple of experiences I've had kind of along this, and I always never really thought much about it. I'm Native American, so I don't know if that I'm. I seem to be kind of more spiritual than most people. I'm. I'd give you that. And I during about a six-month period, I started having really intense dreams and kind of like what the one of the callers said previously about a black figure during these experiences. I started experiencing this through, like I said, a series of dreams that lasted about three months, and they were a lot more than dreams, and they all varied. I actually could have swore I've talked to people that were deceased and-
+
+[02:57:41] Albert Taylor:  
+Deceased?
+
+[02:57:42] Caller 13 (Dan):  
+Yes.
+
+[02:57:42] Albert Taylor:  
+Mm-hmm.
+
+[02:57:43] Caller 13 (Dan):  
+And I- total strangers.
+
+[02:57:45] Albert Taylor:  
+Mm-hmm.
+
+[02:57:45] Caller 13 (Dan):  
+And I thought it was really odd that you know they said, well, you know, we're dead, I was amazed by this, and they told me that in the afterlife that it the existence of it was whatever you wanted, whatever you can imagine that was the existence. Right. And I thought that was really odd, you know. I told my mom about it, and you know she's very spiritual as well. So, you know she told me that I communicated with the deceased. Well, you know, so that was just one of these strange dreams I had. I taught myself to fly in my dreams, and that kind of started out this whole series of dreams was teaching myself to fly because this black figure would chase me.
 
 [02:58:30] Art Bell:  
 And we go again.

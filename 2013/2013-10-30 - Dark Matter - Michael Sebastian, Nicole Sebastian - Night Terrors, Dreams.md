@@ -1051,7 +1051,13 @@ They're all like that now, fortunately or unfortunately. But they used cats also
 All the time.
 
 [01:50:35] Michael Sebastian:  
-Yeah, that's because they have the ability to not only sense and feel, but to see the energy, the spectrum of energy that we can't see. It's like seeing infrared. They can see things in the spectrum that we can only feel from time to time, like a cold spot, or suddenly your hair stands on end, and you wonder what was that? Oh my God! Cats can sense they can sense that all the time, and their awareness of it keeps those forces in check, which is a really good reason to have the cats around because they're like a dark forces monitor, and they always know when the presence is around that you don't want there, so they let you know.
+Yeah, that's because they have the ability to not only sense and feel, but to see the energy, the spectrum of energy that we can't see. It's like seeing infrared. They can see things in the spectrum that we can only feel from time to time, like a cold spot, or suddenly your hair stands on end, and you wonder-
+
+[01:50:56] Art Bell:  
+That's right. That's right.
+
+[01:50:57] Michael Sebastian:  
+What was that? Oh my God! Cats can sense they can sense that all the time, and their awareness of it keeps those forces in check, which is a really good reason to have the cats around because they're like a dark forces monitor, and they always know when the presence is around that you don't want there, so they let you know.
 
 [01:51:21] Art Bell:  
 Well, I should say, not only do they look at things that don't appear to be there, but I have seen a cat, one of my I have three presently, go from apparent absolute sleep, if they're ever really asleep, to jumping clean right up vertically in the air and taking off like a bat out of hell. And you have to you always wonder now what did that?

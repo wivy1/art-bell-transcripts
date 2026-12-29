@@ -2029,10 +2029,16 @@ How about? Oh no, not the paper things.
 Well, unless you
 
 [02:07:38] Art Bell:  
-With the slit up the back.
+With the slit up the back. No, not those.
 
-[02:07:39] Caller 29 (Sam):  
-No, no, no, no, probably not.
+[02:07:40] Caller 29 (Sam):  
+No, no, no, no.
+
+[02:07:41] Art Bell:  
+No.
+
+[02:07:41] Caller 29 (Sam):  
+Probably not.
 
 [02:07:42] Art Bell:  
 How about like Roman togas?
@@ -2551,10 +2557,10 @@ You were troubled to get?
 No, no. I got some time. You know, a lot of redialing. You know?
 
 [02:32:49] Art Bell:  
-Oh, oh, it was troubled to get through. I see.
+Oh, oh, oh, it was trouble to get through. I see.
 
 [02:32:51] Caller 36:  
-Yeah, but the prediction I have is I think we're going to see a lot of strides made in the cloning area. I don't know how you are with the scientific thing, but you know some people may think that the religious people may believe that it's not meant for us to mess with nature. But
+Yeah, a little trouble, but the prediction I have is I think we're going to see a lot of strides made in the cloning area. I don't know how you are with the scientific thing, but you know some people may think that the religious people may believe that it's not meant for us to mess with nature. But
 
 [02:33:10] Art Bell:  
 Well, you're obviously pretty high on cloning, I would say, right?

@@ -1162,7 +1162,7 @@ We have a pretty tight box, but we do have a yes no control button, and at any g
 Have you ever acted on viewing that you have done of your own rather immediate future? I'm not talking now about your death, but just something in the next few years, for example.
 
 [01:46:53] Edward A. Dames:  
-I've acted on medical things. I've looked at my own. A very common thing in our work is to look at a health trajectory, a person's health, and at any given time, what unconscious does by when you work a remote viewing session, obviously your health trajectory, it shows you where a problem may be or if you need to do something to ameliorate a condition, points in priority order. If you work, say, five sessions, then it'll give you the most important thing first. And yes, I've acted on that.
+I've acted on medical things. I've looked at my own. A very common thing in our work is to look at a health trajectory, a person's health, and at any given time, what unconscious does by when you work a remote viewing session vis-a-vis your health trajectory, it shows you where a problem may be or if you need to do something to ameliorate a condition, points in priority order. If you work, say, five sessions, then it'll give you the most important thing first. And yes, I've acted on that.
 
 [01:47:28] Art Bell:  
 These things that you bring to us, like the prediction for the volcano that's on the website right now, was that done by you alone, Ed, or is this sort of a sign-sealed, delivered effort of a team?

@@ -1049,10 +1049,10 @@ That is exciting, and not in the far distant future, but you know, like next yea
 Exactly.
 
 [01:31:08] Art Bell:  
-Oh, wonderful!
+Oh, man!
 
 [01:31:09] Douglas Mulhall:  
-It's wonderful news.
+It's wonderful. It's wonderful news.
 
 [01:31:11] Art Bell:  
 It's actually- it's just unbelievable news. Are you sure?

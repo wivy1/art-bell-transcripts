@@ -143,7 +143,13 @@ Okay, and your impression?
 You know, I can't come to rest on that one. I, it's his experience is so much more open and kind of easy to deal with mentally than my own was. I was in the 11 years of experience I had. It was an enormous struggle, beginning, middle, and end. A to overcome the fear, and B to even manage any kind of communication at all. And there were so few instances where it was absolutely straightforward physical face-to-face contact, and annoyingly enough, mostly that happened not to me, but to witnesses-people I drew to my cabin to witness it. They always had the straightforward contacts, and then I would be left with the flashing lights and the weird experiences. So I don't know where to come out with Jim Sparks. I think a lot of what he says has a very authentic ring to it. I will certainly say that, and I would love to interview him. It's something I've got on my agenda for Dreamland.
 
 [00:15:31] Art Bell:  
-Well, his memory is so intact about the whole thing. Exactly. He claims the reason for that is that he was so damn angry. He fought them and fought them and fought them, and he says that's why he has such a detailed memory. By the way, before we get away, you opened up with the meteorites, yeah. And I would like to say that you know, when something flashes across the sky, we cannot call it a flying saucer unless we have a flying saucer basically hovering right above or one that has landed.
+Well, his memory is so intact about the whole thing.
+
+[00:15:35] Whitley Strieber:  
+Exactly.
+
+[00:15:36] Art Bell:  
+He claims the reason for that is that he was so damn angry. He fought them and fought them and fought them, and he says that's why he has such a detailed memory. By the way, before we get away, you opened up with the meteorites, yeah. And I would like to say that you know, when something flashes across the sky, we cannot call it a flying saucer unless we have a flying saucer basically hovering right above or one that has landed.
 
 [00:16:06] Whitley Strieber:  
 Yeah.
@@ -494,7 +500,13 @@ Well, inevitably, having worked for the government for 21 years, I even if I did
 Yes. If I- Nick, if I were to ask you, for example, what knowledge you have of an ongoing or present program in Britain with regard to remote viewing, how would you have to answer?
 
 [01:12:34] Nick Pope:  
-No, I honestly could only speculate about that. But I couldn't really disagree with your own assessment. If there's even a chance that this works, I would find it inconceivable that this wasn't being used. I mean, we know, for example, let's give another example. We know, and I'm sure the same is the case in America. I know in Britain because I've worked with a lot of police that most police forces will use psychics. Yes. Now, again, you hit the nail on the head, I think, where you said that the embarrassment factor was a part here. And of course, any defence lawyer who got onto this, particularly in relation to any remote viewing or psychic involvement that led to someone being arrested, say for a particular crime, the defence lawyers would have a field day in trying to get the case thrown out. So a lot of this is done on a sort of unofficial, behind the scenes, back channel basis, whatever you want to call it. But yeah, I would be surprised and, in a sense, disappointed if the British government and indeed the American government wasn't doing this at some level.
+No, I honestly could only speculate about that. But I couldn't really disagree with your own assessment. If there's even a chance that this works, I would find it inconceivable that this wasn't being used. I mean, we know, for example, let's give another example. We know, and I'm sure the same is the case in America. I know in Britain because I've worked with a lot of police that most police forces will use psychics.
+
+[01:13:05] Art Bell:  
+Oh yes.
+
+[01:13:06] Nick Pope:  
+Now, again, you hit the nail on the head, I think, where you said that the embarrassment factor was a part here. And of course, any defence lawyer who got onto this, particularly in relation to any remote viewing or psychic involvement that led to someone being arrested, say for a particular crime, the defence lawyers would have a field day in trying to get the case thrown out. So a lot of this is done on a sort of unofficial, behind the scenes, back channel basis, whatever you want to call it. But yeah, I would be surprised and, in a sense, disappointed if the British government and indeed the American government wasn't doing this at some level.
 
 [01:13:53] Art Bell:  
 All right, we'll leave it there. I'm sure it's still going on. I trust that it is. If there's something to it, and there certainly seems to be, then it's going on and it's being well hidden. And in fact, one of the best ways you could hide it would be to say, "All right, we admit we studied it. You know, here in the U.S. for 20 years, we spent X number of millions of dollars on it, but we are no longer doing it." That's it. If you were starting to get leaks, if you were worried about it getting out, that's exactly what you'd do. What do you think?

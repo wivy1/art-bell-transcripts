@@ -1556,7 +1556,7 @@ Absolutely.
 Yeah. You have to get
 
 [02:13:56] Art Bell:  
-Very annoying. Very annoying.
+Pretty annoying. Very annoying.
 
 [02:13:59] Sean David Morton:  
 Yeah, it's you know it's tough. It's you know I'm looking at the same problem, but you know it's just the way it's going to be. I think that you know with the new with everything that's going to happen this year, and the three biggest things, the overview of the year, along with you know well you know what the hell is going on is going to be technology, medicine, massive changes in medicine, changes in the law and the way the law is processed, and a lot of this is going to have to do with major, historic and very positive and very freedom enhancing rulings by the Supreme Court. I'm I've been stunned at a lot of the things that they've done, and they're going to stun people even further by giving more and more power back to the states.

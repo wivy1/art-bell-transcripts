@@ -773,7 +773,7 @@ What I find fascinating about your precognitive experience is that it was while 
 I was going to ask you if perhaps you had the dishwasher on because that monotonous rolling sound can put you in that hypnagogic state.
 
 [01:19:03] Art Bell:  
-No, I don't wash dishes. Oh, dishwasher. No, I was simply watching the evening news. I think it might have been NBC's evening news.
+No, I don't wash dishes. Oh, dishwasher. No, I was simply watching the evening news. I think it might have been NBC's evening news. That's what it was.
 
 [01:19:14] Katia Romanoff:  
 Yeah, you were sort of vegging out.
@@ -1529,10 +1529,19 @@ Or you want a raise.
 Right.
 
 [01:55:58] Art Bell:  
-I mean, let's be practical here. Very practical.
+I mean, let's be practical here.
+
+[01:55:59] Lauri Quinn Loewenberg:  
+Or that you need-
+
+[01:56:01] Katia Romanoff:  
+You're very practical.
+
+[01:56:01] Art Bell:  
+This is real world.
 
 [01:56:02] Lauri Quinn Loewenberg:  
-It's not some quality of that person. Remember, sex is the ultimate union, and dreams, of course, exaggerate to get a point. So it's telling you unite what that person is like, that quality, that strong quality of that person within yourself. You need to be more like that person, or animal, or whatever.
+Take on some quality of that person. Remember, sex is the ultimate union, and dreams, of course, exaggerate to get a point. So it's telling you unite what that person is like, that quality, that strong quality of that person within yourself. You need to be more like that person, or animal, or whatever.
 
 [01:56:24] Art Bell:  
 Yes. You know, I have never dreamt of having sex with my boss. I've had dreams of axe murders that involve my boss, but never never sex. Well, all right, let's go back to the phones. East of the Rockies, you're on the air with Dr. Katia and Lauri Loewenberg. Hi.

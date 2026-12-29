@@ -3973,10 +3973,10 @@ There really isn't. If there was any, anything at all, I noticed that a lot of t
 Sir, I would polish your shoes. I will polish your webcam. I will do anything. I want to be close to the presence. You keep me alive.
 
 [03:32:48] Art Bell:  
-I well
+I- Well, listen.
 
 [03:32:49] Caller 24 (Steve):  
-listen. I'm telling you, I'm living in a big city, and I got an amazing job, and so on and so forth. I'm going to start working for the United Nations in a couple of weeks.
+I'm telling you, I'm living in a big city, and I got an amazing job, and so on and so forth. I'm going to start working for the United Nations in a couple of weeks. I'm doing okay.
 
 [03:32:58] Art Bell:  
 Oh really?

@@ -3675,10 +3675,16 @@ Yeah, I want it to be. I wanted when I died, my body was supposed to be put into
 And I take it your real reason, if I were to ask you for that, is because of the dog story.
 
 [02:24:09] Mel Waters:  
-Absolutely, absolutely, and it was just such a strange thing. I have, you know, I have talked to people about what the hole actually is. I mean, not the people that know what it is, but you know. And there are people
+Absolutely, absolutely, and it was just such a strange thing. I have, you know, I have talked to people about what the hole actually is. I mean, not the people that know what it is, but you know,
+
+[02:24:28] Art Bell:  
+And there are, there are people-
+
+[02:24:29] Mel Waters:  
+Speculated.
 
 [02:24:30] Art Bell:  
-There are people who know what it is.
+There are people who know what it is?
 
 [02:24:32] Mel Waters:  
 Oh, absolutely, but you know, I cannot go to you know the people that had my property and say, look, why don't you just fess up there and tell me what it is? They're not going to tell me.
@@ -3996,13 +4002,19 @@ Well, listen, I can sympathize with that. Take the money and run. Hell yes.
 Hey, you know, to me it was fine. I got
 
 [02:35:52] Art Bell:  
-On the one hand you got the guys with the automatic weapons, and on the other hand you got the guys with the money and the ticket.
+On the one hand you got the guys with the automatic weapons,
 
-[02:35:58] Mel Waters:  
+[02:35:55] Mel Waters:  
 Yeah, yeah.
 
+[02:35:55] Art Bell:  
+And on the other hand you got the guys with the money and the ticket.
+
+[02:35:58] Mel Waters:  
+Yeah, yeah. So I-
+
 [02:35:59] Art Bell:  
-So not a hard choice.
+Not a hard choice.
 
 [02:36:01] Mel Waters:  
 No, no, 99 of 100 people in the same situation would take it. You know,

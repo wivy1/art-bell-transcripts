@@ -551,7 +551,13 @@ Yes, it was. It was. It was real interesting because what we first set out to fi
 Exactly. So it's sort of bingo, bingo, bingo. Richard.
 
 [01:11:06] Richard C. Hoagland:  
-Well, the remarkable thing here, and this is why Frances is a threat. She's a threat to the cover-up because when you put a politician who has a constituency and a legal means to ask questions in a position where she can bring her integrity and her curiosity to bear on a problem, you wind up getting results. Now, Frances Barwood has done something that no one else has done for 50 years. She found through her good staffing and her friend and staff person Pat this photograph of a wedge shaped delta wing lifting body type craft seen over Phoenix, photographed over Phoenix by a resident of Phoenix who I think is still alive. He's 81 now. Published in the local newspaper, not a flying saucer, as the folk wisdom would have it. Not at all. But something remarkably different, something that we didn't invent for another 20 years. All right, in terms of NASA programs, and there's a demonstrable record. And Frances Barwood found it. This is why they want her out.
+Well, the remarkable thing here, and this is why Frances is a threat. She's a threat to the cover-up because when you put a politician who has a constituency and a legal means to ask questions in a position where she can bring her integrity and her curiosity to bear on a problem, you wind up getting results. Now, Frances Barwood has done something that no one else has done for 50 years. She found through her good staffing and her friend and staff person Pat this photograph of a wedge shaped delta wing lifting body type craft seen over Phoenix, photographed over Phoenix by a resident of Phoenix who I think is still alive. He's 81 now. Published in the local newspaper, incontrovertibly not a flying saucer, as the folk wisdom would have it.
+
+[01:12:05] Art Bell:  
+Not at all.
+
+[01:12:05] Richard C. Hoagland:  
+But something remarkably different, something that we didn't invent for another 20 years. All right, in terms of NASA programs, and there's a demonstrable record. And Frances Barwood found it. This is why they want her out.
 
 [01:12:20] Art Bell:  
 It's a lifting body type craft, and this photograph was taken July 7, 1947. Published in the Arizona Republic, July 9, 1947. Very, very interesting dates in view of what occurred in Roswell.
@@ -728,7 +734,13 @@ Oh yes. The general public is probably almost completely unaware of the politica
 Now I do believe that is now the ex-governor.
 
 [01:37:03] Stephen Bassett:  
-Exactly. Here's something he turned on her because she was being forthright, and then just a few weeks later, the same person is indicted or actually convicted on what 14 counts of not being forthright in his personal financial affairs. This kind of irony, I think, cannot possibly escape the Phoenix citizens. This is also part of another uneasiness, and that is we're emerging out of what I call the patriarchal society, a patriarchal government relationship where the government really treats the citizens as children. Sort of. Another way of saying is we're in that "don't ask, don't tell" phase that's been going on for some time. Don't ask us, and we won't tell you. Better to be seen and not heard. Go away, kid. Don't bother me. Yep. And people are pretty much fed up with it. I mean, they gave the government a huge license during the Cold War. Build the bombs. Build the carriers. Build the nuclear triggers. Don't tell me how you're going to do it. Just keep the Russians out of my backyard. And I think perhaps that was understandable. But it developed to the point where now we're thinking, can we stop this process? And people don't know. And it just so happens that the UFO situation has ripened after 50 years of sitting on a windowsill the point where it is going to play a major role in this changing dynamic tension, and Frances Barwood just happens to be right at the cusp.
+Exactly. Here's something he turned on her because she was being forthright, and then just a few weeks later, the same person is indicted or actually convicted on what 14 counts of not being forthright in his personal financial affairs. This kind of irony, I think, cannot possibly escape the Phoenix citizens. This is also part of another uneasiness, and that is we're emerging out of what I call the patriarchal society, a patriarchal government relationship where the government really treats the citizens as children. Sort of. Another way of saying is we're in that "don't ask, don't tell" phase that's been going on for some time. Don't ask us, and we won't tell you. Better to be seen and not heard. Go away, kid. Don't bother me.
+
+[01:37:45] Art Bell:  
+Yep.
+
+[01:37:46] Stephen Bassett:  
+And people are pretty much fed up with it. I mean, they gave the government a huge license during the Cold War. Build the bombs. Build the carriers. Build the nuclear triggers. Don't tell me how you're going to do it. Just keep the Russians out of my backyard. And I think perhaps that was understandable. But it developed to the point where now we're thinking, can we stop this process? And people don't know. And it just so happens that the UFO situation has ripened after 50 years of sitting on a windowsill the point where it is going to play a major role in this changing dynamic tension, and Frances Barwood just happens to be right at the cusp.
 
 [01:38:24] Richard C. Hoagland:  
 Well, one of the bellwethers, I think, Stephen, for this idea of a changing atmosphere, a changing climate, is how you have been received on Capitol Hill. The idea that you can put on a three-piece suit and go from door to door, congressmen, senators, you know, and other people, you know, movers and shakers in Washington, and be written up as favorably as you were in a couple of those Capitol Hill pieces.
@@ -830,7 +842,13 @@ It was this morning. He's got some additional confirmatory evidence that the mos
 Well, actually, today in the time zone here. I don't think that. When, Frances, will we begin to get news of the results of this recall election?
 
 [01:52:15] Frances Emma Barwood:  
-It will be tomorrow night, about seven o'clock. The polls will be closed. They start the counting because we have what's called early voting here, and people don't need to have any excuse to vote early. There's been quite a bunch that have voted, and they started checking those ballots last Friday, which is kind of interesting since today is election day. Yeah. But they're not tallying them till today, so we'll see exactly what happens.
+It will be tomorrow night, about seven o'clock. The polls will be closed. They start the counting because we have what's called early voting here, and people don't need to have any excuse to vote early. There's been quite a bunch that have voted, and they started checking those ballots last Friday, which is kind of interesting since today is election day.
+
+[01:52:41] Art Bell:  
+Yeah.
+
+[01:52:42] Frances Emma Barwood:  
+But they're not tallying them till today, so we'll see exactly what happens.
 
 [01:52:47] Art Bell:  
 All right, Steve, do you have any more comments with respect to the election?
@@ -842,7 +860,13 @@ Only this: I think I'll make you a wager that it won't be very long. Very soon, 
 Well, what happens to Frances Barwood today probably dictates how soon that may happen or not.
 
 [01:53:32] Stephen Bassett:  
-Yes, except if Frances could turn right around and run for another office and keep this thing going. I'm glad it's a decision she'd have to make, but it's not going to go away. This business is evolving forward. It's not going to go away. I'm really very optimistic. Whatever happens, I think the way the people have responded to her, the publicity she's gotten, the press, the internet, she's been discussed there. Oh yeah. You're really what you're seeing that the probability of this kind of thing really going the wrong direction is diminishing, and I think she will win, and I think the message will go out. And if she doesn't win, it's still not necessarily a loss because it did get the national attention and it got the exposure that makes it clear what happened, so that we can deal with it, move on.
+Yes, except if Frances could turn right around and run for another office and keep this thing going. I'm glad it's a decision she'd have to make, but it's not going to go away. This business is evolving forward. It's not going to go away. I'm really very optimistic. Whatever happens, I think the way the people have responded to her, the publicity she's gotten, the press, the internet, she's been discussed there.
+
+[01:53:55] Art Bell:  
+Oh yeah.
+
+[01:53:55] Stephen Bassett:  
+Which is- you're really- what you're seeing is, is that, that the probability of this kind of thing really going the wrong direction is diminishing, and I think she will win, and I think the message will go out. And if she doesn't win, it's still not necessarily a loss because it did get the national attention and it got the exposure that makes it clear what happened, so that we can deal with it, move on.
 
 [01:54:21] Richard C. Hoagland:  
 One of the things to remember is that in these off year elections, and the recall election is kind of the off elections, it's voter turnout that basically makes the difference. If the people who support Frances, who support the idea of asking questions so you get answers that are meaningful, turnout in support of her, she will win. If they stay home, if the opposition with money and you know press spin and all that, is allowed free you know free rein, then she won't win. So it's really up to the people tonight who are listening to this program in Phoenix, if they care about the larger and the local issues, and if they care about an individual who has served them well and who symbolically can serve them so much better in whatever capacity she chooses to fulfill in the years to come, then she really needs that support. And now is the time to demonstrate it.

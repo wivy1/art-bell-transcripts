@@ -1580,34 +1580,34 @@ Radioactive?
 Radioactive sand, and they were stopped at that moment, or supposedly stopped. But there was a gentleman in Switzerland that sort of said that that was filmed, and there were a lot of celestial drawings on the walls, and that they did indeed see what was in those rooms.
 
 [01:49:31] Art Bell:  
-All right, and then there, Richard. Let me stop you. Then there is this. You have told us of this, Richard. Please refresh everybody's memory. There is a long, very narrow tunnel, which a robot was
+All right, and then there, Richard. Let me stop you. Then there is this. You have told us of this, Richard. Please refresh everybody's memory. There is a long, very narrow tunnel, which a robot was sent up.
 
 [01:49:44] Richard C. Hoagland:  
-Sent up in 1991. In
+In 1991.
 
-[01:49:46] Art Bell:  
-1991,
+[01:49:45] Art Bell:  
+In 1991.
 
 [01:49:46] Richard C. Hoagland:  
-Rudolf Gantenbrink was
+Rudolf Gantenbrink was-
 
-[01:49:48] Art Bell:  
-93, wasn't it, Richard?
+[01:49:47] Larry Hunter:  
+No, 93, wasn't it, Richard?
 
 [01:49:49] Richard C. Hoagland:  
-No, it was 91.
+No, it was 91. I thought it was 91.
 
-[01:49:51] Art Bell:  
-I thought it was 91.
+[01:49:52] Larry Hunter:  
+93, April.
 
 [01:49:53] Richard C. Hoagland:  
-93, April. 93.
+93. You're right, you're right.
 
-[01:49:53] Art Bell:  
-You're right. You're right. All right.
+[01:49:54] Art Bell:  
+All right. The robot was sent up.
 
 [01:49:56] Richard C. Hoagland:  
-The robot was sent up. Rudolf Gantenbrink, who was a German engineer operating under the German Archaeological Institute with licenses from Dr. Hawass and supposedly the Antiquities Council, came to Egypt to the pyramid, ostensibly to use this robot to clean the shafts, the air shafts leading from the King's Chamber at a 45-degree angle north and south, out to the exterior of the pyramid.
+Rudolf Gantenbrink, who was a German engineer operating under the German Archaeological Institute with licenses from Dr. Hawass and supposedly the Antiquities Council, came to Egypt to the pyramid, ostensibly to use this robot to clean the shafts, the air shafts leading from the King's Chamber at a 45-degree angle north and south, out to the exterior of the pyramid.
 
 [01:50:29] Art Bell:  
 Right.
@@ -1793,10 +1793,10 @@ And they gave you testimony, and we don't want to get anybody killed.
 Exactly. Well, I wouldn't use the term "killed" in this sense because Egypt is really, really a very safe country. I've been going in and out of there for 18 years, and I feel that it really is the safest place on earth. Earth, so I don't want to get any of your listeners, and even you at the outset. Whenever you're, I don't know if I can go there. There's nothing that would keep you from going there, and not to be afraid because Egypt does have a real nice system of police networks that that the tourist is the most protected source for that country, if you know what I mean.
 
 [02:07:53] Art Bell:  
-I know what you mean. However, the gravity of what we're about to tell people of what's going on, is going to it brings the pressure
+I know what you mean. However, the gravity of what we're about to tell people of what's going on, is going to-
 
-[02:08:04] Larry Hunter:  
-On the village worker, of which Hawass in his efforts have tried to starve this village, keep these people from working, and if you really got down in it and we had the time, I would give you a cute little story of the economics involved with the plateau and amounts of money that tourists are charged, and how the people are trying to survive. And in all amongst this, where we hear the latest stories of the camel people costing so much to clean the plateau, about $35,000 a year for 50 people to clean up the stool of the horses and the camels.
+[02:08:03] Larry Hunter:  
+It brings the pressure on the village worker, of which Hawass in his efforts have tried to starve this village, keep these people from working, and if you really got down in it and we had the time, I would give you a cute little story of the economics involved with the plateau and amounts of money that tourists are charged, and how the people are trying to survive. And in all amongst this, where we hear the latest stories of the camel people costing so much to clean the plateau, about $35,000 a year for 50 people to clean up the stool of the horses and the camels.
 
 [02:08:36] Art Bell:  
 All right, but...
@@ -2180,10 +2180,16 @@ All right, but Richard, you said earlier that Zahi is going to be greeted with t
 Larry took this.
 
 [02:32:55] Larry Hunter:  
-I'll lead into that, Art, if you'll let me get the sequence down because you're understand
+I'll lead into that, Art, if you'll let me get the sequence down because you're-
 
-[02:33:01] Art Bell:  
-That, but we have 10 minutes.
+[02:32:59] Art Bell:  
+Yeah.
+
+[02:32:59] Larry Hunter:  
+You're cramming 10 days of-
+
+[02:33:00] Art Bell:  
+I understand that, but we have 10 minutes.
 
 [02:33:03] Larry Hunter:  
 10 minutes. All right. This morning, before I left Egypt, or the evening before, I had already been to the police, and I had already informed them of this. I had tried to get to Doctor Ali Hassan and have meetings with him, but he was not available. Not available after repeated calls. I informed his secretary that I would go to the newspapers in Egypt and give them the evidence, and I would let them go to him and ask the question. Right. So then, I also at that time, before I went to the newspapers, I informed the general that I was going to go to the newspapers. He said, "Don't do that yet." But when I couldn't get to Doctor Ali Hassan, who also left very shortly thereafter, Egypt, not available to be gotten, so that I could get permission from him to be the meditation group, of which is is sort of the business at a tune of somewhere in a thousand and above for his signature to do that. That was my second option to get the ladder up. Right. He wasn't available, so I turned all this evidence over to the police and to the newspapers, and knowing that I was leaving, I went to the general as the last person and informed him that his investigation should go pretty quick because if he doesn't.

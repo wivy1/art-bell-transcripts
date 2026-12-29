@@ -301,16 +301,28 @@ Do you think that the French government's releasing virtually everything? I assu
 Let's hope so. I mean, I was hoping the COMETA report would lead our military to, you know, take similar steps because there are so many issues they addressed in that report had to do with the military and national security and so forth, and of course, it didn't happen. But you know, maybe there's something now that's going to happen here. We've got Symington, we've got these French documents, we've got a lot of other sightings going on around the world. Maybe we've got some momentum here.
 
 [00:28:27] Art Bell:  
-Actually, we're having a. I would say we're having a flap right now.
+Actually, we're having a-
+
+[00:28:28] Leslie Kean:  
+Who knows?
+
+[00:28:29] Art Bell:  
+I would say we're having a flap right now, as the English would say.
 
 [00:28:32] Leslie Kean:  
-Seems that way, doesn't it?
+Seems that way, doesn't it? Yeah.
 
 [00:28:34] Art Bell:  
-Yes, it does.
+Yes, it does. Mm-hmm.
 
 [00:28:35] Leslie Kean:  
-Seems that way. So we've got a lot happening all at once.
+Seems that way. So-
+
+[00:28:35] Art Bell:  
+It does. Are you go-
+
+[00:28:36] Leslie Kean:  
+We've got a lot happening all at once.
 
 [00:28:39] Art Bell:  
 Are you going to stay?

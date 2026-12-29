@@ -261,10 +261,10 @@ I guess so. Anyways, I just had something to say about Prophet Yahweh.
 Ah, yes, Prophet Yahweh.
 
 [00:36:18] Caller 6:  
-Yeah, what I had to say is actually there's a scripture that talks about how the false prophet will call fire down from heaven, and he'll deceive many. And so they're actually named Yahweh.
+Yeah, what I had to say is actually there's a scripture that talks about how the false prophet will call fire down from heaven, and he'll deceive many. And so they're actually using the name Yahweh.
 
 [00:36:30] Art Bell:  
-In the interview, he said a lot of people wanted him dead.
+Yeah, he actually said in the interview, he said a lot of people wanted him dead.
 
 [00:36:33] Caller 6:  
 Well, it's not that I would want him dead because that's none of my business. It's just that I wouldn't trust what he says.

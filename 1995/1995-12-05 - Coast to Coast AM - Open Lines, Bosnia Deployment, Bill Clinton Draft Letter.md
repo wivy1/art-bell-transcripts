@@ -1222,10 +1222,10 @@ Mm-hmm.
 Yes, in a way, I think that when and and you could tell by the letter that early on he had purity political aspirations, and I think that in a way, when you make a decision that you're going to go into politics, you do in a way sign your soul over. Bill Clinton is the consummate politician. I call him the monster from the id, we created him. He is our creation, you know. I mean, we wanted a man who would tell us what we want to hear, and we found him.
 
 [01:34:39] Caller 18:  
-That's
+We voted for him, yes.
 
 [01:34:40] Art Bell:  
-Right, we found him. That's Bill Clinton, and we have elevated him to the highest office in the land. So we are getting exactly what we voted for.
+That's right, we found him. That's Bill Clinton, and we have elevated him to the highest office in the land. So we are getting exactly what we voted for.
 
 [01:34:51] Caller 18:  
 He spent so much time composing that letter, so much thought into that.
@@ -2137,10 +2137,10 @@ Yeah.
 And I've been in the woods numerous times when I was in the Boy Scouts. We went out all over.
 
 [02:03:13] Art Bell:  
-I was out in the woods too. I was a boy. And I've
+I was out in the woods too. I was a Boy Scout.
 
 [02:03:15] Caller 26 (Mike):  
-Yet to see any footprints, hear any screams about Bigfoot.
+And I've yet to see any footprints, hear any screams about Bigfoot.
 
 [02:03:19] Art Bell:  
 Doesn't mean it's not there.

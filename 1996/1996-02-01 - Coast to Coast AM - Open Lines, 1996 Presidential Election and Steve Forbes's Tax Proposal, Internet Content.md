@@ -825,7 +825,13 @@ Ah, four nineteen eighty in April contract.
 Oh my God! Four is it up to four nineteen?
 
 [00:50:56] Caller 7:  
-Well, this is in the after markets, you know. Wow, silver is up. I'm sorry, right now, silver is up 8¢.
+Well, this is in the after markets, you know.
+
+[00:50:59] Art Bell:  
+Wow!
+
+[00:51:00] Caller 7:  
+Silver is up. I'm sorry, right now, silver is up 8¢.
 
 [00:51:06] Art Bell:  
 8¢, huh?
@@ -1612,10 +1618,22 @@ You know, and so he has an idea of what's going on, just you know, beside money.
 [01:24:58] Art Bell:  
 But there is there is it. Yes, wait, wait, wait, wait, wait, wait, wait, wait, wait. There is a valid question to be asked, and I'm dealing with it myself, trying to.
 
-He has spent thus far $17 million. He's outspending his opponents on television by about three to one. Big money, really big money. Now it is. Yeah, it's his money. That's right. It's a free country, and he's allowed to do it. But I wonder if he ought to be. In other words, that kind of money potentially distorts the democratic process. Okay, but
+He has spent thus far $17 million. He's outspending his opponents on television by about three to one. Big money, really big money. Now -
+
+[01:25:20] Caller 15 (Tony):  
+Yeah, but it's his money.
+
+[01:25:20] Art Bell:  
+It is - yeah, it's his money. That's right.
+
+[01:25:23] Caller 15 (Tony):  
+Right.
+
+[01:25:23] Art Bell:  
+It's a free country, and he's allowed to do it. But I wonder if he ought to be. In other words, that kind of money potentially distorts the democratic process. Now -
 
 [01:25:36] Caller 15 (Tony):  
-On the other side of the coin, you got the ACLU pumping 35 million.
+Well, okay, but on the other side of the coin, you got the ACLU pumping 35 million.
 
 [01:25:39] Art Bell:  
 Yeah, I know.
@@ -3628,10 +3646,10 @@ I think you're overreacting.
 Well, you're not in my position. You're not the one at that risk.
 
 [02:46:49] Art Bell:  
-No, but I am. I am. I am on the. I am aware of what's going on, and I believe that you are overreacting to this. Well,
+No, but I am. I am. I am on the. I am aware of what's going on, and I believe that you are overreacting to this.
 
 [02:46:55] Caller 35:  
-A lot of people feel the way I do about this, and
+Well, a lot of people feel the way I do about this, and
 
 [02:46:57] Art Bell:  
 I know that. I know how they feel.
@@ -3916,7 +3934,13 @@ Well, these responsible net citizens will have nothing to fear from a law that p
 Yeah, I agree with that, and the thing about it though is the
 
 [02:59:11] Art Bell:  
-And and wait a minute, it goes beyond that. So it is a conscious distribution of porn to children or intentional child intentional. That's right. That means you know what you're doing.
+And and wait a minute, it goes beyond that, sir. It is a conscious distribution of porn to children or -
+
+[02:59:18] Caller 37 (Mark):  
+Intentional.
+
+[02:59:19] Art Bell:  
+Child - intentional. That's right. That means you know what you're doing.
 
 [02:59:23] Caller 37 (Mark):  
 That's right.

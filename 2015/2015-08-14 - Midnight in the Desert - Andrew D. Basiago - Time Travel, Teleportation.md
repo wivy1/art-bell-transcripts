@@ -581,10 +581,28 @@ All right. What is it that finally caused you to come forward and tell this amaz
 It's really the significance of the story itself and the moral duty that obtains. Basically, I began. I was kind of impeded professionally in my mid to late thirties, and I had some time to think about what I'd experienced in childhood. I never forgot, and never had the memories of Pegasus repressed. 10 years later, I would have my Mars visitation memories suppressed very effectively electronically. But I resisted the adverse treatment of myself that I was subjected to to make me forget my time travel experiences. And I mentioned them to my siblings off and on to friends at school. But I never got anywhere when I tried to explain what I had been part of. I had been part of the inception of time travel in this civilization, and I had worked with the Manhattan- some of the Manhattan Project physicists, Agnew, Teller, individuals like Sterling Colgate, who, if I'm not mistaken, discovered quasars. Okay, these were top people in quantum physics and brilliant engineers like my father, like Dr. Beckwith, brilliant facilitators like Jack Pruitt.
 
 [01:21:34] Art Bell:  
-Well, I'm very tempted to say how could this possibly have been kept secret? But then again, the Manhattan Project was successfully kept secret, wasn't it?
+Well, I'm very tempted to say how could this possibly have been kept secret? But then again, the Manhattan Project was successfully kept secret, wasn't it? Until we dropped the bomb.
 
 [01:21:43] Andrew D. Basiago:  
-With 64,000 employees, it was kept secret during the war years. That is correct. Yeah. So Project Pegasus was much smaller. It was kept intentionally small. I was in that initial meeting between my father and Agnew when my dad presented the prospectus for the program itself, involving civilians in the teleportation experiments and training, and Agnew instructed my father to not even keep restaurant receipts when project personnel would be wined and dined in Albuquerque and Los Alamos because he didn't want a paper trail. So they had a small staff and they kept the minutiae of the project absolutely secret. But in terms of my own motivation, in terms of coming forward, I started thinking about what happened to me around 2000. So I was consuming all of your time travel shows. I took a hard look at the John Titor information and found that I'm pretty sure it's a hoax. But I was also processing my own post traumatic stress and my own disbelief about what I was remembering, and I spent years calling people, putting in keyword searches in Google. When I could link, let's say, a set of keywords like Agnew, director, LANL, 1970, or Colgate, New Mexico Tech, plasma confinement, 1970.
+With 64,000 employees, it was kept secret for the-
+
+[01:21:45] Art Bell:  
+That's right.
+
+[01:21:46] Andrew D. Basiago:  
+During the war years.
+
+[01:21:47] Art Bell:  
+That is correct.
+
+[01:21:47] Andrew D. Basiago:  
+Yeah, yeah.
+
+[01:21:48] Art Bell:  
+Mm-hmm.
+
+[01:21:48] Andrew D. Basiago:  
+So Project Pegasus was much smaller. It was kept intentionally small. I was in that initial meeting between my father and Agnew when my dad presented the prospectus for the program itself, involving civilians in the teleportation experiments and training, and Agnew instructed my father to not even keep restaurant receipts when project personnel would be wined and dined in Albuquerque and Los Alamos because he didn't want a paper trail. So they had a small staff and they kept the minutiae of the project absolutely secret. But in terms of my own motivation, in terms of coming forward, I started thinking about what happened to me around 2000. So I was consuming all of your time travel shows. I took a hard look at the John Titor information and found that I'm pretty sure it's a hoax. But I was also processing my own post traumatic stress and my own disbelief about what I was remembering, and I spent years calling people, putting in keyword searches in Google. When I could link, let's say, a set of keywords like Agnew, director, LANL, 1970, or Colgate, New Mexico Tech, plasma confinement, 1970.
 
 [01:23:01] Art Bell:  
 Let me ask this: there were many people that you've named that were involved in all of this. Have you gone to any of them and said, "Look, help me blow this open, please"? The world needs to know.

@@ -721,7 +721,7 @@ The point being that if you could contrive that as an event, it would, in a sens
 They're talking about creating an artificial event horizon. Is that-
 
 [01:07:39] Charles Ostman:  
-In a sense, yes. And and but the point I'm trying to get at is it's mostly theory now. I don't know if the folks in Finland really did this or not. It's kind of a mystery. But the point is, I've talked to lots of people that have, you know, just very elaborately worked out theories. If only we could have the materials by which to construct the device that would have the energy densities required to make this thing happen with nanotechnology. See, in today's world, engineering is confined to the materials and manufacturing processes currently available. In the nano world, you invert that process. You construct the molecules and or the materials with the properties to suit the design. The design drives the material, not the other way around. Therefore, I mean, chemical-based rockets and all that kind of stuff-totally ridiculous. That's like trying to, you know, walk across the continent or something. It's just not just absolutely impractical.
+In a sense, yes. And and but the point I'm trying to get at is it's mostly theory now. I don't know if the folks in Finland really did this or not. It's kind of a mystery. But the point is, I've talked to lots of people that have, you know, just very elaborately worked out theories. If only we could have the materials by which to construct the device that would have the energy densities required to make this thing happen with nanotechnology. See, in today's world, engineering is confined to the materials and manufacturing processes currently available. In the nano world, you invert that process. You construct the molecules and or the materials with the properties to suit the design. The design drives the material, not the other way around. Therefore, I mean, chemical-based rockets and all that kind of stuff-totally ridiculous. That's like trying to, you know, walk across the continent or something. It's just not- it's absolutely impractical.
 
 [01:08:35] Art Bell:  
 Blunderbuss.
@@ -2215,7 +2215,13 @@ Well, this is what Storrs Hall's thing was all about. Storrs Hall, I'm sorry. He
 The only problem with that, of course, and the thing that worries me is, here it is, ladies and gentlemen, the rug that eats food that gets spilled, little particles and dust and all the rest of it. But then somehow, 10 years later, something horribly goes wrong with the rug and it kills every living thing on it.
 
 [02:29:13] Charles Ostman:  
-Well, this is the whole point, and I mean that might be kind of a comical example, but I can see where things like and I've had people come to me with all kinds of ideas. They want to have clothes where the cloth changes color like a chameleon, and the nanoworld sure why not? What the heck? You could have shape changing dinnerware that you know instead of a cup it becomes a saucer or something. Well, I don't know. I mean it's just completely ridiculous, but you cross a certain threshold and it's like well anything goes. But as I said at the very beginning of the program, every time you encounter another increment, just remember there's always a risk value, and the size of the gain uses matched rather exactly by the size of the risk.
+Well, this is the whole point, and I mean that might be kind of a comical example, but I can see where things like and I've had people come to me with all kinds of ideas. They want to have clothes where the cloth changes color like a chameleon.
+
+[02:29:27] Art Bell:  
+Right.
+
+[02:29:27] Charles Ostman:  
+And, you know, in the nanoworld, sure, why not? What the heck? You could have shape changing dinnerware that you know instead of a cup it becomes a saucer or something. Well, I don't know. I mean it's just completely ridiculous, but you cross a certain threshold and it's like well anything goes. But as I said at the very beginning of the program, every time you encounter another increment, just remember there's always a risk value, and the size of the gain uses matched rather exactly by the size of the risk.
 
 [02:29:55] Art Bell:  
 All right, east of the Rockies, you're on the air with Charles Ostman. Hi.

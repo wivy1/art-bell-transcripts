@@ -407,10 +407,10 @@ Yes, you can call me Steve.
 Steve. Figures.
 
 [00:43:12] Caller 1 (Steve):  
-Oh, by the way, I was not the guy who sent all the faxes about the suitcase bomb.
+Oh, by the way, I was not the guy who sent all the faxes about the suitcase bomb, so.
 
 [00:43:17] Art Bell:  
-So. Okay.
+Okay.
 
 [00:43:18] Caller 1 (Steve):  
 I was not that guy.
@@ -1556,7 +1556,13 @@ Yeah, I got those two. And what else?
 How they get there?
 
 [01:24:49] Art Bell:  
-Oh, how they get there? Well, I know one way they get there. They get there by bus. Some fly, right?
+Oh, how they get there?
+
+[01:24:50] Caller 7:  
+Mm-hmm.
+
+[01:24:51] Art Bell:  
+Well, I know one way they get there. They get there by bus. Some fly, right?
 
 [01:24:56] Caller 7:  
 I also asked them what they do with the trash.
@@ -1757,7 +1763,13 @@ Why would they? They wouldn't. But you're saying they did. But I'm saying it was
 And one giant conspiracy for mankind, right?
 
 [01:29:08] Caller 8:  
-And one giant conspiracy for mankind. But the number on the rock, and it was just a flash, you know. Yeah. And I think it was either a thirteen or a seventeen. Can't remember what. I don't know if there's any significance to that.
+And one giant conspiracy for mankind. But the number on the rock, and it was just a flash, you know.
+
+[01:29:14] Art Bell:  
+Yeah.
+
+[01:29:15] Caller 8:  
+And I think it was either a thirteen or a seventeen. Can't remember what. I don't know if there's any significance to that.
 
 [01:29:23] Art Bell:  
 I don't either.
@@ -2801,16 +2813,28 @@ All right, Cudman. One more thing.
 Yeah.
 
 [02:09:11] Caller 18 (Vince):  
-The program with Jim Collier debating Richard Hoagland about whether we walked on the moon.
+The program with Jim Collier debating Richard Hoagland
+
+[02:09:16] Art Bell:  
+Yes.
+
+[02:09:16] Caller 18 (Vince):  
+about whether we walked on the moon.
 
 [02:09:17] Art Bell:  
 Yes. Yes.
 
 [02:09:18] Caller 18 (Vince):  
-Yes. Yes. That and I've been listening to you for about a year, and I think that was one of the best programs I ever heard.
+That and I've been listening to you for about a year, and I think that was one of the best programs I ever heard.
 
 [02:09:23] Art Bell:  
-Well, they really went at each other. They really did. You know, it's funny. People had either a very positive or a very negative reaction to that program. Some people sent me emails. It was the worst thing they ever heard.
+Well, they really went at each other.
+
+[02:09:25] Caller 18 (Vince):  
+They really did.
+
+[02:09:25] Art Bell:  
+You know, it's funny. People had either a very positive or a very negative reaction to that program. Some people sent me emails. It was the worst thing they ever heard.
 
 [02:09:34] Caller 18 (Vince):  
 No, I thought it was very hard hitting and entertaining.

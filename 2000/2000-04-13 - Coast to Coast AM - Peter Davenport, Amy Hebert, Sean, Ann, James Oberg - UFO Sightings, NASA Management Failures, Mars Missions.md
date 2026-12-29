@@ -80,7 +80,19 @@ Yeah. They were just folding their tents out here in Redmond at about this time 
 It had stopped.
 
 [00:06:02] Peter Davenport:  
-It stopped and hovered. And if we have time later in the program, I might play a few seconds of that report from a professional race car driver. But what I would like to focus on tonight with our guest, who is standing by, is what happened earlier, just seconds before this report came to us, up over Ontario, Canada, and it made the news that night. And that's part of the reason we have a guest tonight. She captured it off CNN hours later. Oh. And with that, why don't we go to our guest and I'll let you introduce her.
+It stopped and hovered. And if we have time later in the program, I might play a few seconds of that report from a professional race car driver. But what I would like to focus on tonight with our guest, who is standing by, is what happened earlier, just seconds before this report came to us, up over Ontario, Canada, and it made the news that night. And that's part of the reason we have a guest tonight. She captured it off CNN
+
+[00:06:32] Art Bell:  
+Oh.
+
+[00:06:32] Peter Davenport:  
+hours later.
+
+[00:06:33] Art Bell:  
+Oh.
+
+[00:06:34] Peter Davenport:  
+And with that, why don't we go to our guest and I'll let you introduce her.
 
 [00:06:38] Art Bell:  
 All right. Well, here she is from somewhere in Texas, I think. Her name is Amy Hebert. That is a French Cajun name. What a wonderful combination! Amy, welcome to the program.
@@ -1580,7 +1592,13 @@ No, I think there's always ways out. There's a question of saving your skin vers
 All right, let me run this one by you. Gene Meyers, I have interviewed a number of times. You may have heard them, perhaps not. He's in charge of something called the Space Island Project, and he contends that the boosters used with the shuttle now could be used to construct a gigantic space station at very little cost. That they could be converted with some changes on the ground and then joined in space to create an incredible tourist attraction. Have you heard about that?
 
 [02:11:25] James Oberg:  
-Yeah, lots of folks have tried to find some way to make use of this external fuel tank. Exactly. This is a tank that goes up into orbit, almost into orbit. It's loaded with cryogenic liquid hydrogen and oxygen. We call it in the space program. We call it the world's largest throwaway cold drink can. And it's 90,000 pounds of aluminum, and there should be some way of making use of it. You can't get it back because it's going so fast that it just disintegrates on reentry. There are problems in using them in space as well, and it's not nearly as simple and easy to do as some of the promoters have. But I've seen very serious plans as well, and the more the merrier. It's well, but NASA could use some new ideas, and NASA could use a reminder that it doesn't monopolize innovation.
+Yeah, lots of folks have tried to find some way to make use of this external fuel tank.
+
+[02:11:31] Art Bell:  
+Exactly.
+
+[02:11:31] James Oberg:  
+This is a tank that goes up into orbit, almost into orbit. It's loaded with cryogenic liquid hydrogen and oxygen. We call it in the space program. We call it the world's largest throwaway cold drink can. And it's 90,000 pounds of aluminum, and there should be some way of making use of it. You can't get it back because it's going so fast that it just disintegrates on reentry. There are problems in using them in space as well, and it's not nearly as simple and easy to do as some of the promoters have. But I've seen very serious plans as well, and the more the merrier. It's well, but NASA could use some new ideas, and NASA could use a reminder that it doesn't monopolize innovation.
 
 [02:12:14] Art Bell:  
 So, in other words, they should be looking at some of this stuff.

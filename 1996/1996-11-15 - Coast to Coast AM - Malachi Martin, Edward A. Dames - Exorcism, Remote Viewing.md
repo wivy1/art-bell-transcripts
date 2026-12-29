@@ -1729,11 +1729,17 @@ Yes, of course.
 [02:06:10] Art Bell:  
 All right, I would like to begin to take some calls here, if we might. Lots of people want to talk to you. So east of the Rockies, you're on the air with Dr. Malachi Martin. Hi. Hello there. No, I guess I didn't push the right button. First-time caller line. You're on the air with Dr. Malachi Martin. Hi.
 
-[02:06:29] Malachi Martin:  
+[02:06:29] Caller 1:  
 Yes.
 
 [02:06:29] Art Bell:  
-Hello. Hello. Yes, you're on the air. Hello.
+Hello.
+
+[02:06:30] Malachi Martin:  
+Hello?
+
+[02:06:30] Art Bell:  
+Yes, you're on the air. Hello.
 
 [02:06:33] Caller 1:  
 Yes, I'm on. Am I on the air?
@@ -2707,10 +2713,16 @@ Hey, how's it going, Art? How you doing?
 Okay.
 
 [02:33:22] Caller 8 (Tony):  
-Tony from KVEG Country in Los Angeles.
+Tony from KVEG Country.
+
+[02:33:24] Art Bell:  
+In Las-
+
+[02:33:24] Caller 8 (Tony):  
+Got it.
 
 [02:33:25] Art Bell:  
-Got it. Yes, sir.
+Yes, sir.
 
 [02:33:25] Caller 8 (Tony):  
 Hey, this is a great show. Hi, Doctor Malachi.

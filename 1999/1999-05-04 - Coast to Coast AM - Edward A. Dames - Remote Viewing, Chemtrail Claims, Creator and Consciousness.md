@@ -2267,7 +2267,13 @@ And you got the wrong number?
 Yeah, I got someone up. I guess the area code changes now. 775.
 
 [03:00:49] Art Bell:  
-Yeah, the area code has changed. That's right. Okay. That's- if you listen to Ross Mitchell when he gives out the numbers, he says 775. It requires you to listen.
+Yeah, the area code has changed. That's right.
+
+[03:00:51] Caller 14:  
+Oh, okay.
+
+[03:00:52] Art Bell:  
+That's- if you listen to Ross Mitchell when he gives out the numbers, he says 775. It requires you to listen.
 
 [03:01:00] Caller 14:  
 Yeah, exactly. That's how I got the right one.

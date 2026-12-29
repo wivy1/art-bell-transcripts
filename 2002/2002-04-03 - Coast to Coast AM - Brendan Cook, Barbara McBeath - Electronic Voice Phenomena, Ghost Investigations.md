@@ -1304,10 +1304,10 @@ Old decrepit people. So maybe whoever it was who said die young and leave a pret
 I almost wonder if they appear the way they appear is how they want you to see them.
 
 [01:42:05] Art Bell:  
-Yeah.
+Yeah. Maybe that's-
 
 [01:42:07] Barbara McBeath:  
-Maybe that. Like I think we discussed this previously. There have been cases where the same person has been seen in different stages of their life.
+Because there- like I think we discussed this previously. There have been cases where the same person has been seen in different stages of their life.
 
 [01:42:19] Art Bell:  
 So they can project themselves in any manner they wish.
@@ -1613,7 +1613,7 @@ Well, this was in the cemetery, and it's a cemetery. It's an old, it's an older 
 Oh, little light, oh, little light, come on.
 
 [02:02:40] Brendan Cook:  
-Yeah, she's trying to get the light to come back because we had seen this ghost light appear in the cemetery before.
+Yeah, she's trying to get the light to come back because we had seen this ghost light appear in the cemetery a few times before.
 
 [02:02:47] Art Bell:  
 In what form, might I ask, like an orb?
@@ -2603,7 +2603,13 @@ So it kind of upset him. He came rushing over to where everybody was.
 Yeah, right. Bony hand. In other words, devoid of skin, just sort of sticks.
 
 [02:51:31] Barbara McBeath:  
-No, he felt. He felt. He said he felt hands with long fingers. They felt like long, thin fingers.
+No, he felt. He felt. He said he felt a-
+
+[02:51:35] Art Bell:  
+A grasp.
+
+[02:51:36] Barbara McBeath:  
+Hands with long fingers. They felt like long, thin fingers.
 
 [02:51:40] Art Bell:  
 All right. Listen, you folks. We're at the end of just about at the end of our trail here. Again, I want you to be able to plug your website. We've got a link on our site, but just in case, give them your website address, huh? They can hear. They can hear all kinds of EVP up there, right?

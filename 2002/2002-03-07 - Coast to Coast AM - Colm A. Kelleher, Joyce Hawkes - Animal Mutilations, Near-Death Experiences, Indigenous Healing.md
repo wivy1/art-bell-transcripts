@@ -974,7 +974,13 @@ Rewired.
 Yeah, because it, what developed out of it, which happens to, as I understand, about a third of the people who have near-death experiences is I truly came back with a gift for healing. I had no knowledge of it at the time when I was laying there, going, "Oh my goodness, my head hurts." But understanding that unfolded and developed over a number of years.
 
 [01:15:59] Art Bell:  
-All right. Well, skipping ahead then to past recovery and all of that. Right. When what was the first indication you had? How did you begin to realize that you were now different?
+All right. Well, skipping ahead then to past recovery and all of that.
+
+[01:16:04] Joyce Hawkes:  
+Right.
+
+[01:16:05] Art Bell:  
+When- what was the first indication you had? How did you begin to realize that you were now different?
 
 [01:16:15] Joyce Hawkes:  
 I took a class from a man who had studied at the University of Iowa with a super learning group, and I was trying to learn how to memorize better.
@@ -2138,10 +2144,10 @@ Well, you know, I do two things. I would sort of check them out with the sort of
 But that's really hard.
 
 [02:38:30] Joyce Hawkes:  
-It is really hard.
+It is really hard. I know.
 
 [02:38:32] Art Bell:  
-I know. If I was intent on being a fraudulent healer, I'd be sure to have some people lined up for you know testimonials.
+If I was intent on being a fraudulent healer, I'd be sure to have some people lined up for you know testimonials.
 
 [02:38:39] Joyce Hawkes:  
 Ah. Yeah.

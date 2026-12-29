@@ -329,7 +329,7 @@ I know.
 So, so where were you?
 
 [00:33:33] Caller 3 (Diana):  
-And I should be like, you know, messed up in my brain from lack of oxygen.
+And I should be like, you know, messed up in my brain from lack of oxygen, but I'm perfectly fine.
 
 [00:33:38] Art Bell:  
 Dear lady, you shouldn't. You shouldn't have a brain.
@@ -344,7 +344,13 @@ Not,
 But I heard a voice that said, "Diana, go back to your son," and all of a sudden it was like I came, like floating back, like everything had like a brown cast.
 
 [00:33:54] Art Bell:  
-Well, where were you when you came back? I mean, was there a sheet pulled over you? The whole time. Were you in the morgue? Where were you?
+Well, where were you when you came back? I mean, was there a sheet pulled over you?
+
+[00:33:58] Caller 3 (Diana):  
+The whole time.
+
+[00:33:59] Art Bell:  
+Were you in the morgue? Where were you?
 
 [00:34:01] Caller 3 (Diana):  
 No, I was still laying there on a table, but they were over sucking fluid out of my son and taking care of my baby, trying to revive him because he was born dead. So they brought him back.

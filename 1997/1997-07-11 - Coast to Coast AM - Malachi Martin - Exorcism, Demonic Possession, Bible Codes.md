@@ -1961,10 +1961,10 @@ Father Malachi.
 Yes,
 
 [02:11:12] Caller 10:  
-Years ago in my family we met a man that was healer and he did he said he did it he didn't do the healing but God did and he healed me so of ulcer so I and it happened instantaneously then my mother got cancer real bad tumors everywhere had five operations she was in bed and I went and she was suffering terrible with pain and I went to her home and called him what to do how to help her and he asked me if I would let him transfer her pain into my legs so she wouldn't have to suffer so badly. Well, it's my mother. I wanted to help her. I loved her, and I said yes without thinking. I thought I was healthy. I thought, well, it would go right away. You know, it wouldn't. I wouldn't have to keep it. Never thought of that. Well, it's 15 years, and I got the pain. My mother, of course, died, and she died
+Years ago in my family we met a man that was healer and he did he said he did it he didn't do the healing but God did and he healed me so of ulcer so I and it happened instantaneously then my mother got cancer real bad tumors everywhere had five operations she was in bed and I went and she was suffering terrible with pain and I went to her home and called him what to do how to help her and he asked me if I would let him transfer her pain into my legs so she wouldn't have to suffer so badly. Well, it's my mother. I wanted to help her. I loved her, and I said yes without thinking. I thought I was healthy. I thought, well, it would go right away. You know, it wouldn't. I wouldn't have to keep it. Never thought of that. Well, it's 15 years, and I got the pain. My mother, of course, died, and-
 
 [02:12:22] Malachi Martin:  
-Of the cancer.
+Did she die of the cancer?
 
 [02:12:24] Caller 10:  
 Yes, yes, sir. She did. She got more tumors after that, and they had to give her morphine, and then she passed away.

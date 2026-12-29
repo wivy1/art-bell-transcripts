@@ -1856,10 +1856,10 @@ How does that help?
 You know, when they drop you off, you got to make sure you got batteries and those things don't run out of power. So they're real good.
 
 [02:33:44] Art Bell:  
-So it's the abduction radio. Yeah, yeah,
+So it's the abduction radio.
 
-[02:33:47] Caller 11 (Tom):  
-Abduction radio.
+[02:33:46] Caller 11 (Tom):  
+Yeah, yeah, abduction radio.
 
 [02:33:49] Art Bell:  
 It's true.

@@ -2475,10 +2475,10 @@ That's right.
 Remember all those people that had to tote those big rocks? I saw it in the movies.
 
 [02:52:13] Caller 30:  
-Another thing tonight, President Clinton was very interesting. When Clinton came on and also mentioned
+Another thing tonight, President Clinton was very interesting. When Clinton came on and also mentioned that-
 
 [02:52:18] Art Bell:  
-That they were even crushing people between the rocks. I mean, think of the apology those people ought to get.
+They were even crushing people between the rocks. I mean, think of the apology those people ought to get.
 
 [02:52:22] Caller 30:  
 That's right. There's so many apologies due for a lot of things, and I'm not condoning what my great-great-great-grandfather did. But on the other hand, I just want to say this again, please: is that Clinton came on tonight. He indicated within 30 to 50 years that the white people in the country will be outnumbered, and he's like shoving this down our throats and saying this is something we're going to have to accept and we're going to have good race relations, whether we like it or not. And I'm just going to say this, and I've said it before, and you've probably heard me when I've said it previously. Name on your left hand five things that a black person has invented, manufactured, brought to market.

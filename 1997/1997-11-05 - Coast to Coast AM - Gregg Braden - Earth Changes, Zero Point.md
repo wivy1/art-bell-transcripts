@@ -1850,7 +1850,10 @@ Oh, I didn't know I was didn't know how many lines you had.
 I have a lot of lines. Where are you?
 
 [02:29:38] Caller 9:  
-I live in Independence, but I'm calling from Kansas City, Missouri. Okay.
+I live in Independence, but I'm calling from Kansas City, Missouri.
+
+[02:29:41] Art Bell:  
+Okay.
 
 [02:29:41] Gregg Braden:  
 Oh, you're calling from where I was born at.

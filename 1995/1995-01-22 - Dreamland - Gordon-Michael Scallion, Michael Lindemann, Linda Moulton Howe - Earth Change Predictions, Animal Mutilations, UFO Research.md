@@ -180,7 +180,7 @@ It was it was diagnostics. I was kind of like a giant X-ray machine. I could dia
 So some part of my super consciousness had this knowledge from some place. And but as far as the actual healing, that's not something that I've ever done or that I'm aware of. Many people have said to me, and and I literally had hundreds of letters of people saying that you know I had shook their hand or something. But that is not something that I consciously am aware of.
 
 [00:18:41] Art Bell:  
-Yes. So you don't claim it?
+Yes. So you don't, you don't claim it?
 
 [00:18:43] Gordon-Michael Scallion:  
 No, I do not.

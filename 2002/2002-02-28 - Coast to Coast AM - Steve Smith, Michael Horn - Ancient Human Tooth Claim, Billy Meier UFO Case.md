@@ -254,7 +254,19 @@ Yeah. So this one was tagged at I think 4,300 feet, and he was just seeing what 
 Well, how has this affected the two of you? You know, your dad, Bill, obviously, as you say, is sort of still nonplussed, but you and your brother.
 
 [00:21:45] Steve Smith:  
-We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess. Hundred million. Yeah. Yes. Oh, yes. So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions of years. This was in solid rock, you know.
+We've talked about it. I mean, it's just you know what can you say? It's staggering implications. That I mean, that's I believe that I looked up that's Jurassic, you know, raptors and T. rex and all that mess.
+
+[00:22:00] Art Bell:  
+Hundred million.
+
+[00:22:01] Steve Smith:  
+Yeah.
+
+[00:22:01] Art Bell:  
+Yes. Oh, yes.
+
+[00:22:03] Steve Smith:  
+So you know, here humanoids of some type, a child back then, and you know the way the sedimentary rock forms, this thing had to have fallen down into the water, fallen on the bottom, and then layer after layer of sediment built up on it for millions and millions of years. This was in solid rock, you know.
 
 [00:22:26] Art Bell:  
 Right. You know, what should we do from here, I wonder? In other words,
@@ -351,7 +363,19 @@ I have to tell you, I'm shocked. I've called other shows and you just never get 
 Well, that's because I don't have call screeners. I don't believe in call screening.
 
 [00:33:21] Caller 1 (Sage):  
-Well, that's amazing. Anyway, my name is Sage. I'm calling from Vancouver, Washington. Yes. And actually, I'd like to kind of set up another time, maybe, to communicate with you. But one of the reasons I'm calling, I listen to you every night, and I'm a bit concerned about what's going on with the planet on many levels. However, the bottom line is I a year ago December I died in a boating accident.
+Well, that's amazing.
+
+[00:33:23] Art Bell:  
+Anyway, sir.
+
+[00:33:23] Caller 1 (Sage):  
+My name is Sage. I'm calling from Vancouver, Washington.
+
+[00:33:27] Art Bell:  
+Yes.
+
+[00:33:28] Caller 1 (Sage):  
+And actually, I'd like to kind of set up another time, maybe, to communicate with you. But one of the reasons I'm calling, I listen to you every night, and I'm a bit concerned about what's going on with the planet on many levels. However, the bottom line is I a year ago December I died in a boating accident.
 
 [00:33:51] Art Bell:  
 You died.
@@ -440,7 +464,13 @@ So, I kind of look at it this way: we have speculation and we have facts. Specul
 Oh, the tooth. You heard that, yeah?
 
 [00:42:48] Michael Horn:  
-I heard that. Yes. And it's fascinating. He's got an, and now there's speculation about it. He's got an artifact in his hand, but we have to find out more. You suggested DNA testing. He said I can't do carbon dating because it only goes back so far, and from every indication, this goes back tens of millions of years, maybe 100 million years, which violates everything we know, right?
+I heard that.
+
+[00:42:49] Art Bell:  
+Yes.
+
+[00:42:50] Michael Horn:  
+And it's fascinating. He's got an, and now there's speculation about it. He's got an artifact in his hand, but we have to find out more. You suggested DNA testing. He said I can't do carbon dating because it only goes back so far, and from every indication, this goes back tens of millions of years, maybe 100 million years, which violates everything we know, right?
 
 [00:43:08] Art Bell:  
 It certainly does.
@@ -791,7 +821,13 @@ Plejaren is what they actually call themselves. Let me explain what the story is
 Yes, absolutely.
 
 [01:13:33] Michael Horn:  
-This was built into the case so that in the late '90s, Meier was allowed to publish the fact that they are not Pleiadian. They refer to themselves and are known only as Plejaren because the word Pleia and Pleiades, Plejaren is how they refer to themselves. That J in there is you know kind of an I or Y sound. Yes. They put the word Pleiades out because they exist and live in a altered time space configuration in the direction of the Pleiades. But we know the Pleiades as we see them cannot support human life or life of any form. The stars are too young. They did that deliberately because they knew that there would be a whole spate of people that would come out claiming to be in touch with them and other Pleiadians and channeling, what have you. So they did it, and they allowed Meier to take the hits on a lot of things, including that.
+This was built into the case so that in the late '90s, Meier was allowed to publish the fact that they are not Pleiadian. They refer to themselves and are known only as Plejaren because the word Pleia and Pleiades, Plejaren is how they refer to themselves. That J in there is you know kind of an I or Y sound.
+
+[01:13:53] Art Bell:  
+Yes.
+
+[01:13:53] Michael Horn:  
+They put the word Pleiades out because they exist and live in a altered time space configuration in the direction of the Pleiades. But we know the Pleiades as we see them cannot support human life or life of any form. The stars are too young. They did that deliberately because they knew that there would be a whole spate of people that would come out claiming to be in touch with them and other Pleiadians and channeling, what have you. So they did it, and they allowed Meier to take the hits on a lot of things, including that.
 
 [01:14:21] Art Bell:  
 All right, hold tight right there. We're at the top of the hour, and we'll be right back.
@@ -923,7 +959,13 @@ Yes.
 This one I found especially interesting. We had, when I read through the original contact notes, I made a note of the 31st contact was July 17, '75, and in there, Meier, there's a whole quote about he was taken ostensibly to the outskirts of the planet Venus, shown the planet, and given a volume of information about it, including the height of the clouds, the nature of the gases, the percentages, the topography. He could he described the surface, et cetera, et cetera. The fact that there were the last cloud formations were nearly 40 kilometers of height. There were craters here. The landscape was wild. Well, all this stuff. Wendelle Stevens then wrote that a year later, after that, in Astronomy Magazine, they announced that indeed the space probe that we sent found that the clouds were about 40 kilometers above us. It was the same information. And when Stevens went and visited the USGS, the US Geological Survey National Observatory in Flagstaff in February of '81, he because he was doing research on all this information. Meier had the project manager for the Venus topography study, Ray Jordan and Eric Eliason showed the relief map of Venus that they were making, and it showed virtually what Meier had described in the notes from 1975.
 
 [01:27:31] Art Bell:  
-All right, you've got a very strong case, Michael. I'm going to ask you. I'm going to ask you. I understand, but I'm going to ask you to look for me at the other side for just a moment. Is there anything that Meier predicted with information from the Pleiadians or whatever name we want to call them, that did not come true in the specified time period? In other words, misses. Did he have any misses? I'm.
+All right, you've got a very strong case, Michael. I'm going to ask you.
+
+[01:27:34] Michael Horn:  
+We've just begun.
+
+[01:27:35] Art Bell:  
+I'm going to ask you. I understand, but I'm going to ask you to look for me at the other side for just a moment. Is there anything that Meier predicted with information from the Pleiadians or whatever name we want to call them, that did not come true in the specified time period? In other words, misses. Did he have any misses? I'm.
 
 [01:27:56] Michael Horn:  
 I'll be honest, Mark.
@@ -1240,7 +1282,13 @@ All right. So let's move into some of the stuff that's a little less cheery.
 Okay.
 
 [01:45:33] Michael Horn:  
-I'm not going there because I want to depress anybody. But let's. They always talk about we are not diplomats. We don't cater to diplomacy and flowery words. We tell things as they are. Let's go. They have laid out five points that they say are essential for us to pay attention to if we want to avoid some of the catastrophes that we are paving the way towards. All right. Here's one of them. The first one is overpopulation. Now, from their perspective, they have calculated, and all this material is published. They talk about what the actual sustainability of the planet is. Yes. We are something like ten times over it, and the problem is not just that there's a lot of people, but overpopulation leads to starvation, to strife, to environmental destruction, disaster, to illegal immigrations because you have refugees flooding into countries.
+I'm not going there because I want to depress anybody. But let's. They always talk about we are not diplomats. We don't cater to diplomacy and flowery words. We tell things as they are. Let's go. They have laid out five points that they say are essential for us to pay attention to if we want to avoid some of the catastrophes that we are paving the way towards. All right. Here's one of them. The first one is overpopulation. Now, from their perspective, they have calculated, and all this material is published. They talk about what the actual sustainability of the planet is.
+
+[01:46:10] Art Bell:  
+Yes.
+
+[01:46:11] Michael Horn:  
+We are something like ten times over it, and the problem is not just that there's a lot of people, but overpopulation leads to starvation, to strife, to environmental destruction, disaster, to illegal immigrations because you have refugees flooding into countries.
 
 [01:46:26] Art Bell:  
 So that means that we ought to have perhaps a half billion people, three quarters of a billion people on planet Earth.
@@ -1285,7 +1333,37 @@ And if we don't,
 We are contributing to our own destruction. And here are the other four steps. If we don't cease the exploitation of the earth and environment, see, it doesn't take an ET to tell you this. I'll tell you right away. But here's what they said: extracting petroleum and gas and ores and destroying forests, we're killing ourselves. If we don't cease, next point, atomic testing and development of what they call the chain reaction bomb. They this was told in Meier in '76 and it hasn't been changed. There was a bomb in development that would have ignited the atmosphere of the planet within eight minutes. There would have been no chance of saving anything here, and they were going to test it. That test was interfered with. They also suggest the destruction of all constructed dams.
 
 [01:48:54] Art Bell:  
-Wait a minute. Hold on. That's too big. What you said? Yeah. You said there was a weapon developed, some sort of chain reaction nuclear device or whatever that would have actually would have ignited the atmosphere, which was what they were worried about when they built the first atomic bombs. They were worried that could occur, and you're saying they actually they, as in we, as in the U.S. probably, or the U.S.S.R.?
+Wait a minute.
+
+[01:48:55] Michael Horn:  
+Yeah.
+
+[01:48:55] Art Bell:  
+Hold on.
+
+[01:48:56] Michael Horn:  
+I'll go back.
+
+[01:48:56] Art Bell:  
+That's too big, what you said.
+
+[01:48:57] Michael Horn:  
+Yeah.
+
+[01:48:58] Art Bell:  
+You said there was a weapon developed, some sort of chain reaction
+
+[01:49:02] Michael Horn:  
+Weapon.
+
+[01:49:02] Art Bell:  
+Nuclear device or whatever
+
+[01:49:04] Michael Horn:  
+Mm-hmm.
+
+[01:49:06] Art Bell:  
+That would have actually would have ignited the atmosphere, which was what they were worried about when they built the first atomic bombs. They were worried that could occur, and you're saying they actually they, as in we, as in the U.S. probably, or the U.S.S.R.?
 
 [01:49:18] Michael Horn:  
 More than likely worked towards the creation and testing of that device.
@@ -1541,7 +1619,13 @@ Maybe I'm a marionette on a string, cosmically or something, but there's no way 
 Self-defense is a spiritual responsibility. We being victimized is is a crime against oneself. It could be argued, and you know, I'm sure that this is discussed in many formats. The people that did that act are dead. We may say we know for certain that those guys running around in Afghanistan, you know, throwing their primitive weapons against our special forces.
 
 [02:21:03] Art Bell:  
-The individuals who did it are dead. That's right. But those who planned it and sent those individuals may or may not be, for the most part, dead.
+The individuals who did it are dead.
+
+[02:21:05] Michael Horn:  
+That's right.
+
+[02:21:05] Art Bell:  
+But those who planned it and sent those individuals may or may not be, for the most part, dead.
 
 [02:21:11] Michael Horn:  
 That's true. And as that quote said, we know only that we're inflicting terrible damage on many innocents without any guarantee that if those indeed are the people that perpetrated and planned that act and sent perpetrators to do it, so.
@@ -1562,7 +1646,13 @@ We all have to individually and collectively wrestle with this one. Yep. I can I
 Sure.
 
 [02:24:27] Michael Horn:  
-It occurred to me a bare few weeks after September 11th. I'd gone to a restaurant that had a buffet. I was hungry, and I got in there, and I went back for seconds. And there was a man and woman kind of in front of me. It was an Indian restaurant. He was a Middle Eastern man, apparent by appearance, shaved head, stocky, and I kind of was trying to reach around to get something, and he looked at me and gave me a dirty look, and then started commenting on how rude I was. Oh. And before I knew it, he was facing off to me, saying he wanted to take me outside and beat the heck out of me about my trying to reach around get this piece of chicken. And his girlfriend was all irritated, and I just kind of looked at him, and I went and I sat down, and I thought, well, you know, I guess we could go outside and have a fight, but I'd like to finish eating first. And he's glowering at me from a table, and then I thought, now wait a minute, we've just seen our country attacked and people destroyed before our very eyes, and I had this crazy idea, and I got up from my table and I walked over to him and I held my hands out like you know, empty handed, that gesture that I'm harmless.
+It occurred to me a bare few weeks after September 11th. I'd gone to a restaurant that had a buffet. I was hungry, and I got in there, and I went back for seconds. And there was a man and woman kind of in front of me. It was an Indian restaurant. He was a Middle Eastern man, apparent by appearance, shaved head, stocky, and I kind of was trying to reach around to get something, and he looked at me and gave me a dirty look, and then started commenting on how rude I was.
+
+[02:24:51] Art Bell:  
+Oh.
+
+[02:24:52] Michael Horn:  
+And before I knew it, he was facing off to me, saying he wanted to take me outside and beat the heck out of me about my trying to reach around get this piece of chicken. And his girlfriend was all irritated, and I just kind of looked at him, and I went and I sat down, and I thought, well, you know, I guess we could go outside and have a fight, but I'd like to finish eating first. And he's glowering at me from a table, and then I thought, now wait a minute, we've just seen our country attacked and people destroyed before our very eyes, and I had this crazy idea, and I got up from my table and I walked over to him and I held my hands out like you know, empty handed, that gesture that I'm harmless.
 
 [02:25:24] Art Bell:  
 Yes.
