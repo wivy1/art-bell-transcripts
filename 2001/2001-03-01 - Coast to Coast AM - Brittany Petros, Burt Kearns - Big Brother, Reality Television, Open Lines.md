@@ -376,7 +376,13 @@ Well, she is certainly a dancing queen. What a cutie! She's Brittany Petros, and
 Yeah, I'm in L.A. now.
 
 [00:22:54] Art Bell:  
-All right. Did you know that? I mean, I remember that Jamie and George and several others would go to this one camera and they'd sit in front of it. And George would talk to his family or say whatever he's going to say. Jamie would do this or that. And was it thought in the house that there was one camera for the internet and then sort of one, everything else for broadcasts?
+All right. Did you know that? I mean, I remember that Jamie and George and several others would go to this one camera and they'd sit in front of it. And George would talk to his family or say whatever he's going to say.
+
+[00:23:06] Brittany Petros:  
+Yeah.
+
+[00:23:07] Art Bell:  
+Jamie would do this or that. And was it thought in the house that there was one camera for the internet and then sort of one, everything else for broadcasts?
 
 [00:23:17] Brittany Petros:  
 Yeah, well, we thought that there were certain cameras. Well, we were told that the cameras in the shower and over the toilet would not go anywhere.
@@ -607,10 +613,22 @@ Okay.
 Listen, why do you think the American public- this is what puzzled me, drove me absolutely nuts- the American public consistently voted out the most interesting, confrontational people? It must have been driving CBS out of their minds. I mean, they put in a certain number of very confrontational people, and you all in the house nominated them, and the American public on a regular basis voted out the most interesting people. Why?
 
 [00:31:23] Brittany Petros:  
-Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them? Because they don't do anything. They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving, the meanest, because you're like, oh my God, I can't believe they're doing that.
+Well, I think the most interesting people are usually the people that have the most out there personality. When you have the most out there personality, you have the most people that comment. I mean, if somebody doesn't do anything, how can you not like them? Because they don't do anything. They just kind of sit there. So you're gonna go towards someone that's a more obvious pick. And I think that the viewers became identified with us on a personal level because we're not actors; we're us. And everybody in that house reminded a viewer of someone in their past or someone in their current life. And you know, say Will reminded you of a bully that you hated growing up. Here's your chance to get him, vote him out. You know, and in a way, you get you know, I don't know, pleasure. I think of getting rid of the bad people. And I think that it's not only the most interesting. It's, I mean, the most interesting to watch. Unfortunately, are usually the most conniving,
 
-[00:32:25] Art Bell:  
-And it's interesting. All right. You remember Karen, right?
+[00:32:22] Art Bell:  
+That's right. That's right.
+
+[00:32:22] Brittany Petros:  
+the meanest, because you're like, oh my God, I can't believe they're doing that.
+
+[00:32:26] Art Bell:  
+That's right.
+
+[00:32:26] Brittany Petros:  
+And it's interesting.
+
+[00:32:27] Art Bell:  
+All right. You remember Karen, right?
 
 [00:32:29] Brittany Petros:  
 Yeah.

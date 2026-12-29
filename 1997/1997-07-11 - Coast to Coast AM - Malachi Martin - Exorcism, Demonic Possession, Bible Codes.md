@@ -1409,7 +1409,19 @@ I wanted to relate two experiences to you and sort of like your thoughts on it.
 Yeah.
 
 [01:47:54] Caller 5 (Stephen):  
-One was a number of years ago. I was involved in, I was experimenting a little bit with shamanism, and I had a rather negative experience. I tried to induce a shamanic trance, and shortly thereafter, a large blue and red bird with a very long beak appeared before me, about three feet away, and its beak started pulling. Like the best way I can describe it is a stream of energy from my chest. At which point, I invoke the name of the Lord Jesus Christ.
+One was a number of years ago. I was involved in, I was experimenting a little bit with shamanism,
+
+[01:48:03] Malachi Martin:  
+Yeah.
+
+[01:48:04] Caller 5 (Stephen):  
+And I had a rather negative experience. I tried to induce a shamanic trance,
+
+[01:48:08] Malachi Martin:  
+Ah.
+
+[01:48:09] Caller 5 (Stephen):  
+And shortly thereafter, a large blue and red bird with a very long beak appeared before me, about three feet away, and its beak started pulling. Like the best way I can describe it is a stream of energy from my chest. At which point, I invoke the name of the Lord Jesus Christ.
 
 [01:48:34] Malachi Martin:  
 And?
@@ -2693,7 +2705,13 @@ And I'm sure you've heard these questions.
 My first introduction to when I was down in Missouri was that somebody told me that the Pope was the Red Lady of the Mediterranean that were plotting the downfall of all the nations.
 
 [02:58:31] Caller 15 (Keith):  
-Well, there's a bunch of things to think about other than that. For one, for just a couple of simple, fast things, the changing from the Sabbath day from Saturday to Sunday is like a big one that just really jumps out at me.
+Well, there's a bunch of things to think about other than that. For one, for just a couple of simple, fast things,
+
+[02:58:40] Malachi Martin:  
+Yes.
+
+[02:58:42] Caller 15 (Keith):  
+The changing from the Sabbath day from Saturday to Sunday is like a big one that just really jumps out at me.
 
 [02:58:48] Malachi Martin:  
 Huh.
@@ -2732,7 +2750,25 @@ It concerns the Vatican's intense, almost obsessive interest with astronomy.
 Yes.
 
 [03:00:04] Art Bell:  
-In Arizona, the Vatican, despite environmental obstacles that would not normally be overcome by anybody else, in conjunction with the University of Arizona, muscled its way onto Mount Graham, and constructed an observatory. Can you enlighten me at all as to why they have such an obsessive interest in astronomy?
+In Arizona, the Vatican, despite environmental obstacles that would not normally be overcome by anybody else, in conjunction with the University of Arizona,
+
+[03:00:21] Malachi Martin:  
+Yes.
+
+[03:00:21] Art Bell:  
+Muscled its way onto Mount Graham,
+
+[03:00:24] Malachi Martin:  
+Yes.
+
+[03:00:24] Art Bell:  
+And constructed an observatory.
+
+[03:00:28] Malachi Martin:  
+Yes.
+
+[03:00:28] Art Bell:  
+Can you enlighten me at all as to why they have such an obsessive interest in astronomy?
 
 [03:00:36] Malachi Martin:  
 Yes, I can. In general terms, Art. The reason is this: they've always had this, by the way. They've always had an observatory. Not always. It's dates from about the ninth century A.D. But there's intense interest now in astronomy because of the contents of some of the secret revelations they claim were made in this century about the near future, involving stars, involving astronomical data. It's about as general a statement as I'd be allowed make.

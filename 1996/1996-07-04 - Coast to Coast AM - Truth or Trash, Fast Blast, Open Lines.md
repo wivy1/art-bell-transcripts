@@ -328,7 +328,13 @@ He did.
 And right there, right there, a lot of people are gonna have a problem. A whole duffel bag full of hundreds. Oh man.
 
 [00:27:33] Caller 6 (Vinny):  
-$100 bills. Yeah. And he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
+$100 bills.
+
+[00:27:34] Art Bell:  
+Yeah.
+
+[00:27:34] Caller 6 (Vinny):  
+And he turned it over to the company owner, who said that he was gonna wait and see if the money was claimed, and apparently the money was never claimed, and he gave a portion of the money to this guy and kept the rest, and now he seems to be buying up a lot of the other companies, like a limo company and other airport taxi services.
 
 [00:27:57] Art Bell:  
 Wait a minute! Now the taxi driver turned it over to his boss.
@@ -2600,7 +2606,13 @@ And oh, me and my wife were just looking at that, and I says, "Well, I guess he 
 Yeah.
 
 [01:47:51] Caller 71 (Angel Eyes):  
-Well, his belly started to bulge a little bit, and it split wide open. Oh my goodness! And guess what? Come out!
+Well, his belly started to bulge a little bit, and it split wide open.
+
+[01:47:54] Art Bell:  
+Oh no. Oh my goodness!
+
+[01:47:57] Caller 71 (Angel Eyes):  
+And guess what come out?
 
 [01:47:58] Art Bell:  
 Your Japanese fighting fish.
@@ -2657,10 +2669,16 @@ Just the way he told it.
 Just the way he told it. All right. Thank you. Amazing. Wild card line. You're on the air. Hello. Truth or trash?
 
 [01:49:30] Caller 74:  
-I say it's truth.
+I say it's true.
 
 [01:49:32] Art Bell:  
-Truth. Really. Three in a row. Say truth.
+Truth.
+
+[01:49:33] Caller 74:  
+Yeah.
+
+[01:49:33] Art Bell:  
+Really? Three in a row say truth.
 
 [01:49:34] Caller 74:  
 I've seen it happen.

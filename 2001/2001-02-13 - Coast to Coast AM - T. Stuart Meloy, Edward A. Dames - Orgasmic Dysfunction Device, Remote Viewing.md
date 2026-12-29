@@ -104,7 +104,13 @@ Go ahead.
 I have a lot of friends who have passed away of cancer and other extremely painful things. And there's a big controversy in America about medication. In other words, when somebody truly is in a very great deal of pain, are doctors in America, in your opinion, undermedicating people who really need the help?
 
 [00:07:18] T. Stuart Meloy:  
-Well, I need to draw a distinction between two circumstances. One would be pain from a malignant origin, like a cancer, for example, right? And then the second is pain from a non-malignant origin, and we use back pain as an example from a herniated disc.
+Well, I need to draw a distinction between two circumstances. One would be pain from a malignant origin, like a cancer, for example, right? And then the second is pain from a non-malignant origin, and we use back pain as an example-
+
+[00:07:36] Art Bell:  
+Okay.
+
+[00:07:36] T. Stuart Meloy:  
+From a, from a herniated disc.
 
 [00:07:41] Art Bell:  
 Sure.
@@ -215,10 +221,16 @@ I'm sure it's not,
 And it's not. You know, up until now, it's probably not something that I would have asked about. I would have relegated it to the "Gee, what an interesting day at the office I had" course of things, except that I was having dinner with a colleague of mine. He's a gynecologist, and you know, after I told him the story, he said, "Well, you know, if you've got a therapy for orgasm dysfunction, that's an extremely common problem. You really need to pursue it."
 
 [00:14:23] Art Bell:  
-So it may, could it be true then that other doctors did stumble on the phenomena, but simply dismissed it as irrelevant to what they were trying to accomplish?
+So it may, could it be true then that other doctors did stumble on the phenomena, but-
+
+[00:14:29] T. Stuart Meloy:  
+Oh, absolutely.
+
+[00:14:30] Art Bell:  
+But, but simply dismissed it as irrelevant to what they were trying to accomplish?
 
 [00:14:35] T. Stuart Meloy:  
-Oh, absolutely, that's exactly what happened.
+That's exactly what's happened.
 
 [00:14:37] Art Bell:  
 Uh huh.
@@ -275,7 +287,7 @@ Sure.
 And she has no idea when we're throwing the switch. I mean, so you know, it was
 
 [00:16:58] Art Bell:  
-Could be fake, really?
+Could-couldn't be fake, really.
 
 [00:17:00] T. Stuart Meloy:  
 No, not at all.
@@ -314,7 +326,13 @@ Right.
 And how did he encourage you, or did he?
 
 [00:18:23] T. Stuart Meloy:  
-Well, he just he suggested that if I had a way to pursue it, that I ought to. He and I are good friends and have remained. I mean, we remain that way. The next step from there. Secondly, I there was a second patient I ran into, and she had lost her stimulation. The ends of the electrodes are not fixed, and if the patient has some kind of violent deceleration, like an accident or a sneezing fit or a coughing fit or vomiting, yeah, they could move. They can move the electrodes.
+Well, he just he suggested that if I had a way to pursue it, that I ought to. He and I are good friends and have remained. I mean, we remain that way. The next step from there. Secondly, I there was a second patient I ran into, and she had lost her stimulation. The ends of the electrodes are not fixed.
+
+[00:18:49] Art Bell:  
+Mm-hmm.
+
+[00:18:49] T. Stuart Meloy:  
+And if the patient has some kind of violent deceleration, like an accident or a sneezing fit or a coughing fit or vomiting, yeah, they could move. They can move the electrodes.
 
 [00:19:00] Art Bell:  
 Sure.

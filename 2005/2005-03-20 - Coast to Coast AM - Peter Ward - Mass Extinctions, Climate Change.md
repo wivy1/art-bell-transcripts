@@ -919,8 +919,8 @@ Huh.
 [01:01:00] Peter Ward:  
 I mean, we're seeing it right now. Washington State is looking at this drought, and we're going to have a tremendous reduction. You guys, with all that rain, doesn't do any good in the desert. I mean, nobody's growing crops down in Southern Arizona and Nevada.
 
-[01:01:13] Art Bell:  
-Not yet.
+[01:01:12] Art Bell:  
+Not yet. Not yet.
 
 [01:01:13] Peter Ward:  
 Not yet. Well, they may, but they're already online. But our state, we're in deep trouble here.

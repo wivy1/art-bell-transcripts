@@ -496,10 +496,16 @@ Yeah, absolutely. That was the whole purpose in us writing our book. In fact, Pr
 No wait, wait, wait, wait, wait! I'm going to stop you. I can understand they could detect an object as radar would return any signal, but I can't. How would they determine that an object is carrying nuclear materials?
 
 [01:03:21] Nicholas J. Begich:  
-The way they describe it, and again, this is in one of the patents held in this cluster of patents surrounding this project, they suggest that there's a unique energetic signal or signature, as they call it, around that incoming object, and because of the payload it's carrying, that signature is unique enough to distinguish it from say what would be considered decoys, because in a nuclear attack they always envision lots of objects, but only a few actually carrying nuclear weapons.
+The way they describe it, and again, this is in one of the patents held in this cluster of patents surrounding this project, they suggest that there's a unique energetic signal or signature, as they call it, around that incoming object, and because of the payload it's carrying, that signature is unique enough to distinguish it from say what would be considered decoys, because in a nuclear attack they always envision lots of objects, but only a few actually carrying
+
+[01:03:48] Art Bell:  
+Sure.
+
+[01:03:48] Nicholas J. Begich:  
+Nuclear weapons.
 
 [01:03:50] Art Bell:  
-Sure. Sure.
+Sure.
 
 [01:03:50] Nicholas J. Begich:  
 And what they also suggest is that if you increase the power level even more, that you can create what are called bit errors or computer errors on the avionic computers that control those incoming crafts, causing them to malfunction and crash.

@@ -138,7 +138,13 @@ Yes.
 Mm-hmm.
 
 [00:16:05] Caller 2:  
-And he was shaking me, trying to get a pulse. He couldn't find the pulse. Oh my God. He kept shaking me. They started to dial 911, and I noticed that you know the dental assistant was dialing it, and that's when I came back in and I popped right awake and looked at him. I said, "Don't worry, I'm all right."
+And he was shaking me, trying to get a pulse. He couldn't find the pulse.
+
+[00:16:09] Art Bell:  
+Oh my God.
+
+[00:16:09] Caller 2:  
+He kept shaking me. They started to dial 911, and I noticed that you know the dental assistant was dialing it, and that's when I came back in and I popped right awake and looked at him. I said, "Don't worry, I'm all right."
 
 [00:16:23] Art Bell:  
 Holy smokes! Holy smokes!

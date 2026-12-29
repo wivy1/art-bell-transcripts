@@ -920,13 +920,13 @@ To be perfectly honest.
 Mm-hmm.
 
 [01:16:30] William Henry:  
-Mother.
+The mother.
 
 [01:16:31] Art Bell:  
 The mother.
 
-[01:16:33] William Henry:  
-I ask the mother for. I pray to the mother. I pray to, and I envision that as perhaps a feminine type energy, but I pray to the mother.
+[01:16:32] William Henry:  
+Mm-hmm. I ask the mother for. I pray to the mother. I pray to, and I envision that as perhaps a feminine type energy, but I pray to the mother.
 
 [01:16:44] Art Bell:  
 So you think then the God force, the immediate God force, or the one that you believe in, is a feminine force?

@@ -946,7 +946,13 @@ Tesla would be proud of us.
 Tesla, yeah.
 
 [01:14:09] Bonnie Crystal:  
-Nikola Tesla pioneered this basic concept way, way back. Just never got a chance to perfect it.
+Nikola Tesla
+
+[01:14:11] Art Bell:  
+Uh-huh.
+
+[01:14:12] Bonnie Crystal:  
+pioneered this basic concept way, way back. Just never got a chance to perfect it.
 
 [01:14:19] Art Bell:  
 I know what a radio signal sounds like at line of sight, and what it sounds like as it bounces off the ionosphere. Are there any unusual characteristics that you could ascribe to a signal that you hear that's coming through thousands of feet of rock?
@@ -2335,7 +2341,13 @@ Well, yeah. Actually, let's modify the question a little bit. I doubt you've met
 Right.
 
 [02:38:07] Art Bell:  
-However, there's a lot of myth that is passed between cavers, right?
+However-
+
+[02:38:11] Bonnie Crystal:  
+I don't know any of the-
+
+[02:38:11] Art Bell:  
+There's a lot of myth that is passed between cavers, right?
 
 [02:38:18] Bonnie Crystal:  
 There is a lot of myth. There's various kinds of humorous things. We have a thing called a hodag, which is a mythical creature that supposedly comes in and steals your pack when you're caving, or maybe makes your light go out or something like that. And we call it hodags, but you know it's sort of like the little gremlins of cavers, but it's usually said in humor, although there's you know if you go to one of the links on my website, I'm sure you'll get to the Hodag site if you can go to that. You'll find it. Just- there's a search engine on the link for my site and just put in Hodag and you'll find it. But you know they're not real, but cavers think of them as sort of a way to make the caver humble and to know that the earth and forces of the earth are much more powerful than a human and sort of put the human in their place. I haven't met any aliens underground, and I know that there's a lot of myths about under Mount Shasta.

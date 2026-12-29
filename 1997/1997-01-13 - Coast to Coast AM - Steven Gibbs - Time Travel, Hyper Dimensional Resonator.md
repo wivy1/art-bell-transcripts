@@ -611,7 +611,13 @@ For the simple reason, the ecology back in those days was extremely well.
 Everything was virgin.
 
 [00:29:17] Steven Gibbs:  
-And I mean the air was clean. True. People, I've talked with people over in California who said that the people that go back to those periods don't ever want to come back because everybody's so kind and loving towards one another.
+And I mean the air was clean.
+
+[00:29:19] Art Bell:  
+True.
+
+[00:29:19] Steven Gibbs:  
+People, I've talked with people over in California who said that the people that go back to those periods don't ever want to come back because everybody's so kind and loving towards one another.
 
 [00:29:36] Art Bell:  
 Well, that's pretty much true. But I mean, people even back then were getting run through with swords, stuff like that. But I suppose it depends on- you know, that's probably a lot of pop culture. I mean even then it wasn't all sword fighting. It was- I'm sure there were a lot of really wonderful places to live. The entire structure of family and society was utterly different.
@@ -1876,13 +1882,25 @@ Oh, Madman Marcum. He's talking about Madman Marcum. You don't really know Madma
 Yeah.
 
 [01:28:43] Caller 3 (Tim):  
-Huh. Okay. And my- the other thing is a two-part question. The first part is this: If you go back in time and you do alter an event and it shunts you over into another dimension, what happens to your double in that dimension? Are you just sitting there next to your other double, just like you would be if you went back in time to say when you were a little kid or something? Ah. And that's part of that question.
+Huh. Okay. And my- the other thing is a two-part question. The first part is this: If you go back in time and you do alter an event and it shunts you over into another dimension, what happens to your double in that dimension? Are you just sitting there next to your other double, just like you would be if you went back in time to say when you were a little kid or something?
+
+[01:29:05] Art Bell:  
+Ah.
+
+[01:29:06] Caller 3 (Tim):  
+And the second part of that question-
+
+[01:29:06] Steven Gibbs:  
+Well, no.
 
 [01:29:08] Art Bell:  
-Well, let him answer the first part, all right?
+Well, let him- let him answer the first part, all right?
+
+[01:29:10] Caller 3 (Tim):  
+Okay.
 
 [01:29:11] Steven Gibbs:  
-Okay. No, you would- you wouldn't. You'd be shifted over to a universe where your other self wasn't there.
+No, you would- you wouldn't. You'd be shifted over to a universe where your other self wasn't there.
 
 [01:29:17] Caller 3 (Tim):  
 Oh wow!
@@ -2113,7 +2131,19 @@ That's right.
 All right. And there might be actual living going on there, but with our narrow perception, we wouldn't be able to perceive what's actually happening in that higher dimension.
 
 [01:39:26] Art Bell:  
-I've got you. All right. Well, listen, Steven. Let me ask you this. Yeah. Just speculatively. All right. Let's say I'm Newt Gingrich. All right. I'm the Speaker of the U.S. House of Representatives. Yeah. And I screwed up. I reported something wrong, you know, some time ago, years ago, and they're all over my case about it. Could I travel back in time and change my report, just change it so that everything looks right and kosher, and then come back to present time, and there'd be no big brouhaha going on. Democrats wouldn't be clawing at me, trying to destroy me. Everything would be hunky-dory. Could I do that, or would that not work?
+I've got you. All right. Well, listen, Steven. Let me ask you this.
+
+[01:39:29] Steven Gibbs:  
+Yeah.
+
+[01:39:29] Art Bell:  
+Just speculatively. All right. Let's say I'm Newt Gingrich. All right. I'm the Speaker of the U.S. House of Representatives.
+
+[01:39:36] Steven Gibbs:  
+Yeah.
+
+[01:39:37] Art Bell:  
+And- and I screwed up. I reported something wrong, you know, some time ago, years ago, and they're all over my case about it. Could I travel back in time and change my report, just change it so that everything looks right and kosher, and then come back to present time, and there'd be no big brouhaha going on. Democrats wouldn't be clawing at me, trying to destroy me. Everything would be hunky-dory. Could I do that, or would that not work?
 
 [01:40:10] Steven Gibbs:  
 You could do that quantumly. You couldn't do that physically, but quantumly, you probably could switch places with your other double and then change it.

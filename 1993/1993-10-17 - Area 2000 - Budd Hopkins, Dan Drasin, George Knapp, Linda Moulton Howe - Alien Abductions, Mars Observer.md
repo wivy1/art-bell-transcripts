@@ -377,7 +377,7 @@ Another way, of course, is if we had other important figures. You see, this is s
 There have been isolated cases. George has been looking into the whole situation, of course, with Bob and so on, and so forth. But there have been many, many other people who have come forward little by little. People around the Roswell case, specifically, away from the military generals, probably called themselves now. Okay, can't live with themselves any longer, and they want to announce it to the public. That could happen. That sort of thing any day.
 
 [00:37:15] Art Bell:  
-In your work with abductees, what? I have gotten any sense from abductees and from stories, or is there anything you can tell us that would also?
+In your work with abductees, what- are you getting any sense from abductees and from stories, or is there anything you can tell us that would also?
 
 [00:37:27] Budd Hopkins:  
 Well, I'll just say one thing. Now, this slightly humorous note. Maybe we need a little humor at this point. But if there's any universal law operating here, it's Murphy's law, because things seem to go wrong with alien abductions too.
@@ -1011,13 +1011,13 @@ Well, first of all, I haven't used the term astral projection, and it's not a te
 All right, so it's not an out-of-body experience.
 
 [01:21:35] Budd Hopkins:  
-No, it's not. It's an out of the house experience. That's right.
+No, it's not. It's an out of the house experience.
 
-[01:21:38] Caller 5:  
-Thank you.
+[01:21:37] Art Bell:  
+Yeah, that's right. Thank you.
 
 [01:21:38] Budd Hopkins:  
-But they're taken into a craft, and the experience generally, pardon- takes place completely inside a kind of closed space. People describe it as being like a doctor's office or a lab or something extremely clean and so forth.
+But they're taken, excuse me, into a craft, and the experience generally, pardon- takes place completely inside a kind of closed space. People describe it as being like a doctor's office or a lab or something extremely clean and so forth.
 
 Now, in terms of, there are some reports of people who feel that they have seen other worlds within this experience. We don't know whether that's actually true or whether imagery is being shown to them. There are many cases where it would seem an abductee is shown some kind of situation imagery, some kind of disaster or whatnot, which we think is kind of an alien projective test to see if people how people react emotionally.
 
@@ -1310,10 +1310,10 @@ I've read. I had a piece of information I read. I don't know if you're familiar 
 All right. Well, he left the line. Whoever he was. Good evening. You're on the air with Budd Hopkins in Las Vegas.
 
 [01:37:51] Caller 11:  
-Right there. Hello.
+Right there. Hello. Yep.
 
 [01:37:53] Art Bell:  
-Yeah. Yes. Hello.
+Yep. Yes. Hello.
 
 [01:37:54] Caller 11:  
 Okay. Well, you know, listening on the- all the waiting for the phone, I got disrupted here. How are you, Budd Hopkins?

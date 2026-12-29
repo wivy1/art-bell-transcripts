@@ -2549,7 +2549,19 @@ Is this Art Bell?
 What would be your best guess?
 
 [02:44:48] Caller 26 (Joseph):  
-Yeah. Yeah. Yeah. Yeah. Oh, that's pretty cool. Yeah. Well, how's it going?
+Yeah?
+
+[02:44:50] Art Bell:  
+Yeah.
+
+[02:44:51] Caller 26 (Joseph):  
+Yeah.
+
+[02:44:51] Art Bell:  
+Yeah.
+
+[02:44:52] Caller 26 (Joseph):  
+Oh, that's pretty cool. Yeah. Well, how's it going?
 
 [02:44:58] Art Bell:  
 Well, it appears to be going all right.
@@ -2849,7 +2861,13 @@ Well, they're the Republicans, in my mind, and the Democrats. I don't even know 
 The entire sir. The entire. That's why I finally gave up on the Republican Party because the entire system is oriented toward buying votes, one way or the other. Largesse, distributed to those who have realized they can get it.
 
 [02:54:06] Caller 28:  
-Well, that's why I like the libertarian arguments. Me too. Basically, they want to divorce government from so many issues that basically the government can't use these issues to divide and conquer us and to basically control us.
+Well, that's why I like the libertarian arguments.
+
+[02:54:09] Art Bell:  
+Me too.
+
+[02:54:09] Caller 28:  
+And basically, they want to divorce government from so many issues that basically the government can't use these issues to divide and conquer us and to basically control us.
 
 [02:54:17] Art Bell:  
 Hear, hear, hear, hear. You're right on.

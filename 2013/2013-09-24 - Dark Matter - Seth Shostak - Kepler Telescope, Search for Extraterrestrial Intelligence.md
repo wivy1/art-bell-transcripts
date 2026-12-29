@@ -791,7 +791,13 @@ Yes.
 And you know, there's very little I can say because you know, there's just not enough evidence to make any judgment there. But what I do say is this: look, and this is mostly to the people who are, if you will, kind of in the biz of the UFOs. In other words, it's not just that they had an experience. These are people who, you know, are aggressively saying, "Look, the evidence now is very good." I ask them, "Give me what you think is the best case." Don't tell me there've been 10,000 reports this year, because there probably were 10,000 reports of ghosts too, and that's not going to convince anybody. But what would convince them is just one really good case, really good case, and that's what I'm trying to get at. Often when I talk to people in the UFO community, what are the really good cases? Don't give me a hundred. Give me one. Give me two. Give me three. But I don't need more than three. Just one good one, and I've just never gotten a very satisfactory answer to that.
 
 [01:30:25] Art Bell:  
-All you really need, buddy, is to see it yourself. Yeah, I'd love for that to happen to you. It happened to me, Seth. And once you've seen it, that will never go away. It changes you. It happened to me, Seth. I know. I think I've described it to you before. A triangle came about 150 feet above me, floating, not flying, defying gravity, or maybe lighter than air, but I don't believe that. No propulsion, but it was moving right along. Watched it go right across a valley. A military commented that it was a C-130. In other words, I had an experience of the magnitude that you just flat can't deny or ignore. It was either something super secret, and I acknowledge it could be that, but I don't think it was, Seth. And it was just right above me. I could have, I could almost touch the damn thing. So, if you had an experience like that, I wonder how you could do your job anymore.
+All you really need, buddy, is to see it yourself.
+
+[01:30:28] Seth Shostak:  
+Yeah.
+
+[01:30:29] Art Bell:  
+I'd love for that to happen to you. It happened to me, Seth. And once you've seen it, that will never go away. It changes you. It happened to me, Seth. I know. I think I've described it to you before. A triangle came about 150 feet above me, floating, not flying, defying gravity, or maybe lighter than air, but I don't believe that. No propulsion, but it was moving right along. Watched it go right across a valley. A military commented that it was a C-130. In other words, I had an experience of the magnitude that you just flat can't deny or ignore. It was either something super secret, and I acknowledge it could be that, but I don't think it was, Seth. And it was just right above me. I could have, I could almost touch the damn thing. So, if you had an experience like that, I wonder how you could do your job anymore.
 
 [01:31:27] Seth Shostak:  
 I would switch my job description. I think, I you know somebody told me once. He said, "If I thought there was a 1% chance that we were really being visited, then I would spend all my time on that problem." I think a lot of people would. I think a lot of people would. I probably.
@@ -2121,7 +2127,13 @@ Well, I think Jim's already named it. And by the way, thank you very much, Jim, 
 Well, now wait, wait a minute, wait a minute. She found her dad at the end of the wormhole experience. She didn't go looking for her dad so much as she found her dad. I don't think that's what she. She didn't have expectations of finding her dad, but she did.
 
 [03:24:59] Seth Shostak:  
-I guess that's right. It looked like she was in Sarasota, Florida, but she was actually somewhere else. Yeah. Well, but the real point I'm trying to make only is that the description of how SETI was done was quite accurate, and in addition, although Sagan really he got sick during the filming of that show and he died, so he wasn't there when it was completed, but he had his input because his book, of course, and then his later advice guided the film to being accurate. We were, as I say, at the SETI Institute. We were also consultants for the film, and there are a lot of... Actually, it might make an interesting short article. There are a lot of, if you will, sort of secret marks, hidden comments in the film that refer to various technologies that are used for SETI that are sort of inside jokes. I mean, you know, it's just that they refer to certain pieces of equipment as Elmer and so forth.
+I guess that's right. It looked like she was in Sarasota, Florida, but she was actually somewhere else.
+
+[03:25:06] Art Bell:  
+Yes.
+
+[03:25:06] Seth Shostak:  
+Yeah. Well, but the real point I'm trying to make only is that the description of how SETI was done was quite accurate, and in addition, although Sagan really he got sick during the filming of that show and he died, so he wasn't there when it was completed, but he had his input because his book, of course, and then his later advice guided the film to being accurate. We were, as I say, at the SETI Institute. We were also consultants for the film, and there are a lot of... Actually, it might make an interesting short article. There are a lot of, if you will, sort of secret marks, hidden comments in the film that refer to various technologies that are used for SETI that are sort of inside jokes. I mean, you know, it's just that they refer to certain pieces of equipment as Elmer and so forth.
 
 [03:25:58] Art Bell:  
 Oh yes.

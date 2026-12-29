@@ -1581,7 +1581,13 @@ Yes, he is.
 Now, I don't know how to ask you to comment on this, but was there-see how I can back into this? Was there any history of heart disease with him?
 
 [02:04:28] Robert Ghost Wolf:  
-There was no history that he told me in our conversations about that at all. He had a lot of plans for the future.
+There was no history that he told me in our conversations-
+
+[02:04:33] Art Bell:  
+About.
+
+[02:04:34] Robert Ghost Wolf:  
+About that at all. He had a lot of plans for the future.
 
 [02:04:40] Art Bell:  
 Well, he was also, though, giving some information here on the air that many would consider very controversial, very, very upsetting to those who heard it. Prophecy, much as you are doing now, and do you

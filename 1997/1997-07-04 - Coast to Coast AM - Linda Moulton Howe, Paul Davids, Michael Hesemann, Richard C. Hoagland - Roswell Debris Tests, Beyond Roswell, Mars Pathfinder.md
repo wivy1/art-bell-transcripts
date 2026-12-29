@@ -293,7 +293,13 @@ Yes.
 The dummies and the story, not ever having the ability to do research on that story at all in those 24 hours, and that this is-it sums up the problem that when something like the New York Times will put those photographs of the dummies on the page, but when something as important as these presentations of hard physical data on material, they don't. And Colonel Corso had a wonderful conversation with him tonight. Art, I'm very much looking forward to our doing a long, good Dreamland with him and with Mr. Birnes.
 
 [00:33:38] Art Bell:  
-All of that coming up this Sunday on Dreamland. Yes. Linda, bless your heart. Thank you.
+All of that coming up this Sunday on Dreamland.
+
+[00:33:40] Linda Moulton Howe:  
+Yeah.
+
+[00:33:41] Art Bell:  
+Linda, bless your heart. Thank you.
 
 [00:33:42] Linda Moulton Howe:  
 Thank you, Art.
@@ -395,7 +401,13 @@ Definitely. And I.
 No, no, no. I'm asking which.
 
 [00:53:22] Michael Hesemann:  
-No, I mean definitely. I lean towards the authenticity. Oh. I'm 95% sure it is the real thing, and I tell you why. From the very beginning, the alien autopsy photos was heavily attacked from the American UFO community.
+No, I mean definitely. I lean towards the authenticity.
+
+[00:53:26] Art Bell:  
+Oh, okay.
+
+[00:53:27] Michael Hesemann:  
+I'm 95% sure it is the real thing, and I tell you why. From the very beginning, the alien autopsy photos was heavily attacked from the American UFO community.
 
 [00:53:37] Art Bell:  
 Of course.
@@ -1478,7 +1490,13 @@ No, it was not designed to be a lander. It was an orbiter. But you raise a reall
 Right.
 
 [02:23:35] Richard C. Hoagland:  
-If that spacecraft had been used to secretly acquire data, which four separate engineers in '93 called me and told me it was doing, and it acquired data of this landing site, and they then used that digital data to construct a three-dimensional shape-from-shading model of the surface at a far higher resolution than Viking. And then put that data into a 3D computer program with proper supercomputer facilities, totally technically possible, and then we're seeing that 3D model projected behind the lander and rover. Yeah. In other words, what I'm saying is not that this is happening, but that it could happen. And for God's sake, folks, start asking questions. Don't just accept what John Holliman shows you from CNN.
+If that spacecraft had been used to secretly acquire data, which four separate engineers in '93 called me and told me it was doing, and it acquired data of this landing site, and they then used that digital data to construct a three-dimensional shape-from-shading model of the surface at a far higher resolution than Viking. And then put that data into a 3D computer program with proper supercomputer facilities, totally technically possible, and then we're seeing that 3D model projected behind the lander and rover.
+
+[02:24:19] Art Bell:  
+Yeah.
+
+[02:24:19] Richard C. Hoagland:  
+In other words, what I'm saying is not that this is happening, but that it could happen. And for God's sake, folks, start asking questions. Don't just accept what John Holliman shows you from CNN.
 
 [02:24:31] Art Bell:  
 Well, I accept that it could be faked, Richard. I know damn well we have the technology, and it could be faked. I simply don't think it is being faked.
@@ -2027,7 +2045,13 @@ Yeah, west of the Rockies. You're on the air with Richard C. Hoagland. Hello.
 Hi. I'm Byron in Long Beach, California. What ever became of that dust storm that was a few days was threatening to obscure the landing sites?
 
 [02:47:08] Art Bell:  
-That's a very good question, Richard. And they just forgot about it. Yeah. Not only that, but the photographs we've seen so far seem to show a very still, uncluttered, unfettered atmosphere. You know, it's hard to tell whether wind's blowing or not. But
+That's a very good question, Richard.
+
+[02:47:10] Caller 9 (Byron):  
+All of a sudden they just forgot about it.
+
+[02:47:12] Art Bell:  
+Yeah. Not only that, but the photographs we've seen so far seem to show a very still, uncluttered, unfettered atmosphere. You know, it's hard to tell whether wind's blowing or not. But
 
 [02:47:24] Richard C. Hoagland:  
 Well, no. The project guy tonight said that the opacity is about 0.5, meaning only half the sunlight is getting through the atmosphere to the surface, and that is impacting the solar cells. They claimed. But again, he was contrasting this against the pre-Hubble landing site photos that showed the landing site was clear, and in fact, the data looked like Viking data transposed to the Pathfinder landing site.

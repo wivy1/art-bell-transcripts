@@ -1012,7 +1012,7 @@ Yes, there are survivors. According to the scriptures, there are survivors.
 Well,
 
 [00:58:37] Stewart Best:  
-Not many.
+Not many, but there are.
 
 [00:58:37] Art Bell:  
 How about scientifically? I don't in any way put down the scriptures, and I realize you're coming at this from a Christian perspective, which is fine. But scientifically, if what you suggest occurred, how would anybody live?
@@ -1552,7 +1552,7 @@ Absolutely.
 So all of a sudden, the science is really backing up what I know you deep in your heart believe biblically. Is that about right?
 
 [01:44:04] Stewart Best:  
-Yes. There is no question that the scriptures teach that the sun will give off seven times the light it does now, and the moon will give off the light of the sun. Now, when you really stop and think about that, think about the changes upon Earth that would take-
+Yes. There is no question that the scriptures teach that the sun will give off seven times the light it does now, and the moon will give off the light of the sun. Now, when you really stop and think about that, think about the changes upon Earth that would take place.
 
 [01:44:24] Art Bell:  
 We would- I can't see how we'd be here if there was- forget seven times the amount of sun. If we had double the amount of sun we have now, intensity, we wouldn't be here.
@@ -2344,13 +2344,13 @@ Good. Hey, this is Tim from Phoenix.
 Yes, Tim.
 
 [02:27:53] Caller 6 (Tim):  
-And I've been deeply involved in researching, you know, biblical prophecies and prophecies of Nostradamus. I particularly got cut up in the books that are out on the subject of Nostradamus some time ago. Sure.
+And I've been deeply involved in researching, you know, biblical prophecies and prophecies of Nostradamus. I particularly got cut up in the books that are out on the subject of Nostradamus some time ago.
 
 [02:28:09] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:28:10] Caller 6 (Tim):  
-And I, you know, I'm a skeptic. I want to believe. You know, I'm like Agent Mulder. You from The X-Files.
+And I, you know, I'm a skeptic. I want to believe. You know, I'm like Agent Mulder, you know, from The X-Files.
 
 [02:28:20] Art Bell:  
 Why do you want to believe? I mean, if you want to believe in the prophecy of Nostradamus, if you want to believe in the prophecy of Christ and the Bible, then you're believing as Stewart is believing, and it's just about time to rock and roll if you believe. So why why do you want to believe?
@@ -2374,7 +2374,13 @@ Not death pangs, birth pangs.
 Right. Quickening.
 
 [02:28:56] Caller 6 (Tim):  
-Right. Exactly. and
+Right.
+
+[02:28:56] Stewart Best:  
+Yes.
+
+[02:28:57] Caller 6 (Tim):  
+Exactly. And-
 
 [02:29:01] Art Bell:  
 Yeah, but the part you skip over when you say that is there are presently about 6 billion human beings on the planet, and before you get to the birth pangs, before you get to the birth part, there's going to be an awful lot of death.

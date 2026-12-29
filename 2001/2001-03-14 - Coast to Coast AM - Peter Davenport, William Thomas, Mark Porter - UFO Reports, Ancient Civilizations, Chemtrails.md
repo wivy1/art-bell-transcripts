@@ -987,7 +987,13 @@ I believe so, and I agree with you. I don't believe that for a minute that this 
 No,
 
 [02:02:42] William Thomas:  
-I believe that these are unintended consequences, collateral damage in the military term for an operation deemed essential, somehow to national security. Biological weapons - and I am a reluctant authority on these weapons. I haven't written a book on it - are not spread from high altitudes. Certainly not over a period of years. They're spread at very low altitudes, once or twice, and of course the contagion spreads very rapidly. The symptoms that we are seeing, and by the way, low platelet count, low white blood cells, is very common among people complaining of chemtrail-related illness. William Wallace's wife Anne has become very, very ill with Epstein-Barr or mononucleosis and low platelet counts. I believe that these symptoms cannot be accounted for by aluminum exposure. And yes, we are now getting some hair sample tests in Vancouver on a nearby island, Denman Island, also in Ontario, showing surprisingly elevated levels of aluminum in people exposed to chemtrails. But this does not account for the range of symptoms that we've just heard.
+I believe that these are unintended consequences, collateral damage in the military term for an operation deemed essential,
+
+[02:02:51] Art Bell:  
+Collateral damage.
+
+[02:02:52] William Thomas:  
+Somehow to national security. Biological weapons - and I am a reluctant authority on these weapons, having written a book on it - are not spread from high altitudes. Certainly not over a period of years. They're spread at very low altitudes, once or twice, and of course the contagion spreads very rapidly. The symptoms that we are seeing, and by the way, low platelet count, low white blood cells, is very common among people complaining of chemtrail-related illness. William Wallace's wife Anne has become very, very ill with Epstein-Barr or mononucleosis and low platelet counts. I believe that these symptoms cannot be accounted for by aluminum exposure. And yes, we are now getting some hair sample tests in Vancouver on a nearby island, Denman Island, also in Ontario, showing surprisingly elevated levels of aluminum in people exposed to chemtrails. But this does not account for the range of symptoms that we've just heard.
 
 [02:03:55] Art Bell:  
 Well, I know that in the past we talked about the chemical makeup of these chemtrails, and you came up with some agents, some chemical agents that included some biological agents. What else has, in the past, have you found in chemtrails that might account for, I don't know, like what we're hearing?

@@ -783,10 +783,10 @@ Yes, I recall myself being in the middle of the savanna in Africa and coming on 
 And he said, "I don't have to run that fast. I just have to run faster than you."
 
 [01:26:03] Art Bell:  
-That's right. So I've pretty well been around the world as you have. Now I have not made war zones as my favorite destinations as you have. So you've gone a few notches, well further.
+That's right. So I've pretty well been around the world as you have. Now I have not made war zones as my favorite destinations as you have. So you've gone a few notches further.
 
 [01:26:17] Robert Young Pelton:  
-Let me educate you about today's realities. A lot of people say, "Oh, well, you go to war zones. I don't do that." And I said, "Well, have you been to New York? Have you been to Madrid? Have you been to London? Have you been to Washington?" And people say, "What do you mean?" I said, "Well, war comes to us now. There's no front lines. There's no big sign that says danger, war zone ahead." You know the shape and the feel of today's warfare is really more urban terrorism. It's not the old-fashioned cavalry lining up against the other army and see who wins at the end of the battle.
+Well, let me educate you about today's realities. A lot of people say, "Oh, well, you go to war zones. I don't do that." And I said, "Well, have you been to New York? Have you been to Madrid? Have you been to London? Have you been to Washington?" And people say, "What do you mean?" I said, "Well, war comes to us now. There's no front lines. There's no big sign that says danger, war zone ahead." You know the shape and the feel of today's warfare is really more urban terrorism. It's not the old-fashioned cavalry lining up against the other army and see who wins at the end of the battle.
 
 [01:26:49] Art Bell:  
 Of all the things that you have done, what would you think was the most dangerous, or at least inculcated in you the greatest fear at that moment?

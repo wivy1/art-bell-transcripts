@@ -1273,12 +1273,18 @@ We sure are.
 The net effect of that is the overall temperature of the ocean ends up to be quite level, and there's no more currents moving or anything.
 
 [01:06:32] Art Bell:  
-But the scientists would say this is normal. We've had El Niño and La Niña, its opposite, for years. It's not like this.
+But the scientists would say this is normal. We've had El Niño and La Niña, its opposite, for years. It comes and goes.
 
 [01:06:44] Whitley Strieber:  
 Not like this.
 
 [01:06:45] Art Bell:  
+Not like this.
+
+[01:06:45] Whitley Strieber:  
+Not with this intensity.
+
+[01:06:47] Art Bell:  
 I quite agree. I quite agree. It is a profound change, and so you're saying that all of this is building toward what?
 
 [01:06:55] Whitley Strieber:  

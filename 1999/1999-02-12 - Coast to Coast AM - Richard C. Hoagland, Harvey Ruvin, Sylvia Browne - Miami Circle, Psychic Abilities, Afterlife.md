@@ -1845,7 +1845,13 @@ Or well. Yes, or well.
 You see, your mind is the CEO, and what you think is what you are. People used to say, "Tell me what you eat, and I'll tell you what you are." Now tell me what you think.
 
 [02:42:33] Art Bell:  
-Indeed, indeed. So, why then can we not imagine, Sylvia, that it's possible that our minds can project an external power as well?
+Indeed, indeed.
+
+[02:42:35] Sylvia Browne:  
+Mm-hmm.
+
+[02:42:36] Art Bell:  
+So, why then can we not imagine, Sylvia, that it's possible that our minds can project an external power as well?
 
 [02:42:49] Sylvia Browne:  
 Oh, we can. That's what a miracle is. It's not only a combination of prayer, our will, the person's will, combined with God's will, and that those lines crossing create a miracle.

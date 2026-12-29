@@ -267,8 +267,8 @@ No, I would lay you money. It is not anti-gravity.
 [00:28:55] Caller 6 (Ryan):  
 Well, that has something to do with gyroscopes, am I right?
 
-[00:28:58] Art Bell:  
-Well, there's a good bet, yes, gyroscopes. I think so, but not anti-gravity as we really imagine anti-gravity. I mean, actually defying gravity. No.
+[00:28:55] Art Bell:  
+But, but, but if, uh, well, there's a good bet, yes, gyroscopes. I think so, but not, not anti-gravity as we really imagine anti-gravity. I mean, actually defying gravity. No.
 
 [00:29:07] Caller 6 (Ryan):  
 Yeah, I think that they're holding on to that until it becomes necessary for a war that I'm sure is unnecessary. That's when I unveil this whole anti-gravity thing that people have been reporting for so many years now.

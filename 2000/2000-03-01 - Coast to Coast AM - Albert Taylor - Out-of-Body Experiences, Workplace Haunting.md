@@ -868,13 +868,13 @@ Right, and you know, I that's the thing. I planned my career, my aerospace caree
 The only commonality is flying.
 
 [00:59:10] Albert Taylor:  
-Yes,
+Mm-hmm. Yes.
 
 [00:59:11] Art Bell:  
 That's it.
 
-[00:59:12] Albert Taylor:  
-And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my career in aerospace, long before. So I left the B-1 bomber program and I entered the black program which was the SDI program.
+[00:59:11] Albert Taylor:  
+Yes. And the flying was in me since I've been five years old because I've been flying in my dreams since then. So it was all the flying was in me long before my career in aerospace, long before. So I left the B-1 bomber program and I entered the black program which was the SDI program.
 
 [00:59:34] Art Bell:  
 You were in SDI.

@@ -2231,7 +2231,19 @@ He's written. Just to clarify, the books that are available on the website were 
 Yeah, I never could buy into the Space Brothers.
 
 [02:46:17] Michael Horn:  
-It's a bunch of bunk. Yeah. There's no ascension coming, folks. Where there's no ascended masters. I mean, if you get into the material and look at this, it's going to upset your belief systems every which way.
+It's- It's a bunch of bunk.
+
+[02:46:18] Art Bell:  
+Yeah.
+
+[02:46:19] Caller 9 (Junia):  
+Yeah.
+
+[02:46:19] Art Bell:  
+I-
+
+[02:46:20] Michael Horn:  
+There's no ascension coming, folks. Where there's no ascended masters. I mean, if you get into the material and look at this, it's going to upset your belief systems every which way.
 
 [02:46:29] Art Bell:  
 All right, ma'am. Thank you.

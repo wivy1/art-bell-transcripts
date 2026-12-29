@@ -979,7 +979,13 @@ No, but we were talking about something before sugar.
 Well, we were with heart attacks.
 
 [01:25:12] Lorraine Day:  
-Well, we were talking also about vegetables and if you start. Oh, I was telling you why you don't like vegetables.
+Well, we were talking also about vegetables and if you start-
+
+[01:25:16] Art Bell:  
+Oh, yeah.
+
+[01:25:17] Lorraine Day:  
+Oh, I was telling you why you don't like vegetables.
 
 [01:25:19] Art Bell:  
 I couldn't remember because I'm sure I blocked that out.

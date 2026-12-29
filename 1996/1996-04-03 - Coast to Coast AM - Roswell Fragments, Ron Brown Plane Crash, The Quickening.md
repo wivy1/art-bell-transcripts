@@ -17,16 +17,10 @@ This is eighteen. This is CBC telephone. Here we're checking to see if you had d
 Yeah, I've got. Obviously, got it now.
 
 [00:05:37] Caller 1:  
-I'll get out.
+Okey-doke. Thank you.
 
 [00:05:38] Art Bell:  
-Thank you.
-
-[00:05:38] Caller 1:  
-You're welcome.
-
-[00:05:40] Art Bell:  
-So, you got it. You got it. You got through somehow. There, east of the Rockies. You're on the air. Hello.
+Thank you. You're welcome. So, you got it. You got it. You got through somehow there. East of the Rockies. You're on the air. Hello.
 
 [00:05:46] Caller 2:  
 Hey, Art, how you doing?
@@ -829,7 +823,13 @@ Okay.
 All right. Now you did have something you wanted to talk about, right?
 
 [01:05:18] Caller 12 (Jay):  
-Exactly. Go ahead. The aliens, and it's not the ones that got the beatings in California. These are the extraterrestrial type.
+Exactly.
+
+[01:05:19] Art Bell:  
+Go ahead.
+
+[01:05:20] Caller 12 (Jay):  
+The aliens, and it's not the ones that got the beatings in California. These are the extraterrestrial type.
 
 [01:05:25] Art Bell:  
 Oh.

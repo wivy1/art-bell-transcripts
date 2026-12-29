@@ -1808,7 +1808,13 @@ Not relative to the sun, it might cause the day to last longer and the night las
 It would, yes.
 
 [01:45:24] Caller 10:  
-Sir, I agree with you very much that evolution is a miserable way to explain the origin of species on this earth. Certainly, the fossil record does not include any transitional fossils. Even the very example that Darwin used to, you know, come with the origin of species, the finches on the Galapagos Islands diversified, that is, microevolved, into various niches, bigger beaks, smaller size, what have you. But they remain finches. Nature knows no methodology by which one species can turn into another. However, that doesn't mean that I run into your arms, and I kind of resent the notion that you have to be one or the other. And all of the bumper stickers that say, you know, Darwin, little fish with the feet on it, or what have you, it seems that your explanation and answer to these questions is as full of holes as the scientific one is.
+Sir, I agree with you very much that evolution is a miserable way to explain the origin of species on this earth. Certainly, the fossil record does not include any transitional fossils. Even the very example that Darwin used to, you know, come with the origin of species, the finches on the Galapagos Islands diversified, that is, microevolved, into various niches, bigger beaks, smaller size, what have you. But they remain finches.
+
+[01:45:57] Kent Hovind:  
+Correct.
+
+[01:45:57] Caller 10:  
+Nature knows no methodology by which one species can turn into another. However, that doesn't mean that I run into your arms, and I kind of resent the notion that you have to be one or the other. And all of the bumper stickers that say, you know, Darwin, little fish with the feet on it, or what have you, it seems that your explanation and answer to these questions is as full of holes as the scientific one is.
 
 [01:46:23] Kent Hovind:  
 But that's quite an accusation. I'd like you to be specific. Give me one place.
@@ -2366,7 +2372,19 @@ Right.
 I told them, "Man, the sheep can do this much quicker and cheaper than you guys are doing it."
 
 [02:14:57] Art Bell:  
-Well, I know, but first efforts are always very expensive. The point is, though, we could- we're going to- we've done the genome thing already, and we're going to get to the point where we can manipulate genetics, and then we can indeed modify the human creature.
+Well, I know, but first efforts are always very expensive.
+
+[02:14:59] Kent Hovind:  
+Oh yeah, sure.
+
+[02:15:00] Art Bell:  
+The point is, though, we could- we're going to- we've done the genome thing already, and
+
+[02:15:05] Kent Hovind:  
+Yep.
+
+[02:15:05] Art Bell:  
+we're going to get to the point where we can manipulate genetics, and then we can indeed modify the human creature.
 
 [02:15:10] Kent Hovind:  
 Well, there's the telomeres at the end of the DNA are unwinding continually throughout your life, part of the aging process.

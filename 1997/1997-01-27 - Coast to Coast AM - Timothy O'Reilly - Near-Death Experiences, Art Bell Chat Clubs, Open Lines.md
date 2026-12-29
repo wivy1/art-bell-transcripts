@@ -266,7 +266,19 @@ Yes.
 How would you argue against it?
 
 [00:30:58] Timothy O'Reilly:  
-Well, I don't think this is. First of all, this is an spiritual experience. So, but I don't think I'm not trying to avoid the argument by saying that. But I don't think we can, or we're supposed to, scientifically prove this. In other words, I think it's just based on faith. Where you know, where just blind faith to have to take this leap. In other words, these people have this experience. 8 million people. They come back and they tell us this experience. It was supposed to. I think was. I had this feeling. I was supposed to believe them. We're supposed to take this leap of faith and saying, yeah, that's right. So, I don't know. In other words, how can you? How can we scientifically prove this anyway? I think from there's been data documented from people who have out-of-body experiences where they're floating up in the room and they actually see the whole medical procedure that's going taking place and they verify it. There was no way unless they were floating up there that they did see that nurse come in and drop or somebody drop a vial or go into a drawer. That's the only thing we do have. But how can anybody judge? How can anybody scientifically prove this experience? Whereas,
+Well, I don't think this is. First of all, this is an spiritual experience. So, but I don't think I'm not trying to avoid the argument by saying that. But I don't think we can, or we're supposed to, scientifically prove this. In other words, I think it's just based on faith. Where you know, where just blind faith to have to take this leap. In other words, these people have this experience. 8 million people. They come back and they tell us this experience. It was supposed to. I think was. I had this feeling. I was supposed to believe them. We're supposed to take this leap of faith and saying, yeah, that's right. So, I don't know. In other words, how can you? How can we scientifically prove this anyway? I think from there's been data documented from people who have out-of-body experiences where they're floating up in the room and they actually see the whole medical procedure that's going taking place-
+
+[00:32:07] Art Bell:  
+That's right.
+
+[00:32:07] Timothy O'Reilly:  
+And they verify it, and-
+
+[00:32:08] Art Bell:  
+That's right.
+
+[00:32:08] Timothy O'Reilly:  
+There was no way unless they were floating up there that they did see that nurse come in and drop or somebody drop a vial or go into a drawer. That's the only thing we do have. But how can anybody judge? How can anybody scientifically prove this experience? Whereas,
 
 [00:32:27] Art Bell:  
 Well, I know the- you know, the evidence remains anecdotal, perhaps save this study that I found. But-
@@ -1123,7 +1135,13 @@ Well, look if it came out if it came to all-out nuclear war,
 Right?
 
 [01:51:26] Art Bell:  
-We could destroy China, no question about it. We could utterly destroy China, but the fact of the matter is we have no business pushing them around. Oh yeah, with regard to Hong Kong, or Taiwan may be a slightly different case, but the contract with regard to Hong Kong is sadly a good one.
+We could destroy China, no question about it. We could utterly destroy China, but the fact of the matter is we have no business pushing them around.
+
+[01:51:36] Caller 10:  
+Oh yeah.
+
+[01:51:36] Art Bell:  
+With regard to Hong Kong, or Taiwan may be a slightly different case, but the contract with regard to Hong Kong is sadly a good one.
 
 [01:51:46] Caller 10:  
 The Chinese do have a large nuclear arsenal, though, also.
@@ -2068,16 +2086,16 @@ No, I don't believe so. I think it's later news than that. That was my impressio
 Alrighty, we'll certainly do that. And I love you, and say hi to Ramona.
 
 [02:35:34] Art Bell:  
-I will. Thank you. I sure will. And by the way, I was wrong about something earlier. I am not going to have the sister of the drummer to the song In-A-Gadda-Da-Vida, which is the way I remember Iron Butterfly on tomorrow night or tonight, if you will. Actually, tomorrow night was correct. Tonight, I'm going to have Scott Portzline. Portzline, I guess it is. We'll find out tonight. tonight. On well, he's got some incredible things to say about Three Mile Island. He does not think it was an accident. He's testified in front of the Senate, the NRC, on matters nuclear, and he will be here tomorrow night talking to you. West of the Rockies, you're on the air. Hi.
+I will. Thank you. I sure will. And by the way, I was wrong about something earlier. I am not going to have the sister of the drummer to the song In-A-Gadda-Da-Vida, which is the way I remember Iron Butterfly on tomorrow night or tonight, if you will. Actually, tomorrow night was correct. Tonight, I'm going to have Scott Portzline. Portzline, I guess it is. We'll find out tonight. On- well, he's got some incredible things to say about Three Mile Island. He does not think it was an accident. He's testified in front of the Senate, the NRC, on matters nuclear, and he will be here tomorrow night talking to you. West of the Rockies, you're on the air. Hi.
 
 [02:36:24] Caller 24:  
 Yes. Good morning.
 
 [02:36:25] Art Bell:  
-Good morning.
+Good- good morning.
 
 [02:36:26] Caller 24:  
-Good morning. From Hicksville, Long Island.
+I'm Rick from Hicksville, Long Island.
 
 [02:36:27] Art Bell:  
 Yes, sir.

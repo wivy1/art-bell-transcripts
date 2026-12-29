@@ -1504,7 +1504,13 @@ Hello, Nick.
 All right, this is Imam George from Chicago.
 
 [02:10:37] Caller 10 (Carol):  
-Oh, Imam. How are you doing?
+Oh, Imam.
+
+[02:10:37] Caller 9 (George):  
+Not Nick. Yeah, Imam.
+
+[02:10:38] Caller 10 (Carol):  
+How are you doing?
 
 [02:10:39] Caller 9 (George):  
 Fine.

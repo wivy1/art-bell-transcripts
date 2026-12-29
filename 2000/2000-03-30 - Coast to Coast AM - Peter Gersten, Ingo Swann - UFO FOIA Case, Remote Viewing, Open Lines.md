@@ -1004,7 +1004,19 @@ Right.
 And it was especially after it got classified, which I encouraged it to be at that time, just to protect the people working with the remote viewing. But if it's going on, then it's a black program, a double black, triple black. I don't know.
 
 [01:14:26] Art Bell:  
-But one can imagine that easily. Yep. So, so you don't rule out the possibility that at some level it is still going on.
+But one can imagine that.
+
+[01:14:29] Ingo Swann:  
+Mm-hmm.
+
+[01:14:29] Art Bell:  
+Easily.
+
+[01:14:30] Ingo Swann:  
+Yep.
+
+[01:14:31] Art Bell:  
+So, so you don't rule out the possibility that at some level it is still going on.
 
 [01:14:38] Ingo Swann:  
 Oh, I don't rule it out at all, especially with regards to Japan and China. Americans only respond to things; they very seldom take the initiative unless it involves money and territory. But interest in this is, I mean, a really big interest, big-time interest in this. It's been going on in Japan and China for some time.

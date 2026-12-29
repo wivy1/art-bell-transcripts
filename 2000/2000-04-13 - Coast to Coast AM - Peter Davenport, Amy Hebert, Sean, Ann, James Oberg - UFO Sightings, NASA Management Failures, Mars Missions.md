@@ -131,7 +131,7 @@ Well.
 So maybe they weren't firing at a meteor. Ah, was it? When you see a missile, usually, can you describe? You saw the light of the thrust of the missile. Did you see anything behind it? A lot of times, when we see missiles going up from Vandenberg, they leave a kind of a corkscrew affair behind them.
 
 [00:08:58] Amy Hebert:  
-No, this is just the video footage. That's all. I live in Texas. Remember, I wasn't in Canada, so this is only on the video footage. But no, you can't really see it unless somebody wants to analyze the footage. Maybe they could see it.
+No, this is just the video footage. That's all. I live in Texas. Remember, I wasn't in Canada, so this is only on the video footage. But no, you can't really, uh, can't really see it unless somebody wants to analyze the footage. Maybe they could see it.
 
 [00:09:11] Art Bell:  
 Well, I would say they ought to.

@@ -451,7 +451,19 @@ Oh man, it gets worse.
 Okay.
 
 [00:48:15] Caller 5 (Lady of Knik):  
-And I had this skull sitting on top of this TV, and I had a wooden shoe on each side of it, and the mirror was behind it, and I had this crocheted green thing like hanging up wispy over the mirror. And I went to sleep, and at this time my son was just a little itty bitty, just a couple of months old. And I went into the sleep, and I kept hearing this voice, and it told me to wake up. And it's like I had a really hard time waking up, and when I woke up, this is gospel. Just like on them biker shirts, where you see the skull with the flames shooting out of the side. Yeah. There was no ashtrays. There was no cigarettes. Yes. From the side of this skull, there was these flames that were just absolutely shooting out, like there was a blowtorch turned on.
+And I had this skull sitting on top of this TV, and I had a wooden shoe on each side of it, and the mirror was behind it, and I had this crocheted green thing like hanging up wispy over the mirror. And I went to sleep, and at this time my son was just a little itty bitty, just a couple of months old. And I went into the sleep, and I kept hearing this voice, and it told me to wake up. And it's like I had a really hard time waking up, and when I woke up, this is gospel. Just like on them biker shirts, where you see the skull with the flames shooting out of the side.
+
+[00:48:54] Art Bell:  
+Yeah.
+
+[00:48:54] Caller 5 (Lady of Knik):  
+There was no ashtrays. There was no cigarettes.
+
+[00:48:57] Art Bell:  
+Yes.
+
+[00:48:57] Caller 5 (Lady of Knik):  
+From the side of this skull, there was these flames that were just absolutely shooting out, like there was a blowtorch turned on.
 
 [00:49:04] Art Bell:  
 Really.
@@ -1561,7 +1573,13 @@ And the paralysis, and somebody would sit on my bed. Well, it's just me. Doors l
 No, I hear you.
 
 [02:36:44] Caller 17 (Mike):  
-I jump up out of bed, shoot for the back door. I've got my hand on the deadbolt. Open the deadbolt. Open the door a crack, and I look back at the bed, and she's right. But she's talking to me in a man's voice, and she says, "Pull them out." Pull them out. Well, I knew what she meant, even though it made no sense. And I feel with my right hand on the top of my head, and there are three nails, old rough nails, that have been pounded into the top of my head. Oh my God! And when I look back at the bed, my body is laying in the bed, and I'm looking at her laying next to me, and I'm going, "Oh, jeez, Louise." Well, I knew enough, and you'd actually said it about 15 minutes ago. Never make a deal with the devil.
+I jump up out of bed, shoot for the back door. I've got my hand on the deadbolt. Open the deadbolt. Open the door a crack, and I look back at the bed, and she's right. But she's talking to me in a man's voice, and she says, "Pull them out." Pull them out. Well, I knew what she meant, even though it made no sense. And I feel with my right hand on the top of my head, and there are three nails, old rough nails, that have been pounded into the top of my head.
+
+[02:37:12] Art Bell:  
+Oh my God!
+
+[02:37:13] Caller 17 (Mike):  
+And when I look back at the bed, my body is laying in the bed, and I'm looking at her laying next to me, and I'm going, "Oh, jeez, Louise." Well, I knew enough, and you'd actually said it about 15 minutes ago. Never make a deal with the devil.
 
 [02:37:27] Art Bell:  
 Yes.
@@ -3013,7 +3031,13 @@ Exactly.
 Yes.
 
 [04:46:35] Caller 36 (John):  
-And it was interesting. It was like people trying to walk, but it didn't work right. It's like they thought they were there and thought they were still in the body, but it didn't work right. Right. Okay. Now on the grounds around that auditorium, that was where a lot of the killings had taken place. There was actually a trench. I didn't know it was a trench at the time. Where I would walk through it and get all sorts of creepy feelings. I wouldn't walk through there at night. I didn't know why. I didn't know why until two or three years later that that was. I didn't know it was a battle trench. But I would get these sort of feelings of the, you know, really dark sort of feelings of death and murder and such. So my friend and I laughed after a while. We'd had enough, and but after two or three days, you know, we got to talking about it and felt that we should do something. You know, if this is real, and if those are really spirits that you know are left over from the war and such, and you know, and that's terrible. Sort of what we were talking or what you were talking about earlier. You know, people being trapped on Earth. Yes. Civil War was a long time ago.
+And it was interesting. It was like people trying to walk, but it didn't work right. It's like they thought they were there and thought they were still in the body, but it didn't work right. Right. Okay. Now on the grounds around that auditorium, that was where a lot of the killings had taken place. There was actually a trench. I didn't know it was a trench at the time. Where I would walk through it and get all sorts of creepy feelings. I wouldn't walk through there at night. I didn't know why. I didn't know why until two or three years later that that was. I didn't know it was a battle trench. But I would get these sort of feelings of the, you know, really dark sort of feelings of death and murder and such. So my friend and I laughed after a while. We'd had enough, and but after two or three days, you know, we got to talking about it and felt that we should do something. You know, if this is real, and if those are really spirits that you know are left over from the war and such, and you know, and that's terrible. Sort of what we were talking or what you were talking about earlier. You know, people being trapped on Earth, and-
+
+[04:47:43] Art Bell:  
+Yes.
+
+[04:47:43] Caller 36 (John):  
+Civil War was a long time ago.
 
 [04:47:45] Art Bell:  
 So what did you do?
@@ -3025,7 +3049,13 @@ So we decided that we were going to try to help them in some way, and so we were
 Wow.
 
 [04:49:31] Caller 36 (John):  
-And we got to walking out afterwards, and we felt like we really done something. And I said, you know, I'd actually worked a lot better than I thought it would. I mean, I was getting visuals and such. My friend's like, yeah, yeah, yeah, and the visuals sort of matched up. And I said to my friend, you know, I think the high point was when you yelled over at me like, you know, be quiet because you're, you know, I didn't know what you were doing at first, but I felt that it was my commanding officer, you know, telling me that, you know, get straight, here it comes. Sure. And he said, Do I? I said, You know, when you yelled at me, and tears started running down his face, and my knees collapsed. He didn't do that. He didn't say that.
+And we got to walking out afterwards, and we felt like we really done something. And I said, you know, I'd actually worked a lot better than I thought it would. I mean, I was getting visuals and such. My friend's like, yeah, yeah, yeah, and the visuals sort of matched up. And I said to my friend, you know, I think the high point was when you yelled over at me like, you know, be quiet because you're, you know, I didn't know what you were doing at first, but I felt that it was my commanding officer, you know, telling me that, you know, get straight, here it comes.
+
+[04:50:00] Art Bell:  
+Sure.
+
+[04:50:01] Caller 36 (John):  
+And he said, Do I? I said, You know, when you yelled at me, and tears started running down his face, and my knees collapsed. He didn't do that. He didn't say that.
 
 [04:50:16] Art Bell:  
 Oh my God!
@@ -3043,7 +3073,13 @@ That's what we were hoping.
 Maybe you had helped one or two on.
 
 [04:50:48] Caller 36 (John):  
-That's what we were hoping, but that was sort of interesting. You were talking about the proactive thing, whether it was a loop or proactive. Yes. I think that some of the spirits are in a loop until something gets them out. I've had another experience I won't get to, of course, that seems to indicate the same sort of thing, and that acting that my friend and I did also seems to.
+That's what we were hoping, but that was sort of interesting. You were talking about the proactive thing, whether it was a loop or proactive.
+
+[04:50:54] Art Bell:  
+Yes.
+
+[04:50:55] Caller 36 (John):  
+Um, I think that some of the spirits are in a loop until something gets them out. I've had another experience I won't get to, of course, that seems to indicate the same sort of thing, and that acting that my friend and I did also seems to.
 
 [04:51:10] Art Bell:  
 Yeah, the big question is, are these soul spirits actually caught in a loop in a truly a damned loop to repeat an endless horrible death, or is it simply sort of a an echo of what did occur? Not truly a trapped soul, but just an echo. It's a very, very important question.

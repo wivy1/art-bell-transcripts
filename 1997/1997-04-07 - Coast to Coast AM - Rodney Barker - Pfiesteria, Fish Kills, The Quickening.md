@@ -197,10 +197,16 @@ Of course, they were, I guess, investigating very concentrated. Not
 Really. She was, and she was hit by these strong cultures, but he, over a period of time, he was more dilute cultures, and so there we have two examples where researchers, one exposed to it acutely, and then the other exposed to it over a period of time on more lower levels, both begin to exhibit these kinds of symptoms.
 
 [00:18:54] Art Bell:  
-Ah, my! Now, I've heard a million stories around the country about fish swimming in circles. Yeah,
+Ah, my! Now, I've heard a million stories around the country
+
+[00:19:00] Rodney Barker:  
+Mm-hmm.
+
+[00:19:01] Art Bell:  
+about fish swimming in circles.
 
 [00:19:04] Rodney Barker:  
-I've heard more of those too.
+Yeah, I've heard more of those too.
 
 [00:19:05] Art Bell:  
 Is that related to this in any way?

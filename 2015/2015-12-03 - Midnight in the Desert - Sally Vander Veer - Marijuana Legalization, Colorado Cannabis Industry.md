@@ -2050,7 +2050,13 @@ Yes, go right ahead.
 She mentioned you had to be 21 to buy in our store, and I was wondering what she thought about the age limit in Colorado and what she thought about you know teenagers smoking marijuana. I know you're both parents, and it might be something like we have to do more research on it. But I just wanted to know her thoughts on that.
 
 [02:15:53] Sally Vander Veer:  
-I think that unless you have a condition that cannot be treated with any other form of medication, that you should not smoke marijuana until you're probably 21 if you're a female, and maybe 24 if you're a male. And there's some evidence to support that is true. I don't want my children smoking marijuana until their brains are completely formed, and it can perhaps again not it's not proven, but I would not want to risk my child's brain on that. That said, there are several patients. In fact, you can purchase marijuana with a medical card at the age of 18 in Colorado, but you have to go to a special medical marijuana store who has a lot. Yeah, there's a lot more privacy issues in place, and we don't offer that at my store because it's a very small percentage of the population, and it requires a lot of restrictions and regulations for your facility.
+I think that unless you have a condition that cannot be treated with any other form of medication, that you should not smoke marijuana until you're probably 21 if you're a female, and maybe 24 if you're a male. And there's some evidence to support that is true. I don't want my children smoking marijuana until their brains are completely formed.
+
+[02:16:16] Art Bell:  
+Mm-hmm.
+
+[02:16:17] Sally Vander Veer:  
+Um, and it can perhaps, again, not, not, it's not proven, but I would not want to risk my child's brain on that. That said, there are several patients. In fact, you can purchase marijuana with a medical card at the age of 18 in Colorado, but you have to go to a special medical marijuana store who has a lot. Yeah, there's a lot more privacy issues in place, and we don't offer that at my store because it's a very small percentage of the population, and it requires a lot of restrictions and regulations for your facility.
 
 [02:16:52] Art Bell:  
 Right, and what studies they have done, it's always been about the developing brain, right?

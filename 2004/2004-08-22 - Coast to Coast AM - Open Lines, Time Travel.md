@@ -1792,7 +1792,7 @@ And keep control of people like you.
 They can lay down some pretty strict rules.
 
 [02:15:34] Art Bell:  
-If you could move through time once, I'm presuming you could do it again.
+If you could, if you could move through time once, I'm presuming you could do it again.
 
 [02:15:40] Caller 23:  
 Ah, I can. It's not too hard to do. The hard part is setting up, and I made the mistake of coming to a time where monitoring the radio frequencies and everything is a lot more advanced than I ever thought it could be.

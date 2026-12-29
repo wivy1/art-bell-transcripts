@@ -1059,7 +1059,19 @@ All right. Very quickly, maybe Clay in Florida, you're on with Stephan Schwartz.
 Hi. I've got a kind of a question scenario. If we having, did we have the dead zones in the oceans? Would it be possible to pump oxygen in like a big aquarium? And would this be a good reality check for the world, since everybody's not paying attention to the problem?
 
 [02:17:45] Art Bell:  
-Well, that is actually an interesting question. Of course, it's partly oxygen starvation, Stephan, that's causing these dead zones. And I don't know. Could you pump oxygen into large? I don't know.
+Well, that is actually an interesting question. Of course, it's partly oxygen starvation, Stephan, that's causing these dead zones.
+
+[02:17:51] Stephan A. Schwartz:  
+That's right.
+
+[02:17:53] Art Bell:  
+And I don't know. Could you pump oxygen into large-
+
+[02:17:56] Stephan A. Schwartz:  
+Well-
+
+[02:17:57] Art Bell:  
+I don't know.
 
 [02:17:57] Stephan A. Schwartz:  
 Interestingly enough, there are people who are beginning to think about what the emergency scenario is, and it's quite interesting. Paul Crutzen, for instance, who won the Nobel Prize in 1995 for his work on the ozone layer, is really the man that defined a great deal of what we know about the ozone layer, which is, by the way, bigger. It was supposed to be healing. It turns out it's actually gotten bigger.
@@ -1077,7 +1089,13 @@ Sure.
 And that spewed sulfur particles into the atmosphere and caused a reduction of temperatures. So there are people. It was about a half a degree centigrade. So I mean, it's not a small. I mean, you know, it's a small but significant difference. There are now people that are talking about things like pumping oxygen into the water.
 
 [02:19:09] Art Bell:  
-All right, Stephan, hold it right there. We're at the bottom of the hour. Preposterous, possibly, but so are the magnitude of the problems. I'm Art Bell, coming to you from a country where they turn back time.
+All right, Stephan, hold it right there.
+
+[02:19:11] Stephan A. Schwartz:  
+Sure.
+
+[02:19:11] Art Bell:  
+We're at the bottom of the hour. Preposterous, possibly, but so are the magnitude of the problems. I'm Art Bell, coming to you from a country where they turn back time.
 
 [02:19:23] Art Bell:  
 Hi, everybody. Stephan Schwartz is my guest, and what a program this has been. It's been all about water. You wouldn't think it'd be hot stuff, as they say, but it certainly has been, hasn't it? Hey, listen, if you would like to contact me, there's a way to do that. Thanks to the internet. I'm Art Bell at `mindspring.com`. That's A R T B E L L at mindspring. M I N D S P R I N G `mindspring.com`, or well, conversely, Art Bell at `aol.com`. Both of them will work. MindSpring has slightly larger capacity for messages, so I suggest that one. Stephan Schwartz has a book you might want to read. All about it, as they say. We'll talk about that in a moment.

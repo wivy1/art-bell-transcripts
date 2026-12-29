@@ -235,14 +235,14 @@ Well, we began shaking about that point. It wasn't just goosebumps.
 [00:10:22] Art Bell:  
 That was goosebumps, you said, right? Goosebumps.
 
-[00:10:25] Jen:  
-Yeah. A good pun.
+[00:10:25] Debby:  
+Yeah. Yeah, good pun.
 
 [00:10:29] Art Bell:  
-Indeed.
+Indeed. Well,
 
-[00:10:30] Jen:  
-Well, and then the next set that came across was a set of 14 lights.
+[00:10:31] Jen:  
+And then the next set that came across was a set of 14 lights.
 
 [00:10:38] Art Bell:  
 14 lights.
@@ -268,14 +268,23 @@ It is just really hard to just give you a really definite answer.
 [00:11:26] Art Bell:  
 And of course, you girls had low-light video cameras all set.
 
-[00:11:29] Debby:  
+[00:11:30] Jen:  
 Oh, definitely.
 
-[00:11:32] Art Bell:  
+[00:11:35] Debby:  
+By-
+
+[00:11:35] Jen:  
 We wish.
 
 [00:11:36] Debby:  
-Yeah, by then we were just our chins, our mouths were hanging open, and we could hardly even talk.
+Yeah, by then we were just our chins,
+
+[00:11:38] Jen:  
+Oh.
+
+[00:11:39] Debby:  
+our mouths were hanging open, and we could hardly even talk.
 
 [00:11:42] Art Bell:  
 I know the experience.
