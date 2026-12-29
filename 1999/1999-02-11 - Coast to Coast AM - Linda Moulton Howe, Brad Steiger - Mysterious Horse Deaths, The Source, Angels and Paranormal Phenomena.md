@@ -1599,7 +1599,7 @@ All right.
 I've got a couple questions here. The first one has to go to both of you. I would like to know your opinions on, excuse me, how to get to heaven. Is it a destination or a state of mind? And my second question is,
 
 [02:25:04] Art Bell:  
-Well, that's too big a question to
+Well, that's too big a question to just-
 
 [02:25:05] Caller 1:  
 Oh, really?
@@ -1656,10 +1656,16 @@ Yeah, yeah.
 I don't have much time left, apparently.
 
 [02:27:08] Art Bell:  
-Well, in that case, you better get started,
+Well, in that case, you better get started.
 
 [02:27:13] Caller 1:  
-Right? I'm bad about that. I'm kind of lazy.
+Yeah.
+
+[02:27:13] Art Bell:  
+Right?
+
+[02:27:14] Caller 1:  
+I'm bad about that. I'm kind of lazy.
 
 [02:27:16] Art Bell:  
 Well, in that case, what will you do when you run out of food? Just curious.
@@ -1711,6 +1717,9 @@ Yeah, they just, uh, they just broadcast it on, uh, KCBS.
 
 [02:28:01] Brad Steiger:  
 Interesting.
+
+[02:28:02] Caller 2 (Dave):  
+Hey, Brad.
 
 [02:28:02] Art Bell:  
 And they will have, they will have, uh, they will have, sir, an astronomer on…
@@ -1797,7 +1806,13 @@ And.
 Do you ever have any gut feeling if it's good or bad? Because I never know anything.
 
 [02:29:33] Brad Steiger:  
-I think it's both. I think it's both. I'm confused. I think it has to do with the trickster concept.
+I think it's both. I think it's both. I'm confused. I think it has to do with the trickster
+
+[02:29:38] Caller 2 (Dave):  
+Ah, okay.
+
+[02:29:39] Brad Steiger:  
+concept.
 
 [02:29:39] Caller 2 (Dave):  
 Right.
@@ -2091,13 +2106,25 @@ I know Nick very well. He's one of my dearest buddies.
 He's tremendous, and he has even in his studies, if you can get this, they quantified the weight of the soul, and that's to say that when you go to sleep consistently, from patient to patient, the body elevated or lightened up by I think it was 2 grams.
 
 [02:41:24] Art Bell:  
-Oh no, that's Do you know where I could get that information?
+Oh no, that's-
+
+[02:41:25] Caller 3 (Celine):  
+There you have the-
+
+[02:41:25] Art Bell:  
+That's- Do you know where I could get that information?
 
 [02:41:27] Caller 3 (Celine):  
 Well, yeah, your friend. I mean, Brad knows him.
 
 [02:41:31] Brad Steiger:  
-Yeah, and in my book, Returning from the Light, I have Nick's own past life experiences.
+Yeah.
+
+[02:41:33] Caller 3 (Celine):  
+Brad knows Nick.
+
+[02:41:33] Brad Steiger:  
+And in my book, Returning from the Light, I have Nick's own past life experiences.
 
 [02:41:37] Caller 3 (Celine):  
 Yeah, he's in the process of writing about three books, and I went just to have an aura reading and you know work on a few things. He lives here in the Bay Area, and I asked him these questions. This was before I even heard your show, so when it came up, I tried to call in, but of course the lines were so busy. At any rate, you know, I said, well, you know, what is the ordinary reincarnation span? He said, well, what I found out in my experience was that it's generally, if you do not change cultures, it's generally two years these days. If you change cultures, you actually hang out and acclimate, and it's about five years just to get up to speed
@@ -2376,7 +2403,7 @@ But again, coming back to my Fresno newspaper, Now I'll say a little more. It wa
 This reminds you of Chicken Little at all?
 
 [03:03:26] Art Bell:  
-This is a student.
+Yeah. This is a student.
 
 [03:03:27] Caller 6:  
 The sky is falling.

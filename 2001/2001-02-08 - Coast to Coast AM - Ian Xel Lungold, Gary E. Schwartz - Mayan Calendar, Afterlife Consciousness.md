@@ -629,7 +629,7 @@ Gotcha.
 It's always your decisions that put you in the place you are.
 
 [00:38:45] Art Bell:  
-Right. Gotcha. So it depends on us.
+Right. Gotcha. So it depends on us, but-
 
 [00:38:48] Ian Xel Lungold:  
 It depends totally on us and on our understanding of our situation.
@@ -2530,10 +2530,19 @@ Oh my God! Listen, I don't usually say this, okay, but we are holding this confe
 [03:00:20] Caller 8 (Joy):  
 Yeah, and I can really truthfully say if anything was really helpful is the instruction that I got at Monroe Institute because it allowed me to sequence things, and I actually got into MRI after that whole situation.
 
-[03:00:34] Gary E. Schwartz:  
-No, I understand, but if you can possibly get there, man, please do. That's absolutely remarkable.
+[03:00:34] Art Bell:  
+No, I understand.
 
-[03:00:40] Caller 8 (Joy):  
+[03:00:35] Gary E. Schwartz:  
+Oh, right.
+
+[03:00:35] Caller 8 (Joy):  
+Yeah.
+
+[03:00:36] Art Bell:  
+But if you can possibly get there, ma'am, please do. That's absolutely remarkable.
+
+[03:00:40] Gary E. Schwartz:  
 I will not forget this.
 
 [03:00:42] Art Bell:  

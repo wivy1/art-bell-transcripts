@@ -553,10 +553,10 @@ And was it true then?
 It well, yes, it's true. It's just the way it's all put together. It's just a lot of.
 
 [00:49:48] Art Bell:  
-All right. Well, I know George has interviewed you. I have not yet. So let's begin at the beginning. I mean, satanic ritual abuse. I need to know something about that anyway.
+All right. Well, I know George has interviewed you. I have not yet. So let's begin at the beginning. I mean, satanic ritual abuse. I need to know something about that anyway. As-
 
 [00:49:57] Zeph Daniel:  
-As well, basically like this. In there is Satanism on the planet, obviously.
+Okay. Well, basically like this. In- there is Satanism on the planet, obviously.
 
 [00:50:06] Art Bell:  
 Obviously.
@@ -964,7 +964,10 @@ Well, later on in my life, the programming obviously fell apart, and at that tim
 Well, you sound reasonable. You're saying fantastic things, you know, but you do sound pretty reasonable, and not in a delusional state right now.
 
 [01:24:07] Zeph Daniel:  
-No, I'm not sure.
+No, I'm- no.
+
+[01:24:08] Art Bell:  
+Sure.
 
 [01:24:09] Zeph Daniel:  
 I don't think so. Well, what happened is I had, I guess what you would call in the, you know, just a few years ago, like a total breakdown of everything. Everything flooded back. All the memories flooded back. I suddenly looked around and I saw people, and I understood that they were assigned to me, and I understood this whole thing was so bizarre, and I cried out to God. Then that's how that began, and I just said, look, I'm too. I know they want me to kill myself, and I know they're going to kill me, and I'm beyond even caring anymore. But God, if you're there, if you're you know real, would you help me?
@@ -1306,7 +1309,13 @@ John Lear told me that Whitley Strieber told him, if I have it straight, and I h
 Not only that, but I had said this in 1990 and 1992.
 
 [01:52:53] Art Bell:  
-You did. And is there any record of that?
+You did?
+
+[01:52:54] Zeph Daniel:  
+And-
+
+[01:52:55] Art Bell:  
+Is there any record of that?
 
 [01:52:56] Zeph Daniel:  
 There's no record. I'm just saying I'm very happy to have this kind of confirmation that I'm not the only one that thought that.
@@ -1345,16 +1354,19 @@ It's the idea of getting again permission, free will, very important, free will 
 Yes,
 
 [01:54:31] Zeph Daniel:  
-It's not over yet for that soul, right? The soul is eternal.
-
-[01:54:37] Art Bell:  
-So let's look at the light as maybe a mistake or maybe a limitation rather than a final,
+It's not over yet for that soul, right? The soul is eternal. So let's look at the light as maybe a mistake or maybe a limitation rather than-
 
 [01:54:43] Art Bell:  
-Rather than a fine, absolutely final decision. Right.
+A final-
 
-[01:54:47] Zeph Daniel:  
-Okay, and that's very important because I really don't believe that's the end all and be all mistake. That's it. You're in hell. No, I don't believe that. If a person goes into the light, that's it. I don't believe that. I'm just saying for me, where my soul track,
+[01:54:43] Zeph Daniel:  
+See, for me-
+
+[01:54:44] Art Bell:  
+Rather than a fi- absolutely final decision.
+
+[01:54:46] Zeph Daniel:  
+Right. Okay, and that's very important because I really don't believe that's the end all and be all mistake. That's it. You're in hell. No, I don't believe that. If a person goes into the light, that's it. I don't believe that. I'm just saying for me, where my soul track,
 
 [01:55:04] Art Bell:  
 They might spend a little time as a pig.
@@ -1684,10 +1696,10 @@ Soulmates, it's called. I've got that, but what has confirmed for you the things
 Well, like for instance, what specifically would you?
 
 [02:13:38] Art Bell:  
-I don't know.
+I don't know. You said you-
 
 [02:13:39] Caller 12 (Trish):  
-You said you. I can confirm the tunnel thing. I remember we were living in Laguna Niguel at the time, and he was just on a rampage. He was like, you know, whatever you do, don't you know, don't fall for that one. And then shortly after that, the John Lear.
+I can confirm the tunnel thing. Yeah, I remember we were living in Laguna Niguel at the time, and he was just on a rampage. He was like, you know, whatever you do, don't you know, don't fall for that one. And then shortly after that, the John Lear.
 
 [02:13:55] Art Bell:  
 You're talking about the light in the darkness.
@@ -1831,10 +1843,10 @@ I don't. How am I going to get out of it? I guess I could pay with my life. I co
 All right, look back to the lines. Wildcard line. You're on the air with Zeph Daniel. Hello.
 
 [02:22:26] Caller 13:  
-Yeah. Thank you so much for all the validation, and I want to praise you for being brave enough to come on and speak of such things.
+Yeah. Thank you so much for all the validation, and I want to praise you for being brave enough to come on and speak of such things. The ques-
 
-[02:22:36] Zeph Daniel:  
-Praise the Lord for because I don't have any.
+[02:22:37] Zeph Daniel:  
+Praise the Lord for- because I don't have any-
 
 [02:22:41] Caller 13:  
 Yeah, I understand that. The thing I've had an interesting path myself, but the thing that I'm interested in finding out from you is what things do you do or have you done to discern God's will? I know I've done things like open the Bible at random and have the answers there. I've used a coin to flip before. Some people use a pendulum. I'm just curious as to what means.

@@ -1049,7 +1049,13 @@ Hi. I wonder if you could not cut me out till I hear the answer, since you went 
 In Ohio, yes.
 
 [02:13:04] Caller 9 (Bill):  
-I wonder if this prophecy has been speculated. Jesus made a very, very aggressive prophecy. I remember from childhood. I don't know which gospel it's in, and it's something to the effect that without warning the sky would be filled with angels. Then he gives some admonitions, the two of which I remember. One is, if you wake up, don't wake up your spouse. Run. Then there's another one. If you're in a field, don't tell anybody else. Just run. It almost sounds like you know, the boat leaves at eight oh four, and if you don't get on it, you're going to miss it.
+I wonder if this prophecy has been speculated. Jesus made a very, very aggressive prophecy. I remember from childhood. I don't know which gospel it's in, and it's something to the effect that without warning the sky would be filled with angels. Then he gives some admonitions, the two of which I remember. One is, if you wake up, don't wake up your spouse. Run. Then there's another one. If you're in a field, don't tell anybody else. Just run. It almost sounds like you know, the boat leaves at eight oh four, and if you don't-
+
+[02:13:39] Art Bell:  
+Yeah.
+
+[02:13:39] Caller 9 (Bill):  
+Get on it, you're going to miss it.
 
 [02:13:40] Art Bell:  
 Yeah.

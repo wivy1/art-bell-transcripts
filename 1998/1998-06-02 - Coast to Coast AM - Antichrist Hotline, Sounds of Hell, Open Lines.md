@@ -2446,13 +2446,49 @@ Okay, that's seventy.
 Seventy.
 
 [01:49:51] Caller 31:  
-Sixty-five. Sixty-five. One sixty-two. One sixty-two. Sixty-five. Sixty-five. One eighty-seven. One eighty-seven. And one eighty-two.
+Sixty-five.
+
+[01:49:52] Art Bell:  
+Sixty-five.
+
+[01:49:54] Caller 31:  
+One sixty-two.
+
+[01:49:55] Art Bell:  
+One sixty-two.
+
+[01:49:57] Caller 31:  
+Sixty-five.
+
+[01:49:58] Art Bell:  
+Sixty-five.
+
+[01:50:00] Caller 31:  
+Uh, one eighty-seven.
+
+[01:50:01] Art Bell:  
+One eighty-seven.
+
+[01:50:03] Caller 31:  
+And one eighty-two.
 
 [01:50:04] Art Bell:  
 One eighty-two. And those are the numbers that prove that you are the Antichrist.
 
 [01:50:08] Caller 31:  
-Now hold on now. Seventy-sixty-five. Okay, now out of those numbers, one eighty-seven and one eighty-two. You have to take Enoch's 65 years away, because when you total the total six numbers, it comes to seven hundred and thirty-one.
+Now hold on now.
+
+[01:50:09] Art Bell:  
+Seventy, sixty-five, one sixty-two, sixty-five,
+
+[01:50:10] Caller 31:  
+Okay, now out of those numbers,
+
+[01:50:12] Art Bell:  
+One eighty-seven and one eighty-two, yes.
+
+[01:50:13] Caller 31:  
+You have to take Enoch's 65 years away, because when you total the total six numbers, it comes to seven hundred and thirty-one.
 
 [01:50:22] Art Bell:  
 Yeah.

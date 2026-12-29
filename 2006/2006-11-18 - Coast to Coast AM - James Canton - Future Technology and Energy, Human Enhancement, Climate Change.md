@@ -25,7 +25,19 @@ It is indeed the stuff of nightmares, and until now, Hollywood thrillers. A huge
 
 An asteroid expert at Glasgow University said the best approach would be to land a device to dig into the object. You could then place something on the surface to eject material that would push the asteroid in the other direction. Mirrors, lights, even a paint job could change the way the asteroid absorbed light and heat just enough to shift its direction over 20 years or so. With less notice, which I'm sure we'd have, much less mankind could be forced to take more drastic measures, like setting off a massive explosion on or near the object to change its course. In 2005, NASA's Deep Impact mission, in fact, tested a different technique when it placed an object in the path of a comet. So you see, for some unaccounted - boy, I've been getting an awful lot of stories about this lately. I wonder if they have decided that Apophis or one other object that they haven't told us about yet is somehow on an Earth-like trajectory, and we are going to have to do something like this. I'm frankly very curious. I've just been getting story after story after story, and there's got to be a reason for that. Usually, when you begin getting a lot of stories like this, something is going on out there.
 
-All right, let's see if we can pick up a call before we get to the bottom of the hour. Brad in Sacramento, California, you're on the air. Hi. Hello. Hello. Hello, Brad. Okay, Brad. I guess you're not there. Daniel in Missouri. How about you?
+All right, let's see if we can pick up a call before we get to the bottom of the hour. Brad in Sacramento, California, you're on the air. Hi. Hello.
+
+[00:17:54] Caller 1 (Daniel):  
+Hello?
+
+[00:17:55] Art Bell:  
+Hello, Brad.
+
+[00:17:58] Caller 1 (Daniel):  
+Not me.
+
+[00:17:59] Art Bell:  
+Okay, Brad. I guess you're not there. Daniel in Missouri. How about you?
 
 [00:18:05] Caller 1 (Daniel):  
 Yes.
@@ -295,10 +307,28 @@ Huh?
 Invisible.
 
 [00:37:08] Caller 7 (Linda):  
-But it occurred to me, you know, if that, you know, if it could make humans invisible, could it be too far removed from having, you know, ghosts visible? You know, ghosts, shadow people. Yeah, that's just well. Food.
+But it occurred to me, you know, if that, you know, if it could make humans invisible, could it be too far removed from having, you know, ghosts visible? You know, ghosts, shadow people. Yeah, that's just, well -
+
+[00:37:22] Art Bell:  
+Well?
+
+[00:37:23] Caller 7 (Linda):  
+Food for thought for you.
 
 [00:37:23] Art Bell:  
-Now that's worth thinking about. I mean, if yes, if you could make humans invisible, then perhaps you would be in the realm of those that are now invisible to us, yes. Who knows?
+Yeah, that's worth thinking about. I mean, if yes, if you could make humans invisible -
+
+[00:37:26] Caller 7 (Linda):  
+Mm-hmm.
+
+[00:37:26] Art Bell:  
+Then perhaps you would be in the realm of -
+
+[00:37:28] Caller 7 (Linda):  
+Mm-hmm.
+
+[00:37:29] Art Bell:  
+Those that are now invisible to us, yes. Who knows?
 
 [00:37:32] Caller 7 (Linda):  
 Yeah, that's well. That's food for thought for you because I know that you know you could. More for me, you know, physics or whatever.
@@ -313,7 +343,7 @@ If I were invisible?
 Yep.
 
 [00:37:45] Caller 7 (Linda):  
-I haven't thought of it.
+I haven't the foggiest.
 
 [00:37:49] Art Bell:  
 Oh come on!
@@ -1105,8 +1135,20 @@ Yes. On May the 20th, 2003, Robert Felix said that there is a 100-mile-long stri
 [02:32:37] Art Bell:  
 Not necessarily, Olin. The typhoons that we have get here in pretty much the traditional way. Some of them have formed all the way off the west coast of Mexico, as typhoons tend to. They begin as hurricanes, of course, off the North American coast, and then they travel across the Pacific. Now, the reason they get to be so large, as compared to hurricanes, is because the Pacific is so much larger. In other words, they have a very great deal of ocean to travel across before they hit land here on the Asian continent. Now, many typhoons also begin very close by. For example, the one we had, the recent one we had, actually became a tropical storm and then became a typhoon in the space of about 24 hours. And it did that to the let's see, it would be to the east of the Philippine Islands, and then in just no time at all became a very, very large typhoon and slammed into the Philippines. So they can either form very close by or very far away off the Mexican coast is pretty typical. Now, as far as undersea volcanoes are concerned, I think it's been pretty well documented that the melting of the Arctic is due to a sort of a runaway process that has begun. In other words, as the world begins to warm, as we get more sunshine, the ice melts. Now, the ice has traditionally reflected sunlight, but as more ice melts, there is more water to absorb the sunlight instead of reflect it, and so the process begins a sort of an acceleration that feeds on itself. That's what the scientists are worried about-that we get a kind of a triggering point where it really gets going, and we're watching. I should say the scientists are watching all that very, very carefully. Let's go to the international line and say hello, Charlene from Calgary, Alberta.
 
-[02:34:46] Caller 20 (Charlene):  
-Hello, Art. And I'm so proud of you bringing upon to this world the much-needed radio talk show that we needed. So, having said that, I have a question, Art, and I have a few comments to follow. Shouldn't life be getting better, Art? You know, after all,
+[02:34:44] Caller 20 (Charlene):  
+Hello, Art. Hello, Art. And I'm so proud of you bringing upon to this world the much-needed radio talk show that we needed.
+
+[02:34:52] Art Bell:  
+Thank you.
+
+[02:34:52] Caller 20 (Charlene):  
+So, having said that, I have a question, Art.
+
+[02:34:56] Art Bell:  
+Sure.
+
+[02:34:56] Caller 20 (Charlene):  
+And I have a few comments to follow. Shouldn't life be getting better, Art? You know, after all,
 
 [02:35:02] Art Bell:  
 It should be, yes.
@@ -1121,4 +1163,4 @@ I'm not sure, Charlene. That's a great question, isn't it?
 It sure is, Art. And thank God for your talk show.
 
 [02:36:35] Art Bell:  
-You're very welcome. I don't think that we know. I really don't think that we know. It's like asking what is the purpose of life. And my guest, of course, was talking about the carrying capacity of the Earth. I think that really is the big question, and that's population. How much population can the Earth really support? Well, at some point, Mother Nature may have a word with us about that. I you know, mother Nature, somebody said, does not get angry. Mother Nature gets even, and there's really no evil intent in that. It's just that if there get to be too many of us, Mother Nature will figure something out. It may be something very small, like a little virus, or who knows what. This certainly deserves more conversation than we've been able to give it tonight. We'll be back tomorrow night. We'll have a good guest, Jim Bell. I like those Bells. So, from the other side of the world, see you tomorrow night. Good night.
+I don't - You're very welcome. I don't think that we know. I really don't think that we know. It's like asking what is the purpose of life. And my guest, of course, was talking about the carrying capacity of the Earth. I think that really is the big question, and that's population. How much population can the Earth really support? Well, at some point, Mother Nature may have a word with us about that. I you know, mother Nature, somebody said, does not get angry. Mother Nature gets even, and there's really no evil intent in that. It's just that if there get to be too many of us, Mother Nature will figure something out. It may be something very small, like a little virus, or who knows what. This certainly deserves more conversation than we've been able to give it tonight. We'll be back tomorrow night. We'll have a good guest, Jim Bell. I like those Bells. So, from the other side of the world, see you tomorrow night. Good night.

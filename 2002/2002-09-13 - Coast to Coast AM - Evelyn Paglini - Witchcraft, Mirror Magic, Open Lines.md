@@ -641,7 +641,7 @@ I would design a ritual that would attract to you the opportunities, colleagues,
 Well, okay, so then here we are. In achieving that goal, I would have to walk over quite a number of bodies. In other words, well, for my good fortune, somebody else who is expecting or hoping for that same good fortune would not have it.
 
 [00:53:58] Evelyn Paglini:  
-Correct. That is correct. It gives you the edge. It certainly does.
+Correct. That is correct. That gives you the edge. It certainly does.
 
 [00:54:04] Art Bell:  
 So, you know, arguably, then I, you know, I'm not sure that fits in with the pure godly way because you're going to go tromping over some people to get where you want to go, and there's going to be some negative effects.

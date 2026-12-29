@@ -1538,7 +1538,13 @@ Yeah, you know, even now, I wish that they would redo certain parts of it and te
 Do you find there are many people, for example, in America now, after having seen JFK, the movie, who are absolutely convinced because it was in the movie that's the way it happened?
 
 [01:33:14] Travis Walton:  
-Well, you know, because of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will. Right. Once I agreed to do this, you know, it was entirely their game.
+Well, you know, because of having a movie made about my own story, I've paid a little more attention to these things, and I've discovered that most movies about real life stories are more fictionalized than mine was. You very rarely get something that's going to you know make any attempt at that kind of accuracy. And you know, one thing I'd like to stress is that I had no legal power to enforce my will.
+
+[01:33:40] Art Bell:  
+Right.
+
+[01:33:40] Travis Walton:  
+Once I agreed to do this, you know, it was entirely their game.
 
 [01:33:45] Mike Rogers:  
 You do have to give the movie credit for one thing. Above all, it did allow the audience, the viewing audience, to live what we lived. Even though there were some departures, that it allowed the people to live what we lived through.

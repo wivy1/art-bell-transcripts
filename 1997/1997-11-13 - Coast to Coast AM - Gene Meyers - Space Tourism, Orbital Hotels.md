@@ -29,7 +29,7 @@ It's crap junk.
 Yeah, so it actually bursts into flame. The Air Force has taken some pretty dramatic footage of what this thing looks like as it's coming back. It looks just like a meteor bursting into flame, breaking up into pieces, and hitting the ocean at 12,000, 15,000 miles an hour, and it shatters and falls to the bottom of the sea.
 
 [00:10:51] Art Bell:  
-It's a junk.
+Piece of junk.
 
 [00:10:52] Gene Meyers:  
 Right. So when they were designing the shuttles back in the mid '70s, early mid seventies, the engineers looked at this thing and they said, "Geez, it's so big, and it's hollow, and the fuel that it's holding is odorless. It's not kerosene or something that would sort of sink into the walls." They said, "Why don't we leave these things in orbit when they're empty, and join a dozen of them together into a rigid-" that really looked very much like the space station in the movie 2001 or the station in the current Deep Space Nine television show. So if you put a dozen of these things in a ring, you'd be able to divide it up into three decks, just like a 747 is up by its nose, you know, where it has three floors.
@@ -368,10 +368,7 @@ That would be made up of two external tanks, sort of butted up against each othe
 It would be like spacewalking without the bulky suit.
 
 [00:50:27] Gene Meyers:  
-Right, right.
-
-[00:50:28] Gene Meyers:  
-You'd be able to sit up there, and because it wouldn't rotate, you could look down on the Earth. And the architect said, you know, we could have a sort of a map appear on the glass as the Earth was going beneath you. That would list all the names of the rivers and the countries and the borders and all that, and you could turn that on and off so you could look at the United States, you know, as a whole. Right. And you could flip on this map that would appear on the glass, you know, sort of a clear see-through version of it that would have all the states listed, and you could point out the towns, and that would be especially helpful as you went through the dark side of the earth, because then you could see the cities, and you know you'd know exactly what you were looking down on.
+Right, right. You'd be able to sit up there, and because it wouldn't rotate, you could look down on the Earth. And the architect said, you know, we could have a sort of a map appear on the glass as the Earth was going beneath you. That would list all the names of the rivers and the countries and the borders and all that, and you could turn that on and off so you could look at the United States, you know, as a whole. Right. And you could flip on this map that would appear on the glass, you know, sort of a clear see-through version of it that would have all the states listed, and you could point out the towns, and that would be especially helpful as you went through the dark side of the earth, because then you could see the cities, and you know you'd know exactly what you were looking down on.
 
 [00:51:13] Art Bell:  
 Oh man, I'm just drooling thinking about it.
@@ -404,7 +401,13 @@ So they would have actually had to put it in the official schedule, right? Crew,
 Uh huh. So these bigger external tank stations give you plenty of room to play around with those options, and also
 
 [00:53:35] Art Bell:  
-You'd have a cabin. I mean, oh sure, right?
+You'd have a cabin. I mean-
+
+[00:53:37] Gene Meyers:  
+Oh sure.
+
+[00:53:37] Art Bell:  
+Right?
 
 [00:53:38] Gene Meyers:  
 Yeah, right. You'd have a cabin that was if it was in the central column where the you know where there wouldn't be any gravity, you could have windows that could look down on the Earth or out at the Moon or watching other ships docking with the you know the station itself, which I would think in itself would be a very dramatic, romantic backdrop to any activities that went on.
@@ -989,10 +992,16 @@ And that's one of the things that we wanted to do with the original sponsorship 
 So this would be all private sector. It would generate.
 
 [01:49:29] Gene Meyers:  
-Yes.
+Oh yes.
 
 [01:49:29] Art Bell:  
-It would generate hundreds of thousands of jobs. It would give. Let me ask you this, Gene, and we've got to go to the phones. But I, you know, I'm dying here. If we committed to this, let us say a year from today, with a full commitment, we're going to head. We're going to do it. You have the companies in line. All of it done. How long before the first passengers would be launched?
+It would generate hundreds of thousands of jobs.
+
+[01:49:32] Gene Meyers:  
+Right.
+
+[01:49:33] Art Bell:  
+It would give. Let me ask you this, Gene, and we've got to go to the phones. But I, you know, I'm dying here. If we committed to this, let us say a year from today, with a full commitment, we're going to head. We're going to do it. You have the companies in line. All of it done. How long before the first passengers would be launched?
 
 [01:49:55] Gene Meyers:  
 The first habitable external tank could go up in about 18 months.
@@ -1759,8 +1768,11 @@ Where are you, sir?
 [02:54:06] Caller 8:  
 I am in Birmingham, Alabama.
 
-[02:54:08] Gene Meyers:  
+[02:54:08] Art Bell:  
 Right.
+
+[02:54:08] Gene Meyers:  
+Oh.
 
 [02:54:08] Caller 8:  
 I was wondering, Gene, if any of your efforts on this project take you to Huntsville, Alabama.
@@ -2078,10 +2090,16 @@ Yeah, I thought maybe they people might eventually want to go there just for the
 Yeah, a that's a real possibility. Some of the surgeons that I've spoken with at Harvard believe that that could be a you know a real possibility. Plus, I know you were running commercial a little while ago for weight loss products, and you know if the station's spinning at one rpm, everybody automatically weighs half as much. So I imagine it'd even be a market for that sort of thing.
 
 [03:13:51] Caller 15:  
-I think it would help eliminate arthritis because the gravity is pulling down on you,
+I think it would help eliminate arthritis because the gravity is pulling down on you and
 
-[03:13:56] Gene Meyers:  
-No question about hurting your joints, back problems. You know, there's a whole slew of medical things that, particularly the heart, because in zero g, the they found that the hearts of the astronauts that stayed on Skylab actually shrank by 10% because they had such little work to do.
+[03:13:56] Art Bell:  
+No question about it.
+
+[03:13:57] Caller 15:  
+Hurting your joints.
+
+[03:13:58] Gene Meyers:  
+Back problems. You know, there's a whole slew of medical things that, particularly the heart, because in zero g, the they found that the hearts of the astronauts that stayed on Skylab actually shrank by 10% because they had such little work to do.
 
 [03:14:13] Art Bell:  
 Really, really.

@@ -560,7 +560,13 @@ Yo, Jeff.
 When are you going to have Gene Meyers from Space Island Group back on? I think he's got some new announcements coming up. I believe he's working with some folks over in Washington.
 
 [00:42:32] Art Bell:  
-Oh, I think that's right. Turn your radio down, please. Yeah. I'd love to have Gene Meyers back on if he's got something really cooking.
+Oh, I think that's right. Turn your radio down, please.
+
+[00:42:36] Caller 11 (Jeff):  
+Yeah.
+
+[00:42:37] Art Bell:  
+I'd love to have Gene Meyers back on if he's got something really cooking.
 
 [00:42:41] Caller 11 (Jeff):  
 He does this time. I talked to him not too long ago, and it's truly amazing that I think his plan is the only one that links up pretty well with what our new NASA chief administrator wants, and that's a shuttle-derived heavy lift launch vehicle. Because this Delta IV they're making in my state, in Decatur, Alabama, that thing is a real dog of a rocket, and that's something that people aren't talking about much.

@@ -1844,13 +1844,22 @@ Well, well, sleeping on the back is one of the best ways to leave the body. When
 Well, that would probably explain it because I never sleep on my back.
 
 [02:22:41] Albert Taylor:  
-Right, right. And the paralysis that you had, I mean, all of that, is the symptom that you were disconnected from the physical. I don't know if you didn't want to go to school or not. I thought you were going to tell me that an asshole dog ate your homework or something like that.
+Right, right. And the paralysis that you had, I mean, all of that, is the symptom that you were disconnected from the physical. I don't know if you didn't want to go to school or not. I thought you were going to tell me that an astral dog ate your homework or something like that.
 
 [02:22:55] Caller 5 (Chris):  
 Ah. Okay. Well, thank you very much.
 
+[02:22:58] Albert Taylor:  
+Okay.
+
 [02:22:58] Art Bell:  
-Okay. You're welcome. It would be hard enough to explain, as he pointed out. Well, I was paralyzed. Yeah, right.
+You're welcome. It would be hard enough to explain, as he pointed out. Well, I was paralyzed.
+
+[02:23:04] Albert Taylor:  
+Mm-hmm.
+
+[02:23:05] Art Bell:  
+Yeah, right.
 
 [02:23:06] Albert Taylor:  
 But yeah, yeah, it's very difficult. I had a tough time trying to explain it to my doctor when I wanted to get her advice. And I didn't know if I didn't want to sound like I was paranoid by saying, "Hey, doctor, I'm worried about being paralyzed," or, "Doctor, I can't move at night." And she'll say, "Well, no one can after they fall asleep." So it's a very tough thing to describe to a person.
@@ -2051,7 +2060,13 @@ Well, I work at night.
 Oh, okay.
 
 [02:36:02] Caller 9 (David):  
-I wanted to know about the initial stage, right before leaving the body. I've felt this ever since I was really little. I felt like almost a Doppler effect, something coming towards me, and then as it passed, something leaving me, and it got really, really loud. You know, the vibration stage. Right. And I never knew what it was until I heard your previous program on the Art Bell show, and then I said, "Wow, this sounds a lot like what I what happened to me." But it happened so fast that I have no time to say, "Okay, settle down, just let it happen." It just happens, and it feels like I fly five feet out of the air and then smack right back down on the ground, and I feel like my arms and legs are everywhere. But then when I look around, you know, my arms are at my side and my legs are straight out, and I'm on my back like I was, you know, originally. And I, you know, I want to be able to have some control so I can let it happen. And I, you know, I've even, you know, when I was little and had sleepovers, and you know, my friend next to me, I said, "Hey, did you see that, or did you feel that? Did you see me fly up in the air?" And he's looking at me like, "What's wrong with you?" And you know, it's something I knew was happening.
+I wanted to know about the initial stage, right before leaving the body. I've felt this ever since I was really little. I felt like almost a Doppler effect, something coming towards me, and then as it passed, something leaving me, and it got really, really loud. You know, the vibration stage.
+
+[02:36:23] Albert Taylor:  
+Right.
+
+[02:36:24] Caller 9 (David):  
+And I never knew what it was until I heard your previous program on the Art Bell show, and then I said, "Wow, this sounds a lot like what I what happened to me." But it happened so fast that I have no time to say, "Okay, settle down, just let it happen." It just happens, and it feels like I fly five feet out of the air and then smack right back down on the ground, and I feel like my arms and legs are everywhere. But then when I look around, you know, my arms are at my side and my legs are straight out, and I'm on my back like I was, you know, originally. And I, you know, I want to be able to have some control so I can let it happen. And I, you know, I've even, you know, when I was little and had sleepovers, and you know, my friend next to me, I said, "Hey, did you see that, or did you feel that? Did you see me fly up in the air?" And he's looking at me like, "What's wrong with you?" And you know, it's something I knew was happening.
 
 [02:37:24] Albert Taylor:  
 It's a sensation that you felt, but it was not a visual sensation or something someone else could see.

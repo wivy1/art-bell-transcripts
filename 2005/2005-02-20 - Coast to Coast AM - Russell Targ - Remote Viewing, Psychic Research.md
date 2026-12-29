@@ -580,7 +580,13 @@ It's career-limiting.
 All right, Russell. Here's a really important question for you. If there had been a team of remote viewers, good ones, scanning, is it possible for such a thing? In other words, can you have a team devoted to doing nothing other than scanning for major, imminent, gigantic, perhaps even preventable things, events that are going to happen?
 
 [00:55:39] Russell Targ:  
-Absolutely, Paul Smith talks about this in his new book, where he Paul Smith is one of the leaders of the Fort Meade remote viewing program during the Cold War. He describes that during his training, his monitor, his remote viewing monitor, said, "Now I have a different task for you. Tell me what's the next important thing that we're going to be dealing with here in Army Intelligence."
+Absolutely.
+
+[00:55:40] Art Bell:  
+The answer is yes.
+
+[00:55:40] Russell Targ:  
+Paul Smith talks about this in his new book, where he Paul Smith is one of the leaders of the Fort Meade remote viewing program during the Cold War. He describes that during his training, his monitor, his remote viewing monitor, said, "Now I have a different task for you. Tell me what's the next important thing that we're going to be dealing with here in Army Intelligence."
 
 [00:56:11] Art Bell:  
 Uh huh.

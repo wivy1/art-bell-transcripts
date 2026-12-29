@@ -79,7 +79,19 @@ Yeah, I know. I have the same emotional feeling about it. But you know, that is 
 Okay, the reason that I said that was so that you would understand that I am not a bleeding heart liberal. Hello.
 
 [00:25:47] Art Bell:  
-I. Okay. Hello. What? Yeah. I know. I understand what you're saying.
+I-
+
+[00:25:47] Caller 2 (Stu):  
+Okay.
+
+[00:25:47] Art Bell:  
+Hello what?
+
+[00:25:48] Caller 2 (Stu):  
+So-
+
+[00:25:48] Art Bell:  
+Yeah, I know. I understand what you're saying.
 
 [00:25:51] Caller 2 (Stu):  
 Okay. And I disagree with you. I think that the reason and the reason that I disagree with you is not the reasons that you have given about the death penalty, but the one thing that causes me to think that we should not have the death penalty in this case is the fact that our judicial system is so flawed, and there have been many instances in which innocent men have been put on death row, and you see the jury.
@@ -88,10 +100,22 @@ Okay. And I disagree with you. I think that the reason and the reason that I dis
 How many? All they did. How many? How many innocent men can you name that have been executed? I, I'm giving. I'll give you the airtime now.
 
 [00:26:36] Caller 2 (Stu):  
-I do know that there have been many who
+But I do know that there have been
+
+[00:26:37] Art Bell:  
+See-
+
+[00:26:37] Caller 2 (Stu):  
+Many who-
 
 [00:26:38] Art Bell:  
-Look who have. But look, look, look, no, no, no. You're not pointing out a flaw in the justice system. You're pointing out how it works. If, in other words, if somebody is removed from death row because they were incorrectly convicted of a capital crime, that means the system works.
+Look, look-
+
+[00:26:38] Caller 2 (Stu):  
+Who have. But what I'm saying-
+
+[00:26:39] Art Bell:  
+Look, look, look, no, no, no. You're not pointing out a flaw in the justice system. You're pointing out how it works. If, in other words, if somebody is removed from death row because they were incorrectly convicted of a capital crime, that means the system works.
 
 [00:26:56] Caller 2 (Stu):  
 Okay. Well, I think I stated that rather clumsily. What I really meant was
@@ -1019,7 +1043,13 @@ Paul, I want to ask her a couple of questions.
 Go ahead,
 
 [01:28:44] Art Bell:  
-Carol. Did you were you party when Tim was talking about having his head cryogenically preserved?
+Carol.
+
+[01:28:44] Carol Rosin:  
+Mm-hmm.
+
+[01:28:45] Art Bell:  
+Did you- were you party when Tim was talking about having his head cryogenically preserved?
 
 [01:28:52] Carol Rosin:  
 Oh sure, he talked about it for years actually, and not just his head, but his whole body was in the process, was going to be part of the process. At one point, one day he took me into his house, and I think a lot of people actually believed it. And he had a little refrigerator sitting in the back room, and he would take people in. It had a helmet in it, and he would tell people with his sense of humor that this is where they were going to preserve his head for the cryogenics process, for the freezing process, and I think a lot of people actually believed it, but it was part of Timothy's sense of humor. There was a part, though, where he was very serious about doing it. I mean, this was something he was recommending to people, and even at the end, he said that although it wasn't for him, and he made the statement very clearly to a lot of members of the media and to myself. I spent all night with him. I was the all night shift for the last few months of his death, so he talked about it a lot. But he had absolutely committed to not doing it. He wanted no part of it at the end, and there was no question with anyone in the house that that was in fact his choice.
@@ -1816,7 +1846,13 @@ Look, you're opposed to the death penalty because of karmic reasons, that is tha
 Well, yes, because of.
 
 [02:21:52] Art Bell:  
-Do you believe in reincarnation? Most people who believe in karma do. You do, huh?
+Do you believe in reincarnation? Most people who believe
+
+[02:21:55] Caller 12 (Nick):  
+Yes.
+
+[02:21:55] Art Bell:  
+In karma do. You do, huh?
 
 [02:21:56] Caller 12 (Nick):  
 Yes, I do.
@@ -2023,7 +2059,7 @@ I am an anti-death penalty person.
 Turn your radio off, please.
 
 [02:29:45] Caller 18 (Richard):  
-I certainly.
+I certainly will.
 
 [02:29:46] Art Bell:  
 Or you get radio death penalty, and that's not good.
@@ -2478,10 +2514,22 @@ Hi, Marty. How are you?
 All right.
 
 [02:58:40] Art Bell:  
-Marty, turn your radio on.
+Marty, turn your radio off.
 
 [02:58:42] Caller 23 (Marty):  
-Yeah, I hit the remote, but the batteries weren't that great. I guess. I guess. You know what amazes me the most about the pictures on the internet?
+Yeah, I hit the remote, but the batteries weren't that great, I guess.
+
+[02:58:45] Art Bell:  
+I guess.
+
+[02:58:45] Caller 23 (Marty):  
+You know what amazes me the most?
+
+[02:58:47] Art Bell:  
+What?
+
+[02:58:47] Caller 23 (Marty):  
+About the pictures on the internet?
 
 [02:58:48] Art Bell:  
 What?
@@ -3066,7 +3114,13 @@ Hello.
 Hey.
 
 [03:19:06] Art Bell:  
-Hey. What's going on? You at the moment.
+Hey.
+
+[03:19:07] Caller 32:  
+What's going on?
+
+[03:19:08] Art Bell:  
+You at the moment.
 
 [03:19:10] Caller 32:  
 Excellent.

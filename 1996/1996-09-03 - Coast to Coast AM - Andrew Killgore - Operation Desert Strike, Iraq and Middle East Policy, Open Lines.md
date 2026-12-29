@@ -2975,10 +2975,10 @@ Yes, sir.
 I heard a report. I've given up on listening to American news. As a matter of fact, I listen to American news through Canada, and I was listening to Channel Africa Radio South Africa three nights ago.
 
 [03:12:30] Art Bell:  
-Right.
+Right. Right.
 
-[03:12:31] Caller 35:  
-Right. A little after 3 in the morning, about 3:15 a.m. through CBC.
+[03:12:32] Caller 35:  
+A little after 3 in the morning, about 3:15 a.m. through CBC.
 
 [03:12:37] Art Bell:  
 Right.

@@ -506,7 +506,19 @@ Well, the dowsers also had reactions on each one of these lines that I'm referri
 Well, or there is an energy source replenishing the field.
 
 [00:34:00] Art Bell:  
-Boy, I don't know what would do that, Richard. Hyperspatial physics, particularly after the fact. That's outrageous. That's really outrageous news. Yes.
+Boy, I don't know what would do that, Richard.
+
+[00:34:02] Richard C. Hoagland:  
+Hyperdimensional physics.
+
+[00:34:03] Art Bell:  
+You know, particularly after the fact. That's outrageous.
+
+[00:34:06] Richard C. Hoagland:  
+Isn't that cool?
+
+[00:34:06] Art Bell:  
+That's really outrageous news. Yes.
 
 [00:34:08] Richard C. Hoagland:  
 Now keep in mind that Colin is a certified electrical engineer. This is right up his alley.

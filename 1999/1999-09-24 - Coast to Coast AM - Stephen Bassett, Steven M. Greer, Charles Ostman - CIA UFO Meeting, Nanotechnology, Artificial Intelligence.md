@@ -505,7 +505,7 @@ Well, this let me see if I can throw in some more variables. For instance, in th
 Machines that think, yes or no?
 
 [00:58:07] Charles Ostman:  
-Yes.
+Yes. And let me-
 
 [00:58:08] Art Bell:  
 Yes. All right. Well then, hold on, hold on. We're at the bottom of the hour. That's a yes. Machines that think now. So maybe the advertising that says it's thinking, maybe that's true. We'll be right back.
@@ -1732,10 +1732,10 @@ I'm sorry, couldn't quite hear that last part. I'm sorry.
 We have subcellular computers.
 
 [02:36:53] Charles Ostman:  
-That is true. There's a whole the world that I'm really particularly enamored of myself is biological computing, which we haven't even talked about yet. But thanks for bringing it up, because the ability to marry biological components, including DNA, to some kind of a structured lattice or a scaffold or a chip surface, and then be able to manipulate their behaviors in some way, or use them as a kind of a computational device, that is exactly where things are going. And just to kind of toss in a little anecdotal reference, at Carnegie Mellon about a year and a half ago, there was an experiment. There were a couple of grad students actually, Dr. Adleman, who is one of the founders of DNA computing as a general science, have been away on sabbatical or something, and his two grad students decided to hack the NSA code for the what was then the I think 58-bit code that was supposed to be the most secure code for all the NSA-approved encryption systems and so on. Supposedly, according to NSA owned published literature, it would be 10,000 years of a thousand teraflops contiguous computing to break the code, et cetera, et cetera. They broke it in 17 weeks using DNA. Now, to put it very mildly, the guys in black, as they're called, showed up and they weren't really nasty about it, but they just said, "We're very interested. We'd like to see more how this is done." Now, there's actually an institute funded by the NSA with those two grad students and a whole bunch of other folks who are now creating DNA systems for encryption. Wow.
+That is true. There's a whole the world that I'm really particularly enamored of myself is biological computing, which we haven't even talked about yet. But thanks for bringing it up, because the ability to marry biological components, including DNA, to some kind of a structured lattice or a scaffold or a chip surface, and then be able to manipulate their behaviors in some way, or use them as a kind of a computational device, that is exactly where things are going. And just to kind of toss in a little anecdotal reference, at Carnegie Mellon about a year and a half ago, there was an experiment. There were a couple of grad students actually, Dr. Adleman, who is one of the founders of DNA computing as a general science, have been away on sabbatical or something, and his two grad students decided to hack the NSA code for the what was then the I think 58-bit code that was supposed to be the most secure code for all the NSA-approved encryption systems and so on. Supposedly, according to NSA owned published literature, it would be 10,000 years of a thousand teraflops contiguous computing to break the code, et cetera, et cetera. They broke it in 17 weeks using DNA. Now, to put it very mildly, the guys in black, as they're called, showed up and they weren't really nasty about it, but they just said, "We're very interested. We'd like to see more how this is done." Now, there's actually an institute funded by the NSA with those two grad students and a whole bunch of other folks who are now creating DNA systems for encryption.
 
-[02:38:22] Art Bell:  
-Hey, Charles, do you have a book out?
+[02:38:21] Art Bell:  
+Wow. Hey, Charles, do you have a book out?
 
 [02:38:24] Charles Ostman:  
 Actually, I was in the midst of getting a book published, but believe it or not, I was approached by some film people, and I'm under unbelievably robust limitations, I cannot talk about it except to say that if this all happens, you'll see this next year, maybe. And I was actually about to really release this book because it was sort of like a companion to your book in a way. It talks about convergence, talks about technologies, societal systems, economics, somewhat in a very loose way, in the way that James Burke back annotates his five centuries of history through his Connections series, and he does a wonderful job. I would not want to compare myself to James Burke. He's a master of the art form.

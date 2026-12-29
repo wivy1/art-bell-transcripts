@@ -2275,7 +2275,13 @@ Sure agree with that.
 Oh yeah, definitely. And can't believe I got on right after Charlie Liberal. Wow, how did that guy get on so often?
 
 [01:55:14] Art Bell:  
-Ah, it's called dialing, dialing and dialing and dialing and dialing and having a nice bank of government phones with which to dial. Remember, when you hear Charlie, those are your taxpayer dollars at work.
+Ah, it's called dialing, dialing and dialing and dialing and dialing and having a nice bank of government phones with which to dial. Remember, when you hear Charlie,
+
+[01:55:27] Caller 32 (John):  
+Uh-huh.
+
+[01:55:27] Art Bell:  
+Those are your taxpayer dollars at work.
 
 [01:55:29] Caller 32 (John):  
 Yeah.

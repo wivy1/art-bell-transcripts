@@ -1713,7 +1713,13 @@ Sir, you're wrong about that. You're absolutely wrong. Yes, you are.
 I'm not wrong. I spoke to this guy personally.
 
 [01:33:30] Art Bell:  
-No, no, no, no. You are wrong. No. At no- I'm telling you now, you're wrong because I did the program. At no time did he ever say that he worked at Lockheed. That was his background. That's always been his background.
+No, no, no, no. You are wrong.
+
+[01:33:32] Caller 4:  
+No.
+
+[01:33:32] Art Bell:  
+At no- I'm telling you now, you're wrong because I did the program. At no time did he ever say that he worked at Lockheed. That was his background. That's always been his background.
 
 [01:33:43] Albert Taylor:  
 Haven't changed.
@@ -2439,7 +2445,19 @@ Sure.
 All right, then I'm going to hold you through the break. Stay right there. And Doctor Albert Taylor and our caller, you are back on the air, ma'am.
 
 [02:03:30] Caller 13 (Kelly):  
-Wonderful. Like I was saying, you know, I've seen objects and rooms that I've astrally traveled into that I couldn't have possibly known were there, and other incidents happened where it was really clear to me that it wasn't just something in my mind, like a dream that seemed real. It was actually like I was physically leaving my body somehow. Right. And I've done this with people before, and so that also kind of proved it to me. One thing that kind of concerned me, though, was that something that you said about the astral sex thing a little while ago, about the fact that novices, you know, tend to have experiences like that and so forth. And while I mean, I wouldn't say that I've been doing this my whole life.
+Wonderful. Like I was saying, you know, I've seen objects and rooms that I've astrally traveled into that I couldn't have possibly known were there, and other incidents happened where it was really clear to me that it wasn't just something in my mind, like a dream that seemed real. It was actually like I was physically leaving my body somehow.
+
+[02:03:50] Albert Taylor:  
+Right.
+
+[02:03:51] Caller 13 (Kelly):  
+And I've done this with people before, and so that also kind of proved it to me.
+
+[02:03:57] Albert Taylor:  
+Mm-hmm.
+
+[02:03:58] Caller 13 (Kelly):  
+One thing that kind of concerned me, though, was that something that you said about the astral sex thing a little while ago, about the fact that novices, you know, tend to have experiences like that and so forth. And while I mean, I wouldn't say that I've been doing this my whole life.
 
 [02:04:15] Art Bell:  
 Novices, I think he said, tend to opt to try to have those kinds of experiences.
@@ -2921,7 +2939,13 @@ Well, I have run into I've created astral forms or thought forms that have hit m
 If one spirit though could help you, why couldn't a spirit hurt you?
 
 [02:29:34] Albert Taylor:  
-Well, hurt only in the sense if you believe it. Because what happens is that you're not on uneven ground with them. You're very much on even ground with them, and matter of fact, you maybe have a little edge over them. Yeah, I know. But if you don't know that, then you tend to maybe bend, and then they can take advantage of it.
+Well, hurt only in the sense if you believe it. Because what happens is that you're not on uneven ground with them. You're very much on even ground with them, and matter of fact, you maybe have a little edge over them.
+
+[02:29:46] Art Bell:  
+Yeah, I know, but they-
+
+[02:29:47] Albert Taylor:  
+But if you don't know that, then you tend to maybe bend, and then they can take advantage of it.
 
 [02:29:53] Art Bell:  
 Yeah, but they might have luggage with stickers from all over the cosmos on it, while you're just out there fresh and new, and you could get suckered in.
@@ -2939,7 +2963,19 @@ Hi.
 Hi.
 
 [02:30:19] Caller 19:  
-Yes, Doctor Taylor, I purchased your book about a year ago, Soul Traveler, and thoroughly enjoyed it. Okay. And I am a second initiate in Eckankar. Okay. So I enjoyed your references to going to the Los Angeles seminar some time ago and making the reference that the people in Eckankar did not say they had a soul, but said they were soul.
+Yes, Doctor Taylor, I purchased your book about a year ago, Soul Traveler, and thoroughly enjoyed it.
+
+[02:30:24] Albert Taylor:  
+Ah.
+
+[02:30:24] Caller 19:  
+And I am a second initiate in Eckankar.
+
+[02:30:27] Albert Taylor:  
+Uh-huh.
+
+[02:30:27] Caller 19:  
+So I enjoyed your references to going to the Los Angeles seminar some time ago and making the reference that the people in Eckankar did not say they had a soul, but said they were soul.
 
 [02:30:38] Albert Taylor:  
 Mm-hmm.

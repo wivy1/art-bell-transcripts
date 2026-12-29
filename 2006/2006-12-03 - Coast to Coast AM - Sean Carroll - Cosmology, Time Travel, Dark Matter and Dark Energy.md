@@ -432,13 +432,13 @@ Uh huh. So
 We're talking about something, you know, it's powerful by microscopic standards, but the black holes you'd be creating are less than a trillionth of a gram in mass.
 
 [00:56:24] Art Bell:  
-You're talking about the ones that CERN might make. CERN,
+You're talking about the ones that CERN might make.
 
 [00:56:26] Sean Carroll:  
-Yeah.
+At CERN, yeah.
 
 [00:56:27] Art Bell:  
-Okay.
+Uh-huh, okay.
 
 [00:56:28] Sean Carroll:  
 Yeah.

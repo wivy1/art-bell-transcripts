@@ -728,7 +728,19 @@ So
 That's as dead as you're ever going to get. That's what it feels like to be dead. So if that's what it feels like, and it was a wonderful experience, then that should take a little bit of the fear out of death.
 
 [00:51:51] Art Bell:  
-Well, I've always said sleep is a little slice of death. Mm-hmm. Yeah, but
+Well, I've always said sleep is a little slice of death.
+
+[00:51:54] Albert Taylor:  
+Mm-hmm.
+
+[00:51:55] Art Bell:  
+Yeah.
+
+[00:51:55] Albert Taylor:  
+Mm-hmm.
+
+[00:51:55] Art Bell:  
+But-
 
 [00:51:58] Albert Taylor:  
 I think it's wonderful, Art, to talk about it for so very long. I think we've been talking about this for almost two years now.
@@ -1133,7 +1145,13 @@ Yeah. That's I've had that too. Right. I've got to explain to everybody that wha
 Yeah. You detached completely.
 
 [01:24:35] Art Bell:  
-Yeah. I really did. Yeah. I absolutely did. And this acceleration that I felt, more accurately, I didn't feel it.
+Yeah. I really did.
+
+[01:24:37] Albert Taylor:  
+Yeah.
+
+[01:24:37] Art Bell:  
+I absolutely did. And this acceleration that I felt, more accurately, I didn't feel it.
 
 [01:24:45] Albert Taylor:  
 Like I wrote in my book, no train, plane, or vehicle that we've made to travel as fast as I was traveling.

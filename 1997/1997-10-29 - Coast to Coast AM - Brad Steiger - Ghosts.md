@@ -623,7 +623,19 @@ I see. Yes, I wanted to clarify that because having had the second experience, I
 When I said I put, and I was going to say I hadn't had that experience yet, I didn't know if you remembered that or not.
 
 [01:02:30] Art Bell:  
-I remembered that. I'll have you tell that story because a lot haven't heard it. But why do you think? And of course, when manifestations occur, even when you don't put your hand in them, there are many, many, many zillions of reports of cold spots. Why do you think? Why do you think the cold?
+I remembered that. I'll have you tell that story because a lot haven't heard it. But why do you think? And of course, when manifestations occur, even when you don't put your hand in them,
+
+[01:02:40] Brad Steiger:  
+Mm-hmm.
+
+[01:02:41] Art Bell:  
+there are many, many, many zillions of reports of cold spots.
+
+[01:02:45] Brad Steiger:  
+Yeah. Yeah.
+
+[01:02:45] Art Bell:  
+Why do you think? Why do you think the cold?
 
 [01:02:48] Brad Steiger:  
 I don't know, but that in my experience that has been true. And when I'm investigating, I always look for the cold spot. That seems to be a sure sign of a spirit presence, spirit manifestation, is the cold that comes, and certainly, as I said, it was like sticking my hand into a snowman or something. And in fact, that's pretty much the way it sounded. It felt, sounded. I was just a slip. There was really no sound. There was no sound with any of this. Again, people claimed. Several people there said they heard voices, but it was like a babble of voices. And I've heard that in haunted houses. We have that in the house we're living in currently, as a matter of fact.
@@ -782,7 +794,19 @@ Well, and I guess my totem animal is the canine, the wolf, the dog. And I had a 
 Oh yes.
 
 [01:21:51] Brad Steiger:  
-We went to this one particular area deep in the heart of Machu Picchu, and we set up candles and we're having a very beautiful little ceremony, and prayers and blessings. And all of a sudden, a wind came out of nowhere, blew all the. Los Angeles policemen who saw very clearly and began to become very frightened of large entities, ancient entities. Once again, Art, came over the entire group. It was cold. This wind came, and then from nowhere appears four dogs and begin to bark and drive these entities back into the darkness. Huh? And I had when I was a little boy, I had my bacon really saved. Two dogs materialized and drove it away up a tree, and there were no such dogs around or in that area. And after that, they disappeared. So I feel strongly that my guardians and my guides can assume that form when necessary. But they drove the entities back. It was an incredible experience, absolutely incredible. I know the people, the hand. It was just maybe a dozen Those people. The still the fear of finding our way back out of the ruins. The flashlights is as if they're again. The energy was totally taken from them. It was very dark. We had and I know everyone just kind of clung together in a line. But the dogs all the way back to the main gate where they let tourists come in and then they were gone.
+We went to this one particular area deep in the heart of Machu Picchu, and we set up candles and we're having a very beautiful little ceremony, and prayers and blessings. And all of a sudden, a wind came out of nowhere, blew all the. Los Angeles policemen who saw very clearly and began to become very frightened of large entities, ancient entities. Once again, Art, came over the entire group. It was cold. This wind came, and then from nowhere appears four dogs
+
+[01:22:35] Art Bell:  
+Uh-oh.
+
+[01:22:36] Brad Steiger:  
+and begin to bark and drive these entities back into the darkness.
+
+[01:22:43] Art Bell:  
+Huh.
+
+[01:22:45] Brad Steiger:  
+And I had when I was a little boy, I had my bacon really saved. Two dogs materialized and drove it away up a tree, and there were no such dogs around or in that area. And after that, they disappeared. So I feel strongly that my guardians and my guides can assume that form when necessary. But they drove the entities back. It was an incredible experience, absolutely incredible. I know the people, the hand. It was just maybe a dozen Those people. The still the fear of finding our way back out of the ruins. The flashlights is as if they're again. The energy was totally taken from them. It was very dark. We had and I know everyone just kind of clung together in a line. But the dogs all the way back to the main gate where they let tourists come in and then they were gone.
 
 [01:23:41] Art Bell:  
 It's interesting that you should mention a policeman because I get literally every day emails. I get through them all, but without identifying anybody, which I would never do for their own protection. Right. I get a disproportionate number of emails and letters from law officers all across the country, in cities all across the country, who have had all kinds of strange paranormal experiences, which they're willing to describe to me. But inevitably, at the end, please, Art, you know, I've got a career; I really can't talk about this publicly. I've heard just about everything described, and they have a disproportionately large number of these experiences.
@@ -1916,7 +1940,13 @@ Oh my! Into the air?
 Into the air. Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
 
 [02:40:02] Art Bell:  
-Yeah. In other words, here we don't have a loop going around. Right. Right. We have somebody getting lifted into the air. We have banging up steps. We have doors shutting. This is real world scary stuff.
+Yeah. In other words, here we don't have a loop going around.
+
+[02:40:07] Brad Steiger:  
+Right. Right.
+
+[02:40:08] Art Bell:  
+We have somebody getting lifted into the air. We have banging up steps. We have doors shutting. This is real world scary stuff.
 
 [02:40:15] Brad Steiger:  
 Yes. So first of all, then we have an intelligence that's is going to. Okay, you want to mess with my room? I'll close you in it. That's resisted, and then I obviously threw down the gauntlet, came after me. Everyone else

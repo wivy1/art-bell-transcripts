@@ -344,7 +344,7 @@ It was somewhere between five and ten missiles that we lost that day.
 All right. Did they go offline simultaneously, one after the other? Over what kind of period of time can you?
 
 [00:14:12] Robert Salas:  
-Yeah, a very short period of they they started shutting down sequentially, not not not numerically sequentially, but one right after another.
+Yeah, in a very short period of time. They, they, they started shutting down sequentially, not not not numerically sequentially, but one right after another.
 
 [00:14:25] Art Bell:  
 Wow. And how reliable generally are those missiles? I mean, in the rest of the time that you were there, how frequently would a missile shut down?
@@ -583,7 +583,13 @@ Sightings.
 And that should be aired probably around the first part of next year.
 
 [00:32:18] Art Bell:  
-Ah, so we're out ahead of Sightings. Good. Listen, the documents that you got back from the Freedom of Information request that you made-right-are those available?
+Ah, so we're out ahead of Sightings. Good. Listen, the documents that you got back from the Freedom of Information request that you made?
+
+[00:32:30] Robert Salas:  
+Right.
+
+[00:32:31] Art Bell:  
+Are those available?
 
 [00:32:33] Robert Salas:  
 Well, I've got the documents. I could send you a copy.

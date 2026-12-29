@@ -2567,10 +2567,22 @@ But he has all the normal urges of a man, right?
 Of course.
 
 [01:58:57] Art Bell:  
-So you would assume that he has a relationship, at least at some shallow level, with women. If a man in black would utter to a woman what he does for a living, and she had knowledge of this, right? What would happen to her?
+So you would assume that he has a relationship, at least at some shallow level, with women. If a man in black would utter to a woman what he does for a living, and she had knowledge of this.
+
+[01:59:11] Caller 19:  
+Right.
+
+[01:59:11] Art Bell:  
+What would happen to her?
 
 [01:59:13] Caller 19:  
-Well, if they, if I mean, they don't. I mean, constantly monitors. I assume everything would be okay, unless it was a plant, you know, to test our loyalty. They do. I mean, you know, with the current woman I am in love with, and I've had children with. I mean, I waited years and years. I mean, you know, it's not paranoia. It's more of, you know, I'm not going to get this person involved in what I do if I know it's going to hurt her in any way. And I mean, I'm sure. I mean, you have found a woman, and that you are, you know, a soulmate.
+Well, if they, if I mean, they don't. I mean, constantly monitor us, I assume everything would be okay, unless it was a plant, you know, to test our loyalty.
+
+[01:59:24] Art Bell:  
+They do.
+
+[01:59:24] Caller 19:  
+But I mean, you know, with the current woman I am in love with, and I've had children with. I mean, I waited years and years. I mean, you know, it's not paranoia. It's more of, you know, I'm not going to get this person involved in what I do if I know it's going to hurt her in any way. And I mean, I'm sure. I mean, you have found a woman, and that you are, you know, a soulmate.
 
 [01:59:44] Art Bell:  
 Yes. Yes, indeed.
