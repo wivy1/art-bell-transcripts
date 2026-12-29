@@ -2692,7 +2692,7 @@ Yes,
 In the flaw of the human condition, there is the awful, awful conundrum that men and women, for reasons that border on the insane-in fact, they are insane-go to war with each other again and again and again. Who is to say, in terms of Mike's perspective of the gap between Genesis 1 and Genesis 1:1, that somewhere in that gap Mars falls, and it in fact is after a fall; it's after a decrease of enlightenment; it's after a proximity to the Godhead, and that our problems can be looked at from a totally new perspective with totally new solutions based on greater insight, if we only encompass the insight.
 
 [02:27:43] Michael Heiser:  
-We should, Richard.
+We should, Richard, we should bring in-
 
 [02:27:44] Art Bell:  
 I like that answer. You should run for the governor of California. Go ahead, Mike.

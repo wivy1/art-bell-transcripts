@@ -500,7 +500,7 @@ Well, the climate model critics who I wouldn't say they were correct, except tha
 It split and stopped. Yes.
 
 [00:51:00] John Hogue:  
-Yeah, and this is this is significant, far more significant than Iraq or Anna Nicole Smith or anything else that seems to focus our attention, because it means the very world that we live in and on is becoming undermined, and we are we are have no other place to go, and this is far more significant than any of the problems we have politically or socially, and you know just the for instance just the simple reality that as many prophecies that I've studied and talked with you since the 1994 we've been bandying back and forth prophecies, many prophecies from all over the cultures and histories of mankind that collectively foresee a rise in the Earth's oceans, and you know it. If you have a rise of even several feet, if you have a rise of 10 feet, that means all the ports are inundated. That means the ships cannot unload their cargos. That means a complete disruption of the food flow of the world.
+Yeah, and this is significant, far more significant than Iraq or Anna Nicole Smith or anything else that seems to focus our attention, because it means the very world that we live in and on is becoming undermined, and we are we are have no other place to go, and this is far more significant than any of the problems we have politically or socially, and you know just the for instance just the simple reality that as many prophecies that I've studied and talked with you since the 1994 we've been bandying back and forth prophecies, many prophecies from all over the cultures and histories of mankind that collectively foresee a rise in the Earth's oceans, and you know it. If you have a rise of even several feet, if you have a rise of 10 feet, that means all the ports are inundated. That means the ships cannot unload their cargos. That means a complete disruption of the food flow of the world.
 
 [00:52:13] Art Bell:  
 All of that, yeah,
@@ -623,10 +623,10 @@ Okay, let me ask you this, John. You gave us the range of possibilities for Iran
 Probably not even that far. When I tune into it, they're having all kinds of problems with their centrifuges. This this is why they are. The other thing too is that time is not on the side of Ahmadinejad and the Ayatollah Khomeini and the guardians of the Islamic Revolution. They are not succeeding in fulfilling the domestic needs of Iranians, they are also in a situation that has to be addressed: is that they may actually be seeking nuclear civilian reactors because Iran is past peak in its oil production. In the time that's going to take them to build an alternative energy source like nuclear power in the next 10 to 15 years, that can run the country by that time, Iran might not be exporting enough oil to survive economically. It's a factor that is involved in it. That doesn't mean they aren't going to do exactly what Israel did back in 1956 with their own reactors.
 
 [01:24:41] Art Bell:  
-Of course,
+Of course.
 
 [01:24:43] John Hogue:  
-And, and why not? I am,
+And why not? I am-
 
 [01:24:46] Art Bell:  
 And then there's their rhetoric. I mean, listen to what they're saying, John. They're making every bit of noise they can, throwing out anybody who would inspect, saying they're going as fast as they can. So whatever the reality is, perhaps it is as you say, and they're hardly anywhere at all.

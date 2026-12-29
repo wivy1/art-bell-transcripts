@@ -547,10 +547,10 @@ Yes.
 Of December 15, I think it was.
 
 [00:37:55] Art Bell:  
-Was it? Oh,
+Was it?
 
 [00:37:56] Caller 7 (Tim):  
-My wife and I were lying in bed, and oh, it just gave us all the EDD.
+Oh, my wife and I were lying in bed, and oh, it just gave us all the EDD.
 
 [00:38:01] Art Bell:  
 I know.
@@ -1220,16 +1220,40 @@ Where are you from?
 From- I'm from Zenith.
 
 [01:02:17] Art Bell:  
-Zenith. Right. Well, look, I had somebody else here who wanted to interview you, Zenith. Right. That's not the name of your trucking company, is it?
+Zenith.
+
+[01:02:18] Caller 15:  
+Right.
+
+[01:02:19] Art Bell:  
+Well, look, I had somebody else here who wanted to interview you, Zenith.
+
+[01:02:22] Caller 15:  
+Right.
+
+[01:02:22] Art Bell:  
+That's not the name of your trucking company, is it?
 
 [01:02:24] Caller 15:  
 No.
 
 [01:02:25] Art Bell:  
-No. It's a planet. All right. Oh, it's a planet. All right, caller. What would you want to ask the man from? Excuse me, the alien truck driver from Zenith.
+No. All right.
+
+[01:02:25] Caller 15:  
+It's a planet.
+
+[01:02:26] Art Bell:  
+All right. Oh, it's a planet. All right, caller. What would you want to ask the man from? Excuse me, the alien truck driver from Zenith.
 
 [01:02:34] Caller 13:  
-Yeah, I'd just like to know his thoughts on Roswell. Roswell. And if those aliens that happened to crash at Roswell were any relation to his species.
+Yeah, I'd just like to know his thoughts on Roswell.
+
+[01:02:37] Art Bell:  
+Roswell.
+
+[01:02:37] Caller 13:  
+And, and if those aliens that happened to crash at Roswell were any relation to his species.
 
 [01:02:44] Art Bell:  
 That's a good question. The, the Roswell crash.

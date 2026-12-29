@@ -77,10 +77,10 @@ Hey, I heard your son smashed up your Geo Metro.
 Smashed it, good.
 
 [00:29:10] Caller 2:  
-Yeah.
+Yeah, wow.
 
 [00:29:11] Art Bell:  
-Wow. Rolled it. Rolled it. I. You know, it's like anybody. I think who gets a new teenage boy gets a license, driver's license.
+Rolled it. Rolled it. I. You know, it's like anybody. I think who gets a new teenage boy gets a license, driver's license.
 
 [00:29:19] Caller 2:  
 Mm-hmm. Been there, done that.

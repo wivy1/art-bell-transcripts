@@ -803,7 +803,13 @@ I know,
 No one will take it.
 
 [01:09:11] Art Bell:  
-But again, for this not to be pie in the sky, there has to be a proven fusion reaction using helium-3, right?
+But again, for this not to be pie in the sky,
+
+[01:09:17] Charles Proser:  
+Mm-hmm.
+
+[01:09:18] Art Bell:  
+there has to be a proven fusion reaction using helium-3, right?
 
 [01:09:23] Charles Proser:  
 Right.
@@ -844,8 +850,14 @@ I know.
 [01:12:31] Charles Proser:  
 So, do we want to spend money looking for a solution, or do we want to play catch up? Do we want to keep rebuilding things, or are we going to take control? Try to take control of these climate changes and do something about them. And I don't see how you cannot try to do this. And helium-3 is only one of the things I'm talking about. The other is lunar solar power and space solar power, which are proven technologies. And there's no legitimate, as far as I can tell, question about them.
 
-[01:13:05] Art Bell:  
-Why aren't we doing it? That's a legitimate question. Why aren't I've heard about solar collection things in orbit and then microwaving power back to Earth? It seems a reasonable idea. God knows we need the energy.
+[01:13:09] Art Bell:  
+Why aren't we doing it? That's a legitimate question.
+
+[01:13:12] Charles Proser:  
+Why aren't-
+
+[01:13:12] Art Bell:  
+I've heard about solar collection things in orbit and then microwaving power back to Earth? It seems a reasonable idea. God knows we need the energy.
 
 [01:13:18] Charles Proser:  
 Right.
@@ -1121,10 +1133,10 @@ And how is he being received?
 He is being received very seriously. I've been to one of this - one of the conventions. All the NASA people seem to take them seriously. They're building an exhibit in Barcelona.
 
 [01:27:57] Art Bell:  
-Well, actually-
+Well, actually, you know-
 
 [01:27:58] Charles Proser:  
-You know, one in Vegas.
+And one in Vegas, actually.
 
 [01:28:00] Art Bell:  
 Actually, you know, I think that NASA had the original idea. If I recall this original story, it was one of those things that came from NASA, and you went, "Oh, come on," wasn't it? Wasn't it their original idea?
@@ -1649,10 +1661,10 @@ And eventually she will seek out a balance in the Earth's population in self-def
 It looks like she's doing it already.
 
 [02:02:25] Art Bell:  
-That almost implies a consciousness, and I don't mean to say that. I just mean to say that a natural balance will be sought. Right.
+That almost implies a consciousness, and I don't mean to say that. I just mean to say that a natural balance will be sought.
 
-[02:02:31] Charles Proser:  
-Well, if you look at the Earth as Gaia, as an organism, you might consider us to be an infection, and it's not the infection that kills; it's the toxins the infection throws off that finally kills the host. We are now throwing off toxins at an alarming rate, especially those of us in the most developed countries, where we are using more energy than people in undeveloped countries. I just want to get to the other point: as is, as we have energy, you know, the problem with energy is not that it heats up things. The problem is the atmosphere traps the heat. In fact, if we had a clean atmosphere, there's many ways to radiate the heat back out into space, so that we do have a balance. And in fact, that's what the ice caps are doing for us. So we could have clean energy, electric energy, not polluting the atmosphere, not making a cap in the atmosphere that traps everything in, and we could find easy ways to radiate the excess back into space.
+[02:02:28] Charles Proser:  
+Right. Well, it's, if you look at the Earth as Gaia, as an organism, you might consider us to be an infection, and it's not the infection that kills; it's the toxins the infection throws off that finally kills the host. We are now throwing off toxins at an alarming rate, especially those of us in the most developed countries, where we are using more energy than people in undeveloped countries. I just want to get to the other point: as is, as we have energy, you know, the problem with energy is not that it heats up things. The problem is the atmosphere traps the heat. In fact, if we had a clean atmosphere, there's many ways to radiate the heat back out into space, so that we do have a balance. And in fact, that's what the ice caps are doing for us. So we could have clean energy, electric energy, not polluting the atmosphere, not making a cap in the atmosphere that traps everything in, and we could find easy ways to radiate the excess back into space.
 
 [02:03:43] Art Bell:  
 Bottom line: as you make people rich, in quotes, with inexpensive, plentiful energy, they tend to reduce their own numbers, and you come up with zero population growth.

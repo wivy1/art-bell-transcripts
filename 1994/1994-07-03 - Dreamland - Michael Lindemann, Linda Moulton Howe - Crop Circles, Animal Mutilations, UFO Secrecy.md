@@ -1204,10 +1204,10 @@ Well, I know this. I wouldn't go up to Michael Tyson and threaten to punch his l
 That's right. Who laughs at you and then, and then squashes you down like a bug.
 
 [01:42:39] Art Bell:  
-That's exactly right.
+See, that's- that's exactly-
 
 [01:42:40] Michael Lindemann:  
-Exactly. That's the problem. Now there is no sign - this is my personal interpretation of all available data that I have seen. There is no sign of an intention to take over the planet. There is no sign of overt hostility, but there are clear signs that if we initiate hostilities, we learn right quick who's in charge.
+Right. Exactly. That's the problem. Now there is no sign, Art - this is my personal interpretation of all available data that I have seen. There is no sign of an intention to take over the planet. There is no sign of overt hostility, but there are clear signs that if we initiate hostilities, we learn right quick who's in charge.
 
 [01:43:01] Art Bell:  
 Yeah. All right. On the toll-free line, you're on the air with Michael Lindemann. Good evening. Where are you calling from, please?

@@ -575,10 +575,10 @@ All right, with such a good track record, Dannion, the obvious question to ask i
 We live to two thousand in the event I saw from I went to the year 2004. But remember what it's predicated on: art that between the year 2004 and 2014, and somewhere between 2011 and 2012, the nature of how we exist and expect experience ourselves as physical beings will become highly spiritually evolved. There is almost like you know they say the dawn of their Aquarian age, the end of the Mayan calendar, the Hopi's.
 
 [00:57:37] Art Bell:  
-Yes. Okay,
+Yes.
 
 [00:57:37] Dannion Brinkley:  
-All that stuff points toward an event. Right now, our consciousness is accelerating. We are becoming far more intuitive, and our perspectives are changing right now.
+Okay, all that stuff points toward an event. Right now, our consciousness is accelerating. We are becoming far more intuitive, and our perspectives are changing right now.
 
 [00:57:50] Art Bell:  
 Yes,

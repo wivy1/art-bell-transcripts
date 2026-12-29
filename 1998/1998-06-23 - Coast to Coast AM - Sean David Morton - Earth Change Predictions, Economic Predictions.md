@@ -893,10 +893,10 @@ Sure.
 And so that's what I see happening with the market. But remember that the banks desperately want to not only conglomerate, but they want to get their hands on mutual funds and social security, and so grandma and grandpa can roll the dice in the stock market as the interest rates are kept artificially low. So if the stock market becomes more and more attractive, and once they get their hooks into the mutual funds and the social security, that's when the market's going to collapse.
 
 [01:41:46] Art Bell:  
-All right. I think that we have covered most of what we intended to cover at the beginning of the program.
+All right. I think that we have covered most of what we intended to cover at the beginning of the program. Is that correct?
 
-[01:41:52] Sean David Morton:  
-Is that correct? I got a couple things here. I mean, I still there's one really real big thing that I wanted to cover because it was the it had to do with Pakistan and India. Can we cover that one before we take some calls?
+[01:41:53] Sean David Morton:  
+I got a couple things, things here. I mean, I still there's one really real big thing that I wanted to cover because it was the it had to do with Pakistan and India. Can we cover that one before we take some calls?
 
 [01:42:04] Art Bell:  
 We can, but there are some stations that will lose us. What roughly does it have to do with Pakistan, India?

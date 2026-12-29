@@ -1069,10 +1069,22 @@ That is absolutely correct and impossible.
 Exactly.
 
 [01:06:19] Art Bell:  
-Absolutely impossible, but correct. And so there is communication taking place. Now that's a crude word, I know.
+Absolutely impossible, but correct. And so -
 
-[01:06:29] Claude Swanson:  
-What's so strange about this form of communication is that it penetrates all barriers, all kinds of shielding. It does not weaken with distance. It can travel. And I'm going to read a quick little quote here from Robert Jahn, who was a former head of the engineering department at Princeton, ran - runs the PEAR lab along with Brenda Dunne at Princeton, that has been one of the pioneering labs in doing research in this area. And his conclusion is: "All forces known to physics, like gravity, for example, diminish with distance, and no forces in physics operate freely across time like this," meaning the paranormal. "It's as if consciousness is somehow able to direct its influence directly across space and time."
+[01:06:23] Claude Swanson:  
+And wh-
+
+[01:06:23] Art Bell:  
+There - there is communication taking place.
+
+[01:06:26] Claude Swanson:  
+Wh- wh-
+
+[01:06:26] Art Bell:  
+Now that's a crude word, I know.
+
+[01:06:28] Claude Swanson:  
+Mm-hmm. What- what's so strange about this form of communication is that it penetrates all barriers, all kinds of shielding. It does not weaken with distance. It can travel. And I'm going to read a quick little quote here from Robert Jahn, who was a former head of the engineering department at Princeton, ran - runs the PEAR lab along with Brenda Dunne at Princeton, that has been one of the pioneering labs in doing research in this area. And his conclusion is: "All forces known to physics, like gravity, for example, diminish with distance, and no forces in physics operate freely across time like this," meaning the paranormal. "It's as if consciousness is somehow able to direct its influence directly across space and time."
 
 [01:07:12] Art Bell:  
 That's right.
@@ -1591,7 +1603,13 @@ It's going to be my next question. In other words, you researched it enough to r
 Well, this may sound flaky, but the first thing I would do is get an airplane ticket for Brazil. There is a man in Brazil named John of God, who makes all this stuff look like child's play. And I know that, you know, again, this is the type of thing where it's hard. Well, I don't know how much you know about him.
 
 [01:44:06] Art Bell:  
-Let me. All right, let me. I'm going to stop you and tell you, say something that maybe will surprise a lot of people, and surprised me, and I don't know anything about John of God, Doctor, except my own sister moved to Brazil to be near John of God.
+Let me. All right, let me. I'm going to stop you and s-
+
+[01:44:09] Claude Swanson:  
+Yeah.
+
+[01:44:09] Art Bell:  
+Tell you, say something that maybe will surprise a lot of people, and surprised me, and I- I don't know anything about John of God, Doctor, except my own sister moved to Brazil to be near John of God.
 
 [01:44:29] Claude Swanson:  
 Yep.
@@ -2248,10 +2266,7 @@ What I was going to say is that my understanding is that they used to do a lot m
 I can bet. Yeah, I'm sure.
 
 [02:20:05] Claude Swanson:  
-But it's all important. I mean, this is - who knows? I mean, who knows? I don't know.
-
-[02:20:12] Art Bell:  
-All we have is, you know.
+But it's- it's all- it's all important. I mean, this is- this is - who knows? I mean, who knows? I don't know. All we have is, you know.
 
 [02:20:15] Art Bell:  
 Well, all we have is what?

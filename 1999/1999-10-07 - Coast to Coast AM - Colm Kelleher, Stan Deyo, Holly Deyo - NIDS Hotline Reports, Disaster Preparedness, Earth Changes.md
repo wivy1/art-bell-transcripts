@@ -1351,7 +1351,13 @@ They've been buying weapons from the United States. We in Australia have been tr
 Yep.
 
 [02:01:05] Art Bell:  
-Well, that's kind of uncomfortable. Well, and in view of the size of Australia and the population, it just doesn't seem possible. I mean, Australia is gigantic compared to all of Indonesia.
+Well, that's kind of uncomfortable.
+
+[02:01:08] Stan Deyo:  
+Well-
+
+[02:01:08] Art Bell:  
+And, and in view of the size of Australia and the population, it just doesn't seem possible. I mean, Australia is gigantic compared to all of Indonesia.
 
 [02:01:22] Stan Deyo:  
 That's a lot of dirt, but not people.

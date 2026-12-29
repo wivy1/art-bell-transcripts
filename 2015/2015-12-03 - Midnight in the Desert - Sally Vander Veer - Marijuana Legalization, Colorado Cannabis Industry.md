@@ -362,10 +362,22 @@ Well, no, no, no. No,
 I appreciate. I appreciate a well-done plug. That was subtle. We're right here by the airport, folks. Very well done.
 
 [00:28:59] Sally Vander Veer:  
-Well, what I will say also is that the black market and the drug dealers have lost a lot of money in the last couple years because we are. Yeah.
+Well, what I will say also is that the black market and the drug dealers have lost a lot of money in the last couple years because we are-
+
+[00:29:06] Art Bell:  
+Oh.
+
+[00:29:07] Sally Vander Veer:  
+Yeah.
 
 [00:29:08] Art Bell:  
-Oh, these poor, poor guys. Yeah, it's a very good question. Actually, how have they greeted this, from their point of view, horrible change?
+Oh, these poor, poor guys.
+
+[00:29:12] Sally Vander Veer:  
+Right.
+
+[00:29:12] Art Bell:  
+Yeah, it's a very good question. Actually, how have they greeted this, from their point of view, horrible change?
 
 [00:29:21] Sally Vander Veer:  
 I don't know, since I don't know any drug dealers or anyone on the black market, and they have not, you know, ever threatened any, you know, me, my family, or anyone that I know. But a lot of their business is going in the legal direction. I mean, I'm not naive, and I know that there will always be a black market, but certainly having access to legal marijuana, when given the choice to buy it legally or on a street corner, most rational people will purchase it,
@@ -620,7 +632,13 @@ Maybe. I'm not sure where they came up with.
 Okay, all right, all interesting. We're learning, learning, learning here. And now, of course, I do want to ask about crime. You know, that was one of the great bugaboos way back when crime would go up, rape would go up, pillage, mayhem, general Mad Max stuff. So, from that point of view, is crime up, down? Obviously, the arrests for marijuana would be down, right? But how about the rest of crime? Any change?
 
 [00:41:17] Sally Vander Veer:  
-There is a change. I don't know if it's statistically significant. But let me do this caveat. If these statistics went in the wrong direction, even 0.001%, the finger would be pointed at marijuana.
+There is a change. I don't know if it's statistically significant. But let me do this caveat. If these statistics went in the wrong direction, even 0.001%,
+
+[00:41:30] Art Bell:  
+Mm-hmm.
+
+[00:41:31] Sally Vander Veer:  
+The finger would be pointed at marijuana.
 
 [00:41:33] Art Bell:  
 I bet.
@@ -995,16 +1013,28 @@ Your guess is as good as mine. Well, no, there's a lot. You know, it has to do w
 Here's what I've always thought, and here's and I continue to think this. Now you can tell me I'm right or wrong, but it's what I think. The alcohol industry in America is gigantic. Can you quote offhand how big a business alcohol is in America every year?
 
 [01:04:36] Sally Vander Veer:  
-I wish I could, but I cannot. I know that tax revenue has exceeded alcohol this year, but
+I wish I could, but I cannot. I know that
+
+[01:04:37] Art Bell:  
+It's big, right?
+
+[01:04:38] Sally Vander Veer:  
+Tax revenue has exceeded alcohol this year, but we're taxed higher.
 
 [01:04:40] Art Bell:  
 Yeah, it's gigantic anyway, right?
 
 [01:04:42] Sally Vander Veer:  
-Huge.
+It's huge. It's huge.
 
 [01:04:42] Art Bell:  
-Yeah. Yeah. Okay. So I think that the alcohol lobby has squished y'all. I think that's what's happened. I think they were probably originally responsible for the legislation making it Schedule One. Really bad, bad, bad. And over the years, they have tried to swat down. I bet you with money they went to people who lobby to get it squashed. Would you think that's fair?
+Huge. Yeah.
+
+[01:04:43] Sally Vander Veer:  
+Yeah. Yeah.
+
+[01:04:43] Art Bell:  
+Okay. So I think that the alcohol lobby has squished y'all. I think that's what's happened. I think they were probably originally responsible for the legislation making it Schedule One. Really bad, bad, bad. And over the years, they have tried to swat down. I bet you with money they went to people who lobby to get it squashed. Would you think that's fair?
 
 [01:05:19] Sally Vander Veer:  
 Yes, and they continue to do so. I can't remember the statistic, and I can't verify it. But the amount that the pharmaceutical lobby is throwing at the anti-marijuana campaign is staggering. So there are a lot of people who have a very strong interest in not allowing marijuana to come to America, or you know, to become legal.

@@ -782,10 +782,28 @@ And if you don't think of all the possible consequences of what you're doing, th
 Yeah, cause and effect. That's why they say, "Bind down the action." Not want to be extremely specific at what you are going after.
 
 [00:47:34] Art Bell:  
-Doesn't this take very large wisdom, though, so that you don't always run into the devil's small print?
+Doesn't this take very large wisdom, though,
+
+[00:47:38] Evelyn Paglini:  
+Mm-hmm.
+
+[00:47:39] Art Bell:  
+so that you don't always run into the devil's small print?
 
 [00:47:43] Evelyn Paglini:  
-Absolutely. Yeah. Very definitely. You've gotten a taste because you have been the conductor and the wielder of a tool. Mass consciousness focused in a direction creates an energy and a vibration that can be used for either positive or negative, Art.
+Absolutely. Yeah. Very definitely. You've gotten a taste because you have been the conductor
+
+[00:47:51] Art Bell:  
+Yes.
+
+[00:47:51] Evelyn Paglini:  
+and the wielder
+
+[00:47:52] Art Bell:  
+Yes.
+
+[00:47:52] Evelyn Paglini:  
+of a tool. Mass consciousness focused in a direction creates an energy and a vibration that can be used for either positive or negative, Art.
 
 [00:48:05] Art Bell:  
 Is there any question in your mind that hundreds or thousands or millions of minds are stronger than one?
@@ -1034,7 +1052,13 @@ Yeah.
 What results could it have?
 
 [01:00:19] Evelyn Paglini:  
-Again, you would have your people in Afghanistan; those that are in their military forces or in their upper echelons turning on themselves.
+Again, you would have your people in Afghanistan; those that are in their military forces or in their upper echelons
+
+[01:00:30] Art Bell:  
+Yes.
+
+[01:00:30] Evelyn Paglini:  
+turning on themselves.
 
 [01:00:33] Art Bell:  
 So.
@@ -1532,13 +1556,13 @@ Did you remember to protect yourself?
 Yes.
 
 [01:27:54] Art Bell:  
-All that's.
+Yes. Oh, that's-
 
 [01:27:55] Evelyn Paglini:  
 Yes, but I after I got done, I chastised myself for losing my composure and for using so much force against them. I could have been a little bit less violent.
 
-[01:28:11] Art Bell:  
-Well, that's what I worry about in applications of these experiments that I've been doing.
+[01:28:09] Art Bell:  
+Hmm. Well, that's what I worry about in applications of these experiments that I've been doing.
 
 [01:28:19] Evelyn Paglini:  
 Well, that's why you bind down the action not wanted, or if you are worried about using a negative, then what you use is strictly a positive by putting a shield around the nation, that thing.

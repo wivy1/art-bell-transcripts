@@ -302,7 +302,7 @@ Well, absolutely, and they have a way of you know they run it up to $3 and then 
 Yeah, exactly.
 
 [00:48:04] Art Bell:  
-Anyway, how you know? I'm a big fan of solar power and wind power. As a matter of fact, at my homes in Nevada, I have completely independent. I'm powered by solar and wind. So I've been a fan for a long time, but I spent much more money on it than I should have. And perhaps you can sketch out for us whether it's becoming economically feasible now. I mean, at the time I did it wasn't. I just happened to have the money, and I wanted to do it. I wanted to see if I could do it, and indeed, I could. But you know, it was about 70 grand.
+Anyway, how- You know, I'm a big fan of solar power and wind power. As a matter of fact, at my homes in Nevada, I have completely independent. I'm powered by solar and wind. So I've been a fan for a long time, but I spent much more money on it than I should have. And perhaps you can sketch out for us whether it's becoming economically feasible now. I mean, at the time I did it wasn't. I just happened to have the money, and I wanted to do it. I wanted to see if I could do it, and indeed, I could. But you know, it was about 70 grand.
 
 [00:48:37] John C. Mankins:  
 Yeah, there has been just enormous progress for all sorts of renewable energy available today than where it was, even 10 years ago. It's true for solar. It's true for wind. The big challenge or the dilemma in those earth based renewable energy technologies is that they're intermittent. They don't produce power constantly. And so we've had about five days' worth of cloudy weather here in Northern Virginia where I am, and during those five days, if I'd if I had rooftop solar, which I don't happen to, I would have gotten no power. I'd have been shut down. So
@@ -1109,7 +1109,7 @@ Yeah. The central challenge. There are a couple of central challenges with that 
 And you think solar-powered satellites will, for example, John, in Nevada, where I'm from, or in Arizona, as you point out, or that part of the country generally, you have in excess of 300 days of sunshine, usually. And when you don't have sun, you usually have wind. You also have a great deal - about 90% - in the case of Nevada, of government land. That's an awful lot of area where you could put an awful lot of solar and wind power.
 
 [02:04:13] John C. Mankins:  
-Yeah. No.
+Yeah. No, it's, it's-
 
 [02:04:14] Art Bell:  
 So, I mean, how does that add up compared to doing it from space?
@@ -1219,8 +1219,8 @@ Okay, John. Hi. Are you aware that NASA produced a TV show, and in that show the
 [02:09:59] Art Bell:  
 What program was that? I'm curious.
 
-[02:10:02] Caller 7 (Steve):  
-That's Los Angeles TV show in the late '70s. It might have been on Channel 11. They showed everyone. I'd just like to point out real quickly one that really caught my attention because I saw James McDivitt on a TV interview previous to this show, in which he said he took a picture of a cylindrical object with an appendage coming out the side, like a Coke can with a straw coming out the side. And when he got back to Houston, they said, "No, we don't have anything like that." And then NASA's show, you know, produced at the top of the show, they had a claim, a disclaimer, said, you know, this may alarm some people, and they went one by one through all the flights, and they said, and here James McDivitt, and boy, I said, oh boy, and there it was, just like you said, a cylindrical object with an appendage, and every flight to and from the moon, they showed all the objects. So where has that information gone? I can't be the only one that saw the show. I mean, that information needs to be brought back to the public.
+[02:10:00] Caller 7 (Steve):  
+I don't know. That's Los Angeles TV show in the late '70s. It might have been on Channel 11. They showed everyone. I'd just like to point out real quickly one that really caught my attention because I saw James McDivitt on a TV interview previous to this show, in which he said he took a picture of a cylindrical object with an appendage coming out the side, like a Coke can with a straw coming out the side. And when he got back to Houston, they said, "No, we don't have anything like that." And then NASA's show, you know, produced at the top of the show, they had a claim, a disclaimer, said, you know, this may alarm some people, and they went one by one through all the flights, and they said, and here James McDivitt, and boy, I said, oh boy, and there it was, just like you said, a cylindrical object with an appendage, and every flight to and from the moon, they showed all the objects. So where has that information gone? I can't be the only one that saw the show. I mean, that information needs to be brought back to the public.
 
 [02:10:58] Art Bell:  
 Are you sure that was a NASA production?

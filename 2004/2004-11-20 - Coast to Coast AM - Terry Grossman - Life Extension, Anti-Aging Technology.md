@@ -1229,13 +1229,13 @@ Reality. If we don't have a functioning mind. We don't know what's going on. The
 You think so?
 
 [01:41:46] Terry Grossman:  
-Absolutely.
+Absolutely. And-
 
 [01:41:47] Art Bell:  
 Even at latter stages, when you get to stage two, for example,
 
 [01:41:53] Terry Grossman:  
-Yeah, the Bridge Two strategies-
+Yeah, the Bridge Two, Bridge Two strategies-
 
 [01:41:54] Art Bell:  
 Bridge Two, yes.
@@ -1595,7 +1595,7 @@ Unfortunately, it also has peril.
 And nothing can go wrong.
 
 [02:19:49] Terry Grossman:  
-Well, of course, it can.
+Well, of course, of course it can.
 
 [02:19:50] Art Bell:  
 Ah.

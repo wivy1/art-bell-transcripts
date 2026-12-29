@@ -1430,7 +1430,7 @@ Great time to release any movie, by the way. When we go to this movie, have you 
 Oh yeah.
 
 [01:19:08] Art Bell:  
-Yeah, you've seen it. Okay, good. So when we go to this movie, should we imagine other than a little bit of no doubt literary, you know, license, which I'm sure they took. The most of what we're seeing has great basis in truth.
+Yeah, you've seen it. Okay, good. So when we go to this movie, should we imagine other than a little bit of no doubt literary, you know, license, which I'm sure they took, that the most of what we're seeing has great basis in truth?
 
 [01:19:26] Chuck Barris:  
 Well, Art, I would suggest that you don't think of it as any literary license, one way or another. I think you just go to see the film, and walk out after it's over, and say to yourself, you know, could that be, or could that not be? I think you just you judge for yourself. That's the way I'd want it. I'd want everybody.
@@ -1697,7 +1697,13 @@ And it wasn't any fun being out of the loop. And I also had this feeling that th
 Be the crazy man again?
 
 [01:32:04] Chuck Barris:  
-No. No. No way.
+No.
+
+[01:32:05] Art Bell:  
+No, huh?
+
+[01:32:06] Chuck Barris:  
+No. No way.
 
 [01:32:07] Art Bell:  
 When you wrote the book,
@@ -1835,10 +1841,16 @@ Oh, that was bad days in every place because you know all the game shows went of
 Well, in your shows, the shows you did, the Dating Game, and particularly the Dating Game, how much of that was all rehearsed? I mean, was that
 
 [01:38:03] Chuck Barris:  
-You know, nothing was ever rehearsed. Nothing, nothing on any of my shows was ever rehearsed.
+You know, nothing was ever rehearsed.
+
+[01:38:05] Art Bell:  
+Nothing?
+
+[01:38:05] Chuck Barris:  
+Nothing, nothing on any of my shows was ever rehearsed. Now, do you remember-
 
 [01:38:08] Art Bell:  
-No, have you ever went to anybody and said, "Here'd be a great line"?
+I mean, like, you never went to anybody and said, "Here'd be a great line"?
 
 [01:38:11] Chuck Barris:  
 No, Art, remember I came from the networks. I came. I was a veteran of the payola scandals and of the game show scandals.
@@ -2189,7 +2201,19 @@ Are you kidding? This has really been fun. I mean, this I can't believe I've bee
 Is there any well, like one word or several words you would sum up your whole career with when you think back on it now?
 
 [02:00:35] Chuck Barris:  
-That's a good question. I don't know why lucky comes into it. Lucky? I think that it's been it's just been God. I got. I'm gonna write that down and think about it. My first word comes out as lucky. Lucky prep. I you know I feel like luck and preparation and something else. I can't remember right now.
+That's a good question. Jeez, I don't know why lucky comes into it.
+
+[02:00:40] Art Bell:  
+Lucky?
+
+[02:00:41] Chuck Barris:  
+I think that it's been it's just been God. I got. I'm gonna write that down and think about it. My first word comes out as lucky.
+
+[02:00:53] Art Bell:  
+Lucky.
+
+[02:00:54] Chuck Barris:  
+Prep. I you know I feel like luck and preparation and something else. I can't remember right now.
 
 [02:01:01] Art Bell:  
 There's always talent.

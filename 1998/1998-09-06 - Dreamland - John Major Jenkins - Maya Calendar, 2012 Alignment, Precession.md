@@ -935,7 +935,19 @@ No. What about like, does North America move anywhere else in the future? I mean
 Well, there is that new theory of continental drift, but something so specific as that, I don't see any of that in the Maya material.
 
 [01:27:49] Art Bell:  
-All right. How about this? I have interviewed quite a number of people who have talked about a pole reversal. What a pole reversal! I mean, it is quite well scientifically documented. The poles have reversed many times, and I think that pole reversals are said to come just about every 26,000 years. Okay. They think. Right now, a pole reversal would, according to most people I've talked to, bring catastrophic things upon the Earth. A gigantic movement, tectonic movement, continents being replaced, as this caller is talking about, 800-mile-per-hour winds possible. A big change, John.
+All right. How about this? I have interviewed quite a number of people who have talked about a pole reversal. What a pole reversal! I mean, it is quite well scientifically documented. The poles have reversed many times, and I think that pole reversals are said to come just about every 26,000 years.
+
+[01:28:12] John Major Jenkins:  
+Okay.
+
+[01:28:13] Art Bell:  
+They think.
+
+[01:28:14] John Major Jenkins:  
+Right.
+
+[01:28:14] Art Bell:  
+Now, a pole reversal would, according to most people I've talked to, bring catastrophic things upon the Earth. A gigantic movement, tectonic movement, continents being replaced, as this caller is talking about, 800-mile-per-hour winds possible. A big change, John.
 
 [01:28:38] John Major Jenkins:  
 Yeah, certainly the geological record does suggest that magnetic flips have happened, and that there have been catastrophic events that have occurred. Yeah, what, you know, there's a lot of ancient mythology from cultures around the globe that are talking about a pole shift. And I'm uncertain whether this is a rapid pole shift, like a flip, or if it's just a reference to the fact that the poles move.
@@ -1040,7 +1052,13 @@ Do you believe? Do you believe? Might as well get right out with it. That the so
 There are. I would, you know, I. Well, personally, in my own work with mythologies beyond the Maya, I would say yes.
 
 [01:36:24] Art Bell:  
-Oh, you would say yes. Yeah. So many New Age devotees would not say yes. That you surprised me.
+Oh, you would say yes.
+
+[01:36:26] John Major Jenkins:  
+Yes.
+
+[01:36:27] Art Bell:  
+So many New Age devotees would not say yes. That you surprised me.
 
 [01:36:36] John Major Jenkins:  
 Oh, you know, I've worked with other people that are doing incredible work with the Galactic Center, and they're looking at ancient mythologies. For example, Jay Weidner and Vincent Bridges are writing a book called "Monument to the Edge of Time." It's a fascinating exploration of the alchemical tradition.

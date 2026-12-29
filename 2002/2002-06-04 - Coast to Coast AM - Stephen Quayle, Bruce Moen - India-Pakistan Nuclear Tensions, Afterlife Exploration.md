@@ -1432,14 +1432,14 @@ Right.
 [01:42:02] Bruce Moen:  
 And I asked a helper, one of these non-physical folks, is out there to assist us. You know, hey, how come I can't find her? Where is she? And what he said was, well, she's in the process of doing something. It would be inappropriate for you to interrupt. And you know, call again later, a week later.
 
-[01:42:24] Art Bell:  
-Really?
+[01:42:23] Art Bell:  
+Really? Really?
 
 [01:42:24] Bruce Moen:  
-Yeah.
+Yeah. Yeah.
 
 [01:42:27] Art Bell:  
-Yeah. Maybe she was in processing.
+Maybe she was in processing.
 
 [01:42:29] Bruce Moen:  
 Yes, she was.

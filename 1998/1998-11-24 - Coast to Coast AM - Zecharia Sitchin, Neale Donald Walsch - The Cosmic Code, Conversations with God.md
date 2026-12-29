@@ -178,7 +178,13 @@ Okay, that's the number again is 888-519-8481. Is that correct, Zecharia? 888-51
 Yes.
 
 [00:30:19] Art Bell:  
-Okay. What - you just cited some archaeological evidence, very ancient evidence. What other evidence would you cite? There are many people who say if all this was true, there should have been great amounts of evidence all over the earth. If not above, then below ground.
+Okay. What - you just cited some archaeological evidence, very ancient evidence. What other evidence would you cite? There are many people who say if all this was true, there should have been great amounts of evidence all over the earth. If not above, then -
+
+[00:30:41] Zecharia Sitchin:  
+Yes.
+
+[00:30:41] Art Bell:  
+- below ground.
 
 [00:30:43] Zecharia Sitchin:  
 Well, I mentioned some of the evidence which people call archaeological evidence, but some I know question it by saying if they were really here and if they came and went and if they did this and they did that, where is the screwdriver? This is how we among us say it's the question of the missing screwdrivers.

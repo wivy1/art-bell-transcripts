@@ -86,7 +86,13 @@ Well, you remember the opening scene in Contact, so dramatic, so well done, as t
 You bet.
 
 [00:09:22] Art Bell:  
-Good, good, good. And so as we pulled away until finally, entire galaxies were just all kinds of things were going by, and then of course there was dead silence. Yeah. Ah, is that realistic?
+Good, good, good. And so as we pulled away until finally, entire galaxies were just all kinds of things were going by, and then of course there was dead silence.
+
+[00:09:32] Seth Shostak:  
+Yeah.
+
+[00:09:33] Art Bell:  
+Ah, is that, is that realistic?
 
 [00:09:37] Seth Shostak:  
 Well, it is. I mean, there's sort of a an expanding ball of information about us, which that film was, I guess, trying to portray, showing this cacophony of FM music and early TV broadcasts and so forth going out into space. But if you go out beyond, you know, roughly 50 light years, there's nothing more because it's only been in the last 50 years
@@ -890,7 +896,19 @@ Right.
 And notify whatever government is, you know, whatever country you're in. Notify the local government, and then notify the public. Now, and then there's a little bit about what happens. You know, should you reply? We could get into that, but
 
 [00:57:35] Art Bell:  
-Well, let's hold on the reply for a moment. Yeah, but I like your chain of command. In effect, the public, of course, would be at the end. Yeah. Now, what a lot of people, including me, believe is that, again, just like in the movie, once you confirmed you had the real thing, Seth, and you got to the government notification part, I don't think there's any question about it. You would have military guys all over you.
+Well, let's, let's hold on the reply for a moment.
+
+[00:57:37] Seth Shostak:  
+Yeah, but-
+
+[00:57:37] Art Bell:  
+I, I like your chain of command. In effect, the public, of course, would be at the end.
+
+[00:57:45] Seth Shostak:  
+Yeah.
+
+[00:57:45] Art Bell:  
+Now, what a lot of people, including me, believe is that, again, just like in the movie, once you confirmed you had the real thing, Seth, and you got to the government notification part, I don't think there's any question about it. You would have military guys all over you.
 
 [00:58:06] Seth Shostak:  
 Well, I know that a lot of people do think that.
@@ -1517,7 +1535,13 @@ Hi, Scott.
 Hi. Yeah. Well, I guess you guys kind of answered my question. I had originally wanted to know why our ears weren't pointing towards the Earth. So I guess I'll carry it a little further. And you know, with all the evidence that our government and I know there's no genuine proof, but it seems like there's so much talk nowadays from people like you and me, just the average Joe who lives on planet Earth who's seen things and you know talk of abduction. Why are we not spending this great amount of money on listening and viewing and honing in on planet Earth where all the action is supposedly going on?
 
 [01:39:41] Art Bell:  
-Just speculatively, I mean, you said abductions and the rest of it. Sure. If you were to put together a program of the kind you're talking about, how would you go about looking? How would you spend your money?
+Well, just speculatively, I mean, you said abductions and the rest of it.
+
+[01:39:45] Caller 3 (Scott):  
+Sure.
+
+[01:39:45] Art Bell:  
+If you were to put together a program of the kind you're talking about, how would you go about looking? How would you spend your money?
 
 [01:39:54] Caller 3 (Scott):  
 I'm not sure I'm following the question. I don't know anything about radios or anything like that.
@@ -1742,7 +1766,13 @@ Yes. I would like to ask you the question they asked Jodie Foster, the sixty-fou
 Right. Well, well, I personally do. Yes. Yes. You know, that's a question that comes up a lot.
 
 [01:53:06] Art Bell:  
-God of the Bible. Pardon me. The God of the Bible.
+God, God of the Bible?
+
+[01:53:07] Seth Shostak:  
+Pardon me?
+
+[01:53:08] Art Bell:  
+The God of the Bible?
 
 [01:53:10] Seth Shostak:  
 Well, yeah, I'm a member of one of the atomist religions, which guess there's, but I don't take the Bible very literally. I have to tell you that, you know, I think it's, oh, I think it was written by humans.
@@ -1961,7 +1991,13 @@ The talk station.
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:07:07] Art Bell:  
-Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines open, though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about 15 billion years, roughly. Yeah. If we were able to look back past the first or the excuse me, well, I guess the first object, which—or you could think of it as the last object that could be seen. What would be there?
+Yes, indeed, my guest is Dr. Seth Shostak, and he's a scientist at SETI in Mountain View, California. The search for extraterrestrial intelligence is indeed a rare opportunity and very much of an honor for me to speak to him. And now you can speak to him. We've got the lines open, though they are utterly jammed. If you can get in, we'd love to hear from you, and we'll get right back to him.   If you are fascinated by what you are hearing, intrigued, then go on up to my website right now. Make it on up there. It's `www.artbell.com`. Scroll down the list until you get to the guest area. You will see the name Seth Shostak there. Click on it. Go ahead and click on it, and you will go whizzing over to SETI website, and there you can read about and learn much more about what SETI is doing. It is certainly a fascinating endeavor, and as I said earlier, if I wasn't doing this, I would-that would be my definitely would be my second choice. So you've got a good job, Seth. You said that we just looked back about 95% of lookback time. That means 95% of the way to about 15 billion years, roughly.
+
+[02:08:49] Seth Shostak:  
+Yeah.
+
+[02:08:50] Art Bell:  
+If we were able to look back past the first or the excuse me, well, I guess the first object, which—or you could think of it as the last object that could be seen. What would be there?
 
 [02:09:05] Seth Shostak:  
 Well, we can see farther back than that galaxy that was reported in the news today, yesterday, whenever. We can look back to the glow left over from the Big Bang. You know about that? That was found in the 1960s. And when you're looking at that, you're looking at the universe when it was only 300,000 years old. And given the fact that it's you know on the order of 15 billion years old now, that's a lot more than 95% of the way back.

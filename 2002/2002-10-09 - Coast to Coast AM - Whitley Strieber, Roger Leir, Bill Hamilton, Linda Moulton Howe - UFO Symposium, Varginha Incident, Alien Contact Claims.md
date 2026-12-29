@@ -191,7 +191,13 @@ You too, huh?
 Camp Pendleton. Yep.
 
 [00:30:35] Art Bell:  
-Yeah, both my parents were Marines. My mom was a drill instructor for the Marine Corps. You imagine that? Where I was born, down in Lejeune.
+Yeah, both my parents were Marines. My mom was a drill instructor for the Marine Corps, if you can imagine that.
+
+[00:30:40] Caller 3 (Kathy):  
+Oh, good grief.
+
+[00:30:41] Art Bell:  
+Where I was born, down at Camp Lejeune.
 
 [00:30:43] Caller 3 (Kathy):  
 Yeah, back then, whenever a lady got pregnant, she had to get out. At least that's what my mom told me.
@@ -749,10 +755,16 @@ Couple, yeah, not long at least.
 I've been on Dreamland a few times, but-
 
 [01:04:26] Art Bell:  
-Not here.
+Not, not here.
 
 [01:04:27] Roger Leir:  
-Not there. You've had your problems, and we've all had ours.
+Not there.
+
+[01:04:28] Art Bell:  
+All right, well-
+
+[01:04:28] Roger Leir:  
+You've had your problems, and we've all had ours.
 
 [01:04:32] Art Bell:  
 Mm-hmm. Yeah, that's how the world works. All right, Doctor, you've got a story about Brazil. I don't know how I missed this one. I don't know when it happened or what was involved, but you apparently do. So, tell us about it.
@@ -851,10 +863,10 @@ Yeah.
 Don't be fooled.
 
 [01:08:05] Roger Leir:  
-Don't be fooled.
+Don't be fooled. Yes.
 
-[01:08:06] Art Bell:  
-Yes. Ah, that's really intriguing. Don't be fooled. I just, I couldn't believe it when I saw this formation. I went, "Oh my God!"
+[01:08:07] Art Bell:  
+Ah, that's really intriguing. Don't be fooled. I just, I couldn't believe it when I saw this formation. I went, "Oh my God!"
 
 [01:08:16] Roger Leir:  
 Well, also, almost to the day, I was told in the UK that the Chilbolton formation had occurred a year ago.
@@ -1183,14 +1195,23 @@ Yes, we do.
 [01:32:58] Whitley Strieber:  
 DNA analysis is taking place now. I believe.
 
+[01:33:02] Roger Leir:  
+Right.
+
 [01:33:02] Art Bell:  
-Right. Okay. DNA analysis.
+Okay. DNA analysis taking place.
 
 [01:33:05] Roger Leir:  
-Yeah, we've had a number of analytical tests done. Some was done by our friend at Southwest Laboratories. No longer available.
+Yeah, we've had a number of analytical tests done. Some was done by our friend at Southwest Laboratories.
+
+[01:33:13] Whitley Strieber:  
+No longer available.
+
+[01:33:15] Roger Leir:  
+Yes.
 
 [01:33:15] Whitley Strieber:  
-Yes, the gentleman who used to work for us at Southwest Research died. Quite frankly, in a very odd way, of two different forms of leukemia hitting him at the same time.
+The gentleman who used to work for us at Southwest Research died. Quite frankly, in a very odd way, of two different forms of leukemia hitting him at the same time.
 
 [01:33:27] Art Bell:  
 A lot of that going around.
@@ -1516,8 +1537,11 @@ Well, what I want to rapidly cover is the fact that what Dan did back in 1994-19
 [02:02:22] Art Bell:  
 Bill, may I stop you and only say that throughout ufology's history, as I've been following it over the years, the story of diluted genetic problems with alien beings has been a constant thread all those years, and I'm sure you're well aware of that.
 
+[02:02:41] Whitley Strieber:  
+Oh yeah.
+
 [02:02:41] Bill Hamilton:  
-Oh yeah, I'm aware of it. But what is a little bit mind blowing is the background explanation that he gave me for this particular genetic defect and neural degeneracy that was going on with these beings.
+Yeah, I'm aware of it. But what is a little bit mind blowing is the background explanation that he gave me for this particular genetic defect and neural degeneracy that was going on with these beings.
 
 [02:03:05] Art Bell:  
 What was that?
@@ -1529,16 +1553,22 @@ This is what's the fantastic part, which I had never heard anywhere else, but ha
 Oh.
 
 [02:03:48] Bill Hamilton:  
-And this is where the story, of course, gets to be outside of the normal bounds of stories like this, because what he is saying is that to J-Rod, the future is memory, the future is history to him, and they have learned to travel not only through space, but how to time traveled essentially.
+And this is where the story, of course, gets to be outside of the normal bounds of stories like this, because what he is saying is that to J-Rod, the future is memory, the future is history to him, and they had learned to travel not only through space,
+
+[02:04:17] Art Bell:  
+But time.
+
+[02:04:17] Bill Hamilton:  
+But how to time travel, essentially.
 
 [02:04:20] Art Bell:  
-Time as well. All right, gentlemen.
+Time as well. All right, gentlemen, hold on.
 
 [02:04:22] Bill Hamilton:  
-And they returned back here in our past for apparently obvious reasons, genetic reasons.
+And they returned back here in our past.
 
-[02:04:29] Art Bell:  
-All right, gentlemen, hold on. We're gonna break here at the top of the hour. Incredible stuff. I'm Art Bell from the High Desert. Bill Hamilton is here. Whitley Strieber. This is Coast to Coast AM.
+[02:04:25] Art Bell:  
+For apparently obvious reasons, genetic reasons. All right, gentlemen, hold on. We're gonna break here at the top of the hour. Incredible stuff. I'm Art Bell from the High Desert. Bill Hamilton is here. Whitley Strieber. This is Coast to Coast AM.
 
 [02:05:54] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1552,11 +1582,11 @@ Yes, and I think what I would like to do now is, and I usually don't do this, bu
 [02:07:35] Whitley Strieber:  
 Bill, I just want to interrupt for a moment because I misstated Bill's website address.
 
-[02:07:42] Bill Hamilton:  
-Oh my!
+[02:07:42] Art Bell:  
+Oh my. All right.
 
 [02:07:44] Whitley Strieber:  
-It's Skywatch Research dot org. That's Skywatch Research dot org, and that's where you will find these letters and so forth that he's referring to.
+It's Skywatch hyphen Research dot org. That's Skywatch hyphen Research dot org, and that's where you will find these letters and so forth that he's referring to.
 
 [02:07:57] Art Bell:  
 Okay, you've got all of this documentation up there, Bill, huh?

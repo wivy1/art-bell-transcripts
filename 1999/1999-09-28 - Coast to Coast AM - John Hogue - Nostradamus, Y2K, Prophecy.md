@@ -1261,7 +1261,13 @@ Now sex goes, and now food.
 Yeah, I know.
 
 [01:46:36] Art Bell:  
-At what point does life? Well, that's right. At what point does life not? But what would food be replaced with?
+At what point does life-
+
+[01:46:37] John Hogue:  
+It's the pits.
+
+[01:46:38] Art Bell:  
+Well, that's right. At what point does life not? But what would food be replaced with?
 
 [01:46:45] John Hogue:  
 Direct light consumption. You would wear a little cap that for.
@@ -1435,7 +1441,13 @@ Why is that, by the way? In other words, why I think the guy wrote the book call
 Right.
 
 [02:02:14] Art Bell:  
-Meaning men are warriors. Yeah. Why does Mars mean this? Why does Venus mean that?
+Meaning men are warriors.
+
+[02:02:16] John Hogue:  
+Yeah.
+
+[02:02:17] Art Bell:  
+Why, why does Mars mean this? Why does Venus mean that?
 
 [02:02:23] John Hogue:  
 It's in the language of astrology, you know. For me, I don't consider astrology a science as much as it is a language. It's an occult language. That in you know certain you can put clay before a mediocrity and it'll still look like a lump of clay. You put it before Michelangelo and it looks like a fantastic work of art.

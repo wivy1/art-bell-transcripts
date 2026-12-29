@@ -1038,7 +1038,13 @@ And that they have in another universe, they have figured out how to cross the b
 But perhaps not with biological entities,
 
 [01:37:07] Whitley Strieber:  
-Not biologically. And yet, what happened to me and the little boy? We were in a jeep. Yeah, we were in a jeep, Art, and it happened. It was a real event.
+Not biologically. And yet, what happened to me and the little boy? We were in a jeep.
+
+[01:37:13] Art Bell:  
+Yeah.
+
+[01:37:14] Whitley Strieber:  
+We were in a jeep, Art, and it happened. It was a real event.
 
 [01:37:20] Art Bell:  
 Well, it was real to you. It was real to the boy,

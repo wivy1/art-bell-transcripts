@@ -282,7 +282,7 @@ Dummies, nobody's buying it.
 Yeah, he said dummies in the '50s trying to explain the '40s. He says, what in the world? He says they finally got our attention. Well, maybe that's the ultimate irony.
 
 [00:38:55] Art Bell:  
-I did a show last night, Linda, with Jaime Shandera, and a very very interesting individual named Bond Johnson, Doctor Bond Johnson, who worked for the Star Telegram down in Texas, and actually went into General Ramey's office and took the photographs.
+I did a show last night, Linda, with Jaime Shandera, and a very very interesting individual named Bond Johnson, Doctor Bond Johnson, who worked for the Star Telegram down in Texas, and actually went into General Ramey's office and took the photographs. And-
 
 [00:39:18] Linda Moulton Howe:  
 Oh really?

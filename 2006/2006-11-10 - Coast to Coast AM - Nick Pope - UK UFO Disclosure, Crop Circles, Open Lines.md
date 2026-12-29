@@ -603,7 +603,19 @@ Yes, that could well be the case. Also, you could be dealing with I guess, and i
 All right. In your years with the Ministry of Defence, Nick, did you give much weight to the abduction phenomena or to the crop circle phenomena or any of the other associated phenomena? I suppose you looked one way or the other at most of them, right?
 
 [01:27:36] Nick Pope:  
-That's absolutely correct. You can't run a UFO project without finding yourself the recipient of anything strange that's reported to government, all I can say is that in relation to alien abduction, yes, it was something of interest, but it wasn't something that one could really investigate in the same way as UFO sightings, where you had radar and various other tools available to you. You were rather more dependent on the testimony, but that's not to say I wasn't interested.
+That's absolutely correct. You can't run a UFO project without finding yourself the recipient of anything strange that's reported to government.
+
+[01:27:48] Art Bell:  
+Right.
+
+[01:27:48] Nick Pope:  
+And all I can say is that in relation to alien abduction, yes, it was something of interest, but it wasn't something that one could really investigate in the same way as UFO sightings, where you had radar and various other tools available to you. You were
+
+[01:28:04] Art Bell:  
+Sure.
+
+[01:28:04] Nick Pope:  
+rather more dependent on the testimony, but that's not to say I wasn't interested.
 
 [01:28:10] Art Bell:  
 What about that which England has a great deal of, and that would be crop circles as well as the animal mutilation phenomena? Both of those are pretty well proven. Sure, there's some college kids out there that did some things, but there's also the real McCoy.

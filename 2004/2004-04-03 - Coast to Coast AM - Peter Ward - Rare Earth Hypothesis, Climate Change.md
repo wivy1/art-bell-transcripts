@@ -987,13 +987,19 @@ That's complex life to me. So we think that's almost non-existent in the galaxy 
 That's a very difficult concept to embrace. But on the other hand, as you explain it, maybe not.
 
 [01:35:02] Peter Ward:  
-Well, let's just take one quick look. Why plate tectonics? I mean, this is what the hell does plate tectonics have to do with anything? It was found out that is our thermostat. It turns out that we have carbon dioxide, as we all know. That is the problem with global warming, greenhouse gases.
+Well, let's just take one quick look. Why plate tectonics? I mean, this is what the hell does plate tectonics have to do with anything? It was found out that is our thermostat. It turns out that we have carbon dioxide, as we all know. That is the problem with global warming.
+
+[01:35:16] Art Bell:  
+Yes.
+
+[01:35:16] Peter Ward:  
+Greenhouse gases.
 
 [01:35:17] Art Bell:  
 Yes.
 
 [01:35:18] Peter Ward:  
-Yes. Any planet that has too much carbon dioxide becomes Venus. So how do you get it out of an atmosphere? It's always being pumped in there by your volcanoes. So there's a constant stream of it. If you don't have a system to scrub it out of your atmosphere, you're dead in a short period of time, which is what happened to Venus. Venus did not have plate tectonics. Every time we have a mountain go up, we get granite being formed, and once you expose granite to air, the silicate minerals as they weather take carbon dioxide out of the atmosphere as part of the weathering product. This little simple concept totally escaped the astronomers, and this was the contribution that was made by geology and in Rare Earth, for the first time, we suggested this was why Earth has maintained an extremely long stable temperature. Building on the work of Jim Kasting and others at Penn State who discovered this originally, so it just seems so simple. And yet, if you don't find plate tectonics, and we only know one place in the solar system that has it, Earth, Mars had it and it stopped. Venus had it and it stopped. As soon as they lost it, they lost any ability to have life.
+Any planet that has too much carbon dioxide becomes Venus. So how do you get it out of an atmosphere? It's always being pumped in there by your volcanoes. So there's a constant stream of it. If you don't have a system to scrub it out of your atmosphere, you're dead in a short period of time, which is what happened to Venus. Venus did not have plate tectonics. Every time we have a mountain go up, we get granite being formed, and once you expose granite to air, the silicate minerals as they weather take carbon dioxide out of the atmosphere as part of the weathering product. This little simple concept totally escaped the astronomers, and this was the contribution that was made by geology and in Rare Earth, for the first time, we suggested this was why Earth has maintained an extremely long stable temperature. Building on the work of Jim Kasting and others at Penn State who discovered this originally, so it just seems so simple. And yet, if you don't find plate tectonics, and we only know one place in the solar system that has it, Earth, Mars had it and it stopped. Venus had it and it stopped. As soon as they lost it, they lost any ability to have life.
 
 [01:36:30] Art Bell:  
 Peter, let's assume all of this is correct, and the cycle is about to occur. Have we, to this moment, sufficiently evolved technologically to be able to survive? By and large, the populations survive and make it through this. Would that be a yes or a no?
@@ -1713,13 +1719,13 @@ Yeah. I thought you. I thought perhaps that would be the case. Which is fascinat
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:34] Art Bell:  
-To be specific, actually, carbon dioxide has just been measured at the highest point in Hawaii, at 379 parts per million, up from about 376 a year before. Now, these last three years of measurement represent actually the largest on record. They add up to about a 64% rise over the average rate of growth over the past decade of 1.8 parts per million per year. So there you have it. Those are the hard numbers. Current measurement of carbon dioxide at the highest point in Hawaii: 379 parts per million. Just get them all the time now. Josh in Tokyo, Japan says wanted to say hi. Tell you I was listening here in Japan. Very grateful for Streamlink. All right, once again now with my guest who believes that we are a rare commodity. Now that that would be a fair statement, wouldn't it? That we human beings, meaning, are a rare commodity. Fair.
+To be specific, actually, carbon dioxide has just been measured at the highest point in Hawaii, at 379 parts per million, up from about 376 a year before. Now, these last three years of measurement represent actually the largest on record. They add up to about a 64% rise over the average rate of growth over the past decade of 1.8 parts per million per year. So there you have it. Those are the hard numbers. Current measurement of carbon dioxide at the highest point in Hawaii: 379 parts per million. Just get them all the time now. Josh in Tokyo, Japan says wanted to say hi. Tell you I was listening here in Japan. Very grateful for Streamlink. All right, once again now with my guest who believes that we are a rare commodity. Now that that would be a fair statement, wouldn't it? That we human beings, meaning, are a rare commodity. Fair?
 
 [02:33:50] Peter Ward:  
 I think it's very fair. Sure.
 
-[02:33:53] Art Bell:  
-And possibly even so rare as to never be able to talk to others of our ilk.
+[02:33:51] Art Bell:  
+Mm-hmm. And possibly even so rare as to never be able to talk to others of our ilk.
 
 [02:34:01] Peter Ward:  
 That's also a good statement. I think. I hope we're wrong.

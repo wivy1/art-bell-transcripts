@@ -773,10 +773,22 @@ Yes. So you had the dream.
 So I had the dream, and so for months, you know, I was driving around, watching, you know, for this car, trying to be extra careful and everything, and making turns and stuff, and finally, you know, I would say when my son was probably about six or seven months old, you know, I just decided, you know, I can't live my life scared forever, and just forget about it. You know, it probably really was just a dream.
 
 [00:39:23] Art Bell:  
-So you really, really took it that seriously that for months you watched out for this vehicle?
+So you really, really took it that seriously-
+
+[00:39:26] Karen:  
+I did.
+
+[00:39:26] Art Bell:  
+That for months-
+
+[00:39:27] Karen:  
+Yeah.
+
+[00:39:27] Art Bell:  
+You watched out for this vehicle?
 
 [00:39:29] Karen:  
-Yeah.
+Yeah. Yeah.
 
 [00:39:30] Art Bell:  
 Wow. Okay.

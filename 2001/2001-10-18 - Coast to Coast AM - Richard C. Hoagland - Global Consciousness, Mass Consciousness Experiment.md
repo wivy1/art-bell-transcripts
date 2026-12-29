@@ -784,10 +784,10 @@ No, no question about it.
 And everybody from the New York Times to Time Magazine to Brian Williams to Geraldo to Wolf Blitzer, everybody has commented. This is a different person.
 
 [01:27:37] Art Bell:  
-Well,
+Well, we've seen-
 
 [01:27:38] Richard C. Hoagland:  
-We saw before September 11th.
+Than we saw before September 11th.
 
 [01:27:39] Art Bell:  
 Richard, somehow, America, when it's in great distress, seems to get- I guess we're blessed by God or whatever you want to believe. We seem to get the person appropriate to the job when something extraordinary comes along. Somebody rises somehow to the job. It's happened again and again and again.

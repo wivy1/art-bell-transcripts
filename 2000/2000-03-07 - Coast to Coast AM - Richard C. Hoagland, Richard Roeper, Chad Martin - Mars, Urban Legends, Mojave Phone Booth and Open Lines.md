@@ -2904,16 +2904,16 @@ All right. Your website is members dot Xoom. That's X-O-O-M dot com, forward sla
 That's right.
 
 [02:32:10] Art Bell:  
-That's correct. That's
+That's correct?
 
 [02:32:11] Chad Martin:  
-Correct.
+That's correct.
 
 [02:32:11] Art Bell:  
-Okay. Well, we'll have Keith get a link up to that.
+Okay. Well, we'll have Keith get a link up to that. And again-
 
-[02:32:13] Chad Martin:  
-And again, I'm going to be adding a lot more. I've got a short little three or four minute video. I take on three calls. One guy calls to order a pizza, and he's not joking, Art. He thinks he called a place to order a pizza, and then I got took a call from Scotland and a call from France, and I got it on a little video.
+[02:32:15] Chad Martin:  
+I'm going to be adding a lot more. I've got a short little three or four minute video. I take on three calls. One guy calls to order a pizza, and he's not joking, Art. He thinks he called a place to order a pizza, and then I got took a call from Scotland and a call from France, and I got it on a little video.
 
 [02:32:30] Art Bell:  
 You have all this on video,

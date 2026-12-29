@@ -1041,8 +1041,8 @@ That's why animals can hear, see, smell. All other senses are superior to us.
 [01:27:53] Art Bell:  
 We have a little bit of it left, actually. You know, if there's somebody coming to do you harm, in general, most people can feel that before they know it for sure.
 
-[01:28:03] Michael Rugg:  
-Oh sure. Yeah. Yeah. You get vibes, and so yeah. I mean, if a human being is capable of getting feelings like that and having warnings, and you know, you can be sure the Sasquatch can do it.
+[01:28:02] Michael Rugg:  
+Yeah. Oh sure. Yeah. Yeah. You get vibes, and so yeah. I mean, if a human being is capable of getting feelings like that and having warnings, and you know, you can be sure the Sasquatch can do it.
 
 [01:28:13] Art Bell:  
 Hear, hear.
@@ -1534,7 +1534,13 @@ You said we. How many people are we talking about?
 Five to six. It was just local neighborhood boys. We all had dirt bikes and trail bikes, and we spent a lot of time in the woods.
 
 [01:54:21] Michael Rugg:  
-And so, when you saw it, what sort? Go ahead and tell us what it was doing.
+And so, when you saw it, what sort-
+
+[01:54:22] Caller 9 (John):  
+This thing-
+
+[01:54:24] Michael Rugg:  
+Go ahead and tell us what it was doing.
 
 [01:54:28] Caller 9 (John):  
 Mainly it looked like it was observing us. It was looking at us and watching what we were doing. And it was never violent, except one time, if you could call it violent, they started throwing rocks at us down on the creek. We were having a little cookout, little party type deal,
@@ -1614,8 +1620,8 @@ They did not.
 [01:55:57] Michael Rugg:  
 They probably came close, but they didn't hit you. And that's the way it always is.
 
-[01:56:02] Caller 9 (John):  
-Yes.
+[01:56:00] Caller 9 (John):  
+Came close. Yes.
 
 [01:56:02] Michael Rugg:  
 They'll throw rocks. Go ahead.
@@ -2039,7 +2045,7 @@ Boy, I would sure love to interview somebody with a claim like that. I really wo
 Roswell. I was curious if there were any protocols for interaction. I'll take my call. My answer off the air.
 
 [02:23:51] Art Bell:  
-Any protocols for interaction? Well, that's a good question, actually. Any protocols for interaction with a Bigfoot?
+Any protocols for in- Well, that's a good question, actually. Any protocols for interaction with a Bigfoot?
 
 [02:23:57] Michael Rugg:  
 Oh, you mean what will you do if you bump into one in the woods?

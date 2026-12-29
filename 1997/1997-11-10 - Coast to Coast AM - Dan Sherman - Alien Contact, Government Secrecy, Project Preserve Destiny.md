@@ -65,16 +65,28 @@ Yeah, I was a security policeman. Yes,
 Security policeman. Regular air policeman, as I remember. APs.
 
 [00:07:44] Dan Sherman:  
-Yeah. Actually, they changed that. I think in the early '60s or late '60s, and yeah, late '60s, I think it was a security policeman.
+Yeah. Actually, they changed that. I think in the early '60s or late '60s, and yeah, late '60s, I think it was a security policeman now.
 
 [00:07:52] Art Bell:  
-Now security policeman. Yeah. All right. Sorry about that.
+Security policeman.
+
+[00:07:53] Dan Sherman:  
+Yeah.
+
+[00:07:53] Art Bell:  
+All right. Sorry about that.
 
 [00:07:55] Dan Sherman:  
 Yeah, it's okay.
 
 [00:07:55] Art Bell:  
-Dating myself. Yeah. And you were for how long a security policeman?
+Dating myself.
+
+[00:07:56] Dan Sherman:  
+Yeah.
+
+[00:07:58] Art Bell:  
+And you were for how long a security policeman?
 
 [00:08:01] Dan Sherman:  
 I went into the military in 1982, and I was a security policeman for seven years, a little over seven years. And there's quite a bit of history with this. There was some things that came into play that directed me towards the electronic security or electronic intelligence career field. I was stationed in Korea, and I had a friend there who was an E-linter, that's what we call him, ELINT, and he suggested that I do it. And when I came up for retraining at about seven and a half year mark, I decided to try for it. Actually, the retraining process started a little earlier, but I actually retrained in seven and a half years.
@@ -212,7 +224,7 @@ All right.
 So anyway, he said that due to the contact, the in concert with the government, the aliens were starting a genetic management. That's what they called it, genetic management experiments in 1960. And by 1963, it had been, I guess, gotten got into the final phase of it, and they actually started to genetically manipulate human offspring. And for the reason of to be able to communicate with them intuitively, and now this, of course, I asked a lot of questions, and one of the questions I asked was why. You know, obviously, and he said I really don't know Specifically, we have been told, and I have been told, that you're going to provide a worldwide communications link in the event that all electromagnetic energy is going to be completely eliminated in the future, at some future date. So, I just sat there, and you know, of course, this is a lot to chew on.
 
 [00:17:38] Art Bell:  
-No, no, no. Why? Yeah, it's a lot to chew on. Why you?
+Now, now, now, why - yeah, it's a lot to chew on. Why you?
 
 [00:17:42] Dan Sherman:  
 Well, it's just a random, very random. I mean, I during the experimental phase, this is what was explained to me during the experimental phase. They actually abducted, they were abducting women to test their DNA for some sort genetic predisposition or genetic type of compatibility.
@@ -2426,7 +2438,13 @@ It sounded to me like you were just used for a very, very specific.
 Yeah.
 
 [02:52:23] Art Bell:  
-Purpose. Yeah. And I would say that, and this is just my speculation, that our minds are capable very great deal indeed.
+Purpose.
+
+[02:52:24] Dan Sherman:  
+Yeah.
+
+[02:52:24] Art Bell:  
+And I would say that, and this is just my speculation, that our minds are capable of a very great deal indeed.
 
 [02:52:31] Dan Sherman:  
 Oh, I'm totally convinced of that. Yeah,

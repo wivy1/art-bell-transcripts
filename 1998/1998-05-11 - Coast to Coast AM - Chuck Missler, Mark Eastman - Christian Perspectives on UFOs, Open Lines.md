@@ -38,7 +38,13 @@ It certainly wouldn't surprise me, and eventually they'll begin testing them on 
 Oh no, I hope not.
 
 [00:15:28] Art Bell:  
-I would say that it's nearly inevitable. Yeah. All right. Thank you very much. And maybe the world needs to get a second look at what it's like to use a nuclear device in anger. Just to remember. Just to remember. But it's almost inevitable. India and Pakistan. East of the Rockies, you're on the air. Hi. Hello there. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
+I would say that it's nearly inevitable.
+
+[00:15:31] Caller 1 (Bob):  
+Yeah.
+
+[00:15:33] Art Bell:  
+All right. Thank you very much. And maybe the world needs to get a second look at what it's like to use a nuclear device in anger. Just to remember. Just to remember. But it's almost inevitable. India and Pakistan. East of the Rockies, you're on the air. Hi. Hello there. Going once, going twice, gone. Wildcard line, you're on the air. Hi.
 
 [00:15:55] Caller 2 (Curtis):  
 Hey, Arthur. This is Curtis in San Diego.
@@ -308,7 +314,25 @@ Uh huh.
 And I was right. I was right. We finally took it down and we took it to someone that knew it was an African bee nest.
 
 [00:26:26] Art Bell:  
-It was. Well, then you made a good move. Yeah. I read a story the other day about a couple guys who put the equivalent of about a half a stick of dynamite in a bee's nest. Darwin. And yeah, it was a Darwin Award thing. And they went and hid in the shed, blew the window out of the shed, cut them. They're trying to take the guy to the hospital. The few surviving bees from the bomb blast stung the guy, and he didn't know he was allergic to bees, and it killed him. That's it for him.
+It was. Well, then-
+
+[00:26:27] Caller 4 (Kathy):  
+Yeah.
+
+[00:26:27] Art Bell:  
+You made a good move.
+
+[00:26:29] Caller 4 (Kathy):  
+Yeah.
+
+[00:26:29] Art Bell:  
+I read a story the other day about a couple guys who put the equivalent of about a half a stick of dynamite in a bee's nest.
+
+[00:26:37] Caller 4 (Kathy):  
+Darwin Award.
+
+[00:26:37] Art Bell:  
+And yeah, it was a Darwin Award thing. And they went and hid in the shed, blew the window out of the shed, cut them. They're trying to take the guy to the hospital. The few surviving bees from the bomb blast stung the guy, and he didn't know he was allergic to bees, and it killed him. That's it for him.
 
 [00:26:54] Caller 4 (Kathy):  
 Hey, Art, I called up my friend Lynn Samuels at WABC Radio.
@@ -1480,7 +1504,13 @@ Apparently so, and I think, Art, you're right on track. I think that's one of th
 Yeah.
 
 [01:50:37] Chuck Missler:  
-And I won't go through the whole medical history, but turns out in recent years she had a physical because of some bone cancer in her foot. Right. But in doing the CAT scans and the rest at one of the prominent university clinics, they and they ask her when she had her bone biopsies, it turns out that in her hip there are two evidence of two bone biopsies, and she has no recollection of that. When she indicated she doesn't know what you know what they're talking about, she lost credibility with the examiners because you can't have a procedure like that and not know it. Turns out to make a long story short, by piecing all the evidence together, that apparently was a byproduct of this encounter she had some long you know so many many years ago. Her husband and the woman were quite troubled for a number of other reasons, and their I met with their pastor, and I advised her for lots of reasons. Now that it's disclosed between her and her husband and the pastor, to keep it private because if that gets out, she'll be their lives will be ruined by journalists and people trying to publish in this area, that for their own personal well-being to just keep it quiet. And but the point is, because of those kinds of experiences, I probably have a stronger view about the abductions than Dr. Eastman has. But I think that something is going on. Perhaps many of the encounters, and I think that's what John Mack is dealing with, are very real to the people involved, and they've been profiled.
+And I won't go through the whole medical history, but turns out in recent years she had a physical because of some bone cancer in her foot.
+
+[01:50:45] Art Bell:  
+Right.
+
+[01:50:46] Chuck Missler:  
+But in doing the CAT scans and the rest at one of the prominent university clinics, they and they ask her when she had her bone biopsies, it turns out that in her hip there are two evidence of two bone biopsies, and she has no recollection of that. When she indicated she doesn't know what you know what they're talking about, she lost credibility with the examiners because you can't have a procedure like that and not know it. Turns out to make a long story short, by piecing all the evidence together, that apparently was a byproduct of this encounter she had some long you know so many many years ago. Her husband and the woman were quite troubled for a number of other reasons, and their I met with their pastor, and I advised her for lots of reasons. Now that it's disclosed between her and her husband and the pastor, to keep it private because if that gets out, she'll be their lives will be ruined by journalists and people trying to publish in this area, that for their own personal well-being to just keep it quiet. And but the point is, because of those kinds of experiences, I probably have a stronger view about the abductions than Dr. Eastman has. But I think that something is going on. Perhaps many of the encounters, and I think that's what John Mack is dealing with, are very real to the people involved, and they've been profiled.
 
 [01:52:06] Art Bell:  
 Okay, but this goes back to my original theory, extended from the good doctors, and that was that if our DNA is deteriorating, then somebody, somebodies may well have, in effect, seeded us here, and made an early, albeit somewhat clumsy attempt, to strengthen their own DNA by actually physically mixing with us. When that didn't work out so well, they, or God, as you will, flooded the planet and got rid of the mistakes, and just barely got started all over again. I mean, the whole thing kind of makes sense. If, and if you look at present-day abductions, again, they seem oriented toward genetics and toward reproduction. It seems like a more sophisticated attempt at once what once was a Neville.

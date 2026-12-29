@@ -1577,7 +1577,13 @@ What have you actually created? I understand you're using the rotating magnetics
 What we created was let's just say it's an area within space where within that area, and it's a spherical field. Within that spherical field is an area where time rates will pass slower or faster depending on how we set up the field.
 
 [01:14:32] Art Bell:  
-Good Lord. What sustains this field after you back off your power levels? In other words, you're into some sort of a creation here that I'm almost grasping, but I'm not quite there. What sustains this when you back off on the power levels?
+Good Lord. What sustains this field after you backed off your power levels?
+
+[01:14:41] David Anderson:  
+Well-
+
+[01:14:41] Art Bell:  
+In other words, you're into some sort of a creation here that I'm almost grasping, but I'm not quite there. What sustains this when you back off on the power levels?
 
 [01:14:52] David Anderson:  
 Well, it's the sustaining part of it is is not as confusing to us. Essentially, when we open up the field and it becomes stable, when we back off the power of the laser array we use, we modulate the lasers that are that are using to you know maintain that we use to maintain the field. We have an array of, as I mentioned, of 12 of them around the field today.
@@ -1967,7 +1973,7 @@ Yeah. Well, you know, the benefit of this technology for good applications, ever
 Well, could this ultimately lead, in your opinion, to real time travel? And by that I mean, I hop in a chair surrounded by this field that you now have under control in some years, and I can actually go to three years away. Three years hence, I'll pop out on the other side, and I'll be three years in the future.
 
 [01:44:58] David Anderson:  
-I think. I think will be seriously possible. I there's no reason why it wouldn't be possible. However, I think in the next four or five years, the applications that will be seen will be more using time controlled fields to accelerate research medical, using a time warp field to slow down disease progression or for disease treatment. Sure, is probably the hottest area that that we have attention and are doing research on right now.
+I think, I think eventually it will be seriously possible. There's no reason why it wouldn't be possible. However, I think in the next four or five years, the applications that will be seen will be more using time controlled fields to accelerate research medical, using a time warp field to slow down disease progression or for disease treatment. Sure, is probably the hottest area that that we have attention and are doing research on right now.
 
 [01:45:32] Art Bell:  
 Okay, fine, but you're not ruling out what I just said.

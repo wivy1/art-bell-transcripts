@@ -740,7 +740,19 @@ And it's a fortunate congregation. We empower each other. We eventually find eac
 So, anyway, there is evolution for the odd, right?
 
 [00:56:43] Howard Bloom:  
-Yes, there's now. Well, we're the instigators of evolution. We're the catalysts for new change. You have gone out exploring, and you've explored your territory with enormous concentration, an enormous depth, and you bring back from those explorations things that galvanize tens of millions of people,
+Yes, there's now. Well, we're the instigators of evolution. We're-
+
+[00:56:48] Art Bell:  
+All right.
+
+[00:56:49] Howard Bloom:  
+We're the catalysts for new change. You have gone out exploring, and you've explored your territory with enormous concentration,
+
+[00:56:57] Art Bell:  
+Yes.
+
+[00:56:57] Howard Bloom:  
+An enormous depth, and you bring back from those explorations things that galvanize tens of millions of people,
 
 [00:57:04] Art Bell:  
 And possibly great risk.
@@ -1597,7 +1609,7 @@ But Alexander said, "Oh no, I realize this guy is a coward and he'll fold. I can
 So the barbarians are at our gates.
 
 [02:11:01] Howard Bloom:  
-Absolutely. And in order to resist barbarians, you have to have superior will and confidence. Generating that in our society, superior passion for a society, is what we have to generate. You, I don't know if you want to take that job on.
+Absolutely. And in order to resist barbarians, you have to have superior will. And superior will and confidence. Generating that in our society, superior passion for a society, is what we have to generate. You, I don't know if you want to take that job on.
 
 [02:11:21] Art Bell:  
 Can we win with our technology?

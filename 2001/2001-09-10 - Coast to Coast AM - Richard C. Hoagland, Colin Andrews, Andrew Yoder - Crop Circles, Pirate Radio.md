@@ -575,10 +575,19 @@ How the crop was woven and swirled down, and what Charles has done is he was abl
 Colin, do you have any idea what might produce such a high repetitive voltage? That's just in my world, and I'm you know I'm into electronics, Colin. That's not possible.
 
 [00:37:48] Colin Andrews:  
-No, I'm with you too. I mean, conventional electrical engineering and physics is where I come from. I can't explain it. One would be looking at two insulators moving in opposite directions, certainly creating free electrons. Cool.
+No, I'm with you too. I mean, conventional electrical engineering and physics is where I come from. I can't explain it. One would be looking at two insulators moving in opposite directions, certainly creating free electrons.
+
+[00:38:04] Richard C. Hoagland:  
+It's cool.
 
 [00:38:05] Art Bell:  
-I mean that's an outrageous. That's just an outrageous voltage.
+I mean that's an outrageous- That's just an outrageous voltage.
+
+[00:38:05] Richard C. Hoagland:  
+Guys, this is really cool.
+
+[00:38:09] Colin Andrews:  
+It is.
 
 [00:38:09] Richard C. Hoagland:  
 Let me understand, Colin. If you were to stand still in these formations at a particular spot, you'd get your plus 80 volts.
@@ -956,7 +965,7 @@ So it's kind of it's almost like a cult thing in a way.
 Yeah, really, it is.
 
 [01:06:59] Art Bell:  
-And then there are various motivations though. Some of them I've heard are quite political. For example, some very anti whatever president's in office or anti U.S. or whatever, right?
+Hmm. And then there are various motivations though. Some of them I've heard are quite political. For example, some very anti whatever president's in office or anti U.S. or whatever, right?
 
 [01:07:13] Andrew Yoder:  
 Yeah, there are plenty of stations that are political to one extent or another. Usually, most of the pirates on shortwave, at least, aren't really, really extremely serious. Most of them, at least, have some fun on the air. Most of them aren't, you know, out there every night trying to overthrow the government.
@@ -1483,7 +1492,13 @@ Okay, so no no age barrier. What about at the other end? Are there older people 
 Yeah, there are some. I know of at least a couple of senior citizens who do broadcast.
 
 [01:46:58] Art Bell:  
-Really? Is most of it? Do you think teenagers?
+Really?
+
+[01:46:59] Andrew Yoder:  
+So-
+
+[01:47:00] Art Bell:  
+Is most of it, do you think, teenagers?
 
 [01:47:04] Andrew Yoder:  
 No, I would say FM and shortwave pirating seem to be a bit different. A lot of the shortwave pirates are guys who either are interested in electronics or ham radio, and most of them have gone through, have had some experience with radio. Whereas the FM guys, a lot of those guys seem to be younger, and they'll be, you know, more like teenagers. Whereas the shortwave, I would say, more twenties and thirties.

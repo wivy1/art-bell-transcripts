@@ -941,10 +941,10 @@ Yeah, okay, we'll talk about that. I was wondering if we were going to get into 
 Oh,
 
 [01:32:44] Tim:  
-I had a extreme headache, and actually since the event, I get the same type of headache almost every day. And as I said, my friend he got sick, and we both had pain in our abdomen. And when we looked, we our abdomen, our side, it was inflamed and red.
+I had a extreme headache, and actually since the event, I get the same type of headache almost every day. And as I said, my friend he got sick, and we both had pain in our abdomen. And when we looked, we- our abdomen, our side, it was inflamed and red. And-
 
-[01:33:05] Art Bell:  
-And you know, these sorts of things are signs of, dare I say it, some sort of something that occurred to you that you were not aware of consciously. Perhaps through hypnosis, it might be brought back. I dare I suggest something did occur to you.
+[01:33:07] Art Bell:  
+You know, these sorts of things are signs of, dare I say it, some sort of something that occurred to you that you were not aware of consciously. Perhaps through hypnosis, it might be brought back. I- dare I suggest something did occur to you?
 
 [01:33:25] Tim:  
 Well, let me continue on. We decided the night that we got home that we would keep a journal in case we remembered anything. You know that maybe we had forgotten in the excitement. You know, we wanted to write our stories down. We wanted to keep journals, especially the way we felt afterwards. You know, just the usual stuff, just to you know,

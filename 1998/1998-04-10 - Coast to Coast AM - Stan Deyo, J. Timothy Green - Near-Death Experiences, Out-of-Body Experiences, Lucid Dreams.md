@@ -1529,13 +1529,25 @@ Doctor?
 Yes.
 
 [02:23:13] Art Bell:  
-Here's one of the reasons I'm so afraid of this. Have you ever passed out?
+Here's one of the reasons I'm so afraid of this.
+
+[02:23:18] J. Timothy Green:  
+Uh-huh.
+
+[02:23:20] Art Bell:  
+Have you ever passed out?
 
 [02:23:20] J. Timothy Green:  
 Yeah.
 
 [02:23:22] Art Bell:  
-Yeah. When you pass out from a conscious state, you know you faint. What we call fainting. I. This is many, many years ago. I had dental work done, and I was at a drive-in theater back in the days when they used to really have those. And I, as a result of one of the drugs they gave me, I passed out. And it wasn't an immediate thing; it was kind of a slow, buzzing, humming thing that that began, kind of came on me. I'm struggling for words here. The buzzing increased, the consciousness decreased, and finally, of course, I passed out and then woke back up again. But the beginning of an OBE is eerily similar to that, and that scared the hell out of me. I mean, to lose control, to pass out, is really a frightening thing.
+Yeah. When you pass out from a conscious state, you know, you faint.
+
+[02:23:28] J. Timothy Green:  
+Uh-huh.
+
+[02:23:29] Art Bell:  
+What we call fainting. I. This is many, many years ago. I had dental work done, and I was at a drive-in theater back in the days when they used to really have those. And I, as a result of one of the drugs they gave me, I passed out. And it wasn't an immediate thing; it was kind of a slow, buzzing, humming thing that that began, kind of came on me. I'm struggling for words here. The buzzing increased, the consciousness decreased, and finally, of course, I passed out and then woke back up again. But the beginning of an OBE is eerily similar to that, and that scared the hell out of me. I mean, to lose control, to pass out, is really a frightening thing.
 
 [02:24:20] J. Timothy Green:  
 Yes, it is.
@@ -1955,13 +1967,16 @@ Let me just for your caller, if he continues to have lucid dreams over an extend
 So lucid dreams are more likely to come before the OBE.
 
 [02:50:10] J. Timothy Green:  
-Correct.
+Correct. Yes.
 
 [02:50:12] Art Bell:  
-Yes. Interesting. Oh, very interesting. Okay. Wildcard line, you're on the air with Doctor Green. Hi.
+Interesting. Oh, very interesting. Okay. Wildcard line, you're on the air with Doctor Green. Hi.
 
 [02:50:16] Caller 11:  
-Hi. I. How are you guys doing?
+Hi. I- How are you guys doing?
+
+[02:50:19] J. Timothy Green:  
+Good.
 
 [02:50:19] Art Bell:  
 We're fine. Where are you?

@@ -636,10 +636,10 @@ And heck, they don't even use them. Heck, in fact, right now they just got them 
 Probably historical record.
 
 [00:25:35] Michael Marcum:  
-Yeah, yeah.
+Yeah, mm-hmm. Yeah, now.
 
 [00:25:36] Art Bell:  
-Now, so anyway, what did you do? Take a pickup truck? Those things are heavy, aren't they?
+So anyway, what did you do? Take a pickup truck? Those things are heavy, aren't they?
 
 [00:25:43] Michael Marcum:  
 Yeah, the biggest one I had weighed 350 pounds.
@@ -1451,7 +1451,7 @@ Your microwave oven?
 Yeah. There's like a, there's a transformer inside that, and basically-
 
 [00:54:48] Art Bell:  
-You like transformers, don't you, Michael?
+You- you like transformers, don't you, Michael?
 
 [00:54:49] Michael Marcum:  
 Ah, yeah, it's kind of like- I guess you'd call it a hobby. That's like I've always been interested in. That's like I've always been interested. Heck, I've been interested in those things since I was, like, 12 or 13. So-

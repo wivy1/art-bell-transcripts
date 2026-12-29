@@ -526,11 +526,17 @@ All right.
 [01:01:08] Robert Ghost Wolf:  
 That's 1-800-905-8367. 1-800-905-8367.
 
-[01:01:18] Art Bell:  
-Is that a twenty?
+[01:01:19] Art Bell:  
+Is that a twenty-four-hour-
 
 [01:01:21] Robert Ghost Wolf:  
-There are operators standing online right now. All right, to take up because of what happened to the web, or they can call the Wolf Lodge office in Washington, which is 509-465-1606.
+There are operators standing online right now.
+
+[01:01:23] Art Bell:  
+All right.
+
+[01:01:24] Robert Ghost Wolf:  
+To take up because of what happened to the web, or they can call the Wolf Lodge office in Washington, which is 509-465-1606.
 
 [01:01:36] Art Bell:  
 All right, that's 509-465-1606. It would be it's odd that your site and my site are both down. I think it's traffic related. All right, now back to Phoenix, Arizona, and Grandfather One. The question was: all of these changes that are going to occur, including a world war, will there be a different effect in the cities than there is in the country?

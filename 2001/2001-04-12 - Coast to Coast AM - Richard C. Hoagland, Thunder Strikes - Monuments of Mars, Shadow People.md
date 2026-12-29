@@ -2678,7 +2678,19 @@ Definitely.
 What?
 
 [02:19:51] Thunder Strikes:  
-Remember, just you've got two dream times, hon. You've got the dream time here in the third dimension when you're awake, like we are right now, hopefully. Right. And then you've got the dream time at night and when you're asleep.
+Remember, just you've got two dream times, hon. You've got the dream time here in the third dimension when you're awake, like we are right now, hopefully.
+
+[02:19:57] Caller 9 (Christine):  
+Right.
+
+[02:19:58] Thunder Strikes:  
+And then you've got the dream-
+
+[02:19:59] Caller 9 (Christine):  
+This is more of a dream than-
+
+[02:20:00] Thunder Strikes:  
+The dream time at night and when you're asleep.
 
 [02:20:03] Caller 9 (Christine):  
 Okay, good.

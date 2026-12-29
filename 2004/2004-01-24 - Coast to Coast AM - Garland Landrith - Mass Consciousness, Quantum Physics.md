@@ -903,7 +903,13 @@ Well, as a controlled experiment, the other thing you can do is to start the pro
 It's amazing. It is absolutely amazing what's going on out there.
 
 [00:55:30] Art Bell:  
-Okay. Can you explain the process that allows the physical manipulation through the air without any energy transfers that we understand?
+Well, okay. Can you explain the process that allows the physical manipulation through the air without any energy -
+
+[00:55:41] Garland Landrith:  
+Transfers.
+
+[00:55:42] Art Bell:  
+- that we understand?
 
 [00:55:43] Garland Landrith:  
 Yes, exactly. It's modern physics, at least the regular, you know, physics that we think of, not the quantum level physics, cannot explain it. Because when you look at the brain has very low voltage emissions.
@@ -987,12 +993,12 @@ But it's true.
 No, it's there is some amazing things going. And the study I just mentioned has been done. Well, there's another variation on it too. They did another one with EEGs, actually an fMRI, excuse me. And they had you know because they were so dumbfounded by these results in this particular laboratory, you know laboratory, they did it in another laboratory, replicated the same results. And not only that, they used an MRI and they found not only was did this happen, did we know two seconds beforehand? We also knew four seconds with an MRI. So the so we actually know things before they're going to happen.
 
 [00:59:59] Art Bell:  
-That's remarkable, and it says all kinds of things about the nature of time. Boy, does it say a lot about you. Got it.
+That's remarkable, and it says all kinds of things about the nature of time. Boy, does it say a lot about it.
 
-[01:00:11] Garland Landrith:  
-Now we're starting to talk about quantum.
+[01:00:10] Garland Landrith:  
+You got it. Now we're starting to talk about quantum.
 
-[01:00:12] Art Bell:  
+[01:00:14] Art Bell:  
 Well, I assume that a quantum field exists not in linear time as we understand it, but out across time-in the present, in the past, in the future-it just is everywhere.
 
 [01:00:29] Garland Landrith:  
@@ -1560,7 +1566,7 @@ They said it was the best designed EEG study that ever seen. They couldn't throw
 And yet, you see, this could be the answer for so much that science can't explain and tends to laugh at people who claim psychic abilities and foreknowledge and all kinds of things that people do experience and science, you know, just laughs away at. Well, this may explain a lot of that.
 
 [01:38:09] Garland Landrith:  
-Yes, exactly. Beautifully put. The there is so many mysteries, and yet, it's funny that the scientists are oftentimes the ones that are the least open. I talk to so many people about psychic stuff, and people don't believe it, and they don't even, but they haven't heard of anywhere near the research, like the research on staring. Here's another great one.
+Yes, exactly. Beautifully put. There is so many mysteries, and yet, it's funny that the scientists are oftentimes the ones that are the least open. I talk to so many people about psychic stuff, and people don't believe it, and they don't even, but they haven't heard of anywhere near the research, like the research on staring. Here's another great one.
 
 [01:38:34] Art Bell:  
 Sure.

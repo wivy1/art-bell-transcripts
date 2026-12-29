@@ -844,7 +844,13 @@ And President Reagan revised it at the and it was designated the B-1B, and I got
 What's your educational background like?
 
 [00:57:01] Albert Taylor:  
-I have a master's in aeronautical engineering and a doctorate in psychology and physiology. And
+I have a master's in aeronautical engineering.
+
+[00:57:05] Art Bell:  
+Mm-hmm.
+
+[00:57:06] Albert Taylor:  
+And a doctorate in psychology and physiology. And-
 
 [00:57:12] Art Bell:  
 That's a lot of education.
@@ -1276,10 +1282,34 @@ Kelly Johnson helped design that aircraft along with a lot of other stealth or S
 Well, I know they took the SR-71 out of service for a while, the Blackbird they called it, and then they put it back into service, indicating that there was a need and there was a gap. Right, right.
 
 [01:13:19] Albert Taylor:  
-Yeah, but you know the only thing I think one of the main reasons not because it couldn't provide a service it was an economical reason because the U-2 migrated into a TR one model and it was more economically feasible to use the U the TR one to do the same mission that the SR-71 was doing. The SR-71 had a tremendous amount of support needed a tremendous amount of support just to complete one mission. We're talking not only about tankers available because it couldn't it it couldn't take off with a full load of fuel so you had to have tankers lined up to where it was going to go massive ground support equipment and that type of thing, and a U-2 or a TR one, virtually, could is one of the few spy vehicles or reconnaissance vehicles that we have that gets miles to the gallon. Gets 3 miles to the gallon,
+Yeah, but you know the only thing I think one of the main reasons not because it couldn't provide a service it was an economical reason because the U-2 migrated into a TR one model and it was more economically feasible to use the U the TR one to do the same mission that the SR-71 was doing. The SR-71 had a tremendous amount of support needed a tremendous amount of support just to complete one mission. We're talking not only about tankers available because it couldn't it it couldn't take off with a full load of fuel so you had to have tankers lined up to where it was going to go massive ground support equipment and that type of thing, and a U-2 or a TR one, virtually, could is one of the few spy vehicles or reconnaissance vehicles that we have that gets miles to the gallon. Gets 3 miles to the gallon.
 
 [01:14:11] Art Bell:  
-which is unheard of for a jet. So anyway, what do you think that we can actually do now? I mean, you said we can leave the atmosphere, be in essentially what low Earth orbit, with a craft, and then return.
+Three-
+
+[01:14:11] Albert Taylor:  
+Which is unheard of for a jet.
+
+[01:14:13] Art Bell:  
+So anyway, what do you think that we can actually do now? I mean, you said we can leave the atmosphere.
+
+[01:14:23] Albert Taylor:  
+Mm-hmm.
+
+[01:14:24] Art Bell:  
+Be in essentially what, low Earth orbit?
+
+[01:14:27] Albert Taylor:  
+Mm-hmm.
+
+[01:14:28] Art Bell:  
+With a craft.
+
+[01:14:29] Albert Taylor:  
+Mm-hmm.
+
+[01:14:29] Art Bell:  
+And then return.
 
 [01:14:30] Albert Taylor:  
 Yes.

@@ -161,13 +161,13 @@ You know, that's 4,500 feet of line. Did I hit water? So I did. What I did is I 
 Lifesavers.
 
 [00:07:43] Mel Waters:  
-Yeah. So when it hits the water, the lifesavers will dissolve.
+Yeah. So when it hits the water, the lifesavers will dissolve. So-
 
 [00:07:48] Art Bell:  
-That's true. Oh, I see. So very smart. So
+That's true. Oh, I see. So very smart. So the-
 
 [00:07:51] Mel Waters:  
-It's an old shark fisherman's trick. There, we used to send our bait out on a balloon attached to a roll of lifesavers, and the bait would go out into the ocean on the tide.
+Yeah, it's an old shark fisherman's trick there. We used to send our bait out on a balloon attached to a roll of lifesavers, and the bait would go out into the ocean on the tide.
 
 [00:08:01] Art Bell:  
 Yeah.
@@ -1609,13 +1609,13 @@ It's 20-pound test line, right?
 Mhm.
 
 [00:53:35] Art Bell:  
-And you have got one pound down at the end of it, tied on the end of it.
+And you have got one pound down at the end of it, tied on the end of it, right?
 
 [00:53:38] Mel Waters:  
-Right. That's right.
+That's right.
 
 [00:53:39] Art Bell:  
-So-
+So here-
 
 [00:53:40] Mel Waters:  
 So one of the things is it's and this has become a moot point at this point. But if I drop much more line down there, and based on what your caller said, this line will break at probably at the top of the line because that's where all the pressure will be. So,
@@ -2758,7 +2758,10 @@ You know, that is a thought. I mean, it's
 Look when after you know, if I decide you know to basically take the money and run.
 
 [01:44:08] Art Bell:  
-Yeah. Yeah.
+Yeah.
+
+[01:44:08] Caller 24 (Flo):  
+Yeah.
 
 [01:44:08] Mel Waters:  
 I still want to know what's down there. I want some mechanism to know. I mean, my original line of inquiry really was, "Is this the deepest hole around?" I mean, that was my original question I put forward, and you know, I think I got an answer to that. But now I'd like to know what the heck is this thing. Now, so that's where I'm coming from now. And one way or another, I mean, I'm, I think I'm at the point where I'm open up. My beliefs are such that if we had a psychic look at it, a remote viewer, I don't whatever, that I would be willing to accept, you know, what they have to say about this. You know, if they looked into it and saw what was at the bottom or what was going on over there, I think at this point I can accept that. Boy, I tell you what, I've had accept in the last couple of days here. I can accept anything at this point.
@@ -3897,7 +3900,7 @@ Indeed. Also, not far from where my property was. Well, I mean, relatively speak
 Kennewick Man. Yes, right.
 
 [02:30:35] Mel Waters:  
-Along the-
+Mm-hmm. Along the Columbia.
 
 [02:30:36] Art Bell:  
 So that is- that's a very unusual area up there.

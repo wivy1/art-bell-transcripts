@@ -165,7 +165,13 @@ I don't think so. I just don't think that's the way it works. I mean, I, I don't
 
 I mean, the, the. Because we, you know, with certain exceptions like the Travis Walton case, which was made into this movie, you know, what is it, Fire in the Sky? That right. That he was gone for five or six days, but usually it's a matter of two or three hours. You know, it's not, not a long phenomenon.
 
-And there may be cases where, you know, I did hear of one case where a airplane, small airplane, disappeared out in the Bermuda Triangle area, and, but I mean, you can't really. It didn't go into the water, but, you know, was taken up, but at least that was the, that was the.
+And there may be cases where, you know, I did hear of one case where a airplane, small airplane, disappeared out in the Bermuda Triangle area, and, but I mean, you can't really. It didn't go into the water, but, you know, was taken up, but-
+
+[00:24:11] Art Bell:  
+Sure.
+
+[00:24:12] John Mack:  
+At least that was the, that was the.
 
 [00:24:16] Art Bell:  
 No, I don't.

@@ -1309,7 +1309,13 @@ Simple as that.
 So we're, we're even talking cryptically when we're on the phone. We're not even saying anything specific. But anyway, I was angry. I was angry that he didn't come. You know, here's a friend that I needed, and he didn't come. So I decided, okay, I'm going to go back out to the garage. I had taken out a table and a big light to let this guy examine Freddie. You know, which we took to calling this alien Freddie because Gary said it reminded him of one of his old bosses.
 
 [01:47:15] Art Bell:  
-So Gary named. I don't mean to laugh.
+So-
+
+[01:47:17] Jonathan Reed:  
+And so-
+
+[01:47:17] Art Bell:  
+So Gary, Gary named him- I don't mean to laugh. Gary named him.
 
 [01:47:19] Jonathan Reed:  
 Right. No, no. Exactly. Gary named him Freddie. I didn't want to give it a name. I didn't. I did not want to make it personal.
@@ -2895,8 +2901,11 @@ Hello.
 [03:22:36] Caller 17:  
 Thank you for taking my call. I got a quick question for the doctor. I'm just curious. I know for every force, there's an opposing force, and the people who tried to destroy his life are they still after him? And why do you think that they would be opposed to the goodness that's coming from this?
 
+[03:23:00] Jonathan Reed:  
+Well, believe-
+
 [03:23:00] Art Bell:  
-All good questions. Yeah.
+All, all good questions. Yeah.
 
 [03:23:02] Jonathan Reed:  
 Believe it or not, the major conspiracy to silence me and anybody around me comes from the United States of America, and I think that's interesting in itself. Most other countries have either submitted the fact that extraterrestrial life does exist, and they have files that prove it. They don't seem to bother me. They seem to leave me alone. I live in Vancouver, Canada, and I and for the most part, I don't do much in the United States. As of 2004, I quit speaking in the United States because too many people were dead, and I decided I would go a different direction. And it's not that I'm not speaking; it's that I'm speaking to a different type of group who's willing to listen. And that's all it. That's all I've ever asked was just for people to listen.

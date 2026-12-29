@@ -607,10 +607,10 @@ I guess one other thing I should say too is that not having power is dangerous. 
 Oh yes.
 
 [01:01:01] Andrew Karam:  
-We can't necessarily conserve ourselves into, if you will, a safer world because deliberately denying ourselves that power is also going to cost lives. It's.
+We can't necessarily conserve ourselves into, if you will, a safer world because deliberately denying ourselves that power is also going to cost lives. It's- I don't really-
 
-[01:01:12] Art Bell:  
-I don't really. No easy answers, Andy. No easy answers. Hold tight. We're going to do a break very quickly.
+[01:01:15] Art Bell:  
+No easy answers, Andy. No easy answers. Hold tight. We're going to do a break very quickly.
 
 [01:01:20] Andrew Karam:  
 Well, it's actually a pretty proven technology. What they do is they stick pipes into the ground and then they circulate refrigerant through it and they just freeze solid the soil and the water that's in the vicinity of the pipes, and the intention is to try to block off anything that's going through. Basically, you make this wall. It's the advantage of an ice wall is that you can put them in. Well, I can't say easily, but you can put them in more easily than trying to put in like a solid concrete wall. But even better than that, you know, we've already talked about the earthquakes in that area. If you have an earthquake and you've got a slab of concrete going down to bedrock, the earthquake can just crack that, and you've got to dig it up to fix it. The ice is more or less self healing.

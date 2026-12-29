@@ -596,7 +596,13 @@ Kind of like Walt Disney meets Tibetan mandalas.
 Yeah, yeah, I'm getting it, Daniel. How in the world, how in the world, can people taking this drug have such a similar experience unless they actually are in a place that really is? In other words, you would expect a drug would have very different effects on different people, firing off in a different way. But for them to have a common experience, as you're describing, would seem to suggest that it's real. That whatever it is, you're transforming into, be able to understand and see around you, really is in existence.
 
 [00:59:50] Daniel Pinchbeck:  
-Yeah, I mean, I definitely felt that it was at least as real as this reality. If you look at you know superstring theory and like you know the Brian Greene books and so on. I mean, yes, quantum physics kind of opens up the possibility that there are these other dimensions.
+Yeah, I mean, I definitely felt that it was at least as real as this reality. If you look at you know superstring theory and like you know the Brian Greene books and so on. I mean,
+
+[01:00:00] Art Bell:  
+Yes.
+
+[01:00:01] Daniel Pinchbeck:  
+You know, quantum physics kind of opens up the possibility that there are these other dimensions.
 
 [01:00:05] Art Bell:  
 Oh, of course it does.
@@ -605,7 +611,13 @@ Oh, of course it does.
 10 or 11 dimensions of spacetime.
 
 [01:00:07] Art Bell:  
-That's right. Yes.
+That's right.
+
+[01:00:08] Daniel Pinchbeck:  
+You know.
+
+[01:00:08] Art Bell:  
+Yes.
 
 [01:00:09] Daniel Pinchbeck:  
 So, and but you know, of course, physics doesn't want to kind of project the possibility that you know we could actually be connected to those other dimensions or have kind of direct experiences of them.

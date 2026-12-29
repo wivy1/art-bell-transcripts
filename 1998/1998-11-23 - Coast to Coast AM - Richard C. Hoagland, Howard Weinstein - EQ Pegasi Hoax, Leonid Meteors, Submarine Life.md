@@ -965,10 +965,16 @@ Yes.
 Was it possible, almost always, to identify a Russian submarine by the cavitation, or how do you identify a Russian sub?
 
 [00:49:41] Howard Weinstein:  
-By various, the submariners are well trained in being able to identify Russian submarines by the types of - by the way the screw rotates, the types of noises and tones that the Russian sub might transmit through the water, and various other.
+By various - the sonarmen are well trained in being able to identify Russian submarines by the types of - by the way the screw rotates, the types of noises and tones that the Russian sub might transmit through the water, and various other.
 
 [00:50:04] Art Bell:  
-All right, let me ask you this, and remember now, you don't have to answer where you think I'm going to get you in trouble, but I've always wondered, are - is each submarine, both American and Russian, unique in its - so unique in its signature that a computer can digest what it's hearing and not only tell you what class sub it is, but which sub it is?
+All right, let me ask you this.
+
+[00:50:05] Howard Weinstein:  
+Sure.
+
+[00:50:06] Art Bell:  
+And remember now, you don't have to answer where you think I'm going to get you in trouble, but I've always wondered, are - is each submarine, both American and Russian, unique in its - so unique in its signature that a computer can digest what it's hearing and not only tell you what class sub it is, but which sub it is?
 
 [00:50:29] Howard Weinstein:  
 They can usually determine what class of submarine it is, and an experienced operator, an experienced sonar operator, a human being, can in some cases get it down to the exact boat.
@@ -1307,7 +1313,7 @@ Right.
 The next obvious question is the submarine itself. How fast can a submarine go? Or no, better question: How fast could the USS Pargo go?
 
 [01:15:37] Howard Weinstein:  
-Well, you know, the only limitation to a submarine's speed was its - the - of course, its power plant and the screw. Now, how fast could we go?
+Well, you know, the only limitation to a submarine's speed was its - the - of course, its power plant and the shaft and the screw. Now, how fast could we go?
 
 [01:15:52] Art Bell:  
 Mm-hmm.

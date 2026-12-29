@@ -186,7 +186,7 @@ Well, I've been a fan since '93, and this is the first time I've gotten a chance
 Fire away.
 
 [00:24:36] Caller 3 (Jason):  
-Well, you know, I've also always been a really interested person in hallucinogenics and where that actually takes you. Strieber. I'm not sure if you're familiar with Stanislav Grof, but he.
+Well, you know, I've also always been a really interested person in hallucinogenics and where that actually takes you. I'm not sure if you're familiar with Stanislav Grof, but he.
 
 [00:24:49] Art Bell:  
 I know the name.
@@ -222,7 +222,13 @@ And I exist in it's it could be another dimension or a universe, like anywhere f
 So, what did you tell them when they said, "How do you know?" What did you say?
 
 [00:28:18] Caller 4 (Mark):  
-I just said, "I know. I just know." It's like I knew what the throw of the dice was going to be. It was a simple, like 50-50 chance. You know, you roll the dice. Well, you put your money down.
+I just said, "I know. I just know." It's like I knew what the throw of the dice was going to be. It was a simple, like 50-50 chance. You know, you roll the dice. Well -
+
+[00:28:29] Art Bell:  
+Mm-hmm.
+
+[00:28:29] Caller 4 (Mark):  
+You put your money down.
 
 [00:28:31] Art Bell:  
 I know how it works. I lived in Nevada for a lot of years. Okay, well, you'd be a popular guy in Nevada, no question about that. Another example: somebody with precognitive abilities, not far into the future, 10, 15, 20 seconds, whatever - that's about all you'd need in a situation like that, huh? West of the Rockies, you're on the air. Hello.
@@ -291,7 +297,19 @@ That's right.
 And well, I was going through a period. It was after she had died. Well, and other - I'd had all kinds of out-of-body experiences when she was alive. Always from sleep. Although I'd remember a lot of them, but I had just after she died, I went. I was going through a horrible period. My son and I were just dropped right into terrible poverty, and something came up for him that looked like if it worked, we could be like multimillionaires. And I was in a - for the first time in about 10 years, I was in a very relaxed state. I was just reading in bed, and suddenly this had never happened before. While awake, out of the blue, I went into, I went under, hypnotically, or some people might have said I just fell. I wasn't sleeping though. And I was in another place. And as I was moving around, I have to tell you this too: about I'm a smoker, and my hypnotist, who I became, who I came to call my psychic, my spiritual advisor, really wanted me to quit smoking. And I did do it in the '70s, but I was back to smoking in the '90s. And I had also read in Ruth Montgomery many years before that her channeler had kept telling her to quit smoking because it was so much harder after you died, or it went to the other side. Okay, so I'm -
 
 [00:35:11] Art Bell:  
-You mean harder to quit, or harder? You mean they've got? You mean they've got cigarettes on the other side?
+You mean harder to quit -
+
+[00:35:12] Caller 6 (Cass):  
+Yes.
+
+[00:35:12] Art Bell:  
+Or harder? You -
+
+[00:35:14] Caller 6 (Cass):  
+It's harder to -
+
+[00:35:14] Art Bell:  
+You mean they've got - you mean they've got cigarettes on the other side?
 
 [00:35:17] Caller 6 (Cass):  
 Well, you can't. You still have the desire, but you can't smoke.
@@ -414,13 +432,7 @@ I don't see any evidence of UFOs here.
 I've seen many, Whitley, but I'll tell you the one we've got up there right now, as you point out, it's not necessarily the best one. But as I said, I'll be a monkey's uncle if that's all space debris. There's no way in hell.
 
 [00:48:53] Whitley Strieber:  
-It isn't, of course not, of course not. And then you add to that all of the video, but you add to that in addition to all of the UFO video. Then you have to ask yourself the question: Okay, are they? If they're flying around here, would they? Would they not be on the ground also? And so turn it around. Say we have the ability to go among the stars and to go to other planets, other solar systems, and we find an intelligent species who's not quite as advanced as us. I don't buy the idea that the Grays are light years ahead of us by any means. We'll get into that over the course of the show.
-
-[00:49:37] Art Bell:  
-Why not?
-
-[00:49:39] Whitley Strieber:  
-But we find somebody. We are going. Here's what's going to happen. Our scientists are going to say, "Be careful. Don't get diseases from them. Don't give them diseases. So handle them carefully." They are also going to say, "Do not interrupt their culture or their politics. Do not let them know you're here because we want to study their culture." Then they are going to say, "As time goes on, we're going to want to study their DNA. We're going to want to study their bodies, their physical characteristics. We're going to want to learn everything we can about them." And we will be doing to those people exactly what's being done to us today.
+It isn't, of course not, of course not. And then you add to that all of the video, but you add to that in addition to all of the UFO video. Then you have to ask yourself the question: Okay, are they? If they're flying around here, would they? Would they not be on the ground also? And so turn it around. Say we have the ability to go among the stars and to go to other planets, other solar systems, and we find an intelligent species who's not quite as advanced as us. I don't buy the idea that the Grays are light years ahead of us by any means. We'll get into that over the course of the show. Why not? But we find somebody. We are going. Here's what's going to happen. Our scientists are going to say, "Be careful. Don't get diseases from them. Don't give them diseases. So handle them carefully." They are also going to say, "Do not interrupt their culture or their politics. Do not let them know you're here because we want to study their culture." Then they are going to say, "As time goes on, we're going to want to study their DNA. We're going to want to study their bodies, their physical characteristics. We're going to want to learn everything we can about them." And we will be doing to those people exactly what's being done to us today.
 
 [00:50:28] Art Bell:  
 I suppose if we had the chance, we would certainly, certainly do that. Whitley, is there any possibility that the Grays have not come across hundreds or thousands of light years to reach us, but that in fact they have simply crossed a dimensional barrier?
@@ -680,7 +692,7 @@ Or magic, or the internet, magic, magic, and but it's it goes even deeper than t
 That's right.
 
 [01:43:47] Whitley Strieber:  
-Parallel universe. And we are also realizing that there are ways of crossing interstellar space that are outside of space time. They could even - we haven't discussed this yet tonight - be time travelers, and all of these things are now possible. In other words, they could be coming at us from different directions, conceivably even more than one different direction, which is extraordinary. Now, look at just one technology. They have the ability to use invisibility awesomely. They are really very capable of using invisibility. But let's go back now to that night when the little being - he's beside the filmmaker. He turns his head, turns into the head of a falcon, then he disappears. Then he leaves. Andrew and I see him moving down the deck, translucent. In other words, partly visible. The people inside have experienced a burst of heat. The reason is that he has been doing something to bend light. That's why he disappeared. But whatever he was doing caused heat because it takes energy to bend light, and he held that heat technologically in his immediate proximity so that they would not feel it and be aware of his presence. Then, when he realized we were coming closer, and he was caught between them and us, and with me especially being so sensitized to them, I might have very well have detected his presence in one way or another in the room. He decided to take off. He then released part of his invisibility, therefore a burst of heat. And when we saw him, he was still partly invisible and partly visible, in other words, translucent.
+A parallel universe. And we are also realizing that there are ways of crossing interstellar space that are outside of space time. They could even - we haven't discussed this yet tonight - be time travelers, and all of these things are now possible. In other words, they could be coming at us from different directions, conceivably even more than one different direction, which is extraordinary. Now, look at just one technology. They have the ability to use invisibility awesomely. They are really very capable of using invisibility. But let's go back now to that night when the little being - he's beside the filmmaker. He turns his head, turns into the head of a falcon, then he disappears. Then he leaves. Andrew and I see him moving down the deck, translucent. In other words, partly visible. The people inside have experienced a burst of heat. The reason is that he has been doing something to bend light. That's why he disappeared. But whatever he was doing caused heat because it takes energy to bend light, and he held that heat technologically in his immediate proximity so that they would not feel it and be aware of his presence. Then, when he realized we were coming closer, and he was caught between them and us, and with me especially being so sensitized to them, I might have very well have detected his presence in one way or another in the room. He decided to take off. He then released part of his invisibility, therefore a burst of heat. And when we saw him, he was still partly invisible and partly visible, in other words, translucent.
 
 What we're looking at there, Art, is the function of technology. We are in the process right now of understanding invisibility. We will be building and creating devices that enable invisibility very soon. But with the difference that our solution is much more elegant than that, and will not require the presence of something that bends light and that therefore has to do with gravity. It works differently. One of the things that the visitors do have is the ability to manipulate gravity. This they this is something we're far away from, and it's another thing that suggests to me that they may be from another reality, as well as maybe another planet. Maybe the two things are the same. I don't know because the manipulation of gravity seems right now very far from possible to us, but the visitors do it easily. When they used to arrive at the cabin, you would hear them in a little ship come across the right across the roof, and you would hear things like it sounded like ball bearings clicking in it, going click, click, click, and it would drop down into the little yard in front of the house. You wouldn't be able to see it, but you knew it was there because you had just heard it arrive. And you had to be - I learned to be very insistent with myself. And the more determined I became to not let go of those things, the more I noticed the little things, the little giveaways of the visitors as they moved around in the yard. You could hear them, for example, even though they were invisible, you could still hear them.
 

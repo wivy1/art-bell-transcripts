@@ -1507,7 +1507,13 @@ But specifically because of the natural catastrophes, many of these catastrophes
 But if it happens slowly enough, Sean, like a television slowly going bad, you don't notice it.
 
 [01:59:56] Sean David Morton:  
-Correct. Correct.
+Correct.
+
+[01:59:57] Art Bell:  
+Right.
+
+[01:59:57] Sean David Morton:  
+Correct.
 
 [01:59:58] Art Bell:  
 Hold on, we'll be right back to you. Sean Morton is my guest. All right, now back to Sean Morton. Hi, Sean.

@@ -1235,10 +1235,10 @@ New religion.
 Yeah.
 
 [01:33:09] Art Bell:  
-That's fascinating. I suppose it could be. Yeah.
+That's fascinating. I suppose it could be.
 
-[01:33:14] James Gardner:  
-Well, as you know, we talked earlier about how essential it was that Judeo-Christian, the Judeo-Christian belief system, to the birth of science. But it works both ways.
+[01:33:13] James Gardner:  
+Yeah. Well, as you know, we talked earlier about how essential it was that Judeo-Christian, the Judeo-Christian belief system, to the birth of science. But it works both ways.
 
 [01:33:29] Art Bell:  
 I suppose yes, it would. Where do you go in trying to nail this down, theory-wise, from here? I mean, you've written your book. Now, what? Where? How do you proceed?

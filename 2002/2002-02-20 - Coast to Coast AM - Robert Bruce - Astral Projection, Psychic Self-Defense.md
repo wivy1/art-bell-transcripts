@@ -830,7 +830,13 @@ Oh God!
 Yes, and jump after it, and I had no control. It was like you know, the car bogged when your wheels are just spinning. You're trying to move and do things, but you're just not connecting with your body. Yes, it's an amazing feeling, and but with my experience with OBE, I tried everything. I was no novice at that state, and I managed to regain control just at the last moment and very quickly put the baby down.
 
 [01:11:19] Art Bell:  
-All right. Well, that's going to cause me to immediately ask you about something, Robert. Yeah. That's an incredible story you just told. Now, I have, in this country, story after story after story, of people doing things like that, inexplicable things, that are just criminal and axe murderers and people who eat other people and throw people out of windows. You name it. And I've always called them headshakers because there's simply no rational way to understand why they did what they did. I wonder if what you're talking about here in some percentage of those cases, or maybe even a high percentage of those cases is what's really at work.
+All right. Well, that's going to cause me to immediately ask you about something, Robert.
+
+[01:11:25] Robert Bruce:  
+Yeah.
+
+[01:11:25] Art Bell:  
+That's an incredible story you just told. Now, I have, in this country, story after story after story, of people doing things like that, inexplicable things, that are just criminal and axe murderers and people who eat other people and throw people out of windows. You name it. And I've always called them headshakers because there's simply no rational way to understand why they did what they did. I wonder if what you're talking about here in some percentage of those cases, or maybe even a high percentage of those cases is what's really at work.
 
 [01:12:05] Robert Bruce:  
 Yes, definitely. I think when you have a case where a perfectly normal person suddenly loses control and does something horrific, I think that's a very clear sign of a possession attack. There was a case I heard of a few years ago, where this was in Australia, where a man who was a good father, nice man, he was at home having dinner one day with his wife and his three daughters and his best friend there, and he just walked outside, picked up an axe, and killed everybody. He killed his friend, his wife, his daughters, the dog, the cat, even the budgie, and then he started on the neighbours. He was, of course, brought down and locked up. Police got there fairly quickly, thank God. Now he was taken to jail, locked up, and his mother was caught. Was the only surviving relative.
@@ -1613,10 +1619,22 @@ All right. As I was saying, it was after these people were evicted that I found 
 Yes. Well, first, when the attack like that starts, the primary defense I use at these things, the negative entities don't travel very well. Simply leaving your house or going to another room. You leave the house.
 
 [02:31:18] Caller 13 (Norma Jean):  
-We went. We went and moved into another place, even though we owned a house, and it was with us in the car. It was with us in the other house. And in fact, it's still here in this house where I'm at now.
+We went. We went and moved into another place, even though we owned a house, and it was with us in the car. It was with us in the other house.
+
+[02:31:28] Robert Bruce:  
+Yeah.
+
+[02:31:29] Caller 13 (Norma Jean):  
+And in fact, it-
+
+[02:31:29] Robert Bruce:  
+It's obviously attached to the boy.
+
+[02:31:30] Caller 13 (Norma Jean):  
+It's still here in this house where I'm at now.
 
 [02:31:33] Art Bell:  
-Right, right. I'll pause for a second and listen. Go ahead, Robert.
+All right, all right, hon, pause for a second and listen. Go, go ahead, Robert.
 
 [02:31:37] Robert Bruce:  
 If it has- If it hasn't attached to the boy during an attack, you can normally break the attack completely by crossing running water. Find a water main or garden hose and walk over. And if the attachment hasn't been made, it will break it instantly. It's a very powerful defence.

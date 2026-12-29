@@ -470,7 +470,13 @@ Well, it's expensive if you're going to do it with the best doctors, the best in
 Always,
 
 [00:35:05] Ronald Klatz:  
-All the advanced technology that we have to offer, and the hormonal replacement therapy too. Right, that can be expensive. But if you're, you know, if you're like me and you're a little frugal and you know you're on a budget, you can do an entire anti-aging medicine program to the level of about 90% of everything for less than $4,000 a year.
+All the advanced technology that we have to offer, and the hormonal replacement therapy too. Right, that can be expensive. But if you're, you know, if you're like me and you're a little frugal and you know you're on a budget, you can do an entire anti-aging medicine program to the level of about 90% of everything
+
+[00:35:28] Art Bell:  
+Yes.
+
+[00:35:28] Ronald Klatz:  
+for less than $4,000 a year.
 
 [00:35:31] Art Bell:  
 4 grand? Well, that's still money.

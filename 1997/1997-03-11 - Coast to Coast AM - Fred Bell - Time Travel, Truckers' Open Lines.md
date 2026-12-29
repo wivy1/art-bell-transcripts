@@ -53,7 +53,13 @@ That's true.
 Yeah, but what happens is the whole illusion of this form that we're into, this matter in space, you know, is taking place in a period of what we call time, so we can reference ourselves to it. If you were to imagine time as something in space, you can imagine it as like a comet, and we are in the nose of the comet, in the front part of the comet, and behind us is the past. So the energy of the past is trailing behind us. So the easiest thing for time travelers to do would be go into the past. There is no future on the physical plane to time. There's absolutely none at all. But if you start to realize the next level of consciousness, where humans go after they're running around on the physical plane. At the end of the day, they go to sleep and they go into a dream world, which is called the astral plane. On the astral plane, we dream about probability. We dream about things that could happen, things that have happened, and there's a whole battery or consciousness of energy there, occupying a different time. So if we were to go into the future, we would only be experiencing a series of probabilities that could happen based on what's going on in the present.
 
 [00:06:30] Art Bell:  
-Okay, so let me boil this down. Yeah. We live in the now, the here and now, the physical plane.
+Okay, so let me boil this down.
+
+[00:06:33] Fred Bell:  
+Yeah.
+
+[00:06:33] Art Bell:  
+We live in the now, the here and now, the physical plane.
 
 [00:06:37] Fred Bell:  
 Right.
@@ -4284,7 +4290,7 @@ Oh, oh, I know. Thank you, dear. All right. right, take care. We'll be right bac
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [03:05:39] Art Bell:  
-This one's for you, Oh, what I wouldn't do to be able to play the piano like that! Good heavens! Pointer Sisters, it never fails. They get my blood going, and actually, it makes it hard to get to sleep later. You know. You ought to see them on stage. All daughters of a preacher man. Absolutely unbeatable. I want to meet the Pointer Sisters. That's one of my goals in life. Anyway, back to the lines. We go open lines. Anything you want to talk about's fair game. Anything at all. That's the whole purpose of open line, unscreened talk radio. You never know what's coming next on the international line. You're on the air. Top of the morning to you.
+This one's for you, Diane. Oh, what I wouldn't do to be able to play the piano like that! Good heavens! Pointer Sisters, it never fails. They get my blood going, and actually, it makes it hard to get to sleep later. You know. You ought to see them on stage. All daughters of a preacher man. Absolutely unbeatable. I want to meet the Pointer Sisters. That's one of my goals in life. Anyway, back to the lines. We go open lines. Anything you want to talk about's fair game. Anything at all. That's the whole purpose of open line, unscreened talk radio. You never know what's coming next on the international line. You're on the air. Top of the morning to you.
 
 [03:06:52] Caller 52 (Mark):  
 Top of the morning to you, Art, from about 1,200 miles north of the South Pole.

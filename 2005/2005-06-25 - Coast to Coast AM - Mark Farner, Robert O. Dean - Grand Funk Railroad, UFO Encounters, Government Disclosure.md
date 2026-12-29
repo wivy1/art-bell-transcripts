@@ -1685,7 +1685,13 @@ I'd love to have seen the film, but they actually have a film of apparently an i
 They absolutely do.
 
 [01:35:17] Robert O. Dean:  
-Of guys coming through. Well, yes. Yeah. On top of you know, and it's not funny. It's kind of sad. But on top of trying to get people to accept the idea that we're being visited from other planets and perhaps other star systems and other galaxies, how do you get them to get used to the idea that we've got people dropping in from other universes?
+Of guys coming through. Well -
+
+[01:35:19] Art Bell:  
+Yes.
+
+[01:35:19] Robert O. Dean:  
+Yeah. On top of you know, and it's not funny. It's kind of sad. But on top of trying to get people to accept the idea that we're being visited from other planets and perhaps other star systems and other galaxies, how do you get them to get used to the idea that we've got people dropping in from other universes?
 
 [01:35:39] Art Bell:  
 I have no idea how you get them used to that.

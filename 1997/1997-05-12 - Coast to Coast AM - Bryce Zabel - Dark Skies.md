@@ -206,13 +206,19 @@ Well, let me tell you, Bryce.
 Syndication is also not, by any means, is not out of consideration. And the reason I say this is, Strange Universe is doing quite well. Absolutely. And they're aired at midnight or twelve thirty or one o'clock in the morning in a lot of markets, and it just works fine.
 
 [00:16:49] Bryce Zabel:  
-I think syndication is a grand idea. You know, yesterday I flew back from a sci-fi convention next to J. Michael Straczynski, who's the executive producer of Babylon Five, which is syndicated. And I asked him how many people actually watch his show in a given week, and considering it's in all the different time slots, they think around 15 million people might watch it. Well, that's terrific. I go for those numbers any day. You betcha.
+I think syndication is a grand idea. You know, yesterday I flew back from a sci-fi convention next to J. Michael Straczynski, who's the executive producer of Babylon Five, which is syndicated. And I asked him how many people actually watch his show in a given week, and considering it's in all the different time slots, they think around 15 million people might watch it. Well, that's terrific. I go for those numbers any day.
 
-[00:17:16] Art Bell:  
-All right. What about the cast now? With the notice of cancellation, the cast will slowly begin to scatter, won't they?
+[00:17:15] Art Bell:  
+You betcha. All right. What about the cast now? With the notice of cancellation, the cast will slowly begin to scatter, won't they?
 
 [00:17:26] Bryce Zabel:  
-There, there, there is that happening, and some of it was planned as well from creative point of view. In fact, I'll give you one little tease about the May 31st episode. Not everybody gets out alive, and so some of the cast members, or a cast member of a lead is not going to make it through that episode, and that was planned. Then, of course, you're right. If this goes on too long, we might lose some people. But I'll tell you something. Even though I think that we had a terrific cast, I believe that the isn't like the John Larroquette show where if you lose John Larroquette you're out of business. Dark Skies is about a concept. It's about an epic struggle and as such I think we can weather almost any cast defection that we would have. But I hope not to lose them all. I hope that we keep the people we want to keep.
+There, there, there is that happening, and some of it was planned as well from creative point of view. In fact, I'll give you one little tease about the May 31st episode.
+
+[00:17:37] Art Bell:  
+All right.
+
+[00:17:37] Bryce Zabel:  
+Not everybody gets out alive, and so some of the cast members, or a cast member of a lead is not going to make it through that episode, and that was planned. Then, of course, you're right. If this goes on too long, we might lose some people. But I'll tell you something. Even though I think that we had a terrific cast, I believe that the isn't like the John Larroquette show where if you lose John Larroquette you're out of business. Dark Skies is about a concept. It's about an epic struggle and as such I think we can weather almost any cast defection that we would have. But I hope not to lose them all. I hope that we keep the people we want to keep.
 
 [00:18:21] Art Bell:  
 All right. Well, here's something that occurred to me. I I've in fact NBC advertised and I watched Invasion. Right. And I thought Invasion was kind of a ripoff from Dark Skies.

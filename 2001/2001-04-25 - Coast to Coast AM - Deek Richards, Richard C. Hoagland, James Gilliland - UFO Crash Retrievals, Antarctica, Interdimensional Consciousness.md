@@ -989,13 +989,19 @@ Now, I didn't want to say that, but-
 Again, that's right. I don't mind. The shape of the craft, though, when you had it fully up and you could really take a good look at it as it was going to the flatbed, you would again describe it as a triangle?
 
 [00:37:47] Deek Richards:  
-As a triangle, but with- there was rounded edges.
+As a triangle.
+
+[00:37:49] Art Bell:  
+But with what?
+
+[00:37:51] Deek Richards:  
+There was rounded edges.
 
 [00:37:53] Art Bell:  
 Rounded edges.
 
 [00:37:53] Deek Richards:  
-Right. It was an oval triangle.
+Right. It was an oval- it was an oval triangle.
 
 [00:37:57] Art Bell:  
 Okay.
@@ -1538,10 +1544,28 @@ Right.
 So it's a major small town, but it's run by the National Science Foundation through Raytheon Polar Services. And Harris made a point to say that the official news, you know, what they see on their local TV, what they see on their webcast, what they see in their little hand-printed newspaper, is all government-controlled. So he said that the major source of news for people is the rumor mill, which is not controlled. And then he goes out of his way to point up this story of a major UFO landing over the biggest base in Antarctica sometime in December. And then he said he found this poster, which I wish he'd send me a copy because I'd like to see what it looked like. And then when they found the culprit, when the authorities, you know, found the culprit, what do they do? They deported the guy back to New Zealand. They kicked him off the continent.
 
 [01:01:15] Art Bell:  
-Yeah, he actually- they deported him. Yeah.
+Yeah, he actually- they deported him, huh?
 
-[01:01:20] Richard C. Hoagland:  
-And this is on the official NPR website. I mean, I used to do things for National Public Radio. I have friends that are in high places at NPR, and NPR doesn't kind of kid around. So why was this rumor going around? That was kind of in the back of my mind. Well, last night we talked about that the 11 Americans have been flown by the Hercules, the Royal New Zealand Air Force Hercules, successfully on a seven-and-a-half-hour flight back from McMurdo to Christchurch, and the four, you know, very ill, injured, whatever you want to call it, Americans have been put into hospital in Christchurch, and we had our source, one of our three sources now that we have in New Zealand, reporting to us on an almost hourly basis. One of the problems are is that it's, you know, it's the other side of the world.
+[01:01:19] Richard C. Hoagland:  
+Yeah. And this is on the official NPR website. I mean, I used to do things for National Public Radio. I have friends that are-
+
+[01:01:25] Art Bell:  
+Right.
+
+[01:01:26] Richard C. Hoagland:  
+In high places at NPR.
+
+[01:01:27] Art Bell:  
+Right.
+
+[01:01:27] Richard C. Hoagland:  
+And NPR doesn't kind of kid around.
+
+[01:01:29] Art Bell:  
+Right.
+
+[01:01:29] Richard C. Hoagland:  
+So why was this rumor going around? That was kind of in the back of my mind. Well, last night we talked about that the 11 Americans have been flown by the Hercules, the Royal New Zealand Air Force Hercules, successfully on a seven-and-a-half-hour flight back from McMurdo to Christchurch, and the four, you know, very ill, injured, whatever you want to call it, Americans have been put into hospital in Christchurch, and we had our source, one of our three sources now that we have in New Zealand, reporting to us on an almost hourly basis. One of the problems are is that it's, you know, it's the other side of the world.
 
 [01:02:04] Art Bell:  
 I know.

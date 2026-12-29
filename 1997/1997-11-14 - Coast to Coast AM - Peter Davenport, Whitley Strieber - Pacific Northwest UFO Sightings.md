@@ -295,7 +295,13 @@ He said- he said, "It's moving," and then he laughed and said, "It's alive." And
 Maybe where it wants to be.
 
 [00:16:35] Whitley Strieber:  
-Well, this seems to be where it's decided to make its home. I just keep thinking of what the visitors. One of some someone said at one point was it one of the other abductees? I'm not sure. Said, and I think I this has been in my experience somewhere too. This phrase: "We will come from within you." And I'm thinking about you know Roger Leir out on the West Coast and the people that he's done these surgeries on and Jesse Long whose object we have studied for so long here in San Antonio. And I'm thinking in this thing with me that maybe what "We will come from within you" means is that these implants are going to prove to be something quite hard to explain.
+Well, this seems to be where it's decided to make its home. I just keep thinking of what the visitors-
+
+[00:16:41] Art Bell:  
+Mm-hmm.
+
+[00:16:42] Whitley Strieber:  
+One of- some- someone said at one point was it one of the other abductees? I'm not sure. Said, and I think I this has been in my experience somewhere too. This phrase: "We will come from within you." And I'm thinking about you know Roger Leir out on the West Coast and the people that he's done these surgeries on and Jesse Long whose object we have studied for so long here in San Antonio. And I'm thinking in this thing with me that maybe what "We will come from within you" means is that these implants are going to prove to be something quite hard to explain.
 
 [00:17:15] Art Bell:  
 You have a new book coming out. We think in May, right?

@@ -2767,10 +2767,16 @@ Hi, Art.
 Hi.
 
 [03:15:27] Caller 23 (Rich):  
-Rich in Alaska. I was an amoeba. I must have been an amoeba in a prior life because I don't remember it. Yeah.
+This is Rich in Alaska, and I was an amoeba. I must have been an amoeba in a prior life because I don't remember it.
 
 [03:15:32] Art Bell:  
-But where are you in Alaska?
+Yeah.
+
+[03:15:32] Caller 23 (Rich):  
+But-
+
+[03:15:33] Art Bell:  
+Where are you in Alaska?
 
 [03:15:35] Caller 23 (Rich):  
 Kodiak.
@@ -2928,8 +2934,20 @@ Yes, sir.
 [03:22:20] Caller 26 (Scott):  
 Alex, how does music tie in with everything that you're talking about? I personally feel that music is the most powerful medium that love can express. Outside of as far as like a on a wide level.
 
-[03:22:38] Art Bell:  
-Uh huh. Yeah, I don't know if it ties in either, but music is a very powerful force with love, as he says.
+[03:22:38] Alex Collier:  
+Uh-huh.
+
+[03:22:38] Caller 26 (Scott):  
+I'm-
+
+[03:22:39] Art Bell:  
+Yeah, I don't know if it ties in either, but music is a very powerful force-
+
+[03:22:44] Caller 26 (Scott):  
+Ye-
+
+[03:22:44] Art Bell:  
+With love, as he says.
 
 [03:22:45] Caller 26 (Scott):  
 Yes, and I know, Art is a big music fan.

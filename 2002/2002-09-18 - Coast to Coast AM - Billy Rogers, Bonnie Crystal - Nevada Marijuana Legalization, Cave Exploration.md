@@ -949,10 +949,10 @@ We found the better way.
 Will you be able to prevail? I mean, there's competitive forces all over the world, of course. The Japanese.
 
 [01:20:44] Bonnie Crystal:  
-There is. Yeah.
+There is.
 
 [01:20:45] Art Bell:  
-I mean, the Chinese.
+Yeah, I mean, the Chinese.
 
 [01:20:46] Bonnie Crystal:  
 And we're working with all of those people, and we, you know, we feel that we are not like the Sony Betamax. Okay. We are not the Sony Betamax. We are the VHS. We will license to other countries, we will license to other companies.

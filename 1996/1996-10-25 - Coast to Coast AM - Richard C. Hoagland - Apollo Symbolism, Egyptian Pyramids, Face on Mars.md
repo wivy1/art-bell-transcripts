@@ -1646,7 +1646,13 @@ Do you know where that spacecraft is headed?
 Where?
 
 [01:50:06] Richard C. Hoagland:  
-Sirius. Now that means, of course, the entire Voyager encounter of Neptune had to be pre-designed to head the damn thing towards Sirius? Science, be damned. I mean, this eventually begins to touch the average American's pocketbook, or scientists, or priorities.
+Sirius. Now that means, of course, the entire Voyager encounter of Neptune had to be pre-designed to head the damn thing towards Sirius.
+
+[01:50:15] Art Bell:  
+Mm-hmm.
+
+[01:50:16] Richard C. Hoagland:  
+Science be damned. I mean, this eventually begins to touch the average American's pocketbook, or scientists, or priorities.
 
 [01:50:26] Art Bell:  
 Well, it's been touching our pocketbook right along.

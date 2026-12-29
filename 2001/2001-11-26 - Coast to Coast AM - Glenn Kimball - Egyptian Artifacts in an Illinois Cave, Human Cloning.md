@@ -2675,10 +2675,10 @@ That one thing I don't want to do is is we mix too many spoons in the bowl, and 
 Well, is there a religious aspect to this, and if there is, what is? I mean, what may be found that could either verify or perhaps put into question what we believe?
 
 [02:16:40] Glenn Kimball:  
-Art, I have no problem going there.
+Art-
 
-[02:16:43] Art Bell:  
-I'm just asking the question.
+[02:16:42] Art Bell:  
+I have no problem going there. I'm just asking the question.
 
 [02:16:45] Glenn Kimball:  
 Well, there is one major thing.

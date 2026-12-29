@@ -953,13 +953,19 @@ Ah.
 Because if that area is going to be covered with 7 feet of volcanic ash, I don't see how people would survive that. That is going to cover every railroad. Is going to cover every freeway. There's no planes going to be able to come in and rescue anyone.
 
 [01:32:19] Art Bell:  
-All right. What about
+All right. What about the-
 
 [01:32:20] Robert Felix:  
-It's going to go into the rivers?
+It's going to go into the rivers.
 
 [01:32:21] Art Bell:  
-Yes. Oh, yes. Water supplies are gone. What about the aftermath in other ways? I mean, you talk about a 20-degree temperature drop for the world. Wouldn't that mean that large parts of the world, including where you're standing right now, might well be totally frozen over?
+Yes. Oh, yes. What-
+
+[01:32:23] Robert Felix:  
+Water supplies are gone.
+
+[01:32:24] Art Bell:  
+What about the aftermath in other ways? I mean, you talk about a 20-degree temperature drop for the world. Wouldn't that mean that large parts of the world, including where you're standing right now, might well be totally frozen over?
 
 [01:32:43] Robert Felix:  
 During the eruption of Toba, which was a supervolcano like Yellowstone, three-quarters of all plants in the Northern Hemisphere were killed.

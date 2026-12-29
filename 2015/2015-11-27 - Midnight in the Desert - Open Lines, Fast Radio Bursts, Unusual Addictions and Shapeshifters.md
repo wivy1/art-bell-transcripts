@@ -241,7 +241,7 @@ Not your.
 Who we were talking to a minute ago when I called you with my phone is not me.
 
 [00:20:13] Art Bell:  
-Hello. Well, I don't know what you're talking about, but you've got your radio on or your device in the background, and that's interfering with things.
+Well, I don't know what you're talking about, but you've got your radio on or your device in the background, and that's interfering with things.
 
 [00:20:22] Caller 3:  
 Ah, that's you and somebody else that was talking to you.
@@ -2738,7 +2738,13 @@ That is the idea. Yes.
 Yeah, and then
 
 [02:09:44] Art Bell:  
-Actually, it transmits through the air. I believe, yes,
+Actually, it transmits through the air.
+
+[02:09:46] Caller 30:  
+Yes, yes.
+
+[02:09:47] Art Bell:  
+I believe, yes.
 
 [02:09:48] Caller 30:  
 Right through my brain.

@@ -2114,10 +2114,10 @@ Yeah.
 I think it's no different than the Holocaust revisionists who say Hitler didn't kill 11 million people, mostly Jews.
 
 [02:11:57] Art Bell:  
-No, don't hold-
+Now, don't, don't hold-
 
-[02:11:58] Robert Zimmerman:  
-I think it is.
+[02:11:57] Robert Zimmerman:  
+I think it's despicable. I think it is.
 
 [02:11:58] Art Bell:  
 Don't hold back.
@@ -2164,8 +2164,8 @@ Oh well, that's fine. Um, uh, I, you know, all I'm saying is that I know people 
 [02:15:10] Art Bell:  
 I'm with you. I'm sure we went.
 
-[02:15:13] Robert Zimmerman:  
-It's despicable to try to denigrate the honor of their memory. And I'm sorry. I will say that bluntly again and again and again.
+[02:15:11] Robert Zimmerman:  
+And I think it's despicable to try to denigrate the honor of their memory. And I'm sorry. I will say that bluntly again and again and again.
 
 [02:15:18] Art Bell:  
 I have no problem with that, and I appreciate your response. First-time caller line, you're on the air with Robert Zimmerman.

@@ -356,7 +356,13 @@ Well, here's the thing that always confused me, because since I was a boy, Docto
 Well, you know, I've had trouble trying to figure out how psychological theories can account for these kind of experiences. Psychological theories themselves, which, of course, my first choice being a psychologist, you know, I tried to evaluate these experiences in terms of what I knew about psychology. They just don't seem to hold up that well. Probably the next best theory are brain-based theories, physiological theories. You know, it may be that you know we do have certain structures in our brain that we all have in common that somehow these structures during certain times whether we're coming close to death or we're mourning the loss of a loved one, these structures kick in for us and provide these wonderful healing experiences. And even if these are brain-based hallucinations, it's still a wonderful story because we have found a part of the brain that's very healing and can get us out of our toughest times. And if that's true, maybe we can learn a way of better using that part of the brain to help heal people. But there are some new findings in the field of biophysics that I think are absolutely fascinating and that if these are true spiritual experiences, these new findings in biophysics may provide some kind of scientific explanation. A number of research groups, biophysicists, primarily in Europe and Asia, have discovered over the last 10 years or so that all living systems emit light or photons.
 
 [00:40:11] George Noory:  
-Yes, right. Right. Yeah.
+Yes, right.
+
+[00:40:11] Allan Botkin:  
+Right?
+
+[00:40:12] George Noory:  
+Yeah.
 
 [00:40:13] Allan Botkin:  
 And these photons originate from the most basic and fundamental physical processes of any living system. And this information that we emit in the form of light carries much or all of the information, like I say, that's in our physical system.
@@ -1228,7 +1234,13 @@ It does? It goes up that high?
 Yes.
 
 [02:00:41] George Noory:  
-Remarkable. Let's go to the wild card caller. Welcome to Coast to Coast. Hi. Hello. Hello. It's you.
+Remarkable. Let's go to the wild card caller. Welcome to Coast to Coast. Hi. Hello.
+
+[02:00:49] Caller 11:  
+Hello.
+
+[02:00:50] George Noory:  
+It's you.
 
 [02:00:50] Caller 11:  
 I have a question for the doctor.

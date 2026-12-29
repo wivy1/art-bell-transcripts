@@ -1372,13 +1372,13 @@ Oh my God! Which would do what to your brain?
 Well, no one has been infected with this that I know of. Curiously enough, in The Cobra Event, the girl that dies at the beginning, who is chewing her face off, what she indeed has is a recombinant virus made from smallpox and a brain virus.
 
 [02:21:15] Art Bell:  
-Well, don't give it all away. Geez,
+All right, well, don't give it all away.
 
 [02:21:17] Richard Preston:  
-I'm leaking this book out.
+Geez, I'm leaking this book out bit by bit.
 
 [02:21:19] Art Bell:  
-Yeah, I know.
+Yeah, I know, I know.
 
 [02:21:20] Richard Preston:  
 I don't want to give any more away here.
