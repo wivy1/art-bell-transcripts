@@ -1058,48 +1058,54 @@ One time a night, right? Has to do that randomly. Oh, boy. All right, as I menti
 Come get it. Whatever you want to talk about, fair game.
 
 [01:33:08] Art Bell:  
-So here we go. We'll start with Billy on Skype. Hello, Billy. Hello, Billy. Hello. Yes, I can. You sound like you're in a cave, Billy. Hello, Billy. Billy, Billy is gone. What a shame.
+So here we go. We'll start with Billy on Skype. Hello, Billy. Hello, Billy.
+
+[01:33:14] Caller 8 (Billy):  
+Hello, Art?
+
+[01:33:15] Art Bell:  
+Yes, I can. You sound like you're in a cave, Billy. Hello, Billy. Billy, Billy is gone. What a shame.
 
 [01:33:26] Art Bell:  
 Okay, let's go to the phone and say hello. You're on the air.
 
-[01:33:31] Caller 8:  
+[01:33:31] Caller 9:  
 Hello.
 
 [01:33:32] Art Bell:  
 Hello.
 
-[01:33:33] Caller 8:  
+[01:33:33] Caller 9:  
 Yeah, you can hear me.
 
 [01:33:34] Art Bell:  
 Yeah, I can hear you.
 
-[01:33:36] Caller 8:  
+[01:33:36] Caller 9:  
 Art Bell, you are great.
 
 [01:33:38] Art Bell:  
 No, just me.
 
-[01:33:40] Caller 8:  
+[01:33:40] Caller 9:  
 Yeah, well, you know, I just wanted to give a shout out to everybody under the hashtag of DM Talk. This is just alt, and if anybody searches through the tweets, they'll know what I'm talking about. But I just wanted to say that that guy was blowing smoke. It's a sad situation that he's living in Northern Malibu, and he's cut short of $150,000. I don't know what.
 
 [01:34:03] Art Bell:  
 Oh, now you're talking about Ronald.
 
-[01:34:05] Caller 8:  
+[01:34:05] Caller 9:  
 Yeah, I really don't know what you can spend $150,000 on.
 
 [01:34:12] Art Bell:  
 No, no, no, no. Wait, wait, wait, wait, wait, wait. You're confusing guests here. You're talking about Charles now, Maxwell, not Ronald, right?
 
-[01:34:22] Caller 8:  
+[01:34:22] Caller 9:  
 Oh, I'm sorry. Yeah, Charles Maxwell. Yes.
 
 [01:34:24] Art Bell:  
 All right.
 
-[01:34:25] Caller 8:  
+[01:34:25] Caller 9:  
 Yes. So I really don't understand what you can do to literally dump $150,000.
 
 It's not that hard. That's a lot of money.
@@ -1107,61 +1113,61 @@ It's not that hard. That's a lot of money.
 [01:34:36] Art Bell:  
 I know it is a lot of money, but it's not that hard. If you start building something like he was talking about, trust me, you can in a blink of an eye you can go through 150 grand.
 
-[01:34:47] Caller 8:  
+[01:34:47] Caller 9:  
 I mean, just I'll just speak on behalf of the majority, and the whole thing is that it just seems like it's a circle, and the only crop circle that's been created is the one that he's created, and he's probably running around in it because I mean, it just come on, Art. I mean, there's you know real stuff out there, but this guy's blowing smoke. I just I can't. Maybe
 
 [01:35:12] Art Bell:  
 I mean he blew 150 grand of his own smoke.
 
-[01:35:16] Caller 8:  
+[01:35:16] Caller 9:  
 But can we prove that? Can we prove that?
 
 [01:35:18] Art Bell:  
 Oh yeah, I think you can. I'm sure he's got receipts. No, sure.
 
-[01:35:23] Caller 8:  
+[01:35:23] Caller 9:  
 God bless you, Art.
 
 [01:35:26] Art Bell:  
 Take care. Can I prove he? No, you'd have to drag out receipts. I don't doubt him. I believe him. Chelsea, I think it is on Skype. Hello.
 
-[01:35:35] Caller 9 (Chelsea):  
+[01:35:35] Caller 10 (Chelsea):  
 Hi. Yeah, I wanted to. Oh, I'm getting an echo. Sorry.
 
 [01:35:43] Art Bell:  
 Depends how you set up Skype, Chelsea.
 
-[01:35:45] Caller 9 (Chelsea):  
+[01:35:45] Caller 10 (Chelsea):  
 Yeah. It's.
 
 [01:35:47] Art Bell:  
 But anyway, I hear you fine. So what's up?
 
-[01:35:49] Caller 9 (Chelsea):  
+[01:35:49] Caller 10 (Chelsea):  
 Okay. So I wanted. I had this great argument for the atheist the other night, but didn't get a chance to bring it up.
 
 [01:35:58] Art Bell:  
 Uh huh. That's true. And I tried. Good Lord, I tried. I had several on who said, "Yes, I can get them, but just put me on with them." And you know, I know God's not dead, but I mean, some of his former worshippers are down on the job.
 
-[01:36:20] Caller 9 (Chelsea):  
+[01:36:20] Caller 10 (Chelsea):  
 Well, my argument was near-death experiences.
 
 [01:36:25] Art Bell:  
 It's a good one.
 
-[01:36:25] Caller 9 (Chelsea):  
+[01:36:25] Caller 10 (Chelsea):  
 So you have Dr. Raymond Moody wrote "Life After Life," and he did extensive studies interviewing dozens-I don't know how many people-but quite a number of people that died and came back,
 
 [01:36:42] Art Bell:  
 Mm-hmm.
 
-[01:36:42] Caller 9 (Chelsea):  
+[01:36:42] Caller 10 (Chelsea):  
 And they all had very similar stories about seeing a being of light, of loving white light, and some of them called it Jesus. Some of it, some of them called it God. Some of them didn't say it was God, but there was definitely a presence there, and the thing that was really, really convinced me was that after they had very vivid experiences, even though their brains were shut off and their hearts weren't beating, they described it as more real than this existence.
 
 [01:37:25] Art Bell:  
 Chelsea, did you watch a recent program called Proof?
 
-[01:37:29] Caller 9 (Chelsea):  
+[01:37:29] Caller 10 (Chelsea):  
 No, I didn't.
 
 [01:37:30] Art Bell:  
@@ -1170,25 +1176,25 @@ Well, I recommend you go back and watch it. It's about a doctor seeking answers 
 [01:38:46] Art Bell:  
 Let's go to the phone. You're on the air. Hello.
 
-[01:38:49] Caller 10:  
+[01:38:49] Caller 11:  
 Hi, Art, this is Colorado Springs. Just wanted to wish a happy Rosh Hashanah to all my Jewish friends, and I wanted to ask if maybe we could get some updates from Ronald while he goes underground.
 
 [01:39:03] Art Bell:  
 You mean that he would call in as he's underground, waiting for the big one?
 
-[01:39:12] Caller 10:  
+[01:39:12] Caller 11:  
 Yeah, letting us know what's happening from. I guess you would call it the underside or whatever, and when he decides to come back out, or if not, if he decides to stay.
 
 [01:39:26] Art Bell:  
 Well, I guess when he comes out, he could say, "Well, it didn't happen. I'm glad now. I'm going home."
 
-[01:39:34] Caller 10:  
+[01:39:34] Caller 11:  
 Well, I guess, but I obviously am a skeptic about it. But I think I am. I'm kind of fascinated at the mindset of someone that would go to that length and is so convinced that it's going to happen.
 
 [01:39:49] Art Bell:  
 I do agree. I really do agree that somebody would be so convinced of something that just sort of grew and germinated on the internet that they would flee where they live. I know it's remarkable,
 
-[01:40:04] Caller 10:  
+[01:40:04] Caller 11:  
 And I'd kind of like to follow that mindset as it progresses throughout the next week. And who knows if he's right? We may never know. But if he's wrong, I'd kind of like to follow that progress and what maybe truths he comes to.
 
 [01:40:23] Art Bell:  
@@ -1197,67 +1203,67 @@ Well, we'll see what he has to say. That's for sure. All right, thank you very m
 [01:40:48] Art Bell:  
 Steve, you're on the air. Hello.
 
-[01:40:52] Caller 11 (Steve):  
+[01:40:52] Caller 12 (Steve):  
 Oh, hi, Art.
 
 [01:40:54] Art Bell:  
 Hi.
 
-[01:40:55] Caller 11 (Steve):  
+[01:40:55] Caller 12 (Steve):  
 Hey, the gentleman earlier that called and asked about short wave.
 
 [01:41:01] Art Bell:  
 Yes.
 
-[01:41:03] Caller 11 (Steve):  
+[01:41:03] Caller 12 (Steve):  
 It brought up a question I wanted to ask you when you had open lines.
 
 [01:41:07] Art Bell:  
 Sure.
 
-[01:41:07] Caller 11 (Steve):  
+[01:41:07] Caller 12 (Steve):  
 You remember a few years back on short wave there was a series of numbers.
 
 [01:41:15] Art Bell:  
 They're called numbers stations. Yes.
 
-[01:41:19] Caller 11 (Steve):  
+[01:41:19] Caller 12 (Steve):  
 What were those? Did they ever find out?
 
 [01:41:21] Art Bell:  
 Oh no. They are ways to communicate with agents in the field. You know, like CIA agents and other nations' agents; those numbered stations are there, and it all you hear is a girl going thirty-seven, sixty-four, seventeen.
 
-[01:41:42] Caller 11 (Steve):  
+[01:41:42] Caller 12 (Steve):  
 Right, I remember hearing those.
 
 [01:41:43] Art Bell:  
 Yes, uh huh. So that's a way of communicating a cipher code.
 
-[01:41:50] Caller 11 (Steve):  
+[01:41:50] Caller 12 (Steve):  
 So it wasn't a mystery after all. I always heard it was a mystery. Nobody knew what it was.
 
 [01:41:55] Art Bell:  
 Well, that is the healthiest theory, Steve, of what they are.
 
-[01:42:03] Caller 11 (Steve):  
+[01:42:03] Caller 12 (Steve):  
 I see. Okay, I have one more question.
 
 [01:42:07] Art Bell:  
 Sure.
 
-[01:42:07] Caller 11 (Steve):  
+[01:42:07] Caller 12 (Steve):  
 What's your theory on orbs? The the like, I saw one once, and I have no idea what it was, and I wondered if you had any ideas what you might think it is,
 
 [01:42:19] Art Bell:  
 And you saw an orb.
 
-[01:42:21] Caller 11 (Steve):  
+[01:42:21] Caller 12 (Steve):  
 It was like it was.
 
 [01:42:23] Art Bell:  
 Wait, wait, wait, wait! You saw an orb with your eye, or something that was rendered on a camera?
 
-[01:42:30] Caller 11 (Steve):  
+[01:42:30] Caller 12 (Steve):  
 Okay, I was outside and I saw it passing across the street, and it rested on the roof of the garage across the street from me, and just sat there, and it was like it was observing me, like I was observing it.
 
 [01:42:44] Art Bell:  
@@ -1266,7 +1272,7 @@ That's really weird.
 [01:42:45] Art Bell:  
 I I don't. I'm sorry, Steve. I don't have. Yeah, I don't have a theory for you. The ones they catch on camera are pretty much baloney, in my opinion. But seeing one with your bare eyes beats me.
 
-[01:43:01] Caller 11 (Steve):  
+[01:43:01] Caller 12 (Steve):  
 And the strangest thing of it is, it was like 20 years before. This happened like four years ago, I think. But a fellow that I became friends with, where I worked, about 20 years prior to this, was telling me that he was going home one day, and this was like in the middle of the afternoon. And he was describing what I saw-an orb-and I didn't know whether he was making it up or what, because I didn't know him that well at the time. And until I saw one, and I'm going through my mind when I saw it, I'm going through, I'm thinking different things on what it could be, and then all of a sudden it dawned on me: this is what it is. And the light that it gave out was unlike any kind of light I've ever observed, it didn't like when it was passing behind trees. It didn't light up any. The trees should have been lit up. The leaves, the surface of the garage roof should have had some kind of light.
 
 [01:44:02] Art Bell:  
@@ -1275,127 +1281,127 @@ I'm gonna make a guess, Steve. That what you saw was a plasma ball, and that's a
 [01:44:45] Art Bell:  
 El Paso, Texas. Hello.
 
-[01:44:48] Caller 12:  
+[01:44:48] Caller 13:  
 Hello, Art. How are you doing tonight?
 
 [01:44:50] Art Bell:  
 Just great, thank you.
 
-[01:44:51] Caller 12:  
+[01:44:51] Caller 13:  
 I've been listening to you since I was about 13 or 14 years old.
 
 [01:44:55] Art Bell:  
 Thank you for that.
 
-[01:44:56] Caller 12:  
+[01:44:56] Caller 13:  
 And I am so glad that I finally got to speak with you. I'm so I'm so excited, and I just wanted to share a quick story if I could with your audience.
 
 [01:45:06] Art Bell:  
 Okay.
 
-[01:45:08] Caller 12:  
+[01:45:08] Caller 13:  
 This happened when I was in middle school. There's a pauper cemetery behind the middle school.
 
 [01:45:14] Art Bell:  
 Yes.
 
-[01:45:14] Caller 12:  
+[01:45:14] Caller 13:  
 Me and a friend of mine, we were walking. We were walking back there. We were walking on the graves, actually. And my leg, it sank into one of the graves.
 
 [01:45:24] Art Bell:  
 Very bad.
 
-[01:45:25] Caller 12:  
+[01:45:25] Caller 13:  
 It was pretty scary. Yeah, my friend didn't help me out or nothing. He just laughed at me. And
 
 [01:45:31] Art Bell:  
 Yeah,
 
-[01:45:32] Caller 12:  
+[01:45:32] Caller 13:  
 That's pretty much it. I want to share with you. I'm sorry.
 
 [01:45:34] Art Bell:  
 Oh, that was it, huh?
 
-[01:45:36] Caller 12:  
+[01:45:36] Caller 13:  
 Yeah, I mean,
 
 [01:45:37] Art Bell:  
 You yanked your leg out with bones hanging on it or something, or
 
-[01:45:41] Caller 12:  
+[01:45:41] Caller 13:  
 No, no, it was just very, a very scary experience.
 
 [01:45:46] Art Bell:  
 Oh, you're really, really, really excited to get through, huh?
 
-[01:45:50] Caller 12:  
+[01:45:50] Caller 13:  
 I am. Can you tell?
 
 [01:45:54] Art Bell:  
 Yeah, I can. All right, thank you.
 
-[01:45:55] Caller 12:  
+[01:45:55] Caller 13:  
 Awesome. Thank you, Art. Good night.
 
 [01:45:56] Art Bell:  
 Have a good night.
 
-[01:45:58] Caller 13 (Peter):  
+[01:45:58] Caller 14 (Peter):  
 G'day, Art. Can you hear me well?
 
 [01:46:00] Art Bell:  
 Good day. I do indeed.
 
-[01:46:02] Caller 13 (Peter):  
+[01:46:02] Caller 14 (Peter):  
 Oh, great! I've got a story about, possibly alternate timelines that happened to me about seven years ago. I was in the car with my children and I was going to the heated pool, and I asked my children to put their valuables in the glove compartment, and which they did. And then we went to the pool. We were travelling home, and we got home, and I decided I would go inside, and I didn't. I forgot to remind my children to get their stuff out of the glove compartment. A day went by. I still hadn't reminded my son to get his watch from the glove compartment, and then the next day go by, I'd forget again. For about three days, I forgot. And then on the third day, third or fourth day, we were going to go to the pool again. And we got into the car, and I said to my son, "Oh, Kyle, I forgot to tell you to get your watch from the glove compartment." And there was dead silence from the back of the car, and I couldn't work out what was going on, why there was such silence, because he normally would respond straight away. And I turned around, and he was white in the face, and he said to me, "That's funny, Dad, because I've been wearing my watch all day, and it's and I've been showing my friend at school." And at that point, I reached over to the glove box and I took the watch out of the glove compartment and I gave it to him. And we can't really work out what happened.
 
 [01:47:40] Art Bell:  
 Are you telling me that was an identical watch?
 
-[01:47:44] Caller 13 (Peter):  
+[01:47:44] Caller 14 (Peter):  
 It was an identical watch. At the time, I decided I'd get the kids why their memories were fresh, and we'd write down exactly what happened, and so that we wouldn't get the mistakes mixed up later on. And so anyway, he said he couldn't really remember where he got his watch from, and he thought he might have got it from my room. And I did have a watch that was on the floor of my room, but it wasn't the same watch, and it wasn't working. And that watch was still there anyway. So, and he still remembers it. He's not here at the moment, but he still remembers it. And you know, like I said, it's been about seven years since that happened. And the only thing, and the only thing I can think of that that would explain it would be is if that he somehow somehow we moved into a different timeline, and I remembered the old timeline, and the old timeline came back.
 
 [01:48:44] Art Bell:  
 That is,
 
-[01:48:45] Caller 13 (Peter):  
+[01:48:45] Caller 14 (Peter):  
 That's the only
 
 [01:48:46] Art Bell:  
 Absolutely weird, Peter. And both watches remained in this timeline.
 
-[01:48:52] Caller 13 (Peter):  
+[01:48:52] Caller 14 (Peter):  
 There was only one watch that that was in this timeline.
 
 [01:48:56] Art Bell:  
 No, wait a minute, wait a minute, wait, wait, wait.
 
-[01:48:59] Caller 13 (Peter):  
+[01:48:59] Caller 14 (Peter):  
 Yeah,
 
 [01:49:00] Art Bell:  
 We were in the car when
 
-[01:49:01] Caller 13 (Peter):  
+[01:49:01] Caller 14 (Peter):  
 Yep
 
 [01:49:02] Art Bell:  
 You opened the glove box, picked out the watch, and he was wearing it at the same time.
 
-[01:49:08] Caller 13 (Peter):  
+[01:49:08] Caller 14 (Peter):  
 No, no, it wasn't on his wrist anymore.
 
 [01:49:11] Art Bell:  
 Oh man,
 
-[01:49:12] Caller 13 (Peter):  
+[01:49:12] Caller 14 (Peter):  
 Sorry, I didn't include that part.
 
 [01:49:14] Art Bell:  
 No, no, that's a very important part, Peter. Very important.
 
-[01:49:18] Caller 13 (Peter):  
+[01:49:18] Caller 14 (Peter):  
 Yeah, it's hard. I'm a little nervous because yeah, I've never rang in.
 
 [01:49:20] Art Bell:  
@@ -1404,127 +1410,127 @@ Yes, I was.
 [01:49:21] Art Bell:  
 Where are you, by the way?
 
-[01:49:24] Caller 13 (Peter):  
+[01:49:24] Caller 14 (Peter):  
 In Australia.
 
 [01:49:25] Art Bell:  
 Well, yes.
 
-[01:49:26] Caller 13 (Peter):  
+[01:49:26] Caller 14 (Peter):  
 You want to be specific?
 
 [01:49:28] Art Bell:  
 Sure. Why not?
 
-[01:49:29] Caller 13 (Peter):  
+[01:49:29] Caller 14 (Peter):  
 All right, Bendigo.
 
 [01:49:31] Art Bell:  
 Okay. Well, see, I don't know.
 
-[01:49:32] Caller 13 (Peter):  
+[01:49:32] Caller 14 (Peter):  
 It's a place north of Melbourne. That's about 150 k.
 
 [01:49:36] Art Bell:  
 All right, that was a very important part of the story. Oh my goodness, what a story! Good one too. Yeah. All right, buddy. Thank you very, very much. He left out the part that suddenly made you go, "Oops! My goodness, Chris, somewhere or another." Hello,
 
-[01:49:52] Caller 14 (Chris):  
+[01:49:52] Caller 15 (Chris):  
 Hello, Art.
 
 [01:49:53] Art Bell:  
 Hi.
 
-[01:49:54] Caller 14 (Chris):  
+[01:49:54] Caller 15 (Chris):  
 This is Chris in Virginia. I'm getting a little bit of echo here. Okay, so I actually called it on Friday to debate with Matt, and I had something weird happen. I went outside because I have roommates, and they're all sleeping. They have class in the morning.
 
 [01:50:12] Art Bell:  
 You were fully prepared to debate my atheist.
 
-[01:50:15] Caller 14 (Chris):  
+[01:50:15] Caller 15 (Chris):  
 Yes, I was, or at least on certain points. I had something I wanted to correct him on.
 
 [01:50:19] Art Bell:  
 Yes,
 
-[01:50:20] Caller 14 (Chris):  
+[01:50:20] Caller 15 (Chris):  
 But while I was out there, I was you know I was out there for about 30 minutes, and I was looking at the stars, and I saw what looked like three stars that were moving across the sky.
 
 [01:50:35] Art Bell:  
 Yeah.
 
-[01:50:36] Caller 14 (Chris):  
+[01:50:36] Caller 15 (Chris):  
 However, they would get closer to each other and further apart from each other. They were about an inch or so in you know visual terms.
 
 [01:50:46] Art Bell:  
 Pretty creepy.
 
-[01:50:47] Caller 14 (Chris):  
+[01:50:47] Caller 15 (Chris):  
 Away from each other.
 
 [01:50:47] Art Bell:  
 Yep.
 
-[01:50:48] Caller 14 (Chris):  
+[01:50:48] Caller 15 (Chris):  
 And they would switch positions.
 
 [01:50:50] Art Bell:  
 Oh, stars-
 
-[01:50:50] Caller 14 (Chris):  
+[01:50:50] Caller 15 (Chris):  
 Not like it was a single object rotating, but-
 
 [01:50:53] Art Bell:  
 Stars don't do that.
 
-[01:50:55] Caller 14 (Chris):  
+[01:50:55] Caller 15 (Chris):  
 Yeah. So we live, or I live, I guess, near the largest or second largest shipyard in the U.S. and near an airbase and an airport. And I'm familiar with jets. The F-22 flies over my house all the time, and it's quite disruptive. But there was no sound or anything. And I mean, it was-I've never seen anything like it. I don't know if it was some type of test aircraft or what. It was flying westward, and it went across the whole sky in about 12 seconds.
 
 [01:51:27] Art Bell:  
 I know of no aircraft that would display anything like that.
 
-[01:51:31] Caller 14 (Chris):  
+[01:51:31] Caller 15 (Chris):  
 Yeah, me either. But I did want to correct Matt on something because I actually used to believe it myself. But
 
 [01:51:37] Art Bell:  
 What was that?
 
-[01:51:38] Caller 14 (Chris):  
+[01:51:38] Caller 15 (Chris):  
 I'm a student of comparative religion at Christopher Newport University.
 
 [01:51:42] Art Bell:  
 Yes.
 
-[01:51:43] Caller 14 (Chris):  
+[01:51:43] Caller 15 (Chris):  
 And he made a comment about Horus and Mithra and Jesus and how these were all basically the same figure. And I actually, for a while, believe that myself. But upon doing a little bit more investigation, I found out that's not really true. That Mithras, for instance, was born of a rock and not of a virgin, and he sacrificed a bull to eat a dinner with a sun god, which is about the closest parallel you could draw. And Horus was never baptized, nor was he killed. Osiris, his father, was, but he himself was not. And these claims, I found out when I was actually doing a research paper on it last year, originate from a guy called Gerald Massey,
 
 [01:52:38] Art Bell:  
 Mm-hmm.
 
-[01:52:38] Caller 14 (Chris):  
+[01:52:38] Caller 15 (Chris):  
 Who was a nineteenth century. Well, he was involved with Madame Blavatsky, and-
 
 [01:52:46] Art Bell:  
 Well, what do you say to an atheist? I mean, he just doesn't believe, period.
 
-[01:52:51] Caller 14 (Chris):  
+[01:52:51] Caller 15 (Chris):  
 Well, from what I heard from him, it's sort of a contention that I have with a lot of atheists. I obviously can't force someone to believe anything.
 
 [01:53:01] Art Bell:  
 No, but I mean, there is torture. You can torture them until they believe.
 
-[01:53:07] Caller 14 (Chris):  
+[01:53:07] Caller 15 (Chris):  
 Well, I try to stay away from that, at least at least with people I don't know very well. But he did not sound like a particularly scientifically minded person, even though I do believe that he studies, or at least reads about science. I find it hard to believe that he himself actually participates in any scientific experiments. Well, that's one of the issues that I have with a lot of, well, I guess popular atheists is that they will rely on scientific theories, but they themselves do very little exploration in those matters. So in the end, they are still relying on other people to get their information. So for someone to-
 
 [01:53:57] Art Bell:  
 Well, I mean, a lot of us rely on others for information, right?
 
-[01:54:01] Caller 14 (Chris):  
+[01:54:01] Caller 15 (Chris):  
 Oh well, we have to, but ultimately, that is a degree of even
 
 [01:54:04] Art Bell:  
 Even the Bible.
 
-[01:54:06] Caller 14 (Chris):  
+[01:54:06] Caller 15 (Chris):  
 Exactly, that's relying on others. Any religious text. I mean, you know, and the thing is that if you're going to rely on another human for information, I think, especially when you yourself have never examined any of these things, it's a little hypocritical to me to call someone out on their faith, whatever it may be.
 
 [01:54:29] Art Bell:  
@@ -1533,37 +1539,37 @@ Well, I think thank you. I think an atheist is interesting because it's just you
 [01:54:53] Art Bell:  
 You're on the air on the phone. Hi.
 
-[01:54:56] Caller 15:  
+[01:54:56] Caller 16:  
 Hi, Art. Thanks for taking my call, and I just want to give a quick shout out to the Facebook group. I'm just curious if you're familiar with simulation theory. I know I mentioned it a different day that I called.
 
 [01:55:06] Art Bell:  
 I'm sorry. Which theory?
 
-[01:55:08] Caller 15:  
+[01:55:08] Caller 16:  
 Simulation theory. Essentially, it posits that we live in what we would consider a computer simulation.
 
 [01:55:14] Art Bell:  
 Oh, oh, oh, oh! The Matrix.
 
-[01:55:16] Caller 15:  
+[01:55:16] Caller 16:  
 Sort of. It's a little bit different, but similar idea. Same idea. Really interesting. Yeah. What's really interesting is that there's more and more. I would hate to. I would hesitate to call it evidence, but some science that suggests spooky things. For example, you know there are quasars, which are these large galaxies which have supermassive black holes in the middle of them, and they're all aligned in certain filaments in the universe. That's non-random, and there are different other things like Planck length and quantum superpositioning, which kind of it's reminiscent for if you're playing a video game, you can see that walls will render when you look at them, but when you're not looking at them, the walls aren't really part of the game because it would use up too much power. It's sort of similar. It's a similar idea to how you can see electrons that will exist in you know every sort of possibility until you look directly at them, when then they're in one place.
 
 [01:56:15] Art Bell:  
 Imagine how horrible it would be if you sat down in front of your computer, moved your mouse, and your wife suddenly shifted rooms.
 
-[01:56:24] Caller 15:  
+[01:56:24] Caller 16:  
 I think that would be incredible because then I would never have to move.
 
 [01:56:28] Art Bell:  
 But that's the direction we're headed anyway, aren't we?
 
-[01:56:32] Caller 15:  
+[01:56:32] Caller 16:  
 A little bit. But what I think is really interesting is what you do if this is true. What the solution is to this, and I think the solution is what someone has said: reboot to make your own simulation.
 
 [01:56:45] Art Bell:  
 Yes, sir.
 
-[01:56:45] Caller 15:  
+[01:56:45] Caller 16:  
 The people watching us.
 
 [01:56:47] Art Bell:  
@@ -1578,25 +1584,25 @@ And I was thinking, what about this caller and what he said? How cool would that
 [02:01:09] Art Bell:  
 Anyway, you're back on the air.
 
-[02:01:11] Caller 15:  
+[02:01:11] Caller 16:  
 Thanks, Art. You play the best music in between. I gotta say,
 
 [02:01:14] Art Bell:  
 Thank you.
 
-[02:01:15] Caller 15:  
+[02:01:15] Caller 16:  
 But what I think is really interesting is if we are a simulation, how do we respond to it? What do we do if we want to survive? What does surviving even mean? And what some people think is the right answer, which I think is pretty elegant, is we should be in a race to make our own simulation and to make it as accurate as we can to some type of universe. Because assuming that we're being watched, right?
 
 [02:01:40] Art Bell:  
 Oh yes.
 
-[02:01:40] Caller 15:  
+[02:01:40] Caller 16:  
 Someone who's watching us. Someone who's watching us will look and see that we've made a simulation, and then they're going to wonder if they're a simulation. So that'll stop them from pulling the plug on us, and it becomes turtles all the way down. And what's interesting is where does it end? Where is the top? And I think that's a very fun question to think about. And I think it's a very freeing idea, and it makes technology seem all the more interesting to me.
 
 [02:02:05] Art Bell:  
 It does. All right, thank you so very much for the call.
 
-[02:02:08] Caller 15:  
+[02:02:08] Caller 16:  
 And thank you.
 
 [02:02:10] Art Bell:  
@@ -1605,49 +1611,49 @@ I'm going to ponder that for some time, actually. A number of people have posite
 [02:02:36] Art Bell:  
 Nikola on Skype. You're on the air.
 
-[02:02:40] Caller 16 (Nikola):  
+[02:02:40] Caller 17 (Nikola):  
 Hi, Art. This is Nikola. The Nikola that Charles was referring to, actually.
 
 [02:02:47] Art Bell:  
 Really?
 
-[02:02:48] Caller 16 (Nikola):  
+[02:02:48] Caller 17 (Nikola):  
 Yes.
 
 [02:02:50] Art Bell:  
 Well, excellent. I'm glad you decided to call the show. I'm glad you made it in. He's not still here, but as you heard, he mentioned you any number of times.
 
-[02:03:01] Caller 16 (Nikola):  
+[02:03:01] Caller 17 (Nikola):  
 I tried to send you a couple of pictures as well. I don't know if you got them, but they might be useful for the discussion if necessary.
 
 [02:03:06] Art Bell:  
 When did you send them?
 
-[02:03:10] Caller 16 (Nikola):  
+[02:03:10] Caller 17 (Nikola):  
 I already did.
 
 [02:03:12] Art Bell:  
 You mean during the show, Nikola, during the during during the show,
 
-[02:03:20] Caller 16 (Nikola):  
+[02:03:20] Caller 17 (Nikola):  
 Yes, it was.
 
 [02:03:21] Art Bell:  
 Yeah, see, I can't check my email when I'm doing the program, so I'll get them after the program.
 
-[02:03:28] Caller 16 (Nikola):  
+[02:03:28] Caller 17 (Nikola):  
 Okay, if you have any questions or anything like that, I just thought I'd call in and touch base. If not, fine.
 
 [02:03:35] Art Bell:  
 Well, what did you think of his project?
 
-[02:03:40] Caller 16 (Nikola):  
+[02:03:40] Caller 17 (Nikola):  
 This project was very interesting. They could have put more time and attention to detail into it, but as he said, the funding had run out, and there wasn't very much we could do beyond that. Some of the things he did not mention were the limitations that were placed on the project because of safety. Primarily, it's like nobody in production really wanted to get burned alive, so we kind of like tabled that for something else some other time.
 
 [02:04:10] Art Bell:  
 All right, getting splashed with liquid aluminum is nobody's idea of a good day.
 
-[02:04:16] Caller 16 (Nikola):  
+[02:04:16] Caller 17 (Nikola):  
 Either that, or exposure to high intensity microwaves. Either you know, it's like no day ruiners.
 
 [02:04:22] Art Bell:  
@@ -1656,25 +1662,25 @@ I do. Thank you very much, Nikola, and I'm glad you called to kind of back him u
 [02:05:09] Art Bell:  
 Okay, let's go to the phones, I guess. You're on the air. Hi.
 
-[02:05:13] Caller 17:  
+[02:05:13] Caller 18:  
 Hello.
 
 [02:05:14] Art Bell:  
 Hello.
 
-[02:05:15] Caller 17:  
+[02:05:15] Caller 18:  
 Yes, I was taken by the guest that you had tonight. There were certain questions I had for him about the particular crop circle that he has on his trailer, but I'm not able to ask him directly, so there's no point in bringing that up. But it did lead lead into.
 
 [02:05:35] Art Bell:  
 Well, let me ask a question of you. You saw the trailer; it was very impressive, huh?
 
-[02:05:40] Caller 17:  
+[02:05:40] Caller 18:  
 Yes, sir. Yes, sir.
 
 [02:05:41] Art Bell:  
 Very impressive.
 
-[02:05:42] Caller 17:  
+[02:05:42] Caller 18:  
 And that- and that particular crop circle has actually been notorious on the website for being one of the more complicated ones. There was an actual alien script that came up 20 days after that initial radar dish crop circle showed up, and then after the radar dish showed up on June 2nd, 2009, this mysterious script showed up shortly after. And I was really hoping to hear how he had interpreted that script, but that's all you know, water under the bridge in that case. But anyway, you did bring up you know Ellie Arroway coming together with a third dimensional construct from the message that she received, and I've put a lot of thought into.
 
 [02:06:31] Art Bell:  
@@ -1683,115 +1689,115 @@ Oh, into what? You're gone. It's too bad. Just gone.
 [02:06:40] Art Bell:  
 Well, let's stick with the phone, I guess, and go here. You're on the air. Hi.
 
-[02:06:45] Caller 18 (Hubert):  
+[02:06:45] Caller 19 (Hubert):  
 Hello, Art.
 
 [02:06:46] Art Bell:  
 Hi.
 
-[02:06:47] Caller 18 (Hubert):  
+[02:06:47] Caller 19 (Hubert):  
 Hello, this is Hubert from Reading, Pennsylvania.
 
 [02:06:49] Art Bell:  
 Yes, sir.
 
-[02:06:50] Caller 18 (Hubert):  
+[02:06:50] Caller 19 (Hubert):  
 First-time caller, about 20-year listener. I had some suggestions for possible guests.
 
 [02:06:57] Art Bell:  
 Okay.
 
-[02:06:59] Caller 18 (Hubert):  
+[02:06:59] Caller 19 (Hubert):  
 There's a Dr. Joseph P. Farrell. I don't know if you ever heard of him.
 
 [02:07:03] Art Bell:  
 Here's what I would ask you to do. I have a really, really nice producer named Heather, and if you would email the suggestions to her, you would get action. She is producer at `artbell.com`.
 
-[02:07:18] Caller 18 (Hubert):  
+[02:07:18] Caller 19 (Hubert):  
 Okay.
 
 [02:07:19] Art Bell:  
 And that'll get the job done.
 
-[02:07:22] Caller 18 (Hubert):  
+[02:07:22] Caller 19 (Hubert):  
 Alrighty.
 
 [02:07:23] Art Bell:  
 Okay. Thank you very much. Anybody with ideas, by all means, go to my producer, and you know that's the way to get it actually on the way. In the meantime, let's I guess go to Skype and say hello to Ryan.
 
-[02:07:41] Caller 19 (Ryan):  
+[02:07:41] Caller 20 (Ryan):  
 Hey, how's it going?
 
 [02:07:42] Art Bell:  
 It's going okay, Ryan.
 
-[02:07:44] Caller 19 (Ryan):  
+[02:07:44] Caller 20 (Ryan):  
 Hey, so, Art, I have a question for you.
 
 [02:07:46] Art Bell:  
 Okay,
 
-[02:07:48] Caller 19 (Ryan):  
+[02:07:48] Caller 20 (Ryan):  
 What would you do if you had eight days to live?
 
 [02:07:52] Art Bell:  
 If I had a what?
 
-[02:07:53] Caller 19 (Ryan):  
+[02:07:53] Caller 20 (Ryan):  
 If you had eight days to live,
 
 [02:07:55] Art Bell:  
 Eight days to live.
 
-[02:07:57] Caller 19 (Ryan):  
+[02:07:57] Caller 20 (Ryan):  
 Yes.
 
 [02:08:01] Art Bell:  
 That's really a good question. Eight days to live. Why eight days, by the way?
 
-[02:08:06] Caller 19 (Ryan):  
+[02:08:06] Caller 20 (Ryan):  
 Well, eight days from now will be September 23rd.
 
 [02:08:11] Art Bell:  
 You think that's going to be the case?
 
-[02:08:15] Caller 19 (Ryan):  
+[02:08:15] Caller 20 (Ryan):  
 Yeah, I believe an asteroid will hit the Earth on that day.
 
 [02:08:18] Art Bell:  
 Here we are again, another one. So then, it's really better to ask you because you obviously believe we have eight days to live. So, what you going to do?
 
-[02:08:31] Caller 19 (Ryan):  
+[02:08:31] Caller 20 (Ryan):  
 Probably, you know what? I'm probably just going to drink some beer, hang out on my back porch, and just kind of watch it all, watch it all end.
 
 [02:08:39] Art Bell:  
 Really, you honestly believe it's going to end?
 
-[02:08:44] Caller 19 (Ryan):  
+[02:08:44] Caller 20 (Ryan):  
 I mean, yeah. I think NASA is hiding that fact from us to not induce panic.
 
 [02:08:50] Art Bell:  
 Okay. Well, I don't know what to say to you. Enjoy your beer.
 
-[02:08:58] Caller 19 (Ryan):  
+[02:08:58] Caller 20 (Ryan):  
 Yeah, you should have one too, Art.
 
 [02:09:00] Art Bell:  
 I should. I rarely, rarely drink a beer. Maybe on a very, very hot day, or the last day, I might enjoy a beer. I wonder how many people really believe this. I really do wonder that. I'm beginning to get nervous. So many people seem to believe it, actually believe it. Why would that be? I know there are a, there is a conjunction of many things, all at once, and I guess that's what's doing it. Or maybe you all are right. Ryan, hello.
 
-[02:09:36] Caller 19 (Ryan):  
+[02:09:36] Caller 20 (Ryan):  
 Yes.
 
 [02:09:37] Art Bell:  
 Yes. So, anything else, or is that it?
 
-[02:09:44] Caller 19 (Ryan):  
+[02:09:44] Caller 20 (Ryan):  
 Well, that's pretty much it. I just, you know, anyone who's listening, you know, just just relax. Don't worry about it. You know.
 
 [02:09:50] Art Bell:  
 Why worry?
 
-[02:09:52] Caller 19 (Ryan):  
+[02:09:52] Caller 20 (Ryan):  
 Go.
 
 [02:09:52] Art Bell:  
@@ -1800,19 +1806,19 @@ Yeah, it's going to end. All right. Good enough.
 [02:09:55] Art Bell:  
 Let's go to the phone and somebody or another. Hello.
 
-[02:10:00] Caller 20:  
+[02:10:00] Caller 21:  
 Hello, Art.
 
 [02:10:01] Art Bell:  
 Hi.
 
-[02:10:02] Caller 20:  
+[02:10:02] Caller 21:  
 Hi there. I'm a long-time listener, and so happy that you're back. To me, you are radio.
 
 [02:10:10] Art Bell:  
 Well, thank you.
 
-[02:10:12] Caller 20:  
+[02:10:12] Caller 21:  
 Anyway, I'm calling to suggest a topic that I believe you probably touched on in the past. I'm interested in the theory of multiple universes and the likelihood of us slipping between them, mostly without being noticed. But I'm calling because of a very well. My husband and I have both had strange events happen to us in the past, in different states at different times. His is really weird, and I'd like to tell you about that.
 
 We were in a car accident, t-boned by a truck. When we were in a small car, he was temporarily paralyzed. But we were on the way to the doctor, and so we just continued on to the doctor. He was all right after about fifteen, twenty minutes. So, a few days later, he had to go in for an MRI. And this is where it gets strange. He goes into the hospital. We get the paperwork. Go up to the to that department. There's a people sitting behind the desk, and specifically one woman, another one that left. And anyway, so we hand over the paperwork and say he's here for his MRI. Right. And she said, "Well, he was just here. He just had an MRI." She looked around, I guess, for the paperwork and maybe couldn't find it. I don't know. Anyway, I said, no, no, we weren't just here, and he didn't have an MRI. And she became so frightened that she stayed there for a few minutes and argued with us that he had just been in, and she literally she sent us to sit down and wait for the technician because there wasn't anything else she could do, and she got up and ran out of the room.
@@ -1822,7 +1828,7 @@ So I think, well, maybe that's a little strange, but then of course I don't go i
 [02:12:57] Art Bell:  
 Would have been interesting to compare the two MRIs.
 
-[02:13:01] Caller 20:  
+[02:13:01] Caller 21:  
 Well, yes, and I don't know what the hospital did. I mean, we just kind of let it go with that. But I've been thinking about it. It's this happened in 2000, and I have just been wondering about it ever since, and always wanting to approach you with it.
 
 My experience that was in Nebraska, and my experience happened in Sedona, Arizona. And he was waiting out front. He wasn't with me when that happened. I we had got into there, and I had never set my foot on the ground in that state. But we were hungry. It was late at night. We stopped in at a hamburger joint that was very crowded. There was a whole row of registers and lines of people, and the room was very crowded. I walk into that room, and a lot of people turn around and look at me and say, "Well, you're back already. You were just here." Yes. And and that could have been like somebody who looked like me or was dressed like me or whatever. So I mean, I didn't give as much credence to that as I did. You can't be giving people one MRI after another one, and that's what really stuck with me.
@@ -1832,31 +1838,31 @@ And I know you've touched on a lot of different subjects, but I've often wondere
 [02:14:34] Art Bell:  
 I'm with you all the way, but it's interesting that thank you that you get witnesses to it. In other words, in that case, there was an absolute witness, and actually, in both cases, perhaps the first case a little stronger. Yes, it is. It's certainly possible we could slip in and out of the current reality into something else. We'd never notice, but yes, I guess others would. Marvin, hello.
 
-[02:15:05] Caller 21 (Marvin):  
+[02:15:05] Caller 22 (Marvin):  
 Good evening, Art.
 
 [02:15:06] Art Bell:  
 Hi. Please turn off your device.
 
-[02:15:09] Caller 21 (Marvin):  
+[02:15:09] Caller 22 (Marvin):  
 Well, it's I am. It's the I don't have a device on.
 
 [02:15:14] Art Bell:  
 Whatever it is, playing the show.
 
-[02:15:16] Caller 21 (Marvin):  
+[02:15:16] Caller 22 (Marvin):  
 Oh, I don't have anything playing the show. I'm in the other complete end of the house with an earbud in my ear on my iPhone on Skype.
 
 [02:15:25] Art Bell:  
 Okay,
 
-[02:15:26] Caller 21 (Marvin):  
+[02:15:26] Caller 22 (Marvin):  
 So it's some kind of weird Skype thing,
 
 [02:15:29] Art Bell:  
 I guess.
 
-[02:15:30] Caller 21 (Marvin):  
+[02:15:30] Caller 22 (Marvin):  
 Ah, anyway, I wanted to talk a second about ham radio and HAARP because I really think that I don't know whether you've had much time to play on 75 meters this season, but the bands are acting different than they've ever acted before.
 
 [02:15:51] Art Bell:  
