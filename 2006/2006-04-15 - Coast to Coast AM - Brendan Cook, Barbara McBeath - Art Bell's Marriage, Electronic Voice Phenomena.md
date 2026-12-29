@@ -1408,10 +1408,16 @@ I could hear perhaps I'd be about three.
 That's what Brendan hears.
 
 [01:21:21] Art Bell:  
-I'd be about three. Well, Brendan heard I'm about three. Uh huh. I heard I'd be about three.
+I be about three. Well, Brendan heard I'm about three.
+
+[01:21:25] Barbara McBeath:  
+Uh-huh.
+
+[01:21:26] Art Bell:  
+I heard I be about three.
 
 [01:21:27] Barbara McBeath:  
-I'd be about three.
+I be about three?
 
 [01:21:28] Art Bell:  
 Let me see how my suggestion works for the audience. All right, everybody, listen for I be about three.

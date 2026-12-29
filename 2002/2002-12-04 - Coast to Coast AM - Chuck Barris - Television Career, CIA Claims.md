@@ -371,7 +371,13 @@ Yes. They took both of us, and we were taken through this area where that's wher
 All right.
 
 [00:15:05] Caller 1 (Paulette):  
-But as I woke up, Bob Lazar, myself, and two other couples were connected to a machine with electrodes on us, standing in front of a military man, which was standing in front of a large glass window, and he had a desk. And I said to him, please, I said, let us go. We won't say anything, and we were nude. And I remember looking over at Bob Lazar, and I remember thinking, oh my God, this is so embarrassing, you know. And then I thought, well, he don't look so good himself, so I guess I don't have to feel that bad.
+When that-
+
+[00:15:05] Art Bell:  
+But, but of the, of the, of the-
+
+[00:15:07] Caller 1 (Paulette):  
+As I woke up, Bob Lazar, myself, and two other couples were connected to a machine with electrodes on us, standing in front of a military man, which was standing in front of a large glass window, and he had a desk. And I said to him, please, I said, let us go. We won't say anything, and we were nude. And I remember looking over at Bob Lazar, and I remember thinking, oh my God, this is so embarrassing, you know. And then I thought, well, he don't look so good himself, so I guess I don't have to feel that bad.
 
 [00:15:41] Art Bell:  
 Oh my God.

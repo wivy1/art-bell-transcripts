@@ -710,7 +710,13 @@ Who was that? The, the gods?
 Atlantis.
 
 [00:50:02] Wendy Lockwood:  
-The Atlanteans? Well, yes, they mated, but their gestation period was a lot longer than ours too, and it wasn't too frequent. Their gestation period was nine years, where ours is nine months, and so it wasn't a real active life for them. They were then. Then they only reproduced by choice because they were immortals. Uh huh.
+The Atlanteans? Well, yes, they mated, but their gestation period was a lot longer than ours too, and it wasn't too frequent. Their gestation period was nine years, where ours is nine months, and so it wasn't a real active life for them. They were then. Then they only reproduced by choice because they were immortals.
+
+[00:50:28] Caller 3 (Barbara):  
+Uh-huh.
+
+[00:50:29] Wendy Lockwood:  
+By choice.
 
 [00:50:29] Art Bell:  
 Pregnant? Pregnant for nine years?
@@ -1259,13 +1265,13 @@ Correct. I'm just wondering when she thought this took place.
 This took place at the fall of Atlantis, which was 50,000 years ago.
 
 [01:17:26] Caller 10 (Bill):  
-50,000 years ago, there were only 50,000
+50,000 years ago? There were nuclear-
 
-[01:17:29] Wendy Lockwood:  
-Years ago.
+[01:17:28] Wendy Lockwood:  
+Only 50,000 years ago.
 
 [01:17:30] Caller 10 (Bill):  
-There was nuclear devices 50,000 years ago.
+There was nuclear devices 50,000 years ago?
 
 [01:17:32] Wendy Lockwood:  
 Well, they were far far more advanced than we are
@@ -3084,10 +3090,10 @@ Morning.
 Good morning. Yeah, yeah. I'm about maybe 20 miles from you over in San Jose.
 
 [02:33:58] Mr. Fidget:  
-Uh-huh. Yeah, that's
+Uh-huh. Yeah, that's a-
 
 [02:33:59] Caller 19 (Rich):  
-A. If I wasn't working, I'm working one site. My buddy Dean's working the other site, and we're security guards out here. And if we weren't working, we'd come over and see you. But
+Yeah. If I wasn't working, I'm working one site. My buddy Dean's working the other site, and we're security guards out here. And if we weren't working, we'd come over and see you. But
 
 [02:34:08] Mr. Fidget:  
 Thank you so much. We had a lady drive up all the way from Monterey that showed up here a minute ago.
@@ -3419,8 +3425,14 @@ Well, I I no I don't. I have one fidget here that I kind of have taken to liking
 [02:53:29] Mr. Fidget:  
 It's the fancy one, isn't it?
 
-[02:53:31] Art Bell:  
-It's the fancy one. No, well, no, no, it isn't actually. It's the one with
+[02:53:30] Art Bell:  
+Now, I'm-
+
+[02:53:31] Mr. Fidget:  
+It's the fancy one, isn't it?
+
+[02:53:32] Art Bell:  
+No, well, no, no, it isn't actually. It's the one with
 
 [02:53:35] Mr. Fidget:  
 The two rings and all the links in between.
@@ -3552,10 +3564,10 @@ That would have been awful.
 Actually, the videotape shows the police throwing what looks like bottles of urine off the roof. But
 
 [02:56:58] Art Bell:  
-Well, that that I find it hard to believe too. It's a
+Well, that that I find it hard to believe too.
 
 [02:57:01] Caller 22 (Phil):  
-Big it's a big gaggle, but I have a fidget.
+Yeah. It's a big, it's a big gaggle, but I have a fidget.
 
 [02:57:06] Art Bell:  
 Do you?

@@ -584,7 +584,13 @@ How do we know that much? How do we know that?
 From the second letter of Paul to the Thessalonians, if you are careful, those three signs are there. And the fathers of the church, the early writers between 100 A.D. and 600 A.D., they're the early writers, the two Gregories, of Nyssa, Gregory Nazianzen, Saint Basil, all those who wrote, Origen, the fathers of the church, the basic writers. They all agreed on the character and the signs of the Antichrist appearance.
 
 [00:52:44] Art Bell:  
-There are those, my listeners, many of whom believe that the signs are all around us now. The children, the blank-eyed killers, the soulless killers. Killing of exorcists, the ritual murdering of exorcists, murder in the Vatican, just to name a few of the more recent within hours. But there are people who will say these are signs that he is with us now.
+There are those, my listeners, many of whom believe that the signs are all around us now. The children, the blank-eyed killers, the soulless killers.
+
+[00:52:56] Malachi Martin:  
+I know. That's why-
+
+[00:52:57] Art Bell:  
+The killing of exorcists, the ritual murdering of exorcists, murder in the Vatican, just to name a few of the more recent within hours. But there are people who will say these are signs that he is with us now.
 
 [00:53:12] Malachi Martin:  
 Yes, there are signs that he is with us now. But the reign of Antichrist will be very, very signal, very clear. And the only source we have is that second letter of Paul to the Thessalonians and those three signs. And he has not yet started his operation.
@@ -836,9 +842,15 @@ All right, Father, hold it right there. Good long break. We'll be back from the 
 Obviously, is paying close attention.
 
 [01:15:18] Malachi Martin:  
-Very,
+Very.
 
-[01:15:18] Art Bell:  
+[01:15:19] Art Bell:  
+To space.
+
+[01:15:19] Malachi Martin:  
+Very close attention.
+
+[01:15:20] Art Bell:  
 Very close attention, and they are looking. I suspect for something other than the rings around-
 
 [01:15:27] Malachi Martin:  
@@ -2138,10 +2150,22 @@ Oh my!
 That was Satanism. Are you a Christian?
 
 [02:20:56] Caller 13:  
-Yeah, very much. That has what has gotten me through a lot of things. You know, my belief that there is somebody watching over me and whoever it might be, I don't know.
+Yeah, very much. That has what has gotten me through a lot of things. You know, my belief that there is somebody watching over me and-
+
+[02:21:05] Malachi Martin:  
+Good.
+
+[02:21:06] Caller 13:  
+Whoever it might be, I don't know.
 
 [02:21:09] Malachi Martin:  
-Yes, did you ever consider Catholicism?
+Yes.
+
+[02:21:09] Caller 13:  
+But I did con-
+
+[02:21:09] Malachi Martin:  
+Did you ever con- did you ever consider Catholicism?
 
 [02:21:13] Caller 13:  
 Well, my ex-husband was a Catholic, and I used to go to masses with him.

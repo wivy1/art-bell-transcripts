@@ -956,7 +956,13 @@ Right. The next shot, as a matter of fact, right after the bird rod comparison.
 All right, fine.
 
 [01:09:06] Jose Escamilla:  
-The base jumper that the rod has the tail in sunlight. Okay, now this is a cave in. Uh huh.
+The base jumper that the rod has the tail in sunlight. Okay, now this is a cave in-
+
+[01:09:13] Art Bell:  
+Yeah, let me take a look at that. Hold on.
+
+[01:09:14] Jose Escamilla:  
+Uh huh.
 
 [01:09:15] Art Bell:  
 Let me take a look at that. Hold on. Okay, I'm seeing somebody falling in free space.

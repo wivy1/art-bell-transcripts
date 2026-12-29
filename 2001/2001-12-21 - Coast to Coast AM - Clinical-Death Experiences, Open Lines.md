@@ -2652,7 +2652,13 @@ Okay. This is Francis, and I'm in Clearwater, Florida.
 Welcome.
 
 [03:47:47] Caller 28 (Francis):  
-Thank you. And this happened back in 1988, and I had been very, very close to my deceased grandmother, and she had been on my mind for two or three days, constantly. And I mentioned this to a friend, and a friend told me that when I went to bed that night to ask my grandmother, evidently she had something to tell me, and ask her to come to me in a dream and tell me what she had to say and help me remember it in the morning. Now, one of the facts was, regrettably, I was near the very, very end of alcoholism, and when you are like that, you pass out. You don't normal dream, and you sleep. Blackouts. I was not having dreams.
+Thank you. And this happened back in 1988, and I had been very, very close to my deceased grandmother, and she had been on my mind for two or three days, constantly. And I mentioned this to a friend, and a friend told me that when I went to bed that night to ask my grandmother, evidently she had something to tell me, and ask her to come to me in a dream and tell me what she had to say and help me remember it in the morning. Now, one of the facts was, regrettably, I was near the very, very end of alcoholism, and when you are like that, you pass out. You don't normal dream, and you don't normal sleep.
+
+[03:48:46] Art Bell:  
+Blackout time, yeah.
+
+[03:48:46] Caller 28 (Francis):  
+So I was not having dreams.
 
 [03:48:49] Art Bell:  
 All right.

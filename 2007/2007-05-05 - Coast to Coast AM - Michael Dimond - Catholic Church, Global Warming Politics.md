@@ -1150,7 +1150,13 @@ Yes, I believe that. Get away from me! I know you're not.
 But do you believe that baptism is necessary?
 
 [02:10:49] Caller 19 (Warren):  
-Yes, I do. Oh, definitely. Absolutely necessary. We do baptize as Christ was baptized, and I do believe that we are to accept Him as our Lord and Savior because if we,
+Yes, I do. Oh, definitely.
+
+[02:10:51] Michael Dimond:  
+Absolutely necessary?
+
+[02:10:51] Caller 19 (Warren):  
+I do believe we do baptize as Christ was baptized, and I do believe that we are to accept Him as our Lord and Savior because if we,
 
 [02:10:58] Michael Dimond:  
 But you see, what I'm saying is in Matthew 16, He gives the authority to Peter. He says, "Whatever you bind on earth, it shall be bound in heaven. Whatever you loose on earth, it shall be loose to heaven."

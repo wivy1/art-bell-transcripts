@@ -871,8 +871,8 @@ What percent- what percentage of success have you had?
 [01:23:54] Brian L. Weiss:  
 A lot, a lot. It runs about 75%. Now it may not be the first time, but it's a CD. You can use it again and again.
 
-[01:24:04] Art Bell:  
-Now, how do people are they instructed at some point to remember everything that you have taken them through?
+[01:24:03] Art Bell:  
+Of course. Now, how do people are they instructed at some point to remember everything that you have taken them through?
 
 [01:24:14] Brian L. Weiss:  
 Yes, they are instructed, but people will 99% of people will remember everything. They will remember the past lives. There's only about 1% who goes so deep that they won't remember. So I did put an instruction: you will remember everything that you just experienced. It's very safe. The subconscious mind is very protective. If at any time a person is uncomfortable, they only have to open their eyes, or they can float into a beautiful garden that I describe and rest. So it's very good just for relaxing.

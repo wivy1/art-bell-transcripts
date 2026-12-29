@@ -2182,10 +2182,10 @@ Yeah.
 And the light shows up, and then.
 
 [02:00:44] Art Bell:  
-Well, that'll don't put a crimp in nature's call, and
+Well, that'll put a crimp in nature's call.
 
 [02:00:49] Rob Riggs:  
-Then the light goes off into the woods, and then the wild man shows up,
+And, and then the light goes off into the woods, and then the wild man shows up,
 
 [02:00:54] Art Bell:  
 Oh,

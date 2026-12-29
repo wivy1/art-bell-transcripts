@@ -963,10 +963,10 @@ Yes, sir. I am calling from just north of you. I'm calling from Reno, Nevada. I'
 What prophecy rock are you referring to? I'm sorry,
 
 [02:43:52] Caller 4:  
-Mr. Ghost Wolf knows the one you're speaking of about the
+Mr. Ghost Wolf knows the one you're speaking of about the-
 
-[02:43:57] Robert Ghost Wolf:  
-Prophecy.
+[02:43:56] Robert Ghost Wolf:  
+Hopi prophecies?
 
 [02:43:58] Caller 4:  
 Yes, where I saw this just the other day, it shows a plus sign and a zero sign. Now let's drop back 2,000 years. Okay, this time of Jesus, what he was teaching was not crucifix. He was teaching positive energy. That's what's going to unite this right now. It is. It's hard for me to talk because it's taken three years to bring this out.

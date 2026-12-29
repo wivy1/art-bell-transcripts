@@ -1922,7 +1922,13 @@ All right. Well, there's the other thing. It's worth remembering that I sleep a 
 Yeah.
 
 [01:55:26] Art Bell:  
-Remember, I get off the air what three o'clock in the morning local time here on the West Coast, and I might stay up for a couple hours. Generally, going to sleep around five in the morning, waking up around nine in the morning, five to nine, let's say. Then again in the afternoon, about four o'clock or sometimes five.
+Remember?
+
+[01:55:27] Katia Romanoff:  
+Yeah.
+
+[01:55:27] Art Bell:  
+I get off the air what three o'clock in the morning local time here on the West Coast, and I might stay up for a couple hours. Generally, going to sleep around five in the morning, waking up around nine in the morning, five to nine, let's say. Then again in the afternoon, about four o'clock or sometimes five.
 
 [01:55:45] Katia Romanoff:  
 Right.

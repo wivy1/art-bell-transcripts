@@ -323,7 +323,25 @@ The audio clip that I would like to kick off our program with tonight, out of re
 Wow, long time.
 
 [00:53:23] Holger Berg (recording):  
-Fall of 1936, at 27 miles out of Anchorage, at a place called Eklutna, and another fellow and I were hitchhiking to town. Uh huh. Kind of stupid, since the temperature was below 20. Uh huh. However, we were 6 miles at least away from the camp. We saw this light, and we said, "Oh boy, a truck's coming." Well, anyway, all of a sudden we realized this thing was up in the air, and we couldn't figure out what it was. And before we knew it, it was right above us, and it had kind of a blue-green light in it, and it made a sound, and I never heard that sound again until I heard the first jet engine shut down, kind of a low whining sound. And this fellow, his name was Peterson. Him and I dove into a snowbank, and we watched it. It passed overhead, and it looked like it was going to run right into the mountain to our right. Uh huh. When it got to the mountain, this thing went over the top and down the other side, and we said that does it. We're going back. We don't know what it was, but we thought it was something secret the government was doing. It was. It looked like it was cigar shaped. However, as it got away from us, it looked more like a iron.
+Fall of 1936, at 27 miles out of Anchorage, at a place called Eklutna, and another fellow and I were hitchhiking to town.
+
+[00:53:34] Peter Davenport (recording):  
+Uh huh.
+
+[00:53:34] Holger Berg (recording):  
+It's kind of stupid, since the temperature was below 20.
+
+[00:53:37] Peter Davenport (recording):  
+Uh huh.
+
+[00:53:38] Holger Berg (recording):  
+However, we were 6 miles at least away from the camp. We saw this light, and we said, "Oh boy, a truck's coming." Well, anyway, all of a sudden we realized this thing was up in the air, and we couldn't figure out what it was. And before we knew it, it was right above us, and it had kind of a blue-green light in it, and it made a sound, and I never heard that sound again until I heard the first jet engine shut down, kind of a low whining sound. And this fellow, his name was Peterson. Him and I dove into a snowbank, and we watched it. It passed overhead, and it looked like it was going to run right into the mountain to our right.
+
+[00:54:25] Peter Davenport (recording):  
+Uh huh.
+
+[00:54:25] Holger Berg (recording):  
+When it got to the mountain, this thing went over the top and down the other side, and we said that does it. We're going back. We don't know what it was, but we thought it was something secret the government was doing. It was. It looked like it was cigar shaped. However, as it got away from us, it looked more like a iron.
 
 [00:54:46] Peter Davenport (recording):  
 Uh huh.
@@ -848,10 +866,10 @@ Yeah, they've been destroyed since then.
 They excuse me, they've been pitched.
 
 [01:31:22] Denise:  
-Well, they've been destroyed, or yeah, they
+Well, they've been destroyed, or they've been-
 
 [01:31:24] Tim:  
-Were destroyed or recycled or whatever.
+Yeah, they, they were destroyed or recycled or whatever.
 
 [01:31:26] Denise:  
 Right.
@@ -863,7 +881,13 @@ They do.
 Yeah. Right.
 
 [01:31:28] Denise:  
-That's what I said. Yeah. So we're left with nothing, but you know to validate something that some people are listening. This was on the front page of the paper. Granted, it was January 8th. There must not have been too much news or something, but they did do a very good article.
+Right, so-
+
+[01:31:28] Tim:  
+That's what I said. Yeah, right.
+
+[01:31:29] Denise:  
+So, so we're left with nothing, but you know to validate something that some people are listening. This was on the front page of the paper. Granted, it was January 8th. There must not have been too much news or something, but they did do a very good article.
 
 [01:31:47] Art Bell:  
 Well, that's great, but because of Mr. Tim, this may give the two of you a little. This may give the two of you a little bit of comfort. There was a congressman in New Mexico who did an extensive investigation into Roswell, and what was the bottom line at the end? Well, the records were all destroyed.
@@ -1333,7 +1357,13 @@ Yeah, well, you know, I think I was a little testy with him when I was talking t
 That's right.
 
 [02:14:35] Mark:  
-You know, so I basically told him that if they did it again, you know, I don't have anything real powerful, but I was going to take a pot shot at them. Oh, they were real understanding.
+You know, so I basically told him that if they did it again, you know, I don't have anything real powerful, but I was going to take a pot shot at them.
+
+[02:14:43] Art Bell:  
+Oh.
+
+[02:14:45] Mark:  
+They were real understanding. I don't think I scared them.
 
 [02:14:47] Art Bell:  
 I'm surprised they weren't worried about their fighters.

@@ -56,10 +56,10 @@ Well, the big difficulty we've got is that we're not really sure why we're seein
 What are the conditions in which this can arise in nature in other situations?
 
 [00:07:56] Andrew Derocher (recording):  
-Well, there's an effect called a freemartin effect, and this would be the sort of situation where you may have a litter of puppies, let's say, and maybe you have five male puppies and one female puppy, and when they're inside the mother, what you can get is some basically hormone flow from the male puppies into the females, into the single female in this example, and what happens is then the female can start to show some masculine traits. And that's
+Well, there's an effect called a freemartin effect, and this would be the sort of situation where you may have a litter of puppies, let's say, and maybe you have five male puppies and one female puppy, and when they're inside the mother, what you can get is some basically hormone flow from the male puppies into the females, into the single female in this example, and what happens is then the female can start to show some masculine traits.
 
 [00:08:25] Linda Moulton Howe (recording):  
-An in uterine condition.
+Mm-hmm. And that's an in uterine condition.
 
 [00:08:27] Andrew Derocher (recording):  
 That's correct. Yes, and that's called the freemartin effect. Now, the other way that this can happen is that if you have perhaps a tumor in the mother, so we can have maybe an adrenal or an ovarian tumor, and what happens is you can get excessive androgen secretion, so too much of the male hormones coming across to a female that's in utero.

@@ -272,7 +272,13 @@ Maybe they're beginning to catch on.
 Yeah, and I don't remember all of them. There were several rabbis, several Catholics. So it was one of the rabbis, possibly one of the fire department, but I'm not sure. He was a big guy, but he made a wonderful, wonderful speech, and it wasn't too long. None of them were. But his main point that I'm paraphrasing, I cannot get out of my mind, and it is: 7,000 people did not die on September the 11th. One person died, 7,000 times. And what I find offensive by Tommy Thompson and, is it Koplan, the CDC guy, that they seem to be minimizing the fact that oh, well, only a few deaths, so you know we don't really have much to worry about.
 
 [00:22:24] Art Bell:  
-Well, I mean, technically they are right about that. 20,000 died. Well, so that America. It is
+Well, I mean, technically they are right about that.
+
+[00:22:27] Caller 6 (Diane):  
+But they're wrong.
+
+[00:22:27] Art Bell:  
+I mean, 20,000 die. Well, so that Americ- it is-
 
 [00:22:31] Caller 6 (Diane):  
 Yes.
@@ -584,7 +590,13 @@ I can't either. If that is you know they say we're going after their money.
 Well, wouldn't that be the way?
 
 [00:37:18] Art Bell:  
-Well, maybe the private conclusion is that it's the only thing keeping the Afghani people afloat at all. Maybe it provides jobs. A sick way to think about it, and in but it's probably true. I know that certainly workers in Colombia make a lot from the drug trade, but I mean, all in all, you're right. Burn, blow up the fields.
+Well, maybe the private conclusion is that it's the only thing keeping the Afghani people afloat at all. Maybe it provides jobs. A sick way to think about it, and in-
+
+[00:37:34] Caller 11 (Larry):  
+That is a hard one, yeah.
+
+[00:37:35] Art Bell:  
+But it's probably true. I know that certainly workers in Colombia make a lot from the drug trade, but I mean, all in all, you're right. Burn, blow up the fields.
 
 [00:37:46] Caller 11 (Larry):  
 Yeah, absolutely, because it couldn't be anything among sane people but a popular idea. I mean, if they have such a drug war, it would seem that that would be you know one of the first things they would have done.
@@ -2141,7 +2153,13 @@ Thank you.
 An answer to many prayers, I'm sure. Two things, Kathleen. I was wondering. I've also made something of a study of Catholic prophecy and mystics over the centuries, and also of the early fathers. And you're, of course, you're discussing. You're basically presenting their scenario. But there's also this period of peace, and I wondered if you had come across that promise at Fatima, and also in some of the other prophecies that comes after the great king or the great monarch, after these tumultuous times, right?
 
 [01:56:18] Kathleen Keating:  
-Right. I believe that there's we're going to have a brief period of peace, but the lasting peace, the 1,500 years of the reign of peace, will come after the great, the warning, and the great chastisement. And yes, there will be 1,500 years of absolute bliss.
+Right. I-
+
+[01:56:18] Caller 21 (Father Frank):  
+Before the Antichrist?
+
+[01:56:19] Kathleen Keating:  
+I believe that there's- we're going to have a brief period of peace, but the lasting peace, the 1,500 years of the reign of peace, will come after the great, the warning, and the great chastisement. And yes, there will be 1,500 years of absolute bliss.
 
 [01:56:37] Caller 21 (Father Frank):  
 I see. So, and that's. But you think that's after the Antichrist comes?
@@ -2675,10 +2693,10 @@ I do, but let me ask you a question.
 Sure.
 
 [02:16:23] Kathleen Keating:  
-If I knew about this last spring, and other people knew about this, don't you think the government knew about it?
+If I knew about this last spring, and other people knew about this, don't you think the government knew about it? I mean, it's disconcert-
 
 [02:16:31] Art Bell:  
-Think the government gets warnings about stuff all the time. Now, does that translate to they absolutely believed it really, for 100% certain, would happen? Could have stopped it and just let it happen for some reason, like the one that man just outlined.
+I think the government gets warnings about stuff all the time. Now, does that translate to they absolutely believed it really, for 100% certain, would happen? Could have stopped it and just let it happen for some reason, like the one that man just outlined.
 
 [02:16:50] Kathleen Keating:  
 Well, I don't know. I mean, they've had some specific information from Rockman, who was in jail. A guy next to him was hearing what was going on, and he reported it to the FBI.

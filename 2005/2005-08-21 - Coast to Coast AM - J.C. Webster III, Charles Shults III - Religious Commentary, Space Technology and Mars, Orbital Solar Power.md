@@ -2606,7 +2606,13 @@ Yes, but fine. But what about its replacement?
 Well, as you know, the Space Island Group has a design for a vehicle that would replace the shuttle easily, and most of the components will be directly from the shuttle manufacturing facilities with minor modifications.
 
 [01:53:14] Art Bell:  
-But yes, I'm sorry to interrupt. You're suggesting it's not going to be the government that provides the replacement or NASA.
+But you're s-
+
+[01:53:15] Charles Shults III:  
+But at the same time-
+
+[01:53:16] Art Bell:  
+Yes, but you're s- I'm sorry to interrupt. You're suggesting it's, it's not going to be the government that, that provides the replacement or NASA.
 
 [01:53:23] Charles Shults III:  
 Well, if we're you know if we're lucky, it will be an outside group and not the government, because typically, when you get a situation where you have private industry in competition, they'll make it a lot cheaper. I mean, imagine if your family car was made by the government instead of Ford Motor Company or Chevy or whoever.

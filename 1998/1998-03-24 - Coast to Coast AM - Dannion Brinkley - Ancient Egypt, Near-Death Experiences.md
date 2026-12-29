@@ -1156,7 +1156,13 @@ I have a. This is Steve from Cincinnati, formerly of New York City.
 Yes, sir.
 
 [01:25:46] Caller 11 (Steve):  
-And I have a theory. I've been writing a book last few months, and it concerns a theory about the origin. Actually, not the origin. The use of the pyramids, what it was built for, and I feel the pyramids were built. If you look at a cross section of the pyramid, you-
+And I have a theory. I've been writing a book last few months, and it concerns a theory about the origin. Actually, not the origin. The use of the pyramids, what it was built for, and I feel the pyramids were built. If you look at a cross section of the pyramid-
+
+[01:26:12] Art Bell:  
+Mm-hmm.
+
+[01:26:14] Caller 11 (Steve):  
+You can see, uh, if-
 
 [01:26:17] Art Bell:  
 Sir, do you have your radio on?

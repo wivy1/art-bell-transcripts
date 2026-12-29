@@ -2009,7 +2009,19 @@ And immediately got up and immediately started talking about a remarkable near-d
 While he was being burned.
 
 [02:29:14] Jeffrey Long:  
-No, no, I'm sorry, He was not. This happened before he started being burned. He was placed on the funeral pyre, and we were having the funeral ceremony around that time. Before they lit the logs, thank goodness he came back.
+No, no, I'm sorry, He was not. This happened before he started being burned. He was placed on the funeral pyre, and-
+
+[02:29:21] Art Bell:  
+Yeah.
+
+[02:29:21] Jeffrey Long:  
+We were having the funeral ceremony around that time.
+
+[02:29:24] Art Bell:  
+Oh.
+
+[02:29:24] Jeffrey Long:  
+Before they lit the logs, thank goodness he came back.
 
 [02:29:27] Art Bell:  
 Well, thank goodness,

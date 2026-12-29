@@ -1489,10 +1489,16 @@ I am in Yorba Linda, California.
 Yorba Linda, all right.
 
 [01:53:21] Caller 13:  
-My question is, do we know anything about the Aurora, the hypersonic reconnaissance aircraft, whether it's real or not?
+My question is, do we know anything about the Aurora, the hypersonic reconnaissance aircraft?
 
-[01:53:32] Art Bell:  
-Yeah. Mm-hmm. Good question, Kevin. And let's fold that into a bigger question: the Aurora and other aircraft that appeared to be producing great big sonic booms that come cascading in off the Pacific and go kaboom in San Diego and Southern California.
+[01:53:29] Art Bell:  
+Whether it's real or not?
+
+[01:53:30] Caller 13:  
+Yeah.
+
+[01:53:31] Art Bell:  
+Mm-hmm. Good question, Kevin. And let's fold that into a bigger question: the Aurora and other aircraft that appeared to be producing great big sonic booms that come cascading in off the Pacific and go kaboom in San Diego and Southern California.
 
 [01:53:48] Kevin Randle:  
 Well, I think according to the United States Air Force, there is no Aurora program.

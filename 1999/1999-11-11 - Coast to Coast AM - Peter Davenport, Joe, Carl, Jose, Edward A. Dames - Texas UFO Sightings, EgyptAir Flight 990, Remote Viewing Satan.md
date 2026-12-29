@@ -553,10 +553,10 @@ Yeah.
 So
 
 [00:41:27] Peter Davenport:  
-They should
+They-
 
 [00:41:28] Art Bell:  
-Be interesting.
+Should be interesting.
 
 [00:41:29] Peter Davenport:  
 That's reflective of how busy these gentlemen are, and it underscores, I think, how grateful I am to them for taking this time out at odd hours to appear on this program.

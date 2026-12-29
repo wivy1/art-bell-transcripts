@@ -593,10 +593,16 @@ Yes.
 Oh my God, man! You're the man.
 
 [00:35:33] Art Bell:  
-Thank you. Don't talk too loudly. You're on a bad cell phone and you're distorting your peaks. So just gently speak to me.
+Thank you. Don't talk too loudly. You're on a bad cell phone and you're distorting your peaks. So just
+
+[00:35:40] Caller 8:  
+Okay.
+
+[00:35:41] Art Bell:  
+Gently speak to me.
 
 [00:35:42] Caller 8:  
-Okay. Can you hear me? Okay, now.
+Okay. Can you hear me okay now?
 
 [00:35:44] Art Bell:  
 That's better. Yes.
@@ -1430,7 +1436,13 @@ Mission one for us has been to let folks know what this technology can do, and s
 Is printing, obviously.
 
 [01:32:11] Richard Perez:  
-Yeah, and postage and paper. Yeah, it's expensive, but on the internet, we have none of those expenses, and we still make money by giving it away because we carry oh about 140 ads strictly from inside of the renewable energy community in every issue, and that picks up the bills.
+Yeah, and postage and paper. Yeah, it's expensive, but on the internet, we have none of those expenses, and we still make money by giving it away because we carry oh about 140 ads strictly from inside of the renewable energy community
+
+[01:32:26] Art Bell:  
+Uh-huh.
+
+[01:32:27] Richard Perez:  
+In every issue, and that picks up the bills.
 
 [01:32:29] Art Bell:  
 Which really, if you're getting this magazine, is something you would want anyway. You want the ads. You actually want the ads because you're shopping for ways to save, right?
@@ -1781,7 +1793,13 @@ Okay, let me ask you about a pretty controversial one. I'm not sure whether what
 It's about 54 degrees, and you have to go down 6 feet.
 
 [02:00:35] Art Bell:  
-6 feet, 54 degrees. Now think about that, folks. 54 degrees. You wouldn't have to heat very much, would you? No, and you certainly wouldn't have to- 54 degrees. You wouldn't have to cool at all. Is that right?
+6 feet, 54 degrees. Now think about that, folks. 54 degrees. You wouldn't have to heat very much, would you?
+
+[02:00:43] Richard Perez:  
+No, and-
+
+[02:00:44] Art Bell:  
+And you certainly wouldn't have to- 54 degrees. You wouldn't have to cool at all. Is that right?
 
 [02:00:51] Richard Perez:  
 Well, that's partially right. The trick is getting the heat from the home into the ground and dissipating it. And there's a device called a ground-coupled heat pump, which is a, you know, most of the heat pumps you see around are air coupled. They sit out in the backyard and they either dissipate heat into the air or you know take heat out of the air. Right. The ground is a much better place to do this. These are gaining in popularity. They're, to my way of thinking, the most efficient way of using electricity.
@@ -2054,7 +2072,13 @@ Okay. The new batteries to answer your question, and they're a no hassle at all.
 Cool.
 
 [02:18:27] Art Bell:  
-All right. So, and then in answer to your question, you mean to directly go from solar power through an inverter? Yes. Yes, of course you can do it.
+All right. So, and then in answer to your question, you mean to directly go from solar power
+
+[02:18:34] Caller 13 (Kelly):  
+Yes.
+
+[02:18:34] Art Bell:  
+Through an inverter? Yes, of course you can do it.
 
 [02:18:36] Caller 13 (Kelly):  
 Well, okay. So, with a pump, do we get a pump? You know, I mean, I live out in a rural area. We're in a well.
@@ -3083,10 +3107,10 @@ Well, that's what he says.
 Okay, is that what you know to be true, or you you're just?
 
 [03:09:01] Caller 32:  
-Well, I looked at his on geometry.
+Well, I looked at his, um, geometry, yeah.
 
 [03:09:03] Art Bell:  
-Yeah. Uh huh.
+Uh-huh.
 
 [03:09:04] Caller 32:  
 Yeah.

@@ -1427,7 +1427,13 @@ Thank you.
 All right. Thank you very much. Good on you. Nassim, let me ask you: Do you have a website? Do you have? I understand you teach some kind of online course. Tell us what you can about this while we have time.
 
 [02:24:49] Nassim Haramein:  
-Yes, well, you know we have a website called resonance.is, resonance.is, and people can go there and download my papers. There's all sorts of information. Actually, you know what's really cool to read is the articles that we publish there. So if you go to the news and frequently asked questions, you can get on our articles list. And actually, we just published an article on the EM drive and all this stuff. And as well, we have an online academy with a very extensive course that gives all of the details of the theory, what it means, how it applies to our lives, and you know, and every month I go online, and I answer all the questions that people have that are taking the course, and so there's all sorts of ways people can participate. They can become a member of our foundation, nonprofit foundation, research foundation, and get updates on what we're doing and all this. So, resonance.is is our website.
+Yes, well, you know we have a website called resonance.is, resonance.is.
+
+[02:24:55] Art Bell:  
+Oh, I'm cool with that.
+
+[02:24:56] Nassim Haramein:  
+And people can go there and download my papers. There's all sorts of information. Actually, you know what's really cool to read is the articles that we publish there. So if you go to the news and frequently asked questions, you can get on our articles list. And actually, we just published an article on the EM drive and all this stuff. And as well, we have an online academy with a very extensive course that gives all of the details of the theory, what it means, how it applies to our lives, and you know, and every month I go online, and I answer all the questions that people have that are taking the course, and so there's all sorts of ways people can participate. They can become a member of our foundation, nonprofit foundation, research foundation, and get updates on what we're doing and all this. So, resonance.is is our website.
 
 [02:25:55] Art Bell:  
 What a neat URL, resonance.is. On the phone, hello there. You're on Midnight.

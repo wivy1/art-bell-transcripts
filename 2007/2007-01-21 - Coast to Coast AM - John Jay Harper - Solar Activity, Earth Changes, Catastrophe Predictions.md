@@ -1306,8 +1306,8 @@ Well, exactly. East of the Rockies, in Houston, Melinda, you're on with John.
 [02:35:19] Caller 24 (Melinda):  
 Hi, Art. Hi, John. How are you doing?
 
-[02:35:20] John Jay Harper:  
-Hi.
+[02:35:20] Art Bell:  
+Hi. Fine.
 
 [02:35:21] Caller 24 (Melinda):  
 That's good. I just have a question. My husband and I feel- we feel the same way about John about something really bad's going to happen, and we've been feeling it this way for a while. We have a house we still owe on it. We're thinking about selling our house and living in a travel trailer, because the way things are, it's gotten so bad. What do you think about that? Well, and also we live in as far as Houston. How do you feel about that?

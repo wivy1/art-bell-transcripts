@@ -798,7 +798,13 @@ Oh.
 Oh yeah.
 
 [00:36:29] Caller 9 (James):  
-I'm not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on because of my schedule. But I do enjoy it when I can listen to it. What I was calling about is, in regards to truck driving, is that there seems to be some spots. Like I drive all around the U.S. and we drive up into Canada, up into Ontario, Quebec. There seems to be some spots in the states where, like, for lack of a better phrasing for it, time seems to pass a bit faster.
+I'm not surprised. I do enjoy your show. Sometimes I'm asleep when it comes on because of my schedule. But I do enjoy it when I can listen to it. What I was calling about is, in regards to truck driving, is that there seems to be some spots. Like I drive all around the U.S.
+
+[00:36:49] Art Bell:  
+Mm-hmm.
+
+[00:36:49] Caller 9 (James):  
+And we drive up into Canada, up into Ontario, Quebec. There seems to be some spots in the states where, like, for lack of a better phrasing for it, time seems to pass a bit faster.
 
 [00:37:01] Art Bell:  
 Really.

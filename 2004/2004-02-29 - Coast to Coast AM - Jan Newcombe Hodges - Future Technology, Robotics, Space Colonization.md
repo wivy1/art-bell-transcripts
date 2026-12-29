@@ -3006,7 +3006,13 @@ You do sound like you have a lot in common, Jan. Do you have some way that this 
 He goes to my website and sends me a personal email. I've gotten about 300 so far in the last hour. So.
 
 [02:41:04] Art Bell:  
-Have you? Uh-huh. Okay. Well.
+Have you?
+
+[02:41:05] Jan Newcombe Hodges:  
+Yep.
+
+[02:41:05] Art Bell:  
+Uh-huh. Okay. Well.
 
 [02:41:08] Jan Newcombe Hodges:  
 And 2.5 million hits.

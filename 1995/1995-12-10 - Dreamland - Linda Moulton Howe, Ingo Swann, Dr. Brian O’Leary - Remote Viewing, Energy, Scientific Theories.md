@@ -1034,8 +1034,8 @@ Genetically engineered. West of the Rockies, you're on the air with Doctor O'Lea
 [01:33:13] Caller 12:  
 Yes, I'd like to ask Doctor O'Leary if there's any connection with free energy and molecular nanotechnology. How are the two connected?
 
-[01:33:24] Art Bell:  
-Where are you calling from?
+[01:33:23] Art Bell:  
+All right. All right. Where, where are you calling from?
 
 [01:33:25] Caller 12:  
 I'm calling from Joshua Tree.

@@ -33,7 +33,13 @@ Mm-hmm.
 But no, that is not true.
 
 [00:12:08] Art Bell:  
-Oh, it is. In fact, I've had people send me recordings of a really weird humming sound of a UFO on CD. But the problem is it's so deep, the frequency is so low that when I play it on the air, people with normal radios can't hear it. Oh, really? Yeah. To me, it's really obvious.
+Oh, it is. In fact, I've had people send me recordings of a really weird humming sound of a UFO on CD. But the problem is it's so deep, the frequency is so low that when I play it on the air, people with normal radios can't hear it.
+
+[00:12:26] Caller 1:  
+Oh, really?
+
+[00:12:27] Art Bell:  
+Yeah. To me, it's really obvious.
 
 [00:12:29] Caller 1:  
 I was just going to say, I think you know maybe they make a lot of noise. We just can't hear it because it's on a frequency so high or so low that human ears can't audibly hear them.

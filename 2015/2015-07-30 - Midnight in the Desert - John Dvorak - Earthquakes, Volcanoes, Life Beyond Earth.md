@@ -1134,10 +1134,16 @@ So, you know, you kind of explained the dynamics going on below our feet, but th
 Oh, there are many things. There are many things which we don't understand. Many things that are inconsistent that we're desperately trying to figure out.
 
 [01:16:04] Art Bell:  
-Okay. One other area that I want to get to. You know, we're going to eventually take calls here, but you are a scientist, and God, I love science. I absolutely love science. I understand that I can talk to you if I wish about the multiverse or the multiverse theory. Can we?
+Okay. One other area that I want to get to. You know, we're going to eventually take calls here, but you are a scientist, and God, I love science. I absolutely love science. I understand that I can talk to you if I wish about the multiverse or the multiverse theory. Can we talk-
 
 [01:16:24] John Dvorak:  
-Oh, sure. It'll be the big discovery of the 21st century.
+Oh, sure.
+
+[01:16:25] Art Bell:  
+Yeah.
+
+[01:16:26] John Dvorak:  
+It'll be the big discovery of the 21st century.
 
 [01:16:28] Art Bell:  
 You think?

@@ -1379,10 +1379,16 @@ I agree. Well, I would certainly agree with you. In fact, I would say that any e
 Does your policy respect Exxon?
 
 [01:48:01] Monica Rix Paxson:  
-I would say no. I would, you know, I would
+I would say no.
 
-[01:48:05] Art Bell:  
-Say they got kids too.
+[01:48:01] John Brandenburg:  
+Sure.
+
+[01:48:02] Monica Rix Paxson:  
+I would, you know, I would say-
+
+[01:48:05] John Brandenburg:  
+They got kids too.
 
 [01:48:07] Monica Rix Paxson:  
 I would say that, although, you know, interestingly enough, we've seen a number of car companies withdraw from the Global Climate Coalition, which was sort of the apologist group for industry. And we, who I would, you know, we can't really see the future, but we can sure work to create it. We use the illustration in the book of Schrodinger's cat, you know, who was in a canister, and when you looked at the canister from the outside, you couldn't tell whether the cat was alive or dead inside that canister.

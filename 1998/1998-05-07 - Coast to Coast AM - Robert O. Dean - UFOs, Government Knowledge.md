@@ -2948,7 +2948,7 @@ Now, check this out for just a second here. What's going on with Iraq right now?
 Yes.
 
 [03:18:44] Caller 14:  
-Is they've been treating their people horribly for a long time, and nobody particularly cares about the way people live, interact within their own system. However, when they develop instruments that can destroy us, that can destroy other parts of the world,
+Is they've been treating their people horribly for a long time, and nobody particularly cares about the way people live in Iraq within their own system. However, when they develop instruments that can destroy us, that can destroy other parts of the world,
 
 [03:19:02] Art Bell:  
 We take a really big interest. So do the Israelis and anybody else who would be threatened by Iraq. You're damn right.

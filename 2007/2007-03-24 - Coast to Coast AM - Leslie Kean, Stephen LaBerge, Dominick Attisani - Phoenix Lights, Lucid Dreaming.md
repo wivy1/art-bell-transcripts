@@ -1008,7 +1008,19 @@ Yeah, much better said. Thank you, Stephen.
 What do you have any idea? I guess you all have done studies on dreams. What percentage of dreams are sexual? Any idea?
 
 [01:53:27] Stephen LaBerge:  
-Well, you know, it's less in the laboratory when you study this. It doesn't happen that often. We're talking about maybe 5% of dreams. On the other hand, when you ask people in lucid dreams, what do you like to do with your lucid dream?
+Well, you know, it's less in the laboratory when you study this. It doesn't happen that often. We're talking about
+
+[01:53:33] Art Bell:  
+Really?
+
+[01:53:34] Stephen LaBerge:  
+Maybe 5% of dreams.
+
+[01:53:36] Art Bell:  
+Really?
+
+[01:53:36] Stephen LaBerge:  
+On the other hand, when you ask people in lucid dreams, what do you like to do with your lucid dream?
 
 [01:53:43] Art Bell:  
 Yeah,

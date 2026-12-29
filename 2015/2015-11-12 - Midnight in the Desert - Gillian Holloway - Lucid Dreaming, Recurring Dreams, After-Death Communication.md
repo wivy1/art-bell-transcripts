@@ -543,7 +543,13 @@ Oh, huh.
 Is that a normal thing to do?
 
 [00:41:45] Gillian Holloway:  
-It's fairly normal. Yeah, some people have more programmable dreams, and so whatever they are exposed to regularly before bed, will it get incorporated into their dreams? Yeah,
+It's fairly normal. Yeah, some people have more programmable dreams, and so whatever they are exposed to regularly before bed, will it get incorporated into their dreams?
+
+[00:41:59] Art Bell:  
+Mm-hmm.
+
+[00:41:59] Gillian Holloway:  
+Yeah.
 
 [00:42:01] Art Bell:  
 Very very interesting. I mean, she was in The Sopranos a few nights. What fun! I guess yes. You get so involved in the story, you know, and you're binge watching, so it kind of takes over your brain, right?
@@ -708,7 +714,7 @@ Well, visitation dreams or after death communication dreams are qualitatively ve
 So that is almost a verified way of actually communicating with those who have passed away. And wow, yeah, what leads you down the path of authenticity makes you believe it's real?
 
 [00:51:20] Gillian Holloway:  
-Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very, very different on all points. Visually, they're different. The conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. "Am I dreaming?" They're asking. This is part of the conversation.
+Well, it's the number of regular dreams that I've been able to see and work with over the years. I mean, certainly 50,000 anyway. And after death communication dreams are very, very different on all points. Visually, they're different. The conversation is different. The lucidity is different. People usually know they're dreaming. Like I said at the start of our conversation, they're like, "But aren't you dead?" I mean, they know. "Am I dreaming?" They're asking. This is part of the conversation. So that's different.
 
 [00:51:57] Art Bell:  
 If you can push yourself to the lucid state within that dream, then yes, right?
@@ -1157,13 +1163,19 @@ Oh yeah, absolutely, absolutely. I hear a lot of stories about nicotine patches 
 Yes, they are. And I tried it for a while, and boy, oh boy, do you dream! Holy mackerel! In fact, that's in their ad, you know, for the product that you will have some pretty wild dreams. So, Jaz is right. Is there anything that you recommend pharmaceutically that will enhance your dreams, other than nicotine patches and stop smoking stuff?
 
 [01:26:19] Gillian Holloway:  
-No, I think it's probably wiser overall to try and just go it straight. You know, I do. I have never.
+No, I think it's probably wiser overall to try and just go it straight. You know, I do. I have heard from people-
 
 [01:26:31] Art Bell:  
 You've never been a smoker, I take it.
 
 [01:26:33] Gillian Holloway:  
-No, I haven't. Well, I can take a few deep breaths and start hallucinating, Art, so I just. It's kept me clean, but there are people who say that the vitamins that one would take to take care of your nervous system, you know, the B vitamins and so forth, will help you with your dreaming process. I've never experienced that, but that's what I hear from people.
+No, I haven't.
+
+[01:26:34] Art Bell:  
+Yeah. Well,
+
+[01:26:35] Gillian Holloway:  
+I can take a few deep breaths and start hallucinating, Art, so I just. It's kept me clean, but there are people who say that the vitamins that one would take to take care of your nervous system, you know, the B vitamins and so forth, will help you with your dreaming process. I've never experienced that, but that's what I hear from people.
 
 [01:26:57] Art Bell:  
 So, vitamin B, as in boy? Jaz, you got that?

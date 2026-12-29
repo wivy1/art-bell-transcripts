@@ -470,10 +470,10 @@ Never. I haven't seen them. I'm only 76.
 So it is-it is not, sir-the classic possession that we all recall from the exorcist. Not that, but a more perfect…
 
 [00:50:56] Malachi Martin:  
-It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or "I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help.
+It's a perfect possession. See, the classical form is the person who makes themselves very obnoxious in their behavior, and they're really like a child. When a child is hungry, an infant who can't talk, they bang their heads on the ground and they throw themselves around. They protest and they say, "I'm hungry," or "I'm dirty," or " I'm thirsty." That's one form, and that something can be done about that. But when they're perfectly possessed, they don't ask for any help, and they eschew any help. And, uh, you can-
 
-[00:51:29] Art Bell:  
-And how many people, Father, do you think are in that condition? Let's just talk about America right now. Forget the rest of the world on a percentile basis.
+[00:51:30] Art Bell:  
+How many people, Father, do you think are in that condition? Let's just talk about America right now. Forget the rest of the world on a percentile basis.
 
 [00:51:39] Malachi Martin:  
 Sure, a minimal crowd, a minimal set of people. By minimal, what do I mean? Well, we are 260 million, isn't it, or something like that?

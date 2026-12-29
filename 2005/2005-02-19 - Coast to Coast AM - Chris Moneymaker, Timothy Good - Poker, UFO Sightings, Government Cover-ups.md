@@ -1649,7 +1649,13 @@ Hi, Timothy. I wanted to ask you about UFO abductees. In many cases, they claim 
 Well, well. First of all, let me mention that Roger Leir, L E I R, has written a book on his investigations. His extraction of some of these objects from quite a number of patients.
 
 [02:31:07] Art Bell:  
-Have you looked into these? I've of course interviewed Dr. Leir. Roger is a good friend, and have you looked into his book and his claims?
+Have you looked into these? I've of course interviewed Dr. Leir.
+
+[02:31:11] Timothy Good:  
+Yes.
+
+[02:31:11] Art Bell:  
+Roger's a good friend, and have you looked into his book and his claims?
 
 [02:31:17] Timothy Good:  
 Yes, I have, but not as thoroughly as I would like. For example, I haven't seen the famous video of the moving implant. I expect you're aware of that, where it moves around underneath someone's arm.

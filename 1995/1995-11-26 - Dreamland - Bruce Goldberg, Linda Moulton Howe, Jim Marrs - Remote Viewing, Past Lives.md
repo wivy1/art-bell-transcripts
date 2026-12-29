@@ -790,7 +790,7 @@ I'm a clinician, not a researcher.
 I understand. Wildcard line, you're on the air with Dr. Goldberg. Hi.
 
 [01:07:07] Caller 4 (Diane):  
-How you doing? All right, this is Diane from Oceanside, California.
+How you doing, Art? This is Diane from Oceanside, California.
 
 [01:07:10] Art Bell:  
 Hello, Diane.
@@ -966,16 +966,28 @@ Okay.
 All right, Bonnie. Thank you. We appreciate that. Yeah, hold on, Doctor Goldberg. That's what makes the world go round. I don't like you. That's not exactly a fact-based challenge. Come
 
 [01:10:47] Art Bell:  
-To my mind, there's a principle in science that has fairly recently been brought to light, and have to forgive me, I can't think of the term that is used for it. You'll probably recognize what I'm talking about. It's when the examiner or the scientist affects the results just somehow by his presence. Yeah,
+To my mind, there's a principle in science that has fairly recently been brought to light, and have to forgive me, I can't think of the term that is used for it. You'll probably recognize what I'm talking about. It's when the examiner or the scientist affects the results just somehow by his presence, or-
 
 [01:11:05] Bruce Goldberg:  
-That's quantum physics. This is called the
+Yeah, that- that's quantum physics. This is called the-
 
 [01:11:06] Art Bell:  
 Quantum physics, of course.
 
 [01:11:07] Bruce Goldberg:  
-Quantum physics or quantum mechanics is what we say is that there is no. We can't test things the way we'd really like to because your consciousness actually affects the results, even if you don't observe something, it doesn't exist. Is what it says.
+Right. Quantum physics or-
+
+[01:11:08] Art Bell:  
+So-
+
+[01:11:08] Bruce Goldberg:  
+Quantum mechanics is, is-
+
+[01:11:09] Art Bell:  
+Yeah.
+
+[01:11:09] Bruce Goldberg:  
+Is what we say is that there is no. We can't test things the way we'd really like to because your consciousness actually affects the results, even if you don't observe something, it doesn't exist. Is what it says.
 
 [01:11:20] Art Bell:  
 There you go. So when you're sitting there with your patient and you're getting information from them, you are also involved in that information, right?
@@ -1158,18 +1170,16 @@ Wichita, Kansas. Oh, out there in the middle of the country. All right, go ahead
 Yeah. Hi, Doctor Goldberg.
 
 [01:26:09] Bruce Goldberg:  
-Hi.
+Hi. I hope you weren't the past life of Wyatt Earp.
 
-[01:26:10] Caller 7:  
-I hope you weren't the past life of Wyatt Earp. No, I don't believe so. But he lived
+[01:26:12] Caller 7:  
+Uh, no, I don't believe so.
 
-[01:26:15] Bruce Goldberg:  
-He lived
-
-A bunch
+[01:26:14] Bruce Goldberg:  
+But he lived in Wichita. Go ahead.
 
 [01:26:15] Caller 7:  
-Of time. Go ahead. Yeah, he originally did. Yeah. Very interesting hypothesis. Hypothesis on this parallel universe. I don't quite understand though how we can speak with someone or communicate with someone in a parallel universe if this is a linear linear type progression of you know the subatomic particles and the way they're branching
+Yeah, he originally did. Yeah. Very interesting hypothesis. Hypothesis on this parallel universe. I don't quite understand though how we can speak with someone or communicate with someone in a parallel universe if this is a linear linear type progression of you know the subatomic particles and the way they're branching
 
 [01:26:40] Bruce Goldberg:  
 Off. Well, it's a good question because remember now. Let me explain something. Parallel universes were discovered in Princeton University in 1957 by a man named Hugh Everett III who was working on his doctorate quantum mechanics, which is what people call quantum physics.

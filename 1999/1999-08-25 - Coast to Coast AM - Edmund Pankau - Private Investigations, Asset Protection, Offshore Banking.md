@@ -2338,7 +2338,7 @@ S-A-R, yeah.
 Uh-huh. Which banks and other financial institutions are required to file with federal authorities when employees detect unusually large deposits or transfers or other aberrations. Now, and I thought we just went through this whole brouhaha about profiling bank customers, and the damn thing got shot down. But this would seem to indicate that there's something in place now that does report unusual transactions, large amounts of money coming and going, whatever.
 
 [02:38:10] Edmund Pankau:  
-Oh, very definitely. The only thing that got chopped down was the Know Your Customer rule, which basically said banks have to document not only who you are, but who you do business with, and identify them by photo ID.
+Oh, very definitely. The only thing that got shot down was the Know Your Customer rule, which basically said banks have to document not only who you are, but who you do business with, and identify them by photo ID.
 
 [02:38:25] Art Bell:  
 Oh.

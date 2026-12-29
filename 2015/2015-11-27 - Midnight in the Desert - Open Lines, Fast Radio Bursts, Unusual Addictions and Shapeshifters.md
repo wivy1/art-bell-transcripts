@@ -538,7 +538,7 @@ No, but in the past, I have a friend that truly believes that I was possessed.
 Well, then maybe you were. What did your friend? What did your? I mean, why did your friend come to believe this?
 
 [00:33:54] Caller 5 (Phantom):  
-Well, her and I were hanging out at my house one day. We were, I think, we were about 14, and I don't really remember what happened. But she says I started slamming into the walls of the house and saying weird things, sounded like gibberish, and just off the walls. Kept going up and down the stairs, and.
+Well, her and I were hanging out at my house one day. We were, I think, we were about 14, and I don't really remember what happened. But she says I started slamming into the walls of the house and saying weird things, sounded like gibberish, and just off the walls. Kept going up and down the stairs, and all sorts of-
 
 [00:34:17] Art Bell:  
 Well, you know, I know that when I was 14, I was a little possessed, no question about it. But I'm not sure it was a demon. In your case, it sounds like it could have been.

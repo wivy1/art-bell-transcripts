@@ -841,7 +841,13 @@ Oh, I would. That sounds spookier than reverse speech, you know?
 Yeah, that's a masking device, of course.
 
 [00:55:03] David John Oates:  
-Right, and that will tend to reduce reversals down. Okay, there's another one on Bill Clinton. This is Bill Clinton. He's been he's in a fairly intensive interview, and you'll hear his voice crack. Now he's been accused of immoral acts and dishonesty, and he gets emotional now. Okay, all right. You'll hear it. He it almost sounds like he's on the verge of tears.
+Right.
+
+[00:55:04] Art Bell:  
+Which I have a lot of fun with.
+
+[00:55:05] David John Oates:  
+And that will tend to reduce reversals down. Okay, there's another one on Bill Clinton. This is Bill Clinton. He's been he's in a fairly intensive interview, and you'll hear his voice crack. Now he's been accused of immoral acts and dishonesty, and he gets emotional now. Okay, all right. You'll hear it. He it almost sounds like he's on the verge of tears.
 
 [00:55:30] Art Bell:  
 Oh yes.

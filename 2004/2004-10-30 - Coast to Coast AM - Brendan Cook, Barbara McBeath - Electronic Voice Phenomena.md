@@ -84,10 +84,16 @@ Well, you've nicknamed me already.
 I have.
 
 [00:16:20] Caller 2 (New World Leader):  
-Yeah, you did last time we talked. You called me the new world leader. The
+Yeah, you did last time we talked. You called me the new world leader.
 
 [00:16:24] Art Bell:  
-New world leader. All right. New world leader. What's up tonight?
+The new world leader. All right.
+
+[00:16:25] Caller 2 (New World Leader):  
+Yeah.
+
+[00:16:25] Art Bell:  
+New world leader. What's up tonight?
 
 [00:16:27] Caller 2 (New World Leader):  
 What's up tonight? Well, I don't know. I wanted to get that email off to you, but I don't. I don't have enough bells on it. It's a one eight hundred number.
@@ -776,10 +782,16 @@ You know, I'm trying to. I'm sorry. It was done in the '80s. It was done by a gu
 My God, you've heard the tapes?
 
 [00:50:56] Brendan Cook:  
-Yeah, we did hear the tapes.
+Yeah, we-
 
-[00:50:57] Art Bell:  
-It actually you don't have them. Do you have them?
+[00:50:56] Barbara McBeath:  
+Yes.
+
+[00:50:56] Brendan Cook:  
+We did hear the tapes. It actually, it happened from a-
+
+[00:50:58] Art Bell:  
+You don't have them. Do you have them?
 
 [00:51:01] Brendan Cook:  
 We do have them. They're not ours, though. So I mean, we can't post them. We can't really do anything with them. It was more sent to us just for us to experience what other people have done.
@@ -1486,10 +1498,10 @@ Uh huh. I mean, in a place that's this massive and this huge, you have to do tha
 Uh huh.
 
 [01:35:14] Brendan Cook:  
-So I mean, just to kind of get a recorder in every section of the prison, you pretty much have to do that.
+So I mean, just to kind of get a recorder in every section of the prison, you pretty much have to do that. And so we'll go in teams.
 
 [01:35:19] Art Bell:  
-Well, I know how it goes. I mean, I just know how it goes. It's like Barbara goes, "Jenny, are you there?" Nothing, no, Jenny. Jenny, are you there? Jenny. And then all you hear is the sound of large teeth crunching on flesh. That's how most of the movies go. Jenny's history. Speaking of Jenny, she's involved in this, isn't she?
+Well, I, I know how it goes. I mean, I just know how it goes. It's like Barbara goes, "Jenny, are you there?" Nothing, no, Jenny. Jenny, are you there? Jenny. And then all you hear is the sound of large teeth crunching on flesh. That's how most of the movies go. Jenny's history. Speaking of Jenny, she's involved in this, isn't she?
 
 [01:35:44] Barbara McBeath:  
 Yes.
@@ -2671,7 +2683,7 @@ Please stay here. It's a child's voice again. Obviously, a little more indistinc
 Well, you don't really need me to stay, though, do you? Or do you want me to stay?
 
 [02:46:24] Art Bell:  
-Please stay here. That's what it sounds like. A plea from a child. Brendan. You carry something to detect the strength of electromagnetic fields, right?
+Please stay here. That's what it sounds like. A plea from a child. I, I have a- Brendan, you carry something to detect the strength of electromagnetic fields, right?
 
 [02:46:37] Brendan Cook:  
 That's correct.

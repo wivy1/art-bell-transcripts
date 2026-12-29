@@ -245,7 +245,13 @@ Ah, you know, it is kind of a chilling thought, but it occurred to me just befor
 Yes.
 
 [00:18:04] Art Bell:  
-Really a high likelihood. Mm-hmm. Both in terms of some of the material covered on this program, the fact that you're here, the fact that it was announced that you'd be here talking about him tonight. Anything you would say to this person? I mean, given the opportunity, I saw the politician. NBC was showing how the politicians apparently were instructed by some authority to call this guy a coward.
+Really a high likelihood.
+
+[00:18:06] Candice DeLong:  
+Mm-hmm.
+
+[00:18:07] Art Bell:  
+Both in terms of some of the material covered on this program, the fact that you're here, the fact that it was announced that you'd be here talking about him tonight. Anything you would say to this person? I mean, given the opportunity, I saw the politician. NBC was showing how the politicians apparently were instructed by some authority to call this guy a coward.
 
 [00:18:29] Candice DeLong:  
 Oh my goodness.

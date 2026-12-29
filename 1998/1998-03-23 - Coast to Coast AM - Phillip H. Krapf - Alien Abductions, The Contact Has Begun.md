@@ -1403,10 +1403,10 @@ All right.
 And I got so many questions that I'd like to ask about what they say about us. For example, do we have an afterlife? What about our environmental crisis? And what about why are they?
 
 [01:35:29] Art Bell:  
-Well, wait a minute. Slow down.
+Well, wait a minute. Slow down. These-
 
 [01:35:30] Caller 2:  
-These animal mutilation.
+Animal mutilation.
 
 [01:35:31] Art Bell:  
 Okay, slow down. Okay. These are good questions. Did they say anything about an afterlife?
@@ -1466,7 +1466,13 @@ Yeah. And as I say, I hung around. I started hanging around the new age book sec
 All right, let me hit you with a hard one.
 
 [01:40:04] Phillip H. Krapf:  
-Okay. Mm-hmm.
+Mm.
+
+[01:40:04] Art Bell:  
+Okay?
+
+[01:40:04] Phillip H. Krapf:  
+Mm-hmm.
 
 [01:40:05] Art Bell:  
 There are going to be those out there who are going to say, "Look, yeah, here's a guy really credible, 30 years in the newspaper business, one of the biggest papers in the country, editor."
@@ -1655,10 +1661,10 @@ As a matter of fact, do they have sex?
 How about that?
 
 [01:51:41] Phillip H. Krapf:  
-That is. That was. Yes. That's a yes. That was explained to me in great detail what their sexual practices are. And it's
+That is. That was. Yes. That's a yes. That was explained to me in great detail what their sexual practices are, and-
 
 [01:51:56] Art Bell:  
-In the book.
+And it's in the book.
 
 [01:51:57] Phillip H. Krapf:  
 It is, and they do not have marriage, but it's rather complicated. I can't answer it in a few sentences.

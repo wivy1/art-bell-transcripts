@@ -367,7 +367,7 @@ The last caller, I just great. I got through. My name's Bo. I live in Bellingham
 Sure.
 
 [00:37:59] Caller 12 (Bo):  
-Remember when Mulder and Scully were in the dome, and the floor opened up, and all the bees came out, and then
+Remember when Mulder and Scully were in the dome, and the floor opened up, and all the bees came out, and then the bees had-
 
 [00:38:06] Art Bell:  
 Yeah, I think the plan was that the bees were going to carry the virus around the world, right?

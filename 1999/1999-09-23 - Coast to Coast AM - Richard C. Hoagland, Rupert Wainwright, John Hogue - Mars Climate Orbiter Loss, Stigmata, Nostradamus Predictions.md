@@ -591,7 +591,13 @@ Well, I've got to admit, Richard, one thing: it's very difficult to swallow the 
 Well, remember, we have a 30-year track record of knowing they're really, really good.
 
 [00:40:55] Art Bell:  
-Well, that's what they were claiming when Cassini came by.
+Well, that's what they were-
+
+[00:40:55] Richard C. Hoagland:  
+Remember, the same kind of navigation-
+
+[00:40:56] Art Bell:  
+That's what they were claiming when Cassini came by.
 
 [00:40:59] Richard C. Hoagland:  
 The same kind of navigation…

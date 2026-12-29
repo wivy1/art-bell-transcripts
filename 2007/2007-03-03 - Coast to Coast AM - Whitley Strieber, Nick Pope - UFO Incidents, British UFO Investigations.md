@@ -293,16 +293,13 @@ They'd be. We'd have pieces of that thing on every newscast in the world if they
 You bet.
 
 [00:32:53] Whitley Strieber:  
-You bet. And they never. That never comes up. But here's the interesting thing in the Iranian. This recent one, there have been there has been a radiant plasma-like UFO that has been seen in Iran, but also in Ecuador 20 years ago. It's a type that is often seen near nuclear installations, and the this is the type that is being seen in Iran, as big as a ball with a yellow ray and a bright reddish color in the center. This is moving at very low altitude. You know, if something like that showed up in the United States, even the American media would have to admit that it was a little strange that it wasn't actually a flock of geese. But in any case, it's a type of UFO that is seen in around nuclear installations. And there was throughout the a long period of the Cold War, there was continuous interest in nuclear installations in both Soviet Union and the United States. There was even one situation in the Soviet Union, according to George Knapp, who I know you know well, has been on your program, is a great, cool, incredibly cool guy. Did a lot of research into Russian UFO cases, and he reported that there was a case where a missile installations command center had been taken over by a mysterious force while a UFO was hanging above the installation, and it had gone through level after level, moving ever closer to releasing its weapons. And they took that installation apart piece by piece and left nothing but rubble after they after, which the Russians did, to make sure this could never happen again.
+You bet. And they never. That never comes up. But here's the interesting thing in the Iranian. This recent one, there have been there has been a radiant plasma-like UFO that has been seen in Iran, but also in Ecuador 20 years ago. It's a type that is often seen near nuclear installations, and the this is the type that is being seen in Iran, as big as a ball with a yellow ray and a bright reddish color in the center. This is moving at very low altitude. You know, if something like that showed up in the United States, even the American media would have to admit that it was a little strange that it wasn't actually a flock of geese. But in any case, it's a type of UFO that is seen in around nuclear installations. And there was throughout the a long period of the Cold War, there was continuous interest in nuclear installations in both Soviet Union and the United States. There was even one situation in the Soviet Union, according to George Knapp, who I know you know well, has been on your program, is a great, cool, incredibly cool guy. Did a lot of research into Russian UFO cases, and he reported that there was a case where a missile installations command center had been taken over by a mysterious force while a UFO was hanging above the installation, and it had gone through level after level, moving ever closer to releasing its weapons. And they took that installation apart piece by piece and left nothing but rubble after they- afterwards, the Russians did, to make sure this could never happen again.
 
 [00:34:57] Art Bell:  
 That is a true story.
 
 [00:34:58] Whitley Strieber:  
-I know it.
-
-[00:34:59] Art Bell:  
-Incredible story.
+I know it. Incredible story.
 
 [00:35:00] Art Bell:  
 It actually put it into launch sequence. And here in the U.S., we had some craft hovering above our installations. In our case, our ICBMs were disabled.

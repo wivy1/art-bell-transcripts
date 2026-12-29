@@ -20,7 +20,13 @@ East of the Rockies, you're on the air. Good morning.
 Yeah, this is John.
 
 [00:26:00] Art Bell:  
-John, please turn your radio off. Thank you, sir. Hold on. Okay. We don't screen calls, folks. So have your radio nearby so you can get it turned off right away. Where are you calling from?
+John, please turn your radio off.
+
+[00:26:02] Caller 1 (John):  
+Thank you, sir. Hold on.
+
+[00:26:03] Art Bell:  
+Okay. We don't screen calls, folks. So have your radio nearby so you can get it turned off right away. Where are you calling from?
 
 [00:26:11] Caller 1 (John):  
 I'm calling from Pittsburgh, Art. I get to turn you in between the drifts, I was wondering. First of all, if you're going to get a station around this area, so we can pick up a little better.

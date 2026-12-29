@@ -1460,10 +1460,10 @@ That's quite a few.
 Yeah, it's about two blocks from where I live, and I drove by there. And there's no signs or anything on the building.
 
 [02:47:38] Art Bell:  
-Really? All right. Well, why don't you go into the building and ask? Okay.
+Really? All right. Well, why don't you go into the building and ask?
 
 [02:47:42] Caller 8:  
-I also had one thing for you. Do you have get Nickelodeon? That the Cartoon Channel thing that.
+Okay, I also had one thing for you. Do you have get Nickelodeon? That the Cartoon Channel thing that.
 
 [02:47:51] Art Bell:  
 Yes, I have it.
