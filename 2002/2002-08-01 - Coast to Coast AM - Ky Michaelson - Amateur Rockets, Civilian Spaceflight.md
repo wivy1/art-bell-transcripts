@@ -1891,13 +1891,13 @@ Oh.
 There was an area where there was you know the where the water was bubbling and coming up there, and so it was real thin ice. He went through it, and they brought a stunt man from California to do it. And as it turned out, he says I tried to light myself on fire to do this. He came back and he got so cold, it was you know well over ten below, and so anyways, I end up doing the stunt, and I'll tell you when I hit that water, you know, the snowmobile just ripped right out of my hands, and then the first thing you do, of course, is take a big gulp of that cold water. It's kind of like eating ice cream, you know, cold ice cream, and the top of your brain froze. You know, that was pretty crazy.
 
 [02:00:23] Art Bell:  
-I just, I, I, I really would love to understand the psychological. I mean, there must have been something other than dyslexia. I mean, what kind of family did you come from? What makes a person like you? I
+I just, I, I, I really would love to understand the psychological. I mean, there must have been something other than dyslexia. I mean, what kind of family did you come from? What makes up a person like you?
 
-[02:00:39] Ky Michaelson:  
-Have a picture of my great uncle coming off a ski jump in 1905 on a bicycle. If you go on my website, you'll see
+[02:00:38] Ky Michaelson:  
+Well, I have a picture of my great uncle coming off a ski jump in 1905 on a bicycle. If you go on my website, you'll see it.
 
 [02:00:45] Art Bell:  
-Genetics,
+Genetics.
 
 [02:00:46] Ky Michaelson:  
 Yeah, John Michaelson, and then also, you know, my father was an inventor, and you know, they made the Michaelson motorcycle and the Minneapolis motorcycle. They worked with the oxygen masks for aircraft. My father worked on lightning arrestors for aircraft.

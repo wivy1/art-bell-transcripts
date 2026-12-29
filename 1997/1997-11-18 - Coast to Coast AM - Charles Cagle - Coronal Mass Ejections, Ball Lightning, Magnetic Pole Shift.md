@@ -1085,10 +1085,10 @@ It certainly is. Charles Cagle is my guest, and he'll be back in a moment. A CME
 Well, actually, it's not a complete reversal that will take place. It'll go to the poloidal current mode, and that'll it'll remain at that period for some time before it actually begins to go through the reversal. But what will occur then? Now, now the fact is, is that when the current that generates, you know, this poloidal current, there turns out that there's no magnetic field at that time, and the interesting thing about is what protects the Earth. In the mean, you know, normally, the magnetic field of Earth protects the Earth from coronal mass ejections. Right. Okay. Now, here are these things. They travel. They contain, say, 10 billion tons of mass. These are published figures. Okay. Mostly protons, electrons. They travel at 623 miles a second. They contain enough energy to boil away the Mediterranean. Now, it's true. It's they're not concentrated necessarily, but nevertheless, when they hit the atmosphere, they'll directly heat it.
 
 [01:23:47] Art Bell:  
-But fortunately, we are protected from their direct effects because we
+But fortunately, we are protected from their direct effects because-
 
 [01:23:52] Charles Cagle:  
-Have a magnetic field.
+We have a magnetic field.
 
 [01:23:53] Art Bell:  
 We have a magnetic field, and literally things expand as this ejecta hits the Earth, and we're protected.

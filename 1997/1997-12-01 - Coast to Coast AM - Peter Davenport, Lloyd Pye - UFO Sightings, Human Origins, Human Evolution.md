@@ -103,8 +103,14 @@ Are you referring now to these two earlier reports?
 [00:18:13] Peter Davenport:  
 Well, they're unusual. They're I would consider them to be unusual, but we are getting I would say multiple reports on a weekly basis of multiple craft formations, and the reason I say some of these are good reports is that the people who are calling us appear to have just first rate credentials, and moreover, they're following up with what we traditionally ask for a brief written report, a couple paragraphs. That's all we ask for.
 
+[00:18:43] Art Bell:  
+Mm-hmm.
+
+[00:18:44] Peter Davenport:  
+In fact, that-
+
 [00:18:44] Art Bell:  
-You find more people willing to go on the record now?
+Do you find more people willing to go on the record now?
 
 [00:18:47] Peter Davenport:  
 Yes, even pilots and people from the FAA are doing that. Maybe that's a result of a lot of good PR that we're getting from your program and in the national press now, and local and regional press. But yeah, people are beginning to awaken to the fact that we're not all crazy ufologists. That we're sane, we're sober, we're pursuing something we don't understand. It. I'm the first to admit that we do not understand what we're dealing with fully, but on a regular basis.
@@ -1577,7 +1583,7 @@ Okay, maybe I can call in a different time for that.
 Please do. Yes.
 
 [02:45:31] Caller 14 (Stephen):  
-Okay, no problem. Talking about gods, as far as Erich von Däniken wrote in one of his books, he had mentioned that the gods had been born in Turkey. A lot of them at that time back then, and he also mentioned later in that same book that as the age progresses, for some reason on the planet Earth, there's less and less gods born each time for each age. Another thing is too talking about omniscience or perfect knowledge, like the last caller said. Since we're in the age of information, I came up with the idea a few months ago that perhaps we'll reach a point where, because we're so tuned into the information around us, that we'll become omniscient. Like it says in Corinthians, that we see through a glass darkly, but then we'll see face to face, and we shall be like him, the firstborn among many brethren. So that's basically what I.
+Okay, no problem. Talking about gods, as far as Erich von Däniken wrote in one of his books, he had mentioned that the gods had been born in Turkey. A lot of them at that time back then, and he also mentioned later in that same book that as the age progresses, for some reason on the planet Earth, there's less and less gods born each time for each age. Another thing is too talking about omniscience or perfect knowledge, like the last caller said. Since we're in the age of information, I came up with the idea a few months ago that perhaps we'll reach a point where, because we're so tuned into the information around us, that we'll become omniscient. Like it says in Corinthians, that we see through a glass darkly, but then we'll see face to face, and we shall be like him, the firstborn among many brethren. So that's basically what I want to say.
 
 [02:46:22] Art Bell:  
 Well, not with the what not with the present genetic limitations, based on what you said, correct, Lloyd?

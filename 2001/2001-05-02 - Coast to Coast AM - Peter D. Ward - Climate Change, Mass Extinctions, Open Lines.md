@@ -1901,7 +1901,7 @@ yeah, more wind. That's what we're getting-lots and lots of wind.
 Really dry wind.
 
 [02:42:04] Art Bell:  
-Boy, was yes, uh huh. East of the Rockies, you're on the air with Professor Ward. Hello.
+Oh boy, was- yes, uh-huh. East of the Rockies, you're on the air with Professor Ward. Hello.
 
 [02:42:09] Caller 9:  
 Good morning.

@@ -221,16 +221,16 @@ Well, I remember a couple right off the bat. I would have to say the hurricane s
 Oh yes,
 
 [00:42:29] Evelyn Paglini:  
-And that was something I couldn't get out of my mind. I knew it was going to be an extremely difficult, devastating hurricane season, and we certainly had.
+And that was something I couldn't get out of my mind. I knew it was going to be an extremely difficult, devastating hurricane season, and we certainly had one after another. They were like lined up.
 
 [00:42:39] Art Bell:  
 But you went well beyond just predicting hurricanes.
 
 [00:42:42] Evelyn Paglini:  
-Yeah,
+Pardon me?
 
 [00:42:43] Art Bell:  
-You went well beyond that. You said massive numbers of people will be evacuated and so on and so on. It was really interesting.
+Yeah, you went well beyond that. You said massive numbers of people will be evacuated and so on and so on. It was really interesting.
 
 [00:42:50] Evelyn Paglini:  
 I just saw thousands of people being evacuated. I saw tens of billions of dollars' worth of damage, and I just couldn't believe it. It was like one after another after another.

@@ -834,7 +834,7 @@ Hi, Art. Hi, Graham.
 Hi.
 
 [02:16:26] Caller 12 (Craig):  
-I had a point to make and a question. First, with government control, I have been listening to Coast to Coast for a number of years, and one thing-and I'm sure your audience members would agree-is that every night when I listen to Coast to Coast, the next day when I wake up, there's no news, nothing. It's like so many things are stated in the show, and the next day we never read about it, we never hear anything about it.
+I had a point to make and a question. First, with government control, I have been listening to Coast to Coast for a number of years, and one thing-and I'm sure your audience members would agree-is that every night when I listen to Coast to Coast, the next day when I wake up, there's no news, nothing. It's like so many things are stated in the show, and the next day we never read about it, we never hear anything about it. It's almost-
 
 [02:16:53] Graham Hancock:  
 Mainstream media won't cover it,

@@ -1355,10 +1355,10 @@ So, it that doesn't really that story doesn't hold water. And in addition, the P
 All right, I want to turn the conversation for just a second. Then, after the bottom of the hour, we'll go to the phone. So you know everybody's going nuts trying to get through here, and I understand that. Tomorrow night, Ted Koppel is going to be covering the mutation of frogs, something that I've been covering for a very, very long time, along with other ecological problems that we're presently experiencing. That which I put in my book, and it's called The Quickening. And I believe firmly, Whitley, that we are, we really are undergoing a quickening. It seems so. It may be going faster than even I thought when I wrote the book. We've got an ice shelf about to break off in the Antarctic. We've got single-celled animals in the Antarctic beginning to show DNA structural changes, which is really frightening. We've got ozone holes opening up that are astronomically large, changes occurring in the ocean. We've got Pfiesteria, this really weird fish problem, and this bacterium that lies at the bottom of the ocean, waiting for pesticides or whatever it is that we throw in the water to activate. I could go on and on. Our environment is sort of crumbling before us, and I thought I'd just get your comments on it. I'm sure you've had time to think about it.
 
 [02:27:24] Whitley Strieber:  
-Well, my first comment has to do with the El Nino that's developing
+Well, my first comment has to do with the El Nino that's developing in the-
 
 [02:27:31] Art Bell:  
-That's one I didn't mention
+Thank you. That's one I didn't mention. Thank you.
 
 [02:27:33] Whitley Strieber:  
 Right now, because this El Nino is unusual. First, it's the strongest one that's ever been recorded, and second, it's happening at the exactly the wrong time of year for such a thing.

@@ -508,10 +508,10 @@ Well, we had-I'm in New York right now. I'm in Manhattan.
 Right.
 
 [00:59:21] Michio Kaku:  
-And we had this outbreak years ago that was contained by a massive, absolutely massive, vaccination program that was initiated almost immediately. And it shows that yes, if you have the will and you have the dollars and you're willing to vaccinate hundreds of thousands of people almost instantly, then perhaps you can contain an outbreak. However, if someone were to deliberately infect a nation that is unprotected,
+And we had this outbreak years ago that was contained by a massive, absolutely massive, vaccination program that was initiated almost immediately. And it shows that yes, if you have the will and you have the dollars and you're willing to vaccinate hundreds of thousands of people almost instantly, then perhaps you can contain an outbreak. However, if someone were to deliberately infect a nation that is unprotected, it could do quite a bit of damage.
 
 [00:59:50] Art Bell:  
-In many places at one time.
+In many, in many places at one time.
 
 [00:59:53] Michio Kaku:  
 That's right. I mean, vaccination itself is risky, and there are people who should not get vaccinated-people with medical problems and even eczema, a skin disease, and I think that it's a pretty nasty germ. I mean, look what it did to the Native Americans who were not protected. Right, up to 90% of them were wiped out. You know, after Columbus, and so I think that it's a pretty nasty germ that we're dealing with here. Sort of the biggest killers of humanity.

@@ -2197,10 +2197,10 @@ No, ma'am.
 Okay. Yeah. Here we go. When we have a recurring dream like that, it's a strong message for us. And when it happens, when it occurs. The key question you ask yourself is, "What's going on in my life right now?" The dream is directly tied into that. Now, that being said, typically what that type of dream is about is soul traveling and falling back into the body. And the dream sensor jumbles the symbology, and it's represented for you by the sycamore tree, and you're falling off of the tree, and you hit the ground with a loud thump. So pretty much, it's probably a soul travel dream and coming back into the body.
 
 [03:26:09] Caller 20 (Rob):  
-Okay, so now I have actually more questions than I have-
+Okay, so now I have actually more questions than I have answers than I had when I called you.
 
 [03:26:16] Nicole Sebastian:  
-You can always shoot us an email, hun. We'll be glad to work with you pro bono. We do pro bono work all the time.
+Hey, you can always shoot us an email, hun. We'll be glad to work with you pro bono. We do pro bono work all the time.
 
 [03:26:24] Art Bell:  
 So pro bono is good. All right, we've got to leave it there because we're running out of time. If they want to send you an email, how do they do it?

@@ -931,13 +931,25 @@ Yeah, not the environmental problems. They're there certainly, and they're real.
 We're causing them.
 
 [01:21:20] John Hogue:  
-But the real problem is the two legged ecological disaster that's not kind of taking stock on how it's destroying the environment, and we have to change inside. We have to see how we tick and why we're not functioning well. Change will really help us to do that.
+But the real problem is the two legged ecological disaster that's not kind of taking stock on how it's destroying the environment, and we have to change inside. We have to see how we tick and why we're not functioning.
+
+[01:21:42] Art Bell:  
+Well, change, change-
+
+[01:21:42] John Hogue:  
+And our societies don't really help us to do that.
 
 [01:21:44] Art Bell:  
 Change in what way? Change inside. Become more spiritual. Cast away our cars and our homes and our-
 
 [01:21:49] John Hogue:  
-No no no lawnmowers no no not at all. Again, that takes it's that's out again. That's about it's like solving the problem by fixing the cars and the lawnmowers.
+No, no, no.
+
+[01:21:50] Art Bell:  
+Lawnmowers?
+
+[01:21:51] John Hogue:  
+No. No, not at all. Again, that takes it's that's out again. That's about it's like solving the problem by fixing the cars and the lawnmowers.
 
 [01:21:59] Art Bell:  
 Stop eating so much. Stop fishing the ocean so much.

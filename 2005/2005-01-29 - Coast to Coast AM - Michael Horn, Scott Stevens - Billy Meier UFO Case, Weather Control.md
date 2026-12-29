@@ -1831,8 +1831,8 @@ Everywhere?
 [02:04:14] Art Bell:  
 Are they able? Yeah, everywhere. Huh?
 
-[02:04:17] Scott Stevens:  
-It's an all or nothing proposition. You can really tweak areas, but to control the big systems, the big events, it's much easier to do that when you have a grasp of the entire process, and that was the epiphany that I had back in that June. Is that if the small events are displaying these signatures, then the large events are as well, and that it's 24/7, 365.
+[02:04:16] Scott Stevens:  
+Everywhere. Everywhere. It's an all or nothing proposition. You can really tweak areas, but to control the big systems, the big events, it's much easier to do that when you have a grasp of the entire process, and that was the epiphany that I had back in that June. Is that if the small events are displaying these signatures, then the large events are as well, and that it's 24/7, 365.
 
 [02:04:46] Art Bell:  
 Well, if they had this ability. You probably, as a TV weatherman, be the last guy to know. In other words, there would be motivations that would be far far ahead of getting the weather right.
@@ -1841,7 +1841,13 @@ Well, if they had this ability. You probably, as a TV weatherman, be the last gu
 We're at the bottom of the food chain. We're a user of the data. Oh, seriously, we're a user of the data. You know, and there are many other people that have far better data, far higher resolution, more frequency, or more spatial resolution where you can get time steps that are more than every 30 minutes or more than every 15 minutes. You know, we're an end user, and so we don't get the best stuff. And the stuff that I'm showing on the website, I even have to go out and buy and subscribe to a service to be able to inspect it.
 
 [02:05:34] Art Bell:  
-What about the management of your TV station, KPVI? Have they- They're aware? Have they ever brought you in? Have a seat, Scott. You know, we've this website has come to our attention.
+What about the management of your TV station, KPVI? Have they-
+
+[02:05:38] Scott Stevens:  
+They're aware.
+
+[02:05:39] Art Bell:  
+Have they ever brought you in? Have a seat, Scott. You know, we've this website has come to our attention.
 
 [02:05:46] Scott Stevens:  
 Oh, I made it an attention before it was up. You know, my news director is aware of it, and I'll show things to her that are unusual. And I carry a camera around with me for the last three years, and I share the odd pictures. You know, when I have scout troop comes through, and we're talking about weather.

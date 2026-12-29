@@ -338,7 +338,7 @@ Well, it's a little more complicated than that. The Senate voted for a plan to g
 That's probably an exaggeration. I mean, we're at what 300 million population now, something like that.
 
 [00:34:42] Caller 7 (Russ):  
-Yeah, but I guess actually I don't think it is. If you consider that the world is now approaching, it's almost 7 billion people now, and a minimum of 5 billion of them live in squalor in conditions where they'd be. We're looking at about 5 billion people on the earth at least that would be way better off living in the United States than where they live now.
+Yeah, but I guess actually I don't think it is. If you consider that the world is now approaching, it's almost 7 billion people now, and a minimum of 5 billion of them live in squalor in conditions where they'd be. You're looking at about 5 billion people on the earth at least that would be way better off living in the United States than where they live now.
 
 [00:35:05] Art Bell:  
 Sure.

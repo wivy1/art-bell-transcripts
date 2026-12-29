@@ -167,7 +167,7 @@ I'm telling you now. I don't understand about Monica. Why hasn't Monica just com
 Yeah.
 
 [00:26:08] Caller 2:  
-I told the truth on the deposition. It doesn't really matter, people, what I said to this girlfriend. Too damn bad, and that's it. Why can't you just get off on this doing this? Like, I'm confused about this.
+I told the truth on the deposition. It doesn't really matter, people, what I said to this girlfriend. Too damn bad, and that's it." Why can't she just get off on this doing this? Like, I'm confused about this.
 
 [00:26:20] Art Bell:  
 Well, I am also confused about it, and I, here's what I say: that she should take this $5 million, and run. I really mean it. $5 million. There is nowhere, yeah. There is nowhere that Monica is going to come up with $5 million. Even the, it seems to me the TV shows, the larger magazines, they're not going to offer that kind of $5 million, because her story may be nothing more than, yeah, sure, I had some sex with the press. I did, and I think she has said that in certain venues anyway. No suborning perjury, none of the rest of it, and $5 million. She's out of there. Boy, it sure makes sense to me. And wherever you are, Monica, or your attorney, I'd be considering that one very thoroughly tonight. As a matter of fact, I talked to Jim, the Jim and Julie show earlier, and he said they've the check is already cut and is with a middle party. So it's a very serious as a heart attack offer. East of the Rockies, you're on the air. Good morning.
@@ -1271,13 +1271,25 @@ But if you then photographed it and put the photographs out, what would be the r
 Frankly, I don't know. But in order to have worked on it, bear in mind that we are not the owners per se of the notebook. We purchased to some degree the right to be able to become involved in the developmental activity, so that we would in fact learn a lot about the technology in question. That was our shall we call it our agenda, if you will, was to learn as much as we possibly could because it might benefit us as a business.
 
 [02:16:34] Art Bell:  
-All right, you have built the transcapacitor, correct?
+All right, you have built the transcapacitor.
 
 [02:16:36] Jack Shulman:  
-We built a prototype.
+Correct.
+
+[02:16:36] Art Bell:  
+Now-
+
+[02:16:36] Jack Shulman:  
+We built a prototype. Yep.
 
 [02:16:38] Art Bell:  
-Now, are you under the same restrictions with regard to release of no physical data?
+Now, are you under the same restrictions with regard to release of-
+
+[02:16:43] Jack Shulman:  
+No.
+
+[02:16:43] Art Bell:  
+Of physical data?
 
 [02:16:44] Jack Shulman:  
 Well, you pointed out that we do have a restriction, both legal and compact-wise, with its actual owners, the widow of the gentleman who, in fact, pack-ratted this particular object. But the transcapacitor, if we have any derivative legal repercussions regarding it, it's because, in fact, perhaps somebody might stake a claim saying that they, in fact, really own this and that we derive the material by in essence stealing it from Bell Labs.

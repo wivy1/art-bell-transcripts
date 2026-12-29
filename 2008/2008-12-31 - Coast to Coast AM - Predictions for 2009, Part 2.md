@@ -187,7 +187,7 @@ Yes, sir.
 The present difficulties. You mean?
 
 [00:14:06] Caller 4 (Julie):  
-Yes, sir. You know, we've always stood with Israel in war. I think America will turn their back on Israel this year.
+Yes, sir. You know, we've always stood with Israel in war. I think America will turn her back on Israel this year.
 
 [00:14:14] Art Bell:  
 And you think that would be the Obama administration?
@@ -3445,7 +3445,13 @@ And I don't live in South America, so I believe 2009, the precursor or the act i
 So, but you think some sort of disaster will push us to a fascist government?
 
 [02:33:13] Caller 57:  
-Another 9/11, corporations and government just hand fist and glove, hand and glove. Everybody says, you know, they talk about Halliburton, they talk about, you know, who's getting all the business here and awarding government contracts with no bids. That is fascism. It's not socialism. Look, entitlements are being driven away completely, even pensions.
+Another 9/11, corporations and government just hand fist and glove, hand and glove. Everybody says, you know, they talk about Halliburton, they talk about, you know, who's getting all the business here and awarding government contracts with no bids. That-
+
+[02:33:27] Art Bell:  
+Mm-hmm.
+
+[02:33:28] Caller 57:  
+That is fascism. It's not socialism. Look, entitlements are being driven away completely, even pensions.
 
 [02:33:35] Art Bell:  
 That's true.

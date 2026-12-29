@@ -149,13 +149,19 @@ Well, that's true.
 And so we have to have sort of a universal mode of communication.
 
 [00:23:04] Art Bell:  
-So that'll be what fourteen point two gigahertz
+So that'll be what fourteen point two gigahertz?
 
 [00:23:07] Richard Berendzen:  
-In
+Mm-hmm.
 
 [00:23:07] Art Bell:  
-That area. Very interesting.
+In that area.
+
+[00:23:08] Richard Berendzen:  
+That's right.
+
+[00:23:08] Art Bell:  
+Very interesting.
 
 [00:23:10] Richard Berendzen:  
 And tune up and down the dial because you don't know exactly where to look. And the largest, most ambitious undertaking of that sort is now being done at Harvard, and this was privately funded, not government funded. I was the first person to testify before Congress actually for government funding of SETI some years ago, and it was in fact provided for a time, and then, of course, it's provided and then cut and back and forth depending on the year. At the present time, it was cut off, as you probably know.

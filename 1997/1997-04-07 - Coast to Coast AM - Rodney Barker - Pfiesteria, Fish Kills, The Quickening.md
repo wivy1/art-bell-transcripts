@@ -17,10 +17,7 @@ Thank you for coming on the program with such short notice.
 Well, I'm pleased to be here, and let me say congratulations. I think we both know the personal investment that goes into writing a book, and to be your guest on the publication date of your own book is an honor for me.
 
 [00:07:51] Art Bell:  
-I equate it to giving birth.
-
-[00:07:54] Art Bell:  
-It's kind of like giving birth.
+I equate it to giving birth. It's kind of like giving birth.
 
 [00:07:55] Rodney Barker:  
 As close as we can come to knowing that.
@@ -98,10 +95,10 @@ Yeah, sure.
 This was the summer of 1995.
 
 [00:12:25] Art Bell:  
-Ninety-five. So we're
+Ninety-five.
 
 [00:12:27] Rodney Barker:  
-Talking just about a year and a half ago, coming up on almost two years ago.
+So we're talking just about a year and a half ago, coming up on almost two years ago.
 
 [00:12:32] Art Bell:  
 I mean, that by itself should have been a world-class headline story: 40 million fish dying in the estuaries there in North Carolina. North Carolinians, prepare yourself. What you're going to hear is going to scare the hell out of you, but why wasn't that major world class news in '95?

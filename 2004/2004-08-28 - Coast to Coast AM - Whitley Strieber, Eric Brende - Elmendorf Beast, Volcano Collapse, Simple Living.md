@@ -274,10 +274,16 @@ Yeah.
 But hell no, man! It's got mountains that have snow on them for several thousand feet. I mean, it's a monstrous thing.
 
 [00:26:41] Whitley Strieber:  
-It is the Cumbre Vieja volcano dominates the island of La Palma.
+It is the Cumbre Vieja volcano dominates the island of La Palma. It is the island.
 
 [00:26:47] Art Bell:  
-It is the island. Uh-huh. So it is the island. So this thing is set, or it's like at a precipice point,
+Uh-huh. Uh-huh. So-
+
+[00:26:48] Whitley Strieber:  
+It is the island.
+
+[00:26:49] Art Bell:  
+So this thing is set, or it's like at a precipice point,
 
 [00:26:52] Whitley Strieber:  
 And it explodes fairly often. It erupted in 1949. It erupted in 1971. Now, in 1949, is when this process of collapse began.

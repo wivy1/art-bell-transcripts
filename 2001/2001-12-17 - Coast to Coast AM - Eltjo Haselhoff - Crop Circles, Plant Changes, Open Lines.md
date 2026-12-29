@@ -248,7 +248,7 @@ Yeah.
 So my anyway, I died. Well, I was having my son, and I was dead for 47 minutes, but I didn't have the out-of-body experience like I'm always hearing about.
 
 [00:31:11] Art Bell:  
-Well, it is not a majority of the people that have it.
+Well, it is not a majority of the people that have it. In fact-
 
 [00:31:16] Caller 3 (Diana):  
 I went inside myself.

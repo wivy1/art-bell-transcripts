@@ -826,10 +826,16 @@ Yeah, Douglas. I got a question for you.
 Yes.
 
 [00:50:02] Caller 11 (Brad):  
-Have you done any research into McVeigh's military history? No, I have. Find out a little bit about the type training that he's had. No, I'll
+Have you done any research into McVeigh's military history?
 
-[00:50:11] Douglas Palaschak:  
-Bet you can shed some light on that. Though, tell me,
+[00:50:07] Douglas Palaschak:  
+No, I haven't.
+
+[00:50:08] Caller 11 (Brad):  
+Find out a little bit about the type training that he's had.
+
+[00:50:10] Douglas Palaschak:  
+No, I'll bet you can shed some light on that, though. Tell me.
 
 [00:50:14] Caller 11 (Brad):  
 I just, I don't know that much about it either. I mean, as far as what he's been through, I've got just a little over 19 years in the military, and there's some serious psychological training that you go through, and-

@@ -209,13 +209,13 @@ Wow!
 So the water and all the water around there for all the houses and things is coming from natural springs.
 
 [00:07:02] Art Bell:  
-Well, I was only suggesting that because you were talking about the possibility of a connection to a volcano, and if there was still any venting going on, it might keep that water warm. Right.
+Well, I was only suggesting that because you were talking about the possibility of a connection to a volcano, and if there was still any venting going on, it might keep that water warm.
 
-[00:07:11] Robert McCallum:  
-Right. It could.
+[00:07:10] Robert McCallum:  
+Right. Right. It could.
 
-[00:07:17] Art Bell:  
-Have you ever done anything unusual with the hole, or do you know anything more about the hole that we should know?
+[00:07:13] Art Bell:  
+Huh. Um, have you ever done anything unusual with the hole, or do you know anything more about the hole that we should know?
 
 [00:07:22] Robert McCallum:  
 I get an eerie feeling when I go near the hole. I don't like to stick around there too long when I go up there. So I-

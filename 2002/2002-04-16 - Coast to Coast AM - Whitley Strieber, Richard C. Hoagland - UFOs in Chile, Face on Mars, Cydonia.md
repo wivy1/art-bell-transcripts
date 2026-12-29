@@ -1067,7 +1067,13 @@ Gigi,
 Remember Gigi? The movie Gigi.
 
 [01:14:11] Art Bell:  
-Sort of. Okay. A little.
+Sort of.
+
+[01:14:12] Richard C. Hoagland:  
+Okay.
+
+[01:14:12] Art Bell:  
+A little.
 
 [01:14:13] Richard C. Hoagland:  
 Yeah. Well, it was a wonderful movie, and there was a great song in it, and it was called "Have I Been Standing Up Too Close or Back Too Far?"

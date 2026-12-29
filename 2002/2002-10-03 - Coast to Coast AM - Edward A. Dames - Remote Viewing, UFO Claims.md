@@ -1020,8 +1020,8 @@ Do you want to know the truth? I will tell you the truth.
 [01:22:24] Art Bell:  
 Of course, I want to know the truth. Yes.
 
-[01:22:26] Edward A. Dames:  
-I trained a couple of my advanced students. One of them is my top gun, to win the lotteries.
+[01:22:25] Edward A. Dames:  
+Okay. I trained a couple of my advanced students. One of them is my top gun, to win the lotteries.
 
 [01:22:34] Art Bell:  
 Now, now you're talking to win the lotteries.

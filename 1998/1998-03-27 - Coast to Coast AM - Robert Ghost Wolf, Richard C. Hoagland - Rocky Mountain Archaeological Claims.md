@@ -292,7 +292,7 @@ There's a lot of things, if I can put it that way, that are right around the cor
 When you wrote me that email, Robert, you seemed to feel as though there was at least a chance you might not come back. Is that accurate?
 
 [00:39:01] Robert Ghost Wolf:  
-I felt that. Right now, to be frank, I'm being watched. I went in to discover not only an ancient city, but what could be a UFO base. Because I was interested in where do these ships come from and where do they go. We have a lot of stories about ships that come from the inner Earth, and we know that there are openings. We know that they come out from there.
+There is a chance. I felt that. Right now, to be frank, I'm being watched. I went in to discover not only an ancient city, but what could be a UFO base. Because I was interested in where do these ships come from and where do they go. We have a lot of stories about ships that come from the inner Earth, and we know that there are openings. We know that they come out from there.
 
 [00:39:30] Art Bell:  
 Yeah, and before anybody else, anybody out there says, "Boy, is this kooky?" Huh. When you see what he has found, you will recognize. This goes to our origins. It goes who we are, how we got here, whether we are the first, or whether there have been other civilizations that have come and gone. Whether there have been visitors from elsewhere that have produced these artifacts that are now beginning to be dated older than they possibly could be. So it's not so kooky, folks. So it took you how long to get there?

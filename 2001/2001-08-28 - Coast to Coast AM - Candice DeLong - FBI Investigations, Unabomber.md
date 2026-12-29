@@ -1400,7 +1400,13 @@ I wouldn't have said it.
 I'll say it. I'm proud of it.
 
 [01:22:23] Art Bell:  
-Just really nice one moment and ripping into him the next moment. That's right. That actually does work, doesn't it? In other words, whether it's you at any single moment or you and your partner, the good cop bad cop thing really works.
+Just really nice one moment and ripping into him the next moment.
+
+[01:22:26] Candice DeLong:  
+That's right.
+
+[01:22:27] Art Bell:  
+That actually does work, doesn't it? In other words, whether it's you at any single moment or you and your partner, the good cop bad cop thing really works.
 
 [01:22:37] Candice DeLong:  
 It can with an inexperienced or what we call criminally unsophisticated suspect. Yeah, it can. It can.

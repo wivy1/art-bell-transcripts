@@ -656,7 +656,7 @@ Do you really? Yeah. Right. Well, then dream on, brother.
 Okay.
 
 [00:28:24] Art Bell:  
-Okay. Thank you. See, that's exactly what I don't want. There's a perfect demonstration of what I don't want, and I'm not recording it. You know, you could tell right away. I mean, there's a certain glee in his voice. You could hear the glee in his voice as he delivered that. I mean, you knew damn well it wasn't something that some incredible something that really came to him in a vision. He sat back and cooked that baby up before he called. International line, you're on the air.
+All right. Thank you. See, that's exactly what I don't want. There's a perfect demonstration of what I don't want, and I'm not recording it. You know, you could tell right away. I mean, there's a certain glee in his voice. You could hear the glee in his voice as he delivered that. I mean, you knew damn well it wasn't something that some incredible something that really came to him in a vision. He sat back and cooked that baby up before he called. International line, you're on the air.
 
 [00:28:58] Caller 12 (Randall):  
 Hello.

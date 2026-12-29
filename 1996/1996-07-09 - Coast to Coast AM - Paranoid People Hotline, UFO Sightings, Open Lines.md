@@ -3953,13 +3953,19 @@ Yeah, I thought that was a shame too. He was a brilliant researcher in that area
 Yes.
 
 [02:43:06] Caller 50:  
-Yeah, and I heard another thing. There was a lady on the news talking about one time, about a couple weeks ago or three weeks ago, some paleontologists. They found like you know we heard about the diode. They found spam and hot dogs and everything, like way back when spam, something like spam or hot dogs or some that these had way back,
+Yeah, and I heard another thing. There was a lady on the news talking about one time, about a couple weeks ago or three weeks ago, some paleontologists. They found like you know we heard about the diode. They found spam and hot dogs and everything, like way back when.
+
+[02:43:26] Art Bell:  
+Spam?
+
+[02:43:26] Caller 50:  
+Something like spam or hot dogs or something that these cultures had way back-
 
 [02:43:31] Art Bell:  
-What? Years and
+What?
 
 [02:43:32] Caller 50:  
-Years ago, like millions of years ago.
+Years and years ago, like millions of years ago.
 
 [02:43:35] Art Bell:  
 They found spam from millions of years ago.

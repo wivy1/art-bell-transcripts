@@ -1436,10 +1436,10 @@ How much is the CD going to be?
 CD, I think it's $19.95 for the Killshot CD, the Learn RV set is more, and the video is inexpensive for the Are Aliens Real video. The Killshot CD is inexpensive.
 
 [02:03:54] Art Bell:  
-By the way, on the Are Aliens Real question, through all of this disaster and stuff coming toward us, will there be any intervention? Can you? No.
+By the way, on the Are Aliens Real question, through all of this disaster and stuff coming toward us, will there be any intervention? Can you even-
 
-[02:04:08] Edward A. Dames:  
-No, there won't be. But after the stuff, after things clear.
+[02:04:07] Edward A. Dames:  
+No. No, there won't be. But after the stuff, after things clear.
 
 [02:04:15] Art Bell:  
 Yes.

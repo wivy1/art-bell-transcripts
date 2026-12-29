@@ -1147,13 +1147,13 @@ Well, the problem here is that no matter, you know, Ambrose Evans-Pritchard is t
 All right, look, Chris, you're pushing this one to the edge, and you're beginning to now tamper. You know, in other words, if the worst case scenario is true, which seems now more likely than ever to me based on the forgery thing, then you're tampering with forces that have already gone an awful long way here and have an awful lot at stake. And even though you're a big-time reporter, I'm not convinced that you're safe.
 
 [01:21:55] Christopher Ruddy:  
-Well, you know, there's risks involved in anything you do. I've taken those risks, and will continue to take those risks because this is a very important story. And you know, the chips will have to fall where they may. If they fall on me, that I'll just take that. Take that when it comes. You know. I
+Well, you know, there's risks involved in anything you do. I've taken those risks, and will continue to take those risks because this is a very important story. And you know, the chips will have to fall where they may. If they fall on me, that I'll just take that. Take that when it comes.
 
-[01:22:14] Art Bell:  
-Take it you've given some amount of thought to this, though. I mean, well, look.
+[01:22:15] Art Bell:  
+You know, I take it you've given some amount of thought to this, though. I mean-
 
-[01:22:24] Christopher Ruddy:  
-If in fact this was a murder, I am one of the prime people behind exposing it,
+[01:22:23] Christopher Ruddy:  
+Well, look, if in fact this was a murder, I am one of the prime people behind exposing it,
 
 [01:22:31] Art Bell:  
 Yeah, I guess that's what I was saying.
@@ -1516,7 +1516,7 @@ That is not what that that is not what anybody has said.
 Well, I mean, I mean, I know you guys.
 
 [01:58:45] Art Bell:  
-Now look, Charlie. Damn it, Charlie! Stop for a minute. Just play and play like you're an intellectual for a second, and talk to me about ignoring for political purposes, which you are obviously prepared to do. The report of a group of international forensic experts in handwriting who declare this note a forgery. Are you telling me, Charlie? No. Let me tell you something, buddy. Are you saying this should not be followed up on? I'm telling.
+Now look, Charlie. Damn it, Charlie! Stop for a minute. Just play and play like you're an intellectual for a second, and talk to me about ignoring for political purposes, which you are obviously prepared to do. The report of a group of international forensic experts in handwriting who declare this note a forgery. Are you telling me, Charlie? No. Let me tell you something, buddy. Are you saying this should not be followed up on?
 
 [01:59:13] Caller 15 (Charlie Liberal):  
 I'm telling, I'm telling you. You guys can follow up on it as much as you want, if that makes you happy. But you can find experts, as many experts as you want. Since I can find, I can go out right right now. If I had enough money on me, I could go out right now and find 20 experts that say these guys are out of their mind. This is definitely his handwriting. Obviously, you weren't listening to the O.J. trial.

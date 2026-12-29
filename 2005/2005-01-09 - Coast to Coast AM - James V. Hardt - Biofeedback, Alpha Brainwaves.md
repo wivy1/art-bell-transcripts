@@ -1652,7 +1652,7 @@ And ways that can actually make more money by you make your competitors into you
 I'm not saying that it can't be done ethically. My question is very narrow. It regards our CEO, who's ruthless.
 
 [01:30:48] James V. Hardt:  
-Well, let's ask about that guy.
+Well, let's ask about that guy. Okay.
 
 [01:30:49] Art Bell:  
 Okay.
@@ -2114,7 +2114,13 @@ It's universal, absolutely.
 Yes. Uh huh.
 
 [01:56:14] James V. Hardt:  
-And to answer the you know the comment of the caller, which was a very deep question, one of the things that brainwave feedback does is it profoundly democratizes spiritual experience because instead of relying on a drug or a priest or a shaman or a yogi or a guru or whatever to put you into the altered state, you have the ability to do that on your own through the technology, which is simply an extension of your brain's ability.
+And to answer the, you know, the comment of the caller,
+
+[01:56:17] Art Bell:  
+Yes.
+
+[01:56:17] James V. Hardt:  
+Which was a very deep question, one of the things that brainwave feedback does is it profoundly democratizes spiritual experience because instead of relying on a drug or a priest or a shaman or a yogi or a guru or whatever to put you into the altered state, you have the ability to do that on your own through the technology, which is simply an extension of your brain's ability.
 
 [01:56:44] Art Bell:  
 Well, that's certainly a valid answer, but you danced a little bit on the psychedelic question earlier, right?
@@ -3023,7 +3029,13 @@ And so wouldn't they be less distracted by external stimuli than a sighted perso
 Yes, you do need to interact with the mood scale program, but that can be done by voice synthesis, or somebody can read the words to them, and then they can, you know, key in their answer.
 
 [02:41:51] Art Bell:  
-Okay. So, bottom line, there's no problem with- Okay. West of the Rockies, you're on the air. Hello.
+Okay. So, bottom line, there's no problem with-
+
+[02:41:54] James V. Hardt:  
+None.
+
+[02:41:55] Art Bell:  
+Okay. West of the Rockies, you're on the air. Hello.
 
 [02:41:58] Caller 24 (Tim):  
 Hey, this is Tim.

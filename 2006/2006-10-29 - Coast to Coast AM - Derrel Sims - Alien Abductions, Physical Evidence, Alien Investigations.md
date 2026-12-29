@@ -204,13 +204,19 @@ Hey, how you doing? Art, I heard your comment earlier about the U.S. space progr
 I think that's right. Yes.
 
 [00:38:03] Caller 7 (Mike):  
-Okay, and I've noticed that too. That since the development of the space shuttle, you know, that was the last big push after the moon missions, I think. You know, to get the space shuttle developed and get it going. They moved to the space station, and I'm not real sure what benefits we're getting from the space station.
+Okay, and I've noticed that too. That since the development of the space shuttle, you know, that was the last big push after the moon missions, I think. You know, to get the space shuttle developed and get it going. They moved to the space station, and I'm not real sure what benefits we're getting from the space station. On the other hand-
 
 [00:38:23] Art Bell:  
-Well, it's about halfway finished right now, and of course we just resumed a little bit of construction on it, but it's only about halfway done, right?
+Well, it's about halfway finished right now.
 
-[00:38:31] Caller 7 (Mike):  
-But you know, on the other hand, Hubble sits out there and hangs out there in space, and they're providing all kinds of discoveries, you know, about the universe. And I question, you know, being here in Houston, you know, why don't we focus more on space exploration? Go back to the moon, go back to go to Mars, and then kind of leave the space station alone. And I'm just kind of wondering what you thought about that.
+[00:38:26] Caller 7 (Mike):  
+Yeah.
+
+[00:38:26] Art Bell:  
+And of course we just resumed a little bit of construction on it, but it's only about halfway done.
+
+[00:38:30] Caller 7 (Mike):  
+Right. But you know, on the other hand, Hubble sits out there and hangs out there in space, and they're providing all kinds of discoveries, you know, about the universe. And I question, you know, being here in Houston, you know, why don't we focus more on space exploration? Go back to the moon, go back to go to Mars, and then kind of leave the space station alone. And I'm just kind of wondering what you thought about that.
 
 [00:38:58] Art Bell:  
 Well, what I think is that once a project like the space station, hundreds of billions of dollars begins, wasn't supposed to be that much in the beginning. There's a bureaucratic base that builds with it, sir. That's almost impossible to stop. You know, it's a project underway, and whether or not it's worth what we're now having to spend on it or not, I think we're going to continue with it. And whether it turns out to pay for itself, I think is highly in question. I'm with you. I think we should be looking outward, going outward. I know that it costs money, but hey, America's a rich nation. It can pretty much afford to walk and chew gum at the same time.

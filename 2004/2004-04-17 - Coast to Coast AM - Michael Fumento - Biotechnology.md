@@ -1583,7 +1583,13 @@ Sure.
 Speaking for me, I cannot. So you know, so that's my answer. The richer have always the masses always going to have advantages, but they're going to pay for us to get them.
 
 [02:16:10] Art Bell:  
-My answer is a little mixed. I have a plasma TV, Michael. Being honest with you, but on the other hand, Michael, I love McDonald's. I mean, give me a quarter pounder any day of the week. Just having fun. We're going to go to the phones, Michael. Oh wait, no, there is one more question that I want to plunder you with, if I can, or is it pummel? I this vaccine controversy you were mentioning yourself vaccines earlier as one great perhaps defense. There's a big controversy that's been going on. They had Marines that refused to take vaccinations, and I'll just ask you outright, Michael, do you think there's any reasonable basis on which these people are refusing to take these vaccines?
+My answer is a little mixed. I have a plasma TV, Michael. Being honest with you, but on the-
+
+[02:16:17] Michael Fumento:  
+Okay, well then we'll just speak for me.
+
+[02:16:18] Art Bell:  
+But on the other hand, Michael, I love McDonald's. I mean, give me a quarter pounder any day of the week. Just having fun. We're going to go to the phones, Michael. Oh wait, no, there is one more question that I want to plunder you with, if I can, or is it pummel? I this vaccine controversy you were mentioning yourself vaccines earlier as one great perhaps defense. There's a big controversy that's been going on. They had Marines that refused to take vaccinations, and I'll just ask you outright, Michael, do you think there's any reasonable basis on which these people are refusing to take these vaccines?
 
 [02:17:04] Michael Fumento:  
 No, pure panic. I've written on this repeatedly. People can go to my website at `fumento.com` and just feed in the word the words anthrax and vaccine and pull up a number of articles. And there's

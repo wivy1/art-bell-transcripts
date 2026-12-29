@@ -3564,10 +3564,16 @@ Paso Robles is?
 Yes.
 
 [03:01:23] Art Bell:  
-Yes, of course. Central California.
+Yes, of course. Central California. Yes.
 
 [03:01:25] Caller 52 (D Man):  
-Yes. Uh huh. Yes. All right. I guess you don't get too many phone calls here. I've been listening to you guys probably about a year and a half, and really enjoy your show.
+Uh-huh.
+
+[03:01:26] Art Bell:  
+Yes.
+
+[03:01:26] Caller 52 (D Man):  
+All right. I guess you don't get too many phone calls here. I've been listening to you guys probably about a year and a half, and really enjoy your show.
 
 [03:01:36] Art Bell:  
 Thank you. Well, it's a matter of odds. You know, we're on approaching 280 radio stations across the country, so you're talking about millions of people, and it's a matter of odds.

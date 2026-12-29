@@ -609,7 +609,25 @@ They forged signature. They forged my signature and my the top of my return on s
 I remember him.
 
 [01:08:15] Jack Anderson:  
-Yes, yeah, he was a pretty good guy, and I he asked the FBI representative how many copies of the Anderson material do you have, and he said, "Well, we have one in every FBI office." Well, he said, "I want you to gather them up and bring them in to me." And they said, "We can't do that; the law forbids us from tampering with FBI files." He pounded the he pounded his rostrum and said, "If you don't have them here by next Tuesday, you'll go. You're going to find out what the law is." And they brought them in. I won most of those fights, but those were tough fights. Why? Why was the CIA? The CIA in violation of law. You see, the CIA is forbidden by law to conduct investigations inside the United States.
+Yes, yeah, he was a pretty good guy, and I he asked the FBI representative how many copies of the Anderson material do you have, and he said, "Well, we have one in every FBI office." Well, he said, "I want you to gather them up and bring them in to me." And they said, "We can't do that; the law forbids us from tampering with FBI files." He pounded the he pounded his rostrum and said, "If you don't have them here by next Tuesday, you'll go. You're going to find out what the law is." And they brought them in. I won most of those fights, but those were tough fights.
+
+[01:09:04] Art Bell:  
+Why-
+
+[01:09:04] Jack Anderson:  
+The CIA-
+
+[01:09:05] Art Bell:  
+Why were they-
+
+[01:09:05] Jack Anderson:  
+The CIA, Art. The CIA in violation of law. You see, the CIA is forbidden by law-
+
+[01:09:12] Art Bell:  
+To operate in the U.S.
+
+[01:09:12] Jack Anderson:  
+Conducting investigations inside the United States.
 
 [01:09:15] Art Bell:  
 That's right.

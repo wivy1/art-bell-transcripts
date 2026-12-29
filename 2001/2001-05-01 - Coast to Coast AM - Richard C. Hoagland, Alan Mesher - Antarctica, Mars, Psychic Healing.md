@@ -2402,9 +2402,21 @@ Sure, they would. Sure, they would.
 They make more money off Sudafed than they do off of my microbes.
 
 [02:20:31] Art Bell:  
-Beans. Your microbes would make- if your microbes cure the common cold, mm, they would simply charge lots of money for your little microbes, and they'd make more than they would on Sudafed or any other cold.
+Beans. Your microbes would make- if your microbes cure the common cold, mm, they would simply charge lots of money for your little microbes,
 
-[02:20:43] Caller 5 (Mickey):  
+[02:20:39] Caller 5 (Mickey):  
+No.
+
+[02:20:40] Art Bell:  
+and they'd make more than they
+
+[02:20:41] Caller 5 (Mickey):  
+No.
+
+[02:20:41] Art Bell:  
+would on Sudafed or any other cold-
+
+[02:20:42] Caller 5 (Mickey):  
 No. No.
 
 [02:20:43] Art Bell:  

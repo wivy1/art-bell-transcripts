@@ -958,11 +958,14 @@ With regard to the Korean incident,
 [00:53:47] Richard C. Hoagland:  
 No, this is earlier. All right. When I said last night to Colonel to Major Dames, it's because these honorable patriotic you know soldiers are now believing they have been sold out, that they have been lied to, that their constitution is in the process of being tattered right in front of their eyes, that the chain of command is disintegrating. I was not whistling Dixie. I was telling it exactly as I perceive it from firsthand sourcing.
 
-[00:54:15] Art Bell:  
-And what the statements that I have had sent to me are of what was said of that talk. Ed Dames confirmed it very much so, because the true power does lie in the hands of the people. The people have the power to change, to request, to enforce. What Ed Dames said was that there was, in fact, in essence, a government within a government. There were things that Intel knew that presidents didn't know and should have known. That's a government within a government, correct? And that also, that government within the government has a policy that the
+[00:54:15] Vance Davis:  
+And what the statements that I have had sent to me are of what was said of that talk. Ed Dames confirmed it very much so, because the true power does lie in the hands of the people. The people have the power to change, to request, to enforce.
 
-[00:55:00] Vance Davis:  
-Public is too uneducated to handle the truth. So they feed false truth and mix it with some truth.
+[00:54:40] Art Bell:  
+Well, what Ed Dames said was that there was, in fact, in essence, a government within a government. There were things that Intel knew that presidents didn't know and should have known. That's a government within a government.
+
+[00:54:54] Vance Davis:  
+Correct. And that also, that government within the government has a policy that the public is too uneducated to handle the truth. So they feed false truth and mix it with some truth.
 
 [00:55:10] Art Bell:  
 Let's see, but for the sake of Richard, yeah, Richard, for the sake of this discussion, let's assume it's all true, and that there is this secret government within our government, one that would actually subvert the Constitution, our entire way of life, the USA, blah blah blah. There's no way that I could believe that this group would allow this kind of exposure without killing somebody.

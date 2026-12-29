@@ -1442,7 +1442,7 @@ I think that there is. This is one other kind of interesting piece of informatio
 She didn't happen to mention where these deviant strains of smallpox came from, did she?
 
 [02:07:50] Sean David Morton:  
-No. The one thing I do know is that the guy, you won't hear about this really in the press. There's been a couple of stories that have covered it, and things like papers like the American Free Press. But they
+No. The one thing I do know is that the guy, you won't hear about this really in the press. There's been a couple of stories that have covered it, and things like papers like the American Free Press. But they did catch-
 
 [02:08:04] Art Bell:  
 Are you referring to this mad scientist scenario?

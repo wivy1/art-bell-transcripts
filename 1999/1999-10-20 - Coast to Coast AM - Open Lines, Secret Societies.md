@@ -4781,7 +4781,13 @@ Deep within the earth, we really don't know what's in the earth. I mean, you hea
 Uh huh.
 
 [03:10:50] Art Bell:  
-Life. Now they're talking about science is saying there could be life deep within the earth. Uh huh. And if you've got a hole that things can fall down, you've got a hole that things can crawl out of.
+Life. Now they're talking about science is saying there could be life deep within the earth.
+
+[03:10:55] Caller 31:  
+Uh huh.
+
+[03:10:56] Art Bell:  
+And if you've got a hole that things can fall down, you've got a hole that things can crawl out of.
 
 [03:11:03] Caller 31:  
 That's true. That's true. No.

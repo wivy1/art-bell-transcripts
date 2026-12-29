@@ -2048,10 +2048,10 @@ It does, but I don't think there's any other way to classify them.
 Well, they could call them within state.
 
 [01:37:29] Caller 28 (Mike):  
-Within. Maybe in the future, it just might be. I
+Within. Maybe in the future, it just might be interstate.
 
 [01:37:33] Art Bell:  
-Mean, you can't. It's not like you can drive even to Maui or Hawaii or anything.
+I mean, you can't. It's not like you can drive even to Maui or Kauai or anything.
 
 [01:37:37] Caller 28 (Mike):  
 Yeah, from what I know, it's only on the state of Honolulu in the state of Oahu. I don't believe there's any interstates on the...

@@ -871,11 +871,8 @@ Go on and read the next sentence right after where you where you concluded.
 [00:34:13] Art Bell:  
 All right. Ah, let's move more. Bell brushes off critics who charge that his uncritical airing of such nonsense only promotes scientific illiteracy, and as in the case of Heaven's Gate, can actually have harmful consequences.
 
-[00:34:27] Unknown Speaker 1:  
-Okay.
-
 [00:34:27] Richard C. Hoagland:  
-I believe that we have an actionable item. This is called libel. And in the morning, I just got this faxed to me. By the way, it's in the April 14th issue of Time. I'm going to turn this over to our attorneys to see what actions we can take against Jaroff and Time Magazine because this is libel. This is a very serious scientific investigation. We have NASA sources inside leaking us stunning pictures, data. The new journal is finally out from the printer. Everybody all over the nation, you are going to get your journals in the next week or so. We're literally beginning the process of sending them out tomorrow. I'll send you a couple copies, Art, so you can peruse it.
+Okay. I believe that we have an actionable item. This is called libel. And in the morning, I just got this faxed to me. By the way, it's in the April 14th issue of Time. I'm going to turn this over to our attorneys to see what actions we can take against Jaroff and Time Magazine because this is libel. This is a very serious scientific investigation. We have NASA sources inside leaking us stunning pictures, data. The new journal is finally out from the printer. Everybody all over the nation, you are going to get your journals in the next week or so. We're literally beginning the process of sending them out tomorrow. I'll send you a couple copies, Art, so you can peruse it.
 
 [00:35:08] Art Bell:  
 Okay. But you know, I'm not sure about the actionable part, Richard, because it says can have harmful consequences. If they had said did have,

@@ -531,7 +531,13 @@ And then I guess what they do is bring it up in increments slowly, looking for t
 Yeah, and one thing I wanted to tell you: the ham operators over here, just bang-up job.
 
 [00:48:55] Art Bell:  
-God bless the ham operators. That's it. When nothing else will get through, ham radio operators will. Peter.
+God bless the ham operators.
+
+[00:48:55] Caller 9 (Peter):  
+I was listening to them all day long, and-
+
+[00:48:57] Art Bell:  
+That's it. When nothing else will get through, ham radio operators will. Peter.
 
 [00:49:02] Caller 9 (Peter):  
 Oh, it's the best, and just want to let everybody know we're okay, and we sure do appreciate you. I did lose one old radio. I collect old radios like you do. Lost an old Zenith. It went to the side.

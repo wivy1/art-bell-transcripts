@@ -2423,7 +2423,7 @@ No, sir.
 Well, I heard him on a talk show, and he was saying something about he's tested this, and it's a biological spray that they're using, and he seven out of nine tests that he's ran on it, he's seen red blood cells in it and barium.
 
 [02:39:12] Art Bell:  
-Yeah, I know. I'm very well aware of what you're talking about as it relates to whatever's being sprayed, blood cells. What would blood cells be doing in it? I suppose that might be a contamination of the, you know, by the person taking the sample or even at the lab. Somehow you don't want to think of whatever it is coming out of the sky having blood cells in it of any kind. First-time caller line, you're on the air. Yes, sir.
+Yeah, I know. I'm very well aware of what you're talking about as it relates to whatever's being sprayed, blood cells. What would blood cells be doing in it? You suppose that might be a contamination of the, you know, by the person taking the sample or even at the lab? Somehow you don't want to think of whatever it is coming out of the sky having blood cells in it of any kind. First-time caller line, you're on the air. Yes, sir.
 
 [02:39:42] Caller 18:  
 I was wanting to talk to Art a little bit about his last guest.

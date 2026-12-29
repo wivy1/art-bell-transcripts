@@ -2656,7 +2656,13 @@ That's a very good question.
 Yeah, it is a good question. I can't say there's going to be like an abrupt change, like you know a shift, but it's already in progress. There's a lot of people thinking or looking beyond the religious beliefs that they've grew up in and found things a peaceful realization in a more spiritual way. I eventually when we begin, we become to dominate the planet with that kind of belief system. Then things are going to change. They have to change because you cannot behave the way you used to. You have a new understanding. Even in my own personal life, my life has changed. That there's certain behaviors and ideals that I that no longer serve me. So definitely there is a change. It may not happen in our lifetime because there's still a lot going on in other areas. But eventually, I do see something this planet changing and becoming truly like heaven on earth.
 
 [02:26:05] Art Bell:  
-Albert, have you ever considered going into the future, not to view your own personal future? I have a sort of a personal concern about doing that. However, but going ahead to look at mankind's more immediate future. You know, 50 years, 100 years, 1,000 years from now.
+Albert, have you ever considered going into the future, not to view your own personal future? I have a sort of a personal concern about doing that.
+
+[02:26:17] Albert Taylor:  
+Mm-hmm.
+
+[02:26:18] Art Bell:  
+However, but going ahead to look at mankind's more immediate future. You know, 50 years, 100 years, 1,000 years from now.
 
 [02:26:25] Albert Taylor:  
 I thought about it, Art, but I'm so afraid now because of what happened to me that I pretty much stay away from that. But I definitely thought about it. That's maybe that's a hurdle that I can't get over because of what happened to me. So I stay away from that.

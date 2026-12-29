@@ -1478,7 +1478,7 @@ In Arkansas.
 Arkansas. Okay.
 
 [02:32:04] Caller 11 (Katie):  
-Well, I just wanted to say that my mother and I. I'm kind of nervous because it's kind of hard to talk about. The rural part of Arkansas.
+Well, I just wanted to say that my mother and I. I'm kind of nervous because it's kind of hard to talk about. We're in kind of a rural part of Arkansas.
 
 [02:32:19] Art Bell:  
 Right.

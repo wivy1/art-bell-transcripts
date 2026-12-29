@@ -3452,7 +3452,13 @@ Oh, do they?
 I don't think it's going to make people. Man, which direction was that UFO you recently saw heading when you saw it last?
 
 [02:58:11] Art Bell:  
-That was yesterday, sir. Uh huh. Now, the UFO, the jet was coming from the east southeast and headed to the west northwest. The UFO was near the and followed for a period of time the jet's contrail and way behind it and then it stopped dead for oh I don't know two or three minutes at least and then began to move south and gain altitude until we finally just lost it as a pinpoint not because of the horizon but because it had gained so much altitude that baby was gone.
+That was yesterday, sir.
+
+[02:58:13] Caller 47 (Jeff):  
+Uh-huh.
+
+[02:58:14] Art Bell:  
+Now, the UFO, the jet was coming from the east southeast and headed to the west northwest. The UFO was near the and followed for a period of time the jet's contrail and way behind it and then it stopped dead for oh I don't know two or three minutes at least and then began to move south and gain altitude until we finally just lost it as a pinpoint not because of the horizon but because it had gained so much altitude that baby was gone.
 
 [02:58:51] Caller 47 (Jeff):  
 According to Egon Bach's book, these things are often drawn to sunlight.

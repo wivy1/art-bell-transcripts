@@ -960,10 +960,22 @@ And this guy said it wasn't a reaction. He said it was the most real thing that 
 Well, that's almost universally what those who have had near death or death experiences say, they say, "I'm not afraid of death." A good friend of mine is Dannion Brinkley. I'm sure you've heard the name.
 
 [01:36:54] Janis Amatuzio:  
-Yes,
+Yes, I know.
 
 [01:36:55] Art Bell:  
-I know. And Dan was. Oh, you've read his books, aren't you? Oh, yes. I don't even have to tell you, Dan. When you talk to Dan about death, he laughs. I mean, he actually laughs. He is the furthest thing, the furthest worry from his mind.
+And-
+
+[01:36:55] Janis Amatuzio:  
+Read his books.
+
+[01:36:56] Art Bell:  
+Dan was- Oh, you've read his books. All right.
+
+[01:36:57] Janis Amatuzio:  
+Oh, yes.
+
+[01:36:58] Art Bell:  
+Well, then I don't even have to tell you. Dan- When you talk to Dan about death, he laughs. I mean, he actually laughs. He is the furthest thing, the furthest worry from his mind.
 
 [01:37:08] Janis Amatuzio:  
 Ah.

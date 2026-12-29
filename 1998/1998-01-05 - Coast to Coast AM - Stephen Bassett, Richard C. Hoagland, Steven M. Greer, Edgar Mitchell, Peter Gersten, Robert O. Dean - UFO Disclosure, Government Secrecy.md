@@ -1318,7 +1318,13 @@ All right, gentlemen.
 I've got a politician who is a model for others.
 
 [02:59:32] Art Bell:  
-All right, gentlemen. Hold it right there, Peter Gersten, Stephen Bassett are my guests right now. I'm Art Bell. This is Coast to Coast AM. Now I have an announcement. This is from the Anagram site. Joseph Bergeron, is it? Bergeron. Uh huh. Okay. He writes, dear Art, I'm happy to report that our website is finished and the ad for the Washington Post is up now, as well as information about Paradigm Research Group and Mr. Bassett. So, folks, if you will now go to my website at `www.artbell.com` and go to the anagram site, you'll see the link zip over there. We're going to hold that link on the site. Go over there and take a look, and you will see what's going to be appearing in the Washington Post about the middle of January or so. So, how about that, Stephen? It's up there now.
+All right, gentlemen. Hold it right there, Peter Gersten, Stephen Bassett are my guests right now. I'm Art Bell. This is Coast to Coast AM. Now I have an announcement. This is from the Anagram site. Joseph Bergeron, is it?
+
+[02:59:55] Stephen Bassett:  
+Bergeron.
+
+[02:59:56] Art Bell:  
+Uh huh. Okay. He writes, dear Art, I'm happy to report that our website is finished and the ad for the Washington Post is up now, as well as information about Paradigm Research Group and Mr. Bassett. So, folks, if you will now go to my website at `www.artbell.com` and go to the anagram site, you'll see the link zip over there. We're going to hold that link on the site. Go over there and take a look, and you will see what's going to be appearing in the Washington Post about the middle of January or so. So, how about that, Stephen? It's up there now.
 
 [03:00:33] Stephen Bassett:  
 Yeah, these people are a really crack team. They really know what they're doing. There's a bunch of them. They've got all the top equipment, computers, the works. In fact, I should mention that that one of the things they've just completed is they did a video. It's basically a 90-minute video on Bob Dean's story. It's called The Greatest Story Never Told. It's a great title. It's a low-budget documentary, but it has some nice touches. And a lot of people are fans of Bob's. They go to the site. They can learn all about it. Or I think they've got a national distributor number. It's 888, which I believe is toll-free, 338-8581. And as for talking to him about Bob Dean's video, which I think is,

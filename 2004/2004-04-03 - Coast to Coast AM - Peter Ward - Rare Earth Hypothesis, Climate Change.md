@@ -304,7 +304,13 @@ You and Mr. Gates and Mr. Allen get a fiber optics line into every residence in 
 That'd cure the whole problem, wouldn't it?
 
 [00:39:30] Caller 6 (Bob):  
-It would not. It would take care of your original thing you talked about tonight. You could have a true internet discussion of subjects you're not allowed to put on the radio. You could take it, say, power beyond anything you could imagine by allowing people to see what it will cost to start the dryer, or to take a day off and do something.
+It would not. It would take care of your original thing you talked about tonight. You could have a true internet discussion of subjects you're not allowed to put on the radio. You could take it, say, power beyond anything you could imagine by allowing people to see what it will cost to start the dryer,
+
+[00:39:48] Art Bell:  
+Mm-hmm.
+
+[00:39:49] Caller 6 (Bob):  
+Or to take a day off and do something and so forth.
 
 [00:39:53] Art Bell:  
 Oh no! Actually, it's the key to everything. If we get fiber, and that originally was the intent. I mean, if you want to deliver real bandwidth, you don't screw around with trying to put you know RF onto that's radio frequency onto the power lines, interfere with, destroy shortwave. That is not the way to get broadband to the American people. As a matter of fact, it won't even be that broad, to be honest with you. Nor will it be delivered as promised to the rural folk right away. Just like cable, it will go into the cities, follow the money. That's where the people are. That's where the money is. That's where it'll be deployed. The real way to do it is, as this gentleman said, get fiber optic cable into every house in America, and that's the end of the story. You can then deliver everything you want. There'll be enough bandwidth to literally change the entire world. Yes, get fiber to homes.

@@ -3023,7 +3023,19 @@ And Albert.
 Yes, sir.
 
 [03:02:50] Caller 13:  
-You know, I used to have out-of-body experiences quite a bit. I spent a lot of my time trying to and reading about it. Mm-hmm. And in one particular experience, once I realized what they were, I traveled around and made my way to New York City. And while I was there, you know, I saw the Statue of Liberty, and I wanted to return to my body. I drifted back towards the direction of California, where I am. And when I got here, I couldn't find myself. I flew into a state of panic and was sucked back while in panic and just woke up with a start, sweating. Right. And I just wonder if you'd ever heard of this before.
+You know, I used to have out-of-body experiences quite a bit. I spent a lot of my time trying to and reading about it.
+
+[03:02:58] Albert Taylor:  
+Mm-hmm.
+
+[03:02:59] Caller 13:  
+And in one particular experience, once I realized what they were, I traveled around and made my way to New York City. And while I was there, you know, I saw the Statue of Liberty, and I wanted to return to my body. I drifted back towards the direction of California, where I am. And when I got here, I couldn't find myself. I flew into a state of panic and was sucked back while in panic and just woke up with a start, sweating.
+
+[03:03:31] Albert Taylor:  
+Right.
+
+[03:03:31] Caller 13:  
+And I just wonder if you'd ever heard of this before.
 
 [03:03:31] Albert Taylor:  
 Oh yeah, it's happened to me. I couldn't find my way back either.

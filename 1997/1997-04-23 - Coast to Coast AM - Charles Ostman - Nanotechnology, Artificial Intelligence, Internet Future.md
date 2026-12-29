@@ -265,10 +265,10 @@ We're talking about causing a person's belief system to be surrendered to whatev
 What is the invocation of rapture as an engineerable process has certain emotional and cognitive cue points, and that's what's being measured now. And I want to give you Charlotte as an example. In her world called Osmose, you literally drift into a world where there is no up, down, left, and or right. You're almost like scuba diving. She happens to scuba dive, so she's a metaphor. But you put on a suit of sensors, in a sense, it measures Your chest volumetric displacement measures your heart rate, GSR, and other biokinetic data, and so forth. In other words, every essence of your bio-processing activities are sort of fed into this environment that corresponds to your state of mind and physiological state.
 
 [00:28:47] Art Bell:  
-This is done, Charles. So it understands how it is affecting you, and therefore, if it is not affecting you in a certain way with respiration or heartbeat or whatever, it then will modify its approach. A little
+This is done, Charles. So it understands how it is affecting you, and therefore, if it is not affecting you in a certain way with respiration or heartbeat or whatever, it then will modify its approach to you?
 
 [00:28:59] Charles Ostman:  
-Bit. There's no sanctions with this system. All she was wanting to do was measure.
+A little bit. There's no sanctions with this system. All she was wanting to do was measure.
 
 [00:29:03] Art Bell:  
 I've got you.

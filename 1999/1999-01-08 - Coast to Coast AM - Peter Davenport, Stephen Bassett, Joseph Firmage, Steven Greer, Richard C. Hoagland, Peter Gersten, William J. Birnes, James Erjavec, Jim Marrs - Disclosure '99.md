@@ -306,10 +306,10 @@ As a matter of fact, as a matter of fact, there's a synchronicity. His approval 
 I like that, Art. I'm going to steal that from you. May I? Thank you.
 
 [00:35:37] Art Bell:  
-You may.
+You may, yeah.
 
-[00:35:37] Stephen Bassett:  
-Yeah. Exactly. This is a man who had the potential for an extraordinary legacy, and he himself. Well, let me put it this way. He helped his enemies take it away from him. But he has time. There are two years left on his term, and the biggest issue in the history of the human race is parked right under his nose, and under Ted Koppel's nose, and Kay Graham's nose, and Brokaw's nose, and Rather's nose, and a lot of other noses, to be perfectly honest. But
+[00:35:38] Stephen Bassett:  
+Exactly. This is a man who had the potential for an extraordinary legacy, and he himself. Well, let me put it this way. He helped his enemies take it away from him. But he has time. There are two years left on his term, and the biggest issue in the history of the human race is parked right under his nose, and under Ted Koppel's nose, and Kay Graham's nose, and Brokaw's nose, and Rather's nose, and a lot of other noses, to be perfectly honest. But
 
 [00:36:08] Art Bell:  
 Yes, yes. But his speaking of his particular nose, he's going to want a legacy. He's not going to want the legacy to be the president who was impeached and not quite convicted or not even close. Or however it turns out, he doesn't want that as a legacy. And the one thing that might erase that would be this.

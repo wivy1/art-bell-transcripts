@@ -781,7 +781,7 @@ I would put that phrase in there because if there are factors they didn't consid
 Now let me be clear. Everybody's walking around this one. You said they missed one big one, Tom.
 
 [00:47:55] Tom Bearden:  
-Yes, I did.
+Yes, they did.
 
 [00:47:56] Art Bell:  
 What did they miss?

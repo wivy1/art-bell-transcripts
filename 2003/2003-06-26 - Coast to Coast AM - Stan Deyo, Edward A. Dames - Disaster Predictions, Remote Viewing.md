@@ -295,10 +295,13 @@ Well, not only are the caps melting, but the sea is rising, and the reports show
 And the other worrisome thing for me has always been that those who claim to see, whether it's by remote viewing or it's by psychic sense, like Gordon-Michael Scallion, and other people of that caliber. While they differ to some degree in what they say, they really kind of agree on more or less what you're saying right now as being our rather immediate future.
 
 [00:35:31] Stan Deyo:  
-Yes, even the Hopi that gave us.
+Yes, even the Hopi that gave us-
 
-[00:35:34] Stan Deyo:  
-Oh yes. Well, when Holly and I went down there, they let us they told us some of the things they don't tell the outside world because of something strange that happened there between us. But anyway, they took us to the edge of a cliff on Second Mesa and said, "Look down and see First Mesa and Third Mesa, where the other parts of the Hopi Nation live." It was several thousand feet down, and I looked down there. I said, "Yeah, desert. Yeah, right." And he said, "Soon, we will go between these mesas by canoe." Now that's in northwest, northeast, I guess, Arizona.
+[00:35:34] Art Bell:  
+Oh yes.
+
+[00:35:35] Stan Deyo:  
+Well, when Holly and I went down there, they let us they told us some of the things they don't tell the outside world because of something strange that happened there between us. But anyway, they took us to the edge of a cliff on Second Mesa and said, "Look down and see First Mesa and Third Mesa, where the other parts of the Hopi Nation live." It was several thousand feet down, and I looked down there. I said, "Yeah, desert. Yeah, right." And he said, "Soon, we will go between these mesas by canoe." Now that's in northwest, northeast, I guess, Arizona.
 
 [00:36:10] Art Bell:  
 I too actually had the honor to do a program with Hopi elders. I think you may recall that one in which there had to be translation going on during about the whole program, and they echoed just many of the same things, Stan. And I asked them, I said, "Well, why are you coming on the air? I mean, this is not normally something you discuss with any kind of press at all, much less come on a live radio program." And their answer was because there's not enough time.
@@ -529,6 +532,12 @@ All right. Well, well, you just said it. A lot of Americans, Ed, and a lot of pe
 Yeah, we will. Just like the, we'll have a number of countries back us up on a preemptive strike, and that's how that war will start. We'll do the best that we can to ameliorate the 37,000 artillery pieces, the use of them on the border as fast as possible. But it's going to be a war of a different kind, obviously. Anyway, we'll preempt. We maybe will get one of the weapons, one of the devices, but we won't get the second one. That's the one that they'll use. That's one half of the family jewels.
 
 [00:59:44] Art Bell:  
+What's our-
+
+[00:59:48] Edward A. Dames:  
+So what we could do in terms of-
+
+[00:59:50] Art Bell:  
 What's our future like? I mean, here we are, as I said, nation building in Iraq, and then perhaps having China nation build in North Korea. Is that our future? Are we becoming the world's police force? Because we're getting spread a little thin here already, Ed. To be honest with you.
 
 [01:00:08] Edward A. Dames:  

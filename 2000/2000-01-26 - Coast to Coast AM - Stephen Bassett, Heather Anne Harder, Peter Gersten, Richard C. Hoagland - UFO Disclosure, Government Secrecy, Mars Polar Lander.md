@@ -959,7 +959,13 @@ The key question, of course, is from you to members of the cast, hopefully De Pa
 It has been our projection based on a lot of research we have done that I can't get into tonight, but in a future program, in the next few days or weeks, we will have time to really lay out with proper web documentation. It is our position now that disclosure, in fact, is going to happen this year, but it will begin with what we have said all along is the only natural way to begin this process of disclosure, namely with dead artifacts safely millions of miles away that we can kick around and discuss and play games with and theorize about without the presence of those nasty aliens that might be in our midst.
 
 [01:41:09] Art Bell:  
-Well, that would allow a non, what would be the right word, volatile reaction to the news. That's yeah.
+Well, that would allow a non, what would be the right word?
+
+[01:41:14] Richard C. Hoagland:  
+Threatening.
+
+[01:41:15] Art Bell:  
+Volatile reaction to the news. That's yeah.
 
 [01:41:19] Richard C. Hoagland:  
 This is what is called in Washington plausible deniability. Now, the major reporter for the major papers is going to ask the key De Palma question in front of the entire press corps at this film, you know, premiere. He is the one who told me that when Armageddon was rolled out, the Disney people had two official NASA spokespersons at the film to answer questions. And of course, they technically had, you know, they weren't, they did not fund the film. They were not involved in the film except, you know, in terms of some advice on how to get to meteors or asteroids and comets and land on them and all that kind of thing. But they were there in force. He thought it was remarkable that they were there as a person covering film, he is going to be looking and asking questions about how much NASA support behind the scenes De Palma has had for this picture. Remember, we've been fighting an uphill battle for almost 20 years to get NASA to even admit that Cydonia exists, to even get pictures taken with missions that go there. Suddenly, we have a $120 million motion picture, which is almost more than the real missions cost to go to Mars.

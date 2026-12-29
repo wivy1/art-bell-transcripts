@@ -3338,16 +3338,19 @@ Period.
 I know because I know because I know.
 
 [02:13:01] Art Bell:  
-Yeah, that's the answer he gave before. I know because I know because I know. And people-
+Yeah, that's the answer he gave before. I know because I know because I know.
+
+[02:13:03] Caller 11 (Madeline):  
+And people-
 
 [02:13:04] Dallas Thompson:  
 And you know too. You just have to remember.
 
 [02:13:06] Caller 11 (Madeline):  
-I know too.
+I know too?
 
-[02:13:07] Art Bell:  
-Yes.
+[02:13:07] Dallas Thompson:  
+Yes, you do.
 
 [02:13:07] Caller 11 (Madeline):  
 No, I don't know about that.

@@ -472,10 +472,10 @@ By, if can you share a few of the numbers with us? In other words, Wednesday by 
 I don't have the numbers in front of me, but I think it's enough to be significant. It's like it's a couple of more percent on Wednesday than any other day. It's not a huge spike in the curve, but it's but it is statistically significant.
 
 [00:45:10] Art Bell:  
-All right, a lot of
+All right, a lot of the-
 
 [00:45:11] Marc Davenport:  
-The also goes into other things like they're seen more often in July than in September than other months, often on the 24th than any other particular day of the month, and so forth.
+Also goes into other things like they're seen more often in July than in September than other months, often on the 24th than any other particular day of the month, and so forth.
 
 We also found in many cases the UFOs are seen in one particular state and not in neighboring states, as if they're observing state boundaries. And some of these things indicate to me that these things might possibly be human oriented. They might be from our own future, for instance. In those cases, they would have reason to observe our own times and our own calendars and our own state boundaries and our maps and so forth, they would be able to breathe with us. They would be able to walk in our gravity without problems. They would breathe our air without worrying about viruses and so forth. But people from other planets probably would not. They would be probably fried to death trying to breathe our air for fear of viruses.
 

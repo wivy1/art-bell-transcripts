@@ -615,7 +615,7 @@ That was in June of 1993. By the fall of 1993, just within a very short period o
 Right. Right. All right. And then, Miss Linda- “Dear Linda and Art, love your show. Listen to it every week. My question: I heard that prior to the nuclear test ban treaty, a great deal of plutonium, which is extremely poisonous to life, was released into the atmosphere. I also heard the real reason that ETs were sampling the livestock population was to monitor the plutonium level on the planet. The idea is that plutonium falls out of the atmosphere onto the land, is taken up into the grass, which is eaten by the cattle. The plutonium is thus concentrated into certain organs of the animals naturally.” Now, what about that, Linda?
 
 [01:06:24] Linda Moulton Howe:  
-There have been variations on that theme coming through both the abduction syndrome and even people who say that they have worked in government programs having to do with mutilations related partly to tracing something related to matter- kind of contamination in the environment.
+There have been variations on that theme coming through both the abduction syndrome and even people who say that they have worked in government programs having to do with mutilations related partly to tracing something related to matter, atomic density, some kind of contamination in the environment.
 
 The problem is that after 14 years of my investigation, I have yet to see a single piece of hard evidence that anyone has ever provided, and that has included people who say that they are working from inside the government who show me that they have any hard information about why the mutilations are happening.
 

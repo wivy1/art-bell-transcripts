@@ -1677,14 +1677,17 @@ It's in London, and it's on the 9th and 10th of October. It's in central London,
 [02:51:00] Art Bell:  
 All right, perhaps one last question. First-time caller line, you're on the air. Hi.
 
-[02:51:07] Art Bell:  
-Hi.
-
 [02:51:07] Caller 23:  
 Hi, Art. How are you doing?
 
 [02:51:09] Art Bell:  
-Okay, sir. Not a lot of time, so if you've got a quick one, lay it on us.
+Okay, sir. Not a lot of time, so if you've got a-
+
+[02:51:10] Caller 23:  
+All right.
+
+[02:51:11] Art Bell:  
+Quick one, lay it on us.
 
 [02:51:12] Caller 23:  
 Okay, three quick points. The first thing is, I believe it was George Noory who was talking about this about how Bob Hope people would see him die, and it was like a totally different reality. Do you know what I'm talking about?

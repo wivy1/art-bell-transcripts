@@ -1115,7 +1115,13 @@ And that's ridiculous. You're defeating the whole purpose of using hydrogen. Wat
 Yeah.
 
 [00:56:12] Bob Lazar:  
-Now you know every school kid knows you take a glass of water, you know, add just a drop of salt in there to get the ions moving around, and take a 12-volt battery and put the positive and negative leads in there. I see one lead let off a little bit of bubbles, and the other lead lets off twice as much bubbles. Well, the lead with twice as much bubbles is the H2, and the O2 is coming off the other one. So, just running a little electricity through water gives you a flammable gas.
+Now you know every school kid knows you take a glass of water, you know, add just a drop of salt in there to get the ions moving around, and take a 12-volt battery and put the positive and negative leads in there.
+
+[00:56:24] Art Bell:  
+I-
+
+[00:56:24] Bob Lazar:  
+You see one lead let off a little bit of bubbles, and the other lead lets off twice as much bubbles. Well, the lead with twice as much bubbles is the H2, and the O2 is coming off the other one. So, just running a little electricity through water gives you a flammable gas.
 
 [00:56:41] Art Bell:  
 And
@@ -2051,10 +2057,28 @@ Well, that was going to be my question. When they do the vertical lift, I wonder
 Well, the gravitational wave is propagating from the emitter not in a linear fashion, but it's diverging. So it's on a pedestal, almost like a pyramid.
 
 [01:48:24] Art Bell:  
-Oh, the bottom is so stable.
+Oh!
 
-[01:48:26] Bob Lazar:  
-Yeah, it's. No, in fact, as it goes higher, because the area of the base increases, it becomes more stable. It's only when it's very close to the ground that it's wobbly and kind of goofy looking for such an advanced machine.
+[01:48:24] Bob Lazar:  
+So the bottom
+
+[01:48:25] Art Bell:  
+I get it.
+
+[01:48:25] Bob Lazar:  
+is so stable.
+
+[01:48:26] Art Bell:  
+Yeah.
+
+[01:48:27] Bob Lazar:  
+It's-
+
+[01:48:27] Art Bell:  
+No.
+
+[01:48:28] Bob Lazar:  
+In fact, as it goes higher, because the area of the base increases, it becomes more stable. It's only when it's very close to the ground that it's wobbly and kind of goofy looking for such an advanced machine.
 
 [01:48:40] Art Bell:  
 No, I've got it. And look, people should understand that not just your word tonight, but thousands and thousands of people have gone to, you know, as close as they can get to Area 51, and they have seen. There's a million eyewitnesses that have seen craft being tested over the years, over those years, so that a lot of witnesses to what you're saying right now about how they.
@@ -2096,7 +2120,13 @@ But I was excited to work on this. That was nothing.
 More exciting than being monitored.
 
 [01:51:18] Bob Lazar:  
-Oh, by far. And I was absolutely following the rules. You know, at the time I was married, and I wasn't saying anything to my wife. And initially, this is where the problem began. And you know, I mean, what do you say? You leave the house at eleven o'clock at night. Where are you going? Oh, I'm going to work. Yeah, really. And you know, night after, and you come home, you know, six seven hours later. Where were you? I was at work.
+Oh, by far. And I was absolutely following the rules. You know, at the time I was married, and I wasn't saying anything to my wife. And initially, this is where the problem began. And you know, I mean, what do you say? You leave the house at eleven o'clock at night. Where are you going? Oh, I'm going to work.
+
+[01:51:34] Art Bell:  
+Yeah.
+
+[01:51:34] Bob Lazar:  
+Really. And you know, night after, and you come home, you know, six seven hours later. Where were you? I was at work.
 
 [01:51:40] Art Bell:  
 At work.

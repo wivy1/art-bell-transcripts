@@ -1993,7 +1993,7 @@ Did they ever mention that possibly it was directed purposely to hit Earth from 
 Well, of course we don't know. We weren't allegedly around at the time.
 
 [01:56:37] Caller 24 (Mark):  
-They never speculated about that, right?
+You never speculated about that or any-
 
 [01:56:38] Art Bell:  
 The KT event is what you're. No, not that I know of. Why? Why would you believe it might have been directed?

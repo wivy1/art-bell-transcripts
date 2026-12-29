@@ -1390,10 +1390,10 @@ Hi.
 Yes.
 
 [02:15:01] Caller 15:  
-Yes. It's wonderful to talk to you, Art. The dead zone in our oceans - a sperm whale washed up on our shore on Wednesday, and I thought -
+Yes. It's wonderful to talk to you, Art. The dead zone in our oceans - a sperm whale washed up on our shore on Wednesday, and I thought I'd just mention that to you.
 
 [02:15:14] Art Bell:  
-Where are you located, sir?
+Where, where, where are you located, sir?
 
 [02:15:16] Caller 15:  
 Pardon me?

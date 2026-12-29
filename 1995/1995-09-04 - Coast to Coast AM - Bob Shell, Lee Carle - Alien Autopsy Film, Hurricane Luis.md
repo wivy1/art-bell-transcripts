@@ -1786,9 +1786,9 @@ Okay. When you see the photographer, could you ask him if he knows of the Interp
 I'll be happy to ask him. Yes.
 
 [01:49:10] Caller 11 (Clifford):  
-Okay, sir. I believe the colonel from White Sands that told him to go take the photographs was, uh, the project officer for this geographical location at that time, and I think they'll go a long way in showing that the information is probably still stored in what's called the Blue Room at
+Okay, sir. I believe the colonel from White Sands that told him to go take the photographs was, uh, the project officer for this geographical location at that time, and I think they'll go a long way in showing that the information is probably still stored in what's called the Blue Room at Wright-Patterson.
 
-[01:49:31] Art Bell:  
+[01:49:34] Art Bell:  
 The one that Barry Goldwater asked about, right?
 
 [01:49:37] Caller 11 (Clifford):  

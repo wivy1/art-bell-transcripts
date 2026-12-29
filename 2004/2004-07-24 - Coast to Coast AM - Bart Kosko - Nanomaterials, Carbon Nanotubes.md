@@ -1388,7 +1388,13 @@ Or improve it at any rate.
 We're all well, or forced. I mean, if there was a czar and he really had power, then he could probably somehow force the sharing of information that would certainly enrich our ability to avoid another 9/11.
 
 [02:28:04] Bart Kosko:  
-Maybe that's so, Art. But given the large collection, I think there's fifteen plus of secret agencies. Yes, they'd have to deal with. They have their own languages and cultures. I mean, even still, that's very difficult. I think I
+Maybe that's so, Art. But given the large collection, I think there's fifteen plus of secret agencies-
+
+[02:28:11] Art Bell:  
+Yes.
+
+[02:28:11] Bart Kosko:  
+They'd have to deal with. They have their own languages and cultures. I mean, even still, that's very difficult. I think I
 
 [02:28:16] Art Bell:  
 Was pointed out even different operating systems.

@@ -898,7 +898,19 @@ Nobody cared. There's always countries being invaded every day all over the worl
 Well, when your enemies fight among themselves, you go, "Oh well."
 
 [00:47:15] Caller 8 (Kurt):  
-And you know we didn't even overthrow Saddam Hussein. We could have easily took him out. We didn't want to. It was our stated foreign policy that we shouldn't, because we didn't want to destabilize the Middle East. We just wanted our interests. And now they're talking. You know, we've there's been massacres by America in Lebanon, Burma, Pakistan. We've been in Somalia, Eritrea, Chechnya. We've been all over the world. And you know how there's over 600,000. This is from the United Nations themselves. Over 600,000 children and women. No, not warriors, just civilians that have died in Iraq since the war. I'm sure other people have heard that statistic.
+And you know we didn't even overthrow Saddam Hussein. We could have easily took him out.
+
+[00:47:20] Art Bell:  
+Should've.
+
+[00:47:20] Caller 8 (Kurt):  
+We didn't want to.
+
+[00:47:21] Art Bell:  
+Should've.
+
+[00:47:21] Caller 8 (Kurt):  
+It was our stated foreign policy that we shouldn't, because we didn't want to destabilize the Middle East. We just wanted our interests. And now they're talking. You know, we've there's been massacres by America in Lebanon, Burma, Pakistan. We've been in Somalia, Eritrea, Chechnya. We've been all over the world. And you know how there's over 600,000. This is from the United Nations themselves. Over 600,000 children and women. No, not warriors, just civilians that have died in Iraq since the war. I'm sure other people have heard that statistic.
 
 [00:47:51] Art Bell:  
 I'm sure that's probably correct.
@@ -2744,19 +2756,31 @@ It is not.
 They're intelligent people.
 
 [02:04:52] Caller 25 (Brad):  
-Look, you live in a liberal fog. You have all these ideological, intellectual concepts in your head, and you think it's all going to work. Look, socialism on paper is a great idea, but it doesn't work because men are greedy and men lust for power.
+Look, you live in a liberal fog. You have all these ideological, intellectual concepts in your head, and you think it's all going to work. Look, socialism on paper is a great idea, but it doesn't work because men are greedy and men lust for power. All these-
 
 [02:05:09] Caller 24 (Tim):  
-That's a pretty fatalist view, huh?
+That's a pretty fatalist view.
 
-[02:05:11] Caller 25 (Brad):  
-That's a pretty fatalist view. It's a realistic view.
+[02:05:10] Caller 25 (Brad):  
+Huh?
+
+[02:05:11] Caller 24 (Tim):  
+That's a pretty fatalist view.
+
+[02:05:12] Caller 25 (Brad):  
+It's a realistic view.
 
 [02:05:13] Caller 24 (Tim):  
 Aren't we all human? Don't we all have the capable of you know better than that?
 
 [02:05:19] Caller 25 (Brad):  
-These intellectual ideological ideas just do not hold up. They do not work in reality because people have a tendency toward evil.
+These intellectual ideological ideas just do not hold up. They do not work in reality because people-
+
+[02:05:27] Caller 24 (Tim):  
+How do you know? Have we ever tried it?
+
+[02:05:28] Caller 25 (Brad):  
+People have a tendency toward evil.
 
 [02:05:31] Caller 24 (Tim):  
 Who's tried it? Gandhi, right? It worked for him, didn't it? Worked pretty damn good.

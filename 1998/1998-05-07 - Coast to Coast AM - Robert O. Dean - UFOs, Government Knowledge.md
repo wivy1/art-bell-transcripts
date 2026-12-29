@@ -704,7 +704,13 @@ Really?
 Yeah, that was my talking about. Actually, I'm really curious.
 
 [00:44:32] Art Bell:  
-Now, your negative, your negative experience, was it the more recent one?
+Now, your nega-
+
+[00:44:33] Caller 8:  
+And I'm really puzzled.
+
+[00:44:34] Art Bell:  
+Your negative experience, was it the more recent one?
 
 [00:44:37] Caller 8:  
 Last July, yes.
@@ -917,7 +923,7 @@ How about that? That's unbelievable.
 Now, so you're right. I mean, look.
 
 [01:00:51] Robert O. Dean:  
-All right. I'm sure you're aware that our naval people, I have some pretty advanced technology, and I have had for some years, and they've been tracking stuff under the surface of the North Sea, the Norwegian Sea, and the Atlantic, where objects as big as aircraft carriers are moving at high rates of speed.
+All right. I'm sure you're aware that our naval people, I have some pretty advanced technology, and they have had for some years, and they've been tracking stuff under the surface of the North Sea, the Norwegian Sea, and the Atlantic, where objects as big as aircraft carriers are moving at high rates of speed.
 
 [01:01:11] Art Bell:  
 Did you say underwater?

@@ -221,16 +221,16 @@ In ufology, representing the humanoid good guys, and at the same time, the UFO c
 In. Well, what was your conclusion with regard to the Billy Meier case, and what is it today?
 
 [00:27:24] Jim Dilettoso:  
-Well, my conclusion back then was that the pictures that Billy Meier took in the '70s are absolutely without fail a large object over 20 feet in diameter. I believe that as the years went on and the organization of East German patriots grew up around Billy, that they began to create their own evidence to tell the story, the legend of Billy Meier, who has really become a recluse in his own home. But the materials, the real materials in the Billy Meier case, have never reached the public or the UFO community. By 1979, we withdrew. No more evidence out to the
+Well, my conclusion back then was that the pictures that Billy Meier took in the '70s are absolutely without fail a large object over 20 feet in diameter. I believe that as the years went on and the organization of East German patriots grew up around Billy, that they began to create their own evidence to tell the story, the legend of Billy Meier, who has really become a recluse in his own home. But the materials, the real materials in the Billy Meier case, have never reached the public or the UFO community. By 1979, we withdrew. No more evidence out to the UFO community.
 
 [00:28:14] Art Bell:  
-UFO. Right, right. To sum up, if I understand what you just said. You said the original materials, the original evidence, you feel was real and valid, and that only as the cult around Billy Meier built up did the evidence become convoluted and a lot of it false?
+All right, all right. To sum up, if I understand what you just said. You said the original materials, the original evidence, you feel was real and valid, and that only as the cult around Billy Meier built up did the evidence become convoluted and a lot of it false?
 
 [00:28:32] Jim Dilettoso:  
-That's correct, and
+That's correct.
 
 [00:28:33] Art Bell:  
-You stand by that view today.
+And you stand by that view today?
 
 [00:28:35] Jim Dilettoso:  
 I stand by that view because the technology that we used to test the evidence back then, which was the finest available at the time and can still stand in the labs that we went to, and the software that we used is still out of reach of the UFO community.

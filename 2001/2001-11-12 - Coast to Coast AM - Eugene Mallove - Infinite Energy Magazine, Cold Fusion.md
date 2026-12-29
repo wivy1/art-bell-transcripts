@@ -994,13 +994,19 @@ Hi. Thanks for taking my call.
 My pleasure.
 
 [01:45:21] Caller 14 (James):  
-Doctor Mallove, I wanted to ask about co-deposition fusion. I'm looking at a graph of all the different kinds of cold fusion, and it seems to me that according to this graph, co-deposition looks like it's the best. Now, my understanding is that's because there's some kind of an impurity problem, and but but I've also I
+Doctor Mallove, I wanted to ask about co-deposition fusion. I'm looking at a graph of all the different kinds of cold fusion, and it seems to me that according to this graph, co-deposition looks like it's the best. Now, my understanding is that's because there's some kind of an impurity problem, and but I've also-
 
 [01:45:41] Eugene Mallove:  
-Don't know whose particular process. Are you talking about a process that Dr. Stan Szpak, for example, developed?
+I don't know whose particular process. Are you talking about a process that Dr. Stan Szpak, for example, developed?
 
 [01:45:49] Caller 14 (James):  
-Yes, I know the pronunciation is somewhat unfortunate. It's Spock and S Z P A K spelling. Right. Yeah, that's a Navy research project. I'd like to know why only the Navy is studying co-deposition if it's apparently the best process.
+Yes, I know the pronunciation is somewhat unfortunate. It's Spock and S Z P A K is the spelling.
+
+[01:45:56] Eugene Mallove:  
+Right.
+
+[01:45:58] Caller 14 (James):  
+Yeah, that's a Navy research project. I'd like to know why only the Navy is studying co-deposition if it's apparently the best process.
 
 [01:46:04] Eugene Mallove:  
 Well, I don't know if it is the best process, and I'm not an expert on that particular process at all. More of a generalist, frankly, in this field. But I would say that I would say that all methods need to be tried. Now, that's a method whereby electrolytically you deposit metals, as I understand it, in let us say a heavy water solution, and thus trap into the matrix the heavy hydrogen in the heavy water. Okay, it kind of puts it together already as a loaded electrode, as they say. We don't want to get too technical for our audience here, but perhaps that is a process that more people should explore.

@@ -215,7 +215,7 @@ Right.
 So, and otherwise you'd have my show on.
 
 [00:19:21] Ted Randall:  
-Right. Right. The birds were also in the air. I believe that.
+Right. Right. The birds were also in the air. I believe that. I don't think-
 
 [00:19:27] Art Bell:  
 Do you believe these birds fell out of the air?

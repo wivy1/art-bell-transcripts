@@ -758,7 +758,13 @@ Oh, if you have all the answers, I don't even want to talk to you. It's impossib
 Yeah, well, that's why I kind of like to stay with the scientific approach. There's things that are theoretical which you're allowed to do, and things that are not. But even things that are theoretical still have to be proven. So we know that there's data. You know, we know there's a data stream coming out of these objects, and I believe that the data has to do with the changes in our DNA that are now occurring on a regular basis.
 
 [01:44:53] Art Bell:  
-Okay, so you don't think it's going the other way, doctor? You think the data is outgoing, and it's a monitoring sort of thing, not so much incoming and controlling in any way.
+Okay, so-
+
+[01:44:53] Roger Leir:  
+So-
+
+[01:44:54] Art Bell:  
+You don't think it's- you don't think it's going the other way, doctor? You think the data is outgoing, and it's a monitoring sort of thing, not so much incoming and controlling in any way.
 
 [01:45:05] Roger Leir:  
 100%. Because I'll tell you, I've talked to specific cases. A lady, for example, in Brazil, that had an object, and she was told by the folks that put it in not to have it removed. And she asked them if it was a locating device, and they just showed her a bug that they stopped in a beam of light in midair. And we said that we can track this bug anywhere on this planet that we need to track it, and it doesn't need a device. And then shortly after that, I heard from some of the leading geneticists that we now know that all DNA, whether it's human or animal or whatever, all DNA contains its own specific electronic signature. So all you have to do then is be smart enough to build a device, and you can pick out anybody on the entire planet or anything. So they don't need them as tracking devices. Behavior control does not need a device. If you've been abducted and they look into your eye and they suggest things to you, they can block their memory. They understand the neural network. They know how to place things in your mind. They can make you see your dead relatives or whatever else they want to see, or they can make you see them as clowns or whatever. So,

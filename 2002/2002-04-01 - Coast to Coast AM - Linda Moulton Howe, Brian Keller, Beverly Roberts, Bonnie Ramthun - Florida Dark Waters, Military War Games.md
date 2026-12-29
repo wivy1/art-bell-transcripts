@@ -2693,7 +2693,7 @@ Oh, that's a good question. Safe places, short of all-out nuclear war, Bonnie. W
 That's a really good question. In fact, the safest place in this country is pretty much anywhere. Even in the area of a nuclear detonation, we're still looking at a situation where the people in the blast zone would die, but we have enough infrastructure to save people out of the blast zone. So even if you were living in the outskirts of Washington D.C. and they got off a nuke in the center Washington D.C. area. Many, many people would survive and would in fact, you know, they may be at higher risk for cancer later in life.
 
 [02:42:54] Art Bell:  
-No, but you're telling me about unsafe places. Where would be a really safe place? All things considered.
+Yeah, but you're telling me about unsafe places. Where would be a really safe place? All things considered.
 
 [02:43:00] Bonnie Ramthun:  
 All things considered, I guess what I'm saying is there's no place any safer than any other place. I was joking the other day about, you know, just because they get a missile off that aim for Washington D.C. doesn't mean it's going to land there. It may land anywhere. So there's really no safe place, but there's no unsafe place either. Really, we're not talking about Warday or the Final Testament or whatever it was Testament.

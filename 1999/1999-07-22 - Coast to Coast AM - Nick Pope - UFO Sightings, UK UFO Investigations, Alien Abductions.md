@@ -1126,7 +1126,7 @@ Indeed. As - yes, and I had Mr. Kelleher on a couple of weeks ago, and he spoke 
 Sure.
 
 [01:37:19] Art Bell:  
-Where some very unusual things occurred, and Ed Dames felt that one way to attract - and the way he put it, to set bait - would be to put a mother and an infant at a specific location on this ranch, and that there was something about the bonding, Dames said, between the mother and an infant that would attract them.
+Where some very unusual things occurred, and Ed Dames felt that one way to attract - or in - the way he put it, to set bait - would be to put a mother and an infant at a specific location on this ranch, and that there was something about the bonding, Dames said, between the mother and an infant that would attract them.
 
 [01:37:52] Nick Pope:  
 I think that's right. Now NIDS are doing some excellent work, and in many ways I think are putting money into something which a lot of people think the government should be doing. However, I think we have to be very careful with the moral implications.

@@ -1086,7 +1086,7 @@ Deeply disturbed. Yes.
 By this conversation.
 
 [01:26:35] Art Bell:  
-Nope.
+Yep.
 
 [01:26:37] Laurie Jacobson:  
 If you go so far as to say it was your darkest show ever, I have to know that you were very deeply disturbed.

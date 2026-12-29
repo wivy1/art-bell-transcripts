@@ -2765,16 +2765,10 @@ The peer-to-peer networks. Oh, it's awful. They just get infected incredibly. I 
 Yeah.
 
 [02:51:30] Caller 17:  
-So just wanted your comment on that. Just wanted to implore people that I know the lure of free music is wonderful, but you know when you pay me 100, 150 bucks to come clean it up, it just doesn't pencil. And a lot of times I can't even salvage them. There's times I just format the thing because it's that far gone. Yeah, I
+So just wanted your comment on that. Just wanted to implore people that I know the lure of free music is wonderful, but you know when you pay me 100, 150 bucks to come clean it up, it just doesn't pencil. And a lot of times I can't even salvage them. There's times I just format the thing because it's that far gone. It is so terrible what happens.
 
 [02:51:50] Kevin Mitnick:  
-Mean there's no what
-
-[02:51:50] Caller 17:  
-Happens.
-
-[02:51:51] Kevin Mitnick:  
-I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los Angeles, and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
+Yeah, I mean, there's no- I know exactly what you're talking about, and you're absolutely right. I have a colleague I had an office here in Los Angeles, and it's an office space, you know, for for tech for tech companies, and they share the same network. And when one of those companies gets hit, it drags down the network for everyone, and usually it's because of the same thing, you know, of the peer to peer networks. In businesses, you basically just restrict it by blocking out the firewall, but at the consumer level, like you know, it's running products, I guess, like PestPatrol, hopefully, and you know, and running AV software. But the problem is, is when if if a user of a peer-to-peer network, you know, runs executable code, you know, a lot of these peer-to-peer networks are not only sharing movies and music, but they're sharing software.
 
 [02:52:41] Art Bell:  
 Mm-hmm.

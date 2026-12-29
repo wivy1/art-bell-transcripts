@@ -198,13 +198,13 @@ So it'll be a war.
 It'll be a tug of war. That's right. With large corporations wanting to get access to your buying habits, and they want to sell these buying habits, of course, to other you know other corporations, and other software programmers selling you software that will protect you against the prying eyes of the big corporations. And then laws will have to be passed too.
 
 [00:18:19] Art Bell:  
-And
+And so that it'll be must buys.
 
 [00:18:20] Michio Kaku:  
-So that it'll
+That's the future.
 
-[00:18:20] Art Bell:  
-Be must buys. You have to buy something like that.
+[00:18:21] Art Bell:  
+You have to buy something like that.
 
 [00:18:23] Michio Kaku:  
 That's right, and that's coming. Okay, but right now there's no demand for it. The average consumer does not realize how easy it is to get all their credit cards, all their credit buying information. They simply don't know that. Once they figure that out, there's going to be a tremendous demand for privacy, and that's coming.
@@ -365,10 +365,10 @@ And that's why prosperity, wealth, industrial activity, all that is going to be 
 And there will be many that will be poor; those that don't have, in other words, in some ways, the gap between the haves and have-nots is going to be very sharp, isn't it?
 
 [00:27:50] Michio Kaku:  
-Well, yes and no. You see, when I talked to the economists at MIT, they told me that capitalism itself is beginning to change. Adam Smith thought that wealth was based on natural resources, so if you had coffee beans and tin and copper, well, it was
+Well, yes and no. You see, when I talked to the economists at MIT, they told me that capitalism itself is beginning to change. Adam Smith thought that wealth was based on natural resources, so if you had coffee beans and tin and copper-
 
 [00:28:05] Art Bell:  
-At once it was.
+Well, it was. At once it was.
 
 [00:28:06] Michio Kaku:  
 And once it was, but commodity prices have been dropping for 70 years, and commodity prices will continue their slow decline into the twenty-first century. And there's a shift now away from commodity capital to intellectual capital. So those nations that invest in education, science, technology, cyberspace, the internet, they're going to reap tremendous rewards. Three months ago, I was in Singapore. In fact, I was in Singapore twice last year. And you know, in the 1940s, Singapore was a sleepy port for sailors, prostitutes, and drunks. Now, Singapore is a fantastic leader in cyberspace with glass buildings and skyscrapers everywhere you go in Singapore. And it's because they invested in intellectual capital.
@@ -568,7 +568,19 @@ Okay, that's step one. Right, but
 Step two, the doctor will give you a shot in the arm, not to cure, you know, measles or chickenpox, but to cure cystic fibrosis, to cure Tay-Sachs for Jews, to cure sickle cell anemia for African Americans, and we'll be able to cure many genetic diseases within about 20 years.
 
 [00:40:43] Art Bell:  
-And then eventually, we will cure old age, right? As a matter of fact, I have a aging. I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another 35 or 40 years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
+And then eventually, we will cure old age.
+
+[00:40:46] Michio Kaku:  
+The aging process.
+
+[00:40:47] Art Bell:  
+Right?
+
+[00:40:48] Michio Kaku:  
+The aging-
+
+[00:40:48] Art Bell:  
+As a matter of fact, I have a aging- I have a Dr. Klatz that I've interviewed, and he said, "Look, if you if you can hang on for about another 35 or 40 years, he thinks there will be an answer that will allow the cessation or even the reversal of the aging process."
 
 [00:41:06] Michio Kaku:  
 That's right. You know, already we can double the lifespan of many animals. We can double their lifespan. Already, just about four months ago, a mouse was genetically bred for the first time in history to live 35% longer.
@@ -630,10 +642,10 @@ Then we're going to have some problems. If you've ever been to a virtual reality
 And so the whole sense of touch, I think, is going to take many, many decades. We're talking mid-century before we come to the ability to begin to reproduce touch the way that we feel it. Okay, but remember that cyber, I mean, sex toys have been with us ever since humans left the forest. Okay. Oh, absolutely. That hasn't replaced human interaction because we are social animals. We're social animals. We've had sex toys for millions of years, and we still reproduce. We still fall in love. We still have children. We still search for mates.
 
 [00:48:01] Art Bell:  
-So we'll
+So we'll just have-
 
 [00:48:02] Michio Kaku:  
-Just have
+We're social animals.
 
 [00:48:03] Art Bell:  
 Better sex toys.
@@ -1101,7 +1113,13 @@ From ocean water, basically.
 The heat of ocean water.
 
 [01:18:18] Art Bell:  
-And just two days ago, every single network, like somebody threw a switch, did a great big story on whoa climate change. Mm-hmm. It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about. Mm-hmm. And they're talking about a generation of climate change.
+And just two days ago, every single network, like somebody threw a switch, did a great big story on whoa climate change.
+
+[01:18:27] Michio Kaku:  
+Mm-hmm.
+
+[01:18:28] Art Bell:  
+It's like everybody woke up at once. I don't know. The media works that way somehow. And suddenly, it was climate change. This big horseshoe thing they've now found in the Pacific, La Niña and El Niño. They don't explain what's going on anymore. So now they have this horseshoe thing they're talking about. Mm-hmm. And they're talking about a generation of climate change.
 
 [01:18:48] Michio Kaku:  
 That's right, and the Europeans are definitely worried about this. You know, the Alps may melt. The ice caps could very well melt within 50 years. And also, if you probably look at a map of the Earth, you realize that England is actually quite north, has a northerly latitude.

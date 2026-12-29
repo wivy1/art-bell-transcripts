@@ -2984,7 +2984,19 @@ Was that a cool move? Well, how can they afford it? Is my question.
 Absolutely. I don't know if they're paying their dues either. I think we're supposed to do it, 25% or something.
 
 [02:59:31] Art Bell:  
-Well, you know, probably the deal is that we're going to pay for Russia's dues while ignoring our own. You got it. After all, we're paying for their space program and largely ignoring our own. Mm-hmm. We're paying to have their nukes taken apart.
+Well, you know, probably the deal is that we're going to pay for Russia's dues while ignoring our own.
+
+[02:59:38] Caller 30 (Jeffrey):  
+You got it.
+
+[02:59:39] Art Bell:  
+After all, we're paying for their space program and largely ignoring our own.
+
+[02:59:44] Caller 30 (Jeffrey):  
+Mm-hmm.
+
+[02:59:45] Art Bell:  
+We're paying to have their nukes taken apart.
 
 [02:59:49] Caller 30 (Jeffrey):  
 And well, we're a loving country. We got a lot to give. We're very sharing. You know.

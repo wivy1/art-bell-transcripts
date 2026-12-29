@@ -1367,7 +1367,13 @@ I'm not going to disagree with that. That's entirely plausible. Okay.
 And this, in a physical world, it appears linear. But in order to be able to travel on the wavefront of time, you have to step in between dimension into the zero point vacuum, and then you can travel forward and backwards.
 
 [01:25:53] Art Bell:  
-Zero point, tapping into hyperdimensional energy. There you go. Uh huh. All right. So I still want to know what happened.
+Zero point, tapping into hyperdimensional energy.
+
+[01:25:59] Augie Nost:  
+There you go.
+
+[01:26:00] Art Bell:  
+Uh huh. All right. So I still want to know what happened.
 
 [01:26:03] Augie Nost:  
 Well, when I sat there, I went into a meditative state.
