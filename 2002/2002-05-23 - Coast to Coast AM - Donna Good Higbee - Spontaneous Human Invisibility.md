@@ -905,7 +905,13 @@ Well, I used the technique for invisibility when I was a police officer, and for
 You're actually saying, you developed a technique, a way that you could at will or with some level of- How did you do it, sir?
 
 [01:32:17] Caller 5 (Ron):  
-Okay, how I started out is that years ago when I was just a kid, and I came across a book one time about how the ninjas, you know, the Japanese ninjas, they would have like this called was a cloak of invisibility, and where apparently their enemy couldn't see them. And I thought I could probably do that, and I used to just play around and just like putting myself into an altered state, and having like my friends and people not really see me, you know they would just look right past you. And like years, I just kind of like played it, played around with it, and then years later I got on a police permit. This was on a big city, and I thought, well, how can I use this a lot of my police work? Well, I practice projecting a lot of this when all when people would be making like drug deals on the street and stuff like that, and I would of course I'd be in full uniform, and I would have it where they would just see me as a regular person, and of course you know I would make an arrest and
+Okay, how I started out is that years ago when I was just a kid, and I came across a book one time about how the ninjas, you know, the Japanese ninjas, they would have like this called was a cloak of invisibility, and where apparently their enemy couldn't see them. And I thought I could probably do that, and I used to just play around and just like putting myself into an altered state, and having like my friends and people not really see me, you know they would just look right past you. And like years, I just kind of like played it, played around with it, and then years later I got on a police permit. This was on a big city.
+
+[01:33:03] Art Bell:  
+Mm-hmm.
+
+[01:33:04] Caller 5 (Ron):  
+And I thought, well, how can I use this a lot of my police work? Well, I practice projecting a lot of this when all when people would be making like drug deals on the street and stuff like that, and I would of course I'd be in full uniform, and I would have it where they would just see me as a regular person, and of course you know I would make an arrest and
 
 [01:33:29] Art Bell:  
 In other words, they didn't see you as a-

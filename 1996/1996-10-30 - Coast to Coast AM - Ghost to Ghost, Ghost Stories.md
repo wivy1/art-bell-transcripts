@@ -1381,7 +1381,13 @@ And it's really creepy. I thought, you know, okay, yeah, sure, but I've heard ab
 That is a- no. That's a remarkable story.
 
 [01:11:38] Caller 15:  
-Yeah, well, it's in the history books for many years. My mother had seen a couple of programs since this is Halloween week, and it's been shown on TV locally and also on some nationwide news.
+Yeah, well, it's-
+
+[01:11:38] Art Bell:  
+That really is.
+
+[01:11:39] Caller 15:  
+It's in the history books, from what I understand. My mother had seen a couple of programs since this is Halloween week, and it's been shown on TV locally and also on some nationwide news.
 
 [01:11:54] Art Bell:  
 Well, I really appreciate you're telling us the story. San Antonio, San Antonio is a very rich old history, so I am not surprised.

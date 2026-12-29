@@ -420,7 +420,13 @@ Good morning.
 Hi there.
 
 [00:35:39] Caller 5:  
-How are you doing? I'm glad that Angel show thrilled you.
+How are you doing?
+
+[00:35:41] Art Bell:  
+I'm-
+
+[00:35:41] Caller 5:  
+I'm glad that Angel show thrilled you.
 
 [00:35:45] Art Bell:  
 It did, yes.

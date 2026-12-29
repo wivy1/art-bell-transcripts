@@ -941,10 +941,10 @@ Exactly, and that's you know, here you have the Active Auroral, you know, High F
 Anything else, caller?
 
 [02:18:59] Caller 7 (Jim):  
-I was just wondering if that that specific frequency that I told you if that had anything any significance to you
+I was just wondering if that that specific frequency that I told you if that had anything any significance to-
 
 [02:19:05] Nicholas J. Begich:  
-Know when we get into that into that area. I'm I don't know that it would. I don't see where it would from what I've seen.
+You know, when we get into that, into that area. I'm I don't know that it would. I don't see where it would from what I've seen.
 
 [02:19:13] Art Bell:  
 All right, good. West of the Rockies, you're on the air with Dr. Nick Begich. Hi.

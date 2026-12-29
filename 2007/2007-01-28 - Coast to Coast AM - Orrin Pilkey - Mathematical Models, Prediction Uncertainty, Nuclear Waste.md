@@ -998,7 +998,13 @@ Yeah, good. The in putting it in a quick way, quantitative models answer the que
 If I was an attorney, doctor, and I had you on the stand, and I was on the side of trying to squash all of this global warming talk, I would I'd put you on the stand, and I wouldn't let you answer anything that I didn't want you to answer. I would just allow you to destroy the modeling being used by those promoting the concept that global warming is coming. And by the time I was done, I can assure you that you would destroy the whole concept of global warming without ever being able to say a word about your belief that it really is happening, despite the bad modeling.
 
 [02:04:16] Orrin Pilkey:  
-Not if I was a good witness. Not if I was a good witness. A good witness knows how to make sure that the attorneys don't hold complete sway. You know, you've got to, when you answer the question, you've got to put in the plug for qualitative modeling and put in the fact that you believe that global warming is happening, and global warming is a real hazard for our society and for the world. You know, so you're right. It on the stand, there's that tension between the outstanding attorney and often the scientist. This is not the scientist's field to be you know to be playing games, word games like the attorneys do, and oftentimes
+Not if I was a good witness. Not if I was a good witness. A good witness knows how to make sure that the attorneys don't hold complete sway. You know, you've got to, when you answer the question, you've got to put in the plug for qualitative modeling and put in the fact that
+
+[02:04:35] Art Bell:  
+Well, you can try.
+
+[02:04:36] Orrin Pilkey:  
+You believe that global warming is happening, and global warming is a real hazard for our society and for the world. You know, so you're right. It on the stand, there's that tension between the outstanding attorney and often the scientist. This is not the scientist's field to be you know to be playing games, word games like the attorneys do, and oftentimes
 
 [02:05:01] Art Bell:  
 And the politicians.

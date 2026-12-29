@@ -2000,7 +2000,13 @@ Uh huh. I wanted to ask you about the Oraibi rock, the Prophecy Rock.
 Mhm.
 
 [02:46:04] Caller 11:  
-I have in a book Meditations with the Hopi. Mhm. I have there's a couple of pictures. There's like a swastika and a sun type of thing, and then there seems to be like a dress or a woman's dress and a baseball cap kind of design.
+I have in a book Meditations with the Hopi.
+
+[02:46:07] Robert Ghost Wolf:  
+Mhm.
+
+[02:46:08] Caller 11:  
+I have there's a couple of pictures. There's like a swastika and a sun type of thing, and then there seems to be like a dress or a woman's dress and a baseball cap kind of design.
 
 [02:46:19] Robert Ghost Wolf:  
 Mhm.

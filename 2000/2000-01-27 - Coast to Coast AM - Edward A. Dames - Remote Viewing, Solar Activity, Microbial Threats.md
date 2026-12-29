@@ -215,7 +215,16 @@ But you don't necessarily know that there's a TV in the next room. I think it's 
 Well, I've come to the conclusion that dealing in the topics that I've been dealing in, these kinds of topics for years, has begun to open my. You know, I don't know. Maybe we have something like an appendix in our brain. You know, my brain appendix is opening, and I'm beginning to have new abilities, and it's merely, I think, because I've been dealing with these topics. I think that alone causes you to begin to be a receptor for these kinds of things. That's the only conclusion I've been able to come up with so far. But it's pretty weird, weird enough that I'm almost ready to go check it out. West of the Rockies, you're on the air. Hello.
 
 [00:28:56] Caller 3 (Greg):  
-Hey, Art, how you doing? All right. Hey, talk about synchronicity.
+Hey, Art, how you doing?
+
+[00:28:57] Art Bell:  
+All right.
+
+[00:28:58] Caller 3 (Greg):  
+Hey, talk about synchronicity.
+
+[00:29:00] Art Bell:  
+Mhm.
 
 [00:29:00] Caller 3 (Greg):  
 I can't believe that I got through. My name is Greg. I'm calling from Riverside.
@@ -236,7 +245,13 @@ Okay. Last night, I had a dream. I had the same dream four times in a row, the e
 I wouldn't even go to a movie that many times.
 
 [00:29:24] Caller 3 (Greg):  
-I know it was strange. You know, I'm 40. This has never happened to me before. So what was it? Okay, but after four times, I still can't recall the real exact details. Maybe if I was writing them down,
+I know it was strange. You know, I'm 40. This has never happened to me before.
+
+[00:29:29] Art Bell:  
+So what was it?
+
+[00:29:30] Caller 3 (Greg):  
+Okay, but after four times, I still can't recall the real exact details. Maybe if I was writing them down,
 
 [00:29:38] Art Bell:  
 Well, but there's two ways to do it. One is to write it down, and the other is to do what I've been doing. I probably should have been writing it down, but instead I tell my wife right away all the details, and you know, reciting that out loud causes me to remember it.

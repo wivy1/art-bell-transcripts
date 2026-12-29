@@ -1253,7 +1253,13 @@ Hi. Good evening, gentlemen. Happy Halloween.
 Ah, happy Halloween.
 
 [01:54:12] Caller 10:  
-I was just wondering to raise capital awareness and joint ventures. If Mr. Moller has talked to Paul MacCready of AeroVironment or Ballard Fuel Cell Technology to try to clean up the propulsion, and I also wondered if there's a possibility for promotional purposes if someone say like John Travolta, who's a Qantas spokesman, pilot, actor, could be utilized alongside with say various past famous astronauts and people like Lee Majors and say Jetsons animation to put some promotional hype for capital and weirdness.
+I was just wondering to raise capital awareness and joint ventures. If Mr. Moller has talked to Paul MacCready of AeroVironment or Ballard Fuel Cell Technology to try to clean up the propulsion, and I also wondered if there's a possibility for promotional purposes if someone say like John Travolta, who's a Qantas spokesman, pilot, actor, could be utilized alongside with say various past famous astronauts and-
+
+[01:54:39] Art Bell:  
+Spokespeople.
+
+[01:54:39] Caller 10:  
+People like Lee Majors and say Jetsons animation to put some promotional hype for capital and awareness.
 
 [01:54:45] Art Bell:  
 All right. Well,

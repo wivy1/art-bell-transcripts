@@ -1508,7 +1508,7 @@ The cards are sometimes collectors' items, there- or they will be soon. They're 
 Really?
 
 [01:30:27] Harold Ort:  
-Yes, yes, it's incredible, and very honestly, they would have been good candidates for LPFM. My surveys have indicated that they probably- the ones that are, the pirates on shortwave, would more certainly have moved to a licensed low-power FM frequency.
+Yes, yes, it's incredible, and very honestly, they would have been good candidates for LPFM. My surveys have indicated that they probably- the ones that are, the pirates on shortwave, would more certainly have moved to a licensed low-power FM frequency here in the U.S.
 
 [01:30:45] Art Bell:  
 For those who have shortwave radios, a lot of action takes place around 6955, right?

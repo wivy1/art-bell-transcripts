@@ -955,7 +955,13 @@ So he'll take it, whatever it is, presidentially.
 Yeah.
 
 [01:12:58] Art Bell:  
-All right, that's the damnedest one I've had yet, but appreciate it. Uh huh. It's number twenty-four. Remember that number.
+All right, that's the damnedest one I've had yet, but appreciate it.
+
+[01:13:02] Caller 16 (James):  
+Uh huh.
+
+[01:13:02] Art Bell:  
+It's number twenty-four. Remember that number.
 
 [01:13:05] Caller 16 (James):  
 Okay.

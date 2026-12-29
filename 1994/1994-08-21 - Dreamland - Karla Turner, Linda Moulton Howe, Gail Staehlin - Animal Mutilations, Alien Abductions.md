@@ -706,7 +706,7 @@ All right, give me a good example. What makes you believe they are consummate li
 [00:52:38] Karla Turner:  
 Well, they have made over the years to particular individuals a number of very specific predictions or warnings or scenarios that have never come to pass. Sometimes small events that they predict in the beginning of a list of warnings or predictions will occur, which makes the person who's received this list of predictions very take the list at a very credible level and prepare for these other things to happen, and then they do not happen. Now this goes back to the '50s, early '50s, as far as reports of interactions and communications from these creatures.
 
-They also have given a number of contradictory explanations to various objectives for the same procedures are the same part of the agenda.
+They also have given a number of contradictory explanations to various abductees for the same procedures or the same part of the agenda.
 
 For instance, and as I talk about this in Taken, one woman was shown at one point during some of her encounters a cloned copy of her body. It was inert. Now, all this happens in a number of cases. Many people reported seeing inert human bodies, sometimes copies of themselves, sometimes not, just other bodies. And one case, Pat was told that these bodies were for the resurrection. Now, throughout Pat's experiences, a religious symbology was employed with her because it was- she had a very strong basic faith. Is-
 

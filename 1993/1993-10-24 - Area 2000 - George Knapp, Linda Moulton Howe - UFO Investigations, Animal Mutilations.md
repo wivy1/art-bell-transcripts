@@ -707,8 +707,8 @@ Budd Hopkins refers to these kinds of apocalyptic visions as alien editorials. H
 
 As for the ancient civilization, of course I've heard it. I wish I could answer your question about whether it's true or not, because it would answer a lot of the big theories in my head. I just don't know.
 
-[01:10:51] Caller 4:  
-Experience the atmosphere is now hostile to them, and they'll be suited when they come back. But nothing like the cosmonaut or an astronaut or underwater, anything like that.
+[01:10:49] Caller 4:  
+Well, I understand from experience the atmosphere is now hostile to them, and they'll be suited when they come back. But nothing like the cosmonaut or an astronaut or underwater, anything like that.
 
 [01:11:00] George Knapp:  
 Well, you know what we're what we've been hearing, and I think what I discussed last week, Art, is that again and again there seems to be some kind of a growing sense of urgency as I travel around the country and speaking not only to researchers but just members of general public, abductees are getting messages. Regular people have got a real uneasy sense that something is happening. Clearly, there are changes occurring in our planet. The crop circles. People like Colin Andrews, who are doing research on that, feel that whatever

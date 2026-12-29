@@ -2061,7 +2061,13 @@ Well, I mean, certainly Christopher's point is valid in terms of the possibility
 Well, can I ask you this? Is there any specialized frequency that you're using that's say higher or lower frequency? Which do you think would be better, like the lower- lowest frequency?
 
 [02:08:00] Art Bell:  
-Oh, hydrogen is the answer. Uh huh. Tell them about that, Seth.
+Oh, hydrogen is the answer.
+
+[02:08:02] Caller 2 (Christopher):  
+Uh-huh.
+
+[02:08:03] Art Bell:  
+Tell them about that, Seth.
 
 [02:08:04] Seth Shostak:  
 Yeah. Well, Art's right. There's a natural sort of spot on the dial that happens to be a very good frequency, and it happens to be the frequency at which hydrogen gas, which is just sort of floating around between the stars in the universe emits its own natural radio static. It's at 1,420 megahertz on the dial, and it's a frequency that will be marked on everybody's radios, not just ours, but also the alien radio. Everybody will know about that particular frequency, so that may be a good hailing channel. And in fact, it turns out that at those frequencies, and by the way, those are microwave frequencies. Those are the same frequencies you use to heat up last week's turkey in the microwave. Those frequencies happen to correspond to the place in the radio dial where the universe is very, very quiet. So, and that makes it a good place to look, and that is indeed where we do look.

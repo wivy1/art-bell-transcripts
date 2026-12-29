@@ -641,7 +641,13 @@ Really, a skeptic is not so much as it's just a way of thinking.
 A way of thinking.
 
 [00:47:30] Michael Shermer:  
-Yeah, it's a scientific way of thinking. Just looking for the evidence, checking to see what's the quality of the evidence, how sound is the logic and rationality behind a particular claim. You can't just be a skeptic because it depends on the claim being made. There are people who claim that the Holocaust never happened, and they're Holocaust skeptics. And I investigated that and ended up becoming a skeptic of the skeptics instead of the claims.
+Yeah, it's a scientific way of thinking. Just looking for the evidence, checking to see what's the quality of the evidence, how sound is the logic and rationality behind a particular claim.
+
+[00:47:40] Art Bell:  
+Hmm.
+
+[00:47:41] Michael Shermer:  
+You're not just- you can't just be a skeptic because it depends on the claim being made. There are people who claim that the Holocaust never happened, and they're Holocaust skeptics. And I investigated that and ended up becoming a skeptic of the skeptics instead of the claims.
 
 [00:47:58] Art Bell:  
 Have you investigated the 9/11 event?
@@ -722,10 +728,16 @@ But Doctor, surely we do not understand everything about the human brain yet. We
 Yes.
 
 [00:54:14] Art Bell:  
-Right. So doesn't it stand to reason that perhaps there are people scattered among the frauds out there who really have developed a portion of their brain that we don't know anything about yet, and are able to do things like predict events or look or take remote viewing, for example, something that apparently most people have a discipline to. Have you looked at remote viewing? It's very
+Right. So doesn't it stand to reason that perhaps there are people scattered among the frauds out there who really have developed a portion of their brain that we don't know anything about yet, and are able to do things like predict events or look or take remote viewing, for example, something that apparently most people have a discipline to. Have you looked at remote viewing? It's very interesting.
 
 [00:54:41] Michael Shermer:  
-Interesting. Yeah, I took a course in it, and I taped the whole show on it and so on. Okay, the first part of your statement was correct. There's a lot we don't know about the human brain and the mind, and what is mind and how to where is consciousness located? Where is the sense of self located? Things like this.
+Yeah, I took a course in it, and
+
+[00:54:43] Art Bell:  
+Oh.
+
+[00:54:43] Michael Shermer:  
+I taped the whole show on it and so on. Okay, the first part of your statement was correct. There's a lot we don't know about the human brain and the mind, and what is mind and how to where is consciousness located? Where is the sense of self located? Things like this.
 
 [00:54:57] Art Bell:  
 Yes,
@@ -1133,7 +1145,13 @@ Yeah, but that something or another is so radically different than the God we wo
 Yes,
 
 [01:17:22] Michael Shermer:  
-What it is is again that's just an explanation for something. Most, let's say, let's just take modern Americans. You know, do they go to church on Sunday in order to hear a sermon about the origins of life? No, they go for the social aspects, the music, the culture. Their friends are there, a little moral uplift. That's it, huh? Just sermons, homilies for the children.
+What it is is again that's just an explanation for something. Most, let's say, let's just take modern Americans. You know, do they go to church on Sunday in order to hear a sermon about the origins of life? No, they go for the social aspects, the music, the culture. Their friends are there, a little moral uplift and
+
+[01:17:39] Art Bell:  
+That's it, huh? Just sort of a-
+
+[01:17:40] Michael Shermer:  
+Moral homilies for the children.
 
 [01:17:43] Art Bell:  
 Sort of a nice tea party for everybody.

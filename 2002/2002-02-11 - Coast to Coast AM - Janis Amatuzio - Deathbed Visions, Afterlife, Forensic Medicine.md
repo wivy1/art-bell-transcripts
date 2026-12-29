@@ -68,7 +68,13 @@ And I gave some thought to that, and I think that evolution, human evolution its
 Well, okay then. Okay then. Let's go with that for a second. If the factors that influence evolution have changed, then in what way do you see us evolving?
 
 [00:22:07] Caller 1 (Brandy):  
-Well, here's where here's this is juicy. You're gonna love this. Here's what I think. What may happen 5 or 10 generations from now in the Western world, we may have like two classes of humans. No. We'll have smart, beautiful people, and stupid, ugly people.
+Well, here's where here's this is juicy. You're gonna love this. Here's what I think. What may happen 5 or 10 generations from now in the Western world, we may have like two classes of humans.
+
+[00:22:20] Art Bell:  
+No.
+
+[00:22:21] Caller 1 (Brandy):  
+We'll have smart, beautiful people, and stupid, ugly people.
 
 [00:22:26] Art Bell:  
 Oh well, they'd be the poor ones then, right?

@@ -1088,13 +1088,13 @@ Right.
 Spying is still going on. Submarines are still capable of launching against us.
 
 [01:47:59] Jim Marrs:  
-Well, also consider this: at the height of the Cold War, the Soviet people, the people over in Russia, they only had to really worry about one intelligence outfit, and that was the KGB. Okay. Today, in the United States of America, that claims to be free and democratic, with no war going on and not even a Cold War, there are more than 22 intelligence agencies. 22. 22.
+Well, also consider this: at the height of the Cold War, the Soviet people, the people over in Russia, they only had to really worry about one intelligence outfit, and that was the KGB. Okay. Today, in the United States of America, that claims to be free and democratic, with no war going on and not even a Cold War, there are more than 22 secret intelligence agencies.
 
-[01:48:32] Art Bell:  
-22.
+[01:48:30] Art Bell:  
+22. 22.
 
-[01:48:32] Jim Marrs:  
-And some of them so deep and dark that you know, even the guy in the desk next to him doesn't know what's going on.
+[01:48:33] Jim Marrs:  
+22. And some of them so deep and dark that you know, even the guy in the desk next to him doesn't know what's going on.
 
 [01:48:40] Art Bell:  
 It's not even real possible to follow the money. You know, they say follow the money, but the money is so black, so dark.
@@ -2054,7 +2054,13 @@ Some of it came from Star Trek.
 And that's how they acquired the names. Enterprise. Enterprise, right? But Jim, I had a question for you, if I may. What's your take on hypnotic regression? Do you think it works? And I also want to ask you about implants.
 
 [02:52:42] Jim Marrs:  
-No, wait a minute. I'm fading fast here. Yeah, one of the one question here. When you say hypnotic regression, are you talking about using hypnosis to bring back abduction experiences, or are you talking about regression where you regress them back to another lifetime?
+No, wait a minute. I'm fading fast here.
+
+[02:52:45] Art Bell:  
+Yeah, one at a time.
+
+[02:52:46] Jim Marrs:  
+Let's take just one question here. When you say hypnotic regression, are you talking about using hypnosis to bring back abduction experiences, or are you talking about regression where you regress them back to another lifetime?
 
 [02:52:58] Caller 16 (Jeff):  
 Right? Hypnosis to bring back abduction experiences.

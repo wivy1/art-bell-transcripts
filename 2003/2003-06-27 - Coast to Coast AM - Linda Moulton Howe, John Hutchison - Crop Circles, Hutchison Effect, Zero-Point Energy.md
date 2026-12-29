@@ -2206,10 +2206,10 @@ He was ridiculed the same way too,
 Very much so. And that was my point. Even though that we've got so much from him, you know, he was extremely ridiculed. And so I just one of the ways of ending that type of thing. And I was just wondering if it would be possible if you did any type of workshops or started some type of a network where if you could give engineers, you know, I'm not talking just anybody, but you know, basically electrical engineers or anybody who you felt comfortable enough with, kind of like a shopping list of how to reproduce the effect, even if it's just small small types of effects. Would you be open to doing anything like that? And where could we, you know, get a hold of you? I mean, I go to the, you know, your zero point, your `rumormillnews.com`.
 
 [02:15:57] John Hutchison:  
-Oh, with the
+Oh, with the video?
 
 [02:15:58] Caller 1:  
-Video, and I try and follow up there as well as you know whenever you have any shows on or whatnot.
+And I try and follow up there as well as you know whenever you have any shows on or whatnot.
 
 [02:16:03] Art Bell:  
 All right, John, that's a worthwhile question. In other words, why not go out and educate people of science to the degree that they can at least plow into an experiment that will cause their eyes to pop open?

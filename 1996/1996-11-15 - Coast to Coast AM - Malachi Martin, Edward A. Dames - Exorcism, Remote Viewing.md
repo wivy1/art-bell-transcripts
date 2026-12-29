@@ -840,10 +840,16 @@ Yes.
 And as you well know, and that is one that kind of behavioral change is a red flag. Something has happened.
 
 [01:05:24] Malachi Martin:  
-Yes, that's right. Something has happened. All right. Have you identified what that happening was? What did happen? Or have you any? Yes, yes,
+Yes, that's right. Something has happened. All right. Have you identified what that happening was? What did happen? Or have you any-
 
-[01:05:33] Edward A. Dames:  
-We studied it actually, and it it in in the terms of basic psychology one and one, the hook has been the hook is in the individual's ego. Ego has completely been hooked, and the psyche is is the hook is in the ego, and the psyche is being pulled along, led.
+[01:05:32] Edward A. Dames:  
+Yes, yes, we studied it actually, and it it in in the terms of basic psychology 101,
+
+[01:05:41] Malachi Martin:  
+Yes.
+
+[01:05:42] Edward A. Dames:  
+The hook has been the hook is in the individual's ego. Ego has completely been hooked, and the psyche is is the hook is in the ego, and the psyche is being pulled along, led.
 
 [01:05:55] Malachi Martin:  
 It's entailed. Yep, it's entailed, as we say.

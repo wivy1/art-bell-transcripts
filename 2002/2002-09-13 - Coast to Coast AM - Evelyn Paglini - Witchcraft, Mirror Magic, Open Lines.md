@@ -2291,7 +2291,13 @@ Yes.
 Okay, well that's crime.
 
 [02:43:53] Caller 15 (Barbara):  
-And I am quite afraid of him, and I don't know what to do,
+And I am quite afraid of him, and-
+
+[02:43:57] Art Bell:  
+What he can do.
+
+[02:43:57] Caller 15 (Barbara):  
+I don't know what to do.
 
 [02:43:59] Art Bell:  
 Evelyn.

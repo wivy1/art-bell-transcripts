@@ -425,10 +425,10 @@ A couple of days ago.
 I've seen that. But was that actually true?
 
 [00:21:15] Art Bell:  
-Well, I could I could say something humorous and say if Dan Rather said it, it must. Was he the
+Well, I could I could say something humorous and say if Dan Rather said it, it must...
 
 [00:21:21] Stan Johnson:  
-One that?
+Was he the one that-
 
 [00:21:23] Art Bell:  
 Dan Rather, who reported it.

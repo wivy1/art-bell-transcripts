@@ -242,7 +242,13 @@ Okay,
 And we entered with the assistance of the Kurds, with the Kurdish people that live
 
 [00:41:05] Art Bell:  
-Right. Well, you said you were in the north, so that would have. You said you were in the north, so that would have been my guess.
+Right. Well, you said you were in the north, so that would have-
+
+[00:41:08] Charles Faddis:  
+Right.
+
+[00:41:08] Art Bell:  
+You said you were in the north, so that would have been my guess.
 
 [00:41:09] Charles Faddis:  
 So we went in and worked with the Kurds. You know, that gives us, if you will, some sort of base of operations. It gives us allies. It gives us people to help us with security, that kind of stuff.

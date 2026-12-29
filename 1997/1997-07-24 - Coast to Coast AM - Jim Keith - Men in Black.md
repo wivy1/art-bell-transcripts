@@ -1990,19 +1990,25 @@ No, they probably wanted a big trial.
 Right.
 
 [02:31:07] Art Bell:  
-You know, they probably wanted a big trial. So, but still, it came down very oddly, don't you think? Oh, and kind of, it. It's almost like you said a moment ago. It still hasn't been explained what
+You know, they probably wanted a big trial. So, but still, it came down very oddly, don't you think?
 
-[02:31:20] Caller 23:  
-Happened in the first couple of hours after
+[02:31:13] Caller 23:  
+Oh, incredibly. Like you said a moment ago, it still hasn't been explained what happened in the first couple of hours after the standoff was in the, you know, the 18 blocks.
 
-[02:31:22] Art Bell:  
-The standoff was. In the 18 blocks. I mean, I was watching it on CNN, and I heard the reports as they came in. Now, when it's breaking news, I sit down and park myself in front of breaking news. Sure.
+[02:31:25] Art Bell:  
+I mean, I was watching it on CNN, and I heard the reports as they came in. Now, when it's breaking news, I sit down and park myself in front of breaking news.
 
-[02:31:32] Caller 23:  
-Unfortunately, I was asleep at that time preparing for your show. Let's go ahead.
+[02:31:31] Caller 23:  
+Sure. Unfortunately, I was asleep at that time preparing for your show. But go ahead.
 
 [02:31:34] Art Bell:  
-Yeah. Well, I'm sucked into it. Go ahead. Breaking news. Everything around stops. We all sit down. We watch whatever's going on. I'm a junkie. Of course, the news. So anyway, the whole thing was strange.
+Yeah. Well, I'm sucked into it.
+
+[02:31:36] Caller 23:  
+Go ahead.
+
+[02:31:37] Art Bell:  
+Breaking news. Everything around stops. We all sit down. We watch whatever's going on. I'm a junkie. Of course, the news. So anyway, the whole thing was strange.
 
 [02:31:48] Caller 23:  
 Absolutely.

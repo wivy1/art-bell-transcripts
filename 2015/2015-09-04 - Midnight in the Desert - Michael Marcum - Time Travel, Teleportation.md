@@ -2322,10 +2322,16 @@ Yeah, yeah, that was going to be my question because you guys went to break, and
 So your whole call is now useless. Or do you have a do you have another question?
 
 [02:26:33] Caller 12 (Kenny):  
-I have a request. I do definitely have a request. Okay. Is there a way that you can come up with a compilation of all the times JC called you and put it on as a tribute? Because that guy was awesome. I
+I have a request. I do definitely have a request.
+
+[02:26:36] Art Bell:  
+Okay.
+
+[02:26:37] Caller 12 (Kenny):  
+Is there a way that you can come up with a compilation of all the times JC called you and put it on as a tribute? Because that guy was awesome.
 
 [02:26:47] Art Bell:  
-Mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I shouldn't say it because JC. I don't know where JC is. He may be.
+I mean, okay. Well, maybe like a thank you, like a memorial, because I think he's well. You know, I shouldn't say it because JC. I don't know where JC is. He may be.
 
 [02:27:00] Michael Marcum:  
 Yeah, I heard he was. I never listened to the show before yesterday, and I heard he was like some legendary heckler. So,

@@ -1161,6 +1161,12 @@ It validated my experiences and gave me courage to explore it even more.
 [01:37:14] Caller 2:  
 I completely understand where you're coming from there. I had a similar experience. I found the books myself as a young lad. It's almost 30 years ago now, and it definitely does change your entire outlook on life.
 
+[01:37:31] Art Bell:  
+Course it does.
+
+[01:37:31] Caller 2:  
+And-
+
 [01:37:32] Albert Taylor:  
 Definitely, and I love the contrast. Robert approached this phenomenon very scientifically. Did an admirable job, and the Monroe Institute is still carrying on his research at this point.
 

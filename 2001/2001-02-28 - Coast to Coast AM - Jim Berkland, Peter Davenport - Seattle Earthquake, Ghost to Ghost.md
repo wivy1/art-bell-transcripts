@@ -491,7 +491,13 @@ Yeah, came again, real real bright, and then it just died. So I'm laying there i
 Sure.
 
 [00:30:47] Mark Schwab:  
-So I roll over, shut my eyes, and then had them shut for about 15 seconds, and I will go to my grave, swearing the footsteps I heard in the hallway heard somebody walk into the bedroom and walk right up to the bed so close to it that I could have like reached out and grabbed them. Opened my eyes. There's nobody there. Throw on the light. Grab an iron because it was the only thing I could find in the bedroom that resembled a weapon. Uh huh. Did a once over of the place. Couldn't find a soul. At that point, I didn't know what to do, so I just figured I got to get out of here. I got dressed, threw on my contact lenses, and like and basically ducked out the back door, got in the car, and left.
+So I roll over, shut my eyes, and then had them shut for about 15 seconds, and I will go to my grave, swearing the footsteps I heard in the hallway heard somebody walk into the bedroom and walk right up to the bed so close to it that I could have like reached out and grabbed them. Opened my eyes. There's nobody there. Throw on the light. Grab an iron because it was the only thing I could find in the bedroom that resembled a weapon.
+
+[00:31:15] Art Bell:  
+Uh-huh.
+
+[00:31:16] Mark Schwab:  
+Did a once-over of the place. Couldn't find a soul. At that point, I didn't know what to do, so I just figured I got to get out of here. I got dressed, threw on my contact lenses, and like and basically ducked out the back door, got in the car, and left.
 
 [00:31:30] Art Bell:  
 Uh-huh. And went what to a motel or something?

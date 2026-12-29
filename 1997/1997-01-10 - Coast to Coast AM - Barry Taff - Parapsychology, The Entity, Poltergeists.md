@@ -1063,7 +1063,13 @@ Now, what's interesting is that from a haunting perspective, haunting seems to a
 And it must build on itself. In other words, once something like that occurs, whatever level of anxiety you had just went through the roof.
 
 [01:35:54] Barry Taff:  
-Right. It's a feedback loop. It's like a- exactly, it's a closed loop that the anxiety and the stress creates more, perhaps adrenaline in the body, which then pumps this thing out even further. But again, that's assuming it's poltergeist, it's a psychokinetic phenomena. If the house is still affected, which certainly there's a suggestion that it is, what's there? I mean, is this like a psychovirus where it infects the environment energetically? You come in the environment, and if you're susceptible, it alters you in some way, and then you carry it with you and propagate it in another location.
+Right. It's a feedback loop. It's like a-
+
+[01:35:56] Art Bell:  
+Exactly.
+
+[01:35:57] Barry Taff:  
+It's a closed loop that the anxiety and the stress creates more, perhaps adrenaline in the body, which then pumps this thing out even further. But again, that's assuming it's poltergeist, it's a psychokinetic phenomena. If the house is still affected, which certainly there's a suggestion that it is, what's there? I mean, is this like a psychovirus where it infects the environment energetically? You come in the environment, and if you're susceptible, it alters you in some way, and then you carry it with you and propagate it in another location.
 
 [01:36:27] Art Bell:  
 What is your best guess? The monster from the id creating all of this around somebody, or something external?

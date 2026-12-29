@@ -1111,17 +1111,17 @@ You talk about San Francisco and Los Angeles, two areas listening to us right no
 [01:54:51] Sean David Morton:  
 The big quake that we're going to have is going to be a 7 or, I would say, in the 6.8 to 7.1 range is going to be in the Barstow area, and we're tracking that quake for June through July.
 
-[01:55:02] Art Bell:  
-Barstow.
+[01:55:01] Art Bell:  
+Barstow. Barstow.
 
-[01:55:02] Sean David Morton:  
-Barstow. Yeah, it's the land.
+[01:55:03] Sean David Morton:  
+Yeah, it's the land- it's the Barstow gap.
 
 [01:55:04] Art Bell:  
-It's wonderful. That's yeah, great.
+Wonderful. That's right. Yeah, great. That's just great.
 
-[01:55:06] Sean David Morton:  
-Yeah, it's just that area that opened up with Landers back in '92, and then we had the Hector Mine quake, which was the real mysterious one that the military is dropping all kinds of bombs on that then hit in October of '99.
+[01:55:07] Sean David Morton:  
+That area that got- that opened up with Landers back in '92, and then we had the Hector Mine quake, which was the real mysterious one that the military is dropping all kinds of bombs on that then hit in October of '99.
 
 [01:55:19] Art Bell:  
 Barstow's just over the hill.

@@ -1159,7 +1159,13 @@ Ready to go. So, I mean, could that have been? We humans tend to think of that k
 Yeah.
 
 [01:09:41] Art Bell:  
-And a reason, definitely, perhaps, definitely, perhaps there's a definitely, perhaps for aliens to say, all right, there's one we need to go check out because I mean that's when we started getting all these UFO sightings.
+And a reason, definitely, perhaps, definitely, perhaps there's a definitely, perhaps for aliens to say, all right, there's one we need to go check out because-
+
+[01:09:51] David Darling:  
+Yeah.
+
+[01:09:51] Art Bell:  
+I mean that's when we started getting all these UFO sightings.
 
 [01:09:55] David Darling:  
 Yeah, yeah, that's one explanation for it. The other, of course, is that people were spooked at the time. They were expecting you know the Russians to be lobbing missiles over at any moment, and we're looking up at the skies in a kind of worried fashion.

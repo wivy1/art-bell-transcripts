@@ -1700,7 +1700,13 @@ Window will close if they cannot dem- if they continue to demonstrate what we di
 That's the end game. I think for us, more- even more important than who they are is who we are.
 
 [01:57:10] Edward A. Dames:  
-Yes, that's what's important to us. Yes, and I and Jacques Vallée, ironically, because I say ironically, because Close Encounters of the Third Kind has a model for him. This professor Truffaut, I think his name was a François Truffaut, was actually modeled after Jacques Vallée, and Vallée also happens to be on the science advisory board for NIDS, and NIDS is in possession of this particular target area right now. In possession, loosely. So it's a very, very interesting idea. Very interesting indeed. They need to act.
+Yes, that's what's important to us. Yes, and I and Jacques Vallée, ironically, because I say ironically, because Close Encounters of the Third Kind has a model for him. This professor Truffaut, I think his name was a François Truffaut, was actually modeled after Jacques Vallée, and Vallée also happens to be on the science advisory board for NIDS, and NIDS is in possession of this particular target area right now.
+
+[01:57:37] Art Bell:  
+I know.
+
+[01:57:37] Edward A. Dames:  
+I use possession loosely. So it's a very, very interesting idea. Very interesting indeed. They need to act.
 
 [01:57:46] Art Bell:  
 Wow.
@@ -1955,7 +1961,13 @@ Depending on where it hit.
 And you were talking about this at a time when nobody else was. The audience ought to note that and remember it because I sure do.
 
 [02:15:04] Edward A. Dames:  
-Well, you know, I've stuck my neck out a lot on this kind of thing, and it's a difficult thing. Do you, where in terms of responsibility? Okay, in having- being armed and please, all of you people who want to invest the time and the money to learn technical remote viewing, please take note. There is a responsibility to be had with knowledge.
+Well, you know, I've stuck my neck out a lot on this kind of thing,
+
+[02:15:08] Art Bell:  
+I know. I know.
+
+[02:15:09] Edward A. Dames:  
+And it's a difficult thing. Do you, where in terms of responsibility? Okay, in having- being armed and please, all of you people who want to invest the time and the money to learn technical remote viewing, please take note. There is a responsibility to be had with knowledge.
 
 [02:15:29] Art Bell:  
 Obviously.
@@ -2450,7 +2462,13 @@ No, I disagree.
 Oh, really?
 
 [02:49:15] Edward A. Dames:  
-Absolutely. All those are ideas associated with human religion, and that has not- Our- we're so far away from our souls, and in fact, mankind instead of rising above our animal natures, we've allowed ourselves to be dragged down by them. I don't- No, no. The emotional meaning and value of that bond between a mother and an infant has no attachments in terms of mind to it. It just is, and it's square one, square one. Before all the meaning, for instance, you're talking about the Christian religion. What about the Islamic world and the Muslim world? What about them? Are they left out of this?
+Absolutely. All those are ideas associated with human religion, and that has not- Our- we're so far away from our souls, and in fact, mankind instead of rising above our animal natures, we've allowed ourselves to be dragged down by them.
+
+[02:49:30] Caller 6:  
+I don't think all of-
+
+[02:49:30] Edward A. Dames:  
+No, no. The emotional meaning and value of that bond between a mother and an infant has no attachments in terms of mind to it. It just is, and it's square one, square one. Before all the meaning, for instance, you're talking about the Christian religion. What about the Islamic world and the Muslim world? What about them? Are they left out of this?
 
 [02:49:59] Art Bell:  
 No. No, you know I can answer that just straight out. No, they're not. And I have always been lost when I've been told by people that they would be impossible. There are good people there and bad people there, as there are good and bad people here. I know a lot of really good Christians, and I know a lot of really bad Christians. And so, no, they're not left out, Ed.

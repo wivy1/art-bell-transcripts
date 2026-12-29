@@ -2071,7 +2071,7 @@ Not on purpose.
 Not on purpose.
 
 [02:37:25] Caller 11:  
-Right. I might be shown afterwards, but no, there is an intuition. If anybody has experienced, you know, things like synchronicity, like running into your friend at the train station that you haven't, some mysterious pull tells you to go there, and all you know, you don't know why, but you get there and there's your friend. I think everyone has experienced these coincidences and whatnot, but that's interesting. You guys don't don't see what I'm.
+Right. I might be shown afterwards, but no, there is an intuition. If anybody has experienced, you know, things like synchronicity, like running into your friend at the train station that you haven't, some mysterious pull tells you to go there, and all you know, you don't know why, but you get there and there's your friend. I think everyone has experienced these coincidences and whatnot, but that's interesting. You guys don't see what I'm getting at.
 
 [02:37:51] Art Bell:  
 Not yet, because you haven't formed it into a question they can answer.

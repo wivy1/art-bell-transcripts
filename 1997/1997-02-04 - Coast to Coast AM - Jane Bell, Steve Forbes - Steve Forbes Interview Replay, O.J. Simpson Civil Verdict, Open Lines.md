@@ -4323,7 +4323,7 @@ Right?
 Mm-hmm.
 
 [02:48:50] Art Bell:  
-And we're sort of like a balloon that goes, and some of our good weather escapes into space, and we get worse, and the weather worsens and worsens and worsens. And you've got to admit the weather's been getting worse, right?
+And we're sort of like a balloon. It goes, and some of our good weather escapes into space, and we get worse, and the weather worsens and worsens and worsens. And you've got to admit the weather's been getting worse, right?
 
 [02:49:02] Caller 65:  
 Yes.
@@ -5540,8 +5540,11 @@ Is there a lot of change?
 [03:32:06] Caller 85 (JT):  
 Ah, yeah, there is some changes. They changed some scenes in the beginning, and they inserted a few scenes as far as Jabba the Hutt's concerned.
 
+[03:32:14] Art Bell:  
+Hmm.
+
 [03:32:15] Caller 85 (JT):  
-Anyway, I don't want to ruin it for you.
+But anyway, I don't want to ruin it for you.
 
 [03:32:18] Art Bell:  
 All right.

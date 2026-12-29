@@ -931,10 +931,16 @@ Well, actually, the flu is most often transmitted by physical contact, by touchi
 So then you're really underscoring what Mr. Williams has been saying.
 
 [01:40:16] Caller 2:  
-Well, what I'm saying is an aerosol is a finely divided mist. It actually has a micron size in order to be considered to be an aerosol, and these aerosols can travel a distance of 7 to 12 feet, depending upon- That-
+Well, what I'm saying is an aerosol is a finely divided mist. It actually has a micron size in order to be considered to be an aerosol, and these aerosols can travel a distance of 7 to 12 feet, depending upon-
 
-[01:40:32] Art Bell:  
-In that- okay. In that sense, and in the confines of the definition you just gave us, is Ebola airborne?
+[01:40:31] Art Bell:  
+So in that- in that-
+
+[01:40:32] Caller 2:  
+Method of ejection.
+
+[01:40:33] Art Bell:  
+Okay. In that sense, and in the confines of the definition you just gave us, is Ebola airborne?
 
 [01:40:40] Caller 2:  
 From what I've heard you saying, okay, airborne is not the correct word.

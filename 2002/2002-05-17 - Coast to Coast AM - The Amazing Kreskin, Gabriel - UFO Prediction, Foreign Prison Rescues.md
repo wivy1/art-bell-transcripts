@@ -152,7 +152,13 @@ But you know, just saying history repeats itself isn't enough to put up $50,000.
 No, no. Well, the further reasons are that for that I really have to hold reserves until after this transpires, because and I will. I would like to be have you amongst the first to communicate the factors behind this? There's far more to this than just the sightings. Far more to this than just the sightings, and I. Oh no, no, no! I want to say because I'm not interested.
 
 [00:15:12] Art Bell:  
-Oh come on now, wait! Panic! Panic! More, please. There is more to this than the sightings. Now, and then, you say something about not wanting to create panic. All right, now that carries with it the weight of contact. Yes.
+Oh come on now, wait! Panic! Panic! More, please. There is more to this than the sightings. Now,
+
+[00:15:22] The Amazing Kreskin:  
+There's a message to the world.
+
+[00:15:22] Art Bell:  
+And then, and then, and then you say something about not wanting to create panic. All right, now that carries with it the weight of contact. Yes.
 
 [00:15:34] The Amazing Kreskin:  
 No.

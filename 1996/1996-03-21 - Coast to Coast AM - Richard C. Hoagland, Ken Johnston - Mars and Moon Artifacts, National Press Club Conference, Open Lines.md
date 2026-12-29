@@ -1179,10 +1179,34 @@ And he made the statement that that recent work with radiometric and radioisotop
 Well, all I can say is if man and dinosaur were created together, and there's evidence that
 
 [01:54:03] Caller 2:  
-Oh, it's all over the
+Oh, it's all over the place.
 
-[01:54:04] Art Bell:  
-Place. Sure, that they were here. The thing is this. Then, sir, pause a moment, please. Man must have felt as a mouse feels to a cat.
+[01:54:05] Art Bell:  
+Sure,
+
+[01:54:05] Caller 2:  
+Yeah.
+
+[01:54:05] Art Bell:  
+That they were here.
+
+[01:54:06] Caller 2:  
+The thing is this.
+
+[01:54:07] Art Bell:  
+Then, sir,
+
+[01:54:08] Caller 2:  
+Again,
+
+[01:54:08] Art Bell:  
+Pause a moment, please.
+
+[01:54:10] Caller 2:  
+Yes.
+
+[01:54:11] Art Bell:  
+Man must have felt as a mouse feels to a cat.
 
 [01:54:18] Caller 2:  
 Well, not necessarily, because the Bible says that in the beginning, before things went awry, that there was no discord between man and nature. That only became after mankind fell.

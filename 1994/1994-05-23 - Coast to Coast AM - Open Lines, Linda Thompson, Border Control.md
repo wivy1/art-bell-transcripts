@@ -3201,7 +3201,7 @@ Well, if I had that, if I had the basic amount of income that I have here in the
 Well, sure, yeah, that's
 
 [02:14:23] Caller 41 (Sean):  
-A lot.
+Live a lot better.
 
 [02:14:23] Art Bell:  
 That's true, but if wishes were fishes, I mean, you wouldn't. You know, the jobs there are not as plentiful as they are here. Nobody, you have not noticed, Sean. Too many people breaking out of the United States and running across the border into the middle of traffic in Mexico to get entrance.

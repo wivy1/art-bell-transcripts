@@ -1234,7 +1234,7 @@ I am also glad that you're back home. We really missed you, and even though, lik
 Boy, did I find that out! Yikes.
 
 [01:36:18] Caller 29 (Susan):  
-We're all connected. It's that you know that quantum physics thing. I think. Anyway, my prediction is, it's kind of strange, but I think that generally 2007 is going to be the year of the heavens. 2007, the year of the heavens, and one prediction concerning that, I see fireballs coming down on the earth, and I don't know what they are. I don't know what kind of fireballs they are, but I don't know if they're weapons. I don't know if they're debris. I don't know if something's exploded. But
+We're all connected. It's that you know that quantum physics thing. I think. Anyway, my prediction is, it's kind of strange, but I think that generally 2007 is going to be the year of the heavens. 2007, the year of the heavens, and one prediction concerning that, I see fireballs coming down on the earth, and I don't know what they are. I don't know what kind of fireballs they are, but I don't know if they're weapons. I don't know if they're debris. I don't know if something's exploded. But they do a lot of dam-
 
 [01:36:57] Art Bell:  
 Well, whatever they are, it doesn't sound good.

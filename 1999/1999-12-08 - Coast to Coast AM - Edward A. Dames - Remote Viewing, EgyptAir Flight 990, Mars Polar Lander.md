@@ -1184,10 +1184,16 @@ It's... Oh, it's ancient.
 Yes, very ancient. Anyway, these machines are let's say assigned to protect this area. Not necessarily protect, but escort vehicles. When a certain type of machine comes in the Martian atmosphere, these vehicles rise up and escort it down. So, I'll get. Let me get technical just for a moment. Sure. There's a certain type of vehicle that occasionally enters the Martian atmosphere. It projects a neutrino beam down into the surface, down into the planet. If you think of a radar corner reflector, there's sort of a reflector that reflects back in response to this neutrino beam. A glide path, like a Loren for a commercial airliner that we have these days and times. Sure. It reflects back a glide path. This machine rides this glide path down to the interior of the planet, but there's at least one type of vehicle, this sand dollar shaped, very large thing that rises up, and it's actually an emergency type of a vehicle. If anything goes wrong with its inbound vehicle, this emergency vehicle is there to assist.
 
 [01:26:37] Art Bell:  
-So it's like an automated response.
+So it's like an automated response, almost.
 
 [01:26:39] Edward A. Dames:  
-Yes, yes it is. Uh huh. So now, what happened to the Russian Phobos 2 probe was this sand dollar type of vehicle that that is sitting in the sand and in Mars in that zone. When Phobos 2 passed overhead in its orbit, this sand dollar sentient rose up to greet it and physically came in contact with it and mangled it like an untrained bird dog would to a duck or something like that. Very much like that. So very Ray Bradbury ish, but unfortunately, that's what the entire military team came up with when we targeted that area. There
+Yes, yes it is. Uh huh.
+
+[01:26:41] Art Bell:  
+So-
+
+[01:26:42] Edward A. Dames:  
+Now, what happened to the Russian Phobos 2 probe was this sand dollar type of vehicle that that is sitting in the sand and in Mars in that zone. When Phobos 2 passed overhead in its orbit, this sand dollar sentient rose up to greet it and physically came in contact with it and mangled it like an untrained bird dog would to a duck or something like that. Very much like that. So very Ray Bradbury ish, but unfortunately, that's what the entire military team came up with when we targeted that area. There
 
 [01:27:25] Art Bell:  
 You are, caller.

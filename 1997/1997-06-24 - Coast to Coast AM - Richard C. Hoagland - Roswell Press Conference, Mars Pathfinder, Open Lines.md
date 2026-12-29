@@ -1750,10 +1750,10 @@ Oh yes,
 Yes. Well, I called CFUN and talked to their program director, and he said he did call and talk to your people, and he asked me to please call you and announce on the air that it's not true as far as CFUN is concerned, to let you know that you're extremely popular up here. I'm sure they got a lot of phone calls, and they are now starting your show at 10 o'clock.
 
 [02:08:11] Art Bell:  
-Oh, they are. Mm-hmm.
+Oh, they are?
 
-[02:08:13] Caller 25 (Juanita):  
-They are ran a little blurb on their radio that due to the demand, they're starting you at 10.
+[02:08:12] Caller 25 (Juanita):  
+Mm-hmm. They- they, uh, ran a little blurb on their radio that due to the demand, they're starting you at 10.
 
 [02:08:21] Art Bell:  
 Well, thank you, thank you, thank you, CFUN.

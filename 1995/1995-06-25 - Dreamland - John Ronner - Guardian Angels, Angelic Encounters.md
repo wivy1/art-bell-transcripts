@@ -692,7 +692,7 @@ Where are you calling from?
 San Diego.
 
 [01:14:05] Art Bell:  
-San Diego.
+San Diego. Okay.
 
 [01:14:06] Caller 2:  
 Yes. What brought you to studying angels, and what is your belief in a supreme being?

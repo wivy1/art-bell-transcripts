@@ -905,10 +905,10 @@ Okay. Have you ever felt a tug on the line, and if you did, what would you do?
 Well, I don't have a hook on it. There's just a large. There's a 1-pound weight.
 
 [00:27:20] Art Bell:  
-Yeah, but she's saying if something obviously was pulling on the
+Yeah, but she's saying if something obviously was pulling on the line -
 
-[00:27:23] Mel Waters:  
-Line, what would I do?
+[00:27:24] Mel Waters:  
+Um, what would I do?
 
 [00:27:27] Art Bell:  
 Yeah.

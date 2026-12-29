@@ -1742,10 +1742,16 @@ Hi, Art. You have a great show, Gerald. I think you're right on the money, and I
 Well, you know, the going back, we'll start with the middle class on its way out. Yeah, it is because when you know, growing up, and me being a kid, you know, my father may rest in peace. He raised seven children, and he was the only one working in the household. And as Art mentioned earlier about you know the fat times during you know post-World War II era, those days are gone. Two people could barely make it happen. You look at the debt levels now; they're astronomical. You have about each family is holding about $19,000 worth of debt. You know, so these things aren't going to get better. And as far as going bankrupt, yeah, it's really happening. You know, there was another kind of a report that wasn't put out that we didn't hear much about. It was the International Monetary Fund warning that the with the you know the United States, the IMF report showed that funding, for instance, of Social Security and Medicare would lead to a forty-seven. Now catch this number: $47 trillion shortage over the next 70 years, or 500% of the current gross domestic product. That's just in that area. And you look at the current budget deficit between the budget deficit and the trade deficit. What are we talking about? We're talking about $1 trillion of a $10 trillion economy. So I mean, these are real things. This is why we're saying when the Great Recession of 2007 hits, people are going to be blindsided by it.
 
 [02:16:11] Art Bell:  
-All right. And the second thing he was saying was that-is there really any way? I think he was saying this to win. In other words, we lose either way. Yeah, you lose. We're fighting terrorism, and we're losing our rights.
+All right. And the second thing he was saying was that-is there really any way? I think he was saying this to win. In other words, we lose either way.
+
+[02:16:19] Gerald Celente:  
+Yeah, you lose.
+
+[02:16:19] Art Bell:  
+We're fighting terrorism, and we're losing our rights.
 
 [02:16:22] Gerald Celente:  
-You're losing because look, take France. I mean, everybody hates the French, but the French used to get their subways, their metros, blown up all the time.
+We're losing because look, take France. I mean, everybody hates the French, but the French used to get their subways, their metros, blown up all the time.
 
 [02:16:32] Art Bell:  
 Yeah,

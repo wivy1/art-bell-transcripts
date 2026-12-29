@@ -24,7 +24,7 @@ Now, here's a story that should rock back any environmentalist. It really should
 Let's go to the lines. First-time caller line, Richard in New York. You are on the air. Hello.
 
 [00:10:33] Caller 1 (Richard):  
-Hey, Art. Couple of things. First of all, with the- that scares the hell out of me. I'm in your category. I'm not going to be around. Well, I don't know. Hopefully, I'll be around. But you know, if the fish are gone, that would mean the ocean's a kind of dead, right?
+Hey, Art. Couple of things. First of all, with the- that scares the hell out of me. I'm in your category. I'm not going to be around. Well, I don't know. Hopefully, I'll be around. But you know, if the fish are gone, that would mean the oceans are kind of dead, right?
 
 [00:10:48] Art Bell:  
 Kind of dead. Yeah.

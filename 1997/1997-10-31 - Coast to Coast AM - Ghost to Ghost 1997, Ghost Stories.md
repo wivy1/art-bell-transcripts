@@ -1711,7 +1711,13 @@ Just discovered your show about a week ago. It's very good. Like listening to it
 Thank you.
 
 [02:47:41] Caller 20 (Tom):  
-And my story starts in Flint, Michigan. Uh huh. I worked at a place called the Capitol Theatre. The old theater had a balcony, a covered-over orchestra pit.
+And my story starts in Flint, Michigan.
+
+[02:47:45] Art Bell:  
+Uh-huh.
+
+[02:47:45] Caller 20 (Tom):  
+Worked at a place called the Capitol Theatre. The old theater had a balcony, a covered-over orchestra pit.
 
 [02:47:50] Art Bell:  
 Right.

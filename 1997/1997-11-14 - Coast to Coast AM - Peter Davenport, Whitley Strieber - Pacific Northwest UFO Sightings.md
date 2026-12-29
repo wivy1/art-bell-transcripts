@@ -283,10 +283,7 @@ What did he do?
 What did he say? I mean-
 
 [00:16:10] Whitley Strieber:  
-He said-
-
-[00:16:12] Whitley Strieber:  
-He said, "It's moving," and then he laughed and said, "It's alive." And I thought to myself, but it's in my ear. And I have to tell you right now, as I talk to you, the object has returned to where it was. The suture is healed, and the object feels precisely like it did before.
+He said- he said, "It's moving," and then he laughed and said, "It's alive." And I thought to myself, but it's in my ear. And I have to tell you right now, as I talk to you, the object has returned to where it was. The suture is healed, and the object feels precisely like it did before.
 
 [00:16:32] Art Bell:  
 Maybe where it wants to be.

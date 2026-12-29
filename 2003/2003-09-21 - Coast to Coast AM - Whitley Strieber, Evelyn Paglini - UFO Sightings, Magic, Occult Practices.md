@@ -1023,10 +1023,10 @@ Yes.
 And what you would use would be an essential oil of like attraction or come to me or compelling. And what you would do is because you don't have a particular person in mind, you just want to let's say open up the field and bring some in.
 
 [01:23:13] Art Bell:  
-I'd be careful about that, but I no let's assume that I mean we have
+I'd be careful about that, but I- no, let's assume that, I mean, we-
 
 [01:23:17] Evelyn Paglini:  
-A specific person.
+Oh, you have a specific person.
 
 [01:23:18] Art Bell:  
 Yeah, let's assume that you have a specific person.

@@ -2071,7 +2071,10 @@ Well, since you're unfamiliar with the structure, the genetic structure of this 
 Well, I'm not saying I'm not saying it's impossible. I'm just saying that's the one big difficulty I'm having.
 
 [02:31:30] Art Bell:  
-All right, yeah, but you seem to be. Where do I have to accept it?
+All right, yeah, but you seem to be-
+
+[02:31:30] Caller 1 (Calvin):  
+That's the one big hurdle I have to accept-
 
 [02:31:32] Art Bell:  
 I understand, sir. All right, thank you. You seem to be presupposing it's not human at all, or has any part of human in it. We'll be right back. I'm Art Bell, and my guest is Lloyd Pye. If you have questions, that's what we're here for. Pick up the telephone, call us.

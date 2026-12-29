@@ -114,7 +114,13 @@ Nothing at all. Nothing at all. So I don't know what in the world it was, and I 
 Oh, my.
 
 [00:11:41] Jordan Maxwell:  
-So that was it. So we didn't have anything at all, and we were not able to take any pictures. And I'll tell you, I don't think that we were able- I don't think we would have been able to take pictures at all, because I suspect that we would not have been able to actually photograph these things because they, they, they, I believe they have the ability to mask themselves from a camera. So I don't think it would have done us any good if we had.
+So that was it. So we didn't have anything at all, and we were not able to take any pictures. And I'll tell you, I don't think that we were able- I don't think we would have been able to take pictures at all, because I suspect that we would not have been able to actually photograph these things because they, they, they, I believe they have the ability to mask themselves from a camera. So I don't think it would have done-
+
+[00:12:13] Art Bell:  
+All right.
+
+[00:12:13] Jordan Maxwell:  
+Us any good if we had've had-
 
 [00:12:15] Art Bell:  
 Jordan, what do you know about Area 51, aside from the sighting that you just had?

@@ -443,10 +443,10 @@ One out of seven Catholics surveyed nationwide say their faith has been shaken e
 NAACP joining a race discrimination class action suit against the Cracker Barrel restaurant chain. Suit alleges the restaurant engaged in a pattern of discrimination against black patrons in more than 200 cities. But a spokesman for Cracker Barrel is sharply denying the claim. This is USA Radio News.
 
 [00:48:17] Jason Walker:  
-Ohio Congressman James Traficant has been convicted of bribery and corruption. He faces up to 63 years in prison. A shark expert sustaining a serious injury after being bitten by a 350-pound bull shark during the filming of a Discovery Channel program off the coast of the Bahamas. Shark Research Institute executive director Marie Levine says that Dr. Erich Ritter was bitten in the calf. One
+Ohio Congressman James Traficant has been convicted of bribery and corruption. He faces up to 63 years in prison. A shark expert sustaining a serious injury after being bitten by a 350-pound bull shark during the filming of a Discovery Channel program off the coast of the Bahamas. Shark Research Institute executive director Marie Levine says that Dr. Erich Ritter was bitten in the calf.
 
 [00:48:41] Marie Levine:  
-Of the remoras that had been attached to a shark, they swim and ride on sharks. Darted away from the group of sharks and swam either between or right behind Erich's legs. And a bull shark followed the remora and just slammed into Erich's leg.
+One of the remoras that had been attached to a shark, they swim and ride on sharks. Darted away from the group of sharks and swam either between or right behind Erich's legs. And a bull shark followed the remora and just slammed into Erich's leg.
 
 [00:48:58] Jason Walker:  
 Gasoline prices still going up. National average for a gallon of regular rising another 4¢ this week. Nationwide now the average $1.41 a gallon. Jason Walker with news on the USA Radio Network.
@@ -1070,13 +1070,13 @@ Right.
 Which, in a way, worries me.
 
 [01:37:42] Sean David Morton:  
-Well, but remember,
+Well, but remember what they're doing.
 
 [01:37:43] Art Bell:  
-Maybe I should be comforted, but in a way it worries me because it means they've really reached the end of their line. Well, and
+Maybe I should be comforted, but in a way it worries me because it means they've really reached the end of their line.
 
 [01:37:54] Sean David Morton:  
-They're because they're using a group of people as a control. I can imagine that they probably ask the same question of 20 people.
+Well, and they're- because they're using a group of people as a control. I can imagine that they probably ask the same question of 20 people.
 
 [01:38:02] Art Bell:  
 Oh, I bet.
@@ -1115,7 +1115,7 @@ Right,
 And that the earth is a mechanism, is a living organic being, if you will, of which humanity makes up. Remember, I was talking about that there were six planetary chakras. That there was Lhasa, Tibet, Cairo, Egypt, Stonehenge, Machu Picchu, downtown Los Angeles, Osaka, Japan, were the six planetary chakras. But the seventh chakra of the world is the human mind, is what de Chardin called the noosphere, or quite possibly the Internet. All of the things that we're looking at now, the Internet,
 
 [01:40:15] Art Bell:  
-They may soon be one. The human mind and the Internet that would
+They may soon be one. The human mind and the Internet, that would be.
 
 [01:40:19] Sean David Morton:  
 Is linking the seventh chakra, and the way you behave directly on the planet, are you are punished by God in the Old Testament if you don't behave in a certain way by fires, floods, famines, earthquakes, natural catastrophes, which are then usually followed by either totalitarian governments or foreign invasions.
@@ -1592,7 +1592,13 @@ I'm sorry.
 I thought you might like to know.
 
 [02:19:56] Sean David Morton:  
-I'm convinced that what they were doing here in California, and this was announced in '93 before the Northridge quake, they were doing something called Project Shockwave. And Shockwave was the U.S. Navy teamed up with the United States Geological Survey to bury a series of bombs in California to supposedly that created like 1.5 to 2.0 quakes. That then studied the, and this was in LA Times, all the various papers, to study the fault lines and various quake lines in California. And I'm convinced that the military, just like Bonnie, who you know who you had on the show, you know that they have earthquake inducement devices. And what they're in the process of doing in Afghanistan is that so much of that country is tunneled under because of their fight with the Russians that they're in the process now of collapsing miles of underground tunnels and chambers and
+I'm convinced that what they were doing here in California, and this was announced in '93 before the Northridge quake, they were doing something called Project Shockwave. And Shockwave was the U.S. Navy teamed up with the United States Geological Survey to bury a series of bombs in California to supposedly that created like 1.5 to 2.0 quakes.
+
+[02:20:17] Art Bell:  
+I heard about that.
+
+[02:20:18] Sean David Morton:  
+That then studied the, and this was in LA Times, all the various papers, to study the fault lines and various quake lines in California. And I'm convinced that the military, just like Bonnie, who you know who you had on the show, you know that they have earthquake inducement devices. And what they're in the process of doing in Afghanistan is that so much of that country is tunneled under because of their fight with the Russians that they're in the process now of collapsing miles of underground tunnels and chambers and
 
 [02:20:49] Art Bell:  
 With earthquake-

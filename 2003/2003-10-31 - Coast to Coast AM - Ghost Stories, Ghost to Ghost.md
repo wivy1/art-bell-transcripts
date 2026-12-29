@@ -79,10 +79,10 @@ Well, we walked, you know, a few more steps, and I would kind of, you know, do t
 Yep.
 
 [00:07:23] Caller 1 (Virginia):  
-But we got you know a few more feet closer, and then a few more feet closer, and I was gradually, you know, looking back over there to see if he had moved or anything, and he hadn't. And you know, I was beginning to know that it wasn't a man just laying in the surf. I couldn't be that lucky. And the last time I shined the flashlight over there, I saw a wave come over his head, and he made no response, and his arms kind of floated funny, and I knew that he was dead. Well, I told my son that we needed to go, and I had been, you know, plodding along so slow, you know that that it scared him, you know that you know how about we
+But we got you know a few more feet closer, and then a few more feet closer, and I was gradually, you know, looking back over there to see if he had moved or anything, and he hadn't. And you know, I was beginning to know that it wasn't a man just laying in the surf. I couldn't be that lucky. And the last time I shined the flashlight over there, I saw a wave come over his head, and he made no response, and his arms kind of floated funny, and I knew that he was dead. Well, I told my son that we needed to go, and I had been, you know, plodding along so slow, you know that that it scared him, you know, that- you know how moms say-
 
-[00:08:13] Art Bell:  
-Need to go call 911.
+[00:08:11] Art Bell:  
+How about we need to go call 911?
 
 [00:08:15] Caller 1 (Virginia):  
 Well, I didn't say that, and I just said we got to go.

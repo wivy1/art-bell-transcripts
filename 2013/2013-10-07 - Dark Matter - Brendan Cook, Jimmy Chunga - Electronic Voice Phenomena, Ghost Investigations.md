@@ -1946,7 +1946,22 @@ Yeah, and there was a lot of kind of dark ceremony going on in there, and they w
 Well, and at one point their altar, because I mean I don't know enough about witchcraft I think but I guess they have an altar that they have to have in a certain position. They woke up one day and it was destroyed and thrown all over their living room.
 
 [02:08:29] Art Bell:  
-Are you familiar with people who work in the craft? Okay. All right. So the actual EVP here is, well, "Is anyone here?" Now, who says that?
+I am familiar with people who work in the craft.
+
+[02:08:32] Brendan Cook:  
+Okay, so-
+
+[02:08:32] Jimmy Chunga:  
+Okay.
+
+[02:08:33] Art Bell:  
+All right. So the actual EVP here is-
+
+[02:08:37] Jimmy Chunga:  
+Well-
+
+[02:08:37] Art Bell:  
+"Is anyone here?" Now, who says that?
 
 [02:08:41] Brendan Cook:  
 Well, you're going to hear is me. You're going to hear me say, "Is anyone here? Anyone want to talk to me?" And then there's going to be this kid and this goes back to what Jimmy was saying about kids not being you know kids.

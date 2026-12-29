@@ -617,10 +617,10 @@ Well, I have a feeling that if enough people go to see this film and then you kn
 Yes,
 
 [00:36:27] Richard C. Hoagland:  
-Including all those nineteen point fives I've been telling you about, that we can then muster another campaign to demand of Dan Goldin and this administration based on the enormous success of the film that we go back and get some more decent pictures of Cydonia. Go back and take
+Including all those nineteen point fives I've been telling you about, that we can then muster another campaign to demand of Dan Goldin and this administration based on the enormous success of the film that we go back and get some more decent pictures of Cydonia to show us what's really there.
 
-[00:36:42] Art Bell:  
-Some more damn pictures, for heaven's sake!
+[00:36:41] Art Bell:  
+Go back and take some more damn pictures, for heaven's sakes!
 
 [00:36:43] Richard C. Hoagland:  
 Absolutely, because when you compare the quality of what was taken a year ago in '98 in April, and the quality of what he's been taking Mal Malin taking all over now,
@@ -646,11 +646,8 @@ Aunt Doris, go to bed.
 [00:37:16] Art Bell:  
 Too late for it. Later. Aunt Doris, go to bed. I'm Art Bell. All of you out there, don't you go to bed.
 
-[00:37:29] Unknown Speaker 1:  
-The
-
-[00:37:53] Ross Mitchell (recording):  
-Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[00:37:52] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:38:28] Art Bell:  
 That's exactly what it is. Good, good morning, everybody. Evening for some of you. Whatever, whatever time zone you're in, we're about to talk about urban legends. Do you know what an urban legend is? Well, we'll have the. I guess we'll define that right off the bat. And there are a gazillion of them out there. I've almost been taken in. Well, I have been taken in by a couple actually. And I'll tell you about them. My guest though, is an expert in this area. I'll tell you more about him in a moment. This is not an urban legend, but I wanted to mention it because I've been seeing it on television, and I think it's a riot. I have no idea what the movie is coming out shortly. It's a trailer for a movie coming out shortly, and these two guys are in a car. They're going down the highway, and on the right-hand side here is this really shapely, good looking chick, and she's got a miniskirt on. And you know, they look at each other and they look at the girl, and she's trying to hitch a ride, right? And the driver says, "Oh man, you know this is how a lot of horror movies start, just like this." And the other guy says, "Yeah, I know. That's also the way a lot porn movie star too, pick her up. Not an urban legend. What is an urban legend? We're about to find out. For more than a decade, Richard Roeper has been tracking urban legends on a daily basis in his Chicago Sun-Times column. That's right, the Chicago Sun-Times. He writes for the Chicago Sun-Times, which is also syndicated by the New York Times Syndicate to newspapers just everywhere. Roeper has appeared on NBC Nightly News with Tom Brokaw, CBS Evening News with Dan Rather, has appeared on Nightline, Oprah, appears twice weekly as a commentator on Fox News, has been a Chicago radio personality throughout the nineties. Boy, he's done it all. As a journalist, Richard has been honored with many awards, including the National Headliner Award as the outstanding newspaper columnist in the country. No small matter, indeed. So, in a moment, urban legends.
@@ -992,10 +989,16 @@ And he said, "well, gosh, been so long. I'll finally tell the truth about this s
 He's actually kind of a mysterious fellow, and a lot he really is.
 
 [01:04:53] Richard Roeper:  
-Yeah, he really is. And the folks at NASA strongly advised me that I probably wouldn't want to waste my time bothering this guy with the story. And I thought, you know, out of all due respect to the guy, I'm going to let it go because we know it's not true. But I was very tempted to call him up and say, Hey, it's Gorsky calling. Not the present story about me. I
+Yeah, he really is. And the folks at NASA strongly advised me that I probably wouldn't want to waste my time bothering this guy with the story. And I thought, you know, out of all due respect to the guy, I'm going to let it go because we know it's not true. But I was very tempted to call him up and say, Hey, it's Gorsky calling. Stop spreading the story about me.
 
 [01:05:14] Art Bell:  
-Just wanted to thank you, Neil. So that one-I mean, I literally get that one every day. That one is really back up and going.
+I just wanted to thank you, Neil.
+
+[01:05:16] Richard Roeper:  
+Yeah.
+
+[01:05:18] Art Bell:  
+So that one-I mean, I literally get that one every day. That one is really back up and going.
 
 [01:05:23] Richard Roeper:  
 Yeah, and once again, because of the internet, I think if not for the internet, some of these stories might finally die out. But they just keep getting reborn, and you'd think that, especially you know, the younger people who are so cynical about you know, don't believe everything you read or don't you know believe half of what you hear. You'd think people would be more jaded, but I swear they hear these stories and they still think that because it's on the internet, it must be true.
@@ -1388,13 +1391,13 @@ Exactly. I mean, you know, something so so sick happened where the munchkin woul
 That's right.
 
 [01:34:08] Richard Roeper:  
-But it was actually a bird flapping its wings in such a way that almost makes it look like somebody's hanging from a tree. So that one's been going around for a long time. It's
+But it was actually a bird flapping its wings in such a way that almost makes it look like somebody's hanging from a tree. So that one's been going around for a long time. It's not true.
 
 [01:34:16] Art Bell:  
-Not. Well, how does a bird flapping its wings look like a person hanging from a tree? I don't. You
+Well, how does a bird flapping its wings look like a person hanging from a tree? I don't-
 
 [01:34:20] Richard Roeper:  
-Know, that's what I said when I watched it, Art. Because to tell you the truth, I didn't think it looked like it that much. But there are people who see it and they go, "That's a munchkin swinging from a tree," and I'm like, " no, that's an exotic bird flailing its wings.
+You know, that's what I said when I watched it, Art. Because to tell you the truth, I didn't think it looked like it that much. But there are people who see it and they go, "That's a munchkin swinging from a tree," and I'm like, " no, that's an exotic bird flailing its wings.
 
 [01:34:32] Art Bell:  
 Boy, so many bubbles burst. All right, hold on, Richard. We're at the bottom of another hour. They go very quickly. So many urban legends. So little time. I'm Art Bell, and of course, this is the unpredictable, unpredictable Coast to Coast AM.
@@ -1909,11 +1912,8 @@ Art, thank you. It was a pleasure. Good night.
 [01:55:29] Art Bell:  
 Good night. So next time you hear something that sounds like it should be true, don't you necessarily believe it?
 
-[01:55:41] Unknown Speaker 1:  
-Wanna take
-
-[01:56:00] Ross Mitchell (recording):  
-A ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[01:55:59] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:56:35] Art Bell:  
 And you know what? This one is not an urban legend. They played this again and again and again at Waco. And if you listen to the words, it's pretty chilling. They played it again and again and again. You got to sit and actually have to listen to the words of this.
@@ -1921,8 +1921,8 @@ And you know what? This one is not an urban legend. They played this again and a
 [01:56:49] Unknown Speaker 1:  
 You keep playing where you shouldn't be of
 
-[01:57:17] Art Bell:  
-Thing I'm talking about.
+[01:57:16] Art Bell:  
+That's the kind of thing I'm talking about.
 
 [01:57:18] Art Bell:  
 Good morning everybody. I'm Art Bell, and in a moment we're going to talk with the famous man, I think famous man, who sits out in the middle of the desert sometimes for days or even weeks on end, and talks to people who call a certain telephone booth out there. I've finally got him on the line. Coming up next.

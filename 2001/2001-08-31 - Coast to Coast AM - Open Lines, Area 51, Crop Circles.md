@@ -277,7 +277,7 @@ It's probably been about a couple of months now.
 Oh, something happened. I would have- number one, I guarantee you, that one would have jumped out at me, and I would have scanned it because I've got a scanner here, and I'd put it up on the website right away. So
 
 [00:29:22] Caller 5:  
-Well, I did send just color copies of it because I wanted to make sure if I sent the photographs that
+Well, I did send just color copies of it because I wanted to make sure if I sent the photographs that you got them.
 
 [00:29:28] Art Bell:  
 Never ever send the originals.
@@ -1675,7 +1675,7 @@ No, not at all.
 But at your age, you should be retired.
 
 [01:27:56] Caller 22 (Sasha):  
-Yes, I should be retired.
+Yes, I should be retired, but I won't be.
 
 [01:27:58] Art Bell:  
 I mean, actually, in a lot of ways, you almost ought to be dead to come along with those people.
@@ -2893,10 +2893,10 @@ That's right.
 So over a very long period of time, over a number of administrations, I mean, politicians come and go, but even during you know, although this started under Reagan, even during the Clinton administration, there were people there who were still maintaining at least funding, at least a minimal level, and so-called research for this.
 
 [02:25:37] Art Bell:  
-All right, we don't have a lot of time left. So okay, the
+All right, we don't have a lot of time left. So-
 
-[02:25:40] Caller 41:  
-Animal attacks.
+[02:25:39] Caller 41:  
+Okay, the animal attacks.
 
 [02:25:40] Art Bell:  
 Yes, sir.

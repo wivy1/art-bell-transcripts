@@ -1184,25 +1184,37 @@ I have no idea. I know they sent somebody in from the Pentagon to talk to all of
 Green Light. All right. You said they sent somebody in to talk to you. What did that somebody say?
 
 [02:26:39] Caller 13 (Stan):  
-They were asking us what all we saw. I mean, they were. They weren't really harming us. They were just- it was more like they were trying to figure out or keep an eye on what we were doing, and we knew they weren't the Russians because we knew we're all Russian bears and their spy planes and you know trawlers and stuff were. I mean, we were sending out. You know what a P-3 Orion is?
+They were asking us what all we saw. I mean, they were. They weren't really harming us. They were just- it was more like they were trying to figure out or keep an eye on what we were doing, and we knew they weren't the Russians because we knew where all Russian bears and their spy planes and you know trawlers and stuff were. I mean, we were sending out. You know what a P-3 Orion is?
 
 [02:27:05] Art Bell:  
 Yes.
 
 [02:27:06] Caller 13 (Stan):  
-It's a sub hunter. Yeah,
+It's a sub hunter.
 
 [02:27:07] Whitley Strieber:  
-Sure.
+Yeah, sure.
 
 [02:27:08] Caller 13 (Stan):  
-It's a a
+And -
 
-[02:27:09] Whitley Strieber:  
-Plane.
+[02:27:08] Whitley Strieber:  
+It's a -
+
+[02:27:08] Caller 13 (Stan):  
+And -
+
+[02:27:08] Whitley Strieber:  
+A plane.
 
 [02:27:10] Caller 13 (Stan):  
-Yeah, and they have all cardboard. Yeah, well, Navy, but they have all kinds of electronics for you know detecting stuff.
+Yeah, and they have all kinds of -
+
+[02:27:11] Whitley Strieber:  
+Air Force plane.
+
+[02:27:12] Caller 13 (Stan):  
+Yeah, well, Navy, but they have all kinds of electronics for you know detecting stuff.
 
 [02:27:18] Whitley Strieber:  
 Right.

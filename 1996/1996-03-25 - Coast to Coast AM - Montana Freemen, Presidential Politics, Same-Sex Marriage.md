@@ -357,7 +357,13 @@ Not reported at all. This happened on the 5th of December, and it was the most i
 Really.
 
 [00:49:58] Caller 6 (Denise):  
-Went from three o'clock in the afternoon to three twenty-eight. Not one word about it anywhere. I talked to a reporter from the New Times here. That's a, I think it's the only honest paper we have. Mm-hmm. At any rate, he did some research and found out that there was a HAARP array in the river bottom here at the bottom of the airport.
+Went from three o'clock in the afternoon to three twenty-eight. Not one word about it anywhere. I talked to a reporter from the New Times here. That's a, I think it's the only honest paper we have.
+
+[00:50:11] Art Bell:  
+Mm-hmm.
+
+[00:50:12] Caller 6 (Denise):  
+At any rate, he did some research and found out that there was a HAARP array in the river bottom here at the bottom of the airport.
 
 [00:50:19] Art Bell:  
 Really,

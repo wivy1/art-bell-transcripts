@@ -1203,7 +1203,7 @@ My name is Helen.
 Hi, Helen.
 
 [02:08:36] Caller 7 (Helen):  
-My question is for how the elderly will more or less survive short term, say the next five years, if there aren't social security checks.
+My question is for how the elderly will more or less survive short term, say the next five years, if there aren't social security checks. What exactly-
 
 [02:08:49] Sean David Morton:  
 Well, actually, you've got a better chance of it in Salt Lake City, just because you've you know the Mormons believe in community and taking care of their own and the tithing structures and

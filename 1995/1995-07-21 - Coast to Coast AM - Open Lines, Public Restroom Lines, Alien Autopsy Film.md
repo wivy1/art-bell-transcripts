@@ -293,10 +293,10 @@ I find that kind of incredulous because anybody I've ever seen in the UFO commun
 Yeah, 800 numbers are cheap now.
 
 [00:41:33] Caller 5 (Steve):  
-Yeah, and I find it kind of
+Yeah, and I find it kind of-
 
 [00:41:34] Art Bell:  
-A big bill. I mean, if you, you know, if you're selling some, it's a big bill. Now, I thought Santilli's motivations were straightforward and maybe a little more straightforward than a lot of the people in the UFO community, as you say, who are hawking this or that. Of course, everybody who comes on a radio show just about has written a book. Do you want to hold on?
+It's a big bill. I mean, if you, you know, if you're selling some, it's a big bill. Now, I thought Santilli's motivations were straightforward and maybe a little more straightforward than a lot of the people in the UFO community, as you say, who are hawking this or that. Of course, everybody who comes on a radio show just about has written a book. Do you want to hold on?
 
 [00:41:55] Caller 5 (Steve):  
 Sure, I'd love to.

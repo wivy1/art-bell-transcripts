@@ -1897,7 +1897,7 @@ I have had that dream before, but not recently.
 Okay, you mentioned the moon and this thing that was on the moon. It was shown to me that the moon was hollow, and so whatever it is that you were saying that you were shown in the spirit, I don't think it's on the surface. I think it's hollow.
 
 [02:27:29] Art Bell:  
-Did you know that the that NASA actually did some experiments with detonations of some sort on the moon and got all this ringing that was really weird? That they...
+Did you know that the that NASA actually did some experiments with detonations of some sort on the moon and got all this ringing that was really weird that they couldn't explain?
 
 [02:27:40] Caller 14:  
 Are you serious?

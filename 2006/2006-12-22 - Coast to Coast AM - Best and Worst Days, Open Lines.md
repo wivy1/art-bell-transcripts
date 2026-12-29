@@ -354,10 +354,7 @@ Well, my best day happened about 10 years ago, and believe it or not, it's the f
 You consider having a ghost talk to you a good day? Okay.
 
 [00:52:28] Caller 8 (Tim):  
-Yeah, who doesn't?
-
-[00:52:30] Caller 8 (Tim):  
-Well, I was working down down southern Texas, a little all-night gas station, and a guy pulled up in an old '50s style Cadillac.
+Yeah, who doesn't? Well, I was working down, down southern Texas, a little all-night gas station, and a guy pulled up in an old '50s style Cadillac.
 
 [00:52:39] Art Bell:  
 That's a nice car.

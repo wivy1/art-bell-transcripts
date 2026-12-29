@@ -343,11 +343,14 @@ Let me start. Since we have some new listeners in Houston, I'd like to play abou
 [00:25:21] Art Bell:  
 All right. Go right ahead.
 
-[00:25:22] Art Bell:  
+[00:25:22] Peter Davenport:  
 You ready?
 
+[00:25:22] Art Bell:  
+Yes.
+
 [00:25:22] Peter Davenport:  
-Yes. Here we go.
+Here we go.
 
 [00:25:25] Art Bell:  
 Here we go.
@@ -696,8 +699,8 @@ You're correct in stating that I'd prefer not to comment because it's really out
 [00:49:36] Art Bell:  
 All right. Well, I.
 
-[00:49:38] Caller 6 (Jack):  
-Art, hi.
+[00:49:42] Art Bell:  
+-port. Hi.
 
 [00:49:43] Caller 6 (Jack):  
 Hello. Yeah. Hello, Art. This is a Jack from Charleston, South Carolina.

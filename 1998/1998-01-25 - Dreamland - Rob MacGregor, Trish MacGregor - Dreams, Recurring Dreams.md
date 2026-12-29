@@ -92,10 +92,10 @@ You two firmly believe it's possible to go out of body.
 Oh yeah, yes, I think it is. And Rob?
 
 [00:08:35] Rob MacGregor:  
-I think out-of-body experiences and lucid dreams are two areas that are very close together, and it's hard to distinguish them sometimes. But there have been some examples where people have had dreams where they've gone so-called out of their body, visiting a friend, seeing something within that house that they didn't know was there-something new or whatever-and then talking to the person on the phone the next day and mentioning that object, and the person verifying that it was there, which seemed to be a verification of
+I think out-of-body experiences and lucid dreams are two areas that are very close together, and it's hard to distinguish them sometimes. But there have been some examples where people have had dreams where they've gone so-called out of their body, visiting a friend, seeing something within that house that they didn't know was there-something new or whatever-and then talking to the person on the phone the next day and mentioning that object, and the person verifying that it was there, which seemed to be a verification of the-
 
 [00:09:20] Art Bell:  
-The. What are what yes? What are we doing when we travel out of body? How do we do that? What is happening?
+What are- what- yes. What are we doing when we travel out of body? How do we do that? What is happening?
 
 [00:09:26] Trish MacGregor:  
 I had one experience art when I was 18. I was in college. There was a record on the stereo. It was in the days when you know stereos-that's all we had-just record players, and it was an old thirty-three, and the needle had gotten stuck. And it was late at night. Nobody wanted to get up to change the record. And all of a sudden, I found myself in the living room, reaching down to change the you know get the needle out unstuck, and my hand went through the record player, and so I knew that I had just I was OBE and I was conscious, and now I've tried to induce OBEs you know before I go to sleep, and I've never had much luck at it, but I mean, it's I think that there is another for all of us there is a cocoon of energy around us, and that energy is capable of traveling.

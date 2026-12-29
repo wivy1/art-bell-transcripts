@@ -1162,10 +1162,10 @@ You are.
 I have never. I you know I've read thousands of books, and I've never seen anybody give away the secret of how to make money before. Never. And you would be hard put to find any other book on the bioelectrifier other than reading the articles, either in 73, and we had one in this May issue, by the way, and one last May, and the results coming in from that are stupendous.
 
 [01:11:41] Art Bell:  
-Okay, let's talk about the bioelectrifier for a moment. The bioelectrifier, among other things, it is said, can eliminate detectable AIDS virus from the body.
+Okay, let's talk about the bioelectrifier for a moment. The bioelectrifier, among other things, it is said, can eliminate detectable AIDS virus from the body. Yes?
 
 [01:11:54] Wayne Green:  
-Yes. Mm-hmm. Right. It is. It seems to be able to take care of any virus, any parasite, any microbe, yeast or fungus that's in the blood. And this was discovered by the Albert Einstein College of Medicine in New York, and they patented it, and now they're keeping it a secret and not letting out the word on it, they in their patent they show how they take the blood out of the body, pass a small electric current through it, very small.
+Mm-hmm. Right. It is. It seems to be able to take care of any virus, any parasite, any microbe, yeast or fungus that's in the blood. And this was discovered by the Albert Einstein College of Medicine in New York, and they patented it, and now they're keeping it a secret and not letting out the word on it, they in their patent they show how they take the blood out of the body, pass a small electric current through it, very small.
 
 [01:12:24] Art Bell:  
 Yeah.
@@ -2085,7 +2085,13 @@ You bet!
 And of course, that gets back again for me to the concept of consciousness, which I have a feeling I suspect has a strong influence on evolution-not just natural selection, bless Darwin's heart-but I think that consciousness also is guiding evolution.
 
 [01:56:00] Art Bell:  
-Consciousness is guiding evolution. Right, because I alternate between. There is insufficient evidence to indicate the continuing process of evolution. We're not, haven't observed it long enough, and I have not ruled out the possibility that we have gone as far as we're going, and we are beginning to devolve. You got an argument for that?
+Consciousness is guiding evolution.
+
+[01:56:04] Wayne Green:  
+Right, because we see-
+
+[01:56:05] Art Bell:  
+I alternate between. There is insufficient evidence to indicate the continuing process of evolution. We're not, haven't observed it long enough, and I have not ruled out the possibility that we have gone as far as we're going, and we are beginning to devolve. You got an argument for that?
 
 [01:56:25] Wayne Green:  
 No, that's nothing that you can argue one way or the other.
@@ -2669,7 +2675,13 @@ Yeah, but we were given this Constitution, Wayne, that says
 being ignored by our courts.
 
 [02:18:26] Art Bell:  
-That says here, you all. All right, that's another argument, but it's the only one I know that allows change from within without resorting to the gun. Mm-hmm. We had damn well better begin to live by it, or the gun is going to become the only. only solution.
+That says here, you all. All right, that's another argument, but it's the only one I know that allows change from within without resorting to the gun.
+
+[02:18:35] Wayne Green:  
+Mm-hmm.
+
+[02:18:36] Art Bell:  
+And we had damn well better begin to live by it, or the gun is going to become the only solution.
 
 [02:18:42] Wayne Green:  
 Well, I feel that we have to fix our government first, and fix Congress to start. You know where most of the problems start.
@@ -2873,7 +2885,13 @@ Uh-huh. Well, there was a little secession movement underway recently in Texas.
 Yeah. That wasn't much.
 
 [02:25:18] Art Bell:  
-Uh-huh. They've been signing petitions in Alaska for years now. Mm-hmm. I used to live there. I know.
+Uh-huh. They've been signing petitions in Alaska for years now.
+
+[02:25:23] Wayne Green:  
+Mm-hmm.
+
+[02:25:23] Art Bell:  
+I used to live there. I know.
 
 [02:25:25] Wayne Green:  
 Yeah.
@@ -3200,7 +3218,7 @@ Right. Nutritional. Yep. What was the name of that book? Name.
 It's "Innocent Casualties." It's a 1996 book. "Innocent Casualties: The FDA's War Against Humanity" by Elaine Feuer, F-E-U-E-R. Innocent Casualties.
 
 [02:37:36] Caller 9 (Dan):  
-Okay. The second thing I wanted to discuss with you is I just faxed Art two reports on mercury, and one was on the front page of the Washington Post and its state senators' press for report on mercury threat, and then I also faxed a study by Dr. Cleanheart, who states that in the University of Calgary, Canada, they have absolute proof that dental amalgam fillings, you know, are hazardous and cause chronic fatigue and you know all these other immune problems. So you might want to check that out, and I'll be glad It's an eleven-page report.
+Okay. The second thing I wanted to discuss with you is I just faxed Art two reports on mercury, and one was on the front page of the Washington Post and its state senators' press for report on mercury threat, and then I also faxed a study by Dr. Cleanheart, who states that in the University of Calgary, Canada, they have absolute proof that dental amalgam fillings, you know, are hazardous and cause chronic fatigue and you know all these other immune problems. So you might want to check that out, and I'll be glad to- It's an eleven-page report.
 
 [02:38:15] Art Bell:  
 All right, you know what, caller? Thank you. I'm glad you brought that up.

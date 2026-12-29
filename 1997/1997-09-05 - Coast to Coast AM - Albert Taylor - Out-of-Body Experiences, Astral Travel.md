@@ -137,7 +137,13 @@ All right,
 And scary.
 
 [00:30:16] Art Bell:  
-As I told you in the last show, I have, I've had this paralysis. Mm-hmm. As many times in my life.
+As I told you in the last show, I have, I've had this paralysis.
+
+[00:30:22] Albert Taylor:  
+Mm-hmm.
+
+[00:30:23] Art Bell:  
+As many times in my life.
 
 [00:30:26] Albert Taylor:  
 Mm-hmm. Lucky you, Art.
@@ -224,10 +230,10 @@ It's only fear in your head and fear of the unknown. But this is what I found ou
 Yeah.
 
 [00:33:38] Albert Taylor:  
-She had an out-of-body experience, and I kind of after doing that, what I had noticed or what I found out over the next few days, is that I left her gate unlocked, so to speak. So now she started having out-of-body experiences, spontaneous ones, which were, which first of all she'd never had in her life, and these were kind of uncontrolled, kind of happening to her in the middle of the night since that happened.
+She had an out-of-body experience, and I kind of after doing that, what I had noticed or what I found out over the next few days, is that I left her gate unlocked, so to speak. So now she started having out-of-body experiences, spontaneous ones, which were, which first of all she'd never had in her life, and these were kind of uncontrolled, kind of happening to her in the middle of the night since that happened. So I don't do it.
 
-[00:34:04] Art Bell:  
-So does she now consider that to be a good thing?
+[00:34:05] Art Bell:  
+Does she now consider that to be a good thing?
 
 [00:34:08] Albert Taylor:  
 Initially, it was very frightening because when you're out of body, you're very, you know, it's a it's not like being in the physical, just floating above the body. You are completely weightless. You many many avenues open up to you. Many, many sensations, many, many feelings, voices. You can see things. I mean, it can be terribly overwhelming if it's your first time. So initially, yes, it was very frightening to her.
@@ -497,7 +503,19 @@ Well, I seem to recall in a, I think it was a Star Trek, the way they had sex wa
 Right, right. And you have to think about what we really are, and people have sexual experiences and even orgasms during the sleep process, and that's without physically moving of any movement of any sort. So we have to really think about what really is it and what drives it, and where does it come from, and where is it centered? And I think, through all my understanding and limited research in the area, that it has very, very little to do with the physical. It's definitely, I'd say, 80 to 90% a mental experience.
 
 [00:56:33] Art Bell:  
-Well, I always wondered, in my limited physical way, about an afterlife. How could an afterlife be heaven if there were not women there? If there was no sex there? If they didn't have good beer? If there wasn't radio? You know, all the things that I enjoy and love. If they were gone, and all I did was float around on some stupid cloud somewhere-
+Well, I always wondered, in my limited physical way, about an afterlife. How could an afterlife be heaven if there were not women there?
+
+[00:56:44] Albert Taylor:  
+Be devoid of sex.
+
+[00:56:45] Art Bell:  
+If there was no sex there?
+
+[00:56:47] Albert Taylor:  
+Mm-hmm.
+
+[00:56:48] Art Bell:  
+If they didn't have good beer? If there wasn't radio? You know, all the things that I enjoy and love. If they were gone, and all I did was float around on some stupid cloud somewhere-
 
 [00:56:59] Albert Taylor:  
 Playing a harp all day long.
@@ -1008,7 +1026,13 @@ I don't think it was an astral traveler, but I do think that something happened 
 Does astral sex have to be consensual?
 
 [01:45:40] Albert Taylor:  
-Meaning, with someone who's out of body. It's not like you're forcing yourself on someone. It's more like, and this may sound real superficial, but it's really kind of like this. It's kind of like shaking a person's hand. That's how casual it can be, meaning that you reach out and you embrace someone because it's a thing that is very shared. It's a shared thing.
+Meaning, with someone who's out of body?
+
+[01:45:43] Art Bell:  
+Uh-huh.
+
+[01:45:44] Albert Taylor:  
+You know, it's not like you're forcing yourself on someone. It's more like, and this may sound real superficial, but it's really kind of like this. It's kind of like shaking a person's hand. That's how casual it can be, meaning that you reach out and you embrace someone because it's a thing that is very shared. It's a shared thing.
 
 [01:46:13] Art Bell:  
 All right, Bob. Bob goes on. This guy, meaning you, sounds like an ungodly predator. I think this guy is a space cadet. All of it is in his mind. Yes, even sex can be a mind enhanced affair. Does he think God is responsible for his enhancements? I think not. Who then is in control here?
@@ -1793,7 +1817,7 @@ Yeah, that's part of it. That's when you're transitioning from a slower vibratio
 Al, I've heard that, and it's you're right. It's deafening, and it's also frightening, and actually, I'll go a little further. It's nauseating.
 
 [02:38:19] Albert Taylor:  
-Mm hmm. It can- The thing that you want to do is transition past that as rapidly as possible. Now, you said that you were able to feel as if your arms and legs were swinging out in all directions or something like that. Yeah. Well, the astral body. What's interesting about the astral body is, yes, it does simulate arms, legs, and a torso and a head. But it is like it's totally. It's like you remember the old green Gumbys we used to have when we were kids, the little green thing you could bend in any direction. That's kind of how the astral form is. It can achieve. It can pretty much simulate any shape or distance or stretch or curve or even turn yourself into an astral pretzel. The astral body is capable of doing anything because, of course, it's boneless, boneless and muscleless, and it's only a product of thought. So that might be why you felt that your arms and legs were all over the place, but then when you looked at your physical body, they weren't.
+Mm hmm. It can be. It can be. The thing that you want to do is transition past that as rapidly as possible. Now, you said that you were able to feel as if your arms and legs were swinging out in all directions or something like that. Yeah. Well, the astral body. What's interesting about the astral body is, yes, it does simulate arms, legs, and a torso and a head. But it is like it's totally. It's like you remember the old green Gumbys we used to have when we were kids, the little green thing you could bend in any direction. That's kind of how the astral form is. It can achieve. It can pretty much simulate any shape or distance or stretch or curve or even turn yourself into an astral pretzel. The astral body is capable of doing anything because, of course, it's boneless, boneless and muscleless, and it's only a product of thought. So that might be why you felt that your arms and legs were all over the place, but then when you looked at your physical body, they weren't.
 
 [02:39:19] Caller 9 (David):  
 Right. But what I'm saying is, at that point, I mean, it comes and goes so quickly that I have no time to allow it to, you know, when that as that vibration leaves, it's like I'm back in my body and everything.

@@ -737,7 +737,13 @@ Is that basically in the beginning? Is that basically what the U.S. is going to 
 Well, no. I think Lori described pretty well the way the U.S. is going to look. Did you hear her description?
 
 [01:05:10] Caller 1:  
-Yes, I did. Uh-huh. Well, not too much of it, but some of it.
+Yes, I did.
+
+[01:05:11] Art Bell:  
+Uh-huh.
+
+[01:05:11] Caller 1:  
+Well, not too much of it, but some of it.
 
 [01:05:13] Art Bell:  
 Now, if you're in California or Nevada, it would certainly look like Waterworld. All right.

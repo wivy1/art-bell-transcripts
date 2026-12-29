@@ -625,8 +625,8 @@ Well, no question. I had a tooth pulled recently, and you know it was you know i
 [01:15:31] Art Bell:  
 All right, let's try some phone calls. First-time caller line.
 
-[01:15:35] Peter Gorman:  
-A plug before we do?
+[01:15:34] Peter Gorman:  
+Can I give a plug before we do?
 
 [01:15:36] Art Bell:  
 Oh yeah, sure. Plug anything you want.
@@ -1025,7 +1025,19 @@ Yeah, okay. Bob is asking, CBC. For those who don't know, is a Cannabis Buyers C
 Right.
 
 [01:36:43] Peter Gorman:  
-And San Francisco's got the largest, but throughout California and in New York, and in fact throughout the country, some growers are willing to make part of their harvest available free or inexpensively to people who need it for illnesses. All anyone needs to do is be willing to go to jail for 20 years. It's a horrible thing. What would someone need to do to get one open? The reality is, if you opened one, the minute you begin to distribute, the minute you begin to plant marijuana for distribution, you are subject to federal conspiracy laws. You're subject to intent to distribute, and you know in some states that'll get you life imprisonment. On the federal level, if they decide to nail you with it, they'll probably threaten you with it. If they know it's for a legitimate buyers' club, and then say, "Well, on the other hand, if you give us all the property you and everyone you know has, we won't put you in jail for the rest of your life." Yeah, and of course you're going to end up giving up your property. So you've got to. But I don't recommend opening one.
+And San Francisco's got the largest, but throughout California and in New York, and in fact throughout the country, some growers are willing to make part of their harvest available free or inexpensively to people who need it for illnesses. All anyone needs to do is be willing to go to jail for 20 years. It's a horrible thing. What would someone need to do to get one open? The reality is, if you opened one, the minute you begin to distribute, the minute you begin to plant marijuana for distribution, you are subject to federal conspiracy laws. You're subject to intent to distribute, and you know in some states that'll get you life imprisonment. On the federal level, if they decide to nail you with it, they'll probably threaten you with it. If they know it's for a legitimate buyers' club, and then say, "Well, on the other hand, if you give us all the property you and everyone you know has, we won't put you in jail for the rest of your life."
+
+[01:37:46] Art Bell:  
+Yeah.
+
+[01:37:46] Peter Gorman:  
+And of course you're going to end up giving up your property.
+
+[01:37:49] Art Bell:  
+So you've got to-
+
+[01:37:49] Peter Gorman:  
+I hate to say it, but I don't recommend opening one.
 
 [01:37:51] Art Bell:  
 Yeah, and that's the price you've got to be willing to pay. That price- that's very high price. Now, again, there was a 60 Minutes, I'm sure it was, story, short time ago, about Vancouver, and apparently there's a gigantic storefront operation in Vancouver, BC, selling marijuana just as openly as you please, and they went around and interviewed the Royal Canadian Mounted Police and others about this store in downtown Vancouver. I ought to interview the guy one of these days, as a matter of fact.
@@ -1040,10 +1052,10 @@ Oh, you know him?
 Oh, sure.
 
 [01:38:30] Art Bell:  
-Okay, and they're not touching him up there. And the attitude of most of the cops is, look, I have better things to do with my time. If they want to do this down in the U.S. and they want to bust people and put a bunch of users and sellers into jail, fine, let them do it down there. But we're not going to do it up here. And so far, that's the attitude. Now, do you think that's going to hold, or do you think the Canadian government, federal government, is going to step in and squash this guy like a-
+Okay, and they're not touching him up there. And the attitude of most of the cops is, look, I have better things to do with my time. If they want to do this down in the U.S. and they want to bust people and put a bunch of users and sellers into jail, fine, let them do it down there. But we're not going to do it up here. And so far, that's the attitude. Now, do you think that's going to hold, or do you think the Canadian government, federal government, is going to step in and squash this guy like a bug?
 
-[01:39:01] Peter Gorman:  
-Couple of minor points. One, the fellow's Marc Emery, and he was also somebody who flaunted their you know their book selling laws. There's not quite freedom of speech up there. In that a magazine like High Times was illegal until three years ago or so.
+[01:39:00] Peter Gorman:  
+Well, couple of minor points. One, the fellow's Marc Emery, and he was also somebody who flaunted their you know their book selling laws. There's not quite freedom of speech up there. In that a magazine like High Times was illegal until three years ago or so.
 
 [01:39:18] Art Bell:  
 Really?
@@ -2111,10 +2123,10 @@ I have no idea.
 What is it coming up on four o'clock in the morning there?
 
 [02:52:55] Caller 29 (Brett):  
-I have no idea. Yeah, coming up on four. Uh-huh.
+I have no- Yeah, it's coming up on four.
 
-[02:52:58] Art Bell:  
-Weird. Anyway, they took a bath, lost a lot of money. Poor sports books.
+[02:52:57] Art Bell:  
+Uh-huh. Weird. Anyway, they took a bath, lost a lot of money. Poor sports books.
 
 [02:53:03] Caller 29 (Brett):  
 I'm going to tell you right now that Denver's going to pull one more upset, one more rabbit out of the hat. Like you said, the quickening is coming.

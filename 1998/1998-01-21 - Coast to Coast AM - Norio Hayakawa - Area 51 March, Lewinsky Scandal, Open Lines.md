@@ -83,7 +83,7 @@ Yes, June 6th of this year, and we have chosen June 6th of this year for a parti
 What is this rally at Area 51?
 
 [00:08:08] Norio Hayakawa:  
-And this is going to be a peaceful gathering of citizens and take place right at the restricted boundary line on Groom Lake Road, and, Art, this is legal public land.
+And this is going to be a peaceful gathering of citizens and take place right at the restricted boundary line on Groom Lake Road, and, Art, this is legal public land, not inside.
 
 [00:08:23] Art Bell:  
 What is- I understand. What is the goal of the gathering?

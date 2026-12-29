@@ -1310,7 +1310,7 @@ Gentlemen, this is a great show. Maybe just a little bit too mind-expanding. I m
 Yeah, but you couldn't walk.
 
 [02:19:29] Caller 12 (Daniel):  
-I couldn't walk, but that doesn't mean my brain wouldn't.
+I couldn't walk, but that doesn't mean my brain wouldn't think that my leg is there.
 
 [02:19:34] Art Bell:  
 But wouldn't that be terribly dangerous? In other words, your brain would say there's a leg there, but when you went to walk with that leg, you'd fall down.

@@ -1432,8 +1432,8 @@ Of course not.
 [01:48:27] Kal Korff:  
 Well, who's the confederate then?
 
-[01:48:28] Jim Dilettoso:  
-Ken Dinwiddie was a worker. I am claiming that Ken Dinwiddie was a worker at the facility where Chuck Masters, the founder chairman of the company, and Wayne Hepler, the general manager, assigned and loaned us a quality, fine gentleman, the man you talked to.
+[01:48:27] Jim Dilettoso:  
+I am claiming that Ken Dinwiddie was a worker. I am claiming that Ken Dinwiddie was a worker at the facility where Chuck Masters, the founder chairman of the company, and Wayne Hepler, the general manager, assigned and loaned us a quality, fine gentleman, the man you talked to.
 
 [01:48:54] Kal Korff:  
 Yes, and the man-
@@ -2510,7 +2510,7 @@ Yeah, I did, and I stand by that. I stand by the fact that for about a year we h
 Well,
 
 [02:43:08] Jim Dilettoso:  
-But I still stand by the fact that we alone designed and TRW built, and it was prototyped to test the effects of that. That was then taken over by Digital Equipment Corporation and theirs systems integrator design and build and install at Digital Domain the system used for the effects. Now, in my isolation of the shred of explanation of that, I still stand by the fact that we were critical, that we were central to the development of that system that was used by Digital Domain as installed by Carrera, as assigned by DEC, as brought in by us, as built on our designs by TRW, and I don't want to argue about that right now.
+But I still stand by the fact that we alone designed and TRW built, and it was prototyped to test the effects of that. That was then taken over by Digital Equipment Corporation and their systems integrator, Carrera, to design and build and install at Digital Domain the system used for the effects. Now, in my isolation of the shred of explanation of that, I still stand by the fact that we were critical, that we were central to the development of that system that was used by Digital Domain as installed by Carrera, as assigned by DEC, as brought in by us, as built on our designs by TRW, and I don't want to argue about that right now.
 
 [02:44:13] Kal Korff:  
 Okay, wait, Jim. I'm not gonna. No, I'm sorry. Here is a quote from the reporter you talked to, and I'll send this to you as well, Art.
@@ -2564,13 +2564,19 @@ Absolutely, Art, and you can probably get the tapes of this on Fox Television. W
 Now I hope that was a clean example.
 
 [02:48:23] Kal Korff:  
-It was. I asked him why are you asking me whether I speak German? Okay, because Mr. Edwards, my German teacher, is acknowledged in the credits of my book. Thank God he taught me German because it allowed me to communicate in Switzerland when I was over there undercover documenting the Meier cult. And Jim, unless you go over there and do the science that a real scientist You can't analyze photographs of terrain if you've never been to the terrain in question. It's not possible, Jim. Let alone when you don't have negatives and you've never been to the terrain
+It was. I asked him why are you asking me whether I speak German? Okay, because Mr. Edwards, my German teacher, is acknowledged in the credits of my book. Thank God he taught me German because it allowed me to communicate in Switzerland when I was over there undercover documenting the Meier cult. And Jim, unless you go over there and do the science that a real scientist You can't analyze photographs of terrain if you've never been to the terrain in question. It's not possible, Jim. Let alone when you don't have negatives and you've never been to the Meier place.
 
-[02:48:57] Jim Dilettoso:  
-That I was involved with.
+[02:48:54] Jim Dilettoso:  
+Well, I'm- I'm proud of the team that I was involved with.
 
 [02:48:58] Kal Korff:  
-Jim, you can't trust what they're saying. It's hearsay. And as my book proves, should you dare to read it one day, I show you the photos of the real locations. They are mislabeled, Jim, and you can only know that by going there. So when Lee Elders told you X and it was really Y, you didn't know because you weren't there to double check it. That is inexcusable.
+Jim, you can't trust what they're saying. It's hearsay.
+
+[02:49:01] Jim Dilettoso:  
+Yeah.
+
+[02:49:01] Kal Korff:  
+And as my book proves, should you dare to read it one day, I show you the photos of the real locations. They are mislabeled, Jim, and you can only know that by going there. So when Lee Elders told you X and it was really Y, you didn't know because you weren't there to double check it. That is inexcusable.
 
 [02:49:16] Jim Dilettoso:  
 Well, let me state something that I have to say that these situations on the NASA letterhead and my PhD, which rise to the cream of the top of my problems in credibility are the result of my participation in a team where my entry into the facilities was created. But nonetheless, my scientific procedures and the things that happen in the back room are clear and accurate. And I would like to propose that we would play a tape wherein Mr. Korff is stating to a reporter the issues concerning image processing, which is the basis of all of this. Mr. Korff is claiming that he has an expertise in image processing and the issues involved in the analysis of photographs. And this particular tape, which I studied a few years back, made me just dismiss Mr. Korff as an expert.

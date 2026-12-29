@@ -1615,7 +1615,13 @@ Yes.
 Do you believe that some of the stories about abductions are true? Do you think that extraterrestrials are among us? I'd like to hear from you.
 
 [02:07:14] Art Bell:  
-What? What? What? What? I believe. Yes, I think we're being visited. I have seen craft do things that have no earthly explanation. So yes, I believe we are being visited. I've talked to many people who have been abducted, and I believe some of them, and I don't believe some of them.
+What? What? What? What I believe, huh?
+
+[02:07:16] Uri Geller:  
+Yeah.
+
+[02:07:16] Art Bell:  
+Yes, I think we're being visited. I have seen craft do things that have no earthly explanation. So yes, I believe we are being visited. I've talked to many people who have been abducted, and I believe some of them, and I don't believe some of them.
 
 [02:07:31] Uri Geller:  
 Yeah.

@@ -263,7 +263,13 @@ Wow!
 And all that just kind of evolved naturally by being a technology transfer consultant.
 
 [00:24:27] Art Bell:  
-Well, everybody has those things, you know. Where were you when we took the first step on the moon? Yeah, well, it's hard for you to remember, huh?
+Well, everybody has those things, you know. Where were you when we took the first step on the moon?
+
+[00:24:32] David Adair:  
+Yeah. Well, I-
+
+[00:24:32] Art Bell:  
+It's not hard for you to remember, huh?
 
 [00:24:33] David Adair:  
 No, I was leaning against Viola's knees in her living room, and all the original seven astronauts were on the floor with me.

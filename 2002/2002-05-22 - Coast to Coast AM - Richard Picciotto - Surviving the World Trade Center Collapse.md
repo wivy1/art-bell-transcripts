@@ -632,7 +632,7 @@ Was the radio traffic accurate? In other words, was radio traffic reflecting the
 No, that was pretty clear right from the start because they had another chief, Joe Pfeifer, who was down there doing a training exercise. He actually saw it. He saw the first plane hit because the first plane came in so low it was, you know, especially jets. No plane flies over New York City that low.
 
 [00:57:06] Art Bell:  
-No, of course,
+Yeah, of course.
 
 [00:57:06] Richard Picciotto:  
 Because it's a no-fly zone. And when the plane flew that low and that fast, it was it made a lot of noise. So people looked up to see what was going on. You know, it was buzzing them, and then they saw it. He actually saw it go in, so he gave a second alarm on arrival and then responded down there.
@@ -1103,7 +1103,7 @@ Yeah, it's the end. It's going to be it's going to be you know it's going to hap
 Well, we've all you know everybody's seen the pictures a million times of that wreckage, and it does not seem possible to me that anybody period could have survived being inside that building when it came down. It just absolutely doesn't seem even remotely plausible. Not not even remotely. How could you have survived this?
 
 [01:31:39] Richard Picciotto:  
-Well, what happened is in the stairwell where we were, the stairwell stretches from a little bit above the lobby because where the lobby was crushed, but so a little bit above that, maybe half a floor above, till approximately almost the fifth floor of the C stairwell basically was intact. That wasn't really intact, but it was semi intact. It was filled with debris. It was black because it went black almost essentially. We lost lights and was filled with debris. Like the stairs were torn aside in some places. The landings weren't there. Some places they were. It was almost like a funnel or a cave. But in this one little air pocket or void, where 12 firemen, myself being one of them, there was this woman, Josephine, who we, which I didn't talk about before, how we came across this group of people. If you want, I'll explain some of that.
+Well, what happened is in the stairwell where we were, the stairwell stretches from a little bit above the lobby because where the lobby was crushed, but so a little bit above that, maybe half a floor above, till approximately almost the fifth floor of the C stairwell basically was intact. That wasn't really intact, but it was semi intact. It was filled with debris. It was black because it went black almost essentially. We lost lights and was filled with debris. Like the stairs were torn aside in some places. The landings weren't there. Some places they were. It was almost like a funnel or a cave. But in this one little air pocket or void, where 12 firemen, myself being one of them, there was this woman, Josephine, who we, which I didn't talk about before, how I came across this group of people. If you want, I'll explain some of that.
 
 [01:32:42] Art Bell:  
 Yeah, sure.

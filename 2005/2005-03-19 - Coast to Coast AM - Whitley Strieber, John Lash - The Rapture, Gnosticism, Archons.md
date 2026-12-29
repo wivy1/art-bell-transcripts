@@ -1612,13 +1612,34 @@ Good.
 Among the specific guidelines and techniques that Gnostics advised for resisting aliens, they did not advise saying the name of Christ, or holding up a crucifix, or making the sign of the cross,
 
 [02:24:04] Art Bell:  
-And yet, John, many -
+And yet, John, many have-
 
 [02:24:06] John Lash:  
-That will work in some cases,
+And yet that will work-
+
+[02:24:07] Art Bell:  
+Uh-huh.
+
+[02:24:07] John Lash:  
+In some cases.
+
+[02:24:08] Art Bell:  
+Uh-huh.
 
 [02:24:09] John Lash:  
-Huh, for modern people. Why does that work for modern people? Very simply, because if the individual who's being accosted by the archon alien has invested their sense of personal power in their belief about Jesus, then that will work as a tool to repel the archons. It's not that the repelling power comes from an entity called Jesus; it comes from the belief of the person who holds Jesus as a spiritual figure. So it's a matter of basic psychology how that works, but aliens but gnostics did not advise that. Gnostics advise that when two things that when we are confronted by these alien type beings who attempt to abduct us or in any way to take control of us, we should affirm our connection with the earth, with this goddess of the earth Sophia, and they also advise that it's very good to have some knowledge of Kundalini, because Kundalini, which I think many of the listeners will be familiar with, is a force that exists in the human body that acts as an immune system against alien intrusion.
+For modern people. Why does that work-
+
+[02:24:11] Art Bell:  
+Yes.
+
+[02:24:11] John Lash:  
+For modern people?
+
+[02:24:12] Art Bell:  
+Why?
+
+[02:24:12] John Lash:  
+Very simply, because if the individual who's being accosted by the archon alien has invested their sense of personal power in their belief about Jesus, then that will work as a tool to repel the archons. It's not that the repelling power comes from an entity called Jesus; it comes from the belief of the person who holds Jesus as a spiritual figure. So it's a matter of basic psychology how that works, but aliens but gnostics did not advise that. Gnostics advise that when two things that when we are confronted by these alien type beings who attempt to abduct us or in any way to take control of us, we should affirm our connection with the earth, with this goddess of the earth Sophia, and they also advise that it's very good to have some knowledge of Kundalini, because Kundalini, which I think many of the listeners will be familiar with, is a force that exists in the human body that acts as an immune system against alien intrusion.
 
 [02:25:28] Art Bell:  
 But anything that you believe in strongly enough as a great power, will work.

@@ -543,7 +543,7 @@ Yes. I'd like to. I think bought his book and went through that with some of my 
 All right,
 
 [01:48:59] Caller 1:  
-And that is a true line course, okay, between the HAARP site and the possible high-powered transmitters, which would reflect, it goes right into the Western United States. You take the steering capabilities of it, and it covers the continental U.S. And when he talked about behavior modification, this is this is beyond experimentation, and I'm sure he could quote many references on this. I mean, he's done everything from he mentioned mood swings, raising stress levels,
+And that is, if you plot a true line course, okay, between the HAARP site and the possible high-powered transmitters, which would reflect, it goes right into the Western United States. You take the steering capabilities of it, and it covers the continental U.S. And when he talked about behavior modification, this is this is beyond experimentation, and I'm sure he could quote many references on this. I mean, he's done everything from he mentioned mood swings, raising stress levels,
 
 [01:49:39] Art Bell:  
 Oh yes,

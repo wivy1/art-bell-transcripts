@@ -937,10 +937,10 @@ Indeed. All right, listen, my friend. I want to thank you for coming up here ton
 I am going to be devoting most of my spare time to this over the next week or so. I can imagine this is a hot story. So, well, yeah. Thank you for the opportunity to come on the air and discuss this. Let me get my website and phone number out one more time.
 
 [00:48:52] Art Bell:  
-I did check, by the way, and the link is on our site right now. So if you go to my site, folks, which you're probably used to doing, go down and just jump on David's name. You'll see the link there. You'll go right over to Reverse Speech, or directly at `www.reversespeech.com`, or you can call the office at
+I did check, by the way, and the link is on our site right now. So if you go to my site, folks, which you're probably used to doing, go down and just jump on David's name. You'll see the link there. You'll go right over to Reverse Speech, or directly at `www.reversespeech.com`.
 
-[00:49:09] David John Oates:  
-1-800-669-5789, 800-669-5789 to get my book that explains the theory of reverse speech in great depth. We also have the machines where you can do this for yourself.
+[00:49:08] David John Oates:  
+Or you can call the office at 1-800-669-5789, 800-669-5789 to get my book that explains the theory of reverse speech in great depth. We also have the machines where you can do this for yourself.
 
 [00:49:25] Art Bell:  
 That's right, and I really do recommend people do that, David. Thank you for the short notice appearance.

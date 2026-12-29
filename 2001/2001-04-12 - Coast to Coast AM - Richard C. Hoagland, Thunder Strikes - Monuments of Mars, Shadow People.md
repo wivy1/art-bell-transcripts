@@ -107,7 +107,13 @@ Literally three years from four nights ago.
 Where are the photographs- are of the D&M region.
 
 [00:09:02] Richard C. Hoagland:  
-There, they were on the first image strip that Malin took in 1998 on April 5th. That came down and were posted on the JPL website the morning about 10:30 Pacific on April 6th, and we discussed that night. They were at the very bottom. They are at the very bottom. I found them a couple, three days into this exercise. You know, as we were looking with microscopes at this whole digital image, I noticed on the D&M pyramid, which about half of the pyramid got photographed in that first low-angle pass. And as I was working on enhancements and doing this and trying to eliminate noise and you know cursing the fact that it was such a lousy picture, you know that cat box image as a Mr. Art Bell has now made immortal the world over, I saw this stuff on the D&M on the right-hand side, on the upper right of that arm that sticks up on the Viking images, and I said, "Holy-"
+There, they were on the first image strip that Malin took in 1998 on April 5th. That came down and were posted on the JPL website the morning about 10:30 Pacific on April 6th, and we discussed that night. They were at the very bottom. They are at the very bottom. I found them a couple, three days into this exercise. You know, as we were looking with microscopes at this whole digital image.
+
+[00:09:26] Art Bell:  
+Mm-hmm.
+
+[00:09:26] Richard C. Hoagland:  
+I noticed on the D&M pyramid, which about half of the pyramid got photographed in that first low-angle pass. And as I was working on enhancements and doing this and trying to eliminate noise and you know cursing the fact that it was such a lousy picture, you know that cat box image as a Mr. Art Bell has now made immortal the world over, I saw this stuff on the D&M on the right-hand side, on the upper right of that arm that sticks up on the Viking images, and I said, "Holy-"
 
 [00:09:56] Art Bell:  
 Yeah, I know.

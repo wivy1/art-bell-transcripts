@@ -2733,10 +2733,22 @@ No, and there's a case that's well known in the Canadian media of Clifford Olson
 Oh my God!
 
 [03:14:26] Caller 29 (Larry):  
-So there's a lot of people here that feel that he ought to be put to death, and on top of that, to compound things, now I believe the situation has been rectified. But for years, he was sending the families mail, describing in great detail how he murdered their children and literally laughing at them. Well known in the media that he's done this. He's got all kinds of perks and privileges in prison, and it's outrageous. You might want
+So there's a lot of people here that feel that he ought to be put to death, and on top of that, to compound things, now I believe the situation has been rectified. But for years, he was sending the families mail, describing in great detail how he murdered their children and literally laughing at them. Well known in the media that he's done this. He's got all kinds of perks and privileges in prison, and it's outrageous.
+
+[03:14:52] Art Bell:  
+Um.
+
+[03:14:55] Caller 29 (Larry):  
+You might want- like to look into the Clifford Olson case.
 
 [03:14:55] Art Bell:  
-Let me tell you this clearly and without any ambiguity, if I were one of those families and I got a letter like that, I would do everything within my power to get into that prison and get close enough to him to kill him.
+Let me tell you this clearly and-
+
+[03:14:59] Caller 29 (Larry):  
+Sure.
+
+[03:14:59] Art Bell:  
+Without any ambiguity, if I were one of those families and I got a letter like that, I would do everything within my power to get into that prison and get close enough to him to kill him.
 
 [03:15:13] Caller 29 (Larry):  
 You know, it might be a solution. If you're going to keep someone alive in prison, you put them in a situation where they got no TV, they got no books, they're in a bare room, and they have to deal with the regular prison population.

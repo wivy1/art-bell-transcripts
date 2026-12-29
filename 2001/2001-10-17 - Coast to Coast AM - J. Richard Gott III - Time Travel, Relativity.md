@@ -1246,10 +1246,10 @@ That's true.
 It wouldn't change it, right?
 
 [01:27:05] J. Richard Gott III:  
-Yes, it's like you. In other words, assuming the time machine had been built before then, the any time travelers that were there, why you would have seen them on the Zapruder film. They would be standing there, and they'd always been there. And you know, if you found that you tried to get up into the Book Depository, you'd find that something prevented you because the shot was fired. So the because the
+Yes, it's like you. In other words, assuming the time machine had been built before then, the any time travelers that were there, why you would have seen them on the Zapruder film. They would be standing there, and they'd always been there. And you know, if you found that you tried to get up into the Book Depository, you'd find that something prevented you because the shot was fired. So the- the-
 
 [01:27:35] Art Bell:  
-Universe can't allow that to occur.
+'Cause the universe can't allow that to occur.
 
 [01:27:38] J. Richard Gott III:  
 Well, it occurred that one way. Like I say, no matter how many times you watch the movie Casablanca, why, Ingrid Bergman always gets on that plane.

@@ -1099,10 +1099,10 @@ Oh, I know. Yeah, I was like totally scared to do it. You know, when she's askin
 And what did you say in reverse in answer to that?
 
 [01:10:27] Caller 17 (Jim):  
-In answer to that, I said, "Let me think." There's
+In answer to that, I said, "Let me think." There's-
 
 [01:10:29] Art Bell:  
-Nothing, You're absolutely perfect, just the way you are.
+Nothing, darling. You're absolutely perfect, just the way you are.
 
 [01:10:33] Caller 17 (Jim):  
 Well, in forward, I just said, "Well, you get mad at me too much sometimes." But in reverse, it just it said things like, "I really love you," "I value you," "and I appreciate you," and "I really love your symbolism." Just all kinds of really cool stuff. And I just want to say that, yeah, the reverse speech is awesome.

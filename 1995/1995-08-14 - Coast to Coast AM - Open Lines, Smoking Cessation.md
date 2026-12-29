@@ -414,7 +414,13 @@ Well, I mean, life is full of danger. But I mean, just take it out and blow a ca
 Did you know what you were doing?
 
 [00:37:11] Art Bell:  
-Didn't you ever blow cans into the air with firecrackers? Oh yeah, yeah. Well, imagine what a, you know, like a 5-gallon paint can, say, and one stick of dynamite.
+Didn't you ever blow cans into the air with firecrackers? When you-
+
+[00:37:15] Caller 5 (Tracy):  
+Oh yeah.
+
+[00:37:16] Art Bell:  
+Yeah. Well, imagine what a, you know, like a 5-gallon paint can, say, and one stick of dynamite.
 
 [00:37:22] Art Bell:  
 Put that sucker into orbit. Yes, it would. Thank you very much for the call. Yeah, it'd be fun to fool with dynamite, but they don't let us do that. Too bad you can't go down to the local store and just get some fun dynamite. Can't do that anymore. Terrorists have ruined the whole thing. Something that had really put a cherry bomb to shame. There was a day earlier in this country when we were not so, quote, "civilized," end quote, when you could go out and have fun with explosives. Does anybody talk about that anymore? No. Is it even in to talk about it anymore? No. Do I care? No.
@@ -1226,7 +1232,13 @@ Yeah.
 Must be hard.
 
 [01:17:19] Caller 18:  
-Yeah. I just wonder who how it's going to be hard- how hard it's going to be on him because I sort of plugged you over at the station. Well, I didn't give him the time slot though.
+Yeah. I just wonder who how it's going to be hard- how hard it's going to be on him because I sort of plugged you over at the station.
+
+[01:17:29] Art Bell:  
+Well, uh-
+
+[01:17:29] Caller 18:  
+I don't think he minded. I didn't give him the time slot though.
 
 [01:17:32] Art Bell:  
 I see. Well, we're very glad to be in Los Angeles of course.
@@ -3375,10 +3387,10 @@ I don't know if anybody's pointed out to you or if you've thought about it. If i
 Well, that would depend on its physical makeup. In other words, is it a big round rock?
 
 [02:47:16] Caller 46 (Bill):  
-Sure,
+Sure. Sure, but-
 
-[02:47:17] Art Bell:  
-Sure. But- or is it, is it, is it like a cosmic rock that you would skip across a pond?
+[02:47:18] Art Bell:  
+Or is it, is it, is it like a cosmic rock that you would skip across a pond?
 
 [02:47:23] Caller 46 (Bill):  
 Yeah, and we don't really have much way of knowing right now. But I really do think it'd be interesting to see it slam into the moon.

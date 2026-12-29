@@ -392,7 +392,19 @@ When I was preparing the timeline, so that I know what I'm talking about in term
 I was going to ask that. Are we going to be able to get it?
 
 [00:19:28] Richard C. Hoagland:  
-No, NASA Television is not carrying any of the Russian, of the European ceremonies.
+No, NASA Television is not
+
+[00:19:32] Art Bell:  
+Why?
+
+[00:19:32] Richard C. Hoagland:  
+carrying any
+
+[00:19:34] Art Bell:  
+What?
+
+[00:19:34] Richard C. Hoagland:  
+of the Russian, of the European ceremonies.
 
 [00:19:36] Art Bell:  
 Oh, how small of us!

@@ -1782,13 +1782,25 @@ Well, I mean it should be on the news. I agree with you on that. But I mean you 
 No, it's not.
 
 [02:18:36] Caller 19:  
-I mean you're telling me there's going to be a war on at the border. I didn't tell you that. Between the militiamen and I don't know what's going on. I
+I mean you're telling me there's going to be a war on at the border.
+
+[02:18:40] Art Bell:  
+I didn't tell you that.
+
+[02:18:41] Caller 19:  
+Between the militiamen and I don't know what's going on there.
 
 [02:18:44] Art Bell:  
-Told you that Dean Compton had a plan to send 250,000 militiamen down the border. Yes, that is true. But what happened with that? If we're lucky, not much.
+I told you that Dean Compton had a plan to send 250,000 militiamen down the border. Yes, that is true.
+
+[02:18:50] Caller 19:  
+But what happened with that?
+
+[02:18:51] Art Bell:  
+Um, if we're lucky, not much.
 
 [02:18:56] Caller 19:  
-Well, I mean, this was big news a couple weeks ago. You're telling me about a lot border.
+Well, I mean, this was big news a couple weeks ago. You're telling me about a border war.
 
 [02:19:01] Art Bell:  
 Well, hopefully, hopefully, we managed to quiet that one down. I hope to hell that's true. I brought a information person on national militia information person who tried to say it's a bad idea. Don't do it. And with any luck, enough people will not do it, so we won't have trouble.

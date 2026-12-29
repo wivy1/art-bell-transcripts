@@ -2018,13 +2018,19 @@ That leads into my second question.
 So if I get but then if I get down if I'm at ten fifteen thousand feet and I'm only 2 miles to the west of the landing site, I will continue to fall to a lower altitude. Minimum opening altitude though would probably be oh probably around 8 to 10 thousand feet because that way if the primary parachute system failed, there'd be plenty of time for the backup.
 
 [02:17:08] Art Bell:  
-Boy, it sure would be impressive for the people on the ground if you can come nearly back to the launch point. Yeah, that would be awesome. Yeah, sweet.
+Boy, it sure would be impressive for the people on the ground if you can come nearly back to the launch point.
+
+[02:17:12] Brian Walker:  
+Yeah, that would be sweet, huh?
+
+[02:17:13] Art Bell:  
+That would be awesome. Yeah, sweet.
 
 [02:17:15] Brian Walker:  
-The goal is to come back and land in the same area where I took off. I mean, yeah, right in front of the
+The goal is to come back and land in the same area where I took off. I mean, that's one of the-
 
-[02:17:21] Art Bell:  
-Camera.
+[02:17:20] Art Bell:  
+Yeah, right in front of the camera.
 
 [02:17:22] Brian Walker:  
 Yeah, this has got to be done. You know, I'm not going to splash down somewhere, you know, 100 miles away and then show up.

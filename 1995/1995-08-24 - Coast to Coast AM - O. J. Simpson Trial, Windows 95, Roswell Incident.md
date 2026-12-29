@@ -2400,10 +2400,16 @@ Right? And they're supposed to have them on display over there on the 28th of th
 Well, that would be something to see, and maybe after the broadcast on the 28th, why a lot more people are going to want to see it, wouldn't you think?
 
 [02:31:28] Caller 33:  
-I would think so. Mm hmm. But the trip is not too bad. $375 from Denver will take you to everything.
+I would think so.
+
+[02:31:29] Art Bell:  
+Mm-hmm.
+
+[02:31:30] Caller 33:  
+But the trip is not too bad. $375 from Denver, which includes everything. We're going.
 
 [02:31:36] Art Bell:  
-Going. You're going to go, huh?
+You're going to go, huh?
 
 [02:31:37] Caller 33:  
 Yeah.

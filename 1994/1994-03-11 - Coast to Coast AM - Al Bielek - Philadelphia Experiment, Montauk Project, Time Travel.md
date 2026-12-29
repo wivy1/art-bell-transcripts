@@ -188,7 +188,13 @@ Yes.
 I cannot. I'm really quite disgusted with the actions of this principal, as I believe a lot of people are. And I will say that in my experience being raised in the South, and I believe that I have you know a little bit of understanding of the way things are seen. And racism is a part of the Southern culture. Whether it be right, I'm not here to debate that.
 
 [00:21:32] Art Bell:  
-Right. Listen, listen. I have a break coming up. I'm going to ask you to hold on. Can you hold on? All right. Good. I've been wanting to snag somebody on this particular topic. More in a moment from the High Desert and the CBC Radio Network.
+Right. Listen, listen. I have a break coming up. I'm going to ask you to hold on. Can you hold on?
+
+[00:21:36] Caller 2 (Jeff):  
+Sure, certainly.
+
+[00:21:37] Art Bell:  
+All right. Good. I've been wanting to snag somebody on this particular topic. More in a moment from the High Desert and the CBC Radio Network.
 
 [00:22:10] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and Coast to Coast AM with Art Bell. Now here again is Art.

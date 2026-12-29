@@ -1919,13 +1919,13 @@ You would have a classic dirty bomb, I think.
 Yeah, you'd have.
 
 [02:41:56] Charles Till:  
-No, I don't. I don't think it's a
+No, I don't. I don't think it's a-
 
 [02:41:58] Art Bell:  
 Bad idea.
 
 [02:41:59] Charles Till:  
-An idea that you-
+An idea that should be pursued.
 
 [02:42:00] Art Bell:  
 Okay, got it. East of the Rockies, you're on the air with Dr. Till. Hello.

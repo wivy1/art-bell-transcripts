@@ -1009,10 +1009,22 @@ In Seattle. Seattle, Washington. Listening to KOMO. Yes. And you had a comment a
 No, I remember. Well, it's really interesting because I'm a liberal black guy. I always listen to your station. I always listen to your show, and I just wanted to make a comment about Louis Farrakhan and also.
 
 [01:43:38] Art Bell:  
-Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday. Mm-hmm. I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan in the very near future, so it is in the works. I did my part. It's up to them now.
+Oh, okay. Let me tell you. Let me tell you. I am pursuing that with all vigor. I spoke with Minister Keith X. Day before yesterday.
 
-[01:44:08] Caller 18:  
-And I just wanted to clarify something. A while back you had a show. It was about the race issue in the United States.
+[01:43:52] Caller 18:  
+Mm-hmm.
+
+[01:43:52] Art Bell:  
+I faxed them all the information, and he promises me he will try and pursue an interview with me for with Louis Farrakhan
+
+[01:44:01] Caller 18:  
+Mm-hmm.
+
+[01:44:02] Art Bell:  
+in the very near future, so it is in the works. I did my part. It's up to them now.
+
+[01:44:07] Caller 18:  
+Mm-hmm. And I just wanted to clarify something. A while back you had a show. It was about the race issue in the United States.
 
 [01:44:16] Art Bell:  
 Yes, I recall.

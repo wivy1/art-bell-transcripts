@@ -3247,10 +3247,10 @@ I've got half a fax from Ed Dames right now. It says, "Art, we did technical rem
 Oh.
 
 [02:27:39] Art Bell:  
-Can you believe it? Yeah,
+Can you believe it?
 
-[02:27:41] Caller 26 (Nick):  
-I can believe it. But I mean, it's kind of goes. It's staying, keeping pace with everything else.
+[02:27:40] Caller 26 (Nick):  
+Yeah, I can believe it. But I mean, it's kind of goes. It's staying, keeping pace with everything else.
 
 [02:27:47] Art Bell:  
 Anyway, you were mentioning Ed Dames.

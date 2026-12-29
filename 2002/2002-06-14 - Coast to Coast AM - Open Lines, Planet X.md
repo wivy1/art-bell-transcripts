@@ -2032,19 +2032,13 @@ Right. Well, I was a contractor out there, and I did see a not anything that was
 Well, did you hear talk?
 
 [01:52:38] Caller 25 (Mary):  
-Yes, I've heard talk about Planet X for a while now, but it's you
+Yes, I've heard talk about Planet X for a while now, but it's like-
 
 [01:52:42] Art Bell:  
-At
-
-[01:52:42] Caller 25 (Mary):  
-That
-
-[01:52:42] Art Bell:  
-You wait. Like
+You at that- You wait. Whoa, slow down, slow down.
 
 [01:52:43] Caller 25 (Mary):  
-Office talk,
+Like office talk.
 
 [01:52:44] Art Bell:  
 Office talk at NASA about Planet X?

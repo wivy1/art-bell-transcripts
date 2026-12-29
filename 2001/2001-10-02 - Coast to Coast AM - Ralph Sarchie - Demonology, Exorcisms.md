@@ -1690,7 +1690,7 @@ Very good. Excellent. I had one question for you that maybe isn't directly relat
 Yeah, sure.
 
 [02:07:45] Caller 18:  
-And in it, he seems to think that there's this nationwide cabal, I guess, of ritual magicians. And I'm wondering if you think that there's if there's anything to that, as far as maybe an increase in demonic possessions being related to the activity of some of these groups, and if you've ever run across any of their, I don't know, I guess lower level. I guess, in your work as a police officer in New York.
+And in it, he seems to think that there's this nationwide cabal, I guess, of ritual magicians. And I'm wondering if you think that there's if there's anything to that, as far as maybe an increase in demonic possessions being related to the activity of some of these groups, and if you've ever run across any of their, I don't know, I guess lower-level soldiers, I guess, in your work as a police officer in New York.
 
 [02:08:20] Ralph Sarchie:  
 As far as my

@@ -437,7 +437,7 @@ Well over 30,000, Art.
 30,000?
 
 [00:37:11] Brad Steiger:  
-Yeah. And again, let me qualify. I don't pretend that this is strictly scientific because these are people who have written to me or have responded when Sherry and I have given a seminar or whatever. So again, these people are interested in the paranormal, so I'm not trying to say that this is the man in the street.
+Yeah. And again, let me qualify. I don't pretend that this is strictly scientific because these are people who have written to me or have responded when Sherry and I have given a seminar or whatever. So again, these people are interested in the paranormal, so I'm not trying to say that this is the man in the street type of thing.
 
 [00:37:33] Art Bell:  
 Sure, sure. But of that number, 48% responded they have seen a ghost.

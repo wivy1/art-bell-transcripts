@@ -173,7 +173,7 @@ It's not a debate, but just the interview and having callers call in for you.
 Yes.
 
 [00:20:47] Caller 2 (Ronnie):  
-And crap! Who took your spot?
+And crap! Who took your spot on your old show?
 
 [00:20:53] Art Bell:  
 You're all nervous, aren't you?
@@ -626,13 +626,13 @@ Said in the dark stays in the dark. Call Midnight in the Desert at 1-952-CALL-AR
 Again, note those numbers, but don't call them just quite yet. Charles Faddis is my guest. We're talking about well, we've been talking about ISIS, and I'm going to move it away from ISIS a little bit, I think, because it's sort of depressing, in a way, because I just don't see our way clear to a victory. Hopefully that'll happen. We just concluded an agreement with Iran, and apparently they're saying we promise not to make a nuclear weapon, and in return for that, we're going to give them. Money, I guess. Allow them trade, selling oil, all kinds of goodies, go their way in return for we promise we won't make a nuke. Number one, in your position as a not an analyst, but if you were an analyst, have we made a good deal or have we made a bad deal?
 
 [01:13:10] Charles Faddis:  
-So you left ISIS because it was too depressing. You sure you want to talk about this topic? Oh, I'm good about puppies and rainbows.
+So you left ISIS because it was too depressing. You sure you want to talk about this topic? Or maybe we should talk about puppies and rainbows or something like that.
 
-[01:13:18] Art Bell:  
-No, I'm good. Let's head right over here. Okay.
+[01:13:15] Art Bell:  
+Oh, I'm good. No, I'm good. Let's head right over here.
 
 [01:13:23] Charles Faddis:  
-No, it's not a good deal. It's a terrible deal. It's a really terrible idea. You know, it's anytime we talk weapons of mass destruction, which for good or for worse, I've worked with for a lot of years. We could get lost in a lot of technical stuff, but just to break this down, I mean, first of all, even if it was effective, even if they actually intended to abide by this, handing them what is it, $100 billion in frozen assets that they're going to get, opening them up to trade, allowing them to now import the most advanced weapons they want from all over the world, and they'll be flush with cash to buy it.
+Okay. No, it's not a good deal. It's a terrible deal. It's a really terrible idea. You know, it's anytime we talk weapons of mass destruction, which for good or for worse, I've worked with for a lot of years. We could get lost in a lot of technical stuff, but just to break this down, I mean, first of all, even if it was effective, even if they actually intended to abide by this, handing them what is it, $100 billion in frozen assets that they're going to get, opening them up to trade, allowing them to now import the most advanced weapons they want from all over the world, and they'll be flush with cash to buy it.
 
 [01:14:04] Art Bell:  
 Right.

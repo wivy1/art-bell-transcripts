@@ -402,7 +402,7 @@ They do.
 [00:37:49] Ted Flynn:  
 Okay, but say they allow it there, but in the classroom you can't have any sort of even a moment of silence legally.
 
-1973, we had Roe versus Wade, which legalized abortion in the United States. The roots of violence are senned in spiritual things. That if there isn't any sort of spiritual dimension in a person's life, the fruits are what we're now seeing in Oklahoma and in Waco and other parts of the world, there's a total stripping of a person's identity from the spiritual. So that's why you're seeing the news like it is every night.
+1973, we had Roe versus Wade, which legalized abortion in the United States. The roots of violence are centered in spiritual things. That if there isn't any sort of spiritual dimension in a person's life, the fruits are what we're now seeing in Oklahoma and in Waco and other parts of the world, there's a total stripping of a person's identity from the spiritual. So that's why you're seeing the news like it is every night.
 
 But when you were brought up, I'll bet you know you could leave your bike on your front lawn and you know you were able to.
 

@@ -791,10 +791,10 @@ Well, it's about two hours from Atlanta.
 From Atlanta, near Charleston, anywhere?
 
 [00:46:45] Caller 9:  
-About four hours from Charleston. Mm-hmm.
+About four hours from Charleston.
 
-[00:46:48] Art Bell:  
-Florence, Columbia, Spartanburg, Greenwood.
+[00:46:47] Art Bell:  
+Mm-hmm. Florence, Columbia, Spartanburg, Greenwood.
 
 [00:46:51] Caller 9:  
 Greenwood.
@@ -836,7 +836,31 @@ Ah, yes.
 It reminded me of a question that I once had. Can blind people dream?
 
 [00:48:42] Art Bell:  
-Yeah, absolutely, they do. Now, how they dream and how their dreams differ from ours is a really interesting question, and I would like to talk to a sightless person about that. I would assume, sightless since birth, would be very different. If you had been at one time sighted and lost your vision, then you probably dream fairly normally. But never having been sighted, it's an interesting question. Would it be like you know smells and sounds or? I would think so, but I'm not sure about that. Let's ask. Okay. We'll do that. But I think it is an important question. Why would they put Braille at a drive-up ATM? Good question. Uh huh. It is a good question. Thank you very much for the call. I mean, what it presumes is impossible. So. But he's right. Would a sightless person dream as we dream? Sightless since birth. Would a sightless person please call? I really would like to know myself. That's curious, isn't it? First-time caller line. You're on the air.
+Yeah, absolutely, they do. Now, how they dream and how their dreams differ from ours is a really interesting question, and I would like to talk to a sightless person about that. I would assume, sightless since birth, would be very different. If you had been at one time sighted and lost your vision, then you probably dream fairly normally.
+
+[00:49:03] Caller 10:  
+Mm-hmm.
+
+[00:49:04] Art Bell:  
+But never having been sighted, it's an interesting question.
+
+[00:49:07] Caller 10:  
+Would it be like, you know, smells and sounds, or-
+
+[00:49:10] Art Bell:  
+I would think so, but I'm not sure about that. Let's ask.
+
+[00:49:14] Caller 10:  
+Okay.
+
+[00:49:15] Art Bell:  
+We'll do that. But I think it is an important question. Why would they put Braille at a drive-up ATM?
+
+[00:49:21] Caller 10:  
+Good question.
+
+[00:49:22] Art Bell:  
+Uh huh. It is a good question. Thank you very much for the call. I mean, what it presumes is impossible. So. But he's right. Would a sightless person dream as we dream? Sightless since birth. Would a sightless person please call? I really would like to know myself. That's curious, isn't it? First-time caller line. You're on the air.
 
 [00:49:52] Caller 11:  
 Hi, Art. I wanted to ask. I invented. I'm calling from Stockton.
@@ -3790,10 +3814,10 @@ Yes, Randy.
 You know when you had Major Dames on that first half-hour segment?
 
 [02:35:54] Art Bell:  
-Yes. You
+Yes.
 
 [02:35:55] Caller 119 (Randy):  
-Asked him where people should go to prepare for this, and he said cold weather climate would be good because it would protect them from diseases.
+You asked him where people should go to prepare for this, and he said cold weather climate would be good because it would protect them from diseases.
 
 [02:36:03] Art Bell:  
 Yes.

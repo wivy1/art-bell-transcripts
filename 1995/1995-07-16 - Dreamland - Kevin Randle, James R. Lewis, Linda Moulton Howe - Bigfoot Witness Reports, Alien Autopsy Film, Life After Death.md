@@ -903,7 +903,13 @@ Does this mean I might get wings? I mean, I've always said I kind of always envi
 Well, I don't know. I mean, I think the wings are symbolic, symbolic of the of power and spiritual flight and all of that. I don't think that that's meant to be taken quite so literally.
 
 [01:05:41] Art Bell:  
-I see. Let's take a couple of calls for the fun of it. See what's going on here. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from, please? Yes, it is. Where are you calling from?
+I see. Let's take a couple of calls for the fun of it. See what's going on here. East of the Rockies, you're on the air with Doctor Lewis. Where are you calling from, please?
+
+[01:05:50] Caller 1:  
+Um, is this Art Bell speaking?
+
+[01:05:52] Art Bell:  
+Yes, it is. Where are you calling from?
 
 [01:05:55] Caller 1:  
 Santa Clara.

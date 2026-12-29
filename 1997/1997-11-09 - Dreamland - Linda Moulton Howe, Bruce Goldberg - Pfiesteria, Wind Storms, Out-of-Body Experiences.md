@@ -590,7 +590,7 @@ Sure, but I've got a specific question I want to ask first.
 Oh, yeah, sure.
 
 [01:24:11] Art Bell:  
-And I began to develop it as we went into the news, and that is, you mentioned in the East they will use a
+And I began to develop it as we went into the news, and that is, you mentioned in the East they will use a "Om."
 
 [01:24:19] Bruce Goldberg:  
 Yes.

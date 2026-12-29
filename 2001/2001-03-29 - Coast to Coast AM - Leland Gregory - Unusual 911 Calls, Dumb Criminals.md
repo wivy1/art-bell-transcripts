@@ -851,7 +851,7 @@ I hope so. This is the third night in a row we've had to report the crime of dis
 Hello.
 
 [00:34:35] Art Bell:  
-Well, not a word about where they are or anything else.
+Well, not a word about where they are or anything, huh?
 
 [00:34:37] Leland Gregory:  
 No, yeah, really. I never noticed that. I have a neighbor. Just can you put them under arrest? Thank you.

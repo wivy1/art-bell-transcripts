@@ -436,10 +436,16 @@ And you're out in the middle of the country, you'll see all that speckle.
 Yes.
 
 [01:02:11] Richard C. Hoagland:  
-That is random white noise, and what they were able to do was to hook up with a laptop, these little gadgets that they made up that were extremely portable, and they called them eggs, E-G-G-S, because it was a kind of a pun on the idea that they wanted to wire the world, and they wanted to do something like an electroencephalogram, but they actually were playing with the phrase ElectroGaiaGram, the idea that Gaia, the consciousness of the Earth, diagram.
+That is random white noise, and what they were able to do was to hook up with a laptop, these little gadgets that they made up that were extremely portable, and they called them eggs, E-G-G-S, because it was a kind of a pun on the idea that they wanted to wire the world, and they wanted to do something like an electroencephalogram, but they actually were playing with the phrase ElectroGaiaGram.
 
-[01:02:43] Art Bell:  
-That's good.
+[01:02:39] Art Bell:  
+Oh, that's interesting.
+
+[01:02:39] Richard C. Hoagland:  
+The idea that Gaia, the consciousness of the Earth-
+
+[01:02:41] Art Bell:  
+Gaia. GaiaGram, that's good.
 
 [01:02:44] Richard C. Hoagland:  
 ElectroGaiaGram, and then of course that was EEG.
@@ -1173,10 +1179,10 @@ Well, the reason it's relevant is because if we're looking, and by the way, you 
 Right?
 
 [01:57:13] Richard C. Hoagland:  
-So you have to date correlates of things like organics. They're estimating. This is going to blow your socks off, Art. They're estimating now that this stuff down there, half a mile below, you know, off Cuba, below the surface of the ocean, is 50,000 years old.
+So you have to date correlates of things like organics. They're estimating. This is going to blow your socks off, Art. They're estimating now that this stuff down there, half a mile below, you know, off Cuba, below the surface of the ocean, is 50,000 years old. I'm betting it's closer-
 
-[01:57:30] Art Bell:  
-I'm betting, Richard. Richard, how would you imagine it got down that far? Because we all know, even during the last ice age, you could account for maybe 900 feet.
+[01:57:32] Art Bell:  
+Richard. Richard, how would you imagine it got down that far? Because we all know, even during the last ice age, you could account for maybe 900 feet.
 
 [01:57:42] Richard C. Hoagland:  
 Exactly,
@@ -1215,7 +1221,7 @@ Because it makes everything you've done, Art, and all the topics and people that
 That's it. That really is it. You're right, and you know something, Richard. I don't have to measure it to know that it's true, but it nevertheless fascinates and comforts me to know that it can be measured. I never want for one second doubted that it was true, and I don't need the charts to believe it. But the charts are effing amazing.
 
 [02:05:37] Richard C. Hoagland:  
-They really are. You know, my friend and yours, Dannion, and I are living proof that this works. But if you want graphical proof, you look at those graphs. You then look at the timing. You know, when you read the article, you'll see the incredible timing. These, you know, I can't even describe them on the air appropriately put into planning this event, taking the planes, not hijacking the planes immediately. They waited. They waited for certain time windows, so that this celestial geometry would match their diabolical intent to have the maximum leverage. You're looking at that leverage. Look at that. The size of that graph.
+They really are. I mean, look. You know, my friend and yours, Dannion, and I are living proof that this works. But if you want graphical proof, you look at those graphs. You then look at the timing. You know, when you read the article, you'll see the incredible timing. These, you know, I can't even describe them on the air appropriately put into planning this event, taking the planes, not hijacking the planes immediately. They waited. They waited for certain time windows, so that this celestial geometry would match their diabolical intent to have the maximum leverage. You're looking at that leverage. Look at that. The size of that graph.
 
 [02:06:23] Art Bell:  
 If you think that's leverage, and it was, but look at this whole incredible anthrax thing, Richard. And nobody would minimize the fact that one person has died and many others have been either exposed or injured in that they're now ill from this. But you know, numerically, as I said earlier, in perspective, 20,000 people a year die of flu, so
@@ -1461,7 +1467,7 @@ If one tenth of the audience you have tonight right now go to the web, have comp
 Yes.
 
 [02:19:46] Richard C. Hoagland:  
-I mean it is an extraordinarily uplifting, positive, proactive.
+I mean it is an extraordinarily uplifting, positive, proactive thing we all can do.
 
 [02:19:50] Art Bell:  
 Oh, I know. I've had a whole lot of very informed guests on the subject of nanotechnology, but the difference here is this isn't future shock. This isn't science fiction. This is here and ready to go to work and kill this crap now. It'll work now. It is working now. It's already done. It's accomplished. All they would have to do is finish testing and distribute it, and it would end a lot of our present troubles.
@@ -1932,7 +1938,13 @@ Okay, but it's not. Yeah, but it's not irrelevant. It's going to tell us many th
 Yeah, and the one thing I guess I forgot to tell everybody is that my sources are saying that we're not dealing with Mayan kind of architecture. We're dealing with something more sophisticated, Art. Yeah.
 
 [02:53:58] Art Bell:  
-Well, how can you not think, at least think about Atlantis when you talk about this, Richard? Exactly. How can you not?
+Well, how can you not think, at least think about Atlantis when you talk about this, Richard? How can you-
+
+[02:54:05] Richard C. Hoagland:  
+Precisely.
+
+[02:54:05] Art Bell:  
+How can you not?
 
 [02:54:06] Richard C. Hoagland:  
 You can't, and that's why I went back to the Templar business because, where we got onto that, as I was saying, if they picked up ancient traditional documentation preserved as sacred knowledge from a long time ago,

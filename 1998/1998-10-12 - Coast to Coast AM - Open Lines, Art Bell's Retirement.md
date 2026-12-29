@@ -61,7 +61,7 @@ Okay. Have you ever heard of Gary Zukav?
 No.
 
 [00:01:30] Caller 1:  
-Okay. The Dancing Wu Li Masters. Now he, I believe, is a professor. Was a professor out at Berkeley. And this book, this was years ago. I read this. I haven't been in the subject matter for years. It's really - you brought me back to it. He sort of came to the conclusion. I don't believe he was actually a physics professor. But this is a layman's book on the concept that physics can today, even or at that point, proves that there not only is a fourth dimension, but that really anything is possible.
+Okay. The Dancing Wu Li Masters. Now he, I believe, is a professor. Was a professor out at Berkeley. And this book, this was years ago. I read this. I haven't been in the subject matter for years. It's really - you brought me back to it. They sort of - or he sort of came to the conclusion. I don't believe he was actually a physics professor. But this is a layman's book on the concept that physics can today, even or at that point, proves that there not only is a fourth dimension, but that really anything is possible.
 
 [00:02:10] Art Bell:  
 All right. Well, I don't think there's been actual proof of it yet, and I think that the reference to other dimensions is generally made by people of the caliber of Dr. Michio Kaku. And yet you've got to remember, these are theoretical physicists, not that there is any specific proof, but that these are theories. And I'm not familiar with any absolute proof that there is such a thing as any dimension beyond the third. If you ask my personal point of view, I would have to say I believe there is. Well, for those of you who leave us at this hour, goodbye.

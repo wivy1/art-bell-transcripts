@@ -740,7 +740,19 @@ Hello, Linda. Hello, Art. Hi. Hi. I saw a creature when I was camping in Pennsyl
 Somewhat. I get a lot of reports from there.
 
 [01:22:06] Caller 3:  
-Okay, great. Well, I was with a couple friends of mine, and they saw it as well. And it had yellow eyes. It had almost like a human face with very long, very big, almost kind of wrinkly ears that had hair on their fur on that as well, and on their faces, like all the way on its face, it had very large hands, but very skinny arms. Mhm. And it also had. I noticed that its legs were, you know, like the knees bent backwards, like hyperextending, you know, in a way. And
+Okay, great. Well, I was with a couple friends of mine, and they saw it as well. And it had yellow eyes. It had almost like a human face with very long, very big, almost kind of wrinkly ears that had hair on their fur on that as well, and on their faces, like all the way on its face, it had very large hands.
+
+[01:22:36] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:22:37] Caller 3:  
+But very skinny arms.
+
+[01:22:39] Linda S. Godfrey:  
+Mm-hmm.
+
+[01:22:40] Caller 3:  
+And it also had- I noticed that its legs were, you know, like the knees bent backwards, like hyperextending, you know, in a way. And
 
 [01:22:52] Linda S. Godfrey:  
 Classic descriptions.

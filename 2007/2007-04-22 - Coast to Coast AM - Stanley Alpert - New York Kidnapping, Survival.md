@@ -110,7 +110,7 @@ Hello.
 Hello.
 
 [00:18:59] Caller 4:  
-Yes. Hi, Art Bell. How you doing? Is this the first time? Is this the first-time caller line?
+Yes. Hi, Mr. Bell. How you doing? Is this the first time? Is this the first-time caller line?
 
 [00:19:06] Art Bell:  
 No, it's the East of the Rockies line.

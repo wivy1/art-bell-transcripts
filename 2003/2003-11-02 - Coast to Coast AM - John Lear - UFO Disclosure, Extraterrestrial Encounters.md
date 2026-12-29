@@ -752,10 +752,10 @@ They will not like it, but it's a one time shot. I want to do, you know, I want 
 Well, I mean, if what we just discussed, if in fact we perhaps rightly ought to be thinking of them as God in the sense of the word, I guess of our creators.
 
 [01:39:38] John Lear:  
-No, no, no, no, no. Don't confuse that. They want us to think of God and Jesus and Mary and all that, in the context that they, you know, they made all that. They made the religion. They gave us the Ten Commandments, all that, merely so that we wouldn't hurt ourselves while the experiment is going on. But as soon as we figure out that it's them, then the experiment, you know, for all I know, maybe over-
+No, no, no, no, no. Don't confuse that. They want us to think of God and Jesus and Mary and all that, in the context that they, you know, they made all that. They made the religion. They gave us the Ten Commandments, all that, merely so that we wouldn't hurt ourselves while the experiment is going on. But as soon as we figure out that it's them, then the experiment, you know, for all I know, may be terminated.
 
-[01:40:06] Art Bell:  
-Terminated.
+[01:40:05] Art Bell:  
+Maybe over? Terminated?
 
 [01:40:08] John Lear:  
 Well, yeah, they might decide to clean out the petri dish and say, "Well, boy, you know that was a mistake. Let's do another one."
@@ -770,7 +770,13 @@ No, no.
 I look the environment, and maybe the picture isn't big enough. But you know, I see the North Pole melting, the Antarctic melting, all these really weird things going on right now in our environment, and that would seem to be a real troubled spot for us. But again, I may not be looking at a big enough picture. I don't know. I mean, does that give us a failing grade? Is there some greater thing that we are to attain for them? I wonder what the nature of the experiment is, John.
 
 [01:41:03] John Lear:  
-I wouldn't even know what the experiment was about, and the reason is because every time you learn something new, the first thing the guy who's going to tell it is, well, to know to understand this. First, you have to know about so-and-so. Do you know about so-and-so? No. So then they have to explain such and such. So since I don't know such and such, I can't possibly, you know, presume to know what the experiment is about. Do you understand?
+I wouldn't even know what the experiment was about, and the reason is because every time you learn something new, the first thing the guy who's going to tell it is, well, to know to understand this. First, you have to know about so-and-so. Do you know about so-and-so? No.
+
+[01:41:20] Art Bell:  
+Mm-hmm.
+
+[01:41:21] John Lear:  
+So then they have to explain such and such. So since I don't know such and such, I can't possibly, you know, presume to know what the experiment is about. Do you understand?
 
 [01:41:31] Art Bell:  
 Yes.

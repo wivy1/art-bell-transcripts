@@ -1511,7 +1511,13 @@ No, no, no, no. These are little tiny things that are going to be the future of 
 People can phone in with the answer. That's the quiz. Any anybody phones in with the right answer.
 
 [01:52:48] Art Bell:  
-Quantum. Thank you. Yeah, it just occurred to me. Quantum computers, and when we get to that stage, the speed is going to be so enormous that it's not really all that hard to. I mean, I don't. I'm not sure exactly what consciousness is. It's probably a factor of storage and speed.
+Quantum. Thank you.
+
+[01:52:49] Kevin Warwick:  
+Oh, quantum computers, yeah.
+
+[01:52:50] Art Bell:  
+Yeah, it just occurred to me. Quantum computers, and when we get to that stage, the speed is going to be so enormous that it's not really all that hard to. I mean, I don't. I'm not sure exactly what consciousness is. It's probably a factor of storage and speed.
 
 [01:53:07] Kevin Warwick:  
 Yeah, I mean, I again, you can start to look at human consciousness, but then there's also the potential for machine consciousness, and for us to say, oh, this machine is not conscious, therefore we don't have to worry about it. I mean, I think that is so crazy as to be, you know, we should ignore that straight away. Just like saying this bat or this cow is not conscious, it's a creature that's living in a different way from we what we are, and we know that computers have in the way they operate a lot of advantages over humans. Yes, the memory capabilities, the speed that you're referring to, the accuracy, the repeatability. There are so many things that we know for sure. How many other things? Communication is another thing. I think technology has an enormous advantage over humans.

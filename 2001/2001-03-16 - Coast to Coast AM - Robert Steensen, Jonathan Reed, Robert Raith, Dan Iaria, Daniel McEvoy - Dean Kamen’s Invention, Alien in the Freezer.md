@@ -1262,7 +1262,13 @@ Absolutely. I took another branch what I found over by where the obelisk was, wh
 And what about when you touched this thing? Was it cold?
 
 [01:53:00] Jonathan Reed:  
-It was cold like dry ice, but it felt like stone. And when I originally had fell against it, the tone that was giving out this low ebbing harmonic, this kind of a irritating sound instantly changed to a more pleasant sound, a lighter sound.
+It was cold like dry ice, but it felt like stone. And when I originally had fell against it, the tone that was giving out this low ebbing harmonic, this kind of a irritating sound instantly changed to a more pleasant sound.
+
+[01:53:19] Art Bell:  
+Hmm.
+
+[01:53:19] Jonathan Reed:  
+A lighter sound.
 
 [01:53:21] Art Bell:  
 All right. All right. So anyway, you had enough presence of mind by this time. Hours have gone by, to grab your camera and to begin taking photographs. What describe the photographs that we have on the website? What you took?

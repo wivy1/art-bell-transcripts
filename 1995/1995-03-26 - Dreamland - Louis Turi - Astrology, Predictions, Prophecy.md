@@ -729,7 +729,13 @@ Okay, we have the same problem that your listeners don't seem to grasp. Okay, th
 Now, on the date I gave you, you could be anywhere in the world. This energy will manifest itself not only as an earthquake. You don't want to miss the picture, looking at one single manifestation of nature.
 
 [00:44:35] Caller 7:  
-I'm afraid I tuned in late and I missed the dates that you gave. Could you provide me those once again, please? Okay. Yes.
+I'm afraid I tuned in late and I missed the dates that you gave. Could you provide me those once again, please?
+
+[00:44:40] Louis Turi:  
+Okay.
+
+[00:44:40] Art Bell:  
+Yes.
 
 [00:44:41] Louis Turi:  
 April 2, 16, 23, 28, May 7, 13, 19, 25, June 1, 10, 22, 29, and I guarantee you that on those dates you will experience nature's destructive force.
