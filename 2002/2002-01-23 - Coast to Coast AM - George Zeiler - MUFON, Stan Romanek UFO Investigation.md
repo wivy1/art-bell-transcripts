@@ -772,7 +772,19 @@ You know why this recurring in September wasn't the only time he was shown on Fo
 Oh,
 
 [01:09:18] George Zeiler:  
-We have him doing, but he had some lesions. Oh, and we put under black light that fluoresced. Oh, mind an unusual phenomena that is not common to that type of close encounter.
+We have him doing, but he had some lesions.
+
+[01:09:23] Art Bell:  
+Oh.
+
+[01:09:23] George Zeiler:  
+And we put under black light that fluoresced.
+
+[01:09:27] Art Bell:  
+Oh. My, my.
+
+[01:09:29] George Zeiler:  
+An unusual phenomena that is not common to that type of close encounter.
 
 [01:09:39] Art Bell:  
 Lesions that fluoresced under light. Now that's pretty interesting.

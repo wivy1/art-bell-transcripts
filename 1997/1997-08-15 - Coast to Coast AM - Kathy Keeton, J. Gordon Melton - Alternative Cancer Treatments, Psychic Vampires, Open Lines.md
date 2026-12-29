@@ -155,10 +155,10 @@ Is that all she did, Kathy?
 Yeah, two pills a day. It is miraculous that a woman should have children after having gone through radiation and chemotherapy.
 
 [00:10:03] Art Bell:  
-So, they gave you this horrible little thing, and I suppose, what did you do?
+So, they gave you this horrible little thing, and I suppose, what did you tell them?
 
 [00:10:08] Kathy Keeton:  
-Then, when I said I wasn't going to do it, they started calling me an idiot and a fool, and I was going to die. And they were very serious. They nagged me to death, and they nagged Bob to death too. I mean, they would call him up and say, you know, we've got to talk her into this.
+Yeah, and then when I said I wasn't going to do it, they started calling me an idiot and a fool, and I was going to die. And they were very serious. They nagged me to death, and they nagged Bob to death too. I mean, they would call him up and say, you know, we've got to talk her into this.
 
 [00:10:27] Art Bell:  
 Oh boy. Did you know at that moment what you were going to do, or did you just kind of go go home in shock and think about it?
@@ -539,7 +539,7 @@ Yes. Well, and unfortunately, diet is part of the thing. There are other things 
 Except for one kind.
 
 [00:23:52] Kathy Keeton:  
-Downloaded, but absolutely no sleeping pills.
+Dilaudid, but absolutely no sleeping pills.
 
 [00:23:59] Art Bell:  
 Let me ask you this, Kathy: How much effect do you think the diet itself has versus how much the hydrazine sulfate is having?
@@ -2323,10 +2323,10 @@ Really.
 Other members of the immediate family and prominent friends and associates.
 
 [01:57:17] Art Bell:  
-You mean, in the middle of the night, the husband is liable to find his wife gorging herself upon him, something like that.
+You mean, in the middle of the night, the husband is liable to find his wife gorging herself upon him?
 
 [01:57:30] J. Gordon Melton:  
-It's usually the other way around that the husband is likely to come back and gorge himself on the wife. There's actually a tradition in gypsy culture that of husbands coming back and having sex with their wives, and there's this kind of interesting connection. If during the first year after a woman becomes a widow, if she becomes pregnant, it is generally attributed to the action of her husband having become a vampire and coming back and raped her.
+Something like that. It's usually the other way around that the husband is likely to come back and gorge himself on the wife. There's actually a tradition in gypsy culture that of husbands coming back and having sex with their wives, and there's this kind of interesting connection. If during the first year after a woman becomes a widow, if she becomes pregnant, it is generally attributed to the action of her husband having become a vampire and coming back and raped her.
 
 [01:58:06] Art Bell:  
 Ooh,

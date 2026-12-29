@@ -960,13 +960,28 @@ All right, back to Patrick. I want to hear the cat thing again.
 Okay, here it comes. Here it comes.
 
 [01:13:44] Art Bell:  
-Yeah, that is not good. Whatever that is, it's not good. And I like it and don't like it. I like it because it scares me and don't like it because it scares me.
+Mm.
+
+[01:13:52] Art Bell:  
+Yeah, that is not good. Whatever that is, it's not good. And I -
+
+[01:13:59] Patrick Burns:  
+Yeah.
+
+[01:14:00] Art Bell:  
+I like it and don't like it. I like it because it scares me and don't like it because it scares me.
 
 [01:14:05] Patrick Burns:  
-It scares you. Yeah.
+It scares you. Yeah. Right.
 
 [01:14:07] Art Bell:  
-I'm sorry. Either way, I guess. Okay. All right, onward we go. And listen to me, everybody. Please listen to me. This is something you can do. Don't believe it, fine. Do it yourself. Most people now have an Android, an Apple, or God help us, you know. Same thing Patrick has.
+Yeah, I'm sorry. Either way, I guess.
+
+[01:14:09] Patrick Burns:  
+Yeah.
+
+[01:14:10] Art Bell:  
+Okay. All right, onward we go. And listen to me, everybody. Please listen to me. This is something you can do. Don't believe it, fine. Do it yourself. Most people now have an Android, an Apple, or God help us, you know. Same thing Patrick has.
 
 [01:14:35] Patrick Burns:  
 That's not my phone, by the way. I'm not stuck on an Android. I hold on to it. It's a glorified audio recorder.

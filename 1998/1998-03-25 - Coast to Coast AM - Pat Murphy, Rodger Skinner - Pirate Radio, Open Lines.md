@@ -1903,13 +1903,25 @@ I think what the pirates have found the commercial broadcasters have lost is tha
 Now, there's other aspects. We're talking about the micro power FM broadcasters, but there are literally hundreds of short wave broadcasters who do probably some of the best production I have ever heard on radio, and they're on for 30, 40, 50 minutes. They're off the air. They're gone. So there's not only the FM, but there's also the short wave group that are very, very big. As you point out, there's some TV pirates, but they're very small and localized because TV signals don't get out as well as certainly shortwave or even at that.
 
 [01:28:32] Art Bell:  
-That's well. There's some things I can't talk about. It can be done. Believe me, it can be done using channel single channel modulators and line amplifiers. And
+That's well. There's some things I can't talk about. It can be done. Believe me,
+
+[01:28:37] Pat Murphy:  
+Well, sure.
+
+[01:28:38] Art Bell:  
+it can be done using channel, single channel modulators and
+
+[01:28:45] Pat Murphy:  
+Just being up on a hill.
+
+[01:28:45] Art Bell:  
+line amplifiers, and
 
 [01:28:48] Pat Murphy:  
-You're just being up on a hill someplace. There's nothing else.
+Sure, just being up on a hill someplace certainly helps.
 
 [01:28:50] Art Bell:  
-That's all it takes. God, I wish I could. I did some television, but I really can't. I can't talk about that.
+That's all it takes. That's all it takes. God, I wish I could. I did some television, but I really can't. I can't talk about that.
 
 [01:28:58] Pat Murphy:  
 You can't talk about that.
@@ -2592,8 +2604,8 @@ Well, we giggle.
 
 The FCC sends in SWAT teams, and
 
-[02:03:31] Pat Murphy:  
-It's interesting. The FCC has focused on the FM micro-power broadcasters in the past three years.
+[02:03:30] Pat Murphy:  
+Yeah. It's interesting. The FCC has focused on the FM micro-power broadcasters in the past three years.
 
 [02:03:37] Art Bell:  
 Yeah, and I don't understand that because it's probably the most innocuous of them all. In other words, FM is local; it's line of sight mostly. It's low power. It's probably not nearly as bothersome as something ingressing into the AM band or having big television.

@@ -1544,7 +1544,13 @@ That's a humongous amount of change.
 Sure.
 
 [01:37:21] Richard C. Hoagland:  
-So, how is it happening? Well, it gets even more interesting. I have been able to correlate with papers in the literature, which will be published in the book, sunspot or sun solar flares. All right. Yes. Activity on the sun.
+So, how is it happening? Well, it gets even more interesting. I have been able to correlate with papers in the literature, which will be published in the book, sunspot, uh, sun- sunspot- solar flares. All right?
+
+[01:37:32] Art Bell:  
+Yes.
+
+[01:37:32] Richard C. Hoagland:  
+Sudden activity on the sun.
 
 [01:37:34] Art Bell:  
 Yes.
@@ -2222,7 +2228,13 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of t
 Well, all right, Richard, I've got a question for you. If I sometimes seem impatient, it's like my questions are going at forty five and your answers are coming at thirty three and a third. You know, but let me try this one out. Dear Richard, you seem to have encountered a dichotomy in your logic of hyperdimensional physics and its possible use to save the Earth. You depend on physics, a physics that, from what I can determine so far, you cannot produce a mathematical equation. Not, not, not even one that I've heard you mention. It is a reasonable question. Can you produce any mathematical, a set of numbers that prove hyperdimensional physics? It's a reasonable question.
 
 [02:21:40] Richard C. Hoagland:  
-Well, prove is you know I mean at what level is prove? One of the things I've learned in the last 15 years of this whole debate about you know the artifacts of Cydonia is that some people look at this stuff and they say, oh my God, there's stuff down there. I knew. And other people look at it, and no matter what you show them, it's nope, can't see it.
+Well, prove is you know I mean at what level is prove? One of the things I've learned in the last 15 years of this whole debate about you know the artifacts of Cydonia is that some people look at this stuff and they say, oh my God, there's stuff down there.
+
+[02:21:52] Art Bell:  
+I knew.
+
+[02:21:53] Richard C. Hoagland:  
+And other people look at it, and no matter what you show them, it's nope, can't see it.
 
 [02:21:57] Art Bell:  
 You know what, Richard? I don't think it's ever going to change, and I will cite as an example the island of Okinawa, where they half the people are saying they've got definitive, not natural objects a hundred feet down or about eighty feet down below the surface of the ocean.

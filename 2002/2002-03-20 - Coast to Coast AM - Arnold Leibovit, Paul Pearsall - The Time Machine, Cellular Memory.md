@@ -1318,7 +1318,19 @@ And it just - it is very difficult. And every time the BBC or Germany television
 Yes,
 
 [01:33:13] Paul Pearsall:  
-And so many people pay a horrendous price, Art, for doing this. I know. I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
+And so many people pay a horrendous price, Art,
+
+[01:33:16] Art Bell:  
+I know.
+
+[01:33:16] Paul Pearsall:  
+for doing this.
+
+[01:33:18] Art Bell:  
+I know.
+
+[01:33:18] Paul Pearsall:  
+So I've had to guard their confidence so so carefully, and you have to remember, I'm a clinical neuropsychologist. I was trained to just worship this brain as the be-all and end-all, but I have learned now that all these metaphors, everything we've said about the heart, is literally true. It thinks, it connects with other hearts. If we, you know, the brain's had its turn for a few decades, maybe it's time to look at the heart.
 
 [01:33:45] Art Bell:  
 But that's a that's that's a transference of some kind of consciousness we're talking about here, doctor. You know, I thought I did a show a few days ago on the subject of reincarnation, and reincarnation is interesting. During the break, my wife said, "Gee, what you're talking about sounds just like reincarnation." Well, not quite. With reincarnation, unless you search for these memories of some other life, they're not conscious memories, and if they're affecting you, it is subconsciously more than likely. So, this is not like reincarnation in the sense that, my God, it appears some part of consciousness is being transferred along with the organ, and that should be. We should now start to wonder about the nature of consciousness itself, not just memory, but that's that that that approaches consciousness. I mean, that's a contemporary. How is and so and so?

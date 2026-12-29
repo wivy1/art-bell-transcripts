@@ -761,7 +761,13 @@ So we like to take a lot of vitamins, vitamin A, C, E, selenium, things like tha
 Well, Tamara in Los Angeles rightly asks, "What where are we going to put all these extra very old people? Where will they live? How will we feed them if we begin to extend the lifespan of people to 120? Oh my God, so much is going to change. We're going to have so many old people. So it's not just can you make it to that age, but can you make it to that age with a decent, healthy lifestyle?
 
 [01:13:14] Ronald Klatz:  
-Well, that's what anti-aging medicine is all about, Art. I'm glad you brought that up. And the point of anti-aging medicine is the reason why we don't call it gerontology. Gerontology is all about keeping old people comfortable in their last few years.
+Well, that's what anti-aging medicine is all about, Art. I'm glad you brought that up. And the point of anti-aging medicine is the reason why we don't call it gerontology.
+
+[01:13:22] Art Bell:  
+Yes.
+
+[01:13:23] Ronald Klatz:  
+Gerontology is all about keeping old people comfortable in their last few years.
 
 [01:13:27] Art Bell:  
 Right. Okay,
@@ -1280,7 +1286,19 @@ Well, the reason why we haven't done this is realize that anti-aging research, t
 And you're saying the forces arrayed against this are so big and so powerful.
 
 [01:44:02] Ronald Klatz:  
-It has been the death. It has been the mark of death for a researcher's career until the last, maybe the last four or five years to even delve into the issues of anti-aging medicine. Anti-aging medicine has developed as a science by serendipity, pure serendipity. Everything that we do has come out of cardiological, cardiac research, out of research in genetic engineering and cell biology, and all these other specialties. The National Institute on Aging, which is the U.S. government agency that spends money on aging research, their budget in 2002 was about $1 billion or so. How much of that do you think they spent on anti-aging clinical research?
+It has been the death. It has been the mark of death for a researcher's career until the last, maybe the last four or five years to even delve into the issues of anti-aging medicine. Anti-aging medicine has developed as a science by serendipity, pure serendipity. Everything that we do has come out of cardiological, cardiac research, out of research in genetic engineering and cell biology, and all these other specialties. The National Institute on Aging, which is the U.S. government agency that spends money on aging research,
+
+[01:44:36] Art Bell:  
+Yes.
+
+[01:44:36] Ronald Klatz:  
+Their budget in 2002 was about $1 billion
+
+[01:44:43] Art Bell:  
+Huh.
+
+[01:44:44] Ronald Klatz:  
+or so. How much of that do you think they spent on anti-aging clinical research?
 
 [01:44:49] Art Bell:  
 How much?

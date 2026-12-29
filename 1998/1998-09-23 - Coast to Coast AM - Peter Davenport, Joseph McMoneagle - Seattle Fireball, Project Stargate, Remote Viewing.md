@@ -790,7 +790,13 @@ But well, you know, in our society, we're capitalists, and that's I suppose what
 Right. Exactly.
 
 [01:14:09] Art Bell:  
-And what is the difference? And how come nobody ever talks about that fact? Just because that's what we are.
+And what is the difference? And how come nobody ever talks about that fact?
+
+[01:14:13] Joseph McMoneagle:  
+Well, part of-
+
+[01:14:14] Art Bell:  
+Just because that's what we are?
 
 [01:14:17] Joseph McMoneagle:  
 Well, I think part of the problem right now, the major problem in Japan, goes back to their addiction with gambling. In their stock market, it wasn't good enough to sell papers on commodities for the future. They were selling paper on the paper, and then papers on those papers, so that they were essentially gambling three layers deep on commodities that fell.

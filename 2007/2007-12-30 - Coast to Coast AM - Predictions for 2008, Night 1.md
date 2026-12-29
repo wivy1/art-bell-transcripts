@@ -2509,7 +2509,13 @@ Okay, Michael.
 Here's my prediction. Here. About two months ago, Noory had a guest on that was talking about those type of stuff.
 
 [02:07:37] Art Bell:  
-Talking about what? I'm sorry, what?
+Talking about what?
+
+[02:07:37] Caller 47 (Michael):  
+And he, he-
+
+[02:07:38] Art Bell:  
+I'm sorry, what?
 
 [02:07:39] Caller 47 (Michael):  
 George Noory had a guest on that was talking about certain items, and he made a comment that really struck me. And he said that Homeland Security had just made an order for enough ammunition. I mean, as far as the order goes, it was more than any department in the government history has ever made, as far as one order of ammunition.

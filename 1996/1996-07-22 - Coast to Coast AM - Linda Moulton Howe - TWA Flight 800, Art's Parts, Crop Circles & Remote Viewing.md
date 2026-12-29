@@ -4323,7 +4323,7 @@ First time I've finally gotten through. G. Actually, this is Nathan in Bristol, 
 Bristol,
 
 [03:07:36] Caller 55 (Nathan):  
-Give you a call,
+Thought I'd give you a call.
 
 [03:07:37] Art Bell:  
 Bristol, Tennessee.
@@ -4440,10 +4440,7 @@ Yeah, that's also a truth.
 The habit really hard to give up.
 
 [03:11:30] Art Bell:  
-I know. Boy, do I know. Thank you. And I have not yet given up. I've tried. Now I'm not going to be able to smoke on the airplane.
-
-[03:11:42] Art Bell:  
-TWA is not going to let me smoke, coming or going. Actually, that'd be going or coming. So it's the patch for the kid. There is one good thing about the patch, though. It makes me sleepy. And it works. Doesn't make me. I don't fully not want a cigarette, but it does work, sort of. But I am not looking forward to all those hours patched up, so to speak. West of the Rockies, you're on the air. Hello.
+I know. Boy, do I know. Thank you. And I have not yet given up. I've tried. Now I'm not going to be able to smoke on the airplane. TWA is not going to let me smoke, coming or going. Actually, that'd be going or coming. So it's the patch for the kid. There is one good thing about the patch, though. It makes me sleepy. And it works. Doesn't make me. I don't fully not want a cigarette, but it does work, sort of. But I am not looking forward to all those hours patched up, so to speak. West of the Rockies, you're on the air. Hello.
 
 [03:12:16] Caller 57:  
 Hi, Art.

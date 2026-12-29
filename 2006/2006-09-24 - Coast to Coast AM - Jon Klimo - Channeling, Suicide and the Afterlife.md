@@ -568,8 +568,8 @@ Oh yeah, yeah, yeah. And so I agree with you that a percentage of the EVP eviden
 [01:07:01] Art Bell:  
 That's right. All right. Let's get to the meat of this. I really want to know. I've - I recently -
 
-[01:07:09] Jon Klimo:  
-For some of the -
+[01:07:07] Jon Klimo:  
+You've got your own stories for some of this, right?
 
 [01:07:09] Art Bell:  
 Yeah. I recently lost my wife of 16 years. We were so close. I mean, every day, 24 hours a day, we were together. We were best friends. We were so in love. It was the best marriage that ever happened. In one day, doctor, I lost her. She was an asthmatic, and anyway, one day I lost her, and for about a week or two weeks, I really, really, really got close to suicide, Doctor. I, you know, I had a mouthful of pills, and I got that close. I mean, that close. And I, the only thing things that stopped me were I remember my wife Ramona had told me many times, suicide was wrong, and that she knew without a doubt that you were supposed to play out the hand you were dealt. Those that's actually her exact words. That, and I'm not a really religious person, although perhaps now a little more so than I've been for all the rest of my life and since her death, but you know, given the possibility that religion is correct and suicide is a sin, and I'm told you might not ever get to see your loved one if you commit suicide, there's all kinds that stop those two things, I guess, are what stopped me, but I'm telling you, just barely, it was so close. So I'm very curious in the information you've received and correlated by channeling. What do you know about the results of suicide for people on the other side?

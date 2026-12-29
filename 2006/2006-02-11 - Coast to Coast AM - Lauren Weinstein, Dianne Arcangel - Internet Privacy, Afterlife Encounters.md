@@ -422,7 +422,13 @@ Sure. Exactly.
 Gotcha. All right. In the interest of time, on to one other item, and that is China. The word is that China has blocked the internet. That China has brought down the steel curtain of communism across the copper pair and the fiber optics and they are in control of what happens, what comes and goes from mainland China. Yes? No?
 
 [00:30:12] Lauren Weinstein:  
-Yes. Yes. Yes. And in fact, in some cases, they're doing it with the cooperation of large U.S. companies. Now, now it's not all black and white completely, but it's a very, very upsetting situation to many who look at it. The Chinese internet is probably I think certainly the most highly monitored data network in the world. It's very hierarchically based. They have tens of thousands of people who monitor what people write, what people say. Now they also have access to a great deal of information that they didn't have access to just a few years ago. But if you try to say something political, if you try to say something about various dissident groups, or if you appear to be a dissident or something like that, that kind of information is not only removed in a lot of cases or blocked in a lot of cases, but you can end up in jail. And we have a bunch of situations in the news right now that apply directly to this. So, for example, there's a case where Yahoo turned over addressing information. You were talking about figuring out who's at the other end of an IP address.
+Yes.
+
+[00:30:13] Art Bell:  
+Yes?
+
+[00:30:13] Lauren Weinstein:  
+Yes. And in fact, in some cases, they're doing it with the cooperation of large U.S. companies. Now, now it's not all black and white completely, but it's a very, very upsetting situation to many who look at it. The Chinese internet is probably I think certainly the most highly monitored data network in the world. It's very hierarchically based. They have tens of thousands of people who monitor what people write, what people say. Now they also have access to a great deal of information that they didn't have access to just a few years ago. But if you try to say something political, if you try to say something about various dissident groups, or if you appear to be a dissident or something like that, that kind of information is not only removed in a lot of cases or blocked in a lot of cases, but you can end up in jail. And we have a bunch of situations in the news right now that apply directly to this. So, for example, there's a case where Yahoo turned over addressing information. You were talking about figuring out who's at the other end of an IP address.
 
 [00:31:17] Art Bell:  
 Right.
@@ -446,7 +452,7 @@ Probably after tonight.
 Well, good point. But I wonder if it previously had been. I wonder if this kind of information that you know, for the most time we deal with on this program, would be offensive to Chinese sensibilities. But as you point out, probably after. Thanks a lot, buddy. Do you know how many people that is over there?
 
 [00:32:31] Lauren Weinstein:  
-I did it again. But seriously, I mean it's real. Right now, there's a big controversy about Google because Google went a step further, and they actually are now they set up a Chinese version of Google that follows the Chinese censorship rules, and that means that Google is actively participating with the Chinese about this. Now there are arguments for why they're doing this. In general, most observers are very concerned about it. I was actually at Google here in L.A. a couple of weeks ago, and I gave a talk about this and some of these related issues.
+I did it again. But seriously, I mean it's real. Right now, there's a big controversy about Google because Google went a step further, and they actually are now they set up a Chinese version of Google that follows the Chinese censorship rules, and that means that Google is actively participating with the Chinese about this. Now there are arguments for why they're doing this. In general, most observers are very concerned about it. I was actually- I was actually at Google here in L.A. a couple of weeks ago, and I gave a talk about this and some of these related issues.
 
 [00:33:06] Art Bell:  
 Really?
@@ -881,16 +887,16 @@ Yeah, that's very impressive. And you again, you checked it out, very carefully.
 Absolutely, checked it out very carefully.
 
 [01:03:35] Art Bell:  
-All right. Well, I mean, that's that seems to be clear evidence that some consciousness, obviously survives and can get a message across. Yes.
+All right. Well, I mean, that's that seems to be clear evidence that some consciousness, obviously survives and can get a message across. Yes?
 
 [01:03:48] Dianne Arcangel:  
-Yes. That's the second. Now the third condition that we consider as evidence is when the apparition is unknown to the witness at the time.
+Yes. That- that's the second. Now the third condition that we consider as evidence is when the apparition is unknown to the witness at the time.
 
 [01:03:59] Art Bell:  
 Oh, here we go. Yeah.
 
 [01:04:00] Dianne Arcangel:  
-It is later identified.
+But is later identified.
 
 [01:04:02] Art Bell:  
 Okay.
@@ -1677,10 +1683,10 @@ Actually, 3,000 took the survey, but I could only use, I believe, it was some 90
 Got it. You really do fascinate me because you really have held to some pretty strict standards of investigation and statement, particularly the investigation part. You've really taken a very straight course on this, and that makes your book very interesting. Of course.
 
 [02:06:52] Dianne Arcangel:  
-Thank you.
+Thank you, Art.
 
 [02:06:52] Art Bell:  
-Are you going to keep investigating? This sounds to me like it's a lifetime mission at this point.
+Are you- are you going to keep investigating? This sounds to me like it's a lifetime mission at this point.
 
 [02:07:01] Dianne Arcangel:  
 It is. It began when I was six years old on my very first day of school, and now I'm with the University of Virginia. We do mediumship research, and I'm in here for the long haul.
@@ -1845,7 +1851,7 @@ And there's the new book. The new book's now by Dr. David Hawkins.
 Right.
 
 [02:15:00] Caller 3 (Bill):  
-Truth versus false. The I, and the new one is Truth vs. Falsehood. You can use kinesiology testing to test anything. So you don't have to pay all those pieces of green pieces of paper for testing machines. And on one show, Art, someone said that guy in Honolulu. If your wife was from Hawaii,
+Truth versus false. The I, and the new one is Truth vs. Falsehood. You can use kinesiology testing to test anything. So you don't have to pay all those pieces of green pieces of paper for testing machines. And on one show, Art, someone said that guy in Honolulu. If- if your wife is- was from Hawaii?
 
 [02:15:24] Art Bell:  
 Ah, my wife was born at Ewa Beach, Hawaii. Yes.

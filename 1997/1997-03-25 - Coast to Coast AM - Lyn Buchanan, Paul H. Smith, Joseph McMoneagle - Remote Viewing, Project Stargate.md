@@ -188,7 +188,13 @@ That's right. We sort of had homes here because we, of course, we're in the proj
 Yes.
 
 [00:24:12] Lyn Buchanan:  
-And the project, when I took over the database, I saw that there were there was some work called binary work, where they were doing exactly that, and it had been an experiment. And the continually highest scorer in it was a person named Joe McMoneagle, who even one time scored 100% on on 52 cards. Wow. I was very, very impressed. I should someday reach that.
+And the project, when I took over the database, I saw that there were there was some work called binary work, where they were doing exactly that, and it had been an experiment. And the continually highest scorer in it was a person named Joe McMoneagle, who even one time scored 100% on on 52 cards.
+
+[00:24:44] Art Bell:  
+Wow.
+
+[00:24:44] Lyn Buchanan:  
+And I was very, very impressed. I should someday reach that.
 
 [00:24:47] Art Bell:  
 Did you say 100%?
@@ -821,10 +827,34 @@ Wouldn't dare stop you. Okay, Lyn, you say there are. Anybody else?
 Well, this is Paul. I am convinced there are myself, and based on remote viewing. To the degree, extent, what their involvement is with the human race, I'm not even going to venture opinions on that. I think there are too many opinions already as far as all that's concerned. But I am convinced that there are what we would call aliens, and that what we call extraterrestrial conveyances, you know, UFOs, so to speak.
 
 [01:19:53] Joseph McMoneagle:  
-This is Joe. In my response, I'm going to be probably a little bit more specific. All right. I one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I believe, based on my remote viewing and my experiences, that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections. They could be almost anything. Sure. And I don't think we possess sufficient proof to say one way or the other yet what they might be. Good answer, Joe.
+This is Joe. In my response, I'm going to be probably a little bit more specific.
 
-[01:20:55] Art Bell:  
-Yes. Very. However, all of you agree there is certainly something out there other than us.
+[01:19:59] Art Bell:  
+All right.
+
+[01:20:00] Joseph McMoneagle:  
+I- one of the problems I have is the definition for alien, and there's a lot of constructs that immediately jump to mind when someone brings that subject up. I believe, based on my remote viewing and my experiences, that UFOs are real. Let me say that up front. I have not seen any evidence that there are aliens associated with UFO phenomena. I've not seen direct proof of that. However, within the context of aliens, I would have to say that also based on my experiences, I believe that there are entities that people would perhaps call alien, but that doesn't guarantee that they're extraterrestrial. They could be essentially time travelers, extra-dimensional projections.
+
+[01:20:46] Art Bell:  
+Sure.
+
+[01:20:46] Joseph McMoneagle:  
+They could be almost anything.
+
+[01:20:47] Art Bell:  
+Sure.
+
+[01:20:48] Joseph McMoneagle:  
+And I don't think we possess sufficient proof to say one way or the other yet what they might be.
+
+[01:20:53] Paul H. Smith:  
+Good answer, Joe.
+
+[01:20:55] Lyn Buchanan:  
+Yes. Very.
+
+[01:20:56] Art Bell:  
+However, all of you agree there is certainly something out there other than us.
 
 [01:21:02] Joseph McMoneagle:  
 Well, this is Joe again. This isn't a new issue. Art. This is. This has been around for 2,000 years that we know of, and it will continue to be around because those are simply experiences that people are having. And while we may not be able to say specific, very much specifically about it, other than they are experiences, doesn't mean that it should not be properly investigated or looked at. What happens, unfortunately, is that a lot of the data is mixed with disinformation, or it's collected improperly or poorly, and we wind up with some very interesting concepts about it, but we don't get any closer to the truth.
@@ -1085,10 +1115,16 @@ Yeah. It's And of course our answers might be different otherwise as well. I don
 That's right.
 
 [01:45:46] Paul H. Smith:  
-But the fact of the matter is, I'm pretty convinced. Both Joe and Lyn are the same with me. We really don't know of anything going on, and can indeed believe that it got the legs cut out from under it. Let me ask.
+But the fact of the matter is, I'm pretty convinced. Both Joe and Lyn are the same with me. We really don't know of anything going on, and can indeed believe that it got the legs cut out from under it.
 
-[01:45:57] Joseph McMoneagle:  
-Let me ask you something, Art. Sure. You know, I can understand your disbelief that somebody wouldn't be paying attention to this, but I can tell you from experience that there are actually people in the government in very high positions that believe that psychic still believe that psychic functioning or use of remote viewing is a violation spiritual and theologic reasoning, and are eminently and argumentatively against it just based on religious grounds. So, how do you deal with people that that are still holding?
+[01:45:56] Joseph McMoneagle:  
+Let me ask- let me ask you something, Art.
+
+[01:45:59] Art Bell:  
+Sure.
+
+[01:46:00] Joseph McMoneagle:  
+You know, I can understand your disbelief that somebody wouldn't be paying attention to this, but I can tell you from experience that there are actually people in the government in very high positions that believe that psychic still believe that psychic functioning or use of remote viewing is a violation spiritual and theologic reasoning, and are eminently and argumentatively against it just based on religious grounds. So, how do you deal with people that that are still holding?
 
 [01:46:33] Art Bell:  
 Well, I guess I would ask you when Langley got religion.
@@ -2221,7 +2257,13 @@ I think that some experiments were tried with a medical project that was attempt
 Well, I guess some yes, yes, sir. But some would contend, Lyn, that not all drugs dull the mind. Some of them alter its state to a degree. Certainly, there are many drugs that dull the mind or fuzz the mind, but there are some drugs that some would argue alter your state and don't so much fuzz it up but alter it, and so I can see that that would certainly be one area they would want to know about.
 
 [03:06:39] Lyn Buchanan:  
-Yes, and I think the like I say, I think the medical experiments did some of this, but I know that we didn't. I know that my own preference is, I want a remote view with it being me that does it. I hear you. I am very opposed to drugs and especially to anyone you know doing drugs while remote viewing. I just wouldn't trust the results.
+Yes, and I think the like I say, I think the medical experiments did some of this, but I know that we didn't. I know that my own preference is, I want to remote view with it being me that does it.
+
+[03:06:55] Art Bell:  
+I hear you.
+
+[03:06:57] Lyn Buchanan:  
+I am very opposed to drugs and especially to anyone you know doing drugs while remote viewing. I just wouldn't trust the results.
 
 [03:07:07] Art Bell:  
 All right, East of the Rockies, you're on the air with Lyn Buchanan. Where are you, please?

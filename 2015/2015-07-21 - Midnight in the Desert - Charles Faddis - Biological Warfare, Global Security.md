@@ -1027,8 +1027,8 @@ I mean, it could be done high enough that the buildings would, for the most part
 [01:57:50] Charles Faddis:  
 Well, a lot of people are worried about it, and obviously, you know, for the same reasons, they're why they're for the same reasons they're very worried about cyber attacks because it's not just a matter of stealing people's credit cards or causing inconvenience. You know, you're potentially talking about. I mean, what happens if the banking system? If your bank electronic system no longer exists effectively, your money no longer exists.
 
-[01:58:16] Art Bell:  
-That's right. Snowden, hero or traitor?
+[01:58:14] Art Bell:  
+Mm-hmm. That's right. Snowden, hero or traitor?
 
 [01:58:21] Charles Faddis:  
 I'm not a fan of Mister. Snowden. He's a criminal. He's a traitor. You know, I've been on record for a long time that I that doesn't necessarily mean that I support all of NSA's programs. But when you fly off to communist China and then to Russia and sit there and lecture us on democracy and human rights, you know you've kind of lost me. That's. I think that there was another option.
@@ -1475,7 +1475,13 @@ Thank you.
 I served in Iraq in '03, and a lot of things that you've been talking about, I saw myself. And I was wondering, you had made a comment earlier about it wouldn't do any good for us to be back over there where the situation is. Why wouldn't we want to go back over there? And being a strategic place, that should anything happen with Iran, we would be better suited, able to defend it, and actually do something about it.
 
 [02:32:58] Charles Faddis:  
-Well, I, my comments are not so much that we should not be involved, and we should not have anybody there, as they are that we should not reintroduce conventional ground forces, particularly in the current situation. Because what we have right now is fundamentally a political problem that is tearing this country apart. And if we put American troops back in the middle of that, they're inevitably going to be forced to take the side of the Baghdad government against Sunni Arabs. And as far as the Sunni Arabs are concerned, frankly, they're going to be fighting on the same side with the Iranians. We are going to be in the middle of this political struggle with our guys on the ground, and that's not the answer. It's I don't think it's fair to our troops. I don't think it'll resolve the situation. No question, our guys can go find ISIS in the field of battle and defeat them handily. Oh yes, we can. When it's all done, when you're all done doing that, you're still going to have a bunch of guys stuck in the middle of a political mess in an unstable situation. And I don't think that's the answer. And I don't think it's fair to our people to put them back in that situation where they're getting shot at from both sides.
+Well, I, my comments are not so much that we should not be involved, and we should not have anybody there, as they are that we should not reintroduce conventional ground forces, particularly in the current situation. Because what we have right now is fundamentally a political problem that is tearing this country apart. And if we put American troops back in the middle of that, they're inevitably going to be forced to take the side of the Baghdad government against Sunni Arabs. And as far as the Sunni Arabs are concerned, frankly, they're going to be fighting on the same side with the Iranians. We are going to be in the middle of this political struggle with our guys on the ground, and that's not the answer. It's I don't think it's fair to our troops. I don't think it'll resolve the situation. No question, our guys can go find ISIS in the field of battle and defeat them handily.
+
+[02:33:56] Caller 19 (J W):  
+Oh yes, we can.
+
+[02:33:56] Charles Faddis:  
+That's not the issue. When it's all done, when you're all done doing that, you're still going to have a bunch of guys stuck in the middle of a political mess in an unstable situation. And I don't think that's the answer. And I don't think it's fair to our people to put them back in that situation where they're getting shot at from both sides.
 
 [02:34:14] Caller 19 (J W):  
 I understand, and so we. I don't think any of us would ever want to be caught up in dare I say another Vietnam.

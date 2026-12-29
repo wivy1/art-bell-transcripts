@@ -161,7 +161,13 @@ You know, you're-
 Psycho- psychokinetic.
 
 [00:09:30] Edward A. Dames:  
-It's psychokinetic, but it's also tachyon. And I call it a tachyon device because this communication with the switch is instantaneous. In other words, if - and it is - it's space-time irrelevant. It does not matter how far away you are. Sort of like remote viewing. Remote viewing can detect information through space-time.
+It's psychokinetic.
+
+[00:09:32] Art Bell:  
+Yes.
+
+[00:09:32] Edward A. Dames:  
+But it's also tachyon. And I call it a tachyon device because this communication with the switch is instantaneous. In other words, if - and it is - it's space-time irrelevant. It does not matter how far away you are. Sort of like remote viewing. Remote viewing can detect information through space-time.
 
 [00:09:57] Art Bell:  
 Yes.
@@ -965,10 +971,10 @@ And Father Martin, by the way, agrees with you that it should have been released
 Then I hope he's listening. So you know, my advice is, if we're listening, for your listening audience, if you don't have a God to pray to, you better go out and get one. Make sure it's the right one. Get your internal house in order, and you need some role models to look at some for minds and lives and the actions of people that are good role models. You know, Jesus Christ, Mother Teresa, or even Jimmy Carter will do.
 
 [01:10:10] Art Bell:  
-The sixth seal is open.
+The sixth- the sixth seal is open.
 
 [01:10:14] Edward A. Dames:  
-It is- It is not. I don't think it's open right now. I think it is imminent, Art, and I mean in a month. That's my call analytically.
+It- it- it isn't. It is not. I don't think it's open right now. I think the- I think it is imminent, Art, and I mean in a month. That's my- that's my call analytically.
 
 [01:10:25] Art Bell:  
 Okay, then you can tell I have no great background in organized religion, but with the opening of the sixth seal, that portion of Revelations begins to unfold immediately. Is that correct?

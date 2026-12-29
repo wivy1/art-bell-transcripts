@@ -1765,14 +1765,17 @@ Here we go again.
 [02:47:31] Courtney Brown:  
 Yeah, same thing. There are people looking up, feeling concepts of danger.
 
+[02:47:36] Art Bell:  
+Mm.
+
 [02:47:36] Courtney Brown:  
-There is something metallic at it. Then he's getting emotions of strained. People are feeling strained. It's a massive tower type of thing. It's something really large. He says that
+There is something metallic at it. Then he's getting emotions of strained. People are feeling strained. It's a massive tower type of thing. It's something really large, he says.
 
 [02:47:51] Art Bell:  
 That would be me feeling strained.
 
 [02:47:52] Courtney Brown:  
-And he's deducting something like a blimp. That means a deduction is not meaning he's describing. He's not saying it's a blimp. He's just saying it gives him the same type of a mental flavor, like a blimp, something huge.
+Yeah. And he's deducting something like a blimp. That means a deduction is not meaning he's describing. He's not saying it's a blimp. He's just saying it gives him the same type of a mental flavor, like a blimp, something huge.
 
 [02:48:07] Courtney Brown:  
 It's reinforced. I can't get that word. I'll have to call him up and find out what that is. Some technology, and it's dealing with stars, and it's bunker-like, and it's radiation.
@@ -1799,7 +1802,19 @@ He has another picture, and again, he's deducting it's a vehicle, something like
 Dome-like.
 
 [02:48:44] Courtney Brown:  
-And it's involved in the concept of traveling, communication. Also, this concept of reverence is coming back again. Some type of respect. It's technology, but it's combined with thoughts. It's technology and thoughts together.
+And it's involved in the concept of traveling, communication.
+
+[02:48:50] Art Bell:  
+Mm-hmm.
+
+[02:48:51] Courtney Brown:  
+Also, this concept of reverence is coming back again.
+
+[02:48:54] Art Bell:  
+Reverence.
+
+[02:48:54] Courtney Brown:  
+Some type of respect. It's technology, but it's combined with thoughts. It's technology and thoughts together.
 
 [02:49:02] Art Bell:  
 Well, I have reverence for any ship four times the size of Earth. That's reverence. I have reverence for that.

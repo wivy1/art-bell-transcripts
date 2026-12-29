@@ -973,13 +973,13 @@ Yes.
 Mm-hmm. I'm going to be one of the closest people to Yucca Mountain. If you were in my little town and they began putting high-level radioactivity into Yucca Mountain, would you be comfortable?
 
 [02:14:36] Paul Gunter:  
-No. I would be.
+No. I would be-
 
 [02:14:40] Art Bell:  
 That's a great answer.
 
 [02:14:41] Paul Gunter:  
-Most concerned. I'm sure that you have that you live close enough to Yucca Mountain that you've already felt some of the earthquakes.
+I would be most concerned. I'm sure that you have that you live close enough to Yucca Mountain that you've already felt some of the earthquakes.
 
 [02:14:52] Art Bell:  
 Oh, we've had a few shakers, not many. I do recall one 7.3 some years ago, but yes, there are small earthquakes. So you're saying we're not a geologically stable place?

@@ -1344,7 +1344,13 @@ No, I didn't. No, I did not.
 Okay,
 
 [01:45:39] Edward A. Dames:  
-We can do that a lot for individuals. Sometimes we can't. Sometimes we can. There are some ethics involved. It appears that the matrix will actually, in no uncertain terms, lead you down a primrose path and provide you with what looks like solid information that is solidly wrong in the case where you violate some ethics. There appears to be an ethical gatekeeper in the matrix, the collective unconscious that we deal with. Very interesting.
+We can do that a lot for individuals. Sometimes we can't. Sometimes we can. There are some ethics involved. It appears
+
+[01:45:48] Art Bell:  
+Yes, indeed.
+
+[01:45:48] Edward A. Dames:  
+that the matrix will actually, in no uncertain terms, lead you down a primrose path and provide you with what looks like solid information that is solidly wrong in the case where you violate some ethics. There appears to be an ethical gatekeeper in the matrix, the collective unconscious that we deal with. Very interesting.
 
 [01:46:12] Art Bell:  
 All right, then. Oh, then you've led me right where I want to go. With regard to the ethics of remote viewing, it would be possible, would it not? In fact, I think you may have done it to locate a religious artifact, like, for example, the Ark of the Covenant.

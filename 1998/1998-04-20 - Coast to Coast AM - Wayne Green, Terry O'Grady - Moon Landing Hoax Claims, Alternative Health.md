@@ -122,7 +122,19 @@ I think one night you and I also talked about mercury in the teeth, right?
 Oh yeah.
 
 [00:10:04] Art Bell:  
-And I recall that we opened the line for some dentist or something like that because I told you my dentist said, look, that's baloney, and a lot of dentists say that's baloney. They would argue with you and they would say that this is ridiculous. A properly done filling does not leak enough mercury to cause you any problem at all.
+And I recall that we opened the line for some dentist or something like that because I told you my dentist said, look, that's baloney, and a lot of dentists say that's baloney.
+
+[00:10:14] Wayne Green:  
+Sure.
+
+[00:10:14] Art Bell:  
+They would argue with you and they would say that this is ridiculous. A properly done filling
+
+[00:10:20] Wayne Green:  
+Mm-hmm.
+
+[00:10:20] Art Bell:  
+does not leak enough mercury to cause you any problem at all.
 
 [00:10:25] Wayne Green:  
 But they can't back that up with any research. The book by Huggins is good on that. Another one by Lydia Bronte is marvelous on it, and I have several more showing the research that's been done on that, and it is just conclusive.
@@ -947,10 +959,16 @@ Maybe they are ultimately coupled. I, you know, I'm. Just giving. Maybe they. We
 They're both cover-ups.
 
 [00:45:12] Art Bell:  
-And what do you think about? As you know, we're very, very, very deeply involved right now in this whole Mars business. Now, in your opinion, we can send a robotic craft, a satellite, or a robot to Mars.
+And what do you think about? As you know, we're very, very, very deeply involved right now in this whole Mars business.
+
+[00:45:20] Wayne Green:  
+Mm-hmm.
+
+[00:45:21] Art Bell:  
+Now, in your opinion, we can send a robotic craft, a satellite, or a robot to Mars, yes?
 
 [00:45:28] Wayne Green:  
-Yes, right.
+Right.
 
 [00:45:29] Art Bell:  
 You agree?
@@ -971,7 +989,13 @@ Ah, you mean Kent?
 Right.
 
 [00:46:00] Art Bell:  
-I now have information about Kent that I can't talk about. Okay. Late information in the last hour or two. Look, I don't know what I believe right now. I believe that Kent has a very strong story, and I think it could be true.
+I now have information about Kent that I can't talk about. Okay. Late information in the last hour or two. Look, I don't know what I believe right now. I believe that Kent has a very strong story.
+
+[00:46:16] Wayne Green:  
+Mm-hmm.
+
+[00:46:17] Art Bell:  
+And I think it could be true. I can't -
 
 [00:46:19] Wayne Green:  
 Well, it certainly fits in with all of the other information that you've had. I like things to add up like that.
@@ -1539,7 +1563,13 @@ Now, as a control, the scientist then left, and there were other scientists who 
 Right.
 
 [01:12:38] Art Bell:  
-This time he comes in the room without a knife, but the plant suddenly, when this guy comes in, goes nuts again. Now the implications of that are incredible.
+This time he comes in the room without a knife, but the plant suddenly, when this guy comes in, goes nuts again.
+
+[01:12:45] Wayne Green:  
+Mm-hmm.
+
+[01:12:46] Art Bell:  
+Now the implications of that are incredible.
 
 [01:12:50] Wayne Green:  
 All right, it gets worse.
@@ -2162,8 +2192,8 @@ Right. You mentioned the Constitution.
 [01:40:08] Art Bell:  
 I did, didn't I?
 
-[01:40:10] Wayne Green:  
-That's already been trashed. And you know -
+[01:40:09] Wayne Green:  
+All right. That's already been trashed. And you know -
 
 [01:40:14] Art Bell:  
 Well -
@@ -2250,7 +2280,13 @@ I can get on an airplane and go read you the Riot Act right there, in person, in
 Yep.
 
 [01:42:21] Art Bell:  
-I have basic privacy, although that's certainly been eroded. I have rights. If I'm to be arrested, I have a right to a jury of my peers. I mean, there are still a lot of things.
+I have basic privacy, although that's certainly been eroded.
+
+[01:42:27] Wayne Green:  
+Mm-hmm.
+
+[01:42:27] Art Bell:  
+I have rights. If I'm to be arrested, I have a right to a jury of my peers. I mean, there are still a lot of things.
 
 [01:42:35] Wayne Green:  
 Oh, we have a lot of good things going.
@@ -2589,7 +2625,7 @@ Okay, what would happen if the liquid?
 Well, then it can take off, and they've had cases where it's exploded.
 
 [01:54:00] Art Bell:  
-So watch your liquid level, folks.
+Uh-huh. So watch your liquid level, folks.
 
 [01:54:02] Wayne Green:  
 Right. Keep the electrolyte in there.

@@ -1034,10 +1034,10 @@ Because it appears to be involved in time travel. It is like a relay station. Th
 Oh, now you're talking my language.
 
 [01:42:59] Edward A. Dames:  
-Okay. So it deals with whatever this device is, for lack of a better word, it is connected in some way with time travel.
+Okay. So it deals with whatever this device is, for lack of a better word, it is connected in some way with time travel. Okay?
 
 [01:43:08] Art Bell:  
-Okay. Oh my.
+Oh my.
 
 [01:43:09] Edward A. Dames:  
 Now, near this particular facility, and underground, in a chamber connected to this particular feature by a long, long underground passageway.
@@ -1046,7 +1046,7 @@ Now, near this particular facility, and underground, in a chamber connected to t
 Yes.
 
 [01:43:25] Edward A. Dames:  
-Are spheres about? Oh, I'd say of less than a in diameter. In those spheres are something like, well, for lack of a better word, homunculi, little fetuses, little fetuses. You see why I mean about going out on a limb.
+Are spheres about, oh, I'd say of less than a foot in diameter. In those spheres are something like, well, for lack of a better word, homunculi, little fetuses, little fetuses. You see why I mean about going out on a limb.
 
 [01:43:47] Art Bell:  
 I do, but I'm fast.

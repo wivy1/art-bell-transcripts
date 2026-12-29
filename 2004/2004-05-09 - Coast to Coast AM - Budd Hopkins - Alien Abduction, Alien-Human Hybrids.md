@@ -45,11 +45,17 @@ Later on, excuse me. Later on, I came across the article in on the internet, whi
 [00:13:01] Art Bell:  
 Maybe there was something. Maybe it was an article related to some very early work done by Tesla or something like that. He claimed the ability, I think, at one point to create earthquakes.
 
-[00:13:16] Caller 1 (David):  
-Exactly. Yeah, it does relate to Tesla too. Also, Kobe earthquake was not a natural event either. All right, we'll see now.
+[00:13:11] Caller 1 (David):  
+Exactly. Yeah, it does relate to Tesla too.
 
-[00:13:27] Art Bell:  
-That all right. Well, that will hold it there. I, you know, just start to move from well, maybe Tesla did was onto something about earthquakes. To the Kobe quake wasn't natural. This quake, that quake wasn't natural. We don't know that. We certainly don't know that. And my guess is is that it was natural. And my guess is also that we can no more create than and then we can stop earthquakes. Despite the rosy outcome of 10.5. Now I don't think we have any control at all over the move of moving plates, the large plates that are below us that we walk tenderly upon the surface of. Now I don't think we can control those at all. East of the Rockies, you're on the air. Good morning.
+[00:13:14] Art Bell:  
+Okay.
+
+[00:13:14] Caller 1 (David):  
+Also, Kobe earthquake was not a natural event either, and a number of other-
+
+[00:13:21] Art Bell:  
+All right, well, see, now that- all right, well, that will hold it there. I, you know, just start to move from well, maybe Tesla did was onto something about earthquakes. To the Kobe quake wasn't natural. This quake, that quake wasn't natural. We don't know that. We certainly don't know that. And my guess is is that it was natural. And my guess is also that we can no more create than and then we can stop earthquakes. Despite the rosy outcome of 10.5. Now I don't think we have any control at all over the move of moving plates, the large plates that are below us that we walk tenderly upon the surface of. Now I don't think we can control those at all. East of the Rockies, you're on the air. Good morning.
 
 [00:14:14] Caller 2 (Bruce):  
 All right, hi.

@@ -715,8 +715,8 @@ All right, and we of course have a link on our site.
 [01:04:58] Peter Davenport:  
 People can get our information there.
 
-[01:05:01] Art Bell:  
-Peter, thank you so very much.
+[01:05:00] Art Bell:  
+Mm-hmm. Peter, thank you so very much.
 
 [01:05:03] Peter Davenport:  
 It's been a pleasure, Art.
@@ -848,7 +848,7 @@ Now you said 155. Did you mean 195?
 Well, the top, the that's the most they've ever put out is 195.
 
 [01:13:04] Art Bell:  
-All right.
+I see. All right.
 
 [01:13:05] Dick Allgire:  
 Today, when they were testing, they said it was around 155. That it was 155 decibels at eight tenths of a mile. They also claim that if whales are close or if they react, they stop. So they watch. If they see a whale 100 yards away, they immediately stop the test. Let me tell you an interesting question that was asked by another reporter. As and this was not on camera, but as we were kind of packing up, a reporter from another TV station said, "Do you think if we were in a war situation and the U.S. were tracking hostile subs,"
@@ -1292,7 +1292,10 @@ Where it's about zero right now.
 Yeah, I know it's getting cold.
 
 [01:54:29] Caller 5:  
-Yes. Good morning, Art. Good morning, Mike. I've been taking notes and listening to what your guests have been saying. My question is, what do we do now? Where do we go? Who do we contact? Does and also besides that, does Greenpeace have a national number?
+Yes. Good morning, Art. Good morning, Mike. I've been taking notes and listening to what your guests have been saying. My question is, what do we do now? Where do we go? Who do we contact? Does- and also beside that, does Greenpeace have a national number?
+
+[01:54:47] Art Bell:  
+All right.
 
 [01:54:47] Michael Bailey:  
 Well, the national organization in Washington D.C. isn't really directly involved with this campaign. This is largely a local effort here by our own autonomous Greenpeace Hawaii operation here, and of course the other people and individuals and organizations that are based in the Big Island of Hawaii and throughout the state here. The best way to simply contact the campaign front is to call Greenpeace Hawaii on the Big Island. The Big Island of Hawaii. The number is 808-969-9910. 808-969-9910. If you want to send a fax, we'd love to hear from you. 973-0235. Any letters of protest you want to send off, just copy them to us. 973-0235. We'll make sure they're sent to the Secretary of the Navy and other key people.

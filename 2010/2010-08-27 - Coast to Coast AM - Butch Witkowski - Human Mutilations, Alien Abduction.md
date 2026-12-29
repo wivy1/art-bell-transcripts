@@ -520,8 +520,8 @@ At least you know when you have implants, you have some form of evidence. And of
 [01:08:02] Butch Witkowski:  
 Exactly, and it's the numbers are staggering. I mean, so you know, I only did 10 years. So if I go back to the turn of the century and use the same formula. We'd be talking about billions of people, not millions.
 
-[01:08:22] Art Bell:  
-Are there any ongoing cases right now?
+[01:08:19] Art Bell:  
+Mm-hmm. Are there any ongoing cases right now?
 
 [01:08:27] Butch Witkowski:  
 No. No, nothing that we can find.
@@ -608,10 +608,16 @@ Yeah, it had to be. That's the only way the fluid would have flowed. If the cow 
 And again, there's never, never any evidence found of somebody walking in or walking out. There would have to be some sort of evidence, and there never is. And then there's the predators; they won't touch these carcasses. So something with high strangeness has done this. There simply is no question about it.
 
 [01:19:14] Butch Witkowski:  
-Yeah, I mean, there's some of these animals are found in very remote areas where there's where it has snowed, and there's not a footprint, not a pad print of any type of animal. Nothing around, going no tire tracks, no move from chopper, helicopter blades. You know, like some people say, the government's doing all this. I mean,
+Yeah, I mean, there's some of these animals are found in very remote areas where there's where it has snowed, and there's not a footprint, not a pad print of any type of animal. Nothing around, going no tire tracks, no move from chopper, helicopter blades. You know, like some people say, the government's doing all this. I mean, it's crazy.
 
 [01:19:38] Art Bell:  
-The government doesn't need to do this. I've always thought that was such a ridiculous argument. The government can get all the cows it wants.
+The government doesn't need to do this. I've always thought that was such a ridiculous argument.
+
+[01:19:42] Butch Witkowski:  
+Oh sure, yeah.
+
+[01:19:42] Art Bell:  
+The government can get all the cows it wants.
 
 [01:19:45] Butch Witkowski:  
 Exactly. I mean, they could just round up cattle day and night if they want to do that. But and this,

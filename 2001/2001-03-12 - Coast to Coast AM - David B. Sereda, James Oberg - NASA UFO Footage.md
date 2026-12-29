@@ -792,7 +792,13 @@ Very similar. Except the tether really never did go into the atmosphere, did it?
 The tether was up in the ionosphere, where which is the charged part of our upper atmosphere.
 
 [01:10:07] Art Bell:  
-So as it raced by the tether, it was charging the tether, and they got this incredible so much voltage. Exactly. That it snapped the tether, correct?
+So as it raced by the tether, it was charging the tether, and they got this incredible vol- so much voltage
+
+[01:10:15] David B. Sereda:  
+Exactly.
+
+[01:10:15] Art Bell:  
+that it snapped the tether, correct?
 
 [01:10:17] David B. Sereda:  
 Exactly. And they say it snapped in such a precise location that if it had snapped anywhere else, the shuttle could have been in danger of being severely damaged.
@@ -801,7 +807,13 @@ Exactly. And they say it snapped in such a precise location that if it had snapp
 Could have blown up.
 
 [01:10:26] David B. Sereda:  
-It could have cut the tether. It could have literally ricocheted and did some serious damage to the shuttle, and again something very curious appeared in the press about the tether. In the United Press International in February of 1996, they said that after they had lost contact with the tether, because after the tether breaks, the 12-mile tether drifts about 77 to 100 miles away, and three days later, which was February 28, 1996, the tether was swarmed by what appeared to be giant UFOs. Now in the press it says they had a problem when they recaptured the satellite at the end of the tether. They found that the nitrogen fuel tank was emptied. Its steering thruster valves were opened. A gyroscope that had been left on was powered off, and two other gyroscopes remained on. "There was an event on the satellite that we do not understand yet," said astronaut David Wolf, told the Columbia crew. Really? Now, no one was on that satellite. No one could have pushed the buttons to manipulate all of those different scientific instruments.
+It could have cut the tether. It could have literally ricocheted and did some serious damage to the shuttle, and again something very curious appeared in the press about the tether. In the United Press International in February of 1996, they said that after they had lost contact with the tether, because after the tether breaks, the 12-mile tether drifts about 77 to 100 miles away, and three days later, which was February 28, 1996, the tether was swarmed by what appeared to be giant UFOs. Now in the press it says they had a problem when they recaptured the satellite at the end of the tether. They found that the nitrogen fuel tank was emptied. Its steering thruster valves were opened. A gyroscope that had been left on was powered off, and two other gyroscopes remained on. "There was an event on the satellite that we do not understand yet," said astronaut David Wolf, told the Columbia crew.
+
+[01:11:27] Art Bell:  
+Really?
+
+[01:11:28] David B. Sereda:  
+Now, no one was on that satellite. No one could have pushed the buttons to manipulate all of those different scientific instruments.
 
 [01:11:37] Art Bell:  
 So that was first something manipulated.
@@ -1079,7 +1091,19 @@ But they did.
 But okay, but fine. How did you know that the word was out not to talk to you?
 
 [01:40:33] David B. Sereda:  
-Well, as soon as "Confirmation" aired on NBC, there was an immediate shutdown. But yet, Nuth kept talking to me. He kept giving me more information. He taught me how to think, and I don't know if he was inadvertently doing that or if he was intentionally teaching me how to think like an astrophysicist so I could make my own conclusions. Gotcha. And he couldn't come out and say them publicly because I've never seen anyone at NASA, and I haven't seen a UFO researcher. If you looked at the collection of letters that I have and the detail, phenomenal detail in these letters in my book, you'll see that he's teaching me. He's teaching me so much that I could make my own conclusions.
+Well, as soon as "Confirmation" aired on NBC, there was an immediate shutdown. But yet, Nuth kept talking to me. He kept giving me more information. He taught me how to think, and I don't know if he was inadvertently doing that or if he was intentionally teaching me how to think like an astrophysicist
+
+[01:40:50] Art Bell:  
+Gotcha.
+
+[01:40:50] David B. Sereda:  
+so I could make my own conclusions.
+
+[01:40:52] Art Bell:  
+Gotcha.
+
+[01:40:52] David B. Sereda:  
+And he couldn't come out and say them publicly because I've never seen anyone at NASA, and I haven't seen a UFO researcher. If you looked at the collection of letters that I have and the detail, phenomenal detail in these letters in my book, you'll see that he's teaching me. He's teaching me so much that I could make my own conclusions.
 
 [01:41:11] Art Bell:  
 When is your book going to be out, by the way?

@@ -342,7 +342,13 @@ You're sort of saying there are not angels as people think of them. In other wor
 Cabinet member. All right.
 
 [00:25:00] Bruce Goldberg:  
-All right. I mean, you know, Satan being one of the big ones. You know. Yeah. But see, that that's what the church is, and they kind of get that from you know they they kind of stole that from the ancient Greeks, and we don't really have any documentation other than simply the proverbial shall we say the theological old wives' tale here. Whereas we have thousands of examples in my practice alone, thousands of examples of people. No one's ever told me that they've met an angel that really was never in the human form. And my colleagues, Kenneth Ring, and many others will also confirm at least their opinion shares with we all up the stairs.
+All right. I mean, you know, Satan being one of the big ones. You know?
+
+[00:25:02] Art Bell:  
+Yeah.
+
+[00:25:02] Bruce Goldberg:  
+But see, that's what the church is, and they kind of get that from you know they they kind of stole that from the ancient Greeks, and we don't really have any documentation other than simply the proverbial shall we say the theological old wives' tale here. Whereas we have thousands of examples in my practice alone, thousands of examples of people. No one's ever told me that they've met an angel that really was never in the human form. And my colleagues, Kenneth Ring, and many others will also confirm at least their opinion shares with we all up the stairs.
 
 [00:25:30] Art Bell:  
 So then, according to you, there must not be a Satan.
@@ -1820,7 +1826,19 @@ Yeah, of course you can. But the problem is that Wilder Penfield did that years 
 But why can you do that with electrical stimulation?
 
 [01:22:13] Bruce Goldberg:  
-Because the synapses are electrochemical, if you will, and the soul is electromagnetic radiation equivalent to a television or radio signal. Yeah. So electricity, being part of electromagnetic, if you will, what you're doing is simply sort of like static electricity. You're simply if you do enough shocks and if you
+Because the synapses are electrochemical, if you will,
+
+[01:22:17] Art Bell:  
+Yeah.
+
+[01:22:17] Bruce Goldberg:  
+And the soul is electromagnetic radiation equivalent to a television or radio signal.
+
+[01:22:22] Art Bell:  
+Yeah.
+
+[01:22:23] Bruce Goldberg:  
+So electricity, being part of electromagnetic, if you will, what you're doing is simply sort of like static electricity. You're simply if you do enough shocks and if you
 
 [01:22:31] Art Bell:  
 Sense. Makes sense. He said, "Father said, nitroglycerin for the soul." How would you respond to that?

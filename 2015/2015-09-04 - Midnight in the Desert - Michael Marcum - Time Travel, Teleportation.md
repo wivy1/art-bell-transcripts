@@ -338,10 +338,10 @@ Oh, four to six weeks. Okay,
 So that's. I remember taking them in January, then getting arrested like at early, maybe in February, I think. No, got arrested January 29th. Actually, it may have been December when I took those.
 
 [00:23:25] Art Bell:  
-Well, it was
+Well, I'm now-
 
-[00:23:25] Michael Marcum:  
-Long ago. I don't know the exact date.
+[00:23:26] Michael Marcum:  
+It was long ago. I don't know the exact date.
 
 [00:23:27] Art Bell:  
 Sure, that's fine. I'm now interested in the time between when you got them to your house and you got arrested. Were you able to actually fire one of them up?
@@ -2259,10 +2259,10 @@ Good evening, Art. Evening, Mr. Marcum. I have a suggestion for you, sir. If you
 Do you want to do that kind of thing? It's a good suggestion. Do you want to get on social media? The trouble with it is, Mike, that it does make you, you know, like a celebrity. And
 
 [02:22:27] Michael Marcum:  
-Yeah, well, I mean, sometimes that's unavoidable, as much as I don't like it. That's
+Yeah, well, I mean, sometimes that's unavoidable, as much as I don't like it.
 
 [02:22:33] Art Bell:  
-Right. You're absolutely correct. So you consider that?
+That's right. You're absolutely correct. So you consider that?
 
 [02:22:37] Michael Marcum:  
 Well, you believe it or not, I already have like a YouTube account. I mean, I think it's been hacked because there's like stuff posting on it that's I didn't post.
@@ -2952,13 +2952,13 @@ Mike, you have any comments on that?
 Well, I'm kind of. If you ever read those books by Brian Greene, he has like four of them on quantum physics and all that. My, my. This is just my personal view. My personal view is basically the future is actually every possible future exists simultaneously. We just can't see it. That's how I look at it.
 
 [02:57:09] Art Bell:  
-All right, well, Mike, you know it's been a pleasure knowing you all these years, decades now. And don't fry yourself alive, but on the other hand, don't give up because we need people like you. No,
+All right, well, Mike, you know it's been a pleasure knowing you all these years, decades now. And don't fry yourself alive, but on the other hand, don't give up because we need people like you.
 
-[02:57:21] Michael Marcum:  
-I plan to continue my experiments if I can. So I'm
+[02:57:23] Michael Marcum:  
+No, I plan to continue my experiments if I can. So-
 
 [02:57:26] Art Bell:  
-Sure you do. All right, my friend. Good night. Get a good night's rest, and thank you for appearing on Midnight in the Desert.
+I'm sure you do. All right, my friend. Good night. Get a good night's rest, and thank you for appearing on Midnight in the Desert.
 
 [02:57:34] Michael Marcum:  
 It was fun, Art.

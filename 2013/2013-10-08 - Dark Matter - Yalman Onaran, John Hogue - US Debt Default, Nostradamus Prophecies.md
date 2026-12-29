@@ -173,7 +173,13 @@ Thank you very much. It's been actually how long, John?
 Well, I was looking. I it could be as long as 2002 when you were in Manila and we were doing a show between two typhoons.
 
 [00:43:05] Art Bell:  
-Or was that later? I don't. I don't. I wasn't in Manila that early. No, that would have been later.
+Well, I don't-
+
+[00:43:05] John Hogue:  
+Or was that later?
+
+[00:43:06] Art Bell:  
+No, I don't- I wasn't in Manila that early. No, that would have been later.
 
 [00:43:11] John Hogue:  
 Probably 2005.
@@ -540,8 +546,14 @@ If I were, it will not be judged by you, me, or this time. Just like if Nostrada
 [01:38:31] Art Bell:  
 Right. All right. Well, then, since Nostradamus, and other than possibly yourself, as history will judge you, has there been anybody that would be in the class of Nostradamus?
 
-[01:38:44] John Hogue:  
-No. No. Not that I have found.
+[01:38:45] John Hogue:  
+No.
+
+[01:38:46] Art Bell:  
+No.
+
+[01:38:46] John Hogue:  
+No. Not that I have found.
 
 [01:38:49] Art Bell:  
 All right.
@@ -1024,7 +1036,7 @@ Yeah, where are all you hit and runners?
 Listen to me. If you've got, yeah, the hit and runners. I don't really want hit and run. I want somebody to come on here and say, "Look, something like they're selling." Well, all right. They're trying to sell me on the screen that oh, he's just selling his books. He's just mentioning his books again and again and again. He's mentioning his books. All right, you want to say that? Say it here. Yeah, and actually have the guts to come on here and say it. You're on the air with John Hogue. Hello.
 
 [02:23:15] Caller 5:  
-Hello.
+Yes, hello.
 
 [02:23:16] Art Bell:  
 Hi.

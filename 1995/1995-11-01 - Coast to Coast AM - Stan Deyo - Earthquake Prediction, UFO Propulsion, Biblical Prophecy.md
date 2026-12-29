@@ -382,7 +382,13 @@ They don't.
 See, that's what I'm talking about.
 
 [00:35:11] Art Bell:  
-You know, you know what they really do. What they rely on computers, and the computers- it's really interesting what they're able to do. They look for key words like coke, crack, kilo, words that would tip them off, and if the computer finds one of those words as it listens to zillions of conversations, it kicks out the conversation. Okay. That's why when you're on the phone talking to a friend from now on,
+You know, you know what they really do. What they rely on computers, and the computers- it's really interesting what they're able to do. They look for key words
+
+[00:35:24] Caller 5 (Valina):  
+Uh-huh.
+
+[00:35:24] Art Bell:  
+Like coke, crack, kilo, words that would tip them off, and if the computer finds one of those words as it listens to zillions of conversations, it kicks out the conversation. Okay. That's why when you're on the phone talking to a friend from now on,
 
 [00:35:44] Caller 5 (Valina):  
 Uh huh.
@@ -816,16 +822,22 @@ Ah.
 During the whole O.J. thing, I imagine you followed it.
 
 [00:50:35] Caller 9:  
-I actually didn't pay a lot of attention to it. Just it was just one more trial to me. Not all that interesting one at that, except for the social ramifications.
+I actually didn't pay a lot of attention to it. Just it was just one more trial to me. Not all that interesting one at that, except for the
+
+[00:50:42] Art Bell:  
+Really?
+
+[00:50:42] Caller 9:  
+Social ramifications.
 
 [00:50:42] Art Bell:  
 No kidding. Are you a trial attorney?
 
 [00:50:45] Caller 9:  
-Oh, I've gone to trial a few times, but.
+Oh, I've gone to trial a few times, but-
 
-[00:50:48] Art Bell:  
-All right. Well, anyway, you called for a reason, and I diverted you.
+[00:50:47] Art Bell:  
+I see. All right. Well, anyway, you called for a reason, and I diverted you.
 
 [00:50:50] Caller 9:  
 No, I sent you a fax today actually about what I thought were the president's motivations for his act in Bosnia.
@@ -3099,7 +3111,13 @@ Okay. Well, there's a chappy here wanting to know about. Well, in fact, I'll jus
 All right.
 
 [02:59:42] Stan Deyo:  
-He's from Texas, my old stomping grounds. First name is Stephen. In your opinion, he says, are we in for a believable and convincing global alien attack with devastating consequences as an attempt to consolidate political and military power as the powers at be move toward the new world order? We stop there? Do I explain that?
+He's from Texas, my old stomping grounds. First name is Stephen.
+
+[02:59:47] Art Bell:  
+Mm-hmm.
+
+[02:59:48] Stan Deyo:  
+In your opinion, he says, are we in for a believable and convincing global alien attack with devastating consequences as an attempt to consolidate political and military power as the powers at be move toward the new world order? We stop there? Do I explain that?
 
 [03:00:04] Art Bell:  
 We stop there.

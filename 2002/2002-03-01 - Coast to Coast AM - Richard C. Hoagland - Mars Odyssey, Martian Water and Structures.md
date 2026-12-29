@@ -968,7 +968,19 @@ And it found there are two regions on Mars that bulge above the mean datum or th
 So you're telling me there's water at these two bulge points.
 
 [01:14:39] Richard C. Hoagland:  
-Exactly underground. And remember, this neutron data comes from down to 3 or 4 feet.
+Exactly.
+
+[01:14:40] Art Bell:  
+All right.
+
+[01:14:40] Richard C. Hoagland:  
+Underground.
+
+[01:14:41] Art Bell:  
+Under-
+
+[01:14:41] Richard C. Hoagland:  
+And remember, this neutron data comes from down to 3 or 4 feet.
 
 [01:14:44] Art Bell:  
 And where you see the red going to orange in Arabia, there,

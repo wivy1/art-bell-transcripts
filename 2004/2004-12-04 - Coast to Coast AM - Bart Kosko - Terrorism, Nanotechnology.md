@@ -1032,7 +1032,19 @@ That's always possible.
 So something like that is possible.
 
 [01:31:33] Bart Kosko:  
-Absolutely. I don't think it's likely, but possible.
+Absolutely.
+
+[01:31:34] Art Bell:  
+Uh-huh.
+
+[01:31:34] Bart Kosko:  
+I don't think it's likely,
+
+[01:31:35] Art Bell:  
+Uh-huh.
+
+[01:31:36] Bart Kosko:  
+but possible.
 
 [01:31:37] Art Bell:  
 Okay. With nanotechnology and stem cell research, if we don't do it, if we, well, if they win and we don't, what do we lose?
@@ -1863,7 +1875,13 @@ The Rife microscope? Do you know anything about that? Oh, you don't.
 It's on my fingertips here.
 
 [02:27:35] Art Bell:  
-All right. Well, it's a technology that is written about, and Rife is known to many people, and so just do a little reading about him, and maybe you can answer it next time around. Okay. All right. Wildcard line, you're on the air with Professor Bart Kosko. Hi.
+All right. Well, it's a technology that is written about, and Rife is known to many people, and so just do a little reading about him, and maybe you can answer it next time around.
+
+[02:27:46] Bart Kosko:  
+Okay.
+
+[02:27:46] Art Bell:  
+All right. Wildcard line, you're on the air with Professor Bart Kosko. Hi.
 
 [02:27:51] Caller 10 (Tom):  
 Hi. My name is Tom. I'm from New Jersey.

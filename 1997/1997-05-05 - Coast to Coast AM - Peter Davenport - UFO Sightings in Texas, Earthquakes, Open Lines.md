@@ -925,7 +925,13 @@ Well, not anymore.
 Not anymore. About Dreamland last night, we have a mutual friend and Linda Moulton Howe. We'll talk about that another time.
 
 [00:58:24] Art Bell:  
-Well, now we've got to be a little careful because a lot of the people here don't get Dreamland, and so they don't know what it is. We had a captain on last night who was talking about the Tampa Triangle and an area called the Dead Zone. It was really kind of interesting. That was Dreamland last night. Yes.
+Well, now we've got to be a little careful because a lot of the people here don't get Dreamland, and so they don't know what it is. We had a captain on last night who was talking about the Tampa Triangle and an area called the Dead Zone. It was really kind of interesting.
+
+[00:58:39] Caller 15 (John):  
+Right.
+
+[00:58:39] Art Bell:  
+That was Dreamland last night. Yes.
 
 [00:58:40] Caller 15 (John):  
 Right. Yeah. Well, when I lived in Atlanta, I kept my boat in Savannah and used to do quite a bit of sailing down there through the Bahama Chain.
@@ -2188,10 +2194,22 @@ Yep.
 Did they send you one as an honorarium, or
 
 [01:59:07] Caller 36:  
-Wouldn't that have been nice? No, my sister-in-law owed me money, so I made her go to Denver and get me one. I bet I had it on all weekend too.
+Wouldn't that have been nice? No, my sister-in-law owed me money, so I made her go to Denver and get me one.
+
+[01:59:12] Art Bell:  
+Oh, God.
+
+[01:59:14] Caller 36:  
+I bet I had it on all weekend too.
 
 [01:59:16] Art Bell:  
-Did you really? Well, it's well worn then.
+Did you really?
+
+[01:59:17] Caller 36:  
+Mm-hmm.
+
+[01:59:18] Art Bell:  
+Well, it's well worn then.
 
 [01:59:19] Caller 36:  
 Well, I guess. You know, I was thinking about technology.
@@ -2247,11 +2265,11 @@ Mhm.
 [02:00:29] Art Bell:  
 Ah, it's required. I'm out here in the middle of nowhere without a computer, I wouldn't know what was going on. I'm chained to satellite technology.
 
-[02:00:36] Caller 36:  
-Listen, what do you do? Oh
+[02:00:35] Caller 36:  
+Yeah, but listen, listen, what do you do?
 
 [02:00:37] Art Bell:  
-My God, I'm a slave.
+Oh my God, I'm a slave.
 
 [02:00:39] Caller 36:  
 What do you do with the extra time? Do you spend it making love to your wife?

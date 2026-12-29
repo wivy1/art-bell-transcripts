@@ -1187,7 +1187,13 @@ Orange County.
 Orange County. All right.
 
 [01:16:28] Caller 15 (Adam):  
-I also like have a web creation company with my friends, and we make sites and stuff. And the printing problem, there's like I have a solution to that. What you should just do is highlight the text and just copy and paste it into like a word, it's like a notepad and just print it out there, so that
+I also like have a web creation company with my friends.
+
+[01:16:31] Art Bell:  
+Uh-huh.
+
+[01:16:31] Caller 15 (Adam):  
+And we make sites and stuff. And the printing problem, there's like I have a solution to that. What you should just do is highlight the text and just copy and paste it into like a word, it's like a notepad and just print it out there, so that
 
 [01:16:44] Art Bell:  
 Copy and paste into a word. Highlight the text. Yeah,

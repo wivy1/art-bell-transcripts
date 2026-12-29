@@ -902,7 +902,25 @@ Well, that's fine. I'm just giving it.
 And if you listen to the news on the hour, they're beginning to report on this now in the national news every hour.
 
 [00:45:12] Caller 11 (Scott):  
-Actually, can I talk about Mir? I've been listening. Sure. Heard quite a bit. Sure. I'm a ham operator like yourself, and I've spoken with John Blaha and Jerry Linenger. Yeah, and I was hoping to import Mike Foale, but fortunately, situation you can't do it. I think the situation up there is probably grimmer. And like your previous talk about Mir, I didn't think the situation was as bad as people were talking about. But this time, I think it's worse.
+Actually, can I talk about Mir? I've been listening.
+
+[00:45:16] Art Bell:  
+Sure.
+
+[00:45:16] Caller 11 (Scott):  
+Heard quite a bit.
+
+[00:45:17] Art Bell:  
+Sure.
+
+[00:45:18] Caller 11 (Scott):  
+I'm a ham operator like yourself, and I've spoken with John Blaha and Jerry Linenger.
+
+[00:45:23] Art Bell:  
+Yep.
+
+[00:45:23] Caller 11 (Scott):  
+And I was hoping to import Mike Foale, but fortunately, situation you can't do it. I think the situation up there is probably grimmer. And like your previous talk about Mir, I didn't think the situation was as bad as people were talking about. But this time, I think it's worse.
 
 [00:45:39] Art Bell:  
 Well, I tried to tell them for a long time that it was very serious. Nobody was listening.
@@ -914,7 +932,19 @@ Well, now I think it's much worse, and I'll tell you why. The you heard that the
 I'm not sure where in the list of priorities packet would be.
 
 [00:46:08] Caller 11 (Scott):  
-Oh, it was shut off. It was the first thing shut off last time. Yeah. And this time it wasn't. They were working with flashlights, yet the packet station was on. And I thought about this, and I was thinking, what Why wouldn't they shut it off? I think it's because they couldn't get to it personally, and I wonder just how bad it is in there. And I heard we've been listening to the downlink talking on the one one forty three six two five. Yep, and we heard Mike Foale. Actually, when he was told that they were going to do an internal spacewalk, he freaked. I mean, he sounded really shocked that they would even suggest that thing. And I heard that. That was a pal. I'm in you know southwestern British Columbia, and I heard that. I guess that was coming from the Los Angeles, where I can't remember where it is, but you know, Southern California station. And I was quite shocked about that. And when you know, you don't usually hear emotion from these astronauts because they know people are listening.
+Oh, it was shut off. It was the first thing
+
+[00:46:10] Art Bell:  
+Yeah.
+
+[00:46:10] Caller 11 (Scott):  
+shut off last time.
+
+[00:46:11] Art Bell:  
+Yeah.
+
+[00:46:11] Caller 11 (Scott):  
+And this time it wasn't. They were working with flashlights, yet the packet station was on. And I thought about this, and I was thinking, what Why wouldn't they shut it off? I think it's because they couldn't get to it personally, and I wonder just how bad it is in there. And I heard we've been listening to the downlink talking on the one one forty three six two five. Yep, and we heard Mike Foale. Actually, when he was told that they were going to do an internal spacewalk, he freaked. I mean, he sounded really shocked that they would even suggest that thing. And I heard that. That was a pal. I'm in you know southwestern British Columbia, and I heard that. I guess that was coming from the Los Angeles, where I can't remember where it is, but you know, Southern California station. And I was quite shocked about that. And when you know, you don't usually hear emotion from these astronauts because they know people are listening.
 
 [00:47:06] Art Bell:  
 That's correct. I appreciate the call, sir. Thank you. Yes, I think the situation on Mir is very serious indeed. Regard to the dust storm on Mars, I don't know, folks. I'm just reporting it to you as I get it. I got it about two days ahead of the mainstream press, and people said I was crazy. Now it's in the mainstream press, and I'm hearing that there could be winds in the area of if it builds 300 miles an hour. I'm no expert, but I imagine this thing bouncing down onto the surface of Mars, and if there are winds in the area of 300 miles an hour, I would think it would just blow it along. Now certainly they're not going to open it up under those conditions, but it would blow along the surface, or perhaps even become airborne, can say there is air there, and there is to some degree, and until it finally would come to rest in some sort of crevice or get caught somewhere, and as you know, and Richard explained, it is then open like a petal. Well, if it gets caught in a crevice, obviously it's not going to be open, is it? So I don't know. We'll have to wait and see. East of the Rockies, you're on the air. Hi. Hello. Goodbye. West of the Rockies, you are on the air. Good morning.
@@ -1033,7 +1063,13 @@ Right.
 Are you familiar with that?
 
 [00:55:45] Art Bell:  
-Brad's good friend. Oh, really? I don't know that particular book. He has written like about 140 books.
+Brad's good friend.
+
+[00:55:47] Caller 15:  
+Oh, really?
+
+[00:55:48] Art Bell:  
+I don't know that particular book. He has written like about 140 books.
 
 [00:55:52] Caller 15:  
 Right. Well, this was probably actually like a thing they put out on a periodical basis, whether it was every three months or bi-monthly or what. But anyway, there's a story in there called about America being founded on metaphysical soil, and there's a little excerpt in there that basically says that our founding fathers believed that the new order they were creating would one day be established over the whole earth, and they also believe the new age of Aquarius would begin around five five two thousand, and a phoenix would rise from the ashes, and a new Egypt would be born.
@@ -1105,7 +1141,13 @@ Hey, I just wanted to talk a little bit about the reverse speech.
 Okay. What about it?
 
 [01:09:15] Caller 17 (Jim):  
-Well, anyway, that program is really intriguing. Me and my girlfriend really like it, and we have a little four-track recorder here at the house. And the other night, what we did after hearing the program was, we had a little kind of a relationship clearing, you know, with the four-track. Yes. We taped it, okay, and then played it backwards, and we actually got some quite interesting things. Like my girlfriend asked me, for instance, "What do you love about me?" You know, and I told her all the things I love about her, and then we played it backwards, and a lot of other things came out-the things that I love about her-that I didn't say forward.
+Well, anyway, that program is really intriguing. Me and my girlfriend really like it, and we have a little four-track recorder here at the house. And the other night, what we did after hearing the program was, we had a little kind of a relationship clearing, you know, with the four-track.
+
+[01:09:32] Art Bell:  
+Yes.
+
+[01:09:33] Caller 17 (Jim):  
+We taped it, okay, and then played it backwards, and we actually got some quite interesting things. Like my girlfriend asked me, for instance, "What do you love about me?" You know, and I told her all the things I love about her, and then we played it backwards, and a lot of other things came out-the things that I love about her-that I didn't say forward.
 
 [01:09:57] Art Bell:  
 Ah, you didn't say anything like, except for your big teeth and your crooked nose.
@@ -1333,7 +1375,13 @@ I don't know what the poundage is in the propellant there.
 About 600 pounds, and that's much more than they need to accomplish what they're doing. I was just wondering what they said about.
 
 [01:18:43] Caller 20:  
-Well, I know engineers are so conservative; they always overestimate. They've done four TCM burns, which are trajectory course maneuvers. Sure. And there may be a possibility of doing one more, a fifth burn, about 12 hours before landing. And so I don't know; I couldn't tell you what propellant payload is right now in it. But like I said, it's going to land on the fourth, or it's going to crash. There's no doubt about that.
+Well, I know engineers are so conservative; they always overestimate. They've done four TCM burns, which are trajectory course maneuvers.
+
+[01:18:53] Art Bell:  
+Sure.
+
+[01:18:53] Caller 20:  
+And there may be a possibility of doing one more, a fifth burn, about 12 hours before landing. And so I don't know; I couldn't tell you what propellant payload is right now in it. But like I said, it's going to land on the fourth, or it's going to crash. There's no doubt about that.
 
 [01:19:09] Art Bell:  
 All right. Appreciate the call.

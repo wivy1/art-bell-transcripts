@@ -3408,16 +3408,22 @@ And a week later, he went to his doctor for the pre-surgical exam.
 Yes.
 
 [03:44:34] Ellen Crystall:  
-And the doctor said, "You don't need surgery." And we had sightings the night he came out.
+And the doctor said, "You don't need surgery."
+
+[03:44:38] Art Bell:  
+And...
+
+[03:44:38] Ellen Crystall:  
+And we had sightings the night he came out.
 
 [03:44:40] Art Bell:  
 And you think he was cured?
 
 [03:44:42] Ellen Crystall:  
-Yeah, he thinks he was cured.
+Yeah, he thinks he was cured. He wrote it.
 
 [03:44:43] Art Bell:  
-He wrote it. He was cured.
+He thinks he was cured.
 
 [03:44:44] Ellen Crystall:  
 He wrote it.
@@ -4235,7 +4241,7 @@ It zigzagged about one, two, about four times.
 Occam's razor would not point you toward saying, Oh, a drunk satellite.
 
 [04:32:14] Caller 22 (Jan):  
-But it was just bizarre. Well, we were drinking, so it seemed appropriate.
+But it was just bizarre. Well, we were drinking, so it seemed appropriate at the time.
 
 [04:32:19] Art Bell:  
 I see, I see.
@@ -4571,7 +4577,13 @@ Well, can I complete what I was trying to say? Then you'll understand it.
 Yeah, go.
 
 [04:41:29] Caller 24:  
-Okay, now I am sure you are aware that the Bible says that Christ spoke everything into existence. Say, that's why he was called the Word, the Speaker, in other words, or in modern day language, frequency modulator, and that was his function in the very beginning.
+Okay, now I am sure you are aware that the Bible says that Christ spoke everything into existence. Say, that's why he was called the Word, the Speaker, in other words,
+
+[04:41:43] Art Bell:  
+Yes.
+
+[04:41:43] Caller 24:  
+Or, or, or in modern day language, frequency modulator, and that was his function in the very beginning.
 
 [04:41:51] Art Bell:  
 No, I don't see where you get frequency modulator. You're making that part up.
@@ -4622,7 +4634,19 @@ Not a chance.
 I think there's enough organizations like Oh, Gun Owners of America, Gun Owners of California, that are just so tired of being, you know, having people just take the rights and freedoms away.
 
 [04:43:20] Art Bell:  
-Well, how do you think that's happening? It's happening because they are the minority, not the majority. Yeah, the significant minority, as a matter of fact. We've been talking tonight about well, for example, Colt. Now, Colt is like the oldest name in guns, probably in the world. Well, maybe not the world, but certainly this country. Colt, and they're going to stop manufacturing an awful lot of what they've been manufacturing. The gun that won the West is going to stop. The .45 caliber automatic, which has been the stable of military men for I don't know how long now. All of that is going to stop.
+Well, how do you think that's happening? It's happening because they are the minority, not the majority.
+
+[04:43:26] Caller 25 (John):  
+Yeah.
+
+[04:43:27] Art Bell:  
+The significant minority, as a matter of fact. We've been talking tonight about well, for example, Colt. Now, Colt is like the oldest name in guns,
+
+[04:43:39] Caller 25 (John):  
+Mm-hmm.
+
+[04:43:39] Art Bell:  
+Probably in the world. Well, maybe not the world, but certainly this country. Colt, and they're going to stop manufacturing an awful lot of what they've been manufacturing. The gun that won the West is going to stop. The .45 caliber automatic, which has been the stable of military men for I don't know how long now. All of that is going to stop.
 
 [04:44:01] Caller 25 (John):  
 Well, it just seems like a heck of a shame that people want to give up this fight because I think there's still a chance of winning it. But maybe I'm just a little Don Quixote.

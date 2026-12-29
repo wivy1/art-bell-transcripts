@@ -234,7 +234,25 @@ Yes, and.
 And by the way, I saw something. Boy, I'll tell you, it looks bad.
 
 [00:41:44] Caller 4 (Nikki):  
-Yes, it does. It does. So well, I think that's interesting. It's in the same chain there with Mount Pelée. Yes. Is that how you say it? Pelée. That went off, so you know, like gangbusters a long time ago, I'll call another time when we're not so close to the hour because I have a theory on the Noah's Ark.
+Yes, it does. It does. So well, I think that's interesting. It's in the same chain there with Mount Pelée.
+
+[00:41:55] Art Bell:  
+Yes.
+
+[00:41:55] Caller 4 (Nikki):  
+Is that how you say it?
+
+[00:41:56] Art Bell:  
+Pelée.
+
+[00:41:56] Caller 4 (Nikki):  
+And that went off,
+
+[00:41:57] Art Bell:  
+Yes.
+
+[00:41:57] Caller 4 (Nikki):  
+so you know, like gangbusters a long time ago, I'll call another time when we're not so close to the hour because I have a theory on the Noah's Ark.
 
 [00:42:11] Art Bell:  
 Oh, you do?
@@ -842,7 +860,13 @@ And you are aware that in the year 1000, in Europe, Europe went crazy anticipati
 No.
 
 [01:23:18] Caller 10 (Elizabeth):  
-Europe went crazy in the year 1000. You know that's why I wanted people to know that this is the first year of the third millennium. But one thing about Michael Gordon-Michael Scallion, and this is a revelation that I'd like to share. Yes. This is very dangerous stuff. These you know millennial, millenistic, apocalyptic, Armageddon kind of scenarios are very dangerous in a quantum universe. If this were a Newtonian, deterministic universe where events were fairly fixed, it would be harmless. But we live in a quantum universe where the future is recreated at the at the microscopic at the micro level at every instant, and these messianic scenarios are very dangerous.
+Europe went crazy in the year 1000. You know that's why I wanted people to know that this is the first year of the third millennium. But one thing about Michael Gordon-Michael Scallion, and this is a revelation that I'd like to share.
+
+[01:23:31] Art Bell:  
+Yes.
+
+[01:23:31] Caller 10 (Elizabeth):  
+This is very dangerous stuff. These you know millennial, millenistic, apocalyptic, Armageddon kind of scenarios are very dangerous in a quantum universe. If this were a Newtonian, deterministic universe where events were fairly fixed, it would be harmless. But we live in a quantum universe where the future is recreated at the at the microscopic at the micro level at every instant, and these messianic scenarios are very dangerous.
 
 [01:24:01] Art Bell:  
 Nevertheless, and I don't necessarily disagree with you regarding the danger. I think he's right.
@@ -1058,7 +1082,13 @@ Whitewater,
 Yeah, it's almost like there's almost a connection.
 
 [01:32:20] Art Bell:  
-Well, there is. There's water. Yeah. There's water in both of them. Whitewater, Watergate, and the octopus. I am a thirty-four degree octopus, sir. So bear that in mind next time you call me. First degree. First degree. First time calling, you're on the air. Hello.
+Well, there is. There's water.
+
+[01:32:21] Caller 13 (Jerry):  
+Yeah.
+
+[01:32:22] Art Bell:  
+There's water in both of them. Whitewater, Watergate, and the octopus. I am a thirty-four degree octopus, sir. So bear that in mind next time you call me. First degree. First degree. First time calling, you're on the air. Hello.
 
 [01:32:36] Caller 14:  
 Hello.
@@ -1540,7 +1570,19 @@ In Missouri.
 In Missouri.
 
 [01:54:57] Caller 20 (Joe):  
-And I would admit that the little girl on MCI. She is very cute. Ah. But my favorite telephone commercial goes back one before the present AT&T with the girl that you can't figure out what nationality she is-black, Hispanic, Polynesian. Now that is the cutest girl I've seen.
+And I would admit that the little girl on MCI.
+
+[01:55:04] Art Bell:  
+Mm!
+
+[01:55:05] Caller 20 (Joe):  
+She is very cute.
+
+[01:55:07] Art Bell:  
+Ah!
+
+[01:55:08] Caller 20 (Joe):  
+But my favorite telephone commercial goes back one before the present AT&T with the girl that you can't figure out what nationality she is-black, Hispanic, Polynesian. Now that is the cutest girl I've seen.
 
 [01:55:28] Art Bell:  
 I do remember that, as a matter of fact, and you're right; she was also very cute. But right now, the MCI girl is.
@@ -1855,10 +1897,16 @@ Oh.
 Oh yes.
 
 [02:07:13] Caller 24:  
-Would it actually be fatal? I mean, would we crash somewhere? I mean, just in the universe,
+Would it actually be fatal? I mean, would we crash somewhere?
+
+[02:07:16] Art Bell:  
+Fatal. Fatal. Dead.
+
+[02:07:17] Caller 24:  
+I mean, we'd just be in the universe, floating around?
 
 [02:07:18] Art Bell:  
-Room around. Give you a rush? Is some room temperature for all of us, ma'am? Yes. Being knocked out of orbit would be very bad. The ecology on Earth that supports mankind, the temperatures, the weather, the whole shebang here, is dependent on our distance from the sun. Now, should that be changed radically, we would either boil or freeze-one of the two. But it would not take a great many degrees of change to send us all to room temperature. Believe me. Not to mention the impact of anything large enough to actually knock us out of orbit. No, that-that would not be good, man. Not good. Not good. You're on the air, Coast to Coast, AM with Art Bell. Hi.
+Room- give you a Rushism: room temperature for all of us, ma'am. Yes. Being knocked out of orbit would be very bad. The ecology on Earth that supports mankind, the temperatures, the weather, the whole shebang here, is dependent on our distance from the sun. Now, should that be changed radically, we would either boil or freeze-one of the two. But it would not take a great many degrees of change to send us all to room temperature. Believe me. Not to mention the impact of anything large enough to actually knock us out of orbit. No, that-that would not be good, man. Not good. Not good. You're on the air, Coast to Coast, AM with Art Bell. Hi.
 
 [02:08:11] Caller 25:  
 Hey, Art. How you doing?
@@ -2790,7 +2838,13 @@ I think he's all wet.
 Well. Also, Charlie called about the Republicans having no good ideas. But you noticed the only ideas that he talked about were ideas that that involve an activist government.
 
 [02:46:29] Art Bell:  
-The only people that have been having ideas, in my estimation, are the Republicans. That's right. Democrats, if they fail, are going to fail precisely because they have no new ideas.
+The only people that have been having ideas, in my estimation, are the Republicans.
+
+[02:46:35] Caller 37:  
+That's right.
+
+[02:46:35] Art Bell:  
+The Democrats, if they fail, are going to fail precisely because they have no new ideas.
 
 [02:46:42] Caller 37:  
 They, they have well, they have some ideas, but they all involve the government being more active and taking more of a role in society.

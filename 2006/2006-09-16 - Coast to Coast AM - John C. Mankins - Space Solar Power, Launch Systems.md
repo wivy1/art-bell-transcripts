@@ -59,7 +59,13 @@ We have wars. We've always had wars, and I think we always will have wars. I wou
 Well, I just hope that you continue to have many years to come of your show and bringing on such wonderful, interesting guests. And sometimes it may spark some ideas or just a different way of viewing the world. Slowly, each as each day goes by.
 
 [00:28:46] Art Bell:  
-Perhaps so, and I hope you're right. Thank you very much for the call. Take care. Yeah, I hope she's right, but I just wouldn't place any money on it. We really are a warrior species. Now that may someday evolve. We may evolve. We may, in some way, evolve and evolve away from warfare and all the rest of it. But I frankly have my doubts. West of the Rockies, you are on the air. Hello.
+Perhaps so, and I hope you're right. Thank you very much for the call.
+
+[00:28:49] Caller 1:  
+Thank you.
+
+[00:28:50] Art Bell:  
+Take care. Yeah, I hope she's right, but I just wouldn't place any money on it. We really are a warrior species. Now that may someday evolve. We may evolve. We may, in some way, evolve and evolve away from warfare and all the rest of it. But I frankly have my doubts. West of the Rockies, you are on the air. Hello.
 
 [00:29:12] Caller 2:  
 Hello. Is this Art?

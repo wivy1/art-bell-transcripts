@@ -578,7 +578,13 @@ Right now, keep in mind, and we'll get into this later, the second part, that th
 Really?
 
 [00:53:48] Douglas Mulhall:  
-Yeah. And you know, you've got this material, and oddly, I mean, air is a really tenacious substance; it wants to get out. Yes. And you know, when it's getting squashed all the time by a tennis racket, you get these tremendous pressures developing, and the air actually leaks out, and that's why tennis balls, aside from also losing some of their surface material, lose their bounce. So, what has been developed is this nano clay that is flexible enough to take all of the pounding that goes into a tennis ball, but still retains its air tightness. And this has given much longer life to tennis balls by preventing the air from escaping. So that's no a class example of how it's in in you know the life of people who are engaged in sports.
+Yeah. And you know, you've got this material, and oddly, I mean, air is a really tenacious substance; it wants to get out.
+
+[00:53:58] Art Bell:  
+Yes.
+
+[00:53:58] Douglas Mulhall:  
+And you know, when it's getting squashed all the time by a tennis racket, you get these tremendous pressures developing, and the air actually leaks out, and that's why tennis balls, aside from also losing some of their surface material, lose their bounce. So, what has been developed is this nano clay that is flexible enough to take all of the pounding that goes into a tennis ball, but still retains its air tightness. And this has given much longer life to tennis balls by preventing the air from escaping. So that's no a class example of how it's in in you know the life of people who are engaged in sports.
 
 [00:54:39] Art Bell:  
 Hey, Douglas, how widespread is the research into nanotechnology now. I mean, how hot a topic is it in science generally?
@@ -1064,7 +1070,19 @@ There really is no difference.
 Big problem for.
 
 [01:37:36] Douglas Mulhall:  
-Big problem. That's right. But big advantage for what you asked earlier about, and that is computing. Yes. Because diamonds can dissipate heat and also handle a huge energy transfer without generating heat 100 times more than silicon can.
+Big problem.
+
+[01:37:41] Art Bell:  
+Oh, man.
+
+[01:37:41] Douglas Mulhall:  
+That's right. But big advantage for what you asked earlier about, and that is computing.
+
+[01:37:49] Art Bell:  
+Yes.
+
+[01:37:49] Douglas Mulhall:  
+Because diamonds can dissipate heat and also handle a huge energy transfer without generating heat 100 times more than silicon can.
 
 [01:37:59] Art Bell:  
 So if diamonds are plentiful and diamonds compute, away we go. Is what you're saying?

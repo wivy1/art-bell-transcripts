@@ -1043,7 +1043,7 @@ Yes, sir.
 Einstein postulated that mainly to please his critics, and it's been proven wrong now. The experiment by Alain Aspect of the University of Paris, about eight or nine years ago, conclusively proved that causation can move backwards in time as well as forward.
 
 [01:32:48] Art Bell:  
-Explain that experiment. What was it, and what did it prove?
+How? How? Explain that experiment. What was it, and what did it prove?
 
 [01:32:51] M. R. Franks:  
 Well, when an atom emits two photons,
@@ -1409,7 +1409,13 @@ Well, if you read the Bible, of course, the Lord says, if you have but faith eno
 But many mainstream religions, professor, consider such things, you know, like voodoo and like the paranormal, to be demonstrations of evil. Of it's the work of demonic forces.
 
 [01:59:04] M. R. Franks:  
-Yeah, and I think that's an overly simplistic explanation for it.
+Yeah, and I think that's an overly simplistic
+
+[01:59:07] Art Bell:  
+Oh?
+
+[01:59:08] M. R. Franks:  
+explanation for it.
 
 [01:59:09] Art Bell:  
 Oh, you think so?

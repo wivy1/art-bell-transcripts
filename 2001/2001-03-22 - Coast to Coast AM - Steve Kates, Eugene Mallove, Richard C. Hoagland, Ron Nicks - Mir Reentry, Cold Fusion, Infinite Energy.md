@@ -41,10 +41,10 @@ Oh yes, Mir memories of Mir that is no longer.
 All right. Did you happen to see the discussion of the two cosmonauts on CNN?
 
 [00:05:57] Steve Kates:  
-I just did.
+I just did, yeah.
 
 [00:05:58] Art Bell:  
-Yeah. Yeah, they were talking about maybe, "See you on Mir-2."
+Yeah, they were talking about maybe, "See you on Mir-2."
 
 [00:06:02] Steve Kates:  
 Yeah, what's that all about?
@@ -212,7 +212,13 @@ Well, I was told that for those who stayed on Mir, it was like a course in terro
 Oh, absolutely. A lot of emergencies, and they were banging on stuff.
 
 [00:19:01] Art Bell:  
-And I guess they had a real time with it. Even… a lot of cosmonauts and even our astronauts complained about Mir. But now she's gone, so we can all be, I guess, nostalgic.
+And I guess they had a real time with it. Even… a lot of cosmonauts and even our astronauts complained about Mir.
+
+[00:19:07] Steve Kates:  
+You did.
+
+[00:19:07] Art Bell:  
+But now she's gone, so we can all be, I guess, nostalgic.
 
 [00:19:11] Steve Kates:  
 Yes, it's sad. I mean, that's my answer. I mean, I think it's sad that we've lost the spacecraft, but the new era, as I call it, begins. We have astronaut Tito hopefully going up to the International Space Station soon, though to the objections of the folks, some of the folks at NASA. Obviously, money is what helps provide that entrance or admittance to the park, so to speak. But I think it's a step in the right direction, and I think we're going to have lots of neat stuff. So I can just encourage all the listeners to always stay in touch with the program and how to find these objects in the nighttime sky, Art. Because there's a whole bunch of stuff coming up, and we've just begun.
@@ -800,10 +806,16 @@ Okay,
 I'm sorry. Let me.
 
 [01:32:24] Eugene Mallove:  
-Let me. Wait a second. Are we talking science? Are we talking technology? Robert Park of the American Physical Society refuses to. He will attack cold fusion as an example. Yep.
+Let me. Wait a second. Are we talking science? Are we talking technology?
+
+[01:32:28] Richard C. Hoagland:  
+Exactly.
+
+[01:32:28] Eugene Mallove:  
+Robert Park of the American Physical Society refuses to. He will attack cold fusion as an example.
 
 [01:32:33] Art Bell:  
-A lot of people do.
+Yep. A lot of people do.
 
 [01:32:34] Eugene Mallove:  
 Yeah, of course. Make bad names about it. He's been handed the data.

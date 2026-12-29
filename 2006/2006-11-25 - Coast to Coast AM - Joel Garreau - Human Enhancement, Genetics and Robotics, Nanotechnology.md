@@ -1016,13 +1016,16 @@ And the you know there is no doubt some classified work, but you know you don't 
 Yes, it does. On the international line, Rob in Ontario, Canada, you are on the air. Hi.
 
 [02:33:25] Caller 13 (Rob):  
-This is absolutely fantastic. You know what? You guys are covering all aspects, and I thank you for that.
+This is absolutely fantastic, Art. You know what? You guys are covering all aspects, and I thank you for that.
 
 [02:33:30] Joel Garreau:  
 Thank you.
 
-[02:33:30] Caller 13 (Rob):  
-You bet. Okay. As far as you talk about heaven and hell, okay. And the last caller, she was a little bit stuck, I believe. As far as what you said about the fundamentalism-
+[02:33:30] Art Bell:  
+You bet.
+
+[02:33:31] Caller 13 (Rob):  
+Okay. As far as you talk about heaven and hell, okay. And the last caller, she was a little bit stuck, I believe. As far as what you said about the fundamentalism-
 
 [02:33:44] Art Bell:  
 Fundamentalism.

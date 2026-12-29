@@ -607,7 +607,13 @@ Last night, Ingo said something that is perhaps in contention with something you
 It's possible that we are, but we're not. In fact, any of the trained, technically remote viewers that our company is training could actually turn their attention to locate such a program, and if they did, they would not find one. It's not being done. What the CIA did was damage control.
 
 [01:10:37] Art Bell:  
-Have you done that? Proactive. Have you done that? Have you turned your attention to finding an ongoing program?
+Have you done that?
+
+[01:10:38] Ed Dames:  
+We're proactive.
+
+[01:10:39] Art Bell:  
+Have you done that? Have you turned your attention to finding an ongoing program?
 
 [01:10:45] Ed Dames:  
 Yes.
@@ -859,7 +865,13 @@ But you're certainly nothing if not consistent. You've been saying this for a lo
 Probably around five or six days. It's going to be a big one. It's going to be a long duration flare or a series of back to back, very, very powerful flares.
 
 [01:49:43] Art Bell:  
-I am told by scientists. I am told by scientists that our magnetic field could in fact collapse. That could happen, and if that did happen, then our protection against what would come next is kind of like shields down. That's right. Is that a fair analogy?
+I am told by scientists. I am told by scientists that our magnetic field could in fact collapse. That could happen, and if that did happen, then our protection against what would come next is kind of like shields down.
+
+[01:49:59] Ed Dames:  
+That's right.
+
+[01:49:59] Art Bell:  
+Is that a fair analogy?
 
 [01:50:00] Ed Dames:  
 It is, and it's going to hurt us. It's going. It will. It will create some serious storms. And speaking of storms, Houston's going to get hit by a tornado in the next couple days too. That just popped in when I was remote viewing the other day, looking at weather, but you know the sun,
@@ -952,7 +964,13 @@ The artifact is DNA. The gardeners who planted the original seed planted it not 
 Harvested, yeah. I knew that word was coming up. Harvested. And they go metaphorically in different directions. Do they not?
 
 [02:01:10] Ed Dames:  
-Not metaphorically. They go in different directions. The 99% of the unaccounted for gravity in the universe is possibly from what we call dark matter. There's a whole lot of worlds out there. Those worlds are reconstruction worlds. Your soul goal goes, and they you know it gets dropped into another form, if you're lucky. Wow. If you're lucky. Yeah, right. So those are physical worlds. Just because they're a little bit different in terms of material, let's call it vibration, to use a New Age term, doesn't mean they're not there. They're accounting for a whole lot of the gravity that we can't account for using visual observation.
+Not metaphorically. They go in different directions. The 99% of the unaccounted for gravity in the universe is possibly from what we call dark matter. There's a whole lot of worlds out there. Those worlds are reconstruction worlds. Your soul goal goes, and they you know it gets dropped into another form, if you're lucky.
+
+[02:01:36] Art Bell:  
+Wow. If you're lucky. Yeah, right.
+
+[02:01:41] Ed Dames:  
+So those are physical worlds. Just because they're a little bit different in terms of material, let's call it vibration, to use a New Age term, doesn't mean they're not there. They're accounting for a whole lot of the gravity that we can't account for using visual observation.
 
 [02:01:58] Art Bell:  
 You know, I've talked earlier tonight about my career. What about yours, Ed? I'd like to get a kind of a bead on where you're going from here. What you see. What lies ahead for Ed Dames? What projects? I certainly know that you're on the medical aspect of AIDS and cancer, a worthy endeavor indeed. What else lies ahead for you? You think?
@@ -1504,7 +1522,13 @@ Yeah, but these are not U- These are not global governments that are doing it.
 Gotcha. Anybody else? All right. West of the Rockies. You're on the air with Major Ed Dames. Good morning. Hello. Oh no! Wait a minute. I didn't push button. Now you're on the air. Hello.
 
 [02:32:30] Caller 14 (Smoker Dave):  
-Hello, Art. It's Smoker Dave in Mesa again. Yes. I got two questions for you and Ed Dames.
+Hello, Art. It's Smoker Dave in Mesa again.
+
+[02:32:33] Art Bell:  
+Yes.
+
+[02:32:34] Caller 14 (Smoker Dave):  
+I got two questions for you and Ed Dames.
 
 [02:32:38] Art Bell:  
 Yes. What are they?

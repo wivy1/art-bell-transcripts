@@ -460,7 +460,7 @@ Quite right.
 So right straight away, the whole case had been undermined, and at the - you know maybe that's careless, but who knows? I mean, I've written press briefs myself, and you know again without wanting to criticise, it's not the way I would have done it if I'd have wanted to close a case.
 
 [00:50:30] Art Bell:  
-One more thing, again going back to these craft, these very large craft that commercial aircraft have reported to be as big as football fields or bigger, traversing the North Atlantic at incredible speeds. Does your government have any additional information? I mean, I get BBC reports of pilot sightings and that kind of thing, and American pilots have seen them, and they call them fast walkers, I believe. Nobody-
+Mm-hmm. One more thing, again going back to these craft, these very large craft that commercial aircraft have reported to be as big as football fields or bigger, traversing the North Atlantic at incredible speeds. Does your government have any additional information? I mean, I get BBC reports of pilot sightings and that kind of thing, and American pilots have seen them, and they call them fast walkers, I believe. Nobody-
 
 [00:51:04] Nick Pope:  
 The amazing thing about this was that when I first became aware of these things through the embassies, we asked the American government, "Well, what do you know about this? Is-
@@ -682,7 +682,7 @@ Hi, I'm calling from Cincinnati, Ohio, east of the Rockies. I listen to you on 6
 Yes, sir.
 
 [01:06:45] Caller 3:  
-And yes, for Mr. Pope, I had heard you saying a little bit ago that you had said that the - you had felt that these aircrafts were possibly threats to security. Whereas Art said that the U.S. government stance on it was that they were not threats to national security. My question for you is, I mean, just looking at you know looking at this whole thing and seeing that these beings, quote unquote "beings," if they're this much advanced, if they're this much more advanced than we are, and I'll go so far as to presume that their weaponry is too - that don't you think that if they wanted to take us, they would have already done it?
+And yes, for Mr. Pope, I had heard you saying a little bit ago that you had said that the - you had felt that these aircrafts were possibly threats to national security. Whereas Art said that the U.S. government stance on it was that they were not threats to national security. My question for you is, I mean, just looking at you know looking at this whole thing and seeing that these beings, quote unquote "beings," if they're this much advanced, if they're this much more advanced than we are, and I'll go so far as to presume that their weaponry is too - that don't you think that if they wanted to take us, they would have already done it?
 
 [01:07:25] Nick Pope:  
 I think that's right. That's assuming though that they're here for a straight kind of Independence Day scenario, you know, wipeout, a takeover, whatever. But I often like to speculate that the real reasons, their motivation, and indeed their modus operandi, are going to be literally alien. So there are going to be things that they do and things that they think that we simply can't understand. And I don't think it's necessarily the case. And this is going to be a controversial idea. I don't think it's necessarily the case that they are as far ahead of us as we think. And that means that there might be things that we could do. Now, I'm not suggesting for one moment that we get into some sort of shooting war. That would be silly. But we could make things difficult, and we could let it be known that you know we are going to take care of our airspace. We're going to police it, and we're going to take care of our people, and we're not going to be happy with people being taken against their will and subjected to these experiences. With a proper integrated air defence network with increased radar coverage and things like that. I think we can track these people better than you might think.
@@ -958,7 +958,13 @@ No, I understand that. No, I was asking Nick what his advice would be.
 I think this could well be an abduction. When you have two things happen together, when you have three things, when you have perception of missing time, when you have an unexplained incident like that, when you have the nosebleeds, and when you have the transformation in your life, in your outlook, all these things individually, you know, you can make excuses for. But when all these things happen together, I think it could well be a sign of an abduction. And I agree, it's worth seeking out someone like John Mack, Budd Hopkins, Dave Jacobs, you know, to look into this.
 
 [01:28:50] Art Bell:  
-I'm going to have David Jacobs on next week, caller. All right?
+I'm going to have David Jacobs on next week, caller.
+
+[01:28:54] Caller 5:  
+Mm-hmm.
+
+[01:28:55] Art Bell:  
+All right?
 
 [01:28:55] Caller 5:  
 Yep.

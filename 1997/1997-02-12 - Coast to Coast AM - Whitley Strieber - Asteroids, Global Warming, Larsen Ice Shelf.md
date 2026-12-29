@@ -1548,7 +1548,19 @@ Well, I'm still very saddened by the whole event, and I don't really understand 
 Yes.
 
 [02:28:13] Whitley Strieber:  
-And I can't seem to understand where there would be a professional telescope that makes its film on rolls as opposed to CCD images or plates.
+And I can't seem to understand where there would be a professional telescope that makes its film on rolls.
+
+[02:28:26] Art Bell:  
+As opposed to CCD.
+
+[02:28:27] Whitley Strieber:  
+CCD images or
+
+[02:28:28] Art Bell:  
+Yeah.
+
+[02:28:28] Whitley Strieber:  
+plates.
 
 [02:28:29] Art Bell:  
 Yeah.

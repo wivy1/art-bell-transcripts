@@ -55,7 +55,13 @@ It really is.
 And but I really didn't, you know, the Roswell thing. They could have gone. At least their investigators could have gone to the GAO or some place like that.
 
 [00:15:49] Art Bell:  
-Well, they missed so many. Well, they look- they screwed up the Roswell thing. I'm not going to try and apologize for that. They screwed it up. Yeah.
+Well, they missed so many. Well, they look- they screwed up the Roswell thing. I'm not going to try and apologize for that.
+
+[00:15:55] Caller 1:  
+No, we're not even gonna go there, right?
+
+[00:15:56] Art Bell:  
+They screwed it up. Yeah.
 
 [00:15:57] Caller 1:  
 But anyway, at least now when we're talking to you, we get to know your studio. Hey, you got a pretty nice spread there, Jack. You really do.
@@ -876,13 +882,13 @@ Infrared hasn't worked very well.
 Right.
 
 [01:17:01] Douglas Mulhall:  
-They've just overcome that, and that's a huge.
+They've just overcome that, and that's a huge change.
 
 [01:17:04] Art Bell:  
-Oh my God! This is a big announcement. Absolutely.
+Oh my God! This is a big announcement. All right.
 
-[01:17:07] Douglas Mulhall:  
-And here's what's interesting. People are hearing it really for the first time on Coast to Coast because the only other organization that has broken this story was the Hindu newspaper in India because some of their engineers are working in Palo Alto on it, but the company actually has not made a formal announcement of it yet. So this is really new news before it comes out.
+[01:17:06] Douglas Mulhall:  
+Absolutely. And here's what's interesting. People are hearing it really for the first time on Coast to Coast because the only other organization that has broken this story was the Hindu newspaper in India because some of their engineers are working in Palo Alto on it, but the company actually has not made a formal announcement of it yet. So this is really new news before it comes out.
 
 [01:17:31] Art Bell:  
 Certainly new to me.

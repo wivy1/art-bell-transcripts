@@ -2486,13 +2486,19 @@ Okay, I saw something similar, but she was from Mexico.
 She was from Lebanon, sir.
 
 [02:17:43] Caller 24 (Mike):  
-No, I know.
+No, I know, but-
 
 [02:17:44] Art Bell:  
 Oh, there was a similar case, I believe, in Mexico. Yes.
 
 [02:17:47] Caller 24 (Mike):  
-Yeah, because I saw the video. All right. Did they show the girl? She had like a some kind of crystal or something in her eye.
+Yeah, because I saw the video.
+
+[02:17:48] Art Bell:  
+All right.
+
+[02:17:48] Caller 24 (Mike):  
+Did they show the girl? She had like a some kind of crystal or something in her eye.
 
 [02:17:53] Art Bell:  
 Did they ever find out what was causing it?
@@ -3926,7 +3932,7 @@ To straighten out things here on Earth. Well, you've got a big job.
 Yeah.
 
 [03:02:25] Art Bell:  
-Mm-hmm. What do you care to tell us your alien name?
+Mm-hmm. What- do you care to tell us your, your alien name?
 
 [03:02:29] Caller 47 (Purvis):  
 It's Purvis, but you can call me God.

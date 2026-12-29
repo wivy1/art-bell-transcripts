@@ -1107,13 +1107,25 @@ That's a whole lot.
 The one we did in Kansas last year, and the pictures of this actually are on the website in the upper left-hand corner of the screen. If you click on pictures, you can see exactly what I'm talking about. We got like a 2,000-volt change in a circle that was only like 12 feet across, and it seemed to affect the film and everything. We can talk about that in a moment. Well, we thought, hey, if we watch Matt Williams make a crop circle, we can test our hypothesis: does the man-made one affect a meter? And he, you know, he and his crew went out there and made them with the ropes and the boards. And we thought, you know, this is not like the other ones we've seen, but at least we'll be able to test it. Well, the meter started jumping around, and our whole theory that we had had for the past year that the man-made ones were statically flat just went out the window. But hey, that's science. I mean, we had data, and it went against what our hypothesis was. But tough luck. What we realized was the man-made ones were creating this change in static charge too. We just didn't have a large enough sample.
 
 [01:21:01] Art Bell:  
-What were you in a wheat field or one?
+What were you in, a wheat field or what?
 
 [01:21:03] Simeon Hein:  
 Yeah, we were in a wheat field.
 
 [01:21:05] Art Bell:  
-All right. Well, all right. Let's say we've got fairly dry wheat, tall, dry wheat. Wouldn't the process of compacting that down, you'd have wheat rubbing on wheat. You'd have the possibility of an electrostatic charge accumulating. I would think, wouldn't you?
+All right. Well, all right. Let's say we've got fairly dry wheat, tall, dry wheat.
+
+[01:21:06] Simeon Hein:  
+Mm-hmm.
+
+[01:21:06] Art Bell:  
+Wouldn't the process of compacting that down, you'd have wheat rubbing on wheat. You'd have the possibility of an electrostatic charge accumulating, I would
+
+[01:21:18] Simeon Hein:  
+Yep.
+
+[01:21:19] Art Bell:  
+think, wouldn't you?
 
 [01:21:26] Simeon Hein:  
 I completely. That's exactly what's going on. I think what you're getting towards is what we're coming to believe is true about them. It has something to do with the pressure, maybe the piezoelectric effect.

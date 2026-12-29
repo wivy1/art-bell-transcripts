@@ -686,7 +686,13 @@ And the sounds enter in, and they convey the concepts to me. And we talk, we exc
 Sure.
 
 [00:58:12] Malachi Martin:  
-But at the same time, you and I, being adults, we know that once we really converse, and you and I have conversed and are conversing, there's a there's an upper level conversation between us, brain to brain, soul to soul. Yes. We're communicating something beyond words, of which words are the vehicle, and you know that. There's an upper level conversation going on.
+But at the same time, you and I, being adults, we know that once we really converse, and you and I have conversed and are conversing, there's a there's an upper level conversation between us, brain to brain, soul to soul.
+
+[00:58:27] Art Bell:  
+Yes.
+
+[00:58:28] Malachi Martin:  
+We're communicating something beyond words, of which words are the vehicle, and you know that. There's an upper level conversation going on.
 
 [00:58:38] Art Bell:  
 Of course.
@@ -1139,7 +1145,13 @@ Clearly,
 Because it's based on fact. It's not a myth. In other words, I mean, I've had somebody sit in my consulting room and say to me, Father, if that phone rings now and the voice mentions two words, and they wrote the words down for me, then I will go and do what I'm told to do according to my programming that I've been programmed. And they were programmed at the age of two. They were reinforced and programmed at the age of 7 and 14, and finally, the entire programming was achieved at 21 age 21, and there are literally hundreds, probably thousands, who have been programmed.
 
 [01:36:57] Art Bell:  
-And that's the reference to the Green Bomb experiments. That's right. Father, what is? How does one delineate? Is there a delineation between the spirit and the soul? Are they one and the same? Are they separate?
+And that's the reference to the Green Bomb experiments.
+
+[01:36:59] Malachi Martin:  
+That's right.
+
+[01:37:02] Art Bell:  
+Father, what is? How does one delineate? Is there a delineation between the spirit and the soul? Are they one and the same? Are they separate?
 
 [01:37:12] Malachi Martin:  
 Well, I'll tell you, it's a question of usage. Art, the soul is this: that we're not merely flesh and blood; that we're not merely matter, dimensional matter, sensible and tactile and olfactory.

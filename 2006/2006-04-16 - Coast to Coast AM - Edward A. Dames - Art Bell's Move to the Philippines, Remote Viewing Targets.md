@@ -602,7 +602,7 @@ It's going to come fast. It's going to come. We we after the field test, we imme
 Well, that's a lot of resources for one thing.
 
 [00:50:09] Edward A. Dames:  
-Well, once you streamline the process, it- we know exactly what to do. For instance, on this- a current case, a child murder. Not only do we have to be on the ground and surveil a location and perhaps a person, a murderer, abductor, murderer, kidnapper in this case, but we've got to actually do more than that. And sometimes we- for instance, we have to interact with the murderer to get- to gain intelligence. We have to actually-
+Well, once you streamline the process, it- we know exactly what to do. For instance, on this- a current case, a child murder. Not only do we have to be on the ground and surveil a location and perhaps a person, a murderer, abductor, murderer, kidnapper in this case, but we've got to actually do more than that. And sometimes we- for instance, we have to interact with the murderer to get- to- to gain intelligence. We have to actually-
 
 [00:50:44] Art Bell:  
 You mean- you mean virtually get in the murderer's mind?
@@ -614,7 +614,7 @@ No, no.
 No.
 
 [00:50:48] Edward A. Dames:  
-We have to be on the ground and actually interact. So, in addition to, for instance, I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
+We have to be on the ground and actually interact. So, in addition to, for instance, I've got to- I've got to publicly express my gratitude to David Rosetta for a recent operation. One of my team members-you can see his picture on a past webcam web page, our show-he actually had a hidden camera and video, and he actually interacted with the murderer and got close enough, put himself in harm's way, so that we could get the essential evidence we need. And he came up with some really critical data too. He was on near the murderer and about the murderer-stuff that we need to put together a portfolio to put together a case to present to FBI and other law enforcement cognizant agencies to convince them to conduct a search. Otherwise, DA won't grant search warrants and those kinds of things. So we've got to actually put together an entire case, and that means intelligence collection, the whole bit. We can't depend on law enforcement to do this. We'd like to. I think one of my goals has always been to become an operating arm of America's Most Wanted, and now, now we can realize that. So I'm just ecstatic.
 
 [00:51:57] Art Bell:  
 Well, over
@@ -1088,13 +1088,19 @@ There's more to it than that.
 Well, that's quite enough. You're sticking your neck out pretty far on that. X marks the spot, huh? So, what about the timeline part of this? I mean, suppose you get a big crowd out there waiting, and -
 
 [01:19:15] Edward A. Dames:  
-Well, actually, we don't have that down. We just have the next down, and you can average if one averages the time, the average time between one circle and another. It's usually no more than in North America. It's usually no more than, let's say, three weeks or a month. Now, many times there are crop circles formed, but the farmers don't want their crops trampled down, so they never say anything about that.
+Well, actually, we don't have that down. We just have the next down, and you can average if one averages the time, the average time between one circle and another. It's usually no more than in North America. It's usually no more than, let's say, three weeks or a month. Now, many times there are crop circles formed, but the farmers don't want their- their crops trampled down, so they- they never say anything about that.
 
 [01:19:38] Art Bell:  
-That's right. Yes, I do.
+That's right.
+
+[01:19:38] Edward A. Dames:  
+You understand?
+
+[01:19:39] Art Bell:  
+Yes, I do.
 
 [01:19:40] Edward A. Dames:  
-And other times the crops are just simply not found. The circles are not found. But let me give you my modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
+And other times the crops are just simply not found. The circles are not found. But let me- let me give you my modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
 
 [01:19:54] Art Bell:  
 All right.

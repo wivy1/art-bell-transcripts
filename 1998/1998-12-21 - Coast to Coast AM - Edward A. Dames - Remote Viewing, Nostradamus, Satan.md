@@ -76,7 +76,9 @@ And very accurate ones. But what you have just said, I find to be credible. In o
 [00:06:32] Edward A. Dames:  
 It reminds me of a good analogy - would be teaching someone to fly an aircraft. Once you get them, and once they attain, let's say, a student pilot's rating, and they're on their own in an aircraft, idea with many remote viewers is, "Well, I don't need to continue my education. I'm flying." But when the first storm hits, allegorically speaking, or day turns to night or something goes wrong with one of the engines, again allegorically speaking, that their lack of experience causes them to crash and burn.
 
-[00:07:07] Art Bell:  
+[00:07:04] Art Bell:  
+Mm-hmm.
+
 On my program are one of the most loved and hated guests that I have, and a large segment of the people out there love it, and a large segment of the people out there hate it. Actually hate you, and you bring that on. I mean if you read in the newsgroups, and you read the faxes and email that people send. When somebody does not like you, there's very little neutral about Ed Dames. You either like him or you hate him. I'm giving you an honest assessment of the responses I get from my listeners. I mean, there are people out there who just hate your guts, and mine too, by the way.
 
 [00:07:53] Edward A. Dames:  
@@ -191,7 +193,13 @@ Yes, the obelisk.
 The obelisk, all right.
 
 [00:15:57] Edward A. Dames:  
-That obelisk was faked. I want to tell you how it was faked. It was done pretty expertly. It was placed in a shadow- The object was a model that was placed in a shadow box. Now this is a black box, essentially felt-lined or very dark painted. It was placed and suspended in that box or held in place from the back, but on a stand. It was lit in a very- very, very expertly so that all the surfaces were illuminated. It was done in a garage or something like that. Then a camera was turned on and allowed to roll. Now the kid, there was no exposure until the lights were turned on on this so-called obelisk, this dart-shaped model, for a number of frames. Okay?
+That obelisk was faked. I want to tell you how it was faked. It was done-
+
+[00:16:00] Art Bell:  
+How?
+
+[00:16:00] Edward A. Dames:  
+It was done pretty expertly. It was placed in a shadow- The object was a model that was placed in a shadow box. Now this is a black box, essentially felt-lined or very dark painted. It was placed and suspended in that box or held in place from the back, but on a stand. It was lit in a very- very, very expertly so that all the surfaces were illuminated. It was done in a garage or something like that. Then a camera was turned on and allowed to roll. Now the kid, there was no exposure until the lights were turned on on this so-called obelisk, this dart-shaped model, for a number of frames. Okay?
 
 [00:16:46] Art Bell:  
 Mm-hmm.
@@ -809,13 +817,19 @@ Where are his? Are they on an individual level that had a great impact? That's w
 Well, if he notices you looking, it's not athlete's foot he's going to give you. You know, it's nothing trivial. It's the whole thing. It's boy, I'll tell you, you had to have gone through a process of considering what you might be risking.
 
 [00:57:53] Edward A. Dames:  
-I did, but I kept thinking I did, and it was not a comfortable thing. And I'm sure it's going to be increasingly uncomfortable. But I kept thinking about Father Malachi Martin. He has been alone in this whole battle against forces of darkness or whatever you wish to call them.
+I did, but I kept thinking I did, and it was not a comfortable thing. And I'm sure it's going to be increasingly uncomfortable. But I kept thinking about Father Malachi Martin.
+
+[00:58:02] Art Bell:  
+Yes.
+
+[00:58:02] Edward A. Dames:  
+He has been alone in this whole battle against forces of darkness or whatever you wish to call them.
 
 [00:58:08] Art Bell:  
-Numerically, basically alone.
+Numerically, basically alone, yes.
 
 [00:58:10] Edward A. Dames:  
-Yes. He's been a voice in the wilderness, and I'm thinking, why is that? And I realized that we don't put a lot of stock in things that we cannot see, and the metaphysical. We just don't do it, and yet, in our fundamental core, we are metaphysical creatures, and we're turning a blind eye toward that part of our existence, to and putting it all into our material physical dust in the wind existence and the material nature of man. Father Malachi Martin saw something that many of us did not see, an insidious force that could not deny us our eternal existence or at least denigrate it in some way. I think he needs some help, some reinforcements. That's just my idea. At any rate, where did Satan fail? Has Satan failed at all? Let's outline that. Let's profile those failures and let's talk about them on the Art Bell Show, if you're game.
+He's been a voice in the wilderness, and I'm thinking, why is that? And I realized that we don't put a lot of stock in things that we cannot see, and the metaphysical. We just don't do it, and yet, in our fundamental core, we are metaphysical creatures, and we're turning a blind eye toward that part of our existence, to and putting it all into our material physical dust in the wind existence and the material nature of man. Father Malachi Martin saw something that many of us did not see, an insidious force that could not deny us our eternal existence or at least denigrate it in some way. I think he needs some help, some reinforcements. That's just my idea. At any rate, where did Satan fail? Has Satan failed at all? Let's outline that. Let's profile those failures and let's talk about them on the Art Bell Show, if you're game.
 
 [00:59:15] Art Bell:  
 Oh, what do you think about that? Yeah, I'm game. I'm game. I don't know why, but-
@@ -1040,10 +1054,16 @@ Okay. Well,
 The unwitting ones, the ones that may not.
 
 [01:12:40] Caller 1 (Tony):  
-I'm not trying to really interrupt or anything. I'm sorry. I'm kind of new at this, but through the true Creator, you can find any information that you want because he created everything, or it, or what have you.
+I'm not trying to really interrupt or anything. I'm sorry. I'm kind of new at this, but through the true Creator, you can find any information that you want-
 
-[01:12:58] Edward A. Dames:  
-You're preaching to the choir, and then we have a tool to do it accurately and specifically.
+[01:12:56] Edward A. Dames:  
+You're preaching to the choir.
+
+[01:12:56] Caller 1 (Tony):  
+Because he created everything, or it, or what have you.
+
+[01:13:01] Edward A. Dames:  
+Mm-hmm. You're preaching to the choir, and then we have a tool to do it accurately and specifically.
 
 [01:13:09] Art Bell:  
 So, I guess what he's saying is you're treading into by the avenue you're taking by not going through the true Creator, God, His God, somebody's God, and going to the dark side to try and profile failures, the tools, people that are being used, boy, are you stepping into some strange territory, Ed.
@@ -1793,7 +1813,7 @@ This is an open forum, is it not?
 It is.
 
 [01:50:31] Caller 9 (Patrick):  
-Excellent. I'd like to ask Major Dames actually a two-part question and then be allowed to follow his response with my own response.
+Excellent. I'd like to ask Major Dames actually a two-part question and then be allowed to follow his response with my own response, if I may.
 
 [01:50:39] Art Bell:  
 Well, no, no, it depends on how much time it takes. Just do it. Go ahead.

@@ -1298,7 +1298,19 @@ That's correct.
 Very good. All right, you guys, let's rock and roll and get to something that we can understand here. All right. Number two.
 
 [01:12:23] Brendan Cook:  
-Now this one, this was also recorded by Jenny, and this was recorded in the same cemetery as the previous voice. Now the interesting thing about this is we had been going to the cemetery for the last three, four years easy, and every once in a while we would notice that a truck would drive in and park in the same spot of the cemetery every single night. It was always in the same spot. He would sit there for about 45 minutes and then he would drive off. Well, one night we were actually parked in his spot, and he had started to come in, and we were oh well you know we'd start talking amongst each other saying oh we better move, and Barbara had decided to go over and talk to him, and he had explained to Barbara that the reason he had been parking there was his wife and son are buried in this spot.
+Now this one, this was also recorded by Jenny, and this was recorded in the same cemetery as the previous voice. Now the interesting thing about this is we had been going to the cemetery for the last three, four years easy, and every once in a while we would notice that a truck would drive in and park in the same spot of the cemetery every single night.
+
+[01:12:49] Art Bell:  
+Mm-hmm.
+
+[01:12:50] Brendan Cook:  
+It was always in the same spot. He would sit there for about 45 minutes and then he would drive off.
+
+[01:12:54] Art Bell:  
+Mm-hmm.
+
+[01:12:55] Brendan Cook:  
+Well, one night we were actually parked in his spot, and he had started to come in, and we were oh well you know we'd start talking amongst each other saying oh we better move, and Barbara had decided to go over and talk to him, and he had explained to Barbara that the reason he had been parking there was his wife and son are buried in this spot.
 
 [01:13:15] Art Bell:  
 Yes,

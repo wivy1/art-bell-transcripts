@@ -416,7 +416,19 @@ Right.
 That's Type III. They would have the ability to create the so-called baby universes and to create a lifeline, basically, an umbilical cord.
 
 [00:34:46] Art Bell:  
-But again, I'm visualizing the creation that you're planting in my mind. I can see how the creation occurs, but I can also see the top of the foam where the bubbles burst, virtually burst.
+But again, I'm visualizing the creation that you're planting in my mind.
+
+[00:34:52] Michio Kaku:  
+Mm-hmm.
+
+[00:34:52] Art Bell:  
+I can see how the creation occurs,
+
+[00:34:55] Michio Kaku:  
+Mm-hmm.
+
+[00:34:55] Art Bell:  
+but I can also see the top of the foam where the bubbles burst, virtually burst.
 
 [00:35:01] Michio Kaku:  
 Mm-hmm.

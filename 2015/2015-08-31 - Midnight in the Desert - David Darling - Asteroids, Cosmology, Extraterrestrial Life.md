@@ -1226,7 +1226,7 @@ Hi.
 Hi, Art. So I just wanted to make a comment about why the government may possibly be covering up the, you know, any of the situations. According to Dr. Michio Kaku, you know, when you cross an ant hill, you don't go down and give them all your technology.
 
 [02:05:38] Art Bell:  
-When you do what to an ant hill? I'm sorry. When you do what to an ant hill?
+When you do what to an ant- I'm sorry. When you do what to an ant hill?
 
 [02:05:42] Caller 13:  
 If you cross an ant hill, you don't go down and give them all your technology because they would not be able to understand it. You know, according to Moore's law, technology advances for us at a rate of you know it doubles every 18 months or so. For an alien civilization or whatever, their expansion is going to be at least as fast as the universe expands. Not only would we not be able to use it, their technology, but we, our brains, most likely would not be able to understand it. So it would honestly be pointless for them to tell us. Also, in the movie Interstellar, the technology was so advanced, the beings had to create a, take a three-dimensional depiction of their world because, as I said, you know, we were unable to, we would be unable to comprehend what was going on. Also, just a quick thing that I, you know, came up with was the possibility that maybe we could be from another source or another planet, and maybe we possibly seeded life to our planet. And this kind of goes along with the space traveling or time traveling humans are actually the UFOs. But possibly the asteroid that killed the dinosaurs may have been a seed with our life, and maybe we found that Earth was a planet that could support life. So we set the asteroid not only to kill the dinosaurs, but to seed our planet, thus killing two you know two birds with one stone. No pun intended. But I don't know if the doctor has any suggestions or comments about that. Maybe I would like to hear them. I can take this answer offline.
@@ -1246,11 +1246,11 @@ Doctor, what about the idea that Mars, which once I believe had an atmosphere, o
 [02:09:10] David Darling:  
 Yes, it is possible, and it's possible the other way around too. We know that meteorites have arrived on Earth from Mars. We know that for certain. We have those meteorites.
 
-[02:09:21] Art Bell:  
-Right.
+[02:09:20] Art Bell:  
+Right. Right.
 
 [02:09:21] David Darling:  
-Right. And so it is possible, and that's actually a mainstream idea that we may be Martians. Basically, that life may have evolved on Mars and transferred to Earth. There's nothing you know, really controversial about that. It's entirely possible. In fact, it would be surprising if life hadn't evolved on Mars a long time ago, whether there's life still there or not. We'd have some explaining to do if it hadn't evolved there. It's perfectly reasonable. It would have done.
+And so it is possible, and that's actually a mainstream idea that we may be Martians. Basically, that life may have evolved on Mars and transferred to Earth. There's nothing you know, really controversial about that. It's entirely possible. In fact, it would be surprising if life hadn't evolved on Mars a long time ago, whether there's life still there or not. We'd have some explaining to do if it hadn't evolved there. It's perfectly reasonable. It would have done.
 
 [02:09:47] Art Bell:  
 There you go. All right. Hello there. You're on the air with Doctor Darling. Hello. Going once.

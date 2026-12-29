@@ -460,7 +460,13 @@ It will be greeted with silence from people who are on the fence. It will be gre
 In other words, small steps.
 
 [01:02:36] Joseph Firmage:  
-Leading to bigger steps, that ultimately perhaps lead to the biggest step of all, namely that humanity is courageous enough to be able to discuss UFOs and other such remarkable ideas in a manner that's open, respectful, and appropriately cautious in dealing with such remarkable ideas. But I think that if there is any test for humanity, before our visitors would want to show themselves in a more pronounced way, surely that has to be- surely that step has to be taken by humanity. After all, can we be expected to see, or should we be expected to experience a UFO reality before we are ready to talk about UFOs? You know.
+Leading to bigger steps, that ultimately perhaps lead to the biggest step of all, namely that humanity is courageous enough to be able to discuss UFOs and other such remarkable ideas in a manner that's open, respectful, and appropriately cautious in dealing with such remarkable ideas. But I think that if there is any test for humanity, before our visitors would want to show themselves in a more pronounced way, surely that has to be- surely that step has to be taken by humanity. After all, can we be expected to see, or should we be expected to experience a UFO reality before we are ready to talk about UFOs?
+
+[01:03:26] Art Bell:  
+Mm-hmm.
+
+[01:03:27] Joseph Firmage:  
+You know?
 
 [01:03:28] Art Bell:  
 Yes, I do know, and I was about to bring up again- you know about NIDS, and you know about the farm and the things they've done out there that are utterly, utterly beyond explanation. Is this a possible path? This path of or type of experimentation and documentation, is that going in the right direction? You support that kind of work?
@@ -502,7 +508,13 @@ and they are flying away from us at astonishing velocities, and thereby leaving 
 Correct.
 
 [01:07:12] Joseph Firmage:  
-Well, it turns out, in fact, that beginning in the '60s, observations began to accumulate and have since reached- well, by the time this book was published, over 10 years ago, the evidence is huge. I mean, it's just absolutely astronomical, so to speak. The amount of evidence that now suggests something very, very unusual, namely that high-redshift quasars are being ejected from low-redshift galaxies nearby. In other words-
+Well, it turns out, in fact, that beginning in the '60s, observations began to accumulate and have since reached- well, by the time this book was published, over 10 years ago,
+
+[01:07:25] Art Bell:  
+Mm-hmm.
+
+[01:07:26] Joseph Firmage:  
+The evidence is huge. I mean, it's just absolutely astronomical, so to speak. The amount of evidence that now suggests something very, very unusual, namely that high-redshift quasars are being ejected from low-redshift galaxies nearby. In other words-
 
 [01:07:52] Art Bell:  
 Ejected.
@@ -896,7 +908,13 @@ Yeah, I was wondering. I've kept up with this UFO subject for I don't know the l
 Yes, sir.
 
 [01:48:25] Caller 3:  
-And I was wondering, have you followed up any on Philip Corso, Colonel Philip Corso? I got one more question I want to ask you on any of his colleagues or anybody that he worked with. Out of all the stories that I've heard, his has got to be the most incredible. Being 86 years old, I think he was, to remember all the names, places, of how he tried to fuse the technology in the different industries, and how he remembered all that - it's got to be true.
+And I was wondering, have you followed up any on Philip Corso, Colonel Philip Corso? I got one more question I want to ask you-
+
+[01:48:34] Art Bell:  
+Sure.
+
+[01:48:34] Caller 3:  
+On any of his colleagues or anybody that he worked with. Out of all the stories that I've heard, his has got to be the most incredible. Being 86 years old, I think he was, to remember all the names, places, of how he tried to fuse the technology in the different industries, and how he remembered all that - it's got to be true.
 
 [01:49:01] Art Bell:  
 Sir, you will never know how much I agree with you, and I- if we'd had a longer time with Joe, I would have asked him about the former colonel. I too found the colonel to be credible, and at 86 years of age, the man had no reason to be lying to us at all. I believe what he had to say.

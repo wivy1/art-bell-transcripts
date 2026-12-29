@@ -1406,6 +1406,9 @@ And universe we know is at least- is the most recent estimate. It's 12 billion y
 [01:48:31] Caller 2:  
 And do you think they, they being the extraterrestrials, are working in tandem with us, and if so, to what degree?
 
+[01:48:38] Art Bell:  
+Mm-hmm.
+
 [01:48:40] Jeffrey Mishlove:  
 You know, I recently had a chance to interview one of my professors, James Harder, who is a former researcher for the Aerial Phenomena Research Organization and a specialist in trying to understand what these extraterrestrials are like. And he believes from having interviewed dozens and dozens, maybe hundreds of contactees, that there is sort of a galactic council that there may be 20 to 50 different extraterrestrial civilizations and that they have a sort of a federation, and that there is, you might say, a certain amount of policing by them to make sure that some of the rogue civilizations don't mess with us too much.
 

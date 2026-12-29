@@ -43,7 +43,25 @@ Ah. Hello. You are going to speak.
 Yes. My name is Steve.
 
 [00:24:42] Art Bell:  
-Dave. Steve. Steve. Sorry, Steve. All right, well, Smith. Oh yeah. All right, Mr. Smith. So you're claiming to be a time traveler, eh?
+Dave.
+
+[00:24:43] Caller 1 (Steve):  
+Steve.
+
+[00:24:44] Art Bell:  
+Steve. Sorry, Steve.
+
+[00:24:45] Caller 1 (Steve):  
+Yeah, Steve Smith.
+
+[00:24:46] Art Bell:  
+All right, well, Smith. Oh yeah. All right, Mr. Smith. So-
+
+[00:24:52] Caller 1 (Steve):  
+Yes.
+
+[00:24:53] Art Bell:  
+So you're claiming to be a time traveler, eh?
 
 [00:24:56] Caller 1 (Steve):  
 Yes, sir. I don't know how much time you're gonna allow me, but I want to tell you this started when I was about six or seven years old.
@@ -1970,7 +1988,13 @@ Yeah, yeah. Well, anyway, you know, it was very tedious to go frame by frame. I 
 Yes.
 
 [01:55:08] Caller 19 (John):  
-Yeah, and then we went frame by frame, and I'm like, "Oh my gosh, this is just ghastly boring. This is ridiculous." Well, I just so happened to come across some strange imagery, and I collected these pictures or what looked like forms and figures, and I put them in the computer and brought up the resolution. Yes. And the one that I kept was a very distinct outline of a forties. It looks like a forties portrait, kind of looking up like a Greta Garbo.
+Yeah, and then we went frame by frame, and I'm like, "Oh my gosh, this is just ghastly boring. This is ridiculous." Well, I just so happened to come across some strange imagery, and I collected these pictures or what looked like forms and figures, and I put them in the computer and brought up the resolution.
+
+[01:55:30] Art Bell:  
+Yes.
+
+[01:55:30] Caller 19 (John):  
+And the one that I kept was a very distinct outline of a forties. It looks like a forties portrait, kind of looking up like a Greta Garbo.
 
 [01:55:41] Art Bell:  
 Oh God, that is fascinating.
@@ -2792,7 +2816,13 @@ And when the lightning came through the phone, a ball of lightning came through 
 Sounds an awful lot like an NDE at this point.
 
 [02:31:05] Caller 25 (Phil):  
-Mm-hmm. But at this point, I was looking at myself before the lightning struck. Oh. And I was kind of hovering there. My existence was kind of hovering in the air, looking at myself, and I actually saw the electric pulse come in through the phone line, and I watched very slowly and very slow motion as the phone line began to melt, and the lightning came out of the phone and struck me, and everything was moving very, very slowly, like a slow motion picture.
+Mm-hmm. But at this point, I was looking at myself before the lightning struck.
+
+[02:31:12] Art Bell:  
+Oh.
+
+[02:31:12] Caller 25 (Phil):  
+And I was kind of hovering there. My existence was kind of hovering in the air, looking at myself, and I actually saw the electric pulse come in through the phone line, and I watched very slowly and very slow motion as the phone line began to melt, and the lightning came out of the phone and struck me, and everything was moving very, very slowly, like a slow motion picture.
 
 [02:31:41] Art Bell:  
 Right.

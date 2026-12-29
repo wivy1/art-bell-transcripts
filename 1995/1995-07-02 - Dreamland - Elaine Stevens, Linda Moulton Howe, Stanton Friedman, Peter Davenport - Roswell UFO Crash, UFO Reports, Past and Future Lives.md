@@ -709,7 +709,13 @@ She went flatlined.
 Yeah.
 
 [00:54:29] Art Bell:  
-No brain waves. No heartbeat. No air into the lungs. Nothing for about 40 minutes.
+No brain waves. No heartbeat. No air into the lungs. Nothing
+
+[00:54:35] Elaine Stevens:  
+Mm-hmm.
+
+[00:54:36] Art Bell:  
+for about 40 minutes.
 
 [00:54:38] Elaine Stevens:  
 Ooh.
@@ -981,7 +987,13 @@ Oklahoma.
 Welcome to the show.
 
 [01:10:39] Caller 1:  
-Thank you. Assuming that we all have had past lives, then I would also have to assume that we have probably all done really horrific things, and we have probably had terribly horrible and frightening things done to us, like being murdered and things like that. My question then is, why would anybody want to go into a past life regression?
+Thank you. Assuming that we all have had past lives, then I would also have to assume that we have probably all done really horrific things, and we have probably had terribly horrible and frightening things done to us, like being murdered and things like that.
+
+[01:10:56] Art Bell:  
+Uh-huh.
+
+[01:10:57] Caller 1:  
+My question then is, why would anybody want to go into a past life regression?
 
 [01:11:03] Art Bell:  
 All right. It's a good question. In other words, why are you doing it, Elaine?
@@ -1074,7 +1086,13 @@ So,
 But I have never been able to allow or encourage someone to levitate, and that would really be fun.
 
 [01:13:15] Art Bell:  
-Ah, it sure would, caller. Thank you. That was a very, very good question, and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it. These kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
+Ah, it sure would, caller. Thank you. That was a very, very good question, and I've got one to follow it up, Elaine. Before the top of the hour here, the ability to levitate, psychic abilities to - you know, this business about remote viewing and all the rest of it.
+
+[01:13:32] Elaine Stevens:  
+Oh, yeah.
+
+[01:13:32] Art Bell:  
+These kinds of powers, do you believe, Elaine, that these powers are latent in us, and in fact are becoming less with modern industrialized society, or that these powers are developing now as we continue by our standards a very slow process of evolution? 
 
 In other words, in other words, are they coming or going?
 
@@ -1341,7 +1359,13 @@ I'll tell you what. Do this, Elaine. He needs to write you a letter or get his t
 Thank you.
 
 [01:29:34] Art Bell:  
-It implies. Let me guess at what it implies. That these whispers in our current mind come from past or future lives. Is that where that came from?
+It implies. Let me guess at what it implies. That these whispers in our current mind come from past or future lives.
+
+[01:29:44] Elaine Stevens:  
+Mm-hmm.
+
+[01:29:44] Art Bell:  
+Is that where that came from?
 
 [01:29:46] Elaine Stevens:  
 Yes. I sat up one night until midnight with a friend who's a writer, conjuring up that title, and we hit on that and loved it.

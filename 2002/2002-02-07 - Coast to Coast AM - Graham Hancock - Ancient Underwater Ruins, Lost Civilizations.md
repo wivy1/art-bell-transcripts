@@ -192,7 +192,19 @@ I'll send you an email.
 Okay.
 
 [00:38:40] Caller 3 (Maurice):  
-And my question, I really wanted to get to. You seem like a pretty knowledgeable guy. I was wanting to ask you, does how does we're not legally at war with Afghanistan, are we? Congress not legally right. Congress has to declare war.
+And my question, I really wanted to get to. You seem like a pretty knowledgeable guy.
+
+[00:38:46] Art Bell:  
+Mm-hmm.
+
+[00:38:47] Caller 3 (Maurice):  
+I was wanting to ask you, does- how does- we're not legally at war with Afghanistan, are we? Congress has to-
+
+[00:38:59] Art Bell:  
+Not legally, right.
+
+[00:39:00] Caller 3 (Maurice):  
+Congress has to declare war.
 
 [00:39:01] Art Bell:  
 We are not constitutionally at war with them. How about that?

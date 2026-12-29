@@ -482,7 +482,7 @@ But I liked Betty. Betty was a good player, the best woman player I've ever seen
 When you win a bet, is it most times intuition, skill, or luck?
 
 [00:34:03] Amarillo Slim:  
-Well, I don't believe in luck. I think you make your own luck.
+Well, I don't believe in luck. I think you make your own luck in life.
 
 [00:34:06] Art Bell:  
 Make your own luck. Yeah.

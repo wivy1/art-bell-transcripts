@@ -455,10 +455,10 @@ A half a million.
 Mm-hmm. And that sort of bleeds off the main terminal head and collects onto round spheres. This energy is produced by a Van de Graaff generator, the thing you kind of put your hand on, your hair stands up on end.
 
 [00:43:52] Art Bell:  
-That's right. Yes.
+That's right. Yes. Uh-huh.
 
 [00:43:53] John Hutchison:  
-Huh. I'm trying to, you know, so the audience can understand it a bit there. And this bleeds off and fills up all these spheres, full of energy, electrostatic energy.
+I'm trying to, you know, so the audience can understand it a bit there. And this bleeds off and fills up all these spheres, full of energy, electrostatic energy.
 
 [00:44:04] Art Bell:  
 Are these RF fields static or rotating or what?
@@ -1721,13 +1721,19 @@ That's better than physics on paper. And now that he's proved it, even if it doe
 Well, I can certainly tell you that if you could make a piece of metal invisible, if you could disintegrate a piece of metal, either way, and you could prove that and you could show that, you would be funded to the hilt.
 
 [02:20:57] David B. Sereda:  
-You - ultimate stealth technology is to make mass invisible,
+You - ultimate stealth technology is to make mass invisible, not just invisible to radar.
 
 [02:21:01] Art Bell:  
-Not just radar. Absolutely.
+Absolutely. Absolutely.
 
 [02:21:03] David B. Sereda:  
-But it's slow. It's like people will see a videotape and they won't believe it, and then while they get in their car or take a trip and come to John's lab, his lab is crammed into an apartment.
+But it's slow. It's like people will see a videotape and they won't believe it. And then-
+
+[02:21:09] Art Bell:  
+That's right.
+
+[02:21:10] David B. Sereda:  
+Well, they get in their car or take a trip and come to John's lab, his lab is crammed into an apartment.
 
 [02:21:15] Art Bell:  
 I know, and if they, but here's the important question: if they do come to John's lab for a demonstration, are they going to walk away saying, "I just saw it with my own eyes"?

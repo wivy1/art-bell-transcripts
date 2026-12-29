@@ -578,7 +578,13 @@ Possible, it's just got hum on it. You don't have one of your machines running, 
 No, no. Oh, really?
 
 [00:39:10] Art Bell:  
-Yeah. There, it's almost gone. Almost gone. Wherever you are. Stop there. There it is. All right. Now it's coming back. Steve, Nebraska. What do you do in Nebraska?
+Yeah. There, it's almost gone. Almost gone. Wherever you are.
+
+[00:39:16] Steven Gibbs:  
+Hmm.
+
+[00:39:17] Art Bell:  
+Stop there. There it is. All right. Now it's coming back. Steve, Nebraska. What do you do in Nebraska?
 
 [00:39:28] Steven Gibbs:  
 Well, that's pretty much what I'm doing now. It's you know, I'm building and selling these machines, and then I kind of help my mother out around the farm. You know, when I'm not busy doing that.

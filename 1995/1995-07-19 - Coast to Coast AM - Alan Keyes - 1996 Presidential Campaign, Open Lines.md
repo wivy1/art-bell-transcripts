@@ -21,16 +21,22 @@ Hi.
 You are somewhere in, I guess, Central California.
 
 [00:02:51] Alan Keyes:  
-That's right, Camarillo, I think. Also, well, I'm at the Westlake Hyatt, I guess.
+That's right, Camarillo, I think. Also, well, I'm staying at the Westlake Hyatt, I guess.
 
 [00:02:58] Art Bell:  
 Well, it's nice, nice to have you out here in the West.
 
 [00:03:01] Alan Keyes:  
-Oh, thank you.
+Well, thank you.
 
 [00:03:02] Art Bell:  
-Ambassador, I would ask you to stay good and close to the phone and give us lots of audio, if you can. I guess I'm going to ask you first: Why do you want to be president?
+Ambassador, I would ask you to stay good and close to the phone and give us lots of audio-
+
+[00:03:08] Alan Keyes:  
+Okay.
+
+[00:03:08] Art Bell:  
+if you can. I guess I'm going to ask you first: Why do you want to be president?
 
 [00:03:14] Alan Keyes:  
 I got into the race mainly out of concern over the assault that was being mounted against, number one, the pro-life plank in the Republican platform, and number two, the strong commitment that the party has had to stand up for what I believe are the key issues in the country affecting the moral and material environment for the marriage-based family. Those issues, which were articulated in a very forthright fashion at the 1992 convention, played an important role in 1994, have been, I think, put on a back burner, or at least there's been an attempt to put them on the back burner by some of the leadership in the party.
@@ -354,7 +360,13 @@ All right. There are two big hearings going on right now: Waco and the Whitewate
 Let's for second, imagine that something turns up in Whitewater that creates a bigger vacuum than anybody expected. In other words, it gets the president. Would you rather run against President Clinton or whoever else the Democrats might come up with?
 
 [00:28:46] Alan Keyes:  
-Well, you know, I think that most Republicans would certainly prefer that you have a malingering Bill Clinton who is suffering from what appears to be a low-grade but reasonably fatal political fever.
+Well, you know, I think that most Republicans would certainly prefer that you have a malingering Bill Clinton-
+
+[00:28:59] Art Bell:  
+Mm-hmm.
+
+[00:28:59] Alan Keyes:  
+who is suffering from what appears to be a low-grade but reasonably fatal political fever.
 
 [00:29:04] Art Bell:  
 Well, gee, that's going to give him a tough choice. Suppose they come up with something that would in fact take him out.

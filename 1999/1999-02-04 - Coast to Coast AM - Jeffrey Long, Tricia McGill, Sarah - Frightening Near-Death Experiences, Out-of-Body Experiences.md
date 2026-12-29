@@ -289,13 +289,19 @@ Well, all right. Is there any here? Okay, I'd like to understand from that momen
 No, not at all. In fact, I've never even seen the face of the woman that hit me.
 
 [00:25:34] Art Bell:  
-Wow. So just bang.
+Wow. So just-
+
+[00:25:35] Sarah:  
+Yeah.
+
+[00:25:35] Art Bell:  
+Bang.
 
 [00:25:36] Sarah:  
 Yeah.
 
 [00:25:36] Art Bell:  
-Yeah. And that's it. All right. So, what is your first recollection? Your first recollection.
+And that's it. All right. So, what is your first recollection? Your first recollection.
 
 [00:25:43] Sarah:  
 The first thing that I remember was being in a very complete, utterly black place. It. I didn't have any sense of up or down or direction or perspective. It was just as black as you can imagine. And in this place, I had an awareness that I still had a body, but other than that, I had no idea where I was or what was happening next. At all. You know, I was just kind of stunned.

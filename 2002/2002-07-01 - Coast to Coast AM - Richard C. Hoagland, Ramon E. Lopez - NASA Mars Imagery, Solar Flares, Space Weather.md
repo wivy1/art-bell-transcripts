@@ -794,7 +794,7 @@ Right.
 But still, the sun is orders of magnitude greater
 
 [00:57:37] Art Bell:  
-Greater
+Greater, okay.
 
 [00:57:38] Ramon E. Lopez:  
 In mass than Jupiter. And Jupiter does actually produce more energy than it receives in sunlight, but it's still not a star. It's not even a failed star.
@@ -1493,7 +1493,7 @@ I would say that there is no scientific basis in astrology. The motion of these 
 Well, then, then okay, fine. Let's move on to the moon then, because there's something a little closer we can talk about now. I've been in talk radio all my adult life, 30, 40 years. What I don't even want to think about it right now. 35 years, God, long time. I can tell you that when there's a full moon, there's no question. I can plan on it, Doctor. I can plan on it if I want to do a wild, outrageous, open line show. All I've got to do is plan it around a full moon, and I do, and it works. And emergency rooms can tell you, and police forces, police, cops on the beat can tell you, dispatchers. I was one of those for a while. Can tell you. Anybody who deals with the public, in fact, can tell you when there's a full moon, people act differently. Now you're going to say there's no scientific basis for something like that, right?
 
 [01:57:06] Ramon E. Lopez:  
-Not necessarily.
+Not necessarily. Actually,
 
 [01:57:09] Art Bell:  
 Wow, really?

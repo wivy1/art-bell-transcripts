@@ -1997,7 +1997,7 @@ Yeah, I have a problem with the attitude of certainty that I find on pretty much
 Sure.
 
 [02:00:06] Caller 11:  
-And I don't agree with that any more than I agree with the creationists. It's the idea that, as far as I can tell, and I could be wrong about this. Maybe this is one of the basic misunderstandings that I have about creationists. That there seems to be, it seems to be a religious point of view, clothed in the terminology and some of the artifacts of science. And I don't have a problem with a religious point of view. I have a problem with it appearing to masquerade as science and attempting to take over. Basically, is that's really my position. And you know, the reason, main reason I always have a problem with that, that it seems to be a kind of a mixture of you know taking in the information artifacts of science and a kind of a fundamentalist attitude. And what I suspect would be in if let's say the creationists quote, won, close quote that they would really want to run society from the Old Testament. And you know I don't have much to base that on except the attitude I picked up from a lot of creationists. And you know the Old Testament has people being stoned for lots of things, for instance. And I just don't buy that as a way of running a society.
+And I don't agree with that any more than I agree with the creationists. It's the idea that, as far as I can tell, and I could be wrong about this. Maybe this is one of the basic misunderstandings that I have about creationists. That there seems to be, it seems to be a religious point of view, clothed in the terminology and some of the artifacts of science. And I don't have a problem with a religious point of view. I have a problem with it appearing to masquerade as science and attempting to take over. Basically, is that's really my position. And you know, the reason, main reason I always have a problem with that, that it seems to be a kind of a mixture of you know taking in the information artifacts of science and a kind of a fundamentalist attitude. And what I suspect would be in if let's say the creationists quote, won, close quote that they would really want to run society from the Old Testament. And you know I don't have much to base that on except the attitude I picked up from a lot of creationists. And you know the Old Testament has people being stoned for lots of things, for instance. And I just don't buy that as a way of running a society. There seem to be-
 
 [02:01:19] Art Bell:  
 Yeah, actually, for women, it'd be kind of like Afghanistan everywhere.
@@ -2006,7 +2006,13 @@ Yeah, actually, for women, it'd be kind of like Afghanistan everywhere.
 Yeah.
 
 [02:01:23] Art Bell:  
-Yeah. So that's what about that, doctor?
+Yeah.
+
+[02:01:24] Caller 11:  
+So that's-
+
+[02:01:24] Art Bell:  
+What, what, what about that, doctor?
 
 [02:01:26] Kent Hovind:  
 Well, you got about five points on the table here.

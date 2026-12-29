@@ -1326,7 +1326,13 @@ Hey.
 Hey, how's it going? Hi, Sir Charles. I just had one question. I was just wondering. How would this be used, maybe on animals or something like that?
 
 [02:27:51] Charles Shults III:  
-Well, once again, it's all going to depend on your application. You know, I imagine that you could make tags for pets with a nanotechnology that could be absolutely identified. But also, if you have a pet and you want to be able to identify it anywhere, you can actually take a genetic sample. They have a laboratory on a chip, laboratory on a coin. They have systems they're coming out with now that have the ability to do a complete DNA analysis in a matter of minutes by applying a sample that's so tiny you can't even see it. And they're talking like less than a nanogram of material being able to analyze everything in it and quantify everything in it. So it wouldn't surprise me if, in the very near term, we start seeing systems that will identify a pet by its actual genetic code.
+Well, once again, it's all going to depend on your application.
+
+[02:27:54] Caller 14 (Dustin):  
+Yeah.
+
+[02:27:54] Charles Shults III:  
+You know, I imagine that you could make tags for pets with a nanotechnology that could be absolutely identified. But also, if you have a pet and you want to be able to identify it anywhere, you can actually take a genetic sample. They have a laboratory on a chip, laboratory on a coin. They have systems they're coming out with now that have the ability to do a complete DNA analysis in a matter of minutes by applying a sample that's so tiny you can't even see it. And they're talking like less than a nanogram of material being able to analyze everything in it and quantify everything in it. So it wouldn't surprise me if, in the very near term, we start seeing systems that will identify a pet by its actual genetic code.
 
 [02:28:36] Art Bell:  
 Okay, I hope that that answers your question. So eventually, and not too far in the future, we are going to be able to go in, and we're going to actually be able to buy something or another, right?

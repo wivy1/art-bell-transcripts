@@ -277,10 +277,16 @@ Well, here again, Richard, this honestly is the only reason I can imagine the Ja
 I think you know. I mean, if you want me to say the obvious, I think you're absolutely right. And I think that it is so important that, given the possibility that an earthquake in Japan, in the Ring of Fire, might damage the launch site, they have gone to the extraordinary lengths of putting the spacecraft in Earth parking orbit, where it has a reasonable probability of lasting because things in space do tend to last a long time. Till they can send it to Mars.
 
 [00:17:50] Art Bell:  
-But this indicates a certain desperation.
+But this indicates a certain desperation to get there?
 
 [00:17:56] Richard C. Hoagland:  
-To get there? Well, no, no, no. It indicates a certain urgency. In other words, we have always said. We have always said. Those of us that have been on this trail now for 15 years. In fact, I said it on the back of The Monuments of Mars, the work that I wrote to describe this investigation from the beginning. I said either this these images are a complete waste of time, or this is the most important discovery in the history of mankind. There's nothing in between.
+Well, it- No, no, no. It indicates a certain urgency. In other words-
+
+[00:17:59] Art Bell:  
+All right, urgency.
+
+[00:18:00] Richard C. Hoagland:  
+We have always said. We have always said. Those of us that have been on this trail now for 15 years. In fact, I said it on the back of The Monuments of Mars, the work that I wrote to describe this investigation from the beginning. I said either this these images are a complete waste of time, or this is the most important discovery in the history of mankind. There's nothing in between.
 
 [00:18:19] Art Bell:  
 One of the two. Yep.
@@ -1849,10 +1855,10 @@ It's accurate, but it's out of step with the rotational clock, and they have to 
 That's right.
 
 [01:48:16] Richard C. Hoagland:  
-Something is rotten in Denmark, actually in Boulder. Number two, gravity is changing.
+Something is rotten in Denmark, actually in Boulder. Number two, gravity is changing. What? What?
 
-[01:48:21] Art Bell:  
-What? I was laughing.
+[01:48:23] Art Bell:  
+I was laughing.
 
 [01:48:24] Richard C. Hoagland:  
 Thank you.

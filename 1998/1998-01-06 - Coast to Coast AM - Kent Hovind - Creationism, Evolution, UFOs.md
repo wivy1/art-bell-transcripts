@@ -659,10 +659,10 @@ Well, I know that there has been recent science supposedly that has done core sa
 Oh yes, that was done off the in the Atlantic Ocean.
 
 [00:57:53] Art Bell:  
-Yeah, about
+Yeah.
 
 [00:57:54] Kent Hovind:  
-The Yucatan Peninsula, the asteroid striking the Earth 65 million years ago.
+About the Yucatan Peninsula, the asteroid striking the Earth 65 million years ago.
 
 [00:57:57] Art Bell:  
 There you go.

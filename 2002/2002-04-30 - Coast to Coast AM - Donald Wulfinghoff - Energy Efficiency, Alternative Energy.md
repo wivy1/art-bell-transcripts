@@ -1736,7 +1736,13 @@ Yeah, as I said, about 70% at the present time, about 70% of all wind generation
 And you're not against the concept of additional mandates reinstating them and beginning to move again because we're not moving right now.
 
 [02:13:32] Donald Wulfinghoff:  
-That's correct. The mandates are a they're a two-edged sword. On the one hand, you don't want to be telling people to do stuff that doesn't make economic sense. On the other hand, what I would be happiest if the government were to say, "Look, this is an experiment. It's a development project, so we're going to pay for it as a development project and treat it that way." And since it's a development project, we're going to stick with it as long as these generators continue to make sense, and we haven't yet built better ones. I'm not happy about trying to make to hide the economics. I think the economics should be visible.
+That's correct. The mandates are a they're a two-edged sword. On the one hand, you don't want to be telling people to do stuff that doesn't make economic sense. On the other hand, what I would be happiest if the government were to say, "Look, this is an experiment. It's a development project, so we're going to pay for it as a development project and treat it that way." And since it's a development project, we're going to stick with it as long as these generators continue to make sense, and we haven't yet built better ones. I'm not happy about trying to make to hide the economics. I think the economics
+
+[02:14:15] Art Bell:  
+I agree.
+
+[02:14:16] Donald Wulfinghoff:  
+should be visible.
 
 [02:14:17] Art Bell:  
 I agree with you. What about the Bush energy plan as it is now? It looks like he's shifted to hydrogen, and of course, ANWR. And how do you grade the Bush energy plan right now?
@@ -1967,10 +1973,13 @@ It's ionization and oxidization. Exactly what happens outside.
 Yeah, I use that in my own home. Okay, that's very good. It works. Ionization does work.
 
 [02:33:30] Caller 14:  
-And then the about the buildings with the concrete. I was curious, and I'm not taking exception with that. I was curious if he was aware of that. But the other thing I want.
+And then the about the buildings with the concrete. I was curious, and I'm not taking exception with that. I was curious if he was aware of that. But the other thing I wanted to
 
 [02:33:41] Art Bell:  
 Well, we address. Yeah, hold on now, please. Styrofoam. We addressed that earlier. What about Styrofoam, in sort of within the concrete? You're saying
+
+[02:33:51] Caller 14:  
+Within the concrete.
 
 [02:33:51] Donald Wulfinghoff:  
 I think that's pretty safe because the Styrofoam is encapsulated in the concrete.
@@ -1985,7 +1994,13 @@ It's not good, but it's better than concrete.
 Better,
 
 [02:34:05] Caller 14:  
-It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You'd never know it was built that way. Okay. The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with 5 miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of 5 miles an hour or more that will produce about 2 kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
+It's extremely efficient, and there are homes that, as I say, down Longboat Key, Florida. I've been in a beautiful home. You'd never know it was built that way.
+
+[02:34:13] Art Bell:  
+Okay.
+
+[02:34:13] Caller 14:  
+The other thing I wanted to ask about real quickly is if your guest is aware of an item called a wind tree, which will, with 5 miles an hour or more, a turbine-generated power generator will be coming out with a company that I represent, and we have working prototypes in North America, also in Germany, of 5 miles an hour or more that will produce about 2 kilowatts per hour. Now it's not expected to replace completely one need for using electric on the grid, but it will tie into the grid and certainly reduce.
 
 [02:34:48] Art Bell:  
 All right, well that's not sufficient. You're talking, thank you, about efficient wind generation, and I think we've already said quite clearly tonight that that is probably right now the best economic alternative at about 3¢ per kilowatt-hour with the modern stuff. That's probably what we should be looking at first. Yes, Don.

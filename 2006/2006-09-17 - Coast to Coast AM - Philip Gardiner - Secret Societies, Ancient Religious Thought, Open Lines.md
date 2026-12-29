@@ -1105,7 +1105,13 @@ Well, why do you believe that? As a matter of interest?
 What, in the second coming?
 
 [01:48:49] Art Bell:  
-That we will this generation will get to see the second coming? How can you know that? No man is to know, right?
+That we will this generation will get to see the second coming? How can you know that?
+
+[01:48:53] Caller 11 (Spencer):  
+Okay.
+
+[01:48:53] Art Bell:  
+No man is to know, right?
 
 [01:48:55] Caller 11 (Spencer):  
 Number one, number one, like I said, I had a visitation from the Sacred Heart of Jesus Christ in 1990. I was told that this was the generation that was coming. The Blessed Virgin Mary that has been appearing in Medjugorje, Herzegovina, for the last 25 years, just in the last two and a half months, have given messages to the world saying that her son is about to return, and this is the generation that will see him. And out of 25 years, she's never made that statement before. I am here to tell you and your listeners that the Son of God exists, that God exists, the Sacred Heart of Jesus Christ exists, and the Holy Spirit exists, and what the Son of God told me that he wanted me to tell the world is that he says, "Do not be unprepared when I come," and he is coming soon. And He said that in my Father's house there are many mansions, and I'm going to prepare a place for a prepared people in one of those mansions. And I tell you, Art, the Son of God exists, and he comes this time as the Lion with the authority from the Father to avenge the spilling of his blood. And people should not believe the story that this gentleman was saying. Now I've seen people.

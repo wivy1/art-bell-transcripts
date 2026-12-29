@@ -2368,13 +2368,19 @@ Yes.
 The question that I have to ask is something that I asked Dr. David Jacobs and never really got an answer from him in a letter that I sent regarding a an alien alien abductions that I feel that my family's been going through. This question here is regarding progeria children. Now, as we all know, these progeria children, they don't really have a hundred percent clue yet as to what is causing progeria in these children, and I've had this sort of a crazy hypothesis in my own head going around that because they age so fast, because the aliens, when they travel in these machines of theirs, their say life slows down, sort of, because as they attain the speed of light, things slow down. Now, what if if we were they say they were using their genetics,
 
 [02:47:45] Art Bell:  
-Their lives slow down from our perspective? Yes,
+Their lives slow down from our perspective?
 
 [02:47:49] Caller 3 (Steve):  
-Exactly.
+Yes, exactly.
 
 [02:47:50] Art Bell:  
-In literal time, their lives do not slow down, but you know they would go out and come back, and they would we would be very old or dead, and they would still appear not to have aged.
+In literal time, their lives do not slow down, but
+
+[02:47:54] Caller 3 (Steve):  
+Ex- exactly.
+
+[02:47:55] Art Bell:  
+You know they would go out and come back, and they would we would be very old or dead, and they would still appear not to have aged.
 
 [02:48:01] Caller 3 (Steve):  
 Yes, right.

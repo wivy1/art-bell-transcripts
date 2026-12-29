@@ -924,7 +924,7 @@ Evelyn, is there any way an individual can understand that they are being influe
 If the practitioner is good enough, you'll never know. You're not supposed to. That's the idea.
 
 [01:18:33] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [01:18:34] Evelyn Paglini:  
 You're the puppet.

@@ -26,7 +26,13 @@ Mm-hmm.
 Higher dimensions, Doctor. We have talked many, many times about other dimensions as explanations for all kinds of things, UFOs, creatures we can't account for, things that appear to disappear and then disappear, stories that people will tell that others consider fish stories, the paranormal. In other words, what support is there? And I certainly had no idea that in theoretical physics now, just about the number one topic, is other dimensions. I had no idea that was going on.
 
 [00:11:45] Michio Kaku:  
-And that's right. Perhaps the greatest movement in theoretical physics in the last 30, 40 years, I think, is the movement toward hyperspace. You see, the goal of physics is to attain the holy grail, an equation one inch long, which would explain the four fundamental forces that govern the universe. We have gravity that holds us to the earth. We have electricity and magnetism that lights up our cities and illuminates the cosmos, and we have the two nuclear forces that lights up the stars and the galaxies. And yet these four fundamental forces don't look anything like each other at all. And for many, many decades, the greatest scientists of the century, Einstein and Heisenberg and Pauli, have tried to fit these four jigsaw puzzle pieces together, and they wouldn't fit. Now we physicists realize that if you simply go to a higher dimension, that is to 10 dimensions, you have enough room in which to fit all four fundamental forces into a very simple equation. These equations, by the way, are pages and pages long, and they collapse to an equation just a few inches long if you go to ten-dimensional hyperspace with little strings vibrating in them. Now, this is such a fantastic development. Already, about 10,000 papers have been published in nuclear physics journals, including Nuclear Physics, Physical Review Letters. You go to any modern research center at Harvard, Princeton, Caltech, MIT, and they're just books and books. In fact, my books are, in fact, the Bible on this subject. I wrote the basic textbooks for the subject, but the average person doesn't know about this,
+And that's right. Perhaps the greatest movement in theoretical physics in the last 30, 40 years, I think, is the movement toward hyperspace. You see, the goal of physics is to attain the holy grail, an equation one inch long, which would explain the four fundamental forces that govern the universe. We have gravity that holds us to the earth.
+
+[00:12:07] Art Bell:  
+Mm-hmm.
+
+[00:12:08] Michio Kaku:  
+We have electricity and magnetism that lights up our cities and illuminates the cosmos, and we have the two nuclear forces that lights up the stars and the galaxies. And yet these four fundamental forces don't look anything like each other at all. And for many, many decades, the greatest scientists of the century, Einstein and Heisenberg and Pauli, have tried to fit these four jigsaw puzzle pieces together, and they wouldn't fit. Now we physicists realize that if you simply go to a higher dimension, that is to 10 dimensions, you have enough room in which to fit all four fundamental forces into a very simple equation. These equations, by the way, are pages and pages long, and they collapse to an equation just a few inches long if you go to ten-dimensional hyperspace with little strings vibrating in them. Now, this is such a fantastic development. Already, about 10,000 papers have been published in nuclear physics journals, including Nuclear Physics, Physical Review Letters. You go to any modern research center at Harvard, Princeton, Caltech, MIT, and they're just books and books. In fact, my books are, in fact, the Bible on this subject. I wrote the basic textbooks for the subject, but the average person doesn't know about this,
 
 [00:13:23] Art Bell:  
 Including me. So let me stop you right away and ask you: You're talking about 10 dimensions. I know of three. I can see three or experience three, and I can't even imagine what the fourth is, much less the tenth.
@@ -987,10 +993,16 @@ All right. If I might, back to space for a second. If you were to go back in tim
 That's right.
 
 [01:49:03] Art Bell:  
-So that you could always go back to a parallel universe, not your own. Since you could go back literally an infinite amount of times, there would have to be an infinite number of parallel universes.
+So that you could always go back to a parallel universe, not your own. Since you could go back literally an infinite amount of times,
+
+[01:49:11] Michio Kaku:  
+Mm-hmm.
+
+[01:49:12] Art Bell:  
+there would have to be an infinite number of parallel universes, correct?
 
 [01:49:15] Michio Kaku:  
-That's right.
+That's right. That's right.
 
 [01:49:16] Art Bell:  
 An infinite number of your real pasts, and each return would create a more altered universe.
@@ -1056,7 +1068,7 @@ But if it was regular, it would be astonishing. See, in the 1950s, astronomers f
 Well, it's a warring planet, right?
 
 [01:56:31] Michio Kaku:  
-Well, because of Viking, we now know what that famous M is. Now it turns out there was a dust storm that covered the entire planet except the tops of four volcanoes. Oh, and the four volcanoes are aligned exactly like an M. You know, the three things in a row and the base of the M. So we now it can explain why there was this M marking on Mars seen about 1952 or so by astronomers with our telescopes. You see, so that was startling because it wasn't a human face; it was regular, and it immediately sparked interest that it was intelligent life signaling us, Earthlings. So if I were to see something like that on Mars, that to me would be more convincing than a human face.
+Well, because of Viking, we now know what that famous M is. Now it turns out there was a dust storm that covered the entire planet except the tops of four volcanoes. Oh, and the four volcanoes are aligned exactly like an M. You know, the three things in a row and the base of the M. So we now it can explain why there was this M marking on Mars seen about 1952 or so by astronomers with our telescopes. You see, so that was startling because it wasn't a human face; it was regular, and it immediately sparked interest that it was intelligent life signaling us, Earthlings. So if I were to see something like that on Mars, that to me would be more convincing than a human face. Because-
 
 [01:57:15] Art Bell:  
 I understand. I understand. I want to ask you about this. We're going to go to the phones next hour, but very quickly, very little time. The Brookings report, which virtually suggested the group most disturbed by extraterrestrial contact would be you guys, scientists.

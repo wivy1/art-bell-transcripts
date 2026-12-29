@@ -3279,7 +3279,13 @@ And really, it's a lot of socialism. It's just going to take a little bit longer
 Incremental socialism or no socialism? How about that?
 
 [03:14:40] Caller 44 (Kevin):  
-And really, that's how it's been working for the last at least 20 years. It's been incremental, step by step by step by step, and it's really... Yes. I'm 25 years old, and I heard your caller from St. Louis a couple hours ago. He was 24.
+And really, that's how it's been working for the last at least 20 years. It's been incremental, step by step by step by step, and it's really...
+
+[03:14:48] Art Bell:  
+Yes.
+
+[03:14:49] Caller 44 (Kevin):  
+I'm 25 years old, and I heard your caller from St. Louis a couple hours ago. He was 24.
 
 [03:14:53] Art Bell:  
 Right.

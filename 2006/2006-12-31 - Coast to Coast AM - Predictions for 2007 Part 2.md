@@ -1312,7 +1312,13 @@ How are you doing, Art?
 Well, sir.
 
 [01:32:12] Caller 32 (Keith):  
-Okay, great. First, 2 years ago, I told you I was six for six, and my on-air predictions that year was for race wars. I said, which happened in U.S., in Paris, in Australia, and that put me seven for seven. Now, Art, my prediction for last year was number thirty-three. If you have it,
+Okay, great. First, 2 years ago, I told you I was six for six, and my on-air predictions
+
+[01:32:18] Art Bell:  
+Yes.
+
+[01:32:18] Caller 32 (Keith):  
+that year was for race wars, I said, which happened in U.S., in Paris, in Australia, and that put me seven for seven. Now, Art, my prediction for last year was number thirty-three. If you have it,
 
 [01:32:32] Art Bell:  
 Let me let me look. Thirty-three, huh? Let's see, thirty-three. Keith from Ontario. A female celebrity will encounter her stalkers. She is subsequently murdered.
@@ -2157,7 +2163,13 @@ Well, are you talking now about an earthquake like the one that made them?
 It was prominent enough to feel.
 
 [02:14:36] Art Bell:  
-No, I know, I know. But the one you're predicting, are you talking about something the size of the one that made the Mississippi go backwards? Worse. Worse.
+No, I know, I know. But the one you're predicting, are you talking about something the size of the one that made the Mississippi go backwards?
+
+[02:14:44] Caller 50 (Neil):  
+Worse.
+
+[02:14:46] Art Bell:  
+Worse.
 
 [02:14:49] Caller 50 (Neil):  
 It's possible.

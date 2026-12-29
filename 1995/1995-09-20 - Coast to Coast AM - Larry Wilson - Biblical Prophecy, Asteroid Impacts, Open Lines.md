@@ -1087,10 +1087,28 @@ The seismologists have concluded as a result, and they have evidence of it now. 
 You know what I recall.
 
 [01:11:56] Larry Wilson:  
-Remember that.
+Remember that?
 
 [01:11:56] Art Bell:  
-I do. Yes, I do. And that scientists scientists were saying that it was one of the deepest earthquakes they had ever detected.
+I do. Yes, I do.
+
+[01:11:57] Larry Wilson:  
+And, and that con-
+
+[01:11:58] Art Bell:  
+They-
+
+[01:11:59] Larry Wilson:  
+And that confirmed-
+
+[01:11:59] Art Bell:  
+Scientists, scientists were saying-
+
+[01:12:01] Larry Wilson:  
+Yes.
+
+[01:12:01] Art Bell:  
+-that it was one of the deepest earthquakes they had ever detected.
 
 [01:12:04] Larry Wilson:  
 That's correct.
@@ -2416,7 +2434,7 @@ You might be familiar with the concept. It's the idea that each generation is a 
 Well, you know what really makes me feel hopeless sometimes? It's not what the adults are doing. It's the increasing debauchery of the young, the very even the very young, and it's the kids who clobbered the family, shot up the family in L.A. the other day.
 
 [03:11:24] Caller 27:  
-Right.
+Right, right.
 
 [03:11:24] Art Bell:  
 It's the people allegedly having sex with the dead. My God!
@@ -2425,7 +2443,13 @@ It's the people allegedly having sex with the dead. My God!
 Yeah.
 
 [03:11:29] Art Bell:  
-Mothers throwing kids through windows. This sort of thing. It's increasing. There's no question about it. And I hope you're right. I hope it's a cycle. But it seems to me like there's less hope for the next generation. Based on what I'm seeing right now, would you argue with that?
+Mothers throwing kids through windows. This sort of thing. It's increasing.
+
+[03:11:34] Caller 27:  
+Yeah.
+
+[03:11:34] Art Bell:  
+There's no question about it. And I hope you're right. I hope it's a cycle. But it seems to me like there's less hope for the next generation. Based on what I'm seeing right now, would you argue with that?
 
 [03:11:49] Caller 27:  
 I would. I think that this generation that seems so debauched,

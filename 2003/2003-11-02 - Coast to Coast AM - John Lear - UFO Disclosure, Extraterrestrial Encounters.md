@@ -716,10 +716,10 @@ Yeah, he's the 65 external corrections, and that the aliens referred to us as co
 Well, this must be the core, or might be the core issue that drives everything. That is who we are. I mean, all of these different alien races interested in us. Now, you know, we're something, but we're. It doesn't seem like we're that much, unless our souls have value.
 
 [01:35:49] John Lear:  
-Well, if I haven't made it clear, we are an experiment. We're their experiment, and it's been going on for you know hundreds of thousands of years. And the experiment is with the soul. Well, we are their-
+Well, if I haven't made it clear, we are an experiment. We're their experiment, and it's been going on for you know hundreds of thousands of years. And the experiment is with the soul. It's their experiment-
 
 [01:36:06] Art Bell:  
-We're their experiment, but yet we have souls. I don't know, John. I
+Well, we are their- We're their experiment, but yet we have souls. I don't know, John. I
 
 [01:36:16] John Lear:  
 Souls. The souls are real. They go on forever and ever. They're recycled. You have many, many, many past lifetimes, but for some reason, we're not allowed to remember those. We can't profit from you know previous lifetimes. Now, every once in a while, there's a short circuit, and people do remember very clearly lifetimes that happened 500 years ago. They can go back to England. Yes, they can trace names. They can give you names, people in the cemetery, who they were there. You know the whole thing. So there's no doubt about the soul goes on, you know, forever and ever.

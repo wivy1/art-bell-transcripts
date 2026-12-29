@@ -1277,15 +1277,15 @@ Absolutely, and that's part of my weather prediction is is determining these ali
 Yes,
 
 [01:49:14] James McCanney:  
-Something I determined a long time ago is that there is an excess current of protons in the solar wind, and this creates a large battery capacitor in the solar system, way out beyond Pluto. And part of that capacitor is a returned current sheet, and due to the characteristics of this, I've determined that we, the Earth, pass through that, and so do all the other planets. By the way, when we are in the month of August, so I've termed this the returned current sheet of August. That's why we have the peak of the hurricane season in August. That's why we have the peak of the aurora season in August, and the tornado season, because of the fact that we're
+Something I determined a long time ago is that there is an excess current of protons in the solar wind, and this creates a large battery capacitor in the solar system, way out beyond Pluto. And part of that capacitor is a returned current sheet, and due to the characteristics of this, I've determined that we, the Earth, pass through that, and so do all the other planets. By the way, when we are in the month of August, so I've termed this the returned current sheet of August. That's why we have the peak of the hurricane season in August. That's why we have the peak of the aurora season in August, and the tornado season, because of the fact that we're moving-
 
 [01:50:01] Art Bell:  
-All that energy, all that energy,
+All that energy, all that energy.
 
-[01:50:02] James McCanney:  
-Right?
+[01:50:04] James McCanney:  
+Right, and so-
 
-[01:50:02] Art Bell:  
+[01:50:04] Art Bell:  
 All right. All right. So, getting back to planets, they do play a part in this.
 
 [01:50:07] James McCanney:  
@@ -1973,16 +1973,16 @@ But now I want to caution with the tornadoes. Now a hurricane is out at sea, so 
 Well, even if you could just attract it, James, you'd have done your civic duty. I mean, it wouldn't be hitting the real trailer park; it'd be hitting the fake one.
 
 [02:36:19] James McCanney:  
-You could put a fake one out there. That's
+You could put a fake one out there.
 
 [02:36:22] Art Bell:  
-Crazy.
+That's crazy.
 
 [02:36:23] James McCanney:  
-So it's really literal, and this is an old joke, of course. Yeah,
+So it's really literal, and this is an old joke, of course.
 
 [02:36:26] Art Bell:  
-I know it is.
+Yeah, I know it is.
 
 [02:36:27] James McCanney:  
 And it's really,

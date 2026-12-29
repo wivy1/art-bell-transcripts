@@ -1598,7 +1598,19 @@ I guess they've got the doctor out, right?
 The doctor was extracted.
 
 [01:04:22] Art Bell:  
-I love that term. Extracted. Yes. And yeah. You think that the doctor's removal was more or less a cover for what else is going on, don't you?
+And you-
+
+[01:04:22] Richard C. Hoagland:  
+I love that term.
+
+[01:04:23] Art Bell:  
+Extracted, yes. And you-
+
+[01:04:24] Richard C. Hoagland:  
+Yeah.
+
+[01:04:25] Art Bell:  
+You think that the doctor's removal was more or less a cover for what- what else is going on, don't you?
 
 [01:04:30] Richard C. Hoagland:  
 That's exactly what this email is going to be telling us when we come back from the other side of the break. And the important thing is that it's being reported in New Zealand that the doctor don't want to go. I mean, here's a guy supposedly desperately ill with pancreatitis. He's passed gallstones. My grandmother, when we were, you know, all you know, as kids growing up, she had gallstones, and believe me, everybody who's ever had a relative with them, it is- it's a nightmare.
@@ -2999,7 +3011,7 @@ And I just was wondering if you think that this might- they're attempting some k
 Yeah, are we separately created creatures, or are we of common ancestry?
 
 [02:25:10] James Gilliland:  
-We're common ancestry and common genetics. They- they are. What I tell you, what happened a long time ago, and you know, the myths that aren't really myths about Atlantis and Lemuria, those were originally Pleiadian colonies, and they actually attracted a lot of beings from other nations, and they all lived together harmoniously. But then things got out of hand, and technology got out of hand, and they started warring on each other, and they pretty much did themselves in and almost did the planet in. But we've had several. We're going into the fifth world right now. This isn't the first civilization, you know, that's been here, and that's why they're finding all these pyramids and temples that we can't duplicate today because those are some of the buildings of the, you know, the ancient ancestors, and the very ancient ones are being recycled, you know, as molten rock because the Earth is always bending inward and recycling itself.
+We're common ancestry and common genetics. They- they are- what- I'll tell you what happened a long time ago, and you know, the myths that aren't really myths about Atlantis and Lemuria, those were originally Pleiadian colonies, and they actually attracted a lot of beings from other nations, and they all lived together harmoniously. But then things got out of hand, and technology got out of hand, and they started warring on each other, and they pretty much did themselves in and almost did the planet in. But we've had several. We're going into the fifth world right now. This isn't the first civilization, you know, that's been here, and that's why they're finding all these pyramids and temples that we can't duplicate today because those are some of the buildings of the, you know, the ancient ancestors, and the very ancient ones are being recycled, you know, as molten rock because the Earth is always bending inward and recycling itself.
 
 [02:26:10] Art Bell:  
 All right, Corey in Austin, Texas. Practical question: What is their life source? What do they consume?

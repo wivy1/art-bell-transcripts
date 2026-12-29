@@ -1010,11 +1010,11 @@ I think they're very similar, except that in my experiences with a remote viewer
 [01:38:35] Art Bell:  
 Remote viewing is a very structured, in its purest form, very disciplined thing, and they try and remove all ego and all you know, current ego's the right word, I guess, from -
 
-[01:38:51] Jeffrey Wands:  
-That's right.
+[01:38:50] Jeffrey Wands:  
+Or emotions. Yeah.
 
 [01:38:52] Art Bell:  
-And emotions from what they do. A psychic or a medium doesn't really do that, do they?
+That's right. And emotions from what they do. A psychic or a medium doesn't really do that, do they?
 
 [01:38:57] Jeffrey Wands:  
 No, and we do feel you know, especially I'm a dad, I have kids. When I sit with somebody who lost a kid, of course I'm going to feel that. Might be a good way to do it sometimes, but I think I would be too robotic, and I don't think I would be as effective from that point.

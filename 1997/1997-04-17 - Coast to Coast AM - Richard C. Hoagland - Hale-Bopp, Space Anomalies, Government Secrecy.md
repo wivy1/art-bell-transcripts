@@ -365,7 +365,13 @@ Yeah. Well, it's showing up obviously in the numbers.
 Yeah.
 
 [00:42:16] Richard C. Hoagland:  
-And that's why you have the numbers. Yeah. Which allows us, you know, when we come on to basically lay out where we are in this investigation. I want to get back to this Old Navy thing because I know every time I mention it, you smile.
+And that's why you have the numbers.
+
+[00:42:18] Art Bell:  
+Yeah.
+
+[00:42:19] Richard C. Hoagland:  
+Which allows us, you know, when we come on to basically lay out where we are in this investigation. I want to get back to this Old Navy thing because I know every time I mention it, you smile.
 
 [00:42:28] Art Bell:  
 I do. In fact, I even sometimes chuckle just because of the reactions. The Old Navy stores. Could you give us just a little hint, Richard? What you suspected about the Old Navy stores that led you to do what you did?
@@ -500,7 +506,13 @@ Now, if I can get that information. Now, I mean, obviously, people call me becau
 How much assurance do you give to that information?
 
 [01:02:05] Richard C. Hoagland:  
-Because this is someone that I know extremely well and have worked with on a source basis for a long time, and they have been found to be extraordinarily reliable in areas that are pretty much at the edge of the paper. I give it a great deal of credence, Art. But what disturbs me is that officials are not thinking the obvious. It is so easy to look at that video and see these excited people who had dressed up, who had made their uniforms, who had made little hyperdimensional tetrahedral patches. Did you notice them? The equilateral triangle. Yes. The metaphor, Heaven's Gate.
+Because this is someone that I know extremely well and have worked with on a source basis for a long time, and they have been found to be extraordinarily reliable in areas that are pretty much at the edge of the paper. I give it a great deal of credence, Art. But what disturbs me is that officials are not thinking the obvious. It is so easy to look at that video and see these excited people who had dressed up, who had made their uniforms, who had made little hyperdimensional tetrahedral patches. Did you notice them? The equilateral triangle?
+
+[01:02:45] Art Bell:  
+Yes.
+
+[01:02:46] Richard C. Hoagland:  
+The metaphor, Heaven's Gate.
 
 [01:02:48] Art Bell:  
 The purple shrouds.
@@ -674,7 +686,13 @@ I looked at the latitudes. I tend to do that these days. I know. And I said, "Oh
 Which means what?
 
 [01:12:56] Richard C. Hoagland:  
-Well, thirty three degrees is a key number in secret society traditions. You know, in the Masonic tradition, there's thirty three. That's true. I am not indicting Masons. I want to be absolutely clear.
+Well, thirty three degrees is a key number in secret society traditions. You know, in the Masonic tradition, there's thirty-third degree, et cetera, et cetera.
+
+[01:13:02] Art Bell:  
+Thirty-three. Ah, that's true. That's true.
+
+[01:13:04] Richard C. Hoagland:  
+I am not indicting Masons. I want to be absolutely clear.
 
 [01:13:08] Art Bell:  
 And by the way, nor are you indicting Old Navy stores.
@@ -896,7 +914,13 @@ STS-80. STS stands for Space Transportation System. Eighty. That's NASA's techni
 All right.
 
 [01:27:16] Richard C. Hoagland:  
-As the previous mission was STS-48. Well, STS-80 went up in December and spent something like 12 days. And along about the third or fourth day, when they tried to go outside, remember they couldn't get the hatch open. I recall. Well, it now turns out, in looking at this video, which we have, you know, examined maybe 50, 60 times now. I've been making copies and sending them out, so I've had a lot of chance to look at it. I can well imagine why NASA didn't want to let their guys go out and play, because the activity going on outside that spacecraft by things that are behaving in a stunningly non-Newtonian fashion. I mean, it's one thing when you see motion pictures of inside the shuttle to see astronauts tossing things back and forth.
+As the previous mission was STS-48. Well, STS-80 went up in December and spent something like 12 days. And along about the third or fourth day, when they tried to go outside, remember they couldn't get the hatch open?
+
+[01:27:32] Art Bell:  
+I recall.
+
+[01:27:33] Richard C. Hoagland:  
+Well, it now turns out, in looking at this video, which we have, you know, examined maybe 50, 60 times now. I've been making copies and sending them out, so I've had a lot of chance to look at it. I can well imagine why NASA didn't want to let their guys go out and play, because the activity going on outside that spacecraft by things that are behaving in a stunningly non-Newtonian fashion. I mean, it's one thing when you see motion pictures of inside the shuttle to see astronauts tossing things back and forth.
 
 [01:28:09] Art Bell:  
 Right.
@@ -1088,7 +1112,19 @@ Then decide to move in another direction and rendezvous with each other, and twi
 Absolutely.
 
 [01:39:26] Richard C. Hoagland:  
-Out of sight. All right. Yes. And it's usually tumbling because of the forces that kicked it off. Let's say it's a chunk of urine from a urine dump. It's frozen in space. When it releases from the shuttle, there are torques. It's tumbling end over end. And if you if it's far enough away and you can't see the chunk of ice. What you'll see is it reflecting sunlight. Blink, blink, blink, blink, blink.
+Out of sight. All right?
+
+[01:39:27] Art Bell:  
+Yes.
+
+[01:39:28] Richard C. Hoagland:  
+And it's usually tumbling because of the forces that kicked it off.
+
+[01:39:33] Art Bell:  
+Sure.
+
+[01:39:33] Richard C. Hoagland:  
+Let's say it's a chunk of urine from a urine dump. It's frozen in space. When it releases from the shuttle, there are torques. It's tumbling end over end. And if you if it's far enough away and you can't see the chunk of ice. What you'll see is it reflecting sunlight. Blink, blink, blink, blink, blink.
 
 [01:39:53] Art Bell:  
 So we're not dealing with tumbling urine.
@@ -1643,7 +1679,13 @@ Well, to basically look at another set of reasons why this comet was extraordina
 Yes.
 
 [02:09:04] Richard C. Hoagland:  
-About reality. What's at stake is reality. Sure. All right. Then, you know that old saw: "All's fair in love and war." There are casualties in war. If one side believes it has absolute truth, and it's absolutely the guardian of that truth, and it will do anything because it's heaven sent mandate to keep the truth on track, then what are a few casualties here and there along the way? In other words, we have ample human experience that when the stakes are high enough, casualties are acknowledged as being acceptable and inevitable.
+About reality. What's at stake is reality.
+
+[02:09:07] Art Bell:  
+Sure.
+
+[02:09:08] Richard C. Hoagland:  
+All right. Then, you know that old saw: "All's fair in love and war." There are casualties in war. If one side believes it has absolute truth, and it's absolutely the guardian of that truth, and it will do anything because it's heaven sent mandate to keep the truth on track, then what are a few casualties here and there along the way? In other words, we have ample human experience that when the stakes are high enough, casualties are acknowledged as being acceptable and inevitable.
 
 [02:09:49] Art Bell:  
 So, in other words, you agree it might be some, some, maybe expendable.
@@ -1712,7 +1754,13 @@ Well,
 Today?
 
 [02:17:38] Richard C. Hoagland:  
-In concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a people with reasonably high technology and cultural values and history and all the human qualities that we have. Sure. We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
+In concrete terms, two things happen because this world was shattered, and I say was because the evidence now is pretty compelling that he's right, that Tom is right. Because this world was shattered, the physics of the solar system took a tragic turn. They took a left-hand turn. We are not living in the appropriate hyper-dimensional environment that we should be living in. Things have gotten weird. I mean, just look at history. You really think same people do this to each other on a developing planet elsewhere than here? We now have a possible reason why life on Earth is basically quite strange, and that's a whole other discussion which I can't get into right now. But we should probably spend some time discussing it some night when we know a little more. All right. The other important thing is you have to ask the question: What would cause a planet to blow up? Well, we had in last 30 years a bunch of guys, generals, you know, who basically crafted a policy called MAD, Mutual Assured Destruction. Right. Where we threatened a counterpart on the other side of the planet, a people with reasonably high technology and cultural values and history and all the human qualities that we have.
+
+[02:19:08] Art Bell:  
+Sure.
+
+[02:19:09] Richard C. Hoagland:  
+We threatened them with annihilation, as well as the rest of the world, just by casual, you know, side effect, if they launched a nuclear strike against us.
 
 [02:19:23] Art Bell:  
 Right.

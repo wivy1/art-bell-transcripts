@@ -682,8 +682,14 @@ Something for a relatively short period of time, and what it comes down to is, s
 [01:00:59] Joel Skousen:  
 That's right, and especially there's a great deal of targets now in the new list of the Russians that have to space monitoring, space warning systems, and those can hit relatively unknown places like Maui Space Warning Station and Holloman Air Force Base down in southern New Mexico, which doesn't have any other strategic targets other than the German Air Force now.
 
-[01:01:19] Art Bell:  
-All right, let's see what the audience thinks about all of this. All right. Okay, here we go. First-time caller line, you're on the air with Joel Skousen and Art Bell. Hi.
+[01:01:17] Art Bell:  
+Mm-hmm. All right, let's see what the audience thinks about all of this. All right?
+
+[01:01:23] Joel Skousen:  
+Okay.
+
+[01:01:24] Art Bell:  
+Here we go. First-time caller line, you're on the air with Joel Skousen and Art Bell. Hi.
 
 [01:01:31] Caller 1:  
 Hi, Art.
@@ -1847,7 +1853,7 @@ Joel, I'd like to ask you if Wichita, Kansas, is one of the cities on the first 
 Well, McConnell still has some refueling assets, which makes it a secondary target. Those will only be hit probably if they don't get all the bombers, because the bombers have to be refueled, and that's why they want refueling assets.
 
 [02:16:05] Caller 17 (John):  
-Well, I was just concerned about the area.
+I see. Well, I was just concerned about the area.
 
 [02:16:09] Joel Skousen:  
 Yeah, actually, your the biggest target area, of course, is near Kansas City, Whiteman Air Force Base, and I wouldn't be downwind of McConnell if I were you. But if you're in the rural countryside and have some hills in between, I think you're okay.

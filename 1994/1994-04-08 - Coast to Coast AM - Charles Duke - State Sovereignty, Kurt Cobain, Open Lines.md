@@ -977,7 +977,13 @@ Yes, sir.
 Oh, that's a great station.
 
 [01:22:27] Caller 10:  
-Keep going, buddy. We're behind you, and we'll see you Sunday, April the 17th, at the rally.
+Keep going, buddy. We're behind you.
+
+[01:22:30] Charles Duke:  
+Thank you.
+
+[01:22:30] Caller 10:  
+And we'll see you Sunday, April the 17th, at the rally?
 
 [01:22:33] Charles Duke:  
 Yes, I'm planning to be there.

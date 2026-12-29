@@ -3579,10 +3579,16 @@ But the other thing is and you touched on this in the last segment, but basicall
 For example, my caller,
 
 [02:42:57] Ron Fink:  
-Yes, right. There will be a lot of occasions where a new technology takes time to be accepted and trusted. And once it's trusted, what will actually happen?
+Yes, right. There will be a lot of occasions where a new technology takes time to be accepted and trusted. And once it's trusted, what will actually happen? Well-
 
 [02:43:15] Art Bell:  
-Well, you see, this man as a truck driver, he's seeing it sneak up on him right now. He just mentioned it, collision avoidance, and they can even sometimes tell exactly where a truck is, and all kinds of things are really invading a trucker's life, and you're kind of drawing a road map here of, ay ay ay. Eventually, you know, no truck driver at all.
+You see, this man as a truck driver, he's seeing it sneak up on him right now. He just mentioned it,
+
+[02:43:20] Ron Fink:  
+It's sneaking up.
+
+[02:43:21] Art Bell:  
+Collision avoidance, and they can even sometimes tell exactly where a truck is, and all kinds of things are really invading a trucker's life, and you're kind of drawing a road map here of, ay ay ay. Eventually, you know, no truck driver at all.
 
 [02:43:40] Ron Fink:  
 It probably will take a while to be accepted, and it will probably be a long while. And when it does, it will do it by bits and pieces, and it will just take some of the drudgery away at first, and then maybe you'll be able to sleep during long hauls.

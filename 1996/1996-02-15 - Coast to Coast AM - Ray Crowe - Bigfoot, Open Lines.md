@@ -1098,10 +1098,10 @@ You know, maybe we could do something like that. We'd have to work on it. I just
 Larry Pratt on on night on Nightline.
 
 [01:54:18] Art Bell:  
-Yes, I didn't see him. I don't see Nightline because I'm already on the air here. Right,
+Yes, I didn't see him. I don't see Nightline because I'm already on the air here.
 
 [01:54:22] Caller 10 (Tim):  
-Exactly. Here in Denver, we caught it. It comes on at 10:30 in the evening.
+Right, exactly. Here in Denver, we caught it. It comes on at 10:30 in the evening.
 
 [01:54:26] Art Bell:  
 Yeah, I know you guys in the Mountain States are different.

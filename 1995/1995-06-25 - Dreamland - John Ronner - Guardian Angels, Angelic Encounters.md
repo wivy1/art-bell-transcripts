@@ -328,10 +328,10 @@ Way down. They drained all of the blood from her body, which of course allowed t
 But in the process of doing this, it was the only way it could be done. Otherwise, they would have killed her. They lowered her body temperature. She went flat, all the way flat. No brain waves, nothing, for the better part of an hour, an hour, I say. They heated her blood, and as they put the blood back in her body, John, she revived. They didn't have to do anything. No electric shock, nothing. As they put the warmed blood back in, back comes the lady. Now, this is actually, though rare, a fairly common procedure. Where, John, did that lady go?
 
 [00:35:52] John Ronner:  
-Well, that's the question. That's the philosophical question.
+Well, that's the question. That's the philosophical question. I mean-
 
 [00:35:54] Art Bell:  
-Yeah, sure is.
+Yeah, it sure is.
 
 [00:35:58] John Ronner:  
 I, my feeling, my opinion is that it's entirely possible that people do experience the phases of the near-death experience, but may not have any conscious recollection of it once they come back, and that some do and some don't recall it. I mean, I can't prove that, but it would seem more logical to me that everyone has a near-death experience when they're out.

@@ -82,7 +82,19 @@ Well, first of all, any drug is first tested in late stage, but hydrazine now ha
 I understand. How many people?
 
 [00:10:15] Joseph Gold:  
-Sure. Well, just a guess. Let's put it this way. There are about 600,000 deaths from cancer each year in the United States alone. So it's at least double that incidence of people learning that they're getting cancer. And some people learn they have cancer in its very advanced stages, or stage 4, when they learn about it, such as cancer of the pancreas. In Kathy Keeton's case, she learned about breast cancer when it was already stage 4, that is, metastasized all throughout her body. So a lot of people do learn that they have cancer, not in the earliest stages, unfortunately, but in the latest.
+Sure. Well, just a guess. Let's put it this way. There are about 600,000 deaths from cancer each year
+
+[00:10:27] Art Bell:  
+600,000.
+
+[00:10:27] Joseph Gold:  
+In the United States alone.
+
+[00:10:29] Art Bell:  
+All right.
+
+[00:10:29] Joseph Gold:  
+So it's at least double that incidence of people learning that they're getting cancer. And some people learn they have cancer in its very advanced stages, or stage 4, when they learn about it, such as cancer of the pancreas. In Kathy Keeton's case, she learned about breast cancer when it was already stage 4, that is, metastasized all throughout her body. So a lot of people do learn that they have cancer, not in the earliest stages, unfortunately, but in the latest.
 
 [00:11:05] Art Bell:  
 All right. So there are, at any given time, well over 1 million people out there, many, many, many of whom are going to be listening to us this morning with cancer. And I want to be very careful not to give them false hope. That's very important. So I will just directly ask you about the efficacy of this drug. How confident are you when you speak about what it can do, particularly in late stage, and then even better, early stage? How confident are you?
@@ -199,7 +211,13 @@ That the JNCI published in the spring an article chiding, actually, the Canadian
 But here's what I don't understand. If hydrazine sulfate is a positive aspect to conventional treatments, in other words, if it increases a person's chances greatly when they're taking chemotherapy or radiation, then I truly don't understand. Because you would imagine the doctors, the clinics, could all continue to make their money from the traditional treatments, enhancing them with hydrazine sulfate. If it was one or the other, then I can understand the big money guys might put the squash on it.
 
 [00:32:04] Joseph Gold:  
-Well, some people in our cancer leadership feel that if hydrazine were approved, it would economically destabilize the cancer industry. Now, the cancer industry is... There's cancer treatment, cancer research, cancer care, and cancer administration. Today, that's about a $200 billion a year business, and it is a business, especially with a new health care system. A lot of people in our cancer research, cancer leadership, are afraid that 30% of that figure would be immediately destabilized by hydrazine sulfate. I think they're wrong, to tell you the truth. I think that the use of hydrazine sulfate would open up new horizons, new scientific horizons, and there would be further treatments that would come along.
+Well, some people in our cancer leadership feel that if hydrazine were approved, it would economically destabilize the cancer industry. Now, the cancer industry is... There's cancer treatment, cancer research, cancer care, and cancer administration. Today, that's about a $200 billion a year business, and it is a business, especially with a new health care system. A lot of people in our cancer research, cancer leadership, are afraid that 30% of that figure would be immediately destabilized by hydrazine sulfate.
+
+[00:32:44] Art Bell:  
+All right.
+
+[00:32:44] Joseph Gold:  
+I think they're wrong, to tell you the truth. I think that the use of hydrazine sulfate would open up new horizons, new scientific horizons, and there would be further treatments that would come along.
 
 [00:32:56] Art Bell:  
 All right, Doctor, we can't do it all tonight.

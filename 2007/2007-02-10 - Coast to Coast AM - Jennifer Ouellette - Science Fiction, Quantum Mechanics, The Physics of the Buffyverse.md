@@ -1066,10 +1066,10 @@ Well, did the world end, or did humanity get wiped out? I mean, there's a differ
 Well, you had to have a story, so they couldn't totally wipe out humanity, and of course, there was some continuation. But basically, most everybody died. And certainly, a virus could potentially achieve that.
 
 [01:23:36] Jennifer Ouellette:  
-Yes, a flu pandemic could achieve that. A virus could achieve it. Biological warfare could achieve it. A nuclear bomb, if we set off several at once, could almost wipe out the human race by bringing on nuclear winter. We could certainly make our planet uninhabitable for us.
+Yes, a flu pandemic could achieve that. A virus could achieve it. Biological warfare could achieve it. A nuclear bomb, if we set off several at once, could almost wipe out the human race by bringing on nuclear winter. We could certainly make our planet uninhabitable for us. But-
 
 [01:23:52] Art Bell:  
-But I wonder if we're doing that now.
+I wonder if we're doing that now.
 
 [01:23:56] Jennifer Ouellette:  
 I, there's some good evidence for that.
@@ -1168,10 +1168,16 @@ Well, I always say that you know the Buffyverse has the one thing that you know 
 I wonder if there really could be such a universe. I guess the answer is there could be.
 
 [01:31:22] Jennifer Ouellette:  
-Right. We just never know about it. Absolutely, there could be. You know, but since they're not allowed to interact, we wouldn't be able to know. I mean, how do we know there isn't like a little baby universe somewhere that has these things in existence?
+Right. We just never know about it. Absolutely, there could be. You know, but since they're not allowed to interact, we wouldn't be able to know. I mean, how do we know there isn't like a little baby universe somewhere that has these things in existence? So-
 
 [01:31:34] Art Bell:  
-So we don't, and maybe if somebody writes about them, they pop into place.
+We don't.
+
+[01:31:35] Jennifer Ouellette:  
+We don't.
+
+[01:31:35] Art Bell:  
+And maybe if somebody writes about them, they pop into place.
 
 [01:31:39] Jennifer Ouellette:  
 Yeah. Oh gosh, what? There's a writer that does that, Fictons.

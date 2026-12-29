@@ -2096,7 +2096,13 @@ It's something that I think that your caller should have a discussion with the p
 So, you could reduce a immune system altogether. Put in these stem cells, and have you then created a new immune system? Is it in effect a permanent fix, theoretically, or
 
 [02:45:34] Ronald Munson:  
-Theoretically it is because these stem cells then should produce a new immune system, and they should grow into cells that are compatible the body.
+Theoretically it is
+
+[02:45:36] Art Bell:  
+It is.
+
+[02:45:36] Ronald Munson:  
+because these stem cells then should produce a new immune system, and they should grow into cells that are compatible the body.
 
 [02:45:46] Art Bell:  
 Wow,

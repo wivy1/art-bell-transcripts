@@ -903,16 +903,40 @@ Yeah. Okay. It's like he came to some conclusion, Grant, and then he switched. N
 Yeah,
 
 [01:31:33] Art Bell:  
-But it's a big turn. I'm telling you, he's in aerospace now.
+But it's a big turn. I'm telling you, he's in-
+
+[01:31:37] Grant Cameron:  
+Okay.
+
+[01:31:37] Art Bell:  
+Aerospace now.
 
 [01:31:40] Grant Cameron:  
-Interesting. Well, yeah, I really don't know. I mean, I know he was in when I when he still had NIDS. I know he was into the aerospace thing. I talked to his chief physicist when I was there.
+Interesting. Well, yeah, I really don't know. I mean, I know he was in when I when he still had NIDS. I know he was-
+
+[01:31:48] Art Bell:  
+Uh-huh.
+
+[01:31:48] Grant Cameron:  
+Into the aerospace thing.
+
+[01:31:49] Art Bell:  
+Yeah.
+
+[01:31:49] Grant Cameron:  
+I talked to his chief physicist-
 
 [01:31:52] Art Bell:  
-Yes.
+Yes. Yes.
 
 [01:31:52] Grant Cameron:  
-Yes. Yes. And so I really don't know why that why the change. I just know he was extremely interested in consciousness.
+When I was there.
+
+[01:31:53] Art Bell:  
+Yes.
+
+[01:31:53] Grant Cameron:  
+And so I really don't know why that why the change. I just know he was extremely interested in consciousness.
 
 [01:31:58] Art Bell:  
 Oh yes.
@@ -1211,7 +1235,7 @@ Okay, yes, but if you got a test, you said you had a test, you must have, you kn
 I wanted to check whether I was in that category. Yes.
 
 [01:50:54] Art Bell:  
-Huh. Okay. Let's try. I think it's Andy on Skype. Andy, hello.
+Uh-huh. Okay. Let's try. I think it's Andy on Skype. Andy, hello.
 
 [01:51:01] Caller 3 (Andy):  
 Yes, yes, Art.

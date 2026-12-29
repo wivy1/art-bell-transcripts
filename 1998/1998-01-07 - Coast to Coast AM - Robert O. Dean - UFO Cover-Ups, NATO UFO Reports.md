@@ -20,10 +20,16 @@ Yeah, I was an emergency services operations officer here in Tucson, Pima County
 All right. Well, when I'd get calls from listeners here, I'll tell you what they say about FEMA.
 
 [00:02:17] Robert O. Dean:  
-I know.
+I know. I've heard-
 
 [00:02:18] Art Bell:  
-You know what they say, right? Yeah, FEMA is going to take us over. FEMA is being groomed to one day drag out all those who are politically in disagreement with whoever is in power and slam them into concentration camps and that kind of stuff. Like the Nazis, huh?
+You know what they say, right?
+
+[00:02:20] Robert O. Dean:  
+Yeah, I've heard-
+
+[00:02:20] Art Bell:  
+FEMA is going to take us over. FEMA is being groomed to one day drag out all those who are politically in disagreement with whoever is in power and slam them into concentration camps and that kind of stuff. Like the Nazis, huh?
 
 [00:02:35] Robert O. Dean:  
 Yeah,
@@ -712,7 +718,13 @@ But you see, Art, we can change that. We if we educate people and inform them an
 How? In other words, here we talked about shooting at them a while ago.
 
 [00:31:31] Robert O. Dean:  
-Yeah. Some of them may not be as friendly as others. Well, there's a whole bunch of different guys out there.
+Yeah.
+
+[00:31:31] Art Bell:  
+Some of them may not be as friendly as others.
+
+[00:31:34] Robert O. Dean:  
+Well, there's a whole bunch of different guys out there.
 
 [00:31:36] Art Bell:  
 Right. Exactly.
@@ -2454,7 +2466,13 @@ Hi, Bill.
 I have two questions for you. Please let me ask my second question, Art, before you cut me off. Question number one. Question number one. There is the Mars Global Surveyor around Mars right now. My first question is: Do you think it likely that sometime this year, 1998, or next year, 1999, the Mars Global Surveyor will take close-up photos of the face on Mars, and NASA will make it public?
 
 [02:14:02] Robert O. Dean:  
-Do I think so? Yes, hopefully. I'm hopeful that they we'll get some stuff. I'm a good friend of Richard Hoagland, and I know Dick has not a lot of confidence in NASA. Where they've lied to us so damn many times, we don't know whether we're going to get the truth from them or not. For example, that Mars Observer, whatever it was that we put out there some time back, from what I'm told by the guys over at JPL, it is it's operational and it's still in orbit. But we were told that we can't even communicate with it anymore.
+Do I think so?
+
+[02:14:03] Caller 12 (Bill):  
+Yes, hopefully.
+
+[02:14:04] Robert O. Dean:  
+I'm hopeful that they we'll get some stuff. I'm a good friend of Richard Hoagland, and I know Dick has not a lot of confidence in NASA. Where they've lied to us so damn many times, we don't know whether we're going to get the truth from them or not. For example, that Mars Observer, whatever it was that we put out there some time back, from what I'm told by the guys over at JPL, it is it's operational and it's still in orbit. But we were told that we can't even communicate with it anymore.
 
 [02:14:34] Art Bell:  
 So your answer is I hope so, caller. Second question.

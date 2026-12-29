@@ -561,7 +561,13 @@ Hi, Art. I'm calling about the guy who called earlier about his apocalyptic visi
 Oh yes, that sort of 10- or 15-second flash.
 
 [00:40:54] Caller 5:  
-Right. Yes. And I don't mean to be a naysayer, but I'm suggesting that he got that vision from a movie called *Logan's Run*, where they come out and see Washington, specifically Washington, with weeds overgrown and a desert town, and the only person left in Washington is Peter Ustinov with his cats.
+Right.
+
+[00:40:55] Art Bell:  
+Yes.
+
+[00:40:56] Caller 5:  
+And I don't mean to be a naysayer, but I'm suggesting that he got that vision from a movie called *Logan's Run*, where they come out and see Washington, specifically Washington, with weeds overgrown and a desert town, and the only person left in Washington is Peter Ustinov with his cats.
 
 [00:41:15] Art Bell:  
 Well, that could be.

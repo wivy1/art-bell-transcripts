@@ -119,13 +119,25 @@ Well, that's a very interesting description, like a child doing something for th
 He was and he was very worried about scaring my husband and scaring my son. I actually kept turning away from my son because I looked so bizarre at the time.
 
 [00:17:06] Art Bell:  
-All right, as with most who have had this kind of experience, apparently, and you said it, it's happened to you before. Maybe not exactly.
+All right, as with most who have had this kind of experience, apparently, and you said it, it's happened to you before. Maybe not exactly this.
 
 [00:17:16] Caller 1 (Mary):  
-That's the only time that that had happened. I've had other contacts with aliens, and I've woken up on ships and things like that. But this is really a unique.
+That's the only time- That's the only time that that had happened.
+
+[00:17:17] Art Bell:  
+Oh.
+
+[00:17:17] Caller 1 (Mary):  
+I've had-
+
+[00:17:18] Art Bell:  
+Oh.
+
+[00:17:18] Caller 1 (Mary):  
+I've had other contacts with aliens, and I've woken up on ships and things like that. But this is really a unique, wonderful experience.
 
 [00:17:31] Art Bell:  
-Is there anything else? You know, it's an opportunity. An awful lot of people listening. You had real contact. Was there any message or any understanding that you gleaned from these beings in any of your encounters that would be important to pass along to the audience?
+Is there- Is there anything else? You know, it's an opportunity. An awful lot of people listening. You had real contact. Was there any message or any understanding that you gleaned from these beings in any of your encounters that would be important to pass along to the audience?
 
 [00:17:50] Caller 1 (Mary):  
 Well, a lot of the encounters that I had had, I only remember bits and pieces, and I had a lot of anger and hostility, so I'm really kind of shocked that in these last years I've had really great experiences with them. And all I have to say is that they were the Greys, and these ones were really nice. I can't say that for all of them, but-
@@ -2531,7 +2543,13 @@ And I was really close to him, and so I was. It really affected me, you know, an
 So you had a near-death experience.
 
 [02:20:14] Caller 22 (Sandy):  
-Yeah, and so anyway, I'm going through this tunnel, and I get to the end of it, and I'm going really super fast, and like I'm in a vacuum, just being sucked through the air, and when I get to the end of the tunnel, I just hover, and I'm totally coherent, and there's this big, huge, pale blue misty circle to the right of me, and I'm there, and I'm thinking, you know, like what the heck's going on, you know, and I could feel the mist on my body, but then when I look down, I couldn't see my body. I had no body, but I was thinking coherent, totally, you know, and then all of a sudden I was beckoned into this light, this mist, and as I walked into the mist, it started to open up. You know, there was like an opening came up, like the wind was blowing the mist apart, and then there was this. It was all open, like I was in a room.
+Yeah, and so anyway, I'm going through this tunnel, and I get to the end of it, and I'm going really super fast, and like I'm in a vacuum, just being sucked through the air, and when I get to the end of the tunnel, I just hover, and I'm totally coherent, and there's this big, huge, pale blue misty circle to the right of me, and I'm there, and I'm thinking, you know, like what the heck's going on, you know, and I could feel the mist on my body, but then when I look down, I couldn't see my body. I had no body,
+
+[02:20:52] Art Bell:  
+Mm-hmm.
+
+[02:20:53] Caller 22 (Sandy):  
+but I was thinking coherent, totally, you know, and then all of a sudden I was beckoned into this light, this mist, and as I walked into the mist, it started to open up. You know, there was like an opening came up, like the wind was blowing the mist apart, and then there was this. It was all open, like I was in a room.
 
 [02:21:15] Art Bell:  
 Yes.

@@ -79,7 +79,13 @@ You know, Stan, I've got to stop you here for a second. You know what you're des
 Did Al say that? Did he?
 
 [00:17:56] Art Bell:  
-Well, something close to it. In other words, pulsing magnetic fields with RF, rotating RF fields at a certain frequency. Does that sound familiar?
+Well, something close to it. In other words, pulsing magnetic fields with RF, rotating RF fields at a certain frequency.
+
+[00:18:05] Stan Deyo:  
+Yep.
+
+[00:18:07] Art Bell:  
+Does that sound familiar?
 
 [00:18:08] Stan Deyo:  
 Yep, yep, very close. I am familiar with the Philadelphia experiment.
@@ -844,7 +850,7 @@ There are things we haven't even begun to discuss about new money systems and th
 Okay, we're about out of time, Stan. Internet addresses are very difficult. Give it one more time.
 
 [01:21:37] Stan Deyo:  
-All right, Stan Deyo. At sign. That's a little a with a curly it.
+All right, S T A N D E Y O. At sign. That's a little a with a curly around it.
 
 [01:21:45] Art Bell:  
 Right.
@@ -853,7 +859,7 @@ Right.
 I I N E T. Full stop or what do you call it? A period. N E T period A U.
 
 [01:21:59] Art Bell:  
-And that will get emailed to you.
+And that will get email to you.
 
 [01:22:04] Stan Deyo:  
 Yes, probably zillions of emails. But anyway, yes, I'll try to answer them.

@@ -514,10 +514,10 @@ I have a feeling that the first, the outside marks are the first strokes, and th
 Yes. How about a nice late evening stroll down a dark road, sir?
 
 [00:51:50] Caller 10:  
-Just me and Chupa. Nice to see
+Just me and Chupa. Nice talking to you.
 
 [00:51:53] Art Bell:  
-You. Yeah. Take care. Man, I wish I knew what this creature was. The video that I've got is very upsetting. If you saw this, you know, shows the jaw and the teeth, and the teeth. The jaw is sort of prehistoric. It's really weird, and the teeth are long. And I'm going to try to snap a single photograph out of that. I may be able to. I'll do the best I can. Unfortunately, again, though, it was in six-hour mode, and the six-hour mode is good for audio, but it sure isn't much for video. West of the Rockies, you're on the air. Hi.
+Yeah. Take care. Man, I wish I knew what this creature was. The video that I've got is very upsetting. If you saw this, you know, shows the jaw and the teeth, and the teeth. The jaw is sort of prehistoric. It's really weird, and the teeth are long. And I'm going to try to snap a single photograph out of that. I may be able to. I'll do the best I can. Unfortunately, again, though, it was in six-hour mode, and the six-hour mode is good for audio, but it sure isn't much for video. West of the Rockies, you're on the air. Hi.
 
 [00:52:35] Caller 11 (Johnny):  
 Hi, Art. This is Johnny from Hawaii, Kauai, Hawaii.
@@ -1320,10 +1320,10 @@ Mm.
 I'm not saying it doesn't, but most of what it does, it does in response to what we're doing.
 
 [01:35:26] Caller 21 (Tom):  
-Yeah, I agree. I think it is up to us to better this world in whatever way we can, and each person,
+Yeah, I agree. I think it is up to us to better this world in whatever way we can, and...
 
-[01:35:35] Art Bell:  
-One person at a time, sir.
+[01:35:33] Art Bell:  
+Each person, one person at a time, sir.
 
 [01:35:37] Caller 21 (Tom):  
 Right.

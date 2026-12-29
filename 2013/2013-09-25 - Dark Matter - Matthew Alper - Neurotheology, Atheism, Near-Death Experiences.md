@@ -1337,13 +1337,25 @@ Okay, anything, everything, all of it, time, space, why? And again, I believe th
 Actually, The Big Bang necessitates the Maker.
 
 [02:12:10] Matthew Alper:  
-I don't believe that. I believe it necessitates something that we would call nature. That-
+I don't believe that. I believe it necessitates something that we would call nature. That na-
 
 [02:12:15] Art Bell:  
+Well, that's-
+
+[02:12:16] Matthew Alper:  
+All I can say, all I can say is nature exists.
+
+[02:12:17] Art Bell:  
 Okay, that's an opinion. That is an opinion.
 
 [02:12:21] Matthew Alper:  
-Well, not really, because you can't prove that there's a conscious being that oversees nature.
+Well, not really, because you can't prove
+
+[02:12:23] Art Bell:  
+Really?
+
+[02:12:24] Matthew Alper:  
+that there's a- you can't prove that there's a conscious being that oversees nature.
 
 [02:12:30] Art Bell:  
 No, I didn't endeavor to prove that. I simply said you're just stating an opinion. You're not. You're not proving anything. I'm saying that-

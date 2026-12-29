@@ -1010,7 +1010,19 @@ I see
 On a hill.
 
 [01:11:37] Art Bell:  
-Gotcha. So instead of going straight down, you're looking to some degree sideways. Probably that's right. All right.
+Gotcha.
+
+[01:11:38] Glenn Kimball:  
+So, it-
+
+[01:11:39] Art Bell:  
+So instead of going straight down, you're looking to some degree sideways, probably.
+
+[01:11:44] Glenn Kimball:  
+That's right.
+
+[01:11:45] Art Bell:  
+All right.
 
 [01:11:45] Glenn Kimball:  
 And part of the problem, our original problem in finding a site to begin with, was all of our detection equipment was straight down through the earth, and so we had a two-dimensional map.
@@ -2690,13 +2702,7 @@ In terms of publicity.
 No, no, no, no, no. Like the Taliban.
 
 [02:17:34] Glenn Kimball:  
-No, no, no, no, no. All right, come on, man.
-
-[02:17:39] Art Bell:  
-Blow it up
-
-[02:17:40] Glenn Kimball:  
-In terms of publicity.
+No, no, no, no, no. Art, come on, man. Blow it up in terms of publicity.
 
 [02:17:42] Art Bell:  
 Yeah, okay, okay, okay. Wildcard, you're on the air with Glenn Kimball. Hello.

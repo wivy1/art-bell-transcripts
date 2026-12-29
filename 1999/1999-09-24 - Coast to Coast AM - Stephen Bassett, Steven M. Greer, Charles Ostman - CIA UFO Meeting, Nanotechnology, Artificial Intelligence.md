@@ -179,10 +179,10 @@ And I should be replaying those interviews on the radio too that I did with him.
 Hopefully, I sent some links to Keith, including a link to that archive show, and hopefully Keith can get around and get those links up on the front page of the site. But they are they will be at the Paradigm Clock site. They will be at the `x-ppac.org` site, and they're going to be up at CSETI as well. All of this stuff is going to be on these sites. So any one of those three people can go and get up to speed on this. So they didn't do that. Well, they're going to have to do it because the issue is still here. They need to be talking to Anthony Lake. Did you get briefed, Gibbons? Did you get briefed? They need to be talking to the president, or they need to be talking to Joe Lockhart and say, Mister Lockhart, was the president briefed by Laurance Rockefeller?
 
 [00:25:19] Art Bell:  
-Well, and why don't why not just have the press, Stephen, go to Admiral Woolsey and say, Look, did this meeting occur or did it not? I did. It happened.
+Well, and why don't why not just have the press, Stephen, go to Admiral Woolsey and say, Look, did this meeting occur or did it not?
 
-[00:25:30] Steven M. Greer:  
-The letter states that it happened.
+[00:25:29] Steven M. Greer:  
+He admitted it happened. The letter states that it happened.
 
 [00:25:32] Stephen Bassett:  
 He confirmed the meeting.
@@ -259,10 +259,10 @@ Well, look, I'm not the president, the CIA director. I'm a civilian who has done
 All right, Mr. Bassett. Now that Monica is history, more or less, what makes you think a flood of calls to the White House will get action from the president when we've not had it?
 
 [00:37:07] Stephen Bassett:  
-The political press is primed. They, you know, since 1998, that show. One of the things that's happened is we have bugged them. They have been shoved this material. They have it. Nightline has it. Twenty has it. ABC, NBC, they all have this. But they're sitting there trying to decide what do we want to do. They are primed and ready to go, and there's nothing to distract them. Let me give you an idea of some of the things in play. What X-PPAC is doing, right? And again, all this stuff is at the X-PPAC site. You can find all this at the X-PPAC website, `x-ppac.org`. A concerted effort is being put together right now, has been for about 30 days, to hold a press conference, a major press conference in the main ballroom of the National Press Club in downtown Washington, in which five PhDs, three American astronauts, a former high-level official in NASA, are going to completely lay out the witness issue, the congressional hearing demands, as well as all of the political initiatives in play, in front of what will I guarantee be a packed ballroom of press, and make it absolutely impossible for them to dodge that issue. Very close to
+The political press is primed. They, you know, since 1998, that show. One of the things that's happened is we have bugged them. They have been shoved this material. They have it. Nightline has it. Twenty has it. ABC, NBC, they all have this. But they're sitting there trying to decide what do we want to do. They are primed and ready to go, and there's nothing to distract them. Let me give you an idea of some of the things in play. What X-PPAC is doing, right? And again, all this stuff is at the X-PPAC site. You can find all this at the X-PPAC website, `x-ppac.org`. A concerted effort is being put together right now, has been for about 30 days, to hold a press conference, a major press conference in the main ballroom of the National Press Club in downtown Washington, in which five PhDs, three American astronauts, a former high-level official in NASA, are going to completely lay out the witness issue, the congressional hearing demands, as well as all of the political initiatives in play, in front of what will I guarantee be a packed ballroom of press, and make it absolutely impossible for them to dodge that issue. Very close to putting that together.
 
 [00:38:11] Art Bell:  
-Stephen. What are the both? Do you think of the idea of say having Dr. Greer and ex Director Woolsey on? Oh, I don't know, Nightline, Larry King here, wherever together.
+What are- what are- what- all right, Stephen. What- what do the both of you think of the idea of, say, having Dr. Greer and ex-Director Woolsey on, oh, I don't know, Nightline, Larry King, here, wherever, together?
 
 [00:38:24] Stephen Bassett:  
 I'm sure that Doctor Greer will be happy to attend.
@@ -457,13 +457,25 @@ Well, these are buzzwords, but let me see if I can back in here just a little bi
 It's not thinking yet.
 
 [00:55:45] Charles Ostman:  
-Well, actually, it depends on the definition. I'm not trying to be Clintonesque here, but let me see if I can give you some insight. In the world that I spend a lot of my time is in the world of so-called evolvable systems. But I have to emphasize the word system, and here's where the rub might be. For instance, I go to this conference every year called Hot Chips. It's held here in Stanford. It's kind of where all the major chips, hot chips. I'm not chips. That's right. The conference. It's a fun.
+Well, actually, it depends on the definition. I'm not trying to be Clintonesque here, but let me see if I can give you some insight. In the world that I spend a lot of my time is in the world of so-called evolvable systems. But I have to emphasize the word system, and here's where the rub might be. For instance, I go to this conference every year called Hot Chips. It's held here in Stanford. It's kind of where all the major-
+
+[00:56:06] Art Bell:  
+That's Hot Chips.
+
+[00:56:07] Charles Ostman:  
+Hot Chips. I'm not kidding.
+
+[00:56:08] Art Bell:  
+Chips, right?
+
+[00:56:08] Charles Ostman:  
+That's the name of the conference. It's a fun event.
 
 [00:56:09] Art Bell:  
-I just wanted to get the pronunciation correct.
+I just wanted to get the pronunciation correct. Chips.
 
-[00:56:11] Charles Ostman:  
-Chips, chips, as in computer chips.
+[00:56:12] Charles Ostman:  
+Chips, as in computer chips.
 
 [00:56:13] Art Bell:  
 Thank you.
@@ -1403,7 +1415,7 @@ Yeah, that's right. So if we've got our little coal into diamond machine, oh, De
 Well, let me give you a. And that was a great question, by the way. Thank you for the person asked the question. Michael, I believe his name was. Here's a little vision of that philosophy. Back in the late '50s, there was a great film of it. It's called The Forbidden Planet. You might know about it.
 
 [02:15:56] Art Bell:  
-All right, of course I know.
+All right, of course I know. I love that movie.
 
 [02:15:58] Charles Ostman:  
 Okay, well, I mean, I've seen it a hundred times. It's one of my favorite movies. Why was so interesting? It was the first version of nanotech introduced to the public. What really happened there on this mythical planet? There was a civilization called the Krell.

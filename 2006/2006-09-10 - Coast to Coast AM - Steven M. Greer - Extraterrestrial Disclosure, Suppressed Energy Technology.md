@@ -62,10 +62,10 @@ Well, not necessarily so. The aircraft that was supposed to strike Los Angeles e
 Good Lord.
 
 [00:25:05] Caller 1 (Suleiman):  
-Yes.
+Yes. Good Lord.
 
 [00:25:05] Art Bell:  
-Good Lord. All right. Well, that's duly registered. I'm curious. You say that they backed away from going ahead and reporting this because of something you had said. They were sent out the previous evening, which was what?
+All right. Well, that's duly registered. I'm curious. You say that they backed away from going ahead and reporting this because of something you had said. They were sent out the previous evening, which was what?
 
 [00:25:19] Caller 1 (Suleiman):  
 No. They would not allow me on September the 10th. If any of your listeners want to check on this and to document.
@@ -356,14 +356,26 @@ Yes, I do.
 [00:59:15] Art Bell:  
 One or multiple?
 
-[00:59:16] Steven M. Greer:  
-No, no, no. This is a -
+[00:59:15] Steven M. Greer:  
+And this, this is really a sad-
+
+[00:59:16] Art Bell:  
+No, no, no.
+
+[00:59:17] Steven M. Greer:  
+This is a very-
 
 [00:59:17] Art Bell:  
 Is it one or multiple? I'm sorry, Doctor. One or multiple?
 
 [00:59:20] Steven M. Greer:  
-Multiple sources, multiple people I know who have had these conversations with Neil Armstrong. I will also say that a close associate of Buzz Aldrin, I will not say who it is, but it's someone extremely close to him, has told me personally, face to face, that in fact they did encounter these extraterrestrial vehicles or ETVs, as they were called at the National Security Agency. They weren't called UFOs, only you know the sort of amateur hour calls them that. And this is something that they've had to live with, and it's been an enormous burden, I believe, to these heroes.
+Multiple sources, multiple
+
+[00:59:21] Art Bell:  
+Multiple.
+
+[00:59:21] Steven M. Greer:  
+People I know who have had these conversations with Neil Armstrong. I will also say that a close associate of Buzz Aldrin, I will not say who it is, but it's someone extremely close to him, has told me personally, face to face, that in fact they did encounter these extraterrestrial vehicles or ETVs, as they were called at the National Security Agency. They weren't called UFOs, only you know the sort of amateur hour calls them that. And this is something that they've had to live with, and it's been an enormous burden, I believe, to these heroes.
 
 [00:59:57] Art Bell:  
 All right, hold it right there, Doctor. Doctor Steven Greer. I'm Art Bell from Manila. I'll tell you what. Every time we have Dr. Greer on, he manages to do this-just totally blow me away. He is-he's an emergency room physician. He has every reason in the world, in my opinion, not to be doing what he is doing. It can, from my point of view, only seem harmful to his career. He's making some statements that are, well, pretty outlandish. The latest being, in my opinion, about Neil Armstrong-that the moment he stepped off the lander, he saw alien craft all around him, and he didn't say anything for fear that his family would be killed. Now that-that's an incredible statement, absolutely incredible. And yet, you just heard it here on Coast to Coast AM. More of Doctor Greer in a moment.
@@ -792,13 +804,13 @@ Okay. Go ahead and give out the numbers. A lot of people challenge that way. Do 
 Not right here with me. I'm afraid I'd have to -
 
 [02:26:51] Art Bell:  
-You don't. Okay.
+You don't. Okay. Challenged the other way. All right.
 
 [02:26:52] Steven M. Greer:  
-Challenged the other way.
+That's right. That's right.
 
 [02:26:53] Art Bell:  
-That's right. That's right. No problem. First-time caller line. You're on the air with Dr. Steven Greer.
+No problem. First-time caller line. You're on the air with Dr. Steven Greer.
 
 [02:26:59] Caller 14:  
 Hi, Art.

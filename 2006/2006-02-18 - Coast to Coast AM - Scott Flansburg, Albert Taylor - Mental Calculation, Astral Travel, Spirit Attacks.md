@@ -1474,13 +1474,13 @@ Right.
 That there is a hell. Now, are there? You refer to levels of the astral plane, with all of them, even the lowest, being above this physical plane that we're on.
 
 [01:32:54] Albert Taylor:  
-Right.
+Correct.
 
 [01:32:55] Art Bell:  
 In your view, is hell a myth?
 
 [01:33:00] Albert Taylor:  
-You're breaking me in, right? Aren't you? You know, okay. I'm gonna say this. I personally do not believe in hell, and I'll tell you exactly why.
+You're breaking me in right, aren't you, Art? You know, okay. I'm gonna say this. I personally do not believe in hell, and I'll tell you exactly why I don't.
 
 [01:33:13] Art Bell:  
 Why? Why?
@@ -2590,7 +2590,7 @@ Yeah. Well, I'm wondering if it's the undifferentiated state that we may have al
 Well, if it turns out to be the number nine, I want to know. All right. Well, listen. Thank you very much. Here is a question, and it is, I think, a good one. In the astral plane, Albert, have you met up with? And you've already said you have other entities. In other words, non-human entities. I would think there would be a substantial amount of fear involved in that.
 
 [02:19:14] Albert Taylor:  
-Initially, yes. Yes, I have. There's a host of beings there, like I mentioned earlier. So periodically, you're going to encounter souls.
+Initially, yes. Yes, I have. There's a host of beings there, like I mentioned earlier. So periodically, you're going to encounter souls. That's what I believe they are.
 
 [02:19:26] Art Bell:  
 I mean, is it like walking into the Star Wars bar?

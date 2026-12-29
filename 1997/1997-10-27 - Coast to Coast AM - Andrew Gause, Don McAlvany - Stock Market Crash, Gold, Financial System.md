@@ -32,7 +32,13 @@ Yeah, and this is what I fear the most, Art, is that the Fed in the morning will
 Wow! How can they? Now I'm not a great expert in this area, but how can the Fed call these people and tell them to buy? I mean, don't these investment organizations have to do what their customers tell them to do?
 
 [00:10:43] Andrew Gause:  
-Not at all. If the Fed is willing to monetize stock,
+Not at all.
+
+[00:10:45] Art Bell:  
+What?
+
+[00:10:46] Andrew Gause:  
+If the Fed is willing to monetize stock,
 
 [00:10:49] Art Bell:  
 In other words, buy stock?
@@ -122,7 +128,13 @@ No, it's not. Your feeling was correct. We were in a precarious position. The pr
 That's right. Yes, irrational.
 
 [00:17:28] Andrew Gause:  
-And then he used the other phrase, inevitable inflation. Yes. Because as chairman of the Fed, he understands exactly what's going on out here. That people were doing just as they were in '29. They were borrowing money to buy stocks, and this is not a very healthy sign. It's speculation that's fueled on debt, and certainly as chairman of the Fed, he understands that in order to combat this, he's going to have to raise interest rates. And in a climate like this, raising interest rates would be absolutely throwing gasoline on the fire. So I wouldn't want to be the chairman of the Fed tonight.
+And then he used the other phrase, inevitable inflation.
+
+[00:17:33] Art Bell:  
+Yes.
+
+[00:17:33] Andrew Gause:  
+Because as chairman of the Fed, he understands exactly what's going on out here. That people were doing just as they were in '29. They were borrowing money to buy stocks, and this is not a very healthy sign. It's speculation that's fueled on debt, and certainly as chairman of the Fed, he understands that in order to combat this, he's going to have to raise interest rates. And in a climate like this, raising interest rates would be absolutely throwing gasoline on the fire. So I wouldn't want to be the chairman of the Fed tonight.
 
 [00:17:57] Art Bell:  
 Yeah. All right. Let's talk a little bit about Hong Kong now. The 16.2%. Check me if I'm wrong, but that 16.2% is the loss as of about a half hour ago.
@@ -776,7 +788,13 @@ Well, platinum is good. Diamonds are not fungible, though. You know, a one-carat
 I know why.
 
 [01:13:31] Andrew Gause:  
-It's divisible. It doesn't erode. You can bury it in the ground for 1,000 years and dig it up, and it's still there. One one hundredth of an ounce pieces, a hundred one hundredth of an ounce pieces, are worth exactly the same as a one-ounce piece. So it's divisible. You can take a one-ounce piece of gold and hammer it flat to a thickness that will almost cover half of a football field. It's an absolutely remarkable metal. You can string one ounce into a wire that will reach almost a mile. So, and plus, its industrial uses are limitless, especially in computers. Gold plating is the absolute way to go for conductivity. Oh yes, nothing outproduces or outperforms gold, except maybe platinum. And I would, you know, believe me, if there were legal tender platinum American coins that could be bought. I would recommend people buy those, but unfortunately, in our history, we've only used gold, silver, and copper, and with a little bit of nickel as monetary metals.
+It's divisible. It doesn't erode. You can bury it in the ground for 1,000 years and dig it up, and it's still there. One one hundredth of an ounce pieces, a hundred one hundredth of an ounce pieces, are worth exactly the same as a one-ounce piece. So it's divisible. You can take a one-ounce piece of gold and hammer it flat to a thickness that will almost cover half of a football field. It's an absolutely remarkable metal. You can string one ounce into a wire that will reach almost a mile. So, and plus, its industrial uses are limitless, especially in computers. Gold plating is the absolute way to go for conductivity.
+
+[01:14:08] Art Bell:  
+Oh yes.
+
+[01:14:09] Andrew Gause:  
+Nothing outproduces or outperforms gold, except maybe platinum. And I would, you know, believe me, if there were legal tender platinum American coins that could be bought. I would recommend people buy those, but unfortunately, in our history, we've only used gold, silver, and copper, and with a little bit of nickel as monetary metals.
 
 [01:14:25] Art Bell:  
 All right, West of the Rockies. You're on the air with Andrew Gause. Good morning.

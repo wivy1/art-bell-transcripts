@@ -56,10 +56,16 @@ And don't forget, South America is a major UFO hotspot when it comes to sighting
 No, I don't know about that.
 
 [00:19:36] Caller 1 (Michael):  
-Sure, you heard of Landers, California? Well, the Integratron.
+Sure, you heard of Landers, California?
+
+[00:19:38] Art Bell:  
+Well-
+
+[00:19:39] Caller 1 (Michael):  
+And the Integratron?
 
 [00:19:40] Art Bell:  
-Yes, but then there have been the Integratron. Yes, of course I have. But there have been UFO sightings virtually all over the world in areas where anomalies exist and where they don't. I'm not sure they're related.
+Yes, but then there have been- the Integ- Yes, of course I have. But there have been UFO sightings virtually all over the world in areas where anomalies exist and where they don't. I'm not sure they're related.
 
 [00:19:51] Caller 1 (Michael):  
 Yeah, that's what George Van Tassel talked about when he built his Integratron back in the 1950s. That Landers sits on a magnetic center.

@@ -82,7 +82,13 @@ And
 We just found. But they are they are countries that we have bombed, that we have that have long memories, that have grudges, and remote viewing will be around for a long time if for no other reason than for national security interest.
 
 [00:12:33] Art Bell:  
-Huh. What do you say to somebody who says baloney, new age claptrap? What a bunch of silliness! There is no way to document the kind of success rates that people like yourself claim, I'm throwing the worst at you here. Sure. How do you respond to that?
+Huh. What do you say to somebody who says baloney, new age claptrap? What a bunch of silliness! There is no way to document the kind of success rates that people like yourself claim, I'm throwing the worst at you here.
+
+[00:12:50] Courtney Brown:  
+Sure.
+
+[00:12:50] Art Bell:  
+How do you respond to that?
 
 [00:12:52] Courtney Brown:  
 Well, this is a very common statement. You must understand that it comes from within a species that is genetically designed to be almost blind to the other side of life. In my book, *Cosmic Voyage*, quite literally, as the subtitle says, it is a scientific, scientific discovery of extraterrestrials visiting Earth. But you must understand that much of the scientific community is hampered by the very fact that we are genetically set up, so to speak, to be so blind to that other side of life. I call that side of life, rather than call it the spirit side or the soul side. I use a more generic term, which is basically there's a whole realm of life that we've now discovered on that other side of life. It's the side where we came from, where the soul is. We are, in fact, part of it. I call it the subspace side of life, and that is in fact caught on quite well because it describes a whole arena of existence, and we are in fact composite beings with a physical, you know, blood and flesh and bones.
@@ -181,7 +187,13 @@ Under the normal laws of three-plus-one-dimensional physics, it is not possible 
 Yes.
 
 [00:27:26] Courtney Brown:  
-And the hypothesis is if there is a soul that is fundamentally non-physical, but exists as real as the hand, as the foot, as anything else. Yes. If there is a soul that is fundamentally non-physical, then it should be able to do things such as know things, perceive things that the physical body cannot do, and so you give it a test. You develop and use these remote viewing procedures, and in fact, you find out that you have to reject the null hypothesis, which is that there is no soul. You have to accept the alternative hypothesis that there is, because you, in fact, are able to do that which the physical body cannot do.
+And the hypothesis is if there is a soul that is fundamentally non-physical, but exists as real as the hand, as the foot, as anything else.
+
+[00:27:35] Art Bell:  
+Yes.
+
+[00:27:35] Courtney Brown:  
+If there is a soul that is fundamentally non-physical, then it should be able to do things such as know things, perceive things that the physical body cannot do, and so you give it a test. You develop and use these remote viewing procedures, and in fact, you find out that you have to reject the null hypothesis, which is that there is no soul. You have to accept the alternative hypothesis that there is, because you, in fact, are able to do that which the physical body cannot do.
 
 [00:28:08] Art Bell:  
 Well,
@@ -201,7 +213,13 @@ Well, just the fact of being able to remote view does not do that.
 Right. But right.
 
 [00:29:57] Courtney Brown:  
-Having remote viewed both myself and remote and having you know we've had over 30 students here at the Farsight Institute, that's F A R S I G H T, like seeing far onward. Yes. We've had over 30 students, and the military itself trained 19 remote viewers. Having had these remote viewers operational, we now know that in fact we've perceived all sorts of things that it's clear as could be that we do not die. It's not just the existence of the ability to remote view and to train it; it's the fact that we have once gotten that exist, gotten that ability, trained ourselves, used it to perceive before our own birth, after our physical death, we have perceived things that deeply go into the realm of the non-physical.
+Having remote viewed both myself and remote and having you know we've had over 30 students here at the Farsight Institute, that's F A R S I G H T, like seeing far onward.
+
+[00:30:08] Art Bell:  
+Uh-huh. Yes.
+
+[00:30:09] Courtney Brown:  
+We've had over 30 students, and the military itself trained 19 remote viewers. Having had these remote viewers operational, we now know that in fact we've perceived all sorts of things that it's clear as could be that we do not die. It's not just the existence of the ability to remote view and to train it; it's the fact that we have once gotten that exist, gotten that ability, trained ourselves, used it to perceive before our own birth, after our physical death, we have perceived things that deeply go into the realm of the non-physical.
 
 Mind you, that everything that I've talked about with remote viewing was originally developed, and in training is always done with verifiable targets, physical, hard target that you can verify. So when you use these exact same procedures, that you get extraordinarily accurate, great accuracy with, on the more difficult targets, more esoteric targets, things dealing with the realm of life after death and so on, we get very, very good, reliable types of information because using those same procedures that are sufficiently accurate to risk men and women's lives on the battlefield for, you can then use those procedures answer other questions that are more global.
 
@@ -429,7 +447,13 @@ Right now, what we, what I did was I had when I wrote Cosmic Voyage, a scientifi
 I'll bet. I'll bet.
 
 [00:59:04] Courtney Brown:  
-And they are the lawyers of Penguin, hired guns. Sure. And there was a conference call, and they said, "Dr. Brown, we have one last thing. You described to us your procedure, what you went through to get training from some of these military guys. Well, there aren't many of them out there, and you know, some your what you had to go through was was something that may be difficult for a lot of people to go through in terms of finding them and getting the things going. At least at the time that I was doing this, right? It was very difficult for me to finally get the training, but I finally got it, and and they said, and the people that are available for training don't do it the way you would suggest it to be done. Now, the whole thing about science is replicability. That's the fundamental characteristic of science. If you've got something going on in a laboratory, you've got to be able to replicate it
+And they are the lawyers of Penguin, hired guns.
+
+[00:59:07] Art Bell:  
+Sure.
+
+[00:59:07] Courtney Brown:  
+And there was a conference call, and they said, "Dr. Brown, we have one last thing. You described to us your procedure, what you went through to get training from some of these military guys. Well, there aren't many of them out there, and you know, some your what you had to go through was was something that may be difficult for a lot of people to go through in terms of finding them and getting the things going. At least at the time that I was doing this, right? It was very difficult for me to finally get the training, but I finally got it, and and they said, and the people that are available for training don't do it the way you would suggest it to be done. Now, the whole thing about science is replicability. That's the fundamental characteristic of science. If you've got something going on in a laboratory, you've got to be able to replicate it
 
 [00:59:59] Art Bell:  
 Elsewhere, absolutely,
@@ -903,7 +927,19 @@ So the answer is they are after them.
 Well, they haven't gone after the homepage again for that particular for that group that controls the Moping homepage. And the best information I've got so far is that they basically abandoned the attempt to go after anybody.
 
 [01:42:15] Art Bell:  
-Doctor, two fast questions, if I might. Sure. One, could ghosts or what we think of as ghosts actually be remote viewers?
+Doctor, two fast questions,
+
+[01:42:18] Courtney Brown:  
+Okay.
+
+[01:42:18] Art Bell:  
+if I might.
+
+[01:42:19] Courtney Brown:  
+Sure.
+
+[01:42:19] Art Bell:  
+One, could ghosts or what we think of as ghosts actually be remote viewers?
 
 [01:42:28] Courtney Brown:  
 Actually, actually, that you could they could be misperceived as remote viewers. The point is that ghosts are just people without physical bodies, and you know a remote viewer, their the consciousness, the presence of the remote viewer, can be perceived by a very sensitive person. No, normally humans, 99% of the time plus, are not aware that you're remote viewing them. No, that is not the same with ETs. Most ETs, like Greys and others, they know from the get-go that you're going. You're coming before you're even going there.
@@ -960,16 +996,28 @@ Sure.
 You have not yet targeted Flight 800, have you?
 
 [01:45:11] Courtney Brown:  
-No, we haven't. And one thing we do know about remote viewers is you can perceive virtually anything, but you only know what you've looked at. It's like a closet. Sure. Unless you've looked inside the closet, you simply don't know what's there. So with the regard to Flight 800, it'll be a great target for the future, but we haven't assigned that to anyone yet. Are
+No, we haven't. And one thing we do know about remote viewers is you can perceive virtually anything, but you only know what you've looked at. It's like a closet.
+
+[01:45:19] Art Bell:  
+Sure.
+
+[01:45:19] Courtney Brown:  
+Unless you've looked inside the closet, you simply don't know what's there. So with regard to Flight 800, it'll be a great target for the future, but we haven't assigned that to anyone yet.
 
 [01:45:30] Art Bell:  
-You going to do that?
+Are you going to do that?
 
 [01:45:31] Courtney Brown:  
 Oh, sure. When they least expect it, when they're absolutely convinced the next target will be the Eiffel Tower, that's when we'll snap it to them.
 
 [01:45:42] Art Bell:  
-Just a quick answer, if you would. Sure. If you have a group targeting, say, flight 800,
+Just a quick answer, if you would.
+
+[01:45:44] Courtney Brown:  
+Sure.
+
+[01:45:45] Art Bell:  
+If you have a group targeting, say, flight 800,
 
 [01:45:49] Courtney Brown:  
 Right?
@@ -1599,7 +1647,13 @@ Well, once again, here I am. My guest is Professor Courtney Brown, and oh my, wh
 Back now to Professor Brown. Professor, suppose somebody were to go to New Mexico with big digging equipment and explosives and test your your your your theory.
 
 [02:44:30] Courtney Brown:  
-Well, let's hope that doesn't happen. You know, if there was actually an attempt to physically extract the Martian base, hopefully the government would get involved. Besides, it is a national park, so that wouldn't be allowed. You see, a national park is a perfect place for such a situation. That's true. There's not many people. It's a low density state. The national park. The only thing they have to worry about is backpackers. Understand that the Martians have a technological ability that's not very far away for us, even figuring out the ETs. Both Greys. By the way, we've gone four hours and we haven't even begun to talk about the Greys. You won't believe their story. They have an extraordinary, interesting story.
+Well, let's hope that doesn't happen. You know, if there was actually an attempt to physically extract the Martian base, hopefully the government would get involved. Besides, it is a national park, so that wouldn't be allowed. You see, a national park is a perfect place for such a situation.
+
+[02:44:46] Art Bell:  
+That's true.
+
+[02:44:46] Courtney Brown:  
+There's not many people. It's a low density state. The national park. The only thing they have to worry about is backpackers. Understand that the Martians have a technological ability that's not very far away for us, even figuring out the ETs. Both Greys. By the way, we've gone four hours and we haven't even begun to talk about the Greys. You won't believe their story. They have an extraordinary, interesting story.
 
 [02:45:09] Art Bell:  
 It's right on my list.

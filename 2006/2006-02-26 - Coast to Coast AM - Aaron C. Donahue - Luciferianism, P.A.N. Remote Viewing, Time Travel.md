@@ -971,7 +971,13 @@ And the thing that will make this happen is the time machine. The time machine i
 It's going to be well. You have the plans for it, or did I just hear you say a moment ago that you have built it?
 
 [01:12:25] Aaron C. Donahue:  
-There are both plans. A prototype right now is being explored. There are two plans. One involves human DNA and a light switching mechanism, and you have you also have a neural net using computer systems, and they're set in separate areas all over the world, and they can be all over the United States as well. Right now, we have people working on the neural net. There's a problem with technology. It's being developed as I'm talking to you now, and by the way, I'm funding right now. This is coming out of my pocket. I'm funding research into two areas. One, this light switching mechanism, which is a photonics problem. Photonics experts are dealing, and nanotechnologists. This is their problem. These are the engineers. These are the people who specialize in areas that will help make this happen quickly. We have the technology right now, today, to make it happen. What we do is we take human DNA and we use a light switching mechanism. Now, this is so efficient. What we're doing is we're measuring the difference when these samples of genetic material match resonance with one another in different locations. Yes. We can measure the difference by stimulating them, and I'm not going to give the secret out here on air. I can't do it. Won't do it. But there's a way to stimulate this.
+There are both plans. A prototype right now is being explored. There are two plans. One involves human DNA and a light switching mechanism, and you have you also have a neural net using computer systems, and they're set in separate areas all over the world, and they can be all over the United States as well. Right now, we have people working on the neural net. There's a problem with technology. It's being developed as I'm talking to you now, and by the way, I'm funding right now. This is coming out of my pocket. I'm funding research into two areas. One, this light switching mechanism, which is a photonics problem. Photonics experts are dealing, and nanotechnologists. This is their problem. These are the engineers. These are the people who specialize in areas that will help make this happen quickly. We have the technology right now, today, to make it happen. What we do is we take human DNA and we use a light switching mechanism. Now, this is so efficient. What we're doing is we're measuring the difference when these samples of genetic material match resonance with one another in different locations.
+
+[01:13:45] Art Bell:  
+Yes.
+
+[01:13:45] Aaron C. Donahue:  
+We can measure the difference by stimulating them, and I'm not going to give the secret out here on air. I can't do it. Won't do it. But there's a way to stimulate this.
 
 [01:13:56] Art Bell:  
 All right. Are you saying this is going to allow for actual physical transportation into the past or the future or what?
@@ -1580,7 +1586,13 @@ All right.
 And I just wanted to say that when I first heard about remote viewing and I heard Ed Dames speaking, I got very excited. And I,
 
 [01:56:18] Art Bell:  
-Where'd you go? Oh no! Oh, there you are. Okay, go ahead, ma'am. I'm sorry.
+Where'd you go?
+
+[01:56:19] Aaron C. Donahue:  
+Oh no!
+
+[01:56:19] Art Bell:  
+Oh, there you are. Okay, go ahead, ma'am. I'm sorry.
 
 [01:56:22] Caller 10 (Fargo):  
 Hi. Did did did you just hear me before?
@@ -1712,7 +1724,13 @@ Yes, and the one thing I want to say, by the way, that's odd. You would say that
 No, because he's already gone. So dinosaurs out of the blue.
 
 [02:04:24] Aaron C. Donahue:  
-I was just thinking the same thing. They connected with me. How odd that! It's very odd. Really? Well, now the thing about the dinosaur is this: I really wanted to tell people, and I forgot to say that during the show. So, thank you, sir. Which was, look, when you're looking at all this extinction that happened at the end of the Crustation Period and so on, there are species that survived immense, immense changes on the Earth through the end of the Crustation Period. Through all, it survived. Those same species are dying today. So, if you want to put things into perspectives, how different the planet is today in terms of echo death and destruction because of man-made conditions. It could be nothing else. You have species that survived amazing calamity at the end of the Crustation Period that are now going extinct.
+I was just thinking the same thing. They connected with me. How odd that! It's very odd.
+
+[02:04:28] Art Bell:  
+Really?
+
+[02:04:28] Aaron C. Donahue:  
+Well, now the thing about the dinosaur is this: I really wanted to tell people, and I forgot to say that during the show. So, thank you, sir. Which was, look, when you're looking at all this extinction that happened at the end of the Crustation Period and so on, there are species that survived immense, immense changes on the Earth through the end of the Crustation Period. Through all, it survived. Those same species are dying today. So, if you want to put things into perspectives, how different the planet is today in terms of echo death and destruction because of man-made conditions. It could be nothing else. You have species that survived amazing calamity at the end of the Crustation Period that are now going extinct.
 
 [02:05:12] Art Bell:  
 Okay, international line, you're on the air with Aaron Donahue. Good morning.

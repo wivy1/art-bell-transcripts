@@ -591,7 +591,19 @@ Edward Gunn. Edward Gunn, spelled with two N's. And asked him for exotic poisons
 Jack, what inspired you to play such dangerous games? And look, they were dangerous games. Let's not make any mistake about it.
 
 [01:05:31] Jack Anderson:  
-Yeah, you could. You're right about that, Art. They are very dangerous games. The people will do for power. Oh, they won't even do for money.
+Yeah, they-
+
+[01:05:32] Art Bell:  
+You could have been-
+
+[01:05:32] Jack Anderson:  
+You're right about that, Art. They are very dangerous games. The people will do for power-
+
+[01:05:38] Art Bell:  
+Oh, sure.
+
+[01:05:39] Jack Anderson:  
+They won't even do for money.
 
 [01:05:40] Art Bell:  
 That's right.
@@ -600,10 +612,10 @@ That's right.
 And the stories I was writing affected people in power, determined whether they stayed in power or didn't stay in power.
 
 [01:05:57] Art Bell:  
-Yeah, power is more important than money, isn't it?
+Yeah, power is more important than money, isn't it? Because people-
 
 [01:05:59] Jack Anderson:  
-Because Nixon had every government agency on my tail. Everyone that had a law enforcement crew.
+Nixon had every government agency on my tail. Everyone that had a law enforcement crew.
 
 [01:06:11] Art Bell:  
 Story was Nixon.

@@ -716,7 +716,19 @@ The fears, I think, are a natural thing. My God, for anybody who likes to be in 
 Right?
 
 [01:17:28] Art Bell:  
-To yield control completely, to allow this paralyzed, and then you hear this loud buzzing sound. Right, I've gone there, believe me. But it is so frightening. There's no way that I can let go of it. I intentionally yank myself back from it. Usually, I startle myself, and I'm back. Thank goodness. And I'm scared.
+To yield control completely, to allow this paralyzed, and then you hear this loud buzzing sound. Right, I've gone there, believe me. But it is so frightening. There's no way that I can let go of it. I intentionally yank myself back from it. Usually, I startle myself,
+
+[01:17:48] J. Timothy Green:  
+Uh-huh.
+
+[01:17:49] Art Bell:  
+And I'm back. Thank goodness. And I'm-
+
+[01:17:52] J. Timothy Green:  
+See, if you could do-
+
+[01:17:52] Art Bell:  
+And it scares me.
 
 [01:17:53] J. Timothy Green:  
 If you could do some work around that fear and relax and allow yourself to have the experience once, you would that would really get you over that fear. For instance, the other thing that happens to many people, and this is what really kept me for a long time from having the experience, is a belief system. I believed that other people had these experiences, but I didn't believe it would ever happen to me, and it wasn't until I started having lucid dreams and out-of-body experiences that, in retrospect, I was able to see how much that belief system was interfering with me being able to actually have the experience.
@@ -848,7 +860,13 @@ All right, Dr. Green, welcome back again.
 Thank you.
 
 [01:32:32] Art Bell:  
-I want to roll through this one more time because while I do understand NDEs, I've talked to and interviewed so many people, and I think I understand OBEs. This lucid dreaming I don't understand as well. Now, this means you're asleep, you're having a dream, correct? And somehow you're able to bring yourself to a state of you said full consciousness in the middle of the dream and continue the dream.
+I want to roll through this one more time because while I do understand NDEs, I've talked to and interviewed so many people, and I think I understand OBEs. This lucid dreaming I don't understand as well. Now, this means you're asleep, you're having a dream.
+
+[01:32:54] J. Timothy Green:  
+Correct.
+
+[01:32:55] Art Bell:  
+And somehow you're able to bring yourself to a state of you said full consciousness in the middle of the dream and continue the dream.
 
 [01:33:04] J. Timothy Green:  
 Correct. And actually, there was there were reports for literally hundreds of years of this phenomenon, and no one was able to prove it until the late 1970s. Two researchers, Alan Worsley in England and Stephen LaBerge at Stanford were both able to prove that you can both be asleep and conscious at the same time. And the way they were able to do that was they put people in a sleep lab,
@@ -1214,7 +1232,13 @@ Exactly.
 And I would have to say yes, because he's
 
 [02:01:05] Art Bell:  
-That's what he did. I mean, as a matter of fact, they're using a lot of his readings. He called them readings in modern day treatments with quite a bit of success. But he was able to go into this altered state,
+That's what he did. I mean, as a matter of fact, they're using a lot of his readings. He called them readings.
+
+[02:01:13] J. Timothy Green:  
+Uh-huh.
+
+[02:01:14] Art Bell:  
+In modern day treatments with quite a bit of success. But he was able to go into this altered state,
 
 [02:01:20] J. Timothy Green:  
 Correct.
@@ -1946,7 +1970,13 @@ And you cut off their air.
 Oh, I see. Okay.
 
 [02:51:06] Caller 11:  
-And it did something in my neck because I have neck problems since then. But I was in like a blue room talking to an old man, and it was like the language was just pure intention, and that became my whole reality. So when I woke up in the morning not in the morning but laying there, I looked up at my boyfriend, and I had no idea who he was. And this is a person I was completely in love with. And then slowly my memory started coming back. And from what I remember about it, I didn't have no like heavenly experience like a lot of people do, or I actually had an ex that described a hellish experience. But what I was wondering is, since then I've become more into Wicca and stuff like that. If your kind of people have seen people that are more into the nature religions have more things that go along with their own religion source, or if they often see like only things.
+And it did something in my neck because I have neck problems since then. But I was in like a blue room talking to an old man, and it was like the language was just pure intention, and that became my whole reality. So when I woke up in the morning not in the morning but laying there, I looked up at my boyfriend, and I had no idea who he was. And this is a person I was completely in love with.
+
+[02:51:29] J. Timothy Green:  
+Uh-huh.
+
+[02:51:31] Caller 11:  
+And then slowly my memory started coming back. And from what I remember about it, I didn't have no like heavenly experience like a lot of people do, or I actually had an ex that described a hellish experience. But what I was wondering is, since then I've become more into Wicca and stuff like that. If your kind of people have seen people that are more into the nature religions have more things that go along with their own religion source, or if they often see like only things.
 
 [02:51:59] Art Bell:  
 That's kind of interesting. In other words, she moved toward Wicca after the experience, a more nature-oriented worship.

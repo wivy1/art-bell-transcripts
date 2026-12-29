@@ -1138,7 +1138,13 @@ He said if we ask the president to resign and he resigns, that Al Gore ought to 
 Oh yeah. Well, I suppose I can dream. Yeah, and I'm really happy that I was able to take the pictures of Tom Foley and Jim Sasser off my dartboard. And I'm looking forward to the day where I can take Clinton off as well.
 
 [01:17:09] Art Bell:  
-All right, my friend. Thank you. You know, I have been surprised at the revival of Tony Coelho. He has been revived as a Democrat strategist. Although I must say, he was one of those responsible for strategy prior to this election, going into this election, I saw him interviewed in a number of places, and maybe Mr. Coelho's a revival is going to be brief indeed. Because if it was his strategy, well, I really need not say any more. On the wild card line, you're on the air. Hello.
+All right, my friend. Thank you.
+
+[01:17:11] Caller 18:  
+Okay, bye.
+
+[01:17:12] Art Bell:  
+You know, I have been surprised at the revival of Tony Coelho. He has been revived as a Democrat strategist. Although I must say, he was one of those responsible for strategy prior to this election, going into this election, I saw him interviewed in a number of places, and maybe Mr. Coelho's a revival is going to be brief indeed. Because if it was his strategy, well, I really need not say any more. On the wild card line, you're on the air. Hello.
 
 [01:17:44] Caller 19:  
 Yes, Art.
