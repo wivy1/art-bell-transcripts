@@ -170,7 +170,13 @@ Yeah, we're still trying to figure it out. And I mean, looking at it with Photos
 Have you run this by any experts yet? Have you submitted this to MUFON and you know all the people who would inspect this sort of thing? What have you done?
 
 [00:27:16] Carl Lynch:  
-Well, there's someone from Lockheed Martin that's looking into it. That he's supposed to be checking the FAA records to see if there's any reports of unusual craft. So I'm waiting for that. Other than that, no, I haven't submitted it to any experts.
+Well, there's someone from Lockheed Martin that's looking into it.
+
+[00:27:22] Art Bell:  
+Huh.
+
+[00:27:23] Carl Lynch:  
+That's- he's supposed to be checking the FAA records to see if there was any, any reports of unusual craft. So I'm waiting for that. Other than that, no, I haven't submitted it to any experts.
 
 [00:27:37] Art Bell:  
 Uh huh. Well, you have now.
@@ -1409,7 +1415,19 @@ Yeah.
 You know, because we have occupied some very strange life forms. We are still intelligent beings. This is particularly true of Aquarians, by the way. Almost every Aquarian I know or have ever worked with is having very strong influences from alien lives.
 
 [01:29:07] Art Bell:  
-Okay. Well, this is obviously going to be out of your direct field, but I do an awful lot of programs on ghosts, apparitions, all the rest of that. Would you imagine, Bryan, that these manifestations could be souls that are in between incarnations? Is would that be a good guess?
+Okay. Well, this is obviously going to be out of your direct field, but I do an awful lot of programs on, on ghosts, apparitions,
+
+[01:29:17] Bryan Jameison:  
+Right.
+
+[01:29:17] Art Bell:  
+All the rest of that. Would you imagine, Bryan, that these, these manifestations could be souls that are in between incarnations?
+
+[01:29:33] Bryan Jameison:  
+Sure.
+
+[01:29:33] Art Bell:  
+Is it- would that be a good guess?
 
 [01:29:35] Bryan Jameison:  
 Very good guess. A lot of times you'll find souls that are just attached. You know, they just are attached to things, place where they live, their rose bushes, whatever. They don't want to leave them, so they'll just stay there. Then you've got other souls that will stick around, waiting until the kids are grown, you know, or that their husband or somebody finds a replacement. A lot of times, disincarnated souls will arrange a replacement of themselves in their widow or widows widow's life. They'll do a little finagling, if you will, to get these people together and to replace themselves. So you find that also.
@@ -1715,7 +1733,13 @@ Yes.
 I know them well. Okay. And all I can say is, you know, maybe they should become better informed.
 
 [01:47:12] Art Bell:  
-In your opinion, is hypnosis with regard to regression not any? Does it not improve the accuracy of the rendition or improve any aspect of it? I mean, you moved away from hypnosis and you did it very quickly years ago. Why?
+In your opinion, is hypnosis with regard to regression not any- does it not improve the accuracy of the rendition or improve any aspect of it? I mean, you've moved away from hypnosis,
+
+[01:47:32] Bryan Jameison:  
+Yeah.
+
+[01:47:32] Art Bell:  
+And you did it very quickly years ago. Why?
 
 [01:47:35] Bryan Jameison:  
 Because I didn't like the responsibility of making decisions for people. In other words, if you're going to go to the guillotine today, I'd much rather you make that decision than me make it for you. So you're always coming from informed consent. So you're deciding what you're going to get into, rather than me deciding.
@@ -1727,10 +1751,10 @@ That's very interesting.
 Yeah. Whoever wrote from Florida really should go back to his Bible and read it a little more thoroughly, because there are definite indications that Jesus believed in reincarnation. As a matter of fact, he could not have been the Messiah if there was no such thing as reincarnation, and that's something most Christians are totally unaware of.
 
 [01:48:17] Art Bell:  
-Well, well, you know, but most Christians don't believe or have not been told that they will arise as did Christ.
+Well, well, yeah, but most, most Christians don't believe or have not been told that they will arise as, as did Christ. Right?
 
 [01:48:30] Bryan Jameison:  
-Right. That's true. That's true. But you know, the whole that's the whole idea of the resurrection of the dead, for one thing. And I was told a long time ago that Jesus said what he meant, okay, and meant what he said.
+That's true. That's true. But you know, the whole that's the whole idea of the resurrection of the dead, for one thing. And I was told a long time ago that Jesus said what he meant, okay, and meant what he said.
 
 [01:48:45] Art Bell:  
 Yep.

@@ -131,13 +131,19 @@ It was very funny. I remember that clearly, and it almost like they tried to tur
 Yeah.
 
 [00:14:02] Mark Burnett:  
-And when the mountain became too steep, I changed the elevation of the mountain just to make it work better. And they actually were calling me Christof, which was the name of the character in the Truman Show in the control room.
+And when the mountain became too steep, I changed the elevation of the mountain just to make it work better. And they actually were calling me Christof, which was the name of the character in the Truman Show in the control room. Very funny.
 
-[00:14:15] Art Bell:  
-Very funny. And do you at times, be honest, feel a little like that character?
+[00:14:17] Art Bell:  
+And do you at times, be honest, feel a little like that character?
 
 [00:14:28] Mark Burnett:  
-A little sometimes. No, I can understand that. But the funny thing is, I don't need to be. People really are that interesting in and of their own right. And if you put enough of a goal ahead of them, give them a group dynamic to overcome, such as the Eco-Challenge, they will have a meltdown. And it's so much more believable when rational, logical people have that meltdown, have that social interaction, and argue, cry, laugh. It's much more believable. Putting truly crazy people in the situation would be unbelievable, and you wouldn't buy it. It would seem like overacting. Remember, no one here is acting. But if you tried to cast for that behavior, it would seem fake.
+A little sometimes. No, I can understand that. But the funny thing is, I don't need to be. People really are that interesting.
+
+[00:14:38] Art Bell:  
+Uh-huh.
+
+[00:14:39] Mark Burnett:  
+In and of their own right. And if you put enough of a goal ahead of them, give them a group dynamic to overcome, such as the Eco-Challenge, they will have a meltdown. And it's so much more believable when rational, logical people have that meltdown, have that social interaction, and argue, cry, laugh. It's much more believable. Putting truly crazy people in the situation would be unbelievable, and you wouldn't buy it. It would seem like overacting. Remember, no one here is acting. But if you tried to cast for that behavior, it would seem fake.
 
 [00:15:17] Art Bell:  
 Well, I you know I notice that whether it's Survivor and the interview on CBS the next day, which is not really the next day, or whether it's Eco-Challenge and the people who, you know, they leave like saying never again. But everybody, the Survivor people, everybody, given a chance, almost every single one of them, save one lately, I suppose, has said, "Oh my God, yes, I do it in a second. I do it again," and they do. They keep coming back to do it again and again, don't they?
@@ -233,7 +239,19 @@ Yes, it does. Yeah, even coming in the top five pretty much qualifies. It will i
 Has there ever been a close incident to somebody, either you know, getting mortally wounded in some way? How close has it come?
 
 [00:19:41] Mark Burnett:  
-Very close. In Borneo, the one you mentioned, somebody failed to, you know, pay attention to our instructions, and instead of walking their mountain bike down a jungle track, tried to ride it, thinking they knew better. Went over the handlebars into a tree. I saw that, and were pierced in the lung with a branch, and the lung collapsed. And I landed my helicopter. My doctor, an Australian ADO, was there and had to reinflate this guy's lung right there and then in the mud. And the guy did live. And the guy can't wait to race again. It's a strange one. You know, every year people do get sick. We just finished in Fiji, and the Fiji race will be on television on USA Network in April.
+Very close. In Borneo, the one you mentioned, somebody failed to, you know, pay attention to our instructions, and instead of walking their mountain bike down a jungle track, tried to ride it, thinking they knew better.
+
+[00:19:55] Art Bell:  
+Uh-huh.
+
+[00:19:55] Mark Burnett:  
+Went over the handlebars into a tree.
+
+[00:19:57] Art Bell:  
+I saw that.
+
+[00:19:57] Mark Burnett:  
+And were pierced in the lung with a branch, and the lung collapsed. And I landed my helicopter. My doctor, an Australian ADO, was there and had to reinflate this guy's lung right there and then in the mud. And the guy did live. And the guy can't wait to race again. It's a strange one. You know, every year people do get sick. We just finished in Fiji, and the Fiji race will be on television on USA Network in April.
 
 [00:20:29] Art Bell:  
 I've heard it's on the way.
@@ -503,7 +521,13 @@ Correct.
 That's interesting. Do you think reality TV is a phase that, like I suppose, everything else eventually will pass?
 
 [00:40:44] Mark Burnett:  
-No, I think that storytelling is what matters, and whether it's unscripted drama, which is what Survivor is, or whether it is comedy or drama or even news these days, it all has an entertainment storytelling value to it. And if you can tell good stories and have high production values, you stand on TV. The audience don't really care whether it's scripted or not; they just care whether it's interesting and whether it's compelling, and that's what matters. So unscripted fare is here to stay. It's just about executing it and making it really, really good.
+No, I think that storytelling is what matters, and whether it's unscripted drama, which is what Survivor is, or whether it is comedy or drama,
+
+[00:40:56] Art Bell:  
+Mm-hmm.
+
+[00:40:57] Mark Burnett:  
+Or even news these days, it all has an entertainment storytelling value to it. And if you can tell good stories and have high production values, you stand on TV. The audience don't really care whether it's scripted or not; they just care whether it's interesting and whether it's compelling, and that's what matters. So unscripted fare is here to stay. It's just about executing it and making it really, really good.
 
 [00:41:21] Art Bell:  
 Well, what about the pushing of the envelope part of it, though? I mean, we've got you know shows like Fear Factor now, and it gets wilder and wilder and wilder, and that's going to be on some minds out there. I suppose, in a way, that's going to happen with even the shows that you do. You know, the challenges get a little harder every year.

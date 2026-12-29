@@ -829,7 +829,19 @@ Well, the same day that cover story came out via our government, Sikorsky helico
 I hear you. All right. In the interest of time, we've got to get to it. What really did happen?
 
 [00:39:52] Caller 7:  
-Certainly, there was no busload of Iranian tourists. What happened was the insertion was discovered by a full battalion of Iranian regulars. Oh my God! Immediately engaged our people, and if you saw the carnage in the aftermath, and the fact that they left all of our aircraft there, the ones that they did not manage to get out, they left them intact with all of the intelligence documents and so on. Holy moly! Now the reason that happened is because they barely had time to get out of there with the remaining survivors before they were all wiped out.
+Certainly, there was no busload of Iranian tourists. What happened was the insertion was discovered by a full battalion of Iranian regulars, and
+
+[00:40:02] Art Bell:  
+Oh my God!
+
+[00:40:03] Caller 7:  
+Immediately engaged our people, and if you saw the carnage in the aftermath, and the fact that they left all of our aircraft there, the ones that they did not manage to get out, they left them intact with all of the intelligence documents and so on.
+
+[00:40:21] Art Bell:  
+Holy moly!
+
+[00:40:22] Caller 7:  
+Now the reason that happened is because they barely had time to get out of there with the remaining survivors before they were all wiped out.
 
 [00:40:28] Art Bell:  
 I hear that.
@@ -1840,7 +1852,13 @@ Well maybe flies have a way of defying normal death.
 Well I think the insect world is quite a bit different and you know it might be interesting if you had an entomologist on one time just for a laugh that could be very interesting.
 
 [01:39:21] Art Bell:  
-You're right. Yeah. You're right. It would be interesting. All right. Thank you.
+You're right.
+
+[01:39:22] Caller 15 (Larry):  
+Yeah.
+
+[01:39:23] Art Bell:  
+You're right. It would be interesting. All right. Thank you.
 
 [01:39:25] Caller 15 (Larry):  
 Thank you, Art.
@@ -2230,7 +2248,13 @@ I've been emailing you too constantly until you read it on the air. So. Well,
 I get. Actually, the amount of email I get, is not to be believed. If I don't know. I think it'll hold like 350 emails before it begins to get full. If I clear it, if I clear it, and it takes me two hours of sitting down to clear my email. It will be fin. It'll be filled up again two hours later.
 
 [02:05:09] Caller 20 (Neal):  
-I can't believe I'm talking to you. One more thing: the next cruise or trip you go on or whatever, you know how Ramona lets you one picture of like the good-looking girl. Yeah. Don't rush into anything. Go down by the pool. Take your time.
+I can't believe I'm talking to you. One more thing: the next cruise or trip you go on or whatever, you know how Ramona lets you take one picture of like the good-looking girl?
+
+[02:05:18] Art Bell:  
+Yeah.
+
+[02:05:18] Caller 20 (Neal):  
+Don't, don't rush into anything. Go down by the pool. Take your time.
 
 [02:05:22] Art Bell:  
 I have got. I have got. Now I'm glad you asked me about that, because my publisher was here the other day.

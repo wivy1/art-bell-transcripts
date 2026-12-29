@@ -320,7 +320,19 @@ In Seattle. Geez.
 Yeah. But after this, I mean, I wrote this up before the main shock, and so you're bound to have aftershocks, even though they're quite correct in saying with these deeper earthquakes you get fewer aftershocks. That's because down there there's less, a lot less water, and the pressure's so great it usually doesn't give you smaller quakes. Until it gets enough energy to give you a big quake.
 
 [00:18:47] Art Bell:  
-Asking you why we're having so many quakes? In fact, they're all around me. I don't know if you've been watching the maps, but they're all around. Oh man! So asking you why we're suddenly having so many-probably not a productive question, huh?
+Asking you why we're having so many quakes? In fact, they're all around me. I don't know if you've been watching the maps, but
+
+[00:18:54] Jim Berkland:  
+Yeah.
+
+[00:18:54] Art Bell:  
+They're all around.
+
+[00:18:55] Jim Berkland:  
+Yeah.
+
+[00:18:55] Art Bell:  
+Oh man! So asking you why we're suddenly having so many-probably not a productive question, huh?
 
 [00:19:01] Jim Berkland:  
 Well, yes, we're at a solar max. That's one thing. And if you took the greatest solar flares in the last 30 years, tied for fourth place, were two in 1984 and in 1989, and both were within two days of the strongest two quakes in the Bay Area since 1911.
@@ -461,7 +473,19 @@ Well, at this point, I knew I had looked over and I didn't see anybody. But not 
 Sure.
 
 [00:28:21] Mark Schwab:  
-So I'm listening, and I'm still hearing, every once in a while, what sounds like people walking around. And for about 15, 10, 15 minutes of listening to this, from laying in my bed, I could see a little nightlight plugged in down the hall, and it's one of the really cheap nightlights that just plug right into the wall. And there's a little bulb on it that lights up orange. Yeah. It must be like a half a candlepower, and they've been around since like 1920.
+So I'm listening, and I'm still hearing, every once in a while, what sounds like people walking around. And for about 15, 10, 15 minutes of listening to this, from laying in my bed, I could see a little nightlight plugged in down the hall, and it's one of the really cheap nightlights that just plug right into the wall. And there's a little bulb on it that lights up orange?
+
+[00:28:44] Art Bell:  
+Yes.
+
+[00:28:44] Mark Schwab:  
+Must be like a half a candlepower,
+
+[00:28:47] Art Bell:  
+Sure.
+
+[00:28:47] Mark Schwab:  
+And they've been around since like 1920.
 
 [00:28:49] Art Bell:  
 I know the ones.
@@ -888,7 +912,13 @@ that was kind of how it felt. And one night in particular, I-
 I wonder if you're kind of an empath of some sort. That would be somebody who is able to feel what others are feeling. That imprint is on them, and they essentially start to become that and start to feel the pain, if not more, from that person or entity in this case.
 
 [01:12:03] Caller 2 (Todd):  
-I think that that's probably true. At any rate, my personality when I was in the house was kind of start to change, and this night in particular was getting close toward the sale of the house, and which was kind of another factor. Things really kind of start to escalate, particularly with my kind of empathic experience, as you put it. And I just was going to start off by having a glass of wine, and a glass of wine led to you know those big, huge bottles of wine that are almost as big as two or three. Yeah. I ended up drinking that whole thing by myself in the hot tub that night, and breaking glass all over the house.
+I think that that's probably true. At any rate, my personality when I was in the house was kind of start to change, and this night in particular was getting close toward the sale of the house, and which was kind of another factor. Things really kind of start to escalate, particularly with my kind of empathic experience, as you put it. And I just was going to start off by having a glass of wine, and a glass of wine led to you know those big, huge bottles of wine that are almost as big as two or three?
+
+[01:12:31] Art Bell:  
+Yeah.
+
+[01:12:31] Caller 2 (Todd):  
+I ended up drinking that whole thing by myself in the hot tub that night, and breaking glass all over the house.
 
 [01:12:38] Art Bell:  
 Now there are people who are going to say doing that would could cause delusions.

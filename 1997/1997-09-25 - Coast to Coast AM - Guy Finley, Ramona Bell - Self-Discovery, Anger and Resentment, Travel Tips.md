@@ -654,8 +654,8 @@ No, he doesn't.
 [00:56:03] Guy Finley:  
 He does. Why are you doing what you're doing?
 
-[00:56:06] Art Bell:  
-Quite the contrary.
+[00:56:05] Art Bell:  
+No, no, quite the contrary.
 
 [00:56:07] Art Bell:  
 Well, quite the contrary. When I drive him out of business or whatever, then my internal, my intimate enemy is satisfied.
@@ -673,7 +673,13 @@ On national defense.
 National defense.
 
 [00:56:44] Guy Finley:  
-I'm for a strong national defense. Are you? And I'm for the I'm incidentally I'm for the death penalty.
+I'm for a strong national defense.
+
+[00:56:45] Art Bell:  
+Are you?
+
+[00:56:46] Guy Finley:  
+And I'm for the I'm incidentally I'm for the death penalty.
 
 [00:56:50] Art Bell:  
 And well, so then if some enemy, whatever that enemy would be, would attack us, you would not have hesitation in entering into a war, in going to war with them,

@@ -1648,7 +1648,19 @@ I don't care. I'm just not going to step on that line, no matter where. Good mor
 Now it's back to Michael Theroux, and I want to ask you. Well, actually, I want to ask you one question, read you one fax, and then we are going to the lines. The question is about UFOs. Now, I have had a gazillion guests on about UFOs. I have seen one myself, a real beaut, actually. And I assume that, you know, brushing into the kind of research you've been in, you have you've looked at the whole ufology community as well. Is there really something going on?
 
 [02:15:36] Michael Theroux:  
-Well, yes, there's something going on. As a matter of fact, Borderland Sciences was founded in 1945, and the journal at that time was called the *Round Robin*. And in the night, in I believe it was September of 1946. We reported some of the first sightings of UFOs in the San Diego area, and this was about a year before the famous Kenneth Arnold sightings. So we've been into this for a long time. The founder of Borderlands was very much into it. Borderlands was founded as kind of a paranormal investigation resource, and along with the magazine, reported on these things and has reported on these, you know, for some 50—what, 53 years now. And you know, I've seen things myself. I've never seen anything that I could, you know, put my finger on, but I have seen things that many people have seen in the sky, where you have something that looks like a satellite initially, and it just takes off, in another direction, you know, 90 degrees to where it was traveling, and then disappears.
+Well, yes, there's something going on. As a matter of fact, Borderland Sciences was founded in 1945, and the journal at that time was called the *Round Robin*. And in the night, in I believe it was September of 1946. We reported some of the first sightings of UFOs in the San Diego area, and this was about a year before the famous Kenneth Arnold sightings. So we've been into this for a long time. The founder of Borderlands was very much into it. Borderlands was founded as kind of a paranormal investigation resource, and along with the magazine, reported on these things and has reported on these, you know, for some 50—what, 53 years now. And you know, I've seen things myself. I've never seen anything that I could, you know, put my finger on, but I have seen things that many people have seen in the sky, where you have something that looks like a satellite initially,
+
+[02:16:46] Art Bell:  
+Mm-hmm.
+
+[02:16:46] Michael Theroux:  
+and it just takes off
+
+[02:16:47] Art Bell:  
+Yep.
+
+[02:16:48] Michael Theroux:  
+in another direction, you know, 90 degrees to where it was traveling, and then disappears.
 
 [02:16:55] Art Bell:  
 The military tracks these, NORAD tracks these, and they call them fast walkers, and I don't think they know what they are, either that or they know exactly what they are. It's one of the two, and that really goes to the basic question: Are some of these things, in your opinion, not from here?
@@ -1882,7 +1894,13 @@ Yes.
 Not a totally dissimilar thing.
 
 [02:28:02] Michael Theroux:  
-No, it's not. You look at the system. The problem that biological scientists have with this is that you look at the different systems between a plant, you know, the system between a plant and a human. If you're looking at the system, you know, as a matter from the perspective of geometry, let's say, you're looking at what could be considered a dendritic system in both cases. Dendritic meaning that it has many branching patterns. The neurological system in the human body, for instance, take a look. Here's an analogy. Take a look at a person, the human form, and take a look at a plant and its root system. What you see in a human is basically an inverted plant. Its branching system is going down toward the earth. Plant is branching toward the sky, but it's still a dendritic branching pattern.
+No, it's not. You look at the system. The problem that biological scientists have with this is that you look at the different systems between a plant, you know, the system between a plant and a human. If you're looking at the system, you know, as a matter from the perspective of geometry, let's say, you're looking at what could be considered a dendritic system in both cases. Dendritic meaning that it has many branching patterns.
+
+[02:28:30] Art Bell:  
+Mm-hmm.
+
+[02:28:30] Michael Theroux:  
+The neurological system in the human body, for instance, take a look. Here's an analogy. Take a look at a person, the human form, and take a look at a plant and its root system. What you see in a human is basically an inverted plant. Its branching system is going down toward the earth. Plant is branching toward the sky, but it's still a dendritic branching pattern.
 
 [02:28:58] Art Bell:  
 You're right. West of the Rockies, you're on the air with Michael Theroux. Hello.
@@ -2113,7 +2131,16 @@ Well, I see the difference between subjective and objective experience.
 Yes.
 
 [02:45:17] Michael Theroux:  
-Yeah, I understand that. I don't think that we can, and we haven't, as researchers, ever discounted subjective experience. We try to include that in the whole picture of what we're, you know, what we happen to be researching at the time. We also look at objective, or you know, what we would call well, we have it. We have two names for these different types of research: there's quantitative and qualitative. There's a qualitative experience, which would be the subjective experience or the individual experience, and the quantitative, which is something that is you're looking at a measurable experience, something that's definitely reproducible, and I think there's a big division when you're looking at this kind of research between biological sciences and physical sciences. When you get into the biological realm, you start to see things that you can't explain away as you can in the physical sciences, and so it certainly needs to be taken into account. That qualitative, subjective experience needs to be taken into account, but I think they should both work together. You can't throw one out without looking at the other.
+Yeah, I understand that. I don't think that we can, and we haven't, as researchers, ever discounted subjective experience. We try to include that in the whole picture of what we're, you know, what we happen to be researching at the time. We also look at objective, or you know, what we would call well, we have it. We have two names for these different types of research: there's quantitative and qualitative. There's a qualitative experience, which would be the subjective experience or the individual experience, and the quantitative, which is something that is you're looking at a measurable experience, something that's definitely reproducible, and I think there's a big division when you're looking at this kind of research between biological sciences and physical sciences. When you get into the biological realm, you start to see things that you can't explain away as you can in the physical sciences.
+
+[02:46:19] Art Bell:  
+Mm-hmm.
+
+[02:46:20] Caller 12 (Karen):  
+Yes.
+
+[02:46:20] Michael Theroux:  
+And so it certainly needs to be taken into account. That qualitative, subjective experience needs to be taken into account, but I think they should both work together. You can't throw one out without looking at the other.
 
 [02:46:33] Caller 12 (Karen):  
 Right. It seems like the way of things with creation being ongoing and what it is, it's like the creation itself continues through what it has created to communicate, like you were talking about earlier, whether it's you know a spiritual mineral, plant, animal, and I kind of feel like the place that we're in here, what we call Mother Earth's home, I think it's a conglomeration of all of these things, and I don't think we should be so surprised at such things. And also, if you would, would you explain what 11:11 is? You have what your understanding is.
@@ -2194,7 +2221,13 @@ Can I ask you one quick question before you dive into that? In Raleigh, are you 
 Maybe in some places. I don't know. I'm not a smoker, so I don't really take notice. Except that you know, I walk into restaurants and they say smoking or non-smoking.
 
 [02:50:18] Art Bell:  
-Ah. Okay. Well, in California, there's no such thing. There's only one choice.
+Ah. Okay. Well, in California, there's no such thing.
+
+[02:50:23] Caller 13:  
+Uh-huh.
+
+[02:50:23] Art Bell:  
+There's only one choice.
 
 [02:50:25] Caller 13:  
 Non-smoking.
@@ -2599,7 +2632,7 @@ I think it's hard to say that it is related, and the reason for saying that is l
 Do you think those people that are doing these experiments care?
 
 [03:08:57] Michael Theroux:  
-Do I think they care? I really, you know, when you look at what they say about the experiments, I don't think that they really think they're having a effect, and they certainly don't care because they're getting a lot of money to do the experiments.
+Do I think they care? I really, you know, when you look at what they say about the experiments, I don't think that they really think they're having a great effect, and they certainly don't care because they're getting a lot of money to do the experiments.
 
 [03:09:12] Art Bell:  
 Boy, that makes you feel real warm and fuzzy to imagine that that whatever it is they're doing, electromagnetically or with ultra low frequencies, it might be affecting not just animals but the entire chain up to human beings. That they don't care because they're getting a lot of money to do it.

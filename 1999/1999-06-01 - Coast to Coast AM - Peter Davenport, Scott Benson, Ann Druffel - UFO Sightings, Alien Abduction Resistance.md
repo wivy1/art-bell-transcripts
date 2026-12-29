@@ -2352,7 +2352,13 @@ I actually, I'm so very glad to have a chance to speak with your guest because t
 Oh yes.
 
 [02:15:08] Caller 18 (Mary):  
-And I live in just about maybe 20, 30 miles from where that happened. But at the time, you know, I knew nothing about it. I was just going about my own little life. But I woke one morning, and it was so strange. It was as though I hadn't even been asleep. And I had, I always, you know, I wear clothes, you know, pajamas, long nightgowns, whatever. And I woke with no clothes, and I was, you know, just sort of like I was out of place. And this is something I've never told anyone. Not even my husband, my children, no one, and I, you know, I can remember just fumbling around trying to find, you know, where am I? What's happened? Where are my clothes? I was out in the yard, and how they got there, I will never know. And all I could remember was that when I went to bed, it was as though the ceiling of my room was no ceiling, and that I could see the stars, and like a very large bright star above the house. And-
+And I live in just about maybe 20, 30 miles from where that happened. But at the time, you know, I knew nothing about it. I was just going about my own little life. But I woke one morning, and it was so strange. It was as though I hadn't even been asleep. And I had, I always, you know, I wear clothes, you know, pajamas, long nightgowns, whatever. And I woke with no clothes, and I was, you know, just sort of like I was out of place. And this is something I've never told anyone. Not even my husband, my children, no one, and I, you know, I can remember just fumbling around trying to find, you know, where am I? What's happened? Where are my clothes? I was out in the yard, and how they got there, I will never know.
+
+[02:15:58] Art Bell:  
+Wow.
+
+[02:15:58] Caller 18 (Mary):  
+And all I could remember was that when I went to bed, it was as though the ceiling of my room was no ceiling, and that I could see the stars, and like a very large bright star above the house. And-
 
 [02:16:18] Art Bell:  
 We call this an out-of-pajama experience.

@@ -1499,7 +1499,19 @@ No, no, you're absolutely right. And first of all, yes, in answer to the questio
 In other words, you wouldn't need a chain reaction. Actually, you would just have nuclear, dirty, filthy materials around a bomb casing.
 
 [02:22:01] Craig O. Thompson:  
-Exactly, Robert. But again, from if you compare it to biological, it couldn't wouldn't have the effect of hitting as many people ultimately because it wouldn't spread.
+Exactly.
+
+[02:22:02] Art Bell:  
+Uh, Robert-
+
+[02:22:02] Craig O. Thompson:  
+But again, from- if you compare it to biological, it couldn't- wouldn't have the effect of hitting as many people ultimately
+
+[02:22:07] Art Bell:  
+Gotcha.
+
+[02:22:08] Craig O. Thompson:  
+because it wouldn't spread.
 
 [02:22:09] Art Bell:  
 Gotcha, Robert from Lansing, Illinois writes, "I'm a police officer, and I agree with you about chemical bio attacks creating total anarchy. It's obvious. Do you think it would be possible to restore order, and if so, how?"
@@ -1550,7 +1562,7 @@ All right. Available as I suggested at Amazon and so forth.
 Yes, and they can also call 1-800-BOOKLOG 24/7. 1-800-BOOKLOG 24/7, and order it. And ask-actually, they can ask for autographed copies if they wish. There's a limited amount available.
 
 [02:28:25] Art Bell:  
-Ah, yes. Paulette in Fullerton, California, makes a pretty good point. Asks where they'll strike next. Now you don't have a crystal ball, but she says probably where we're not looking. They probably use airplanes because we're now aware of that. But where we're not looking next is probably where they'll strike. Do you agree?
+Ah, yes. Paulette in Fullerton, California, makes a pretty good point. Asks where they'll strike next. Now you don't have a crystal ball, but she says probably where we're not looking. They probably won't use airplanes because we're now aware of that. But where we're not looking next is probably where they'll strike. Do you agree?
 
 [02:28:44] Craig O. Thompson:  
 Well, absolutely. It's been pretty well established that Osama bin Laden rarely uses the same form of attack twice, or at least not with any close proximity to one another. And so yes, he would pick something else. What that would be, your guess is as good as mine.

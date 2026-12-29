@@ -2184,7 +2184,13 @@ Where are you?
 I'm in Spokane, Washington, actually.
 
 [04:15:10] Art Bell:  
-Okay, then it's a grand loop to Spokane. Oh. Go right ahead, sir.
+Okay, then it's a grand loop to Spokane.
+
+[04:15:14] Caller 15:  
+Oh.
+
+[04:15:14] Art Bell:  
+Go, go right ahead, sir.
 
 [04:15:16] Caller 15:  
 First of all, I'd like to say I agree with you what you said about love being the most powerful emotion.

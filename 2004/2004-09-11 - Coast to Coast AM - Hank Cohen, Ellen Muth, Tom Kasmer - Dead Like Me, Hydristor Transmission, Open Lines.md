@@ -488,7 +488,7 @@ I do too because I need to move to Malibu.
 You're really going to move to Malibu, huh?
 
 [00:30:56] Ellen Muth:  
-No, I would.
+No, I wish.
 
 [00:30:57] Art Bell:  
 So then you live back east, but then what? Fly? Do you have to fly west to do the series?

@@ -109,7 +109,13 @@ Not at one foot. All right. Go ahead.
 One foot tall. And he had on the green suit that all little elves wear. Little pointy shoes and all that.
 
 [00:19:50] Art Bell:  
-Even the pointy shoes. And what was he doing?
+Even the pointy shoes.
+
+[00:19:52] Caller 2:  
+Mm-hmm.
+
+[00:19:53] Art Bell:  
+And what was he doing?
 
 [00:19:58] Caller 2:  
 He was looking into a glass of water. When I saw him.

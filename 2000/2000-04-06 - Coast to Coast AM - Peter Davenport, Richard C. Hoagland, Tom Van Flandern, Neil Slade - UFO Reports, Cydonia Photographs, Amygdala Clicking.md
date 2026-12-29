@@ -1330,7 +1330,7 @@ Yes.
 Apparently, dishing out more dirt, saying he's got more evidence of wrongdoing on the part of this agency.
 
 [01:02:45] Art Bell:  
-Well, we'll see, Professor. How much more work do you have to do on the raw photographs that you have spent the last 24 hours on? How much more work before you? I'm done. I've examined what is.
+Well, we'll see, Professor. How much more work do you have to do on the raw photographs that you have spent the last 24 hours on? How much more work before you say, "I'm done. I've examined what there is"?
 
 [01:03:00] Tom Van Flandern:  
 There are so much. There's such a wealth of detail in these images. I'll probably be working on them intensively for at least two weeks.

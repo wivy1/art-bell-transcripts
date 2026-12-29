@@ -104,7 +104,13 @@ Yeah, that's actually what I'm going to ask my audience about. One witness, Evel
 That's what I got. That's why I kept coming back to it when we did the show three weeks ago, because it was so intense and it was building on me, and I said, "I can't believe this. This is so horrendous that I can't wrap my mind around it. It's such senseless killing." And Art, there's going to be a rash of other evil acts that are going to come, not just at schools, although there will be more at schools, but there will be other killings and even bigger than this. And, Art, I've only had this one time, and I don't want to give it any energy, but I see something that's going to happen that not only includes guns but includes explosives.
 
 [00:26:55] Art Bell:  
-Explosives. Now, when you made this prediction previously, you talked about fire. You saw a lot of fire in the year ahead.
+Explosives.
+
+[00:26:56] Evelyn Paglini:  
+Yes.
+
+[00:26:56] Art Bell:  
+Now, when you made this prediction previously, you talked about fire. You saw a lot of fire in the year ahead.
 
 [00:27:03] Evelyn Paglini:  
 Yes, and there's fires going on now in Florida and in Georgia. We've had some in California, and this is only going to increase as the year progresses and as we get into summer. We're going to have massive fires, tens of thousands of acres, thousands of people are going to have to be evacuated, thousands of homes will be lost. But more than that, Art, what I'm worried about is we have a killer heat wave coming in, and it's going to come in more than once. I don't know if it's back to back, but I have got a killer heat wave coming in that is really going to cost the lives of an awful lot of people. Beside power outages and blackouts, and I also feel it's not just here in our nation, but it's also in Europe.
@@ -287,7 +293,13 @@ Yeah, it does. And another evil act, wouldn't you call that?
 I would call that horribly evil. Yes, horribly evil. And I'm sad for us because I just can't figure out what's happened to us. We were once such a good nation, such a nation full of people who appreciated the unique freedoms and everything that America has given to its people, and I just don't know that we're that anymore.
 
 [00:38:26] Evelyn Paglini:  
-No, we're not. And you know this pet food that has been recalled and has been spreading and continued to spread.
+No, we're not. And you know this pet food that has been recalled and has been
+
+[00:38:32] Art Bell:  
+Yes.
+
+[00:38:32] Evelyn Paglini:  
+Spreading and continued to spread.
 
 [00:38:34] Art Bell:  
 Yes.

@@ -131,7 +131,25 @@ Oh, that's absolutely correct.
 Yeah, I mean, he, you know, he was working in the dark.
 
 [00:10:58] Art Bell:  
-Well, there seems to be a moment, and I've come to this moment when you're on the edge of an out-of-body experience. You begin your entire body begins to vibrate. You may hear a very loud noise, and I have never been able to let go. And I have interviewed people about out-of-body experiences, but I have never been able to let go. For me, it's too frightening giving up that kind of control. Absolutely, desperately frightening, and I jerk myself back from it.
+Well, there seems to be a moment, and I've come to this moment when you're on the edge of an out-of-body experience. You begin- Your entire body begins to vibrate.
+
+[00:11:10] Trish MacGregor:  
+Right.
+
+[00:11:10] Art Bell:  
+You may hear
+
+[00:11:10] Rob MacGregor:  
+Exactly, exactly.
+
+[00:11:11] Art Bell:  
+A very loud noise.
+
+[00:11:13] Trish MacGregor:  
+That's right.
+
+[00:11:13] Art Bell:  
+And I have never been able to let go. And I have interviewed people about out-of-body experiences, but I have never been able to let go. For me, it's too frightening giving up that kind of control. Absolutely, desperately frightening, and I jerk myself back from it.
 
 [00:11:33] Trish MacGregor:  
 Right.

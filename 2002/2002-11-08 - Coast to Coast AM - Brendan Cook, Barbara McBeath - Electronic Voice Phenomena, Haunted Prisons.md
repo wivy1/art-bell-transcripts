@@ -1049,7 +1049,13 @@ She's almost crying. She's almost crying.
 That's what it sounds like. It sounds-it's very pitiful.
 
 [01:17:20] Art Bell:  
-Yeah, pitiful, and it doesn't seem to me like, you know, on the other side that if you're a kid, the first thing that happens to you is you get lost. You know, I mean, that sounds like a kid out in the middle of nowhere in a city somewhere grabbing a stranger, pleading, "Help me find my dad." That's what that sounds like. I mean, come on, folks, what does that say about the other side?
+Yeah, pitiful, and it doesn't seem to me like, you know, on the other side that if you're a kid, the first thing that happens to you is you get lost. You know, I mean, that sounds like a kid out in the middle of nowhere in a city somewhere grabbing a stranger-
+
+[01:17:35] Barbara McBeath:  
+Mm-hmm.
+
+[01:17:35] Art Bell:  
+-pleading, "Help me find my dad." That's what that sounds like. I mean, come on, folks, what does that say about the other side?
 
 [01:17:43] Barbara McBeath:  
 No, I mean, I don't think it's like how we perceive it at all.
@@ -1183,11 +1189,23 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [01:25:45] Art Bell:  
 I certainly true about war, isn't it? You'd also think it'd be a fertile ground for ghosts, huh? War? Maybe we'll ask about that. Once again from Utah, here's the GIS. Y'all are from Utah. Are you Mormons?
 
-[01:26:10] Barbara McBeath:  
-No. Some. Some.
+[01:26:10] Brendan Cook:  
+No.
+
+[01:26:11] Art Bell:  
+You're not Mormons?
+
+[01:26:11] Barbara McBeath:  
+Some.
 
 [01:26:13] Art Bell:  
-Some. How does the Mormon religion, if you know, look at the kind of work you're doing?
+Some?
+
+[01:26:13] Barbara McBeath:  
+Mm-hmm.
+
+[01:26:15] Art Bell:  
+Some, huh? How does the Mormon religion, if you know, look at the kind of work you're doing?
 
 [01:26:25] Barbara McBeath:  
 As far as I know, they believe in life after death, and in fact, I've had many very active Mormons tell me about experiences that they've had.
@@ -2042,7 +2060,13 @@ And I can clearly hear your voice. Come and see Brendan if it makes a difference
 Come and see Brendan if it makes a difference with the infrared.
 
 [02:14:57] Art Bell:  
-Perfect circle, indeed. So you know that's a kind of interactive communication that really does lead one completely away. I mean, if it was you or either one of you manifesting this, you would not manifest it from that point of view because you weren't looking obviously at the other side of the lens. You were looking into it.
+Perfect circle, indeed. So you know that's a kind of interactive communication-
+
+[02:15:03] Barbara McBeath:  
+Yes.
+
+[02:15:03] Art Bell:  
+-that really does lead one completely away. I mean, if it was you or either one of you manifesting this, you would not manifest it from that point of view because you weren't looking obviously at the other side of the lens. You were looking into it.
 
 [02:15:23] Brendan Cook:  
 That's correct.

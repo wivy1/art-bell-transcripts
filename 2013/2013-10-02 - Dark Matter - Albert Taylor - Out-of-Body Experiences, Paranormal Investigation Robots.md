@@ -614,16 +614,28 @@ Wow!
 And frankly, if you saw something like that hovering outside your window, that might be your first inclination. This is something awful, and I'm going to dispatch it.
 
 [01:54:08] Albert Taylor:  
-I would say that I don't know about other than you know I've used it in California extensively, and most people who see it immediately know what it is. And kids, as a matter of fact, it's just the opposite. I haven't people had people afraid of it. I've had them forget how dangerous it is, and had them walk up on it and get too close. I haven't really had any. So that to me, in my experience, has been more of a threat where people would you know, especially children, go running up on it rather than be terrified of because helicopters. I first started flying radio-controlled helicopters. Oh God, maybe 30 years ago, maybe even more. I was in the military with my when I first got my first radio-controlled helicopter, and that was in the late '70s. So they've been around for a very, very, very long time. They've just gotten better and smarter, and are capable of doing things that a lot of helicopters aren't capable of doing. Like my the one that I'm holding is capable of flying inverted, upside down, and doing.
+I would say that I don't know about other than you know I've used it in California extensively, and most people who see it immediately know what it is. And kids, as a matter of fact, it's just the opposite. I haven't people had people afraid of it. I've had them forget how dangerous it is, and had them walk up on it and get too close. I haven't really had any. So that to me, in my experience, has been more of a threat where people would you know, especially children, go running up on it rather than be terrified of because helicopters. I first started flying radio-controlled helicopters. Oh God, maybe 30 years ago, maybe even more. I was in the military with my when I first got my first radio-controlled helicopter, and that was in the late '70s. So they've been around for a very, very, very long time. They've just gotten better and smarter, and are capable of doing things that a lot of helicopters aren't capable of doing. Like my the one that I'm holding is capable of flying inverted, upside down, and doing loops.
 
 [01:55:09] Art Bell:  
-Oh my! You're kidding! I didn't know any helicopter could do that.
+Oh my! You're kidding!
+
+[01:55:11] Albert Taylor:  
+No.
+
+[01:55:11] Art Bell:  
+I didn't know any helicopter could do that.
 
 [01:55:13] Albert Taylor:  
 Yeah, it's capable of hovering upside down and doing loops. So
 
 [01:55:16] Art Bell:  
-I thought people said, yeah, I thought people said loops were impossible. That it was a urban legend of some kind.
+I thought people said-
+
+[01:55:17] Albert Taylor:  
+It's capable of doing things-
+
+[01:55:18] Art Bell:  
+Yeah, I thought people said loops were impossible. That it was a urban legend of some kind.
 
 [01:55:24] Albert Taylor:  
 Well, there are two helicopters that are capable of doing that right now. One of them is ours. One is foreign. The Apache Longbow is capable of doing rolls and loops. So we do have a helicopter that is capable of doing that. And how it works is that when it goes upside down, the prop blades invert. They change the pitch. So you're no longer pushing downward.

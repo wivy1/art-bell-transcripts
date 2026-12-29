@@ -614,7 +614,25 @@ Yeah. All right. Oh.
 Whatever you were doing, we don't want to know.
 
 [00:24:20] Art Bell:  
-I see. All right. All right. Now the shuttle. The shuttle, of course, has come home early. Yes. Ostensibly due to a fuel cell degeneration failure.
+I see. All right. All right. Now the shuttle.
+
+[00:24:23] Richard C. Hoagland:  
+Shuttle.
+
+[00:24:23] Art Bell:  
+The shuttle, of course, has come home early.
+
+[00:24:26] Richard C. Hoagland:  
+Yes.
+
+[00:24:26] Art Bell:  
+Ostensibly due to a fuel cell
+
+[00:24:29] Richard C. Hoagland:  
+Yep.
+
+[00:24:29] Art Bell:  
+Degeneration failure.
 
 [00:24:31] Richard C. Hoagland:  
 I'm extremely suspicious.

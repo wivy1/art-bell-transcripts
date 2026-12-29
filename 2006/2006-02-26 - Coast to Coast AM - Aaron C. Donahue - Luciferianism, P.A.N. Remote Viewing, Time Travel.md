@@ -1349,7 +1349,13 @@ No one ever is, and I mean that from the deepest core of my being.
 So you believe he did have an encounter then?
 
 [01:41:31] Aaron C. Donahue:  
-Ed knows that he turned his back on the father of the human race. He just doesn't understand it yet. He will come to understand it in time. Traitors are not treated very well.
+Ed knows that he turned his back on the father of the human race. He just doesn't understand it yet.
+
+[01:41:40] Art Bell:  
+Yikes.
+
+[01:41:40] Aaron C. Donahue:  
+He will come to understand it in time. Traitors are not treated very well.
 
 [01:41:46] Art Bell:  
 No, I would think not.

@@ -1604,7 +1604,13 @@ Absolutely. So there's another problem with this. If you want to leave some mone
 Sure,
 
 [01:31:31] Bart Kosko:  
-We don't have that kind of in-perpetuity status in this country. The money goes by default to the government after 20 or so years. I believe Liechtenstein and two other countries have that. That's the other issue because part of this is ultimately funded by a pot of money and what are called resurrection bounties to give people incentive to pull you out.
+We don't have that kind of in-perpetuity status in this country. The money goes by default to the government after 20 or so years.
+
+[01:31:38] Art Bell:  
+That's right.
+
+[01:31:38] Bart Kosko:  
+I believe Liechtenstein and two other countries have that. That's the other issue because part of this is ultimately funded by a pot of money and what are called resurrection bounties to give people incentive to pull you out.
 
 [01:31:48] Art Bell:  
 Well, I was going to say you could do all this under the table, I suppose, but you really couldn't do these legal things under the table. You'd want some sort of a title.

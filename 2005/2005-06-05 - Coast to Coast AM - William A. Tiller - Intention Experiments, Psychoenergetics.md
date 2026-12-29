@@ -863,10 +863,22 @@ Okay.
 And they go into a deep meditative state. They cleanse mentally, cleanse the terrain of the tabletop, and when things seem right, one of the members states a specific intention for the device. The intention would be for the device to influence a particular target experiment, which I'll get to. And then the four people hold that intention in their own way for about 15 minutes, and then the statement is given: "So be it. Thy will be done," and then there is a subsidiary intention given to seal the primary imprint into the device, so that there's no wasteful leakage of the imprint away.
 
 [00:49:30] Art Bell:  
-All right, I'm going to stop you again. The end sentence seems to have religious connotation. Now, is that it?
+All right, I'm going to stop you again.
+
+[00:49:32] William A. Tiller:  
+Okay.
+
+[00:49:32] Art Bell:  
+The end sentence seems to have religious connotation. Now, is that it?
 
 [00:49:38] William A. Tiller:  
-Well, it might have spiritual connotation, but I doubt that it's religious.
+Well, it might have spiritual connotation.
+
+[00:49:39] Art Bell:  
+Spiritual connota-
+
+[00:49:40] William A. Tiller:  
+But I doubt that it's religious.
 
 [00:49:41] Art Bell:  
 Okay. All right.
@@ -1214,7 +1226,13 @@ Well, we'll get. We'll talk about that.
 That is where it's going, though, right?
 
 [01:07:37] William A. Tiller:  
-It may get- Well, yes, it's quantum, but it's not conventional quantum because we're talking about macroscopic spaces like 1,000 cubic feet at room temperature being information entangled with another laboratory of a similar size 6,000 miles away, and so we'll come to that. That's another that came out of the replication experiment.
+It may get- Well, yes, it's quantum, but it's not conventional quantum.
+
+[01:07:44] Art Bell:  
+All right.
+
+[01:07:44] William A. Tiller:  
+Because we're talking about macroscopic spaces like 1,000 cubic feet at room temperature being information entangled with another laboratory of a similar size 6,000 miles away, and so we'll come to that. That's another that came out of the replication experiment.
 
 [01:08:06] Art Bell:  
 That's quantum, though. It sounds quantum to me.
@@ -1418,7 +1436,7 @@ I know Ingo quite well. Yes, indeed. What an incredible, incredible individual h
 I think of Ingo as a Leonardo of our age.
 
 [01:23:18] Art Bell:  
-Well, if our government, for obvious reasons, was interested in remote viewing, and they obviously were, then something along the lines of what you're discussing, proof of tonight, would be of indescribable wealth to them. It would seem to me as a source of a potential. Well, I'm not sure what, but you know, damn well it'd have military application somehow.
+Uh-huh. Well, if our government, for obvious reasons, was interested in remote viewing, and they obviously were, then something along the lines of what you're discussing, proof of tonight, would be of indescribable wealth to them. It would seem to me as a source of a potential. Well, I'm not sure what, but you know, damn well it'd have military application somehow.
 
 [01:23:47] William A. Tiller:  
 Yeah, and I'm cautious about that. Very cautious. But it is part of the future unfoldment of humankind to have the potential to misuse and to grow enough in consciousness not to misuse.
@@ -1646,7 +1664,13 @@ All right, I think we're going to try and take the blackboard away from Professo
 That's very similar to the kind of thing that we do when we hold a specific intention. You visualize it.
 
 [01:40:22] Art Bell:  
-Yeah, except I've got millions of people doing it, and so I did this, and so damned if it didn't work. And when I say work, I mean within an hour or within two hours, rain clouds formed where they should not have been, where they were not forecast to be, and from them poured rain. Now, you know, just I'm sure, like with your experiments, Professor, when you stumble into this and you realize, oh my God, it's real. I don't know what it is, but it's real. As these experiments went on, it dawned on me that it really was the solid gold. It was the real McCoy. And then I started thinking, as any normal person I would think would, about the implications of what I was doing. And of course, I was tampering around with large, complex systems like the weather, and so I said, "You know, this is not so smart because I really don't know the ramifications of what I'm doing." And I stopped, and I started talking to the people at Princeton, and they said, "Yes, perhaps that was wise to have stopped because you don't know what you're doing."
+Yeah, except I've got millions of people doing it, and so I did this, and so damned if it didn't work. And when I say work, I mean within an hour or within two hours, rain clouds formed where they should not have been, where they were not forecast to be, and from them poured rain. Now, you know, just I'm sure, like with your experiments, Professor, when you stumble into this and you realize, oh my God, it's real. I don't know what it is, but it's real. As these experiments went on, it dawned on me that it really was the solid gold. It was the real McCoy. And then I started thinking, as any normal person I would think would, about the implications of what I was doing. And of course, I was tampering around with large, complex systems like the weather, and so I said, "You know, this is not so smart because I really don't know the ramifications of what I'm doing." And I stopped.
+
+[01:41:24] William A. Tiller:  
+Yeah.
+
+[01:41:24] Art Bell:  
+And I started talking to the people at Princeton, and they said, "Yes, perhaps that was wise to have stopped because you don't know what you're doing."
 
 [01:41:33] William A. Tiller:  
 Well, well, the issue is, is we have an awful lot to learn in this kind of area, and the and so it's better to work with simpler systems, smaller systems. That's why I've done the kind of experiments I've done.
@@ -2269,10 +2293,10 @@ Hi. All right. Before this show, I was actually doing some meditating as you wer
 Yes.
 
 [02:15:02] Caller 16:  
-And I don't know. You would probably tell my religion just by this, and I will not tell you my religion. But I received a message that said the devil was memory, and Jesus was a wall of protection.
+And I don't know. You would probably tell my religion just by this, and I will not tell you my religion. But I received a message that said the devil was memory, and Jesus was a wall of protection. So-
 
 [02:15:20] Art Bell:  
-So against what, your memory?
+Against what, your memory?
 
 [02:15:23] Caller 16:  
 Against your memory, which ties you down to earthly. You understand earthly events and it can, but it doesn't. And this is reinforced by Ouspensky. I don't know if you're familiar with him.

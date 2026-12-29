@@ -1226,11 +1226,11 @@ Oh, so you did? You do go back and investigate that kind of thing when you've go
 [01:46:16] Barbara McBeath:  
 Yes, but you know it would be hard to say if this is the child that belongs to any of them.
 
-[01:46:25] Art Bell:  
-Gosh, you know
+[01:46:23] Art Bell:  
+Mm-hmm. Gosh.
 
 [01:46:27] Barbara McBeath:  
-It's so. I mean, it's just speculative on this whole thing. That's why I do I'm very leery of people who classify themselves as experts in this because there are so many unknowns.
+You know, it's so- I mean, it's just speculative on this whole thing. That's why I do I'm very leery of people who classify themselves as experts in this because there are so many unknowns.
 
 [01:46:43] Art Bell:  
 Because there are none. Yeah, there are none. You're as close to an expert, I think, as anybody could find. You've been doing this for more years than I know of anybody else who's been doing it.
@@ -1746,7 +1746,13 @@ This was back about 30 years ago. I was getting ready to do some Christmas promo
 Oh, of course,
 
 [02:19:01] Caller 11 (Robert):  
-The fantastic recorder, and I was using one of those. It was a reel to reel, which has sound on sound and sound with sound, and has a built-in Echoplex. And you, depending on the speed of the tape, you can talk, and then you can get either get maybe a 7-second delay or a 13-second delay when the tape rolls by. And this was at Christmas time, and I had a little Christmas tree in my house and Christmas cards and everything around, and I was getting ready to do this voiceover. I reached over to get my, and I smoked too. I reached over to get my cigarettes, and I heard back through the. You can get a wet or a dry mix on these recorders. I heard back through the recorder. I heard a child's voice, a little girl's voice, that said, "Who's here?"
+The fantastic recorder, and I was using one of those. It was a reel to reel, which has sound on sound and sound with sound, and has a built-in Echoplex.
+
+[02:19:10] Art Bell:  
+Mm-hmm.
+
+[02:19:11] Caller 11 (Robert):  
+And you, depending on the speed of the tape, you can talk, and then you can get either get maybe a 7-second delay or a 13-second delay when the tape rolls by. And this was at Christmas time, and I had a little Christmas tree in my house and Christmas cards and everything around, and I was getting ready to do this voiceover. I reached over to get my, and I smoked too. I reached over to get my cigarettes, and I heard back through the. You can get a wet or a dry mix on these recorders. I heard back through the recorder. I heard a child's voice, a little girl's voice, that said, "Who's here?"
 
 [02:19:55] Art Bell:  
 Yeah.

@@ -653,8 +653,14 @@ Ah, these men were immaculate. I mean, their skin was so fine and so good, and t
 [01:11:45] Art Bell:  
 Well, I'm not sure. I do understand. They were obviously guarding whatever had happened there, a site of some sort, where
 
-[01:11:54] General A:  
-They're obviously guarding a site where the object came down. We later found out, or we felt it was a craft without question, a craft that was flying. It was a definitely a craft that was not powered by the same power source that we have without airplanes, and it was not of a jet quality that we thought in the very beginning. But later we did discover that they were of a nuclear nature.
+[01:11:53] General A:  
+Yes. They're obviously guarding a site where the object came down.
+
+[01:12:00] Art Bell:  
+All right.
+
+[01:12:00] General A:  
+We later found out, or we felt it was a craft without question, a craft that was flying. It was a definitely a craft that was not powered by the same power source that we have without airplanes, and it was not of a jet quality that we thought in the very beginning. But later we did discover that they were of a nuclear nature.
 
 [01:12:25] Roger Leir:  
 Nuclear.

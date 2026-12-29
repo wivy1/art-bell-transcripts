@@ -1259,7 +1259,13 @@ Because you need, you know, you need some help, and you're going to need help fr
 Well, I know it sounds crude, but people with guns comes to mind.
 
 [01:43:29] R. Scott Lemriel:  
-Right. Well, we're going to be sharing a little bit about a primordial sacred. I want to call it sacred. That would get into religious area because they don't think that way off world. No. It's a spiritual. Let's use the word spiritual. Hope people don't take it psychically because it's not what I'm referring to. There is a primordial, connective, vibratory word that was brought into existence when the beginning of all the galaxies and multi dimensions were created, and it connects everything together and every one. It's an omnipresent force that supports and sustains all life, good and bad, and everything in between.
+Right. Well, we're going to be sharing a little bit about a primordial sacred. I want to call it sacred. That would get into religious area because they don't think that way off world.
+
+[01:43:40] Art Bell:  
+No.
+
+[01:43:40] R. Scott Lemriel:  
+It's a spiritual. Let's use the word spiritual. Hope people don't take it psychically because it's not what I'm referring to. There is a primordial, connective, vibratory word that was brought into existence when the beginning of all the galaxies and multi dimensions were created, and it connects everything together and every one. It's an omnipresent force that supports and sustains all life, good and bad, and everything in between.
 
 [01:44:06] Art Bell:  
 And that word is?
@@ -1292,7 +1298,19 @@ Well, okay.
 We've been worried about you. We're just hoping everything's going to go okay with you, and you don't get discouraged or anything.
 
 [01:45:40] Art Bell:  
-No, no, no, no, no, no. No, angry is more like it. Yeah. Anyway, what's up?
+No, no, no, no, no, no.
+
+[01:45:41] Caller 1 (Trish):  
+Good.
+
+[01:45:42] Art Bell:  
+No, angry is more like it.
+
+[01:45:44] Caller 1 (Trish):  
+Yeah.
+
+[01:45:44] Art Bell:  
+Anyway, what's up?
 
 [01:45:46] Caller 1 (Trish):  
 Okay. Well, maybe I shouldn't bring this up, but when you asked him the question, "Where are the reptilian bases?"

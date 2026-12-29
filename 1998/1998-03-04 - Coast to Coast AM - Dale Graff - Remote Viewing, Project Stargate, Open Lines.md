@@ -1622,7 +1622,13 @@ People end up in Thule, Greenland.
 Exactly right.
 
 [02:03:31] Art Bell:  
-For that reason, don't right. All right. Oh, and your appearance on ABC's Good Morning America. What's coming Tuesday, March 10th? What are you going to do?
+For- for that reason, d-
+
+[02:03:33] Dale Graff:  
+Right.
+
+[02:03:34] Art Bell:  
+All right. Oh, and your- your appearance on ABC's Good Morning America. What's coming Tuesday, March 10th? What are you going to do?
 
 [02:03:42] Dale Graff:  
 Talk about the book, and I'll touch briefly. I'm sure it'll come up on Stargate, but since that's not the main focus of the book, I'll be going into the field in general, to overall discussion on the nature of the phenomenon, on synchronicities, on psychic dreaming, that type of thing. I have a whole spectrum of things I'll be talking about, and I really believe, Art, that most people who are interested in seeing if they have this intuition made specific, as I'm beginning to call it. I suspect that most people can experience this in the dream state easier than any other state. So this is where I'm recommending people begin looking. So it's an easy thing to do, and most people can at least go to sleep in dreams. All you have to do is remember it.

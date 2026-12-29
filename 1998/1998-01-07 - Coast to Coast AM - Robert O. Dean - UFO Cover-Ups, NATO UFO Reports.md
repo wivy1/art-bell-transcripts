@@ -317,7 +317,13 @@ If it's real, how do you know? How do you know it's real? I mean, how much true,
 Well, I've seen photographs of alien bodies. I've seen photographs of aliens walking around.
 
 [00:12:54] Art Bell:  
-Okay, me too. In other words, I've got some on my website. But I, you know, it's always comes down to any photograph. I don't care how good it is.
+Okay, me too. In other words, I've got some on my website.
+
+[00:12:58] Robert O. Dean:  
+Yeah.
+
+[00:12:58] Art Bell:  
+But I, you know, it's always comes down to any photograph. I don't care how good it is.
 
 [00:13:03] Robert O. Dean:  
 I know, Art. I know. Photographs are not evidence anymore. But I've read the autopsy reports. I've read the commentary by the medical examiners who conducted the autopsies.
@@ -559,7 +565,19 @@ Well, one thing Greer said the other night was, "We have targeted, and we have s
 That's correct.
 
 [00:23:24] Art Bell:  
-So, other than more danger than just our constitutional form of government, if we're in other words, why are we shooting at them, Bob?
+So, other-
+
+[00:23:26] Robert O. Dean:  
+Let me give you an example.
+
+[00:23:27] Art Bell:  
+There may be more danger than just our constitutional form of government.
+
+[00:23:29] Robert O. Dean:  
+Well, you-
+
+[00:23:30] Art Bell:  
+If we're- In other words, why are we shooting at them, Bob?
 
 [00:23:34] Robert O. Dean:  
 You know who Bobby Ray Inman was, don't you?

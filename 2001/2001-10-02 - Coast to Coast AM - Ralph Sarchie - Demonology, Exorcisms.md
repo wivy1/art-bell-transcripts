@@ -1398,6 +1398,9 @@ All right, Bob in Los Angeles asks a pretty good question. Why would anyone purp
 [01:45:49] Ralph Sarchie:  
 That is a good question.
 
+[01:45:51] Art Bell:  
+Mm.
+
 [01:45:52] Ralph Sarchie:  
 The only way I can answer that is that they people they crave power, they crave money. It may satisfy someone's ego, and they want to be able to manipulate the world around them.
 

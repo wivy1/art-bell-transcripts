@@ -1015,7 +1015,13 @@ That's just the way it is.
 That's a fantastic story.
 
 [00:52:04] Art Bell:  
-That's a true story. Yeah. And so-
+That's a true story.
+
+[00:52:06] James McMullen:  
+Yeah.
+
+[00:52:08] Art Bell:  
+And so-
 
 [00:52:09] James McMullen:  
 I must tell you - I, oh, I don't mean to interrupt you, but there is a parallel working here, and as we get more into the Bigfoot phenomena, and it's haunting. I mean, it's what's going on here since Bigfoot has been in the news here the last couple years because of the latest sightings, there is a negative element out there. Get this one - that is physically, consciously, and on weekends out there trying to find a Bigfoot to kill him or her to prove they exist.

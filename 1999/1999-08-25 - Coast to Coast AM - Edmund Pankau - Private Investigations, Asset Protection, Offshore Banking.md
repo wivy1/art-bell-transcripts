@@ -694,7 +694,13 @@ I did.
 Do you have any comments you wish to make on it?
 
 [00:48:28] Edmund Pankau:  
-Well, there's a couple of things, you know. The first thing is they said the judges are insulted with affidavits, and really affidavits are the backbone of a lot of court cases because it gives, in one person's own words, their knowledge of the facts.
+Well, there's a couple of things, you know. The first thing is they said the judges are insulted with affidavits.
+
+[00:48:36] Art Bell:  
+Oh yes.
+
+[00:48:36] Edmund Pankau:  
+And really affidavits are the backbone of a lot of court cases because it gives, in one person's own words, their knowledge of the facts.
 
 [00:48:45] Art Bell:  
 Of course.

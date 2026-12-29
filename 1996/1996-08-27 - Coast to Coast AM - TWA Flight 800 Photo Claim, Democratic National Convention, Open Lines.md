@@ -47,7 +47,13 @@ Ah, long-time listener, long-time fan. I was wondering if you heard the rumors g
 No. No, I haven't heard that. Why would they do that?
 
 [00:28:09] Caller 1 (Ray):  
-I don't know. That's that's just a buzz that's going been been going around for the past couple of hours. Yeah. You know, your good friend Terry Taylor caught the tail end of that when he was over at the convention right before the end of his show.
+I don't know. That's that's just a buzz that's going been been going around for the past couple of hours.
+
+[00:28:15] Art Bell:  
+Yeah.
+
+[00:28:16] Caller 1 (Ray):  
+You know, your good friend Terry Taylor caught the tail end of that when he was over at the convention right before the end of his show.
 
 [00:28:23] Art Bell:  
 Yeah. What is the what does the rumor say about why?
@@ -758,7 +764,13 @@ My name's Chris. I'm from Kansas City.
 Yes, sir.
 
 [01:15:09] Caller 16 (Chris):  
-And just wanting to find out concerning the gentleman here from Kansas City. Yeah. If everybody in the nation was to go onto welfare, what would happen? Just food for thought there.
+And just wanting to find out concerning the gentleman here from Kansas City.
+
+[01:15:15] Art Bell:  
+Yeah.
+
+[01:15:16] Caller 16 (Chris):  
+If everybody in the nation was to go onto welfare, what would happen? Just food for thought there.
 
 [01:15:22] Art Bell:  
 We'd be broke.
@@ -1604,10 +1616,16 @@ Yes, they're Billings Central. It's a couple blocks away from the motel.
 One of the people in Billings, I mean, well, you're a person in Billings, so you tell me. What do you think about this? This guy is he being mistreated, or are the authorities responding in a proper way?
 
 [01:57:53] Caller 26 (Mike):  
-Well, I think they might have. I mean, spraying the water cannon in there and everything a little harsh for guy with rats. It is over now. I work in an office building about four or five blocks away from there, and you can see where the police used to have the street barricaded, and it's no longer barricaded.
+Well, I think they might have. I mean, spraying the water cannon in there and everything a little harsh for guy with rats. It is over now. I work in an office building about four or five blocks away from there, and you can see where the police used to have the street barricaded, and it's no longer barricaded, so.
 
 [01:58:11] Art Bell:  
-So they've got them out. Yep. And the rats?
+So they've got him out?
+
+[01:58:12] Caller 26 (Mike):  
+Yep.
+
+[01:58:13] Art Bell:  
+And the rats?
 
 [01:58:14] Caller 26 (Mike):  
 I would imagine so. Listening to the scanner earlier, I heard them sending some trucks over there and an animal control officer. So.
@@ -3039,7 +3057,13 @@ No, not on that. You know, not on that subject. I would say that, and it would, 
 You know, I have come to the point in this argument of legalization of drugs where I would like to see a test, maybe one state in these U.S. of A. These combined states, where we would legalize drugs and watch and see what happens.
 
 [03:02:56] Caller 44 (Don):  
-Oh, I would. I would like to see it too. You know, I've seen people's you know rap sheets, of course, and I saw a man who had three counts of attempted murder, where he had tried to you know he's actually shot people in the back. He spent 18 months in jail for those total. Yeah. He had one count of possession of marijuana, spent 22 months in jail. Now,
+Oh, I would. I would like to see it too. You know, I've seen people's you know rap sheets, of course, and I saw a man who had three counts of attempted murder, where he had tried to you know he's actually shot people in the back. He spent 18 months in jail for those total.
+
+[03:03:12] Art Bell:  
+Yikes.
+
+[03:03:12] Caller 44 (Don):  
+He had one count of possession of marijuana, spent 22 months in jail. Now,
 
 [03:03:17] Art Bell:  
 Well, let me ask you this: when you encounter a teenager or a young person, fairly young person, and they've got a joint or a small amount of marijuana, what do you do?

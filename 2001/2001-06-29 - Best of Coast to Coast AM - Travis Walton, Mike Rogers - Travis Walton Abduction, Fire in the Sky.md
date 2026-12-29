@@ -1004,10 +1004,10 @@ Huh.
 Well, there was only one one way out of there.
 
 [00:58:06] Art Bell:  
-It was. Can you describe the room? You say it was like a hospital. Was it really hygienic? White color or
+It was. Can you describe the room? You say it was like a hospital. Was it really hygienic? White color or-
 
 [00:58:12] Travis Walton:  
-No? It was metallic, but it was just very bare and it was featureless.
+No, it was metallic, but it was just very bare and it was featureless.
 
 [00:58:18] Art Bell:  
 Incidentally, did you have any sense of movement, Travis? Presumably, you were in a moving craft.
@@ -2508,7 +2508,13 @@ And so I resolved to not tamper with that anymore. I went to see if I could open
 Where am I? Who the hell are you?
 
 [02:34:43] Travis Walton:  
-Yeah, where? Yeah, sure. What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
+Yeah.
+
+[02:34:44] Art Bell:  
+Where am- Yeah, sure.
+
+[02:34:45] Travis Walton:  
+What are these things in here? You know, get me out of here, kind of a basically. It was just babbling, really, but he didn't respond to me. But I thought maybe because of the helmet he was wearing, he couldn't really hear me, or maybe couldn't speak because of that. So when he wanted to take me with him and took me by the arm and led me out of there, I went with him. You know, I was only too eager. He took me on down the hallway in the direction I had been going, and to a small room or passage, I, you know, take to be some kind of an airlock thing, to the left, and when we got outside of that, at this point, we were inside of a large room, a huge domed, curved ceiling room. It was very much easier to breathe outside there. The air was much fresher and cooler, and the light was brighter, and it was a lot like sunlight in a way.
 
 Anyway, he took me down the ramp onto floor below, and I tried to look around because there were other craft, disc-shaped object, large ones inside of here that were sort of different than the one we came out of. But he just hurried me on out of this room, and you know while we were moving quickly, I didn't. I keep trying to ask questions, but he took me down this hallway, out out of this room, down a hallway to another room, and there were some people in there who looked. They were dressed like him,
 
@@ -2973,13 +2979,13 @@ And you go out into the surrounding areas and take other trees, and they don't s
 All right. Well, that's obviously anomalous then, and maybe somebody will help you out with it. What about other obvious tests? For example, did anybody go up there and look for radiation above ambient level? Did anybody look for?
 
 [03:03:44] Mike Rogers:  
-In 1975,
+In 1975, they did.
 
 [03:03:46] Art Bell:  
 They did.
 
 [03:03:47] Travis Walton:  
-They did. Yeah, and they found some, and it was kind of funny the way they just kind of swept it under the rug.
+Yeah, and they found some, and it was kind of funny the way they just kind of swept it under the rug.
 
 [03:03:57] Mike Rogers:  
 Yeah, there's quite a bit of physical evidence connected with this thing, which a lot of people just don't realize. And there were also abnormal magnetic readings there. Travis, I'm sure, remembers off the top of his head what those were.

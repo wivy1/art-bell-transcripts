@@ -302,7 +302,13 @@ So as you read, you said, "Aha! This is it. This is what's been going on."
 [00:28:30] Katharina Wilson:  
 No, I said, "Oh my God, what am I going to do?" And I actually gave the book to my fiancé and said, "You know, I want you to read this." And I just kind of, you know, put my head down and said, "You know, we'll just wait and see." 
 
-And he finished it, and we just looked at each other. We didn't really say anything, but we looked at each other, and it was kind of a sad, intense moment because we knew, without speaking to one another, what we needed to do, and that was to look into that.
+And he finished it, and we just looked at each other. We didn't really say anything, but we looked at each other, and it was kind of a sad, intense moment because we knew, without speaking to one another, what we needed to do-
+
+[00:29:01] Art Bell:  
+Sure.
+
+[00:29:01] Katharina Wilson:  
+-and that was to look into that.
 
 [00:29:03] Art Bell:  
 And so you did.

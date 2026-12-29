@@ -1424,7 +1424,13 @@ All of a sudden, it just dawned on him: round.
 The rising sun.
 
 [02:14:58] Caller 6 (Dan):  
-The rising sun. Yeah. And he is somewhat of a historian, I guess, and he told me that you know this. I didn't hear this story. He didn't tell me about this until I was, you know, probably 15 or 16, but he told me that the Japanese referred to certain islanders as monkeys, and the islanders used to take the Japanese soldiers, which fill their teeth with gold, and break their teeth out and steal their gold teeth.
+The rising sun. Yeah.
+
+[02:14:59] Carol Bowman:  
+Mm-hmm.
+
+[02:15:00] Caller 6 (Dan):  
+And he is somewhat of a historian, I guess, and he told me that you know this. I didn't hear this story. He didn't tell me about this until I was, you know, probably 15 or 16, but he told me that the Japanese referred to certain islanders as monkeys, and the islanders used to take the Japanese soldiers, which fill their teeth with gold, and break their teeth out and steal their gold teeth.
 
 [02:15:25] Carol Bowman:  
 Wow!

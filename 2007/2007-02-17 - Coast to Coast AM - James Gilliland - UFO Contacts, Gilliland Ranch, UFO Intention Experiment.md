@@ -23,7 +23,13 @@ All right, we're going to go to unscreened open lines now, and again that means 
 Hello. My name is Matt. I'm just calling because I want to tell you I agree with you about 9/11. I don't think our president or any other president would like to see the towers get bombed. But I do think that it's a shame that these workers who went down there breathed in all those toxic fumes and all the dust, and the government's not doing a whole lot to help them out.
 
 [00:17:04] Art Bell:  
-Well, you know what surprised me? I was talking to somebody else earlier today about that, and it's that if you recall correctly, about well, it was within hours, literally within hours of the 9/11 disaster. They were saying, "Oh, the air-the air is fine." Now, that's crazy. Let's think about this for a moment, folks. Buildings containing a lot of asbestos, a lot of just unimaginable amounts of chemicals burned, crashed, infected the air. It was so thick that breathing apparatus was required. And within a day or two, the government was saying, "Oh, oh, the air-the air is okay." Well, as we all know now, there have been substantial numbers of people who have come down with terrible lung disease from breathing that air, and I just I don't understand how they could say the air was okay. Maybe somebody did some measurement somewhere and it said it was breathable. I don't know, but it's quite a stretch, and I even I have a very difficult time believing that all was well. Just literally, what 20, 24, 48 hours after the buildings came down, no way. First-time caller line, you're on the air.
+Well, you know what surprised me?
+
+[00:17:06] Caller 1 (Matt):  
+What's that?
+
+[00:17:06] Art Bell:  
+I was talking to somebody else earlier today about that, and it's that if you recall correctly, about well, it was within hours, literally within hours of the 9/11 disaster. They were saying, "Oh, the air-the air is fine." Now, that's crazy. Let's think about this for a moment, folks. Buildings containing a lot of asbestos, a lot of just unimaginable amounts of chemicals burned, crashed, infected the air. It was so thick that breathing apparatus was required. And within a day or two, the government was saying, "Oh, oh, the air-the air is okay." Well, as we all know now, there have been substantial numbers of people who have come down with terrible lung disease from breathing that air, and I just I don't understand how they could say the air was okay. Maybe somebody did some measurement somewhere and it said it was breathable. I don't know, but it's quite a stretch, and I even I have a very difficult time believing that all was well. Just literally, what 20, 24, 48 hours after the buildings came down, no way. First-time caller line, you're on the air.
 
 [00:18:35] Caller 2:  
 Hi, Art.

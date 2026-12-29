@@ -3380,10 +3380,22 @@ Okay, hello, Art.
 Yeah, hi, Kenny.
 
 [02:15:48] Kenny Young:  
-Okay, all right. So,
+Okay.
 
-[02:15:49] Art Bell:  
-You know what I heard at the end was two people comforting each other by rationalizing. That's what I heard. What did you hear?
+[02:15:48] Art Bell:  
+All right. So, you know what I heard at the end was two people comforting each other by rationalizing.
+
+[02:15:59] Kenny Young:  
+Mm-hmm.
+
+[02:15:59] Art Bell:  
+That's what I heard.
+
+[02:16:00] Kenny Young:  
+Right.
+
+[02:16:00] Art Bell:  
+What did you hear?
 
 [02:16:02] Kenny Young:  
 Well, you know, this is the gentleman is being very candid by admitting, well, what we've been looking at has been a star.

@@ -980,7 +980,13 @@ Well, see, I again don't find those things. I don't believe that they're mutuall
 Only as we make it so. We have is our invention,
 
 [01:28:32] Barbie Taylor:  
-And I think it's only relevant here in this third-dimensional reality. I think that's not relevant other places, and I believe that's why when we get into those arguments, and some scientists get into the arguments that, well, certainly there can't be visitations here from outer space because of the distance that would need to be traveled, and because of the speed of light and so forth. I think that's a misunderstanding, and that these beings who are so much more evolved technologically than we are, that they are able to travel through time in a different way than we are.
+And I think it's only relevant here in this third-dimensional reality. I don't think it's relevant other places.
+
+[01:28:37] Art Bell:  
+That, that I tend to agree with. No.
+
+[01:28:40] Barbie Taylor:  
+And I believe that's why when we get into those arguments, and some scientists get into the arguments that, well, certainly there can't be visitations here from outer space because of the distance that would need to be traveled, and because of the speed of light and so forth. I think that's a misunderstanding, and that these beings who are so much more evolved technologically than we are, that they are able to travel through time in a different way than we are.
 
 [01:29:09] Art Bell:  
 That may be true.

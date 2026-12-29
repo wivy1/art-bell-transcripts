@@ -827,10 +827,10 @@ Nope. Then.
 Ah, then I was spy, military spy who worked against America, undercover Russian agency correspondent, and my main, more primary mission in this country it was penetration through American national security system. First of all, trying to find American plans and intentions connected with military use against former Soviet Union and last period of my life in Washington D.C., Russian Federation.
 
 [00:58:30] Art Bell:  
-But how would you do that? I mean, you are obviously a Russian, ostensibly a reporter, and so how would you get close to any important U.S. defense information?
+But how would you do that? I mean, you are obviously a Russian, ostensibly a reporter, and so how would you get close to any important U.S. defense information? Can you say how?
 
-[00:58:50] Stanislav Lunev:  
-Can you say how? It's very typical spy business. Because first of all, I need to find people who was possible for recruitment and develop relations with this person to the stage when this person began to assist me in my spy business. It means recruitment of people.
+[00:58:51] Stanislav Lunev:  
+It's very typical spy business. Because first of all, I need to find people who was possible for recruitment and develop relations with this person to the stage when this person began to assist me in my spy business. It means recruitment of people.
 
 [00:59:13] Art Bell:  
 And what did you look for? Did you look for people who were in financial trouble, people who were in some way dissatisfied with their jobs, or what constituted a good prospect for recruitment?
@@ -1274,13 +1274,19 @@ New Russians, which appeared in time of the USSR destruction and creation of so-
 So that is who I am dealing with: is the new Russians. I'm sure that is true. Are these the people in Russia now that we think of as the capitalists, the ones who are making money, the few that are making money?
 
 [01:41:36] Stanislav Lunev:  
-No, just now there are tens of thousands of people who are existing on so-called business, who try to make money from everything as possible, and usually cheating each other. But this is the beginning of capitalism, and in time when by in time when Russians themselves name the capitalism, you know how do they name it? Capitalism Jurassic Park style.
+No, just now there are tens of thousands of people who are existing on so-called business, who try to make money from everything as possible, and usually cheating each other. But this is the beginning of capitalism, and in time when by in time when Russians themselves name the capitalism, you know how do they name it?
+
+[01:42:07] Art Bell:  
+Yeah.
+
+[01:42:08] Stanislav Lunev:  
+Capitalism Jurassic Park style.
 
 [01:42:10] Art Bell:  
-Jurassic Park style,
+Jurassic Park style.
 
-[01:42:14] Stanislav Lunev:  
-Yes. They of course trying to make business by cheating people, lying somewhere and everywhere and to everybody. But what can you expect from country which under control of more than strange government, under control of absolutely unresponsible people?
+[01:42:12] Stanislav Lunev:  
+Jurassic Park style, yes. They of course trying to make business by cheating people, lying somewhere and everywhere and to everybody. But what can you expect from country which under control of more than strange government, under control of absolutely unresponsible people?
 
 [01:42:39] Art Bell:  
 Well, we hear rumors in the United States of 100 Russian suitcase-sized nuclear weapons. That 100 of those are someplace, and of course, with all the money trouble in Russia, we worry that other nuclear weapons have left Russia and are going to the hands of terrorists around the world. Do you believe that is happening?
