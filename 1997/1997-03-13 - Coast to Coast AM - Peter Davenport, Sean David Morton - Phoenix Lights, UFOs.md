@@ -35,13 +35,13 @@ Yeah.
 So what are people saying? What is the best description of these objects so far?
 
 [00:14:29] Peter Davenport:  
-Yeah, there've been multiple descriptions, but the people up in northern Arizona saw lights that were distinctly red. By the time they'd gotten down to Phoenix, they were white, the color of stars, bluish white. People described. But excuse me, I'm suffering from a cold here tonight.
+Yeah, there've been multiple descriptions, but the people up in northern Arizona saw lights that were distinctly red. By the time they'd gotten down to Phoenix, they were white, the color of stars, bluish white. People described. But excuse me, I'm suffering from a cold here tonight, but-
 
 [00:14:46] Art Bell:  
-So, sir, most of the people
+So are most of the people I know.
 
-[00:14:47] Peter Davenport:  
-I know. Yeah. It is still not clear to me whether we're dealing with one extremely large object or whether, in point of fact, there were five objects. I think the best report, one of the best we took from Phoenix was from an amateur astronomer who was looking at these objects. He apparently has very good vision. He was able to discern that each one of the five lights that he was looking at itself individually was made up of two lights, two faint lights. It looks to me as though we were dealing with we are dealing with a fleet of objects. They he reported or another observer reported that when one turned they all turned together as if by the same command. Now I don't know if that's changing orientation of lights on a single large object or what. We rarely really know what we're dealing with here, but there's no doubt but what there was a dramatic sighting over Arizona.
+[00:14:48] Peter Davenport:  
+Yeah. It is still not clear to me whether we're dealing with one extremely large object or whether, in point of fact, there were five objects. I think the best report, one of the best we took from Phoenix was from an amateur astronomer who was looking at these objects. He apparently has very good vision. He was able to discern that each one of the five lights that he was looking at itself individually was made up of two lights, two faint lights. It looks to me as though we were dealing with we are dealing with a fleet of objects. They he reported or another observer reported that when one turned they all turned together as if by the same command. Now I don't know if that's changing orientation of lights on a single large object or what. We rarely really know what we're dealing with here, but there's no doubt but what there was a dramatic sighting over Arizona.
 
 [00:15:46] Art Bell:  
 All right, did anybody anybody take out a camera?
@@ -919,7 +919,13 @@ But I'm not positive.
 Well, I guess obviously the downside is is that one, if one is telepathic, then one begins to become sort of like a hive mind, you become like bees or ants or I don't know the gray bees or something, where you begin to lose your individuality and individual forms of thought by constantly sharing a group consciousness. So I mean that's the downside to it is that we're bombarded by other people's thoughts and ideas and opinions, and eventually does that kill emotion? In
 
 [01:21:18] Art Bell:  
-Well that that's right. He backs it up by suggesting if you take a very few birds and put them on an uninhabited island, they will very, very quickly evolve in many ways because they must. But if you put gazillions of birds on an island, they will not quickly evolve. The process will be very, very slow. So they form structures. That's correct.
+Well that that's right. He backs it up by suggesting if you take a very few birds and put them on an uninhabited island, they will very, very quickly evolve in many ways because they must. But if you put gazillions of birds on an island, they will not quickly evolve. The process will be very, very slow. So-
+
+[01:21:42] Sean David Morton:  
+They form structures.
+
+[01:21:43] Art Bell:  
+That's correct.
 
 [01:21:44] Sean David Morton:  
 They basically form structures which are much, much harder to break and function, and I think that that's what a lot of what's going to happen is is the breaking up globally of governments and structures, and that's why things like you know the Delphi Associates newsletter that I work on, why your show is so important, why all of these things, because they're we're you know we're attacking the structures, and a lot of these ways we're breaking down the old things that don't work, but we have to come up with something else together that literally is going to replace those old structures, and I think that that's what the primary point of what we're going to see is going to be about. Now 2012 is important because there's a military report which is called the Flight of the Key Bird, and what they did is that they were doing mapping somewhere around 19 in the early part of 1945, and then all the way up through the 1960s, where they were saying that electromagnetic north was jumping. And in this military report, they were saying that if electromagnetic north jumps to a point of where it hits true north, that there is the possibility of a electromagnetic polar shift, not a physical polar shift, but an electromagnetic polar shift.

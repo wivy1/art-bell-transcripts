@@ -910,10 +910,28 @@ So I do have a superpower. I have like probably ten of them I could choose from.
 Well, give me your most impressive. Let's begin there.
 
 [00:59:42] Caller 15:  
-Well, I'll go with because the guy ahead of me, if you said the whole weird dream thing that happens to me really all the time.
+Well, I'll go with because the guy ahead of me, if you said the whole weird dream thing?
+
+[00:59:49] Art Bell:  
+Yeah.
+
+[00:59:49] Caller 15:  
+That happens to me.
+
+[00:59:51] Art Bell:  
+Really?
+
+[00:59:51] Caller 15:  
+All the time. Yes!
 
 [00:59:53] Art Bell:  
-Yes. In other words, you have frequent predictive dreams. Oh wow!
+In other words, you have frequent predictive dreams.
+
+[00:59:56] Caller 15:  
+Oh, yeah.
+
+[00:59:56] Art Bell:  
+Oh wow!
 
 [00:59:58] Caller 15:  
 And both of my daughters do as well.
@@ -2449,7 +2467,19 @@ Yeah, okay. You remember drinking from a bottle?
 Yeah, actually, I remember that my mom breastfed me.
 
 [02:11:02] Art Bell:  
-So you remember breastfeeding? Well, this is pretty good, actually. Yeah, pretty good.
+So you remember breastfeeding?
+
+[02:11:04] Caller 33:  
+Well -
+
+[02:11:04] Art Bell:  
+Well, this is pretty good, actually.
+
+[02:11:05] Caller 33:  
+Yeah.
+
+[02:11:06] Art Bell:  
+Yeah, pretty good.
 
 [02:11:08] Caller 33:  
 Well, also, when I was in kindergarten, I was eating with utensils. You know, of course, and I've been playing with one of my utensils, a fork, and I kind of noticed that the fork is bending quite easily. And I showed it to my friend of mine, and my friend she tried it on hers, but she couldn't. And I ended up actually breaking my fork. So I tried on hers, and it was pretty easy too. Of course, you know, other people, other kids noticed it.

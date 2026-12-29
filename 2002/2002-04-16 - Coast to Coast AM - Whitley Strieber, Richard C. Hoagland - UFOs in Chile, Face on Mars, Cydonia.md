@@ -971,10 +971,10 @@ I know all that.
 All right, but anyway, you got blackout.
 
 [01:08:11] Richard C. Hoagland:  
-I move a few miles away, and this is what you sound like. Okay, listen. Okay. Wow.
+I move a few miles away, and this is what you sound like. Okay, listen.
 
-[01:08:21] Art Bell:  
-That's incredible.
+[01:08:16] Art Bell:  
+Okay. Wow. That's incredible.
 
 [01:08:22] Richard C. Hoagland:  
 Isn't that delightful?
@@ -1268,16 +1268,16 @@ He was like a 90-pound weakling.
 Yeah, it's a big giant story. He did what the Egyptians did. He did what the Egyptians did. He did the impossible.
 
 [01:20:54] Richard C. Hoagland:  
-He did the impossible. There was a story in one of the booklets they give out that when he was moving it from one site to another, which is a very important point, because the geometry and the location on the terrestrial grid is important.
+He did the impossible. There was a story in one of the booklets they give out that when he was moving it from one site to another, which is a very important point, because the geometry and the location on the terrestrial grid is important for-
 
 [01:21:08] Art Bell:  
-Why did he have to move it, Richard? Ah,
+Why did he have to move it, Richard?
 
-[01:21:11] Richard C. Hoagland:  
-No one knows.
+[01:21:10] Richard C. Hoagland:  
+Ah, no one knows.
 
 [01:21:12] Art Bell:  
-No one knows.
+No one knows?
 
 [01:21:12] Richard C. Hoagland:  
 My feeling is that he miscalculated where he originally was supposed to put it, and he had to pick the whole damn thing up, which is hundreds of tons of stone.
@@ -2225,7 +2225,7 @@ Right. Sure.
 In these things, I thought maybe they were more interesting in that they were also architectural forms, like entrances. Now we get the THEMIS image with enough resolution so you can see the geometry, particularly on the left-hand one, which is not destroyed.
 
 [02:19:14] Art Bell:  
-No, I see it.
+No, I, I clearly see it.
 
 [02:19:15] Richard C. Hoagland:  
 Where you see the rectangular, and if you click on it, it gets bigger, and you can see it easier.
@@ -2588,7 +2588,7 @@ Yes.
 The budget has increased substantially.
 
 [02:41:28] Art Bell:  
-Really? Well, then they obviously like it.
+Really? Well, then they, they obviously like it.
 
 [02:41:31] Richard C. Hoagland:  
 They like it, and we want to really, really like it. And there's anyway, I'll have more to report to people. Now, the one thing that I can tell everybody that has remained exactly the same is that I am dead serious, and so is Thom, about including as many folks in this audience who want to be in this thing. In don't laugh, Art.

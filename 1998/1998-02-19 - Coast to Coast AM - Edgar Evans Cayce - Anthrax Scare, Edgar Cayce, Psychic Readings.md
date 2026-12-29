@@ -134,13 +134,13 @@ Well, the stars didn't have as much effect on anybody's life as his previous lif
 Did he get any information on who he had been in a previous life?
 
 [00:12:38] Edgar Evans Cayce:  
-How much? God said he did. It was a long time ago, and it was several previous lifetimes. I don't remember all the details of that. Now you can. There's a book been a recent book been written about it. I think that mentioned some of his previous incarnations of.
+How much? God said he did. It was a long time ago, and it was several previous lifetimes. I don't remember all the details of that. Now you can. There's a book been a recent book been written about it. I think that mentioned some of his previous incarnations.
 
 [00:12:56] Art Bell:  
 When did you become aware? How old were you when you realized your dad was different?
 
 [00:13:04] Edgar Evans Cayce:  
-Well, you know, growing up in a family is a little different than being exposed to this from you know all at once from the outside. And when I was real little, excuse me, I thought everyone's father gave readings. You know, I didn't.
+Well, you know, Art, growing up in a family is a little different than being exposed to this from you know all at once from the outside. And when I was real little, excuse me, I thought everyone's father gave readings. You know, I didn't.
 
 [00:13:18] Art Bell:  
 Ah.
@@ -418,7 +418,7 @@ Well, of course, I had life readings. I don't talk about my personal readings, b
 Did he pass on to you any inherited ability?
 
 [00:36:56] Edgar Evans Cayce:  
-I don't have any psychic ability. The only thing I can remember, I had a dream once. I was eating a giant marshmallow, and when I woke up, the pillow was gone. I was kidding, but I don't. I really don't have any psychic abilities.
+I don't have any psychic ability, Art. The only thing I can remember, I had a dream once. I was eating a giant marshmallow, and when I woke up, the pillow was gone. I was kidding, but I don't. I really don't have any psychic abilities.
 
 [00:37:16] Art Bell:  
 What has it been like? You're now 80. What has it been like, sir, living with what your father was all these years? It surely has changed your life and shaped and affected your life completely.

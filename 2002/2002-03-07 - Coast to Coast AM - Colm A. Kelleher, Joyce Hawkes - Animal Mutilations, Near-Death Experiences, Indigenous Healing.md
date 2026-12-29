@@ -26,10 +26,22 @@ Well, there have been a few more cases, but there's really been a very large res
 All right. Well, as people listen to what you're about to say, I want them to bear in mind this possible explanation of you know satanic doings causing this, because some of the evidence that you're about to present seems to contradict that possibility. But you go right ahead and tell us about yeah.
 
 [00:05:51] Colm A. Kelleher:  
-Well, the element of ritual that I was talking about, I think, is very much present in some of these cases, but in terms of satanic ritual, we're very skeptical about whether or not satanic cults or whatever are involved in this.
+Well, the element of ritual that I was talking about, I think, is very much present in some of these cases, but in terms of satanic ritual, we're very skeptical about whether or not satanic
+
+[00:06:08] Art Bell:  
+Oh?
+
+[00:06:08] Colm A. Kelleher:  
+cults or whatever are involved in this.
 
 [00:06:10] Art Bell:  
-Oh, and then when you said ritual, you weren't necessarily referring to.
+Oh!
+
+[00:06:11] Colm A. Kelleher:  
+Um, I-
+
+[00:06:11] Art Bell:  
+Well then, then when you said ritual, you weren't necessarily referring to-
 
 [00:06:17] Colm A. Kelleher:  
 That's correct.
@@ -518,10 +530,16 @@ That's a batch of years. Yes, it is, and that's a very heavily credentialed back
 Well, one little comment on what you just said. I also really loved the work. I enjoyed working with the electron microscope. It was truly a thrill to sit at this huge instrument that weighs a ton and peer inside of cells. We had a wonderful lab, and it was at the height of my career. I had a crew working for me. Was traveling internationally, giving a lot of lectures and publishing, and
 
 [00:49:20] Art Bell:  
-And tell me a little bit about this laser work. What is that? Q-switched lasers, this pulsed lasers.
+And tell me a little bit about this laser work.
+
+[00:49:24] Joyce Hawkes:  
+Uh-huh.
+
+[00:49:24] Art Bell:  
+What, what is that? Q-switched lasers, this pulsed lasers, what?
 
 [00:49:30] Joyce Hawkes:  
-Was really exotic. I collaborated with a group at the Oregon Graduate Center. They were developing a research laser for fusion reactors. Eventually, that was dropped because fusion reactors were considered to be too goopy and dangerous.
+It was really exotic. I collaborated with a group at the Oregon Graduate Center. They were developing a research laser for fusion reactors. Eventually, that was dropped because fusion reactors were considered to be too goopy and dangerous.
 
 [00:49:47] Art Bell:  
 Right.
@@ -1637,7 +1655,13 @@ Yeah, they added an office of alternative medicine, and now it's become an insti
 Right. Who is? Who is? Do you know?
 
 [01:59:00] Joyce Hawkes:  
-Well, right. There's some, as I said, from NIH. Some Cleveland Clinic is supporting. There are little hints of it at the Science and Consciousness meeting that where Dean Radin was. So there's some private work going on, some of the in the public sector. What is exciting?
+Well, right. There's some, as I said, from NIH. Some Cleveland Clinic is supporting. There are little hints of it at the Science and Consciousness meeting that where Dean Radin was. So there's some private work going on, some of the in the public sector.
+
+[01:59:20] Art Bell:  
+Would it-
+
+[01:59:20] Joyce Hawkes:  
+And it's exciting.
 
 [01:59:22] Art Bell:  
 Would it be your view that if there is a quantum level effect, that one person in concentration would be as much as 1 million people in concentration, or trying to heal? In other words, would there be a collective effect? Do you believe, or do you believe the power channels as easily through one as 1 million?

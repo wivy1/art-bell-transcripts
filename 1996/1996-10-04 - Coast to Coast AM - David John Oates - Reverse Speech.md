@@ -778,7 +778,13 @@ We'll run it forward again. Now I'm getting into some of the controversial stuff
 No, I don't care.
 
 [00:50:15] David John Oates:  
-Okay, so here we go. I'll run it forwards and I'll just keep it going backwards at three speeds. Bear in mind, reverse speech is complementary. Whatever you're saying forwards, the reversal relates to that and adds extra information to it, or confirms it, or denies it. Right. So here it is, forwards and backwards.
+Okay, so here we go. I'll run it forwards and I'll just keep it going backwards at three speeds. Bear in mind, reverse speech is complementary. Whatever you're saying forwards, the reversal relates to that and adds extra information to it, or confirms it, or denies it.
+
+[00:50:30] Art Bell:  
+Right.
+
+[00:50:30] David John Oates:  
+So here it is, forwards and backwards.
 
 [00:50:32] Bill Clinton (recording):  
 Secretary Christopher has talked with Prime Minister Netanyahu more than once, and we have been in touch several times with Chairman Arafat.

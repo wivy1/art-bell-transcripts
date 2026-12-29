@@ -464,7 +464,13 @@ Oh, of course, because he's weak. Oh, but they really like Putin.
 All right. Well, I don't. I don't want to get you in any trouble. But I mean, when I say you're, are you getting good news there? I doubt you get CNN, for example, right?
 
 [00:51:17] Caller 5 (Joe):  
-Yes, I can listen to CNN. Anything I got VPN, and that's how I can get out and watch football games and all of that stuff. Yes.
+Yes, I can listen to CNN. Anything I got VPN, and that's how I can
+
+[00:51:22] Art Bell:  
+Oh.
+
+[00:51:22] Caller 5 (Joe):  
+Get out and watch football games and all of that stuff. Yes.
 
 [00:51:26] Art Bell:  
 Oh, now wait a minute. They don't let football in.

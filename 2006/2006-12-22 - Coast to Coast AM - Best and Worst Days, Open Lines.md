@@ -1108,7 +1108,13 @@ Maybe it was maybe it was death coming to collect your soul.
 Well, I don't know if he was coming to collect me because he missed out. But
 
 [02:06:11] Art Bell:  
-Maybe because that's what maybe because you ran into the house. Although I could be a warning. Yeah.
+Maybe because that's what maybe because you ran into the house. Although I wouldn't really think that would stop death.
+
+[02:06:15] Caller 23 (John):  
+I took it as a warning.
+
+[02:06:17] Art Bell:  
+Yeah.
 
 [02:06:19] Caller 23 (John):  
 I don't know. Maybe because I smoke. Maybe because I'm doing something wrong in life. I don't know. But
@@ -1347,7 +1353,13 @@ Okay, Chuck. Well, thank you very much for the call. Reverse speech was indeed a
 Hello, Art. Thank you very much for taking my call. Earlier, you mentioned about your problems with your smoking habit, and that distressed me to hear it. So, I just wanted to offer you a suggestion to hopefully help you kick the habit, and I would suggest trying sunflower seeds.
 
 [02:35:38] Art Bell:  
-Sunflower seeds. You mean to keep yourself busy? Well, I'm using. Yeah, I'm using. I'll tell you what I'm doing. I'm using the gum right now, and that is. I don't know what happened there. That is helping quite a bit. The gum is helping quite a bit, but a number of people have sent me emails about a new product that's on the market, I doubt very much it's available here. But there is some new product on the market that apparently changes something in your brain. You know the receptors in your brain that want nicotine. So I'm stretching, and I'll try and give that a shot. Let's go to Bill in Arizona. Bill, you're on the air.
+Sunflower seeds. You mean to keep yourself busy? Well, I'm using-
+
+[02:35:41] Caller 32 (Alex):  
+Exactly.
+
+[02:35:43] Art Bell:  
+Yeah, I'm using. I'll tell you what I'm doing. I'm using the gum right now, and that is. I don't know what happened there. That is helping quite a bit. The gum is helping quite a bit, but a number of people have sent me emails about a new product that's on the market, I doubt very much it's available here. But there is some new product on the market that apparently changes something in your brain. You know the receptors in your brain that want nicotine. So I'm stretching, and I'll try and give that a shot. Let's go to Bill in Arizona. Bill, you're on the air.
 
 [02:36:23] Caller 33 (Bill):  
 Well, first of all, Art, let me tell you that you may have burnt your tongue, but you saved mine because just as you said it, I was about to take a drink out of a hot, hot cup of coffee.

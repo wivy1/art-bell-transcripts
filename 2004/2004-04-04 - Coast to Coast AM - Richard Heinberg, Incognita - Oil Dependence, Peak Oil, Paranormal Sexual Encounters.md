@@ -629,7 +629,13 @@ Okay, right.
 We can always build more refineries. You can't build them overnight. Obviously, it takes months and months and a lot of investment. But it's that's doable. But when the peak in global oil production arrives, nothing we can do. No amount of investment will change that. We'll be on the downhill side, and we know this is going to happen because it's already happened in country after country. I mean, the United States is the best example of that. The U.S. is where the oil industry started back in 1859 with the first commercial oil well in Pennsylvania, and for decades the U.S. was the world's foremost oil producing nation. In fact, we were the world's foremost oil exporting nation. We were the Saudi Arabia of the late 19th and early 20th centuries. The U.S. became the most mature oil producing province in the world, which means there were more oil wells drilled in the U.S. than in the rest of the world put together.
 
 [00:58:25] Art Bell:  
-All right. Well, here's something that you can clarify for me. Yeah. Right, you are on all of that, but then we started capping a lot of wells, and here too is a great deal of controversy. I've heard it said that we have capped a lot of wells, and perhaps wisely so, in that we are now using up the rest of the world's oil-the Middle East oil, the oil coming from wherever-and that if necessary, it's like a sort of a strategic reserve that's still in the ground. Is there anything to that?
+All right. Well, here's something that you can clarify for me.
+
+[00:58:28] Richard Heinberg:  
+Yeah.
+
+[00:58:29] Art Bell:  
+Right you are on all of that, but then we started capping a lot of wells, and here too is a great deal of controversy. I've heard it said that we have capped a lot of wells, and perhaps wisely so, in that we are now using up the rest of the world's oil-the Middle East oil, the oil coming from wherever-and that if necessary, it's like a sort of a strategic reserve that's still in the ground. Is there anything to that?
 
 [00:58:58] Richard Heinberg:  
 Oh, there may be some truth to that, but basically, the U.S. is past its production peak and will never produce oil again at anywhere near the rate that it was doing in the 1960s.
@@ -1970,7 +1976,13 @@ Quite quickly.
 Yeah, we'll have to move producers and consumers closer together. All of this business of you know driving an hour or two every day to go to and from work or to stores to shop and so on, that is going to have to change. And we're also going to have to find ways to do with fewer personal cars. I mean, the idea of car co-ops is, I think, a good one. And also building more public transportation infrastructure, the way they have in Europe. In many ways, I think the Europeans are much better positioned to handle the energy crunch than we are in the U.S.
 
 [02:36:45] Art Bell:  
-You know, it's funny. I listen to this, and even in my own mind, I'm really not ready for the party to be over. That's the truth. Yeah. I'm not. I mean, I understand what we're facing and what you're saying. I believe to be true, but I'm not ready for the party to be over. I can't imagine living the kind of life that you're really talking about. I can't imagine that. You know, my car in a car co-op. Give me a break.
+You know, it's funny. I listen to this, and even in my own mind, I'm really not ready for the party to be over. That's the truth.
+
+[02:36:58] Richard Heinberg:  
+Yeah.
+
+[02:36:58] Art Bell:  
+I'm not. I mean, I understand what we're facing and what you're saying. I believe to be true, but I'm not ready for the party to be over. I can't imagine living the kind of life that you're really talking about. I can't imagine that. You know, my car in a car co-op. Give me a break.
 
 [02:37:14] Richard Heinberg:  
 Yeah.

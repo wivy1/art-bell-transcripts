@@ -1997,10 +1997,10 @@ Okay.
 Suppose you were to hook up with somebody who said that they already had access to a computer up at the infamous Area 51, and they had information about what our government knows about alien presence.
 
 [02:14:18] Kevin Mitnick:  
-In other words, would my need to know interfere with my ability to think rationally? Would
+In other words, would my need to know interfere with my ability to think rationally?
 
 [02:14:26] Art Bell:  
-Your lust to know overtake your fear of a repeated visit to a facility that you know all too well?
+Would your lust to know overtake your fear of a repeated visit to a facility that you know all too well?
 
 [02:14:36] Kevin Mitnick:  
 No, no, I don't. The I know for a fact. I definitely would be interested in the answer, but not to the point of violating the law to find out. I would just figure somebody else would do it, and then they would release the information anyway.

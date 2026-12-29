@@ -1443,7 +1443,19 @@ Intellectually, I understand precisely what you're saying.
 Yeah.
 
 [01:40:43] Art Bell:  
-I- But I've got - I've got to be honest with you. I- You know.
+I, I- But I've got-
+
+[01:40:44] Patrick Quirk:  
+I know.
+
+[01:40:44] Art Bell:  
+I've got to be-
+
+[01:40:45] Patrick Quirk:  
+I know.
+
+[01:40:45] Art Bell:  
+Honest with you. I, I- You know.
 
 [01:40:47] Patrick Quirk:  
 It's hard. It's difficult.
@@ -1755,13 +1767,13 @@ Okay.
 All of it. But first, we must glean how it can assist us or help ourselves.
 
 [01:57:12] Caller 11:  
-Right.
+Right. Right.
 
 [01:57:13] Patrick Quirk:  
-Right. Then we understand it.
+Then we understand it.
 
 [01:57:14] Caller 11:  
-And I'm not afraid of it.
+And I'm, I'm not afraid of it.
 
 [01:57:16] Patrick Quirk:  
 Don't be.

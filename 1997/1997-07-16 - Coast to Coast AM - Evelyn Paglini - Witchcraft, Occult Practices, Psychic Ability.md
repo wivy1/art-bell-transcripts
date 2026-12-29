@@ -542,7 +542,7 @@ She made up her mind quick. "I want this man."
 All right, then there was…
 
 [00:52:17] Evelyn Paglini:  
-Wonderful. That is a beautiful story.
+It's wonderful. That is a beautiful story.
 
 [00:52:20] Art Bell:  
 No, I've never told it. There's one more story that the audience has heard, and this one occurred. We've been married, of course, many years now, but this one occurred, I think, about a year ago. Evelyn. She could be more specific, but I receive a lot of mail. I receive some horrid things in the mail. People have sent me cat ears, horrible things.
@@ -665,7 +665,7 @@ Yes. Mm-hmm.
 Yes. There are some, but basically you can use any animal. All you have to do is tap into the vibration and the soul and the power of that animal and what it's used for. And very definitely, you can use it. Again, how do you use it?
 
 [00:58:43] Art Bell:  
-Cats, for some reason, in my case, have always seemed mystical and very, very interesting creatures. And I have three of them. And there have been references to cats frequently. What about cats? Are they good familiar?
+Cats, for some reason, in my case, have always seemed mystical and very, very interesting creatures. And I have three of them. And there have been references to cats frequently. What about cats? Are they good familiars?
 
 [00:59:03] Evelyn Paglini:  
 Always have been. They have been excellent as familiars. They have been used back into Egypt time. You had a cult that was Bast, and that was the cat.
@@ -869,16 +869,28 @@ That is the result of what can be achieved by the concentration and the laser be
 All right, we discussed earlier karma, and that if you do a negative thing to somebody without justification, key phrase without justification. We'll come back to you times ten. If this person has harmed you in a deadly, unforgivable manner, and I am not a forgiving person, I am a person who comes back at whoever comes at me. I've done that all my life, Evelyn, one way or the other, in the physical or if it can be done elsewise. Elsewise doesn't matter to me. I don't turn the other cheek, and I don't allow people to trump over me. In this case that we are now discussing, you know I am not going to allow that to occur, one way or the other.
 
 [01:30:35] Evelyn Paglini:  
-That is correct, and you have an exceptional case, and that's the difference. You're not coming because someone has insulted you or put you down, or talked behind your back.
+That is correct, and you have an exceptional case, and that's the difference. You're not coming because someone has insulted you or put you down-
 
 [01:30:45] Art Bell:  
+No, no.
+
+[01:30:46] Evelyn Paglini:  
+Or talked behind your back.
+
+[01:30:47] Art Bell:  
 No, no.
 
 [01:30:48] Evelyn Paglini:  
 You're coming from real justification.
 
 [01:30:53] Art Bell:  
-Serious deadly harm, and so I am prepared to return in kind. Now, that would mean that karmically I would not soon be paying times ten.
+Serious deadly harm, and so-
+
+[01:30:54] Evelyn Paglini:  
+Serious, deadly justification. Absolutely.
+
+[01:30:56] Art Bell:  
+I am prepared to return in kind. Now, that would mean that karmically I would not soon be paying times ten.
 
 [01:31:05] Evelyn Paglini:  
 No. You would not. And neither would any person who you went to help, assist, or perform. Because all you're doing is setting up a mirror, and the person is receiving what they have sent. What they have given was deadly. So in return, the mirror sends it back. Justification. You are innocent.

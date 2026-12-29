@@ -26,7 +26,7 @@ But there was a striking anomaly, and that was in the testing. There was the amo
 Really.
 
 [00:01:36] Linda Moulton Howe:  
-And as I sat there and watched, you could see a scope. You could actually see the ions as the he was using oxygen atoms that would go down and bombard the surface of our material, and then that would scatter up the ions, which this machine would measure. And you could actually see ions from his baseline metal and what it looked like as it changed to 24, 25, and 26, and then our sample, and it was a dramatic change.
+And as I sat there and watched, you could see a scope. You could actually see the ions as the he was using oxygen atoms that would go down and bombard the surface of our material, and then that would scatter up the ions, which this machine would measure. And you could actually see ions from his baseline metal and what it looked like as it changed to 24, 25, and 26, and then our sample, and it was a dramatic change on the scope.
 
 [00:02:04] Art Bell:  
 And you're saying it's 65 times normal?
@@ -36,6 +36,9 @@ Yeah, 65 times more than was coming off of his baseline metal sample, and he gav
 
 [00:03:45] Art Bell:  
 All right, Linda. Let me stop you.
+
+[00:03:45] Linda Moulton Howe:  
+So-
 
 [00:03:47] Linda Moulton Howe:  
 Yeah.
@@ -77,7 +80,7 @@ That's right.
 And it's very clear that we need people to try this, and I'm hoping in the next few weeks that we might actually get some feedback from a variety of people around the country who said they're going to try that.
 
 [00:04:57] Art Bell:  
-This would be Tesla technology that would produce this kind of voltage.
+This would be Tesla technology that would produce this kind of voltage. Yes.
 
 [00:05:01] Linda Moulton Howe:  
 Yeah, getting up to 1 million volts.

@@ -1586,7 +1586,19 @@ Yes, ma'am.
 And Mr. Bruce, my son and I are experiencing ongoing psychic attacks. I'd like to give you some of the background on it and see if you can advise me on it. If you have any advice, anything we could do to stop it. When my son was 11 years old, he was attacked by a poltergeist. He was bitten, scratched, poked, punched, had his hair yanked, and all the general poltergeist stuff. A whole lot of things happened. But anyway, he is now 33 years old. The violent attacks have stopped, but there still seems to be attacks like his he tries to get a job and I bought him so many cars. His motors will blow up, his tires will explode, his batteries will explode, and it's too much to be coincidence. And I'm wondering if the poltergeist attack could be connected to a curse because we had evicted some people from our house that were homeless. They lived there for quite a while, and then they started trying to take over the house, so we evicted them. And shortly after we evicted them, I found photographs of my son where an X had been marked through his face.
 
 [02:25:27] Art Bell:  
-Oh my God, ma'am, can you hold on for a moment? We've got a break here at the bottom of the hour. All right. All right. Good. Hold on, because I do want to hear the rest of this. An X. Yes. Well, Robert was mentioning physical manifestations of those possessed in this manner and those who are witches. That was just a bit earlier. We'll be right back. I'm Art Bell from the High Desert. It is. This is Coast to Coast AM.
+Oh my God, ma'am, ma'am, ma'am, can you hold on for a moment?
+
+[02:25:31] Caller 13 (Norma Jean):  
+All right.
+
+[02:25:31] Art Bell:  
+We've got a break here at the bottom of the hour.
+
+[02:25:33] Caller 13 (Norma Jean):  
+All right.
+
+[02:25:33] Art Bell:  
+All right. Good. Hold on, because I do want to hear the rest of this. An X. Yes. Well, Robert was mentioning physical manifestations of those possessed in this manner and those who are witches. That was just a bit earlier. We'll be right back. I'm Art Bell from the High Desert. It is. This is Coast to Coast AM.
 
 [02:28:51] Art Bell:  
 Really, are some things you can feel coming in the air, aren't there? They'll stand the hair on the back of your neck straight up, and you can feel them getting close. And I'm not referring just to evil spirits, but I'm referring to events and things that are coming. You can feel them in the air.

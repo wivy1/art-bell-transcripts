@@ -929,13 +929,19 @@ What exactly do you know? Did I state it correctly that your sources told you th
 They, the information I received from about five different sources was that this was a scare tactic to shake up Japan.
 
 [00:46:29] Art Bell:  
-Now wait a- Already, there's a difference.
+Now wait a minute. Already, there's a difference.
 
 [00:46:31] Vance Davis:  
-No, not scare tactic. They fired two missiles.
+No, not really.
+
+[00:46:32] Art Bell:  
+Scare tactic.
+
+[00:46:33] Vance Davis:  
+They fired two missiles. Okay?
 
 [00:46:36] Art Bell:  
-Okay. Yes.
+Yes.
 
 [00:46:37] Vance Davis:  
 One of them went over
@@ -944,13 +950,25 @@ One of them went over
 Japan.
 
 [00:46:41] Vance Davis:  
-Yes. And I know that one outright missed, overshot its target.
+Yes.
+
+[00:46:42] Art Bell:  
+Yeah, I know.
+
+[00:46:43] Vance Davis:  
+That one outright missed, overshot its target.
 
 [00:46:46] Art Bell:  
 Okay.
 
 [00:46:47] Vance Davis:  
-Okay. What was? I understand they were going after.
+Okay.
+
+[00:46:48] Art Bell:  
+What was-
+
+[00:46:48] Vance Davis:  
+Well, I understand they were going after
 
 [00:46:51] Art Bell:  
 Yes.
@@ -1043,7 +1061,13 @@ Exactly.
 And then for the same reason that Vance and Company were let go with honorable discharges, when by all rights they should have been made absolute example of what you do not do when you are serving God and
 
 [00:53:15] Art Bell:  
-No, absolutely. Big rocks into little rocks at Leavenworth. Yep.
+Yeah, absolutely. Big rocks into little rocks at Leavenworth.
+
+[00:53:18] Richard C. Hoagland:  
+Yep.
+
+[00:53:18] Art Bell:  
+Yep.
 
 [00:53:19] Richard C. Hoagland:  
 So the fact that that did not happen means that the preservation of the secrecy on the internal war supersedes everything on both sides, and it's not just two sides; it's more than two sides. That being the case, I can give you more sources in addition to Vance, who have called us, who we talked to, some with you know voice changers that tell paranoid, who are telling similar stories.
@@ -1681,10 +1705,10 @@ Okay, you're gonna have to yell us. You're not very loud. If you
 All right, I'm. My name is Christina, and I'm from Las Vegas.
 
 [01:23:47] Art Bell:  
-Right.
+Right. Right.
 
 [01:23:48] Caller 4 (Christina):  
-Right. I'd like to know if Vance remembers any of his 21 days in jail.
+I'd like to know if Vance remembers any of his 21 days in jail.
 
 [01:23:52] Vance Davis:  
 I remember every single one of them.

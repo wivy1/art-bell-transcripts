@@ -1017,7 +1017,13 @@ My question is, if there's no judgment, why not? Why isn't Kevorkian seen as sor
 Yeah, and again, that's what led me to think a lot too. You know, if there's no judgment, that seems contrary to my personal sense of justice and what I think a lot of other people do, why can't there be that cosmic justice for you know people that are evil that live on this earth? I mean, what's that all about? And yet, my job is not to put a spin on near-death experiences to report them rigorously and accurately as I observe them. And there's absolutely no question about that, that there's a striking lack of judgment. Now, there other spiritual beings, even God, may be displeased with what they see during the afterlife. But in terms of a global judgment, in terms of judging the near-death experiencer globally in totality of the totality of their being, that is vanishingly rare to close to non existence. So there seems to be that part of the. And of course, let's not forget also that everybody that has these near-death experiences where they encounter no judgment, 100% of them return to their earthly life to tell their tale. So I'm not totally sure that we can extrapolate that to people that permanently, irreversibly die. Is that going to be the time they face that final end, true end of their life of judgment? I don't know. On the other hand, I do know that the universe seems to have this overwhelming, beyond earthly, understanding, sense of love and compassion and connection, and I kind of get the sense that we're forgiven far more than we could possibly forgive others that we run into in our earthly life, and sometimes even ourselves. So it's and I guess the other way to look at this is our earthly life seems to be the tiniest slice of our true total infinite existence that we are as beings, and so for us to suffer some permanent involuntary ill fate because of that tiniest slice of our errors that we've made in our earthly life, of that tiniest slice of our eternal being, maybe that's something that an overwhelmingly and compassionate loving God isn't having happen. But again, that's speculation.
 
 [02:11:43] Caller 12:  
-Yeah, the way I look at it too is it's such a small piece of existence. Why not see it through? It's just the other side of it. It kind of comes down to what you believe. Like whether you believe that the NDEs are everything, or there's maybe that slice of what happens after permanent death.
+Yeah, the way I look at it too is it's such a small piece of existence. Why not see it through? It's just the other side of it. It kind of comes down to what you believe. Like whether you believe that the NDEs are everything, or there's maybe that slice of what happens
+
+[02:12:00] Art Bell:  
+Yeah.
+
+[02:12:01] Caller 12:  
+After permanent death.
 
 [02:12:02] Art Bell:  
 Well, there sure is a lot of evidence.
@@ -1026,10 +1032,7 @@ Well, there sure is a lot of evidence.
 Right.
 
 [02:12:05] Art Bell:  
-Yes. Well, appreciate it, Doctor. We are short on time.
-
-[02:12:09] Art Bell:  
-Very quickly, Jeff, Skype, you're on the air.
+Yes. Well, appreciate it, Doctor. We are short on time. Very quickly, Jeff, Skype, you're on the air.
 
 [02:12:12] Caller 13 (Jeff Scepter):  
 Yeah, hey, it's a code name, Jeff Scepter out of Dallas, and just a real quick one, pretty weird. Close family member of ours. When he was on the table, operating table, he started saying that he was in flames and it was hot and whatnot. He survived.

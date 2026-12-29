@@ -810,10 +810,16 @@ Well, that is a startling piece of information, and if it's true, then our entir
 That's right.
 
 [01:18:26] Linda Moulton Howe:  
-But-
+But I-
 
 [01:18:26] Caller 7 (Martin):  
-I should- we should be seeking the truth. And I think so. As religious people, I mean, if our religion is not the truth, we certainly shouldn't pursue it. We should pursue the truth above all things, and that's my religion. I do believe that Jesus Christ came directly from the Supreme Being, and somehow that's all going to come together.
+Well, we should- we should be seeking the truth. And I-
+
+[01:18:29] Linda Moulton Howe:  
+I think so.
+
+[01:18:30] Caller 7 (Martin):  
+As religious people, I mean, if our religion is not the truth, we certainly shouldn't pursue it. We should pursue the truth above all things, and that's my religion. I do believe that Jesus Christ came directly from the Supreme Being, and somehow that's all going to come together.
 
 [01:18:44] Art Bell:  
 All right, sir. Thank you.
@@ -1312,7 +1318,13 @@ Yes, there is, and it's KIDO in Boise, Idaho.
 Okay. Do you know the frequency number?
 
 [01:57:11] Art Bell:  
-Not offhand, but when you get to Boise, you'll find it. Okay. All right.
+Not offhand, but when you get to Boise, you'll find it.
+
+[01:57:14] Caller 18 (John):  
+Okay.
+
+[01:57:14] Art Bell:  
+All right?
 
 [01:57:15] Caller 18 (John):  
 Thank you.
@@ -1378,11 +1390,17 @@ Good. All right. See you later.
 [02:02:37] Art Bell:  
 All right, thank you. Maybe one more. First-time caller line, on the air with Linda Howe. Hi.
 
-[02:02:46] Caller 22:  
+[02:02:43] Caller 22:  
 Hi.
 
+[02:02:44] Art Bell:  
+Go ahead.
+
+[02:02:45] Caller 22:  
+Oh, um-
+
 [02:02:46] Art Bell:  
-Go ahead. Oh, turn your radio off.
+Turn your radio off.
 
 [02:02:47] Caller 22:  
 Am I on the line now?

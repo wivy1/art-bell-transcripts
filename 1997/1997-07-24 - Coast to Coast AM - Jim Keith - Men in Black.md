@@ -161,7 +161,13 @@ Well, you know, I can imagine that if somebody like that came to my door, assumi
 Sure, you know us fearless UFO researchers and researchers into conspiracy. You don't really know how you would react when push came to shove, and there was a truly significant threat.
 
 [00:18:29] Art Bell:  
-Well, I think I know how I'd react. I caved big time, assuming I lived through the experience. That that would say to you, "Stop now, or you're not going to live to do any sort of further investigation whatsoever. You're simply going to die." Yeah, yeah. That seems to be the message. All right. Well, that was a fascinating case. What else have you for us?
+Well, I think I know how I'd react. I'd cave big time, assuming I lived through the experience. That would say to you, "Stop now, or you're not going to live to do any sort of further investigation whatsoever. You're simply going to die."
+
+[00:18:46] Jim Keith:  
+Yeah.
+
+[00:18:47] Art Bell:  
+Yeah. That seems to be the message. All right. Well, that was a fascinating case. What else have you for us?
 
 [00:18:54] Jim Keith:  
 Well, you know, really any number of things. But one aspect that I would like to talk about is is sort of UFOs created by government, and I think there are a lot of reasons to believe that the U.S. and maybe other governments have been, in fact, since the early 1950s, testing these kind of exotic aircraft that the Men in Black might want to shut people up about. And
@@ -263,7 +269,13 @@ Well, I will ask you also about black helicopters. Sure, you know it's been a fa
 I would say a lot of them have paranormal trappings, but the ones that I find unexplainable really probably don't amount to more than 5%. The greatest source I think really would be delusion. People see somebody dressed all in black, which is rather common, and they're feeling rather spooked anyway that day, and they interpret it as a man in black. After that, I would say the government has an involvement, and although it sounds a little bit crazy, reading case after case like this, you finally draw the conclusion that yeah, the government, in order to more thoroughly shut up witnesses, is counterfeiting this Men in Black thing. But as far as things that really look paranormal and things that really can't be explained, they are the exception.
 
 [00:30:29] Art Bell:  
-Well, again, I've had government guys visit, and they are intimidating all by themselves. But what you have described, how many of them, for example, in the case of Doctor Hopkins, appear to come without human faces. We're talking about descriptions here. Are there many like that?
+Well, again, I've had government guys visit, and they are intimidating all by themselves. But what you have described, how many of them, for example, in the case of Doctor Hopkins-
+
+[00:30:42] Jim Keith:  
+Mm-hmm.
+
+[00:30:45] Art Bell:  
+Appear to come without human faces? We're talking about descriptions here. Are there many like that?
 
 [00:30:52] Jim Keith:  
 I've probably got at least 25 cases like that.
@@ -974,7 +986,13 @@ Yes, that is correct. But that lady, what she saw, the way it disappeared, the p
 We know everything about Men in Black in their paranormal manifestation, and it gets us nowhere. I mean, they might as well be an unknown species that we only cross paths with occasionally, like for instance Bigfoot, or I believe the panda was believed to be mythological until the turn of this century. We know everything about them, and yet we can't begin to say what they are.
 
 [01:15:56] Art Bell:  
-And yet, what you remember-the early description she said of the face, no lips, right? Lipstick painted on.
+And yet, what you remember-the early description she said of the face, no lips.
+
+[01:16:02] Jim Keith:  
+Right.
+
+[01:16:02] Art Bell:  
+Lipstick painted on.
 
 [01:16:04] Jim Keith:  
 Mm-hmm.
@@ -1514,7 +1532,13 @@ They come around and visit you.
 Yeah, and you know, I do believe that I believe there is something of an ultra terrestrial nature in terms of flying saucers and in terms of aliens. I don't think there's any proof that it's extraterrestrial, but I think there is a paranormal aspect, as I keep repeating, like the Men in Black. But I also think the government has an interest in covering up the secret things that they're doing and covering up their advanced technology, and part of that is by putting out information that suggests that all UFOs are extraterrestrial and having people think of these kind of exotic craft only in terms of bug-eyed aliens.
 
 [01:52:26] Art Bell:  
-Well, again, if you wanted to silence somebody, you're not going to wear a loud sport coat and a striped tie and arrive in an orange car. Dark, black, silence, scary. That intimidates, right? There's simply no question about it. What is your next book, Jim?
+Well, again, if you wanted to silence somebody, you're not going to wear a loud sport coat and a striped tie and arrive in an orange car. Dark, black, silence, scary. That intimidates.
+
+[01:52:44] Jim Keith:  
+Right.
+
+[01:52:45] Art Bell:  
+There's simply no question about it. What is your next book, Jim?
 
 [01:52:50] Jim Keith:  
 I'm working on a book about mind control right now. It's called Mind Control: World Control, and it deals specifically with long-term projects by the CIA, such as MK Ultra, involved in manipulating people and so forth, and really a history of mind control in this world, going back to early experiments around the turn of this century, and up to the present, and trying to delve into what is true and what is falsification and rumor.

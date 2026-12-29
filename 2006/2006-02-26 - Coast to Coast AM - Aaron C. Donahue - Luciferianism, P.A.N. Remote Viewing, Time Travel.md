@@ -182,7 +182,7 @@ Oh, this is Richard in Seattle.
 Hey, Richard.
 
 [00:18:17] Caller 2 (Richard):  
-Just called to ask you what sparked your interest in the supernatural.
+I just called to ask you what sparked your interest in the supernatural.
 
 [00:18:22] Art Bell:  
 Huh? Oh, what a very good question. What sparked my interest in the supernatural? Well, I think the fact that it's real because I've experienced it. Turn your radio off for me.
@@ -1898,10 +1898,10 @@ And so, in our music, we can literally express the name of Lucifer. And when you
 Excellent. See, that's what I was curious about. Now, would this be the same as what would be the shaham for us, or would that be the opposite end of the same intonation?
 
 [02:11:20] Aaron C. Donahue:  
-Oh, well, you know your stuff. By the way, it's identical.
+Oh, well, you know your stuff. By the way, it's identical. You'll be shocked when you experience it.
 
-[02:11:23] Caller 14 (William):  
-Really? That's what I was curious because I had never actually come through with the precise intonations. But by looking at these and some of these things, like for instance that Zaluski had with some of the extracurricular work on the Golden Dawn, I had kind of looked at both aspects, and they appeared to be the same bridge, but from two different entrances.
+[02:11:24] Caller 14 (William):  
+That's what I was curious because I had never actually come through with the precise intonations. But by looking at these and some of these things, like for instance that Zaluski had with some of the extracurricular work on the Golden Dawn, I had kind of looked at both aspects, and they appeared to be the same bridge, but from two different entrances.
 
 [02:11:42] Aaron C. Donahue:  
 There have been several attempts to get there. I finally got there.
@@ -2255,13 +2255,19 @@ No.
 Really?
 
 [02:24:18] Art Bell:  
-No. Wild card line. Wait, wait,
+No. Wild card line.
 
-[02:24:20] Aaron C. Donahue:  
-Wait, wait.
+[02:24:21] Aaron C. Donahue:  
+Wait, wait, wait, wait.
 
-[02:24:21] Art Bell:  
-You're on the air with Aaron Donahue.
+[02:24:22] Art Bell:  
+You're on the air
+
+[02:24:22] Aaron C. Donahue:  
+Wait a minute.
+
+[02:24:23] Art Bell:  
+With Aaron Donahue.
 
 [02:24:24] Caller 21:  
 I always like when you have Aaron on the show. It's like I become a Luciferian for that short amount of time that he's on. I think there's a lot of truth that he speaks, and I wanted to ask the question of if Lucifer is our father.

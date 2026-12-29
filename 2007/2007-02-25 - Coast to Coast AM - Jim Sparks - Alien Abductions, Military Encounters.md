@@ -863,7 +863,13 @@ By the way, I should mention you had mentioned earlier about you know I can say 
 Who did you try to talk to?
 
 [02:03:07] Jim Sparks:  
-And what? Oh, like when I would say something to family or friends, or if I would start writing symbols down.
+And what? Oh, like when I would say something to family or friends -
+
+[02:03:12] Art Bell:  
+Right.
+
+[02:03:12] Jim Sparks:  
+or if I would start writing symbols down.
 
 [02:03:14] Art Bell:  
 Oh.

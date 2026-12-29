@@ -176,10 +176,10 @@ Mike Castle is an environmentalist. He has testified in front of Congress on Sup
 All right, back now to Mike Castle. We have something in our skies we don't understand. We don't know what it is. We don't know what it does. We have a suspicion that it is contributing to upper respiratory illness much more than we have ever seen before. But that's still just a suspicion. We don't know. Mike, again, ethylene dibromide as part of a jet fuel, JP-5. You said.
 
 [00:18:37] Mike Castle:  
-I believe it is.
+I believe it is, yes.
 
 [00:18:38] Art Bell:  
-Yeah. Yeah. What do you think that might be doing? I mean, there's a lot of jets up there and using a lot of jet fuel. So, what's possible here?
+Yeah. What do you think that might be doing? I mean, there's a lot of jets up there and using a lot of jet fuel. So, what's possible here?
 
 [00:18:52] Mike Castle:  
 Well, I think what's possible, Art, is that it in fact could be depleting ozone because ethylene dibromide in fact could react with ozone, O3, and in fact deplete the ozone, such as chlorofluorocarbons, which were banned for the same thing.
@@ -416,7 +416,25 @@ Yeah, for some degree, yes, you can. Ozone is really a neat chemical. I mean, it
 It's in Gakona, Alaska, actually.
 
 [00:41:45] Mike Castle:  
-Yes, right. Well, that would be a very good reflective material, and you, in fact, selenium being irradiated with UV light would produce quantities of ozone. The atmosphere, and that would be a method of repairing ozone hole. Even though Mother Earth does a very good job of repairing ozone naturally over a long period of time,
+Yes.
+
+[00:41:45] Art Bell:  
+Right.
+
+[00:41:46] Mike Castle:  
+Well, that would be a very good reflective material, and you, in fact, selenium being irradiated with UV light would produce quantities of ozone.
+
+[00:42:02] Art Bell:  
+Hmm.
+
+[00:42:02] Mike Castle:  
+In the atmosphere.
+
+[00:42:04] Art Bell:  
+Mm-hmm.
+
+[00:42:04] Mike Castle:  
+And that would be a method of repairing an ozone hole. Even though Mother Earth does a very good job of repairing ozone naturally over a long period of time,
 
 [00:42:17] Art Bell:  
 Can I run something by you?

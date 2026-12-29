@@ -1366,10 +1366,22 @@ By the way, ma'am, as we get the answer to your question, I'm friends with and k
 What What I was going to say is back in on her regression, where they recorded everything that she actually dwelled in another solar system besides having other earthly lives, and many of the books that she wrote were with regards to her own life,
 
 [01:30:17] Art Bell:  
-Right? And, doctor, there are a lot of people who claim in regressions that in fact they regress to a place or to a life that was not on this earth. Yeah, have you run into that?
+Right? And, doctor, there are a lot of people who claim in regressions that in fact they regress to a place or to a life that was not on this earth.
+
+[01:30:30] James R. Lewis:  
+Yeah.
+
+[01:30:30] Art Bell:  
+Have you run into that?
 
 [01:30:36] James R. Lewis:  
-That- it's, it's, it's not what I would call universal, but it's something that you find reasonably regularly, and you know that people say that they had an incarnation on a on another world, and
+That- it's, it's, it's not what I would call universal, but it's something that you find reasonably regularly.
+
+[01:30:49] Art Bell:  
+Hmm.
+
+[01:30:50] James R. Lewis:  
+And, you know, that people say that they had an incarnation on a on another world, and
 
 [01:30:58] Art Bell:  
 That seems to be so outside what somebody would normally imagine that it's a good example, I think, of adding to the credibility of this whole field of study. It just is not something you would expect to emanate from somebody's imagination. They would relate to things of this world, not of another.

@@ -1901,10 +1901,10 @@ And they couldn't crack the key, so it became a big issue in my court case.
 You're sure they never did?
 
 [02:10:39] Kevin Mitnick:  
-Well, so I don't think I was an important enough target for them to even try.
+Well, so I don't think I was an important enough target for them to even try. Well-
 
 [02:10:44] Art Bell:  
-Well, well, that's a good point. Certainly, a fascinating individual, Kevin Mitnick, and his book, his current book, the one you might want to look for on Amazon, is The Art of Intrusion. That's a good title, The Art of Intrusion. How'd you come up with that?
+Well, that's a good point. Certainly, a fascinating individual, Kevin Mitnick, and his book, his current book, the one you might want to look for on Amazon, is The Art of Intrusion. That's a good title, The Art of Intrusion. How'd you come up with that?
 
 [02:11:15] Kevin Mitnick:  
 Well, my first book was called The Art of Deception. That was the book on social engineering, and the reason I named it The Art of Deception was paying tribute to Sun Tzu's Art of War, because wars are won through deception. If you recall, the treatise.
@@ -2012,7 +2012,13 @@ Yeah. The only thing I've read on quantum computing had to do with encryption, a
 So. Having said what you said about PGP in your experience a little while ago, do you think that if the target was really worth it from a national security point of view, that we could cut through PGP like a hot knife through butter?
 
 [02:16:47] Kevin Mitnick:  
-Well, remember, well, again, PGP, the public key cryptography, it's using an asymmetric, yes, using asymmetric encryption to create.
+Well, remember, well, again, PGP, the public key cryptography, it's using an asymmetric-
+
+[02:16:54] Art Bell:  
+Yes, yes.
+
+[02:16:54] Kevin Mitnick:  
+Using asymmetric encryption to create-
 
 [02:16:57] Art Bell:  
 Yes.
@@ -2030,7 +2036,19 @@ So the underlining algorithm isn't necessarily PGP. It's there's several algorit
 So I've got that. Again, my question stands.
 
 [02:17:29] Kevin Mitnick:  
-Could the government, with enough resources, crack any key? Absolutely, regardless of any. Yeah, I don't think so.
+Could the government, with enough resources, crack any key?
+
+[02:17:35] Art Bell:  
+Absolutely.
+
+[02:17:36] Kevin Mitnick:  
+Irregardless of any-
+
+[02:17:37] Art Bell:  
+Yeah, can-
+
+[02:17:37] Kevin Mitnick:  
+I don't think so.
 
 [02:17:38] Art Bell:  
 Can a Cray or its offspring, whatever we're currently using, do they have enough power? And it's just a matter of enough computing power because eventually.

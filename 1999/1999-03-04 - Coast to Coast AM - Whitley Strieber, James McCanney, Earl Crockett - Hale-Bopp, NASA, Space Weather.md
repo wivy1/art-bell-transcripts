@@ -419,7 +419,13 @@ And that energy,
 You mean more electrical energy?
 
 [00:22:23] Earl Crockett:  
-Has come into our solar system, and it is energizing our sun and all the connections it has with all the bodies that are related to it, and we say that the sides of planets, comets, are energized by this new energy, and possibly the calling card is put out to them, bringing them in.
+Has come into our solar system,
+
+[00:22:26] Art Bell:  
+Huh.
+
+[00:22:27] Earl Crockett:  
+And it is energizing our sun and all the connections it has with all the bodies that are related to it, and we say that the sides of planets, comets, are energized by this new energy, and possibly the calling card is put out to them, bringing them in.
 
 [00:22:50] James McCanney:  
 Earl, let me explain and answer directly the question there. First of all, when you understand that comets are in fact themselves electrical discharges, and you looked at the sun on the day that those two comets came in, the sun had already a large flare, and it was just a streaming thin flare. One of the comets flew by it, and the other one hit directly through that flare off the surface of the sun, and you can see the discharge from the comet trail down to the solar surface, and explode, and then the flare comes out of the sun.
@@ -1301,7 +1307,13 @@ And that also would mean that the photograph on the Japanese National Observator
 Was real,
 
 [00:59:32] Whitley Strieber:  
-Which appeared in April, many months before this controversy. That's right.
+Which appeared in April, many months before this controversy,
+
+[00:59:35] Art Bell:  
+That's right.
+
+[00:59:36] Whitley Strieber:  
+Was real.
 
 [00:59:36] Art Bell:  
 That's right.

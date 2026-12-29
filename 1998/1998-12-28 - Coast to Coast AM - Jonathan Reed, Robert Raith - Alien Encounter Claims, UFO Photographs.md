@@ -2152,13 +2152,13 @@ Yeah, I can sympathize.
 From the dog or from
 
 [01:47:34] Jonathan Reed:  
-From the dog?
+From the dog.
 
 [01:47:35] Mark McCandlish:  
-Oh, okay.
+Oh, okay. Now I understand.
 
-[01:47:35] Jonathan Reed:  
-Now I understand such dying agony. There was no question what was you know the dog was in terrible pain.
+[01:47:37] Jonathan Reed:  
+Such, such dying agony. There was no question what was you know the dog was in terrible pain.
 
 [01:47:44] Mark McCandlish:  
 Sure. Well, given similar circumstances, I think I probably would have done the same thing that you did. But I'm wondering if this artifact that you have may have actually may actually be the weapon, for lack of a better term, that caused this to happen your dog.

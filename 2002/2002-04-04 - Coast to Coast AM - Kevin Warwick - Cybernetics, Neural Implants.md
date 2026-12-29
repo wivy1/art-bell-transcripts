@@ -1004,10 +1004,10 @@ Well, it's like a mini one, you know, pneumatic drill. But it was exciting being
 And I'll bet your surgeon felt the same way too.
 
 [01:07:43] Kevin Warwick:  
-Oh yeah, exactly, exactly. He could then ask me questions. How's that feel? What's that like? And so on.
+Oh yeah, exactly, exactly. He could then ask me questions. How's that feel? What's that like? And so on. So,
 
 [01:07:50] Art Bell:  
-So, well, all right. So now you have how many wires that come out of you?
+Yeah. Well, all right. So now you have how many wires that come out of you?
 
 [01:07:59] Kevin Warwick:  
 We've actually got 20. We've got 20 small, very, very small wires, and they come out onto a connector pad, which is about the array itself is positioned just up from my wrist. There's a two-inch incision, which you were saying about cutting me open before. There's a two-inch incision, and that's where the array is positioned on my median nerve. There's then a bunch of wires that the surgeon had to tunnel up my arm about 15 centimeters, and the wires actually come out a little bit down from the elbow. So,
@@ -1142,13 +1142,25 @@ Well, I think quite rightly. I think it is something that, and one reason we're 
 I understand,
 
 [01:14:34] Kevin Warwick:  
-And it's important for people to look out. There are enormous positives to go with it for helping people with disabilities, but as your caller is saying, there are enormous potential negatives, and unless people start discussing it, as perhaps people have been discussing the whole cloning issues and genetics, then things are going to go ahead behind closed doors, and things might happen, and we're not realising it. What we're doing is open. We're saying this is what we're doing, so it's good that somebody's calling in.
+And it's important for people to look out. There are enormous positives to go with it for helping people with disabilities, but as your caller is saying, there are enormous potential negatives, and unless people start discussing it, as perhaps people have been discussing the whole cloning issues and genetics, then things are going to go ahead behind closed doors, and things might happen, and we're not realising it. What we're doing is open. We're saying this is what we're doing, so
+
+[01:15:02] Art Bell:  
+Yeah.
+
+[01:15:03] Kevin Warwick:  
+It's good that somebody's calling in and saying—
 
 [01:15:05] Art Bell:  
-And by the way, I don't know if you got the story, but Dr. Severino apparently in Dubai is announcing that the first human clone is eight weeks along in the cooker.
+By the way, I don't know if you got the story, but Dr. Severino apparently in Dubai
+
+[01:15:13] Kevin Warwick:  
+Yeah.
+
+[01:15:13] Art Bell:  
+Is announcing that the first human clone is eight weeks along in the cooker.
 
 [01:15:20] Kevin Warwick:  
-Well, there you go. Yeah,
+Well, there you go. Yeah. Yeah.
 
 [01:15:22] Art Bell:  
 Yeah. You and I talked a little bit about this in the last program, but here you go. I mean, the first human clone is less than nine months away.
@@ -1718,10 +1730,22 @@ Yeah, the psychological aspects of suddenly being pulled out of it, which I know
 Okay. Again, these wires that come out from below your elbow, they deal in hardly measurable amounts of a voltage or current, right?
 
 [02:04:28] Kevin Warwick:  
-Yeah, that's right.
+Yeah, that's right. Yeah.
 
 [02:04:29] Art Bell:  
-Yeah. Okay, fine. That goes to your brain. It's. I asked you about the shock question. What about a sudden amount of voltage applied directly to those wires in some manner by accident? I'm sure this has occurred to you.
+Okay, fine. That goes to your brain.
+
+[02:04:32] Kevin Warwick:  
+Yep.
+
+[02:04:32] Art Bell:  
+It's— I asked you about the shock question. What about a sudden amount of voltage applied directly to those wires in some manner by accident? I mean,
+
+[02:04:47] Kevin Warwick:  
+Yeah, well—
+
+[02:04:47] Art Bell:  
+I'm sure this has occurred to you.
 
 [02:04:49] Kevin Warwick:  
 That's something we're really worried about. As you might imagine, I mean, you've got the voltage, and it has some effect on movement. That it might cause sudden movement of fingers and so on. But it's the other way. What happens when that heads on up to your brain?

@@ -1118,13 +1118,13 @@ Every now and then it happened.
 Ah.
 
 [01:09:27] Barbara McBeath:  
-It happened.
+Yeah, it happens, but -
 
 [01:09:28] Art Bell:  
 I see.
 
 [01:09:28] Barbara McBeath:  
-Not very often.
+not very often.
 
 [01:09:30] Art Bell:  
 So I wonder: do we imagine that they use electromagnetic energy to project these voices into the microphone or the device itself?

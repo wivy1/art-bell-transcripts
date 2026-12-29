@@ -292,9 +292,15 @@ I don't know how to respond. I haven't. I'm trying to get it out in the world, a
 I see. Oh, I see. Well, okay.
 
 [00:35:57] Caller 4 (Charlie):  
-I'll try to get it through. Maybe through an
+I'll try to get it through. Maybe through an -
 
 [00:35:59] Art Bell:  
+Give me -
+
+[00:35:59] Caller 4 (Charlie):  
+My affiliate in Honolulu.
+
+[00:36:00] Art Bell:  
 Give me, if you don't mind, please, a little hint. In what manner does this device generate energy?
 
 [00:36:09] Caller 4 (Charlie):  

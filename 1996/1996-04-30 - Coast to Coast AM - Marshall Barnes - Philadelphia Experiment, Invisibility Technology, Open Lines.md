@@ -2911,7 +2911,13 @@ A while back.
 Right.
 
 [02:37:57] Caller 38 (Clay):  
-First of all, I need to respectfully tell the gentleman who just called that he's going to be wasting his time if he sends you an one of those big alpine horns. Oh. I am a Christian, but I've studied what you're calling Gabriel's Horn extensively. I've got one of the wildest stories you probably have ever heard about these things that happened to me, but it's it blew my mind.
+First of all, I need to respectfully tell the gentleman who just called that he's going to be wasting his time if he sends you an al- one of those big alpine horns.
+
+[02:38:09] Art Bell:  
+Oh.
+
+[02:38:11] Caller 38 (Clay):  
+I am a Christian, but I've studied what you're calling Gabriel's Horn extensively. I've got one of the wildest stories you probably have ever heard about these things that happened to me, but it's it blew my mind.
 
 [02:38:23] Art Bell:  
 Do you have a good Gabriel's Horn for me?
@@ -3151,7 +3157,13 @@ Lord of the Flies.
 Yeah, it's black and white. There's two versions. There was a remake. I don't know about the remake, but in the original version, which was made I think in the '60s, black and white, and I've got a copy of it somewhere. There is a sequence on this island where the story takes place, where these marooned school kids get a hold of this horn and they blow this thing as a signal, and that is exactly the sound I think they're looking for. It's actually in the movie produced by this conch, a shell that they blow into as a signal. But it's this clear, ringing tone, and I'll bet you this whoever the sound people were did not actually use a conch shell to produce that sound.
 
 [02:46:34] Art Bell:  
-All right. Well, I appreciate the suggestions, and I'll look into them. Yep. All right.
+All right. Well, I appreciate the suggestions, and I'll look into them.
+
+[02:46:38] Caller 39 (Paul):  
+Yep.
+
+[02:46:38] Art Bell:  
+All right.
 
 [02:46:39] Caller 39 (Paul):  
 Very good.
@@ -3931,13 +3943,25 @@ Yeah.
 So it's one of our affiliates.
 
 [03:12:11] Caller 52 (Bob):  
-I guess so. Yeah. They're carrying some of your programming, like Dreamland the other night.
+I guess so. Yeah. They're carrying some of your programming, but-
 
-[03:12:14] Art Bell:  
-Is it? Is it? Sir, is it WWTN? W.
+[03:12:13] Art Bell:  
+Is it? Is it? Is it W-
 
-[03:12:17] Caller 52 (Bob):  
-It could be WWTN. That's I've only listened to it on a couple occasions.
+[03:12:15] Caller 52 (Bob):  
+Like Dreamland the other night.
+
+[03:12:16] Art Bell:  
+Is it? Is it? Sir, is it WWTN?
+
+[03:12:19] Caller 52 (Bob):  
+W. It could be WWTN.
+
+[03:12:21] Art Bell:  
+That's in-
+
+[03:12:21] Caller 52 (Bob):  
+I've only listened to it on a couple occasions.
 
 [03:12:22] Art Bell:  
 Okay, that's in Nashville.
