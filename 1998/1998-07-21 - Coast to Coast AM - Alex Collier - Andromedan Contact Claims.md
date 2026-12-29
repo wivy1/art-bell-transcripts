@@ -373,10 +373,10 @@ Yeah, I know. Hey, you remember that guest you had a couple of weeks ago that he
 Oh yes, of course.
 
 [00:28:59] Caller 6:  
-Well, maybe as soon as we all see that thing in the sky, we can all agree Western Pacific time to get out there, turn the juice up a little bit, and
+Well, maybe as soon as we all see that thing in the sky, we can all agree Western Pacific time to get out there, turn the juice up a little bit, and maybe, uh-
 
 [00:29:06] Art Bell:  
-maybe bust that sucker, crack that mirror right down the middle, and give the Russians a hundred and seven years of bad luck.
+And bust that sucker, crack that mirror right down the middle, and give the Russians a hundred and seven years of bad luck.
 
 [00:29:12] Caller 6:  
 Right.

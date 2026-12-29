@@ -89,10 +89,16 @@ I think that the Crabwood formation had a spiritual message. It had a single wor
 So, like Paul Harvey, you were waiting for the rest of the story.
 
 [00:06:32] Marshall Masters:  
-That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the 9th of August, and this one was called "Recurring Crop Circle Pictograms." Could be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, "Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message. So, what I'm seeing is like
+That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the 9th of August, and this one was called "Recurring Crop Circle Pictograms." Could be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, "Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message.
+
+[00:07:44] Art Bell:  
+Mm-hmm.
+
+[00:07:46] Marshall Masters:  
+So, what I'm seeing is like a header symbol.
 
 [00:07:49] Art Bell:  
-You think we just got the header.
+You think we just- we just got the header?
 
 [00:07:51] Marshall Masters:  
 Yes, I'm seeing the header.

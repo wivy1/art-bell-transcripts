@@ -1711,10 +1711,16 @@ Yeah, well, I don't think that you know. I on the other hand, the fact that it's
 Well, I don't know if I find that benign.
 
 [02:28:59] Whitley Strieber:  
-Well, I don't either. I wouldn't say that. I wouldn't say that. Let me put it this way: I've never suggested. I've never tried to suggest that. I think that the grazer, or that this whole experience is a benign experience. I don't even know for certain if it's an extraterrestrial experience in the sense that we all assume, there could be still many surprises connected with this. Like the caller earlier, who said that she felt that in some way they were us. I have had that feeling too. I don't even know what that quite means. But what I do know is this: we can have, if my life is any example, in my family's life or any example, in the lives of hundreds of thousands of other people I've come into contact with, we can have a relationship with them that actually does work. Whether they're pleasant or not is another question. But in the 10 years that I have had conscious relationship with them, in all of that time, they have never hurt me or my family, and they have had plenty of opportunity. I have spent many, many a dark night out in that, out in the cabin and out in the woods alone, exposed to them in every conceivable way, without a weapon or a lock on the door or anything. And I'm here. I'm still here.
+Well, I don't either. I wouldn't say that. I wouldn't say that. Let me put it this way: I've never suggested. I've never tried to suggest that. I think that the grazer, or that this whole experience is a benign experience. I don't even know for certain if it's an extraterrestrial experience in the sense that we all assume, there could be still many surprises connected with this. Like the caller earlier, who said that she felt that in some way they were us. I have had that feeling too. I don't even know what that quite means. But what I do know is this: we can have, if my life is any example, in my family's life or any example, in the lives of hundreds of thousands of other people I've come into contact with, we can have a relationship with them that actually does work. Whether they're pleasant or not is another question. But in the 10 years that I have had conscious relationship with them, in all of that time, they have never hurt me or my family, and they have had plenty of opportunity. I have spent many, many a dark night out in that, out in the cabin and out in the woods alone, exposed to them in every conceivable way, without a weapon or a lock on the door or anything. And I'm here. I'm thriving.
 
 [02:30:22] Art Bell:  
-That's true. Yeah. So a lot of the fear that you experienced may have been generated from within.
+You're still here. That's true.
+
+[02:30:23] Whitley Strieber:  
+Yeah.
+
+[02:30:24] Art Bell:  
+So a lot of the fear that you experienced may have been generated from within.
 
 [02:30:30] Whitley Strieber:  
 Well, I think not. I think it was all very healthy. I mean, if you see something like that coming at you out of the middle of the night and you're not scared, you'd have to be a nut. I was really scared, of course.
@@ -2089,7 +2095,13 @@ Exactly.
 Part of what we are. And if this change comes about, then of course there will be a change in the arts, in what is reflected from us. Sure. Yes. All right. West of the Rockies. You're on the air with Whitley Strieber and Art Bell. Hi.
 
 [03:06:39] Caller 14 (Andy):  
-Hello, Art. Hi. My name is Andy. I'm from Pasco. I called a while ago, and I got cut off on the radio because my idiot buddies wouldn't turn it off.
+Hello, Art.
+
+[03:06:40] Art Bell:  
+Hi.
+
+[03:06:41] Caller 14 (Andy):  
+My name is Andy. I'm from Pasco. I called a while ago, and I got cut off on the radio because my idiot buddies wouldn't turn it off.
 
 [03:06:47] Art Bell:  
 I see. All right.
@@ -2266,7 +2278,13 @@ I hope to send you the rest of those documents I received from Fort Meade, Maryl
 Yeah.
 
 [03:14:23] Caller 15 (John):  
-I still have about 158 pages I need to send you. I hope you understand what kind of documents I'm talking about. Yeah, I do. Yeah. I still got them here, and I'll definitely send them to you.
+I still have about 158 pages I need to send you. I hope you understand what kind of documents I'm talking about.
+
+[03:14:30] Whitley Strieber:  
+Yeah, I do.
+
+[03:14:31] Caller 15 (John):  
+Yeah. I still got them here, and I'll definitely send them to you.
 
 [03:14:37] Whitley Strieber:  
 Well, don't send me anything that's classified.

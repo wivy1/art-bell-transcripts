@@ -1665,7 +1665,16 @@ You know, other than- and it's something we've already discussed here- that they
 White.
 
 [02:20:29] Brendan Cook:  
-Yeah, dark, just no colors. You know, they'll explain where it's- what it's like where they're at in color instead of anything else.
+Yeah, I mean, just-
+
+[02:20:30] Art Bell:  
+Dark.
+
+[02:20:30] Barbara McBeath:  
+No.
+
+[02:20:31] Brendan Cook:  
+Colors. You know, they'll explain where it's- what it's like where they're at in color instead of anything else.
 
 [02:20:38] Art Bell:  
 Huh. That's kind of interesting. Based on some other things that I've heard from other people, you two didn't happen to catch Sarah's NDE, did you? I didn't know. No, young lady who described a near-death experience that was nothing short of remarkable, very profound in my mind. If you get an opportunity, go to my website and listen to the archived program and listen to that because that gave some pretty strong clues about what was on the other side for her. Maybe it's different for everybody.

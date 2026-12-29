@@ -372,10 +372,10 @@ I recall that, yes.
 And so that was very interesting to me. I was trying to figure out well, just what has gone on here, what what caused this explosion? Other unexploded unexploded bombs in the building. That must mean it was an inside job. And then later on, there was never an explanation of this. They just stopped talking about these other bombs that they had found. And this, of course, has fueled all sorts of wild speculation. A lot of people that are speculating that the government blew up the building themselves, to serve as a pretext for cracking down on the militias and for outlawing fire. I don't believe that. I don't believe the government blew up the building themselves. But I always wondered what happened to these unexploded bombs that they were talking about early in the newsreel coverage of this thing.
 
 [00:43:25] Art Bell:  
-Oh, I don't know. Any large event like that gets conspiracy theories wound into conspiracy theories, right? I've heard them all. The
+Oh, I don't know. Any large event like that gets conspiracy theories wound into conspiracy theories. I've heard them all, you know.
 
-[00:43:32] William Pierce:  
-Theories. I'm talking about the news reports.
+[00:43:31] William Pierce:  
+Right. I'm not talking so much about the theories. I'm talking about the news reports.
 
 [00:43:35] Art Bell:  
 Yes, I recall the news reports, and I think there was an explanation that they were there for training, or they were there. I can't exactly recall, but it did sort of drop off. Then there were people who said that well, there were two explosions, not one, and they attempted to produce seismic records that indicated that was so, and you know, and on and on. And then, of course, John Doe number two. We could go on and on about the sort of urban myths, maybe some of them not myths that have grown out of this.
@@ -437,10 +437,10 @@ What about his method?
 [00:49:20] William Pierce:  
 You mean of sending out mail bombs to the various people? I don't.
 
-I really don't agree with that at all. I often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about, and I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out a an effective plan of action to change the things that he found disagreeable. Mister Kaczynski said that
+I really don't agree with that at all. I often I wondered why he chose some particular guy as a target when I couldn't really see that this guy was responsible for the things that Mister Kaczynski was complaining about, and I got the impression that maybe Mister Kaczynski was acting more out of frustration, out of the feeling that he just had to do something and hadn't really worked out a an effective plan of action to change the things that he found disagreeable.
 
-[00:50:02] Art Bell:  
-The reason I killed was because had I not, would you have published me? Would you have listened to me? The answer is no. So he claims he did what he did so that what he had to say would be heard.
+[00:49:59] Art Bell:  
+Mister Kaczynski said that the reason I killed was because had I not, would you have published me? Would you have listened to me? The answer is no. So he claims he did what he did so that what he had to say would be heard.
 
 [00:50:17] William Pierce:  
 Well, maybe so, or maybe this was just a rationalization after the fact. I don't know.

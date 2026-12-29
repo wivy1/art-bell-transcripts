@@ -791,13 +791,19 @@ You're really looking into the mindset of a hacker, and I could talk about mysel
 Okay, you weren't after the money.
 
 [00:58:59] Kevin Mitnick:  
-No, no, not at all. No.
+No, no,
+
+[00:59:00] Art Bell:  
+No.
+
+[00:59:00] Kevin Mitnick:  
+not at all. No.
 
 [00:59:01] Art Bell:  
-All right.
+All right. So, so-
 
 [00:59:02] Kevin Mitnick:  
-So mine was purely challenge and in seduction of danger and adventure and intrigue. I would I guess that would best sum up my interest. But in today's world, a lot of the people that are using hacking skills to steal are really profit motivated. They're not really into this activity for the passion of the technology, like amateur radio operators.
+Mine was purely challenge and in seduction of danger and adventure and intrigue. I would I guess that would best sum up my interest. But in today's world, a lot of the people that are using hacking skills to steal are really profit motivated. They're not really into this activity for the passion of the technology, like amateur radio operators.
 
 [00:59:26] Art Bell:  
 In other words, from your point of view, Kevin, they're not pure hackers.
@@ -818,7 +824,13 @@ Yes.
 And on the other side of the spectrum, you could have some terrorist group that wants to hack into a telephone company switch because they want to bring down telephone service in an area where they're going to do a physical attack. So you have you know you have a mixed bag here. There's no not really one good answer. In the second book I wrote, The Art of Intrusion, what I did is I told several stories of different hackers who had different agendas and illustrated the different techniques that they would use to break into systems and how they would cover their tracks.
 
 [01:00:20] Art Bell:  
-That book is out now, right? Oh yeah, The Art of Intrusion.
+That book is out now, right?
+
+[01:00:22] Kevin Mitnick:  
+Oh yeah.
+
+[01:00:22] Art Bell:  
+The Art of Intrusion.
 
 [01:00:23] Kevin Mitnick:  
 Art of Intrusion. Yeah, and if anybody's interested, they could go to Amazon, like your last guest mentioned.
@@ -1856,10 +1868,10 @@ Well, well, that's a good point. Certainly, a fascinating individual, Kevin Mitn
 Well, my first book was called The Art of Deception. That was the book on social engineering, and the reason I named it The Art of Deception was paying tribute to Sun Tzu's Art of War, because wars are won through deception. If you recall, the treatise.
 
 [02:11:32] Art Bell:  
-Oh yes! Oh, absolutely. What do you think of this Google thing in China?
+Oh yes! Oh, absolutely. I, again, you know-
 
-[02:11:39] Kevin Mitnick:  
-We're censorship at its best.
+[02:11:36] Kevin Mitnick:  
+Hey, Art, what do you think of this Google thing in China, where, uh, censorship at its best?
 
 [02:11:44] Art Bell:  
 Yes. So I've heard. Explain everything to them.

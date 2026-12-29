@@ -749,10 +749,10 @@ Use the magnetic field to do what?
 Basically, it's well, in simple terms, this thing looks like a basically a plasma tornado. So,
 
 [00:46:32] Art Bell:  
-How do you form a plasma tornado? Well,
+How do you form a plasma tornado?
 
 [00:46:36] Michael Marcum:  
-Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. Basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal. So.
+Well, basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. Basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal. So.
 
 [00:47:01] Art Bell:  
 Okay, but again, what formed it?
@@ -1490,7 +1490,7 @@ Yeah, but that's not fair. That's not fair.
 Yeah, I mean, you can't really stir a lightning strike. It's there and gone so quick.
 
 [01:28:16] Art Bell:  
-That's right. That's exactly right. But your magnetic fields could essentially stir it, and you were almost soup or fried chicken. I
+That's right. That's exactly right. But your magnetic fields could essentially stir it, and you were almost soup or fried chicken. I know.
 
 [01:28:30] Michael Marcum:  
 Yeah, well, that's that's the thing about. I didn't even have one single RF burn mark or anything on me. So, I mean, it messed with the magnetic fields, messed with my brain. So, but other than that,

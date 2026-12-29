@@ -410,22 +410,28 @@ Yeah, but even the trailer. I mean, you've got simultaneous with this trailer. Y
 I heard he was on the set.
 
 [00:25:42] Richard C. Hoagland:  
-He was on. Well, of course he was on the set because he was a key consultant to the manned spaceflight aspects. You know, missions to Mars, space stations, rendezvous, docking, EVAs, the whole nine yards. Musgrave was a key player in setting up this film from technical accurate points of perspective. Giammarco interviewed him and is going to discuss this in some detail on Thursday night. Thursday.
+He was on. Well, of course he was on the set because he was a key consultant to the manned spaceflight aspects. You know, missions to Mars, space stations, rendezvous, docking, EVAs, the whole nine yards. Musgrave was a key player in setting up this film from technical accurate points of perspective. Giammarco interviewed him and is going to discuss this in some detail on Thursday night.
+
+[00:26:05] Art Bell:  
+On Thursday.
+
+[00:26:06] Richard C. Hoagland:  
+Um-
 
 [00:26:06] Art Bell:  
-Interviewed Story about this
+Interviewed Story about this?
 
 [00:26:08] Richard C. Hoagland:  
 About the film, and asked him point blank questions, and Musgrave insists that NASA is the most wide open government agency that has ever existed. There is no cover up of anything. There are no UFOs. There is no evidence. They're all nuts, et cetera.
 
 [00:26:26] Art Bell:  
-Nuts. But how does that? How
+Nuts. But how does that- how does that-
 
 [00:26:28] Richard C. Hoagland:  
-Does that? Square with this
+Square with this particular-
 
 [00:26:29] Art Bell:  
-For 25 years. The government has concealed evidence of lifelike formation on them.
+For 25 years the government has concealed evidence of lifelike formation on Mars.
 
 [00:26:34] Richard C. Hoagland:  
 Precisely. So what you're doing is not only making the agency look bad, but you're taking one of your own key consultants and making him look like a fool, because you're saying officially from Disney, this man's a damn liar.
@@ -1211,10 +1217,10 @@ When they filmed this scene, somebody left this cardboard cutout in the window t
 Okay, but but but but is it many frames? In other words, as you watch the movie, do you clearly see that for many frames or just one frame?
 
 [01:22:03] Richard Roeper:  
-I think you see it very briefly, and apparently, you know, as you well know, they're shooting a movie. It might take three days to shoot one scene, and perhaps they shot it one day, and somebody noticed the prop and they got it out of there as they continued shooting the scene. But that that is actually the story. You know, how
+I think you see it very briefly, and apparently, you know, as you well know, they're shooting a movie. It might take three days to shoot one scene, and perhaps they shot it one day, and somebody noticed the prop and they got it out of there as they continued shooting the scene. But that that is actually the story. You know-
 
 [01:22:22] Art Bell:  
-Did how did it make it to the final print then?
+How did- how did it make it to the final print then?
 
 [01:22:24] Richard Roeper:  
 Well, you know, sloppiness. Somebody did it there, and really, people didn't notice it when the movie played in theaters. It was only when the movie was on video, and
@@ -2247,13 +2253,13 @@ And you don't have to type in triple W.
 So, so now- yeah, but what I'm wondering here is, are you the one that got this started, or was it already going?
 
 [02:09:35] Chad Martin:  
-No, it was already going because, Art, This is a crazy thing. When I came around the bend and I seen the booth, the phone was ringing, and I park my van and I get out and it's just ringing and I'm looking around 360 degrees. There is nothing, and the phone is ringing. I thought you're looking for
+No, it was already going because, Art, This is a crazy thing. When I came around the bend and I seen the booth, the phone was ringing, and I park my van and I get out and it's just ringing and I'm looking around 360 degrees. There is nothing, and this phone is ringing. I thought, "How bizarre."
 
-[02:09:52] Art Bell:  
-Somebody who's going to answer
+[02:09:51] Art Bell:  
+You're looking for somebody who's gonna answer, right?
 
-[02:09:52] Chad Martin:  
-Right. I picked it up. It was New Zealand.
+[02:09:53] Chad Martin:  
+I picked it up. It was New Zealand.
 
 [02:09:55] Art Bell:  
 New Zealand.

@@ -74,7 +74,13 @@ Well, yeah, because he was a man. He was strong to Nellie's breath. That that so
 He was as good as his reputation says.
 
 [00:08:35] Amarillo Slim:  
-Yes. Yes.
+Yes.
+
+[00:08:35] Art Bell:  
+Yeah.
+
+[00:08:36] Amarillo Slim:  
+Yes.
 
 [00:08:37] Art Bell:  
 I'm a cat person. I own four cats, and so when I saw that, I mean, you made a cat. You bet somebody that a cat could pick up a Coke bottle. Now cats can't pick up Coke bottles.
@@ -755,7 +761,13 @@ Right.
 But that was about it. I think it was to alleviate suspicion, and show, you know, several of my friends what was going on.
 
 [00:51:37] Art Bell:  
-What was really going on? Yeah. How much during those sojourns? How much did you actually get to see, along with John?
+What was really going on?
+
+[00:51:38] Bob Lazar:  
+Mm-hmm.
+
+[00:51:39] Art Bell:  
+Yeah. How much during those sojourns? How much did you actually get to see, along with John?
 
 [00:51:50] Bob Lazar:  
 While we were out of the area, or while I was actually working there in the area?

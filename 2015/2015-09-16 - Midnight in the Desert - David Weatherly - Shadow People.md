@@ -734,7 +734,7 @@ But more common at night, right?
 Much more common at night. Yes.
 
 [01:35:16] Art Bell:  
-Right. I guess the brain has a little more time to. I know if I it wouldn't matter if I'd seen this during the day, it would have been exactly the same.
+Right. I guess the brain has a little more time to- Ah, no. If I- It wouldn't matter if I'd seen this during the day, it would have been exactly the same.
 
 [01:35:25] Art Bell:  
 Stephen on Skype, you're on the air. Hi.

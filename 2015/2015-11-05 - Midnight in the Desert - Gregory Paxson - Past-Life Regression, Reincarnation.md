@@ -1457,7 +1457,13 @@ It is. All right, so here,
 It violates the fundamental universal law of free will.
 
 [01:29:00] Art Bell:  
-All right. Here is a question for you. Did you actually literally set a ship on fire, or did you set the ship on fire, in her mind, ending the problem?
+All right. Here is a question for you.
+
+[01:29:03] Gregory Paxson:  
+Mm-hmm.
+
+[01:29:05] Art Bell:  
+Did you actually literally set a ship on fire, or did you set the ship on fire, in her mind, ending the problem?
 
 [01:29:21] Gregory Paxson:  
 Art. All I can tell you is this: I did not tell her what I was doing. She spontaneously described it.
@@ -1723,19 +1729,37 @@ And then they'll describe looking, usually looking down, and I'll ask them, you 
 All right, leads me to another question, and that is: Have you encountered entities during regression? And by entity, I mean a spirit that is other than something that was at any time a human being.
 
 [01:44:46] Gregory Paxson:  
-At any time, a human being. Yeah, that's a tough one.
+At any time, a human being.
+
+[01:44:47] Art Bell:  
+Yeah.
+
+[01:44:49] Gregory Paxson:  
+That's a tough one.
 
 [01:44:49] Art Bell:  
-In other words, there are some. In other words, you know, some people would talk about angels or devils or spirits that never have been human that do hauntings that sort of things, or it for all I know they could be aliens or the souls of aliens, but they seem to be very much not human.
+Yeah. In other words,
+
+[01:44:50] Gregory Paxson:  
+There are some.
+
+[01:44:51] Art Bell:  
+In other words, you know, some people would talk about angels or devils or spirits that never have been human that do hauntings that sort of things, or it for all I know they could be aliens or the souls of aliens, but they seem to be very much not human.
 
 [01:45:15] Gregory Paxson:  
 There have been some. One was an elf.
 
 [01:45:23] Art Bell:  
-Oh, really?
+Oh, really? An elf.
 
-[01:45:24] Gregory Paxson:  
-An elf who got kicked out of his domain for being annoying, and was floating around a hospital recovery room. And my client was a nurse in that recovery room, and the doctor was so full of entities. The elf reported he didn't want to go into that guy, but my client was pretty clear, so he slipped into her. Just needed a place to go, and a lot of entities are literally beings, formerly human or otherwise, who are just looking for a place to hang out. But you know, if somebody has an entity that's pretty neutral, it's still like if you're a radio in a room, and suddenly there's another radio in a room playing on a different station, it kind of disrupts the whole situation. You see what I mean?
+[01:45:25] Gregory Paxson:  
+Who got kicked out of his domain for being annoying, and was floating around a hospital recovery room. And my client was a nurse in that recovery room.
+
+[01:45:36] Art Bell:  
+Uh-huh.
+
+[01:45:37] Gregory Paxson:  
+And the doctor was so full of entities. The elf reported he didn't want to go into that guy, but my client was pretty clear, so he slipped into her. Just needed a place to go, and a lot of entities are literally beings, formerly human or otherwise, who are just looking for a place to hang out. But you know, if somebody has an entity that's pretty neutral, it's still like if you're a radio in a room, and suddenly there's another radio in a room playing on a different station, it kind of disrupts the whole situation. You see what I mean?
 
 [01:46:14] Art Bell:  
 I do.

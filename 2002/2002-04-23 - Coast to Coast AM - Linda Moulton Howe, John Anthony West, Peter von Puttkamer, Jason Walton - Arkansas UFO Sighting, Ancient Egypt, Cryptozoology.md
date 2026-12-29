@@ -2058,7 +2058,13 @@ That would account for a lot, actually.
 Yeah.
 
 [02:50:30] Art Bell:  
-Regarding the sightings of Bigfoot, that really would account for a lot. Yep. Well, I don't know why I like monsters, but I do. Sitting here doing the show, talking to you, I like monsters, but in seeing one, no, thank you. Listen, we'll hold you around.
+Regarding the sightings of Bigfoot, that really would account for a lot.
+
+[02:50:34] Peter von Puttkamer:  
+Yep.
+
+[02:50:35] Art Bell:  
+Well, I don't know why I like monsters, but I do. Sitting here doing the show, talking to you, I like monsters, but in seeing one, no, thank you. Listen, we'll hold you around.
 
 [02:50:45] Bob Buck (recording):  
 I personally do not believe or disbelieve on the chupacabra.

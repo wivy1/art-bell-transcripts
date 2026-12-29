@@ -1218,10 +1218,22 @@ And it, but it's also control. I mean, going back to my
 And it's also control.
 
 [01:35:47] Art Bell:  
-So if we had a world full of people who suddenly lost their belief, which grounds them in many ways.
+So if we had a world full of people who suddenly lost their belief,
 
-[01:35:54] Matthew Alper:  
-I don't think that the human species could survive without any spiritual belief or sensibility-it's not in our nature to.
+[01:35:51] Matthew Alper:  
+Right.
+
+[01:35:51] Art Bell:  
+Which grounds them in many ways.
+
+[01:35:53] Matthew Alper:  
+Yeah. I don't think that the human species could survive without any spiritual belief or sensibility.
+
+[01:36:03] Art Bell:  
+Okay, so-
+
+[01:36:03] Matthew Alper:  
+It's not in our nature to.
 
 [01:36:05] Art Bell:  
 Well, then, what gets you through the day?

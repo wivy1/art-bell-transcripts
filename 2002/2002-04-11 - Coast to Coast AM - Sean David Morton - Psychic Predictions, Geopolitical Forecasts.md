@@ -569,10 +569,16 @@ Really,
 To look back on human history, and then and actually did this in front of a group of about 700 people at the Learning Light Foundation in Anaheim.
 
 [01:01:09] Art Bell:  
-Slow down a second and tell me. I mean that's really, really interesting to have gone that far into the future. In what manner did you manifest in the future? Were you just able to see it, experience it as a person walking?
+Slow down a second and tell me. I mean that's really, really interesting to have gone that far into the future. In what manner did you manifest in the future? Were you just able to see it, experience it as a-
+
+[01:01:21] Sean David Morton:  
+No, I-
+
+[01:01:22] Art Bell:  
+As a person walking?
 
 [01:01:23] Sean David Morton:  
-I woke up in my direct experience was physically becoming conscious in someone else's physical body.
+I woke up in- My direct experience was physically becoming conscious in someone else's physical body.
 
 [01:01:33] Art Bell:  
 Wow!

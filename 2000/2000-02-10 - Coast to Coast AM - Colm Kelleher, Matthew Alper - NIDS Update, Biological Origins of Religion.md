@@ -891,13 +891,19 @@ Right. Okay. So how do you perceive that eternal consciousness? How will it be m
 I've been out of my body, Matthew.
 
 [01:15:01] Matthew Alper:  
-Okay, you've experienced a sensation that leads you to believe you've been out of your body. But okay, that's
+Okay, you've experienced a sensation that leads you to believe you've been out of your body. But okay.
 
 [01:15:07] Art Bell:  
-Right. That's right.
+That's right. That's right.
 
 [01:15:09] Matthew Alper:  
-And like you don't have on video, like you floating around the room and your wife saying, "Hey, pass me a you know glass of water," and you're
+Mm-hmm.
+
+[01:15:09] Art Bell:  
+Um, and-
+
+[01:15:10] Matthew Alper:  
+Like you don't have on video, like you floating around the room and your wife saying, "Hey, pass me a you know glass of water," and you're
 
 [01:15:17] Art Bell:  
 No
@@ -1221,10 +1227,10 @@ Yeah, it it has it's multi-purpose as are most of our cognitive traits. I think 
 Okay, but if Matthew Alper's book suddenly went to number one on the New York Times bestseller list, it was embraced suddenly by millions of people. Wouldn't we have a Mad Max society on our hands?
 
 [01:38:12] Matthew Alper:  
-No. Why
+No. Mm-mm.
 
-[01:38:14] Art Bell:  
-Not?
+[01:38:13] Art Bell:  
+Why not?
 
 [01:38:14] Matthew Alper:  
 Well, I have it. There's a chapter in the book which I think is fairly instrumental to like you know the philosophy I'm trying to offer, and it's called the guilt and morality function.
@@ -1686,10 +1692,10 @@ You asked. Did you answer my question?
 Have I read? Have I read it? I've been people have discussed it with me before.
 
 [02:13:15] Caller 2:  
-Well, read
+Well, read it.
 
 [02:13:16] Matthew Alper:  
-It. There are so many. There are libraries full. Our entire science at this point to cloning to genetic therapy.
+There are so many. There are libraries full. Our entire science at this point to cloning to genetic therapy.
 
 [02:13:24] Art Bell:  
 Time, time, time, time. Okay. Caller, what is it in that book that would stupefy my guests?

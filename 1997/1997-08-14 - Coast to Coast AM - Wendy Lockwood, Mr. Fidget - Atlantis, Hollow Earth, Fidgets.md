@@ -1550,7 +1550,7 @@ There's a guy sweeping the floor in the grocery store.
 And that's where you are. You're adjacent, outside or inside or what?
 
 [01:34:30] Mr. Fidget:  
-Yeah, I'm outside of a grocery store. How'd you like the comic book art? Yeah, there's a truck driver over there. He's loading up the truck, or it's the bagel guy delivering bagels.
+Yeah, I'm outside of a grocery store. How'd you like the comic book, Art? Yeah, there's a truck driver over there. He's loading up the truck, or it's the bagel guy delivering bagels.
 
 [01:34:42] Art Bell:  
 Is there anybody there that you could call to the phone?
@@ -3189,7 +3189,25 @@ In your experience as a person, what's the most important thing you do to make i
 Well, helping people. I love to help people, and you know, I give a lot of directions and give people a lot of help here. And you know, I help people even on the street. If I see somebody stranded, I'll stop and help them.
 
 [02:35:24] Mr. Fidget:  
-Amen. It's people like you that hold the world together, and that's what all the people in the world that think they know what other people need to believe have to learn is that sometimes you just have to ask. And we do have more similarities than we have differences, and until we can get over that. I hear you. We're in trouble, you know. No, we can get over it.
+Amen. It's people like you that hold the world together, and that's what all the people in the world that think they know what other people need to believe have to learn is that sometimes you just have to ask. And we do have more similarities than we have differences.
+
+[02:35:37] Caller 19 (Rich):  
+Right. Amen.
+
+[02:35:37] Mr. Fidget:  
+And until we can get over that-
+
+[02:35:39] Caller 19 (Rich):  
+I hear you.
+
+[02:35:39] Mr. Fidget:  
+We're in trouble, you know.
+
+[02:35:40] Caller 19 (Rich):  
+Yeah, we-
+
+[02:35:41] Mr. Fidget:  
+Until we can get over it.
 
 [02:35:41] Caller 19 (Rich):  
 You sound like an all right guy. I'd like to meet you someday, but like I'm stuck here, Art. Yeah, we really appreciate your show out here all night.
@@ -3311,8 +3329,17 @@ Oh, I'm doing fine. And listening to you, I've come up with a few thoughts that 
 [02:41:30] Mr. Fidget:  
 Mm-hmm.
 
+[02:41:31] Art Bell:  
+Yeah.
+
 [02:41:31] Caller 21 (Karen):  
-And the psychomanteum that Dr. Raymond Moody is it? Yep, Dr. Put together that seems to be a key, and all of their traveling, unstress seems to be a secret, an element of it. It could be.
+And the psychomanteum that Dr. Raymond Moody, is it?
+
+[02:41:36] Art Bell:  
+Yep, Dr. Moody.
+
+[02:41:36] Caller 21 (Karen):  
+Has put together, that seems to be a key, and in all of their traveling, unstress seems to be a secret, an element of it. It could be.
 
 [02:41:45] Mr. Fidget:  
 I've been distributing them for six years, and who it is that has them and what they've done with them, I really don't have any idea. Another fellow just showed up here. Drove 30 miles to come. They're traveling.
@@ -4446,7 +4473,19 @@ Yeah, I wish you could really get it out quick, but it sounds like something eve
 I'm working on it, and after this broadcast, I am very confident that many circumstances will come to bear that I could not even have imagined, 48 hours ago.
 
 [03:19:22] Caller 31 (Susan):  
-Well, I'm gonna write you and see if I can't help in, I don't know, producing them, getting them out there, but just for kids' sake. Exactly. I want to say, you know, I listen to you almost every single night.
+Well, I'm gonna write you and-
+
+[03:19:25] Mr. Fidget:  
+Thank you.
+
+[03:19:25] Caller 31 (Susan):  
+See if I can't help in, I don't know, producing them, getting them out there, but just for kids' sake.
+
+[03:19:32] Mr. Fidget:  
+Exactly.
+
+[03:19:32] Caller 31 (Susan):  
+Art, I want to say, you know, I listen to you almost every single night.
 
 [03:19:35] Art Bell:  
 Thanks.

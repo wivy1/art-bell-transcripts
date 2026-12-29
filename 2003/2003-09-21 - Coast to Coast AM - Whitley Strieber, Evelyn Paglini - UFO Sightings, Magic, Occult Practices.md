@@ -924,7 +924,13 @@ Yes, we are.
 I thought maybe we were.
 
 [01:15:13] Art Bell:  
-Oh my! Yes, we are. You're saying she's availing herself of?
+Oh my!
+
+[01:15:17] Evelyn Paglini:  
+Yes, we are.
+
+[01:15:18] Art Bell:  
+So you're saying she's availing herself of-
 
 [01:15:20] Evelyn Paglini:  
 She has availed herself, and unfortunately, that she has someone very powerful working against her.
@@ -993,12 +999,18 @@ Depending on the tradition, let me just say that they've always mentioned that t
 Yes, but certainly no god that I'm familiar with or have been told about in my sort of Christian existence would be pleased or grant power to those who bled something to death or somebody to gain power. That's not where it would come from.
 
 [01:19:04] Evelyn Paglini:  
-No, but see, centuries ago, almost every religion out there had a sacrifice, a blood sacrifice.
+No, but see, centuries ago, almost every religion out there had a sacrifice.
 
-[01:19:14] Art Bell:  
+[01:19:15] Art Bell:  
 Right.
 
 [01:19:15] Evelyn Paglini:  
+A blood sacrifice.
+
+[01:19:17] Art Bell:  
+Right.
+
+[01:19:18] Evelyn Paglini:  
 Today, in modern traditions, including Catholicism, that sacrifice is done symbolically, like the blood and the wine.
 
 [01:19:25] Art Bell:  

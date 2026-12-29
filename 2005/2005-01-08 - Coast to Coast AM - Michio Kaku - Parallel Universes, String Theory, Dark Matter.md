@@ -1155,13 +1155,25 @@ That's right.
 Not to mention global warming and all the havoc that could happen.
 
 [01:39:19] Art Bell:  
-Let's mention. Oh, let's do it. Let's mention global warming for a second. I just read a book that I'll tell you about after the bottom of the hour. That was anti-global warming. It's a brand new book called State of Fear. I'll tell you about it. Anyway, if you look now at the north part of the world and the south part of the world, and you really look at these satellite photos that go back, you know, 50 years or whatever. It'll just scare the pants off you. I mean, the North Pole is melting, the Antarctic is calving, and that's falling out.
+Let's mention. Oh, let's do it. Let's mention global warming for a second. I just read a book that I'll tell you about after the bottom of the hour. That was anti-global warming. It's a brand new book called State of Fear. I'll tell you about it. Anyway, if you look now at the north part of the world and the south part of the world, and you really look at these satellite photos that go back, you know, 50 years or whatever. It'll just scare the pants off you. I mean, the North Pole is melting, the Antarctic is calving, and-
+
+[01:39:57] Michio Kaku:  
+Right.
+
+[01:39:59] Art Bell:  
+That-
 
 [01:39:59] Michio Kaku:  
-Every glacier on the Earth is receding.
+Alaska's thawing out. Every glacier on the Earth is receding.
 
 [01:40:02] Art Bell:  
-Yes, yes. This is so important to me, Professor. As though there's a change going on that eventually might not allow for you know human life on the planet.
+Yes, yes.
+
+[01:40:05] Michio Kaku:  
+The seasons are being altered.
+
+[01:40:05] Art Bell:  
+This seems so important to me, Professor. As though there's a change going on that eventually might not allow for you know human life on the planet.
 
 [01:40:19] Michio Kaku:  
 Well, maybe one day when we reach other planetary systems, we'll find that their atmospheres are too hot to support life because they had a greenhouse effect, or their atmospheres are radioactive because they had a nuclear war. So I think it's a warning-a warning to us that not every civilization makes it to Type One.

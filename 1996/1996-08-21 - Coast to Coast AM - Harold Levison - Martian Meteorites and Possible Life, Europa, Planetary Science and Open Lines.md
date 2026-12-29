@@ -526,7 +526,7 @@ Right.
 Yes.
 
 [00:40:48] Harold Levison:  
-So and so, while I firmly believe in this, it you know, I mean, after all, it was Descartes who said, "I think, therefore I am," and then the argument was that the only thing he really knows is that he exists.
+And so- and so, while I firmly believe in this, it you know, I mean, after all, it was Descartes who said, "I think, therefore I am," and then the argument was that the only thing he really knows is that he exists.
 
 [00:41:00] Art Bell:  
 Right. Correct. If we are able to repeat, go to the Antarctic, find more rocks that are arguably from Mars that contain fossilized remains of microbial life. Where do we go from there? In other words, once you have established that, and more rocks, no doubt, will establish it. Then what?
@@ -1813,7 +1813,13 @@ Sure.
 The first Star Trek.
 
 [02:27:26] Art Bell:  
-The real Star Trek. The real Star Trek. That's right. Yes.
+The real Star Trek.
+
+[02:27:28] Harold Levison:  
+The real Star Trek.
+
+[02:27:29] Art Bell:  
+That's right. Yes.
 
 [02:27:29] Harold Levison:  
 And you know that whole idea that you enter a solar system and you're going to find a planet with life is sort of my mindset when I got into astronomy. That you know, it really influenced my thinking a lot. And also the work of Carl Sagan and Frank Drake sort of suggested that that may be the case that there may be a lot of life. But it turns out there's been some recent work that has suggested that life, at least the complex civilization, may not be as common as we think. For example, there's work that recently been done on Mars, which shows that its obliquity-that's the tilt of its axis-

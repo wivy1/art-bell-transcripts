@@ -2426,16 +2426,22 @@ I wanted to make just two points on that. I agree with what she said, but I do t
 Oh, I don't think that's the totality of it. There's no real threat of a human cannibalism right now, is there?
 
 [02:31:35] Caller 26:  
-Oh no, the idea is that if
+Oh, well no, but the idea is that if you-
 
 [02:31:38] Art Bell:  
 In other words, our discussion is limited to cannibalism.
 
 [02:31:41] Caller 26:  
-Right, right now it's limited to cats, but once
+Right, right now it's limited to cats.
+
+[02:31:42] Art Bell:  
+Yeah.
+
+[02:31:42] Caller 26:  
+But it's- once we-
 
 [02:31:43] Art Bell:  
-We dogs whatever.
+Or dogs, whatever.
 
 [02:31:44] Caller 26:  
 Once we take the step of condoning it or approving it, in one form or another, then we set ourselves up for that.
@@ -2507,7 +2513,19 @@ Well,
 Is that by saying analogy, we know there's genetic deformity. We know that there is. You're going to
 
 [02:33:57] Art Bell:  
-Not always. There are no, but there are cases where a brother and a sister can go to bed, and they can have a child that is perfectly healthy. Right. Sometimes.
+Not always. There are-
+
+[02:33:58] Caller 26:  
+No, but there's a high risk.
+
+[02:33:59] Art Bell:  
+There are cases, sir, where a- there are cases where a brother and a sister can go to bed, and they can have a child that is perfectly healthy.
+
+[02:34:07] Caller 26:  
+Right.
+
+[02:34:08] Art Bell:  
+Sometimes.
 
 [02:34:10] Caller 26:  
 Right.
@@ -3407,7 +3425,7 @@ Well, but they have to for cause, Art, and she has not been convicted.
 When I was in the Air Force, they told me that to fraternize with an officer was
 
 [03:18:44] Caller 39 (Bob):  
-About your mom and dad.
+How about your mom and dad?
 
 [03:18:46] Art Bell:  
 I beg your pardon.

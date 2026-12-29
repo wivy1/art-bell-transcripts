@@ -1603,7 +1603,13 @@ They're all over the place.
 Right.
 
 [02:10:29] Michael Theroux:  
-And there's a lot of money going into this so-called ionospheric research at this time, and with total disregard as you know, I mean, we know that late '50s, early '60s, they were detonating nuclear weapons in the ionosphere to see what would happen. And what kind of sense does that? No, there's, I have, you know, nothing good to say about HAARP in that respect. There's, and I, but I think people really need to focus. When, for instance, Bernard Eastlund's patent, if they create that, and everyone says, well, HAARP is, you know, directly related to Bernard Eastlund's patent, and it is to some extent, except that it's so small, it doesn't compare to the vision of Bernard Eastlund. If they do create what he envisioned, Then we really have something to worry about.
+And there's a lot of money going into this so-called ionospheric research at this time, and with total disregard as you know, I mean, we know that late '50s, early '60s, they were detonating nuclear weapons in the ionosphere to see what would happen. And what kind of sense does that-
+
+[02:10:52] Art Bell:  
+None, none at all.
+
+[02:10:52] Michael Theroux:  
+So, you know, there's, I have, you know, nothing good to say about HAARP in that respect. There's, and I, but I think people really need to focus. When, for instance, Bernard Eastlund's patent, if they create that, and everyone says, well, HAARP is, you know, directly related to Bernard Eastlund's patent, and it is to some extent, except that it's so small, it doesn't compare to the vision of Bernard Eastlund. If they do create what he envisioned, Then we really have something to worry about.
 
 [02:11:28] Art Bell:  
 Yeah. So who's you know, who's watching over these people? And the answer really seems to be nobody. You know, if it might have military application, well, let's rock and roll. Let's go and see what happens. It's like it's the equivalent of Art Bell finding this, you know, the famous spaceship that crashed in '47 intact, walking inside and just starting to push buttons to see what happens.

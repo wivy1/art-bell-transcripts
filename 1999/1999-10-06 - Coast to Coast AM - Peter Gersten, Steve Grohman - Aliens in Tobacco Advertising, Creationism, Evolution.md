@@ -41,7 +41,13 @@ It was a two-page ad taken out in at least three weekly newspapers. One in Seatt
 Yes.
 
 [00:11:55] Peter Gersten:  
-One in Fort Worth. Yes. And one in California somewhere. Two page two-page advertisement
+One in Fort Worth.
+
+[00:11:56] Art Bell:  
+Yes.
+
+[00:11:57] Peter Gersten:  
+And one in California somewhere. Two-page advertisement
 
 [00:12:00] Art Bell:  
 By the R.J. Reynolds Tobacco Company, huh?
@@ -56,7 +62,13 @@ Yeah, that's right, it is.
 But I think the person that sent me the email was a little confused on the name of the newspaper. And then I got another email that it was seen in the Seattle Weekly. Matter of fact, two therapists that work with abductees saw it.
 
 [00:12:34] Art Bell:  
-Well, before we go any farther, we ought to tell the audience what it said. It said basically the ad said, among I guess other things, if aliens, now why would R.J. Reynolds be concerned with aliens at all? But it said, if aliens are smart enough to travel through space, why do they keep abducting the dumbest people on Earth? Now, it's strange, isn't it? Yeah, let's sit and think about why R.J. Reynolds would say something like that, deriding those who claim abduction and even talking about aliens and sort of speculating about if they're smart enough to get here, then why do they keep abducting dumb people? That's-it's not just strange; it's downright weird.
+Well, before we go any farther, we ought to tell the audience what it said. It said basically the ad said, among I guess other things, if aliens, now why would R.J. Reynolds be concerned with aliens at all? But it said, if aliens are smart enough to travel through space, why do they keep abducting the dumbest people on Earth? Now...
+
+[00:13:01] Peter Gersten:  
+It's strange, isn't it?
+
+[00:13:02] Art Bell:  
+Yeah, let's sit and think about why R.J. Reynolds would say something like that, deriding those who claim abduction and even talking about aliens and sort of speculating about if they're smart enough to get here, then why do they keep abducting dumb people? That's-it's not just strange; it's downright weird.
 
 [00:13:23] Peter Gersten:  
 Well, that's only part of the newspaper. The other part is a one-page photo of something that I guess is supposed to be a UFO, and it's interesting. This object, whatever it is, I don't know if it's real, if it's fake, or it's some kind of UFO. I called RJ Reynolds, and I spoke to the customer service department.
@@ -317,7 +329,19 @@ Well, it you know what this means. It's time for the abductees to come out of th
 It wasn't just one person; it was a whole group of people who went through two sets of lie detector tests. Maybe they'd like to look at that case.
 
 [00:29:48] Peter Gersten:  
-Yeah, that's pretty unique. It also happened in 1975. That's right. That year was just a window just opened. I have like two accordion files in 1975. It was an amazing, amazing year. But I think it's time to come forward, you know, and join together and at least support the cause lawsuit.
+Yeah, that's pretty unique. It also happened in 1975.
+
+[00:29:50] Art Bell:  
+That's right.
+
+[00:29:51] Peter Gersten:  
+That year was just a window just opened. I have like two accordion files in 1975.
+
+[00:29:57] Art Bell:  
+Mm-hmm.
+
+[00:29:57] Peter Gersten:  
+It was an amazing, amazing year. But I think it's time to come forward, you know, and join together and at least support the cause lawsuit.
 
 [00:30:07] Art Bell:  
 Well, what's the latest?
@@ -656,7 +680,13 @@ I'm not sure I understand the question.
 Why do we? Why should we believe what's written in the Bible? Put simply.
 
 [00:46:59] Steve Grohman:  
-Well, the Bible. You know, it's funny. Just three days ago, I was at West Chester University in Pennsylvania, and this kind of question would come up. And you know, the Bible is I don't know. I've pretty well proven itself. I guess is one way to put it. Wow! You have just literally hundreds and hundreds and hundreds of prophecies that were certainly fulfilled. And in fact, take Jesus Christ Himself. I mean, there were over 300 prophecies that were fulfilled. Well, that cannot be a coincidence. And when you take all of the total of the Bible from beginning to end, and you read it and study it and compare it and whatnot, it just it cannot have been a coincidence.
+Well, the Bible. You know, it's funny. Just three days ago, I was at West Chester University in Pennsylvania, and this kind of question would come up. And you know, the Bible is I don't know. I've pretty well proven itself. I guess is one way to put it.
+
+[00:47:15] Art Bell:  
+How?
+
+[00:47:15] Steve Grohman:  
+You know, you have just literally hundreds and hundreds and hundreds of prophecies that were certainly fulfilled. And in fact, take Jesus Christ Himself. I mean, there were over 300 prophecies that were fulfilled. Well, that cannot be a coincidence. And when you take all of the total of the Bible from beginning to end, and you read it and study it and compare it and whatnot, it just it cannot have been a coincidence.
 
 [00:47:43] Art Bell:  
 And you don't think people, humans have messed with the Bible between then and now?
@@ -1124,7 +1154,13 @@ And that just violates Scripture. So, if the God of the Bible is in fact the God
 But I'm going to use the timeline on you as you did me. What makes you think that we could see in our lifetimes or even several lifetimes the process of evolution, if evolution is true, and took all that time, we wouldn't be able to see evolution at all? Maybe on the most on micro levels only, right?
 
 [01:21:44] Steve Grohman:  
-Well, that's true. If it were true, that would be true. That's right. But the problem is, if in fact evolution has happened, we should be able to see it in the fossil record or somewhere down the line. You know, if you have a daughter or a son, and you take them to the local you know hardware store around Easter time, they have all these little ducks around, and you want to get a duck. You know, your kids just say, Hey, daddy, daddy, I gotta have one of these. And okay, we'll get a couple of ducks, and you put that duck in your backyard, and you feed it and water it. And next thing you know, that thing is growing, and it starts to get a little airborne, and you clip the tips of the wings if you don't want it to fly. You know, two thirds of a wing is absolutely useless. If you go fishing and you catch a bunch of fish and you're in a boat, you know, and you hook a stringer, but you don't hook through the you know the mouth of the fish, you actually go into the mouth and out the gill like a lot of people do. You put that fish in the water, that fish is going to drown because he needs that gill to function.
+Well, that's true. If it were true, that would be true.
+
+[01:21:48] Art Bell:  
+Yes.
+
+[01:21:48] Steve Grohman:  
+That's right. But the problem is, if in fact evolution has happened, we should be able to see it in the fossil record or somewhere down the line. You know, if you have a daughter or a son, and you take them to the local you know hardware store around Easter time, they have all these little ducks around, and you want to get a duck. You know, your kids just say, Hey, daddy, daddy, I gotta have one of these. And okay, we'll get a couple of ducks, and you put that duck in your backyard, and you feed it and water it. And next thing you know, that thing is growing, and it starts to get a little airborne, and you clip the tips of the wings if you don't want it to fly. You know, two thirds of a wing is absolutely useless. If you go fishing and you catch a bunch of fish and you're in a boat, you know, and you hook a stringer, but you don't hook through the you know the mouth of the fish, you actually go into the mouth and out the gill like a lot of people do. You put that fish in the water, that fish is going to drown because he needs that gill to function.
 
 [01:22:42] Art Bell:  
 That's right.
@@ -1424,7 +1460,13 @@ I am a fundamental Bible believing Christian, and however, I am not a literalist
 Yes.
 
 [01:37:40] Caller 2:  
-Okay. Do you also believe that there are generalities used in the Bible? Not specifics, but general generalities. Sure. Okay. Let me just cite one real quick example. Back in Genesis five, it says when Noah was five hundred years old, he bore three sons. In Genesis six, it says that one year after the flood, which we know was a hundred years old, a hundred years long, Japheth Had his hundredth birthday. Therefore, Jebediah was born in year Noah 502, correct? So when the Bible says that when Noah was 500 years old, he bore three sons, it was a generality. Are you with me?
+Okay. Do you also believe that there are generalities used in the Bible? Not specifics, but general generalities.
+
+[01:37:47] Steve Grohman:  
+Sure. Sure.
+
+[01:37:49] Caller 2:  
+Okay. Let me just cite one real quick example. Back in Genesis five, it says when Noah was five hundred years old, he bore three sons. In Genesis six, it says that one year after the flood, which we know was a hundred years old, a hundred years long, Japheth Had his hundredth birthday. Therefore, Jebediah was born in year Noah 502, correct? So when the Bible says that when Noah was 500 years old, he bore three sons, it was a generality. Are you with me?
 
 [01:38:34] Steve Grohman:  
 Okay. Yeah, I think I understand where you're going. Yes.
@@ -1805,7 +1847,13 @@ Well, there were dinosaurs back. Well, okay. Well, another thing I was going to 
 Were they that short?
 
 [01:54:56] Caller 6:  
-I think so. Wow. Five six would have been a really tall man, even up into the eighteen hundreds.
+I think so.
+
+[01:54:57] Art Bell:  
+Wow.
+
+[01:54:57] Caller 6:  
+Five six would have been a really tall man, even up into the eighteen hundreds.
 
 [01:55:02] Art Bell:  
 Well, they were pretty. They were pretty pushy for people that short.
@@ -3104,7 +3152,19 @@ You can't do that.
 Okay. No, I'm not telling you. I have also heard it from more sources than you have, but obviously it's not something for air yet.
 
 [02:39:52] Caller 16:  
-Yeah. Oh, well, just onto something lighter then. Sure. You're a movie buff, and I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the '70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to you.
+Yeah. Oh, well, just onto something lighter then.
+
+[02:39:57] Art Bell:  
+Sure.
+
+[02:39:58] Caller 16:  
+You're a movie buff, and
+
+[02:39:59] Art Bell:  
+Yep.
+
+[02:39:59] Caller 16:  
+I was just wondering, there is a movie that I saw, I think may have been a made for TV thing back in the '70s, and it had Elizabeth Montgomery in it, and it was about a woman who was pregnant and had been impregnated by a spaceship or a beam from a spaceship, and it's the most amazing movie, especially when I think back to the times that I saw it in. It was very advanced for those times, and I can't remember the name of the thing. I haven't seen it in the stores, and I was wondering if it rings a bell to you.
 
 [02:40:32] Art Bell:  
 In this movie, was the young lady impregnated by a machine?
@@ -3188,7 +3248,13 @@ Okay. Well, it's taking me a while to call you. I had an experience back in Augu
 What kind of experience?
 
 [02:43:16] Caller 17:  
-Ah, well, I don't have enough time to tell it all to you now. Maybe I'll email you. But I went to other side. Oh. To, or what I've found out from different people that is referred to as the fifth dimension.
+Ah, well, I don't have enough time to tell it all to you now. Maybe I'll email you. But I went to the other side.
+
+[02:43:31] Art Bell:  
+Oh?
+
+[02:43:33] Caller 17:  
+To, or what I've found out from different people that is referred to as the fifth dimension.
 
 [02:43:45] Art Bell:  
 You went to the fifth dimension.

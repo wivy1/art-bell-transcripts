@@ -328,7 +328,13 @@ Great, great interview again.
 I thank you, sir. It was a good interview. He is a fascinating man to interview. There's no question about it. Fascinating. Very good interview. And when I'm done with an interview, doing an interview like that really takes it out of you. Believe it or not, it draws from you because you are forced to pay extra attention, very, very specific attention to what is said, and you've got to do that for several hours in a row. Otherwise, it is not a good interview. I mean, you've when you have a guest on, you've got to actually sit and really listen to what they say, or it turns into a lousy interview because you're not tracking. So it takes a lot out of you. Doing a really good interview, believe it or not, sort of takes a lot of energy from you because, as I say, you've got to literally listen to each specific word in the content of what's being said, or you cannot ask the proper follow-up questions. Wildcard line, you're on the air. Hi.
 
 [00:38:24] Caller 9 (Jerry):  
-Good morning, Nard. How are you doing? I'm doing okay. This is Jerry from down Riverside.
+Good morning, Art. How are you doing?
+
+[00:38:26] Art Bell:  
+I'm doing okay.
+
+[00:38:27] Caller 9 (Jerry):  
+This is Jerry from down Riverside.
 
 [00:38:29] Art Bell:  
 Yes, sir.
@@ -403,10 +409,16 @@ Oh, that's great. I'm glad you have a fantastic show. And the reason I called is
 Well, that is a true statement, but your first statement was not necessarily true. All the polls support the opposite conclusion, and that is that the if Ross Perot had been out of the race altogether, the vote would have split roughly evenly, and William Jefferson Clinton, which they now call him, would still be our president now.
 
 [00:45:03] Caller 11 (Walter):  
-Well, of course they're Going to say that on the polls, right? I mean, they want this guy in the office. And people, if they didn't see through his rhetoric tonight, I'm just amazed that people can fall for this two times. You know, it's still the one, you know, shame on you. I know. I know. Well, oh yes, of course.
+Well, of course they're Going to say that on the polls, right? I mean, they want this guy in the office. And people, if they didn't see through his rhetoric tonight, I'm just amazed that people can fall for this two times. You know, it's fool me once, you know, shame on me, shame on you.
 
-[00:45:31] Art Bell:  
-But the answer is, sir, that he is doing it again. He is going to be reelected. He is a great speech giver, and he is a great politician. I give him all of that, and those qualities will get him reelected. And you can call it what you will. Image over substance. It is. And it works. And the American people will once again swallow it, hook, line, and sinker. West of the Rockies, you're on the air. Hi. Hello.
+[00:45:20] Art Bell:  
+I know. I know.
+
+[00:45:20] Caller 11 (Walter):  
+Fool me twice, shame on me, right?
+
+[00:45:22] Art Bell:  
+Well, the an- oh yes, of course. But the answer is, sir, that he is doing it again. He is going to be reelected. He is a great speech giver, and he is a great politician. I give him all of that, and those qualities will get him reelected. And you can call it what you will. Image over substance. It is. And it works. And the American people will once again swallow it, hook, line, and sinker. West of the Rockies, you're on the air. Hi. Hello.
 
 [00:46:08] Art Bell:  
 Hi.
@@ -1849,7 +1861,7 @@ AmeriCorps.
 AmeriCorps.
 
 [01:53:49] Caller 36:  
-AmeriCorps. What you know?
+AmeriCorps. Well, you know.
 
 [01:53:51] Art Bell:  
 I know.

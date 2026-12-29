@@ -721,10 +721,10 @@ No, no, wait a minute. PTs. Everybody doesn't know what you're talking about. Yo
 Yeah, the PT is a blood test, right? And it determines how fast per second your blood will clot, and then it has a call the INR, which I don't really know what it stands for, but it's the line measure that you use based on the content of the blood.
 
 [01:02:27] Art Bell:  
-All right, so you got that test. You went and got the test, and it was
+All right, so you got that test. You went and got the test.
 
-[01:02:31] Dannion Brinkley:  
-When I got home, I couldn't stand up, and I was talking to my dad, and because I was supposed to go to San Francisco for another program, and I was talking to my dad, and I couldn't stand up when I got back, and I couldn't focus, and I began to have chest pains, and my head was hurting. And when the doctor called me straight back, and he said, "You're as good as dead."
+[01:02:30] Dannion Brinkley:  
+And it was- when I got home, I couldn't stand up, and I was talking to my dad, and because I was supposed to go to San Francisco for another program, and I was talking to my dad, and I couldn't stand up when I got back, and I couldn't focus, and I began to have chest pains, and my head was hurting. And when the doctor called me straight back, and he said, "You're as good as dead."
 
 [01:02:56] Art Bell:  
 Yeah, I know. I talked to the doctor. Actually, I was involved for several days. I mean, they admitted you to the hospital with a diagnosis of an aneurysm at that point, didn't they?

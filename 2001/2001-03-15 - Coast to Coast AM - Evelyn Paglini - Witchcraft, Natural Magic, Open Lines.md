@@ -1220,7 +1220,7 @@ Let's take for instance, I know the person who is doing someone thing to me. Fir
 So effigy, as in, for example, let's say, a photograph.
 
 [01:16:41] Evelyn Paglini:  
-A photograph, a doll, an image, candle, yes.
+A photograph, a doll, an image candle, yes.
 
 [01:16:47] Art Bell:  
 And then something from them: hair, scrapings of skin, fingernails, whatever.
@@ -1862,13 +1862,13 @@ Yes, a five-hour crash course in the craft, beside the introduction to ritual, w
 Well, Evelyn, if I go back to when I was say 19 or 20 years old, I remember being, what's the word, obsessed with some certain women to the point where I guarantee you, I'd have twirled around twenty times and done homage to the sun if I could have drawn a certain woman to me. I mean, this absolutely no question about it. I know that I would have done it. It would not have mattered, Evelyn. I'd have gone for it. Period. If I knew how to do it, and I was not much different than a lot of people are today.
 
 [02:05:04] Evelyn Paglini:  
-Yes. I know that one person who loved you very much, Ramona. Okay, did a spell on you?
+Yes. And I know that one person who loved you very much, Ramona, okay, did a spell on you.
 
-[02:05:15] Art Bell:  
-I know she did.
+[02:05:13] Art Bell:  
+I know she did. I know she did.
 
 [02:05:16] Evelyn Paglini:  
-I know she did. So it's wonderful if two people have an energy together, and what you want to do is enhance it. You want to increase the passion, and you want to make the connection.
+So it's wonderful if two people have an energy together, and what you want to do is enhance it. You want to increase the passion, and you want to make the connection.
 
 [02:05:27] Art Bell:  
 Gotcha. All right. If people want to really know these things, if they really want a crash course in the craft, if they want to know how to bind people to them in love, and all the rest of it, how? What do you charge for these tapes? How do they get them? What's the number? Whatever.

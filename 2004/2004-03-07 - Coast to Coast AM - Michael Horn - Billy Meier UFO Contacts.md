@@ -606,7 +606,19 @@ Craft at the same location that Billy saw them.
 There's about 100 people there. I've spoken to 12. There's four other photographers I've talked to, either all of them or three of them. There's one guy I was over there when I was over last year. He told me the year before he and 15 other people were outside, and I talked to some of the other people, and they all said the same thing. In broad daylight, two of the ships came and hovered over the center, high up in the sky, and danced around. They took photographs for 30 minutes. To them, what we have to understand is, to them, the UFO part is old news. For us. We're still fascinated with the ships they came in, like the Niña, the Pinta, the Santa Maria, and the Columbus story. This isn't about the ships they came in. This is about us and our survival. But we're gonna move to that. But it's fair. It's fair questions, and it's still to get back to the question about me. Yes, I sell this DVD. I want people to have it because, quite frankly, when we open up what this is about, I think some people may understand that I have that my feelings that this is truly about our future survival, are genuine feelings in my part.
 
 [00:56:45] Art Bell:  
-This concerns the message, of course. Yeah, and we're about to get to that. But we've got plenty of time intentionally, and I'm not trying to be mean to you in any way. I'm just trying to hit you with
+This concerns the message, of course.
+
+[00:56:46] Michael Horn:  
+Yeah. Yeah.
+
+[00:56:47] Art Bell:  
+And, and we're about to get to that. But we've got plenty of time
+
+[00:56:49] Michael Horn:  
+Oh, good.
+
+[00:56:49] Art Bell:  
+intentionally, and I'm not trying to be mean to you in any way. I'm just trying to hit you with
 
 [00:56:55] Michael Horn:  
 Lay into it.
@@ -953,7 +965,7 @@ So let me tell you the following: there is the chance of an accident at the nucl
 I agree, but all rests on when these documents really were in somebody's hands.
 
 [01:24:10] Michael Horn:  
-Sure. Well, they were in your hands before your hands.
+Sure. Well, they were in your hands before- your hands, Art Bell.
 
 [01:24:13] Art Bell:  
 No, that's true. It's it is true.
@@ -1733,7 +1745,13 @@ Okay, now let's delineate between what came from the Plejaren and what. What?
 Well, let me focus it this way, and let me just jump back to one thing the guy said, and then I'll answer. There is a document that Meier wrote, and there's a few conversations between him and the ETs where they said, "You know, people said you're very. This is coming off as anti-American and harsh." And I said, "Well, clarify that we don't mean the American people; we mean their government." We don't withdraw from that. Their policies.
 
 [02:19:32] Art Bell:  
-Oh, fine. Okay, everybody makes that disclaimer. That's fine.
+Oh, fine. Okay,
+
+[02:19:33] Michael Horn:  
+Okay.
+
+[02:19:33] Art Bell:  
+everybody makes that disclaimer. That's fine.
 
 [02:19:35] Michael Horn:  
 Oh, they did. Yeah, but let's.
@@ -1826,10 +1844,16 @@ Actually,
 There's no doubt. I mean, here's a special guy that goes around. He says he's in spaceships, and now his arm is back. I mean, then you've got a cult of oh, he must be you know the second coming, or gosh knows what, and then you're back off into that whole drama again.
 
 [02:23:16] Art Bell:  
-East of the Rockies, you're on the air with Michael Horn. Hello.
+East of the Rockies, you're on the air with Michael Horn.
+
+[02:23:19] Caller 4:  
+Hello?
+
+[02:23:20] Art Bell:  
+Hello.
 
 [02:23:20] Caller 4:  
-Hello. Well, good morning to both of you.
+Well, good morning to both of you.
 
 [02:23:22] Art Bell:  
 Good morning. Speak up, good and loud, dear.

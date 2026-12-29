@@ -2633,7 +2633,13 @@ Yeah, Art and David, it's nice to talk to you.
 Yes, sir.
 
 [02:42:11] Caller 4:  
-Thank you. I am. I currently am a government employee, and I'm not going to say what branch I'm in or my name for my own, you know, from my own career purposes. Yes. But I can promise you, Art, that several years ago in the early '90s when I first started working for the government, I actually was one of those people who answered the phone at a local base, and when we received UFO calls, we were told to act like we were actually taking the information and ignore it and move on.
+Thank you. I am. I currently am a government employee, and I'm not going to say what branch I'm in or my name for my own, you know, from my own career purposes.
+
+[02:42:22] Art Bell:  
+Yes.
+
+[02:42:22] Caller 4:  
+But I can promise you, Art, that several years ago in the early '90s when I first started working for the government, I actually was one of those people who answered the phone at a local base, and when we received UFO calls, we were told to act like we were actually taking the information and ignore it and move on.
 
 [02:42:46] Art Bell:  
 You were told to act like you were really taking the information and just forget it and move on, not really even make note of it.

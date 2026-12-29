@@ -1476,7 +1476,13 @@ Can you? Please do that.
 Okay.
 
 [01:32:10] Art Bell:  
-I mean, here we are talking about something advanced as time travel, and you're on one of those old-fashioned portable phones. Yes. Now you're on a real phone.
+I mean, here we are talking about something advanced as time travel, and you're on one of those old-fashioned portable phones.
+
+[01:32:16] Caller 16 (Chris):  
+Yes.
+
+[01:32:17] Art Bell:  
+Now you're on a real phone.
 
 [01:32:18] Caller 16 (Chris):  
 Yeah, yeah.
@@ -1773,7 +1779,13 @@ You do, huh?
 Yeah.
 
 [01:44:44] Art Bell:  
-Well, there is something up, and I can't. Number one, I cannot promise you that it will all be revealed Tuesday. It depends on what happens between now and then. But yes, there is something tremendous going on. Yeah, I mean, and I just like you know, I can't talk about it.
+Well, there is something up, and I can't. Number one, I cannot promise you that it will all be revealed Tuesday. It depends on what happens between now and then. But yes, there is something tremendous going on.
+
+[01:44:56] Caller 19 (Steve):  
+Mm-hmm. Yeah, I mean-
+
+[01:44:58] Art Bell:  
+And I just, you know, I can't talk about it.
 
 [01:45:02] Caller 19 (Steve):  
 Well, I mean, the David John Oates show and the one about the crop circles last night. I mean, that was just-they both blew me away.

@@ -632,10 +632,16 @@ No, that's right.
 So it was picking up. Just they're flying all over the place.
 
 [00:36:09] Art Bell:  
-Oh my God!
+Oh my God! So-
 
 [00:36:11] Mark Schwab:  
-So, so I'm on the air with them. I'm kind of and Mike would be talking to Mary Ann. See, and so what are they going to do? Are they going to come after one? And I would occasionally be like, Hey, they're moving again. Here's what's going on. And I was on with Mike for about an hour.
+So I'm on the air with them.
+
+[00:36:13] Art Bell:  
+Yeah.
+
+[00:36:13] Mark Schwab:  
+I'm kind of and Mike would be talking to Mary Ann. See, and so what are they going to do? Are they going to come after one? And I would occasionally be like, Hey, they're moving again. Here's what's going on. And I was on with Mike for about an hour.
 
 [00:36:25] Art Bell:  
 A full hour of this.

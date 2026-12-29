@@ -1529,7 +1529,13 @@ Okay. Well, first of all, I'm a physicist, not a psychic, so I don't want to go 
 Now, when I was a child, however, I did read Edgar Cayce, and I read Nostradamus. In fact, I used to spend weeks at a time at the library reading all the psychics and mystics about the future. And one thing though I did notice, reading and spending so many hours in the library, was that there was a certain vagueness about some of their predictions. Now that didn't mean their predictions were wrong. It just meant that Nostradamus's quatrains were on the vague side, so it was hard to understand exactly what he was saying, and that's one reason why I became a scientist. Because I wanted to fill in the dots. I wanted to be as precise as possible about what we might be able to see in the future by visiting the laboratories, by looking at the therapies, by looking at the devices which will propel us into the next century.
 
 [01:46:50] Art Bell:  
-Well, that's a carefully constructed comment. Do you think that they had abilities that are presently still to this very day inexplicable scientifically?
+Well, that's a carefully constructed comment.
+
+[01:46:54] Michio Kaku:  
+Mm-hmm.
+
+[01:46:55] Art Bell:  
+Do you think that they had abilities that are presently still to this very day inexplicable scientifically?
 
 [01:47:08] Michio Kaku:  
 Well, it's hard to say. You know, science is based on reproducibility, and things that are not reproducible, we scientists are rather helpless. For example, if the Big Bang only occurred once, said David Hume, the great philosopher, then how would scientists make any rational statements about it? Because it's not a reproducible event.

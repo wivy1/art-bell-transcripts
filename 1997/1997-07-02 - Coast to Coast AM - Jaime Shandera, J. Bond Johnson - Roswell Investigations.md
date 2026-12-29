@@ -62,10 +62,10 @@ By definition, of course.
 By definition, and disinformation is a very big part of that process. And one of the things we had to learn early on was that disinformation will always be there. It is standard operating procedure. And so what you have to do is you can never ever take straight out of face value anything from an intelligent person.
 
 [00:15:24] Art Bell:  
-All right, Jaime. The guard against this in America is supposed to be the press, the newspapers, the investigative broadcast media, and so forth and so on. Has the press fulfilled its duty in this over the years, as the ongoing examination of Roswell and not just Roswell, but what goes beyond Roswell, contact with alien beings, recovered crash debris, and so forth and so on, is concerned?
+All right, Jaime. The guard against this in America is supposed to be the press, the newspapers, the investigative broadcast media, and so forth and so on. Has the press fulfilled its duty in this over the years, as the ongoing examination of Roswell and not just Roswell, but what goes beyond Roswell, contact with alien beings, recovered crash debris, and so forth and so on, is concerned? Has the press done its job?
 
 [00:16:02] Jaime Shandera:  
-Has the press done its job? Absolutely not. They haven't even come close, and for a lot of reasons. Some of those reasons are self-preservation. Other reasons are the war between government and the press. The government side has an enormous distrust of media, so they don't let media in. So it's always a an at odds situation. They're always doing battle. One of the ways I think that we were, and I say we, was William Moore initially in the investigation with me. One of the ways that we were, I think, initially.
+Absolutely not. They haven't even come close, and for a lot of reasons. Some of those reasons are self-preservation. Other reasons are the war between government and the press. The government side has an enormous distrust of media, so they don't let media in. So it's always a an at odds situation. They're always doing battle. One of the ways I think that we were, and I say we, was William Moore initially in the investigation with me. One of the ways that we were, I think, initially.
 
 [00:16:35] Art Bell:  
 Let us clear up for the audience. This is not the Bill Moore that's on short wave with the U.S. Naval Department, supposedly secret papers in 1972. Not that Bill Moore.
@@ -257,7 +257,13 @@ He said, Absolutely. So I sent him the picture. Called him back. I said, You get
 In other words, he admitted, Yeah, sure, it's me.
 
 [00:39:01] Jaime Shandera:  
-He says, Yeah, absolutely. He said, Sure, I can tell you what that is. He says, By God, there's no man alive can tell you any better than I can. He says, That's the stuff. That's the stuff that came in from Roswell. He says, I met the plane. I took it in the office and I put it on that floor. I said, Okay, now tell me something. So you're saying to me that's not a weather balloon? He says, Absolutely not. There was no weather balloon in that office. That's all right. Let me. I said, Let me go through this again. Did a weather balloon stuff come in from Roswell? He says, No, absolutely not. I said, You guys didn't put a weather balloon? He says, No, by God. He says, We were West Pointers. We would never have done that. I said, Well, but everybody's saying that's supposed to be, you know, a radar reflector from a weather balloon. Yes. No, no, absolutely not. This wasn't even reflective material. This was a dull gray. None of us knew what it was.
+He says, Yeah, absolutely. He said, Sure, I can tell you what that is. He says, By God, there's no man alive can tell you any better than I can. He says, That's the stuff. That's the stuff that came in from Roswell. He says, I met the plane. I took it in the office and I put it on that floor. I said, Okay, now tell me something. So you're saying to me that's not a weather balloon? He says, Absolutely not. There was no weather balloon in that office. That's all right. Let me. I said, Let me go through this again. Did a weather balloon stuff come in from Roswell? He says, No, absolutely not. I said, You guys didn't put a weather balloon? He says, No, by God. He says, We were West Pointers. We would never have done that. I said, Well, but everybody's saying that's supposed to be, you know, a radar reflector from a weather balloon.
+
+[00:39:45] Art Bell:  
+Yes.
+
+[00:39:46] Jaime Shandera:  
+No, no, absolutely not. This wasn't even reflective material. This was a dull gray. None of us knew what it was.
 
 [00:39:52] Art Bell:  
 Did he talk about the composition of the material?
@@ -605,10 +611,16 @@ What pictures?
 "No, sir, I haven't. Where are these pictures?" He said, "Well, I saw them at the War College in the fifties."
 
 [01:19:08] J. Bond Johnson:  
-And he claimed to me that he had seen my pictures at the War College too, which kind of surprised me.
+And he claimed to me that he had seen my pictures at the War College too, which kind of surprised me, I guess.
+
+[01:19:15] Jaime Shandera:  
+So I guess -
+
+[01:19:15] Art Bell:  
+Um -
 
 [01:19:16] Jaime Shandera:  
-I guess. Oh. I guess they study weather balloons at the War College.
+I guess they study weather balloons at the War College.
 
 [01:19:21] Art Bell:  
 Doctor Johnson, were you the only one there at that point? The only reporter, at least when you were there taking photographs, was there anybody waiting? Were there others?
@@ -1286,7 +1298,13 @@ All right. Well, so right at that point, at roughly 6 o'clock, bodies and that w
 A very different kind of area. In other words, at a different point, how far from the debris site are we talking about now? The original debris site.
 
 [02:09:11] Jaime Shandera:  
-Here's the interesting thing. Now, I had received the MJ12 documents in 1984, in December of 1984, and Bill Moore and I researched those things. We did not go public with them. We didn't know what we had a hoax on our hands. We didn't know somebody was setting us up. We didn't know. Of course. We had to examine these things as thoroughly as we possibly could.
+Here's the interesting thing. Now, I had received the MJ12 documents in 1984, in December of 1984, and Bill Moore and I researched those things. We did not go public with them. We didn't know what we had a hoax on our hands. We didn't know if somebody was setting us up. We didn't know -
+
+[02:09:26] Art Bell:  
+Of course.
+
+[02:09:27] Jaime Shandera:  
+We had to examine these things as thoroughly as we possibly could.
 
 [02:09:31] Art Bell:  
 Like receiving the Pentagon Papers or something.
@@ -1589,7 +1607,13 @@ Well, virtually all of the virtually all the statements that he's made are untru
 Well, I think yeah, I think somebody would be well served to call Mr. Bohannon and suggest that, as I just did, he have somebody on who was really there, and really handled the material and took photographs of the material.
 
 [02:31:04] Caller 2 (Katya):  
-I wouldn't like to. I couldn't. I can't call him because you know we get him after. Yes. He's taking calls, but I was just incensed, and I just couldn't wait to get on the phone and tell you.
+I wouldn't like to. I couldn't. I can't call him because you know we get him after -
+
+[02:31:08] Art Bell:  
+Yes.
+
+[02:31:09] Caller 2 (Katya):  
+He's taking calls, but I was just incensed, and I just couldn't wait to get on the phone and tell you.
 
 [02:31:15] Art Bell:  
 Well, I appreciate that, ma'am, deeply. Thank you. I'm used to it. Jim Bohannon and others that I will not mention seem to have an agenda, and an anger with me that is in more than just a disagreement with regard to the issues that we are discussing this night. So I'll just drop it right there. East of the Rockies, you're on the air with Jaime Shandera. Hi.
@@ -2027,10 +2051,22 @@ And so what they were doing is a counterintelligence ploy at the same time. So t
 All right, the U.S. government, which already owns a great deal of the land here in my state of Nevada, has in effect annexed additional land around Area 51 to prevent the curious from observing. Why do you think they have done that if they no longer are doing the kind of work there that they were?
 
 [03:08:34] Jaime Shandera:  
-Well, there's there are stories, and again I have to say stories at this point. Even if they're from very good sources, they still have to fall in the category of stories until you can absolutely validate the information. Sure. That there are areas within the confines of Area 51 that are off limits to everybody.
+Well, there's there are stories, and again I have to say stories at this point. Even if they're from very good sources, they still have to fall in the category of stories until you can absolutely validate the information.
+
+[03:08:48] Art Bell:  
+Sure.
+
+[03:08:48] Jaime Shandera:  
+That there are areas within the confines of Area 51 that are off limits to everybody.
 
 [03:08:55] Art Bell:  
-S4. No, no, those sorts of areas anyway.
+S4?
+
+[03:08:56] Jaime Shandera:  
+Um, no, no, no.
+
+[03:08:57] Art Bell:  
+Those - those sorts of areas anyway.
 
 [03:08:59] Jaime Shandera:  
 Yeah, but even more strategic than that. And in fact, if you look on a Bureau of Lands and Mines map or Bureau of Land Management map, you will see an area in there within the Area 51 confines that indicates off limits radioactive. And it has nothing to do with apparently with radioactivity. It has to do with other activity, of which even the security and perimeter guards that and there are stories floating around that they have found abandoned security guard vehicles at the perimeter of these areas where they have wandered in and they have not returned.

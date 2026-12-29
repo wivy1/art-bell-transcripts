@@ -167,7 +167,13 @@ How surprising were the results of that?
 A single distinctive-looking anomaly was discovered, and it gets called an anomaly because this is detecting something under the surface.
 
 [00:26:17] Art Bell:  
-If I were to take that same instrument and go marching across a field in Iowa, for example, would I be likely to find many such anomalies in any field?
+If I were to take that same instrument and go marching across a field in Iowa, for example, with it,
+
+[00:26:21] William H. Doleman:  
+Uh-huh.
+
+[00:26:22] Art Bell:  
+Would I be likely to find many such anomalies in any field?
 
 [00:26:29] William H. Doleman:  
 It would really depend. The thing is so sensitive that the nails that we drove into the ground to mark our grid system show up as big, bright red spots.
@@ -1463,10 +1469,10 @@ That's correct, and none of those words conflicts with any of the information I 
 All right, tell me what else you think you know, or you know that you know, either with regard to the beings or the ship.
 
 [01:54:55] William McDonald:  
-Oh, this is going to blow your mind. Imagine a wave rider. You know, high speed atmospheric skiff that is a wave rider, and she has a body style reminiscent of certain species of cetaceans.
+Oh, this is going to blow your mind. Imagine a wave rider. You know, high speed atmospheric skiff that is a wave rider, and she has a body style reminiscent of certain species of cetaceans, which are dolphins and whales.
 
 [01:55:14] Art Bell:  
-What do you mean, dolphins and whales? Wait, what do you mean by a wave rider?
+What do you mean? Wait, what do you mean by a wave rider?
 
 [01:55:18] William McDonald:  
 A wave rider is a high altitude, high speed flying wing that's designed to slam through the atmosphere at high speed, riding its own shock wave to conserve fuel.
@@ -1667,7 +1673,7 @@ Yeah, I felt the same way.
 And then his son kind of took charge of things, and I lost contact with.
 
 [02:10:00] Art Bell:  
-Yeah, so did everybody else. But while we had Colonel Corso, there was no mistaking the earnest nature of what he said. The straightforward what he said. I mean, I had to have him replay one of those interviews so everybody could hear it. You know, it's been years now, but there's no question that was the truth coming from this man. He absolutely, totally believed it all the way. I guarantee. After that many hours, I-
+Yeah, so did everybody else. But while we had Colonel Corso, there was no mistaking the earnest nature of what he said. The straightforward what he said. I mean, I had to have him replay one of those interviews so everybody could hear it. You know, it's been years now, but there's no question that was the truth coming from this man. He absolutely, totally believed it all the way. I guarantee. After that many hours, I guarantee.
 
 [02:10:26] William McDonald:  
 Absolutely.
@@ -1676,7 +1682,13 @@ Absolutely.
 Yeah. All right. I understand that you believe that aliens are here. That there are alien species, multiple alien species here, and that they are in effect ranching, harvesting.
 
 [02:10:46] William McDonald:  
-Yes, sir. Those are my exact words.
+Yes, sir.
+
+[02:10:46] Art Bell:  
+Culling.
+
+[02:10:46] William McDonald:  
+Those are my exact words.
 
 [02:10:47] Art Bell:  
 Culling. Yes, your exact words. What they need from targeted human populations around the world. Let's talk about that a little bit.

@@ -1568,10 +1568,10 @@ And looked up in the sky, and in the western sky, we saw three objects. One larg
 So how bright was it?
 
 [01:37:50] Caller 5:  
-Well, it's very smoky where I am because there's many fires, just like a
+Well, it's very smoky where I am because there's many fires, just like, uh, where you are.
 
 [01:37:54] Art Bell:  
-Just like here. Yep.
+Yep. Just like here. Yep.
 
 [01:37:57] Caller 5:  
 And so, but it was pretty bright. It was orange in color.

@@ -239,7 +239,13 @@ It could if they don't handle it right. And this is the other point. If there co
 Time is very short. Why couldn't he do it?
 
 [00:42:01] Steven M. Greer:  
-He said they won't let me. And I said, and I just said, well, who are they? Of course. He says, well, you know who they are. And he smiled. And I said, yes, of course I know who they are. But the fact is, is that you know, the public is going. We're going to have to relentlessly continue to do this. And there's some good news here. I've just been invited to do a 5,000-word guest article for one of the world's most prestigious foreign affairs journals.
+He said they won't let me. And I said, and I just said, well, who are they?
+
+[00:42:06] Art Bell:  
+Of course.
+
+[00:42:07] Steven M. Greer:  
+And he says, well, you know who they are. And he smiled. And I said, yes, of course I know who they are. But the fact is, is that you know, the public is going. We're going to have to relentlessly continue to do this. And there's some good news here. I've just been invited to do a 5,000-word guest article for one of the world's most prestigious foreign affairs journals.
 
 [00:42:24] Art Bell:  
 All right. That. But you know what? We're going to have to end the interview on good news.
@@ -1061,13 +1067,13 @@ I'm very confident that my info is good, both about using a dead girl who had Do
 And do you suppose that the Santilli film, if the presumption is that it was a fake, studied some of the same material that you're studying now in order to put it together?
 
 [01:55:13] William Louis McDonald:  
-Do I believe that it was a deliberate type of disinformation to make us step on ourselves and
+Do I believe that it was a deliberate type of disinformation to make us step on ourselves and embarrass ourselves publicly?
 
 [01:55:18] Art Bell:  
-Embarrass ourselves publicly?
+Yes. Yes. Yes. Yes.
 
 [01:55:20] William Louis McDonald:  
-Yes. Yes. Yes. Yes. Yes. Absolutely. To make us step on ourselves and embarrass ourselves and humiliate ourselves publicly. Yes, that's exactly what it was intended for. Steve Neal and I figured out that we probably could reproduce the same effect in either one of our garages for about $163,000.
+Yes. Absolutely. To make us step on ourselves and embarrass ourselves and humiliate ourselves publicly. Yes, that's exactly what it was intended for. Steve Neal and I figured out that we probably could reproduce the same effect in either one of our garages for about $163,000.
 
 [01:55:39] Art Bell:  
 Well, that's still a significant investment, but I mean we could build a body of things, not that big,
@@ -1328,7 +1334,19 @@ Yes, sir.
 And I got a question about. You remember the? Well, some years back, you got all those parts that were made out of some weird combinations of materials.
 
 [02:17:19] Art Bell:  
-Oh, you're referring to popularly known as Art's Parts, right? From parts allegedly from the Roswell crash. Right. Yes, sir. What about them?
+Oh, you're referring to popularly known as Art's Parts.
+
+[02:17:23] Caller 2 (Bob):  
+Right.
+
+[02:17:24] Art Bell:  
+From parts allegedly from the Roswell crash.
+
+[02:17:27] Caller 2 (Bob):  
+Right.
+
+[02:17:27] Art Bell:  
+Oh, yes, sir. What about them?
 
 [02:17:29] Caller 2 (Bob):  
 Well, I was wondering if your guest might have some kind of information about that combination, that particular combination of materials. If he lies on the makeup of any of those spacecraft, that is. And the second question was, are those aliens capable of physically attacking us? You know what I mean, with a big mothership like on Independence Day. You know, are they physically capable of attacking us if we were to start a war against them? And I'll hang up.
@@ -1706,10 +1724,16 @@ Yes, hello.
 Hi. I just want to say, as far as the debate that just went on, that's a perfect example. But just put that to a bigger, universal level of the different points of view. If you could get two people who are heads in their fields who have different points and perspectives of view, yes, imagine what it would be universally to a race that's billions of years and more intelligent than us. Now, number two, I just wanted to say, I noticed that he, Mr. McDonald, you underlined and listed. You said there were 17 species, but you only really sort of approached and sort of spoke about four different types and maybe different races of that type. As far as the human ones, or the Anunnaki, as some people would term it, or the Nordic, the ones that look like us and they're supposed to be sort of friendly, and or the reptilian. What role would you say, if you believe they are within your 17 species, would they play in this whole, you know, big scenario?
 
 [02:41:49] William Louis McDonald:  
-Well, we have a lot of guests on Coast to Coast who have done a lot of research, especially regarding Anunnaki and reptilians, and I have also found in my research that whatever this phenomena is, and no matter how many species are involved, it's been going on for a very long time. I maintain a timeline of human history on a Microsoft Word document, and you know, I there are UFO events that happened in the 13th century, UFO events in the 14th century, UFO events in the 15th and 16th centuries in feudal Japan and in Europe, like over Sweden and Switzerland and Germany, and it just keeps going back. And then you have all of the mythologies and all of the histories, you know, in Roman times and in Egyptian times and going back to the ancient Greeks and the Persians. And then you have the vimanas, and you have what's recorded in the Vedas, going as far back as the written language of Sanskrit and the oral traditions that go back another 1,500 years beyond that, and phenomena in the sky and the appearances of persons. It's going back. I mean, no,
+Well, we have a lot of guests on Coast to Coast who have done a lot of research, especially regarding Anunnaki and reptilians, and I have also found in my research that whatever this phenomena is, and no matter how many species are involved, it's been going on for a very long time. I maintain a timeline of human history on a Microsoft Word document, and you know, I there are UFO events that happened in the 13th century, UFO events in the 14th century, UFO events in the 15th and 16th centuries in feudal Japan and in Europe, like over Sweden and Switzerland and Germany, and it just keeps going back. And then you have all of the mythologies and all of the histories, you know, in Roman times and in Egyptian times and going back to the ancient Greeks and the Persians. And then you have the vimanas, and you have what's recorded in the Vedas, going as far back as the written language of Sanskrit and the oral traditions that go back another 1,500 years beyond that, and phenomena in the sky and the appearances of persons. It's going back. I mean, you can make-
 
 [02:43:04] Art Bell:  
-For as long as we have recorded events. Exactly. Yes.
+No, for as long as we have recorded events.
+
+[02:43:06] William Louis McDonald:  
+Exactly.
+
+[02:43:07] Art Bell:  
+Yes.
 
 [02:43:08] William Louis McDonald:  
 There, you know, the reptilians have been traced in history. They've been a subtle undercurrent of mythology, especially in Egypt with the worship of Set, and that's very ancient. It was a cult that was, you know, opposite of Amun Ra. It was a cult that went back before, you know, the cult of Osiris, but then there are some researchers that believe that some of the ancient civilizations in antediluvian times may have been Osirian cultures.

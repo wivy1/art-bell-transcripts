@@ -2585,10 +2585,10 @@ Yes, hello, Art. Hi, Dr. Kosko. Hi. I started out with two questions, but I thin
 By the way, I can say everything about theology in two words: no evidence.
 
 [02:44:59] Caller 7:  
-Yeah. All right. And so, therefore,
+Yeah. Thank you. I, I agree.
 
-[02:45:00] Art Bell:  
-Your second question is?
+[02:44:59] Art Bell:  
+All right. And so, therefore, your second- your second question is?
 
 [02:45:03] Caller 7:  
 Well. My second question was more of an essay question to let you kind of go off into the wild blue yonder. I was wondering what your thoughts were on the possibility of these. I believe you said sugar-cube-sized brain repositories or mind repositories, possibly being the start of a true diaspora, where individuals could transfer into this with whatever kind of you know maybe possibly nuclear who knows what power source, small vessels, and spread in all directions from the Earth, and basically explore, who knows, the universe.

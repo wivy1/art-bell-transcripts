@@ -1228,19 +1228,25 @@ Yes. Yeah, we always hear about it when it's too late.
 Exactly, like the bullet, sir. You never hear the one or see the one that gets you. And I'm told by astronomers, amateur and professional alike, That is probably true. East of the Rockies, you're on the air. Hello.
 
 [01:14:19] Caller 8:  
-Hello
+Hello.
 
 [01:14:20] Art Bell:  
-There.
+Hello there.
 
 [01:14:20] Caller 8:  
 Yes.
 
 [01:14:22] Art Bell:  
-Hello. Hello. Hello.
+Hello?
+
+[01:14:22] Caller 8:  
+Hello.
+
+[01:14:23] Art Bell:  
+Hello.
 
 [01:14:23] Caller 8:  
-This is the Art Bell Show.
+This is the Art Bell Show?
 
 [01:14:25] Art Bell:  
 Ah, good guess.
@@ -1459,13 +1465,19 @@ It was her head.
 Okay. We was watching it over the weekend, and a friend of mine told us that it was her pregnant.
 
 [01:22:01] Art Bell:  
-Well, you probably need to go back and rewatch it, sir. Okay. Better.
+Well, you probably need to go back and rewatch it, sir.
 
-[01:22:05] Caller 11:  
-The question I call better.
+[01:22:04] Caller 11:  
+Okay, but, uh, well, the question I called about-
 
 [01:22:06] Art Bell:  
-Anyway, it doesn't much matter, does it? Well, not either way. Yeah, he had it coming. Yeah, and either way, I put myself in that position, and it's an interesting question. That is to say, hold on the line for a second, sir. What it would take for you to kill? You ever thought about that? I thought about that today when I watched Polyclass's father take what I could not have. I could not have taken that. Of course, they got him out of there very quickly because they knew that if he'd had an opportunity to kill the guy, and I would have too. I can tell you right now because I really have sat down and I thought about it. If somebody killed a member of my family, I would not. If I had the opportunity to settle matters myself before the police settled them, I would do that, and I'd let a jury of my peers decide my fate. And if it meant jail or worse, then so be it. If somebody broke into my house with intent on doing me harm, I would have no compunction at all about blowing them away. None. And I can assure you, if I were in a situation as Mister Class had been in, if I could have put my hands around the guy's neck and choked the life out of him, I would have done it. Go ahead, sir.
+Anyway, it doesn't much matter, does it?
+
+[01:22:09] Caller 11:  
+Well, not either way. Yeah, he had it coming.
+
+[01:22:11] Art Bell:  
+Yeah, and either way, I put myself in that position, and it's an interesting question. That is to say, hold on the line for a second, sir. What it would take for you to kill? You ever thought about that? I thought about that today when I watched Polyclass's father take what I could not have. I could not have taken that. Of course, they got him out of there very quickly because they knew that if he'd had an opportunity to kill the guy, and I would have too. I can tell you right now because I really have sat down and I thought about it. If somebody killed a member of my family, I would not. If I had the opportunity to settle matters myself before the police settled them, I would do that, and I'd let a jury of my peers decide my fate. And if it meant jail or worse, then so be it. If somebody broke into my house with intent on doing me harm, I would have no compunction at all about blowing them away. None. And I can assure you, if I were in a situation as Mister Class had been in, if I could have put my hands around the guy's neck and choked the life out of him, I would have done it. Go ahead, sir.
 
 [01:23:23] Caller 11:  
 Okay, you talking about the? You had your earlier interview with the man about the pieces from the crash.
