@@ -1103,7 +1103,7 @@ I have to admit, I don't think so.
 Now you're sounding like some of my other guests. That's very interesting. You're just getting out there on that limb.
 
 [01:22:01] William H. Doleman:  
-You won't find me out there. Well, I was. I have to admit, I got pretty excited when I found this thing on the '54 photography. Well, this is a little bit disappointed when I found it on the '46.
+You won't find me out there. Well, I was. I have to admit, I got pretty excited when I found this thing on the '54 photography. I was a little bit disappointed when I found it on the '46.
 
 [01:22:13] Art Bell:  
 This is pretty intriguing stuff. The whole thing is really intriguing, and I would imagine that as projects go in the life of an archaeologist, this probably had to be for you one of the more interesting, in some ways, in certain ways.
