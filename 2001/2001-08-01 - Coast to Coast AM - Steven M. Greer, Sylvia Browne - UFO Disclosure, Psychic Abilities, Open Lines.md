@@ -386,7 +386,13 @@ A lot of dreams that come true.
 Right.
 
 [00:48:20] Art Bell:  
-Sylvia, why is it that you know future prophecy, personal prophecy, mostly comes to us in our sleep? Do you think? Why do you think it does that?
+Sylvia, why is it that you know future prophecy, personal prophecy, mostly comes to us in our sleep? Do you think?
+
+[00:48:32] Sylvia Browne:  
+Yeah.
+
+[00:48:33] Art Bell:  
+Why do you think it does that?
 
 [00:48:34] Sylvia Browne:  
 Well, if you've ever noticed anyone who has an analytical thinking mind, which you do have, by the way, you're always thinking. If you're not running ahead of yourself, analyzing what's been done, what's going to be done, when would you have time during the day?

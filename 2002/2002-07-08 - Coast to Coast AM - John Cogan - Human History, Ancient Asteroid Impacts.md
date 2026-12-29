@@ -806,7 +806,13 @@ And books, and so on, and a lifetime interest in this.
 Your background is kind of unique. You were a jet pilot.
 
 [01:20:15] John Cogan:  
-Oh, when I was young, yep, and I loved it. I was in the Air Force and flew T-33s.
+Oh, when I was young, yep, and I loved it. I was in the Air Force
+
+[01:20:19] Art Bell:  
+Uh-huh.
+
+[01:20:20] John Cogan:  
+and flew T-33s.
 
 [01:20:22] Art Bell:  
 All right, those trainers.
@@ -1082,7 +1088,13 @@ Yeah, the asteroid.
 Now, how do we know that? Do we know? Can we go and take measurements at that deep part of the ocean, we know that much carbon dioxide is there.
 
 [01:39:06] John Cogan:  
-Yeah, we do. Yeah, I, you know, personally, I just I've done research and I have to say that it's there. The scientists, ocean scientists, and everything, they know it's there, and they have a theory of how it gets there and so on. It's part of the atmosphere that actually goes into the water, and the currents take it there, and then it just lies there, and you can't get it out unless you have tremendous volcanism, and the currents that are created in the ocean carry it to the eruptive point, and then it is blasted up into the atmosphere. That's how it gets up there, and so that's what happened. And then, of course, carbon dioxide is the element that causes global warming. It heats up the Earth, right? And that's what melted the ice sheets in 4,000 years. Otherwise, it would have been 120,000 years to melt. And you and I are just finding out what it's like. Here's a little thought I had on that one, Art. You were talking about the shape of the Earth,
+Yeah, we do. Yeah, I, you know, personally, I just I've done research and I have to say that it's there. The scientists, ocean scientists, and everything, they know it's there, and they have a theory of how it gets there and so on. It's part of the atmosphere that actually goes into the water,
+
+[01:39:25] Art Bell:  
+Yeah, yeah.
+
+[01:39:25] John Cogan:  
+and the currents take it there, and then it just lies there, and you can't get it out unless you have tremendous volcanism, and the currents that are created in the ocean carry it to the eruptive point, and then it is blasted up into the atmosphere. That's how it gets up there, and so that's what happened. And then, of course, carbon dioxide is the element that causes global warming. It heats up the Earth, right? And that's what melted the ice sheets in 4,000 years. Otherwise, it would have been 120,000 years to melt. And you and I are just finding out what it's like. Here's a little thought I had on that one, Art. You were talking about the shape of the Earth,
 
 [01:40:07] Art Bell:  
 Yes?
@@ -1261,8 +1273,8 @@ I hear you, indeed. Where are you?
 [01:52:53] Caller 7 (Melvin):  
 It is Melvin from Omaha, Nebraska, KFAB AM Radio, 1110.
 
-[01:52:58] Art Bell:  
-Big one, yes, sir.
+[01:52:57] Art Bell:  
+Yeah. Big one, yes, sir.
 
 [01:53:00] Caller 7 (Melvin):  
 Now, what got me excited was you asked your guest. I forgot his name already.

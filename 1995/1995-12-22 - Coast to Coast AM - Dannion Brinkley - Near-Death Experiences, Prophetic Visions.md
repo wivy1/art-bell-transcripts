@@ -1091,7 +1091,13 @@ Who, Barbara?
 No, you. What do you see between now and 2004?
 
 [01:43:25] Dannion Brinkley:  
-You said you do see some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful. All right. We're going through the evolution of our government. We don't have a government anymore. It's collapsed.
+You said you do see some of the wildest stuff in the world, but I see the potential for us as a group, we the baby boomers, a potential group of spiritual warriors that came here that can really change the course of history towards spirituality. And because we must face our own realities, I uniquely among others have seen how the system works and what the reward system is, and why I write and what I talk about is, listen, guys, we're out here and we're going to deal with these things whether we want to or not. We might as well deal with them as they truly are in the spiritual context, which makes everything else less as painful.
+
+[01:44:06] Art Bell:  
+All right, well-
+
+[01:44:07] Dannion Brinkley:  
+We're going through the evolution of our, of our government. We don't have a government anymore. It's collapsed.
 
 [01:44:11] Art Bell:  
 All right. But here, Billy from El Paso asks a good question, one that everybody's asking. I'm surprised your guest hasn't mentioned God or His Creator with reference to his near-death experiences. Seems to me that his whole approach is very secular, even with respect to the quote "being" end quote that he saw. Is that the way you would describe what occurred to you? Secular?

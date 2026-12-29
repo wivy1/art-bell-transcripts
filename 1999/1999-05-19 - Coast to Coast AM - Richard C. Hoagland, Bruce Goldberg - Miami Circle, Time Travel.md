@@ -119,10 +119,22 @@ All right, I will repeat the fax numbers toward the end of the hour for everybod
 Well, this is a switch because from the sublime to the usually ridiculous.
 
 [00:06:31] Art Bell:  
-Well, we had been told for years. You and I talked about it, Richard, a million times. The Hubble cannot take pictures of the moon. Why? Because the moon is too damn bright. That's what they always said.
+Well, we had been told for years. You and I talked about it, Richard, a million times. The Hubble cannot take pictures of the moon. Why?
+
+[00:06:39] Richard C. Hoagland:  
+That's right.
+
+[00:06:39] Art Bell:  
+Because the moon is too damn bright. That's what they always said.
 
 [00:06:42] Richard C. Hoagland:  
-It became the NASA mantra. Ever since we found structures in the old Apollo and Lunar Orbiter images, one of the things that I have been itching for is to have NASA turn this exquisite, incredible instrument upstairs, 250,000 miles away, and at certain key times, like at new moon or during eclipses or certain phasings, look in certain portions of the lunar surface, and the Hubble telescope would be able to gather us unimpeachable confirmation of the presence of structures. At least that was our model.
+It became the NASA mantra. Ever since we found structures in the old Apollo and Lunar Orbiter images, one of the things that I have been itching for is to have NASA turn this exquisite, incredible instrument upstairs,
+
+[00:06:55] Art Bell:  
+You bet.
+
+[00:06:56] Richard C. Hoagland:  
+250,000 miles away, and at certain key times, like at new moon or during eclipses or certain phasings, look in certain portions of the lunar surface, and the Hubble telescope would be able to gather us unimpeachable confirmation of the presence of structures. At least that was our model.
 
 [00:07:14] Art Bell:  
 Sure.
@@ -1070,7 +1082,7 @@ Okay. And we normally would not see a time traveler, but they, on the other hand
 Yes. As a matter of fact, what I described in the article and also I describe it in my other articles in the website. Traksa did something very interesting. He was in Chicago a few years ago attending a scientific convention. So he actually had to don a civilian uniform, if you will, you know, wearing a suit rather than his white robe. They don't like white robes in scientific meetings, you know.
 
 [01:06:06] Art Bell:  
-Don't you?
+Gotcha.
 
 [01:06:07] Bruce Goldberg:  
 Unless you're an essay, you know, they kind of throw you out. Well, he went there, and he then, of course, decided to. He had his folder with him, of course, which had some 36th-century data with him. So he was attending the meeting, and he was trying to, you know, try to guide them a little bit and kind of help them out a little bit. But he was physically there, and then he dematerialized because that's what happens in teleportation. You dematerialize, you disappear, and then you reappear wherever your location is, your destination is. A private detective was in this big building in Chicago and saw Traksa dematerialize. He was on his lunch break. All right.
@@ -1733,7 +1745,7 @@ Right.
 I could see him walking, but in the mirror, he was running.
 
 [01:39:14] Bruce Goldberg:  
-Oh, well, you know the mirror is very critical because the mirror is considered to be a doorway into other dimensions. It's used by the ancients for their out-of-body experiences and all their techniques and some of the magic rituals. Mirrors are really weird because of the way they distort the reality that we look upon. When you're doing things like out-of-body experiences and when you're throwing in things like dark matter and all the things that we talk about, so what you were doing is you were actually using your own astral eyes via this mirror, which stimulated it, and you saw him in a parallel universe, running-that's what went on there.
+Oh, wow. Well, you know the mirror is very critical because the mirror is considered to be a doorway into other dimensions. It's used by the ancients for their out-of-body experiences and all their techniques and some of the magic rituals. Mirrors are really weird because of the way they distort the reality that we look upon. When you're doing things like out-of-body experiences and when you're throwing in things like dark matter and all the things that we talk about, so what you were doing is you were actually using your own astral eyes via this mirror, which stimulated it, and you saw him in a parallel universe, running-that's what went on there.
 
 [01:39:48] Caller 3 (Tony):  
 Well, that's incredible.

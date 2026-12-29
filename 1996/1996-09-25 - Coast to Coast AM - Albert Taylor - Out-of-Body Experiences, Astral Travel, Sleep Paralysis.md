@@ -1297,10 +1297,22 @@ Good Lord, then there is as negative a side to OBE as there is a positive side, 
 Well, only because we as humans have a negative side to us.
 
 [01:43:25] Art Bell:  
-Of course we do. But I am surprised to hear you say that. So you could literally do what this entity did to this lady if you were so inclined.
+Of course we do.
+
+[01:43:26] Albert Taylor:  
+You know.
+
+[01:43:26] Art Bell:  
+But I am surprised to hear you say that. So you could literally do what this entity did to this lady if you were so inclined.
 
 [01:43:39] Albert Taylor:  
-If you had the capability of traveling OBE, yes, you could. But I would say, out of all the people that I know who have done who have the capability, because I'm definitely not alone, they aren't focused in that direction at all. And this is something that I tell people: when you're out of body, you don't think the same as we do now. You don't think about the carnal things and material things like you would now. You're thinking a little bit higher, having a little bit higher awareness and consciousness of what you are.
+If you had the capability of traveling OBE, yes, you could. But-
+
+[01:43:44] Art Bell:  
+Yikes.
+
+[01:43:44] Albert Taylor:  
+I would say, out of all the people that I know who have done who have the capability, because I'm definitely not alone, they aren't focused in that direction at all. And this is something that I tell people: when you're out of body, you don't think the same as we do now. You don't think about the carnal things and material things like you would now. You're thinking a little bit higher, having a little bit higher awareness and consciousness of what you are.
 
 [01:44:08] Art Bell:  
 Well, somebody must have been thinking that way because this is not the only report of this kind of thing occurring.
@@ -2518,7 +2530,19 @@ All right. Well, there you are. All right. Well, so thus far, and it's true, I h
 We're going to talk about crystal quartz now.
 
 [03:14:25] Art Bell:  
-Well, chemicals in general. Chemicals produce altered states. Chemicals produce sleep disturbance. What do you say about chemicals?
+Well, chemicals in general.
+
+[03:14:28] Albert Taylor:  
+Right.
+
+[03:14:28] Art Bell:  
+Chemicals produce altered states.
+
+[03:14:31] Albert Taylor:  
+Uh-huh.
+
+[03:14:31] Art Bell:  
+Chemicals produce sleep disturbance. What do you say about chemicals?
 
 [03:14:37] Albert Taylor:  
 Well, this is what I tell people. I believe that chemicals, illegal drugs, and legal drugs like alcohol, things like that, inhibit or sometimes prevent you from having an out-of-body experience. Sometimes, but there are some drugs that people have claimed that they have had these experiences. But what I say is, this is a very, very natural thing, and you don't want to do something that's possibly going to cause you some physical damage to your body because it's very easy to do it very naturally. And if you do it naturally, you can do it over and over again without worrying about any ramifications like being locked up.

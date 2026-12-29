@@ -146,7 +146,13 @@ I've read Superstorm probably about half a dozen times.
 Oh, really?
 
 [00:29:08] Caller 2 (Matt):  
-Yeah, I love the book. I think the reason it's there is the Gulf Stream has already indeed shut down,
+Yeah, I love the book.
+
+[00:29:09] Art Bell:  
+Uh-huh.
+
+[00:29:11] Caller 2 (Matt):  
+I think the reason it's there is the Gulf Stream has already indeed shut down,
 
 [00:29:15] Art Bell:  
 Yes,
@@ -962,7 +968,13 @@ She certainly would. MacKinlay Kantor, who wrote Andersonville, Pulitzer Prize w
 Russell, I wonder if there's ever been a survey of people imprisoned, and gosh knows we've got well over 1 million in this country now, in prisons, certainly they would be among the more desperate to escape their current surroundings and reality in favor of something of this sort, and so you would think their minds would be more likely forced into trying something like this than certainly the average population for obvious reasons.
 
 [01:59:36] Russell Targ:  
-If I were in prison, I would not look to remote viewing for a sexual partner. I would rather look to remote viewing as a way of contacting the divine. The teaching and the experience of remote viewers and people who have found a peaceful place to reside is that they can experience this flow of loving awareness within themselves, which is what they're actually looking for. What people look-it's like the popular song, "Looking for Love in All the Wrong Places." What you can discover as you quiet your mind-it's sort of a gift of the remote viewing process-that you can make money in the stock market, find a parking place, or reside in this loving feeling, and you get to choose whether you're more interested in making money or being in love. But it's really not about finding a distant sexual partner. It's about the experiences of the divine and stopping your mind by having an opportunity to discover who you really are.
+If I were in prison, I would not look to remote viewing for a sexual partner. I would rather look to remote viewing as a way of contacting the divine. The teaching and the experience of remote viewers and people who have found a peaceful place to reside
+
+[01:59:55] Art Bell:  
+Yes.
+
+[01:59:56] Russell Targ:  
+is that they can experience this flow of loving awareness within themselves, which is what they're actually looking for. What people look-it's like the popular song, "Looking for Love in All the Wrong Places." What you can discover as you quiet your mind-it's sort of a gift of the remote viewing process-that you can make money in the stock market, find a parking place, or reside in this loving feeling, and you get to choose whether you're more interested in making money or being in love. But it's really not about finding a distant sexual partner. It's about the experiences of the divine and stopping your mind by having an opportunity to discover who you really are.
 
 [02:00:47] Art Bell:  
 Yes. Well, whether it would be sex or it would be an alternate reality really wouldn't matter. I mean, it would seem to me that a prisoner more than any other would be forced into a search for that kind of relief, and it might be interesting to do a survey of those who have been in prison and to see if they have found such.
@@ -1118,7 +1130,13 @@ I think that's true. I think that if I can send you, I mean, we can do the. You 
 Yes.
 
 [02:21:00] Russell Targ:  
-Picture just as well, and if you were open to receiving that, then you would be very vulnerable. If you weren't open to receiving that, it would be less so. Dion Fortune in the '30s wrote a book called Psychic Self-Defense, where she talked about how to protect yourself and build walls of light and good mental health. But it's obvious that if you can send a healing intention, a kind of healing template to help somebody improve their health, then you could send them something to at least confuse them or interfere with their mental functioning.
+Picture just as well, and if you were open to receiving that, then you would be very vulnerable. If you weren't open to receiving that, it would be less so. Dion Fortune in the '30s wrote a book called Psychic Self-Defense, where she talked about how to protect yourself and build walls of light
+
+[02:21:22] Art Bell:  
+That's right.
+
+[02:21:22] Russell Targ:  
+and good mental health. But it's obvious that if you can send a healing intention, a kind of healing template to help somebody improve their health, then you could send them something to at least confuse them or interfere with their mental functioning.
 
 [02:21:43] Art Bell:  
 Okay. To the phones. First-time caller line. You're on the air with Russell Targ. Hi.
@@ -1355,7 +1373,13 @@ Just had a quick question for the guy. I wanted to find out. This is more along 
 Yes, sir.
 
 [02:38:16] Caller 11:  
-I wanted to ask the gentleman if he could tell me whether or not we have a capability of sort of maybe changing the way that our ports are you know are serviced, maybe reorganizing our shipping lanes in sort of a an air traffic control type environment to where we're directing ships through specific areas and lanes of travel that then could be met at sea, possibly you know 1 to 2 miles out, whatever a safe radius would be.
+I wanted to ask the gentleman if he could tell me whether or not we have a capability of sort of maybe changing the way that our ports are you know are serviced, maybe reorganizing our shipping lanes in sort of a an air traffic control type environment to where we're directing ships through specific areas and lanes of travel that then could be met at sea, possibly you know 1 to 2 miles out,
+
+[02:38:44] Art Bell:  
+And inspected.
+
+[02:38:44] Caller 11:  
+whatever a safe radius would be.
 
 [02:38:45] Art Bell:  
 Right. All right. Let me go ahead and carry on for you. He obviously wants enhanced security for the shipping to the United States, which is done in these very large containers, as you know, Russell. And so maybe you can answer from a two points of view here. One, as a physicist, you could tell us what is the state of the art in detection of things like, oh, I don't know, dirty bombs.

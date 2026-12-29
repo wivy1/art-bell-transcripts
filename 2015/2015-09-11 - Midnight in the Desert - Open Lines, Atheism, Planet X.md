@@ -28,7 +28,7 @@ Yes. Well, I'm so honored to be on your program.
 Honored, honored to have you.
 
 [00:06:32] Caller 1:  
-Thank you very much for sticking to it.
+Thank you so much for sticking to it.
 
 [00:06:33] Art Bell:  
 You're very welcome.

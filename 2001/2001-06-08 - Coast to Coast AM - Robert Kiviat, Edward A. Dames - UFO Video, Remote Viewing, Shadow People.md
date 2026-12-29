@@ -746,13 +746,19 @@ It's a lot of work.
 It's a lot of work, and when you have seen it demonstrated, as I'm sure many of you have, you understand that remote viewing absolutely real. I mean, it's real. That's all there is to it. Ed, it comes from collecting information from the collective consciousness. What is the collective consciousness? Is there what's your best definition?
 
 [01:01:45] Ed Dames:  
-Instead of a definition, I'll tell you. I'll give you a good example. A child prodigy who would learn to play the piano in an unbelievable way after they're taught.
+Instead of a definition, I'll tell you. I'll give you a good example. A child prodigy who would learn to play the piano in an unbelievable way
+
+[01:01:54] Art Bell:  
+Yes.
+
+[01:01:54] Ed Dames:  
+After they're taught.
 
 [01:01:55] Art Bell:  
 Yes.
 
 [01:01:55] Ed Dames:  
-Yes. This creativity can take off. Knows no bounds. Well, there are other children, autistic savants, autistic children,
+This creativity can take off. Knows no bounds. Well, there are other children, autistic savants, autistic children,
 
 [01:02:03] Art Bell:  
 Yes,
@@ -877,7 +883,13 @@ Yeah, they'll essentially describe what we well our descriptions on the Art Bell
 Well, and everybody should remember right now that you're the one who said pyramids. They used a number of other words. They didn't rule out pyramids, certainly, but they seem to suggest, let's see, large size architectural designs. Well, that could be a pyramid, that's for sure.
 
 [01:18:54] Ed Dames:  
-I'm telling you right now, I'll hang my hat and my reputation, the reputation of my institute, on the fact that there's one and possibly two very large intact pyramids there now. That will be immediately apparent when they take the equipment down.
+I'm telling you right now, I'll hang my hat and my reputation, the reputation of my institute, on the fact that there's one and possibly two very large intact pyramids there now.
+
+[01:19:04] Art Bell:  
+Huh.
+
+[01:19:05] Ed Dames:  
+That will be immediately apparent when they take the equipment down.
 
 [01:19:09] Art Bell:  
 We're not sure off which coast it is of Cuba. Do you offhand know?
@@ -1702,7 +1714,7 @@ And poisoning and pesticides. I'm talking about other things because the bird's 
 Oh, that's right. The phytoplankton gone.
 
 [02:23:29] Ed Dames:  
-Particularly shorebirds and seabirds. They will starve to death. The seabirds will starve first.
+Mm-hmm. Particularly shorebirds and seabirds. They will starve to death. The seabirds will starve first.
 
 [02:23:37] Art Bell:  
 Well, this is pretty bad news, Ed.

@@ -473,7 +473,19 @@ But- yeah, some of the things this could-
 That Tom and I and others have talked about.
 
 [00:17:22] Art Bell:  
-Some of the things this could mean, Richard, would be, for example, you know, if we're talking about billions and billions of years. Yes. To use a Saganism, then there could have been intelligent life on Mars. Of course. That intelligent life perhaps saw a catastrophic event coming, and if it had evolved far enough, it would have come to Earth.
+Some of the things this could mean, Richard, would be, for example, you know, if we're talking about billions and billions of years.
+
+[00:17:31] Richard C. Hoagland:  
+Yes.
+
+[00:17:32] Art Bell:  
+To use a Saganism, then there could have been intelligent life on Mars. And-
+
+[00:17:37] Richard C. Hoagland:  
+Of course!
+
+[00:17:38] Art Bell:  
+That intelligent life perhaps saw a catastrophic event coming, and if it had evolved far enough, it would have come to Earth.
 
 [00:17:49] Richard C. Hoagland:  
 It would have known to get the hell out of Dodge and.
@@ -2798,7 +2810,19 @@ There's many more. They just can't all get through. One thing about your idea is
 Yeah, which would fit nicely into a flying saucer.
 
 [02:10:08] Caller 3:  
-Exactly. You bet. Now, I didn't want to mention it. You said you I'm sorry, but you said you reduced the weight of that your one experiment by 70 pounds.
+Exactly.
+
+[02:10:09] James Cox:  
+You bet.
+
+[02:10:10] Caller 3:  
+Now, now, once you do that-
+
+[02:10:11] James Cox:  
+I didn't want to mention it.
+
+[02:10:12] Caller 3:  
+You said you, you- I'm sorry, but you said you reduced the weight of that your one experiment by 70 pounds.
 
 [02:10:20] James Cox:  
 60.

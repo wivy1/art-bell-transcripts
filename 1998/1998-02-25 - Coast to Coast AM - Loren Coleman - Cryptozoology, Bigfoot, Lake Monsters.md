@@ -1540,10 +1540,16 @@ Good morning to you both. This is Tom from Streamwood, Illinois.
 Hi, Tom.
 
 [01:39:25] Caller 13 (Tom):  
-Two quick questions. One was I was wondering if your guest was aware of the story. I believe it was from Brazil of the giant anaconda. Yeah. Oh. And crashing through the forest, knocked down houses. Thank you.
+Two quick questions. One was I was wondering if your guest was aware of the story. I believe it was from Brazil of the giant anaconda. Yeah,
+
+[01:39:33] Art Bell:  
+Oh!
+
+[01:39:33] Caller 13 (Tom):  
+that came crashing through the forest, knocked down houses.
 
 [01:39:36] Art Bell:  
-This is one of the areas that Loren Coleman has definitely investigated. Gigantic snakes.
+Thank you. This is one of the areas that Loren Coleman has definitely investigated. Gigantic snakes.
 
 [01:39:41] Loren Coleman:  
 Right.

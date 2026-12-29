@@ -47,7 +47,7 @@ Yeah.
 a lot of subscribers.
 
 [00:16:37] Steven Greer:  
-I know. I'm one of them. Hey, yep. I'm one of the subscribers. That's right.
+I know. I'm one of them. I- yep. I'm one of the subscribers. That's right.
 
 [00:16:40] Art Bell:  
 Okay. All right. So they probably have never heard, may never have heard you before. And then, of course, we've got my regulars that have come across who will have heard you. What I'd like to do is kind of split the show in half if we can. Now, you have done, you've told me in the past some of the best UFO stories I've ever heard, and so I guess I would challenge you here at the beginning to say, look, if I was a non-believer and I were to ask you to do your best to convince me that UFOs and extraterrestrials are real. What highway would we go down?
@@ -1435,7 +1435,13 @@ Okay, so this could turn into a regular gig for you. Maybe we'll keep it. What i
 It is. Yes,
 
 [03:11:39] Caller 12:  
-That'd be great. You know, if you could run that schedule for a while. You've got tons of committed listeners. We just need to get the word maybe out a little bit.
+That'd be great. You know, if you could run that schedule for a while. You've got tons of, like, committed listeners.
+
+[03:11:48] Art Bell:  
+Thank you.
+
+[03:11:48] Caller 12:  
+We just need to get the word maybe out a little bit.
 
 [03:11:51] Art Bell:  
 Oh, the word-

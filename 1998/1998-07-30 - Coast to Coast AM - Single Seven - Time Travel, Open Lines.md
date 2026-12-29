@@ -452,7 +452,13 @@ Yes.
 Is this any sort of battle that we can win?
 
 [00:23:55] Single Seven:  
-I believe in the future that they can. I believe that with craft that we have invented, some of our weapons that we can actually repel the MIM. I don't think.
+I believe in the future that they can. I believe that with craft that we have invented, some of our weapons that we can actually repel the MIM.
+
+[00:24:15] Art Bell:  
+How far-
+
+[00:24:15] Single Seven:  
+I don't think-
 
 [00:24:16] Art Bell:  
 How far advanced? I'm sorry to interrupt. How far advanced are the MIM?

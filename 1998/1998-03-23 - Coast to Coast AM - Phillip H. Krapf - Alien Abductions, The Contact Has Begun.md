@@ -935,10 +935,22 @@ Okay, give me the acronym.
 POEI. Preparatory orientation education and indoctrination session, and I had been selected for a specific assignment. They said.
 
 [00:58:44] Art Bell:  
-Sounds kind of like when I was in the Air Force. I think it's kind of like that in the Air Force. Yeah. So you had been selected to do something, right?
+Sounds kind of like when I was in the Air Force.
+
+[00:58:47] Phillip H. Krapf:  
+Yeah.
+
+[00:58:47] Art Bell:  
+I think it's kind of like that in the Air Force.
+
+[00:58:48] Phillip H. Krapf:  
+Yeah.
+
+[00:58:50] Art Bell:  
+So you had been selected to do something.
 
 [00:58:53] Phillip H. Krapf:  
-And they said basically that the and I said, well, what's that? They said basically the time has come for contact and between our formal, official contact, not just these abductions, and that they were now preparing to bring about this formal contact and they said they have been recently been taking very very prominent world citizens and putting them through the same kind of indoctrination. The other abductees before that, for the last 50 years, it was basically for they were basically studying the human body cell by cell and learning everything about it, and they were taking basically anonymous people. Right, but now they're taking they're shifting.
+Right. And they said basically that the and I said, well, what's that? They said basically the time has come for contact and between our formal, official contact, not just these abductions, and that they were now preparing to bring about this formal contact and they said they have been recently been taking very very prominent world citizens and putting them through the same kind of indoctrination. The other abductees before that, for the last 50 years, it was basically for they were basically studying the human body cell by cell and learning everything about it, and they were taking basically anonymous people. Right, but now they're taking they're shifting.
 
 [00:59:53] Art Bell:  
 Yeah, you were targeted.

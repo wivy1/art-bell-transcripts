@@ -280,7 +280,7 @@ Well, I don't know what they're doing now, but I think this would be effective.
 Yeah, I do.
 
 [00:32:41] Caller 5 (Archie):  
-Take, let them all see this. Slaughter a pig, and dip a box of bullets in the pig's blood, and open a new box of clean bullets. Have two soldiers there, each one with a gun, and give the prisoners their choice of being shot with the one that was contaminated with pig blood, or shot with the clean one, and the more they talk, the better their chances of being shot with the clean bullet.
+Take, let them all see this. Slaughter a pig, and dip a box of bullets in the pig's blood, and open a new box of clean bullets. Have two soldiers there, each one with a gun, and give the prisoners their choice of being shot with the one that was contaminated with pig blood, or shot with the clean one, and the more they talk, the better their chances of being shot with the clean bullet would be.
 
 [00:33:09] Art Bell:  
 I see. Well, yeah, there's something about some number of virgins waiting over on the other side. I don't think we're going that far, but I do think, particularly in Afghanistan, whether it's at arm's length with the Afghans that are sympathetic to our cause, or at least say they're sympathetic to our cause. By the way, I wouldn't take any bets on that. They may have elicited information from the Taliban at the wink and nod behest of our spook guys. I'm not exactly sure how it's. Well, actually, I am exactly sure how it's done. Whether they're doing that or not, I don't know. East of the Rockies, you're on the air. Hello.
@@ -898,10 +898,16 @@ Sure, you know, and we're a heavy oxygenated atmosphere, so you bet. That makes 
 Have you come to a personal conclusion, George, about what we're dealing with? In other words, you certainly said earlier you thought it was extraterrestrial versus some sort of government experiment. Have you come to a fairly firm conclusion in your own mind, after all of these investigations, that we are dealing with some sort of alien or dimensional life form?
 
 [01:18:13] George Zeiler:  
-My personal opinion? Yes, absolutely, yes.
+My personal opinion?
+
+[01:18:14] Art Bell:  
+Yes.
+
+[01:18:14] George Zeiler:  
+Absolutely, yes.
 
 [01:18:15] Art Bell:  
-Absolutely, yes, sir.
+Absolutely, yes, huh?
 
 [01:18:18] George Zeiler:  
 And it's not just from the investigations of sightings. That has to do with my investigations into Air Force and military documents that have been declassified. Our government's knowledge of this particular topic is enormous.
@@ -969,7 +975,19 @@ Well, I mean that steps easily around what I just said. It's a government operat
 Well, that's why it's important when citizens people like the people in MUFON are here, and that's what we're trying to do. I mean, we're trying to gain the scientific evidence, and you know, as you know, the we have long lists of people with highly toutable credentials, those of which you've had on your own show. Sure, Stanton Friedman, Philip Corso, number of people, John Schuessler,
 
 [01:26:42] Art Bell:  
-On and on and on. Right. Yes, indeed. Absolutely.
+On and on and on and on.
+
+[01:26:43] George Zeiler:  
+Right.
+
+[01:26:44] Art Bell:  
+Yes, indeed.
+
+[01:26:44] George Zeiler:  
+So-
+
+[01:26:44] Art Bell:  
+Absolutely.
 
 [01:26:45] George Zeiler:  
 You know, so what we try and do, and you know, we're an organization that's virtually volunteers, and we rely upon the contributions of people, and it's difficult when you don't have the funding that the U.S. government has, and when everybody is ridiculed, it cuts off the sources of funds to keep going. I mean, it's difficult for us.
@@ -999,16 +1017,16 @@ And even if that means violating their agreements,
 Congress has the ability to give them immunity and waive the implications of those that is true agreements that is certainly true. That is why the congressional hearings and the method that Dr. Greer is going forward with is the correct way to do it. It's difficult. We have to get mainstream people to understand that we are doing the science. You see, the government controls the scientific community and that it funds the university projects. It funds the projects for the military. So if they step into areas that they don't want them to, they cut their funding off.
 
 [01:29:59] Art Bell:  
-Okay. Here is another angle, George. Here's another way of looking at it that might or might not be true. Our government is charged with protecting us against terrorists, other enemy nations, people who would wish us harm or dead, and we know there are plenty of those out there. That's our job to protect us with the military against threats of that sort. Now, with regard to UFOs, there are a lot of people who believe well the government knows about them, but cannot do a damn thing about them. In other words, the technology in use is so far beyond even their understanding that they are defenseless against them and what they wish to do. Whether it's picking up cows, shining lights or beams on people like Stan or whatever all else they do, our government can't do a damn thing about it. And because they are defenseless, they choose to ignore the fact of their existence publicly altogether because they can't do anything about it, and
+Okay. Here is another angle, George. Here's another way of looking at it that might or might not be true. Our government is charged with protecting us against terrorists, other enemy nations, people who would wish us harm or dead, and we know there are plenty of those out there. That's our job to protect us with the military against threats of that sort. Now, with regard to UFOs, there are a lot of people who believe well the government knows about them, but cannot do a damn thing about them. In other words, the technology in use is so far beyond even their understanding that they are defenseless against them and what they wish to do. Whether it's picking up cows, shining lights or beams on people like Stan or whatever all else they do, our government can't do a damn thing about it. And because they are defenseless, they choose to ignore the fact of their existence publicly altogether because they can't do anything about it.
 
 [01:31:03] George Zeiler:  
-They don't want people to know. That's right.
+And they don't want people to know that.
 
-[01:31:06] Art Bell:  
-That's correct.
+[01:31:05] Art Bell:  
+That's right. That's correct, yes.
 
 [01:31:07] George Zeiler:  
-Yes, which could cause people to be upset. But you know, unlike it's just like the terrorists. I think the American public has shown a tremendous resiliency.
+Which could cause people to be upset. But you know, unlike it's just like the terrorists. I think the American public has shown a tremendous resiliency.
 
 [01:31:19] Art Bell:  
 They have, yes.
@@ -1990,10 +2008,10 @@ Well, you know, I think there's a couple of things that pass through my head whe
 Yes.
 
 [02:33:52] George Zeiler:  
-Okay. You know what I'm talking about the 2001 monolith concept. Sure.
+Okay. You know what I'm talking about the 2001 monolith concept.
 
-[02:33:57] Art Bell:  
-Sure.
+[02:33:56] Art Bell:  
+Sure. Sure.
 
 [02:33:57] George Zeiler:  
 Brainwashed.

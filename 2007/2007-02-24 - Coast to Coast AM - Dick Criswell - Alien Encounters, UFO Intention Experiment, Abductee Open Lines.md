@@ -2210,7 +2210,13 @@ Hi. Hi. I'm so happy to get through. I knew I was going to get through. I was la
 Okay.
 
 [02:31:43] Caller 37:  
-Okay. This is a story about my grandson. When he was two years old, he was sleeping with his brother, and every night one of them would get out of bed and go sleep with the mother. Well, the older brother woke up, and he couldn't find his brother, and he. Well, I'm sorry. I'm nervous. He went in to talk to mom and find out where brother was, and the mother said, "No, he's not here. Go back and look for him." So he went back, and he couldn't find his brother. So he came back. Excuse me. He came back again, and couldn't find his brother. And he went back again, and he just decided to sleep on the couch. And the next morning, my daughter said, "I told you your brother was in bed." And the two-year-old said, "No, me not. Me on spaceship." So when he came the next day, I said, "What happened last night?" And he said, "I went on a spaceship." And he's like going zoom, zoom. And I said, "What? What did? What happened?" And he said, "They took me to see another Kenny that looks just like me."
+Okay. This is a story about my grandson. When he was two years old, he was sleeping with his brother, and every night one of them would get out of bed and go sleep with the mother. Well, the older brother woke up, and he couldn't find his brother, and he. Well, I'm sorry. I'm nervous. He went in to talk to mom and find out where brother was.
+
+[02:32:12] Art Bell:  
+Mm-hmm.
+
+[02:32:12] Caller 37:  
+And the mother said, "No, he's not here. Go back and look for him." So he went back, and he couldn't find his brother. So he came back. Excuse me. He came back again, and couldn't find his brother. And he went back again, and he just decided to sleep on the couch. And the next morning, my daughter said, "I told you your brother was in bed." And the two-year-old said, "No, me not. Me on spaceship." So when he came the next day, I said, "What happened last night?" And he said, "I went on a spaceship." And he's like going zoom, zoom. And I said, "What? What did? What happened?" And he said, "They took me to see another Kenny that looks just like me."
 
 [02:33:02] Art Bell:  
 I'm sorry. Another what?

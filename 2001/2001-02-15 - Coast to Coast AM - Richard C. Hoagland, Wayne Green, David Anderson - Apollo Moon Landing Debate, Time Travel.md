@@ -143,7 +143,13 @@ So in other words, you think? So in other words, your position is you think the 
 No, no, no, no, no. I said altered. Well, difference between fake and altered.
 
 [00:07:49] Art Bell:  
-Okay, all right. Then your position is we did go to the moon. We did go to the moon. Yep. But you think they were altered for, A, cosmetic reasons and, B, to take out all the signs of
+Okay, all right. Then your position is we did go to the moon. We did go to the moon.
+
+[00:07:53] Richard C. Hoagland:  
+Yep.
+
+[00:07:54] Art Bell:  
+But you think they were altered for, A, cosmetic reasons and, B, to take out all the signs of
 
 [00:07:59] Richard C. Hoagland:  
 No no no no no no. I think these alterations, which are so stupid, were deliberately done in the same vein that you're now a series of books put out by the astronauts that have some very bizarre pictures in them.
@@ -1196,7 +1202,13 @@ Exactly, it's one of my favorite quotes.
 Oh, is it? Well, so we have this thing, but you're suggesting you really believe, as they do, it's kind of an illusion.
 
 [01:10:45] David Anderson:  
-I think I stick to the ground that time is really still a place where our rational minds bump into their own limitation. It's a concept that's difficult for us to understand. You know, again, it's amazing to me. We've known since the 1920s the first scientific proof came in that time was not a constant. In the 1940s, it was proven over again, twenty, thirty, forty ways that yes, time is changeable. You look at what happens, what's happened in the last 20 years? You look at Dr. Wang at the NEC, who was able to inject a pulse into a cesium block and actually have it leave before it finished entering. Absolutely amazing. But how many people are walking down the street today, fascinating with you know what is time? Not enough. We don't.
+I think I stick to the ground that time is really still a place where our rational minds bump into their own limitation. It's a concept that's difficult for us to understand. You know, again, it's amazing to me. We've known since the 1920s the first scientific proof came in that time was not a constant. In the 1940s, it was proven over again, twenty, thirty, forty ways that yes, time is changeable. You look at what happens, what's happened in the last 20 years? You look at Dr. Wang at the NEC, who was able to inject a pulse into a cesium block and actually have it leave before it finished entering. Absolutely amazing. But how many people are walking down the street today, fascinating with you know what is time?
+
+[01:11:35] Art Bell:  
+Not enough.
+
+[01:11:35] David Anderson:  
+We don't.
 
 [01:11:36] Art Bell:  
 Not enough.
@@ -1490,7 +1502,13 @@ Holy smokes!
 Yeah, and we've been able to stably slow the time rate in the field down to about, I'll say, about 35%, meaning that we could slow the time rate inside the field to that point, 35% of the reference time rate. So when 100 minutes pass outside, we can have 35 minutes passing inside.
 
 [01:32:22] Art Bell:  
-Well, that's incredible. That is absolutely incredible. Oh my God! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
+Well, that's- that's incredible.
+
+[01:32:25] David Anderson:  
+Yeah, it is. The application-
+
+[01:32:25] Art Bell:  
+That is absolutely incredible. Oh my God! And so then when you take the clock out, there is in one instance a 300% difference, and you're sitting there looking at two clocks with that much difference.
 
 [01:32:40] David Anderson:  
 Yes, absolutely. Always, always. In some cases, when we initiate the field, we have to. You can't always visually observe the clock inside the field. The field has a characteristic of Dopplering energy up or down, mostly because of the time rate in the boundary of that plasma field. When it does, sometimes the visual- I think everybody's pretty much familiar with the Doppler effect, the shift in frequencies.

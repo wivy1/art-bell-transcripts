@@ -567,7 +567,13 @@ Yeah, I think we would because at the time in 1905 there were others who were ho
 Do we have the equivalent of Einstein today?
 
 [00:49:45] Brian Greene:  
-You know, it's very hard to say because often you can only truly judge someone's impact after some number of years has gone by. But I'd say that there's certainly no one who has captured the public's attention as well as the scientific community's attention in the way that Einstein was able to. He was able to see further than anybody had. He was able to look at the universe and see things that others just couldn't. And there really hasn't been anybody with that kind of insight that's come along since.
+You know, it's very hard to say because often you can only truly judge someone's impact after some number of years has gone by.
+
+[00:49:52] Art Bell:  
+Mm-hmm.
+
+[00:49:53] Brian Greene:  
+But I'd say that there's certainly no one who has captured the public's attention as well as the scientific community's attention in the way that Einstein was able to. He was able to see further than anybody had. He was able to look at the universe and see things that others just couldn't. And there really hasn't been anybody with that kind of insight that's come along since.
 
 [00:50:18] Art Bell:  
 Do we have any idea why an individual is born into the world with this unique, over-the-top ability?

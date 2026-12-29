@@ -1147,11 +1147,11 @@ Okay, but if you want to hone that ability, if you really want to get good in wi
 [01:08:48] Debbie Anderson:  
 I'd say many years. Absolutely.
 
-[01:08:50] Art Bell:  
-Sure.
+[01:08:49] Art Bell:  
+Many years. Sure. Okay.
 
 [01:08:51] Debbie Anderson:  
-Okay. It's like you know, a neurosurgeon doesn't read a book and then go operate on a brain. It takes many years of study of the body, many years of working under an accomplished neurosurgeon, in order to be able to do that yourself.
+It's like you know, a neurosurgeon doesn't read a book and then go operate on a brain. It takes many years of study of the body, many years of working under an accomplished neurosurgeon, in order to be able to do that yourself.
 
 [01:09:09] Art Bell:  
 Right. So my question was going to be: Is one destination for the immortal soul possibly becoming a ghost in your view?
@@ -1160,7 +1160,7 @@ Right. So my question was going to be: Is one destination for the immortal soul 
 As I understand, ghosts they are the soul after a person has passed over. I'm not sure why they would want to stay in that state, but it's not for me to judge. Is it possible for that to be their end goal? Yes.
 
 [01:09:44] Art Bell:  
-Well, one would presume that nobody really wants to be a ghost. I mean, you know, if you believe in all this, then you want to go to heaven or you want to be reincarnated. You definitely don't want to go down. And so, a ghost is kind of. I just wondered if you, if if witches embrace or witchcraft embraces the possibility of ghostliness, even if only temporarily, can a spirit be trapped?
+Well, one would presume that nobody really wants to be a ghost. I mean, you know, if you believe in all this, then you want to go to heaven or you want to be reincarnated. You definitely don't want to go down. And so, a ghost is kind of. I just wondered if you, if if witches embrace or witchcraft embraces the possibility of ghostliness, even if only temporarily, can a spirit be-
 
 [01:10:13] Debbie Anderson:  
 Certainly, yes. At least most of us do.
@@ -2515,7 +2515,13 @@ The spell book, it's for me. It's all in my head, and ultimately with witches, i
 Sure.
 
 [02:15:07] Debbie Anderson:  
-The second part, the second question is it personal gain? Can it ever be considered to be wrong if you're ill and have no money to use witchcraft to get the medications that you need or to find a doctor who will help you? I don't think that's wrong.
+The second part, the second question is it personal gain? Can it ever be considered to be wrong if you're ill and have no money to use witchcraft to get
+
+[02:15:25] Art Bell:  
+Money?
+
+[02:15:25] Debbie Anderson:  
+the medications that you need or to find a doctor who will help you? I don't think that's wrong.
 
 [02:15:30] Art Bell:  
 How about money?

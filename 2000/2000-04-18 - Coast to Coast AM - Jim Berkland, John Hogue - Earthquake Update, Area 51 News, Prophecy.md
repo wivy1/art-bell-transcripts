@@ -458,10 +458,10 @@ They didn't go home.
 They couldn't find their way home. They were out on a race, and they got only 10% of the birds came back. Now, a couple years ago in Pennsylvania, the same kind of thing happened.
 
 [00:41:24] Art Bell:  
-We don't know why homing pigeons home. Do we exactly? We think we know magnetic lines or something or another. Sure.
+We don't know why homing pigeons home. Do we exactly? We think we know magnetic lines or something or another.
 
-[00:41:31] Jim Berkland:  
-We didn't know how they observed these, but now we know with the magnetite behind the eyeballs, they easily detect the magnetic field. And by circling in a magnetic field with that magnetic grain, they're generating electrical impulses, mini generators in their skull.
+[00:41:30] Jim Berkland:  
+Well, sure. We didn't know how they observed these, but now we know with the magnetite behind the eyeballs, they easily detect the magnetic field. And by circling in a magnetic field with that magnetic grain, they're generating electrical impulses, mini generators in their skull.
 
 [00:41:45] Art Bell:  
 So then, let's go back to the sun for a second. If our magnetic field gets squished by a giant flare or a CME, does that have the same effect on the lines of?
@@ -755,10 +755,22 @@ If it did occur, would it do any good to go down to the basement if you had one?
 Well,
 
 [01:20:56] Art Bell:  
-Being honest here, it- if this occurred-
+Being honest here-
+
+[01:20:58] John Hogue:  
+It-
+
+[01:20:58] Art Bell:  
+If this occurred-
 
 [01:21:00] John Hogue:  
-If this occurred, and speaking from the prophetic literature from diverse places, the Egyptian papyrus, the Book of Revelation, to Ruth Montgomery's Spirit Guides to Edgar Cayce, yes, you get one common idea that even in something as tremendous as that, things do survive. Look at all the lives that survived.
+If this occurred, and speaking from the prophetic literature-
+
+[01:21:05] Art Bell:  
+Yes.
+
+[01:21:05] John Hogue:  
+From diverse places, the Egyptian papyrus, the Book of Revelation, to Ruth Montgomery's Spirit Guides to Edgar Cayce, yes, you get one common idea that even in something as tremendous as that, things do survive. Look at all the lives that survived.
 
 [01:21:23] Art Bell:  
 So in other words, you're saying the basement would be okay?
@@ -1130,7 +1142,13 @@ Which is intriguing to me because he was talking about the third and tenth as a 
 That's right. That's right.
 
 [02:15:23] John Hogue:  
-Now, as well as one of his windows, I believe. Well, here's a prophecy that doesn't mention the city, but it is right in that area. And if I will, I read it to you.
+Now-
+
+[02:15:24] Art Bell:  
+As well as one of his, his windows, I believe.
+
+[02:15:26] John Hogue:  
+Well, here's a prophecy that doesn't mention the city, but it is right in that area. And if I will, I read it to you.
 
 [02:15:33] Art Bell:  
 Right, right in what area?

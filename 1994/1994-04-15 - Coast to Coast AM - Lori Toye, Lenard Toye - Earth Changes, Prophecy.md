@@ -1523,7 +1523,25 @@ Now, I am of the belief that we are divine. That we have the spark of the creato
 But you believe that we are created through monkeys?
 
 [01:35:52] Lori Toye:  
-I also am of the knowledge that there was an evolutionary process that occurred in order for us to have these bodies, we also know that our environment affects our bodies. Just in terms of watching what happened, even after the explosion of Mount St. Helens.
+I also am of the knowledge that there was an evolutionary process that occurred in order for us to have these bodies.
+
+[01:36:00] Caller 15 (Jeremiah):  
+So you believe-
+
+[01:36:00] Lori Toye:  
+And I also know
+
+[01:36:00] Caller 15 (Jeremiah):  
+Excuse me?
+
+[01:36:01] Lori Toye:  
+that our environment affects our bodies.
+
+[01:36:04] Caller 15 (Jeremiah):  
+Mm-hmm. Please.
+
+[01:36:04] Lori Toye:  
+Just in terms of watching what happened, even after the explosion of Mount St. Helens.
 
 [01:36:08] Caller 15 (Jeremiah):  
 You're still avoiding the question. I want to know how you think that they go together.

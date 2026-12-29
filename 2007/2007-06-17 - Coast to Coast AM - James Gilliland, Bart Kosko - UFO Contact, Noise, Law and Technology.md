@@ -164,7 +164,13 @@ We've had some. You know, we've had the usual, you know, black helicopters, psyc
 Really, really?
 
 [00:17:27] James Gilliland:  
-Yeah. So there's something watching out after me. I've always, you know, I just accepted it comes with the work, and it's tapered off now. So we really don't have these problems anymore. I think it's gone so public with, you know, shows like this. You know, going out to what, 15 or 20 million listeners? I don't know what you have now.
+Yeah. So there's something watching out after me. I've always, you know, I just accepted it comes with the work, and it's tapered off now. So we really don't have these problems anymore. I think it's gone so public with, you know, shows like this.
+
+[00:17:43] Art Bell:  
+Yes.
+
+[00:17:43] James Gilliland:  
+You know, going out to what, 15 or 20 million listeners? I don't know what you have now.
 
 [00:17:47] Art Bell:  
 Right, a lot of listeners.
@@ -1177,7 +1183,13 @@ Here, this asks you just for an opinion, but here it goes.
 As long as it's not on a specific case, because I can't.
 
 [02:02:38] Art Bell:  
-No, it's not. It's of course not. I know you're a lawyer now. You're so hard to talk to now. All right, this is just an opinion, general question. If we were able to take a snapshot of a brain, ah, and we were able to make the determination that somebody had a thought about what they were going to do before they pulled the trigger?
+No, it's not. It's of course not. I know you're a lawyer now. You're so hard to talk to now. All right, this is just an opinion, general question. If we were able to take a snapshot of a brain,
+
+[02:02:50] Bart Kosko:  
+Mm-hmm.
+
+[02:02:52] Art Bell:  
+Ah, and we were able to make the determination that somebody had a thought about what they were going to do before they pulled the trigger?
 
 [02:03:01] Bart Kosko:  
 Right.

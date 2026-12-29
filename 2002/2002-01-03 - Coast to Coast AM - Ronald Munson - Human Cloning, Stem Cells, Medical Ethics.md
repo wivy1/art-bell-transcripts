@@ -2195,13 +2195,19 @@ Okay.
 All right. My first question was: I just wanted to ask Professor Munson to clear this up if it's a maybe by chance an urban legend or not. I heard it several years ago.
 
 [02:49:36] Ronald Munson:  
-It's an urban legend. I can tell you because I know what you're going to say.
+It's an urban legend. I can tell you because I know what you're going to say, but go ahead.
 
 [02:49:39] Caller 14:  
 What's that? Okay, I was going to ask. I heard that a couple years ago. I heard that the first successful flora fauna hybrid was made, and that they crossed a gene from codfish, which lives in cold water, with corn to make corn that can grow in the snow. I was wondering if that is true or not.
 
 [02:49:56] Ronald Munson:  
-This I don't know. I didn't think that was the question you were going to ask. Don't surprise. But certainly there are hybrids that have been produced. Ones that involve putting genes into fish, for example, that allow them to flourish in environments that are artificial.
+This I don't know. I didn't think that was the question you were going to ask. I don't know the answer to that.
+
+[02:50:03] Art Bell:  
+Surprise, surprise.
+
+[02:50:04] Ronald Munson:  
+But certainly there are hybrids that have been produced. Ones that involve putting genes into fish, for example, that allow them to flourish in environments that are artificial.
 
 [02:50:18] Art Bell:  
 Again, though, isn't there- caller, hold on a second. Isn't there a big oops factor here too? And in fact, I think, and I can't cite the specific examples, but it was something about some kind of change to some sort of agricultural product and an effect on butterflies or some such. Something where they went.

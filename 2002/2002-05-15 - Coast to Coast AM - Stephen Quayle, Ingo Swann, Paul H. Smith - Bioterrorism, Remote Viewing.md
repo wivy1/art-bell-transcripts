@@ -1001,10 +1001,16 @@ And apparently he succeeded.
 Well-
 
 [01:57:34] Ingo Swann:  
-I don't know. He just was. They were. They called the ambulance, of course, and so when he stuck his finger down my throat, it caused an autonomic response in my body, choking, in which I got a breath of air, and then they dragged me to the toilet because I started throwing up and everything. You know, dying is a messy experience. I can tell you that, and that's how they found me when the ambulance guys got there and dragged me off to the Stanford University Hospital where I was doing EEGs for the next four hours to see if I had any brain damage or anything like that. So I was out there. It wasn't. I did not see the white light, and I did not see anybody waiting for me. So it was not really a typical type of thing.
+I don't know. He just was. They were. They called the ambulance, of course, and so when he stuck his finger down my throat, it caused an autonomic response in my body, choking, in which I got a breath of air, and then they dragged me to the toilet because I started throwing up and everything. You know, dying is a messy experience. I can tell you that, and that's how they found me when the ambulance guys got there and dragged me off to the Stanford University Hospital where I was doing EEGs for the next four hours to see if I had any brain damage or anything like that. So I was out there. It wasn't. I did not see the white light, and I did not see anybody waiting for me. So it was not really a typical type of thing, but-
 
 [01:58:29] Art Bell:  
-But and yet you do recall being above your body. Oh yeah, seeing your body.
+And yet you do recall being above your body.
+
+[01:58:31] Ingo Swann:  
+Oh yeah.
+
+[01:58:32] Art Bell:  
+Seeing your body.
 
 [01:58:33] Ingo Swann:  
 Yeah.
@@ -1286,7 +1292,13 @@ Neither one of you really has any great cautions about plunging ahead, either wi
 Well, we have two choices, Mister Bell, as I see it now in my old age. We can retreat to the past and its boundaries, or we can plunge along into the future where we don't know what we're doing, but we might find out a few things that will better our life on Earth.
 
 [02:24:34] Paul H. Smith:  
-I think there's a third choice. Oh, good. And that one is to go carefully into the future and try and plan as well as we can what we're doing. I think it's probably not quite correct to say that neither of us have any cautions about either man-machine interfaces, as you described, or genetic developments. I think that anybody who thinks about it feels that there ought to be some caution. That doesn't mean that we oughtn't to do it. It just means that we ought to perhaps be a little more careful with how we do it than we have with other dangerous technology that we've explored in the past.
+I think there's a third choice there.
+
+[02:24:35] Ingo Swann:  
+Oh, good.
+
+[02:24:36] Paul H. Smith:  
+And that one is to go carefully into the future and try and plan as well as we can what we're doing. I think it's probably not quite correct to say that neither of us have any cautions about either man-machine interfaces, as you described, or genetic developments. I think that anybody who thinks about it feels that there ought to be some caution. That doesn't mean that we oughtn't to do it. It just means that we ought to perhaps be a little more careful with how we do it than we have with other dangerous technology that we've explored in the past.
 
 [02:25:04] Ingo Swann:  
 Well, there's a fourth option then, too, Paul.
@@ -1514,7 +1526,13 @@ Not necessarily.
 Well, I think that's kind of a traditional understanding. Doesn't necessarily mean that what you're doing in prayer couldn't be pulled out of a religious context. But then we don't have a real word for that. I don't think unless Ingo can think of one.
 
 [02:41:47] Ingo Swann:  
-No, we don't. We don't have a lot of words we need. I think God is wonderful. The concept of is wonderful. So do I. Terrific, and but down here, it's just too much incoherency going on, and if we can't correct incoherency into something coherent, then we just have to trudge along in this dreadful, dreadful social situations that we're trapped in right now. You know, God certainly means no boundaries and no bull. I have a match cover here that says that, and no boundaries means that there's great coherency amongst everyone, all beings, and no bull means there are no lies, at least.
+No, we don't. We don't have a lot of words we need. I think God is wonderful. The concept of is wonderful.
+
+[02:41:54] Art Bell:  
+So do I.
+
+[02:41:54] Ingo Swann:  
+Terrific, and but down here, it's just too much incoherency going on, and if we can't correct incoherency into something coherent, then we just have to trudge along in this dreadful, dreadful social situations that we're trapped in right now. You know, God certainly means no boundaries and no bull. I have a match cover here that says that, and no boundaries means that there's great coherency amongst everyone, all beings, and no bull means there are no lies, at least.
 
 [02:42:33] Art Bell:  
 Well, I'm not sure

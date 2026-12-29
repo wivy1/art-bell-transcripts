@@ -2699,13 +2699,25 @@ I'm not a- I'm not a fan of intelligent design. In science, we have something ca
 Like Occam's razor, right?
 
 [02:52:35] Peter Ward:  
-It's a lot... Well, yeah, it's a lot simpler to invoke physical laws than to invoke something as absolutely as complicated as the creator. Making a creator is really hard. Making gravity is a lot easier. But -
+It's a lot... Well, yeah, it's a lot simpler to invoke physical laws than to invoke something as absolutely as complicated as the creator. Making a creator is really hard. Making gravity is a lot easier. So -
 
-[02:52:49] Art Bell:  
-But you're saying it's rare, you know, rare earth. But it's not so rare that it causes you to embrace the possibility of intelligent design.
+[02:52:49] Caller 21 (Jason):  
+Yes, but, um -
 
-[02:53:00] Caller 21 (Jason):  
-Right? And Art, I have a question. I'm sorry, Art. Art, on that point, you brought up something a couple weeks ago, like relating to the movie Contact.
+[02:52:50] Art Bell:  
+But, but you're saying it's, it's rare,
+
+[02:52:51] Peter Ward:  
+Yeah.
+
+[02:52:51] Art Bell:  
+You know, rare earth. But it's not so rare that it causes you to embrace the possibility of intelligent design.
+
+[02:53:01] Peter Ward:  
+No, not, not even close.
+
+[02:53:01] Caller 21 (Jason):  
+Right. And Art, I have a question. I'm sorry, Art. Art, on that point, you brought up something a couple weeks ago, like relating to the movie Contact.
 
 [02:53:13] Art Bell:  
 Yes.

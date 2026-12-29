@@ -98,7 +98,13 @@ You remember that?
 Yes, I do.
 
 [00:11:20] Art Bell:  
-And the fellow who answered the door thought he was a threat, told him to freeze, a word he did not understand in English. Naturally, he didn't freeze. The shot was fired, and the student died. Now, as far as I know, that fellow walked.
+And the fellow who answered the door thought he was a threat, told him to freeze, a word he did not understand in English.
+
+[00:11:32] Alexander Jason:  
+Mm-hmm.
+
+[00:11:33] Art Bell:  
+Naturally, he didn't freeze. The shot was fired, and the student died. Now, as far as I know, that fellow walked.
 
 [00:11:41] Alexander Jason:  
 Yeah, I I didn't wasn't involved in the case. I'm not sure. I think there was two trials or something, and I think he walked initially. Then he got he was found civilly liable or something like that.

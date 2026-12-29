@@ -1380,7 +1380,13 @@ Right.
 Then type three would be precise identification. That's discrimination within a target type. Then the fourth would be a description. Can you describe what it is? Size, dimensions, configuration, layout, components, things like that. And the fifth being the one that really concerns us. That's technical intelligence. That's to determine specific characteristics and performance capabilities of your targets. Now, back in '78, we didn't have the degree of sophistication of sensors that we do now. Yet we were talking for a technical intelligence down to four tenths of an inch. That was in '78.
 
 [01:08:15] Art Bell:  
-Four, four. Excuse me, four tenths of an inch. Four tenths of an inch. Less than a half an inch.
+Four, four. Excuse me, four tenths of an inch.
+
+[01:08:19] Ron Regehr:  
+Four tenths of an inch.
+
+[01:08:19] Art Bell:  
+Less than a half an inch.
 
 [01:08:20] Ron Regehr:  
 That's correct.
@@ -1887,19 +1893,19 @@ When those targets disappeared from the screen, they were later on explained as 
 Uh-huh. I take it that we increased our DEFCON level. You wouldn't dispatch that kind of force without an increase in DEFCON level.
 
 [01:44:48] Ron Regehr:  
-That's correct. That's DEFCON 3 as launch of forces.
+That's correct. That's DEFCON 3 is launch of forces.
 
 [01:44:52] Art Bell:  
 We got to DEFCON 3. You're saying?
 
 [01:44:54] Ron Regehr:  
-Yes.
+Yes. On radar reflections off the moon.
 
-[01:44:56] Art Bell:  
-On the radar reflections off the moon?
+[01:45:00] Art Bell:  
+Radar reflections off the moon.
 
-[01:45:03] Ron Regehr:  
-Radar reflections off the moon. That's one of the things that led me to believe that we can't identify these things. You know, there's a number of little snippets of things like this that make it unconceivable that people would be able to categorize. But let's go back in history for a minute, if I may, Art.
+[01:45:06] Ron Regehr:  
+That's one of the things that led me to believe that we can't identify these things. You know, there's a number of little snippets of things like this that make it unconscionable that people would be able to categorize. But let's go back in history for a minute, if I may, Art.
 
 [01:45:24] Art Bell:  
 You may.

@@ -1079,7 +1079,13 @@ Right. I thought that was going to be easy, but for the caller meant. They start
 As a matter of fact, may I stop you, Scott, and then you can answer the rest of the question. There was an animal that attacked a car, north of Miami somewhere, and it put actual deep scratches in the bumper of the car. Did you hear about that?
 
 [01:33:21] Scott Corrales:  
-I certainly did. That was researched by Dr. Virgilio Sánchez-Ocejo, whose little book on the Chupacabras in Florida has just come out. Ah. It moved north, then it moved west from Florida. We started getting the sightings in Texas, then New Mexico, Arizona, California. Finally, it moved as far north as Oregon, as far as I know. However, it never moved farther north on the eastern seaboard. The phenomenon then quickly moved overseas to thrill, no doubt, people in Spain and Portugal, and it kept on moving south into South America. But no reliable information is available from either Colombia or Venezuela.
+I certainly did. That was researched by Dr. Virgilio Sánchez,
+
+[01:33:25] Art Bell:  
+Aha.
+
+[01:33:26] Scott Corrales:  
+whose little book on the Chupacabras in Florida has just come out. Ah. It moved north, then it moved west from Florida. We started getting the sightings in Texas, then New Mexico, Arizona, California. Finally, it moved as far north as Oregon, as far as I know. However, it never moved farther north on the eastern seaboard. The phenomenon then quickly moved overseas to thrill, no doubt, people in Spain and Portugal, and it kept on moving south into South America. But no reliable information is available from either Colombia or Venezuela.
 
 [01:34:00] Art Bell:  
 Well, there are those who would be suspicious that the chupacabra, other than its brief sojourn into the states, is seen mainly in Spanish-speaking areas.
@@ -1896,7 +1902,13 @@ Yeah, you can almost depend on it. How about this? As everybody goes in for a ro
 Yeah.
 
 [02:32:27] Art Bell:  
-Think about it. It could be. Yep. We'll be right back.
+Think about it. It could be.
+
+[02:32:29] Caller 20:  
+Yep.
+
+[02:32:30] Art Bell:  
+We'll be right back.
 
 [02:34:20] Art Bell:  
 Good morning, everybody, and welcome back. I'm Art Bell, and yes, this is the new timeslot. We're in. Somebody writes, Art. Would you please explain your reasoning for moving the time slot of your show, Russ in California. Sure, no problem, Russ. We are generally thought of as an all-night program, and it's easier to be an all-night program beginning at 1:00 a.m. on the East Coast than it is at 2:00, and that is the main reason for moving. And then, of course, as you come across the time zones in the country, it becomes very convenient. For example, in the Midwest, we have a midnight start. In Mountain Time Zones, we have an 11:00 start, and here on the Pacific, we have a 10:00 start. So it was just sort of more convenient all the way around.

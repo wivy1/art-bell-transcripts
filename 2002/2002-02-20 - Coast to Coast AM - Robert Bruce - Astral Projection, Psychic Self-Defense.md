@@ -578,10 +578,16 @@ Robert. I did an entire program one night not very long ago for people who have 
 Yes, it is very real. Unfortunately, modern scientific materialistic thinking ends at the physical body, begins and ends there, and they don't recognise anything beyond the mind. But yes, entity attacks from what I call negative spiritual beings, what I call negs, which covers any kind of entity, whether it's a demon or evil spirit or an earthbound spirit gone bad. No, they're very real and they can do physical damage. I've got had quite a lot of physical damage myself over the years from attacks like that, and I've helped a lot of people with similar problems.
 
 [00:47:53] Art Bell:  
-Doesn't-
+Um-
 
 [00:47:54] Robert Bruce:  
-Mind you don't always get physical damage, but it can be a result in extreme cases.
+Keep in mind you don't always get physical damage, but it can be a result in-
+
+[00:47:58] Art Bell:  
+Yes.
+
+[00:47:59] Robert Bruce:  
+Extreme cases.
 
 [00:48:00] Art Bell:  
 News in the last couple of days has also been fascinating. There's a Vatican spokesperson saying that the Pope has been doing exorcisms. It was an amazing story, Robert, in which young women were spitting out parts of transistor radios. I don't know whether you saw the report or not. Just amazing stories from the Vatican of current Pope doing exorcisms. One as recently, I think they said, as in September. Had you read that?

@@ -2016,7 +2016,13 @@ Ah.
 With very careful consideration, especially when you know what's inside.
 
 [01:33:03] Art Bell:  
-Yeah, I'm not so sure I would. Yeah. All right, thank you very much for the call. Now, digging for the ark itself on Ararat, if they're going to do that, and actually, what do I mean? If they are doing that now, if they uncover the ark, Noah's Ark, it is going to change so much. I mean, you know, all the doubters and all the people, and I'm one of them, would be forced to take a very serious scientific look at the validation of what's in the Bible, huh? The great flood and Noah and all the rest of it, and I mean, the satellite photographs of what's on Ararat right now are damn convincing. And so, what if it really is the Ark? Boy, it's going to be very thought-provoking indeed. Probably cause a war.
+Yeah, I'm not so sure I would.
+
+[01:33:05] Caller 23 (Susan):  
+Yeah.
+
+[01:33:06] Art Bell:  
+All right, thank you very much for the call. Now, digging for the ark itself on Ararat, if they're going to do that, and actually, what do I mean? If they are doing that now, if they uncover the ark, Noah's Ark, it is going to change so much. I mean, you know, all the doubters and all the people, and I'm one of them, would be forced to take a very serious scientific look at the validation of what's in the Bible, huh? The great flood and Noah and all the rest of it, and I mean, the satellite photographs of what's on Ararat right now are damn convincing. And so, what if it really is the Ark? Boy, it's going to be very thought-provoking indeed. Probably cause a war.
 
 And now venturing forth to the alien line once again, you're on the air. Hello? Are you an alien? Well, you're speaking a language that we are unable to hear, so we're going to have to move on. Wild card line, you're on the air. Would have been. Wild card line two, you're on the air.
 

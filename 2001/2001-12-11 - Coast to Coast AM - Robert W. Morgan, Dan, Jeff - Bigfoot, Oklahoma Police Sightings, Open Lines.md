@@ -551,7 +551,13 @@ So the president called me. It got in the newspapers because one of the guys had
 Well, during any one of these expeditions, did you find what you were looking for?
 
 [01:03:04] Robert W. Morgan:  
-Oh yes, oh absolutely. As a matter of fact, on that very first trip, the very first trip, that program that I wrote works magic. The very first night, this is hard to believe, but there were two other guys with me. We all we had was a map. I'd never been to this part of the state of Washington before. Toward Trout Lake, we had driven to the end of the road, and the snow was above the camper on my pickup truck. I got on the roof of that. We jumped off into the snow, and we went walking. It was such a beautiful night. We struck tracks, two sets, and there was a smaller one next to a larger one. We could not match the stride of the larger one, heading toward Sleeping Woman Mountain, which is a wilderness area.
+Oh yes, oh absolutely. As a matter of fact, on that very first trip, the very first trip, that program that I wrote works magic. The very first night, this is hard to believe, but there were two other guys with me. We all we had was a map. I'd never been to this part of the state of Washington before. Up toward Trout Lake, we had driven to the end of the road.
+
+[01:03:30] Art Bell:  
+Oh yes.
+
+[01:03:31] Robert W. Morgan:  
+And the snow was above the camper on my pickup truck. I got on the roof of that. We jumped off into the snow, and we went walking. It was such a beautiful night. We struck tracks, two sets, and there was a smaller one next to a larger one. We could not match the stride of the larger one, heading toward Sleeping Woman Mountain, which is a wilderness area.
 
 [01:03:55] Art Bell:  
 Now these were tracks of two feet.
@@ -605,7 +611,13 @@ Me and my neighbor. He also he works for the major newspaper in town, and me and
 Sure.
 
 [01:09:11] Dan:  
-As we, it was just about dark at the beginning of the year, around February, just almost getting dark. Come over a little hill and have a straight shot through the woods. You know, the trail just keeps going straight. And approximately 50 feet in front of us, something steps off from the riverside of the road, which is the right side. There was tall grass, real, real tall grass. I want to call it like cane. Stepped out of the cane and crossed the road. Did kind of like the Patterson video, you know, where he turns his whole upper torso, stops, looked at us, and then kept on trucking right in the woods.
+As we, it was just about dark at the beginning of the year, around February, just almost getting dark. Come over a little hill and have a straight shot through the woods. You know, the trail just keeps going straight. And approximately 50 feet in front of us, something steps off from the riverside of the road, which is the right side. There was tall grass, real, real tall grass. I want to call it like cane.
+
+[01:09:39] Art Bell:  
+Mm-hmm.
+
+[01:09:40] Dan:  
+Stepped out of the cane and crossed the road. Did kind of like the Patterson video, you know, where he turns his whole upper torso, stops, looked at us, and then kept on trucking right in the woods.
 
 [01:09:54] Art Bell:  
 Did how good a look did you get?

@@ -656,7 +656,13 @@ Yes.
 But they do not really intend a hostile intention, even if the diverse scenarios are right. But they, you know, create hybrids because they are dying on their planet. I can say, okay, isn't it nice? I mean, they could land here and eliminate mankind like an Independence Day. And what they try to do is, you know, to mate with us and to share the planet. So, I mean, I can't really see something bad behind it. And I believe the most. I mean, we have many alien civilizations coming. I mean, we have so many different types of beings. Not only the typical little greys, which you find everywhere in the American media, but if you travel around the world, you find people who met aliens, people who are, you know, nine feet tall in Israel, for example, we had a couple of landings, UFO landings, observed by credible witnesses, including the security chief of a village called Itzak near Tel Aviv, and so on and so far. We have beings nine feet tall. We have beings humanoid, looking like you and me, and we have the little gray. So we have different types of aliens coming to our planet, definitely with different agendas.
 
 [01:19:59] Art Bell:  
-All right. Do you believe that the aliens that crashed at Roswell and the alien in the alien autopsy film? Do you believe these are the real alien beings, or do you think these are some sort of bio-engineered? Word? Hi, Robert. Yes.
+All right. Do you believe that the aliens that crashed at Roswell and the alien in the alien autopsy film? Do you believe these are the real alien beings, or do you think these are some sort of bio-engineered - what's the word?
+
+[01:20:19] Michael Hesemann:  
+Bio-robot.
+
+[01:20:20] Art Bell:  
+Yes.
 
 [01:20:22] Michael Hesemann:  
 This is what Corso indicated in his book, and I think it is a very good possibility. I mean, we can say for sure that the being on the alien autopsy footage is a biological entity, but there are still many questions about the way how this being is functioning. Yes.
@@ -1100,7 +1106,13 @@ Don't. No, no, we don't. Let me stop you now. Let me say a word, okay? At your b
 Go to Mars Pathfinder website.
 
 [01:58:18] Art Bell:  
-That's right. Yes. And if, Richard, we can confirm that we've got the signal as described coming from the place on Mars as described at that point. What do you say?
+That's right.
+
+[01:58:19] Richard C. Hoagland:  
+Yes.
+
+[01:58:19] Art Bell:  
+And if, Richard, we can confirm that we've got the signal as described coming from the place on Mars as described at that point. What do you say?
 
 [01:58:30] Richard C. Hoagland:  
 Well, at that point we'll have data independent of NASA. Now Wayne's friend works for AT&T. AT&T and Bell Labs is up to their eyebrows in government contracts, so that to me does not qualify as independent confirmation.

@@ -820,14 +820,14 @@ But isn't it likely before all is said and done, the world will be at war over t
 [01:18:46] Richard Heinberg:  
 Unfortunately, that's the path that we're on right now. I think the only way to avoid that outcome would be to have some very effective international agreements for cooperation and allocation of the remaining resources, and that's going to be a very difficult thing to do. And I think it can only happen if the U.S. and China are both on board.
 
-[01:19:11] Art Bell:  
-Well, we can't even get on board with the Kyoto Treaty.
+[01:19:10] Art Bell:  
+Huh. Well, we can't even get on board with the Kyoto Treaty.
 
 [01:19:17] Richard Heinberg:  
 That's right.
 
 [01:19:18] Art Bell:  
-So on board isn't happening a lot.
+Right. So on board isn't happening a lot.
 
 [01:19:21] Richard Heinberg:  
 Yes, that's as I said, that's not the direction we're going right now. The way we're going right now is what I call last one standing strategy. In other words, whoever has the most weapons and is willing to compete the most fiercely will theoretically win the day. Now it's hard to say what the outcome of that will be, but I don't think it's likely to be very pretty.

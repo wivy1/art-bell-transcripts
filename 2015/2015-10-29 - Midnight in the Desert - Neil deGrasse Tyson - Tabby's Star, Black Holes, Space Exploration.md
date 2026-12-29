@@ -777,7 +777,13 @@ And that is, I realized over the years that I was doing something that I didn't 
 Sure.
 
 [01:24:50] Neil deGrasse Tyson:  
-Something interesting, suspenseful is going to happen. So after the first round of exchange possessions, the Cincinnati Bengals comes in a position of a winning field goal kick. So there it is. It hiked. The ball goes 42 yards as it tumbles through the air in this long arching trajectory, and it hits the left upright, and then deflects into the goalposts for the winning kick. Cincinnati Bengals win by three. And I looked at that and I said, "Oh, I got to tweet this." So I get on the Twitter, on Twitter, and I say, okay, the winning field goal overtime kick by the Cincinnati Bengals was likely enabled by a third of an inch drift due to the rotation of the Earth, and people like blew people's minds. People said, "Oh my gosh, I didn't!" Now, here's the thing: I didn't have to explain what football was. I didn't have to explain a field goal kick or overtime or who the Cincinnati Bengals were. Not everyone is football fluent, but enough people are for that tweet to matter to them, and it got picked up by the sports networks, and everybody was talking about it. And it was no effort for me. I just happened to know what these deflections are. I mean, I have I did the calculation some time ago, and I just carried it forward into this moment. So in StarTalk, the more I can find ways to embed science in pop culture, I think the more accessible it is to people without dumbing it down. I'm not dumbing anything down. Right. I'm telling you like it is.
+Something interesting, suspenseful is going to happen. So after the first round of exchange possessions, the Cincinnati Bengals comes in a position of a winning field goal kick. So there it is. It hiked. The ball goes 42 yards as it tumbles through the air in this long arching trajectory, and it hits the left upright, and then deflects into the goalposts for the winning kick. Cincinnati Bengals win by three. And I looked at that and I said, "Oh, I got to tweet this." So I get on the Twitter, on Twitter, and I say, okay, the winning field goal overtime kick by the Cincinnati Bengals was likely enabled by a third of an inch drift due to the rotation of the Earth, and people like blew people's minds. People said, "Oh my gosh, I didn't!" Now, here's the thing: I didn't have to explain what football was. I didn't have to explain a field goal kick or overtime or who the Cincinnati Bengals were. Not everyone is football fluent, but enough people are for that tweet to matter to them, and it got picked up by the sports networks, and everybody was talking about it. And it was no effort for me. I just happened to know what these deflections are. I mean, I have I did the calculation some time ago, and I just carried it forward into this moment. So in StarTalk, the more I can find ways to embed science in pop culture, I think the more accessible it is to people without dumbing it down. I'm not dumbing anything down.
+
+[01:26:23] Art Bell:  
+Right.
+
+[01:26:23] Neil deGrasse Tyson:  
+I'm telling you like it is.
 
 [01:26:24] Art Bell:  
 Sure you are.
@@ -1111,8 +1117,11 @@ I'm in Hungary.
 [02:01:53] Art Bell:  
 Hungary. Okay.
 
-[02:01:54] Neil deGrasse Tyson:  
-Yeah. Okay. Cool. Thanks for calling in from abroad. So we're stuck in a paradigm of mind where when an event happens, you can go point. Oh, it happened right there. All right. But we're less we in our minds. We don't think of events happening at a time. In a coordinate, right? So the Big Bang happened everywhere, 13.7, 13.8 billion years ago. So you, so I can point to it, but I'm pointing backwards on the timeline to show you when it happened, and the when is no less legitimate than where when I'm localizing things in space and time for you. So everything you see participated in that expansion and continues to do so. And if we drop one of the dimensions of this analogy to perhaps shine a little better light on it, and you've probably heard this example before, you think of an expanding balloon. So now all space is now the surface of a balloon. The surface is expanding. If you inflate the balloon, and you say, "Well, where is the center of this expansion? Where is it coming from?" It's not on the surface of the balloon anymore. It is back through time. So you have to look in the time dimension back when the balloon was smaller, and then you can point to that exact moment in space and in time when the universe began.
+[02:01:54] Caller 5 (Carl):  
+Yeah.
+
+[02:01:55] Neil deGrasse Tyson:  
+Okay. Cool. Thanks for calling in from abroad. So we're stuck in a paradigm of mind where when an event happens, you can go point. Oh, it happened right there. All right. But we're less we in our minds. We don't think of events happening at a time. In a coordinate, right? So the Big Bang happened everywhere, 13.7, 13.8 billion years ago. So you, so I can point to it, but I'm pointing backwards on the timeline to show you when it happened, and the when is no less legitimate than where when I'm localizing things in space and time for you. So everything you see participated in that expansion and continues to do so. And if we drop one of the dimensions of this analogy to perhaps shine a little better light on it, and you've probably heard this example before, you think of an expanding balloon. So now all space is now the surface of a balloon. The surface is expanding. If you inflate the balloon, and you say, "Well, where is the center of this expansion? Where is it coming from?" It's not on the surface of the balloon anymore. It is back through time. So you have to look in the time dimension back when the balloon was smaller, and then you can point to that exact moment in space and in time when the universe began.
 
 [02:03:26] Art Bell:  
 Okay. Very quickly to the phones. You're on the air. Hi. Hello.
@@ -1484,7 +1493,7 @@ I am. Yeah, 3 in the morning here, but that's fine. It's just night.
 Thank you so much. It's been an honor having you on the show. StarTalk.
 
 [02:23:40] Neil deGrasse Tyson:  
-Thanks. And the questions were great. And thanks for fixing that. StarTalk began October 25th, but it goes every week for 10 weeks. Yeah.
+Thanks. And the questions were great. And thanks for fixing that. StarTalk began October 25th, but it goes every week for 10 weeks. Yeah. Yeah.
 
 [02:23:49] Art Bell:  
 Okay. All right.

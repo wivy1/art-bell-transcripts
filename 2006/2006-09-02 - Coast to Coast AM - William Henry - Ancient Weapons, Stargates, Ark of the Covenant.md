@@ -1057,10 +1057,22 @@ Yeah, I think that's a very key component of this. In fact. Earlier I mentioned 
 I've always thought that evolution and creation could go hand in hand. I just never saw a problem. They argue and argue and argue and argue. But why is it not possible for the hand of creation to be involved in evolution?
 
 [02:22:01] William Henry:  
-Sure. And why isn't it possible for humankind to evolve to the level of the angels too? I mean, I think that's a lot of what this is about: is keeping us down on the farm.
+Sure. And why isn't it possible for humankind to evolve to the level of the angels too? I mean, I think that's a lot of what this-
 
-[02:22:14] Art Bell:  
-Wildcard line, you're on the air with William Henry. Hi.
+[02:22:11] Art Bell:  
+That's right.
+
+[02:22:12] William Henry:  
+Is about, is-
+
+[02:22:13] Art Bell:  
+That's right.
+
+[02:22:13] William Henry:  
+Keeping us in, down on the farm.
+
+[02:22:15] Art Bell:  
+Mm-hmm. Wildcard line, you're on the air with William Henry. Hi.
 
 [02:22:18] Caller 16 (William):  
 Good morning.
@@ -1081,7 +1093,13 @@ First thing I wanted to mention was how earlier in the program he mentioned the 
 Frequency.
 
 [02:24:05] Caller 16 (William):  
-Frequencies. There you go. And every tradition speaks of this. You get it with colors. Different vibrations bring different colors. Different vibrations, geometrical shapes. Well, this is basically the transcendence or the culmination of an age, and every tradition will speak of it differently. That we're basically on the cusp of right now as we progress scientifically. It's almost like the difference between a whistle and a dog whistle. If our ears were sensitive enough, like the dogs, we'd hear the whistle.
+Frequencies. There you go. And every tradition speaks of this. You get it with colors. Different vibrations bring different colors. Different vibrations-
+
+[02:24:13] Art Bell:  
+Correct.
+
+[02:24:14] Caller 16 (William):  
+Geometrical shapes. Well, this is basically the transcendence or the culmination of an age, and every tradition will speak of it differently. That we're basically on the cusp of right now as we progress scientifically. It's almost like the difference between a whistle and a dog whistle. If our ears were sensitive enough, like the dogs, we'd hear the whistle.
 
 [02:24:33] Art Bell:  
 Right.

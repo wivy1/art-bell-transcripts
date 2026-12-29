@@ -389,13 +389,13 @@ Yeah, to be expected. A very interesting call. Now, let's refresh the audience. 
 Yeah, I'd be happy to do that. Why don't we give our listeners a minute or two to get up to the website? I think it would be very interesting to them to look at the image that was sent to us by the witness over in Poulsbo, Washington. That's about 20 miles to the west of Seattle. We'll give them a minute or two to get to that website and pull up the picture, and then we'll play the minute or minute and a half audio cut that we have of this gentleman reporting what he saw that had just gone over Bangor submarine base, and if it doesn't raise goose flesh on the people who are looking at that image, well,
 
 [00:44:21] Art Bell:  
-I'm looking at the image right now, and for those who don't, we've got to remember a lot of people don't have computers. It shows what appear to be these trees. I would say, yeah,
+I'm looking at the image right now, and for those who don't, we've got to remember a lot of people don't have computers. It shows what appear to be... Are these trees, I would say?
 
 [00:44:31] Peter Davenport:  
-He has trees down in the left-hand corner.
+Yeah, he has trees down in the left-hand corner.
 
-[00:44:34] Art Bell:  
-All right,
+[00:44:33] Art Bell:  
+Trees. All right.
 
 [00:44:34] Peter Davenport:  
 And there, up above them, is an oval shaped object. He's looking apparently at the bottom side of a disc, which is tipped about 30 or 35 degrees. He estimated away from him, so he is getting now a very good look at the bottom of the craft, and on the outside ring on the bottom of that craft, like a donut, a very bright section, and in the center, like a donut hole that occupies about a third of the diameter of the bottom of the disc,
@@ -1472,7 +1472,13 @@ Well, it's no longer in the update section.
 Okay. What's the title of it?
 
 [01:45:13] Art Bell:  
-Well, it's from Robert Ghost Wolf, so if you go to the links, you know, go down to the bottom of the page and jump to the links, just look for a link to Robert Ghost Wolf.
+Well, it's from Robert Ghost Wolf, so if you go to the links, you know, go down to the bottom of the page and jump to the links,
+
+[01:45:20] Caller 13:  
+Uh-huh.
+
+[01:45:21] Art Bell:  
+Just look for a link to Robert Ghost Wolf.
 
 [01:45:23] Caller 13:  
 Okay, thank you.
@@ -1970,7 +1976,13 @@ So generally, the calls, the international calls, come from areas where people c
 So, do you think if
 
 [01:59:08] Art Bell:  
-Now, now, now, maybe we could do this? New Yorkers are so different that maybe we could make them eligible for the international line. Listen on that note, I've got to go.
+Now, now, now, maybe we could do this? New Yorkers are so different
+
+[01:59:14] Caller 18 (Bronx Brother):  
+Mm-hmm.
+
+[01:59:14] Art Bell:  
+that maybe we could make them eligible for the international line. Listen on that note, I've got to go.
 
 [01:59:23] Caller 18 (Bronx Brother):  
 Thank you very much.

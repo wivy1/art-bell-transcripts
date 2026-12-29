@@ -553,7 +553,13 @@ You know, some comments made. You know, the Sundance. You know, it's not that ba
 Yeah.
 
 [01:03:43] Caller 1 (Eleanor):  
-Where they die and stuff. Sundance does not do that, you know. And people out there who are listening shouldn't criticize Indians for doing the Sundance, you know. When there's churches out there that are doing these, you know, things with a snake, you know, because it's in the Bible.
+Where they die and stuff. Sundance does not do that.
+
+[01:03:46] Arvol Looking Horse:  
+Uh-huh.
+
+[01:03:46] Caller 1 (Eleanor):  
+You know. And people out there who are listening shouldn't criticize Indians for doing the Sundance, you know. When there's churches out there that are doing these, you know, things with a snake, you know, because it's in the Bible.
 
 [01:04:01] Art Bell:  
 Actually, you know, they do those things back in the part of the country you're in now.
@@ -616,7 +622,13 @@ I live in the Northeast. That's close to New York. We call it the tri-state area
 Uh-huh.
 
 [01:05:53] Caller 2 (Kathy):  
-And everyone laughed, and they said, "We'll never get that kind of weather here." And I don't relish summer anymore. I said that last week, and Monday of this week, just after saying it, I literally got up. I sleep late, late in the afternoon sometimes. Got up and looked out our back door, and lo and behold, I saw two tornadoes forming, way too far, at least 5, 6 miles away. But yes, a tornado did hit around 11 miles away that particular day in winter. And I guess you know about the tornadoes that hit in our- I think it was Arkansas and Tennessee.
+And everyone laughed, and they said, "We'll never get that kind of weather here." And I don't relish summer anymore. I said that last week, and Monday of this week, just after saying it, I literally got up. I sleep late, late in the afternoon sometimes. Got up and looked out our back door, and lo and behold, I saw two tornadoes forming.
+
+[01:06:16] Arvol Looking Horse:  
+Uh-huh.
+
+[01:06:17] Caller 2 (Kathy):  
+Way too far, at least 5, 6 miles away. But yes, a tornado did hit around 11 miles away that particular day in winter. And I guess you know about the tornadoes that hit in our- I think it was Arkansas and Tennessee.
 
 [01:06:33] Arvol Looking Horse:  
 Yeah.
@@ -2101,7 +2113,13 @@ Listen, let me tell you. Several people responded to what you said-
 Yeah.
 
 [02:39:49] Art Bell:  
-And they said, "Well, this has already been thought of, and the problem is that you would have to be so close to the source of the sun-the light, the heat-that nothing we know of now could withstand it."
+And they said, "Well, this has already been thought of, and the problem is that you would have to be so close to the source of the sun-the light, the heat-
+
+[02:39:59] Caller 24 (Greg):  
+Uh-huh.
+
+[02:39:59] Art Bell:  
+that nothing we know of now could withstand it."
 
 [02:40:02] Caller 24 (Greg):  
 So close to the sun?

@@ -921,10 +921,22 @@ Yeah.
 That's true. I've been doing a lot of dreaming lately.
 
 [00:44:39] Caller 18 (Catherine):  
-I heard that the nicotine thing.
+I know, I heard that. The nicotine thing.
 
 [00:44:43] Art Bell:  
-That's right. Yeah. Cigars. Yeah. And by the way, thank you, Catherine. I made it through last night without getting anywhere near a cigarette, and thus far tonight, I'm doing just fine. So I really do think I've passed some kind of barrier. For those who didn't hear last night, as you know, if had you listened to earlier programs, I quit smoking some time ago and went to nicotine gum. I found I was then hooked on nicotine gum, and occasionally I'd find myself chewing nicotine gum and smoking a cigarette. And I said, "This has got to stop." So I went down the Chantix trail, and boy, does that stuff cause you to dream! Oh my! But when I went back to it, I noticed yes, I'm still dreaming like crazy, but pretty much good dreams. I would say, 19 out of 20 dreams are good. So very few bad dreams, and I guess I can put up with the theater of the nighttime, as long as it keeps me away from nicotine, which thus far, I must admit, it has. So, if you're looking for a way to quit, Chantix is a doctor-prescribed thing, and it blocks the nicotine receptors in your brain, and it really works. Wildcard line, you're on the air. Hello.
+That's right.
+
+[00:44:44] Caller 18 (Catherine):  
+Yeah.
+
+[00:44:44] Art Bell:  
+Chantix.
+
+[00:44:45] Caller 18 (Catherine):  
+Yeah.
+
+[00:44:45] Art Bell:  
+And by the way, thank you, Catherine. I made it through last night without getting anywhere near a cigarette, and thus far tonight, I'm doing just fine. So I really do think I've passed some kind of barrier. For those who didn't hear last night, as you know, if had you listened to earlier programs, I quit smoking some time ago and went to nicotine gum. I found I was then hooked on nicotine gum, and occasionally I'd find myself chewing nicotine gum and smoking a cigarette. And I said, "This has got to stop." So I went down the Chantix trail, and boy, does that stuff cause you to dream! Oh my! But when I went back to it, I noticed yes, I'm still dreaming like crazy, but pretty much good dreams. I would say, 19 out of 20 dreams are good. So very few bad dreams, and I guess I can put up with the theater of the nighttime, as long as it keeps me away from nicotine, which thus far, I must admit, it has. So, if you're looking for a way to quit, Chantix is a doctor-prescribed thing, and it blocks the nicotine receptors in your brain, and it really works. Wildcard line, you're on the air. Hello.
 
 [00:46:05] Caller 19 (Dave):  
 Hello.

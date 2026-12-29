@@ -865,13 +865,13 @@ No, and I often wonder, you know, when they're sitting there ringing up 120 thin
 Right. I don't pay attention either. I kind of, you know, if it's way off, it's suddenly you've got a $2,000 grocery bill, but you have no way of knowing otherwise.
 
 [01:03:42] Art Bell:  
-Well, right, right, okay. Well, let's wander further out again. We are told that the beginning of everything was this great explosion, this giant explosion that emanated from something even smaller, perhaps than a quark, that has become all that is now. Right.
+Well, right, right, okay. Well, let's wander further out again. We are told that the beginning of everything was this great explosion, this giant explosion that emanated from something even smaller, perhaps than a quark, that has become all that is now. Right?
 
-[01:04:04] Jennifer Ouellette:  
-I. That sounds pretty right.
+[01:04:03] Jennifer Ouellette:  
+Mm-hmm. I- That sounds pretty right, yeah.
 
 [01:04:08] Art Bell:  
-Yeah. It sounds right. In other words, what they say.
+It sounds right. In other words, what they say. But it doesn't-
 
 [01:04:11] Jennifer Ouellette:  
 But that is the working theory. But that I mean, the truth is, is that you know, we have this Big Bang, but physicists are still kind of you know toying around with trying to figure out you know what was there before the Big Bang. I mean, why did these particular conditions exist that gave rise to the Big Bang? And we don't actually know that.
@@ -2026,7 +2026,13 @@ Well, if I'm still on, I'd like to ask a few more questions. I'm a victim of som
 Delia, how do you know you're a victim, if I might ask?
 
 [02:24:44] Caller 16 (Delhi):  
-How do I know I'm a victim? I have medical records. Of course, I can't prove to you what I'm hearing. I'm not able to record it, but I'm in somehow. Someone is in constant communication with me, and has been for four and a half years. I have a visual disturbance, a hearing disturbance. I get an audio playback instantly of all my thoughts that are mixed up with conversations from other people.
+How do I know I'm a victim?
+
+[02:24:45] Art Bell:  
+Yes.
+
+[02:24:46] Caller 16 (Delhi):  
+I have medical records. Of course, I can't prove to you what I'm hearing. I'm not able to record it, but I'm in somehow. Someone is in constant communication with me, and has been for four and a half years. I have a visual disturbance, a hearing disturbance. I get an audio playback instantly of all my thoughts that are mixed up with conversations from other people.
 
 [02:25:13] Art Bell:  
 Okay, well, there's with no way to prove what's affecting you. I don't see how you can proceed. In other words, you there's got to be some science that says, right, here's the radiation that's affecting you. We can measure it. We can prove that it's affecting you biologically and move from there. But if you can't prove it, it's just an allegation. There are many people, Jennifer, who feel they're being affected by some sort of energy or some sort of sound, and who knows? Somebody probably is working on it, but proving it, I don't know.

@@ -688,7 +688,19 @@ And one
 Two near-death.
 
 [00:44:46] Art Bell:  
-Or two near death. All right, so a total of three: one death experience. Now, that's what we were talking about last night. Hal Lindsey said "There is only one person who has ever come back from the dead." I beg to differ with him. Of course, it's Jesus Christ. Now, in your case, let's get down to it. You were struck by lightning. You were out for
+Or two near death. All right, so a total of three: one death experience. Now, that's what we were talking about last night. Hal Lindsey said "There is only one person who has ever come back from the dead."
+
+[00:45:00] Dannion Brinkley:  
+I beg to differ with him.
+
+[00:45:00] Art Bell:  
+And that, of course, is Jesus Christ. Now,
+
+[00:45:02] Dannion Brinkley:  
+Oh, no.
+
+[00:45:03] Art Bell:  
+Now, in your case, let's get down to it. You were struck by lightning. You were out for
 
 [00:45:08] Dannion Brinkley:  
 28 minutes.
@@ -2528,12 +2540,18 @@ A lot of Debs on the phone tonight.
 Yeah.
 
 [02:50:33] Caller 5 (Deborah):  
-Dannion, I have an unusual question for you. I have a snake that's 26 years old. It's a boa constrictor.
+Dannion, I have an unusual question for you. I have a
 
-[02:50:40] Dannion Brinkley:  
-Huh.
+[02:50:37] Dannion Brinkley:  
+Hit me.
 
-[02:50:40] Caller 5 (Deborah):  
+[02:50:37] Caller 5 (Deborah):  
+Snake that's 26 years old. It's a boa constrictor.
+
+[02:50:41] Dannion Brinkley:  
+Uh-huh.
+
+[02:50:41] Caller 5 (Deborah):  
 I've had him for a long time, and he's not well, and the vet does not know what it is. I'm wondering if intuitively you can pick up anything that I could treat him with because I've been treating him myself.
 
 [02:50:53] Art Bell:  

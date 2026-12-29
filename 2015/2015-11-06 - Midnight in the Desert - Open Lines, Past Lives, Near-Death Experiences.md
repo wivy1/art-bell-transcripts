@@ -141,7 +141,13 @@ Yes.
 Could I do that? Could I go back, and from this time period or timeline that I'm on?
 
 [00:17:16] Art Bell:  
-The problem, yeah, okay. The problem would be how would you know when you found you? I mean, even if you went back to say 1800, 1700, whatever, how would you know?
+The problem, yeah, okay. The problem would be how would you know when you found you? I mean, even if you went
+
+[00:17:23] Caller 2 (Dan):  
+Well-
+
+[00:17:23] Art Bell:  
+back to say 1800, 1700, whatever, how would you know?
 
 [00:17:28] Caller 2 (Dan):  
 You would have to search for yourself, I would imagine, or possibly use. Well, if you had some genealogy traced back to say the 1700s, where you knew, in my family's case, I had a governor in a town of Lyme Regis, England.
@@ -627,7 +633,7 @@ It's awful, actually. Is it? You mean like Bluetooth?
 Yeah, yeah.
 
 [00:41:30] Art Bell:  
-All right, I'm going to demonstrate this for everybody's good. What I want you to do: stay on the line, disconnect the Bluetooth, and talk directly into the phone instead.
+All right, I'm going to demonstrate this for everybody's good. What I want you to do: stay on the line, disconnect the Bluetooth, and talk directly into the phone instead. Can you-
 
 [00:41:40] Caller 8 (Jonathan):  
 Okay, you got it. You got it.
@@ -2325,8 +2331,8 @@ Hello.
 [02:00:03] Caller 34:  
 Hi. I was just calling because you were talking about the past lives, and I have the this episode in my head that I've had from like a decade ago, I guess that you had. It's always been running through my head, so I just thought I'd call in and talk about it for a second because it's just I think it's a pretty amazing story.
 
-[02:00:26] Art Bell:  
-Go ahead.
+[02:00:25] Art Bell:  
+Sure. Go ahead.
 
 [02:00:27] Caller 34:  
 It was about like a lady that like I guess she was like the assistant to like a time travel the guy that invented the time machine in the future supposedly, and I guess

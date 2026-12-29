@@ -1886,7 +1886,13 @@ Well, they had attitude.
 They, Romans, with that, they did have attitude. Yeah.
 
 [01:55:10] Caller 6:  
-We're getting taller as time goes by. That's how giraffes got their long necks. Millions of years. People like your guest won't accept the concept of slow change over millions of years. I know. The biggest problem with the missing link thing that they always throw up is, you know, the old saw that you can never cross a room completely if you keep dividing the remaining space in half,
+We're getting taller as time goes by. That's how giraffes got their long necks. Millions of years. People like your guest won't accept the concept of slow change over millions of years.
+
+[01:55:21] Art Bell:  
+I know.
+
+[01:55:22] Caller 6:  
+The biggest problem with the missing link thing that they always throw up is, you know, the old saw that you can never cross a room completely if you keep dividing the remaining space in half,
 
 [01:55:32] Art Bell:  
 You'll never get there, right?
@@ -2018,10 +2024,22 @@ You're the boss. You talk.
 No, look, I think it's good to listen to, so that when I talk about how the fundamentalists are going to react to something, you understand when you listen to Steve why I'm right about that. In other words, if they arrive, and there is a confrontation with them, and people like Steve discover there are others. Their faith will be so shaken that our entire world, this United States and beyond, will be turned upside down. That's why I wanted to have Steve on. Do you understand?
 
 [01:59:32] Caller 7:  
-Well, I got it. That's why I called you. Yeah. Talk to you later, Art.
+Well, I got it. That's why I called you.
+
+[01:59:35] Art Bell:  
+Yeah.
+
+[01:59:37] Caller 7:  
+Talk to you later, Art.
 
 [01:59:38] Art Bell:  
-Romans with attitude, huh? Do you hear that? Which verse? Chatter. No, no, no, no, no. Little Romans, you know, little guys, little guys, big out of juice. I'm Art Bell, and this is Coast to Coast AM, open lines. Anything you want to talk about is absolute fair game.
+Romans with attitude, huh? Do you hear that?
+
+[01:59:44] Caller 7:  
+Which verse? Chapter?
+
+[01:59:46] Art Bell:  
+No, no, no, no, no. Little Romans, you know, little guys, little guys, big out of juice. I'm Art Bell, and this is Coast to Coast AM, open lines. Anything you want to talk about is absolute fair game.
 
 [02:00:52] Art Bell:  
 North Philadelphia, Detective Romanita King said workers had been knocking down the chimney Saturday when they smelled a truly foul odor. When they got closer, they noticed a pair of sneakers, my God, jeans, and a Phillies cap, and what looked to be human remains. Said King, quote, "It appears that he got stuck trying to enter the place through the chimney to rob it." End quote. Police found a welfare card in the man's wallet. Suspected he was a wanted burglar with many aliases, and King said he might have been there five years. Five years. The medical examiner's office tentatively listed the cause of death as accidental compression asphyxia. Accidental compression asphyxia. In other words, translation: he got stuck, and somebody started a fire. King said the store had been closed for many years. The construction crew had been renovating the property for its new owners. Said the remains may be at least five years old. Exactly when the business was closed is now unknown. Medical examiners' office will be conducting tests to definitely determine if the remains are those, in fact, of the suspected burglar. That's got to be a definite contender. Somebody sent me this, claiming this was a lesson from raising their children. And you thought raising children was easy. Things I have learned are from raising my children. Honest, no kidding here. One, there is no such thing as childproofing your house. Two, if you spray hairspray on dust bunnies and run over them with rollerblades, they ignite. A four-year-old's voice is louder than two hundred adults in a crowded restaurant. I can't believe that. If you hook a dog leash over a ceiling fan, the motor is not strong enough to rotate a 42-pound boy wearing pound puppy underwear and a Superman cape. It is, however, strong enough to spread paint on all four walls of a 20 by 20 foot room. Baseballs make marks on ceilings. You should not throw baseballs up when the ceiling fan is on. When using the ceiling fan as a bat, you have to throw the ball up a few feet a few times before you actually get a hit. And a ceiling fan can hit a baseball a very long way. Furthermore, the glass in windows, even double pane, does not stop a baseball hit by a ceiling fan. When you hear the toilet flush and the words "oh," it's already too late. Brake fluid mixed with Clorox makes smoke, and a lot of it at that. This must be a parent who's really gone through it. A six-year-old can start a fire with a flint, rock, even though a 36-year-old man says they can only do it in the movies. That's true. A magnifying glass can start a fire even on an overcast day. If you use a waterbed at home while wearing baseball shoes, it does not leak. It explodes. A king-size waterbed holds enough water to fill a 2,000 square foot house, 4 inches deep. Legos will pass through the digestive tract of a four-year-old. Duplos, whatever those are, will not. Play-Doh and microwave should never be used in the same sentence. Super glue is forever. I know about that one, and it goes on. East of the Rockies, you're on the air. Hi.
@@ -2087,13 +2105,31 @@ I yeah. I sent you that though. If you got in the mail, it was like about two mo
 Well, and
 
 [02:06:08] Caller 8 (Dean):  
-Try out at the page. Trusting you here. Yeah. So maybe some of your back mails, and we look through it. And also, I was wondering, does any other states have this? Like Tampa has this again, like 20 miles away from the city. I can't get any of the stations AM around here. After the sun goes down, they have like some lawn. This day, we have to turn their power down real low.
+Try out at the page.
+
+[02:06:09] Art Bell:  
+Trusting you here.
+
+[02:06:10] Caller 8 (Dean):  
+Yeah. So maybe some of your back mails, and we look through it.
+
+[02:06:14] Art Bell:  
+Yeah.
+
+[02:06:14] Caller 8 (Dean):  
+And also, I was wondering, does any other states have this? Like Tampa has this again, like 20 miles away from the city. I can't get any of the stations AM around here. After the sun goes down, they have like some lawn. This day, we have to turn their power down real low.
 
 [02:06:28] Art Bell:  
 I know. Well, actually, it's the other way around. They allow them to turn the power up, and that's all because of Cuba. If the stinking Bay of Pigs had succeeded, we wouldn't be having all this problem right now. This because the Cubans are transmitting hundreds of thousands of watts on our AM frequencies, and they can hear me down there in Cuba. You rotten socialist communist pigs, quit it, and let our Florida stations radiate.
 
 [02:06:53] Caller 8 (Dean):  
-Yeah, because I have to listen to you from like North Carolina now. Yeah. And also another weird thing is like I don't really know Spanish too well, but I was like I was I have like an old '50s car and it has like that civil defense symbol on it, you know?
+Yeah, because I have to listen to you from like North Carolina now.
+
+[02:06:56] Art Bell:  
+Yeah.
+
+[02:06:56] Caller 8 (Dean):  
+And also another weird thing is like I don't really know Spanish too well, but I was like I was I have like an old '50s car and it has like that civil defense symbol on it, you know?
 
 [02:07:05] Art Bell:  
 Yes.
@@ -2477,7 +2513,13 @@ We live in an apartment.
 Oh. Well, you can actually put a yagi in a closet. Get a small FM yagi and put it in a closet. It'll work.
 
 [02:16:47] Caller 12:  
-That's a good idea. Yeah. Anyhow, I'm calling you. I don't know why. I'm just my fiance that I've moved around the northwest with and now here is on graveyard shift and I can't sleep at night. And you've helped me go to sleep every night for years and years and years. And I can't go to sleep without him. So.
+That's a good idea.
+
+[02:16:48] Art Bell:  
+Yeah.
+
+[02:16:49] Caller 12:  
+Anyhow, I'm calling you. I don't know why. I'm just my fiance that I've moved around the northwest with and now here is on graveyard shift and I can't sleep at night. And you've helped me go to sleep every night for years and years and years. And I can't go to sleep without him. So.
 
 [02:17:10] Art Bell:  
 Me or your fiance.

@@ -114,13 +114,7 @@ I'm not really impressed.
 And also, I wanted to let you and Linda Howe know. I'm here at the University of Wyoming. In June, the university reserves a whole week, sometimes two, on the study of UFOs and brings experts in.
 
 [00:15:31] Art Bell:  
-Well, that's interesting to hear about it at that kind of level.
-
-[00:15:34] Caller 1:  
-Good.
-
-[00:15:36] Art Bell:  
-University of Wyoming, huh? I am interested in this crop circle thing. They have returned a message. In other words, they created a crop circle, and they got an answer. Now these are pretty high-level researchers, Bruce Maccabee, and wonder if I could call one of them. It's tempting, very tempting. They actually believe they have an answer, but what does that mean? They, in effect, completed a crop circle. East of the Rockies, you're on the air. Good morning.
+Well, that's interesting to hear about it at that kind of level. Good. University of Wyoming, huh? I am interested in this crop circle thing. They have returned a message. In other words, they created a crop circle, and they got an answer. Now these are pretty high-level researchers, Bruce Maccabee, and wonder if I could call one of them. It's tempting, very tempting. They actually believe they have an answer, but what does that mean? They, in effect, completed a crop circle. East of the Rockies, you're on the air. Good morning.
 
 [00:16:23] Caller 2 (Vince):  
 Hi, Art. It's Vince in Chicago.
@@ -1101,10 +1095,16 @@ Gotta turn that machine back on. The air's humidity is too high in here. It'll a
 All right.
 
 [00:57:21] Caller 5:  
-Reactualize. Yes.
+Reactualize. Yes. Okay.
 
 [00:57:24] Art Bell:  
-Okay. I can hear it. All right. Continue.
+I can hear it. All right.
+
+[00:57:25] Caller 5:  
+All right.
+
+[00:57:26] Art Bell:  
+Continue.
 
 [00:57:27] Caller 5:  
 Now got my cappuccino here. Gotta stay awake now.
@@ -2360,10 +2360,10 @@ Yes.
 I'm shocked that I am getting so many Men in Black. Now I thought never would I get a man in black because they are so secretive, so many levels, no doubt above top secret, that we could never get one to call. And yet here you are.
 
 [01:52:15] Caller 19:  
-Here I am. Yes.
+Here I am.
 
-[01:52:17] Art Bell:  
-All right. May I ask how one might go in behalf of Baxter about getting a job with the Men in Black? Is there a way one can apply?
+[01:52:16] Art Bell:  
+All right. Yes, all right. May I ask how one might go in behalf of Baxter about getting a job with the Men in Black? Is there a way one can apply?
 
 [01:52:28] Caller 19:  
 There's not really a way you can apply for a Men in Black. You kind of fall into it.
@@ -3497,10 +3497,10 @@ Which one? Where?
 WSOY, Decatur, Illinois.
 
 [02:39:39] Art Bell:  
-All right. All right.
+All right.
 
 [02:39:40] Caller 23:  
-That's right. I have a question about one of your callers.
+All right. That's right. I have a question about one of your callers.
 
 [02:39:44] Art Bell:  
 I have questions about many of them.
@@ -3725,10 +3725,10 @@ Yes.
 Okay. And the question I have is, on a different program, a few days later, I heard someone who is obviously not believing any of this saying that they called UC San Diego and this guy had absolutely no affiliation.
 
 [02:47:02] Art Bell:  
-Well, yes, there was an Associated Press wire story that broke that said there was this man was not affiliated with University of San Diego, but we did some very careful checking and found out that in fact he is employed there, and that in fact he is a PhD. So there is a lot of disinformation. This is not my parts that were tested. If you thought those were Art's Parts, they were not. These were different materials that were submitted by others, and so in fact, this man really is employed, and that part of it was determined to be real. And so, yeah, there's a hell of a lot of disinformation out there. Right.
+Well, yes, there was an Associated Press wire story that broke that said there was this man was not affiliated with University of San Diego, but we did some very careful checking and found out that in fact he is employed there, and that in fact he is a PhD. So there is a lot of disinformation. This is not my parts that were tested. If you thought those were Art's Parts, they were not. These were different materials that were submitted by others, and so in fact, this man really is employed, and that part of it was determined to be real. And so, yeah, there's a hell of a lot of disinformation out there.
 
 [02:47:51] Caller 25 (Chris):  
-The person who was on that show was really disinforming because he said he called UC San Diego, and there was absolutely no trace of anybody who had been ever employed or was employed.
+Right. The person who was on that show was really disinforming because he said he called UC San Diego, and there was absolutely no trace of anybody who had been ever employed or was employed.
 
 [02:48:00] Art Bell:  
 Well, there was a man, a spokesman named Jacoby, who gave the Associated Press information that this person was not employed, and he was in error.
@@ -4115,7 +4115,7 @@ Really?
 Yeah.
 
 [03:06:17] Art Bell:  
-I mean, just.
+You mean, just-
 
 [03:06:19] Caller 31 (Tony):  
 Yep. Exactly.

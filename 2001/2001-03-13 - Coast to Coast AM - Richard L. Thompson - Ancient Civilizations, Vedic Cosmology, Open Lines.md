@@ -127,7 +127,7 @@ Yeah, well, the indications that I found would put it back around 3,000 B.C. or 
 Well, yes. It would seem that knowledge can't exist in a vacuum. People had to have institutions both for doing the research, making measurements, and you know supporting the scientists, and then they would have to have institutions for teaching that knowledge and passing it down, and so forth.
 
 [00:12:12] Art Bell:  
-Precisely. So, does this mean, Doctor, that it's likely that advanced civilization has come and gone, and possibly come and gone in long cycles of some sort that we don't know about?
+Precisely. Precisely. Precisely. So, does this mean, Doctor, that it's likely that advanced civilization has come and gone, and possibly come and gone in long cycles of some sort that we don't know about?
 
 [00:12:30] Richard L. Thompson:  
 Well, the indication, as far as I can see, is that if there was a more advanced civilization, what we have now are merely fragmentary indications of it. So we really have to do a lot of research in order to pin down the evidence that it even existed. So, what I've proposed in the book is that in fact civilization has been interrupted by dark ages. In other words, instead of a gradual ascent from primitive times up to more advanced developments, culminating in modern civilization, which we then expect to continue going up and up and up, civilization has had its ups and downs over many thousands of years.

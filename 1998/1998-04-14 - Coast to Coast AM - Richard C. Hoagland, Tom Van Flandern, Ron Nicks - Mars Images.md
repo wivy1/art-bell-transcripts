@@ -608,10 +608,10 @@ Well, this was what Tom was upset about. There has not been official comment, bu
 All right. Very quickly, we mentioned Bill Clinton, who went to NASA yesterday. And is that just a coincidence, in your opinion? Why would our president suddenly go to NASA?
 
 [01:26:28] Richard C. Hoagland:  
-Well, this is an important political calculation. I'm beginning to think tonight that we are. I'm going to sound like Steve Bassett here. I think we may be en route to disclosure.
+Well, this is an important political calculation. I'm beginning to think tonight that we are. I'm going to sound like Steve Bassett here. I think we may be en route to disclosure. And the reason-
 
 [01:26:41] Art Bell:  
-You do? Oh, that's quite a change.
+You do? Oh, oh, that's quite a change for you.
 
 [01:26:44] Richard C. Hoagland:  
 All right. Well, because I'm looking at a raw picture of Mars showing lawn furniture, and I think that there is not an accident that we're seeing this. I think that the strategy is for NASA to be dragged kicking and screaming to examine this, and at some point you're going to see the president announcing, "Well, this is so interesting. I guess we're just going to have to get some money and send some men to Mars." Now, when he was giving his speech at Johnson this afternoon, ostensibly it was on the International Space Station.

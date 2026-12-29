@@ -254,7 +254,13 @@ But we tried to pull over, and every time we pulled over, this damn thing would 
 You did catch it, yes.
 
 [00:20:44] Stan Romanek:  
-Yes. Yes, we sure did.
+Yes.
+
+[00:20:45] Art Bell:  
+Mm-hmm.
+
+[00:20:45] Stan Romanek:  
+Yes, we sure did.
 
 [00:20:46] Art Bell:  
 And again, folks, when you watch it, you're going to see a lot of jerking around of the camera, a whole lot of it, and you're going to go, "I'm getting a little woozy," but stick it out for the still frames and pay attention when I tell you. Watch the end of the second video; it's very, very important. As you consider the credibility of the story you're hearing, it's highly credible and it's obvious these people really, really, really, really saw exactly what Stan is telling you about right now. MUFON is investigating this, aren't they?
@@ -992,7 +998,19 @@ Okay. This was the you know you talked a lot about the third sighting, but the s
 Yes.
 
 [00:50:54] Neil Slade:  
-And he says to me, he says Neil, there is no possible way in this universe, right? That this was a balloon, and he described it to me as such. And while he's describing it to me, a very peculiar, I would say almost telepathic image came into my head, and I could see this thing as he's describing it to me. It was very peculiar. But anyway, he said it was like a laser light show in the sky, as if you had laser beams projected from the inside of some sort of device that outlined this geodesic grid. That the geodesic grid itself formed the image of a sphere, but he said it was not a solid object. It was a light object in the shape of a sphere, and he said, and this is what clinched it. He said it moved perfectly horizontally over the crowd of people at the speed between a Cessna and a jet. Now, can you think of a internally lit balloon?
+And he says to me, he says Neil, there is no possible way in this universe
+
+[00:51:00] Art Bell:  
+Right.
+
+[00:51:01] Neil Slade:  
+That this was a balloon.
+
+[00:51:03] Art Bell:  
+Mm-hmm.
+
+[00:51:03] Neil Slade:  
+And he described it to me as such. And while he's describing it to me, a very peculiar, I would say almost telepathic image came into my head, and I could see this thing as he's describing it to me. It was very peculiar. But anyway, he said it was like a laser light show in the sky, as if you had laser beams projected from the inside of some sort of device that outlined this geodesic grid. That the geodesic grid itself formed the image of a sphere, but he said it was not a solid object. It was a light object in the shape of a sphere, and he said, and this is what clinched it. He said it moved perfectly horizontally over the crowd of people at the speed between a Cessna and a jet. Now, can you think of a internally lit balloon?
 
 [00:52:08] Art Bell:  
 No,

@@ -262,19 +262,25 @@ You also have a caller called Charlie from the liberal from California.
 Yeah, yeah.
 
 [00:35:59] Caller 5 (the Anarchist):  
-He calls other stations, and he uses a name that starts with an E. What is that name? Eric. Okay. Yeah. When you went into mainland China, what'd you do with Art Bell? Where's Art Bell?
+He calls other stations, and he uses a name that starts with an E. What is that name?
+
+[00:36:04] Art Bell:  
+Eric.
+
+[00:36:05] Caller 5 (the Anarchist):  
+Okay. Yeah. When you went into mainland China, what'd you do with Art Bell? Where's Art Bell?
 
 [00:36:11] Art Bell:  
-Well, you call me running
+Well-
 
-[00:36:13] Caller 5 (the Anarchist):  
-Dog. Where's Art Bell?
+[00:36:12] Caller 5 (the Anarchist):  
+You commie running dog. Where's Art Bell?
 
 [00:36:14] Art Bell:  
-He's up now in Beijing, being held. And
+He's up now in Beijing, being held.
 
 [00:36:19] Caller 5 (the Anarchist):  
-Who are you?
+And who are you?
 
 [00:36:22] Art Bell:  
 Well, if I told you that, there'd be no mystery at all, would there?
@@ -2185,7 +2191,7 @@ So be on the lookout for that.
 The Martian red oxygen-sucking flower. Okay,
 
 [02:24:03] Caller 35:  
-That's the one.
+That's the one. You got it.
 
 [02:24:04] Art Bell:  
 Oh, okay. I've seen some of them here in the desert. Yes. Go ahead, sir. What? What next?
@@ -2398,7 +2404,19 @@ Absolutely, and that'll probably start today.
 Well, one other question: How do you think? What do you think of it? Guilty or not guilty? Or would you say?
 
 [02:35:18] Art Bell:  
-Are you asking me how I think the trial will come out, or whether I think he's guilty? Both. I think the trial will be a mistrial or a hung jury, and I think he's guilty. I agree. Thanks for the call, sir. Take care, Charleston, South Carolina, west of the Rockies. You're on the air. Hi. Hello there.
+Are you asking me how I think the trial will come out, or whether I think he's guilty?
+
+[02:35:23] Caller 39:  
+Both.
+
+[02:35:25] Art Bell:  
+I think the trial will be a mistrial or a hung jury, and I think he's guilty.
+
+[02:35:32] Caller 39:  
+I agree.
+
+[02:35:33] Art Bell:  
+Thanks for the call, sir. Take care, Charleston, South Carolina, west of the Rockies. You're on the air. Hi. Hello there.
 
 [02:35:41] Caller 40:  
 Hello, is this

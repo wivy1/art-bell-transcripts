@@ -130,7 +130,19 @@ Yeah, I would like to say about the weather.
 Yes.
 
 [00:15:26] Caller 2:  
-Ah, in ah, in Mark of the Bible, it says that a furious storm came upon the boat and swept over the sea, and his disciples woke Jesus, saying that "Save us! We are going to drown." He replied, "You little faith! Why are you so afraid?" And I figured that 2,000 years ago, Jesus walked this earth. So it says in the Bible repeatedly that he's coming back.
+Ah, in ah, in Mark of the Bible, it says that a furious storm came upon the boat and swept over the sea, and his disciples woke Jesus, saying that "Save us! We are going to drown." He replied, "You little faith! Why are you so afraid?"
+
+[00:15:42] Art Bell:  
+Mm-hmm.
+
+[00:15:43] Caller 2:  
+And I figured that 2,000 years ago, Jesus walked this earth.
+
+[00:15:46] Art Bell:  
+Mm-hmm.
+
+[00:15:47] Caller 2:  
+So it says in the Bible repeatedly that he's coming back.
 
 [00:15:50] Art Bell:  
 But see, as I recall it, he was the only one who could more or less walk on water.

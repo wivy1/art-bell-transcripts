@@ -1961,7 +1961,7 @@ Oh, I bet you're laughing that laugh all the way to the bank. This is good stuff
 Yeah. Well, the book, "What's the Number for 911?" Like I said, it's got about 50,000 or 60,000 in print. It's done really, really well. You know, I was on the Today Show twice, and MSNBC, and Inside Edition, and Extra. It just seems like a lot of people are interested in the stupid things people say on the phone.
 
 [01:07:05] Art Bell:  
-Yeah. Well, and the stupid things people do too.
+Yeah. Well, and the stupid things people do too. Dumb criminals.
 
 [01:07:07] Leland Gregory:  
 Exactly. Yeah. I mean, that's for the last five years. That's what I've made my career: writing stupid books and doing politics.
@@ -2096,7 +2096,13 @@ Well, I say alcohol plays a big part in a lot of 911 calls.
 Yeah, you know what was getting to me during that one? You could hear the other 911 operators cracking up in the background, and they had to be cracking up only from hearing her side of the conversation.
 
 [01:09:37] Leland Gregory:  
-Exactly. Yeah, because they're on headphones, as you know, so there's no way that the other operators could have heard what he was saying.
+Exactly. Yeah, because they're on headphones, as you know, so there's no way that
+
+[01:09:41] Art Bell:  
+That's right.
+
+[01:09:41] Leland Gregory:  
+The other operators could have heard what he was saying.
 
 [01:09:43] Art Bell:  
 But what she was saying was funny enough all by itself.

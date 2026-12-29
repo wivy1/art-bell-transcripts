@@ -498,7 +498,19 @@ Yeah.
 Because they were locked onto the form of the presentation, and it caused panic where people actually thought that New Jersey was being invaded by Martians.
 
 [00:48:30] Art Bell:  
-Yeah, and New Jersey residents eaten. Yeah. And that's true.
+Yeah, and New Jersey residents eaten.
+
+[00:48:34] Steven Jacobson:  
+Yeah.
+
+[00:48:35] Art Bell:  
+I know.
+
+[00:48:35] Steven Jacobson:  
+And then-
+
+[00:48:36] Art Bell:  
+That's true.
 
 [00:48:36] Steven Jacobson:  
 And then in 1983, we have the television counterpart. There was a made-for-TV movie called Special Bulletin. This was in 1983. The story was about the detonation of a nuclear device in Charleston, South Carolina. But that fictional story was presented as a newscast, and as a result, because of how it was presented, a lot of people thought it was real, and they started calling the station that was broadcasting it, carrying it, wanting to know if this was actually something that was happening.
@@ -648,7 +660,13 @@ All right. Then here's just a square-on question for you, Steven. If it is money
 Well, it's more than just creating a society of consumers. It's more a matter of creating a controllable society, a one that can be manipulated with precision.
 
 [00:56:41] Art Bell:  
-Oh, I understand, but I mean, if you manipulate somebody into a nervous breakdown, they're not going to be buying your product.
+Oh, I understand, but I-
+
+[00:56:42] Steven Jacobson:  
+By-
+
+[00:56:42] Art Bell:  
+I mean, if you, if you manipulate somebody into a nervous breakdown, they're not going to be buying your product.
 
 [00:56:47] Steven Jacobson:  
 Oh no, no, that is correct. And really, the bottom line of the mind control issue is really a spiritual issue. Everything goes. Everything points towards that. The manifestation in the material world, in the physical world, it shows itself in many different ways. Most noticeably in what's happening with money and what society is using as money. But the mind is the gateway to the soul. That's why there's a mind control issue. We and as far as the spiritual part aspect of it is concerned, and this is really it's an the bottom line of the whole problem is that we are first and foremost spiritual beings. We are eternal spiritual beings who find ourselves imprisoned inside a temporary physical body.

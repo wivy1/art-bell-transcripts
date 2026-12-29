@@ -292,7 +292,13 @@ Yeah,
 And the hair was burned off of mine, but it was like consuming battery acid. I was burning from the inside and out, not only burning from the inside and out. I could not move. I couldn't see. The lightning had put a ball of fire that went around the room. It burnt my eyes so bad, and here I am, Art.
 
 [00:18:46] Art Bell:  
-I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it stopped you. Oh. In other words, they found you. They called. What they do?
+I've seen this happen to cartoon characters, you know, they come out smoking and singed. Well, for a real human with real lightning, it's not so humorous, and it stopped you.
+
+[00:18:57] Dannion Brinkley:  
+Oh.
+
+[00:18:57] Art Bell:  
+In other words, they found you. They called. What they do?
 
 [00:19:01] Dannion Brinkley:  
 Went next door and called the paramedics.
@@ -639,7 +645,7 @@ And I, oh God, you know, you're just trying to-
 Yep. Yep. Yep.
 
 [00:35:42] Dannion Brinkley:  
-Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that's the end of all that life stuff. All of a sudden, I'm back in that blue gray place, and I'm floating, and I roll over like a like rolling over or changing perspective is a better term. And I see see her frantically working on me. I see, I see myself. Tommy gets there. I didn't know what auras were then. Art. I never heard of aura, and I wouldn't have given a crap what an aura was.
+Well, when she hit my chest and I didn't feel it, when she hit my chest and I didn't feel it, that's the end of all that life stuff. All of a sudden, I'm back in that blue gray place, and I'm floating, and I roll over like a like rolling over or changing perspective is a better term. And I see her frantically working on me. I see, I see myself. Tommy gets there. I didn't know what auras were then. Art. I never heard of aura, and I wouldn't have given a crap what an aura was.
 
 [00:36:12] Art Bell:  
 Yeah, I want to understand this though. Here you are now, out again of your body after getting whacked, and you didn't feel it so obviously. You were gone again, but yes, were you? You were in the room above the room. You were observing this from what sort of vantage point?

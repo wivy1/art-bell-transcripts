@@ -1136,7 +1136,13 @@ No, my dad's a geothermal. I forget the rest of it.
 A geothermal something, huh?
 
 [01:17:18] Caller 9:  
-Yeah, he goes around to the oil fields here, and I think he surveys them. I'm not really sure.
+Yeah, he goes around to the oil fields
+
+[01:17:21] Art Bell:  
+I see.
+
+[01:17:21] Caller 9:  
+Here, and I think he surveys them. I'm not really sure.
 
 [01:17:26] Art Bell:  
 And so, what do you do there?

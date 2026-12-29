@@ -1771,7 +1771,7 @@ Uh huh. Because I'm like your biggest fan down here, as far as like station pers
 Well, that's- Then that's an honor.
 
 [02:17:33] Caller 17 (Ed):  
-Yeah, I thought so.
+Yeah, I thought so too.
 
 [02:17:34] Art Bell:  
 That's all right.
@@ -2682,10 +2682,10 @@ Well, I don't. You know, to be honest with you, I don't even know if there's any
 Well, I wouldn't know about that either. Or you know what kind of pressures we're dealing with.
 
 [02:55:19] Mel Waters:  
-I, you know, these are things that you know are totally beyond my grasp in terms of you know knowledge about these things.
+I, you know, these are things that you know are totally beyond my grasp in terms of you know knowledge about these things, but-
 
 [02:55:26] Art Bell:  
-But do you own this property?
+Do you own this property?
 
 [02:55:28] Mel Waters:  
 It's our property. Yeah.
@@ -3180,13 +3180,7 @@ All right.
 Way to try it.
 
 [03:08:54] Art Bell:  
-All right.
-
-[03:08:54] Caller 32:  
-That's-
-
-[03:08:56] Art Bell:  
-I want- How about a cop's radar?
+All right. That's- I want- How about a cop's radar?
 
 [03:08:58] Caller 32:  
 I'm not sure if they'll return an echo off of that. Possible.

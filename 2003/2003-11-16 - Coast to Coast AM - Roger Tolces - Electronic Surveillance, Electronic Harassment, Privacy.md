@@ -2028,10 +2028,16 @@ Well, okay, I guess that this kind of thing has been going on forever, ever sinc
 Yeah, that's you know, if it's done properly, it's pretty silent and pretty deadly.
 
 [02:25:30] Art Bell:  
-Do you do a lot of traveling? I bet, don't you?
+Hmm. So, do you do a lot of traveling, I bet, don't you?
 
 [02:25:36] Roger Tolces:  
-Yeah, yeah, we do. We can't get on aircraft anymore because they look at the equipment; they flip out.
+Yeah, yeah, we do. We can't get on aircraft anymore because they-
+
+[02:25:40] Art Bell:  
+Oh.
+
+[02:25:40] Roger Tolces:  
+They look at the equipment; they flip out.
 
 [02:25:42] Art Bell:  
 Really?
@@ -2211,13 +2217,13 @@ So how does that kind of answer the question?
 Yes. How did it all come out for you?
 
 [02:35:07] Roger Tolces:  
-Well, what happened was, is the wiretaps that I had discovered were actually illegal. They didn't have warrants for them, and then they figured they just kick
+Well, what happened was, is the wiretaps that I had discovered were actually illegal. They didn't have warrants for them, and then they figured they'd just-
 
 [02:35:16] Art Bell:  
-Your butt.
+Kick your butt.
 
 [02:35:16] Roger Tolces:  
-It blasted me, and that would take care of it. But then once they realized that I had the evidence of, you know, we call them wildcats when there's a tap that's been put on by agents that didn't have a warrant. And so when the wildcats became apparent, all of a sudden they decided, well, he's an okay guy. We're sorry.
+They'd blast me, and that would take care of it. But then once they realized that I had the evidence of, you know, we call them wildcats when there's a tap that's been put on by agents that didn't have a warrant. And so when the wildcats became apparent, all of a sudden they decided, well, he's an okay guy. We're sorry.
 
 [02:35:37] Art Bell:  
 Yeah.

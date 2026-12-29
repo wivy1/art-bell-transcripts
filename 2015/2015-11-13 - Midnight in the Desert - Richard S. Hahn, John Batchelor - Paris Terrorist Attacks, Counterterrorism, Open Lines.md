@@ -1075,7 +1075,19 @@ Oh, sure.
 Yeah.
 
 [01:33:24] Art Bell:  
-Okay. Well, I want to say something here, and it is this: in the theater where most of the people died, I noticed that the French authorities waited way, way too long. There were actually messages being sent by hostages inside Saying for God's sake, raid this place. They're killing us one by one, picking us off like birds, and still they waited. And I think that was wrong. When you encounter a group like ISIS, if that's who it was, or these jihadists, they have only one goal, and that is to kill as many people as they can. So once you know that, you don't wait because there is not going to be any bargaining. There is not going to be any back and forth. There is just going to be dead people.
+Okay. Well,
+
+[01:33:25] Caller 11 (Dave):  
+So-
+
+[01:33:25] Art Bell:  
+I want to say something here, and it is
+
+[01:33:27] Caller 11 (Dave):  
+Oh.
+
+[01:33:28] Art Bell:  
+this: in the theater where most of the people died, I noticed that the French authorities waited way, way too long. There were actually messages being sent by hostages inside Saying for God's sake, raid this place. They're killing us one by one, picking us off like birds, and still they waited. And I think that was wrong. When you encounter a group like ISIS, if that's who it was, or these jihadists, they have only one goal, and that is to kill as many people as they can. So once you know that, you don't wait because there is not going to be any bargaining. There is not going to be any back and forth. There is just going to be dead people.
 
 [01:34:17] Caller 11 (Dave):  
 And that is surprising to me as well. Well, I didn't know the details. That's the first details I'm hearing from you. I've read some of it, but this is very surprising to me. And given the fact, if you remember, and I'm sure your audience remember, I think it was just past this year, Charlie Hebdo.

@@ -275,7 +275,7 @@ Well, of course you have two hours to document. Yeah. You know the end part of t
 Oh yes. I'm getting ready. I'd like. I tell you what. After those prices you quoted a little bit ago up there in New York City, maybe they need that superstorm's eye to go over. Hey partner, you have a good night, and we'll just keep listening.
 
 [00:36:33] Art Bell:  
-All right, take care. Yeah, wipe out those over zealous capitalists, New Yorker. Oh my! It's still the city is electrifying. You know, maybe I'll put up some shots after a while of the skyline that we took from our room. It is incredible. But imagine that eating you know just a couple of eggs, a couple pieces of toast, a couple sausages, and 50 bucks for breakfast. Whoa! On our international line, you're on the air. Hello.
+All right, take care. Yeah, wipe out those over zealous capitalists in New York, huh? Oh my! It's still the city is electrifying. You know, maybe I'll put up some shots after a while of the skyline that we took from our room. It is incredible. But imagine that eating you know just a couple of eggs, a couple pieces of toast, a couple sausages, and 50 bucks for breakfast. Whoa! On our international line, you're on the air. Hello.
 
 [00:37:07] Caller 6:  
 Me?
@@ -311,7 +311,13 @@ No, I don't want to give away.
 Oh, I'm sorry. I beg your pardon. Okay, I beg. I didn't realize I would be giving something away. Okay.
 
 [00:38:00] Art Bell:  
-Yeah. Don't. Never give away parts of it.
+Yeah. Don't.
+
+[00:38:00] Caller 6:  
+What I want to quickly-
+
+[00:38:01] Art Bell:  
+Never give away parts of it.
 
 [00:38:02] Caller 6:  
 Never. Never. I don't go to a movie if it's started. No, I don't like to know anything. So I apologize. I, it was a trailer, so I kind of didn't think.

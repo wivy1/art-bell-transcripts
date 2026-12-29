@@ -50,10 +50,10 @@ I'm in Columbus, Georgia. So this is Stephen, your fireworks buddy. How you doin
 I'm well.
 
 [00:24:41] Caller 2 (Stephen):  
-Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And, Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley.
+Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And, Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley. Nowhere.
 
 [00:25:06] Art Bell:  
-No kidding, you are kidding. All right, nobody has said a word about humming bees until you.
+You're kidding. You're kidding. All right, nobody has said a word about humming bees until you.
 
 [00:25:12] Caller 2 (Stephen):  
 No, the hummingbirds,
@@ -62,7 +62,13 @@ No, the hummingbirds,
 Just hummingbirds. I am sorry, until you just mentioned. I've got bees on the mind here. Yeah, we also have hummingbirds. We also have hummingbirds here in Nevada. I've seen them every year, but now that you mention it, I haven't seen one yet this year. That's interesting.
 
 [00:25:28] Caller 2 (Stephen):  
-We were kind of worried with the cold fronts. Now we had a tornado here, an F3 tornado on March the 1st. Right. A lot of folks said they'd seen one or two prior to that, but I don't think they had much to do with it. But look here, I've got one of the sick cats, but my cat's going to make it.
+We were kind of worried with the cold fronts. Now we had a tornado here, an F3 tornado on March the 1st.
+
+[00:25:35] Art Bell:  
+Right.
+
+[00:25:35] Caller 2 (Stephen):  
+A lot of folks said they'd seen one or two prior to that, but I don't think they had much to do with it. But look here, I've got one of the sick cats, but my cat's going to make it.
 
 [00:25:46] Art Bell:  
 I'm so sorry.

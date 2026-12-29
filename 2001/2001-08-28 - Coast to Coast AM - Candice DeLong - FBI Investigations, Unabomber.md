@@ -1550,10 +1550,10 @@ What kind of gun is that? My God.
 That's a Glock.
 
 [01:26:53] Art Bell:  
-That's a Glock. Yeah, I thought it might be a Glock. That's my. That look,
+That's a Glock. Yeah, I thought it might be a Glock. That's my-
 
 [01:26:56] Candice DeLong:  
-However, that's what we call it. My son calls the DDS, the DeLong death stare. When he was young, I could control him in a restaurant, just glaring at him like that. It does. Actually, it still works. It comes in very handy in my personal life too.
+That look, however, that's what we call- my son calls the DDS, the DeLong death stare. When he was young, I could control him in a restaurant, just glaring at him like that. It does. Actually, it still works. It comes in very handy in my personal life too.
 
 [01:27:10] Art Bell:  
 It does look like a death stare. You're right, and I'm, you know, I'm sure they took this picture. That wasn't a standard FBI picture, of course. That was done for the book, right?
@@ -1679,10 +1679,10 @@ I tell you, the next day in one of the papers in Chicago, I went in the office a
 Yeah, was your picture there?
 
 [01:32:27] Candice DeLong:  
-No, no.
+No.
 
 [01:32:28] Art Bell:  
-How do you feel after all these years? I have no way of knowing all the cases you were on, but there must be somebody out there or some buddies who might wish you ill will.
+No. How do you feel after all these years? I have no way of knowing all the cases you were on, but there must be somebody out there or some buddies who might wish you ill will.
 
 [01:32:40] Candice DeLong:  
 Some of them have badges.
@@ -2282,10 +2282,16 @@ How could Bundy not have been classically mentally ill?
 Because well, in his day, he would have been diagnosed as psychopath, and that is a clinical term that has now evolved to the term evolved to sociopath, and now it's and then it evolved to antisocial personality disorder. Basically, that is a clinical term for a butthead. It's we call character disorder. It's just a yeah. Okay, I work with the mentally ill for 10 years. I mean, I work with people that literally heard voices in their head that told them they were evil and that they needed to eat flies because they were unworthy of food and they were very delusional.
 
 [02:02:05] Art Bell:  
-Psychotic, schizophrenic.
+Psychotic, schizophrenic, yeah.
 
 [02:02:07] Candice DeLong:  
-Yeah. Yes, but that's mental ill.
+Yes.
+
+[02:02:07] Art Bell:  
+But, but, but-
+
+[02:02:08] Candice DeLong:  
+Now that's mentally ill.
 
 [02:02:09] Art Bell:  
 Well, but so is a compulsion to kill. I mean, it's a mighty fine line, in a lot of ways, isn't it?

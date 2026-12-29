@@ -638,10 +638,22 @@ Wow.
 Now there are probably other because there's so many different anesthetics. There are probably other methods also, but this is one of them.
 
 [00:56:50] Art Bell:  
-And I would imagine a very effective way: no transmission, no pain. Period.
+And I would imagine a very effective way.
+
+[00:56:53] Joyce Hawkes:  
+Yeah.
+
+[00:56:53] Art Bell:  
+No transmission, no pain. Period.
 
 [00:56:55] Joyce Hawkes:  
-Right. It's like cutting a wire.
+Right.
+
+[00:56:57] Art Bell:  
+Huh.
+
+[00:56:58] Joyce Hawkes:  
+It's like cutting a wire.
 
 [00:57:00] Art Bell:  
 That's an awfully, incredibly fascinating field of study to walk away from.
@@ -656,7 +668,13 @@ That's, it's just really hard to believe. How old were you when you walked away?
 You know, I was in my late thirties.
 
 [00:57:26] Art Bell:  
-Late thirties. Yeah. So yeah, you would have been right at the height of your career.
+Late thirties.
+
+[00:57:27] Joyce Hawkes:  
+Yeah.
+
+[00:57:28] Art Bell:  
+So yeah, you would have been right at the height of your career.
 
 [00:57:31] Joyce Hawkes:  
 I was. I was, as I said, traveling internationally, giving papers. I was co-chairing symposia in the field that I was in, publishing a lot. Our lab was just cranking it out. We were having a great time.
@@ -830,7 +848,13 @@ And then just boom, inside.
 Inside, yeah.
 
 [01:09:42] Art Bell:  
-All right. So without the sensation of time passing and actual travel, just sort of a change. Okay.
+All right. So without the sensation of time passing and actual travel, just sort of
+
+[01:09:46] Joyce Hawkes:  
+Exactly.
+
+[01:09:47] Art Bell:  
+a change. Okay.
 
 [01:09:48] Joyce Hawkes:  
 Yeah.

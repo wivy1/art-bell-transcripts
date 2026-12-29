@@ -1190,7 +1190,13 @@ I was an air traffic controller for the U.S. Air Force at Lajes Field in the Azo
 Sir, is there? Excuse me. Is there anything recorded of this? Are there any records of all this that a person could get? freedom of information. Whatever.
 
 [02:26:18] Caller 13 (Stan):  
-I have no idea. I know they sent somebody in from the Pentagon to talk to all of us afterwards. Oh. If you can look up something called Operation Green Light.
+I have no idea. I know they sent somebody in from the Pentagon to talk to all of us afterwards.
+
+[02:26:23] Art Bell:  
+Oh.
+
+[02:26:25] Caller 13 (Stan):  
+If you can look up something called Operation Green Light.
 
 [02:26:31] Art Bell:  
 Green Light. All right. You said they sent somebody in to talk to you. What did that somebody say?

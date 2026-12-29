@@ -3279,7 +3279,13 @@ I know that's really odd too. I don't want to make a - start a rumor, but -
 Yes, you do. What you're doing? You're starting a rumor, the hot Earth theory.
 
 [02:17:44] Caller 25:  
-Yeah, it could be. Remember, a week or so ago, I heard someone else talking about something similar to this.
+Yeah, it could be.
+
+[02:17:46] Art Bell:  
+All right.
+
+[02:17:46] Caller 25:  
+Remember, a week or so ago, I heard someone else talking about something similar to this.
 
 [02:17:51] Art Bell:  
 Really?
@@ -3872,7 +3878,13 @@ Yeah, I was listening to the first two hours. That was delightfully off the wall
 You like that, huh?
 
 [02:46:23] Caller 33 (Todd):  
-Yeah, I really did. I have a kind of a clue. Hopefully, it'll be of some use to Madman Michael. An article in Scientific American many, many years ago, eight or nine, about phase conjugate light, and it involved putting a laser beam through a crystal, and then at right angles or at some angle, a virtual beam would emerge.
+Yeah, I really did. I have a kind of a clue. Hopefully, it'll be of some use to Madman Michael. An article in Scientific American many, many years ago, eight or nine, about phase conjugate light,
+
+[02:46:35] Art Bell:  
+Uh-huh.
+
+[02:46:36] Caller 33 (Todd):  
+And it involved putting a laser beam through a crystal, and then at right angles or at some angle, a virtual beam would emerge.
 
 [02:46:44] Art Bell:  
 Oh, well, listen- you're talking Star Wars technology here, I believe.
@@ -4421,7 +4433,13 @@ Oh, I like those.
 Okay, first off, whatever happened to that guy, I believe was in San Diego, who got, got verification from the government of some UFO activity that he was in the local news in San Diego, I believe.
 
 [03:07:43] Art Bell:  
-He's still filing Freedom of Information requests, as far as I know, and still getting responses. So that's all I know right now.
+He's still filing Freedom of Information requests, as far as I know,
+
+[03:07:47] Caller 39 (Nan):  
+Uh-huh.
+
+[03:07:48] Art Bell:  
+And still getting responses. So that's all I know right now.
 
 [03:07:51] Caller 39 (Nan):  
 Okay. Hey, you had a great program tonight, Art. Now the black helicopter story.
@@ -4574,7 +4592,13 @@ Yeah, yeah. $200 is a lot. Most of these people are returned from. I mean, they 
 Well, to twist an old phrase I've used in a commercial, you cannot buy a fine wool suit for $200 today.
 
 [03:11:22] Caller 40 (Sean):  
-That's true. I like that commercial. Things even such as they have rights to anything that is sent to them from a publisher. One guard found child pornography in somebody's locker. Took this away from him, and the warden said you will return this person's property because he received this.
+That's true. I like that commercial. Things even such as they have rights to anything that is sent to them from a publisher. One guard found child pornography in somebody's locker.
+
+[03:11:33] Art Bell:  
+Great.
+
+[03:11:33] Caller 40 (Sean):  
+Took this away from him, and the warden said you will return this person's property because he received this from the publisher.
 
 [03:11:39] Art Bell:  
 Had to give the child pornography back?

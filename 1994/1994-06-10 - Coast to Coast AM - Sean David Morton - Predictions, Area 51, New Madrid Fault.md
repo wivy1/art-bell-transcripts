@@ -2802,7 +2802,7 @@ Please, it's late.
 Okay, great. I've been up a long time. All right. If all religions, I mean, give an explanation for a beginning, I guess just to follow a spiritual guidance, then wouldn't you say that if you compare one with the other, that one would have to be a story, and the other would be a story or a myth, and the other would be a line of history or fact?
 
 [03:15:45] Sean David Morton:  
-I don't know if it's just late, but I'm not exactly sure. I understand.
+I don't know if it's just late, but I'm- I'm not exactly sure I understand.
 
 [03:15:50] Art Bell:  
 I'm not sure I do either. Try again, caller.

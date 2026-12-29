@@ -890,8 +890,8 @@ Yes, thank you for taking my call. Good morning. Oh, good morning, gentlemen. Co
 [02:15:10] Art Bell:  
 Okay, I was the one who said radical, just to make the point. Charles made the point that it could be any decision.
 
-[02:15:18] Caller 9 (Julia):  
-Okay, that we create another universe. We then are living in that split universe. Am I? Did I get that correct?
+[02:15:17] Caller 9 (Julia):  
+Decision. Okay, that we create another universe. We then are living in that split universe. Am I? Did I get that correct?
 
 [02:15:25] Charles Seife:  
 That's pretty much correct. Although we're not creating the universe, that universe already exists. That it's just stuck to our universe, and by making a measurement, making a decision, taking an action, it need not even be a decision. One of these cellophane universes splits off from the other, and in one universe there is a one copy of us, and another universe there's another copy of us. It's a really bizarre idea that there's many copies of us doing many different things at the same time.
