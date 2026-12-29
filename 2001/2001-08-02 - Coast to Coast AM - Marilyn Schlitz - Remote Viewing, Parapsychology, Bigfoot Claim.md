@@ -902,7 +902,13 @@ Yeah, yeah, that's I was thinking. Maybe being the zoo has a lot of animals, dif
 Yeah, all I can say is keep your eyes on the road, huh?
 
 [00:31:53] Caller 4:  
-How about it? Yeah, I'm driving a turnpike. I got to watch all that stuff. But great to hear you back again, Art.
+How about it? Yeah, I'm driving a turnpike. I got to watch all that stuff. But-
+
+[00:31:56] Art Bell:  
+Yes, you-
+
+[00:31:56] Caller 4:  
+Great to hear you back again, Art.
 
 [00:31:57] Art Bell:  
 All right, thank you very much, and take care. West of the Rockies, you're on the air. Good morning.
@@ -938,10 +944,10 @@ Yeah, they ran it through the Senate before Jeffords came in. That was the quali
 Wow. I see this top this hour's top story is the Patients' Bill of Rights being passed, but I had not seen the entire energy package had gone through.
 
 [00:32:45] Caller 5 (Tawasi):  
-I think that they might have to go through a review committee, but I'm pretty sure it went through the. Yeah,
+I think that they might have to go through a review committee, but I'm pretty sure it went through the-
 
 [00:32:51] Art Bell:  
-They'd have to reconcile the House and Senate version.
+Yeah, they'd have to reconcile the House and Senate version.
 
 [00:32:53] Caller 5 (Tawasi):  
 I'm pretty sure it went through the Senate already. I'm not. I'm not sure on the specifics on it, but man. It's pretty alarming. The whole 20-year plan for one power plant a week every week for 20 years.
@@ -2345,13 +2351,7 @@ If we could begin to create more positive memes, I think that could really help 
 Maybe we can do it. We just haven't tried yet.
 
 [02:03:46] Marilyn Schlitz:  
-Exactly.
-
-[02:03:46] Art Bell:  
-Yeah.
-
-[02:03:48] Marilyn Schlitz:  
-Who's to say we can't? Right?
+Exactly. Yeah, who's to say we can't? Right?
 
 [02:03:50] Art Bell:  
 Nobody at all. I'm leaning toward probably we can. I just don't know about the advisability of it. We need more people like you doing you know experiments at the micro level before we begin enlisting millions of people to try and do something that we don't know much about.
@@ -2456,10 +2456,22 @@ Good morning.
 Yes, sir.
 
 [02:10:19] Caller 10:  
-I'm from KSFO Country. San Francisco.
+I'm from KSFO Country.
+
+[02:10:21] Art Bell:  
+San Francisco.
+
+[02:10:22] Caller 10:  
+Here, San Francisco.
 
 [02:10:25] Art Bell:  
-Yes. Cat. Yes.
+Yes.
+
+[02:10:25] Caller 10:  
+Name's Cat.
+
+[02:10:26] Art Bell:  
+Yes.
 
 [02:10:29] Caller 10:  
 Question and after that a comment that the doctor might find fascinating to look at. Question is: since animals seem to be able to operate on ESP levels, what, pray tell, is the limbic or lower brain?

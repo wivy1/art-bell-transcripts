@@ -1586,13 +1586,13 @@ Hey, hey Gary, I've got this alien. I've got him in a freezer. Come on over.
 Right, and I, you know, at first he was more. I think he thought I was, you know, losing my mind, but I didn't really say that. I said something happened while I was in the woods, and Susie's dead. And he was concerned about my health because obviously I looked terrible, and I was still extremely sick. And we went down that path slowly about what had actually happened.
 
 [02:18:13] Art Bell:  
-You mean when he got there? You told him about all, right?
+You mean when he got there? You- you told him about all this?
 
-[02:18:15] Jonathan Reed:  
-Right.
+[02:18:14] Jonathan Reed:  
+Right. Right.
 
 [02:18:15] Art Bell:  
-Right. Meanwhile, the alien's in the freezer, right?
+Meanwhile, the alien's in the freezer, right?
 
 [02:18:17] Jonathan Reed:  
 Right.

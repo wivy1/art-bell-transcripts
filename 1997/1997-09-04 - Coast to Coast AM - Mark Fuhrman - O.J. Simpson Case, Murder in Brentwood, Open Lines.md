@@ -1418,10 +1418,10 @@ All right. Well, we'll leave it there. Obviously, it came from the screenplay. Y
 Oh, I mean, you look. You look at Brad Roberts. Brad Roberts is with me. Sees bloody fingerprint. Brad Roberts goes to Rockingham with me after I return to Bundy momentarily to inspect the one glove there. He goes back. He finds. I explain everything that had occurred at Rockingham. He looks into the Bronco, and now because the sun had come up, he finds blood in the Bronco. We call Phil Vannatter over to the Bronco. He sees it. Gets very excited. Brad Roberts finds the blood trail. I'm finding the blood trail. Brad Roberts, I find the blood in the foyer. Brad Roberts, I find the knife box upstairs by the bathtub. Brad Roberts, I see the black socks at the end of the bed at about 7:30, quarter to eight in the morning. Brad finds the black sweats in the washing machine. Brad Roberts finds a blood transfer on the maid's half bath, just feet from the washing machine.
 
 [02:32:38] Art Bell:  
-Is that right? Well, if all of that is true, how can a passionate and she certainly seemed passionate, Marcia Clark, not want to put Brad Roberts up there to back up every word you said? Well,
+Is that right? Well, if all of that is true, how can a passionate and she certainly seemed passionate, Marcia Clark, not want to put Brad Roberts up there to back up every word you said? I-
 
 [02:32:52] Mark Fuhrman:  
-I think I'll answer it with some questions. Did Phil Vannatter find the blood inside the Bronco? I'm going to tell you right now. I'm standing there when the blood's found. He did not. He found it before that, okay, that's fine. Kind of sounds like two independent observations and conclusions by two experienced veteran detectives is even more powerful than one, is it not? But the problem is, is once Brad Roberts and I have all this evidence that we found, they have no more thunder. Brad Roberts also talked to O.J. Simpson before anybody did, and he made statements about what's going on here. And Brad finally says, "Well, there's a blood trail leads from Bundy right up here." He starts hyperventilating and sweating and saying, "Oh man!" Just chanting it.
+Well, I think- I think I'll answer it with some questions. Did Phil Vannatter find the blood inside the Bronco? I'm going to tell you right now. I'm standing there when the blood's found. He did not. He found it before that, okay, that's fine. Kind of sounds like two independent observations and conclusions by two experienced veteran detectives is even more powerful than one, is it not? But the problem is, is once Brad Roberts and I have all this evidence that we found, they have no more thunder. Brad Roberts also talked to O.J. Simpson before anybody did, and he made statements about what's going on here. And Brad finally says, "Well, there's a blood trail leads from Bundy right up here." He starts hyperventilating and sweating and saying, "Oh man!" Just chanting it.
 
 [02:33:45] Art Bell:  
 Really.
@@ -2408,7 +2408,7 @@ Okay, you're- Okay, you're gay, right?
 Yes.
 
 [03:49:10] Art Bell:  
-You said so.
+You said- you said so.
 
 [03:49:10] Caller 16:  
 And I hate the word.
@@ -2420,7 +2420,7 @@ All right.
 I hate the word fag-
 
 [03:49:12] Art Bell:  
-All right, you hate the word faggot.
+All right, you hate- All right, you hate the word faggot.
 
 [03:49:14] Caller 16:  
 Yes, but-

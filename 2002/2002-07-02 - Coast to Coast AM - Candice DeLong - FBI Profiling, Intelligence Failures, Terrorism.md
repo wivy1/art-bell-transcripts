@@ -740,7 +740,19 @@ Okay.
 And yet, you know, it. Everyone's afraid of stepping on somebody's toes, and you know, I'm. I'm sorry. There probably are lots of decent people from some of these criteria countries that would be deprived of the fine, fine education that they could have received in America, if they were not from that country. But I'm sorry. That's just the way it goes sometimes.
 
 [01:16:09] Art Bell:  
-All right. Now I want to know this. I want to know these memos were out there. They were leaked in Phoenix. They were leaked. We understand in Minneapolis. Is it? I mean, is it the case that people at the special agent level or even agents in charge, they knew Pretty much, what was about to come down, or that something really heavy was going to come down, and one can only imagine. I mean, the FBI just doesn't leak stuff very often, and so you can only imagine how ultimately frustrated whoever it was who leaked this must have been, you know, in not getting their information heard, in not getting their warnings that they knew about heard to to go to the press. I mean, that would be a career-ending
+All right. Now I want to know this. I want to know these memos were out there. They were leaked in Phoenix. They were leaked. We understand in Minneapolis. Is it? I mean, is it the case that people at the special agent level or even agents in charge, they knew Pretty much, what was about to come down, or that something really heavy was going to come down, and one can only imagine. I mean, the FBI just doesn't leak stuff very often,
+
+[01:16:40] Candice DeLong:  
+Oh, no.
+
+[01:16:41] Art Bell:  
+And so you can only imagine how ultimately frustrated whoever it was who leaked this must have been,
+
+[01:16:49] Candice DeLong:  
+Mm-hmm.
+
+[01:16:49] Art Bell:  
+You know, in not getting their information heard, in not getting their warnings that they knew about heard to to go to the press. I mean, that would be a career-ending
 
 [01:16:58] Candice DeLong:  
 Absolutely

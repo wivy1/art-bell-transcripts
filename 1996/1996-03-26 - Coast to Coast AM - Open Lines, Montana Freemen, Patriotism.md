@@ -1287,10 +1287,22 @@ By the few in power. Yes.
 Yeah. Well, we are the guys who pick the people in power.
 
 [01:36:04] Caller 18 (Wayne):  
-No, not really. If we were people to pick, no,
+No, not really.
+
+[01:36:05] Art Bell:  
+Yes, really.
+
+[01:36:05] Caller 18 (Wayne):  
+If we were people that pick-
 
 [01:36:06] Art Bell:  
-Really, sir, really, we we are, we are, we vote the people in and out.
+No, really, sir, really, we- we are.
+
+[01:36:08] Caller 18 (Wayne):  
+If we-
+
+[01:36:08] Art Bell:  
+We are, we- we vote the people in and out.
 
 [01:36:11] Caller 18 (Wayne):  
 The good old boy system votes the people in and out.
@@ -1947,10 +1959,16 @@ Oh, I see.
 To put him on the ballot here, the party's name was the No Party.
 
 [02:04:47] Art Bell:  
-I've got you. I've got you. All right. So you went down to Dallas. You got disenchanted. Right.
+I've got you. I've got you. All right. So you went down to Dallas. You got disenchanted.
+
+[02:04:50] Caller 23:  
+Right.
+
+[02:04:51] Art Bell:  
+Uh-huh.
 
 [02:04:51] Caller 23:  
-Huh. Just totally let go of Mr. Perot. Now I received a very interesting letter for people to think that Mr. Perot was not going to be running or trying to make up his mind. It's a two paragraph letter for the validity. I could read it to her. I can paraphrase it. It came to me from the elections office of our state, at which a legal official for Mr. Perot had actually gone to our state, not to me, wanting to change the name of the No Party Party, in fact, to the Reform Party.
+Just totally let go of Mr. Perot. Now I received a very interesting letter for people to think that Mr. Perot was not going to be running or trying to make up his mind. It's a two paragraph letter for the validity. I could read it to her. I can paraphrase it. It came to me from the elections office of our state, at which a legal official for Mr. Perot had actually gone to our state, not to me, wanting to change the name of the No Party Party, in fact, to the Reform Party.
 
 [02:05:25] Art Bell:  
 Okay. And

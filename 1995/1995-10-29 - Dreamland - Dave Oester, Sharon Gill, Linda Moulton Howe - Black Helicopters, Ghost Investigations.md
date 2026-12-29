@@ -986,18 +986,16 @@ It's not something you forget.
 Oh no, I know. To me, it is a very serious subject, and I treat it seriously. A lot of people use this for a good laugh tagline at the end of a newscast or something. This is a very serious subject to me, as a matter of fact. All right, let's go back to the lines. East of the Rockies, you're on the air with Dave and Sharon. Hello.
 
 [01:12:00] Caller 3:  
-Hello, Art. Let me turn the radio down.
+Hello, Art. Let me turn the radio down. Here we go.
 
 [01:12:02] Art Bell:  
-Thank you. Do that.
+Thank you. Do that. Tell us where are you?
 
-Tell us where are you?
-
-[01:12:06] Caller 3:  
-Yes.
+[01:12:04] Caller 3:  
+Art, great show.
 
 [01:12:06] Art Bell:  
-Where are - where are you, sir?
+Yes. Where are - where are you, sir?
 
 [01:12:08] Caller 3:  
 I'm calling from Pennsylvania.

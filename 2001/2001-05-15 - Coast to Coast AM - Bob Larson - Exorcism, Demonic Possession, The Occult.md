@@ -1214,10 +1214,16 @@ No.
 The murder conviction. You don't. It's a big case. It's a big murder case. But Sante was probably as close to evil as you can imagine. She was a mother who brought her two sons up in a life of crime, grifting, and ultimately, in the case of one, murder. And they've been convicted of that murder now of a socialite.
 
 [01:41:07] Bob Larson:  
-Is this the mother? Oh yes, the mother and the son who killed the socialite.
+Is this the mother? Oh, oh yes, the mother and the son who killed the socialite.
 
 [01:41:10] Art Bell:  
-Ding ding ding! Right. Yes, right. All of a sudden, okay. Yes, I interviewed the brother, and he told me his mother, Sante, was in his eyes. If you've ever looked into the eyes of Charles Manson, there's really no question about what you see. You see evil, and he said that was in my mother's eyes as well, and still is, and in his opinion, always will be.
+Ding ding ding! Right.
+
+[01:41:12] Bob Larson:  
+Yes, right.
+
+[01:41:12] Art Bell:  
+All of a sudden, okay. Yes, I interviewed the brother, and he told me his mother, Sante, was in his eyes. If you've ever looked into the eyes of Charles Manson, there's really no question about what you see. You see evil, and he said that was in my mother's eyes as well, and still is, and in his opinion, always will be.
 
 [01:41:36] Bob Larson:  
 Well, he was looking at a demon. He wasn't just looking into his mother. He was looking into the soul of his mother, and he saw the demon in her soul. I wouldn't doubt that for a moment. That's what I see when I look at people. People say, "How do you know, Bob?" Because I will walk out into an audience of four or five hundred, maybe a thousand or two thousand people, and then I walk through the audience and I pick out the people that I've never seen before in my life, and you know, and I just know,

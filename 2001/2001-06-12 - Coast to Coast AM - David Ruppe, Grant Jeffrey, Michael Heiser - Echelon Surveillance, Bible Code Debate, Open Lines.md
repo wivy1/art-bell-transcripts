@@ -401,13 +401,25 @@ But they admit, you know, or at least U.S. government officials have admitted th
 So basically, they're saying we did it then, but we're not doing it now.
 
 [00:45:16] David Ruppe:  
+Right. Right.
+
+[00:45:18] Art Bell:  
+Mm-hmm.
+
+[00:45:19] David Ruppe:  
 Right.
 
-[00:45:17] Art Bell:  
-Uh huh. Right. Do you believe that?
+[00:45:20] Art Bell:  
+Do you believe that?
 
 [00:45:24] David Ruppe:  
-Well, you know, I haven't seen any evidence to the contrary. The tricky thing is that it's really darn hard to get evidence to the contrary. So you're left, you know, basically trusting them. You know, the one thing that might concern people is that there are, you know, serious people in Congress like Senator who was chair of the Senate Intelligence Committee, you know who was trying to get all of this guidance supposedly that the NSA had put out on you know where to draw the line about collecting intelligence on U.S. citizens and everything, and the NSA said that you know we'll look. You can't ask us for everything because you know I think they claimed executive privilege, but they didn't want to turn it over. So you know that may lead some people to conclude that well maybe they've got something to hide, maybe they've made some controversial calls in the past or you know whatever.
+Well, you know, I haven't seen any evidence to the contrary.
+
+[00:45:26] Art Bell:  
+Right.
+
+[00:45:26] David Ruppe:  
+The tricky thing is that it's really darn hard to get evidence to the contrary. So you're left, you know, basically trusting them. You know, the one thing that might concern people is that there are, you know, serious people in Congress like Senator who was chair of the Senate Intelligence Committee, you know who was trying to get all of this guidance supposedly that the NSA had put out on you know where to draw the line about collecting intelligence on U.S. citizens and everything, and the NSA said that you know we'll look. You can't ask us for everything because you know I think they claimed executive privilege, but they didn't want to turn it over. So you know that may lead some people to conclude that well maybe they've got something to hide, maybe they've made some controversial calls in the past or you know whatever.
 
 [00:46:20] Art Bell:  
 You may not know anything about this, but
@@ -452,13 +464,13 @@ And- and not only that, but we'd be attacking national security if we did that.
 I don't. I don't think they're arguing that. I mean.
 
 [00:47:30] Art Bell:  
-No, I'm arguing that. In other words, oh, oh, yeah, well,
+No, I'm arguing that. In other words-
 
-[00:47:32] David Ruppe:  
-I mean, you'd be
+[00:47:31] David Ruppe:  
+Oh, oh, oh, yeah, well, I mean, you'd be- you'd be making it more difficult.
 
 [00:47:32] Art Bell:  
-You'd be making it more difficult. It would so cripple their system that you could argue it would affect national security.
+It would so cripple- it would so cripple their system that you could argue it would affect national security.
 
 [00:47:38] David Ruppe:  
 Yeah, I guess did. I mean, I'm sure you know the bin Laden types of the world are probably encrypting and the other way of avoiding getting your messages intercepted is not to have them go go over commercial satellites in that way. Like the NSA complains now that a lot of the communications around the world are moving to fiber optic, and you know those don't go up through satellites; they go underground, I guess. And they do in cables. You know, so they have to find other ways to get to them, or maybe they can't get to them. You know, if it's in France, they can't go. You know, digging around, you know, to try to tap a fiber optic cable. So it's causing a problem for them, and it also, you know, dispels the idea that they can intercept everything around the world, which obviously, you know, they can't get to everything. But you know, they can't see those satellites.
@@ -503,10 +515,10 @@ Ah. Yeah. I found this one particularly interesting, but I have the ability, lik
 Well, that's kind of neat. So you can sometimes pick what you want and sort of submit it as, "Hey, is this interesting?"
 
 [00:50:10] David Ruppe:  
-Absolutely.
+Absolutely. Yeah.
 
-[00:50:10] Art Bell:  
-Yeah. Well, Echelon certainly is interesting, and I want to thank you for coming on tonight and talking about it. It's amazing, and I'm sure I'll get a lot of feedback, and so will you. It's David, are you?
+[00:50:12] Art Bell:  
+Well, Echelon certainly is interesting, and I want to thank you for coming on tonight and talking about it. It's amazing, and I'm sure I'll get a lot of feedback, and so will you. It's David, R-U-
 
 [00:50:23] David Ruppe:  
 You're welcome.
@@ -2419,10 +2431,16 @@ Four planet-sized comets. Planet-sized comets. Expect the first on the 27th of J
 Might I ask how you found these?
 
 [03:49:29] Caller 10 (Dan):  
-Crop circles, I decode crop circles. There was a colliding comet.
+From crop circles. I decode crop circles.
+
+[03:49:32] Art Bell:  
+Hmm.
+
+[03:49:33] Caller 10 (Dan):  
+There was a colliding comet crop circle.
 
 [03:49:34] Art Bell:  
-Crop circle? Yeah, you haven't actually seen the comets. In other words, you're not an astronomer.
+So you- you haven't actually- yeah, you haven't actually seen the comets. In other words, you're not an astronomer.
 
 [03:49:41] Caller 10 (Dan):  
 No, I'm a decoder.

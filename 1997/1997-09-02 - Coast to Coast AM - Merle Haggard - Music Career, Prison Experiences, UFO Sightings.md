@@ -2042,10 +2042,16 @@ Yes, yes. There's many authors I think that should be noted.
 What I'm saying is I think there's a lot of truth in it, and I think that it would be a perfect way for the lower power to try to confuse us on the issue as to whether who messed up on the family tree.
 
 [02:41:04] Caller 7:  
-Sure. Yes, I know the part you're alluding to. What do you think in particular about the last fourth of the book? It's the part I like best, and it's the life and teachings of Jesus, where the missing years of his life. That's it.
+Sure. Yes, I know the part you're alluding to. What do you think in particular about the last fourth of the book? It's the part I like best, and it's the life and teachings of Jesus, where the missing years of his life included.
 
-[02:41:17] Merle Haggard:  
-That's the part I find interesting. It's supposedly the only book containing the entire 33 years of Christ's life. Yes, and some of the things that he was that he did that is not recorded anywhere else claims to be in this book, and it makes it worth at least an opinion. You need to read and see if not some of the great philosophy found there is almost remarkable to the point of being from a Messiah's mouth.
+[02:41:16] Merle Haggard:  
+That's- that's the part I find interesting. It's supposedly the only book containing the entire 33 years of Christ's life.
+
+[02:41:27] Caller 7:  
+Yes.
+
+[02:41:28] Merle Haggard:  
+And some of the things that he was that he did that is not recorded anywhere else claims to be in this book, and it makes it worth at least an opinion. You need to read and see if not some of the great philosophy found there is almost remarkable to the point of being from a Messiah's mouth.
 
 [02:41:57] Caller 7:  
 Yes, I find it also a beautiful rendition in English language, but I agree there's some problematic parts in other places of the book. But again, many different authors.

@@ -704,10 +704,10 @@ We're going to see earth changes. And you know, a week later, Turkey was hit,
 Really hard. Yes.
 
 [01:29:31] Gordon-Michael Scallion:  
-Yeah.
+Yeah. So-
 
 [01:29:31] Art Bell:  
-So, oh, by the way, Gordon, I meant to mention, it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very, very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
+Oh, by the way, Gordon, I meant to mention, it went largely unnoticed. Well, no, it didn't. It was in the news. There was a seven point oh earthquake, very, very close to me, Gordon. It shook the you know what out of us here. I mean, it really scared us. That that was a big earthquake here in Provo, Nevada. It was out just out a little bit in the desert, and it scared me, but good.
 
 [01:29:59] Gordon-Michael Scallion:  
 Yeah, I. What one of the things I had said for '99 was that we would have to see a quake greater than seven in South America. Now there was a quake in Central America, Mexico, and then very shortly thereafter that quake hit you. But I haven't. I'm seeing more weather related changes than I'm seeing and and volcanic changes. Like I think I think next year is going to be the year of volcano.
@@ -764,7 +764,7 @@ Well, you know, probably nobody has had as much feedback on this type of work th
 Mm. Sure.
 
 [01:34:53] Gordon-Michael Scallion:  
-Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, "Well, I'll tell some of my closest friends," and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
+Total denial. The next phase was that you know you start having dreams and nightmares, and so you say, "Well, I'll tell some of my closest friends," and then you do that, and they react. In that case, not positively, so you withdraw again, and then the dreams and nightmares will continue, and then you you finally spread it out, and then all of a sudden, before you know it, the information is out there. Now, for myself, what I've done is I said, I believe that you know, there's no way to totally protect yourself from anything. I mean, you can be in the city like New York City tonight, you know, celebrating. You can be in a crowd and having a great time, and and somebody who you know who just like you know attack Harrison. You know, you just don't know what can happen.
 
 [01:35:45] Art Bell:  
 Yeah, here he was with giant fences and 24-hour day guards and all the rest of it, and it happened anyway.
@@ -1393,7 +1393,7 @@ Uh huh. Where-
 And-
 
 [02:43:23] Art Bell:  
-I'm sorry. Where in Israel are you?
+Where- I'm sorry. Where in Israel are you?
 
 [02:43:25] Caller 4:  
 I'm calling from a place called Beersheva, or on the maps you'll find it as Beersheba.
@@ -1789,13 +1789,13 @@ And that other thought today was we're all diverse, we're all different, but we'
 Did you see the Eiffel Tower?
 
 [03:01:40] Richard C. Hoagland:  
-Yes, with Barbara sitting in front of it. It was
+Yes, with Barbara sitting in front of it.
 
 [03:01:43] Art Bell:  
-Absolutely astounding. Yes,
+It was absolutely astounding.
 
-[03:01:46] Richard C. Hoagland:  
-Amazing. When you consider that that thing was supposed to come to the United States originally.
+[03:01:45] Richard C. Hoagland:  
+Yes. Amazing. When you consider that that thing was supposed to come to the United States originally.
 
 [03:01:52] Art Bell:  
 Oh, that's true, isn't it?
@@ -2025,10 +2025,10 @@ Nothing serious, nothing that would cause them to shut down. But I think a coupl
 [03:12:21] Caller 8 (David):  
 Interesting. Well, I'm about to get on a 747 headed for Detroit.
 
-[03:12:21] Art Bell:  
+[03:12:27] Art Bell:  
 Going to Detroit, huh?
 
-[03:12:21] Caller 8 (David):  
+[03:12:28] Caller 8 (David):  
 Yes, we came over here. I'm with the band Kansas, and we played on a military base on New Year's Eve.
 
 [03:12:33] Art Bell:  
@@ -4377,13 +4377,19 @@ Got it?
 Yeah.
 
 [04:33:24] Art Bell:  
-Yeah. Well.
+Yeah. Well?
 
-[04:33:24] Caller 32:  
+[04:33:25] Caller 32:  
 No, I have no idea.
 
 [04:33:26] Art Bell:  
-No idea. All right. Well, others will now have an idea, so they now have probably two, because a lot of other people will have that one. I mean, it wasn't that hard.
+No idea.
+
+[04:33:27] Caller 32:  
+None.
+
+[04:33:28] Art Bell:  
+All right. Well, others will now have an idea, so they now have probably two, because a lot of other people will have that one. I mean, it wasn't that hard.
 
 [04:33:36] Caller 32:  
 Today.

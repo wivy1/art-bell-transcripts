@@ -20,7 +20,25 @@ Great to have you back.
 Well, great to be back with you.
 
 [00:03:12] Art Bell:  
-It's the right time of year for stuff. I am. I really, I love Halloween. Brad, I don't know why, but yes, I do. I love. I guess I love to be scared. Yes. Why do people like to be scared, Brad? Any thoughts on that?
+It's the right time of year for stuff.
+
+[00:03:14] Brad Steiger:  
+Ah, yes.
+
+[00:03:16] Art Bell:  
+I really, I love Halloween.
+
+[00:03:19] Brad Steiger:  
+Mm-hmm.
+
+[00:03:20] Art Bell:  
+Brad, I don't know why, but yes, I do. I love. I guess I love to be scared.
+
+[00:03:25] Brad Steiger:  
+Yes.
+
+[00:03:26] Art Bell:  
+Why do people like to be scared, Brad? Any thoughts on that?
 
 [00:03:29] Brad Steiger:  
 Yeah, I have a lot of thoughts on that. I think it's an affirmation that they are alive. We are alive. If you're scared, if you're fearing, and the thing with ghost stories is, no matter how eerie and spooky they may be, they are an indicator that life goes on beyond the grave.
@@ -662,7 +680,13 @@ I have heard from her.
 You have? Okay, then you know. And I just, you know, there's something about it. And I'm not saying my sister's a fraud or anything. Oh no, no, no! It's just too much room for fraud. I mean, I could sit here right now, and I could put on a little act, and I could come up with some voice that sounded a little different, and I could start to say things, and I could be fraudulent. Right. Too easy. Too much of a chance for fraud. And yet, when I think about the way that book was written, it gives me exactly where all of it came from.
 
 [01:09:39] Brad Steiger:  
-Mm-hmm. Mm-hmm. Let me just put some of channeling into a little different perspective for my friend, has to do with shamanism. I think we all have shamanistic capacities. I think we all have the ability to channel, to reach our higher selves, and get information. But again, we have to test it, and it is one of the problems with channeling. And again, I have many dear, wonderful people who channel messages to me or for me, and I say, thank you very much, you know. But this maybe it isn't for me, you know. It's something that would even be contrary. This may have been for you, and it's the same way when you go on a vision quest. You may receive a vision that you are to share with the tribe, i.e., others in your community, or it may be a message strictly for you. So if you go on a vision quest and the higher self or the guide or the Great Spirit, whatever says you must eat whale blubber, that may not apply to anyone other than you. Maybe you, your system needs what is in that whale blubber for that moment. And I sound facetious, but I hope I'm making the point: is that so much of it is individualized and is not meant to be shared? And that's kind of the quarrel I have with just this generic blanket channeling. I think it is an aspect of shamanism. I think we all have that ability. We call it creativity, or we call it our own guidance, or we call it the answer to prayer.
+Mm-hmm. Mm-hmm. Let me just put some of channeling into a little different perspective for my friend, has to do with shamanism. I think we all have shamanistic capacities. I think we all have the ability to channel, to reach our higher selves, and get information.
+
+[01:09:57] Art Bell:  
+Hmm.
+
+[01:09:58] Brad Steiger:  
+But again, we have to test it, and it is one of the problems with channeling. And again, I have many dear, wonderful people who channel messages to me or for me, and I say, thank you very much, you know. But this maybe it isn't for me, you know. It's something that would even be contrary. This may have been for you, and it's the same way when you go on a vision quest. You may receive a vision that you are to share with the tribe, i.e., others in your community, or it may be a message strictly for you. So if you go on a vision quest and the higher self or the guide or the Great Spirit, whatever says you must eat whale blubber, that may not apply to anyone other than you. Maybe you, your system needs what is in that whale blubber for that moment. And I sound facetious, but I hope I'm making the point: is that so much of it is individualized and is not meant to be shared? And that's kind of the quarrel I have with just this generic blanket channeling. I think it is an aspect of shamanism. I think we all have that ability. We call it creativity, or we call it our own guidance, or we call it the answer to prayer.
 
 [01:11:22] Art Bell:  
 Well, of course, I want to believe, for probably egotistical reasons, that what's in that book came from me.
@@ -872,7 +896,13 @@ Yeah.
 I think so. I think that may be exactly the case. As you talk of this sort of thing, and you talk to a fundamentalist or a fundamentalist listens, it produces a kind of nervous reaction that, if allowed to continue, can turn into outright anger. You notice that?
 
 [01:38:54] Brad Steiger:  
-Well, I certainly thank the recent faxer for the kind words. One thing I never do, Art, is argue religion or politics, and I had practical experience with that. You see, in our family, we are split right down the middle: half are Protestant, half are Roman Catholic, half are Democrats, and half are Republicans. Now we've never had an argument at a family gathering because it's understood those are two topics that are never discussed.
+Well, I certainly thank the recent faxer for the kind words. One thing I never do, Art, is argue religion or politics, and I had practical experience with that. You see, in our family, we are split right down the middle: half are Protestant, half are Roman Catholic, half are Democrats, and half are Republicans.
+
+[01:39:17] Art Bell:  
+Oh boy.
+
+[01:39:18] Brad Steiger:  
+Now we've never had an argument at a family gathering because it's understood those are two topics that are never discussed.
 
 [01:39:27] Art Bell:  
 Objects, different reasons. It just seems to me that an awful lot of what's going on politically now is just flat American people, and there's a lot of people that agree with that. Let's take a few phone calls, and I've got a lot of other faxes. Just a lot of people want to talk to you.
@@ -1130,13 +1160,25 @@ Well, you know, Brad, these are civilizations, as you well know from having been
 Yeah, I think there was something about the focus of the Egyptians, the ancient Egyptians, on life after death. I suppose almost more than any other philosophy, our concepts of life after death are influenced by ancient Egyptians, in subtle ways that a lot of people just refuse to recognize. And I certainly, I remember when Joy proposed going to Egypt. My first reaction was, the Egypt I love is the Egypt that's no longer there. And it took some convincing on her part. And then after I got there, I thought, but that Egypt is still here. Yeah. It is still here. Time, space. There's something, Art. I know you and Ramona must have experienced this. There's a timelessness there.
 
 [02:01:18] Art Bell:  
-I know. The Egyptians were the first that we know of that appeared to understand something about an afterlife that we still have not grasped in modern times.
+I know. The Egyptians were the first that we know of that appeared to understand something about an afterlife
+
+[02:01:29] Brad Steiger:  
+Mm-hmm.
+
+[02:01:29] Art Bell:  
+That we still have not grasped in modern times.
 
 [02:01:31] Brad Steiger:  
+Right, right.
+
+[02:01:32] Art Bell:  
 No, there's no question about it.
 
+[02:01:33] Brad Steiger:  
+No question about it.
+
 [02:01:34] Art Bell:  
-No question about it. Okay, first-time caller line. You're on the air with Brad Steiger. Good morning.
+Okay, first-time caller line. You're on the air with Brad Steiger. Good morning.
 
 [02:01:39] Caller 3:  
 Howdy.
@@ -1394,7 +1436,19 @@ No. Now the things that I did recall, I had a near-death experience when I was 2
 So you were like in a corner of the room looking down.
 
 [02:12:16] Caller 4 (Jan):  
-Well, I say I was above and I was looking down. It was a real strange feeling, and I felt kind of silly about watching my body sort of flopping around, you know. That time, you know, I watched them do the code blue or whatever they do. They couldn't get my heart started. The anesthesiologist came in, said it was an allergic reaction to the muscle relaxant. You know, they put cause of death: allergic reaction to muscle relaxant. Allergic reaction to muscle relaxant. And that time when I and like you said, I was very calm. I had I understood completely I was dead, and I really had no fear. I was totally calm. I briefly felt regret that my young son would grow up without a mother. I felt sorry for my husband who was going to have to hear the bad news at the time, but other than that, I was really okay about it.
+Well, I say I was above and I was looking down. It was a real strange feeling, and I felt kind of silly about watching my body sort of flopping around, you know.
+
+[02:12:24] Brad Steiger:  
+Mm-hmm.
+
+[02:12:26] Caller 4 (Jan):  
+That time, you know, I watched them do the code blue or whatever they do. They couldn't get my heart started. The anesthesiologist came in, said it was an allergic reaction to the muscle relaxant. You know, they put cause of death: allergic reaction to muscle relaxant. Allergic reaction to muscle relaxant. And that time when I and like you said, I was very calm. I had I understood completely I was dead, and I really had no fear. I was totally calm. I briefly felt regret that my young son would grow up without a mother. I felt sorry for my husband who was going to have to hear the bad news
+
+[02:13:11] Brad Steiger:  
+Mm-hmm.
+
+[02:13:11] Caller 4 (Jan):  
+At the time, but other than that, I was really okay about it.
 
 [02:13:16] Brad Steiger:  
 Did you see a design, geometric or anything?
@@ -1904,10 +1958,10 @@ Oh, I'll tell you, there's no question about that. Dannion Brinkley is a living 
 This is Coast to Coast AM.
 
 [02:48:34] Art Bell:  
-That song that Ramona said is all hers probably all a lot of females. It is not for us to understand. We should remember that. Ah, love. Fools? I think not. Smart. All right, back to Brad Steiger and the stretch run. Brad, we've got a zillion people on the phone, of course.
+That song that Ramona said is all hers probably all a lot of females. It is not for us to understand. We should remember that. Ah, love. Fools? I think not. Smart. All right, back to Brad Steiger and the stretch run. Brad, we've got a zillion people on the phone, of course. So...
 
-[02:48:58] Brad Steiger:  
-So, well, I just wanted to say, kind of bring it back to how we began tonight when you asked, "What is the purpose and why do we enjoy being frightened and hearing these stories?" My younger daughter was, oh, probably nine when we moved into a country house that was really had the gamut of haunting phenomenon. Just before we bought the place, one of the relatives said, "Oh boy, this is perfect for you, Steiger, writing about ghosts, because you're moving into a haunted house. That was a nephew of the person whose house we had bought, and it truly was. My daughter, the nine-year-old, being the youngest, really took the brunt of the haunting. I mean, the poor child was terrified. She's 32 now, and last summer we were kind of talking about it again and getting her responses, and she said, "You know, Dad, it was horrible living through it, but she said, at the same time, it really proved to me that there's life after death, that there is an unseen world, and the questions that so many people ask themselves, you know, is there life after death? Do we go on? She says, I had answered for me in maybe a spooky and frightening way, but she says now that I'm older, I see it in a whole different picture. Is that that answered questions for me that some people will always be asking? So I think that's what all of these ghost stories to some people who look at it superficially really mean. They are truly some of them eerie, some of them spooky, some of them positive and affirming. They do give evidence that life goes on.
+[02:48:59] Brad Steiger:  
+Well, I just wanted to say, kind of bring it back to how we began tonight when you asked, "What is the purpose and why do we enjoy being frightened and hearing these stories?" My younger daughter was, oh, probably nine when we moved into a country house that was really had the gamut of haunting phenomenon. Just before we bought the place, one of the relatives said, "Oh boy, this is perfect for you, Steiger, writing about ghosts, because you're moving into a haunted house. That was a nephew of the person whose house we had bought, and it truly was. My daughter, the nine-year-old, being the youngest, really took the brunt of the haunting. I mean, the poor child was terrified. She's 32 now, and last summer we were kind of talking about it again and getting her responses, and she said, "You know, Dad, it was horrible living through it, but she said, at the same time, it really proved to me that there's life after death, that there is an unseen world, and the questions that so many people ask themselves, you know, is there life after death? Do we go on? She says, I had answered for me in maybe a spooky and frightening way, but she says now that I'm older, I see it in a whole different picture. Is that that answered questions for me that some people will always be asking? So I think that's what all of these ghost stories to some people who look at it superficially really mean. They are truly some of them eerie, some of them spooky, some of them positive and affirming. They do give evidence that life goes on.
 
 [02:50:56] Art Bell:  
 Well, yes, that's the larger picture.
