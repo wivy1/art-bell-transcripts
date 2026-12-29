@@ -1106,7 +1106,7 @@ Yeah.
 Oh, you are aware of them.
 
 [01:41:54] Donna Good Higbee:  
-Some of them. I have. I've got a report here. Of course, some of them use invisibility, and then I have one newsletter that came from Spain that said during the War of the Spanish Succession, 1700 to 1713, in the year of 1707, 4,000 soldiers of the Archduke of Austria disappeared without a trace by a brook in the Pyrenees.
+Some of them. Some of them. I have. I've got a report here. Of course, some of them use invisibility, and then I have one newsletter that came from Spain that said during the War of the Spanish Succession, 1700 to 1713, in the year of 1707, 4,000 soldiers of the Archduke of Austria disappeared without a trace by a brook in the Pyrenees.
 
 [01:42:19] Art Bell:  
 Wow.
@@ -1268,13 +1268,19 @@ Well, you realize now you're really brushing up against the whole non-locality t
 Ah, right. I know, but the thing is, if these, if the Schumann resonance is rising, and it is,
 
 [01:55:56] Art Bell:  
-But I'm talking about the DNA connection. That's both.
+But I'm talking about the DNA connection. That's-
 
-[01:55:59] Donna Good Higbee:  
-That's amazing.
+[01:55:58] Donna Good Higbee:  
+Oh, that's amazing.
 
 [01:56:01] Art Bell:  
-Well, yeah, it's amazing, all right. And as I say, it's brushing right up against another area being talked about right now, which is, well,
+Well, yeah, it's amazing, all right. And as I say, it's brushing right up against another area being talked about right now.
+
+[01:56:12] Donna Good Higbee:  
+Which is?
+
+[01:56:15] Art Bell:  
+Um, well-
 
 [01:56:19] Donna Good Higbee:  
 You mean just the whole evolution of people?

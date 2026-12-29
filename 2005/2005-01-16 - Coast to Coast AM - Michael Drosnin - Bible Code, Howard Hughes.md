@@ -908,7 +908,13 @@ It helped that I had once gone to jail rather than reveal a confidential source.
 That would help.
 
 [01:39:35] Michael Drosnin:  
-They knew they could trust me because I had shown myself trustworthy in a similar situation. But finally-
+They knew they could trust me because I had shown myself trustworthy in a similar situation.
+
+[01:39:45] Art Bell:  
+When-
+
+[01:39:45] Michael Drosnin:  
+And, but finally-
 
 [01:39:51] Art Bell:  
 They gave in.

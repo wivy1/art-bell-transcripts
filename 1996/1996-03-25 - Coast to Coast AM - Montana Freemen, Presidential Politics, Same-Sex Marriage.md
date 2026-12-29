@@ -1324,16 +1324,16 @@ Okay, I'm pretty versed in geology.
 Okay. So everything kind of evolves around one another, but neither of these things are the same. What do I want to say? The same, like the same sex. Okay, they are. They all have their part in life.
 
 [01:34:01] Caller 17 (Ansyn):  
-Well, ma'am, it's all life. Everything is life, and I don't want to get into the debate of life. What I'm trying to say is the. It always comes back to the Bible, and they continually say, and I hear this over and over tonight. God said there should be no same-sex marriages. God said this. Now, the fact is, none of us quite know exactly what God said. The only thing we know is what God put in each of our hearts, and I think that the one things that we can pretty much pick out of the Bible that work are the "Do unto others as you would have done to yourself." Don't judge. You know, basically, if God said anything, He said, "Don't be jerks to each other. Just love each other. Live and live the life I've given you. Don't try to crawl in everyone else's lives. Live your own and live it to the fullest." Now, you just can't go around saying that that God is going to strike these people down or that there's judgment. Don't even hope for that. Stay out of that because if there is a God, so help me if there is, and I hope He is everything you've said He is, He will catch the people that are coming up into heaven. That are all these little devout Christians that were like, "God, I was there. I stomped all those gays into the dirt and I told them not to live like this."
+Well, ma'am, it's all life. Everything is life, and I don't want to get into the debate of life. What I'm trying to say is the. It always comes back to the Bible, and they continually say, and I hear this over and over tonight. God said there should be no same-sex marriages. God said this. Now, the fact is, none of us quite know exactly what God said. The only thing we know is what God put in each of our hearts, and I think that the one things that we can pretty much pick out of the Bible that work are the "Do unto others as you would have done to yourself." Don't judge. You know, basically, if God said anything, He said, "Don't be jerks to each other. Just love each other. Live and live the life I've given you. Don't try to crawl in everyone else's lives. Live your own and live it to the fullest." Now, you just can't go around saying that that God is going to strike these people down or that there's judgment. Don't even hope for that. Stay out of that because if there is a God, so help me if there is, and I hope He is everything you've said He is, He will catch the people that are coming up into heaven. That are all these little devout Christians that were like, "God, I was there. I stomped all those gays into the dirt and I told them not to live like this, and
 
 [01:35:13] Art Bell:  
 All right, listen, you two, hold it.
 
-[01:35:14] Caller 17 (Ansyn):  
-They
+[01:35:13] Caller 17 (Ansyn):  
+I ruined their lives and I said they couldn't have marriages." And you know what?
 
-[01:35:16] Art Bell:  
-Hold it! Hold it! Hold it! We're out of time here at the bottom of the hour. Do you both want to hold on?
+[01:35:15] Art Bell:  
+Hold it! Hold it, you two! Hold it! Hold it! We're out of time here at the bottom of the hour. Do you both want to hold on?
 
 [01:35:20] Caller 17 (Ansyn):  
 Oh yeah!
@@ -2428,10 +2428,16 @@ Okay. What about all the heterosexuals that get married and have children that r
 What About them? I guess I don't understand.
 
 [02:13:06] Art Bell:  
-Well, I'm going with your premise here. Right. And I'm asking, what about the heterosexual couple that raises a child that turns out to kill others or do something awful? If if
+Well, I'm going with your premise here.
+
+[02:13:08] Caller 26 (Tim):  
+Right.
+
+[02:13:08] Art Bell:  
+And I'm asking, what about the heterosexual couple that raises a child that turns out to kill others or do something awful? If if
 
 [02:13:20] Caller 26 (Tim):  
-I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I guess I don't see the point there. I don't.
+Yeah, I don't, I don't think, I don't think anybody's raising the child to I mean intentionally to kill somebody. If I mean if you can obviously show that I guess I don't see the point there. I don't.
 
 [02:13:32] Art Bell:  
 Well, all right. Listen, I've got to run. I'm sorry, but the point I think I do see. At least I saw your premise, and you just couldn't figure out a way to answer what I said. You were suggesting that the burden of proof be on those who raise a child, and I was saying, well then, okay, fine. What about the heterosexuals who raise a child that doesn't turn out well? What should happen to them? We'll be back.

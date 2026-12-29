@@ -920,7 +920,13 @@ Well, let's finish with what we've got.
 All right. Well, so the men in black were in. They're still interested in it, or the military still interested, because back I guess as soon as the last five or six years, they were talking to some of the people that went on, went to the media, or were online talking about it. I talked to Ed Pearce, the guy that made that video, the news anchor. He said he hadn't seen anything weird or had anybody come up to him. So I don't know if it's just certain people or whatnot. But somebody was impersonating me and my best friend. I don't know who, and they were calls of military base, Hill Air Force Base, was calling me and asking me questions. I don't know what that had to do with anything, but it's weird.
 
 [01:28:31] Art Bell:  
-All right. Pat sent me a message here that says the kid that it be you is backing into the most interesting material. It's getting better. At first, I thought he was just reading Wikipedia. Now it's like, oh, and I've got a physical sample of some unknown material. Wow. Yeah. So, what have you done with this material? Have you had it tested?
+All right. Pat sent me a message here that says the kid that it be you is backing into the most interesting material. It's getting better. At first, I thought he was just reading Wikipedia. Now it's like, oh, and I've got a physical sample of some unknown material. Wow.
+
+[01:28:50] Jeremy Meador:  
+Yeah.
+
+[01:28:51] Art Bell:  
+So, what have you done with this material? Have you had it tested?
 
 [01:28:59] Jeremy Meador:  
 I haven't brought it to a laboratory because they want a lot of money to. They want $1,000, I was told by some of the geologists that work for. It's called the Robinson Mine, which is that big copper mine I was telling you about. I guess they employ 500 employees in the Ely area, and most a lot of them are geologists. We talked to three geologists from the mine. They gave the same kind of testing they do on the rocks at the mine. They were scratching it with knives, looking at the color, holding up to different types of charts and things. They said that it's the closest thing that it's related to is hematite, but I guess they said that it's not exactly like hematite, but that's what it's similar to. That's one rock sample. The other one that I don't have in my possession, I was shown twice. Well, this sample, it was yellow, almost like a bumblebee color. Well, this sample it was yellow, almost like a bumblebee color, like what you picture a bumble like yellow.
@@ -992,7 +998,13 @@ Nobody's drawn anything. Nobody. Every time I usually ask if I could have them d
 Yeah, I do understand that people are very reluctant to talk about this kind of thing, and for probably pretty good reason. But gosh, it just begs to have more investigation. I guess you haven't you've been doggedly pursuing it, right?
 
 [01:38:08] Jeremy Meador:  
-Oh yeah, I pretty much eat, sleep, and breathe eating for the most part. Yes. What else am I going to say? I found the story to be really interesting. I'm kind of surprised that nobody else has really found anything. Found anything like nearly what I found? I don't know. I don't know exactly. No, I don't know if very many people haven't tried to find it, or if they just looked for that one specific time frame in August or what the deal is.
+Oh yeah, I pretty much eat, sleep, and breathe Ely for the most part.
+
+[01:38:13] Art Bell:  
+Really?
+
+[01:38:15] Jeremy Meador:  
+Yes. What else was I gonna say? I found the story to be really interesting. I'm kind of surprised that nobody else has really found anything. Found anything like nearly what I found? I don't know. I don't know exactly. No, I don't know if very many people haven't tried to find it, or if they just looked for that one specific time frame in August or what the deal is.
 
 [01:38:40] Art Bell:  
 One, you said in August.

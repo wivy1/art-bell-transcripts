@@ -982,11 +982,11 @@ Okay, Moira, what is your view, your personal take on Gordon-Michael Scallion?
 [01:23:57] Moira Timms:  
 I think Gordon is extremely sincere. I believe he really does it. Home. He's very honest about his track record and how he arrived at his visions. He has batteries of people working for him to ground the information with the scientific record. You know, like he had a vision about crust slippage somewhere or tectonic upheaval.
 
-[01:24:16] Art Bell:  
-Oh yeah.
+[01:24:15] Art Bell:  
+Oh yeah. Oh yes.
 
 [01:24:16] Moira Timms:  
-Oh yeah. What is the geological record saying? So I feel he's about as responsible as you can get.
+What is the geological record saying? So I feel he's about as responsible as you can get.
 
 [01:24:20] Art Bell:  
 As responsible as you can get. Yes. When he says something like, "Watch Etna, and watch Vesuvius, and if you see either one of them heating up, that will be the beginning of the the severe cycle of the major earth changes that are coming." Have you heard him say that?

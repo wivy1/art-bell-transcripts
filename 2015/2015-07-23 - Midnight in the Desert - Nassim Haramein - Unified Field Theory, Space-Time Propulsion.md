@@ -261,7 +261,13 @@ Yes. Yeah, absolutely. We you can find it on our site, or you can find it on the
 Way to go!
 
 [00:40:54] Nassim Haramein:  
-And it is, you know, it is unconventional, of course. Yes. However, a lot of evidence is emerging that supports this view, and you know, the math is the math is the math, and when it does good prediction, I'll give you another idea. Is that you know, in some two decades or more of string theory trying to be pushed forward to unify physics,
+And it is, you know, it is unconventional, of course.
+
+[00:41:00] Art Bell:  
+Yes.
+
+[00:41:01] Nassim Haramein:  
+However, a lot of evidence is emerging that supports this view, and you know, the math is the math is the math, and when it does good prediction, I'll give you another idea. Is that you know, in some two decades or more of string theory trying to be pushed forward to unify physics,
 
 [00:41:26] Art Bell:  
 Yes,
@@ -1439,13 +1445,13 @@ Very good. Absolutely, it does do that. It does predict that this kind of stuff 
 Yes,
 
 [02:24:15] Nassim Haramein:  
-You know, and all these things, remote healing, all this stuff, it starts to make sense.
+You know, and all these things, remote healing, all this stuff, it starts to make sense in a connected universe.
 
 [02:24:22] Art Bell:  
-It starts to connect the dots.
+It starts to connect the dots. It connects the dots.
 
 [02:24:24] Nassim Haramein:  
-It connects the dots. That's right. Exactly.
+That's right. Exactly.
 
 [02:24:26] Art Bell:  
 Mike, does that answer it?

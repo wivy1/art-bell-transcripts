@@ -643,10 +643,10 @@ Yes.
 What do you think, Jim, that we've got that we're not telling the world about? I live near, you know, the Test Site, Area 51, Dreamland. What do you think we've got that we're not telling we have?
 
 [00:55:49] Jim Forbes:  
-In terms of hitting the asteroid, or-
+In terms of hitting the asteroid, or just in general?
 
 [00:55:51] Art Bell:  
-No? Well, in terms of technology generally, do we have anti-gravity? Do you think?
+No, well, in terms of technology generally, do we have anti-gravity? Do you think?
 
 [00:56:01] Jim Forbes:  
 You know, I struggle with that, Art. I've thought of it often. I think the technology that we do have is far beyond what our common knowledge is. I think it needs to be. I think it stands to reason it is.
@@ -1083,7 +1083,13 @@ As I mentioned earlier, a lot of them had to do with the straight science of NAS
 Yeah. What do you know about the chupacabra?
 
 [01:19:20] Jim Forbes:  
-I, you know, I produced the story on the chupacabra for Extra as well. Oh. I probably know no more than anybody else. The reported sightings, certainly the reported death and bloodlessness of the various animals.
+I, you know, I produced the story on the chupacabra for Extra as well.
+
+[01:19:24] Art Bell:  
+Oh.
+
+[01:19:24] Jim Forbes:  
+I probably know no more than anybody else. The reported sightings, certainly the reported death and bloodlessness of the various animals.
 
 [01:19:40] Art Bell:  
 Where did you go to follow that story? Did you go to Mexico?
@@ -1353,7 +1359,7 @@ What is the general consensus around Strange Universe that UFOs are what?
 I think we reflect the general population. I think we reflect all ends of the spectrum on that, from absolute believers to skeptics, and that's the beauty of the show. Again, is the balance that it's point-counterpoint. That sounds familiar, doesn't it, Art?
 
 [01:35:42] Art Bell:  
-Yes, yes, yes, yes, yes.
+Yes, yes, yes, yes, yes. Yes.
 
 [01:35:46] Jim Forbes:  
 That's an inside joke for you. And you know, as I said, Stacy Gualandi absolutely sighted something that was unidentified. It was flying, and it was an object. There's no-I don't think there's much doubt that there are UFOs. The question is, you know, what is the origin? What is the nature of them? That green flash of light, and the reason I asked Mike that question, it was a similar phenomenon over the West Coast in the fall.

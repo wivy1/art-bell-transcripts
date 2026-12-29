@@ -4406,10 +4406,10 @@ Oh, you've got documentation.
 Yeah, and I have photos in the book too.
 
 [02:37:52] Art Bell:  
-Yeah. Okay. First-time caller line. You're on the air with Dallas Thompson. Hello.
+Yeah. Okay. First-time caller line. You're on the air with Dallas Thompson. Hello. Hello.
 
 [02:37:56] Caller 19:  
-Hello. Yeah.
+Yeah.
 
 [02:37:58] Art Bell:  
 Yes. Turn your radio off and proceed, sir. Where are you?

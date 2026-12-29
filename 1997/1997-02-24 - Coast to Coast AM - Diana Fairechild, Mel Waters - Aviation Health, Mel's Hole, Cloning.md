@@ -3778,10 +3778,10 @@ Now that is interesting. So you've heard the legend of the hole.
 Yeah, I have.
 
 [03:23:09] Art Bell:  
-Oh, now see that that adds a little bit of credibility to what he said. Now
+Oh, now see that that adds a little bit of credibility to what he said.
 
 [03:23:13] Caller 39 (Jeremy):  
-that guy that called in about the call in the newspaper.
+Now that guy that called in about the call in the newspaper.
 
 [03:23:15] Art Bell:  
 Yeah.

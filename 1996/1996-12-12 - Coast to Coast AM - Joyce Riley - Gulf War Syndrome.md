@@ -513,10 +513,34 @@ Have you been on the doxycycline?
 No, they didn't give it to me. Give me just regular penicillin.
 
 [01:09:54] Joyce Riley:  
-Well, penicillin. Now, let me first of all here give the disclaimer. I am not a physician, and I am not practicing medicine. But I want to share with you all, since you're not hearing it from any other area, the fact that if you have the true Gulf War illness with the weaponized mycoplasma, the mycoplasma incognitus, penicillin will make you worse. It does not treat the disease. Okay. Now, the VA has been made aware of this, but they are continuing to deny the use of doxycycline. Huh. First of all, about I'd say 70% of all the medical records are now missing. We pretty well know why. Secondly, did you say you were at the LAVA?
+Well, penicillin. Now, let me first of all here give the disclaimer. I am not a physician, and I am not practicing medicine. But I want to share with you all, since you're not hearing it from any other area, the fact that if you have the true Gulf War illness with the weaponized mycoplasma, the mycoplasma incognitus, penicillin will make you worse. It does not treat the disease.
+
+[01:10:13] Caller 1 (Jim):  
+Okay.
+
+[01:10:13] Joyce Riley:  
+Now, the VA has been made aware of this, but they are continuing to deny the use of doxycycline.
+
+[01:10:21] Caller 1 (Jim):  
+Uh-huh.
+
+[01:10:22] Joyce Riley:  
+First of all, about I'd say 70% of all the medical records are now missing.
+
+[01:10:26] Caller 1 (Jim):  
+Uh-huh.
+
+[01:10:27] Joyce Riley:  
+We pretty well know why. Secondly, did you say you were at the L.A. VA?
 
 [01:10:33] Caller 1 (Jim):  
-Yes. Okay. Actually, I'm still on active duty. I was going to active duty doctors, and the one doctor that I was going to, who was kind of in charge of the, there was quite a few people that were sick in my group, and he was kind of in charge of it. And he was apparently on the board in Washington, and what he had told us is that he'd pretty much made it known. Yeah, we know that you were exposed. We're not exactly sure what it is, and it doesn't really matter. We're just going to treat it with a bunch of antibiotics and try and kill it.
+Yes.
+
+[01:10:34] Joyce Riley:  
+Okay.
+
+[01:10:34] Caller 1 (Jim):  
+Actually, I'm still on active duty. I was going to active duty doctors, and the one doctor that I was going to, who was kind of in charge of the, there was quite a few people that were sick in my group, and he was kind of in charge of it. And he was apparently on the board in Washington, and what he had told us is that he'd pretty much made it known. Yeah, we know that you were exposed. We're not exactly sure what it is, and it doesn't really matter. We're just going to treat it with a bunch of antibiotics and try and kill it.
 
 [01:11:00] Joyce Riley:  
 Well, the doxycycline is the effective agent for the mycoplasma. Okay. So I'll simply say that, and you may have to go to a private doctor to get that because DOD facilities are not allowed to use doxycycline right now. But please contact me. I'd like to give you the video. It's free of charge to Gulf War veterans. I'd like to get you the document package and the information that we have on the doxycycline to provide for you.

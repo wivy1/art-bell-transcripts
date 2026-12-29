@@ -1304,7 +1304,7 @@ Let me do all that again for the audience. The books are available at 1-800-243-
 I believe it is. Yes.
 
 [01:51:00] Art Bell:  
-It is.
+It is. Good.
 
 [01:51:00] Gregg Braden:  
 I know there are operators there right now.
@@ -1562,13 +1562,13 @@ And I agree a hundred percent with what this gentleman's saying. Art, when I was
 This is from Seattle, Washington. Jason says, "I'm curious about the effects of magnetic field depletion. Get this one, Gregg, on global weapons systems. Do we have to worry about EM interference in electronic systems?
 
 [02:10:16] Gregg Braden:  
-Is that a great question, Art?
+Isn't that a great question, Art?
 
 [02:10:17] Art Bell:  
 Is our national defense at risk? Yes, it is a great question, and it's got a fairly obvious answer.
 
 [02:10:23] Gregg Braden:  
-Well, the new weapons systems, EMF weapons, HAARP, all of those things, excuse me, are based on two things. They're based on the pulse of the Earth in the past. It's been at 7.8 hertz, which has changed. And the reason I'm not all that concerned about HAARP right now is because it's being focused on the ionosphere, which is held in place by the magnetic fields of the Earth. And if you we have any ham radio,
+Well, Art, the new weapons systems, EMF weapons, HAARP, all of those things, excuse me, are based on two things. They're based on the pulse of the Earth in the past. It's been at 7.8 hertz, which has changed. And the reason I'm not all that concerned about HAARP right now is because it's being focused on the ionosphere, which is held in place by the magnetic fields of the Earth. And if you we have any ham radio,
 
 [02:10:53] Art Bell:  
 I'm a ham.

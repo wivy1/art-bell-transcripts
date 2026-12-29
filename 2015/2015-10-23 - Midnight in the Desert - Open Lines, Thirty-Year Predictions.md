@@ -755,7 +755,7 @@ I'm outside a train station waiting for my friend.
 I'd love to hear a Japanese train come in. No problem.
 
 [00:53:11] Caller 9 (Michelle):  
-Okay. Well, you might get the chance. So I actually called you a little bit ago, and then had to hang up because my train came in.
+Okay. Well, you might get the chance. So I actually called you a little bit ago, and then had to hang up because my train came in, so-
 
 [00:53:22] Art Bell:  
 I see. Well, I'm still waiting for my train.
@@ -1465,10 +1465,10 @@ Of course, it makes sense. Yes.
 Yeah.
 
 [01:25:51] Art Bell:  
-Yeah.
+Yes.
 
-[01:25:52] Caller 17 (Lino):  
-That's why I hear things. I know where I can sense where I'm at. I know I'm in a different place.
+[01:25:51] Caller 17 (Lino):  
+Yeah. That's why I hear things. I know where I can sense where I'm at. I know I'm in a different place.
 
 [01:25:57] Art Bell:  
 Wow.

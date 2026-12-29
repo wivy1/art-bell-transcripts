@@ -998,7 +998,13 @@ Actually, it's not going to be the optimum material, and here's why: an exhauste
 That's wild. I didn't know that. Okay, so then what would be more likely and available?
 
 [01:16:37] Charles Shults III:  
-The most available things that would be the hottest are the things that burn out the fastest. It would have to be manufactured hours or just bare days before it was used, and that would mean you'd have to have a reactor available for that. Instead, what you would settle for is the mid-range materials that could be extracted from a rod, but it'd be a very dirty, dangerous process. Fortunately, this works to our favor. So the most destructive material that they would use would be exactly the toughest stuff for them to extract from a used fuel rod. Other alternatives would be from exhausted medical devices. There are many machines used in medical treatment, of for instance, cancer radiation treatment that use isotopes that have moderate lifespans and fairly heavy output. Recycled medical machinery, I think, would be a real problem. I know there has recently been a real crackdown on what happens to these older machines.
+The most available things that would be the hottest are the things that burn out the fastest. It would have to be manufactured hours or just bare days before it was used.
+
+[01:16:46] Art Bell:  
+Huh.
+
+[01:16:46] Charles Shults III:  
+And that would mean you'd have to have a reactor available for that. Instead, what you would settle for is the mid-range materials that could be extracted from a rod, but it'd be a very dirty, dangerous process. Fortunately, this works to our favor. So the most destructive material that they would use would be exactly the toughest stuff for them to extract from a used fuel rod. Other alternatives would be from exhausted medical devices. There are many machines used in medical treatment, of for instance, cancer radiation treatment that use isotopes that have moderate lifespans and fairly heavy output. Recycled medical machinery, I think, would be a real problem. I know there has recently been a real crackdown on what happens to these older machines.
 
 [01:17:30] Art Bell:  
 All right, I think though the governments of the world are trying to get the word out that a dirty bomb, awful as it would sound, wouldn't be as bad casualty death wise as many other things. Is that true?

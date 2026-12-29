@@ -1300,7 +1300,13 @@ Yeah, but-
 But it- it-
 
 [01:55:08] Art Bell:  
-But but but I of course I haven't seen the photographs, the pictures of what was done to the Lexus. You have. What does it look like?
+But but but I of course I haven't seen the photographs, the pictures of what was done to the Lexus. You have.
+
+[01:55:15] Caller 14:  
+Mm-hmm.
+
+[01:55:16] Art Bell:  
+What does it look like?
 
 [01:55:17] Caller 14:  
 Just like some scratch marks. It doesn't look all that deep, and then there was a piece that came off.
@@ -3434,10 +3440,10 @@ I mean, this thing is a monster. I've flown KC-135s. I've seen B-52s. A B-52. Yo
 In Oregon.
 
 [03:30:10] Art Bell:  
-Yeah. Yeah. Well,
+Yeah. Yeah.
 
 [03:30:11] Caller 42 (Victoria):  
-I guess they were hiking, but I can't remember the whole thing. So.
+Well, I guess they were hiking, but I can't remember the whole thing. So.
 
 [03:30:15] Art Bell:  
 I could understand a World War vintage a World War II vintage aircraft going down and not being found for some time certainly.

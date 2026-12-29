@@ -1175,7 +1175,13 @@ It's a long time, you know. But let's think about it this way too. Let's think a
 No question about it.
 
 [01:13:36] Alan Mesher:  
-No question about it. So think of ourselves as being in a balloon, and we're in the middle of the balloon, and this balloon is this membrane all around us, and it's protecting us. And that balloon has been very strong. Yes. And the distance between the edge of the membrane, or the surface, and where we are in the middle of that balloon is a lot of space in there, so we've been very protected. But I believe that the air is going out of the balloon a little bit, and we're not as safe as we once were. I mean, we could be hit by bacterial warfare, germ warfare, very easily.
+No question about it. So think of ourselves as being in a balloon, and we're in the middle of the balloon, and this balloon is this membrane all around us, and it's protecting us. And that balloon has been very strong.
+
+[01:13:48] Art Bell:  
+Yes.
+
+[01:13:48] Alan Mesher:  
+And the distance between the edge of the membrane, or the surface, and where we are in the middle of that balloon is a lot of space in there, so we've been very protected. But I believe that the air is going out of the balloon a little bit, and we're not as safe as we once were. I mean, we could be hit by bacterial warfare, germ warfare, very easily.
 
 [01:14:06] Art Bell:  
 Oh yes.
@@ -1607,7 +1613,7 @@ This is usually the end, you know. And she was starting a course of chemotherapy
 Right.
 
 [01:41:28] Alan Mesher:  
-And we started working, and I probably worked on her five, six, seven times. And what the results of that were that, number one, going through the chemotherapy was much easier. She was able to endure it much more. You know, you just- it was just easier. It didn't just destroy her. And she was a very sensitive and fairly frail woman, so that that was fairly amazing. But what also happened is that there were some tests that they do for the kind of cancer she had, ovarian cancer, that- I forget the name of it, but her testing levels had been exceedingly high. Like she was up about 64 to 66 when she first came in to see me. I think we did two sessions, and she went in for her first chemo session. Then after the chemo session, they ran that test to find out what the numbers were, and it had decreased by half. The doctor wasn't shocked because he had never seen this. I mean, this was- how could this be? It was this chemotherapy.
+And we started working, and I probably worked on her five, six, seven times. And what the results of that were that, number one, going through the chemotherapy was much easier. She was able to endure it much more. You know, you just- it was just easier. It didn't just destroy her. And she was a very sensitive and fairly frail woman, so that that was fairly amazing. But what also happened is that there were some tests that they do for the kind of cancer she had, ovarian cancer, that- I forget the name of it, but her testing levels had been exceedingly high. Like she was up about 64 to 66 when she first came in to see me. I think we did two sessions, and she went in for her first chemo session. Then after the chemo session, they ran that test to find out what the numbers were, and it had decreased by half. The doctor was in shock because he had never seen this. I mean, this was- how could this be? It was this chemotherapy.
 
 [01:42:24] Art Bell:  
 All right, Alan. Where does the power to physically heal in the way you do come from? Where do you believe the power comes from?
@@ -1862,7 +1868,13 @@ Oh, sure.
 Yeah.
 
 [01:56:45] Art Bell:  
-I'm sure it is. Oh, it is. But, if you were to counsel them in spiritual matters, what makes you think their path in Hollywood would be an easier one than the path they've chosen?
+I'm sure it is.
+
+[01:56:46] Alan Mesher:  
+Oh, it is.
+
+[01:56:46] Art Bell:  
+But, if you were to counsel them in spiritual matters, what makes you think their path in Hollywood would be an easier one than the path they've chosen?
 
 [01:57:02] Alan Mesher:  
 Well, you know, I have had a lot of those people. I've had a number of people that are very well known come to me, and you know, in the Hollywood set, very big people.
@@ -2468,7 +2480,13 @@ No, no, wait a minute.
 No, no-
 
 [02:20:04] Art Bell:  
-Wait. Wait. Go ahead. Wait. I'm going to assume you've got it. Don't give me the old story of "go up against Merck." You don't do that. You go to Merck and you make a deal with Merck.
+Wait. Wait.
+
+[02:20:05] Caller 5 (Mickey):  
+Go ahead.
+
+[02:20:05] Art Bell:  
+Wait. I'm going to assume you've got it. Don't give me the old story of "go up against Merck." You don't do that. You go to Merck and you make a deal with Merck.
 
 [02:20:15] Caller 5 (Mickey):  
 No, no, wrong old buckler. We've been there, done that.
@@ -2915,7 +2933,13 @@ Another thing, this business of the Granite Starship.
 Yes.
 
 [02:36:19] Caller 10 (Cap):  
-That was quite fascinating. Yes. That it overlapped with something that has been haunting me for a long time. Had to do with something that I kept coming up with time and time and time again, never worked on.
+That was quite fascinating.
+
+[02:36:21] Art Bell:  
+Yes.
+
+[02:36:21] Caller 10 (Cap):  
+That it overlapped with something that has been haunting me for a long time. Had to do with something that I kept coming up with time and time and time again, never worked on.
 
 [02:36:35] Art Bell:  
 What's that?
@@ -3323,7 +3347,13 @@ Well, they are. When you look at what Earthling man's government has done for th
 But you know why we're doing it? Now, I listened very carefully. Linda Moulton Howe did an exquisite report on it, and the answer is they do it because of economics. Because-
 
 [02:49:24] Caller 15:  
-Right, and that's the whole thing. In nature, there are certain ones that have natural resistance to that disease. Why not help those individuals become many? But human government's got to go and destroy everything in its sight. That's right. That's why the cancer of human government must be removed from the planet.
+Right, and that's the whole thing. In nature, there are certain ones that have natural resistance to that disease. Why not help those individuals become many? But human government's got to go and destroy everything in its sight.
+
+[02:49:40] Art Bell:  
+That's right.
+
+[02:49:40] Caller 15:  
+That's why the cancer of human government must be removed from the planet.
 
 [02:49:45] Art Bell:  
 You think that all of human government is a cancer, and that all of government should be removed?

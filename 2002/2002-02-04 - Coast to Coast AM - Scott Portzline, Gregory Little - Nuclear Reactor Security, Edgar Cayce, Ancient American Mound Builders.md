@@ -600,11 +600,11 @@ Is there any ever? Is there any indication? This might be way too specific. That
 [00:40:59] Gregory Little:  
 Well, benefited from well, yeah, lithic technology, the making of weapons. Absolutely.
 
-[00:41:04] Art Bell:  
-Okay. That's one thing.
+[00:41:06] Art Bell:  
+Okay.
 
 [00:41:07] Gregory Little:  
-I mean, the discovery of certain kinds of weapons. Sure, we copy that stuff. I think a lot of our modern, some of the I call it modern, but some of the irrigation techniques that we use today, some of the like the aqueducts of Rome and so on, we have borrowed a lot of that from these lost, literally long disappeared, advanced ancient civilizations. We have copied a lot of this, but beyond that, we've taken some of their philosophy. I don't think we've learned anything that that changes us deeply, you know, like right and wrong and about destruction. Well, I don't think we learn those lessons.
+That's, that's one thing. I mean, the discovery of certain kinds of weapons. Sure, we copy that stuff. I think a lot of our modern, some of the I call it modern, but some of the irrigation techniques that we use today, some of the like the aqueducts of Rome and so on, we have borrowed a lot of that from these lost, literally long disappeared, advanced ancient civilizations. We have copied a lot of this, but beyond that, we've taken some of their philosophy. I don't think we've learned anything that that changes us deeply, you know, like right and wrong and about destruction. Well, I don't think we learn those lessons.
 
 [00:41:46] Art Bell:  
 Right and wrong probably never have changed. I would just make that guess.
@@ -1363,7 +1363,13 @@ All right. Actually, let me continue that. Did you happen to hear the interview 
 No, I did not.
 
 [01:23:02] Art Bell:  
-No? No. Sorry. Pam, she was on Friday, and we repeated the show, and Pam Reynolds had an aneurysm in her brain. 48 Hours covered it, and you know it was going to blow up, you know, as an aneurysm does. Boom, and you're dead, right?
+No?
+
+[01:23:02] Gregory Little:  
+No. Sorry.
+
+[01:23:03] Art Bell:  
+Um, Pam, she was on Friday, and we repeated the show, and Pam Reynolds had an aneurysm in her brain. 48 Hours covered it, and you know it was going to blow up, you know, as an aneurysm does. Boom, and you're dead, right?
 
 [01:23:21] Gregory Little:  
 Right.

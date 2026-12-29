@@ -971,10 +971,16 @@ Yes.
 And since we have things happening at nano speeds, in principle, this I don't think is likely, fortunately, but in principle, it could be not just a matter of hours, but days or something within certainly within your lifetime. It'd be a big problem. Now, maybe we can put some kind of nano fence around it. Who knows? But something that if we ever get close to it, I do think that that research will have to be prohibited. It's so big and the downside's so large that it warrants even prior restraint in publishing.
 
 [01:39:39] Art Bell:  
-Wow, that's a big issue. So you have your limits too.
+Wow. So-
+
+[01:39:41] Bart Kosko:  
+That's a big if.
+
+[01:39:42] Art Bell:  
+So you have your limits too.
 
 [01:39:43] Bart Kosko:  
-Sure. I think government serves a purpose for certain kinds of public goods, like public safety here or national defense. And you're really talking about something like that at that point.
+Sure. I don't- I think, you know, government serves a purpose for certain kinds of public goods, like public safety here or national defense. And you're really talking about something like that at that point.
 
 [01:39:58] Art Bell:  
 Well, true. Of course, it would be irresistible for our government. It would be irresistible, I suppose, for any government. But here's something I worry about. You know, what that would be true, truly, the ability to instantly, more or less, destroy ourselves as though we never were here. Right. And you know, they've been looking for alien civilizations for a long time now with SETI, and they're getting a little nervous, and they're beginning to say, "Well, you know, what if we don't find one in about fifty years, we're going to have to make some harsh remarks about the possibility of there being any life out there." And isn't it possible? I mean, just possible that any life form will eventually achieve perhaps the gray goo breakthrough point, and that's it for them. I mean, so no wonder we're not hearing from anybody. They all destroy themselves.

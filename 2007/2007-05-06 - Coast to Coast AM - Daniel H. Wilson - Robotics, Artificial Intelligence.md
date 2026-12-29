@@ -1250,10 +1250,10 @@ Yeah, these social robots.
 Yeah, these cute little things.
 
 [01:55:17] Daniel H. Wilson:  
-The thing is that everybody, if it looks at you and it squeaks and it sounds, I mean, you just project on it and you say, "This thing loves me." The same thing you would say to your cat. Would your cat eat your corpse if you passed away in your house, yes, does it love you? Everybody says yes, of course. You know, it doesn't really. Sorry, that's an awful example. It doesn't really matter, though. People project onto their animals and onto their robots equally.
+The thing is that everybody, if it looks at you and it squeaks and it sounds, I mean, you just project on it and you say, "This thing loves me." The same thing you would say to your cat. Would your cat eat your corpse if you passed away in your house, yes, does it love you? Everybody says yes, of course. You know, it doesn't really. Sorry, that's an awful example. It doesn't really matter, though. People project onto their animals and onto their robots equally. So, it doesn't matter-
 
-[01:55:43] Art Bell:  
-So, yes, I guess that's true. I, but a cat, it, well, it does love you.
+[01:55:44] Art Bell:  
+Yes, I guess that's true. I, but a cat, it, well, it does love you.
 
 [01:55:56] Daniel H. Wilson:  
 Yeah, it appears to.
@@ -1262,7 +1262,13 @@ Yeah, it appears to.
 I jump out to it does. I think it's got. Do you have cats?
 
 [01:56:06] Daniel H. Wilson:  
-Yeah, I do. I've had a cat for a long time.
+Yeah, I do.
+
+[01:56:07] Art Bell:  
+You do.
+
+[01:56:07] Daniel H. Wilson:  
+I've had a cat for a long time.
 
 [01:56:10] Art Bell:  
 Okay, they do seem to love you. They do seem to have an emotional range that's quite amazing. They have jealousy.

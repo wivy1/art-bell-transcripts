@@ -32,7 +32,13 @@ My God, that's 10 years now. To be fair, we have seen each other since.
 Yes.
 
 [00:14:32] Art Bell:  
-Right. Yes. And I guess we can tell everybody about that later, but so it hasn't been ten years. I mean, but ten years since the air. My goodness gracious. Okay.
+Right.
+
+[00:14:33] Linda Moulton Howe:  
+Yes.
+
+[00:14:33] Art Bell:  
+And I guess we can tell everybody about that later, but so it hasn't been ten years. I mean, but ten years since the air. My goodness gracious. Okay.
 
 [00:14:44] Linda Moulton Howe:  
 From the broadcast, and hopefully, what we have worked on together, we can do in another Dark Matter at some point here in the upcoming future.

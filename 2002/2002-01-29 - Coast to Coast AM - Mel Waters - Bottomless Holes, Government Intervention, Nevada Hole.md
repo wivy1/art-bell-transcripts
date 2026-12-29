@@ -1109,10 +1109,22 @@ That's a lot of money.
 And you know, I had agreed for them to let me relocate in Australia, a place that I love and actually wish I can go back to, but that's neither here nor there.
 
 [01:01:06] Art Bell:  
-Well, you did in fact go to Australia because I had a couple of emails from you. Oh yeah, when you were there,
+Well, you did in fact go to Australia because I had a couple of emails from you
+
+[01:01:09] Mel Waters:  
+Yeah, oh yeah.
+
+[01:01:09] Art Bell:  
+when you were, when you were there.
 
 [01:01:11] Mel Waters:  
-I would contact you from time to time there just to let you know I was okay.
+I would, I would contact you from time to time there
+
+[01:01:13] Art Bell:  
+Yeah.
+
+[01:01:13] Mel Waters:  
+just to let you know I was okay.
 
 [01:01:15] Art Bell:  
 And you were in Australia. Oh, I know that's true. So you had taken the money, and I figured you were probably sipping martinis in some nice Aussie outback location with lots of nice young-
@@ -1211,7 +1223,13 @@ No, no, no. This was the millennium. I mean, you know, zero, zero.
 Uh huh.
 
 [01:06:28] Mel Waters:  
-You know, I was in the USA, and I thought we'd just kind of exactly actually would have been a boring interview. It would have just been oh how life was good in Australia and how wonderful things were. Yeah. Blah blah. But everybody would know hey Mel's alive, he's doing okay. Basically, at that point, I was helping my nephew move from Tacoma to Olympia, and I would on during the day, before the interview.
+You know, I was in the USA, and I thought we'd just kind of exactly actually would have been a boring interview. It would have just been oh how life was good in Australia and how wonderful things were.
+
+[01:06:38] Art Bell:  
+Yeah.
+
+[01:06:38] Mel Waters:  
+Blah blah blah. But everybody would know hey Mel's alive, he's doing okay. Basically, at that point, I was helping my nephew move from Tacoma to Olympia, and I would on during the day, before the interview.
 
 [01:06:56] Art Bell:  
 Right.
@@ -1283,7 +1301,13 @@ The majority of it, but right after that, then I tried to access my money. My mo
 Oh my god!
 
 [01:09:53] Mel Waters:  
-Everyone was given a severance check because I had various students and various people working for me there. Because you know I'm not a veterinarian or anything like that. So again, you can go through money, quite a bit of money there. Oh yes. I was glad to do it. I was glad to do it. So there I am, you know, lying in basically lying in the gutter, no teeth. My, you know, I could still see the tape on my arms where they had taped down an IV or some sort of thing to it. So I was out of it for the longest time, and I contacted my nephew, and he managed to get me a bus ticket back north.
+Everyone was given a severance check because I had various students and various people working for me there. Because you know I'm not a veterinarian or anything like that. So again, you can go through money, quite, quite a bit of money there.
+
+[01:10:05] Art Bell:  
+Oh yes.
+
+[01:10:06] Mel Waters:  
+I was glad to do it. I was glad to do it. So there I am, you know, lying in basically lying in the gutter, no teeth. My, you know, I could still see the tape on my arms where they had taped down an IV or some sort of thing to it. So I was out of it for the longest time, and I contacted my nephew, and he managed to get me a bus ticket back north.
 
 [01:10:32] Art Bell:  
 Brother, talk about going from being a hole baron to-
@@ -1520,10 +1544,22 @@ Well, you know, it's strange that you would mention all of this now. I remember 
 No, because I didn't know the significance of it. I just looked at it as a couple of old silver dimes.
 
 [01:18:26] Art Bell:  
-So now suddenly you relate it back to the hole in the property. Exactly, I see. Exactly.
+So now suddenly you relate it back to the hole in the property.
+
+[01:18:29] Mel Waters:  
+Exactly.
+
+[01:18:30] Art Bell:  
+I see.
+
+[01:18:31] Mel Waters:  
+Exactly. So I got,
+
+[01:18:32] Art Bell:  
+I see.
 
 [01:18:32] Mel Waters:  
-So I got this, you know. So that kind of explains why the buckle would be taken from me.
+I got this, you know. So that kind of explains why the buckle would be taken from me.
 
 [01:18:39] Art Bell:  
 I suppose so. It might be proof of something other than who knows what.

@@ -593,10 +593,10 @@ Oh boy, there are all sorts of things going on, aren't I? It I don't believe sin
 I do.
 
 [00:47:51] Peter Davenport:  
-Then we started talking about the events over Arkansas, and pieces are slowly but surely falling in place, thanks to all the reports that are coming in, thanks to the fine work that Al Collier and Nancy Talbott are doing. Nancy, out of Boston, I failed to mention her and her work last time I was on. But they're doing some fine research, and they're going to. They are now having analyzed the strange powder that allegedly was found in some of the craters at the burn site. I guess in the vicinity of Scott or England, Arkansas, which are both east and southeast a little. A
+Then we started talking about the events over Arkansas, and pieces are slowly but surely falling in place, thanks to all the reports that are coming in, thanks to the fine work that Al Collier and Nancy Talbott are doing. Nancy, out of Boston, I failed to mention her and her work last time I was on. But they're doing some fine research, and they're going to. They are now having analyzed the strange powder that allegedly was found in some of the craters at the burn site. I guess in the vicinity of Scott or England, Arkansas, which are both east and southeast of Little Rock.
 
 [00:48:27] Art Bell:  
-White, a white powdery substance.
+A white, a white powdery substance.
 
 [00:48:29] Peter Davenport:  
 Yep, and there was also some kind of. They called it magenta powder. I don't know much about colors. I presume magenta is close to purple. What the nature of that was, I don't know, but as a consequence of the program we did last week with that delightful young gal whose name was Jane on the radio, and Al Collier. We have gotten a gob of reports from people from Oklahoma, from Kansas, from Missouri, from Southwest Arkansas, and just today we got a report from a gentleman who is in Memphis. In fact, if we have time before the bottom of the hour, I'd like to play his the cut I got with this guy. He got a good look at the object at 8:45 or 8:46 that Thursday night. This is just two weeks ago, the 9th of March again, and he asserts, and he had a very good look at this object, that the object he saw slowed down and then momentarily dimmed, and then it brightened up considerably, to brighter than it had been when he first saw it, and it accelerated to the north. And we now have evidence that there were at least four, and I'm beginning to think now perhaps five aerial events between 8 p.m. that Thursday night and 11:45. 8:26 seen from Derby. I may have erred on the time when I reported that last week. It was 8:26, not 8:46, I believe. Then 8:46, 20 minutes later, 10 o'clock, and 11:45. To the best of my, and also we just got a fascinating written report from a couple. They live just 4 miles south of the Missouri border, who were standing outside looking at the night sky, at about seven minutes past ten, and the whole area lit up, much the way Jane described it last week. It turned silver, not green. The trees weren't green, they were silver. Wow. That is bright light.
@@ -1349,7 +1349,13 @@ Vlad the Impaler.
 Right, and from there, a lot of superstition, and you know, even people that took information from the Bible, saying that you know, actually in those days, that they considered these beings to be demons. This is just a specific name for a demon, but it starts as something real, and then falls into legend, and then when people start to strongly believe in these things, well, then that opens up a door because there's beings out there waiting for an avenue in which to come in
 
 [01:46:32] Art Bell:  
-And so voila, the monster from the id creates the reality.
+And so voila, the-
+
+[01:46:33] John Milor:  
+And assume a role.
+
+[01:46:34] Art Bell:  
+The monster from the id creates the reality.
 
 [01:46:37] John Milor:  
 Right. In and of itself, it's not real, but there's beings out there ready to assume that identity.
@@ -2207,10 +2213,16 @@ Self awareness.
 Self awareness. That's right.
 
 [02:35:53] John Milor:  
-Yes, I have a chapter devoted to artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system. Yeah. In order to integrate people into this
+Yes, I have a chapter devoted to artificial intelligence, and when you read in Revelation 13:11-18, you find this beast, this being, whatever it is, evil, demands of humanity to create another being that is a sentient life form. So you're talking about a living being that is alive, that is man-made. To me, that is artificial intelligence. And what does this being do as soon as it is in place? It establishes world dominating power, establishes a global economic system, something that I think the internet is geared right up for, and then there's a mark that it establishes like a global tracking system.
 
-[02:36:49] Art Bell:  
-Coming up on that now, you know.
+[02:36:48] Art Bell:  
+Yes.
+
+[02:36:48] John Milor:  
+In order to integrate people into this new-
+
+[02:36:50] Art Bell:  
+We're coming up on that now, you know.
 
 [02:36:51] John Milor:  
 Mm-hmm. Into this new consciousness, I believe that mark will be revolutionary computer technology.

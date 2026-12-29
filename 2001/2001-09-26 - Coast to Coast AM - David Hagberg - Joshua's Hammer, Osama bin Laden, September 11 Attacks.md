@@ -28,10 +28,16 @@ Hi, Tom.
 Yeah, I work nights every other week, so I get to listen to you all night every other week for the last six months.
 
 [00:14:39] Art Bell:  
-Yes, sir. Hey, that's good. That's good, actually, because I've been here about every other week.
+Yes, sir.
 
-[00:14:44] Caller 1 (Tom):  
-That's right. I think I missed about every other one of those two lately.
+[00:14:40] Caller 1 (Tom):  
+Hey, I just had to call.
+
+[00:14:41] Art Bell:  
+That's good. That's good, actually, because I've been here about every other week.
+
+[00:14:45] Caller 1 (Tom):  
+That's about right. I think I missed about every other one of those too lately.
 
 [00:14:49] Art Bell:  
 Anyway, what's up?

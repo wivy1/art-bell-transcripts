@@ -434,7 +434,13 @@ No, I'm not interested. I am absolutely not interested in it. I, you know, I am 
 All right. Have you, when after the suicides at Rancho Santa Fe, did you review any of the material from the Heaven's Gate website or any of the material about what these people believed?
 
 [00:45:06] Elizabeth Clare Prophet:  
-I peripherally looked at it, turned it over to my staff who deals with these kinds of matters that have to do with touchy subjects that would reflect on us and so forth. Sure. They do a really excellent job. I have a department, a PR department, devoted to it. Otherwise, you know, I could be called away every single day because of something somebody said in the newspaper.
+I peripherally looked at it, turned it over to my staff who deals with these kinds of matters that have to do with touchy subjects that would reflect on us and so forth.
+
+[00:45:17] Art Bell:  
+Sure.
+
+[00:45:17] Elizabeth Clare Prophet:  
+And they do a really excellent job. I have a department, a PR department, devoted to it. Otherwise, you know, I could be called away every single day because of something somebody said in the newspaper.
 
 [00:45:29] Art Bell:  
 Sure.
@@ -905,7 +911,13 @@ Well, I have no desire to be angry with people whatsoever. I have no desire to a
 I can tell that. I meant when they come at you that way.
 
 [01:22:55] Elizabeth Clare Prophet:  
-When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset. Yes. And only they can change their mindset. I pray for them that through the Holy Spirit maybe they may become liberated, and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
+When they come at me that way, I just listen to what they have to say, and I don't try to change their minds because most people come with a mindset.
+
+[01:23:05] Art Bell:  
+Yes.
+
+[01:23:05] Elizabeth Clare Prophet:  
+And only they can change their mindset. I pray for them that through the Holy Spirit maybe they may become liberated, and truly not have this burden where they feel they have to argue religion. I think it's a sin against Jesus Christ to argue religion.
 
 [01:23:22] Art Bell:  
 I do too, Elizabeth. We're at the top of an hour. Can you spend one more?
@@ -1487,7 +1499,13 @@ Right.
 Saturday and Sunday, and that's 45 a day and 75 for the weekend, 50% off to students. April 19 and April 20, Sheraton Gateway Airport, Century Boulevard, and that's in Los Angeles for the weekend seminar. San Francisco was a weekend seminar, May 3rd and May 4th, Practical Art of Living a Spiritual Life, and then June 7 and June 8, Crown Plaza, Seattle downtown. We also have events happening happening at Cal State University Long Beach on April 15th and Thursday the 17th in Los Angeles at UCLA, and that's $7 admission fee for the evening for students and professors and whoever else wants to come.
 
 [01:57:58] Art Bell:  
-All right, and your book *Reincarnation: The Missing Link in Christianity* is available Barnes and Noble, just about every place across the country. Is that right? All right, it has been a pleasure having you on. I really want to thank you and let us do it again someday.
+All right, and your book *Reincarnation: The Missing Link in Christianity* is available Barnes and Noble, just about every place across the country. Is that right?
+
+[01:58:07] Elizabeth Clare Prophet:  
+That is right.
+
+[01:58:08] Art Bell:  
+All right, it has been a pleasure having you on. I really want to thank you and let us do it again someday.
 
 [01:58:13] Elizabeth Clare Prophet:  
 We look forward to it.

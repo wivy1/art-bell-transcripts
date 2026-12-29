@@ -52,7 +52,7 @@ Hi.
 Hi.
 
 [00:24:11] Caller 1:  
-I don't have any strong views on the war in Iraq and Afghanistan, but I did hear Pat Buchanan express some real solid common sense views on the war this morning on Meet the Press. Meet the Press. It's a pretty good show, and other similar talking head shows, just like it, do a pretty good job of spreading some information. I don't see them as any hard hitting purveyors of propaganda or right-wing extremism. But I was thinking of how you spoke about
+I don't have any strong views on the war in Iraq and Afghanistan, but I did hear Pat Buchanan express some real solid common sense views on the war this morning on Meet the Press. Meet the Press. It's a pretty good show, and other similar talking head shows, just like it, do a pretty good job of spreading some information. I don't see them as any hard hitting purveyors of propaganda or right-wing extremism. But I was thinking of how you spoke in depth about
 
 [00:24:39] Art Bell:  
 Some people think of Mister Buchanan as that right-wing extremism you were talking about, though.
@@ -232,16 +232,16 @@ Still walking? Are you still working out with that faulty Glock of yours?
 Of course. Yes. One who owns guns has to keep proficient with them, doesn't one?
 
 [00:35:15] Caller 5 (Ben):  
-Yes. Well, you know, if that veteran from Vietnam got in there, he probably wouldn't get to keep it.
-
-[00:35:24] Art Bell:  
-He's
-
-[00:35:24] Caller 5 (Ben):  
-Pretty anti in that respect.
+Yes. Well, you know, if that veteran from Vietnam got in there, he probably wouldn't get to keep it. He's pretty anti in that respect.
 
 [00:35:26] Art Bell:  
-Yeah, I know. You think so, huh? Have you heard him make statements indicating that he would confiscate weapons?
+Yeah.
+
+[00:35:27] Caller 5 (Ben):  
+And I know you're-
+
+[00:35:27] Art Bell:  
+You think so, huh? Have you heard him make statements indicating that he would confiscate weapons?
 
 [00:35:33] Caller 5 (Ben):  
 Well, he's voted on. There's not a gun control bill that he hasn't backed and voted on.
@@ -1495,10 +1495,16 @@ I'm in southern Manitoba, Canada. This is Margaret.
 Okay, Margaret. Welcome. What's up?
 
 [02:43:00] Caller 12 (Margaret):  
-Well, I had an experience with telepathy. I met this person actually hiding in my house. This is about seven years ago that I found them, and it was a young person, and he was using. He started using telepathy to communicate with me, and it was perfectly clear for a while, and then it was just after I started to realize this person was involved in crime and criminal activity. I was, you know, I was blocking it out, and it was
+Well, I had an experience with telepathy. I met this person actually hiding in my house. This is about seven years ago that I found them, and it was a young person, and he was using. He started using telepathy to communicate with me, and it was perfectly clear for a while, and then it was just after I started to realize this person was involved in crime and criminal activity. I was, you know, I was blocking it out, and it was clear.
 
 [02:43:26] Art Bell:  
-This person. I'm curious. I'm curious. Wait a minute. Hold on a sec. I'm curious. This person was living in your house for how long?
+This person. I'm curious.
+
+[02:43:27] Caller 12 (Margaret):  
+Anyway, the question is-
+
+[02:43:28] Art Bell:  
+I'm curious. Wait a minute. Hold on a sec. I'm curious. This person was living in your house for how long?
 
 [02:43:34] Caller 12 (Margaret):  
 Well, I found out later that he had been hiding there since June of 1992. Oh.

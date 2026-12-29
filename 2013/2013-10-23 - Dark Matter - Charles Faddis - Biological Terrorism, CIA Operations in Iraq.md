@@ -35,13 +35,19 @@ So, I mean, my job was to recruit spies, run spies, conduct covert operations, c
 Holy smokes! I have always, all my life, wanted to interview somebody like yourself. Are there questions that you cannot answer?
 
 [00:19:02] Charles Faddis:  
-I guarantee you, there are questions I cannot answer, but that doesn't mean you can't ask
+I guarantee you, there are questions I cannot answer, but that doesn't mean you can't ask them.
 
-[00:19:08] Art Bell:  
-Them. Could you list a few?
+[00:19:10] Art Bell:  
+Could you list a few?
 
 [00:19:13] Charles Faddis:  
-Well, that doesn't seem fair. Wait, I can start by saying that's one of the questions I can't answer.
+Well, that doesn't seem fair. Wait, I can start by-
+
+[00:19:15] Art Bell:  
+I know.
+
+[00:19:16] Charles Faddis:  
+I can start by saying that's one of the questions I can't answer.
 
 [00:19:20] Art Bell:  
 Fine, fine, fine. You were involved in some incredible work. I mean, I can't even imagine what it was like to go into Iraq, and we'll get that first. Though I want to talk about your book. I guess when you retire from the CIA, you live on whatever you get from the CIA, and if you did retire after twenty or however you, how many do you have to have anyway?
@@ -53,10 +59,10 @@ If you're in the clandestine service doing what I was doing, you can retire at 2
 I would imagine the odds are with them never having to pay pension if your work is dangerous enough.
 
 [00:20:07] Charles Faddis:  
-That depends on how good you
+That depends on how good you are. You know.
 
-[00:20:09] Art Bell:  
-Are. You know. Yes, I'm sure. Listen, we've got a lot of time, and we can go into all kinds of areas that'll probably get you in trouble. But I do want to talk to you about your book. I am, I'm a classic doomsday story lover. I don't care whether it's nuclear conflict, biological. I guess the totality of a biologic attack, you know, something really horrible. I'm into all that kind of stuff, and I read those books and see those movies. And you, so you've written something, right?
+[00:20:10] Art Bell:  
+Yes, I'm sure. Listen, we've got a lot of time, and we can go into all kinds of areas that'll probably get you in trouble. But I do want to talk to you about your book. I am, I'm a classic doomsday story lover. I don't care whether it's nuclear conflict, biological. I guess the totality of a biologic attack, you know, something really horrible. I'm into all that kind of stuff, and I read those books and see those movies. And you, so you've written something, right?
 
 [00:20:49] Charles Faddis:  
 Right. So the latest book I've written is a novel, and it's called Kaffa, and we can talk about the title and where that comes from. And it's about a fictional biological weapons attack On the United States, in this case, using the plague. And you know, when I write fiction, I try to do a couple of things. I mean, one is I try to make it fun, so it doesn't turn into a textbook or tedious. You know, it should be a fast read. It should be entertaining. But the second thing is, you know, I do try to write something that actually reflects, as much as I can, the reality of intelligence operations, counterterrorism operations, real threats. So you know, my books are not filled with cars that fly and nuclear wristwatches and all the James Bond stuff. It's you know, it's a much grittier, street level look at a world where people stay alive mostly by being quick and thinking two steps ahead, and you know you sort of live by your wits. And the biological weapons thing is actually a great topic for that because it's not science fiction. It is unfortunately what most WMD experts call the number one most realistic terrorist WMD threat that we are. Oh,

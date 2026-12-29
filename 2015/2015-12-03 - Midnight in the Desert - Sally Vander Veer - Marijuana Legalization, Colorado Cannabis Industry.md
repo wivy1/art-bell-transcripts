@@ -26,7 +26,13 @@ Probably, and I really appreciate that you're a trailblazer as far as covering t
 Thank you. You remember those early radio days, do you?
 
 [00:04:30] Sally Vander Veer:  
-Oh, I've been a fan for a long time, as have many members of my family. So, wow, at least a few years back.
+Oh, I've been a fan for a long time, as have many members of my family. So,
+
+[00:04:35] Art Bell:  
+Wow.
+
+[00:04:36] Sally Vander Veer:  
+At least a few years back.
 
 [00:04:37] Art Bell:  
 All right. So yeah, I only have a million questions. I- You know, I guess everybody was. I want to go back in history a little bit, to the time when Colorado voted marijuana in. That was how long ago now?
@@ -653,10 +659,16 @@ I wanted to note that you came from the pharmaceutical industry.
 I did.
 
 [00:44:15] Art Bell:  
-Now there's a transition for you from over the counter, or I guess not so much over the counter, by prescription drugs to marijuana. Wow!
+Now there's a transition for you from over the counter, or I guess not so much over the counter, by prescription drugs
+
+[00:44:25] Sally Vander Veer:  
+Mm-hmm.
+
+[00:44:25] Art Bell:  
+to marijuana. Wow!
 
 [00:44:28] Sally Vander Veer:  
-Right.
+Right. Right.
 
 [00:44:28] Art Bell:  
 Do you have any reminiscent-type things to say about the pharmaceutical industry versus you know the one you're in now?
@@ -1145,7 +1157,13 @@ I got a few things I wanted to pass by you.
 Okay.
 
 [01:24:00] Caller 2:  
-It's really good for like high blood pressure and well, glaucoma is used for you know lowering the pressure in the eye. It dilates your blood vessels and creates a better flow through your system. For people with Parkinson's disease, I believe what is that strain, White Widow? I think it is. Yeah. Really improves Parkinson's disease really a lot. You can make a lot of like different edibles and stuff from it and oils. It was criminalized back in the '30s because of William Randolph Hearst and DuPont because Hearst had thousands of acres of timber that he wanted to use for printing his papers, and DuPont had this sulfuric acid formula for changing that timber into paper. So they wanted to get rid of the hemp, which is the low-grade plant of marijuana from back then, and that's why it was criminalized because of money, because Hearst wanted his money, and DuPont wanted his money, and Anslinger wanted his money.
+It's really good for like high blood pressure and well, glaucoma is used for you know lowering the pressure in the eye. It dilates your blood vessels and creates a better flow through your system. For people with Parkinson's disease, I believe what is that strain, White Widow? I think it is.
+
+[01:24:22] Sally Vander Veer:  
+Yeah.
+
+[01:24:22] Caller 2:  
+Really improves Parkinson's disease really a lot. You can make a lot of like different edibles and stuff from it and oils. It was criminalized back in the '30s because of William Randolph Hearst and DuPont because Hearst had thousands of acres of timber that he wanted to use for printing his papers, and DuPont had this sulfuric acid formula for changing that timber into paper. So they wanted to get rid of the hemp, which is the low-grade plant of marijuana from back then, and that's why it was criminalized because of money, because Hearst wanted his money, and DuPont wanted his money, and Anslinger wanted his money.
 
 [01:25:12] Art Bell:  
 How do you think they got it all the way to level one, though? I mean, that's a very high bar.
@@ -1556,16 +1574,25 @@ Yeah.
 Yeah. Okay. So pot growing. Wait a minute. Wait a minute. Pot growing is legal in Washington, right?
 
 [01:48:03] Caller 9:  
-It is, and ever since he put that in, he used to be a landscaper, and ever since he put in the facility at his old home, it's turned into kind of like a, I mean a bizarre thing. You know, the neighbors have to call the police all the time because he's shooting guns off over there.
+It is, and ever since he put that in, he used to be a landscaper, and ever since he put in the facility at his old home, it's turned into kind of like a, I mean a bizarre thing. You know, the neighbors have to call the police all the time
+
+[01:48:19] Art Bell:  
+Why?
+
+[01:48:19] Caller 9:  
+because he's shooting guns off over there.
 
 [01:48:22] Art Bell:  
 Why?
 
 [01:48:22] Caller 9:  
-No idea.
+We have no idea.
 
 [01:48:23] Art Bell:  
-Why would they shoot guns? No, why shoot guns?
+Why would they shoot guns? No, no, why shoot guns?
+
+[01:48:25] Caller 9:  
+No.
 
 [01:48:28] Caller 9:  
 Yeah, it's well, he's got problems anyway. But I just was wondering.

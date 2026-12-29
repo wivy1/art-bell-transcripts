@@ -1826,16 +1826,22 @@ Because it seems the spirit, the makeup of the spirits, if you will, again does 
 And that includes the consciousness as we understand it now.
 
 [01:50:59] James Van Praagh:  
-Correct. The consciousness is not limited to this three-dimensional world. Like right now, as I said earlier tonight, we're existing with several bodies, and they're all in different dimensions. You're only aware of the three. We're only aware of the three-dimensional physical body, the densest of these bodies. We existing though in many levels right now. So, a person, let's say, wants to communicate with someone who just they knew in this lifetime, and they say that that soul has reincarnated. Well, who's not to say that the person that they knew is not still living on another level, on a spiritual level, that they recognize that that being. Okay, so when they come to me, and they say, and I get them through, and say, yeah, they're here and they're talking to me, but part of them has reincarnated somewhere else. It's hard.
+Correct. The consciousness is not limited to this three-dimensional world. Like right now, as I said earlier tonight, we're existing with several bodies, and they're all in different dimensions. You're only aware of the three. We're only aware of the three-dimensional physical body, the densest of these bodies. We existing though in many levels right now. So, a person, let's say, wants to communicate with someone who just they knew in this lifetime, and they say that that soul has reincarnated. Well, who's not to say that the person that they knew is not still living on another level, on a spiritual level, that they recognize that that being. Okay, so when they come to me, and they say, and I get them through, and say, yeah, they're here and they're talking to me, but part of them has reincarnated somewhere else. It's hard to-
+
+[01:51:42] Art Bell:  
+It is. It really is hard.
+
+[01:51:43] James Van Praagh:  
+To perceive on this level.
 
 [01:51:45] Art Bell:  
-It is. It really is
+It is.
 
-[01:51:46] James Van Praagh:  
-On this level. It is hard to perceive on our level because we're so used to a linear, three-dimensional level.
+[01:51:45] James Van Praagh:  
+It's hard to perceive on our level because we're so used to a linear, three-dimensional level. But-
 
-[01:51:52] Art Bell:  
-But no, you're correct. It's very hard for us to perceive, and that so that's hard for me to understand how our consciousness can split. Very difficult, but I'm willing to accept it could be that different. Now, you don't do personal readings anymore. I, if I were to ask you, well, can anybody become psychic and communicate with their dead relatives? Can they do it themselves? I bet the answer is probably yes.
+[01:51:49] Art Bell:  
+No, you're correct. It's very hard for us to perceive, and that so that's hard for me to understand how our consciousness can split. Very difficult, but I'm willing to accept it could be that different. Now, you don't do personal readings anymore. I, if I were to ask you, well, can anybody become psychic and communicate with their dead relatives? Can they do it themselves? I bet the answer is probably yes.
 
 [01:52:22] James Van Praagh:  
 Yes, probably yes, probably yes. But I want to, because you're a Virgo and I'm a Virgo, and we have analyzed.

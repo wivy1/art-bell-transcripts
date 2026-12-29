@@ -471,7 +471,13 @@ Any, yeah, any neutralizing gravity or other propulsion system, and they may hav
 Oh, I couldn't agree more. All right, maybe time for one more here to the top of the hour. West of the Rockies, you're on the air with Linda Moulton Howe and Art Bell. Good morning.
 
 [01:41:28] Caller 3 (Jim):  
-Hi, Art. Hi, Linda.
+Hi, Art.
+
+[01:41:29] Art Bell:  
+Hi.
+
+[01:41:29] Caller 3 (Jim):  
+Linda.
 
 [01:41:30] Linda Moulton Howe:  
 Hello.
@@ -483,7 +489,19 @@ Hi, this is Jim from Raleigh, North Carolina.
 Hello.
 
 [01:41:34] Caller 3 (Jim):  
-Hi, Linda. Yes. Hi, this is Jim from Raleigh, North Carolina, and it's just good to hear you and Art and-
+Hi, Linda?
+
+[01:41:36] Linda Moulton Howe:  
+Yes.
+
+[01:41:36] Caller 3 (Jim):  
+Hi, this is Jim from Raleigh, North Carolina, and-
+
+[01:41:39] Linda Moulton Howe:  
+Yes, sir.
+
+[01:41:40] Caller 3 (Jim):  
+It's just good to hear you and Art and I have a-
 
 [01:41:43] Linda Moulton Howe:  
 Yeah, Art. I just can't believe we're not going to be doing this again.

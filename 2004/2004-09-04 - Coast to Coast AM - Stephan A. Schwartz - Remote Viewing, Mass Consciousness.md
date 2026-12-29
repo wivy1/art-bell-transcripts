@@ -294,7 +294,19 @@ Yeah, I'm actually driving. Yes.
 Are you supposed to be doing that? I thought they had a curfew.
 
 [00:18:46] Caller 7:  
-Well, I'll tell you what. I am a fellow broadcaster here in town, and first of all, I got to just tell you how much I respect you. You just do a fantastic job. Thank you. I'm actually driving back from my job, and right now I will tell you, it's been very eerie today because earlier in the day the sun was out, there were some clouds, it wasn't a lot of breeze, it wasn't so bad. The thing about this storm that's so different from everything else that's been out, Charley, is the fact that today everything was so calm. Right now, everybody in town has just been saying how nobody knows what's going on because it's lingering for so long. Yes. We don't know what's happening.
+Well, I'll tell you what. I am a fellow broadcaster here in town, and first of all, I got to just tell you how much I respect you. You just do a fantastic job.
+
+[00:18:54] Art Bell:  
+Thank you.
+
+[00:18:54] Caller 7:  
+But I'm actually driving back from my job, and right now I will tell you, it's been very eerie today because earlier in the day the sun was out, there were some clouds, it wasn't a lot of breeze, it wasn't so bad. The thing about this storm that's so different from everything else that's been out, Charley, is the fact that today everything was so calm. Right now, everybody in town has just been saying how nobody knows what's going on because it's lingering for so long.
+
+[00:19:24] Art Bell:  
+Yes.
+
+[00:19:24] Caller 7:  
+We don't know what's happening.
 
 [00:19:26] Art Bell:  
 Yes, I know. And then it gets late at night, it gets dark, and it really gets scary. If you're sitting at home alone, it's scary.
@@ -906,10 +918,28 @@ Oh, I heard about this.
 And we, my idea came from looking at research when I was working in the Navy, and I was able to get this submarine, and we put two remote viewers down at the bottom of the, or hanging actually midway in the sea, so they were surrounded by all this seawater, and we asked them to describe where people were who were randomly told to go in certain places, and they were able with amazing amount of detail to do so. And it couldn't that would not be possible if it was a radio phenomena because we know exactly how much seawater well we shields against radio transmission.
 
 [00:58:49] Art Bell:  
-Well, yes, but it's not that. But we also know. I mean, let's roll over this. There are antennas in the Midwest that are able to transmit submarines deep underwater at an extremely that's right low baud rate.
+Well, yes, but it's not that. But we also know. I mean, let's roll over this. There are antennas in the Midwest that are able to transmit submarines deep underwater
+
+[00:59:02] Stephan A. Schwartz:  
+That's right, ELF.
+
+[00:59:03] Art Bell:  
+at an extremely
+
+[00:59:05] Stephan A. Schwartz:  
+That's right.
+
+[00:59:05] Art Bell:  
+low baud rate.
 
 [00:59:07] Stephan A. Schwartz:  
-It's called ELF. That's right, and it was created as a thing called Project Sanguine. In fact, that's why I was able to do this experiment because the government had spent $125 million figuring out exactly what the penetration rate of extreme low frequency radio frequency was, and how deep it would penetrate, and how much information you could get across. And it was so we had an exact depth, and we knew that if you went past that depth, that the amount of information that it would take to respond accurately to the remote viewing couldn't be gotten through the water in the time allotted. And we knew that because that was the research that was the basis for creating Project Sanguine, which was the way the Navy spoke with the missile submarines that go down and don't come up again for six months,
+It's called ELF.
+
+[00:59:09] Art Bell:  
+That's right.
+
+[00:59:10] Stephan A. Schwartz:  
+And it was created as a thing called Project Sanguine. In fact, that's why I was able to do this experiment because the government had spent $125 million figuring out exactly what the penetration rate of extreme low frequency radio frequency was, and how deep it would penetrate, and how much information you could get across. And it was so we had an exact depth, and we knew that if you went past that depth, that the amount of information that it would take to respond accurately to the remote viewing couldn't be gotten through the water in the time allotted. And we knew that because that was the research that was the basis for creating Project Sanguine, which was the way the Navy spoke with the missile submarines that go down and don't come up again for six months,
 
 [01:00:02] Art Bell:  
 And yet, Stephan, there is an information exchange that's occurring. There has, doesn't there, have to be? I guess there doesn't have to be, and I guess that's what I've got to reach out and finally understand. There doesn't have to be, but my mind can't grasp that fact. I'm thinking, at a frequency we don't understand, at a in a realm or even a dimension we don't understand, this communication is taking place. We're maybe
@@ -1076,7 +1106,13 @@ Well, it's why don't we do stem cell research? I mean, it's perfectly clear that
 You're right.
 
 [01:12:19] Stephan A. Schwartz:  
-About we are not going to fund that kind of research. That's right. I think that exactly the same thing happened with remote viewing. It offended a lot of people's idea of how the world worked. It's very scary if you think about it. Well, stem-
+About we are not going to fund that kind of research.
+
+[01:12:21] Art Bell:  
+That's right.
+
+[01:12:22] Stephan A. Schwartz:  
+And I think that exactly the same thing happened with remote viewing. It offended a lot of people's idea of how the world worked. It's very scary if you think about it. Well, stem-
 
 [01:12:32] Art Bell:  
 Okay, but wait a minute, Stephan. Stem cell research, which you mentioned, offends people because to some people it means taking a life. They believe that's a life. Those stem cells are taken from now. In the case of remote, where is the equivalent for remote viewing?
@@ -1220,7 +1256,19 @@ A human experimentation committee today? But anyway, they did do it. One was for
 You mean when they just cut the person open and then the person finds out what's going on? They sew them up and don't do a damn thing, and they get better.
 
 [01:19:40] Stephan A. Schwartz:  
-Yes. Yes. Just like any placebo. What is that telling us? That is telling us that our consciousness. How do you know what? You don't know anything about how some disease operates in your body. That's right. Nobody does unless they've gone to school and studied it for a long time. So how do these people know that the medication that they're taking is going to produce a specific kind of results, so that they can produce as good or better a result than the people who got the medication? The answer is that consciousness clearly has the capacity to control bodily function down to the cellular level.
+Yes. Yes. Just like any placebo. What is that telling us? That is telling us that our consciousness. How do you know what? You don't know anything about how some disease operates in your body.
+
+[01:19:54] Art Bell:  
+That's right.
+
+[01:19:54] Stephan A. Schwartz:  
+Nobody does
+
+[01:19:55] Art Bell:  
+That's right.
+
+[01:19:55] Stephan A. Schwartz:  
+unless they've gone to school and studied it for a long time. So how do these people know that the medication that they're taking is going to produce a specific kind of results, so that they can produce as good or better a result than the people who got the medication? The answer is that consciousness clearly has the capacity to control bodily function down to the cellular level.
 
 [01:20:18] Art Bell:  
 Here's something that one of my guests told me once, Stephan, that I've been practicing, and I think it has value. You close your eyes and you imagine white light washing down on you and purifying you from head to toe. You just you force your imagination and cleansing your body and getting rid of whatever it is that ought not be there. Whatever. I think that stuff works, and I actually use that.
