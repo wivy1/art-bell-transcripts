@@ -1123,7 +1123,19 @@ Yes,
 So you're saying the human race is like a deer caught in the headlights?
 
 [01:54:59] Michio Kaku:  
-That's right. We see it coming. You can see it coming, and we're paralyzed because people say, "Well, maybe it's going to go away.
+That's right. We see it coming.
+
+[01:55:00] Art Bell:  
+Oh.
+
+[01:55:01] Michio Kaku:  
+You can see it coming, and we're paralyzed
+
+[01:55:04] Art Bell:  
+I know.
+
+[01:55:04] Michio Kaku:  
+because people say, "Well, maybe it's going to go away.
 
 You know, maybe it's just a bad dream we had, right?" But I personally think that there could be a lot of Type Zeros out there that never made it to Type 1. When we develop starships and we visit some of the nearby stars, we may see planets with radioactive atmospheres. We may see planets that have their that had their atmosphere too hot to sustain life. And when we visit the nearby stars, it could be very depressing, realizing that some of the intelligent life forms out there never made it past the savagery that's contained in the back of their brain.
 
@@ -1746,10 +1758,10 @@ Wow.
 But neutrino telescopes do not exist. You would have to be probably a very mature Type 1 civilization to create a neutrino telescope. If you had a neutrino telescope, you could look right inside the Earth. You could see earthquakes as they are forming. You could see continental drift take place. Neutrinos go right through the Earth, and neutrinos would allow you to penetrate the Big Bang to just about a minute or so after the Big Bang itself, and then beyond that, you would have to, of course, go to string theory. You would have to go to the unified field theory to tell you what happened before the Big Bang.
 
 [02:47:32] Art Bell:  
-Okay, wildcard line. You're on the air with Dr. Michio Kaku.
+Okay, wildcard line. You're on the air with Dr. Michio Kaku. Hi.
 
-[02:47:36] Caller 2:  
-Hi. Ah, Arthur.
+[02:47:37] Caller 2:  
+Ah, Arthur.
 
 [02:47:40] Art Bell:  
 Yes,
@@ -1823,9 +1835,9 @@ All right, whether that can happen, I don't know. I'm a half-empty glass of wate
 [02:52:33] Caller 3:  
 Yes, Dr. Kaku. You're one of my favorite Art Bell guests.
 
-Another question, Dr. Disti. You said that it would be distinct. I'm sure. Yes. Defenses in his compound there, and I wouldn't think about discomfiting his enemies. Why should we be concerned about discomfiting his enemies? Because we can defend ourselves from attack.
+However, I have a question about SDI. You said that it would be destabilizing. I'm sure Art has defenses in his compound there, and I wouldn't think about discomfiting his enemies. Why should we be concerned about discomfiting our enemies because we can defend ourselves from attack?
 
-[02:53:09] Art Bell:  
+[02:53:05] Art Bell:  
 Well, actually, that's a very, very good question.
 
 [02:53:09] Michio Kaku:  
@@ -1892,7 +1904,7 @@ Actually, dangerous, aren't they?
 And they're dangerous. A loose nuke is the worst thing possible. And there have been several hundred incidences now in Germany and Czechoslovak Czech Republic of people selling nuclear materials on the black market.
 
 [02:57:31] Art Bell:  
-I didn't want to hear that, Doctor. Hold on, we're at the bottom of the hour. Several hundred incidents. Now, gee, I haven't read about that. Of you, Doctor Michio Kaku is here. I'm Art Bell. This is Coast to Coast AM.
+I didn't want to hear that, Doctor. Hold on, we're at the bottom of the hour. Several hundred incidents. Now, gee, I haven't read about that. Have you? Doctor Michio Kaku is here. I'm Art Bell. This is Coast to Coast AM.
 
 [02:58:30] Ross Mitchell:  
 The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.

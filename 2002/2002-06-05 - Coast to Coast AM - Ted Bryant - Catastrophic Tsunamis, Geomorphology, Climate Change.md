@@ -181,13 +181,25 @@ My name is Gary from Seattle, out of KIRO.
 Yes, sir.
 
 [00:29:46] Caller 3 (Gary):  
-KIRO,
+Uh.
 
 [00:29:47] Art Bell:  
-KIRO. Yeah. No, not KIRO. Come on now, KIRO, not KOMO.
+KIRO, KIRO.
 
-[00:29:53] Caller 3 (Gary):  
-KOMO. Excuse me.
+[00:29:48] Caller 3 (Gary):  
+Yeah.
+
+[00:29:48] Art Bell:  
+No, not KIRO. Come on now, KIRO, not-
+
+[00:29:52] Caller 3 (Gary):  
+KOMO.
+
+[00:29:53] Art Bell:  
+KOMO.
+
+[00:29:54] Caller 3 (Gary):  
+Excuse me.
 
 [00:29:54] Art Bell:  
 Do you understand in Seattle how important a distinction that is?
@@ -358,7 +370,13 @@ Yes.
 You know, there's going to be just one idea to throw out there: is there's going to be a Iridium satellite flare. You know, these things are pretty bright minus seven magnitude.
 
 [00:37:17] Art Bell:  
-Yeah, but that wouldn't do it. I even that wouldn't do it. A Iridium satellite. Come on. All right. People would immediately identify that, and if they didn't, then the TV cameras and all the rest would.
+Yeah, but that wouldn't do it. I even that wouldn't do it. Iridium satellite. Come on.
+
+[00:37:22] Caller 5:  
+All right.
+
+[00:37:23] Art Bell:  
+People would immediately identify that, and if they didn't, then the TV cameras and all the rest would.
 
 [00:37:28] Caller 5:  
 Okay. Well, I have one more question. Is he saying that it's going to be the biggest UFO event of the century or of the last century?
@@ -391,7 +409,13 @@ It was. It was just hard. There were lots of hard words to say in there, Ted.
 Yeah, it wasn't meant for that. And by the way, it's Australia, not New Zealand. And I don't worry too much. But if you're in Australia and New Zealand, New Zealanders would be offended as would Australians. So.
 
 [00:42:58] Art Bell:  
-Yeah, I guess that's like Texas and Oklahoma. We got that going. A little bit. All right. So Australia, Wollongong. Is that correct?
+Yeah, I guess that's like Texas and Oklahoma. We got that going.
+
+[00:43:01] Ted Bryant:  
+A little bit.
+
+[00:43:02] Art Bell:  
+All right. So Australia, Wollongong. Is that correct?
 
 [00:43:04] Ted Bryant:  
 Wollongong. It's an Aboriginal name.
@@ -1036,16 +1060,22 @@ It would, and the next question is: Would you see a signature with sea level goi
 Okay, let's, let's go there.
 
 [01:57:09] Ted Bryant:  
-Size, yeah. If you drop something up to that size, two three miles in diameter, and dropped it on the Antarctic, then weren't you? It would probably vaporize most of the ice, but then it comes back as flooding rains, and that would up the ocean level.
+Size, yeah. If you drop something up to that size, two three miles in diameter, and dropped in on the Antarctic, then watch out. It would probably vaporize most of the ice, but then it comes back as flooding rains, and that would up the ocean level, yeah.
 
-[01:57:24] Art Bell:  
-Yeah. You know, what would that do to the ocean level?
+[01:57:25] Art Bell:  
+You know, what would that do to the ocean level?
 
-[01:57:27] Ted Bryant:  
-It would up the ocean level
+[01:57:28] Ted Bryant:  
+It would up the ocean level-
 
-[01:57:28] Art Bell:  
-By about what?
+[01:57:29] Art Bell:  
+By about-
+
+[01:57:30] Ted Bryant:  
+Eventually.
+
+[01:57:30] Art Bell:  
+What?
 
 [01:57:31] Ted Bryant:  
 Well, we know if we melted the West Antarctic ice cap, and we think it would take about 500 years to do that under global warming, it would raise sea levels globally 3 to 5 meters.
@@ -1273,7 +1303,13 @@ Shells?
 Marine shell in your sand around you?
 
 [02:15:34] Art Bell:  
-In other words, you go checking around. Do you find shells in the sand?
+In other words, you go checking around.
+
+[02:15:35] Caller 7:  
+Yes.
+
+[02:15:36] Art Bell:  
+Do you find shells in the sand?
 
 [02:15:38] Caller 7:  
 Below me, yes.

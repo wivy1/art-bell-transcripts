@@ -484,13 +484,25 @@ What do you mean, long lines?
 You know what I mean. Long lines. Well, it's in front of the pot shops in Colorado.
 
 [00:43:35] Neil Sanders:  
-Oh yeah, yeah, absolutely, yeah, yeah. That's what I mean. So yes, of course you're going to get you're going to see some sort of chaotic scenario, but that I don't know is that justifies despotism.
+Oh yeah, yeah, absolutely, yeah.
+
+[00:43:37] Art Bell:  
+Yeah.
+
+[00:43:37] Neil Sanders:  
+Yeah. That's what I mean. So yes, of course you're going to get you're going to see some sort of chaotic scenario, but that I don't know is that justifies despotism.
 
 [00:43:48] Art Bell:  
 Right. So again, how is ISIS with these horrible videos able to convince young people in this country, young Muslims, to turn from the center of what is their ideology to a new one, and then randomly kill that? That is as much of a mind control at a distance as I could imagine. In no matter what we talk about,
 
 [00:44:15] Neil Sanders:  
-Mm-hmm. Yeah. Absolutely. It's very effective, and it based, but it uses the same techniques as I say, as joining the army, as selling Nike trainers. It's that inclusory thing. It's like I want to be part of something, and the whole point is it's positioned in such a way. I would imagine that there's not that you've got to be pretty damn desperate to want to get into that sort of thing. So you know, like a lot of cult mentalities, I imagine that they're picking on a lot of weaknesses in human psyches and stuff like that, getting people to blame existential problems like on one thing. Ah, you know, my life's not going particularly well, etc., etc., etc. And this bloody American imperialism. You know what? It's all down to American imperialism, and then you'll channel it in that way. I would assume. It, you know, that's the thing. You've also got to appreciate that a lot of these people are coming from sort of war torn areas where they've got a very limited view of the world, and so their position might they would position themselves as freedom fighters incorrectly. I would hasten to add, but that's how it can be done. This is how you convince people of things, right? Walter Lippmann said, "How do you control people? Well, you paint the pictures in people's heads." Because people work. I'll put it this way: you find a lump of yellow metal, you assume it's gold. You would react as if you found gold. If you've never seen a map or a television, and somebody tells you don't go that way, you'll fall off the edge of the earth. You're not going to go that way because you work on the received wisdom of the pictures that painted in your heads.
+Mm-hmm. Yeah.
+
+[00:44:17] Art Bell:  
+Yeah.
+
+[00:44:17] Neil Sanders:  
+Absolutely. It's very effective, and it based, but it uses the same techniques as I say, as joining the army, as selling Nike trainers. It's that inclusory thing. It's like I want to be part of something, and the whole point is it's positioned in such a way. I would imagine that there's not that you've got to be pretty damn desperate to want to get into that sort of thing. So you know, like a lot of cult mentalities, I imagine that they're picking on a lot of weaknesses in human psyches and stuff like that, getting people to blame existential problems like on one thing. Ah, you know, my life's not going particularly well, etc., etc., etc. And this bloody American imperialism. You know what? It's all down to American imperialism, and then you'll channel it in that way. I would assume. It, you know, that's the thing. You've also got to appreciate that a lot of these people are coming from sort of war torn areas where they've got a very limited view of the world, and so their position might they would position themselves as freedom fighters incorrectly. I would hasten to add, but that's how it can be done. This is how you convince people of things, right? Walter Lippmann said, "How do you control people? Well, you paint the pictures in people's heads." Because people work. I'll put it this way: you find a lump of yellow metal, you assume it's gold. You would react as if you found gold. If you've never seen a map or a television, and somebody tells you don't go that way, you'll fall off the edge of the earth. You're not going to go that way because you work on the received wisdom of the pictures that are painted in your heads.
 
 [00:46:03] Art Bell:  
 I do interview people about the edge of the earth where you fall off too, Neil. That's a whole other story. Hold on, please, Neil. We're at a short break. It's two minutes. We'll be right back. This is Midnight in the Desert. I'm Art Bell. Somebody writes in the Wormhole, "Thought this was going to be about mind control tonight." Really? You mean you don't consider what ISIS is doing to the people that it somehow controls from the other side of the earth. Well, not quite, but pretty nearly the other side of the earth, right? With messages on the internet that take them from being a moderate Muslim to being an extremist Muslim who will go out and kill randomly because they believe that's what's wanted and that's what God wants. That's what they're doing. And if that's not mind control, then I would hate to see real mind control. I mean, that's serious stuff. I have no idea how you convert somebody like that, but apparently, if you've got enough millions of people, some of them on edge, some of them ready to grasp the kind of stuff that ISIS sends. I don't know. Earlier on CNN, see, I do watch CNN. They were saying, "Well, look, the media, you know, refers to these in quotes here, young masterminds, young masterminds. You know, like the knife attack there in London. They call them a young mastermind." Well, that phrase has an effect on young men who might not feel they're the masterminds of the world. You know, with the highest IQs, they might decide, well, to be a mastermind, all I need to do is just stab somebody with a knife. What about that, Neil?
@@ -1498,8 +1510,14 @@ Yeah,
 [02:19:57] Neil Sanders:  
 But whether he's been told to make us, it's certainly there. It's strange. It's there.
 
-[02:20:02] Caller 6 (David):  
-Right, Laurel Canyon.
+[02:20:03] Caller 6 (David):  
+Right.
+
+[02:20:03] Neil Sanders:  
+Again-
+
+[02:20:04] Caller 6 (David):  
+Laurel Canyon.
 
 [02:20:05] Art Bell:  
 I really can't help you guys. I usually use halftime for bladder relief.

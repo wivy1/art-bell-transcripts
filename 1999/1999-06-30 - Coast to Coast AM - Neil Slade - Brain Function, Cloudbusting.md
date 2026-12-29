@@ -859,10 +859,10 @@ Orgasmic,
 But what about-
 
 [00:54:59] Neil Slade:  
-It's a very small percentage of the population.
+But it's a very small percentage of the population
 
 [00:55:01] Art Bell:  
-All right.
+All right, but-
 
 [00:55:01] Neil Slade:  
 Can do that.
@@ -1954,7 +1954,7 @@ Yeah, definitely. Well, it has gotten better over time. Now that I've become mor
 You're kidding.
 
 [01:40:47] Caller 5 (Frank):  
-Yeah. Okay. Now this is kind of ironic that I'm on tonight.
+Yeah. Okay. Now this is kind of ironic that I'm on tonight. I-
 
 [01:40:51] Art Bell:  
 I should really be using that for bumper music.

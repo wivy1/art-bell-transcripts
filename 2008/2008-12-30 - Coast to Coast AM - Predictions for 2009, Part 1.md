@@ -487,10 +487,16 @@ Oh yeah, there's always talk.
 If they didn't pass the bailout,
 
 [00:36:31] Art Bell:  
-Every single time that we have a national election, there's talk of you know that President Bush will not allow the election. He will declare martial law. He will hold on to power. You know, we get that every cycle,
+Every single time that we have a national election, there's talk of you know that President Bush will not allow the election. He will declare martial law. He will hold on to power. You know, we get that every cycle.
 
 [00:36:47] Caller 10 (Rick):  
-Right? Well, I thought it might just be because of it floundering and maybe going into a depression. People started panicking.
+Right.
+
+[00:36:48] Art Bell:  
+Never happens.
+
+[00:36:48] Caller 10 (Rick):  
+Well, I thought it might just be because of it floundering and maybe going into a depression. People started panicking.
 
 [00:36:54] Art Bell:  
 Sure as hell, though. The economy-you got that part right. I mean, it really fell apart.
@@ -1528,11 +1534,17 @@ Right.
 [01:28:26] Caller 25:  
 They're gonna confiscate the gold just like they did back in the '20s or '30s,
 
-[01:28:32] Art Bell:  
-So it'd be like a knock on the door, and be a government guy with a bag,
+[01:28:31] Art Bell:  
+Mm-hmm. So it'd be like a knock on the door, and be a government guy with a bag.
 
 [01:28:37] Caller 25:  
-Right? Which gold are you? If you have gold in your pocket, it'll be black market. It'll be illegal, but if you have your money put into gold assets, it will just be taken for pennies for a dollar.
+Right. And-
+
+[01:28:38] Art Bell:  
+Put your gold in here.
+
+[01:28:38] Caller 25:  
+Well, if you have gold in your pocket, it'll be black market. It'll be illegal, but if you have your money put into gold assets, it will just be taken for pennies for a dollar.
 
 [01:28:57] Art Bell:  
 I know a lot of people investing in gold mines stuff like that, so that wouldn't be such a hot idea, I guess. All right, that's number twenty. The government takes the gold back, and I you know I'm not going to comment. I mean there was a time when a lot of this would have just seemed outrageous. In light of what's happened during 2008, I'm afraid it doesn't seem that outrageous, does it? Wildcard line, you're on the air. Good morning.
@@ -1624,8 +1636,8 @@ That would be me.
 [01:31:53] Caller 27:  
 Hey, fellow, how you doing? I got a prediction for you for 2009.
 
-[01:31:57] Art Bell:  
-All right, that's why we're here.
+[01:31:56] Art Bell:  
+Okay. All right, that's why we're here.
 
 [01:31:59] Caller 27:  
 Okay. At the new moon in September '09, during the Rosh Hashanah festival, probably about the 18th through the 20th, I predict there will be a great trinity of happenings, consisting of the rapture of the Christian saints, living and dead, and the second part is the nuclear exchanges on a grand scale. And number three, what many people will call first contact, where UFOs and beings, angelic and demonic, will begin to engulf the or engulf the world.
@@ -2176,10 +2188,10 @@ All right, my friend. Thank you very much for the call. Prediction number thirty
 Okay, regarding last year's prediction fifty two, Gordon in Florida tells me Philadelphia Phillies won the World Series. Apparently, it was the let's see, Chicago Cubs lost in the first round, didn't make it close to the World Series, so it was Philadelphia Phillies versus Tampa Bay Rays. Okay, that's a bonk. Then let us proceed with. You're on the air, Coast to Coast AM on the Wild Card line.
 
 [02:01:44] Caller 38 (Ron):  
-Hello, this is Ron calling you from Houston, Texas. How are you? Hello,
+Hello, Art. This is Ron calling you from Houston, Texas. How are you, sir?
 
 [02:01:48] Art Bell:  
-I'm just Spiffy. Thank you.
+Hello. I'm just spiffy. Thank you.
 
 [02:01:50] Caller 38 (Ron):  
 It is fantastic to hear you back on the air, sir. I really wish we could hear you at least once every couple of weeks. It'd be great.
@@ -2230,7 +2242,7 @@ Art Bell.
 Yes,
 
 [02:04:47] Caller 39:  
-God, you're back.
+Thank God you're back.
 
 [02:04:48] Art Bell:  
 Well, it's good to be here.

@@ -254,7 +254,13 @@ The surrounding air down 10, 12 feet further down.
 Was this in association with any sort of thing that was going on?
 
 [00:41:22] Dale Kaczmarek:  
-Well, the area we were in was an area that was well known to have produced phenomena in the past, and is currently continuing to produce some sort of phenomenon, even now. Even now.
+Well, the area we were in was an area that was well known to have produced phenomena in the past, and is currently continuing to produce some sort of phenomenon.
+
+[00:41:32] Art Bell:  
+Even now?
+
+[00:41:33] Dale Kaczmarek:  
+Even now.
 
 [00:41:34] Art Bell:  
 How does it manifest?
@@ -292,11 +298,11 @@ Right.
 [00:45:40] Neil Slade:  
 And my amygdala's automatically clicked forward into my frontal lobes, and I instantly, logically, and intuitively knew what I was looking at. So that's what the process was in my brain.
 
-[00:45:58] Art Bell:  
-Very okay.
+[00:45:55] Art Bell:  
+Okay.
 
-[00:45:58] Neil Slade:  
-Your frontal lobes they're always on to a certain extent, okay. And one of the things your frontal lobes do is they try to make sense of perplexing information. They try to solve problems. And what you were dealing with that night was a mental threat, okay, which originates in your reptile brain. And this, and on that evening, it was thoughts and fears of Satanism, and all the questions that this woman Harlot was very a disturbing topic to you. Now, in the same way that an old lady can lift a car off a person in an inhuman burst of strength in an emergency, we've all heard these stories.
+[00:45:55] Neil Slade:  
+Okay. Your frontal lobes try, they're always on to a certain extent, okay. And one of the things your frontal lobes do is they try to make sense of perplexing information. They try to solve problems. And what you were dealing with that night was a mental threat, okay, which originates in your reptile brain. And this, and on that evening, it was thoughts and fears of Satanism, and all the questions that this woman Harlot was very a disturbing topic to you. Now, in the same way that an old lady can lift a car off a person in an inhuman burst of strength in an emergency, we've all heard these stories.
 
 [00:46:46] Art Bell:  
 Sure.
@@ -331,11 +337,8 @@ Which is, you know, of course, you know, you talk when you think of Satanism and
 [00:49:18] Art Bell:  
 So my frontal lobe started smoking.
 
-[00:49:20] Art Bell:  
-That's exactly it.
-
-[00:49:21] Neil Slade:  
-That's exactly it. And like in the same way that an X-ray is kind of fuzzy. Do you ever look at an X-ray picture? They're not perfectly clear. The image produced and the radiation from your frontal lobes is not, you know, it's not a really perfectly sharp image. It's more like heat radiation, electromagnetic radiation. And when I saw your picture, I mean, you know, it. I didn't even have to think about what it was. It was just, you know, click, and then I said, "Oh, there it was. This is what it is."
+[00:49:20] Neil Slade:  
+That's exactly it. That's exactly it. And like in the same way that an X-ray is kind of fuzzy. Do you ever look at an X-ray picture? They're not perfectly clear. The image produced and the radiation from your frontal lobes is not, you know, it's not a really perfectly sharp image. It's more like heat radiation, electromagnetic radiation. And when I saw your picture, I mean, you know, it. I didn't even have to think about what it was. It was just, you know, click, and then I said, "Oh, there it was. This is what it is."
 
 [00:49:55] Art Bell:  
 All right, Neil, thanks a million. I really appreciate the input. Thank you.
@@ -599,7 +602,13 @@ Wasn't ground fog. Wasn't smoke. It wasn't haze. It wasn't the humidity in the a
 Of course.
 
 [01:19:24] Dale Kaczmarek:  
-Snap picture of it. Pull the camera away from my eye, and the mist did not react or burn away or dissipate in a normal fashion as you think ground fog would. The best way to describe it is you pull a cork out of a bathtub. It just kind of spiraled down a little white tornado into the ground, about 35 feet away from me, and my bottom jaw kind of hit my heel at that point.
+Snap picture of it. Pull the camera away from my eye, and the mist did not react or burn away or dissipate in a normal fashion as you think ground fog would. The best way to describe it is you pull a cork out of a bathtub. It just kind of spiraled down a little white tornado into the ground, about 35 feet away from me, and my...
+
+[01:19:43] Art Bell:  
+Oh, oh my.
+
+[01:19:44] Dale Kaczmarek:  
+My bottom jaw kind of hit my heel at that point.
 
 [01:19:46] Art Bell:  
 It's spiral, just sort of into the ground.

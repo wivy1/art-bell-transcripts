@@ -101,7 +101,7 @@ Good afternoon. This is your captain speaking with just a little flight informat
 That's crazy. That's so great. Anyway, it conveys the vocal message that cartoon does. Otherwise, okay, Art. Thanks for taking my call.
 
 [00:30:36] Art Bell:  
-You're very welcome. Take care. I have thought, you know, since the beginning, that in conjunction with fortifying the doors so they can't be just kicked in, you know, to the cockpit. I think that's underway right now. I hope it is that the pilots ought to be able to protect themselves. And you know, people argue, and I get all these emails. Oh my God! Or don't you realize that a bullet would go through the skin of the aircraft? Yes, and there could be even explosive decompression as a result. However, I argue now, as I argued and have argued since day one, that while that's bad, it's not hardly as bad as hitting the ground at 525 miles an hour. I mean, there's definite consequences to hitting the ground at 525 miles an hour, or a building, or anything else, or a mountain side of a mountain. So they're real bad. So having our pilots and co-pilots and flight crew being able to carry guns, protect themselves and the passengers, has always seemed to me to be a pretty good idea. West of the Rockies, you are on the air. Hello.
+You're very welcome. Take care. I have thought, you know, since the beginning, that in conjunction with fortifying the doors so they can't be just kicked in, you know, to the cockpit. I think that's underway right now. I hope it is that the pilots ought to be able to protect themselves. And you know, people argue, and I get all these emails. Oh my God! Art, don't you realize that a bullet would go through the skin of the aircraft? Yes, and there could be even explosive decompression as a result. However, I argue now, as I argued and have argued since day one, that while that's bad, it's not hardly as bad as hitting the ground at 525 miles an hour. I mean, there's definite consequences to hitting the ground at 525 miles an hour, or a building, or anything else, or a mountain side of a mountain. So they're real bad. So having our pilots and co-pilots and flight crew being able to carry guns, protect themselves and the passengers, has always seemed to me to be a pretty good idea. West of the Rockies, you are on the air. Hello.
 
 [00:31:43] Caller 3 (Richard):  
 Hi. Good evening, Art. Richard here from over the hill in Las Vegas, KDWN.
@@ -1028,10 +1028,10 @@ In case that should happen.
 Parachutes. What a really good idea! And they would support the aircraft in the worst case scenario.
 
 [01:42:54] Paul Moller:  
-Right. They would bring it down. Now you'd damage the aircraft somewhat because it's hard to make an aircraft land so softly with parachutes. But you would survive without being hurt.
+Right. They would bring it down. Now you'd damage the aircraft somewhat because it's hard to make an aircraft land so softly with parachutes. But you would survive without being hurt, and that's the critical thing.
 
 [01:43:02] Art Bell:  
-That's the important part. Yeah. Everything else, insurance, right?
+Well, that's the important part. Yeah. Everything else, insurance, right?
 
 [01:43:05] Paul Moller:  
 Right.

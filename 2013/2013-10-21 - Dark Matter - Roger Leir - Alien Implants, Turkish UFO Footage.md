@@ -213,7 +213,7 @@ Yes, yes,
 Yeah. That's the one.
 
 [00:38:46] Roger Leir:  
-Yeah, that's true. Absolutely true. So he's been. That's most of the things you know. Let's talk about the truth. Most of the things that have happened in ufology that have made books and comments for all kinds of television and radio shows have been sponsored by Bob Bigelow.
+Yeah, that's true. Absolutely true. So he's been, as I said, most of the things, you know. Let's talk about the truth. Most of the things that have happened in ufology that have made books and comments for all kinds of television and radio shows have been sponsored by Bob Bigelow.
 
 [00:39:13] Art Bell:  
 That's right.
@@ -222,7 +222,13 @@ That's right.
 You know, I was shocked to find out that the Rockefeller event that occurred years and years and years ago, well, Rockefeller did pay for some of that. He paid for a quarter of it. Bob paid the rest.
 
 [00:39:26] Art Bell:  
-Yep. I know. He's behind a lot of research, serious, serious and expensive research in ufology.
+Yep.
+
+[00:39:27] Roger Leir:  
+So-
+
+[00:39:27] Art Bell:  
+I know. He's behind a lot of research, serious, serious and expensive research in ufology.
 
 [00:39:35] Roger Leir:  
 Yeah, absolutely. He's you know one of the people on the face of this planet that is responsible for a number of different things. Now there are a lot of other people getting on the bandwagon at the present time, because I believe finally the world is waking up to a new reality. Now we've got Stephen Bassett, for example, who did the Citizen Hearing in Washington D.C. five days long of testimony. I was there. I was on the last day, which was a lucky thing for me because I got to hear what everybody else said. So I knew the way to go. But you know, it was an intense, very, very intense feeling to sit there and relate this information to you know 80 years or 60 years of congressional. That these the panel had, and you know to get to know them through the years, and I learned you know probably as much about the government of the United States as they learned about ufology.
@@ -854,7 +860,7 @@ Okay.
 Okay. Show references, images for Dark Matter, Kumburgaz, Turkey UFO, full image analysis. Show us occupants, and right below it is OSTP report.
 
 [01:53:26] Art Bell:  
-Okay, got it. Got it. I've got it.
+Okay, got it. Got it. Got it. I've got it.
 
 [01:53:29] Roger Leir:  
 You click on that, you'll see it says Black Vault, and then the Executive Office of the President, Office of Science Technology Policy, and this is dated March the 22nd, 2011. And you can see that certain names have been redacted, and this is in response to John Greenewald, who now has a huge number of documents on the Black Vault. He's the one that procured this for me, and the article is written by James C. Kohlenberger, who was the head of this committee. And if you go down the report and enlarge it, it makes it easier to see. You'll see that there's an entire report on me and the work that we have done with the implants and how this was done at a time when Mr. Obama was looking for funds for his national health care plan. And for example, it says, "For just-the-facts UFO investigators, Leir and Moser" (Moser is one of the scientists that was previously on our board) "offer compelling news of 2009 X-Conference press conference. Hard evidence that can be analytical and results point towards the non-human origin of the devices." So the president, President Obama, is it in the White House? You bet your bottom dollar.

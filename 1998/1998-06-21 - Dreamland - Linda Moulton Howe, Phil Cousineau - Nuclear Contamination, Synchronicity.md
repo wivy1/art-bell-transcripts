@@ -271,11 +271,17 @@ So you'd think that the Parliament in London would have passed a law about peopl
 [00:25:56] Art Bell:  
 What are the odds?
 
-[00:25:57] Phil Cousineau:  
-The odds and something like that.
+[00:25:56] Phil Cousineau:  
+What are the odds on something like that?
 
 [00:25:58] Art Bell:  
-Actually, you could get a mathematician to probably give you the odds of that.
+Actually, you could get, get a mathematician
+
+[00:26:00] Phil Cousineau:  
+Mm-hmm.
+
+[00:26:01] Art Bell:  
+to probably give you the odds of that.
 
 [00:26:02] Phil Cousineau:  
 You probably could, and that is the realm of coincidence. It seems to defy logic, but I suppose if you had a computer, you could work out the odds, and eventually, eventually, these things might happen.
@@ -284,7 +290,13 @@ You probably could, and that is the realm of coincidence. It seems to defy logic
 Now you're saying that the story you just told is coincidence.
 
 [00:26:19] Phil Cousineau:  
-It will be. It's a coinciding of dates, times, names. You know, you might be thinking of a song one afternoon, and the song comes on the radio. Yeah. So it's a coincidence. Something's happening in you, in your mind, in your memory, and then what? Coincidentally, it comes on the radio. Now, I'm fascinated with this other realm called synchronicity, and it's a word that the Swiss psychologist Carl Jung coined in the 1940s to describe a coincidence that doesn't have any known cause whatsoever, but it's deeply meaningful to you. It seems to have something to do with your fate and destiny, and these kind of stories are the ones that set your hair on end. So I've been collecting these for the last few years, and I've come up with this book called Soul Moments because I thought that was an interesting way to describe this phenomenon. It's the kind of coincidence that touches you, and as the French say, that the shiver goes up your back. Do you know those kind?
+It will be. It's a coinciding of dates, times, names. You know, you might be thinking of a song one afternoon, and the song comes on the radio.
+
+[00:26:30] Art Bell:  
+Yes.
+
+[00:26:31] Phil Cousineau:  
+So it's a coincidence. Something's happening in you, in your mind, in your memory, and then what? Coincidentally, it comes on the radio. Now, I'm fascinated with this other realm called synchronicity, and it's a word that the Swiss psychologist Carl Jung coined in the 1940s to describe a coincidence that doesn't have any known cause whatsoever, but it's deeply meaningful to you. It seems to have something to do with your fate and destiny, and these kind of stories are the ones that set your hair on end. So I've been collecting these for the last few years, and I've come up with this book called Soul Moments because I thought that was an interesting way to describe this phenomenon. It's the kind of coincidence that touches you, and as the French say, that the shiver goes up your back. Do you know those kind?
 
 [00:27:26] Art Bell:  
 Oh yes, of course I do. But nevertheless, so we might know. Give me a good example of what you consider to be synchronicity, so we can delineate between that.
@@ -317,10 +329,10 @@ Absolutely.
 And so, the things that connect you, the wonders of science, family, whatever it might be, then begin to shine a bit. These are life's amazing moments. So what I've discovered in collecting these stories, again and again and again, people kept saying, Mr. Cousineau, in their mail to me when they sent the stories for this book, Mr. Cousineau, the weirdest thing happened to me. The weirdest thing, the strangest thing happened. So you know, I went out and I looked up the origin of the word weird, and you know what it means.
 
 [00:31:32] Art Bell:  
-What the origin?
+What?
 
-[00:31:33] Phil Cousineau:  
-Our word weird is fate.
+[00:31:32] Phil Cousineau:  
+The origin, the- our word weird is fate.
 
 [00:31:36] Art Bell:  
 Fate.
@@ -533,7 +545,7 @@ All right, hold it. Oh,
 In service you can find happiness.
 
 [00:56:48] Art Bell:  
-Hold it right there. From an area near Greenland, this is Greenland. Now to Phil Cousineau, Phil. Here's an interesting fact sent by Dusty. Let me read the whole thing to you and see how you react. Art, in the Midwest one person hit the state lotto not once but three times over the years? The experts said the odds of this are one followed by a string of zeros that would stretch to the moon. This case was investigated and cleared by officials. Yet another winner dreamed she planted six carrots. On each carrot she saw a number. She promptly played the numbers and won that state's lotto. This was the first and only time she had ever played the lotto. Are these things synchronicity or coincidence?
+Hold it right there. From an area near Dreamland, this is Dreamland. Now to Phil Cousineau, Phil. Here's an interesting fact sent by Dusty. Let me read the whole thing to you and see how you react. Art, in the Midwest one person hit the state lotto not once but three times over the years? The experts said the odds of this are one followed by a string of zeros that would stretch to the moon. This case was investigated and cleared by officials. Yet another winner dreamed she planted six carrots. On each carrot she saw a number. She promptly played the numbers and won that state's lotto. This was the first and only time she had ever played the lotto. Are these things synchronicity or coincidence?
 
 [00:57:42] Phil Cousineau:  
 Wonderful synchronicities. I love it. One way to distinguish between the two is that synchronicity is kind of an outside world echo of something that happens in a human being. So, for example, I'm walking down a street in one of my favorite neighborhoods in Paris, talking about a friend I haven't seen in 25 years, and I look down and he's sitting right there at a cafe table. So I'm thinking about him, wondering what happened to Steve. I haven't seen Steve in a long time. Mention this to my friend, and barely do I get the words out of my mouth when he's sitting there. It's remarkable that something like that can happen. But it also happens with dreams. I have a story in my book about a woman named Catherine Van Horn, out here in the Bay Area, who dreams one night that she's driving with her child, with her children and two kids from their school in the carpool, and suddenly it's as if she's driving on square wheels, and she wakes up in the morning thinking square wheels. What the heck could that mean? But it was so visceral she couldn't get it out of her mind all day. That afternoon she goes to pick up her children, gets the kids from the carpool. They're driving across a bridge, and suddenly the car is driving as if on square wheels.

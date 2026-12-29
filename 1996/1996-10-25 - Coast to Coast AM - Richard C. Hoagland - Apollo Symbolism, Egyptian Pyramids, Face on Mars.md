@@ -202,8 +202,11 @@ All right. So we've got this machine to launch back to Mars, and really, I was j
 [00:15:00] Richard C. Hoagland:  
 Yes, yes, I think it's going to make it. I think that Alby's comments and Goldin's comments, and most important, Sagan's comments last year, gave us a heads-up that up to the point where we get pictures of Cydonia, this mission is going to work. The key question, Art, and this I want everyone listening tonight to take very seriously: the key question is, are those pictures going to be real?
 
+[00:15:26] Art Bell:  
+Huh.
+
 [00:15:28] Richard C. Hoagland:  
-Huh. Because if this is all a shaggy dog story, if we are being set up for the biggest con in history, then it doesn't matter if they're live or not. The fix is already in. Now the reason I say this is because what we're going to present, what Ken and I are going to present at Brevard Community College on the night of the third, is absolute, overwhelming, conclusive proof that NASA or some in NASA in key positions. I want to be very clear to separate the rank and file, most of the 400,000 people who worked on Apollo, and the 20 some thousand people who currently work for NASA, from those who are determining policy, which is a tiny handful of people.
+Because if this is all a shaggy dog story, if we are being set up for the biggest con in history, then it doesn't matter if they're live or not. The fix is already in. Now the reason I say this is because what we're going to present, what Ken and I are going to present at Brevard Community College on the night of the third, is absolute, overwhelming, conclusive proof that NASA or some in NASA in key positions. I want to be very clear to separate the rank and file, most of the 400,000 people who worked on Apollo, and the 20 some thousand people who currently work for NASA, from those who are determining policy, which is a tiny handful of people.
 
 [00:16:10] Art Bell:  
 Okay.
@@ -503,13 +506,22 @@ The Giza Plateau.
 All right. Linda Moulton Howe did an interview following our last show. In it, she interviewed Mr. Hawass, who said about the following: Richard, I'm paraphrasing, but he said accused people of doing bad science, talked about Bauval and Hancock and included them in the group bad science, and there were some threats made and so forth and so on. Then he said, "Look, there's nothing in those chambers. Those chambers," he said, "were opened. I forget back in the 1920s or something, and they're going to open them, and there's going to be nothing in those chambers." That's what he said with Linda Moulton Howe.
 
 [00:39:00] Richard C. Hoagland:  
-Okay, so that's one man's opinion.
+Okay.
+
+[00:39:01] Art Bell:  
+So...
+
+[00:39:02] Richard C. Hoagland:  
+That's one man's opinion.
 
 [00:39:03] Art Bell:  
 One man's opinion.
 
-[00:39:05] Art Bell:  
-I mean, are we all talking about the same chambers?
+[00:39:05] Richard C. Hoagland:  
+I mean...
+
+[00:39:06] Art Bell:  
+Are we all talking about the same chambers?
 
 [00:39:08] Richard C. Hoagland:  
 Well, probably not. I mean, if you look at the stelae, which is basically a flat, carved, engraved stone, flat slab, tablet, that's erected between the paws of the Sphinx, right in front of its breast, which is very old, thousands of years old. It shows on this flaking stelae, which is the technical term for it, carved, you know, thousands of years before the present. A Sphinx crouching on the top of a chamber, which has multiple cavities and rooms and caverns and tunnels.
@@ -593,10 +605,10 @@ Right.
 And in fact, there are tunnels and chambers that friends of mine have actually explored that they now have to use scuba gear under the plateau.
 
 [00:42:38] Art Bell:  
-Wow. To
+Wow.
 
 [00:42:38] Richard C. Hoagland:  
-Yep, because they have been flooded by water from the Nile rising. General water table elevation is not, however, what is responsible for the erosion of the Sphinx. So we know that there's a lot of stuff under there. You know, to get back to our central theme.
+To- Yep, because they have been flooded by water from the Nile rising. General water table elevation is not, however, what is responsible for the erosion of the Sphinx. So we know that there's a lot of stuff under there. You know, to get back to our central theme.
 
 [00:42:56] Art Bell:  
 Yes.
@@ -679,8 +691,11 @@ So we don't know what the hell is going on over there.
 [00:47:05] Richard C. Hoagland:  
 Nope. I do know that I was supposed to get a phone call Wednesday, and I did not get a phone call.
 
+[00:47:10] Art Bell:  
+Uh-huh.
+
 [00:47:10] Richard C. Hoagland:  
-And I've been here, and the machines are on.
+And I've been here, and the machines are on, and-
 
 [00:47:12] Art Bell:  
 Yep. Something's going on over there.
@@ -752,10 +767,19 @@ Well, it's the same geometry, the same tetrahedral hyperdimensional geometry I t
 Yes.
 
 [00:49:26] Richard C. Hoagland:  
-Is also found at Giza. Now stop there for a minute. Think about this. Giza is supposed to be this primitive bunch of stuff, 6.5 million tons of pyramid, and the Great Pyramid alone, thrown up by a bunch of savages who didn't know about the wheel, and only had copper tools. And guess what? They've incorporated in the measurements and the architectural layout of these pyramids and this plateau the most sophisticated hyperdimensional mathematics and geometry that we have uncovered. Now that's a neat trick, and it begins to give credence to the idea that Graham and Robert have been so eloquent at putting forth a new, although they are the first to admit that they have not originated this idea. There's a lot of very important researchers who have gone before us, who have all been looking at this plateau and saying it's not, you know, an origination. It is a legacy. It is a descendants. It is something that was passed down from a time before. The Egyptians themselves did not do what's on that plateau. It was there from people who came before. And this may violate some of the nationalistic tendencies of Egyptians now, but in fact, the early investigators of Egypt, the French and the Germans and the British, all felt from their own scholarship that there was something special and unique about the plateau as apart from the rest of Egypt. There's no doubt that in the rest of Egypt, the Egyptians did amazing, stunning, wondrous things. But those pyramids and that Sphinx on that plateau seem to be unique, seem to be different, seem to be a time capsule from an era before. And that era we generally call under the rubric Atlantis, which is a kind of a general term for the high civilization that existed on this planet thousands of years before any known civilization. That comes down to us by way of Plato's tale from Solon, from the Greeks, from the Egyptians themselves. And it's only in a couple of places that we have fragments relating to this mythical high civilization. What is stunning is that NASA tonight has a shuttle named Atlantis, and that absolutely has to be answered. We got to find out why our space agency, out of all the possible names, of all the gin joints in all the world, you know, why did they call a shuttle named Atlantis? The answer is that we now have found an extraordinary and stunning connection, a provable, on the record, documentable connection between NASA and ancient Egypt itself. And we have put it up on the web tonight.
+Is also found at Giza. Now stop there for a minute. Think about this. Giza is supposed to be this primitive bunch of stuff, 6.5 million tons of pyramid, and the Great Pyramid alone, thrown up by a bunch of savages who didn't know about the wheel, and only had copper tools. And guess what? They've incorporated in the measurements and the architectural layout of these pyramids and this plateau the most sophisticated hyperdimensional mathematics and geometry that we have uncovered. Now that's a neat trick, and it begins to give credence to the idea that Graham and Robert have been so eloquent at putting forth a new, although they are the first to admit that they have not originated this idea. There's a lot of very important researchers who have gone before us, who have all been looking at this plateau and saying it's not, you know, an origination. It is a legacy. It is a descendants. It is something that was passed down from a time before. The Egyptians themselves did not do what's on that plateau. It was there from people who came before. And this may violate some of the nationalistic tendencies of Egyptians now, but in fact, the early investigators of Egypt, the French and the Germans and the British, all felt from their own scholarship that there was something special and unique about the plateau as apart from the rest of Egypt. There's no doubt that in the rest of Egypt, the Egyptians did amazing, stunning, wondrous things. But those pyramids and that Sphinx on that plateau seem to be unique, seem to be different, seem to be a time capsule from an era before. And that era we generally call under the rubric Atlantis, which is a kind of a general term for the high civilization that existed on this planet thousands of years before any known civilization. That comes down to us by way of Plato's tale from Solon, from the Greeks, from the Egyptians themselves. And it's only in a couple of places that we have fragments relating to this mythical high civilization. What is stunning is that NASA tonight has a shuttle named Atlantis, and that absolutely has to be answered. We got to find out why our space agency, out of all the possible names, of all the gin joints in all the world, you know, why did they call a shuttle named Atlantis? The answer is that we now have found an extraordinary and stunning connection, a provable, on the record, documentable connection between NASA and ancient Egypt itself.
+
+[00:52:10] Art Bell:  
+Hmm.
+
+[00:52:11] Richard C. Hoagland:  
+And we have put it up on the web tonight.
 
 [00:52:14] Art Bell:  
-Oh, it is on our website.
+Oh.
+
+[00:52:14] Richard C. Hoagland:  
+It is on our website.
 
 [00:52:16] Art Bell:  
 All right, Richard, hold on. You can get to Richard's website, of course, through mine, and I'll let him give his address. Or you can, if you're used to going to mine, you can go up to mine and get to it from there. You can get there from here. It's www.artbell.com. So Richard's got new stuff, does he? He didn't tell me that.
@@ -1358,10 +1382,10 @@ It has never been opened.
 Nope. As far as we know, and in fact, I can sit here tonight, and I am almost certain that in fact they haven't been in there.
 
 [01:36:32] Art Bell:  
-Okay. And
+Okay.
 
 [01:36:33] Richard C. Hoagland:  
-I'll and I'll get to why I'm pretty sure that when they go in, it'll be the first time. All right. Do you have a commercial you can go to? Because I need to go and get a document. I want to read you something verbatim, and it's at the other end of the complex here,
+And I'll- and I'll get to why I'm pretty sure that when they go in, it'll be the first time. All right. Do you have a commercial you can go to? Because I need to go and get a document. I want to read you something verbatim, and it's at the other end of the complex here,
 
 [01:36:45] Art Bell:  
 Richard. I always have a commercial I can go to. Sure, stay right there. We'll be right back.
@@ -1421,10 +1445,7 @@ Well, I think he was going. I think he's also in Cairo. I have not called him be
 And what exactly do you think will occur?
 
 [01:39:19] Richard C. Hoagland:  
-Oh,
-
-[01:39:20] Richard C. Hoagland:  
-It gets better and better. Let's go back to '69. Neil and Buzz land on the moon.
+Oh, this gets better and better. Let's go back to '69. Neil and Buzz land on the moon.
 
 [01:39:25] Art Bell:  
 Right.
@@ -1716,6 +1737,9 @@ Yep.
 
 [01:51:38] Art Bell:  
 1996.
+
+[01:51:39] Richard C. Hoagland:  
+Yep.
 
 [01:51:39] Art Bell:  
 Public opening?

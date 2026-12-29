@@ -949,7 +949,13 @@ I have looked into that. I cannot find what he finds, but this is an oddity. I d
 Yes.
 
 [01:14:45] Michael Lynch:  
-Well, when I he was with a tour from Canada, I did not know them. They did not know me, and I'm sitting there filming this group as they walk down the street to go from location to location. I see a unique orb traveling with this group, and now I'm sitting there going, "Wait a minute! One of these people has either A, guardian angel, B, a relative that has died recently and still connected to them, or C, unknown."
+Well, when I he was with a tour from Canada, I did not know them. They did not know me, and I'm sitting there filming this group as they walk down the street to go from location to location. I see a unique orb traveling with this group.
+
+[01:15:03] Art Bell:  
+Hmm.
+
+[01:15:04] Michael Lynch:  
+And now I'm sitting there going, "Wait a minute! One of these people has either A, guardian angel, B, a relative that has died recently and still connected to them, or C, unknown."
 
 [01:15:18] Art Bell:  
 Now, when you say you saw an orb traveling with them, do you mean you with your own human eyes you saw it?
@@ -1358,7 +1364,7 @@ Hello, Art. How are you today?
 I'm okay, sir. You're on the air.
 
 [01:52:55] Caller 2:  
-Yes, sir. Just wanted to let the gentleman know, or I had a question. Right? I saw a full-bodied entity, and I didn't know that that was possible, but it stands over along Interstate 40 in Tennessee, and I'm an amateur radio operator also. And when you drive by this entity, and this has happened many times, I can actually hear the entity on the 20-meter and 80-meter bands. And I've, you know, I knew that they communicate electronically.
+Yes, sir. Just wanted to let the gentleman know, or I had a question, rather. I saw a full-bodied entity, and I didn't know that that was possible, but it stands over along Interstate 40 in Tennessee, and I'm an amateur radio operator also. And when you drive by this entity, and this has happened many times, I can actually hear the entity on the 20-meter and 80-meter bands. And I've, you know, I knew that they communicate electronically.
 
 [01:53:33] Art Bell:  
 You're hearing them on the radio, really?
@@ -1525,11 +1531,8 @@ Uh-huh.
 [02:08:57] Michael Lynch:  
 And that's a story within itself.
 
-[02:09:00] Michael Lynch:  
-All right.
-
 [02:09:00] Art Bell:  
-Well, it's a story that'll have to wait. We've got a break coming up. National number area code 952-225-5278, or of course on Skype. Doctor Michael Lynch is here.
+All right. Well, it's a story that'll have to wait. We've got a break coming up. National number area code 952-225-5278, or of course on Skype. Doctor Michael Lynch is here.
 
 [02:09:14] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. It's happy hour. Comet Lovejoy lived up to its name recently by releasing large amounts of alcohol as well as a type of sugar into space, according to new observations by an international team. The discovery marks the first time ethyl alcohol, the type in alcoholic beverages, has been observed in a comet. The finding adds to the evidence that comets could have been a source of the complex organic molecules necessary for the emergence of life. According to one lead author of a paper published in the journal Science Advances, “We found the comet Lovejoy was releasing as much alcohol as in at least 500 bottles of wine every second during its peak activity.” The team found 21 different organic molecules in gas form in the comet, including ethyl alcohol and glycolaldehyde, a simple sugar. Astronomers think comets preserve materials from the ancient gas cloud and dust that formed the solar system. Exploding stars and the winds from red giant stars near the end of their lives produced vast clouds of gas and dust. Solar systems are born when shock waves from stellar winds and other nearby supernova compress and concentrate a cloud of ejected stellar material until dense clumps of that cloud begin to collapse under their own gravity. Through this, these form a new generation of stars and planets. These clouds contain countless dust grains. Carbon dioxide, water, and other gases form a layer of frost on the surface of these grains, just as frost forms on car windows during cold, humid nights. Radiation in space powers chemical reactions in this frost layer to produce complex organic molecules. The ice grains become incorporated into comets and asteroids, some of which impact young planets like ancient Earth, delivering the organic molecules contained within them.
@@ -1572,7 +1575,13 @@ Well, no,
 No, not those, huh?
 
 [02:13:39] Caller 6:  
-The spooky ones that I was unaware of until I had one. I was- your guest was mentioning you know locations such as you know prisons or things like that. This is a you know our regular hospital where you're hospitalized and your stay you know isn't very comfortable depending on what you're there for, but I had an emergency surgery and ended up being there for a couple days, and something came home with me, and I didn't realize it until you know weeks later. I had just a lot of depression, and I didn't know why I felt really gloomy. And anyways, it took quite the toll on me.
+The spooky ones that I was unaware of until I had one. I was- your guest was mentioning you know locations such as you know prisons or things like that. This is a you know our regular hospital where you're hospitalized and-
+
+[02:13:59] Art Bell:  
+Oh.
+
+[02:14:00] Caller 6:  
+Your stay you know isn't very comfortable depending on what you're there for, but I had an emergency surgery and ended up being there for a couple days, and something came home with me, and I didn't realize it until you know weeks later. I had just a lot of depression, and I didn't know why I felt really gloomy. And anyways, it took quite the toll on me.
 
 [02:14:27] Art Bell:  
 How do you know? Excuse me. How do you know something came with you? How do you?

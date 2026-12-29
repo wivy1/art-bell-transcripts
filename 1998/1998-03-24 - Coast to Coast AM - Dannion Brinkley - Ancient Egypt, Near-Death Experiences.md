@@ -841,10 +841,22 @@ Well, you're right, Art, but maybe the fact that we are on a spiritual quest and
 That's what I was. That's where I was going to go. You know, people will say, "Look at the video games where you rip people's heads off. Look at television where people are killed on a you know multiple any given hour, that kind of thing. Is it that, or is it something else?
 
 [01:04:35] Dannion Brinkley:  
-It could be a combination of those things. Art, I'm not going to move into censorship. This is still America. I know, and we still have a right to do and be who we want to be. But it's our responsibility. If you go and volunteer, I mean, I like hospice, but if you go and volunteer as a as an adult in an EH class and emotionally handicapped, and go help out a teacher and spend time where teachers every day on the front lines are doing trying to educate children, you would be amazed what you will learn in one day. Now, I've been doing this for eight years, and when I see this, my mind automatically looks at the social relationship between that child and their family and the immediate environment that they live in, plus the lack of spirituality, the spirituality of who we are, and I don't know who is completely responsible for that, but I think the family and the quality of that child's environment determines a lot of it.
+It could be a combination of those things. Art, I'm not going to move into censorship. This is still America.
+
+[01:04:40] Art Bell:  
+I know.
+
+[01:04:41] Dannion Brinkley:  
+And we still have a right to do and be who we want to be. But it's our responsibility. If you go and volunteer, I mean, I like hospice, but if you go and volunteer as a as an adult in an EH class and emotionally handicapped, and go help out a teacher and spend time where teachers every day on the front lines are doing trying to educate children, you would be amazed what you will learn in one day. Now, I've been doing this for eight years, and when I see this, my mind automatically looks at the social relationship between that child and their family and the immediate environment that they live in, plus the lack of spirituality, the spirituality of who we are, and I don't know who is completely responsible for that, but I think the family and the quality of that child's environment determines a lot of it.
 
 [01:05:32] Art Bell:  
-All right. Well, maybe so. We'll get the details and we'll see. First-time caller line, you're on the air with Dannion Brinkley. Hi. Hello. Hello.
+All right. Well, maybe so. We'll get the details and we'll see. First-time caller line, you're on the air with Dannion Brinkley. Hi.
+
+[01:05:37] Caller 6:  
+Hello.
+
+[01:05:38] Art Bell:  
+Hello.
 
 [01:05:39] Caller 6:  
 Yes, Dannion, I loved your book Saved by the Light.
@@ -897,11 +909,11 @@ Hello, this is Dan in Virginia.
 [01:09:14] Art Bell:  
 Hi, Dan.
 
-[01:09:18] Dannion Brinkley:  
+[01:09:15] Dannion Brinkley:  
 Hi, Dan.
 
-[01:09:18] Caller 7 (Dan):  
-Dannion, had a chance to see you in Baltimore, and I talked to you there at the end of the book signing for a moment.
+[01:09:15] Caller 7 (Dan):  
+Hi. Dannion, had a chance to see you in Baltimore, and I talked to you there at the end of the book signing for a moment.
 
 [01:09:24] Dannion Brinkley:  
 Did we do a good job in Baltimore?

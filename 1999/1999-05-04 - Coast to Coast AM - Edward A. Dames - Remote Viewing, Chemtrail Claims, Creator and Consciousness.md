@@ -141,7 +141,7 @@ Like to say, glad to have you back.
 Thank you. Where?
 
 [00:27:40] Caller 3:  
-Long wait.
+Long, long wait.
 
 [00:27:40] Art Bell:  
 Yeah, where are you?
@@ -1688,7 +1688,7 @@ In U.S. intelligence, the Chinese are using it, and there are a couple other min
 It figures.
 
 [02:30:50] Edward A. Dames:  
-We abandon it here, but.
+We abandon it here, but they did- they, they, they're still using it. They're, they're becoming better.
 
 [02:30:57] Art Bell:  
 Well, I would think the Chinese would be good at it anyway, because the Chinese don't tend to develop the kind of egos we do, right, Ed?

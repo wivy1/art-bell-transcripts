@@ -1160,7 +1160,13 @@ As you get genomes of organisms, apes, monkeys, etc., that are closer to humans,
 Well, that would certainly help put a stamp on the evolutionary process, perhaps even the final stamp on its validity, wouldn't it?
 
 [02:02:30] Jon Beckwith:  
-I well, I'm sure people have said that at various stages, and it's never happened. I was thinking about next year is actually the 50th anniversary of the discovery of the structure of DNA by James Watson and Francis Crick, and in a way, that seemed to provide a lot of the basis for solidifying the idea of evolution. But I'm not sure we've come very far since then. Big deal. I would agree. On the face of it, it would seem to sort of make a more and more rational explanation available for how we evolved.
+I well, I'm sure people have said that at various stages, and it's never happened. I was thinking about next year is actually the 50th anniversary of the discovery of the structure of DNA by James Watson and Francis Crick, and in a way, that seemed to provide a lot of the basis for solidifying the idea of evolution. But I'm not sure we've come very far since then.
+
+[02:02:54] Art Bell:  
+Think the day-
+
+[02:02:54] Jon Beckwith:  
+But I would agree. On the face of it, it would seem to sort of make a more and more rational explanation available for how we evolved.
 
 [02:03:03] Art Bell:  
 Do you think the day will come when man will have in his own hands his future evolution? That if we want to take quantum leaps in evolution, it will be within our own grasp.
@@ -1496,10 +1502,22 @@ Going way back,
 Yes,
 
 [02:34:23] Jon Beckwith:  
-I don't offhand remember a case of that sort.
+I don't offhand remember
+
+[02:34:26] Art Bell:  
+Uh-huh.
+
+[02:34:27] Jon Beckwith:  
+a case of that sort.
 
 [02:34:29] Art Bell:  
-You probably would. That's happened. Yeah. Okay. First-time caller line, you're on the air with Professor Beckwith. Hello.
+Yeah, and you probably would.
+
+[02:34:30] Jon Beckwith:  
+That's happened, yeah.
+
+[02:34:31] Art Bell:  
+Well, yeah. Okay. First-time caller line, you're on the air with Professor Beckwith. Hello.
 
 [02:34:38] Caller 10 (Chuck):  
 Hi, this is Chuck calling from Monroe, Washington.

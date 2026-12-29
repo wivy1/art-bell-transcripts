@@ -1052,10 +1052,22 @@ No, it'd be very difficult. Now, sometimes we do take a gene from something that
 Right.
 
 [01:33:14] Michael Fumento:  
-Comes from taking a gene from a bacterium that was discovered 100 years ago and found to be very lethal to moths and to specifically, but to those that attack plants. They took that a single gene from that bacterium and put it into corn, and they put it into cotton, and now they're putting into other plants as well. And the result is that you need far less insecticide for those plants. Instead, you get a very the insecticide is built into the plant. Many advantages of that. One is, as I said, a lot less spraying, so you get less insecticide spray runoff into sewers and into rivers and what have.
+Comes from taking a gene from a bacterium that was discovered 100 years ago and found to be very lethal to moths and to specifically, but to those that attack plants. They took that a single gene from that bacterium and put it into corn, and they put it into cotton, and now they're putting into other plants as well. And the result is that you need far less insecticide for those plants. Instead, you get a very the insecticide is built into the plant. Many advantages of that. One is, as I said, a lot less spraying, so you get less insecticide spray runoff into sewers and into rivers and what have you.
 
 [01:34:04] Art Bell:  
-Sounds like a panacea, but right. But you know, Michael, I've got something I want to ask you about. I also heard tell. It's an interesting expression, isn't it? Heard tell that in one of these splicing efforts, oh gosh, there was a side effect. It seems like a bunch of butterflies died. You hear anything about that?
+Sounds like a panacea, but-
+
+[01:34:06] Michael Fumento:  
+Right.
+
+[01:34:06] Art Bell:  
+But you know, Michael, I've got something I want to ask you about.
+
+[01:34:09] Michael Fumento:  
+Okay.
+
+[01:34:10] Art Bell:  
+I also heard tell. It's an interesting expression, isn't it? Heard tell that in one of these splicing efforts, oh gosh, there was a side effect. It seems like a bunch of butterflies died. You hear anything about that?
 
 [01:34:28] Michael Fumento:  
 Yeah, you might say so. You're setting me up on this one.

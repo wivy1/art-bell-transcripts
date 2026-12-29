@@ -487,10 +487,10 @@ Hi.
 There were three things real quick I want to tell you. You had just mentioned something about this Shell Oil company. This what this gentleman was saying.
 
 [00:34:39] Art Bell:  
-The chairman of Shell. Yeah,
+The chairman of Shell Oil.
 
-[00:34:41] Caller 5:  
-They just had something on a science project about this cable. We're on the verge of a new ice age. They said we're right on the brink, and they said it could come in overnight. And if it's the weather stayed like it is right now, the heat and the moisture, they said that this will take us over the brink. They've checked everything. They've done core samples. They've checked the shell animals. The same things happening. The salt salinization of the water is not going as far as it should, and then coming back to us like it's supposed to.
+[00:34:40] Caller 5:  
+Yeah. They just had something on a science project about this on cable. We're on the verge of a new ice age. They said we're right on the brink, and they said it could come in overnight. And if it's the weather stayed like it is right now, the heat and the moisture, they said that this will take us over the brink. They've checked everything. They've done core samples. They've checked the shell animals. The same things happening. The salt salinization of the water is not going as far as it should, and then coming back to us like it's supposed to.
 
 [00:35:10] Art Bell:  
 Well, when you hear the chairman of Shell Oil say something like that, and you hear the big insurance companies, Lloyd's, and the rest of them concerned they won't be able to cover things because they're going to get so bad. You better be listening.
@@ -618,13 +618,7 @@ I have a few things to say.
 You do, huh?
 
 [00:39:11] Caller 8:  
-Yeah. First of all, I think Saddam Hussein was probably better for Iraq than we are.
-
-[00:39:17] Art Bell:  
-Because
-
-[00:39:18] Caller 8:  
-I mean, like, he, we're just going in there and stuff, and we have no real motive to be there. I mean, you know, there's no weapons.
+Yeah. First of all, I think Saddam Hussein was probably better for Iraq than we are. 'Cause I mean, like, he, we're just going in there and stuff, and we have no real motive to be there. I mean, you know, there's no weapons.
 
 [00:39:27] Art Bell:  
 Well, I don't know about that. We probably don't have the stated motive.
@@ -2013,10 +2007,10 @@ Well, we've run now, what we're on our fifteenth couple.
 Yes.
 
 [02:08:15] Dean Radin:  
-And the statistics are pretty strong. At this point, it's about 1 in 1,000 odds. Odds of 1,000 to 1. What we're looking at is by chance.
+And the statistics are pretty strong. At this point, it's about 1 in 1,000 odds. Odds of 1,000 to 1. What we're looking at is by chance. It's pretty good.
 
 [02:08:25] Art Bell:  
-It's pretty good. Oh, that's no, that's very good. All right, Dean, hold tight. Dean Radin is my guest. You're going to want to check out his book. I just know it. It's called The Conscious Universe. Amazon.com, of course, and through our website and his website connected to ours. Dean Radin, Ph.D., my guest, and I'm Art Bell. This is Coast to Coast AM.
+Thousand to one. Oh, that's, that's, no, that's very good. All right, Dean, hold tight. Dean Radin is my guest. You're going to want to check out his book. I just know it. It's called The Conscious Universe. Amazon.com, of course, and through our website and his website connected to ours. Dean Radin, Ph.D., my guest, and I'm Art Bell. This is Coast to Coast AM.
 
 [02:09:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -2487,10 +2481,10 @@ Yes, but leveling drugs like lithium, for example.
 Yes.
 
 [02:40:17] Art Bell:  
-But
+Um.
 
 [02:40:18] Dean Radin:  
-We know even from much simpler tests involving caffeine and alcohol, caffeine helps and alcohol does not. You know, caffeine will improve performance a little bit, and alcohol will suppress it.
+But we, we know even from much simpler tests involving caffeine and alcohol, caffeine helps and alcohol does not. You know, caffeine will improve performance a little bit, and alcohol will suppress it.
 
 [02:40:32] Art Bell:  
 No question.

@@ -1586,7 +1586,13 @@ No, they don't seem to want to. Although Richard, and I think you're the one who
 [02:02:10] Richard C. Hoagland:  
 Yes.
 
-Again, we come back to the politics. Yes, Dan Goldin sat on the Freedom Foundation Forum last December or last November, as Mars Surveyor was leaving for Mars within a couple of days, and saying all these neat things about, well, we don't always agree, but you know, NASA must be responsive, and there are taxpayers who really believe this stuff. Wink, wink, and giggle, giggle. All right. Yeah, I know. And if we can, the operative words here, Art, is if we can. They have given themselves enough wiggle room to fly the Enterprise through.
+Again, we come back to the politics. Yes, Dan Goldin sat on the Freedom Foundation Forum last December or last November, as Mars Surveyor was leaving for Mars within a couple of days, and saying all these neat things about, well, we don't always agree, but you know, NASA must be responsive, and there are taxpayers who really believe this stuff. Wink, wink, hint, hint, giggle, giggle. All right.
+
+[02:02:34] Art Bell:  
+Yeah, I know.
+
+[02:02:36] Richard C. Hoagland:  
+And if we can, the operative words here, Art, is if we can. They have given themselves enough wiggle room to fly the Enterprise through.
 
 [02:02:45] Art Bell:  
 Yeah.
@@ -1634,7 +1640,13 @@ What I was going to say is, look...
 But this is where I'm going. I want to ask Tom, Richard. Hold on a second. I want to ask Tom if he agrees that there is enough scientific validity to the geometry that you have explained, Richard, to make a compelling argument for high-resolution imaging or any other project to go there, do you agree with that, Tom?
 
 [02:03:57] Tom Van Flandern:  
-Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably. We talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets. Right. And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face,
+Yes, I do. I think that the case was available almost from the first time the face was noticed that we should take a look at that region in high resolution at the very next opportunity. But interestingly, although my opinion was the truth of the matter could go either way, artificial or natural, up through very recent months, your show and my last appearance as a guest of yours has influenced this matter considerably, because we talked then about comet Hale-Bopp and the exploded planet hypothesis as the origin of comets.
+
+[02:04:38] Art Bell:  
+Right.
+
+[02:04:39] Tom Van Flandern:  
+And I mentioned that Mars was probably a satellite or moon of the planet that exploded 65 million years ago. And one of the evidences that that was the case, there are quite a few, was the evidence that the pole of Mars has undergone a rather extreme and sudden shift in the geological past, and that would have happened if a planet had exploded in its face,
 
 [02:05:05] Art Bell:  
 Uh-huh.
@@ -2340,7 +2352,25 @@ Yeah. Well, all right. In standard Kirlian photography, you take a test object a
 Right.
 
 [02:40:45] Richard C. Hoagland:  
-And the plate is in contact with a piece of photographic film, usually color film, and the aura or a non-visible surrounding effect in space, when the field is applied, shows up on the photographic plate underneath. Right. And it's not light; it's something else. Now there are those who dismiss as merely a coronal discharge. Right, is not that. When you do it with living things like leaves, if you cut the leaf, slice it off like two thirds from the top.
+And the plate is in contact with a piece of photographic film, usually color film, and the aura or a non-visible surrounding effect in space,
+
+[02:41:04] Art Bell:  
+Uh-huh.
+
+[02:41:04] Richard C. Hoagland:  
+When the field is applied, shows up on the photographic plate underneath.
+
+[02:41:09] Art Bell:  
+Right.
+
+[02:41:10] Richard C. Hoagland:  
+And it's not light; it's something else. Now there are those who dismiss this as merely a coronal discharge.
+
+[02:41:17] Art Bell:  
+Right.
+
+[02:41:17] Richard C. Hoagland:  
+It's not that. When you do it with living things like leaves, if you cut the leaf, slice it off like two thirds from the top.
 
 [02:41:26] Art Bell:  
 Right.
@@ -2475,7 +2505,7 @@ Oh, hi. This is Roy. I'm in Nampa, Idaho.
 Yes, sir.
 
 [02:44:46] Caller 5 (Roy):  
-Great to talk to both of you. I feel like I won the lottery or something. I don't see how. I don't see how. Well, who is a Democrat? Got Charlie, liberal, and the guy you call the Devil's Toad Jim. I don't see how they seem to get through it. Well, but what, Mike? what I wanted to say, and I'm sort of confused. I find really plausible your theory that there's a black technology that they have and they're using, and it's probably real cheap to use, and then they want to make money off of this other one, you know, like just to keep themselves in the box. I also think it's plausible that these things are from outer space. I also think it could be plausible that these are spirits totally tricking us. I mean, any of these could be true. 
+Great to talk to both of you. I feel like I won the lottery or something. I don't see how. I don't see how. Well, who is a Democrat? Got Charlie, liberal, and the guy you call the Devil's Toad Jim. I don't see how they seem to get through it. Well, but what, my qu- what I wanted to say, and I'm sort of confused. I find really plausible your theory that there's a black technology that they have and they're using, and it's probably real cheap to use, and then they want to make money off of this other one, you know, like just to keep themselves in the box. I also think it's plausible that these things are from outer space. I also think it could be plausible that these are spirits totally tricking us. I mean, any of these could be true. 
 
 And but you seem to project two theories. One is that it's the humans doing it, and they want to keep it quiet so we don't know they have the technology. And the other one is that they're so there's really aliens, and maybe the aliens are telling us not to, you know, you know they're contacting government, but they don't want the people to know. Now, if it is just a black technology and we humans are doing it, why would they be so weirded out that we would even test for organic chemicals on Europa? And also, why would there be a conspiracy not to let us look at the core of a comet? How would that fit either of those theories?
 
@@ -2512,7 +2542,13 @@ Option num- but I can't. I don't have enough information yet. We need more data.
 Yeah,
 
 [02:47:30] Richard C. Hoagland:  
-That's telling us that somebody is afraid for some reason. Now there would be an internal reason to be afraid. It would open the system to too much discussion about everything else they've been hiding. Right. So don't keep them down on the farm and don't let them know anything interesting. Or maybe there is an outside influence, meaning if it is humans that have left all this stuff in the solar system, and they're here now, you know they're back. they, being in touch with our guys in power, might have simply laid down the law and said, "You're not going to let this out of the bag." 
+That's telling us that somebody is afraid for some reason. Now there would be an internal reason to be afraid. It would open the system to too much discussion about everything else they've been hiding.
+
+[02:47:45] Art Bell:  
+Right.
+
+[02:47:45] Richard C. Hoagland:  
+So don't keep them down on the farm and don't let them know anything interesting. Or maybe there is an outside influence, meaning if it is humans that have left all this stuff in the solar system, and they're here now, you know they're back. they, being in touch with our guys in power, might have simply laid down the law and said, "You're not going to let this out of the bag." 
 
 And what happened is that that overt policy from the exterior bumped up against the natural scientific bubbling enthusiasm within the system from the interior, and this sudden flip flop is where it hit the it basically hit the fan. All right. I can't prove any of this. It's just an idea. And what I found in our investigation, our 15 years, is if we follow the most outrageous ideas, not screen them, not filter them, not say, "Oh no, that can't happen." Yes. Eventually, you find out. Where you don't find out is when you say, "Oh no, that can't possibly happen."
 

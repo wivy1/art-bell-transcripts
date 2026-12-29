@@ -408,7 +408,13 @@ You know, and then they were street cops, and you know I think they had it right
 Yeah, I saw the recent thing in Santa Cruz last day or so. Did that go all right without people getting arrested?
 
 [00:39:18] Billy Rogers:  
-Yeah, absolutely. I mean, and I think that makes the case that Nevada can set up a program to distribute marijuana. Yeah, it went fine. The Drug Enforcement Administration didn't show up and arrest the mayor. And you know, when people say the federal government's going to shut down, you know, the state from distributing marijuana, you know, I just kind of say, what are they going to do? Arrest the governor? I mean, the bottom line is, I think there's a difference when-
+Yeah, absolutely. I mean, and I think that makes the case that Nevada can set up a program to distribute marijuana. Yeah, it went fine. The Drug Enforcement Administration didn't show up and arrest the mayor.
+
+[00:39:31] Art Bell:  
+Interesting.
+
+[00:39:31] Billy Rogers:  
+And you know, when people say the federal government's going to shut down, you know, the state from distributing marijuana, you know, I just kind of say, what are they going to do? Arrest the governor? I mean, the bottom line is, I think there's a difference when-
 
 [00:39:44] Art Bell:  
 I wouldn't rule out anything, Billy.
@@ -668,7 +674,13 @@ Yeah, I've run with them on the highway, and they also, by the way, know the ver
 They sure do.
 
 [01:02:16] Art Bell:  
-And so this is all the kind of information you can get from CB. Yeah, yeah, and that's right. The best, cheapest places to get gas. And there's an accident, you hear about it. If there's a road problem, you hear about it. If you've got to take a road to avoid an hour's wait, you hear about it. That's what you get on CB. Bonnie, hold on. We'll be right back to Bonnie Crystal, the big part of the show lying directly ahead of us. Well, I'm having Bonnie look at the photographs on my website of the thing from Egypt the other night. We'll talk about that here in a moment because Bonnie's an underground cave explorer, some of the deepest caves in the entire world. I'm Art Bell.
+And so this is all the kind of information you can get from CB.
+
+[01:02:18] Bonnie Crystal:  
+And cheap gas.
+
+[01:02:19] Art Bell:  
+Yeah, and that's right. The best, cheapest places to get gas. And there's an accident, you hear about it. If there's a road problem, you hear about it. If you've got to take a road to avoid an hour's wait, you hear about it. That's what you get on CB. Bonnie, hold on. We'll be right back to Bonnie Crystal, the big part of the show lying directly ahead of us. Well, I'm having Bonnie look at the photographs on my website of the thing from Egypt the other night. We'll talk about that here in a moment because Bonnie's an underground cave explorer, some of the deepest caves in the entire world. I'm Art Bell.
 
 [01:03:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -1600,10 +1612,10 @@ Well, Jessica, I also named a separate cave Jessica's Cave as well. She's a very
 Okay.
 
 [01:54:03] Bonnie Crystal:  
-And I and also I think that she can see the crossroads of different kinds of technologies in ways that she's a genius. Okay. And so I thought, okay, this is the crossroads of this entire cave system here. I thought I'll call this Jessica Junction. And had a catchy name. You know, we like to name things in caves funny names. Okay. If you go into Lechuguilla Cave, which is an underground wilderness area, we have named it. There's 100 miles of passage in this cave and all kinds of beautiful formations. But because you're seeing these for the first time, there's no real reference point. You don't get to say, okay, here's something that's previously on the map because you make the map, so you get to name these places as an explorer.
+And I and also I think that she can see the crossroads of different kinds of technologies in ways that she's a genius. Okay. And so I thought, okay, this is the crossroads of this entire cave system here. I thought I'll call this Jessica Junction. And had a catchy name. You know, we like to name things in caves funny names. Okay. If you go into Lechuguilla Cave, which is an underground wilderness area, we have named it. There's 100 miles of passage in this cave and all kinds of beautiful formations. But because you're seeing these for the first time, there's no real reference point. You don't get to say, okay, here's something that's previously on the map because you make the map, so you get to name these places as an explorer, and you- so cavers have-
 
-[01:54:54] Art Bell:  
-And you, so cavers have. What happens to the map and the names? I mean, when you get back and you register all this somewhere, or you send it into some publication, or how does it get remembered and reprinted so the next explorer can take advantage of it?
+[01:54:55] Art Bell:  
+What happens to the map and the names? I mean, when you get back and you register all this somewhere, or you send it into some publication, or how does it get remembered and reprinted so the next explorer can take advantage of it?
 
 [01:55:11] Bonnie Crystal:  
 Well, these maps are generally closely guarded secrets of most cavers and explorers, and they exchange them with each other. We try to minimize the impact of the public on caves where there's a potential for either danger of the public, or that they will be vandalized, so we have separate storehouses, you might say, of cave maps. In some cases, we let the National Park Service, if it's in a national park, know about the cave. We give them the cave; they hang on to it. Sometimes these are used by archaeologists. Sometimes they're used by other scientists studying bacteria or microbes in caves, or speleothems, paleomagnetism. But we mark on the cave these little neat little names because we get to do that. You know, it's a fun thing. Places like Apricot Pit, the China Shop.
@@ -1965,7 +1977,7 @@ It. In other words, you really so he did run into something. So then it is possi
 Yeah.
 
 [02:24:02] Art Bell:  
-Bonnie, hold on. We're going to take calls. I should have done it this afternoon. We'll get it get to it directly. Coming up from the high desert with Bonnie Crystal. I'm Art Bell.
+Bonnie, hold on. We're going to take calls. I should have done it this half hour. We'll get it get to it directly. Coming up from the high desert with Bonnie Crystal. I'm Art Bell.
 
 [02:25:25] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
