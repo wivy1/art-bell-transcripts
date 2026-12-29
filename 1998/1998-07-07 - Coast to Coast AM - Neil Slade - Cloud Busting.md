@@ -497,7 +497,7 @@ KABC.
 That's right.
 
 [00:29:41] Caller 8 (Jim):  
-Yeah. Now he used to do a lot with work with the Nikola Tesla type people and people were looking into those sort of things. And supposedly he left in order to go to work with their organization of some sort.
+Yeah. Now he used to do a lot with work with the Nikola Tesla type people and people were looking into those sort of things. And supposedly he left in order to go to work with their organization of some sort or some-
 
 [00:29:53] Art Bell:  
 The Tesla- International Tesla Organization?
@@ -3065,7 +3065,7 @@ And hello there. And this is amazing. I have tried for over two years to call in
 Sure.
 
 [03:14:58] Caller 25 (Mary):  
-And tonight I said I'm going to click my amygdala forward. And darn, if you didn't answer about the second or third ring.
+And tonight I said I'm going to click my amygdala forward. And darn, if you didn't answer on about the second or third ring.
 
 [03:15:06] Neil Slade:  
 No kidding.
@@ -3098,7 +3098,13 @@ Are you Mary B?
 Yeah.
 
 [03:15:39] Neil Slade:  
-Oh, well, you know, you. I think part of your. Let's see, you're in the Supercharge book, I took an excerpt from one of your emails where you described what I believe was one of the results that you had from clicking forward, and it was such a good example. I put it in the book, so I should have sent you a free book.
+Oh, well, you know, you. I think part of your. Let's see, you're in the Supercharge book, I took an excerpt from one of your emails
+
+[03:15:48] Caller 25 (Mary):  
+Well, cool!
+
+[03:15:48] Neil Slade:  
+where you described what I believe was one of the results that you had from clicking forward, and it was such a good example. I put it in the book, so I should have sent you a free book.
 
 [03:16:00] Caller 25 (Mary):  
 Oh, outstanding! That was with the tarot cards, right? And the futures market.

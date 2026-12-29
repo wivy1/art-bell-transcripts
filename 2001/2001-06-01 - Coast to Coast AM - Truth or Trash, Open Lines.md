@@ -5740,13 +5740,25 @@ We had 10 copiers on the truck. Okay.
 10 what?
 
 [03:31:34] Caller 103 (John):  
-Copying machines. I delivered copying machines. Ah. For a particular. Yes. I don't know if I can say their names.
+Copying machines. I delivered copying machines for-
 
-[03:31:40] Art Bell:  
-Nah, that's right. Okay.
+[03:31:37] Art Bell:  
+Ah.
 
-[03:31:42] Caller 103 (John):  
-So anyway, I follow this map and it takes me down Adam Road.
+[03:31:38] Caller 103 (John):  
+For a particular-
+
+[03:31:39] Art Bell:  
+Yes.
+
+[03:31:39] Caller 103 (John):  
+I don't know if I can say their names.
+
+[03:31:41] Art Bell:  
+Nah, that's right. Don't-
+
+[03:31:41] Caller 103 (John):  
+Okay. So anyway, I follow this map and it takes me down Adam Road.
 
 [03:31:46] Art Bell:  
 Mm-hmm.

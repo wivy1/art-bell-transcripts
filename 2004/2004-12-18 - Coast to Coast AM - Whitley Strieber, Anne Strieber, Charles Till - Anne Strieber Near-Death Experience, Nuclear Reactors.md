@@ -233,7 +233,13 @@ Like, well, I have no idea what that was. I'm-
 Yeah, yeah, and I thought that cat lied to me. That cat lied.
 
 [00:25:44] Art Bell:  
-Yeah, well, that's what it was. It was a concocted, well-thought-out, presented lie.
+Yeah, well, that's what it was. It was a concocted, well-thought-out-
+
+[00:25:49] Anne Strieber:  
+Yes.
+
+[00:25:49] Art Bell:  
+Presented lie. I- Anne, I-
 
 [00:25:51] Anne Strieber:  
 And another time he got out in the middle of the winter, escaped, you know, from our country house, and he was out all night. We worried to death, and our son was away at school, and we thought, oh God, he's going to come home, and there'll be no cat. You know, his pet is gone, and finally he came back, and of course, Art, you know, the first thing he did when he came home, don't you?
@@ -251,7 +257,19 @@ Well, at least he used the box.
 I mean, this cat had had so few instincts he couldn't pee in the woods.
 
 [00:26:26] Art Bell:  
-Well, Anne, here's what I've said on the air and what I feel. I have four cats, as you know, and they all have. I've watched them so carefully. They have a sense of themselves. I've got one that admires himself in the mirror and practices looking cute. Okay, that's an important thing-a sense of self-and they have distinct personalities. They're as different as two people's personalities could be from each other. They have every emotion. It seems like as same as humans. In other words, all these crucial things that, to me, add up to what we call a personality or a soul. I'm not sure.
+Well, Anne, here's what I've said on the air and what I feel. I have four cats, as you know, and they all have. I've watched them so carefully. They have a sense of themselves. I've got one that admires himself in the mirror and practices looking cute.
+
+[00:26:41] Anne Strieber:  
+Oh yeah, I bet.
+
+[00:26:42] Art Bell:  
+Okay, that's an important thing-a sense of self.
+
+[00:26:45] Anne Strieber:  
+Uh-huh.
+
+[00:26:45] Art Bell:  
+And they have distinct personalities. They're as different as two people's personalities could be from each other. They have every emotion. It seems like as same as humans. In other words, all these crucial things that, to me, add up to what we call a personality or a soul. I'm not sure.
 
 [00:27:08] Anne Strieber:  
 I think they really do.

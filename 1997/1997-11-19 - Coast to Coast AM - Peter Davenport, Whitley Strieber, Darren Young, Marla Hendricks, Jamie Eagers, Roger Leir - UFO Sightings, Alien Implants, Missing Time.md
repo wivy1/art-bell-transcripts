@@ -1490,7 +1490,13 @@ Yes. You know, you put in a little more anesthetic and go about the job. But thi
 Of course.
 
 [02:20:01] Dr. Roger Leir:  
-So we used a sharp surgical blade, and second surprise, we couldn't cut through the membrane. Wow! These surgical blades are pretty sharp, aren't? And you can purpose or sometimes inadvertently.
+So we used a sharp surgical blade, and second surprise, we couldn't cut through the membrane.
+
+[02:20:09] Art Bell:  
+Wow!
+
+[02:20:09] Dr. Roger Leir:  
+These, these surgical blades are pretty sharp, Art, and you can whittle a bone with one, either on purpose or sometimes inadvertently.
 
 [02:20:19] Art Bell:  
 Sure.
@@ -1538,7 +1544,7 @@ So you can say, well, one individual. Let's take one individual with some a pecu
 Both with abduction backgrounds.
 
 [02:24:26] Dr. Roger Leir:  
-Both with abduction backgrounds, and both with objects in them which are almost identical. In fact, they were so identical that when placed on a surgical sponge, you could literally not tell one from the other. Now we put they go back to Texas with Derrel. He, in the presence of a chemist and another analyst, takes the objects out and subjects them to black ultraviolet light. And there's a reason for this. But he found that they, all three objects, fluoresce a brilliant green. Some of this brilliant green fluorescence has been found on certain areas of the bodies of abductees. So why were they on these objects? We do not know, and we believe that there's certainly more than a coincidence here. Too many what else they found was if they were objects were dried, if they were left out, dried out of solution, the membrane became brittle, and they were able to scrape, literally scrape the membrane off of the metallic object that was within. He sent that back to me, and I sent that out for analysis.
+Both with abduction backgrounds, and both with objects in them which are almost identical. In fact, they were so identical that when placed on a surgical sponge, you could literally not tell one from the other. Now we put them in solution, and they go back to Texas with Derrel. He, in the presence of a chemist and another analyst, takes the objects out and subjects them to black ultraviolet light. And there's a reason for this. But he found that they, all three objects, fluoresce a brilliant green. Some of this brilliant green fluorescence has been found on certain areas of the bodies of abductees. So why were they on these objects? We do not know, and we believe that there's certainly more than a coincidence here. Too many what else they found was if they were objects were dried, if they were left out, dried out of solution, the membrane became brittle, and they were able to scrape, literally scrape the membrane off of the metallic object that was within. He sent that back to me, and I sent that out for analysis.
 
 [02:25:57] Art Bell:  
 Doctor, how could something that, when wet, resist a surgical knife, and then dry become so brittle you could just scrape it away? Are you aware of any sort of chemical substance that could exhibit that?
@@ -1946,7 +1952,25 @@ I'm in Seattle, Washington.
 Seattle, okay.
 
 [03:17:10] Caller 2:  
-And I work for a major U.S. carrier. I've been with a carrier for 18 years. Aircraft carrier? U.S. Carrier. Yes. Yes. Like I hesitate to mention the name of that. Ah, that's all right. Okay. So 1994. I'm in the evenings. Received a call in a reservation center from a gentleman. I pulled up an itinerary, and we have extensive information about the passengers. It's confidential.
+And I work for a major U.S. carrier. I've been with a carrier for 18 years.
+
+[03:17:16] Art Bell:  
+Aircraft carrier?
+
+[03:17:17] Caller 2:  
+U.S. carrier, yes.
+
+[03:17:18] Art Bell:  
+Okay.
+
+[03:17:19] Caller 2:  
+I hesitate to mention the name of the airline.
+
+[03:17:22] Art Bell:  
+That's all right. Don't.
+
+[03:17:23] Caller 2:  
+Okay. So 1994. I'm in the evenings. Received a call in a reservation center from a gentleman. I pulled up an itinerary, and we have extensive information about the passengers. It's confidential.
 
 [03:17:38] Art Bell:  
 Sure.

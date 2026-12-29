@@ -1507,10 +1507,22 @@ I took some photographs, as a matter of fact. So maybe I'll be able to show you.
 West of the Rockies, you're on the air. Good morning.
 
 [02:11:23] Caller 6:  
-Hello. Hello. Are you on the air?
+Hello.
+
+[02:11:23] Art Bell:  
+Hello.
+
+[02:11:24] Caller 6:  
+Are you on the air?
 
 [02:11:25] Art Bell:  
-Well, that is a reasonable question to ask these days, but it would appear so.
+Well-
+
+[02:11:26] Caller 6:  
+I mean, am I on the air?
+
+[02:11:27] Art Bell:  
+That is a reasonable question to ask these days, but it would appear so.
 
 [02:11:31] Caller 6:  
 Okay.

@@ -973,10 +973,16 @@ Good morning, Art.
 Good morning. Where are you?
 
 [01:42:56] Caller 12:  
-Well, Elvis says Hall.
+Well, Elvis says hi.
 
 [01:42:58] Art Bell:  
-Elvis says Memphis, huh? Uh huh. All right.
+Elvis says hi. Memphis, huh?
+
+[01:43:01] Caller 12:  
+Uh huh.
+
+[01:43:02] Art Bell:  
+All right.
 
 [01:43:02] Caller 12:  
 By the way, my wife is very jealous. She says that you spend more nights with me than she does, which I'm a truck driver and I listen to you all the time. But getting down to brass tacks, it seems as though I've been a magnet all my life for I don't know supernatural experiences or whatever.
@@ -1021,7 +1027,13 @@ You know, she's going to come over, you know, try to scare me because you know I
 Mm-hmm.
 
 [01:46:15] Caller 12:  
-And I got out of the shower and dried off, you know, just kind of casually walked through the living room and looked around and wasn't anybody there. And there was a time when in the springtime I had windows that I would open and draw the curtains back and use a ceiling fan. And I woke up one morning about one thirty or two, which is nothing unusual when I'm at home. And I lit a cigarette and was sitting there smoking it or laying there, and I felt somebody sit down on the bed. It's a water bed, and there's a mirrored headboard. Yes. So I look at the headboard, you know, because I'm kind of curious because I'm the only one there, and there's no one there. But you could feel the bed move. You know, we're talking about a full motion mattress.
+And I got out of the shower and dried off, you know, just kind of casually walked through the living room and looked around and wasn't anybody there. And there was a time when in the springtime I had windows that I would open and draw the curtains back and use a ceiling fan. And I woke up one morning about one thirty or two, which is nothing unusual when I'm at home. And I lit a cigarette and was sitting there smoking it or laying there, and I felt somebody sit down on the bed. It's a water bed, and there's a mirrored headboard.
+
+[01:46:55] Art Bell:  
+Yes.
+
+[01:46:56] Caller 12:  
+So I look at the headboard, you know, because I'm kind of curious because I'm the only one there, and there's no one there. But you could feel the bed move. You know, we're talking about a full motion mattress.
 
 [01:47:07] Art Bell:  
 Oh, I know. I know. You could feel the displacement of the water. There would be no doubt about the fact that something was on the bed.
@@ -1549,7 +1561,13 @@ I jump up out of bed, shoot for the back door. I've got my hand on the deadbolt.
 Yes.
 
 [02:37:28] Caller 17 (Mike):  
-And I realize, okay, I knew enough that this is some kind of demon or some kind of devil or a soldier or something. If I pull them out, then I'm acknowledging. If I run out of the house, then I'm not dealing with it. So I just said, "Hey, I've got to face this now, or this is going to go on forever." And I didn't want to move, but anyway, I just looked over and I said, "I realized that moment, just in a moment of clarity, I just looked at this woman, and it was a woman talking like a man, which was scary." And I said no, and I just remember walking back and laying back down into my body, and it never came again, and that ended it. Wow! But it was as real as anything.
+And I realize, okay, I knew enough that this is some kind of demon or some kind of devil or a soldier or something. If I pull them out, then I'm acknowledging. If I run out of the house, then I'm not dealing with it. So I just said, "Hey, I've got to face this now, or this is going to go on forever." And I didn't want to move, but anyway, I just looked over and I said, "I realized that moment, just in a moment of clarity, I just looked at this woman, and it was a woman talking like a man, which was scary." And I said no, and I just remember walking back and laying back down into my body, and it never came again, and that ended it.
+
+[02:38:12] Art Bell:  
+Wow!
+
+[02:38:13] Caller 17 (Mike):  
+But it was as real as anything.
 
 [02:38:14] Art Bell:  
 At the very least, you should have followed up with a tetanus shot.
@@ -2170,7 +2188,13 @@ Yeah, I am.
 Must be.
 
 [03:34:37] Caller 25:  
-And I observed the sheep standing in the corner of the fenced-in area, still as a statue, while the entirety the other part of the flock was stuffing their face in a typical sheep-like manner. Sure. A couple of days later, I saw same thing. Flock together munching, strange statue-like sheep on the other side of field not eating. So the next week, the same thing, but this time that rancher was there. So I asked him, you know, why the statue-like sheep was so weird? Did someone clock in the head or something? It's the darnest sheep, he said. That sheep won't eat in the daytime, only at night. I said, bizarre. He said, you can say that again. It's so scared of other. It's also scared other sheep, but product is product, and that's what counts. I said that's for sure. So that one night I was coming back from the party, and I was walking by, and I could see a lone sheep that the lone sheep eating or chewing in the moonlight. All the other sheep, needless to say, were sleeping. But I couldn't see the sheep put its head down to pull up grass or hay. You know what's going on here? I was kind of really was weird.
+And I observed the sheep standing in the corner of the fenced-in area, still as a statue, while the entirety the other part of the flock was stuffing their face in a typical sheep-like manner.
+
+[03:34:46] Art Bell:  
+Sure.
+
+[03:34:46] Caller 25:  
+A couple of days later, I saw same thing. Flock together munching, strange statue-like sheep on the other side of field not eating. So the next week, the same thing, but this time that rancher was there. So I asked him, you know, why the statue-like sheep was so weird? Did someone clock in the head or something? It's the darnest sheep, he said. That sheep won't eat in the daytime, only at night. I said, bizarre. He said, you can say that again. It's so scared of other. It's also scared other sheep, but product is product, and that's what counts. I said that's for sure. So that one night I was coming back from the party, and I was walking by, and I could see a lone sheep that the lone sheep eating or chewing in the moonlight. All the other sheep, needless to say, were sleeping. But I couldn't see the sheep put its head down to pull up grass or hay. You know what's going on here? I was kind of really was weird.
 
 [03:35:39] Art Bell:  
 You mean it was eating in midair?
@@ -2386,7 +2410,13 @@ And I was coming home from a Halloween party, and I love listening to your show.
 Okay.
 
 [03:45:38] Caller 28 (Anita):  
-And but it was is that I'm single and I can't have children, and there is an adoption that I was trying to go through, a private adoption, and it was really a scary procedure because the girl kept going, you know, one month yes, one month no, you know, and so it was just very difficult. And I had really been pondering and wondering, well, should I go through with this or not? And I was lying on my sofa one night. I'd fallen asleep, and I had, you know, I was, I kind of had woken up a little bit. I wasn't really, I was in that daze, you know, that in and out kind of sleep. Sure. And it was really strange because I had drifted off again, and I hadn't really been thinking about this too, you know, too much that night or anything. So it wasn't like I went to I fell asleep with this on my mind, and it was the most incredible feeling. I woke up to a little girl kissing my cheek.
+And but it was is that I'm single and I can't have children, and there is an adoption that I was trying to go through, a private adoption, and it was really a scary procedure because the girl kept going, you know, one month yes, one month no, you know, and so it was just very difficult. And I had really been pondering and wondering, well, should I go through with this or not? And I was lying on my sofa one night. I'd fallen asleep, and I had, you know, I was, I kind of had woken up a little bit. I wasn't really, I was in that daze, you know, that in and out kind of sleep.
+
+[03:46:23] Art Bell:  
+Sure.
+
+[03:46:24] Caller 28 (Anita):  
+And it was really strange because I had drifted off again, and I hadn't really been thinking about this too, you know, too much that night or anything. So it wasn't like I went to I fell asleep with this on my mind, and it was the most incredible feeling. I woke up to a little girl kissing my cheek.
 
 [03:46:47] Art Bell:  
 Really?
@@ -2599,7 +2629,13 @@ This is Dixie in Houston.
 Dixie in Houston. Hello there.
 
 [04:13:37] Caller 30 (Dixie):  
-Hello. This is a story that my mother always told about Fort Washita, which was, I guess, a frontier fort just north of the Red River in Central Oklahoma. Yes. And the story went that an officer caught his wife in a compromising situation with another officer, and he beheaded both of them with his saber. And the story from that day on, that if you rode your horse through that area at night, Aunt Jane, which was the officer's wife, rode on the back of your horse with you through the area where the fort was. Very few people would get out and ride
+Hello. This is a story that my mother always told about Fort Washita, which was, I guess, a frontier fort just north of the Red River in Central Oklahoma.
+
+[04:13:49] Art Bell:  
+Yes.
+
+[04:13:50] Caller 30 (Dixie):  
+And the story went that an officer caught his wife in a compromising situation with another officer, and he beheaded both of them with his saber. And the story from that day on, that if you rode your horse through that area at night, Aunt Jane, which was the officer's wife, rode on the back of your horse with you through the area where the fort was. Very few people would get out and ride
 
 [04:14:24] Art Bell:  
 With or without a head.

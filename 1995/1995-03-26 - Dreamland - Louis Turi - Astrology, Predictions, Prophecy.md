@@ -1682,6 +1682,12 @@ Okay.
 Yes, I was wondering. I believe in psychic abilities, and I have some things that have happened to me, and I, you know, predictions that I have. I just can't control it. I never know when it's going to come to me.
 
 [01:27:20] Louis Turi:  
+Mm-hmm.
+
+[01:27:20] Caller 26:  
+And-
+
+[01:27:20] Louis Turi:  
 What's your question? Yeah.
 
 [01:27:21] Caller 26:  

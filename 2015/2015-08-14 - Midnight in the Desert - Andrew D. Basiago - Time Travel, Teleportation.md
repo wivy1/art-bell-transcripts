@@ -762,7 +762,19 @@ Well, you know, I did a lot of that back then.
 Yeah, and it kind of fits. I think.
 
 [01:45:48] Art Bell:  
-Listen, Andy, Andy, this is where we stop, and I'm going to open phone lines. Are you willing to face the public?
+Listen, Andy, Andy.
+
+[01:45:50] Andrew D. Basiago:  
+Yeah.
+
+[01:45:51] Art Bell:  
+This is where we stop, and I'm going to open phone lines.
+
+[01:45:55] Andrew D. Basiago:  
+Okey-doke.
+
+[01:45:55] Art Bell:  
+You willing to face the public?
 
 [01:45:57] Andrew D. Basiago:  
 Oh, absolutely. But I had to share that with you, and I think again.

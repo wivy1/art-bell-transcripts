@@ -221,7 +221,25 @@ Have you ever had to mow a lawn?
 I have, yes.
 
 [00:32:22] Art Bell:  
-Okay, well, when you mow a lawn, you do it methodically. I mean, you go absolutely up a row, down a row. You don't sort of jump over and do it. Correct. So I'm sure that's what they're doing. They're mowing the sky lawn, correct, a little bit at a time, and they try not to jump around. I'm sure.
+Okay, well, when you mow a lawn, you do it methodically. I mean, you go-
+
+[00:32:26] Caller 3 (Frank):  
+Absolutely.
+
+[00:32:27] Art Bell:  
+Up a row, down a row. You don't sort of jump over and do it.
+
+[00:32:29] Caller 3 (Frank):  
+Correct.
+
+[00:32:30] Art Bell:  
+So I'm sure that's what they're doing. They're mowing the sky lawn,
+
+[00:32:33] Caller 3 (Frank):  
+Correct.
+
+[00:32:33] Art Bell:  
+You know, a little bit at a time, and they try not to jump around. I'm sure.
 
 [00:32:36] Caller 3 (Frank):  
 We have some wonderful chaos algorithms that might help in that, with regard to new permutations. So I think when that's applied, we make it a very different picture of the universe. But listen, thank you very much, Art, and I look forward to your guest tonight.
@@ -434,7 +452,13 @@ I actually do think that people have the right.
 Well, I'm a libertarian. I think they ought to have a right, so that would come. But they don't, of course. There's laws against it anyway. That's the basis of it all. You think that it would affect people in this way? There must be kind of a list of reasons to have such a big war, Daniel.
 
 [00:54:36] Daniel Pinchbeck:  
-Yeah, I mean, and you know, you could also make the argument that however it's come down, it's you know, we have to see it as kind of. I mean, there are positive aspects too, you know, and it does seem like in the '60s and early '70s, you know, the culture wasn't ready for the kind of psychedelic evolution or revolution, and it was kind of shaking things loose, and the energy got really, really dark, you know, kind of symbolized by Charles Manson and the Rolling Stones' Altamont concert and stuff. Sure. In a way, we needed to step back, and I, you know, what I learned when I did Breaking Open the Head was that, you know, in the intervening like 30 years, there's been an amazing kind of underground investigation, and a lot more knowledge has been pulled together, and those people who've continued in the field have gone really, really deep and uncovered amazing amounts of information and material.
+Yeah, I mean, and you know, you could also make the argument that however it's come down, it's you know, we have to see it as kind of. I mean, there are positive aspects too, you know, and it does seem like in the '60s and early '70s, you know, the culture wasn't ready for the kind of psychedelic evolution or revolution, and it was kind of shaking things loose, and the energy got really, really dark, you know, kind of symbolized by Charles Manson and the Rolling Stones' Altamont concert and stuff.
+
+[00:55:03] Art Bell:  
+Sure.
+
+[00:55:03] Daniel Pinchbeck:  
+So in a way, we needed to step back, and I, you know, what I learned when I did Breaking Open the Head was that, you know, in the intervening like 30 years, there's been an amazing kind of underground investigation, and a lot more knowledge has been pulled together, and those people who've continued in the field have gone really, really deep and uncovered amazing amounts of information and material.
 
 [00:55:25] Art Bell:  
 How many people are actively working in these areas? Do you think, Daniel?

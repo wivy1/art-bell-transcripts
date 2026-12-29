@@ -2509,7 +2509,13 @@ Right?
 And you know, so he's going to be put in charge of that. The other thing I wanted to point out to you, in case you haven't heard about this, just came out of Newsweek last week. I'm a member of the old crowd in about 1975 when Reagan and Gorbachev were trying to bring down the nuclear weapons and sign treaties. I did a lot of marches back then for freezing nuclear weapons. I think we all thought that that was getting dismantled. Well, they come out now that Bush is going to sneak in this secret initiative. They call it the recapitalization initiative, and it's run by a general, Air Force general, a guy named Gordon. He's used to be the number two at the CIA. Now he's in charge of this. The gist of it is they want to rebuild the nuclear weapons establishment. Now I got, we all got to wonder, I think, when we think we're going to do a treaty with Putin and Russia. Now we're supposed to be bringing down our arsenals and needing less weapons. Why does Bush want to rebuild the nuclear weapons building establishment?
 
 [01:57:10] Art Bell:  
-And why put weapons in space? Exactly. Since we are the last remaining superpower on Earth, who exactly are we going to be fighting in space?
+And why put weapons in space?
+
+[01:57:12] Caller 34 (Gary):  
+Exactly.
+
+[01:57:13] Art Bell:  
+Exactly. Since we are the last remaining superpower on Earth, who exactly are we going to be fighting in space?
 
 [01:57:21] Caller 34 (Gary):  
 Yeah, that's what I'm saying. This is sinister and ominous, in my opinion. I mean, here he is rebuilding things. He's got $800 million stuck into the budget for next year, and they claim he wants to plan on spending five or six more billion on this, building new nuclear weapons.

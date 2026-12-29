@@ -1635,8 +1635,11 @@ Yeah. Hey, we must have hung up on the phone, or something happened. I called ea
 [02:20:37] Art Bell:  
 Okay.
 
-[02:20:38] Art Bell:  
-Well, did we not get the end of the story, or what?
+[02:20:38] Caller 32:  
+Well, uh-
+
+[02:20:40] Art Bell:  
+Did we not get the end of the story, or what?
 
 [02:20:43] Caller 32:  
 Yeah, I wanted to tell you the end of the story. Well, well, the beginning of the story was that my brother and I were my uncle passed away, and we had to fly down to Indiana. And my uncle showed up in our bedroom. We heard him walking on our floor.

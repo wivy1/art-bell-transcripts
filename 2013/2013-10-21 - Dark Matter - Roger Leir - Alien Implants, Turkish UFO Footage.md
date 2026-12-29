@@ -935,7 +935,7 @@ They testified they had to sign oaths of secrecy. And another thing that our aud
 Takes a lot of guts to do that.
 
 [02:08:47] Roger Leir:  
-Take - yep, it takes a lot of guts. But you know, look at the people that are now coming forth. Lots and lots of military officers that are still around that have you know guilty knowledge and they're talking about it. So they
+Take - yep, it takes a lot of guts. But you know, look at the people that are now coming forth. Lots and lots of military officers that are still around that have you know guilty knowledge and they're talking about it. So they vio- they violated it.
 
 [02:09:01] Art Bell:  
 Well, there's also people who have told things and end up living in Russia because that's the only option they have.

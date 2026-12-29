@@ -914,13 +914,25 @@ That evolved in its own biosphere.
 Yes, and its blood would have been carbonated water.
 
 [01:16:15] Monica Rix Paxson:  
-All Mars also had a greenhouse. You know if
+All Mars also had a greenhouse. You know, if you have-
 
 [01:16:20] Art Bell:  
-That was my next question. Temperatures on Mars with the water with the atmosphere. What would they've been like?
+Well, that was my next question. Temperatures on Mars.
+
+[01:16:24] John Brandenburg:  
+The temperature-
+
+[01:16:24] Art Bell:  
+With the water, with the atmosphere, what would they have been like?
 
 [01:16:26] John Brandenburg:  
-When you see liquid water, that defines the environment as having roughly Earth-like temperatures and pressures, and Carl Sagan was the first person to notice that you could have a greenhouse on Mars to give Earth-like temperatures and pressures. However, it would be unstable.
+Oh, yes. When you see liquid water-
+
+[01:16:28] Art Bell:  
+Yes.
+
+[01:16:28] John Brandenburg:  
+That defines the environment as having roughly Earth-like temperatures and pressures, and Carl Sagan was the first person to notice that you could have a greenhouse on Mars to give Earth-like temperatures and pressures. However, it would be unstable.
 
 [01:16:43] Art Bell:  
 Now, now they're the next planet out, that much farther from the sun, right?

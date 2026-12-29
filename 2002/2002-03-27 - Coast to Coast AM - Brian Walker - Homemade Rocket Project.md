@@ -1454,7 +1454,19 @@ But you're not going to be launching in Oregon. You're going to be launching her
 Well, let's see. This is jurisdictional borders to worry about. But if I can get a doctor to sign off that I'm terminal, then I can just say, well, this is my accepted means.
 
 [01:49:08] Art Bell:  
-Yeah. Well, all right then. Don't you think that let's say when you get your rocket done and you put it on some kind of trailer and haul it down to Nevada? Now, that's going to provoke right away some interest as people see this giant rocket passing them on the highway, or as they pass it, more likely I suppose. But to be hauling a rocket down the road, how are you going to do that?
+Yeah. Well, all right then. Don't you think that let's say when you get your rocket done and you put it on some kind of trailer-
+
+[01:49:16] Brian Walker:  
+Right.
+
+[01:49:16] Art Bell:  
+and haul it down to Nevada?
+
+[01:49:18] Brian Walker:  
+Mm-hmm.
+
+[01:49:19] Art Bell:  
+Now, that's going to provoke right away there some interest as people see this giant rocket passing them on the highway, or as they pass it, more likely I suppose. But to be hauling a rocket down the road, how are you going to do that?
 
 [01:49:36] Brian Walker:  
 Well, right now, for instance, my test rocket is on a 16-foot trailer, and it looks- I mean, you know- it looks. It has a very- I don't want to use the word menacing, but I mean it's a big, long, gray.

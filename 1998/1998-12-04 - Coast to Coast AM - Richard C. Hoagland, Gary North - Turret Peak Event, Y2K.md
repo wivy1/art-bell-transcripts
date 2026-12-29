@@ -30,10 +30,10 @@ How can we actually believe that? Because you're out of Dodge at exactly the rig
 Well, you'll just have to believe me.
 
 [00:06:58] Art Bell:  
-Right. Okay.
+Right. Okay. Anyway.
 
 [00:07:00] Richard C. Hoagland:  
-Anyway, the news I have is we've had another leak, and this connects to a remarkable year and a half long saga which has been going on with the feds involved north of Phoenix for the last, as I said, year and a half, involving the BATF and a rather remarkable soap opera in New River, which is a community up against the mountains north of Phoenix. There is, as you know, I talked to you about the coordinates of this so-called landing early on, right?
+The news I have is we've had another leak, and this connects to a remarkable year and a half long saga which has been going on with the feds involved north of Phoenix for the last, as I said, year and a half, involving the BATF and a rather remarkable soap opera in New River, which is a community up against the mountains north of Phoenix. There is, as you know, I talked to you about the coordinates of this so-called landing early on, right?
 
 [00:07:32] Art Bell:  
 So-called landing is important. We don't really know what's going to be.

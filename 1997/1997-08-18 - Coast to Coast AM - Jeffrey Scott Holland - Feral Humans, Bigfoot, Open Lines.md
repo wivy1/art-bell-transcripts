@@ -282,7 +282,7 @@ Well, they well the thing is they sign off. They're the only station in town tha
 Oh. Well then, in that case, save your phone call.
 
 [00:36:29] Caller 3:  
-Oh yeah. All right, you have a good night.
+Oh yeah. All right, you have a good night, Art.
 
 [00:36:31] Art Bell:  
 Take care, and if you listen carefully long distance, you will find us on the dial somewhere. What you need is a good radio and most of all, good antenna. Wildcard line, you're on the air. Good morning.

@@ -541,7 +541,19 @@ It hasn't. I mean, there's these kinds of studies need as careful examination as
 Right.
 
 [00:50:27] Lynne McTaggart:  
-So there's things like that. There are big problems and big holes in all the prayer studies that I looked at. But in terms of effectiveness, I think the real important thing is that you'd say that that intention works at a significant amount of time in all of these studies. So that's got to be beyond 50%. So 60%, 70%. Some of the studies show 80%. Wow. Some of the studies show that intention is probably the greatest drug developed developed in the world, that I think that for some of the more conservative studies of mind affecting machine, for instance, if you look at the effect size of that, it is about 10 times as good as the effectiveness of something like aspirin, and aspirin has been considered one of the greatest drugs of all time.
+So there's things like that. There are big problems and big holes in all the prayer studies that I looked at. But in terms of effectiveness, I think the real important thing is that you'd say that that intention works at a significant amount of time in all of these studies. So that's got to be beyond 50%. So 60%, 70%. Some of the studies show 80%.
+
+[00:50:52] Art Bell:  
+Wow. Wow.
+
+[00:50:53] Lynne McTaggart:  
+Some of the studies show that intention is probably the greatest drug developed developed in the world, that I think that for some of the more conservative studies of mind affecting machine, for instance, if you look at the effect size of that, it is about 10 times as good as the effectiveness of something like aspirin.
+
+[00:51:18] Art Bell:  
+Okay.
+
+[00:51:18] Lynne McTaggart:  
+And aspirin has been considered one of the greatest drugs of all time.
 
 [00:51:22] Art Bell:  
 That's true. Well, but Lynne, doctors know they don't talk about it much, but they know that the placebo effect is gigantic. I forget what the percentages are, but if somebody you believe is a good physician hands you a sugar pill and tells you it will fix whatever you said was wrong with you, a very disturbingly high percentage of the time, it cures you.
@@ -631,7 +643,13 @@ There have been studies showing that when they wrap around freezing cold blanket
 Okay, I had not heard that before. You always hear, quiet the mind, go into a meditative state. But you're saying the real masters of this, while they do that, they then go into another state where their mind is extremely active on intent.
 
 [01:04:48] Lynne McTaggart:  
-Absolutely. I mean, interesting studies of psychics. You know, the famous psychic and remote viewer Ingo Swann. Yes. He was studied as well in the while he was in the process of remote viewing, his brain was not in an alpha state of slowed down. That's when your brain wave is. Brain waves are like light meditation or light dreaming. His brain waves were up there in gamma as well. So his his he had moved into a state of peak attention. So what I tend to suggest for people is that they try to do things like mindfulness meditation, which is a mindful and just exquisite awareness of the present, everything that's going out on what your breathing feels like, what the room smells like, just attending to every moment without judgment, and that helps you develop the state of peak attention.
+Absolutely. I mean, interesting studies of psychics. You know, the famous psychic and remote viewer Ingo Swann.
+
+[01:04:56] Art Bell:  
+Yes.
+
+[01:04:56] Lynne McTaggart:  
+He was studied as well in the while he was in the process of remote viewing, his brain was not in an alpha state of slowed down. That's when your brain wave is. Brain waves are like light meditation or light dreaming. His brain waves were up there in gamma as well. So his his he had moved into a state of peak attention. So what I tend to suggest for people is that they try to do things like mindfulness meditation, which is a mindful and just exquisite awareness of the present, everything that's going out on what your breathing feels like, what the room smells like, just attending to every moment without judgment, and that helps you develop the state of peak attention.
 
 [01:05:46] Art Bell:  
 Okay. You have so you you've looked at the studies of these people, or have you actually yourself ever studied these people, gone to these people?

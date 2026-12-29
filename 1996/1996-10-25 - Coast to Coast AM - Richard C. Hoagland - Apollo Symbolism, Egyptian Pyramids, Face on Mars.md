@@ -356,10 +356,10 @@ Well, remember, Viking was not the first. Viking followed the famous and brillia
 Yes.
 
 [00:30:30] Richard C. Hoagland:  
-In 1971, and I was present when Mariner 9 became the first spacecraft successfully placed in Mars orbit in November of 1971. I was there with von Braun and Arthur Clarke and Phil Chapman and a whole bunch of other, you know, space groupies. We used to gather at JPL for these periodic planetary parties. As part of my, you know, CBS, you know, yeah, this
+In 1971, and I was present when Mariner 9 became the first spacecraft successfully placed in Mars orbit in November of 1971. I was there with von Braun and Arthur Clarke and Phil Chapman and a whole bunch of other, you know, space groupies. We used to gather at JPL for these periodic planetary parties. As part of my, you know, CBS, you know, activities and other-
 
-[00:30:54] Art Bell:  
-Was back. This was back in the days when you thought NASA was honest.
+[00:30:53] Art Bell:  
+Yeah, this was back- This was back in the days when you thought NASA was honest.
 
 [00:30:57] Richard C. Hoagland:  
 Exactly. We all thought that NASA was honest.

@@ -698,10 +698,16 @@ This led to the speculation that they wanted an early period to take photographs
 The public pressure got quite hard on NASA at that time. I was aware of letters being sent to Glenn Cunningham at JPL and so on, and the public was really making an onslaught. I think they're trying to get them to let the photographs out, and then at the peak of all that, they lost the spacecraft or reported it lost. So there was sort of this funny business going on around there. So I think that Mr. Hoagland's viewpoint-he said it's mere speculation-but I think that it's not entirely unreasonable.
 
 [01:17:58] Art Bell:  
-He also feels that contact will be magically reestablished with the observer in the first couple of weeks.
+He also feels that contact will be magically reestablished with the observer in the first couple of weeks of-
 
 [01:18:08] Stanley McDaniel:  
-You'd think that until recently. I've talked to him on the telephone just a few days ago, and he says now he thinks with the success of the Hubble mission, there may be not the same need for NASA to recover the spacecraft.
+You'd think that until recently. I've talked to him on the telephone just a few days ago.
+
+[01:18:14] Art Bell:  
+Oh.
+
+[01:18:14] Stanley McDaniel:  
+And he says now he thinks with the success of the Hubble mission, there may be not the same need for NASA to recover the spacecraft.
 
 [01:18:23] Art Bell:  
 Oh, just hold on one second while we once again identify the station.

@@ -1451,7 +1451,13 @@ Prepare yourself when a question comes like this. You know it's coming. Finger i
 I'm listening to you, and I think you're kind of giving old Homo sapiens maybe a little bit of a slam. I think that we're capable of more, and I think that you're being a little pessimistic about our options for the future and the directions that we'll head in. We want to live. We want to survive. I think before anything, and I don't think we'll go too far along a path that lets mad politicians run things anymore to the and religious leaders to the detriment of the rest of us. I think most of us are past that, and it's a matter of politics realizing that it's dead and to quit kicking and such that will free us.
 
 [01:52:34] Art Bell:  
-All right. Are you pessimistic, Doctor, or realistic?
+All right.
+
+[01:52:35] Michio Kaku:  
+Well, I would like to believe that.
+
+[01:52:35] Art Bell:  
+Pessimistic, Doctor, or realistic?
 
 [01:52:38] Michio Kaku:  
 Well, I think that the projections I give are more realistic. If you take a look at what happened before World War One or World War Two, today we say, "How could civilization have tolerated all these dictatorships, all this war mongering, all this war machine building? It was obvious there was going to be war. Why didn't they do anything? We're intelligent creatures."

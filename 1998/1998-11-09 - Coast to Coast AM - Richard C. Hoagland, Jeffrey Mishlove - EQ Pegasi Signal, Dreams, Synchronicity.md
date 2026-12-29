@@ -1039,7 +1039,13 @@ And what else was he able to do?
 Well, I was really intrigued when I met him about a case I found in the files, where he had predicted that he would cause a UFO appearance, and this in fact happened. That case was monitored by Dr. Max Fogel, who happened to be the director of education for Mensa, and I had a letter on Mensa stationery from Max Fogel, saying that this UFO appeared over Chase City, Virginia, within the specified time and space parameters that Owens had said. And interestingly enough, the first person who saw it was a police dispatcher named Marian Owen. That was another one of his trademarks: is that oftentimes in these demonstrations there would be another person with a similar name involved, and it was witnessed by a policeman for about 15 minutes, hovering back and forth over this town, going in different directions, and then it flew away. So that seemed to me to be the very best evidence that he really was in touch with aliens associated with UFOs, as he claimed to be. And so I asked him if he could produce a sighting like that for me.
 
 [01:00:46] Art Bell:  
-Doctor, we've got to- Oh, you did. And?
+Doctor, we've got to- Oh, you did.
+
+[01:00:47] Jeffrey Mishlove:  
+Mm-hmm.
+
+[01:00:48] Art Bell:  
+And?
 
 [01:00:48] Jeffrey Mishlove:  
 And we achieved one of the best-attested UFO sightings in history as a result of that.

@@ -879,7 +879,19 @@ How many SUVs on the road that we're burning all this gas? It's really this. Thi
 All right, sir. Thank you very much for the call. You know that we've known that for years. We have to make changes. We cannot continue to be dependent on oil when we know there. You know there is only so much supply of oil, and it's going to increasingly dry up. And as it does, it becomes more expensive. And if it's cut off, we'll have to go to war to protect the flow, and we'll probably have to do that inevitably anyway. West of the Rockies, you're on the air.
 
 [01:01:40] Caller 16 (Bill):  
-Hi, Art. Hello. It's really good to talk to you. This is Bill in Palm Desert, California.
+Hi, Art.
+
+[01:01:40] Art Bell:  
+Hello.
+
+[01:01:41] Caller 16 (Bill):  
+It's really good to talk to you. This is Bill in Palm Desert,
+
+[01:01:44] Art Bell:  
+Hello, Bill.
+
+[01:01:44] Caller 16 (Bill):  
+California.
 
 [01:01:45] Art Bell:  
 Yes, sir.
@@ -1433,7 +1445,13 @@ It is. I don't. I don't think we can really comprehend the full aspect of what w
 Well, we're going. Sure, we do, or most of the world, anyway. I notice the Russians have said, "Well, you guys go ahead and basically do anything you have to do to handle this, but don't expect us to help." So, I don't know. Most, and I guess we've got the tentative approval of Pakistan, and they're now rumbling as though they're going to close the border with Afghanistan, and they're also suggesting that they will allow us to use their airspace and maybe their ground space as well. It's a good staging area. Otherwise, we're reduced probably to aircraft carriers to launch all this from. West of the Rockies, you're on the air. Hello.
 
 [01:39:00] Caller 25 (James):  
-Hello. Hello. Hello, sir. This is James from Peoria. I usually hear you on KFYI when he got my CCR on.
+Hello.
+
+[01:39:00] Art Bell:  
+Hello.
+
+[01:39:01] Caller 25 (James):  
+Hello, sir. This is James from Peoria. I usually hear you on KFYI when I ain't got my CCR on.
 
 [01:39:10] Art Bell:  
 Okay.

@@ -185,16 +185,28 @@ And I'm flashing back. I'm remembering, you know. And there was another very emb
 Well, just one second, David. Got to find a way to tell us what she said about you.
 
 [00:16:37] David John Oates:  
-It was just well, it was a very simple reversal, David. I want to f you. It was
+It was just well, it was a very simple reversal, David. I want to f you. It was-
 
 [00:16:44] Art Bell:  
-Okay. That's clear enough. And this was with her husband present in the room.
+Okay.
+
+[00:16:45] David John Oates:  
+Something like that.
+
+[00:16:45] Art Bell:  
+That's clear enough. And this was with her husband present in the room.
 
 [00:16:49] David John Oates:  
 Correct.
 
 [00:16:49] Art Bell:  
-And so then her face turned bright red.
+And so then her face turned-
+
+[00:16:52] David John Oates:  
+Bright red.
+
+[00:16:53] Art Bell:  
+Uh-huh.
 
 [00:16:53] David John Oates:  
 The husband shifted uncomfortably.
@@ -329,7 +341,13 @@ Yes, it was. We have the burnt-out shell up on top of the hill. Verify it. Actua
 Agreement.
 
 [00:27:42] David John Oates:  
-The yeah, the agreement about this historic balanced budget that they had finally passed. So let's. I have three fairly good reversals on this. All right. Then let us begin.
+The yeah, the agreement about this historic balanced budget that they had finally passed. So let's. I have three fairly good reversals on this.
+
+[00:27:52] Art Bell:  
+All right.
+
+[00:27:52] David John Oates:  
+So let us begin.
 
 [00:27:54] Bill Clinton (recording):  
 The budget agreement that we announced today would not be possible had it not been for the tough vote taken in 1993.

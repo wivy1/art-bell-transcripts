@@ -419,7 +419,13 @@ Okay, that was a very strange story. If I can tell you what happened. Incidental
 Good luck.
 
 [00:40:44] Dolores Cannon:  
-Yeah, that's the thing, you know, because this doesn't need any fiction writer. It is strange enough in its own right. Leave it alone. Okay, let me explain what happened because I still have problem myself believing what happened. It occurred in 1986, and as I said, I was a past life regressionist, past life therapy, and I was working with a woman who just wanted to go back into a past life to see if she'd had one. She didn't have any problems or anything, just out of curiosity. She didn't know anything about metaphysics. Later, we found out she didn't even know who Nostradamus was. She couldn't even pronounce his name. But I call her a normal woman. But she had 10 children, and she was working two jobs to try to take care of this big family. So it isn't the kind of person you could say, well, let's find time here to think up a hoax to fool the world.
+Yeah, that's the thing, you know, because this doesn't need any fiction writer. It is strange enough in its own right.
+
+[00:40:51] Art Bell:  
+Hear, hear.
+
+[00:40:52] Dolores Cannon:  
+Yeah, leave it alone. Okay, let me explain what happened because I still have problem myself believing what happened. It occurred in 1986, and as I said, I was a past life regressionist, past life therapy, and I was working with a woman who just wanted to go back into a past life to see if she'd had one. She didn't have any problems or anything, just out of curiosity. She didn't know anything about metaphysics. Later, we found out she didn't even know who Nostradamus was. She couldn't even pronounce his name. But I call her a normal woman. But she had 10 children, and she was working two jobs to try to take care of this big family. So it isn't the kind of person you could say, well, let's find time here to think up a hoax to fool the world.
 
 [00:41:38] Art Bell:  
 Right.

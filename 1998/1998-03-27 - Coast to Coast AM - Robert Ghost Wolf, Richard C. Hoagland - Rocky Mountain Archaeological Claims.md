@@ -85,7 +85,13 @@ Well, I don't know. That's a little, and that's kind of a tough judgment for us 
 Well, in my experience with patients, I mean, I deal with unconscious stuff all the time, and the meanings are very specific to the person, and the symbols and metaphors and things that they come up with are really specific to them rather than more universal. And it's hard to know what it exactly means. That's all I'm really saying here.
 
 [00:22:03] Art Bell:  
-No, I hear you. I guess that is the business you're in a way to do the interpretations. It's also the business David is in.
+No, I hear you. I guess that is the business you are in.
+
+[00:22:08] Caller 2 (Richard):  
+Yeah.
+
+[00:22:08] Art Bell:  
+In a way, to do the interpretations. It's also the business David is in.
 
 [00:22:15] Caller 2 (Richard):  
 Right, right. I accept that. But when I was listening last night, I said, "Well, there's a lot more to this than meets the eye." That's all.
@@ -763,7 +769,7 @@ People were angry when we flew a plane. People were angry when Henry Ford made t
 All right. On the side of this Sphinx, or below the Sphinx, you said there were carvings.
 
 [01:23:52] Robert Ghost Wolf:  
-Yeah, there were carvings. The nature of them, at this point, I'm just going to say there's head. There's a boy's head. The man's head and the boy's head appear throughout the valley in a few locations, and they're specifically there for direction. The man, the old one, apparently points toward the heavens or points toward potential danger. Sometimes from the other side of the head, he'll be looking straight across at what is a dragon formation. Sometimes another kind of formation, and wherever the boy seemed to be pointing was leading you to the next place to go, the next site, the next location. The Sphinx itself is facing south, and the carvings that I looked at the bottom indicated to me that there was a southern gateway, a southern connection. There was something specifically to the south because I was starting to realize now that there was nothing here that was accidental. And eventually, that wound up leading me to Arizona, where I found with the Hopi who understood exactly what I was showing them, which also threw me for a loop. It was like they knew all about it. And then they took me to a place, which is where I took the pictures later of the petroglyphs. And the Sphinx is sitting in front of a formation that I call the Castle. And there are openings in the rocks that allow light to come through that it's kind of eerie. It's like I haven't had time to be there at different times of the year, but it wouldn't surprise me if at certain times, like equinoxes or solstices, the light shone through these openings to a certain point.
+Yeah, there were carvings. The nature of them, at this point, I'm just going to say there's a- there's a man's head. There's a boy's head. The man's head and the boy's head appear throughout the valley in a few locations, and they're specifically there for direction. The man, the old one, apparently points toward the heavens or points toward potential danger. Sometimes from the other side of the head, he'll be looking straight across at what is a dragon formation. Sometimes another kind of formation, and wherever the boy seemed to be pointing was leading you to the next place to go, the next site, the next location. The Sphinx itself is facing south, and the carvings that I looked at the bottom indicated to me that there was a southern gateway, a southern connection. There was something specifically to the south because I was starting to realize now that there was nothing here that was accidental. And eventually, that wound up leading me to Arizona, where I found with the Hopi who understood exactly what I was showing them, which also threw me for a loop. It was like they knew all about it. And then they took me to a place, which is where I took the pictures later of the petroglyphs. And the Sphinx is sitting in front of a formation that I call the Castle. And there are openings in the rocks that allow light to come through that it's kind of eerie. It's like I haven't had time to be there at different times of the year, but it wouldn't surprise me if at certain times, like equinoxes or solstices, the light shone through these openings to a certain point.
 
 [01:25:47] Art Bell:  
 I don't believe for a second any of this is accidental, and nobody who goes up and looks.

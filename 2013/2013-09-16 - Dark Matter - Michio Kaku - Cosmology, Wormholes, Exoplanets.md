@@ -1508,7 +1508,19 @@ It was, but he slammed it, his lung collapsed, and then he it was almost a week 
 Oh, they do? I know. I've spoken to them. I have talked to them. All right, thank you very much for the call. Usually on TV, anyway, when a lung collapses somebody whips out a ballpoint pen unscrews the end and goes into the guy and you hear and he's been saved. Somehow I have a feeling there may be a little more to it than that. Good evening. I never know what to say. It depends on what part of the country you're in, but you're on the air on Dark Matter. I'm Art Bell.
 
 [02:47:17] Caller 7 (Rafael):  
-How you doing, Art? This is Rafael from Colorado Springs. Hello. How you doing? It's good to hear you again. I've been listening to you since '94, and it's good to have you back. And I had a question for the professor, but with your vast knowledge and years of having so many guests, maybe you can answer my question too. Who knows? Well, my question is: is with the wr104 and the gamma rays, the gamma ray output when they both collide? Do you think, if hypothetically we had the time and the technology, do you think it would be possible to build a Dyson sphere in order to protect us from the gamma ray outburst?
+How you doing, Art? This is Rafael from Colorado Springs.
+
+[02:47:20] Art Bell:  
+Hello.
+
+[02:47:21] Caller 7 (Rafael):  
+How you doing? It's good to hear you again. I've been listening to you since '94, and it's good to have you back. And I had a question for the professor, but with your vast knowledge and years of having so many guests, maybe you can answer my question too.
+
+[02:47:53] Art Bell:  
+Who knows?
+
+[02:47:55] Caller 7 (Rafael):  
+Well, my question is: is with the wr104 and the gamma rays, the gamma ray output when they both collide? Do you think, if hypothetically we had the time and the technology, do you think it would be possible to build a Dyson sphere in order to protect us from the gamma ray outburst?
 
 [02:47:55] Art Bell:  
 That sounds. Explain what that is.
@@ -1580,7 +1592,13 @@ Gotcha. And wish you another great 68 here, and also many blessings to Airyn and
 Do you really think there is an Antichrist?
 
 [02:55:03] Caller 8:  
-You know, I do believe that. Yeah, I do. Okay. There will be if there's not one now. But I'll tell you the question that I have is, and I'm as we're listening on the air, I'm looking at an AP wire from last night that came in at eleven, about eleven thirty-five by two. Two guys that work for the AP, the Daily Courier and ABC News, and that came in last night at 11:31. To your point, it is on the shooter that occurred this morning at 8:20 a.m. that they released last night on the AP, and I'm staring at both of these, scratching my head, trying to figure out how it is that this would be leaked on the AP before it actually occurred.
+You know, I do believe that. Yeah, I do.
+
+[02:55:07] Art Bell:  
+Okay.
+
+[02:55:07] Caller 8:  
+I think there will be if there's not one now. But I'll tell you the question that I have is, and I'm as we're listening on the air, I'm looking at an AP wire from last night that came in at eleven, about eleven thirty-five by two. Two guys that work for the AP, the Daily Courier and ABC News, and that came in last night at 11:31. To your point, it is on the shooter that occurred this morning at 8:20 a.m. that they released last night on the AP, and I'm staring at both of these, scratching my head, trying to figure out how it is that this would be leaked on the AP before it actually occurred.
 
 [02:56:04] Art Bell:  
 Well, all right. If you have a hard wire copy of that story, send it to me, and I'll take it from there. That's the only thing I can say to that. I'm not saying it is not so, because you are saying it so. So, the way to prove it is send me a copy of the hardwire feed. I find it beyond all reason that it would be so, but you know, you never know about these things. So, if you have a, I've seen pretty weird stuff occur on the wires. So, I'm not going to rule it out. I'm just going to say, send it to me. We'll go from there. And you are now on the air on Dark Matter. Hello.

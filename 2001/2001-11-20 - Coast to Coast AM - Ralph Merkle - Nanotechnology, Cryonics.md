@@ -901,7 +901,13 @@ Well, right now, I think a lot of the funding is at the very basic science level
 Well, doctor, this may be out of your away from your field as well, too. But there you are in the middle of Silicon Valley. If we build computers that good, you know, I suppose this will even brush up against religion in a way. But at some point, with so much speed, an unimaginable amount of speed and storage capability, you begin to approach and pass the human brain in capability. And aren't you at some point going to get an aware computer, a computer that is aware of itself?
 
 [00:56:11] Ralph Merkle:  
-There are a couple of things you can look at. First off, you can ask how much computer power does the human brain have? Good question. A couple of estimates of that, and you know that number. It's an impressive number, but it is finite, and it looks as though if things keep going, we're going to have computers that have more raw computational power than the human brain.
+There are a couple of things you can look at. First off, you can ask how much computer power does the human brain have?
+
+[00:56:20] Art Bell:  
+Good question.
+
+[00:56:20] Ralph Merkle:  
+A couple of estimates of that, and you know that number. It's an impressive number, but it is finite, and it looks as though if things keep going, we're going to have computers that have more raw computational power than the human brain.
 
 [00:56:36] Art Bell:  
 How much do we have? Is there any comparison you can give me that we would understand?

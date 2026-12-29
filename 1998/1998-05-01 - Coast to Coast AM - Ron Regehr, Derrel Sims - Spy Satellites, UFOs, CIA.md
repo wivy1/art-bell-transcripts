@@ -2304,7 +2304,13 @@ What?
 And now this is the type mentality that some of these other people that think these beings are here to save the planet and fix the ozone hole and a few other things, which they haven't done since they've been here, I fail to understand why. And you might say, "Well, that was only one instance, and it was just a lab rat. They just took his eyes." But why, for 30 years, they've done this sort of thing to people? And as I said, the UFO Danger Zone is the name of the book. Bob Pratt's the one who wrote it with a foreword by Jacques Vallée.
 
 [02:18:05] Art Bell:  
-Oh, I wouldn't say that. I would say removing a person's eyes is really serious, as far as
+Oh, I wouldn't say that.
+
+[02:18:06] Derrel Sims:  
+Excellent, excellent book.
+
+[02:18:07] Art Bell:  
+I would say removing a person's eyes is really serious, as far as I'm concerned.
 
 [02:18:12] Derrel Sims:  
 Especially if it were the person's eyes who felt like they were here to save the planet. You might think differently about that after that.

@@ -331,8 +331,8 @@ Out of the cities. Yeah, we're you know this is a denouement here, and it may - 
 [00:27:58] Art Bell:  
 No, it is true. Food has been always extremely plentiful here. Americans,
 
-[00:28:03] Edward A. Dames:  
-Water.
+[00:28:02] Edward A. Dames:  
+Not to mention water.
 
 [00:28:04] Art Bell:  
 Yeah, Americans don't really understand what it's like, not to be able to get food. It's an impossible concept because we have never experienced it. Really, never.

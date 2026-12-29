@@ -2522,7 +2522,7 @@ You don't like lima beans, huh?
 Oh no, not at all.
 
 [02:19:00] Caller 32 (Randall):  
-One word is called wax beans.
+There's one worse. It's called wax beans.
 
 [02:19:02] Art Bell:  
 Yeah. You know, we had a rule in our house that you never got to dessert unless you cleaned up everything on your plate. So I used to eat those damn things. You know how I did it? I had a glass of milk right at every meal, of course, and so I would eat like one lima bean at a time and wash it down with milk like a pill. You know, I'd never chew it.

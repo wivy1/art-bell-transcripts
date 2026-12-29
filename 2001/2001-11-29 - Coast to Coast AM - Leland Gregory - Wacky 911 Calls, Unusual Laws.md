@@ -1001,13 +1001,13 @@ You know, you would think that during the period that the body was becoming a sk
 Well, it depends on the kind of restaurant.
 
 [00:49:27] Art Bell:  
-Oh my God. I never thought about that. Oh, that's gross.
+Oh my God. I never thought about that. Oh, that's gross. That's really gross.
 
 [00:49:36] Leland Gregory:  
 People walk in and go, "Mmm, chitlins again," you know.
 
-[00:49:41] Art Bell:  
-You know, is that a true story?
+[00:49:39] Art Bell:  
+Jeez. Is that a true story?
 
 [00:49:43] Leland Gregory:  
 Yes, it is. Would I lie to you, Art?
@@ -1313,10 +1313,10 @@ All right. Hold on. We'll be right back.
 Well, I knew that because just the numbers were similar-the date 911 and the title of his book and the title of his CD with 911. I knew it was going to be a big problem. I had no idea he was sitting in the studio ready to go on network television about all of this when it actually occurred down the street. My God! Then I suppose as the days went on, Leland, you probably were you know practicing saying stuff like, "Hey, would you like fries with that burger?"
 
 [01:00:42] Leland Gregory:  
-Oh yeah.
+Oh yeah. Oh yeah.
 
-[01:00:43] Art Bell:  
-Oh yeah. Figuring it's all over.
+[01:00:44] Art Bell:  
+Figuring it's all over.
 
 [01:00:45] Leland Gregory:  
 Yeah, I got. I in fact, I got a personalized fitted hairnet.

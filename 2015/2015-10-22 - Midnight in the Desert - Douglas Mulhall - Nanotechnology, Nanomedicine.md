@@ -206,7 +206,13 @@ It is definitely all part. It is an integral and fundamental part of both the hu
 So it can either make us sick or make us well,
 
 [00:30:36] Douglas Mulhall:  
-Depending on how it's programmed by cells. That's correct. So basically, cells use it as both a defensive mechanism and an offensive mechanism.
+Depending on how it's programmed by cells. That's correct. So basically, cells use it
+
+[00:30:40] Art Bell:  
+Okay, okay.
+
+[00:30:41] Douglas Mulhall:  
+as both a defensive mechanism and an offensive mechanism.
 
 [00:30:44] Art Bell:  
 Okay. Now, obviously, Cuba must have done something in the nanotechnological medical world to get you excited. What did they do?
@@ -536,7 +542,13 @@ It's going to happen.
 Mm-hmm.
 
 [01:00:44] Douglas Mulhall:  
-Yes, are there risks? Absolutely. Should we be doing this? No one's really thinking about it. So let's see. Go along for the ride and see what happens. You know, we'll see what happens.
+Yes, are there risks? Absolutely. Should we be doing this? No one's really thinking about it. So let's see. Go along for the ride and
+
+[01:00:53] Art Bell:  
+See what happens.
+
+[01:00:54] Douglas Mulhall:  
+You know, we'll, we'll, we'll see what, we'll see what happens.
 
 [01:00:56] Art Bell:  
 Okay. All right. Well, when you and I talked about gray goo all those years ago, it has been a lot. When was our last interview?

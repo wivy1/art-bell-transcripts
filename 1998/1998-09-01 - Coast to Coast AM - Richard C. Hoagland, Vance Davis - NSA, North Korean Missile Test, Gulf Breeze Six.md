@@ -113,7 +113,13 @@ Until last week.
 Yeah, and that's when I stopped looking because I had to prepare for some other things.
 
 [00:06:45] Art Bell:  
-Oh, you're not saying that the whole thing has. Oh, okay.
+Oh, you're not saying that the whole thing has-
+
+[00:06:48] Richard C. Hoagland:  
+No, no, no, no.
+
+[00:06:48] Art Bell:  
+Oh, okay.
 
 [00:06:49] Richard C. Hoagland:  
 Not at all. No, no, no. I'm looking at tracking what is occurring.
@@ -1798,10 +1804,10 @@ And so many of the things that I have heard tonight imply either directly stated
 I'm sorry, I missed that one.
 
 [01:30:30] Caller 5:  
-Going on. Okay. Well,
+Going on.
 
-[01:30:32] Art Bell:  
-He missed that one. So, what is your question?
+[01:30:31] Art Bell:  
+Okay, well, he missed that one. So, what is your question?
 
 [01:30:34] Caller 5:  
 Well, it's like I said, it's not so much a question.

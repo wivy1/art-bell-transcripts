@@ -851,7 +851,7 @@ I don't know if you know where that is.
 I don't. But that's okay.
 
 [01:17:44] Caller 3 (Ramona):  
-You ever hear of Hartford?
+You ever hear of Hartford, Connecticut?
 
 [01:17:45] Art Bell:  
 Of course. Oh, of course.

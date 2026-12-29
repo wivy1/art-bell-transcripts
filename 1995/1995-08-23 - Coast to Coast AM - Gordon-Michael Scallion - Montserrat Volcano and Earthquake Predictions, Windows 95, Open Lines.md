@@ -75,10 +75,10 @@ Well.
 But when, when, when you're put - wait a minute, sir. When you're pushed or when it's murder, then I wouldn't attribute it to natural selection.
 
 [00:26:38] Caller 1 (Owen):  
-Well, well. Anyway, I want to relate that to Noah's Ark by saying that we have two, or even three, if you count the alien, three theories about how the human race got on the earth. Right.
+Well, well. Anyway, I want to relate that to Noah's Ark by saying that we have two, or even three, if you count the alien, three theories about how the human race got on the earth. All right?
 
 [00:26:53] Art Bell:  
-Okay.
+Mm. Okay.
 
 [00:26:54] Caller 1 (Owen):  
 Now we have significant evidence for two of them. One being Darwinism, and the other being a creator.
@@ -175,7 +175,13 @@ I don't know. I don't know enough about Gordon's abilities, but I do know that G
 Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, "Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? 10%, 15% at best. 10% is what I think I've heard of our brain. Well, what is that other 90% there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.
 
 [00:32:47] Caller 4 (Marcia):  
-Hi, Art. Hello. My name is Marcia, and I'm calling from Milwaukee, Wisconsin.
+Hi, Art.
+
+[00:32:48] Art Bell:  
+Hello.
+
+[00:32:48] Caller 4 (Marcia):  
+My name is Marcia, and I'm calling from Milwaukee, Wisconsin.
 
 [00:32:52] Art Bell:  
 Excellent, Marcia.
@@ -1496,10 +1502,16 @@ The reason this guy, let me explain why he-
 Who do you regard as having the greater credibility?
 
 [02:12:48] Caller 26 (Doctor Democrat):  
-Clinton, and I'll explain that. Scallion. The reason he has such accuracy in his predictions is very simple.
+Clinton, and I'll explain that. Scallion. The reason he has such accuracy in his predictions -
+
+[02:12:56] Art Bell:  
+Yes.
+
+[02:12:56] Caller 26 (Doctor Democrat):  
+is very simple.
 
 [02:12:57] Art Bell:  
-Yes. Yes.
+Yes.
 
 [02:12:58] Caller 26 (Doctor Democrat):  
 He can't lose. He provides cover for every prediction he has. Now let's take a look at the West Coast prediction from Vancouver to Baja.
@@ -2901,10 +2913,10 @@ All right, give me your best argument.
 One thing is, is you can back out. You have ability to back out, and you can still leave your present Windows DOS configuration there, so if you're worried, there's one part possibilities right there. Is you can leave it there and not have to worry about it. You can stay there and decide what to go with. Another thing is, is for a lot of people, it is much easier use system than Windows 3.1 was.
 
 [03:11:58] Art Bell:  
-Well, I think it is going to be easier for a lot of people, but you know that I don't care about that. Okay.
+Well, I think it is going to be easier for a lot of people, but you know that I, I don't care about that. I mean -
 
-[03:12:05] Caller 45 (Douglas):  
-What what do you what do what what are you? I mean,
+[03:12:04] Caller 45 (Douglas):  
+Okay. What what do you what do what what are you? I mean, one thing -
 
 [03:12:09] Art Bell:  
 I am in obvious look. Obviously, I admit it. I'm intrigued by an entire new operating system. That's what this is. I recognize that.

@@ -578,7 +578,13 @@ I just wanted to echo that last caller. It was nice to finally hear somebody tha
 I am a little too.
 
 [00:30:23] Caller 5 (Dan):  
-By some of the previous callers, there's people protesting this, and we have and we haven't done anything yet. I know. Just wait till it starts up.
+By some of the previous callers, there's people protesting this, and we have and we haven't done anything yet.
+
+[00:30:28] Art Bell:  
+I know.
+
+[00:30:28] Caller 5 (Dan):  
+Just wait till it starts up.
 
 [00:30:30] Art Bell:  
 Well, they know it's coming.
@@ -1096,7 +1102,19 @@ Well. I've been looking through Revelations, and my dad pointed out chapter 18, 
 That's all right. Paraphrase it.
 
 [00:52:28] Caller 9 (Ashley):  
-Well, it pretty much talks about the Great Babylon falling, and it's kind of spooky to me. I wish people would quit quoting Nostradamus and the other Greek people, because they're doctored versions now anyway. They're getting them off the internet. I know. They need to go back to the source. And nowhere does Nostradamus say in the ninth month on the eleventh day the steel birds are going to crash. It doesn't say that. I know. But it talks in the Bible about the Great Babylon falling and everybody standing offshore and weeping, the merchants, which I think probably resembles the stock exchange and our dollar losing its value. But I was just wanting people to think about all these wartime so-called wartime necessities, the new policies that could be included, like giving up certain freedoms.
+Well, it pretty much talks about the Great Babylon falling, and it's kind of spooky to me. I wish people would quit quoting Nostradamus and the other Greek people, because they're doctored versions now anyway. They're getting them off the internet.
+
+[00:52:40] Art Bell:  
+I know.
+
+[00:52:41] Caller 9 (Ashley):  
+They need to go back to the source. And nowhere does Nostradamus say in the ninth month on the eleventh day the steel birds are going to crash. It doesn't say that.
+
+[00:52:48] Art Bell:  
+I know.
+
+[00:52:49] Caller 9 (Ashley):  
+But it talks in the Bible about the Great Babylon falling and everybody standing offshore and weeping, the merchants, which I think probably resembles the stock exchange and our dollar losing its value. But I was just wanting people to think about all these wartime so-called wartime necessities, the new policies that could be included, like giving up certain freedoms.
 
 [00:53:15] Art Bell:  
 Right?
@@ -2390,10 +2408,19 @@ Dirk. What's your point?
 Oh, wait a minute. War on drugs. War on drugs. Let me tell you about war on drugs.
 
 [01:47:45] Caller 21 (Lauren):  
-No, tell me what your point is, Dirk. We only have a few minutes here. What's your point? Yeah, I do. I do agree, Dirk.
+No, tell me what your point is, Dirk. We only have a few minutes here. What's your point?
+
+[01:47:48] Art Bell:  
+Yeah, I do. I do agree, Dirk.
 
 [01:47:50] Caller 20 (Dirk):  
-I'm trying to make a point here. Please. War on drugs. Okay. You got a woman that saves $1,200 to take her children to the mouse house in Florida. She's driving along 95 in Georgia. She may be going 3 miles over the limit. State trooper pulls her over, openly searches her, doesn't have a warrant, searches her, searches her car, finds $1,200 cash. She tells them they're going to the mouse house for their vacation. The children say, "Yeah, yeah, we're going to see Mickey." The cop takes her money, leaves her and the children standing on the side of the road, and confiscates her car. War on drugs. She's going to Florida to buy drugs.
+I'm trying to make a point here.
+
+[01:47:52] Art Bell:  
+Please.
+
+[01:47:52] Caller 20 (Dirk):  
+War on drugs. Okay. You got a woman that saves $1,200 to take her children to the mouse house in Florida. She's driving along 95 in Georgia. She may be going 3 miles over the limit. State trooper pulls her over, openly searches her, doesn't have a warrant, searches her, searches her car, finds $1,200 cash. She tells them they're going to the mouse house for their vacation. The children say, "Yeah, yeah, we're going to see Mickey." The cop takes her money, leaves her and the children standing on the side of the road, and confiscates her car. War on drugs. She's going to Florida to buy drugs.
 
 [01:48:33] Art Bell:  
 What does that have to do?
@@ -3416,7 +3443,19 @@ Well,
 I think he needs to go and see that movie because the Antichrist does not give us choice in peace, and it's expressed very well in this movie when the Antichrist talks to our president.
 
 [02:32:30] Art Bell:  
-Well, no matter which side you listen to, my callers on the anti-war side, the pro-war side, or the pro, let's do something about it side, both sides admit that this could lead into something awful. It could lead into Armageddon. It could lead into World War III. That's true. You've always got to imagine that when you go into combat, that could occur. That's right. And so there's a lot of fear out there, and I think that's what we're hearing tonight is fear.
+Well, no matter which side you listen to, my callers on the anti-war side, the pro-war side, or the pro, let's do something about it side, both sides admit that this could lead into something awful. It could lead into Armageddon. It could lead into World War III.
+
+[02:32:48] Caller 30 (Shirley):  
+That's true.
+
+[02:32:49] Art Bell:  
+You've always got to imagine that when you go into combat, that could occur.
+
+[02:32:54] Caller 30 (Shirley):  
+That's right.
+
+[02:32:54] Art Bell:  
+And so there's a lot of fear out there, and I think that's what we're hearing tonight is fear.
 
 [02:32:59] Caller 30 (Shirley):  
 But I think they can lose their fear if they go and see this movie,

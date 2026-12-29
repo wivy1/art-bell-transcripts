@@ -1526,7 +1526,13 @@ It's almost easier to believe that it's a ghost than that that many people at a 
 Well, when you consider the editing process itself, yeah, it's in an ongoing shot. So, I give up. I don't know. East of the Rockies, you're on the air with Richard Roeper, Urban Legends. Hi.
 
 [01:41:43] Caller 2:  
-Hi, Art. Hi, Richard. Hi. Art, this one might be your favorite one.
+Hi, Art. Hi, Richard.
+
+[01:41:44] Richard Roeper:  
+Hi.
+
+[01:41:45] Caller 2:  
+Art, this one might be your favorite one.
 
 [01:41:48] Art Bell:  
 Okay.
@@ -1661,7 +1667,13 @@ Because that's
 How many shoes they've received. I see. All right. Well, see what damage they can do, folks. First-time caller line. You're on the air with Richard Roeper and Art Bell. Good morning.
 
 [01:45:45] Caller 4 (Brent):  
-Morning. Hi. This is Brent from Flagstaff, Arizona.
+Morning.
+
+[01:45:46] Art Bell:  
+Hi.
+
+[01:45:47] Caller 4 (Brent):  
+This is Brent from Flagstaff, Arizona.
 
 [01:45:48] Art Bell:  
 Flagstaff. All right.
@@ -2166,13 +2178,31 @@ Did you disseminate the number, Chad? Or? now I know you've got a website right?
 Yes, and that was totally unexpected. I mean,
 
 [02:09:06] Art Bell:  
-Members it's members dot Xoom, X-O-O-M, dot com, forward slash Desert Chad,
+Members it's members dot Xoom, X-O-O-M, dot com, forward slash Desert Chad, right?
 
-[02:09:13] Chad Martin:  
-Right? Yeah, and then a forward slash after desert forward slash desert Chad forward slash desert Chad twice. Yeah, no, there's a there's a forward slash after desert after desert Chad. Yeah, C H A D, and you don't have to type in triple desert. So
+[02:09:14] Chad Martin:  
+Yeah, and then a forward slash after Desert- forward slash Desert Chad forward slash.
 
-[02:09:28] Art Bell:  
-Another yeah, but what I'm wondering here is, are you the one that got this started, or was it already going?
+[02:09:19] Art Bell:  
+Desert Chad twice?
+
+[02:09:21] Chad Martin:  
+Yeah, no, there's a forward slash after the word Chad.
+
+[02:09:23] Art Bell:  
+After Desert- after Desert Chad.
+
+[02:09:25] Chad Martin:  
+Yeah.
+
+[02:09:25] Art Bell:  
+C H A D.
+
+[02:09:26] Chad Martin:  
+And you don't have to type in triple W.
+
+[02:09:27] Art Bell:  
+So, so now- yeah, but what I'm wondering here is, are you the one that got this started, or was it already going?
 
 [02:09:35] Chad Martin:  
 No, it was already going because, Art, This is a crazy thing. When I came around the bend and I seen the booth, the phone was ringing, and I park my van and I get out and it's just ringing and I'm looking around 360 degrees. There is nothing, and the phone is ringing. I thought you're looking for
@@ -2304,13 +2334,13 @@ Now,
 First of all, where are you now?
 
 [02:15:22] Chad Martin:  
-I'm at home now. I'm in
+I'm at home now. I'm in Concord, California.
 
-[02:15:23] Art Bell:  
-Concord, California. Concord, California.
+[02:15:24] Art Bell:  
+Concord, California. All right.
 
 [02:15:25] Chad Martin:  
-All right. Yeah.
+Yeah.
 
 [02:15:27] Art Bell:  
 Right. How often do you pack up and?
@@ -2829,7 +2859,7 @@ Would you do that?
 Maybe we can arrange a call a time, and I'll just keep the call short, and maybe just keep trying. You'll get through.
 
 [02:35:05] Art Bell:  
-That's all I can do is keep trying. That's all anybody can do.
+That's all I can do is keep trying. That's all anybody can do is keep trying.
 
 [02:35:07] Chad Martin:  
 That's all I can tell anybody to do. Yeah.
@@ -3212,10 +3242,28 @@ Right, you mentioned that last week, and it was a great metaphor. It's the same 
 Well, anyway, well, I have always heard that the Antichrist would fool us. In other words, that he would appear to be a good, caring, loving being, and all that sort of stuff.
 
 [02:54:27] Caller 14 (Dave):  
-Right, because he mimics Christ. He mimic, you know, it. Anti is really not a well. It is against, but it also means instead of. So he mimics, you know. Yeah. And then traps you in.
+Right, because he mimics Christ. He mimic, you know, it. Anti is really not a well. It is against, but it also means instead of. So he mimics, you know.
 
-[02:54:39] Art Bell:  
-Well, it'll be something if this man is made pope. I don't know. All the animal rights people are going to be accused. All the, all the environmentalists, and they're all going to be accused of harboring the antichrist.
+[02:54:36] Art Bell:  
+Yeah.
+
+[02:54:36] Caller 14 (Dave):  
+And then traps you in.
+
+[02:54:38] Art Bell:  
+Well, it'll be something if this man is made pope.
+
+[02:54:40] Caller 14 (Dave):  
+All right, sir.
+
+[02:54:42] Art Bell:  
+I don't know.
+
+[02:54:43] Caller 14 (Dave):  
+There's a good-
+
+[02:54:43] Art Bell:  
+All the animal rights people are going to be accused. All the, all the environmentalists, and they're all going to be accused of harboring the antichrist.
 
 [02:54:52] Caller 14 (Dave):  
 There's a great BBC News article on the glaciers melting. If you want to check your facts.

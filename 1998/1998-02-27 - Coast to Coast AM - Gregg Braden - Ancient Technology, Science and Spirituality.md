@@ -365,10 +365,10 @@ Sure, they point to all kinds of changes that we can expect. I'm looking at soci
 Gregg, this is the same handful of people that burned witches at the stake.
 
 [00:32:16] Gregg Braden:  
-It very well could be, Art.
+It very well could be, Art. It very well could be.
 
-[00:32:18] Art Bell:  
-It very well could be. It is. Oh, it is.
+[00:32:19] Art Bell:  
+It is. Oh, it is. It is.
 
 [00:32:21] Gregg Braden:  
 In the mid-'70s, I was working in the oil and gas industry as a geologist, and I was also working as an engineer on the side, developing free energy devices with some other researchers you may have even had on your show.
@@ -542,7 +542,13 @@ And that too is another discussion, and maybe we'll have it. We're at the top of
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:40:35] Art Bell:  
-Once again, here's Gregg Braden. Gregg, I'm here. All right. I guess we're going to backtrack a little bit. And regardless of, and by the way, I want to say one more thing. Having said everything I said last hour to you, I am still in favor, regardless of what I think the consequences are going to be, of plowing ahead and learning the truth, no matter what the truth may turn out to be.
+Once again, here's Gregg Braden. Gregg?
+
+[00:40:37] Gregg Braden:  
+I'm here.
+
+[00:40:38] Art Bell:  
+All right. I guess we're going to backtrack a little bit. And regardless of, and by the way, I want to say one more thing. Having said everything I said last hour to you, I am still in favor, regardless of what I think the consequences are going to be, of plowing ahead and learning the truth, no matter what the truth may turn out to be.
 
 [00:41:05] Gregg Braden:  
 As am I, Art, and what I wanted to do just before the top of the hour, we'd started a conversation and we digressed just a little bit, and I wanted just to have some completion with that before we go on,

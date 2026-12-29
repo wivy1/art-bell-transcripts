@@ -626,7 +626,13 @@ How close?
 If they hadn't stopped it, they hadn't got the water.
 
 [00:48:53] Art Bell:  
-Jan, you're going to have to speak up. Okay. Our phone connection is not very good.
+Jan, you're going to have to speak up.
+
+[00:48:55] Jan Newcombe Hodges:  
+Okay.
+
+[00:48:55] Art Bell:  
+Our phone connection is not very good.
 
 [00:48:57] Jan Newcombe Hodges:  
 Oh, I'm sorry.
@@ -1831,8 +1837,8 @@ Well, yes, potentially entire worlds.
 [01:42:58] Jan Newcombe Hodges:  
 Yes. And we're getting close because of our increasing electronic development. Although we haven't really got to where we should be, we're going to crash out at about 700 gigahertz. Silicon breaks down, and then we're going to go to the next phase, which is probably biological material, biocomputers.
 
-[01:43:17] Art Bell:  
-Right. Sure.
+[01:43:16] Art Bell:  
+Right. Right. Sure.
 
 [01:43:18] Jan Newcombe Hodges:  
 But when we get to biocomputers, we're going to have a problem there. Who in the world is going to program them? You're going to need AI programs. They're written in packets. One analogy I give is when I mention the word Star Wars, you just thought of the entire movie, every second, front to back, every character, the music. You did that in a quadrillionth of a second. It wasn't linear; it was a packet. That's what a biocomputer is going to do. Think that fast in packets. Now, how are you going to write a software program for that? One thing is going to lead to another. I talked to a lot of my.
@@ -2994,7 +3000,13 @@ Why people?
 Why do we have people. Why do we have to put people up there? We have the
 
 [02:40:32] Caller 19:  
-Well, most people on the planet now. They are born, live, and die within 100 miles of where they live. Uh huh. You could build a craft 100 miles in diameter, and they would never know the difference.
+Well, most people on the planet now. They are born, live, and die within 100 miles of where they live.
+
+[02:40:37] Jan Newcombe Hodges:  
+Uh-huh.
+
+[02:40:38] Caller 19:  
+You could build a craft 100 miles in diameter, and they would never know the difference.
 
 [02:40:43] Jan Newcombe Hodges:  
 Yeah. Well, Buckminster Fuller had a theory once: you build a globe, a sphere, 3 miles in diameter, it would float by itself. Now you could fill that thing up with people, and away you go.

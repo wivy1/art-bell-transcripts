@@ -653,10 +653,16 @@ I remember seeing that story when it first broke in the news about the whole con
 Yeah,
 
 [00:58:27] Lauren Weinstein:  
-And I remember talking to some of my colleagues about that because it was a real good example of how these things can get out of hand. I think that fundamentally, what happens in these situations is you have, to a large extent, lazy news organizations as part of it.
+And I remember talking to some of my colleagues about that because it was a real good example of how these things can get out of hand. I think that fundamentally, what happens in these situations is you have, to a large extent, lazy news organizations as part of it, who pick up-
 
 [00:58:45] Art Bell:  
-Yeah, that's lazy, all right. I mean, you pick up a story off the internet, which is no attribution at all, and you just print it. It doesn't get any more irresponsible than that.
+Yeah, that's lazy, all right. I mean, you pick up a story.
+
+[00:58:47] Lauren Weinstein:  
+Right.
+
+[00:58:48] Art Bell:  
+Off the internet, which is no attribution at all, and you just print it. It doesn't get any more irresponsible than that.
 
 [00:58:59] Lauren Weinstein:  
 Yeah, I mean, it's laziness. A lot of people have forgotten about fact checking.
@@ -701,7 +707,13 @@ At least in terms of the city, it's very difficult because you do have these com
 Yes.
 
 [01:03:05] Lauren Weinstein:  
-And as you know, there's tremendous fraud in IDs and driver's licenses, all that stuff. So just having authentication at the internet level doesn't deal with it. But if you take this to its logical conclusion in terms of really plugging up all the holes, it's pretty hard to do that without creating what amounts to a police state. So the balancing act is very, very delicate, and I don't think any of us really know how to do that balance correctly yet. And this is just one of the ongoing issues of the time.
+And as you know, there's tremendous fraud in IDs and driver's licenses, Social Security.
+
+[01:03:09] Art Bell:  
+Sure.
+
+[01:03:09] Lauren Weinstein:  
+All that stuff. So just having authentication at the internet level doesn't deal with it. But if you take this to its logical conclusion in terms of really plugging up all the holes, it's pretty hard to do that without creating what amounts to a police state. So the balancing act is very, very delicate, and I don't think any of us really know how to do that balance correctly yet. And this is just one of the ongoing issues of the time.
 
 [01:03:35] Art Bell:  
 Have laws caught up with the fact of the internet yet?
@@ -1355,7 +1367,13 @@ So this is a growth industry. We might say.
 Obviously, RFID.
 
 [01:54:52] Lauren Weinstein:  
-RFID. It's promoted by the folks who like it as a super barcode, like a super version of the UPC code, the bars on the products. What it actually is is a little transponder. There are different kinds that picks up a radio signal that's transmitted at it, and it's in its simplest form sends back an ID code that's received at the other end, a unique ID code. And this could be used on products to give you a checkout without having to scan because you just kind of go by the sensor and you could read your whole supermarket cart at once, in theory, right?
+RFID. It's promoted by the folks who like it as a super barcode.
+
+[01:55:00] Art Bell:  
+Yep.
+
+[01:55:00] Lauren Weinstein:  
+Like a super version of the UPC code, the bars on the products and such. What it actually is is a little transponder. There are different kinds that picks up a radio signal that's transmitted at it, and it's in its simplest form sends back an ID code that's received at the other end, a unique ID code. And this could be used on products to give you a checkout without having to scan because you just kind of go by the sensor and you could read your whole supermarket cart at once, in theory, right?
 
 [01:55:31] Art Bell:  
 Wow,

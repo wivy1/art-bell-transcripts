@@ -2462,7 +2462,31 @@ It, and they were still around me through the whole thing, and
 Certainly are fortunate to have angelic.
 
 [02:37:33] Caller 6:  
-And I'm walking today. It was the most incredible thing. I mean, I had pins through my legs. I have scars. I mean, the bones were completely tore right out of my legs. And I'm walking today. I might be a little, you know, a couple centimeters short on one leg. And the doctor was the greatest. But through the whole thing, these white like sheets. I couldn't see their faces. They were like, you know, like a cape, like robe type. But I couldn't see their faces, but they were always there through the whole thing.
+And I'm walking today. It was the most incredible thing. I mean, I had pins through my legs. I have scars. I mean, the bones were completely tore right out of my legs. And I'm walking today. I might be a little, you know, a couple centimeters short on one leg, and--
+
+[02:37:49] Tricia McGill:  
+Mm-hmm.
+
+[02:37:50] Caller 6:  
+And the doctor was the greatest. But through the whole thing--
+
+[02:37:54] Tricia McGill:  
+Hmm.
+
+[02:37:54] Caller 6:  
+These white, like, sheets.
+
+[02:37:56] Tricia McGill:  
+Mm-hmm.
+
+[02:37:57] Caller 6:  
+I couldn't see their faces.
+
+[02:37:58] Tricia McGill:  
+Yeah.
+
+[02:37:58] Caller 6:  
+They were like, you know, like a cape, like robe type. But I couldn't see their faces, but they were always there through the whole thing.
 
 [02:38:05] Tricia McGill:  
 Well, that's wonderful.

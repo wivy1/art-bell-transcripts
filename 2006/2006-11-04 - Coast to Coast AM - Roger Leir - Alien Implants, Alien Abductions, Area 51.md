@@ -545,7 +545,7 @@ Okay. Well, they've gone that route. He told me hundreds and hundreds of times, 
 Sure. Listen, the website ballyhooes the fact that you had a recent visit to Area 51 during war game exercises. Now that's incredible. Did you really? Did you really get to Area 51?
 
 [01:07:28] Roger Leir:  
-Ooh, warm and fuzzy. I had been Area 51 numerous times before. Little A'Le'Inn mailbox road.
+Ooh, that's not warm and fuzzy. I had been Area 51 numerous times before. Little A'Le'Inn mailbox road.
 
 [01:07:40] Art Bell:  
 That's the area. Well, yeah, the mailbox. Anybody can do that. That's on the highway. But when you say Area 51, I thought, boy, this guy has somehow managed to actually get a tour of and actually gone in Area 51 or what?

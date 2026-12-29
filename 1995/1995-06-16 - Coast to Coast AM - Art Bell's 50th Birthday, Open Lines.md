@@ -1669,7 +1669,13 @@ And I want to tell you that old dirt is fertile.
 Well said. Yeah, on the cake over here, it does say that old as dirt.
 
 [01:43:40] Caller 20:  
-Yeah. Well, it takes eons to produce that good dirt. This evening, or this previous evening, Friday the 16th at 18:12. Yes. I had two black helicopters fly over my house.
+Yeah. Well, it takes eons to produce that good dirt. This evening, or this previous evening, Friday the 16th at 18:12.
+
+[01:43:51] Art Bell:  
+Yes.
+
+[01:43:52] Caller 20:  
+I had two black helicopters fly over my house.
 
 [01:43:55] Art Bell:  
 Oh boy!
@@ -2535,7 +2541,13 @@ Weak bladders make great all-night listeners.
 It only takes. I tell you, one day at a time, buddy, and you'll be there too.
 
 [02:23:21] Art Bell:  
-That's it. But you got it. That's right. Well, sir, they're coming faster and faster.
+That's it. But you got it. That's right. They're-
+
+[02:23:24] Caller 34:  
+Well, sir. Well, sir.
+
+[02:23:25] Art Bell:  
+They're coming faster and faster.
 
 [02:23:26] Caller 34:  
 Yes, sir. Now I'm calling you on this 800 line from Billings, Montana.

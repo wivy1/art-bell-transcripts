@@ -622,7 +622,13 @@ Well, a lot of people that have followed that advice are now-
 Out $12, probably.
 
 [00:56:16] Art Bell:  
-Well, even more than that, a lot of them are consulting the law libraries within institutions all across the country. Yeah. Yeah.
+Well, even more than that, a lot of them are consulting the law libraries within institutions all across the country.
+
+[00:56:25] Caller 3 (Shane):  
+Yeah.
+
+[00:56:26] Art Bell:  
+Yeah.
 
 [00:56:26] Caller 3 (Shane):  
 I don't know. I think they're-
@@ -2052,7 +2058,7 @@ Yes, I'm simply saying that no society, no society can allow violent protest. We
 The fact is that the ultimate authority over this country is the people itself.
 
 [02:27:42] Art Bell:  
-All right, sir, you're going to have to get close to your phone and speak up real loud, or we're not going to be able to hear you. Okay.
+All right, sir, you're going to have to get- you're going to have to get close to your phone and speak up real loud, or we're not going to be able to hear you. Okay.
 
 [02:27:49] Caller 19 (David):  
 Okay. The ultimate authority over this country is not the government. It's the people itself.

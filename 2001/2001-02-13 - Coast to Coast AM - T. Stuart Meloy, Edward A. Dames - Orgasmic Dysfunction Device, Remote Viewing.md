@@ -1571,7 +1571,13 @@ Yes, yes, I did. But in terms of you know geographical or even calendrical time,
 You were right.
 
 [02:01:55] Ed Dames:  
-Watch the sun. But this particular event is a singularity, and that is what remote viewing is really good at: two things, at predicting singularity, something that cannot be predicted, an anomaly that has no baseline data associated with it. Number one, and number two, pieces of a puzzle where no pieces exist, remote viewing can put together the first piece and the last piece of the puzzle. And this particular anomaly is an important one. It doesn't matter whether I'm off six months or two years on this, Art. Gotcha. So big, it's extremely catastrophic.
+Watch the sun. But this particular event is a singularity, and that is what remote viewing is really good at: two things, at predicting singularity, something that cannot be predicted, an anomaly that has no baseline data associated with it. Number one, and number two, pieces of a puzzle where no pieces exist, remote viewing can put together the first piece and the last piece of the puzzle. And this particular anomaly is an important one. It doesn't matter whether I'm off six months or two years on this, Art.
+
+[02:02:26] Art Bell:  
+Gotcha.
+
+[02:02:26] Ed Dames:  
+It's so big, it's extremely catastrophic.
 
 [02:02:29] Art Bell:  
 All right. Well, I have spoken to astronomers, Ed, who say that they have now begun to see cases of suns like ours, typically like Earth's sun, which appear to be very stable, and then suddenly erupt for no discernible reason, wiping out planets nearby, that sort of thing. That they are observing this now. They actually have seen it occur with suns just like ours.
@@ -1892,10 +1898,22 @@ Sure.
 But there apparently others are not, and those that are not. I mean, how often have you heard me say I can't talk about that?
 
 [02:38:45] Art Bell:  
-Almost never.
+Almost never. Actually,
 
 [02:38:46] Ed Dames:  
-That's right. That's why four years in four years, almost never. That's right. I can't be accused of you know not being forthright in terms of you know giving you all that I can give you. These are being my former life as a you know super spy master. So this time I just can't do it.
+That's right.
+
+[02:38:47] Art Bell:  
+That's why I-
+
+[02:38:47] Ed Dames:  
+Four years, in four years, almost never.
+
+[02:38:51] Art Bell:  
+That's- now that's true.
+
+[02:38:51] Ed Dames:  
+So I can't be accused of you know not being forthright in terms of you know giving you all that I can give you. These are being my former life as a you know super spy master. So this time I just can't do it.
 
 [02:39:09] Art Bell:  
 Okay, all right, we'll leave it there.
@@ -2294,7 +2312,13 @@ Yes.
 Oh my! And so that's what all the digging is about.
 
 [03:06:15] Ed Dames:  
-Yeah, it's not in Ethiopia. It's there. The reason I'm saying that now, and I didn't say it three years ago, uh huh, is because it's too late now. The fuse has already been lit. When I, you know, I told you when watch the Temple Mount. When the action starts there, that's the beginning. The fuse is lit. And I never told anyone where the in terms of our remote viewing data where the Ark was, but it's there. It's not in Ethiopia. It's not somewhere else. It's there.
+Yeah, it's not in Ethiopia. It's there. The reason I'm saying that now, and I didn't say it three years ago,
+
+[03:06:21] Art Bell:  
+Uh-huh.
+
+[03:06:22] Ed Dames:  
+is because it's too late now. The fuse has already been lit. When I, you know, I told you when watch the Temple Mount. When the action starts there, that's the beginning. The fuse is lit. And I never told anyone where the in terms of our remote viewing data where the Ark was, but it's there. It's not in Ethiopia. It's not somewhere else. It's there.
 
 [03:06:43] Art Bell:  
 Ed, how close are they to it? Do you know?
@@ -2654,10 +2678,16 @@ Put your name out there.
 Yes, sir.
 
 [03:25:48] Caller 7 (Sam):  
-Ed Dames. My question is would be about terrorism or acts of like cults maybe taking some kind of terroristic acts up on American soil. Do you see anything like this? Have you seen? Is this? I remember you talked about some type of attack there in New York City. What? There a plan for an attack?
+Ed Dames. My question is would be about terrorism or acts of like cults maybe taking some kind of terroristic acts up on American soil. Do you see anything like this? Have you seen? Is this? I remember you talked about some type of attack there in New York City once.
 
-[03:26:13] Ed Dames:  
-Yes. Actually, New York City and another city in the United States. These are the kinds of things that really can't be talked about, even if we had the information. That's true. You go to my website and you look at the where it says TRV Institute Special Studies on that particular web page. You'll see the areas of expertise and that remote viewing has proven itself to be very efficacious. And then one of those is counterterrorism. If you read that.
+[03:26:12] Ed Dames:  
+There, a plan for an attack? Yes, uh-huh. Actually, New York City and another city in the United States. These are the kinds of things that really can't be talked about, even if we had the information.
+
+[03:26:24] Caller 7 (Sam):  
+That's true.
+
+[03:26:24] Ed Dames:  
+You go to my website and you look at the where it says TRV Institute Special Studies on that particular web page. You'll see the areas of expertise and that remote viewing has proven itself to be very efficacious. And then one of those is counterterrorism. If you read that.
 
 [03:26:39] Caller 7 (Sam):  
 Okay. One more comment about something that we was. I was the Illuminati. Ed Dames, do you believe it's possible that they have the eyeball of George Washington in a jar?

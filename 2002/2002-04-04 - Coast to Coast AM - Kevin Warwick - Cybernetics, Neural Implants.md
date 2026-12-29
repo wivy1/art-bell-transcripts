@@ -556,7 +556,13 @@ Have you ever read anything by either one of the gentlemen?
 They're both authors. Yes, of course.
 
 [00:37:03] Caller 7:  
-And I know Louis L'Amour in the latter part of his career was starting to write about the unusual. Put it that way.
+And I know Louis L'Amour in the latter part of his career was starting to write about the unusual.
+
+[00:37:12] Art Bell:  
+Yes.
+
+[00:37:12] Caller 7:  
+Put it that way.
 
 [00:37:13] Art Bell:  
 Yes. Well, that's because people who investigate the unusual and are open minded have no other path to travel.
@@ -839,7 +845,13 @@ Holy smokes, professor! That's kind of like firing a shotgun.
 Yeah, well, very much so. Yeah, yes. So, so I mean, it was at that time. It was very much. Maybe I could have lost at that instant a lot of movement or sensations in my fingers, thumb, and so on.
 
 [00:57:28] Art Bell:  
-So he said, "Are you ready?" Yeah. You said.
+So he said, "Are you ready?"
+
+[00:57:30] Kevin Warwick:  
+Yeah.
+
+[00:57:30] Art Bell:  
+You said...
 
 [00:57:31] Kevin Warwick:  
 I said, "Go for it."
@@ -977,7 +989,13 @@ Wow!
 I think if anybody's seen the film The Terminator, where Arnold Schwarzenegger opens up his arm and he's got all wires and things like, I'm a bit like that at the moment. I've got a bunch of wires running up my arm.
 
 [01:08:49] Art Bell:  
-Ah, wow! You know, it's interesting. Here in the desert, we have very low humidity, and when you walk across a rug and you touch somebody, you get a shock. I mean, even my little cats. You touch them, you get a big. Both of us get a shock. You know. Yeah. And now, Great Britain is pretty humid, so you may not face that problem. But I was wondering. Oh my God! I mean, what if somebody should shuffle across a rug and touch you at the wrong moment?
+Ah, wow! You know, it's interesting. Here in the desert, we have very low humidity, and when you walk across a rug and you touch somebody, you get a shock. I mean, even my little cats. You touch them, you get a big. Both of us get a shock. You know.
+
+[01:09:04] Kevin Warwick:  
+Yeah.
+
+[01:09:05] Art Bell:  
+And now, Great Britain is pretty humid, so you may not face that problem. But I was wondering. Oh my God! I mean, what if somebody should shuffle across a rug and touch you at the wrong moment?
 
 [01:09:17] Kevin Warwick:  
 Well, I think maybe. I mean, describing that, you're right with humidity. But I am scheduled next week, as it happens. I'm visiting University of Arizona. There's a-
@@ -1400,7 +1418,13 @@ Yeah, you'd be like a node on the network. Which I mean, we haven't connected th
 But you're going to, aren't you?
 
 [01:43:01] Kevin Warwick:  
-We're going to. No, you're not going to tell people just before we do it. But sure. So certainly, my nervous system will be linked up to the internet. That's definitely on the cards in the weeks ahead. Yeah, and that will be a weird experience in itself. No, the sort of signals we were talking about movement and sensory. We want to try playing across the internet. Oh, hopefully between UK and USA, so.
+We're going to. No, you're not going to tell people just before we do it. But sure. So certainly, my nervous system will be linked up to the internet. That's definitely on the cards in the weeks ahead. Yeah, and that will be a weird experience in itself.
+
+[01:43:18] Art Bell:  
+Whew! Um...
+
+[01:43:21] Kevin Warwick:  
+No, the sort of signals we were talking about movement and sensory. We want to try playing across the internet. Oh, hopefully between UK and USA, so.
 
 [01:43:31] Art Bell:  
 I know. I was actually hoping you would have already been hooked up and would have a password for me, you know, so I could.

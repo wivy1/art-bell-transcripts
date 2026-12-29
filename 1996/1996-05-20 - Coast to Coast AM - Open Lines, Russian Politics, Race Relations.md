@@ -544,10 +544,19 @@ That's why I come up with this theory. Perhaps maybe that could explain it. If m
 Right,
 
 [00:50:12] Caller 10:  
-And so you could come up with the Same aluminum, but different atomic structure, and so would weigh differently.
+And so you could come up with the same aluminum, but different atomic structure,
+
+[00:50:17] Art Bell:  
+Right.
+
+[00:50:17] Caller 10:  
+And so would weigh differently.
+
+[00:50:18] Art Bell:  
+Right.
 
 [00:50:18] Caller 10:  
-Right. Right.
+Possible?
 
 [00:50:19] Art Bell:  
 Yeah, anything's possible. I appreciate the call, sir. Linda Moulton Howe called me up this last weekend, all excited. She said it just can't be. She said the scientists went back and measured the pieces again to be very sure of what he was saying with regard to their size, because of the relationship to the weight. And he came back puzzled. So now more tests must be done, and it may be that although it's unlikely that it would be just a bad alloy, but there was not even one little Molecular piece of an alloy detected in all the testing done on the outside. So we've got a real mystery here. We'll see, and I'll let you know. But the story continues and the plot thickens. West of the Rockies, you're on the air. Hi.
@@ -1114,7 +1123,7 @@ There are. That. Yeah. Anyway.
 Be sure and go up there and look at this Ion Four and let me know.
 
 [01:15:26] Caller 20 (Patrick):  
-Ah. Okay. I'll have a quick look at it. I usually, when I see something like that, that's probably fictional, masquerading as true. I usually kind of.
+Ah. Okay. I'll have a quick look at it. I usually, when I see something like that, that's probably fictional, masquerading as true. I usually kind of avoid it.
 
 [01:15:37] Art Bell:  
 Well, that may be, but at least take a look.
@@ -1240,7 +1249,13 @@ And those were?
 Well, you weren't listening, so we'll just keep screening. This is why I screen for these, because either people aren't listening or paying attention or something. I don't know what. Again, on that line, you're on the air. Hello.
 
 [01:24:31] Caller 23 (Douglas):  
-Hi. Hi. I agree with them.
+Hi.
+
+[01:24:32] Art Bell:  
+Hi.
+
+[01:24:33] Caller 23 (Douglas):  
+I agree with them.
 
 [01:24:34] Art Bell:  
 You do.
@@ -2657,10 +2672,10 @@ Well, I got a lot of Indian blood in me, and the guy you had on earlier, I think
 And
 
 [02:24:51] Caller 38 (Claude):  
-He had mentioned the name of Yahweh. Well, I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew. All
+He had mentioned the name of Yahweh. Well, I worship that name, and it's been it's been how can I say it? Linked to white supremacist groups, and it's discouraging because we have an assembly, and on outside of our assembly, we have the name of Yahweh on it, and we were getting eggs and all this stuff at us, and we're not racist. We love every race. That's just I guess disheartening, and for those out there that those skinheads, I believe, biblically, salvation is of the Jews, and a Jew is not one of the flesh, but one of the heart, and there will be people from every nation, all tongues, and all kindreds to make the kingdom. And Yeshua or Jesus, he was, he was a Jew.
 
 [02:26:04] Art Bell:  
-Right, sir. Thank you. Yeah. Well, I suppose when it all comes down. It'll all run red in the same puddle. I wonder if that'll mean anything to anybody. Used to the Rockies, you're on the air. Hello.
+All right, sir. Thank you. Yeah. Well, I suppose when it all comes down, it'll, it'll all run red in the same puddle. I wonder if that'll mean anything to anybody. East of the Rockies, you're on the air. Hello.
 
 [02:26:29] Caller 39 (Adrian):  
 Hello. My name is Adrian. I'm in Oklahoma.
@@ -2920,10 +2935,8 @@ Hello.
 [02:36:44] Caller 44:  
 Yes.
 
-Yes.
-
 [02:36:46] Art Bell:  
-Guess what?
+Yes what?
 
 [02:36:47] Caller 44:  
 Is this Art Bell?

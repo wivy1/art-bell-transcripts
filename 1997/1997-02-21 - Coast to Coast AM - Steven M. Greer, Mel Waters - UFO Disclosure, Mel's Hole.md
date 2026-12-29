@@ -884,7 +884,19 @@ Just off the record, a portal possibly to the world below.
 But hey, by the way, did you hear about the Indonesian? There you go. Wow! Ding, ding, ding, ding, ding.
 
 [01:48:15] Art Bell:  
-Wow! Very good, very good, sir. Thank you. I really appreciate that. Well, all right, there it is. And we don't record that officially. I want to.
+Wow!
+
+[01:48:15] Caller 6:  
+Wish I recorded that one.
+
+[01:48:15] Art Bell:  
+Very good, very good, sir.
+
+[01:48:18] Caller 6:  
+Thank you.
+
+[01:48:20] Art Bell:  
+I really appreciate that. Well, all right, there it is. And we don't record that officially. I want to.
 
 [01:48:27] Art Bell:  
 I have got to interview this guy. What do you think about this? I mean, this does sound pretty weird, huh?
@@ -1400,7 +1412,13 @@ No.
 You are.
 
 [02:03:12] Art Bell:  
-Where? Are you serious? Where? Where? Where?
+Where?
+
+[02:03:12] Caller 12 (Cynthia):  
+I'm serious.
+
+[02:03:13] Art Bell:  
+Where? Where? Where?
 
 [02:03:13] Caller 12 (Cynthia):  
 There's a character in there. He's kind of a wheeling-dealing Vegas guy, and I was, you know, he's played by Jack Nicholson, who also plays the president in the movie.
@@ -2190,7 +2208,13 @@ They would treat him first. So, with all the stuff that he presented tonight, an
 He laid out some pretty heavy stuff.
 
 [02:35:53] Caller 22:  
-Well, yes, he did, and he's going after the heart of the beast. Yep. Then what is their protocol? Why are they interested in us? Is it about the quickening? Is it about they want to save us? Is it about-
+Well, yes, he did, and he's going after the heart of the beast.
+
+[02:35:58] Art Bell:  
+Yep.
+
+[02:36:00] Caller 22:  
+Then what is, what is their protocol? Why are they interested in us? Is it about the quickening? Is it about they want to save us? Is it about-
 
 [02:36:12] Art Bell:  
 My guess is yes that it is related to what we're headed for if nothing changes. That's just my guess. I- This- Look, this quickening business is real. It is and finally I have laid it down. Now I'm going to say this again. I've written a book called The Quickening. Please do not call my publisher. You can't get it yet. So please don't call my publisher. They're being besieged up there right now. Just wait. I'll let you know when it's out. But I feel so strongly about this that this book just tore out of me, and it's going to be available soon. I will let you know. All right, I'll let you know. And it documents carefully what the quickening is. And so, is it related to what's coming as a result of that? Yes, I believe probably so. I do believe that. First-time caller line, you're on the air. Hello.
@@ -2322,13 +2346,19 @@ Yeah, I just wondered. There's a lot of mines around here.
 Oh, there are.
 
 [02:40:33] Caller 24 (Joe):  
-Yeah, a lot of old abandoned coal mines.
+Yeah, a lot of old abandoned coal mines in this area.
 
 [02:40:36] Art Bell:  
 Yeah, but who? What miner would have? No miner would go that deep.
 
 [02:40:40] Caller 24 (Joe):  
-No, but it might have been connected to an air shaft or ventilation shaft. Huh. There's some substantial stuff here. We got some pretty substantial phenomenon stuff here in the mountains.
+No, but it might have been connected to an air shaft or ventilation shaft.
+
+[02:40:45] Art Bell:  
+Huh.
+
+[02:40:47] Caller 24 (Joe):  
+There's some substantial stuff here. We got some pretty substantial phenomenon stuff here in the mountains.
 
 [02:40:53] Art Bell:  
 All right. Well, maybe we'll hear from Mel.

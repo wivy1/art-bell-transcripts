@@ -956,10 +956,28 @@ That's a lot of power.
 Yes, like I said, at the ham operator, you can really grasp what that level actually is. Yeah. Okay. And a frequent problem that's been complained of for oh as long as we've ever had these systems has been frequent headaches of being around the area too long. And even so long as if someone works too many hours of like a euphoric delusion and sometimes even really yes and even so far as a almost like a hallucinogenic effect. And the machines regularly cycle on the off hours of production on weekends. And a couple of the security personnel has made statements that they've seen. How should I put it? An apparition.
 
 [01:59:11] Art Bell:  
-An apparition or a. All right. Let's get this again. Induction melting. Yes, it's basically a describe the process.
+An apparition.
+
+[01:59:12] Caller 5:  
+Or a-
+
+[01:59:13] Art Bell:  
+All right. Let's get this again. It's induction melting.
+
+[01:59:17] Caller 5:  
+Yes, it's basically a-
+
+[01:59:19] Art Bell:  
+Describe the process. In other words, you take metal-
 
 [01:59:22] Caller 5:  
-In other words, you take metal and you put it into a would be the similar to a tank coil. Okay, and as it induces a high magnetic field, it accelerates the particles in the metal, causing the friction and thus melting them. And in what reason? We cast metal shapes and bars and different foundry operations.
+And you put it into a- would be the similar to a tank coil.
+
+[01:59:27] Art Bell:  
+Okay.
+
+[01:59:28] Caller 5:  
+And as it induces a high magnetic field, it accelerates the particles in the metal, causing the friction and thus melting them. And in what reason? We cast metal shapes and bars and different foundry operations.
 
 [01:59:46] Art Bell:  
 Gotcha. And it uses how much power again, please?
@@ -1988,13 +2006,16 @@ That's the kind of stuff they saw at the ranch.
 Okay. And this, I want to make this brief. There's so many things that happened, but I woke up my brother, and he and I both witnessed what happened next. For about a mile east of my house, it's nothing but Russian olive trees, just a grove. And there's a tree line where the where a hill dips down into a kind of a valley place. And they would they dip down below that tree line and come back up again and do some circles and things, but there was just one in the beginning. But my brother and I both witnessed quite incredible. He was skeptical until he saw this-a very, I don't want to call it dim, but maybe translucent. I'm not sure to describe it. Orange glow just seemed to cover this tree. It didn't really cover the front of it. It was behind it and then above it. The glow, and it was the perfect half circle. I could, I think, through the tree that I could see that it was made a perfect circle, but I couldn't quite tell through the trees. But yes, it just it still kind of grew out from the center, kind of almost big, and then another one of the blood-red spheres appeared instantly. Appeared, and in the center of that orange glow, as soon as it appeared, that kind of diffused dim orange glow disappeared, and then that one, the newly appeared red orb, joined the other one, made an arch, and joined the other one. They kind of both danced up around each other.
 
 [03:01:52] Art Bell:  
-You're watching this from inside the house, from
+You're watching this from inside the house?
 
-[03:01:55] Caller 13:  
-Yeah, my window open, not screen out.
+[03:01:54] Caller 13:  
+From- yeah, my window open, not screen out. Yeah.
 
-[03:01:56] Art Bell:  
-Yeah. Uh-huh. Yeah.
+[03:01:57] Art Bell:  
+Uh-huh.
+
+[03:01:58] Caller 13:  
+Yeah.
 
 [03:01:58] Art Bell:  
 Okay, so now there's a glowing arch.

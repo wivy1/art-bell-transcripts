@@ -147,7 +147,7 @@ At this point, I did give you specifications on our 2002 results, which obviousl
 Wow!
 
 [00:31:24] David Lewis Anderson:  
-We have, and I'm not trying to be secretive. We do have partners all around the world, we have private partners, government interests, and there's certain things that I do have a, unfortunately, an obligation. My word, not to share. But hopefully-
+We have, and I'm not trying to be secret of it. We do have partners all around the world, we have private partners, government interests, and there's certain things that I do have a, unfortunately, an obligation. My word, not to share. But hopefully-
 
 [00:31:40] Art Bell:  
 Well, that's all right. I told you I'd push as hard as I could. You just let me know when you can't talk about it. When everybody has always told me, including Professor Kaku, that if time travel is possible, travel into the future is substantially going to be easier than travel into the past. Would you- do you agree that that is so or not?

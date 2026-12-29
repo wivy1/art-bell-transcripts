@@ -802,7 +802,13 @@ Right through the Great Pyramid. Now, there's only one place on Earth that those
 All right. Would these facts, John, give a poor investigator any clue as to the why of the Great Pyramid? In other words, as you look at these things, these- this coincidence of lines that you've drawn, would it give us any clue as to the why of the pyramid?
 
 [01:08:31] John Zajac:  
-No, but it would- it certainly indicate that someone knew something about the Earth in detail that only modern science knows, in terms of center of landmass, height of landmass, etc.
+No, but it would- it certainly indicate that someone knew something about the Earth-
+
+[01:08:37] Art Bell:  
+Yes.
+
+[01:08:37] John Zajac:  
+In detail that only modern science knows, in terms of center of landmass, height of landmass, etc.
 
 [01:08:43] Art Bell:  
 Sure, sure.

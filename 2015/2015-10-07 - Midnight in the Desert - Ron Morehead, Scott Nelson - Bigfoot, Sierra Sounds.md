@@ -956,13 +956,25 @@ Yeah, holy moly! I guess, Scott, in that, not a lot for you to decipher, huh?
 No, unless you know that we have to assume that there, there's some meaning in the, there's some purpose as to why they would crack the rocks in that way. So there has to be some meaning, but not necessarily linguistic.
 
 [01:18:58] Art Bell:  
-Well, communicative, possibly, but not linguistic. Absolutely. Yes.
+Well, communicative, possibly, but not linguistic.
+
+[01:19:00] Scott Nelson:  
+Absolutely.
+
+[01:19:01] Art Bell:  
+Yes.
 
 [01:19:02] Scott Nelson:  
 Right. Yeah. Right.
 
 [01:19:03] Art Bell:  
-What about you, Ron? Any guesses about what rock cracking might mean?
+What about you, Ron? Any guesses about-
+
+[01:19:05] Ron Morehead:  
+Yeah.
+
+[01:19:06] Art Bell:  
+What rock cracking might mean?
 
 [01:19:07] Ron Morehead:  
 I think it's a code. They're talking to each other or without vocalizations. They're sending messages to each other because they'll do that also with whooping sounds, which that'll be the next one you play probably.
@@ -2084,10 +2096,10 @@ It hit the trunk of the car and left dents of the palm of both hands.
 Yeah.
 
 [02:31:37] Caller 13 (Roxanne):  
-The next morning we went and checked it, but I saw his face.
+The next morning we went and checked it, but I saw his face, okay?
 
-[02:31:40] Art Bell:  
-Okay. Yep.
+[02:31:41] Art Bell:  
+Yep.
 
 [02:31:41] Caller 13 (Roxanne):  
 And one question I have tonight is: Yes, it does look human, and it had hair, but it also had like a rough or a like an ape type of thick skin.

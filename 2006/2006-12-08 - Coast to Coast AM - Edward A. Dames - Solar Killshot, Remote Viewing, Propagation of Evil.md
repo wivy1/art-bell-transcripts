@@ -1278,7 +1278,13 @@ Okay. I hadn't heard that.
 Yeah. Well. Anyway. But I know I didn't come on a spaceship. But anyway, thank you. Thank you, Art.
 
 [02:32:50] Art Bell:  
-Oh, you're very welcome, and have a good night. That's a new one on me. Monkey blood, huh? I know we all have a little monkey DNA, probably. Jason in Portland, Oregon, you're on the air.
+Oh, you're very welcome, and-
+
+[02:32:52] Caller 29 (Lois):  
+Okay.
+
+[02:32:53] Art Bell:  
+And have a good night. That's a new one on me. Monkey blood, huh? I know we all have a little monkey DNA, probably. Jason in Portland, Oregon, you're on the air.
 
 [02:33:05] Caller 30 (Jason):  
 Hello, Art. It's an honor to speak with you. I'm a little bit nervous tonight.

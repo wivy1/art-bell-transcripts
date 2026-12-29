@@ -650,7 +650,7 @@ How dare you call me the devil when you know that you are the devil, the devil's
 For heaven's sake, yeah, the devil's mouthpiece. That's what you always called me. No, I'm not.
 
 [01:21:25] J.C.:  
-You, yes, you are. It is a symptomatic symptom of the sickness that is surging and boiling up in this nation. That row after row and house after house is decorated to celebrate your master's birthday.
+You, yes, you are. It is a symptomatic symptom of the sickness that is surging and boiling up in this nation. That row after row and house after house is decorated to celebrate your master's birthday. Halloween, the most evil day of the year!
 
 [01:21:37] Art Bell:  
 My master's birthday? How do you know they're just not celebrating an early Christmas? And what in the world is wrong with a carved-out pumpkin, J.C.?

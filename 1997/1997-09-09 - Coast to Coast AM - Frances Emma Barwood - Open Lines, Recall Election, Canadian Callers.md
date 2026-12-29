@@ -1424,10 +1424,10 @@ No, no,
 So unbelievable.
 
 [01:44:49] Art Bell:  
-No, no mental disorder. They're really there. What they are, that's another question. But they really are there. No mental disorders. Well, listen, I really appreciate your call from Montreal, and we're real happy to be on the air in Montreal.
+No, no mental disorder. They're really there. What they are, that's another question. But they really are there. No mental disorders. Well, listen, I really appreciate your call from Montreal, and we're real happy to be on the air in Montreal, by the way.
 
 [01:45:04] Caller 19:  
-We're really happy to have you here.
+Well, we're really happy to have you here.
 
 [01:45:05] Art Bell:  
 Thank you, my friend.
@@ -2867,7 +2867,13 @@ Okay, exactly that. In conclusion, I would just like to add. Then you might come
 Right.
 
 [02:37:01] Caller 31:  
-Okay. All right.
+Okay.
+
+[02:37:02] Art Bell:  
+All right.
+
+[02:37:03] Caller 31:  
+Thank-
 
 [02:37:03] Art Bell:  
 Thank you.

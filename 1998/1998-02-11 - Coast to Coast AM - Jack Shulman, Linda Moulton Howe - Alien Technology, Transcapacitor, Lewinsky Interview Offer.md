@@ -23,7 +23,19 @@ How did you know?
 Because I know why people go to Belize.
 
 [00:21:00] Caller 1 (Barefoot Skinny):  
-Well, that's true, but I live here, and I still have a hammock hanging in my living room, and I'm actually drinking a little rum and coke right now. So, perfect. Yeah. Well, I love your Monica. How does the world your Monica thing?
+Well, that's true, but I live here, and I still have a hammock hanging in my living room, and I'm actually drinking a little rum and coke right now. So, perfect.
+
+[00:21:10] Art Bell:  
+Yeah. Well, I-
+
+[00:21:11] Caller 1 (Barefoot Skinny):  
+I love your Monica-
+
+[00:21:12] Art Bell:  
+How does the world-
+
+[00:21:12] Caller 1 (Barefoot Skinny):  
+I love your Monica thing.
 
 [00:21:13] Art Bell:  
 Oh, thank.
@@ -35,7 +47,7 @@ Oh, you're dating with Monica.
 The $5 million.
 
 [00:21:17] Caller 1 (Barefoot Skinny):  
-What? Oh, I would jump on that in a heartbeat, and you know, if she was any kind of lady at all, any kind, she would give the guy who taught her whatever it was she did a cool mill, easily.
+What? Oh, I would, I would jump on that in a heartbeat, and you know, if she was any kind of lady at all, any kind, she would give the guy who taught her whatever it was she did a cool mill, easily.
 
 [00:21:28] Art Bell:  
 A commission?

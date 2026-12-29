@@ -656,10 +656,10 @@ Well, he said it's interesting. I spoke to Kevin about this. He said that he was
 That's all. That's what they're saying everywhere.
 
 [01:27:39] Christopher Ruddy:  
-Yeah. Well, look what they were saying before this. Look what they were saying, Art, before the September 11th attack. If you look at it, it is apparently, and Kevin points this out. Yeah, weather. If there's a sunlight, the temperature's a little bit off. But if you basically have a breezy, windy weather, and you have a cold front, which is cloudy, that those spores of anthrax will thrive and decimate large parts of the population. And-
+Yeah. Well, look what they were saying before this. Look what they were saying, Art, before the September 11th attack. If you look at it, it is apparently, and Kevin points this out. Yeah, weather. If there's a sunlight, the temperature's a little bit off. But if you basically have a breezy, windy weather, and you have a cold front, which is cloudy, that those spores of anthrax will thrive and decimate large parts of the population. And we-
 
 [01:28:08] Art Bell:  
-Be carried right along the front, then.
+And would be carried right along the front, then.
 
 [01:28:10] Christopher Ruddy:  
 And there's large parts of the country where you have that type of weather condition.

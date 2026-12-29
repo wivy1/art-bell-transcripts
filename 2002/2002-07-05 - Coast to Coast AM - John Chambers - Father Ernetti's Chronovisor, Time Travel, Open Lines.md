@@ -53,7 +53,13 @@ A little hard to dismiss him as a flake. That's one of the things that got me ve
 Well, listen. Even modern music, even modern relatively modern music, will put you into an altered state of sorts. So it may well be that music that old.
 
 [00:25:14] John Chambers:  
-Well, yeah, but maybe a much more profound state than we know of in our present day society. Exactly. Is a little bit akin to these mantras that you know have been so so fashionable for the last few decades. These mantras that you hear repeated were supposed to have come to fakirs and yogis who have been meditating in caves for years. These mantras are delivered straight to them from God, and who knows? But there's not some kind of huge truth in this.
+Well, yeah, but maybe a much more profound state than we know of in our present day society.
+
+[00:25:19] Art Bell:  
+Exactly.
+
+[00:25:19] John Chambers:  
+You know, the- it's a little bit akin to these mantras that you know have been so so fashionable for the last few decades. These mantras that you hear repeated were supposed to have come to fakirs and yogis who have been meditating in caves for years. These mantras are delivered straight to them from God, and who knows? But there's not some kind of huge truth in this.
 
 [00:25:41] Art Bell:  
 Oh, listen! I studied Buddhism. I studied Nichiren Shoshu Buddhism, and in that you chant Nam Myoho Renge Kyo, Nam Myoho Renge Kyo, Nam Myoho Renge Kyo. Right.
@@ -95,7 +101,7 @@ Oh, I'm not doing that.
 No, I know that. I know that. But in generally speaking, you know, that's what you come up against. That's what I came up against when I began to research this material. It's, you know, on the one hand, you do want to dismiss him because of some of the some of his assertions and his claims. On the other hand, you really can't. And what has happened recently, or I guess I'm sort of maybe kind of getting far away from your last question. What has happened?
 
 [00:27:35] Art Bell:  
-No, no, no. Just let me add here that I've interviewed a lot of the best, the world's best scientists, and I have no problem. You know, I pin people down. That's what I do, and I will frequently ask a theoretical physicist, or a physicist, or a man of science, "Do you believe in the God of the Bible?" You know, that's an uncomfortable question. Most of them, when really pressed, you mean the exact God of the Bible? No, I don't. I mean, that's what comes from hard science more times than not, and that's why I said what I said. So he's a priest and a physicist. My goodness. And anyway, so
+No, no, no. Just let me add here that I've interviewed a lot of the best, the world's best scientists, and I have no problem. You know, I pin people down. That's what I do, and I will frequently ask a theoretical physicist, or a physicist, or a man of science, "Do you believe in the God of the Bible?" You know, that's an uncomfortable question. Most of them, when really pressed, you mean the exact God of- No, I don't. I mean, that's what comes from hard science more times than not, and that's why I said what I said. So he's a priest and a physicist. My goodness. And anyway, so
 
 [00:28:13] John Chambers:  
 Well, you're talking to a real unusual man, that's for sure. And the one thing that's happened recently is that, first of all, there was Peter Krassa's book in German, and then we translated Peter's book, made a lot of changes. We had a lot of new documentation, and those were the only books there were about Ernetti, except that a few years before Peter brought out his book, you mentioned this fellow earlier. Also, a French Jesuit priest named François Brune wrote, who was a well-known journalist in France, wrote even wrote a bestseller on paranormal phenomena at one point. Father François Brune, I think it was 1994, wrote a book in which he had a long section on Father Ernetti, and that was one of the first you know books that sort of put Ernetti and his achievements before the general public. Although there had been lots of rumors for years about this Chronovisor.
@@ -122,7 +128,13 @@ He was born in 1925. He would have been about 37. About 37. Yes, I think Brune w
 So a relatively young man talking to a younger man, and telling him, in essence, I guess that he had built this machine with the help of other physicists. How long did it take? In the doing, do you know?
 
 [00:30:23] John Chambers:  
-We don't know. I don't know anything about that. But he, two of the physicists that he claimed helped him were Wernher von Braun. I guess it was a legadier than a physicist. Oh, really? And Enrico Fermi. So already that sounds improbable already. I know that, and it sounded pretty improbable to Father Brune. But the thing is, Art, you know, Father Brune over the years would go and go around and see Ernetti, and they would chat about all manner of things. And you know, and always, François Brune saw that Ernetti was a master of many fields of knowledge. He was interesting, informed. Things he had to say about theology, about
+We don't know. I don't know anything about that. But he, two of the physicists that he claimed helped him were Wernher von Braun. I guess more an engineer than a physicist.
+
+[00:30:32] Art Bell:  
+Oh, really?
+
+[00:30:32] John Chambers:  
+And Enrico Fermi. So already that sounds improbable already. I know that, and it sounded pretty improbable to Father Brune. But the thing is, Art, you know, Father Brune over the years would go and go around and see Ernetti, and they would chat about all manner of things. And you know, and always, François Brune saw that Ernetti was a master of many fields of knowledge. He was interesting, informed. Things he had to say about theology, about
 
 [00:31:05] Art Bell:  
 Well, do we know anything about the construction of the machine itself? How long it was in construction? Anything of the nature of it at all? What do we know?
@@ -173,7 +185,19 @@ Yeah, well, this is not. Yeah, but this is not exactly.
 No.
 
 [00:35:35] Art Bell:  
-The H.G. Wells type machine where you actually physically go to the past. It is nevertheless a way of bringing the past or verifying the past. Yes. And so they went to look at the crucifixion of Christ and reportedly got visual and sound reproduction of the crucifixion of Christ. Is that what you've heard?
+The H.G. Wells type machine where you actually physically go to the past. It is nevertheless a way of bringing the past or verifying the past.
+
+[00:35:47] John Chambers:  
+Yes.
+
+[00:35:47] Art Bell:  
+And so they went to look at the crucifixion
+
+[00:35:50] John Chambers:  
+Mm-hmm.
+
+[00:35:50] Art Bell:  
+of Christ and reportedly got visual and sound reproduction of the crucifixion of Christ. Is that what you've heard?
 
 [00:35:59] John Chambers:  
 I know how probable that sounds. Ernetti claimed to have gone back, well, I guess not. Seen and heard back, I guess maybe we can put it that way, to the crucifixion and seen Christ dying on the cross and taken a photo. And at some point, that photo sort of-I don't-he didn't release the photo himself. Some point, it kind of got out. The press got a hold of it.
@@ -1685,7 +1709,13 @@ Well, well, now the Philadelphia experiment was not an experiment about time tra
 No.
 
 [01:59:10] Art Bell:  
-It was an attempt to make a U.S. ship invisible. That's right. Now the effects, however, may in fact involve time travel. No question about that. But
+It was an attempt to make a U.S. ship
+
+[01:59:13] Caller 15 (Robert):  
+Invisible.
+
+[01:59:14] Art Bell:  
+invisible. That's right. Now the effects, however, may in fact involve time travel. No question about that. But
 
 [01:59:22] Caller 15 (Robert):  
 Everything was based on the work of Tesla. You're talking about frequency and laser light, where the speeds have to. What you are talking about is energy that is required. That is phenomenal because the speed that you have to go at light is incredible. Light has to reach startling speeds and frequencies.

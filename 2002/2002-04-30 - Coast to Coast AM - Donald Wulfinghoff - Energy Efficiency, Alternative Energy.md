@@ -1088,7 +1088,7 @@ Every single appliance that you have in your house, including your computer on y
 All right, personal question then. I again, I've got things that are about 10 years old. That's how old this house is-a little better than 10 years, actually. And so my refrigerator, my washer, my dryer, these sorts of things. Would it be economically feasible for me at this point to go out and purchase new high energy efficient appliances? Oh, in fact, another question. For example, a dryer-I have a wonderful source of propane gas here, and I've considered the fact that we could probably use a dryer using propane gas instead of electricity. Would I save doing that?
 
 [01:30:28] Donald Wulfinghoff:  
-Yes, you would if it were propane. However, you're not saving energy; you're saving cost. The propane dryer has an advantage simply because it's a cheaper energy source than electricity is. So that's an economic thing, not an energy thing.
+Yes, you would if it were propane. However, let's say you're not saving energy; you're saving cost. The propane dryer has an advantage simply because it's a cheaper energy source than electricity is. So that's an economic thing, not an energy thing.
 
 [01:30:46] Art Bell:  
 Well, that's okay. I'm willing to be if I can save money.

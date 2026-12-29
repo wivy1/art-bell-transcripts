@@ -83,7 +83,13 @@ Not only do I confirm it, but I also confirm that it's already been decoded, and
 Really?
 
 [00:06:03] Lee Shargel:  
-Yes. And these pictures are this. One of the pictures is a picture of our solar system. Another picture is a picture of another solar system. Other pictures are probably what our other solar systems, the trajectory of this probe, and other symbols which we cannot understand yet. But these pictures keep repeating over and over again. Two things. Do you a greeting and a warning?
+Yes. And these pictures are this. One of the pictures is a picture of our solar system. Another picture is a picture of another solar system. Other pictures are probably what our other solar systems, the trajectory of this probe, and other symbols which we cannot understand yet. But these pictures keep repeating over and over again. Two things.
+
+[00:06:25] Art Bell:  
+Do you-
+
+[00:06:25] Lee Shargel:  
+A greeting and a warning.
 
 [00:06:28] Art Bell:  
 A greeting and a warning.

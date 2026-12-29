@@ -283,16 +283,17 @@ Yes, sir.
 [00:25:13] Caller 4:  
 And as he pulled the reins back and all four of them were witnessing, the woman completely vanished.
 
-[00:25:18] Art Bell:  
-Completely
-
 [00:25:19] Caller 4:  
-Vanished.
+Completely vanished.
 
 [00:25:20] Art Bell:  
 Yes.
 
-I don't. If I had to bet, I would bet she had been killed on that road.
+[00:25:22] Caller 4:  
+I don't-
+
+[00:25:22] Art Bell:  
+If I had to bet, I would bet she had been killed on that road.
 
 [00:25:26] Caller 4:  
 It's very possible. That was at least I know. Oh my gosh! I even had an uncle who committed suicide on that road. He was mail carrier, a real mail carrier, and he pulled up on the top of one of the higher hills, parked his car, shot himself through the head, and then rolled on down the hill.
@@ -1285,7 +1286,13 @@ It just assures me that she's somewhere on the other side waiting for us. Look, 
 There is no question about it, sir. I thank you for the story, and there is no question about it. How many of those do you have to hear before you begin to conclude that this is real? That this life is not the end. We don't know what lays on the other side. There's no way to know that, but there's something. It's not a complete ending. It's not a great blank. It's not a dead end street. There's something that goes on after this life, and how many of those stories do you have to hear before you begin to understand it is true? East of the Rockies, you're on the air. Hi.
 
 [01:07:26] Caller 15:  
-Hello, Art. Hi. This one is. I've heard all the heard about the ghost tracks all through my life, and I've never been out there. I've heard you know several people that go out there. My daughter and her boyfriend they went out there about, oh, I don't...
+Hello, Art.
+
+[01:07:27] Art Bell:  
+Hi.
+
+[01:07:27] Caller 15:  
+This one is. I've heard all the heard about the ghost tracks all through my life, and I've never been out there. I've heard you know several people that go out there. My daughter and her boyfriend they went out there about, oh, I don't...
 
 [01:07:39] Art Bell:  
 Wait a minute. Where is out there, and what are ghost tracks?

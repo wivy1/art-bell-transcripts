@@ -227,7 +227,7 @@ And Mitchell had recently said, again, that oh, I have an open mind, and I've ne
 Well, apparently they've got over 100 witnesses with smoking gun evidence that are prepared to come forward, and they would be prepared to testify to a congressional hearing.
 
 [00:19:28] Lynn Schroeder:  
-Be kind of fun if the Soviets or the former Soviets pushed it into it, but I don't know.
+Be kind of fun if the Soviets or the former Soviets pushed them into it, but I don't know.
 
 [00:19:35] Art Bell:  
 So your general sense is, in one way, they're a lot more open than we are, and I still really don't know why. I mean, we are supposed to be the open society, and yet they're getting this kind of information out willingly, and we're we appear to be hiding it.

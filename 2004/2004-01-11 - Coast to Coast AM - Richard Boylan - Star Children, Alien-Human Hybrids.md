@@ -657,7 +657,19 @@ I do wonder about that, and I think the answer may be that even today, in this n
 Yes, there's just like so much proof, you know. There's so many things that say there's absolutely no way that we could have faked that. I mean, you look at the movies that are made.
 
 [00:38:36] Art Bell:  
-You see, I'm not so sure about that. Really? Now, suppose just for the sake of argument, suppose we had actually wanted to fake it. Well, maybe we could have actually. I mean, you know, it could have been done on a sound stage, just the way the movie showed it happened, and all the rest of that. So yeah, I mean, it probably. I mean, if we could go to the moon, then we could certainly fake going to the moon.
+You see, I'm not so sure about that.
+
+[00:38:38] Caller 10 (Chris):  
+Really?
+
+[00:38:39] Art Bell:  
+Now, suppose just for the sake of argument, suppose we had actually wanted to fake it.
+
+[00:38:45] Caller 10 (Chris):  
+Mm-hmm.
+
+[00:38:45] Art Bell:  
+Well, maybe we could have actually. I mean, you know, it could have been done on a sound stage, just the way the movie showed it happened, and all the rest of that. So yeah, I mean, it probably. I mean, if we could go to the moon, then we could certainly fake going to the moon.
 
 [00:39:00] Caller 10 (Chris):  
 You're an amateur radio operator,
@@ -893,7 +905,13 @@ No, like a galactic Peace Corps. We're at the bottom of the hour, doctor. Hold o
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:03:12] Art Bell:  
-That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two-thirds melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within 50 years, 25% of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that they're trying to help us with this.
+That would be me. With me this evening, Doctor Richard Boylan, and we're talking about star children, and we're talking about why they're here. We're going to talk about what the motive is of those who are putting them here might be, and that motive, as the doctor suggested, might be right in front of our eyes. If you objectively look around you, and you look at the North Pole and the South Pole melting, the North Pole is virtually two-thirds melted. The South Pole is calving. I mean, it's just incredible what's going on. It's actually frightening. And then you get things like this from the journal Nature, the story that just broke over the weekend about climate change extinction. Talking about within 50 years, 25% of all animals and plants being gone from the planet. Then yes, we're not objectively we're not in good shape right now, Doctor. That's true. And you think that their intention is a benign one, that-
+
+[01:04:28] Richard Boylan:  
+Yeah.
+
+[01:04:29] Art Bell:  
+that they're trying to help us with this.
 
 [01:04:31] Richard Boylan:  
 Yeah, and let me as long as we're blowing people's minds, let's finish the job here. I want to put this in a little historical perspective because the typical take on the star visitor phenomenon is that you know one of their ships wandered around, crashed in '47, and they've been coming back ever since. This is a very telescope kind of vision of what contact between the nations out there and Earth has been like over time. The indigenous peoples all over the Earth hold in their oral traditions origin from the stars and the star people, and the star people say that same thing to people that they meet with currently. You know, in the last 50 years, the indications are also from anthropology that there is discontinuity in the evolution picture of primates to man. The missing link problem, if you will.
@@ -1388,7 +1406,13 @@ Well, you would have to view us currently, I guess, objectively. You know, if yo
 Yes, I think you know when you get outside the U.S. press and read some of the world press about what they think of America's behavior, you have to go off the planet to get that perspective.
 
 [02:13:48] Art Bell:  
-No, it's true. People need to read foreign publications. It's easier to do with the internet. You need to listen to shortwave and shortwave news broadcasts and that kind of thing. And the picture of America is so different than the one projected internally, and you really can't say that's balderdash until you've tried it yourself, folks. So do a little international listening and see what you come up with, Doctor. We've got to go to the phones. I've got a lot of people waiting. Oh yeah. So let's see what we get. First-time caller line, you're on the air with Dr. Richard Boylan. Hello.
+No, it's true. People need to read foreign publications. It's easier to do with the internet. You need to listen to shortwave and shortwave news broadcasts and that kind of thing. And the picture of America is so different than the one projected internally, and you really can't say that's balderdash until you've tried it yourself, folks. So do a little international listening and see what you come up with, Doctor. We've got to go to the phones. I've got a lot of people waiting.
+
+[02:14:11] Richard Boylan:  
+Oh yeah.
+
+[02:14:12] Art Bell:  
+So let's see what we get. First-time caller line, you're on the air with Dr. Richard Boylan. Hello.
 
 [02:14:17] Caller 11 (Angelique):  
 Is this me?
@@ -1559,7 +1583,13 @@ Well, there is a increasing geothermal activity underneath Yellowstone. You know
 It would be catastrophic. People, I don't think generally do understand how catastrophic it potentially could be. Now, have Native American shamans told you that this is foretold?
 
 [02:28:26] Richard Boylan:  
-Well, the scenario of a lot of volcanoes going off is certainly foretold. Didn't my chief contact, Standing Elk, now known as Golden Eagle, the Dakota Sioux star altar keeper, got some information that some volcanic activity would be happening in the very near future. And we have to understand that Yellowstone is not just your garden variety volcano. It's one of these super volcanoes. In other words, when it corks off, it's going to make Mount St. Helens look like a hiccup. It is truly catastrophic in scale. When these super volcanoes go off, they throw so much material into the atmosphere that you get a super cooling effect. So much sunlight gets blocked out, and this stuff carries downwind and to a lesser degree around the globe. It has been estimated that when Yellowstone cooks off, it will change the climate in that part of the United States. Oh yeah. Will make certain areas uninhabitable. There will be so much ash that farming and other activities won't be able to be done in downwind of there. And we're not talking yards. We're talking apparently several states.
+Well, the scenario of a lot of volcanoes going off is certainly foretold. Didn't my chief contact, Standing Elk, now known as Golden Eagle, the Dakota Sioux star altar keeper, got some information that some volcanic activity would be happening in the very near future. And we have to understand that Yellowstone is not just your garden variety volcano. It's one of these super volcanoes. In other words, when it corks off, it's going to make Mount St. Helens look like a hiccup. It is truly catastrophic in scale. When these super volcanoes go off, they throw so much material into the atmosphere that you get a super cooling effect. So much sunlight gets blocked out, and this stuff carries downwind and to a lesser degree around the globe. It has been estimated that when Yellowstone cooks off, it will change the climate in that part of the United States.
+
+[02:29:34] Art Bell:  
+Oh yeah.
+
+[02:29:34] Richard Boylan:  
+Will make certain areas uninhabitable. There will be so much ash that farming and other activities won't be able to be done in downwind of there. And we're not talking yards. We're talking apparently several states.
 
 [02:29:54] Art Bell:  
 Yes.

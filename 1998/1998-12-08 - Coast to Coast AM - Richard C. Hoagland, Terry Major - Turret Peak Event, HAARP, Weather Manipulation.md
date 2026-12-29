@@ -379,7 +379,7 @@ And I don't know what they were. We wish we'd taken some photos of that truck. I
 Right.
 
 [00:26:55] Terry Major:  
-But we did not take that final little stretch to go to Turret Peak. We were right at the - you know, there wasn't much height left to go to the top, and it was getting late and getting dark. We were afraid we weren't going to get out of there before dark.
+But we did not take that final little stretch to go to Turret Peak. We were right at the base of- you know, there wasn't much height left to go to the top, and it was getting late and getting dark. We were afraid we weren't going to get out of there before dark.
 
 [00:27:08] Richard C. Hoagland:  
 If you stuck around another couple three hours, you would have seen the main event.

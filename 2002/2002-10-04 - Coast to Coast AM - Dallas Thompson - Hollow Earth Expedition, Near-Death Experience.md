@@ -1124,13 +1124,13 @@ But in order for this to happen, first Mother Earth must shake us off like a fly
 Exactly. And third, there's different images that I see. I see it could be a red shift or a blue shift. It could be from Planet X, which we just heard from Ed Dames is actually real and inbound. A lot of people I have attempted to tell them, you know what? What?
 
 [01:00:28] Art Bell:  
-There are many people out there who are buying into this Planet X stuff. Right.
+There are many people out there who are buying into this Planet X stuff.
 
-[01:00:32] Dallas Thompson:  
-Listen,
+[01:00:31] Dallas Thompson:  
+Right.
 
 [01:00:32] Art Bell:  
-Hold on, Dallas. We'll try and reconnect to see if we can get a kind of a crackle on you too, and we'll see if we can get rid of that. Dallas Thompson is my guest, and we'll get down to the nuts and bolts of what he's going to do with a film crew at the North Pole, where he's going to. And as you listen to Dallas, you can, I think, begin to imagine that he's serious about what he says. He probably, really, will try this. The more I listen to Dallas, the more I'm convinced that may indeed be true. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
+Listen, hold on, Dallas. We'll try and reconnect to see if we can get a kind of a crackle on you too, and we'll see if we can get rid of that. Dallas Thompson is my guest, and we'll get down to the nuts and bolts of what he's going to do with a film crew at the North Pole, where he's going to. And as you listen to Dallas, you can, I think, begin to imagine that he's serious about what he says. He probably, really, will try this. The more I listen to Dallas, the more I'm convinced that may indeed be true. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
 [01:02:22] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1832,7 +1832,13 @@ Did you know that Lee Iacocca allegedly once said, quote, "We've got to pause an
 Right. Well, we need lots of clean air. That's why I'm telling everyone to plant trees and to start, you know, showing appreciation for our planet.
 
 [01:29:36] Art Bell:  
-Well, what about the air below Earth? I mean, as above, as below. Conventionally, I mean. Well, I don't know about that. I mean, miners have gone down, and as I mentioned in the first hour of the program, they used to take canaries with them because in a lot of places there would either be poison or there would be no oxygen, and a little canary would drop over dead.
+Well, what about the air below Earth? I mean-
+
+[01:29:38] Dallas Thompson:  
+As above, as below.
+
+[01:29:38] Art Bell:  
+Conventionally, I mean. Well, I don't know about that. I mean, miners have gone down, and as I mentioned in the first hour of the program, they used to take canaries with them because in a lot of places there would either be poison or there would be no oxygen, and a little canary would drop over dead.
 
 [01:29:54] Dallas Thompson:  
 Exactly.
@@ -3233,7 +3239,19 @@ Right.
 So you might not be coming back, Dallas. It might be a one-way trip.
 
 [02:10:14] Dallas Thompson:  
-And I'm taking that in consideration, and I'm thinking about it. Yeah, I am. And this conversation brings more to light, and I get more insight of people that are you know aware, and they give me their input. I just want to bring awareness because I see I actually saw the hole. That's what this whole thing is about.
+And I'm taking that in consideration, and I'm thinking about it.
+
+[02:10:16] Art Bell:  
+Are you?
+
+[02:10:17] Dallas Thompson:  
+Yeah, I am. And this conversation brings more to light, and
+
+[02:10:20] Art Bell:  
+Sure.
+
+[02:10:20] Dallas Thompson:  
+I get more insight of people that are you know aware, and they give me their input. I just want to bring awareness because I see I actually saw the hole. That's what this whole thing is about.
 
 [02:10:29] Art Bell:  
 Where did you see the hole?
@@ -3665,7 +3683,13 @@ Well, I'll give it some attention.
 You have a better understanding of what I'm speaking about.
 
 [02:18:25] Art Bell:  
-Right. It's remarkable. I mean, a bestseller. So. Yep. Congratulations.
+Right. It's remarkable. I mean, a bestseller. So-
+
+[02:18:28] Dallas Thompson:  
+Yep.
+
+[02:18:29] Art Bell:  
+Congratulations.
 
 [02:18:29] Dallas Thompson:  
 Well, thank you, sir.

@@ -1856,13 +1856,13 @@ What about pain?
 What about heal and cleanse?
 
 [01:55:57] Art Bell:  
-What about if you? Yeah.
+What about if you-
 
-[01:55:58] Elaine Stevens:  
-Kill you
+[01:55:57] Elaine Stevens:  
+They won't kill you.
 
 [01:55:58] Art Bell:  
-What if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the big arm came down about 2 inches above my elbow and broke my arm, but good. Compound fracture.
+Yeah, what if Elaine took me back to that moment when I crashed in my hang glider, which is how I did it, and the big arm came down about 2 inches above my elbow and broke my arm, but good. Compound fracture.
 
 [01:56:12] Elaine Stevens:  
 Oh!

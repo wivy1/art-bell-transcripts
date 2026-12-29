@@ -212,7 +212,13 @@ Big. It's like a light bulb would be. You know.
 Really.
 
 [00:39:10] Caller 3 (Hannah):  
-When like when we saw it, like we actually saw it, we were in the yurt and we heard something crashing through the woods. And the next thing, my brother had heard or seen it earlier, and he woke up like just screaming. So I like woke up and I looked over towards the side of the wall, and there was these three lights hovering in the yurt. And one by one, they slowly popped off and made a popping noise, like a what like something popping right in a row, just like that. Yeah.
+When like when we saw it, like we actually saw it, we were in the yurt and we heard something crashing through the woods. And the next thing, my brother had heard or seen it earlier, and he woke up like just screaming. So I like woke up and I looked over towards the side of the wall, and there was these three lights hovering in the yurt. And one by one, they slowly popped off and made a popping noise, like a what like something popping right in a row, just, just-
+
+[00:39:35] Art Bell:  
+Like that.
+
+[00:39:36] Caller 3 (Hannah):  
+Yeah.
 
 [00:39:37] Art Bell:  
 And when they popped, do they go out?
@@ -635,7 +641,13 @@ Yeah, it definitely changed.
 I'm sorry.
 
 [01:14:28] Denise:  
-It definitely changed because when I saw it with you, it had orange and green lights on it. Yeah. But when I first saw it, it was all black with just the energy coming out of the back of it.
+It definitely changed because when I saw it with you, it had orange and green lights on it.
+
+[01:14:32] Tim:  
+Yep.
+
+[01:14:32] Denise:  
+But when I first saw it, it was all black with just the energy coming out of the back of it.
 
 [01:14:37] Tim:  
 And when we first saw it, was it was all white and then turning colors.

@@ -46,7 +46,13 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 It is indeed. Good morning, everybody. We're about to go into open lines, so if you have something that is absolutely riveting, fascinating, and has to be told, those are the numbers. In a moment, we're coming your way. Hey! Actually, I don't need one of those insidious toys to get shocked. My big antenna does that for me, and whenever I've been out working on it, you know, you're splicing wires or whatever, and you go, yo! It really gives you a jolt, a really good jolt. And I was inside one time, and I had a few guys out there making changes. As a matter of fact, and it was-I know it's perhaps not nice to laugh at other people, but it's irresistible when they get shocked. That's why I had Ramona shock herself here a little while ago. It's there's something in the human psyche that definitely enjoys hearing somebody else's shock. Don't ask me what it is about us, but it's something. And so they were out there working and splicing away, and you could hear these dull coming through the wall. Yow! Yow! You know that's how it is working on this antenna. That's just the way it is. A lot of voltage there. All right. Here we go, as promised. First-time caller line. You have arrived. You're on the air. Hello.
 
 [00:24:10] Caller 1:  
-Hi. Hi. I don't have any strong views on the war in Iraq and Afghanistan, but I did hear Pat Buchanan express some real solid common sense views on the war this morning on Meet the Press. Meet the Press. It's a pretty good show, and other similar talking head shows, just like it, do a pretty good job of spreading some information. I don't see them as any hard hitting purveyors of propaganda or right-wing extremism. But I was thinking of how you spoke about
+Hi.
+
+[00:24:10] Art Bell:  
+Hi.
+
+[00:24:11] Caller 1:  
+I don't have any strong views on the war in Iraq and Afghanistan, but I did hear Pat Buchanan express some real solid common sense views on the war this morning on Meet the Press. Meet the Press. It's a pretty good show, and other similar talking head shows, just like it, do a pretty good job of spreading some information. I don't see them as any hard hitting purveyors of propaganda or right-wing extremism. But I was thinking of how you spoke about
 
 [00:24:39] Art Bell:  
 Some people think of Mister Buchanan as that right-wing extremism you were talking about, though.
@@ -1390,7 +1396,13 @@ Where are you?
 San Diego.
 
 [02:39:18] Art Bell:  
-San Diego. Okay. And so, what have you?
+San Diego. Okay.
+
+[02:39:19] Caller 11:  
+Yeah.
+
+[02:39:20] Art Bell:  
+And so, what have you?
 
 [02:39:21] Caller 11:  
 Well, I wanted to know how I would. Well, first of all, I'm a seer, is what I call myself, and I'm really good at finding things for other people. If they lose something, I can find it. I mean, it's strange.
@@ -1534,10 +1546,10 @@ I don't think there's an answer I could give right now.
 You don't dismiss it out of hand, to be sure.
 
 [02:46:18] Rupert Sheldrake:  
-Oh no, no, don't dismiss it out of hand.
+Oh no, no, don't dismiss it out of hand. No.
 
 [02:46:20] Art Bell:  
-No. All right, west of the Rockies, you're on the air with Professor Sheldrake. Hi.
+All right, west of the Rockies, you're on the air with Professor Sheldrake. Hi.
 
 [02:46:25] Caller 13:  
 Hi. The intuitions and all are a constant part of my life. I've had them forever, and also I deal a lot with animals, where I've dealt with rescued animals and special needs animals for years, and I also run a lost and found and counseling line here in Arizona, and we see the normal spikes where animals will get lost because, of course, fireworks or storms, that sort of thing. But I had never really done anything checking, you know, events that had happened, and I wouldn't be surprised if animals sometimes even pick up on the earthquakes over in California. But I have noticed we've taken in special needs animals where someone was dying or something, and all of a sudden I'll see the animal moping around some and realize that something's going on, and I'll confirm that the owner is in the process of or has just passed away.

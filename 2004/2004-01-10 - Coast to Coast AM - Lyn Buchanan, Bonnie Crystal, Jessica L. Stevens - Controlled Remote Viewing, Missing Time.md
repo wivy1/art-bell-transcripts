@@ -1013,7 +1013,13 @@ Oh, even that far back, during-
 Well, during the Gulf War.
 
 [01:08:58] Art Bell:  
-Oh, okay. Well, that leads me to this: if remote viewing works, Lyn, then we just came off what, Condition Orange, in the country? Terrorism is the word and the worry, and we're all frantic. Well, not frantic. That's a wrong word. Conscious of the real danger of terrorism, and so you would think there'd be application for remote viewing. I mean, heavy straight-on application about terrorism in the United States.
+Oh, okay. Well, that leads me to this: if remote viewing works, Lyn, then we just came off what, Condition Orange, in the country? Terrorism is the word and the worry, and we're all frantic. Well, not frantic. That's a wrong word. Conscious of the real danger of terrorism.
+
+[01:09:25] Lyn Buchanan:  
+Yeah.
+
+[01:09:25] Art Bell:  
+And so you would think there'd be application for remote viewing. I mean, heavy straight-on application about terrorism in the United States.
 
 [01:09:40] Lyn Buchanan:  
 Well, there absolutely is.

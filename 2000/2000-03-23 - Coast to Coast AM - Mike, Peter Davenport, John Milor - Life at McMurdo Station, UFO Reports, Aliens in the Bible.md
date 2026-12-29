@@ -1412,7 +1412,7 @@ Just as an initial reaction, I would say that as a missionary, they went about i
 Oh, I don't know, John. There's an awful lot of wars going on, and a lot of those wars.
 
 [01:52:17] John Milor:  
-Well, a lot of wars going in the name of religion, but
+Well, a lot of wars go on in the name of religion, but
 
 [01:52:20] Art Bell:  
 Name of God

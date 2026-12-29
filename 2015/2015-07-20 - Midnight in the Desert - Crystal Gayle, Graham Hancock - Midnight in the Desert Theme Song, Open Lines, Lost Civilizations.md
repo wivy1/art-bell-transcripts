@@ -773,7 +773,13 @@ And
 Well, I'm just brimming with this stuff at the moment, you know, because I spent the last three years working on this, working on this new book, gathering the evidence, putting it together. I try to make data, complex data, as accessible as possible to open you know to open this up in a way that anybody can follow and understand, and in the process, I have to understand that data myself and really get on top of it. I think that's maybe the advantage of being a journalist rather than a scientist. I don't claim to be a scientist, and when the archaeologists call me a pseudo archaeologist, I have to laugh because I don't claim to be an archaeologist, and I don't want to be an archaeologist. I want to be an independent mind who's looking at the past. So for three years, I've been working on Magicians of the Gods. The book is now finished. It's at press. It's going to be published in Britain on the 10th of September. It's going to be published in America on the 10th of November. And if I can just do a little commercial, if anybody is interested, just go to my website `grahamhancock.com` and it will immediately take you to a page where you can learn more about Magicians of the Gods.
 
 [01:42:03] Art Bell:  
-You can do as much commercial as you want, no problem. Yes. So, what are people going to say about this book? Are they going to say it's?
+You can do as much commercial as you want, no problem.
+
+[01:42:06] Graham Hancock:  
+Yes.
+
+[01:42:07] Art Bell:  
+So, what are people going to say about this book? Are they going to say it's?
 
 [01:42:10] Graham Hancock:  
 I don't know. Honestly, I honestly have no idea. You know, when I published Fingerprints of the Gods in 1995, I had no idea then what sort of storm was about to break over my head. I was really quite innocent and naive in this field. I had no idea how many toes I would be treading on, or how savage would be the reaction that followed.

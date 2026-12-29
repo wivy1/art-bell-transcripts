@@ -83,7 +83,13 @@ Buddy. The warnings are everywhere. I, you know, it doesn't matter whether you l
 And maybe the movie will do some good.
 
 [00:08:17] Art Bell:  
-We're here though, pretty much to talk about. Maybe it'll do some good. Maybe. It certainly is going to be an excellent movie. Abductions is what we're really here to talk about, though. That's right. And it's abductions and UFO sightings are through the roof, right?
+We're here though, pretty much to talk about. Maybe it'll do some good. Maybe. It certainly is going to be an excellent movie. Abductions is what we're really here to talk about, though, isn't it?
+
+[00:08:28] Whitley Strieber:  
+That's right.
+
+[00:08:29] Art Bell:  
+And it's abductions and UFO sightings are through the roof, right?
 
 [00:08:34] Whitley Strieber:  
 That's right. They are. Well, UFO sightings have they have they're really. I'll tell you, it's interesting. The abduction reports are coming from different places, for the most part, than the UFO sighting reports. Now, I in British Columbia, there's a real hotbed taking place of both, but in the Midlands of the UK, which is probably the UFO hotspot of the world in terms of sightings right now, to the point where people are even cars are stopping on highways. There's during the day they're having lots of public daylight sightings there. There are no abduction reports from there, and maybe it's just as well because there's something kind of ominous about a lot of these stories.
@@ -1166,10 +1172,22 @@ Knocked me on my butt a few times, and I worried for my equipment. That was the 
 Right.
 
 [02:00:08] Art Bell:  
-Very unlikely that this kind of voltage would develop. So, and then I called the power company, because I was so curious, doctor. And I said, look, you guys have zillions of lines in the air. We have a local electric cooperative here, and you must have a bunch of long lines that are unterminated or not being used. I want to ask you, do you measure large voltages at the end of these lines? And the response was, well, no, because by code, any unused line has got to be terminated to ground. That's a regulation. So they know and routinely accept the fact that they get this incredible power on these lines, that's coming from wherever, and they just ground it. They don't want anything to do with it. They just sort of ignore it and ground it. So he had nothing to say on the subject other than that. Oh yeah, sure, we ground it.
+Very unlikely that this kind of voltage would develop. So, and then I called the power company, because I was so curious, doctor. And I said, look, you guys have zillions of lines in the air. We have a local electric cooperative here, and you must have a bunch of long lines that are unterminated or not being used. I want to ask you, do you measure large voltages at the end of these lines? And the response was, well, no, because by code, any unused line has got to be terminated to ground. That's a regulation. So they know and routinely accept the fact that they get this incredible power on these lines, that's coming from wherever,
+
+[02:00:52] Nick Begich:  
+Yeah.
+
+[02:00:52] Art Bell:  
+and they just ground it. They don't want anything to do with it. They just sort of ignore it and ground it. So he had nothing to say on the subject other than that. Oh yeah, sure, we ground it.
 
 [02:00:59] Nick Begich:  
-Well, you know, when you have intense solar activity, it can actually send a charge through power lines.
+Well, you know, when you have intense solar activity, it can actually
+
+[02:01:03] Art Bell:  
+Sure.
+
+[02:01:03] Nick Begich:  
+send a charge through power lines.
 
 [02:01:05] Art Bell:  
 Granted,

@@ -1049,7 +1049,13 @@ Well, then you're probably also in the middle of the mother of all dangerous sit
 No, we've gone public, and that's the safety. I talked with S.T. earlier today. We were going to sit on this, and I said it's too hot. We're going to go public, and that really is our safety here. I feel under no physical threat whatsoever.
 
 [00:41:44] Art Bell:  
-All right. All right. Then I want to thank both of you, Will and Tiffany, and we'll look forward to any further follow-up on this. But it's the first person that's ever said anything like that.
+All right. All right. Then I want to thank both of you, Will and Tiffany.
+
+[00:41:49] Tiffany Brendt:  
+Thank you.
+
+[00:41:49] Art Bell:  
+And we'll look forward to any further follow-up on this. But it's the first person that's ever said anything like that.
 
 [00:41:55] Tiffany Brendt:  
 Yeah, I've gathered because I could not get any information from anyone else.
@@ -1058,10 +1064,10 @@ Yeah, I've gathered because I could not get any information from anyone else.
 Good night, all.
 
 [00:42:01] Tiffany Brendt:  
-Good night, thank you, Art.
+Good night, Art.
 
-[00:42:02] William Thomas:  
-Thank you, S.C.
+[00:42:01] William Thomas:  
+Good night. Thank you, Art. Thank you, S.C.
 
 [00:42:03] Tiffany Brendt:  
 Thank you.
@@ -1421,7 +1427,7 @@ Absolutely.
 Hi, yeah, yeah, doctor. I guess I ought to ask. You don't have to answer about your religious beliefs, because a lot of people of religion, of course, would never consider freezing themselves.
 
 [01:20:23] Bart Kosko:  
-But why is that, Art? They go to sleep.
+But why is that, Art? They go to sleep at night.
 
 [01:20:25] Art Bell:  
 Well, because in their opinion, when they die, they have something called a soul, which goes then through a natural transition to possibly another dimension to somewhere else where consciousness continues. To which-

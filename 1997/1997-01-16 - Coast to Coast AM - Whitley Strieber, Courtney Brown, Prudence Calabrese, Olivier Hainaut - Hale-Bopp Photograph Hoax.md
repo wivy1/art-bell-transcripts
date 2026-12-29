@@ -1270,10 +1270,10 @@ Either way, I cannot understand why you want to now protect him.
 No, it doesn't make any sense, Courtney.
 
 [01:22:26] Courtney Brown:  
-Okay, I'm sorry you guys disagree. I think I've explained myself well, and I don't know if it's good to explain myself.
+Okay, I'm sorry you guys disagree. I think I've explained myself well, and I don't know if it's good to repeat myself, but I-
 
 [01:22:31] Whitley Strieber:  
-But the thing that's so distressing and upsetting to me is that what you have done is to create the impression that there isn't anything else, that this picture and you and Prudence are all that's there. Now, that may or may not be a true impression, but if it isn't a true impression, please, for the sake, for your own sake, help us to believe you. You've got to release the other pictures, and to go on and say it's a big can of worms and so forth is just ridiculous.
+Well, but the thing that's so distressing and upsetting to me is that what you have done is to create the impression that there isn't anything else, that this picture and you and Prudence are all that's there. Now, that may or may not be a true impression, but if it isn't a true impression, please, for the sake, for your own sake, help us to believe you. You've got to release the other pictures, and to go on and say it's a big can of worms and so forth is just ridiculous.
 
 [01:23:08] Courtney Brown:  
 It's not.

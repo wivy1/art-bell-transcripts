@@ -1246,7 +1246,13 @@ And we will never hear from you again.
 I well, I can't. As I say, this entire experience has been not what I expected, and not- and I initially I had a certain kind of contempt for Robert Lazar. I thought he was a grandstander. I thought he enjoyed the spotlight, and perhaps I can't really say now. I understand the forces that begin to work on you when you do something like this. Not that you know, no matter how much you try to keep yourself sealed off, when you speak, the response that comes back to you has a pull that you that is terrible.
 
 [01:57:55] Art Bell:  
-Well, there is one big difference, Victor. They know where to find Bob. They don't. They don't know where to find you.
+Well, there is one big difference, Victor. They know where to find Bob.
+
+[01:57:59] Victor:  
+Oh, yes.
+
+[01:57:59] Art Bell:  
+They don't. They don't know where to find you.
 
 [01:58:00] Victor:  
 Yes. Well, I am hoping to keep it that way.

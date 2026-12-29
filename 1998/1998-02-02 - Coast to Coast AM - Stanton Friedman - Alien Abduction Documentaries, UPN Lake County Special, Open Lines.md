@@ -935,13 +935,25 @@ You've had people on who you know afterward. Hey, that's not true.
 Oh, sure.
 
 [01:05:00] Stanton Friedman:  
-You know, you remember? Dare I mention Heaven's Gate? And yes, you dare. Sure. And
+You know, you remember? Dare I mention Heaven's Gate and, you know, all that stuff?
+
+[01:05:04] Art Bell:  
+Yes, you dare. Sure.
+
+[01:05:06] Stanton Friedman:  
+And so--
 
 [01:05:07] Art Bell:  
-So Courtney Brown, Professor Courtney Brown,
+Courtney Brown, Professor Courtney Brown.
 
-[01:05:10] Stanton Friedman:  
-Dear old Courtney Brown, and so you want to panic people? That was the kind of thing to panic people.
+[01:05:09] Stanton Friedman:  
+Yes. Dear old Courtney Brown, and--
+
+[01:05:12] Art Bell:  
+Courtney has--
+
+[01:05:12] Stanton Friedman:  
+So you want to panic people? That was the kind of thing to panic people.
 
 [01:05:17] Art Bell:  
 Courtney has faded into the background, and you don't hear much about Courtney anymore.

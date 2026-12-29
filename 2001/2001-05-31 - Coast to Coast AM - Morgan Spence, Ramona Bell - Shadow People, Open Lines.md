@@ -1364,7 +1364,7 @@ Yes.
 And suddenly now you're going in a completely different direction. You don't recognise anything. Things seem strange. Something seems off. You may not even realise you've gotten off the wrong turn.
 
 [01:56:43] Art Bell:  
-Usually it's always fault.
+Usually it's the wife's fault.
 
 [01:56:44] Morgan Spence:  
 Yes, of course. Right. That's okay. We can handle it. We're mature. We can handle the blame. The wrong. But truthfully, and you know, actually the hormones do play a role there, and I can tell you some stories about Doctor Reed,
@@ -2075,13 +2075,13 @@ But I'm sure you've heard of Air Force personnel complaining about it.
 Yes, I have. And your point is exceptionally well made. Thank you. Let's see if we can sneak one more in here. West of the Rockies, you're on the air with Doctor Spence. Hello.
 
 [02:51:07] Caller 13 (Mark):  
-Hello. Hello.
+Hello.
 
-[02:51:10] Art Bell:  
-Hi.
+[02:51:08] Art Bell:  
+Hello.
 
 [02:51:10] Caller 13 (Mark):  
-My name is Mark. I'm calling from British Columbia, Canada.
+Hi. My name is Mark. I'm calling from British Columbia, Canada.
 
 [02:51:13] Art Bell:  
 Yes, Mark.

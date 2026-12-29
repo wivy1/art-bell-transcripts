@@ -357,7 +357,7 @@ All right, let's take abductions as an example. If you had people who came to yo
 Well, then I have a method of discovery. I would find out where they keep this particular report. In other words, when it was filed, I would have them search looking for this report, and hopefully in the file cabinet or in the computer banks there would be other reports. You see, I don't have a project name either for the triangles or for the abductions. I can't ask them to search a certain file cabinet or a certain computer bank.
 
 [00:18:35] Art Bell:  
-Right. Right. Right.
+Right. Right. Right. Right.
 
 [00:18:35] Peter Gersten:  
 So what I did in the both cases in the triangles, I described the triangles. I gave them sketches from the eyewitnesses, artist renditions, and a photo. And in the abduction scenario, what I described is any other typical criminal act. In other words, I describe the act and I describe the perpetrator.
@@ -1149,7 +1149,7 @@ Well, not everybody thinks so. Most of the conservative financial advisors say t
 Yes, well, some say that. Yes.
 
 [01:25:43] Jeffrey Mishlove:  
-There are many different views, and it's hard to say because it's like quantum physics. You won't know until the wave collapses. Other people say, well, we're on our way to Dow 100,000, just as it went from 900 to 11,000 in a period of a couple of decades, it'll go from 11,000 up to 100,000 in another 20 years or so.
+There's - there are many different views, and it's hard to say because it's like quantum physics. You won't know until the wave collapses. Other people say, well, we're on our way to Dow 100,000, just as it went from 900 to 11,000 in a period of a couple of decades, it'll go from 11,000 up to 100,000 in another 20 years or so.
 
 [01:26:07] Art Bell:  
 Well, if that's true, then all those advisors who say don't pay attention to what happens every day, don't care, don't even look at it on a weekly basis, put your money in and wait 10 or 20 years and you can't lose.
@@ -1266,7 +1266,7 @@ So these little things, relatively, as compared to something that would threaten
 I think it has to do in part with the way the brain is wired. That you know, we grew up in the jungles and the savannas of Africa, and we had to be concerned that a tiger might jump out from behind a bush at us.
 
 [01:34:33] Art Bell:  
-Yes. Yes.
+Yes. Yes. Mm-hmm.
 
 [01:34:34] Jeffrey Mishlove:  
 So we're programmed to notice things like that. Whereas when things happen slowly and gradually, a little more each year, our brains are not wired to pay as much attention. But those are the things that are really going to make a difference.

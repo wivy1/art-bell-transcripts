@@ -320,7 +320,13 @@ Hi, Chad. Where in the desert, pray tell, are you?
 Actually, I was. I'm the former operator of the Mojave Desert phone booth. I chatted with you.
 
 [00:18:28] Art Bell:  
-Oh my God! This man went out into the middle of the desert. This guy went out into the middle of the desert to a phone booth that hardly anybody in the world knew existed, and made a call to me from it. And as a consequence of that call, I believe the phone company, doing what the phone company does when they have something like this, went out and took the booth away. They did, yeah.
+Oh my God! This man went out into the middle of the desert. This guy went out into the middle of the desert to a phone booth that hardly anybody in the world knew existed, and made a call to me from it. And as a consequence of that call, I believe the phone company, doing what the phone company does when they have something like this, went out and took the booth away, didn't they?
+
+[00:18:51] Caller 4 (Desert Chad):  
+They did.
+
+[00:18:52] Art Bell:  
+Yeah.
 
 [00:18:53] Caller 4 (Desert Chad):  
 And they chased me out of the desert.
@@ -329,7 +335,7 @@ And they chased me out of the desert.
 Yeah, and that was the end of that story. Anyway,
 
 [00:18:56] Caller 4 (Desert Chad):  
-Anyway, I'm calling you from beautiful downtown San Francisco right now. And the last time I talked to you, I had a sighting out there, my second trip to the phone booth, and I never got into the details of it with you. And a lot of, I got a lot of emails saying, "Why didn't you tell Art?"
+Anyway, I'm calling you from beautiful downtown San Francisco right now. And the last time I talked to you, I had a sighting out there, my second trip to the phone booth, and I never got into the details of it with you. And a lot of, I got a lot of emails saying, "Why didn't you tell Art the whole thing?"
 
 [00:19:10] Art Bell:  
 Well, of course. I mean, Art's only on the show doing a show about this kind of thing. So how could you? And why did you not tell me?
@@ -1373,7 +1379,13 @@ Oh yes,
 Who- and these are highly credible people who had top secret clearances.
 
 [01:17:25] Art Bell:  
-Well, it's my understanding those people be- I know it's my understanding that we're dealing here with a two to three hour special that's going to be airing on ABC in February of 2005. That's a pretty serious look. I mean, you know, in two to three hours, they're not going to do a fluff piece. Maybe they'll give a little bit of you know a little something in that area, but I think mostly they're after a serious piece here.
+Well, it's my understanding-
+
+[01:17:25] Steven M. Greer:  
+So why can't those people be-
+
+[01:17:27] Art Bell:  
+I know. It's my understanding that we're dealing here with a two to three hour special that's going to be airing on ABC in February of 2005. That's a pretty serious look. I mean, you know, in two to three hours, they're not going to do a fluff piece. Maybe they'll give a little bit of you know a little something in that area, but I think mostly they're after a serious piece here.
 
 [01:17:49] Steven M. Greer:  
 Well, there's a lot of serious material to cover. Let's put it that way.

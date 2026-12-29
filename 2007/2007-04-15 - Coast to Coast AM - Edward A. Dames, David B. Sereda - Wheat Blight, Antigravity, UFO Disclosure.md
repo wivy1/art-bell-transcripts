@@ -461,7 +461,19 @@ Of Boyd Bushman, how long is it?
 It's a just about two minutes.
 
 [01:09:01] Art Bell:  
-About two minutes. All right. Yeah. Let's go ahead and play it. I wish I had it and I could play it here, but you've got it, so we'll have to suffer along with that. Yeah. I tested. And I think it's going to work. Go ahead. Go ahead and play it.
+About two minutes. All right.
+
+[01:09:02] David B. Sereda:  
+Yeah.
+
+[01:09:02] Art Bell:  
+Let's go ahead and play it. I wish I had it and I could play it here, but you've got it, so we'll have to suffer along with that.
+
+[01:09:08] David B. Sereda:  
+Yeah. I tested this earlier.
+
+[01:09:09] Art Bell:  
+And I think- I think it's going to work. Go ahead. Go ahead and play it.
 
 [01:09:12] David B. Sereda:  
 Okay.

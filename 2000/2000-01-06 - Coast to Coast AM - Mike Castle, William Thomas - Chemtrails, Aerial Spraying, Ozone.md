@@ -515,7 +515,7 @@ Well, we sure can't ground all the jets, and I'm also told that when we launch a
 Yes.
 
 [00:50:31] Art Bell:  
-So we're doing a lot of that kind of stuff, shuttles and of course, jet flights. My God, they're any day walk outside your house and you'll see them crisscrossing, and all over the place. So if there is an environmental impact, and if it is on the ozone, you're talking about a worldwide transportation system that you just can't stop. So you would do something like this, I suppose, or find a way to reduce the impact by changing the very things that are possibly causative of the ozone depletion. If that's what it is, but do we see any change occurring in that field right now?
+So we're doing a lot of that kind of stuff, shuttles and of course, jet flights. My God, they're- Any day, walk outside your house and you'll see them crissing and crossing and all over the place. So if there is an environmental impact, and if it is on the ozone, you're talking about a worldwide transportation system that you just can't stop. So you would do something like this, I suppose, or find a way to reduce the impact by changing the very things that are possibly causative of the ozone depletion. If that's what it is, but do we see any change occurring in that field right now?
 
 [00:51:17] Mike Castle:  
 Not apparently. Not that I'm aware of.

@@ -400,7 +400,13 @@ Yes.
 And landed into the second landing and sunk right up to my knees. And I'm like, oh, oh no! What do I do now? Like flailing around, and I lost consciousness and was pulled back into my body.
 
 [00:30:35] Art Bell:  
-See, that's part of the really scary part to me. It just really is the possibility that you might sink into something. Ooh, that's not good.
+See, that's part of the really scary part to me. It just really is the possibility that you might sink into something, for example.
+
+[00:30:44] Preston Dennett:  
+Well--
+
+[00:30:44] Art Bell:  
+Ooh, that's not good.
 
 [00:30:46] Preston Dennett:  
 Well, let me alleviate at least you know some of your fears because the truth is, what I found is it's very beneficial, and that the dangers are way overstated. And I found, in fact, it's got a lot more benefits than dangers. There's no real danger of getting locked out of your body, or getting possessed, or going too far away, or getting lost, or anything like that, because you have this silver cord, which pulls you back. In fact, the problem is staying out. That's truly the problem, and you get pulled back at the least if you even think about your body. If you have you know a lot of fear, it will pull you back. A lot of emotion of any kind will pull you right back into your body.
@@ -796,7 +802,25 @@ Yeah, well, you know, I'm telling you, the benefits of this are so much better.
 Yeah, but as a travel agent, you might as well pull your shingle off your door, talking about ankles. Aye, aye. Okay, all right.
 
 [00:53:11] Preston Dennett:  
-So, yeah, that was one experience, and another. Another, which was unpleasant. Was I flew out of my house and there was three men there who were clearly hostile and wanted to hurt me.
+So, yeah, that was one experience, and another, I'm gonna be honest--
+
+[00:53:14] Art Bell:  
+Another? Yes.
+
+[00:53:15] Preston Dennett:  
+Which was unpleasant--
+
+[00:53:17] Art Bell:  
+Okay.
+
+[00:53:17] Preston Dennett:  
+Was I flew out of my house--
+
+[00:53:19] Art Bell:  
+Yeah.
+
+[00:53:19] Preston Dennett:  
+And there was three men there who were clearly hostile and wanted to hurt me.
 
 [00:53:24] Art Bell:  
 Not the three wise men.

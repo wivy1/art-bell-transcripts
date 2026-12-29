@@ -1108,7 +1108,13 @@ So we attached this with anchors up to the rock above the hole. We didn't know h
 Yeah.
 
 [01:31:40] Bonnie Crystal:  
-Well, we had only been seeing 500-foot pits prior to this, and so we threw this rock down. We didn't hear it hit, and we figured, well, maybe there's some, you know, plant matter or something that the rock fell on that cushioned the rock, so we couldn't hear it. Yeah. So we started to walk away to get another rock to see if we could try it again, and we got a ways away, and we had this.
+Well, we had only been seeing 500-foot pits prior to this, and so we threw this rock down. We didn't hear it hit, and we figured, well, maybe there's some, you know, plant matter or something that the rock fell on that cushioned the rock, so we couldn't hear it.
+
+[01:31:56] Art Bell:  
+Yeah.
+
+[01:31:56] Bonnie Crystal:  
+So we started to walk away to get another rock to see if we could try it again, and we got a ways away, and we had this.
 
 [01:32:02] Art Bell:  
 Oh my God!
@@ -1501,7 +1507,13 @@ You get to name stuff. Yeah.
 You know.
 
 [01:52:08] Art Bell:  
-I appreciate it. And then in the Art Bell Chamber, it says there's orange asparagus.
+I appreciate it. And then-
+
+[01:52:10] Bonnie Crystal:  
+Now you have-
+
+[01:52:10] Art Bell:  
+In the Art Bell Chamber, it says there's orange asparagus.
 
 [01:52:16] Bonnie Crystal:  
 Well, as I was crawling into the Art Bell Chamber, okay, I found this plant life down there, and sometimes we find new species of plants, animals underground.

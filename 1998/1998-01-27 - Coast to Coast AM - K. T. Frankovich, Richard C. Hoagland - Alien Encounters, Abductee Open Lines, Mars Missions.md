@@ -948,7 +948,7 @@ No camera. The rope, the tie to this bag, was at one point came over his shoulde
 Certainly.
 
 [00:49:11] K. T. Frankovich:  
-Yeah. He could have easily outrun me, Art. Easily. But he stayed parallel to me. We ran neck to neck, and I would say for a distance of a good, well, if you figure six city blocks, I mean, we ran neck to neck. At one point, there was an area I would say of about 50 yards, 25 to 50 yards, where the lime trees, these dying lime trees, had fallen over on the ground. Yes. So there was absolutely nothing obstructing my view of him. And we ran that distance neck to neck. My eyes glued to him the whole time. At the end of this clearing, the lime trees began again. And in Florida, we have these vines that grow in the wild, and they will quickly cover a tree, an entire tree, and then reach over and start covering other trees and plants. An area of these vines growing, and they had grown so thick that it actually formed like a tunnel between two rows of these dying trees.
+Yeah. He could have easily outrun me, Art. Easily. But he stayed parallel to me. We ran neck to neck, and I would say for a distance of a good, well, if you figure six city blocks, I mean, we ran neck to neck. At one point, there was an area I would say of about 50 yards, 25 to 50 yards, where the lime trees, these dying lime trees, had fallen over on the ground. Yes. So there was absolutely nothing obstructing my view of him. And we ran that distance neck to neck. My eyes glued to him the whole time. At the end of this clearing, the lime trees began again. And in Florida, we have these vines that grow in the wild, and they will quickly cover a tree, an entire tree, and then reach over and start covering other trees and plants. There was an area of these vines growing, and they had grown so thick that it actually formed like a tunnel between two rows of these dying trees.
 
 [00:50:30] Art Bell:  
 Right
@@ -1945,7 +1945,7 @@ Well, you know, this is quite nerve wracking for those of us who are hoping for 
 Well, remember, guys, I've been telling you can't trust them. You must do this ourselves. We have got to get to the bottom of this, and we're not going to be able to send private missions out there because remember, if NASA is officially canceling all missions to other places, if a private group was to try to put together a mission, as I discussed some years ago, it would be shot down. We are quarantined. This is this cinches it.
 
 [02:12:04] Caller 7 (Brad):  
-Oh, well, one begins to feel a little bit like Galileo here. Is one permitted to say that the fecal material has already struck the Rodriguez?
+Oh, well, one begins to feel a little bit like Galileo here. Is one permitted to say that the fecal material has already struck the rotary air oscillator?
 
 [02:12:14] Art Bell:  
 One is permitted to say that, yes.

@@ -269,7 +269,13 @@ Uh huh. The first calves' bodies that were discovered, I was told. Do you have a
 They are struggling to turn one on in the newsroom as we speak.
 
 [00:17:00] Art Bell:  
-Okay, no, they shouldn't do that. Okay. We have a delay system. It would be very confusing for you, so just stop them.
+Okay, no, they shouldn't do that.
+
+[00:17:02] Caller 1 (Stephanie Nutt):  
+Okay.
+
+[00:17:02] Art Bell:  
+We- we have a delay system. It would be very confusing for you, so just stop them.
 
 [00:17:06] Caller 1 (Stephanie Nutt):  
 Okay, they're leaving the room now. I've waved them away.

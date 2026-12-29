@@ -626,13 +626,19 @@ Oh, I've done. It's been done recent. You know, I've did some of my own points a
 No, no, the brain one.
 
 [01:00:17] Neil Slade:  
-Oh, the brain one. Yeah, I'd say this was two years ago, and I had a friend who was diagnosed with MS, and he had some needles put in his brain as well.
+Oh, the brain one. Yeah, I'd say this was two years ago, and I had a friend who was diagnosed with MS, and he had some needles put in his brain
 
 [01:00:28] Art Bell:  
 Yes.
 
+[01:00:29] Neil Slade:  
+as well.
+
+[01:00:30] Art Bell:  
+Yes.
+
 [01:00:31] Neil Slade:  
-Yes. And so, you know, it's not that common. If you have eye disorders, you'll have needles put in, and that's going to be going very close to the brain as well.
+And so, you know, it's not that uncommon. If you have eye disorders, you'll have needles put in, and that's going to be going very close to the brain as well.
 
 [01:00:42] Art Bell:  
 Where do they put those?
@@ -1865,7 +1871,13 @@ Good morning.
 Yes, good morning.
 
 [02:31:50] Caller 6 (Luke):  
-Yes, Neil, I have a question for you. Okay. This is Luke. I'm calling from Southeast Washington in the Columbia Basin area.
+Yes, Neil, I have a question for you.
+
+[02:31:53] Neil Slade:  
+Okay.
+
+[02:31:54] Caller 6 (Luke):  
+This is Luke. I'm calling from Southeast Washington in the Columbia Basin area.
 
 [02:31:59] Art Bell:  
 All right.
@@ -2351,7 +2363,7 @@ If you haven't bought a Brain Book, definitely Frontal Lobes Supercharge is the 
 Well, my guess is if somebody gets the first one and it works, that they're probably going to come back and order the rest of them.
 
 [03:03:08] Neil Slade:  
-And believe me, that's what happened. Sure.
+And believe me, that's what happens. Sure.
 
 [03:03:10] Art Bell:  
 Yeah, I would imagine so. All right, let us continue moving. First-time caller line, you're on the air with Neil Slade. Good morning.

@@ -172,7 +172,7 @@ Okay. Is that better?
 Ever so much better. Yeah.
 
 [00:25:27] Caller 5:  
-Okay. Excellent. Yeah. The UFO special, I was honestly skeptical about it before I saw it. I thought they would try to debunk UFOs or discredit the witnesses, but the police testimony that they had, the airline pilots that they had on there, multiple witnesses of the same incidents, to me gave a lot of credence to the UFO phenomenon.
+Okay. Excellent. Yeah, about the UFO special, I was honestly skeptical about it before I saw it. I thought they would try to debunk UFOs or discredit the witnesses, but the police testimony that they had, the airline pilots that they had on there, multiple witnesses of the same incidents, to me gave a lot of credence to the UFO phenomenon.
 
 [00:25:54] Art Bell:  
 That's correct.
@@ -885,7 +885,13 @@ Oh my God! This is a big announcement. Absolutely.
 And here's what's interesting. People are hearing it really for the first time on Coast to Coast because the only other organization that has broken this story was the Hindu newspaper in India because some of their engineers are working in Palo Alto on it, but the company actually has not made a formal announcement of it yet. So this is really new news before it comes out.
 
 [01:17:31] Art Bell:  
-Certainly new to me. Yeah, I imagine all my audience as well. That's incredible. All right, give me. Do you have any numbers you can give me? I mean, for example, for a given area, how much more efficient would this be than a traditional solar panel?
+Certainly new to me.
+
+[01:17:32] Douglas Mulhall:  
+Yeah, and-
+
+[01:17:32] Art Bell:  
+And I imagine all my audience as well. That's incredible. All right, give me. Do you have any numbers you can give me? I mean, for example, for a given area, how much more efficient would this be than a traditional solar panel?
 
 [01:17:49] Douglas Mulhall:  
 A hundred times.

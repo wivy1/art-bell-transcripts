@@ -2808,7 +2808,13 @@ I guess my question for Richard is if he could talk about... And Richard, I'm a 
 That'd be your answer, and we'll give it to you all right. Yes, the Vatican has an observatory. They certainly do. A lot of people don't know that. Go ahead, Richard.
 
 [02:45:43] Richard C. Hoagland:  
-Well, they have two. The traditional observatory for the Vatican is at Castel Gandolfo. It's just south of Rome. It's where the Pope spends. It's kind of his summer home. Sure. It's also a full-fledged working professional observatory. And we found out a few years ago, a couple years ago, through a very strange set of circumstances, when the Vatican officially announced that ETs could be our brothers, which I looked at as part of this slow disclosure process and slow motion.
+Well, they have two. The traditional observatory for the Vatican is at Castel Gandolfo. It's just south of Rome. It's where the Pope spends. It's kind of his summer home.
+
+[02:45:54] Art Bell:  
+Sure.
+
+[02:45:54] Richard C. Hoagland:  
+It's also a full-fledged working professional observatory. And we found out a few years ago, a couple years ago, through a very strange set of circumstances, when the Vatican officially announced that ETs could be our brothers, which I looked at as part of this slow disclosure process and slow motion.
 
 [02:46:15] Art Bell:  
 I think that's fair too.
@@ -3224,7 +3230,13 @@ You mean it is artificial?
 I mean it is artificial. It's not natural.
 
 [03:07:52] Richard C. Hoagland:  
-Well, the thing you want the thing, sir, you want to look for is look at the eyes. Yeah. And their irises like camera lenses.
+Well, the thing you want the thing, sir, you want to look for is look at the eyes.
+
+[03:07:57] Caller 15:  
+Yeah.
+
+[03:07:57] Richard C. Hoagland:  
+And their irises like camera lenses.
 
 [03:08:01] Caller 15:  
 Well, as long as they don't come along now and say that somebody put that in there as a joke, if they did, that would destroy the validity of every other picture they publish, because then we would never know whether they were legitimate or not.

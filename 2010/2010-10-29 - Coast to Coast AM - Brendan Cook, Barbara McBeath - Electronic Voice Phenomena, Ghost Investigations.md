@@ -1682,11 +1682,17 @@ The trouble is, I don't know of anybody personally that has that ability.
 [02:04:36] Brendan Cook:  
 Yeah. And really, here's our thing is this. I mean, what we're doing is considered paranormal. It's not accepted by science, and all we're trying to do is show some kind of tangible evidence. I guess you could say. I don't want to call it evidence because you know you can't really do that. But some kind of tangible thing where people can hear it and go, oh yeah, well you know at least I hear something.
 
-[02:05:00] Art Bell:  
+[02:05:00] Caller 2 (Galadriel):  
 Right.
 
 [02:05:00] Brendan Cook:  
-Our thing is if we bring in a psychic, that's another paranormal thing that we're bringing into our investigation. So it's almost like using the paranormal to prove sort of the paranormal, which just doesn't really work.
+Our thing is if we bring in a psychic, that's another paranormal thing that we're bringing into our investigation. So it's almost like using the paranormal to prove sort of the paranormal, which just doesn't-
+
+[02:05:15] Art Bell:  
+Right.
+
+[02:05:15] Brendan Cook:  
+Doesn't really work.
 
 [02:05:16] Caller 2 (Galadriel):  
 That would work for me.

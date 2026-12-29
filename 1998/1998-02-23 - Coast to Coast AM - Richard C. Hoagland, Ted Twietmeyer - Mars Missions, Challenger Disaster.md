@@ -968,7 +968,7 @@ Okay.
 It says, dear Art, hi, great show. Why do you and Richard believe the camera over Mars will be turned off during the Cydonia region? I believe the photos underlined will be taken and then hidden from the public. What do you think of this theory? Take care, Art. Ray in New York.
 
 [01:07:54] Richard C. Hoagland:  
-Oh, I think he's absolutely right. I mean, you know, we have another couple of hours. Look, this is a pattern of deception. The investigation that I've been leading, which now has brought in political people, former NSA intelligence people, archae researchers. I mean, we have got a broad front analysis of what NASA stirred in my mind in my heart 15 years ago when I saw these pictures from DiPietro and Molenaar, actually even before when I saw them at NASA at JPL itself, and where this will end up I do not know. I only know that tonight we're being lied to once again. I think the faxer is a hundred percent correct that this is a smoke screen. This is a plausible deniability, Washington doublespeak reason to ostensibly get the press to accept the logic of turning off the camera when in fact the faxer is extraordinarily perspicacious. He's right on. They're going to take the pictures and look, and then maybe, given factors we cannot imagine at the moment, they may at some point decide that we, the great unwashed, deserve to see what we're paying for.
+Oh, I think he's absolutely right. I mean, you know, we have another couple of hours. Look, this is a pattern of deception. The investigation that I've been leading, which now has brought in political people, former NSA intelligence people, archive researchers. I mean, we have got a broad front analysis of what NASA's been up to, stirred in my mind in my heart 15 years ago when I saw these pictures from DiPietro and Molenaar, actually even before when I saw them at NASA at JPL itself, and where this will end up I do not know. I only know that tonight we're being lied to once again. I think the faxer is a hundred percent correct that this is a smoke screen. This is a plausible deniability, Washington doublespeak reason to ostensibly get the press to accept the logic of turning off the camera when in fact the faxer is extraordinarily perspicacious. He's right on. They're going to take the pictures and look, and then maybe, given factors we cannot imagine at the moment, they may at some point decide that we, the great unwashed, deserve to see what we're paying for.
 
 [01:09:05] Art Bell:  
 For the purpose of-
@@ -1346,7 +1346,13 @@ STS-48 and STS-80 come to mind.
 Yeah, we have remarkable video.
 
 [01:35:52] Ted Twietmeyer:  
-And then they began to scramble the downlink, yep, and they scrambled it from the shuttle their television and data relay satellite, on down to the tracking station. So they didn't. They didn't take any chances. They began scrambling it right up there at the Ku band feed on the shuttle, which is very interesting.
+And then they began to scramble the downlink.
+
+[01:35:55] Art Bell:  
+Yep.
+
+[01:35:56] Ted Twietmeyer:  
+And they scrambled it from the shuttle to TDRS, which is their television and data relay satellite, on down to the tracking station. So they didn't. They didn't take any chances. They began scrambling it right up there at the Ku band feed on the shuttle, which is very interesting.
 
 [01:36:15] Art Bell:  
 It is, Ted. One, I might take the opposite track. Track, and I might say, look, the shuttle has had quite a number of military missions.
@@ -2150,7 +2156,13 @@ They don't get it.
 You're right. It seems though, a lot of very spiritual people. I don't know if it's part of an escape or something.
 
 [02:40:56] Richard C. Hoagland:  
-My other friend Arthur Arthur Clarke, sorry. I would say Arthur Clarke, who we talked about earlier tonight, once told me many years ago. He says, "Dick, any man who commutes more than 30 seconds from office to home is a fool." And this is from the inventor of the communication satellite. Now that we have the net, anybody who wants to live in New York City is, in my estimation, a fool.
+My other friend Arthur, Arthur Clarke, who we've talked about-
+
+[02:40:58] Caller 10:  
+I'm sorry?
+
+[02:40:59] Richard C. Hoagland:  
+I was saying Arthur Clarke, who we've talked about earlier tonight, once told me many years ago. He says, "Dick, any man who commutes more than 30 seconds from office to home is a fool." And this is from the inventor of the communication satellite. Now that we have the net, anybody who wants to live in New York City is, in my estimation, a fool.
 
 [02:41:19] Art Bell:  
 Richard, I've got an email here that says, all right. The only fax number that Richard gave out that appears to be working right now is ABC's. The others either don't answer or are not correct. Could you please confirm that they are the correct numbers?

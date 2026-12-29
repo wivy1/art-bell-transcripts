@@ -2767,10 +2767,10 @@ What is the highest you've ever flown?
 I meant you personally.
 
 [02:43:59] Ky Michaelson:  
-Oh, excuse me. Oh, with me in? In
+Oh, excuse me. Oh, with me in? What? No, I've never been-
 
-[02:44:04] Art Bell:  
-Something? Yeah. What's the highest you've ever flown?
+[02:44:03] Art Bell:  
+In- in something, yeah. What's the highest you've ever flown?
 
 [02:44:06] Ky Michaelson:  
 I mean, launched a rocket.

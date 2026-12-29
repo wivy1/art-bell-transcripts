@@ -1498,7 +1498,13 @@ All right. Well, that's almost something Robert Morning Sky or somebody ought to
 Absolutely.
 
 [01:55:49] Art Bell:  
-Now, I want to. What I want to do with you, Dorian, is go back to what you were saying about Antarctica. I had an article, a rather extensive one, Associated Press article, in which they were quoting a couple of scientists who had the holy, you know, what scared out of them. One of them exclaimed, "My God, look at the crack!" And they were talking about this giant crack through. Did you read any of that?
+Now, I--
+
+[01:55:50] Dorian Weisel:  
+Fragile situation.
+
+[01:55:51] Art Bell:  
+I want to-- What I want to do with you, Dorian, is go back to what you were saying about Antarctica. I had an article, a rather extensive one, Associated Press article, in which they were quoting a couple of scientists who had the holy, you know, what scared out of them. One of them exclaimed, "My God, look at the crack!" And they were talking about this giant crack through. Did you read any of that?
 
 [01:56:13] Dorian Weisel:  
 80 kilometers long.

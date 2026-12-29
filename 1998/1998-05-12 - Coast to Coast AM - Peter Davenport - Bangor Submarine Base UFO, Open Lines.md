@@ -629,7 +629,7 @@ He called me to apprise me of what I had forgotten. There apparently is a videot
 You're kidding.
 
 [01:00:36] Peter Davenport:  
-KOMO tried to get it. Apparently, there's some difficulty in the negotiations. They weren't able to secure it.
+KOMO tried to get it. Apparently, there's some difficulty in the negotiations. They weren't able to secure it in time.
 
 [01:00:42] Art Bell:  
 Ah, in the possession of a civilian or what?

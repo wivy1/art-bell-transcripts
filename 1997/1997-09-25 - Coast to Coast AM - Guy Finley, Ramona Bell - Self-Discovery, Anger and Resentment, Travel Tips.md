@@ -915,7 +915,13 @@ This is John. I'm calling from San Diego. First-time caller.
 All right, John.
 
 [01:17:19] Caller 1 (John):  
-The discussion was getting really interesting. I was almost getting frustrated myself. Seems like both you gentlemen are on the same track, except one's talking about extreme situations, the other one is talking about not so extreme. I've got over 20 years in law enforcement. I've been in the martial arts for approximately that, plus a little bit more, and I can see all kinds of daily situations in extreme as well as not so extreme. So you can use all these philosophies depending on what the situation is. So, so obviously in a real extreme case where you have to pull your gun on somebody. You could choose either to shoot or not to shoot in situations that would be very emotional and very stressful. In other situations, you could control it by doing something different. And I think that if you look at the type of situations that they are, that would determine how you're going to react, how much control that you have. I think that if you looked at a few of those situations, you could easily look at it and say, well, obviously, if you have more control over yourself, you're going to be able to protect yourself. But you shouldn't let people walk all over you either, because that in itself is against the law of nature, because you won't survive if you let that happen.
+The discussion was getting really interesting. I was almost getting frustrated myself. Seems like both you gentlemen are on the same track, except one's talking about extreme situations, the other one is talking about not so extreme. I've got over 20 years in law enforcement. I've been in the martial arts for approximately that, plus a little bit more, and I can see all kinds of daily situations in extreme as well as not so extreme. So you can use all these philosophies depending on what the situation is. So, so obviously in a real extreme case where you have to pull your gun on somebody. You could choose either to shoot or not to shoot in situations that would be very emotional and very stressful. In other situations, you could control it by doing something different. And I think that if you look at the type of situations that they are, that would determine how you're going to react.
+
+[01:18:16] Art Bell:  
+Sure.
+
+[01:18:16] Caller 1 (John):  
+How much control that you have. I think that if you looked at a few of those situations, you could easily look at it and say, well, obviously, if you have more control over yourself, you're going to be able to protect yourself. But you shouldn't let people walk all over you either, because that in itself is against the law of nature, because you won't survive if you let that happen.
 
 [01:18:43] Art Bell:  
 I agree with that. In other words, an irrational lashing out, anger. You're always going to nearly make a mistake, or hurt yourself, or hurt others, or do something really wrong.
@@ -966,16 +972,28 @@ There's only one rational response, as far as I can see, to that, and that is to
 I well, since you know, Art, I probably have to agree with that. I don't know. I don't like to take those kind of imaginary scenarios.
 
 [01:21:01] Art Bell:  
-Imaginary, listen, my friend.
+Imaginary?
+
+[01:21:01] Guy Finley:  
+We can ask him.
+
+[01:21:02] Art Bell:  
+Imaginary? Listen, my friend.
 
 [01:21:03] Guy Finley:  
-No, no, no. Art
+No, no, listen, Art.
 
 [01:21:04] Art Bell:  
-Happens every day.
+It happens every day.
 
 [01:21:05] Guy Finley:  
-We can. The gentleman would tell us. I'm sure he's here. That oh, are you there?
+We can. The gentleman would tell us, I'm sure-
+
+[01:21:08] Art Bell:  
+He's here.
+
+[01:21:08] Guy Finley:  
+That- oh, are you there?
 
 [01:21:09] Caller 1 (John):  
 I'm still here.
@@ -990,13 +1008,31 @@ Sure, they do.
 Okay,
 
 [01:21:22] Art Bell:  
-Yeah, but if a guy swings a gun around on you, officer, that's
+Yeah, but if a guy swings a gun around on you, officer-
 
-[01:21:26] Guy Finley:  
-We're being silly.
+[01:21:25] Guy Finley:  
+No, Art, but Art, Art, that's- we're being silly. Of course, and of course-
 
 [01:21:27] Art Bell:  
-Of course, let him answer. Let him answer, Guy. Okay, if the guy takes a gun and he's swinging it around toward you, officer, what? What have you already done him? You've already done him. He's dead. Right.
+Let him answer. Let him answer, Guy.
+
+[01:21:29] Guy Finley:  
+Okay.
+
+[01:21:30] Art Bell:  
+If the guy takes a gun and he's swinging it around toward you, officer, what-
+
+[01:21:33] Caller 1 (John):  
+It's already done.
+
+[01:21:33] Art Bell:  
+What- what do you- what do you-
+
+[01:21:34] Caller 1 (John):  
+I've already done him.
+
+[01:21:35] Art Bell:  
+You've already done him. He's dead, right?
 
 [01:21:37] Caller 1 (John):  
 That's it.
@@ -1859,7 +1895,13 @@ Wait a minute. You used a very poor example because in the case of Hale-Bopp, wh
 Yes, sir.
 
 [02:08:14] Art Bell:  
-We had. Attentive listener. We had. Let me put it this way to you: if I had somebody of the caliber of Professor Courtney Brown, who provided his word, photographic evidence, and a graduate physics student, all of which were standing by their story, I would go on the air with that story again today. Okay. Okay, I've got to run. We're at the bottom there.
+We had-
+
+[02:08:15] Caller 7 (Jake):  
+Avid listener.
+
+[02:08:16] Art Bell:  
+We had. Let me put it this way to you: if I had somebody of the caliber of Professor Courtney Brown, who provided his word, photographic evidence, and a graduate physics student, all of which were standing by their story, I would go on the air with that story again today. Okay. Okay, I've got to run. We're at the bottom there.
 
 [02:08:41] Caller 7 (Jake):  
 Thank you so much, Art, for the program.

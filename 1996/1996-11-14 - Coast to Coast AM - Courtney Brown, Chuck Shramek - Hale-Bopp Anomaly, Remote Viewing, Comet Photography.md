@@ -200,7 +200,31 @@ Well, you know, one of the reasons we started the Farsight Institute was because
 Believe me, they are.
 
 [00:31:22] Courtney Brown:  
-And they are. You know, understand that I just have a difference of opinion. Yes. About how the training should take place, and the people here at the Farsight Institute were just very much in agreement that we don't think it should have taken place the way it took place. Now you know it's just a difference of opinion. So well, but that's fine. Having said that, Professor, I'm sure his statement would apply both to the military remote viewers and the scientific. He may apply it to anything, but we strongly differentiate the way we do it and the way the military people did it. The way we view the military training program was to teach remote viewing in the absence of a broader structured course in consciousness. The remote viewers of the military had profound spiritual experiences.
+And they are. You know, understand that I just have a difference of opinion.
+
+[00:31:27] Art Bell:  
+Yes.
+
+[00:31:27] Courtney Brown:  
+About how the training should take place, and the people here at the Farsight Institute were just very much in agreement that we don't think it should have taken place the way it took place. Now you know it's just a difference of opinion. So-
+
+[00:31:40] Art Bell:  
+Well, but that's fine.
+
+[00:31:41] Courtney Brown:  
+People are entitled.
+
+[00:31:42] Art Bell:  
+Having said that, Professor, I'm sure his statement would apply both to the military remote viewers and-
+
+[00:31:48] Courtney Brown:  
+Well-
+
+[00:31:48] Art Bell:  
+The scientific remote viewers.
+
+[00:31:49] Courtney Brown:  
+He may apply it to anything, but we strongly differentiate the way we do it and the way the military people did it. The way we view the military training program was to teach remote viewing in the absence of a broader structured course in consciousness. The remote viewers of the military had profound spiritual experiences.
 
 [00:32:09] Art Bell:  
 Yes.
@@ -428,7 +452,13 @@ And now maybe you've got it on film.
 Yeah, although this thing, what I photographed tonight, just showed up. I mean, I have pictures of the comet from last night and the night before. This is a big thing. Not far, I estimate, maybe about 150,000 miles away from Hale-Bopp.
 
 [00:44:47] Chuck Shramek:  
-If it is as far out as Hale-Bopp, I don't know. Art, it's in the same picture. I'm just making that assumption that it's out there in that neighborhood. Yes. It appears to be several times larger than the Earth. I'd guess about four times larger than the Earth, and there appears to be what looks like Saturn-like rings. They're very flat. It's almost as if we're looking at them on edge. And you know, I ran inside. I thought, no, it's just a star. And I look. I have a computer-generated star map. I can tell ahead of time what stars are going to be in the background.
+If it is as far out as Hale-Bopp, I don't know. Art, it's in the same picture. I'm just making that assumption that it's out there in that neighborhood.
+
+[00:44:57] Art Bell:  
+Yes.
+
+[00:44:57] Chuck Shramek:  
+It appears to be several times larger than the Earth. I'd guess about four times larger than the Earth, and there appears to be what looks like Saturn-like rings. They're very flat. It's almost as if we're looking at them on edge. And you know, I ran inside. I thought, no, it's just a star. And I look. I have a computer-generated star map. I can tell ahead of time what stars are going to be in the background.
 
 [00:45:23] Art Bell:  
 Right.
@@ -1058,7 +1088,13 @@ Matches everything that I've seen with other realms as well. Yeah.
 All right. I would like you to continue, if you would. But well, maybe before you do, for the sake of those who have joined, you should summarize, if it's possible, the first portions of the report that you read to us.
 
 [01:34:49] Courtney Brown:  
-Well, the basic idea is that this object, this object four times the size of the planet Earth, is both. It is composed of both natural and technological composite materials. Most importantly, it is. It is. It is a device, but that it is also not just an inanimate object like a doorknob, it actually has a sentience about it, and the object is being thought of as a weapon by people here in the United States, by our own political leadership. That's what the session is coming back with. Are you sure? But it's not a weapon.
+Well, the basic idea is that this object, this object four times the size of the planet Earth, is both. It is composed of both natural and technological composite materials. Most importantly, it is. It is. It is a device, but that it is also not just an inanimate object like a doorknob, it actually has a sentience about it, and the object is being thought of as a weapon by people here in the United States, by our own political leadership. That's what the session is coming back with, that information.
+
+[01:35:31] Art Bell:  
+Are you sure?
+
+[01:35:32] Courtney Brown:  
+But it's not a weapon.
 
 [01:35:33] Art Bell:  
 Are you sure of that?
@@ -1822,7 +1858,13 @@ If they wanted to conquer us or manipulate us, they wouldn't need the Farsight r
 Well, I hope you're right.
 
 [02:55:24] Courtney Brown:  
-You know, I want to say one more thing, Art. Yes. Many people who don't have a computer might want to find out more about us. So if I could give two fax numbers,
+You know, I want to say one more thing, Art.
+
+[02:55:26] Art Bell:  
+Yes.
+
+[02:55:26] Courtney Brown:  
+Many people who don't have a computer might want to find out more about us. So if I could give two fax numbers that people could-
 
 [02:55:32] Art Bell:  
 Absolutely yes.

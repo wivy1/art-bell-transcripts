@@ -185,7 +185,13 @@ Appreciate it.
 All right, thank you very much. It gets hard to follow all of this because events are occurring so rapidly. They really are occurring rapidly. Now you pay attention when Stan Deyo in Australia speaks. This guy called El Niño long before our scientists did. On this program, I might add, East of the Rockies, you're on the air. Hi.
 
 [00:33:54] Caller 2 (Dave):  
-Hi, Art. Hello. I'm Dave calling from Northeast Kansas again.
+Hi, Art.
+
+[00:33:55] Art Bell:  
+Hello.
+
+[00:33:56] Caller 2 (Dave):  
+I'm Dave calling from Northeast Kansas again.
 
 [00:33:59] Art Bell:  
 Hi, Dave.
@@ -902,10 +908,10 @@ That's right.
 Yes, I would say we do. I would say that there is a part of us that that survives physical death. If that's your,
 
 [01:37:46] Art Bell:  
-That's my question.
+That's my question. Yeah.
 
 [01:37:47] J. Timothy Green:  
-Yeah. Ah.
+Ah.
 
 [01:37:48] Art Bell:  
 All right. Okay. We have souls. Is that soul? What is when we're out of body or lucid dreaming or having an NDE? Is that soul what has left the body?
@@ -2609,13 +2615,7 @@ Yeah, yeah, it's kind of feels like feels every bit of it too when you get on at
 That's right. That's when I begin is 2 in the morning.
 
 [03:26:17] Caller 20 (Steve):  
-That's right. Yeah. So it's a slug to stay up for it, but we love it.
-
-[03:26:21] Art Bell:  
-Yeah. So the it seems like
-
-[03:26:25] Caller 20 (Steve):  
-Dr. Green. I didn't catch all of the show, mind you, but he and Gregg Braden, also a previous guest,
+That's right. Yeah. So it's a, it's a slug to stay up for it, but we, we love it. Yeah, so the, the, it seems like Dr. Green. I didn't catch all of the show, mind you, but he and Gregg Braden, also a previous guest,
 
 [03:26:35] Art Bell:  
 Yes,
@@ -2750,7 +2750,13 @@ Now, now here's I've got something for you to contemplate. You mentioned atomic 
 There's many things, of course.
 
 [03:32:43] Art Bell:  
-What your parallel is, I've got this thought for you: a soul, a consciousness, is energy. Correct. Correct. I think we all agree on that.
+What your parallel is, I've got this thought for you: a soul, a consciousness, is energy. Correct? We-
+
+[03:32:49] Caller 21 (Andrew):  
+Correct.
+
+[03:32:49] Art Bell:  
+I think we all agree on that.
 
 [03:32:51] Caller 21 (Andrew):  
 That is that is 100% correct.

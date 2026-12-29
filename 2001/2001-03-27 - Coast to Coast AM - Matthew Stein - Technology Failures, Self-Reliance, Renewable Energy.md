@@ -1217,7 +1217,19 @@ That's probably correct. But the other thing is, there's you know when you look 
 That's right.
 
 [01:43:32] Matthew Stein:  
-But in 10 years' time, perhaps the people on the planet will be fed up. For instance, if your gasoline bill for your car, say you're spending $50 a week.
+But in 10 years' time, perhaps the people on the planet will be fed up. For instance, if your gasoline bill-
+
+[01:43:41] Art Bell:  
+Uh-huh.
+
+[01:43:41] Matthew Stein:  
+For your car-
+
+[01:43:42] Art Bell:  
+Yes.
+
+[01:43:42] Matthew Stein:  
+Say you're spending $50 a week.
 
 [01:43:43] Art Bell:  
 Right.

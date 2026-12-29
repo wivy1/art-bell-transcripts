@@ -902,7 +902,13 @@ You have to suppress the immune system.
 Well, we do that now for transplants.
 
 [00:59:18] Michio Kaku:  
-Then you would have to hook up the neurons, and of course, hooking up neurons is no easy feat. These are invisible with the human eye. Attaching them can be done. We've done it. You know, there have been reports of you know people's arms and limbs cut off. Absolutely. We've been able to reattach them.
+Then you would have to hook up the neurons, and of course, hooking up neurons is no easy feat. These are invisible with the human eye. Attaching them can be done. We've done it. You know, there have been reports of you know people's arms and limbs cut off.
+
+[00:59:31] Art Bell:  
+Absolutely.
+
+[00:59:32] Michio Kaku:  
+We've been able to reattach them.
 
 [00:59:33] Art Bell:  
 Yes.
@@ -1549,7 +1555,19 @@ They would do it to monitor us.
 Have you heard about this recent story about this incredible gigawatt transmission from a very, very specific place on the north pole of Jupiter? X-rays, massive massive gigawatts of X-rays that about every 45 minutes issue a burst.
 
 [01:41:00] Michio Kaku:  
-Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous emitter of electromagnetic radiation. Oh yeah. It just staggers the imagination how much radiation comes out of Jupiter. Our space probes were practically blinded when they got close to Jupiter, so we have to be very careful. But it's so far the radiation that we've observed is not necessarily consistent with any pattern. You're suggesting that there's some kind of pattern here.
+Mm hmm. Well, I haven't heard about that. However, Jupiter is an enormous
+
+[01:41:04] Art Bell:  
+Oh yeah.
+
+[01:41:05] Michio Kaku:  
+emitter of electromagnetic radiation.
+
+[01:41:07] Art Bell:  
+Certainly.
+
+[01:41:07] Michio Kaku:  
+It just staggers the imagination how much radiation comes out of Jupiter. Our space probes were practically blinded when they got close to Jupiter, so we have to be very careful. But it's so far the radiation that we've observed is not necessarily consistent with any pattern. You're suggesting that there's some kind of pattern here.
 
 [01:41:24] Art Bell:  
 Well, the scientists who just took another look at it apparently they saw this back in the '70s and sort of just passed by it and came back and took another look at it here recently, and they were using words like beacon, and they mentioned E.T. Really interesting.

@@ -777,7 +777,19 @@ Say again.
 It's called death by cop. In other words, if somebody wants to, in essence, commit suicide, they walk up to a police officer and they pretend or start to draw a weapon, and the policeman shoots them.
 
 [02:00:22] Maurice Cotterell:  
-Exactly. Exactly right, and in fact, there are arguments to say that this is exactly what Jesus did. That he wanted to purify his energy to escape the Earth's magnetic and gravitational field, so he brought about his own crucifixion. After all, this was the guy that could walk on water. This was the guy that could turn water into wine. He could easily have got down off the cross and gone for a walk, but he didn't. He endured the suffering, and through that suffering, he left his message behind about the soul and the body, about everlasting life, about heaven and about God, and so on.
+Exactly.
+
+[02:00:23] Art Bell:  
+And they-
+
+[02:00:23] Maurice Cotterell:  
+Exactly right, Art.
+
+[02:00:24] Art Bell:  
+Yes.
+
+[02:00:24] Maurice Cotterell:  
+And in fact, there are arguments to say that this is exactly what Jesus did. That he wanted to purify his energy to escape the Earth's magnetic and gravitational field, so he brought about his own crucifixion. After all, this was the guy that could walk on water. This was the guy that could turn water into wine. He could easily have got down off the cross and gone for a walk, but he didn't. He endured the suffering, and through that suffering, he left his message behind about the soul and the body, about everlasting life, about heaven and about God, and so on.
 
 And the terracotta warriors are giving us the same message, and it's the same message as the Bhagavad Gita, because in the Bhagavad Gita, the young soldier Arjuna, who's only 19 years old, he's the leader of the Pandavas, and he's in is going to start a battle with the troops of King Dhrishta on the other side of the valley, and he's standing there in his chariot, just like the chariots at the in the trenches at Xi'an, just like the chariots we mentioned earlier about the senses and the intellect and the reins and the soul, and Arjuna's standing there very despondent because he can see in the trenches across the valley his teachers and his relatives, who he doesn't want to kill, but he's a soldier. He's the leader of his troops. He's got to go through it. He looks heavenwards and he says to God, "What am I doing here? What's it all about?" And at that moment, Krishna comes down and sits next to Arjuna in his moment of need on his chariot. And it's as though time stops. And Krishna explains to Arjuna the difference between the body and the soul. He explains to him about his duty. That in this life, it's ordained that he's a soldier. If he wins the battle, he'll go. He'll be a king on earth. If he loses, he'll be a king in heaven. Because all he has to do is perform his duty. And the Bhagavad Gita teaches the difference between right and wrong.
 

@@ -290,7 +290,13 @@ Yeah, well, that's relatively what's would be the word, unserious. I did a book 
 All right. Well, now this was a military classified satellite that would have been in Earth orbit, making the probability of an RTG power device not impossible, certainly, but less likely. You would think they'd be less likely to put an RTG power device in a satellite that goes around and around. But listen, never underestimate the idiots. They've done a lot. They'll do more. So it could be. This is one of those things that could be. Now, after having read that message, this is such a godforsakenly important thing. Should it be true, that I said, look, there's two ways of looking at this. I said you ought to play the message on the air so people can hear it, apparently I don't know how you feel about that, Karl. I'll ask in a moment, but I know that Jim didn't want to do it, and I said, "Look, there's two ways of looking at it. One, if it's true, it's so important that it's one of those things that people ought to hear. I mean, it would affect millions and millions of people, and to hell with one man's career. On the other hand, if it's a hoax, then the voice of the hoaxer ought to be heard, and if possible, identified. Now, that of course is the position of a guy who wants to broadcast whatever information he can. And why would either one of you take a position not to play that?
 
 [00:32:13] Jim Warren:  
-Yeah, let me address that real briefly. As some of us have talked earlier, our feeling is at this point, as you say, it's a very important issue. But the importance of the issue does not rest in this man's voice. The other thing, if it is, if it were true, or if this person believes it to be true, the last thing in the world that people that want to find out the truth would want to do is to broadcast the man's voice and then have him, or potentially others who may come forward, then be frozen out by the horror of hearing their voice on national radio or online or anywhere else. And it would seem to be imprudent in that respect.
+Yeah, let me address that real briefly. As some of us have talked earlier, our feeling is at this point, as you say, it's a very important issue. But the importance of the issue does not rest in this man's voice. The other thing, if it is, if it were true, or if this person believes it to be true, the last thing in the world that people that want to find out the truth would want to do is to broadcast the man's voice and then have him, or potentially others who may come forward, then be frozen out by the horror of hearing their voice on national radio or
+
+[00:32:54] Art Bell:  
+While I agree -
+
+[00:32:55] Jim Warren:  
+Internet or anywhere else. And it would seem to be imprudent in that respect.
 
 [00:32:59] Art Bell:  
 I certainly agree that it would be a horror for him to be outed, so to speak, because somebody recognized his voice. On the other hand, this is-it's also a horror. Should millions of people be in a mortal danger?
@@ -473,7 +479,7 @@ You've got it.
 Seven minutes is a lot longer than the three to five minute rule.
 
 [00:44:49] Art Bell:  
-That's exactly my point. Now, Dannion is a pretty weird fellow, but he is still articulate, and he's be with us in a strange fashion, perhaps. But he's with us, and so the three to five minute rule, even at room temperature. And remember, this guy was on fire. To this day, he has no body hair; it all burned off. He's still alive, folks.
+That's exactly my point. Now, Dannion is a pretty weird fellow, but he is still articulate, and he's - seems to be with us in a strange fashion, perhaps. But he's with us, and so the three to five minute rule, even at room temperature. And remember, this guy was on fire. To this day, he has no body hair; it all burned off. He's still alive, folks.
 
 [00:45:16] Jeffrey Long:  
 You know, Art, rules are made to be broken, and this is a classic example. The body is very resilient, and certainly there are other people like Mr. Brinkley and a variety of others that
@@ -833,7 +839,7 @@ Bond.
 Okay, yes.
 
 [01:06:18] Tricia McGill:  
-Then the child became a teenager, and then a young adult, and then a full-grown man. And she was looking at this person, and she was not sure who this person was, but you know she was, you know, curious, and she said, "Who's that?" And the being of light said, "That's your son, Michael." Well, she didn't have a son, Michael, but she was shown that this could be her son if she did not say she could go back. That this could be her son, the one that she was trying to abort.
+Then the child became a teenager, and then a young adult, and then a full-grown man. And she was looking at this person, and she was not sure who this person was, but you know she was, you know, curious, and she said, "Who's that?" And the being of light said, "That's your son, Michael." Well, she didn't have a son, Michael, but she was shown that this could be her son if she did not want to say she could go back. That this could be her son, the one that she was trying to abort.
 
 [01:06:51] Art Bell:  
 Got you.

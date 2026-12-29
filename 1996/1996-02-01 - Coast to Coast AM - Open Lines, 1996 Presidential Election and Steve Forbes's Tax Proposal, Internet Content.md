@@ -750,7 +750,13 @@ That he might win about Bob Dole.
 Yeah, no, no, no, about Clinton.
 
 [00:46:06] Art Bell:  
-Oh, Clinton. Yeah, he might win. Do I really think so? Oh, I do. He's more likely to win than not. It has nothing to do with intelligence. It has to do with Clinton being the ultimate politician. Now, don't go by yourself.
+Oh, Clinton. Yeah, he might win. He, in fact, he-
+
+[00:46:09] Caller 6:  
+And yet I really don't think so.
+
+[00:46:10] Art Bell:  
+Oh, I do. He's more likely to win than not. It has nothing to do with intelligence. It has to do with Clinton being the ultimate politician. Now, don't go by yourself.
 
 [00:46:20] Caller 6:  
 Well, yeah, I think
@@ -3053,13 +3059,19 @@ What would really make my day is if the government stopped subsidizing all these
 Okay. All right, my friend. Thank you.
 
 [02:18:30] Caller 28 (Mark):  
-Second thing I wanted to talk to you about.
+Now, second thing I wanted to talk to you about real quick.
 
 [02:18:31] Art Bell:  
 All right, real quick. Yes.
 
 [02:18:32] Caller 28 (Mark):  
-Okay. I was in Korea when I was in the army. Now you say that you are for there being soldiers there.
+Okay. I was in Korea when I was in the army.
+
+[02:18:36] Art Bell:  
+Uh-huh.
+
+[02:18:36] Caller 28 (Mark):  
+Now you say that you are for there being soldiers there.
 
 [02:18:39] Art Bell:  
 Our continued presence until the regime in North Korea changes.

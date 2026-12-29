@@ -53,7 +53,13 @@ Listening to Coast to Coast AM with Art Bell from the Kingdom of Nye.
 Ah, good morning. It's great to be here, everybody. A Friday night going into Saturday morning-always fun shows to do. At the top of the hour, it's remote viewer Ed Dames, affectionately called by his colleagues Doctor Doom, and for good reason. Though I'll tell you something regarding a number of-I hate to say predictions, because that is not what he makes-but things that he has said will occur. I have several that indeed have occurred, and in a moment, Richard C. Hoagland, and he's definitely wowed, like my faxers. Well, all right now to Albuquerque, New Mexico, which is the home or near Albuquerque of Richard C. Hoagland, who now has an enhanced version of the third set of Cydonia photographs that arrived this morning, and he sounds a lot like the people that are faxing me. Richard, is it that convincing?
 
 [00:14:55] Richard C. Hoagland:  
-It is spectacular. Oh, it's really something. Tomorrow, as the whole country knows by now, is my birthday. This is one hell of a birthday present. That's all I can say. Wow! And I'm going to be celebrating it with almost 1,000 of our closest friends tomorrow night.
+It is spectacular. Oh, it's really something. Tomorrow, as the whole country knows by now, is my birthday. This is one hell of a birthday present. That's all I can say.
+
+[00:15:07] Art Bell:  
+Wow!
+
+[00:15:08] Richard C. Hoagland:  
+And I'm going to be celebrating it with almost 1,000 of our closest friends tomorrow night.
 
 [00:15:12] Art Bell:  
 And you will have with you this latest enhanced photograph.
@@ -191,13 +197,37 @@ Oh well. I don't have it exactly in front of me. I just have it. Hang on, it mig
 Okay.
 
 [00:25:34] Richard C. Hoagland:  
-I do have it. Yeah. All right, John. You should see this desk. Area code four zero four. Right. Six eight one.
+I do have it. Yeah.
+
+[00:25:36] Art Bell:  
+All right, John Holliman's-
+
+[00:25:36] Richard C. Hoagland:  
+You should see this desk. Area code four zero four.
+
+[00:25:40] Art Bell:  
+Right.
+
+[00:25:40] Richard C. Hoagland:  
+Six eight one.
 
 [00:25:41] Art Bell:  
 Right.
 
 [00:25:41] Richard C. Hoagland:  
-Three five seven eight. Area code 404-681-3578. Excellent. Dan Goldin fax number. Area code 202-358-2810. Area code 202-358-2810. And just for good measure, give one to give a copy to Ted Koppel, who is paying attention. He agreed today to a sit down briefing next week with some associates of ours. So a little jog of his memory that this is important. This could be history. Will not go unnoticed. Koppel's fax number, 202-222-7976 or 202-222-7680.
+Three five seven eight.
+
+[00:25:43] Art Bell:  
+Three five-
+
+[00:25:44] Richard C. Hoagland:  
+Area code 404-681-3578.
+
+[00:25:50] Art Bell:  
+Excellent.
+
+[00:25:51] Richard C. Hoagland:  
+Dan Goldin fax number. Area code 202-358-2810. Area code 202-358-2810. And just for good measure, give one to give a copy to Ted Koppel, who is paying attention. He agreed today to a sit down briefing next week with some associates of ours. So a little jog of his memory that this is important. This could be history. Will not go unnoticed. Koppel's fax number, 202-222-7976 or 202-222-7680.
 
 [00:26:31] Art Bell:  
 Okay. All right, and you're telling me that they're stunning.
@@ -455,7 +485,13 @@ Remember, it's a passive way. In terms of describing things about the past, pres
 All right, there are many people who have sent me many faxes in anticipation of your visit tonight, and the first question, there are several that I want to ask. You made a prediction about a plant pathogen, a canister that had separated from Comet Hale-Bopp, and that was supposed to, I believe, descend or enter the atmosphere over Africa. And people say, "Well, where is it? What's happened? What's the current story on it? What can you tell us?"
 
 [00:50:17] Edward A. Dames:  
-So I will give you an update on that cylinder. The cylinder is no longer detectable using remote viewing. In fact, there is no cylinder anymore. It did disseminate its contents, and it wasn't contents. The particular pathogen was embedded in a material matrix in the cylinder. Right. The cylinder, in essence, evaporated in the skies over Africa, and the spores are over Africa right now as we speak. Now I say spores because we have some more information on this. We have we've nailed down the nature of this plant pathogen, this alien pathogen, if you will. It is a fungus. It is a super blight. It appears to be broad spectrum, but we aren't sure. In other words, is it? Does this target herbaceous or woody plants, or both? Does it hit grasses? Is it? Is it? Does it? Does it hit the root systems of plants? We're not sure, but we are sure that we're dealing with a fungus. And what is in the atmosphere over Africa as we speak are spores in this fungus. And what we're it's presently high in the atmosphere. The trade winds are going to carry these spores west to Latin America and the Caribbean. And not vital pathologists, plant pathologists, should be really will notice. I am sure something happening in equatorial Africa. Because what will happen very quickly will be the emergence of a super blight. Now, this is a very dangerous thing because blights, genetically engineered or not, can are very, very damaging, very, very quickly.
+So I will give you an update on that cylinder. The cylinder is no longer detectable using remote viewing. In fact, there is no cylinder anymore. It did disseminate its contents, and it wasn't contents. The particular pathogen was embedded in a material matrix in the cylinder.
+
+[00:50:36] Art Bell:  
+Right.
+
+[00:50:36] Edward A. Dames:  
+The cylinder, in essence, evaporated in the skies over Africa, and the spores are over Africa right now as we speak. Now I say spores because we have some more information on this. We have we've nailed down the nature of this plant pathogen, this alien pathogen, if you will. It is a fungus. It is a super blight. It appears to be broad spectrum, but we aren't sure. In other words, is it? Does this target herbaceous or woody plants, or both? Does it hit grasses? Is it? Is it? Does it? Does it hit the root systems of plants? We're not sure, but we are sure that we're dealing with a fungus. And what is in the atmosphere over Africa as we speak are spores in this fungus. And what we're it's presently high in the atmosphere. The trade winds are going to carry these spores west to Latin America and the Caribbean. And not vital pathologists, plant pathologists, should be really will notice. I am sure something happening in equatorial Africa. Because what will happen very quickly will be the emergence of a super blight. Now, this is a very dangerous thing because blights, genetically engineered or not, can are very, very damaging, very, very quickly.
 
 [00:52:02] Art Bell:  
 Do you still feel that it has the potential to virtually, ultimately, kill all living green things, plants and trees and so forth on Earth?
@@ -641,7 +677,13 @@ Well, you see this in a number of countries these days. You know, the Balkans ar
 No, it's true. You made that prediction how long ago?
 
 [01:09:59] Edward A. Dames:  
-That was about six months. That's right. The prediction we've had some long-term predictions. The jet stream dropping down to the ground was two years old.
+That was about six months.
+
+[01:10:00] Art Bell:  
+That's right.
+
+[01:10:00] Edward A. Dames:  
+The prediction we've had some long-term predictions. The jet stream dropping down to the ground was two years old.
 
 [01:10:07] Art Bell:  
 I'm going to get to that one. I've got that one here.
@@ -836,7 +878,13 @@ More than likely, the wet weather, as you know, wet weather is responsible for l
 Well, in view of your successful prediction, unfortunately, regarding the winds and the weather. By the way, Sandeo, who monitors U.S. naval satellites in Australia, says he now sees what appears to be the beginning of an even larger El Nino heat buildup in the Pacific near Japan, which is where it begins. And he's predicting it's going to be even worse next year. Can you tell us what you think or what you know is going to happen to the weather throughout the next year or two or three?
 
 [01:30:43] Edward A. Dames:  
-No, I can't, Art. And in fact, I am so concerned about this solar event that, as I've mentioned before, as far as I'm concerned, all bets are off in '99. And I'm going to turn over predictions to all of our remote viewers in the field who people who are who have been trained in the in module two. Yes. Module two skills. They have the necessary the ability to predict what's coming. For instance, if they were to remote view the next North American disaster, all of them on us would come up with the same thing because they've been trained to do that. These are thousands of people, and I'm going to get to take the monkey off of my back by training a lot of other individuals to do this.
+No, I can't, Art. And in fact, I am so concerned about this solar event that, as I've mentioned before, as far as I'm concerned, all bets are off in '99. And I'm going to turn over predictions to all of our remote viewers in the field who people who are who have been trained in the in module two.
+
+[01:31:04] Art Bell:  
+Yes.
+
+[01:31:05] Edward A. Dames:  
+Module two skills. They have the necessary the ability to predict what's coming. For instance, if they were to remote view the next North American disaster, all of them on us would come up with the same thing because they've been trained to do that. These are thousands of people, and I'm going to get to take the monkey off of my back by training a lot of other individuals to do this.
 
 [01:31:28] Art Bell:  
 Yes, and to be I want to give you an opportunity. There are three, actually, two modules or three, three modules. There are two modules. Two modules presently.
@@ -1004,7 +1052,13 @@ Are spheres about? Oh, I'd say of less than a in diameter. In those spheres are 
 I do, but I'm fast.
 
 [01:43:48] Edward A. Dames:  
-Little fetuses. Yeah, homunculi, little templates of humanoids, not fetuses per se, but the template of a humanoid. In other words, sort of like a cookie cutter humanoid seed, let's say, embryonic form. Wow, all the same, each one the same.
+Little fetuses. Yeah, homunculi, little templates of humanoids, not fetuses per se, but the template of a humanoid. In other words, sort of like a cookie cutter humanoid seed, let's say, embryonic form.
+
+[01:44:07] Art Bell:  
+Wow!
+
+[01:44:09] Edward A. Dames:  
+All the same, each one the same.
 
 [01:44:12] Art Bell:  
 Things that were. In other words, were they left there?
@@ -1199,7 +1253,13 @@ I'm here.
 Have you made it up there by any chance?
 
 [02:03:32] Edward A. Dames:  
-Art, I can't do that. I'm in my VP's office, and she's got this place wired in a certain way. I understand. I'll we'll get this connected.
+Art, I can't do that. I'm in my VP's office, and she's got this place wired in a certain way, and
+
+[02:03:39] Art Bell:  
+I understand.
+
+[02:03:40] Edward A. Dames:  
+I'm afraid we'll get disconnected.
 
 [02:03:42] Art Bell:  
 I understand. All right. Well, we're we'll get some reaction tonight. Boy, what remarkable photographs! I mean, you would look at these, Ed, and you'd go, "Well, you'd say something we couldn't repeat on the air."
@@ -1925,7 +1985,13 @@ It's very deep, and has a stream that flows to the west in it through this ancie
 Are there a lot of underground bunkers and tunnels? And have you looked at the inner earth at all, other than Mel's hole?
 
 [02:54:30] Edward A. Dames:  
-Nah. Let's see. Have we? Not really. We have looked at sea mounts. Some particular sea mounts where we where originally we believe these aliens that are termed in the popular literature as the Greys, who own this equipment that I'm talking about these spheres,
+Nah. Let's see. Have we? Not really.
+
+[02:54:33] Art Bell:  
+'Cause we-
+
+[02:54:34] Edward A. Dames:  
+We have looked at sea mounts. Some particular sea mounts where we where originally we believe these aliens that are termed in the popular literature as the Greys, who own this equipment that I'm talking about these spheres,
 
 [02:54:53] Art Bell:  
 Right?

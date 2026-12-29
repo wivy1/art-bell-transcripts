@@ -462,8 +462,17 @@ Yeah, yeah, yeah. So this could be done. You're suggesting unintentionally. I me
 [00:55:42] Nicole Sebastian:  
 Yes.
 
-[00:55:44] Art Bell:  
-And that is really troubling. It's just really troubling. I'm sorry.
+[00:55:44] Michael Sebastian:  
+And they- and they show up-
+
+[00:55:45] Art Bell:  
+That is really troubling.
+
+[00:55:46] Michael Sebastian:  
+Yeah.
+
+[00:55:46] Art Bell:  
+It's just really troubling. I'm sorry.
 
 [00:55:50] Nicole Sebastian:  
 You know, but hey, I think it's better to know than not know. Wouldn't you agree?
@@ -934,7 +943,13 @@ Absolutely, it goes back to what I was saying: intention determines everything. 
 All right, now we're going to talk about something really, really, really scary. As if this hasn't been enough, but I'm almost afraid to ask. I have dreamed, as I'm sure many people in the audience have, and we'll hear about it, of almost dying, but I never die. In other words, I fall off a cliff, and I'm screaming like a banshee, not going "hoo," but going "ah," you know. And I'm gonna hit the ground, but I wake up before I hit the ground. The question is: Is it possible that sometimes you don't wake up before you hit the ground, and you do hit the ground, and not only do you die in your dream, but you die?
 
 [01:43:11] Nicole Sebastian:  
-Yes, and often the case when someone dies in their sleep, and maybe they do an autopsy and they had a heart attack. That's exactly what happened inwardly: is they had a dream experience, and death occurred in the dream on the inner; hence, death occurred on the outer via the heart attack.
+Yes, and often the case
+
+[01:43:12] Art Bell:  
+Oh, jeez.
+
+[01:43:13] Nicole Sebastian:  
+when someone dies in their sleep, and maybe they do an autopsy and they had a heart attack. That's exactly what happened inwardly: is they had a dream experience, and death occurred in the dream on the inner; hence, death occurred on the outer via the heart attack.
 
 [01:43:33] Art Bell:  
 I'm never going to be able to unhear this. And you know, I'm serious. I mean, I always thought you are protected in some manner, and that's why you wake up before you hit the ground. But you're telling me no, you can hit the ground, and then like you have a heart attack, and you die, and you can't come back and tell anybody about it because you're dead.
@@ -1445,7 +1460,7 @@ Anytime I get tired out here on the road, I, even if I'm not done driving for th
 Good for you. I appreciate the call. That's really scary stuff. Really scary stuff. If I were a trucker, boy, I don't know how I could deal with a dream like that. I really don't. Kentucky and Sam. Hi.
 
 [02:26:53] Caller 6 (Sam):  
-Hi. My name is Sam. I had experiences in that twilight that y'all were talking about earlier, was in having a contemplating like meditation, and I guess I closed my eyes and I thought I was dreaming. I looked around and I was me, but it was almost like it was a different reality. And when I realized that I was in this other like space, that's when I came back. And I was that a dream or was I you know in the astral plane or because it was real? I could feel the you know winds and I could see the plants moving and it was really detailed.
+Hi. My name is Sam. I had experiences in that twilight that y'all were talking about earlier, was in having a contemplating like meditation, and I guess I closed my eyes and I thought I was dreaming. I looked around and I was me, but it was almost like it was a different reality. And when I realized that I was in this other like space, that's when I came back. And I don't- was that a dream or was I, you know, in the astral plane or- because it was real? I could feel the you know winds and I could see the plants moving and it was really detailed.
 
 [02:27:34] Nicole Sebastian:  
 It sounds like soul travel to me. Michael?

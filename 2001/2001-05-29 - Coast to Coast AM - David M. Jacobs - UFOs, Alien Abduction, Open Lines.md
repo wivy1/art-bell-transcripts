@@ -2207,7 +2207,7 @@ Right, but and also they say it's positive, but that could be another suggestion
 Absolutely correct. And so yeah, people rationalize it, and that's how they go on living. You know, we pretty much we're beings who want to go on living
 
 [02:48:41] Caller 14 (Todd):  
-Because we absolutely will, and that's what they don't want us to have. They don't the aliens or the devil? God gave us free will, and they are agents who are against free will. I don't know.
+Because we have free will, and that's what they don't want us to have. They don't the aliens or the devil? God gave us free will, and they are agents who are against free will. I don't know.
 
 [02:48:56] Art Bell:  
 Well, if you listen to Professor Jacobs, what once all this? Oh, there you are. So once all of this is complete, what is the one thing that will be missing? Free will.
