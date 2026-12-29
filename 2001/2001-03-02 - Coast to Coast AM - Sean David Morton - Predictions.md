@@ -836,10 +836,16 @@ So if there is another war, does Israel stay out of it or not?
 No, they're in the thick of it. It's also it's going to have a lot to do. It's mostly has to do with the Palestinians because the biggest thing that see Saddam was never going to get. Saddam doesn't need Israel for anything. I mean, I've been saying since '92 a friend of mine who was an advisor to Bush during the Gulf War, a former Iraqi fighter pilot? He told me years ago that Saddam had nuclear weapons; that he had four nuclear weapons, two of which actually worked. Didn't have ballistic missile systems or guidance for those weapons, but you know he could pretty much hook them on a Scud launcher and cause a lot of damage. And that if Desert Storm didn't stop in Kuwait, that the threat was is that he had actually targeted Tel Aviv and Jeddah in Saudi Arabia with these two nuclear devices. Now it's common knowledge all over the internet, it's and all over the news. People are talking about these two atomic weapons that Saddam actually has. Well,
 
 [01:20:50] Art Bell:  
-Let us assume, for the sake of this discussion, he does have two atomic devices. If he were to use them against Israel, Iraq would cease to exist because Israel has lots of nuclear weapons. It would be a
+Let us assume, for the sake of this discussion, he does have two atomic devices. If he were to use them against Israel, Iraq would cease to exist
 
-[01:21:05] Sean David Morton:  
-Smoking hole in the ground,
+[01:21:01] Sean David Morton:  
+It'd be a smoking...
+
+[01:21:02] Art Bell:  
+Because Israel has lots of nuclear weapons
+
+[01:21:03] Sean David Morton:  
+Yeah. It would be a smoking hole in the ground.
 
 [01:21:06] Art Bell:  
 Buried in the desert, and they're ready to use them. And they would use them.

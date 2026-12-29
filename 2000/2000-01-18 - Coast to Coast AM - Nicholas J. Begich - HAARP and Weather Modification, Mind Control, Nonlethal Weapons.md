@@ -484,7 +484,13 @@ Yeah. I think it's right now outside, maybe 10 degrees.
 Sorry.
 
 [00:35:16] Caller 5 (James):  
-But like the metals came here that made the Patriot missile. Yes. We've got a lot of stuff here, and we've seen a lot of contrails. Like I was on the freeway.
+But like the metals came here that made the Patriot missile.
+
+[00:35:21] Art Bell:  
+Yes.
+
+[00:35:22] Caller 5 (James):  
+We've got a lot of stuff here, and we've seen a lot of contrails. Like I was on the freeway.
 
 [00:35:27] Art Bell:  
 They're all across the country, sir.

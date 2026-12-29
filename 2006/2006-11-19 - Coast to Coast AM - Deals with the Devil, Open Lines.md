@@ -1433,13 +1433,31 @@ That's strong. Got to shoot much higher than that. I mean, you've got to go for 
 This would be the first. This would be the first step to it.
 
 [01:56:06] Art Bell:  
-Well, there's no guarantee that it would go any further. I mean, absolutely not. You just can't cut a deal like that. I mean, your soul's worth more.
+Well, there's no guarantee that it would go any further.
+
+[01:56:08] Caller 18 (Stewart):  
+No, absolutely not.
+
+[01:56:09] Art Bell:  
+I mean, if you're gonna be- You just can't cut a deal like that. I mean, your soul's worth more.
 
 [01:56:14] Caller 18 (Stewart):  
-It is. I agree, but can I mention their name?
+It is. I agree,
+
+[01:56:15] Art Bell:  
+Yeah.
+
+[01:56:16] Caller 18 (Stewart):  
+But can I mention their name?
 
 [01:56:18] Art Bell:  
-No, no, no. I'm afraid not. All right. You're very welcome. And I just don't know what to say about that. I mean, to sell your soul to have a record played is just absolutely ridiculous. Song played that's just absolutely ridiculous. Let's jump to Ray on the second wild card line. Ray apparently almost sold his soul for something or another. Ray,
+No. No, no. I-
+
+[01:56:24] Caller 18 (Stewart):  
+Thank you, Art.
+
+[01:56:24] Art Bell:  
+I'm afraid not. All right. You're very welcome. And I just don't know what to say about that. I mean, to sell your soul to have a record played is just absolutely ridiculous. Song played that's just absolutely ridiculous. Let's jump to Ray on the second wild card line. Ray apparently almost sold his soul for something or another. Ray,
 
 [01:56:49] Caller 19 (Ray):  
 Yeah, hi, Art.
@@ -1724,7 +1742,19 @@ Morning.
 Art Bell in Tomorrowland.
 
 [02:13:08] Art Bell:  
-Right. I literally am in Tomorrowland. That's right. It's Monday evening here now at about what, 5:24.
+Mm-hmm.
+
+[02:13:09] Caller 22 (Jim):  
+Right.
+
+[02:13:10] Art Bell:  
+I literally am in Tomorrowland. That's right. It's Monday evening here now at about
+
+[02:13:14] Caller 22 (Jim):  
+Yep.
+
+[02:13:15] Art Bell:  
+What, 5:24?
 
 [02:13:17] Caller 22 (Jim):  
 Yep. My idea, it comes under the heading of a unifying theory for the supreme entity. The idea that you can sell your soul is false.

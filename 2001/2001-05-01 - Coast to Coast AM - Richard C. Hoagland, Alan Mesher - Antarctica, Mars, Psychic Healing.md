@@ -1718,7 +1718,7 @@ Although it might change me in some material way, huh?
 Yeah, you may get rid of that machine gun.
 
 [01:50:38] Art Bell:  
-I don't know if I want to do that. I mean, I'm a pragmatic.
+I don't know if I want to do that. I mean, I'm a pragmatic person.
 
 [01:50:45] Alan Mesher:  
 Well, but we'll take away the H bomb then.

@@ -1355,7 +1355,13 @@ You're not pulling my-
 I am not pulling your leg.
 
 [02:11:45] Brad Steiger:  
-Interesting. Did you have any memory? Did you?
+Interesting.
+
+[02:11:46] Caller 4 (Jan):  
+And, uh-
+
+[02:11:46] Brad Steiger:  
+Now, did you have any memory? Did you-
 
 [02:11:49] Caller 4 (Jan):  
 No. Now the things that I did recall, I had a near-death experience when I was 27. I was anesthetized for the first and last time. I had an allergic reaction to anesthesia. That time, I went out of body and I watched them do the code blue, and which was pretty interesting when they put the paddles on, your body flops around.

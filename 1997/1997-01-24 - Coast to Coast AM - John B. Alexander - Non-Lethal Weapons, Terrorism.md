@@ -374,7 +374,13 @@ My guest is Doctor John Alexander. He's generally known as the father of non-let
 Yeah, sure I can look. Radio stations are complex electronic mechanisms that include transmitters and links and microwave and all the rest of it. And occasionally, it is necessary to do electronic maintenance lest there be a failure. Sometimes that will require several days in a row of shutting off in the middle of the night. Sometimes they replace transmitters. Sometimes they clean them out. Sometimes they do antenna work. Indulge them because that is what keeps it on the air the rest of the time, so douse your torches, folks, and thank them for carrying the program, and please indulge them with respect to the electronic work they've got to do, and do not call them and make nasty calls. They are doing this so that in the end, it will be more dependable. Take it easy there in Hawaii. Back now to Dr. John Alexander, considered to be the father the father of non-lethal weapons, I guess, in the world, and a doctor. We were about to talk about lasers, and I am particularly interested in lasers. I've got a little bitty one that I got from one of my sponsors, C. Crane Company, and my cats love it. You know, I just-it's a little dot that races around the room, and the cats chase it, thinking that you know it's a little red bug. I suspect there may be more to lasers than amusing cats.
 
 [00:46:55] John B. Alexander:  
-Well, there are, but actually, the little red dot turns out to be very effective. But lasers, of course, are a very, very broad topic, and have brought conferences on whether or not we should have lasers on the battlefield. There are those who would ban them altogether, which I think is ridiculous. But nonetheless, you do have people who would take that position, the fear, of course, is that lasers are going to be used as blinding systems. Ah. And one of the things I always say that eyeballs and testicles are emotional issues. We don't listen to a lot of facts when we talk about them.
+Well, there are, but actually, the little red dot turns out to be very effective. But lasers, of course, are a very, very broad topic, and have brought conferences on whether or not we should have lasers on the battlefield. There are those who would ban them altogether, which I think is ridiculous. But nonetheless, you do have people who would take that position, the fear, of course, is that lasers are going to be used as blinding systems.
+
+[00:47:28] Art Bell:  
+Ah.
+
+[00:47:29] John B. Alexander:  
+And one of the things I always say that eyeballs and testicles are emotional issues. We don't listen to a lot of facts when we talk about them.
 
 [00:47:35] Art Bell:  
 That's right.
@@ -593,7 +599,19 @@ Most of the time, the military and law enforcement they want a system that is ab
 What effect can you have on people with sound? Can you annoy them? Can make irritate them? What can you do?
 
 [01:10:30] John B. Alexander:  
-Yeah, but that's not terribly effective. As we saw in Waco, when they did that, What we found out was that Koresh had a better speaker system, and they just turned their music up and kept the HRT up late at night. So I think the idea. Remember, we tried that with Noriega as well during Just Cause. That's right. He was trapped in the Nuncio and played rock music, which irritated a lot of people. But that was certainly not the force that brought him out of the building. Now, what we're talking about now in acoustic weapons, though, are systems that will actually vibrate you to the point where people can collapse. Now, the issue is that they be able to get back up or out of their own volition. leave the area. So it's not a loud noise. There's too many countermeasures. The quickest one, of course, is just put your fingers in your ears.
+Yeah, but that's not terribly effective. As we saw in Waco, when they did that, What we found out was that Koresh had a better speaker system, and they just turned their music up and kept the HRT up late at night. So I think the idea. Remember, we tried that with Noriega as well during
+
+[01:10:53] Art Bell:  
+That's right.
+
+[01:10:53] John B. Alexander:  
+Just Cause.
+
+[01:10:54] Art Bell:  
+That's right.
+
+[01:10:54] John B. Alexander:  
+He was trapped in the Nuncio and played rock music, which irritated a lot of people. But that was certainly not the force that brought him out of the building. Now, what we're talking about now in acoustic weapons, though, are systems that will actually vibrate you to the point where people can collapse. Now, the issue is that they be able to get back up or out of their own volition. leave the area. So it's not a loud noise. There's too many countermeasures. The quickest one, of course, is just put your fingers in your ears.
 
 [01:11:32] Art Bell:  
 So, you know, in a way, as I listen to a lot of this, non-lethal many times seems to equate to non-effective. Is that unfair?
@@ -1362,7 +1380,13 @@ It depends on. I'm not sure what they're getting at. One of the things that we d
 That's right.
 
 [02:33:58] John B. Alexander:  
-One of the things we were interested in is stopping engines. Exactly. And certainly getting you can do it with acetone or halons or getting any kind of something that basically gets in and stops the combustion system from operating.
+One of the things we were interested in is stopping engines.
+
+[02:34:03] Art Bell:  
+Exactly.
+
+[02:34:03] John B. Alexander:  
+And certainly getting- you can do it with acetone or halons or getting any kind of something that basically gets in and stops the combustion system from operating.
 
 [02:34:19] Art Bell:  
 Flame out and down she goes.

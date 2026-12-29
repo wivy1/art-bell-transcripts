@@ -876,7 +876,13 @@ Hmm.
 And what he should have done is he should have, as a scientist, described what criteria he would have had in searching out that question.
 
 [00:56:00] Art Bell:  
-What about you? Well, what criterion would you lay down to say, aha, the hand of God intervened here?
+What about you? What-
+
+[00:56:01] Caller 8 (Michael):  
+Well-
+
+[00:56:01] Art Bell:  
+What criterion would you lay down to say, aha, the hand of God intervened here?
 
 [00:56:08] Caller 8 (Michael):  
 Well, first of all, I wouldn't start at the other end of the macrocosmic, universal scale on the origin of the universe to do it. I would do as we do in science. We take the Einsteins of science. We key in on them, and we see what we can learn from them.

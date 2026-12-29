@@ -11,10 +11,10 @@ From the high desert of the great American Southwest, I bid you all good evening
 Just one more quick thing before we dive in. We've got the most remarkable thing on my website. You remember the phone outage out here? You remember the Sprint report of the phone outage on the FCC page? Well, guess what? Sprint wrote a letter to the FCC asking them to remove the letter from their website, and we've got a copy of that Sprint letter. It's unbelievable. It's on my website right now. This will blow your mind. You've got to read it. You've just got to read it. You know, it gets deeper and deeper and deeper, and so we've got the Sprint letter up there. Oh my, what's going on? All right, we've got to get this going right away. Here from Washington State is Peter Davenport of the National UFO Reporting Center, and things are hopping. It's not always a UFO that gets reported. Sometimes it's something like Bigfoot. Hi, Peter.
 
 [00:05:42] Peter Davenport:  
-Hi, Art, and thanks for having us on tonight. That's certainly the case. I feel somewhat like a fish out of water tonight, but when you run a hotline and you deal with the public, you got to be prepared for anything. We have
+Hi, Art, and thanks for having us on tonight. That's certainly the case. I feel somewhat like a fish out of water tonight, but when you run a hotline and you deal with the public, you got to be prepared for anything. We have one of our-
 
 [00:05:54] Art Bell:  
-Kind of like doing a it's kind of like doing a radio show of this kind. Be ready for anything.
+It's kind of like doing a ra- it's kind of like doing a radio show of this kind. Be ready for anything.
 
 [00:05:59] Peter Davenport:  
 That's right. I know we have two guests on the line tonight. I'm anxious to get to them. I'm particularly concerned about the young man who walked to a pay telephone to do this program tonight, and I hope the listeners appreciate what he has done for us. In a nutshell, yesterday afternoon, Monday afternoon, we got a call at the National UFO Reporting Center from a very, very credible and shaken-sounding young man who say who reported to me that at about 3:30 or so yesterday morning, Monday morning, he walked out of his rural home in southeastern Washington State just to get a couple sticks of firewood for his stove.
@@ -974,13 +974,19 @@ But any any other photograph that you hit, you'll get a full screen blow up.
 All right. I'm to the point where I see the skulls, and it says click to the site. So I should do that.
 
 [01:03:44] Lloyd Pye:  
-Click to the site. Exactly.
+Click to the site.
+
+[01:03:45] Art Bell:  
+All right.
+
+[01:03:45] Lloyd Pye:  
+Exactly.
 
 [01:03:46] Art Bell:  
-All right. People can perhaps follow along, and we can get a more direct link
+All right. People can perhaps follow along, and we can get a more direct link up.
 
-[01:03:49] Lloyd Pye:  
-Up. You see the three skulls. You click to the site, and now you're on the where you'll be able to scroll down through the photographs.
+[01:03:50] Lloyd Pye:  
+And you see the three skulls. You click to the site, and now you're on the where you'll be able to scroll down through the photographs.
 
 [01:03:56] Art Bell:  
 Yeah, it's now running slow because people have followed along with me, and so now I've screwed myself up. So it'll take me a minute to get there. I can see. I can nevertheless see the skull in front of me right now, and yeah. Okay, let's find out what we think we know about this. Well, I guess the first thing that I would want to ask about is the apparent age, or what they've been able to do, we'll do that when we get back. Stay right there. I'm Art Bell.
@@ -1022,10 +1028,10 @@ It has-
 Now-
 
 [01:10:01] Lloyd Pye:  
-All of the physical characteristics one would assume a gray would have. Yes,
+All of the physical characteristics one would assume a gray would have. Yes.
 
-[01:10:04] Art Bell:  
-Touch. All right, now. Obviously, you've got to begin testing. You're going to test for age first, I suppose.
+[01:10:05] Art Bell:  
+Gotcha. All right, now. Obviously, you've got to begin testing. You're going to test for age first, I suppose.
 
 [01:10:15] Lloyd Pye:  
 Right.
@@ -1697,13 +1703,19 @@ Right.
 And I was just thrilled because people who do the kind of research Lloyd is doing almost never know about the star being or star husband.
 
 [02:01:54] Art Bell:  
-Have you even seen photographs of the? Just
+Have you even seen photographs of the-
 
 [02:01:56] Paula Gunn Allen:  
-The photographs on the website,
+Just the photographs on the website is all.
 
 [02:01:58] Art Bell:  
-Is all. All right, fine. Yeah. They're quite good. What is your when when you look at those photographs? What?
+Uh-huh. All right, fine.
+
+[02:01:59] Paula Gunn Allen:  
+Yeah.
+
+[02:01:59] Art Bell:  
+They're quite good. What is your when when you look at those photographs? What?
 
 [02:02:06] Paula Gunn Allen:  
 You know, one of the interesting things is I know those eyes. I call those eyes savage eyes. That's kind of funny, but particularly in the skull, the way they're close set. You see how kind of long they are.

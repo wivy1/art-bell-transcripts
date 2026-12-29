@@ -3856,13 +3856,13 @@ She was really sweet. That was
 They're really good people, and as you know, working in 911, but these are the kind of calls they get.
 
 [02:03:55] Art Bell:  
-Oh, but that was sweet. How do I
+Oh, but that was sweet. I mean, she...
 
-[02:03:57] Leland Gregory:  
-Put batteries in my fan?
+[02:03:56] Leland Gregory:  
+How do I put batteries in my fan? Well,
 
 [02:03:58] Art Bell:  
-Well, yeah,
+Yeah.
 
 [02:03:58] Leland Gregory:  
 That's the plus is the bump. I mean, double A one. I think she missed double A net minus.

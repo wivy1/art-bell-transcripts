@@ -1490,10 +1490,22 @@ It's yeah, and it varies by neighborhoods too. I mean, yes, but
 It does. But I mean, generally, they're much cleaner and prettier, and you know, they just
 
 [02:20:03] John Zerzan:  
-Oh, sure, there's a great deal of charm. But see, here's such standardized, faceless architecture as this country. That's right. All the cities are pretty ugly in this country.
+Oh, sure, there's a great deal of charm.
+
+[02:20:04] Art Bell:  
+But see, here's-
+
+[02:20:05] John Zerzan:  
+Not such standardized, faceless architecture as this country.
+
+[02:20:08] Art Bell:  
+That's right.
+
+[02:20:08] John Zerzan:  
+Which, all the cities are pretty ugly in this country. Most of them.
 
 [02:20:11] Art Bell:  
-Most of them. I might agree with that. Dirtier anyway. Although we're making some strides, you know, most particularly in New York. New York City has really made some big strides, but generally in Europe, I mean, that's right. But you know how they get that?
+I might agree with that. Dirtier anyway. Although we're making some strides, you know, most particularly in New York. New York City has really made some big strides, but generally in Europe, I mean, that's right. But you know how they get that?
 
 [02:20:25] John Zerzan:  
 Well, I know how they got it in New York by a rather fascist crackdown, including shooting people. I mean, that's one way to clean up the city. I mean, that's yeah, they clean it up. I mean, Mussolini did that too, if you want to go too much in that direction.
@@ -1957,26 +1969,32 @@ Well, I don't see how they can be all-out war because there's only one superpowe
 [03:12:27] Art Bell:  
 All right, promise to go to the lines. Let's do it. First-time caller line. You're on the air with John Zerzan. Hello.
 
-[03:12:36] Caller 8:  
+[03:12:33] Caller 8:  
 Hey, I have a question, kind of.
 
 [03:12:37] Art Bell:  
 All right, kind of. That's all right. Where are you?
 
 [03:12:39] Caller 8:  
-Right in Seattle.
+Right. In Seattle.
 
 [03:12:40] Art Bell:  
-Seattle. Oh,
+Seattle. Oh, Seattle.
 
 [03:12:42] Caller 8:  
-Seattle.
-
-[03:12:43] Art Bell:  
 Yeah.
 
+[03:12:43] Art Bell:  
+Seattle.
+
 [03:12:44] Caller 8:  
-Society got rid of all the cops and government and let all the rapers and pillagers run loose, wouldn't it just be a question of like where you would place your faith? Like you know, in good or evil. You know, like I'm thinking our society basically places its faith in evil by assuming that if you let you know all the criminals run free, that they're going to come kill us. You know, and that's the kind of thing that I think that seems like a basic thing. You know.
+Seattle.
+
+[03:12:45] Art Bell:  
+Okay.
+
+[03:12:46] Caller 8:  
+If society got rid of all the cops and government and let all the rapers and pillagers run loose, wouldn't it just be a question of like where you would place your faith? Like you know, in good or evil. You know, like I'm thinking our society basically places its faith in evil by assuming that if you let you know all the criminals run free, that they're going to come kill us. You know, and that's the kind of thing that I think that seems like a basic thing. You know.
 
 [03:13:19] John Zerzan:  
 Oh yeah. Well, we were kind of talking about this before. In other words, what causes all the awful behaviors? It's it doesn't come down from heaven, in my view. It comes from what happens in society. It comes from the pressures and all of the ways people are damaged and deformed, and then you get awful results, and then you got, and then what do you do with them? But it never it doesn't occur to enough people yet that the way to stop this whole cycle is to think about what would a society be like that doesn't turn out all kinds of antisocial behavior. And I'm not saying there's no antisocial behavior. There is, but why? You know, it doesn't. It's I don't believe it's human nature. If you treat people well, they don't they behave well. If they're you know abused in a thousand different ways and messed up, then they're going to be dangerous. And so, the answer is fundamental.

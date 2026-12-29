@@ -521,7 +521,13 @@ You said the seventh seal, or the was it the sixth? Or no, the sixth seal has be
 Correct, which is characterized by a large amount of volcanic activity and other things, especially volcanic activity. That's one of the good indicators we have.
 
 [00:39:02] Art Bell:  
-Really, there's a whole lot of volcanic activity going on right now. Are you aware of that?
+Really?
+
+[00:39:03] Edward A. Dames:  
+Mm-hmm.
+
+[00:39:03] Art Bell:  
+There's a whole lot of volcanic activity going on right now. Are you aware of that?
 
 [00:39:08] Edward A. Dames:  
 There'll be more. There'll be more.

@@ -395,7 +395,19 @@ Right.
 Then reverse course and go back toward the horizon, toward the center of the Earth, and then decide finally, just as you're approaching dawn down on Earth, said, "Well, it really didn't want to do that, and went back up toward the airglow." In other words, the non-Newtonian behavior, the non-ballistic nature, the non-orbital nature of what we're seeing completely puts the kibosh to this idea that we're looking at debris or ice crystals or anything else. Even if we did not have, which we do, companion video from 45 minutes earlier, when the shuttle just east of New Zealand sailed into night,
 
 [00:34:36] Art Bell:  
-In other words, the Terminator. Exactly. And there was no debris. There were no ice crystals. No baloney going on.
+In other words, the Terminator.
+
+[00:34:38] Richard C. Hoagland:  
+Exactly.
+
+[00:34:38] Art Bell:  
+And there was no debris.
+
+[00:34:40] Richard C. Hoagland:  
+At the exact -
+
+[00:34:40] Art Bell:  
+There were no ice crystals. No baloney going on.
 
 [00:34:44] Richard C. Hoagland:  
 At the exact duplicate lighting, sunset as opposed to sunrise. Nothing is going on, and we have the same light levels duplicated, the same gain on the camera, the same field of view, everything.
@@ -885,7 +897,13 @@ And but what I really am representing is a family of concern and interest and ex
 If you're right, Richard, if you're right, isn't it dangerous for you?
 
 [01:09:22] Richard C. Hoagland:  
-No, not at all. No, no, no. That isn't even. It's not even in the equation. Doesn't even cross my mind. We have so transcended that trivial nonsense. This is for big stakes. This is for the heart and soul of humankind. I know. This is for. This is for a grand vision on both sides, be it the light or the dark, and one person is not important enough to even be viewed as a problem. That's the saving grace here. The people we're dealing with are so incredibly insulated from the democratic ideal, from the idea that individual people, the common man, can affect change and the future and their own destiny, that they are beyond thinking that we matter. And that is the exquisite insurance that we possess because they don't think this will matter and count at all. And it's up to the Americans listening to my voice to show them that that's not quite true.
+No, not at all. No, no, no. That isn't even. It's not even in the equation. Doesn't even cross my mind. We have so transcended that trivial nonsense. This is for big stakes. This is for the heart and soul of humankind.
+
+[01:09:38] Art Bell:  
+I know.
+
+[01:09:38] Richard C. Hoagland:  
+This is for - this is for a grand vision on both sides, be it the light or the dark, and one person is not important enough to even be viewed as a problem. That's the saving grace here. The people we're dealing with are so incredibly insulated from the democratic ideal, from the idea that individual people, the common man, can affect change and the future and their own destiny, that they are beyond thinking that we matter. And that is the exquisite insurance that we possess because they don't think this will matter and count at all. And it's up to the Americans listening to my voice to show them that that's not quite true.
 
 [01:10:23] Art Bell:  
 All right. Give us a schedule of Pathfinder. In other words, I recall when it was launched. When is it due to arrive? Let me start. And what is it supposed to do when it gets there?
@@ -1727,7 +1745,19 @@ Or at least not have your mind cluttered up with the truths. Correct. Find it ha
 Right.
 
 [02:08:39] Richard C. Hoagland:  
-But as with any other human beings, these are not dummies. These are people who are bright. You know, are plugged in. Who are certainly asking questions. Oh yes. And like every American that knows subliminally, there's something else going on. They have read the literature. They know what the wisdom is out there. And so what I saw in their subconscious statements, in the backward reversals, was the same kind of fear and apprehension and projections that a lot of other people who knew just enough to be dangerous would make, but not enough to really know what's going on. And so you have to take the specifics with a grain of salt, like the idea about weapons. I mean, what's a weapon? Knowledge can be a weapon. In this case, we know that the truth about Cydonia, the truth about extraterrestrial artifacts, the truth about what's on the STS-80 video, the truth itself is a weapon in an internal war within the system, one side against the other side.
+But as with any other human beings, these are not dummies. These are people who are bright. You know, are plugged in.
+
+[02:08:45] Art Bell:  
+Oh yes.
+
+[02:08:45] Richard C. Hoagland:  
+Who are certainly asking questions.
+
+[02:08:47] Art Bell:  
+Oh yes.
+
+[02:08:47] Richard C. Hoagland:  
+And like every American that knows subliminally, there's something else going on. They have read the literature. They know what the wisdom is out there. And so what I saw in their subconscious statements, in the backward reversals, was the same kind of fear and apprehension and projections that a lot of other people who knew just enough to be dangerous would make, but not enough to really know what's going on. And so you have to take the specifics with a grain of salt, like the idea about weapons. I mean, what's a weapon? Knowledge can be a weapon. In this case, we know that the truth about Cydonia, the truth about extraterrestrial artifacts, the truth about what's on the STS-80 video, the truth itself is a weapon in an internal war within the system, one side against the other side.
 
 [02:09:39] Art Bell:  
 Well, I have become familiar enough with reverse speech to know that despite what we play for the public, which are the obvious, easy to hear reversals. The most profound reversals are the metaphoric reversals, and we don't frequently do those on the air because they're very difficult for the American people who don't have a trained ear to understand and interpret. Right.
@@ -2111,7 +2141,13 @@ Yes.
 Well, can we tie that together with the Doug Ruby the other night and the explanation of the crop circles I heard you on there commenting to Mrs. Ruby?
 
 [02:35:27] Richard C. Hoagland:  
-There's no doubt. There's a global grid. These key monuments are on it. It is a mnemonic device to get us to remember something that's important, which is not Kilroy was here. It appears to be this physics, which is a key to everything from the universe to consciousness that appreciates the universe. And there's a really set of interconnected threads here, data points that are falling on the floor so rapidly, including you know the consciousness that Stan talked about at the beginning of last week, and then Gene Mallove on Tuesday talking about a practical energy technology and a physics that can literally reduce radioactivity with half lives of billions of years in hours on live television on ABC. We're moving. It's not a quickening; it's a warping. I mean, we're warping out at warp nine here. Yes. To some point, what I don't want to see happen is a tiny elite manipulating this curve for their own ends, while the rest of us kind of stand around and say, "Duh, what's going on here?"
+There's no doubt. There's a global grid. These key monuments are on it. It is a mnemonic device to get us to remember something that's important, which is not Kilroy was here. It appears to be this physics, which is a key to everything from the universe to consciousness that appreciates the universe. And there's a really set of interconnected threads here, data points that are falling on the floor so rapidly, including you know the consciousness that Stan talked about at the beginning of last week, and then Gene Mallove on Tuesday talking about a practical energy technology and a physics that can literally reduce radioactivity with half lives of billions of years in hours on live television on ABC. We're moving. It's not a quickening; it's a warping. I mean, we're warping out at warp nine here.
+
+[02:36:25] Art Bell:  
+Yes.
+
+[02:36:26] Richard C. Hoagland:  
+To some point. What I don't want to see happen is a tiny elite manipulating this curve for their own ends, while the rest of us kind of stand around and say, "Duh, what's going on here?"
 
 [02:36:39] Art Bell:  
 Well, there has been almost too much synchronicity for even me, and I deal with a lot of synchronicity, Richard. But the last couple of weeks, now including this week, really have been almost too much. And the people who listen and really listen to this program, I think, feel exactly the same way. There's only so much coincidence any person can stand without beginning to come to conclusions, as you have begun to come to them. Now, I would, I want to ask you this: consider it during the break. Again, with reference to what's going to occur to Pathfinder, or more accurately, the date of the landing. Now, if the date of the landing is not July 20th, what is that going to mean to you in terms of all your research? Not the method of the changing, but if anyway, let me finish it when we get back from the high desert. I'm Art Bell, and this is CBC. Now, the question I was trying to get out prior to the break, at the top of the hour, was simply: there has been a very great deal of careful, even at times painful, documentation by Richard of the forces and the synchronicity of what's going on. 30 years of it, which points, in his opinion, to what will occur with Mars Pathfinder? Here is a rather harsh response to what he said. Art, it seems everyone and everything has a very deep meaning and significance. In other words, that silly woman caller. Wake up, Art. Wake up, Richard. We're little furry, insignificant animals living near a rather normal star amongst billions. The ridiculous egotism and your self-importance, and the self-importance of nearly all your guests, is laughable. How's that for a data point? From Dan in Van Nuys.

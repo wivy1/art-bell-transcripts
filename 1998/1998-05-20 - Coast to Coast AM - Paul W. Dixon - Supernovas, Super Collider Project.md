@@ -581,7 +581,13 @@ An oversight. If that were to occur and a supernova were to result, there would 
 Well, the energies then that are found in the de Sitter space, which is the sort of dimension that we could enter into, are something like 10 to the 126 electron volts per cubic centimeter. So that all the people then in modern physics have agreed that if we penetrated or made a transition then into the de Sitter space, this would be sufficient energy to produce a supernova here on Earth. So this was
 
 [00:44:47] Art Bell:  
-Here on Earth. So what would happen specifically to the Earth in such a case?
+Here on Earth.
+
+[00:44:48] Paul W. Dixon:  
+Uh-huh. So,
+
+[00:44:49] Art Bell:  
+What would happen specifically to the Earth in such a case?
 
 [00:44:54] Paul W. Dixon:  
 Well, this is the amount of energy is sufficiently great to then the planet, the solar system. Perhaps also to turn our sun into a neutron star, and then to spread a explosion out to engulf the nearby stars out to the distance of about 50 light years. This is the
@@ -932,7 +938,13 @@ Within the year, right? In the sense that the new Fermilab Bevatron will be comi
 How many scientists join you in this concern?
 
 [01:33:29] Paul W. Dixon:  
-Well, all of the scientists I have spoken with, we have here on our island. We have then the best astronomical observatories on the peak of Mauna Kea, a very large mountain, and I've spoken then to all the astrophysicists, and they all concur that if you carry on these kinds of experiments to their limit, you're going to produce a supernova. So there's no doubt in anybody's mind. I think I mentioned the only counter argument is that it would be a small supernova, which is neither here nor there
+Well, all of the scientists I have spoken with, we have here on our island. We have then the best astronomical observatories on the peak of Mauna Kea, a very large mountain, and I've spoken then to all the astrophysicists, and they all concur that if you carry on these kinds of experiments to their limit, you're going to produce a supernova. So there's no doubt in anybody's mind. I think I mentioned the only counter argument is that it would be a small supernova, which
+
+[01:34:03] Art Bell:  
+Well,
+
+[01:34:03] Paul W. Dixon:  
+Is neither here nor there
 
 [01:34:05] Art Bell:  
 To us.

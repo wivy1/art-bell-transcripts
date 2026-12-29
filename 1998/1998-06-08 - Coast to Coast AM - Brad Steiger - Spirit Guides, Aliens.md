@@ -245,7 +245,7 @@ Well, you know, we were talking earlier about you know people catching up. Back 
 Well, why not? I mean, in 1968, everybody was having sex with everybody anyway.
 
 [00:21:06] Brad Steiger:  
-Oh yeah, but to suggest, you know, that this was happening as part of the UFO scene, you know, is just unheard of at that time. What was I trying to do, and why was I telling such things? Well, I was being told this by people I was interviewing that
+Oh yeah, but to suggest, you know, that this was happening as part of the UFO scene, you know, is just unheard of at that time. What was I trying to do, and why was I telling such things? Well, I was being told this by people I was interviewing.
 
 [00:21:23] Art Bell:  
 Was any of it consensual?
@@ -1429,10 +1429,10 @@ I wonder if maybe the numbers might have something to do, Brad, with the geometr
 I don't know. I wish I could answer more authoritatively. I get so so so many of these, and people say that they have heard number sequences from UFOs. People have been walking in the woods. They've heard number sequences coming from all around them. All I can say feebly is, I think it's telling us, you know, pay attention to the time, make the best use of the time that you have. But maybe it's it maybe it's telling us something specifically.
 
 [01:58:08] Art Bell:  
-All right, Brad. Hold on. It's a
+All right, Brad. Hold on.
 
 [01:58:09] Brad Steiger:  
-Mystery, another mystery.
+It's a mystery, another mystery.
 
 [01:58:11] Art Bell:  
 I know there is a we have a world full of mysteries, don't we? Well, listen, we're going to break here at the top of the hour. Brad Steiger is my guest, and you can see the range of subjects is all over the map, and we'll keep it that way for the final hour. I'm Art Bell from the High Desert, reminding you, tell your friends tomorrow night, Gordon-Michael Scallion.

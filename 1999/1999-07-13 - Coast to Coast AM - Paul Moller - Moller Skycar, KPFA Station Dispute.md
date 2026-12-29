@@ -778,7 +778,19 @@ That would be the plan.
 Well, thank you, Doctor.
 
 [00:46:44] Art Bell:  
-All right. Thank you, indeed. All good questions. Absolutely. Yeah. So we could actually, you know, the software today with 450, 500 megahertz computers, you can really get right down to an almost perfect simulation.
+All right.
+
+[00:46:44] Paul Moller:  
+Thank you.
+
+[00:46:45] Art Bell:  
+Thank you, indeed. All good questions.
+
+[00:46:47] Paul Moller:  
+Absolutely.
+
+[00:46:48] Art Bell:  
+Yeah. So we could actually, you know, the software today with 450, 500 megahertz computers, you can really get right down to an almost perfect simulation.
 
 [00:47:01] Paul Moller:  
 Sure. Sure. And actually, it turns out that this is probably a pretty boring vehicle, though, in that scheme of things, because it is so easy to fly that there's not a lot of skill. Whereas some of these flight simulators, when you're trying to replicate a real airplane still require you know the skill that's typical of flying an aircraft.

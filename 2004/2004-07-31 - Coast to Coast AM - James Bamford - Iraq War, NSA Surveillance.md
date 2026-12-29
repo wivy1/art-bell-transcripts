@@ -728,7 +728,7 @@ Yes.
 9/11, Iraq, and the abuse of U.S. intelligence agencies. So I spent quite a bit of time, about a year and a half, two years, working on that and looking into the really looking into the whole picture of the U.S. intelligence community from just before September 11th to the whole war in Iraq, and so I spent a lot of time just seeing how the intelligence community was working during that period of time, and the influence that the Bush administration had on the U.S. intelligence community.
 
 [00:52:20] Art Bell:  
-The I suppose the concept being that the Bush administration was looking, fishing, doing anything it could to get a pretext for war.
+Mm-hmm. The I suppose the concept being that the Bush administration was looking, fishing, doing anything it could to get a pretext for war.
 
 [00:52:36] James Bamford:  
 Well, it went into the Bush administration came into office with a predetermined attitude, basically to attack Iraq one way or another.

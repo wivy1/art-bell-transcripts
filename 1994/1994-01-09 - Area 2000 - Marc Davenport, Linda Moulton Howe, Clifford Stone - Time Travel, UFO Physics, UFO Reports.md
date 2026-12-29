@@ -818,10 +818,10 @@ In other words, they keep fairly careful records, don't they?
 Well, I can't speak for them. I'm sure that every power company is different, and but I can say that I believe that most of these interruptions are not occurring because of large doses of radiation. I think they're probably occurring because a field that's warping space-time is coming in the vicinity of a trunk line, and I think that it's just it's kind of like time is different inside that field, and if the field comes into contact with the line, then the electricity flowing through the line is flowing at a different rate than it normally does.
 
 [01:19:05] Art Bell:  
-So it it slows
+So it, it, to-
 
 [01:19:06] Marc Davenport:  
-Down tremendously, so that
+It slowed down tremendously, so that
 
 [01:19:08] Art Bell:  
 So to us it disappears.

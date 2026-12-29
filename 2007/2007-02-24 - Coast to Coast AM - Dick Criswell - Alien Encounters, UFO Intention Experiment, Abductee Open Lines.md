@@ -159,7 +159,7 @@ That building when it went down, that was deliberately detonated.
 Well,
 
 [00:24:17] Caller 5 (Richard):  
-And the reason-
+And the reason given by the news-
 
 [00:24:18] Art Bell:  
 It is your- it is your opinion.
@@ -357,7 +357,13 @@ Yes, sir.
 Okay, what about it?
 
 [00:36:54] Caller 10:  
-Yeah, I live in San Diego, and I noticed that in the sky there was these lights. Couldn't tell what they were. Yes.
+Yeah, I live in San Diego, and I noticed that in the sky there was these lights. Couldn't tell-
+
+[00:37:03] Art Bell:  
+What they were.
+
+[00:37:05] Caller 10:  
+Yes.
 
 [00:37:06] Art Bell:  
 Okay. Well, I appreciate the report. There is one of many, one of thousands. We had literally thousands of reports, and again, I'm open-minded enough to, on the one side, clearly declare it as a success, but on the other side, hold out the possibility that any time you send millions of people outside, they're going to see things. Now, are they going to see things that aren't there? No. Are they going to see things that are possibly from elsewhere? Well, perhaps. I so, in other words, I don't want to make too big a deal out of it, but I think it was a success. West of the Rockies, you're on the air. Hello.
@@ -1223,13 +1229,13 @@ Good. I called you last week about a blue orb I saw, and I didn't get quite fini
 Actually, I do.
 
 [01:30:22] Caller 16 (Mark):  
-Oh, you do.
+Oh, you do. Must be-
 
 [01:30:24] Art Bell:  
 Coincidences? Are there coincidences? Yes, certainly.
 
 [01:30:27] Caller 16 (Mark):  
-Oh, okay.
+Oh, okay. Must be George I'm thinking of.
 
 [01:30:29] Art Bell:  
 I think that's George. I think it's George, sir, who says there are no coincidences. Well, there are.

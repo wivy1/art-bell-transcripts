@@ -953,7 +953,13 @@ Yes.
 Is there any more information on that?
 
 [01:12:37] Art Bell:  
-Well, there were a number of people eaten. You know. There were. Oh yeah, in La Jolla residents, all they found was shoes and socks.
+Well, there were a number of people eaten. You know.
+
+[01:12:40] Caller 8:  
+There were, eh?
+
+[01:12:41] Art Bell:  
+Oh yeah, in La Jolla residents, all they found was shoes and socks.
 
 [01:12:46] Caller 8:  
 Oh yeah, oh geez, that would have been nice, eh?
@@ -1400,13 +1406,19 @@ we've got a day in that city that was made famous by Hans Christian Andersen wit
 The Maasdam. I saw, Paul. I, as you know, you sent me a videotape, and there's no way of conveying how beautiful this ship really is. And I've been on some pretty good ones of top lines before, but I've never in my life seen anything like the luxury on this thing.
 
 [01:30:43] Paul Niskanen:  
-Oh, she's gorgeous. She's gorgeous. But you know, one of the things about the Maasdam is that it's not stuffy on board. It's a very comfortable atmosphere. The service personnel make you feel right at home, and it's not at all unusual by the second or third day into the trip that they all have got your name memorized and they remember what you like for breakfast and what your favorite cocktail is in the evening. in the evening. That's really nice service.
+Oh, she's gorgeous. She's gorgeous. But you know, one of the things about the Maasdam is that it's not stuffy on board. It's a very comfortable atmosphere. The service personnel make you feel right at home, and it's not at all unusual by the second or third day into the trip that they all have got your name memorized and they remember what you like for breakfast and what your favorite cocktail is in the evening.
+
+[01:31:09] Art Bell:  
+Hmm.
+
+[01:31:09] Paul Niskanen:  
+That's really nice service.
 
 [01:31:11] Art Bell:  
-Well, okay. What is? What are the rooms like? No, excuse me. They're cabins in a ship. Well,
+Well, okay. What is? What are the rooms like? No, excuse me. They're cabins in a ship.
 
 [01:31:19] Paul Niskanen:  
-we like to use the more highfaluting term staterooms.
+Well, we like to use the more highfaluting term staterooms.
 
 [01:31:23] Art Bell:  
 Staterooms, okay.
@@ -2651,10 +2663,10 @@ She is the most gorgeous woman I've ever met.
 Gorgeous. Really? That's a hell of a story. Now, do you think that was your daughter?
 
 [02:26:21] Caller 20:  
-No, she was not not not
+No, she was -
 
 [02:26:24] Art Bell:  
-Not the woman you married. I'm saying you said you saw her later than with her daughter.
+Not, not, not, not, not the woman you married. I'm saying you said you saw her later than with her daughter.
 
 [02:26:30] Caller 20:  
 At the time we were married, her daughter was 11 years old. The last time I saw her was 13 years later.
@@ -3681,7 +3693,13 @@ It is very interesting, and I'm still learning every day.
 Aren't we all?
 
 [02:59:49] Caller 32 (Gabriella):  
-My life goes on. Yes. As I was saying, this was in Manhattan. This was in New York City. And I, after wandering around for half the night, I realized that I had some sort of purpose. I still don't know what it is. I went back to the brothel, the house where I worked, and I had had some money saved, and I took all the money that I had, and I went out and I found a room for myself and just groomed myself. And I needed to acquire money, and the best way how I knew the best way I knew how to do that was to get a wealthy gentleman.
+My life goes on. Yes. As I was saying, this was in Manhattan. This was in New York City.
+
+[02:59:56] Art Bell:  
+Mm-hmm.
+
+[02:59:56] Caller 32 (Gabriella):  
+And I, after wandering around for half the night, I realized that I had some sort of purpose. I still don't know what it is. I went back to the brothel, the house where I worked, and I had had some money saved, and I took all the money that I had, and I went out and I found a room for myself and just groomed myself. And I needed to acquire money, and the best way how I knew the best way I knew how to do that was to get a wealthy gentleman.
 
 [03:00:26] Art Bell:  
 A sugar daddy.
@@ -3954,15 +3972,21 @@ Go ahead.
 All right, hold on. Let me just get it on here. My neighbors are going to kill me, but whatever.
 
 [03:06:53] Art Bell:  
-No, that's that's all right. Hot talk 560. That's just low. My affiliate, I guess that's okay. Oh. Oh. Okay, if you can't identify that. Oh yeah, sure. That's Nyman. His name is Nyman,
+No, that's that's all right. Hot talk 560. That's just low. My affiliate, I guess that's okay. Oh. Oh.
 
-[03:07:17] Caller 33 (Scott):  
-And, uh,
+[03:07:11] Caller 33 (Scott):  
+Okay, if you can't identify that -
 
-[03:07:18] Art Bell:  
-Yeah, that's it. That's it, right?
+[03:07:11] Art Bell:  
+Oh yeah, sure. That's Nyman. His name is Nyman, and, uh -
 
 [03:07:18] Caller 33 (Scott):  
+Yeah, that's it.
+
+[03:07:19] Art Bell:  
+That's it, right?
+
+[03:07:20] Caller 33 (Scott):  
 Yeah. How do you spell that?
 
 [03:07:21] Art Bell:  
@@ -4347,7 +4371,13 @@ And when I was about two or three years old, I saw a very, very old gentleman wh
 Yeah.
 
 [03:16:44] Caller 37 (Don):  
-And he told me that I was immortal, and I asked my mom what that meant, and she told me that well, it means you're not going to die. And I said, well, she said, well, why? What did? Where did you hear that? And I pointed to the guy, and I said, well, he told me that I was. So she went over and talked to him, and you know, that's that that I don't know exactly what she said to him or anything, but I'm sure he's long gone. And there was another time I was walking around in a mall, and there was a girl there that obviously had the same condition that could she could see auras. Yes. And out of the blue, she just blurted out, "Hey, that guy's immortal," and she was pointing right at me, and I didn't even know who this was.
+And he told me that I was immortal, and I asked my mom what that meant, and she told me that well, it means you're not going to die. And I said, well, she said, well, why? What did? Where did you hear that? And I pointed to the guy, and I said, well, he told me that I was. So she went over and talked to him, and you know, that's that that I don't know exactly what she said to him or anything, but I'm sure he's long gone. And there was another time I was walking around in a mall, and there was a girl there that obviously had the same condition that could she could see auras.
+
+[03:17:21] Art Bell:  
+Yes.
+
+[03:17:21] Caller 37 (Don):  
+And out of the blue, she just blurted out, "Hey, that guy's immortal," and she was pointing right at me, and I didn't even know who this was.
 
 [03:17:27] Art Bell:  
 A mall immortal.

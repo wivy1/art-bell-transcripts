@@ -633,10 +633,10 @@ Hi. Where are you?
 Yeah, this is Mark, Collinsville, Illinois, on satellite.
 
 [00:58:44] Art Bell:  
-Yes, sir. Yes-
+Yes, sir.
 
 [00:58:46] Caller 2 (Mark):  
-George. What do you think about Richard Hoagland's work, and where do you think it's going to go? And you know, he came out with that four-hour tape at that conference in Ohio, and it seemed like it didn't go anywhere, and that was one hell of a tape.
+Yes, George. What do you think about Richard Hoagland's work, and where do you think it's going to go? And you know, he came out with that four-hour tape at that conference in Ohio, and it seemed like it didn't go anywhere, and that was one hell of a tape.
 
 [00:59:00] Art Bell:  
 It sure was, and it was one hell of an address in Ohio too. Familiar with Richard Hoagland's work at all, George?

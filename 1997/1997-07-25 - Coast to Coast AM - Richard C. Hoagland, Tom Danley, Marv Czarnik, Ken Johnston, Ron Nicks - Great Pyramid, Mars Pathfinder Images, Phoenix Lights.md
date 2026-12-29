@@ -1139,7 +1139,7 @@ All right, fine. Let's take this a piece at a time. We have Marv and Ken only fo
 Well, we've discussed the anomalies in the current NASA mission and the fact that there's only one or two explanations. Either we have gone brain dead at NASA at all levels, or there's something weird and funny going on in terms of policy and a dual agenda where we're being given weird data and strange explanations, which is covering something going on in the background that we are not privy to.
 
 [01:38:12] Art Bell:  
-All right. So put simply, then, the ten minute you gentlemen, agree is mostly impossible.
+All right. So put simply, then, the ten-minute miss, you gentlemen agree, is mostly impossible.
 
 [01:38:19] Ken Johnston:  
 I certainly do.

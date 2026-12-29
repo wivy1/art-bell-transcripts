@@ -101,13 +101,19 @@ This is my information, and I will share exactly politically what is important t
 Yeah, go on, Richard, go on.
 
 [00:16:02] Richard C. Hoagland:  
-Well, now that you have mentioned his name, this individual turns out to have a very, very important lineage out of Egypt. His father was a renowned Egyptologist. He goes to university in Europe. He then shows up in the United States in the 1960s. He becomes attached to the NASA program. Winds up being pivotal in the site selection of the landing sites on the moon and the landing sites of the unmanned spacecraft on Mars. He then leaves NASA and goes into the private university system. In fact, he's at Boston University, just down the hall from Robert Schoch. I understand. Sorry, I understand that he
+Well, now that you have mentioned his name, this individual turns out to have a very, very important lineage out of Egypt. His father was a renowned Egyptologist. He goes to university in Europe. He then shows up in the United States in the 1960s. He becomes attached to the NASA program. Winds up being pivotal in the site selection of the landing sites on the moon and the landing sites of the unmanned spacecraft on Mars. He then leaves NASA and goes into the private university system. In fact, he's at Boston University, just down the hall from Robert Schoch. He then form-
 
-[00:16:46] Robert Bauval:  
-Founded the remote sensing institute at Boston. Did yes, yes, he did.
+[00:16:44] Robert Bauval:  
+I understand. Sorry, I understand that he founded the remote sensing institute at Boston, didn’t he?
 
-[00:16:52] Richard C. Hoagland:  
-Right. Right. He then shows up in a 1987 expedition back to Egypt, ostensibly looking at the second solar boat pit with Apollo lunar NASA technology, and a couple of astronauts came with him. He then shows up the same individual as being placed in charge of opening the room at the end of the shaft leading out toward the southern sky and Sirius from the Queen's Chamber.
+[00:16:51] Richard C. Hoagland:  
+Yes, yes, he did.
+
+[00:16:52] Robert Bauval:  
+Right. Right.
+
+[00:16:53] Richard C. Hoagland:  
+He then shows up in a 1987 expedition back to Egypt, ostensibly looking at the second solar boat pit with Apollo lunar NASA technology, and a couple of astronauts came with him. He then shows up the same individual as being placed in charge of opening the room at the end of the shaft leading out toward the southern sky and Sirius from the Queen's Chamber.
 
 [00:17:24] Robert Bauval:  
 You are absolutely right, and this is where we were stunned in that this statement was made in the Egyptian press in March of this year by Dr. Zahi Hawass himself, who, as I understand, is a very, very good and personal friend of Dr. Farouk El-Baz.

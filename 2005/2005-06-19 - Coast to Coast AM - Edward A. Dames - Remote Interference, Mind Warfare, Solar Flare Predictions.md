@@ -2311,7 +2311,7 @@ Oh yes, very enthusiastic.
 From it, and I can understand that enthusiasm. I really can.
 
 [02:11:09] Edward A. Dames:  
-Especially when they win money, a lot of
+Especially when they win money, a lot of money.
 
 [02:11:11] Art Bell:  
 Lot and a lot of money. No question about it. Sure, I could. So, if anybody did it, I'm sure they're just a absolute believer right now, aren't they?

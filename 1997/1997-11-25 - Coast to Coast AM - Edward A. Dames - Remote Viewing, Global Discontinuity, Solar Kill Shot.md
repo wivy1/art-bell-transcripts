@@ -860,7 +860,7 @@ In terms of mind over matter, man-machine interfaces, they have statistically va
 All right. Right now we're having a big go round, as you well know, with Iraq again. Looks like I'm making a prediction that in 7 to 10 days we will we're actually going to be back at war. I think that the Iraqis are not going to allow these 60 plus sites to be looked at. We're going to intentionally provoke a confrontation by going straight to those sites, and the we're going to then get kicked out again, or we're going to leave, and then the bombs will fall once again on Iraq. Now, the late news tonight is that that by William Cohen, our defense secretary, Saddam Hussein has been able to get together enough chemical and biological stuff to kill every man, woman, and child on the entire face of the earth. Now, it seems to me the location of that stuff would be a good target for you.
 
 [01:10:23] Edward A. Dames:  
-Well, we did this for the United Nations, as you know, in
+Well, we did this for the United Nations, as you know, in 1991.
 
 [01:10:30] Art Bell:  
 Yes.
@@ -1562,7 +1562,13 @@ Well, what I've said before was predicated upon the weather, the immense, and th
 You mean cyclone or do you mean tornado?
 
 [02:16:25] Edward A. Dames:  
-I mean tornado. Tornado. Yes.
+I mean tornado.
+
+[02:16:26] Art Bell:  
+Tornado.
+
+[02:16:27] Edward A. Dames:  
+Yes.
 
 [02:16:29] Art Bell:  
 Okay. Great.
@@ -2033,10 +2039,10 @@ I had considered that, Art, and I think that it's possible. I think that the eve
 Right, but it could have been. I'm not sure. Yeah, but the timing of that is referenced against the warning shot, isn't it, or is it?
 
 [02:49:04] Edward A. Dames:  
-Yes, it is. We think we're pretty sure that December is a ballpark figure for a precursor. We've got indicators that December is as early as December next month.
+Yes, it is. We think we're pretty sure that December is a ballpark figure for a precursor. We've got indicators that December is as early as December next month. Actually-
 
-[02:49:20] Art Bell:  
-Actually, you gonna be flying to your new location, Ed?
+[02:49:21] Art Bell:  
+You gonna be flying to your new location, Ed?
 
 [02:49:25] Edward A. Dames:  
 Yes.

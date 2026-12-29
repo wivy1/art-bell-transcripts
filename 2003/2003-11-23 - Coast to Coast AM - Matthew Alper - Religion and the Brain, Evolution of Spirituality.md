@@ -1252,13 +1252,19 @@ Because that's not the only grounds and shouldn't be the only grounds for why we
 But your fear as an atheist would be a even a healthy one because you would fear losing your life to a lethal injection.
 
 [01:52:08] Matthew Alper:  
-Exactly something. So a on the most simple level I would fear punishment from my peers, and then on a you know let's say deeper level or not even on an equally scientific level one could just apply the rule that sort of what hormonally all
+Exactly something. So a on the most simple level I would fear punishment from my peers, and then on a you know let's say deeper level or not even on an equally scientific level one could just apply the rule that sort of if we hormonally all do unto others-
 
-[01:52:28] Art Bell:  
-Do unto others that life is sacred.
+[01:52:25] Art Bell:  
+What? What the- Wait, wait, wait a minute. Whoa, that life is sacred?
 
 [01:52:29] Matthew Alper:  
-No, no, no, no, nothing like life is sacred. No, huh? My the rules that protect my neighbor from me protect me from all my neighbors. So it's like signing a mutual contract. I agree. I, Matthew Alper, agree not to harm my neighbor, regardless of my beliefs in heaven and hell, because by not doing so, they all sign the same contract, and I don't have to worry about where I'm only one person. You know, the 4 million other people that live in Brooklyn are going to start banging on my doors. Instead, I signed a social compact contract with my neighbors.
+No, no, no, no, nothing like life is sacred. Just simply-
+
+[01:52:31] Art Bell:  
+No, huh?
+
+[01:52:33] Matthew Alper:  
+My- the rules that protect my neighbor from me protect me from all my neighbors. So it's like signing a mutual contract. I agree. I, Matthew Alper, agree not to harm my neighbor, regardless of my beliefs in heaven and hell, because by not doing so, they all sign the same contract, and I don't have to worry about where I'm only one person. You know, the 4 million other people that live in Brooklyn are going to start banging on my doors. Instead, I signed a social compact contract with my neighbors.
 
 [01:53:06] Art Bell:  
 You want to? You want to? Hey, you want to test that out? Let's give out your address on the air.
@@ -1288,7 +1294,13 @@ Well, it doesn't help with dating. I can tell you that.
 I'll bet it doesn't.
 
 [01:54:58] Matthew Alper:  
-Ah. So what do you do again? I write. What do you write? Well, it's a philosophy cognitive science book. Oh yeah, about what? Huh.
+Ah. So what do you do again? I write. What do you write? Well, it's a philosophy cognitive science book. Oh yeah, about what?
+
+[01:55:05] Art Bell:  
+Uh-huh.
+
+[01:55:06] Matthew Alper:  
+No, but-
 
 [01:55:07] Art Bell:  
 It's downhill right from there.
@@ -1330,7 +1342,25 @@ No, I wasn't even rebelling. I if anything, I was just very curious, and I wante
 Do you honestly believe, Matthew, that you've given your nemesis, the paranormal, a fair study before rejecting it?
 
 [01:57:26] Matthew Alper:  
-Well, it was one of the first things I did study. I would think so. It was a curiosity in me as a kid. It's like, wow, is it possible that like you know we can read each other's minds or I can levitate things? Yes. This was the most immediate fascination because it didn't even entail needing God to help me. I might have had powers built within me to do these wonderful magical things, and as I explored them, I just found that not one of them held through, and I never saw one validated case of someone who could do any of these things. Now, I wanted to point out, like before, you brought up this, you know, people who claim that there are experiments done that suggest that people have been healed from those who, you know, as an example of, let's say, a paranormal force.
+Well, it was one of the first things I did study.
+
+[01:57:27] Art Bell:  
+I would think so.
+
+[01:57:28] Matthew Alper:  
+It was a curiosity in me as a kid. It's like, wow, is it possible that like,
+
+[01:57:32] Art Bell:  
+Yes.
+
+[01:57:32] Matthew Alper:  
+You know, we can read each other's minds or I can levitate things?
+
+[01:57:35] Art Bell:  
+Yes.
+
+[01:57:35] Matthew Alper:  
+This was the most immediate fascination because it didn't even entail needing God to help me. I might have had powers built within me to do these wonderful magical things, and as I explored them, I just found that not one of them held through, and I never saw one validated case of someone who could do any of these things. Now, I wanted to point out, like before, you brought up this, you know, people who claim that there are experiments done that suggest that people have been healed from those who, you know, as an example of, let's say, a paranormal force.
 
 [01:58:07] Art Bell:  
 I'm telling you, there have been studies,

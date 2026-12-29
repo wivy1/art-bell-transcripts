@@ -1267,7 +1267,13 @@ That's right. Yes. Yes.
 It's a fallacy to think that mixing of this kind has not been going on throughout the entire history of human evolution.
 
 [02:15:10] Art Bell:  
-Is it not genetically actually advantageous to have a very dissimilar mixture occur? Isn't the offspring frequently of these dissimilar mixtures advantaged in some manner because of the dissimilar nature of the genetic makeup? Is that true?
+Is it not genetically actually advantageous to have a very dissimilar mixture occur? Isn't the offspring frequently of these dissimilar mixtures advantaged in some manner because of the dissimilar nature of the genetic makeup?
+
+[02:15:31] Bryan Sykes:  
+Mm. Um-
+
+[02:15:32] Art Bell:  
+Is that true? Is that true?
 
 [02:15:34] Bryan Sykes:  
 Well, it's. We're sort of going back to getting into dangerous territory here. I mean, because-

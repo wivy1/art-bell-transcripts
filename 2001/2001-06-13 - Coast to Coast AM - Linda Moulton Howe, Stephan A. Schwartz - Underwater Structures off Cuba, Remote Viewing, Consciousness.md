@@ -738,7 +738,13 @@ It would. In fact, I'll tell you an experiment you could do with your listeners.
 Oh.
 
 [01:19:27] Stephan A. Schwartz:  
-And I'd be interested in. You could. I mean, we'd have to work out how the details of it would go, but it would be possible to have people remote. Let me step back up a little bit. We know that we are going to see film of this in time. Yes. The Geographic, I'm sure Bob Ballard is involved with this. We will be seeing footage in due course of this.
+And I'd be interested in. You could. I mean, we'd have to work out how the details of it would go, but it would be possible to have people remote. Let me step back up a little bit. We know that we are going to see film of this in time.
+
+[01:19:43] Art Bell:  
+Yes.
+
+[01:19:43] Stephan A. Schwartz:  
+I mean, the Geographic, I'm sure Bob Ballard is involved with this. We will be seeing footage in due course of this.
 
 [01:19:51] Art Bell:  
 That's right.
@@ -888,7 +894,13 @@ Not a clue.
 You could everything we know about psychic functioning, you could write on the back of an envelope.
 
 [01:33:43] Art Bell:  
-It's real. You could write that. Yes. You just wouldn't. All right.
+It's real. You could write that.
+
+[01:33:47] Stephan A. Schwartz:  
+Yes.
+
+[01:33:47] Art Bell:  
+You just wouldn't. All right.
 
 [01:33:48] Stephan A. Schwartz:  
 You can use it. You can do things with it. I'm at the IRVA conference. I'm going to talk about very specific things in Egypt. We were focused on. We were not interested so much in the Pharaonic period as the Ptolemaic period, from Alexander the Great to Cleopatra.
@@ -990,10 +1002,22 @@ What?
 Later on, we found that in fact there had been a prison there, and that children were at one point prisoners and that they were tortured. This all came out of straight archaeological, historical stuff, but at the time we didn't know anything about that. So I think that there is a linkage there, but we don't really know very much about it.
 
 [01:44:12] Art Bell:  
-Well, one more left field question. And
+Well, one more left field question.
 
 [01:44:16] Stephan A. Schwartz:  
-Then I, this is my, I gotta go because I know you're gonna keep me up all night. I'm not gonna get any sleep.
+And then I, this is my, I gotta go because
+
+[01:44:18] Art Bell:  
+I know.
+
+[01:44:18] Stephan A. Schwartz:  
+You're gonna keep me up all night.
+
+[01:44:20] Art Bell:  
+I know.
+
+[01:44:20] Stephan A. Schwartz:  
+I'm not gonna get any sleep.
 
 [01:44:21] Art Bell:  
 Have you? I know. Well, your plane leaves really soon now.
@@ -2518,7 +2542,13 @@ Right, the way it looked, the appearance.
 You saw something. I appreciate your call. Thank you. I suppose, as I said, the shadow people would need a way to get around. I just don't know what to do with this topic. You know, we've heard from Ed Dames. We've heard from others. Ed says they are shadows of ghosts. Their reports won't quit. The story won't quit. More and more people are seeing these things. I have no idea what other than to continue to monitor the situation, and I suppose be the focal point for these reports. I don't know what else to do. First-time caller line. You're on the air. Hello.
 
 [03:02:49] Caller 16 (Mike):  
-Hi. Hi. Mike.
+Hi.
+
+[03:02:49] Art Bell:  
+Hi.
+
+[03:02:50] Caller 16 (Mike):  
+Mike.
 
 [03:02:50] Art Bell:  
 Hi, Mike. Where are you?
@@ -2671,10 +2701,10 @@ So I would think that there'd be some degree of preservation, actually, as compa
 I see. Yeah, so I'm really excited to see this and see what happens and actually compare the remote viewings to the actual viewings.
 
 [03:09:37] Art Bell:  
-All right. Well, I think we're going to do that. I think we're going to have a great remote viewing experiment. It is ideal. He was certainly correct about that. He was a fascinating guest. We're going to have him back July 6th. At any rate, I like the idea of a mass experiment. Would you all like to participate in that? There's only one way I can think that we can do it. I'll tell you what. Let me hold this for tomorrow night earlier in the show, and let me think a little more about it and make an announcement. But I think I know how we can do it. First-time caller line, you're on the air.
+All right. Well, I think we're going to do that. I think we're going to have a great remote viewing experiment. It is ideal. He was certainly correct about that. He was a fascinating guest. We're going to have him back July 6th. At any rate, I like the idea of a mass experiment. Would you all like to participate in that? There's only one way I can think that we can do it. I'll tell you what. Let me hold this for tomorrow night earlier in the show, and let me think a little more about it and make an announcement. But I think I know how we can do it. First-time caller line, you're on the air. Hi.
 
 [03:10:11] Caller 20:  
-Hi. Hi, Mr. Bell.
+Hi, Mr. Bell.
 
 [03:10:12] Art Bell:  
 Yes, sir.

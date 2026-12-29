@@ -44,10 +44,10 @@ There will.
 All right, I've got an email that I want to read you that I thought was creepy, so I'm going to read it to you, and then I'm going to get your reaction. A "Dear Mr. Bell, I've just heard much of your interview with Kathleen Keating on streaming audio, and write to take the pressure off that poor goof from the UN, who she has quite incorrectly identified as the Antichrist. And writing you isn't the only thing I'm doing. You'll notice that her website is still inoperable. You see, the fact is, I am the Antichrist. I'd like to call into one of your programs, but frankly, I'm just too busy. It's always like this when I'm on this side of the Atlantic. There is an invisible cocoon blocking rational thought that is stretched around this part of the world, and arguably Texas Christian University in particular. And thank God for that. Facts just do not penetrate this far into what I like to call my personal territory. In Europe and other places closer to ground zero, the Mount Wailing Wall, Jerusalem, whatever you want to call it, scholarship is more. How should I say it? Exacting. Thus, many people over there know a few things that I'd like to take the time to bring you up to speed on. Please feel free to check my facts. Just because I am the Antichrist doesn't mean that I'm infallible. After all, I'm stuck in this really clumsy older body, and sometimes life is a struggle. I don't recall things as well as I used to. So, when the Jews were looking for a Messiah, they really didn't believe one would ever arrive. A phrase current at the time was, 'When the Messiah comes,' by which was not meant that the Messiah would be engaging in a sexual act, but rather he might arrive. The oddsmakers throughout the whole proposition find the whole proposition rather sketchy. Your equivalent today is the second coming of Christ Almighty, which means the same thing, and nobody is too mussed up about it. And this time, the Messiah might very well be a woman. Last time, this honor went to Issa Maria, but I digress. The Messiah was to have four qualities. The person so honored was to be the perfect embodiment of the qualities, male and female, and also completely spiritual and physical as well. The glyph by which one speaks of this, then though over here not so much now, was a cross. So we have four quadrants defined by this cross, and each of the quadrants we write a Hebrew letter, which stood for one of the four qualities. It traditionally rendered Yahshua, I believe, or Greek Jesus. It is a title, not a name. It is to be earned, not bestowed at birth. So, in Luke, the instructions for naming this lad read that you will call his name Emmanuel. When the kid gets here, because he's got a hell of a shot at this whole Messiah thing. So the child who arrives not by virgin birth, as any Christian in Lebanon, among other places, will tell you, is first destined to be a man. And he is given the name Isa, which is a diminutive of Isaiah, which means God is salvation. In Greek, of course, the name is Emmanuel. Now I regret to say that Kathleen Keating sounds a bit like cheating, doesn't it? Did not demonstrate too much of her research skills in your program. Indeed, one thought that her best efforts were to consult some Christian in Oklahoma with an address to an institute that's really the back of a privy door. I know the place because I provide the funding, and there's more. Oh yes, really. Keating says the Antichrist drives up in a Beamer. I don't like Beemers. Tommell's right. They're like most European cars, designed and built by people who would rather hike. Here's where Miss Keating, oops, Keating really gets caught out in this business of discrimination. So a multi-level marketer shows up driving a Beamer, and I'd have thought this was a blatant attempt to impress her. And he says something like, 'How'd you like your life to go a lot better, or could you use another $100 a day or whatever?' And she's so paranoid about the antichrist, she doesn't even make eye contact. I categorically deny, for your information, and by the way, that I have been stalking her. Well, any salesman will tell you, and I've trained a few of them. How about that Billy Graham? That if the mark won't even look at you, you're wasting your time. So by the time the salesman gets in his car, quiet doors with beamers, and slides off down the block, she thinks he's disappeared. Oh, my back. Anyway, I don't know, Miss Keating, and will read her even less now that I've heard her. As I say, I'm pretty busy up here in North Vancouver, Canada. I help out now and again because the Christians don't see that you have to spout back what they believe based on not much before they do help. I know a woman whose children were both abused by her husband. When this was discovered, the woman took the kids and ran. Members of the church conducted an exorcism of her as she was possessed by George. I love this country. And did you hear what kind of abuse I got just for lightening the weather load on New York City last week? Nothing but vituperation. I guess they were just desperate to close the airports. Oh well, what's an antichrist to do? I enjoy your show. The one with Ms. Keating reminds me that I've got to get to. I've got to get a TV again. There are all those evangelists on Sunday, and I could use a good laugh as well as the next guy. Warmest, the Antichrist." What do you think, Kathleen?
 
 [00:10:05] Kathleen A. Keating:  
-He didn't even have the courage to put his name on that diatribe. That wonderful piece of fiction and blasphemy all rolled into one.
+He didn't even have the courage to put his name on that diatribe. That wonderful piece of fiction and blasphemy all rolled into one. My.
 
-[00:10:15] Art Bell:  
-My, how you might react to it about that way.
+[00:10:17] Art Bell:  
+Thought you might react to it about that way.
 
 [00:10:19] Kathleen A. Keating:  
 He must have stayed up late.
@@ -197,7 +197,7 @@ Yeah.
 Yes. Well.
 
 [00:27:53] Caller 2:  
-Well, I'd like to bring you back to your. You're talking about the Mir project there.
+Well, I'd like to bring you back to your. You're talking about the Mir project there, the- coming down.
 
 [00:27:57] Art Bell:  
 Oh, the Mir project. Yes, with the fungus.
@@ -2033,7 +2033,13 @@ Okay. Is this Art?
 Yes, it is. Go.
 
 [01:46:10] Caller 20:  
-Oh, okay. I'm sorry. Okay, I wanted to address your show that you had last night with Richard there. Yeah. I have been on the road for a couple days here, and I haven't had a chance to look at my computer. But I was wondering, he was saying that the soil composition of Mars was highly silicate.
+Oh, okay. I'm sorry. Okay, I wanted to address your show that you had last night with Richard there.
+
+[01:46:17] Art Bell:  
+Yes.
+
+[01:46:20] Caller 20:  
+I have been on the road for a couple days here, and I haven't had a chance to look at my computer. But I was wondering, he was saying that the soil composition of Mars was highly silicate.
 
 [01:46:33] Art Bell:  
 Yes.
@@ -2159,7 +2165,7 @@ Probably the first word it said was Armani.
 Let me write that down. Wow, this is really. Anyway, I really consider this a privilege even talking to you.
 
 [01:53:18] Art Bell:  
-Well, it's very much talking to you. I'm a little worried for you.
+Well, it's a privilege talking to you. I'm a little worried for you.
 
 [01:53:20] Caller 21 (Linda):  
 I also wanted to ask you if Kathleen Keating had any type of advice, you know how you'd handle this if I did find maybe something in his hairline when I babysat him or you know-
@@ -2627,7 +2633,13 @@ And has been since about age four or five.
 Do all of you remember this abduction?
 
 [02:13:55] Caller 27:  
-You know what? I don't remember all the details. I've woke up with the sleep paralysis kind of thing. Yeah. I'm positive somebody's there, but paralyzed so much that I'm blinded. I can't even open my eyes. And-
+You know what? I don't remember all the details. I've woke up with the sleep paralysis
+
+[02:14:00] Art Bell:  
+Yeah.
+
+[02:14:00] Caller 27:  
+kind of thing. I'm positive somebody's there, but paralyzed so much that I'm blinded. I can't even open my eyes. And-
 
 [02:14:09] Art Bell:  
 Well, why do you think that she was abducted as well?
@@ -3020,10 +3032,16 @@ Sure.
 The road stretching out ahead of me. The sky was bright and pink. There are no lampposts, no road lights on this road, but it was pretty bright out. And the flakes were big. It was coming towards me. It's like one of those nights where you drive slow because you're, you know,
 
 [02:27:29] Art Bell:  
-Because you're afraid of dying.
+Because you're afraid of dying, actually.
 
 [02:27:30] Caller 30:  
-Drive off the road, basically. That's right. No other cars on the road, and I was actually driving along slowly, kind of enjoying myself with the serenity of the whole atmosphere. And I had my window open. It wasn't terribly cold. And on the other side of the median, on the other side of the road where traffic should be heading in the opposite direction, right. All of a sudden, what appeared pacing me on the other side of the road were what seemed to be very bright white headlights that were pacing me at the exact same speed.
+Drive off the road, basically.
+
+[02:27:32] Art Bell:  
+Yeah, that's right.
+
+[02:27:33] Caller 30:  
+No other cars on the road, and I was actually driving along slowly, kind of enjoying myself with the serenity of the whole atmosphere. And I had my window open. It wasn't terribly cold. And on the other side of the median, on the other side of the road where traffic should be heading in the opposite direction, right. All of a sudden, what appeared pacing me on the other side of the road were what seemed to be very bright white headlights that were pacing me at the exact same speed.
 
 [02:28:06] Art Bell:  
 You mean to say, going in the same direction, same speed?
@@ -3236,7 +3254,7 @@ They asked me to recite the number I needed. I did. They confirmed it with a voi
 That's absolutely remarkable. What time of day? In fact, what day is it over there?
 
 [02:39:28] Caller 31:  
-Today is Wednesday afternoon. Correct. It's Thursday afternoon.
+Today is Wednesday af- or, correction, it's Thursday afternoon.
 
 [02:39:35] Art Bell:  
 Thursday afternoon.
@@ -3395,10 +3413,10 @@ Just little guns.
 Nine millimeters.
 
 [02:44:12] Art Bell:  
-Nine? Oh my god! Just a sweet little Delaware girl.
+Nine? Oh my god! Just a sweet little Delaware girl. Yeah.
 
 [02:44:18] Caller 32:  
-Yeah. So, you know, I understand, especially because I was a teen that when I was very, we're talking like eighth grade.
+So, you know, I understand, especially because I was a teen that when I was very, we're talking like eighth grade.
 
 [02:44:26] Art Bell:  
 Yes.

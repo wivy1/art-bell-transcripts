@@ -2052,7 +2052,7 @@ The one I use for me. We're going to have a lot of layoffs because the Asians ar
 In other words, imports are going to go through the roof.
 
 [02:05:58] Ed Dames:  
-That's right. And there's a lot and a lot of layoffs. So we get the- let's, let's use you as an example. Let's say that Chancellor Broadcasting says, "Art, need to lay you off." And all of a sudden, the payments on your hot tub or whatever can't be made. So what do you do? You go and you hate to do it, but you have to cash in that CD of yours early. Take the hit. You come out with a cash to pay your bills.
+That's right. And there's a lot and a lot of layoffs. So we get the- let's, let's use you as an example. Let's say that Chancellor Broadcasting says, "Art, need to lay you off." And all of a sudden, the payments on your hot tub or whatever can't be made. So what do you do? You go and you hate to do it, but you have to cash in that CD of yours early. Take the hit. You come out with the cash to pay your bills, right?
 
 [02:06:29] Art Bell:  
 Not my hot tub, Ed.

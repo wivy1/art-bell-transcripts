@@ -1766,10 +1766,10 @@ Yeah, I think there's a high probability, very, very high probability, that it w
 So all you got to do is think Google.
 
 [01:55:21] David Darling:  
-Think Google, right? Yes, exactly. That's where they're going. That's why their stock's flying so high.
+Think Google, right? Yes, exactly. That's where they're going. That's why their stock's flying so high. Yeah.
 
 [01:55:29] Art Bell:  
-You could ask three questions of an extraterrestrial, this is one of those pre-programmed questions. What would they be? That's really intriguing. If you could ask three questions and only three, what would you ask?
+If you could ask three questions of an extraterrestrial, this is one of those pre-programmed questions. What would they be? That's really intriguing. If you could ask three questions and only three, what would you ask?
 
 [01:55:45] David Darling:  
 Personally, the first one would probably be: Is time travel possible? Because that's always been something that you know is fascinating.

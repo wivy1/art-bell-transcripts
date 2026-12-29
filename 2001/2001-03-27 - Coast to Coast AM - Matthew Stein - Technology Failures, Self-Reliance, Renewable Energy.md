@@ -1031,7 +1031,13 @@ Well, you're in the business.
 Yeah, but-
 
 [01:22:31] Matthew Stein:  
-Most people aren't in that, and so most people, for a much more modest investment, a couple thousand dollars to start, they could do a small, mini system to give them very basic backup energy in the event of a power outage. Sure. And perhaps they could go to like add another, go to $10,000 and make something that could really start providing more of a level of comfort in the event that things go down. And one of the nice things about these renewable energy systems is they're kind of tinker toy systems. You can add modular blocks as time goes on. It's not like well, I put this money into the small thing, so it's wasted. It's like no, you add on. You can add on as you have the time and the money, and then you can add more to your system.
+Most people aren't in that, and so most people, for a much more modest investment, a couple thousand dollars to start, they could do a small, mini system to give them very basic backup energy in the event of a power outage.
+
+[01:22:46] Art Bell:  
+Sure.
+
+[01:22:46] Matthew Stein:  
+And perhaps they could go to like add another, go to $10,000 and make something that could really start providing more of a level of comfort in the event that things go down. And one of the nice things about these renewable energy systems is they're kind of tinker toy systems. You can add modular blocks as time goes on. It's not like well, I put this money into the small thing, so it's wasted. It's like no, you add on. You can add on as you have the time and the money, and then you can add more to your system.
 
 [01:23:17] Art Bell:  
 What about food? Does your book contemplate the need for food?
@@ -1151,7 +1157,13 @@ You know, the outer layer is no good, and the dead wood on the inside is no good
 Right.
 
 [01:39:13] Matthew Stein:  
-But if you strip the green layer off and try not to do the whole way around the tree, so you kill the tree, then you can cut it into strips and kind of boil it like spaghetti. You can pound it into a flour and use it to make bread. Yeah. So it is something. I mean, you could live for months on the stuff if you had to. I'm not saying it would be much fun. I'm not saying it would be a whole and a balanced diet.
+But if you strip the green layer off and try not to do the whole way around the tree, so you kill the tree, then you can cut it into strips and kind of boil it like spaghetti. You can pound it into a flour and-
+
+[01:39:24] Art Bell:  
+Really?
+
+[01:39:24] Matthew Stein:  
+And use it to make bread. Yeah. So it is something. I mean, you could live for months on the stuff if you had to. I'm not saying it would be much fun. I'm not saying it would be a whole and a balanced diet.
 
 [01:39:34] Art Bell:  
 What does it taste like? Chicken? I'm serious. What does it taste like? I'm joking, but I'm serious too.

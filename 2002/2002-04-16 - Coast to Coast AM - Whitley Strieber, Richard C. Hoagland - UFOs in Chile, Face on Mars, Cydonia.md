@@ -416,7 +416,7 @@ Well, I think though that it might be that there that the spiritual gains and ga
 Oh,
 
 [00:33:31] Whitley Strieber:  
-Perhaps there's a lot of
+Perhaps there's a lot of ideology.
 
 [00:33:33] Art Bell:  
 We might turn our backs on that.
@@ -2819,7 +2819,13 @@ The Hyperdimensional 101 paper, and toward the end of that paper, if you want to
 But they were, you know, their technology high tech. I agree with you, but I think high tech in the sense of the pyramids at Giza, high tech in the sense of the Coral Castle, high tech in a sense that we don't yet understand, or at least the majority of us.
 
 [03:07:51] Richard C. Hoagland:  
-Well, when I say high tech, that's exactly what I mean. I don't mean you know current technology. I'm talking about really high tech.
+Well, when I say high tech, that's exactly what I mean. I don't mean you know current technology.
+
+[03:07:56] Art Bell:  
+Right.
+
+[03:07:56] Richard C. Hoagland:  
+I'm talking about really high tech.
 
 [03:07:59] Art Bell:  
 A new application of

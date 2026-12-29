@@ -678,10 +678,10 @@ All right, it's a good question. Where are you, by the way?
 California.
 
 [01:12:53] Art Bell:  
-California. All right. Wait,
+California. All right.
 
 [01:12:54] John Anthony West:  
-Hold on a minute. Secrets of the Great Pyramid, Peter Tompkins' book.
+Wait, hold on a minute. Secrets of the Great Pyramid, Peter Tompkins' book?
 
 [01:12:58] Caller 4:  
 Yes.

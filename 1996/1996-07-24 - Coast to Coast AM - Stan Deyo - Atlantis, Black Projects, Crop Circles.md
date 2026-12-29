@@ -176,7 +176,13 @@ Well, it's good day, good afternoon, 2:38 Thursday afternoon, Australia, Articho
 Oh, Stan Deyo, Stan, the man. I'm just fine. How are you, Stan?
 
 [00:24:13] Stan Deyo:  
-Well, I'm frustrated trying to get your thing over the internet here on my computer. Your program and it keeps dropping out for some reason on WOAI. Oh. And so I only hear sporadic little bursts of it and it's gone. What are you talking about tonight?
+Well, I'm frustrated trying to get your thing over the internet here on my computer. Your program and it keeps dropping out for some reason on WOAI.
+
+[00:24:21] Art Bell:  
+Oh.
+
+[00:24:22] Stan Deyo:  
+And so I only hear sporadic little bursts of it and it's gone. What are you talking about tonight?
 
 [00:24:28] Art Bell:  
 Oh well, all kinds of things. You know, flight eight hundred, of course, is big news back here, and they just recovered the black boxes. So that's big news. Yeah. Well, I don't know. We're talking about all kinds of things, Stan. What's on your mind? What's going on down there?
@@ -233,7 +239,13 @@ Oh, hey, I was talking to Cousteau’s people on board the Alcyone with the Capt
 Well, that's right. Yes, I recall. So, but now things well, I won't say they're calm, but they're calmer. So, is there a real chance you might get over there?
 
 [00:27:50] Stan Deyo:  
-Well, we're certainly trying to push it that way. Raising, if we do it with Cousteau’s people, they reckon it'll take $3 million a week to support the diving crew and take them back to Europe. You know, on a five-day rotation. Wow. We'd have to dredge some areas to do that. The underwater one's very expensive, but failing that, if we can just get you know the official ruling bodies of at least Saudi Arabia to say, yeah, look, we'll give you you know a king's ex to come in here and talk about these things, even though they're kind of threatening our religion or whatever, and come on in and we'll carry you around. We did get close a couple years back to getting the ruling family there to sponsor us in, but it kind of fell in the heat for some reason, and we haven't renewed it until this year. So we're trying.
+Well, we're certainly trying to push it that way. Raising, if we do it with Cousteau’s people, they reckon it'll take $3 million a week to support the diving crew and take them back to Europe. You know, on a five-day rotation.
+
+[00:28:02] Art Bell:  
+Wow.
+
+[00:28:02] Stan Deyo:  
+We'd have to dredge some areas to do that. The underwater one's very expensive, but failing that, if we can just get you know the official ruling bodies of at least Saudi Arabia to say, yeah, look, we'll give you you know a king's ex to come in here and talk about these things, even though they're kind of threatening our religion or whatever, and come on in and we'll carry you around. We did get close a couple years back to getting the ruling family there to sponsor us in, but it kind of fell in the heat for some reason, and we haven't renewed it until this year. So we're trying.
 
 [00:28:35] Art Bell:  
 All right. Well, keep us updated on that. And Stan, what do you note thermally? Where are the hot spots? Stan looks at naval satellite imagery, thermal imagery of the ocean and the Earth, and with it predicts earthquakes. So what's going on?

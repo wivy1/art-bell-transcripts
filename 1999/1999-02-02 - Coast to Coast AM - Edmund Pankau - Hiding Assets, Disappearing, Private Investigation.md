@@ -344,10 +344,16 @@ To keep the government's fungus alive? No, no, God, no. We wouldn't want to do t
 You wouldn't.
 
 [00:30:46] Caller 5:  
-What we're basically working on with growers is to have a preventative of how they can grow their product.
+What we're basically working on with growers is to have a preventative of how they can grow their product without having to worry.
 
 [00:30:54] Art Bell:  
-Why not? Why not? I understand. So, so then, why not create something that kills what the government puts out there to kill the pot?
+Why not? Why not?
+
+[00:30:55] Caller 5:  
+Hello?
+
+[00:30:55] Art Bell:  
+I understand. So, so then, why not create something that kills what the government puts out there to kill the pot?
 
 [00:31:01] Caller 5:  
 You just might be opening Pandora's box there, pal.

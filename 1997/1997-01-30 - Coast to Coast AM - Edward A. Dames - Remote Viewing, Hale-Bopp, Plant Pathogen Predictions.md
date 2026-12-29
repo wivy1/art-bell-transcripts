@@ -1525,7 +1525,7 @@ I've had those like for 25 years, and I thought when Halley's Comet was coming t
 I think that if we're connected enough, if we're if we're connected spiritually, we'll be able to know what where sanctuary is, whether it's something we have to do or someplace we have to go. In my case and my family's case, and for my family, it's a place where we have to go. And for other people, it's a different place.
 
 [02:10:40] Art Bell:  
-Is there individual a predestination or predetermination, or can we individually make choices that will affect our own personal futures, irrespective of what's coming? The big one here.
+Is there individual, uh, predestination or, uh, predetermination, or can we individually make choices that will affect our own personal futures, irrespective of what's coming? The big one here.
 
 [02:10:56] Ed Dames:  
 At any given point, you can affect your personal decisions can affect the future. But remember that lots of doors close on you all the time. So begin at any given point in your life, your options dwindle.

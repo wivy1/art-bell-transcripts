@@ -1060,11 +1060,14 @@ Mm-hmm. That's good.
 [01:36:42] Katia Romanoff:  
 Have you had an out-of-body experience, Lauri?
 
-[01:36:45] Art Bell:  
-I don't know. I'm not Lauri.
+[01:36:45] Lauri Quinn Loewenberg:  
+I don't know. Nothing-
 
-[01:36:47] Lauri Quinn Loewenberg:  
-My mother used to.
+[01:36:46] Art Bell:  
+I'm not Larry. I-
+
+[01:36:46] Lauri Quinn Loewenberg:  
+I haven't. No, my mother used to.
 
 [01:36:49] Art Bell:  
 Oh, did you say Lauri?
@@ -1073,10 +1076,16 @@ Oh, did you say Lauri?
 Lauri, yeah, I was talking to Lauri.
 
 [01:36:53] Art Bell:  
-Lauri, all right.
+Lauri, okay. All right.
 
 [01:36:53] Katia Romanoff:  
-I know you're not Lauri. Never mind. Ourself. What about you, Art? Have you had out-of-body experiences?
+I know you're not Larry.
+
+[01:36:54] Lauri Quinn Loewenberg:  
+Never mind. We're talking amongst ourselves.
+
+[01:36:57] Katia Romanoff:  
+What about you, Art? Have you had out-of-body experiences?
 
 [01:36:59] Art Bell:  
 Yeah, one.
@@ -1085,10 +1094,10 @@ Yeah, one.
 One?
 
 [01:37:01] Art Bell:  
-Yes.
+One.
 
 [01:37:01] Katia Romanoff:  
-Yeah, I had half of one.
+Yes. Yeah, I had half of one.
 
 [01:37:03] Art Bell:  
 One really serious, fast one. And it's funny. You should mention Paris because I was staying at a hotel on vacation, exactly two blocks from the Eiffel Tower, and it happened without any warning, any of this paralyzed feeling that most people have and report and all the rest of that. In one second flat, in an instant, faster than you could measure, I was up above Paris, for just a split second in this total ecstasy, and I knew damn well it was no dream. I've had dreams all my life, no dream, folks. Guarantee you. And then, I was so shocked, and pleasantly surprised, that I went smacking right back into my body, and it was that fast. It was just an utter complete shock to me. So that was my one.
@@ -1277,9 +1286,6 @@ All right.
 In the Buffalo, New York area, you can find us in the Artvoice. In Greenville, South Carolina, you can find us in Creative Loafing. In Memphis, you can find us in the Memphis Flyer.
 
 [01:43:11] Art Bell:  
-Mm-hmm.
-
-[01:43:11] Katia Romanoff:  
 Mm-hmm.
 
 [01:43:11] Lauri Quinn Loewenberg:  
@@ -2611,8 +2617,11 @@ We've got a link on our site for you right now.
 [02:52:39] Katia Romanoff:  
 Oh, how nice!
 
+[02:52:41] Art Bell:  
+Uh, so-
+
 [02:52:41] Katia Romanoff:  
-So, what's your website, Art?
+What's your website, Art?
 
 [02:52:43] Art Bell:  
 Oh, it's really complicated. `www.artbell.com`.

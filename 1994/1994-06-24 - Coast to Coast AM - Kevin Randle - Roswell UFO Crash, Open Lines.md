@@ -792,13 +792,13 @@ I swear I am telling the truth.
 All right.
 
 [01:01:03] Caller 5:  
-Did exist.
+Did exist at one time.
 
 [01:01:04] Art Bell:  
 Well, I'm sure, caller. I'm sure he will follow up on it. So we'll get -
 
 [01:01:08] Kevin Randle:  
-Absolutely.
+Oh, absolutely.
 
 [01:01:08] Art Bell:  
 All right, good.

@@ -2304,8 +2304,11 @@ Was that Sunday afternoon?
 [01:24:59] Mel Waters:  
 So Sunday evening. I something like that.
 
+[01:25:01] Art Bell:  
+Yeah.
+
 [01:25:01] Mel Waters:  
-Yeah, I was.
+I was. Yeah, I was bad.
 
 [01:25:03] Art Bell:  
 I mean, you called me up, and you were just a wreck.

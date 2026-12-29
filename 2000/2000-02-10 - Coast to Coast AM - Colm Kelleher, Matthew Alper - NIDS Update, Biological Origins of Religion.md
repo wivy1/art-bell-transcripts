@@ -103,7 +103,13 @@ I understand. Even the Chicago Sun-Times did one.
 Yeah, and the St. Louis Post-Dispatch. All of these media stories were objective, and I think a lot of the reason for that was the fact that these police officers were the eyewitnesses.
 
 [00:11:16] Art Bell:  
-However, two things have occurred. Those police officers have taken a lot of ribbing from their colleagues. Absolutely. Number one. Number two, the cops at CSICOP have taken off after them, which is also not a surprise. CSICOP being the I don't know what they are. They're an organization of debunkers. That's what I say. And so they've taken off after the officers as well, saying I think their first, according to Davenport, their first offering was that it was a delusional episode.
+However, two things have occurred. Those police officers have taken a lot of ribbing from their colleagues.
+
+[00:11:23] Colm Kelleher:  
+Absolutely.
+
+[00:11:24] Art Bell:  
+Number one. Number two, the cops at CSICOP have taken off after them, which is also not a surprise. CSICOP being the I don't know what they are. They're an organization of debunkers. That's what I say. And so they've taken off after the officers as well, saying I think their first, according to Davenport, their first offering was that it was a delusional episode.
 
 [00:11:55] Colm Kelleher:  
 Well, we think that the delusional episode is probably not not tenable at all because of the quality of the eyewitnesses. It's what really became apparent when we went through the transcripts and we listened to the officers talking, was that these guys were waiting for something to show up. It was like they were sitting there in observer mode.
@@ -1872,10 +1878,16 @@ Oh.
 Yeah, the same force that programmed us to believe in Jesus. It's the same impulse. It's just been manifested over and over in a number of variations. Jesus is just one of them.
 
 [02:18:44] Caller 4 (Rob):  
-My comment would be, I think you're a very hurt and lonely man. I think. Wow, free so psycho now. I think God didn't deliver on something that you wanted. And besides writing a book and making some some ducats there. Okay,
+My comment would be, I think you're a very hurt and lonely man. I think-
 
-[02:19:05] Matthew Alper:  
-So let me be his angry son, and perhaps this will provoke him to show his face.
+[02:18:53] Matthew Alper:  
+Wow, free so- psychoanalysis.
+
+[02:18:54] Caller 4 (Rob):  
+I think God didn't deliver on something that you wanted. And besides writing a book and making some some ducats there.
+
+[02:19:04] Matthew Alper:  
+Okay, so let me be his angry son, and perhaps this will provoke him to show his face.
 
 [02:19:09] Caller 4 (Rob):  
 I think that's what you're testing.

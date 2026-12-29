@@ -118,7 +118,13 @@ Well, we were investigating the garbage, basically the charlatans, the fakers,
 Right?
 
 [00:06:17] Vance Davis:  
-You know, tarot cards, stuff like that, and whether they had any concept. Right.
+You know, tarot cards, stuff like that, and whether they had any concept at all.
+
+[00:06:21] Art Bell:  
+Validity.
+
+[00:06:22] Vance Davis:  
+Right.
 
 [00:06:23] Art Bell:  
 Yeah.

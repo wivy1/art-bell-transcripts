@@ -1438,7 +1438,13 @@ Hundreds. That's a pretty serious number. So they're really going after money. O
 Well, that one's kind of a big question, but there are a lot of different ways, I think. For most of the FM stations these days, it seems like there are a lot of just about every format is a Top 40 kind of format. Whether it's if it's country, it's current Top 40 hits from the country market. If it's album rock, it's Top 40 album rock. If it's oldies, it's Top 40 oldies. There's really, you don't hear too many other bands. You don't hear too many local bands. There's very little live music. There's a lot of things I think that could be done that are really pretty simple that would make radio a whole lot better.
 
 [01:45:01] Art Bell:  
-Well, radio is a business. Radio follows the money, and so if you're going to change radio, you've got to change where the money is, or you know where you can get the money, because that's really at the bottom line. What it's all about is money, right? Yep. Commercial broadcasting is about money, and so if you were going to really change it, you'd, you know, I mean, revolutionize it. A true revolution, you'd have to remove the money part of it.
+Well, radio is a business. Radio follows the money, and so if you're going to change radio, you've got to change where the money is, or you know where you can get the money, because that's really at the bottom line. What it's all about is money, right?
+
+[01:45:15] Andrew Yoder:  
+Yep.
+
+[01:45:15] Art Bell:  
+Commercial broadcasting is about money, and so if you were going to really change it, you'd, you know, I mean, revolutionize it. A true revolution, you'd have to remove the money part of it.
 
 [01:45:27] Andrew Yoder:  
 Yeah, I think that really the revolution has gone kind of the other way when the restrictions were lightened on how many stations a particular company could own in a market and nationwide.
@@ -2403,7 +2409,13 @@ I didn't realize the delay was that bad.
 You're on the air, sir. Go ahead.
 
 [02:34:56] Caller 5:  
-Yes, sir. Actually, I was kind of curious. I looked at your website earlier today, and I saw the Arecibo message and the face and the wheat. Yes. That was amazing.
+Yes, sir. Actually, I was kind of curious. I looked at your website earlier today, and I saw the Arecibo message and the face in the wheat.
+
+[02:35:08] Art Bell:  
+Yes.
+
+[02:35:09] Caller 5:  
+That was amazing.
 
 [02:35:10] Art Bell:  
 Yes, it is. There's no question about it. This is a big event, whether it's our government or it's what you know little green guys or whatever it is, this was not done by students, as was suggested, I think, by Seth Shostak from SETI. When I had him on, he said he thinks it's a bunch of college kids. I don't think so. We're way past that.

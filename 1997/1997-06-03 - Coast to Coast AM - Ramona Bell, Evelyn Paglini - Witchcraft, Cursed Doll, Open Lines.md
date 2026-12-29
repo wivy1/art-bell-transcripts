@@ -3680,10 +3680,16 @@ Yes, I can help. I'll give you an explanation. The salt that was used by your wi
 All right. Suppose I wanted to.
 
 [03:08:00] Evelyn Paglini:  
-Shield the protection and set up a mirror and send it back to whoever sent it to you.
+Put a shield of protection and set up a mirror and send it back to whoever sent it to you?
 
-[03:08:06] Art Bell:  
-Suppose I wanted to something negative to somebody who has done something negative to me, and in my own mind achieve justice, and in fact achieve justice.
+[03:08:05] Art Bell:  
+Mmm. Suppose I wanted to do something negative to somebody who has done something negative to me.
+
+[03:08:16] Evelyn Paglini:  
+And?
+
+[03:08:19] Art Bell:  
+And in my own mind achieve justice, and in fact achieve justice.
 
 [03:08:23] Evelyn Paglini:  
 It can be done.

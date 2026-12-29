@@ -218,7 +218,7 @@ Well, for the best sighting, yeah, we were watching a UFO come in and turn a few
 My God.
 
 [00:12:38] Russell:  
-Spectacular! We applauded and cheered. It was -
+Spectacular! We applauded and cheered. It was amazing.
 
 [00:12:41] Art Bell:  
 Okay. Both of you being in the industry, do either one of you have any conventional explanation for what you saw?
@@ -1684,7 +1684,13 @@ If you're referring to the National Academy report that came out about, I mean, 
 Subsequent reports, and those reports are very clear in stating that it is a consequence of human activity.
 
 [02:09:35] Robert Zimmerman:  
-No, that is absolutely incorrect. No, sir. That is not what that report says. The report said very conclusively that we are unsure that human activity might be a factor, and in fact, they put page after page of caveats into the report about what was going on.
+No, that is absolutely incorrect.
+
+[02:09:37] Caller 9:  
+No, sir.
+
+[02:09:38] Robert Zimmerman:  
+That is not what that report says. The report said very conclusively that we are unsure that human activity might be a factor, and in fact, they put page after page of caveats into the report about what was going on.
 
 [02:09:54] Caller 9:  
 I will quote from the report.

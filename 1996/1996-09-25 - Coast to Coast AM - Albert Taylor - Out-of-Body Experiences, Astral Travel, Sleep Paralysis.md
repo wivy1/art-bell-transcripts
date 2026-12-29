@@ -55,7 +55,19 @@ I can tell you what my doctor said.
 All right.
 
 [00:16:19] Albert Taylor:  
-And first of all, I had to try to figure out how to tell her, and I started going through my mind before she entered the office. Well, doc, you know, I lose control of my body at night, and I thought, no, that sounds like possession. Yeah. And I thought, well, you know, doctor, I have concerns about being paralyzed, but that sounds like paranoia. Yeah. So I had to figure out how to tell the doctor, and she came in and she examined me and you know hit me with a little hammer and things like that, and then finally I got around to it and I said, you know, doc, at night when I go to sleep, sometime during the middle of the night, I wake up and I feel completely paralyzed, and I'm wondering if there's some type of neurological problem.
+And first of all, I had to try to figure out how to tell her, and I started going through my mind before she entered the office. Well, doc, you know, I lose control of my body at night, and I thought, no, that sounds like possession.
+
+[00:16:32] Art Bell:  
+Yeah.
+
+[00:16:33] Albert Taylor:  
+And I thought, well, you know, doctor, I have concerns about being paralyzed, but that sounds like paranoia.
+
+[00:16:38] Art Bell:  
+Yeah.
+
+[00:16:38] Albert Taylor:  
+So I had to figure out how to tell the doctor, and she came in and she examined me and you know hit me with a little hammer and things like that, and then finally I got around to it and I said, you know, doc, at night when I go to sleep, sometime during the middle of the night, I wake up and I feel completely paralyzed, and I'm wondering if there's some type of neurological problem.
 
 [00:16:57] Art Bell:  
 Right.
@@ -496,10 +508,16 @@ Is there any limit to where one may travel?
 No, there isn't. You can go anywhere you want, physical or non-physical realities. There aren't any limits. The only limits are your own fears and limitations.
 
 [00:41:26] Art Bell:  
-Then you should be able to prove it. Then, in other words, if you can go to Egypt or Tokyo or you know anywhere, or even off planet, then you should be able to observe something in that state that could then be verified. Is that possible? Yes,
+Then you should be able to prove it. Then, in other words, if you can go to Egypt or Tokyo or you know anywhere, or even off planet, then you should be able to observe something in that state
+
+[00:41:42] Albert Taylor:  
+Mm-hmm.
+
+[00:41:43] Art Bell:  
+That could then be verified. Is that possible?
 
 [00:41:44] Albert Taylor:  
-Exactly, exactly. And it's happened. And I've done that numerous times. I've gone to friends' houses that I've never been physically and come back and written about it in detail. And some of that is in my book. And then called them up and started telling them what their place looked like, not only what the interior of their apartment looked like, but what the views were outside the windows, what the neighborhood looked like, because I was flying around the neighborhood. Sounds and I got to tell you, are six years ago, if you would have told me this, I would have thought you were nuts. I didn't just buy into this at all. I was very, very skeptical to this whole thing. But after proving it to myself, because basically that's all I wanted to do, I wanted to find out what was happening with me.
+Yes, exactly, exactly. And it's happened. And I've done that numerous times. I've gone to friends' houses that I've never been physically and come back and written about it in detail. And some of that is in my book. And then called them up and started telling them what their place looked like, not only what the interior of their apartment looked like, but what the views were outside the windows, what the neighborhood looked like, because I was flying around the neighborhood. Sounds and I got to tell you, are six years ago, if you would have told me this, I would have thought you were nuts. I didn't just buy into this at all. I was very, very skeptical to this whole thing. But after proving it to myself, because basically that's all I wanted to do, I wanted to find out what was happening with me.
 
 [00:42:25] Art Bell:  
 Naturally,
@@ -1789,7 +1807,19 @@ That's a good question, you know. And I would say that the majority of people pr
 Here's somebody with a physical malady. Al, about three years ago, went to my room, took a two-hour nap. When I woke up, my whole right side, the whole right side of my torso, was paralyzed. Doctors have no idea why. Today, I'm about 90% back to normal. Any thoughts?
 
 [02:34:44] Albert Taylor:  
-See, that to me doesn't sound like the paralysis that I'm talking about. This is a real physical malady because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely 100% reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's definitely or more of a medical problem. I'm not a doctor. I understand. Definitely doesn't sound like the paralysis I'm referring.
+See, that to me doesn't sound like the paralysis that I'm talking about. This is a real physical malady because the paralysis that I'm talking about, all it takes is for someone to touch you, or a loud noise, or for you, like I said, to concentrate on moving a small part of your body to completely 100% reconnect. If you are awake and you've had the paralysis and you wake up and you're still partially paralyzed, I would say that's definitely or more of a medical problem.
+
+[02:35:12] Art Bell:  
+All right.
+
+[02:35:12] Albert Taylor:  
+I'm not a doctor.
+
+[02:35:13] Art Bell:  
+I understand.
+
+[02:35:13] Albert Taylor:  
+Definitely doesn't sound like the paralysis I'm referring to.
 
 [02:35:15] Art Bell:  
 All right, here's a young lady in Los Angeles who wants to know. She says, "Ask Albert about the possible meaning of that loud shrieking sound that usually occurs in my head during this sleep paralysis. What is that sound?"
@@ -1813,7 +1843,25 @@ Hello, Peter.
 And I'm taking a little bit different bent than you are. I was a Catholic monk trained in Tibetan meditation for many years. I'm no longer religious, but I come from a basically religious and now into the scientific. So I'm kind of looking at it differently. We were trained that there is no physical paralysis. If you can, you've heard of that phrase "mind over matter." Well, we were trained "soul over mind over matter," and what the word that you use, this reconnection. We were taught that it's that's exactly what it is. But I think you're looking at it from a scientific perspective. In that, when you are in a relaxed state, and I, believe me, I agree with about 95% of everything you say. When you're in this relaxed state, whether it's at night or sleeping or through meditation, this soul comes out, or you come into this soul state, and when you become conscious that you're in this soul state. You are. We're basically a physical being, and that's a mental and physical being. And you try to get your soul to control your physical, and you can't do it because that connection is not there. The soul cannot tell the physical body to move. So when you use the word paralysis, I think you know it's a catchy word, but when you it's negative word in that you can't move. There's negativity there. Really, if you have this understanding that you're going into this soul state, then you don't have that fear, and that's what we were trained. And I'm a little bit nervous because I'm not used to talking on the phone. But can you see it a little bit from my perspective?
 
 [02:38:19] Albert Taylor:  
-Well, see, your perspective is a more evolved understanding of the phenomenon. But the average person that's out there and hasn't heard any of this, all they know is that they feel paralyzed. Exactly. So to be able to tell the or talk to this person about the experience that they're having, I think paralysis seems to be a kind of a universal word that people understand.
+Well, see, your perspective is a more evolved understanding of the phenomenon.
+
+[02:38:24] Caller 5 (Peter):  
+Mm-hmm.
+
+[02:38:25] Albert Taylor:  
+But the average person that's out there and
+
+[02:38:27] Caller 5 (Peter):  
+Yes.
+
+[02:38:27] Albert Taylor:  
+Hasn't heard any of this, all they know is that they feel paralyzed.
+
+[02:38:31] Caller 5 (Peter):  
+Exactly.
+
+[02:38:31] Albert Taylor:  
+So to be able to tell the or talk to this person about the experience that they're having, I think paralysis seems to be a kind of a universal word that people understand.
 
 [02:38:41] Caller 5 (Peter):  
 I agree, and but I think that if you interject the "I" instead of an understanding that it's more of a soul state that they don't have to worry about. Oh, yeah.

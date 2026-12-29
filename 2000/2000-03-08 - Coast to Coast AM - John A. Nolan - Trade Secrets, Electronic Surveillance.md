@@ -2543,10 +2543,10 @@ All of these sophisticated scrambling systems have been broken.
 Right, that's another piece of it. Is which encryption techniques are being used, and to what extent is it worth? I mean, when we're talking about literally billions of conversations occurring every day.
 
 [02:09:24] Art Bell:  
-Take take an early version. How do you
+Take take an early version of-
 
 [02:09:26] John A. Nolan:  
-Pick out the nuggets?
+How do you pick out the nuggets?
 
 [02:09:27] Art Bell:  
 Take. I'll tell you one way. Taking let's set some up here.

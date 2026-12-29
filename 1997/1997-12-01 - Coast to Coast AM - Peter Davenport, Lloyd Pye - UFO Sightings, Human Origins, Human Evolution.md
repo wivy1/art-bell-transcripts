@@ -341,10 +341,16 @@ Well,
 I need to get a life.
 
 [00:35:48] Art Bell:  
-Well, no. However, I
+Well, no.
+
+[00:35:50] Caller 4 (Deb):  
+However-
+
+[00:35:50] Art Bell:  
+I- Look, um-
 
 [00:35:52] Caller 4 (Deb):  
-Look. I love him. Don't get me wrong. And I let we. Oh, and I wanted you to know that both my cousin Pamela and I both love you, and we share you with Ramona.
+I love him. Don't get me wrong. And I let we. Oh, and I wanted you to know that both my cousin Pamela and I both love you, and we share you with Ramona.
 
 [00:36:03] Art Bell:  
 She's in the other room digesting that right now.
@@ -698,10 +704,10 @@ Well, with creationism, it's just the fact that what...
 The hard science.
 
 [00:57:41] Lloyd Pye:  
-The hard, yeah, the hard science answers that they have to the idea of six, you know, that the whole entire universe would be formed whole and intact within six days, you know, no changes, no addendums. It's obvious that's not exactly what happened. And as far as 6,000 years ago, that is not what it says in the Bible. But Bishop James Ussher in the seventeenth century calculated the who begat who's in the Bible, and came up with a date. You know, so-and-so begat so-and-so, who lived for so many years. So if you
+The hard, yeah, the hard science answers that they have to the idea of six, you know, that the whole entire universe would be formed whole and intact within six days, you know, no changes, no addendums. It's obvious that's not exactly what happened. And as far as 6,000 years ago, that is not what it says in the Bible. But Bishop James Ussher in the seventeenth century calculated the who begat who's in the Bible, and came up with a date. You know, so-and-so begat so-and-so, who lived for so many years.
 
-[00:58:14] Art Bell:  
-Add up all the begatins,
+[00:58:13] Art Bell:  
+So if you, if you add up all the begatins, you get to a certain number of years.
 
 [00:58:15] Lloyd Pye:  
 Yeah, and ironically, the 6,000-year anniversary was this past October. So that has come to be taken almost literally as gospel, even though it was written by a man, one guy, calculated by one guy in the 17th century, so that again, for the reasons that I just quoted, is is pretty easy, I think, to knock a hole in or knock down. Even well,
@@ -2216,7 +2222,13 @@ That's the question that always comes up. As far as Dr. Horn, I my work differs 
 The planet being so far out.
 
 [03:27:31] Lloyd Pye:  
-Oh yeah, where the sunlight? What do they do for light? Well, that's one of the questions people ask regularly. They are not adapted, obviously, to our degree of light and heat too. No, well, the heat you can't say because heat is a source, and they could have plenty of heat. All of the outer planets have internal heat; they're reflecting much more heat than they're absorbing in terms of sunlight. So they have the same kind of internal mechanics that we have. That's not a problem, and the atmosphere is not a problem because if you have internalized heat like that, is creating steam and all, you could have an atmosphere, not a problem. Light is the differential. Now we believe because we have so much of it that it's absolutely necessary, but in fact there are numerous creatures living on Earth, both plant and animal, that never see a speck of sunlight. Those at the bottoms of the ocean, underground, and caves. So it's really not as necessary as we think. But an answer, a plausible answer, is that perhaps although there's no evidence for this in the text, but perhaps while they were here, they simply did everything that they would normally do at night, and they avoided the sun. And if that's the case, then they would have had no problem. They would have had approximately the same amount of light they would be dealing with where they are, and what they would be physiologically adapted to.
+Oh yeah, where the sunlight? What do they do for light? Well, that's one of the questions people ask regularly. They are not adapted, obviously, to our degree of light.
+
+[03:27:40] Caller 25 (Jeff):  
+And heat too.
+
+[03:27:41] Lloyd Pye:  
+No, well, the heat you can't say because heat is an internally directed source, and they could have plenty of heat. All of the outer planets have internal heat; they're reflecting much more heat than they're absorbing in terms of sunlight. So they have the same kind of internal mechanics that we have. That's not a problem, and the atmosphere is not a problem because if you have internalized heat like that, is creating steam and all, you could have an atmosphere, not a problem. Light is the differential. Now we believe because we have so much of it that it's absolutely necessary, but in fact there are numerous creatures living on Earth, both plant and animal, that never see a speck of sunlight. Those at the bottoms of the ocean, underground, and caves. So it's really not as necessary as we think. But an answer, a plausible answer, is that perhaps although there's no evidence for this in the text, but perhaps while they were here, they simply did everything that they would normally do at night, and they avoided the sun. And if that's the case, then they would have had no problem. They would have had approximately the same amount of light they would be dealing with where they are, and what they would be physiologically adapted to.
 
 [03:28:50] Caller 25 (Jeff):  
 Interesting theory. Thank you.

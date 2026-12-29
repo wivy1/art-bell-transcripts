@@ -728,7 +728,13 @@ John, I did not know a person like you existed. In other words, you're a fairly 
 Yes.
 
 [01:04:41] Art Bell:  
-Okay. Some Christians would criticize and say, "Yep, so open-minded, his brains fell out." In other words, they don't think that aliens exist, and if aliens or other such phenomena are seen, they represent demons.
+Okay. Some Christians would criticize and say, "Yep, so open-minded, his brains fell out."
+
+[01:04:51] John Milor:  
+Mm.
+
+[01:04:52] Art Bell:  
+In other words, they don't think that aliens exist, and if aliens or other such phenomena are seen, they represent demons.
 
 [01:05:04] John Milor:  
 Yeah. Well, in some situations, I think they do, but not perhaps not all. To anybody that would say something like that, I would say that they have put God and their existence in a box. They've defined everything and classified everything, and they're pretty much comfortable with everything the way it is. But actually, when you read the Bible and you start digging into the meanings of these actual terms that are in there, like hosts and stars and creatures, and actually what the nature of heaven is, and you discover that the creation that we live in is a lot more mysterious and unknown than most people have been led to believe.
@@ -1535,10 +1541,22 @@ All part of the signs that this is the end times. Hal Lindsey-I don't know. I'm 
 I've interviewed Hal.
 
 [02:03:14] John Milor:  
-Oh, okay. Yeah, he's compiled a very large list of weather changes. I don't even know if I could add to it. Huh. It's definitely a lot of weather changes going on.
+Oh, okay. Yeah, he's compiled a very large list of weather changes. I don't even know if I could add to it.
+
+[02:03:25] Art Bell:  
+Uh-huh.
+
+[02:03:26] John Milor:  
+It's definitely a lot of weather changes going on.
 
 [02:03:30] Art Bell:  
-We were talking about astral projection, and you said my event-you did hear about that. It was very quick. And any comments on that?
+We were talking about astral projection, and you said my event-
+
+[02:03:34] John Milor:  
+Yeah.
+
+[02:03:34] Art Bell:  
+You did hear about that. It was very quick. And any comments on that?
 
 [02:03:41] John Milor:  
 Okay. Well, to begin with, in and of itself, how could you help what happened to you? You know, it's just something that happened. But I would say that it there's there's danger around it. It's involved with sorcery and magic, which are both forbidden in scripture. Now, I'm not saying you were doing any of that or anybody else. It just has a spontaneous event like that. Now, there's a couple things to say about something like that. And first of all, when you're out of your body, what's lay on your bed, an empty shell, right?
@@ -1847,10 +1865,10 @@ What would be yours?
 Vacuumed up. Well, you know that's a pretty good question. I mean, if I was still down here, which in all likelihood I would be,
 
 [02:24:18] John Milor:  
-Would you pick up a Bible? Or not even that, you know. Just, I don't know.
+Would you pick up a Bible? Or not even that, you know. Just, I don't know. Okay, God.
 
 [02:24:28] Art Bell:  
-Okay, God. I don't know either.
+I don't know either.
 
 [02:24:29] John Milor:  
 My eyes are open. What now?

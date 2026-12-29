@@ -80,7 +80,7 @@ Well, I certainly hope so.
 Well, you're in a position to answer that more than I am. I hope it is.
 
 [00:12:36] Tish Owen:  
-You know. I hope it is. I believe it is. I practice it. We you know this is full moon as a matter of fact tonight, and so before I came home to come and talk to you, I participated in full moon ritual. And what we did in ritual tonight was we have a list, we have a working list, and we also have a on Facebook we have a page that is about changing the world through magic, and we think that because we're witches and we know how to tap into the power and to utilize it, that we can create change in the world. And so our for the next two weeks we're working on ending religious persecution.
+Well, you know. I hope it is. I believe it is. I practice it. We you know this is full moon as a matter of fact tonight, and so before I came home to come and talk to you, I participated in full moon ritual. And what we did in ritual tonight was we have a list, we have a working list, and we also have a on Facebook we have a page that is about changing the world through magic, and we think that because we're witches and we know how to tap into the power and to utilize it, that we can create change in the world. And so our for the next two weeks we're working on ending religious persecution.
 
 [00:13:20] Art Bell:  
 No, that's good thing to do, I guess.
@@ -1047,7 +1047,13 @@ Well, I guess yes. You would imagine he could do anything. So
 I would. Maybe not as tasty, but there you go.
 
 [01:00:56] Art Bell:  
-All right. I've talked to a number of hypnotists, who were very, very interesting. Tish, they took people back for various reasons, and then stumbled into prior lives.
+All right. I've talked to a number of hypnotists, who were very, very interesting. Tish, they took people back for various reasons.
+
+[01:01:10] Tish Owen:  
+Uh-huh.
+
+[01:01:10] Art Bell:  
+And then stumbled into prior lives.
 
 [01:01:16] Tish Owen:  
 Okay, I do that as well.

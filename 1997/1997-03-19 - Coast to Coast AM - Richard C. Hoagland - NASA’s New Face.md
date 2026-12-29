@@ -434,13 +434,37 @@ It's probably not shielding. It's probably hyperdimensional physics, but that's 
 Right.
 
 [00:38:03] Richard C. Hoagland:  
-And that is not science fiction because Final Frontier is a very, how should I say this? It used to be a very anal retentive.
+And that is not science fiction because Final Frontier is a very, how should I say this? It used to be a very anal retentive publication.
 
 [00:38:10] Art Bell:  
-May I ask you a question, Richard? A dumb question, civilian question. Anything. If you craft operated with some sort of anti-gravity device, as I understand it presently, we must must achieve to leave escape velocity. Yes. Wrong. Wrong. Well, no.
+May I ask you a question, Richard?
+
+[00:38:12] Richard C. Hoagland:  
+Yes.
+
+[00:38:12] Art Bell:  
+A dumb question, civilian question.
+
+[00:38:13] Richard C. Hoagland:  
+Anything.
+
+[00:38:14] Art Bell:  
+If you had a craft operated with some sort of anti-gravity device-
+
+[00:38:19] Richard C. Hoagland:  
+Uh-huh.
+
+[00:38:19] Art Bell:  
+As I understand it presently, we must must achieve to leave escape velocity. Yes?
+
+[00:38:25] Richard C. Hoagland:  
+Wrong. Wrong.
+
+[00:38:26] Art Bell:  
+Well, no. Now, as it is now-
 
 [00:38:27] Richard C. Hoagland:  
-Now, the only reason you have to achieve escape velocity to leave the Earth permanently is because you're using a reaction fluid.
+The only reason you have to achieve escape velocity to leave the Earth permanently is because you're using a reaction fluid.
 
 [00:38:33] Art Bell:  
 Yeah, yeah, yeah. That's what I said. Now, as it is now, we must achieve escape velocity. Right. If you had anti-gravity, well, you could drift upward at one mile per hour until you were finally out. Right.
@@ -1496,10 +1520,10 @@ Right,
 Circular, billions of miles away from the sun, totally invisible to unaided human eye and or telescopes on Earth, to where it would begin a long fall toward the sun. And if you were as good at it as NASA has been at sending spacecraft all over the solar system for the last 30 years, you could, with that technology, adjust its orbit by nudges over a period of a few days or even weeks, such that it would follow a prescribed path exactly as you want it, creating a mathematical and geometrical message in the sky for those who know how to read the message.
 
 [01:45:57] Art Bell:  
-Okay, but why? The question is why. What Richard C. Hoagland is saying. Forget the why
+Okay, but why? The question is why. What Richard Hoagland is saying-
 
-[01:46:01] Richard C. Hoagland:  
-For a minute.
+[01:46:00] Richard C. Hoagland:  
+Forget the why for a minute.
 
 [01:46:02] Art Bell:  
 For those who don't get it, he's suggesting that somebody manipulated something from the Oort cloud into a specific orbit, in effect creating a comet, Hale-Bopp. Am I on track?
@@ -1507,8 +1531,14 @@ For those who don't get it, he's suggesting that somebody manipulated something 
 [01:46:15] Richard C. Hoagland:  
 Right. Exactly.
 
+[01:46:16] Art Bell:  
+All right.
+
+[01:46:16] Richard C. Hoagland:  
+Furthermore-
+
 [01:46:17] Art Bell:  
-All right. Furthermore, to send.
+To send what-
 
 [01:46:17] Richard C. Hoagland:  
 Furthermore, no, no. Let me finish the thought.

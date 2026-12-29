@@ -52,7 +52,7 @@ Well, it should. That's strange. Just a minute. I mean, everything was playing b
 How's the guy named Murphy? Knows all about this.
 
 [00:05:10] Linda Moulton Howe:  
-I don't know what's happened here. Is this? I don't know. Oh, okay, Art.
+I don't know what's happened here. Isn't this? I don't know. Oh, okay, Art.
 
 [00:05:20] Art Bell:  
 Okay.

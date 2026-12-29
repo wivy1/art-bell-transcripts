@@ -1334,10 +1334,22 @@ Therefore, nothing changes.
 Yeah, well, things can. It's not that nothing changes, but you don't root out the fundamental cause for it.
 
 [01:41:26] Art Bell:  
-Right, and so you invite it to occur again.
+Right.
+
+[01:41:27] James Oberg:  
+Well-
+
+[01:41:27] Art Bell:  
+And so you invite it to occur again. I-
 
 [01:41:29] James Oberg:  
-Yeah. Well, there you go. And you keep saying you've learned all these lessons, and yet the only lessons we seem to have learned is that we shouldn't have taken this horrible price to learn things that we once already knew.
+Yeah.
+
+[01:41:29] Art Bell:  
+Anyway.
+
+[01:41:30] James Oberg:  
+Well, there you go. And you keep saying you've learned all these lessons, and yet the only lessons we seem to have learned is that we shouldn't have taken this horrible price to learn things that we once already knew.
 
 [01:41:41] Art Bell:  
 Listen, they'd kill me if I didn't ask you this. 22 years at Mission Control. Is there anything during all of those years, James, that the UFO community should really be interested in?

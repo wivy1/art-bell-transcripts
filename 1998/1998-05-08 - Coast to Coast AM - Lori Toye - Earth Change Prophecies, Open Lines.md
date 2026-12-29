@@ -962,10 +962,16 @@ But I've been listening to you for about four months, and I really enjoy your pr
 Well, it's different all the time.
 
 [01:25:55] Caller 4:  
-Well, that's true. But what you were saying before about you're amazed at the reaction-constantly.
+Well, that's true. But what you were saying before about you're amazed at the reaction-
 
 [01:26:02] Art Bell:  
-Anger. Oh, yes.
+Constantly.
+
+[01:26:02] Caller 4:  
+Anger.
+
+[01:26:03] Art Bell:  
+Oh, yes.
 
 [01:26:03] Caller 4:  
 They're angry because they're afraid. They don't want to believe this. This is not something that they want to believe.

@@ -2268,10 +2268,10 @@ Well, the difference between Mars and the Moon is on the Moon you need a high te
 Well, you need a dome.
 
 [02:18:08] Richard C. Hoagland:  
-Well, yeah, you need a dome to keep the air in, and you only build those by having high technology, a la Kaku and Kardashev. A really high technology can
+Well, yeah, you need a dome to keep the air in, and you only build those by having high technology, a la Kaku and Kardashev. A really high technology can do-
 
 [02:18:19] Art Bell:  
-Do Type II, Type III,
+Type II, Type III,
 
 [02:18:21] Richard C. Hoagland:  
 Exactly. Well, I'm just restricting my projections to Type II because Type II. By the way, we're not going to go to one. We're going to leap to two. If any of this comes out, we leap to two immediately.

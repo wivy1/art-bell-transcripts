@@ -260,7 +260,19 @@ Yes, and this is a shocking statement this guy made.
 Yeah, I'll say.
 
 [00:38:50] Steven M. Greer:  
-And this guy was sitting in on the meeting, and this is a man who is actually also interviewed in this book. And what's fascinating about it is that that is a position that you could understand in the '40s and '50s, and you know, in the era when you're like, good for GM, is good for America, yada yada yada. But good lord, now we're facing global warming, both polar ice caps melting. Yes. We're going to be running out of fuel. And here's the thing: if we announce this year and let out of the box these secret technologies, which we can now prove exist through the testimony we have, the documents we have, the scientists we have on board, it'll take four years at least to retool things to start manufacturing the darn things, and another 10 to 20 years to get them into the hood of your car and in your house. In that amount of time, we're that's about when we're going to be out of a reasonable supply of oil to meet a growing world demand anyway, so it's not-it's a win-win-win situation. But you're right; it's a big change, and it's a big infrastructure and geopolitical change. And I think that's one of the things that scares those who are the keepers of the secret. But you know, I think we have to look at the future more with hope than with fear.
+And this guy was sitting in on the meeting, and this is a man who is actually also interviewed in this book. And what's fascinating about it is that that is a position that you could understand in the '40s and '50s, and you know, in the era when you're like, good for GM, is good for America, yada yada yada. But good lord, now we're facing global warming,
+
+[00:39:11] Art Bell:  
+Oh, yes.
+
+[00:39:11] Steven M. Greer:  
+Both polar ice caps melting.
+
+[00:39:13] Art Bell:  
+Yes.
+
+[00:39:13] Steven M. Greer:  
+We're going to be running out of fuel. And here's the thing: if we announce this year and let out of the box these secret technologies, which we can now prove exist through the testimony we have, the documents we have, the scientists we have on board, it'll take four years at least to retool things to start manufacturing the darn things, and another 10 to 20 years to get them into the hood of your car and in your house. In that amount of time, we're that's about when we're going to be out of a reasonable supply of oil to meet a growing world demand anyway, so it's not-it's a win-win-win situation. But you're right; it's a big change, and it's a big infrastructure and geopolitical change. And I think that's one of the things that scares those who are the keepers of the secret. But you know, I think we have to look at the future more with hope than with fear.
 
 [00:40:03] Art Bell:  
 Maybe it would be-maybe it would be easier, Doctor, to try and calculate the point in time at which oil would begin to be not so viable anymore. And that probably-
@@ -1685,10 +1697,16 @@ Sure.
 Well, I actually walked outside to go use the facilities, you might say, and we were right on the river. There was like 12 other people with me, and I saw the sky actually get lit up across the other side of the mountain where I could see the outline of the trees. And I was thinking to myself, "Well, this is strange. I know there's no moon tonight." And as I was watching, it got brighter and brighter and brighter. And I was yelling for everybody to come out because I definitely wanted everybody to see this. And as we watched, I literally could not make a sound. I was just in shock. You had described a ship or a object going overhead with no sound. That's exactly what I saw.
 
 [02:21:09] Art Bell:  
-Not even a whisper. Not nothing. Absolutely. When I was there, it was so quiet, hon. You could hear crickets a quarter of a mile away. We're out here in the middle of the desert. I mean, it was dead quiet. So quiet, you can hear the hum in your own ears.
+Not even a whisper. Not nothing. Absolutely. When I was there, it was so quiet, hon. You could hear crickets a quarter of a mile away. We're out here in the middle of the desert. I mean, it was dead quiet. So quiet, you can hear the hum in your own ears. That kind of-
 
 [02:21:22] Caller 16:  
-That kind of exactly it. That kind of quiet. Absolutely. And well, actually, the crickets even stopped chirping and everything. Everything was dead silent. It floated. It literally looked like it floated right over the top of the cabin that I was staying in.
+That's exactly it.
+
+[02:21:23] Art Bell:  
+That kind of quiet.
+
+[02:21:23] Caller 16:  
+Absolutely. And well, actually, the crickets even stopped chirping and everything. Everything was dead silent. It floated. It literally looked like it floated right over the top of the cabin that I was staying in.
 
 [02:21:36] Art Bell:  
 Yep.
@@ -1820,7 +1838,13 @@ That they want to do what they want to do until they're ready to let us know tha
 I wonder what their reasoning is.
 
 [02:26:00] Caller 17:  
-Well, I think they want to do what they want. Wow. They have their own reasons to do what they want with us, and once they're done doing whatever they do with us, and whenever they have enough, you know, people maybe they I don't know I've been thinking of this for so long.
+Well, I think they want to do what they want.
+
+[02:26:02] Art Bell:  
+Whoa, whoa.
+
+[02:26:03] Caller 17:  
+They have their own reasons to do what they want with us, and once they're done doing whatever they do with us, and whenever they have enough, you know, people maybe they I don't know I've been thinking of this for so long.
 
 [02:26:19] Art Bell:  
 Well, how about this one? Maybe they're observing us, and certainly the way we see them would indicate they are indeed observing us because they have not yet come down and said glad to meet you. So they're probably watching us since we have all these sightings. If they're watching us, then perhaps they're saying to themselves, Well, look at Earth, God, what a mess! Now, are they really going to put weapons in space? You see, while we're down here and we're in low Earth orbit, not much problem, right? But if we begin to put weapons in space, well, that might be a decision point for them. And if they have a little button they can push, when they decide that we're not worthy to join in the Galactic Federation. Well.

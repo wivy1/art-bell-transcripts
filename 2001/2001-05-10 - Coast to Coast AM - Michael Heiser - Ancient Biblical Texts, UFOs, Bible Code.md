@@ -890,7 +890,13 @@ Gray.
 Gray? Really, gray.
 
 [01:29:41] Michael Heiser:  
-Now there was a church father, Irenaeus. He's a very well-known church father, who was an apostle, a disciple of Polycarp, who was a disciple of John, who wrote the book of Revelation. Irenaeus, in his in some of his commentaries, believed when he was talking about the number 666, he actually thought that it was very plausible that the Antichrist would be a Nephilim type descendant, and the reason was, is because if you take not Titanos, but the offspring, the divine rulers, you know, this whole idea of divine kingship in the ancient world-that the kings that we get are somehow they're put there by the gods. I mean, they believed this all the way up to Louis XVI. Oh yes, okay. They referred to those individuals as Teitan, T-E-I-T-A-N. If you plug in the numerical equivalents to Teitan, and on my website I have all this, and this is from a University Chicago book on the history of mathematics, so I'm not making it up. If you plug in the numerical equivalents to the name Teitan, guess what it adds up to. 666.
+Now there was a church father, Irenaeus. He's a very well-known church father, who was an apostle, a disciple of Polycarp, who was a disciple of John, who wrote the book of Revelation. Irenaeus, in his in some of his commentaries, believed when he was talking about the number 666, he actually thought that it was very plausible that the Antichrist would be a Nephilim type descendant, and the reason was, is because if you take not Titanos, but the offspring, the divine rulers, you know, this whole idea of divine kingship in the ancient world-that the kings that we get are somehow they're put there by the gods. I mean, they believed this all the way up to Louis XVI.
+
+[01:30:26] Art Bell:  
+Oh yes. Oh yes.
+
+[01:30:27] Michael Heiser:  
+Okay. They referred to those individuals as Teitan, T-E-I-T-A-N. If you plug in the numerical equivalents to Teitan, and on my website I have all this, and this is from a University Chicago book on the history of mathematics, so I'm not making it up. If you plug in the numerical equivalents to the name Teitan, guess what it adds up to. 666.
 
 [01:30:54] Art Bell:  
 Well, you know, if all of this is correct, Mike, it seems to me then, in the presence of extraterrestrial craft, if you happen to be a Northwest pilot who has something pacing your aircraft, huh. Ah, or if you're in your bedroom and a gray is about to abduct you and stick large, long, sharp things into your ear, whatever.
@@ -1940,7 +1946,13 @@ Right. Well, you know, in some cases, I think fear should be more looked into as
 Oh, that'd be a lot easier, wouldn't it?
 
 [02:57:24] Caller 16:  
-Yeah, it's a lot easier to handle. Yeah. But anyway, so Timothy McVeigh is going to be put. You know, they're going to get rid of his life.
+Yeah, it's a lot easier to handle.
+
+[02:57:25] Art Bell:  
+Yeah.
+
+[02:57:26] Caller 16:  
+But anyway, so Timothy McVeigh is going to be put. You know, they're going to get rid of his life.
 
 [02:57:33] Art Bell:  
 Right.
@@ -2060,7 +2072,19 @@ Right. A funny story. There was a man following the Apostle Paul around in the B
 Yes.
 
 [03:01:46] Caller 17 (Kathy):  
-And the bones were glowing bright green. Oh, I know. And they freaked out and called 911. And they said the FDA got there before the cops or something.
+And the bones were glowing bright green.
+
+[03:01:48] Art Bell:  
+Oh, I know.
+
+[03:01:49] Caller 17 (Kathy):  
+And they freaked out and called 911.
+
+[03:01:51] Art Bell:  
+No, I know.
+
+[03:01:51] Caller 17 (Kathy):  
+And they said the FDA got there before the cops or something.
 
 [03:01:54] Art Bell:  
 I'm very well aware of the story. The green glowing chicken bones. Yeah.

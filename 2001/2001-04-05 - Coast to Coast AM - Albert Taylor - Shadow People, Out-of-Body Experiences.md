@@ -783,7 +783,13 @@ I know, but you still haven't you haven't shown me it's. Okay, I mean even if yo
 I agree, but then you start breaking down what kind of experiences you start having. Then you have experiences like in my book, and I talk about seeing my dead aunt on more than one occasion. The very first time, I was so I just refused to accept it. I didn't believe in life after death or any of that. Then the second time, because we were communicating with more than just visuals, I was thoroughly convinced that this whatever this thing was, it was definitely my aunt, and I already knew I carried her coffin to the grave. So and so that kind of experience, coupled with another experience with another deceased person, and then you add on to that, and then none of these are just disjointed experiences. Each one hinges on the other, and if you're able to repeat this anyway, no matter if you tell anybody else, you personally are going to come to some kind of understanding about this, or some kind of belief.
 
 [00:54:04] Art Bell:  
-Okay, but all of these people that you met up with had a place in your brain.
+Okay, but all of these people that you met up with-
+
+[00:54:07] Albert Taylor:  
+Mm-hmm.
+
+[00:54:07] Art Bell:  
+Had a place in your brain.
 
 [00:54:09] Albert Taylor:  
 Very true. Well, no, one of them didn't. One of them was an uncle of my ex-wife.
@@ -792,10 +798,16 @@ Very true. Well, no, one of them didn't. One of them was an uncle of my ex-wife.
 Now that might qualify.
 
 [00:54:19] Albert Taylor:  
-And I didn't even know too much. I didn't really.
+And I didn't even know too much. I didn't really think I was that close to him at all.
 
 [00:54:22] Art Bell:  
-That might qualify. That might qualify. Well, you never met me, but I was an uncle of your. Well, yeah, that might qualify.
+That might qualify. That might qualify. Well, you never met me-
+
+[00:54:26] Albert Taylor:  
+No.
+
+[00:54:26] Art Bell:  
+But I was an uncle of your. Well, yeah, that might qualify.
 
 [00:54:28] Albert Taylor:  
 So and he passed away, and I wrote about that in the book too.

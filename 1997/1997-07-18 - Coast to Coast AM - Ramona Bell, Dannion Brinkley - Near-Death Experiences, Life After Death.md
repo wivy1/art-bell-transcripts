@@ -1405,10 +1405,10 @@ Aiken, South Carolina.
 29802. 29802. And get them to write. Art Bell is wonderful on the envelopes, doesn't? I can separate it from all the others.
 
 [02:49:05] Art Bell:  
-Yeah, sure. Well, well, okay. For the purposes of this deal, just write Art Bell, folks. I don't need Art Bell is wonderful. I bet you
+Yeah, sure. Well, well, okay. For the purposes of this deal, just write Art Bell, folks. I don't need Art Bell is wonderful.
 
-[02:49:16] Dannion Brinkley:  
-Are Art Bell.
+[02:49:15] Dannion Brinkley:  
+I'll bet you are, Art Bell.
 
 [02:49:17] Art Bell:  
 Yeah, well. Just write Art Bell on there anyway. That'll delineate. $20 both hardback books, plus $3 shipping and handling to Dannion Brinkley. Post Office Box 1919, Aiken, A I K E N, South Carolina, 29802. Now, Dannion, people must come to you now. Anybody with a gift like yours, people must come to you and they want to know things about themselves and their future and their health and their life and people come to you and what do you do?
