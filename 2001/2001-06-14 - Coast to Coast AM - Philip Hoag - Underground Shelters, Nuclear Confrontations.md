@@ -82,43 +82,43 @@ Oh, thank you.
 [00:26:39] Art Bell:  
 Thank you, and take care. Not at the moment. We can take a lot of global warming until we decide to move the Earth. Can you imagine that the moon would be stripped away from the Earth? Now that would have pretty dire consequences if you strip our moon away. Aside from the fact that we're going to go tumbling off into space to our new location, whatever that is. To lose the moon, that would probably have very serious consequences here on Earth. Very, very serious. East of the Rockies, you're on the air. Hello.
 
-[00:27:11] Caller 2:  
+[00:27:11] Caller 2 (No Lift):  
 Hey, Art, this is No Lift in San Antonio.
 
 [00:27:13] Art Bell:  
 Yes, sir.
 
-[00:27:14] Caller 2:  
+[00:27:14] Caller 2 (No Lift):  
 Had some information for you on the hurricanes.
 
 [00:27:17] Art Bell:  
 Okay.
 
-[00:27:18] Caller 2:  
+[00:27:18] Caller 2 (No Lift):  
 In this part of the world, they spin counterclockwise.
 
 [00:27:21] Art Bell:  
 Counterclockwise.
 
-[00:27:22] Caller 2:  
+[00:27:22] Caller 2 (No Lift):  
 Counterclockwise.
 
 [00:27:23] Art Bell:  
 So then, if really, so then if a hurricane, which it still would be, down off the Yucatan, was going the other way, that would be, or is it counterclock? What did he say? Counterclockwise. I can't even remember now. Which did he say? Let's see. Clockwise. He said clockwise. So if this storm really is rotating clockwise, it's going the wrong way.
 
-[00:27:49] Caller 2:  
+[00:27:49] Caller 2 (No Lift):  
 That would be unusual. Now, on the other on the direct other side of the world, they would go clockwise.
 
 [00:27:54] Art Bell:  
 Yeah, I know, but this is not the other side of the world.
 
-[00:27:57] Caller 2:  
+[00:27:57] Caller 2 (No Lift):  
 Yeah, right, right. That'd be real. That'd be really unusual.
 
 [00:27:59] Art Bell:  
 Maybe some people will take a look then. Yep. A little eye developing, going the wrong way. All right, sir, I appreciate it.
 
-[00:28:05] Caller 2:  
+[00:28:05] Caller 2 (No Lift):  
 Sure thing.
 
 [00:28:06] Art Bell:  
