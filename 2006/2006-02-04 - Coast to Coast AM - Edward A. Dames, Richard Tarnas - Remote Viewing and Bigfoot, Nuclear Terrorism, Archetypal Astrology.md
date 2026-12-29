@@ -749,7 +749,13 @@ It's of all the new paradigm perspectives, it's the one that is most immediately
 Not really, though. All right, Richard, listen to me. I've got. I've been studying it for about 30 years because I've been on the radio as a talk show host, and I can tell you without reservation, without question, that when there is a full moon, Richard, the calls get dramatically different. When you're sitting taking calls just from the general public about whatever, they get dramatically, dramatically different. I mean, agitation levels are through the roof. People get sort of a little bit manic. There is, without question, anybody who works in a hospital can tell you what I'm saying is true. So, there's no question about it. When the moon is full, it affects human beings. Period.
 
 [00:52:06] Richard Tarnas:  
-Yes. And that's probably the most well-known effect that many people are recognize in their everyday life, and I think we all tend to feel it in our own, yeah, our own monthly experience.
+Yes. And that's probably the most well-known
+
+[00:52:11] Art Bell:  
+Effect.
+
+[00:52:11] Richard Tarnas:  
+effect that many people are recognize in their everyday life, and I think we all tend to feel it in our own, yeah, our own monthly experience.
 
 [00:52:21] Art Bell:  
 Absolutely. So astrology is nothing more than an extension of that. If one affects you, and I think most people believe it's true, then the others, to perhaps a different extent or in a different way, also affect you, and that is astrology.
@@ -1577,7 +1583,7 @@ Okay, I'll even do better. How about that?
 All right, that's really good. So keep it at that level and rock.
 
 [02:05:19] Caller 3:  
-Thank you. I was just, you know, I'm really of two minds on this, and I sense even in, and I'm not speaking for Art, but I sense in Art there's a little bit of split brain thinking in this, and which I'm following, and I might be wrong about that, but it seems to me that on the quantum level, when you said that, when this was mentioned, I feel that I tend to agree with almost the singularity universality, you know, quantum mindset of how this is applicable. But then there's the science part of my brain, and it's not judgmental. It's just what I'm stuck with. There's a science part of my brain that says, "Can this be used in any predictive way? Is there a practical way to use this?"
+Thank you. I was just, you know, I'm really of two minds on this, and I sense even in, and I'm not speaking for Art, but I sense in Art there's a little bit of split brain thinking in this, and which I'm following, and I might be wrong about that, but it seems to me that on the quantum level, when you said that, when this was mentioned, I feel that I tend to agree with almost the singularity universality, you know, quantum mindset of how this is applicable. But then there's the science part of my brain, and it's not judgmental. It's just what I'm stuck with. There's a science part of my brain that says, "Can this be used in any predictive way? Is there a practical way to use this to-"
 
 [02:06:10] Art Bell:  
 I'm with you. Yeah, I have the same question in my mind.

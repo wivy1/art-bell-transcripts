@@ -644,10 +644,10 @@ And no one knows what it is.
 I'm getting a ton of email on these kind of subjects. I know myself, and I don't know what to do with it. I mean, I'm not a doctor. It's hard to put it all together. But you're right. I'm getting a ton of that.
 
 [00:57:10] Sylvia Browne:  
-Oh, I do too. I get hundreds of thousands of email. I'm answering letter questions, and I'm sending people to doctors, and I'm trying to get specialists. I mean, I'm just running around like a chicken with my head cut off. You know, I when I'm on TV or I'm doing lectures, I got people standing up and saying I've got this weird thing going on, and look at the brain tumors that we're seeing. I mean, I never used to see that like we do now. And here's another thing: look at the infertility problems we're seeing.
+Oh, I do too. I get hundreds of thousands of email. I'm answering letter questions, and I'm sending people to doctors, and I'm trying to get specialists. I mean, I'm just running around like a chicken with my head cut off. You know, I when I'm on TV or I'm doing lectures, I got people standing up and saying I've got this weird thing going on, and look at the brain tumors that we're seeing. I mean, I never used to see that like we do now. And here's another thing: look at the infertility problems we're seeing. I mean, I remember when-
 
 [00:57:43] Art Bell:  
-I mean, there have been incredible scary stories about infertility. I mean, across the board, American males, just across the board, becoming more and more infertile.
+There have been some incredible scary stories about infertility. I mean, across the board, American males, just across the board, becoming more and more infertile.
 
 [00:57:55] Sylvia Browne:  
 And women too. I think it's nature's way of saying we've had it with you. You know, you've torn down our rainforests. You've thrown cigarette butts in the stream and beer cans, and you know, you polluted everything. And so now, I'm not ever convinced that this world will survive. We're just going to be like the dinosaurs. The world's just going to have its way with us, and then we're going to just be eliminated. The world will survive.
@@ -1550,7 +1550,7 @@ So, your book is Contacting Your Spirit Guide, and contacting your spirit guide 
 Oh yeah, I think the more we can call on, it's like we talked about earlier. The harmonic convergences, call on the angels, the spirit guides, the loved ones. You know, who's to say we can't? With all the stuff that's going on, we can't raise the consciousness level of people.
 
 [02:08:15] Art Bell:  
-And you think that the meditation exercises in the CD is the
+And you think that the meditation exercises in the CD will- is the-
 
 [02:08:24] Sylvia Browne:  
 Oh, I know it will.

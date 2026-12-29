@@ -1055,10 +1055,16 @@ Uh-huh. Well, I think
 A kind of a geographic conduit.
 
 [01:01:50] Rob Riggs:  
-Uh-huh.
+Uh-huh. I think that-
 
 [01:01:51] Art Bell:  
-I think. Listen, you're going to have to hold right at that point. Okay. We're at the bottom of the hour. It's really a good point to break, actually, and this is good bumper music to do it. It's in the woods. It's in the thicket. And it's looking at you. Maybe even many of them, thousands.
+Listen, you're going to have to hold right at that point.
+
+[01:01:54] Rob Riggs:  
+Okay.
+
+[01:01:54] Art Bell:  
+We're at the bottom of the hour. It's really a good point to break, actually, and this is good bumper music to do it. It's in the woods. It's in the thicket. And it's looking at you. Maybe even many of them, thousands.
 
 [01:03:25] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -2401,7 +2407,13 @@ Yeah. They have a Bigfoot song they sing and then they're when they do their swe
 Yeah, there are some traditions that claim that they are like familiars to
 
 [02:02:58] Caller 10 (George):  
-You know that they come into they call them in you know they come in and that's why you know they're like a spirit so that's why nobody ever finds them you know.
+You know that they come into-
+
+[02:03:00] Rob Riggs:  
+Yeah.
+
+[02:03:00] Caller 10 (George):  
+They call them in you know they come in and that's why you know they're like a spirit so that's why nobody ever finds them you know.
 
 [02:03:06] Rob Riggs:  
 So they live in two worlds, as they say.

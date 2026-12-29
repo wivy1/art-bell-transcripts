@@ -107,7 +107,13 @@ But then we knew that this was coming up, and all of a sudden they came with thi
 Right.
 
 [00:11:42] Jim Berkland:  
-And that gave them more time to kind of figure out how they were going to reveal this to the American public and the world. When those first shots came out, as you noted, almost entirely black. Oh yeah. I did compare it with your satellite shots of the weather station.
+And that gave them more time to kind of figure out how they were going to reveal this to the American public and the world. When those first shots came out, as you noted, almost entirely black.
+
+[00:11:55] Art Bell:  
+Oh yeah.
+
+[00:11:55] Jim Berkland:  
+I did compare it with your satellite shots of the weather station.
 
 [00:11:58] Art Bell:  
 People are saying, by the way, that that is an unfair comparison because obviously an Earth orbiter is close by, whereas this other spacecraft is all the way out at Mars, and so there is going to be more noise. I say I have contention with that. I believe that with the large dishes, they have perfect, full quieting transmissions from that spacecraft.

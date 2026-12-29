@@ -1124,7 +1124,13 @@ All right, fellow hams, hear me when I tell you, my own signal coming back to me
 Well, it is. I don't think it was moon bounce because of that, because you wouldn't expect it to be so strong. But
 
 [01:18:59] Art Bell:  
-Not even close. Not even close. All right, back to the phones we go. Mount Pleasant, hello. Hello, hello there. Turn your device off, please.
+Not even close. Not even close. All right, back to the phones we go. Mount Pleasant, hello.
+
+[01:19:07] Caller 6 (Wade):  
+Hello.
+
+[01:19:07] Art Bell:  
+Hello there. Turn your device off, please.
 
 [01:19:10] Caller 6 (Wade):  
 It is off.
@@ -1153,11 +1159,11 @@ All right, all right. Thank you very, very much for the call. No, there's just r
 [01:20:24] Seth Shostak:  
 I wouldn't give up, Art. I think there is a way to explain it, but I got to say, the moon would work. But the 20 over 9, which of course is ham lingo for a really powerful receive signal.
 
-[01:20:35] Art Bell:  
-Yes.
+[01:20:34] Art Bell:  
+Yes. Yes.
 
 [01:20:35] Seth Shostak:  
-Yes. You know that's the hard part.
+You know, that's, that's the hard part.
 
 [01:20:39] Art Bell:  
 It's impossible, Seth. It's just not mathematically possible. But I guarantee you, it happened.

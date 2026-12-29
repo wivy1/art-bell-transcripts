@@ -1385,10 +1385,22 @@ Well, I'm not the devil, so you can't make it to me.
 No, I understand that, but you can actually take part in this for me.
 
 [01:55:12] Art Bell:  
-Well, I don't know about that. Yes.
+Well, I don't know about that. I don't know.
+
+[01:55:13] Caller 18 (Stewart):  
+I have a son.
+
+[01:55:14] Art Bell:  
+Yes.
 
 [01:55:15] Caller 18 (Stewart):  
-Well, I have a son who is a- he's in a band out of Athens, Georgia.
+Well, I- I have a son who is a- he's in a band
+
+[01:55:18] Art Bell:  
+Yes.
+
+[01:55:18] Caller 18 (Stewart):  
+out of Athens, Georgia.
 
 [01:55:20] Art Bell:  
 Yes.
@@ -1742,7 +1754,13 @@ No, it is not.
 It can be used for good. Of course, it can.
 
 [02:14:23] Art Bell:  
-Well, just like religion, it's like anything else. Capitalism is simply a successful economic scheme. Now,
+Well, thank you.
+
+[02:14:23] Caller 22 (Jim):  
+Just like religion.
+
+[02:14:24] Art Bell:  
+It's like anything else. Capitalism is simply a successful economic scheme. Now,
 
 [02:14:30] Caller 22 (Jim):  
 It is a scheme. You're right there. Yeah.

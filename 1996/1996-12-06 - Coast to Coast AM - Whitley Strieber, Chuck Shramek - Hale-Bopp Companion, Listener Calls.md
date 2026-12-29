@@ -946,10 +946,10 @@ Yeah. Now I am as open-minded as anyone. However, there's a famous saying, and I
 Yes. To,
 
 [00:57:19] Caller 10:  
-I mean, actually, postulate that it's coexisting in the same region of space as the comet, and not just apparently. Much less that it's anything other than a natural object. You know, you have to go for the simple explanation before you go for the more complex. All right. What is what
+I mean, actually, postulate that it's coexisting in the same region of space as the comet, and not just apparently. Much less that it's anything other than a natural object. You know, you have to go for the simple explanation before you go for the more complex. That's Occam's razor.
 
-[00:57:39] Art Bell:  
-Is the simple explanation?
+[00:57:37] Art Bell:  
+All right. What is- what is the simple explanation?
 
 [00:57:41] Caller 10:  
 The simple explanation is that it is something natural. We don't know what it is. Science can't explain things overnight. As a caller a moment ago said, we do have a culture and a society that is always eager for instant gratification and easy answers. And science, unfortunately, is a system that relies on checks and balances, replication of data.

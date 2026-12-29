@@ -1156,19 +1156,19 @@ So that's all I can say right now.
 Yes, I enjoy your show immensely, and you know, it seems like you're the only person doing your kind of work on the radio. And you know, it's a wonderfully unique and an exciting operation.
 
 [01:33:47] Art Bell:  
-It is different, and I appreciate
+It is different, isn't it?
 
 [01:33:48] Caller 16:  
-It.
+And I appreciate it.
 
 [01:33:48] Art Bell:  
 Oh, I appreciate that comment. Thank you.
 
 [01:33:51] Caller 16:  
-Okay,
+Okay, thank you.
 
 [01:33:51] Art Bell:  
-Thank you. Take care. Poor Bob Dole is not going to be allowed to use the Soul Man Dole Man song anymore. The Soul Man people are facing, or telling Bob Dole, he faces legal action if he continues to use that song. So they're probably not Republicans, I guess. So we can talk about whatever you wish. I'm having a terrible, terrible time talking about this gay marriage business. I got a fax from Sean, which is classic in Yucca Valley. It has to be a classic, he says. Hi, Art, Ross Perot, with his refusal to spend his own money, and now his choice of little-known economist Pat Choate as VP, has managed now to snatch political oblivion from the jaws of borderline viability. And I love that statement. The crop circle, which was said to be captured forming in nine seconds flat on videotape, is now on my web page in the form of a diagram of where the lights were, the crop circle itself, and all of the details on my web page now. In addition, the world or the shape of the world. You remember that thing I read that everybody loved so much. If there were a hundred people representing the world, that also is on my web page because so many people asked for it. So that too is there tonight, along with that newspaper article written by me, written by me. Ha ha! About me. You're going to love that. You've got to take a look at that. There is a new Courtney Brown website. The jump point to that for Thursday's show. You might want to take a look also on my web page. All of that is up there for you tonight, right now. It is `www.artbell.com`. Back to the phones west of the Rockies. You're on the air. Hi.
+Take care. Poor Bob Dole is not going to be allowed to use the Soul Man Dole Man song anymore. The Soul Man people are facing, or telling Bob Dole, he faces legal action if he continues to use that song. So they're probably not Republicans, I guess. So we can talk about whatever you wish. I'm having a terrible, terrible time talking about this gay marriage business. I got a fax from Sean, which is classic in Yucca Valley. It has to be a classic, he says. Hi, Art, Ross Perot, with his refusal to spend his own money, and now his choice of little-known economist Pat Choate as VP, has managed now to snatch political oblivion from the jaws of borderline viability. And I love that statement. The crop circle, which was said to be captured forming in nine seconds flat on videotape, is now on my web page in the form of a diagram of where the lights were, the crop circle itself, and all of the details on my web page now. In addition, the world or the shape of the world. You remember that thing I read that everybody loved so much. If there were a hundred people representing the world, that also is on my web page because so many people asked for it. So that too is there tonight, along with that newspaper article written by me, written by me. Ha ha! About me. You're going to love that. You've got to take a look at that. There is a new Courtney Brown website. The jump point to that for Thursday's show. You might want to take a look also on my web page. All of that is up there for you tonight, right now. It is `www.artbell.com`. Back to the phones west of the Rockies. You're on the air. Hi.
 
 [01:36:05] Caller 17 (Italian Stallion):  
 Hi, Art Bell, the Italian Stallion.
@@ -2623,16 +2623,16 @@ Not not always. I mean, straight marriage many times, sir, is utterly dysfunctio
 Yeah. Most homosexuals, they claim that they were born gay, right?
 
 [03:07:51] Art Bell:  
-I think the majority probably
+I think the majority probably do.
 
 [03:07:52] Caller 35:  
-Do.
+Yeah, okay.
 
 [03:07:53] Art Bell:  
 Yeah.
 
 [03:07:53] Caller 35:  
-Okay. Now let's say that it was proven that homosexuality it was a lack of a certain gene. They were born without a certain gene, you know, in their genetic structor structure. Now, okay. Now let's say science, a scientist discovered that gene.
+Now let's say that it was proven that homosexuality it was a lack of a certain gene. They were born without a certain gene, you know, in their genetic structor structure. Now, okay. Now let's say science, a scientist discovered that gene.
 
 [03:08:08] Art Bell:  
 Okay.

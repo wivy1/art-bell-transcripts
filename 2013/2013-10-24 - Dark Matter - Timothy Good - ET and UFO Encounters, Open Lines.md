@@ -820,7 +820,13 @@ No, it just hovered above, right above our subdivision, there, right above our s
 Yep, that's the kind of thing. Thank you very much. That will convince you. Newspapers don't take off supersonically, and there is a division now in the world, and it's between those who have seen personally these things and those who have not. And I do truly understand the doubt of those who have not seen. There's nothing like seeing with your own eyes. It just it changes you, and you will always remain thusly changed. But if you haven't seen it, and you're only hearing descriptions, or worse yet, my best friend talked to somebody who saw. You know, it's just it's not enough. It's not convincing in any way. And maybe it is that we live now in a different, more modern age. I don't know. Let's go to California and Gordon. I believe it is Gordon.
 
 [01:38:13] Caller 3 (Gordon):  
-Yes. Hello. Hi. Glad to have reached you. I got a couple of things. One is something that I saw personally, and this was oh, 30 years ago when I was a kid. But it looked like a meteor streaking across the sky, and I thought, wow, that's really cool. And then all of a sudden, it made a right angle. I said, okay, meteors do not do that.
+Yes. Hello.
+
+[01:38:14] Art Bell:  
+Hi.
+
+[01:38:14] Caller 3 (Gordon):  
+Glad to have reached you. I got a couple of things. One is something that I saw personally, and this was oh, 30 years ago when I was a kid. But it looked like a meteor streaking across the sky, and I thought, wow, that's really cool. And then all of a sudden, it made a right angle. I said, okay, meteors do not do that.
 
 [01:38:39] Art Bell:  
 Yes.
@@ -2257,10 +2263,22 @@ I'm gonna go out on a limb here. I'm gonna say more in the summer, and the reaso
 I completely agree with that. However, the reason I'm calling, remember a few years ago, actually no, as recent I think it's two years ago, there was a huge UFO sighting all over this part of Canada, and it was huge, heavy lights, and it was seen from all of Manitoba throughout Saskatchewan. Remember? Do you remember that?
 
 [03:00:44] Art Bell:  
-I actually do remember it. Yes, I remember the reports of it. Yes.
+I actually do remember it. Yes.
+
+[03:00:46] Caller 30 (Jason):  
+And actually, it made-
+
+[03:00:47] Art Bell:  
+I remember the reports of it. Yes.
 
 [03:00:49] Caller 30 (Jason):  
-Yeah, made mainstream media and everything. I just found that really remarkable, just because it's not, you know, guy in his backyard looking up at the sky.
+Yeah, made mainstream media and everything. I just
+
+[03:00:53] Art Bell:  
+That's right.
+
+[03:00:53] Caller 30 (Jason):  
+found that really remarkable, just because it's not, you know, guy in his backyard looking up at the sky.
 
 [03:01:00] Art Bell:  
 Gotcha. What is the most evil thing you've ever done, Jason?

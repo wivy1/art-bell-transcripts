@@ -214,7 +214,13 @@ Wait a minute, sir. Hold on. Hold on. Slow down.
 Slow down. No, no, no.
 
 [00:31:15] Art Bell:  
-You slow down. I'm just trying to get you to slow down. Sure. Do that for me. All right. Look here now. Rush never claimed to be objective. Rush claims.
+You slow down. I'm just trying to get you to slow down.
+
+[00:31:18] Caller 3:  
+Sure.
+
+[00:31:18] Art Bell:  
+Do that for me. All right. Look here now. Rush never claimed to be objective. Rush claims.
 
 [00:31:24] Caller 3:  
 That's for sure.
@@ -902,10 +908,16 @@ That's a whole separate and fascinating topic. There are there's really a fascin
 Well, you know, you think about it. The kind of people that go into space tend to be alpha personalities.
 
 [01:15:15] Art Bell:  
-Very alpha.
+Very alpha, yes.
 
 [01:15:16] Tess Gerritsen:  
-People who are take charge people. That's right. What happens when you get six of them together in one little space? And you know, space travel it's very stressful. A lot of the flight surgeons I've talked to said their worst concern about long term space flight to Mars is not really the physical effects, although that's a problem. It's the emotional effects. Is somebody going to go bonkers up there? It has happened. There has been a problem, and it happened aboard Mir. One of the cosmonauts who was up there, his mother died while he was up in space, and he was so grief stricken and so upset that he locked himself away in one of the modules and would not talk to Russian mission control for two weeks.
+People who are take charge people.
+
+[01:15:18] Art Bell:  
+That's right.
+
+[01:15:18] Tess Gerritsen:  
+What happens when you get six of them together in one little space? And you know, space travel it's very stressful. A lot of the flight surgeons I've talked to said their worst concern about long term space flight to Mars is not really the physical effects, although that's a problem. It's the emotional effects. Is somebody going to go bonkers up there? It has happened. There has been a problem, and it happened aboard Mir. One of the cosmonauts who was up there, his mother died while he was up in space, and he was so grief stricken and so upset that he locked himself away in one of the modules and would not talk to Russian mission control for two weeks.
 
 [01:16:00] Art Bell:  
 Two weeks.
@@ -1276,7 +1288,19 @@ Do you remember the movie Contact?
 Yes, I do.
 
 [01:38:23] Art Bell:  
-You remember when the question was asked in order to get a ride on the space station? If you do connect with extraterrestrials, are you willing to say that you believe? Do you believe in God? In other words, that was a qualifier to take the ride. Yes. Uh huh. Yes. So if you were in that hot seat, you wouldn't be riding.
+You remember when the question was asked in order to get a ride on the space station? If you do connect with extraterrestrials, are you willing to say that you believe? Do you believe in God? In other words, that was a qualifier to take the ride.
+
+[01:38:39] Tess Gerritsen:  
+That was the qualifier.
+
+[01:38:41] Art Bell:  
+Yes. Uh huh.
+
+[01:38:42] Tess Gerritsen:  
+Yes.
+
+[01:38:43] Art Bell:  
+So if you were in that hot seat, you wouldn't be riding.
 
 [01:38:47] Tess Gerritsen:  
 I'm afraid I wouldn't be riding because again, you know, the skeptic in me.
@@ -2267,7 +2291,13 @@ Are you? You're serious? You're serious here?
 Yeah.
 
 [02:30:28] Art Bell:  
-You're going to hunt down some rabbits and squirrels. Correct. And then when you do, you're going to eat them.
+You're going to hunt down some rabbits and squirrels?
+
+[02:30:30] Caller 11:  
+Correct.
+
+[02:30:30] Art Bell:  
+And then when you do, you're going to eat them.
 
 [02:30:33] Caller 11:  
 That's what I was planning to do.

@@ -1730,8 +1730,11 @@ Roswells, Art. Seth, I have a quick comment and a question for you. You know, I 
 [03:00:10] Art Bell:  
 November.
 
+[03:00:11] Caller 11:  
+Yes.
+
 [03:00:11] Seth Shostak:  
-Yes. Yes.
+Yes. It is.
 
 [03:00:12] Caller 11:  
 I'm in Arkansas, and in the night sky, when should I be able to spot it, and what direction should I look in? Thank you very much, sir.
@@ -1739,8 +1742,11 @@ I'm in Arkansas, and in the night sky, when should I be able to spot it, and wha
 [03:00:24] Caller 11:  
 Thank you, Art.
 
+[03:00:24] Art Bell:  
+All right. Thank you.
+
 [03:00:25] Seth Shostak:  
-Thank you.
+Yep.
 
 [03:00:26] Seth Shostak:  
 Yeah, that's a good question. You might actually I'm going to give you an answer here, but you might want to consider, for example, going to one of the websites. Well, for example, Astronomy Magazine or Sky and Telescope Magazine, because they're going to have a lot about where to look for Comet ISON. In fact, it's going to. It still requires a telescope right now. It's not bright enough to see without a small telescope. If you're an amateur astronomer, you can find it. But you know, in a month from now, you should be able to see it without the telescope. Certainly with a pair of binoculars, but even with your naked eye, I think that depends. But probably, and you should get up early, you know, before dawn, look for Mars in the sky. That'll be fairly bright, and it's pretty close to Mars, so that's your guidepost to finding ISON.

@@ -1006,7 +1006,7 @@ You sound like you imagine it is dire.
 Oh, I think climate change is a big time serious problem. Absolutely, I think it's the biggest problem on the planet right now. I really do. I think that-
 
 [01:40:28] Art Bell:  
-I'm sorry. Do you think that our government is either, A, planning for it properly now, knowing what's coming, or, B, possibly even conducting some black programs right now, trying to modify it?
+Do you think that our- Do you- I'm sorry. Do you think that our government is either, A, planning for it properly now, knowing what's coming, or, B, possibly even conducting some black programs right now, trying to modify it?
 
 [01:40:44] Stephan A. Schwartz:  
 Well, as to the latter, I mean, I just I don't know about that. Although I don't think so because you know there was this recent story about the seeding of this new chemical they found that produces rain, and it produces localized rain. But you see, weather, climate change, that's not a good solution. I mean, in fact, that's a really dumb solution because we know that this stuff is this is a global system. We have got to approach this globally. You can't do it locally.

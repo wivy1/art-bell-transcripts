@@ -24,7 +24,13 @@ Top of the morning, everybody. 241 affiliates now strong across the nation, and 
 Ah, hi. I'd like to speak with Art Bell, if I can.
 
 [00:22:22] Art Bell:  
-That's me, sir. We don't have a call screener. We just put you on the air. So this is it. You're on.
+That's me, sir. We don't have a call screener. We just put you on the air. So-
+
+[00:22:25] Caller 1:  
+Oh, okay.
+
+[00:22:26] Art Bell:  
+This is it. You're on.
 
 [00:22:27] Caller 1:  
 Oh, well, thank you, sir. I'm calling from Houston, Texas.

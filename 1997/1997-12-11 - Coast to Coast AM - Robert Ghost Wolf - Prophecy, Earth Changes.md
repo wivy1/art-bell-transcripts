@@ -1430,7 +1430,13 @@ The Gnostic movement.
 Yeah.
 
 [02:26:22] Robert Ghost Wolf:  
-I mean the Gnostic beliefs. Yes. Yes, I am.
+You mean the Gnostic beliefs?
+
+[02:26:24] Caller 8 (Andy):  
+Yes.
+
+[02:26:24] Robert Ghost Wolf:  
+Yes, I am.
 
 [02:26:26] Caller 8 (Andy):  
 Okay. And what I was commenting upon is there was in more or less recent years, last 20, 30 years, there was a text found in Egypt, a series of texts rather, called the that are referred to as the Nag Hammadi Library.

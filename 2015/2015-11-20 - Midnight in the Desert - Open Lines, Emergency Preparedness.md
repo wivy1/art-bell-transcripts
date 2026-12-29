@@ -1813,13 +1813,19 @@ All right.
 I'll keep you posted, Art, on all the decisions being made here.
 
 [01:46:28] Art Bell:  
-All right, because it's quite
+All right. I-
 
 [01:46:28] Caller 20 (Mark):  
-Interesting.
+Because it's quite interesting.
 
 [01:46:29] Art Bell:  
-Please do. Thanks a million. Take care. That's Mark in Switzerland. Yeah, the world is in a state that I haven't seen it in my lifetime. Have you, the rest of you? And thank you, by the way, for the call all the way from Switzerland. That and a guy in a bus in Beijing. Wow. And again, for the rest of the world, MITD five five will get you here free of charge. Skype. Let's go to Anchorage, Alaska, on the phone. Hi.
+Yes. Please do. Thanks a million.
+
+[01:46:31] Caller 20 (Mark):  
+Will do.
+
+[01:46:32] Art Bell:  
+Take care. That's Mark in Switzerland. Yeah, the world is in a state that I haven't seen it in my lifetime. Have you, the rest of you? And thank you, by the way, for the call all the way from Switzerland. That and a guy in a bus in Beijing. Wow. And again, for the rest of the world, MITD five five will get you here free of charge. Skype. Let's go to Anchorage, Alaska, on the phone. Hi.
 
 [01:47:06] Caller 21:  
 Art?

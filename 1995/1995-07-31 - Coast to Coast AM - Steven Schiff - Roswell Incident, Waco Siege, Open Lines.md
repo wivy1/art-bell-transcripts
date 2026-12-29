@@ -371,10 +371,10 @@ There is no.
 Doesn't exist. There can always be special circumstances, I guess. But the military has a system for disposing of records in any event, and the system is, as a form is filled out when records are destroyed, that at least records what they were and who destroyed them. And again, authority means under what military regulation, because the military paperwork is identified under military regulations, and someone's supposed to put down ‘According to this Air Force regulation, this is why they're destroyed.’ That paperwork doesn't exist in this particular case. The military's response is it doesn't exist for the records of 1950 either. Implication: Whatever happened, happened, and it shouldn't have. But it's not a conspiracy. But I think that those records had the most likely chance of having good information in internal communication in the military about what happened at Roswell.
 
 [00:28:02] Art Bell:  
-I
+I too-
 
 [00:28:02] Steven Schiff:  
-Too, unfortunately, we don't have them.
+And unfortunately, we don't have them.
 
 [00:28:03] Art Bell:  
 I too have a military background, and so I'll ask you this: How likely or how unusual a circumstance is it that records covering that period of a time for any base would be without authority or known authority destroyed? How unusual is it for this to have been done?
@@ -465,10 +465,10 @@ Yeah, I'm sure they do a lot lately, as a matter of fact. All right, onward. I g
 Well, and there's a possibility that could happen. The GAO told me that about 20 members of Congress had registered requests with them for copies of the report when it was available. And we just therefore a number of members are already showing interest in it, and they might have a suggestion. And that that brings me to the how to order part, if I can take a second here.
 
 [00:35:51] Art Bell:  
-You certainly may. It's
+You certainly may.
 
-[00:35:53] Steven Schiff:  
-In the the GAO says that people may request this report, and I'm reading now from the back cover of the report, and it's it says the first the first copy of each GAO report and testimony is free, and then they say additional copies are $2 each, and they say the following the order should be sent to the following address, accompanied by a check for the superintendent documents. They mean, of course, if you're ordering more than one.
+[00:35:52] Steven Schiff:  
+It's in the- the GAO says that people may request this report, and I'm reading now from the back cover of the report, and it's it says the first the first copy of each GAO report and testimony is free, and then they say additional copies are $2 each, and they say the following the order should be sent to the following address, accompanied by a check for the superintendent documents. They mean, of course, if you're ordering more than one.
 
 [00:36:18] Art Bell:  
 But if you want one, it's free.
@@ -772,10 +772,10 @@ The Bureau of Alcohol, Tobacco, and Firearms, which did the original raid on Feb
 Yes.
 
 [00:57:23] Steven Schiff:  
-And Secretary Bentsen, whom I greatly admire in many respects, but his testimony I was astounded by it. His testimony was when he got that memo, he did absolutely nothing. I mean, just did nothing. Essentially threw it away. And the reason he gave was it wasn't our problem anymore. I mean, this had been turned over to the Department of Justice, and it was no longer a Treasury responsibility. Now, that's sort of like the proverbial waiter saying, "That's not my table." I mean, it's not even
+And Secretary Bentsen, whom I greatly admire in many respects, but his testimony I was astounded by it. His testimony was when he got that memo, he did absolutely nothing. I mean, just did nothing. Essentially threw it away. And the reason he gave was it wasn't our problem anymore. I mean, this had been turned over to the Department of Justice, and it was no longer a Treasury responsibility. Now, that's sort of like the proverbial waiter saying, "That's not my table." I mean-
 
-[00:57:56] Art Bell:  
-The polite equivalent of "We're passing this on to the archive department."
+[00:57:55] Art Bell:  
+It's not even the polite equivalent of "We're passing this on to the archive department."
 
 [00:57:59] Steven Schiff:  
 I don't think I don't think the memo got there necessarily. Here is the point: Secretary Bentsen is entirely correct when he says that the Treasury Department was out of responsibility, and and the Justice Department had taken it over.

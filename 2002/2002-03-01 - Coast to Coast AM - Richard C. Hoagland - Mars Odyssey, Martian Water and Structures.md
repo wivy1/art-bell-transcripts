@@ -1979,10 +1979,10 @@ Yes.
 Okay.
 
 [02:10:54] Caller 3:  
-And I think one that's
+And I think-
 
 [02:10:54] Richard C. Hoagland:  
-In color.
+The one that's in color.
 
 [02:10:55] Caller 3:  
 Yes. Everybody says you know it looks like a city. Yes, it does, but it looks like an ancient city to me.

@@ -1598,10 +1598,10 @@ A couple.
 Yeah, we lost a couple guys that were crushed. They were alive. I was talking to them earlier. But they just you know they had too many internal injuries.
 
 [02:01:36] Art Bell:  
-Right. But the
+Right.
 
 [02:01:39] Richard Picciotto:  
-When I talk about the 14 of us, the 12 firemen, the civilian, and the cop that they're the ones that got out, that survived.
+But the, when I talk about the 14 of us, the 12 firemen, the civilian, and the cop that they're the ones that got out, that survived.
 
 [02:01:53] Art Bell:  
 Ah. Then how did they? Did you? Once they finally got to you, I mean, after all this time, and they finally got to you, then how were you extracted?
@@ -2012,10 +2012,10 @@ This is Steve from Aspen, Colorado.
 Hi, Steve.
 
 [02:35:31] Caller 12 (Steve):  
-I uploaded two of the pictures that the chief was talking about to Keith. So they're on the webmaster's site. The one was of the wreckage, or all that was left after the two buildings collapsed, was the six or so stories where the void was. That's one of the photographs that you can see, and the other one was walking out over the debris field with all the white powder. So those two pictures have been sent to Keith. Just with
+I uploaded two of the pictures that the chief was talking about to Keith. So they're on the webmaster's site. The one was of the wreckage, or all that was left after the two buildings collapsed, was the six or so stories where the void was. That's one of the photographs that you can see, and the other one was walking out over the debris field with all the white powder. So those two pictures have been sent to Keith. Just the-
 
 [02:35:56] Art Bell:  
-Those be two of the ones, Chief?
+Would those be two of the ones, Chief?
 
 [02:35:58] Richard Picciotto:  
 Yeah, actually, hi, Steve.

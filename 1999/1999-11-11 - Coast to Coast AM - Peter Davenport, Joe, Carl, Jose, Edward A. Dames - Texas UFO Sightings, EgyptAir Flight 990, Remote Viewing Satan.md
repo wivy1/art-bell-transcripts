@@ -352,16 +352,16 @@ How long have you been doing what you're doing?
 My 11th year here. 11 years.
 
 [00:26:20] Art Bell:  
-Other than this particular incident, do you have any reason to believe that there are things flying in our skies? You know, for that these 11 years, and not just from your own experience, but talking to other controllers, that there are in fact things flying in our skies. I
+Other than this particular incident, do you have any reason to believe that there are things flying in our skies? You know, for that these 11 years, and not just from your own experience, but talking to other controllers, that there are in fact things flying in our skies that are-
 
-[00:26:35] Joe:  
-Personally believe that.
+[00:26:34] Joe:  
+I personally believe that. Yes.
 
 [00:26:37] Art Bell:  
 Yes.
 
 [00:26:37] Joe:  
-Yes. Yes. I've heard of too many reports from general aviation pilots, or I guess last year there was a couple of air carrier pilots saw something also, and then this morning, as we you talked about earlier, Kansas City Center had the executive jet pilots.
+Yes. I've heard of too many reports from general aviation pilots, or I guess last year there was a couple of air carrier pilots saw something also, and then this morning, as we you talked about earlier, Kansas City Center had the executive jet pilots.
 
 [00:26:59] Art Bell:  
 Exactly. and
@@ -1610,10 +1610,10 @@ That's right. Yes,
 Like that. So what was making this happen? And that is why I wanted to investigate this idea that I think that Father Malachi Martin would have condoned of taking a look at the shadows, because good is everywhere. Good doesn't hide, and it doesn't need to be exposed. It's right out there. But this thing that we call evil, whether it's in the mind of man or whether it exists as a field force or whatever, it does best when it hides in the shadows. And what technical remote viewing can do is expose it. It can shine a light in those little shadowy nooks and corners, and that's what it does.
 
 [02:04:37] Art Bell:  
-Kip Kinkel, who just killed his parents and then went to school and killed people, was just sentenced to life, what amounts to life in prison. And he made a statement, you know, in court the way they get to do after or prior to sentencing or whatever. And he talked about killing his parents, you know, almost calmly, and then the students calmly. And he, no doubt, said what his lawyers told him to say or what they cooked up beforehand about the regret and so forth. But it was really flat, Ed. It was like, you know, like, like eyes with. If you've ever seen somebody's eyes with nothing in them, just flat. That's the way the statement came out, kind of flat. This kid killed his parents and then killed other school children, and he's only one of many. Lately, it's been horrid. Not, as a matter of fact, not just children, but adults too. In Honolulu recently, Seattle. I think
+Kip Kinkel, who just killed his parents and then went to school and killed people, was just sentenced to life, what amounts to life in prison. And he made a statement, you know, in court the way they get to do after or prior to sentencing or whatever. And he talked about killing his parents, you know, almost calmly, and then the students calmly. And he, no doubt, said what his lawyers told him to say or what they cooked up beforehand about the regret and so forth. But it was really flat, Ed. It was like, you know, like, like eyes with. If you've ever seen somebody's eyes with nothing in them, just flat. That's the way the statement came out, kind of flat. This kid killed his parents and then killed other school children, and he's only one of many. Lately, it's been horrid. Not, as a matter of fact, not just children, but adults too. In Honolulu recently, Seattle. Everything's upside down.
 
 [02:05:38] Edward A. Dames:  
-That Malachi Martin was trying. He was a voice in the wilderness. He was trying to tell us that that evil is real, and if we turn our backs on it, it's free to operate. If we pretend it's not there or deny its existence, it's free to operate and it will operate and grow. In fact, it's being fed. And whether or not it's a field force, whether or not a just a meme or cultural idea. It doesn't matter. It's growing, and a light needs to be turned on. It. It needs to be watched, and that's what Malachi Martin was trying to tell us.
+I think that Malachi Martin was trying. He was a voice in the wilderness. He was trying to tell us that that evil is real, and if we turn our backs on it, it's free to operate. If we pretend it's not there or deny its existence, it's free to operate and it will operate and grow. In fact, it's being fed. And whether or not it's a field force, whether or not a just a meme or cultural idea. It doesn't matter. It's growing, and a light needs to be turned on. It. It needs to be watched, and that's what Malachi Martin was trying to tell us.
 
 [02:06:16] Art Bell:  
 And so you rushed in where other angels feared to tread, and remote viewed Satan. Now, you said he's got an operative here on Earth. Might that be the Antichrist?
@@ -1767,10 +1767,10 @@ I don't know if I like that.
 You would if you knew what the answer was. The you would if you did it? Because if you look, if one does that as a remote viewer, one finds out what mankind really is. There's a secret. There's a grand secret here. There's a wonderful thing that we are that we don't know, and that's the discovery of doing something like that. We go our whole lives not knowing what we really are and what we're really capable of doing, and that's the secret that I found.
 
 [02:14:43] Art Bell:  
-That's a pretty serious secret. It
+That's a pretty serious secret.
 
 [02:14:45] Edward A. Dames:  
-Is,
+It is.
 
 [02:14:46] Art Bell:  
 And I know TRV is bad at timelines. But did you find out anything about the manner of your death at all, or how much time you have left?
@@ -1952,7 +1952,19 @@ I think what it will do is affect the weather patterns to the degree where we wi
 Yeah, superstorms. All right. Somebody faxed me the following that I respect, Ed, and I want to ask you about it. Again, it's a hard question. You gave very specific, detailed, verifiable, ultimately observations about EgyptAir and what happened. The faxer says, in all, Ed is always enigmatic and provocative, but as ever, you know, after hearing him over time and reading some of the past transcripts carefully, I have the impression that he combines some genuine remote viewing data with information that is available to him through his more earthly contacts. At times, I feel he throws in some finely finessed curves. In other words, that there are a lot of people who think that your separation from the military and the contacts you had
 
 [02:29:28] Edward A. Dames:  
-Was not a separation, a complete separation. I hear this all the time, and there's nothing I can do to really ameliorate that. I can't outrun my legacy as an intelligence officer at very high levels of the government, and so the I think that there wouldn't be. I mean, what intelligence agency is connected so closely with the International Civil Aviation Organization that it monitors cockpit goings-on of all airliners? Common sense would tell you that there that is not a high priority, even if it ever existed. So, common sense really isn't used with conspiracy theorists.
+Was not a separation, a complete separation.
+
+[02:29:30] Art Bell:  
+Yeah.
+
+[02:29:30] Edward A. Dames:  
+I hear this all the time,
+
+[02:29:31] Art Bell:  
+Yeah.
+
+[02:29:31] Edward A. Dames:  
+And there's nothing I can do to really ameliorate that. I can't outrun my legacy as an intelligence officer at very high levels of the government, and so the I think that there wouldn't be. I mean, what intelligence agency is connected so closely with the International Civil Aviation Organization that it monitors cockpit goings-on of all airliners? Common sense would tell you that there that is not a high priority, even if it ever existed. So, common sense really isn't used with conspiracy theorists.
 
 [02:30:11] Art Bell:  
 Anyway, it wouldn't matter how you denied it. People are going going to think whatever they want to think about you.
@@ -2102,13 +2114,13 @@ But you said a mother and an infant. The love between them would bring this cont
 It would be symbolic enough to allow the visitors to know that we acknowledge what the agenda is. It isn't technology. This is not about technology.
 
 [02:38:14] Art Bell:  
-Or it's about of that, yeah, or
+Or that because of that-
 
-[02:38:16] Edward A. Dames:  
-That
+[02:38:14] Edward A. Dames:  
+It's about humanness. It's about being human.
 
-[02:38:18] Art Bell:  
-The demonstration, I guess you could call it, or the acknowledgement, the knowledge that we knew this was what it was all about would be sufficient to perhaps initiate contact. Roughly correct?
+[02:38:17] Art Bell:  
+Yeah, or that the demonstration, I guess you could call it, or the acknowledgement, the knowledge that we knew this was what it was all about would be sufficient to perhaps initiate contact. Roughly correct?
 
 [02:38:31] Edward A. Dames:  
 Correct.

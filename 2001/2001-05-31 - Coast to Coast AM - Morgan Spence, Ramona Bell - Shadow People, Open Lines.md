@@ -1163,7 +1163,7 @@ No, we don't. But what I do think is interesting is that women may be more likel
 Okay.
 
 [01:32:10] Morgan Spence:  
-Because and it's interesting that women have demonstrated and well, they call it intuition. I don't like the word intuition because it implies something magical in a lot of people's minds. I like to use the word or the phrase instinctive intelligence. And women seem to have an instinctive intelligence when it comes to their children, whether those children are natural, naturally theirs, or whether they're adopted children. They seem to have some ability to have this, and it may be because of the hormones. And yet, it doesn't mean that it's the hormones that's causing the phenomenon. That's sort of backwards thinking, I believe. And that's also it wouldn't explain the males that have this experience. Although males do have many of the same hormones we have as women, it's just that they don't necessarily have them quite as strong most of the time, but then even in the homosexual community, you see people who have different amounts of hormones given their physical sex that you would expect them to have.
+Because and it's interesting that women have demonstrated and proven ins- Well, they call it intuition. I don't like the word intuition because it implies something magical in a lot of people's minds. I like to use the word or the phrase instinctive intelligence. And women seem to have an instinctive intelligence when it comes to their children, whether those children are natural, naturally theirs, or whether they're adopted children. They seem to have some ability to have this, and it may be because of the hormones. And yet, it doesn't mean that it's the hormones that's causing the phenomenon. That's sort of backwards thinking, I believe. And that's also it wouldn't explain the males that have this experience. Although males do have many of the same hormones we have as women, it's just that they don't necessarily have them quite as strong most of the time, but then even in the homosexual community, you see people who have different amounts of hormones given their physical sex that you would expect them to have.
 
 [01:33:12] Art Bell:  
 Sure.
@@ -1781,7 +1781,13 @@ Exactly, exactly. Pinch me, I'm dreaming, or hum something. I'm afraid. I'm havi
 Yeah, but there's at least an even chance that what happened to her was real.
 
 [02:30:18] Morgan Spence:  
-I believe so. I believe you know perception is something that is very unreliable, and so we may perceive that things are dreams. You know, I have friends who say, "Well, why do you insist this was just a dream? Why don't you just go ahead and say you've been abducted?" Well, first of all, I don't like to be judged, and most people will judge you if you say that. And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
+I believe so. I believe you know perception is something that is very unreliable, and so we may perceive that things are dreams. You know, I have friends who say, "Well, why do you insist this was just a dream? Why don't you just go ahead and say you've been abducted?" Well, first of all, I don't like to be judged, and most people will judge you if you say that.
+
+[02:30:35] Art Bell:  
+That's true.
+
+[02:30:35] Morgan Spence:  
+And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
 
 [02:31:19] Art Bell:  
 Yeah. Well, the kind of communication that went on there, we can all do without. Anything else, ma'am?
@@ -2093,7 +2099,13 @@ I just wanted to share a couple stories with you about my experiences with the s
 Turned into a- I'm sorry?
 
 [02:52:00] Caller 13 (Mark):  
-It was kind of shaped like a dog. It was like I don't know, like a wolf or something, but it was hard to make out like it was some sort of canine.
+It was kind of shaped like a dog. It was like I don't know, like a wolf or something, but it was hard to make out, like-
+
+[02:52:10] Art Bell:  
+And then it disappeared?
+
+[02:52:10] Caller 13 (Mark):  
+It was some sort of canine.
 
 [02:52:12] Art Bell:  
 Yep.

@@ -1492,7 +1492,13 @@ And not crashing. Or we've also had reports of objects of coming out of the seaw
 That's right.
 
 [02:48:29] Colm Kelleher:  
-Moving at in excess of 50 knots. Yes. You know, and this was mostly in the China Sea back in the 1950s, where these objects, you know, this kind of technology was not available.
+Moving at in excess of 50 knots.
+
+[02:48:32] Art Bell:  
+Yes.
+
+[02:48:32] Colm Kelleher:  
+Which, you know, and this was mostly in the China Sea back in the 1950s, where these objects, you know, this kind of technology was not available.
 
 [02:48:43] Art Bell:  
 Yes, I'm aware of this. They would seem to move through the earth when they do, and through the sea, just as we would move almost through the air.

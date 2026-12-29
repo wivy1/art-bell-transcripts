@@ -235,10 +235,10 @@ Okay, great. Listen, I really want to thank you, Art, for that interview and ask
 Oh, in Waco. I don't think so. I had somebody on about that long ago, but it wasn't him.
 
 [00:27:04] Caller 4:  
-Well, Dan Gifford used to work for the New York Times. He was a professional journalist, and then he spent $1.5 million of his own money doing this documentary, and he was nominated for an Academy Award. Siskel and Ebert reviewed it, and
+Well, Dan Gifford used to work for the New York Times. He was a professional journalist, and then he spent $1.5 million of his own money doing this documentary, and he was nominated for an Academy Award. Siskel and Ebert reviewed it, and they gave it two -
 
 [00:27:18] Art Bell:  
-I was very much aware of that. Oh, sure.
+Yeah, I was, I was very much aware of that. Oh, sure.
 
 [00:27:20] Caller 4:  
 Yeah, and then his executive producer did a follow-on, which is his name is Mike McNulty. It's called "Rules of Engagement: A New Revelation," and I believe if people do a search on the internet, they can find those. And there was David T. Hardy was a lawyer, but anyway, the disturbing thing about the FBI is the evidence in Dan Gifford's movie. He interviews the sheriff there at Waco, and he also interviewed the coroner there. And the records were taken from the coroner, and they were promised to be returned, and they were never returned.
@@ -1594,10 +1594,10 @@ Yeah, you know, 47. But I'll tell you, the stuff that's going on down there is j
 No.
 
 [01:22:40] Caller 21 (Rose):  
-But I used to think it was, you know, propaganda until I had experienced it myself firsthand. And I went back to refer to the book, and they had mentioned the white room, and it was that's where I saw that guy, the one that was a that
+But I used to think it was, you know, propaganda until I had experienced it myself firsthand. And I went back to refer to the book, and they had mentioned the white room, and it was that's where I saw that guy, the one that was a -
 
 [01:23:01] Art Bell:  
-You later identified on the internet. That's amazing.
+That you later identified on the internet. That's amazing.
 
 [01:23:04] Caller 21 (Rose):  
 Yes. Yes.

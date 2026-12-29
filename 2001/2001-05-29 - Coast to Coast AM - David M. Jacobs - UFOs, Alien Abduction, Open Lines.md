@@ -716,13 +716,13 @@ Well, the problem here is that it's already advanced through the generations of 
 You know, Professor, what you're saying tonight has a lot potentially in common with Zecharia Sitchin, doesn't it?
 
 [01:16:42] David M. Jacobs:  
-Well, you know, Sitchin, of course, thinks that there was alien contact way back when, and that
+Well, you know, Sitchin, of course, thinks that there was alien contact way back when, and-
 
 [01:16:49] Art Bell:  
-We were gold miners, actually.
+Yeah. That we were gold miners, actually.
 
 [01:16:52] David M. Jacobs:  
-Yeah,
+Yeah, I-
 
 [01:16:53] Art Bell:  
 Slaves, hive type civilization.
@@ -1817,10 +1817,10 @@ Yeah, John Mack and Dave Pritchard were co-chairs for that meeting.
 Right.
 
 [02:31:08] Caller 10 (Brian):  
-Yeah. The title of my paper there was "Possible Telepathic Spread of UFO Abduction Stories," and I just made the point that if there was telepathic rapport between aliens and people, that there might be telepathic rapport between people and people, and also the abductees and the hypnotherapists. So, I yeah, I think
+Yeah. The title of my paper there was "Possible Telepathic Spread of UFO Abduction Stories," and I just made the point that if there was telepathic rapport between aliens and people, that there might be telepathic rapport between people and people, and also the abductees and the hypnotherapists. So, I guess-
 
 [02:31:39] Art Bell:  
-A good question might be how many of them are hybrids.
+Yeah, I think a good question might be how many of them are hybrids.
 
 [02:31:44] Caller 10 (Brian):  
 Well, you don't even have to be a well. I guess that's a that's the point. But my I'm coming back to a couple books that I found. There's telepathy happens so frequently between people, and it's actually enhanced. Telepathic rapport is enhanced by hypnosis. So I brought up the problem of people doing hypnosis and having in mind the abduction format, and then having their subjects extract the story from their own mind and parrot it back to them, it gets a little complicated. You don't know if you're hearing what's already in your head, and it.

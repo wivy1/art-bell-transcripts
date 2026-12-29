@@ -616,7 +616,13 @@ We'll take what they can get. So I was forced to sue them in state court. I've g
 How do you feel being in private practice now versus having you know the big federal government behind you?
 
 [00:54:31] Stanley Alpert:  
-It's interesting. You know, they're sort of two separate legal systems. The federal government thing is really statutes that get written out of Washington. The private lawsuits that I bring are more out of the common law tradition that came from England, which is basic principles of human justice. You know, like don't hit me over the head, or I can sue you, or you know, use your property so it's not to hurt my property. That's a basic, decent, conservative value that we have in property rights. So, in my new job, I use these sort of common law principles. And the funny thing is, you think the almighty power of the federal government is so wondrous? It sure is. But there's these private principles sometimes are even more powerful. There's a guy who used to head Earthjustice, which is one of the sort of environmentally friendly nonprofit groups that fight you know environmental cases, and he's now in private, and he says that he's able to do more good now because if you sue an oil company to clean up MTBE, I mean in Santa Monica where they couldn't drink the water, the oil company settled for numbers that are somewhere between $300 million and $500 million. That's way more money than the government typically gets out of people.
+It's interesting. You know, they're sort of two separate legal systems. The federal government thing is really statutes that get written out of Washington. The private lawsuits that I bring are more out of the common law tradition that came from England, which is basic principles of human justice. You know, like don't hit me over the head, or I can sue you, or you know, use your property so it's not to hurt my property.
+
+[00:55:00] Art Bell:  
+Sure.
+
+[00:55:00] Stanley Alpert:  
+That's a basic, decent, conservative value that we have in property rights. So, in my new job, I use these sort of common law principles. And the funny thing is, you think the almighty power of the federal government is so wondrous? It sure is. But there's these private principles sometimes are even more powerful. There's a guy who used to head Earthjustice, which is one of the sort of environmentally friendly nonprofit groups that fight you know environmental cases, and he's now in private, and he says that he's able to do more good now because if you sue an oil company to clean up MTBE, I mean in Santa Monica where they couldn't drink the water, the oil company settled for numbers that are somewhere between $300 million and $500 million. That's way more money than the government typically gets out of people.
 
 [00:55:54] Art Bell:  
 Sure.
@@ -721,7 +727,7 @@ Yeah,
 And that's bad. That's bad for all of us. I mean, you know, I mean, nobody knows where any of this is going to end up. I mean, but the one thing you do know is you're probably going to have a lot more conflict, a lot more war, a lot of economic disruption, a lot of places where that are going to be flooded, and a lot of other places are going to have droughts because of these kinds of disruptions.
 
 [01:10:35] Art Bell:  
-And turn into a lot of hungry people too.
+And potentially a lot of hungry people too.
 
 [01:10:37] Stanley Alpert:  
 A lot of hungry people. That's right. You know. So my only point is that good companies, if they're motivated by the right purposes, ought to instead of dedicating their resources to convincing people of hocus pocus, which is what Exxon Mobil has been doing for years, what they ought to be doing is hiring some really smart American engineers, maybe even encouraging U.S. kids to go to engineering school so they can come out and come up with smart energy alternatives. This is a great country. We can do a lot if we only put our mind to it.
@@ -886,7 +892,13 @@ I mean, one of the things that's real interesting. I think I don't want anybody 
 What kind of stuff were they asking you anyway? Obviously about the money, but what other stuff? I mean, one of the things. I mean, obviously they asked, "What do you do for a living?" I'm a federal prosecutor. Okay, boom.
 
 [01:24:57] Stanley Alpert:  
-Yeah, yeah. Well, I'm an assistant U.S. attorney. One of the things that's really that I like about my own book is that it's both incredibly scary and also really funny. I mean, these guys are actually trying to relate to me and figure out what was going on. So you know, they're like, you know, you got a wife? No. You got a car? No, I live in Manhattan. Who has a car? You're 38 years old. Yeah, you got a girlfriend? Well, I you know I casually dating someone. I wasn't going to tell them that. No, know. Okay, so Stanley, you got all this money in the bank. You're 38 years old. You're not. You ain't married. You ain't got no wife. You're gonna because what the hell have you been doing? To which I responded, "You should ask my parents. They've been wondering the same thing." So you know, and it's real interesting. I mean, them having me in there, you know, they started to sort of play with me and kind of get to know me. You know, sort of find out what my life was like, and you know, so there's some real interesting interactions, and I think that my instinct was to be as nice and polite and decent as possible. There's no way I was going to like bust up and say, "Hey, if you guys don't let me go, you're going to be put in prison for the rest of your lives," because I'm a federal prosecutor. I wasn't going to do that.
+Yeah, yeah. Well, I'm an assistant U.S. attorney. One of the things that's really that I like about my own book is that it's both incredibly scary and also really funny. I mean, these guys are actually trying to relate to me and figure out what was going on. So you know, they're like, you know, you got a wife? No. You got a car? No, I live in Manhattan. Who has a car?
+
+[01:25:20] Art Bell:  
+Right.
+
+[01:25:21] Stanley Alpert:  
+You're 38 years old? Yeah. You got a girlfriend? Well, I you know I casually dating someone. I wasn't going to tell them that. No. You know, okay, so Stanley, you got all this money in the bank. You're 38 years old. You're not. You ain't married. You ain't got no wife. You're gonna because what the hell have you been doing? To which I responded, "You should ask my parents. They've been wondering the same thing." So you know, and it's real interesting. I mean, them having me in there, you know, they started to sort of play with me and kind of get to know me. You know, sort of find out what my life was like, and you know, so there's some real interesting interactions, and I think that my instinct was to be as nice and polite and decent as possible. There's no way I was going to like bust up and say, "Hey, if you guys don't let me go, you're going to be put in prison for the rest of your lives," because I'm a federal prosecutor. I wasn't going to do that.
 
 [01:26:24] Art Bell:  
 Good thought, but I mean, after all, kidnapping, robbery is bad enough, but kidnapping, particularly of the kind where you're blindfolded and taken somewhere, that's a big offense.

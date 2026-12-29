@@ -56,7 +56,13 @@ You had an opportunity to see a lot of advanced design aircraft, and I've always
 Well, the general estimate that I've heard from a number of my sources indicates that some of the programs that are now in development or in progress or actually in deployment can be as much as 30 years ahead of what is acknowledged as current technology.
 
 [00:17:06] Art Bell:  
-30 years. Yeah. 30 years. I can barely imagine, in my wildest imagination, what 30 years would do aircraft design. Maybe you can't imagine. Maybe you know.
+30 years.
+
+[00:17:07] Mark McCandlish:  
+Yeah.
+
+[00:17:08] Art Bell:  
+30 years. I can barely imagine, in my wildest imagination, what 30 years would do aircraft design. Maybe you can't imagine. Maybe you know.
 
 [00:17:19] Mark McCandlish:  
 Well, you know, you have to understand that there are a lot of compartmentalizations that occur within the Defense Department. Different companies, different programs, different experiments, and when you get various committees that come together and say, "Gee, you know, we've got this great project over here that's yielded 50% more lift out of the same kind of wing as we were using on an F-106 in 1973, and it reduces the drag on the aircraft by 20%.
@@ -830,7 +836,13 @@ Well, okay. Ask your question.
 What do you do? You believe in the extraterrestrial technology that we've acquired from the so-called Roswell incident?
 
 [01:36:08] Art Bell:  
-All right, all right, that's fine. Look, do I believe it exists? Yes. Yes. As a matter of fact, I have. We were talking earlier about Art's Parts. A lot of this audience has no idea what those are. They were sent to me anonymously a long time ago. I retain some of them. Linda Moulton Howe has some of the parts, and Whitley Strieber. Nobody knows that until now has a sample of this as well. It was tested by just about every lab you can imagine, and it looks like it's an anti-gravitic material. So, did it come from? Well, we know it came from 1947 and from Roswell, or we think we know that. Now, he said he hit you straight up. Do you believe that we have alien technology that we have back engineered and we are using? That's a straight up question.
+All right, all right, that's fine. Look,
+
+[01:36:11] Mark McCandlish:  
+Do I believe it exists? Yes.
+
+[01:36:12] Art Bell:  
+Yes. As a matter of fact, I have. We were talking earlier about Art's Parts. A lot of this audience has no idea what those are. They were sent to me anonymously a long time ago. I retain some of them. Linda Moulton Howe has some of the parts, and Whitley Strieber. Nobody knows that until now has a sample of this as well. It was tested by just about every lab you can imagine, and it looks like it's an anti-gravitic material. So, did it come from? Well, we know it came from 1947 and from Roswell, or we think we know that. Now, he said he hit you straight up. Do you believe that we have alien technology that we have back engineered and we are using? That's a straight up question.
 
 [01:37:05] Mark McCandlish:  
 Yeah, I do. Absolutely.

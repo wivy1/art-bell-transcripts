@@ -1055,7 +1055,13 @@ So then you don't hold yourself out as the only conduit to what's ahead.
 Every single person on earth has a conduit directly to God. They don't need me as an intercessor.
 
 [01:34:13] Art Bell:  
-Well, I hope the audience is sitting out there and really hearing this, and I trust a lot of my audience is. First-time caller line, you're on the air with a do the wild thing. It's 702-727-1295. My friend, that's the one thing I can't let you do. Please do not give your last name on the air. Okay. So let's try it again. Just give us your first name and where you are.
+Well, I hope the audience is sitting out there and really hearing this, and I trust a lot of my audience is. First-time caller line, you're on the air with a do the wild thing. It's 702-727-1295. My friend, that's the one thing I can't let you do. Please do not give your last name on the air.
+
+[01:34:30] Caller 5 (Chris):  
+Okay.
+
+[01:34:31] Art Bell:  
+So let's try it again. You're- just give us your first name and where you are.
 
 [01:34:35] Caller 5 (Chris):  
 My name is Chris. I'm from Houston, Texas.
@@ -1937,10 +1943,16 @@ We moved up there the same month, same year as they did, about 70 miles from the
 Oh, I see.
 
 [02:30:02] Caller 22 (Louise):  
-I have quite a story to tell. We have volunteered to go on to the TV interviews or anything whenever they were trying to put down Elizabeth Clare Prophet as people who did not belong to her organization, but people who know them came to know them.
+I have quite a story to tell. We have volunteered to go on to the TV interviews or anything whenever they were trying to put down Elizabeth Clare Prophet as people who did not belong to her organization, but people who know them,
 
 [02:30:26] Art Bell:  
-Yes. Yes.
+Yes.
+
+[02:30:26] Caller 22 (Louise):  
+Came to know them.
+
+[02:30:27] Art Bell:  
+Yes.
 
 [02:30:28] Caller 22 (Louise):  
 We were told when we moved in that we belonged to her organization by the locals, and we didn't know anything about it. And so,

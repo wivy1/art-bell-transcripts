@@ -1310,7 +1310,13 @@ Basically, we've taken some information as check out leads as people call the ne
 In other words, the witnesses that Channel Four put on television, for example, in shadow. I've got to run you back through this. You sat them down with as many as 20 photographs in a lineup, and you had them pick out, using very careful methods. You had them pick out, and they did pick out this one photograph of this person you believe to be John Doe No. 2. They picked this out, right?
 
 [01:38:22] Mike:  
-More than one, actually. We showed them approximately, depending on the witnesses, but on average we showed 40 to 50 pictures. And out of 40 to 50 pictures, there were only approximately six of those which were of our John Doe No. 2 look-alike. So the odds of them not picking him were greater than the odds of them picking him. Of course. So you know, every one of the witnesses picked him out.
+More than one, actually. We showed them approximately, depending on the witnesses, but on average we showed 40 to 50 pictures. And out of 40 to 50 pictures, there were only approximately six of those which were of our John Doe No. 2 look-alike. So the odds of them not picking him were greater than the odds of them picking him.
+
+[01:38:42] Art Bell:  
+Of course.
+
+[01:38:43] Mike:  
+So you know, every one of the witnesses picked him out.
 
 [01:38:46] Art Bell:  
 You're pretty confident then about that aspect of it. In other words, this is the same guy each one of the witnesses picked out, right?

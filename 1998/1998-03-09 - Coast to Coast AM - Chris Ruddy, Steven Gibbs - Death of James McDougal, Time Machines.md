@@ -80,7 +80,13 @@ That is correct. Grand jury testimony is considered hearsay when there's no cros
 So even evidence as damning as a videotape interview with McDougal, could not be introduced into evidence by Ken Starr in some subsequent prosecution of whoever it might be.
 
 [00:05:30] Chris Ruddy:  
-No, because you can't cross-examine a videotape deposition, for example. So let's say there was a videotape of McDougal. They wouldn't be able to use that. Congress would not be given, couldn't be given his secret grand jury testimony. Wow. To look at, so he's really literally a dead witness.
+No, because you can't cross-examine a videotape deposition, for example. So let's say there was a videotape of McDougal. They wouldn't be able to use that. Congress would not be given, couldn't be given his secret grand jury testimony.
+
+[00:05:49] Art Bell:  
+Wow.
+
+[00:05:49] Chris Ruddy:  
+To look at, so he's really literally a dead witness.
 
 [00:05:53] Art Bell:  
 So his being gone, not only is he dead, but any evidence that he gave is dead as a doornail too, unless they can verify it through the next source, if he indeed pointed to one.
@@ -317,7 +323,13 @@ Exactly.
 So that's where it's coming from.
 
 [00:18:24] Chris Ruddy:  
-Well, that's right, and or he would be the one that would have to request it. But this is not done willy nilly. They just don't actually. It's very unusual for FBI agents even to be used. Sure. Usually U.S. Marshals. So it shows that they're not even trusting the normal federal apparatus to do witness protection here.
+Well, that's right, and or he would be the one that would have to request it. But this is not done willy nilly. They just don't actually. It's very unusual for FBI agents even to be used.
+
+[00:18:38] Art Bell:  
+Sure.
+
+[00:18:38] Chris Ruddy:  
+Usually U.S. Marshals. So it shows that they're not even trusting the normal federal apparatus to do witness protection here.
 
 [00:18:47] Art Bell:  
 What about Monica Lewinsky? Is she under guard?
@@ -2126,7 +2138,13 @@ RR 1. RR 1, Box 79. Box 79 in Clearwater. The one word Clearwater, Nebraska. Yep
 Yep, that's correct.
 
 [01:59:38] Art Bell:  
-Well, Steven, I am looking forward to getting my machine. I am really looking forward to it. Yeah. And you're going to get an awful lot of requests. Now, people need to bear in mind that you only build a certain number of these. They're all hand built, and you build them, on I guess special order is a way to put it, isn't it?
+Well, Steven, I am looking forward to getting my machine. I am really looking forward to it.
+
+[01:59:45] Steven Gibbs:  
+Yeah.
+
+[01:59:45] Art Bell:  
+And you're going to get an awful lot of requests. Now, people need to bear in mind that you only build a certain number of these. They're all hand built, and you build them, on I guess special order is a way to put it, isn't it?
 
 [01:59:57] Steven Gibbs:  
 Yeah, yeah. I'm going to be building machines from now on until doomsday.

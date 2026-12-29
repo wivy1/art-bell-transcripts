@@ -2362,7 +2362,19 @@ Yeah, it's an amazing thing. That the more I learn, but I want to ask about peop
 They could be a multitude of people, deceased relatives, grandmothers, aunts, astral travelers, guides, angelic beings, but the thing is, is that even through your experiences, have you been harmed in any way?
 
 [03:13:37] Caller 8:  
-That's one thing that I wanted to say. Scared as I've been through the paralysis, I've never felt the need to look back at my body. I've looked at my hands and looked to see that yes, I'm here.
+That's one thing that I wanted to say.
+
+[03:13:39] Albert Taylor:  
+They haven't harmed you?
+
+[03:13:40] Caller 8:  
+As scared as I've been through the paralysis,
+
+[03:13:42] Albert Taylor:  
+Mm-hmm.
+
+[03:13:43] Caller 8:  
+I've never felt the need to look back at my body. I've looked at my hands and looked to see that yes, I'm here.
 
 [03:13:49] Art Bell:  
 The question was, though, have you been harmed ever?

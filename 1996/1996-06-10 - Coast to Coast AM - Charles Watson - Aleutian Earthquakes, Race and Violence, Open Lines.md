@@ -1612,7 +1612,13 @@ Yes. Yeah, which is, I mean, even in a editorial sense, it's very badly written.
 Patriots and Profits.
 
 [01:29:36] Caller 13:  
-Yes. Yes. Correct.
+Yes. Yes.
+
+[01:29:37] Art Bell:  
+Yes.
+
+[01:29:37] Caller 13:  
+Correct.
 
 [01:29:37] Art Bell:  
 Mm-hmm.

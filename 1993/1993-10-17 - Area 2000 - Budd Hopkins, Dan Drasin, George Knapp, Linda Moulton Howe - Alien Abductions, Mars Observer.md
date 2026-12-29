@@ -399,7 +399,13 @@ But when you regress these people, and I assume that you did.
 Yes.
 
 [00:39:13] Art Bell:  
-How could you resist? What did you find out?
+How could you resist?
+
+[00:39:15] Budd Hopkins:  
+Yes.
+
+[00:39:15] Art Bell:  
+What did you find out?
 
 [00:39:17] Budd Hopkins:  
 Well, that the person was taken into a ship, undressed. There was a you know a series of physical examinations and so forth, and often this whole presentation scene where they're shown a small strange child asked to hold it, one of the various kinds of things that seem to happen in a very routine way, and then the person taken back. They often mistake the person put in the wrong bed or the person put her feet up on the pillow and their head in the front of bar. They're in the couch downstairs, and you need to locate the people. One man is driving the car. They left through a UFO, and people have moved themselves. The difference is that they have switched positions. The different man is driving the car. They have no recollection of how that happened.

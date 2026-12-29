@@ -914,7 +914,13 @@ And I've been looking too.
 Yes. All right. So again, Brendan, for your part, you're using generally what?
 
 [00:55:57] Brendan Cook:  
-Actually, all three. There's three of us using the same model recorder. What is it? It is a RCA 1105B digital recorder. It's actually got a flash drive built into it.
+Actually, all three. There's three of us using the same, same model recorder.
+
+[00:56:03] Art Bell:  
+What is it?
+
+[00:56:03] Brendan Cook:  
+It is a RCA 1105B digital recorder. It's actually got a flash drive built into it.
 
 [00:56:12] Art Bell:  
 Oh. Oh. So you're recording directly to hard disk,
@@ -1600,7 +1606,13 @@ So what you think that prisoners who died in prison then remain in prison? What 
 I think there are a lot that do.
 
 [01:41:15] Barbara McBeath:  
-Some of them become so institutionalized. Yeah. When they're released, they don't want to be released.
+Some of them become so institutionalized.
+
+[01:41:17] Brendan Cook:  
+Yeah.
+
+[01:41:18] Barbara McBeath:  
+When they're released, they don't want to be released.
 
 [01:41:22] Art Bell:  
 I've heard that. And so.
@@ -2761,7 +2773,13 @@ Is there something that we can do to help you?
 Oh, that's very clear. That's very clear. When you come home from, oh, I don't know, a prison or a mausoleum or something, how many hours typically do you spend evaluating what you've got?
 
 [02:49:41] Brendan Cook:  
-Ooh. Well, you know, if you figure, especially in the case of a prison, where we spend, you know, an entire night and you know, countless hours on digital recorder, and then couple that with videotape, you double the time at least. Yeah. And then with videotape, you triple it. So you're spending that much time again listening to the audio, and then you're spending that much time again watching the video.
+Ooh. Well, you know, if you figure, especially in the case of a prison, where we spend, you know, an entire night and you know, countless hours on digital recorder, and then couple that with videotape-
+
+[02:49:56] Barbara McBeath:  
+You double the time at least.
+
+[02:49:57] Brendan Cook:  
+Yeah. And then with videotape, you triple it. So you're spending that much time again listening to the audio, and then you're spending that much time again watching the video.
 
 [02:50:07] Art Bell:  
 And then once you've got the audio and/or the video, you've got to sit down and try and discern what was said.

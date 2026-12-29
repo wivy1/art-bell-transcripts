@@ -743,10 +743,10 @@ And that has happened.
 Oh, has it really? You mean a Bigfoot will steal your kill?
 
 [01:17:17] Robert W. Morgan:  
-Yes, this has happened in the state of Washington. While I was in Cougar, Washington, a very similar incident happened to a Marine that was on leave, and he shot an elk. And the
+Yes, this has happened in the state of Washington. While I was in Cougar, Washington, a very similar incident happened to a Marine that was on leave, and he shot an elk. And-
 
 [01:17:30] Art Bell:  
-Bigfoot took it.
+The Bigfoot took it?
 
 [01:17:31] Robert W. Morgan:  
 A large male came down, and he cut loose on the Bigfoot and hit it. But the Bigfoot was coming in for the elk, and also a few years prior to that, this was in the early '70s. There had been a hunter that had been killed there that had shot several rounds after he had the elk on the ground and had begun skinning it, and he fired several rounds, and unfortunately he was badly beaten.
@@ -1019,13 +1019,25 @@ Right, sure.
 And nothing. It didn't run away, and there was nobody out there, you know, saying, "Hey, there's somebody out here. Don't be shooting." And I'll be quite honest with you. I was starting to get a little anxious.
 
 [01:32:26] Art Bell:  
-Well, you know, Dan told us about the confrontation. In other words, you got around there with flashlights, right?
+Well, you know, Dan told us about the confrontation. In other words, you got around there with flashlights.
 
-[01:32:34] Jeff:  
-We
+[01:32:33] Jeff:  
+Right. We-
 
 [01:32:35] Art Bell:  
-And you shine flashlights on this creature, and Dan said it raised itself up, and probably he said about 8 feet tall. You concur with that?
+And you shine flashlights on this creature,
+
+[01:32:39] Jeff:  
+Yeah.
+
+[01:32:39] Art Bell:  
+And Dan said it raised itself up,
+
+[01:32:41] Jeff:  
+Yeah.
+
+[01:32:42] Art Bell:  
+And probably he said about 8 feet tall. You concur with that?
 
 [01:32:45] Jeff:  
 At least, at least 8 feet tall.

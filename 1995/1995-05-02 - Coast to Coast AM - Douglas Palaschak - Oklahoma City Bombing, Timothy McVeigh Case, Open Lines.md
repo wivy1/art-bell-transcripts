@@ -1532,10 +1532,10 @@ Yeah, I see. All right. Well, I'm going to tell you straight to your face, Dougl
 Well, I don't understand why you think I'm dangerous because I think we're overtaxed.
 
 [01:23:04] Art Bell:  
-Because you - no, sir. Don't don't tell me that. Well,
+Because you - no, sir. Don't don't tell me that.
 
 [01:23:08] Douglas Palaschak:  
-The why am I dangerous?
+Well, why am I dangerous?
 
 [01:23:09] Art Bell:  
 Overtaxed. Everybody thinks they're overtaxed. That's like talking about motherhood. But you think that we should not pay tax, or would defend somebody who did not pay their tax, or who did not put a license plate on their car, or even worse yet, who went and blew up a building because of what happened at Waco. That's how I come to my conclusion. I consider you, McVeigh, and anybody else who would kill innocent people to try to send these messages in a country where we still have representative government.
@@ -3100,7 +3100,19 @@ You know, this terrorism business is awful. I mean, unfortunately, and I don't l
 And speaking of such, you know,
 
 [03:04:37] Art Bell:  
-It. I mean, it does its job. Not only does it terrorize the people, but it makes the government react in a way the government has no choice but to react in. Of course. Yeah, and the rest is obvious.
+It. I mean, it does its job. Not only does it terrorize the people, but it makes the government react in a way the government has no choice but to react in.
+
+[03:04:45] Caller 51 (John):  
+Of course.
+
+[03:04:45] Art Bell:  
+And, yeah, and the rest is
+
+[03:04:47] Caller 51 (John):  
+Of course.
+
+[03:04:47] Art Bell:  
+obvious.
 
 [03:04:48] Caller 51 (John):  
 And you know, I was thinking about that too. What McBay done, and you know, it's a good thing. And I don't mean it in a morbid sense. But listen to my premise. It's a good thing that he didn't place that bomb outside that building at 12 o'clock at night. Because if he'd have done that, he wouldn't have killed all those people. I don't think that we would have had the same intensity. The FBI surely would have gone after him, but I think it would have sent a more cohesive message to these people that are on the fringe, saying that well, yeah, we can attack you whenever we want, see what we can do, but when there was personal lives, especially children, involved, I think us people in America all banded together and say, well, these people are so evil, let's get after them.

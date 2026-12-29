@@ -57,7 +57,13 @@ No, no, no, no, no, no, no, no, no.
 And then other people pointed dishes and found a signal at the hoax.
 
 [00:11:29] Richard C. Hoagland:  
-Exactly, I mean, there is in this model, all right. And I'm going to read you some data. Remember, we have people on the ground in London. Unlike certain other news agencies who have been content to send emails and get emails back saying from Paul Dore, "Oh, I never did any of this."
+Exactly. No.
+
+[00:11:29] Art Bell:  
+I mean, that's ridiculous. I mean-
+
+[00:11:30] Richard C. Hoagland:  
+There is in this model, all right. And I'm going to read you some data. Remember, we have people on the ground in London. Unlike certain other news agencies who have been content to send emails and get emails back saying from Paul Dore, "Oh, I never did any of this."
 
 [00:11:44] Art Bell:  
 I know, I know. You heard me read the thing about the Wright brothers here.
@@ -2121,7 +2127,13 @@ Excuse me?
 On the horizon.
 
 [02:08:59] Caller 11 (Damon):  
-Right. EPS Cygnus is at 39.2. Oh, and by the way, let me mention that the shafts in the pyramid, the Great Pyramid, are at angles 45, 32 degrees 28 minutes, 39.5 degrees, 39 degrees, 26 degrees, 26.3. Now let's look for those numbers. EPS Cygnus is at 39.2 altitude. The star on the bottom of Cygnus, Albireo, 19 hours 30 minutes right ascension. Vega, 39 degrees 20 minutes declination. The galactic center is at altitude 26.4 degrees and declination 26 degrees 30 minutes. Leo, the star that joins the neck to the shoulder, is at 19.5 degrees declination. Regulus is on the equator. Betelgeuse, I guess that's the way you pronounce it. In Orion, 45 degrees altitude. Eltanin, 32 degrees azimuth. EPS Draco, 45 degrees altitude, and 19 hours 48 minutes right ascension. So the numbers all seem to add up to numbers that we see in the pyramid. Now the reason I mention this is I got started looking at the pyramid based on the work of Robert Bauval and Graham Hancock, dating to 10,500 years BC. And I find we go to 12/21/10,500 BC, we find Betelgeuse at 39.5, Mars at 26 degrees, EQ Pegasus at 19.5, the 39 degrees is the galactic equator. The galactic center is at 19.5 degrees declination. The Milky Way is perpendicular to the equator.
+Right, right.
+
+[02:09:00] Richard C. Hoagland:  
+Yep.
+
+[02:09:01] Caller 11 (Damon):  
+EPS Cygnus is at 39.2. Oh, and by the way, let me mention that the shafts in the pyramid, the Great Pyramid, are at angles 45, 32 degrees 28 minutes, 39.5 degrees, 39 degrees, 26 degrees, 26.3. Now let's look for those numbers. EPS Cygnus is at 39.2 altitude. The star on the bottom of Cygnus, Albireo, 19 hours 30 minutes right ascension. Vega, 39 degrees 20 minutes declination. The galactic center is at altitude 26.4 degrees and declination 26 degrees 30 minutes. Leo, the star that joins the neck to the shoulder, is at 19.5 degrees declination. Regulus is on the equator. Betelgeuse, I guess that's the way you pronounce it. In Orion, 45 degrees altitude. Eltanin, 32 degrees azimuth. EPS Draco, 45 degrees altitude, and 19 hours 48 minutes right ascension. So the numbers all seem to add up to numbers that we see in the pyramid. Now the reason I mention this is I got started looking at the pyramid based on the work of Robert Bauval and Graham Hancock, dating to 10,500 years BC. And I find we go to 12/21/10,500 BC, we find Betelgeuse at 39.5, Mars at 26 degrees, EQ Pegasus at 19.5, the 39 degrees is the galactic equator. The galactic center is at 19.5 degrees declination. The Milky Way is perpendicular to the equator.
 
 [02:11:00] Art Bell:  
 All of this is going a little over my head.

@@ -1363,7 +1363,13 @@ That's true.
 Yes, but the organization that that pulled the stats
 
 [01:00:00] Art Bell:  
-Yeah. Okay. I've already got you. I've got a question for you, sir. Sure. Yes. And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
+Yeah. Okay. I've already got you. I've got a question for you, sir.
+
+[01:00:05] Caller 19 (Michael):  
+Sure. Yes.
+
+[01:00:06] Art Bell:  
+And I'll let you consider it during the break if you can hold on. And that is, not so much arguing about the increase in drug use, but the why of it. Why people are driven today more than ever to use drugs. Think about that. We'll be right back to you. This is CBC.
 
 [01:00:32] Unknown Speaker 1 (recording):  
 This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -3255,7 +3261,13 @@ Yeah.
 I was going to suggest the Canadians sound so much alike that it's probably been going on for years up there anyway. Well,
 
 [02:18:43] Caller 45:  
-AI. I hate to tell you, you know, we had it a long time ago, and you know, JC is probably well aware of this, but you know, we've cloned several Canadians and we've implanted them into the United States, into the infrastructure. Yes. And we're not coming; we're already there.
+AI. I hate to tell you, you know, we had it a long time ago, and you know, JC is probably well aware of this, but you know, we've cloned several Canadians and we've implanted them into the United States, into the infrastructure.
+
+[02:18:59] Art Bell:  
+Yes.
+
+[02:19:00] Caller 45:  
+And we're not coming; we're already there.
 
 [02:19:01] Art Bell:  
 Canadian moles.
@@ -3285,7 +3297,19 @@ If you could be that specific, why couldn't you clone a liver
 Or heart? Well, I asked that very question of my Loyola-I can't say that Loyola University professor the other night-and he said, indeed, one day it may be possible.
 
 [02:19:38] Caller 45:  
-But here's a future ad. Years 2002, the Art Bell, the Art Bell show. Absolutely fresh organs. You got. Grown of your very own. That's right. Grown in our lab in Southern Kentucky, stored fresh for you until you need a fresh organ of choice.
+But here's a future ad. Years 2002, the Art Bell, the Art Bell show. Absolutely fresh organs.
+
+[02:19:45] Art Bell:  
+You got it.
+
+[02:19:45] Caller 45:  
+Clone of your very own.
+
+[02:19:47] Art Bell:  
+That's right.
+
+[02:19:47] Caller 45:  
+Grown in our lab in Southern Kentucky, stored fresh for you until you need a fresh organ of choice.
 
 [02:19:52] Art Bell:  
 That's right.
@@ -3458,7 +3482,13 @@ That just struck me.
 Yeah. See you later. Lots and lots of people from Austin. We must really be catching fire in Austin. But that's how she got her ten. A lot of people think it's you know something else. It's not. She claimed to have violated all ten commandments. Now you think about that a little bit. West of the Rockies, you're on the air.
 
 [02:24:35] Caller 48:  
-Good morning, Art. I want to say that you have some excellent guests of late. I really enjoyed it. The one person was a Jesuit priest. Oh yes. Gave an excellent perspective. I think something that maybe we don't hear across the news, but in reference to cloning,
+Good morning, Art. I want to say that you have some excellent guests of late. I really enjoyed it. The one person was a Jesuit priest.
+
+[02:24:44] Art Bell:  
+Oh yes.
+
+[02:24:45] Caller 48:  
+Gave an excellent perspective. I think something that maybe we don't hear across the news, but in reference to cloning,
 
 [02:24:54] Art Bell:  
 Yes,
@@ -3839,7 +3869,13 @@ Well, he's done a lot of work in California on the EPA Log Check II program out 
 How does she get from that to Art Bell's in the Trilateral Commission?
 
 [02:37:52] Caller 54:  
-Well, every month she comes out with new stuff. I see. I guess that's what her topic was this time. But my real topic I wanted to talk to you about was the quickening.
+Well, every month she comes out with new stuff, and-
+
+[02:37:55] Art Bell:  
+I see.
+
+[02:37:56] Caller 54:  
+I guess that's what her topic was this time. But my real topic I wanted to talk to you about was the quickening.
 
 [02:38:03] Art Bell:  
 Yes.
@@ -4733,10 +4769,10 @@ That had got to have been the funniest hour of your show that I've ever heard. A
 Yeah.
 
 [03:00:56] Caller 65:  
-I say let them go. I say go ahead and let them clone. I
+I say let them go. I say go ahead and let them clone. I look at it this-
 
 [03:01:00] Art Bell:  
-Look at it this. Really? Suppose, suppose the concept was to clone J C. A J C. in every town. Two or three J C's.
+Really? Suppose, suppose the concept was to clone J C. A J C. in every town. Two or three J C's.
 
 [03:01:11] Caller 65:  
 Like I look at it, it's just a photocopy, but no personality. It would have to be a different personality. They're just built the same. Think of it like automobiles, right? They stamp them out. They all look the same, but they don't drive the same, huh? You get a lemon every now and again.
@@ -5600,7 +5636,13 @@ Okay. Well, what are you doing there? What's your career field?
 I work in ammo.
 
 [03:25:43] Art Bell:  
-Ammo? Huh? Yep. That's a good field.
+Ammo? Huh?
+
+[03:25:44] Caller 75 (Heavy Barrel):  
+Yep.
+
+[03:25:45] Art Bell:  
+That's a good field.
 
 [03:25:47] Caller 75 (Heavy Barrel):  
 I build the munitions that go on the airplanes.
@@ -5645,7 +5687,13 @@ Huh?
 No. Well, I can tell you're in the military. Everybody in the military always calls you sir. But you know, I was only an enlisted guy even when I was in.
 
 [03:27:01] Caller 75 (Heavy Barrel):  
-That's me too. I'm busting my hump trying to make staff right now, Art. Oh, you are. Are you going to?
+That's me too. I'm busting my hump trying to make staff right now, Art.
+
+[03:27:05] Art Bell:  
+Oh, you are. Are you going to-
+
+[03:27:06] Caller 75 (Heavy Barrel):  
+Yeah.
 
 [03:27:07] Art Bell:  
 Are you going to stay in the service?

@@ -2044,7 +2044,7 @@ Right? Yes, and we have really substantial evidence for all of this now, and
 It goes with the work at Princeton, Professor. It seems to me that you would have some reason to communicate with Princeton and any others doing work in this field. I mean, from- Remember the plant experiments?
 
 [02:07:56] William A. Tiller:  
-Yes, sure. With Cleve Backster,
+Yeah, sure. With Cleve Backster, exactly.
 
 [02:07:58] Art Bell:  
 Absolutely. Yes.

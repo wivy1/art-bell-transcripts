@@ -1127,10 +1127,16 @@ Now, if you recall, during President Bush's inauguration, as he was walking to h
 I remember. Yes.
 
 [01:17:31] Caller 11 (Tom):  
-Now, this gentleman is claiming that he has invisibility powers. That's
+Now, this gentleman is claiming that he has invisibility powers. Do you recall that?
 
-[01:17:39] Art Bell:  
-Right. Yes, yes, yes, yes, yes. I do. That's right. And and by God, he got by all of the the Secret Service, and they don't have the they didn't have a clue how he did it, and he claimed he was invisible. You're absolutely right. He's done that with not just this president, but I believe several others.
+[01:17:37] Art Bell:  
+Oh, oh, that's right. Yes, yes, yes, yes, yes. I do.
+
+[01:17:41] Caller 11 (Tom):  
+That's right.
+
+[01:17:41] Art Bell:  
+And and and by God, he got by all of the the Secret Service, and they don't have the they didn't have a clue how he did it, and he claimed he was invisible. You're absolutely right. He's done that with not just this president, but I believe several others.
 
 [01:17:59] Caller 11 (Tom):  
 Yes, that's what I was going to get to next. He also did it with President Clinton. Now, think about it. If this guy didn't have this power, then I mean, he got through the first time. You would think they'd be watching for him again, right? Wouldn't he be on that list of possibility,
@@ -1294,7 +1300,13 @@ You've got your radio on, don't you? Turn your radio off.
 Is this Art?
 
 [01:26:03] Art Bell (recording):  
-Yes, it is. Extinguish your radio, please. Yes, turn your radio off.
+Yes, it is. Extinguish your radio, please.
+
+[01:26:05] Caller 17 (recording):  
+Okay, just a second.
+
+[01:26:07] Art Bell (recording):  
+Yes, turn your radio off.
 
 [01:26:09] Caller 17 (recording):  
 Who is this?
@@ -2090,14 +2102,15 @@ What?
 Circuit City needs some animals.
 
 [02:15:18] Art Bell:  
-Thanks for the call, sir. East of the Rockies, you're on the air.
+Thanks for the call, sir. East of the Rockies, you're on the air. Hello.
+
+[02:15:23] Caller 26:  
+Hello?
 
 [02:15:23] Art Bell:  
-Hello. Hello.
-
-[02:15:24] Caller 26:  
 Hello.
 
+[02:15:24] Caller 26:  
 Good morning, Art.
 
 [02:15:25] Art Bell:  

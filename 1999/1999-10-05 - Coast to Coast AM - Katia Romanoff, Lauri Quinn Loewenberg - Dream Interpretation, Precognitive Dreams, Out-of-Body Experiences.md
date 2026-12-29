@@ -1493,7 +1493,13 @@ Women's dreams will have more of a romantic connotation to it, whereas men's dre
 Right. And a lot of men will dream that they have had a wet dream when in fact they haven't. You even dream. It's called the false awakening, where he dreams he's waking up and he's got had. Oh, I've had a wet dream, and then he wakes up in real life and says, "Oh no, I didn't." But yet he truly did orgasm. So we have many sleep laboratory studies that show that men are having an orgasm in their dreams, but they're not making that mess.
 
 [01:54:22] Art Bell:  
-All right, all right. Isn't that nice? Yeah, I guess. Let's ask this: If you dream of having sex with another other than the one snoring beside you, does that mean you're cheating on that person, or is that a normal in quotes thing to do?
+All right, all right. Well-
+
+[01:54:24] Katia Romanoff:  
+Isn't that nice?
+
+[01:54:25] Art Bell:  
+Yeah, I guess. Let's ask this: If you dream of having sex with another other than the one snoring beside you, does that mean you're cheating on that person, or is that a normal in quotes thing to do?
 
 [01:54:42] Katia Romanoff:  
 Very normal.
@@ -2024,7 +2030,19 @@ Oh my!
 How would you interpret that?
 
 [02:17:26] Katia Romanoff:  
-Jeffrey Dahmer here revisited. No. Again, murder in our dreams. Yes. Is he's killing off parts of himself?
+Jeffrey Dahmer here revisited.
+
+[02:17:29] Art Bell:  
+No.
+
+[02:17:30] Katia Romanoff:  
+Again, murder in our dreams-
+
+[02:17:32] Art Bell:  
+Yes.
+
+[02:17:32] Katia Romanoff:  
+Is he's killing off parts of himself.
 
 [02:17:36] Art Bell:  
 Oh.
@@ -2120,7 +2138,19 @@ Right.
 Right.
 
 [02:22:40] Katia Romanoff:  
-Not always. It depends on the dream. Some dreams are very easy to know the meaning of, but when something is multifaceted like this, and you're dealing with, you know, the contact issue of a deceased person, you have to deal with people's beliefs on that. Some people believe that contact dreams are impossible. It's just her psychological need to know that her friend is okay, and she was sort of bringing it on. Sure. But then other people really believe that that from the beyond, we can contact our loved ones and know they really are still with us. So, so you have to sort of play that one carefully. So we often will offer options.
+Not always. It depends on the dream. Some dreams are very easy to know the meaning of, but when something is multifaceted like this, and you're dealing with, you know, the contact issue of a deceased person, you have to deal with people's beliefs on that. Some people believe that contact dreams are impossible. It's just her psychological need to know that her friend is okay, and she was sort of bringing-
+
+[02:23:09] Art Bell:  
+Sure.
+
+[02:23:09] Katia Romanoff:  
+Bringing it on.
+
+[02:23:10] Art Bell:  
+Sure.
+
+[02:23:10] Katia Romanoff:  
+But then other people really believe that that from the beyond, we can contact our loved ones and know they really are still with us. So, so you have to sort of play that one carefully. So we often will offer options.
 
 [02:23:29] Art Bell:  
 Well, I don't know. Both of my grandparents on my mother's side have passed away, and I never dream about them. I never have contact with them. But on the other hand, I feel the presence of a cat I once had all the time. Go figure that one.
@@ -2171,10 +2201,10 @@ Were you really?
 Instead of a, oh yeah, yeah. I don't know.
 
 [02:25:21] Art Bell:  
-Well, I don't know what kind of stuff did you have?
+Well, I don't know. What kind of stuff did you have? I mean-
 
-[02:25:23] Caller 11 (David):  
-I mean, oh, I've had out-of-body experiences. I've seen objects appear and disappear. I've had precognitive dreams. I've had.
+[02:25:24] Caller 11 (David):  
+Oh, I've had out-of-body experiences. I've seen objects appear and disappear. I've had precognitive dreams. I've had.
 
 [02:25:30] Art Bell:  
 Why would somebody call you a mentally ill for that?

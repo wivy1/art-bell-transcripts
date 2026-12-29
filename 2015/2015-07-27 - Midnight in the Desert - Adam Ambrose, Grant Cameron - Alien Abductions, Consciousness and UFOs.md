@@ -1187,7 +1187,13 @@ I beg your pardon.
 And I kind of froze up.
 
 [01:49:39] Art Bell:  
-Oh, I see. Okay, all right. You have a question?
+Oh, I see.
+
+[01:49:40] Caller 2:  
+And I meant to ask-
+
+[01:49:40] Art Bell:  
+Okay, all right. You have a question?
 
 [01:49:43] Caller 2:  
 Has your guest ever been abducted by chupacabras?

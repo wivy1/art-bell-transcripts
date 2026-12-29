@@ -572,10 +572,7 @@ Okay, why why can't they? Why if they're if they've been able to come from one g
 Well,
 
 [00:31:13] Lee Shargel:  
-It would be
-
-[00:31:14] Caller 4:  
-Like trying to talk to an answering machine.
+It would be like trying to talk to an answering machine.
 
 [00:31:16] Art Bell:  
 Yeah, that's that's it exactly. That's it exactly. And right now, the band that I'm on is occupied, sir. Both coming and going. So what I receive, I get from the network, and what I transmit, I transmit to the network. It's like an occupied line, but it's in that Ku band of frequencies.

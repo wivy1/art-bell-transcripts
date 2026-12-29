@@ -1964,16 +1964,10 @@ First-time caller line, you're on the air with Richard C. Hoagland.
 Yes, Richard, are you one of those dissent to pre-program our minds for the for an intentional letdown, working for the U.S. government cover-up team.
 
 [02:55:37] Richard C. Hoagland:  
-Oh, if I am, I
+Oh, if I am, I am woefully underpaid, madam.
 
 [02:55:38] Caller 13:  
-One of those, Richard.
-
-[02:55:39] Richard C. Hoagland:  
-No,
-
-[02:55:43] Caller 13:  
-So if it does come to see, let us see, and then after you know something's not right, then let's judge it.
+One of those, Richard? No. So, so if it- if- so if it does come to see, let us see, and then after you know something's not right, then let's judge it.
 
 [02:55:53] Richard C. Hoagland:  
 Well, as my grandmother used to tell me, an ounce of prevention is worth a pound of cure. What I'm trying to do is to alert the honest people in the system.

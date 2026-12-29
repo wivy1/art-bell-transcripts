@@ -389,7 +389,7 @@ Well, he just it wasn't a lot. He didn't say a lot. I asked a couple questions a
 I understand. I asked that too.
 
 [00:27:33] Dan Sherman:  
-And he did laugh at that. He said, actually, I've been in the position to tell a few people this so far, and every single one of them have had the same question. And to fears, if you have any, know you're not any part of aliens. You're all human.
+And he did laugh at that. He said, actually, I've been in the position to tell a few people this so far, and every single one of them have had the same question. And to alleviate your fears, if you have any, no, you're not any part of aliens. You're all human.
 
 [00:27:51] Art Bell:  
 You're just manipulated.
@@ -773,7 +773,13 @@ Yes, they would be in words, whether that be in English or Mexican or whatever. 
 Okay, well, if you did that for them, then you should be able to do it for us.
 
 [00:59:01] Dan Sherman:  
-Exactly, exactly, and I can. Initially, they were numbers, so that's obviously very, very easy to understand. Then I started to go into I would be passed launch data, launch would happen, and I would be passed that. I would be passed just a lot of military type of information, military movements. Some things I really didn't understand what they were, like oh temperature type of stuff throughout the world on the other side of the world, and I would be passed lat-longs, latitude, longitudes that corresponded to them. Very just a whole hodgepodge of information. Now at the end, I was passed abduction data, which is what precipitated my getting out, and that's whole story there.
+Exactly, exactly, and I can. Initially, they were numbers, so that's obviously very, very easy to understand. Then I started to go into I would be passed launch data. Like a Chinese launch would happen, and I would be passed that. I would be passed-
+
+[00:59:22] Art Bell:  
+Oh, really?
+
+[00:59:23] Dan Sherman:  
+Just a lot of military type of information, military movements. Some things I really didn't understand what they were, like oh temperature type of stuff throughout the world on the other side of the world, and I would be passed lat-longs, latitude, longitudes that corresponded to them. Very just a whole hodgepodge of information. Now at the end, I was passed abduction data, which is what precipitated my getting out, and that's whole story there.
 
 [01:00:05] Art Bell:  
 How long were you in the military total?
@@ -1901,10 +1907,10 @@ Then when you received the message about two different sorts of creation, did th
 Well, actually, not only that, but I, in our communication, I mean, a lot of times I never got a direct answer like you and I would talk and you say this and I say this. It was a lot of impression, and then I had to deal with interpreting what exactly they were saying. And but my impression was that we all come from the same Creator, them and us, and there is one Creator. So,
 
 [02:32:54] Art Bell:  
-All right, was that an objective? Do you think impression or
+All right, was that an objective, do you think, impression, or-
 
 [02:32:58] Dan Sherman:  
-It may not have been, Art. Religious beliefs may have tainted that. I don't know, and I have no way of knowing actually. But I felt comforted in especially in a couple of conversations we had or communications we had. I felt comforted in my beliefs. Now he didn't specifically say that Jesus came to Earth and died for our sins and all that.
+It may not have been, Art. Again, my religious beliefs may have tainted that. I don't know, and I have no way of knowing actually. But I felt comforted in especially in a couple of conversations we had or communications we had. I felt comforted in my beliefs. Now he didn't specifically say that Jesus came to Earth and died for our sins and all that.
 
 [02:33:23] Art Bell:  
 No, but they talked about creation nevertheless in two forms of it at that. West of the Rockies, you're on the air with Dan Sherman. Where are you, please?
@@ -1922,7 +1928,19 @@ What? Sorry, I've got a cold.
 Oh, I'm sorry. A lot of us do right now. Where are you?
 
 [02:33:40] Caller 11:  
-I'm in Salt Lake. Okay. Hi, Dan. Hi. I think your story's true. I really believe you, but I think you should talk to your mother. I'm serious.
+I'm in Salt Lake.
+
+[02:33:41] Art Bell:  
+Okay.
+
+[02:33:42] Caller 11:  
+Hi, Dan.
+
+[02:33:43] Dan Sherman:  
+Hi.
+
+[02:33:44] Caller 11:  
+I think your story's true. I really believe you, but I think you should talk to your mother. I'm serious.
 
 [02:33:55] Dan Sherman:  
 Yeah, I know. You know, I've already discussed some of this with certain family members, and it's created a lot of heartache.

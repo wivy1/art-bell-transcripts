@@ -557,7 +557,7 @@ Haven't talked to you in a long time. It's good to be on the air with you again.
 Good to have you. What's up?
 
 [00:28:19] Caller 4 (Seamus):  
-Well, you know I always love it when you have Richard C. Hoagland on.
+Well, you know I always love it when you have Richard Hoagland on.
 
 [00:28:24] Art Bell:  
 On
@@ -3164,10 +3164,10 @@ Sure.
 So, hey, idiot! Is a kind of the chronicles of stupid of human stupidity. It's divided into 13 chapters. Each chapter dealing with a different genre of stupidity, like government stupidity, politically correct morons. There's a lot of stupidity.
 
 [01:56:07] Art Bell:  
-See, what you're doing is actually an important thing for humanity. I'm not exactly sure of why, but it is important. Somehow, it's
+See, what you're doing is actually an important thing for humanity. I'm not exactly sure of why, but it is important. Somehow, it's important.
 
 [01:56:15] Leland Gregory:  
-Important. Somehow there, yeah, and I get a lot of people that you know they don't state it quite as eloquently, but they go, you know, there's more to what you're doing than just funny stuff. They don't quite know what it is, but they all know that you know there's something more to it. You're not just writing jokes about stupid things. There's something that I should be getting here.
+Somehow there, yeah, and I get a lot of people that you know they don't state it quite as eloquently, but they go, you know, there's more to what you're doing than just funny stuff. They don't quite know what it is, but they all know that you know there's something more to it. You're not just writing jokes about stupid things. There's something that I should be getting here.
 
 [01:56:35] Art Bell:  
 Well, it is, it is, it is important for people to understand the reality of what they're living with.
@@ -4399,10 +4399,10 @@ Oh, geez. You know, do you ever get to follow up and find out, for example, what
 They, yeah, the police on that one, you know, like they're local. He was on something pretty substantial,
 
 [02:35:32] Art Bell:  
-You know,
+Mm.
 
-[02:35:35] Leland Gregory:  
-Something you can't buy at a liquor store. Let's say.
+[02:35:33] Leland Gregory:  
+You know, something you can't buy at a liquor store. Let's say.
 
 [02:35:37] Art Bell:  
 Yeah, I hear you.

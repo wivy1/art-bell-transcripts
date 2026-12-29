@@ -995,10 +995,16 @@ Usually, yes.
 Yes. And I take it that you are teaching them the basics of what's in your book.
 
 [01:04:50] Michelle LaVigne:  
-In some cases, yes. The idea is behind coping with their abduction experiences, between getting control of their fear, getting control of their anger, how to maintain the sense of control, how to relieve the stress and things like that. Yeah, I do teach that. Another thing that I seem to teach a lot about.
+In some cases, yes. The idea is behind coping with their abduction experiences, between getting control of their fear, getting control of their anger, how to maintain the sense of control, how to relieve the stress and things like that. Yeah, I do teach that. Another thing that I seem to teach a lot about is-
 
 [01:05:19] Art Bell:  
-You know, Michelle, don't you? I'm sorry to interrupt, but don't you don't you worry that you're a tool of them, and that having seen them lie once, I always worry when somebody lies to me once. I never trust them again, and don't you worry that you are a tool for them in calming people, in getting people to accept this abduction. Have you ever given that any thought?
+You know, Michelle, don't you? I'm sorry to interrupt, but don't you-
+
+[01:05:22] Michelle LaVigne:  
+Go ahead.
+
+[01:05:22] Art Bell:  
+Don't you worry that you're a tool of them, and that having seen them lie once, I always worry when somebody lies to me once. I never trust them again, and don't you worry that you are a tool for them in calming people, in getting people to accept this abduction. Have you ever given that any thought?
 
 [01:05:45] Michelle LaVigne:  
 You know, I have thought about that in the past, but you know what I've noticed is that if this was something that were bad for people,
@@ -1538,10 +1544,13 @@ Medford, Oregon.
 Yes, sir.
 
 [01:30:30] Caller 10 (Kurt):  
-It's Michelle.
+It's Michelle?
+
+[01:30:31] Michelle LaVigne:  
+Yes.
 
 [01:30:31] Art Bell:  
-Yeah. That's right.
+That's right.
 
 [01:30:32] Caller 10 (Kurt):  
 Hi, Michelle.

@@ -2453,10 +2453,16 @@ Well, Democrats never seem to have any control over foreign policy when they're 
 I think that's probably a true statement. Thank you. Deng Xiaoping is dead. I thought it would affect the stock market mightily. It did not. I'm going to have a guest on. I think from Hong Kong in the next few days. She is a legislator, one of the few elected legislators in Hong Kong, and I think she's liable to get herself killed. So I've debated mightily about whether to put her on or not. The Chinese are taking over Hong Kong, you know. Deng said that he wanted to live until he could see Hong Kong come back to China. China agreed to continue the freedoms and human rights, and they agreed when Britain made the pact with them to give Hong Kong back. The communist Chinese have already gone back on that, as a joke. And the elected legislators in Hong Kong, I believe, are probably going to be thrown in jail or worse. But I've got one of them who wants to come on the air, all the way from Hong Kong, and I'll call Hong Kong. I don't care. My network might, but I don't. I'm going to interview her from Hong Kong, and I think she's asking for it. But she's very brave, and I'm so sorry. What's you know what's about to occur to Hong Kong, is criminal. It is the most vibrant, capitalist, happy place, and it's about to undergo a radical, horrible transformation. And I'm very concerned about what's going on in Hong Kong. I don't know how many of you have ever had the pleasure of being there, but it's a wonderful city. The Chinese are about to screw that all up. So I'm going to have a guest that relates to this topic. I imagine the people over there right now are about half scared to death, and I certainly don't blame them. West of the Rockies, you're on the air. Hello.
 
 [02:31:13] Caller 28 (Paula):  
-Hi, I'm calling from Lemoore, California. Yes. My name is Paula.
+Hi, I'm calling from Lemoore, California.
+
+[02:31:16] Art Bell:  
+Yes.
+
+[02:31:16] Caller 28 (Paula):  
+My name is Paula.
 
 [02:31:18] Art Bell:  
-Huh.
+Uh-huh.
 
 [02:31:18] Caller 28 (Paula):  
 I was watching a documentary a few nights ago about a trip to Alaska by some people that were from all over the United States. Yes. None of them knew each other.
@@ -3131,10 +3137,16 @@ Okay. Well, number one question is where have all the UFOs gone? I'm talking abo
 Well, I have the proof, but if I were to tell you, as you know, I would have to kill you. What is your second question?
 
 [02:59:32] Caller 39 (Rick):  
-Well, my second question is, the- You had a person called Tyler. I forgot the second name. Tyler. It was a book about out-of-body experience, and I was wondering who had the- Oh, oh, oh!
+Well, my second question is, the- You had a person called Tyler. I forgot the second name. Tyler. It was a book about
 
-[02:59:49] Art Bell:  
-Al Taylor.
+[02:59:46] Art Bell:  
+Kramer.
+
+[02:59:46] Caller 39 (Rick):  
+the out-of-body experience, and I was wondering who had the-
+
+[02:59:48] Art Bell:  
+Oh, oh, oh! Al Taylor.
 
 [02:59:50] Caller 39 (Rick):  
 Yeah.
@@ -3143,13 +3155,13 @@ Yeah.
 Albert Taylor.
 
 [02:59:51] Caller 39 (Rick):  
-Yeah, that's it. That's it. Exactly.
+Yeah, that's it. That's it. Exactly, yeah.
 
 [02:59:52] Art Bell:  
-Okay.
+Okay. Okay.
 
-[02:59:53] Caller 39 (Rick):  
-Okay. Is there any chance to retrieve their number so I can call them?
+[02:59:54] Caller 39 (Rick):  
+Is there any chance to retrieve their number so I can call them?
 
 [02:59:58] Art Bell:  
 To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling 1-800-917-4278. That's 1-800-917-4278. It's good 24 hours a day.

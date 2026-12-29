@@ -2291,7 +2291,13 @@ Well, it does count because it's down here that I work out my salvation.
 Mm-hmm.
 
 [02:25:45] Malachi Martin:  
-It counts. Oh yes, it counts. My goodness, and that's one of the. If I could say it, I don't want to be trumpeting this as triumphantly or invidiously, but one of the biggest differences between the early Protestants, at least, and Catholics was this: that, as you know, Luther, for instance, will say that you can do nothing to save yourself; you're justified by faith alone. Whereas Catholics have always said, "No, no, you merit. You can merit punishment. You can merit heaven, and similarly, I must tell you, sir, that if I were in your place in the surgical ward, I would have a little baby family of about 3,000 already that I would have baptized with water, or at least baptized somewhere or other, and that I would have prayed to that their sufferings would be united with the sufferings of my Lord Jesus, because that's where I can save souls.
+It counts. Oh yes, it counts. My goodness, and that's one of the. If I could say it, I don't want to be trumpeting this as triumphantly or invidiously, but one of the biggest differences between the early Protestants, at least, and Catholics was this: that, as you know, Luther, for instance, will say that you can do nothing to save yourself; you're justified by faith alone. Whereas Catholics have always said, "No, no, you merit. You can merit punishment. You can merit heaven, and similarly, I must tell you, sir, that if I were in your place in the surgical wards,
+
+[02:26:22] Caller 11 (Keith):  
+Mm-hmm.
+
+[02:26:23] Malachi Martin:  
+I would have a little baby family of about 3,000 already that I would have baptized with water, or at least baptized somewhere or other, and that I would have prayed to that their sufferings would be united with the sufferings of my Lord Jesus, because that's where I can save souls.
 
 [02:26:41] Art Bell:  
 Well, I'm curious about something, caller. You advertised yourself as an atheist when you first called.

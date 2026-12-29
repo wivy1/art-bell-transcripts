@@ -1891,13 +1891,13 @@ Okay, so then, about a year and a half later, I'm down there again, and I've dec
 And you mean you're back in Vietnam?
 
 [01:54:57] Caller 25:  
-Yes. Yes. And that morning, the phone rings in my room. I pick it up. It's my grandfather on the phone, and he says, "He's here. He's alive." Ah, anyway, to turn on time. I- he was in a Greek Orthodox mission hospital. He was alive. He was- he wasn't shot. He- there- he'd been in an accident of some sort, and he was in a semi-vegetated state. Anyway, he was,
+Yes. Yes. And that morning, the phone rings in my room. I pick it up. It's my grandfather on the phone, and he says, "He's here. He's alive." Ah, anyway, to turn on time. I- he was in a Greek Orthodox mission hospital. He was alive. He was- he wasn't shot. He- there- he'd been in an accident of some sort, and he was in a semi-vegetated state. Anyway-
 
 [01:55:36] Art Bell:  
-In other words, he was in a coma.
+He was- in other words, he was in a coma.
 
 [01:55:38] Caller 25:  
-Yeah.
+Yeah. And-
 
 [01:55:39] Art Bell:  
 Your brother was alive. You found him in Vietnam, and he was in a coma.

@@ -638,7 +638,7 @@ Absolutely, four computers. We call it quadruple redundancy. It's an essential p
 Then would it be fair to ask you what percentage of aircraft accidents, military aircraft that do occur are attributed to four computers failing?
 
 [01:12:49] Paul Moller:  
-We have no record of that occurring. We did a we went on to all the sources we knew about and could find no record of that having happened. That doesn't say it didn't happen because of course we don't have complete access to that. But we found that the dominant failure mode was an engine failure, and then there were many other elements that caused failure, structural failures and other things. But we did not see any indication that computers played a role in any of these quadrotor flight dynamics systems. Computers have played a part in failures of aircraft in many ways, but not in this controlled area as we could determine it. We would have to make sure, of course, that that is the most critically safe part of the flight, because as you say,
+We have no record of that occurring. We did a we went on to all the sources we knew about and could find no record of that having happened. That doesn't say it didn't happen because of course we don't have complete access to that. But we found that the dominant failure mode was an engine failure, and then there were many other elements that caused failure, structural failures and other things. But we did not see any indication that computers played a role in any of these quadruple redundant systems. Computers have played a part in failures of aircraft in many ways, but not in this controlled area as we could determine it. We would have to make sure, of course, that that is the most critically safe part of the flight, because as you say,
 
 [01:13:33] Art Bell:  
 Sure,
@@ -860,7 +860,13 @@ But there certainly would be. I wouldn't call them off-road recreational parks, 
 Yeah, but I'm I guess I'm asking if the electronic supervision would allow for that. For example, we have national parks all over the country, and a lot of them are really beautiful and wondrous to fly over. For example, the Grand Canyon and other areas that I can think about would be just wondrous to just for fun if it were allowed under such a system to fly over. I mean, national parks. Why not have them visited by air as well as we now have it?
 
 [01:32:59] Paul Moller:  
-Sure, drive that. Since obviously the system's going to be better than it is today, and we do have aircraft flying around, light planes flying around right now that can go 300 miles an hour. So yes, we could. This would be possible, and with the added security that we're going to provide, you're going to be. You're going to know if there's other people in your area. You're going to have onboard sensors that'll tell you that there's somebody to your left, to your right. In addition to a lot of input from a central control network, but yes, you'll have that degree of freedom outside of the controlled airway network.
+Sure.
+
+[01:32:59] Art Bell:  
+Drive-
+
+[01:33:00] Paul Moller:  
+That's quite possible, since obviously the system's going to be better than it is today, and we do have aircraft flying around, light planes flying around right now that can go 300 miles an hour. So yes, we could. This would be possible, and with the added security that we're going to provide, you're going to be. You're going to know if there's other people in your area. You're going to have onboard sensors that'll tell you that there's somebody to your left, to your right. In addition to a lot of input from a central control network, but yes, you'll have that degree of freedom outside of the controlled airway network.
 
 [01:33:31] Art Bell:  
 Boy, that sounds great. Somebody from Hawaii, Gary in Hawaii, says, "Ask them how loud the craft will be. How loud is it now? And how loud do you imagine it to be if it were a production commercial version?"

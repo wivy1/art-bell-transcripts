@@ -1166,7 +1166,13 @@ Well, well, we know it's crooked. I mean, there was a time at a rally down in Lo
 All right, east of the Rockies, you are on the air with Harlot. Hello, hello, hello. Go ahead, sir.
 
 [01:55:09] Caller 11:  
-Yes, I just want to say that yes, she's right. There is a conspiracy of evil, but she left out that there is also a conspiracy of good out there. That and real, real witches, not Hollywood hogwash.
+Yes, I just want to say that yes, she's right. There is a conspiracy of evil, but she left out that there is also a conspiracy of good out there. That, and real-
+
+[01:55:19] Harlot the Witch:  
+I haven't left that out yet.
+
+[01:55:20] Caller 11:  
+Real witches, not Hollywood hogwash.
 
 [01:55:25] Harlot the Witch:  
 Oh please,

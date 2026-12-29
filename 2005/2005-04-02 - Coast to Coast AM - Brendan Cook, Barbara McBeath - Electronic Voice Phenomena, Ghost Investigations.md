@@ -180,7 +180,13 @@ I was in Mississippi once. I remember that. Greenville Air Force Base.
 No, you said you were having these dreams, and it was actually like a second life, and it kept recurring and recurring and recurring.
 
 [00:33:07] Art Bell:  
-Well, I kind of I sort of do remember that actually. Yeah.
+Well, I kind of-
+
+[00:33:08] Caller 3 (Alessandra):  
+You didn't know why.
+
+[00:33:08] Art Bell:  
+I sort of do remember that actually. Yeah.
 
 [00:33:10] Caller 3 (Alessandra):  
 And I was just kind of wondering if that had continued, or if you'd ever done any research on the place or whatever to try to figure out why you were having that kind of experience.
@@ -852,7 +858,13 @@ It was actually the owner had contacted. I believe it was a radio station?
 Yes.
 
 [01:15:47] Brendan Cook:  
-Because they were looking for actual haunted locations in Salt Lake, and they had related stories to this radio station of all the guests that have had experiences and things like that. Right. Radio station ended up calling us and saying, you know, we'd like to have you come in here and do this and
+Because they were looking for actual haunted locations in Salt Lake, and they had related stories to this radio station of all the guests that have had experiences and things like that.
+
+[01:15:58] Art Bell:  
+Right.
+
+[01:15:58] Brendan Cook:  
+So radio station ended up calling us and saying, you know, we'd like to have you come in here and do this and
 
 [01:16:03] Art Bell:  
 Gotcha.

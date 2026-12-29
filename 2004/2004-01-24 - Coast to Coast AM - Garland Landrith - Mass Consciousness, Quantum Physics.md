@@ -535,13 +535,25 @@ All right. Old Dutch Big Al, there. Thank you very much. Mutated insects, huh? W
 Yes. Hello.
 
 [00:34:44] Art Bell:  
-Hello. Hello. Hello. Shall we dance? Huh? You're on the air.
+Hello.
+
+[00:34:45] Caller 11:  
+Hello.
+
+[00:34:46] Art Bell:  
+Hello. Shall we dance?
+
+[00:34:48] Caller 11:  
+Huh?
+
+[00:34:49] Art Bell:  
+You're on the air.
 
 [00:34:53] Caller 11:  
-Oh. Okay. Oh.
+Oh. Okay.
 
-[00:34:55] Art Bell:  
-Yes.
+[00:34:54] Art Bell:  
+Oh. Yes.
 
 [00:34:56] Caller 11:  
 But
@@ -1014,10 +1026,16 @@ Yes, exactly. It was not more than. In other words,
 Now how did they actually measure the fact that it was everywhere? I mean, how I need to understand more about this.
 
 [01:01:28] Garland Landrith:  
-Well, this was like. Let's let me give an example. Now, this is being a poor example, but this may be easy for everybody to visualize. Normally, in what you have is an atom, and let's say it's taken like, and then you have like a electron or two running around that atom. Let's just take a simple one with a one atom and one electron.
+Well, this was like. Let's let me give an example. Now, this is being a poor example, but this may be easy for everybody to visualize. Normally, in what you have is an atom, and let's say it's taken like, and then you have like a electron or two running around that atom. Let's just take a simple
+
+[01:01:42] Art Bell:  
+Right.
+
+[01:01:42] Garland Landrith:  
+One with a one atom and one electron.
 
 [01:01:44] Art Bell:  
-Right. Right.
+Right.
 
 [01:01:45] Garland Landrith:  
 So what you have is they've been trying. They use you know very sophisticated machinery to try to measure the movements and the and where this atom is.

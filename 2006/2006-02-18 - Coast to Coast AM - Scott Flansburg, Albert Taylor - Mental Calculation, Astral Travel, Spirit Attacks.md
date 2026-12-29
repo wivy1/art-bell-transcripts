@@ -2494,10 +2494,16 @@ Okay, I would like to relate some of my experiences and then get your input on t
 If you can do it fairly quickly.
 
 [02:13:37] Caller 6:  
-Okay, I'll try. Well, my second OBE I ever had, I felt like I was moving sideways instead of upwards, and I was coinciding with my wife's body as she lay next to me, and it was one of the strangest feelings I've ever had in my life. And then, as I was, I felt like I was moving into her. I saw a woman, and she had dark hair, and she was really nasty looking, really mean looking, and she told me that everyone I care about in my entire life is gonna die on me or leave me or something like that, something to that effect. I don't remember exactly. I heard a baby crying,
+Okay, I'll try. Well, my second OBE I ever had, I felt like I was moving sideways instead of upwards, and I was coinciding with my wife's body as she lay next to me, and it was one of the strangest feelings I've ever had in my life. And then, as I was, I felt like I was moving into her. I saw a woman, and she had dark hair, and she was really nasty looking, really mean looking, and she told me that everyone I care about in my entire life is gonna die on me or leave me or something like that, something to that effect. I don't remember exactly.
+
+[02:14:11] Art Bell:  
+Ooh, nasty.
+
+[02:14:11] Caller 6:  
+And I heard a baby crying.
 
 [02:14:13] Art Bell:  
-Nasty,
+Nasty.
 
 [02:14:13] Caller 6:  
 And it really, yeah, it really hit me emotionally. It was one of the most despairing feelings I've ever had in my life.

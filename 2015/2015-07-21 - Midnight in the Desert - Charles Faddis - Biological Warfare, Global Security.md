@@ -818,10 +818,16 @@ I don't. You're right. Nobody's talking. Nobody's talking about it. In fact, her
 Wow!
 
 [01:38:22] Charles Faddis:  
-So they decided they don't need it anymore. They sold it off to a private entity, I think a Norwegian company. That Norwegian company has now leased it to the Russians. So the Russians actually have a military base on Norwegian soil, from which they use this old Norwegian base to now project power into the Arctic. That's how crazy things
+So they decided they don't need it anymore. They sold it off to a private entity, I think a Norwegian company. That Norwegian company has now leased it to the Russians. So the Russians actually have a military base on Norwegian soil, from which they use this old Norwegian base to now project power into the Arctic. That's how crazy things are.
 
 [01:38:45] Art Bell:  
-Are. That is crazy. All right. Again, in the interest of time, we have wonderful satellites. We have satellites. I'm told that can read license plates, that sort of thing. Although that seems impossible, I'd love to understand how you can read a license plate from a satellite, but I guess you can see small stuff. We have great, great, great technology, no question about it. But do we have good human intelligence on the ground, the kind you really need before you act?
+That is crazy. All right.
+
+[01:38:47] Charles Faddis:  
+Yeah.
+
+[01:38:47] Art Bell:  
+Again, in the interest of time, we have wonderful satellites. We have satellites. I'm told that can read license plates, that sort of thing. Although that seems impossible, I'd love to understand how you can read a license plate from a satellite, but I guess you can see small stuff. We have great, great, great technology, no question about it. But do we have good human intelligence on the ground, the kind you really need before you act?
 
 [01:39:23] Charles Faddis:  
 No, I mean the short version is we do not have the human intelligence we need in the quantity and the quality we need. Doesn't mean we don't have great people. Doesn't mean we don't collect a lot of stuff. We don't collect enough. We don't collect the right stuff. And that's been true for a lot of years. And it's going to take a much more aggressive posture and changes in how we operate to do that. So, a lot of times, we are way too reliant on technical means for our collection.

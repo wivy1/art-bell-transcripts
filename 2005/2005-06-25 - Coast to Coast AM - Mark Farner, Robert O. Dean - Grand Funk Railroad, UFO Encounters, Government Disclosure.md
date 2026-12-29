@@ -1031,7 +1031,7 @@ Can you consider that Pakistan has it?
 They do, yes.
 
 [01:00:30] Robert O. Dean:  
-And Musharraf, I think, is hanging on by a mere thread.
+And Musharraf, I think, is hanging on by a mere thread, Art.
 
 [01:00:34] Art Bell:  
 You think that government's close to being taken over?

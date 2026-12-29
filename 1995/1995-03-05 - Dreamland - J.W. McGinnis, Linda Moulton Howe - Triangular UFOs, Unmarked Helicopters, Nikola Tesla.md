@@ -1266,13 +1266,19 @@ Did Tesla have anything to do with weather changes?
 Well, that's what HAARP is destined
 
 [01:31:28] Art Bell:  
-All-
+Oh!
 
 [01:31:28] J.W. McGinnis:  
-To do.
+To do, yeah.
 
-[01:31:29] Art Bell:  
-Yeah, there's a good hook. Stay right there. Every- all the rest of you, stay right there, and we'll be right back. Find out about the weather. This is CBC.
+[01:31:28] Art Bell:  
+All right, good. There's a good hook.
+
+[01:31:30] J.W. McGinnis:  
+Yeah.
+
+[01:31:30] Art Bell:  
+Stay right there. Every- all the rest of you, stay right there, and we'll be right back. Find out about the weather. This is CBC.
 
 [01:32:04] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.

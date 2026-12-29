@@ -302,10 +302,22 @@ Yeah. Really good.
 That was one of the better motion pictures, and it. You know, I haven't seen American Beauty yet, so I can't really comment. But the fact that the Green Mile didn't win sort of made me angry.
 
 [00:11:46] Caller 5 (Mark):  
-Yeah, I know. Thought everyone liked that. Did you see it?
+Yeah, I know. How did Ramona like that? She see it?
 
 [00:11:49] Art Bell:  
-Oh yes. Oh yeah. Oh yes. We watch movies together, and I and we both, of course, loved The Sixth Sense and The Green Mile, and both of them. I mean, American Beauty. Just that must be some good movie. I really can't negatively comment because I have not seen it yet. But it's going to have to be awfully good to be better than those.
+Oh yes.
+
+[00:11:49] Caller 5 (Mark):  
+Oh yeah?
+
+[00:11:50] Art Bell:  
+Oh yes. We watch movies together, and I and we both, of course, loved The Sixth Sense and The Green Mile.
+
+[00:11:57] Caller 5 (Mark):  
+Mm-hmm.
+
+[00:11:57] Art Bell:  
+And both of them. I mean, American Beauty. Just that must be some good movie. I really can't negatively comment because I have not seen it yet. But it's going to have to be awfully good to be better than those.
 
 [00:12:10] Caller 5 (Mark):  
 Oh yeah, I mean, I could go see the Green Mile a couple times before you know, just keep seeing it again and again, you know. It's excellent.
@@ -1224,8 +1236,20 @@ Yes, of the fort. The tunnel-like entranceway on the southwest side with a possi
 [00:58:34] Richard C. Hoagland:  
 With funny looking grooves on the bottom spaced very regularly.
 
+[00:58:37] Tom Van Flandern:  
+That's right.
+
 [00:58:37] Art Bell:  
-That's right, Professor. So that everybody understands, so I understand. I'm not an expert on Cydonia. I've followed it over the years, but I guess it's important for the audience to understand how important are these photographs that sat in his desk that just for some godforsaken reason got released. What 24 hours ago? Yes, yes, yes, 24 hours ago. How important when you look at other pictures of Mars in terms of wow, look at this, isn't this unusual or maybe even not natural? I mean, is it that important?
+Professor, So that everybody understands, so I understand. I'm not an expert on Cydonia. I've followed it over the years, but I guess it's important for the audience to understand how important are these photographs that sat in his desk that just for some godforsaken reason got released. What, 24 hours ago?
+
+[00:59:00] Richard C. Hoagland:  
+Yes.
+
+[00:59:00] Tom Van Flandern:  
+Yes.
+
+[00:59:01] Art Bell:  
+Yes, 24 hours ago. How, how important when you look at other pictures of Mars in terms of wow, look at this, isn't this unusual or maybe even not natural? I mean, is it that important?
 
 [00:59:15] Tom Van Flandern:  
 Yes, I'd say it's of considerable importance. This fills out our picture quite a bit.
@@ -1692,11 +1716,23 @@ And for example, one group of violent criminals were set up with a battery pack 
 [01:26:28] Art Bell:  
 So, in other words, here's a guy ready to raise his fist and bash somebody's head in, virtually.
 
+[01:26:33] Neil Slade:  
+Yeah.
+
+[01:26:33] Art Bell:  
+Right?
+
 [01:26:34] Neil Slade:  
-Yeah. Right. Yeah.
+Yeah.
 
 [01:26:35] Art Bell:  
-And instead, he remembers he presses a little. Presses the button. He presses a little button, and some electricity flows somewhere, and he goes.
+And instead, he remembers he presses a little-
+
+[01:26:37] Neil Slade:  
+Presses the button and-
+
+[01:26:38] Art Bell:  
+He presses a little button, and some electricity flows somewhere, and he goes.
 
 [01:26:45] Neil Slade:  
 Absolutely. Absolutely.

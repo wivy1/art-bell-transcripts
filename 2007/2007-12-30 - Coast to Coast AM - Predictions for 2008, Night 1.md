@@ -1569,7 +1569,13 @@ That I have.
 On the people you've had on your show. And I have a reoccurring dream every night and every afternoon, and it's me and another guy driving down through Texas, down through Mexico, but we can't get to South America. For some reason, all we see is a bunch of rocks and oceans. Like something happened.
 
 [01:31:03] Art Bell:  
-You're gonna have to give me something to write down. What? What? What? You can't. No, no. You can't get through because you think what happened?
+You're gonna have to give me something to write down. What? What? What? You can't-
+
+[01:31:08] Caller 30 (Mike):  
+Well-
+
+[01:31:09] Art Bell:  
+In other words, you can't get through because you think what happened?
 
 [01:31:15] Caller 30 (Mike):  
 The between Panama and a small stretch along there, the dream's not clear. But oh, we just can't go any further. This, I don't know.

@@ -47,10 +47,16 @@ Between Mars and Jupiter.
 Yes.
 
 [00:04:55] Art Bell:  
-That should be quite something. That's pretty close.
+That should be quite something.
 
-[00:04:57] Zecharia Sitchin:  
-Yes, it is. Yes. And according to those tales, that planet coming from some other solar system in the cosmos, brought into ours and transmitted to what we call the planet Earth, the seed of life that we nowadays call DNA. Now that happened billions of years ago. About 450,000 years ago, intelligent beings from that planet traveled in space, arrived on our planet in search of gold. At some point, needing assistance, needing manpower, jumped the gun on evolution and took the hominids who had already evolved on Earth and combining their genes with those of the hominids, brought about, some 300,000 years ago, us Homo sapiens. This is the essence of the story.
+[00:04:56] Zecharia Sitchin:  
+That's pretty close.
+
+[00:04:57] Art Bell:  
+Yes, it is.
+
+[00:04:58] Zecharia Sitchin:  
+Yeah. And according to those tales, that planet coming from some other solar system in the cosmos, brought into ours and transmitted to what we call the planet Earth, the seed of life that we nowadays call DNA. Now that happened billions of years ago. About 450,000 years ago, intelligent beings from that planet traveled in space, arrived on our planet in search of gold. At some point, needing assistance, needing manpower, jumped the gun on evolution and took the hominids who had already evolved on Earth and combining their genes with those of the hominids, brought about, some 300,000 years ago, us Homo sapiens. This is the essence of the story.
 
 [00:06:00] Art Bell:  
 We were created to mine gold. For-
@@ -1004,7 +1010,13 @@ And that Russian guy, I just saw a report on a guy who is taking aura measuremen
 Oh, I know that, but back then, of course, no aura talk.
 
 [01:09:30] Dannion Brinkley:  
-Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and, you know, mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point, and the energy bodies, that- like, there were two of them. There were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion. Wow, that always just amazed me.
+Yeah, but I wouldn't have known what it was anyway. You know, there are a lot of records and, you know, mythology about them, but I could see all these bodies. What I noticed most about me was I was blue and marked up with these lines all over me, but I didn't have one of these bodies. I did not have one of those swirling, beautiful energy that was going on. Even the plants had this, and I could see like the body would almost appear. The physical body was so much less dense, Art, when you looked at it from that point, and the energy bodies, that- like, there were two of them. There were eight different colors, but there was like two more bodies that we have in there, inside the physical body, and they were reacting. Her emotions and his emotions were reacting and creating these energy bodies. That even the plants were reacting to their emotion.
+
+[01:10:23] Art Bell:  
+Wow.
+
+[01:10:23] Dannion Brinkley:  
+That always just amazed me.
 
 [01:10:25] Art Bell:  
 Yeah, that's really interesting-
@@ -2954,10 +2966,22 @@ It's in China, though.
 Uh-huh. Okay. Well, that's good enough for me, actually.
 
 [02:56:30] Dannion Brinkley:  
-It exists. Listen. All right. It's in the- as Art unfolds forbidden archaeology, the kind of stuff that Art and I always work on. You know, "If It's True, What Shall We Do?" is like something we're working on. There are things that he's learned, but I've learned them too. Is people let me know stuff. Yeah. And they've discovered it already. It's been discovered.
+It exists. Listen.
+
+[02:56:31] Caller 6 (Kanan):  
+All right.
+
+[02:56:32] Dannion Brinkley:  
+It's in the- as Art unfolds forbidden archaeology, the kind of stuff that Art and I always work on. You know, "If It's True, What Shall We Do?" is like something we're working on. There are things that he's learned, but I've learned them too. Is people let me know stuff.
+
+[02:56:47] Caller 6 (Kanan):  
+Yeah.
+
+[02:56:47] Dannion Brinkley:  
+And they've discovered it already. It's been discovered.
 
 [02:56:50] Caller 6 (Kanan):  
-Mm.
+Mm-hmm.
 
 [02:56:51] Dannion Brinkley:  
 It's when- it's like that "Wait 48 hours before you talk about a UFO." It's in one of those kind of modes, but nonetheless, and I listen to Art about a lot of this. I ease it out a little at a time. That's what `dannion.com` is about.

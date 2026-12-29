@@ -571,7 +571,19 @@ There are several Native American tribes who have some remarkable legends. I've 
 Well, somebody dug great holes, then there might be interest in finding those great holes.
 
 [01:22:42] Richard C. Hoagland:  
-Oh, all right, you go to the head of the class. And who would have the resources and the ability to lie on a global scale and carry out such a program? Yeah. The military. Yeah. I think HAARP is looking for the holes. Now, why would they be interested in the holes? Well, two reasons. One is to hide in them. All right. And the other, which I think is more likely, suppose we're not the first. Suppose someone has put caches of, you know, electronics and libraries and storehouses of information and other material buried deep, deep, deep with a technology that we can't even hope to match. Sir, wouldn't our guys like to find that stuff? Wouldn't it be like Christmas? All that neat stuff they could turn into new weapons, and that's where the military comes back into its own.
+Oh, all right, you go to the head of the class. And who would have the resources and the ability to lie on a global scale and carry out such a program?
+
+[01:22:55] Art Bell:  
+Yeah.
+
+[01:22:56] Richard C. Hoagland:  
+The military.
+
+[01:22:57] Art Bell:  
+Yeah.
+
+[01:22:57] Richard C. Hoagland:  
+I think HAARP is looking for the holes. Now, why would they be interested in the holes? Well, two reasons. One is to hide in them. All right. And the other, which I think is more likely, suppose we're not the first. Suppose someone has put caches of, you know, electronics and libraries and storehouses of information and other material buried deep, deep, deep with a technology that we can't even hope to match. Sir, wouldn't our guys like to find that stuff? Wouldn't it be like Christmas? All that neat stuff they could turn into new weapons, and that's where the military comes back into its own.
 
 [01:23:36] Art Bell:  
 To a lot of people, this is going to sound really wild, but how does-
@@ -682,7 +694,13 @@ You had to get that in, didn't you?
 I'm Sorry.
 
 [01:34:35] Richard C. Hoagland:  
-Well, let me give you another data point. Remember, this project tries to go by science, no matter what our critics say. All right. And the way you gauge whether you're dealing with science is if there are specific, testable predictions. Yeah. So this is where I need your audience. All right. They've been stunningly, you know, sterling this past week. I've had a ton of very neat, sophisticated, and extraordinarily helpful faxes come in, particularly from the folks in Alaska. And if they're listening, I really want to thank them for their cooperation and providing me all this neat stuff. But just keep those cards and letters coming in. Our fax number, if you want to send us information on a range of topics, and I'll list what we need is 201-271-1703, and I'll repeat that several times. I'm sure.
+Well, let me give you another data point. Remember, this project tries to go by science, no matter what our critics say. All right. And the way you gauge whether you're dealing with science is if there are specific, testable predictions.
+
+[01:34:49] Art Bell:  
+Yeah.
+
+[01:34:49] Richard C. Hoagland:  
+So this is where I need your audience, Art. They've been stunningly, you know, sterling this past week. I've had a ton of very neat, sophisticated, and extraordinarily helpful faxes come in, particularly from the folks in Alaska. And if they're listening, I really want to thank them for their cooperation and providing me all this neat stuff. But just keep those cards and letters coming in. Our fax number, if you want to send us information on a range of topics, and I'll list what we need is 201-271-1703, and I'll repeat that several times. I'm sure.
 
 [01:35:21] Art Bell:  
 Yeah, and you know what, Richard? I want to ask for a volunteer right now. You've got a lot of materials. We need to get it up on the internet, but we can't do that unless we can get the materials transferred from their fax form into appropriate HTML code to put them up on the internet. So we need a volunteer who could do that. And if there's anybody who would like to volunteer, please fax Richard at 201-271-1703, and then Richard will see to it that you get those materials. Won't he, Richard?

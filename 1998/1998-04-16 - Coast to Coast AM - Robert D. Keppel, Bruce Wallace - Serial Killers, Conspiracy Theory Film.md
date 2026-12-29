@@ -158,10 +158,10 @@ Yes.
 What is m- what was, or I guess you're saying is MK Ultra?
 
 [00:09:24] Bruce Wallace:  
-Well, it's a mind control, brainwashing program used in special forces, in the various places, including the U.S. military, to get people, basically, to do things that they wouldn't otherwise do to-
+Well, it's a mind control, brainwashing program used in special forces, in the various places, including the U.S. military, to get people, basically, to do things that they wouldn't otherwise do.
 
 [00:09:48] Art Bell:  
-Kill.
+To kill?
 
 [00:09:50] Bruce Wallace:  
 Yes, that's one thing.
