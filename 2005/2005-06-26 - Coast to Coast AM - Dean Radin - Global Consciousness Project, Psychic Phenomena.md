@@ -1085,10 +1085,16 @@ Well, maybe one day we'll see a lawyer defending somebody with a defense of quan
 I can envision that.
 
 [01:12:24] Art Bell:  
-Yes, I can see that. So can I. So can I. He had the idea because he had the idea because the idea was there.
+Yes.
 
-[01:12:34] Dean Radin:  
-And the idea permeates us all, and some people were more sensitive to it than others. By the way, we're going to talk about these and many similar things at the IONS Conference, which is coming up, July 6 through 11.
+[01:12:25] Dean Radin:  
+I can see that.
+
+[01:12:26] Art Bell:  
+So can I. So can I. He had the idea because he had the idea because the idea was there. And-
+
+[01:12:35] Dean Radin:  
+The idea permeates us all, and some people were more sensitive to it than others. By the way, we're going to talk about these and many similar things at the IONS Conference, which is coming up, July 6 through 11.
 
 [01:12:47] Art Bell:  
 The IONS Conference.

@@ -629,16 +629,22 @@ Good. And then, so you were still in custody, but in Gen Pop.
 Yeah. Right. They moved me over to this place called Lompoc. It was a camp.
 
 [00:43:56] Art Bell:  
-Oh. In Lompoc,
+Oh. Yes.
 
-[00:43:57] Kevin Mitnick:  
-California, and I had to, you know, sit there.
+[00:43:56] Kevin Mitnick:  
+In, in Lompoc, California, and I had to, you know, sit there.
 
 [00:43:59] Art Bell:  
 Actually, nice place. I hear it's quite nice.
 
 [00:44:02] Kevin Mitnick:  
-Yeah, they had tennis courts, swimming pool. Got to meet some federal judges that were in there. Was kind of cool. Some senators. Yeah. Kind of like the creme de la creme of criminals.
+Yeah, they had tennis courts,
+
+[00:44:03] Art Bell:  
+You know, for a jail.
+
+[00:44:04] Kevin Mitnick:  
+Swimming pool. Got to meet some federal judges that were in there. Was kind of cool. Some senators. Yeah. Kind of like the creme de la creme of criminals.
 
 [00:44:12] Art Bell:  
 Yes, of course.

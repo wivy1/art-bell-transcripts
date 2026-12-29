@@ -974,7 +974,13 @@ No, I don't think so. We're not talking about government leaders because since t
 All right, so I take it then that you went through this entire POEI program, and you know, you have knowledge about why they have been visiting, why they have been testing, and why they are here, and what they intend to do. That's a lot of knowledge.
 
 [01:02:33] Phillip H. Krapf:  
-I have an overview of what they gave me an overview and asked me to write a white paper so that the people of humans would have a general picture at least of what is occurring, even as the you know the pieces start falling into place. You wouldn't be able to see it by just the small. It's like a jigsaw puzzle. You're not going to be able to see the total picture from one or two or three pieces. But if you look at the cover of the box, you get a kind of an idea of what you're building.
+I have an overview of what they gave me an overview and asked me to write a white paper so that the people of humans would have a general picture at least of what is occurring, even as the you know the pieces start falling into place. You wouldn't be able to see it by just the small. It's like a jigsaw puzzle. You're not going to be able to see the total picture from one or two or three pieces.
+
+[01:03:07] Art Bell:  
+Mm-hmm.
+
+[01:03:07] Phillip H. Krapf:  
+But if you look at the cover of the box, you get a kind of an idea of what you're building.
 
 [01:03:13] Art Bell:  
 Wow. All right, hold on, Phillip. Phillip Krapf is my guest, and he knows a lot more than we do right now about why they're here and what they intend. At least the overview, and we'll get as much of that as we can. And Phillip Krapf, once again, Phillip, you must have said something like, you know, look, if I go down and I carry your message, they're going to think I'm out of my mind. They're going to think I've lost my mind. That retirement has driven me right over the edge, or something. I don't know. I don't know how you'd put it, but surely, kind of like in the movie. Oh God, you must have said, "Why me?" And how am I going to? How in the world am I going to get this message out?
@@ -1781,7 +1787,7 @@ They have multiple partners throughout their lifetimes as well.
 Uh-huh. Maybe then he's in place for a very good reason. Who knows? I can't help you. Know it's a late hour. Wildcard line, you're on the air with Phillip Krapf. Hi.
 
 [01:52:27] Caller 6:  
-Hi, how are you doing?
+Hi, Art. How you doing?
 
 [01:52:28] Art Bell:  
 I'm doing okay. Where are you?

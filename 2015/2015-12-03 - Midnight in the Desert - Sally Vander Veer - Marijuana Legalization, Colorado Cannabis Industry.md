@@ -440,7 +440,13 @@ Absolutely.
 Generally, they're the ones going so slow, you're going, come on, damn it.
 
 [00:33:11] Sally Vander Veer:  
-Still not recommended. We don't want anyone driving while high or intoxicated. But I understand what you're saying. Yeah. Less likely to get in the high-speed chase. That's for sure.
+Still not recommended. We don't want anyone driving while high or intoxicated. But I understand what you're saying.
+
+[00:33:17] Art Bell:  
+Yes.
+
+[00:33:17] Sally Vander Veer:  
+They're less likely to get in the high-speed chase. That's for sure.
 
 [00:33:20] Art Bell:  
 Well, it has the opposite effect of alcohol in that you don't suddenly become the new dictator of America, able to go 90 miles an hour if you feel like it and slam through intersections because you're drunk and kill people.
@@ -629,7 +635,13 @@ Eventually, it will probably go up.
 I'm not going to take. We can't take credit for it.
 
 [00:42:22] Art Bell:  
-No, I get it. I get it. But you must worry that it will go up because then you would have to take blame.
+No, I get it. I get it.
+
+[00:42:24] Sally Vander Veer:  
+But-
+
+[00:42:24] Art Bell:  
+But you must worry that it will go up because then you would have to take blame.
 
 [00:42:29] Sally Vander Veer:  
 Exactly. So I don't know if it is related to marijuana at all. If it's related to you know the tides, I don't know what it's related to. You know, speculating if people are substituting marijuana for alcohol, right? Then perhaps some of these issues could be going in the right direction.
@@ -977,7 +989,13 @@ And now it's alcohol, it's pharmaceuticals, and tobacco's kind of out of it for 
 Can you tell me where that is, by the way? I mean, is R.J. Reynolds, for example, toying around with the idea of getting in the pot business? That'd be scary.
 
 [01:06:18] Sally Vander Veer:  
-Yeah, yeah. Or the Philip Morris's. Yeah. I'm sure that marijuana is on their radar. I'm sure right now there is a marijuana division, or at least someone responsible at Philip Morris or R.J. Reynolds for you know looking and keeping their eye on the marijuana industry. When they come in, I don't know. It'll probably be after marijuana is legal in America, but they will be the first people to jump in.
+I do. Yeah, yeah. Or the Philip Morris's.
+
+[01:06:21] Art Bell:  
+Yeah. Yep.
+
+[01:06:21] Sally Vander Veer:  
+I'm sure that marijuana is on their radar. I'm sure right now there is a marijuana division, or at least someone responsible at Philip Morris or R.J. Reynolds for you know looking and keeping their eye on the marijuana industry. When they come in, I don't know. It'll probably be after marijuana is legal in America, but they will be the first people to jump in.
 
 [01:06:47] Art Bell:  
 Well, if they decide they want to be in the marijuana business, and it would be a gigantic business, they would throw all that lobbying money behind getting the law changed. How about that thought?

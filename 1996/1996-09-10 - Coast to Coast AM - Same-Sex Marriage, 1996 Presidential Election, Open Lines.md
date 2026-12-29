@@ -58,7 +58,13 @@ It was it was
 Just listen to that.
 
 [00:25:53] Art Bell:  
-It was, sir, sir. It was a setup in a way because they put Pat Buchanan in there as the alternative to Bob Dole, and he was just too far out on the edge on too many things, and so the choice became easy or difficult depending on how you want to look at it. But it became Bob Dole.
+It was, sir, sir. It was a setup in a way because they put Pat Buchanan in there as the alternative to Bob Dole.
+
+[00:26:02] Caller 1 (Stu):  
+Yeah.
+
+[00:26:02] Art Bell:  
+And he was just too far out on the edge on too many things, and so the choice became easy or difficult depending on how you want to look at it. But it became Bob Dole.
 
 [00:26:14] Caller 1 (Stu):  
 Yeah.
@@ -2290,7 +2296,19 @@ You were talking about the Constitution. Constitution,
 Yes.
 
 [02:50:16] Caller 31 (Don):  
-In the preamble, it says, "And secure the blessings of liberty to ourselves and our posterity." I looked up "posterity." It says, "Descendants, seed, breed, children, heirs, rising generation."
+In the preamble, it says, "And secure the blessings of liberty to ourselves and our posterity."
+
+[02:50:23] Art Bell:  
+Mm-hmm.
+
+[02:50:24] Caller 31 (Don):  
+I looked up "posterity."
+
+[02:50:25] Art Bell:  
+Mm-hmm.
+
+[02:50:26] Caller 31 (Don):  
+It says, "Descendants, seed, breed, children, heirs, rising generation."
 
 [02:50:32] Art Bell:  
 Well, yeah, but the argu-

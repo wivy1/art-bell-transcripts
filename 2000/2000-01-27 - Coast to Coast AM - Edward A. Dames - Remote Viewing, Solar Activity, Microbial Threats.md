@@ -2122,7 +2122,7 @@ Oh, I want- I want to do this again. The full set of technical remote viewing ta
 $249.95.
 
 [02:35:52] Art Bell:  
-$249.95. Now this is a course that, when taught in person, used to cost. I don't know what was the years ago when we began? It was
+$249.95. Now this is a course that, when taught in person, used to cost. I don't know what was the years ago when we began? It was typ-
 
 [02:36:01] Edward A. Dames:  
 $4,500.
@@ -2134,7 +2134,7 @@ $4,500.
 Yes.
 
 [02:36:04] Art Bell:  
-Typically, yeah, I've heard even higher prices.
+Typically, yeah, I've heard even higher prices. Any-
 
 [02:36:07] Edward A. Dames:  
 4,500 was it was it was the top of the line course, and we compacted that into this these tapes.

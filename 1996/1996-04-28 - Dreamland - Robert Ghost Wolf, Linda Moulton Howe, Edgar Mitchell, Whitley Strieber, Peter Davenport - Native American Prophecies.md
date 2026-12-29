@@ -400,7 +400,13 @@ The bellowing of heat. There's a volcano that's going off. I think about 100 mil
 You have, and we've made people aware of what's going on off the coast of Oregon, Coos Bay, actually. I think pretty much off Coos Bay.
 
 [00:44:29] Robert Ghost Wolf:  
-And I just came back from doing ceremony with the Hopi a few weeks ago, and we asked questions in ceremony about what we should look from that could be happening in the immediate future that we should be concerned with. And much to our surprise, and the elders that I was with, a lot of what we got was directed from other dimensional beings, not spirits. We're talking about other dimensional beings. We're talking about extraterrestrials, which at this point, if you're ready, I'll tell you. I'm ready. Hope from the Hopi. I think that you could. You're going to see a lot more interaction between us and what I call the star beings. They come from many, many galaxies. The two probably most influential at this point in protecting us, if you will, have to do with the Syrians from Cygnus A and the Andromedans. There's a star that we just all watched over the last few weeks called the Blue Comet, and everybody was outside looking at it. Well. sort of goes back to last was it the summer of '94 when the comet hit Jupiter?
+And I just came back from doing ceremony with the Hopi a few weeks ago, and we asked questions in ceremony about what we should look from that could be happening in the immediate future that we should be concerned with. And much to our surprise, and the elders that I was with, a lot of what we got was directed from other dimensional beings, not spirits. We're talking about other dimensional beings. We're talking about extraterrestrials, which at this point, if you're ready, I'll tell you.
+
+[00:45:09] Art Bell:  
+I'm ready. Hope from the Hopi.
+
+[00:45:10] Robert Ghost Wolf:  
+And I think that you could- You're going to see a lot more interaction between us and what I call the star beings. They come from many, many galaxies. The two probably most influential at this point in protecting us, if you will, have to do with the Syrians from Cygnus A and the Andromedans. There's a star that we just all watched over the last few weeks called the Blue Comet, and everybody was outside looking at it. Well. sort of goes back to last was it the summer of '94 when the comet hit Jupiter?
 
 [00:45:51] Art Bell:  
 Yes.
@@ -906,7 +912,11 @@ By the year 20 and 3.
 [01:27:51] Art Bell:  
 Oh, 23. I see. Two zero two three. I’m sorry.
 
-What can you?
+[01:27:53] Robert Ghost Wolf:  
+Two zero-
+
+[01:27:54] Art Bell:  
+What can you tell-
 
 [01:27:54] Robert Ghost Wolf:  
 No, not two, two zero two three. That’s 2023. We’re talking the year 2023, two zero zero three.

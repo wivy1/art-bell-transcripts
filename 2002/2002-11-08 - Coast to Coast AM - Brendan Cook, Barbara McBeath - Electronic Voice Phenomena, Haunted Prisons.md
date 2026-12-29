@@ -2411,7 +2411,13 @@ I just I didn't know if you were hunkering down, if that had anything to do with
 No, no. I'm not taking it seriously. I just put it up there because it looked really, really, really intriguing. So.
 
 [02:32:09] Caller 8:  
-Yes, it is, and I listened to your program with Nancy Lieder. As for your guests, I've enjoyed your program tonight. Thank you. And I'm originally from Louisiana, and whenever we would go out hunting ducks, we would always have decoys. And it sounds like sometimes you're able to interact. Have you ever tried anything as far as attracting the ghosts to you, with either with different spectrums of light? And one other question before I hang up, they do make recorders that have tape playback head just behind the recording head. It sounds like you'll always go back and listen later.
+Yes, it is, and I listened to your program with Nancy Lieder. As for your guests, I've enjoyed your program tonight.
+
+[02:32:17] Art Bell:  
+Thank you.
+
+[02:32:17] Caller 8:  
+And I'm originally from Louisiana, and whenever we would go out hunting ducks, we would always have decoys. And it sounds like sometimes you're able to interact. Have you ever tried anything as far as attracting the ghosts to you, with either with different spectrums of light? And one other question before I hang up, they do make recorders that have tape playback head just behind the recording head. It sounds like you'll always go back and listen later.
 
 [02:32:50] Art Bell:  
 We're ahead of you, sir. They've already had one of those made for them, and they've used it to some degree already. So, so let me ask them about the other question and instead the one that, what do you guys have to say?

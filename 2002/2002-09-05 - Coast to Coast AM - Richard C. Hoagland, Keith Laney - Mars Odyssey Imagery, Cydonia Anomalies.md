@@ -923,7 +923,13 @@ Okay. Now this was not. This scale is not made up by us. This is made up by Dr. 
 All right, that's right.
 
 [00:33:48] Richard C. Hoagland:  
-My old alma mater, who's the principal investigator on the MOLA experiment on Mars Global Surveyor.
+My old alma mater,
+
+[00:33:49] Art Bell:  
+Yep, yep.
+
+[00:33:50] Richard C. Hoagland:  
+Who's the principal investigator on the MOLA experiment on Mars Global Surveyor.
 
 [00:33:53] Art Bell:  
 All right. So the guy who says you can't look past millimeters is full of it. There, he's full of it. Obviously, you can't. Full of
@@ -1499,7 +1505,19 @@ I mean, and I volunteer it readily because I love this. I love this subject.
 All right. How did you get this image?
 
 [00:54:04] Keith Laney:  
-How did I get this image? Well, I'm starting to understand. Well, I was listening to Richard the night that this image came out, and you know we all went over and looked at it, the THEMIS site, and I looked at it and I thought, oh my God, you know, see, I didn't know what it was. I said, oh my God, this thing sucks, you know, it's really terrible. Okay, well, you know, unbeknownst to us, we had some ASU guys hanging out on our bulletin board.
+How did I get this image? Well, I'm starting to it right now.
+
+[00:54:08] Richard C. Hoagland:  
+That's the sixty-four dollar question.
+
+[00:54:10] Keith Laney:  
+Well, I was listening to Richard the night that this image came out.
+
+[00:54:15] Art Bell:  
+Uh-huh.
+
+[00:54:16] Keith Laney:  
+And you know we all went over and looked at it, the THEMIS site, and I looked at it and I thought, oh my God, you know, see, I didn't know what it was. I said, oh my God, this thing sucks, you know, it's really terrible. Okay, well, you know, unbeknownst to us, we had some ASU guys hanging out on our bulletin board.
 
 [00:54:32] Richard C. Hoagland:  
 ASU is Arizona State University, Art.
@@ -1544,7 +1562,13 @@ So I'm looking at this. You know me. I'm the political cynic of the bunch.
 Yes.
 
 [00:57:25] Richard C. Hoagland:  
-I think NASA wouldn't know a straight answer if they if it bit them. And I was looking at this complicated setup, and I'm thinking, what is going on here? So when Keith related to me the next part of the story he's about to tell you, the light bulb kind of went on, and I said, Oh, so that's the game. Go ahead, Keith.
+I think NASA wouldn't know a straight answer if they if it bit them. And I was looking at this complicated setup, and I'm thinking, what is going on here? So when Keith related to me the next part of the story he's about to tell you, the light bulb kind of went on, and I said, Oh, so that's the game.
+
+[00:57:45] Art Bell:  
+Go ahead.
+
+[00:57:45] Richard C. Hoagland:  
+Keith?
 
 [00:57:46] Art Bell:  
 Go ahead, Keith.
@@ -1946,16 +1970,13 @@ Correct. Yes, I can.
 But it's obvious that what's happened to the image on the left is that somebody has dropped 15, you know, carloads of noise on top of it, and done a few other things.
 
 [01:15:10] Keith Laney:  
-Yeah, they tried to take the blocks off.
-
-[01:15:12] Art Bell:  
-That's exactly what they did.
-
-[01:15:14] Keith Laney:  
-It's a visual. I don't know how they did it. I think they laid a visual overlay image of the area over top of the IR data in the raw state, but the image looks clearer, and that's what I've got.
+Yeah, they tried to take the blocks off. That's exactly what they did. It's a visual. I don't know how they did it. I think they laid a visual overlay image of the area over top of the IR data in the raw state, but the image looks clearer, and that's what I've got.
 
 [01:15:25] Art Bell:  
-Noise. Noise is not hard to add. Noise is hard to take away. It's not hard to add. Right.
+Noise. Noise is not hard to add. Noise is hard to take away. It's not hard to add.
+
+[01:15:29] Keith Laney:  
+Right.
 
 [01:15:29] Richard C. Hoagland:  
 Exactly.

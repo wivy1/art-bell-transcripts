@@ -2090,13 +2090,13 @@ A little awkward, though, huh?
 Well, it can be when it comes to important issues. It can be when it's to such things as long-term planning. No joke.
 
 [02:36:48] Art Bell:  
-No, I know. Obviously, long-term planning would be a big deal, a really big deal. I mean, couples plan together, and yeah, gee, you know, you'd have to be sitting there thinking about the next wife, and
+No, I know. Obviously, long-term planning would be a big deal, a really big deal. I mean, couples plan together, and yeah, gee, you know, you'd have to be sitting there thinking about the next wife, and yeah.
 
 [02:37:02] Nemo Hennessy:  
-Yeah, that's actually not a small point. That's true.
+That's actually not a small point. That's true.
 
 [02:37:07] Art Bell:  
-Yeah.
+Yeah. Yeah.
 
 [02:37:08] Nemo Hennessy:  
 What we do find is that because of the way of looking at the world, the practical answers to very real-world problems, including better relationships, marriages, do seem to come as a consequence of applying the temple teachings.
@@ -2159,7 +2159,19 @@ Oh well, thank you. And so do you, sir.
 You're very welcome. You manage to take something that, well, for most people, is a horror. And actually, the concept of taking blood or taking energy is not all that different, really. No. Now, here's a question for you, Nemo. Many people have experienced this. They'll be in a room. It could be semi-private, you know, two people meeting, or even a party or a roomful of people or whatever. And suddenly, they feel drained. Somebody has literally drained them of their life force, and they're suddenly tired. And they felt like they've, you know, it's just been succubus at work at them. And from what you've said, it doesn't sound like you'd be responsible for anything like that, sucking at the very outskirts of the life force. But you know, I can't help but wonder if you know one of your sort could have been responsible for that.
 
 [02:42:24] Nemo Hennessy:  
-Not living vampires. That's something I can vouch for from my own long experience with this. What happens if a person's blood sugar drops through the floor, so that they're so tired? Yeah, that's a chemical issue.
+Not living vampires. That's something I can vouch for from my own long experience with this. What happens if a person's blood sugar drops through the floor,
+
+[02:42:32] Art Bell:  
+Mm-hmm.
+
+[02:42:32] Nemo Hennessy:  
+So that they're so tired?
+
+[02:42:34] Art Bell:  
+Yeah.
+
+[02:42:34] Nemo Hennessy:  
+That's a chemical issue.
 
 [02:42:36] Art Bell:  
 Yes,

@@ -2501,7 +2501,7 @@ Mr. Bell.
 Mr. Caller,
 
 [02:28:23] Caller 22:  
-How's it going? I'm calling from Ottawa, Ontario, Canada.
+How's it going? I'm calling from Oshawa, Ontario, Canada.
 
 [02:28:26] Art Bell:  
 All right.
@@ -2591,10 +2591,10 @@ Okay. There's a thing I've seen it in that last issue of Popular Mechanics.
 Yes.
 
 [02:30:15] Caller 22:  
-Okay. They had they were calling it Tacit Blue, but that looks like a model. It doesn't look like a real photograph because I was on a base last summer, and I was watching the meteor showers. You know the August months. Yes.
+Okay. They had they were calling it Tacit Blue, but that looks like a model. It doesn't look like a real photograph because I was on a base last summer, and I was watching the meteor showers. You know the August months?
 
 [02:30:33] Art Bell:  
-Yes.
+Yes. Yes.
 
 [02:30:34] Caller 22:  
 Which are always, you know, it's a great show, especially if you're up in northern Ontario. No lights. It's a good thing to watch when you're not busy working, and I saw a few things going at right angles, and like you know, not doing the meteor type thing.

@@ -1307,7 +1307,19 @@ Yes.
 And so it may very well be that intelligence research, when it reaches that level, will need to be done in the same sort of clean room environment.
 
 [01:21:20] Art Bell:  
-Well, I would- I frequently remind people that when we set off the first atomic bomb, there was a considerable amount of mainstream scientific opinion that the atmosphere would burn up. Yes. That actual, but yet they pushed the button anyway. Yes. Yes.
+Well, I would- I frequently remind people that when we set off the first atomic bomb, there was a considerable amount of mainstream scientific opinion that the atmosphere would burn up.
+
+[01:21:32] Mark Pesce:  
+Yes.
+
+[01:21:32] Art Bell:  
+That actual- but yet they pushed the button anyway.
+
+[01:21:36] Mark Pesce:  
+Yes.
+
+[01:21:37] Art Bell:  
+Yes.
 
 [01:21:37] Mark Pesce:  
 And so you have to be, I guess, aware. I mean, it's important for scientists and the public to go in with their eyes open while this work is going on. I think that's one reason why the ethical discussion that's going on around these machines is as important as it is, because it's not just the pure scientific pursuit of knowledge; it's the creation of other types of being, and people are aware of this and trying to understand what that means.
@@ -1427,7 +1439,7 @@ The gray goo scenario, huh? Mark Pesce is our guest, and he is without question.
 Absolutely. There are already on the drawing board designs for artificial blood using nanotechnology, and further down the line, a device known as a nanosurgeon, which would be able to be injected into your body, not just one, but perhaps even 100 million of them, be able to go through your bloodstream, look at individual cells, find diseased cells, find cancerous cells and cause them to self-destruct or tag them so they can be picked up by your own immune system and disposed of. So a fully realized nanotechnology, say 20 to 50 years from now, promises an incredible increase in human longevity and also a disease-free lifespan.
 
 [01:34:05] Art Bell:  
-Mark, who should be watching the scientists? Who- should there be government involvement? I'm sure you don't welcome that.
+Mark, who should be watching the scientists? Who- who- should there be government involvement? I'm sure you don't welcome that.
 
 [01:34:16] Mark Pesce:  
 No, actually, I think that's absolutely important.
@@ -2018,7 +2030,13 @@ Wavelength, and I have a brief comment before I ask Mark a question.
 Yeah, sure.
 
 [02:21:54] Caller 1 (Rob):  
-The seasons are reversed in Minnesota and central Minnesota here. It's supposed to be spring, but it's pretty much fall. Yeah. Here.
+The seasons are reversed in Minnesota and central Minnesota here. It's supposed to be spring, but it's pretty much fall.
+
+[02:22:02] Art Bell:  
+Yeah.
+
+[02:22:03] Caller 1 (Rob):  
+Here.
 
 [02:22:03] Art Bell:  
 Yeah, we know what's happening all over the nation, not just there.

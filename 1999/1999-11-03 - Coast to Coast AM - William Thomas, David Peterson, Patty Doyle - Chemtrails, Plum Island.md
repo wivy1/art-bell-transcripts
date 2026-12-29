@@ -61,7 +61,7 @@ In the meantime, it's not coming from either the wingtips or the engine. I can t
 That's right. Unless it was a KC-135 tanker, and it would dump fuel in an emergency from its main fuel probe under the tail, but again, not at the tips of the tail.
 
 [00:06:30] Art Bell:  
-Well, in that case, we have a problem, and I've got a really damning photograph. If that's true, so that's true. Most jets, then.
+Well, in that case, we have a problem, and I've got a really damning photograph, if that's true. So that's true of most jets, then?
 
 [00:06:39] William Thomas:  
 Absolutely true.

@@ -1242,10 +1242,10 @@ Because of the nature of their experiments, it's worth asking: haven't you ever 
 There are a number of people who think that. Yes.
 
 [02:03:29] Art Bell:  
-I'm one of them wondering about it. I'm- how something
+I'm one of them wondering about it. I'm- I keep reaching out for how something that drastic could-
 
 [02:03:33] Bill Sweet:  
-Drastic. I keep reaching out for one of my good friends, who is both into religion and parapsychology, he thinks through all this and their sensitivity to phenomena, spiritual, and their experiences and everything.
+One of my good friends, one of my good friends, who is both into religion and parapsychology, he thinks through all this and their sensitivity to phenomena, spiritual, and their experiences and everything.
 
 [02:03:48] Art Bell:  
 Yes.
@@ -1586,8 +1586,23 @@ Well, you see how complicated it became instantly. Now it's become very complica
 [02:27:28] Art Bell:  
 Yeah.
 
-[02:27:29] Bill Sweet:  
-That's true. Yeah, so it's a very difficult thing. And again, I would say that the way to pray about the present war situation, as long as that came up, would to be open ended about it, and let's see where it's going to go. Because really, nobody knows where it's going to go. So we might as well pray that way and go with the flow. And if we've made mistakes, we'll correct them. There's a way to correct them. We don't know how, but it'll come about.
+[02:27:28] Bill Sweet:  
+So-
+
+[02:27:28] Caller 12:  
+Well, I-
+
+[02:27:29] Art Bell:  
+That's true.
+
+[02:27:30] Bill Sweet:  
+Yeah, so-
+
+[02:27:30] Caller 12:  
+Well, I-
+
+[02:27:31] Bill Sweet:  
+It's a very difficult thing. And again, I would say that the way to pray about the present war situation, as long as that came up, would to be open ended about it, and let's see where it's going to go. Because really, nobody knows where it's going to go. So we might as well pray that way and go with the flow. And if we've made mistakes, we'll correct them. There's a way to correct them. We don't know how, but it'll come about.
 
 [02:27:57] Art Bell:  
 Or, or the world will get even somehow.

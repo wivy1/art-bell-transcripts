@@ -671,7 +671,13 @@ Good.
 I've had my radio fixed to that station for the last two weeks, and every time I get in a car, I pop it on, and I've been waiting and waiting, and finally the other day, come on, I celebrate.
 
 [00:38:05] Art Bell:  
-Well, you probably heard us, you know, testing. Yep, a lot of testing. Yeah.
+Well, you probably heard us, you know, testing, and then-
+
+[00:38:08] Caller 9:  
+Yep, a lot of testing.
+
+[00:38:09] Art Bell:  
+Yeah.
 
 [00:38:09] Caller 9:  
 In fact, Rush was on there the one morning. I think he carried his program.
@@ -1501,8 +1507,8 @@ Here's why it's the Baltimore Ravens' fault. Everybody, most people all know thi
 [01:40:46] Art Bell:  
 Well, you did predict a stock market crash for the fall, and I guess you didn't think the crash would be quite as literal as it has been. My God, it's been awful.
 
-[01:40:55] Sean David Morton:  
-Really? Well, it was the market didn't go down. I mean, my original projection was I had three specific scenarios, and the scenario A, which was the most likely, was the market going down to 8,537. I think was what I said back in April. I think it was, and it actually it was down. That's almost exactly where it was. The market didn't spike as high as I expected because I thought we would see the market in the territory of you know high 11,000 to 12,000 or so over the summertime. Once again, relating us back to the solar cycles, when whenever you have a huge burst of energy that comes from the sun, it triggers that reptilian fight or flight aspect in the brain,
+[01:40:54] Sean David Morton:  
+Yeah. Really? Well, it was- the market didn't go down. I mean, my original projection was I had three specific scenarios, and the scenario A, which was the most likely, was the market going down to 8,537. I think was what I said back in April. I think it was, and it actually it was down. That's almost exactly where it was. The market didn't spike as high as I expected because I thought we would see the market in the territory of you know high 11,000 to 12,000 or so over the summertime. Once again, relating us back to the solar cycles, when whenever you have a huge burst of energy that comes from the sun, it triggers that reptilian fight or flight aspect in the brain,
 
 [01:41:39] Art Bell:  
 Right?
@@ -1595,7 +1601,7 @@ The lower mind, Sean.
 Well, that's right. Because we're talking about the left-hand side of the brain, which represents the masculine dominant, aggressive, analytical qualities of Gemini. In other words, measurement.
 
 [01:47:19] Art Bell:  
-I'm a Gemini. Be careful.
+All right, I'm a Gemini. Be careful.
 
 [01:47:21] Sean David Morton:  
 I know. No, I know. That's why. And so I'm saying that you have the lower mind, which actually is the masculine side of the brain, and then you have the higher mind, which is the feminine side of the brain, the right side of the brain, which is sort of like the fat lady in the purple muumuu, you know, running through a field, and that's where you try to tap in as far as psychic visions and what have you, because the right side of the brain thinks only in terms of feelings, emotions, and pictures, whereas the left side of the brain thinks in terms of facts, figures, numbers, measurement, and analytical data. So with Saturn moving into Gemini, everything. I mean, and this is also great for you as well, as far as career. It means that your show and the things that you do are going to be moving to another level, are going to be moving to a much higher technology, and everything that relates to communications through the air, wireless communications, cell phones, wireless modems, wireless computers. Makes sense. As a matter of fact, within and here I'll make a prediction: within 45 days, within 45 days, you are going to hear an announcement from the father of the cell phone about some major new advance. It's going to have to do with cell phone technology.

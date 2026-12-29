@@ -254,10 +254,16 @@ Then, as you point out, my wife apparently had a better view of it than you all 
 I believe she did. I personally saw nothing.
 
 [00:27:23] Art Bell:  
-Of these four airplanes, correct? Oh wow!
+Of these four airplanes.
+
+[00:27:25] Caller 3:  
+Correct.
+
+[00:27:26] Art Bell:  
+Oh wow!
 
 [00:27:26] Caller 3:  
-I saw nothing.
+I personally saw nothing.
 
 [00:27:27] Art Bell:  
 Four airplanes. Okay, I appreciate it. Thank you very much. And you personally saw nothing. Okay. Well, you know, just based on what I'm hearing here, it sure sounds like a miss to me. But I get you know, we're yet to hear from. Well, let's just keep moving. Hello there. Are you out there with the Kreskin crowd?
@@ -1376,10 +1382,10 @@ At the time, they were called the Key flights because Key something airlines had
 They still fly every day.
 
 [01:09:41] Bob Lazar:  
-Do they?
+Do they? Yeah, I-
 
 [01:09:42] Art Bell:  
-Yeah. Oh sure.
+Oh sure.
 
 [01:09:43] Bob Lazar:  
 I didn't even remember. I didn't know if the test site was still operational now.

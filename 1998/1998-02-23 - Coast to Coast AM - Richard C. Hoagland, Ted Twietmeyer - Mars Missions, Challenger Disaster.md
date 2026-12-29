@@ -1511,7 +1511,13 @@ Yeah, they sent me the same thing.
 Yeah, they said it to you. All right. Well, in that they said basically, why is it that the guests that Art Bell has never basically come to any harm, and or if they do, Art Bell never does? Well, the fact is that some of my guests have come to harm. David Oates had his house burned down, and now you have received a fairly serious death threat. Can you give us the rough? I know you've got it recorded on tape, but it's not convenient to play right now. Can you tell us roughly what was said?
 
 [01:52:42] Richard C. Hoagland:  
-Well, this entails a little bit of a story. Okay, okay. Several months ago, an individual approached us, volunteering to work in research and other aspects of enterprise. And we were particularly struck by this person's credentials because they were ex-NSA, ex-Navy, naval intelligence, and most interestingly, cryptography codes. And there's a lot of traffic and a lot of information that now crosses our desk from sources out there, people like Ted, who, on background, provides us information that requires that level of expertise. And there are several ex-NSA people who have come to us. We had one stand with us on the stage in Phoenix last July, Vance Davis, who has been very helpful and continues to be very helpful. There are some others that don't want to be public, and I obviously am not going to make them public tonight. This individual came to us, and one of the first things I did was to provide this individual with a tape that clearly seemed to have a code in it. In any casual inspection, this was a piece of video.
+Well, this entails a little bit of a story, okay?
+
+[01:52:46] Art Bell:  
+Okay, a little bit.
+
+[01:52:46] Richard C. Hoagland:  
+Several months ago, several months ago, an individual approached us, volunteering to work in research and other aspects of enterprise. And we were particularly struck by this person's credentials because they were ex-NSA, ex-Navy, naval intelligence, and most interestingly, cryptography codes. And there's a lot of traffic and a lot of information that now crosses our desk from sources out there, people like Ted, who, on background, provides us information that requires that level of expertise. And there are several ex-NSA people who have come to us. We had one stand with us on the stage in Phoenix last July, Vance Davis, who has been very helpful and continues to be very helpful. There are some others that don't want to be public, and I obviously am not going to make them public tonight. This individual came to us, and one of the first things I did was to provide this individual with a tape that clearly seemed to have a code in it. In any casual inspection, this was a piece of video.
 
 [01:54:00] Art Bell:  
 Okay.
@@ -2177,7 +2183,13 @@ Okay, and Art, this kind of goes back to something I'd heard on a rebroadcast of
 Yeah, oh yes.
 
 [02:39:03] Caller 9 (Denise):  
-Okay, eight days after that, November 10th, my mother suffered a stroke and is in a coma still because of it. And there's four people right within my neighborhood that have all suffered strokes. I just thought that was interesting, so I wanted to make a comment about that.
+Okay, eight days after that, November 10th, my mother suffered a stroke and is in a coma still because of it. And there's four people right within my neighborhood that have all suffered strokes.
+
+[02:39:14] Art Bell:  
+Mm-hmm.
+
+[02:39:15] Caller 9 (Denise):  
+So I just, I just thought that was interesting, so I wanted to make a comment about that.
 
 [02:39:18] Art Bell:  
 All right, well I appreciate it, and of course there are questions about projects like the HAARP project in Alaska and their effect on biological entities like us. East of the Rockies, you're on the air with Richard C. Hoagland. Hello. Hello there. Hello. Yes, you're on the air.
@@ -2363,7 +2375,7 @@ Beyond low Earth orbit.
 Yeah, the president used his line item veto to knock out the funding for the engine work and propulsion systems for the spacecraft.
 
 [02:47:30] Art Bell:  
-That's right. Well, of course, the U.S.
+That's right. Well, of course, the U.S. Congress-
 
 [02:47:31] Caller 13:  
 And then the Congress turned right around a few days later and reinstated the funds. They overrode his veto.

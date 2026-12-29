@@ -1642,8 +1642,14 @@ Isn't that interesting? That isn't that is a big advance. Yeah, bigger change. B
 [02:38:49] Russell Targ:  
 Recognize. I mean, it's an important change. It means that modern psychiatry recognizes that people may have psychic experiences, and it's not necessarily an indication that you're crazy.
 
-[02:39:02] Art Bell:  
-Is that good news? It is good news, but it also suggests, for example, that some percentage-you might want to put a number on it-I wouldn't-of people who are locked up in mental hospitals really ought not be there.
+[02:39:01] Art Bell:  
+Hmm.
+
+[02:39:02] Russell Targ:  
+Is that good news?
+
+[02:39:03] Art Bell:  
+It is good news, but it also suggests, for example, that some percentage-you might want to put a number on it-I wouldn't-of people who are locked up in mental hospitals really ought not be there.
 
 [02:39:19] Russell Targ:  
 I would guess that that's probably true. In this society, if you are a profoundly psychic person and you live in a society that says you shouldn't be doing that because it doesn't exist, that's enough to drive you crazy.

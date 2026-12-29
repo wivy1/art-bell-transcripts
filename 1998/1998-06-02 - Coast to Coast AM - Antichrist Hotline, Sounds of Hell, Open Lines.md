@@ -1141,7 +1141,13 @@ We took her to the hospital, and she had about a day left. I really don't know m
 Like what?
 
 [01:07:49] Caller 16 (Nicholas):  
-Well, for one, my occipital bone in our accident was seriously damaged, and I had essentially lost sight in both of my eyes. And according to at least the doctors, I was not supposed to regain sight because once that bone is damaged and the trauma to the optic nerve and so forth-but regain
+Well, for one, my occipital bone in our accident was seriously damaged, and I had essentially lost sight in both of my eyes.
+
+[01:07:58] Art Bell:  
+Yeah.
+
+[01:07:58] Caller 16 (Nicholas):  
+And according to at least the doctors, I was not supposed to regain sight because once that bone is damaged and the trauma to the optic nerve and so forth-but regain
 
 [01:08:10] Art Bell:  
 Sight.
@@ -1435,7 +1441,19 @@ And it's happening, people.
 You know, they said jet stream on the ground. Ha ha ha ha. Well, guess what? It's underway right now, huh?
 
 [01:17:37] Caller 18 (Carl):  
-It's happening. You know, scary, and wake up, people, and please pay attention. Now, my second topic, sir.
+It's happening, and
+
+[01:17:38] Art Bell:  
+You know.
+
+[01:17:38] Caller 18 (Carl):  
+It's scary, and wake up, people, and please pay attention.
+
+[01:17:42] Art Bell:  
+All ri-
+
+[01:17:42] Caller 18 (Carl):  
+Now, my second topic, sir?
 
 [01:17:44] Art Bell:  
 Yes.

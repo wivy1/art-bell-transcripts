@@ -77,10 +77,22 @@ Well, but would you expect any less or any more?
 Absolutely not.
 
 [00:06:07] Richard C. Hoagland:  
-And time will tell if we have been correct. There's a lot of things that I want to get through tonight because
+And time will tell if we have been correct. There's a lot of things that I want to get through tonight because we don't have a lot of time.
 
 [00:06:13] Art Bell:  
-We don't have a lot of time, Richard. Based on what's happened to the two of us over recent times, I don't have any doubt. We'll leave it at that. Okay. All right. And that means not just you, but it means me too. They don't come after you for nothing, Richard. I don't think so. Yeah. Okay. All right. We do have a lot to talk about. I do want to get your comments. This amazing story now, just hours old, about the frozen body of a mammoth, a woolly mammoth, a full 60-ton adult woolly mammoth with green grass in the ice. Scientists going to take hair dryers and slowly, slowly, slowly melt the ice until they can get to the mammoth and the grass, for that matter. And then they are going to obviously have fresh meat, and they are going to get a full DNA sequence. And we may get a woolly mammoth. And I think you know more about how.
+Richard, based on what's happened to the two of us over recent times, I don't have any doubt. We'll leave it at that.
+
+[00:06:24] Richard C. Hoagland:  
+Okay.
+
+[00:06:25] Art Bell:  
+All right. And that means not just you, but it means me too. They don't come after you for nothing, Richard.
+
+[00:06:31] Richard C. Hoagland:  
+I don't think so.
+
+[00:06:32] Art Bell:  
+Yeah. Okay. All right. We do have a lot to talk about. I do want to get your comments. This amazing story now, just hours old, about the frozen body of a mammoth, a woolly mammoth, a full 60-ton adult woolly mammoth with green grass in the ice. Scientists going to take hair dryers and slowly, slowly, slowly melt the ice until they can get to the mammoth and the grass, for that matter. And then they are going to obviously have fresh meat, and they are going to get a full DNA sequence. And we may get a woolly mammoth. And I think you know more about how.
 
 [00:07:08] Richard C. Hoagland:  
 Well, I think this is an extraordinary step forward scientifically. I heard you discussing with Linda. There's a possible downside. I don't see it. In fact, I think this poor little guy, when he or she is born-

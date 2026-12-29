@@ -369,7 +369,13 @@ Yes, Chris.
 Yeah. I was going to ask you. Do you know when the space shuttle comes back into orbit, the way it makes the sonic boom?
 
 [00:28:34] Art Bell:  
-You mean when it de-orbits? Yes, it kaboom. As a matter of fact, we've had it here in the desert. Occasionally, we've been able to watch it headed toward Florida, and what a spectacular sight! Just starts zooming out of the west, and you see this fireball coming, and it just streaks across it very quickly, and you hear a big kaboom.
+You mean when it de-orbits? Yes.
+
+[00:28:36] Caller 6 (Chris):  
+Yeah.
+
+[00:28:37] Art Bell:  
+It kaboom. As a matter of fact, we've had it here in the desert. Occasionally, we've been able to watch it headed toward Florida, and what a spectacular sight! Just starts zooming out of the west, and you see this fireball coming, and it just streaks across it very quickly, and you hear a big kaboom.
 
 [00:28:53] Caller 6 (Chris):  
 Yeah, and I was wondering if UFOs would make the same sound, or if it was just the shape of them. Because even that satellite that came down, it made a boom too.
@@ -841,7 +847,13 @@ It does. That's correct.
 It is correct.
 
 [00:59:22] Harry Braun:  
-Yes, but by the way, so does every other energy source take more energy than you actually get from it To produce. There isn't any free lunch in energy.
+Yes, but by the way, so does every other energy source take more energy than you actually get from it.
+
+[00:59:28] Art Bell:  
+To produce.
+
+[00:59:28] Harry Braun:  
+There isn't any free lunch in energy.
 
 [00:59:33] Art Bell:  
 Well, all right then. The only other way to look at this is dollars that I can see. Yeah. You're talking about 45 kilowatts of power, a couple and a half gallons of water, whatever, to produce the equivalent of one gallon of gasoline.
@@ -1219,7 +1231,13 @@ You just put the two wires in the water.
 The positive and the negative.
 
 [01:15:11] Harry Braun:  
-That's right. Yes. It's nice if you put a little bit of a pinch of salt in the water because that makes the water more electrically conductive.
+That's right.
+
+[01:15:11] Art Bell:  
+Yes.
+
+[01:15:12] Harry Braun:  
+It's nice if you put a little bit of a pinch of salt in the water because that makes the water more electrically conductive.
 
 [01:15:18] Art Bell:  
 Of course.
@@ -2109,13 +2127,19 @@ I think it was about the immortality.
 Yes.
 
 [02:03:18] Caller 11:  
-As far as the cells and I don't know, regenerating or doing something to. Right. Right.
+As far as the cells and I don't know, regenerating or doing something to-
+
+[02:03:22] Art Bell:  
+Right. Right, right, right.
+
+[02:03:23] Harry Braun:  
+Yeah, uh-huh.
 
 [02:03:23] Art Bell:  
-Right.
+Mm-hmm.
 
-[02:03:23] Caller 11:  
-Right. Why would anyone want to even live for that long here when who knows what's after you die?
+[02:03:24] Caller 11:  
+Why would anyone want to even live for that long here when who knows what's after you die?
 
 [02:03:30] Art Bell:  
 Well, that's an awfully separate kind of question. How old are you now?

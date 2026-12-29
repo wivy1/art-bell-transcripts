@@ -105,7 +105,13 @@ Okay.
 And I wanted to talk about millennialism.
 
 [00:27:43] Art Bell:  
-All right. Free Radio Berkeley is a pirate radio station. I know. Has been on and off the air over the years. Is it on now?
+All right. Free Radio Berkeley is a pirate radio station.
+
+[00:27:47] Caller 2 (Paul):  
+I know.
+
+[00:27:47] Art Bell:  
+Has been on and off the air over the years. Is it on now?
 
 [00:27:51] Caller 2 (Paul):  
 Yes, it has been going continuously since February of 1995, and has encountered little interference from the FCC.

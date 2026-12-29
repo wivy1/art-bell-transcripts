@@ -1811,8 +1811,17 @@ Hi, Charlie in Connecticut.
 [02:39:35] Art Bell:  
 Yes, Charlie.
 
+[02:39:35] Howard Bloom:  
+Hi, Charlie.
+
 [02:39:36] Caller 18 (Charlie):  
-I was wondering, Howard, if we how we could increase our military personnel. Oh. I had an idea of maybe possibly giving full citizenship to mercenaries and give them all the benefits that our boys have, and you don't need quite so many people up on the line. You need a lot more people behind the lines anyway.
+I was wondering, Howard, if we how we could increase our military personnel.
+
+[02:39:41] Art Bell:  
+Oh.
+
+[02:39:42] Caller 18 (Charlie):  
+I had an idea of maybe possibly giving full citizenship to mercenaries and give them all the benefits that our boys have, and you don't need quite so many people up on the line. You need a lot more people behind the lines anyway.
 
 [02:39:56] Art Bell:  
 All right, Howard, we are having a problem right now with recruitment.

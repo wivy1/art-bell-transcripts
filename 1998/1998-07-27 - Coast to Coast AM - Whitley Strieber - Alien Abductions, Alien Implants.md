@@ -958,7 +958,13 @@ That's right.
 And at this point, he said, "Look, we're not going to rip your ear apart. We're going to close you back up." Is that about the way it went?
 
 [00:45:13] Whitley Strieber:  
-That's exactly how it went, and the video of that will be part of the special. By the way, my wife made a video of it because we hadn't really, to be honest, told him very much about it except that it was irritating. It was irritating me because the when I slept on it at night, the my ear would get sore and it would wake me up. And he felt it and quite casually said, "Oh, it's a little cyst. I'll gladly take it out for you." And but he knew. I mean, he was aware of Communion and all of this, and so he was wary. He kept saying, "You know, this isn't an implant, is it?" And I said, "Oh, I'm not sure. I don't think so. I maybe could be." And so when he opened the thing up, he there was this long silence, and on the video you see him just staring in there. And he finally says, "It's a white disc." And
+That's exactly how it went, and the video of that will be part of the special. By the way, my wife made a video of it because we hadn't really, to be honest, told him very much about it except that it was irritating. It was irritating me because the when I slept on it at night, the my ear would get sore and it would wake me up. And he felt it and quite casually said, "Oh, it's a little cyst. I'll gladly take it out for you." And but he knew. I mean, he was aware of Communion and all of this, and so he was wary. He kept saying, "You know, this isn't an implant, is it?" And I said, "Oh, I'm not sure. I don't think so. I maybe could be." And so when he opened the thing up, he there was this long silence, and on the video you see him just staring
+
+[00:46:06] Art Bell:  
+Yeah, sure.
+
+[00:46:06] Whitley Strieber:  
+in there. And he finally says, "It's a white disc." And
 
 [00:46:11] Art Bell:  
 A white disc.
@@ -1138,9 +1144,15 @@ Yeah, I agree with you, Art. And I think what we're we've been talking about, yo
 Did you hear that 104 in Vancouver?
 
 [00:57:03] Whitley Strieber:  
-Well, how about 126 in New Delhi a few months ago in May?
+Well, how about 126 in New Delhi a few months ago
 
-[00:57:08] Art Bell:  
+[00:57:07] Art Bell:  
+Uh-huh.
+
+[00:57:07] Whitley Strieber:  
+in May?
+
+[00:57:09] Art Bell:  
 Well, I live in an area where hundreds are normal, but Vancouver, B.C., 104 degrees, mind-boggling, not even close.
 
 [00:57:17] Whitley Strieber:  
@@ -1351,7 +1363,13 @@ Yeah, a lot of people call them different things. I've heard them called Millenn
 Yeah. Well, I've been face to face with some of these children, and they are really are incredible. They are beyond anything I ever expected to see in my life, and I've had experiences with three or four of them that were just absolutely amazing.
 
 [01:14:27] Art Bell:  
-All right, there has been a recent wave of UFO activity over Florida. What's going on down there, anyway?
+All right, there has been a recent wave of UFO activity over Florida.
+
+[01:14:32] Whitley Strieber:  
+That's right.
+
+[01:14:32] Art Bell:  
+What's going on down there, anyway?
 
 [01:14:34] Whitley Strieber:  
 Well, I mean, obviously there was there were all the fires. The UFO activity was trailed off during the period of the fires because it was so polluted, just like it was over Mexico. Jaime Maussan said, "Now, does that have any activity because we can't see anything?"
@@ -2333,7 +2351,13 @@ The little gray creatures with the big black eyes, that's what I saw, absolutely
 The one I saw was definitely ferocious. I had an inclination to look out the window, and I got my wife to stand up on this counter with me. We opened up the curtain, and there, sitting, standing there, looking up at us, was one of these gray creatures, and all I can say is that it just scared the willies out of me. And it had these yellowish, kind of like diamond-shaped eyes, and we couldn't look at it for very long because it scared us so badly. And we went back inside, and I woke up a friend of mine out of bed, and he ran out into the backyard, thinking it was a burglar. And he came within 15 feet of it, and then came in about three minutes and was quite startled at seeing the same thing that we did. But anyway, please go on.
 
 [02:32:20] Whitley Strieber:  
-Well, I wouldn't think that if the government is and has any contact with them, that it would be possible to cope with them very easily at all. I mean, I evolved when they were coming around a lot. All I could do, and it was sort of a survival mechanism in a funny way, was I began to go out into the woods alone at night, not because I thought that would. I guess I had the same curiosity about them that a little mouse does about a snake, and felt it was a very difficult situation to be in psychologically. I got into a state of post-traumatic stress disorder and depression, and if there are people who are trying to deal with them on a everyday basis. I would think that would be one of the most hazardous jobs in the world. I mean, I'd sooner go down in a U-boat during World War II.
+Well, I wouldn't think that if the government is and has any contact with them, that it would be possible to cope with them very easily at all. I mean, I evolved when they were coming around a lot. All I could do, and it was sort of a survival mechanism in a funny way, was I began to go out into the woods alone at night, not because I thought that would. I guess I had the same curiosity about them that a little mouse does about a snake, and felt it was a very difficult situation to be in psychologically. I got into a state of post-traumatic stress disorder and
+
+[02:33:15] Art Bell:  
+Sure.
+
+[02:33:15] Whitley Strieber:  
+depression, and if there are people who are trying to deal with them on a everyday basis. I would think that would be one of the most hazardous jobs in the world. I mean, I'd sooner go down in a U-boat during World War II.
 
 [02:33:29] Art Bell:  
 Yeah,

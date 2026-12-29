@@ -367,10 +367,10 @@ There was a very interesting program that ran here in America. I don't know if i
 I appeared on it.
 
 [00:45:50] Art Bell:  
-You did?
+Well, that's right, you did.
 
-[00:45:50] Graham Hancock:  
-Well, that's right. I was most of the last half of that program. I was the guy that they filmed walking around in Stonehenge.
+[00:45:52] Graham Hancock:  
+I was most of the last half of that program. I was the guy that they filmed walking around in Stonehenge.
 
 [00:45:59] Art Bell:  
 That's right.
@@ -490,7 +490,13 @@ All right, wonderful. So suppose these millionaires, with all their equipment, a
 I'll answer that question in a moment. I want to say something a little further first, which is it's important that listeners understand about this ancient Egyptian religious system and about why it offers something of extraordinary importance to the modern world and about why indeed it would be suppressed by the powers that be. The ancient Egyptians spoke of a special region of the sky and they called that region of the sky the Duat. It's spelled D U A T when you transcribe it into our alphabet. And this region of the sky consisted of two principal constellations: the constellation of Leo, which I spoke of earlier, and the constellation of Orion, which I spoke of earlier. On either side of the Milky Way, that the ancient Egyptians called the winding waterway. And what we are showing in the Message of the Sphinx is that it is this region of the sky, this incredibly important region of the sky, through which the ancient Egyptians believed that the souls of the dead must journey after death, and must undergo certain trials and ordeals for which their life was supposed to have prepared them. It is this region of the sky that is built on the ground at Giza, with the Sphinx replicating the constellation of Leo, and with the three great pyramids representing the three stars of Orion's Belt. And the ancient text, for example, the Book of What is in the Duat, which is inscribed on the walls of tombs in the Valley of the Kings in Upper Egypt, tells the initiate to do this. It says to the initiate, build on the ground a perfect copy of the hidden circle of the Duat and know it, and through that knowledge you may hope for eternity. And we think that's what they did. The hidden circle of the Duat is a reference to these skies, this area of the sky hidden in time, hidden in the sky of 10,500 BC. And it is that sky that is built on the ground in the form of the Great Sphinx and the three great pyramids, with the Milky Way represented by the River Nile.
 
 [01:07:04] Art Bell:  
-Let me see if I'm grasping this, Graham. They felt that that was the pathway the soul would take. Yes. In what manner would these precisely built structures aid the soul? In other words, is it sort of a?
+Let me see if I'm grasping this, Graham. They felt that that was the pathway the soul would take.
+
+[01:07:11] Graham Hancock:  
+Yes.
+
+[01:07:11] Art Bell:  
+In what manner would these precisely built structures aid the soul? In other words, is it sort of a?
 
 [01:07:19] Graham Hancock:  
 They were a place of initiation. They were a place of preparation. They were a place in which the individual, the initiate, was immersed in darkness, in an underground labyrinth of corridors and passageways, to find his way or her way, finally to a place where an experience, where an encounter with a physical object, with physical records, with books of the wisdom god Thoth, as all the ancient texts tell us, an encounter would take place, and there knowledge would be revealed to the initiate that would be the knowledge necessary to pass safely through the duat after death. In other words, the ancient Egyptians believed that on death, unless one were properly prepared, the soul confronted a moment of terror and confusion and disorientation. And what they sought to do through the course of their lives was to prepare themselves for that moment, so that they would be alert and awake and aware and ready to confront the challenges and the judgment that took place in the Duat. Because these were a people who believed that there was a reckoning, and that everything we do in life is counted up, and that at the end of life, as we journey through the Duat, we confront that reckoning in a scene that appears painted on tomb walls that is called the judgment scene. But when you translate the ancient Egyptian text exactly, they called this scene the Weighing of Words. And what you see is the soul in the judgment hall of Osiris in one of these divisions of this strange parallel universe called the Duat, and there the soul confronts a great scale. And on the scales, in one pan is weighed the heart of the soul, which symbolizes its immortal essence. And on the other is weighed the feather of truth. And the feather of truth must balance the heart. And if the heart is heavy with sin, or if the individual has wasted his or her life and never used it to accumulate experience and overcome challenges and difficulties, but just idled life away,

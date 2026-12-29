@@ -244,7 +244,13 @@ Yeah,
 I'm curious. Are ISIS sites in Great Britain barred?
 
 [00:29:58] Neil Sanders:  
-I to be honest, I couldn't tell you. I've never really been on them. I would imagine. I don't know, to be quite honest. I really don't know. I mean, obviously, some people are getting on to them somehow. But again, I haven't looked myself, to be quite honest.
+I, I, to be honest, I couldn't tell you. I've never really been on them.
+
+[00:30:00] Art Bell:  
+Really?
+
+[00:30:01] Neil Sanders:  
+I would imagine. I don't know, to be quite honest. I really don't know. I mean, obviously, some people are getting on to them somehow. But again, I haven't looked myself, to be quite honest.
 
 [00:30:14] Art Bell:  
 Okay, I was just curious. I know your government is a little bit tighter than ours in a lot of regards, and that might be one of them. It could be stopped. I believe it could be stopped. Well,

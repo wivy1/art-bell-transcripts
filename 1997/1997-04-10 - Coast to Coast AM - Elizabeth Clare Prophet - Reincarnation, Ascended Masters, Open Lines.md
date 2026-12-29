@@ -1265,10 +1265,10 @@ I don't. I don't really see how you can make a judgment of me simply because of 
 I'm sure there is. One thing that is clear to me, Elizabeth, after listening to you this morning, is that what the popular press has made you out to be is definitely not what you are at all. Whatever you are, you certainly are not what they say you are, and I hope that that's come clear to my listeners this morning. I suspect it has; those who have really listened. Wildcard line, you're on the air with Elizabeth Clare Prophet. Hi.
 
 [01:47:27] Caller 9 (Julie):  
-Hi. Is it? I'm on the air.
+Hi. Is it- I'm on the air?
 
 [01:47:29] Art Bell:  
-You are. Where?
+You are. Where? Who, who-
 
 [01:47:30] Caller 9 (Julie):  
 My name is Julie. I'm calling from West LA.

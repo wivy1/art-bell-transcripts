@@ -761,7 +761,13 @@ Which is probably what I'm feeling. And do you think that as we move closer and 
 I would like to think so, but I think it's a function of how open people are to growing.
 
 [01:17:53] Art Bell:  
-Well, you don't have to be a great intuitive, sensitive, psychic kind of person to see all the changes around us that are happening. I mean, even socially, young people are killing young people mindlessly, little blank-eyed youth wandering around with guns, taking life to see how it feels. That kind of thing.
+Well, you don't have to be a great intuitive, sensitive, psychic kind of person to see all the changes around us
+
+[01:18:02] John Major Jenkins:  
+Yeah.
+
+[01:18:02] Art Bell:  
+that are happening. I mean, even socially, young people are killing young people mindlessly, little blank-eyed youth wandering around with guns, taking life to see how it feels. That kind of thing.
 
 [01:18:14] John Major Jenkins:  
 Right. Right.

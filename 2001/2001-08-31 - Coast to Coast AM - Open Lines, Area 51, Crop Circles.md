@@ -1933,10 +1933,10 @@ You know, I don't, and I don't sleep very hard. And when I do sleep, I dream rea
 Oh my!
 
 [01:34:46] Caller 25:  
-So all the shades were open, and the cats wouldn't come in the bedroom until like later that afternoon, and they usually like sleep on us.
+So all the shades were open, and the cats wouldn't come in the bedroom until like later that afternoon, and they usually like sleep on us. So-
 
-[01:34:53] Art Bell:  
-So you didn't happen to take a photograph of the bruise?
+[01:34:54] Art Bell:  
+You didn't happen to take a photograph of the bruise?
 
 [01:34:56] Caller 25:  
 You know, I did because they're, you know, they're very distinctive. I mean, they're almost a perfect crescent.

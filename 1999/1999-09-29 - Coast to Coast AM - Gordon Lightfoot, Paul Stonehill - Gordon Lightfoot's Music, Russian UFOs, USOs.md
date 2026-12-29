@@ -909,13 +909,19 @@ They always were. I mean, our submarine commanders, for example, had independent
 Whatever submarines are out there, yeah.
 
 [01:09:07] Art Bell:  
-I guess that's good, unless it's Lebed, and then oh,
+I guess that's good, unless it's Lebed, and then-
 
 [01:09:11] Paul Stonehill:  
-Maybe somebody worse than Lebed.
+Oh, maybe somebody worse than Lebed.
 
 [01:09:13] Art Bell:  
-Worse than Lebed. Absolutely. Have you been back?
+Oh, worse than Lebed.
+
+[01:09:14] Paul Stonehill:  
+Absolutely.
+
+[01:09:16] Art Bell:  
+Have you been back?
 
 [01:09:18] Paul Stonehill:  
 No. No, and if I do go back, it will have to be Ukraine, not Russia, because I do so much research, and I'm not hesitant to publish it here. I don't think it will be safe for me to go back to Russia.
@@ -1515,7 +1521,13 @@ Couldn't catch up.
 I interviewed Gordon Cooper, U.S. astronaut Gordon Cooper, not more than about two weeks ago, Paul, and he talked to me about chasing discs over Germany. No question about it. I mean, he was in a high-performance jet, and he was chasing things that he had absolutely no explanation for. And I know your cosmonauts also. Your cosmonauts. I'm sorry, you're here now. That Russian cosmonauts also have seen a lot of things, not just the angelic presence, but they've seen other things as well, haven't they?
 
 [02:10:52] Paul Stonehill:  
-Absolutely. I can give you examples. But we should go back to 1957, even during the second start of satellite, you know, that the Soviets, you know, sent to the sky. Yeah. There had been UFOs over the over that area, and we knew that. I mean, we found out about it years. But more about the cosmonauts-they had seen gigantic waves rising in the oceans. They had seen objects from aboard.
+Absolutely. I can give you examples. But we should go back to 1957, even during the second start of satellite, you know, that the Soviets, you know, sent to the sky.
+
+[02:11:07] Art Bell:  
+Yeah.
+
+[02:11:07] Paul Stonehill:  
+There had been UFOs over the over that area, and we knew that. I mean, we found out about it years. But more about the cosmonauts-they had seen gigantic waves rising in the oceans. They had seen objects from aboard.
 
 [02:11:28] Art Bell:  
 Again, the oceans.
@@ -2264,7 +2276,13 @@ But yeah, they know it's they can't get it out. Yeah, they can't get it out.
 So they build a little fence around it.
 
 [03:01:17] Caller 16:  
-Yeah, and they keep guard on it. Great. Another thing, you know, we were all talking about the Y2K thing, and you remember the you know the satellite or the GPS a couple weeks ago, where the week you know ten thousand fifty four clicked around.
+Yeah, and they keep guard on it.
+
+[03:01:19] Art Bell:  
+Great.
+
+[03:01:19] Caller 16:  
+Another thing, you know, we were all talking about the Y2K thing, and you remember the you know the satellite or the GPS a couple weeks ago, where the week you know ten thousand fifty four clicked around.
 
 [03:01:33] Art Bell:  
 Yes.

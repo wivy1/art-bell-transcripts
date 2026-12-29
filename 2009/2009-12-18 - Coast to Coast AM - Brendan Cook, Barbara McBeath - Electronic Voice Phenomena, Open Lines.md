@@ -274,7 +274,13 @@ You know, according to the email that we got when this was sent into us, it was 
 Now another point. I don't hear the word "mama," and many times we don't agree on what's being, you know, the EVP what it is saying. And this is on. I hear a name. I hear Alonzo doesn't want you here.
 
 [00:39:22] Art Bell:  
-Really? I'm sorry, back there. I need cut 1. One more time, please. I'm going to see what I hear. Cut 1. Okay, hang on.
+Really?
+
+[00:39:23] Barbara McBeath:  
+Mm-hmm.
+
+[00:39:25] Art Bell:  
+I'm sorry, back there. I need cut 1. One more time, please. I'm going to see what I hear. Cut 1. Okay, hang on.
 
 [00:39:36] Unknown Speaker 2 (recording):  
 If there's any children here, please speak loud and clear so they may I may understand. I will be exiting your gravesite.
@@ -601,7 +607,13 @@ Who-
 So that would indicate that the child wants to communicate. I guess with the person who says the first thing, talk to us straight. That child wants to talk to this side, yes.
 
 [00:59:32] Brendan Cook:  
-Correct. Yes, definitely. And you know, I wonder. And we've recorded voices that actually show this, almost a sense of frustration in the voice because they're talking in the EVP, but obviously we don't hear them at the time that we're recording.
+Correct.
+
+[00:59:32] Barbara McBeath:  
+Yeah.
+
+[00:59:33] Brendan Cook:  
+Yes, definitely. And you know, I wonder. And we've recorded voices that actually show this, almost a sense of frustration in the voice because they're talking in the EVP, but obviously we don't hear them at the time that we're recording.
 
 [00:59:46] Art Bell:  
 Right.
@@ -1346,8 +1358,12 @@ Get out. Get out. Get out.
 That's creepy. That really is creepy. All right, let's just move on to number 17.
 
 [01:45:13] Brendan Cook:  
-All right, now 17. There's a lot of context to this, so I'm not going to read everything that I say. It's going to be pretty obvious what I'm saying. But to give you the background on it, I had a radio with me, a walkie-talkie radio, and some other members of the group had theirs with them. I was again in this house by myself, and other members of the group were quite a few houses down from me. There's 50, over 50 houses in this entire settlement that we were at, and I was trying to radio to them to get them to come back up here because I thought I heard things happening. So I wanted more recorders, you know, more video cameras, all that. Right.
+All right, now 17. There's a lot of context to this, so I'm not going to read everything that I say. It's going to be pretty obvious what I'm saying. But to give you the background on it, I had a radio with me, a walkie-talkie radio, and some other members of the group had theirs with them. I was again in this house by myself, and other members of the group were quite a few houses down from me. There's 50, over 50 houses in this entire settlement that we were at, and I was trying to radio to them to get them to come back up here because I thought I heard things happening. So I wanted more recorders, you know, more video cameras, all that.
 
+[01:45:55] Art Bell:  
+Right.
+
+[01:45:56] Brendan Cook:  
 And it seems almost like something was just trying to mess up the radio. It wasn't allowing me to radio them. I would get little snippets of people talking, them talking. I thought it was them. Then I could hear what sounded maybe like a child in the radio static. It goes through all this stuff. You can hear me kind of getting frustrated with the radio that it's not working. And finally, I get to the point where I say I'm just shutting it off. And then after I do that, you hear a woman say, "That was funny."
 
 [01:46:25] Art Bell:  
@@ -1923,8 +1939,11 @@ No. We've had people suggest that, and I know there's a theory about reverse spe
 [02:31:01] Caller 10 (Red):  
 I'm not looking at it to prove anything. I just see what would happen.
 
+[02:31:05] Art Bell:  
+Mm-hmm.
+
 [02:31:06] Brendan Cook:  
-Right? No, no, we haven't done that.
+Right. No, no, we haven't done that.
 
 [02:31:09] Caller 10 (Red):  
 Ah, quick theory, logical theory. Everybody knows that when the body dies, the spirit leaves it. Now, I don't believe there's dimensions and parallel universes. It just doesn't make sense. Death is very logical. It doesn't take a rocket scientist to figure it out. Very simply put, when the spirit leaves the body, it stays. It can stay on Earth. It can go anywhere it wants. It can, you know, just based on thought, it can say, you know, let's go to the moon and be standing there looking at the Earth, hypothetically. Okay, but these spirits know what's going on. They see what's going on. They know you guys are there. And sounded like that guy wasn't too happy. And it's how ironic it's the same guy's voice in all three, but two three clips there, and he wants you to leave. And basically, that last one was a kind of encouragement: don't come back type of deal. Does that make sense? But well,

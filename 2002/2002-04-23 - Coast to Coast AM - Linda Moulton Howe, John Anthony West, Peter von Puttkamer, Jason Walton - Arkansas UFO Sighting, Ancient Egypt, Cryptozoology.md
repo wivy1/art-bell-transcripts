@@ -827,7 +827,19 @@ Are you convinced that this is not just myth and legend?
 Are you just referring to those two creatures?
 
 [01:10:50] Art Bell:  
-No, no, no, no, no. In general, no. Throw in Bigfoot. Throw in everything you want.
+No, no, no, no, no.
+
+[01:10:51] Peter von Puttkamer:  
+Oh, in general?
+
+[01:10:52] Art Bell:  
+No. Throw in Bigfoot. Throw in
+
+[01:10:54] Peter von Puttkamer:  
+Okay.
+
+[01:10:54] Art Bell:  
+everything you want.
 
 [01:10:55] Peter von Puttkamer:  
 Well, I have, I have my, I made up my own little list of creatures from greater credibility to lesser that, and that's not to take away from things like the Jersey Devil. You know, anytime you have a story of you know a creature that you know is born the thirteenth child of a woman who might have consorted with the devil, you know your credibility gets stretched a little bit. But I mean, certainly things like the Cadborosaurus, which is I hope we're going to get into a discussion on that because I think it's in my mind the most credible of all of the sea monsters or even lake monsters that I've ever encountered or read about.

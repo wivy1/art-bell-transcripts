@@ -1802,10 +1802,28 @@ Well, here's another fax: for a great show, please ask Dr. Anderson if his fundi
 I don't. I don't know. As you know, I'm a patriot. I've spent a number of years as a scientist and engineer in the Air Force. Right. I'm very loyal to this country. I also keep one eye open. I don't know the answer to that. The government's interest in my work right now appears to be sincere and more of just a monitoring of the technology. I can't anticipate that. I'm not a naive person, but I like to think that that won't become an issue as long as we control the technology and the security well enough ourselves.
 
 [01:41:58] Art Bell:  
-Oh, I don't know. There would be obvious military application, or they'd sure think of one.
+Oh, I don't know. There would be obvious-
+
+[01:42:04] David Anderson:  
+My-
+
+[01:42:04] Art Bell:  
+There would be obvious-
+
+[01:42:04] David Anderson:  
+My naivete's showing.
+
+[01:42:06] Art Bell:  
+There would be obvious military application, or they'd sure think of one.
 
 [01:42:11] David Anderson:  
-And I eventually, yes, Art. I believe you're right. In another five to ten. I mean, right now, the everyday applications we're going to see first are harmless and totally beneficial in the area of medical and scientific testing. Could this technology, as it continues to advance, be perverted into something destructive or not for a good purpose? The answer is probably yes, but I'm not concerned about it right now because we're not at that point.
+Yeah.
+
+[01:42:11] Art Bell:  
+And I-
+
+[01:42:11] David Anderson:  
+Eventually, eventually, yes, Art. I believe you're right. In another five to ten. I mean, right now, the everyday applications we're going to see first are harmless and totally beneficial in the area of medical and scientific testing. Could this technology, as it continues to advance, be perverted into something destructive or not for a good purpose? The answer is probably yes, but I'm not concerned about it right now because we're not at that point.
 
 [01:42:40] Art Bell:  
 Well, I guess early on in the development of atomic energy. The primary goal was one of creating a bomb. You know, we weren't thinking of radiation for cancer cures, blunderbuss method as that may be. We were thinking about making a bomb to end a war.

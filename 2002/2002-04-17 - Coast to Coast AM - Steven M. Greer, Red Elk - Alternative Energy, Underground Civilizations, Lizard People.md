@@ -395,10 +395,10 @@ Oh, a government.
 Well, call them government if you want. They're unmarked, and two of them-one blue, one white-and the guy in blue, thank you, government. I say that to them.
 
 [01:08:27] Art Bell:  
-Why?
+Why? What-
 
 [01:08:29] Red Elk:  
-What? Well, if it wasn't for them, it would have taken hours more to find his property. They parked right in front of the gate to make sure nobody went there. The gate that we've been going to-the place where I, you know, after many years-yes, of not being there-it seemed familiar. Well, it turns that that yellow gate that I told you of-that's a back road into Mister Waters' property, and they came by and got everybody's license numbers, and he's sitting there with one of those palm things, I guess, you know, kind of a palm computer. And yes, well, anyway, they noticed where he was parked across from, about a mile or a little more beyond where we've been looking, and they get pictures of it. If any anyone's interested, it would be on the Seattle Chat Club dot org,
+Well, if it wasn't for them, it would have taken hours more to find his property. They parked right in front of the gate to make sure nobody went there. The gate that we've been going to-the place where I, you know, after many years-yes, of not being there-it seemed familiar. Well, it turns that that yellow gate that I told you of-that's a back road into Mister Waters' property, and they came by and got everybody's license numbers, and he's sitting there with one of those palm things, I guess, you know, kind of a palm computer. And yes, well, anyway, they noticed where he was parked across from, about a mile or a little more beyond where we've been looking, and they get pictures of it. If any anyone's interested, it would be on the Seattle Chat Club dot org,
 
 [01:09:31] Art Bell:  
 Huh,

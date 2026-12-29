@@ -1940,10 +1940,10 @@ Fine.
 Okay. Here it comes. First-time caller line. You're on the air with Bryan Jameison. I'm Art Bell. Hi.
 
 [01:59:22] Caller 3 (Ken):  
-Hi, Bryan. This is Ken. I'm calling from New Jersey. Yeah.
+Hi, Bryan. This is Ken. I'm calling from New Jersey.
 
 [01:59:26] Bryan Jameison:  
-Yeah.
+Yeah, yeah.
 
 [01:59:26] Caller 3 (Ken):  
 I was just wondering if you've ever had any encounters with the philosophy of Hinduism and that actually that reincarnating over and over again is called samsara, which is kind of like a you know like a miserable process in which we keep being born and dying again. So in Hinduism, the process is to get free from that and return to the spiritual world, which is our true home.
@@ -2444,13 +2444,13 @@ Good morning, Art. Good morning, Bryan. This is Lee from Schenectady, New York. 
 Oh, 25,000.
 
 [02:26:14] Bryan Jameison:  
-Oh, 10,000 people. 25,000 past lives.
+No, no, 10,000 people. 25,000 past lives.
 
 [02:26:17] Caller 10 (Lee):  
-I was paying attention.
+I was paying attention, Art.
 
 [02:26:18] Bryan Jameison:  
-That's life regression.
+Past life regression, yeah.
 
 [02:26:18] Art Bell:  
 You obviously were. Yes.

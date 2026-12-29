@@ -374,7 +374,25 @@ Yeah, it's a new thing that the military is developing.
 By that, do you mean the next generation of laser weapons, that sort of thing?
 
 [00:37:54] Caller 5 (Dave):  
-Yeah, sort of. The laser weapons are like one of the uses of them. They like use like lasers, like blind the enemy. Yeah. Or things like that, like they got like a sticky foam stuff.
+Yeah, sort of. The laser weapons are like one of the uses of them. They like use like lasers, like blind the enemy.
+
+[00:38:04] Art Bell:  
+Yeah.
+
+[00:38:04] Caller 5 (Dave):  
+Or -
+
+[00:38:04] Art Bell:  
+Oh yeah.
+
+[00:38:04] Caller 5 (Dave):  
+Or things like that, like they got like this sticky
+
+[00:38:06] Art Bell:  
+Yes.
+
+[00:38:06] Caller 5 (Dave):  
+foam stuff.
 
 [00:38:07] Art Bell:  
 Yeah.
@@ -425,7 +443,13 @@ It is true.
 And he's going to be rendered really -
 
 [00:39:30] Art Bell:  
-Not, not Watergate. They'll let that one go with Nixon. Whitewater. Yes. Thank you.
+Not, not Watergate. They'll let that one go with Nixon.
+
+[00:39:34] Caller 6:  
+Whitewater.
+
+[00:39:35] Art Bell:  
+Yes. Thank you.
 
 [00:39:35] Caller 6:  
 Everybody gets that confused. What I'm thinking is, I'd like to kind of pose a question for the audience and for you: is should Clinton, for the good of the country, should he offer his resignation?
@@ -3217,7 +3241,13 @@ All right,
 I would say we could spend a few dollars trying to get it turned around. What do you think?
 
 [02:54:57] Caller 52 (Roger):  
-Well, yes, I agree with that. Good. Just as long as we put a lot of money into it to try to get it to hold up.
+Well, yes, I agree with that.
+
+[02:54:59] Art Bell:  
+Oh, good.
+
+[02:54:59] Caller 52 (Roger):  
+Just as long as we put a lot of money into it to try to get it to hold up.
 
 And the other thing too was I had a question about the line item veto. Are you clear as to kind of how that would work? Would it allow a pres-
 
@@ -3654,7 +3684,13 @@ I see,
 And I think that's the attitude: this elitist, self-serving, self-centered attitude that most these Democrats have. Unfortunately, we couldn't get rid of that bozo Gephardt and the equally obnoxious Bill Clay.
 
 [03:05:34] Art Bell:  
-Even in the races where incumbent Democrat annoying incumbents went back, the races were much closer. Oh yeah, the message is, believe me, unmistakable, absolutely unmistakable with what we did do and what we almost did. I know they've got the message.
+Even in the races where incumbent Democrat annoying incumbents went back, the races were much closer.
+
+[03:05:44] Caller 57 (Dave):  
+Oh yeah.
+
+[03:05:44] Art Bell:  
+The message is, believe me, unmistakable, absolutely unmistakable with what we did do and what we almost did. I know they've got the message.
 
 [03:05:55] Caller 57 (Dave):  
 Well, the funny thing here is that Bill Clay had the postal or headed the postal committee, the Postal Service Oversight Committee, and last year a company that a relative of his has an interest in bought a building for $4 million, and two hours later sold the Postal Service for $12 million.
@@ -4171,7 +4207,13 @@ Okay. Just not much to it. It's titanium.
 Okay.
 
 [03:25:27] Caller 64:  
-And another real funny little thing around the picture, like Hamilton on a $10 bill. Yeah. It used to be a little line around there. Now it says USA backwards, and then it says USA forwards.
+And another real funny little thing around the picture, like Hamilton on a $10 bill.
+
+[03:25:34] Art Bell:  
+Yes.
+
+[03:25:34] Caller 64:  
+It used to be a little line around there. Now it says USA backwards, and then it says USA forwards.
 
 [03:25:40] Art Bell:  
 Yeah.

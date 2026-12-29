@@ -1678,7 +1678,13 @@ Yeah. Hi, Art. Tonight I was re-listening to that broadcast with guys talking ab
 That would be Al Bielek, yes.
 
 [02:18:52] Caller 18:  
-Yeah, Al Bielek. Yes. Anyway, as I was sitting there listening, some stuff kind of rang a bell for the first time. I'd seen that movie about that event several times, but nothing ever soaked in. Anyway, I remembered hearing where people talked about their encounters with UFOs, and the UFOs seemed to be surrounded by some sort of like what they call a cloud of some sort.
+Yeah, Al Bielek.
+
+[02:18:54] Art Bell:  
+Yes.
+
+[02:18:55] Caller 18:  
+Anyway, as I was sitting there listening, some stuff kind of rang a bell for the first time. I'd seen that movie about that event several times, but nothing ever soaked in. Anyway, I remembered hearing where people talked about their encounters with UFOs, and the UFOs seemed to be surrounded by some sort of like what they call a cloud of some sort.
 
 [02:19:24] Art Bell:  
 A corona.

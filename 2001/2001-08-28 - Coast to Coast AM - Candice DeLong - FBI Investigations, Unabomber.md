@@ -914,7 +914,19 @@ How do you do it? I mean, do you go? Do you like walk into an FBI headquarters s
 Not exactly. Connections won't help you. You can be the son or daughter a senator, and you have to pass the same test that everybody else does.
 
 [00:48:03] Art Bell:  
-There was a recent comedy, and I saw the movie about the FBI Academy. What was the name of that movie? You should know. Feds. Feds, yeah, Feds. That's right, Feds.
+There was a recent comedy, and I saw the movie about the FBI Academy. What was the name of that movie? You should know.
+
+[00:48:09] Candice DeLong:  
+Feds?
+
+[00:48:10] Art Bell:  
+Feds, yeah, Feds.
+
+[00:48:11] Candice DeLong:  
+Yeah.
+
+[00:48:11] Art Bell:  
+That's right, Feds.
 
 [00:48:12] Candice DeLong:  
 Oh, yeah, I thought that was pretty funny.
@@ -1691,13 +1703,25 @@ I'm not aware of any FBI agent that's ever been injured or killed by someone, th
 Really irritable. Did you ever run into a bad FBI agent? And when I say bad, I mean bad cop.
 
 [01:33:30] Candice DeLong:  
-I was going to say someone I didn't like. Let's see. No. In terms of like Robert Hanssen.
+I was going to say someone I didn't like. Let's see. No.
+
+[01:33:34] Art Bell:  
+No, huh?
+
+[01:33:34] Candice DeLong:  
+In terms of like Robert Hanssen?
 
 [01:33:37] Art Bell:  
 Yeah.
 
 [01:33:37] Candice DeLong:  
-No. No. I'm happy to say they are few and far between.
+No.
+
+[01:33:38] Art Bell:  
+No.
+
+[01:33:38] Candice DeLong:  
+No. I'm happy to say they are few and far between.
 
 [01:33:42] Art Bell:  
 Who investigates the FBI, Candice?

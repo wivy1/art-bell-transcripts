@@ -194,7 +194,13 @@ Do you subscribe to that?
 [00:19:31] Zecharia Sitchin:  
 Based on what I read, because I'm not an astrophysicist, but this, but on what I read, it does make sense.
 
-The question is, of course, what made that nucleus explode and thus bring about our present universe? And some of the mysteries in the universe are that earlier discoveries this year showed that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy and to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
+The question is, of course, what made that nucleus explode and thus bring about our present universe? And some of the mysteries in the universe are that earlier discoveries this year showed that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy.
+
+[00:20:11] Art Bell:  
+Yes.
+
+[00:20:12] Zecharia Sitchin:  
+And to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
 
 God, God. As a matter of fact, if those and I know that you and your lovely wife have read my books from the very first one, The 12th Planet, you may recall that I end that book with the question: If the Anunnaki who came to Earth from Nibiru created, in quotation marks, created us through genetic intervention in the process of evolution, if they created us on Earth, us meaning Homo sapiens, who created them on their planet?
 

@@ -455,7 +455,13 @@ Yeah, just just from blasting so much energy directly into the ear canal. That w
 Well, let me ask this: Is American society getting louder?
 
 [00:49:53] Bart Kosko:  
-Yes, in almost every measure. There are some cases where it's not. For example, airplanes are quieter than they used to be. There's a lot of litigation about that. They're about as half as noisy as they were, say, in the 1960s and '70s. On the other hand, there's more of them, so that's a trade-off. There've been cases like that where there's been real efforts to improve soundproofing or the sound industrial sounds. But what is louder and harder to measure, Art, is what you talked about. Just everybody in their daily life using more cell phones, more gadgets. There's you know millions of car alarms. There's millions of leaf blowers and things like that, which are only increasing in frequency and again in power. So it is noisier on that.
+Yes, in almost every measure. There are some cases where it's not. For example, airplanes are quieter than they used to be. There's a lot of litigation about that. They're about as half as noisy as they were, say, in the 1960s and '70s. On the other hand, there's more of them, so that's a trade-off.
+
+[00:50:07] Art Bell:  
+Sure.
+
+[00:50:07] Bart Kosko:  
+There've been cases like that where there's been real efforts to improve soundproofing or the sound industrial sounds. But what is louder and harder to measure, Art, is what you talked about. Just everybody in their daily life using more cell phones, more gadgets. There's you know millions of car alarms. There's millions of leaf blowers and things like that, which are only increasing in frequency and again in power. So it is noisier on that.
 
 [00:50:33] Art Bell:  
 All right. Interestingly, right now you and I have, and I don't know that the average person can hear it, but there's a little bit of hum on the line. Can you hear that?

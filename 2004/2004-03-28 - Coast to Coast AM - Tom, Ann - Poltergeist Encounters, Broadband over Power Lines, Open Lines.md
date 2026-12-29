@@ -554,7 +554,13 @@ Yeah, start running a tape.
 Absolutely, and hopefully we can, you know, from a scientific standpoint, collect information and see what we have.
 
 [00:26:36] Art Bell:  
-And these people who advised you, Tom, what have they been advising you to do?
+And these people who advised you, Tom-
+
+[00:26:38] Tom:  
+Yes.
+
+[00:26:38] Art Bell:  
+What have they been advising you to do?
 
 [00:26:41] Tom:  
 Well, once again, gave me the suggestions of videotape and electromagnetic measurements, the electronic voice phenomena recording.

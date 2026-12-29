@@ -182,7 +182,13 @@ I do too.
 What is- okay, what is the process then that removes one eventually from the cycle? If you can lay it out in layman's words, what kind of growth has to occur?
 
 [00:21:38] Lori Toye:  
-Well, the way that I understand it is, it's spiritual growth that we learn to grow in love and compassion, and I think we're pretty low on the level there. But to learn to live with peace and respect for one another, that's what I understand, at least from the teachings that I've been given.
+Well, the way that I understand it is, it's spiritual growth that we learn to grow in love and compassion, and I think we're pretty low on the level there. But to learn to live with peace and respect for one another.
+
+[00:21:58] Art Bell:  
+All right.
+
+[00:21:58] Lori Toye:  
+That's what I understand, at least from the teachings that I've been given.
 
 [00:22:01] Art Bell:  
 Well, that okay, that sounds right. And but you chuckled, and you said we're pretty far from that. I just have written a book myself after about 13 years of doing this program, Lori. It's called The Quickening, and in a very brief moment, I will explain to you what I have observed, just you know, watching the news every day, day in and day out, socially, economically, politically, with respect to earth changes, the weather that we're having right now-it's intense.
@@ -476,7 +482,13 @@ Oh, have you seen yet Hale-Bopp?
 The other day we were driving back from Phoenix, and Len says, "Look, Lori," and I said, "Oh, I wish I had my glasses; I could see it." But yeah, it's pretty magnificent.
 
 [00:44:29] Art Bell:  
-It is an astounding sight, and by the way, there's going to be a rather intriguing occurrence. We're in this full moon time now. Sunday is going to be the fullest.
+It is an astounding sight, and by the way, there's going to be a rather intriguing occurrence. We're in this full moon time now.
+
+[00:44:40] Lori Toye:  
+Mm-hmm.
+
+[00:44:40] Art Bell:  
+Sunday is going to be the fullest.
 
 [00:44:42] Lori Toye:  
 Yeah, they're expecting that to be quite a light show.

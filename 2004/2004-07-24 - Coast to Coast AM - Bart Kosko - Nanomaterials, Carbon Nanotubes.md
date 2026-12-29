@@ -191,7 +191,13 @@ The answer is that once you've got them, who's going to take them away from you?
 Whoever is stronger.
 
 [00:35:48] Art Bell:  
-Ah yes, but once you've got them, sir, then to take them away would engender a nuclear conflict. Ah. So you see what I'm pointing out here. Once you've got them, it's too damn late.
+Ah yes, but once you've got them, sir, then to take them away would engender a nuclear conflict.
+
+[00:35:56] Caller 6:  
+Ah.
+
+[00:35:56] Art Bell:  
+So you see what I'm pointing out here. Once you've got them, it's too damn late.
 
 [00:36:01] Caller 6:  
 So everybody who has them now wants to stop other people from having them.

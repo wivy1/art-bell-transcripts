@@ -3152,10 +3152,10 @@ Yeah, I thought that's what you said.
 No, you'll get. Maybe I got confused a second. You'll get 90 seconds of free fall.
 
 [02:57:13] Caller 16:  
-Right.
+Right. Right.
 
 [02:57:13] David Adair:  
-Right. And no, it no, that'd be at the edge of space. It's about. No, if I said that indeed, then I made an error. I've got unit of time and measurement there confused. 90 seconds free fall.
+And no, it, it, no, that'd be at the edge of space. It's about. No, if I said that indeed, then I made an error. I've got unit of time and measurement there confused. 90 seconds free fall.
 
 [02:57:27] Caller 16:  
 I was just curious about that effect because I have performed maintenance on that very aircraft.

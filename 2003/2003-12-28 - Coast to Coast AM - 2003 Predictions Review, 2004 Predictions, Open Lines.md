@@ -2524,7 +2524,13 @@ Yes, I do. I think this summer, around August or sometime, we're going to all al
 That one bad heat wave on the west coast.
 
 [01:54:54] Caller 32 (Will):  
-Something like you know, like a lot of people have died, like in the Chicago area. Yep. New York.
+Something like you know, like a lot of people have died, like in the Chicago area.
+
+[01:54:58] Art Bell:  
+Yep.
+
+[01:54:58] Caller 32 (Will):  
+New York.
 
 [01:54:59] Art Bell:  
 Yep.

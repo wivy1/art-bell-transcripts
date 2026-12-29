@@ -1163,16 +1163,22 @@ Yeah, here we're headed down that line again,
 Right? Well, yeah, and I'm headed down the same line where I'm, you know, I'm going to hedge my bets. I mean, again, I think people do experience these things, and they, you know, for this, they experience them as being real. I have done that, and most people who have had psychedelic experiences have done that, but what do you mean by real? That's the problem. See, because we live in this.
 
 [01:50:58] Art Bell:  
-Well, I think he was asking whether you're encountering an intelligence which appears not to be you.
+Well, I think he was asking whether you're encountering an intelligence.
 
 [01:51:05] Dennis McKenna:  
-That's right,
+Which appears not to be you. That's right.
 
 [01:51:07] Art Bell:  
-Right, exactly, yes.
+Right.
+
+[01:51:08] Dennis McKenna:  
+Yeah.
+
+[01:51:08] Art Bell:  
+Exactly, yes.
 
 [01:51:11] Dennis McKenna:  
-But is it real? Well, as I say, you experience it as real. So you know, for though for practical purposes, the rest is just sort of metaphysical, you know, nitpicking in some ways. You know, I mean, it's for you know, perhaps it's not useful in a certain way to speculate on this, but it's always good to keep your mind open to say, well, maybe this, maybe what I'm experiencing is a piece of myself.
+But, but is it real? Well, as I say, you experience it as real. So you know, for though for practical purposes, the rest is just sort of metaphysical, you know, nitpicking in some ways. You know, I mean, it's for you know, perhaps it's not useful in a certain way to speculate on this, but it's always good to keep your mind open to say, well, maybe this, maybe what I'm experiencing is a piece of myself.
 
 [01:51:43] Art Bell:  
 Listen, I know it is difficult. I know it is difficult for you, doctor, to speculate on this, but it is inevitably the first question somebody back from this experience is asking themselves.

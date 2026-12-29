@@ -300,7 +300,13 @@ Yeah.
 And my mom, I saw this, and I have a fairly vivid memory of it. My mother was also there, and insists that my memory is not mistaken. That she got thrown across the room into the wall, which was about 8 feet away from the shower curtains.
 
 [00:24:25] Art Bell:  
-Oh, see, now that's way into the paranormal, no question. Yes.
+Oh, see, now that's way into the paranormal, no question.
+
+[00:24:28] Caller 2 (Disconnected Seventy Six):  
+Yes.
+
+[00:24:29] Art Bell:  
+Whew!
 
 [00:24:29] Caller 2 (Disconnected Seventy Six):  
 Yes. And the I remember a lot of people having weird dreams there. But the only other thing of real note before we moved out is when you would go up and down the stairs.
@@ -830,7 +836,13 @@ This is the most advanced way out there. With-
 How do you text? I'm sorry. How do you text a frequency?
 
 [00:50:31] Caller 7:  
-Well, it's a standard text message, you know, a picture image, and then we attach a vibrational specific vibrational code frequency, and then I use the telephone number as the quantum entanglement code. Thus, matching the telephone number with the image once it arrives, and you get about a 10-inch field that.
+Well, it's a standard text message.
+
+[00:50:34] Art Bell:  
+Yes.
+
+[00:50:34] Caller 7:  
+You know, a picture image, and then we attach a vibrational specific vibrational code frequency, and then I use the telephone number as the quantum entanglement code. Thus, matching the telephone number with the image once it arrives, and you get about a 10-inch field that.
 
 [00:50:57] Art Bell:  
 Now you understand this sounds pretty crazy and wild, right?

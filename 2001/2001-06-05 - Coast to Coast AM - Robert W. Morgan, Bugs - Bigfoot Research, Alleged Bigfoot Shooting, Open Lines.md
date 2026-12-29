@@ -58,10 +58,10 @@ Really?
 Really.
 
 [00:26:40] Caller 1 (Jim):  
-Okay, well, and
+Okay, well, I think-
 
 [00:26:41] Art Bell:  
-And so have millions of other people, while at least hundreds of thousands who have used human growth hormone. It is what it is, you know.
+And so have millions of other people, well, at least hundreds of thousands who have used human growth hormone. It is what it is, you know.
 
 [00:26:47] Caller 1 (Jim):  
 I needed this one little nudge to know, you know, personally from you that it has really benefited you.
@@ -142,7 +142,13 @@ Gobo.
 Gobo.
 
 [00:28:35] Caller 3 (Stefan):  
-Yeah, that was a name. Gobo. Yeah.
+Yeah, that was a name.
+
+[00:28:37] Art Bell:  
+Gobo.
+
+[00:28:38] Caller 3 (Stefan):  
+Yeah.
 
 [00:28:39] Art Bell:  
 And what can? No, I don't remember. What? What about Gobo?
@@ -2773,10 +2779,10 @@ I don't know. I don't know if I buy that. I'll tell you, Robert. I've watched so
 Which we could under the American Anthropological Research Foundation, which I already have. We could do exactly that.
 
 [02:44:36] Art Bell:  
-You listening, Bugs? I'm not the one you got to convince here. Yeah.
+You listening, Bugs? I'm not the one you got to convince here.
 
 [02:44:41] Robert W. Morgan:  
-Yeah. Well, what we should do is take that detective along with us as an advisor.
+Yeah. Yeah. Well, what we should do is take that detective along with us as an advisor.
 
 [02:44:45] Art Bell:  
 Yeah, that's right. Wildcard line. You're on the air with Robert W. Morgan. Hello.

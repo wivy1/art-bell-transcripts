@@ -2028,10 +2028,10 @@ Are you concerned that other countries, China, I don't know, maybe India and Pak
 My guess is that nobody has a much better handle on this than we do.
 
 [02:13:35] Art Bell:  
-That's good to hear. Yeah.
+That's good to hear.
 
-[02:13:38] Dean Radin:  
-In the old days, one of the things I would do was help to debrief defecting at the time Red Chinese scientists.
+[02:13:36] Dean Radin:  
+Yeah. In the old days, one of the things I would do was help to debrief defecting at the time Red Chinese scientists.
 
 [02:13:47] Art Bell:  
 Right.

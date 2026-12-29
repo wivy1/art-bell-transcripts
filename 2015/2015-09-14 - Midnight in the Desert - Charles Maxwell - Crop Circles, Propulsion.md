@@ -443,7 +443,13 @@ Yeah.
 So anyway, I guess, and so this specific design came from, I believe you said three.
 
 [00:48:28] Charles Maxwell:  
-Yeah, three crop circles. So there were two in England, and there was one actually by Serpent Mound in Ohio. That that when we articulated them, they didn't require any additional tinkering. It was you're just staring at a blueprint, and so, one of them, for instance, would describe boundary conditions for the field. Another one, like I said, would have kind of the klystron, and the majority of the machine would be described there. But there's part. I'm not going to lie here. There was stuff that we really looked at, and we said, "Well, what on earth is that?" And it was up to Nikki, really Nikola, to try and figure that out. Now, traditionally, let's say NASA is building a new vehicle. One guy or a few guys have an idea. Then you hand it off to 400 other engineers and scientists, and then they will outsource. But instead, we put this all in Nikola's lap. So it was between Nikola and I and my producer, Dax Phelan, to try and figure out how do we do what we well? At least we have never done before, and we don't think anyone else has. And right as it was all falling to pieces, I discovered that this man, Nassim Haramein, was doing essentially the exact same thing.
+Yeah, three crop circles.
+
+[00:48:29] Art Bell:  
+Crop circles.
+
+[00:48:30] Charles Maxwell:  
+So there were two in England, and there was one actually by Serpent Mound in Ohio. That that when we articulated them, they didn't require any additional tinkering. It was you're just staring at a blueprint, and so, one of them, for instance, would describe boundary conditions for the field. Another one, like I said, would have kind of the klystron, and the majority of the machine would be described there. But there's part. I'm not going to lie here. There was stuff that we really looked at, and we said, "Well, what on earth is that?" And it was up to Nikki, really Nikola, to try and figure that out. Now, traditionally, let's say NASA is building a new vehicle. One guy or a few guys have an idea. Then you hand it off to 400 other engineers and scientists, and then they will outsource. But instead, we put this all in Nikola's lap. So it was between Nikola and I and my producer, Dax Phelan, to try and figure out how do we do what we well? At least we have never done before, and we don't think anyone else has. And right as it was all falling to pieces, I discovered that this man, Nassim Haramein, was doing essentially the exact same thing.
 
 [00:49:43] Art Bell:  
 Okay, so you went to Nassim with the plans you had, and when he saw them, he said, "What?

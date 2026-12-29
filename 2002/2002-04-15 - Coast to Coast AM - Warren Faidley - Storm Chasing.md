@@ -1271,7 +1271,13 @@ Oh, absolutely. People nowadays, of course, have satellites or televisions in th
 How do you? In other words, when you see a front developing or something that's obviously going to produce a tornado or very likely will of an F4, F5 variety, something really awful in the Midwest, do you get on a plane and move, or what do you do?
 
 [01:21:19] Warren Faidley:  
-Well, there are systems occasionally. April 26, 1991, I believe that was the year when there was a major outbreak of tornadoes. You could tell days in advance. You could see the system coming, but most of the time with tornado chasing, you actually place yourself, as you know, as you used to do in Amarillo, in the best location, and from about though the last week in April through about the second or third week in June, somewhere within that region. Now it may be Midland, Texas, all the way up to almost the Canadian border. There will be somewhat of a regular season. You may have to do quite a bit of traveling, but there will be tornadoes every few days. So once you're there, it's a matter of forecasting. It's a matter of going over the data. The trucks we use for chasing are all have weather computers and cell phones and laptops and all.
+Well, there are systems occasionally. April 26, 1991, I believe that was the year when there was a major outbreak of tornadoes. You could tell days in advance. You could see the system coming, but most of the time with tornado chasing, you actually place yourself, as you know, as you used to do in Amarillo, in the best location, and from about though the last week in April through about the second or third week in June, somewhere within that region. Now it may be Midland, Texas, all the way up to almost the Canadian border. There will be somewhat of a regular season. You may have to do quite a bit of traveling, but there will be tornadoes
+
+[01:21:54] Art Bell:  
+Oh yes.
+
+[01:21:55] Warren Faidley:  
+every few days. So once you're there, it's a matter of forecasting. It's a matter of going over the data. The trucks we use for chasing are all have weather computers and cell phones and laptops and all.
 
 [01:22:06] Art Bell:  
 Oh, really?

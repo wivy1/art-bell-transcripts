@@ -46,7 +46,13 @@ Well, right now it's real quiet. I mean, it's almost eerie. I guess it's the cal
 Mm-hmm. And Antigua getting the hell pounded out of it right now.
 
 [00:25:24] Caller 1:  
-That's what I'm hearing. Some roofs gone. Yeah. They're dealing with it pretty well. We're kind of used to it out here, but
+That's what I'm hearing. Some roofs gone.
+
+[00:25:26] Art Bell:  
+Yeah.
+
+[00:25:26] Caller 1:  
+They're dealing with it pretty well. We're kind of used to it out here, but
 
 [00:25:30] Art Bell:  
 Would you say used to it, or fed up with it, or go hum about it, or you know how do you feel about it now? There's been so much. I mean,
@@ -705,7 +711,13 @@ What did you say then? It wasn't darker. Would you say?
 I said there was a side to them that didn't meet the eye. You know, there's a-
 
 [00:48:45] Art Bell:  
-Oh, I guess I just jumped on the negative side. Yeah. But you're saying it's positive.
+Oh, I guess I just jumped on the negative side.
+
+[00:48:48] Caller 4:  
+Yeah.
+
+[00:48:49] Art Bell:  
+But you're saying it's positive.
 
 [00:48:51] Caller 4:  
 Well, I never saw anything negative when I was associated with them.
@@ -1271,7 +1283,7 @@ Now, is Zecharia a member of one of these?
 Actually, he is a member of the Jewish society, which is another society.
 
 [01:09:13] Art Bell:  
-But not connected to the snake or
+But not connected to the snake or dragon?
 
 [01:09:15] Caller 8:  
 Not connected to either one of those two at all. No. Now, the Brotherhood of the Snake, the Brotherhood of the Dragon, they are the forefathers of the furthest secret society. Back then, below them is the Illuminati.
@@ -4508,7 +4520,19 @@ Who is the Antichrist? Not who you would expect.
 Of course not.
 
 [03:02:26] Caller 29:  
-It is. Tada! Tada! Drumroll. Yes. It is Prince Charles of Wales.
+It is.
+
+[03:02:27] Art Bell:  
+Tada!
+
+[03:02:28] Caller 29:  
+Tada! Drumroll.
+
+[03:02:29] Art Bell:  
+Yes.
+
+[03:02:29] Caller 29:  
+It is Prince Charles of Wales.
 
 [03:02:31] Art Bell:  
 Ah.

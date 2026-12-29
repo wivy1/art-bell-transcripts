@@ -2131,10 +2131,10 @@ Ah, what's trouble?
 Okay. There is a creation, a God, whatever you want to call it. It is not what we the Andromedan perspective is. It is not what we have been taught at all. And it is good to become Christ-like, to be a person of full responsibility, of compassion, of humility, and one who cherishes and craves freedom. However, they really feel that to give our power away and to worship someone who isn't going to save us is a very, very bad idea. In fact, it's a trap, because by doing that, we are not taking responsibility for not only our own lives, but what we think, and for the world around us. That's their opinion.
 
 [02:37:49] Art Bell:  
-All right, Collier. Yeah.
+All right, caller?
 
 [02:37:50] Caller 11 (Sean):  
-Thank you.
+Yeah. Thank you.
 
 [02:37:51] Art Bell:  
 Right. Thank you very much. West of the Rockies, you're on the air with Alex Collier. Hi.

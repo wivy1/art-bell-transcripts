@@ -1475,7 +1475,13 @@ Hello there, everybody. I'm Art Bell, and this is Coast to Coast AM. Listen to m
 From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:10:09] Art Bell:  
-In a moment, if you'll stay right there, here you come. Wil McCarthy, my guest, wrote a book that you should be interested in right now called *Hacking Matter*, and that's what we're really talking about tonight. He works in aerospace and he writes science fiction, and that's a very very interesting, intriguing combustible combination really because you can imagine the things that you can write about quite readily and they're probably in line with what could become reality. Now, we were pretty well out on a cliff. We're going to go to the phones here in a minute, but I do have, I can't resist this. In all of the world, time travel is probably my favorite subject and dream I guess. Wil, and you said something intriguing. You said forward time travel. Yes, certainly might be possible. Well, in forward time travel, you don't have this terrible paradox problem, do you? Because nothing you could do in the future would affect the past. Right. Presumably, you're on a different timeline.
+In a moment, if you'll stay right there, here you come. Wil McCarthy, my guest, wrote a book that you should be interested in right now called *Hacking Matter*, and that's what we're really talking about tonight. He works in aerospace and he writes science fiction, and that's a very very interesting, intriguing combustible combination really because you can imagine the things that you can write about quite readily and they're probably in line with what could become reality. Now, we were pretty well out on a cliff. We're going to go to the phones here in a minute, but I do have, I can't resist this. In all of the world, time travel is probably my favorite subject and dream I guess. Wil, and you said something intriguing. You said forward time travel. Yes, certainly might be possible. Well, in forward time travel, you don't have this terrible paradox problem, do you? Because nothing you could do in the future would affect the past.
+
+[02:11:09] Wil McCarthy:  
+Right.
+
+[02:11:09] Art Bell:  
+Presumably, you're on a different timeline.
 
 [02:11:12] Wil McCarthy:  
 You're in the future of that timeline. Yes.
@@ -1595,16 +1601,22 @@ Yeah, a biodome. Now some of the things you're talking about, I suppose you coul
 Okay, but dear, what you're imagining in terms of the house you're describing, made of brick mortar, you described windows and you described machines, and these are all things that would be, and I understand how you wrote that, extensions of what we know today, just made into this beautiful little wonderland, this biodome with the solar panels and all the rest, it's still a million miles away from what Wil is talking about, which is another. Is it too much of a stretch, Wil, to say it's another reality altogether? Is it is another reality, right?
 
 [02:19:05] Wil McCarthy:  
-I would say it's a bit of a stretch to say that it's another reality. It's a difference in the materials that we use right now. The materials that we use, we have to design them and we have to build them, and once they're made, they never change. In the future, we'll have materials that change on demand. It's not another reality, but it's a
+I would say it's a bit of a stretch to say that it's another reality. It's a difference in the materials that we use right now. The materials that we use, we have to design them and we have to build them, and once they're made, they never change. In the future, we'll have materials that change on demand.
+
+[02:19:24] Art Bell:  
+Yes.
+
+[02:19:24] Wil McCarthy:  
+It's not another reality, but it's a
 
 [02:19:25] Art Bell:  
 Well,
 
 [02:19:26] Wil McCarthy:  
-It's a more efficient way of accessing the reality we live in.
+It's a more efficient way of accessing the reality we live in. How's that?
 
 [02:19:29] Art Bell:  
-How's that? Well, that's safer for the technology. This, I haven't asked this yet, but I should. This brick of raw material that we're hypothetically discussing here, all right, that can be manipulated at the atomic level, ordered, programmed to do whatever you want it to do virtually. How? How? I mean, we'd have to have a lot of this stuff for it to be practical on a social, economic basis everywhere. We'd have to have so much of this material. As the science matures, how hard is it going to be to get and construct and get this raw clay from which everything can be designed?
+Well, that's safer for the technology. This, I haven't asked this yet, but I should. This brick of raw material that we're hypothetically discussing here, all right, that can be manipulated at the atomic level, ordered, programmed to do whatever you want it to do virtually. How? How? I mean, we'd have to have a lot of this stuff for it to be practical on a social, economic basis everywhere. We'd have to have so much of this material. As the science matures, how hard is it going to be to get and construct and get this raw clay from which everything can be designed?
 
 [02:20:12] Wil McCarthy:  
 Well, the raw materials to produce it are extremely cheap.

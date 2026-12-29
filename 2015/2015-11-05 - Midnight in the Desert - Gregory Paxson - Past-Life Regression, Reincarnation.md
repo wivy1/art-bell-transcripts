@@ -211,7 +211,19 @@ I was unchurched, and my experiences in church are mostly funerals and weddings,
 Mm-hmm. Um-
 
 [00:20:11] Gregory Paxson:  
-and a few curiosities. You know, I attended high mass at Christmas with a relative who had to show up, and that was fascinating. I mean, as a hypnotist, watching this process-you know, with the swinging scepter and the incense, and the call and response with the congregation, in which people are repeating the words "I am a sinner," and you know, the most powerful form of suggestion is not hypnotic trance; it's repetition.
+and a few curiosities. You know, I attended high mass at Christmas with a relative who had to show up, and that was fascinating. I mean, as a hypnotist, watching this process-you know, with the swinging scepter and the incense, and the call and response with the congregation, in which people are repeating the words "I am a sinner," and you know,
+
+[00:20:35] Art Bell:  
+Yes.
+
+[00:20:35] Gregory Paxson:  
+The most powerful form of suggestion is not hypnotic trance.
+
+[00:20:38] Art Bell:  
+Yes.
+
+[00:20:38] Gregory Paxson:  
+It's repetition.
 
 [00:20:39] Art Bell:  
 Yeah. So you saw-
@@ -1289,10 +1301,10 @@ Huh.
 I belonged for years to what was then called the Association for Past Life Research and Therapy, which was a group started back in the very early '80s by a group of psychologists and psychiatrists in California as a sort of support group for each other because they were having the experience you started our conversation with of taking a patient back to the source of a problem and finding them describing a previous life, and fortunately they were open to people like me who are not specifically psychotherapists or psychiatrists or psychologists, but might be doing this kind of work. And it provided the opportunity, especially as the membership grew to toward 1,000 people all over the world who do regressions, that somebody did a study, and what they found was by inquiring of all these regressionists that someone will speak a language they don't know in this lifetime in about 6 out of 10,000 sessions.
 
 [01:21:40] Art Bell:  
-Wow!
+Wow! All right, so-
 
-[01:21:41] Gregory Paxson:  
-All right, so and that that comports with my experience. I'll never forget this Oklahoma oil man recalling a lifetime as a very poor Chinese peasant,
+[01:21:42] Gregory Paxson:  
+And that that comports with my experience. I'll never forget this Oklahoma oil man recalling a lifetime as a very poor Chinese peasant,
 
 [01:21:54] Art Bell:  
 Right?
@@ -2062,7 +2074,13 @@ I stand corrected. Okay, there's not a hot place, but there are dark realms.
 Yeah,
 
 [01:59:56] Gregory Paxson:  
-And it's not that people get sent there. Well, I've done a couple of regressions where people describe dying in some rather unfortunate circumstance and being kidnapped and dragged into the dark realms, and they go through a whole process. Both people described it the same way, and it's not pretty of being converted into one of those beings. But by and large, and who knows? I mean, I'm only working with the people who came to me, who are usually, you know, one of my rules is they have to be able to walk into my office on their own, you know, without assistance. How did I learn that? All right, look, I don't know how that works, but you know, there is, you know, the ancient idea going back to Zoroaster and throughout Judeo-Christian and Islamic teaching, that there is a battle in heaven between the light and the dark, and my evidence is that's true. And a lot of it goes on on Earth.
+And it's not that people get sent there.
+
+[01:59:59] Art Bell:  
+Uh-huh.
+
+[02:00:00] Gregory Paxson:  
+Well, I've done a couple of regressions where people describe dying in some rather unfortunate circumstance and being kidnapped and dragged into the dark realms, and they go through a whole process. Both people described it the same way, and it's not pretty of being converted into one of those beings. But by and large, and who knows? I mean, I'm only working with the people who came to me, who are usually, you know, one of my rules is they have to be able to walk into my office on their own, you know, without assistance. How did I learn that? All right, look, I don't know how that works, but you know, there is, you know, the ancient idea going back to Zoroaster and throughout Judeo-Christian and Islamic teaching, that there is a battle in heaven between the light and the dark, and my evidence is that's true. And a lot of it goes on on Earth.
 
 [02:01:00] Art Bell:  
 I could do so many hours with you. This poor person. Hello there, caller. Are you there? Come on, caller. Hello. Going once. Going twice.

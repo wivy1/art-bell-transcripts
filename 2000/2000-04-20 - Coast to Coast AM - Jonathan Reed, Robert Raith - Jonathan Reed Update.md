@@ -71,7 +71,13 @@ God.
 It was horrid, and all my emotions came to bear at that second. I ran forward, took this branch, and swung as hard as I could, and I hit this creature in the head, knocking it to the ground. That, in fact, was the encounter.
 
 [00:07:48] Art Bell:  
-Well, that was the first part of the encounter. In other words, you hit this creature, opened what you thought was a fatal wound in its head.
+Well, that was the first part of the encounter.
+
+[00:07:51] Jonathan Reed:  
+That's right.
+
+[00:07:51] Art Bell:  
+In other words, you hit this creature, opened what you thought was a fatal wound in its head.
 
 [00:07:58] Jonathan Reed:  
 I hit it hard enough to knock it four and a half, five feet back and split its skull open, approximately one and a half by one inches.
@@ -461,7 +467,13 @@ And again, some of the hierarchy within the UFO community has postured and has q
 New people are coming together, people like Jonathan and others, and the idea is to create a unified forum, one conducive to the elements of uncensored communication. We want to allow for a safe place for people to tell of their events and events happening all around the world without character assassination and things of this nature. People should not have to have their lives and their loved ones' lives rummaged through simply because people don't understand or they are afraid of the information like Dr. Reed has to offer to them.
 
 [00:32:58] Jonathan Reed:  
-And this is what we are going to be doing. We are gathering a team, a very dedicated team, who will help bring my encounter and many others to the world to see, to hear, and to let people witness for themselves what is going on out here. You know, Art, it's no longer a question in regard to whether alien life or extraterrestrial life exists. It's absolutely a fact, and I'm not the one saying it. You talk to people like, for instance, Daniel Sheehan is an incredible, brilliant attorney who spoke in Laughlin and talked about creating a new forum where people can create a new world and prepare for embracing this idea.
+And this is what we are going to be doing. We are gathering a team, a very dedicated team, who will help bring my encounter and many others to the world to see, to hear, and to let people witness for themselves what is going on out here. You know, Art, it's no longer a question in regard to whether alien life or extraterrestrial life exists. It's absolutely a fact, and I'm not the one saying it. You talk to people like, for instance, Daniel Sheehan is an incredible, brilliant attorney who spoke in Laughlin and talked about creating a new forum
+
+[00:33:41] Art Bell:  
+Yes.
+
+[00:33:42] Jonathan Reed:  
+Where people can create a new world view and prepare for embracing this idea.
 
 [00:33:48] Robert Raith:  
 And there's many others of individuals like Ron Russell who studied and researched crop circles, Dr. Lloyd Pye, Dr. Simeon Hein, Larry Warren, and many, many others. George Knapp, Jacques Vallée, Jaime Maussan, Don Ware.

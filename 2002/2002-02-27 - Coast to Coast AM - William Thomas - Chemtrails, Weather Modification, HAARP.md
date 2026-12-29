@@ -2484,10 +2484,22 @@ Thanks, Art. This is Gary from San Diego, part of the Half Ten Research Foundati
 Well, you need to call a little more frequently than that.
 
 [02:41:57] Caller 15 (Gary):  
-Sure. But I've been listening to you ever since. Evening, Will. Interesting. Maybe you might want to consider getting together with Mr. Lear and the Disclosure Project with this. Oh, Dr. Steven Greer.
+Sure. But I've been listening to you ever since. Evening, Will.
+
+[02:42:04] William Thomas:  
+Evening.
+
+[02:42:04] Caller 15 (Gary):  
+Interesting. Maybe you might want to consider getting together with Mr. Lear and the Disclosure Project with this.
 
 [02:42:14] William Thomas:  
-Yes, I spent a fascinating day with Dr. Greer in Vancouver not too long ago. Looked at his material, his videotape, and in turn briefed him on chemtrails. We had a very good exchange, and I was fascinated as a journalist by the impeccable research he has done and the military witnesses who have come forward.
+Oh, Dr. Steven Greer?
+
+[02:42:15] Caller 15 (Gary):  
+Yes.
+
+[02:42:15] William Thomas:  
+I spent a fascinating day with Dr. Greer in Vancouver not too long ago. Looked at his material, his videotape, and in turn briefed him on chemtrails. We had a very good exchange, and I was fascinated as a journalist by the impeccable research he has done and the military witnesses who have come forward.
 
 [02:42:36] Art Bell:  
 Well, then you both might want to know that as of today, earlier today, I received a request for airtime from Dr. Greer on the show. In fact, two slots of airtime. He's got some news coming up.

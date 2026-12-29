@@ -1084,7 +1084,19 @@ It's just a hole in the ground. You're walking along, unassuming. Picture yourse
 Oh geez.
 
 [01:30:30] Bonnie Crystal:  
-And then there's this hole. Yeah. It's kind of got grass around the edges of it, and you can't see it until you're right up on it.
+And then there's this hole.
+
+[01:30:31] Art Bell:  
+Yeah.
+
+[01:30:31] Bonnie Crystal:  
+It's kind of got grass around the edges of it,
+
+[01:30:33] Art Bell:  
+Yeah.
+
+[01:30:33] Bonnie Crystal:  
+and you can't see it until you're right up on it.
 
 [01:30:35] Art Bell:  
 Oh good lord! I wonder how many people and animals and stuff are at the bottom of it.
@@ -1282,7 +1294,13 @@ Okay, click on Underground World One.
 Okay. Yeah, here it is, Underground World One. Okay, I'm there.
 
 [01:38:04] Bonnie Crystal:  
-And now, if you page down, you'll see below the crystal chandeliers that are on the left. You'll see the picture of the yellow got the yellow helmet there.
+And now, if you page down, you'll see below the crystal chandeliers that are on the left. You'll see the picture of-
+
+[01:38:14] Art Bell:  
+Oh, I-
+
+[01:38:14] Bonnie Crystal:  
+Got the yellow helmet there.
 
 [01:38:16] Art Bell:  
 Oh, God! I see. All right, here they are.

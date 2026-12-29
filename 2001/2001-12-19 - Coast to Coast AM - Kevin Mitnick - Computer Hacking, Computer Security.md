@@ -302,7 +302,25 @@ It was just-I mean, it-it was awesome. Okay, and we've been in here now almost 1
 Your cat.
 
 [00:31:48] Caller 4:  
-My cat. Yes. And we haven't had any experiences with them whatsoever since. And we've even come up with a name, and we know this much that it was a young male who was a college student here at UT.
+My cat. Yeah.
+
+[00:31:49] Art Bell:  
+Yes.
+
+[00:31:50] Caller 4:  
+And we haven't had any experiences with them-
+
+[00:31:53] Art Bell:  
+Since?
+
+[00:31:53] Caller 4:  
+Whatsoever.
+
+[00:31:54] Art Bell:  
+Since?
+
+[00:31:54] Caller 4:  
+Since. And we've even come up with a name, and we know this much that it was a young male who was a college student here at UT.
 
 [00:32:01] Art Bell:  
 Well, are you familiar with the term familiar? You know what a familiar is?
@@ -1511,7 +1529,7 @@ Okay. I don't know if we should be doing this. Not sure.
 Hold on one second, Art.
 
 [02:09:52] Art Bell:  
-I'm holding. So, wonder what he's doing. Oh. Kevin.
+I'm holding. So, wonder what he's doing. Oh. Kevin? Kevin?
 
 [02:10:11] Kevin Mitnick:  
 Did you get it on your caller ID?
@@ -1880,7 +1898,19 @@ The law is usually behind when it comes to technology, and unfortunately, I'm no
 Well, the problem is, as you pointed out early on, there are not a lot of now perhaps today that's changing, but there were not a lot of attorneys familiar with the internet at all, and they just they would throw up their hands and they'd say, sorry, it's not the internet.
 
 [02:23:56] Kevin Mitnick:  
-The attorneys skilled in law, and that's you know where they've dedicated their you know their experience and knowledge. And what they usually do is they depend on expert witnesses. They consult with experts on you know computer related matters. And in fact, there's this case going on in Las Vegas where this gentleman runs an escort service, if you will, and he's having problems with his competitors essentially diverting his phone calls to themselves. Oh. In other words, stealing his business by manipulating the phone service.
+The attorneys skilled in law, and that's you know where they've dedicated their you know their experience and knowledge. And what they usually do is they depend on expert witnesses. They consult with experts on you know computer related matters. And in fact, there's this case going on in Las Vegas where this gentleman runs an escort service, if you will, and he's having problems with his competitors essentially diverting his phone calls to themselves.
+
+[02:24:27] Art Bell:  
+Oh.
+
+[02:24:28] Kevin Mitnick:  
+In other words, stealing his business by-
+
+[02:24:31] Art Bell:  
+Right.
+
+[02:24:31] Kevin Mitnick:  
+Manipulating the phone service.
 
 [02:24:31] Art Bell:  
 Sure.

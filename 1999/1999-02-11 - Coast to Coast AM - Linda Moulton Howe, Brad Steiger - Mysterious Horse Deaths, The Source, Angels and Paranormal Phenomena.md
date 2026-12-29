@@ -1875,10 +1875,10 @@ Great. And was it a negative experience for you?
 No.
 
 [02:31:11] Caller 2 (Dave):  
-Yeah. Yeah. Well, well,
+Yeah, and yeah.
 
-[02:31:13] Brad Steiger:  
-I've had a number.
+[02:31:12] Brad Steiger:  
+Well, well, I've had a number, and-
 
 [02:31:14] Caller 2 (Dave):  
 Yeah. I had two others that were, were, the first one was like I say, nothing. It wasn't really there was really no motion at all. But then as I got older, and had them in like quasi dreams. Right. Then it got to be very, very distressing, very oppressive.
@@ -2121,7 +2121,7 @@ I'd want to have a long talk with them.
 Yes. Well, again, in my situation, of course, it's been said, and the doctors said, and so forth, that I died. But obviously, I didn't die because I'm here. But like they said, I was, you know,
 
 [02:46:59] Art Bell:  
-Clinical death, the way doctors measure it. Yes.
+Clinical, clinical death, the way doctors measure it. Yes.
 
 [02:47:03] Brad Steiger:  
 Right. It was not clinical death. It just looked as though I had, and certainly what I experienced, you know, was well. We've talked about it, and I mentioned it in the book and go into it in quite some detail.

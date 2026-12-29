@@ -773,10 +773,10 @@ No, of course not.
 Take that, right?
 
 [01:06:35] Art Bell:  
-It's like a UFO sighting, you know?
+It's like a UFO sighting, you know, right?
 
 [01:06:37] Loyd Auerbach:  
-Right? Yeah, with repeated sightings of things, we can actually kind of go in and see if there's any- even with psychics or with sensitives, and see whether or not there's anything that they're picking up. And what we tend to find in these cases with shadows is that, like I said before, they tend to resolve themselves into either what we would call a ghost, or sometimes into a person picking up imprints, or you might say images of the past, which seem to be in the location.
+Right. Yeah, with repeated sightings of things, we can actually kind of go in and see if there's any- even with psychics or with sensitives, and see whether or not there's anything that they're picking up. And what we tend to find in these cases with shadows is that, like I said before, they tend to resolve themselves into either what we would call a ghost, or sometimes into a person picking up imprints, or you might say images of the past, which seem to be in the location.
 
 [01:07:10] Art Bell:  
 Images of the past. That's interesting.
@@ -1007,10 +1007,10 @@ Well, it's a little complicated, but basically, I called you before one time whe
 I'm already confused. Hold on a moment, please. You build a box which would allow visualization of 3D brainwaves.
 
 [01:29:30] Caller 4 (Plasmon Polariton):  
-It would interact with your brainwaves and make you see a whole other visual field. Okay, and it used something called pattern light, and I took it to the experts at the Medical College of Virginia and showed all the neuro-ophthalmologists one night, and they couldn't explain it either.
+It would interact with your brainwaves and make you see a whole other visual field. Okay, and it used something called pattern light, and I took it to the experts at the Medical College of Virginia and showed all the neuro-ophthalmologists one night, and they couldn't explain it either, but they were fascinated by it.
 
 [01:29:44] Art Bell:  
-But was it? Well, I know the brain, of course, responds to electrical stimuli. Is that what you were doing?
+Was it? Well, I know the brain, of course, responds to electrical stimuli. Is that what you were doing?
 
 [01:29:53] Caller 4 (Plasmon Polariton):  
 It's essentially pattern light stimuli with certain, you know, pulse width modulated patterns impressed on light. Then later, after the neuro-ophthalmology, I had sessions with people where I had six visual field helmets that you could wear. That would, you know, everybody would have the same vision at the same time. And at a certain point in the frequency tuning, everybody would suddenly see the inside their own eye. There's a retina vein that pops into place. You can see your own veins in your eye at that point at that frequency range. And it happened everybody all at once. And it struck me as odd that we're so wired the same way that everybody sees their own veins in their eye at the same frequency point. And so later, I took this and added the ability to put musical inputs into it to vary the images you'd see. We held a concert in Northern California. I only had six headset units, and the band was playing, and everybody was grooving to the 3D visuals they were seeing in their mind's eye. But what would happen when you hit that trip point where you see the veins in your eyes? Other people in the room in the concert, about 200 people, only six were wearing the units, and they would see the images too at that point. Which made me think, okay, there's some kind of transmission going on between people's brains where they're synchronizing and seeing the vein pattern of each individual vein in each eye.

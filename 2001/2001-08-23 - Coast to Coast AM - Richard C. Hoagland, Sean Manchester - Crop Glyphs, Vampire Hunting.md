@@ -136,8 +136,8 @@ Richard, that radio telescope in the picture is pointed straight up.
 [00:10:03] Richard C. Hoagland:  
 Straight up. Yep. Well, in other shots, you're going to see this pointed at different angles. I mean, radio telescopes are usually parked straight up so the wind doesn't damage the bearings and all that.
 
-[00:10:12] Art Bell:  
-Right. Of course.
+[00:10:10] Art Bell:  
+Right. Yes, of course.
 
 [00:10:12] Richard C. Hoagland:  
 So we don't know when this was taken, except it was a few days, and we don't know what the research program was. For a matter of scale, this is a 25-meter dish. That's about 80 feet.
@@ -410,10 +410,10 @@ Yeah, it could look very much like we've got an answer. And what's very sophisti
 Yeah.
 
 [00:18:28] Richard C. Hoagland:  
-Look at the figure between the right and the left. Let's go to the Arecibo message. You see how it's Mister Pinhead. Yes.
+Look at the figure between the right and the left. Let's go to the Arecibo message. You see how it's Mister Pinhead?
 
-[00:18:34] Art Bell:  
-Yes.
+[00:18:33] Art Bell:  
+Yes. Yes.
 
 [00:18:34] Richard C. Hoagland:  
 All right. Look at the figure on the left in the crop glyph.

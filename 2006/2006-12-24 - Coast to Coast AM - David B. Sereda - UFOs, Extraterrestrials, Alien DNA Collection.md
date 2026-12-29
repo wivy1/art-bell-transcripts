@@ -338,10 +338,10 @@ What?
 Yeah.
 
 [00:45:41] David B. Sereda:  
-Earthquake.
+Earthquake?
 
 [00:45:42] Art Bell:  
-That's right. No, no rising sea levels, David.
+That's what I said. That's right. No. No, rising sea levels, David.
 
 [00:45:46] David B. Sereda:  
 Oh, rising sea levels. Yeah.

@@ -338,7 +338,13 @@ All right. I was watching CNN when they were discussing the possibility of life,
 How's it? How's it theological?
 
 [00:17:13] Richard C. Hoagland:  
-Well, I mean, look, from the mainstream perspective. I mean, forget artifacts, forget you know former civilizations, forget all the stuff that we all you know think about and talk about here. They're looking at the confirmed existence of a microbe as a theological moment, because it would mean if it was independently evolved that life you know happened in two places in the same solar system.
+Well, I mean, look, from the mainstream perspective. I mean, forget artifacts, forget you know former civilizations, forget all the stuff that we all you know think about and talk about here. They're looking at the confirmed existence of a microbe as a theological moment, because it would mean if it was independently evolved that life you know happened in two places
+
+[00:17:33] Art Bell:  
+Oh yes.
+
+[00:17:34] Richard C. Hoagland:  
+In the same solar system.
 
 [00:17:37] Art Bell:  
 Yes.
@@ -1673,7 +1679,19 @@ But I mean, that's really a tough job. Nevertheless, what we are doing tonight i
 Well, the next one is again an actual nine one one phone call from a very distraught gentleman who, and I found out that he is actually seeing these insects. He's not dreaming them up. And if there's someone that claims that this animal's not an insect, forgive me. I'm not an entomologist, but anyway, so he calls nine one one with a question about all the things he sees floating in the air.
 
 [01:09:51] Art Bell:  
-Really? Okay, let's take a listen.
+Really?
+
+[01:09:52] Leland Gregory:  
+Yeah.
+
+[01:09:52] Art Bell:  
+Okay.
+
+[01:09:53] Leland Gregory:  
+Interesting.
+
+[01:09:53] Art Bell:  
+Let's take a listen.
 
 [01:09:54] Unknown Speaker 4 (recording):  
 Nine one one emergency.
@@ -2717,10 +2735,19 @@ Yes, I and I have to sometimes. But
 Yeah,
 
 [01:45:16] Leland Gregory:  
-Sometimes I do. And you know, a lot of times I think I feel jaded because I've gone through so much.
+Sometimes I do. And you know, a lot of times I think I feel jaded
 
-[01:45:22] Art Bell:  
-But we all have a job.
+[01:45:19] Art Bell:  
+Yeah.
+
+[01:45:19] Leland Gregory:  
+Because I've
+
+[01:45:20] Art Bell:  
+Yeah.
+
+[01:45:20] Leland Gregory:  
+I've gone through so much. But, you know, we all have a job.
 
 [01:45:25] Art Bell:  
 Do you suppose that you ever get so jaded that you pass up something that is actually very funny to someone else? Have you had that experience where you're sort of Dan? You, I don't know about this one, and you've sort of put it aside, and somebody else thinks it's a riot.

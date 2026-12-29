@@ -709,7 +709,13 @@ Right. But I have come to the conclusion that although that there's quite a lot 
 Well, how then are we to understand if there is God, why he casts down upon us viruses, germs, illness, death, destruction, tragedy that seems to have no explanation leaves fathers and mothers screaming? There cannot be a God for this to happen. That sort of thing.
 
 [01:14:23] Adair Butchins:  
-Yes. Why did God make germs? Well, yes. Well, that is interesting because again, the three great monotheistic religions are not only pre-Copernican; they're also pre-bacterial. When these religions were formed, nobody knew anything about germs. Diseases and such were thought to be the wrath of God for doing things that you shouldn't have done.
+Yes. Why did God make germs?
+
+[01:14:27] Art Bell:  
+Yeah.
+
+[01:14:28] Adair Butchins:  
+Yes. Well, that is, is interesting because again, the three great monotheistic religions are not only pre-Copernican; they're also pre-bacterial. When these religions were formed, nobody knew anything about germs. Diseases and such were thought to be the wrath of God for doing things that you shouldn't have done.
 
 [01:14:54] Adair Butchins:  
 But of course, I think certainly for the Jews, for the progressive Jews, anyway, I think the Holocaust sort of hit that argument off the end. I mean, 1 million children were murdered by the Nazis under the age of five. What could they have done wrong?
@@ -1369,10 +1375,16 @@ Time has a quantity called i in front of it, which is the square root of minus o
 Would you have imagined, Adair, that there was time prior to the Big Bang, or did in other words, there was space, but there was nothing in it? Then we had the Big Bang, and there were things, and you could measure momentum and movement, one object against another, and then calculate the passage or see the passage of time. But prior to any physical being, there could be no time as we understand it.
 
 [02:14:52] Adair Butchins:  
-No, I don't think there was any time before. But to go back to Hawking, he maintains that the quantum fluctuations right at the beginning of the universe, he has time going into imaginary quantity. It becomes multiplied by the square root of minus one. When you fit that into the Einstein equations of special relativity, you suddenly find that time, the four the three dimensions of space and one of time, become four dimensions of space and time vanishes. And so the universe wouldn't have any beginning. It would just be there. It would just exist. And then you get the fluctuation. Time would come in later on. This is basically Hawking's mathematical idea that there's no actual proof of it. There are certain things it can predict, which seems to work out. But this is one idea of time that the universe itself didn't actually have a beginning. It all it just existed. And now I realise this is rather a difficult sort of a concept to get over on the telephone. Well, I don't know. Am I being very obscure? I'm sorry.
+No, I don't think there was any time before. But to go back to Hawking, he maintains that the quantum fluctuations right at the beginning of the universe, he has time going into imaginary quantity. It becomes multiplied by the square root of minus one. When you fit that into the Einstein equations of special relativity, you suddenly find that time, the four the three dimensions of space and one of time, become four dimensions of space and time vanishes. And so the universe wouldn't have any beginning. It would just be there. It would just exist. And then you get the fluctuation. Time would come in later on. This is basically Hawking's mathematical idea that there's no actual proof of it. There are certain things it can predict, which seems to work out. But this is one idea of time that the universe itself didn't actually have a beginning. It all it just existed. And now I realise this is rather a difficult sort of a concept to get over on the telephone.
+
+[02:16:11] Art Bell:  
+Well, I don't know.
+
+[02:16:11] Adair Butchins:  
+Am I, am I being very obscure? I'm sorry.
 
 [02:16:15] Art Bell:  
-No, concepts are made for this kind of ability to communicate, Adair. So don't worry about it. This is exactly what radio is for. So we can explore these concepts. Do you embrace that? Do you agree with Hawking?
+Well, no, concepts are made for this kind of ability to communicate, Adair. So don't worry about it. This is exactly what radio is for. So we can explore these concepts. Do you embrace that? Do you agree with Hawking?
 
 [02:16:35] Adair Butchins:  
 Well, not really. Not really.

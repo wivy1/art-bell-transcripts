@@ -338,10 +338,16 @@ It would be political death.
 Sure, but they don't want to get caught selling missiles to Iran either.
 
 [00:40:03] Joseph McMoneagle:  
-Well, yeah, and
+Well, yeah.
 
 [00:40:04] Art Bell:  
-They did. That's right. Our government does lots of things that it might not otherwise want to get caught at. And the idea of being able to remotely influence Boris Yeltsin, or Saddam Hussein, or any of the other-
+Our government-
+
+[00:40:04] Joseph McMoneagle:  
+And they did.
+
+[00:40:05] Art Bell:  
+That's right. Our government does lots of things that it might not otherwise want to get caught at. And the idea of being able to remotely influence Boris Yeltsin, or Saddam Hussein, or any of the other-
 
 [00:40:17] Joseph McMoneagle:  
 Well-
@@ -1187,7 +1193,13 @@ Right. And and your and and the point I made was once you've said it, you don't 
 All right. And to be clear, none of you used the word treason. Treason was the word used in the fax. Perhaps a reasonable interpretation or not reasonable of the allegation of release of classified materials. So we'll leave that there. On with this now, Art. Please ask Paul Smith if he's ever RV'd to find out where the 116 lost pages went. For your information, it's a Mormon thing. Yeah, that's from Ron in Birmingham, Alabama.
 
 [01:56:24] Paul H. Smith:  
-And as a matter of fact, no, I haven't. Part of the problem with remote viewing is you can't task yourself. If you do, then you're already asking for trouble. Ah. You know, you you know what the target is, and you already have preconceived ideas about the target. If you say, Oh, I'm going to go remote view X, then you're very likely to find that X what you expected to find, whether or not it's really there. Even if I were interested in, you know, going into these historical things and looking at all the past historical events dealing with, you know, my religion or any other religion. If I were to task myself, the information wouldn't be valid.
+And as a matter of fact, no, I haven't. Part of the problem with remote viewing is you can't task yourself. If you do, then you're already asking for trouble.
+
+[01:56:34] Art Bell:  
+Ah.
+
+[01:56:35] Paul H. Smith:  
+You know, you you know what the target is, and you already have preconceived ideas about the target. If you say, Oh, I'm going to go remote view X, then you're very likely to find that X what you expected to find, whether or not it's really there. Even if I were interested in, you know, going into these historical things and looking at all the past historical events dealing with, you know, my religion or any other religion. If I were to task myself, the information wouldn't be valid.
 
 [01:57:05] Art Bell:  
 You would have compromised yourself.
@@ -1484,10 +1496,10 @@ Yes, ma'am.
 Mr. Buchanan, a while back, not too long ago, Major Ed Dames was on the Art Bell show, and some of the things he said really caused me great concern because, according to him, some of the things that are coming up with the Earth is like 80% of us is going to pretty much be, well, saying good night.
 
 [02:15:57] Art Bell:  
-85 actually.
+85%, actually.
 
 [02:15:59] Caller 1:  
-Actually. 85%. Thank you, Art. And one-he was talking about a plant pathogen, and that it's something intelligent attached, a cylindrical shape to Hale-Bopp. Do you have any comments on that?
+85%. Thank you, Art. And one-he was talking about a plant pathogen, and that it's something intelligent attached, a cylindrical shape to Hale-Bopp. Do you have any comments on that?
 
 [02:16:13] Lyn Buchanan:  
 Oh, I have one comment. The nature of remote viewing is that you tend to see what you want to see.
@@ -2171,7 +2183,13 @@ All right. Go ahead.
 Okay. I was wondering. Ah, during your research in the Stargate program, did you follow the work being done by Charles Honorton in the Ganzfeld experiment?
 
 [02:58:47] Lyn Buchanan:  
-The Ganzfeld, Ganzfeld experiments. Yeah. We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and it worked about the same as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
+The Ganzfeld, Ganzfeld experiments?
+
+[02:58:50] Caller 10 (Aaron):  
+Yeah.
+
+[02:58:51] Lyn Buchanan:  
+We had read about them. They didn't directly apply to us since we weren't a research side, I think that the people out at SRI would probably know a whole lot more about it and more of the inside work. We were mainly tasked with the use of whatever worked to collect information. Now we tried some Ganzfeld work, and it worked about the same as the ERV extended remote viewing that we were doing. It required a lot more equipment, and so basically we just went back to the ERV. Okay,
 
 [02:59:42] Caller 10 (Aaron):  
 Hyman. He was on the panel, the evaluation panel.
@@ -2215,7 +2233,13 @@ Really? And like a preview.
 [03:02:06] Lyn Buchanan:  
 Yeah, a teaser.
 
-And so I went ahead and did the session, and what came next was something I didn't believe. That is that Saddam Hussein had some way gotten a hold of an American missile, was waiting for the high holy days of Ramadan, at which time he was going to fire it into the holy of holies, in order to start a jihad, and since the other rulers would be dead, he could naturally take over. Oh. I still find it hard to believe. Of course, I turned it in. What was done with it, I don't know.
+And so I went ahead and did the session, and what came next was something I didn't believe. That is that Saddam Hussein had some way gotten a hold of an American missile, was waiting for the high holy days of Ramadan, at which time he was going to fire it into the holy of holies, in order to start a jihad, and since the other rulers would be dead, he could naturally take over. Oh.
+
+[03:02:39] Art Bell:  
+Wow.
+
+[03:02:40] Lyn Buchanan:  
+I still find it hard to believe. Of course, I turned it in. What was done with it, I don't know.
 
 [03:02:47] Art Bell:  
 I imagine that must have been a little frustrating. Did the remote viewing team ever get feedback about the information, the intel they gave? Did anybody ever come back to you guys and say, "Hey, congratulations! You know, we found those gas canisters, and you guys really hit it right on the head." Did you ever get any of that?

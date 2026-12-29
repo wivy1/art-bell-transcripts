@@ -389,7 +389,7 @@ Yes.
 Future administrations, and we don't know who those are. Those are going to be.
 
 [00:27:35] Art Bell:  
-All right, let me put you in a tough spot. Let's say you're the president of the United States right now, not George Bush, and they come to you and they say, Mr. President, look, really do have a serious problem with Al Qaeda and organizations like. The only way we can protect the country that you have sworn to protect is to listen for plans of the enemy. We have the capability to do it. Here's the paper, Mr. President. Sign on the dotted line. Would you sign that paper?
+All right, let me put you in a tough spot. Let's say you're the president of the United States right now, not George Bush, and they come to you and they say, Mr. President, look, we really do have a serious problem with Al Qaeda and organizations like. The only way we can protect the country that you have sworn to protect is to listen for plans of the enemy. We have the capability to do it. Here's the paper, Mr. President. Sign on the dotted line. Would you sign that paper?
 
 [00:28:08] Lauren Weinstein:  
 I'd have to see the paper first. But the real answer to the question is that if I was the president of the United States and I was dissatisfied with the state of the current legal intelligence apparatus, what you could do legally or what you could do under the FISA court, which is the court that approves these things, I would say, all right, let's change that law. Let's get a change in the law that allows us to do what we need to do. And there's ways to do this without it being all out in the open. Congress has ways of dealing with highly secure information.
@@ -1016,7 +1016,19 @@ Now, there are a number of reasons, and one is, as you just said, maybe the pers
 Boy, I'll tell you, Dianne. I can underscore that one for you. I've been in this grief process now a little bit over a month, and I've never felt anything like it in my whole life. It's actually, it's not just mental; it's physical. My God, physical things happen to you when you grieve really hard. I mean, your vision will blur. Weird things happen to you in this process. It of course, the mind has great control over the body. We all know that, and believe me, in a situation like that, kind of serious grieving, your mind or something imposes physical problems on you as a result of it losing weight, just all kinds of things.
 
 [01:13:33] Dianne Arcangel:  
-Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain that circulates through our entire body. Really, it's the same thing as a physical hit. The people ask me all the time, "Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least 8 ounces of water every hour.
+Absolutely. Art. In fact, I wrote about that in Life After Loss. The minute we get the message that our loved one has died, there is a chemical release in the brain
+
+[01:13:45] Art Bell:  
+Is there?
+
+[01:13:45] Dianne Arcangel:  
+That circulates through our entire body.
+
+[01:13:48] Art Bell:  
+Really?
+
+[01:13:48] Dianne Arcangel:  
+It's the same thing as a physical hit. The people ask me all the time, "Can you help me? Can you give me advice?" I'm not an advice giver. The number one thing I do say, though, is you must drink at least 8 ounces of water every hour.
 
 [01:14:04] Art Bell:  
 Every hour, 8 ounces.

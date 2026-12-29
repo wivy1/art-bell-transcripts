@@ -160,7 +160,13 @@ You know, I think. You know, he said he didn't want people to panic. He also sai
 Yes,
 
 [00:18:41] Leslie Kean:  
-And so he I don't think he felt that you know saying he'd seen a UFO would help his situation very much. That's part of it. So you know there were a lot of things, and as you know, people and elected officials have a lot of trouble dealing with this issue. So I don't know whether he would say you know if I look back on that, that he could have felt he could have done that part any differently. I don't know, and I agree with you, Art. I think that he represents you know what most people in government would probably feel about this. If they you know in terms of the question of whether they would speak out about it or not, if they knew something.
+And so he I don't think he felt that you know saying he'd seen a UFO would help his situation very much. That's part of it.
+
+[00:18:48] Art Bell:  
+Mm-hmm.
+
+[00:18:49] Leslie Kean:  
+So you know there were a lot of things, and as you know, people and elected officials have a lot of trouble dealing with this issue. So I don't know whether he would say you know if I look back on that, that he could have felt he could have done that part any differently. I don't know, and I agree with you, Art. I think that he represents you know what most people in government would probably feel about this. If they you know in terms of the question of whether they would speak out about it or not, if they knew something.
 
 [00:19:20] Art Bell:  
 Well, times certainly are changing, but not that much. And I really feel, and I've said this again and again, despite other people's protests on the subject, that they just wouldn't make it public. Leslie, the Brookings Institution did a big study on this, and they kind of said the same thing that if we had hard evidence of aliens being here, it would probably better be kept secret.
@@ -921,9 +927,15 @@ Yeah. Well, well, the scientific research indicates that people who have had sig
 Understandable.
 
 [01:41:11] Stephen LaBerge:  
-But if they have never had vision, then they don't know what vision is. So that seems to be a basic problem of the sensory experience of each sense, the vision or hearing. They're both very, very different. You can't describe one in terms of the other. And if you've never had the experience, it's like trying to say, Hey, you know the taste of cinnamon? Well, no. If you haven't tasted it, you really have no way of knowing what it would be like. On the other hand, once you've had you can certainly have experiences that are different from your past experiences. It's just not new senses, perhaps. So, for example, you may have never, for example, seen a purple flying cow, but it's easy enough to imagine what one would be. Right? Say, take a cow.
+But if they have never had vision, then they don't know what vision is. So that seems to be a basic problem of the sensory experience of each sense, the vision or hearing. They're both very, very different. You can't describe one in terms of the other. And if you've never had the experience, it's like trying to say, Hey, you know the taste of cinnamon? Well, no. If you haven't tasted it, you really have no way of knowing what it would be like. On the other hand, once you've had you can certainly have experiences that are different from your past experiences. It's just not new senses, perhaps. So, for example, you may have never, for example, seen a purple flying cow, but it's easy enough to imagine what one would be. Right? Say, take a cow, add purple, add wings.
 
 [01:42:03] Art Bell:  
+If you've seen a cow-
+
+[01:42:04] Stephen LaBerge:  
+Pardon me.
+
+[01:42:04] Art Bell:  
 If you've seen a cow in the real world,
 
 [01:42:06] Stephen LaBerge:  
@@ -933,7 +945,13 @@ Exactly, then you can see all kinds of variations, and that seems to be what cre
 Okay, but they have to be based in some reality, and then you can get perturbations of that. But they have to be based in some reality.
 
 [01:42:34] Stephen LaBerge:  
-Well, they have to be based, say, on the body, and its interactions that it's already undergone. If that's what you're saying, yes, that seems to be the way that, at least as I understand it, makes sense.
+Well, they have to be based, say, on the body, and its interactions that it's already undergone. If that's what you're saying, yes.
+
+[01:42:42] Art Bell:  
+Yes.
+
+[01:42:42] Stephen LaBerge:  
+That seems to be the way that, at least as I understand it, makes sense.
 
 [01:42:47] Art Bell:  
 Well, then that would seem to sort of rule out a world that is not, at least in some way, originally connected to a real experience, taste, vision, something you've heard, something.

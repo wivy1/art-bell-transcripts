@@ -1820,7 +1820,13 @@ Yeah, you know, I keep hearing talk about Billy Meier.
 Yes.
 
 [02:26:36] Caller 21:  
-Bill Meier. Yes. At the university I went to, we had class in seismics. I don't know if you ever heard of it at Delta State.
+Bill Meier.
+
+[02:26:37] Art Bell:  
+Yes.
+
+[02:26:38] Caller 21:  
+At the university I went to, we had class in seismics. I don't know if you ever heard of it at Delta State.
 
 [02:26:49] Art Bell:  
 And what?

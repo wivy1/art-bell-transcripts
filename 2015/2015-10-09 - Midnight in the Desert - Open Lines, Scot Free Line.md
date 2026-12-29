@@ -2609,7 +2609,13 @@ Okay, and I also sent them. I think if I did the email right, I sent them to Kei
 Okay.
 
 [02:11:12] Caller 31 (Michelle):  
-There's also a daytime shot, so you can see kind of where it is in relationship to the mountain and everything. So look for that and let me know what you think. It's wild. There's actually there's it looks like two fireballs. They look like fireballs to me. Is the only way I can put it.
+There's also a daytime shot, so you can see kind of where it is in relationship to the mountain and everything. So look for that-
+
+[02:11:19] Art Bell:  
+Wow.
+
+[02:11:19] Caller 31 (Michelle):  
+And let me know what you think. It's wild. There's actually there's it looks like two fireballs. They look like fireballs to me. Is the only way I can put it.
 
 [02:11:28] Art Bell:  
 All right, Michelle, done deal.
@@ -2828,7 +2834,13 @@ Well, how old are you now?
 22.
 
 [02:20:50] Art Bell:  
-22. Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young 22-year-old girl. She's about to be torn to shreds, pieces.
+22.
+
+[02:20:51] Caller 34 (Adriana):  
+Mm-hmm.
+
+[02:20:51] Art Bell:  
+Just the right age. Well, yeah, I know. I mean, usually if it's a movie and it's a good-looking young 22-year-old girl. She's about to be torn to shreds, pieces.
 
 [02:21:08] Caller 34 (Adriana):  
 Oh, well, I actually joined that paranormal group.
@@ -2870,7 +2882,13 @@ And maybe the right time is still not yet, or are you here to tell me that she e
 Well, that's what we're hoping.
 
 [02:22:21] Art Bell:  
-I see. Well, we in the movies, that's what they always hope. But then, at the end of most of those movies, it turns out that the exorcised demon simply moved or shifted to either somebody else or someplace else, and the person like yourself still ends up like well jello.
+I see. Well-
+
+[02:22:22] Caller 34 (Adriana):  
+We-
+
+[02:22:23] Art Bell:  
+In the movies, that's what they always hope. But then, at the end of most of those movies, it turns out that the exorcised demon simply moved or shifted to either somebody else or someplace else, and the person like yourself still ends up like well jello.
 
 [02:22:41] Caller 34 (Adriana):  
 Well, thanks. I feel good now.

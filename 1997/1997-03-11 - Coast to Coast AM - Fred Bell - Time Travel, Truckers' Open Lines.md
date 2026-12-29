@@ -861,10 +861,10 @@ Was this? May I ask, Doctor, the genesis of your idea that that turned into the 
 Yes, that was totally the genesis.
 
 [00:47:43] Art Bell:  
-Yeah, sounds like it. All right. So anyway, continue. Yeah. So
+Yeah, sounds like it. All right. So anyway, continue with-
 
 [00:47:46] Fred Bell:  
-Anyway, what we would do is we would have these rooms, and we have these big water tanks in these rooms to protect us from the radiation. And inside these rooms, we would put these different coils, and we put these different powers into them, and we were trying. I guess what we were trying to do was warp space and time. But you got to realize the arrangement. It was so bizarre. It was, you know, back in those days we didn't have transistors in our computer. We had six SN seven tubes, little vacuum tubes about three inches tall. So we had, we had, we were buried in the. Our computer was the size of a large house, and we had that underground, and we had all this stuff going on. And what we were doing is exploding, basically, as far as I can tell, what we were doing.
+Yeah. So anyway, what we would do is we would have these rooms, and we have these big water tanks in these rooms to protect us from the radiation. And inside these rooms, we would put these different coils, and we put these different powers into them, and we were trying. I guess what we were trying to do was warp space and time. But you got to realize the arrangement. It was so bizarre. It was, you know, back in those days we didn't have transistors in our computer. We had six SN seven tubes, little vacuum tubes about three inches tall. So we had, we had, we were buried in the. Our computer was the size of a large house, and we had that underground, and we had all this stuff going on. And what we were doing is exploding, basically, as far as I can tell, what we were doing.
 
 [00:48:29] Art Bell:  
 Doctor, where was this?
@@ -1647,10 +1647,22 @@ He was working in some kind of workshop, and it showed a picture of an anti-grav
 So, you kind of connected.
 
 [01:32:23] Caller 7:  
-He seems to be a Doogie Howser of physics. He started. What did he say? Fourteen. Yeah.
+He seems to be a Doogie Howser of physics. He started. What did he say? Fourteen?
+
+[01:32:25] Art Bell:  
+Yeah.
+
+[01:32:26] Caller 7:  
+Huh?
+
+[01:32:27] Art Bell:  
+Yeah, I-
+
+[01:32:27] Caller 7:  
+Impressive.
 
 [01:32:28] Art Bell:  
-Yeah, very, very interesting person, and I'm going to be a while digesting this, and I may well have him back on the air again. I've got to think about it.
+Very, very interesting person, and I'm going to be a while digesting this, and I may well have him back on the air again. I've got to think about it.
 
 [01:32:36] Caller 7:  
 Nice to have him for a relative.
@@ -2655,7 +2667,13 @@ I'm not sure it's all bad or all good. There, it's a two-edged sword.
 I will tell you this though, by survey, we've got gazillions more truckers that listen to this show than any of the truckers networks. Period.
 
 [02:13:17] Caller 16:  
-Well, who knows? Maybe we can talk the local Jacor station into putting it on here. Could be. It sure would be better than say Rush Limbaugh reruns overnight.
+Well, who knows? Maybe we can talk the local Jacor station into putting it on here.
+
+[02:13:21] Art Bell:  
+Could be.
+
+[02:13:22] Caller 16:  
+It sure would be better than say Rush Limbaugh reruns overnight.
 
 [02:13:28] Art Bell:  
 Well, I like Rush, but you know he's Rush does one thing and we do another, and this one fits what is on at night,
@@ -3615,7 +3633,13 @@ How you doing, Art?
 I'm all right. Where are you?
 
 [02:42:11] Caller 41:  
-I'm almost in Charlotte, North Carolina. I got to deliver loads this morning. Yeah. We, you know, I came from all the way from Seattle with this load, and I'm here in Charlotte, and I've listened to you every night, you know, the whole trip. And the trucking shows that they're talking about.
+I'm almost in Charlotte, North Carolina. I got to deliver a load this morning.
+
+[02:42:14] Art Bell:  
+Yeah.
+
+[02:42:15] Caller 41:  
+We, you know, I came from all the way from Seattle with this load, and I'm here in Charlotte, and I've listened to you every night, you know, the whole trip. And the trucking shows that they're talking about.
 
 [02:42:28] Art Bell:  
 Yes.
