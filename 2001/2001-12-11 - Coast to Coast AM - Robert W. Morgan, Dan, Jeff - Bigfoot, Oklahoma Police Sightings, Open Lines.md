@@ -155,7 +155,19 @@ Yeah, Bob in L.A.
 Yes, Bob.
 
 [00:30:02] Caller 3 (Bob):  
-When you and Linda and the other people start talking about that city off the coast of Cuba, I broke out my Reader's Digest Great World Atlas. Yeah. And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375-mile-diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's made that circle.
+When you and Linda and the other people start talking about that city off the coast of Cuba,
+
+[00:30:08] Art Bell:  
+Mm-hmm.
+
+[00:30:08] Caller 3 (Bob):  
+I broke out my Reader's Digest Great World Atlas.
+
+[00:30:13] Art Bell:  
+Yeah.
+
+[00:30:14] Caller 3 (Bob):  
+And I was starting to look at Cuba, and then my eyes passed up to the page previous to that on Mexico and the Yucatan Peninsula, and something struck my eye. About 50 miles off the coast of Mexico in the Yucatan Peninsula, there's a perfect circle, a 375-mile-diameter circle, that's centered about 93 degrees and 40 minutes west latitude, and about 21 degrees and 30 minutes north latitude. Now, at one time, they had postulated that about 50 million years ago, a huge meteor struck the Earth, and that's made that circle.
 
 [00:30:55] Art Bell:  
 Made that circle, yes.
@@ -1856,7 +1868,19 @@ Well, you have isolated gene pools that would modify themselves within their env
 Right. I was just kind of wondering: are these variations considered subspecies, or they, this, are they, or derivations of the same line that are considered one species entirely?
 
 [02:43:24] Robert W. Morgan:  
-Well, first of all, it wouldn't be considered by anyone because science hasn't really accepted it yet officially? Oh yes. Unofficially, between you and me, yes. Because, for instance, I noticed the difference in the body type in South Florida, in the Florida Everglades. They're tall, very slender, very almost emaciated in comparison to the giants that you find and of the massive chest and all of this. And the rationale behind that, I'm a slow learner. Believe me, it takes a long time for things to sink in. But I discovered, you know, the Key deer that they have in Florida are tiny because they don't need that massive body around them to keep the intestines warm. And so what happens here is things have adapted so the Bigfoot sightings in Florida would be distinctly different. Isolated gene pools also would be multiplied. According, I'm sure you know you're familiar with Mendelian genetics because you'd have a fallout when you have certain groups that have been isolated in certain areas for X period of time. The two things are going to affect them. First of all, their environment, and second of all, the gene pool from which they can draw. Am I right?
+Well, first of all, it wouldn't be considered by anyone because science hasn't really accepted it yet officially.
+
+[02:43:31] Caller 12:  
+Oh yes.
+
+[02:43:31] Robert W. Morgan:  
+Now, unofficially, between you and me,
+
+[02:43:33] Caller 12:  
+Okay.
+
+[02:43:33] Robert W. Morgan:  
+yes. Because, for instance, I noticed the difference in the body type in South Florida, in the Florida Everglades. They're tall, very slender, very almost emaciated in comparison to the giants that you find and of the massive chest and all of this. And the rationale behind that, I'm a slow learner. Believe me, it takes a long time for things to sink in. But I discovered, you know, the Key deer that they have in Florida are tiny because they don't need that massive body around them to keep the intestines warm. And so what happens here is things have adapted so the Bigfoot sightings in Florida would be distinctly different. Isolated gene pools also would be multiplied. According, I'm sure you know you're familiar with Mendelian genetics because you'd have a fallout when you have certain groups that have been isolated in certain areas for X period of time. The two things are going to affect them. First of all, their environment, and second of all, the gene pool from which they can draw. Am I right?
 
 [02:44:42] Caller 12:  
 Right, that's exactly. I was just like there seemed to be so much literature on the subject, and based off that, I had understood that there was just a lot of groupings into different categorical kind of divisions based off the environment and geography. I mean, there was I mean, just even around the Himalayas, there were several like subdivisions of the yeti phenomenon there alone, and it was just I just found it pretty fascinating that there was so many of these kind of regional things that were just they were all lumped up together based off just the literature that was involved.

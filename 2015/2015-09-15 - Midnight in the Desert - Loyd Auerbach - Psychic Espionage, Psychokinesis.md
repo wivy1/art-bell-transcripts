@@ -560,7 +560,13 @@ Some of them are just, to me, almost going to be a waste of- I'm not a big horro
 Well, there's a great recommendation. I'll watch it because it is what it is.
 
 [00:50:23] Loyd Auerbach:  
-Yeah. Well, I do try to keep up on pop culture, teaching, of course, on pop culture and psychic phenomena. So it's something I do keep up on. It's just if I can avoid some of the things that I see are just for shock value and they really have no resemblance. Even from the trailers, it's easy to see they have no relationship.
+Yeah. Well, I do try to keep up on pop culture.
+
+[00:50:26] Art Bell:  
+Sure, sure, sure.
+
+[00:50:27] Loyd Auerbach:  
+Teaching a course on pop culture and psychic phenomena. So it's something I do keep up on. It's just if I can avoid some of the things that I see are just for shock value and they really have no resemblance. Even from the trailers, it's easy to see they have no relationship.
 
 [00:50:41] Art Bell:  
 I know. I know. All right, but with a poltergeist, now you're talking about. Is it fair to say an angry spirit?

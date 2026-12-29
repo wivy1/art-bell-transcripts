@@ -95,7 +95,13 @@ What are the rates? What's the frequency? What's the total period between loss o
 About 10 seconds, 12 seconds.
 
 [00:16:21] Richard C. Hoagland:  
-What? Yeah, that means you're going either in and out of an antenna pattern off the solar panels very rapidly, or the whole thing could not be rotating in 10 seconds.
+What?
+
+[00:16:22] Art Bell:  
+Yeah.
+
+[00:16:23] Richard C. Hoagland:  
+That means you're going either in and out of an antenna pattern off the solar panels very rapidly, or the whole thing could not be rotating in 10 seconds.
 
 [00:16:30] Art Bell:  
 There could be additional reflections causing it, but it is a zero to full scale change. When you hear it, Richard, it's quite serious.
@@ -1328,10 +1334,10 @@ Phoenix, Ground Zero, we call it these days. Yes.
 You speculated the other night. What was the history of Phoenix, Arizona?
 
 [02:05:57] Art Bell:  
-Well, Richard did.
+Well, Richard did, yes.
 
 [02:05:58] Caller 11:  
-Yes. Oh well, whoever. I sent you an email. I'm sure you get too many to have seen it, but the Hohokam Indians settled the Valley of the Sun.
+Oh well, whoever. I sent you an email. I'm sure you get too many to have seen it, but the Hohokam Indians settled the Valley of the Sun.
 
 [02:06:07] Art Bell:  
 Oh, I did see that.

@@ -411,7 +411,13 @@ By what? By how much?
 Well, I believe at this point in time, the technology being in its infancy, they have managed to accelerate it by something like five times. But they hope to, you know, as they develop the technology, they hope to accelerate it by a great deal, by very much. You know, I heard the story on the BBC, and you know, perhaps if you went to their website, you might dig up the story. I'm not.
 
 [00:34:36] Art Bell:  
-I'll see what I can do. That's a really interesting story. There was also a several years ago. I saw a Good Morning America episode in which they had this machine that would take the worst of it, plutonium, and was they were able to virtually make it almost harmless in this machine. I just I can't recall any more facts about it. It was a long time ago. Wow! But there are several schemes out there like this, and we still seem bent, I guess, on going ahead and putting it in Yucca Mountain, which, by the way, has earthquake faults.
+I'll see what I can do. That's a really interesting story. There was also a several years ago. I saw a Good Morning America episode in which they had this machine that would take the worst of it, plutonium, and was they were able to virtually make it almost harmless in this machine. I just I can't recall any more facts about it. It was a long time ago.
+
+[00:34:59] Caller 7 (Sean):  
+Wow!
+
+[00:34:59] Art Bell:  
+But there are several schemes out there like this, and we still seem bent, I guess, on going ahead and putting it in Yucca Mountain, which, by the way, has earthquake faults.
 
 [00:35:09] Caller 7 (Sean):  
 Right. That's not too good. I wonder. I wonder too. Secondarily, if they encapsulate this radioactive waste inside a lump of molten copper. What if they were to, let's say, not just encapsulate it inside a lump, but inside a like a casting, you know, such that at the end of the period of radioactive decay, that that particular casting will become some sort of new alloy. Do

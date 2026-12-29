@@ -383,7 +383,13 @@ Well, we're in Canada. You're down south.
 Oh yeah, yeah, okay. Okay.
 
 [00:26:04] Caller 7:  
-Now the question I have here that's important, Art, and I wanted to bring it to your attention. And the first warning came out about the 19th and 20th of October. The first quote FBI warning that something's in that the Bin Laden said something. The USS Cole, the embassy bombings-they've all been preceded by a three-week warning, and this is where I'm concerned. The third week from that warning happens to be the Veterans Day, Remembrance Day, the 10th and 11th of November, and my concern is that that is probably what he is projecting to say to people and warn people of that weekend, and we're all leading up to that. And I want to know what your opinion would be on that-that three weeks out is when something's going to happen, not necessarily this week or next week, but I think that's targeted the 10th and 11th of November.
+Now the question I have here that's important, Art, and I wanted to bring it to your attention. And the first warning came out about the 19th and 20th of October. The first quote FBI warning that something's in that the Bin Laden said something.
+
+[00:26:17] Art Bell:  
+Mm-hmm.
+
+[00:26:18] Caller 7:  
+The USS Cole, the embassy bombings-they've all been preceded by a three-week warning, and this is where I'm concerned. The third week from that warning happens to be the Veterans Day, Remembrance Day, the 10th and 11th of November, and my concern is that that is probably what he is projecting to say to people and warn people of that weekend, and we're all leading up to that. And I want to know what your opinion would be on that-that three weeks out is when something's going to happen, not necessarily this week or next week, but I think that's targeted the 10th and 11th of November.
 
 [00:26:48] Art Bell:  
 All right, actually, you know, they said I heard earlier on a newscast and CNN that there had been an attack that was foiled on October 11th. Who knows if that's true? And we get these warnings, and I guess they're based in something or another. But who really knows? One thing's for sure: these are very dangerous times. And you know what I said earlier? I'm going to say again. A lot of you should begin to give some thought, in my opinion, to the possibility of isolating yourselves for a period of time. If you had to isolate yourself, if you heard there was a breakout of something, God knows what, smallpox maybe, they talk about that all the time. Whatever it would be, could you sustain yourself for some period of time? I think that's what my listeners should have to begin to ask themselves, and take prudent steps to be able to do that, because it seems to me not everybody can carry a gas mask around all the time. And if there is some sort of biological problem, your only answer, and you know, I've had enough survivalists on here to know they all say it is you would have to isolate yourself. Are you prepared to do that? East of the Rockies, you're on the air. Hello.
@@ -416,10 +422,16 @@ Yeah, but my point was, if you had something suspicious in your mail.
 Oh no, it wasn't anything suspicious. They're talking mail in general.
 
 [00:29:23] Art Bell:  
-Well, no, because of contact. That's crazy.
+Well, no, no.
+
+[00:29:23] Caller 8 (Kathy):  
+Because of contact.
+
+[00:29:24] Art Bell:  
+No, that's crazy. You can't- this is-
 
 [00:29:26] Caller 8 (Kathy):  
-You through the machines. You know, the machines that sort it.
+Well, through the machines. You know, the machines that sort it.
 
 [00:29:30] Art Bell:  
 Yeah, but listen to all the warnings, dear, from the government. They only talk about if there's some kind of powder in a letter.

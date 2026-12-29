@@ -937,7 +937,13 @@ Well, who knows? There may be a lot of crime going on there.
 Well, sticking with the note for a second, the declaration that it is a forgery is a blockbuster. I mean, if that's a forgery, then the whole damn thing comes apart.
 
 [00:55:04] Christopher Ruddy:  
-Well, there's a couple of reasons why. First of all, there was a great cause for suspicion because the note is found in a briefcase that was searched. That the police said that they were suspicious. The fact that that briefcase was searched twice and was empty when Nutham looked at it. Second, it benefited people at the White House and took the onus off proving that it's and apparently the expert said, "Anytime you have a document, questioned document that is torn, mutilated, crumpled, something spilled on it, it is oftentimes an effort to make the comparison difficult."
+Well, there's a couple of reasons why. First of all, there was a great cause for suspicion because the note is found in a briefcase that was searched. That the police said that they were suspicious. The fact that that briefcase was searched twice and was empty when Nutham looked at it. Second, it benefited people at the White House and took the onus off proving that it's suicide. Third,
+
+[00:55:30] Art Bell:  
+Mm-hmm.
+
+[00:55:31] Christopher Ruddy:  
+It was torn. And apparently the expert said, "Anytime you have a document, questioned document that is torn, mutilated, crumpled, something spilled on it, it is oftentimes an effort to make the comparison difficult."
 
 [00:55:47] Art Bell:  
 Sure.

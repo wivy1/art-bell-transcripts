@@ -1090,10 +1090,10 @@ That is truly frightening to imagine a very angelic being coming at you with a l
 I have encountered it so often, where someone is in touch with their angel, and then they start telling me what the angel has asked them to do, and rightly, that is not an angel. It's a fallen angel.
 
 [02:16:17] Art Bell:  
-All right, here we go. First-time caller line, you're on the air with Brad Steiger.
+All right, here we go. First-time caller line, you're on the air with Brad Steiger. Hi.
 
-[02:16:21] Caller 4 (Jim):  
-Hi. Ah.
+[02:16:22] Caller 4 (Jim):  
+Ah.
 
 [02:16:23] Art Bell:  
 Hi. Where are you?

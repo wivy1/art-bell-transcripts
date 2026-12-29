@@ -546,10 +546,10 @@ You know, it's been like eight years since you let anybody do a bong hit on air,
 Why would you want to do that?
 
 [00:42:11] Caller 7 (Jim):  
-Oh, just it's just kind of cool. You know, it's been like eight years. It's been it was so long ago when you let somebody. You know, I know it's kind of stupid. I agree, but it's been such a long time. I'd be like a throwback.
+Oh, just it's just kind of cool. You know, it's been like eight years. It's been it was so long ago when you let somebody. You know, I know it's kind of stupid. I agree, but it's been such a long time. I'd be like a throwback to the old days ... Levitron.
 
 [00:42:19] Art Bell:  
-Well, it's almost passé. But -
+Well, it's almost- it's almost passé. But -
 
 [00:42:24] Caller 7 (Jim):  
 Well, that's true.
@@ -615,7 +615,7 @@ They thought that that was one of the two possibilities, and a lot of people tho
 Yeah, it's sort of like the rubber band theory. You keep stretching it and stretching, and then you finally get out so far and you can't handle it anymore, and boom!
 
 [00:49:10] Charles Seife:  
-Exactly, exactly. And then the other possibility was essentially that the rubber band breaks. That the universe keeps expanding and expanding, and the initial force of the explosion, the big bang, is enough to send the galaxies far away from each other, and the universe never recollapses. Although gravity would slow that expansion over time, the expansion gets slower and slower.
+Exactly, exactly. And then the other possibility was essentially that the rubber band breaks. That the universe keeps expanding and expanding, and the initial force of the explosion, the big bang, is enough to send the galaxies far away from each other, and it never- the universe never recollapses. Although gravity would slow that expansion over time, the expansion gets slower and slower.
 
 [00:49:35] Art Bell:  
 Well, is that analogy still good? In other words, the broken band, a rubber band, one end, then we just all go flinging out. There's some sort of magic switch point where the various gravitational attractions lose it, and out you go.
@@ -1533,7 +1533,7 @@ It may not be the same person who did both. But in fact, there were mathematicia
 Do we have anybody today that you're aware of who is getting close to the theory of everything-that one equation?
 
 [02:04:07] Charles Seife:  
-String theory is about as close as it gets in some levels, and there are hundreds of hundreds of mathematicians who are working on it. There's no one person who can lay claim to it all, but Ed Witten is among them. Juan Maldacena, for example, I believe is responsible for realizing that what was a bunch of theories is actually one big theory. So he unified a disparate field. And if you look back, you can talk about people like John Schwarz or Michael Green, who helped build string theory from its foundations.
+String theory is about as close as it gets in some levels, and there are hundreds of hundreds of mathematicians who are working on it. There's no one person who can lay claim to it all, but Ed Witten is among them. Juan Maldacena, Juan Maldacena, for example, I believe is responsible for realizing that what was a bunch of theories is actually one big theory. So he unified a disparate field. And if you look back, you can talk about people like John Schwarz or Michael Green, who helped build string theory from its foundations.
 
 [02:04:48] Art Bell:  
 So, do you believe that there could be an equation, perhaps no longer than your thumb, that could end up unifying everything, explaining virtually everything?

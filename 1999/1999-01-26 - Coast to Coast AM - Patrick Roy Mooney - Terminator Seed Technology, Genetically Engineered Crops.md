@@ -1824,7 +1824,19 @@ I see.
 I had hoped to get into your guest. I think maybe he was too gracious to bring that up.
 
 [02:19:14] Art Bell:  
-Well, he's a Canadian. Canadians are very gracious. They're very calm. Oh yeah. They carry big messages sometimes, like Pat has. I mean, this is a monstrous thing, and it's enough to cause me to start screaming and yelling from rooftops. But you know, Canadians are calm, and so they deliver their bombshells very calmly.
+Well, he's a Canadian.
+
+[02:19:15] Caller 18 (Annie):  
+Mm-hmm.
+
+[02:19:15] Art Bell:  
+Canadians are very gracious. They're very calm.
+
+[02:19:18] Caller 18 (Annie):  
+Oh yeah.
+
+[02:19:18] Art Bell:  
+They carry big messages sometimes, like Pat has. I mean, this is a monstrous thing, and it's enough to cause me to start screaming and yelling from rooftops. But you know, Canadians are calm, and so they deliver their bombshells very calmly.
 
 [02:19:32] Caller 18 (Annie):  
 Well, I don't know which is worse: the seed, the fact that they never thought it through, or 5% royalty for the USDA in conjunction with Monsanto. But I mean, hey, we don't need to eat, do we?

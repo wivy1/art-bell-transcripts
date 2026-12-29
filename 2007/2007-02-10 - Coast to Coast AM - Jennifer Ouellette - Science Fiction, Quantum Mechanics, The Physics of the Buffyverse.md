@@ -1951,7 +1951,13 @@ Well, I think the problem there is that people seem to feel that you know in ord
 All right, Delhi in Michigan. You're on the air with Jennifer. Hi,
 
 [02:22:33] Caller 16 (Delhi):  
-Hello. Yes, it is Delhi from Michigan calling. Hi, Art, and hi, Jennifer. Thanks for taking my call. It's a real privilege to be able to talk to you. I wanted to know, Jennifer, if you're familiar with Dr. Nick Begich and or his recent book, Controlled Mind.
+Hello. Yes, it is Delhi from Michigan calling. Hi, Art, and hi, Jennifer.
+
+[02:22:37] Jennifer Ouellette:  
+Hi.
+
+[02:22:38] Caller 16 (Delhi):  
+Ah, thanks for taking my call. It's a real privilege to be able to talk to you. I wanted to know, Jennifer, if you're familiar with Dr. Nick Begich and or his recent book, Controlled Mind.
 
 [02:22:51] Jennifer Ouellette:  
 No, no, I can't say I am.

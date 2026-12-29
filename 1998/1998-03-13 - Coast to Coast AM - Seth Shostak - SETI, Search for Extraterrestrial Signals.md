@@ -1778,7 +1778,7 @@ Okay, I'll check that out. I do recall when the BBC sent a camera crew with some
 Really.
 
 [02:03:29] Seth Shostak:  
-Yeah, but I mean, you might want to consider this. Just imagine this scenario on some planet, you know, 100 light years from here, in their parliament where the guys are considering a motion on the floor to spend 100 zillion galactic cruzeiros to know, this way, and so you know, so what's this motion again? We're going to send a spacecraft at an enormous cost to this distant planet. When we get there, we're going to have our crew carve patterns in their wheat. Now, everybody in favor of this idea, raise your hand. It seems pretty far fetched to me.
+Yeah, but I mean, you might want to consider this. Just imagine this scenario on some planet, you know, 100 light years from here, in their parliament where the guys are considering a motion on the floor to spend 100 zillion galactic cruzeiros to- to spen- send a spacecraft, you know, this way, and so you know, so what's this motion again? We're going to send a spacecraft at an enormous cost to this distant planet. When we get there, we're going to have our crew carve patterns in their wheat. Now, everybody in favor of this idea, raise your hand. It seems pretty far fetched to me.
 
 [02:04:03] Art Bell:  
 I know, I know it does. But is it not at least possible that we're dealing with a natural phenomena of some sort, magnetic anomaly, some sort of freak weather condition?
@@ -2228,9 +2228,15 @@ Yes, the John Hurt character.
 Yeah. Do you have anybody like that that you don't name?
 
 [02:36:24] Seth Shostak:  
-No, we don't. We don't. That's the ultimate sugar daddy, indeed. And if there's somebody listening tonight who would like to be the John Hurt character, the address is.
+No, we don't. We don't. That's the ultimate sugar daddy, indeed. And if there's somebody listening tonight who would like to be the John Hurt character-
 
 [02:36:33] Art Bell:  
+The address is-
+
+[02:36:34] Seth Shostak:  
+Exactly.
+
+[02:36:36] Art Bell:  
 And yeah, let me give it again. The address is the SETI Institute at 2035 Landings Drive, as in whatever kind of landing you might imagine, Mountain View, California, zip code 94043. And my guest has a book, and if you've been intrigued tonight, you're certainly going to want to read his book. It's available nationwide. If it isn't demanded, it's called "Sharing the Universe." Sharing the Universe. It's Berkeley Hills Books, and that should do it for you. If you go into a bookstore, if they don't have it, they can get it. East of the Rockies, you're on the air with Seth and Art.
 
 [02:37:13] Caller 12 (Dave):  

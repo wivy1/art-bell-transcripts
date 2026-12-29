@@ -465,7 +465,7 @@ I'll put it that way.
 Now.
 
 [00:39:08] Caller 5 (Frank):  
-I am now. Yes.
+I am now. Yes, sir. Yes, sir.
 
 [00:39:09] Art Bell:  
 All right. Now, you swear to God, this is true?
@@ -2256,7 +2256,13 @@ Have you used it yet?
 Not that much. You know, I was kind of disappointed because I thought that the app was going to record voices, and it appears as though it's just sort of like a radar thing to show me the direction of a ghost close by. Am I about right?
 
 [01:58:51] Caller 30 (Sylvia):  
-Yes, that's correct. Yes, sir.
+Yes, that's correct.
+
+[01:58:52] Art Bell:  
+Yeah.
+
+[01:58:52] Caller 30 (Sylvia):  
+Yes, sir.
 
 [01:58:53] Art Bell:  
 I was little disappointed.

@@ -425,7 +425,13 @@ Yeah, cools down immediately.
 Oh, I see. So it's got a very fast cooling.
 
 [00:17:06] Bob White:  
-Yes. And I run the back of my hand over this thing, and I didn't feel any heat. It was no longer glowing. But I just dropped the glove on top of it in case it was hot, I could drop it.
+Yes. And I run the back of my hand over this thing, and I didn't feel any heat. It was no longer glowing.
+
+[00:17:12] Art Bell:  
+Uh huh.
+
+[00:17:12] Bob White:  
+But I just dropped the glove on top of it in case it was hot, I could drop it.
 
 [00:17:16] Art Bell:  
 Uh huh.
@@ -2690,7 +2696,13 @@ Madman Marcum is gone. He's never reappeared.
 Maybe they figured out the secret and they moved, and there in another what Feynman calls another history.
 
 [02:48:09] Art Bell:  
-Well, it's at least one of the things that you have to consider. Bearing in mind they were talking about time travel, and now they're not here any longer. That seems like a lot. Anyway, look, we're very short on time. Wildcard line, you're on the air with David Sereda. Hello. Hello. Yes. Hello.
+Well, it's at least one of the things that you have to consider. Bearing in mind they were talking about time travel, and now they're not here any longer. That seems like a lot. Anyway, look, we're very short on time. Wildcard line, you're on the air with David Sereda. Hello.
+
+[02:48:26] Caller 5:  
+Hello.
+
+[02:48:26] Art Bell:  
+Hel- Yes. Hello.
 
 [02:48:28] Caller 5:  
 Yes. I've got a question for David.

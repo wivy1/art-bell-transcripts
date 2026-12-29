@@ -1507,7 +1507,7 @@ Fascinated by ham and vacuum tube technology. Love the stuff. I'm a surplus nut.
 Are you? Yeah, I can tell from the video when all your equipment was there that we do have a video showing your lab. It's kind of a dark video.
 
 [01:11:52] John Hutchison:  
-Yeah,
+Yeah. Okay.
 
 [01:11:52] Art Bell:  
 But you can see just rows and rows and rows and rows and rows of what looks like military surplus gear.
@@ -2143,7 +2143,16 @@ All right.
 I love people.
 
 [01:36:28] Art Bell:  
-First-time caller line. You're on the air with John Hutchison. Hi. Hi. I can barely hear you, sir. Can you hear me?
+First-time caller line. You're on the air with John Hutchison. Hi.
+
+[01:36:33] Caller 9:  
+Hi.
+
+[01:36:34] Art Bell:  
+I can barely hear you, sir.
+
+[01:36:35] Caller 9:  
+Art, can you hear me?
 
 [01:36:37] Art Bell:  
 Just yes.
@@ -2368,7 +2377,13 @@ Hello.
 Hello.
 
 [01:47:46] Caller 12 (Richard):  
-Hello. Art?
+Hello.
+
+[01:47:46] Art Bell:  
+Hello.
+
+[01:47:47] Caller 12 (Richard):  
+Art?
 
 [01:47:47] Art Bell:  
 Yes.

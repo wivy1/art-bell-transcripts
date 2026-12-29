@@ -1798,7 +1798,19 @@ I know. So I've concluded that apparently someone somewhere wants me to do what 
 I'm not exactly surprised by that. I'm really not, and that that's the only logical answer. Otherwise, we would be talking about Robert O. Dean. You know, who unfortunately had a heart attack, deceased. Yeah, that's right. So that's exactly. Just the late Robert O. Dean. That's right. All right, first-time caller line. You're on the air with the current Robert O. Dean.
 
 [01:39:10] Caller 2:  
-Hello. Yes. All right. Glad to be on the air. Yes, sir. Now, first of all, I'd like him to ask. I also was in the government, and I was wondering if he also believes that the government is just a contractor for the exclusive businessmen of the world. In other words, the richest men of the world use the government just as a contractor to get things done that they want. And does he believe that?
+Hello.
+
+[01:39:11] Art Bell:  
+Yes.
+
+[01:39:12] Caller 2:  
+All right. Glad to be on the air.
+
+[01:39:14] Art Bell:  
+Yes, sir.
+
+[01:39:14] Caller 2:  
+Now, first of all, I'd like him to ask. I also was in the government, and I was wondering if he also believes that the government is just a contractor for the exclusive businessmen of the world. In other words, the richest men of the world use the government just as a contractor to get things done that they want. And does he believe that?
 
 [01:39:34] Robert O. Dean:  
 Well, you've got a point. I won't tell you that I believe that, but my question is, who are the hell are we talking about when we talk about the government? I used to think it was Congress, the president, the House of Representatives, Senate. You know, I was taught years ago in school that we have three basic branches of government: the judicial, the legislative, and the executive. But we seem to be talking about something else, and I, that's the problem that I am angry about. When we talk about government, who in the hell are we talking about? Your point is well made. Who is making these decisions? Who's sitting at the top of this pyramid? That, that's the thing the Joint Chiefs, I think, are troubled about. That's what some of the major senators, like the chairman of the Appropriations Committee, is troubled about. We can't seem to get a handle on who these guys are. I know this: that it is indeed a multi-agency, multinational thing. But your idea about the big businesses and the banks of the world controlling it, I hope you're wrong.
@@ -2228,10 +2240,10 @@ Well, what I mean is, though, if you really are going to, on your demise, have a
 Well, let me tell you something. Just from the comment you just made, some of it's going to go to you. I can arrange that tomorrow.
 
 [02:04:31] Art Bell:  
-Oh, really? Oh, really?
+Oh, really?
 
-[02:04:35] Robert O. Dean:  
-How are you going to deal with that, old buddy?
+[02:04:33] Robert O. Dean:  
+Oh, really, yes. How are you going to deal with that, old buddy?
 
 [02:04:37] Art Bell:  
 Well, you'll find out. I don't know. We'll see. He's going to jail.

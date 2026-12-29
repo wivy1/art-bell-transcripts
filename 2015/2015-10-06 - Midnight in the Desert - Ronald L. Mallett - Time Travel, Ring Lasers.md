@@ -270,7 +270,13 @@ Pretty much the same.
 Really? Well, okay.
 
 [00:45:21] Ronald L. Mallett:  
-Yeah, I mean, you know, really. I mean, the thing is, is that there's a probability that when you calculate, and it depends on what it is that you're talking about, the probability of, yeah, something strange could happen, but the probability of it is so low that they're not even thinking about it. Really, I mean, they're what they're hoping is that when they get the experiments, you know, seriously going again. That they might see evidence for these strings or these, you know, counterpart particles, these supersymmetric particles. I mean, that's what they're really, you know, interested in, and they're hoping that they'll be able to get the money and continue to have the money. It costs about $1 billion a year to keep running that thing.
+Yeah, I mean, you know, really. I mean, the thing is, is that there's a probability that when you calculate, and it depends on what it is that you're talking about, the probability of, yeah, something strange could happen, but the probability of it is so low
+
+[00:45:38] Art Bell:  
+Uh-huh.
+
+[00:45:38] Ronald L. Mallett:  
+that they're not even thinking about it. Really, I mean, they're what they're hoping is that when they get the experiments, you know, seriously going again. That they might see evidence for these strings or these, you know, counterpart particles, these supersymmetric particles. I mean, that's what they're really, you know, interested in, and they're hoping that they'll be able to get the money and continue to have the money. It costs about $1 billion a year to keep running that thing.
 
 [00:46:06] Art Bell:  
 Oh yeah. Well, you know, when scientists have a choice to either push a button or not push a button.

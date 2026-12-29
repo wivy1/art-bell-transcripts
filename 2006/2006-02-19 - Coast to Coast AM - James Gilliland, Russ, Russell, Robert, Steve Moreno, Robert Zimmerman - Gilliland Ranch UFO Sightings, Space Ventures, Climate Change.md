@@ -1201,7 +1201,13 @@ I'm giving you some of it. I mean, Hubble itself is such an important telescope.
 Yes.
 
 [01:34:34] Robert Zimmerman:  
-And the story behind it is worth telling, including the story behind last year's the decision 2 years ago by Sean O'Keefe to cancel the servicing mission and how that decision was made, and then following up later on. These are stories that should be told. There's a lot of things that happened that made Hubble happen that is worth that people should know about because it's once again it's so important. It's you know I was mentioning the really cosmological discovery that is really significant that scientists point, but to me that wasn't the most that culturally that is not necessarily the most important thing. It's much similar to the Apollo 8 mission. Those first sharp images of stars exploding and planetary nebulae and the disks around stars. That more than anything else changed our perspective of the universe because we now suddenly could see the universe with clarity. We were the human race was a nearsighted, blind species until Hubble came along, and that is significant. And it just on a very basic level. I'll never forget being at the 1993 American Astronomical Society's meeting in which they unveiled the first sharp pictures after Hubble's repair.
+And the story behind it is worth telling, including the story behind last year's the decision 2 years ago by Sean O'Keefe to cancel the servicing mission and how that decision was made, and then following up later on. These are stories that should be told. There's a lot of things that happened that made Hubble happen that is worth that people should know about because it's once again it's so important. It's you know I was mentioning the really cosmological discovery that is really significant -
+
+[01:35:10] Art Bell:  
+Oh yeah.
+
+[01:35:10] Robert Zimmerman:  
+- that scientists point, but to me that wasn't the most that culturally that is not necessarily the most important thing. It's much similar to the Apollo 8 mission. Those first sharp images of stars exploding and planetary nebulae and the disks around stars. That more than anything else changed our perspective of the universe because we now suddenly could see the universe with clarity. We were the human race was a nearsighted, blind species until Hubble came along, and that is significant. And it just on a very basic level. I'll never forget being at the 1993 American Astronomical Society's meeting in which they unveiled the first sharp pictures after Hubble's repair.
 
 [01:35:58] Art Bell:  
 Yes.
@@ -1510,7 +1516,13 @@ No, I think that clueless is a reasonable word in this situation, Robert.
 You know, I'll bring it. There's a political component to this, of course, because the reason a lot of that rebuilding is going on is because billions of federal dollars have been pumped in, and they've been pumped in because there's been a political demand that how dare you abandon these poor people? In fact, there's been a demand if you do abandon them, you're a racist. And so they've dumped they want to dump billions of dollars in there and do it immediately without any thought. And that's where you get the cluelessness aspect. You know, they're playing games, political games, rather than looking at the situation honestly and dealing with it in a thoughtful manner. And so, you know, I'm I agree with the caller 100%. I mean, we first have to fix the problem before we start rebuilding everything there.
 
 [01:59:13] Art Bell:  
-Well, they're not fixing the problem. I mean, they're not.
+Well, they're not -
+
+[01:59:16] Robert Zimmerman:  
+Sorry.
+
+[01:59:16] Art Bell:  
+- fixing the problem. I mean, they're not fixing the problem.
 
 [01:59:18] Robert Zimmerman:  
 Oh yeah, you know. But it is once again we turn once again this problem occurred and the immediate response is let's have the federal government, Congress, dump lots of money in and save the day. And the truth is, it's not the federal government's job.

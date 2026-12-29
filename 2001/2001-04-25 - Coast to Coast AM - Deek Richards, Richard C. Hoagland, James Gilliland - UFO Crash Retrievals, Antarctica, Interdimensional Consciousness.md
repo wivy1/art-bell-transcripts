@@ -605,10 +605,10 @@ And I just- I had to repeat my name over and over and over again. I had to help 
 Did he punch you?
 
 [00:27:36] Deek Richards:  
-Yeah, he did. Yeah.
+Yeah, he did.
 
 [00:27:36] Art Bell:  
-I remember. All right. So anyway, you guys, do you know what you're dealing with? I mean, obviously these are not humans. It's a spaceship or something.
+Yeah. I remember. All right. So anyway, you guys, do you know what you're dealing with? I mean, obviously these are not humans. It's a spaceship or something.
 
 [00:27:49] Deek Richards:  
 I want to say that the official news release was an F-4 aircraft, and I can tell you right now this was not an F-4 aircraft.
@@ -1505,7 +1505,13 @@ Just before the turn of 2001.
 Right. Gotcha.
 
 [00:59:32] Richard C. Hoagland:  
-So it's a couple, three months ago. Okay. Which is kind of the wind-up of summer down there. You know, the summer-fall season ends in February, so this was, you know, coming to a close of another season.
+So it's a couple, three months ago.
+
+[00:59:34] Art Bell:  
+Okay.
+
+[00:59:35] Richard C. Hoagland:  
+Which is kind of the wind-up of summer down there. You know, the summer-fall season ends in February, so this was, you know, coming to a close of another season.
 
 [00:59:42] Art Bell:  
 How does a rumor- I mean, I guess it's silly to ask this question because you never know how rumors get started. But I mean, this is a big one of a- of UFO that's going to land right here in the Antarctic.
@@ -1949,10 +1955,10 @@ A broken leg.
 Now bear in mind, anything like this would be cured on the spot. You wouldn't come back.
 
 [01:24:52] Richard C. Hoagland:  
-Independent television last night, New Zealand time, interviewed one of the four. They found one of the four.
+Independent television last night, New Zealand time, interviewed one of the four. They found one of the four, all right?
 
 [01:24:57] Art Bell:  
-All right. Right.
+Right.
 
 [01:24:58] Richard C. Hoagland:  
 And interviewed him in a hospital bed, in that hospital.
@@ -3401,10 +3407,10 @@ Well, I'm the one who threw in meat. He said primarily they're vegans, but a lit
 Would that explain the cattle mutilations then?
 
 [02:43:24] Art Bell:  
-Oh, now that's a good question. Cattle mutilations and crop circles are both good questions. Maybe James has some insight into those.
+Oh, now that's a good question. Cattle mutilations and crop circles are both good questions. Maybe James has some insight into those. Sure.
 
-[02:43:31] James Gilliland:  
-Sure. Yeah, I do. It seems that goes into, you know, a gray area, no pun intended, because there are lower-level contacts, you might say, and when you start talking about the grays, which are the little guys with the black eyes that most people hear about and talk about, that's where you have the cattle mutilation things going on and things of that nature, and some of the gray contacts seem to be benevolent and they don't have a problem with them, and some of them seem to be malevolent. So it looks as though that they're- they were doing a lot of experimentation with cattle because cattle are at the top of the food chain, and they can really check out the environment through the animals higher up on the food chain, as far as, you know, all the contaminants and pollution.
+[02:43:32] James Gilliland:  
+Yeah, I do. It seems that that goes into, you know, a gray area, no pun intended, because there are lower-level contacts, you might say, and when you start talking about the grays, which are the little guys with the black eyes that most people hear about and talk about, that's where you have the cattle mutilation things going on and things of that nature, and some of the gray contacts seem to be benevolent and they don't have a problem with them, and some of them seem to be malevolent. So it looks as though that they're- they were doing a lot of experimentation with cattle because cattle are at the top of the food chain, and they can really check out the environment through the animals higher up on the food chain, as far as, you know, all the contaminants and pollution.
 
 [02:44:24] Art Bell:  
 Well, if that is what they're checking on, it's no wonder they're concerned. Caller?

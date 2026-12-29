@@ -785,10 +785,22 @@ Oh yes.
 And you know they take maybe 10 minutes or something to go across the sky.
 
 [01:15:01] Art Bell:  
-Oh, you're talking about polar orbiters, that kind of thing. Sure. But what about the ones that are virtually stationary?
+Oh, you're talking about polar orbiters, that kind of thing.
+
+[01:15:05] Seth Shostak:  
+Sure.
+
+[01:15:05] Art Bell:  
+But what about the ones that are virtually stationary?
 
 [01:15:08] Seth Shostak:  
-Well, there are geosynchronous satellites. Yes. We don't actually have much trouble with those because they're all over the equator. It's pretty obvious where they are, right? You can't have one of those sort of not over the equator. That's where you get this geosynchronous orbit.
+Well, there are geosynchronous satellites.
+
+[01:15:10] Art Bell:  
+Yes. Yeah.
+
+[01:15:11] Seth Shostak:  
+We don't actually have much trouble with those because they're all over the equator. It's pretty obvious where they are, right? You can't have one of those sort of not over the equator. That's where you get this geosynchronous orbit.
 
 [01:15:21] Art Bell:  
 Right.

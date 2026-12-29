@@ -1058,10 +1058,13 @@ Okay. Let's go to Sean on Skype. Hi.
 Hi, Art.
 
 [01:21:43] Art Bell:  
-You don't sound like a Sean.
+You don't sound like a Sean. Well, could be.
 
-[01:21:44] Caller 3 (Sean):  
-Well, be different kind of Sean.
+[01:21:46] Gillian Holloway:  
+Different kind of Sean.
+
+[01:21:46] Caller 3 (Sean):  
+I get that a lot.
 
 [01:21:47] Gillian Holloway:  
 Hi, Sean.
@@ -1103,7 +1106,7 @@ Well, that's kind of my question.
 Oh.
 
 [01:22:18] Caller 3 (Sean):  
-Because now I listen to NPR, and I know it starts at like four in the morning, and then it repeats at seven in the morning. And so when I wake up and I kind of I'm listening to the radio, I'm like, oh, I can tell that that story got into my dreams. So I guess my question is: is that a good idea to do, or is that maybe taking up space where I should not have that input coming in?
+Because now I listen to NPR, and I know it starts at like four in the morning, and then it repeats at seven in the morning. And so when I wake up and I kind of I'm listening to the radio, I'm like, oh, I can tell that that story got into my dreams. So I guess my question is: is that a good idea to do, or is that maybe taking up space where I should not have that input coming in? If that makes sense.
 
 [01:22:52] Gillian Holloway:  
 No, I don't think it's a bad idea. You know, you want to be deliberate about it, though, and be selective about what you know, what input you have. So NPR might be a good choice. You don't want something too catastrophic putting into your dreams. You're going to dream around the material that's being played, and if you were listening to music, the music would be in your dreams. So, whatever the input is, you're going to dream around it and include it. It gets incorporated. So just keep that in mind. You're still working through your own personal material, even though stimulation is getting incorporated into the plot.
@@ -1217,10 +1220,10 @@ Good night. Thanks for calling.
 All right, that was from Australia, by the way.
 
 [01:27:10] Gillian Holloway:  
-Great,
+Great, I love it.
 
 [01:27:11] Art Bell:  
-I love it. The accent. Let's go to you. Never know, Lynchburg, Virginia, I believe. Hello, Lynchburg.
+If you couldn't tell, the accent. Let's go to - you never know - Lynchburg, Virginia, I believe. Hello, Lynchburg.
 
 [01:27:20] Caller 5:  
 Yeah. Hello.

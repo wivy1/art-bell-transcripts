@@ -71,7 +71,7 @@ Well, yeah, everybody.
 Yeah.
 
 [00:17:34] Caller 2 (Tony):  
-Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that feels good. She and everybody else that saw that UFO. It just came to mind to me that there are many accounts of mile-wide triangular chevron-shaped UFOs. One of which was in Hudson Valley, New York, and appeared over several different. Time throughout the mid '80s, and it was reported to be the same width and virtual size of the Phoenix Triangle as well as the Belgium triangles. Oh yes, you remember about those?
+Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that feels good. She and everybody else that saw that UFO. It just came to mind to me that there are many accounts of mile-wide triangular chevron-shaped UFOs. One of which was in Hudson Valley, New York, and appeared over several different parameters of time throughout the mid '80s, and it was reported to be the same width and virtual size of the Phoenix Triangle as well as the Belgium triangles. Oh yes, you remember about those?
 
 [00:18:17] Art Bell:  
 Yes, and the one I saw, Tony. Don't forget that one. Yeah. Where are we going? There are triangles. Yes.
@@ -2971,7 +2971,7 @@ If you came by train, then you would have come in about a mile west of where I'm
 I had the feeling when I was in China and I went on further on up that I was being watched all the time, and I wonder if you've had any of that feeling, or maybe you've settled down a little more and you don't feel that. What do you think?
 
 [02:55:29] Caller 36 (Betty Story):  
-Well, the only feeling that I have is because I happen to be a redhead, and I'm very light-complexeded, and that is the reason I'm watched by all the people. It gets a matter of curiosity. I feel absolutely no threat as far as government or I don't feel that I'm being watched by any government people or anything of that kind. No, I feel perfectly safe here. I have no problem.
+Well, the only feeling that I have is because I happen to be a redhead, and I'm very light-complexeded, and that is the reason I'm watched by all the people. It gets a matter of curiosity. I feel absolutely no threat as far as government or I don't feel that I'm being watched by any government people or anything of that kind. No, I feel perfectly safe here. I have no problem with it.
 
 [02:55:54] Art Bell:  
 You're quite right, and as you go further in, and I presume you have been from time to time, you can go to towns where they have not seen Westerners, and they are so curious. People will literally come rushing out of shops and stores just to stare at you.

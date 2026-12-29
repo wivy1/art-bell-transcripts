@@ -1001,7 +1001,7 @@ I think that we have to be respectful to the animal kingdom. I listen. I don't c
 All right.
 
 [01:04:08] James Van Praagh:  
-Talking with Oprah Winfrey is ridiculous. I just think this is so ridiculous in so many ways.
+The whole thing with Oprah Winfrey is ridiculous. I just think this is so ridiculous in so many ways.
 
 [01:04:13] Art Bell:  
 You think she's going to prevail?

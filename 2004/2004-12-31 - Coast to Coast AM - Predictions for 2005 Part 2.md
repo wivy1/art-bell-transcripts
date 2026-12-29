@@ -1331,7 +1331,7 @@ Hello. Yes, this is David from Connecticut.
 Hi, David.
 
 [01:15:41] Caller 19 (David):  
-Here. I see something happening with Yosemite, it's going to start acting up. I see more of a sort of a poisonous gas out, outcropping, like a coming up.
+New Year. I see something happening with Yosemite, it's going to start acting up. I see more of a sort of a poisonous gas out, outcropping, like a coming up.
 
 [01:15:54] Art Bell:  
 Okay, a gas, a possibly poisonous gas emission at Yosemite, something like that.
@@ -1712,7 +1712,13 @@ I'm doing all right, sir. Where are you?
 I'm in just south of Atlanta, Georgia. I'm listening to you on 640 WGST.
 
 [01:31:24] Art Bell:  
-Yes, sir. Yes, sir. And no doubt you have a prediction which you're going to send through that cell phone you're using, right?
+Yes, sir.
+
+[01:31:24] Caller 24:  
+AM.
+
+[01:31:25] Art Bell:  
+Yes, sir. And no doubt you have a prediction which you're going to send through that cell phone you're using, right?
 
 [01:31:31] Caller 24:  
 Yes, sir, I am, and it is a cell phone.
@@ -2798,7 +2804,13 @@ So He's been preparing me to prepare all of the Christians to have their garment
 That's an awful. That's quite a charge on you.
 
 [02:25:51] Caller 43:  
-Tell me about it. Yeah, I know how David felt and the other kings of the past.
+Tell me about it.
+
+[02:25:52] Art Bell:  
+Yeah.
+
+[02:25:53] Caller 43:  
+I know how David felt and the other kings of the past.
 
 [02:25:58] Art Bell:  
 So you're a king.

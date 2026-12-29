@@ -296,10 +296,10 @@ Ouija boards,
 Absolutely.
 
 [00:24:06] Art Bell:  
-Abuse, sexual molestation, incest,
+Abuse, sexual molestation, incest, addiction, drugs.
 
 [00:24:09] Bob Larson:  
-Addiction, drugs. Form of possession in our culture is through sexual violation, because it destroys what I call the spiritual immunology of an individual's natural protective systems. I believe God grants each of us in this life a sense of well-being and character that doesn't want true evil. We come into this world with a fear of evil, but what happens is that when we're violated, we are so decimated in the strength of the character and integrity of value and worth, we become an easy target for evil. So, a high percentage of the people we deal with have been incested, molested, horribly violated, particularly as small children.
+The biggest form of possession in our culture is through sexual violation, because it destroys what I call the spiritual immunology of an individual's natural protective systems. I believe God grants each of us in this life a sense of well-being and character that doesn't want true evil. We come into this world with a fear of evil, but what happens is that when we're violated, we are so decimated in the strength of the character and integrity of value and worth, we become an easy target for evil. So, a high percentage of the people we deal with have been incested, molested, horribly violated, particularly as small children.
 
 [00:25:05] Art Bell:  
 Father Martin said to me frequently that there is a very large body of people walking in our population who are what he called perfectly possessed, and by that he meant he said I know them when I pass them on the street; they have in effect made their deal with the devil, and frequently they are successful people. They are politically powerful people. They're very well-to-do people, and they are in fact perfectly possessed. They just made some kind of compact at some point with the dark side, and they're doing well here, but may not do so well ultimately.
@@ -1610,7 +1610,7 @@ A good what?
 Yeah, a coronal discharge to kill off all the viruses and the
 
 [02:14:20] Art Bell:  
-Yeah. But the trouble with a good coronal discharge of the magnitude you're talking about is, it would erase everything, big and small. In fact, I'm told that the proper size could actually sterilize a planet. Sterilize, nothing left, no crawling things, no little bugs, no cockroaches, nothing.
+Yeah. But the trouble with a good coronal discharge of the magnitude you're talking about is, it would- it would erase everything, big and small. In fact, I'm told that the proper size could actually sterilize a planet. Sterilize, nothing left, no crawling things, no little bugs, no cockroaches, nothing.
 
 [02:14:42] Caller 6 (John):  
 Well, that sounds like one sure way of fixing things around here.
@@ -1664,10 +1664,10 @@ Good morning.
 I'm listening to you from KENI in Anchorage, Alaska.
 
 [02:16:41] Art Bell:  
-Anchorage, Alaska. Yes.
+Anchorage, Alaska. Yes. Yes, ma'am.
 
 [02:16:42] Caller 8:  
-Yes. I didn't realize that you were off the air for a while. I know Chuck Harder went off for a while, but I do have For the People newsletters from him occasionally.
+And I didn't realize that you were off the air for a while. I know Chuck Harder went off for a while, but I do have For the People newsletters from him occasionally.
 
 [02:16:54] Art Bell:  
 Yes, I was off for a while.

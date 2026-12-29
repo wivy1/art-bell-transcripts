@@ -41,7 +41,7 @@ No, I'm on the handset. Is it? Is it working? Okay.
 It is. You just must be in a slightly echoey room.
 
 [00:07:37] Charles Maxwell:  
-I am, unfortunately. Yes, I'm in a very rectangular stone room, so you're going to get a bit of an echo.
+I am, unfortunately. Yes, I'm in a very rectangular stone room, so you're going to get a bit of an echo, I'm afraid.
 
 [00:07:43] Art Bell:  
 Okay. All right. I'll live with it. All right. So the first question here is: What is a crop circle? And I don't, you know, I don't want to ask that because I kind of know what one is, and I think most of my audience knows what crop circles are, unless you have a definition that goes beyond the norm.

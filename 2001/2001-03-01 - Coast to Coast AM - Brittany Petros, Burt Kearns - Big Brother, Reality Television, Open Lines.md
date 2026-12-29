@@ -1699,10 +1699,10 @@ Right.
 That's anyway what the story was. She was a housewife who was just decided to expose herself in more ways than one on the internet. Now, here's a question for you, Burt. How far are we from the time when television may be co-opted by the internet? I mean, there are obviously things. There are no rules on the internet. You can literally show anything. So a version of Big Brother that would be done on the internet, would be pretty wild stuff.
 
 [01:43:34] Burt Kearns:  
-Well, I think that we are already there. As soon as we have that technology where we can flip through the URLs the same way we flip through TV channels, that's the day that television has been co-opted by the internet. Right now, I have a website called `tabloidbaby.com`, which really is the only tabloid television magazine show that's out there, and it's on the internet. And we're developing it on the internet. We're you know posting stories every day, and columns, and opinion, and video, streaming video, the same way we would do it when we were doing a tabloid television show. Only now there's no one telling us you can't do that. Yeah.
+Well, I think that we are already there. As soon as we have that technology where we can flip through the URLs the same way we flip through TV channels, that's the day that television has been co-opted by the internet. Right now, I have a website called `tabloidbaby.com`, which really is the only tabloid television magazine show that's out there, and it's on the internet. And we're developing it on the internet. We're you know posting stories every day, and columns, and opinion, and video, streaming video, the same way we would do it when we were doing a tabloid television show. Only now there's no one telling us you can't do that.
 
-[01:44:16] Art Bell:  
-Well, you know, a lot of people who have dial-up accounts don't know, but if you get high-speed internet, really high-speed internet, and there's more and more of that available in cities and now even in the country by satellite, you can get a stream that is so good that it's virtually television.
+[01:44:15] Art Bell:  
+Yeah. Well, you know, a lot of people who have dial-up accounts don't know, but if you get high-speed internet, really high-speed internet, and there's more and more of that available in cities and now even in the country by satellite, you can get a stream that is so good that it's virtually television.
 
 [01:44:34] Burt Kearns:  
 It is.
@@ -2419,7 +2419,16 @@ Oh no!
 Oh yeah!
 
 [02:21:54] Caller 10 (Scott):  
-I swear, I saw it. Yeah, and they actually confront them right there on camera and everything.
+I swear, I saw it.
+
+[02:21:56] Art Bell:  
+Oh no!
+
+[02:21:57] Burt Kearns:  
+Oh yeah!
+
+[02:21:58] Caller 10 (Scott):  
+Yeah, and they actually confront them right there on camera and everything.
 
 [02:22:01] Art Bell:  
 Oh my God!
@@ -3519,7 +3528,13 @@ On one of the wards or something.
 Yes. Did you remember a guy that committed suicide by running in front of a train?
 
 [03:14:45] Art Bell:  
-No. Okay, I don't.
+No.
+
+[03:14:46] Caller 25:  
+Okay.
+
+[03:14:46] Art Bell:  
+No, I don't.
 
 [03:14:47] Caller 25:  
 That might have been after you left, but I saw his ghost there, and he was an X-ray tech, and I saw his ghost in pulling in the X-ray room there, or the after they shut down the night call on X-ray.
@@ -3594,7 +3609,13 @@ Or whatever happens. Okay.
 Appreciate the call, sir. And is it part of The Quickening? Oh, sure, is the weather, the earthquakes, the social behavior, the financial markets. Yeah, it's all tied together. It's all human activity, and it's all part of it. West of the Rockies, you're on the air. Hello.
 
 [03:18:09] Caller 27:  
-Hello, hi. Yes. Yeah, you were talking about that truck driver earlier. Salt Lake City taking some pictures.
+Hello, Art.
+
+[03:18:09] Art Bell:  
+Yes.
+
+[03:18:10] Caller 27:  
+Yeah, you were talking about that truck driver earlier in Salt Lake City taking them pictures?
 
 [03:18:15] Art Bell:  
 Yes, he took photographs. Have you seen them?

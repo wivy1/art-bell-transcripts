@@ -3059,22 +3059,34 @@ Yeah, basically, whatever you want.
 Well, I mean, to listen to most people, you would imagine you arrive there naked as a jaybird.
 
 [03:05:43] Caller 23 (David):  
-No, you don't. No. I've had.
+No, you don't.
+
+[03:05:43] Art Bell:  
+No?
+
+[03:05:44] Caller 23 (David):  
+I've had-
 
 [03:05:45] Art Bell:  
-Why would you need clothing in heaven, or the other, the afterlife? Why would you need?
+Why would you need clothing in heaven, or the other, the afterlife? Why would you need clothing?
 
 [03:05:50] Caller 23 (David):  
-It depends on your nature.
+It depends on your nature. It really does depend on your nature.
 
-[03:05:52] Art Bell:  
-It really does depend on your nature. In other words, if you're a modest person, you'd be clothed.
+[03:05:53] Art Bell:  
+In other words, if you're a modest person, you'd be clothed.
 
 [03:05:55] Caller 23 (David):  
 Yes.
 
 [03:05:56] Art Bell:  
-But if you were a nudist at heart, then you probably arrive naked. And everybody else would be naked.
+But if you were a nudist at heart-
+
+[03:05:59] Caller 23 (David):  
+Then you probably arrive naked.
+
+[03:06:00] Art Bell:  
+And everybody else would be naked.
 
 [03:06:02] Caller 23 (David):  
 Not exactly, because other people's realities here.

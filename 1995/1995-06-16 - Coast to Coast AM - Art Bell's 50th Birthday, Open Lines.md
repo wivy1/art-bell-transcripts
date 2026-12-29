@@ -254,7 +254,13 @@ And it's not look. I want to say this because a lot of people feel I'm attacking
 Wildcard line, you're on the air. Hi.
 
 [00:31:44] Caller 4 (Mike):  
-All right. Yes. Yeah, this is Mike with the new fax, Sanyo.
+Art?
+
+[00:31:45] Art Bell:  
+Yes.
+
+[00:31:46] Caller 4 (Mike):  
+Yeah, this is Mike with the new fax, Sanyo.
 
 [00:31:49] Art Bell:  
 Mike, the fax came through like a million dollars.
@@ -1907,10 +1913,10 @@ Oh, golly.
 Well, except for my son.
 
 [01:57:05] Caller 24:  
-Well, oh, well, I have one that's named after me too. This is the old soul, young mind. And-
+Well, oh, well, I have one that's named after me too. This is the old soul, young mind.
 
 [01:57:10] Art Bell:  
-There still is my dad. I should acknowledge that too. Yes, sir.
+And there still is my dad. I should acknowledge that too. Yes, sir.
 
 [01:57:13] Caller 24:  
 I got one just like that too. Imagine that. Well, happy anniversary of your birth. I just want to remind you that the 50 years is just the chronological order of your husks aging, and has nothing to do with you, which is an eternal being. So think of it that way.

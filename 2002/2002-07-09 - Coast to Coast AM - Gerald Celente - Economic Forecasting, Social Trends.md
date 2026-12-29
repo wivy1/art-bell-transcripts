@@ -485,10 +485,16 @@ Just try to get to your point, sir.
 But the point is, is that there were a lot of things that were said there, and basically, some of those things it specifically says were not actually recorded in any scripture. It says
 
 [00:35:45] Art Bell:  
-Stuff like what? Well, it give me give me an example.
+Stuff like what?
+
+[00:35:46] Caller 9:  
+Well, it, it-
+
+[00:35:47] Art Bell:  
+Give me, give me, give me an example.
 
 [00:35:48] Caller 9:  
-The thing is, there are things that were considered so very sacred that
+That's the point. The thing is, there are things that were considered so very sacred that
 
 [00:35:53] Art Bell:  
 So nobody knows what he said.

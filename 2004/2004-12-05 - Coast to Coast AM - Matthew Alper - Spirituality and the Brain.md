@@ -261,7 +261,7 @@ You want me to kill Matthew Alper? I can't do that.
 No. No.
 
 [00:32:43] Art Bell:  
-Oh no.
+No. Oh no. All right.
 
 [00:32:44] Caller 2 (Stephen):  
 Nothing like this.

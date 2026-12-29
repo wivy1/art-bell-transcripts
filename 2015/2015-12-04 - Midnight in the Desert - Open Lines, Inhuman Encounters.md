@@ -517,10 +517,10 @@ No,
 No?
 
 [00:36:49] Caller 5 (Steve):  
-They told me the medicine that they had me on, which is painkillers, could not cause hallucinations. They had me whisked in for surgery, and those discs were removed that following November.
+They told me the medicine that they had me on, which is painkillers, could not cause hallucinations. They had me whisked in for surgery, and those discs were removed that following November. I didn't even have to have-
 
 [00:37:01] Art Bell:  
-I didn't even have the. Ho ho ho ho ho! So now you're putting the capper on it. You're saying, all right, so the doctor realized the discs did have something to do with your encounter and had them removed.
+Ho ho ho ho ho! So now you're putting the capper on it. You're saying, all right, so the doctor realized the discs did have something to do with your encounter and had them removed.
 
 [00:37:18] Caller 5 (Steve):  
 They took them out and they fused my neck at those two locations. I told the pain management specialist this. It was my spinal surgeon who got the authorization in no time flat for the surgery after I had told them that at pain management.
@@ -2008,7 +2008,7 @@ The point is that he it was a it came back for three consecutive nights. I mean,
 Well, how do you know it was a maybe it was a she and you've had a-
 
 [01:49:07] Caller 20 (Fontaine):  
-No, it felt like a he. All my I'm pretty good at reading stuff, and you have to be to do this stuff. And it was a he. And my impression,
+No, it felt like a he. All my I'm pretty good at reading stuff, and you have to be to do this stuff. And it was a he. And my impression, the point was-
 
 [01:49:17] Art Bell:  
 I would not think less of you if it was a she.

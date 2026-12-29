@@ -530,7 +530,13 @@ Well, you know, I'm not sure that they know what has happened, but I see no reas
 All right, but you think in other words, natural causes.
 
 [00:58:33] Stanton Friedman:  
-I think yeah, natural causes is a strange way to put it if it's a bad transistor, but yeah, I think so. And I think it's utterly nonsensical to suggest that NASA would sabotage the whole program to avoid doing something which wasn't going to be done for many months. It would take three months to circularize the orbit, and they'd do the low resolution photos first, then the high resolution. I'm not saying that NASA doesn't keep secrets. That's not what I'm saying. I'm saying I see no evidence whatsoever that this is one of them. Yeah.
+I think yeah, natural causes is a strange way to put it if it's a bad transistor, but yeah, I think so. And I think it's utterly nonsensical to suggest that NASA would sabotage the whole program to avoid doing something which wasn't going to be done for many months. It would take three months to circularize the orbit, and they'd do the low resolution photos first, then the high resolution. I'm not saying that NASA doesn't keep secrets. That's not what I'm saying. I'm saying I see no evidence whatsoever-
+
+[00:59:05] Art Bell:  
+That this is one of them.
+
+[00:59:07] Stanton Friedman:  
+Yeah.
 
 [00:59:08] Art Bell:  
 All right. One last question. I can't help this since you're a nuclear physicist. The prospect of time travel, Mr. Friedman.

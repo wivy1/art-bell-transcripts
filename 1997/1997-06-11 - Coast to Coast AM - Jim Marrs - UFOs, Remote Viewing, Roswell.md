@@ -293,7 +293,13 @@ Yep.
 Now, what happened at Roswell that made our government people so fearful that they had to threaten children?
 
 [00:38:22] Art Bell:  
-Well, let's think about that. There were a lot of people killed over spying with regard to nuclear technology. If we received a big load of alien technology that we began to go to work on at Roswell, it would have been as big potentially as that. Because of course our military, particularly then, would have considered it as possible weapons development.
+Well, let's think about that. There were a lot of people killed over spying with regard to nuclear technology.
+
+[00:38:31] Jim Marrs:  
+True.
+
+[00:38:32] Art Bell:  
+So if we received a big load of alien technology that we began to go to work on at Roswell, it would have been as big potentially as that. Because of course our military, particularly then, would have considered it as possible weapons development.
 
 [00:38:51] Jim Marrs:  
 Absolutely, and you just hit on the key factor that I point out in my book Alien Agenda. The swiftest, most direct answer to people who say why all the secrecy is simply this: all the documentation shows clearly that the one group most closely in authority over the UFO issue is the U.S. military, and in the military mind, the UFOs represent advanced technology, and in that same military mind, any advanced technology represents potential weaponry. So it's got to be secret. It's got to be kept close to the chest, and they've got to have total control over it. But I think that's another factor. Art, is that I don't think they've ever had total control over this issue, and that's what makes them so fearful. And that's why they have had to have such dreadful secrecy over all this.

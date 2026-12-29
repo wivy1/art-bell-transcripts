@@ -360,7 +360,13 @@ You have hence and since learned not only to deal with the fear that comes with 
 Mm-hmm.
 
 [00:23:37] Art Bell:  
-And when you leave your body, you can literally go anywhere. You could go to the living room, the bathroom,
+And when you leave your body, you can literally go anywhere.
+
+[00:23:43] Albert Taylor:  
+Anywhere.
+
+[00:23:43] Art Bell:  
+You could go to the living room, the bathroom,
 
 [00:23:46] Albert Taylor:  
 Anywhere you can focus your thoughts on.
@@ -2588,7 +2594,13 @@ Right, and it's all on my website also.
 Mm mm mm. All right, excellent. First-time caller line, you're on the air with Doctor Albert Taylor. Good morning.
 
 [02:23:11] Caller 17:  
-Hello. Hello. I have like three quick things here. The first question I have is: When you are in this projection, can you project to a different time, as opposed to like the future or the past, or are you always in the present?
+Hello.
+
+[02:23:12] Art Bell:  
+Hello.
+
+[02:23:12] Caller 17:  
+I have like three quick things here. The first question I have is: When you are in this projection, can you project to a different time, as opposed to like the future or the past, or are you always in the present?
 
 [02:23:28] Albert Taylor:  
 I have done that, but I don't do that anymore. But yes, it is possible, and I have done that.

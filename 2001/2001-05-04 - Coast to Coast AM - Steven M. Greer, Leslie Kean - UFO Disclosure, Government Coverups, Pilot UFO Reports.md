@@ -113,10 +113,16 @@ Whatever that means.
 Yeah, whatever that means. Indeed.
 
 [00:16:30] Leslie Kean:  
-But this was a, you know, a very sophisticated pilot writing this information. So these are the kind of reports that have been collected, and what's really fascinating, Art, is that these pilots have a better view of these objects than anybody. They're right up there in the sky next to them, and they are so highly trained at looking at these things, and they have instruments on their planes, you know, that are often affected. Yes. They are in a unique position to make these observations and provide data.
+But this was a, you know, a very sophisticated pilot writing this information. So these are the kind of reports that have been collected, and what's really fascinating, Art, is that these pilots have a better view of these objects than anybody. They're right up there in the sky next to them, and they are so highly trained at looking at these things, and they have instruments on their planes, you know, that are often affected.
+
+[00:16:53] Art Bell:  
+Yes.
+
+[00:16:54] Leslie Kean:  
+They are in a unique position to make these observations and provide data.
 
 [00:16:57] Art Bell:  
-What about the copilot in that?
+And I take it- what about the copilot in that case?
 
 [00:16:59] Leslie Kean:  
 Well, the other thing about it is there's almost always, probably always, at least two witnesses to these events,
@@ -1763,7 +1769,13 @@ Well, I can understand that after a while, anything will start to become mold. B
 Well, no, it was right up the back of the fridge where I hadn't ventured for a while.
 
 [02:49:38] Art Bell:  
-Oh, oh, oh, yes, oh, yeah. Well, that's very different. Okay, very different indeed. As long- it's not actually inside the fridge.
+Oh.
+
+[02:49:38] Caller 20:  
+Right down the back. It had fallen down the back.
+
+[02:49:39] Art Bell:  
+Oh, oh, yes, oh, yeah. Well, that's very different. Okay, very different indeed. As long- it's not actually inside the fridge.
 
 [02:49:48] Caller 20:  
 Oh, no.

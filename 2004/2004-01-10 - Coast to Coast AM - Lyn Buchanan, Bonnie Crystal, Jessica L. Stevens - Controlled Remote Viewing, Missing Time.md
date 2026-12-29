@@ -491,13 +491,13 @@ That's got to be a little unsettling.
 And I think it was during that same time, and that has been bothering me for years until I heard that show, one of your shows, a couple years ago or a year ago, about discussing about that. About this phenomena.
 
 [00:32:47] Art Bell:  
-Well, it's actually thank you. It's actually a lot deeper than that because of what it would mean. And here is the basic theory that a lot of people, for example, have the memory that Nelson Mandela did not serve his jail time and then get out and go on to lead South Africa, but rather died. And it's not just that's just one example. There are many other examples of seemingly false memories that people have. Now, what could these be? Well, if there is eventually to be time travel, and I believe there will be, if we live, if we survive as a race, to gain the technology, I think we'll be able to travel in time. I really believe that. And so there could be time travelers, and it may well be that if they in some way tamper with the fabric of time, or there's some other anomaly that tampers itself with the you know the fabric of time, then things perhaps do get switched on about as experimentation and tampering occurs, and things occur one way, and then time makes them something else, and so we have these weird little memories, just a possibility. Wildcard line, you're on the air.
+Well, it's actually thank you. It's actually a lot deeper than that because of what it would mean. And here is the basic theory that a lot of people, for example, have the memory that Nelson Mandela did not serve his jail time and then get out and go on to lead South Africa, but rather died. And it's not just that's just one example. There are many other examples of seemingly false memories that people have. Now, what could these be? Well, if there is eventually to be time travel, and I believe there will be, if we live, if we survive as a race, to gain the technology, I think we'll be able to travel in time. I really believe that. And so there could be time travelers, and it may well be that if they in some way tamper with the fabric of time, or there's some other anomaly that tampers itself with the you know the fabric of time, then things perhaps do get switched on about as experimentation and tampering occurs, and things occur one way, and then time makes them something else, and so we have these weird little memories, just a possibility. Wildcard line, you're on the air. Hi.
 
 [00:34:14] Caller 7 (Michael):  
-Hi.
+Hello.
 
 [00:34:15] Art Bell:  
-Hello. Hello.
+Hello.
 
 [00:34:16] Caller 7 (Michael):  
 Yes. That's Michael from Waterbury.
@@ -2252,13 +2252,7 @@ In your favor. Sure, you can do that, and you can walk away a winner.
 And you can bring up sevens.
 
 [02:34:47] Lyn Buchanan:  
-You can influence the randomness to where sevens will come up more often than they would otherwise, at a noticeable amount, so that you can come away a winner. Sure.
-
-[02:35:01] Art Bell:  
-Does that mean you're going to win every hand?
-
-[02:35:02] Lyn Buchanan:  
-No, absolutely.
+You can influence the randomness to where sevens will come up more often than they would otherwise, at a noticeable amount, so that you can come away a winner. Sure. Does that mean you're going to win every hand? No, absolutely-
 
 [02:35:03] Art Bell:  
 Does that mean you're going to win a majority though?

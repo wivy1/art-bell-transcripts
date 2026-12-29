@@ -164,10 +164,16 @@ Well, there are UFOs too. That's unidentified unfoes, unidentified non-flying ob
 Yeah, that's right. All right. Well, what about? Let's take the big one. Mainstream science says that everything began, Robert, when there was this little dot of Matter, which exploded in this Big Bang theory that created everything, and all is flying away from that center explosion. Do you embrace that or argue with it?
 
 [00:18:13] Robert Anton Wilson:  
-Well, it's not a matter of embracing it or arguing with it. It's there are several variations on that. George Gamow had a theory that it expands to a certain point and then contracts down, and then we get another Big Bang and it expands again. It's sort of like an accordion going on and on forever.
+Well, it's not a matter of embracing it or arguing with it. It's there are several variations on that. George Gamow had a theory that it expands to a certain point and then contracts down, and then we get another Big Bang and it expands again. It's sort of like an accordion.
 
-[00:18:32] Art Bell:  
-Yeah. Yes.
+[00:18:31] Art Bell:  
+Rubber band.
+
+[00:18:31] Robert Anton Wilson:  
+Going on and on forever, yeah.
+
+[00:18:33] Art Bell:  
+Yes.
 
 [00:18:33] Robert Anton Wilson:  
 And that's a nice variation. And then there's the superstring theory in which you had a ten-dimensional universe which split into a six-dimensional universe which has been shrinking ever since, on the four-dimensional one we know, which has been expanding ever since. And I think these are all interesting speculations, but they're pretty far from the level of anything we can prove. These, this is more the philosophy of science than actual science itself. I think when you get down to engineering, you're dealing with something real, or the thing falls apart and blows up on you. When you're dealing with cosmology, there's no real way of checking the theories in a strict way. It's just which ones are fashionable at a given time.
@@ -1139,13 +1145,13 @@ Well, I'll tell you, I've read a lot about the P2 conspiracy. I believe that the
 All right, first-time caller line. You're on the air with Robert Anton Wilson. Hi. Hello there. Going once. Going twice. Gone. Wildcard line. You're on the air with Robert Anton Wilson. Hi.
 
 [01:17:59] Caller 15:  
-Hello. Hello there.
+Hello.
 
-[01:18:01] Art Bell:  
-Yes.
+[01:18:00] Art Bell:  
+Hello there.
 
-[01:18:03] Caller 15:  
-Is it possible that
+[01:18:01] Caller 15:  
+Yes, um, is, is it, is it possible that
 
 [01:18:06] Art Bell:  
 Turn your radio off, sir? You're confused. You're listening to your radio. Turn it off.
@@ -3012,10 +3018,10 @@ Not exactly. I'm just telling you that because
 To make me feel better.
 
 [03:16:48] Caller 32 (Jaden):  
-Yeah.
+Yeah. Could say that.
 
-[03:16:50] Art Bell:  
-Say that. All right. Thank you. Ah well, you never know. We're about out of time here. West of the Rockies, you're on the air. Hello.
+[03:16:51] Art Bell:  
+All right. Thank you. Ah well, you never know. We're about out of time here. West of the Rockies, you're on the air. Hello.
 
 [03:17:02] Caller 33:  
 Thank you, Art. I can't hardly believe I made it in.

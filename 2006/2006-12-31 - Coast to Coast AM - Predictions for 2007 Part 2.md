@@ -1970,6 +1970,9 @@ Yes, they would.
 [02:09:33] Art Bell:  
 But it might work.
 
+[02:09:35] Caller 48 (Rob):  
+Mm-hmm.
+
 [02:09:37] Art Bell:  
 I hadn't thought of that, Jeb. Okay, I've got it.
 

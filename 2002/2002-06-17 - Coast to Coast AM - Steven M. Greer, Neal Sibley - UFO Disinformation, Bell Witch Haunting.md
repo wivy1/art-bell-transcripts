@@ -280,7 +280,13 @@ Of course.
 And this animal looked like a dog, but evidently it was not a dog. Well, he fired his flintlock rifle at the animal, and when he did, it simply disappeared into thin air.
 
 [00:49:33] Art Bell:  
-Uh huh. So. Okay. How old was Mr. Bell at that point?
+Uh huh.
+
+[00:49:34] Neal Sibley:  
+So, um-
+
+[00:49:35] Art Bell:  
+Okay. How old was Mr. Bell at that point?
 
 [00:49:40] Neal Sibley:  
 He was roughly 65 to 70 years old.
@@ -2204,10 +2210,16 @@ You know, they’re... Yeah, they're purporting to be loved ones and people that
 It is the truth, and that is strictly forbidden in the Bible, and that is why because you will be deceived. And this thing demonstrated that it had total knowledge. So this, to me, pretty well solves. Solve that.
 
 [02:39:02] Art Bell:  
-Yeah, West of the Rockies. You're on the air with Neal Sibley. Hello. Hello. Hi.
+Yeah, West of the Rockies. You're on the air with Neal Sibley. Hello.
+
+[02:39:05] Caller 3:  
+Hello.
+
+[02:39:05] Art Bell:  
+Hi.
 
 [02:39:06] Caller 3:  
-Hey, hey, happy birthday, Art.
+Hi, hi, hey, happy birthday, Art.
 
 [02:39:07] Art Bell:  
 Oh, thank you.

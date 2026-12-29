@@ -1683,7 +1683,13 @@ Some incredible stories tonight. This is Margaret at Grants Pass, Oregon. But an
 The year of my birth, I might add.
 
 [02:05:49] Caller 28 (Margaret):  
-Oh, you that old? Oh my goodness. I'm 71.
+Oh, you that old? Oh my goodness.
+
+[02:05:51] Art Bell:  
+Oh, please.
+
+[02:05:52] Caller 28 (Margaret):  
+Well, I'm 71.
 
 [02:05:53] Art Bell:  
 Are you that old?

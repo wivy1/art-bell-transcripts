@@ -137,19 +137,19 @@ And and you know what?
 No, I've thought a good deal about this, particularly in the work that I've done up here with the Economic Development Commission, and you know what is the need for the government, and we do have certain reasons why we have to have government.
 
 [00:06:41] Art Bell:  
-Yes, sir. As
+Yes, sir.
 
 [00:06:42] Wayne Green:  
-As rotten as it is.
+As, as rotten as it is.
 
 [00:06:43] Art Bell:  
 Yes, sir. Yes, sir. I agree with you again. All right. So now let me take you down rest of this path. Then we'll get back to ham radio. The path is, you believe in obeying the FCC regulations as they relate to ham radio, and you don't just go operate on military frequencies or whatever. There's got to be some order. In other words.
 
 [00:07:02] Wayne Green:  
-Oh, absolutely.
+Oh, absolutely. Yes.
 
 [00:07:03] Art Bell:  
-Yes. Okay. Well, then you realize fully, don't you, that these frequencies that we operate on are a matter of treaty with other nations?
+Okay. Well, then you realize fully, don't you, that these frequencies that we operate on are a matter of treaty with other nations?
 
 [00:07:15] Wayne Green:  
 Yes, I've represented this at the ITU.

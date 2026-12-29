@@ -1279,7 +1279,13 @@ Okay. Well, I'm glad you agree with me. And otherwise, the conspiracy theory is 
 Which one?
 
 [01:09:19] Caller 17:  
-The Council on Foreign Relations, Trilateral Commission, international Jewish bankers conspiracy takes over the world. That one.
+The Council on Foreign Relations, Trilateral Commission, international Jewish bankers conspiracy
+
+[01:09:26] Art Bell:  
+Yeah, I'm not into that myself.
+
+[01:09:26] Caller 17:  
+takes over the world. That one.
 
 [01:09:28] Art Bell:  
 I know.

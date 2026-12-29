@@ -845,7 +845,7 @@ Now I don't pretend to know what this one means. This had my head spinning. It s
 Of course I heard it.
 
 [01:11:30] David John Oates:  
-I know. Then there's another one that says, "Don't mess Eden." Don't mess Eden. Eden. Don't mess Eden. Absolutely correct. And he's talking about Venus. Let me do that. The first one once more time. There's ships in Eden, buildings and Americans there. Isn't it funny? There'll be Americans
+I know. What on earth- Then there's another one that says, "Don't mess Eden." Don't mess Eden. Eden. Don't mess Eden. Absolutely correct. And he's talking about Venus. Let me do that. The first one once more time. There's ships in Eden, buildings and Americans there. Isn't it funny? There'll be Americans
 
 [01:11:52] Art Bell:  
 There. Oh God, that's clear.

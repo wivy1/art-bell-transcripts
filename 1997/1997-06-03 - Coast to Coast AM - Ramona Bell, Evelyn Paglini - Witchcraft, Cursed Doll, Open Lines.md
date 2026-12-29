@@ -497,7 +497,7 @@ Now wait a minute now. Wait a minute. Angelic. That sounds like you're talking a
 Well, I don't look at it that way. I think it's just all the reality and.
 
 [01:02:52] Art Bell:  
-Yeah, but I know. But there's like witches who say I work with light and energy and.
+Yeah, but I know. But there's like witches who say I work with light and energy and all these-
 
 [01:02:57] Caller 3:  
 Well, I won't do anything that's not in alignment with the plan, the divine plan. I kind of go by that.

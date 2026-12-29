@@ -549,7 +549,19 @@ Yes,
 You can actually measure these forces. In fact, you were getting into this discussion last night with Dr. Franks.
 
 [00:49:23] Art Bell:  
-Ah, in fact, I was. Yeah. And we're going to go right back into it. Yeah. But first, let me approach it from the skeptic's point of view. Many say, Doctor, they're so damn subtle that they're baloney. They don't exist. They're not real.
+Ah, in fact, I was.
+
+[00:49:25] Simeon Hein:  
+Yeah.
+
+[00:49:25] Art Bell:  
+And we're going to go right back into it.
+
+[00:49:27] Simeon Hein:  
+Yeah.
+
+[00:49:27] Art Bell:  
+But, but, but first, let me approach it from the skeptic's point of view. Many say, Doctor, they're so damn subtle that they're baloney. They don't exist. They're not real.
 
 [00:49:38] Simeon Hein:  
 Yeah, you know, I might have taken that view myself, you know, before I started studying it. Because, like you, I read New Scientist magazine, and I kind of have a hard-headed approach to this. But if you look at the statistical data, there's no doubt that these phenomena are real.
@@ -687,7 +699,13 @@ Yes.
 I think that a lot of these phenomena, you know, really are part and parcel of this larger subtle energy paradigm. Everything from psychokinesis to telepathy, to the types of things we see in and around crop circles and all sorts of other phenomena, really do seem to me to be part of this other area of energy that is, again, very hard to measure. But empirically, if you look at all the data, suggests that it's there, kind of like some sort of ether.
 
 [00:56:41] Art Bell:  
-Psychokinesis, you mentioned that is very, very, very interesting. Have you? Is there evidence, irrefutable evidence, that somebody has demonstrated that power? Psychokinesis. I mean, the I don't know. Yes. Where is that evidence?
+Psychokinesis, you mentioned that is very, very, very interesting. Have you? Is there evidence, irrefutable evidence, that somebody has demonstrated that power? Psychokinesis. I mean, the I don't know.
+
+[00:57:00] Simeon Hein:  
+Yes.
+
+[00:57:01] Art Bell:  
+Where is that evidence?
 
 [00:57:03] Simeon Hein:  
 Well, Art, I saw it myself a couple weeks ago in Japan.
@@ -1062,7 +1080,13 @@ Well, here's what happened, Art. We had been using this electrostatic measuring 
 Yes, I am.
 
 [01:19:25] Simeon Hein:  
-And now you have experienced these kind of anomalous electrostatic charges in your amateur radio antennas. Yes. I've heard you talking to Bonnie in the past about these kind of anomalous energies you're getting. You can't explain.
+And now you have experienced these kind of anomalous electrostatic charges in your amateur radio antennas.
+
+[01:19:31] Art Bell:  
+Yes.
+
+[01:19:31] Simeon Hein:  
+I've heard you talking to Bonnie in the past about these kind of anomalous energies you're getting. You can't explain.
 
 [01:19:37] Art Bell:  
 Absolutely correct.
@@ -2121,7 +2145,7 @@ Yes, and there's oftentimes in scientific debate and change where people don't a
 Why do you think that Michael, when presented with your question about whether he would be willing to come and observe a demonstration, said no? Why do you think he said no? That shocked me.
 
 [02:44:29] Simeon Hein:  
-This is a position I've never understood either from a lot of the researchers. Why will they not go? We were not the first people that Matt Williams and his group approached. We were the only people that said yes, and we were not seduced. Beyond, believe me, we were quite curious. I had heard Michael Glickman and many other researchers say this cannot be done, and if you can prove otherwise, I'd love to see it. So when I got this opportunity, I jumped on the opportunity. But the case is, I think many researchers are afraid of the truth. They have such a vested interest in people not making them that I think they've lost sight of the real importance of the crop circle phenomena as a whole, because lots of different sources make crop circles, to be honest. And for some reason, they've gotten hooked into just one aspect of the whole phenomena, and they're it even against evidence.
+This is a position I've never understood either from a lot of the researchers. Why will they not go? We were not the first people that Matt Williams and his group approached. We were the only people that said yes, and we were not seduced. Beyond, believe me, we were quite curious. I had heard Michael Glickman and many other researchers say this cannot be done, and if you can prove otherwise, I'd love to see it. So when I got this opportunity, I jumped on the opportunity. But the case is, I think many researchers are afraid of the truth. They have such a vested interest in people not making them that I think they've lost sight of the real importance of the crop circle phenomena as a whole, because lots of different sources make crop circles, to be honest. And for some reason, they've gotten hooked into just one aspect of the whole phenomena, and they're defending it even against evidence.
 
 [02:45:09] Art Bell:  
 Well, you know, this is rough because crop circle researchers are themselves already way the hell out on a limb with respect to mainstream science. They're way out there, and

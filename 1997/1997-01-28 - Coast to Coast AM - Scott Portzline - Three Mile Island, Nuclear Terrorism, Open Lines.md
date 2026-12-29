@@ -989,10 +989,16 @@ More thing. No, wait, wait.
 The controversy, one side or the other, about whether it was sabotage or an accident. The fact is, it happened.
 
 [01:20:28] Caller 6 (Lenny):  
-Yes, that's point one. Sure. All right.
+Yes, it did happen.
+
+[01:20:28] Art Bell:  
+That's point one.
+
+[01:20:29] Caller 6 (Lenny):  
+Sure.
 
 [01:20:30] Art Bell:  
-Point two is Scott is saying that dry storage of spent fuel.
+All right. Point two is Scott is saying that dry storage of spent fuel.
 
 [01:20:36] Caller 6 (Lenny):  
 They don't dry store it. Spent fuel is always, always, and I am qualified, a new fuel inspector. You're not going to pick up any radiation from that. What he's talking about on the cask, they ship nuclear fuel bundles in casks.
@@ -1964,7 +1970,13 @@ You're gone.
 That's right.
 
 [02:16:44] Caller 29:  
-I really hated that. That's why I gave it up. Really? Well, you know, I kept fumbling around in the dark. I would trip over my tripod, and it was awful.
+I really hated that. That's why I gave it up.
+
+[02:16:47] Art Bell:  
+Really?
+
+[02:16:47] Caller 29:  
+Well, you know, I kept fumbling around in the dark. I would trip over my tripod, and it was awful.
 
 [02:16:53] Art Bell:  
 Yeah, there's a lot of that that goes on. But there are also very satisfying moments.

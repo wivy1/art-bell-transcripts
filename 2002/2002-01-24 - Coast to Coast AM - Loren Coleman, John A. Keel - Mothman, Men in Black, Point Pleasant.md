@@ -620,7 +620,13 @@ Oh.
 I did this in front of witnesses who signed affidavits to that effect, and I was totally baffled by this because there were so many of them, and night after night we would see them, and I was also, of course, I was hoping to catch the bird, as the people called it.
 
 [01:05:20] Art Bell:  
-Yes. And what did you think these? Obviously, you had to have done a lot of speculation about what these apparent intelligent balls of light were.
+Yes.
+
+[01:05:21] John A. Keel:  
+And-
+
+[01:05:22] Art Bell:  
+What did you think these- Obviously, you had to have done a lot of speculation about what these apparent intelligent balls of light were.
 
 [01:05:31] John A. Keel:  
 Well, they had to be some form of energy, because people who got close to them would suffer very severe burns on their body. Often, the eyes would be the first to be affected. It was like conjunctivitis, and that happened to me once. It was like getting sand in your eyes, and it lasted for several days.
@@ -1988,7 +1994,13 @@ All right. I'm interested in the loss of the pigs. This is a very interesting in
 Well, it would take gee, it would take a little more than a big bird to carry away a bunch of pigs. That's for sure. Wildcard line, you're on the air with John A. Keel. Hello.
 
 [02:35:08] Caller 6 (Brian):  
-Good morning, John. Good morning, Art. Hi. This is Brian calling from Victoria, B.C.
+Good morning, John. Good morning, Art.
+
+[02:35:10] Art Bell:  
+Hi.
+
+[02:35:10] Caller 6 (Brian):  
+This is Brian calling from Victoria, B.C.
 
 [02:35:12] Art Bell:  
 Yes, sir.
@@ -2048,7 +2060,19 @@ And appeared to be again appeared to be intelligent or driven by intelligence, o
 Well, we can't say that at this late date, but I know the meteor shower. This last, the last meteor shower was really spectacular.
 
 [02:36:54] Art Bell:  
-I saw it. Yes. Yeah. Yes, but it's nothing like what you described. I saw many meteors enter and a few bolides, and they're all very distinctive. And they keep on going, and they explode or they, you know, hit the ground or whatever they're going to do. But you don't mistake them for what you've described.
+I saw it. Yes.
+
+[02:36:55] John A. Keel:  
+Yeah.
+
+[02:36:57] Art Bell:  
+Yes, but it's nothing like what you described.
+
+[02:37:00] John A. Keel:  
+No.
+
+[02:37:00] Art Bell:  
+I saw, I saw many meteors enter and a few bolides, and they're all very distinctive. And they keep on going, and they explode or they, you know, hit the ground or whatever they're going to do. But you don't mistake them for what you've described.
 
 [02:37:15] John A. Keel:  
 That's true.

@@ -386,7 +386,7 @@ A tree did it. A whole country.
 Oh yeah. We are very arrogant about how dependent, how great our technology is for taking care of us.
 
 [00:40:04] Art Bell:  
-Aren't we? And one tree goes down. Oh yeah, yeah.
+Aren't we? And one tree goes down. Ay yi yi.
 
 [00:40:07] Caller 6:  
 Yeah.
@@ -1622,10 +1622,10 @@ My question has to do with something that they say it can't be repaired. I just 
 Aha.
 
 [02:24:33] Caller 9 (Eric):  
-I'm just listening on the radio.
+I'll just listen on the radio. Thanks.
 
-[02:24:33] Art Bell:  
-Thanks. You're very welcome. Thank you. Yeah. A spinal cord injury.
+[02:24:36] Art Bell:  
+You're very welcome. Thank you. Yeah. A spinal cord injury.
 
 [02:24:38] Douglas Mulhall:  
 There is a. Remember, we were talking about desktop manufacturing.

@@ -329,7 +329,19 @@ They're not. So the light is coming from the bottom right when this was illumina
 Yes.
 
 [00:12:54] Richard C. Hoagland:  
-So it's super sophisticated optical engineering, on a scale of a wheat field. Go down to number five now. Five. Now more detail. Even closer. Even closer. So people can see that this is not trivial. This is elegance. This is message in the crop.
+So it's super sophisticated optical engineering, on a scale of a wheat field. Go down to number five now.
+
+[00:13:04] Art Bell:  
+Five.
+
+[00:13:05] Richard C. Hoagland:  
+Now you have more detail.
+
+[00:13:05] Art Bell:  
+I'm there. Even closer.
+
+[00:13:06] Richard C. Hoagland:  
+I wanted to include two of these so people can see that this is not trivial. This is elegance. This is message in the crop.
 
 [00:13:15] Art Bell:  
 You spoke with Michael Glickman.
@@ -719,7 +731,13 @@ If you look at the dots under the hominid in the glyph version, there are three 
 Right,
 
 [00:33:23] Richard C. Hoagland:  
-Then it would be Mercury, Venus. Then you get three of them. Normally people are saying, okay, you got Earth, Mars, and Jupiter. Right. And the four dots around it represent the four moons, the Galilean moons. Then you have Saturn, Uranus, Neptune, and Pluto. I have a little different take. All right. If this in fact is past if it's ancient stuff, if the primitive hominid face. Remember the primitive face, Art, talking about past, then this would fit with our tidal model exquisitely, because what we would have is you start with the sun on the right, Mercury, Venus, Earth, Planet Five, Planet K, Jupiter, Saturn, Uranus, Neptune. There's no Pluto because Pluto was an escape moon. Remember our model said that there were two planets in the asteroid belt that interacted, and that Mars was a moon that escaped after a collision and a catastrophe, and this had ripples all across the solar system.
+Then it would be Mercury, Venus. Then you get three of them. Normally people are saying, okay, you got Earth, Mars, and Jupiter. Right. And the four dots around it represent the four moons, the Galilean moons. Then you have Saturn, Uranus, Neptune, and Pluto. I have a little different take. All right. If this in fact is past if it's ancient stuff, if the primitive hominid face. Remember the primitive face, Art?
+
+[00:33:51] Art Bell:  
+No question.
+
+[00:33:51] Richard C. Hoagland:  
+Talking about past, then this would fit with our tidal model exquisitely, because what we would have is you start with the sun on the right, Mercury, Venus, Earth, Planet Five, Planet K, Jupiter, Saturn, Uranus, Neptune. There's no Pluto because Pluto was an escape moon. Remember our model said that there were two planets in the asteroid belt that interacted, and that Mars was a moon that escaped after a collision and a catastrophe, and this had ripples all across the solar system.
 
 [00:34:25] Art Bell:  
 Yes,
@@ -1406,10 +1424,10 @@ Oh my God! Tell me about this machine. What was this machine?
 Well, this is-it's all based on very, very fundamental principles that we know as radionics, psychotronics, that are tuning into what we call the quantum hologram. Now, one of the things when we show this on the big screen in our workshops, one of the things that is conspicuously absent in this image, and it's upside down the way it was scanned. And I apologize.
 
 [01:42:32] Art Bell:  
-Oh, okay, okay. I suddenly got it
+Oh, okay, okay. I suddenly got it. Upside down. It's a fetus.
 
 [01:42:35] Gregg Braden:  
-Upside down. If you can reverse it, one of the things that's conspicuously missing, Art, is the umbilical cord.
+If you can reverse it, one of the things that's conspicuously missing, Art, is the umbilical cord.
 
 [01:42:41] Art Bell:  
 Yes,

@@ -658,10 +658,10 @@ But as you know, they're still putting Humpty Dumpty back together again in a wa
 So you believe there will be some sort of relatively definitive answer from the NTSB about what actually did occur?
 
 [01:09:52] Edward A. Dames:  
-Yes, I do, because the NTSB is not a political animal like, say, the FBI or NASA or agencies like that. NTSB has one job to do: is is to make sure that whatever broke on that aircraft, if it indeed broke, does not happen again on other aircraft.
+Yes, I do, because the NTSB is not a political animal like, say, the FBI or NASA or agencies like that. NTSB has one job to do: is is to make sure that whatever broke on that aircraft, if it indeed broke, does not happen again on other aircraft, to protect lives.
 
 [01:10:09] Art Bell:  
-Correct. Right. Also on the videotape I watched, you related a story of PSI TECH work on a medical case, specifically a spinal problem. Can you tell us about that?
+All right. Um, also on the videotape I watched, you related a story of PSI TECH work on a medical case, specifically a spinal problem. Can you tell us about that?
 
 [01:10:25] Edward A. Dames:  
 One of our graduates, a neurosurgeon, asked me personally to remote view an intractable case that he had.
@@ -2007,10 +2007,10 @@ Well, even a few, sir, even a few decades ago, sound like heaven compared to wha
 This is true.
 
 [02:48:13] Art Bell:  
-All right, thank you very much. Yeah. Yeah, I'm in the middle of trying to digest as well, and as I'm sure many of you are, the many details that were in the show this morning. I specifically pressed Ed for details, and I think we got an awful lot of them, an awful lot of them. You may not like what you heard. A lot of people obviously didn't. Rough stuff, but there was a little hope thrown in, and it was particularly the algae business is particularly interesting. I want to say something to all of you. Because I feel it's important, and I don't want you to think I'm being rude, but I get a lot of people now. You know, I'm getting hundreds of letters a day, hundreds of emails a day. And I get a lot of people who make requests like “Art, could you please? My uncle Henry is such a big fan of your program. Couldn't you please tell Uncle Henry hi, or happy birthday, or happy anniversary, or something like that?” And I cannot respond to these, and I'm really sorry. The obvious answer is that if I begin doing it for one or for two or ten, I'm going to have to do it for thousands, and I can't do that, or it would dominate the program, and it would be utterly, crushingly boring. So I can't do it. So please, folks, understand: when you send me these kinds of messages, you're not going to get the kind of response you want. I'm not going to say happy birthday to Uncle Harry. I, at one time, I used to occasionally do that sort of thing when I was on one radio station, but God, we're on 330-something odd radio stations now, and millions of listeners, and it's beyond impossible. So please understand that I simply can't do it. East of the Rockies, you're on the air.
+All right, thank you very much. Yeah. Yeah, I'm in the middle of trying to digest as well, and as I'm sure many of you are, the many details that were in the show this morning. I specifically pressed Ed for details, and I think we got an awful lot of them, an awful lot of them. You may not like what you heard. A lot of people obviously didn't. Rough stuff, but there was a little hope thrown in, and it was particularly the algae business is particularly interesting. I want to say something to all of you. Because I feel it's important, and I don't want you to think I'm being rude, but I get a lot of people now. You know, I'm getting hundreds of letters a day, hundreds of emails a day. And I get a lot of people who make requests like “Art, could you please? My uncle Henry is such a big fan of your program. Couldn't you please tell Uncle Henry hi, or happy birthday, or happy anniversary, or something like that?” And I cannot respond to these, and I'm really sorry. The obvious answer is that if I begin doing it for one or for two or ten, I'm going to have to do it for thousands, and I can't do that, or it would dominate the program, and it would be utterly, crushingly boring. So I can't do it. So please, folks, understand: when you send me these kinds of messages, you're not going to get the kind of response you want. I'm not going to say happy birthday to Uncle Harry. I, at one time, I used to occasionally do that sort of thing when I was on one radio station, but God, we're on 330-something odd radio stations now, and millions of listeners, and it's beyond impossible. So please understand that I simply can't do it. East of the Rockies, you're on the air. Hi.
 
 [02:50:21] Caller 15 (Charlotte):  
-Hi. Ah, yeah. Ah, my name is Charlotte, and I'm out of Austin.
+Ah, yeah. Ah, my name is Charlotte, and I'm out of Austin.
 
 [02:50:26] Art Bell:  
 Hi, Charlotte.
@@ -2475,7 +2475,7 @@ But I've done a little bit of work on that and come up with some interesting stu
 Well, what I see is the other end of that hole, sir, is littered with dead cows, refrigerators, old furniture, bed springs, and I don't even remote view. Wildcard line, you're on the air. Hi.
 
 [03:12:15] Caller 21 (Kerry):  
-Well, let me get my radio. All right, this is Kerry in Portland.
+Well, let me get my radio, Art. This is Kerry in Portland.
 
 [03:12:18] Art Bell:  
 Yes, sir.

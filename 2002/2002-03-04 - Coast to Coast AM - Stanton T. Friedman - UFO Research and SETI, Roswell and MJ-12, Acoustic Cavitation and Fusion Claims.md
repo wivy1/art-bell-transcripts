@@ -1271,10 +1271,10 @@ No,
 Call Stan later.
 
 [01:29:34] Stanton T. Friedman:  
-Yes, during business hours, please. Yes.
+Yes, during business hours, please.
 
-[01:29:37] Art Bell:  
-All right. So anyway.
+[01:29:36] Art Bell:  
+Yes. All right. So anyway.
 
 [01:29:39] Stanton T. Friedman:  
 So what I'm saying is this: that sightings go on all the time, but how do you find out about them if they don't get reported to somebody and then there is media coverage in some kind of way?
@@ -1661,7 +1661,13 @@ No, on the Canadian Space Channel, made by a group called Red Star Films down in
 All right. Well, that's way it is. It's way it is.
 
 [02:06:44] Stanton T. Friedman:  
-Yeah, I can't fight they send it back.
+Yeah, can't fight it.
+
+[02:06:44] Art Bell:  
+Listen, uh, are you-
+
+[02:06:45] Stanton T. Friedman:  
+And they send it back.
 
 [02:06:46] Art Bell:  
 Yeah, are you on this? There's a show called I don't think it's a conspiracy circle. I think it's yeah. I think it's Conspiracy Zone, or something like that. Well, it's a new TV program, and it's got comedians on it. And I have a good friend, Bonnie Crystal, who just went on it. And I've got to say, and you're probably not going to like this because I guessed you were on, but I thought it was a stupid show.

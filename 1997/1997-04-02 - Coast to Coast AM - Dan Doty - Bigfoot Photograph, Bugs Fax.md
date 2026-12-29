@@ -314,13 +314,13 @@ All right. So back in you went.
 Right. And it was pretty much an frightening experience for me.
 
 [00:11:57] Art Bell:  
-This was at night. This whole thing had occurred at night,
+This was at night. This whole thing had occurred at night, right?
 
 [00:11:59] Dan Doty:  
-Right?
+Right.
 
 [00:12:01] Art Bell:  
-The photograph that we've got
+But the photograph that we've got
 
 [00:12:03] Dan Doty:  
 Was during the daytime because we kept trying to get a picture of it. Because here I come back home, explain this to my family. They all think I just went nuts on them with someone. God, they all still think I'm nuts.

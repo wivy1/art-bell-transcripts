@@ -212,10 +212,10 @@ And it's been long said that sooner or later we may lose one of those key links 
 Well, go back to the first real mass killer weapon: the atomic bomb, Manhattan Project. Yes, it was a thing that we had to do before someone else did it, to be sure. But you know, the scientists when they pushed the first button, actually there was a considerable mainstream amount of opinion that said the entire atmosphere may go into a chain reaction and we may destroy ourselves when we push this button. There was mainstream thought. Nevertheless, they pushed the button. Now, yeah, the atmosphere didn't catch on fire, but a lot of experts thought that it might well occur, that we could destroy ourselves, and they nevertheless pushed that. But science is doing this all the time. Science, for example, in San Francisco recently, some poor man dying of AIDS, they decided they would use some special radiation or something and destroy every last bit of what was his immune system, and then would put in a simian immune system transfer, literally from simian to human being, the immune system. I guess the spinal cord fluid. I'm not an expert. I don't know, but they said in the newspaper article there were certain risks for all of mankind that something that was simian could suddenly species jump as a result of this, and there could be potential problems. But they went ahead anyway. Now I don't know about you, but nobody asked me. I've got a lot of empathy for anybody dying of AIDS, but I tell you, Kevin, when you have these things like or the corn that's going to kill the monarchs, you know they seem to go ahead with their own counsel and push these buttons, and one day they're going to push a button. They're going to go, "Oops."
 
 [00:32:11] Kevin Ryerson:  
-I think that these things, you know, indeed are a matter of the historical record. The Tuskegee experiment, where an entire community based on a choice of race was allowed to have diagnosed cases of syphilis go untreated for- just so we-
+I think that these things, you know, indeed are a matter of the historical record. The Tuskegee experiment, where an entire community based on a choice of race was allowed to have diagnosed cases of syphilis go untreated for-
 
-[00:32:28] Art Bell:  
-So we could see what would happen.
+[00:32:27] Art Bell:  
+Just so we could- so we could see what would happen.
 
 [00:32:29] Kevin Ryerson:  
 So we could see what the result was, and furthermore see if it could be then traced to other parts. In other words, how it would be passed on as a contagion to other members of that community, how it affect birth rates, et cetera, et cetera.

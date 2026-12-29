@@ -2798,10 +2798,16 @@ That's the second time you asked me that.
 Yeah, hello.
 
 [03:11:19] Art Bell:  
-Hello. Hello.
+Hello.
 
-[03:11:21] Caller 24:  
-Hello. Oh, hello. How are you doing?
+[03:11:20] Caller 24:  
+Hello.
+
+[03:11:21] Art Bell:  
+Hello.
+
+[03:11:25] Caller 24:  
+Oh, hello. How are you doing?
 
 [03:11:27] Art Bell:  
 How am I doing?
@@ -2906,7 +2912,13 @@ Oh, you're exactly right, and I'll give you a really good example. All right, th
 Hi.
 
 [03:16:08] Art Bell:  
-Turn your radio off, please. Okay. Good. Where are you?
+Turn your radio off, please.
+
+[03:16:09] Caller 27 (Isabel):  
+Okay.
+
+[03:16:10] Art Bell:  
+Good. Where are you?
 
 [03:16:13] Caller 27 (Isabel):  
 Is this the Art Bell show?

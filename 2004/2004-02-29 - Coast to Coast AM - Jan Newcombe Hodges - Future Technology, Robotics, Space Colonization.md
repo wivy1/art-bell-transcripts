@@ -3198,13 +3198,13 @@ Okay.
 And now proceed. Go ahead.
 
 [02:47:47] Caller 23:  
-Hello. Hello. Hi.
+Hello.
 
-[02:47:49] Jan Newcombe Hodges:  
-Yes.
+[02:47:48] Art Bell:  
+Hello.
 
 [02:47:49] Caller 23:  
-I was. I called earlier. I'd like to.
+Hi, yes, I was. I called earlier. I'd like to.
 
 [02:47:52] Art Bell:  
 Well, unfortunately, we have a rule of one call per night, sir. I'm sorry. East of the Rockies. You're on the air with Jan Hodges. Hello.

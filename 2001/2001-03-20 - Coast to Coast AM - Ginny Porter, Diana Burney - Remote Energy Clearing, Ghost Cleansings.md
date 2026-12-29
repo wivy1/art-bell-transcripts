@@ -728,7 +728,13 @@ Well, you're talking about deregulation, right?
 Absolutely.
 
 [00:40:43] Art Bell:  
-Yeah, I- obviously, it didn't work there in California. Interestingly, there's a lot of other states that are considering deregulation, and they're still considering it. And what they're saying is, well, you know, California had the right idea; they just didn't do it the right way. But we're going to do it the right way.
+Yeah, I- obviously, it didn't work there in California.
+
+[00:40:46] Caller 11:  
+Obviously.
+
+[00:40:46] Art Bell:  
+And it's interesting, there's a lot of other states that are considering deregulation, and they're still considering it. And what they're saying is, well, you know, California had the right idea; they just didn't do it the right way. But we're going to do it the right way.
 
 [00:41:00] Caller 11:  
 Well, you know you got it right though. We've got a bunch of idiots managing the power grid.

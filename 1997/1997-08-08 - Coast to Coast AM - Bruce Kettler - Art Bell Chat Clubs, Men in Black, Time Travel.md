@@ -663,7 +663,13 @@ Oh, you're asking me?
 Yeah, well, you're the Man in Black. I mean,
 
 [00:45:10] Caller 5:  
-Right. Well, their main deal is is that they were see the earliest creation of the Man in Black would have to go back to 1925. Oh, that was the year of the Leeds crash in Leeds, England. Do you know anything about a UFO crash at Leeds, England, in 1925?
+Right. Well, their main deal is is that they were see the earliest creation of the Man in Black would have to go back to 1925.
+
+[00:45:20] Art Bell:  
+Oh.
+
+[00:45:21] Caller 5:  
+That was the year of the Leeds crash in Leeds, England. Do you know anything about a UFO crash at Leeds, England, in 1925?
 
 [00:45:26] Art Bell:  
 I do recall something about that. Yes.
@@ -2024,13 +2030,19 @@ Well, sure, I love your show. Thanks a lot.
 Thank you. 180 mile an hour wind gust. There have been, he says, as he gets serious again for a moment, A lot of reports by local weathermen, who have actually stated on the air that the jet stream has virtually come down on deck, and this is something that Ed Dames was predicting. What would you say, folks? Was it was a year ago, at least a year ago, and then shortly after he said it would occur, it began occurring. First-time caller line, you are on the air. Hi.
 
 [01:41:53] Caller 16:  
-Hi. Hi. I have laryngitis.
+Hi.
+
+[01:41:54] Art Bell:  
+Hi.
+
+[01:41:55] Caller 16:  
+I have laryngitis.
 
 [01:41:58] Art Bell:  
 You have terrible laryngitis.
 
 [01:41:59] Caller 16:  
-I have silicone poisoning from a birthday party.
+I have silicone poisoning from breast implants.
 
 [01:42:03] Art Bell:  
 Well, you're going to have to try and yell at us.
@@ -2075,7 +2087,13 @@ Nicholas is as in Saint.
 Right. Right. Nikola. He had a studio or a testing facility at Cripple Creek, Colorado.
 
 [01:43:01] Art Bell:  
-Cripple Creek, Colorado. Yes.
+Cripple Creek, Colorado?
+
+[01:43:02] Caller 16:  
+Yes.
+
+[01:43:02] Art Bell:  
+Yes.
 
 [01:43:03] Caller 16:  
 For a long time.

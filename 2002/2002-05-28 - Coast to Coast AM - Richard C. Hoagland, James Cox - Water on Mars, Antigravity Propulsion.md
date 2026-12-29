@@ -409,8 +409,14 @@ No,
 [00:16:02] Art Bell:  
 Some say. Okay, then it's the internal planetary mechanics.
 
-[00:16:05] Richard C. Hoagland:  
-Dimensional physics, boys and girls. Okay, remember, you know, it was really nice of you to tell everybody how right I was on this.
+[00:16:04] Richard C. Hoagland:  
+It's the hyperdimensional physics model, boys and girls.
+
+[00:16:07] Art Bell:  
+Of course. Okay.
+
+[00:16:09] Richard C. Hoagland:  
+Remember, you know, it was really nice of you to tell everybody how right I was on this.
 
 [00:16:13] Art Bell:  
 Yeah,
@@ -1436,7 +1442,7 @@ Yeah.
 Right.
 
 [01:08:34] James Cox:  
-Right. So that's where
+Right. So that's where the airbag-
 
 [01:08:37] Art Bell:  
 There's no aerodynamic safety net here at all. Why not a parachute wouldn't open that quickly?
@@ -2294,10 +2300,16 @@ That would make all the sense in the world.
 And he's really a good businessman. He has the company fully organized in Tulsa, Oklahoma.
 
 [01:52:19] Art Bell:  
-You actually wouldn't, in the conventional sense, launch a satellite, would you? You would sort of float it up to orbit, right? That would be closer than
+You actually wouldn't, in the conventional sense, launch a satellite, would you? You would sort of float it up to orbit.
+
+[01:52:26] James Cox:  
+Right.
+
+[01:52:27] Art Bell:  
+That'd be closer than launch.
 
 [01:52:28] James Cox:  
-Yeah. It would be a totally electrically propelled craft, a delta wing type thing that would you would just launch it as a glider at low altitude, and then with the radioactive isotope power source, the thing produces a tremendous amount of power.
+Basically, yeah. It would be a totally electrically propelled craft, a delta wing type thing that would you would just launch it as a glider at low altitude, and then with the radioactive isotope power source, the thing produces a tremendous amount of power.
 
 [01:52:49] Art Bell:  
 Oh yes,
@@ -3278,7 +3290,7 @@ Bootstrapcox. You're an incredible person, James.
 Well, thank you very much for giving me the opportunity to talk. I sure enjoyed it, and it was much easier than I thought. I was a little bit nervous, but
 
 [02:33:51] Art Bell:  
-Ah, nothing.
+Ah, it's nothing to it.
 
 [02:33:52] James Cox:  
 As I just listened to your questions, you kind of took me right through easy.

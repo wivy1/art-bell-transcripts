@@ -1196,7 +1196,7 @@ Yeah. Well, this is the thing. First, it is in essence something you hear about,
 No doubt about the fact the government knows.
 
 [01:55:43] Budd Hopkins:  
-Oh no, not at all. So the point is here that well, incidentally, on the government knowing, Gordon Cooper, the astronaut who was on the cover of Time magazine twice, described on television not too long ago the fact that he had viewed a film of a UFO landed on tripod landing gear, something like 35 to 40 feet away from the guard unit at an Air Force base. Who took the film and then the thing took viewed it, sent it to the Pentagon, and never heard anything more about it.
+Oh no, not at all. So the point is here that well, incidentally, on the government knowing, Gordon Cooper, the astronaut who was on the cover of Time magazine twice, described on television not too long ago the fact that he had viewed a film of a UFO landed on tripod landing gear, something like 35 to 40 feet away from the guard unit at an Air Force base who took the film, and then the thing took off. He viewed it, sent it to the Pentagon, and never heard anything more about it.
 
 [01:56:18] Art Bell:  
 I'll tell you an interesting little story. I'm about to interview Story Musgrave.

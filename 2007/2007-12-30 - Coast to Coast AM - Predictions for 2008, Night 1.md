@@ -491,7 +491,13 @@ Yes, indeed.
 Hi, this is Bill, Salinas.
 
 [00:32:46] Art Bell:  
-Salinas, California. Yes.
+Salinas, California.
+
+[00:32:47] Caller 9 (Bill):  
+Yes.
+
+[00:32:47] Art Bell:  
+Yes.
 
 [00:32:48] Caller 9 (Bill):  
 Okay, honored to speak to you finally. You know, longtime listener, been listening to you since 2000.

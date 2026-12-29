@@ -1193,10 +1193,10 @@ It's the worst scenario, and this is why experts have been urging that there be 
 Well, there was a man. I you know they did some interviews on CNN and elsewhere, and he's been repeating this nightmare scenario. He's one of the planners of something or another in the city, some official guy, and he was saying, "Yeah, I've been screaming my lungs out about this possibility, and now here it is."
 
 [01:44:19] Whitley Strieber:  
-And it's a little line item deep in the budget, and they just slashed it. This is, I mean, $71 million is going to gut the program that exists, and you'll hear them, oh, declaring an emergency and talking on the TV and the radio about how sorry they are for the poor people in New Orleans and everything else. No one will be talking about the fact that they slashed the budget and never did the planning that should have started years ago to save the city from this very scenario that's coming down on it like a
+And it's a little line item deep in the budget, and they just slashed it. This is, I mean, $71 million is going to gut the program that exists, and you'll hear them, oh, declaring an emergency and talking on the TV and the radio about how sorry they are for the poor people in New Orleans and everything else. No one will be talking about the fact that they slashed the budget and never did the planning that should have started years ago to save the city from this very scenario that's com- that's coming down on it like a ton of bricks.
 
 [01:44:55] Art Bell:  
-Out of curiosity, Whitley, what would have had? What could they have done?
+Out of curiosity, out of curiosity, Whitley, what would have had? What could they have done?
 
 [01:44:59] Whitley Strieber:  
 Well, the major thing that needs to be done there is to understand what kind of water pressures the levee system can take, especially down at the mouth of the Mississippi, and what kind of in what sort of maximum storm surges can be expected, and where to put that water when it appears, because it doesn't have to go across the levee and into the city. I mean, we're intelligent; we can figure out ways to get it to go other places, safer. And that would be what it would be all about is revision of the levee system, essentially.
@@ -1370,7 +1370,19 @@ Yeah, yeah, that's right. I saw the statement from Senator McCain. That's what h
 Unfortunately the administration has made a commitment from before, long before Bush was even in office, that this isn't happening, and the fact that it is happening is just you know too bad for them. I mean, they, you know, I always say nature is numbers.
 
 [02:02:26] Art Bell:  
-I shouldn't laugh, but I mean, you can politically say anything you want. Sorry, this is not happening. I mean, it's like I don't know. It's like having your wife come home, find you in bed with another woman, and just telling her you don't see this, hon. You're not seeing this.
+I shouldn't laugh, but I mean, you can politically say-
+
+[02:02:30] Whitley Strieber:  
+Anything you want.
+
+[02:02:31] Art Bell:  
+Sorry, this is not happening. I mean, it's like-
+
+[02:02:33] Whitley Strieber:  
+Right.
+
+[02:02:34] Art Bell:  
+It's like, I don't know. It's like having your wife come home, find you in bed with another woman, and just telling her you don't see this, hon. You're not seeing this.
 
 [02:02:43] Whitley Strieber:  
 It's not happening.
@@ -2012,15 +2024,21 @@ Right.
 And I know that you have been and were a good friend of the late Father Malachi Martin.
 
 [02:45:03] Art Bell:  
-Indeed, Brian, you're going to have to yell at me. You're not too loud here. I've got you sort of pumped up as high as I can get you.
+Indeed, Brian, you're going to have to yell at me. You're not too loud here. I've got you sort of pumped up as high as I can get you, so-
 
-[02:45:08] Caller 10 (Brian):  
-Sorry about that. Ain't that better?
+[02:45:09] Caller 10 (Brian):  
+Sorry about that.
 
-[02:45:10] Art Bell:  
+[02:45:09] Art Bell:  
+That's it.
+
+[02:45:10] Caller 10 (Brian):  
+Art, that better?
+
+[02:45:11] Art Bell:  
 Better, yes.
 
-[02:45:11] Caller 10 (Brian):  
+[02:45:12] Caller 10 (Brian):  
 And I'm sure over the course of the conversations that you were privileged to have with Father Malachi Martin over the years, he discussed with you the aspect of temporal consequence for sin. There are eternal consequences for sin, ultimately, but there are also temporal consequences. That is, those consequences we suffer here on earth in time, and one of those is the natural phenomena, the natural effects of the various actions we perform on earth. Some being good and some being deleterious, and we don't seem to think about this until it hits us square in the face, as it were. And people tend to look at themselves and look at the people around them when something bad happens, when something on a huge scale happens, and ask, "Is it me? What did I do? Did I cause this?" Well, the answer is not necessarily directly, but we all play a part in our surroundings and the effects we have on each other and on ourselves. And I would like to take this opportunity to say, first of all, that I'm praying for New Orleans and everyone affected by the impending storm.
 
 [02:46:34] Art Bell:  

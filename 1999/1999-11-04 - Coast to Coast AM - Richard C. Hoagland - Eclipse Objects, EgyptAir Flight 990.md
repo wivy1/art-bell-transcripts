@@ -391,10 +391,10 @@ Yeah, yeah, yep, yep. That's right. We think it's rumor, but geez, you know, let
 I don't. I'm quite. I'm quite glad. I live in the southern Manitoba, so it wouldn't matter. Yeah, yeah. 150 megaton would cover quite a large area.
 
 [00:33:53] Art Bell:  
-It absolutely would.
+It absolutely would, yes.
 
 [00:33:55] Caller 2 (Eric):  
-Yes. Yeah. I just wanted to call mention. I was some interesting article I saw about they discovered some fossilized remains of some kind of rhinoceros type animal up in the far high Arctic.
+Yeah. I just wanted to call and mention, I-I-there was some interesting article I saw about they discovered some fossilized remains of some kind of rhinoceros type animal up in the far high Arctic.
 
 [00:34:07] Art Bell:  
 Oh no! It's a woolly mammoth, and they plan on cloning it.

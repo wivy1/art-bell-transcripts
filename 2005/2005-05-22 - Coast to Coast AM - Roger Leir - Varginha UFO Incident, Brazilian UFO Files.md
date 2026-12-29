@@ -1429,7 +1429,7 @@ Exactly.
 The color and the red eyes and so on. That's probably what gave him the impression of the devil.
 
 [02:04:33] Art Bell:  
-Very bad.
+Red eyes. Very bad.
 
 [02:04:34] Roger Leir:  
 So, very little mouth, no particular nose, no, no, nothing that you considered, you know, ears. No, no, pinna, the outside, you know, fleshy part of our ears. The neck was thin and looked like it couldn't support the head well. The torso was that he said that like a child. He says the arms were emaciated, very thin, long. Hands went down to about the lower center of the thighs. The hands had four fingers and the fingers, he said, could articulate with each other. In other words, you could take the second finger and make it work with the fifth finger. There was no opposed thumb, and he said mechanically, "A hand that operated in this manner didn't need a thumb."

@@ -1261,10 +1261,10 @@ Okay.
 Don't ask me how I know that, but I know it.
 
 [02:12:39] Art Bell:  
-All right, let's go outside the country. I think all the way to Romania.
+All right, let's go outside the country. I think all the way to Romania. Hello.
 
-[02:12:43] Caller 12:  
-Hello. Well, I've got a question for Professor Jacobs.
+[02:12:44] Caller 12:  
+I have... Well, I've got a question for Professor Jacobs.
 
 [02:12:50] Art Bell:  
 Go ahead.

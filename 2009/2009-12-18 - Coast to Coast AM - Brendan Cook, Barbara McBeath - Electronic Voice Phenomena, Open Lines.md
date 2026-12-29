@@ -1581,7 +1581,13 @@ I'm thinking what you're picking up. Some of these are people in the past dreami
 So because I do this a lot of times, I can dream and see things in the future. I've been able to do that as a kid at draw drawings, and 10 years later, I'll see that exact image. So I think some of these things you're seeing are from the future. People sleeping in a meditated state and they're actually projecting parts of their sleep, the sleepscape, into your tape recorder. You're actually picking up their dreams from the past, and some of these are obviously are dead people, obviously, and some people may be dead, but not fully dead, maybe in a coma, and thinking that they're dead from a hospital. So that's just my thought of what this could be.
 
 [02:08:35] Art Bell:  
-All right, the only hole that I would shoot in that is that so many of these are responsive in some way to something said in real time. If what you're saying or suggesting is true, then it ought to be completely non-responsive to anything any of the GIS members or anybody else doing these would say.
+All right, the only hole that I would shoot in that is that so many of these are responsive in some way to something said in real time.
+
+[02:08:44] Caller 2 (Bob):  
+That's correct.
+
+[02:08:44] Art Bell:  
+If what you're saying or suggesting is true, then it ought to be completely non-responsive to anything any of the GIS members or anybody else doing these would say.
 
 [02:08:55] Caller 2 (Bob):  
 No, no, that's incorrect because when you're dreaming, you're actually in that dimension. When you're sleeping, you travel into that dimension. Because I do that too. I went to the year 2080 just to see what it was like, and you could interact with people there on a mental level. They think that it's their own thoughts, but you could communicate with people. You could ask remote viewers; they do the same thing too. You can move your mind into the future and communicate with people in the future and interact with them.
@@ -1724,10 +1730,19 @@ And maybe we're each other's ghosts in different dimensions. You know,
 Boy, I never thought about that.
 
 [02:17:07] Barbara McBeath:  
-I've felt that many times too. That to them we possibly could seem like ghost activity to them. Yeah,
+I've felt that many times too. That to them we possibly could seem like ghost activity to them.
+
+[02:17:17] Caller 5 (Jeff):  
+Yeah, didn't that-
 
 [02:17:18] Art Bell:  
-Sure. Maybe that you know that's their new excuse the word matrix, but their new reality, and we're the ghosts. Interesting way to look at it, huh?
+Sure. Maybe that you know that's their new excuse the word matrix, but their new reality,
+
+[02:17:23] Barbara McBeath:  
+Mm-hmm.
+
+[02:17:24] Art Bell:  
+And we're the ghosts. Interesting way to look at it, huh?
 
 [02:17:29] Barbara McBeath:  
 Did you ever see the movie The Others?

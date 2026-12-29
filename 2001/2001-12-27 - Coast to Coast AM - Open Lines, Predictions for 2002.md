@@ -736,7 +736,7 @@ Love you, sir.
 Thank you, sir. I, yeah, I generally agree with that proposition. Now, he did get stopped, and the plane didn't blow up, but it was close. I mean, he got C four on an airplane for goodness sakes. And then the next day, we're supposed to feel better by seeing some shoes all by their lonesome selves going through the scanning device. Suddenly, you have to take off your shoes and put them on a little thing, you know, the conveyor that goes through the scanner. And I think that was supposed to make us feel better. Fact of the matter is, if people really want to give up their lives, you know, commit suicide to take a plane out, it is really, really hard to stop them. East of the Rockies, you are on the air. Cheerio. Hello.
 
 [00:59:25] Caller 12:  
-Yes.
+Yes, Art.
 
 [00:59:25] Art Bell:  
 Yes, sir. Yes.
@@ -832,7 +832,13 @@ Hello.
 Hello.
 
 [01:06:39] Caller 14:  
-Hi, Art. Hi. Yeah, I want to predict that a catastrophic event of some sort will happen that will usher in a great revival. The guy that was on before me kind of stole my idea, but he did. I've been having this feeling for quite a while now, and I think it'll happen this year.
+Hi, Art.
+
+[01:06:40] Art Bell:  
+Hi.
+
+[01:06:41] Caller 14:  
+Yeah, I want to predict that a catastrophic event of some sort will happen that will usher in a great revival. The guy that was on before me kind of stole my idea, but he did. I've been having this feeling for quite a while now, and I think it'll happen this year.
 
 [01:07:03] Art Bell:  
 Okay, but you think a catastrophe of some sort, even greater than 9/11, is going to bring it in?
@@ -1117,13 +1123,19 @@ Bad news for everybody.
 You know, an object of sufficient size would simply take out the biosphere for about 10 years, and that means we go with it.
 
 [01:19:20] Art Bell:  
-We go with it. So. Yeah. So it would have to be an international effort of some kind.
+We go with it. So.
+
+[01:19:21] Caller 17 (Joe):  
+Yeah.
+
+[01:19:22] Art Bell:  
+So it would have to be an international effort of some kind.
 
 [01:19:25] Caller 17 (Joe):  
-It would indeed. All right.
+It would indeed.
 
-[01:19:27] Art Bell:  
-You stay. You stay in touch with me.
+[01:19:26] Art Bell:  
+All right. You stay. You stay in touch with me.
 
 [01:19:30] Caller 17 (Joe):  
 Big players, of course, will have to, you know, take the biggest part in it. In other words, the U.S., Russia, probably China.
@@ -1870,7 +1882,13 @@ Mine would be right if I you know if I predicted that.
 On the other hand,
 
 [02:01:02] Caller 27 (Mikey):  
-On the other hand, if she was right, I'd be wrong. So. All right. No, my prediction is that in June of 2002, there will be an abnormally high birth rate.
+On the other hand, if she was right, I'd be wrong. So.
+
+[02:01:08] Art Bell:  
+All right.
+
+[02:01:09] Caller 27 (Mikey):  
+No, my prediction is that in June of 2002, there will be an abnormally high birth rate.
 
 [02:01:21] Art Bell:  
 Birth rate. Ah, in June, 2002. That's not exactly a hard thing to predict, is it? And I know exactly how you're doing it.

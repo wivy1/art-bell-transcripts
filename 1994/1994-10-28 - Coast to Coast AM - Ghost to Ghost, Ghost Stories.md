@@ -2372,7 +2372,13 @@ I'm on a cellular phone, so I'm going to pull over side of the road. I had two i
 All right.
 
 [02:36:13] Caller 36:  
-We moved into a house about 13 years ago. It's a mobile home, and a couple after we moved in, strange things started happening. But they'd never happen when my husband was around. My jewelry would come up missing. Important telephone numbers I'd leave by the telephone if I left the room, like overnight or had gone to work, they would come up missing. All kinds of strange things started happening, and I talked to my husband about it. He thought I was flipping my wick, and he really thought, you know, I had really lost it. Had this really bad feeling of foreboding coming over me constantly, you know, almost like a depression type thing.
+We moved into a house about 13 years ago. It's a mobile home, and a couple after we moved in, strange things started happening. But they'd never happen when my husband was around.
+
+[02:36:26] Art Bell:  
+Hmm.
+
+[02:36:27] Caller 36:  
+Um, my jewelry would come up missing. Important telephone numbers I'd leave by the telephone if I left the room, like overnight or had gone to work, they would come up missing. All kinds of strange things started happening, and I talked to my husband about it. He thought I was flipping my wick, and he really thought, you know, I had really lost it. Had this really bad feeling of foreboding coming over me constantly, you know, almost like a depression type thing.
 
 [02:37:01] Art Bell:  
 I know about those. Yes.
@@ -2908,7 +2914,13 @@ Yeah, well, those are kind of freaky circumstances anyway. I mean, any dig, anyt
 Yeah, yeah, it was quite an experience. I remember it to this day.
 
 [03:11:25] Art Bell:  
-Appreciate the story, sir. Thank you. All right. There's one from Europe. That's another thing. These stories that you're hearing are not confined at all to this country. Our program is, and Canada and Mexico, I guess, and so those are the ones we're hearing. But I guarantee you that with a serious, “We’re not going to laugh at you,” kind of approach, you could put this program on in Europe, any nation, any language, and you could get the same kind of responses. Toll-free line, you're on the air. Good morning.
+Appreciate the story, sir. Thank you.
+
+[03:11:27] Caller 45:  
+All right. Good night.
+
+[03:11:28] Art Bell:  
+There's one from Europe. That's another thing. These stories that you're hearing are not confined at all to this country. Our program is, and Canada and Mexico, I guess, and so those are the ones we're hearing. But I guarantee you that with a serious, “We’re not going to laugh at you,” kind of approach, you could put this program on in Europe, any nation, any language, and you could get the same kind of responses. Toll-free line, you're on the air. Good morning.
 
 [03:11:59] Caller 46 (Kirk):  
 Hi, Art, this is Kirk in Medford, Oregon.

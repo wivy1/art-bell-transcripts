@@ -230,10 +230,22 @@ If I did ever try to stop him or doing anything, as a matter of fact, I will tel
 All right, well, let's talk about that a little bit. In 1991, Dr. Dobecki, working with the John West team, undertook a series of seismic tests in the vicinity of the Sphinx. In one area, in front of the Sphinx and Valley Temples, his tests showed various tunnels and structures which have recently successfully been uncovered by yourself and your excavation team, Dr. Dobecki's studies also suggested the existence of a rectangular anomaly, possibly man-made, measuring a nine by twelve meters, about eleven meters beneath the paws of the Sphinx. Have you any intention of excavating this area as well in the near future?
 
 [00:17:37] Zahi Hawass:  
-You know, Art, I was going to leave all of this for you as a moderator and a judge in this debate to talk about. But I will tell you one thing about that. Ah, you know, it's true that they said that, and have the report, and the Florida State University, as you know, they said that. But in 1977, Stanford Research Institute. They came to Egypt and they did. They used radar. Yes. And they sat in front of the two paws of the Sphinx.
+You know, Art, I was going to leave all of this for you as a moderator and a judge in this debate to talk about. But I will tell you one thing about that. Ah, you know, it's true that they said that, and have the report, and the Florida State University, as you know, they said that. But in 1977, Stanford Research Institute. They came to Egypt and they did. They used radar.
 
-[00:18:12] Art Bell:  
-Right. Right.
+[00:18:07] Art Bell:  
+Yes.
+
+[00:18:07] Zahi Hawass:  
+And they sat in front of the two paws
+
+[00:18:10] Art Bell:  
+Right.
+
+[00:18:10] Zahi Hawass:  
+of the Sphinx.
+
+[00:18:11] Art Bell:  
+Right.
 
 [00:18:12] Zahi Hawass:  
 And on the right side of the paw of the Sphinx, there is this room. And they asked to drill that. And they wrote a proposal to the permanent committee in Egypt, which they are the people who are responsible to give permission. It is not me, as everyone is saying.
@@ -881,7 +893,13 @@ We discovered many interesting things. You know, the most interesting is really 
 Genetic studies.
 
 [01:12:32] Zahi Hawass:  
-Yes. Oh. Is going to be done by the by Hawaii State University in Honolulu, and we sent pieces from these bones last week.
+Yes.
+
+[01:12:32] Art Bell:  
+Oh.
+
+[01:12:33] Zahi Hawass:  
+Is going to be done by the by Hawaii State University in Honolulu, and we sent pieces from these bones last week.
 
 [01:12:43] Art Bell:  
 When do you think all of this information will generally be released to the world?

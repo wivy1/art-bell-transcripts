@@ -1007,10 +1007,10 @@ Why? Thank you.
 And I just wanted to make some comments about tonight's guest caller. I mean, the guy you had interviewed earlier.
 
 [01:09:03] Art Bell:  
-Oh yes.
+Oh yes. Uh-huh. Sure.
 
-[01:09:06] Caller 7:  
-Sure. And I think that I would probably fall in line with one of those individuals who'd probably, you know, be found in the fossil record. Unfortunately.
+[01:09:05] Caller 7:  
+And I think that I would probably fall in line with one of those individuals who'd probably, you know, be found in the fossil record. Unfortunately.
 
 [01:09:14] Art Bell:  
 In other words, you don't think you're going to make it through the change, whatever it is.
@@ -1402,13 +1402,19 @@ Well, first of all, I want to say I'm calling and saying hello from Fantastic Fo
 Ah, the Pirates,
 
 [01:28:16] Caller 13 (Matt):  
-Which are great friends of ours. And I wanted to say that I have seen something here that was pretty strange last spring. Oh. And I checked the Davenport website, you know, for sightings, and there's very little that comes out of Russia.
+Which are great friends of ours. And I wanted to say that I have seen something here that was pretty strange last spring.
+
+[01:28:24] Art Bell:  
+Oh.
+
+[01:28:25] Caller 13 (Matt):  
+And I checked the Davenport website, you know, for sightings, and there's very little that comes out of Russia.
 
 [01:28:32] Art Bell:  
-You bet,
+You bet. I know.
 
-[01:28:33] Caller 13 (Matt):  
-I know. Yeah, but this one was rather strange. It looked like a contrail, and it was last spring, and we saw it in the north of, you know, facing north. And I don't know really what to make of it, so I never reported it or anything like that.
+[01:28:34] Caller 13 (Matt):  
+Yeah, but this one was rather strange. It looked like a contrail, and it was last spring, and we saw it in the north of, you know, facing north. And I don't know really what to make of it, so I never reported it or anything like that.
 
 [01:28:51] Art Bell:  
 Okay, then what? What is it? You say it was like a contrail. What gives you the idea it was not a contrail?

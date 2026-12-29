@@ -56,7 +56,7 @@ Right. And so our entire this is it's very it's hard for me to get my mind aroun
 Wait, wait, wait, wait! I'm talking about people in the know who are putting big, big money into the market, not just the guys yelling for the trades, but the people investing. Matt,
 
 [00:07:50] Matt Savinar:  
-I'll tell you one of for the most part they're subject to the same sort of blind spots that the average person is subject to. So most people are even at the highest levels of our society are in total denial. Now there are some who are not in denial. One of Bush's friends, a man by the name of Richard Rainwater, who's worth multi billions of dollars, a year and a half ago in the year-end investing issue of Fortune Magazine, they did an entire special on him, and he said he pulled $500 million out of the stock market because he's expecting things to quote blow up. And in there, they came out and they took a picture of me, and I've got it up on the site. If you click about about us or about me, and he reads my site every day, and he reads the other peak oil sites. So there are some people who have big money who are preparing for this, but I think the majority aren't as much. It's hard to believe that.
+I'll tell you one of for the most part they're subject to the same sort of blind spots that the average person is subject to. So most people are even at the highest levels of our society are in total denial. Now there are some who are not in denial. One of Bush's friends, a man by the name of Richard Rainwater, who's worth multi billions of dollars, a year and a half ago in the year-end investing issue of Fortune Magazine, they did an entire special on him, and he said he pulled $500 million out of the stock market because he's expecting things to quote blow up. And in there, they came out and they took a picture of me, and I've got it up on the site. If you click about about us or about me, and he reads my site every day, and he reads the other peak oil sites. So there are some people who have big money who are preparing for this, but I think the majority aren't as much. It's hard to believe that they aren't.
 
 [00:08:47] Art Bell:  
 What do you know about the theory of abiotic oil?
@@ -380,7 +380,7 @@ What are your personal plans?
 Well, I just actually came back from a trip scouting a part of the world that I think has a chance of missing the worst. Unfortunately, it. I probably best if I don't say where.
 
 [00:37:44] Art Bell:  
-Oh no, I was just going to force it from you.
+Oh no, I was just going to force it from you. Come on.
 
 [00:37:47] Matt Savinar:  
 Well, the problem is there's people. You know, my site's quite popular, and there are people out there who think that I'm getting inside information from whoever about, you know, how things are going to fall apart and where to move and all that sort of stuff. And I'm really

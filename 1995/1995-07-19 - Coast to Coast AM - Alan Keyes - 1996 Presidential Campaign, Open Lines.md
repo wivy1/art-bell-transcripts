@@ -152,7 +152,13 @@ All right.
 You cannot punish the child for the sins of its parents.
 
 [00:13:07] Art Bell:  
-All right. One. One final category: the toughest of all, perhaps, the life of the mother.
+All right. One -
+
+[00:13:07] Alan Keyes:  
+And to do so is simply unjust.
+
+[00:13:09] Art Bell:  
+One final category: the toughest of all, perhaps, the life of the mother.
 
 [00:13:14] Alan Keyes:  
 Well, see, the life of the mother exception isn't tough at all for me because, in principle, that's the one exception that has to be made because, according to our doctrine of liberty, we have an unalienable right to life. That word "unalienable" means that it cannot be surrendered under any circumstances whatsoever, and so we cannot coerce the mother into doing something that, according to our doctrine of freedom, she has no right to do.
@@ -1185,13 +1191,25 @@ Actually, that's not as true as it used to be. Thanks to some thanks to the Supr
 The problem is, is that when a Black person is going to qualify, say, as a police officer, or is going, or a Black company wants to get a certain contract, that company generally, or that Black person generally, has to go to a white person and ask that white person for a job. Now, are you racist? Let me make my point. If that white person happens to dislike Black people, have a cousin who happens to be a buddy of his that he wants to push up a couple notches, and guess what? That minority person is not going to get that position.
 
 [01:44:43] Caller 9 (DJ):  
-Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people. I'm sure it's happened to you before. It's called nepotism, not racism.
+Well, guess what, Charlie? It happens to white people too. It happens to Asian people. It happens to Black people. It happens to Hispanic people.
+
+[01:44:49] Caller 8 (Charles):  
+Of course it happens to people, and it's not -
+
+[01:44:51] Caller 9 (DJ):  
+I'm sure it's happened to you before. It's called nepotism, not racism.
 
 [01:44:54] Caller 8 (Charles):  
-Whatever the hell it's called. We have to protect certain people in our society. Why?
+It's called whatever -
 
-[01:45:00] Caller 9 (DJ):  
-Why do they deserve preferential treatment over anyone else? Are men created equal? Why? This is what I don't understand about this. According to the Constitution of the United States of America, all men are created equal.
+[01:44:55] Caller 9 (DJ):  
+Nepotism.
+
+[01:44:56] Caller 8 (Charles):  
+Whatever the hell it's called. We have to protect certain people in our society.
+
+[01:44:59] Caller 9 (DJ):  
+Why? Why do they deserve preferential treatment over anyone else? Are men created equal? Why? This is what I don't understand about this. According to the Constitution of the United States of America, all men are created equal.
 
 [01:45:13] Caller 8 (Charles):  
 That's true.
