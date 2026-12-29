@@ -2175,7 +2175,13 @@ Well, radio is primarily an aural medium.
 Oh yes.
 
 [01:57:20] Caller 21 (Ray):  
-And back in the bad old days, we had proper analog meters, so it was really easy to tell when the pin was getting banged.
+And back in the bad old days, we had proper analog meters.
+
+[01:57:25] Art Bell:  
+That's true.
+
+[01:57:25] Caller 21 (Ray):  
+So it was really easy to tell when the pin was getting banged.
 
 [01:57:30] Art Bell:  
 Okay. All right. You said you had a couple things.
@@ -2496,10 +2502,16 @@ Hey, real quick, I know we're slow on time. Hey, I had a couple questions about 
 What do you consider to be verifiable when it comes to UFOs?
 
 [02:10:44] Caller 25:  
-Believable people like you know, like the one your triangle story. It was a good one. I like that.
+Believable people like you know, like the one your triangle story. It was a good one. I like that. You know, I-
 
 [02:10:51] Art Bell:  
-But it's not. Well, it was verified actually by the newspaper. So many people said, you know, we live in a day and age, sir, when you really can't trust any photograph. I mean, everything can be jimmyed. Even video can be-
+But it's not- Well, it was verified actually by the newspaper.
+
+[02:10:55] Caller 25:  
+Yeah.
+
+[02:10:55] Art Bell:  
+So many people said, you know, we live in a day and age, sir, when you really can't trust any photograph. I mean, everything can be jimmyed. Even video can be-
 
 [02:11:04] Caller 25:  
 Exactly.
@@ -2591,11 +2603,11 @@ You're really a Hollywood resident. Can you tell me how many times has the Holly
 [02:19:11] Caller 26 (Eagle):  
 Oh God, really? You really want me to get into that?
 
-[02:19:15] Art Bell:  
+[02:19:17] Art Bell:  
 I was just curious.
 
-[02:19:18] Caller 26 (Eagle):  
-That goes back to the '60s with that bank building that got destroyed in the earthquake or whatever that whatever bank building next to that whatever bank building. But yeah, I know my topography pretty well around here. I grew up here. But yes. Wow. Okay.
+[02:19:17] Caller 26 (Eagle):  
+Come on! That goes back to the '60s with that bank building that got destroyed in the earthquake or whatever that whatever bank building next to that whatever bank building. But yeah, I know my topography pretty well around here. I grew up here. But yes. Wow. Okay.
 
 [02:19:37] Art Bell:  
 Wow.
@@ -2691,7 +2703,13 @@ And well, wait a minute. It gets better.
 Okay.
 
 [02:24:25] Caller 27 (Scott):  
-The mother was so distraught. My former mother-in-law's mother was so distraught at the death of her child who played the piano that she ordered the piano be put on the back porch, facing so that no one could get access to the keyboard because it would only remind her of her dead child. Now, my wife and I. There were several other things. Long story.
+The mother was so distraught. My former mother-in-law's mother was so distraught at the death of her child who played the piano that she ordered the piano be put on the back porch, facing so that no one could get access to the keyboard because it would only remind her of her dead child.
+
+[02:24:43] Art Bell:  
+Mm-hmm.
+
+[02:24:44] Caller 27 (Scott):  
+Now, my wife and I- There were several other things. Long story short.
 
 [02:24:47] Art Bell:  
 Okay, I don't have several other things. Time for several other things. So,

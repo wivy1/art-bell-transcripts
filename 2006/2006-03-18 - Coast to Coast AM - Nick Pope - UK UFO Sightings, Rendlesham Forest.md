@@ -1707,8 +1707,11 @@ No one tried. No one tried to engage this craft.
 [01:29:03] Art Bell:  
 Well -
 
-[01:29:05] Art Bell:  
-And now why not?
+[01:29:05] Nick Pope:  
+And, and now, of course-
+
+[01:29:06] Art Bell:  
+Why, why not?
 
 [01:29:09] Nick Pope:  
 Well, I don't know the answer to that, but knowing the technology of these things, it's probably a good good job that they didn't.

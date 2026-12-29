@@ -207,7 +207,13 @@ I'm protected by keeping my head straight in the sand. Yeah, sure, I can go with
 So anyway, I'm and I'm kind of getting close to retirement too. So I would encourage a lot of people to learn remote viewing, really, really learn it and keep themselves safe.
 
 [00:25:52] Art Bell:  
-Okay, here we've got a little hitch, right? Now I know that you produce remote viewing material so people can learn to remote view themselves.
+Okay, here we've got a little hitch, right?
+
+[00:25:56] Edward A. Dames:  
+Mm-hmm.
+
+[00:25:56] Art Bell:  
+Now I know that you produce remote viewing material so people can learn to remote view themselves.
 
 [00:26:01] Edward A. Dames:  
 And I offer unlimited follow-on training too. At least I will be for the next whatever.
@@ -815,10 +821,10 @@ I don't- I don't have a problem. I mean, if there's a company that's actually, y
 I mean, this is such common knowledge in the field that I'm, you know, I'm surprised there's even questions about it. Just like, you know,
 
 [01:00:03] Art Bell:  
-It's not common knowledge to me. I know of energy companies, Shell, Mobil, BP. Well,
+It's not common knowledge to me. I know of energy companies, Shell, Mobil, BP.
 
 [01:00:13] Jim Bell:  
-Well, energy service companies get actually get their money. I don't know if they get it from BP, but they get money. You know, their upfront money that they invest comes from a utility consortium.
+Well, well, energy service companies get actually get their money. I don't know if they get it from BP, but they get money. You know, their upfront money that they invest comes from a utility consortium.
 
 [01:00:24] Art Bell:  
 Okay.
@@ -1307,7 +1313,7 @@ You know, a big entity can do it, very green things, and end up making money, an
 We're toast.
 
 [01:17:43] Art Bell:  
-Yeah, you got that. We're toast. Straight ahead. So, my question is: How dire are the signs that we have right now? I mean, we do have weather changes. Jim, we have problems with our atmosphere. We have concerns about the sun, and just our general environmental situation appears to be dire. How dire?
+We're toast. Yeah, you got that. We're toast. Straight ahead. So, my question is: How dire are the signs that we have right now? I mean, we do have weather changes. Jim, we have problems with our atmosphere. We have concerns about the sun, and just our general environmental situation appears to be dire. How dire?
 
 [01:18:10] Jim Bell:  
 Well, we can't do anything about the sun, but we can do stuff. We can do something about the earth. You know, yes. You know, and it is very dire. I mean, I'm not. I'm not trying to soft pedal it or say, hey, you know, it's not as bad as we think. I think it's probably worse than we think.
@@ -1535,7 +1541,13 @@ All right, go ahead, throw in hydropower.
 I think it's only like 5 or 6%.
 
 [01:27:43] Art Bell:  
-5 or 6%. The rest of it -
+5 or 6%.
+
+[01:27:46] Jim Bell:  
+Yeah.
+
+[01:27:46] Art Bell:  
+The rest of it -
 
 [01:27:47] Jim Bell:  
 Is all fossil fuel.
@@ -1829,10 +1841,10 @@ How about a small f, like fusion? Now we talked about nuclear. Well, there are p
 Well, if I can cover only 20% of my buildings and parking lots with solar panels and get all the energy I need with no danger of anything, you know, no 100 million degrees centigrade temperature to hold. I mean, magnetic bottles don't hold neutrons. I mean, yeah, you can maybe contain the positive and negative charges, but you're not going to contain the neutrons. So the result will be the whole plant will become radioactive.
 
 [01:44:16] Art Bell:  
-Well, okay, you know we don't have fusion yet, but I'm presuming that.
+Well, okay, you know we don't have fusion yet, but I'm presuming that someday -
 
 [01:44:20] Jim Bell:  
-Well, but I mean, solar panels are warrantied by Shell Solar, BP Petroleum, Sharp Solar.
+Yeah. Well, but I mean, solar panels are warrantied by Shell Solar, BP Petroleum, Sharp Solar.
 
 [01:44:28] Art Bell:  
 Absolutely. What about -

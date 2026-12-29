@@ -54,7 +54,7 @@ The fly. That's right.
 Okay. So all of that was in the movie. And
 
 [00:11:14] Joel Martin:  
-It's all too much.
+Yes, it's all too much.
 
 [00:11:16] Art Bell:  
 Okay, I know that. I know that. Look, any author who's ever had a story turned into a movie knows that they're going to slaughter his book and what he wrote. So
@@ -215,7 +215,13 @@ I guess I've been involved in most major paranormal happenings in the last many,
 Yes. Oh yeah.
 
 [00:28:12] Art Bell:  
-Yeah. Okay. So that had to be part of the overall plan, as it were. So you're telling me that the lawyer Weber, right, and George Lutz sat down and cooked up the book in the movie and the details based on the stuff you just said, is that about right?
+Yeah. Okay.
+
+[00:28:13] Joel Martin:  
+Yeah.
+
+[00:28:13] Art Bell:  
+So that had to be part of the overall plan, as it were. So you're telling me that the lawyer Weber, right, and George Lutz sat down and cooked up the book in the movie and the details based on the stuff you just said, is that about right?
 
 [00:28:34] Joel Martin:  
 That's about right. Maybe that is right. It's not about. It is. That's accurate.
@@ -2021,6 +2027,9 @@ Thank you.
 [02:23:31] Caller 14:  
 I was just calling about. I saw a documentary with Ronnie DeFeo, and he claimed that his sister did help him, and that's how everyone was killed in their beds. And he claims that she committed suicide after.
 
+[02:23:45] Art Bell:  
+Really?
+
 [02:23:47] Art Bell:  
 Really? Are you?
 
@@ -2029,6 +2038,9 @@ Did the shooting.
 
 [02:23:48] Art Bell:  
 Gentlemen, are you aware of this documentary?
+
+[02:23:50] Caller 14:  
+Yeah.
 
 [02:23:52] Joel Martin:  
 I'm not aware of the documentary, but I'm aware of that theory from somebody who told it to me that Dawn, his sister, did help him, and that she may have taken her own life, or if Ronnie didn't kill her, she did it to herself. It's a matter of opinion.

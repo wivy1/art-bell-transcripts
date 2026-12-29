@@ -1003,7 +1003,13 @@ Oh, really?
 Yeah, I because if you in that state, you're capable of getting information that you did not have or have access to when you're in the physical body. So I believe that in some cases, not 100%, but in some cases when you're in the out-of-body, because it's an altered state of consciousness, when you're in the out-of-body experience, you do have access to super consciousness.
 
 [01:07:55] Art Bell:  
-All right. Are all of OBEs in the here and now? In other words, every time you do an OBE, are you traveling to a place in the here and now, or have you found that you have traveled into the past and or into the future in some OBEs?
+All right. Are all of OBEs in the here and now? In other words, every time you do an OBE, are you traveling to a place in the here and now,
+
+[01:08:09] Albert Taylor:  
+Well -
+
+[01:08:09] Art Bell:  
+Or have you found that you have traveled into the past and or into the future in some OBEs?
 
 [01:08:16] Albert Taylor:  
 First of all, there is no time in that in the out-of-body experience. You could feel like you had a three-hour experience and come back and look at the clock and find that you've only been gone for fifteen, twenty minutes. There's no time. It's irrelevant. But yes, access to the past and the future is something definitely possible. I've experimented so many ways, trying new things. That's one of the things I did do. But I've also that's probably one of the only and few warnings that I give to people is I warn them against traveling in the future because it is a very real experience. And any data that you gain from the future,

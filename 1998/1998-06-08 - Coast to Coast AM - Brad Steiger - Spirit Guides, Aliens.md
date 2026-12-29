@@ -230,7 +230,13 @@ Oh, listen, I believe it because whenever you talk about ghosts and poltergeists
 Exactly. But I got into mediumship. I got into everything and got through. I will always remember and bless Norman Mailer. I was on a panel show where everyone was just really socking it to me, but good old Norman stood by me and applauded the work and said he was going to run out right after the show and buy a copy.
 
 [00:19:24] Art Bell:  
-All right. Well, maybe we'll talk more about it in a moment. Hold on, Brad. We're at the bottom of the hour. My guest is Brad Steiger, and we're going to be talking about the strange and the unusual this night with him, and that is right up his alley. What he's been doing all his life: Sex and the Supernatural. Lancer Books, 1968. We'll have to ask about that. I'm Art Bell. This is Coast to Coast AM. Well, all right. Back now to Brad Steiger. How about that, Brad? A 5.1 at Mammoth. Yes. One day to be the land of a new volcano.
+All right. Well, maybe we'll talk more about it in a moment. Hold on, Brad. We're at the bottom of the hour. My guest is Brad Steiger, and we're going to be talking about the strange and the unusual this night with him, and that is right up his alley. What he's been doing all his life: Sex and the Supernatural. Lancer Books, 1968. We'll have to ask about that. I'm Art Bell. This is Coast to Coast AM. Well, all right. Back now to Brad Steiger. How about that, Brad? A 5.1 at Mammoth.
+
+[00:20:01] Brad Steiger:  
+Yes.
+
+[00:20:02] Art Bell:  
+One day to be the land of a new volcano.
 
 [00:20:04] Brad Steiger:  
 Yes, and St. Helens is acting up again too.
@@ -323,7 +329,19 @@ What do you think? What do you think guardian angels are? I mean, what are they?
 Well, here again, now we have. When we answer that, we have to answer in regard to various cosmological reference points, depending upon our audience and to whom precisely we are speaking.
 
 [00:29:21] Art Bell:  
-Well, you're speaking to people who. Some people. Yep. I'm sorry. No, I'm sorry. I didn't mean to. I said when you're talking to my audience, you're talking to people who are open-minded and ready to listen.
+Well, you're speaking to people who are-
+
+[00:29:22] Brad Steiger:  
+Now, some people got-
+
+[00:29:23] Art Bell:  
+Yep.
+
+[00:29:24] Brad Steiger:  
+I'm sorry.
+
+[00:29:25] Art Bell:  
+No, I'm sorry. I didn't mean to interrupt. I said when you're talking to my audience, you're talking to people who are open-minded and ready to listen.
 
 [00:29:33] Brad Steiger:  
 Right. They will accept why I put guardian angels and spirit guides together because a lot of people were upset with that. You see, strictly speaking, spirit guide is associated with well, with the Native American tradition, with our totem. Spirit guide is what mediums say they have that takes them to the other side to get their sources, and angels, of course, come from the heavenly kingdom. I put them together in saying we don't know. I mean, who are we to be that presumptuous? Though many of us are, to make the separation. I'm saying that when from the other side or from the unseen world we receive a benevolent assistance, then that is serving the same function. Now, in the book, I also put in all the cautions about we don't worship them, we don't pray to them, and I have learned so much. I've already said it once tonight, but the time I've spent with shamans from different tribes, and there it's a dictum that when you go on your vision quest and you receive your guide, you don't then call upon your guide. You know, help me with this guide. No, I need a little help here. Help me find a parking place. That is not what a guide is for. I mean, you're very. It is simply then your assistance or your symbol or your contact on the other side. The same way I have had, and I write about in the book, the appearance of angels or guides in my life. I can't control this. I wouldn't presume to try. I wouldn't. And there have been times I would like to say, I need a little help here, guys. But the help has come, and in a number of instances, by entities that are just as solid as any physical entity could possibly be. To the point, as I write in the book, the first time this happened to me, I tried to punch. I tried to punch the figure.

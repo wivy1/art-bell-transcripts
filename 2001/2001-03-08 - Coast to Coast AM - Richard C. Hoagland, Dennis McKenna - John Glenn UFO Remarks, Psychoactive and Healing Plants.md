@@ -242,7 +242,13 @@ Hello, Art.
 Hi there.
 
 [00:31:16] Caller 1:  
-From Hawaii. Yes. And I have a couple ham radio questions for you, if you don't mind.
+From Hawaii.
+
+[00:31:17] Art Bell:  
+Yes.
+
+[00:31:18] Caller 1:  
+And I have a couple ham radio questions for you, if you don't mind.
 
 [00:31:22] Art Bell:  
 Sure, fire away.
@@ -683,7 +689,13 @@ Thank you, International Journal of Phytotherapy and Phytopharmacology. Wonderfu
 Heffter.
 
 [00:49:20] Art Bell:  
-Okay, Heffter. I'll be confused with Hefner. I understand. Okay, a non-profit scientific organization dedicated to the investigation of therapeutic applications for psychedelic plants and compounds. He has also served as board member and research advisor to Botanical Dimensions, a non-profit organization dedicated to the investigation of ethnobotanically significant plants. He was a primary organizer and key scientific collaborator for the Hoasca Project, an international biomedical study of hoasca, a psychoactive drink used in ritual contexts by indigenous peoples and syncretic religious groups in Brazil. He has conducted extensive-
+Okay, Heffter Research Institute.
+
+[00:49:22] Dennis McKenna:  
+Not to be confused with Hefner.
+
+[00:49:23] Art Bell:  
+I understand. Okay, a non-profit scientific organization dedicated to the investigation of therapeutic applications for psychedelic plants and compounds. He has also served as board member and research advisor to Botanical Dimensions, a non-profit organization dedicated to the investigation of ethnobotanically significant plants. He was a primary organizer and key scientific collaborator for the Hoasca Project, an international biomedical study of hoasca, a psychoactive drink used in ritual contexts by indigenous peoples and syncretic religious groups in Brazil. He has conducted extensive-
 
 [00:50:03] Dennis McKenna:  
 Ethnobotanical-
@@ -1583,7 +1595,13 @@ Yes.
 And most people, in fact, who have, you know, in which these things have played a role, are anything but dysfunctional. You know, they are generally high-functioning, creative people, often on the cutting edge of whatever their field is. I mean, the whole computer and net revolution, you know the Silicon Valley revolution was largely spearheaded by people who were involved with psychedelics. So there is that element. You know, it doesn't. You know, again, in a very, very small number of cases, some people do run into problems.
 
 [02:28:51] Art Bell:  
-Something went wrong. Sure. Most. No, he was right. In the great majority of cases, these people are now productive citizens. All right, we've got a break here. We'll be right back. Doctor Dennis McKenna is my guest. I'm Art Bell, and this is Coast to Coast AM.
+Something went wrong. Sure.
+
+[02:28:53] Dennis McKenna:  
+But most people do-
+
+[02:28:54] Art Bell:  
+No, he was right. In the great majority of cases, these people are now productive citizens. All right, we've got a break here. We'll be right back. Doctor Dennis McKenna is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:30:18] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -2195,7 +2213,19 @@ Right.
 As compared to something that has been chemically altered, or let's say, for example, speed, which is horrible.
 
 [03:17:36] Art Bell:  
-Yeah. Oh, of course it is. Yeah. That's the whole point that Dr. McKenna was trying to make. That, in essence, we have relationships with plants, and that should be separated from those who, you know, take the coca plant, for example, and mash it and change it and put it through chemical changes, and then on the other side out pops a cocaine or crack or whatever, you know they're very different things. But is our government smart enough to separate these? No, they're down there defoliating as fast as they can.
+Yeah. Oh, of course it is.
+
+[03:17:38] Caller 14:  
+Yeah.
+
+[03:17:38] Art Bell:  
+That's the whole point that Dr. McKenna was trying to make. That, in essence, we have relationships with plants,
+
+[03:17:45] Caller 14:  
+Yeah.
+
+[03:17:45] Art Bell:  
+And that should be separated from those who, you know, take the coca plant, for example, and mash it and change it and put it through chemical changes, and then on the other side out pops a cocaine or crack or whatever, you know they're very different things. But is our government smart enough to separate these? No, they're down there defoliating as fast as they can.
 
 [03:18:11] Caller 14:  
 And my also why are all of these things classified as narcotics when a narcotic is a certain thing?
@@ -2495,7 +2525,13 @@ Ah, who?
 Loreena McKennitt.
 
 [03:28:23] Art Bell:  
-Oh. Loreena. Oh, yes. Very good point. She said that she would do an interview, but that the time wasn't right. So I should follow up on that and see if I can get Loreena McKennitt.
+Oh.
+
+[03:28:24] Caller 20:  
+Loreena.
+
+[03:28:24] Art Bell:  
+Oh, yes. Very good point. She said that she would do an interview, but that the time wasn't right. So I should follow up on that and see if I can get Loreena McKennitt.
 
 [03:28:35] Caller 20:  
 Well, now that you're back, I mean that was one of the things I was really hoping that would happen. And one other thing, Art, did he mention? Did the doctor, did Steve mention something about where in the spectrum of all of this, the cannabis and marijuana fell? Is that a psychedelic?

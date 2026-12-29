@@ -4303,7 +4303,22 @@ But I predict that there's not going to be any major earthquakes in California. 
 I believe in rainbows.
 
 [02:40:19] Caller 52 (Mike):  
-Yeah, and they were wrong. They were absolutely wrong. And it's easy to make conject- predictions. Right. But when you have to make the call, do we evacuate? Do we move people, or do they stay? Do we create a panic? Do we do this? Do we do that? And you have to be exactly right in your decision.
+Yeah, and they were wrong.
+
+[02:40:20] Art Bell:  
+Rainbows-
+
+[02:40:20] Caller 52 (Mike):  
+They were absolutely wrong. And it's easy to make conject- predictions.
+
+[02:40:25] Art Bell:  
+That's right.
+
+[02:40:25] Caller 52 (Mike):  
+But, but when you have to make the call, do we evacuate? Do we move people, or do they stay? Do we create a panic? Do we do this? Do we do that? And you have to be exactly right in your decision.
+
+[02:40:37] Art Bell:  
+Yep.
 
 [02:40:38] Caller 52 (Mike):  
 You know, it's not something that you can just you know call in and then walk away from.

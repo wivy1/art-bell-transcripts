@@ -669,7 +669,7 @@ Spooky action at a distance, and it was action at a distance that led Einstein t
 Well, I don't understand. There has to be some kind of communication that's occurring between these particles. There has to be, doesn't there?
 
 [01:14:58] Janna Levin:  
-Yes. Well, this isn't a fully understood situation. Quantum mechanics really, really challenges the intuition, and I think nobody would believe it if it weren't for the fact that it's incredibly successful. Which means, if I use quantum theory and I put aside the fact that I don't completely understand what's happening, that it doesn't seem physically possible to me, or it violates all my intuitions about reality and action at distance and what's right and what's possible, and I just use quantum mechanics to calculate things and make predictions, and then I go to an accelerator or a laboratory and I smash particles together and I test those predictions, it is confirmed to remarkable accuracy, greater than any theory we have.
+Yes. Well, this isn't a fully understood situation. Quantum mechanics really, really challenges the intuition, and I think nobody would believe it if it weren't for the fact that it's incredibly successful. Which means, if I use quantum theory and I put aside the fact that I don't completely understand what's happening, that it doesn't seem physically possible to me, or it violates all my intuitions about reality and action at distance and what's right and what's possible, and I just use quantum mechanics to calculate things and make predictions, and then I go to an accelerator or a laboratory and I smash particles together and I test those predictions, it is confirmed to remarkable accuracy, greater than any theory we have. And that's what's so surprising.
 
 [01:15:44] Art Bell:  
 Completely repeatable, right?
@@ -681,7 +681,7 @@ Sorry?
 Completely repeatable. In other words,
 
 [01:15:49] Janna Levin:  
-It's completely repeatable. It matches experiments to stunning, stunning accuracy, and I think that is why physicists have had to accept something they do not fully understand. And so, it's really an important issue to try to understand quantum mechanics, and it's definitely still being talked about.
+Completely repeatable. It, it matches experiments to stunning, stunning accuracy, and I think that is why physicists have had to accept something they do not fully understand. And so, it's really an important issue to try to understand quantum mechanics, and, and it's definitely still, still being talked about.
 
 [01:16:11] Art Bell:  
 Boy, there's something big there, isn't there?

@@ -1049,10 +1049,10 @@ WELI, and it's not when I can listen to it. I can hear beautifully across the So
 Hamden, Connecticut.
 
 [01:09:18] Jane Bell:  
-Yes.
+Yeah.
 
-[01:09:19] Art Bell:  
-That's WELI. Thank you, WELI. And my mom was a Marine. That is until I guess I ended her career.
+[01:09:18] Art Bell:  
+Yes. Mm-hmm. That's WELI. Thank you, WELI. And my mom was a Marine. That is until I guess I ended her career.
 
 [01:09:30] Jane Bell:  
 Absolutely.

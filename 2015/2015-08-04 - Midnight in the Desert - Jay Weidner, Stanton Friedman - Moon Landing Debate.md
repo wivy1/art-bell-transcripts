@@ -111,7 +111,13 @@ Well, it wasn't the size of the Empire State Building.
 No, but all I'm asking is a straight out question. The Saturn V that we saw lifting men ultimately to the moon, that was fake?
 
 [00:19:14] Jay Weidner:  
-It was a real rocket, and it really went off, and everything. But where did it go? I don't know where they went. I'm not going to speculate on where they went. All I can speculate on, all I can do is not speculate and tell you that you know about the filming techniques and also Stanley's confession in The Shining. Yeah, the entire film.
+It was a real rocket, and it really went off, and everything, but-
+
+[00:19:18] Art Bell:  
+Where'd it go?
+
+[00:19:20] Jay Weidner:  
+Well, they- I don't know where they went. I'm not going to speculate on where they went. All I can speculate on, all I can do is not speculate and tell you that you know about the filming techniques and also Stanley's confession in The Shining. Yeah, the entire film.
 
 [00:19:46] Art Bell:  
 All right, I don't know about that, but let's get

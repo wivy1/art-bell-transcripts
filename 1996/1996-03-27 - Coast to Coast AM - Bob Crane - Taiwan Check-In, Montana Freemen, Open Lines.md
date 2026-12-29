@@ -552,10 +552,16 @@ Well, when
 Look, I was in the military. I know about that.
 
 [00:42:08] Caller 2:  
-As I did to uphold the Constitution. That's right.
+As I did to uphold the Constitution.
 
-[00:42:12] Art Bell:  
-Excuse me. That's right. And PDD-25 made constitutional the order Michael New got.
+[00:42:11] Art Bell:  
+That's right.
+
+[00:42:12] Caller 2:  
+Excuse me?
+
+[00:42:13] Art Bell:  
+That's right. And PDD-25 made constitutional the order Michael New got.
 
 [00:42:17] Caller 2:  
 That has made constitutional. What now? What Constitution are we talking about here?
@@ -1547,7 +1553,13 @@ And so the FBI just didn't waltz in there.
 Yeah.
 
 [01:58:49] Caller 12 (Mark):  
-They know they've known about these guys. Yeah. I got a call from the FBI of Montana myself. And so they knew what I was doing, and they knew what they were doing, and if they were doing anything illegal, from what I heard, their very first charge I had to write it down. The very first charge that they charged them with was criminal cynicism.
+They know they've known about these guys.
+
+[01:58:52] Art Bell:  
+Yeah.
+
+[01:58:53] Caller 12 (Mark):  
+I got a call from the FBI of Montana myself. And so they knew what I was doing, and they knew what they were doing, and if they were doing anything illegal, from what I heard, their very first charge I had to write it down. The very first charge that they charged them with was criminal cynicism.
 
 [01:59:13] Art Bell:  
 Criminal what?
@@ -2688,7 +2700,13 @@ No, no, the guy he asked the guy if he could put it in the security office. We s
 Yeah.
 
 [02:47:06] Caller 21 (Darrell):  
-And he said they didn't want to be responsible for any guns or anything like that. I see. They may have took mace or something like that, or pocket knives, and held on to it.
+And he said they didn't want to be responsible for any guns or anything like that.
+
+[02:47:11] Art Bell:  
+I see.
+
+[02:47:11] Caller 21 (Darrell):  
+They may have took mace or something like that, or pocket knives, and held on to it.
 
 [02:47:15] Art Bell:  
 But they didn't want to hold guns, huh?
@@ -3023,7 +3041,13 @@ Well, I did both. I dumped them down.
 Okay.
 
 [02:59:50] Caller 27:  
-Okay, so yes, I looked at the larger, uncompressed image. Good. But I can't see how somebody could look at that and say this is a I don't know spacecraft or.
+Okay, so yes, I looked at the larger, uncompressed image.
+
+[02:59:54] Art Bell:  
+Good.
+
+[02:59:55] Caller 27:  
+But I can't see how somebody could look at that and say this is a I don't know spacecraft or.
 
 [03:00:08] Art Bell:  
 Nobody said it's a spacecraft.

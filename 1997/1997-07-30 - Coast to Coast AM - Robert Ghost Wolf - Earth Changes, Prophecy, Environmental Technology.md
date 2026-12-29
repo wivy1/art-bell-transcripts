@@ -627,7 +627,13 @@ I'll give you some linear dates, and they're approximate dates. The reason why t
 Some might argue that the reason for that is because we are collectively living longer, and I suppose that's some of it. But are you suggesting that Alzheimer's, as a percentage for any given age group, is increasing?
 
 [01:40:45] Robert Ghost Wolf:  
-Yes, as is. I'm seeing it in youth too. I mean, people are losing time. Age is no longer a barrier. It's no longer a requirement. It's not a prerequisite. It's like you don't have to hit 30 to hit it or 40. I mean, I'm seeing it in teenagers. You know, I'm like, where were you? What? What were you thinking about? What were you doing there for four hours? So, yeah, it's. I think, from what I've studied and what I've experienced, it has to do with the fact that we are losing our minerals in our water, in our food, interestingly, and the minerals in the blood are what carry the information. So if we're losing that which keeps us alive, we no longer have that which can record the information. It'd be like going to a tape on a tape recorder and going over it with a magnet and just changing things around and moving it.
+Yes, as is. I'm seeing it in youth too. I mean, people are losing time. Age is no longer a barrier. It's no longer a requirement. It's not a prerequisite. It's like you don't have to hit 30 to hit it or 40. I mean, I'm seeing it in teenagers. You know, I'm like, where were you? What? What were you thinking about? What were you doing there for four hours? So, yeah, it's. I think, from what I've studied and what I've experienced, it has to do with the fact that we are losing our minerals in our water, in our food.
+
+[01:41:19] Art Bell:  
+Interestingly.
+
+[01:41:20] Robert Ghost Wolf:  
+And the minerals in the blood are what carry the information. So if we're losing that which keeps us alive, we no longer have that which can record the information. It'd be like going to a tape on a tape recorder and going over it with a magnet and just changing things around and moving it.
 
 [01:41:39] Art Bell:  
 It's really, really interesting. You should mention that because, as you all know, Dannion came to visit me, and it's one of the major messages he brought me that we are losing our minerals. That in order to be healthy today, you've got to have all kinds of mineral supplements. He talked to me about zinc and lots of other things.
@@ -1086,7 +1092,13 @@ Yes.
 Okay. So how's your ghost dance for the economy and you know the people?
 
 [02:48:38] Robert Ghost Wolf:  
-I think that we've forgotten a very simple message in our evolutionary process, and that's that the strongest thing that we have ever had has been the human spirit. People can cure cancer; they can cure terminal diseases of God knows how many different manifestations through the human spirit, through the raising of the human spirit. And it doesn't matter how you recognize that human spirit, as long as you learn how to come into contact with it. And I think that in this day and age, everything that we're doing-whether you go to a Ghost Wolf workshop, or whether you go to a Dr. Michael Zig workshop, or whether you go to any one of the workshops where teachers are trying to get things out-a lot of the Native American teachers are trying to get things out beyond their spirituality explain the science of what they're talking about and the power of the human mind and the human spirit. Human mind and the human spirit can, what it created, it can discreate.
+I think that we've forgotten a very simple message in our evolutionary process, and that's that the strongest thing that we have ever had has been the human spirit.
+
+[02:48:49] Caller 5 (Yolene):  
+Mm-hmm.
+
+[02:48:50] Robert Ghost Wolf:  
+People can cure cancer; they can cure terminal diseases of God knows how many different manifestations through the human spirit, through the raising of the human spirit. And it doesn't matter how you recognize that human spirit, as long as you learn how to come into contact with it. And I think that in this day and age, everything that we're doing-whether you go to a Ghost Wolf workshop, or whether you go to a Dr. Michael Zig workshop, or whether you go to any one of the workshops where teachers are trying to get things out-a lot of the Native American teachers are trying to get things out beyond their spirituality explain the science of what they're talking about and the power of the human mind and the human spirit. Human mind and the human spirit can, what it created, it can discreate.
 
 [02:49:43] Caller 5 (Yolene):  
 Okay.
@@ -2061,16 +2073,31 @@ Yeah. Well, the first time I heard it, they said it was a Caucasian was here app
 All right, thank you very much for the call. Yeah, I've heard something about that, but I don't know the whole story, and I'm not even sure it's out yet. East of the Rockies. You're on the air with Robert Ghost Wolf.
 
 [04:41:24] Caller 19:  
-Yes, Robert, you mentioned something about we were in our own created labyrinths. I'd like to make a comment about that. That what you're speaking of is mazes, and in a true labyrinth, there are no dead ends or no wrong ways. True, we all follow are following our path, and someone like you or Jeffrey Dahmer would have an equally meaningful you know what I mean.
+Yes, Robert, you mentioned something about we were in our own created labyrinths.
 
-[04:42:02] Robert Ghost Wolf:  
-I don't believe there are any dead ends.
+[04:41:31] Robert Ghost Wolf:  
+Mm-hmm.
+
+[04:41:32] Caller 19:  
+I'd like to make a comment about that. That what you're speaking of is mazes, and in a true labyrinth, there are no dead ends or no wrong ways.
+
+[04:41:45] Robert Ghost Wolf:  
+True.
+
+[04:41:46] Caller 19:  
+We all follow - are following our paths, and someone like you or Jeffrey Dahmer would have an equally meaningful story, if you know what I mean.
+
+[04:42:01] Robert Ghost Wolf:  
+Mm-hmm. I don't believe there are any dead ends.
 
 [04:42:05] Caller 19:  
 Yes, I was just
 
 [04:42:06] Robert Ghost Wolf:  
-Just changes the direction. Exactly.
+Just changes the direction.
+
+[04:42:08] Caller 19:  
+Exactly.
 
 [04:42:11] Art Bell:  
 All right, sounds like you agree. First-time caller line, you're on the air with Robert Morning Sky.

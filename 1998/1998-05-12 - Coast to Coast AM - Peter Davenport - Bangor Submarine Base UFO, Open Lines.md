@@ -1955,7 +1955,7 @@ Oh yeah, no, you'll go anywhere, man.
 Well, I don't know about that, but certainly we are in New York.
 
 [01:58:29] Caller 18 (Bronx Brother):  
-No, I was wondering about the international line.
+Now, uh, I was wondering about the international line.
 
 [01:58:33] Art Bell:  
 Oh, what about it?

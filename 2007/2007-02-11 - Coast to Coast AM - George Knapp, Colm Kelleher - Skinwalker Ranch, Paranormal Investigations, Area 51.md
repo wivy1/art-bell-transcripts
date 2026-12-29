@@ -24,7 +24,13 @@ No matter how hard SETI's tried to detect ET radio signals, very few have been p
 All right, here we go. Unscreened open lines means you've got to have something of interest to say. You've got to get right to the point. You've got to turn your radio down when you get through. West of the Rockies, 800-618-8255. East of the Rockies, 800-825-5033. First-time callers, we love you. Area code 818-501-4721. Wild card line people, 818-501-4109. And if you're out of the country, you get hold of the I think it's the eight, and well, the operator anyway, and you get you dial 800-893-0903. That said, west of the Rockies, you are on the air. Welcome.
 
 [00:14:34] Caller 1:  
-Yeah. Hi. Have a great evening. I got a big brother story and something about 2012. If you're interested.
+Yeah. Hi. Have a great evening.
+
+[00:14:36] Art Bell:  
+Hi.
+
+[00:14:37] Caller 1:  
+I got a big brother story and something about 2012, if you're interested.
 
 [00:14:41] Art Bell:  
 A big brother? Well, sure.
@@ -884,7 +890,13 @@ Yeah, of course.
 And like I said, that happened six times in a row, and I don't think it's a coincidence.
 
 [01:48:33] Art Bell:  
-Now I know there are signs in the area that say lethal force. I guess there are still signs saying lethal force can be used if you go beyond this point. Yeah.
+Now I know there are signs in the area that say lethal force. I guess there are still signs saying lethal force can be used if you go beyond this point.
+
+[01:48:44] George Knapp:  
+Yes.
+
+[01:48:44] Art Bell:  
+Right?
 
 [01:48:45] George Knapp:  
 Yeah.
@@ -1078,10 +1090,13 @@ I don't. I'm sorry to say. I hate to be striking out for you here, but I've read
 [02:12:35] Caller 15 (Jeff):  
 Okay. Well, maybe I'll contact you guys and let you know what I do know about it. Because -
 
-[02:12:39] George Knapp:  
-Please do.
-
 [02:12:39] Art Bell:  
+Well, yeah, please do.
+
+[02:12:40] Caller 15 (Jeff):  
+There's more trickling out.
+
+[02:12:42] Art Bell:  
 Yeah, please do. You said the building is still there despite everything else being demolished. So that's pretty interesting. If you have anything on it, by all means, please get it to us. Mike in Louisiana, you're on with George.
 
 [02:12:53] Caller 16 (Mike):  

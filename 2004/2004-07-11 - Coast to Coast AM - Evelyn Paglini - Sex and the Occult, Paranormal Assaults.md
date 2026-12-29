@@ -1920,7 +1920,13 @@ Yes.
 The first time caller, especially because I heard you say in the very beginning of the program that a caller had called you a couple years ago regarding this, and that was me. And I've been waiting all night long, and I knew I was going to get through.
 
 [02:14:32] Art Bell:  
-That's well, that's incredible. Actually, by itself, it's incredible that you would get here and get here first on top of everything else with millions of people. Wow,
+That's well, that's incredible. Actually, by itself, it's incredible that you would get here and get here first on top of everything else-
+
+[02:14:39] Caller 11:  
+Absolutely.
+
+[02:14:39] Art Bell:  
+With millions of peo- Wow.
 
 [02:14:41] Caller 11:  
 Absolutely.
@@ -2418,10 +2424,10 @@ I know how to do a binding spell, and I know how to. I've had a glamour spell my
 Yes, you've taken on the action.
 
 [02:40:10] Caller 16 (Kathy):  
-Right. Exactly.
+Right. Exactly. So-
 
 [02:40:12] Evelyn Paglini:  
-So very careful. I'd like to talk to you personally.
+Be very careful. I'd like to talk to you personally.
 
 [02:40:15] Caller 16 (Kathy):  
 Okay.
@@ -2528,8 +2534,11 @@ And what they did is they took the life force. That's why the hit.
 [02:44:31] Caller 18 (Bob):  
 Right.
 
+[02:44:31] Art Bell:  
+Right.
+
 [02:44:31] Evelyn Paglini:  
-Right. In the chi in the solar plexus, correct?
+In the chi in the solar plexus, correct?
 
 [02:44:34] Caller 18 (Bob):  
 Well, it was a expelling of air through my body,

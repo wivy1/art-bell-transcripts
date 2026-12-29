@@ -1661,13 +1661,19 @@ Oh gosh,
 Or tested?
 
 [01:53:29] Charles Ostman:  
-I'm not sure I'm supposed to talk about this. I forgive me. I wasn't. I wasn't expecting that kind of a question. Well,
+I'm not sure I'm supposed to talk about this. I- forgive me. I wasn't expecting that kind of a question.
+
+[01:53:36] Art Bell:  
+Well-
+
+[01:53:37] Charles Ostman:  
+I-
 
 [01:53:37] Art Bell:  
-It's a good question.
+It's a good question. What-
 
 [01:53:38] Charles Ostman:  
-That's a wonderful question. I'll say this much: the weapons that I know of, I'll just keep it that way, are for the most part defensive. I mean, the United States
+It's a- no, it's a wonderful question. I'll say this much: the weapons that I know of, I'll just keep it that way, are for the most part defensive. I mean, the United States
 
 [01:53:46] Art Bell:  
 Are these weapons you can you can talk of or know of, or or or can talk of can't. How many? How much classified stuff do you know?

@@ -431,7 +431,13 @@ Thank you for having me here.
 Oh, it's great to have you. You are quite remarkable. I had no idea you're a beautiful woman. How does a beautiful woman have this many brains? That's a really sexist question, isn't it?
 
 [00:39:45] Lisa Randall:  
-Yeah, it is, isn't it? Yeah, they really have nothing to do with each other. I'm not sure. I don't really think of myself as that way, in that way, anyway.
+Yeah, it is, isn't it?
+
+[00:39:46] Art Bell:  
+Yeah.
+
+[00:39:48] Lisa Randall:  
+They really have nothing to do with each other. I'm not sure. I don't really think of myself as that way, in that way, anyway.
 
 [00:39:55] Art Bell:  
 No. I suppose not.

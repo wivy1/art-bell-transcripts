@@ -74,10 +74,10 @@ I've heard it said that it may be either easier or very much harder to clone a h
 I would not be surprised if in private labs somewhere in the world it hasn't been tried. I mean, I would not be surprised, you know, that someone has tried this before because, well, you know, there's always reasons. There could be a desire for fame or infamy, as the case may be. There could be a desire to clone oneself, or you know, whatever. Similar things have probably been tried in the past with other sorts of technologies and stuff. So that somebody has tried, and you know, if someone were able to come up with some evidence for that, I wouldn't be that surprised. I'd be very, very, very surprised if someone said someone's already been successful at this. I would be stunned because that would have required a great deal of research, and that involves humans. And I'm not sure anybody could keep that that quiet.
 
 [00:15:40] Art Bell:  
-Assuming that somebody wanted to clone me, and the technique worked. What was what would they need from me to do that cloning? In other words, what exactly would have to be extracted from me, or peeled from me, or whatever? Great.
+Assuming that somebody wanted to clone me, and the technique worked. What was what would they need from me to do that cloning? In other words, what exactly would have to be extracted from me, or peeled from me, or whatever?
 
-[00:15:56] Kevin FitzGerald:  
-Well, that's actually a very good question because one of the questions that's going to have to be answered now is: Are all your cells, I mean, all your living cells, possible targets for cloning? Because what they did is they took a mammary cell, cell from a sheep mammary gland, out of a pregnant sheep to use. It was an adult sheep, a pregnant adult sheep to use in the cloning. Now the thing is, since the sheep was pregnant, that area obviously was under some rapid changing. It was under some growth pressure as the sheep is getting ready to nurse. And so, the question is: Were those particular characteristics important in this cloning, or could they have used, you know, a cell, say, from the kidney or from the lung or the skin or something?
+[00:15:57] Kevin FitzGerald:  
+Right. Well, that's that's actually a very good question because one of the questions that's going to have to be answered now is: Are all your cells, I mean, all your living cells, possible targets for cloning? Because what they did is they took a mammary cell, cell from a sheep mammary gland, out of a pregnant sheep to use. It was an adult sheep, a pregnant adult sheep to use in the cloning. Now the thing is, since the sheep was pregnant, that area obviously was under some rapid changing. It was under some growth pressure as the sheep is getting ready to nurse. And so, the question is: Were those particular characteristics important in this cloning, or could they have used, you know, a cell, say, from the kidney or from the lung or the skin or something?
 
 [00:16:53] Art Bell:  
 Right.
@@ -410,7 +410,19 @@ Are there religious concerns with regard to cloning? In other words, if it were 
 Well, I mean, if you have identical twins, don't you believe that the two of those have their own unique, you know, souls or human spirits?
 
 [00:55:16] Art Bell:  
-Indeed, but it was an entirely natural process, and I'm coming at it from the religious point of view. Now, one you might suggest is God's hand at work. The other seems to be man's hand at work.
+Indeed, but it was an entirely natural process, and I'm coming at it from the religious point of view.
+
+[00:55:22] Kevin FitzGerald:  
+Sure.
+
+[00:55:22] Art Bell:  
+Now,
+
+[00:55:22] Kevin FitzGerald:  
+Sure.
+
+[00:55:22] Art Bell:  
+one you might suggest is God's hand at work. The other seems to be man's hand at work.
 
 [00:55:29] Kevin FitzGerald:  
 Right, and I think that was some of the. around the birth of Louise Brown, the "quote unquote" first test tube baby. Since this was a, again, "quote unquote" unnatural method of reproduction, was she going to have, in the popular parlance, a soul? And I don't know exactly what her state of life is at the moment, but she's, I gather, a-
@@ -532,7 +544,13 @@ Well, they have recently discovered several genes which seem to be involved in w
 As we continue to map the human genome, and you said we're ahead of schedule, there are going to be all kinds of problems involved. For example, insurance companies. If I was an insurance company and I was able to get the genetic information on Art Bell, oh boy, I'd be very pleased to have that, and I sure as heck would use it before I'd issue a $1 million policy on somebody who is going to have some genetic problem at age 52 years of age and drop dead of a heart attack.
 
 [01:09:48] Kevin FitzGerald:  
-Absolutely, this is a huge issue right now. It's an issue where several states have actually passed laws in order to prevent insurance companies from getting information from genetic tests and screens that people have undergone for various health care reasons. The point being that in some instances, companies have just taken the fact that you went in for a genetic test, not even the result, just the fact that you went in as an indication that you know something is wrong and that they should either drop you or hike your premiums. So, right, this is. I mean, on the one hand, you say, "Well, that's business. That's how they make their profits and everything." But on the other hand, this technology is going to be applied, you're right. We have to work to keep the abuses down, certainly to a minimum. And the insurance industry was built on the idea that you took a group of people, an entire population, you know, in an area, and said, "What is the projected risk for everybody in this group on average?" And that's how you work it out. Well, now if you know specifically for each person what their projected risk is, it seems to me to sort of undermine the whole basis for insurance.
+Absolutely, this is a huge issue right now. It's an issue where several states have actually passed laws in order to prevent insurance companies from getting information from genetic tests and screens that people have undergone for various health care reasons. The point being that in some instances, companies have just taken the fact that you went in for a genetic test, not even the result,
+
+[01:10:19] Art Bell:  
+Oh my.
+
+[01:10:19] Kevin FitzGerald:  
+just the fact that you went in as an indication that you know something is wrong and that they should either drop you or hike your premiums. So, right, this is. I mean, on the one hand, you say, "Well, that's business. That's how they make their profits and everything." But on the other hand, this technology is going to be applied, you're right. We have to work to keep the abuses down, certainly to a minimum. And the insurance industry was built on the idea that you took a group of people, an entire population, you know, in an area, and said, "What is the projected risk for everybody in this group on average?" And that's how you work it out. Well, now if you know specifically for each person what their projected risk is, it seems to me to sort of undermine the whole basis for insurance.
 
 [01:11:10] Art Bell:  
 Are you generally supportive of laws that are protective of this kind of information, genetic information, or do you think this is a genie that's out of the bottle, and laws are just not going to do the trick?
@@ -595,13 +613,19 @@ The navy, in the military, as a matter of fact, is forcing people to give these 
 Right now, that's an entirely different issue because you're talking about federal and the military, and you are presently in the navy.
 
 [01:13:55] Caller 1:  
-That's correct. I actually applied for a waiver from the DNA identification program on religious grounds, and I'm awaiting an answer from the Secretary of Defense.
+That's correct. I actually applied for a waiver from the DNA identification program on religious grounds,
 
-[01:14:05] Art Bell:  
-Wow! Wow! Wow!
+[01:14:03] Kevin FitzGerald:  
+Uh-huh.
 
-[01:14:08] Kevin FitzGerald:  
-That's something.
+[01:14:03] Caller 1:  
+and I'm awaiting an answer from the Secretary of Defense.
+
+[01:14:06] Art Bell:  
+Wow!
+
+[01:14:07] Kevin FitzGerald:  
+Wow! Wow! That's something.
 
 [01:14:10] Art Bell:  
 That's a hard question to answer. I guess you'll get your answer, and we would both appreciate it if you'd let us know what it is.
@@ -664,7 +688,13 @@ Maybe a place where we shouldn't be going. I don't know, and that's where the et
 Well, you know, but that that we can go there without necessarily having to use the science fiction to kind of make the point in the sense that a very big issue right now in the United States is what when do we consider ourselves to be dead, and is it brain death? Is there more, you know, to the human being than just the brain? And different states have passed different types of legislation. How you measure death and all that sort of thing. So these are important and powerful questions because they reflect back on how we see ourselves, how we value ourselves, what we want to sort of do with ourselves. And so you know, the idea of what you were bringing up-that sort of science fiction thing of you know maybe even the headless body with all the various organs that you would need-is the idea of you know where is where is the essential aspect or aspects of human life,
 
 [01:19:35] Art Bell:  
-The soul. We're talking about the soul, all right. As since we've come to that, let me bring this up. And I know we're out here on the edge. Just live with me on the edge for a second. Okay. In 1907, there was an article, a medical study conducted by a physician named Duncan MacDougall, M.D. of Haverhill, Massachusetts, published in the Journal of Physical Research, in which this doctor, to cut it short, measured quite a number of people at the instant of death. Right. He measured their actual weight and was able to detect, I believe, three quarters of an ounce of change at the exact instant of death, and attributed that to what he called the soul substance. Any comments?
+The soul. We're talking about the soul, all right. As since we've come to that, let me bring this up. And I know we're out here on the edge. Just live with me on the edge for a second.
+
+[01:19:45] Kevin FitzGerald:  
+Okay.
+
+[01:19:45] Art Bell:  
+In 1907, there was an article, a medical study conducted by a physician named Duncan MacDougall, M.D. of Haverhill, Massachusetts, published in the Journal of Physical Research, in which this doctor, to cut it short, measured quite a number of people at the instant of death. Right. He measured their actual weight and was able to detect, I believe, three quarters of an ounce of change at the exact instant of death, and attributed that to what he called the soul substance. Any comments?
 
 [01:20:34] Kevin FitzGerald:  
 Well, I mean, there's all kinds of problems with that sort of thing. I mean, but it is an interesting conceptual sort of experiment in the sense that the soul is not a scientific, as it were. You know, even if you want to talk about soul, it's not a scientific concept. It comes from primarily a theological and a philosophical concept. And even today, I don't think in theology people would say soul as much as they might say human spirit. Okay. you know, relationship with God, things like that, because soul has more of an ancient philosophy kind of ring to it. But again, the idea that science, which measures, which measures, I mean, that's the whole key right there. Exactly, it measures, right? It measures, it measures, it's quantity, it's quantification, and that's what you're trying to do. It's like trying to measure love. You know, I mean, what you could easily, just as easily, say, what went out of the person at that time? You know, that and with all the love that that person had had built up in their life, and at the moment of death, you know, they had to let go of that. So I mean, you could just easily say he measured the love that was in that person. Well, of course, we say no, you can't do that. But in a similar sort of sense, the soul is not the kind of scientific concept that you can quantify like that.
@@ -748,7 +778,13 @@ Premature aging.
 Oh, that's a good question. Yes. What is that, doctor?
 
 [01:23:44] Kevin FitzGerald:  
-Well, I mean, I'm let me see. I'm trying to remember how many of these diseases there are. There's one I know that's called Werner's syndrome, and it's a disease of premature and accelerated aging. And what they have found is there's actually an area of the chromosome, a gene, but maybe more than just the gene region, in which you have a defect in an enzyme that is used to get access to the DNA, so the DNA can copy itself. And so, what you're having, what you're doing, actually, is the body cannot make, cannot multiply the cells as it should, and you get, in a sense, the premature aging that way because you get worn out much faster.
+Well, I mean, I'm let me see. I'm trying to remember how many of these diseases there are. There's one I know that's called Werner's syndrome, and it's a disease of premature and accelerated aging. And what they have found is there's actually an area of the chromosome, a gene, but maybe more than just the gene region, in which you have a defect in an enzyme that is used to get access to the DNA, so the DNA can copy itself. And so, what you're having, what you're doing, actually, is the body cannot make, cannot multiply the cells as it should,
+
+[01:24:30] Art Bell:  
+Right.
+
+[01:24:30] Kevin FitzGerald:  
+and you get, in a sense, the premature aging that way because you get worn out much faster.
 
 [01:24:35] Art Bell:  
 Is there then, in that, in an understanding, eventual understanding of that, also an application to slow or even stop the aging process? If we understand why somebody ages prematurely, and we can do something about that. Can we go the other direction?
@@ -766,7 +802,13 @@ Exactly. Remember now that this is a very complex mechanism we're talking about,
 All right. Then if we achieved the technical capability, for the sake of the discussion, to stop the aging and or even dying process, short of you know massive accidents, would we have gone at that point, in your opinion, as a Jesuit priest, too far, or can we go too far?
 
 [01:26:42] Kevin FitzGerald:  
-Oh well, we can we can most definitely go too far. I mean, we we that's what we the tension that that we lived with in the '60s and '70s, having these incredible weapons of destruction, we could actually literally wipe ourselves out.
+Oh well, we can we can most definitely go too far. I mean, we we that's what we the tension that that we lived with in the '60s and '70s, having these incredible weapons of destruction,
+
+[01:26:58] Art Bell:  
+Yes, but-
+
+[01:26:58] Kevin FitzGerald:  
+we could actually literally wipe ourselves out.
 
 [01:27:00] Art Bell:  
 Oh yes, so certainly in that sense. But I mean, genetically, if if we is there a point where the religious person within you, you know what? I've got to ask this question after the top of the hour. Okay. At the top of the hour, so relax. You've got plenty of time. We'll be back to you, my guest from Loyola University, is Dr. Kevin FitzGerald.

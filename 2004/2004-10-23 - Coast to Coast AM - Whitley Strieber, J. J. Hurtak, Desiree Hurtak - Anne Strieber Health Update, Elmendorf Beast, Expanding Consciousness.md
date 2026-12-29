@@ -334,7 +334,7 @@ Look, I'll tell you what I think it is, and this is all this is my own personal 
 Well, there are a lot of smart, twisted people out there, you know.
 
 [00:32:55] Whitley Strieber:  
-At a stretch, I've talked to some specialists about that, and nobody feels it would really be possible to do. On the one hand, on the other hand, the animals have got things wrong with them. They are, they have got, they seem to be from the observations, the credible observations we've received. The animals seem to grow to a certain age and then deteriorate and get this kind of disease that that causes. It's not sarcotic mange. We know that
+At a stretch, I've talked to some specialists about that, and nobody feels it would really be possible to do. On the one hand, on the other hand, the animals have got things wrong with them. They are, they have got, they seem to be from the observations, the credible observations we've received. The animals seem to grow to a certain age and then deteriorate and get this kind of disease that that causes. It's not sarcoptic mange. We know that.
 
 [00:33:28] Art Bell:  
 Wasn't that a side effect of cloning rumored? I remember that.

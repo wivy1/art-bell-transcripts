@@ -2214,7 +2214,13 @@ Yeah, I've heard about this man. I've heard about him, and I guess he's got a wh
 Well, he's written. He's a he's incredibly brilliant and well educated in the things like the, he has deep knowledge of the occult and not as a participant. He's not a pro occult person at all. He wrote a book called Sinister, a series of four books called Sinister Forces, that are about the occult influence on America, the American government, and the Nazi Nazi U.S. government connection, which is runs very very deep, and which I was exposed to as a child. And you'll find that story in the Communion Enigma book, Solving the Communion Enigma. The last thing I would want to say is this: I am a writer. Read my books. Read, Solving the Communion Enigma, read the Alien Hunter. You cannot but be better for having done so, and they are really good reads.
 
 [03:27:12] Art Bell:  
-All right, well, Whitley, I want to thank you for being here tonight. Obviously, of course, we'll have you back again sometime. It's been a real pleasure, and you really, really opened up. So, what can I say? Thank you.
+All right, well, Whitley, I want to thank you for being here tonight. Obviously, of course, we'll have you back again sometime. It's been a real pleasure, and you
+
+[03:27:23] Whitley Strieber:  
+Oh yeah.
+
+[03:27:24] Art Bell:  
+really, really opened up. So, what can I say? Thank you.
 
 [03:27:27] Whitley Strieber:  
 Thank you, my friend.

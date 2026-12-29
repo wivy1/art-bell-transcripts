@@ -1427,7 +1427,19 @@ No, I'm talking about just a stationary. Well, no, really, just the stationary s
 Okay.
 
 [01:56:22] Neil Slade:  
-Right, and you put it on the middle of the lawn. You turn on the faucet, and with a very gentle spray, it sprays a big area. Okay. Yeah. Or another way of picturing this would be those adjustable nozzles that you put on the end of the hose.
+Right, and you put it on the middle of the lawn. You turn on the faucet,
+
+[01:56:25] Art Bell:  
+Gotcha.
+
+[01:56:25] Neil Slade:  
+and with a very gentle spray, it sprays a big area. Okay?
+
+[01:56:31] Art Bell:  
+Yeah.
+
+[01:56:31] Neil Slade:  
+Or another way of picturing this would be those adjustable nozzles that you put on the end of the hose.
 
 [01:56:40] Art Bell:  
 Oh, yes.
@@ -1739,7 +1751,25 @@ Yes. Remarkable things.
 And so, how do we click it?
 
 [02:16:18] Neil Slade:  
-Okay. Close your eyes. Put feet flat on the floor. Right. Make sure you're not disturbed. Okay. Right. And hold up one of your hands in front of you with your eyes closed to pretend that you're holding a feather in your hand and image that feather in your mind's eye.
+Okay. Close your eyes. Put your feet flat on the floor.
+
+[02:16:22] Art Bell:  
+Right.
+
+[02:16:22] Neil Slade:  
+Make sure you're not disturbed. Okay?
+
+[02:16:24] Art Bell:  
+Right.
+
+[02:16:26] Neil Slade:  
+And hold up one of your hands in front of you with your eyes closed to pretend that you're holding a feather in your hand
+
+[02:16:35] Art Bell:  
+Right.
+
+[02:16:35] Neil Slade:  
+and image that feather in your mind's eye.
 
 [02:16:40] Art Bell:  
 Right.

@@ -1820,7 +1820,7 @@ No, I see. I was there, and I didn't see it.
 Well, of course you didn't see it. It's underground.
 
 [01:28:27] Art Bell:  
-Well, I went down.
+Well, I, I, I went down.
 
 [01:28:29] Dallas Thompson:  
 Well, there is access to the technology, which is from the beings. That's how they tapped it. That's how they accelerated their technology and amplified. Definitely, they had contact with beings from interdimensions and beyond.

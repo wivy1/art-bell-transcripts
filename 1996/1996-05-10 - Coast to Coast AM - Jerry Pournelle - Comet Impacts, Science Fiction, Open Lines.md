@@ -188,7 +188,13 @@ It would have been just about like Lucifer's Hammer. The result would have ended
 All right. Well, what I've heard, Doctor, is that we will not see the one in all likelihood that would hit us because it would be coming directly at us, and that would prevent astronomers from getting a good look at it. Is there anything to that?
 
 [00:28:28] Jerry Pournelle:  
-Well, that's again not necessarily the case. You need to look from space. Yeah. What you really need, if you know, every 10 million years approximately, something really big hits. I'll give you a number that'll surprise you. Your chances of being killed by a large object from space are approximately the same as your chances of being killed in an airplane crash.
+Well, that's again not necessarily the case. You need to look from space.
+
+[00:28:34] Art Bell:  
+Yeah.
+
+[00:28:35] Jerry Pournelle:  
+What you really need, if you know, every 10 million years approximately, something really big hits. I'll give you a number that'll surprise you. Your chances of being killed by a large object from space are approximately the same as your chances of being killed in an airplane crash.
 
 [00:28:58] Art Bell:  
 Well,
@@ -2297,7 +2303,19 @@ I'm in Fort Smith. This is Jason again.
 Fort Smith, Arkansas. All right.
 
 [02:01:50] Caller 25 (Jason):  
-Yeah, got a few things for you tonight. Go. First, that guy in Portland is wanting the one that lives in the city wanting to meet the chupacabra.
+Yeah, got a few things for you tonight.
+
+[02:01:52] Art Bell:  
+Go.
+
+[02:01:53] Caller 25 (Jason):  
+First, that guy in Portland is wanting to, the one that lives in the city,
+
+[02:01:57] Art Bell:  
+Yes.
+
+[02:01:57] Caller 25 (Jason):  
+Wanting to meet the chupacabra?
 
 [02:01:58] Art Bell:  
 He doesn't really want to meet it.
@@ -3023,10 +3041,10 @@ I think we're going to have the results from the tests preliminary results anywa
 Oh, you will?
 
 [02:42:34] Art Bell:  
-Oh, I think so. Yeah. Oh,
+Oh, I think so. Yeah.
 
 [02:42:35] Caller 41 (Charles):  
-Oh, good, good, okay. Because I was wondering about that, and I'll be listening for it.
+Oh, oh, good, good, okay. Because I was wondering about that, and I'll be listening for it.
 
 [02:42:41] Art Bell:  
 All right. Well, we'll probably have it. I mean, Linda Moulton Howe's going to be here, and I got a message from her earlier today saying, "Well, I don't. Anyway, we'll probably have something for you then." She said she had something on it, so we'll see. "Hey, Art, I'll bet you whatever laid that five-foot egg has a seriously bruised backside. What do you think?" Richard in Covina. And that may be topped simply by Bryn Marie in San Francisco, who says, "I've got pretty good guess as to the creature sounds, what the creature sounds like that laid that five-foot egg." "Ouch" is what she says. Yes, that would be. Of course, you know, a five-foot egg might not be a problem for a 20-foot chicken. East of the Rockies, you're on the air.

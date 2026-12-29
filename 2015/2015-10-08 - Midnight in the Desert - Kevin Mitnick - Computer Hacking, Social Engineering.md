@@ -71,16 +71,16 @@ Oh, sure, yeah.
 He's actually living in Vegas now, if you believe that. But in any event, so-
 
 [00:13:05] Art Bell:  
-So are a lot of people absconding from the law. Not that he is, but-
+So are a lot of people absconding from the law. Not, not that he is, but-
 
 [00:13:12] Kevin Mitnick:  
-Wait a second, I live there too.
+Well, wait a second, I live there too.
 
 [00:13:14] Art Bell:  
 Well,
 
 [00:13:14] Kevin Mitnick:  
-But I'm not absconding.
+But I'm not absconding. I used to abscond.
 
 [00:13:15] Art Bell:  
 Further proving my point.
@@ -689,10 +689,10 @@ Did you find out?
 Yes, I unfortunately you know I found out my initial instinct was correct because my half brother's well my uncle's former wife had when he passed away had come clean with the story that he was definitely the guy behind it and told me the entire story. So
 
 [00:46:30] Art Bell:  
-Unfortunately,
+All right, all right.
 
-[00:46:31] Kevin Mitnick:  
-I was my hacking skills didn't help me uncover that it was him at the time. But I found out later, you know, that I was absolutely 100% spot on.
+[00:46:30] Kevin Mitnick:  
+Unfortunately, I was- my hacking skills didn't help me uncover that it was him at the time. But I found out later, you know, that I was absolutely 100% spot on.
 
 [00:46:38] Art Bell:  
 Gotcha. All right, hold tight. All right, you're back on, Kevin.
@@ -986,7 +986,7 @@ Again, I was in solitary initially until we agreed to certain requests of the go
 As I mentioned to the audience, that now you hack for the Lord. Right?
 
 [01:06:43] Kevin Mitnick:  
-No, I actually, I yeah, it's kind of like Pablo Escobar becoming a pharmacist, right? So basically, companies hire me and my team to basically compromise their physical security, their technical security, basically everything security to find whether or not they're vulnerable, so they could shore up their defenses, so they could you know resist a real bad guy coming along later and protect themselves that way.
+No, I actually, I get- yeah, it's kind of like Pablo Escobar becoming a pharmacist, right? So basically, companies hire me and my team to basically compromise their physical security, their technical security, basically everything security to find whether or not they're vulnerable, so they could shore up their defenses, so they could you know resist a real bad guy coming along later and protect themselves that way.
 
 [01:07:10] Art Bell:  
 And so you are employed in that manner now.
@@ -1130,7 +1130,13 @@ I know. And people like you,
 I know.
 
 [01:12:36] Kevin Mitnick:  
-You know, you don't want to be inconvenienced. That's the mistake people make, and then they get hacked.
+You know, you don't want to be inconvenienced. That's the mistake people make,
+
+[01:12:40] Art Bell:  
+I know.
+
+[01:12:40] Kevin Mitnick:  
+And then they get hacked.
 
 [01:12:41] Art Bell:  
 I know. Now I do use programs to keep very close control of you know any possible problem. But

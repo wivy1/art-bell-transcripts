@@ -641,7 +641,13 @@ Hey, good morning. Thanks for taking the call, Art.
 Yes, sir. Where are you?
 
 [00:47:13] Caller 2:  
-I'm in Fayetteville, North Carolina, WFNC 640. Hey, Bryce, got a question for you here. Unfortunately, on the, as you know, on the East Coast, we had a hurricane, and our affiliate for NBC is in Wilmington, North Carolina. Their transmitter went down at precisely eight o'clock Saturday night when the premiere ran.
+I'm in Fayetteville, North Carolina, WFNC 640.
+
+[00:47:16] Art Bell:  
+All right.
+
+[00:47:17] Caller 2:  
+Hey, Bryce, got a question for you here. Unfortunately, on the, as you know, on the East Coast, we had a hurricane, and our affiliate for NBC is in Wilmington, North Carolina. Their transmitter went down at precisely eight o'clock Saturday night when the premiere ran.
 
 [00:47:29] Bryce Zabel:  
 Coincidence?

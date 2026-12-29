@@ -479,10 +479,16 @@ So,
 But anyway, but so the but I have to tell you something. I compare myself in this way.
 
 [00:42:31] Art Bell:  
-Look, we're almost out of time. Oh yeah, listen, we're running out of time.
+Look, we're almost out of time.
+
+[00:42:32] The Amazing Kreskin:  
+Oh yeah. Listen-
+
+[00:42:32] Art Bell:  
+We're- we're- we're running out of time.
 
 [00:42:34] The Amazing Kreskin:  
-Can I? I will promise you one thing. If I come close to decide feeling a particular day, even if it's two days from and so what have you, call me instantly. This is your schedule. Maybe I can talk to you for five minutes because I'd like you've been very good to me.
+Art, can I? Can I? I will promise you one thing. If I come close to decide feeling a particular day, even if it's two days from and so what have you, call me instantly. This is your schedule. Maybe I can talk to you for five minutes because I'd like you've been very good to me.
 
 [00:42:48] Art Bell:  
 Here's the upside, Kreskin, of the whole thing. If what you say now that you've made this prediction so public, there's going to be a zillion people out there with video cameras. So you know we'll really get to see what happens. And-
@@ -944,10 +950,10 @@ Yes. It's funny that you mentioned that.
 What did she do? Bounce you on her knee and say, "Honey, you're going to grow up to be a great hitman."
 
 [01:02:38] Gabriel:  
-No, I'm not a hitman. A hitman kills people for no reason, you know.
+No, I'm not a hitman. A hitman kills people for no reason.
 
 [01:02:41] Art Bell:  
-Or- or you- well-
+You know, or- or you- well-
 
 [01:02:43] Gabriel:  
 I'm a patriot. I'm a patriot.

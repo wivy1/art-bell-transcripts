@@ -27,7 +27,7 @@ At any rate, tonight's show in a moment. Of course, Emmy award-winning investiga
 Philadelphia and Linda Howe. Hi, Linda.
 
 [00:04:12] Linda Moulton Howe:  
-Hi, Art. It's Socorro, not Roswell,
+Hi, Art. It's Socorro, not Roswell, according-
 
 [00:04:16] Art Bell:  
 Socorro. That's right.
@@ -1162,7 +1162,13 @@ Turn your radio off for a second.
 Okay, hold on.
 
 [01:34:44] Art Bell:  
-All right. Well, everybody's got to do that right away. So I have your radio handy. We have a delay, and otherwise it'll confuse you. All right. Where are you, sir?
+All right. Well, everybody's got to do that right away. So have your radio handy. We have a delay, and otherwise
+
+[01:34:49] Caller 7:  
+All right.
+
+[01:34:49] Art Bell:  
+it'll confuse you. All right. Where are you, sir?
 
 [01:34:51] Caller 7:  
 Okay, I'm in Roswell, New Mexico.

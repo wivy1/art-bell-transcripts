@@ -707,10 +707,10 @@ Starman is there, and that's our biggest and our most important book. You know, 
 Oh yeah, tell everybody about that. This is so much lighter.
 
 [00:51:15] Ed Dames:  
-It is.
+It is. It is, and-
 
-[00:51:15] Art Bell:  
-It is. You have located the wreckage.
+[00:51:16] Art Bell:  
+You have located the wreckage.
 
 [00:51:18] Ed Dames:  
 We've located the wreckage. Actually, we've got the wreckage within a two-kilometer circle in Micronesia, and we. I could say a number of things about that. I'll have a national press release. But before we PSI TECH release has his press release, we'll let your listeners know where this location is.

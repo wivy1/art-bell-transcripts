@@ -161,7 +161,13 @@ According to their remote sensing equipment, these chambers contain metallic obj
 Are is the equipment sensitive enough to discern the nature at all?
 
 [00:18:33] Graham Hancock:  
-I know nothing more beyond what I've told you just now. This was a leak of information. People who are working on this project are supposed to be sworn to secrecy and not to tell anybody anything about it, but this is the leak that we received.
+I know nothing more beyond what I've told you just now. This was a leak of information. People who are working on this project are supposed to be sworn to secrecy and not to tell anybody anything about it.
+
+[00:18:46] Art Bell:  
+Wow.
+
+[00:18:46] Graham Hancock:  
+But this is the leak that we received.
 
 [00:18:48] Art Bell:  
 Wow, that's some leak.
@@ -2582,7 +2588,25 @@ I believe he still does.
 Yeah, he does. He's up there on satellite,
 
 [03:13:04] Caller 36 (Joe):  
-And he but he'd never come to the point. And your guest was Very precise and very illuminating. I guess that's the word I'm looking for, and I'd like to compliment you on that. But the other thing is, I when I was very young or relatively young, I went to the Mexican pyramids, and while I was there, it was the eeriest feeling. I remember climbing the side of the pyramid.
+And he but he'd never come to the point. And your guest was very precise
+
+[03:13:13] Art Bell:  
+Yes, he was.
+
+[03:13:14] Caller 36 (Joe):  
+and very illuminating. I guess that's the word I'm looking for.
+
+[03:13:17] Art Bell:  
+Yes. Mm-hmm.
+
+[03:13:17] Caller 36 (Joe):  
+And I'd like to compliment you on that.
+
+[03:13:19] Art Bell:  
+Thank you.
+
+[03:13:19] Caller 36 (Joe):  
+But the other thing is, I when I was very young or relatively young, I went to the Mexican pyramids, and while I was there, it was the eeriest feeling. I remember climbing the side of the pyramid.
 
 [03:13:33] Art Bell:  
 Yeah, there is something to it,

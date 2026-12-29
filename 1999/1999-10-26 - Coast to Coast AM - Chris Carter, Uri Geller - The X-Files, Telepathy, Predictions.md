@@ -214,7 +214,13 @@ And my wife too. That's why I asked. Terry O'Quinn, for that matter, too. Listen
 No, I'm actually one of these people who believes it's going to happen imminently anyway, in spite of the millennium. So it's really just a product of my general pessimism and paranoia.
 
 [00:21:06] Art Bell:  
-Pessimism and paranoia. Yeah, I have those too. Pessimism and paranoia, and I'm beginning to get to be pretty cynical. I've noticed with age too. Now I believe, Chris, that our government knows a whole hell of a lot more than they're telling us. I believe that wholeheartedly. You do too, huh? Did you ever have the an opportunity? You probably didn't, as busy as you are, to see the Air Force's press conference. Roswell: Case Closed, it was called, and they attempted... Oh, it was a couple of years ago. Yeah. Did you see that?
+Pessimism and paranoia. Yeah, I have those too. Pessimism and paranoia, and I'm beginning to get to be pretty cynical. I've noticed with age too. Now I believe, Chris, that our government knows a whole hell of a lot more than they're telling us. I believe that wholeheartedly. You do too, huh? Did you ever have the an opportunity? You probably didn't, as busy as you are, to see the Air Force's press conference. Roswell: Case Closed, it was called, and they attempted... Oh, it was a couple of years ago.
+
+[00:21:42] Chris Carter:  
+Yeah.
+
+[00:21:43] Art Bell:  
+Did you see that?
 
 [00:21:45] Chris Carter:  
 I am aware of it. I saw enough material from it that we actually used it. I think, as part of our mythology in the show.
@@ -1150,7 +1156,19 @@ The person sitting at home does it, not me.
 That's what I thought.
 
 [01:30:11] Uri Geller:  
-I'm a catalyst, Art. I'm an enabler. I started this. You realize, Art, that when I came on the scene, well, first of all, I discovered this power when I was a small child, but when I became sort of world famous because of my TV shows, again I thought that it was me doing it until at UCLA, the University of Los Angeles, a scientist, Dr. Thelma Moss, videotaped me and fixing broken watches, and I went back to New York, and then she played that videotape to students with who came with broken timepieces, and lo and behold, from the video the watches started ticking. And I was really disappointed and angry. I said, "How come? I'm in New York. How can a video do it?" And that's when it dawned on me that it wasn't really me. It was I was again. I was the trigger. It is the peep. It is it's the people's mind that unleash the power. And this is why these are trivial things. But that's why I believe that with the within us we have human potential, enormous one. We can also heal, parallel to medicine. Never abandon medicine. That's dangerous. But also you've got to see your doctor. You've got to listen to the conventional medicine, but parallel to conventional medicine, you've got a force in your mind which can be activated for healing purposes, and that is what Mind Medicine. My latest book is about.
+I'm a catalyst, Art. I'm an enabler. I started this. You realize, Art, that when I came on the scene, well, first of all, I discovered this power when I was a small child, but when I became sort of world famous because of my TV shows, again I thought that it was me doing it until at UCLA, the University of Los Angeles, a scientist, Dr. Thelma Moss, videotaped me and fixing broken watches, and I went back to New York, and then she played that videotape to students with who came with broken timepieces, and lo and behold, from the video the watches started ticking. And I was really disappointed and angry. I said, "How come? I'm in New York. How can a video do it?"
+
+[01:30:55] Art Bell:  
+Yes.
+
+[01:30:55] Uri Geller:  
+And that's when it dawned on me
+
+[01:30:57] Art Bell:  
+Uh-huh.
+
+[01:30:57] Uri Geller:  
+that it wasn't really me. It was I was again. I was the trigger. It is the peep. It is it's the people's mind that unleash the power. And this is why these are trivial things. But that's why I believe that with the within us we have human potential, enormous one. We can also heal, parallel to medicine. Never abandon medicine. That's dangerous. But also you've got to see your doctor. You've got to listen to the conventional medicine, but parallel to conventional medicine, you've got a force in your mind which can be activated for healing purposes, and that is what Mind Medicine. My latest book is about.
 
 [01:31:46] Art Bell:  
 All right, east of the Rockies, you're on the air with Uri Geller and Art Bell. Turn off your radio, please.
@@ -1741,7 +1759,13 @@ Yes, I think we're being visited. I have seen craft do things that have no earth
 Yeah.
 
 [02:07:32] Art Bell:  
-So the answer is yes to really all of it. I rather believe it to be true more than not. The old Occam's razor thing. I think it's the most likely explanation that life is very abundant everywhere, and so there's every reason to believe that we may be watched. Yeah. We have not yet really been contacted, but we're watched. I think we're watched.
+So the answer is yes to really all of it. I rather believe it to be true more than not. The old Occam's razor thing. I think it's the most likely explanation that life is very abundant everywhere, and so there's every reason to believe that we may be watched.
+
+[02:07:53] Uri Geller:  
+Yeah.
+
+[02:07:53] Art Bell:  
+We have not yet really been contacted, but we're watched. I think we're watched.
 
 [02:07:57] Uri Geller:  
 Yeah. Well, Art, my answer is almost identical to yours. You know, it's hard to believe that all the sightings are true stories. But forget all the sightings. Let's concentrate on 1%. If 1% is real, then we are being visited.

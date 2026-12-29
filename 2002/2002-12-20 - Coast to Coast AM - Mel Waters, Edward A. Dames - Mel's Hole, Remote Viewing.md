@@ -797,7 +797,13 @@ Like a seal into the water.
 Exactly. Yeah. Yeah. Precisely like that. And what I have been told is that the Basque have found a way of communicating with the seal because it comes up regularly now. It's like a regular visitor. And what they did, and I don't know how they decided to do this, but the seal speaks to them through one of their boom boxes. So here you got the seal is sitting there on the flange.
 
 [00:34:06] Art Bell:  
-Mel, do you realize how crazy this sounds?
+Mel, do you realize how crazy-
+
+[00:34:09] Mel Waters:  
+I, well, look-
+
+[00:34:11] Art Bell:  
+This sounds?
 
 [00:34:12] Mel Waters:  
 I was crazy sounding from the first day.

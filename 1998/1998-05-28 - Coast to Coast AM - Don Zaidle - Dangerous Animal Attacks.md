@@ -1431,10 +1431,10 @@ Like me.
 Well, yeah, people have been indoctrinated with the idea that you know animals you know talk to each other and you know and says hey man, what's shaking? Yeah, yeah, boy, you know, I mean,
 
 [01:29:32] Art Bell:  
-Well, not like that, but
+Well, not like that, but-
 
 [01:29:33] Don Zaidle:  
-I mean, come on, aren't people go watch the Lion King and people go watch Bambi or any of the other Disney pap, and that stuff becomes imprinted in their mind, even if at a subconscious level, and so that has an impact in their view in their thinking when they interact with animals, and they like I said, even if subconsciously, they expect animals to react and respond in the same way that they have been imprinted with. All right, from watching this.
+Well, I mean, come on, Art. People go watch the Lion King and people go watch Bambi or any of the other Disney pap, and that stuff becomes imprinted in their mind, even if at a subconscious level, and so that has an impact in their view in their thinking when they interact with animals, and they like I said, even if subconsciously, they expect animals to react and respond in the same way that they have been imprinted with. All right, from watching this.
 
 [01:30:04] Art Bell:  
 Okay, well, all right. Here is I got. Here is the fellow who trained for Siegfried and Roy. I think most people know of them from Las Vegas. He's called the Birdman of Las Vegas. Joe, welcome to the program. You're on the air with Don Zaidle.

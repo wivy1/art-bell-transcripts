@@ -143,7 +143,7 @@ Yeah, as long as we look for somebody else to save us, it's never going to happe
 Yes.
 
 [00:09:05] Peter Gersten:  
-It's too scary. It's too scary for the media. Whoa, an invasion, ET invasion. An attorney has evidence. Whoa, we don't want to touch that.
+It's too scary. It's too scary for the media. Whoa, an invasion, ET invasion. An attorney has evidence. Whoa, we don't want to touch that. So-
 
 [00:09:16] Art Bell:  
 Well, you know, Bob Bigelow's organization, NIDS, I think you know, did a survey, and you may be exactly right, Peter. In other words, the survey seemed to reveal that if contact were realized, you know, like SETI for example, got a signal that was 50 light years out or something like that, people would accept it readily and fairly calmly. On the other hand, if the evidence was suddenly thrown in front of their face, you know, like something landing on the South Lawn of the White House, or something Peter Gersten might come up with, or pry from the hands of the government. It would not be accepted at all calmly. And so you may be right about that.
@@ -1700,7 +1700,13 @@ Yeah, definitely. Definitely. Now these objects are interesting, and I don't rem
 Well, everybody in the world says the same thing. And earlier we were talking about the fact that we believe they are demonstrating something to us. But everybody in the world says the same thing. Well, look, why go through this cat-and-mouse game of demonstrations of things over big cities and demonstrations like we've had tonight? Why do that? Why not just land and make your presence known? Say hi, we're from the Galactic Federation, and we're going to kill you all, or hi, we're going to save you all, or whatever it is. Why these obscure, wild demonstrations?
 
 [01:41:14] Peter Gersten:  
-Yeah, I think that's a great question, and possibly the answer is simple, in that we have to demonstrate that we as a species want to know the truth. It's almost like a programming, a slow time-release program of presence. It- and it's at night. Why not during the day? Why not make it obvious? It isn't obvious.
+Yeah, I think that's a great question, and possibly the answer is simple, in that we have to demonstrate that we as a species want to know the truth. It's almost like a programming, a slow time-release program of presence.
+
+[01:41:35] Art Bell:  
+Hmm.
+
+[01:41:36] Peter Gersten:  
+It- and it's at night. Why not during the day? Why not make it obvious? It isn't obvious.
 
 [01:41:42] Art Bell:  
 It is not, and indeed, it's not obvious.

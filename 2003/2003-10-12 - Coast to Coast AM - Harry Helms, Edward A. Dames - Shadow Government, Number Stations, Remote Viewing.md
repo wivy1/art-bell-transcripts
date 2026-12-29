@@ -2224,13 +2224,22 @@ Okay, my comment is about the Chinese conspiracy to sabotage the economy in the 
 Well, he talked about the weapon that he sees they have regarding the killing of wheat.
 
 [02:33:52] Caller 4:  
-That's true. That, of course, that will destroy the economy in the United States or sabotage it in a way. I want to elaborate on that quickly. I'm in the export and import. I deal with the Chinese, several Chinese company on a daily basis. On the contrary, China rely heavily on the economy in the United States. Many Chinese workers going to work every day thanking the U.S. because without the U.S. they won't be employed. And if the Chinese will sabotage, I mean Tiananmen Square gave up the leadership in China a wake-up call. They're changing a little bit policies within China itself. Talking to my counterparts from China, that question always comes up: What do you think about the economy? Where where is it going? They tell me, look, you know, without the United States, we are zero. And now, I I mean, I want to. Let me interrupt.
+That's true. That, of course, that will destroy the economy in the United States or sabotage it in a way. I want to elaborate on that quickly. I'm in the export and import. I deal with the Chinese, several Chinese company on a daily basis. On the contrary, China rely heavily on the economy in the United States. Many Chinese workers going to work every day thanking the U.S. because without the U.S. they won't be employed. And if the Chinese will sabotage, I mean Tiananmen Square gave up the leadership in China a wake-up call. They're changing a little bit policies within China itself. Talking to my counterparts from China, that question always comes up: What do you think about the economy? Where where is it going? They tell me, look, you know, without the United States, we are zero. And now, I I mean, I want to - I, I hope that -
 
-[02:34:57] Art Bell:  
+[02:34:54] Edward A. Dames:  
+Let me interrupt.
+
+[02:34:55] Art Bell:  
 Yeah, let me interrupt too.
 
-[02:34:59] Edward A. Dames:  
-Let me interrupt. Are you saying you're talking about right now? Right now in China. By the way, I speak the language fluently.
+[02:34:56] Edward A. Dames:  
+Let me interrupt.
+
+[02:34:56] Art Bell:  
+Are you, are you saying -
+
+[02:34:57] Edward A. Dames:  
+You're talking about right now. Right now in China. By the way, I speak the language fluently.
 
 I know the culture well.
 

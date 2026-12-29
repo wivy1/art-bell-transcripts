@@ -1814,10 +1814,16 @@ And in the case of nanotechnology,
 Everything's lying around. It's just a matter of putting it into the correct organization, and that's what we're learning.
 
 [02:02:33] Art Bell:  
-Well, how many different centers and places right now around the U.S., around the world, are in serious development in these areas? I mean, how widespread is the technological research in America?
+Well, how many different centers and places right now around the U.S., around the world, are in serious development in these areas?
+
+[02:02:44] Mark Pesce:  
+Well-
+
+[02:02:44] Art Bell:  
+I mean, how widespread is the technological research?
 
 [02:02:49] Mark Pesce:  
-Certainly, any major materials science program at a major American university has some unit that's looking into nanotechnology. So you think about the major research centers: Harvard, MIT, University of California, University of Michigan, University of North Carolina- all of these centers have programs that are looking into these issues right now. But in addition, you also see the high-tech firms. IBM, for example, one of the things that IBM did back in 1981 was create something called the scanning tunneling microscope. The scanning tunneling microscope is very simple. It's really nothing more than a very, very sharp pin with a weak electrical charge on it. But it turns out that with that pin, you can move individual atoms around. Now, the fellows who invented this in '81 won the Nobel Prize just 5 years later for their work because their work was so significant because it allowed us to start pushing atoms around, and it's now become, in a sense, the basic building block for all nanotechnology applications. Because we now have a finger that we can poke into the atomic world, and so you have research centers like IBM, like Hewlett-Packard, like Intel, and they need nanotechnology in order to stay ahead of the curve, in order to be able to provide us the next level of chips that we're going to need for the computers that we're going to need to do the things we're going to need in the world.
+In America, certainly any major materials science program at a major American university has some unit that's looking into nanotechnology. So you think about the major research centers: Harvard, MIT, University of California, University of Michigan, University of North Carolina- all of these centers have programs that are looking into these issues right now. But in addition, you also see the high-tech firms. IBM, for example, one of the things that IBM did back in 1981 was create something called the scanning tunneling microscope. The scanning tunneling microscope is very simple. It's really nothing more than a very, very sharp pin with a weak electrical charge on it. But it turns out that with that pin, you can move individual atoms around. Now, the fellows who invented this in '81 won the Nobel Prize just 5 years later for their work because their work was so significant because it allowed us to start pushing atoms around, and it's now become, in a sense, the basic building block for all nanotechnology applications. Because we now have a finger that we can poke into the atomic world, and so you have research centers like IBM, like Hewlett-Packard, like Intel, and they need nanotechnology in order to stay ahead of the curve, in order to be able to provide us the next level of chips that we're going to need for the computers that we're going to need to do the things we're going to need in the world.
 
 [02:04:10] Art Bell:  
 Well, your website is called Playful World. Obviously, you're an optimist about the technology for the most part.
@@ -2093,7 +2099,13 @@ All right, that's a lot to tackle, Mark.
 If we were going to do some sort of Genesis project, I suppose is the best name for it, of replanting a Garden of Eden somewhere else, and if there were a computer that we were responsible for bringing human beings into maturity, you would have to be sure that this computer had been raised itself by human beings, because there's a human transmission of values that would be necessary from the humans to the computer to the children, and if you break that continuity, essentially what you're doing is you're breaking what makes us human. And so in that sense, you'd have to make a decision if you were embarking on a project like this whether you wanted those children to be the offspring, the philosophical offspring, the psychological offspring, of a purely rational intellect, or whether you really wanted it to be a much broader, more human intellect.
 
 [02:26:01] Art Bell:  
-Wouldn't a purely rational intellect be frightening for humans? Very dangerous for humans.
+Wouldn't a purely rational intellect be frightening for humans?
+
+[02:26:09] Mark Pesce:  
+I think-
+
+[02:26:09] Art Bell:  
+Dan- dangerous for humans.
 
 [02:26:11] Mark Pesce:  
 I think it would. I think that it would be given to making decisions that we would not normally be given to make, ethically, morally. I think that this is the issue that-

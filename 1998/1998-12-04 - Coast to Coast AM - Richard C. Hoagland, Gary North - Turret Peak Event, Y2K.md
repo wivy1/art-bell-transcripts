@@ -1307,7 +1307,13 @@ East of the Mississippi, it's closer to 40%. Now, if you take these plants offli
 Well, we have a grid, power.
 
 [01:20:26] Gary North:  
-We have a grid. Yeah. They're going to have to draw from the rest of the United States. They're going to have to draw power in to replace the shutdown computers and not computers, the reactors, the plants. Now, at that point, a tremendous burden is going to be placed in the middle of summer on the remaining plants, and they're going to come under the spotlight. They're not going to be able to play the game any longer, saying, "Well, we're going to be able to be online completely tested, and the rest of it by the end of August." The reporters, the public, everybody is going to see at that point that this is not a game. This is deadly serious.
+We have a grid.
+
+[01:20:27] Art Bell:  
+Yeah.
+
+[01:20:28] Gary North:  
+They're going to have to draw from the rest of the United States. They're going to have to draw power in to replace the shutdown computers and not computers, the reactors, the plants. Now, at that point, a tremendous burden is going to be placed in the middle of summer on the remaining plants, and they're going to come under the spotlight. They're not going to be able to play the game any longer, saying, "Well, we're going to be able to be online completely tested, and the rest of it by the end of August." The reporters, the public, everybody is going to see at that point that this is not a game. This is deadly serious.
 
 [01:21:10] Art Bell:  
 Sure.

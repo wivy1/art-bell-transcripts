@@ -1145,7 +1145,13 @@ Yes, we've got a total of five lights, and it's still north northwest of us. But
 Really?
 
 [01:06:30] Stacey Rhodes:  
-Oh, it was. Yeah. Oh. It was amazing.
+Oh, it was. Yeah.
+
+[01:06:31] Art Bell:  
+Oh.
+
+[01:06:32] Stacey Rhodes:  
+It was amazing.
 
 [01:06:33] Art Bell:  
 All right, and again, Stacey, this is a very important question because the explanation, of course, was flares. Is there any way what you saw were flares, or did you see the body of a craft?
@@ -1619,10 +1625,16 @@ Right.
 And actually, I've never heard of her until tonight.
 
 [01:44:26] Jim Dilettoso:  
-Yeah. Well, there were two things going on at the same time right then. One, we were doing a project with TRW concerning spectrum analysis and spectral analysis software. Right. Shouldn't have been using it to test these kind of things. Oh. About it.
+Yeah. Well, there were two things going on at the same time right then. One, we were doing a project with TRW concerning spectrum analysis and spectral analysis software.
+
+[01:44:36] Art Bell:  
+Right.
+
+[01:44:37] Jim Dilettoso:  
+Shouldn't have been using it to test these kind of things and talking about it.
 
 [01:44:39] Art Bell:  
-Oh.
+Oh. Oh.
 
 [01:44:40] Jim Dilettoso:  
 Two should not have even mentioned the test results from the film in the general categorization of analysis because Lynne didn't want it talked about. But at that time, the immediacy of press wanting to know what was going on. Oh, it was that the game was crushing.
@@ -2143,7 +2155,13 @@ See why?
 And I have no idea what happened to Mr. Sees. It's just that it is all very, very strange. And I've read in Seattle papers over the last two or three years of similar cases in Philadelphia. There have been mutilation cases in Philadelphia. Whether they're human-related or something else, I have no way of knowing. I haven't had.
 
 [02:24:40] Art Bell:  
-Well, what hit me were two things, three things. The mutilation, of course, but the shoe 60 feet up in a tree, and then his body suspended over brush. I mean, come on, folks. Yeah. And then the dogs, four really, the dogs not being able to track from the vehicle. So he was taken vertically. A shoe got caught in a tree, and then he was obviously deposited or dropped from something. So I mean that adds up, Peter.
+Well, what hit me were two things, three things. The mutilation, of course, but the shoe 60 feet up in a tree, and then his body suspended over brush. I mean, come on, folks.
+
+[02:24:52] Peter Davenport:  
+Yeah.
+
+[02:24:53] Art Bell:  
+And then the dogs, four really, the dogs not being able to track from the vehicle. So he was taken vertically. A shoe got caught in a tree, and then he was obviously deposited or dropped from something. So I mean that adds up, Peter.
 
 [02:25:10] Peter Davenport:  
 It adds up pretty well. It's just that I cannot confirm all of these facts, and the reason they can't be confirmed is that the autopsy report was sealed. None of the family members of Mr. Sees of the decedent were summoned to positively identify the remains. In fact, the remains allegedly were returned to the family in, I'm told, a sealed coffin. They were forbidden from opening the coffin.

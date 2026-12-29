@@ -430,13 +430,19 @@ You don't do it with lots and lots and Lots of eyewitnesses.
 Hear, hear. Now you're talking about the other possibility.
 
 [00:36:21] Richard C. Hoagland:  
-Yes, the other possibility. Exactly.
+Yes.
+
+[00:36:21] Art Bell:  
+That's the other possibility.
+
+[00:36:23] Richard C. Hoagland:  
+Exactly.
 
 [00:36:23] Art Bell:  
-I agree with you. So either way, it's it's. Well,
+I agree with you. So either way, it's, it's a-
 
 [00:36:26] Richard C. Hoagland:  
-Remember, this was also the same night that William Jefferson Clinton had a major medical problem, 2,000 miles away, at exactly the same time in Florida. The only trip during Ken Starr's entire tirade that he ever tried to subpoena in terms of witnesses and videotapes from local media, etc. So if something very large showed up over Phoenix that night that was not ours,
+Well, remember, this was also the same night that William Jefferson Clinton had a major medical problem, 2,000 miles away, at exactly the same time in Florida. The only trip during Ken Starr's entire tirade that he ever tried to subpoena in terms of witnesses and videotapes from local media, etc. So if something very large showed up over Phoenix that night that was not ours,
 
 [00:36:55] Art Bell:  
 Yes,
@@ -2395,7 +2401,13 @@ Hi, Art. Hi. I just one comment. Well, a comment and a question. When Doctor Ver
 Doctor Vernon Howard, I think you do have a number of books, don't you, Doctor?
 
 [03:13:38] Vernon A. Howard:  
-I do have a number of books, but there's a danger of confusing me with another Vernon Howard, who some years ago used to write self-help pamphlets. I'm not that person at all.
+I do have a number of books, but there's a danger of confusing me with another Vernon Howard, who some years ago used to write self-help pamphlets.
+
+[03:13:49] Caller 8:  
+Oh, I thought-
+
+[03:13:50] Vernon A. Howard:  
+I'm not that person at all.
 
 [03:13:51] Caller 8:  
 Oh, I see. I understand.

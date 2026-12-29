@@ -1162,7 +1162,19 @@ Yeah, land on the White House lawn, shake hands with Bush, and everybody in the 
 Yeah. God. Did the doctor offer any private observations or suspicions beyond you know what came back in the lab tests about you know?
 
 [01:37:13] Roger Leir:  
-Well, here's what he had to say. I can read it to you verbatim. Despite the antibiotics, the infection was getting worse. After his death, his body was taken for an autopsy, which revealed a urinary tract infection caused by Enterobacter was confirmed by examinations at Hospital Bom Pastor. There was also a lung infection and small pneumonia. There could have been a congenital immunodeficiency. Is that a laugh? Congenital immunodeficiency on a 23-year-old, young, healthy military fellow?
+Well, here's what he had to say. I can read it to you verbatim. Despite the antibiotics, the infection was getting worse. After his death, his body was taken for an autopsy, which revealed a urinary tract infection caused by Enterobacter was confirmed by examinations at Hospital Bom Pastor. There was also a lung infection and small pneumonia. There could have been a congenital immunodeficiency. Is that a laugh?
+
+[01:37:44] Art Bell:  
+Um.
+
+[01:37:45] Roger Leir:  
+Congenital immunodeficiency
+
+[01:37:46] Art Bell:  
+Congenital.
+
+[01:37:47] Roger Leir:  
+On a 23-year-old, young, healthy military fellow?
 
 [01:37:50] Art Bell:  
 Yeah, congenital. No, that doesn't. No, that doesn't.

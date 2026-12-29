@@ -1087,7 +1087,13 @@ Is there a department actually trained to handle an investigation like that, jus
 Yeah.
 
 [01:53:41] David Paulides:  
-So don't think about a normal park ranger. They have a law enforcement branch that are national park rangers that have been trained by the Federal Law Enforcement Training Center. They're better trained than most police officers in medium sized towns across the nation. They have a hierarchy. They're very competent people. Then they have special agents, just like FBI agents. They have special agents that are detectives that are the follow-up branch of the national park police. Yes, they have a jurisdiction. They've been trained in how to do this. They know. Now you said something that's fascinating that was brief. Jurisdictional issues on searches. I can't tell you the number of times that victims and victims' families they're missing a loved one and they want resources brought in, specialized resources. Right. And the local search and rescue group plays king of the hill and says, "Nope, no more people are coming in."
+So don't think about a normal park ranger. They have a law enforcement branch that are national park rangers that have been trained by the Federal Law Enforcement Training Center. They're better trained than most police officers in medium sized towns across the nation. They have a hierarchy. They're very competent people. Then they have special agents, just like FBI agents. They have special agents that are detectives that are the follow-up branch of the national park police. Yes, they have a jurisdiction. They've been trained in how to do this. They know. Now you said something that's fascinating that was brief. Jurisdictional issues on searches. I can't tell you the number of times that victims and victims' families they're missing a loved one and they want resources brought in, specialized resources.
+
+[01:54:30] Art Bell:  
+Right.
+
+[01:54:31] David Paulides:  
+And the local search and rescue group plays king of the hill and says, "Nope, no more people are coming in."
 
 [01:54:37] Art Bell:  
 That's right.

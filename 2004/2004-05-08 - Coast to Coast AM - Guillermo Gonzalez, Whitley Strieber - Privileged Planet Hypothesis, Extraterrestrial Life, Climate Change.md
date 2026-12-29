@@ -1446,7 +1446,13 @@ I haven't heard about that one in particular, but the last very big global chang
 One complaint that many of us have, Professor, about science is that a lot of times when it meets up with something that doesn't necessarily agree with, you know, the generally accepted hypotheses of how things happened, it gets put away in a dark closet somewhere.
 
 [01:56:01] Guillermo Gonzalez:  
-Yeah, and that's a difficult issue to deal with in science. Is how the orthodoxy deals with contradictory evidence.
+Yeah, and that's a difficult issue to deal with
+
+[01:56:04] Art Bell:  
+Mm.
+
+[01:56:04] Guillermo Gonzalez:  
+in science is how the orthodoxy deals with contradictory evidence.
 
 [01:56:12] Art Bell:  
 Not very well, usually.

@@ -2159,7 +2159,13 @@ You really have a way with words, Nemo.
 Oh well, thank you. And so do you, sir.
 
 [02:41:20] Art Bell:  
-You're very welcome. You manage to take something that, well, for most people, is a horror. And actually, the concept of taking blood or taking energy is not all that different, really. No. Now, here's a question for you, Nemo. Many people have experienced this. They'll be in a room. It could be semi-private, you know, two people meeting, or even a party or a roomful of people or whatever. And suddenly, they feel drained. Somebody has literally drained them of their life force, and they're suddenly tired. And they felt like they've, you know, it's just been succubus at work at them. And from what you've said, it doesn't sound like you'd be responsible for anything like that, sucking at the very outskirts of the life force. But you know, I can't help but wonder if you know one of your sort could have been responsible for that.
+You're very welcome. You manage to take something that, well, for most people, is a horror. And actually, the concept of taking blood or taking energy is not all that different, really.
+
+[02:41:35] Nemo Hennessy:  
+No.
+
+[02:41:35] Art Bell:  
+Now, here's a question for you, Nemo. Many people have experienced this. They'll be in a room. It could be semi-private, you know, two people meeting, or even a party or a roomful of people or whatever. And suddenly, they feel drained. Somebody has literally drained them of their life force, and they're suddenly tired. And they felt like they've, you know, it's just been succubus at work at them. And from what you've said, it doesn't sound like you'd be responsible for anything like that, sucking at the very outskirts of the life force. But you know, I can't help but wonder if you know one of your sort could have been responsible for that.
 
 [02:42:24] Nemo Hennessy:  
 Not living vampires. That's something I can vouch for from my own long experience with this. What happens if a person's blood sugar drops through the floor,

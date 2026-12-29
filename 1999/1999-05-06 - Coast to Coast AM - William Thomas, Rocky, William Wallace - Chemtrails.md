@@ -511,7 +511,13 @@ There you go.
 I'm sort of a house bug, but-
 
 [00:53:15] William Thomas:  
-So anyway, we are seeing some of this earlier material, the Serratia marcescens, and a nasty little yeast, a mold called niger, a black yeast, which has laid my co-researcher and writer very low. She's very sick after handling some samples. We'll get into that later on.
+So anyway, we are seeing some of this earlier material, the Serratia marcescens, and a nasty little yeast, a mold called niger, a black yeast,
+
+[00:53:29] Art Bell:  
+Mm-hmm.
+
+[00:53:30] William Thomas:  
+Which has laid my co-researcher and writer very low. She's very sick after handling some samples. We'll get into that later on.
 
 [00:53:39] Art Bell:  
 I - look. I could pick- Let me pick one. Ah, "Dear Art." This came in moments ago. "I would never have believed it, and didn't believe it until I saw it today. Chemtrails everywhere. There were chemtrails from north of Sacramento, California, to Bakersfield. The whole San Joaquin Valley was being sprayed. Anyone in a 30,000-square-mile area would have seen it. I watched it for eight hours." And this is typical, William, of what I'm getting - not by the ones or tens or twenties or hundreds, but literally by thousands.
@@ -691,7 +697,19 @@ All right.
 And eventually you get a haze out of it.
 
 [01:03:55] Art Bell:  
-I got you. All right, now one more question. Is it possible, Rocky, that if there was a covert program, and there was an addition to jet fuel that you use, that you might not be aware of it?
+I got you. All right, now one more question.
+
+[01:03:58] Rocky:  
+Uh-huh.
+
+[01:03:58] Art Bell:  
+Is it possible, Rocky, that if there was a covert program, and there was an addition to jet fuel that you use,
+
+[01:04:10] Rocky:  
+Uh-huh.
+
+[01:04:11] Art Bell:  
+That you might not be aware of it?
 
 [01:04:13] Rocky:  
 Our engines that we burn nowadays on the great majority of the aircraft burn so clean there isn't any real emissions that come out that isn't unburnt. And you get the carbon dioxide and the nitrous oxide and exhaust fumes out, but those engines burn so clean nowadays they don't emit anything visible.
@@ -703,7 +721,19 @@ William, recall you're talking about one type of jet fuel with a component in it
 The jet fuel is JP-8. The tested component is ethylene dibromide, a known carcinogen. I would agree with Rocky that under normal flight conditions, this would be pretty well dispersed from altitude. Nevertheless, it has been tested and found in JP-8 by Aqua Tech Environmental Labs.
 
 [01:05:09] Rocky:  
-Yeah, JP-8 is not a fuel I'm familiar with. We typically use JP-4, right? That's more of a kerosene type. Is a standard fuel that's used. They're fairly clean-burning fuel.
+Yeah, JP-8 is not a fuel I'm familiar with. We typically use JP-4.
+
+[01:05:16] William Thomas:  
+Right. That's more of a kerosene type.
+
+[01:05:16] Rocky:  
+And Jet A is a standard fuel
+
+[01:05:19] Art Bell:  
+Mm-hmm.
+
+[01:05:20] Rocky:  
+That's used. And they're a fairly clean-burning fuel.
 
 [01:05:26] Art Bell:  
 So, Rocky, there's no way, in your view, that anything could be going on that you wouldn't be aware of?

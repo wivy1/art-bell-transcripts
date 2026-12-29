@@ -1421,10 +1421,16 @@ No, that's-
 No, that isn't right.
 
 [01:30:48] Art Bell:  
-That's not right. The photo-
+That's not right.
 
 [01:30:49] Whitley Strieber:  
-The photo prints will be rolled for sale. You can go to University of Hawaii. There is no reason not to do it.
+The photo-
+
+[01:30:49] Courtney Brown:  
+It's my opinion. Will you let me- will you let me say my opinion?
+
+[01:30:50] Whitley Strieber:  
+The photo prints and the rolls of film can go to University of Hawaii. There is no reason not to do it.
 
 [01:30:55] Courtney Brown:  
 I'm going to think about that, Whitley. I don't make any judgments. Snap. I'm going to think about that. But the point that I want to make right now is, when we said that the astronomer had told us he's going to try to come out within a week, that should tell you right then and there how absolutely thoroughly convinced we were that this was an authentic piece of information that was given to us.

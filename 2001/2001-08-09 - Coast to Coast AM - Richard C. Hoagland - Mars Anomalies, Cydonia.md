@@ -692,7 +692,19 @@ Good.
 And let her tell you about herself.
 
 [00:30:11] Caller 9 (Tammy):  
-That would be really nice. Okay. Really nice. Also, I want to say, yes, thank you for talking about the weather changes, and thank you for keeping us listeners informed about the worldly news.
+That would be really nice.
+
+[00:30:13] Art Bell:  
+Okay?
+
+[00:30:13] Caller 9 (Tammy):  
+Would be really nice. Also, I want to say, yes, thank you for talking about the weather changes,
+
+[00:30:19] Art Bell:  
+Mm.
+
+[00:30:20] Caller 9 (Tammy):  
+And thank you for keeping us listeners informed about the worldly news.
 
 [00:30:24] Art Bell:  
 Okay. Here's what I would say in furtherance about the weather, and I've said this many times. I'm going to say it again. The weather is changing. The change is already underway. It's going to be a profound change, and we should not argue about whether it's occurring any longer, because even the experts now agree it is occurring. What we should do is begin to plan for it, so that whatever is going to occur, we can make it through to the other side. In other words, if the farm belt begins to fail, we need to begin making alternative plans right now. And maybe, unlike other civilizations that have come and gone and have been decimated by weather changes, short, fast weather changes that we appear to be on the edge of right now, our civilization has a chance of making it through. All we need to do is to begin to plan. First-time caller line, you're on the air. Good morning.
@@ -2204,7 +2216,13 @@ Than the side facing the moon, the force of the moon's gravity is significantly 
 Right.
 
 [01:42:52] Richard C. Hoagland:  
-So the centrifugal force that's spinning up the inner tube of water, can spin it up high on that side because the Earth is being pulled out from under it. Differentially, it's that differential force. It's the difference between the moon pull and the centrifugal force of the rotating water on the rotating Earth. Yeah. You wind up with two bulges, opposite.
+So the centrifugal force that's spinning up the inner tube of water, can spin it up high on that side because the Earth is being pulled out from under it. Differentially, it's that differential force. It's the difference between the moon pull and the centrifugal force of the rotating water on the rotating Earth.
+
+[01:43:13] Art Bell:  
+Yeah, but-
+
+[01:43:13] Richard C. Hoagland:  
+You wind up with two bulges, opposite.
 
 [01:43:16] Art Bell:  
 Yeah, but it seems to me it ought to be the opposite of that. In other words, it ought to be a low tide there because the moon continues, albeit a lesser pull, and as you're looking at the side of the Earth, it seems to me that would pull it toward the bulge, which would make it a lesser tide on the opposite.

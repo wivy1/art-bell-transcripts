@@ -483,7 +483,13 @@ Yeah. They had a measurement in October on October 6th, and this was NASA from s
 All right. So, what happens if all that ice that's being held there by the winds you're talking about suddenly somehow gets set free?
 
 [01:28:20] Linda Moulton Howe:  
-It's a good question because if you jump back up to the North Atlantic, the more ice comes off of Greenland into the North Atlantic, it's fresh. It's fresh water.
+It's a good question because if you jump back up to the North Atlantic, the more ice comes off of Greenland into the North Atlantic, it's fresh.
+
+[01:28:32] Art Bell:  
+Right.
+
+[01:28:32] Linda Moulton Howe:  
+It's fresh water.
 
 [01:28:33] Art Bell:  
 That's right. Yes.

@@ -742,7 +742,7 @@ Yeah.
 Okay, you know, governments have always had this disproportionate, strange interest in everything Tesla, haven't they?
 
 [01:07:35] John Hutchison:  
-They do, and you know they try to keep it a secret.
+They do, and you know they try to keep it a secret, but-
 
 [01:07:38] Art Bell:  
 Why do you think that might be, John?

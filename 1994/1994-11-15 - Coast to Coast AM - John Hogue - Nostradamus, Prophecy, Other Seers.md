@@ -1129,7 +1129,13 @@ Yes. Well, that there is. I love that quote, actually, because there is some tru
 Well, frankly, I've not yet found anybody to support that any generation has had a future. I don't think we've had a future. We've been always repeating the past and calling it the future, because I feel we program our generations to follow the same mindsets that we followed into wars and waves of extreme left or right leaning and what have you. I mean, it's the pattern that is almost all too predictable without any sense of clairvoyance. So that was the first half. That it isn't the future. I agree. We're repeating the past.
 
 [01:48:26] Art Bell:  
-And let's see, what was the other part? Oh, yes, the quantum of futures.
+And let's see, what was the other part?
+
+[01:48:29] John Hogue:  
+The first half was-
+
+[01:48:29] Art Bell:  
+Oh, yes, the quantum of futures.
 
 [01:48:32] John Hogue:  
 Well, the quantum future is- in the case of Nostradamus, most, eight or nine hundred of his prophecies are very obscure and open to all kinds of interpretation. There's some reasons for that. One is that they're wrong. Second, there- since it's- there's an estimation that he- his history of the future goes into the ninth millennium after Christ, so they might be about events way beyond even our existence on this planet, which is also inferred in his prophecies.

@@ -2150,7 +2150,13 @@ Well, to a certain extent, like what I know about it, what I have my dissertatio
 Okay.
 
 [02:09:05] Caller 33:  
-Now, what's disturbing about it is he could be right because there was a mathematician named Poincaré in the later half of the nineteenth century, who was really the founder of chaos theory. And he proved some theorems that he actually didn't believe. Well, apparently Teddy has maybe he's proved some theorems. I don't know. He hasn't written anything about his theorems. I haven't done a library search on it. But he maybe has. He feels like society is crumbling, and he's maybe freaked out about this. And well,
+Now, what's disturbing about it is he could be right because there was a mathematician named Poincaré in the later half of the nineteenth century, who was really the founder of chaos theory.
+
+[02:09:18] Art Bell:  
+Mm-hmm.
+
+[02:09:19] Caller 33:  
+And he proved some theorems that he actually didn't believe. Well, apparently Teddy has maybe he's proved some theorems. I don't know. He hasn't written anything about his theorems. I haven't done a library search on it. But he maybe has. He feels like society is crumbling, and he's maybe freaked out about this. And well,
 
 [02:09:42] Art Bell:  
 He feels apparently that the agent is within, or the disease is within. That it is technology.

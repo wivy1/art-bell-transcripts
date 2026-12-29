@@ -1037,10 +1037,10 @@ Yes.
 That is my understanding as well.
 
 [01:34:14] Art Bell:  
-So then you kind of cherry pick a little bit, right? I do the same thing, so don't apologize for it. But
+So then you kind of cherry pick a little bit, right? I do the same thing, so don't apologize for it. But I do-
 
 [01:34:20] T. Lee Baumann:  
-I do. No, I do. I do things that tend to fit within my belief systems the most conveniently. Yes, I do favor those.
+Yes. No, I do. I do things that tend to fit within my belief systems the most conveniently. Yes, I do favor those.
 
 [01:34:29] Art Bell:  
 Do you think that time travel will eventually be possible into the future and or the past?

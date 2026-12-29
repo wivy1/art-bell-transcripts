@@ -50,7 +50,7 @@ And not only death, but there's a little misfortune involved with it also becaus
 Oh my God! So death and misfortune follow this piece. How are you feeling, doctor?
 
 [00:05:39] Roger Leir:  
-I feel my usual self.
+I feel my usual self, Art.
 
 [00:05:41] Art Bell:  
 That's good. That's good. All right. So, but you've been sort of the driving force behind trying to get this tested and, in some manner, identified. The early tests that were done on it came back anomalous, correct?
@@ -1363,10 +1363,16 @@ And so if it doesn't happen to us right here in the United States,
 I know, I know.
 
 [01:45:01] James McCanney:  
-Not reported.
+It's not reported.
 
 [01:45:02] Art Bell:  
-I know, but you know, you've got to note that these changes are global changes, and you know, if these things are occurring in Europe and Asia, they're going to occur here,
+I know, but you know, you've got to note that these changes are global changes, and
+
+[01:45:08] James McCanney:  
+Absolutely.
+
+[01:45:09] Art Bell:  
+You know, if these things are occurring in Europe and Asia, they're going to occur here,
 
 [01:45:13] James McCanney:  
 Right.

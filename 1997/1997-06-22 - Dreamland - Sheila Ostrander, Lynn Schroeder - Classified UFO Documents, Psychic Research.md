@@ -221,7 +221,13 @@ Now Cooper has made a couple of interesting statements.
 Yeah, and so has O'Leary,
 
 [00:18:37] Art Bell:  
-Oh, Brian O'Leary. Oh yes, of course.
+Oh, Brian O'Leary.
+
+[00:18:38] Sheila Ostrander:  
+Yeah.
+
+[00:18:38] Art Bell:  
+Oh yes, of course.
 
 [00:18:40] Sheila Ostrander:  
 Yes.

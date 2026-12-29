@@ -4001,7 +4001,7 @@ It's freaking me out.
 Yes, yeah, that's why you have to turn it off.
 
 [02:40:54] Caller 56:  
-Okay. What's up? This is my first time listening to your show. I was just calling. I'm in San Diego. I just moved out here, man.
+Okay. What's up? This is my first time listening to your show. I was just calling. I'm in San Diego. I just moved out here, man. How you-
 
 [02:41:03] Art Bell:  
 How do you like it?

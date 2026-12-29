@@ -673,8 +673,8 @@ When you write continuously, the book, the Puzzle Palace, I know was a what a mi
 [00:46:20] James Bamford:  
 Well, it sold a lot. I'm not sure. I don't think it reached a million, but it sold quite a few, and it went into a lot of printings in hardback. I think about 10 printings, and about 30 printings in paperback.
 
-[00:46:35] Art Bell:  
-Is it a somewhat dangerous thing to write of these things?
+[00:46:34] Art Bell:  
+Uh-huh. Is it a somewhat dangerous thing to write of these things?
 
 [00:46:39] James Bamford:  
 Well, it certainly was with the Puzzle Palace, because even though I never worked for NSA, I was just a writer. The agency twice threatened me with prosecution for writing the Puzzle Palace.

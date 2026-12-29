@@ -353,7 +353,7 @@ Let me also go back with you for just a moment, Ed. Let's back up a little bit. 
 I was an operations officer and the remote and the training officer. I was the only one to wear both those hats.
 
 [00:50:35] Art Bell:  
-But at that time, you were not really an active remote viewer in the program.
+Mm-hmm. But at that time, you were not really an active remote viewer in the program.
 
 [00:50:41] Edward A. Dames:  
 Oh yes, I was. I was trained by Ingo Swann as part of the original prototype team, and you can see my original work on the web. It's there in archive form. The CIA has released it.
@@ -362,7 +362,7 @@ Oh yes, I was. I was trained by Ingo Swann as part of the original prototype tea
 Okay, so you were remote viewing.
 
 [00:50:52] Edward A. Dames:  
-I was trained to be one.
+I was trained to be one. Mm-hmm.
 
 [00:50:53] Art Bell:  
 Well, I guess you would have to be to train others.

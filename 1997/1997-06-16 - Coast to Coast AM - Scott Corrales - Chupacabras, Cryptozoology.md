@@ -146,7 +146,7 @@ Exactly.
 You'd see a creature with a kangaroo-like body, a humanoid head, with wraparound red eyes. Would appear to be very small quills, vibrating quills running down its back. Very scrawny, almost useless forearms, and certainly a membrane under its arms that enables it to fly. However, before we start saying that it flies like a bird, let's clarify that by saying that it has been seen to float in the air and take off.
 
 [00:14:50] Art Bell:  
-To float? Well, not to float. That's not flying.
+To float? Well now, to float, that's not flying.
 
 [00:14:54] Scott Corrales:  
 Not flying, but nonetheless, people say it has wings. Quote unquote. It has a membrane under its arms. People have seen it float. They've seen it float across highways. They have seen it float into pens to extract animals. But nonetheless, I think people like to think: well, if it has wings, it's flying. Therefore, flight comes into question.

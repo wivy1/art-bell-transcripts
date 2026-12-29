@@ -689,10 +689,16 @@ I have challenged on the internet. I've challenged in my books for those who bel
 All right, doesn't even Isaiah 52, and you said 41 names, right?
 
 [01:12:49] Grant Jeffrey:  
-Yes,
+Yes, Isaiah 52.
 
 [01:12:49] Art Bell:  
-Isaiah 52. Of people who were there at the crucifixion. Yes. Now, computers are good for everything else, including trying to find this code. What are the odds of? I wonder if you know what the odds are of being able to find these many this many names, 41 names, of people who were present at the crucifixion in that much language. What are the odds of that?
+Of people who were there at the crucifixion.
+
+[01:12:52] Grant Jeffrey:  
+Yes.
+
+[01:12:52] Art Bell:  
+Now, computers are good for everything else, including trying to find this code. What are the odds of? I wonder if you know what the odds are of being able to find these many this many names, 41 names, of people who were present at the crucifixion in that much language. What are the odds of that?
 
 [01:13:11] Grant Jeffrey:  
 Well, I've been told by mathematicians that they're quite staggering.
@@ -1637,7 +1643,13 @@ And I would say the same criticism applies. You take those passages, look at the
 Much less variance, though, in your Isaiah passage.
 
 [02:43:07] Michael Heiser:  
-Well, you haven't you haven't looked. I mean, you were guessing, and you know to be fair, you know, I didn't get this anywhere. I just did this and you know in preparation for the show. So I'm not saying it's out there anywhere to find. But since the spelling practices are the same, the material comes from Qumran. No, they're going to spell consistently. I mean, that we've had 50 years to study the Dead Sea Scrolls, and Malachi Martin's dissertation was on scribal practices. Art. This is a known fact. This is how they spelled. Okay, they're a word. You know, this is how they did it. You know, British English to our English. It's the same kind of phenomena going on. It's everywhere in the Hebrew Bible. No matter where it is, I don't care if it's in Deuteronomy or Isaiah 53. This is how they did it. And I still don't think I've received a satisfactory answer from Grant. That if the code is divine, why are we preferring a medieval text, medieval spelling, as opposed to what the prophets actually produced?
+Well, you haven't you haven't looked. I mean, you were guessing, and you know to be fair, you know, I didn't get this anywhere. I just did this and you know in preparation for the show. So I'm not saying it's out there anywhere to find. But since the spelling practices are the same, the material comes from Qumran. No, they're going to spell consistently. I mean, that we've had 50 years to study the Dead Sea Scrolls, and Malachi Martin's dissertation was on scribal practices, Art.
+
+[02:43:34] Art Bell:  
+Mm-hmm.
+
+[02:43:34] Michael Heiser:  
+This is a known fact. This is how they spelled. Okay, they're a word. You know, this is how they did it. You know, British English to our English. It's the same kind of phenomena going on. It's everywhere in the Hebrew Bible. No matter where it is, I don't care if it's in Deuteronomy or Isaiah 53. This is how they did it. And I still don't think I've received a satisfactory answer from Grant. That if the code is divine, why are we preferring a medieval text, medieval spelling, as opposed to what the prophets actually produced?
 
 [02:44:05] Grant Jeffrey:  
 Well, the fact of the matter is, the research that has been done is on the Masoretic text, and it has found codes that, according to some of the mathematicians, ones, like the twenty-two letter one, are of such improbability that it's billions to one against it happening by chance. And so, the question and I there's lots of questions about Bible codes. I don't think anyone's got all the answers at all. But the question is, if the Masoretic text is faulty because of spelling changes, in terms of why would such statistically impossible almost codes be found?
@@ -2641,7 +2653,19 @@ Absolutely.
 Now everybody, for some reason, always assumes that one world government would mean retraining camps. It would mean concentration camps, and Americans would be thrown into concentration camps, as seen by pilots flying over the U.S. and all of that kind of thing would happen because not everybody would agree with the new one world order, right?
 
 [04:07:47] Caller 12 (Tom):  
-Yeah, yeah. Anyway, I had one other thing. What do you think about that idea that we could watch for that, like give a report once a week or something like that? You know, like Lindsey does. The one world order. Yeah. Moment. Yeah, it's just an idea. The other thing I wanted to ask you was, are you ever going to rerun any of those Malachi Martin?
+Yeah, yeah. Anyway, I had one other thing. What do you think about that idea that we could watch for that, like give a report once a week or something like that? You know, like Lindsey does.
+
+[04:07:59] Art Bell:  
+The one world order-
+
+[04:08:01] Caller 12 (Tom):  
+Yeah.
+
+[04:08:01] Art Bell:  
+Moment.
+
+[04:08:02] Caller 12 (Tom):  
+Yeah, it's just an idea. The other thing I wanted to ask you was, are you ever going to rerun any of those Malachi Martin?
 
 [04:08:08] Art Bell:  
 Of course.
@@ -2875,10 +2899,10 @@ I would. All right. But it won't. There are all kinds of signs now. And bring gu
 And the question is, what would we do with the people who didn't agree with our new constitution?
 
 [04:17:39] Caller 15:  
-Our new constitution. Well,
+Our new constitution? Well, I'm for preserving what we have.
 
 [04:17:40] Art Bell:  
-I. Well, I. I like the world constitution. I'm. I'm assuming that it would be our constitution. All right. Fine.
+Well, I. I like the world constitution. I'm. I'm assuming that it would be our constitution. All right. Fine.
 
 [04:17:45] Caller 15:  
 But it. It won't. It won't, especially with the extreme left, who's going towards socialism and communism.

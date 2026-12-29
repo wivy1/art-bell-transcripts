@@ -265,7 +265,13 @@ I know.
 And they put it to sleep, and and they say, "We'll take care of it."
 
 [00:17:04] Ann N. Martin:  
-I know. That's the standard phrase. Yeah. I've heard that so often from so many people, and people assume this is the point. They assume that the pet is being cremated.
+I know. That's the standard phrase.
+
+[00:17:07] Art Bell:  
+Yep.
+
+[00:17:07] Ann N. Martin:  
+I- I've heard that so often from so many people, and people assume this is the point. They assume that the pet is being cremated.
 
 [00:17:18] Art Bell:  
 That's what I would assume.
@@ -325,7 +331,7 @@ Minus their heads?
 Yes, because their heads are usually sent to labs for testing to be sure that it is rabies, but the other parts of the dog can be rendered.
 
 [00:22:26] Art Bell:  
-Huh. What is the actual rendering process? In other words, how do you take a whole animal, bag, tag, fur, and all, and render it into something that can be turned into food? How do you do that? I'm not sure. I really want to know, but I've got to ask.
+Huh. What is the actual rendering process? In other words, how do you take a whole animal, bag, tag, fur, and all, and render it into something that can be turned into food? How do you do that? I'm not sure I really want to know, but I've got to ask.
 
 [00:22:42] Ann N. Martin:  
 No, it is disgusting. But what is done is the animals are taken to a rendering plant, and these there are quite a few all over Canada and the U.S. The animals are put in a machine that grinds, I mean grinds everything up. From there, they go down into a cauldron, more or less, where it's cooked at well, I guess it's around 220 Fahrenheit for about 20 minutes, the grease and everything. Now this isn't just dogs and cats; they're combined with all the other garbage. The grease floats to the top, and what goes to the bottom is dried and spun, and there's your meat meal.

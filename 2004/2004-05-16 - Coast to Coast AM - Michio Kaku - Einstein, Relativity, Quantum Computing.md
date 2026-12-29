@@ -1212,7 +1212,7 @@ But in real life, look at the Bill Gates of the world. The wealthiest men in the
 Yes, yes, I'm sure.
 
 [02:14:57] Michio Kaku:  
-I don't think it has to be that way, you know, because you know, in some sense, most of us are nerds. You know, how many of us are football stars? After all, right? Most of us are not football stars. I have nothing against football stars. I'm just saying that the social totem pole in high school is not does not reflect society as a whole.
+I don't think it has to be that way, you know, because you know, in some sense, most of us are nerds. You know, how many of us are football stars? After all, right? Most of us are not football stars. I have nothing against football stars. I'm just saying that the social totem pole in high school is not- does not reflect society as a whole.
 
 [02:15:15] Art Bell:  
 But on the other hand, if the nerds suddenly got the babes, they might be so distracted that they'd never become Einsteins.

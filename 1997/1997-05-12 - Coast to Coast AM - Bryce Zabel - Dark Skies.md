@@ -71,7 +71,13 @@ Well, in this environment, because let's face it, what have the networks done hi
 Ah, right. That's because you guys survive day to day to day. In other words, you've got your overnight ratings, correct?
 
 [00:07:20] Bryce Zabel:  
-Yeah, absolutely. Television, and you go and scramble for those the next day and pray that you got a twelve share because that's at least somewhat healthy, and fourteen would be better, and the ten is in trouble. And we were getting tens, ten shares. Yeah. Now I have to tell you, by the way, though, in contrast, we are an international success. We're on in all kinds of countries, from Germany to Great Britain, South Africa, Australia, South America.
+Yeah, absolutely. Television, and you go and scramble for those the next day and pray that you got a twelve share because that's at least somewhat healthy, and fourteen would be better, and the ten is in trouble. And we were getting tens.
+
+[00:07:33] Art Bell:  
+Ten shares.
+
+[00:07:34] Bryce Zabel:  
+Yeah. Now I have to tell you, by the way, though, in contrast, we are an international success. We're on in all kinds of countries, from Germany to Great Britain, South Africa, Australia, South America.
 
 [00:07:47] Art Bell:  
 Really?

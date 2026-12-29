@@ -637,7 +637,13 @@ Have you seen the typical grays? What everybody talks about?
 I've had a couple little encounters with them, but I try to steer clear of them. I don't do too well with them for some you know I don't like the energy exchange there.
 
 [01:25:09] Art Bell:  
-Right. Well, given the choice between a typically described gray and a beautiful female alien, I see your point. Yeah. All right. If you've got somebody there, I know you've called somebody in. And I really would like to talk to somebody. I mean, it goes to credibility. Certainly, on prior shows, we've done this with, as I mentioned earlier, pilots, aerospace workers, that kind of thing, which is just very impressive. But who have you got there with you?
+Right. Well, given the choice between a typically described gray and a beautiful female alien, I see your point.
+
+[01:25:16] James Gilliland:  
+Yeah.
+
+[01:25:16] Art Bell:  
+All right. If you've got somebody there, I know you've called somebody in. And I really would like to talk to somebody. I mean, it goes to credibility. Certainly, on prior shows, we've done this with, as I mentioned earlier, pilots, aerospace workers, that kind of thing, which is just very impressive. But who have you got there with you?
 
 [01:25:32] James Gilliland:  
 I've got. There's three people that came in. That three. Two of them live here, and let me just put this one guy on. I haven't actually. I just met this guy coming in, so okay. I haven't even met him yet because I've been on the radio.
@@ -769,7 +775,13 @@ Sure. So did you take photographs?
 Yes, I took photographs, and they're on the site at, you know, `eceti.org`. I have photographs of the burn mark, and I had it checked out by a couple doctors looked at it, and they said, you know, I've never seen anything like this. And they said it looks like a radiation burn. And they asked me if I was getting sick or ill, and there were no side effects to it whatsoever. But what was strange about it? It left a kind of a circular burn that kind of morphed into a triangle, and it looked kind of heart shape, and then it just went away, and left kind of a golden film on my chest.
 
 [01:35:00] Art Bell:  
-Boy, that's strange stuff, James. This whole thing is strange. You know, so many witnesses, so many people validating what you say. That part of it just blows me away. It's apparently really happening. Why? You know, I was going to say why you, James? Which is a very good question. But here's another one for you: If it was just you, I guess we could all say, "Well, James is having visions. James is having a little problem here or there." But it's everybody who comes to your ranch; they all see these things. So it began with you, and perhaps because of your NDE. But now, is visible to anybody who wants to take a look. How come? What changed?
+Boy, that's strange stuff, James. This whole thing is strange. You know, so many witnesses, so many people validating what you say. That part of it just blows me away. It's apparently really happening. Why? You know, I was going to say why you, James? Which is a very good question. But here's another one for you: If it was just you, I guess we could all say, "Well, James is having visions. James is having a little problem here or there." But it's everybody who comes to your ranch; they all see these things. So it began with you,
+
+[01:35:34] James Gilliland:  
+Mm-hmm.
+
+[01:35:34] Art Bell:  
+and perhaps because of your NDE. But now, is visible to anybody who wants to take a look. How come? What changed?
 
 [01:35:44] James Gilliland:  
 Well, what happened here is it actually didn't begin with me. Because if you talk to any of the Native American elders or the fire tower spotters, or even Dr. J. Allen Hynek did an investigation site here on the UFO activity, and I'm trying to think of his name. The pilot Kenneth. It'll come to me. But a long time ago, Kenneth Arnold, when he was flying, he lost sight of the ships when they descended on the western slopes of Mount Adams. So there's a real long history of UFO activity, but they always evaded the people because they didn't have the right consciousness or the real pure intent to make contact with these beings. And the difference is here is that we've risen to the occasion, and so they are working with us, and they want to be filmed, they want to be documented, and they want to assist humanity on the earth through these times that we're going through. And we need all the assistance we can get right now, as you can see.
@@ -838,7 +850,13 @@ From Manila in the Philippines. Good morning, good afternoon, good evening, and 
 No, I wasn't, but I figured it would be. We've had all kinds of problems even before I went on the show. I lost my email and everything was going haywire, and we had the phones go down, and you name it. I got I've been working really hard to get everything back up again.
 
 [01:44:24] Art Bell:  
-Okay, well, the website is down, so obviously a lot of people, you know, are hearing what we're talking about here, and they want to see some of the videos and photographs that you've taken. Obviously, your website will be back up given a little bit of time and effort. I'm sure. So, what is up there for those unable to get through right now? When they are able to get through, James, what have you got up there in terms of proof?
+Okay, well, the website is down, so obviously a lot of people, you know, are hearing what we're talking about here, and they want to see some of the videos and photographs that you've taken. Obviously, your website will be back up given a little bit of time and effort. I'm sure.
+
+[01:44:39] James Gilliland:  
+Mm-hmm.
+
+[01:44:40] Art Bell:  
+So, what is up there for those unable to get through right now? When they are able to get through, James, what have you got up there in terms of proof?
 
 [01:44:48] James Gilliland:  
 Well, I've got quite a few video clips and a lot of photographs. There's so many photographs up there of just all kinds of phenomenon that are happening here, and we have some with beings coming out of plasma fields, and you can see they're definitely not from Earth. Their faces are much, much different.
@@ -1302,7 +1320,13 @@ Well, my question was, having listened to your program all night and hearing all
 Okay. You're, you're. Listen, I'm, I'm going to pass. You're breaking up on us. It, I, I certainly agree with you, Nick. I'm sorry to have to do that, but we just couldn't sustain that connection. West of the Rockies, you're on the air with James Gilliland. Hello.
 
 [02:27:19] Caller 13 (Mike):  
-Hi, Art. This is Mike in Utah, and you're coming on real strong on my XM radio. Excellent. Great. Yeah, I've got a two quick scenarios run by you and James about what I call the ET or alien agenda. Let's assume that there's different ET races visiting the Earth, as James has said, and in the past they've advised our different governments of With different technologies and so forth, but let's say there's one group advising the U.S. government, a different ET group advising the French and the Germans, and so forth and so on. Say the nuclear powers, and they're putting us to work against each other here for their own purposes to implement a one-world government. Whichever human group wins that one-world government, then that ET group, in effect, becomes rulers of the Earth, and the rest of them take off. Now that's scenario number one. Now scenario number two is the same thing, same basic.
+Hi, Art. This is Mike in Utah, and you're coming on real strong on my XM radio.
+
+[02:27:25] Art Bell:  
+Excellent.
+
+[02:27:25] Caller 13 (Mike):  
+And I- Great. Yeah, I've got a two quick scenarios run by you and James about what I call the ET or alien agenda. Let's assume that there's different ET races visiting the Earth, as James has said, and in the past they've advised our different governments of With different technologies and so forth, but let's say there's one group advising the U.S. government, a different ET group advising the French and the Germans, and so forth and so on. Say the nuclear powers, and they're putting us to work against each other here for their own purposes to implement a one-world government. Whichever human group wins that one-world government, then that ET group, in effect, becomes rulers of the Earth, and the rest of them take off. Now that's scenario number one. Now scenario number two is the same thing, same basic.
 
 [02:28:14] Art Bell:  
 Well, hold on. Scenario number one is interesting enough. Let's stop there and ask.

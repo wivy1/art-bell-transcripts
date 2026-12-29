@@ -2076,7 +2076,13 @@ Ah, I'll relate a quick tale. I mean, it's not a tale, Art. It happened on June 
 I was walking back with another member, a delegate of the Oregon delegation to the convention. We just attended the last play for that night. We were walking along some shrubbery. I remember there was a hedge and trees off to my right, and I'm talking with my friend. I look over to my right, and I stopped cold in my tracks. There was a woman in the woods staring at me.
 
 [02:18:35] Caller 31 (Rick):  
-She was absolutely out of place, Art. She was wearing white clothing, reminiscent of clothing that I would see in 1930s movie, right down to her hairstyle. Yeah. I couldn't see her eyes. I glanced at her for a moment. Like I said, I stopped cold. I looked at my friend. I said, "Jeff." I turned my head back to the right, and she was gone.
+She was absolutely out of place, Art. She was wearing white clothing, reminiscent of clothing that I would see in 1930s movie, right down to her hairstyle.
+
+[02:18:47] Art Bell:  
+Yes.
+
+[02:18:47] Caller 31 (Rick):  
+I couldn't see her eyes. I glanced at her for a moment. Like I said, I stopped cold. I looked at my friend. I said, "Jeff." I turned my head back to the right, and she was gone.
 
 I couldn't figure out where she could have gone to. There was enough of a hedge there. I couldn't get over it. I felt compelled to follow this hedge around off the sidewalk, probably about thirty yards, forty yards off away from the sidewalk. My friend was with me. We rounded another corner. At that moment, the bushes to the right began to shake violently. There was no wind that night, Art. My friend took off running.
 

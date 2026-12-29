@@ -2411,7 +2411,13 @@ That's right. That's right.
 You know, is it possible that you did hear about it sometime after that, and that you incorporated that?
 
 [02:38:49] Art Bell:  
-You know, she's not here now, but I guess it's possible. But and people do apply their own belief systems and prejudices to these sort of stories. I guess one person might see Jesus, another person might see Buddha. Right.
+You know, she's not here now, but-
+
+[02:38:51] Tess Gerritsen:  
+Oh.
+
+[02:38:52] Art Bell:  
+I guess it's possible. But and people do apply their own belief systems and prejudices to these sort of stories. I guess one person might see Jesus, another person might see Buddha. Right.
 
 [02:39:04] Tess Gerritsen:  
 Right. Exactly. And it's hard to know what happened. It certainly is a weird story. Whether it was a soul transfer, whether she actually met somebody on the other side who told her go back and take care of this problem I had. You know, get my murderer. I don't know where that came from, but I think that if you were going to go about this from the skeptic's point of view, you would assume that she heard about the case somewhere, and just did not remember that she had heard about it.
@@ -2462,7 +2468,7 @@ Which brings us to that great unknown power. If doctors really admitted it, how 
 Oh, a great deal.
 
 [02:40:52] Art Bell:  
-A great deal.
+A great deal. Uh-huh.
 
 [02:40:53] Tess Gerritsen:  
 A very great deal. You know what, I'm looking back at the history of medicine, I'm sort of appalled by how much harm doctors have done through the ages. We didn't really know what we were doing for most of medicine. For instance, bleeding. Where did that come from? I mean, very few patients were ever cured by bleeding, and yet that that heritage is still with us. There's a British medical journal called Lancet, and that the title of Lancet derives from the old tool that they used to open up veins.

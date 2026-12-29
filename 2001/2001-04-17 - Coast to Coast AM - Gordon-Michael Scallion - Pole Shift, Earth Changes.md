@@ -1190,7 +1190,13 @@ Kind of like you're hitting a wall.
 Yeah, it's like time stopped at the end of 2012. And without me even expressing that to the audience, when we would go around the audience and we would ask maybe 20 different people to share their experiences, they would say that they would see a lot of things between 2000 and 2010, but they would then say, "From 2012," and they would get stuck there. They just- and then they would move ahead to 2020, '30, '40, and then they would start seeing things again. So it was almost like there was this quiet time or this healing time.
 
 [01:53:48] Art Bell:  
-Like a discontinuity. How bright is this now? We were talking earlier about the brighter the vision. You said this was really intense. That intense, huh?
+Like a discontinuity.
+
+[01:53:50] Gordon-Michael Scallion:  
+Hmm.
+
+[01:53:54] Art Bell:  
+How bright is this now? We were talking earlier about the brighter the vision. You said this was really intense. That intense, huh?
 
 [01:54:03] Gordon-Michael Scallion:  
 The screens that I would have saw before, which showed some grays and some color, but lessened. Those things in January went away, and so the map has been pretty solid color for years. That has not changed. But when I, you know, when I'm above the Earth looking back, I always see some kind of changes. Looking for timelines, trying to determine a timeline, and it's almost as if in the continuum, if you will, that the event is locked in. It's kind of locked into a time period, and that time period of the full-color fidelity showed me four events for the summer, and it was very specific for the summer because when I saw this particular vision, I saw the new millennium. So it started at the new millennium. Where I saw the celebration, and I could see the fireworks. So I clearly knew it was the new millennium. And then I watched the sun and the Earth from space make a complete revolution, and then make another half a revolution and stop. And so I determined that that meant one and a half years from the new millennium. That was my timeline, which put me into the summer months of 2001.

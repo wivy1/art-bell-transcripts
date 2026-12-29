@@ -590,10 +590,10 @@ But you actually saw form to it, right?
 I saw the thing, yes.
 
 [01:13:32] Art Bell:  
-And the
+And, um-
 
-[01:13:35] Denise:  
-The craft. I saw it was black.
+[01:13:34] Denise:  
+The, the craft. I saw it was black.
 
 [01:13:38] Art Bell:  
 How big? How big would you judge it to be? Is there any way to judge?

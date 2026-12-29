@@ -29,7 +29,13 @@ I'm not saying that isn't so. We have yet to know. All we know is you know the g
 Yeah, me too. I had NBC going too, and NBC was way out front on a couple of things. But yeah, I thought they were pretty good. I did want to make one other comment, and that's that the tendency to do this real macho. We should send a bunch of troops. We should. I think there's a reason why they attacked Russia, France, and the United States, and you know the what they're trying to get their recruiting up, and the more the it's the world against them, their recruiting goes way up. Yeah, and so you've got a point. I just think with the president, the presidential hopefuls who are out there talking about this stuff, it's really easy to slip into that macho. You know, we should send down the thunder.
 
 [00:22:10] Art Bell:  
-Yeah, I know. I know. I know. I know. I know you're right. On the other hand, what would you have us do?
+Yeah, I know.
+
+[00:22:11] Caller 1 (Stephen):  
+And I just-
+
+[00:22:13] Art Bell:  
+I know. I know. I know. I know you're right. On the other hand, what would you have us do?
 
 [00:22:21] Caller 1 (Stephen):  
 Well, I think it's a subtler deal. I think there has to be some way to compel the Arab nations. You know the nations in the region to get more actively involved. I, you know that the Jordanians have 90,000, the Turks have a million man army, the you know Saudis have a million man army, and yet it's us, and you know they're Arabs.
@@ -224,7 +230,13 @@ I would concur.
 There's going to be two gigantic groups of people calling tonight. If it's going to get to be about guns, and that's going to be the people who believe absolutely in the right, and the people who think all guns should be taken away. And I'm not sure I want to exactly have that fight tonight. I'm pro gun. I own guns. I wouldn't be without guns. So, my
 
 [00:34:22] Caller 2:  
-Sir, I don't want to get into that fight as well. In fact, I don't want to go there at all. It's just. Seems to me that with the recent events that have occurred in the world, these incidents have occurred in areas where they are gun-free zones. And I'm sorry to say that I know that might offend a lot of people, but it's true. The facts are as they are. It's true. I work with two Marines who actually strongly advocate that young men, unfortunately, do not join the service at this very moment, due to the fact that their services may be needed here in the United States to defend the homeland, other than go overseas and fight. And I think that's a it's a terrible way of looking at the world, but unfortunately, I am personally sick and tired of these cowardly acts and what is going on in the world. And I, for one, would strongly advocate that citizens who, you know, want to be in a world where they don't have to worry about walking in the street would take care of themselves in a responsible fashion.
+Sir, I don't want to get into that fight as well. In fact, I don't want to go there at all. It's just. Seems to me that with the recent events that have occurred in the world, these incidents have occurred in areas where they are gun-free zones. And I'm sorry to say that I know that might offend a lot of people, but it's true. The facts are as they are.
+
+[00:34:49] Art Bell:  
+It's true.
+
+[00:34:50] Caller 2:  
+I work with two Marines who actually strongly advocate that young men, unfortunately, do not join the service at this very moment, due to the fact that their services may be needed here in the United States to defend the homeland, other than go overseas and fight. And I think that's a it's a terrible way of looking at the world, but unfortunately, I am personally sick and tired of these cowardly acts and what is going on in the world. And I, for one, would strongly advocate that citizens who, you know, want to be in a world where they don't have to worry about walking in the street would take care of themselves in a responsible fashion.
 
 [00:35:44] Art Bell:  
 All right, sir. Thank you very much for the call. I'm I am pro gun. All right. In other words, I think if you look, it's the Second Amendment. It's your right to have a gun, carry gun. If you pass, you know, for example, I have a carry permit. My wife has a carry permit. I went to school. Actually, I've been to school many times, and you find out, you know, when it's legal to shoot, when it's not legal to shoot. You find out how to safely use the weapon. You find out how to efficiently use the weapon. You know, you have to fire, so you have to go through some preparation to get a carry permit. And I wouldn't. I don't want to get into that argument tonight about guns, one way or the other. I simply believe that we should be allowed to have weapons if we can demonstrate that we are responsible. The guy who called up and repeated what the president said is right. You know, if you are on a no-fly list, well, probably you shouldn't be. You know, able to buy a gun. That's reasonable, but it's the small picture. The big picture is: what are we going to do about this? It's here now. I think in spades. Maybe I'm wrong, and I hope that I'm proven to be wrong. But I'd be just willing to bet you this is international terrorism on our porch. Hello there, Paul. You're on the air.
@@ -332,7 +344,13 @@ Well, it's just going to have to happen because this is just going to continue t
 You want the army on the streets?
 
 [00:42:50] Caller 4:  
-Well, I don't know. National Guard, maybe. Yeah. Or the police. Believe me, when I was at Ground Zero on nine eleven, I was up the West Side Highway a little bit over by the Intrepid, and headed down there when it all happened. I saw it all happen, and when that was happening, there were planes everywhere, flying over the city, flying over New Jersey, along New Jersey, and I was praying for an F-16 to come, you know, and that's how people have to think. Like they just have to think this person with this AR-15 is necessary here, because certainly, if anything ever happens, they're going to be glad they're there.
+Well, I don't know. National Guard, maybe.
+
+[00:42:54] Art Bell:  
+Yeah.
+
+[00:42:55] Caller 4:  
+Or the police. Believe me, when I was at Ground Zero on nine eleven, I was up the West Side Highway a little bit over by the Intrepid, and headed down there when it all happened. I saw it all happen, and when that was happening, there were planes everywhere, flying over the city, flying over New Jersey, along New Jersey, and I was praying for an F-16 to come, you know, and that's how people have to think. Like they just have to think this person with this AR-15 is necessary here, because certainly, if anything ever happens, they're going to be glad they're there.
 
 [00:43:37] Art Bell:  
 Well, that's true. I, you know, do you have any thoughts on other than you know you mentioned military on our streets? A lot of people would object to that. In fact, once you start talking about that, there are going to be a lot of people that say, "Well, look at that-a false flag type deal done so that we can put military on the streets and control every movement of the American people." I guarantee you, there are people dialing to say that right now.
@@ -368,7 +386,13 @@ Really do.
 But sir, they are. That's what you're not getting. They definitely are that crazy. That is the center of what they believe. They want to bring about the end of the world.
 
 [00:45:58] Caller 4:  
-I understand that. Yeah. Well, I heard a great interview the other day. It was this person on a street being interviewed, and they asked what the solution would be, and he said, "Let's just go over there and make it so the Syrians can go home." And
+I understand that. Yeah.
+
+[00:46:00] Art Bell:  
+Yeah.
+
+[00:46:00] Caller 4:  
+Well, I heard a great interview the other day. It was this person on a street being interviewed, and they asked what the solution would be, and he said, "Let's just go over there and make it so the Syrians can go home." And
 
 [00:46:11] Art Bell:  
 On that note, I've got to go-not home, but to a break. Okay, so I'm sorry. I've been several people calling internationally, and I haven't gotten to you yet. Please call again. Well, all right. Top of the hour, and let me tell you all, those of you I know, some join at this hour. I observe the CNN coverage of what occurred in Southern California today, beginning to end. About 20 minutes ahead of airtime, the Associated Press ran a story with the name of one of the, with the dead man. It's Syed Farook. Now, his dad has commented to a New York source that he is a was a very religious man, prays a whole lot, goes to mosque a lot. He is, according to the article we read from New York, a divorced fellow, probably not in a great frame of mind, and his dad is shocked. Of course, as most dads are when they find out somebody had something to do, you know, did something like this. They just go, "Oh my God, it can't be." Bottom line here is that you know, terrorism has arrived. The personal, mindless kind of go into a grocery store or crowded arena and commit mayhem. Kind of terrorism is right here. So what do we? You know, I've canceled my guest. I'm sorry, it wouldn't be Charles Ostman was going to be here on. We're going to get him here. I promise you, we're going to reschedule Charles. But this is so important. Charles was going to talk about AI, artificial intelligence, and I'm asking you what you think we ought to do. And I'm getting some pretty surprising answers, I would say. So, overseas, Joe, you're on the air.
@@ -923,7 +947,13 @@ Well, the first thing I would do is I would have to get the people of this count
 And
 
 [01:21:11] Caller 9 (John):  
-If you have a suspicion that somebody may be carrying something, there are many mornings because I get up at 5 a.m., so I'm out early with the crowds. There are many mornings where I'll go to work and I'll see something because I take buses and trains to get to work in Lower Manhattan. If I'm not doing field work, so I'll see something on the subway. I mean, one one one day I had I saw boxes of metal stuff underneath the benches they have in the subway system. Other people just walk by it like nothing's going on. I'll stop. I'll call it in. I'll let the motorman know. I'll say, look, get PD down here. I'll call 911 myself. Have them come down and shut the station down and let the bomb squad come in. This is stuff where people are not used to doing. I mean, they're not aware of their surroundings. They don't pay close enough attention to it. That's part of the problem you have, and people don't like to live like that. And I understand it. It's a factor of life that I mean, it's changed a lot since when I was a kid growing up in the '60s and 70s. You know, 70s pretty much. You know, I was a kid growing up. Things were different back then. You know, you had your little things going on, but not to this extent. No. Now, what's changed that brought all this on? That's another thing you have to look at.
+If you have a suspicion that somebody may be carrying something, there are many mornings because I get up at 5 a.m., so I'm out early with the crowds. There are many mornings where I'll go to work and I'll see something because I take buses and trains to get to work in Lower Manhattan. If I'm not doing field work, so I'll see something on the subway. I mean, one one one day I had I saw boxes of metal stuff underneath the benches they have in the subway system. Other people just walk by it like nothing's going on. I'll stop. I'll call it in. I'll let the motorman know. I'll say, look, get PD down here. I'll call 911 myself. Have them come down and shut the station down and let the bomb squad come in. This is stuff where people are not used to doing. I mean, they're not aware of their surroundings. They don't pay close enough attention to it. That's part of the problem you have, and people don't like to live like that. And I understand it. It's a factor of life that I mean, it's changed a lot since when I was a kid growing up in the '60s and 70s. You know, 70s pretty much. You know, I was a kid growing up. Things were different back then. You know, you had your little things going on, but not to this extent.
+
+[01:22:20] Art Bell:  
+No.
+
+[01:22:21] Caller 9 (John):  
+Now, what's changed that brought all this on? That's another thing you have to look at.
 
 [01:22:24] Art Bell:  
 And I want to look at that. I mean, you're right. So you're saying, look, get ready for it. Life is going to change in ways you may not like. It's going to have to.
@@ -1565,7 +1595,13 @@ Which was to be expected. And I think some of our military expected that, but th
 So cutting through everything as quickly as I can. You think Obama is trying to spread Islam as best he can by his own actions? In other words, you think he's Muslim, right?
 
 [02:05:28] Caller 14:  
-I don't know if he's Muslim or not, but by his actions, he's done these things. Either he's incredibly incompetent, or he's following somebody's instructions, or he's intentionally doing it. It's just that the end result is what's happened. Yeah. If different decisions made since he was first his first day in office would have resulted in an entirely different world.
+I don't know if he's Muslim or not, but by his actions, he's done these things. Either he's incredibly incompetent, or he's following somebody's instructions, or he's intentionally doing it. It's just that the end result is what's happened.
+
+[02:05:41] Art Bell:  
+Yeah.
+
+[02:05:42] Caller 14:  
+And if different decisions made since he was first his first day in office would have resulted in an entirely different world.
 
 [02:05:50] Art Bell:  
 Yeah, I can't stand behind all his decisions. That's for sure, and I don't. All right. Bottom of the hour break. So we're talking, you and I, all of us talking about what has happened today and where it's going. If you want to join in, area code 952-225-5278.
@@ -1793,7 +1829,19 @@ Yeah, it was just the guns. No,
 You're not, Marty. You're going to have to call me back. I'm sorry. That's all broken up. Dave, you're on the air.
 
 [02:21:27] Caller 19 (Dave):  
-Well, thanks. This is from Longview, Washington. Yes, sir. And hopefully, I'm coming through clear. You are. Most of the stuff that happened today was as a result of fear, people's reaction. You could see it in the kids and the buses and the adults, but the fear was because we didn't get any information. I think that was pretty clear. That even the people reporting what was going on were saying, "Gee, you know, normally by now we get some information."
+Well, thanks. This is from Longview, Washington.
+
+[02:21:30] Art Bell:  
+Yes, sir.
+
+[02:21:31] Caller 19 (Dave):  
+And hopefully, I'm coming through clear.
+
+[02:21:32] Art Bell:  
+You are.
+
+[02:21:33] Caller 19 (Dave):  
+Most of the stuff that happened today was as a result of fear, people's reaction. You could see it in the kids and the buses and the adults, but the fear was because we didn't get any information. I think that was pretty clear. That even the people reporting what was going on were saying, "Gee, you know, normally by now we get some information."
 
 [02:21:53] Art Bell:  
 Well, I do agree. They withheld CNN, for example, withheld a lot of information for a long time.

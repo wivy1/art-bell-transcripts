@@ -1100,7 +1100,13 @@ Oh, it's fantastic! I mean, how technologies and advancing, you know, computer t
 I'm sitting here watching a computer right now and getting questions from all over the country. You know, as I do the program, American Arkansas asks Kevin as a security expert, why not hire a mouse to watch your cheese?
 
 [01:41:14] Kevin Mitnick:  
-Well, you're gonna get people that have that you know that viewpoint that you know why you know hire the hacker if you will. And what my point's always been is, you know, hackers have practical experience. They you know they don't come from a university with you know they don't have an MCSE you know these are or a certification. They have they know the weaknesses in the systems. They know how to get around, and they would be best able to help you know industry, government, and even individuals protect themselves. But then again, you have to look at to what the liability is. You know, and I think when you're looking at the liability, you have to look into the intent and what the person has done in the past. Has this person wrote a virus and try to attack the world? Has this person, have you know, embezzled? What? I'm sorry.
+Well, you're gonna get people that have that you know that viewpoint that you know why you know hire the hacker if you will. And what my point's always been is, you know, hackers have practical experience. They you know they don't come from a university with you know they don't have an MCSE you know these are or a certification. They have they know the weaknesses in the systems. They know how to get around, and they would be best able to help you know industry, government, and even individuals protect themselves. But then again, you have to look at to what the liability is. You know, and I think when you're looking at the liability, you have to look into the intent and what the person has done in the past. Has this person wrote a virus and try to attack the world? Has this person,
+
+[01:42:10] Art Bell:  
+Have you? Have you?
+
+[01:42:10] Kevin Mitnick:  
+You know, embezzled? What? I'm sorry.
 
 [01:42:11] Art Bell:  
 Have you?

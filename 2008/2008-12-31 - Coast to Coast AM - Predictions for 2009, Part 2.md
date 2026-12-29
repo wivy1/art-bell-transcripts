@@ -3292,7 +3292,13 @@ Catherine.
 Yes.
 
 [02:27:07] Art Bell:  
-Correct. Yes. May I ask, Catherine, how old are you?
+Correct?
+
+[02:27:08] Caller 54 (Catherine):  
+Yes.
+
+[02:27:08] Art Bell:  
+May I ask, Catherine, how old are you?
 
 [02:27:10] Caller 54 (Catherine):  
 I never tell how old I am.

@@ -929,7 +929,7 @@ Because the Egyptian, this what's important that the pyramids built Egypt, and t
 There are people, Doctor, who think that the pyramid is a gate, a stargate of some kind.
 
 [01:13:43] Zahi Hawass:  
-You know, this is good for movies, Art, but not really. When you come back to reality, that's not true.
+You know, this is, this is good for movies, Art, but not really. When you come back to reality, that's not true.
 
 [01:13:51] Art Bell:  
 Okay. East of the Rockies, you're on the air with Doctor Zahi Hawass. Where are you, please?

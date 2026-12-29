@@ -1766,7 +1766,13 @@ I see.
 But it. But the puzzling thing was why on earth not just say what it was.
 
 [02:35:06] Art Bell:  
-Well, I don't know. You know, an interesting.
+Well, I don't know.
+
+[02:35:07] Charles Till:  
+Yeah.
+
+[02:35:07] Art Bell:  
+You know, an interesting-
 
 [02:35:08] Charles Till:  
 But today, Art, it's different. I mean, you can, and anybody that has access and every library probably has them. The Nuclear Regulatory Commission reports you can get every detail of the operation of present-day reactors, and that's been true for some oh, 20, 25 years. Probably.

@@ -602,7 +602,13 @@ Yeah. But the thing that I found was something that has been seen before histori
 Oh, giants! You mean like the type that live at great depths in the ocean,
 
 [00:51:05] Edward A. Dames:  
-2,200 meters down, way down. 90% of the planet is habitable. Planet is water, but 90% of that is unexplored, and these guys live way down. There, there. Take a look at their brains when you get a chance. You know, do some research. Look at the brain, although it's built entirely different than mammals, and of course the squid is an entirely different creature for all intents and purposes. Very alien.
+2,200 meters down, way down. 90% of the planet is habitable. Planet is water.
+
+[00:51:14] Art Bell:  
+That's true.
+
+[00:51:14] Edward A. Dames:  
+But, but 90% of that is unexplored, and these guys live way down. There, there. Take a look at their brains when you get a chance. You know, do some research. Look at the brain, although it's built entirely different than mammals, and of course the squid is an entirely different creature for all intents and purposes. Very alien.
 
 [00:51:34] Art Bell:  
 How? Yeah, very alien. How smart might this squid be?
@@ -1037,7 +1043,7 @@ But it's like so many things began to happen at once, Ed.
 It's what I call a confluence of events. Yes, a confluence of events, an ending in this geophysics, this big geophysical show, where the Earth tilts and there's a whole bunch of inundation, just like the inundations that took out those cities that are now 2,200 feet under water off the coast of Cuba and other places.
 
 [01:19:29] Art Bell:  
-All let's go back to Nibiru or Planet X or whatever people want to call it these days. This is indeed a planet that comes by on a regular basis, 11,000, 13,000 years, whatever it is, and how much stock do you put in the fact that she's coming around the bend?
+All right, let's go back to Nibiru or Planet X or whatever people want to call it these days. This is indeed a planet that comes by on a regular basis, 11,000, 13,000 years, whatever it is, and how much stock do you put in the fact that she's coming around the bend?
 
 [01:19:50] Edward A. Dames:  
 I have been in denial about this. I have not wanted to believe what all of the expert remote viewers that I have trained, as well as myself, have sketched and described as what's coming around the bend.
@@ -1070,7 +1076,7 @@ Yeah, but what the heck? Anyway, when we sketch this as professionals, this thin
 I bet. How much warning are we going to have?
 
 [01:21:25] Edward A. Dames:  
-I'd say we will have probably all 90 days, 30 to 90 days easily.
+I'd say we will have probably, oh, 90 days, 30 to 90 days easily.
 
 [01:21:32] Art Bell:  
 Really?
@@ -2651,7 +2657,13 @@ No, did not hear a voice. Okay, here's the deal.
 All right, hold on, hold on, please, caller, hold on.
 
 [02:46:33] Edward A. Dames:  
-Yeah, here's the deal. We, as experts, this is a skill. This is a skill. We don't have any monopoly as remote viewers on the truth or on revelation. We only have a monopoly on accuracy and systematic ESP. That's the where the monopoly. That's why it was used by the military because it was far more accurate. Everybody is part of this paranormal process, so you know revelation is no surprise to me whatsoever. We just do it on call. That's all.
+Yeah, here's the deal. We, as experts, this is a skill. This is a skill. We don't have any monopoly as remote viewers on the truth or on revelation. We only have a monopoly on accuracy and systematic ESP. That's the where the monopoly. That's why it was used by the military
+
+[02:46:55] Art Bell:  
+Gotcha.
+
+[02:46:55] Edward A. Dames:  
+Because it was far more accurate. Everybody is part of this paranormal process, so you know revelation is no surprise to me whatsoever. We just do it on call. That's all.
 
 [02:47:08] Art Bell:  
 Well, the proof of the pudding with regard to the reliability of the whole thing is that he was in prison, which means there was at least one premonition that either he didn't pay attention to or didn't have.

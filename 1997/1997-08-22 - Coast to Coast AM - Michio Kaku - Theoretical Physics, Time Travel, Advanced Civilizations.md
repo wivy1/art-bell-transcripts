@@ -1212,7 +1212,13 @@ Star, or something like that. Right. You don't want to wind up in the middle of 
 One other question: Would it once opened, theoretically, would it remain open to come from the other side to this side?
 
 [02:10:10] Michio Kaku:  
-Okay. Now this is where there's some debate among physicists. It used to be thought they were one-way gateways. There is something called the event horizon, as you mentioned earlier. Yes. Horizon is an imaginary line. There's nothing there really, but it's a point of no return. So if you go through the event horizon through the Kerr metric, as we call it, then you would not be able to come back because of the event horizon. However, a new class of solutions was discovered about seven years ago, again out of Caltech, and these are called traversable wormholes. And again, if you want to see them, you can look up Physical Review Letters. All the mathematics is published in Physical Review Letters, which is the most prestigious physics magazine on the planet Earth.
+Okay. Now this is where there's some debate among physicists. It used to be thought they were one-way gateways. There is something called the event horizon, as you mentioned earlier.
+
+[02:10:21] Art Bell:  
+Yes.
+
+[02:10:21] Michio Kaku:  
+Horizon is an imaginary line. There's nothing there really, but it's a point of no return. So if you go through the event horizon through the Kerr metric, as we call it, then you would not be able to come back because of the event horizon. However, a new class of solutions was discovered about seven years ago, again out of Caltech, and these are called traversable wormholes. And again, if you want to see them, you can look up Physical Review Letters. All the mathematics is published in Physical Review Letters, which is the most prestigious physics magazine on the planet Earth.
 
 [02:10:50] Art Bell:  
 I'm going to ask you to stay good and close to your phone.

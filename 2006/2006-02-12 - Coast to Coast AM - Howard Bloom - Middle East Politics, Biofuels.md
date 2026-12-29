@@ -363,7 +363,13 @@ And they were standing in the middle of the street, and they were just looking a
 Yes.
 
 [00:31:09] Caller 6:  
-North Carolina. Yeah. And I'm not sure exactly what was going on.
+North Carolina.
+
+[00:31:10] Art Bell:  
+Yeah.
+
+[00:31:10] Caller 6:  
+And I'm not sure exactly what was going on.
 
 [00:31:12] Art Bell:  
 Nor am I.

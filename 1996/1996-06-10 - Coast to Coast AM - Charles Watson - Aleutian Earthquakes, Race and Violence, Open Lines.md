@@ -357,7 +357,13 @@ Well, they can hear us very well out on a deck.
 Ah.
 
 [00:23:05] Art Bell:  
-I really, they can. I'll tell you what I'm going to do. I don't know why I'm going to do it, but I'm going to try. I'm going to open my West of the Rockies line and restrict it to the Aleutians. Oh. Now I've never even had. Well, maybe I have had a call from the Aleutians, but it would be interesting, wouldn't it?
+I really, they can. I'll tell you what I'm going to do. I don't know why I'm going to do it, but I'm going to try. I'm going to open my West of the Rockies line and restrict it to the Aleutians.
+
+[00:23:17] Charles Watson:  
+Oh.
+
+[00:23:17] Art Bell:  
+Now I've- I've never even had- Well, maybe I have had a call from the Aleutians, but it would be interesting, wouldn't it?
 
 [00:23:24] Charles Watson:  
 Yeah, I would love to get some firsthand reports from people that are out on the Aleutians.
@@ -948,7 +954,13 @@ Well, okay, then. All right. So get a lawyer.
 Well, I'm.
 
 [01:03:32] Art Bell:  
-Get a lawyer and for you can force them to do their job. If this occurred on a public street, it's in their a purview. If it occurred on private property, then they might tell you that. Right. So go get a lawyer.
+Get a lawyer and, uh, and, uh, for- you can force them to do their job. If this occurred on a public street, it's in their, uh, purview. If it occurred on private property, then they might tell you that. But, uh-
+
+[01:03:43] Caller 5 (Valerie):  
+Right.
+
+[01:03:44] Art Bell:  
+So go get a lawyer.
 
 [01:03:45] Caller 5 (Valerie):  
 I said, problem is the only one. The only lawyer I can get is from out of the county, and every lawyer that we get out of the county automatically loses their cases. There has never been an attorney from out of county that's ever won a case in Trinity County.
@@ -1543,7 +1555,7 @@ You hate the Jews.
 Okay, my point of the call was, Art, was to contact Pastor Butler at the Church of Jesus Christ Christian, Aryan Nations, and he could you could maybe even have him again as a guest on your show, like you did William Pierce.
 
 [01:27:17] Art Bell:  
-But the whole thing sounds so totally ridiculous to me that I maybe I should have him as guest. Maybe I should just to try and find out again. Thanks for the call, but I think you sort of self destructed a little bit because it's my understanding that white supremacy, not separatism, but supremacy, is the ideology that they claim, and they apply somehow. They apply Christian principle and doctrine to this. I don't know how. Guess they figure maybe God's white. You ever think about that? What color God's white? What color God is? You really think God has a color? Oh yeah, Lily White's got to be Lily White, right? Oh come on. Sheesh! How can people believe this stuff and yet they do? Oh, they do. East of the Rockies, you're on the air. Hello.
+But the whole thing sounds so totally ridiculous to me that I maybe I should have him as guest. Maybe I should just to try and find out again. Thanks for the call, but I think you sort of self destructed a little bit because it's my understanding that white supremacy, not separatism, but supremacy, is the ideology that they claim, and they apply somehow. They apply Christian principle and doctrine to this. I don't know how. Guess they figure maybe God's white. You ever think about that? Whether God's white? What color God is? You really think God has a color? Oh yeah, Lily White's got to be Lily White, right? Oh come on. Sheesh! How can people believe this stuff and yet they do? Oh, they do. East of the Rockies, you're on the air. Hello.
 
 [01:28:18] Caller 13:  
 Oh, Hello, Art.
@@ -1988,7 +2000,13 @@ And you must have had similar thoughts and been troubled in a similar way. I mea
 Thank God I didn't realize it until after he was dead. It didn't all come together for me until you know I was an adult. That's why I say probably. I'm not sure. I just remember as a small child, he took me with him a lot of times in the evening when he would go and get together with a bunch of his friends. And I remember some of the comments I heard and some of the attitudes, which were definitely very, very strongly racist, anti-black, very racist. And I remember you know a couple of things that that I was with him at. Nothing as obvious as a cross burning, of course. That looking back on it now, I think these must have been Klan Klan meetings, not you know the hood and robe. kind of making a point thing, but you know, just getting together and chewing the fat kind of thing.
 
 [01:50:57] Art Bell:  
-No, I understand. And where are you? What part of the South?
+No, I understand.
+
+[01:50:58] Caller 18:  
+And, uh-
+
+[01:50:59] Art Bell:  
+Where are- where are you? What part of the South?
 
 [01:51:01] Caller 18:  
 Okay, I'm in Georgia, but at that time I was born and raised in North Alabama, Cullman County.

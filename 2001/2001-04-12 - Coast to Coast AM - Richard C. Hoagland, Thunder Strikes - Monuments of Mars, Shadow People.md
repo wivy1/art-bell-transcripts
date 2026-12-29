@@ -296,7 +296,13 @@ That either way, it's a monstrous story. Either-
 Keep in mind the lasting 36 hours.
 
 [00:16:54] Art Bell:  
-I am. Either the stuff is really on Mars, which would be, which would demand that Malin go back and take more photographs right now of the same exact area,
+I am. Either the stuff is really on Mars, which would be, which would demand that Malin go back and take more photographs right now
+
+[00:17:03] Richard C. Hoagland:  
+Absolutely.
+
+[00:17:03] Art Bell:  
+Of the same exact area.
 
 [00:17:05] Richard C. Hoagland:  
 And you put your finger on a key test.
@@ -1286,10 +1292,22 @@ All going collapsing, all collapsing, all going in the wrong direction. The sun 
 It's almost what a 68% increase in the solar flares in the last three years.
 
 [01:34:20] Art Bell:  
-It's well, we're in a normal high, but we just had an event that, and by the way, Telstar 4 folks may have lost some transponders yesterday, where they may have gone to a backup satellite. And in fact, the Dish Network lost some of their transponders because of solar stuff. I don't know; they won't say. I suspect we just had another major X flare, big mother of an X flare. These things are coming at us one. Anyway, all they're-
+It's well, we're in a normal high, but we just had an event that, and by the way, Telstar 4 folks may have lost some transponders yesterday, where they may have gone to a backup satellite. And in fact, the Dish Network lost some of their transponders because of solar stuff. I don't know; they won't say.
+
+[01:34:40] Thunder Strikes:  
+Mm-hmm.
+
+[01:34:40] Art Bell:  
+I suspect we just had another major X flare, big mother of an X flare.
+
+[01:34:45] Thunder Strikes:  
+Mm-hmm.
+
+[01:34:45] Art Bell:  
+These things are coming at us one at- Anyway, all-
 
 [01:34:48] Thunder Strikes:  
-Speeding up.
+And they're speeding up.
 
 [01:34:49] Art Bell:  
 All taken together, we're speeding, all right. But I'm not so sure I like where we're going.

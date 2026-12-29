@@ -1124,7 +1124,7 @@ No.
 Are you just worried that they've stimulated the various too large to fail companies so much that they're not going to have enough money to send us for our tax income tax refund? Is that it?
 
 [02:13:42] Caller 3 (Jason):  
-That's it, right there.
+That's it, right there, yeah.
 
 [02:13:42] Art Bell:  
 I see. Okay, so basically, he's worried that the federal government is going broke.

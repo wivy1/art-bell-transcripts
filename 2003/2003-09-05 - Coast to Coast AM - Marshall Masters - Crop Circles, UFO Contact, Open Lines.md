@@ -740,10 +740,16 @@ Why would you imagine an arctic penguin would be there?
 I've talked to friends. They said maybe it escaped from the zoo, or maybe it's earth changes like that guy wrote about. What was it called? That Coming Global Superstorm. You know that guy with the other guy.
 
 [00:57:16] Art Bell:  
-That guy with the other guy. Yeah.
+That guy with the other guy. Yeah, sure.
 
 [00:57:18] Caller 4:  
-Right. At any rate.
+Right.
+
+[00:57:18] Art Bell:  
+You bet.
+
+[00:57:18] Caller 4:  
+At any rate.
 
 [00:57:19] Art Bell:  
 Yep.
@@ -1525,7 +1531,13 @@ Hello.
 Hi, Art. Is it me?
 
 [01:32:45] Art Bell:  
-It is. Though only you can be certain. Yes.
+It is.
+
+[01:32:46] Caller 15:  
+Yeah.
+
+[01:32:46] Art Bell:  
+Though only you can be certain. Yes.
 
 [01:32:48] Caller 15:  
 Yeah. Well, I want to put a plug in for your CC Radio. I'm listening to you from a station 400 miles away.
@@ -2473,7 +2485,13 @@ Yeah. Well, no. Well, no. We were created. Well, it may be our planet, but they 
 Exactly. And now, they come back and they want to be our friends.
 
 [02:21:19] Art Bell:  
-Well, you've got a good point there. Now, now, now, many people say that there are many, many, many different aliens, not just those who pass by every now and then on Nibiru, but many different ones. Right.
+Well, you've got a good point there. Now, now, now, many people say that there are many, many, many different aliens, not just those who pass by every now and then on Nibiru,
+
+[02:21:30] Caller 27 (Mark):  
+Yeah.
+
+[02:21:31] Art Bell:  
+But many different ones. Right?
 
 [02:21:33] Caller 27 (Mark):  
 Yes.

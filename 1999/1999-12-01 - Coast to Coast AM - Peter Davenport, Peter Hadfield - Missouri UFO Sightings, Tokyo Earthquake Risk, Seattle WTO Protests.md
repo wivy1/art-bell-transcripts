@@ -1872,10 +1872,10 @@ Anyways, the reason I'm calling is I'm originally from Seattle, and when I heard
 We got a lot of people like that in town. Listen, now you want to hold on through the break?
 
 [02:54:40] Caller 16 (Rudy):  
-Yeah, I would.
+Yeah, I would, please.
 
 [02:54:40] Art Bell:  
-Please. All right, stay right there. We'll be right back. When we come back, I've got a little WTO bumper music for you. Stay right there.
+All right, stay right there. We'll be right back. When we come back, I've got a little WTO bumper music for you. Stay right there.
 
 [02:54:48] C. W. McCall (recording):  
 Yeah, it's only going to be about an hour or so.
@@ -2112,10 +2112,10 @@ You're welcome.
 I love you, and I love your show,
 
 [03:06:15] Caller 19 (Lyotta):  
-And you are a bringer of light and truth.
+And you are a bringer of light and truth. God bless you.
 
 [03:06:17] Art Bell:  
-I love you. Take care. Take care. East of the Rockies, you're on the air. Hi.
+I hope so. Take care. East of the Rockies, you're on the air. Hi.
 
 [03:06:21] Caller 20:  
 Hi. Good morning, Art.

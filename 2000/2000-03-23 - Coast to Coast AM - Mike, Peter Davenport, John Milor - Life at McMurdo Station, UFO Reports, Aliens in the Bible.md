@@ -245,7 +245,13 @@ Yes, it is.
 What's likely to happen? Is it going to? Is it moving away now, or will it kind of stay with you for a little while, or what happens?
 
 [00:16:57] Mike:  
-Well, it's about 200 miles from here. From what I read in that same press release, the National Science Foundation, you know, emailed all of us down here so we know what's going on. Right. They don't know. There's folks that are doing some computer modeling right now, trying to estimate where this is going to go, and I'm sure it depends on weather conditions because which way the wind is blowing and the currents are going have a lot to do with that. I guess there is some possibility it could flow this way or it could break up some before it goes out to sea. At this point, it just broke off, and as far as I know, they're still waiting to see what it chooses to do.
+Well, it's about 200 miles from here. From what I read in that same press release, the National Science Foundation, you know, emailed all of us down here so we know what's going on.
+
+[00:17:10] Art Bell:  
+Right.
+
+[00:17:10] Mike:  
+They don't know. There's folks that are doing some computer modeling right now, trying to estimate where this is going to go, and I'm sure it depends on weather conditions because which way the wind is blowing and the currents are going have a lot to do with that. I guess there is some possibility it could flow this way or it could break up some before it goes out to sea. At this point, it just broke off, and as far as I know, they're still waiting to see what it chooses to do.
 
 [00:17:38] Art Bell:  
 I wonder if there were any scientists dispatched from McMurdo or elsewhere. Of course, it's a whole international area you're in to observe the breakaway of the calving of this thing, and that must have been some cracking sound when it went.

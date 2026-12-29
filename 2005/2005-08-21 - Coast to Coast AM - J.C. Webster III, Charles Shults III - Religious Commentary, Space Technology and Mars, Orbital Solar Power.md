@@ -728,8 +728,17 @@ Yeah, that would be me.
 [00:27:28] Art Bell:  
 That's you.
 
+[00:27:29] J.C. Webster III:  
+Oh.
+
 [00:27:29] Caller 3:  
-Oh, okay. I hope this is a joke because I'll tell you, if this guy's on the level, he's scary. Okay.
+Okay. I hope this is a joke because-
+
+[00:27:32] Art Bell:  
+Oh, no.
+
+[00:27:33] Caller 3:  
+I'll tell you, if this guy's on the level, he's scary. Okay.
 
 [00:27:36] Art Bell:  
 Yeah. See, a lot of-
@@ -1586,13 +1595,25 @@ Right?
 All right, and it's perfectly effective.
 
 [00:55:33] Art Bell:  
-All right, how big a field of antennas? I'm sorry to be jumping ahead like this, but I'm curious. How big a field of antennas to receive the energy?
+All right, how big a field of antennas? I'm sorry to be jumping ahead like this, but I'm curious.
+
+[00:55:37] Charles Shults III:  
+That's okay. That's all right.
+
+[00:55:38] Art Bell:  
+How big a field of antennas to receive the energy?
 
 [00:55:41] Charles Shults III:  
 Typically, about a square mile at maximum.
 
 [00:55:44] Art Bell:  
-That's not so bad. That's really not so bad, and all of this.
+That's not so bad.
+
+[00:55:46] Charles Shults III:  
+That's not bad at all.
+
+[00:55:46] Art Bell:  
+That's really not so bad, and all of this.
 
 [00:55:49] Charles Shults III:  
 And keep in mind that you can have numerous receivers fed from the same power station because you can send multiple beams all over the place.
@@ -2915,7 +2936,7 @@ But it would affect the atmosphere.
 Conceivably, what changing climates?
 
 [02:09:16] Charles Shults III:  
-You could change the climate. Yes, you could select areas and shoot them with specific frequencies and energies of microwave beams, and you could affect the climate in areas.
+You could change the climate. Yes, you could select areas and shoot them with specific frequencies and energies of microwave beams, and you could affect the climate in areas. Yes.
 
 [02:09:23] Art Bell:  
 Thank God, our government would never consider such a thing, right?

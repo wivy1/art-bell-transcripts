@@ -589,10 +589,10 @@ He was talking about the program was about how way back in the '50s, that we wer
 All right, I've got it for you here.
 
 [00:23:27] Caller 6:  
-Oh, all right.
+Oh, wonderful.
 
 [00:23:28] Art Bell:  
-Are you ready? I was right. It's called. Listen to me now. It's called Emerging Viruses: AIDS and Ebola.
+All right, are you ready? It's called- I was right. It's called. Listen to me now. It's called Emerging Viruses: AIDS and Ebola.
 
 [00:23:37] Caller 6:  
 Exactly.

@@ -389,7 +389,7 @@ I'd say about four years ago, I started putting the two together, and the first 
 Okay, well, I want to know what have you investigated, and what evidence have you uncovered with the robots?
 
 [01:20:01] Albert Taylor:  
-Well, recently, the more interesting one is a place out by the West Coast. It's called a place called Dead House, and what that is, a number of people have gone to this house and investigated it, but one of the things that happened to one of my investigators, and this is something that I don't see a lot of people talking about, is my investigator was actually attacked physically by something unseen. We couldn't know what it was.
+Well, recently, the more interesting one is a place out by the West Coast. It's called a place called Dead House, and what that is, a number of people have gone to this house and investigated it, but one of the things that happened to one of my investigators, and this is something that I don't see a lot of people talking about, is my investigator was actually attacked physically by something unseen. We couldn't tell what it was, but-
 
 [01:20:29] Art Bell:  
 Do you mean your? Do you mean your rob? Your you're calling it your investigator. You mean your robot?
@@ -398,10 +398,10 @@ Do you mean your? Do you mean your rob? Your you're calling it your investigator
 My human. No, my human. My human.
 
 [01:20:34] Art Bell:  
-Your human. Okay.
+Oh, your human. Okay.
 
 [01:20:35] Albert Taylor:  
-My human investigator. He was attacked and grabbed on his arm, and it left this huge bruise on his forearm, which I sent you a picture of.
+Yeah. My human investigator. He was attacked and grabbed on his arm, and it left this huge bruise on his forearm, which I sent you a picture of.
 
 [01:20:45] Art Bell:  
 Right. Well, pictures on the website `artbell.com`, folks.

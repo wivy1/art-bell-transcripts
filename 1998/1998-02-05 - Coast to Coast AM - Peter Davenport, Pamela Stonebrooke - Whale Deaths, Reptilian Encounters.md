@@ -641,10 +641,16 @@ And not only that, there was an emotional connection that I felt that was so pro
 So this was not just your basic.
 
 [01:01:57] Pamela Stonebrooke:  
-No, it was aggressive, but gentle.
+No, it was aggressive, but then so am I.
 
-[01:02:00] Art Bell:  
-Am I? Right, right. Oh, by the way, by the way, the last time you were on, we did not have a drawing, of your reptilian friend.
+[01:02:01] Art Bell:  
+Right, right.
+
+[01:02:03] Pamela Stonebrooke:  
+No?
+
+[01:02:03] Art Bell:  
+Oh, by the way, by the way, the last time you were on, we did not have a drawing, of your reptilian friend.
 
 [01:02:13] Pamela Stonebrooke:  
 Right
@@ -2570,10 +2576,10 @@ Where's my part?
 CIA abuses.
 
 [02:15:19] Art Bell:  
-Where's my part? No, no. Where's mine?
+Where's my part?
 
 [02:15:20] Pamela Stonebrooke:  
-Where's where are my tax dollars going?
+I know. Where's mine? Where's- where are my tax dollars going?
 
 [02:15:22] Art Bell:  
 I'm not sure I believe that. I'm now a big part of the media, and I'm not.

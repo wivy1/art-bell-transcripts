@@ -368,10 +368,10 @@ Well, my theory is is that it's you know the Democrats want to take us to hell i
 That's right.
 
 [00:30:56] Sean David Morton:  
-That's right.
+So-
 
 [00:30:56] Art Bell:  
-And there's got to be this critical mass point, and you just predicted it, and that's one of your predictions that I surely hope comes true.
+That's right. And there's got to be this critical mass point, and you just predicted it, and that's one of your predictions that I surely hope comes true.
 
 [00:31:05] Sean David Morton:  
 It's going to be huge, and we've got all kinds of stuff to talk about tonight.

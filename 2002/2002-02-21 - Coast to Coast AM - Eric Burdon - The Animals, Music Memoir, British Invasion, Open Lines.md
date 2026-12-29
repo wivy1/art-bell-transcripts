@@ -1831,11 +1831,8 @@ You mentioned politics. What are your politics like?
 [02:05:40] Eric Burdon:  
 My political stance is to get people to dance.
 
-[02:05:45] Art Bell:  
-Still?
-
 [02:05:49] Eric Burdon:  
-Stand by it today.
+Still stand by it today.
 
 [02:05:52] Art Bell:  
 Well, well, they danced their way through the Carter administration and through what's his name here recently, and they danced a lot in a lot of administration. I mean, you, I didn't, I take you didn't really favor the Vietnam War.

@@ -53,7 +53,13 @@ Yeah, it does.
 Anyway, that article you were talking about last week about that human evolution.
 
 [00:21:33] Art Bell:  
-Oh, is evolution finally over? Is what the article? It was in the London Observer.
+Oh, is evolution finally over?
+
+[00:21:37] Caller 1 (Brandy):  
+Right.
+
+[00:21:37] Art Bell:  
+Is what the article- It was in the London Observer.
 
 [00:21:40] Caller 1 (Brandy):  
 Right.
@@ -215,10 +221,28 @@ Boulder City, just over the hill. Yes, sir. Fine.
 All right, good deal. Hey, you know, I'll stand by you tooth and nail if anyone wants to argue about what's the worst kind of pain. Because back pain, a man is far the worst.
 
 [00:27:41] Art Bell:  
-Well, those who have not had it just simply don't understand. Those who do know that it ruins you as a human being. I mean, that's what it's to it. It just ruins you. You can't move. You can't. Everything hurts. Yeah.
+Well, those who have not had it just simply don't understand. Those who do know that it ruins you as a human being. I mean, that's-
 
-[00:27:54] Caller 3 (Morgan):  
-Yeah. Oh man. Anyway, I wanted to talk about that Doppler glitch over Salt Lake.
+[00:27:51] Caller 3 (Morgan):  
+Oh.
+
+[00:27:51] Art Bell:  
+All there is to it. It just ruins you. You-
+
+[00:27:53] Caller 3 (Morgan):  
+Yeah.
+
+[00:27:53] Art Bell:  
+Can't move. You can't-
+
+[00:27:53] Caller 3 (Morgan):  
+Everything hurts.
+
+[00:27:54] Art Bell:  
+Yeah, yeah.
+
+[00:27:55] Caller 3 (Morgan):  
+Oh man. Anyway, I wanted to talk about that Doppler glitch over Salt Lake.
 
 [00:27:59] Art Bell:  
 Oh yes.

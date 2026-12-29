@@ -4622,7 +4622,13 @@ Hello.
 Mike from New Orleans. How you doing?
 
 [03:16:35] Art Bell:  
-All right. Would you send a quarter to get a photograph of that cat? That's outrageous. Oh man. Nerve of some people.
+All right. Would you send a quarter to get a photograph of that cat?
+
+[03:16:38] Caller 48 (Mike):  
+That's outrageous.
+
+[03:16:39] Art Bell:  
+Oh man. Nerve of some people.
 
 [03:16:43] Caller 48 (Mike):  
 Listen, to quickly change the subject, I wanted to ask you about the Urantia books.

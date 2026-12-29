@@ -248,7 +248,13 @@ Exactly. All right. Okay. Now, all of a sudden, you get this tremendous drop in 
 So, in other words, you're telling me this last data line recorded a change in pressure from 13,799 down into the 10,000 range.
 
 [00:30:17] William S. Donaldson:  
-Right. Now, what that means is you have to go to a to an atmospheric table to see what the actual conversion is in real pressure pounds per square inch. And the figure is in the neighborhood of 1.32 pounds per square inch. That doesn't mean a lot to some people, but it does to me and other people that understand about explosives and things because order to get a sudden increase of pressure like that, it sounds small. But remember, on the side of an airplane, you one square foot is 144 square inches. Right. So, you know, it adds up when you start looking at area.
+Right. Now, what that means is you have to go to a to an atmospheric table to see what the actual conversion is in real pressure pounds per square inch. And the figure is in the neighborhood of 1.32 pounds per square inch. That doesn't mean a lot to some people, but it does to me and other people that understand about explosives and things because order to get a sudden increase of pressure like that, it sounds small. But remember, on the side of an airplane, you one square foot is 144 square inches.
+
+[00:30:57] Art Bell:  
+Right.
+
+[00:30:57] William S. Donaldson:  
+So, you know, it adds up when you start looking at area.
 
 [00:31:00] Art Bell:  
 All right, Bill. Important point. How do you know that this pressure difference, which it was sensed and recorded that you have found, came from an external source?

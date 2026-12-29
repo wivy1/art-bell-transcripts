@@ -1154,7 +1154,7 @@ This is John in Minneapolis.
 Hi, John.
 
 [01:44:39] Caller 3 (John):  
-I wanted to comment on something here, and that is the effect of heavy metals and like such as zinc and cadmium, and studies that they've done that have shown that people that are a lot a large percentage of people incarcerated have high levels of cadmium. Is that true? I mean, is something that I've heard.
+I wanted to comment on something here, and that is the effect of heavy metals and like such as zinc and cadmium, and studies that they've done that have shown that people that are, you know, a lot- a large percentage of people incarcerated have high levels of cadmium. Is that true? I mean, it's something that I've heard.
 
 [01:45:01] Art Bell:  
 All right, that's a fair question. Chemical similarities or commonalities with regard to criminal activity. Anything on that, Steven?

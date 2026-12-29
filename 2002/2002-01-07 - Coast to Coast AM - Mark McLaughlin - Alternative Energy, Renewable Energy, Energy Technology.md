@@ -551,10 +551,10 @@ Okay. All right. Very good. You ready to talk about energy?
 Oh, it's my pleasure to be here. Absolutely.
 
 [00:40:11] Art Bell:  
-Why are you interested in energy? I mean, what got you going in this direction?
+Why are you interested in energy? I mean, what got you going in this direction, first of all?
 
 [00:40:17] Mark McLaughlin:  
-First of all, just maybe a little bit of background information. I work for the Alternative Energy Institute, as you mentioned, we're a nonprofit educational organization. Began in 1998.
+Well, first of all, just maybe a little bit of background information. I work for the Alternative Energy Institute, as you mentioned, we're a nonprofit educational organization. Began in 1998.
 
 [00:40:28] Art Bell:  
 Yeah, I said why? Why did you get?

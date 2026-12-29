@@ -669,7 +669,7 @@ So there's one way of taking a predator not only off the scene, but getting just
 And he had whoever this was. He had in some way cheated,
 
 [00:57:23] Evelyn Paglini:  
-Cheated, abused, ran.
+Cheated, abused, ran up thousands of dollars.
 
 [00:57:24] Art Bell:  
 Should I say? Would I say your client? Your client? Would that be your client or your
@@ -1047,7 +1047,13 @@ Isn't that the truth? I mean, here as compared to elsewhere in the world.
 Yeah, yeah. In Europe, it's being done; has been done in the past; was done against Hitler and succeeded. Has been done in Italy and in Greece and in Egypt. It is here in the Western world that we have to play a little catch-up. But we are more and more people, because of what is going on, the tremendous rise of consciousness, their own sixth sense, their own intuition has been rising to the surface. Their interest in magic, in the paranormal, in the power of the mind has increased tenfold.
 
 [01:21:41] Art Bell:  
-Magic, of course, can be used for lighter, cheerier things as well. For example, for example, a woman can get her man, can't she?
+Magic, of course, can be used for lighter, cheerier things as well.
+
+[01:21:50] Evelyn Paglini:  
+Of course.
+
+[01:21:50] Art Bell:  
+For example, for example, a woman can get her man, can't she?
 
 [01:21:58] Evelyn Paglini:  
 Yes, she can.
@@ -2742,13 +2748,19 @@ Really?
 Yes. Very much so.
 
 [02:47:17] Art Bell:  
-But the poor celebrities, unaware, completely unaware.
+But the poor celebrities, because-
+
+[02:47:19] Evelyn Paglini:  
+Unaware.
+
+[02:47:20] Art Bell:  
+Completely unaware.
 
 [02:47:21] Evelyn Paglini:  
 Yeah.
 
 [02:47:22] Art Bell:  
-So doesn't that virtually tear them from limb to limb psychically?
+So doesn't that virtually tear them from limb to limb psychically? Aren't they-
 
 [02:47:28] Evelyn Paglini:  
 Depends on the person's agenda. That's going after them. What is their reason for being there?

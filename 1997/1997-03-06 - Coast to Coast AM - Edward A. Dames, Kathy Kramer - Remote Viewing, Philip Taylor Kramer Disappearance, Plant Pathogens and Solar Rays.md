@@ -724,10 +724,16 @@ Yes.
 All right. If you make enough money from these tapes to retire and to go to a safe spot, which, by the way, I think is the one you won't name. We'll talk about that here in a bit. That is the unabashed, truthful goal of what you're doing. In other words, you want to-
 
 [01:14:53] Edward A. Dames:  
-That's not the- The goal is, I can retire now, but we can't really do it responsibly until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined. What do you have a lot of time?
+That's not the- The goal is, I can retire now, but we can't really do it responsibly until we're sure that everything that we know is in the hands of everyone out there, and then we expect them to share results on the internet very quickly. And I think this will spread like wildfire. Even I don't know what the next step in the evolution of this very powerful consciousness tool is, but I think that young people will take this faster and farther than I could even have imagined.
+
+[01:15:28] Art Bell:  
+What do you- What do you-
+
+[01:15:29] Edward A. Dames:  
+They don't have a lot of time.
 
 [01:15:30] Art Bell:  
-Yeah, I understand. What do you anticipate the results will be, or can it not be anticipated? Of so many people suddenly being able to do what you're able to do, is there any consequence to that, Ed?
+Wha- Yeah, I understand. What do you anticipate the results will be, or can it not be anticipated? Of so many people suddenly being able to do what you're able to do, is there any consequence to that, Ed?
 
 [01:15:44] Edward A. Dames:  
 Again, I think it's quite mind-boggling, even for someone like myself who's used to mind-boggled things. And my guess is that what we've seen on the web is that young people really, really learn very fast. And what we'll probably see is, let's say, there is an event somewhere worldwide or an enigma. People who are trained in the home study course, and who learn these techniques, will quickly share the results of their remote viewing sessions, which take about 45 minutes to do. And in a matter of hours, there will the very accurate information on what appeared to be a mystery earlier will be on the net, and people will be cross-checking each other's work very rapidly. So there won't be any mysteries or secrets anymore. The world will be very, very, very different.
@@ -1822,7 +1828,7 @@ Well, the techniques are really pretty fascinating, Art. They're just it is the 
 All right, I want you to listen to this. I think it's quite serious, Ed, and then we'll probably launch you into what you want to say. And then, if we have time at the end, we'll take another caller or two. Art, hello. I am a Ph.D. scientist who has grown and studied algae since the late 1970s. I currently work at a major U.S. university. UC. Well, he says, please don't give that out, sir. You've got to be very careful when you don't want me to give out university names. The Chlorella, which Major Dames mentions, is one of the easiest algae to grow. It is, or one of its close relatives, often forms green scum on aquariums. In the lab, we grow it with little more than a few inorganic salts. Basically, a very dilute fertilizer solution. It also grows well in what amounts to sterilized mud water, or "quote soil water medium" end quote, as it is called by biologists. The required apparatus to grow them is also exceedingly simple. I used to grow them with nothing more than a jar of soil water medium, whose mouth was stopped with a cotton plug, set on a window pane for light. Larger quantities can easily be grown in five-gallon water jugs. Nutritional analyses that I've seen show chlorella to be a very good food source. It could be considered as something similar to spinach leaves, which have been run through a blender. Incidentally, other microscopic algae are also currently being used for food. An example would be the blue-green algae, spirulina, I believe it is, which is available now from health food stores. And the professor gives his name and his university, but does not wish it on the air. Sound about right, Ed?
 
 [02:31:52] Edward A. Dames:  
-He sounds like a botanist. He's talking about the plants themselves, and I don't. He does not sound like he's familiar really with the nutritional value of these algae.
+He sounds like a botanist. He's- he's talking about the plants themselves and grow- He- I don't- He does not sound like he's familiar really with the nutritional value of these algae.
 
 [02:32:04] Art Bell:  
 Okay.

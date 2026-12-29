@@ -440,7 +440,13 @@ Well, the present atmosphere, the main ingredient is carbon dioxide, and that ma
 Well, it's interesting to consider what could destroy a planet's atmosphere. Now, obviously, your theory is, I guess, that this planet exploded, thundering Mars, which was very close, with all of this material, and I suppose just blowing the atmosphere away is that-
 
 [01:02:39] Tom Van Flandern:  
-That's right. Yes, really, and producing a sudden tilt of the pole of Mars as well.
+That's right. Yes. And-
+
+[01:02:41] Art Bell:  
+Really?
+
+[01:02:42] Tom Van Flandern:  
+And producing a sudden tilt of the pole of Mars as well.
 
 [01:02:50] Art Bell:  
 I know this is a very contentious issue with your colleagues. Are you beginning to get some support for this theory? I mean, as they look at the fact that, gee, all these dirty snowballs keep returning, these comets and these rocks keep returning. It must mean that they were once in the area in some other form, and so that seems like pretty good, pretty good science. What do other astronomers say when confronted with your idea?
@@ -500,7 +506,7 @@ It's the objects that are one mile big, such as that one that made the news last
 I was about to bring that up. Yes, it was very interesting. Everybody got a sort of a quiet scare. Something that's going to happen 30 years away, perhaps. Now we think that it's not going to happen. 600,000 miles is what NASA says. Anyway, the point is that I interviewed Alan Hale that day, actually the next day, and Alan said, "Yes, but we've only identified one out of ten objects of about that size." He estimated 1 out of 10, so it's pretty good chance the other nine are going to get you unless you identify them eventually.
 
 [01:07:55] Tom Van Flandern:  
-That's right. Yes, these figures are very close to on target. There, we have discovered almost 200 objects of that size or larger, which are potential threats to Earth. And from the rate of discovery and the frequency of duplicate discoveries, we can estimate that there are about 10 times that many waiting to be discovered. Where we don't have, where we no one on Earth has ever seen any trace of the objects yet. They're orbiting out there and can usually only be discovered when they happen by chance to swing relatively close to Earth.
+That's right. Yes, his figures are very close to on target there. We have discovered almost 200 objects of that size or larger, which are potential threats to Earth. And from the rate of discovery and the frequency of duplicate discoveries, we can estimate that there are about 10 times that many waiting to be discovered. Where we don't have, where we no one on Earth has ever seen any trace of the objects yet. They're orbiting out there and can usually only be discovered when they happen by chance to swing relatively close to Earth.
 
 [01:08:30] Art Bell:  
 I have quoted you a number of times recently, and I hope fairly accurately, you have said that I think you've said that you believe in the region of Cydonia, the face on Mars, the other objects that society had better prepare itself because when we get good, clear images, God, I hope we do, of Cydonia, it is going to prove you believe that the objects there are not natural objects. Is that a fair rendition of what you have said?
@@ -746,7 +752,7 @@ I would be a lot happier if Mike Malin, in particular, approached this matter wi
 That seems to be a sort of a setup for the fact that he may believe that now there is in fact a face there, or one might even jump another notch and say, maybe he's already seen the pictures.
 
 [01:38:42] Tom Van Flandern:  
-Well, I- It's possible, of course, one's imagination wild, but
+Well, I- It's possible, of course, one's imagination can run wild, but-
 
 [01:38:49] Art Bell:  
 Well, such a statement invites that sort of speculation, doesn't it?
@@ -833,7 +839,13 @@ Yes, these are good philosophical questions. I think that the theory just does n
 Well, as evidence, of course, they will cite the fact that everything seems to be flying apart, and they will cite as evidence of that the increasing redshift, as though it all came from one place originally.
 
 [01:49:56] Tom Van Flandern:  
-Yes, that is one of the underpinnings of the Big Bang theory that, as we look at galaxies surrounding our own galaxy in the distant universe, the fainter and therefore presumably further away a galaxy is, the more its light is redshifted.
+Yes, that is one of the-
+
+[01:50:00] Art Bell:  
+Underpinnings.
+
+[01:50:01] Tom Van Flandern:  
+One of the underpinnings of the Big Bang theory that, as we look at galaxies surrounding our own galaxy in the distant universe, the fainter and therefore presumably further away a galaxy is, the more its light is redshifted.
 
 [01:50:17] Art Bell:  
 Right.
@@ -1310,10 +1322,16 @@ Yes, it's one-tenth of the mass of the Earth.
 All right, so there would have been then, by definition, a lot of gravity on that planet. Bigger planet, more gravity. Is that true?
 
 [02:25:40] Tom Van Flandern:  
-It's true that more mass would mean more gravity. But if it were a larger in radius, the surface gravity, because it's further from the center, might actually wind up being less.
+It's true that more mass would mean more gravity. But if it were a larger in radius, the surface gravity, because it's further from the center, might actually wind up being less-
 
 [02:25:55] Art Bell:  
-Really? Oh well, then that destroys my challenge because I would have said, "How would you get humanoid-looking creatures with, say, double the gravity?" But you're saying that that wasn't the case. All right, caller. Anything else?
+Really?
+
+[02:25:56] Tom Van Flandern:  
+Than Earth.
+
+[02:25:56] Art Bell:  
+Oh, well, then that destroys my challenge because I would have said, "How would you get humanoid-looking creatures with, say, double the gravity?" But you're saying that that wasn't the case. All right, caller. Anything else?
 
 [02:26:08] Caller 4 (Darren):  
 Yeah, I have a suggestion. I love the theory that of the planet the parent planet to Mars. I know that works. It fits with everything. Uh, to the face on Cydonia, I have a suggestion for it that kind of contradicts. Um, if—but not if we are see—if the human race on Earth is, uh, was seeded here from the race on Mars, which is an okay theory, the face on Cydonia may have been directed towards us. And the theory that I have the answer to that, and I'd like the doctors to get you know comments on, suggests that. You know how you see people see faces in cottage cheese ceilings and everything. I'm totally susceptible to that. I see faces in everything, but I've never been able to see the face of the man on the moon.
@@ -1515,10 +1533,13 @@ At certain times of the month, if you're standing there at Ukert, the Earth woul
 Yes, very much so. Like it was slammed with a shotgun.
 
 [02:40:53] Caller 7 (Steve):  
-Well, our moon, besides being egg shaped, the you know, crust on the far side seems to be thicker and more, you know, heavily cratered than the near side. And there's not that much. There's very little, you know, maria. Would the exploded planet hypothesis be working to affect the moon's geology in this way? And that would be assuming if the moon would already be in, you know, tidal lock when this occurred. Not the air. Thank you.
+Well, our moon, besides being egg shaped, the you know, crust on the far side seems to be thicker and more, you know, heavily cratered than the near side. And there's not that much. There's very little, you know, maria. Would the exploded planet hypothesis be working to affect the moon's geology in this way? And that would be assuming if the moon would already be in, you know, tidal lock when this occurred. Off the air. Thank you.
+
+[02:41:20] Art Bell:  
+Right.
 
 [02:41:23] Tom Van Flandern:  
-Right. Yes, the reason for why it keeps the same face towards the Earth today? Why the particular side that faces us does it? Probably also has to do with the history of planetary explosions throughout the 4.5 billion year age of our solar system. We mentioned before that, in particular, there was probably one way back at the beginning, a gas giant planet that apparently exploded and gave rise to what astronomers call the early heavy bombardment, which is largely responsible for the huge cratering and the Mare, or so-called seas, the dark areas on the visible side of the Moon, and that would have preferentially hit one face of the Moon over the other, and probably gave rise to the big impacts and the huge outflows that occurred on the side that faces Earth, and that's why that side now faces us constantly, because it actually has these mass concentrations just beneath the surface.
+Yes, the reason for the asymmetry in the moon and even for why it keeps the same face toward the Earth today? Why the particular side that faces us does it? Probably also has to do with the history of planetary explosions throughout the 4.5 billion year age of our solar system. We mentioned before that, in particular, there was probably one way back at the beginning, a gas giant planet that apparently exploded and gave rise to what astronomers call the early heavy bombardment, which is largely responsible for the huge cratering and the Mare, or so-called seas, the dark areas on the visible side of the Moon, and that would have preferentially hit one face of the Moon over the other, and probably gave rise to the big impacts and the huge outflows that occurred on the side that faces Earth, and that's why that side now faces us constantly, because it actually has these mass concentrations just beneath the surface.
 
 [02:42:37] Art Bell:  
 Doctor, we are at the top of the hour. I have one more hour of program left, but it is 5 o'clock where you are, and my presumption is that you need to get some sleep.

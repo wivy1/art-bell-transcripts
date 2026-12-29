@@ -1024,7 +1024,13 @@ Well, that's not to say that all the information would automatically be withheld
 Yes. Yes. Or if you had radar observations on an object, I mean, there have been objects traversing our atmosphere at 25,000 miles an hour, that have been actually caught on radar. But if you actually gave the data that came from radar, specific data, you'd be disclosing what your radar was capable of. I mean-
 
 [02:18:59] Nick Pope:  
-Exactly. Yes, and that's what we call a Section 26 defence exemption.
+Exactly. Yes.
+
+[02:19:00] Art Bell:  
+Well-
+
+[02:19:01] Nick Pope:  
+And that- that's what we call a Section 26 defence exemption.
 
 [02:19:06] Art Bell:  
 Uh huh. But of course, the United States has said again and again that whatever these things are, they are not a threat to national security.

@@ -394,7 +394,7 @@ Well, here I am trying to get into your website, Richard, and I'm not going to m
 Okay, so let me talk a little bit about what we think we're seeing. Remember our model on Friday night. We'd gotten all these various hints and information and leaks, and you put them all together and you make a big map. And you know how terminal guidance in a guided missile works, Art? You know you have cameras or you have infrared sensors, and when the missile gets close to the target, it twists and turns and follows the prey until it reaches home. Right.
 
 [00:27:50] Art Bell:  
-Yes.
+Yes. Mm-hmm.
 
 [00:27:50] Richard C. Hoagland:  
 Well, this investigation is very similar. You know, we don't sit on anything. We try to move with the moving target to try to get to where the data is amid all the disinformation. And I'm really not kidding. There's a lot of nonsense out there, and a lot of people are taking potshots and putting out false stuff.

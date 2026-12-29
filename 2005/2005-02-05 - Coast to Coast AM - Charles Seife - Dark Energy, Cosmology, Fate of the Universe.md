@@ -1680,7 +1680,13 @@ Right?
 Dimmer and dimmer. So yes, as the universe expands, you're exactly right. It gets harder and harder to detect.
 
 [02:16:01] Art Bell:  
-What discoveries? I've got phones here we're about to go to, but in the next, say, decade, what do you think might come along that will really wow people?
+Mm-hmm. What discoveries? I've got phones here we're about to go to, but in the next, say, decade,
+
+[02:16:07] Charles Seife:  
+Mm-hmm.
+
+[02:16:08] Art Bell:  
+what do you think might come along that will really wow people?
 
 [02:16:12] Charles Seife:  
 Well, in 2007, a big, fat accelerator is coming online in Geneva. It's called the LHC, and it's going to smash protons into antiprotons with enormous energies. And a lot of physicists believe that once that machine turns on, we will create the particles that are responsible for dark matter, and if they're right, this will be a revolution.
@@ -1941,7 +1947,13 @@ Okay.
 Not necessarily. It's just as every galaxy is different. As the Big Bang happened, the quantum fluctuations caused very minute differences in different places, and as the universe expanded, those differences caused great differences in galaxies and galaxy clusters, and that's why the Milky Way galaxy doesn't look like a galaxy many billions of years away. So, if there's differences on that level, there can certainly be differences on levels of organisms and peoples and nations and languages. As the Earth evolves, those differences can evolve also. Things might start off from one organism and branch out into many different types.
 
 [02:28:42] Art Bell:  
-Charles, what do you say to those people who say, "Well, the proof is all around me. The proof of God, that is, Charles. My gosh, look at it. Everything on this Earth is exactly the way it needs to be for man to flourish, and much of it on very tiny margins, indeed. Of you know, different temperatures, for example, and why certain species will just die and go away, and so everything has to be just so exactly perfect for man to be here, and it is that exactly perfect."
+Charles, what do you say to those people who say, "Well, the proof is all around me. The proof of God, that is, Charles."
+
+[02:28:51] Charles Seife:  
+Mm-hmm.
+
+[02:28:52] Art Bell:  
+"My gosh, look at it. Everything on this Earth is exactly the way it needs to be for man to flourish, and much of it on very tiny margins, indeed. Of you know, different temperatures, for example, and why certain species will just die and go away, and so everything has to be just so exactly perfect for man to be here, and it is that exactly perfect."
 
 [02:29:17] Charles Seife:  
 That's exactly right, and it's something that bothers scientists a heck of a lot.

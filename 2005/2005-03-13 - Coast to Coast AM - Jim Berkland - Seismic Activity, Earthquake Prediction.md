@@ -1045,10 +1045,13 @@ It's SyzygyJOB, S-Y-Z-Y-G-Y, J-O-B, my initials, dot com, dot org, dot net. S-Y-
 So then I'm right. There is a lot of activity going on.
 
 [01:12:28] Jim Berkland:  
-Oh yes.
+Oh yes. Yes.
 
 [01:12:29] Art Bell:  
 I'm getting the emails. So.
+
+[01:12:30] Jim Berkland:  
+Uh-huh.
 
 [01:12:32] Jim Berkland:  
 So I certainly encourage people to document these things. There's no one thing. Oh, to call it anecdotes. I'm always accused of talking about anecdotes. Well, when I get the information in advance and publicize it. That then it's not an anecdote; it's a fact. It's a scientific fact.
@@ -2338,7 +2341,7 @@ And so they had the records, and we had the other kind of records, approximately
 Okay. My question was, do you see any big earthquakes coming?
 
 [02:40:21] Jim Berkland:  
-Yes, but just when they? We have to. If you suddenly get mass beachings of whales and dolphins.
+Yes, but just when? See, we have to- if you suddenly get mass beachings of whales and, and dolphins.
 
 [02:40:29] Art Bell:  
 Okay, but so apparently you don't see anything immediate that you want to.

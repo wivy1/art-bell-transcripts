@@ -1536,7 +1536,7 @@ I do.
 And what do you think that means? Do you think it means that they observe big time strife and problems here on the planet?
 
 [01:37:58] Michael C. Luckman:  
-Yeah, I do. But the fact, of course, the ultimate indication that they, at least in the past, haven't really injected themselves into our reality is Holocaust and that they didn't intercede in some fashion? So that always people say, "Well, you know, what good are they?"
+Yeah, I do. But the fact, of course, the ultimate indication that they, at least in the past, haven't really injected themselves into our reality is the Holocaust and that they didn't intercede in some fashion. So that always people say, "Well, you know, what good are they?"
 
 [01:38:24] Art Bell:  
 To which you would say, "What?"
