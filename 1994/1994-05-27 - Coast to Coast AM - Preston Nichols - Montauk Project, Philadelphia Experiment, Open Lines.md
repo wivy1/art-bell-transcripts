@@ -2905,7 +2905,7 @@ Yeah, the last couple times I called, you've been cutting me off.
 Well, what did you say that caused me to cut you off?
 
 [02:26:21] Caller 33 (Bob):  
-Ah, I don't. I can't get into that. I wanted to make a point, though, Bob.
+Ah, I don't. I can't get into that. I wanted to make a point, though, about Haiti.
 
 [02:26:26] Art Bell:  
 Well, well, then I can't believe that I cut you off, Bob.

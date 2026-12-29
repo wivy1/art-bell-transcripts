@@ -56,10 +56,10 @@ Oh, so no doubt you bounded out of bed and went to take a look at what was downs
 Well, you know, what he did, he came in and he wanted me to help him unload some boxes of this material from the car. We had a 1942 Buick convertible.
 
 [00:04:29] Art Bell:  
-So there were boxes of
+So there were boxes of it.
 
 [00:04:30] Jesse Marcel Jr.:  
-It. Yes, and so I went outside, helped him unload a couple boxes of debris, and what we did, we just dumped it on the kitchen floor. And he said, "I want you to look at this. Something very unusual. Yeah, look for some electronic components, you know, like vacuum tubes or resistors, condensers, wires." There wasn't anything like that. And I guess the next step was well, wanted to see if we could put some this together. You know, there's a lot of metal debris, and see if we could put it together like a jigsaw puzzle and make some sort of a outline out of it.
+Yes, uh-huh. And so I went outside, helped him unload a couple boxes of debris, and what we did, we just dumped it on the kitchen floor. And he said, "I want you to look at this. Something very unusual. Yeah, look for some electronic components, you know, like vacuum tubes or resistors, condensers, wires." There wasn't anything like that. And I guess the next step was well, wanted to see if we could put some this together. You know, there's a lot of metal debris, and see if we could put it together like a jigsaw puzzle and make some sort of a outline out of it.
 
 [00:05:05] Art Bell:  
 Right. But of course, you only had pieces of a far greater puzzle. Oh yeah,
@@ -2394,10 +2394,10 @@ Okay, and one other thing I wanted to say about the Roswell, Art's part.
 Yes.
 
 [02:04:20] Caller 21 (Mark):  
-It could be a government, the faction of the government that that Doctor Boylan was talking about
+It could be a government, the faction of the government that that Doctor Boylan was talking about a couple weeks ago.
 
 [02:04:28] Art Bell:  
-A couple weeks ago. Sure, could. There's no question about it.
+Sure could. There's no question about it.
 
 [02:04:31] Caller 21 (Mark):  
 They may be trying to throw you off. What do you call it, though? You know, to hook you. You know.

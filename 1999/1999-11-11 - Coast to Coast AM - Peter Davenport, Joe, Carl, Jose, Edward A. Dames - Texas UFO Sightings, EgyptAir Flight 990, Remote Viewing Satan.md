@@ -1040,13 +1040,16 @@ Right. I think the Air Force dropped Project Blue Book, which was the memory ser
 Well, gee whiz! If for no other reason than safety, maybe we ought to have it going again. If we keep getting these reports with this kind of frequency from people like you,
 
 [01:11:35] Captain Carl:  
-Well, the FAA wants to come up with this new program called what is it, Jose? Pre-flight, where everybody's going to be doing their own air traffic controlling, and
+Well, the FAA wants to come up with this new program called what is it, Jose? Free flight?
 
-[01:11:47] Jose:  
-Excuse me, that makes me a little bit uncomfortable. I
+[01:11:43] Jose:  
+Yeah.
+
+[01:11:43] Captain Carl:  
+Where everybody's going to be doing their own air traffic controlling, and, excuse me, that makes me a little bit uncomfortable. I'm-
 
 [01:11:51] Jose:  
-Don't think that's a way to go.
+I don't think that's a way to go.
 
 [01:11:53] Captain Carl:  
 Really? Well, they seem to think that the technology exists for us to be able to use basically super super TCAS to conduct our own air traffic control separation at altitude. I'm not real keen on that idea.
@@ -1432,10 +1435,10 @@ And that was...
 To me, that meant that something knew we were looking. Some I used to call an outside agency. Some outside agency knew that we were using our unconscious minds in this skill to download information about a target, a person, a place, a thing, or an event. How could something know that unless it had access to our own unconscious minds? And that was the most disturbing, non-pleasing aspect of all the discoveries I made as operations officer.
 
 [01:51:00] Art Bell:  
-Little information about something that I know that you discovered, and I wonder if you'll talk about
+I have a little information about something that I know that you discovered, and I wonder if you'll talk about it.
 
-[01:51:05] Edward A. Dames:  
-It. Sure.
+[01:51:07] Edward A. Dames:  
+Shoot.
 
 [01:51:08] Art Bell:  
 Number one, you discovered angels. Angels are real, didn't you?

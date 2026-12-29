@@ -3683,7 +3683,13 @@ I sure appreciate y'all. Thank you very much.
 Thank you, sir. West of the Rockies, you're on the air with Brian Walker. Not a lot of time left. Hi.
 
 [03:31:22] Caller 23 (Margaret):  
-Hi. This is Margaret in Littleton. Margaret. Yeah.
+Hi. This is Margaret in Littleton.
+
+[03:31:24] Art Bell:  
+Margaret!
+
+[03:31:25] Caller 23 (Margaret):  
+Yeah.
 
 [03:31:26] Art Bell:  
 All right.

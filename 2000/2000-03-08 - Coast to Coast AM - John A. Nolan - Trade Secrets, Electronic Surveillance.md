@@ -2579,10 +2579,10 @@ Yeah.
 And one-time pads means that the sender and the receiver are the only ones who know it, and they're completely random.
 
 [02:10:49] Art Bell:  
-But anything with a key, even even a
+But anything with a key, even a changing key?
 
 [02:10:53] John A. Nolan:  
-Changing key. That's right. Even with a changing key, you have the opportunity to break it. And so, what it means is you have to have a terrifically powerful computer to be able to break something. And then you have to say to yourself, well, who is it who's sending it, and what is it that they're sending, and how much interest is there for us to do that if we know that this is a terrorist group, well then we're going to do everything that we can to decrypt that. If it is Art Bell and John Nolan sending traffic back and forth, and we're sending dirty jokes back and forth, and we're encrypting those just because we like to giggle a lot,
+That's right. Even with a changing key, you have the opportunity to break it. And so, what it means is you have to have a terrifically powerful computer to be able to break something. And then you have to say to yourself, well, who is it who's sending it, and what is it that they're sending, and how much interest is there for us to do that if we know that this is a terrorist group, well then we're going to do everything that we can to decrypt that. If it is Art Bell and John Nolan sending traffic back and forth, and we're sending dirty jokes back and forth, and we're encrypting those just because we like to giggle a lot,
 
 [02:11:34] Art Bell:  
 Mm.

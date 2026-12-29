@@ -269,13 +269,19 @@ You don't know, do you? You know, are you leaning in that direction?
 Lily Tomlin has a saying that it's difficult to be a cynic these days because it's hard to keep up.
 
 [00:26:32] Art Bell:  
-Well, you know, she's got a point,
+Well, you know, she's got a point, but-
 
 [00:26:36] Caller 3 (Mike):  
-And that's my answer to you, Mr. Bell: is that it's hard to keep up with the
+And that's my answer to you, Mr. Bell: is that it's hard to keep up with the cynicism.
 
 [00:26:40] Art Bell:  
-Cynicism. Yeah, well, well, I'm pretty cynical. I'll tell you, over the years of doing a radio program like this, you get to be pretty darn cynical.
+Yeah, well-
+
+[00:26:41] Caller 3 (Mike):  
+Uh, and I-
+
+[00:26:42] Art Bell:  
+Well, I'm pretty cynical. I'll tell you, over the years of doing a radio program like this, you get to be pretty darn cynical, 'cause-
 
 [00:26:48] Caller 3 (Mike):  
 Yes, sir.

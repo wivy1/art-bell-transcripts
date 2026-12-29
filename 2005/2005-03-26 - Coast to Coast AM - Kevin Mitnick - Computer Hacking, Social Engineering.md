@@ -1337,13 +1337,13 @@ Well, it wasn't really them breaking the rules; it was pretty much in their disc
 Well, things for them or things.
 
 [01:39:29] Kevin Mitnick:  
-No, no, no. I mean,
+No, no, no.
 
 [01:39:29] Art Bell:  
-Why would they
+I mean, why would they let you?
 
 [01:39:30] Kevin Mitnick:  
-Let you? Not working for them, actually. You know, being able to use technology and computers-they were they-they weren't concerned about the "quote unquote" threat I posed, as they were concerned about their the how the their image in the court of public opinion.
+No, no, no, not working for them, actually. You know, being able to use technology and computers-they were they-they weren't concerned about the "quote unquote" threat I posed, as they were concerned about their the how the their image in the court of public opinion.
 
 [01:39:46] Art Bell:  
 Yeah.
@@ -1520,10 +1520,10 @@ The government did your PR campaign.
 The government did the PR campaign, which I absolutely had no control of, and a lot of people know my name today because of it. But I rather be known today based on my knowledge and my skills rather than based on that I was a you know a hacker of the of you know a hacker of a decade ago.
 
 [01:53:37] Art Bell:  
-Yeah, but you know it, and I know it, Kevin. On your tombstone, if they were telling the truth, they'd say Kevin the Hacker Mitnick. I mean, people get typecast, and you definitely are
+Yeah, but you know it, and I know it, Kevin. On your tombstone, if they were telling the truth, they'd say Kevin the Hacker Mitnick. I mean, people get typecast, and you definitely are typecast.
 
 [01:53:49] Kevin Mitnick:  
-Typecast. Yeah, I'm stereotyped, you know. But
+Yeah, I'm stereotyped, you know. But
 
 [01:53:52] Art Bell:  
 I'm the UFO guy. You're the hacker guy.

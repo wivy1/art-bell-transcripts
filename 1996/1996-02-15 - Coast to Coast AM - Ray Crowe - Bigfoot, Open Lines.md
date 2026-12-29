@@ -962,12 +962,18 @@ All right, sir. Thank you very much. So was Goldwater, and they managed to slaug
 East of the Rockies, you're on the air. Good morning.
 
 [01:46:43] Caller 9:  
-Oh, hi, Art. I've got a couple things. First of all, there's a good new American special immigration issue for February 19th about the immigration of the Mexicans and the Chinese, and many of them are communists. That's interesting. It's a good issue. Second, did you hear that the train wreck in Minnesota is now suspected of being sabotaged? Oh my
+Oh, hi, Art. I've got a couple things. First of all, there's a good new American special immigration issue for February 19th about the immigration of the Mexicans and the Chinese, and many of them are communists. That's interesting. It's a good issue. Second, did you hear that the train wreck in Minnesota is now suspected of being sabotaged? Did you hear that?
 
-[01:47:06] Art Bell:  
-God, no, I didn't. Where did you hear that? Excuse me, ma'am, where did you hear that?
+[01:47:05] Art Bell:  
+Oh my God, no, I didn't. Where did you-
 
-[01:47:09] Caller 9:  
+[01:47:07] Caller 9:  
+Yeah, that's a bad one.
+
+[01:47:07] Art Bell:  
+Where- excuse me, ma'am, where did you hear that?
+
+[01:47:10] Caller 9:  
 I heard it on local St. Louis, the local St. Louis radio. I don't know whose broadcast it was. I mean, ABC or NBC,
 
 [01:47:19] Art Bell:  
@@ -1661,10 +1667,10 @@ Oh boy.
 Yeah.
 
 [02:24:43] Art Bell:  
-Is the FBI crawling all over that
+Is the FBI crawling all over that scene?
 
 [02:24:45] Caller 19 (Dave):  
-Scene. Yeah, they're crawling all over everybody that's have anybody that had anything to do with any of the workers or anything. They've even interviewed me. So the only thing that they know for a fact is that two of the hydraulic level levers on the main switching coming into the into the in the train yard had been tampered with, and that's confirmed. And they're also relating to the this is this is this is a second you know incident.
+Yeah, they're crawling all over everybody that's have anybody that had anything to do with any of the workers or anything. They've even interviewed me. So the only thing that they know for a fact is that two of the hydraulic level levers on the main switching coming into the into the in the train yard had been tampered with, and that's confirmed. And they're also relating to the this is this is this is a second you know incident.
 
 [02:25:19] Art Bell:  
 Well, second major one that's caught the press is

@@ -239,7 +239,13 @@ Well, I'm only looking to have fun.
 What kind of hacker are you, anyway?
 
 [00:30:06] Caller 4 (Dave):  
-Anyway, I thought that that would be you know the ultimate place to go, so I ended up there. And you know where else you might end up? No, I wouldn't go that far.
+Anyway, I thought that that would be you know the ultimate place to go, so I ended up there, and-
+
+[00:30:12] Art Bell:  
+You know where else you might end up?
+
+[00:30:16] Caller 4 (Dave):  
+No, I wouldn't go that far.
 
 [00:30:17] Art Bell:  
 Hold them on the line for how long? Okay, okay. Go ahead, sir. Whatever else do you have?

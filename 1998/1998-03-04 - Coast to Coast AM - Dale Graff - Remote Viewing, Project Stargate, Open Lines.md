@@ -176,10 +176,28 @@ So it's entirely possible. Now, Michio Kaku would say, "No, we do not yet have e
 Well, we're going to give it a shot. But before you let me go, I just wanted to say one other thing about the fact that it was 666 days to 2000. Yes. When you said that, my heart about jumps because when I got the machine the UPS number the last three numbers on it were six six six. It's not a big deal about the number. It was more or less the synchronicity.
 
 [00:26:22] Art Bell:  
-I know. And you want something? You want some more synchronicity? I'm not going to say who. But one of my guests in the next three days has a phone number that ends in
+I know.
+
+[00:26:23] Caller 2 (Terry):  
+And then-
+
+[00:26:23] Art Bell:  
+And you want something? You want some more synchronicity? I'm not going to say who. But one of my guests in the next three days
+
+[00:26:30] Caller 2 (Terry):  
+Uh-huh.
+
+[00:26:31] Art Bell:  
+Has a phone number that ends in-
 
 [00:26:33] Caller 2 (Terry):  
-Six six six. Well, that was the other thing. Somebody had called me, left a message, and their number had the last three numbers were six six six. And then I was driving home.
+Six six six.
+
+[00:26:34] Art Bell:  
+You g-
+
+[00:26:35] Caller 2 (Terry):  
+Well, that was the other thing. Somebody had called me, left a message, and their number had the last three numbers were six six six. And then I was driving home.
 
 [00:26:42] Art Bell:  
 Did you call him back?

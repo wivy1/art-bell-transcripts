@@ -1995,10 +1995,10 @@ Do the toughest things with visions, with remote viewing, with prophecy of the S
 Well, because we have so much free will and we have movement and we are really powerful. We collectively, as a consciousness, you know. But the spiritual being that we all are down here-we have power. We can affect things and change and shift things. But you know, Mom is watching. It's been pretty tight, Art. You know, I met them, but it was only my ability to interpret it in 1975 because it only happened once.
 
 [02:10:59] Art Bell:  
-Is there any way, you know, Dannie, to get information on the progress being made in Germany or South America or wherever somebody's working on something? I
+Is there any way, you know, Dannie, to get information on the progress being made in Germany or South America or wherever somebody's working on something?
 
-[02:11:08] Dannion Brinkley:  
-Talked to him. I went out.
+[02:11:07] Dannion Brinkley:  
+Yeah, I talked to 'em. I went out-
 
 [02:11:09] Art Bell:  
 What do you know?

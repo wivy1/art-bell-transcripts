@@ -859,10 +859,10 @@ Right.
 They get a lot of things about it wrong, and of course if they're operating with physics that's not accurate, that would account for why they get it wrong.
 
 [01:22:14] James McCanney:  
-Right. And if you that's one of my the things I use in weather prediction. For example, last spring I did my annual hurricane prediction. I said that on June 27th there was a very minor energy contribution, and we had the hurricane Claudette. And I said there won't be any hurricanes until August 27th, and I said at that point the Earth is going to explode, and it did. And exactly, and then I said the other date is September 10th. Well, Hurricane Isabel. So all these dates are predictable. I
+Right. And if you that's one of my the things I use in weather prediction. For example, last spring I did my annual hurricane prediction. I said that on June 27th there was a very minor energy contribution, and we had the hurricane Claudette. And I said there won't be any hurricanes until August 27th, and I said at that point the Earth is going to explode, and it did. And exactly, and then I said the other date is September 10th. Well, Hurricane Isabel. So all these dates are predictable because-
 
-[01:22:45] Art Bell:  
-Didn't know you had said all that. I mean, the audience, I'm sure, will hold your feet to the fire on that, and obviously you did say it, or you wouldn't make that claim. So congratulations, you made those predictions based on what you believe you know about the real physics of what drives our weather.
+[01:22:48] Art Bell:  
+I didn't know you had said all that. I mean, the audience, I'm sure, will hold your feet to the fire on that, and obviously you did say it, or you wouldn't make that claim. So congratulations, you made those predictions based on what you believe you know about the real physics of what drives our weather.
 
 [01:22:59] James McCanney:  
 Right, and you cannot say, well, there's going to be hurricane right here at latitude, longitude, such and such, but you can say on such and such a date there's a high probability of tremendous energy flux, and these are the conditions that are right for hurricanes and typhoons. And we have most of the people don't know about all the typhoons in the Pacific this year. We've had a tremendous number. In fact, there's one right now called Marty.

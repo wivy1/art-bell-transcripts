@@ -1238,7 +1238,13 @@ Good morning. It's a pleasure to finally get a hold of you and be able to talk t
 Thank you. What is your first name?
 
 [01:51:19] Caller 13 (Dwight):  
-Dwight. Dwight. We're in Colorado Springs, and we listen to you on KVOR 740.
+Dwight.
+
+[01:51:20] Art Bell:  
+Dwight.
+
+[01:51:20] Caller 13 (Dwight):  
+And we're in Colorado Springs, and we listen to you on KVOR 740.
 
 [01:51:25] Art Bell:  
 All right. Excellent. Proceed.

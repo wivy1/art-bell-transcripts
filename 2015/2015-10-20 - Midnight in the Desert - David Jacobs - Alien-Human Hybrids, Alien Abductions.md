@@ -1075,10 +1075,7 @@ Well, maybe, but you know, if they don't know music, I feel sorry for them. That
 That's right.
 
 [02:00:42] Art Bell:  
-It's losing a lot. Mike on Skype, very quickly.
-
-[02:00:45] Art Bell:  
-Hello.
+It's losing a lot. Mike on Skype, very quickly. Hello.
 
 [02:00:46] Caller 9 (Mike):  
 Hi.

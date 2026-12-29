@@ -758,7 +758,10 @@ Yeah, and you know I really commend Showtime and MGM for being so supportive of 
 Has there ever been a moment in the program, Ellen, where you said we can't do this?
 
 [00:41:40] Ellen Muth:  
-No. You know why? I don't know. The type of person that I am, I'm really willing to try anything
+No. You know why? I don't know. The type of person that I am, I'm really willing to try anything-
+
+[00:41:46] Art Bell:  
+Huh.
 
 [00:41:46] Ellen Muth:  
 As long as it's not going to kill me. And George is already dead, so there's no reason for her to be afraid.
@@ -2436,7 +2439,13 @@ But at any rate, I think fortunately, I do think there's at least one race of ex
 Well, what kind of job are they doing?
 
 [02:17:51] Caller 18 (Ian):  
-Well, I don't know, but there, it's maybe fairly effective so far. I've heard more than once of craft, unidentified, unknown craft, maybe stopping military bases from.
+Well, I don't know, but there, it's maybe fairly effective so far. I've heard more than once of craft, unidentified, unknown craft, maybe stopping military-
+
+[02:18:12] Art Bell:  
+Yeah.
+
+[02:18:12] Caller 18 (Ian):  
+Bases from-
 
 [02:18:14] Art Bell:  
 Now you're on to something. You're absolutely right. They, in one instance here in America, the objects hovered above our silos, and actually shut down a number of intercontinental ballistic missiles. Actually shut them down. This is pretty well documented. And then in Russia, there were some objects that hovered above Russian military silos back in the bad old days of the Soviet Union and began the a launch sequence. And if that doesn't scare you, there's nothing in this world that will. So I guess those two arguments might be made, and you might be right. Perhaps, you know, they're kind of laying a warning on us. Here's what you can do to each other, and look how big a mistake you can easily make. What do you think, sir?

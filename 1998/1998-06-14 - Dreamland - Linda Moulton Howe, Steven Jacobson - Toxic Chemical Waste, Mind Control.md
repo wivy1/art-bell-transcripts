@@ -285,10 +285,7 @@ So, and like anything else, the public's attention is directed towards something
 All right. What do we know as a next question about how effective subliminal messaging is?
 
 [00:35:07] Steven Jacobson:  
-Okay, let me ask you this. You ever buy something and later on wonder why did you buy it?
-
-[00:35:14] Steven Jacobson:  
-All right.
+Okay, let me ask you this. You ever buy something and later on wonder why did you buy it? All right.
 
 [00:35:15] Art Bell:  
 Well, yeah, but I mean-

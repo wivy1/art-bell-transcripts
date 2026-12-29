@@ -463,10 +463,28 @@ Seven nights.
 Yeah, seven nights.
 
 [00:25:16] Art Bell:  
-Oh, you mean having the show on? Yeah, the show. Yes. Oh, indeed. Yes. That's right.
+Oh, you mean having the show on seven nights?
+
+[00:25:17] Caller 6 (AJ):  
+Yeah, the show.
+
+[00:25:18] Art Bell:  
+Yes.
+
+[00:25:18] Caller 6 (AJ):  
+The show.
+
+[00:25:18] Art Bell:  
+Oh, indeed. Yes.
 
 [00:25:19] Caller 6 (AJ):  
-Thank you. You know, listening to the show has really changed my outlook in life. I feel like for 37 years the mass media lied to me, and you guys woke me up.
+That's right.
+
+[00:25:19] Art Bell:  
+Thank you.
+
+[00:25:20] Caller 6 (AJ):  
+You know, listening to the show has really changed my outlook in life. I feel like for 37 years the mass media lied to me, and you guys woke me up.
 
 [00:25:27] Art Bell:  
 Let me tell you something. Doing this show for all the years that I've now done it, it's changed my perspective. I began pretty innocently in all of this, simply intrigued by it, and doing the show actually caused me to change my opinions on a lot of things.

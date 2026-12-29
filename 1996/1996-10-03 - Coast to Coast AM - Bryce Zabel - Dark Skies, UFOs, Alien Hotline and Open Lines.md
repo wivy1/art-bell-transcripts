@@ -758,7 +758,19 @@ Hello there.
 Yes, and great show. And Art, I have just have a quick "what if" for you.
 
 [00:56:02] Art Bell:  
-For me? Yeah. I've got a guess, sir. So do you have? Okay. Bye. Okay. I guess he just decided not to ask. West of the Rockies, you're on the air with Bryce Zabel. Hi.
+For me?
+
+[00:56:03] Caller 4 (Howard):  
+Yeah.
+
+[00:56:03] Art Bell:  
+Well, I've got a guest, sir. So do you have-
+
+[00:56:05] Caller 4 (Howard):  
+Okay. Bye.
+
+[00:56:07] Art Bell:  
+Okay. I guess he just decided not to ask. West of the Rockies, you're on the air with Bryce Zabel. Hi.
 
 [00:56:11] Caller 5 (Tim):  
 Ah, good morning, Art.
@@ -4067,7 +4079,7 @@ Well, they may possibly have a density, a body density that is unlike ours. I re
 So they, in other words, they cannot handle the surface gravity.
 
 [03:12:24] Caller 50:  
-Well, there could be one of two ways. If they had a density beyond, let's say, the heaviest metal in our mineral table is well, one of the precious metals, gold or platinum. They're extremely heavy. They're heavy.
+Well, they could be one of two ways. If they had a density beyond, let's say, the heaviest metal in our mineral table is well, one of the precious metals, gold or platinum. They're extremely heavy. They're heavy.
 
 [03:12:39] Art Bell:  
 Yes.

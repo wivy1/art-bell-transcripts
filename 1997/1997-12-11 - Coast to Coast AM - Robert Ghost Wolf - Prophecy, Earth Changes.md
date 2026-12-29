@@ -1448,7 +1448,7 @@ Hi, Rob.
 And I originally grew up in northeastern Utah, you know, with on the reservation, the Ute tribe there, you know. And anyway, a lot of the petroglyphs and such in the area, I believe, could tell a history of, like your guest says, the star people, and you know, you look at the little figures on the rocks and stuff, and they almost look like they could be, you know, star people, like he says. And I wanted to ask him what he thinks of that, Robert.
 
 [02:34:50] Robert Ghost Wolf:  
-Well, I think I have some things up on my site if it ever comes back. And there's more petroglyphs coming up. I just came back from an extensive trip down in Nevada, looking at the petroglyphs, and I think they speak for themselves. You know, they definitely speak for themselves, and so what we're finding out of it is that the correlation of people throughout time. Isn't it funny all keep coming up with the same story?
+Well, I think I have some things up on my site if it ever comes back. And there's more petroglyphs coming up. I just came back from an extensive trip down in Nevada, looking at the petroglyphs, and I think they speak for themselves. You know, they definitely speak for themselves, and so what we're finding out of it is that the correlation of people throughout time. Isn't it funny how civilization changed, but we all keep coming up with the same story?
 
 [02:35:18] Art Bell:  
 Isn't that a fact? Wildcard line, you're on the air with Robert Ghost Wolf.

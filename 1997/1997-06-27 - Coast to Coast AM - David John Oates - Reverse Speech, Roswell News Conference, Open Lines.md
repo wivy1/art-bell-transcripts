@@ -2029,10 +2029,16 @@ Los Angeles is a bookstore called the Bodhi Tree, and I stumbled upon these book
 Oh, he's a fascinating guy. The only problem with Tesla is that there has grown a legend around Tesla, and it's getting rather difficult to separate reality from myth. You know, in other words, there was a lot. There's a lot over the years that has built up around Tesla that may not be true.
 
 [02:24:46] Caller 2 (Amadeus):  
-Well, you have to read his autobiography, which
+Well, you have to read his autobiography, which is very-
 
 [02:24:49] Art Bell:  
-I've read it. I've read it. Oh, you did? Oh, sure. I've read a lot of books on Tesla, and he's incredibly impressive. Some of the things attributed to him, I think, are more myth than reality. That doesn't mean that he is not one of the world's greatest men, because he is.
+I've read it. I've read it.
+
+[02:24:51] Caller 2 (Amadeus):  
+Oh, you did?
+
+[02:24:51] Art Bell:  
+Oh, sure. I've read a lot of books on Tesla, and he's incredibly impressive. Some of the things attributed to him, I think, are more myth than reality. That doesn't mean that he is not one of the world's greatest men, because he is.
 
 [02:25:06] Caller 2 (Amadeus):  
 Was. I'm glad to hear you say that because I was only taught about Edison in school. I never even heard about Nikola Tesla, and when I started to read the information, I just couldn't believe what I was reading. Well, I realized that that electromagnetical energy was present everywhere in the universe that God created. A perpetual motion machine.

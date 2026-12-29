@@ -1783,13 +1783,16 @@ But further than that, not being a psychologist, I really don't know. I've heard
 Well, but Brooks did even more than theories. They sort of studied the whole thing, and you know, a faraway signal. Oh, that'd be great, fascinating. We'd all have a blast with it. There'd be no threat. But if it were that fifty thousand watt from low Earth orbit with an obvious ship attached to it, you know, I think institutions would crumble. I think religions would stumble. I think that infrastructure would come to a halt. I think that all kinds of things would happen, because then it would be immediate. It wouldn't be something that you'd academically study for the next 100 years and try to decode. It would be, oh my God, look, there it is.
 
 [01:44:27] Nick Pope:  
-Yes, I agree with you on that. It's the immediacy that that would certainly provoke a reaction. But at risk of sounding glib, I think that reaction would depend what the message was. If it was prepared to be invaded, then you know I take your point. But if it's something like you're not alone, and we have technology to share with you, and we have a welcoming hand to extend,
+Yes, I agree with you on that. It's the immediacy that that would certainly provoke a reaction. But at risk of sounding glib, I think that reaction would depend what the message was. If it was prepared to be invaded, then you know I take your point. But if it's something like you're not alone, and we have technology to share with you, and we have a welcoming hand to extend-
+
+[01:44:54] Art Bell:  
+Mmm.
+
+[01:44:55] Nick Pope:  
+Um, then-
 
 [01:44:56] Art Bell:  
-Which do you think is the more likely, Nicky?
-
-[01:44:57] Art Bell:  
-Obviously, the latter.
+Which do you think is the more likely, Nicky? Obviously, the latter.
 
 [01:45:00] Nick Pope:  
 Yes, I like to think so.

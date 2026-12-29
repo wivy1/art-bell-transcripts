@@ -1714,16 +1714,28 @@ Well, Faber and Faber in Boston may have a few copies, but most of them are out 
 What about if somebody wants to get hold of you? Do you have a website? Do you have an email address?
 
 [01:48:03] Loren Coleman:  
-Yeah, email address would be great. Okay, it's L-C-O-L-E-M-A.
+Yeah, email address would be great.
+
+[01:48:05] Art Bell:  
+Okay.
+
+[01:48:06] Loren Coleman:  
+It's L-C-O-L-E-M-A.
 
 [01:48:12] Art Bell:  
 It was slower. Do that again, please.
 
 [01:48:14] Loren Coleman:  
-L, L, and then the first part of my name Coleman without the N on it.
+Sure. It's-
+
+[01:48:14] Art Bell:  
+L?
+
+[01:48:15] Loren Coleman:  
+L, and then the first part of my name Coleman without the N on it.
 
 [01:48:20] Art Bell:  
-C-O-L.
+C-O.
 
 [01:48:21] Loren Coleman:  
 C-O-L.

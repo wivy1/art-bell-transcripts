@@ -466,10 +466,10 @@ Right. Absolutely.
 Well, you're correct.
 
 [00:38:13] Caller 7 (Jeff):  
-And you know, but at the same time, at least those supposed convictions I agree with, and it's very disappointing to me. You know, I really wish that we had another choice. I just I can't see myself voting for Bob Dole. I don't know what his vision is for America, and I'm not sure he knows either. I
+And you know, but at the same time, at least those supposed convictions I agree with, and it's very disappointing to me. You know, I really wish that we had another choice. I just I can't see myself voting for Bob Dole. I don't know what his vision is for America, and I'm not sure he knows either. And I love the fax, by the way.
 
 [00:38:35] Art Bell:  
-Love the fax, by the way. I did too. Thank you very much for the call. Look, I basically agree with you, not in sharing the convictions that you wish Bill Clinton had, but I agree with you with regard to his personality and that of Bob Dole. And anyway, I'm fed up with politics again. Took me how long? One day, one day, and I'm fed up. First-time caller line, you're on the air. Hello.
+You know, I did too. Thank you very much for the call. Look, I basically agree with you, not in sharing the convictions that you wish Bill Clinton had, but I agree with you with regard to his personality and that of Bob Dole. And anyway, I'm fed up with politics again. Took me how long? One day, one day, and I'm fed up. First-time caller line, you're on the air. Hello.
 
 [00:39:06] Caller 8:  
 Hello.

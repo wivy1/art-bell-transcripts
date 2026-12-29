@@ -1741,7 +1741,13 @@ Thank you.
 All right, thank you, and thank you very much for the call. West of the Rockies, you're on the air with Matthew Alper. Hi.
 
 [02:36:17] Caller 12 (Matt):  
-Hi. Hi. Hi. This is Matt from Ventura, California.
+Hi.
+
+[02:36:18] Art Bell:  
+Hi.
+
+[02:36:19] Caller 12 (Matt):  
+Hi. This is Matt from Ventura, California.
 
 [02:36:21] Art Bell:  
 Okay, Matt.

@@ -2324,10 +2324,10 @@ Well, but that's the whole point. They are actually working on a fly, literally 
 All right. Plus the fact that what if what if the or little machine bug was actually a bee and had a sting, a really good sting, a sting that actually was fatal.
 
 [02:31:52] Charles Ostman:  
-Well, yes, this could be one of the uses. I mean, the version I saw, put it that way, was meant as a sensory system. But who's to say it couldn't be used as an offensive system as
+Well, yes, this could be one of the uses. I mean, the version I saw, let's put it that way, was meant as a sensory system. But who's to say it couldn't be used as an offensive system as well? I don't know.
 
 [02:32:01] Art Bell:  
-Well? Yeah, who's to say? Enough enough like that, and you truly would have the sounds of silence.
+Yeah, who's to say? Enough enough like that, and you truly would have the sounds of silence.
 
 [02:32:08] Art Bell:  
 We'll be back in a moment.

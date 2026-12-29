@@ -11,13 +11,25 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Here we go.
 
 [00:08:17] Ramona Bell:  
-Basic object of the game is to not be the last person to push the button when the light goes green, and it starts off flashing red and makes this really weird sound, and it does put out a shock. And pardon me when I, when you're going to have to push the button. You push the button. But
+Basic object of the game is to not be the last person to push the button when the light goes green, and it starts off flashing red and makes this really weird sound, and it does put out a shock. And pardon me when I, when you're going to have to push the button.
+
+[00:08:35] Art Bell:  
+I'll push-
+
+[00:08:36] Ramona Bell:  
+You push the button.
 
 [00:08:37] Art Bell:  
-You then get the mic down there.
+But you then get the mic down there so they can hear the evil song.
 
 [00:08:38] Ramona Bell:  
-Okay. I will get the mic down. Okay. Push it. Not that button. You're pushing the. Okay. Here we go. Oh boy. Ouch! Ouch! Ouch! Ouch! Okay, let's see. That's enough.
+Okay. I will get the mic down. Okay. Push it. Not that button. You're pushing the. Okay. Here we go. Oh boy. Ouch! Ouch! Ouch! Ouch!
+
+[00:09:03] Art Bell:  
+All right.
+
+[00:09:04] Ramona Bell:  
+Okay, well, see, that's enough.
 
 [00:09:08] Art Bell:  
 Ah, so there you have it. Yes, this is why we have wives. We'll be right back. Are you? All right.

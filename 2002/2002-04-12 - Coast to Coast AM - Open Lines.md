@@ -3124,10 +3124,16 @@ Mm-hmm. I agree.
 But that is not the totality of our world. Our world is made up of a lot of things we don't understand. So we deserve at least one program, in my opinion, like this, that centers on things that we do not fully understand.
 
 [02:35:07] Caller 29 (Rebecca):  
-Okay. Well, let me ask you this: You guys, there's okay. It's spoken of a lot of as far as the unknown in spirits and all of that jazz is spoken of a lot. Now, do you believe that if these people who are so convinced that these off the wall things are happening to them, that maybe they are welcoming an unwanted spirit? Yeah, pretty much, like an unwanted spirit.
+Okay. Well, let me ask you this: You guys, there's okay. It's spoken of a lot of as far as the unknown in spirits and all of that jazz is spoken of a lot. Now, do you believe that if these people who are so convinced that these off the wall things are happening to them, that maybe they are welcoming an unwanted, um-
 
-[02:35:37] Art Bell:  
-Yeah, of course. I mean, just the way we imagine that Ouija boards and tampering with things that are invitations, you know, exactly,
+[02:35:34] Art Bell:  
+Spirit?
+
+[02:35:35] Caller 29 (Rebecca):  
+Yeah, pretty much, like an unwanted spirit, and-
+
+[02:35:36] Art Bell:  
+Yeah. Yeah, of course. I mean, just the way we imagine that Ouija boards and tampering with things that are invitations, you know, exactly,
 
 [02:35:46] Caller 29 (Rebecca):  
 Exactly, absolutely. I speak. I work with a gentleman who I really very knowledgeable man. I he's really cool, and we were speaking of. I always use the phrase, "I'm open-minded. I'm open-minded," and he told me, you know, not to say that because when you're open, anything can come in. I know this sounds off the wall, like I said, I'm completely.

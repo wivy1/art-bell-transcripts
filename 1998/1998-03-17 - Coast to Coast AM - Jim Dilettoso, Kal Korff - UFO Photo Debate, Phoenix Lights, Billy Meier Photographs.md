@@ -1067,10 +1067,16 @@ Well, it's in. It's archived in the updates archive.
 Yes, but the reason that he called, he was saying that you had just stated on the air that you had talked to him,
 
 [01:32:11] Kal Korff:  
-And I explained what I just meant by that. Also, I used the word "talked" as in that, and I'm sorry. Maybe I should have said I typed an email to him.
+And I explained what I just meant by that. Also, I used the word "talked" as in that, and I'm sorry. Maybe I should have said I typed an email to him, okay?
 
 [01:32:20] Art Bell:  
-Okay. Well, this is a but it is a very important distinction because you have quoted several people, Kal, that you said you talked to, and so when you first were confronted, you said no, I didn't say that. Well, are you now saying you did say that,
+Well, this is a ve-
+
+[01:32:21] Kal Korff:  
+The fact is, I sent-
+
+[01:32:21] Art Bell:  
+Yeah, but it is a very important distinction because you have quoted several people, Kal, that you said you talked to, and so when you first were confronted, you said no, I didn't say that. Well, are you now saying you did say that,
 
 [01:32:34] Kal Korff:  
 Art? I'm having trouble following the bouncing ball here. Excuse me, but what is your exact point?

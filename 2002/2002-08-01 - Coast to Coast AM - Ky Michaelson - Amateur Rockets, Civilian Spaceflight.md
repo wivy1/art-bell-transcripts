@@ -2224,10 +2224,10 @@ Yeah, I was pretty far off
 Still there. Something similar. That's pretty far. Just come out the rear of an engine, and I wondered if it. You have to fly into it. It is in the sky, you know.
 
 [02:17:05] Art Bell:  
-All right. Well, to cut cut it short here, there is this chemtrail controversy, and a lot of people feel that there's an attempt at weather modification underway, and that they're using commercial jets and other jets to lay things in the atmosphere for some reason, either weather control or perhaps as part of a weapons system. Or we have no idea. But there's this big chemtrail controversy. I don't know if you've heard about it. I've
+All right. Well, to cut cut it short here, there is this chemtrail controversy, and a lot of people feel that there's an attempt at weather modification underway, and that they're using commercial jets and other jets to lay things in the atmosphere for some reason, either weather control or perhaps as part of a weapons system. Or we have no idea. But there's this big chemtrail controversy. I don't know if you've heard about it.
 
 [02:17:36] Ky Michaelson:  
-Read a little bit about it. Where a woman wrote into a magazine. I saw a little article on it. Yes.
+I've read a little bit about it where a woman wrote into a magazine. I saw a little article on it. Yes.
 
 [02:17:40] Art Bell:  
 Yeah, that's right. Any thoughts on it?

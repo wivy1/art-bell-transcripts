@@ -1027,10 +1027,10 @@ No. It turns- it turns out that was just- It turns out the transformer I took ap
 Oh. I'm sure you were personally relieved a little about that.
 
 [00:37:56] Michael Marcum:  
-Well, it's like I almost- I was almost certain that that was all it was because the- well, put it this way: the last time that transformer was even checked was in 1924. So- I
+Well, it's like I almost- I was almost certain that that was all it was because the- well, put it this way: the last time that transformer was even checked was in 1924. So-
 
 [00:38:08] Art Bell:  
-See. Well, so you're going to try this again. You're going to save up money, buy the stuff, and try it again. Are you going to do it on the big scale the way you did last time?
+I see. Well, so you're going to try this again. You're going to save up money, buy the stuff, and try it again. Are you going to do it on the big scale the way you did last time?
 
 [00:38:20] Michael Marcum:  
 Yeah, pretty much. Right now, I mean-

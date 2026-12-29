@@ -1588,10 +1588,25 @@ It's an honor. Patrick from Vancouver.
 Hi, Patrick.
 
 [02:46:22] Caller 12 (Patrick):  
-Yeah, I've got a hypothetical question for Dr. Bannon.
+Yeah, I've got a hypothetical question for Dr. Banner.
 
-[02:46:25] Art Bell:  
-Oh, Bannon. B-A-N-N-O-N. Bannon. Sure. Go ahead. Sorry. Sorry. Sure. Go ahead.
+[02:46:25] David Race Bannon:  
+Oh.
+
+[02:46:26] Art Bell:  
+Bannon. B-A-N-N-O-N.
+
+[02:46:27] Caller 12 (Patrick):  
+Oh, Bannon.
+
+[02:46:27] Art Bell:  
+Sure. Go ahead.
+
+[02:46:28] Caller 12 (Patrick):  
+Sorry. Sorry. Sorry.
+
+[02:46:28] Art Bell:  
+Sure. Go ahead.
 
 [02:46:29] Caller 12 (Patrick):  
 Okay. Say, for instance, you said that these individuals were all of different power structure, money, financing, and all sorts of things. Say, for instance, you went through the legal terms of it, and you tried to prosecute guy, this guy, and you knew he was guilty of hundreds and hundreds of crimes, but he was to get off. Would Archangel still try and cleanse this guy, even if it didn't work through the legal ramifications?

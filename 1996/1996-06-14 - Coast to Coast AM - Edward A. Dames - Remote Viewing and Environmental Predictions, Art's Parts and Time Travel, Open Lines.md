@@ -119,10 +119,7 @@ And essentially, in Baghdad, found nothing serious. Now, this was all before the
 Let me backtrack. First of all, before I get into our actual operations, I have to talk about technical remote viewing and why we switched from the use of altered states and why I ordered the team to use technical remote viewing.
 
 [00:17:59] Art Bell:  
-All right. Why did you change it?
-
-[00:18:01] Art Bell:  
-Good question.
+All right. Why did you change it? Good question.
 
 [00:18:02] Edward A. Dames:  
 Because the discovery was. Give you some background. When this this was a structure, a structure of how the unconscious mind communicates to the conscious mind, to conscious awareness, a grammar and a syntax, if you will. It's very much like a language. If you do not have a grammar and a syntax for language, one cannot communicate. You need that. And just as language is a natural ability, remote viewing is a natural ability also. The way that we do it, the way that discovery had it, a very natural process. This natural structure was what was discovered. It was the way that the this this was a protocol, a series of protocols that could be taught. And when I and four others of an initial prototype team were trained in this technique, we performed better than the best natural psychics that ever lived on record. That was how our performance was, and so this was a glowing success. We took the success into the black world with us, and we ironed out the bugs over a period of many years, so that we could be not only consistent against the target, because this was the problem with natural psychics, such as Mr. McMoneagle and other naturals in the unit.

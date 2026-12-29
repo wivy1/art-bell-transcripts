@@ -3385,19 +3385,25 @@ Hey, how you doing? My name is Jim.
 Hi, Jim.
 
 [02:56:08] Caller 46 (Jim):  
-Hey, I was. I'm calling from Fort Campbell.
+Hey, I was- I'm calling from Fort Campbell.
 
 [02:56:11] Art Bell:  
 Where?
 
 [02:56:12] Caller 46 (Jim):  
-In reference to the. Where are you? Fort Campbell.
+And I was calling in reference to the-
+
+[02:56:13] Art Bell:  
+Where, where are you?
+
+[02:56:14] Caller 46 (Jim):  
+Fort Campbell.
 
 [02:56:14] Art Bell:  
 All right.
 
 [02:56:15] Caller 46 (Jim):  
-All right. And I'm calling in reference to the Yeti. The Yeti that was on TV a couple weeks, a couple days ago.
+All right. And I'm calling in reference to the- that Yeti. The Yeti that was on TV a couple weeks, a couple days ago.
 
 [02:56:21] Art Bell:  
 Yes.

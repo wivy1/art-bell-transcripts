@@ -1582,10 +1582,16 @@ There's a worldwide organization that that has done this and recorded this. I wa
 Wow!
 
 [03:19:42] Caller 2 (John):  
-But mostly the European studies I understand produced only short bursts of you know intelligible messages, whereas this gentleman George Meek, who was actually an engineer, was able to you know produce some lengthy, detailed conversations with people on the other side. He describes quite a layered take of existences that we can look forward to in that book. I think it would be a great interest and certainly. As far as I know, nothing's happened with these people for quite a long time. I don't know what came of the, you know, the push to get this to
+But mostly the European studies I understand produced only short bursts of you know intelligible messages, whereas this gentleman George Meek, who was actually an engineer, was able to you know produce some lengthy, detailed conversations with people on the other side. He describes quite a layered take of existences that we can look forward to in that book. I think it would be a great interest and certainly. As far as I know, nothing's happened with these people for quite a long time. I don't know what came of the, you know, the push to get this to happen.
 
-[03:20:24] Dannion Brinkley:  
-Happen. Well, the organizations still exist, and since they're, you know, the Fischbachs are Germans and there, a lot of German technology's been going into it. You got the chance, John. From I've heard of this, and I even went to the conference and I watched it. I don't understand it, but I've watched it and seen it from pretty credible perspectives of science. Yeah. What I enjoy most about having this life that I have, that I get a chance to be around so many people to ask and watch so many possibilities.
+[03:20:25] Dannion Brinkley:  
+Well, the organizations still exist.
+
+[03:20:28] Caller 2 (John):  
+Uh-huh.
+
+[03:20:28] Dannion Brinkley:  
+And since they're, you know, the Fischbachs are Germans and there, a lot of German technology's been going into it. You got the chance, John. From I've heard of this, and I even went to the conference and I watched it. I don't understand it, but I've watched it and seen it from pretty credible perspectives of science. Yeah. What I enjoy most about having this life that I have, that I get a chance to be around so many people to ask and watch so many possibilities.
 
 [03:20:53] Art Bell:  
 Do either one or both of you actually believe that one day, through spiritualism or science or a combination thereof, we actually might break down the barrier between that side and this side, or is that a forever barrier?

@@ -626,7 +626,13 @@ Yeah, because a lot of the hybrids are very hard to take care of too, and pure b
 What helped me with my feral cat was my other cats. I've got two other cats, very, very domestic, sometimes too domestic. Thank you. And they helped immeasurably in sort of showing Comet, that's my cat, the wild one, occasionally the way and drawing Comet out when otherwise Comet would not have come near a human being.
 
 [00:42:33] Teresa Martino:  
-Yeah, and I have a Weimaraner, an old Weimaraner dog that has done that, and she's been around quite a few of the wolves, and I think every time I have had a wolf to do you always looked at me and said, "Oh my God, not another wolf!" Not another wolf. Because the, you know, the cubs, you know, if I don't generally get them as cubs, usually people don't want them somewhere between six months and a year old when they find out how destructive they are.
+Yeah, and I have a Weimaraner, an old Weimaraner dog that has done that, and she's been around quite a few of the wolves, and I think every time I have had a wolf to do, you know, to rescue, she's always looked at me and said, "Oh my God, not another wolf!"
+
+[00:42:48] Art Bell:  
+Not another wolf.
+
+[00:42:49] Teresa Martino:  
+Because the pu-, you know, the cubs, you know, if I don't generally get them as cubs, usually people don't want them somewhere between six months and a year old when they find out how destructive they are.
 
 [00:43:00] Art Bell:  
 In other words, a wild wolf taken as a cub is okay and cute for a while.
@@ -833,7 +839,13 @@ Well, let me grab this thing that the wolf grabbed. Little teeth marks. They can
 Okay. And they can order it directly.
 
 [00:56:03] Teresa Martino:  
-Yeah, or they could write New Sage Press, and that's N-E-W capital S-A-G-E New Sage Press. Right. P.O. Box 607, Troutdale, Oregon 97060.
+Yeah, or they could write New Sage Press, and that's N-E-W capital S-A-G-E New Sage Press.
+
+[00:56:13] Art Bell:  
+Right.
+
+[00:56:14] Teresa Martino:  
+P.O. Box 607, Troutdale, Oregon 97060.
 
 [00:56:23] Art Bell:  
 You better do it again.

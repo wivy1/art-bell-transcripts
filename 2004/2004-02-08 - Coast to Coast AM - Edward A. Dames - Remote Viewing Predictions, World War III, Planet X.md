@@ -443,7 +443,13 @@ You mean like contemporary stuff that he couldn't have known?
 Yeah, he would tell him like where my grandmother had been, like to the grocery store, or something that happened in her life that only that he would never have known about.
 
 [00:40:14] Art Bell:  
-No, I've got you. I know, I know. Same problem with my guests last night and the work they do. They get all kinds of contemporary information, and that's really scary. It is scary to me because you know when you're trying to sit and decide what it's like on the other side, and the other side is telling us things that are going on now or will go on. Exactly. Well, yeah, exactly is right.
+No, I've got you. I know, I know. Same problem with my guests last night and the work they do. They get all kinds of contemporary information, and that's really scary. It is scary to me because you know when you're trying to sit and decide what it's like on the other side, and the other side is telling us things that are going on now or will go on. Then-
+
+[00:40:38] Caller 9:  
+Exactly.
+
+[00:40:39] Art Bell:  
+Well, yeah, exactly is right.
 
 [00:40:40] Caller 9:  
 The other thing is, my mom has been doing some really weird stuff lately. She's been like the other day, actually it was last week. She was in her room and she was trying to fix a blind, and she was going to get up on the arm of the chair. And she, as she put one foot up on the chair, she thought to herself, "You know, this is dumb. I tell my kids not to do this all the time. I'm going to hurt myself." And as she was getting down, she lost her balance and sprained her ankle.

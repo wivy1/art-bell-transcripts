@@ -630,7 +630,10 @@ Well, now, it- When you- It's not necessary to say that either. I mean-
 [01:07:41] Caller 9 (Robert):  
 Even if it's true?
 
-[01:07:43] Caller 9 (Robert):  
+[01:07:43] Art Bell:  
+Ah!
+
+[01:07:44] Caller 9 (Robert):  
 All right, I apologize.
 
 [01:07:44] Art Bell:  

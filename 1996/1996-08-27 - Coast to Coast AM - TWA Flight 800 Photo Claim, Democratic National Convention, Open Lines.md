@@ -608,10 +608,22 @@ Okay, I can prove you wrong. You going to not interrupt me?
 I won't guarantee that. Okay, go ahead.
 
 [01:07:11] Caller 14:  
-The welfare people-they got to have healthcare. They got to have babysitters. What are you going to pay this person? This this one on this welfare mother. You're going to pay her minimum wage, and then she's going to have to get a babysitter, and then her health insurance-that's her whole check, Mister Bell. If we don't have a president that can lead us to share our wealth in this country, are you-that's what you people are about. Okay. Are you attacking
+The welfare people-they got to have healthcare. They got to have babysitters. What are you going to pay this person? This this one on this welfare mother. You're going to pay her minimum wage, and then she's going to have to get a babysitter, and then her health insurance-that's her whole check, Mister Bell. If we don't have a president that can lead us to share our wealth in this country-
 
-[01:07:37] Art Bell:  
-Me or the president? I mean, he's the one who signed the bill.
+[01:07:34] Art Bell:  
+Are you- are you-
+
+[01:07:34] Caller 14:  
+That's what you people are about. You're-
+
+[01:07:36] Art Bell:  
+Okay.
+
+[01:07:36] Caller 14:  
+Flipping-
+
+[01:07:36] Art Bell:  
+Are you attacking me or the president? I mean, he's the one who signed the bill.
 
 [01:07:40] Caller 14:  
 I'm attacking your Republican self-interest, money grubbing, money worshipping. Give me mine philosophy.

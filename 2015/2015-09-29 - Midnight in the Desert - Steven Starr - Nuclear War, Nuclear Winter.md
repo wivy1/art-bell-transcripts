@@ -1154,7 +1154,7 @@ Lebed said that they could only find fifty or sixty of them. So, you know, who t
 Okay, down to Houston, Texas. First-time caller. Hi.
 
 [02:02:23] Caller 4:  
-Hey, good evening, man. Just I can't believe I'm online. Actually, I just have a question.
+Hey, good evening, Art. Man, and just—I can't believe I'm online. Actually, I just have a question.
 
 [02:02:30] Art Bell:  
 Are you listening, sir? I've got a question. Are you listening online?

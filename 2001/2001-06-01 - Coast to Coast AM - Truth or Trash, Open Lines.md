@@ -4405,10 +4405,7 @@ Hello.
 Hello.
 
 [02:48:38] Caller 88:  
-Who's this?
-
-[02:48:40] Caller 88:  
-Hello?
+Who's this? Hello?
 
 [02:48:40] Art Bell:  
 Use your imagination. Put your fingers by your temples and try and imagine who this might be.

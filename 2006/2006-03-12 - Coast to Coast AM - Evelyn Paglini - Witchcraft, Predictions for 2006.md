@@ -1492,7 +1492,10 @@ I don't know what. Oh well, chalice. I know. Back up. What are the-
 [01:25:41] Evelyn Paglini:  
 Tools of the trade?
 
-[01:25:43] Evelyn Paglini:  
+[01:25:43] Art Bell:  
+Huh.
+
+[01:25:44] Evelyn Paglini:  
 All right. Specific candles in colors to represent what I am attempting to accomplish.
 
 [01:25:52] Art Bell:  

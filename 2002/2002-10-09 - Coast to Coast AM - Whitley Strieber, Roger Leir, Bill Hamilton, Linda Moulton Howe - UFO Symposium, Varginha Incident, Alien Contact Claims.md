@@ -1307,7 +1307,7 @@ A simulator. Now, the now the thing that was most amusing, at least initially, a
 God.
 
 [01:51:36] Bill Hamilton:  
-And the designation for this particular entity, he called J-Rod. That's a J hyphen- and he even presented a drawing of J-Rod, which was very peculiar, and it looked just like a typical gray with the dark eyes, but the gray was wearing a human man's collared shirt, and he stated that he had actually seen a J-Rod with this wearing this shirt, and-
+And the designation for this particular entity, he called J-Rod. That's a J hyphen R-O-D. And he even presented a drawing of J-Rod, which was very peculiar, and it looked just like a typical gray with the dark eyes, but the gray was wearing a human man's collared shirt, and he stated that he had actually seen a J-Rod with this wearing this shirt, and-
 
 [01:52:18] Art Bell:  
 Sounds like a domesticated alien.

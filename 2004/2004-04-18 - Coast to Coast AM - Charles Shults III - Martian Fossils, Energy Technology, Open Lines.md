@@ -1454,10 +1454,22 @@ Would you be kind enough to pass that on?
 No, I'm passing it on to you now. Go up to our website, a place to go. Get on his website, find the contact place to send an email, and send it.
 
 [02:00:16] Caller 4:  
-Okay. And do you have his last name?
+Okay.
+
+[02:00:17] Art Bell:  
+All right.
+
+[02:00:17] Caller 4:  
+And do you have his last name?
 
 [02:00:19] Art Bell:  
-Shults. Shults. S-H-U-L-T-Z.
+Shults.
+
+[02:00:20] Caller 4:  
+Shults.
+
+[02:00:20] Art Bell:  
+S-H-U-L-T-Z.
 
 [02:00:21] Caller 4:  
 Right.

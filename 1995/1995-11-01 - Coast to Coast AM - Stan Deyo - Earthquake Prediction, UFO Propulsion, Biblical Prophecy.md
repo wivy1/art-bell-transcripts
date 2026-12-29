@@ -1134,7 +1134,19 @@ Do you have paper?
 I'm ready.
 
 [01:08:36] Art Bell:  
-All right, post office box 4755. In Pahrump, P-A- P-A-H-R-U-M-P. Right, and the zip. Nevada ZIP code 89041. Dash 4755.
+All right, post office box-
+
+[01:08:39] Caller 12 (Charles):  
+Mm-hmm.
+
+[01:08:39] Art Bell:  
+4755. In Pahrump, P-A- P-A-H-R-U-M-P.
+
+[01:08:47] Caller 12 (Charles):  
+Right, and the ZIP?
+
+[01:08:48] Art Bell:  
+Nevada ZIP code 89041. Dash 4755.
 
 [01:08:54] Caller 12 (Charles):  
 Thanks, Art. Yeah, and when I want to wash the dust off me, I go stay at the saddle in there, Pahrump.

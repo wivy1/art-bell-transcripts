@@ -23,7 +23,13 @@ Hey, Art.
 Hey there. Turn the radio off, please.
 
 [00:10:48] Caller 1:  
-Yeah. Okay. It's off. Off. Get the radio off. Reach over there. Hey, did you hear the Nostradamus Century One Quatrain Eighty Seven?
+Yeah. Okay. All right. It's off.
+
+[00:10:50] Art Bell:  
+Off! Get that radio off! Reach over there.
+
+[00:10:54] Caller 1:  
+Hey, did you hear the Nostradamus Century One Quatrain Eighty Seven?
 
 [00:10:59] Art Bell:  
 Mmm. I don't know what's it.

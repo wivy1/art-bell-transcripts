@@ -3602,7 +3602,13 @@ Well, but I don't know if they're negative because they didn't do anything. I ha
 You are an astral optimist.
 
 [03:30:33] Albert Taylor:  
-Yes. Yes. I like. I know. I. I like repeatability, as any scientist would.
+Yes. Yes.
+
+[03:30:35] Caller 19:  
+I-
+
+[03:30:35] Albert Taylor:  
+I like- I know- I- Art, I like repeatability, as any scientist would.
 
 [03:30:39] Art Bell:  
 Sure.

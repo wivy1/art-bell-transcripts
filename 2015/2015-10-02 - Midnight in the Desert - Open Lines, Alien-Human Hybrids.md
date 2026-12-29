@@ -1647,19 +1647,52 @@ Yes, I grew up like through my grandparents. My grandparents listened to you, an
 Ah, yeah, I so love hearing that stuff.
 
 [01:21:52] Caller 21 (Krista):  
-Like my like nightmares, like. I would wake up. I would wake up, and you were playing on the radio. So. They'd leave the radio on, and you would come on, and the kids would all hear the scary stories and stuff. Yes.
+Like my like nightmares, like. I would wake up. I would wake up, and you were playing on the radio. So.
+
+[01:22:02] Art Bell:  
+Okay.
+
+[01:22:02] Caller 21 (Stan):  
+They'd leave the radio on, and you would come on, and the-
+
+[01:22:05] Caller 21 (Krista):  
+Yes.
+
+[01:22:05] Caller 21 (Stan):  
+Kids would all hear the scary stories and stuff.
+
+[01:22:08] Caller 21 (Krista):  
+Yes.
 
 [01:22:09] Art Bell:  
 Okay.
 
-[01:22:10] Caller 21 (Stan and Krista):  
-Anyway, go ahead. No. So when I was in junior high, we went to- Whisper it. Charleston. We went to
+[01:22:10] Caller 21 (Stan):  
+Anyway, go ahead.
 
-[01:22:29] Art Bell:  
-You know what? You're really nervous, aren't you?
+[01:22:11] Caller 21 (Krista):  
+No. So I- when I was- when I was in junior high, we went to- we went to-
+
+[01:22:25] Art Bell:  
+Whisper it.
+
+[01:22:26] Caller 21 (Stan):  
+Charleston?
+
+[01:22:28] Caller 21 (Krista):  
+We went to- we-
+
+[01:22:30] Caller 21 (Stan):  
+No.
+
+[01:22:30] Art Bell:  
+You're- you know what? You're really nervous, aren't you?
+
+[01:22:32] Caller 21 (Stan):  
+Yeah.
 
 [01:22:32] Caller 21 (Krista):  
-Yeah. I am.
+I am.
 
 [01:22:33] Art Bell:  
 All right, just relax. Take a nice deep breath. When you were in junior high, you went. You sounded like Charleston. Is that right?

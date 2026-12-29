@@ -1547,13 +1547,16 @@ Well, I don't know.
 What does it start with?
 
 [01:28:53] Barbara McBeath:  
-Yes.
+S.
 
 [01:28:56] Art Bell:  
 Four letters?
 
 [01:28:57] Barbara McBeath:  
 Yes.
+
+[01:28:57] Brendan Cook:  
+Yeah.
 
 [01:28:58] Art Bell:  
 All right. Well,
@@ -1562,10 +1565,28 @@ All right. Well,
 You hear it every day, and you know-
 
 [01:29:02] Art Bell:  
-I think everybody knows what we're talking about. So did you? Yeah, everybody knows what you're talking about. So did you bleep that out? What we're going to hear, or it just- you just-
+I think everybody knows what we're talking about. So-
+
+[01:29:05] Barbara McBeath:  
+Ends with a T.
+
+[01:29:06] Art Bell:  
+So did you- yeah, everybody knows what you're talking about. So did you bleep that out in what we're going to hear, or it just- you just-
 
 [01:29:13] Barbara McBeath:  
-It's there, and we have no control over what they say.
+It's there.
+
+[01:29:13] Brendan Cook:  
+It's-
+
+[01:29:14] Barbara McBeath:  
+We- and we have no control over what they say.
+
+[01:29:15] Art Bell:  
+Oh, it's there.
+
+[01:29:16] Brendan Cook:  
+Yeah.
 
 [01:29:16] Art Bell:  
 All right. Well, neither do I. Here we go. Everybody, listen. Wait a minute. All right. What I heard was the S word. He's dead.

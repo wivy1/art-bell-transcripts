@@ -1484,7 +1484,7 @@ To a date, yeah. So there you are, man.
 Okay, and I was wondering if either you, Art, or Mike could possibly speculate on either those in the FBI or those above the FBI having a motive for delaying the truth of this information. I know that they've kind of been milking it to, you know, anti-militia and gun control and stuff like that. Or-
 
 [01:49:20] Art Bell:  
-Yes, yes, and we speculated. Really, I did, and Mike sort of agreed with me earlier that a lot of people may feel stung by this. The FBI with their thinking, foreign in the beginning. The media itself thinking it was foreign, and so they might be reluctant to come back to a story that might say, "Gee, maybe it was foreign." Fair to say, Mike?
+Yes, yes, and we speculated. Really, I did, and Mike sort of agreed with me earlier that a lot of people may feel stung by this. The FBI with their thinking it was foreign in the beginning. The media itself thinking it was foreign, and so they might be reluctant to come back to a story that might say, "Gee, maybe it was foreign." Fair to say, Mike?
 
 [01:49:41] Mike:  
 Fair to say, I definitely would not speculate on anything as far as that goes.
@@ -2446,25 +2446,31 @@ So we'll see. I you know, and I don't think it's going to go on very much longer
 I think the Democrats have his number.
 
 [02:45:32] Art Bell:  
-All right. Thanks very much for the call. And there's a lot of rumors out there about people who supposedly have his number, and he better not dare run and all the rest of it. And politics. Back to the lines west of the Rockies. You're on the air. Hi.
+All right. Thanks very much for the call. And there's a lot of rumors out there about people who supposedly have his number, and he better not dare run and all the rest of it. And politics. Back to the lines west of the Rockies. You're on the air. Hi. Hello.
 
 [02:45:50] Caller 29 (Albert):  
-Hello. Albert from Phoenix.
+Hi, this is Albert from Phoenix.
 
 [02:45:51] Art Bell:  
 Yes, sir. Turn your radio off.
 
 [02:45:53] Caller 29 (Albert):  
-Oh, sorry about that, Art.
+Oh, sorry about that, Art. Hang on one sec.
 
 [02:45:54] Art Bell:  
 All right.
 
-[02:45:54] Caller 29 (Albert):  
+[02:45:55] Caller 29 (Albert):  
 Can you turn the radio off, Kim?
 
 [02:45:56] Art Bell:  
-Turn the radio off. Turn that radio off, Ken. Get it off. All right. Well, now he's turning it up.
+Ken, turn-
+
+[02:45:56] Caller 29 (Albert):  
+Turn the radio off, please.
+
+[02:45:57] Art Bell:  
+Turn that radio off, Ken. Get it off. All right. Well, now he's turning it up.
 
 [02:46:01] Caller 29 (Albert):  
 It's it's gone.

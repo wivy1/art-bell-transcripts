@@ -2104,10 +2104,10 @@ I see. And help people reprogram themselves. Have you used LSD?
 Oh yes.
 
 [02:34:53] Art Bell:  
-Ah, and what does it help helped you to realize that you were otherwise delusional about? In what way has it straightened you out? What have
+Ah, and what does it help helped you to realize that you were otherwise delusional about? In what way has it straightened you out? What have you seen? What-
 
 [02:35:01] Caller 30 (Chief Full of Reality and Humor):  
-You seen? What facts to reality?
+Certain facets of reality.
 
 [02:35:02] Art Bell:  
 Like what?

@@ -1974,11 +1974,11 @@ Now, I myself, I'm a Christian man, and you know, I read my Bible. I believe tha
 [02:48:47] John Lash:  
 Right, right.
 
-[02:48:48] John Lash:  
-You
+[02:48:48] Caller 9:  
+But, um-
 
 [02:48:49] John Lash:  
-Keep an open mind.
+So you keep an open mind.
 
 [02:48:50] Caller 9:  
 I've heard you talk about interbreeding, and it brought something to mind: David and Goliath, and also some of the things you were talking about these entities having mental powers, such as maybe possibly telekinetic powers or telepathic or things of that sort.

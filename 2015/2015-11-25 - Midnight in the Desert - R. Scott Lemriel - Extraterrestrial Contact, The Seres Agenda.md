@@ -1031,10 +1031,28 @@ Never went anywhere else except the Apollo missions, which went to the moon.
 Right.
 
 [01:31:34] R. Scott Lemriel:  
-And as you know, the some of the Apollo astronauts, before they died, I think there's still one living, talked about the fact that CIA had clamped them down, and they always saw a ship of an extraterrestrial origin tracking them to and from
+And as you know, the some of the Apollo astronauts, before they died, I think there's still one living, talked about the fact that CIA had clamped them down.
+
+[01:31:41] Art Bell:  
+They did?
+
+[01:31:41] R. Scott Lemriel:  
+And they always saw a ship of an extraterrestrial origin tracking them to and from the moon.
 
 [01:31:45] Art Bell:  
-The moon. They did, right? I know statements have been made.
+They did, right?
+
+[01:31:47] R. Scott Lemriel:  
+Yeah.
+
+[01:31:47] Art Bell:  
+I know-
+
+[01:31:48] R. Scott Lemriel:  
+Okay.
+
+[01:31:48] Art Bell:  
+Statements have been made.
 
 [01:31:49] R. Scott Lemriel:  
 So, and they have a base on Mars. There's a space station, a big one, orbiting Mars with a U.S. flag on it. Right now, they've been traveling outside of this classified program, reverse engineering technology. Some of it was given directly to them, but they haven't been allowed to really play in the stars. And there's one reason for that. This whole classified, hidden government nonsense, for the most part, outside of tyrant races, does not exist out there. And all those worlds and all those resources are already occupied. So there isn't any way a hidden government's going to go out there and plant an American flag or some other flag on there and loot their resources. It's just never going to happen.

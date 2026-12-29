@@ -779,16 +779,25 @@ I don't know. There's been some studies on that. The Department of Defense and w
 I saw a recent bit of news about a proposed U.S. British joint project to fly some probes toward a couple of asteroids. One, I think, less than a mile, and one in two miles in size, in the next few years, photograph it as we approach it, and then slam into it at 42,000 miles an hour and see what happens. Have you heard about that?
 
 [01:49:30] Don Savage:  
-Yeah, I've heard about that and some other proposals as well to try to by doing that, of course, taking you know measurements, seismic measurements to see if we can determine just how these things are composed and how well they hang together, so to speak. Are they solid or are they? I think Ray used the term collagulates or you know like rock, just a whole bunch of gravel, you know, clumped together.
+Yeah, I've heard about that and some other proposals as well to try to by doing that, of course, taking you know measurements, seismic measurements to see if we can determine just how these things are composed and how well they hang together, so to speak. Are they solid or are they? I think Ray used the term collagulates or you know like rock, just a whole-
+
+[01:49:57] Art Bell:  
+Sure.
+
+[01:49:57] Don Savage:  
+Bunch of gravel, you know, clumped together.
 
 [01:49:59] Art Bell:  
-Yes,
+Yes. Yes. So it's very important.
 
-[01:49:59] Unknown Speaker 1:  
+[01:50:00] Don Savage:  
+We really don't know.
+
+[01:50:01] Art Bell:  
 Yes.
 
-[01:49:59] Don Savage:  
-So it's very important. We really don't know, but we actually have a spacecraft, the NEAR spacecraft, near Earth asteroid rendezvous that that will we hope be able to answer a lot of these questions. It's going to fly by an asteroid late next month, just briefly, and not its main objective. Though it will rendezvous with an asteroid in 1999, a near-Earth asteroid called Eros, and it will study that for a year. It will just fly in formation with this asteroid, very close, taking a lot of observations of it for a year. So we're going to learn a great deal about these somewhat mysterious visitors.
+[01:50:01] Don Savage:  
+But we actually have a spacecraft, the NEAR spacecraft, near Earth asteroid rendezvous that that will we hope be able to answer a lot of these questions. It's going to fly by an asteroid late next month, just briefly, and not its main objective. Though it will rendezvous with an asteroid in 1999, a near-Earth asteroid called Eros, and it will study that for a year. It will just fly in formation with this asteroid, very close, taking a lot of observations of it for a year. So we're going to learn a great deal about these somewhat mysterious visitors.
 
 [01:50:38] Art Bell:  
 All right, if I might, let me quickly turn to Ray. Ray, this one comes from Tom Van Flandern for you, Doctor Van Flandern. Comet Hale-Bopp has the largest nucleus of any comet seen in recent years. The Hubble Space Telescope provided a rare opportunity to study a large comet nucleus from space. Several amazing discoveries have already been made made with ground-based telescopes, including spiral banded structure in the outer coma, a sodium tail, magnesium iron rock signatures in its spectrum. The comet is so bright that a just a very few minutes of Hubble observations near the time of closest approach might have found whether the spiral bands originate from the nucleus, as in the dirty snowball model, or from material orbiting the nucleus, as in the satellite model. A chlorine, which together with the sodium already found, might have indicated origin from an ancient planetary ocean, consistent with the exploded planet hypothesis for the origin of comets, and proxein, pyroxene, which together with the olivine might have provided the nucleus, proved rather the nucleus was an asteroid, not a dirty snowball. And can you explain NASA's priorities in foregoing these rare and important opportunities, which could have been observed safely with Hubble, for example, from within the Earth's shadow?

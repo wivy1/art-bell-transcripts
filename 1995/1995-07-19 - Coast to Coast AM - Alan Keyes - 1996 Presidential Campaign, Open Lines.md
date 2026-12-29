@@ -1194,16 +1194,46 @@ There is a law against racism.
 There is not.
 
 [01:45:45] Caller 8 (Charles):  
-You don't think there's a law against race? I'll tell you what. You put up. You buy an apartment complex and write, "No Spicks are Spaniards." Discrimination. And see how fast before you get your butt sued if you don't think there's a law against racism,
+You don't think there's a law against race? I'll tell you what. You put up. You buy an apartment complex and write, "No Spicks or Spaniards allowed."
+
+[01:45:53] Caller 9 (DJ):  
+That's called discrimination.
+
+[01:45:54] Caller 8 (Charles):  
+And see how fast before you get your butt sued if you don't think there's a law against racism.
 
 [01:45:58] Caller 9 (DJ):  
-Charlie. That's not racism. Well, discrimination is a result of racism. Racism is a thought. It is an idea.
+That's called discrimination, Charlie. That's not racism.
+
+[01:46:01] Caller 8 (Charles):  
+Well, the fact is-
+
+[01:46:01] Caller 9 (DJ):  
+Discrimination is a result of racism.
+
+[01:46:03] Caller 8 (Charles):  
+Well, the thing-
+
+[01:46:03] Caller 9 (DJ):  
+Racism is a thought.
+
+[01:46:05] Caller 8 (Charles):  
+The thing-
+
+[01:46:05] Caller 9 (DJ):  
+It is an idea.
+
+[01:46:07] Caller 8 (Charles):  
+Oh, the idea.
+
+[01:46:07] Caller 9 (DJ):  
+Until you have a thought police, then you cannot enforce any laws against racism.
 
 [01:46:08] Caller 8 (Charles):  
-Oh, the idea. Once you start putting that idea in motion, once you start enforcing laws against racism,
+Once that- once you start putting that idea in motion, once you start-
 
 [01:46:11] Caller 9 (DJ):  
-You can only enforce laws against the result.
+You can only enforce laws against the result of racism.
 
 [01:46:14] Caller 8 (Charles):  
 Away people's opportunity. That's where I have a problem with it, and we have to do something about it. We cannot allow people, skilled people, not to get positions that they are generally qualified for.
@@ -3191,16 +3221,13 @@ He knows what I know. If you divide this country, if you go back to all this rac
 Oh, for heaven's sake!
 
 [03:15:22] Caller 39 (Doctor Democrat):  
-Anyhow, before we run out of time,
+Anyhow, before I run out of time-
 
 [03:15:23] Art Bell:  
-We cannot survive equal opportunity.
+You mean we cannot survive equal opportunity? Yes, sir, a thousand-
 
-[03:15:26] Art Bell:  
-Yes, sir.
-
-[03:15:27] Caller 39 (Doctor Democrat):  
-I'm talking about people are really emotional about this. The minorities, and just keep in mind that America is made up about one third of America's population is minorities, and you get one third of the people angry at society. What's going to happen to our inner cities?
+[03:15:26] Caller 39 (Doctor Democrat):  
+No, I didn't say that. I'm talking about people are really emotional about this. The minorities, and just keep in mind that America is made up about one third of America's population is minorities, and you get one third of the people angry at society. What's going to happen to our inner cities?
 
 [03:15:43] Art Bell:  
 Burn- burn- that'd be-

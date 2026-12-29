@@ -1323,13 +1323,7 @@ So you say you have come to become a believer in this window that's being talked
 Oh yeah, definitely. There is a clear seismic window in which earthquakes occur, and it's just the likelihood of a quake happening. Doesn't mean that it's going to happen. It just means that the likelihood of a earthquake occurring during a certain period of time is there.
 
 [02:01:15] Art Bell:  
-Okay. Well, I know how Gordon comes up with his windows. He does so by the visions that he has. How does a geologist like yourself come to agree? Is it simply study?
-
-[02:01:29] Charles Watson:  
-Location,
-
-[02:01:30] Art Bell:  
-And belief by demonstration, or?
+Okay. Well, I know how Gordon comes up with his windows. He does so by the visions that he has. How does a geologist like yourself come to agree? Is it simply study and belief by demonstration, or-
 
 [02:01:39] Charles Watson:  
 Geologists rarely agree on anything. It just doesn't happen. But it's about how to look at the evidence and see what's there. We have a webpage in which we're going to put up some information on that in the near future. I'd probably rather not go into a lot of that depth because it involves like 25 different things. It's,

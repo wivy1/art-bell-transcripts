@@ -911,16 +911,16 @@ All right, ladies and gentlemen, the phone lines are open, and that includes Sky
 Hi. Yes, this is Leo from Seattle. I'm really glad that you're back. I wanted to ask your guest if he thinks that this Iran deal might actually be some misguided attempt to hurt Russia, because with all the tension over Russia in the Ukraine, and you know they might be thinking that this deal, even though it'll allow Iran to strengthen itself, all this Iranian oil hitting the market is going to cause the price of gas to plummet even further and hurt the Russian economy even worse.
 
 [01:52:21] Charles Faddis:  
-I don't think that there that's the strategy. I mean I think it is driven unfortunately by what I will charitably call naivete about the Iranians, and I should add, by the way, you know, when I say that, I'm not really talking about the Iranian people. We're talking about the regime in
+I don't think that there that's the strategy. I mean I think it is driven unfortunately by what I will charitably call naivete about the Iranians, and I should add, by the way, you know, when I say that, I'm not really talking about the Iranian people. We're talking about the regime in Tehran.
 
 [01:52:43] Art Bell:  
-Tehran. Okay, does that answer it?
+Okay, does that answer it?
 
 [01:52:44] Caller 6 (Leo):  
-No, thank you.
+No, thank you. Yeah.
 
 [01:52:45] Art Bell:  
-Yeah. All right, thank you very much, and let's attempt to go outside North America, somewhere in the world. Laser.
+All right, thank you very much, and let's attempt to go outside North America, somewhere in the world. Laser.
 
 [01:52:55] Caller 7 (Lisa):  
 Hello, how's it going?

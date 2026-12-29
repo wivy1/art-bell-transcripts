@@ -967,13 +967,13 @@ Tipped, it would.
 Would it? What would America do politically? Do you think with India at that moment? In other words, at the moment we were destroying Pakistan's nuclear capability, what would we diplomatically be saying to India?
 
 [01:14:20] Edward A. Dames:  
-We'd strike a deal with the Indians, and that deal would be supported begrudgingly, perhaps by many. But that deal would be supported by many other countries. The deal that we struck, because there are many countries that were, you know, are biting their. Yeah, what
+We'd strike a deal with the Indians, and that deal would be supported begrudgingly, perhaps by many. But that deal would be supported by many other countries. The deal that we struck, because there are many countries that were, you know, are biting their nails.
 
 [01:14:33] Art Bell:  
-Kind of deal? I mean, did
+Yeah, what kind of deal, I mean, do you imagine?
 
-[01:14:34] Edward A. Dames:  
-You? We simply say you're the winner. You you are now the superpower in South Asia. You you you have the the you won by default. Just don't use the weapons. Don't use your nuclear weapons, and in return, we will incapacitate and neutralize Pakistan's nuclear delivery. And
+[01:14:35] Edward A. Dames:  
+We simply just strike- We simply say you're the winner. You you are now the superpower in South Asia. You you you have the the you won by default. Just don't use the weapons. Don't use your nuclear weapons, and in return, we will incapacitate and neutralize Pakistan's nuclear delivery. And
 
 [01:14:53] Art Bell:  
 All of this, you assert, would be done quietly, privately, behind the scenes.
@@ -1441,10 +1441,10 @@ And they would hold up, assuming they were in a reasonable area.
 I think so. Yeah.
 
 [01:44:49] Art Bell:  
-And you think that this planet could be back as soon as
+And you think that this planet could be back as soon as when?
 
-[01:44:54] Edward A. Dames:  
-When? You know, I'm really sticking my neck out on this, Art.
+[01:44:56] Edward A. Dames:  
+You know, I'm really sticking my neck out on this, Art.
 
 [01:45:00] Art Bell:  
 Well, it's not like your neck hadn't been out before.

@@ -2178,10 +2178,16 @@ Well, I don't know about landing. He flew in. We don't know.
 I, Ed, Ed, and I listened to that that night. We called each other right as that happened, and we go, "Did we hear what we just thought we heard?"
 
 [02:20:35] Art Bell:  
-You did
+You did.
 
 [02:20:35] Caller 30:  
-Excellent radio, Art. It was great. It was, but still, yeah, that's what I do. I would, I'd make it. I'd land right there, just like the guy did on Red Square, and I'd get out, take a selfie, and get ready for a long stint in Leavenworth or wherever they'd send me.
+Excellent radio, Art. It was great.
+
+[02:20:38] Art Bell:  
+It was.
+
+[02:20:39] Caller 30:  
+But still, yeah, that's what I do. I would, I'd make it. I'd land right there, just like the guy did on Red Square, and I'd get out, take a selfie, and get ready for a long stint in Leavenworth or wherever they'd send me.
 
 [02:20:54] Art Bell:  
 If you weren't instantly extinguished.

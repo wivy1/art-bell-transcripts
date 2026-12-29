@@ -1197,9 +1197,15 @@ Atheism is almost itself a religion. It has to be to believe that strongly in so
 In some senses it is, but in some senses it isn't. It's a negative belief in some sense, like in the same sense that not believing in purple monkeys is a positive belief. It's also a negative belief that just because you don't believe in purple monkeys doesn't make you a non-purple monkey believer. If someone handed you evidence of purple monkeys, you might become a believer. But absent that belief, absent that evidence, you don't have that belief. That's kind of a twisted-
 
 [01:36:47] Art Bell:  
-Well, in today's genetic unraveling world, purple monkeys could be just around the corner. So I wouldn't reject that at all. Read that story-
+Well, in today's genetic unraveling world, purple monkeys could be just around the corner. So I wouldn't reject that at all.
+
+[01:36:54] Charles Seife:  
+Yes. Could indeed.
 
 [01:36:56] Art Bell:  
+Read a story earlier-
+
+[01:36:56] Charles Seife:  
 And then I'd become a believer.
 
 [01:36:57] Art Bell:  

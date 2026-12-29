@@ -600,10 +600,10 @@ The other is a spiritual or transcendental component that exists within ourselve
 I believe in all those things.
 
 [01:05:58] Matthew Alper:  
-You
+You do?
 
 [01:05:58] Art Bell:  
-Do. I do, Matthew.
+I do, Matthew.
 
 [01:05:59] Matthew Alper:  
 Okay. Well, you and the vast majority of the rest of your species. So you're right on target.

@@ -701,13 +701,10 @@ Beings?
 Yeah, that's possible.
 
 [00:31:41] Caller 7:  
-Have? Do you have any opinion on that, or do you think it's?
+Have- Do you have any opinion on that, or do you think it's-
 
-[00:31:44] Caller 7:  
-That's it.
-
-[00:31:44] Art Bell:  
-I. What can I say? Of course, it's equally possible. It is possible there's nobody here. It's possible there are people, and it's possible that they are extra dimensionals. Sure, I believe in multi dimensions. I absolutely do, and I don't find that view inconsistent with general religious views either. I just don't have a problem with that. A lot of people have a problem with that. Wildcard line, you're on the air. Hi.
+[00:31:45] Art Bell:  
+That's it. I- What can I say? Of course, it's equally possible. It is possible there's nobody here. It's possible there are people, and it's possible that they are extra dimensionals. Sure, I believe in multi dimensions. I absolutely do, and I don't find that view inconsistent with general religious views either. I just don't have a problem with that. A lot of people have a problem with that. Wildcard line, you're on the air. Hi.
 
 [00:32:17] Caller 8:  
 Hi, is this Art Bells?

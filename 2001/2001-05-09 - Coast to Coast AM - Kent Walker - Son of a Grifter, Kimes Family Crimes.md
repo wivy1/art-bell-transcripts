@@ -2234,7 +2234,7 @@ I'm not hard to find.
 I, we're going to check it, and no question, she has a predisposition. I understand her psychological profile, but she has had a mentor, and you need to know more about that.
 
 [02:42:07] Art Bell:  
-All right,
+All right, good.
 
 [02:42:07] Kent Walker:  
 I would like to find out. Thank you for the call.

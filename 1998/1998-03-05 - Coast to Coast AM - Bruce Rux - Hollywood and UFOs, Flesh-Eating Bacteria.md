@@ -1105,13 +1105,19 @@ Yes, hello.
 Hello there. You're not too loud. Speak up. Where are you?
 
 [01:10:04] Caller 2:  
-Okay, can you hear me now?
+Oh, okay, can you hear me now?
 
 [01:10:05] Art Bell:  
 Oh yes.
 
 [01:10:05] Caller 2:  
-Oh, where are you? Thank you. I'm in Silver Spring, Maryland.
+Okay, uh-
+
+[01:10:06] Art Bell:  
+Where are you?
+
+[01:10:07] Caller 2:  
+Thank you. I'm in Silver Spring, Maryland.
 
 [01:10:08] Art Bell:  
 All right.

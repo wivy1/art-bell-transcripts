@@ -119,10 +119,22 @@ The whole fault rips at once.
 Jack Coles' prediction is he specific with regard to the Richter scale?
 
 [00:11:17] Jim Berkland:  
-Yes, and it's really a little troublesome because he says a seven or an eight when he sees the greatest anomaly he's ever seen with electronic which is there.
+Yes, and it's really a little troublesome because he says a seven or an eight when he sees the greatest anomaly he's ever seen with electronic glitches there.
 
-[00:11:28] Art Bell:  
-Can you explain a seven or eight is a catastrophic earthquake? Yeah, an eight is catastrophic.
+[00:11:29] Art Bell:  
+Can-
+
+[00:11:29] Jim Berkland:  
+Um-
+
+[00:11:29] Art Bell:  
+Can you explain? A seven or eight is a catastrophic earthquake.
+
+[00:11:32] Jim Berkland:  
+Yeah.
+
+[00:11:32] Art Bell:  
+An eight is catastrophic.
 
 [00:11:34] Jim Berkland:  
 7.1 was the World Series quake. That's called a major quake.

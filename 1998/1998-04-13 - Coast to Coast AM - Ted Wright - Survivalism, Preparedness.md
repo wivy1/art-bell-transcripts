@@ -848,10 +848,10 @@ Well, you're now 75 years old, and you went through the bombing in London. Ameri
 No, that's true.
 
 [00:59:52] Art Bell:  
-And the majority of Americans have not the slightest idea what to do. Well, that
+And the majority of Americans have not the slightest idea what to do.
 
 [00:59:58] Ted Wright:  
-Is the problem, Art. You know, if we can just educate people that it isn't that big a deal. I lived in a what's known as an Anderson shelter for 11 months. I didn't live in it continuously, but I lived in it every night. And here we should have, you know, I don't understand why in Tornado Alley we have these mobile home parks and no underground shelters for tornadoes. I mean, the tornadoes have been going on for years. This didn't just happen.
+Well, that is the problem, Art. You know, if we can just educate people that it isn't that big a deal. I lived in a what's known as an Anderson shelter for 11 months. I didn't live in it continuously, but I lived in it every night. And here we should have, you know, I don't understand why in Tornado Alley we have these mobile home parks and no underground shelters for tornadoes. I mean, the tornadoes have been going on for years. This didn't just happen.
 
 [01:00:30] Art Bell:  
 They seem unnaturally-

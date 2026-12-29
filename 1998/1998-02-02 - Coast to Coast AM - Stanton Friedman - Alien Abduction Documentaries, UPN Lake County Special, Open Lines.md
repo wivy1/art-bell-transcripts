@@ -1235,7 +1235,7 @@ Well, you know how much poisoning you're going to get. There are all kinds of th
 If he were to use biological or chemical, we would answer with nuclear.
 
 [01:51:50] Stanton Friedman:  
-Well, I would expect so. Nuclear destroys things. Biological and does he deliver the biological so well that you don't have time? You know, you'll hear stories about plutonium, that most deadly substance known to man. Much worse, you know, a drop on the skin will kill you, kind of thing.
+Well, I would expect so. Nuclear destroys things. Biological and- How do you- does he deliver the biological so well that you don't have time? You know, you'll hear stories about plutonium, that most deadly substance known to man. Much worse, you know, a drop on the skin will kill you, kind of thing.
 
 [01:52:09] Art Bell:  
 Well, and biologicals, of course, amplify. But literally, have something that would go around the world and just more or less clean our slate.

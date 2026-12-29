@@ -580,7 +580,13 @@ Please do that by all means. And there's more, I take it?
 Well, many other situations, but I just have guardian angels, and I'm not afraid to go on when it's my turn to go.
 
 [00:53:27] Art Bell:  
-Do you think that's what it is? Absolutely, you do a guardian angel.
+Do you think that's what it is? A guard-
+
+[00:53:29] Caller 7 (Anne):  
+Absolutely.
+
+[00:53:30] Art Bell:  
+You do? A guardian angel.
 
 [00:53:31] Caller 7 (Anne):  
 Several, I take several. I require several.

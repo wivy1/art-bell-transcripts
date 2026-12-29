@@ -1101,10 +1101,10 @@ Okay. It seems like I can't even walk down the street without someone coming up 
 Yeah, I really hate that.
 
 [00:55:00] Caller 16:  
-Are you a smoker?
+Yeah. Are you a smoker?
 
 [00:55:01] Art Bell:  
-Yeah. Do you have? Yes, I am.
+Yeah. Do you ha- Yes, I am.
 
 [00:55:03] Caller 16:  
 Yeah. It's just getting you know really irritating, and I'd like to have someone look into who's funding all these tests, saying that secondhand smoke is so harmful.

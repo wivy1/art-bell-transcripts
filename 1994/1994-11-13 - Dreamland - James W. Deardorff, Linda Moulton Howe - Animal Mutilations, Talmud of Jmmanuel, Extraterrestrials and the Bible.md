@@ -429,7 +429,13 @@ Well, it does, and who is to know whether he made corrections that made the docu
 Yeah, and actually, my book came out before we had those corrections available in the final version, so I was just going by the earlier version in
 
 [00:35:10] Art Bell:  
-1970\. Yeah, do the corrections that you've seen in your estimation make it more or less credible as a document?
+Do the—
+
+[00:35:11] James W. Deardorff:  
+1970\.
+
+[00:35:11] Art Bell:  
+Yeah, do the corrections that you've seen in your estimation make it more or less credible as a document?
 
 [00:35:17] James W. Deardorff:  
 About 50-50. Some do, and some could be construed as being suspicious elements.
@@ -1127,13 +1133,10 @@ Yeah, I could give you my phone number afterwards and my email address.
 Why don't, why don't you give your email address for starters, Professor? What is that?
 
 [01:23:58] James W. Deardorff:  
-Okay, it's D E
-
-[01:24:00] James W. Deardorff:  
-A r d o r j, d
+Okay, it's D-E-A-R-D-O-R-J.
 
 [01:24:02] Art Bell:  
-Do that again, please.
+D—do that again, please.
 
 [01:24:04] James W. Deardorff:  
 D as in dog.

@@ -539,7 +539,16 @@ Dannion, how did you this manner of recording? You wrote these things down. And 
 No, this went on in the early days, Art. I met with Dr. Raymond Moody. These were conversations that he recorded on tape.
 
 [00:55:59] Art Bell:  
-Oh, good, good. That's important. So there are cassette tapes that exist of this conversation from 1975.
+Oh.
+
+[00:55:59] Dannion Brinkley:  
+That we-
+
+[00:55:59] Art Bell:  
+Good. Good, that's important. In other words-
+
+[00:56:01] Dannion Brinkley:  
+Yes. I mean, so there are cassette tapes that exist of this conversation from 1975.
 
 [00:56:05] Art Bell:  
 Okay, good.

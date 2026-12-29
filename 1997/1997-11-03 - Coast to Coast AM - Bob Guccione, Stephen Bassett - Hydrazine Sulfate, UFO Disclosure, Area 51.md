@@ -1849,10 +1849,16 @@ Well, no, it'd be the main business number. Let me give out. Well, actually, my 
 You better do it again. People never can get it the first time.
 
 [03:07:13] Stephen Bassett:  
-I understand. 4938 Hampden, H-A-M-P-D-N, Lane, Number 161, Bethesda, B-E-T-H-E-S-D-A, MD, Maryland 20814. If there's possibility, if we have enough time, Art, there's a little something I want to get off my chest before we wrapped up.
+I understand.
 
-[03:07:31] Art Bell:  
-That to you. All right, we do have a little time, so if you need to have it off your chest, go.
+[03:07:14] Art Bell:  
+Yeah.
+
+[03:07:15] Stephen Bassett:  
+4938 Hampden, H-A-M-P-D-N, Lane, Number 161, Bethesda, B-E-T-H-E-S-D-A, MD, Maryland 20814. If there's possibility, if we have enough time, Art, there's a little something I want to get off my chest before we wrapped up. I'll leave that to you.
+
+[03:07:33] Art Bell:  
+All right, we do have a little time, so if you need to have it off your chest, go.
 
 [03:07:39] Stephen Bassett:  
 It's this. I'm going to lob a modest proposal in the general direction of the West Coast.

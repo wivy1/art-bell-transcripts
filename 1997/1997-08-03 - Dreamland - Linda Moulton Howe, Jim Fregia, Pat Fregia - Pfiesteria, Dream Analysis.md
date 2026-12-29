@@ -1466,12 +1466,18 @@ I got a little story to tell you, sir, about WBT. I occasionally, when I'm not o
 Right.
 
 [02:33:18] Art Bell:  
-It's true because I got a call from a meteorologist in a place called Santa Clara, Cuba, Central Cuba, listening to WBT all the time. He's got some information for us, so they're right. WBT just goes raging into Cuba, no question about it. Anyway.
+It's true because I got a call from a meteorologist in a place called Santa Clara, Cuba, Central Cuba, listening to WBT all the time. He's got some information for us, so they're right. WBT just goes-
+
+[02:33:32] Caller 9:  
+Yeah.
+
+[02:33:33] Art Bell:  
+Raging into Cuba, no question about it. Anyway.
 
 [02:33:35] Caller 9:  
-Welcome to the show, and I appreciate you know.
+You got a good show, and I appreciate- you know.
 
-[02:33:36] Art Bell:  
+[02:33:37] Art Bell:  
 Yeah, welcome to the show.
 
 [02:33:38] Caller 9:  

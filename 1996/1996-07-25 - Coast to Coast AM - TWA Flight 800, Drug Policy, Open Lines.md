@@ -1229,10 +1229,22 @@ Well, it would be something that we could decide at the next election. If it pro
 What one little hanging point there. By then, you've got so many addicts that it's so far out of control that you might not be able to do that.
 
 [01:11:46] Caller 15 (Doug):  
-Well, it might also be, you know, that it is successful and that we find that yeah, but what a yeah, but sir, what a
+Well, it might also be, you know, that it is successful and that we find that-
 
-[01:11:53] Art Bell:  
-Risk! What a risk! I mean, you're really willing to roll the dice like that?
+[01:11:51] Art Bell:  
+Yeah, but what a-
+
+[01:11:51] Caller 15 (Doug):  
+It's not a problem.
+
+[01:11:52] Art Bell:  
+Yeah, but, sir, what a risk! What a risk!
+
+[01:11:54] Caller 15 (Doug):  
+Well, no.
+
+[01:11:54] Art Bell:  
+I mean, you're really willing to roll the dice like that?
 
 [01:11:58] Caller 15 (Doug):  
 Well, I think it's something that our founding fathers knew, built into the Constitution, that the people have the right to choose.

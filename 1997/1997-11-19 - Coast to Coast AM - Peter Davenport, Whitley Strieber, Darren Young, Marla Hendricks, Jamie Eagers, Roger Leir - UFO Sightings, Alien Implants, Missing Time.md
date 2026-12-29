@@ -1901,16 +1901,13 @@ Now I surely understand why you asked the question.
 Yes. And I'm perfectly healthy, by the way. I did not. I've never ever had a problem with anything. So I just, I just you know, and I every now and then I have you know dreams about what I feel was a dream.
 
 [03:24:45] Art Bell:  
-Do want to know what really happened?
+Do you want to know what really happened?
 
 [03:24:46] Caller 3:  
 What?
 
 [03:24:47] Art Bell:  
-I'm asking you. Do you want to know what really happened? You told me you had this dream or this sense that you were in a laboratory,
-
-[03:24:55] Art Bell:  
-with strange people, right?
+I'm asking you. Do you want to know what really happened? You told me you had this dream or this sense that you were in a laboratory, with strange people, right?
 
 [03:24:58] Caller 3:  
 Exactly.

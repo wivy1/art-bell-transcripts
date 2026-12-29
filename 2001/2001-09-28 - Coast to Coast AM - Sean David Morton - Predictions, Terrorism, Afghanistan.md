@@ -1604,14 +1604,32 @@ Hi, Sean. How are you?
 [02:23:05] Sean David Morton:  
 Hi. Good. Thank you.
 
-[02:23:06] Art Bell:  
-His name is also Sean.
+[02:23:06] Caller 18 (Sean):  
+My name is also Sean.
 
 [02:23:07] Sean David Morton:  
 Oh, you must be a handsome guy.
 
 [02:23:08] Caller 18 (Sean):  
-Yep. A while back when you were talking about the number eleven and the significance it had in all this. Okay, you brought up the Masons, right? And I was wondering if you could expand on that and how you were tying that to this tragic.
+Yep. A while back when you were talking about the number eleven-
+
+[02:23:14] Sean David Morton:  
+Right.
+
+[02:23:14] Caller 18 (Sean):  
+And the significance it had in all this-
+
+[02:23:16] Sean David Morton:  
+Okay.
+
+[02:23:17] Caller 18 (Sean):  
+You brought up the Masons.
+
+[02:23:20] Sean David Morton:  
+Right.
+
+[02:23:20] Caller 18 (Sean):  
+And I was wondering if you could expand on that and how you were tying that to this tragic.
 
 [02:23:26] Art Bell:  
 You know, they say I'm a big time Mason, and I'll tell you something else. I'm a Gemini.

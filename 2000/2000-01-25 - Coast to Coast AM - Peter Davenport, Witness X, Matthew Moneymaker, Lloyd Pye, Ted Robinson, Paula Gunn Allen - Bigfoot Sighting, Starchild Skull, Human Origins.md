@@ -308,10 +308,10 @@ Well, I sure hope not. I last night I was pretty shook up last night because I w
 That's what I think. I would. That's why I asked you that because I would be worried about exactly the same thing. In other words, what
 
 [00:16:35] Witness X:  
-If he does come back? I hope that I, I don't panic like I did this time. I've got my camera ready now, and I'd, I'd sure try not to panic. I just-I've never seen anything like that before, and it just-it really shocked me. Well,
+If he does come back? I hope that I, I don't panic like I did this time. I've got my camera ready now, and I'd, I'd sure try not to panic. I just-I've never seen anything like that before, and it just-it really shocked me.
 
-[00:16:53] Art Bell:  
-Have you ever seen that commercial running on television? Where do you have TV?
+[00:16:52] Art Bell:  
+Well, have you ever seen that commercial running on television where- Do you have TV?
 
 [00:16:59] Witness X:  
 No, I don't.
@@ -1931,10 +1931,16 @@ I don't know what else to do except to say everybody's going to say Lloyd that y
 Well, no, actually, to tell you the truth, we are looking for contributions, small contributions from individuals, rather than from a large entity or one person. Because again, by taking the commercialization out of it, by making it just a people project, which is what we've tried to do from the beginning, we take away the ability of critics to say that if any one person put up a lot of money into it, that that person would then have motivation for, in some way, altering the results or in some way shifting the results so that it puts money in their pockets. If we have a number of just small contributions from ordinary people, it takes away the ability of critics to say that about what we're doing, so we've tried to put it on that basis from the very beginning.
 
 [02:24:48] Art Bell:  
-But don't you have to, when you do that, form some sort of nonprofit? We
+But don't you have to, when you do that, form some sort of nonprofit?
 
 [02:24:53] Lloyd Pye:  
-Have all that. Yeah, we. Oh, you do. We've done all that. Yeah, we have the Starchild Project, and we have the Truth through the Truth Seeker Foundation. We have an eight hundred number. We have a box number, and I've been promoting that for quite some time, and it is fully, legitimately nonprofit, so it's no problem.
+We have all that. Yeah, we-
+
+[02:24:54] Art Bell:  
+Oh, you do?
+
+[02:24:55] Lloyd Pye:  
+We've done all that. Yeah, we have the Starchild Project, and we have the Truth through the Truth Seeker Foundation. We have an eight hundred number. We have a box number, and I've been promoting that for quite some time, and it is fully, legitimately nonprofit, so it's no problem.
 
 [02:25:10] Art Bell:  
 You give out then? Go ahead and give out.

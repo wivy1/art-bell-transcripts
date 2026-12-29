@@ -1550,10 +1550,28 @@ You know, it's no nice way to put that. I guess.
 Well, no. I mean, if you've been listening to the previous conversation, we were making a distinction between plants and drugs. I'm not a doctrinaire saying that LSD, for example, should be banned and persecuted, and peyote shouldn't be. I mean, I think, you know, we have to find a context in which, particularly with the psychedelics, in which these things, you know, can be used in a way that is safer for people. But people shouldn't be denied access to these experiences if they feel that, you know, that they should have them. I'm not sure what you do about the war on drugs? That's just one example that you know it has to do with the fact that you form relationships with drugs or plants, and it's much easier in a way if you have a relationship with a plant that happens to also be a drug. I think it's you know I think you have a much better chance to you know have a good relationship with that particular entity if you grow it if you nurture it and in return it provides you with a visionary experience. I mean that is a true symbiosis and that's what we're talking about. It's harder to have that kind of relationship with something that may come in a gelatin capsule, or in the case of LSD, on a windowpane, you know, square of gelatin. Not that it's not possible. I mean, I know that people do use LSD in a creative way, but it's this whole issue about how do we apply- if people are going to have relationships with drugs, how do we foster you know good relationships, mutually beneficial relationships, rather than destructive relationships? And with some drugs, because of the way they work, because of their neurochemistry, it's more difficult to foster good relationships. In the sense, I mean, good, bad. These are charged words, but you know what I mean. Relationships that are not self-destructive. With the psychedelics, I think it's much. You know, they lend themselves to a more positive type of relationship because they do open the way into experiences that many people would consider spiritual experiences.
 
 [02:34:54] Caller 8:  
-All right. And my second question, and part of me, if either of these were mentioned before, I didn't catch the whole program, but not too long ago, I was watching TV and I saw something on the CIA admissions of using psychedelics and things like LSD in the '50s for. Right. I guess you'd call it quasi mind control, more just.
+All right. And my second question, and pardon me if either of these were mentioned before, I didn't catch the whole program, but not too long ago, I was watching TV and I saw something on the CIA admittance of using psychedelics and things like LSD in the '50s for-
+
+[02:35:08] Dennis McKenna:  
+Right.
+
+[02:35:08] Caller 8:  
+I guess you'd call it quasi mind control, more just-
 
 [02:35:12] Art Bell:  
-All right. Caller, I'll hold it right there. That's great because that's exactly where I was going, Doctor. The government had a relationship with LSD for a while, right? And I guess not such a good one in view of what they did.
+All right.
+
+[02:35:13] Dennis McKenna:  
+Right.
+
+[02:35:13] Art Bell:  
+Caller, hold it right there. That's great because that's exactly where I was going, Doctor. The government had a relationship with LSD for a while.
+
+[02:35:21] Dennis McKenna:  
+Right.
+
+[02:35:22] Art Bell:  
+And I guess not such a good one in view of what they did.
 
 [02:35:27] Dennis McKenna:  
 Right. Well, these drugs don't particularly have moral qualities in the sense that you know, if you're a bad person, just taking the psychedelic is not going to make you a good person. I mean, you know, it's a two-sided, you know, it's a two-way street, as in any relationship. It depends on what you bring to it. You know, just because the LS, just because the CIA used LSD in their experiments, didn't. I mean, it didn't turn them into saints, obviously.

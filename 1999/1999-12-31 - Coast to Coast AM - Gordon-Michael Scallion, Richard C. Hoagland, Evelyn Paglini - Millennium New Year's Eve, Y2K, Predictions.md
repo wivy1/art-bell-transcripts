@@ -734,10 +734,10 @@ I see for 2000. Boy, I hate to say this, but what you're saying now coincides wi
 Yeah, as we get as you get closer to an event, you can get a roomful of intuitives, and you can talk about it, and they may, you know, unanimously agree on a particular event. And then when you start to look for the date of that event, it can vary from you know months, weeks, years, decades. But as you get closer to an event, it seems like the psychic strength of the event gets stronger, and more people begin to see it. So you know somebody might see something 20 years out, you know a visionary like H. G. Wells or somebody see something, and everybody else says you know you're crazy, and then all of a sudden, as you get closer to that event, other people start getting the same idea. So it's depends on the training of the intuitive, of how far off they can see that event.
 
 [01:33:55] Art Bell:  
-Well, that's an interesting possible close in future for us. The next question everybody asks is: So what do I do if I think this scenario is one that will play out? Do I protect myself? Do I go out and say, "Whatever happens, happens"? Take me, Lord, or do I do you leave it to everybody's gut feeling? What do you
+Well, that's an interesting possible close in future for us. The next question everybody asks is: So what do I do if I think this scenario is one that will play out? Do I protect myself? Do I go out and say, "Whatever happens, happens"? Take me, Lord, or do I- do you leave it to everybody's gut feeling? What do you do?
 
-[01:34:21] Gordon-Michael Scallion:  
-Do? Well, you know, probably nobody has had as much feedback on this type of work than I have and seen as much as I've seen. You know, this has been over. This is my twentieth year. In December, in fact, as of yesterday, it was 20 years since I received my first, you know, image. So I played these out. What I did, you know, I finally. I went through phases myself. The first phase was not to tell anybody anything.
+[01:34:23] Gordon-Michael Scallion:  
+Well, you know, probably nobody has had as much feedback on this type of work than I have and seen as much as I've seen. You know, this has been over. This is my twentieth year. In December, in fact, as of yesterday, it was 20 years since I received my first, you know, image. So I played these out. What I did, you know, I finally. I went through phases myself. The first phase was not to tell anybody anything.
 
 [01:34:53] Art Bell:  
 Mm. Sure.
@@ -907,10 +907,7 @@ And so you know, there is a potential difference between the cloud and the earth
 Yes, it does. We are in the longest sustained economic boom in our nation's history. We have never seen anything like it. People refer to it as now the endless, the endless economic boom. And is it really endless?
 
 [01:56:24] Gordon-Michael Scallion:  
-It certainly does seem that way,
-
-[01:56:26] Gordon-Michael Scallion:  
-Doesn't it? I mean, right now, here it is. It's January 1st in the East Coast. It's a new, a new year, and which means that half of the people who predicted that the market was going to go down were wrong.
+It certainly does seem that way, doesn't it? I mean, right now, here it is. It's January 1st in the East Coast. It's a new, a new year, and which means that half of the people who predicted that the market was going to go down were wrong.
 
 [01:56:41] Art Bell:  
 No, no, the market ended up at a record high. The Nasdaq crested four thousand. I mean, it's just
@@ -2715,10 +2712,49 @@ In other words, this could have been one of those moments, but it wasn't, huh?
 Yeah, and they actually were hinting that it might be necessary to, well, to facilitate it.
 
 [03:38:39] Art Bell:  
-Ah, well, that's really sick. That's the kind of stuff the FBI is looking at. I don't believe that's mainstream Christianity at all. That's these. These were just callers. Yeah, they didn't all. Oh well, see, these are whack whack jobs, absolute whack jobs. Yeah, and we've done enough that might go wrong by itself without some calls out.
+Ah, well, that's really sick.
 
-[03:39:04] Art Bell:  
-Personally, appreciate the call, sir.
+[03:38:42] Caller 16 (Anthony):  
+Yeah.
+
+[03:38:42] Art Bell:  
+That's the kind of stuff the FBI is looking at, and I don't believe that's mainstream Christianity at all. That's-
+
+[03:38:47] Caller 16 (Anthony):  
+These were just callers.
+
+[03:38:49] Art Bell:  
+Yeah, they-
+
+[03:38:49] Caller 16 (Anthony):  
+As a-
+
+[03:38:49] Art Bell:  
+Oh.
+
+[03:38:50] Caller 16 (Anthony):  
+Yeah.
+
+[03:38:50] Art Bell:  
+Oh, well, see, these are whacko- whack jobs, absolute whack jobs.
+
+[03:38:54] Caller 16 (Anthony):  
+Yeah, and, um-
+
+[03:38:57] Art Bell:  
+We've got enough that might go wrong by itself without some idiot bringing it on.
+
+[03:38:58] Caller 16 (Anthony):  
+I think they-
+
+[03:39:02] Art Bell:  
+So-
+
+[03:39:03] Caller 16 (Anthony):  
+Yeah, they shouldn't have- they should have screened those calls out, personally.
+
+[03:39:06] Art Bell:  
+Appreciate the call, sir.
 
 [03:39:57] Art Bell:  
 From the high desert, this is Coast to Coast AM. Happy New Year in about 31 minutes. It's gonna be our turn out here on the West Coast.

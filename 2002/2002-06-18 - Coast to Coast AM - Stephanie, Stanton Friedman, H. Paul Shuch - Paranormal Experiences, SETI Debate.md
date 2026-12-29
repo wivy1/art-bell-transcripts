@@ -499,10 +499,28 @@ I know, but both wings.
 Yeah, that stress is terrible. You're pulling up, and you know you're like an A-10 attack for those things. You know, that's just putting stress on.
 
 [00:25:30] Art Bell:  
-I know, but those things are-they were built like.
+I know, but those things are-they were built like tanks.
 
 [00:25:34] Caller 2 (Don):  
-Oh yeah, they were. But you're putting thirty years of- I know. I would. I was within. I've been with the airlines for 33 years.
+Oh yeah, they were. But you're-
+
+[00:25:35] Art Bell:  
+Air tanks.
+
+[00:25:35] Caller 2 (Don):  
+You're putting thirty years of-
+
+[00:25:37] Art Bell:  
+I know.
+
+[00:25:37] Caller 2 (Don):  
+Yeah, I would-
+
+[00:25:38] Art Bell:  
+I-
+
+[00:25:38] Caller 2 (Don):  
+I was within the- I've been with the airlines for 32 years.
 
 [00:25:41] Art Bell:  
 Yeah. Anyway, I got two stories on why they're grounded. One because of the crash, and two because the winds were so fierce in Colorado, they couldn't fly today. So I don't know. Maybe maybe both are true.

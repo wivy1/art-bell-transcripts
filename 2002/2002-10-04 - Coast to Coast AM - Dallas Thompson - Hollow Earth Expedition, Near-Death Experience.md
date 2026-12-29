@@ -3638,7 +3638,13 @@ Author?
 Yes.
 
 [02:18:58] Art Bell:  
-A-U-T-H-O-R. Uh-huh. At `cosmicmanuscript.com`.
+A-U-T-H-O-R.
+
+[02:18:59] Dallas Thompson:  
+Uh-huh.
+
+[02:19:00] Art Bell:  
+At `cosmicmanuscript.com`.
 
 [02:19:01] Dallas Thompson:  
 Correct.
@@ -3647,7 +3653,7 @@ Correct.
 Okay. Well, you definitely will get a lot of email.
 
 [02:19:05] Dallas Thompson:  
-I have been, and-
+I have been, and I'm excited.
 
 [02:19:05] Art Bell:  
 Now if I'm asking you to be brutally honest with me, Dallas, of the gazillions of emails you said you get, how many would you say are supportive versus those who are not supportive?

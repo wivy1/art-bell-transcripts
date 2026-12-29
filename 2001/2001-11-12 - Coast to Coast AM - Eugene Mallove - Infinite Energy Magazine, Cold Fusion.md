@@ -857,10 +857,28 @@ Well, both, of course. I mean, it's extremely frustrating to realize that our ow
 Therefore, we're not going to give it a patent.
 
 [01:29:23] George Noory:  
-Is this an effort to keep us down? To keep companies that are making a lot of money with an alternative energy, and they just don't want us to have
+Is this-
 
-[01:29:39] Eugene Mallove:  
-Cheaper or freer. That's possible, but I don't think it's really explained that way. I know it's appealing to think of the story as the evil oil companies suppressing this, but I don't think it really is that. I think the oil companies, frankly, are too stupid to understand the reality of this, and they're too powerful. They got plenty of money. The executives and the various companies have golden parachutes, etc. Saudi Arabia has no idea what's going to happen to it. It's dead meat, by the way. In other words, the existence of this reaction that's been proved in laboratories means today that they are finished, absolutely finished.
+[01:29:24] Eugene Mallove:  
+That's happened.
+
+[01:29:25] George Noory:  
+Is this an effort to keep us down? To keep companies that are making a lot of money with an alternative energy-
+
+[01:29:36] Eugene Mallove:  
+Mm-hmm.
+
+[01:29:37] George Noory:  
+And they just don't want us to have cheaper-
+
+[01:29:40] Eugene Mallove:  
+You know-
+
+[01:29:41] George Noory:  
+Or freer energy?
+
+[01:29:41] Eugene Mallove:  
+That's possible, but I don't think it's really explained that way. I know it's appealing to think of the story as the evil oil companies suppressing this, but I don't think it really is that. I think the oil companies, frankly, are too stupid to understand the reality of this, and they're too powerful. They got plenty of money. The executives and the various companies have golden parachutes, etc. Saudi Arabia has no idea what's going to happen to it. It's dead meat, by the way. In other words, the existence of this reaction that's been proved in laboratories means today that they are finished, absolutely finished.
 
 Eventually, eventually, but the writing is on the wall. Okay, in other words, the death sentence for the oil age has already been written. The only question is when is the sentence going to be carried out, and it will be carried out as soon as one or more companies introduces into the marketplace a device of some kind, which will show that it's real. Now, preferably, yeah.
 

@@ -1257,10 +1257,16 @@ Have you asked someone with a vacuum chamber to set up a centrifuge so you can s
 That's correct.
 
 [01:22:33] Richard C. Hoagland:  
-So, if you do it in a vacuum chamber, is it possible you might get interesting interdust effects that would mimic an atmosphere, but it would in fact be a different physical? No, it's impossible.
+So, if you do it in a vacuum chamber, is it possible you might get interesting interdust effects that would mimic an atmosphere, but it would in fact be a different physical phenomena?
 
-[01:22:46] James Collier:  
-Why? Impossible because it would go against the laws of physics.
+[01:22:45] James Collier:  
+No, it's impossible.
+
+[01:22:47] Richard C. Hoagland:  
+Why?
+
+[01:22:47] James Collier:  
+Impossible because it would go against the laws of physics.
 
 [01:22:50] Richard C. Hoagland:  
 Wait, wait, wait, wait. How do you know the laws of physics?

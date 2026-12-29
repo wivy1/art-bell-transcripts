@@ -1104,16 +1104,22 @@ I am aware of the red tide stuff. I have certainly read a number of research pap
 Okay, let me. Okay, red tide is caused of too much animal chemical. I mean,
 
 [02:24:08] Stephan A. Schwartz:  
-That's right.
+That's right. Too much animal-
 
 [02:24:08] Caller 17 (J.K.):  
-Too much animal chemicals and in animal waste. Are you familiar with Pfiesteria? P-F-I-S-T-E-R-I-A.
+Agricultural chemicals and in animal waste.
+
+[02:24:11] Stephan A. Schwartz:  
+Right.
+
+[02:24:11] Caller 17 (J.K.):  
+Are you familiar with Pfiesteria? P-F-I-S-T-E-R-I-A.
 
 [02:24:15] Stephan A. Schwartz:  
-Ah, Pfiesteria. I'm sorry, I misunderstood you. Pfiesteria. P.
+Ah, Pfiesteria. I'm sorry, I misunderstood you.
 
-[02:24:19] Caller 17 (J.K.):  
-Art, you ever heard of it?
+[02:24:18] Caller 17 (J.K.):  
+Pfiesteria. P- Art, you ever heard of it?
 
 [02:24:20] Stephan A. Schwartz:  
 Yes.

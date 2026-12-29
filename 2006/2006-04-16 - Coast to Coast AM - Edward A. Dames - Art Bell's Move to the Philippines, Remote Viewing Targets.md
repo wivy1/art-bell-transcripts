@@ -554,13 +554,19 @@ A tremendous breakthrough. One that I'm ecstatic about. This search problem that
 Yes,
 
 [00:44:06] Edward A. Dames:  
-A terrible failure. We've had very, very few successes on that, and that that's my favorite project, of course, as you know. But last week I flew into Ann Arbor and sat down with my partner Brent Miller to try to really work work the search problem over and over again. We had a good method that we developed called a geofix method, but it just became unwieldy. We wanted something that was much more streamlined and effective. So we sat down for a week, and we came up with a breakthrough that is, it's profound. It's pro it is totally profound. We can now locate a target, any target, person, place, thing, a treasure, a fugitive, a missing child, to GPS precision every single time. We field tested this breakthrough. Brent Miller had someone hide a cigarette case within a 40-square-mile area of Las Vegas, Nevada, and he was able by himself, without my backup or anybody else on the team's backup, to walk up to that cigarette to the rock under that the cigarette case was hidden at and find it.
+A terrible failure. We've had very, very few successes on that, and that that's my favorite project, of course, as you know. But last week I flew into Ann Arbor and sat down with my partner Brent Miller to try to really work work the search problem over and over again. We had a good method that we developed called a geofix method, but it just became unwieldy. We wanted something that was much more streamlined and effective. So we sat down for a week, and we came up with a breakthrough that is, it's profound. It's pro it is totally profound. We can now locate a target, any target, person, place, thing, a treasure, a fugitive, a missing child, to GPS precision every single time. We field tested this breakthrough. Brent Miller had someone hide a cigarette case within a 40-square-mile area of Las Vegas, Nevada, and he was able by himself, without my backup or anybody else on the team's backup, to walk up to that cigarette to the rock under that the cigarette case was hidden-
 
-[00:45:20] Art Bell:  
-Dare I ask how
+[00:45:31] Art Bell:  
+Mm-hmm.
 
-[00:45:24] Edward A. Dames:  
-We are able to? We looked at what was working in terms of the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very, very elegant and simple, and it takes us an individual probably about a professional two days minimally to precisely within a few meters locate a target. But without understanding remote viewing and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your regular 45-minute to 2-hour sessions, but perhaps 15 minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to actually locate a child.
+[00:45:31] Edward A. Dames:  
+At and find it. Just-
+
+[00:45:33] Art Bell:  
+Dare I ask how?
+
+[00:45:36] Edward A. Dames:  
+We are able to- We looked at what was working in terms of the search problem. What we didn't have in the military unit. I mean, this would have been a dream in the military unit days 25 years ago to have something like this, and we didn't. It took all this time to develop it. We use a terrain index reference system that's still it's still proprietary, but we we and we have to teach our students, of course, how to find things, and it's technical in nature. But the breakthrough is very, very elegant and simple, and it takes us an individual probably about a professional two days minimally to precisely within a few meters locate a target. But without understanding remote viewing and how it works, it would be difficult to explain to you how we actually do it. We run through a series of about oh eighty sixty to eighty remote viewing sessions that last not your regular 45-minute to 2-hour sessions, but perhaps 15 minutes, and we compile the information and we use some some mathematical some mathematics techniques, and out from that falls pinpoint locations. And we used it this week to actually locate a child.
 
 [00:46:43] Art Bell:  
 Well, it's wonderful to hear that. I guess remote viewing really would you call it a science?

@@ -2344,19 +2344,19 @@ I'll respond the following way. When I was doing some work at Livermore and peop
 Saying,
 
 [02:37:24] Charles Ostman:  
-Stupid nonsense like that. Okay, fine. The response is that no, we were the surgeons who were trying create the best, precise machine to neutralize the other machine that could be trusted on it that wouldn't cause death.
+Stupid nonsense like that. Okay, fine. The response is that no, we were the surgeons who were trying to create the best precise machines to neutralize the other machines that could be thrust upon us that would in fact cause death.
 
 [02:37:38] Art Bell:  
-Are you
+Are you sure?
 
 [02:37:39] Charles Ostman:  
-Sure? That was our target goal.
+That was our target goal.
 
 [02:37:40] Art Bell:  
-Yeah. Are you sure?
+Yeah. Are you sure, though?
 
 [02:37:41] Charles Ostman:  
-At least as far as I worked on that was the target goal.
+At least in the projects I worked on, that was the target goal.
 
 [02:37:43] Art Bell:  
 Okay, but Charles, are you sure that that was not the delusional psychology that that was delivered to you in order that you might do what you were doing, justify in your own mind what you were doing? Listen, I guess we're not done. You want to hold on?

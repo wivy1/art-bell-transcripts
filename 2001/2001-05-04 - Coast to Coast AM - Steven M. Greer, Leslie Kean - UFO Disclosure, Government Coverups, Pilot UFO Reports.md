@@ -710,7 +710,19 @@ Okay, good. Thanks. I got the feedback. Bobi, KSCO 1080.
 Yes.
 
 [01:55:39] Caller 3 (Bobi):  
-Central Coast. Yes. West Coast. I want to offer this thought: Art to heart, H-E-R, H-E-A-R-T. Art. Good. To heart, to heart, to heart, to coast, to coast, to coast.
+Central Coast.
+
+[01:55:40] Art Bell:  
+Yes.
+
+[01:55:40] Caller 3 (Bobi):  
+West Coast. I want to offer this thought: Art to heart, H-E-R, H-E-A-R-T. Art-
+
+[01:55:48] Art Bell:  
+Good.
+
+[01:55:48] Caller 3 (Bobi):  
+To heart, to heart, to heart, to coast, to coast, to coast.
 
 [01:55:51] Art Bell:  
 Yes, just offer it away, sir.

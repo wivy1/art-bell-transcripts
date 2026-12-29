@@ -451,10 +451,16 @@ Yeah. Hi, Art. John from New York, upstate New York.
 Hi, hi, John. How are you?
 
 [00:32:04] Caller 8 (John):  
-I called to talk about that ship fire, but being this this, I didn't catch. Did they have a date for doing this? No. Night.
+I called to talk about that ship fire, but being this this, I didn't catch. Did they have a date for doing this sun at night?
 
 [00:32:13] Art Bell:  
-November. You know, and November is just a good time for them to do it because we are going to have a meteor shower, and I hope a bunch of them go crashing right through this piece of crap.
+No- November. You know, and
+
+[00:32:15] Caller 8 (John):  
+November.
+
+[00:32:15] Art Bell:  
+November is just a good time for them to do it because we are going to have a meteor shower, and I hope a bunch of them go crashing right through this piece of crap.
 
 [00:32:22] Caller 8 (John):  
 You know, there's one. Well, there's one group that's going to be more more aggravated by this than anybody. And that's the astronomers.

@@ -1443,10 +1443,16 @@ So we're kind of at that stage now.
 Yeah.
 
 [01:59:57] Art Bell:  
-But I'm being very careful. I mean, can you imagine what it's like? I got the 16 pounder on my lap, and the little one who loves the death of just loves people, doesn't care two cents, and will come crawling over and crawl up on my neck while the big one's on my lap. That's really not. That's like a rocket ship ready to
+But I'm being very careful. I mean, can you imagine what it's like? I got the 16 pounder on my lap, and the little one who loves the death of just loves people, doesn't-
 
-[02:00:13] Caller 9 (Susan):  
-Launch. Well, I think it's really something how you found Shadow. How just came right up, you know, right on your shoulder.
+[02:00:05] Caller 9 (Susan):  
+Yeah.
+
+[02:00:06] Art Bell:  
+Care two cents, and will come crawling over and crawl up on my neck while the big one's on my lap. That's really not- That's like a rocket ship ready to go off and-
+
+[02:00:14] Caller 9 (Susan):  
+Well, I think it's really something how you found Shadow. How just came right up, you know, right on your shoulder.
 
 [02:00:19] Art Bell:  
 Yes.

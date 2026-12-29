@@ -1655,10 +1655,10 @@ Okay, on the wild card line, you're on the air with Dr. Turi.
 I don't believe I finally got through.
 
 [01:26:59] Art Bell:  
-Yes, you did.
+Yes, you did. Where are you?
 
-[01:26:59] Caller 26:  
-Where are you?
+[01:27:00] Caller 26:  
+How are you tonight, Art?
 
 [01:27:01] Art Bell:  
 I'm fine. Where are- where are you?

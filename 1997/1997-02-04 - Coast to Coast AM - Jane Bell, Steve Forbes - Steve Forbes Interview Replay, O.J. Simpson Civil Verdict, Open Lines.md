@@ -4119,7 +4119,10 @@ You have. Do you? Is your Levitron doing its thing?
 Yes, it is. I've been able to only get it to go for about 2:45, 2 minutes, 45 seconds. I was wondering if it actually does go further than that. That I-
 
 [02:42:50] Art Bell:  
-Oh yes, it does.
+Oh yes.
+
+[02:42:51] Caller 62 (Pat):  
+It does?
 
 [02:42:52] Art Bell:  
 Yes, there have been people who have achieved flights of up to 5 minutes, in states of vacuum even longer than that because it is the air friction that slows it. Now the perpetuator is coming.

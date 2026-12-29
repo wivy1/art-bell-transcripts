@@ -1035,10 +1035,13 @@ Hi.
 [00:51:18] Caller 11 (Dave):  
 Hi.
 
-[00:51:19] Caller 11 (Dave):  
-Yes, sir. I'm on the air?
-
 [00:51:19] Art Bell:  
+Yes, sir.
+
+[00:51:19] Caller 11 (Dave):  
+I'm on the air?
+
+[00:51:20] Art Bell:  
 Yes, yes, yes.
 
 [00:51:21] Caller 11 (Dave):  

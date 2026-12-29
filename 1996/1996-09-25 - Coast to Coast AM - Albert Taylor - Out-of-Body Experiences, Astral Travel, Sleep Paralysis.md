@@ -235,10 +235,10 @@ Are you sensing that?
 Yes, definitely. Now, I think it may be one of two reasons. The first reason is that now we're in a new age, as we call it, and we've moved from an occult type of category, which was very frightening to people, and had airs of the devil or demon worship to New Age, which is real, rosy, and nice, and people can come out of the closets, so to speak, and talk about these things that are happening to them more freely. So that may be one reason.
 
 [00:22:41] Art Bell:  
-You think it's just because people are not afraid to talk about
+You think it's just because people are not afraid to talk about it suddenly?
 
 [00:22:43] Albert Taylor:  
-It. Exactly, I found that in my own family. Once I started writing my book, Soul Traveler, people in my own family that I'd known all my life were now starting to come to me and tell me, you know, I've had these experiences, but I didn't want to tell anyone.
+Exactly, I found that in my own family. Once I started writing my book, Soul Traveler, people in my own family that I'd known all my life were now starting to come to me and tell me, you know, I've had these experiences, but I didn't want to tell anyone.
 
 [00:22:56] Art Bell:  
 All right. Well, when we come back, we're going to start to talk about what this really is. So stay right there for a moment. We'll be back to you. My guest is Al Taylor. The book, Soul Traveler. The website connection on my web right now. Go check it out. www.artbell.com. We'll be right back.

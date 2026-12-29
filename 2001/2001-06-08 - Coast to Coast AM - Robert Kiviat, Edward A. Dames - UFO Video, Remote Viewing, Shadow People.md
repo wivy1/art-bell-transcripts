@@ -638,10 +638,28 @@ Yeah, and these are people that are they're duds not because of innate ability n
 Well, gee, Ed. According to the American Psychiatric Association, one out of four people is mentally ill.
 
 [00:56:32] Ed Dames:  
-What association is that,
+What association is that, Art?
 
 [00:56:36] Art Bell:  
-Ed? Really, I mean, I believe that is an accurate figure. They to one degree or another. I mean, well, that means that's a 50% chance that you or I are mentally ill. Well, I've never doubted it for a moment, Ed. Flip a coin. Anyway, or that, and there's an even smaller chance that we're both cockeyed.
+Really, I mean, I believe that is an accurate figure. They- to one degree or another, I mean.
+
+[00:56:43] Ed Dames:  
+Well, that means-
+
+[00:56:43] Art Bell:  
+Obviously-
+
+[00:56:44] Ed Dames:  
+That's a 50% chance that you or I are mentally ill.
+
+[00:56:46] Art Bell:  
+Well, yeah. I've never doubted it for a moment, Ed.
+
+[00:56:53] Ed Dames:  
+Flip a coin.
+
+[00:56:55] Art Bell:  
+Anyway, or that- and there's an even smaller chance that we're both cockeyed.
 
 [00:56:59] Ed Dames:  
 That's right.

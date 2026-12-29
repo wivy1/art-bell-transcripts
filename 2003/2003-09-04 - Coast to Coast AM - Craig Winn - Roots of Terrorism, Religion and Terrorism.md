@@ -1018,20 +1018,29 @@ Well, then, are you proposing we invade Saudi Arabia, for example?
 [01:39:02] Craig Winn:  
 Well, invade is a very different thing when you're talking about oil facilities versus countries. What we did in Iraq, I believe, was totally wrong for a hundred important reasons. And occupying a country is a very wrong thing to do. To surround, to take over, and control the most important points of contact in terms of oil production and shipment is an extremely easy thing to do by comparison to trying to occupy a country. So I don't want us to occupy these countries. All I want us to do is to use our forces to surround the largest of the oil distribution facilities, so that we can assure.
 
-[01:39:47] Art Bell:  
+[01:39:45] Art Bell:  
 Well, yeah, but they're going to regard that as an act of war now.
 
-[01:39:50] Craig Winn:  
-Of course they are, but what are they going to do about it?
+[01:39:47] Craig Winn:  
+Of course they are, but-
 
-[01:39:52] Art Bell:  
-Well, I suppose more of what they're doing right now-blowing us up and killing us
+[01:39:48] Art Bell:  
+Well, so-
 
-[01:39:58] Art Bell:  
-Every day.
+[01:39:48] Craig Winn:  
+What are they going to do about it?
 
-[01:39:58] Craig Winn:  
-But the reason they're able to blow us up and kill us every day under the present scenario is that not only do they have the money and therefore the incentive, because one of the things that I learned when I talked to these terrorists and asked them why they were doing it, in addition to quoting from their scriptures,
+[01:39:50] Art Bell:  
+Well, I suppose more of what they're doing right now-blowing us up and killing us every day.
+
+[01:39:55] Craig Winn:  
+But you see- But the reason they're able to blow us up and kill us every day under the present scenario-
+
+[01:39:59] Art Bell:  
+'Cause they've got the money.
+
+[01:40:00] Craig Winn:  
+Is that not only do they have the money and therefore the incentive, because one of the things that I learned when I talked to these terrorists and asked them why they were doing it, in addition to quoting from their scriptures,
 
 [01:40:13] Art Bell:  
 Yes,

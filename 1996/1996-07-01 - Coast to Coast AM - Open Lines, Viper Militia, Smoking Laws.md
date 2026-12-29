@@ -2060,13 +2060,13 @@ Yeah, is get your voice or vote. I mean, these militia groups, what they need is
 Mm-hmm.
 
 [02:08:34] Caller 35 (Mike):  
-They need to go out and do
+They need to go out and do that. I mean-
 
 [02:08:36] Art Bell:  
-That. It is true they've not been getting good press. Yeah,
+It is true they've not been getting good press.
 
 [02:08:38] Caller 35 (Mike):  
-They should they should go out and do something good for the community and say, look, you know, we're all not a bunch of maniacs, you know, blowing things up.
+Yeah, they should go out and do something good for the community and say, look, you know, we're all not a bunch of maniacs, you know, blowing things up.
 
 [02:08:44] Art Bell:  
 Mm-hmm.

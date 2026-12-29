@@ -430,16 +430,22 @@ Yeah, I did too. And I didn't start out, you know, trying to kid myself into thi
 Are you married now?
 
 [00:32:53] Willie Nelson:  
-Yeah, you
+Yeah.
+
+[00:32:54] Art Bell:  
+You are?
+
+[00:32:54] Willie Nelson:  
+Yeah.
 
 [00:32:55] Art Bell:  
-Are. Yeah. Ah, how does that work? I mean, 200 days.
+Uh, how does that work? I mean, 200 days.
 
 [00:32:58] Willie Nelson:  
 Well, I've been married four times now, so.
 
 [00:33:01] Art Bell:  
-Why, man? How does it work this time?
+Well, I meant, how does it work this time?
 
 [00:33:03] Willie Nelson:  
 This time, it's working fine. Now, this is has been a good one, and it's working fine. But it does require certain kind of person who can live with the things that they have to live with. Not only me living away from home, and then when I'm home, you have mixed emotions. When when you're here, you want to be home. When you're home, you want to be here. So you're a little bit unhappy everywhere, and you have to have a woman who understands that.
@@ -496,10 +502,10 @@ I hope not. Well, there's the you know somewhere out there. There's you know a w
 What do you say to those people? You know, I encounter people wanting to be in my business all the time, and I'm always kind of at a loss to tell them or to advise them. And I'm sure you get a million people ask you that question, so maybe you can answer a million questions at once. Now, somebody who wants to be a Willie Nelson someday, at least from a career point of view, what do you tell them?
 
 [00:35:57] Willie Nelson:  
-Well, I tell them if they really want to be something, they can be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old "if you build a house of quality in the woods, the world will be the path to your door." I really believe in that
+Well, I tell them if they really want to be something, they can be that, and if they really have the talent, then there's nothing that can keep them from being that. And regardless of advice I give them, if they really want to do something, they're going to do it on their own. I believe, you know, the old "if you build a house of quality in the woods, the world will beat a path to your door." I really believe in that one.
 
 [00:36:20] Art Bell:  
-One. Well, to me, I had a passion for what I wanted to do, and I loved doing it. And I never really expected anything to come of it, and I didn't care. If you want to know the truth, you know, money wise, I never figured to make much money. Most people in radio don't. Probably most people singing music, you know, and little places every night. They don't make a lot of money either, and the key is not to care. And then somehow or another, when you don't care, it all works.
+Well, to me, I had a passion for what I wanted to do, and I loved doing it. And I never really expected anything to come of it, and I didn't care. If you want to know the truth, you know, money wise, I never figured to make much money. Most people in radio don't. Probably most people singing music, you know, and little places every night. They don't make a lot of money either, and the key is not to care. And then somehow or another, when you don't care, it all works.
 
 [00:36:53] Willie Nelson:  
 Yeah,

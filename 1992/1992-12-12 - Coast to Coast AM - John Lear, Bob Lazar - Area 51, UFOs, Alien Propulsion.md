@@ -769,7 +769,13 @@ Well, is there Jesus Christ? You know, you look on both aspects in the way the B
 Well, that could be. Yeah. As Art knows, I try to stay out of the religious aspect of this because I just I stick to nuts and bolts. You know, if you want to talk about gravity amplifiers and antimatter reactors-that's what I like to talk about. But I kind of steer clear of the religious aspects.
 
 [01:13:20] Caller 4:  
-Well, I'm open-minded myself. I believe in Jesus Christ, but I still am open-minded to these UFOs and what have you. But I'll stand by here and listen a little bit more of this program, or watch it on television-is what I'm doing through the satellite. So I appreciate the call.
+Well, I'm open-minded myself. I believe in Jesus Christ, but I still am open-minded to these UFOs and what have you. But I'll stand by here and listen a little bit more of this program, or watch it on television-is what I'm doing through satellite. So-
+
+[01:13:39] John Lear:  
+Yeah.
+
+[01:13:39] Caller 4:  
+I appreciate the call, and-
 
 [01:13:41] Art Bell:  
 All right, all right, sir. We appreciate your call. Thank you very much. It is inevitable that people want to mix the religious aspect into it somehow, and there really is a mix. It's just that when we get down to talking about it, it really gets a lot of people angry, which is exactly why exactly why the government won't release all this information, isn't it?
@@ -2595,10 +2601,16 @@ Strieber. S-T-R
 Strieber. Listen, sir, he'll spell it for you.
 
 [03:29:03] John Lear:  
-S T-R-E-B-E-R Whitley Strieber. He's written two or three books. Okay.
+S-T-R-E-I-B-E-R. Whitley Strieber.
+
+[03:29:06] Caller 27:  
+Strieber.
+
+[03:29:07] John Lear:  
+And he's written two or three books.
 
 [03:29:09] Caller 27:  
-The other question was, is there any? I know this is all speculation and stuff. So, but is there any speculation about there being like an alien culture that's non-violent with no state structure?
+Okay. The other question was, is there any? I know this is all speculation and stuff. So, but is there any speculation about there being like an alien culture that's non-violent with no state structure?
 
 [03:29:23] John Lear:  
 I don't. I don't know anything about that.

@@ -293,10 +293,10 @@ All right, I'll keep that in mind. I should point out something. One of the diff
 Of course, of course.
 
 [00:58:33] Stanton Friedman:  
-You know, and that's where it gets hard because nobody can step forward and say, Oh yeah, we use that in our laser weapon system, or you know that kind of thing. So it gets to be real tricky on that
+You know, and that's where it gets hard because nobody can step forward and say, Oh yeah, we use that in our laser weapon system, or you know that kind of thing. So it gets to be real tricky on that score.
 
-[00:58:44] Art Bell:  
-Score. It does, but Stanton, let me ask you this: How many other people are in possession of material as continuously anomalous as I have? You should be aware of it. If there are more, if there's more out there.
+[00:58:48] Art Bell:  
+It does, but Stanton, let me ask you this: How many other people are in possession of material as continuously anomalous as I have? You should be aware of it. If there are more, if there's more out there.
 
 [00:59:02] Stanton Friedman:  
 Yeah, I certainly. I've had people contact me and say they have a piece. Well, why do you think it's related to Roswell? Well, somebody found it in New Mexico, less than 50 miles from Roswell. Big deal, is all I can say. It's got to have peculiar properties, and so your stuff-that many layers of those two metals, and one's dense and one's very low density-and you know, different materials-that it's not easy to make something like that. That's not the kind of hoax that a guy can do in his basement. There's no question about that.
@@ -482,10 +482,10 @@ Neither one of those atomic or hydrogen bombs uses the potential energy that's a
 In some sort of plasma sealed presence.
 
 [01:18:32] Stanton Friedman:  
-Well, electromagnetic fields, and it is possible that you make it continuously, so you don't have a storage problem. That usually takes accelerators. We don't know how to do that very well. That doesn't mean we won't find out how to matter-antimatter
+Well, electromagnetic fields, and it is possible that you make it continuously, so you don't have a storage problem. That usually takes accelerators. We don't know how to do that very well. That doesn't mean we won't find out how to do it. We're talking about-
 
-[01:18:48] Art Bell:  
-Would have application as an incredible energy source, you know, peaceful use. But do you have any doubt at all? And because we both know there's billions into these black projects, and you know damn well they're working on this, that they would develop this for peaceful use, or whether the first application that they would seek with their billions would be a matter-antimatter bomb.
+[01:18:45] Art Bell:  
+Well, obviously matter-antimatter would have application as an incredible energy source, you know, peaceful use. But do you have any doubt at all? And because we both know there's billions into these black projects, and you know damn well they're working on this, that they would develop this for peaceful use, or whether the first application that they would seek with their billions would be a matter-antimatter bomb.
 
 [01:19:15] Stanton Friedman:  
 Well, my own feeling is we got so many H bombs already. Is it worth doing? In other words, now on the other hand, for a propulsion system, for a weapons delivery system. Yes, yes. Then that gets rather exciting because you don't take a lot of fuel, and it doesn't take a lot of mass, and maybe you can get from here to there in no time flat. I can see where weapons delivery is really the crucial problem because we have defenses, we have radar, we have special radar, we have missiles to attack the missiles, you know that kind of thing. So if you could have a super special weapons delivery system, there's no question in my mind that you'd go for that. A lot more quickly than the bomb itself. Our bombs are good enough. Getting them to where we want them to go is getting more difficult as the radar better, you know, and we have had a constant tension between action and reaction, between weapon and defense, and sometimes one wins, sometimes the other wins. One of the objections I had to the Roswell initiative, where demanding the government release not just about Roswell all its information, but about all aspects of ufology, is that what if we have developed a new means of detecting something in the atmosphere? Two years ago, should that be released? I don't think so. So it may be that we're in the middle of matter-antimatter and a whole bunch of other things you can think about.

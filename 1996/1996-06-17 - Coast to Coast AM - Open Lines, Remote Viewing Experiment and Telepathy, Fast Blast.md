@@ -848,16 +848,16 @@ Stockton, right?
 Yes. I invented a few things, and I don't know nothing about patenting, Art. And I've heard some commercials on TV and on the radio show about patenting, and I was just wondering, could you help me out? what?
 
 [00:50:13] Art Bell:  
-Yes. Are your inventions potentially worth millions. Oh,
+Yes. Are your inventions potentially worth millions?
 
 [00:50:16] Caller 11:  
-I hope so.
+Oh, I hope so.
 
 [00:50:18] Art Bell:  
-Send them to me. No, I can't help you. I'm not a patent attorney. I don't
+Uh-huh. Send them to me. No, I can't help you. I'm not a patent attorney. I don't know.
 
 [00:50:22] Caller 11:  
-Know. Well, I was just wondering, maybe somebody, you know, on the air could probably help me out.
+Well, I was just wondering, maybe somebody, you know, on the air could probably help me out.
 
 [00:50:26] Art Bell:  
 Well, they do have a lot of services that advertise for inventors. I'm a little leery of them.

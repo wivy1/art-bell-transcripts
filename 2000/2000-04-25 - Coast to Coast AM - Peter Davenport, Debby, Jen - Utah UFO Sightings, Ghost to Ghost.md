@@ -2261,7 +2261,19 @@ It wasn't on. The radio was completely off.
 You mean you were hearing my show without the radio?
 
 [02:08:43] Caller 16 (Josie):  
-Well, I had fallen asleep. You know, while I was listening to it. Yes. The radio was on. Yeah. And then when I dozed, oh, I dozed off for a while, and then when I woke up, your program was already off.
+Well, I had fallen asleep. You know, while I was listening to it.
+
+[02:08:49] Art Bell:  
+Yes.
+
+[02:08:50] Caller 16 (Josie):  
+The radio was on.
+
+[02:08:51] Art Bell:  
+Yes.
+
+[02:08:51] Caller 16 (Josie):  
+And then when I dozed, oh, I dozed off for a while, and then when I woke up, your program was already off.
 
 [02:08:56] Art Bell:  
 And the radio. The radio was actually physically off.

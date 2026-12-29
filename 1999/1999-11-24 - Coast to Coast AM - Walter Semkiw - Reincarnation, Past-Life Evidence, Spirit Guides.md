@@ -1568,11 +1568,23 @@ Sure.
 [02:14:00] Walter Semkiw:  
 It's about understanding people through the planetary archetypes of astrology, and you don't even have to have a natal horoscope to use that. And it talks about the transits. And I got a boost from James Van Praagh. Actually, I didn't finish that story, but the young man who suicided and was getting a message through to his mother through James Van Praagh said that what she should do is go to an astrologer and see what she's going through astrologically. That she was going through a period of transformation that began with his death. And basically, what I think the spirit was saying is check out your transits, which is what the book is about. And then it does talk about. It gives all the information, the bottom lines on reincarnation and destiny and free will, and goes into the explanation of web consciousness and ego consciousness,
 
-[02:15:04] Walter Semkiw:  
-And you can get it through our website, which is `www.plutoproject.com`, or our toll-free number, which is 888-22-PLUTO.
+[02:15:05] Walter Semkiw:  
+And you can get it through our website, which is `www.plutoproject.com`.
 
-[02:15:13] Art Bell:  
-That's a 888 toll-free number, 888-22-PLUTO. Right, P-L-U-T-O. All right.
+[02:15:11] Art Bell:  
+Right.
+
+[02:15:11] Walter Semkiw:  
+Or our toll-free number, which is 888-22-PLUTO.
+
+[02:15:17] Art Bell:  
+That's, uh, eight eight- a toll-free number, 888-22-PLUTO.
+
+[02:15:22] Walter Semkiw:  
+Right.
+
+[02:15:22] Art Bell:  
+P-L-U-T-O. All right.
 
 [02:15:23] Walter Semkiw:  
 I wanted to just also follow up on a couple of points from the last segment. Somebody asked about animals, and there's a quote here from another one of the church fathers. His name was Synesius, and he was a bishop. And again, to be a church father, that's kind of like the Christian Hall of Fame. Well, there's this quote from him, and he lived from 370 to 430 AD. Philosophy speaks of souls being prepared by a course of transmigrations.

@@ -551,10 +551,16 @@ Right,
 You triple the assimilation of available oxygen. Now that's incredible.
 
 [00:54:00] Art Bell:  
-You triple. Wait a minute. You triple the assimilation of of
+You triple-
+
+[00:54:00] Carl Edward Baugh:  
+You see-
+
+[00:54:01] Art Bell:  
+Wait a minute. You triple the assimilation of available oxygen?
 
 [00:54:04] Carl Edward Baugh:  
-Oxygen. That's correct, but it requires the pressure to do so. For instance, the hemoglobin in the blood is saturated with four oxygen molecules, and you can't improve on that. No matter how much oxygen you run through the respiratory system, you can't improve on four oxygen molecules being assimilated. But if you nearly double the atmospheric pressure, then the additional pressure drives the oxygen into the blood plasma. That's the secret.
+That's correct, but it requires the pressure to do so. For instance, the hemoglobin in the blood is saturated with four oxygen molecules, and you can't improve on that. No matter how much oxygen you run through the respiratory system, you can't improve on four oxygen molecules being assimilated. But if you nearly double the atmospheric pressure, then the additional pressure drives the oxygen into the blood plasma. That's the secret.
 
 [00:54:39] Art Bell:  
 All right. Well, what happens when either humans or plant life or whatever is in this? early creation of the way it used to be? What what happens?

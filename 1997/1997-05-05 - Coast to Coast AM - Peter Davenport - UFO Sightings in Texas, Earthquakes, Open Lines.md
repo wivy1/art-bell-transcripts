@@ -67,11 +67,11 @@ Well, it's certainly a long way to go if the object was hoaxed in some way. In o
 [00:11:04] Peter Davenport:  
 Exactly,
 
-[00:11:05] Art Bell:  
-They could not do
+[00:11:06] Art Bell:  
+They could not do that.
 
-[00:11:06] Peter Davenport:  
-That. They couldn't, and that's one of the elements of these sightings that seem to militate against some kind of hoax or mistaken identity, and moreover, there's another observation here. The first caller you'll recall said that the object simply disappeared from sight in the blink of an eye,
+[00:11:08] Peter Davenport:  
+They couldn't, and that's one of the elements of these sightings that seem to militate against some kind of hoax or mistaken identity, and moreover, there's another observation here. The first caller you'll recall said that the object simply disappeared from sight in the blink of an eye,
 
 [00:11:26] Art Bell:  
 Yeah,

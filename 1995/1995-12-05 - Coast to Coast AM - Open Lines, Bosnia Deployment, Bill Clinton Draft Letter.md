@@ -52,10 +52,28 @@ That'll be nice. Oh, there's just one little substantial thing that I wanted to 
 One little thing? Huh?
 
 [00:28:19] Caller 1 (Anthony):  
-Yeah, it was about. Is about Michael New. I mean, everybody's up there talking about Michael New. I think you're wrong in the fact that Michael New is a great national hero. But I think you did raise a good point about treaty power and the fact that we did ratify the UN treaty and that diluted our constitution. In fact, there was a debate with Anthony. Anthony,
+Yeah, it was about. Is about Michael New. I mean, everybody's up there talking about Michael New.
+
+[00:28:24] Art Bell:  
+Mmm.
+
+[00:28:25] Caller 1 (Anthony):  
+I think you're wrong in the fact Michael New is a great national hero. But I think you did raise a good point about treaty power and the fact that we did ratify the UN treaty and that dilutes our constitution. In fact, there's a debate with-
+
+[00:28:39] Art Bell:  
+Anthony.
+
+[00:28:40] Caller 1 (Anthony):  
+Yes.
 
 [00:28:40] Art Bell:  
-What we did-we don't actually have a treaty with the UN. What we have is a treaty with member nations of the UN, Anthony. And what I have said for so long and will continue saying, again and again and again, is that Michael New has disobeyed a lawful, legal order. And the way to protest that, if you don't want any involvement in the UN, is to put pressure on our politicians to withdraw either from the UN or from the treaties that we have signed, not to join the military, hold your hand up, and swear to obey lawful, lawfully given orders, and then not do so. No, no, no, no.
+Anthony, what we did-we don't actually have a treaty with the UN.
+
+[00:28:43] Caller 1 (Anthony):  
+Mm-hmm.
+
+[00:28:44] Art Bell:  
+What we have is a treaty with member nations of the UN, Anthony. And what I have said for so long and will continue saying, again and again and again, is that Michael New has disobeyed a lawful, legal order. And the way to protest that, if you don't want any involvement in the UN, is to put pressure on our politicians to withdraw either from the UN or from the treaties that we have signed, not to join the military, hold your hand up, and swear to obey lawful, lawfully given orders, and then not do so. No, no, no, no.
 
 [00:29:26] Caller 1 (Anthony):  
 Maybe you have that right, but I'm going to let you go, and I just want to say hi to Karamaya.

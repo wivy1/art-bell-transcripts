@@ -889,8 +889,14 @@ A couple years ago, I was plowing a field, and looked like an interceptor, intru
 [01:29:05] Art Bell:  
 That's right. And then, how did you get on to William Thomas?
 
-[01:29:08] William Wallace:  
-William, well, Tom Grant from Channel 4 News, because I'd given him the tape, gave me his name, and then he got a copy.
+[01:29:09] William Wallace:  
+Um, William Tho- well, Tom Grant from Channel 4 News,
+
+[01:29:14] Art Bell:  
+Uh-huh.
+
+[01:29:14] William Wallace:  
+Because I'd given him the tape, gave me his name, and then he got a copy.
 
 [01:29:20] Art Bell:  
 In other words, a legitimate investigator to look into all this.

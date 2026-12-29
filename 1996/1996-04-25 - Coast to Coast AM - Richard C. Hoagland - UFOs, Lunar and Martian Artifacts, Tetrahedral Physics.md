@@ -1595,13 +1595,16 @@ Well, it's changed. All right. Now it may be that NASA inadvertently conducted a
 Several times.
 
 [01:44:40] Richard C. Hoagland:  
-Several times. Okay. What is the key mystery about Apollo 13? Beyond what happened to the spacecraft, you know what what caused physical damage?
+Several times. Okay. What is the key mystery about Apollo 13? Beyond what happened to the spacecraft, you know, what caused the oxygen-
+
+[01:44:49] Art Bell:  
+Physical damage?
 
 [01:44:50] Richard C. Hoagland:  
 Huh?
 
 [01:44:50] Art Bell:  
-The physical damage.
+The physical damage?
 
 [01:44:51] Richard C. Hoagland:  
 Yeah. Beyond that, what's the most interesting mystery of that whole real life saga, which I lived through with Walter Cronkite when the mission actually took place, all right?

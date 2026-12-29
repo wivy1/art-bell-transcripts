@@ -1828,16 +1828,13 @@ Well, one of the books that I recommend is called A Cure for All Cancers, and it
 Yeah, there was a guy who did research on microscopes, and he found some obscure reference to the Rife microscope in a library, and he couldn't hardly find it on it. And he went even to the Museum of Science in Washington D.C., and they didn't even have one. It was destroyed so well.
 
 [01:45:56] Art Bell:  
-All right.
+All right. Well, I-
 
-[01:45:56] Caller 14 (Ken):  
-Well, another
-
-[01:45:57] Wayne Green:  
-Chap has also developed a super microscope called Gaston Naessens, and there's a book by Christopher. I
+[01:45:56] Wayne Green:  
+That's right. Another chap has also developed a super microscope called Gaston Naessens, and there's a book by Christopher Bird.
 
 [01:46:03] Caller 14 (Ken):  
-Got it. I got it right here. I got it right in my hand.
+I got it. I got it right here. I got it right in my hand.
 
 [01:46:04] Wayne Green:  
 Right, on the on Gaston Naessens, and that's another one that I highly recommend people read and find out what's going on.

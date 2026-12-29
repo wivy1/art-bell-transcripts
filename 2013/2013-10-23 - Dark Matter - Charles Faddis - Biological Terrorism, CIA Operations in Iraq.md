@@ -611,10 +611,10 @@ You know, I think it's going to depend on the area, and I kind of think it's goi
 Millions,
 
 [01:47:41] Charles Faddis:  
-Millions of people dying, where we've really lost control of
+Millions of people dying, where we've really lost control of it.
 
-[01:47:45] Art Bell:  
-It. Do you consider that a biological attack is far more likely than a nuclear weapon going off and destroying one of our cities?
+[01:47:46] Art Bell:  
+And do you consider that a biological attack is far more likely than a nuclear weapon going off and destroying one of our cities?
 
 [01:47:55] Charles Faddis:  
 Yes, I think there is no question, and I would suggest to you that every other person who's who is an expert of any kind on terrorist weapons of mass destruction threats would concur with that assessment. That that this is the number one biological weapons threat to the United States. It is not theoretical. It is real. It could happen any day. That doesn't mean it's guaranteed to happen tomorrow. It just means you could wake up any day and find that this has occurred. And then we may or may not get our arms around it, and it may or may not really spread, or we may be able to contain it. I don't know, but it I would be very surprised to see that we that that one does not occur in you know the relatively near future, whatever that means, five, ten years. Which doesn't mean that it's also not a concern that terrorist acquiring nuclear weapons. It just means that that biological all the trend lines of biological weapons are bad because not only do we have all these groups and all this aspiration, but the spread of biotech worldwide is just is going everywhere, right? I mean, and the infrastructure you need to work with pharmaceuticals and biological agents and all this stuff is really minimal. I mean, that's why they call it a poor man's nuclear weapon. I mean, you don't need big engineering projects and the capacity to machine uranium to certain tolerances and all this other stuff. I mean, a really simple laboratory, if you know what you're doing, you can do all this stuff.
@@ -749,10 +749,10 @@ Well, look, I, you know, obviously the discussion that has resulted, I think, is
 I'm with you all the way. Stay right where you are. We're going to break. Relax for a moment. Pretty heady stuff from the high desert, the great American Southwest. I'm Art Bell.
 
 [02:04:52] Ross Mitchell:  
-Thoughts to Art for his guest by pointing your browsing device to artbell.com and jump into the wormhole if you
+Transport your thoughts to Art or his guest by pointing your browsing device to artbell.com and jump into the wormhole if you dare.
 
-[02:05:00] Art Bell:  
-Dare. That's a way to get us a message. Charles Faddis is my guest. He's retired CIA and he's really been working in a rough field. Last assignment prior to retirement, May of '08. Head of CIA's terrorist weapons mass destruction unit. So he knows of what he speaks. So, so Charles, if I'm sure Snowden would say that. Look, yeah, I crossed a line, but the United States crossed a big line, our Fourth Amendment line. He would say that. Now, if he had not gone to communist China, if he had not gone to Russia, if he had simply stayed here and taken what was going to come, would your attitude be different?
+[02:05:01] Art Bell:  
+That's a way to get us a message. Charles Faddis is my guest. He's retired CIA and he's really been working in a rough field. Last assignment prior to retirement, May of '08. Head of CIA's terrorist weapons mass destruction unit. So he knows of what he speaks. So, so Charles, if I'm sure Snowden would say that. Look, yeah, I crossed a line, but the United States crossed a big line, our Fourth Amendment line. He would say that. Now, if he had not gone to communist China, if he had not gone to Russia, if he had simply stayed here and taken what was going to come, would your attitude be different?
 
 [02:05:57] Charles Faddis:  
 Well, it would depend obviously on exactly what he did when he was still here, but yeah, I think that would be a major distinction. I mean, you know, well,
@@ -1211,10 +1211,10 @@ Oh, really? Good question.
 Yeah. Well, I think your description of the situation in terms of lack of warning and so forth is pretty accurate. I mean, they don't have the systems. That geographically there's no distance. I mean, yeah, if you know, they're going to be lucky to have notice before something impacts, and then they're just going to fire. What would we do? You know, I think we would do whatever we felt like we could to try to convince them to stop. But I suspect that there's nothing that we could do that would have any effect. We're not going to jump into the middle of the conflict and try to disarm these two powers as they're shooting nuclear weapons at each other. And in any case, I think basically the exchange is going to be over in the course of a couple of days, and then it's all and then you're just left with the aftermath, which is going to be unthinkable. I mean,
 
 [03:16:09] Art Bell:  
-That that would certainly define the term "burn notice," wouldn't
+That would certainly define the term "burn notice," wouldn't it?
 
-[03:16:14] Charles Faddis:  
-It? Yeah, there. You know, if you spend time in the subcontinent and you know the challenges there and how difficult life is and how the infrastructure already doesn't work, and power goes out six times a day in Delhi, and water goes out, and the chaos, and the beggars, and all of that stuff. And then you imagine nuking what little infrastructure exists. Wow, I mean, it's going to be hideous. And it is absolutely possible. It is the single most likely place on the entire planet to have the first ever for real nuclear exchange.
+[03:16:13] Charles Faddis:  
+Yeah, there. You know, if you spend time in the subcontinent and you know the challenges there and how difficult life is and how the infrastructure already doesn't work, and power goes out six times a day in Delhi, and water goes out, and the chaos, and the beggars, and all of that stuff. And then you imagine nuking what little infrastructure exists. Wow, I mean, it's going to be hideous. And it is absolutely possible. It is the single most likely place on the entire planet to have the first ever for real nuclear exchange.
 
 [03:16:51] Art Bell:  
 All right, very quickly, Mike in California.

@@ -307,13 +307,19 @@ And then if you want to mail the rest, that's fine. All right.
 Okay. Can you when you're off the air, whatever, can you give me your post office box?
 
 [00:31:06] Art Bell:  
-P.O. Box 4755. Okay.
+P.O. Box 4755.
 
 [00:31:09] Caller 2:  
-Hold on. 4755.
+Okay, hold on. 4755.
 
 [00:31:10] Art Bell:  
-In Pahrump. P as in Paul, A-H-R-U-M-P. Okay. Nevada, zip code 89041.
+In Pahrump. That's P as in Paul, A-H-R-U-M-P.
+
+[00:31:16] Caller 2:  
+Okay.
+
+[00:31:16] Art Bell:  
+Nevada, zip code 89041.
 
 [00:31:19] Caller 2:  
 89041 and P.O. Box 4755.

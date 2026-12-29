@@ -299,7 +299,13 @@ Well, I mean, the biggest problem in that area, of course, is the key magic word
 Yeah, of course.
 
 [00:41:45] Kevin FitzGerald:  
-Now, getting funding it's a very competitive thing, and if you were to write up a grant which said we would like to do is is look at this animal model, which has just been sort of created. They would and what experience do you have in doing this? You know, what what success can you promise us? Can you show us that you've had any? So I would say probably until this becomes a little more widespread, until they do more research and get this technique down to where it can be picked up by labs and used and that sort of thing, the other techniques that we have at present will probably be more likely to be employed, especially when you're looking for funding and things like that. But down the road, maybe in a relatively brief time as far as research goes, which could be a few years, yes, I could very much see people saying, I'm interested in this model. I'm interested in applying it to the cancer research that I'm doing.
+Now, getting funding it's a very competitive thing, and if you were to write up a grant which said we would like to do is look at this animal model, which has just been sort of created.
+
+[00:42:01] Art Bell:  
+Yes.
+
+[00:42:03] Kevin FitzGerald:  
+They would say to you, "And what experience do you have in doing this?" You know, what what success can you promise us? Can you show us that you've had any? So I would say probably until this becomes a little more widespread, until they do more research and get this technique down to where it can be picked up by labs and used and that sort of thing, the other techniques that we have at present will probably be more likely to be employed, especially when you're looking for funding and things like that. But down the road, maybe in a relatively brief time as far as research goes, which could be a few years, yes, I could very much see people saying, I'm interested in this model. I'm interested in applying it to the cancer research that I'm doing.
 
 [00:42:48] Art Bell:  
 Doing. Very good. All right, Doctor, we're at the top of the hour, so you're going to have several minutes-maybe 10, 12 minutes-to relax, go get a cup of coffee, cup of tea, whatever you would like. Okay. I know you're just back. You were on a show in New York, is that right?
@@ -696,10 +702,22 @@ Right. No. No. But there, there, there are factors in the blood, as you just men
 Then. Right, but you could, if you had the clone there, and that was a slave or a subordinate in the house. Then you know it gets pretty heavy there.
 
 [01:23:25] Art Bell:  
-Sounds it gets pretty horrible, isn't it?
+Sounds- It gets pretty horrible is what it gets.
 
 [01:23:27] Caller 2 (Steve):  
-Yeah, well I don't know. It's better than not having a brain, you know. Yeah. But on the other side, what about progeria? What's what's this progeria thing? Did you know that for me? Yeah, premature premature aging.
+Yeah, well I don't know. It's better than not having a brain, you know.
+
+[01:23:31] Kevin FitzGerald:  
+Yeah.
+
+[01:23:32] Caller 2 (Steve):  
+But on the other side, what about progeria? What's this progeria thing?
+
+[01:23:36] Kevin FitzGerald:  
+Could you spell that for me?
+
+[01:23:38] Caller 2 (Steve):  
+Yeah, premature aging.
 
 [01:23:39] Kevin FitzGerald:  
 Right.
@@ -1998,16 +2016,40 @@ True. And look at it again.
 Well, what's true?
 
 [03:04:32] Caller 24 (Renegade):  
-Well, look at us, my wife and I, the way we lived and or the way we are now. Call us a free man if you want, or free man. We've got generators. Yeah. We've got weapons. We've got lights in case of an emergency. Yeah. This group. This is the way we live.
+Well, look at us, my wife and I, the way we lived and or the way we are now. Call us a free man if you want, or free man. We've got generators.
+
+[03:04:42] Art Bell:  
+Yeah.
+
+[03:04:42] Caller 24 (Renegade):  
+We've got weapons.
+
+[03:04:43] Art Bell:  
+Yeah. Yeah.
+
+[03:04:44] Caller 24 (Renegade):  
+We've got lights in case of an emergency.
+
+[03:04:45] Art Bell:  
+Yeah.
+
+[03:04:45] Caller 24 (Renegade):  
+Good grief, this is the way we live.
 
 [03:04:46] Art Bell:  
-Yeah. But that that doesn't mean you're a some sort of. No,
+Yeah. But that doesn't mean you're some sort of-
 
 [03:04:51] Caller 24 (Renegade):  
-Not a
+No, not a wacko.
 
 [03:04:52] Art Bell:  
-Wacko. Yeah. Not a wacko at all. That that really made me angry. I there are few things that get me going like that kind of a statement. I thought it was ignorance on the march.
+Yeah.
+
+[03:04:52] Caller 24 (Renegade):  
+Not a wacko at all.
+
+[03:04:53] Art Bell:  
+That really made me angry. I there are few things that get me going like that kind of a statement. I thought it was ignorance on the march.
 
 [03:05:01] Caller 24 (Renegade):  
 Well, I was looking. I was talking to somebody the other day. I said, you know, take a five mile or a five block. Doesn't make any difference in a town, and arm every family in that town, or in that block. I says now you take the outside of that perimeter, and I said you take all the arms away from these people. I said all we've got is this little black dot in here, and it's armed. I says now which one, if you were a criminal, would you walk into without the fear of having to look down the barrel of a house?

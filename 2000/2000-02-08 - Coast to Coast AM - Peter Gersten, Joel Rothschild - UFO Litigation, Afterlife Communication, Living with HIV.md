@@ -2123,10 +2123,10 @@ Hey, you were commenting on life forms out there in the galaxy, and the statisti
 Yeah. Well, there's a couple of scientists now that think that we might be all alone.
 
 [02:51:18] Caller 17:  
-Compare that to the Copernicus theory of being the center of the universe, and Galileo proved it. And
+Compare that to the Copernicus theory of the Earth being the center of the universe, and Galileo proved it. And-
 
 [02:51:34] Art Bell:  
-Earth is the center of the universe.
+That Earth is the center of the universe?
 
 [02:51:36] Caller 17:  
 Yeah, in old times.

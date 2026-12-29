@@ -209,13 +209,19 @@ Oh, of course. Well, my success with repeaters, which turned into cellular telep
 Right?
 
 [00:24:04] Wayne Green:  
-Which you'll see on the newsstands. It's one of the largest magazines in the country. And but I started that in May, and the first issue came out in August of 1975. And then I started my second second magazine, Microcomputing, in 1976. And then 1979, I started the first specific or first magazine specifically designed for one computer, which was the Radio Shack TRS-80, which was one of the largest selling computers in the country in the early days, and still would be if they'd paid any attention to what I told them to lost billions and billions of dollars by ignoring me on that.
+Which you'll see on the newsstands. It's one of the largest magazines in the country. And but I started that in May, and the first issue came out in August of 1975. And then I started my second second magazine, Microcomputing, in 1976. And then 1979, I started the first specific or first magazine specifically designed for one computer, which was the Radio Shack TRS-80, which was one of the largest selling computers in the country in the early days, and still would be if they'd paid any attention to what I told them to do.
+
+[00:24:45] Art Bell:  
+Well-
+
+[00:24:45] Wayne Green:  
+They lost billions and billions of dollars by ignoring me on that.
 
 [00:24:49] Art Bell:  
-And and again, and hate
+And again, when-
 
 [00:24:51] Wayne Green:  
-Me for it.
+And hate me for it.
 
 [00:24:52] Art Bell:  
 Yeah. Well, a lot of people hated you for what you did with regard to computers. Again, they wrote in, I'm sure, and said, "You keep this up, we're canceling."
@@ -754,8 +760,11 @@ Well, that that will take care of itself.
 [00:52:49] Art Bell:  
 Yeah. Well, about what would it draw under these circumstances?
 
+[00:52:52] Wayne Green:  
+I don't know.
+
 [00:52:53] Art Bell:  
-I don't know. Okay. What? So whatever it draws, nothing.
+Okay. What- so whatever it draws, nothing-
 
 [00:52:55] Wayne Green:  
 Sure.
@@ -767,9 +776,15 @@ Nothing gigantic.
 Nope.
 
 [00:52:58] Art Bell:  
-And
+And-
 
-[00:52:58] Wayne Green:  
+[00:52:59] Wayne Green:  
+Nope.
+
+[00:52:59] Art Bell:  
+And-
+
+[00:52:59] Wayne Green:  
 And you have a thermometer in there,
 
 [00:53:01] Art Bell:  

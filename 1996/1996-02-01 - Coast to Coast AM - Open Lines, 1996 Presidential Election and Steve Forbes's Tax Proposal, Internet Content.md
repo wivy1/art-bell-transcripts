@@ -3711,16 +3711,16 @@ Now. Well, nobody wants to censor that.
 Now, now, hang on a second. Now you say that, but if you've got a situation where the laws are ambiguous, in other words, they say the carrier can be held for this, liable for this.
 
 [02:52:32] Art Bell:  
-They didn't say a word about politics, sir. It's not that
+They didn't say a word about politics, sir. It's not that ambiguous.
 
 [02:52:34] Caller 35:  
-Ambiguous. No, no, no. Hold on, you're not letting me finish here.
+No, no, no. Hold on, you're not letting me finish here.
 
 [02:52:36] Art Bell:  
-But but
+But, but, but, but you-
 
 [02:52:37] Caller 35:  
-But but if you take a position politically that's unpopular, they can then say, hey, but you're distributing pornography and come after you for that, even though that is not. You see what I'm saying? It's a it's a something where they can enforce the law arbitrarily, and that gives them a tool to censor political views, even though that is not what the law was intended for.
+But if you take a position politically that's unpopular, they can then say, hey, but you're distributing pornography and come after you for that, even though that is not. You see what I'm saying? It's a it's a something where they can enforce the law arbitrarily, and that gives them a tool to censor political views, even though that is not what the law was intended for.
 
 [02:52:58] Art Bell:  
 I think that unless there is an aggravated conscious effort to allow the passage of pornography, they're not going to come after you because they dislike you politically.

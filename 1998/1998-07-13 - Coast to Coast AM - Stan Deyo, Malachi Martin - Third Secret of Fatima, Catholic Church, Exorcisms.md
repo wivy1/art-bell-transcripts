@@ -455,10 +455,16 @@ Oh, Art, I am never sure of my safety any longer. For many years, for many years
 Brushed with death. I certainly agree.
 
 [00:59:16] Malachi Martin:  
-There are certain moments I have brushed, had a brush with death, which of course left me cold, as death always does. It's a clammy hand extended to you, momentarily anyway. But I can't live like that or think like that. Otherwise, I would dig a hole and climb into it and close it after me. You know. And what's the point in that,
+There are certain moments I have brushed, had a brush with death, which of course left me cold, as death always does. It's a clammy hand extended to you, momentarily anyway. But I can't live like that or think like that. Otherwise, I would dig a hole and climb into it and close it after me. You know. And what's the point in that?
 
 [00:59:42] Art Bell:  
-Father? Not long ago, somebody sent me, and I'm kicking myself six ways from Sunday.
+Father, not long ago,
+
+[00:59:45] Malachi Martin:  
+Yeah.
+
+[00:59:45] Art Bell:  
+Somebody sent me, and I'm kicking myself six ways from Sunday.
 
 [00:59:49] Malachi Martin:  
 Yes.

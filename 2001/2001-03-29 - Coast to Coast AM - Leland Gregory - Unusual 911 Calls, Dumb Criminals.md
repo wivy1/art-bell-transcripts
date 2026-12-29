@@ -818,10 +818,16 @@ Olive.
 Well, all right, there, all right.
 
 [00:33:39] Leland Gregory:  
-What I find interesting is that the way the human mind works is that after a while they get into the nut category by mistake. Did you say walnut? Walnut? No, almond.
+What I find interesting is that the way the human mind works is that after a while they get into the nut category by mistake.
+
+[00:33:46] Art Bell:  
+Are you-
+
+[00:33:47] Leland Gregory:  
+Did you say walnut? Walnut? No, almond.
 
 [00:33:52] Art Bell:  
-Poor guy. I mean, we're dealing with somebody here who probably was robbed.
+That poor guy. I mean, we're dealing with somebody here who probably was robbed.
 
 [00:33:56] Leland Gregory:  
 Yeah, I know.

@@ -850,7 +850,7 @@ I did not personally see any other creatures, and I did not see any videotape of
 We know where these particular aliens, this particular alien, is from?
 
 [01:27:50] Victor:  
-I believe they are from not here. I do not believe that they are necessarily from the far reaches of space, from Zeta Reticuli, what have you. I, the, very various science fiction writers and scientists have postulated different forms of alternate universes, and I don't believe there is really any scientific understanding of this phenomenon. But if I were to choose an answer to that question, I would say they come from another dimension. They come is not available to us, whereas their place and ours are equally available to them.
+I believe they are from not here. I do not believe that they are necessarily from the far reaches of space, from Zeta Reticuli, what have you. I, the, very various science fiction writers and scientists have postulated different forms of alternate universes, and I don't believe there is really any scientific understanding of this phenomenon. But if I were to choose an answer to that question, I would say they come from another dimension. They come from a contiguous place that is not available to us, whereas their place and ours are equally available to them.
 
 [01:28:42] Art Bell:  
 Very informative. All right, what is the tone at Area 51? In other words, are they planning at some point? Do you believe to go public, release anything soon? Will there be a moment of revelation, or are they going to continue to keep this black?

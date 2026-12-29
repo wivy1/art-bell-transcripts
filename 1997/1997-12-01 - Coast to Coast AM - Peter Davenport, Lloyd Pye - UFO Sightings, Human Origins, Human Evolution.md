@@ -845,12 +845,24 @@ Exactly, exactly. Whole new batch of fish, new kinds, everything, and it's like 
 So, what would be your best guess? Do you have one?
 
 [01:22:41] Lloyd Pye:  
-No. I really, I, it's the old thing about the more you know, the more you know you don't know. And the more I study it, the more I look at it, the more baffled and confused I am. It looks to me, if I just give a guess, if I just throw this out, it looks to me as if maybe we are being managed like a giant aquarium. Just given the facts as I see them and as I read them, that's how it looks. And I mean that goes all the way back, which really kind of sends a chill up your spine. Given what we're going to talk about later vis-a-vis link. The missing link.
+No. I really, I, it's the old thing about the more you know, the more you know you don't know. And the more I study it, the more I look at it, the more baffled and confused I am. It looks to me, if I just give a guess, if I just throw this out, it looks to me as if maybe we are being managed like a giant aquarium. Just given the facts as I see them and as I read them, that's how it looks. And I mean that goes all the way back, which really kind of sends a chill up your spine. Given what we're going to talk about later vis-a-vis how we came to be here.
 
 [01:23:17] Art Bell:  
-The missing link. Okay. The missing link.
+The missing link.
 
-[01:23:23] Lloyd Pye:  
+[01:23:18] Lloyd Pye:  
+The missing link.
+
+[01:23:19] Art Bell:  
+The missing link.
+
+[01:23:20] Lloyd Pye:  
+Okay.
+
+[01:23:21] Art Bell:  
+The missing link.
+
+[01:23:22] Lloyd Pye:  
 Yes. Okay. Here we go. If you if we forget all what we've just talked about, the beginnings of life and all that, and you move into humanity, how did we get here? Let's talk about that. What we're told by anthropologists is that we developed from a series of creatures that lived on Earth that are called prehumans. That's what they call them. There are two fundamental kinds. There are the Australopithecines, and then there are the early homos. Now, homo in scientific terms means man, so that that explains why they're trying to signify that we're becoming more meant. The Australopithecines start at around 4 million years ago. Forget 4 billion when life came. Now we're down to 4 million, 4 million, and that starts with Australopithecus afarensis, which is the kind that Lucy, we all have heard about Lucy, Lucy in the Sky with Diamonds.
 
 [01:24:16] Art Bell:  

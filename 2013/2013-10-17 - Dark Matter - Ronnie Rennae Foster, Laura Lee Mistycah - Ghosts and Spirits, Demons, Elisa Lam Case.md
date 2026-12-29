@@ -548,22 +548,22 @@ So you gals have actually been space traveling.
 Yeah.
 
 [00:57:31] Art Bell:  
-I mean, where else do you get a stone not from this planet? Well, maybe if it fell, you know, and him crashing through the atmosphere.
+I mean, where else do you get a stone not from this planet? Well, maybe if it fell, you know, and came crashing through the atmosphere.
 
 [00:57:37] Ronnie Rennae Foster:  
 That's what it did.
 
 [00:57:38] Laura Lee Mistycah:  
-No,
-
-[00:57:39] Laura Lee Mistycah:  
-Really, it did.
+Yeah. No, really, it did.
 
 [00:57:39] Ronnie Rennae Foster:  
 It's a tektite.
 
-[00:57:41] Laura Lee Mistycah:  
-It's true.
+[00:57:40] Laura Lee Mistycah:  
+Truly did.
+
+[00:57:41] Ronnie Rennae Foster:  
+It truly is.
 
 [00:57:41] Art Bell:  
 Okay. All right. I'll accept that.

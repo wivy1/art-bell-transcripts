@@ -1609,7 +1609,13 @@ Yes.
 And that was such an awesome thing. I mean, it was a complete change for both of our lives, because you know we'd always known God, but we never really knew Him like we did then. And He's the one that you know filled in the blanks and you know taught us what was going on. And you know I wanted to say that during the time when a lot of the programming was unraveling for Zeph, when he was starting to come out of denial and heal, start to heal, you were a great input right there because a lot of the stuff, the weird stuff that had gone on in our lives, you know, such as you know, quote unquote aliens or whatever, demonic, this and that.
 
 [02:09:02] Art Bell:  
-You've seen it. What's being talked about on your show? Have you seen these aliens?
+You've seen al-
+
+[02:09:03] Caller 12 (Trish):  
+Was being talked about on your show.
+
+[02:09:05] Art Bell:  
+Have you seen these aliens?
 
 [02:09:07] Caller 12 (Trish):  
 I have seen some weird stuff.

@@ -1462,7 +1462,19 @@ It's Art Bell. P.O. Box 4755 in Pahrump. That's P-A-H-
 Yeah, no, spell it.
 
 [00:59:55] Art Bell:  
-R-U-M-P. Okay, good. Nevada zip code 89041-4755. Now listen, my mail comes in by the bin. I get bins of mail. Okay. So take a magic marker and write on the outside of whatever you send me, "Forbidden Archaeology."
+R-U-M-P. Okay, good. Nevada zip code 89041.
+
+[01:00:00] Caller 9:  
+Okay.
+
+[01:00:01] Art Bell:  
+Dash 4755. Now listen, my mail comes in by the bin. I get bins of mail.
+
+[01:00:07] Caller 9:  
+Okay.
+
+[01:00:08] Art Bell:  
+So take a magic marker and write on the outside of whatever you send me, "Forbidden Archaeology."
 
 [01:00:14] Caller 9:  
 Maybe I should just send you the book proposal. It's called Forbidden Journey.

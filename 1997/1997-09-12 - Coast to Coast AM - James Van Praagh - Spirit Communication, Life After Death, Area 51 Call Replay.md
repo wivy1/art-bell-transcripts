@@ -1101,10 +1101,7 @@ So when they come back and communicate, many will either some will show me thing
 All right. Do you see that as you see things as clearly as you see things in the physical world?
 
 [01:20:40] James Van Praagh:  
-3D, like a movie.
-
-[01:20:41] James Van Praagh:  
-Mm-hmm. Just like a movie.
+3D, like a movie. Mm-hmm. Just like a movie.
 
 [01:20:43] Art Bell:  
 Wow.

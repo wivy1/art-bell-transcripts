@@ -2405,16 +2405,28 @@ Makes sense, right?
 Okay. So I found cemeteries to be very interesting places to go through.
 
 [02:46:35] Art Bell:  
-Caller, would you take a tape recorder and go to some place like that in the middle of the night and sit there?
+Caller, would you take a tape recorder and go to some place like that in the middle of the night and sit there and wait?
 
 [02:46:40] Caller 11:  
 You sure bet I would.
 
 [02:46:41] Art Bell:  
-You would, huh? Boy, I
+You would, huh? Boy, I'll tell you.
 
 [02:46:43] Caller 11:  
-Bet I would. I find cemeteries to be a very interesting piece of history. Oh, they're fantastic. Yeah, they are.
+Bet I would.
+
+[02:46:43] Art Bell:  
+All right.
+
+[02:46:43] Caller 11:  
+I find cemeteries to be a very interesting piece of history.
+
+[02:46:46] Barbara McBeath:  
+Oh, they're fantastic. They're-
+
+[02:46:48] Caller 11:  
+Yeah, they are.
 
 [02:46:48] Barbara McBeath:  
 And the old headstones, some of the sayings on them are just beautiful.
@@ -2423,7 +2435,13 @@ And the old headstones, some of the sayings on them are just beautiful.
 They are.
 
 [02:46:56] Art Bell:  
-Okay. Well, thank you so much. Right, you're very welcome. East of the Rockies, you're on the air with the GIS Group, Brendan Cook and Barbara McBeath. Hello.
+Okay. Well, thank you.
+
+[02:46:57] Caller 11:  
+Thank you so much.
+
+[02:46:58] Art Bell:  
+Right, you're very welcome. East of the Rockies, you're on the air with the GIS Group, Brendan Cook and Barbara McBeath. Hello.
 
 [02:47:05] Caller 12:  
 Hey, how are you doing?

@@ -3191,13 +3191,13 @@ Is talking to first-time callers at area code 702-727-1222. That's area code 702
 The Kingdom of Nye, indeed. It is a kingdom out here. More than it is a county. It's a kingdom. All right. A lot of people, no doubt, were trying to write down that address toward the end of the last half hour. Let's give it to him one more time, David.
 
 [03:04:07] David Adair:  
-Okay. It's 108 Park
+Okay. It's 108 Park Place.
 
-[03:04:13] Art Bell:  
-Place.
+[03:04:14] Art Bell:  
+Park Place.
 
-[03:04:14] David Adair:  
-Park Place. Park Place. Stockbridge. S-T-O-C-K-B-R-I-D-G-E. Stockbridge, Georgia. 30281.
+[03:04:15] David Adair:  
+Park Place. Stockbridge. S-T-O-C-K-B-R-I-D-G-E. Stockbridge, Georgia. 30281.
 
 [03:04:24] Art Bell:  
 All right. How much are the videotapes?

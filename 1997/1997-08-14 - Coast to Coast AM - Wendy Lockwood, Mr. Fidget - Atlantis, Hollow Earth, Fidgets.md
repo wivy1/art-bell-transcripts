@@ -2340,10 +2340,28 @@ Yep, just turn it off.
 Yeah, what did I? Listening to his philosophy. What is his philosophy?
 
 [02:09:58] Art Bell:  
-I'm not well. Let's ask him. I don't know. What's your philosophy?
+I'm not- Well, let's ask him. I don't know. What's your philosophy?
 
 [02:10:02] Mr. Fidget:  
-Well, yeah, I did. I told him, and he said that that was a digital photo guy. Okay, come on. The lady is asking. I understand. Yeah, my philosophy. Art, boy, I told you this on my very first call I ever called into your program. I called in under the alias of Sam, and I told you that I really felt that if everybody in this world would just leave each place a little bit better than they found it, the world would be a better place to live in. That's my philosophy: is take responsibility for your own actions. Don't expect somebody else to clean up after you. And if you put that little extra bit of effort out, you'll be welcomed more places than you can possibly get to. That's my personal experience. You know, I believe that some sort of God, higher power, runs this planet, and I think the more I define it, the more I limit it.
+Well, yeah, I did. I told him, and he said that that was a digital photo guy.
+
+[02:10:08] Art Bell:  
+Okay, come on.
+
+[02:10:09] Mr. Fidget:  
+My philosophy.
+
+[02:10:09] Art Bell:  
+The lady is ask-
+
+[02:10:10] Mr. Fidget:  
+I understand.
+
+[02:10:11] Art Bell:  
+Yeah.
+
+[02:10:11] Mr. Fidget:  
+Yeah, my philosophy. Art, boy, I told you this on my very first call I ever called into your program. I called in under the alias of Sam, and I told you that I really felt that if everybody in this world would just leave each place a little bit better than they found it, the world would be a better place to live in. That's my philosophy: is take responsibility for your own actions. Don't expect somebody else to clean up after you. And if you put that little extra bit of effort out, you'll be welcomed more places than you can possibly get to. That's my personal experience. You know, I believe that some sort of God, higher power, runs this planet, and I think the more I define it, the more I limit it.
 
 [02:10:50] Art Bell:  
 All right, ma'am.
@@ -3792,10 +3810,10 @@ All right, direct from a telephone in front of a store in Santa Cruz, California
 Well, I spell it F-I-D-G-E-T.
 
 [03:04:43] Art Bell:  
-Okay. Well, then whoever sent this fax has got it right. So that's F-I-D-G-E-T. Yeah, that
+Okay. Well, then whoever sent this fax has got it right. So that's F-I-D-G-E-T. And then-
 
 [03:04:49] Mr. Fidget:  
-Trademark that the other guy has is F-I-G I-T.
+Yeah, that trademark the other guy has is F-I-G-I-T.
 
 [03:04:52] Art Bell:  
 Uh huh.

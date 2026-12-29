@@ -878,7 +878,13 @@ Well, I don't know. I've done
 Possibly.
 
 [01:10:01] Kent Hovind:  
-Yeah, I've done a lot of research on that. I haven't come to a conclusion yet. All right, but with dinosaurs, I think it's pretty definitive. In 1925, a dead dinosaur, 40 feet long, washed up on a beach in California, in Monterey. There's a book which I can get in my hand in a minute. Here, I've got it in my library somewhere, called "Shipwrecks and Sea Monsters of California's Central Coast." And there are some excellent photographs of it. It happened in 1925, so they're only black and white photos. But you can see this creature with a 20-foot-long neck, laying beach.
+Yeah, I've done a lot of research on that. I haven't come to a conclusion yet. All right, but with dinosaurs, I think it's pretty definitive. In 1925, a dead dinosaur, 40 feet long, washed up on a beach in California, in Monterey. There's a book which I can get in my hand in a minute. Here, I've got it in my library somewhere, called "Shipwrecks and Sea Monsters of California's Central Coast." And there are some excellent photographs of it. It happened in 1925, so they're only black and white photos. But you can see this creature with a 20-foot-long neck-
+
+[01:10:29] Art Bell:  
+Boy.
+
+[01:10:29] Kent Hovind:  
+Laying there on the beach.
 
 [01:10:30] Art Bell:  
 Boy, I sure would like to have one of those photographs.

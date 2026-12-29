@@ -150,13 +150,10 @@ Yeah, this could turn out to be the sort of the linchpin of modern day ufology t
 Well, I know it's there. I saw it myself. My wife saw it. We both signed affidavits and sent them to Peter. Anyway, anyway, that so that's Monday, and yes, indeed, he deserves great congratulation. In the meantime, there's something going on on the ice somewhere, isn't there?
 
 [00:11:02] Peter Davenport:  
-There are so many things going on, Art. I don't know how I'm going to be able to compress them, even in summary fashion,
-
-[00:11:07] Peter Davenport:  
-During this program.
+There are so many things going on, Art. I don't know how I'm going to be able to compress them, even in summary fashion, during this program.
 
 [00:11:07] Art Bell:  
-Let's begin with the ice. This one's pretty cool.
+Let- All right. Let's begin with the ice. This one's pretty cool.
 
 [00:11:10] Peter Davenport:  
 Yeah. Last week we were talking about Bigfoot. Really, not my specialty. Not my bailiwick at all. That Monday morning, another incident. This is in central Missouri, Marceline, Missouri. That's north northwest of Columbia. It's due west of Hannibal, Missouri, which is on the river, of course, Mississippi River.

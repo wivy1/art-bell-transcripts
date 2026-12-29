@@ -484,13 +484,10 @@ That's right. That's right.
 Yes, that's correct. But I don't accept that. I mean, I don't see that as a faith. I suppose it may be an exercise in semantics, but I do not believe that he died on the cross. That's correct.
 
 [00:51:09] Art Bell:  
-All right. I just wanted to be clear. West of the Rockies, you're on the air with Robert Morning Sky.
-
-[00:51:15] Caller 4 (Francis):  
-Hi.
+All right. I just wanted to be clear. West of the Rockies, you're on the air with Robert Morning Sky. Hi.
 
 [00:51:16] Caller 4 (Francis):  
-Yes. This is. Yeah, I can't give my last name.
+Yes. This is- Yeah, I can't give my last name.
 
 [00:51:20] Art Bell:  
 No, please don't. What is your first name?
@@ -1321,16 +1318,22 @@ Yeah, this is John in Houston.
 Houston, yes.
 
 [01:50:38] Caller 19 (John):  
-Yeah, just I was wondering. I was wondering what the comments mean about
+Yeah, just I was wondering. I was wondering what the comments mean about him ending his career.
 
-[01:50:45] Art Bell:  
-Him ending his career. Well, if you've been listening for the past several hours, the ending of what was his career should be obvious. We shouldn't need to explain that to you. First-time caller line, you're on the air with Robert Morning Sky. Hello. Hello. Hi. Hi.
+[01:50:47] Art Bell:  
+Well, if you've been listening for the past several hours, the ending of what was his career should be obvious. We shouldn't need to explain that to you. First-time caller line, you're on the air with Robert Morning Sky.
 
-[01:51:08] Caller 20 (Kurt):  
-Yes,
+[01:51:04] Caller 20 (Kurt):  
+Hello?
 
-[01:51:08] Art Bell:  
-Where are you?
+[01:51:05] Art Bell:  
+Hello.
+
+[01:51:06] Caller 20 (Kurt):  
+Hi.
+
+[01:51:07] Art Bell:  
+Hi. Yes, where are you?
 
 [01:51:09] Caller 20 (Kurt):  
 I'm in San Diego. My name's Kurt.

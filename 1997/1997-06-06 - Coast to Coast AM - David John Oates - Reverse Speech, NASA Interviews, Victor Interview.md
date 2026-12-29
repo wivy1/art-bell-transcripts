@@ -2698,14 +2698,17 @@ Yeah. If I get the tape, I will be happy to do it.
 [02:56:19] Caller 6:  
 Because we'd like to know what happened to Philip Taylor Kramer.
 
-[02:56:23] Art Bell:  
-Great. Well, we'd all like to know, sir.
+[02:56:23] David John Oates:  
+Great.
+
+[02:56:24] Art Bell:  
+Well, we'd all like to know, sir.
 
 [02:56:26] Caller 6:  
-No, we'd like to know if he's still alive or what's going on with
+No, we'd like to know if he's still alive or what's going on with him.
 
 [02:56:28] Art Bell:  
-Him. Yeah, that's the whole idea. Is he still alive?
+Yeah, that's the whole idea. Is he still alive?
 
 [02:56:31] Caller 6:  
 Maybe. Maybe it's a clue. What he said. Remember, he said, "I'm going to kill myself" or something like that.

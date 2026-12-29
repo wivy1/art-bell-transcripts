@@ -3410,10 +3410,7 @@ Militias are not-
 Okay. It has nothing to do with militias.
 
 [03:23:38] Art Bell:  
-Militias-
-
-[03:23:39] Art Bell:  
-Militias are to keep an eye on our constitutional form of government, and-
+Militias- Militias are to keep an eye on our constitutional form of government, and-
 
 [03:23:44] Caller 36:  
 Well, the peace of this country.

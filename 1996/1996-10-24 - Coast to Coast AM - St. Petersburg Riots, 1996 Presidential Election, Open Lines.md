@@ -2814,12 +2814,10 @@ Hi,
 Jack here. Another libertarian who's not going to let you off the hook.
 
 [02:21:56] Art Bell:  
-Well, sir, my life is not dependent on whether or not you let me off the hook. I'm
+Well, sir, my life is not dependent on whether or not you let me off the hook.
 
 [02:22:02] Art Bell:  
-Going to
-
-Do what my conscience dictates, as I'm sure you are.
+I'm going to do what my conscience dictates, as I'm sure you are.
 
 [02:22:06] Caller 41 (Jack):  
 Well, I'll tell you what. I don't believe that white collar criminals should get off the hook and should be without jail. And I don't...

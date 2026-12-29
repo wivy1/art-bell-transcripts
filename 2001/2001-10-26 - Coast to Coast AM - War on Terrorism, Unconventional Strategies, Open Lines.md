@@ -526,13 +526,19 @@ No, but I just thought I'd mention.
 Okay. Well, instead, give me your out of the box idea.
 
 [00:33:45] Caller 8:  
-Have the last say 12 years. I've been doing remote viewing before I even knew what it was, and I don't do it. I put somebody under hypnosis, which, if they're psychic, they can they really can remote view once they're under. And I don't understand where the. I know the CIA used it in the past, and they found a dignitary or somebody over, and you know they had. So then,
+Have the last say 12 years. I've been doing remote viewing before I even knew what it was, and I don't do it. I put somebody under hypnosis, which, if they're psychic, they can they really can remote view once they're under. And I don't understand where the- I know the CIA used it in the past,
+
+[00:34:04] Art Bell:  
+Yeah.
+
+[00:34:04] Caller 8:  
+And they found a dignitary or somebody over in- you know, they had a-
 
 [00:34:07] Art Bell:  
-What is your idea that they use? They use remote viewing and
+So then what is your idea, that they use remote viewing?
 
-[00:34:11] Caller 8:  
-Get a map and say, now where is he? You know, and all they do, point it out. That's be simple.
+[00:34:10] Caller 8:  
+They use remote viewing and get a map and say, "Now where is he?" You know, and all they do, point it out. That should be simple.
 
 [00:34:17] Art Bell:  
 Well, okay. I appreciate your call, sir. We've really already done that in a way, as you know, Ed Dames remote viewed the location at the time of the attack, the control point of the attack, as near Kandahar, and actually drew a map. And you may have noticed that was a long time ago. And as you may have noticed, we are spending particular numbers, large numbers of bombs in the Kandahar area. West of the Rockies, you're on the air. Hello.

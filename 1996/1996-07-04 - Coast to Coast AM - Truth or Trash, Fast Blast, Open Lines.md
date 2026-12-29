@@ -1660,19 +1660,55 @@ Hello, Pete.
 And I don't know if you've ever heard of this or not, but there's a little device called a Levitron. It's a magnetic type of a play toy. Supposed to be science behind it of sorts, where you set it down and you spin this little magnetic top, and then you lift it up.
 
 [01:12:26] Art Bell:  
-I know exactly what it is. Okay. It's like an adult Rubik's cube because it's so damn hard to do.
+I know exactly what it is.
+
+[01:12:27] Caller 43 (Pete):  
+Okay.
+
+[01:12:27] Art Bell:  
+It's like an adult Rubik's cube because it's so damn hard to do.
 
 [01:12:31] Caller 43 (Pete):  
-Right. And I was introduced to this at a friend's house, and while very desperately trying different weight adjustments and
+Right. And I was introduced to this at a friend's house, and while very desperately trying different weight adjustments and different-
 
 [01:12:47] Art Bell:  
-Different, we really hold
+We really- hold it.
 
 [01:12:48] Caller 43 (Pete):  
-On, no, we are just leading
+No, no.
+
+[01:12:48] Art Bell:  
+We- Pete, we-
+
+[01:12:49] Caller 43 (Pete):  
+This is leading into the story.
 
 [01:12:49] Art Bell:  
-Into. Yeah, but Pete, Pete, Pete, not everybody knows what a Levitron is. Oh, okay. A Levitron is a little device. There's a flat magnet, and you've got little shims and stuff you can put in it, and then you spin this little thing, and you lift it with a piece of plastic, and this thing spins, hanging in the air as if by magic. It is amazing. That is a Levitron. So, all right, go ahead, Pete.
+Yeah, but Pete, Pete, Pete, Pe-
+
+[01:12:51] Caller 43 (Pete):  
+Yeah.
+
+[01:12:51] Art Bell:  
+Not everybody knows what a Levitron is, all right?
+
+[01:12:53] Caller 43 (Pete):  
+Oh, okay.
+
+[01:12:54] Art Bell:  
+A Levitron is a little device. There's a flat magnet, and you've got little shims and stuff you can put in it, and then you spin this little thing, and you lift it with a piece of plastic, and this thing spins, hanging in the air as if by magic.
+
+[01:13:09] Caller 43 (Pete):  
+Right.
+
+[01:13:09] Art Bell:  
+It is amazing. That is a Levitron.
+
+[01:13:11] Caller 43 (Pete):  
+Yes.
+
+[01:13:11] Art Bell:  
+So, all right, go ahead, Pete.
 
 [01:13:13] Caller 43 (Pete):  
 Okay, so my friend tells me that he tried doing this for some months with no avail. I told him that I was sometimes lucky at things like this, and that I should give it a try. So I give it a try a couple of times, and all of a sudden, in my mind, something tells me, let him do the spinning and you do the raising with the little plastic thing to raise it up.

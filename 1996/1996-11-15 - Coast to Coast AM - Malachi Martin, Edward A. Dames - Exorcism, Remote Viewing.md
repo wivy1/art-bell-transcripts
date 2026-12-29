@@ -870,10 +870,10 @@ Well, that's the beginning of what is called, from my point of view, from my sid
 I'm not familiar that much with possession. I have only seen it once or twice in my career. I do want to reiterate one thing, though. The we the majority of people who come to me to learn technical remote viewing are commonplace individuals that are balanced. They're very interested and enthusiastic, and we can spot individuals who are nowadays. We have to because we've had so many disasters, not so many, but when the disasters occurred in the past, whether on the military team or in the case of one or two civilians, former students, they were real disasters.
 
 [01:07:32] Malachi Martin:  
-So that taught you
+Aha. So that taught you a lesson.
 
 [01:07:33] Edward A. Dames:  
-A lesson. That taught us a lesson, and we have to we really scrutinize the behaviors of individuals that come our way.
+That taught us a lesson, and we have to we really scrutinize the behaviors of individuals that come our way.
 
 [01:07:40] Malachi Martin:  
 You have a profile of the people you wouldn't touch.

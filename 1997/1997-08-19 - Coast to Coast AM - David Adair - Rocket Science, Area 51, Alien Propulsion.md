@@ -2282,10 +2282,10 @@ Okay.
 Close. Yeah.
 
 [02:54:43] Caller 10 (Sean):  
-And how did you start the reaction? With
+And how did you start the reaction?
 
 [02:54:46] David Adair:  
-A small particle accelerator. I didn't get a chance to explain. Another caller called and was asking something like that, and we really didn't get to answering. I was describing what the engine looked like. This is not scientific explanation, but it's pretty graphic. Think of two octopuses intertwined having sex. Okay, it's pretty graphic, but it's pretty accurate. The round parts would be on each end. Are the particle accelerators and the mass of the tentacles all interwound? Would be the mass flow for the fusion process. If you look at those two, you can draw a figure eight in between them, but the two round things meet in, and that's how I channel the flow of the reaction process. So, like anything in an infinity loop, the faster it runs, the more power it provides from the reaction, which feeds self feeding its own field. So, what's happening is no matter how powerful it's getting inside, if the field is one step above it, so the field could never the energy source could never overtake the field for containment, and it's a it's in a perpetual loop.
+With a small particle accelerator. I didn't get a chance to explain. Another caller called and was asking something like that, and we really didn't get to answering. I was describing what the engine looked like. This is not scientific explanation, but it's pretty graphic. Think of two octopuses intertwined having sex. Okay, it's pretty graphic, but it's pretty accurate. The round parts would be on each end. Are the particle accelerators and the mass of the tentacles all interwound? Would be the mass flow for the fusion process. If you look at those two, you can draw a figure eight in between them, but the two round things meet in, and that's how I channel the flow of the reaction process. So, like anything in an infinity loop, the faster it runs, the more power it provides from the reaction, which feeds self feeding its own field. So, what's happening is no matter how powerful it's getting inside, if the field is one step above it, so the field could never the energy source could never overtake the field for containment, and it's a it's in a perpetual loop.
 
 [02:56:09] Art Bell:  
 You got to stay close to the phone for me, David.
@@ -2350,14 +2350,14 @@ I'm going to leave an address at some here in the program, Art, that where peopl
 [02:58:53] Caller 11 (Terry):  
 Oh, great!
 
-[02:58:54] Art Bell:  
-As a matter of fact,
+[02:58:53] Art Bell:  
+All right. As a matter of fact, why don't we do that? That will settle the caller's question.
 
-[02:58:55] David Adair:  
-Why don't we do that? That will
+[02:58:57] David Adair:  
+Okay.
 
-[02:58:56] Art Bell:  
-Settle the caller's question. Okay. Give us an address.
+[02:58:58] Art Bell:  
+Give us an address.
 
 [02:58:59] David Adair:  
 Here we go. 108 Park Place. We're next door to Boardwalk. Just kidding. 108 Park Place.

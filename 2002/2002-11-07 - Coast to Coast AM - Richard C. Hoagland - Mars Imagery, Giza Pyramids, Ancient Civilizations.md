@@ -224,7 +224,7 @@ Yeah, I'm pretty sure it is too. I appreciate the call, sir.
 Hey, sir, thank you very much for calling.
 
 [00:25:18] Art Bell:  
-Thank you. And you could tell he was military. As a matter of fact, when I got out of the Air Force, it took me how many years did it take me to stop calling people sir. It was a long time. I mean, you do sir so many times that you just it's impossible to stop. It's like acquiring an accent or something. You know, it's with you for a long time. I used to call everybody sir, drove them nuts. Wildcard line, you're on the air. Hello, hello.
+Right. Thank you. And you could tell he was military. As a matter of fact, when I got out of the Air Force, it took me how many years did it take me to stop calling people sir. It was a long time. I mean, you do sir so many times that you just it's impossible to stop. It's like acquiring an accent or something. You know, it's with you for a long time. I used to call everybody sir, drove them nuts. Wildcard line, you're on the air. Hello, hello.
 
 [00:25:48] Caller 4:  
 Hey, is that me, Art?

@@ -1562,13 +1562,19 @@ What Area 51?
 Right. Okay. Right. Okay.
 
 [02:32:23] Caller 3 (Rand):  
-And he had on there, amongst other people, he had Barry Goldwater on there, and Barry Goldwater apparently, and you know, he's not exactly your claiming, you know, New Age or mystic, esoteric type of person. No. He said that he had talked during apparently I think it was the 1964 campaign. He had talked to Curtis LeMay because there even as far back as '64 there were rumblings about things that went on in Roswell and that type of thing. And he supposedly asked Curtis LeMay, and Curtis LeMay, who normally he claimed was not very excitable, was very businesslike and professional, got very upset and said something to actually cussed him out and told him, don't you ever?
+And he had on there, amongst other people, he had Barry Goldwater on there, and Barry Goldwater apparently, and you know, he's not exactly your claiming, you know, New Age or mystic, esoteric type of person. No. He said that he had talked during apparently I think it was the 1964 campaign. He had talked to Curtis LeMay because there even as far back as '64 there were rumblings about things that went on in Roswell and that type of thing. And he supposedly asked Curtis LeMay, and Curtis LeMay, who normally he claimed was not very excitable, was very businesslike and professional, got very upset and said something to the effect-
 
-[02:33:00] Art Bell:  
-Exactly,
+[02:32:57] Art Bell:  
+Actually cussed him out,
+
+[02:32:59] Caller 3 (Rand):  
+Yes. Yes.
+
+[02:32:59] Art Bell:  
+And told him, "Don't you ever-"
 
 [02:33:00] Caller 3 (Rand):  
-Don't you ever blankety blank mention that? And I don't even want to know what goes on there, or something like to that effect.
+Exactly. "Don't you ever blankety blank mention that." And I don't even want to know what goes on there, or something like to that effect.
 
 [02:33:05] Art Bell:  
 That's correct.

@@ -2048,7 +2048,19 @@ Hi, this is Jim calling from Maryland.
 Hello, Jim.
 
 [02:01:03] Caller 22 (Jim):  
-Apollo 13 was headed for the moon when it blew up. Remember? Oh no. When it blew up? Yeah, the oxygen tank blew. Oh yes. And they got them back.
+Apollo 13 was headed for the moon when it blew up. Remember?
+
+[02:01:11] Art Bell:  
+Uh, no. When it blew up?
+
+[02:01:14] Caller 22 (Jim):  
+Yeah, the oxygen tank blew.
+
+[02:01:16] Art Bell:  
+Oh, yes.
+
+[02:01:17] Caller 22 (Jim):  
+And they got them back.
 
 [02:01:18] Art Bell:  
 Yes, I recall.

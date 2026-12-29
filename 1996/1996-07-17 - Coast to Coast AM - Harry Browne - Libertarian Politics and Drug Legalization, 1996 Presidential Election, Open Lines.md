@@ -574,10 +574,10 @@ Okay. turns out to be crazy. Gets gets influenced by Gorbunovski and others. Hos
 Well, government is very good at getting us backed into a corner where we have no choice but to go to war. And so the first thing I would do once I take office is to put up a reward of $50 billion or whatever seems to be the appropriate figure to get a missile defense, not by turning over turning it over to the Department of Defense by offering it as a reward to the first company that can demonstrate a working missile defense, and we put that in place just as fast as possible, so that we don't have to be afraid of something like what you said. Because if we are defended against a missile defense, and it is eventually space-based, then that's going to defend London. It's going to defend the rest of the world, even though that's not what they're asking for, and even though we're not trying to be the world's policeman. We would intercept missiles on their way up rather than on their way down.
 
 [01:33:25] Art Bell:  
-That's a damn good answer, Harry. Of course, that's going to take money, which you think then would come from the private sector. You would offer a reward, as
+That's a damn good answer, Harry. Of course, that's going to take money, which you think then would come from the private sector. You would offer a reward, as you said.
 
-[01:33:32] Harry Browne:  
-You said. Yes, it would be developed at private expense rather than a taxpayer expense. The taxpayers would pay for it only when we knew it worked. Ronald Reagan said we needed a missile defense. Turn it over to the Department of Defense, and now 12 years later, 13 years later, and I don't know how many tens of billions of dollars have been spent. We're no closer to it than we were then.
+[01:33:33] Harry Browne:  
+Yes, it would be developed at private expense rather than a taxpayer expense. The taxpayers would pay for it only when we knew it worked. Ronald Reagan said we needed a missile defense. Turn it over to the Department of Defense, and now 12 years later, 13 years later, and I don't know how many tens of billions of dollars have been spent. We're no closer to it than we were then.
 
 [01:33:53] Art Bell:  
 It's true. Let's take some calls. I promised we've got to do that, so let us do it. East of the Rockies, you're on the air with Harry Browne. Hi. Hello there. Going once. Yes. Yes. Where are you, please?

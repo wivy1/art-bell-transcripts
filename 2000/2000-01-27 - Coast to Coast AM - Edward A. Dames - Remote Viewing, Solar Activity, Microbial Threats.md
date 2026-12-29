@@ -1062,13 +1062,13 @@ Yeah.
 Which one? So you get the picture.
 
 [01:28:59] Art Bell:  
-I do. Oh, I. How does one become connected?
+I do. Oh, I do.
 
-[01:29:03] Edward A. Dames:  
-Well, I guess you just have to work at
+[01:29:01] Edward A. Dames:  
+How does one become connected? Well, I guess you just have to work at it.
 
-[01:29:06] Art Bell:  
-It. It it doesn't seem like it's something that you just go and do. It seems like a process.
+[01:29:07] Art Bell:  
+It doesn't seem like it's something that you just go and do. It seems like a process.
 
 [01:29:12] Edward A. Dames:  
 It does. It really does. And it's very effective. I could give you other examples that I've collected over the years, but I think those two serve the purpose well.

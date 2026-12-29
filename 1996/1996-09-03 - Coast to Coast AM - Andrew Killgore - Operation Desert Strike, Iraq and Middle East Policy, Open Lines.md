@@ -272,10 +272,10 @@ And
 In other words, I don't think we will get support from the Arab world. I don't think we will get support from the Muslim world. And hasn't Japan said something?
 
 [00:35:28] Art Bell:  
-Well, they've given us yeah, they've given us little moral support. But we won't. And Canada has as well. But I mean, of the original coalition, there's very, very little left. We're basically, let's face it, doing this on our own. And I, again, Ambassador, we really haven't answered it. And maybe there isn't an answer that we can understand. But specifically, with these missile launches and the moving of the, you know, the no-fly zone, we're squeezing the guy. What are we doing? What's the mission? What are we hoping to accomplish by doing this. You
+Well, they've given us yeah, they've given us little moral support. But we won't. And Canada has as well. But I mean, of the original coalition, there's very, very little left. We're basically, let's face it, doing this on our own. And I, again, Ambassador, we really haven't answered it. And maybe there isn't an answer that we can understand. But specifically, with these missile launches and the moving of the, you know, the no-fly zone, we're squeezing the guy. What are we doing? What's the mission? What are we hoping to accomplish by doing this? I-
 
 [00:36:01] Andrew Killgore:  
-Pose a fascinating riddle there. Really. Incidentally, you've been kind enough to mention my magazine, the Washington Report on Middle East Affairs.
+You pose a fascinating riddle there. Really. Incidentally, you've been kind enough to mention my magazine, the Washington Report on Middle East Affairs.
 
 [00:36:10] Art Bell:  
 Yes, sir.
@@ -647,7 +647,7 @@ Yeah, this is Ambassador Doc Democrat.
 Oh yeah, right.
 
 [01:06:15] Caller 4 (Doc Democrat):  
-I'm surprised you're confused, Doc.
+I'm surprised you're confused, Art.
 
 [01:06:16] Art Bell:  
 Ambassador from the far left.
@@ -2114,13 +2114,13 @@ No, you never know.
 You never know. All right, all right. Well, thanks a lot, and continue the great programming, and I look forward to hearing you on the radio.
 
 [02:32:14] Art Bell:  
-Thank you, my friend, And as I told my earlier caller from Las Vegas, they ran a really cool story on me in the Review-Journal yesterday with pictures and all. So if you get a chance, well,
+Thank you, my friend, And as I told my earlier caller from Las Vegas, they ran a really cool story on me in the Review-Journal yesterday with pictures and all. So if you get a chance-
 
 [02:32:22] Caller 23 (Ryan):  
-I ran into you at the Portac one time. I
+Well, I ran into you up at the Portac one time. I don't know if you remember.
 
-[02:32:24] Art Bell:  
-Don't know if you remember. Oh, indeed. Of course, I remember the Portac.
+[02:32:25] Art Bell:  
+Oh, oh, indeed. Of course, I remember the Portac.
 
 [02:32:29] Caller 23 (Ryan):  
 Yes.

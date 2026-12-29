@@ -1112,19 +1112,16 @@ I walked in, Brad.
 He's probably a fan.
 
 [02:04:30] Art Bell:  
-No, I walked in, and here is this giant crowd. I mean, as we walked into the Vatican, there is this giant crowd, and we turn around and ask somebody, "What's going on?" And they said, "You mean you don't know? The Pope's coming out in five minutes." That's luck. A wild card line. You are on the air with Brad Steiger.
-
-[02:04:49] Caller 4 (Jan):  
-Hi.
-
-[02:04:50] Art Bell:  
-Hello there.
+No, I walked in, and here is this giant crowd. I mean, as we walked into the Vatican, there is this giant crowd, and we turn around and ask somebody, "What's going on?" And they said, "You mean you don't know? The Pope's coming out in five minutes." That's luck. A wild card line. You're on the air with Brad Steiger. Hi. Hello there.
 
 [02:04:51] Caller 4 (Jan):  
+Hello?
+
+[02:04:52] Art Bell:  
 Hello.
 
-[02:04:52] Caller 4 (Jan):  
-Hello. Hi, this is Jan.
+[02:04:53] Caller 4 (Jan):  
+Hi, this is Jan.
 
 [02:04:54] Art Bell:  
 Hi, Jan. Where are you?

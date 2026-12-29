@@ -431,10 +431,10 @@ You wrote two books about your dad, Frank Sinatra: An American-
 Yeah, I got sick of reading all the garbage.
 
 [00:37:21] Art Bell:  
-Frank Sinatra, My Father. Yeah, well, there was a lot of garbage. I mean, to this day, I think most American people think that your dad had lots of old mob connections, mobbed up, that kind of
+Frank Sinatra, My Father. Yeah, well, there was a lot of garbage. I mean, to this day, I think most American people think that your dad had lots of old mob connections, mobbed up, that kind of thing.
 
 [00:37:35] Nancy Sinatra:  
-Thing. Well, a lot of American people are naive. I think that if they would think about it for five minutes, they'd realize that the people who ran the nightclubs in New York were just carryovers from the bootleggers.
+Well, a lot of American people are naive. I think that if they would think about it for five minutes, they'd realize that the people who ran the nightclubs in New York were just carryovers from the bootleggers.
 
 [00:37:51] Art Bell:  
 Yep.

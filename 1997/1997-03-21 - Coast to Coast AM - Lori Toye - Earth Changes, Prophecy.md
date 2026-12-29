@@ -1970,13 +1970,13 @@ Yes, I live in Fort Worth. I'm just in Indiana right now, and I want to say that
 All right, let's deal with this, Lori. A lot of people like that lady have received information that they interpret to be traditionally Christian from God, but it strangely coincides with what you're saying. Just a different named source. How do how do you what do you say about all this? I mean, they lay the New Age label on you. I know.
 
 [02:13:38] Lori Toye:  
-Oh yeah.
+Oh yeah. Oh yeah.
 
 [02:13:39] Art Bell:  
-But is information is just information,
+But is- information is just information, isn't it?
 
 [02:13:43] Lori Toye:  
-Isn't it? Yes, that's the way that I always perceive it. And you have to, in order to deliver the message universally. I guess I've always just known that this message was intended for those who could receive it.
+Yes, that's the way that I always perceive it. And you have to, in order to deliver the message universally. I guess I've always just known that this message was intended for those who could receive it.
 
 [02:13:56] Art Bell:  
 Yeah.

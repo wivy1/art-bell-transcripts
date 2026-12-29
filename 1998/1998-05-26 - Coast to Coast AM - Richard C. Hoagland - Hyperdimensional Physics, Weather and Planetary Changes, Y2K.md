@@ -2231,7 +2231,7 @@ Well, you just joined the party, right?
 Correct.
 
 [02:31:17] Richard C. Hoagland:  
-Well, Richard, we're looking for a handle on how to deal with this, how to get the Republicans and Democrats to look at this national security madness that we have, you know, gone through for the last 50 years when the enemies have gone away. I mean, why did we not know about Pakistan and India? Because we have so much secrecy. The CIA is so compartmentalized that the guys that may have known didn't tell the guys that should have known.
+In other words, if we're looking for a handle on how to deal with this, how to get the Republicans and Democrats to look at this national security madness that we have, you know, gone through for the last 50 years when the enemies have gone away. I mean, why did we not know about Pakistan and India? Because we have so much secrecy. The CIA is so compartmentalized that the guys that may have known didn't tell the guys that should have known.
 
 [02:31:40] Art Bell:  
 Actually, they had the satellite data showing what was going on in India, and the guys who were supposed to interpret it were asleep-literally asleep.

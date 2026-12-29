@@ -1646,7 +1646,13 @@ I've got you.
 You have fractures. You've got magma coming up. You've got seawater. So they're saying, you know, again, folks, you haven't paid attention. You've got to get off of that petroleum thing, but you've gone pretty far. You set yourself up in a very vulnerable position.
 
 [02:16:28] Art Bell:  
-All right, all right. Back to the phones. First-time caller line, you're on the air with Michael Horn. Hello. Hello. Oh, I'm sorry, I didn't hit the button hard enough. Oh, now you're on the air. Hi.
+All right, all right. Back to the phones. First-time caller line, you're on the air with Michael Horn. Hello. Hello. Oh, I'm sorry, I didn't hit the button hard enough.
+
+[02:16:37] Caller 2:  
+Hello.
+
+[02:16:37] Art Bell:  
+Now you're on the air. Hi.
 
 [02:16:38] Caller 2:  
 Hi.
@@ -1973,13 +1979,16 @@ Well, why aren't there more?
 Well, what happened and what was told in there, and when you read the conversations, it goes down conversationally. Meier had problems inside the ship because of some kind of fields that were fogging his film. He did take pictures, and they are on the website, some of them, from one of the ships successfully of two other disks above Switzerland, where he's in the air at about 30,000 feet or whatever it is, 10,000 feet, I don't know. And there's two other craft outside the window of the ship. He has pictures taken in space. He, but again, some of these there's pictures where I can say, okay.
 
 [02:38:12] Art Bell:  
-Well, he could be inside the craft taking a picture of other craft hovering nearby.
+Well, he could be inside the craft taking a picture of other craft hovering nearby, then-
 
 [02:38:18] Michael Horn:  
 How come he couldn't photograph inside?
 
-[02:38:19] Michael Horn:  
-Yes. What what the way they did it is they put the camera from if I'm recalling this correctly up to a screen that was showing the outside and he got some clear shots. There may be in Billy's possession some photos of the interiors that he hasn't released. Maybe they're on.
+[02:38:19] Art Bell:  
+Yes.
+
+[02:38:20] Michael Horn:  
+What- The way they did it is they put the camera from if I'm recalling this correctly up to a screen that was showing the outside and he got some clear shots. There may be in Billy's possession some photos of the interiors that he hasn't released. Maybe they're on.
 
 [02:38:39] Art Bell:  
 You're about to go see Billy, right?

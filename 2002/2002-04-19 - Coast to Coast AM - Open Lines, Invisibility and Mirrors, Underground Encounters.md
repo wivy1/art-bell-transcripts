@@ -2214,10 +2214,16 @@ I think it all has to do with intent. That's pretty much sums up the mirror expe
 You've called forth things into the mirror.
 
 [02:20:27] Caller 26:  
-Yes, when I needed help with
+Yes, when I needed help
+
+[02:20:28] Art Bell:  
+Uh-huh.
+
+[02:20:29] Caller 26:  
+With something.
 
 [02:20:29] Art Bell:  
-Something. Yes.
+Yes.
 
 [02:20:30] Caller 26:  
 I was assuming at one point that maybe these were guardians of the past and the future. So when I had a major problem that I couldn't deal with, I would stand in front of the mirror and present the problem.

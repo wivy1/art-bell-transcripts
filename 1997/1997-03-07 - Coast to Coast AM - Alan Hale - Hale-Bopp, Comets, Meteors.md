@@ -1102,10 +1102,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am, and my guest is the co-discoverer of Hale-Bopp. He is Dr. Alan Hale, and we're about to get the telephone lines open. So if you have a question about Hale-Bopp, and believe me, folks, it is a very non-trivial event in our morning sky right now. Soon coming to an evening sky near you, it really is amazing. This is something you've got to see. After my show this morning, it's Saturday morning. A lot of you can stay awake. Do yourself, do me, do yourself a favor, and get out there and take a look at this comet. And we will describe, which we haven't done yet, really, how to find it here in a moment for you. And then we'll open the lines. And so, any questions you have for Dr. Hale, come now. Back now, as promised, to Dr. Alan Hale, and he's with us from New Mexico, generally pretty good viewing country for Hale-Bopp. And it occurred to me, Dr. The one thing I haven't asked you yet is a good layman's explanation for everybody out there of how to go find Hale-Bopp in the morning.
 
 [01:21:01] Alan Hale:  
-Okay, that's actually pretty easy. What you do is, around 4:30 or 5 o'clock in the morning, let's pick 4:30, good round even time. Go out, look in the northeast, somewhat above the horizon to northeast, and you don't have to do anything else. You will see it. It is the brightest, just about the brightest object in the entire sky right now. I think Mars may be brighter, and Jupiter's brighter. And that's about it.
+Okay, that's actually pretty easy. What you do is, around 4:30 or 5 o'clock in the morning, let's pick 4:30, good round even time. Go out, look in the northeast, somewhat above the horizon to northeast, and you don't have to do anything else. You will see it. It is the brightest, just about the brightest object in the entire sky right now. I think Mars may be brighter, and Jupiter's brighter. And that's about it. And you can't-
 
 [01:21:26] Art Bell:  
-Otherwise, you cannot miss it.
+Otherwise, it's, it-
+
+[01:21:27] Alan Hale:  
+You cannot miss it.
 
 [01:21:28] Art Bell:  
 That's right. It is a very serious item. How do you think that the present brightness in the morning sky will compare to the best moment in the evening sky when it moves?
@@ -2545,13 +2548,25 @@ Yeah, I think that that that very very well may prove to be interesting, to say 
 Well, maybe you'd be surprised. I mean, maybe you're expecting reversals to show deception, right?
 
 [02:35:03] Caller 19:  
-Well, there's not not at all. No, not at all. It's just that there seem to be a few things that he
+Well, there's a- not at all. No, not at all. It's just that there seem to be a few things that, um-
+
+[02:35:09] Art Bell:  
+Yes.
 
 [02:35:10] Caller 19:  
-Seemed kind of reluctant reluctant to totally give information on, which I'm not saying he's trying to be deceptive, but
+He seemed kind of reluctant to totally give information on,
+
+[02:35:13] Art Bell:  
+Uh-huh.
+
+[02:35:14] Caller 19:  
+Which I'm not saying he's trying to be deceptive,
+
+[02:35:15] Art Bell:  
+Uh-huh.
 
 [02:35:16] Caller 19:  
-Such as like the South Pacific location,
+But such as like the South Pacific location,
 
 [02:35:19] Art Bell:  
 Yes,

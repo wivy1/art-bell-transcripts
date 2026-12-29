@@ -2873,19 +2873,19 @@ That's right.
 And I was just thinking about something earlier tonight. Remember when the signs is when all the fish started dying and showing up on the shores? And you know what happened in Europe? The Danube, the rivers leading into it.
 
 [02:56:16] Art Bell:  
-I sure do. The
+I sure do.
 
 [02:56:17] Caller 8 (Missing Learjet Tim):  
-Fish destruction.
+The fish destruction?
 
 [02:56:18] Art Bell:  
-I know. Did
+I know.
 
-[02:56:18] Caller 8 (Missing Learjet Tim):  
-Anybody mention this or even thought of
+[02:56:19] Caller 8 (Missing Learjet Tim):  
+Has anybody mentioned this or even thought of that?
 
-[02:56:21] Art Bell:  
-That? You know what? It's far beyond that. It's cyanide, but now it's heavy metal, and they say the heavy metal released is actually in the long run far more dangerous. The rivers could have been brought back. The cyanide would have eventually dissipated, but the metals will keep it dead, down to the microbial level, for actually years and years and years. They have no idea, perhaps even permanently, from our point of view as mortals. Can you imagine killing that?
+[02:56:22] Art Bell:  
+You know what? It's far beyond that. It's cyanide, but now it's heavy metal, and they say the heavy metal released is actually in the long run far more dangerous. The rivers could have been brought back. The cyanide would have eventually dissipated, but the metals will keep it dead, down to the microbial level, for actually years and years and years. They have no idea, perhaps even permanently, from our point of view as mortals. Can you imagine killing that?
 
 [02:56:52] Caller 8 (Missing Learjet Tim):  
 That's that's never happened before. I don't think to that level, anyways.

@@ -1562,16 +1562,16 @@ Yeah, I would agree with that assessment.
 Uh huh. So in another 10 years, all our appliances are going to be
 
 [01:57:32] Kevin Mitnick:  
-Have IP addresses.
+Have IP addresses. Won't that be scary?
 
-[01:57:33] Art Bell:  
-Won't that be scary?
+[01:57:34] Art Bell:  
+Well, yeah. Your refrigerator will have an IP ad-
 
-[01:57:34] Kevin Mitnick:  
-Well, yeah, your refrigerator will have a pacemaker. Might have an IP address connected to the internet. So your doctor could monitor it, but you know, God forbid, some hacker would somehow be able to control it.
+[01:57:36] Kevin Mitnick:  
+Your pacemaker might have an IP address connected to the internet, so your doctor could monitor it, but you know, God forbid, some hacker would somehow be able to control it.
 
 [01:57:44] Art Bell:  
-Good lord! So your heart is on the internet.
+Oh, good lord! So your heart is on the internet.
 
 [01:57:48] Kevin Mitnick:  
 I'm just kidding, Art. I don't think we're going to go that far, but you know, it's a thought.

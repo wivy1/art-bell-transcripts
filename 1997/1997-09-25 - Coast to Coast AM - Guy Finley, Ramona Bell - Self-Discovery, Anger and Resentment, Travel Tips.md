@@ -2205,7 +2205,19 @@ That knocked you off the air.
 Yes.
 
 [02:49:29] Caller 15 (John):  
-Do you think there's any possibility that someone may try to get you off the air? Like, what types of possibilities would there be? Well, I don't know. I don't. I don't know any of the radio. You know, any radio regulations and all that. Know what I'm talking about? No. Well, if someone were to try to get you off the air,
+Do you think there's any possibility that someone may try to get you off the air? Like, what types of possibilities would there be?
+
+[02:49:42] Art Bell:  
+Um, well, I don't know.
+
+[02:49:44] Caller 15 (John):  
+I don't- um, I don't know any of the radio, you know, any radio regulations and all that. Know what I'm talking about?
+
+[02:49:54] Art Bell:  
+No.
+
+[02:49:57] Caller 15 (John):  
+Well, if someone were to try to get you off the air,
 
 [02:50:01] Art Bell:  
 Yes.

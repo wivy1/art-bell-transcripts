@@ -188,7 +188,10 @@ No, it's not. It's- we found a very obvious difference between how people felt t
 They thought one out of four would freak out.
 
 [00:10:22] Colm Kelleher:  
-That's right. But when asked about themselves,
+That's right.
+
+[00:10:22] Art Bell:  
+But when asked about themselves?
 
 [00:10:25] Colm Kelleher:  
 38%, actually 32%, said they would be fully prepared to handle it. 17% said they would have to rethink their place in the universe, and 16% said they would be seriously shaken. So, but yeah, they said that 20- one out of four, 25% thought that most other people would totally freak out and panic. But if you look at the figures of what they thought other people would do, 87% thought that other people would be very concerned or act very strangely or act irrationally. In other words, only 13% thought that other people would handle it in a rational manner, versus 32% who thought that they themselves would handle it in a rational manner. That's a major disconnect.

@@ -2663,14 +2663,14 @@ They're trying to take everything away from us to defend ourselves.
 [03:04:30] Art Bell:  
 In the state of Washington, as you know, you can get a permit to carry a concealed weapon.
 
-[03:04:36] Robert Raith:  
-Yes, you can.
+[03:04:36] Jonathan Reed:  
+Well, I know.
 
-[03:04:37] Robert Raith:  
-This is one of the last bastions of some monicum of
+[03:04:36] Robert Raith:  
+Yes, you can. This is one of the last bastions of some monicum of self-protection.
 
 [03:04:41] Art Bell:  
-Self-protection. Yeah, out west here we have several states, mine included, where you can do that. And
+Yeah, out west here we have several states, mine included, where you can do that. And
 
 [03:04:46] Jonathan Reed:  
 Let's put it this way: I never used to like the idea of weapons. I now feel it's a necessary tool.

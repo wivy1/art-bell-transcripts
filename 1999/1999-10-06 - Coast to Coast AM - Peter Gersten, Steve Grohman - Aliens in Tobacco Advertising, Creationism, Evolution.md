@@ -3014,10 +3014,16 @@ Hi.
 Hi.
 
 [02:38:12] Caller 16:  
-Okay, so there are a couple of other things that I wanted to pick your brain about. Okay. Yeah, I know you're a movie buff.
+Okay, so there are a couple of other things that I wanted to pick your brain about.
+
+[02:38:15] Art Bell:  
+Okay.
+
+[02:38:15] Caller 16:  
+Like- Yeah, I know you're a movie buff, and-
 
 [02:38:17] Art Bell:  
-I am. Yeah.
+I am, yeah.
 
 [02:38:18] Caller 16:  
 And I know that you also keep up on world events. So I have heard that in June, I think it was in June, that a group of French astronomers found something that really concerned them, and they were getting ready to go public with it. And in July, they were all killed in some kind of a freak tram accident while they were on their way to their observatory. Have you heard anything about that?

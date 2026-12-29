@@ -214,13 +214,13 @@ I've been giving a lot of thought to this Freemen issue for several days. I don'
 Huh. Deputize them, maybe.
 
 [00:31:24] Caller 4 (Dale):  
-Well, I don't know if you'd have to do anything. You'd have to completely
+Well, I don't know if you'd have to do anything. You'd have to completely isolate it-
 
 [00:31:27] Art Bell:  
-Isolate. No, no, no. I don't think. I follow what you're saying, but I don't think that you could do that simply from the sense that that would be the federal government yielding its proper authority. I would
+No, no, no. I don't think- I follow what you're saying, but I don't think that you could do that simply from the sense that that would be the federal government yielding its proper authority.
 
 [00:31:41] Caller 4 (Dale):  
-Agree with that. I guess I should have prefaced it by saying I don't think it's feasible, but it would certainly solve the issue of. I'm more concerned about martial law than I am a bunch of militia issues. I don't want it to escalate to that, and one way to do it would be to simply short circuit that from happening.
+I would agree with that. I guess I should have prefaced it by saying I don't think it's feasible, but it would certainly solve the issue of. I'm more concerned about martial law than I am a bunch of militia issues. I don't want it to escalate to that, and one way to do it would be to simply short circuit that from happening.
 
 [00:31:59] Art Bell:  
 Well, it's an idea. I would think you could barely get away with it, even if you deputized the people. I just, but I appreciate the suggestion, and I understand why you made it, but I don't think that they would go for it. No, it's going to have to be legitimate law enforcement, and I don't think the government and the law enforcement agencies, even the state agencies, can, in effect, give away their power for the sake of political expediency. First-time caller line, you're on the air.
@@ -1399,10 +1399,10 @@ I don't know that that is true. They seem to be trying to suggest they are sover
 Okay. Well, if that is the case, I have a suggestion for them.
 
 [01:32:38] Art Bell:  
-They'd probably say we are citizens of the many states or various states or something. I
+They'd probably say we are citizens of the many states or various states or something. I don't know.
 
-[01:32:43] Caller 23 (Matt):  
-Don't know. Well, if they want to get, if they want to, all they have to do is pick a country, any country in the world, and I will personally buy them the airline tickets. If they don't want to be in this country anymore, then there's no reason why they should be here.
+[01:32:44] Caller 23 (Matt):  
+Well, if they want to get, if they want to, all they have to do is pick a country, any country in the world, and I will personally buy them the airline tickets. If they don't want to be in this country anymore, then there's no reason why they should be here.
 
 [01:32:56] Art Bell:  
 Well, I would think an offer like that would be something you could do after they have been apprehended, the charges have been cleared. They've served their time, or been set free, or whatever. Then that would be appropriate. Right now, they're in violation of the law. They're charged with crimes, and they need to come out and face that one. You know, they'll have plenty of publicity. We all know it. So they need to come out and clear that, and then they can go anywhere they want to.

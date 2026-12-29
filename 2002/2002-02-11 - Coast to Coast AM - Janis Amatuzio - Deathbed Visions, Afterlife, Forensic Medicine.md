@@ -1217,13 +1217,25 @@ Yes, you bet.
 All right. Well, the switchboard, as they say, is all lit. So let's see what we've got. West of the Rockies, you're on the air with Dr. Janis Amatuzio. Hi.
 
 [02:02:56] Caller 7:  
-Good morning, Art and Dr. Janis. First thing, could I get the last name spelling of Janis's name, Doctor?
+Good morning, Art and Dr. Janis. First thing, could I get the last name spelling of Janis's name?
 
 [02:03:01] Art Bell:  
-Go ahead.
+Doctor? Go ahead.
 
 [02:03:02] Janis Amatuzio:  
-Yes, it's A-M-A-T-U-Z-I-O. Okay. Common Italian spelling.
+Yes, it's A-M-A.
+
+[02:03:04] Caller 7:  
+Mm-hmm.
+
+[02:03:05] Janis Amatuzio:  
+T-U-Z-I-O.
+
+[02:03:07] Caller 7:  
+Okay.
+
+[02:03:08] Janis Amatuzio:  
+Common Italian spelling.
 
 [02:03:10] Caller 7:  
 That's great. One you won't forget. Let me begin first. I'm up here in Seattle, and I actually lived a few blocks from the King County Morgue when it was located at Queen Anne Hill in Seattle.

@@ -3822,22 +3822,34 @@ I don't know that this is a rather free society.
 The only way you achieve real balance is true communism.
 
 [03:08:40] Caller 55:  
-I just think that, of course, my problem is what's happening to the poor in this country. It hasn't happened yet, but what seems like it's going to be happening in two years, and what
+I just think that, of course, my problem is what's happening to the poor in this country. It hasn't happened yet, but what seems like it's going to be happening in two years, and what-
 
 [03:08:51] Art Bell:  
-Do you do? You believe in communism?
+Do you be- do you believe in communism?
 
 [03:08:55] Caller 55:  
 No, I believe in democracy.
 
 [03:08:57] Art Bell:  
-You do.
+You do?
 
-[03:08:58] Caller 55:  
-Well,
+[03:08:57] Caller 55:  
+I believe in democracy, and like-
 
 [03:08:58] Art Bell:  
-Then you got then Then, if you believe, actually, it's a republic, a representative democracy, is what we've got.
+Well, then, you got- then if you believe-
+
+[03:09:00] Caller 55:  
+Like the fif-
+
+[03:09:01] Art Bell:  
+Actually, it's a republic, a representative democracy-
+
+[03:09:04] Caller 55:  
+Uh-huh. And I-
+
+[03:09:05] Art Bell:  
+Is what we've got.
 
 [03:09:06] Caller 55:  
 And more and more, you know, more equal rights for more people. Something to work on constantly, make it better, evolve it.

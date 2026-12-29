@@ -1491,14 +1491,20 @@ I don't know about that.
 [01:22:38] Caller 2 (Chuck):  
 Well, these mammoths, these mammoths were here yesterday. I mean, it was such a short period of time ago.
 
+[01:22:44] Art Bell:  
+Well-
+
 [01:22:44] Caller 2 (Chuck):  
-Well, there are legends of them. It's just-
+There are legends of them. They were- it's just like-
 
 [01:22:46] Art Bell:  
-They were fine yesterday.
+Define yesterday.
 
-[01:22:48] Art Bell:  
-Well, in years.
+[01:22:48] Caller 2 (Chuck):  
+Well, the- you know-
+
+[01:22:49] Art Bell:  
+In years.
 
 [01:22:49] Caller 2 (Chuck):  
 Well, the paleontologists say 20,000 years.

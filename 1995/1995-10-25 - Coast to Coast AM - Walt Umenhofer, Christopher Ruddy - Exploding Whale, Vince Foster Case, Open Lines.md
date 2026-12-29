@@ -505,13 +505,16 @@ Yeah, they should have
 East of the Rockies, you're on the air with Walt Umenhofer. Hi,
 
 [00:34:34] Caller 5:  
-Hey Art, how you doing, Walt?
+Hey, Art, how you doing? Walt?
+
+[00:34:35] Art Bell:  
+Okay.
 
 [00:34:36] Walt Umenhofer:  
-Good, Walt.
+Good.
 
-[00:34:36] Caller 5:  
-Now, what about these environmentals? Are all these guys going crazy because someone blew up a whale?
+[00:34:37] Caller 5:  
+Walt, now, what about these environmentals? Are all these guys going crazy because someone blew up a whale?
 
 [00:34:41] Walt Umenhofer:  
 Well, they would now, believe me. Biologists and everybody, and they weren't screaming holy. That was back in the days when, back in the good old days. Let's put it that way. Today, they would probably scream bloody murder.
@@ -718,7 +721,13 @@ In the interview, he seemed very confident. Very confident.
 Yes.
 
 [00:41:03] Art Bell:  
-Now, did you? You must have seen that interview, actually going on. Yeah. Yeah. Oh, you did. So there, there he was. Yeah, he looked pretty proud. And his only attitude after all of this was over, reflectively, was that he had not used enough dynamite?
+Now, did you- You must have seen that interview actually going on.
+
+[00:41:07] Walt Umenhofer:  
+Yeah. Yeah.
+
+[00:41:08] Art Bell:  
+Oh, you did. So there, there he was. Yeah, he looked pretty proud. And his only attitude after all of this was over, reflectively, was that he had not used enough dynamite?
 
 [00:41:20] Walt Umenhofer:  
 That's that's I that's what he told the guy from Sports Illustrated.

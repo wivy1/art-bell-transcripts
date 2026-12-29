@@ -206,7 +206,13 @@ In email, I'm `artbell@mindspring.com`.
 Okay.
 
 [00:31:44] Art Bell:  
-All right. Art Bell, A-R-T-B-E-L, at `mindspring.com`. Send them to me, and I will put them on the website with your permission, and we shall judge what you have done.
+All right. Art Bell,
+
+[00:31:45] Caller 4:  
+All right.
+
+[00:31:45] Art Bell:  
+A-R-T-B-E-L, at `mindspring.com`. Send them to me, and I will put them on the website with your permission, and we shall judge what you have done.
 
 [00:31:52] Caller 4:  
 Yeah, most definitely. I've been trying to get a hold of you to get that, you know, to see if you'd like me to send them to you because I mean, you know, I'd like someone to analyze them that knows what they're doing.
@@ -296,7 +302,13 @@ I said who is behind blowing up those buildings? In your opinion?
 Well, I follow. I follow what the FBI has informed me on.
 
 [00:34:31] Art Bell:  
-Oh, you're a living contradiction because you just said you don't believe.
+Oh, then you're-
+
+[00:34:31] Caller 5:  
+They say that they-
+
+[00:34:32] Art Bell:  
+You're a living contradiction because you just said you don't believe what the FBI-
 
 [00:34:36] Caller 5:  
 I'm saying that you won't pay attention to what the FBI is saying on behalf of America.

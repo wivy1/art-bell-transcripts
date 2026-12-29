@@ -1231,13 +1231,25 @@ Oh, do you have a
 Do you have anything you want to write to me? You can write to me at `eddames@tiki.net`. T-I-K-I dot net.
 
 [02:23:03] Caller 8 (Terry):  
-T-I-K-I. Yeah. `tiki.net`. Yeah.
+T-I-K-I.
+
+[02:23:04] Ed Dames:  
+Yeah.
 
 [02:23:05] Art Bell:  
-Tiki dot net. Okay,
+Tiki.
 
-[02:23:07] Caller 8 (Terry):  
-And that's. Do you have a website too?
+[02:23:05] Ed Dames:  
+Tiki, like a tiki doll.
+
+[02:23:05] Caller 8 (Terry):  
+Yeah, dot net.
+
+[02:23:06] Art Bell:  
+Yeah, tiki dot net.
+
+[02:23:08] Caller 8 (Terry):  
+Okay, and that's- Do you have a website too?
 
 [02:23:12] Ed Dames:  
 Yes. It's `psitech.net`. P-S-I-T-E-C-H. P, P as in Paul.

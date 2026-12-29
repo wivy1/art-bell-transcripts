@@ -3253,16 +3253,28 @@ Yes.
 All right. What do you have to offer? I mean, above and beyond what's already been offered by others that have preceded you.
 
 [02:22:44] Caller 23:  
-I caused the.
+I caused, um, the-
 
 [02:22:51] Art Bell:  
 Yes. Yes.
 
+[02:22:52] Caller 23:  
+Um.
+
+[02:22:53] Art Bell:  
+The-
+
 [02:22:54] Caller 23:  
-The Taiwan Republic to become part of China to avoid World War III, and you sold out politics.
+Taiwan Republic to become part of China to avoid World War III, and-
+
+[02:23:02] Art Bell:  
+You sold out-
+
+[02:23:03] Caller 23:  
+The voodoo politics.
 
 [02:23:04] Art Bell:  
-Sold out Taiwan?
+You sold out Taiwan?
 
 [02:23:07] Caller 23:  
 Yeah, to avoid World War III because China was planning an attack.
@@ -3892,7 +3904,13 @@ Kosher meat drains the blood.
 Yes, that's part of the thing. They salt it, and they take all of these.
 
 [02:44:20] Art Bell:  
-Oh, I see. In the slaughter of the. Yes. Okay, I thought you meant of the people who eat the kosher meat.
+Oh, oh, I see. I- in the slaughter of the- I-
+
+[02:44:22] Caller 28 (Esther):  
+Yes.
+
+[02:44:23] Art Bell:  
+Gotcha. Okay, I thought you meant of the people who eat the kosher meat.
 
 [02:44:27] Caller 28 (Esther):  
 No, no, no, no, no. So that might be another solution. Also, I have a joke.

@@ -1571,10 +1571,22 @@ Yeah, one way or another, definitely.
 Yeah, and that definitely required an armed force.
 
 [02:36:04] John Zerzan:  
-And there's just more and more of this. It never goes away. It's just the renewal of this all the time. He just what he cycle. You can have how many rivers of blood or oceans of blood need to be spilled before we figure out the logic that keeps creating
+And there's just more and more of this. It never goes away. It's just the renewal of this all the time. He just what he cycle. You can have-
 
-[02:36:18] Art Bell:  
-This? What logic, though, John? Hitler just wasn't. Civilization. Hitler wasn't responding to love.
+[02:36:11] Art Bell:  
+He- but John, he-
+
+[02:36:11] John Zerzan:  
+How many rivers of blood or oceans of blood need to be spilled before we figure out the logic that keeps creating this?
+
+[02:36:19] Art Bell:  
+What logic, though, John? Hitler just wasn't-
+
+[02:36:21] John Zerzan:  
+Civilization.
+
+[02:36:21] Art Bell:  
+Hitler wasn't responding to love.
 
 [02:36:25] John Zerzan:  
 Certainly not. I'm not saying that love, in some abstract way, is enough to stop this system.

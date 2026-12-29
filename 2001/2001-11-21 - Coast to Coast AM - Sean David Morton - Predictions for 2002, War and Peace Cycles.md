@@ -392,10 +392,10 @@ Pahrump Valley Boulevard.
 Pahrump Valley Boulevard and 372.
 
 [00:25:14] Caller 5 (Brian):  
-Yeah, Pahrump Valley Boulevard. Okay, yeah.
+Yeah, Pahrump Valley Boule- Okay, yeah.
 
 [00:25:16] Art Bell:  
-Are you in favor of or opposed to that?
+Are you in favor of opposed- or opposed to that?
 
 [00:25:19] Caller 5 (Brian):  
 Well, I would have to say that I'm opposed to it.

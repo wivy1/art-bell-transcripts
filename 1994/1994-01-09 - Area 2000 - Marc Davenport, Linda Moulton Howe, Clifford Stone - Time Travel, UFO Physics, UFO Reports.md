@@ -354,10 +354,10 @@ Yes, we saw some astounding videotape for a couple of hours last evening that th
 Does anybody in Gulf Breeze have any good reason for why Gulf Breeze, as opposed to anywhere else?
 
 [00:30:45] Marc Davenport:  
-Well, it's all speculation, of course. People have speculated many different reasons. One of the reasons why they appear to be is the
+Well, it's all speculation, of course. People have speculated many different reasons. One of the reasons why they appear to be here is there's a fellow here named Ed Walters [unclear].
 
 [00:31:15] Marc Davenport:  
-Another one that just came up three weeks ago, since I have had the opportunity to read. It appears that Ed sees these more often than other people, and sometimes they seem to appear out of nowhere when he happens to be there.
+Another one that just came up about three weeks ago, since I have had the opportunity to read. It appears that Ed sees these more often than other people, and sometimes they seem to appear out of nowhere when he happens to be there.
 
 [00:31:30] Art Bell:  
 There's been a lot of controversy surrounding him.

@@ -304,16 +304,13 @@ Ah yes, yes, we have. We've been involved in that with several groups of scienti
 Really.
 
 [00:15:20] Beverly Jaegers:  
-Yes. The squad doesn't do just crime. We have to have other things to balance. So we do some of that kind of stuff, and for relaxation, I do Wall Street.
+Yes. The squad doesn't do just crime. We have to have other things to balance. So we do some of that kind of stuff, and for relaxation, I do Wall Street. So, we'll get into-
 
 [00:15:35] Art Bell:  
-So. For relaxation, you do Wall Street.
+For relaxation, you do Wall Street?
 
 [00:15:37] Beverly Jaegers:  
-Get into more of that as we go here, but.
-
-[00:15:39] Beverly Jaegers:  
-What can you do?
+Get into more of that as we go here, but what can you do?
 
 [00:15:42] Art Bell:  
 Well, you just told me one. Now let me stop you right there. Every psychic, everybody that we've had on the show, that's always been one of the questions from the audience. Well, if that person really knows what's going on, then why aren't they using it to their advantage? Why aren't they predicting what'll occur in Wall Street and investing with their gleaned knowledge and making money?
@@ -1996,13 +1993,13 @@ Yeah. If people would like to contact you by email, is there a way they can do t
 Yeah, it's on the website.
 
 [01:47:32] Art Bell:  
-Yeah, but not everybody has a computer. See, I'm trying to. No, I
+Yeah, but not everybody has a computer. See, I'm trying to-
 
 [01:47:35] Beverly Jaegers:  
-Got you. I got you. Yes, they can contact me at U.S. Psi Squad Department A, Post Office Box Two Nine Three Nine Six, St. Louis,
+No, I got you. I got you. Yes, they can contact me at U.S. Psi, P S I, Squad, Department A, Post Office Box Two Nine Three Nine Six, St. Louis, Missouri Six Three One Two Six.
 
 [01:47:56] Art Bell:  
-Missouri Six Three One Two Six. All right. We should always do that twice. Beverly Jaegers. That's by the way, folks. J A E G E R S, United States PSI Squad, and it's PO Box two nine three nine six in St. Louis, zip code six three one two six.
+All right. We should always do that twice. Beverly Jaegers. That's by the way, folks. J A E G E R S, United States PSI Squad, and it's PO Box two nine three nine six in St. Louis, zip code six three one two six.
 
 [01:48:17] Beverly Jaegers:  
 Yeah, we don't have a telephone service.
@@ -2585,11 +2582,11 @@ Yes.
 [02:12:35] Caller 13 (John):  
 I was surprised nobody asked her one of the most obvious questions. It was in front, in the foremost of my mind.
 
-[02:12:42] Caller 13 (John):  
-And that who killed
+[02:12:42] Art Bell:  
+And that would be?
 
 [02:12:43] Caller 13 (John):  
-JonBenét Ramsey?
+Who killed JonBenét Ramsey?
 
 [02:12:46] Art Bell:  
 Well, okay. Again, unless every time we have somebody on who is a remote viewer, and that's what Beverly is-a sensitive and intuitive, a remote viewer. If you must, a psychic. I don't know. They're just words. People call up and say, ask about this specific thing or that specific thing. These are projects that take, you know, a whole team to do, as I'm sure you've heard from other remote viewers. So it might have been a project that she took on. Who knows? Or perhaps because of your call, she will. But we tried not to ask about specifics like that. East of the Rockies, you're on air. Hi.

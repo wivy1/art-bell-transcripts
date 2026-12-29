@@ -811,16 +811,22 @@ How are you doing, Art?
 I'm doing fine.
 
 [00:58:00] Caller 8 (Gazuki):  
-Ah, I've been classified as being a weird guy. I'll go by the name Gazuki. Gazuki.
+Ah, I've been classified as being a weird guy. I'll go by the name Gazuki.
+
+[00:58:06] Art Bell:  
+Gazuki?
+
+[00:58:07] Caller 8 (Gazuki):  
+Gazuki.
 
 [00:58:07] Art Bell:  
 Gazuki.
 
 [00:58:09] Caller 8 (Gazuki):  
-Gazuki. Why?
+I have-
 
 [00:58:10] Art Bell:  
-Why? And in what way are you weird?
+Why are- Why, and in what way are you weird?
 
 [00:58:12] Caller 8 (Gazuki):  
 Well, I come up with all kinds of strange ideas. One of them is a parasail city, supported by several mile wide, a few miles long parasails that would support an ultralight city.
@@ -3220,10 +3226,10 @@ So you induce in them,
 You bet,
 
 [02:31:29] Art Bell:  
-A feeling that you are really, really going fast, and they need to get out of your
+A feeling that you are really, really going fast, and they need to get out of your way.
 
-[02:31:33] Caller 26:  
-Way. Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late '70s and early '80s, there was eight shootings on the four hundred five.
+[02:31:32] Caller 26:  
+Absolutely. And the thing is, I stopped doing this, and these your L.A. listeners will be able to verify this. For the last four or five years, I lived in Los Angeles, which is in the late '70s and early '80s, there was eight shootings on the four hundred five.
 
 [02:31:51] Art Bell:  
 You don't think you were responsible, do you?
@@ -3439,25 +3445,49 @@ Hi, Art. How are you?
 Okay.
 
 [02:40:48] Caller 28:  
-And welcome home. Thank you. Well, my weird story isn't really weird.
+And welcome home.
+
+[02:40:49] Art Bell:  
+Thank you.
+
+[02:40:50] Caller 28:  
+Well, my weird story isn't really weird.
 
 [02:40:53] Art Bell:  
 Well, then it doesn't qualify.
 
 [02:40:55] Caller 28:  
-Oh no! But to me, I mean, I entertain past musical composers and writers in a non-commercial image. Huh? And they give me ideas.
+Oh no! But to me, I mean, I entertain past musical composers and writers in a non-commercial limousine.
+
+[02:41:08] Art Bell:  
+Huh?
+
+[02:41:08] Caller 28:  
+And they give me ideas.
 
 [02:41:10] Art Bell:  
-You mean like guys who have died? Yes. Oh, that's weird.
+You mean like guys who have died?
+
+[02:41:13] Caller 28:  
+Yes.
+
+[02:41:14] Art Bell:  
+Oh, that's weird.
 
 [02:41:16] Caller 28:  
 Yes, and they give me ideas.
 
 [02:41:18] Art Bell:  
-You mean like the big famous ones, like Beethoven?
+You mean like the big famous ones, like Beethoven and-
 
 [02:41:21] Caller 28:  
-Well, right now I'm with Marty Robbins. Marty Robbins. I don't know, you're kind of young, but he was.
+Well, right now I'm with Marty Robbins. I don't know if you remember him.
+
+[02:41:23] Art Bell:  
+Marty Robbins.
+
+[02:41:24] Caller 28:  
+I don't know, you're kind of young, but he was-
 
 [02:41:27] Art Bell:  
 Oh, I remember Marty Robbins.

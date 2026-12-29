@@ -704,7 +704,7 @@ Yes, sir.
 Tell me, did they train you in journalism at all for the job?
 
 [00:52:36] Stanislav Lunev:  
-Yes, yes, I had special training. In about one year, it was in the end of 70s, because before I wasn't linked with journalism and corresponding job. Absolutely nothing can do. So I need to have special training, and I used several months in Moscow when I had this some kind of experience in writing articles and stories for newspapers, magazines. Because before my life I wasn't connected absolutely with this writing process. I was regular military officer, group platoon company commander, and was recruited to the my graduation from military law school in military political academy in Moscow,
+Yes, yes, I had special training. In about one year, it was in the end of 70s, because before I wasn't linked with journalism and corresponding job. Absolutely nothing can do. So I need to have special training, and I used several months in Moscow when I had this some kind of experience in writing articles and stories for newspapers, magazines. Because before my life I wasn't connected absolutely with this writing process. I was regular military officer, group platoon company commander, and was recruited to the GRU after my graduation from military law school in military political academy in Moscow,
 
 [00:53:32] Art Bell:  
 There are rumors here in America that at some place in Russia they have built a typical American town, a place where people train. Is that true?

@@ -65,16 +65,28 @@ Ah, hopefully it does.
 Nobody gets hurt.
 
 [00:24:34] Art Bell:  
-Right. Thank you very much. Well, a lot of times people end up in the county pokey up there, and they've got to be bailed out. I wish Norio luck, but and if it's a peaceful thing that goes around the perimeter, there's not going to be any problem. If there are hundreds or thousands of people up there that are hell bent on going in to see the ETs, then there is going to be a problem. West of the Rockies, you're on the air. Hi.
+Right. Thank you very much. Well, a lot of times people end up in the county pokey up there, and they've got to be bailed out. I wish Norio luck, but and if it's a peaceful thing that goes around the perimeter, there's not going to be any problem. If there are hundreds or thousands of people up there that are hell bent on going in to see the ETs, then there is going to be a problem. West of the Rockies, you're on the air. Hi. Hello?
 
 [00:25:04] Caller 2 (Jeff):  
-Hello. Yes, hello. Hi, this is Jeff in Washington. I'd like to say, you know, I'm 14 and I love your show.
+Hi, Art.
+
+[00:25:04] Art Bell:  
+Yes, hello.
+
+[00:25:05] Caller 2 (Jeff):  
+Hi, this is Jeff in Washington. I'd like to say, you know, I'm 14 and I love your show.
 
 [00:25:10] Art Bell:  
 Oh well, thank you.
 
 [00:25:10] Caller 2 (Jeff):  
-I'd like to say, to my friend. Jeff. Yeah.
+I'd like to say, to my friend-
+
+[00:25:13] Art Bell:  
+Jeff?
+
+[00:25:13] Caller 2 (Jeff):  
+Yeah?
 
 [00:25:14] Art Bell:  
 Turn your radio off.

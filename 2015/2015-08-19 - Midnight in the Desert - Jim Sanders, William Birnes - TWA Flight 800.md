@@ -542,19 +542,34 @@ He doesn't do it.
 Right. Jim, so they wanted the name of the person. Somebody did give you that, or gave it to your wife. Is that right?
 
 [00:46:17] Jim Sanders:  
-No. Well, my wife knew who it was because she introduced me to him. He was a 747 pilot, and she was a instructor for TWA and a flight attendant as well. And because of that thin line right there, when I went face to face with the government, along with my attorney at that time, Jeff Schranger, and told them we're not giving you anything, and they go, okay, tough guy, we're gonna indict, we're gonna target.
+No. Well, my wife knew who it was because she introduced me to him. He was a 747 pilot, and she was a instructor for TWA and a flight attendant as well. And because of that thin line right there, when I went face to face with the government, along with my attorney at that time, Jeff Schranger, and told them we're not giving you anything, and they go, okay, tough guy, we're gonna indict- we're gonna target your wife.
 
 [00:46:44] Art Bell:  
-Okay, I got they came after you. I got that they well, okay, even threatened your family. But you did in fact receive this red residue. It came to be in your possession. That's all I'm asking right now. Is that
+Okay, I got they came after you. I got that they well, okay, even threatened your family. But you did in fact receive this red residue. It came to be in your possession.
 
-[00:46:57] Jim Sanders:  
-Sense of their criminal activity? Correct.
+[00:46:54] Jim Sanders:  
+Right.
+
+[00:46:56] Art Bell:  
+That's all I'm asking right now.
+
+[00:46:56] Jim Sanders:  
+Right. Well, it is evidence of their criminal activity.
+
+[00:46:57] Art Bell:  
+Is that- Is it-
+
+[00:46:59] Jim Sanders:  
+Correct.
 
 [00:47:00] Art Bell:  
 That is accurate, right?
 
 [00:47:01] Jim Sanders:  
 That's accurate.
+
+[00:47:02] William Birnes:  
+Yes.
 
 [00:47:02] Art Bell:  
 All right, then this is a good place to stop. Hold it right there. Hi again, everybody. Bill Birnes and Jim Sanders are my guests, and we're discussing the downing of TWA Flight 800. I've got a bunch of messages here, and I want you guys to hear these. I'm going to read a few. Kingslayer says absolutely chilling stuff. I remember being young, too young, worth mentioning, and listening to your original broadcast of the disaster and feeling absolutely betrayed. That was my first brush with cynicism. It's been a long road. Me too.

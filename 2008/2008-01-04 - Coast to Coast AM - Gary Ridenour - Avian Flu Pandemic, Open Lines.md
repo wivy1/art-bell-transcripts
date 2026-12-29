@@ -1469,13 +1469,25 @@ Yeah, it reduces your viral load, so that you get better. You know, and that's i
 Right. Let's go west of the Rockies. You're on the air with Doctor Ridenour. Hi. West of the Rockies.
 
 [02:01:57] Caller 17 (Gary):  
-How are you?
+Hey, Art, how are you?
 
 [02:01:58] Art Bell:  
 I'm fine, Gary.
 
 [02:02:00] Caller 17 (Gary):  
-Good, good. Thank you for another great show, Art. You're amazing. Sure. Gary, I'm really curious what you do for yourself. What do you do for your own personal space, your own diet, your own travel? How do you protect yourself? You know everything about this. You study it. Share with us what you're doing for yourself.
+Good, good. Thank you for another great show, Art. You're amazing.
+
+[02:02:03] Art Bell:  
+Sure.
+
+[02:02:05] Caller 17 (Gary):  
+Gary, I'm really curious what you do for yourself. What do you do for your own personal space, your own diet, your own travel? How do you protect yourself? You know everything about this. You study it. Share with us what you're doing for yourself.
+
+[02:02:19] Gary C. Ridenour:  
+Okay.
+
+[02:02:20] Art Bell:  
+Mm-hmm.
 
 [02:02:20] Gary C. Ridenour:  
 Playing racquetball, trying to stay in shape. I'm 59 years old, but I don't really look my stated age. The watch my calorie intake, watch my fats. I don't take any vitamin supplements at all. The I have little habits that I've you know just picked up over the time now, like walking through a store and somebody ahead of me coughs, you know, is make sure that I'm not going to be walking through that cough and inhaling it. You know, holding my breath for a second as I walk through. Good hand washing. That's the most important thing. You're handling money and things all the time that God knows where it's coming from. So you know, proper hand washing. Lots of times, you know, I feel like I'm starting to get something. Take a couple Tylenol and start pushing liquids. The average person is mildly dehydrated all the time. So when you get sick, you don't feel like drinking fluids. So you know, I tell my patients that when they get sick, make sure they pee clear, that their urine is absolutely clear, which means they're hydrated.

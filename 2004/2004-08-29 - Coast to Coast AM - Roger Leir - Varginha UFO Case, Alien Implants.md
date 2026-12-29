@@ -614,19 +614,25 @@ No, no, you couldn't cut through this biological tissue, which was very, very st
 Right.
 
 [00:55:37] Roger Leir:  
-So we essentially closed up the wound, cleaned it out, closed it up, went to the other side of the toe, and then on that side we removed this little.
+So we essentially closed up the wound, cleaned it out, closed it up, went to the other side of the toe, and then on that side we removed this little-
 
 [00:55:45] Art Bell:  
-No wait a minute! You did not get the first object out. You had to. Yeah. No.
+No, wait a minute! You did not get the first object out? You had to clo-
 
 [00:55:48] Roger Leir:  
-No. We got it out.
+Yeah, no, no, we got it out.
 
 [00:55:49] Art Bell:  
-You got it out.
+You got it out, and then-
 
 [00:55:50] Roger Leir:  
-Got it out. Okay. This covering, you wanted to see what was inside.
+Got it out, but-
+
+[00:55:51] Art Bell:  
+Okay.
+
+[00:55:51] Roger Leir:  
+This covering, you wanted to see what was inside.
 
 [00:55:53] Art Bell:  
 Right.

@@ -1031,11 +1031,29 @@ But let me go back to the evolutionary path.
 [01:51:27] Art Bell:  
 All right. Before we get back into the evolutionary path, here's the difference. Do you remember back in the Carter days? You old enough to remember Jimmy Carter?
 
-[01:51:36] Charles Ostman:  
-Oh yeah, no, I was actually remember Jimmy Carter. You
+[01:51:37] Charles Ostman:  
+Oh yeah, no, I was actually in the lab system.
 
 [01:51:39] Art Bell:  
-Remember? Yeah, I did. Sure. You remember when we were having all our people kidnapped in Tehran? Oh yeah. We whined and cried, and we had a useless, horrendous operation trying to get them out. Very much. In the end, Ronald Reagan had to get in offices and say, "Look, release them, or we're going to kick you and your friends into next Sunday," and they got cut loose on election night. Remember that?
+Remember Jimmy Carter? You remember?
+
+[01:51:40] Charles Ostman:  
+Yeah, I sure did, sure.
+
+[01:51:40] Art Bell:  
+Good. Okay. You remember when we were having all our people kidnapped in Tehran?
+
+[01:51:45] Charles Ostman:  
+Oh yeah.
+
+[01:51:45] Art Bell:  
+We whined and cried, and we had a useless, horrendous operation trying to get them out.
+
+[01:51:51] Charles Ostman:  
+Very much so.
+
+[01:51:51] Art Bell:  
+In the end, Ronald Reagan had to get in offices and say, "Look, release them, or we're going to kick you and your friends into next Sunday," and they got cut loose on election night. Remember that?
 
 [01:52:00] Charles Ostman:  
 Yeah, I certainly do.
@@ -1083,16 +1101,28 @@ Okay, well, if you support the neutron bomb, then do you support An organism tha
 Absolutely not.
 
 [01:55:01] Art Bell:  
-Why not? What's the difference?
+Why not?
 
 [01:55:03] Charles Ostman:  
-Different. No, it's very, very different indeed.
+Because-
 
-[01:55:05] Art Bell:  
-Why? If anything, you could be more precise with nanotechnology in the
+[01:55:03] Art Bell:  
+What's the difference?
+
+[01:55:04] Charles Ostman:  
+It's a different- No, it's very, very different indeed.
+
+[01:55:06] Art Bell:  
+Why?
+
+[01:55:07] Charles Ostman:  
+A bomb blows-
+
+[01:55:07] Art Bell:  
+Why? If anything, you could be more precise with nanotechnology in the biological arena.
 
 [01:55:10] Charles Ostman:  
-Biological arena. I know what you're getting, and I respect your rhetorical argument, but let me see if I can explain more carefully. First of all, I don't really support the neutron bomb as a general philosophy. I'm just saying, in the context of when it was created, in the situation, and the people who were responsible for creating it made sense at that moment in time. In no way am I supporting any kind of nuclear war of any kind at all. Now, I'm just saying, back then, it was contextually understood. In today's world, though, we have something very, very different indeed. And also, I need to, if you allow me, the opportunity to sort of expand upon a much larger agenda, which has to do with bioterraforming, the sort of bioengineering of entire ecological systems.
+No, no. I know what you're getting, and I respect your rhetorical argument, but let me see if I can explain more carefully. First of all, I don't really support the neutron bomb as a general philosophy. I'm just saying, in the context of when it was created, in the situation, and the people who were responsible for creating it made sense at that moment in time. In no way am I supporting any kind of nuclear war of any kind at all. Now, I'm just saying, back then, it was contextually understood. In today's world, though, we have something very, very different indeed. And also, I need to, if you allow me, the opportunity to sort of expand upon a much larger agenda, which has to do with bioterraforming, the sort of bioengineering of entire ecological systems.
 
 [01:55:51] Art Bell:  
 Oh, hold it slow. Bioterraforming.

@@ -2881,10 +2881,10 @@ No, but they'd have to actually like like modify the phone to some extent to hav
 In other words, somebody would have to, in effect, almost break into your apartment and.
 
 [01:55:58] John Draper:  
-Yeah, and replace the handset with another handset so that maybe have a live microphone in
+Yeah, and replace the handset with another handset that would maybe have a live microphone in it.
 
 [01:56:03] Art Bell:  
-It. That's comforting because nobody wants to think that somebody on the other end is just listening to a phone that is hung up. No, that's awful. All right, east of the Rockies, you're on the air with Captain Crunch. Hello.
+That's comforting because nobody wants to think that somebody on the other end is just listening to a phone that is hung up. No, that's awful. All right, east of the Rockies, you're on the air with Captain Crunch. Hello.
 
 [01:56:14] Caller 12:  
 How you doing?
@@ -3567,10 +3567,7 @@ Oh.
 That you can't get here.
 
 [02:12:32] Art Bell:  
-All right. And I'm
-
-[02:12:33] Art Bell:  
-Sorry. I wanted to know. Go ahead, sir.
+All right. And I'm sorry. I wanted to know. Go ahead, sir.
 
 [02:12:35] Caller 19 (Van):  
 And somebody busted out the captain's window, and he couldn't get one there. Anyway, I thought Art's audience might be very interested in the toilet paper crisis story.

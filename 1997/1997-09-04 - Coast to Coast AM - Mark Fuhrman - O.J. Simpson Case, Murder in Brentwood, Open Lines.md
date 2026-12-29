@@ -1730,13 +1730,25 @@ Well, I don't necessarily disagree with you. I too thought that was a definite t
 Well, I didn't hear the whole program, but I heard that part, and I was more or less shocked when he answered the way he did.
 
 [03:04:38] Art Bell:  
-Well, you know, all right. Having said, sir, having said that technically you're correct, you can also make another argument, and that is that the spirit of the question was: Have you ever used that word in a serious vein in out here in real life, not in something that you're writing, not in something you're writing for a novel? And it's reasonable to say the spirit of the question didn't include whatever he might have done for fiction.
+Well, you know, all right. Having said, sir, having said that technically you're correct, you can also make another argument, and that is that the spirit of the question was: Have you ever used that word in a serious vein in out here in real life, not in something that you're writing-
+
+[03:04:59] Caller 10:  
+No, that wasn't the way it was asked, though.
+
+[03:05:01] Art Bell:  
+Not in something you're writing for a novel? And it's reasonable to say the spirit of the question didn't include whatever he might have done for fiction.
 
 [03:05:12] Caller 10:  
 Well, a fiction or not, he was asked a straight question. Understand, by Mr. F. Lee Bailey.
 
 [03:05:17] Art Bell:  
-Yeah, but if I bring Tom Clancy, or some other big author, on the air here, and I ask them, "Have you ever used the N-word?" Right. And they say no. It is reasonable they would say no, referring to their own life, their real life. But in a book, I'm not saying he has, but in a book, Clancy or some other author may have written, it may have been used in a work of fiction. I don't think that exactly counts in the spirit of the question.
+Yeah, but if I bring Tom Clancy, or some other big author, on the air here, and I ask them, "Have you ever used the N-word?"
+
+[03:05:26] Caller 10:  
+Right.
+
+[03:05:27] Art Bell:  
+And they say no. It is reasonable they would say no, referring to their own life, their real life. But in a book, I'm not saying he has, but in a book, Clancy or some other author may have written, it may have been used in a work of fiction. I don't think that exactly counts in the spirit of the question.
 
 [03:05:43] Caller 10:  
 Well, I think it counts in a court of law when he's sworn to tell the truth.

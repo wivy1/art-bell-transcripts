@@ -1163,10 +1163,10 @@ And I heard my mom saying that, you know, calling out Roxanne, Denise, dinner ti
 Yes.
 
 [01:33:57] Caller 12 (Roxanne):  
-Because we were afraid of snakes and such. My sister was laying down, and two men were there, and one was bent all the way down on his knees, and my sister's head was limp in his lap. My sister was laying down, and she was not conscious. She was not awake, and the other man was bent down over her with a syringe. And when I have told the story, I leave out the syringe because I think people are going to think I'm nuts if I go that
+Because we were afraid of snakes and such. My sister was laying down, and two men were there, and one was bent all the way down on his knees, and my sister's head was limp in his lap. My sister was laying down, and she was not conscious. She was not awake, and the other man was bent down over her with a syringe. And when I have told the story, I leave out the syringe because I think people are going to think I'm nuts if I go that far, but that-
 
 [01:34:25] Art Bell:  
-Far. No, give it to us straight.
+No, give it to us straight.
 
 [01:34:26] Caller 12 (Roxanne):  
 Okay. The man had a syringe and he held it to my sister's arm, and I. I was literally shocked into silence at first because I could not believe what I was seeing. Because of the way they were dressed in black pants. These men weren't wearing black jackets; they were wearing black capes, which I've also changed into my story. I say jacket. They were capes. They had Zorro-type hats, which I later learned because when I got older, I saw Zorro. Now, when he was about to give my sister the injection, I screamed her name as loud as I could. And then I thought I should go get my mother because they wouldn't leave her alone. I was screaming, "I'm going, leave my sister alone!" And then I started crying. And then I slipped off the fence and I got a million slivers in my palm, which you know I didn't even feel at the time. And started running for my mother, but I fell down in the flower bed, a brick flower bed that we had, and then my instincts told me to save my sister because I, my instincts told me I didn't have time to get my mother.

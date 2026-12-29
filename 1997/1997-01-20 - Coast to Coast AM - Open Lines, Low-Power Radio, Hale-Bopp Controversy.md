@@ -3483,8 +3483,8 @@ Correct.
 [02:47:20] Caller 48 (Rose):  
 That's correct. Okay, and then, I know from the very beginning, from that very first show, you said that you would release it if he didn't come forward within a reasonable time.
 
-[02:47:30] Art Bell:  
-I know, Rose. I know, Rose. Can you hold on? I have to break for the news.
+[02:47:28] Art Bell:  
+I know it. I know it, Rose. I know. Rose, can you hold on? I have to break for the news.
 
 [02:47:33] Caller 48 (Rose):  
 Okay. Can you? Okay. Yes, I will.

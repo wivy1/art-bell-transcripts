@@ -175,14 +175,17 @@ And the main belief at NASA is
 [00:11:06] Richard C. Hoagland:  
 That it's an ancient, ancient crater surface. Nothing has happened recently on Mars for billions of years, and that all this stuff happened a long, long, long, long, long, long, long time ago.
 
-[00:11:14] Art Bell:  
-And this mission could prove one or the other.
+[00:11:11] Art Bell:  
+And this mission could prove one of these-
 
-[00:11:18] Art Bell:  
+[00:11:14] Richard C. Hoagland:  
+Or the other.
+
+[00:11:16] Art Bell:  
 By what?
 
-[00:11:20] Richard C. Hoagland:  
-By well, the one key thing we're going to be looking for. This spacecraft carries amazing analysis instrumentation. It can roll out and it can look at rocks. It can look at soil. It can measure spectra, which is how we get element content and mineral content.
+[00:11:17] Richard C. Hoagland:  
+By- well, the one key thing we're going to be looking for. This spacecraft carries amazing analysis instrumentation. It can roll out and it can look at rocks. It can look at soil. It can measure spectra, which is how we get element content and mineral content.
 
 [00:11:36] Art Bell:  
 Right.

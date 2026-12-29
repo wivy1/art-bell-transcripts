@@ -2606,13 +2606,22 @@ Equal to or even greater in technological development than ourselves, would this
 Oh no, oh no, oh no! But the first thing I'll do is I'll find out the facts about it.
 
 [03:03:47] Art Bell:  
-Yes, indeed, but I mean it would not. No,
+Yes, indeed, but I mean it would not-
 
-[03:03:49] Unknown Speaker 8:  
-No,
+[03:03:49] Malachi Martin:  
+No.
 
-[03:03:50] Malachi Martin:  
-No, it would. It would produce a greater wonder at me at his marvelous workmanship.
+[03:03:49] Art Bell:  
+It would-
+
+[03:03:49] Malachi Martin:  
+No, not the slightest bit.
+
+[03:03:50] Art Bell:  
+It would-
+
+[03:03:51] Malachi Martin:  
+It would produce a greater wonder at me at his marvelous workmanship.
 
 [03:03:57] Art Bell:  
 All right. That-

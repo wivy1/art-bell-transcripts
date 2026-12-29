@@ -2241,13 +2241,13 @@ Yeah, it's very clear. I was just wondering what the picture was in the backgrou
 Oh yeah. Well, we're not going to tell everybody, but I'll tell you what I'm going to do for you. Are you still connected?
 
 [02:52:37] Caller 22 (Craig):  
-No, not at the
+No, not at the moment.
 
 [02:52:38] Art Bell:  
-Moment. Oh, too bad.
+Oh, too bad.
 
 [02:52:39] Caller 22 (Craig):  
-Yeah, I got to dial.
+Yeah, I got to dial up.
 
 [02:52:40] Art Bell:  
 Because I'm bringing the picture up here. Right now, and I'm showing it to everybody else. I'm getting a lot of reflections here. Let me see. Oh, there. Here we go. Well, too bad, Craig. Everybody else is seeing it right now.

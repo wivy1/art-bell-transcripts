@@ -1009,9 +1009,15 @@ And I have a question.
 Yes, sir.
 
 [01:34:27] Caller 9 (Pete Martin):  
-It actually relates there.
+It actually relates to the previous guest.
 
 [01:34:32] Art Bell:  
+Well, then-
+
+[01:34:33] Caller 9 (Pete Martin):  
+Mr. Stan Deyo.
+
+[01:34:34] Art Bell:  
 Well, I'm sorry, sir. The previous guest is gone.
 
 [01:34:38] Caller 9 (Pete Martin):  

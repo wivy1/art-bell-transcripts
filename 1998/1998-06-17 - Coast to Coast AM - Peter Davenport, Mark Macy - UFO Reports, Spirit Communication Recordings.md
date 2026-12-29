@@ -2735,7 +2735,13 @@ And anyway, where well, he's my hunting buddy uncle. That he had heart attack, p
 Okay, what does that have to do with you?
 
 [04:01:30] Caller 23 (Duane):  
-Did I mention my name, Duane? Duane, the Purifier. Well, it'd be interpreted as for which Monday night's program of Robert Ghost Wolf, and I'm serious. In the likeness of what was said that I recorded that show, I've been waiting for that. I've been trying to get a hold of you.
+First of all, did I mention my name? Duane.
+
+[04:01:33] Art Bell:  
+Duane. Duane, the Purifier.
+
+[04:01:36] Caller 23 (Duane):  
+Well, it'd be interpreted as for which Monday night's program of Robert Ghost Wolf, and I'm serious. In the likeness of what was said that I recorded that show, I've been waiting for that. I've been trying to get a hold of you.
 
 [04:01:48] Art Bell:  
 Well, you've got me. So, what is it you want to say?
@@ -3053,7 +3059,13 @@ On 99.7 WTN.
 The big one, WTN in Nashville, indeed.
 
 [04:16:13] Caller 27 (Chris):  
-Yeah, I was trying to get there earlier when you had your guest on. Uh huh. I was going to ask him if the phone line he used, if he had a caller ID on it.
+Yeah, I was trying to get through earlier when you had your guest on.
+
+[04:16:18] Art Bell:  
+Uh-huh.
+
+[04:16:18] Caller 27 (Chris):  
+I was going to ask him if the phone line he used, if he had a caller ID on it.
 
 [04:16:22] Art Bell:  
 Well, actually, he did better than that. If you listen carefully, he said that in Europe they have a very very a phone tracing.

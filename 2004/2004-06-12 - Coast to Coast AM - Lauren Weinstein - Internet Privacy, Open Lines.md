@@ -436,13 +436,31 @@ Yes, sir.
 And she loves you guys. And I unfortunately I've just caught up with you in the last five or six months or so. But I want to ask your opinion about BPL. If you think that that's part and parcel of this shadow government, if that's an extension or a cousin, I call it of HAARP, the so-called Skybuster, AK.
 
 [00:39:08] Art Bell:  
-You're all over the place here. Hold on. Yeah. One thing at a time. Do I? Yeah. What do I think of BPL? I think it is a disaster.
+You're all over the place here. Hold on.
+
+[00:39:10] Caller 7 (Mark):  
+Yeah.
+
+[00:39:11] Art Bell:  
+One thing at a time. Do I-
+
+[00:39:13] Caller 7 (Mark):  
+Yeah.
+
+[00:39:13] Art Bell:  
+What do I think of BPL? I think it is a disaster.
 
 [00:39:17] Caller 7 (Mark):  
 Yeah.
 
 [00:39:17] Art Bell:  
-And that it will screw up the shortwave bands all across the entire country. Yeah. Do I think it has anything to do with the new world order or the shadow government or whatever? No, not necessarily. I think this has to do with a bunch of people who see an easy, fast way to make money. That's all. There are existing power lines, and if they can carry the internet over these power lines into every single home, where every single wall socket will have the internet integrated with the electrical service. I think there are many reasons that we should be examining this and looking very carefully before we proceed, as the Federal Communications Commission now is inclined to do blindly. I might add, just proceed. There are privacy issues to be addressed. There are interference issues to be addressed. There's a lot of things that need to be done, and ruining the ability of Americans to get shortwave on a 24/7 basis is insane. So until we know that it will not produce so much interference as to render all the HF frequencies useless, we should not proceed at all. But they are, and what do I think is behind it? I think money is behind it, and people who want lots and lots of money.
+And that it will screw up the shortwave bands all across the entire country.
+
+[00:39:22] Caller 7 (Mark):  
+Yeah.
+
+[00:39:23] Art Bell:  
+Do I think it has anything to do with the new world order or the shadow government or whatever? No, not necessarily. I think this has to do with a bunch of people who see an easy, fast way to make money. That's all. There are existing power lines, and if they can carry the internet over these power lines into every single home, where every single wall socket will have the internet integrated with the electrical service. I think there are many reasons that we should be examining this and looking very carefully before we proceed, as the Federal Communications Commission now is inclined to do blindly. I might add, just proceed. There are privacy issues to be addressed. There are interference issues to be addressed. There's a lot of things that need to be done, and ruining the ability of Americans to get shortwave on a 24/7 basis is insane. So until we know that it will not produce so much interference as to render all the HF frequencies useless, we should not proceed at all. But they are, and what do I think is behind it? I think money is behind it, and people who want lots and lots of money.
 
 However, let me say one more time, with regard to this whole secret shadow government. I don't know. There may be dark forces that work behind the scene. I don't. I'm not so foolish that I would say that doesn't occur because it does. Because people are secretive. People do make deals with each other, and all kinds of things go on. But I don't. I just don't buy into all of this ridiculous, asinine. That's what I said. Asinine. A propensity of late for some people to be suggesting that the United States destroyed its own buildings in New York, destroyed a portion of the Pentagon with airplanes. That the United States was, in any way whatsoever, complicit with those who knocked down those buildings and killed so many Americans. I think it's reprehensible that these kinds of things are spread around without any proof. Oh, I know. You can always say, well, then you know, I didn't see the right wreckage here or there, or jets could have gotten there, or whatever it is people are saying, but they're making these horrendous allegations, without a shred, not a shred of proof, and that bothers me, because this is my country too, you know, and I just don't happen to believe that our elected officials would choose to kill by thousands their own citizens. I may believe a lot of things, but that's not one of them.
 

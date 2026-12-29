@@ -548,7 +548,13 @@ Okay. Well, you know, you in Hebrew Bible and the Hebrew Bible religion, the Hig
 Would you like to debate Zecharia?
 
 [00:54:56] Michael Heiser:  
-Oh, absolutely. Really? Absolutely, sure.
+Oh, absolutely.
+
+[00:54:57] Art Bell:  
+Really?
+
+[00:54:57] Michael Heiser:  
+Absolutely, sure.
 
 [00:54:58] Art Bell:  
 I could arrange that.
@@ -1202,10 +1208,10 @@ Once again, here is Mike Heiser, author of two very controversial books. Very co
 First-time caller line, you're on the air with Mike Heiser. Good morning.
 
 [02:09:16] Caller 5 (Mike):  
-Yes.
+Yes. Hello?
 
 [02:09:16] Art Bell:  
-Hello. Yes. Hello.
+Yes, hello.
 
 [02:09:17] Caller 5 (Mike):  
 Yes, sir. This is Mike in Crowley.
@@ -1220,19 +1226,37 @@ Crowley, Louisiana. Pardon me.
 Okay. Thank you.
 
 [02:09:23] Caller 5 (Mike):  
-It's a hard. It's the rice capital of America. It's a little hick town, but it produces all the rice for a fourth of the world.
+It's a hard. It's the rice capital of America. It's a little hick town, but it produces all the rice for a fourth of the world. Okay.
 
-[02:09:29] Art Bell:  
-Okay. Very good.
+[02:09:30] Art Bell:  
+Very good.
 
 [02:09:31] Caller 5 (Mike):  
-Okay, Mike. I read The Bible Code, Michael Drosnin's book.
+Okay, Mike.
+
+[02:09:33] Michael Heiser:  
+Mm-hmm.
+
+[02:09:33] Caller 5 (Mike):  
+I read The Bible Code, Michael Drosnin's book.
 
 [02:09:36] Michael Heiser:  
 Right.
 
 [02:09:37] Caller 5 (Mike):  
-And I went through the codes, and I came to the conclusion of the book, as I recall, and I want you to agree with me because you read the book several times, I'm sure. Correct. Correct. You did. Right. Book several times. Okay. The thesis on that book, the main code, the main code that was explained through their research, was the phrase, "The Bible Code will save." Correct.
+And I went through the codes, and I came to the conclusion of the book, as I recall, and I want you to agree with me because you've read the book several times, I'm sure, correct?
+
+[02:09:45] Michael Heiser:  
+Mm-hmm.
+
+[02:09:46] Caller 5 (Mike):  
+Correct? You did-
+
+[02:09:47] Michael Heiser:  
+Right, right.
+
+[02:09:47] Caller 5 (Mike):  
+Read the book several times? Okay. The thesis on that book, the main code, the main code that was explained through their research, was the phrase, "The Bible Code will save." Correct.
 
 [02:10:01] Michael Heiser:  
 Yeah. Yeah.

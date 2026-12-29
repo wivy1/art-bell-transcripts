@@ -659,13 +659,13 @@ And I was asking him before the break, "What about humans who have been contribu
 So, can we take control of this? Is the question.
 
 [01:21:11] Tom Wigley (recording):  
-That that's another issue that has been explored to some degree as the issue of geoengineering. You know, can we engineer the climate to suit our needs? Well, right now we're performing an uncontrolled experiment, and we don't really understand what's happening, and we can't predict what's going to happen in the future. So. The uncontrolled
+That that's another issue that has been explored to some degree as the issue of geoengineering. You know, can we engineer the climate to suit our needs? Well, right now we're performing an uncontrolled experiment, and we don't really understand what's happening, and we can't predict what's going to happen in the future. So, you know-
 
-[01:21:35] Linda Moulton Howe (recording):  
-Being our unrelenting contribution of carbon dioxide into the
+[01:21:34] Linda Moulton Howe (recording):  
+The uncontrolled being our unrelenting contribution of carbon dioxide into the atmosphere.
 
 [01:21:39] Tom Wigley (recording):  
-Atmosphere. Exactly. So you know, given the uncertainties there, Right now, it would be very dangerous to try and geoengineer the climate. You know, to actually deliberately try to do something to change the climate, because the possibility of predicting what might happen if we do something deliberate, deliberately, is quite remote. I mean, that's just as difficult a problem as predicting what's going to happen due to increasing greenhouse gas concentrations. Now, it might be that you know, 10, 20, 30 years down into the future, that we have better models and we understand the system better, that we could contemplate artificially modifying the climate to suit our own desires. So that's not an impossibility. You know, all things are possible, and we get smarter as we go on.
+Exactly. So you know, given the uncertainties there, Right now, it would be very dangerous to try and geoengineer the climate. You know, to actually deliberately try to do something to change the climate, because the possibility of predicting what might happen if we do something deliberate, deliberately, is quite remote. I mean, that's just as difficult a problem as predicting what's going to happen due to increasing greenhouse gas concentrations. Now, it might be that you know, 10, 20, 30 years down into the future, that we have better models and we understand the system better, that we could contemplate artificially modifying the climate to suit our own desires. So that's not an impossibility. You know, all things are possible, and we get smarter as we go on.
 
 [01:22:33] Linda Moulton Howe (recording):  
 But tricky to do without causing even greater problems.

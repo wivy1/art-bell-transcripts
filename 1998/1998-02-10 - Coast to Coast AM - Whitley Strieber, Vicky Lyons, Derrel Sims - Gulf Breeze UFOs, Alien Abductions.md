@@ -251,7 +251,19 @@ Right.
 Previously, the visitors were very furtive. They hid. They hung back. Now, all of a sudden, it's changing. We have the Mexico City video. We've got some new video from Mexico.
 
 [00:20:38] Art Bell:  
-Oh, would you comment, by the way, on the August 6th or 9th sighting? Sure, I can't recall. We've got those on the website as well, and they're staggering.
+Oh, would you comment, by the way, on the August 6th or 9th sighting?
+
+[00:20:43] Whitley Strieber:  
+Sure.
+
+[00:20:43] Art Bell:  
+I can't recall.
+
+[00:20:44] Whitley Strieber:  
+Yeah.
+
+[00:20:45] Art Bell:  
+We've got those on the website as well, and they're staggering.
 
 [00:20:47] Whitley Strieber:  
 They're staggering. Well, I've been down there and investigated the area with Jaime Maussan and the another investigator, and I have also worked with the video here in San Antonio at a video lab, doing some examinations of it, and we have, I think we've determined conclusively, along with Jim Dilettoso of Village Labs in Tempe, that this is not a fake.

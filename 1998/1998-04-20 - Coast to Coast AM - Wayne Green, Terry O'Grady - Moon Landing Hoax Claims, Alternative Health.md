@@ -374,10 +374,10 @@ Yep.
 There's no sound delay, none. Now, how they do that?
 
 [00:22:47] Art Bell:  
-How
+Uh.
 
 [00:22:49] Wayne Green:  
-They do that? It takes sound almost 2 seconds to make that trip.
+How they do that? It takes sound almost 2 seconds to make that trip.
 
 [00:22:53] Art Bell:  
 That is correct.
@@ -497,7 +497,19 @@ Yes.
 Okay. Well, they were rolling the dice on that one.
 
 [00:27:07] Wayne Green:  
-Well, during the trip, it was very difficult to find the number of solar flares that occurred during the trip, during their trips. But persistence paid off because that was kept classified, and there were a number of solar flares during the trips. A number that they really couldn't have survived. The skin of the LEM is foam plastic with two sheets of like aluminum foil, one on inside, one on the outside, and not enough to protect the person from solar flares. So the radiation out there, which is what the number of people suspect, kept the Russians from venturing out beyond the Van Allen belt. Well, I don't know probably what's going to prevent us from going to Mars.
+Well, during the trip, it was very difficult to find the number of solar flares that occurred during the trip, during their trips. But persistence paid off because that was kept classified, and there were a number of solar flares during the trips. A number that they really couldn't have survived. The skin of the LEM is foam plastic with two sheets of like aluminum foil, one on inside, one on the outside, and not enough to protect the person from solar flares. So the radiation out there, which is what the number of people suspect, kept the Russians from venturing out beyond the Van Allen belt.
+
+[00:27:58] Art Bell:  
+Mm-hmm.
+
+[00:28:01] Wayne Green:  
+And-
+
+[00:28:01] Art Bell:  
+Well, I don't know about that one.
+
+[00:28:01] Wayne Green:  
+Is probably what's going to prevent us from going to Mars.
 
 [00:28:05] Art Bell:  
 I'm not sure about that one, and I have interviewed a number of astronauts who also really didn't have an answer for that. What they said was that they it was a roll of the dice. They knew there was danger, and had there been a significant flare, there could have been mortal danger. They admitted that.

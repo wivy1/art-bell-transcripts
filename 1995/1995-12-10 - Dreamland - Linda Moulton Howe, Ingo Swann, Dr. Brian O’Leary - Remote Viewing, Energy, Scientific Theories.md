@@ -276,13 +276,16 @@ Fascinating. That's a brave statement to make. A lot of people wouldn't make it.
 You know, obviously not. It's one of those situations. Art, you know, it's just like the UFO phenomenon itself. The more you look at it, the more you realize there's something to it, and most scientists, the people who call themselves scientists, are so smug as to sit in their armchairs and deny evidence. It's very obvious.
 
 [00:24:55] Art Bell:  
-Well, you know, John.
+Well, you know, John-
 
 [00:24:56] Dr. Brian O'Leary:  
-You have to go to some effort to to observe it,
+You have to go to some effort to-
+
+[00:24:58] Art Bell:  
+Yes.
 
 [00:24:59] Dr. Brian O'Leary:  
-And in my case, to go all the way to India and see Sai Baba and be able to get in to see him personally, which was in itself a miracle.
+To observe it, and in my case, to go all the way to India and see Sai Baba and be able to get in to see him personally, which was in itself a miracle.
 
 [00:25:06] Art Bell:  
 Well, you know, John Mack has spoken out at Harvard, and you know what happened to him for that.

@@ -1271,10 +1271,10 @@ Quantum. I'm not going to go into you know with you arguing what zero point ener
 No, you're dodging, David. You're dodging. I don't care about the research. I know it's doing research. I'm talking about the tether experiment. You attributed that energy on the tether that caused the line to snap in '96 to zero point energy.
 
 [01:55:02] Art Bell:  
-But why? Why is it not possible, James? That-
+But why? Why is it not po- James?
 
-[01:55:05] James Oberg:  
-You're confused,
+[01:55:04] James Oberg:  
+And I'm telling you that you're confused.
 
 [01:55:05] Art Bell:  
 James? Why is it not possible that with the tremendous, excessive energy they had on that tether, that that at least one possibility is that is some of it could have been what's called zero point energy?

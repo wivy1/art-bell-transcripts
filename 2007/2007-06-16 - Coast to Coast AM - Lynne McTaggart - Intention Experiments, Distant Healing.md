@@ -1207,19 +1207,16 @@ Maybe the greatest ever
 Used. "I am the greatest."
 
 [01:58:18] Art Bell:  
-Yeah, Lynne. Lynne,
-
-[01:58:20] Art Bell:  
-Also
+Yeah. Lynne, Lynne-
 
 [01:58:20] Lynne McTaggart:  
-Like
+But also, like-
 
 [01:58:21] Art Bell:  
 Hold on.
 
 [01:58:21] Lynne McTaggart:  
-Things.
+Rhyming things. He-
 
 [01:58:22] Art Bell:  
 I know. I got to ask you to hold on. We're at the top of the hour. When we come back, we're going to open the phone lines. I've, boy, what a subject. Lynne McTaggart is my guest, and this one, this subject, may be the most important thing we talk about on Coast to Coast AM from the high desert. I'm Art Bell. I am the greatest. Remember that. Remember Muhammad Ali. Of course you do. What was he doing, huh? Move like a butterfly, sting like a bee. What? What was he doing? Maybe was he trying to convince himself, or his opponent, or was he creating a reality? Oh, that was intentional, all right. Good point, Lynne McTaggart. We’ll be back in a moment.

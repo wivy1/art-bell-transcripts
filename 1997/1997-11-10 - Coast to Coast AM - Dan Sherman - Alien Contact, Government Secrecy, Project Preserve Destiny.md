@@ -1018,8 +1018,20 @@ Yes.
 [01:24:54] Art Bell:  
 All right, but again, you can't really reveal the nature.
 
-[01:24:59] Dan Sherman:  
-No, because of the switchback of. No. Okay. If you need to know, just get my DD two form. Two fourteen. Yeah, two fourteen, and you'll know.
+[01:24:57] Dan Sherman:  
+No, because of the switchback of- No.
+
+[01:25:01] Art Bell:  
+Okay.
+
+[01:25:02] Dan Sherman:  
+If you need to know, just get my DD two form.
+
+[01:25:05] Art Bell:  
+Two fourteen.
+
+[01:25:06] Dan Sherman:  
+Yeah, two fourteen, and you'll know.
 
 [01:25:08] Art Bell:  
 All right, first-time caller line. You're on the air with Dan Sherman. Good morning.
@@ -1100,7 +1112,13 @@ And that's the second part. And the third part: Are you sure you were communicat
 Good, that's a very good point. Very good point. All right. In order, then, have you ever been abducted?
 
 [01:28:40] Dan Sherman:  
-No, I haven't, or not to my recollection, anyway. All right. And of course, that would probably answer the second question. I don't believe I have any of that type of paraphernalia hanging around the body. I don't have any unusual marks or scars or anything like that.
+No, I haven't, or not to my recollection, anyway.
+
+[01:28:43] Art Bell:  
+All right.
+
+[01:28:44] Dan Sherman:  
+And of course, that would probably answer the second question. I don't believe I have any of that type of paraphernalia hanging around the body. I don't have any unusual marks or scars or anything like that.
 
 [01:28:57] Art Bell:  
 All right.
@@ -1220,7 +1238,7 @@ Well, that makes sense with regard to your age and when you went into the milita
 To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers, dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:42:25] Art Bell:  
-Once again, here I am. Very interesting. My guest is Dan Sherman, and I find as I listen to the interview progress that I have that I go back and forth. At one point, I'm thinking, you know, I'm not buying this. But then there's other points where I am buying it. There's one thing we know for sure, that is that there have been abductions because I have talked with some of the world's experts in these areas, and there have been documented cases of abduction that are simply beyond question with regard to proof. Budd Hopkins, of course, has documented very well one that occurred in New York City that was documented by endless numbers of witnesses, and there have been implants removed, and so it would appear that there is substantial evidence for the fact that there were and are abductions going on. Now, if our government was aware of this. Communication with beings regarding these, then what Dan did in the military might certainly make sense. But there are other aspects of the story, and frankly, I think it's because he cannot or will not tell us. He says cannot tell us some aspects of cooperating evidence, for example, where he was stationed. Though all of this is available on his DD 214. So I find myself wavering back and forth, and I suspect I'm a lot like the rest of the audience. More questions for Dan in a moment. Are you? Dan's book is called Above Black, and I want to give him a chance to plug the book here, or a way for you to get the book. I take it, Dan, that all of this is laid out very carefully in your book, right?
+Once again, here I am. Very interesting. My guest is Dan Sherman, and I find as I listen to the interview progress that I have that I go back and forth. At one point, I'm thinking, you know, I'm not buying this. But then there's other points where I am buying it. There's one thing we know for sure, that is that there have been abductions because I have talked with some of the world's experts in these areas, and there have been documented cases of abduction that are simply beyond question with regard to proof. Budd Hopkins, of course, has documented very well one that occurred in New York City that was documented by endless numbers of witnesses, and there have been implants removed, and so it would appear that there is substantial evidence for the fact that there were and are abductions going on. Now, if our government was aware of this and was in communication with beings regarding these, then what Dan did in the military might certainly make sense. But there are other aspects of the story, and frankly, I think it's because he cannot or will not tell us. He says cannot tell us some aspects of cooperating evidence, for example, where he was stationed. Though all of this is available on his DD 214. So I find myself wavering back and forth, and I suspect I'm a lot like the rest of the audience. More questions for Dan in a moment. Are you? Dan's book is called Above Black, and I want to give him a chance to plug the book here, or a way for you to get the book. I take it, Dan, that all of this is laid out very carefully in your book, right?
 
 [01:44:27] Dan Sherman:  
 Yes, it is, Art.

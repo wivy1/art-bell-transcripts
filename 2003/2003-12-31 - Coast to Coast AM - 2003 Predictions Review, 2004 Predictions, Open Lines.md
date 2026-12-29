@@ -3376,10 +3376,13 @@ Why?
 K-970.
 
 [02:33:46] Art Bell:  
-Bob and Linda.
+Bob and Linda?
+
+[02:33:48] Caller 58 (Bob and Linda):  
+Pardon me?
 
 [02:33:48] Art Bell:  
-Pardon me? Did you say Bob and Linda?
+Did you say Bob and Linda?
 
 [02:33:50] Caller 58 (Bob and Linda):  
 Right.

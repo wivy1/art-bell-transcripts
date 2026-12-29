@@ -23,10 +23,22 @@ So as we launch and before we launch, you heard what I had to say with regard to
 Well, first of all, I don't believe it. Second, I still don't believe it. The timing is stunning because this announcement is made literally on the last day of this so-called Phoenix cycle. First of all, second, you mean to tell me that we have enough National Guard pilots coming in from out of state, from Maryland, into Arizona, that no one remembered that this was all going on that night, even after all this national hubbub and the governor and the mayor and Frances and Senator McCain and you know pundits and copal inquiring and nobody remembered the National Guard from the state of Maryland was actually out there that night until
 
 [00:11:13] Art Bell:  
-Apparently not till now. Other thing, and I'm not an expert in this, but I would think they would be using transponders operating jets at
+Apparently not till now. Other thing, and I'm not an expert in this, but I would think they would be using transponders operating jets at night.
 
 [00:11:22] Richard C. Hoagland:  
-Night. Well, not only that, but there are two other interesting anomalies. You mentioned the two air controllers from the tower. Yes. There was a pilot of a commercial jet. I think it was a 737 leaving from Sky Harbor, who reported that the V-shaped object with the lights was right above him. That's correct. And there was no, not only no transponder, but at that close range, the tower should have painted on A-10s, which is what the National Guard is claiming they were flying. What they call skin track, radar signals literally off the metal of the airplane skin.
+Well, not only that, but there are two other interesting anomalies. You mentioned the two air controllers from the tower.
+
+[00:11:28] Art Bell:  
+Yes.
+
+[00:11:29] Richard C. Hoagland:  
+There was a pilot of a commercial jet. I think it was a 737 leaving from Sky Harbor, who reported that the V-shaped object with the lights was right above him.
+
+[00:11:40] Art Bell:  
+That's correct.
+
+[00:11:41] Richard C. Hoagland:  
+And there was no, not only no transponder, but at that close range, the tower should have painted on A-10s, which is what the National Guard is claiming they were flying. What they call skin track, radar signals literally off the metal of the airplane skin.
 
 [00:12:01] Art Bell:  
 Well, I think that they're trying to claim that the flares were dropped at the Barry Goldwater Air Force Range, 60 miles southwest of Phoenix. Well, how does that explain the airline pilot seeing the object directly above him at Sky Harbor? I don't know. I guess they are figuring these flares drifted in precise formulation all those miles. I don't know. It seems to me there should have been some radar, even if it was that far away. There should have been transponders operating. Well, no.
