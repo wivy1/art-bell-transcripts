@@ -1082,7 +1082,13 @@ Well, I mean, for obvious reasons, because we were because Saudi Arabia is a maj
 And being absolutely honest, we needed a military strategic location like Iraq. We needed it,
 
 [02:31:48] Dale Brown:  
-And we needed bases where we didn't have to rely on political to political problems to be able to operate. Even Saudi Arabia was a problem. I mean, as as an offshoot of Al Qaeda of its effect against to the Saudi regime, we realized that we couldn't rely on Saudi Arabia to support the United States. Even after 9/11, we couldn't rely on allies like Saudi Arabia to support the United States going after Al Qaeda because Al Qaeda was such a threat against the monarchy in Saudi Arabia. We have to have bases in the Middle East where we didn't have to worry about political problems like with Saudi Arabia. We have to have a presence in the Middle East that we didn't that we wouldn't have to worry about other external problems like that. Iraq was the perfect solution. There- so there's only one reason why we have 2,000 tanks and armored vehicles in Iraq. I mean, not just to take Baghdad, not just to bring down Saddam Hussein, but to threaten all the other regimes in the region.
+And we needed bases where we didn't have to rely on political to political problems to be able to operate. Even Saudi Arabia was a problem. I mean, as as an offshoot of Al Qaeda of its effect against to the Saudi regime, we realized that we couldn't rely on Saudi Arabia to support the United States. Even after 9/11, we couldn't rely on allies like Saudi Arabia to support the United States going after Al Qaeda because Al Qaeda was such a threat against the monarchy in Saudi Arabia. We have to have bases in the Middle East where we didn't have to worry about political problems like with Saudi Arabia. We have to have a presence in the Middle East that we didn't that we wouldn't have to worry about other external problems like that. Iraq was the perfect solution. There- so there's only one reason why we have 2,000 tanks and armored vehicles in Iraq. I mean, not just to take Baghdad, not just to bring down Saddam Hussein,
+
+[02:33:08] Art Bell:  
+You bet.
+
+[02:33:08] Dale Brown:  
+but to threaten all the other regimes in the region.
 
 [02:33:13] Art Bell:  
 Somebody right in your hometown, Lake Tahoe, Mark. You're on the air with Dale Brown.
