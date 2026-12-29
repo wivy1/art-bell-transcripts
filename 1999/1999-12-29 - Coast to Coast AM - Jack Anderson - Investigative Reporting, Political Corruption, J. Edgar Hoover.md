@@ -444,7 +444,7 @@ Business and social.
 And social.
 
 [00:52:42] Jack Anderson:  
-We found out because we were following him that Clyde Tolson lived in an apartment and Andrew lived in a home, and they would alternately, every other night, they would spend they'd have dinner with each other at first the apartment, then the home, then the apartment, then the home. They had lunch every day at 11:30 at the Mayflower Hotel, same place, same table, same food. Basically, they went on vacations together, and this led to the rumors that there was a homosexual relationship between them.
+We found out because we were following him that Clyde Tolson lived in an apartment and J. Edgar Hoover lived in a home, and they would alternately, every other night, they would spend they'd have dinner with each other at first the apartment, then the home, then the apartment, then the home. They had lunch every day at 11:30 at the Mayflower Hotel, same place, same table, same food. Basically, they went on vacations together, and this led to the rumors that there was a homosexual relationship between them.
 
 [00:53:22] Art Bell:  
 But you don't buy that.
@@ -2427,7 +2427,13 @@ Well, at least during the campaign.
 Well, at least during the campaign, they say. Now, do you think that the Clinton marriage will survive the end of the Clinton presidency?
 
 [03:14:05] Jack Anderson:  
-Well, to be truthful, there's only there are only two people who really know, and that's Hillary.
+Well, to be truthful, there's only there are only two people who really know, and that's-
+
+[03:14:11] Art Bell:  
+Two of them.
+
+[03:14:11] Jack Anderson:  
+Bill and Hillary.
 
 [03:14:12] Art Bell:  
 That's right.
@@ -2502,7 +2508,13 @@ We've got to do something, but I don't see them doing it.
 I don't either.
 
 [03:18:09] Jack Anderson:  
-As I said to you a little earlier, been so turned off on politics that they don't turn out? This has caused a vicious circle that I described. That people are turning away from government from politics, and the politicians are yes turning more and more to the special interests that are willing to finance their campaigns. And they and the people who finance their campaigns want to return on their investment.
+As I said to you a little earlier, Art, they've been so turned off on politics that they don't turn out. This has caused a vicious circle that I described. That people are turning away from gover- from politics, and the politicians are-
+
+[03:18:32] Art Bell:  
+Yes. Yes.
+
+[03:18:33] Jack Anderson:  
+Turning more and more to the special interests that are willing to finance their campaigns. And they and the people who finance their campaigns want to return on their investment.
 
 [03:18:45] Art Bell:  
 So there is no answer. They're never going to get rid of it.

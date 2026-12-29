@@ -271,10 +271,16 @@ Well, I don't know if I do. I mean, it's it was a very interesting story, and it
 Yeah.
 
 [00:33:10] Art Bell:  
-But it sure did sound true at the time. I remember his throwing the portable phone into the. Oh,
+But it sure did sound true at the time. I remember his throwing the portable phone into the-
 
 [00:33:16] Caller 2:  
-I heard that. Yeah. Yeah. Yeah, and his wife channeling and all that.
+Oh, I heard that. Yeah.
+
+[00:33:18] Art Bell:  
+Yeah.
+
+[00:33:19] Caller 2:  
+Yeah, and his wife channeling and all that.
 
 [00:33:21] Art Bell:  
 Oh, yeah.

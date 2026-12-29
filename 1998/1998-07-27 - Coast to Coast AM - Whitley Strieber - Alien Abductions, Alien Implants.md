@@ -940,10 +940,16 @@ Yes.
 I think it was a classic program. I mean, your surgeon came on the air, and he talked about trying to remove an implant that, by the way, you still, I guess, have in your ear.
 
 [00:44:45] Whitley Strieber:  
-I still do.
+I still do. Yes.
 
-[00:44:46] Art Bell:  
-Yes. And he described to me taking the scalpel and going in and going after that implant. And when he got to it, the damn thing moved. Yeah. And I guess he totally freaked out. And so he decided, no, it's not going to get the best of me. He went further in. He got to the implant again, and it moved again.
+[00:44:47] Art Bell:  
+And he described to me taking the scalpel and going in and going after that implant. And when he got to it, the damn thing moved.
+
+[00:44:56] Whitley Strieber:  
+Yeah.
+
+[00:44:56] Art Bell:  
+And I guess he totally freaked out. And so he decided, no, it's not going to get the best of me. He went further in. He got to the implant again, and it moved again.
 
 [00:45:06] Whitley Strieber:  
 That's right.
@@ -1796,7 +1802,7 @@ Oh, I know. Yeah.
 Anyway, listen. You had an encounter in a hotel room of all places.
 
 [01:49:27] Whitley Strieber:  
-Of all places.
+Yes, of all places.
 
 [01:49:28] Art Bell:  
 And I'm wondering what basically what you took away from it. You said I wouldn't like the answers.

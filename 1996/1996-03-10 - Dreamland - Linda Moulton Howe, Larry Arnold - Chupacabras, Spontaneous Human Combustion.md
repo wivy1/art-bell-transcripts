@@ -40,13 +40,25 @@ Exactly. And the one that I like, I'm going to explain you. It had two puncture 
 Right. Okay. And the bird is on its back.
 
 [00:05:43] Carlos Soto (recording):  
-On its back, and no more external puncture wounds. That's it. Okay. Two. Two, right and left side.
+On its back, and no more external puncture wounds. That's it.
+
+[00:05:48] Linda Moulton Howe (recording):  
+Okay. Two.
+
+[00:05:50] Carlos Soto (recording):  
+Two, right and left side.
 
 [00:05:51] Linda Moulton Howe (recording):  
 Okay.
 
 [00:05:52] Carlos Soto (recording):  
-When I just open the bird, okay. Mm-hmm. On its pectoral muscle, okay.
+When I just open the, the bird, okay.
+
+[00:05:55] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:05:56] Carlos Soto (recording):  
+On its pectoral muscle, okay.
 
 [00:05:59] Linda Moulton Howe (recording):  
 Right.

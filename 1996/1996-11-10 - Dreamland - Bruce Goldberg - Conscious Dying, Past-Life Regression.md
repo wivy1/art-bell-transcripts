@@ -109,13 +109,19 @@ The hypnotic state. I think he did. He write the book The Soul Traveler, I belie
 Oh, that's right.
 
 [00:10:24] Bruce Goldberg:  
-Yes, I know Al. But as a matter of fact, he was on a power conscious dying with the Expo last weekend. So I know.
+Yes, I know Al. But as a matter of fact, he was on a panel on conscious dying with the Expo last weekend. So I know.
 
 [00:10:28] Art Bell:  
-Uh huh. Well, is that about right? And now I've felt
+Uh huh. Well, is that about right? And now I've felt this rushing.
 
 [00:10:30] Bruce Goldberg:  
-This rushing. This is what the Tibetans would call the swoon. If you read the Tibetan Book of the Dead, they use the word swoon, and they're not referring to somebody having a Southern belle fainting episode.
+Yes. This is what, this is what the Tibetans would call the swoon.
+
+[00:10:33] Art Bell:  
+The swoon.
+
+[00:10:33] Bruce Goldberg:  
+If you read the Tibetan Book of the Dead, they use the word swoon, and they're not referring to somebody having a Southern belle fainting episode.
 
 [00:10:40] Art Bell:  
 Right.

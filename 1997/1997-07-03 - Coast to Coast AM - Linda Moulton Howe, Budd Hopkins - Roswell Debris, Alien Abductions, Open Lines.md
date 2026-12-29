@@ -1049,7 +1049,13 @@ A new moon.
 A new moon is what we're going to have.
 
 [01:47:06] Caller 7:  
-Yes. Okay. Something very significant is going to happen on Roswell on that day, and the Mars Pathfinder mission. I know. There's
+Yes.
+
+[01:47:06] Art Bell:  
+Yes.
+
+[01:47:07] Caller 7:  
+Okay. Something very significant is going to happen on Roswell on that day, and the Mars Pathfinder mission. I know. There's
 
 [01:47:15] Art Bell:  
 Yeah okay all right thank you. There is a lot of synchronicity. There's no question. We talked to Linda a little while ago, and there was a tremendous thunderstorm building over Roswell. A gigantic cumulus cloud building over Roswell, and they had some pretty big winds earlier tonight. And there is in fact a new moon. It's pitch dark out there. I'll tell you what, where I am, the Milky Way extends clearly from one horizon in roughly the south all the way across the top of the sky to the other horizon in the north. It is absolutely incredible, and this is occurring on a new moon night, and so that gentleman is absolutely correct-not full moon, as he first suggested, but new moon. There is a big new moon out there. All right, we're going to break, but not with that. I wanted to break with this. This is what I want. All right, we're going to break here at the bottom of the hour, and again, we're holding the line open for Roswell. Those of you down there involved in all that's going on, Roswell only-it's a new moon. I wonder if it's going to be a new beginning. And just about 12 hours from now, we'll be half an hour away from the first Pathfinder signals. I'm Art Bell.
@@ -1355,10 +1361,16 @@ Okay, wonderful. Another thing I was thinking about: Have you had any reports of
 With our governments.
 
 [02:06:39] Caller 13 (Dan):  
-Yes. No.
+Yes.
+
+[02:06:40] Art Bell:  
+No.
+
+[02:06:41] Caller 13 (Dan):  
+Okay.
 
 [02:06:41] Art Bell:  
-Okay. Not recent ones.
+Not, not, not recent ones.
 
 [02:06:44] Caller 13 (Dan):  
 Well, I've been looking at some reports that I picked up off the website, talking about different dates, April 20th.

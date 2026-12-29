@@ -1418,7 +1418,7 @@ Meditated, and for a little while, nothing happened. And I had a little handicap
 Right. Right. Right. Right.
 
 [01:26:40] Augie Nost:  
-In front of the eyelids.
+Inside the eyelids.
 
 [01:26:41] Art Bell:  
 Right. I've seen them.

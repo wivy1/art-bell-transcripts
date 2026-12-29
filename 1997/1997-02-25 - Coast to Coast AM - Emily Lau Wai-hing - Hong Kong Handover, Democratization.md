@@ -146,10 +146,10 @@ I mean, how do you draw the line between reporting and advocacy? I mean, the min
 And how do you squash assembly in a place like Hong Kong, which is nothing but one giant assembly of the people anyhow?
 
 [00:20:18] Emily Lau Wai-hing:  
-Well, they say that in future, if you want to have an assembly, you go to the commissioner of police to get his permission. Yeah, well, that's actually- don't laugh.
+Well, they say that in future, if you want to have an assembly, you go to the commissioner of police to get his permission. Yeah, well, that's actually- don't laugh. That was the case a few years ago.
 
-[00:20:28] Art Bell:  
-That was a few years ago. It is.
+[00:20:29] Art Bell:  
+Well, I'm sorry. It - it is.
 
 [00:20:31] Emily Lau Wai-hing:  
 We only changed that very recently when the British, of very late, suddenly found a conscience and said that, "Oh, we should not have such harsh laws." So they changed them, and the Chinese got very, very upset, saying, "You have had all these harsh, the harsh laws all these years. Now you're about to leave, and you change them, you give the people more democracy? No way, we're going to bring them back."

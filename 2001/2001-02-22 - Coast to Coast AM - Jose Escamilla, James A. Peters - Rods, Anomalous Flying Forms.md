@@ -416,13 +416,19 @@ Yeah, isn't that ridiculous?
 Yeah, this is some kind of synthetic stuff. You know.
 
 [00:35:47] Caller 3:  
-Yeah. Oh, synthetic is man-made. That's from an oil. Most of the synthetic are made from oil,
+Yeah. Oh, synthetic is man-made. That's from an oil. Most of the synthetics are made from oil.
 
-[00:35:53] Art Bell:  
-Right? Which I suppose way back when, perhaps was dinosaur.
+[00:35:52] Art Bell:  
+Yeah, there you are. Right. Which I suppose way back when, perhaps-
+
+[00:35:57] Caller 3:  
+Was at one point.
+
+[00:35:57] Art Bell:  
+Dinosaur, dinosaur.
 
 [00:35:58] Caller 3:  
-Dinosaur. Right. Exactly.
+Right. Exactly.
 
 [00:36:00] Art Bell:  
 Spiritual dinosaur.
@@ -1193,13 +1199,31 @@ Yeah, but now wait a minute, Jose. If you think it's showing off for the camera,
 Well, in a playful way, you know, dolphins come up and bump swimmers, and they swim circles around people. You know, maybe it's maybe that's its way of you know, it's free flight, man. It's just reacting to this guy. And when the base jumpers go to this particular pit, which is in northern Mexico, there's tons of rods that fly around them, man. And you know, maybe it's just a-
 
 [01:16:49] Art Bell:  
-Well. You know, I think the reason for this is because of the speed of the jumpers.
+Well, you know, I think-
+
+[01:16:50] Jose Escamilla:  
+Playful thing.
+
+[01:16:51] Art Bell:  
+The reason for this is because of the speed of the jumpers.
 
 [01:16:55] Jose Escamilla:  
 Yeah,
 
 [01:16:55] Art Bell:  
-I really think we're onto something there. In other words, normally to a rod, we're probably like a pillar of salt, exactly, not moving at all. But when we're going at terminal velocity, we're getting into rod country.
+I really think we're onto something there. In other words-
+
+[01:16:58] Jose Escamilla:  
+I think so too.
+
+[01:16:58] Art Bell:  
+Normally to a rod, we're probably like a pillar of salt-
+
+[01:17:03] Jose Escamilla:  
+Exactly.
+
+[01:17:03] Art Bell:  
+Not moving at all. But when we're going at terminal velocity, we're getting into rod country.
 
 [01:17:08] Jose Escamilla:  
 Yeah, in the high velocity area, so they're looking at well, let's see what this thing is. I've never seen that before. You know, it's an amazing shot, and I'm really happy with that shot because that eliminates any kind of creature that can do that. You won't see a bird or swallow or anything that can do that kind of maneuver, that I know of anyway.

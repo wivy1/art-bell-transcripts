@@ -1412,10 +1412,10 @@ Aye, aye, aye.
 And, of course, the family can't hear it. And you know, the thing that really, really sticks with me is that horrible growl at the end of that. Yeah.
 
 [01:43:38] Art Bell:  
-What do you mean the family can't hear it?
+What do you mean the family can't hear it? What do you mean?
 
 [01:43:40] Jimmy Chunga:  
-What do you mean? They don't. They don't hear the demon speaking. As the little boy doesn't hear it, the dad doesn't hear it.
+They don't. They don't hear the demon speaking. As the little boy doesn't hear it, the dad doesn't hear it.
 
 [01:43:47] Brendan Cook:  
 Yeah. When this happened, I mean, it's it goes back to what we were saying about EVP. They're not hearing any of this. And then, can you imagine what a shock that is to go back and hear it?
@@ -2690,10 +2690,10 @@ Yeah. You know, I could actually hear the motor head in one of them.
 Exactly. Yeah.
 
 [02:55:45] Caller 1 (Eddie):  
-You could tell that was the older one. Yeah.
+You could tell that was the older one.
 
-[02:55:47] Art Bell:  
-Yep.
+[02:55:46] Art Bell:  
+Yeah. Yep.
 
 [02:55:48] Jimmy Chunga:  
 You know, and also to keep the credibility of the GIS, there's something that that I, you know, I feel I have to tell you because this is my occupation, is you know using you know Pro Tools and Ableton and you know a lot of these different software programs, because that's my occupation. I don't actually do this. All of this stuff is actually done by Brendan. I don't touch it at all because I don't want anybody to get the crazy, you know, to think that you know I have in some way because I'm a professional at it. I've in some way manipulated anything or over processing it.

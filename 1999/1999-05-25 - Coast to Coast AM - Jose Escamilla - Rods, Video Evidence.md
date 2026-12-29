@@ -508,10 +508,10 @@ Mm-hmm.
 And capture one. Or would it just sail right through the metal box the way it does Earth or the water?
 
 [00:33:54] Jose Escamilla:  
-Well, that's the curious thing about science. I mean, you know, we're dealing with an unknown entity, so we don't know what it's going to take to capture one. It's going to be trial and error, just like it's been with video capturing of them. It's been trial and error until we found a way to capture them where it's irrefutable that they exist. So now we have to attempt to capture something that we can barely see, and we're going to have to use traps and different techniques.
+Well, that's the curious thing about science. I mean, you know, we're dealing with an unknown entity, so we don't know what it's going to take to capture one. It's going to be trial and error, just like it's been with video capturing of them. It's been trial and error until we found a way to capture them where it's irrefutable that they exist. So now we have to attempt to capture something that we can barely see with - and we're going to have to use traps and different techniques.
 
 [00:34:23] Art Bell:  
-All right, is there - Let me ask this: Is there any indication that they exist more frequently around power lines or lights or street lights, or electrical things, or what do you know?
+All right, is there - Let me - let me ask this: Is there any indication that they exist more frequently around power lines or lights or street lights, or electrical things, or what do you know?
 
 [00:34:36] Jose Escamilla:  
 Okay, I've got to tell you something very curious.
@@ -958,10 +958,16 @@ Okay.
 Look, folks, you know on a long trip you end up with a gazillion bugs smashed on your window, but you also end up with tiny, tiny little streaks of something. And how do you know that all those little teeny ones are bugs? Maybe they're rods.
 
 [01:04:11] Jose Escamilla:  
-Yeah. I'll tell you something that happened to us last year. We were - me and Jim Peters and Ken Swartz, who's a biologist. We were going to an X-Files premiere, the first X-Files episode in Colorado. It had been snowing. It was really cold outside. We were driving, and something hit the windshield. I thought it was a bat or a bird. Okay. And it left a trace, you know, water trace, whatever. Something else. We pulled over, and all of a sudden, the trace of something hit in the windshield, and it was a dark looking thing. And it was cold outside, so we ruled out an insect. We thought it was a bird. It left a trace, something had hit the windshield, but then it vanished. I mean, it dissipated. So, you know, we breathed air on the windshield, and we could see traces of something that hit it, but there was no blood. There was no feathers. I mean, who -
+Yeah. I'll tell you something that happened to us last year. We were - me and Jim Peters and Ken Swartz, who's a biologist. We were going to an X-Files premiere, the first X-Files episode in Colorado. It had been snowing. It was really cold outside. We were driving, and something hit the windshield. I thought it was a bat or a bird. Okay. And it left a trace, you know, water trace, whatever. Something else. We pulled over, and all of a sudden, the trace of something hit in the windshield, and it was a dark looking thing. And it was cold outside, so we ruled out an insect. We thought it was a bird. It left a trace, something had hit the windshield, but then it vanished. I mean, it dissipated. So, you know, we breathed air on the windshield, and we could see traces of something that hit it, but there was no blood.
+
+[01:04:57] Art Bell:  
+Uh-huh.
+
+[01:04:57] Jose Escamilla:  
+There was no feathers. I mean, who are -
 
 [01:04:59] Art Bell:  
-Rods, we don't know what they are, but they don't appear to have blood, do they?
+Well, rods, we don't know what they are, but they don't appear to have blood, do they?
 
 [01:05:04] Jose Escamilla:  
 No, they don't. As far as I know.

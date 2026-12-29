@@ -1883,10 +1883,16 @@ And that was your trip on the ship?
 No, no, I didn't get that far yet.
 
 [01:52:27] Art Bell:  
-Well, we don't have any more time, so I mean, you've taken us there as far as you can get us in this call. I'm afraid the, I guess, the ship trip will have to wait. Bette Davis, eyes, wild card line. You're on the air. Hello. Hello.
+Well, we don't have any more time, so I mean, you've taken us there as far as you can get us in this call. I'm afraid the, I guess, the ship trip will have to wait. Bette Davis, eyes, wild card line. You're on the air. Hello.
+
+[01:52:42] Caller 19 (John):  
+Hello.
+
+[01:52:42] Art Bell:  
+Hello.
 
 [01:52:43] Caller 19 (John):  
-Hello. Hi, this is John in Texas.
+Hi, this is John in Texas.
 
 [01:52:45] Art Bell:  
 Hey, John.

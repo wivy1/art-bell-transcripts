@@ -694,10 +694,10 @@ No. People, we've trained so so many thousands of students. They're trained to d
 And more accurately?
 
 [01:13:45] Edward A. Dames:  
-Far far more accurately, far faster because you have you can eliminate the error rates. You know, you have the. It's not like the Tom Cruise movie. What was that? Yeah,
+Far far more accurately, far faster because you have you can eliminate the error rates. You know, you have the. It's not like the Tom Cruise movie. What was that?
 
 [01:13:59] Art Bell:  
-Yeah. But what I'm trying to say is, Ed. The point I was trying to make is, you can't say, Hey, Ed Dames, you know, during this next break, take a look at this or that and report back to us very quickly on and give us a you know an answer. You cannot do that.
+Yeah, yeah. But what I'm trying to say is, Ed. The point I was trying to make is, you can't say, Hey, Ed Dames, you know, during this next break, take a look at this or that and report back to us very quickly on and give us a you know an answer. You cannot do that.
 
 [01:14:13] Edward A. Dames:  
 No, no, we're not psychics. We avail ourselves of the same faculty that psychics use, but we do this very, very systematically and very, very rigorously. That's how we train. That's what I do for half of my living is -

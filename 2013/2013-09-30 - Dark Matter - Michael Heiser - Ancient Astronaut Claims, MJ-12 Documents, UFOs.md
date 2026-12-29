@@ -299,7 +299,7 @@ Yeah, for instance, you'd be looking at a Hillenkoetter document that matched th
 No, no,
 
 [00:59:54] Michael Heiser:  
-Because they're different people, and she just flagged you know again 8 of the 17 just sort of you know stuck out like sore thumbs, you know, to her that she just thought there's just something not right here, and she flagged those right off the bat. The other ones were didn't pass the test for you know other reasons, but those eight, she said, there's eight in here that just they just look suspicious.
+Yeah, because they're different people, and she just flagged you know again 8 of the 17 just sort of you know stuck out like sore thumbs, you know, to her that she just thought there's just something not right here, and she flagged those right off the bat. The other ones were didn't pass the test for you know other reasons, but those eight, she said, there's eight in here that just they just look suspicious.
 
 [01:00:19] Art Bell:  
 Okay, and my next question for you, Mike, would be the UFO community. In other words, when you came out with these findings, how did the UFO community react to it? Was there a lot of anger? Were people lashing out at you, or what happened?
@@ -587,10 +587,10 @@ Well, one of the things he did say, I want you to address this is that look, if 
 Exactly, exactly exactly what I would expect. That phenomenon works just fine with the idea that the brain is a receiver or filter of consciousness. You do not need to have the idea that the brain produces consciousness or is consciousness to explain that. Both paradigms can explain that very same thing. Again, I think on one hand, what Alper's saying is, is I think more intelligent than weird stuff like the God helmet guy, you know, which I think is just ridiculous. So I'm going to give Alper credit for coming up with a more thoughtful idea. It's not unique with him. I mean, if anybody who's studied, again, this is something else I'm interested in the whole problem, quote unquote, of consciousness. gets into the mind-body problem, the mind-body issue, and neuroscience is-you know-neuroscientists are divided on this issue. I mean, I would want to know things like, well, why doesn't everyone believe in God? Then, why do some people who believe in God later embrace atheism?
 
 [01:51:19] Art Bell:  
-Well, the numbers are very high.
+Well, the numbers are pretty high though, Mike.
 
-[01:51:22] Michael Heiser:  
-Why are conceptions of God so different?
+[01:51:21] Michael Heiser:  
+Why are conceptions of - why are conceptions of God so different?
 
 [01:51:25] Art Bell:  
 Right. Let me repeat: the percentages are very very high. I mean, even if you go to islands,

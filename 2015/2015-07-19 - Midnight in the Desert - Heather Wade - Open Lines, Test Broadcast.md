@@ -1762,7 +1762,13 @@ Yeah. Well, it's you know I spent a lot of time in the news business and 20 year
 Yeah, you said you spent years in news.
 
 [01:53:22] Caller 14 (Randy):  
-Right. Yeah, well, I ended up with NBC Nightly News on Los Angeles as well. Finished up my career in that by the 1990s, right before the OJ stuff started, and I wanted out of it by then. It was turning too tabloid for me.
+Right. Yeah, well, I ended up with NBC Nightly News on Los Angeles is where I
+
+[01:53:28] Art Bell:  
+Wow.
+
+[01:53:28] Caller 14 (Randy):  
+finished up my career in that by the 1990s, right before the OJ stuff started, and I wanted out of it by then. It was turning too tabloid for me.
 
 [01:53:36] Art Bell:  
 Yeah, that's exactly. That's exactly.
@@ -2101,7 +2107,13 @@ It does. It does. It makes me a little bit nervous to think about him in charge.
 All right, let's try and go back to the lines here, and I'm going to give this a shot. Hello, probably somewhere in Asia. Hello. I'm waiting.
 
 [02:13:18] Caller 19 (Charlie):  
-Yes, hello. Hi, this is Charlie.
+Hello.
+
+[02:13:18] Art Bell:  
+Yes, hello.
+
+[02:13:20] Caller 19 (Charlie):  
+Hi, this is Charlie.
 
 [02:13:22] Art Bell:  
 Charlie, where are you, Charlie?

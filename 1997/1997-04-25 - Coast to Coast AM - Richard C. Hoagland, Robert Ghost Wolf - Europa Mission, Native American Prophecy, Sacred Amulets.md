@@ -741,10 +741,16 @@ Yes.
 Their hands were crossed; they're touching each other, and they were both wearing these amulets. They were given to me because the people didn't know what to do with them. The story behind it is that the farmer who discovered them and was with his backhoe on his big farm wanted to. He dug down into the pyramid and found these chambers alongside where the burial chambers were in a mound. And when he went down into the chambers, he not only found the amulets, but there were several statues. I don't know how many, some 4 to 5 feet tall, that basically reflected the images that we see on the amulets. The interesting thing about the amulets is that they're over 10,000 years old, and they represent what could be called the winged beings or what looks like Horus, the Egyptian god.
 
 [01:11:15] Art Bell:  
-All right, this first stone shows an image of what looks to me like, you know, it's really hard to say, but some kind of bird. I would say some sort of winged creature. Is that is that yes?
+All right, this first stone shows an image of what looks to me like, you know, it's really hard to say, but some kind of bird. I would say some sort of winged creature.
 
-[01:11:31] Robert Ghost Wolf:  
-Yes. And they're the winged beings. Ken Carey wrote about them in a book called the *Return of the Bird Tribes*.
+[01:11:28] Robert Ghost Wolf:  
+Mm-hmm.
+
+[01:11:29] Art Bell:  
+Is that, is that your take?
+
+[01:11:30] Robert Ghost Wolf:  
+Yes. Yes. And they're the winged beings. Ken Carey wrote about them in a book called the *Return of the Bird Tribes*.
 
 [01:11:38] Robert Ghost Wolf:  
 And what will if if they go into those pictures? I also have petroglyphs that tell of ancient sightings where these figures are again duplicated. They're all over the place. I mean, there's I can take you to Central Idaho. I can take you to Illinois. I can take you up to Minnesota. I can take you to parts of New Mexico and down to South America where these wing beings appear. There are many carvings and petroglyphs in the stones of these wing beings, all throughout the St. Louis area where the mounds are, and they're just very interesting. The reason why I have them up on the web is because someone like me, who could be considered a nut or a kook-
@@ -1293,7 +1299,13 @@ Oh, may I say one thing?
 Yes.
 
 [02:48:58] Art Bell:  
-There was a story the day before yesterday that scared the heck out of me. Again, from the Antarctic, indicating that scientists have just discovered that simple-celled animals have had their DNA structure modified by the increased UV radiation. It is the first time. You know, you've heard of sores on the fish and all the rest of it. We've heard of all of that. Right. But this is the first time that we have chronicled a modification of DNA from changing environmental conditions-scary, scary stuff.
+There was a story the day before yesterday that scared the heck out of me. Again, from the Antarctic, indicating that scientists have just discovered that simple-celled animals have had their DNA structure modified by the increased UV radiation. It is the first time. You know, you've heard of sores on the fish and all the rest of it. We've heard of all of that.
+
+[02:49:24] Robert Ghost Wolf:  
+Right.
+
+[02:49:25] Art Bell:  
+But this is the first time that we have chronicled a modification of DNA from changing environmental conditions-scary, scary stuff.
 
 [02:49:37] Robert Ghost Wolf:  
 Well, yeah, we're mutating, and again, we are responsible for a lot of those frequencies.
@@ -1744,7 +1756,19 @@ Been there, or have you heard about it?
 I've heard about it.
 
 [03:34:18] Caller 7:  
-Okay, Walt Disney. He was showing this park years ago, and in this park, will answer all Art Bell's questions. Okay, Art. There's all these your writings in there that resemble Roswell, as in the piece of angle iron that was seen there, with all the writings onto it. Yes, and also the same writings that you're describing that were seen on the same vehicle, like this your military vehicle over in England. Yes. Okay. These writings are all over these rocks. I've seen this when I was eight years old.
+Okay, Walt Disney. He was showing this park years ago, and in this park, will answer all Art Bell's questions. Okay, Art. There's all these your writings in there that resemble Roswell, as in the piece of angle iron that was seen there, with all the writings onto it?
+
+[03:34:36] Art Bell:  
+Yes.
+
+[03:34:37] Caller 7:  
+And also the same writings that you're describing that were seen on the same vehicle, like this your military vehicle over in England?
+
+[03:34:44] Art Bell:  
+Yes.
+
+[03:34:45] Caller 7:  
+Okay. These writings are all over these rocks. I've seen this when I was eight years old.
 
 [03:34:48] Art Bell:  
 All right. On the it's true, Robert. On the iron bars that were discovered along with the control hand control panels.
@@ -2066,12 +2090,12 @@ That's the way to do a promo.
 All right. First of all, I just wanted to say thank you to you. You're an inspiration to everyone out here who's listening.
 
 [04:07:38] Art Bell:  
-Thank you. All right,
+Thank you.
 
-[04:07:40] Caller 13 (Daniel):  
-Mr. Ghost Wolf.
+[04:07:39] Caller 13 (Daniel):  
+All right, Mr. Ghost Wolf.
 
-[04:07:41] Art Bell:  
+[04:07:41] Robert Ghost Wolf:  
 Yes.
 
 [04:07:42] Caller 13 (Daniel):  

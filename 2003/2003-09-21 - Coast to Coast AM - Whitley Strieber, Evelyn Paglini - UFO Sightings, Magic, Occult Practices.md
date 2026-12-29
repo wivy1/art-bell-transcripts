@@ -399,7 +399,13 @@ Yes,
 You know we found on the electron microscope there is no connection between the magnesium and bismuth layers. There, it's just empty.
 
 [00:36:09] Art Bell:  
-It's incredible, isn't it? Yeah. Yes, I know.
+It's incredible, isn't it?
+
+[00:36:10] Whitley Strieber:  
+Yeah.
+
+[00:36:10] Art Bell:  
+Yes, I know.
 
 [00:36:11] Whitley Strieber:  
 It's extraordinary. That that is both of those are hyper technological materials. They are beyond our technological knowledge.
@@ -885,10 +891,16 @@ I can imagine.
 Recently, in the entertainment field alone, especially in the music industry, the last seven or eight years, an awful lot of voodoo, an awful lot of Santería and black magic is being used against the celebrities.
 
 [01:14:32] Art Bell:  
-Really? Really?
+Really?
+
+[01:14:33] Evelyn Paglini:  
+So-
+
+[01:14:33] Art Bell:  
+Really?
 
 [01:14:34] Evelyn Paglini:  
-Oh yeah, magic here in Hollywood is very, very strong and very much alive.
+You- oh yeah, magic here in Hollywood is very, very strong and very much alive.
 
 [01:14:38] Art Bell:  
 Much more than we would imagine out here.
@@ -1727,10 +1739,22 @@ Yeah. How much help the craft is to her in her profession?
 If she became very proficient at it, it would increase by 80%.
 
 [02:01:04] Art Bell:  
-Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Oh wait a minute. Push the button, dummy. There you go. Hello. Yes, sir. Hi. You're on the air.
+Wildcard line, you're on the air with Dr. Evelyn Paglini. Hello. Oh wait a minute. Push the button, dummy. There you go. Um.
+
+[02:01:13] Caller 2 (Michael):  
+Hello.
+
+[02:01:13] Art Bell:  
+Yes, sir. Hi. You're on the air.
 
 [02:01:16] Caller 2 (Michael):  
-Hello, Miss Paglini. Yes. I have a question in reference to the terminology hex.
+Hello, Miss Paglini?
+
+[02:01:18] Evelyn Paglini:  
+Yes.
+
+[02:01:20] Caller 2 (Michael):  
+I have a question in reference to the terminology hex.
 
 [02:01:24] Evelyn Paglini:  
 What is your first name? What is your first name, sir?

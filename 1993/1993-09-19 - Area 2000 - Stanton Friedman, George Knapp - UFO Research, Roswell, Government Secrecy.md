@@ -972,7 +972,7 @@ Well, I don't know if it has anything to do with UFOs or not.
 You wanted an address, is the note I got? Is that correct?
 
 [01:33:43] Caller 6:  
-Yes, that's where I'm at.
+Yes, that's what I'd like.
 
 [01:33:44] Art Bell:  
 What? What? You want an address from my guest?
@@ -981,7 +981,13 @@ What? What? You want an address from my guest?
 Sure.
 
 [01:33:47] Art Bell:  
-All right, thank you. Thanks. All right, go ahead, Stan. Give it out again.
+All right, thank you.
+
+[01:33:48] Caller 6:  
+Thanks.
+
+[01:33:49] Art Bell:  
+All right, go ahead, Stan. Give it out again.
 
 [01:33:51] Stanton Friedman:  
 Okay, send a self-addressed stamped envelope for free information to Stan Friedman, Post Office Box 958, Houlton, H-O-U-L-T-O-N, Maine, M-E 04730, and a phone number, R 506-457-0232.

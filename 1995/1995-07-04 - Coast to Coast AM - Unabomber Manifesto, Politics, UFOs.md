@@ -1094,10 +1094,16 @@ And what you do is you take them over to the toilet and make sure the toilet's r
 That's- that's- you know why, though?
 
 [01:41:17] Caller 15 (Pete):  
-You got to why they got fleas
+You got to.
 
-[01:41:20] Art Bell:  
-They got fleas and disease. Well, yeah, but- yeah, but you don't have to touch the mouse.
+[01:41:18] Art Bell:  
+Why?
+
+[01:41:18] Caller 15 (Pete):  
+They got fleas. They got fleas and disease.
+
+[01:41:21] Art Bell:  
+Well, yeah, but- yeah, but you don't have to touch the mouse.
 
 [01:41:24] Caller 15 (Pete):  
 Yeah that's right I don't have to touch the mouse.
@@ -1513,7 +1519,13 @@ Right?
 That's right. That's what I thought. All right. Well, thank you very much for the call. But somehow your solution is pretty distasteful. I mean, yeah, sure. You know, I had somebody like this yesterday who called. You know, basically, the old people ought to be put away. The sickly people ought to be put away. The genetic misfits ought to be eliminated from reproducing. We should consider those who are a drag on society. You know, we're talking chamber here, right? Time to report to the chamber. Your time's up. We've decided you're not really useful anymore. You're lollygagging around all day. Time for the gas. I don't know. I don't know, folks. First-time caller line. You're on the air.
 
 [02:16:10] Caller 21 (Richard):  
-Hello, Art. Hello. This is Richard in Lafayette, Indiana.
+Hello, Art.
+
+[02:16:11] Art Bell:  
+Hello.
+
+[02:16:11] Caller 21 (Richard):  
+This is Richard in Lafayette, Indiana.
 
 [02:16:13] Art Bell:  
 Yes,
@@ -2209,7 +2221,13 @@ The administration is saying, "Well, it seems like circumstantial evidence to us
 West of the Rockies, you're on the air. Hi.
 
 [03:18:05] Caller 29 (Kurt):  
-Hi, Art Bell. Yes, this is- Art, Kurt from Phoenix.
+Hi, Art Bell.
+
+[03:18:06] Art Bell:  
+Yes.
+
+[03:18:06] Caller 29 (Kurt):  
+This is, uh, Kurt from Phoenix.
 
 [03:18:08] Art Bell:  
 Yes, sir.

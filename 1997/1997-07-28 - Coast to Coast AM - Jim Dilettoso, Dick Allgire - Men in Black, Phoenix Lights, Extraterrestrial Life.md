@@ -77,10 +77,10 @@ And another thing I wanted to ask you: if you're going to have Colonel Corso on 
 Yes.
 
 [00:27:53] Caller 1 (John):  
-Oh, they do. Oh, sure.
+Oh, they do.
 
-[00:27:55] Art Bell:  
-You know what it said?
+[00:27:54] Art Bell:  
+Oh, sure. You know what it said?
 
 [00:27:55] Caller 1 (John):  
 Yes, sir.
@@ -464,10 +464,16 @@ Well, it was last week through the twenty sixth.
 Oh,
 
 [00:38:37] Art Bell:  
-You're suffering. You're suffering the Haynes time compression syndrome. From Roswell.
+You're suffering. You're suffering the Haynes time compression syndrome.
 
-[00:38:43] Caller 7:  
-Yeah. All right. Sorry, I'll just talk to you later.
+[00:38:42] Caller 7:  
+From Roswell.
+
+[00:38:43] Art Bell:  
+Yeah.
+
+[00:38:44] Caller 7:  
+All right. Sorry, I'll just talk to you later. Bye.
 
 [00:38:48] Art Bell:  
 All right. Live long and prosper. Oh, west of the Rockies, you're on the air. Good morning.
@@ -821,10 +827,10 @@ And if you add to that the Argentina story of the fact that down there they now 
 Very worrisome. This man had vacuumed out a mouse nest in his house using a vacuum cleaner and wasn't wearing a dust mask or anything. And they advised us that should you need to clean out a mouse nest, you should use rags, soap, in what do you call it, chlorine bleach. So and we're not safe here in Oregon because of course mice can get into boxes of cereal and whatever on trucks and come across from you know manufacturing process.
 
 [01:00:08] Art Bell:  
-Not something you'd want to find in boxes of cereal.
+Not something you'd want to find in boxes of cereal. Oh, not at all.
 
-[01:00:11] Caller 14 (Pete):  
-Oh, not at all. Well, you know they get out and they breed and pass their stuff onto the mice down here in Oregon.
+[01:00:13] Caller 14 (Pete):  
+Well, you know they get out and they breed and pass their stuff onto the mice down here in Oregon.
 
 [01:00:17] Art Bell:  
 I know, but I mean, imagine pouring your Wheaties right and sticking up from your bowl, perhaps either prior to or after you've added the milk, would be a furry little tail. On my talking animals line, you're on the air. Hello.
@@ -2574,10 +2580,28 @@ That's the main thing.
 I mean, why?
 
 [02:40:54] Caller 32 (Elvis Presley):  
-Ah, well, one thing is very hard to get through.
+Ah, well, for one thing, it's very hard to get through.
 
 [02:40:59] Art Bell:  
-Why? No, but what I'm saying is, generally when people, I realize it, when people get through, though, they usually have something on their mind they want to talk about.
+Why?
+
+[02:40:59] Caller 32 (Elvis Presley):  
+And, uh-
+
+[02:41:00] Art Bell:  
+No, but I mean, what I'm saying is, generally-
+
+[02:41:02] Caller 32 (Elvis Presley):  
+Yeah, very, very hard.
+
+[02:41:03] Art Bell:  
+Generally when people, I realize it, when people-
+
+[02:41:05] Caller 32 (Elvis Presley):  
+Yeah.
+
+[02:41:06] Art Bell:  
+Get through, though, they usually have something on their mind they want to talk about.
 
 [02:41:09] Caller 32 (Elvis Presley):  
 Oh, definitely, I do. Definitely, I do, sir.

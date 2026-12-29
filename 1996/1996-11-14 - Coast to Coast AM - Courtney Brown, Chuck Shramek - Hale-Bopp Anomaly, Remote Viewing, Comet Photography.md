@@ -107,10 +107,10 @@ Once again, here I am. Good morning, everybody. Professor Courtney Brown from Em
 Art,
 
 [00:21:47] Art Bell:  
-Yes, sir. All right. You know,
+Yes, sir. All right.
 
 [00:21:49] Courtney Brown:  
-I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our own modernized version of that. I'm an academic, and all academics improve and change things. My graduate students, if they're any good, and if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
+You know, I- I might mention for those viewers, for those listeners who are new, for the new affiliates, that the remote viewing process was originally developed for espionage purposes. But we here at the Farsight Institute do not use it for that any longer. We use it for exploration. We use it for learning more about medical procedures, diagnostic procedures, looking into the cosmos. We use our own modernized version of that. I'm an academic, and all academics improve and change things. My graduate students, if they're any good, and if I'm any good as a teacher, they will always improve what I do and the next generation of thought. Thought always improves and goes on. That doesn't mean anything was wrong with the original military versions at all, but it means that everything changes and modernizes and we when we teach this modern form of remote viewing, we're teaching something that is derived from the military. Four of us in our group were originally trained by different people in the military that started this institute, but none of us were in the military and none of us took place took part in that original project. And for people who want to know about that original project, it's best to talk directly to various other people, not just one but many people who were involved.
 
 [00:23:13] Art Bell:  
 How how far how far, Professor, have you modified the protocols from the original military protocols?
@@ -338,10 +338,10 @@ Oh, you do! Oh, I didn't realize you worked for them.
 Yes.
 
 [00:42:04] Art Bell:  
-All right. Well, that that makes you. Well,
+All right. Well, that that makes you almost-
 
 [00:42:06] Chuck Shramek:  
-Technically, I work for Shadow Broadcasting, and they do news, and it's complex.
+Well, technically, I work for Shadow Broadcasting, and they do news, and it's complex.
 
 [00:42:10] Art Bell:  
 Well, it's in the family, right?

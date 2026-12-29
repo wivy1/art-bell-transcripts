@@ -172,13 +172,25 @@ Oh well, you're.
 Yeah, I'm hearing the radio.
 
 [00:31:28] Caller 3 (Joel):  
-It's off.
+Yeah, it's, it's off.
 
 [00:31:30] Art Bell:  
-There you go. Okay. All right. Now, so did you follow the tracks?
+There you go.
+
+[00:31:31] Caller 3 (Joel):  
+Okay.
+
+[00:31:31] Art Bell:  
+All right. Now, so did you follow the tracks?
 
 [00:31:33] Caller 3 (Joel):  
-Yes, sir, as far as I could. And I had what had happened is I was walking in snow and it was probably around May. The snow was starting to melt and I ran into a patch where there was some dryness. But I had seen a figurine and what I had seen was I was on its hind legs running. I couldn't, you know, I'd seen bear many a time, but just didn't run like a bear or whatnot. And that's why I was wanting to contact you. And you know, I believe that's what it was in my mind. But you know, that's why I was wanting to contact you.
+Yes, sir, as far as I could.
+
+[00:31:36] Art Bell:  
+And?
+
+[00:31:36] Caller 3 (Joel):  
+And I had, I had, what had happened is I was walking in snow and it was probably around May. The snow was starting to melt and I ran into a patch where there was some dryness. But I had seen a figurine and what I had seen was I was on its hind legs running. I couldn't, you know, I'd seen bear many a time, but just didn't run like a bear or whatnot. And that's why I was wanting to contact you. And you know, I believe that's what it was in my mind. But you know, that's why I was wanting to contact you.
 
 [00:32:07] Art Bell:  
 All right. Well, you have. I appreciate it. I don't know. I have no way of knowing. I just know that many people recently have been copping to the fact that they faked Sasquatch movies, that they faked tracks, and all kinds of other things. But on the other hand, a lot of people have seen creatures. Now, these creatures, in other words, both could be true. There could be plenty of fakes out there. We humans do that sort of thing, right? And there could also be real creatures out there. I mean, think about this: if there can be feral people, and that means people who have never encountered society at all ever, they have grown as human animals, mammals. I don't know. As it said in this story I read earlier tonight, one little boy who moved on all fours, on all fours, just like an animal. Never learned to walk. They didn't communicate with any known language. They just made hand signs. So, if there can be feral humans, there certainly can be creatures that we have not yet fully identified or are aware of on this planet. West of the Rockies, you're on the air. Hi.
@@ -1161,10 +1173,16 @@ Well, you're going to find a lot of Jupiters, and where the Earth-like planets u
 Doesn't this kind of scenario sadden you? I mean, to contemplate this, or are you just straightforward scientific about it? I mean, surely it must produce strong emotions in you as you think about it. It would in any person. So, how does it affect you?
 
 [01:59:22] Peter Ward:  
-Well, I would love there to be lots of life out there. I mean, it would be more interesting, I think, to be in sort of a zoologically rich universe.
+Well, I would love there to be lots of life out there. I mean, it would be more interesting, I think, to be in sort of a zoologically rich-
+
+[01:59:31] Art Bell:  
+Yes.
+
+[01:59:31] Peter Ward:  
+-universe.
 
 [01:59:32] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:59:32] Peter Ward:  
 On the other hand, I'm vastly influenced by several of my colleagues here, and I keep bringing up Don Brownlee, who's an amazing guy. You should get him on your show. He's just one of the most wonderful, cheerful, outgoing people, and yet his pessimism runs in an entirely different way than mine. His pessimism is about space travel.

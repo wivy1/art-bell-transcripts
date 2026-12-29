@@ -276,7 +276,7 @@ What it was originally developed is something to eliminate air breathing. I beli
 That would make sense. In other words, for deep divers, that sort of thing, right?
 
 [00:23:27] Caller 7 (John):  
-Yes, sir. Yes, sir. The pressure of oxygen in solution can be higher than it can be in air. At least that's my understanding of the way perfluorocarbon ventilation works.
+Diving. Yes, sir. Yes, sir. The pressure of oxygen in solution can be higher than it can be in air. At least that's my understanding of the way perfluorocarbon ventilation works.
 
 [00:23:46] Art Bell:  
 All right. Well, that makes absolute sense to me. And the Navy, I'm sure, would look at something of that sort. I suppose you could make very, very, very deep dives. There was a movie in which that was used, and it will come to me which movie it was. It was about a very deep diving platform, and then an alien. And why can't I think of the name of that movie? Really, a good movie too. Right on the tip of my tongue. First-time caller line. You're on the air.

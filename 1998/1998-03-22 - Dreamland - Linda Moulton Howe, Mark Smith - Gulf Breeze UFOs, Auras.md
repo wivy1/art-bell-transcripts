@@ -281,7 +281,13 @@ And you can actually see it. It's so simple. You know, at some point tonight, I'
 Oh, we'll take them through it. Definitely go through it. But you said it's physics. Your words, right?
 
 [00:25:16] Mark Smith:  
-Sure, because you can measure it. You know, science now is able to measure. There is an energy field outside of the human body. Granted, it's very close to, but it is not touching the human body, and it is anywhere from 0.05 volts to about they've measured some people that do this bioenergy therapy up to 80 volts. Really? Sure. There's a great healer here in Washington that I worked with. Again, Mietek Wirkus, he's a Polish emigre. In fact, he defected before the Berlin Wall came down. And you know, over there in the eastern former Eastern Bloc countries in Russia, they've been using this kind of arc healing, if you will, for 40, 50 years.
+Sure, because you can measure it. You know, science now is able to measure. There is an energy field outside of the human body. Granted, it's very close to, but it is not touching the human body, and it is anywhere from 0.05 volts to about they've measured some people that do this bioenergy therapy up to 80 volts.
+
+[00:25:40] Art Bell:  
+Really?
+
+[00:25:41] Mark Smith:  
+Sure. There's a great healer here in Washington that I worked with. Again, Mietek Wirkus, he's a Polish emigre. In fact, he defected before the Berlin Wall came down. And you know, over there in the eastern former Eastern Bloc countries in Russia, they've been using this kind of arc healing, if you will, for 40, 50 years.
 
 [00:26:07] Art Bell:  
 But 80 volts. Do you know the nature of that voltage? Has been measured as AC or DC?
@@ -329,7 +335,13 @@ And we asked them to do their thing, whatever that was. And he said we've measur
 Well, I don't know that. I wouldn't say that at all. As a matter of fact, I think it's been documented pretty well worldwide that yogis, for example, are able to control their own heart rate, their blood pressure. Most of their usually thought to be involuntary bodily functions can be controlled. So, no, I'm not a disbeliever at all. I'm so he came at this from a very skeptical point of view, then?
 
 [00:29:05] Mark Smith:  
-Correct, and I got to tell you that I got dragged into this kicking and screaming too. I came from a kind of scientific background, from a from viewpoint. I always thought I wanted to be a doctor, and I had learned how to see the aura, oh, 20 years ago when it was casually pointed out to me backstage in one of my other incarnations. I used to be a professional musician, and you mentioned earlier about the you know vibes being a '60s term. Sure. I got to play as an opening act for a lot of big rock groups, and in the mid to late '70s, I was doing opening acts for different members of the Grateful Dead. And
+Correct, and I got to tell you that I got dragged into this kicking and screaming too. I came from a kind of scientific background, from a from viewpoint. I always thought I wanted to be a doctor, and I had learned how to see the aura, oh, 20 years ago when it was casually pointed out to me backstage in one of my other incarnations. I used to be a professional musician, and you mentioned earlier about the you know vibes being a '60s term.
+
+[00:29:37] Art Bell:  
+Sure.
+
+[00:29:37] Mark Smith:  
+I got to play as an opening act for a lot of big rock groups, and in the mid to late '70s, I was doing opening acts for different members of the Grateful Dead. And
 
 [00:29:53] Art Bell:  
 No kidding,
@@ -857,7 +869,13 @@ Oh yeah, oh absolutely, yeah. Any living thing has you know much more energy tha
 Really?
 
 [01:23:52] Mark Smith:  
-Yes. You take a magnet and do a little bar magnet or circular magnet from your refrigerator. Yes. And put it near the aura of the plant, and it will literally completely dissolve the aura. You'll see the aura completely vanish. It completely.
+Yes. You take a magnet and do a little bar magnet or circular magnet from your refrigerator.
+
+[01:23:57] Art Bell:  
+Yes.
+
+[01:23:57] Mark Smith:  
+And put it near the aura of the plant, and it will literally completely dissolve the aura. You'll see the aura completely vanish. It completely.
 
 [01:24:06] Art Bell:  
 All right, all right, all right. That's very interesting. I'll tell you where I was headed with this. If animals have auras, you said that auras in humans are a manifestation of soul, the fact of our soul. So the question would be, does the presence of an aura in an animal indicate a soul?
@@ -1037,7 +1055,13 @@ To talk with Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies,
 Well, once again, here I am. Some remarkable results coming in, remarkable. I'll read you one in a moment from a geologist I know, and you probably know too, named Jim Berkland. All right, my guest is Mark Smith, and the reaction to him is very positive. There is a fellow that I interview from time to time, an expert, Jim Berkland, who, as a matter of fact, is and has been the only official geologist for a California county in the history of California counties, and he writes the following to you, Mark, feeling a bit foolish. I mean, he's a geologist after all. I tried the aura bit in front of the bathroom mirror. Within 30 seconds, I saw my aura bordering my head and shoulders, but not around a can of hairspray that I held next to my head. The color was lemon yellow. It was about an inch wide, but something bulged out to about six inches. Weird. Signed, geologist Jim Berkland. Is that typical?
 
 [01:41:03] Mark Smith:  
-Yeah, typically the aura around the body does not stay either tremendously stationary or uniform. Some people actually have geometric shapes. Your geologist friend, maybe because he works with stones, has this in his aura. I don't know. I'm kind of kidding there. Sure. You will notice on some people that they actually have almost like dunce caps on their head. It's almost like the aura goes up to a point a foot over their head. Really. Some people have almost like a ball of energy, if you will. Sounds like this is what the what your friend has here. It's kind of a almost like a ball of energy or a lava lamp kind of excursion. It's nothing to be worried about. It just it's part of your particular energy field, and it does have a plasmay kind of look to it. So it does change shape somewhat. And as I say, some people do have the shapes, but that color that he noted-that's the etheric aura color. And you know, most people have a lemony yellow to golden color on the area that's one inch around their head and shoulder area. So he saw the etheric aura right off the bat, and he got the color exactly right.
+Yeah, typically the aura around the body does not stay either tremendously stationary or uniform. Some people actually have geometric shapes. Your geologist friend, maybe because he works with stones, has this in his aura. I don't know. I'm kind of kidding there.
+
+[01:41:21] Art Bell:  
+Sure.
+
+[01:41:22] Mark Smith:  
+You will notice on some people that they actually have almost like dunce caps on their head. It's almost like the aura goes up to a point a foot over their head. Really. Some people have almost like a ball of energy, if you will. Sounds like this is what the what your friend has here. It's kind of a almost like a ball of energy or a lava lamp kind of excursion. It's nothing to be worried about. It just it's part of your particular energy field, and it does have a plasmay kind of look to it. So it does change shape somewhat. And as I say, some people do have the shapes, but that color that he noted-that's the etheric aura color. And you know, most people have a lemony yellow to golden color on the area that's one inch around their head and shoulder area. So he saw the etheric aura right off the bat, and he got the color exactly right.
 
 [01:42:18] Art Bell:  
 All right, here's a strange but practical question for Mark. Then I promise I'll go back to lines here. It is as follows from Kent: Can an aura viewer using Mark Smith's technique learn to see if someone has an STD, sexually transmitted disease like AIDS or herpes? If the answer is a yes, then he's got a huge singles market waiting out there.

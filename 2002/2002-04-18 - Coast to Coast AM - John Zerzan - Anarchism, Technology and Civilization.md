@@ -317,7 +317,13 @@ Everybody has a website. Well, except my guest coming up.
 Oh, anarchists don't have a website.
 
 [00:44:47] Art Bell:  
-No. Oh. They don't. No. This is a fellow who sympathizes with Ted Kaczynski.
+No.
+
+[00:44:48] Caller 4 (Andrea):  
+Oh.
+
+[00:44:49] Art Bell:  
+They don't. No, and this is a fellow who sympathizes with Ted Kaczynski.
 
 [00:44:52] Caller 4 (Andrea):  
 Oh.
@@ -365,10 +371,10 @@ That would be me. Yes.
 Oh wow! First-time caller, listening to you for many years. I'm calling from Flagstaff, listening to you on KFI from L.A., California.
 
 [00:46:51] Art Bell:  
-The mighty 640 in L.A.
+The mighty 640 in L.A. Yes, sir.
 
-[00:46:53] Caller 5:  
-Yes, sir. Yes, it is. I'm sorry to bother you with this question, but you had a guest on a few months ago that interviewed a person in Germany, I believe. That was is getting information from UFO people, and he wrote a book about it, and he's interpreting.
+[00:46:54] Caller 5:  
+Yes, it is. I'm sorry to bother you with this question, but you had a guest on a few months ago that interviewed a person in Germany, I believe. That was is getting information from UFO people, and he wrote a book about it, and he's interpreting.
 
 [00:47:13] Art Bell:  
 Ah yes, of course, Billy Meier.

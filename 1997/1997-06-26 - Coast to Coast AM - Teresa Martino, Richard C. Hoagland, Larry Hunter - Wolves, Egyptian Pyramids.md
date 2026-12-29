@@ -1064,10 +1064,10 @@ Huh? I'd like to know. Would they? I heard they're going to bring wolves in the 
 I think they are. Yeah. The Olympics, you mean?
 
 [01:07:59] Caller 4 (Colin):  
-Yeah. Yeah.
+Yeah.
 
 [01:07:59] Teresa Martino:  
-I think they are. I think they decided to pass that.
+Yeah, I think they are. I think they decided to pass that.
 
 [01:08:02] Caller 4 (Colin):  
 You know when they're going to start bringing them?
@@ -1109,10 +1109,10 @@ How did she react to you when you saw her again after all that time?
 Well, the first time, I'm not going to give it away too much because it's in the back, the end of the book. But okay, the first time, I didn't think I would see her again, and I went up there and was very disappointed. And she actually surprised me, and that was kind of a very touching moment for me to have had her surprise me.
 
 [01:09:34] Art Bell:  
-Oh, I bet it was. First-time caller line, you're on the air with Teresa Martino.
+Oh, I bet it was. First-time caller line, you're on the air with Teresa Martino. Hi.
 
 [01:09:41] Caller 5:  
-Hi. Yes, hi, Art. How are you?
+Yes, hi, Art. How are you?
 
 [01:09:42] Art Bell:  
 Fine.
@@ -1151,10 +1151,10 @@ How do you think that our instinctual wildness and we were once certainly wild m
 For me, it felt very natural. I think our definition of wilderness needs to be-it needs to be redefined. Wilderness, a lot of times, is equal to dangerous and unpredictable, and that's not it to me. A wilderness, you know, a wolf that's wild lives for the pack. It lives for the good of the pack, for the social group. Right. And humanity could, you know, learn a great lesson from looking at the wolf, the way they live. Horses live that way too in the wild. They live for the good of the herd. They do. Yeah. And I think with humanity, if you take a wild animal and you cage it and you domesticate it to a certain extent, it makes it crazy. You know what I'm saying? If you have a wild animal that's caged and is taken out of its natural environment. Yes, it loses some of itself and it can make it mentally unstable. And I think that's happened to humanity too.
 
 [01:12:56] Art Bell:  
-Yeah, I think a good part of humanity is mentally unstable. That's a fair comment. Wildcard line, you're on the air with Teresa Martino.
+Yeah, I think a good part of humanity is mentally unstable. That's a fair comment. Wildcard line, you're on the air with T. Martino. Hi.
 
 [01:13:06] Caller 6 (Scott):  
-Hi. Yes, Art. My name is Scott. I'm calling from Phoenix.
+Yes, Art. My name is Scott. I'm calling from Phoenix.
 
 [01:13:09] Art Bell:  
 Yes, sir.
@@ -1928,7 +1928,13 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 Once again, here I am, and we're going to get right down to it in a moment, folks. I promise. If I have to ring next, we're going to get down to it because I realize we've got just about a half hour here, and that's it. Before some of you will lose us,  All right, now back to Richard C. Hoagland and Larry Hunter. Larry's in L.A. Richard is in or near Manhattan. And gentlemen, we have got to get to it. That's it. We got to get to it now.
 
 [02:19:54] Richard C. Hoagland:  
-Okay. As you know, I have been involved in deep discussions with the Schor Expedition for the last couple of years. I know. The Schor Expedition connected ARE, given permission by Hawass to do some things, not do other things, and there have been several trips by Schor and company geophysicists and filmmakers and a lot of other people who've gone over and who have done something, and the rest of us have been sitting here kind of cooling our heels, wondering when we would ever see what they got to do. Right. The tomb on several million dollars.
+Okay. As you know, I have been involved in deep discussions with the Schor Expedition for the last couple of years.
+
+[02:20:01] Art Bell:  
+I know.
+
+[02:20:02] Richard C. Hoagland:  
+The Schor Expedition connected ARE, given permission by Hawass to do some things, not do other things, and there have been several trips by Schor and company geophysicists and filmmakers and a lot of other people who've gone over and who have done something, and the rest of us have been sitting here kind of cooling our heels, wondering when we would ever see what they got to do. Right. The tomb on several million dollars.
 
 [02:20:24] Art Bell:  
 Yeah, Schor has put a lot of money in.

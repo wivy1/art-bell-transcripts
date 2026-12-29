@@ -1487,10 +1487,16 @@ Hi, Charles. Where in Maine are you?
 Dexter.
 
 [01:59:22] Art Bell:  
-Dexter, Maine. All right. Right. You ever heard of Dexter Shoes?
+Dexter, Maine. All right.
 
-[01:59:26] Caller 7 (Charles):  
-I have. Yes. Yeah. We make them here.
+[01:59:23] Caller 7 (Charles):  
+Right. You ever heard of Dexter Shoes?
+
+[01:59:26] Art Bell:  
+I have. Yes.
+
+[01:59:27] Caller 7 (Charles):  
+Yeah. We make them here.
 
 [01:59:28] Art Bell:  
 Okay.
@@ -1598,7 +1604,19 @@ Good morning, Art. How are you doing?
 I'm fine.
 
 [02:05:12] Caller 9 (Jeff):  
-This is Jeff. I'm calling from Boulder, actually. Boulder, Colorado. Exactly. I'm listening to KHOW out of Denver. Yes, sir. I was curious about how much of Jacques Vallée you had read and what your thoughts were on some of his writings.
+This is Jeff. I'm calling from Boulder, actually.
+
+[02:05:15] Art Bell:  
+Boulder, Colorado.
+
+[02:05:16] Caller 9 (Jeff):  
+Exactly. I'm listening to KHOW out of Denver.
+
+[02:05:19] Art Bell:  
+Yes, sir.
+
+[02:05:20] Caller 9 (Jeff):  
+I was curious about how much of Jacques Vallée you had read and what your thoughts were on some of his writings.
 
 [02:05:29] Art Bell:  
 Well, what is it you want to know? I've read some, of course, and I. So, what would you like to know?

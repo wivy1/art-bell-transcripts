@@ -1694,7 +1694,19 @@ Those were virtually firecrackers compared to the megatonnage we have now, with 
 So we can move the criteria out another 10 miles. But what I'm still saying, it's amazing. You can take all of the nuclear weapons on this earth and throw them at Mount St. Helens. You will not do as much damage to that mountain as that one volcano did.
 
 [02:07:03] Art Bell:  
-All right, east of the Rockies, you're on the air with Joel Skousen. Hi. Hello. Hello. Hello. Yeah. Yes, speak.
+All right, east of the Rockies, you're on the air with Joel Skousen. Hi.
+
+[02:07:09] Caller 14:  
+Hello?
+
+[02:07:10] Art Bell:  
+Hello. Hello.
+
+[02:07:13] Caller 14:  
+Yeah.
+
+[02:07:13] Art Bell:  
+Yes, speak.
 
 [02:07:16] Caller 14:  
 I would like to ask your guest.

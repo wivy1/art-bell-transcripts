@@ -2561,13 +2561,13 @@ And then I hear I heard like a static interruption, and then you went off the ai
 Too weird for me. Too weird for me. And you're telling me that your phone went dead at the same time.
 
 [02:00:54] Caller 16 (Barbara and Mark):  
-Yes. Okay.
+Yes.
 
 [02:00:56] Art Bell:  
 Okay.
 
-[02:00:57] Caller 16 (Barbara and Mark):  
-And we, my wife and I, we have been rock hounders, I guess you could say, looking for gold and rocks and things like that. And we have been up near the Area 51. And when we got, we had passed over the Area 51 area where it says no trespassing past this point.
+[02:00:56] Caller 16 (Barbara and Mark):  
+Okay, and we, my wife and I, we have been rock hounders, I guess you could say, looking for gold and rocks and things like that. And we have been up near the Area 51. And when we got, we had passed over the Area 51 area where it says no trespassing past this point.
 
 [02:01:21] Art Bell:  
 You're not supposed to go past that.
@@ -4448,7 +4448,13 @@ That's what I'm reaching for.
 All right.
 
 [03:11:52] Caller 39 (John):  
-Yeah, Art. Yes. Have interesting fact for you. If I get it in.
+Yeah, Art?
+
+[03:11:53] Art Bell:  
+Yes.
+
+[03:11:54] Caller 39 (John):  
+Have an interesting fact for you if I can get it in.
 
 [03:11:56] Art Bell:  
 All right, go.

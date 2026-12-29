@@ -1946,7 +1946,13 @@ Okay, I'd like to thank my good friend Rick for turning me on to your show, Art.
 Well, I'd like to thank him too. Thank you. See you later. There you go. Got to have a guide. First-time caller line. You're on the air with Doctor Botkin. Hello.
 
 [02:24:05] Caller 12 (Sharon):  
-Yes, Art. Hi. Hi. My name is Sharon. I'm from Texas, and I was just going to ask your guest if he's ever done this on totally blind people. I'm visually impaired myself, and I'm just with the eye movements and stuff.
+Yes, Art. Hi.
+
+[02:24:06] Art Bell:  
+Hi.
+
+[02:24:07] Caller 12 (Sharon):  
+My name is Sharon. I'm from Texas, and I was just going to ask your guest if he's ever done this on totally blind people. I'm visually impaired myself, and I'm just with the eye movements and stuff.
 
 [02:24:21] Art Bell:  
 Oh, good question.
@@ -2039,10 +2045,16 @@ But would there be usefulness for you in your work to be able to interview, for 
 Yeah, you know, I would, you know, a lot of these mediums, you know, it's kind of a hit and miss kind of thing, but their hits outweigh their misses.
 
 [02:27:31] Art Bell:  
-That's right,
+That's right.
 
 [02:27:32] Allan L. Botkin:  
-That kind of thing. Yes, I would love to give these guys, you know, my form of eye movement and see if we can even increase the number of hits to misses.
+That kind of thing.
+
+[02:27:33] Art Bell:  
+Yes.
+
+[02:27:34] Allan L. Botkin:  
+I would love to give these guys, you know, my form of eye movement and see if we can even increase the number of hits to misses.
 
 [02:27:43] Art Bell:  
 That's interesting. All right.

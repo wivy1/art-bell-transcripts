@@ -557,7 +557,7 @@ Richard, I have a fax here from Lou in Scottsdale, Arizona, and you are, of cour
 The Final Odyssey. Yes, I've got it. I haven't read it.
 
 [01:07:56] Art Bell:  
-All right. Well, you might want to begin with page 257 in the hardback edition, which appears to take a shot at you. It says, "Quote: The search for alien artifacts in the solar system should be a perfectly legitimate branch science, exoarchaeology. Unfortunately, it has been largely discredited by claims that such evidence already has been found and deliberately suppressed by NASA. It is incredible that anyone would believe such nonsense. Far more likely that the space agency would deliberately fake ET artifacts to solve its budget problems.
+All right. Well, you might want to begin with page 257 in the hardback edition, which appears to take a shot at you. It says, "Quote: The search for alien artifacts in the solar system should be a perfectly legitimate branch of science, exoarchaeology. Unfortunately, it has been largely discredited by claims that such evidence already has been found and deliberately suppressed by NASA. It is incredible that anyone would believe such nonsense. Far more likely that the space agency would deliberately fake ET artifacts to solve its budget problems.
 
 [01:08:42] Richard C. Hoagland:  
 Well, again, 3010 is a fictional- You know, and I don't know who the character is that he is placing those words in the mouth of, but-

@@ -1889,7 +1889,13 @@ But you know something, Art? When you step out of the body, you're gonna say, "T
 Well, yeah, maybe so.
 
 [02:00:13] James Van Praagh:  
-I haven't had one spirit come back and say, "Gee, I miss that body. I wish I could come back." It's just the opposite. So again, the mindset, cremation, and it's so funny because spirit will say, "You know, why do you go to my grave and at cemetery and stare at the ground? Look at that. That's kind of ridiculous. I'm not that ground. That's my body. That's my shell. I'm much more than that." And it's a funny thing when you think about it.
+I haven't had one spirit come back and say, "Gee, I miss that body. I wish I could come back." It's just the opposite. So again, the mindset, cremation, and it's so funny because spirit will say, "You know, why do you go to my grave and at cemetery and stare at the ground? Look at that. That's kind of ridiculous. I'm not that ground. That's my body. That's my shell. I'm much more than that."
+
+[02:00:32] Art Bell:  
+Right.
+
+[02:00:32] James Van Praagh:  
+And it's a funny thing when you think about it.
 
 [02:00:35] Art Bell:  
 So then, but according to what you said earlier, cremation would prevent the occasional return.

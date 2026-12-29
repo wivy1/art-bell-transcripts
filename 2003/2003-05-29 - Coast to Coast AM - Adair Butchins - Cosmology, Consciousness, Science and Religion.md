@@ -844,7 +844,7 @@ It doesn't really hold water
 Scientifically.
 
 [01:23:02] Adair Butchins:  
-Scientifically, right? Just hang on a minute. What happens is that this was a position formulated by Hoyle, the late Fred Hoyle, and Narlikar and Gold, and their idea was that there was a continuous creation of matter. In other words, hydrogen atoms, and this continuous creation of matter went to make up stars and went to make up galaxies.
+Scientifically. Right, just hang on a minute. I'll - what happens is that this was a position formulated by Hoyle, the late Fred Hoyle, and Narlikar and Gold, and their idea was that there was a continuous creation of matter. In other words, hydrogen atoms, and this continuous creation of matter went to make up stars and went to make up galaxies.
 
 [01:23:38] Art Bell:  
 All right, hold that. Hold that. No, we have to. We have a continuous occurrence of the need to take a break. So we'll come right back to this. We're talking about the steady state universe theory that everything has always been and always will be. It's all the same, and it's always been that way forever.

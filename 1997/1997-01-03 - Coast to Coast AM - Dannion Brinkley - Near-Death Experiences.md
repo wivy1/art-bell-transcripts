@@ -382,7 +382,13 @@ Yeah, and we're there. The most issue, the most important issue. And I am not li
 Dannion, let me jump to a subject here. You went to Egypt. Why? Why did you go to Egypt?
 
 [00:55:24] Dannion Brinkley:  
-Because in the course of- in *Saved by the Light*, I defined all the issues that I deal with, I put down the 12 boxes that I went through. I mean, the 12 spiritual levels or the 12 future systems of future events that went 28 years into the future for people who haven't read *Saved*. And where I see the things that are really bad, then I try to change them. I do my radio shows. I talk. I mean, I'm everywhere doing my lectures to try to change them. The things that I see are really good. I try to enhance them. In the course of a conversation that I'm on a lecture tour because I'm out training people how to deal with losing their moms and dads and how to really return to the true spiritual value of themselves, just based on my life and looking at my life and testing the theories and the things I write about in the book, in my books, and see how to deal with those. Okay, I meet a lot of people. I get to talk to them in green rooms before television shows. Sure. I get to talk to them on the lecture tour. Now, some of the people that on those lecture tours are completely insane.
+Because in the course of- in *Saved by the Light*, I defined all the issues that I deal with, I put down the 12 boxes that I went through. I mean, the 12 spiritual levels or the 12 future systems of future events that went 28 years into the future for people who haven't read *Saved*. And where I see the things that are really bad, then I try to change them. I do my radio shows. I talk. I mean, I'm everywhere doing my lectures to try to change them. The things that I see are really good. I try to enhance them. In the course of a conversation that I'm on a lecture tour because I'm out training people how to deal with losing their moms and dads and how to really return to the true spiritual value of themselves, just based on my life and looking at my life and testing the theories and the things I write about in the book, in my books, and see how to deal with those. Okay, I meet a lot of people. I get to talk to them in green rooms before television shows.
+
+[00:56:31] Art Bell:  
+Sure.
+
+[00:56:32] Dannion Brinkley:  
+I get to talk to them on the lecture tour. Now, some of the people that on those lecture tours are completely insane.
 
 [00:56:39] Art Bell:  
 Insane?
@@ -810,7 +816,13 @@ Well, but I'll also ask. You know, I can ask a lot of other people that question
 All right.
 
 [01:39:11] Dannion Brinkley:  
-Okay. Now let me ask you something. Sure. Let's say that I can negotiate a position between all of these people to sit down in a forum and to let everyone. You know, just like you have to negotiate between all issues, that I can create a place that all these people can come together and really bring those issues out and really hash them out in an open forum that the world gets to see and decide instead of like all of us trying to figure it out. Would you be a part of being an MC helping put that together?
+Okay. Now let me ask you something, Art.
+
+[01:39:13] Art Bell:  
+Sure.
+
+[01:39:14] Dannion Brinkley:  
+Let's say that I can negotiate a position between all of these people to sit down in a forum and to let everyone. You know, just like you have to negotiate between all issues, that I can create a place that all these people can come together and really bring those issues out and really hash them out in an open forum that the world gets to see and decide instead of like all of us trying to figure it out. Would you be a part of being an MC helping put that together?
 
 [01:39:46] Art Bell:  
 Yes.
@@ -2310,7 +2322,13 @@ Sean, thank you from the bottom of my heart. And could I ask you why you do that
 I just-I don't know. I just got this weird feeling that it's just of enlightenment, almost, you know.
 
 [03:13:32] Dannion Brinkley:  
-Then I'm going to try to tell the truth the best way that I know how to tell it, and as honest as I know how to do it. Yep. Does that help describe it in any way?
+Then I'm going to try to tell the truth the best way that I know how to tell it, and as honest as I know how to do it.
+
+[03:13:37] Art Bell:  
+Yep.
+
+[03:13:39] Dannion Brinkley:  
+Does that help describe it in any way?
 
 [03:13:43] Caller 15 (Sean):  
 Yeah, it's just weird. Hey, I got a question for you and Art Bell both.
@@ -2637,10 +2655,16 @@ I know you do.
 Chemo. So the day that a general who fights wars tells a doctor he'll put him in jail or take away his right to prescribe something that that doctor feels is beneficial to his patient who is suffering, that will backfire.
 
 [03:36:27] Art Bell:  
-I know. I think so, sir. You can't do that.
+I know. I think so too.
 
 [03:36:28] Dannion Brinkley:  
-And it's gonna- it'll create- yeah. You leave doctors alone.
+You can't do that. And it's gonna- it'll create-
+
+[03:36:30] Art Bell:  
+Yeah.
+
+[03:36:31] Dannion Brinkley:  
+You leave doctors alone.
 
 [03:36:32] Art Bell:  
 Well, you know, they had the pomposity to say the other day that from Washington, the voters of California and Arizona had to have been quote, "asleep at the switch," end quote, when they voted for such a thing.

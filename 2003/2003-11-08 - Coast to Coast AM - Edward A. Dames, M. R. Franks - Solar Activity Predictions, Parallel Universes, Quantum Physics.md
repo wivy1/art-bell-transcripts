@@ -407,7 +407,13 @@ All right, and I have a question for you, professor.
 Pardon?
 
 [00:50:23] Art Bell:  
-A question, if you don't mind, about that. Yeah. And that is, traditionally, it's been thought that the only way a voodoo curse, for example, would work, is if the victim of the curse, were aware of what had been done and believed himself in the whole voodoo trip, so that he was virtually scared to death or something like that. That psychologically is the way it works. Are you suggesting to me that oh no, Art, it works and it works whether or not the victim is aware of his plight?
+A question, if you don't mind, about that.
+
+[00:50:26] M. R. Franks:  
+Yeah.
+
+[00:50:26] Art Bell:  
+And that is, traditionally, it's been thought that the only way a voodoo curse, for example, would work, is if the victim of the curse, were aware of what had been done and believed himself in the whole voodoo trip, so that he was virtually scared to death or something like that. That psychologically is the way it works. Are you suggesting to me that oh no, Art, it works and it works whether or not the victim is aware of his plight?
 
 [00:50:59] M. R. Franks:  
 Oh yes, I do believe that, but I've got to add a caveat. In all fairness to Wiccans, they have a creed: "As it harms none, do as you will." In other words, do no harm to anyone.
@@ -698,13 +704,19 @@ Absolutely.
 We all share in these events. In what way do they see them differently, or do we perceive them differently, or are they in fact different to us? If we're all in our own universes?
 
 [01:13:54] M. R. Franks:  
-Well, remember, in the classic Schrödinger's cat experiment, there's always a copy of the box as it splits into two. There's always a universe in which the cat goes on living. The consciousness of that cat continues, and all of the people who died in 9/11.
+Well, remember, in the classic Schrödinger's cat experiment, there's always a copy of the box as it splits into two. There's always a universe in which the cat goes on living. The consciousness of that cat
 
-[01:14:11] Art Bell:  
-Right. Right.
+[01:14:08] Art Bell:  
+Right.
+
+[01:14:09] M. R. Franks:  
+continues.
+
+[01:14:10] Art Bell:  
+Right.
 
 [01:14:11] M. R. Franks:  
-There is some reality out there where their consciousness continues.
+And all of the people who died in 9/11, there is some reality out there where their consciousness continues.
 
 [01:14:23] Art Bell:  
 There is a universe in which the planes didn't hit the buildings and they're not dead.
@@ -1741,8 +1753,11 @@ With permission of the estate of Kasner, estates of Kasner and Newman, it's cite
 [02:25:33] Caller 4 (Jason):  
 Right, so you know about the parallel parallelogons. You know about the you take every point in the universe. Every random point has a pattern associated with it.
 
+[02:25:45] M. R. Franks:  
+Sure.
+
 [02:25:45] Art Bell:  
-Sure. All right, hold it right there. You know what? I don't understand all this, professor. So he was suggesting it seemed that we're he said we're pulling ourselves from the past into the present into the future is what he said.
+All right, all right, hold it right there. You know what? I don't understand all this, professor. So he was suggesting it seemed that we're he said we're pulling ourselves from the past into the present into the future is what he said.
 
 [02:26:03] M. R. Franks:  
 Well, he's mixing a little Einsteinian relativity, which has a concept of a flow of time,

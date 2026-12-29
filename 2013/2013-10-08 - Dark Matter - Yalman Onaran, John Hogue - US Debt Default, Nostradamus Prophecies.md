@@ -883,7 +883,13 @@ Okay. So answer this. You don't see-
 If, if, if... The strange paradox, cosmic joke of this is, if enough people take on the responsibility of their own self-awareness, and there's prophecies that look at this, you will see as a symptom of more and more people working on themselves a change in consciousness. But if it's sought, if people work on themselves to change the collective, that's another subtle form of missionaryism, and it's not-it doesn't work that way. Buddha didn't go out into the forest to find his enlightenment so he could help the world. He wanted to find out how he ticked, and then ended up later being a bodhisattva, a person who helped others. But he did not go out there so that he could aggrandize himself as some Mother Teresa or something.
 
 [02:18:48] Art Bell:  
-All right, Dark Matter, you're on the air with John Hogue. Hello. Hello. Yes, hi. You're on the air.
+All right, Dark Matter, you're on the air with John Hogue. Hello.
+
+[02:18:52] Caller 3:  
+Hello?
+
+[02:18:53] Art Bell:  
+Yes, hi. You're on the air.
 
 [02:18:55] Caller 3:  
 Hello, Art. I got a question for John.

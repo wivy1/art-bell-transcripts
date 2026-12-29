@@ -575,10 +575,10 @@ And if we don't prepare for them, we will not survive it. At that point, a certa
 You've got to understand that what you say is held somewhat suspect, based on the fact that you've announced yourself as the Antichrist.
 
 [00:39:56] Caller 8 (Carl):  
-I certainly do. Yeah.
+I certainly do.
 
 [00:39:57] Art Bell:  
-All right. Thank you very much. And West of the Rockies, you are on the air. Hello.
+Yeah. All right. Thank you very much. And West of the Rockies, you are on the air. Hello.
 
 [00:40:01] Caller 9:  
 Hey, Art, how are you?
@@ -1205,10 +1205,10 @@ So we were originally cast off here as prisoners.
 Well, we were not. We were originally our ancestors were engineered as warriors to protect this, to protect people. If you were being attacked, you're going to have to figure a way to defend yourself. Because if you don't defend yourself, according to them, that's suicide or self-murder, and that's against the laws as they said within the universe. So their solution was to create by using a lower, less developed humanoids. They reprogram their DNA and gave them limited life. In other words, a limited life instead of the 1,000 years we have the lifespan we have, but intelligence. And as we have done that, or genetically grown to that point, they turned on the creator, is what they said. This is the story. And what happened is they turned around then said, "Bill, what we created was a monster." And they basically erased the people's mind and then send them all down to planet Earth, which has always been used as a prison planet, kind of like when they sent the prisoners from France and England on down to Australia.
 
 [01:14:55] Art Bell:  
-Yes. Yes.
+Yes. Yes. So-
 
 [01:14:57] George Green:  
-So that's what they say we are. If you want to look at it, the outback of the universe.
+That's what they say we are. If you want to look at it, the outback of the universe.
 
 [01:15:01] Art Bell:  
 The outback of the universe,
@@ -2252,13 +2252,19 @@ Well.
 It was the weirdest thing ever happened to us, and so I just had to call when it was open. You know.
 
 [02:07:43] Art Bell:  
-Open lines. That's what it's all about. Thank you. All right. Thank you.
+Open lines. That's what it's all about. Thank-
+
+[02:07:44] Caller 23 (Marianne):  
+That's right.
+
+[02:07:45] Art Bell:  
+All right. Thank you.
 
 [02:07:46] Caller 23 (Marianne):  
-You're welcome.
+You're welcome. Bye bye.
 
-[02:07:46] Art Bell:  
-Bye bye. Have a very good night, and we'll be back with yet another hour in the middle of the night. You're listening to Coast to Coast AM. I'm Art Bell.
+[02:07:47] Art Bell:  
+Have a very good night, and we'll be back with yet another hour in the middle of the night. You're listening to Coast to Coast AM. I'm Art Bell.
 
 [02:09:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -3074,7 +3080,13 @@ Had it been?
 No, it wasn't. And about two or three days later, they wrote it off as the B.F. Goodrich blimp.
 
 [02:49:14] Art Bell:  
-Really? Okay. Yes.
+Really?
+
+[02:49:15] Caller 39:  
+Okay?
+
+[02:49:15] Art Bell:  
+Yes.
 
 [02:49:16] Caller 39:  
 And it's like well, first of all, what was it doing out at three o'clock in the morning?

@@ -2666,10 +2666,16 @@ Well, let's not rush by the constructed that way, Peter. You want to comment on 
 I real -
 
 [02:52:22] Art Bell:  
-Designed that way, created that way. Yeah.
+Designed that way, created that way.
+
+[02:52:25] Peter Ward:  
+Yeah, I-
+
+[02:52:25] Art Bell:  
+So unique!
 
 [02:52:26] Peter Ward:  
-So unique. I'm not a fan of intelligent design. In science, we have something called parsimony, which tries to get the simplest possible explanation.
+I'm not a- I'm not a fan of intelligent design. In science, we have something called parsimony, which tries to get the simplest possible explanation.
 
 [02:52:35] Caller 21 (Jason):  
 Like Occam's razor, right?

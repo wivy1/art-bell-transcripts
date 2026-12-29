@@ -1645,13 +1645,13 @@ With their consciousness.
 Unfortunately,
 
 [02:20:50] Dr. Rod Lewis:  
-What happened was it began to read their id. The
+What happened was it began to read their id.
 
 [02:20:53] Art Bell:  
-Monster from the monster,
+The monster from the id.
 
-[02:20:54] Dr. Rod Lewis:  
-Right? The monster from within.
+[02:20:53] Dr. Rod Lewis:  
+The monster, right. The monster from within.
 
 [02:20:55] Art Bell:  
 Yes. All right. East of the Rockies, you're on the air with Dr. Rod Lewis. Hi.
@@ -2365,10 +2365,10 @@ I've never been told that before.
 Oh, you haven't. You've been up here, haven't you?
 
 [02:55:21] Art Bell:  
-Not Fairbanks, no. Been to
+Not to Fairbanks, no. Been to Alaska.
 
-[02:55:24] Caller 25 (Typen):  
-Alaska.
+[02:55:23] Caller 25 (Typen):  
+I know, but in Alaska, haven't you?
 
 [02:55:25] Art Bell:  
 Yes. Oh, yes. I lived in Anchorage. Yes.
@@ -2425,10 +2425,16 @@ Uh huh. Well, good morning.
 Yes, morning. Where I'm at, right down the street from WDAK.
 
 [02:57:48] Art Bell:  
-Oh, I see. Columbus, Georgia. Yes, sir.
+Oh, I see.
+
+[02:57:49] Caller 26:  
+Columbus, Georgia.
+
+[02:57:49] Art Bell:  
+Columbus, Georgia. Yes, sir.
 
 [02:57:51] Caller 26:  
-You just received my fax.
+Did you just receive my fax?
 
 [02:57:52] Art Bell:  
 Well, I don't know. I
@@ -2998,7 +3004,13 @@ Okay, all right. Thank you. West of the Rockies, you're on the air.
 Hi, Art. This is John in Pasadena, California.
 
 [03:19:59] Art Bell:  
-KABC. KABC. Yes, sir.
+KABC, I bet.
+
+[03:20:00] Caller 34 (John):  
+KABC.
+
+[03:20:01] Art Bell:  
+Yes, sir.
 
 [03:20:02] Caller 34 (John):  
 I wanted to let you know I'm an American Indian. I'm half Northern Yucatan Maya and half North Carolina Cherokee.

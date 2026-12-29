@@ -241,10 +241,10 @@ I know. I'm not even sure it's going to end.
 Well, it's just okay. One quick thing on your cat. How about the name Moon Shadow?
 
 [00:32:46] Art Bell:  
-No, we've already got a shadow. So then it would become Moon. That would be repetitive. Yeah. Good night. All right. Good night. I don't know. It takes a little thought. Cats don't name easily. On the first-time caller line, you're on the air.
+No, we've already got a shadow. So then it would become Moon. That would be repetitive. Yeah. Good night. All right. Good night. I don't know. It takes a little thought. Cats don't name easily. On the first-time caller line, you're on the air. Hello there?
 
-[00:33:07] Caller 5 (Brian):  
-Hello there. Hello, Art Bell.
+[00:33:08] Caller 5 (Brian):  
+Hello, Art Bell.
 
 [00:33:09] Art Bell:  
 That's me.
@@ -256,7 +256,19 @@ Hey, this is Brian up here in Fedewa.
 Yes, sir.
 
 [00:33:13] Caller 5 (Brian):  
-Let me turn down the radio here. That's good. Yeah, I'm gonna. I'm calling about Richard Hoagland. Yes. In that whole, whole situation going on there, and I think the world has a right to know about what's going on and about NASA and everything. And well,
+Let me turn down the radio here.
+
+[00:33:14] Art Bell:  
+That's good.
+
+[00:33:15] Caller 5 (Brian):  
+Yeah, I'm gonna- I'm calling about Richard Hoagland.
+
+[00:33:18] Art Bell:  
+Yes?
+
+[00:33:18] Caller 5 (Brian):  
+And that whole, whole situation going on there, and I think the world has a right to know about what's going on and about NASA and everything. And well,
 
 [00:33:29] Art Bell:  
 I would I would say the world, you know, I don't know. Look, I don't know that Richard Hoagland is right. I don't know that there are structures on the moon. I know there's the face on Mars structures, but I'm not sure all of this is right. I think the world should have a right to make up its own mind.

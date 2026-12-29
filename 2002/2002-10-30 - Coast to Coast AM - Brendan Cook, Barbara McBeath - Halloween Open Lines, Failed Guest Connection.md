@@ -225,7 +225,25 @@ Okay.
 Well, I want to ask you a question, and I, you know, I don't know if you want to answer it, but I'll go ahead and ask it anyway. If a miracle were to happen and your back became normal again, would you ever come out of retirement?
 
 [00:32:02] Art Bell:  
-If my back became normal again, yeah, that'd be a miracle. All right. Yeah. I can't, and I can't really answer that. And you know what? I don't really want to even try right now. Okay. In fact, let this serve sort of everybody. That's a subject that I don't want to discuss until we get close to the part where I'm really going to retire. I've got a couple months ahead of me here, so.
+If my back became normal again, yeah, that'd be a miracle. All right.
+
+[00:32:06] Caller 4 (Ron):  
+Yeah.
+
+[00:32:07] Art Bell:  
+I can't, and I can't really answer that. And you know what?
+
+[00:32:10] Caller 4 (Ron):  
+Uh-huh.
+
+[00:32:10] Art Bell:  
+I don't really want to even try right now.
+
+[00:32:12] Caller 4 (Ron):  
+Okay.
+
+[00:32:12] Art Bell:  
+In fact, let this serve sort of everybody. That's a subject that I don't want to discuss until we get close to the part where I'm really going to retire. I've got a couple months ahead of me here, so.
 
 [00:32:24] Caller 4 (Ron):  
 Okay, and the other question is: Is the show going to go back to five hours?
