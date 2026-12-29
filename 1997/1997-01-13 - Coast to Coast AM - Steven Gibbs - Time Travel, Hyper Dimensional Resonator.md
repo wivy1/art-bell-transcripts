@@ -2248,10 +2248,10 @@ Well, see, there's a- sir, sir, sir, sir, sir. You contact me privately, and I w
 If I were to disclose it, I would be- I don't know how to explain it to you, but it- I would- it would change everything about my life. The fact that I'm calling you right now and giving you this information- just the reason that I have called is I think your callers are very naive to even think that this man can do anything that he says that he can do.
 
 [01:46:32] Art Bell:  
-All right, well, look-
+All right, well, look, that-
 
 [01:46:33] Caller 9:  
-That- and I challenge him to show you that he can do this. Right now, let him go and get one of his devices, and let us see if he can do what he claims he can do. And I will tell you, he is a fraud.
+And I, and I challenge him to show you, to show you that he can do this. Right now, let him go and get one of his devices, and let us see if he can do what he claims he can do. And I will tell you, he is a fraud.
 
 [01:46:51] Art Bell:  
 Well, you know what, though? Having said that, I think you're in a wrong position to be saying that. Steven, I knew you were going to take some criticism, and that's fair enough. But here comes a guy with criticism making outrageous claims himself, and then saying, "Oh, but I can't disclose to you how I do it." So, I think that we should, you know, perhaps consider the source, and I do in this particular case. That was very unfair. West of the Rockies, you're on the air with Steven Gibbs. Hello.
@@ -2827,10 +2827,10 @@ I think that is fascinating. Another thing that I wanted to comment on.
 Did you know that the sarcophagus surrounding Chernobyl is cracking and breaking and crumbling?
 
 [02:30:44] Caller 19:  
-Doesn't-
+Doesn't surprise-
 
 [02:30:45] Art Bell:  
-You know that there are some who think there could be an explosion?
+And did you know that there are some who think there could be an explosion?
 
 [02:30:49] Caller 19:  
 I think there's a lot of things you don't know that is going to be taking place in this next coming year.

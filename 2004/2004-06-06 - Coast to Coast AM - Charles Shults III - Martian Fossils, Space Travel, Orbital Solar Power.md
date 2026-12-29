@@ -1743,7 +1743,13 @@ Yes.
 And I mean, we're still using those transmission technologies to this day, and we're talking like early 1900s. But I was wondering, you were talking infrared laser and a couple other ways to get it down from outer space. The collectors up there, then you would have so you'd have your solar collectors, and you would have some kind of transmitter that would transmit it down to what kind of station down below?
 
 [02:27:19] Charles Shults III:  
-Well, that depends on the technology used. I've mentioned two that were thought of as useful or possible. One was right, microwaves, and the other one was infrared laser. The problem with what Tesla was doing is this: every conductor, every piece of metal, would act as an antenna on the way, and such a signal would tend to induce currents or heating or noise in all pieces of metal around you. So it's not a very practical method of doing it. It's kind of like waving big magnets around your computer and your TV. There's not going to be a real good effect from that.
+Well, that depends on the technology used. I've mentioned two that were thought of as useful or possible.
+
+[02:27:25] Art Bell:  
+Microwave?
+
+[02:27:25] Charles Shults III:  
+One of them was- right, microwaves, and the other one was infrared laser. The problem with what Tesla was doing is this: every conductor, every piece of metal, would act as an antenna on the way, and such a signal would tend to induce currents or heating or noise in all pieces of metal around you. So it's not a very practical method of doing it. It's kind of like waving big magnets around your computer and your TV. There's not going to be a real good effect from that.
 
 [02:27:53] Art Bell:  
 All right, technical question for you: What would the beam width of laser be at ground level?

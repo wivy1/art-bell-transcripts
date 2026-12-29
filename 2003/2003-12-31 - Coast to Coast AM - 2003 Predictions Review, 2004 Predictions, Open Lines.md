@@ -3472,7 +3472,13 @@ JC calls in 2004, huh?
 Right.
 
 [02:34:15] Art Bell:  
-Well, I've been getting emails from JC. I should reveal. Actually, JC and Edna both. I'm not convinced that Edna is any real relation of JC's, but certainly in some way related. It may even be JC for all I know. A lot of people thought JC was Phil Hendrie. It just isn't true. Or if it is, then it's Phil Hendrie getting through as Phil Hendrie, because it's. I guarantee you, none of this is planted. JC, wherever he is out there, is a real human being, despite audio evidence that would seem to lead to the contrary. Yeah. All right.
+Well, I've been getting emails from JC. I should-
+
+[02:34:21] Caller 58 (Bob and Linda):  
+Oh boy.
+
+[02:34:22] Art Bell:  
+I should reveal. Actually, JC and Edna both. I'm not convinced that Edna is any real relation of JC's, but certainly in some way related. It may even be JC for all I know. A lot of people thought JC was Phil Hendrie. It just isn't true. Or if it is, then it's Phil Hendrie getting through as Phil Hendrie, because it's. I guarantee you, none of this is planted. JC, wherever he is out there, is a real human being, despite audio evidence that would seem to lead to the contrary. Yeah. All right.
 
 [02:35:01] Caller 58 (Bob and Linda):  
 I can agree with you.

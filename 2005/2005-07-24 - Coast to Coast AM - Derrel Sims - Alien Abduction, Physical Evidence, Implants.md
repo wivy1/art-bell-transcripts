@@ -1277,7 +1277,13 @@ Retro question-
 Beyond that.
 
 [01:26:06] Art Bell:  
-Retro question, Derrel. Why had there not been a test with regard to paternity for support of Little Grasshopper?
+Retro question, Derrel.
+
+[01:26:07] Derrel Sims:  
+Yes.
+
+[01:26:07] Art Bell:  
+Why, uh, why had there not been a test with regard to paternity for support of Little Grasshopper?
 
 [01:26:16] Derrel Sims:  
 First of all, she's divorced from her husband, and it's the strangest thing with many abductees. They never ever. It's almost as if these people are told not to look or not to look for evidence. That's one of the reasons it's difficult to get abductees to even come forward with evidence. And I've done this in support groups and asked people, "How many of you people ever feel like you've had a medical procedure of some kind by these entities?" Almost every hand will go up. How many of you people will go down and get an X ray for me tomorrow, or this week, or this month? And all hands will go down.

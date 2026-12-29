@@ -441,13 +441,19 @@ Yes.
 Was going to be there, and I found him very interesting, and of course he was so good looking. Anyway, so I went to this conference.
 
 [00:30:37] Art Bell:  
-Tell me something. Does that affect the believability of the speaker? If there really is a speaker.
+Tell me something. Does that affect the believability of the speaker? If they're really good-looking?
 
 [00:30:42] Caller 6:  
 No, I don't think so. That was just a plus.
 
 [00:30:44] Art Bell:  
-Yeah. All right.
+Yeah.
+
+[00:30:45] Caller 6:  
+Yeah.
+
+[00:30:45] Art Bell:  
+All right.
 
 [00:30:46] Caller 6:  
 And Budd Hopkins was there, and I found the people to be very nice and very open, and I've, you know, I feel comfortable when I'm amongst people who are outside the circle who are eccentric like me.
@@ -1412,7 +1418,13 @@ Okay, slow, slow up a second.
 Okay,
 
 [02:15:07] Art Bell:  
-Dr. Boylan, she's got a good point. Many ufologists, even some well credentialed ones, believe there are many different races, and I've heard many different numbers, as I'm sure you have as well. Right. And they that they may not all have the benign intentions that you attribute to the to them.
+Dr. Boylan, she's got a good point. Many ufologists, even some well credentialed ones, believe there are many different races, and I've heard many different numbers, as I'm sure you have as well.
+
+[02:15:20] Caller 11 (Angelique):  
+Right.
+
+[02:15:21] Art Bell:  
+And they that they may not all have the benign intentions that you attribute to the to them.
 
 [02:15:29] Richard Boylan:  
 Well, there are a number of races in contact with Earth. My guesstimate would be perhaps 100.

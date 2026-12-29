@@ -1040,13 +1040,19 @@ Yes. East of the Rockies, you're on air with
 Call the Wild Card Lines, area 702-727-1295.
 
 [01:47:04] Art Bell:  
-Doctor, hold it. We're going to have to start all over again. There are very few rules we have here. But one of them is we don't allow last names to be given on the air. Okay. So you are a physician, and what is your first name?
+Doctor, hold it. We're going to have to start all over again. There are very few rules we have here. But one of them is we don't allow last names to be given on the air.
+
+[01:47:12] Caller 7 (Gary):  
+Okay.
+
+[01:47:13] Art Bell:  
+So you are a physician, and what is your first name?
 
 [01:47:15] Caller 7 (Gary):  
 No, I'm a Ph.D.
 
 [01:47:17] Art Bell:  
-And your first name is
+Ph.D. And your first name is
 
 [01:47:18] Caller 7 (Gary):  
 Gary.

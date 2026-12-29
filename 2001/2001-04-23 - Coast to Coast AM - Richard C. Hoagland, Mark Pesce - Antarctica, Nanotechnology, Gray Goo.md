@@ -278,7 +278,13 @@ How could you get two simultaneous emergencies at two different bases, hundreds 
 Can't live down there in that environment. And of course, people are very carefully screened medically with blood tests, all the rest of it, before they go down.
 
 [00:16:58] Richard C. Hoagland:  
-And even quarantined for a few days when they first arrive, just in case they brought some little guys home.
+And they're even quarantined for a few days when they first arrive.
+
+[00:17:01] Art Bell:  
+Right.
+
+[00:17:01] Richard C. Hoagland:  
+Just in case they brought some little guys from home.
 
 [00:17:03] Art Bell:  
 Right. Right.
@@ -392,7 +398,7 @@ But you'll never know unless you try.
 Okay.
 
 [00:23:21] Richard C. Hoagland:  
-And in fact, at some point, people get tired of this nonsense, and they really will spill their guts if they think somebody's going to pay attention. All right. Let me tell you what happened a couple days ago, which I read as an exquisite code coming out of Amundsen. Remember, Amundsen is the base of the South Pole, where the doctor was ill. They've got another doctor going in, right, flying in on the Otters.
+And in fact, at some point, people get tired of this nonsense, and they really will spill their guts if they think somebody's going to pay attention. All right. Let me tell you what happened a couple days ago, which I read as an exquisite code coming out of Amundsen. Remember, Amundsen is the base of the South Pole, where the doctor was ill. They've got another doctor going in, right, flying in on the Otters, right?
 
 [00:23:41] Art Bell:  
 Yes. Yes.

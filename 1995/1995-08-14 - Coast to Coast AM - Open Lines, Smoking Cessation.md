@@ -515,7 +515,13 @@ Yes, sir.
 [00:47:12] Caller 7 (Steve):  
 I was the one. I'm the guy who gets nauseous over liberals. Okay. I think that deal, that prison. I think that's kind of a- kind of a- we're going to get our bang for the buck here. You know, we even housing you, and we're going to put you death. You're not going to put yourself to death. That's number one.
 
-Number two, you want to quit smoking? I will tell you how to do so. What you do- it is, you figure out how much you actually smoke. Okay, like you smoke a pack a day every day or every couple days. You cut back a cigarette until you're down to virtually nothing. If you can, don't smoke a whole cigarette. Just smoke half of it and kind of snuff the rest of it out. You don't have to destroy the rest cigarette. Just kind of snuff it out. That was a technique used by my mother, and it was successful. She slowly withdrew the nicotine from her system.
+Number two, you want to quit smoking? I will tell you how to do so.
+
+[00:47:30] Art Bell:  
+Mmm.
+
+[00:47:30] Caller 7 (Steve):  
+Way you do it is, you figure out how much you actually smoke. Okay, like you smoke a pack a day every day or every couple days. You cut back a cigarette until you're down to virtually nothing. If you can, don't smoke a whole cigarette. Just smoke half of it and kind of snuff the rest of it out. You don't have to destroy the rest cigarette. Just kind of snuff it out. That was a technique used by my mother, and it was successful. She slowly withdrew the nicotine from her system.
 
 [00:47:59] Art Bell:  
 Well, one thing about that is it would cost you a lot of money.
@@ -2127,7 +2133,13 @@ Hey, she's got notoriety. You know.
 Well, I wonder if it'll work if she drops out. I mean, is it a story then that everybody would be interested in, or will she say I was pushed out?
 
 [01:56:10] Caller 30 (Chuck):  
-Oh, sure. That she's going to say I was pushed out. Of course. You know, that's the whole deal. But what really rubs me the wrong way, boy, she's got this team of feminist lawyers, and they get on TV, and oh man, we are just really filled up here with it.
+Oh, sure. That she's going to say I was pushed out. Of course. You know, that's the whole deal. But what really rubs me the wrong way, boy, she's got this team of feminist lawyers.
+
+[01:56:19] Art Bell:  
+Yeah.
+
+[01:56:20] Caller 30 (Chuck):  
+And they get on TV, and oh man, we are just really filled up here with it.
 
 [01:56:25] Art Bell:  
 Is it in the news there a lot locally?
@@ -3367,7 +3379,19 @@ This is Bill in Salt Lake City.
 Yes, sir.
 
 [02:45:32] Caller 46 (Bill):  
-A couple of things. First of all, on Shannon Faulkner. Yes. Different perspective. My wife used to be a feminist. She now hates them. I don't- I don't think why. Well, it's not just that they seem sort of hell-bent on destroying men. It's also that they seem hell-bent on destroying women.
+A couple of things. First of all, on Shannon Faulkner.
+
+[02:45:36] Art Bell:  
+Yes.
+
+[02:45:37] Caller 46 (Bill):  
+Different perspective. My wife used to be a feminist. She now hates them. I don't- I don't think it's-
+
+[02:45:44] Art Bell:  
+Why?
+
+[02:45:45] Caller 46 (Bill):  
+Well, it's not just that they seem sort of hell-bent on destroying men. It's also that they seem hell-bent on destroying women.
 
 [02:45:57] Art Bell:  
 Good point.

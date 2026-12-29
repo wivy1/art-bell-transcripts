@@ -103,7 +103,13 @@ Yes.
 Where do we go from there?
 
 [00:22:13] Eugene Mallove:  
-Well, again, this was the spring of 1989. It seems like a century ago to us in the Cold Fusion War, but there it was, March 23rd, 1989, was the beginning of the worldwide race to discover whether or not Pons and Fleischmann were correct or not. Yes. They could have been mistaken because there was a lot of backroom infighting and the complex political maneuvering that led to that press conference. They themselves did not want the press conference, by the way. They wanted to wait another 18 months, but due to controversies with another group in the state of Utah, the announcement occurred, for better or worse.
+Well, again, this was the spring of 1989. It seems like a century ago to us in the Cold Fusion War, but there it was, March 23rd, 1989, was the beginning of the worldwide race to discover whether or not Pons and Fleischmann were correct or not.
+
+[00:22:28] Art Bell:  
+Yes.
+
+[00:22:28] Eugene Mallove:  
+They could have been mistaken because there was a lot of backroom infighting and the complex political maneuvering that led to that press conference. They themselves did not want the press conference, by the way. They wanted to wait another 18 months, but due to controversies with another group in the state of Utah, the announcement occurred, for better or worse.
 
 [00:22:50] Art Bell:  
 Was it a race?
@@ -1367,7 +1373,13 @@ Were you on earlier caller?
 Not today. No.
 
 [02:13:29] Art Bell:  
-Okay. We have another caller here who's speculating about theory. Same thing. Yeah.
+Okay.
+
+[02:13:29] Eugene Mallove:  
+We have another caller here who's speculating about theory.
+
+[02:13:31] Art Bell:  
+Same thing. Yeah.
 
 [02:13:32] Caller 8 (Ethan):  
 For the year, they come up with a reverse concept of gravitational push rather than pull. Beginning of year.
@@ -1496,7 +1508,16 @@ No, I do know. If the program airs this morning, as I trust it will, yes, okay, 
 I can only hope that they adequately explain the implications for a public that's pretty numb, frankly. What's at stake here? First-time caller line, you're on the air with Dr. Eugene Mallove. Hi.
 
 [02:27:56] Caller 9:  
-Hello. Hello. Yes, doctor, this is a great experience for me to be on the air with Art and you talking about such significant changes that are coming about in this area. Are you aware of Mr. Joseph Newman and his theory of gyroscopic- gyros- gyroscopic particles.
+Hello.
+
+[02:27:57] Art Bell:  
+Hello.
+
+[02:27:57] Eugene Mallove:  
+Hello.
+
+[02:27:58] Caller 9:  
+Yes, doctor, this is a great experience for me to be on the air with Art and you talking about such significant changes that are coming about in this area. Are you aware of Mr. Joseph Newman and his theory of gyroscopic- gyros- gyroscopic particles.
 
 [02:28:20] Eugene Mallove:  
 Right.
@@ -1591,8 +1612,11 @@ How about his website for one?
 [02:34:39] Caller 12 (Chris):  
 Okay. And can we write to you and have you know, we got an idea, we're working on it. Can we write to you, send what we're doing?
 
+[02:34:45] Eugene Mallove:  
+Certainly.
+
 [02:34:46] Art Bell:  
-Certainly. All right, y'all. Let's do that. We're at the end of the time anyway, Doctor. How would you like people to communicate? Email, writing, calling-what?
+All right, all right, y'all. Let's do that. We're at the end of the time anyway, Doctor. How would you like people to communicate? Email, writing, calling-what?
 
 [02:34:54] Eugene Mallove:  
 Oh, everything. But let's give a post office box out, if you don't mind.
@@ -1889,7 +1913,13 @@ Bye.
 Take care. East of the Rockies, you're on the air. Good morning.
 
 [02:47:54] Caller 18 (Dan):  
-Good morning, Art. Hi. Let me get the radio.
+Good morning, Art.
+
+[02:47:55] Art Bell:  
+Hi.
+
+[02:47:55] Caller 18 (Dan):  
+Let me get the radio.
 
 [02:47:56] Art Bell:  
 Oh yes, turn that sucker off. And tell us where you are calling from.
@@ -2003,13 +2033,13 @@ Hi, Art. Thank you very much for having show after show of uplifting guests. Tru
 Yes.
 
 [02:51:46] Caller 20:  
-In the old *Galaxy*.
+In the old *Galaxy* magazine.
 
 [02:51:47] Art Bell:  
 Yes. Yes, absolutely.
 
 [02:51:48] Caller 20:  
-Wasn't that a kind of a wonderful story, and yet?
+Wasn't- wasn't that a kind of a wonderful story, and yet?
 
 [02:51:52] Art Bell:  
 Yes. And I still, you know, I hearken back. Thank you to something I said earlier tonight in passing. Of all places on the Travel Channel, yesterday they said, "Think about it." It was exactly 66 years from the moment the Wright brothers flew their first airplane, glider, airplane, whatever you want to call it, took flight and got above Earth, until man walked on the moon in the first Apollo mission to the moon. 66 years. Now you think really hard about that as we discuss things quickening. Think about that. 66 years. Compare that to the progress of all years prior to that. And now try and project where we will be 66 years from now. Totally mind-boggling. And since he mentioned my book, thank you. If you would like an autographed copy of *The Quickening*, we are coming down toward the end of the line. All I can assure you from day to day now, and I will give you that assurance today, is if you get your order in, you will get an autographed copy. Do not wait. The number to call is 1-800-864-7991. That's 1-800-864-7991. Continue trying to get through until you do. East of the Rockies. Whoops. West of the Rockies. You're on the air. Hi.

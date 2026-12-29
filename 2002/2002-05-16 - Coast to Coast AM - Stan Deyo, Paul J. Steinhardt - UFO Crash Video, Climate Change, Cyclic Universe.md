@@ -83,7 +83,13 @@ Okay. Now a number of the craft that I helped you know to work on down in Austra
 Stan, even if you continue after the first crash before this thing becomes airborne again and stop the video there, you can still see a cone shape.
 
 [00:09:17] Stan Deyo:  
-That's what I was going to say. Now notice another thing. Wow. When it hits the ground that first time, it doesn't go bang and leave a big black smoke trail like you would with burning you know fuel oil or something like that in a normal aircraft.
+That's what I was going to say. Now notice another thing.
+
+[00:09:20] Art Bell:  
+Wow.
+
+[00:09:20] Stan Deyo:  
+When it hits the ground that first time, it doesn't go bang and leave a big black smoke trail like you would with burning you know fuel oil or something like that in a normal aircraft.
 
 [00:09:30] Art Bell:  
 No, there's just a large flare.
@@ -101,19 +107,19 @@ Well, I didn't see any video lag when it flared. That's why I was wondering. But
 That's a good point.
 
 [00:09:58] Stan Deyo:  
-Okay. Now I suspect what happened is it was an electric craft, and at the first impact, that brilliant light you saw was a discharge. Now it hit, it broke something, it discharged an arc. It takes you know the velocity of it keeps it right on going, and it skips like a rock on the water up, trying to go again, and then hits number two time, at which time not only does it disintegrate, or you think it does, because the camera moves off shots you can't see, but from the debris that went flying over to the left, I would say that that
+Okay. Now I suspect what happened is it was an electric craft, and at the first impact, that brilliant light you saw was a discharge. Now it hit, it broke something, it discharged an arc. It takes you know the velocity of it keeps it right on going, and it skips like a rock on the water up, trying to go again, and then hits number two time, at which time not only does it disintegrate, or you think it does, because the camera moves off shots you can't see, but from the debris that went flying over to the left, I would say that that craft-
 
 [00:10:34] Art Bell:  
 Pieces and parts.
 
 [00:10:35] Stan Deyo:  
-And you remember those parts you got a few years ago? We looked at the ones that were the bismuth mag parts.
+And you remember those parts you got a few years ago? We looked at the ones that were-
 
-[00:10:42] Art Bell:  
-Yeah. Yes.
+[00:10:40] Art Bell:  
+The bismuth mag parts, yeah.
 
 [00:10:42] Stan Deyo:  
-Now, what? Remember in the old days of photography, magnesium flash powder.
+Yes. Now, what? Remember in the old days of photography, magnesium flash powder.
 
 [00:10:47] Art Bell:  
 Yes.
@@ -422,7 +428,13 @@ And that, that's the green and the brown, the heating, cooling, but the green on
 Well, I'm just trying to get an idea of the scale. In other words, Antarctica's a pretty big place.
 
 [00:33:53] Stan Deyo:  
-Now, on this map we're looking at, you understand? Well, for the for your listeners too, that this is a flattened projection. Yes. These lines at the bottom are really a lot closer together than they appear to be because it's a flattened projection of the map of a round globe. You know, and these thermal anomalies that we've been tracking go all the way over to the left, one whole grid more. Those two squares you see there, see, which says polar mystery. There's a kind of yellow dot square there.
+Now, on this map we're looking at, you understand? Well, for the for your listeners too, that this is a flattened projection, which-
+
+[00:34:00] Art Bell:  
+Yes.
+
+[00:34:00] Stan Deyo:  
+These lines at the bottom are really a lot closer together than they appear to be because it's a flattened projection of the map of a round globe. You know, and these thermal anomalies that we've been tracking go all the way over to the left, one whole grid more. Those two squares you see there, see, which says polar mystery. There's a kind of yellow dot square there.
 
 [00:34:22] Art Bell:  
 Yes.

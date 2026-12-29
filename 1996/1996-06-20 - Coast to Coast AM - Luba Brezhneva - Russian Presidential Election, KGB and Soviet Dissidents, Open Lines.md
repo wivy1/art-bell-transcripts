@@ -1991,10 +1991,10 @@ In my analogy, even if they find out Clinton was behind this, it's not going to 
 Probably not. You're actually probably right, and that is part of the reason for my abject depression.
 
 [02:35:10] Caller 29 (Doctor Democrat):  
-Right. My analogy is that the American people know that American politics is digging up dirt. For years, Republicans have dug up dirt on Democrats, and vice versa. So they say, "Par for the course." So, using
+Right. My analogy is that the American people know that American politics is digging up dirt. For years, Republicans have dug up dirt on Democrats, and vice versa. So they say, "Par for the course." So what? Clinton dug up some dirt on Republicans, so what?
 
 [02:35:22] Art Bell:  
-Using our national investigative agency, the FBI, to dig up dirt on political enemies-that's cool, huh?
+So, using, using, using our national investigative agency, the FBI, to dig up dirt on political enemies-that's cool, huh?
 
 [02:35:29] Caller 29 (Doctor Democrat):  
 Well, like I say, I don't think the people care. I think they think it's a part of American politics. How many times throughout how many times throughout your life have you heard that? Let's wait to find out what's in his closet. And it's just part of it. It's part of campaigning. So I don't think they're ever going to prove. And the reason Dole can't come out and start criticizing Clinton about this is there's absolutely no evidence that Clinton knew anything about it. You got two low-level people.

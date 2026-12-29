@@ -460,7 +460,7 @@ Well.
 I can't think. Then why not do it? And as I told Willie Nelson last night, maybe we have a chance right here and now to talk to the truckers out across America, and there are these certain locations where this soybean fuel-that's right from soybeans-can be put directly into your standard diesel engine with no modification, no changes whatsoever. And there are certain locations where you can actually get this fuel now and give it a try. You don't have to change a thing; just fill her up and go. Wildcard line, you're on the air. Hello, hello.
 
 [00:36:34] Caller 10:  
-Is that me?
+Is that me? I'm sorry.
 
 [00:36:35] Art Bell:  
 That's you. Yes.
@@ -550,7 +550,13 @@ Yeah, the digital and the analog.
 Yeah.
 
 [00:39:21] Caller 11:  
-But look here, I've got some friends in China right now, and they have been kind of advised to get back into the bigger cities instead of out into little factories.
+But look here, I've got some friends in China right now, and they have been kind of advised to get back into the bigger cities.
+
+[00:39:30] Art Bell:  
+Oh.
+
+[00:39:30] Caller 11:  
+Instead of out into little factories.
 
 [00:39:32] Art Bell:  
 Oh really?
@@ -1876,10 +1882,16 @@ Okay. All right. We'll attack both of them. Thank you. The core of the Earth fir
 Okay. Well, they discovered in the 1930s through seismic waves that there is a solid inner core.
 
 [02:17:39] Art Bell:  
-Iron, isn't it? Thought to be nickel iron. Yeah.
+Iron, isn't it? Thought to be-
 
 [02:17:41] Jim Berkland:  
-Yes. And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So they're in that solid core, reacting to the liquid core and mantle, apparently they're spinning in different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then -
+Nickel iron, yeah.
+
+[02:17:42] Art Bell:  
+Yes. Mm-hmm.
+
+[02:17:43] Jim Berkland:  
+And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So they're in that solid core, reacting to the liquid core and mantle, apparently they're spinning in different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then -
 
 [02:18:15] Art Bell:  
 The sonic boom registering 2.7.

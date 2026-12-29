@@ -5343,7 +5343,7 @@ Let's see. Get something old,
 I'm not risking this hundred for nothing. Let's see.
 
 [05:02:56] Art Bell:  
-These worry me. You guys are pretty good. I have one here that will be good. Ah, there's no way you're going to get this one. I got, I've got it. I've got it. I've got one you can't possibly do. All right, this challenge, this $100 challenge, is good to the top of the hour. After that, the offer is off. The predictions, however, will continue. West of the Rockies, you're on the air. Hello.
+These worry me. You guys are pretty good. I have one here that will be good. Oh, here's one. Ah, there's no way you're going to get this one. I got, I've got it. I've got it. I've got one you can't possibly do. All right, this challenge, this $100 challenge, is good to the top of the hour. After that, the offer is off. The predictions, however, will continue. West of the Rockies, you're on the air. Hello.
 
 [05:03:27] Caller 42:  
 Oh, hi, Art Bell. Um, I'm from Fairbanks, Alaska.

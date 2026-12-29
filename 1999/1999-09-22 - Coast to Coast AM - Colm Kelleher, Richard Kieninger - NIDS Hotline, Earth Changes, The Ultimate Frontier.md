@@ -43,7 +43,13 @@ And you're going to staff this thing. It says 24 hours a day.
 24 hours a day, exactly. We have we've upgraded our facility now so that we have eight simultaneous lines, and we have digital recording capability.
 
 [00:09:35] Art Bell:  
-Eight eight eight individual lines, so people are going to be able to get through, and digital recording capability. That's right. All right.
+Eight eight eight individual lines, so people are going to be able to get through, and digital recording capability.
+
+[00:09:41] Colm Kelleher:  
+That's right.
+
+[00:09:42] Art Bell:  
+All right.
 
 [00:09:42] Colm Kelleher:  
 And the idea, obviously, is if there's a wave of sightings that happen, then we can respond to the wave. We have, as I said, several law enforcement investigators with a lot of, probably over a hundred person years' experience in law enforcement investigation.
@@ -2149,10 +2155,16 @@ Up by the crop circle there.
 Yes, indeed.
 
 [02:55:05] Caller 15 (Robert):  
-Yeah. I was wondering. Ed Dames, you had him on a while back. Yes. He was talking about some kind of fungus or something that was in the crops.
+Yeah. I was wondering. Ed Dames, you had him on a while back.
+
+[02:55:11] Art Bell:  
+Yes.
+
+[02:55:12] Caller 15 (Robert):  
+He was talking about some kind of fungus or something that was gonna hit the crops.
 
 [02:55:15] Art Bell:  
-Oh, yes, right.
+Yes, there was. Yeah, that's right.
 
 [02:55:16] Caller 15 (Robert):  
 Do you remember what he called it?

@@ -665,7 +665,13 @@ Yes.
 In other words, they can be subsumed into one greater or zeroth law of the first order that says the protection of the human species overrides the protection of an individual.
 
 [00:50:34] Art Bell:  
-Yes. And so, with respect to the emissions, if that would be a problem of greenhouse gases or whatever, all else, they would take action. They would take action, which would not necessarily be in our best short-term interests.
+Yes. And so, with respect to the emissions, if that would be a problem of greenhouse gases or whatever, all else-
+
+[00:50:43] Charles Shults III:  
+They would take action.
+
+[00:50:44] Art Bell:  
+They would take action, which would not necessarily be in our best short-term interests.
 
 [00:50:50] Charles Shults III:  
 Well, that's also true. When you ever hand over control to a system such as this, or even when you hand over control to other people, such as a government or a group, who act in your behalf, you always run the risk of losing a great deal of your freedom to act, and that's one of the trade-offs we make in any civilization. I mean, civilization is a joint effort, and we have to remember that we trade off some of our freedoms in order to live in comfort and in safety with others, and it's a fine line.

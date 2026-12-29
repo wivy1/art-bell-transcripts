@@ -157,16 +157,16 @@ Just being philosophical isn't going to cure the problem.
 Just one malfunctioning brain, or-
 
 [00:25:36] Caller 3 (Stan):  
-A lot of them.
+No, a lot of them.
 
 [00:25:36] Art Bell:  
-A lot of them.
+Oh, a lot of them.
 
 [00:25:37] Caller 3 (Stan):  
 A lot of them.
 
 [00:25:38] Art Bell:  
-Yes.
+A lot of them, yes.
 
 [00:25:38] Caller 3 (Stan):  
 Yeah. Right. Right.

@@ -113,7 +113,13 @@ Yes. And startling news released just within the last two weeks: the Chandler wo
 Holy crap!
 
 [00:13:33] Lloyd Stewart Carpenter:  
-No wobble. No more. You're bringing me. Maybe it'll wobble again.
+No wobble. No more Chandler wobble.
+
+[00:13:34] Art Bell:  
+You're bringing me -
+
+[00:13:35] Lloyd Stewart Carpenter:  
+Maybe it'll wobble again, but it's not wobbling.
 
 [00:13:37] Art Bell:  
 You're - you know, you're giving me headline news here. Are you really sure of all this?
@@ -452,10 +458,10 @@ No, it's not boring. And incidentally, I did see the Discovery special you were 
 Wasn't that something?
 
 [00:38:02] Art Bell:  
-On Yellowstone? Oh, really, truly frightening stuff. I mean, they draw - they drew out the scenario very carefully of how it would happen, the region, the entire region that would be affected, and it's scary stuff.
+On Yellowstone? Oh, really, truly frightening stuff. I mean, they draw - they drew out the scenario very carefully of how it would happen, the region, the entire region that would be affected, and it's scary stuff. That or -
 
 [00:38:19] Lloyd Stewart Carpenter:  
-My book's also on Amazon. If people ask for the face book or the Face on the Ocean book, I always forget to mention them. And -
+Hey, Art, my, my book's also on Amazon. If people ask for the face book or the Face on the Ocean book, I always forget to mention them. And -
 
 [00:38:25] Art Bell:  
 Amazon.
@@ -1766,7 +1772,10 @@ I think it's unlikely. I think what they would do is have operatives that would 
 Really?
 
 [02:08:47] Kevin Mitnick:  
-Yeah, I don't. Well, there might be. I'm not a mathematician, so I haven't studied the algorithm. I probably don't have the background in higher mathematics to really analyze their. I couldn't tell you.
+Yeah, I don't. Well, there might be. I'm not a mathematician, so I haven't studied the algorithm. I probably don't have the background in higher mathematics to really analyze their crypto, so I couldn't tell you.
+
+[02:09:00] Art Bell:  
+Right, right. Have you heard -
 
 [02:09:03] Art Bell:  
 Have you heard any credible rumors that it's been broken, or is there is a standing rumor that it has not been?

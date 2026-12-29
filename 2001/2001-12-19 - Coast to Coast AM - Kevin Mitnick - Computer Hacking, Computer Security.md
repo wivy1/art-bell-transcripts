@@ -1760,7 +1760,19 @@ Okay.
 He said that for my message to get into your inbox, it actually has to kind of knock at the door and ask for the password to get in. Is that true?
 
 [02:19:48] Kevin Mitnick:  
-I don't think so. What it usually does, it will go to what they call it will use a simple mail transport protocol, and I don't believe that protocol has to authenticate at all. In fact, that's what makes it so easy to spoof email messages because you simply can connect to any what they call SMTP port on a particular server that has that service, and by typing the appropriate commands, you could make it that that message appear to come from anywhere in the world.
+I don't think so. What it-
+
+[02:19:50] Caller 10:  
+Okay, then he's full of it.
+
+[02:19:50] Kevin Mitnick:  
+Usually does, it will go to what they call- it will use a simple mail transport protocol.
+
+[02:19:55] Caller 10:  
+Mm-hmm.
+
+[02:19:55] Kevin Mitnick:  
+And I don't- and it- I don't believe that protocol has to authenticate at all. In fact, that's what makes it so easy to spoof email messages because you simply can connect to any what they call SMTP port on a particular server that has that service, and by typing the appropriate commands, you could make it that that message appear to come from anywhere in the world.
 
 [02:20:19] Caller 10:  
 Okay. Yes. What he was saying is that with the right command, you could basically ask for that person's password. And

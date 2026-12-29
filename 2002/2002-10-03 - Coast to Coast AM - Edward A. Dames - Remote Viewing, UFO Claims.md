@@ -1519,7 +1519,7 @@ I guess. And if you have a warming, if the temperatures are warmer,
 Yes,
 
 [01:58:11] Edward A. Dames:  
-There's nominally six times as many spores of certain species of fungi in the air than usual. The spores are too fine in the sunlight. There's no problem, as opposed to let's say a lot of people. I think I've mentioned before to you. I'm not transgress. Trend. I'm not getting off the subject too much here. I was this country's biological warfare case officer, so I know a lot about biological warfare. People are afraid of things they shouldn't be afraid. One of them is biological agents. Are 30 minutes in the sunlight, it's gone. The peptide bonds are broken by the ultraviolet light of the sun. Okay, but mold spores-that's not the case. They're not denatured. They're designed to live anywhere, any temperature. Where they land, if it happens to be a little bit damp, that's fine with them. But they, as long as the spores are outside, it's not like other microbes. They're not damaged by ultraviolet. I mentioned Erin Brockovich because Aaron Eckhart, who I just coached on this movie that I'm doing,
+There's nominally six times as many spores of certain species of fungi in the air than usual. The spores are too fine in the sunlight. There's no problem, as opposed to let's say a lot of people. I think I've mentioned before to you. I'm not transgress. Trend. I'm not getting off the subject too much here. I was this country's biological warfare case officer, so I know a lot about biological warfare. People are afraid of things they shouldn't be afraid. One of them is biological agents. Are 30 minutes in the sunlight, it's gone. The peptide bonds are broken by the ultraviolet light of the sun. Okay, but mold spores-that's not the case. They're not denatured. They're designed to live anywhere, any temperature. Where they land, if it happens to be a little bit damp, that's fine with them. But they, as long as the spores are outside, it's not like other microbes. They're not damaged by ultraviolet. So, tangentially, I mentioned Erin Brockovich because Aaron Eckhart, who I just coached on this movie that I'm doing,
 
 [01:59:21] Art Bell:  
 Yes,
@@ -1660,7 +1660,13 @@ And yes, you may.
 I want to talk about my workshops.
 
 [02:08:31] Art Bell:  
-Oh, okay, sure, of course. Okay, plug away, plug away.
+Oh, okay, sure, of course.
+
+[02:08:33] Edward A. Dames:  
+Okay.
+
+[02:08:33] Art Bell:  
+Plug away, plug away, Ed.
 
 [02:08:34] Edward A. Dames:  
 All right, yeah, I have some workshops. I'm going to go hit the road, and I want to look people dead in the eye, and not tell them this, but teach them how to do this. Want to stand right next to them, make sure they learn this the right way, okay? While we still have the chance, I've only programmed workshops for the next for the first quarter of 2003 because I'm not sure if there's any more quarters left after that. And in January, I'm going to be teaching with my partner in Portland and San Diego, in February, San Francisco, Albuquerque, Seattle, and in March, Phoenix, Denver, and Dallas, Fort Worth.

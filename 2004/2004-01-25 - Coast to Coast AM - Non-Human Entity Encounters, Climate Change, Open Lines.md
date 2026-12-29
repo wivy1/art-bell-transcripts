@@ -285,10 +285,22 @@ We would have to pursue an aggressive oil policy, no matter what the hell happen
 You bet they would, and I can see that you know our policy is being aggressive in Iran and the Eastern Caspian and a number of other places. But
 
 [00:36:51] Art Bell:  
-Oh, wait a minute! You don't think that's why we might invade a country like Iraq, right in the middle of the oil world? Do you? Oh no! It couldn't be. It couldn't be that. It was the weapons of mass destruction, right?
+Oh, wait a minute! You don't think that's why we might invade a country like Iraq, right in the middle of the oil world? Do you?
+
+[00:36:58] Caller 3 (Roland):  
+Oh no!
+
+[00:36:58] Art Bell:  
+It couldn't be. It couldn't be that. It was the weapons of mass destruction, right?
 
 [00:37:02] Caller 3 (Roland):  
-Exactly, right. Darn right! Give me three lashes for that. I'm sorry. But as an aside, I, you know, I know Lex is doing a good job for George, but I wanted to make sure that your previous webmaster, Keith, did he land up all right, okay, somewhere?
+Exactly, right.
+
+[00:37:04] Art Bell:  
+Darn right!
+
+[00:37:05] Caller 3 (Roland):  
+Art, give me three lashes for that. I'm sorry. But as an aside, I, you know, I know Lex is doing a good job for George, but I wanted to make sure that your previous webmaster, Keith, did he land up all right, okay, somewhere?
 
 [00:37:21] Art Bell:  
 Keith Rowland is doing fine. I talk to him from time to time, and I talk to him. In fact, I talked to Mary Rowland just a couple days ago. They're doing fine.
@@ -1703,7 +1715,13 @@ This summer, I'm going to be doing a lot of investigating. I'm getting equipment
 All right. Well, obviously, sir. Any, anything like that? Any of you? Anybody with video or photographs of a what appears to be a non-human entity of some sort. By all means, get it to me right now. The most convenient way to do so is by email at either one of my two email addresses: `artbell@mindspring.com` or `artbell@aol.com`. They're both good. A-R-T-B-E-L-L, lowercase, all at `mindspring.com` or `aol.com`. West of the Rockies, you're on the air. Hi.
 
 [01:43:10] Caller 22 (Rick):  
-Yes, sir. Hi. Good morning.
+Yes, sir.
+
+[01:43:10] Art Bell:  
+Hi.
+
+[01:43:11] Caller 22 (Rick):  
+Good morning.
 
 [01:43:11] Art Bell:  
 Good morning.
@@ -2051,13 +2069,25 @@ All right, thanks.
 Thanks a lot.
 
 [01:58:28] Art Bell:  
-Yeah, see you later. Yes, there are so many things in our world that we feel and know and experience personally, and we tell others about them, as this young lady just did. And I know it's interesting and easy to sit out there and either laugh or sneer, but not once it happens to you. West of the Rockies, you're on the air. Hello. Hello. Hello. Yes.
+Yeah, see you later. Yes, there are so many things in our world that we feel and know and experience personally, and we tell others about them, as this young lady just did. And I know it's interesting and easy to sit out there and either laugh or sneer, but not once it happens to you. West of the Rockies, you're on the air. Hello. Hello.
+
+[01:58:58] Caller 27:  
+Hello?
+
+[01:58:58] Art Bell:  
+Yes.
 
 [01:58:59] Caller 27:  
-Hi. How's it going?
+Hi, Art. How's it going?
 
 [01:59:00] Art Bell:  
-I well, fine, and it sounds like you're chuckling on your end, so it must be going well. That's quite all right.
+I well, fine, and it sounds like you're chuckling on your end, so it must be going well.
+
+[01:59:04] Caller 27:  
+Yeah, sorry about that.
+
+[01:59:05] Art Bell:  
+That's quite all right.
 
 [01:59:07] Caller 27:  
 I was calling on both the spiritual seen entities, and also about the topic of the ice age.
@@ -2159,7 +2189,7 @@ Perhaps so, and maybe the thing that we discussed last night. Do you remember? I
 Hi, Mr. Bell. It's Sheila calling from Ontario.
 
 [02:04:33] Art Bell:  
-Hello, Ontario.
+Hello, Ontario, Sheila.
 
 [02:04:34] Caller 28 (Sheila):  
 It's very cold here.
@@ -2984,10 +3014,10 @@ Well, hi there.
 Hi. I have a couple of quick comments and then a real quick theory.
 
 [02:48:47] Art Bell:  
-Sure. All right.
+Sure.
 
-[02:48:48] Caller 41 (Brennan):  
-First of all, I'm the one that a short while ago back, I drew the drawing of George Noory.
+[02:48:47] Caller 41 (Brennan):  
+All right. First of all, I'm the one that a short while ago back, I drew the drawing of George Noory.
 
 [02:48:53] Art Bell:  
 Ah, okay.

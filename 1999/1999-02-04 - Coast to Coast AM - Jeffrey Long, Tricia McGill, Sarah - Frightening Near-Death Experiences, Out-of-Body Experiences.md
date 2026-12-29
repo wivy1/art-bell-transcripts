@@ -157,10 +157,16 @@ Ah, it is, it is. But I think the only upside to it is, I know, I'm sure there a
 Right.
 
 [00:17:12] Jeffrey Long:  
-Oh, Art, you know that is that has been the whole life experience since I had my frightening NDE. Was coming to grips with that and coming to grips with the issues that I had to face, and that was part of the process that changed a frightening NDE that I had all those years ago into something that's been massively life-changing and massively positive in my life to the current time. And I might add, it's interesting you mentioned about monks on a mountain. I think an interesting point to be made is is that in all of the world's religious traditions, saints have always, almost always, reported terrifying experiences that really, after all, Art, did not keep them from being holy people. I mean, these frightening experiences happen to the good and the not so good, and that's one.
+Oh, Art, you know that is that has been the whole life experience since I had my frightening NDE. Was coming to grips with that and coming to grips with the issues that I had to face, and that was part of the process that changed a frightening NDE that I had all those years ago into something that's been massively life-changing and massively positive in my life to the current time. And I might add, it's interesting you mentioned about monks on a mountain. I think an interesting point to be made is is that in all of the world's religious traditions, saints have always, almost always, reported terrifying experiences that really, after all, Art, did not keep them from being holy people. I mean, these frightening experiences happen to the good and the not so good, and that's one of the real points.
 
 [00:17:56] Art Bell:  
-Now that that doesn't make sense. Well, unless NDEs don't make sense because they are not what we hope they are.
+Now, that, that doesn't make sense.
+
+[00:18:00] Jeffrey Long:  
+Well-
+
+[00:18:00] Art Bell:  
+Unless, unless, unless NDEs don't make sense because they are not what we hope they are.
 
 [00:18:09] Jeffrey Long:  
 I think I'm going to deal with that right off the bat. Let me tell you about a person I talked to, a doctor, as a physician, internal medicine, a doctor Barbara Rommer, who's going to have a book out in June who has studied frightening NDEs and has the interesting way of looking at them of calling them less than positive or LTP. Isn't that an interesting thing?
@@ -1081,7 +1087,7 @@ All right. Well, let's finish it. You came out of this second room where people 
 Yes.
 
 [01:03:01] Art Bell:  
-In just sort of a horribly depressed state, and you sort of looked in that one and didn't spend much time. So let's.
+In just sort of a horribly depressed state, and you sort of looked in that one and didn't spend much time, said, "Let's get out of here."
 
 [01:03:10] Sarah:  
 No, I just felt a great deal of compassion for these people again because it seemed again like they were choosing this state.
@@ -1651,10 +1657,10 @@ Hello. Where are you?
 This is Alan from Vancouver.
 
 [01:48:04] Art Bell:  
-Yes, sir. You're going to have to speak up. You're going to have to speak up good and loud for us.
+Yes, sir. You're going to have to speak up. You're going to have to speak up good and loud for us here.
 
 [01:48:08] Caller 1 (Alan):  
-Okay. Sorry, but I kind of speak off sometimes. Yeah, I've had seven near-death experiences, and they're all they've all basically been fairly the same each one, but they've actually there's like an evolution of them, and by that I mean
+Okay. Sorry about that. Kind of speak off sometimes. Yeah, I've had seven near-death experiences, and they're all they've all basically been fairly the same each one, but they've actually there's like an evolution of them, and by that I mean
 
 [01:48:30] Art Bell:  
 A progression.

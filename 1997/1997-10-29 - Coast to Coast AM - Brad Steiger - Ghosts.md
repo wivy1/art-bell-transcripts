@@ -104,13 +104,25 @@ Yes. No way. I will get up out of bed and I will close a closet. My wife thinks 
 Right.
 
 [00:10:27] Art Bell:  
-I've always felt that way, and I always close closets.
+I've always felt that way, and I always close closets. Now-
 
-[00:10:30] Brad Steiger:  
-Now I do too. Because you? Because of that? Because I know? I think it's a symbol, and I think when you lie there and see that it's an open door, you can't really see what's in it. Right. I think it's like a symbol of the doorway to the unknown. Maybe that's it.
+[00:10:32] Brad Steiger:  
+I do too. Because-
 
-[00:10:50] Art Bell:  
-Maybe that's it.
+[00:10:33] Art Bell:  
+You do?
+
+[00:10:35] Brad Steiger:  
+Because of that- Because I know? I think it's a symbol, and I think when you lie there and see that it's an open door, you can't really see what's in it.
+
+[00:10:45] Art Bell:  
+Right.
+
+[00:10:45] Brad Steiger:  
+I think it's like a symbol of the doorway to the unknown. At least that's what-
+
+[00:10:49] Art Bell:  
+Maybe that's it. Maybe that's it.
 
 [00:10:51] Brad Steiger:  
 I think that's what it's become to me.
@@ -212,7 +224,13 @@ The physicality of it never gets easy. It's still hard work writing a book, but 
 You never go through great dry periods where nothing inspires you.
 
 [00:21:24] Brad Steiger:  
-No, I don't have enough hours in the day to get everything down. I've got a whole cigar box full of ideas that I have yet to touch. I just but I have learned all kinds of techniques and exercises. For one thing, you know, you have to do it religiously. You can't just do it when inspiration strikes. You have to learn to control inspiration, and I always leave a sentence half finished, so you can. It's amazing trick of the mind. If you finish it, and you have to put a clean sheet of paper in there. Yes. It's tough getting going. So just stop right in the middle of a sentence, and it's amazing. You start, and you just go right where you are. I mean, you just pick it up. It's as if time didn't exist.
+No, I don't have enough hours in the day to get everything down. I've got a whole cigar box full of ideas that I have yet to touch. I just but I have learned all kinds of techniques and exercises. For one thing, you know, you have to do it religiously. You can't just do it when inspiration strikes. You have to learn to control inspiration, and I always leave a sentence half finished, so you can. It's amazing trick of the mind. If you finish it, then you have to put a clean sheet of paper in there.
+
+[00:21:58] Art Bell:  
+Yes.
+
+[00:21:58] Brad Steiger:  
+It's tough getting going. So just stop right in the middle of a sentence, and it's amazing. You start, and you just go right where you are. I mean, you just pick it up. It's as if time didn't exist.
 
 [00:22:06] Art Bell:  
 I'm trying to remember that. Do you investigate? Do you still letters because it stands out to you? Somebody who will write experience they're having right now in some city, and you must be occasionally tempted to get on an airplane and go.
@@ -236,7 +254,37 @@ Oh, there's so many. One one trip. This is a situation where Sherry and I did go
 You usually do you usually protect? Generally, sources, you know, incidents, people, and they'll change names,
 
 [00:23:53] Brad Steiger:  
-Oh yes, yes, yes, yes, because real estate values and all these things. That's very true. That's right. Any incidents of haunting? That's right. When even the national registry reports which houses are haunted, you know. So no, no, we do protect the anonymity, which is why I'm saying it this way. Okay. I would I wouldn't even tell anyone unless I had a release. And then I would really I'd probably change the name anyway, even if the person did get a release. Sure. Sure. Because people change their minds. Early in my career, I had that experience where people, oh no, write about it, write about it, and then someone gets remarried and the new spouse says, I don't want that me now, you know. And well, what can you do? It's been out for 10 years, you know. Sure. So, but then you can't go up and collect 200,000 copies of this book. You know, you're going to have to live. But then that can get messy. So, yes, yes, we change the names. We protect the anonymity.
+Oh yes, yes, yes, yes, because real estate values and all these things.
+
+[00:24:01] Art Bell:  
+That's very true. That's right. Any incidents of haunting?
+
+[00:24:06] Brad Steiger:  
+That's right. When even the national registry reports which houses are haunted, you know. So no, no, we do protect the anonymity, which is why I'm saying it this way.
+
+[00:24:17] Art Bell:  
+Okay.
+
+[00:24:18] Brad Steiger:  
+I would I wouldn't even tell anyone unless I had a release. And then I would really I'd probably change the name anyway, even if the person did get a release.
+
+[00:24:29] Art Bell:  
+Sure. Sure.
+
+[00:24:30] Brad Steiger:  
+Because people change their minds. Early in my career, I had that experience where people, oh no, write about it, write about it, and then someone gets remarried and the new spouse says, I don't want that me now, you know. And well, what can you do?
+
+[00:24:43] Art Bell:  
+Of course.
+
+[00:24:43] Brad Steiger:  
+It's been out for 10 years, you know.
+
+[00:24:45] Art Bell:  
+Sure.
+
+[00:24:46] Brad Steiger:  
+So, but then you can't go up and collect 200,000 copies of this book. You know, you're going to have to live. But then that can get messy. So, yes, yes, we change the names. We protect the anonymity.
 
 [00:24:57] Art Bell:  
 So, I take it you got a letter from somebody at this.
@@ -248,7 +296,19 @@ No, this was one where we were requested to spend the night in this incredible m
 What were they claiming?
 
 [00:25:13] Brad Steiger:  
-Oh, a vast series of strange experiences. They were antique collectors, and they had literally treasures from every country imaginable. And they had done the various rooms in a motif of different. Each one, you know, was a different culture, so to speak. Sure. But the point of it was the actual mansion itself had been constructed and lived in by, we'll say, very eccentric multi-millionaire. We don't want to know that much about the history. When we did now later on, I'll talk about a psychic safari I did with the medium Irene Hughes. When we went to several places, we collected them for about a year. We did preliminary investigation and went from place to place throughout the entire Midwest, but we never told her anything about them, you know, so that it could be pure. Otherwise, you know, you can feed back or you can use your imagination, you can project contamination. Exactly. So we stayed in this one we chose. It wasn't particularly eerie, and but yet I didn't really feel anything, and I don't think Sherry did either. She's very sensitive, but in the middle of the night, poor Sherry was the one who.
+Oh, a vast series of strange experiences. They were antique collectors, and they had literally treasures from every country imaginable. And they had done the various rooms in a motif of different. Each one, you know, was a different culture, so to speak.
+
+[00:25:39] Art Bell:  
+Sure.
+
+[00:25:40] Brad Steiger:  
+But the point of it was the actual mansion itself had been constructed and lived in by, we'll say, very eccentric multi-millionaire. We don't want to know that much about the history. When we did now later on, I'll talk about a psychic safari I did with the medium Irene Hughes. When we went to several places, we collected them for about a year. We did preliminary investigation and went from place to place throughout the entire Midwest, but we never told her anything about them, you know, so that it could be pure. Otherwise, you know, you can feed back or you can use your imagination, you can project-
+
+[00:26:27] Art Bell:  
+Contamination.
+
+[00:26:28] Brad Steiger:  
+Exactly. So we stayed in this one we chose. It wasn't particularly eerie, and but yet I didn't really feel anything, and I don't think Sherry did either. She's very sensitive, but in the middle of the night, poor Sherry was the one who.
 
 [00:26:46] Art Bell:  
 I got to ask about that now. Who is the real devotee? Would that be you or Sherry, or are you both equally involved? Okay, there's this little bed and breakfast up in the northwest where there's this haunting, and we want to go. I want. I'd kind of like to go spend the night there.
@@ -563,7 +623,19 @@ It's called for people from the other side to manifest either vocally or with so
 I don't know. I've had mediums, you know, channel and say that they take ectoplasm or they take. It was people that that they value and take that, you know, just as people who are human giving human testimony that may or may not be true. Again, the theory that you and I said at the beginning, we feel comfortable with that. So much of this is just a pattern that somehow people of a certain sensitivity are able to activate. That where you actually feel there's an intelligence involved, and sometimes a somewhat malevolent intelligence. So I don't know. I have been told, I unconsciously serve as a reservoir, a receptor, a channel for this. People say, "Oh, did you write that book all by yourself? Are you sure?" From time to time, I have been aware of taking dictation, so to speak. I think in some of my more lasting and more profound. There is maybe this is where we get the concept of the muse. You know, the spirit that comes and inspires us. And I think there's some basic truth to that. That is a feminine aspect. Creativity, I think, is the we need the masculine guiding aspect. We need the feminine creative aspect. So, in a sense, we do objectify sometimes and personalize our creative self as a muse as an entity.
 
 [01:08:23] Art Bell:  
-Okay, it's really strange you should say that because this book I've written, I wrote The Quickening. Mm-hmm. And by the way, it's on the bestseller list. Great. New York Times bestseller list number four, something like that. Really incredible. It's amazing to me. Anyway, it poured out, Brad. It poured out, and you know I had written a book previously to that, and it was real work. I mean, I had to sweat over it, autobiographical, and I sweated over it. So, but this book just poured out. Nevertheless, it didn't occur to me until fairly recently. Let me back up. I don't give a lot of credibility to channelers. I don't really like channelers.
+Okay, it's really strange you should say that because this book I've written, I wrote The Quickening.
+
+[01:08:29] Brad Steiger:  
+Mm-hmm.
+
+[01:08:30] Art Bell:  
+And by the way, it's on the bestseller list.
+
+[01:08:32] Brad Steiger:  
+Great.
+
+[01:08:33] Art Bell:  
+New York Times bestseller list number four, something like that. Really incredible. It's amazing to me. Anyway, it poured out, Brad. It poured out, and you know I had written a book previously to that, and it was real work. I mean, I had to sweat over it, autobiographical, and I sweated over it. So, but this book just poured out. Nevertheless, it didn't occur to me until fairly recently. Let me back up. I don't give a lot of credibility to channelers. I don't really like channelers.
 
 [01:09:05] Brad Steiger:  
 I have heard from her.
@@ -983,7 +1055,19 @@ No, to me, Jesus speaks of a God of love, and that's the God that I feel obeisan
 Yeah, there you are.
 
 [01:56:09] Brad Steiger:  
-The attitude of the pastor, again, as I said, I don't know why it's always so confusing for people to comprehend this, and my own family, you know, we have many born again Christians. We have harmony because we respect each other as individuals and recognize that we can differ on certain points. If there was unanimity, I mean, how many sects of the Christian Church are there in the United States? I mean, there are hundreds. Sure. If there was one Christian faith, you know, but there isn't, which indicates that even in the most devout, traditionally religious people, there are different points of view. So I think if we can practice love and respect for one another, and like I say, see the face of God in everyone, then these the one caller who said, well, that was cowardly in our family, not to discuss. It's or to argue. We discuss, but it's pointless to try to convince a rock that it's a raindrop. That's right. Now, if that drop of rain can form ice or can evaporate, is willing to explore other forms. But when someone is totally rock set, it is a waste of time to argue. You can only say that is your truth. I respect your truth. I'm happy for you that you feel fulfilled in your truth. But it may not be totally my truth. The pastor who said he agrees, maybe one thing, not in another. Wonderful.
+The attitude of the pastor, again, as I said, I don't know why it's always so confusing for people to comprehend this, and my own family, you know, we have many born again Christians. We have harmony because we respect each other as individuals and recognize that we can differ on certain points. If there was unanimity, I mean, how many sects of the Christian Church are there in the United States? I mean, there are hundreds.
+
+[01:56:33] Art Bell:  
+Sure. Sure.
+
+[01:56:34] Brad Steiger:  
+If there was one Christian faith, you know, but there isn't, which indicates that even in the most devout, traditionally religious people, there are different points of view. So I think if we can practice love and respect for one another, and like I say, see the face of God in everyone, then these the one caller who said, well, that was cowardly in our family, not to discuss. It's or to argue. We discuss, but it's pointless to try to convince a rock that it's a raindrop.
+
+[01:57:09] Art Bell:  
+That's right.
+
+[01:57:10] Brad Steiger:  
+Now, if that drop of rain can form ice or can evaporate, is willing to explore other forms. But when someone is totally rock set, it is a waste of time to argue. You can only say that is your truth. I respect your truth. I'm happy for you that you feel fulfilled in your truth. But it may not be totally my truth. The pastor who said he agrees, maybe one thing, not in another. Wonderful.
 
 [01:57:42] Art Bell:  
 Yeah, that's an open mind. Here's something that I think will surprise you. For those who thought Brad was telling a story about Egypt, listen to this, Brad. "Dear Art, I can verify what Brad said about the girl disappearing from the king's chamber, as I was on the tour with him." Ah. "As a matter of fact, it was my tour company, Joy Tours International."
@@ -1514,7 +1598,19 @@ Yeah, and I tried to pull the trigger, and the gun wouldn't fire.
 Wow, that is.
 
 [02:19:34] Caller 5 (Richard):  
-Then I heard this voice tell me that my mother was in a better place, you know, and that things would be all right, and they have. I give my life to Christ. Just a couple of days after that, and I've been a Christian the whole time. I just turned 59. Mm hmm. And but you know, he was talking about the blue light, and I've heard other people talk about that, so I probably believe it was an angel.
+Then I heard this voice tell me that my mother was in a better place, you know, and that things would be all right, and they have. I give my life to Christ. Just a couple of days after that, and I've been a Christian the whole time. I just turned 59.
+
+[02:19:55] Brad Steiger:  
+Mm hmm.
+
+[02:19:55] Caller 5 (Richard):  
+And but you know, he was talking about the blue light, and
+
+[02:20:01] Brad Steiger:  
+Mm-hmm.
+
+[02:20:02] Caller 5 (Richard):  
+I've heard other people talk about that, so I firmly believe it was an angel.
 
 [02:20:08] Brad Steiger:  
 Well, the blue light came to me and gave me the book Revelation: The Divine Fire that I wrote, which is about the revelatory experience and experiences like you're talking about, and the story that the lady just told about Art Bell. She heard she was listening to Art Bell when she was in a coma, but she'd never listened to him in reality. Yeah, yeah. I've had more people say that during surgery or anesthesia they were shown the cover of the book Revelation: The Divine Fire, and told to read. And again, I have only their testimony, but these are total strangers to me who wrote and said that's when it came to them. So that blue light, I agree with you, Richard. That is an angel of the Lord and bringing light. And God bless you for sharing. That's a wonderful story.
@@ -1667,7 +1763,19 @@ Right. And then you would hit that rough spot and give it another push. Well, wh
 Oh, my.
 
 [02:38:41] Brad Steiger:  
-Now when I walked out, I said, rather arrogantly, I must admit, in retrospect, I said, "All right, if the damn door wants to close it and lock it," which they did. We then went upstairs. We were standing in the kitchen, discussing various situations. All of a sudden, there was again your explosion, just bam. And it was apparent that that door was just blasted right off its hinges. Oh boy! Then there was the sound of like King Kong coming up those basement stairs, boom, boom, boom. And then there was another explosive sound, and all of us, which would have been about seven or eight of us, were lifted into the air and then dropped down. Oh my! Into the air, into Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
+Now when I walked out, I said, rather arrogantly, I must admit, in retrospect, I said, "All right, if the damn door wants to close it and lock it," which they did. We then went upstairs. We were standing in the kitchen, discussing various situations. All of a sudden, there was again your explosion, just bam. And it was apparent that that door was just blasted right off its hinges.
+
+[02:39:20] Art Bell:  
+Oh boy!
+
+[02:39:20] Brad Steiger:  
+Then there was the sound of like King Kong coming up those basement stairs, boom, boom, boom. And then there was another explosive sound, and all of us, which would have been about seven or eight of us, were lifted into the air and then dropped down.
+
+[02:39:42] Art Bell:  
+Oh my! Into the air?
+
+[02:39:44] Brad Steiger:  
+Into the air. Now that definitely got my attention as well as everyone else, and I really, at that point, Art had to really start revising some of my very pat intellectual theories about haunting.
 
 [02:40:02] Art Bell:  
 Yeah. In other words, here we don't have a loop going around. Right. Right. We have somebody getting lifted into the air. We have banging up steps. We have doors shutting. This is real world scary stuff.
@@ -1796,7 +1904,19 @@ Yeah. Gnosis. Yeah.
 Uh-huh.
 
 [02:52:23] Caller 6 (Bob):  
-And it deals very heavily with ancient Egypt. Mm hmm. And I'm not really struggling to understand it, but I have gotten something out of it that I believe has not been seen before. What? Oh, about a year ago, I started studying their art. I had no previous interest in it, actually.
+And it deals very heavily with ancient Egypt.
+
+[02:52:27] Brad Steiger:  
+Mm hmm.
+
+[02:52:28] Caller 6 (Bob):  
+And I'm not really struggling to understand it, but I have gotten something out of it that I believe has not been seen before.
+
+[02:52:41] Art Bell:  
+What?
+
+[02:52:42] Caller 6 (Bob):  
+Um, oh, about a year ago, I started studying their art. I had no previous interest in it, actually.
 
 [02:52:53] Art Bell:  
 You mean ancient Egyptian art?
@@ -1949,10 +2069,10 @@ Mm-hmm.
 I live in a really old house built in 1857. Mm-hmm. The guy who built the house settled the town, and what I understood, took two Indian wives. Mm-hmm. And legend has it, I guess you'd say that he murdered them both in the house. And I mean, it's the spooky old house kind of thing. But it's always had that you know someone's watching you air about it. And I have friends you know that are three hundred pounds of testosterone that won't come in the house at night. And you know myself, I'm over 300 pounds, and I just get spooked about this house. But what I was wondering is, I mean, have you ever heard of anything in the way of a spirit protecting its own house?
 
 [03:05:47] Brad Steiger:  
-Oh yes, there are spirits that haunt people. There are spirits that haunt houses, and there are more haunted places, believe me, than there are haunted people. The atmosphere, as we said, somehow we don't understand it yet, my friend. But these impressions are ingrained; they become imbued into the environment. And people of the proper sensitivity, and just because you're a macho guy, that doesn't mean on one level you're very sensitive and susceptible to the energies around you. So yes, it's the place more often than not that has the haunting. Yeah.
+Oh yes, there are spirits that haunt people. There are spirits that haunt houses, and there are more haunted places, believe me, than there are haunted people. The atmosphere, as we said, somehow we don't understand it yet, my friend. But these impressions are ingrained; they become imbued into the environment. And people of the proper sensitivity, and just because you're a macho guy, that doesn't mean on one level you're very sensitive and susceptible to the energies around you. So yes, it's the place more often than not that has the haunting.
 
 [03:06:23] Art Bell:  
-When we're talking about spirits, I don't think body weight carries a whole lot of.
+Yeah, and when we're talking about spirits, I don't think body weight carries a whole lot of.
 
 [03:06:27] Brad Steiger:  
 No. No.

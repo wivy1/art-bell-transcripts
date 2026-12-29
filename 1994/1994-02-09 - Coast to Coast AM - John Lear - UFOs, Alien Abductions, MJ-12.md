@@ -1814,10 +1814,10 @@ Missouri.
 Missouri. All right.
 
 [01:57:40] Caller 25 (Susan):  
-KSD.
+KSD. Yes.
 
 [01:57:41] Art Bell:  
-Yes. Yes.
+Yes.
 
 [01:57:43] Caller 25 (Susan):  
 You know, in the fear that some people have of what John is talking about, they must understand that whatever experience that we have as humans or humanoids or whatever, it's a very good experience.
@@ -2152,12 +2152,18 @@ About a member of the Masons?
 Of what?
 
 [02:08:57] Art Bell:  
-The Masons. Masons.
+The Masons.
+
+[02:08:57] Caller 30 (Greg):  
+The Masons?
 
 [02:08:59] John Lear:  
 I know, but what is it? Oh, the Masonic Lodge. Oh, the Virgin.
 
-No, but I can tell you that I have certainly been accused of that. Okay.
+No, but I can tell you that I have certainly been accused of that.
+
+[02:09:07] Caller 30 (Greg):  
+Okay.
 
 [02:09:08] Art Bell:  
 How about the CIA, John? Let's cover them all. KGB. NSA.

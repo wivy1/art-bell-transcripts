@@ -443,7 +443,13 @@ The trip to Mars from Russia, and I think that the Chinese are also planning on 
 Yes.
 
 [00:36:05] Caller 3 (Max):  
-And I was just wondering, how come like all these communist countries are kind of looking good? I mean, where's America now? I mean, shouldn't we have plans to be, you know, where's our new jets and our plans to go to Mars? I mean, they're kind of looking good. America's not looking.
+And I was just wondering, how come like all these communist countries are kind of looking good? I mean, where's America now? I mean, shouldn't we have plans to be, you know, where's our new jets and our plans to go to Mars? I mean, they're kind of looking good.
+
+[00:36:19] Art Bell:  
+Well-
+
+[00:36:19] Caller 3 (Max):  
+America's not looking too good.
 
 [00:36:20] Art Bell:  
 Sorry, if that isn't exactly what I was saying after I read that story. Now you know, maybe they're blowing a bunch of Russian gas.
@@ -2738,13 +2744,13 @@ Well, she sounds like a nice girl, but I hate to say it, but it sounds like tras
 Trash, huh?
 
 [02:24:47] Caller 27:  
-Yeah, I don't mean to say it in those words because I like to be polite, but-
+Yeah, I don't mean to say it in those words because I like to be polite, but it does sound a little-
 
 [02:24:51] Art Bell:  
-No, no, no, we don't mince words here.
+No, no, no, we don't mince words here. It's, it's-
 
 [02:24:53] Caller 27:  
-It sounds like a fabrication.
+It doesn't- it sounds like a fabrication.
 
 [02:24:55] Art Bell:  
 Uh-huh. All right. I appreciate your call and your honesty. Thank you very much. And now we go back to the young lady who told the story. And by a vote of three to two, they have said it was utter, complete garbage.

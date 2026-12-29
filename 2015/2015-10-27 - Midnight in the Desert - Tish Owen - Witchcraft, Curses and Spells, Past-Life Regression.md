@@ -543,7 +543,13 @@ That's right. So you come to somebody like Trish, Tish.
 No, because I'm not going to do that for you.
 
 [00:37:00] Art Bell:  
-Well, you haven't been presented with the circumstances yet. Okay, right. I admit.
+Well, you haven't been presented with the circumstances yet.
+
+[00:37:03] Tish Owen:  
+Okay, you're right. I admit.
+
+[00:37:03] Art Bell:  
+Maybe I can justify it.
 
 [00:37:05] Tish Owen:  
 But you know, if I am not if I'm not willing to take a gun and go and shoot them,

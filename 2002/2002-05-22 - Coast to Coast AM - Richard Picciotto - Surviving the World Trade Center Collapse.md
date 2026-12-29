@@ -1847,10 +1847,16 @@ You decided to write. What made you decide to write a book?
 I get asked that a lot, and it was a combination of things. First of all, after any major incident I'm in, I take notes. I write down what went right, what went wrong, lessons learned, right, just for future reference, for teaching, and you know, to talk to other chiefs, to talk to firemen for training.
 
 [02:25:14] Art Bell:  
-You're doing what a chief does.
+Yeah, you- in other words, you're doing what a chief does.
 
 [02:25:17] Richard Picciotto:  
-Yeah, that's right. I did it at the first, you know, at the World Trade Center bombing. I wrote a lot of stuff that I, you know, never did anything with it. Just had it. You know, I talked about it with other people. This time I was doing the same thing. Only I had a lot more stuff to write down. So, and then once I started writing, it became cathartic for me to put it down on paper to get timelines. You know, this happened. What, when I was doing this, what was other people doing? You know, what was happening after the first hour? What, you know, I was trying to make this communications. Who was hearing me? Who wasn't? You know, I was doing a lot of data gathering. I'll put it. But then also in the weeks and months after September 11th, I was attending a lot of funerals and a lot of memorials.
+Yeah.
+
+[02:25:18] Art Bell:  
+That's right.
+
+[02:25:18] Richard Picciotto:  
+I did it at the first, you know, at the World Trade Center bombing. I wrote a lot of stuff that I, you know, never did anything with it. Just had it. You know, I talked about it with other people. This time I was doing the same thing. Only I had a lot more stuff to write down. So, and then once I started writing, it became cathartic for me to put it down on paper to get timelines. You know, this happened. What, when I was doing this, what was other people doing? You know, what was happening after the first hour? What, you know, I was trying to make this communications. Who was hearing me? Who wasn't? You know, I was doing a lot of data gathering. I'll put it. But then also in the weeks and months after September 11th, I was attending a lot of funerals and a lot of memorials.
 
 [02:26:04] Art Bell:  
 Yes.
@@ -1874,7 +1880,7 @@ Right.
 Yeah, really relive it. So that's incredible. How big a book is it?
 
 [02:27:21] Richard Picciotto:  
-It's I think it's like 300 pages, 300 somewhat pages.
+It's I think it's like 300 pages, 300-some-odd pages.
 
 [02:27:27] Art Bell:  
 That's pretty good. There's a lot of detail in there, then.

@@ -429,7 +429,7 @@ That's right. It's something, and yeah, it's invisible. It has weight. If I held
 In other words, if you could gather some, do you mean?
 
 [00:54:44] Michio Kaku:  
-That's right. There's dark matter in your room. There's dark matter in front of you. There's dark matter everywhere. It's very rare, very fine, and there's enough of it outside the galaxy, to hold it together.
+That's right. There's dark matter in your room. There's dark matter in front of you. There's dark matter everywhere. It's very rare, very fine, and there's enough of it outside the galaxy, outside the galaxy, to hold it together.
 
 [00:54:59] Art Bell:  
 Doctor, are there equal amounts in space and in, for example, the atmosphere of Earth, do you suppose?
@@ -1433,7 +1433,7 @@ I'd only be a snack with that dinosaur, right?
 All right. One quick fax question, and then I want to go to the phones here. It's kind of an interesting question. Simple it seems, but maybe not. What is the underlying physics principle which makes certain solid materials, such as glass, for example, transparent to light?
 
 [02:26:59] Michio Kaku:  
-Okay, the reason why glass is transparent is because the atoms do in fact absorb light, but then they reemit light of the same direction and wavelength. Well, it's like time delay. So it absorbs the light beam and then reemits it with a small time delay.
+Okay, the reason why glass is transparent is because the atoms of glass do in fact absorb light, but then they reemit light of the same direction and wavelength. Well, it's like time delay. So it absorbs the light beam and then reemits it with a small time delay.
 
 [02:27:21] Art Bell:  
 So it actually slows light.

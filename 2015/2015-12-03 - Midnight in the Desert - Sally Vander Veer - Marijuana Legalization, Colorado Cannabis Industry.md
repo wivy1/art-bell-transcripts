@@ -74,10 +74,10 @@ So it's, but it is legal to possess in Colorado.
 Okay, so a lot of the sort of regulations that were there for medical marijuana kind of stuck around for the full monty, right?
 
 [00:07:10] Sally Vander Veer:  
-Yeah.
+Yeah. Yeah.
 
-[00:07:10] Art Bell:  
-Yeah. All right. How did you feel about getting into the business of marijuana? Any reservations?
+[00:07:11] Art Bell:  
+All right. Um, how did you feel about getting into the business of marijuana? Any reservations?
 
 [00:07:22] Sally Vander Veer:  
 Of course, yeah. When my brother started, I was helpful. I worked with them on a business plan, and I helped them, you know, get some things set up early on. But I wasn't ready to jump into those waters yet. I had a career. I had younger children.

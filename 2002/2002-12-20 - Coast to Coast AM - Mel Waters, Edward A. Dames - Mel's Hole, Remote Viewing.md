@@ -2386,10 +2386,10 @@ It is indeed, Major Ed Dames. Some call him Doc Doom. We'll continue with questi
 Well, I didn't use the word friendly either, Art. That's I didn't say friendly. There, and I didn't say beings either. I said an agency or entities.
 
 [02:29:55] Art Bell:  
-Yeah. Okay, but still, we're playing with words here. Whatever. Whatever. Into the control
+Yeah. Okay, but still, we're playing with words here. Whatever. Whatever it is.
 
-[02:30:03] Edward A. Dames:  
-System.
+[02:30:02] Edward A. Dames:  
+I said a control system.
 
 [02:30:03] Art Bell:  
 Yeah, a control system.

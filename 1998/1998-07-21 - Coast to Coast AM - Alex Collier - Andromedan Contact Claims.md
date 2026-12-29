@@ -25,7 +25,13 @@ Yes, sir.
 On ninety-eight RKO.
 
 [00:13:11] Art Bell:  
-Ah, WRKO, Boston. Yes, sir.
+Ah, WRKO, Boston.
+
+[00:13:13] Caller 1 (Dan):  
+Yeah.
+
+[00:13:13] Art Bell:  
+Yes, sir.
 
 [00:13:14] Caller 1 (Dan):  
 How you doing?
@@ -1147,7 +1153,13 @@ Yeah, but does it retain conscious memory?
 Well, if your DNA, if you incarnate into a race, a physical race that has its total physicality intact, its DNA intact, yes, it does retain memory. It does. When you genetically alter the DNA in a physical form, you genetically change the frequency of the body. Okay, you genetically change the frequency of the body. That changes the brain waves and the amount of brain waves and the frequency of a brain wave. Now, we talked about the speed of light earlier.
 
 [01:32:24] Art Bell:  
-That's right. Okay. Yes.
+That's right.
+
+[01:32:24] Alex Collier:  
+Okay.
+
+[01:32:25] Art Bell:  
+Yes.
 
 [01:32:25] Alex Collier:  
 In the Andromedan perspective, the standard and speed of light is under the control of brain energy beyond one thought frequency. Your brain waves control the speed of thought, and you see that as light years. So, according to the Andromedans, the speed at which we think is how we will measure light.
@@ -1741,13 +1753,19 @@ Well, bowing,
 They do the same.
 
 [02:17:52] Art Bell:  
-Oh, I see. So they do the same. So much.
+Oh, I see. So-
+
+[02:17:53] Alex Collier:  
+They do the same.
+
+[02:17:54] Art Bell:  
+So much-
 
 [02:17:54] Alex Collier:  
-The Andromedans address me. They always bow at the time. Okay.
+The Andromedans address me. They always bow at the time.
 
-[02:17:57] Art Bell:  
-All right. So then, much as the Japanese honor each other with a bow on greeting, is what you're talking about.
+[02:17:56] Art Bell:  
+Okay. All right. So then, much as the Japanese honor each other with a bow on greeting, is what you're talking about.
 
 [02:18:02] Alex Collier:  
 That's correct. Nobody's asking anybody to get on their hands and knees.
@@ -2812,10 +2830,10 @@ Yes. Good morning, Alex.
 Good morning, Mike.
 
 [03:20:14] Caller 25 (Michael):  
-Just have a couple questions, and I'm going to hang up. Alex, what do you think of Illuminati, and what do you think of the future dangers of Earth, meaning nuclear war and biological warfare? And I'll hang up for the answer.
+Just have a couple questions, and I'm going to hang up. Alex, what do you think of Illuminati, and what do you think of the future dangers of Earth, meaning nuclear war and biological warfare? And I'll hang up for the answer. Thank you.
 
 [03:20:26] Art Bell:  
-Thank you. All right. The Illuminati. First, do you know anything about them?
+All right. The Illuminati. First, do you know anything about them?
 
 [03:20:31] Alex Collier:  
 Yeah, they're the puppets. They're the puppets.

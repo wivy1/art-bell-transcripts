@@ -29,10 +29,10 @@ There would be no possibility that I would bite into something advertised as a c
 Not even chocolate, Art.
 
 [00:15:14] Art Bell:  
-No, unless there was a way to scrape the chocolate carefully away from the offending lima bean. No, there'd be no way, sir. Thanks for asking, but I wouldn't have a clue as to how they taste. I can close my eyes, and I can imagine. I mean, who in their right mind would foul chocolate with a lima bean? Chocolate is chocolate. It's a pure, wonderful thing. A lima bean is a foul vegetable, indeed, and putting the two together is almost nauseating. However, thank you, Doctor. East of the Rockies, you're on the air. Hello. Hello.
+No, unless there was a way to scrape the chocolate carefully away from the offending lima bean. No, there'd be no way, sir. Thanks for asking, but I wouldn't have a clue as to how they taste. I can close my eyes, and I can imagine. I mean, who in their right mind would foul chocolate with a lima bean? Chocolate is chocolate. It's a pure, wonderful thing. A lima bean is a foul vegetable, indeed, and putting the two together is almost nauseating. However, thank you, Doctor. East of the Rockies, you're on the air. Hello.
 
 [00:15:52] Caller 2:  
-Hello. Finally got on Art Bell.
+Hello. Hello. Finally got on Art Bell.
 
 [00:15:54] Art Bell:  
 Well, I don't know.

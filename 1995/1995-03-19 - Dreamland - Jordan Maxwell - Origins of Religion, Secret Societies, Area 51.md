@@ -1194,10 +1194,22 @@ Oh, really?
 Yeah. You're a 32nd-degree Mason?
 
 [01:30:07] Caller 17:  
-Yes. And one point that I would like to make is that, as like a hammer, a hammer can be used to build or destroy, and religion and so many of these societies have been used for either good or bad.
+Yes. And one point that I would like to make is that, as like a hammer, a hammer can be used to build or destroy, and religion and so many of these societies have been used for either good or bad, so-
 
-[01:30:24] Jordan Maxwell:  
-I agree. I would agree with a lot of the points that your caller makes, and I don't see him as attacking anyone myself. So I appreciate that. All right. I'm not, and that's not my purpose to attack anyone.
+[01:30:25] Jordan Maxwell:  
+I agree.
+
+[01:30:26] Caller 17:  
+I, I would agree with a lot of the points that your caller makes, and I don't see him as attacking anyone myself. So-
+
+[01:30:33] Jordan Maxwell:  
+I appreciate that.
+
+[01:30:34] Art Bell:  
+All right.
+
+[01:30:34] Jordan Maxwell:  
+I'm not, and that's not my purpose to attack anyone.
 
 But I'm drawing attention to the fact that behind government and great theological movements have been societies and fraternal orders, and we here in America need to understand that if we're going to keep control over our country and our lives, we need to be given all the facts, and we need to be able to look at all the facts because the brain is like in a parachute. It doesn't doesn't work if it's not open. So we need to open our minds and open our- the history books and look at where we come from as a people because we're not going to continue to have our freedom if we keep putting our heads in the sand and don't want to admit that we all have something to look at.
 

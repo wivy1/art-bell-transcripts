@@ -575,7 +575,13 @@ Well, the biggest thing that you saw this year that I thought was and remember w
 And that's exactly- I saw a CNN story, and they said that's exactly what's going to happen, about the second or third revision already this year. They said, "Look out, they're going to get really big," right?
 
 [01:42:00] Sean David Morton:  
-I think there's going to be less of them this year, though. I think it's just going to be a flattened out year for hurricanes. But once again, we're finding these storms that are literally monsters, kind of popping up out of nowhere that are monstrous, but are moving in through land. And one of my big predictions was that Tornado Alley this year would have these super tornadoes, these F3, 4, and 5 tornadoes that would whack these various areas. The same thing in regards to tornado activity in England, where they've never really had them before. So, I mean, if you're dealing with, well, not if we are dealing with the reduction of the Larsen Ice Shelf in the South Pole. Oh yeah, that is increasing the water levels on the planet. Remember, the planet's always going to be, it's always going to be two-thirds water, one-third land. So you have to, which is the same ratio of water to mass in the human body. It just means that certain land masses are going to begin to rise, and other land masses are going to begin to sink.
+I think there's going to be less of them this year, though. I think it's just going to be a flattened out year for hurricanes. But once again, we're finding these storms that are literally monsters, kind of popping up out of nowhere that are monstrous, but are moving in through land. And one of my big predictions was that Tornado Alley this year would have these super tornadoes, these F3, 4, and 5 tornadoes that would whack these various areas. The same thing in regards to tornado activity in England, where they've never really had them before. So, I mean, if you're dealing with, well, not if we are dealing with the reduction of the Larsen Ice Shelf in the South Pole.
+
+[01:42:41] Art Bell:  
+Oh yes.
+
+[01:42:42] Sean David Morton:  
+That is increasing the water levels on the planet. Remember, the planet's always going to be, it's always going to be two-thirds water, one-third land. So you have to, which is the same ratio of water to mass in the human body. It just means that certain land masses are going to begin to rise, and other land masses are going to begin to sink.
 
 [01:43:02] Art Bell:  
 Indeed, there are some people moving off a Pacific island right now that is sinking, or actually, I guess more accurately, the water is rising.

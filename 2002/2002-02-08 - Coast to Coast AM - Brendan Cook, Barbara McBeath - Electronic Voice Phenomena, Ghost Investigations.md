@@ -1677,8 +1677,11 @@ It really does
 [02:02:44] Art Bell:  
 In my mind, and that's probably true of more of them than not, isn't it?
 
-[02:02:49] Barbara McBeath:  
-Oh yes, their speech isn't like what you're used to hearing.
+[02:02:49] Brendan Cook:  
+Oh yes.
+
+[02:02:50] Barbara McBeath:  
+Yes, their speech isn't like what you're used to hearing.
 
 [02:02:54] Art Bell:  
 Maybe because on that side they don't really use speech as we do on this side, and it has to be projected in some alternative manner to us.

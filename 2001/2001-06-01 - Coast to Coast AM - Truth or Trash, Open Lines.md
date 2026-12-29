@@ -4975,7 +4975,13 @@ Normally, normally you can't do that. But caller, where did it take place?
 It was off the coast of Oregon.
 
 [03:04:56] Art Bell:  
-It was off the northwest United States. Okay, northwest U.S. There was a fire near the coast of Oregon, and so apparently they were picking up water from the ocean, I guess, and it was close to the coast in Oregon. So,
+It was off the coa-
+
+[03:04:57] Caller 91 (Robert):  
+Northwest United States.
+
+[03:04:58] Art Bell:  
+Oh, okay, northwest U.S. There was a fire near the coast of Oregon, and so apparently they were picking up water from the ocean, I guess, and it was close to the coast in Oregon. So,
 
 [03:05:10] Caller 93:  
 Okay, can we get a year when it happened?

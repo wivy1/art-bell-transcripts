@@ -254,10 +254,16 @@ Hi, Guy.
 Hi. I may have seen what you saw on a different day. I'm a musician. I was traveling down from Jackpot, Nevada, which is the upper right-hand corner of the state, down to Hawthorne. Unfortunately, went down 306 and were detoured and got stuck with a flat. It was around 10 or 11 p.m. on May 12.
 
 [00:25:18] Art Bell:  
-At night.
+At night?
 
 [00:25:18] Caller 2 (Guy):  
-Yes. And where I live, we have service helicopters.
+Yes. And, um-
+
+[00:25:22] Art Bell:  
+Okay, well, listen, sir, I-
+
+[00:25:22] Caller 2 (Guy):  
+Where I live, we have service helicopters that-
 
 [00:25:25] Art Bell:  
 Sir.
@@ -1052,7 +1058,13 @@ Right. Right.
 And that's why you got fired.
 
 [01:09:11] John McKinnon:  
-Right. Well, not too many people are buying it.
+Right. Right.
+
+[01:09:12] Art Bell:  
+Well.
+
+[01:09:13] John McKinnon:  
+Not too many people are buying it.
 
 [01:09:14] Art Bell:  
 Uh huh. I understand. All right. East of the Rockies, you're on the air with John McKinnon. Where are you, please?
@@ -3160,10 +3172,10 @@ Yep.
 I was there for a little time myself. No, I was rather curious about that. I was going to mention something else. Have you heard of the phenomena that has been occurring in California City, out in the Mojave Desert, concerning the Holy Mother's appearance?
 
 [02:41:36] Art Bell:  
-I have, and I've also. There is another story that I've been following, regarding down in Florida. Are you familiar with the building in Florida? I think it's in Clear-
+I have, and I've also. There is another story that I've been following, regarding down in Florida. Are you familiar with the building in Florida? I think it's in Clear- Clearwater, Florida?
 
-[02:41:49] Caller 43 (Doug):  
-Clearwater, Florida. Yes, I am, and I'm also familiar with the place that's been occurring in Conyers, Georgia.
+[02:41:51] Caller 43 (Doug):  
+Yes, I am, and I'm also familiar with the place that's been occurring in Conyers, Georgia.
 
 [02:41:56] Art Bell:  
 Well, wait now. Let me give you some late news on Clearwater.

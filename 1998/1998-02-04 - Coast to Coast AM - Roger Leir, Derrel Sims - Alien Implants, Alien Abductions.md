@@ -53,10 +53,16 @@ Sure.
 Being the section director for MUFON Ventura, Santa Barbara counties. I'm present at all the meetings, and these folks have been invited several times and came. And I listened to the comments that their significant other would make going out the door, kind of making remarks like, "Oh, you guys are kind of strange," and just show me an ET, and I'll shake hands with them,
 
 [00:06:25] Art Bell:  
-Shaking their heads, right?
+Shaking their heads.
 
 [00:06:26] Roger Leir:  
-Yeah, yeah, a guy, a real doubting Thomas, and yeah. So you know, I had fun. I enjoyed the evening. Thanks for inviting me. Bye bye.
+Right, and-
+
+[00:06:27] Art Bell:  
+Yep.
+
+[00:06:27] Roger Leir:  
+Yeah, a guy, a real doubting Thomas, and yeah. So you know, I had fun. I enjoyed the evening. Thanks for inviting me. Bye bye.
 
 [00:06:35] Art Bell:  
 Sure.

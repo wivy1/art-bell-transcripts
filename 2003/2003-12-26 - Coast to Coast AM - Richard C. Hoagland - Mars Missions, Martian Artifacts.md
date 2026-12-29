@@ -2051,10 +2051,16 @@ We know so much more about Mars than we knew about the moon when Kennedy made th
 Yes.
 
 [02:02:54] Richard C. Hoagland:  
-More important, we've had 40 years of space development.
+More important, we've had 40 years of space development, Art.
 
 [02:02:59] Art Bell:  
-Okay. How would we do it? I mean, Saturns are history. The Saturns are history.
+Uh-huh. Okay. How would we do it? I mean, Saturns are history. We don't -
+
+[02:03:04] Richard C. Hoagland:  
+The Saturns are history.
+
+[02:03:05] Art Bell:  
+We don't have -
 
 [02:03:05] Richard C. Hoagland:  
 We don't need a Saturn.

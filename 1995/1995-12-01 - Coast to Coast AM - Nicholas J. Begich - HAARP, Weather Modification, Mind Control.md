@@ -516,7 +516,13 @@ Oh, hell yes!
 Yeah, they certainly would. And when you look back on the history, and and to quote a little bit, I'm going to pull up. Let me pull this up because it's
 
 [00:55:16] Art Bell:  
-Well. The applications, possible applications for a weapon system, are so obvious that the question is almost not worth asking. Of course they would do it. Right. Of course they would research it, and I'm sure others are, as well. But do they? The big question is: Do they know what the hell they're doing, and do they know what the effects will be when they first detonated an atomic weapon? There were people who thought, fortunately it didn't happen, that air molecules might actually ignite, or chain react, and we could blow up our whole atmosphere. Now I'm not saying something like this will happen with HAARP, but do they really know when they start pumping a billion? What is it, 100 billion watts?
+Well. The applications, possible applications for a weapon system, are so obvious that the question is almost not worth asking. Of course they would do it.
+
+[00:55:24] Nicholas J. Begich:  
+Right.
+
+[00:55:24] Art Bell:  
+Of course they would research it, and I'm sure others are, as well. But do they? The big question is: Do they know what the hell they're doing, and do they know what the effects will be when they first detonated an atomic weapon? There were people who thought, fortunately it didn't happen, that air molecules might actually ignite, or chain react, and we could blow up our whole atmosphere. Now I'm not saying something like this will happen with HAARP, but do they really know when they start pumping a billion? What is it, 100 billion watts?
 
 [00:55:59] Nicholas J. Begich:  
 That's the that's what they desire. What they have right now designed is for 1 billion watts. Headed on phase two, which the contract is led on, but not funded yet, 4.7 billion watts, and then it's modular. It's designed to be added to continuously. Right. What what the question is, what will it do, and do they really know? I think all of the scientists involved on the front end of the project,

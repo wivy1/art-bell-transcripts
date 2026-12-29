@@ -803,10 +803,13 @@ Peter, I depend on you for-
 I have the capability. The resources are here. The technology is here to go to the moon. We don't have to rely on the government. We're past that. We have the information, the resources, the technology to determine what's going on in this planet. Once we stop relying on the government to supply us, it's the lazy man's act. You know, we don't have to do anything. We want the government to tell us. We have the resources to find out ourselves. We can go to the moon,
 
 [02:19:33] Robert O. Dean:  
-Peter. If I can get a word in edgewise.
+Peter, if I can get a word in edgewise here.
 
-[02:19:35] Art Bell:  
-Sure. All right, Robert O. Dean, right?
+[02:19:35] Peter Gersten:  
+Sure.
+
+[02:19:36] Art Bell:  
+All right, Robert O. Dean, right?
 
 [02:19:38] Robert O. Dean:  
 Yes.

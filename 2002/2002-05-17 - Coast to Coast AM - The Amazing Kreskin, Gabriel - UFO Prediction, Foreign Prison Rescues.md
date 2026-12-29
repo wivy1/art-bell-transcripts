@@ -1016,10 +1016,10 @@ Actually, it's not for those people to believe. It's for the people that actuall
 You could. You don't care whether they believe it or not.
 
 [01:08:37] Gabriel:  
-Oh, I couldn't. I couldn't care less. It's for that one or two people that are out there in.
+Oh, I couldn't. I couldn't care less. It's for that one or two people that are out there in however-
 
 [01:08:42] Art Bell:  
-However, okay. Why would you decide to come on my program?
+Why- okay. Why would you decide to come on my program?
 
 [01:08:45] Gabriel:  
 I was in contact with one of your previous guests. I'm not going to say who it was, but that particular person put one of your producers in contact with me.
@@ -1379,10 +1379,10 @@ That was their mistake. Chill. You must have really done. You must have offended
 I'm probably offending them right now.
 
 [01:22:19] Art Bell:  
-You probably are. But I mean you.
+You probably are. But I mean, you must-
 
-[01:22:22] Gabriel:  
-That part is I don't have any guns here to help me.
+[01:22:21] Gabriel:  
+The best part is I don't have any guns here to help me.
 
 [01:22:23] Art Bell:  
 Yeah, you must have. You really. I just. I've got to pass this. You've got to have some clue. Some clue what brought this on. You must.
@@ -1751,7 +1751,13 @@ That's true.
 And you have to be in this job involves ego, and it involves the void of ego. You have to know when to shut it off.
 
 [01:38:08] Art Bell:  
-Well, isn't it time for you to shut off everything? In other words, you said you might not make it through this year. Now you must put you obviously, even though you write yourself off as dead when you're going into an operation, still in the larger picture you put some value, I'm sure, on your life. So there's got to come a time when you say to yourself, "Too hot. I know I'm dead if I don't stop doing this." You're pretty close to that time right now, aren't you?
+Well, isn't it time for you to shut off everything? In other words, you said you might not make it through this year. Now you must put you obviously, even though you write yourself off as dead when you're going into an operation, still in the larger picture you put some value, I'm sure, on your life. So-
+
+[01:38:29] Gabriel:  
+Very much so.
+
+[01:38:29] Art Bell:  
+There's got to come a time when you say to yourself, "Too hot. I know I'm dead if I don't stop doing this." You're pretty close to that time right now, aren't you?
 
 [01:38:41] Gabriel:  
 I think so. I think so. I would be very out of line if I said that I could do this for another couple of years or till I'm 30 or 40 and even have a semblance of having a chance. You don't.
@@ -2243,13 +2249,13 @@ Right. It's only 90 miles.
 Yeah, that can be done without difficulty. You come in through a scenario that would give you the availability of having that cover and concealment come in through the sky, high altitude, low entry.
 
 [02:01:49] Art Bell:  
-How really good or bad is the security in most countries? I mean, I obviously start with this one.
+How really good or bad is the security in most countries? I mean, I obviously-
 
-[02:01:56] Gabriel:  
-It varies.
+[02:01:55] Gabriel:  
+Want to start with this one?
 
-[02:01:57] Art Bell:  
-Yeah, sure. Start with this one.
+[02:01:56] Art Bell:  
+It varies. Yeah, sure. Start with this one.
 
 [02:02:02] Gabriel:  
 We're lousy as far as the airports and things like that.

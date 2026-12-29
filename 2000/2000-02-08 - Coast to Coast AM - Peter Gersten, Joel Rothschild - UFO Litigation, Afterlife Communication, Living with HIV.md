@@ -2165,7 +2165,13 @@ Okay.
 Good. Good beginning. Yes, where are you calling from?
 
 [02:52:44] Caller 18 (Richard):  
-I'm calling from Tucson, Arizona. Okay. Is this Mister Art Bell?
+I'm calling from Tucson, Arizona.
+
+[02:52:46] Art Bell:  
+Okay.
+
+[02:52:47] Caller 18 (Richard):  
+Is this Mister Art Bell?
 
 [02:52:48] Art Bell:  
 Yep.

@@ -1850,7 +1850,13 @@ Well, the one positive thing that you said about 2050 was it's obvious that ther
 Where what's going to occur?
 
 [02:02:02] Art Bell:  
-This revolution in energy, in other words, some new source apparently is discovered or harnessed. It sure would be cool to know what.
+This revolution in energy, in other words, some new source apparently is discovered-
+
+[02:02:06] Stephan A. Schwartz:  
+No, I haven't asked that question.
+
+[02:02:08] Art Bell:  
+or harnessed. It sure would be cool to know what.
 
 [02:02:10] Stephan A. Schwartz:  
 I didn't ask the question. See, I started out with this thing. I had no idea what they were going to say. I mean, I didn't know what they were going to say. Actually, at that point when I started this experiment, I had been a futurist. I'd just come off of the MIT Secretary of Defense discussion group on innovation, technology, and the future. So I had been reading all of the stuff, and if you remember back, the general take was we were going to have this vast overpopulation problem, and we were going to run out of natural resources.

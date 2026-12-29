@@ -410,10 +410,16 @@ I think you have others who are deluded into believing that you can take the tot
 I think there are also others who are simply, you know, I believe subscribing to an agenda that's been around for a long time, in which you want to produce a society in which the citizens are not armed, the government is the only armed party, which then makes it a society easier to control and easier to subjugate.
 
 [00:35:46] Art Bell:  
-You're describing the fear, the main fear, I think, of the militias. I've always rather thought the gun controllers are doing it because they're powerless to do anything else, and the gun is basically defenseless politically and an easy target, so well.
+You're describing the fear, the main fear, I think, of the militias. I've always rather thought the gun controllers are doing it because they're powerless to do anything else, and the gun is basically defenseless politically and an easy target, so-
 
 [00:36:02] Alan Keyes:  
-See, that's what I mean by the totemic approach. Sure. Because I think it's basically setting the gun up as a totem, and then by getting rid of the totem, you're getting rid of the problem. It's an excuse for looking like you're doing something, even though it has nothing to do with the real issue.
+Well, see, that's what I mean by the totemic approach.
+
+[00:36:04] Art Bell:  
+Sure.
+
+[00:36:04] Alan Keyes:  
+Because I think it's basically setting the gun up as a totem, and then by getting rid of the totem, you're getting rid of the problem. It's an excuse for looking like you're doing something, even though it has nothing to do with the real issue.
 
 [00:36:15] Art Bell:  
 Your take on the militias and the investigations?
@@ -931,10 +937,10 @@ Yeah.
 And it sounds like you sound kind of chilled about it.
 
 [01:34:24] Art Bell:  
-Chilled about it is right. I was in the military. How a gang member could get through basic training and tech school and get on an aircraft carrier and start to take out turf on an aircraft carrier is a little bit of a stretch. But I guess it's occurring.
+Chilled about it is right. I was in the military. How a gang member could get through basic training and tech school and get on an aircraft carrier and start to stake out turf on an aircraft carrier is a little bit of a stretch. But I guess it's occurring.
 
 [01:34:39] Caller 6 (Travis):  
-Yes. Well, I've got a little bit more news for you that might kill you a little bit more.
+Yes. Well, I've got a little bit more news for you that might chill you a little bit more.
 
 [01:34:45] Art Bell:  
 Great. What?
@@ -987,10 +993,10 @@ Hi, Joe from Niles. What's going on?
 Well, the reason why I called you, I heard the most disturbing news on the radio on the news break. You know that Susan Smith trial?
 
 [01:36:11] Art Bell:  
-Yes. Huh.
+Yes. Uh-huh.
 
 [01:36:12] Caller 7 (Joe):  
-They wouldn't even show the pictures jury when they were taking the car out of the lake. One of the little baby's hands was on the window. It made me sick. You know the way I feel? They should give her the same kind of death.
+They wouldn't even show the pictures to the jury when they were taking the car out of the lake. One of the little baby's hands was on the window. It made me sick. You know the way I feel? They should give her the same kind of death.
 
 [01:36:32] Art Bell:  
 Death, huh?

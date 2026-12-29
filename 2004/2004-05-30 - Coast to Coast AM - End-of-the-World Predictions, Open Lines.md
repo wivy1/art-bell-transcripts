@@ -241,7 +241,7 @@ Not completely and totally. No, I mean we maybe get whacked by an asteroid, in w
 Well, if an asteroid could kill all of the dinosaurs, then it could kill all of us.
 
 [00:20:27] Caller 3 (Bruce):  
-All human beings, yeah.
+All, all human beings, yeah, for sure.
 
 [00:20:29] Art Bell:  
 Yes. Oh, yes.

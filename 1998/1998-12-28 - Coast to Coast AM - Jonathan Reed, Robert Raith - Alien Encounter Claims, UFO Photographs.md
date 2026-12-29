@@ -1588,7 +1588,7 @@ We don't want to ram this down anybody's throat. We want people, individuals, to
 And you can debunk anything. You can, if you stand at one point and look at something in only one direction.
 
 [01:27:12] Robert Raith:  
-Oh, that's a great point.
+Oh, that's a great point. And I'll tell you something-
 
 [01:27:13] Jonathan Reed:  
 You can characterize.

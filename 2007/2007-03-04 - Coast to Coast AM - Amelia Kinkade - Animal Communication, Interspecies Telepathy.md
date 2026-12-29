@@ -147,7 +147,7 @@ Very large, extremely bright. Harry, as I said yesterday, yeah, as I said yester
 That's true. That's true.
 
 [00:24:17] Art Bell:  
-Yeah,
+Yeah, we're never sure exactly-
 
 [00:24:18] Caller 2 (Harry):  
 I've seen something like that one time before. If I could- could I relate to you what I saw in 1978 and see if you had ever heard of this before?
@@ -252,7 +252,7 @@ We're in San Diego right now.
 Okay.
 
 [00:32:11] Caller 4:  
-I just got two quick questions for you, Louis Mathier. The first one: What, if anything do you believe is on the dark side of the moon? And the second, if you could please give us, your longtime listeners, maybe some hints to the secrets yourself and Father Malachi talked about.
+I just got two quick questions for you, and I'll listen off the air. The first one: What, if anything do you believe is on the dark side of the moon? And the second, if you could please give us, your longtime listeners, maybe some hints to the secrets yourself and Father Malachi talked about.
 
 [00:32:26] Art Bell:  
 All right, strike out on both. I don't have a clue about the other side of the moon-not a clue, any more than you do. Sorry.
@@ -1332,7 +1332,7 @@ Amelia, I don't know if you've been following the stories or not, but bees acros
 Wow, that's fascinating. I'm actually going to have bees in my workshop in England this summer for the first time, and I haven't followed that because I'm not in the country very often. But our ecosystem is so fragile, and what we're doing as we disturb everything through global warming and pesticides and pollution, we throw off the balance. And Mother Nature is an equilibrium-seeking creature, so she's constantly trying to heal herself. So she's trying to set things right. I mean, my first instinct would be that it has to do with fertilizer and pollution and pesticides.
 
 [02:19:49] Art Bell:  
-That's probably right on.
+That's probably right on, I would imagine.
 
 [02:19:52] Amelia Kinkade:  
 Something to them must not smell right. You know, one of the most amazing new discoveries in medicine right now is about wasps. That not only do they have dogs that are sniffing cancer, there are wasps being trained to sniff cancer, bombs, and dead bodies.

@@ -679,10 +679,16 @@ That makes sense. No, that makes absolute sense,
 And that is the way it is for a lot of people who are very close to animals. They had very close bondings when they were young, and took care of animals, and animals took care of them.
 
 [00:45:18] Art Bell:  
-Since there was no point where it actually began, I can only ask you in a general sense: in what way you communicate with animals? What comes back to you? Is there an actual communication, or is there sort of a knowing? If you ask a question or make a query, or do animals just occasionally speak up to you on their own? Just like-
+Since there was no point where it actually began, I can only ask you in a general sense: in what way you communicate with animals? What comes back to you? Is there an actual communication, or is there sort of a knowing? If you ask a question or make a query, or do animals just occasionally speak up to you on their own?
+
+[00:45:44] Penelope Smith:  
+It's-
+
+[00:45:45] Art Bell:  
+You see what I'm asking?
 
 [00:45:45] Penelope Smith:  
-Yeah, I do. It's just like communicating with you, only without the human language. I listen to them, I open to them, I communicate to them. They get what's behind my words. If I speak in words, they get the thoughts and the feelings behind the words. And what I get from them are all what I call telepathy. Is like internal feelings. It's like your internal senses. And so what I get back from them are images, feelings, thoughts, all of which I translate into words.
+It's just like- yeah, I do. It's just like communicating with you, only without the human language. I listen to them, I open to them, I communicate to them. They get what's behind my words. If I speak in words, they get the thoughts and the feelings behind the words. And what I get from them are all what I call telepathy. Is like internal feelings. It's like your internal senses. And so what I get back from them are images, feelings, thoughts, all of which I translate into words.
 
 [00:46:20] Art Bell:  
 Right.
@@ -763,7 +769,19 @@ Can I ask you about stepping on animals?
 Yes.
 
 [00:54:10] Art Bell:  
-I have four cats, and you know, inevitably, in a 24-hour day, seven-day week, once or twice a month, one of my poor little cats will get its tail stepped on, and of course they screech bloody murder. I mean, they and of course, what does a general friend of yours and our cats are very good friends of ours.
+I have four cats, and you know, inevitably, in a 24-hour day, seven-day week, once or twice a month, one of my poor little cats will get its tail stepped on, and of course they screech bloody murder. I mean, they, and-
+
+[00:54:27] Penelope Smith:  
+Of course.
+
+[00:54:27] Art Bell:  
+What does-
+
+[00:54:27] Penelope Smith:  
+It hurts!
+
+[00:54:29] Art Bell:  
+What, what does a general friend of yours and our cats are very good friends of ours.
 
 [00:54:32] Penelope Smith:  
 Yes.
@@ -814,7 +832,13 @@ Interesting. How do we select a cat that will like us and be happy with us? And 
 Yeah.
 
 [01:02:13] Art Bell:  
-Actually, that's the absolute truth. I have not selected them, but a lot of people do go out and select an animal. You know, they go to a shelter or whatever.
+Actually, that's the absolute truth. I have not selected them.
+
+[01:02:16] Penelope Smith:  
+And that's the best way to go.
+
+[01:02:18] Art Bell:  
+But a lot of people do go out and select an animal. You know, they go to a shelter or whatever.
 
 [01:02:23] Penelope Smith:  
 It needs to be a mutual process of really tuning in and seeing who's meant to be with each other. And I feel the best is just what you said: is they come up to you, they look at you. Sometimes people go, "Oh, I want the one that's the pink with the purple eyes, or whatever it is," and it's the one with the brown stripes that is calling to them. Take the one with the brown stripes because they know animals are so tuned into what their purpose is with you, how they gravitate to you, what their life is going to be like with you. They're in a lot of ways more tuned in and sensitive to those kind of energetic connections that we are until we take the time to do it and to slow our minds down.

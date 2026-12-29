@@ -934,10 +934,16 @@ Well, I intend really. Okay. Okay. So I'll handle it. So you'll wall me in, and 
 Well, you must thank me. You'll just be standing there, sort of. You'll be definitely freaked out, but your mind will be able to handle it. Do you understand what I'm saying?
 
 [01:16:02] Art Bell:  
-I do. I'll remain. I'll remain sane. You're saying.
+I do.
+
+[01:16:03] Caller 4:  
+Okay, now-
+
+[01:16:03] Art Bell:  
+I'll remain. I'll remain sane, you're saying.
 
 [01:16:05] Caller 4:  
-No. Yeah. Well, I mean, you will. You know, you've got enough intelligence in you to remain sane at that point. I'm not saying that things wouldn't be surreal. I'm not saying things wouldn't be crazy at that point. I'm not saying any of that. What I'm saying is that you'd be able to maintain some sort of slight composure because it would be so freaky waking up from this. Okay.
+Now, yeah. Well, I mean, you will. You know, you've got enough intelligence in you to remain sane at that point. I'm not saying that things wouldn't be surreal. I'm not saying things wouldn't be crazy at that point. I'm not saying any of that. What I'm saying is that you'd be able to maintain some sort of slight composure because it would be so freaky waking up from this. Okay.
 
 [01:16:29] Art Bell:  
 Yes, and then
@@ -1233,8 +1239,8 @@ Yes, his name is.
 [01:29:01] Art Bell:  
 No, no, no, no.
 
-[01:29:02] Caller 9 (Mike):  
-Dual citizenship.
+[01:29:01] Caller 9 (Mike):  
+He has dual citizenship.
 
 [01:29:03] Art Bell:  
 Is he? Is he Jewish?

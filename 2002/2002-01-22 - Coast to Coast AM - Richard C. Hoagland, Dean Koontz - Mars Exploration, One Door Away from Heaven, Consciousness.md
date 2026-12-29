@@ -1361,7 +1361,10 @@ I've never been much of a promotionally oriented guy. I've done as little media 
 Well, you must have a good publisher.
 
 [03:05:23] Dean Koontz:  
-It's you know, it was word of mouth. I never had any major advertising till I was already number one bestseller. So I bless those people out there who pass it word of mouth to one another. And so I think I may have lost your question, but there I don't do many book- national book tours.
+It's you know, it was word of mouth. I never had any major advertising till I was already number one bestseller. So I bless those people out there who pass it word of mouth to one another. And so I think I may have lost your question, but there I don't do many book signings.
+
+[03:05:41] Art Bell:  
+Well, national book tours.
 
 [03:05:43] Caller 10 (Mark):  
 Okay. Second question. Both of them have to do with Dark Rivers of the Heart. Are we going to see Roy Miro again?

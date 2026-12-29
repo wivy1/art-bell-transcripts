@@ -1387,13 +1387,13 @@ I wonder how long it took you. Did they tell you from the time you went under un
 So they figured out it was about 60 feet, and as it turned out, after I changed drastically for two to three months, I got very quiet and I didn't understand my experience. I was embarrassed. I thought if I tell people, they'll think I'm weird. And then I went to the library and found case study after case study throughout, you know, the 1600s of these types of experiences.
 
 [02:14:16] Art Bell:  
-Okay, let me ask you. Fascinating. Let me ask again. From the time that you lost the grasp of the person trying to grab you and you began going into the tunnel until they found you on the other side, how long was that?
+Okay, let me ask you. Fascinating. Let me ask again. From the time that you lost the grasp of the person trying to grab you and you began going into the tunnel until they found you on the other side, how long was that, do you know?
 
 [02:14:29] Caller 14 (Lisa):  
-You know, sixty to seventy feet.
+Sixty to seventy feet. Oh, how long?
 
-[02:14:31] Art Bell:  
-Oh, how long? No, no. How long in time?
+[02:14:32] Art Bell:  
+No, no. How long in time?
 
 [02:14:33] Caller 14 (Lisa):  
 I don't know. I just. Oh, they said it was probably. Oh, okay. It was about probably a minute. No, two two minutes. A minute, minutes and a half to two minutes.
@@ -1453,10 +1453,16 @@ Right.
 But she had a profound hypothermia, and with even with just a few degrees of hypothermia, you can inhibit neural transmission in the brain.
 
 [02:16:30] Art Bell:  
-Had profound hypothermia. Profound, indeed,
+Right.
+
+[02:16:30] Caller 15:  
+She had profound hypothermia.
+
+[02:16:32] Art Bell:  
+Profound, indeed, yes.
 
 [02:16:33] Caller 15:  
-Yes. And she was on what I assume was cardiopulmonary bypass with low blood pressure. I'm not sure that her body was completely drained of the blood.
+And she was on what I assume was cardiopulmonary bypass with low blood pressure. I'm not sure that her body was completely drained of the blood.
 
 [02:16:43] Art Bell:  
 Well, they said completely drained. Actually, completely drained. It was the only way, apparently, to get the, you know, the bulge of the aneurysm to recede. So they said they actually took all the blood out. I mean, this is not, yeah, it's amazing, right? So that means there was nothing pumping any oxygen whatsoever to the brain. Zero oxygen.
@@ -2580,10 +2586,16 @@ All right, thank you.
 All right, thank you.
 
 [03:41:38] Art Bell:  
-Take care. Wow. Well, here's another truth about these kinds of stories. Now, not all of them are good, and you just had a sample of one that was not, and a life that followed that has not been to this point. Are really, really-I mean-they're hesitant to tell these kinds of stories anyway. But to tell that kind of a story, people are really hesitant. So, I think by proportion, you hear far fewer than actually occur. If you follow me. Wildcard line, you're on the air. Hello. Hello.
+Take care. Wow. Well, here's another truth about these kinds of stories. Now, not all of them are good, and you just had a sample of one that was not, and a life that followed that has not been to this point. Are really, really-I mean-they're hesitant to tell these kinds of stories anyway. But to tell that kind of a story, people are really hesitant. So, I think by proportion, you hear far fewer than actually occur. If you follow me. Wildcard line, you're on the air. Hello.
 
 [03:42:21] Caller 26 (Jeff):  
-Yes, sir. Oh, I'm. My name is Jeff. I was in a very severe car accident back on December 6th, 1980. I was thrown through the driver's window of the car, landing upon the pavement, and I was knocked unconscious for 33 days. 30.
+Hello?
+
+[03:42:22] Art Bell:  
+Yes, sir.
+
+[03:42:23] Caller 26 (Jeff):  
+Hello, Art. I'm- My name is Jeff. I was in a very severe car accident back on December 6th, 1980. I was thrown through the driver's window of the car, landing upon the pavement, and I was knocked unconscious for 33 days. 30.
 
 [03:42:42] Art Bell:  
 That-that's called a coma, sir.

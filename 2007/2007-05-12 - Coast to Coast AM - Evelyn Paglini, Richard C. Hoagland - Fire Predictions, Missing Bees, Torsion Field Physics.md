@@ -228,7 +228,13 @@ I think part of the terrorism that I saw was the fires that were going to be sta
 Do you have any clue?
 
 [00:23:48] Evelyn Paglini:  
-No, I thought it was major cities, Chicago, L.A. Major, major riots were going to be started by something, and it was in the heat of the summer. And I said, I don't know if it's the heat that's also causing it, but something triggers it, and what I was hoping for that I would get enough knowledge ahead of time so I could figure out what would be the trigger and maybe stop it.
+Now I got it was major cities, Chicago,
+
+[00:23:50] Art Bell:  
+What sets it off?
+
+[00:23:51] Evelyn Paglini:  
+L.A. Major, major riots were going to be started by something, and it was in the heat of the summer. And I said, I don't know if it's the heat that's also causing it, but something triggers it, and what I was hoping for that I would get enough knowledge ahead of time so I could figure out what would be the trigger and maybe stop it.
 
 [00:24:11] Art Bell:  
 Stop it. Yeah. Is time, Evelyn, able to be manipulated that way? Are you convinced?
@@ -685,6 +691,9 @@ They're lost, yeah.
 
 [00:54:00] Richard C. Hoagland:  
 They cannot find their way home.
+
+[00:54:00] Art Bell:  
+A lot of people have suggested that.
 
 [00:54:03] Art Bell:  
 That's right.
