@@ -255,13 +255,31 @@ Yes, it is. You can call me the auditor.
 The, I don't know if I like the sound of that. The auditor. The auditor. All right. What is? If you could give us a brief description, of like a job description. What is it that a man in black does?
 
 [00:25:54] Caller 3 (the auditor):  
-Well, he looks around the field and sees how things are going, and then he reports back to the hierarchy how it's working out. We here. Now that's for me as an auditor. As an
+Well, he looks around the field and sees how things are going, and then he reports back to the hierarchy how it's working out.
+
+[00:26:05] Art Bell:  
+We here-
+
+[00:26:06] Caller 3 (the auditor):  
+Now that's for me as an auditor.
 
 [00:26:07] Art Bell:  
-Auditor.
+As an auditor. Mm-hmm.
 
 [00:26:08] Caller 3 (the auditor):  
-Those that you saw in the movie, which was a hoot and a. I didn't see the movie. Okay, you didn't see it. That was a joke. That was propaganda.
+Those that you saw in the movie, which was a hoot and, uh-
+
+[00:26:12] Art Bell:  
+I didn't see the movie.
+
+[00:26:13] Caller 3 (the auditor):  
+Okay, you didn't see it. That was a joke.
+
+[00:26:15] Art Bell:  
+No.
+
+[00:26:15] Caller 3 (the auditor):  
+That was propaganda.
 
 [00:26:15] Art Bell:  
 I understand. But you're telling us there is no question about it. There are real Men in Black.

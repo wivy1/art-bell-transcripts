@@ -1825,10 +1825,16 @@ So stuff is starting to really get real over there, and with more of these attac
 Doesn't look good. Yeah, it doesn't look good. But you know, there are some wars worth fighting, and this is one of them. I mean, this is a group devoted to the extinction of mankind. Ultimately, that's what they want is Armageddon, and they are going to keep coming and keep growing and keep coming until we deal with them. And I guess sooner is better than later.
 
 [02:15:58] Caller 24 (Jack):  
-Yeah, the thing is, with ISIL and this whole Islam problem, you can't criminalize a whole race. You can't be like all of Islam is bad. That's a problem
+Yeah, the thing is, with ISIL and this whole Islam problem, you can't criminalize a whole race. You can't be like all of Islam is bad. That's a problem.
 
 [02:16:08] Art Bell:  
-Because it's not. No, nobody is saying nobody of any intellectual prowess at all is saying that because it's just untrue. But these people who have decided they want to bring about Armageddon, the end of the world, and they're going to kill everybody who refuses to convert, and they pretty much decided we're not going to convert, and they're right, so they just want to kill us. And if that's the case, then we must go and kill them.
+Because it's not. No, nobody-
+
+[02:16:11] Caller 24 (Jack):  
+No, it's not.
+
+[02:16:11] Art Bell:  
+No, nobody is saying, nobody of any intellectual prowess at all is saying that because it's just untrue. But these people who have decided they want to bring about Armageddon, the end of the world, and they're going to kill everybody who refuses to convert, and they pretty much decided we're not going to convert, and they're right, so they just want to kill us. And if that's the case, then we must go and kill them.
 
 [02:16:35] Caller 24 (Jack):  
 Yeah, yeah. Again, even if America got boots on the ground in the Middle East, I'd feel it's of the same issue that America had when in Afghanistan, like identifying targets, like who is the enemy, who is civilian, and you know, war crimes. It becomes very blurred lines. I'm quite perplexed on how to combat this, and I'm sure many top generals and world leaders are perplexed as well. It's hard to erase an ideology from the face of the earth.

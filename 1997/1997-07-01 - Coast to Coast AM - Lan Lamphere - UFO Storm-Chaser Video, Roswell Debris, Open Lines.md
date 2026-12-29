@@ -1084,10 +1084,10 @@ Okay.
 You calling from Chicago?
 
 [00:53:43] Caller 14:  
-Yes, sir. I had a question about the pyramids. Actually, a couple of questions. Do you think that it could possibly be involved? Maybe like a like an ancient bomb shelter or something like
+Yes, sir. I had a question about the pyramids. Actually, a couple of questions. Do you think that it could possibly be involved? Maybe like an ancient bomb shelter or something like that?
 
-[00:54:03] Art Bell:  
-Doubt that. Ah, that wouldn't be my first guess.
+[00:54:01] Art Bell:  
+Mm. I would doubt that. Ah, that wouldn't be my first guess.
 
 [00:54:08] Caller 14:  
 Okay. The other question, maybe you could ask Richard Hoagland. This is, what is directly, like 108 and 80 degrees, you know, on the other side of Earth, underneath the pyramids.

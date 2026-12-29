@@ -1136,10 +1136,10 @@ That's remarkable.
 So Beck promoted this, and I said, "Gee, this sounds like a good idea." So I made copies of his material available, along with a very simple electric circuit to provide the 25 volts and to flip it back and forth a few times a second, so that you don't build up any resistance to it.
 
 [01:10:49] Art Bell:  
-So it's changing polarities. He's
+So it's changing polarities const-
 
 [01:10:51] Wayne Green:  
-Changed polarity back and forth, yeah. And I put this in a booklet and sent out several thousand of these, and kind of waited to hear from anybody that was having success. And I didn't hear very much. I did get a call from a fellow over in France thanking me profusely for saving his son's life, but other than that, I didn't hear much. And so I said, "Gee, you know, does this really work or not?" Because I'm a reporter, not a religious zealot on these things. And then in January, Bob Beck gave a talk down at the Global Sciences Conference in Tampa, and I was on the program too, talking about cold fusion and anything else that was in my mind rattling around. And Bob Beck had the had his unit there, and had a whole sheaf of laboratory reports of people who were in dire's you know dying of AIDS, and then a few weeks later, their T cells were back up, and they were pronounced cured. So that kind of convinced me that well maybe this is working, and so I have rewritten the my booklet and brought it up to date. And in the latest issue of seventy three, the May issue, I have a circuit diagram and the parts list and everything for a very simple what is called a bioelectrifier.
+He's changed polarity back and forth, yeah. And I put this in a booklet and sent out several thousand of these, and kind of waited to hear from anybody that was having success. And I didn't hear very much. I did get a call from a fellow over in France thanking me profusely for saving his son's life, but other than that, I didn't hear much. And so I said, "Gee, you know, does this really work or not?" Because I'm a reporter, not a religious zealot on these things. And then in January, Bob Beck gave a talk down at the Global Sciences Conference in Tampa, and I was on the program too, talking about cold fusion and anything else that was in my mind rattling around. And Bob Beck had the had his unit there, and had a whole sheaf of laboratory reports of people who were in dire's you know dying of AIDS, and then a few weeks later, their T cells were back up, and they were pronounced cured. So that kind of convinced me that well maybe this is working, and so I have rewritten the my booklet and brought it up to date. And in the latest issue of seventy three, the May issue, I have a circuit diagram and the parts list and everything for a very simple what is called a bioelectrifier.
 
 [01:12:21] Art Bell:  
 Mm-hmm.
@@ -1997,13 +1997,13 @@ Right?
 And I go out and buy it, and sure enough, they're right. This is a fabulous book. So I have that, and the AIDS booklet, as I say, is been updated with the circuit diagrams, both from Bob Beck and from my readers, and with a complete list of parts and how to make it and where to buy the whole kits and everything like that.
 
 [01:45:59] Art Bell:  
-All right, and your claim is it will kill viruses. That's
+All right, and your claim is it will kill viruses. It-
 
 [01:46:03] Wayne Green:  
-What Albert Einstein College of Medicine says in their patents.
+That's what Albert Einstein College of Medicine says in their patents.
 
 [01:46:08] Art Bell:  
-It's amazing. All right, Wayne, let's take some calls, or they'll scout me.
+It's amazing. All right, Wayne, let's take some calls, or they'll scalp me.
 
 [01:46:12] Wayne Green:  
 Oh, by the way, it's also patented by MIT, Harvard Hospital, and so forth. Stevens Hospital.

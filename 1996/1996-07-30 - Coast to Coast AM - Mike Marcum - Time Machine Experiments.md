@@ -2142,13 +2142,28 @@ Huh.
 Actually, heck, no. Yeah, the heck, it stuck to a magnet, so it's probably steel.
 
 [01:13:01] Caller 7 (Rick):  
-It was not a sheet metal screw of any kind then, huh? Okay, well the second question is, as you said that time-wise, could you reverse as far as the DC current? Could you reverse the magnetic field? And somehow, if this worked, go back in time. Would that be the?
+It was not a sheet metal screw of any kind then, huh? Okay, well the second question is, as you said that time-wise, could you reverse as far as the DC current? Could you reverse the magnetic field? And somehow, if this worked, go back in time. Would that be the-
 
-[01:13:19] Mike Marcum:  
-That's I think. Well, that's a possibility. It's one we'll be working on. Find out what controls what. Like putting messing
+[01:13:23] Mike Marcum:  
+Um.
 
-[01:13:30] Art Bell:  
-Two magnets together. Yeah. Opposite. Okay. I can try that. See what happens.
+[01:13:24] Art Bell:  
+That's, I think-
+
+[01:13:24] Mike Marcum:  
+Well, that's a possibility. It's one we'll be working on. Find out what controls what.
+
+[01:13:29] Caller 7 (Rick):  
+Like putting two magnets together.
+
+[01:13:31] Mike Marcum:  
+Yeah.
+
+[01:13:31] Caller 7 (Rick):  
+Opposite. Okay.
+
+[01:13:34] Mike Marcum:  
+I can try that. See what happens.
 
 [01:13:36] Caller 7 (Rick):  
 And the third question is that, and Art might go along with this, could you charge the aluminum and bismuth?

@@ -1834,10 +1834,10 @@ Anyway, a friend of mine and I are considering going into a business, buying som
 Sounds good to me. If you like, that's what you want to do.
 
 [02:14:09] Caller 14 (Debbie):  
-Oh, it'd be great. And
+Oh, it'd be great.
 
 [02:14:11] Gerald Celente:  
-Do it. Sounds great.
+And do it. Sounds great.
 
 [02:14:13] Caller 14 (Debbie):  
 Yeah. Also, you might want to look into Mr. Ernest Callenbach's book, Ecotopia, as a pretty sane way of living on the earth. Sometimes.

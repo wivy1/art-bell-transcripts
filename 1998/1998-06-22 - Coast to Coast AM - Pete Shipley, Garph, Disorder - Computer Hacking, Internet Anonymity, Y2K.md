@@ -2531,10 +2531,10 @@ And for those on town DC stuff, everyone, Cristalia, everyone, hello.
 Well then, in behalf of Keith, we both thank you, don't we, Keith?
 
 [02:36:25] Keith Rowland:  
-Yeah, and I appreciate it. Oh, there's nothing real important on the server that you can't already get to anyway through the regular channels. So it's like I know that putting Art Bell's name on there puts a great big bullseye on it, but I suppose it's there for the challenge. But there's not really anything there to get once you're in. Yeah,
+Yeah, and I appreciate it. Oh, there's nothing real important on the server that you can't already get to anyway through the regular channels. So it's like I know that putting Art Bell's name on there puts a great big bullseye on it, but I suppose it's there for the challenge. But there's not really anything there to get once you're in, so-
 
 [02:36:40] Pete Shipley:  
-Sir. The only reason we were looking at it and doing stuff was because Art was there. We're not trying to do anything. And like you know, like just that, you're very tight compared to most people.
+Yeah, sir. The only reason we were looking at it and doing stuff was because Art was there. We're not trying to do anything. And like you know, like just that, you're very tight compared to most people.
 
 [02:36:51] Disorder:  
 Yeah, we just wanted to see what kind of level you had just for conversation, nothing else.
@@ -2870,7 +2870,25 @@ I neither confirm nor deny that.
 All right. Wildcard line, you're on the air with a group. Good morning.
 
 [02:45:33] Caller 13 (Shane):  
-Ah, good morning. Hi, Wildcard. Hi, this is Shane from Regina, Saskatchewan, Canada. Okay. And I just checked out your Bell's web page the other day, and I looked at a picture of his cat.
+Ah, good morning, Art.
+
+[02:45:34] Pete Shipley:  
+Hi, Wildcard.
+
+[02:45:35] Caller 13 (Shane):  
+Hi, this is Shane from Regina, Saskatchewan, Canada, eh?
+
+[02:45:39] Art Bell:  
+Okay.
+
+[02:45:39] Caller 13 (Shane):  
+And-
+
+[02:45:40] Pete Shipley:  
+Eh?
+
+[02:45:40] Caller 13 (Shane):  
+I just checked out your- Art Bell's web page the other day, and I looked at a picture of his cat.
 
 [02:45:46] Art Bell:  
 Yes.
@@ -3610,8 +3628,8 @@ Who?
 [03:14:12] Art Bell:  
 Garph.
 
-[03:14:12] Disorder:  
-Yeah. You have any comments on this?
+[03:14:12] Pete Shipley:  
+Yeah. Do you have any comments on this?
 
 [03:14:15] Garph:  
 I don't know. I haven't been following Mitnick's situation very much. I have followed a little bit of see was it Randal Schwartz's situation, and that's not. Basically, he was hired by, I believe, it was Intel to secure their systems, and he did some breaking in, and apparently, some bigwig at Intel saw that, and threw him in the slammer.
@@ -3788,10 +3806,16 @@ Oh, sorry about that.
 That's better. Go ahead.
 
 [03:19:56] Caller 21 (Chris):  
-Hey, what's the deal with DSL static? You know, dynamic IPs. Okay,
+Hey, what's the deal with DSL static? You know, dynamic IPs?
 
 [03:20:02] Art Bell:  
-I don't even know what all that means. Can you repeat the question? What's the deal with DSL dynamic IPs? Whatever all that means.
+Okay, I don't even know what all that means.
+
+[03:20:04] Disorder:  
+Can you repeat the question?
+
+[03:20:05] Art Bell:  
+What's the deal with DSL dynamic IPs? Whatever all that means.
 
 [03:20:09] Pete Shipley:  
 Well, other than the server can be easily impersonated and forged, not that much.
@@ -4546,23 +4570,38 @@ Michelangelo is a rather boring little virus.
 [03:51:09] Art Bell:  
 Boring.
 
-[03:51:10] Garph:  
-You can see, you know, basically DOS came with programs to fix Michelangelo for you.
+[03:51:10] Pete Shipley:  
+You can fi- You know, basically DOS came with programs to fix Michelangelo for you.
 
 [03:51:15] Art Bell:  
-Listen, guys, we're done. Time's up. I want to thank all of you.
+Listen, guys, we're done. Time's up.
 
-[03:51:18] Garph:  
+[03:51:17] Pete Shipley:  
+Sorry.
+
+[03:51:17] Art Bell:  
+I want to thank all of you.
+
+[03:51:18] Pete Shipley:  
 We'd love to come back.
 
 [03:51:19] Art Bell:  
-All right, we will. Sure. We'll have you back. All right. Good night. Stay safe.
+All right, we will-
+
+[03:51:20] Garph:  
+Sure.
+
+[03:51:20] Art Bell:  
+We'll have you back. All right. Good night. Stay safe.
 
 [03:51:24] Disorder:  
 Thanks to all the Pound DC stuff regulars.
 
+[03:51:26] Garph:  
+Oh yeah.
+
 [03:51:27] Art Bell:  
-Oh yeah. Good night, all. We'll be back with one hour of open lines next.
+Good night, all. We'll be back with one hour of open lines next.
 
 [03:54:00] Frank Settipani:  
 CBS News. This is Frank Settipani. Cooler nighttime temperatures gave exhausted Florida firefighters a break, but higher daytime readings are expected to give new life to the state's worst wildfires in half a century. Fire Department spokesman Gary Parker says the threat from one blaze in the Port Orange area seems to be letting up.
@@ -5297,7 +5336,13 @@ And we've seen the changes that you talked about in the quickening.
 Yes, we have.
 
 [04:38:46] Caller 46 (Jack):  
-Okay. On May the 14th, 1948, Israel became a nation. On May the 14th, 1998, they celebrated their first jubilee. That's the first 50-year cycle. At the end of this current year, the last day of winter on this year, the beginning of sorrows will be over, and the true sorrows will begin. I've heard a lot of talk about July on the show, and I'm really watching to see what's going to happen. Yeah, me too. But because
+Okay. On May the 14th, 1948, Israel became a nation. On May the 14th, 1998, they celebrated their first jubilee. That's the first 50-year cycle. At the end of this current year, the last day of winter on this year, the beginning of sorrows will be over, and the true sorrows will begin. I've heard a lot of talk about July on the show, and I'm really watching to see what's going to happen.
+
+[04:39:13] Art Bell:  
+Yeah, me too.
+
+[04:39:14] Caller 46 (Jack):  
+But because of the time-
 
 [04:39:15] Art Bell:  
 Some say July, some say it will begin in July, but July seems to be sort of an important month in terms of something changing or beginning, or who knows.

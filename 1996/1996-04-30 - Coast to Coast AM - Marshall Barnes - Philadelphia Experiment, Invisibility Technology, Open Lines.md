@@ -3646,10 +3646,10 @@ That's what they say.
 A couple of things here, and I don't want to run it to ground, but everybody's talking about the quickening. I'm an ER nurse. Have been for about eight years now.
 
 [03:04:49] Art Bell:  
-You know why that is? It's because everybody feels
+You know why that is? It's because everybody feels it.
 
 [03:04:52] Caller 49 (Jeff):  
-It. Yeah, it's the truth.
+Yeah, it's the truth.
 
 [03:04:52] Art Bell:  
 That's why.

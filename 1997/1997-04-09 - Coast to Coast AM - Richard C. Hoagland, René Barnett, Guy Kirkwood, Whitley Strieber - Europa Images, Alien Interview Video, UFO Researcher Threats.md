@@ -421,10 +421,16 @@ Oh.
 And that is that some months ago, the Jeff Broadstreet, I think his name is, from Rocket Pictures, telephoned me and tried to get me to come out and view the video and give my comments about it. I was unable to do so for because of, I believe, time reasons. I'm.
 
 [00:26:05] Art Bell:  
-I kind of remember you're telling me you were going to go to California to see this strange film
+I kind of remember you're telling me you were going to go to California to see
+
+[00:26:09] Whitley Strieber:  
+Yes.
+
+[00:26:09] Art Bell:  
+This strange film.
 
 [00:26:10] Whitley Strieber:  
-Video. Yes, and some others did, I believe, who are now going to be in the documentary that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
+Video, yes, and some others did, I believe, who are now going to be in the documentary that they have made. I followed their various attempts to, or heard stories of their various attempts to get a TV special organized around this film.
 
 [00:26:29] Art Bell:  
 So, in other words, they went and shopped the networks and that sort of thing?
