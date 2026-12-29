@@ -475,10 +475,16 @@ Well, let's go back. Where did this happen?
 Oh, I had gone to the hospital because I wasn't feeling well. They did a test, ran some blood and things, and found out that my blood was too thick, so they put me in medical, and were they were putting administration stuff into my veins.
 
 [01:09:53] Art Bell:  
-Gotcha. Probably blood thinners. The biggest of which is Coumadin. It's really something. Yeah. But they give you blood thinners,
+Gotcha. Probably blood thinners. The biggest of which is Coumadin. It's really something.
+
+[01:10:00] Caller 6 (Maury):  
+Yeah.
+
+[01:10:01] Art Bell:  
+But they give you blood thinners, yes.
 
 [01:10:02] Caller 6 (Maury):  
-Yes. Yeah. Well, I couldn't breathe, and I remember saying, "I'm going to die." And the next thing, I woke up in ER after dying, and I.
+Yeah. Well, I couldn't breathe, and I remember saying, "I'm going to die." And the next thing, I woke up in ER after dying, and I.
 
 [01:10:15] Art Bell:  
 Did they tell you how long you had been gone?
@@ -2406,7 +2412,13 @@ Like millions of lights. And then I was aware of people around me.
 At that point, you were back in your body.
 
 [03:25:21] Caller 24 (John):  
-Coming back, yes, coming back. And I was aware, and I could see the soul or the inner being of each one, and I were communicating on a mental level, and they were telling me how long they were going to live on, how long they were going to be on the Earth plane, and they were beautiful. I was looking into their beauty, into their soul.
+Coming back, yes, coming back. And I was aware, and I could see the soul or the inner being of each one, and I were communicating on a mental level, and they were telling me how long they were going to live on, how long they were going to be on the Earth plane.
+
+[03:25:35] Art Bell:  
+Wow.
+
+[03:25:35] Caller 24 (John):  
+And they were beautiful. I was looking into their beauty, into their soul.
 
 [03:25:39] Art Bell:  
 Sir, I've got to leave you. I appreciate the story. Thank you so much.

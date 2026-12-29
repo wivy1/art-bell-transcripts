@@ -1811,10 +1811,16 @@ Yeah,
 That's what I mean. Once you've seen a close-up of a rod, that's a rod.
 
 [01:48:25] James A. Peters:  
-Yeah, and the other significance is it's not that the rods are there by themselves, but the other glyphs that are around them. This is the some of the other information we know about the site is that this area was where the shamans would go for visions.
+Yeah, and the other significance is it's not that the rods are there by themselves, but the other glyphs that are around them. This is the some of the other information we know about the site is that this area was where the shamans would go for visions, on their vision quest.
 
 [01:48:38] Art Bell:  
-Oh, really? Who discovered this?
+Oh, really?
+
+[01:48:39] James A. Peters:  
+Yeah.
+
+[01:48:39] Art Bell:  
+Who, who discovered this?
 
 [01:48:43] Jose Escamilla:  
 That was sent to me by one of the archaeologists who I met in Mexico City when I was with Jaime Maussan, and he stayed in touch with me. And he said, "Jose, you'll never guess what I found." And he sent me these photos, man, and it just totally blew me away. And it's an area in Argentina. I can't pronounce the name, and it's one of these towns, Bla Bla Argentina. But it's at an area there where it's definitely you know like a unique archaeological area where they don't let people just traverse and you know do graffiti on the rocks. I mean, it's against the law there, so it's definitely a pristine environment. And I'm telling you, man, when I saw this stuff, I go, man, this is the most amazing thing. Over 1,000 years old, you know.
@@ -2776,14 +2782,17 @@ We don't know. You know, this is twofold too, because one thing is that the larg
 [02:42:05] Art Bell:  
 Have we any video evidence yet of a rod consuming anything?
 
-[02:42:11] James A. Peters:  
+[02:42:11] Jose Escamilla:  
 No, not yet.
 
 [02:42:14] Art Bell:  
 Okay.
 
-[02:42:15] James A. Peters:  
-Don't know what they eat, man. Now we've had reports of insects milling about in a cloud, and rods flying through the cloud. You know, similar to maybe how a predatory fish would-
+[02:42:15] Jose Escamilla:  
+We don't know what they eat, man.
+
+[02:42:17] James A. Peters:  
+Now we've had reports of insects milling about in a cloud, and rods flying through the cloud. You know, similar to maybe how a predatory fish would-
 
 [02:42:26] Art Bell:  
 Yeah.

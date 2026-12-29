@@ -590,10 +590,10 @@ So I what what what I'm going to get to that in a second. What we did look at, w
 Here's a question, just off the hip, before we get to this big thing you want to talk about. Look, Peter, suppose you had actually found dinosaurs. Suppose you had actually found something that eats people. I mean, were you prepared to deal with something of that kind? I mean, did you take along a lot of guns, a lot of something to protect yourself?
 
 [01:25:55] Peter von Puttkamer:  
-Well, I don't know. I don't think that would have gone across too well with the Venezuelan paramilitary forces that are ever present when you're down there.
+Well, I don't know. I don't think that would have gone across too well with the Venezuelan paramilitary forces that are ever present when you're down there. So-
 
 [01:26:07] Art Bell:  
-Yeah, I spent some time in Caracas, and I found it to be-
+Yeah, I spent some time in Caracas, and I, I found it to be, um, kind of a-
 
 [01:26:13] Peter von Puttkamer:  
 Caracas is pretty edgy.
@@ -1286,19 +1286,19 @@ I haven't. I actually haven't heard that. I haven't discussed that with them. I 
 Peter, I've seen a number of documentaries on these sinkholes, and as you point out, they have their own closed ecology, which has no relationship to that which is above it at all.
 
 [02:34:00] Peter von Puttkamer:  
-And you know these aren't like you know limestone sinkholes and water or something. Of course, these are in the jungle, and you basically have a whole new jungle ecosystem just drop down, you know, thousands of feet down. And there may indeed be species there as well. I mean, let's not forget that 2005 in Indonesia, they found this lost world, as it was described, tree kangaroo had never been seen before. Dozens of species of birds, rodents, brand new to the planet, and of course in Vietnam in the early '90s, this lost world was found with a large mammal, a bintong ox.
+And you know these aren't like you know limestone sinkholes and water or something. Of course, these are in the jungle, and you basically have a whole new jungle ecosystem just drop down, you know, thousands of feet down. And there may indeed be species there as well. I mean, let's not forget that 2005 in Indonesia, they found this lost world, as it was described, tree kangaroo had never been seen before. Dozens of species of birds, rodents, brand new to the planet, and of course in Vietnam in the early '90s, this lost world was found with a large mammal, a bintong ox, I think.
 
 [02:34:49] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:34:50] Peter von Puttkamer:  
-And so you know, cryptozoology isn't just about Jersey devils and chupacabras. It's about you know living, existing, breathing creatures.
+And, and so you know, cryptozoology isn't just about Jersey devils and chupacabras. It's about you know living, existing-
 
-[02:35:02] Art Bell:  
-That's right,
+[02:35:01] Art Bell:  
+Breathing creatures. That's right.
 
-[02:35:03] Peter von Puttkamer:  
-Mammalian life forms, and it's surprising how many places on the planet that we continue to find new life, and that's what Arthur Conan Doyle was saying. That's he wanted to challenge even in those days the scientific community, because he was you know he probably would have been on this show you know he was a he wrote Sherlock Holmes, the most logical character in fiction, but he was also a spiritualist, you know, and he believed in life hereafter. And and he wanted writing The Lost World, he wanted to say to science look there's places in the world you know little about we're finding new animals all the time there could be a place cut off from time where dinosaurs still exist and that's what he wanted to say and that's what we explore in the film.
+[02:35:02] Peter von Puttkamer:  
+Breathing mammalian life forms, and it's surprising how many places on the planet that we continue to find new life, and that's what Arthur Conan Doyle was saying. That's he wanted to challenge even in those days the scientific community, because he was you know he probably would have been on this show you know he was a he wrote Sherlock Holmes, the most logical character in fiction, but he was also a spiritualist, you know, and he believed in life hereafter. And and he wanted writing The Lost World, he wanted to say to science look there's places in the world you know little about we're finding new animals all the time there could be a place cut off from time where dinosaurs still exist and that's what he wanted to say and that's what we explore in the film.
 
 [02:35:51] Art Bell:  
 All right, west of the Rockies, you're on air with Peter von Puttkamer. Hi, Bon.

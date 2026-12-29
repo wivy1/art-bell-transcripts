@@ -2499,7 +2499,13 @@ G-L-E-N. Pasadena, California, 91105. You've been, Art. You've been presenting m
 Well, that's still a lot of years, Ann.
 
 [02:24:12] Ann Druffel:  
-Yes, it is, and then 10 years in resistance work, because I thought that if we could figure out why some people could resist alien abduction, this would give us a clue as to what these creatures really were.
+Yes, it is, and then 10 years in resistance work, because I thought that if we could figure out why some people could resist alien abduction,
+
+[02:24:22] Art Bell:  
+Sure.
+
+[02:24:22] Ann Druffel:  
+this would give us a clue as to what these creatures really were.
 
 [02:24:27] Art Bell:  
 Well, during your years of research, Ann, there's been a parallel occurrence that I should ask you about, and that is what's raging in Great Britain again this year, and that's these crop circles, which began as very simple circles and year by year became more and more complex.

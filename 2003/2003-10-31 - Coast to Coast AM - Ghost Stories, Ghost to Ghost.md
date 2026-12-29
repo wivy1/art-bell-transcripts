@@ -421,13 +421,25 @@ Yeah, and so she was, of course, you know, distraught and hysterical. And she we
 My God!
 
 [00:24:26] Caller 2 (Eric):  
-And my next door neighbor said that she heard the shot, and she looked, and she could see through my the bedroom window that that far wall. I mean, she just saw blood splattered on it.
+And my next door neighbor said that she heard the shot, and she looked, and she could see through my the bedroom window that that far wall. I mean, she just saw blood
+
+[00:24:36] Art Bell:  
+Blood.
+
+[00:24:36] Caller 2 (Eric):  
+Splattered on it.
 
 [00:24:40] Art Bell:  
 Blood there.
 
 [00:24:41] Caller 2 (Eric):  
-Yeah, and it was the same wall that you know my dog enjoyed splattering the mouse blood on, which I thought was something. And you know, I was curious at that point. I said, "Did the did they happen to own any pets?" And she said, "Yeah, they owned a small dog, small black dog." And of course, that kind of sent chills down my spine.
+Yeah, and it was the same wall that you know my dog
+
+[00:24:41] Art Bell:  
+Yes.
+
+[00:24:41] Caller 2 (Eric):  
+Enjoyed splattering the mouse blood on, which I thought was something. And you know, I was curious at that point. I said, "Did the did they happen to own any pets?" And she said, "Yeah, they owned a small dog, small black dog." And of course, that kind of sent chills down my spine.
 
 [00:25:06] Art Bell:  
 I'm sure that'd be the last time I OB'd.
@@ -1057,7 +1069,13 @@ So, they said, "Well, we'll go check around at the patio door." So they went to 
 Uh-huh.
 
 [00:58:41] Caller 8 (Pat):  
-So my friend said, "Okay, you can leave. You know, it'll be okay. Now we never hear this more than once a night." So I, what do you mean? You never hear this more than once a night? Well, it seems that the original owner that had the house had hung herself in the kitchen.
+So my friend said, "Okay, you can leave. You know, it'll be okay. Now we never hear this more than once a night." So I, what do you mean? You never hear this more than once a night? Well, it seems that the original owner that had the house
+
+[00:58:55] Art Bell:  
+Yes.
+
+[00:58:56] Caller 8 (Pat):  
+Had hung herself in the kitchen. And-
 
 [00:59:02] Art Bell:  
 This is like the third or the fourth suicide. It seems like suicides, for some reason, are more likely to remain than others. That should be telling. That's a strong message, I think. So she had hung herself.
@@ -2026,7 +2044,13 @@ It really is. It takes a lot out of you.
 You bet.
 
 [01:51:09] Caller 19 (Bob):  
-I had a niece at the time; she was five. An older niece at the time; she was 13. And my sister lives down there. We were all at his bedside. I was holding his left hand. My mother was holding his right hand. And the others were gathered around. And when he took his last breath, I said, "He is gone." And the youngest one, the five-year-old, ran out of the room, hysterical. He's dead. He's dead. I sent the older child out to calm her down, and my mother left the room, trying to calm down the young child. And my sister and I were just in the room alone, and she was just you know crying hysterically. And just then, and not even maybe 30 seconds after he had passed, I noticed what looked like smoke coming from his chest, but it was more formed. It was probably I would say about 3 inches long and about an inch wide, and it floated, not dissipating at all, until it hit the door of the bedroom, which was probably about eight foot away from the bed, and once it hit the door, it just dissipated.
+I had a niece at the time; she was five. An older niece at the time; she was 13. And my sister lives down there. We were all at his bedside. I was holding his left hand. My mother was holding his right hand.
+
+[01:51:27] Art Bell:  
+Mm-hmm.
+
+[01:51:28] Caller 19 (Bob):  
+And the others were gathered around. And when he took his last breath, I said, "He is gone." And the youngest one, the five-year-old, ran out of the room, hysterical. He's dead. He's dead. I sent the older child out to calm her down, and my mother left the room, trying to calm down the young child. And my sister and I were just in the room alone, and she was just you know crying hysterically. And just then, and not even maybe 30 seconds after he had passed, I noticed what looked like smoke coming from his chest, but it was more formed. It was probably I would say about 3 inches long and about an inch wide, and it floated, not dissipating at all, until it hit the door of the bedroom, which was probably about eight foot away from the bed, and once it hit the door, it just dissipated.
 
 [01:52:37] Art Bell:  
 When I mean, how? What was it like seeing something like that? I mean, that would freeze me. I think it would freeze me in fear.
@@ -3388,10 +3412,22 @@ And I say, "Okay, what's the right way?"
 How about who are you and what are you doing here?
 
 [03:02:09] Caller 31 (Steve):  
-Well, it didn't even cross my mind. I guess I had what you would call gold fever. If that makes sense,
+Well, it didn't even cross my mind.
+
+[03:02:14] Art Bell:  
+All right.
+
+[03:02:14] Caller 31 (Steve):  
+I guess I had what you would call gold fever. If that makes sense,
 
 [03:02:17] Art Bell:  
-He was going to show you how to get it. Oh, it does make sense. Humans have an unnatural attraction to gold. All of all humans do.
+He was going to show you how to get it.
+
+[03:02:20] Caller 31 (Steve):  
+Yeah.
+
+[03:02:20] Art Bell:  
+Oh, it does make sense. Humans have an unnatural attraction to gold. All of all humans do.
 
 [03:02:26] Caller 31 (Steve):  
 It's bizarre how much gold will affect people.

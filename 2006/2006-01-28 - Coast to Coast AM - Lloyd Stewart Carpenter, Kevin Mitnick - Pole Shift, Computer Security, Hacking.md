@@ -1775,7 +1775,13 @@ Right.
 And then it comes back, and the thing, you know, is still there, and you have to sign back on. And lots of times, you know, it asks if you want to register it now when it comes back on. I usually click no and just went back to doing the graphics. You know.
 
 [02:03:08] Art Bell:  
-Okay. Well, I'm not sure what all of this adds up to. Yeah. What's your question?
+Okay. Well, I'm not sure what all of this adds up to.
+
+[02:03:10] Kevin Mitnick:  
+What's her question?
+
+[02:03:11] Art Bell:  
+Yeah. What's your question?
 
 [02:03:12] Caller 2:  
 Okay. How can you prevent your provider from getting in and I don't know that program? What you type? I think.

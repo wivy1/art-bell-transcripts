@@ -32,10 +32,31 @@ Well, I think there's yeah, but there's now been a change. This event is of a ma
 They have to because what's happening now is that the events are overtaking their supposed, which they pride, which your critics pride themselves on, is their reasoning and their intellect. But events are happening very quick, and I'll toss in also this war on terrorism. We're really, besides the climate changes, we're just one event away from a war that would be unimaginable. We have all these things happening at one time. Like I said in your books, The Quickening and the superstorm.
 
 [00:24:25] Art Bell:  
-I know all these guys.
+I know, I-
+
+[00:24:25] Caller 1:  
+All these guys-
 
 [00:24:26] Art Bell:  
-You know what, sir? I take. I really, I take no happiness whatsoever from being correct. None whatsoever. I'm sorry. It appears to be correct. I'm sorry. It's happening. So there's no joy in that.
+You know what, sir? I take-
+
+[00:24:27] Caller 1:  
+Yeah.
+
+[00:24:28] Art Bell:  
+I really, I take no-
+
+[00:24:30] Caller 1:  
+Mm-hmm.
+
+[00:24:30] Art Bell:  
+Happiness whatsoever-
+
+[00:24:32] Caller 1:  
+No.
+
+[00:24:32] Art Bell:  
+From being correct. None whatsoever. I'm sorry. It appears to be correct. I'm sorry. It's happening. So there's no joy in that.
 
 [00:24:42] Caller 1:  
 You never because here's one thing, and then I'll get off the line. There's one thing that you never do. It's never. I told you so. See, see, it's never that. You just see it and you tell it, and then that's it.

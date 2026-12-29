@@ -281,7 +281,13 @@ Not sure what the Bible says about this, but from my point of view, they're as f
 Well, what happened was, I was in a room all of a sudden, and there were people with shopping bags and suitcases, and I heard a voice saying to me, "You can keep going if you want to." Of course, you know what that meant.
 
 [00:27:35] Art Bell:  
-Yes, of course. Did you? Now, I've got some questions. For example, at that moment, Anne, did you know the situation you were in?
+Yes, of course. Did you? Now, I've got some questions. For example,
+
+[00:27:39] Anne Strieber:  
+Yeah.
+
+[00:27:39] Art Bell:  
+At that moment, Anne, did you know the situation you were in?
 
 [00:27:43] Anne Strieber:  
 No, no, I didn't.

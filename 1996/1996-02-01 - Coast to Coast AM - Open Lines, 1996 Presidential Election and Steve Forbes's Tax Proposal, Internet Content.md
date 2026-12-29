@@ -1990,8 +1990,14 @@ No, you do it. They've explained it to you so much that you are interested. So y
 [01:36:44] Caller 19:  
 Well, it'll increase jobs. It'll give the incentive to make more jobs.
 
+[01:36:49] Art Bell:  
+Now, wait a minute. Shh. Slow down.
+
+[01:36:51] Caller 19:  
+Yep.
+
 [01:36:51] Art Bell:  
-Slow down. Yeah. Slow down.
+Slow, slow down.
 
 [01:36:52] Caller 19:  
 Yeah.

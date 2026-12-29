@@ -441,7 +441,13 @@ Woo! Woo! All right, I'm sure give that one to you. All right, well you've got t
 Well, I do a very good job of noting other sounds, and I mean these are with good reason. You know, people do ask me that all the time. Recording on the street on Savannah while there's other traffic going on, there's other tours going on. It does create challenges.
 
 [00:41:20] Art Bell:  
-I will say that it doesn't sound like a child lost on a tour looking for mommy. Not even close. Go ahead, give it to us again if you would please.
+I will say that it doesn't sound like a child lost on a tour looking for mommy. Not even close.
+
+[00:41:26] Patrick Burns:  
+No. No.
+
+[00:41:26] Art Bell:  
+Go ahead, give it to us again if you would please.
 
 [00:41:29] Patrick Burns:  
 Absolutely.
@@ -531,13 +537,31 @@ Yep. So you do a short burst of recording and you get a response like no, and th
 Absolutely.
 
 [00:48:15] Art Bell:  
-Okay. Yeah, that makes sense. Actually, if you've got the attention of something on the other side, you want to keep it and see if you can get more. Indeed.
+Okay. Yeah, that makes sense. Actually, if you've got the attention of something on the other side, you want to keep it and see if you can get more.
+
+[00:48:23] Patrick Burns:  
+Indeed.
+
+[00:48:23] Art Bell:  
+Okay.
 
 [00:48:24] Patrick Burns:  
-Indeed. Right. Indeed.
+Indeed.
+
+[00:48:25] Art Bell:  
+All right.
+
+[00:48:25] Patrick Burns:  
+Indeed.
 
 [00:48:26] Art Bell:  
-All right. Let's move on. Okay. If we can, people will have questions for you, and we've got a lot to get through here, so.
+All right. Let's move on.
+
+[00:48:28] Patrick Burns:  
+Okay.
+
+[00:48:29] Art Bell:  
+If we can, people will have questions for you, and we've got a lot to get through here, so.
 
 [00:48:35] Patrick Burns:  
 Yeah.
@@ -687,7 +711,13 @@ All right. Welcome back. Did you hit the wrong button, or did you-
 No, I think it's just a ghost in the machine.
 
 [00:57:17] Art Bell:  
-Cheap line. All right, let's hear that laugh again. Let's try it again. Maybe the laugh did it. Oh, I know. I know.
+Cheap line. All right, let's hear that laugh again. Let's try it again. Maybe the laugh did it.
+
+[00:57:21] Patrick Burns:  
+All right.
+
+[00:57:22] Art Bell:  
+Oh, I know.
 
 [00:57:23] Patrick Burns:  
 Maybe.
@@ -807,10 +837,10 @@ You got it.
 Okay. Okay. Now, now I'm not getting anything. There it is.
 
 [01:03:13] Patrick Burns:  
-All right. Okay.
+All right. Okay. Try it again. Two, two.
 
-[01:03:13] Art Bell:  
-Try it again. Two, two. Yep. Okay. No problem hearing that at all. I hope Elizabeth heard it. Some people are saying they're having difficulty, and I don't know why, because at my point, it's very, very clear. Even though it's sort of a hushed version of "Oh my God," it nevertheless is very clear to me.
+[01:03:23] Art Bell:  
+Yep. Okay. No problem hearing that at all. I hope Elizabeth heard it. Some people are saying they're having difficulty, and I don't know why, because at my point, it's very, very clear. Even though it's sort of a hushed version of "Oh my God," it nevertheless is very clear to me.
 
 [01:03:45] Patrick Burns:  
 Well, I think you're also right. If people are listening on a, it has to do with their playback hardware.
@@ -870,7 +900,13 @@ Oh. You're right. Yeah, you're right. It says go. Oh my God. I don't like that o
 One of the most active locations in Atlanta, Georgia. I've done investigations there countless times, and we've always gotten weird, weird stuff there. Weird stuff. It's an old, old plantation house from Washington, Georgia, that was moved there, brick by brick, back in the 1960s.
 
 [01:07:23] Art Bell:  
-Yeah. That I don't know. That one. That one did it to me. All the earlier ones were okay, but that one, I'm worried that it wasn't a cat, and clearly there was something else, another voice involved, just prior, immediately prior to the whatever it was. Yeah. Okay.
+Yeah. That I don't know. That one. That one did it to me. All the earlier ones were okay, but that one, I'm worried that it wasn't a cat, and clearly there was something else, another voice involved, just prior, immediately prior to the whatever it was.
+
+[01:07:42] Patrick Burns:  
+Yeah.
+
+[01:07:42] Art Bell:  
+Okay.
 
 [01:07:44] Patrick Burns:  
 Yeah.
@@ -1164,7 +1200,19 @@ Okay. Let me ask you for a recommendation. A lot of people want to know. You kno
 BlackBerry Curve from 2009, actually. I haven't really worked as much on my Android or my phone, my current phone, as the BlackBerry because the BlackBerry just works for me, man.
 
 [01:21:47] Art Bell:  
-Okay, I hear you. I hear you. I'm gonna lay off the BlackBerry. All right, somebody out there, give me the name of a really good app and what are the qualities you say?
+Okay, I hear you.
+
+[01:21:48] Patrick Burns:  
+Crazy stuff.
+
+[01:21:48] Art Bell:  
+I hear you. I'm gonna lay off the BlackBerry.
+
+[01:21:49] Patrick Burns:  
+But I tell you-
+
+[01:21:50] Art Bell:  
+All right, somebody out there, give me the name of a really good app and what are the qualities you say?
 
 [01:21:56] Patrick Burns:  
 I say you don't want anything that has noise reduction or attenuates or zeroes out when there's no spoken word going because EVP, as we've demonstrated, is very, very often at a lower fidelity, lower amplitude.
@@ -1425,7 +1473,13 @@ Yep, got it. Don't drink. Good advice anyway.
 Right? But odd, you know, coming from an 11-year-old boy. So I've kind of speculated that there might have been something else that occurred that day. The boys who were up there, their official reasoning that they told the police that they were up there was that they were allegedly trying to capture a pigeon. And I find that odd to be there, you know. So I've kind of speculated. I wonder if somebody swiped a bottle of booze out of dad's liquor cabinet, rounded up a couple of his buddies, and they hightailed it up to the roof of this abandoned house where they could, you know, tip the bottle without being under the watchful eye of mom and dad.
 
 [01:38:48] Art Bell:  
-Okay. Again, let us move on so we have time for questions. A lot of times people want you to go back and play something again because they think they heard something else.
+Okay. Again, let us move on so we have time for questions.
+
+[01:38:51] Patrick Burns:  
+Okay.
+
+[01:38:52] Art Bell:  
+A lot of times people want you to go back and play something again because they think they heard something else.
 
 [01:38:57] Patrick Burns:  
 Sure. Absolutely. Absolutely. So let me bring up this one. This one, it's a little faint. It might be a little harder to hear. We definitely saved the better recordings for the beginning of the program here. But I think you're going to hear this female voice in here. There's somebody else talking underneath. You will hear another tour guide talking in the background, but you'll hear a vocalization of a female voice in this. I think if you listen carefully, of a female voice saying, "I want to sleep." Let's give it a listen here.
@@ -1707,19 +1761,19 @@ That was real clear to me too, and I was like, "What's wrong with my ears? I hea
 Oh.
 
 [01:50:51] Caller 2:  
-I heard it.
+I heard it. And I also heard that-
 
 [01:50:51] Art Bell:  
 All right. Wait. Wait. Wait. Wait. Wait. Wait.
 
 [01:50:54] Caller 2:  
-So sorry.
+Wait. So sorry.
 
 [01:50:55] Art Bell:  
 Cue it up. I want to hear this. So there's a camera before the.
 
 [01:50:59] Caller 2:  
-Yeah. Right between.
+Yeah. Right between the-
 
 [01:51:00] Art Bell:  
 All right, all right. Hold on, I want to hear it.
@@ -1956,7 +2010,13 @@ Why do they scare you? Because you know, somewhere deep down, Abby, that you cou
 But then that should be a good thing, right?
 
 [01:56:38] Art Bell:  
-Depends on your point of view and how you've led your life. Yeah. Where you think you're going?
+Depends on your point of view and how you've led your life.
+
+[01:56:42] Patrick Burns:  
+Yep.
+
+[01:56:42] Art Bell:  
+Where you think you're going?
 
 [01:56:45] Caller 3 (Abby):  
 Well, I mean, I don't think anybody really just wants to stop existing.
@@ -2082,7 +2142,13 @@ And you sound fine.
 Get back on. I had. I literally had goosebumps.
 
 [02:01:11] Art Bell:  
-Oh, Mark. I've got to tell you, Mark, first of all, thank you for calling and using Skype. I've been training the audience, and they all groan when I try and teach them how to do this. But the fact of the matter is, once they've done it, it sounds so good that. Yeah. Thank you.
+Oh, Mark. I've got to tell you, Mark, first of all, thank you for calling and using Skype. I've been training the audience, and they all groan when I try and teach them how to do this. But the fact of the matter is, once they've done it, it sounds so good that-
+
+[02:01:25] Caller 5 (Mark):  
+Yeah, I'm-
+
+[02:01:26] Art Bell:  
+Thank you.
 
 [02:01:27] Caller 5 (Mark):  
 I'm trucking southbound, talking on a cell phone through Skype, so there you go.
@@ -2106,7 +2172,13 @@ Right.
 You know, another approach to that is that you have one person asking questions, and then you have another person who is monitoring with headphones on. So they're not listening to both. You know, they're not listening to the person talk outright, but they're listening to the playback in near real time, and they can say we got a response here.
 
 [02:03:20] Art Bell:  
-Yeah, even then you're listening to something down into the noise, and so it's going to be tough. Yes. By the way, hold this on Ghost Radar Connect. I bought the thing for two bucks. Now I might be sorry I did. It looks like it's for video, and I wanted audio, so ah, that's the way it goes. All right, Mountain Home, Idaho. Hello.
+Yeah, even then you're listening to something down into the noise, and so it's going to be tough. Yes. By the way, hold this on Ghost Radar Connect. I bought the thing for two bucks. Now I might be sorry I did. It looks like it's for video, and I wanted audio, so ah, that's the way it goes.
+
+[02:03:37] Patrick Burns:  
+Yeah.
+
+[02:03:38] Art Bell:  
+All right, Mountain Home, Idaho. Hello.
 
 [02:03:41] Caller 6:  
 Yes, sir. I had a comment on your show, and I have a question for the man.
@@ -2135,14 +2207,17 @@ Yes.
 [02:04:09] Patrick Burns:  
 Well, we got a couple. I don't know if you were listening earlier. We had that little girl voice that said "Mommy." We've gotten other voices. Some of the female vocalizations, actual voices, when they come through, and they're not whispery. Sound like adolescent children. Yes, it is. It is disheartening. It's you know being a parent of two boys, I certainly don't want to think that you know if a child passes on that's tragic enough, but how much more tragic to think that their spirit could somehow be trapped here.
 
-[02:04:43] Art Bell:  
-That's right.
+[02:04:42] Art Bell:  
+That's right. That's right.
 
 [02:04:45] Caller 6:  
 My goodness. Well,
 
-[02:04:46] Art Bell:  
-Yeah. I'm with you, caller. Thank you very very much for the call and call again. But I'm totally with you. Even our other group of EVP people get child voices all the time, and it's very disturbing and it's not easily explained. When you consider you know the number of people in the world that pass on right, shouldn't be that many children. That's all there is to it. Nick on Skype. Hi.
+[02:04:46] Patrick Burns:  
+Yeah.
+
+[02:04:47] Art Bell:  
+I'm with you, caller. Thank you very very much for the call and call again. But I'm totally with you. Even our other group of EVP people get child voices all the time, and it's very disturbing and it's not easily explained. When you consider you know the number of people in the world that pass on right, shouldn't be that many children. That's all there is to it. Nick on Skype. Hi.
 
 [02:05:14] Caller 7 (Nick):  
 Hi. It's great to be on the show, and Roswells.

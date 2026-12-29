@@ -915,7 +915,13 @@ I knew it.
 He did talk about some things that I won't share.
 
 [00:53:42] Art Bell:  
-Yeah, don't share that with me. Yeah. All right. Off here, also. I'm off here. I'm very interested. Oh, by the way, just before we go on, you had comments on the Playboy Extreme Team. Listening to them in the first hour, I guess you heard them, huh?
+Yeah, don't share that with me. Yeah. All right.
+
+[00:53:45] Carla Wills-Brandon:  
+Off the air I'll tell-
+
+[00:53:46] Art Bell:  
+I-off the air. I'm very interested. Oh, by the way, just before we go on, you had comments on the Playboy Extreme Team. Listening to them in the first hour, I guess you heard them, huh?
 
 [00:53:57] Carla Wills-Brandon:  
 If I had even attempted to do something like that, I would have had a deathbed vision. I'm stunned because I went to the website and I looked at these girls, and they're pretty and they're slight and they're, and to hear them talk about what they did, I was absolutely stunned.
@@ -1122,7 +1128,13 @@ All right, but listen, before we leave, the first-I did something really stupid 
 Was this for fun?
 
 [01:12:06] Art Bell:  
-This was for stupidity. Oh my God! You know, the radio station did a thing on it. Would they care about me? Anyway, I did that, and during the course of that, around 70 hours, I think it was, I began to hallucinate, and I must tell you, doctor, it was as real as everything that I'm sitting here doing right now. Everything I saw, everything I touched, it could have been as real as what I'm doing right now. It could have been a complete alternate reality. It was that real.
+This was for stupidity.
+
+[01:12:09] Carla Wills-Brandon:  
+Oh my God!
+
+[01:12:10] Art Bell:  
+You know, the radio station did a thing on it. What'd they care about me? Anyway, I did that, and during the course of that, around 70 hours, I think it was, I began to hallucinate, and I must tell you, doctor, it was as real as everything that I'm sitting here doing right now. Everything I saw, everything I touched, it could have been as real as what I'm doing right now. It could have been a complete alternate reality. It was that real.
 
 [01:12:44] Carla Wills-Brandon:  
 But that's a for a when one is in a hallucination.

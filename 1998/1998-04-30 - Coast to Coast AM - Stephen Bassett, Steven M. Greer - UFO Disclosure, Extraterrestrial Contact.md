@@ -341,7 +341,7 @@ But this also sounds like a very good excuse for having lost the little ones on 
 Yeah, the thing is they couldn't find her.
 
 [00:16:39] Art Bell:  
-See, here we are.
+See? Yeah, here we are.
 
 [00:16:41] Caller 2 (Amelia):  
 I mean, she was lost for okay. We couldn't find okay. They couldn't get out of me. Where was she? Okay, and the only thing I can tell them it was the light who took her.

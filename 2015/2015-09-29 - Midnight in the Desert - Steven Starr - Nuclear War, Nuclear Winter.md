@@ -65,7 +65,7 @@ And they would be here how quickly?
 If they're off, they're launched from a submarine off the coast of the U.S. or you know, off of Russia, then it would take 9 to 10 minutes. Otherwise, from the Montana or the Ural Mountains, it takes about 30 minutes for them to make their flight.
 
 [00:10:15] Art Bell:  
-The Russians are saying they now have technology that would make it impossible for us to intercept their ICBM should a war begin. Do you believe them?
+Mm-hmm. The Russians are saying they now have technology that would make it impossible for us to intercept their ICBM should a war begin. Do you believe them?
 
 [00:10:31] Steven Starr:  
 Well, I don't want to test it.

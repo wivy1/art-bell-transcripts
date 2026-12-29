@@ -379,7 +379,13 @@ Actually, there should be a picture up there somewhere of my time machine.
 Oh, really?
 
 [00:15:36] Art Bell:  
-Yes. And so, have you tried going? You say you've tried going to the website. What I suggest is there's a search engine within the website itself, and you should be able to enter the words "time machine" and it should give you the photograph at the very least.
+Yes. And so, have you tried going? You say you've tried going to the website. What I suggest is there's a search engine within the website itself,
+
+[00:15:45] Caller 6 (Matthew):  
+Uh-huh.
+
+[00:15:46] Art Bell:  
+and you should be able to enter the words "time machine" and it should give you the photograph at the very least.
 
 [00:15:53] Caller 6 (Matthew):  
 Ooh, I believe I tried that and nothing came up, but I didn't try Steven Gibbs though. I might want to give that a shot then.
@@ -706,7 +712,13 @@ All right.
 Do you think it hurts the show when you have Ed Dames on after he makes predictions or remote viewing the spores coming to Africa that never materialized or the nuclear?
 
 [00:30:00] Art Bell:  
-You know, I've really got some bad news for you, sir. There was a story, Associated Press, just the other day that indicated a new fungus that had previously killed up to one-third of all the crops in Africa.
+You know, I've really got some bad news for you, sir.
+
+[00:30:04] Caller 12:  
+Mm-hmm.
+
+[00:30:05] Art Bell:  
+There was a story, Associated Press, just the other day that indicated a new fungus that had previously killed up to one-third of all the crops in Africa.
 
 [00:30:15] Caller 12:  
 Right. Was that the spore that was-

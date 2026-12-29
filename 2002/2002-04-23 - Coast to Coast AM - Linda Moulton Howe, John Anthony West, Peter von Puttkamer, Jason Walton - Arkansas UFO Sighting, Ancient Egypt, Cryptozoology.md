@@ -28,13 +28,13 @@ I was in the Ozark National Forest of Northwest Arkansas with eight other people
 Four of us were at one end of a long wall above the valley, and four more witnesses were at the other end of the wall. I was staring down into the dark valley, looking for light activity, when I heard pilot and flight mechanic Bob Martin's voice from the furthest group say, "Oh my God!"
 
 [00:06:51] Art Bell:  
-All right, you know what, Linda? We better warn people because of the spontaneous nature of what you're about to hear - a very serious sighting that occurred. You're going to hear it. There's going to be some bad language.
+All right, you know what, Linda? We better warn people because of the spontaneous nature of what you're about to hear - a very serious sighting that occurred. You're going to hear it. There's going to be some bad language. So-
 
 [00:07:03] Linda Moulton Howe:  
 Well, I actually edited out most of the emotional swear words.
 
 [00:07:07] Art Bell:  
-Oh, did you really? I was just going to say.
+Oh, did you really? I was just going to say, we're-
 
 [00:07:09] Linda Moulton Howe:  
 There's one, I think.

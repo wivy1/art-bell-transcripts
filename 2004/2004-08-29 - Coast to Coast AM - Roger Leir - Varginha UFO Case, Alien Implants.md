@@ -1412,7 +1412,13 @@ Right.
 When did you come up with that?
 
 [01:50:40] Roger Leir:  
-Well, we got an award for it, EBE award for the best documentary in a UFO field, at the last meeting of the Congress this year.
+Well, we got an award for it, EBE award for the best documentary in a UFO field -
+
+[01:50:46] Art Bell:  
+Really?
+
+[01:50:47] Roger Leir:  
+At the last meeting of the Congress this year.
 
 [01:50:51] Art Bell:  
 Congratulations.

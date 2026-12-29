@@ -368,7 +368,13 @@ Trying to fight its way to consciousness,
 Trying to fight its way to consciousness, and now you're seeing, you know, in all of the material that's coming out now on abductions. I mean, it's just become a mass phenomena. The people, I guess, which you can say the scoffers or the non-believers will say, well, this whole abduction phenomenon is just the same. It's just leprechauns and fairies and goblins and ghouls, and you know, it used to be these things, and now it's just little green men. Well, my attitude is, well, if it used to be these things hundreds of years ago, then and we're simply renaming the phenomenon. Doesn't this show you that the phenomenon has been going on not just for 40 years, but possibly for hundreds of years?
 
 [00:36:12] Art Bell:  
-All right. You mentioned a kind of a genetic memory, and I'm beginning to feel that myself, Sean. That there's some sort of collective memory that human beings have. And lately, Sean, we have been getting prediction after prediction after prediction of disaster and trouble on the way. And a lot of people have the quiet sense, and I'm one of them, that something big is coming. Don't know what, just have a feeling that we're on the edge. And do you have that sense?
+All right. You mentioned a kind of a genetic memory, and I'm beginning to feel that myself, Sean. That there's some sort of collective memory that human beings have. And lately, Sean, we have been getting prediction after prediction after prediction
+
+[00:36:28] Sean David Morton:  
+Yes.
+
+[00:36:29] Art Bell:  
+of disaster and trouble on the way. And a lot of people have the quiet sense, and I'm one of them, that something big is coming. Don't know what, just have a feeling that we're on the edge. And do you have that sense?
 
 [00:36:44] Sean David Morton:  
 Well, absolutely, and it's one of the reasons why, back in 1992, I wrote my book The Millennium Factor because we're coming to the end of so many cycles, and there's so many things that are pointing to the next 30 years as being possibly the most heroic and yet the most tragic period in the history of mankind.
@@ -1032,7 +1038,19 @@ Yes.
 All right. Do you want to give us aside from what you've just said any other predictions that you have?
 
 [01:33:18] Sean David Morton:  
-Okay. This is what I'm laying down, and this is basically what I'm writing the newsletter on right now. I'm seeing events within the next 30 days in California that will be adjustment quakes. They will not be massive. You know, everybody's talking about June 16th as being you know. There's been a lot of very weird stories in Southern California with people who are picking up men dressed in white, and they say that June 16th is when the first trumpet will sound, and then the men disappear. I'm getting a line, by the way, on somebody who supposedly actually had this happen. And when I find the person that this actually happened to, I will get them in touch with you.
+Okay. This is what I'm laying down, and this is basically what I'm writing the newsletter on right now. I'm seeing events within the next 30 days in California that will be adjustment quakes. They will not be massive. You know, everybody's talking about June 16th as being you know. There's been a lot of very weird stories in Southern California with
+
+[01:33:40] Art Bell:  
+Right.
+
+[01:33:40] Sean David Morton:  
+people who are picking up men dressed in white, and they say that June 16th is when the first trumpet will sound,
+
+[01:33:45] Art Bell:  
+Oh yes.
+
+[01:33:46] Sean David Morton:  
+And then the men disappear. I'm getting a line, by the way, on somebody who supposedly actually had this happen. And when I find the person that this actually happened to, I will get them in touch with you.
 
 [01:33:57] Art Bell:  
 Oh, by all means, please do.
@@ -1197,7 +1215,19 @@ Well, thanks so much for the information. I'm sure the UFO community someday wil
 Well, he's he suffered a lot of blows in the UFO community here because of a disagreement that he had with MUFON many years ago. MUFON had contracts signed to represent the Billy Meier case, or was going to sign contracts to represent Billy in the United States. Those contracts, because of rights disagreements between Billy and a number of American investigators, fell through.
 
 [01:45:38] Art Bell:  
-All right, gentlemen, we've got to hold it there. Fritz, thanks for the call from Phoenix, and Sean, hold tight. We'll be right back to you. This is Coast to Coast AM coming to you from the High Desert. I'm Art Bell.
+All right, gentlemen, we've got to hold it there. Fritz, thanks for the call
+
+[01:45:42] Caller 4 (Fritz):  
+All right.
+
+[01:45:42] Art Bell:  
+from Phoenix,
+
+[01:45:43] Sean David Morton:  
+Thanks, Fritz.
+
+[01:45:43] Art Bell:  
+and Sean, hold tight. We'll be right back to you. This is Coast to Coast AM coming to you from the High Desert. I'm Art Bell.
 
 [01:46:05] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.

@@ -1253,10 +1253,16 @@ I'm working on it. I'm in the chapter right now.
 Okay. Anyway,
 
 [01:22:35] David Wilcock:  
-As I go along, I will. I'm gonna-
+As I go along, I will. I'm gonna explain what happens here.
 
 [01:22:38] Art Bell:  
-Yeah, you'll get it during the break here. Okay, what did happen? Just go ahead with that because you're coming on a break anyway.
+Yeah, you'll get it during the break. Okay, what did happen? Just go ahead with that because-
+
+[01:22:42] David Wilcock:  
+Okay.
+
+[01:22:42] Art Bell:  
+You're coming on a break anyway.
 
 [01:22:44] David Wilcock:  
 Here it is. Here it is. It's a National Airlines 727 passenger plane coming into the Miami Airport in 1971.

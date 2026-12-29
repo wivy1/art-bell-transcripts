@@ -317,7 +317,13 @@ Well, let's say behind you in this case.
 Okay.
 
 [00:36:52] Caller 4 (Zan):  
-This picture, taken from- supposedly taken from the lamp, and you show the two astronauts. They're maybe like 15 feet apart. The one on the right, his shadow is very long. The one on the left is quite short. Now, the only reason that could- only way that could happen is if the one on the right was standing closer to a light source. Yeah, you see, and it's not the sun. Yes, yes, it's a wonderful book, and maybe you could even think of him as a guest sometime. David S. Percy, he's a very, very distinguished gentleman. I mean, he's not schlock. He's a producer of movie and TV and advertising.
+This picture, taken from- supposedly taken from the lamp, and you show the two astronauts. They're maybe like 15 feet apart. The one on the right, his shadow is very long. The one on the left is quite short. Now, the only reason that could- only way that could happen is if the one on the right was standing closer to a light source. Yeah, you see, and it's not the damn sun. Not the sun.
+
+[00:37:16] Art Bell:  
+Yes, yes, yes. Yes. Yes.
+
+[00:37:19] Caller 4 (Zan):  
+It's a wonderful book, and maybe you could even think of him as a guest sometime. David S. Percy, he's a very, very distinguished gentleman. I mean, he's not schlock. He's a producer of movie and TV and advertising.
 
 [00:37:35] Art Bell:  
 You don't- you really don't think we went, huh?
@@ -1346,7 +1352,13 @@ Oh yes, but we've come so close. Do you remember the, I think it was, Reston mon
 Oh yeah.
 
 [01:58:58] Art Bell:  
-With regard to Ebola? Well, I watched on *60 Minutes* as a scientist was sitting outside that center, and he said, "You know," he said, "We came that close. In other words, it was out." And he said, "If just one little, I forget what he said, chromosome or gene had been just ever so slightly different, it would have been airborne and human would have infected humans." And at the end of *60 Minutes*, he said, "We came that close." So, is it? Do we get that close a lot of times with something like that?
+With regard to Ebola?
+
+[01:58:59] Peter D. Ward:  
+Mm-hmm.
+
+[01:59:00] Art Bell:  
+Well, I watched on *60 Minutes* as a scientist was sitting outside that center, and he said, "You know," he said, "We came that close. In other words, it was out." And he said, "If just one little, I forget what he said, chromosome or gene had been just ever so slightly different, it would have been airborne and human would have infected humans." And at the end of *60 Minutes*, he said, "We came that close." So, is it? Do we get that close a lot of times with something like that?
 
 [01:59:37] Peter D. Ward:  
 Probably. For what- again, I don't know a lot about diseases, but what- from what I do understand, we know of no case where disease has ever caused a species to go extinct.
@@ -2360,7 +2372,7 @@ All right. Good. Thank you. Thank you. Are you, Professor, familiar with Profess
 Yes.
 
 [03:08:38] Art Bell:  
-Uh-huh. He talks about levels of civilization: Type 0, Type 1, Type 2, Type 3. I'm sure you've heard it. He suggests that we are, I guess, a zero, and he thinks we're on the cusp of perhaps being a Type 1, a zero using all the, you know, the coal and the oil and whatever you can dredge up from the planet itself. But he says the odds of our making it from 0 to 1- well, you don't want to hear about the odds because they're just not good at all. And he thinks it possible that civilizations do, perhaps, are even common, but that they are snuffed out very quickly indeed, and almost no zeros make it to Type 1, much less Type 2. Agree with that, or-
+Uh-huh. He talks about levels of civilization: Type 0, Type 1, Type 2, Type 3. I'm sure you've heard it. He suggests that we are, I guess, a zero, and he thinks we're on the cusp of perhaps being a Type 1, a zero using all the, you know, the coal and the oil and whatever you can dredge up from the planet itself. But he says the odds of our making it from 0 to 1- well, you don't want to hear about the odds because they're just not good at all. And he thinks it possible that civilizations do, perhaps, are even common, but that they are snuffed out very quickly indeed, and almost no zeros make it to Type 1, much less Type 2. You agree with that, or-
 
 [03:09:34] Peter D. Ward:  
 I do. And actually, SETI thinks a lot about these levels of civilization because they need to have civilizations obviously able to transmit electronically, and some of those electronic transmissions require huge amounts of energy.

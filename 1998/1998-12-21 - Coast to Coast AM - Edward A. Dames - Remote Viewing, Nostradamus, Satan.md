@@ -253,13 +253,13 @@ We believe that Bob Kiviat was actually a principal in actually creating the hoa
 Well, he will argue with that, of course. He-
 
 [00:18:40] Edward A. Dames:  
-Bob Kiviat called me about seven years ago. I got a call from Bob Kiviat, and he- I did not know who he was. He said he was a, he purported to be a reporter for a very prominent magazine. I gave him two phone interviews.
+Bob Kiviat called me about seven years ago. I got a call from Bob Kiviat, and he- I did not know who he was. He said he was a, he purported to be a reporter for a very prominent magazine. I gave him two phone interviews, and then-
 
 [00:18:54] Art Bell:  
-I think he was a journalist.
+I think he was a journalist, yeah.
 
 [00:18:56] Edward A. Dames:  
-Yeah. Yes, and then he sprung on me that he did not work for this particular magazine. He was really a report- He really worked for the Geraldo show and wanted me on the show. And he was afraid to tell me because I would hang up. At which point I hung up.
+Yes, and then he sprung on me that he did not work for this particular magazine. He was really a report- He really worked for the Geraldo show and wanted me on the show. And he was afraid to tell me because I would hang up. At which point I hung up.
 
 [00:19:09] Art Bell:  
 Ah. There's a lot of. I'm trying to decide myself what to do with TV. They want me to be on Larry King Live, have me on, and there's not enough life to do all of this, and so I'm struggling with that right now. So they were considering having you - wanted you to come on Geraldo, huh?

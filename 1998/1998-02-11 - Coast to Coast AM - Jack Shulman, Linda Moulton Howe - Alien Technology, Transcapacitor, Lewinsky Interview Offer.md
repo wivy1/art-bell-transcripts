@@ -1657,6 +1657,9 @@ I'm acknowledging it, and I've acknowledged it from day one. I just don't think 
 [02:37:16] Linda Moulton Howe:  
 Has the consultant himself indicated any personal knowledge about the intent of one or more non-human intelligences interacting with the planet?
 
+[02:37:26] Art Bell:  
+Mm-hmm.
+
 [02:37:28] Jack Shulman:  
 That's a complex question because I believe that there. If in fact this involves extraterrestrial species, there is apparently not an unreasonable unfamiliarity of any kind between the military and them.
 

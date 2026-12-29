@@ -184,7 +184,13 @@ Yeah, they cover each other. They look after each other. We move into a global p
 That's right.
 
 [00:21:26] Dannion Brinkley:  
-Balancing the budget. Exactly. I mean, the whole issues of what makes this a better country, or what our greatest service is, and who stays where and who does what. We look at the World Trade Organization. We look at NAFTA. We look at all the issues that are going on all over the world. We look at Bill, who is you know, we Southerners always stick together, and Bill is truly the epitome of Southern politics. But when you put it on a global perspective, you find yourself in deep trouble. I think that what we all have to realize is that that so-called quote-unquote one-world position, and that there is no differentiation between Republican, Democrat, liberal, conservative, because it's all moving toward that either coalitions or one-world position.
+Balancing the budget.
+
+[00:21:27] Art Bell:  
+Exactly.
+
+[00:21:29] Dannion Brinkley:  
+I mean, the whole issues of what makes this a better country, or what our greatest service is, and who stays where and who does what. We look at the World Trade Organization. We look at NAFTA. We look at all the issues that are going on all over the world. We look at Bill, who is you know, we Southerners always stick together, and Bill is truly the epitome of Southern politics. But when you put it on a global perspective, you find yourself in deep trouble. I think that what we all have to realize is that that so-called quote-unquote one-world position, and that there is no differentiation between Republican, Democrat, liberal, conservative, because it's all moving toward that either coalitions or one-world position.
 
 [00:22:19] Art Bell:  
 There's no question about it, Dannion. Hold on, we're at the bottom of the hour. We'll be right back. My guest is Dannion Brinkley, and this should be an interesting evening. As I mentioned, Dannion just got back from Egypt. We'll find out what he was doing there and what he saw, and what he thinks is coming. You're listening to CBC.
@@ -205,7 +211,13 @@ Yes.
 All right.
 
 [00:26:43] Dannion Brinkley:  
-First, Art. I think that flowers are the greatest idea that anyone can buy. Yeah. I mean, I must. I have to kind of reiterate that because I take them to my hospice friends all the time, and I watch what flowers do for a person lying in the bed facing the new world, not maybe understanding this world, but yet having to be in a position to face the next world.
+First, Art. I think that flowers are the greatest idea that anyone can buy.
+
+[00:26:48] Art Bell:  
+Yeah.
+
+[00:26:48] Dannion Brinkley:  
+I mean, I must. I have to kind of reiterate that because I take them to my hospice friends all the time, and I watch what flowers do for a person lying in the bed facing the new world, not maybe understanding this world, but yet having to be in a position to face the next world.
 
 [00:27:07] Art Bell:  
 Ready to go to the real new world order.
@@ -418,7 +430,13 @@ Well, I was in the '73 war in the Sinai, so that was the first time I ever went 
 That's right.
 
 [00:57:46] Dannion Brinkley:  
-In dealing with that, and my particular part in life at that time was to ensure the fact that that political settlement came into being in such a way that no one knew we were the initiators of it. See how much better I've gotten at describing my job description in those days. Yeah. Then I went and killed those suckers, and I came on home.
+In dealing with that, and my particular part in life at that time was to ensure the fact that that political settlement came into being in such a way that no one knew we were the initiators of it. See how much better I've gotten at describing my job description in those days.
+
+[00:58:06] Art Bell:  
+Yeah.
+
+[00:58:07] Dannion Brinkley:  
+Then I went and killed those suckers, and I came on home.
 
 [00:58:10] Art Bell:  
 But your most recent trip, why?
@@ -497,14 +515,23 @@ No.
 [01:07:01] Dannion Brinkley:  
 No. Listen, Art. This is fun for me. Watch. One day, because I have my vision, and what I went through, coincides with what I'm seeing happening. 21 years later, somehow, I find myself in the middle of all of this. I talked to John Anthony West and Graham Hancock. I've talked to Dr. Hawass. I've talked to everybody there, and that didn't happen. Didn't happen because I was there, and I got a chance to look at each thing and look at each issue. Now I'm not disputing what Richard is saying. I'm disputing what his sources are saying.
 
+[01:07:46] Art Bell:  
+Mm-hmm. I understand.
+
 [01:07:47] Dannion Brinkley:  
-I understand. I was there.
+I was there.
 
 [01:07:48] Art Bell:  
 It's true. He didn't see it. He got this.
 
 [01:07:51] Dannion Brinkley:  
-His sources. That's right. I dispute Richard's sources because I was there. I find that every one of these people have a bona fide contention. Everyone has a very valid place, Art. That they, as I have talked to them, and I don't know and really understand how I can call every one of them on the phone and ask them the questions and say, "Hey, look, the spiritual world must world must take the high ground. If these sacred chambers and sacred places are there, which Cayce says, Nostradamus says, I mean everybody on any street corner with some hippie beads on says, you know, everyone is saying, then I think that we must take the high ground because if your job is to unfold it, and your position is whether it's Egyptology, whether it's astronomy or astrology, or whether it's UFOs, or whether it's extraterrestrial or whatever it is, there must be a conscious level of this perspective.
+His sources.
+
+[01:07:52] Art Bell:  
+That's right.
+
+[01:07:52] Dannion Brinkley:  
+I dispute Richard's sources because I was there. I find that every one of these people have a bona fide contention. Everyone has a very valid place, Art. That they, as I have talked to them, and I don't know and really understand how I can call every one of them on the phone and ask them the questions and say, "Hey, look, the spiritual world must world must take the high ground. If these sacred chambers and sacred places are there, which Cayce says, Nostradamus says, I mean everybody on any street corner with some hippie beads on says, you know, everyone is saying, then I think that we must take the high ground because if your job is to unfold it, and your position is whether it's Egyptology, whether it's astronomy or astrology, or whether it's UFOs, or whether it's extraterrestrial or whatever it is, there must be a conscious level of this perspective.
 
 [01:08:52] Art Bell:  
 All right, I we're at the bottom of the hour, so we've got a break here. I know you got to actually walk into some of the chambers.

@@ -230,7 +230,13 @@ Yeah, it is a real thing.
 All right, buddy. Have a good evening.
 
 [00:29:56] Art Bell:  
-Yeah, you have a good evening too, and take care. I wonder. I wonder. I'll have to work on that. I can probably get those sounds on the air. I still have them here. In fact, they spent the eight months that I was in the Philippines here. Wildcard line one, Mike in Kentucky, you're on the air.
+Yeah, you have a good evening too.
+
+[00:29:58] Caller 4 (the Gator):  
+Thank you.
+
+[00:29:59] Art Bell:  
+And take care. I wonder. I wonder. I'll have to work on that. I can probably get those sounds on the air. I still have them here. In fact, they spent the eight months that I was in the Philippines here. Wildcard line one, Mike in Kentucky, you're on the air.
 
 [00:30:16] Caller 5 (Mike):  
 Yes, Art. Welcome back.
@@ -311,7 +317,13 @@ Not our current Bush president, but yeah, Bill Clinton and Bush Senior, and they
 Have you been there?
 
 [00:35:55] Caller 8 (Tiffany):  
-No, I don't have the internet at my house. I haven't been able to get on it, but it's just they don't tell you what they're wanting you to prepare for. It leaves you kind of hanging, you know. And it's like a public service announcement by them.
+No, I don't have the internet at my house. I haven't been able to get on it.
+
+[00:36:01] Art Bell:  
+Hmm.
+
+[00:36:02] Caller 8 (Tiffany):  
+But it's just they don't tell you what they're wanting you to prepare for. It leaves you kind of hanging, you know. And it's like a public service announcement by them.
 
 [00:36:13] Art Bell:  
 And you feel as though it's something catastrophic?

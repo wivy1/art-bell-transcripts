@@ -2066,7 +2066,7 @@ Have the inventors of this new technology wondered about their safety in the nig
 Good question.
 
 [02:31:09] Art Bell:  
-Well, actually -
+Well, actually it is.
 
 [02:31:10] Douglas Mulhall:  
 I would.

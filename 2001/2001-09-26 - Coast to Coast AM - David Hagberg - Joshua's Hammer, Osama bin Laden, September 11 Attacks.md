@@ -1460,7 +1460,13 @@ Yeah, for your caller from First Group, the Special Forces, De Oppresso Liber, a
 Well, high praise from a pro.
 
 [02:06:32] Caller 9 (Jeff):  
-Yeah, well, and this is something I wanted to ask people. Art, I was really disturbed by yesterday's showing people just not you know hiding their head in the sand. People don't know who is your civil defense, your organizer, your lead. Where are your shelters? What do you have for personal defense? I would urge people to do what the I believe it was Mr. Thompson said, do with the Red Cross. This is for normal civil disasters. Get yourself prepared. Support your National Guard. That's your home defense. And David, I'd like to ask you in your own- and Art as well. In your own estimation, what do you think our national defense is like for this kind of a threat-a nuclear, biological, or chemical?
+Yeah, well, and this is something I wanted to ask people. Art, I was really disturbed by yesterday's showing people just not you know hiding their head in the sand.
+
+[02:06:45] Art Bell:  
+Yeah.
+
+[02:06:45] Caller 9 (Jeff):  
+People don't know who is your civil defense, your organizer, your lead. Where are your shelters? What do you have for personal defense? I would urge people to do what the I believe it was Mr. Thompson said, do with the Red Cross. This is for normal civil disasters. Get yourself prepared. Support your National Guard. That's your home defense. And David, I'd like to ask you in your own- and Art as well. In your own estimation, what do you think our national defense is like for this kind of a threat-a nuclear, biological, or chemical?
 
 [02:07:21] David Hagberg:  
 You're meaning our civil defense, our home defense.
@@ -2069,7 +2075,13 @@ Wouldn't that be lovely? Tell the truth.
 Well, there's no reason not to. If we're in a state of war, not. Not really, but technically, there are no constitutional rights for these people. We could there's all kinds of truth serums, and the same with the people that are insurgents that are going into Afghanistan. They could have an injector of truth serum right there with their atropine, for that matter, or just give it to the translators and have the translators utilize it all.
 
 [02:51:27] David Hagberg:  
-I think that might have only limited success in that the same mechanism might occur when somebody defeats a lie detector test. They believe so strongly, and let's say what they're doing, that they don't consider. Just assuming they kill a woman and child, an American tourist. They don't believe that's necessarily a bad thing. They believe it's a very just thing. So when you give them a true statement, you're going to have to be very careful with sort of questions asked. Did you do something bad? Oh, absolutely. No, I didn't do anything bad.
+I think that might have only limited success in that the same mechanism might occur when somebody defeats a lie detector test. They believe so strongly, and let's say what they're doing, that they don't consider. Just assuming they kill a woman and child, an American tourist. They don't believe that's necessarily a bad thing. They believe it's a very just thing. So when you give them truth serum, you're going to have to be very careful what sort of questions you ask. Did you do something bad?
+
+[02:51:59] Caller 18 (Jim):  
+Oh, absolutely. Yeah.
+
+[02:52:00] David Hagberg:  
+No, I didn't do anything bad.
 
 [02:52:01] Caller 18 (Jim):  
 Well, you'd have to keep it on an operational, logistic basis of names, places, dates, things of that nature. I'm sure. And then, is there any reason from what you were saying about bin Laden being such a high target? Couldn't we go in there with an entourage in order to appease the people of the country of the Red Cross and say UNICEF?

@@ -217,7 +217,13 @@ They are pro-lifers who disagree with me on a couple of points, but they are sti
 All right. But but would they not? Would that not, two, that full two-thirds number be realized when people looked at your very strict definition of pro-life?
 
 [00:15:23] Alan Keyes:  
-No, not at all. No. I think that within the context of the Republican Party and the pro-life movement, that the three exceptioners have worked with the one exception people like myself and the hundred percenters for a long time. That is what the pro-life movement is composed of and has been composed of.
+No, not at all.
+
+[00:15:25] Art Bell:  
+No?
+
+[00:15:25] Alan Keyes:  
+I think that within the context of the Republican Party and the pro-life movement, that the three exceptioners have worked with the one exception people like myself and the hundred percenters for a long time. That is what the pro-life movement is composed of and has been composed of.
 
 [00:15:38] Art Bell:  
 All right.
@@ -1320,7 +1326,13 @@ Away people's opportunity. That's where I have a problem with it, and we have to
 Why do we have to do anything about it?
 
 [01:46:29] Caller 8 (Charles):  
-You know, this is what I love about you. This is what I love about you, right-wing knucklehead. I mean, I love this. No, no, no. Now you go. Now you're going with me. No, I love this. I love this part about when somebody else is being denied their rights, when somebody else can't get a job because of their color. All of a sudden, you guys scream, "Oh, we shouldn't do anything about that," because basically, your philosophy is this: I got- as long as I'm protected, as long as my rights are protected, I don't give a damn about the person, the person who might be a couple notches down on the economic ladder. Somebody else. I only care about my own.
+You know, this is what I love about you. This is what I love about you, right-wing knucklehead. I mean, I love this.
+
+[01:46:38] Caller 9 (DJ):  
+No, no, no, no. Now you go. Now you're going with me.
+
+[01:46:41] Caller 8 (Charles):  
+No, no, no, no. I love this. I love this part about when somebody else is being denied their rights, when somebody else can't get a job because of their color. All of a sudden, you guys scream, "Oh, we shouldn't do anything about that," because basically, your philosophy is this: I got- as long as I'm protected, as long as my rights are protected, I don't give a damn about the person, the person who might be a couple notches down on the economic ladder. Somebody else. I only care about my own.
 
 [01:47:07] Caller 9 (DJ):  
 Nobody promised everything would be hunky-dory and peachy keen.
@@ -1367,7 +1379,19 @@ I'm just dealing with something that you conservatives don't know a damn thing a
 What?
 
 [01:48:59] Caller 8 (Charles):  
-How? Reality. The reality is this: white people generally control this society, which is fine. There's more white people than black people. Fine. This is fine. Now, all of a sudden, it's-
+How? Reality. The reality is this: white people generally control this society, which is fine. There's more white people than black people.
+
+[01:49:08] Caller 9 (DJ):  
+Well, it's fine.
+
+[01:49:08] Caller 8 (Charles):  
+They should control this society.
+
+[01:49:09] Caller 9 (DJ):  
+Is it fine? Now, all of a sudden, it's-
+
+[01:49:10] Caller 8 (Charles):  
+But having-
 
 [01:49:11] Caller 9 (DJ):  
 Fine, is it?
@@ -2481,10 +2505,13 @@ Okay. I've gotten really, really angry, yeah.
 [02:44:59] Art Bell:  
 But look, I admitted there have been a couple times in my life I flat lost it, and so I'm thoughtful on the matter.
 
-In other words, I because I can remember at those times I probably could have killed, I probably could have done anything, I probably could have committed suicide. I lost it about twice, and I think it's happened to a lot of people, and so.
+In other words, I because I can remember at those times I probably could have killed, I probably could have done anything, I probably could have committed suicide. I lost it about twice, and I think it's happened to a lot of people, and so-
 
-[02:45:24] Caller 26:  
-I, I agree. I think that has happened, you know, to a lot of people.
+[02:45:25] Art Bell:  
+I, I-
+
+[02:45:25] Caller 26:  
+Well, I, I agree. I think that has happened, you know, to a lot of people.
 
 [02:45:28] Art Bell:  
 But that's not a defense.
@@ -2936,7 +2963,13 @@ From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radi
 [02:59:56] Art Bell:  
 It sure is. Good morning, everybody. Open line, unscreened talk radio. This is it from Bryn Marie in San Francisco. For what it's worth, I can hear St. George here in San Francisco. Congratulations, and yes, I've been so angry I've lost complete control, only for a few seconds at a time. But there is a state of being that is blinding. Fortunately, most of us can avoid that frame of mind for long periods of time. Apparently, Susan Smith cannot. It really is a very interesting topic.
 
-Here's my one more call from up in Utah. Where? Ivins. Ivins, Utah. Listening to KDXU. Here you are. Welcome to the program.
+Here's my one more call from up in Utah. Where?
+
+[03:00:38] Caller 34:  
+Ivins.
+
+[03:00:39] Art Bell:  
+Ivins, Utah. Listening to KDXU. Here you are. Welcome to the program.
 
 [03:00:45] Caller 34:  
 Oh, thank you. Glad I was able to get through.

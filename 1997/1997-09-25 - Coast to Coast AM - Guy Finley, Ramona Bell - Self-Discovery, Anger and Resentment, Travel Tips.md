@@ -640,7 +640,13 @@ Right. Even though it was telling you, "No, let me help you." So what I'm saying
 Yes, but there is a rational and there is an irrational reaction to that guy, to being canned for no reason. Well, when you've been doing a good job, a rational reaction is, I think, the one that I gave you, and that would be, I'd go across the street, find the guy's competitor, go to work for him, or start my own business.
 
 [00:55:40] Guy Finley:  
-Yeah, yeah, yeah, yeah, yeah. That's right. That way, you are not. Besides the sole intention of making the guy see he was wrong. See,
+Yeah, yeah, yeah, yeah, yeah.
+
+[00:55:41] Art Bell:  
+And-
+
+[00:55:42] Guy Finley:  
+That's right. That way, that way you are not. Besides the sole intention of making the guy see he was wrong. See,
 
 [00:55:58] Art Bell:  
 That's part of it, though.
@@ -1293,7 +1299,13 @@ It ends when you win.
 No, no, because life's going to bring you another situation like that.
 
 [01:32:36] Art Bell:  
-And I will deal with it, hopefully in the same kind of constructive way. Now, I firmly understand the difference between constructive and destructive anger, Guy. Yeah. And but I suggest you that you're missing the point that there is constructive reaction to anger. And that's not all necessarily within. You're suggesting that it can all be settled within, and perhaps for some people it can.
+And I will deal with it, hopefully in the same kind of constructive way. Now, I firmly understand the difference between constructive and destructive anger, Guy.
+
+[01:32:47] Guy Finley:  
+Yes.
+
+[01:32:47] Art Bell:  
+And but I suggest to you that you're missing the point that there is constructive reaction to anger. And that's not all necessarily within. You're suggesting that it can all be settled within, and perhaps for some people it can.
 
 [01:33:03] Guy Finley:  
 Yes, I'm saying.
@@ -1565,7 +1577,19 @@ You're exactly right. You do.
 And that's there's so you know there's consequences and everything that you do, and that's a big factor in life. Like he's been talking about.
 
 [01:44:22] Art Bell:  
-Well, he doesn't like these extreme examples, so I'm trying to stay away from them. But since you brought it up, you're absolutely right. Now, if somebody raped my wife, I assure you, I'd you know under the right circumstances, if I happen to right time, right place, I'd put a bullet in their head. Yeah. And yes, there would be consequences for that, and I'm quite aware of them. There would be consequences also for not acting.
+Well, he doesn't like these extreme examples, so I'm trying to stay away from them. But since you brought it up, you're absolutely right. Now, if somebody raped my wife, I assure you, I'd you know under the right circumstances, if I happen to
+
+[01:44:47] Caller 4:  
+Right time, right place.
+
+[01:44:47] Art Bell:  
+be in the middle of this, I'd put a bullet in their head.
+
+[01:44:50] Caller 4:  
+Yeah.
+
+[01:44:50] Art Bell:  
+And yes, there would be consequences for that, and I'm quite aware of them. There would be consequences also for not acting.
 
 [01:45:02] Caller 4:  
 To me, those can be worked out.

@@ -727,7 +727,19 @@ Absolutely.
 Oh, darn! Two Romanian calls. Two Romanian calls in one night. That's a record. Go ahead, sir.
 
 [01:57:21] Caller 9 (Marian):  
-We are very passionate about paranormal and this stuff. So, yes, I guess that's the reason. The thing is, I was just considering this so-called invasion as not necessarily being a bad thing. I mean, look at this perspective.
+We are very passionate about paranormal and this stuff.
+
+[01:57:25] Art Bell:  
+I see that.
+
+[01:57:26] Caller 9 (Marian):  
+So-
+
+[01:57:27] Art Bell:  
+Yes.
+
+[01:57:27] Caller 9 (Marian):  
+I guess that, that's the reason. The thing is, I was just considering this so-called invasion as not necessarily being a bad thing. I mean, look at this perspective.
 
 [01:57:43] Art Bell:  
 Yes.

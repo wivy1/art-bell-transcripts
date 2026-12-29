@@ -665,7 +665,13 @@ Hi, Dave. I really enjoy this show, and I've read Velikovsky's work.
 Very good.
 
 [01:08:09] Caller 7 (Andrew):  
-And I've been to Egypt and in the Valley of the Kings and to some of the older tombs, and it is amazing, the murals, the astronomical murals surrounding some of these ancient tombs. Oh yes. My big question is: in your theory, you have a Saturn being in the north.
+And I've been to Egypt and in the Valley of the Kings and to some of the older tombs, and it is amazing, the murals, the astronomical murals surrounding some of these ancient tombs.
+
+[01:08:19] Dave Talbott:  
+Oh yes.
+
+[01:08:21] Caller 7 (Andrew):  
+My big question is: in your theory, you have a Saturn being in the north.
 
 [01:08:25] Dave Talbott:  
 Yes.

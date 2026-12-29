@@ -568,10 +568,10 @@ In Wichita.
 Wichita. All right. Thank you very much for the call. The New World Order.
 
 [00:48:46] Jordan Maxwell:  
-Yes. The word "new world order." It's actually the new order or the new secular world order.
+Yes. The word "new world order." It's actually the new order or the new secular world order. The pyramid-
 
 [00:48:55] Art Bell:  
-The, the godless world.
+The godless world, Jordan?
 
 [00:48:58] Jordan Maxwell:  
 Well, I- you know what I find interesting about that is that there's been so much written about that, but I have at least seven major reference works which I have photocopied articles from on the chief cornerstone or the triangle on the pyramid, and all seven of these reference works most have been found in theological seminaries.

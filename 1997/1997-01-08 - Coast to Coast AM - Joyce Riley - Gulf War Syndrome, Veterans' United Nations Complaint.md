@@ -39,7 +39,13 @@ Sure, and there are nurses that are doing it also. It's happening all over the c
 Okay, but separating, you see, I agree with you. I have come to believe suicide is wrong. That it is wrong to end your life, and that you are meant to live out whatever you're going to live out, including the end. But that's my personal view. Now, I also have the view that my life is not the business of the state of Nevada where I live, nor sure as hell isn't the business of Washington, D.C. And so I have mixed feelings too, and I'm not sure that you contemplated was a Smith and Wesson assisted suicide, not doctor assisted. You know where you could take a pill or whatever it is. So it seems to me that the government has no business telling us what to do. And there's a lot of messy ways to do it. You named one of them, and then there are easier ways. Doctors know easier ways. Nurses know easier ways. There are things you can take, I guess, and just go to sleep, basically.
 
 [00:06:37] Joyce Riley:  
-Well, certainly there are, and I agree with you that it is not the state's responsibility to decide that. I believe very strongly in that. I do think, though, that having been so close to the edge and realized at one point what real pain is like, and I have even known of people that are in so much pain that have made an agreement with someone else that if I tell you I'm at that point, please come and eliminate me from my pain. And you know we have to recognize that there is pain that's severe. Now I have to say that personally, when I got to that point, you know my prayer was, dear God, don't let this happen. I don't want to do it. I don't believe in it. And for whatever reason, that was answered. So I believe that was my answer. And I can't say I can ever participate in that or promote it. But I can't make that decision for anyone else.
+Well, certainly there are, and I agree with you that it is not the state's responsibility to decide that. I believe very strongly in that. I do think, though, that having been so close to the edge and realized at one point what real pain is like, and I have even known of people that are in so much pain that have made an agreement with someone else that if I tell you I'm at that point, please come and eliminate me from my pain. And you know we have to recognize that there is pain that's severe. Now I have to say that personally, when I got to that point, you know my prayer was, dear God, don't let this happen. I don't want to do it. I don't believe in it. And for whatever reason, that was answered. So I believe that was my answer. And I can't say I can ever participate in that or promote it.
+
+[00:07:28] Art Bell:  
+Right.
+
+[00:07:28] Joyce Riley:  
+But I can't make that decision for anyone else.
 
 [00:07:30] Art Bell:  
 Right, right, my exact feelings. All right, the government Tuesday said stress. Gulf War vets have stress. What do you say?

@@ -75,7 +75,25 @@ Yeah, and this is war.
 So they had a tough flight. So damn what.
 
 [00:13:35] Caller 1 (Raymond):  
-Exactly, and isn't it war? Yeah, I'm sorry if they're a little uncomfortable, but yeah, it's war.
+Exactly, and isn't it war?
+
+[00:13:38] Art Bell:  
+Yeah.
+
+[00:13:39] Caller 1 (Raymond):  
+I'm-
+
+[00:13:39] Art Bell:  
+It is war.
+
+[00:13:39] Caller 1 (Raymond):  
+sorry if they're a little uncomfortable, but-
+
+[00:13:41] Art Bell:  
+Yeah, it's war.
+
+[00:13:41] Caller 1 (Raymond):  
+Tough.
 
 [00:13:41] Art Bell:  
 No, no, I feel exactly the same way. Now, I did hesitate before I posted them, before I put them up there, because I thought, you know, exactly, there's going to be the kind of reaction that you just worried about yourself.
@@ -2524,13 +2542,19 @@ That's right. It heats up the cliff during the day.
 Gotcha.
 
 [02:04:18] Richard C. Hoagland:  
-And then at night, it glows in the infrared, and your camera picks up the glow.
+And then at night, it glows in the infrared,
+
+[02:04:20] Art Bell:  
+Gotcha.
+
+[02:04:20] Richard C. Hoagland:  
+and your camera picks up the glow.
 
 [02:04:21] Art Bell:  
-Yep. Yep.
+Yep. Yep. Yep.
 
 [02:04:22] Richard C. Hoagland:  
-Yep. So if it's not lit, it can't glow.
+So if it's not lit, it can't glow.
 
 [02:04:25] Art Bell:  
 Right.
@@ -2857,10 +2881,10 @@ Got it.
 Now what I've done is I've compared this daytime image and a mesa that's right next door to it, the closest other thing next to it. And the top image is the nighttime with this closest mesa. The mesa has pretty interesting features. In fact, they're really interesting. The more you look at them, the more bizarre they look. But the face is again, except for a few little white lines, it's gone. There's no really bright stuff, warm stuff.
 
 [02:14:58] Art Bell:  
-That's right. That's right.
+That's right. That's right. Yes.
 
 [02:14:58] Richard C. Hoagland:  
-Yes. It's a cold box.
+It's a cold box.
 
 [02:15:00] Art Bell:  
 Right.

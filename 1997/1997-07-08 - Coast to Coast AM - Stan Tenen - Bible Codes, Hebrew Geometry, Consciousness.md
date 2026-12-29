@@ -881,9 +881,15 @@ I bet you do it unconsciously in all - every day in the things that you do do, a
 Sometimes it's a rocket launcher, by the way.
 
 [01:52:21] Stan Tenen:  
-All right. Well, I'm not saying you have. This is not related to you being violent or non-violent. This is a technique you can experiment with to demonstrate for yourself whether following these stages really does something or this is really BS.
+All right. Well, I'm not saying you have. This is not related to you being violent or non-violent. This is a technique you can experiment with to demonstrate for yourself whether following these stages really does something or this is-
 
 [01:52:35] Art Bell:  
+All right.
+
+[01:52:35] Stan Tenen:  
+Really BS, as the guy with the first fax said.
+
+[01:52:37] Art Bell:  
 Give me the righteous way.
 
 [01:52:40] Stan Tenen:  

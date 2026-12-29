@@ -98,7 +98,13 @@ He's a distant second.
 Ah, I see. So I don't know.
 
 [00:26:33] Caller 2 (Dan):  
-We switched from very regal presence to be in. So we switched from tin to barium because there was a big savings, and it looks like barium causes solar flares.
+We switched from-
+
+[00:26:34] Art Bell:  
+Very regal presence to be in. So-
+
+[00:26:36] Caller 2 (Dan):  
+We switched from tin to barium because there was a big savings, and it looks like barium causes solar flares.
 
 [00:26:46] Art Bell:  
 We, what are we using the barium for?
@@ -1241,7 +1247,13 @@ Yeah.
 So anyway, that's that, and I think I, you know, I never listened to that again. In fact, I did listen to it once, and that was to erase from the tapes that I had, except for the master tape, all traces of that part of it because I found the whole thing so embarrassing. I was going on literally show after show after show. Even recently, about a year ago, on Politically Incorrect, and all they did was joke, tell rectal probe jokes.
 
 [01:18:27] Art Bell:  
-Yeah, you've got to remember, folks. This was all revealed during hypnosis sessions. Yeah. That's how it all-
+Yeah, you've got to remember, folks. This was all revealed during hypnosis sessions.
+
+[01:18:33] Whitley Strieber:  
+Yeah.
+
+[01:18:34] Art Bell:  
+That's how it all-
 
 [01:18:36] Whitley Strieber:  
 All happened.
@@ -1268,7 +1280,13 @@ One morning, I opened my bedside table, which I open every day, and there it was
 Plain sight.
 
 [01:19:41] Whitley Strieber:  
-Plain sight. I've been opening that drawer every day for years, and it wasn't ever there before. Never. There it was, and with it was a tape I had, I believe, thrown out. That I had. It was. I used to listen to audio tapes of music that at night, you know, to go to sleep.
+Plain sight.
+
+[01:19:42] Art Bell:  
+Uh-huh.
+
+[01:19:43] Whitley Strieber:  
+I've been opening that drawer every day for years, and it wasn't ever there before. Never. There it was, and with it was a tape I had, I believe, thrown out. That I had. It was. I used to listen to audio tapes of music that at night, you know, to go to sleep.
 
 [01:20:04] Art Bell:  
 Sure.
@@ -1433,7 +1451,13 @@ Oh well, that may be. I you know that's as good a stab at it as any. And of cour
 Very much. It's very intimate and very reproductive oriented. I have to tell you, by the way, that they didn't seem to have any genetic problems. To me, they were very vital and alive. They weren't sick or anything.
 
 [01:36:12] Art Bell:  
-Well, you can leap to all kinds of conclusions. That, for example, they know so much about genetics that they are our, well, our creators. That they could have created with us, and they're simply back observing and continuing the experiment. I don't know. The mind wobbles. Yeah. Possibilities.
+Well, you can leap to all kinds of conclusions. That, for example, they know so much about genetics that they are our, well, our creators. That they could have created with us, and they're simply back observing and continuing the experiment. I don't know. The mind wobbles.
+
+[01:36:33] Whitley Strieber:  
+Yeah.
+
+[01:36:34] Art Bell:  
+Possibilities.
 
 [01:36:35] Whitley Strieber:  
 You know, we talk about the dark side of it, and I'll tell you another experience. And this happened not very long. It happened about a year after the close encounter. I've written about it. I think I wrote about it in my second book, Transformation. Probably. I woke up just at the crack of dawn, early on a cold winter's morning, with an awareness that I needed to go down to the place where I had been meditating at night. I can't believe it. I mean, that I actually, after this happened to me, I kept going out into the woods in the night. I was so, you know, what I was like. I was like a mouse fascinated by a snake. I couldn't get away from it.
@@ -1871,7 +1895,13 @@ Yes. Did it appear as though one was subservient to the other?
 Yeah, I had the feeling that the dark blue ones somehow or another worked for the others.
 
 [02:06:36] Art Bell:  
-Works for the others. Yeah. Do you remember the area and the size of the area that you were in, and its description?
+Works for the others.
+
+[02:06:37] Whitley Strieber:  
+Yeah.
+
+[02:06:39] Art Bell:  
+Do you remember the area and the size of the area that you were in, and its description?
 
 [02:06:44] Whitley Strieber:  
 It was a little room, and it seemed messy. It seemed dirty, and that concerned me a lot because they were doing things to my body in it. And I, it wasn't the kind of place that you know you like a doctor would have at all.
@@ -2600,7 +2630,13 @@ Yeah, maybe.
 Yeah.
 
 [02:49:40] Art Bell:  
-But Budd was very anxious to be on with David. It was really a last-minute thing, and so yes, they're deeply into this, and I get the feeling, Whitley, that that's what they think might be going on. So it's kind of like you hit on it just at about the time they hit on it, and maybe that's a dawning reality. Yeah. Well, listen, I don't know how to as always. This was really special tonight, Whitley.
+But Budd was very anxious to be on with David. It was really a last-minute thing, and so yes, they're deeply into this, and I get the feeling, Whitley, that that's what they think might be going on. So it's kind of like you hit on it just at about the time they hit on it, and maybe that's a dawning reality.
+
+[02:50:05] Whitley Strieber:  
+Yeah.
+
+[02:50:07] Art Bell:  
+Well, listen, I don't know how to tha- As always. This was really special tonight, Whitley.
 
 [02:50:14] Whitley Strieber:  
 Well, thanks.

@@ -1130,10 +1130,16 @@ Well, you know, there's a lot of reasons for this.
 Well, it's one of those things where, and again, we talked about this before. When if we feel you're going to be scared by what we might find, when people call us and say, "Come into the home and you know do an investigation. Here is what's going on." Our first question is always: if what we find or if what we you know present to you is going to scare you, what would you do? And if their response is, "I don't think I could live here anymore," guess what? We can't do it.
 
 [01:23:35] Art Bell:  
-Very good point. Very good point. All right, number four, please. Where
+Very good point. Very good point. All right, number four, please. Where?
 
 [01:23:40] Jimmy Chunga:  
-Number four? We have spent years investigating a location which Brendan and Barbara have mentioned to you before, Art, called the Exchange Building. Now we have the Exchange Building here in town. It's a stock exchange, stock as in animals, cattle, pigs.
+Number four. We, we have spent years investigating a location which Brendan and Barbara have mentioned to you before, Art, called the Exchange Building.
+
+[01:23:52] Art Bell:  
+Okay.
+
+[01:23:52] Jimmy Chunga:  
+Now we have the Exchange Building here in town. It's a stock exchange, stock as in animals, cattle, pigs.
 
 [01:24:00] Art Bell:  
 Oh, oh, oh. Okay.
@@ -2810,10 +2816,10 @@ I'm sorry. I'll say it a lot clearer. The acts of life affect the appearance of 
 Wow. Okay. Yeah, that seems to be spot on. Were you gentlemen aware of that?
 
 [02:59:26] Jimmy Chunga:  
-Well, yes, yes, and no, because I mean that's a very common belief. However, there are many common beliefs with regard to children and the dead. You know, some people believe that that you know when you die, your soul, your persona, your visible appearance looks as though you're in the prime of your life. Some people again,
+Well, yes, yes, and no, because they- I mean, that's a very common- that's a very common belief. However, there are many common beliefs with regard to children and the dead. You know, some people believe that that you know when you die, your soul, your persona, your visible appearance looks as though you're in the prime of your life. Some people believe-
 
 [02:59:53] Art Bell:  
-I'm no expert on any of this, but you have a disproportionate number of children recorded. No question about it.
+Well, again, I'm, I'm no expert on any of this, but you have a disproportionate number of children recorded. No question about it.
 
 [03:00:01] Unknown Speaker 15:  
 Yeah.

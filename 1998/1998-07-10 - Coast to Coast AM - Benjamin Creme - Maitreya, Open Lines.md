@@ -1249,11 +1249,11 @@ And what did you discern? I mean, I-you should see the response I got. People ei
 [01:48:12] Caller 9 (Vance):  
 Yeah, well, it's a highly charged subject, and my personal opinion. I first ran into him when he came out with a book around 1982 or so, and I think it was Benjamin Creme in the Masters of Wisdom or something like that. I don't remember the exact title.
 
-[01:48:27] Art Bell:  
-Right.
+[01:48:26] Art Bell:  
+Right. Right. Right.
 
 [01:48:28] Caller 9 (Vance):  
-Right. Right. And I read through it, and there is two things that, and I didn't hear part of what he had in the book on the air tonight, and that's why I wanted to call.
+And I read through it, and there is two things that, and I didn't hear part of what he had in the book on the air tonight, and that's why I wanted to call.
 
 [01:48:34] Art Bell:  
 Okay.
@@ -2888,10 +2888,10 @@ I will have Harry on again.
 Can I ask you another thing? Some time ago, you had a guest on. I forget his name, but he was arguing that he was the real life Jerry Fletcher. Do you remember who that guy's name was? And you were going to check him out.
 
 [02:54:41] Art Bell:  
-Yes, I do. I did check him out. Yeah.
+Yes, I do. I did check him out.
 
 [02:54:43] Caller 28:  
-What did you find out?
+Yeah. What did you find out?
 
 [02:54:43] Art Bell:  
 Mixed results.

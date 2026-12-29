@@ -945,7 +945,7 @@ No, it's for anybody. There's information from the Physicians Committee for Resp
 All right. What about black people were made for white? Now I don't understand that either. Black people made for white. What does that mean?
 
 [00:59:16] Bruce Friedrich:  
-Well, they actually Alice Walker wrote this introduction to a book called "The Dreaded Comparison" by a woman named Marjorie Spiegel. And what Miss Spiegel is doing in her book is she is comparing the status of African Americans in the early 19th century, well, really the 16th through 19th centuries in the United States, to the status of animals that we raise for food and for experimentation, for entertainment, et cetera.
+Well, they actually Alice Walker wrote this introduction to a book called "The Dreaded Comparison" by a woman named Marjorie Spiegel. And what Miss Spiegel is doing in her book is she is comparing the status of African Americans in the early 19th century, well, really the 16th through 19th centuries in the United States, to the status of animals that we raise for food and for experimentation, for entertainment, et cetera, today.
 
 [00:59:40] Art Bell:  
 All right. So she was not suggesting that the mixing of the races was wrong?
@@ -1279,7 +1279,7 @@ Well, they don't clog up their arteries. They suffer from 40% less cancer. They 
 But they still kick the bucket.
 
 [01:21:01] Bruce Friedrich:  
-They still kick the bucket. But according to the foremost nutritionists in the world, they certainly kick the bucket in a less violent and unpleasant reality. And again, you know, Dr. Benjamin Spock, foremost pediatrician in human history.
+They still kick the bucket. But according to the foremost nutritionists in the world, they certainly kick the bucket in a less violent and unpleasant reality. And again, you know, Dr. Benjamin Spock, foremost pediatrician in human history, with a-
 
 [01:21:15] Art Bell:  
 Bruce, what is a typical way for a veggie to kick?

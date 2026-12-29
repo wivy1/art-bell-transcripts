@@ -663,7 +663,13 @@ Right. It has to move, otherwise you become redundant and boring. So I did, and,
 I didn't want it to come to that hocus pocus. So what I did is I looked at the capabilities that a lot of people have reported. I also looked at the Indian gurus or avatars or saints, as we call them, like the Sai Baba and Paramahansa Yogananda and the different people like that, and some of the things that they were capable of doing. So to me, I think we all are on this progressive path of becoming these spiritually aware individuals, and with that kind of awareness comes certain capabilities. So I use those kind of capabilities that other people have been able to talk about, such as levitating, also, and I slowly put that into the storyline where the character, the soul traveler, slowly progresses and is capable of doing some of these things.
 
 [01:04:21] Art Bell:  
-All right, back to sleep paralysis because I've never gone past that point. Al, how do I get past that point?
+All right, back to sleep paralysis because I've never gone past that point.
+
+[01:04:26] Albert Taylor:  
+Mm-hmm.
+
+[01:04:27] Art Bell:  
+Al, how do I get past that point?
 
 [01:04:29] Albert Taylor:  
 That's the toughest hurdle that most people, because when you're at that fork in the road where you can either become so fearful that your heart starts pounding and you become more and more aware of the physical room around you that draws you back.
@@ -714,7 +720,19 @@ It's fear.
 Okay, then you really have to talk to yourself on this one and ask yourself, what are you really afraid of, and examine it because what you'll do is you'll find that you really are afraid of the unknown. You haven't identified anything. You have nothing to really be afraid of except that you don't know what's going to happen.
 
 [01:11:42] Art Bell:  
-All right. Well, being paralyzed is a very frightening, oh yeah, disorienting experience. One from which you tend to want to extricate yourself very quickly because you're not in control, and you know it's like there's something on the other side that's scary, and you want to snap back to this time, this consciousness, right,
+All right. Well, being paralyzed is a very frightening,
+
+[01:11:46] Albert Taylor:  
+Oh yeah. That's the tough part.
+
+[01:11:47] Art Bell:  
+disorienting
+
+[01:11:49] Albert Taylor:  
+Yes.
+
+[01:11:49] Art Bell:  
+experience. One from which you tend to want to extricate yourself very quickly because you're not in control, and you know it's like there's something on the other side that's scary, and you want to snap back to this time, this consciousness, right,
 
 [01:12:05] Albert Taylor:  
 Right.
@@ -945,7 +963,13 @@ Well, it is more than possible. It is something that's something that I can talk
 Okay.
 
 [01:35:36] Albert Taylor:  
-Sometimes, and through my experience, what I because I'm a researcher. You know, I'm an engineer scientist. That's what I do. I wanted to experiment with time, so I did. I had I've experienced and witnessed some of past lives that I'd never even knew existed, but I wanted to go into the future. When I did do that, I saw something in my own future that I didn't particularly care for, and some people say, "Well, time things can be changed, right? You know, time is not future is not set in stone." Well, that's true. The future is probable, but because we are going through this life guided, it is not unguided. There are certain things that are structured to happen in individuals in our individual lives because those things are structured to teach us lessons and to help us evolve.
+Sometimes, and through my experience, what I because I'm a researcher. You know, I'm an engineer scientist. That's what I do. I wanted to experiment with time, so I did. I had I've experienced and witnessed some of past lives that I'd never even knew existed, but I wanted to go into the future. When I did do that, I saw something in my own future that I didn't particularly care for, and some people say, "Well, time things can be changed, right? You know, time is not, future is not set in stone."
+
+[01:36:10] Art Bell:  
+Yeah.
+
+[01:36:10] Albert Taylor:  
+Well, that's true. The future is probable, but because we are going through this life guided, it is not unguided. There are certain things that are structured to happen in individuals in our individual lives because those things are structured to teach us lessons and to help us evolve.
 
 [01:36:30] Art Bell:  
 All right.
@@ -2054,7 +2078,16 @@ Okay. Albert, you were talking about these spirit guides not being evil, and I h
 So you see him whether you're in the paralysis or not. You see him just walking around.
 
 [02:49:42] Caller 10:  
-Yeah, and actually he doesn't walk around too much. He just stares. He just stands there and stares at me sometimes. I mean, like I'll be walking down the stairs or something, and he'll be in a corner, and it's totally unexpected. It doesn't scare me anymore. It startles me a little bit, but I mean, I don't understand what to make of it.
+Yeah, and actually he doesn't walk around too much. He just stares. He just stands there and stares at me
+
+[02:49:47] Albert Taylor:  
+Uh-huh.
+
+[02:49:47] Art Bell:  
+Mm-hmm.
+
+[02:49:48] Caller 10:  
+sometimes. I mean, like I'll be walking down the stairs or something, and he'll be in a corner, and it's totally unexpected. It doesn't scare me anymore. It startles me a little bit, but I mean, I don't understand what to make of it.
 
 [02:50:00] Art Bell:  
 Sure as hell would scare me.

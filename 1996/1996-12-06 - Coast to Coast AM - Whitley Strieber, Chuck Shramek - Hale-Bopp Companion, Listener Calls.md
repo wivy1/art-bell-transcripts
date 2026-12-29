@@ -367,7 +367,13 @@ I'm in St. Louis, Missouri. My name is Justin.
 Okay.
 
 [00:16:26] Caller 1 (Justin):  
-Well, first of all, I want to apologize for the oh wow, I had the opportunity to talk to you on the off air, actually. This is the second time I've called you. Unfortunately, Chuck's not here. I can't talk to him now. But Whitley, I have a question.
+Well, first of all, I want to apologize for the oh wow, I had the opportunity to talk to you on the-
+
+[00:16:33] Art Bell:  
+No, that's all right.
+
+[00:16:33] Caller 1 (Justin):  
+Off air, actually. This is the second time I've called you. Unfortunately, Chuck's not here. I can't talk to him now. But Whitley, I have a question.
 
 [00:16:46] Whitley Strieber:  
 Sure.

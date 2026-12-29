@@ -2541,7 +2541,7 @@ All I'm saying is that we can control who comes and goes.
 Exactly. That the word illegal keeps the difference between the conservatives and the liberals. I think, and we have to maintain that concept of law.
 
 [02:44:06] Art Bell:  
-Yes, I quite agree. I'm going to have to leave the line, though. There's something horribly wrong with your phone, sir. Yes, I did misspeak, and I didn't even bother responding to Doc Barry, who jumped on it and said, "Double hypocrisy." Now we need people who will come from Mexico and do jobs here that others will not do, and it need not - they need not be illegal. They can be legal. We can have a program that allows them in, and we can know who comes and goes. What's the matter with that concept? West of the Rockies, you're on the air. Hello. Hello there. Goodbye. Wildcard line, you're on the air. Good morning.
+Yes, I quite agree. I'm going to have to leave the line, though. There's something horribly wrong with your phone, sir. Yes, I did misspeak, and I didn't even bother responding to Doc Barry, who jumped on it and said, "Double hypocrisy." No, we need people who will come from Mexico and do jobs here that others will not do, and it need not - they need not be illegal. They can be legal. We can have a program that allows them in, and we can know who comes and goes. What's the matter with that concept? West of the Rockies, you're on the air. Hello. Hello there. Goodbye. Wildcard line, you're on the air. Good morning.
 
 [02:44:52] Caller 31 (Bill):  
 Art, this is Bill in Portland. Good morning.

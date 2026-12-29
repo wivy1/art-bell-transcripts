@@ -86,13 +86,25 @@ The reports continue, by the way.
 And no one seems to know where they come from. There was a science conference convened.
 
 [00:04:46] Art Bell:  
-Well, you know, they were talking about aircraft, but they ruled that out. No, in fact, they have come from the atmosphere. And what the hell could make something out of a clear sky that big? What gosh!
+Well, you know, they were talking about aircraft, but they ruled that out.
+
+[00:04:48] Richard C. Hoagland:  
+No. No, it's not it.
+
+[00:04:49] Art Bell:  
+In fact, they have come from the atmosphere. And what the hell could make something out of a clear sky that big? What-
 
 [00:04:57] Richard C. Hoagland:  
-Wouldn't it be maybe something like supercooling of humid layers in ways that have not happened for a long time?
+Gosh, wouldn't it be maybe something like supercooling of humid layers in ways that have not happened for a long time?
 
 [00:05:04] Art Bell:  
-Gee, Richard, it could be. And isn't supercooling a core part of a certain book I recently finished?
+Gee, Richard, it could be.
+
+[00:05:06] Richard C. Hoagland:  
+And isn't supercooling a core part of a certain book I recently finished?
+
+[00:05:11] Art Bell:  
+Um, yes, it is.
 
 [00:05:12] Richard C. Hoagland:  
 In other words, what people need to understand: we are not living in a steady state scenario. Just because this hasn't happened in historical memory doesn't mean it's not going to happen now or could happen in the future. So we need to pay attention to all these anomalies because obviously it's the anomalies that are telling you that something's wrong. You need to do something about it. Now, if it's not fossil fuels, if it's hyperdimensional physics, some people will say, "Well, hell, we can't do a damn thing about it." Wrong, paleface. There's a lot we can do about it, but we have to get the knowledge of the physics out from the black programs and out into the public domain so that mainstream science and mainstream technology can grapple with the tools that are adequate to handling a planet that basically wants to hiccup and maybe get rid of us.

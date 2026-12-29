@@ -616,7 +616,7 @@ For another couple days, and then it's back to good old California.
 Good old California.
 
 [00:40:45] Art Bell:  
-Ed, I had an emailer that really sparked my interest earlier tonight, and he suggested to me. I know that what is claimed in your bio in the beginning is absolutely true because I do have your military record. But this person said, "Look, Art-" We've got a hiss on this line. Do you hear that?
+Mm-hmm. Ed, I had an emailer that really sparked my interest earlier tonight, and he suggested to me. I know that what is claimed in your bio in the beginning is absolutely true because I do have your military record. But this person said, "Look, Art-" We've got a hiss on this line. Do you hear that?
 
 [00:41:06] Edward A. Dames:  
 Let's see. No, I don't.
@@ -1030,7 +1030,13 @@ All right.
 Okay. Anyway, in everything I'm going to say tonight, I just want your listeners to remember that we're talking about a trained ability here. In order to fight any war, you have to train to fight, and that includes a psy war. Without training, it doesn't work.
 
 [01:01:34] Art Bell:  
-Right. Well, the military, our military, at our government would never do anything without training. I mean, that's like basic to anything they do. Any program they have has lots of training exercises involved in it. So that doesn't surprise me a bit.
+Right. Well, the military, our military, Ed, our government
+
+[01:01:37] Edward A. Dames:  
+I know.
+
+[01:01:37] Art Bell:  
+would never do anything without training. I mean, that's like basic to anything they do. Any program they have has lots of training exercises involved in it. So that doesn't surprise me a bit.
 
 [01:01:50] Edward A. Dames:  
 Correct. And, but anyway, in the future, I anticipate that more and more countries, in fact, quite soon, will be jumping on this psy war bandwagon. The Indian press, I've noticed in the last six months, has already stated that their government has an operating RV group that's had some successes against Pakistan, and that the group is modeled against the U.S. unit.
@@ -1474,7 +1480,13 @@ How do you feel about the use of children by the Chinese?
 I don't see any moral or ethical problem with teaching a child remote viewing or remote influencing. I just have the moral and the ethical problems of using them for war fighting.
 
 [01:32:09] Art Bell:  
-Well, like remote interference, like somebody's pacemaker suddenly starting to go on the fritz.
+Well, like remote interference,
+
+[01:32:11] Edward A. Dames:  
+Absolutely.
+
+[01:32:11] Art Bell:  
+Like somebody's pacemaker suddenly starting to go on the fritz.
 
 [01:32:16] Edward A. Dames:  
 Correct.
@@ -1855,7 +1867,13 @@ Yeah, caves would work, and any subway systems would work, things like that. But
 Where in North America is this belt?
 
 [01:51:38] Edward A. Dames:  
-The belt's probably it's a little bit north of I'd say the border between North and South Dakota, North all the way up through into Central Alberta, Saskatchewan, that belt there across the British Isles into Europe, and partially Scandinavian in Europe. Wherever crop circles have been laid down, it turns out that the circles have no meaning. It's the place that has a meaning. Something out there is saying here these are survivable spots.
+The belt's probably it's a little bit north of I'd say the border between North and South Dakota, North all the way up through into Central Alberta, Saskatchewan, that belt there across the British Isles into Europe, and partially Scandinavian in Europe. Wherever crop circles have been laid down, it turns out that the circles have no meaning. It's the place that has a meaning. Something out there is saying,
+
+[01:52:09] Art Bell:  
+That's interesting.
+
+[01:52:09] Edward A. Dames:  
+"Here, these are survivable spots."
 
 [01:52:11] Art Bell:  
 That's really interesting.
@@ -2104,7 +2122,7 @@ Am I?
 Yes, Ed. Are you?
 
 [02:01:10] Edward A. Dames:  
-I'm not because I have other things to do, but I'm saying that that's what we would do. That's how we would handle that.
+No, I'm not because I have other things to do, but I'm saying that that's what we would do. That's how we would handle that.
 
 [02:01:17] Art Bell:  
 All right. Well, somebody else out there with the talent listening this morning, this man has just given permission for his computer to be destroyed, and so get him, guys. All right.

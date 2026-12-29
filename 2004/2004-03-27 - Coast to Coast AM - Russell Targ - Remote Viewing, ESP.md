@@ -167,7 +167,19 @@ Well, I'm not sure that it shut down, but all of these things that we're getting
 I can't wait.
 
 [00:29:59] Art Bell:  
-I'm looking forward to it. It's called The Day After Tomorrow. Yep. Have a great night, sir, and take care. Yes, a hurricane developing where one ought not be. Well, that simply means that conditions that will breed hurricanes, conditions normally confined to somewhere off the coast of Africa, have to some degree shifted, and there are now conditions present in a place where they were not previously present over a great deal of ocean. Now, how could that have happened? Well, quite obviously, the change is underway. East of the Rockies, you're on the air. Good evening, morning, actually, I guess back there. Hi.
+I'm looking forward to it. It's called The Day After Tomorrow.
+
+[00:30:02] Caller 2 (Matt):  
+Yep.
+
+[00:30:03] Art Bell:  
+Have a good-
+
+[00:30:03] Caller 2 (Matt):  
+All right, Art. Thanks.
+
+[00:30:04] Art Bell:  
+Have a- have a great night, sir, and take care. Yes, a hurricane developing where one ought not be. Well, that simply means that conditions that will breed hurricanes, conditions normally confined to somewhere off the coast of Africa, have to some degree shifted, and there are now conditions present in a place where they were not previously present over a great deal of ocean. Now, how could that have happened? Well, quite obviously, the change is underway. East of the Rockies, you're on the air. Good evening, morning, actually, I guess back there. Hi.
 
 [00:30:41] Caller 3 (Ken):  
 Morning, Art. How you doing?

@@ -50,7 +50,13 @@ Only for Northern California. There were others already in Southern California.
 I see. Were they admitted to earthquakes before we did? I don't know why, because you pointed out what anniversary is this now?
 
 [00:08:40] Jim Berkland:  
-That's the 94th of the San Francisco. Yeah. Yep. April 18th. And they've been trying to downgrade that earthquake. It's just incredible how, in recent years, scientists have played around with the old seismograms and said, well, it was probably only a 7.8 or a 7.7, not much bigger than the Landers quake or the quake that shook you up here last year, they why are they trying to rewrite history? I think it was more in keeping with the low death toll of 452, which you see in all the old almanacs. They try to keep the death toll below 500 because that was about the most ever killed in a single tornado, and there was some bad politics. They have the biggest death in a natural disaster. How many do you think died in that quake? Easily 5,000, probably more than 10,000. And I said this back in '79 and '80, and it was pooh-poohed. I couldn't publish it, and I was getting very little support on it. But I had the evidence. I had five eyewitnesses that I tape recorded. I went to all the old newspapers that I could get my hands on, and early on, the numbers were 5,000 to 10,000, and suddenly, the feds came in with their experts, and they said there's been much exaggeration of the deaths, and they all had their acts together. The true total is 277, or 315, or 452, or 498. It was always found to be very precise. Well, again,
+That's the 94th.
+
+[00:08:41] Art Bell:  
+Of the San Francisco-
+
+[00:08:42] Jim Berkland:  
+Yeah. Yep. April 18th. And they've been trying to downgrade that earthquake. It's just incredible how, in recent years, scientists have played around with the old seismograms and said, well, it was probably only a 7.8 or a 7.7, not much bigger than the Landers quake or the quake that shook you up here last year, they why are they trying to rewrite history? I think it was more in keeping with the low death toll of 452, which you see in all the old almanacs. They try to keep the death toll below 500 because that was about the most ever killed in a single tornado, and there was some bad politics. They have the biggest death in a natural disaster. How many do you think died in that quake? Easily 5,000, probably more than 10,000. And I said this back in '79 and '80, and it was pooh-poohed. I couldn't publish it, and I was getting very little support on it. But I had the evidence. I had five eyewitnesses that I tape recorded. I went to all the old newspapers that I could get my hands on, and early on, the numbers were 5,000 to 10,000, and suddenly, the feds came in with their experts, and they said there's been much exaggeration of the deaths, and they all had their acts together. The true total is 277, or 315, or 452, or 498. It was always found to be very precise. Well, again,
 
 [00:10:00] Art Bell:  
 Jim, why are they trying to rewrite history? What's the point?
@@ -116,7 +122,13 @@ Well, it would be better off than it was then. The streets are wider. The constr
 But there's a lot more people.
 
 [00:12:19] Jim Berkland:  
-Well, yeah, not that many more. There were actually 450,000 people, according to the post office, in 1906 in San Francisco, twice the size of Los Angeles. Yeah. It was a political, social, military center of the West Coast, which is one of the reasons they wanted to restore confidence in the rebuilding. It was.
+Well, yeah, not that many more. There were actually 450,000 people, according to the post office, in 1906 in San Francisco, twice the size of Los Angeles.
+
+[00:12:30] Art Bell:  
+Yeah.
+
+[00:12:30] Jim Berkland:  
+It was a political, social, military center of the West Coast, which is one of the reasons they wanted to restore confidence in the rebuilding. It was.
 
 [00:12:39] Art Bell:  
 How many are there now?
@@ -530,7 +542,13 @@ Yeah, yeah, it's a water tornado. Sure, water spout.
 Mm-hmm.
 
 [00:46:04] Art Bell:  
-Absolutely. So I don't know. We're we live in strange times. Very skeptical. I well, see, I am skeptical. For example, this is totally far afield, but we deal with all of these UFO reports that we get. Yep. And they always say it's a meteor. And I'm always wondering. Well, if you're going to say it's a meteor, show me the damn thing. Then I'll believe it's a meteor. Otherwise, it's an unidentified reentering object that sometimes hovers, which meteors have very difficult time doing.
+Absolutely. So I don't know. We're we live in strange times. Very skeptical. I well, see, I am skeptical. For example, this is totally far afield, but we deal with all of these UFO reports that we get.
+
+[00:46:18] Jim Berkland:  
+Yep.
+
+[00:46:18] Art Bell:  
+And they always say it's a meteor. And I'm always wondering. Well, if you're going to say it's a meteor, show me the damn thing. Then I'll believe it's a meteor. Otherwise, it's an unidentified reentering object that sometimes hovers, which meteors have very difficult time doing.
 
 [00:46:37] Jim Berkland:  
 Yeah.
@@ -1265,7 +1283,13 @@ Yeah. I think that there's no doubt that something is amiss. I mean, I've been w
 Well, I'm not look. I'm not I have not bought into the global warming man's hand part of it completely, and my audience know that I haven't. What I have bought into, is that the change is already upon us, and I don't know if it's man's hand, God's hand, or simply a cycle coming upon us that has been here before. I have no idea. All I know is it's real, and finally the scientists are admitting that.
 
 [02:38:39] John Hogue:  
-Well, you know, there in the idea of it being a natural occurrence, we've actually had, according to core samples of the sediment for the floor of the sea, as well as ice glaciers, have shown that weather has been more like Wall Street in the past. I mean, past prior to the previous ice age. Yeah. We are actually more predisposed to having very extreme changes in weather, as according to the records of previous periods of hundreds of thousands of years ago. We've been for the last 12,000 years in a pretty soft, basic, quiet period in human climate climatological history. Now, add to that of the billions of tons of carbon dioxide and yes, other things that we're putting into the atmosphere. Add to that the fact we've never had 6 billion plus people and adding a new billion every 11 years.
+Well, you know, there in the idea of it being a natural occurrence, we've actually had, according to core samples of the sediment for the floor of the sea, as well as ice glaciers, have shown that weather has been more like Wall Street in the past. I mean, past prior to the previous ice age.
+
+[02:38:58] Art Bell:  
+Yeah.
+
+[02:38:58] John Hogue:  
+We are actually more predisposed to having very extreme changes in weather, as according to the records of previous periods of hundreds of thousands of years ago. We've been for the last 12,000 years in a pretty soft, basic, quiet period in human climate climatological history. Now, add to that of the billions of tons of carbon dioxide and yes, other things that we're putting into the atmosphere. Add to that the fact we've never had 6 billion plus people and adding a new billion every 11 years.
 
 [02:39:38] Art Bell:  
 I know.
@@ -1451,7 +1475,13 @@ How you doing? This is Dave from San Jose, and I promise I don't have a song.
 Thank you.
 
 [03:05:25] Caller 3 (Dave):  
-Okay. Hey, John, you're a really great guest. Art was mentioning before about NASA turning to the Indians. I'm looking at the article right now that ran in the Chicago Sun-Times. There you are. And the byline of it was: After years of skepticism, NASA and other government agencies are adopting American Indian wisdom as a perspective to be taken seriously. It's the most- one of the most amazing articles I've ever seen because you have possibly the highest technological organization maybe on the planet now going back to native traditions to find out what is happening on this earth. It's the most amazing article. If I have a chance, I'll fax it to you when I'll jump on John's website and-
+Okay. Hey, John, you're a really great guest. Art was mentioning before about NASA turning to the Indians. I'm looking at the article right now that ran in the Chicago Sun-Times.
+
+[03:05:37] Art Bell:  
+There you are.
+
+[03:05:37] Caller 3 (Dave):  
+And the byline of it was: After years of skepticism, NASA and other government agencies are adopting American Indian wisdom as a perspective to be taken seriously. It's the most- one of the most amazing articles I've ever seen because you have possibly the highest technological organization maybe on the planet now going back to native traditions to find out what is happening on this earth. It's the most amazing article. If I have a chance, I'll fax it to you when I'll jump on John's website and-
 
 [03:06:12] Art Bell:  
 I agree. It is an amazing article, and it's an amazing thing that's happening.

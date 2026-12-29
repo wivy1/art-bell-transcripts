@@ -487,6 +487,10 @@ No.
 [00:40:26] Art Bell:  
 Uh huh.
 
+[00:40:26] Caller 7:  
+No.
+
+[00:40:27] Art Bell:  
 I think I'd be asking. I think I'd be asking. Am I alive? Is this Earth?
 
 [00:40:32] Caller 7:  
@@ -2791,7 +2795,7 @@ Oh no! My cat will jump up and run around and start meowing again.
 You know, it must have taken somebody a zillion years to put all those cat meows together into a semi-tuneful presentation.
 
 [02:32:13] Caller 38:  
-Oh, that was cute!
+Oh, that was cute! It was really cute!
 
 [02:32:15] Art Bell:  
 Incredible! I mean, that-that's really hard.
@@ -3357,7 +3361,13 @@ Thank you.
 Hey, I come from Texas, and I'm staying in Eugene, Oregon, right now with some friends of mine.
 
 [02:52:24] Art Bell:  
-Hearing us on KPNW. On KPNW. That's right.
+Hearing us on KPNW.
+
+[02:52:26] Caller 47:  
+On KPNW?
+
+[02:52:28] Art Bell:  
+That's right.
 
 [02:52:29] Caller 47:  
 I've caught you on some station in Texas. I work on a ranch out there.

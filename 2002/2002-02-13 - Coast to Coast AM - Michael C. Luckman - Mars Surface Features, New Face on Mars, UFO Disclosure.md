@@ -620,7 +620,13 @@ Yeah, but why? Why would the FBI want to get revenge on you for something? Some 
 Yeah.
 
 [00:37:42] Art Bell:  
-Yeah. Did to you? Why would the FBI be on his side coming after you?
+Yeah. Did to you? Why would the FBI
+
+[00:37:45] Caller 8:  
+Well, it's-
+
+[00:37:45] Art Bell:  
+be on his side coming after you?
 
 [00:37:47] Caller 8:  
 Oh, because the letter I wrote, I sent it out to all his colleagues. It was probably imprudent of me to do it, but
@@ -1520,8 +1526,8 @@ Yes.
 [01:35:12] Michael C. Luckman:  
 NASA put out something like a 375-page report on it, and they had absolutely no explanation for how the instrumentation and several different factors on the instruments had changed, and that wasn't done by us. So how did that occur? And it happened in the same at the same point at which there was a swarm of these what Sereda believes is two-mile-across circular objects.
 
-[01:35:42] Art Bell:  
-That's right. Yes. So you think that I mean, what speculate for me? Do you think that we were in the process of, in your opinion, discovering something that they did not wish for us to discover?
+[01:35:41] Art Bell:  
+Yes. That's right. Yes. So you think that- I mean, what- speculate for me. Do you think that we were in the process of, in your opinion, discovering something that they did not wish for us to discover?
 
 [01:35:58] Michael C. Luckman:  
 That who didn't wish the aliens or
@@ -2306,13 +2312,22 @@ I'm saying that's a possibility.
 Yeah.
 
 [02:18:58] Art Bell:  
-I'm saying that's got to be considered along with the warm fuzzy. Here we are. Now you're going to be a planet of one. You will war no more. Here's some wonderful technology for you. We are your friends. Prepare to join the galactic empire. That's one possibility, but there's another possibility. The one I describe. East of the Rockies, you're on the air with Michael C. Luckman. Hello. Hello. Going once.
+I'm saying that's got to be considered along with the warm fuzzy. Here we are. Now you're going to be a planet of one. You will war no more. Here's some wonderful technology for you. We are your friends. Prepare to join the galactic empire. That's one possibility, but there's another possibility. The one I describe. East of the Rockies, you're on the air with Michael C. Luckman. Hello. Hello.
+
+[02:19:23] Caller 12:  
+Yes.
+
+[02:19:23] Art Bell:  
+Going once.
 
 [02:19:24] Caller 12:  
 Yes.
 
 [02:19:24] Art Bell:  
 Yes. Proceed, sir.
+
+[02:19:25] Caller 12:  
+Yes, uh-
 
 [02:19:28] Caller 12:  
 Pleasant good morning from Oklahoma.

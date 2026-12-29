@@ -438,7 +438,13 @@ My name is Axel. I'm calling from Reno, Nevada.
 Axel.
 
 [00:39:08] Caller 7 (Axel):  
-Yes. Normally, I listen to you on 780 KOH Radio, but tonight I'm listening to you on the XM Satellite Radio.
+Yes.
+
+[00:39:08] Art Bell:  
+What a name.
+
+[00:39:08] Caller 7 (Axel):  
+Normally, I listen to you on 780 KOH Radio, but tonight I'm listening to you on the XM Satellite Radio.
 
 [00:39:15] Art Bell:  
 Okay.

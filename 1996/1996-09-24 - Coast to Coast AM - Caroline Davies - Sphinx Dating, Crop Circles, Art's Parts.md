@@ -188,7 +188,13 @@ And a couple ships have come up from Down Island, and they're just covered with 
 What are the scientists saying now about what is forecast?
 
 [00:28:27] Caller 4 (Steve):  
-Well, you know, there's not really too much they can for you know foresee. There's a lot of people that are still on the island, and a lot have left. So I say it's about 50% evacuated. But you know, what can you tell with a volcano? You know, it can go off at any time, or it can. It's you know, that's right. Things.
+Well, you know, there's not really too much they can for you know foresee. There's a lot of people that are still on the island, and a lot have left. So I say it's about 50% evacuated. But you know, what can you tell with a volcano? You know, it can go off at any time, or it can't. It's, you know,
+
+[00:28:45] Art Bell:  
+That's right.
+
+[00:28:45] Caller 4 (Steve):  
+One of those things.
 
 [00:28:46] Art Bell:  
 That's right. But they do listen and try to make forecasts about whether there's going to be a major eruption or not.
@@ -2924,7 +2930,19 @@ I'd like to say I view the pyramids in a very negative light.
 That's interesting.
 
 [02:37:05] Caller 39 (Matteo):  
-It's only because I know that in building pyramids, both in Mayan culture here and on the in the Western Hemisphere and in Egypt as well, it took many thousands of slaves to build these things. Maybe. Yeah. I agree with that. What do you think about that?
+It's only because I know that in building pyramids, both in Mayan culture here and on the in the Western Hemisphere and in Egypt as well, it took many thousands of slaves to build these things.
+
+[02:37:18] Art Bell:  
+Maybe.
+
+[02:37:18] Caller 39 (Matteo):  
+I just-
+
+[02:37:19] Caroline Davies:  
+Yeah, I agree with that.
+
+[02:37:19] Caller 39 (Matteo):  
+What do you think about that?
 
 [02:37:21] Caroline Davies:  
 I think, like Art, maybe, but I actually tend to think that it was beyond using thousands and millions of slaves.

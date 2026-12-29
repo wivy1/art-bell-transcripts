@@ -328,10 +328,10 @@ Okay, but other than that, I'm kind of tired hearing about the Freemen.
 Oh yes.
 
 [00:31:53] Caller 4:  
-And what about the alien hotline? I haven't heard that. Yeah,
+And what about the alien hotline? I haven't heard that.
 
 [00:32:00] Art Bell:  
-I haven't done one of those in a long, long time. Have I?
+Yeah, I haven't done one of those in a long, long time. Have I?
 
 [00:32:03] Caller 4:  
 No, you haven't. So bring that back. Thank you.
@@ -2583,10 +2583,10 @@ I mean, it's become a very almost sickening world. To I mean, you live. It used 
 That's right.
 
 [02:03:34] Caller 34 (Chris, The Crow):  
-People wouldn't if they said hello. They, I mean, they wouldn't mug you afterwards. And I've been. I mean, I've been beat up and slashed. All right.
+People wouldn't if they said hello. They, I mean, they wouldn't mug you afterwards. And I've been. I mean, I've been beat up and slashed.
 
 [02:03:44] Art Bell:  
-Yes. What happens to you if you receive a serious wound?
+What- All right, yes. What happens to you if you receive a serious wound?
 
 [02:03:50] Caller 34 (Chris, The Crow):  
 Actually, it heals the normal way. It takes about as long as it would take for a human.

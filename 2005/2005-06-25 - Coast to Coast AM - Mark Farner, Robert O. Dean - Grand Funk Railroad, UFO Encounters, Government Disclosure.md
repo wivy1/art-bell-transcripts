@@ -176,7 +176,13 @@ Exactly.
 And I don't know how important. I mean today, there's records that, you know, they talk about killing, they talk about murder, they talk about killing police and incredible stuff like that. How important is the message in music then and now?
 
 [00:11:33] Mark Farner:  
-Well, it's critical. It will remain to be critical because these words that you and I say, brother, are very critical. If the truth is contained in what we say, it's critical that people get it. If lies are contained in what we say, it's going to be critical on them. You know, we're teaching our kids. We're trying to teach our kids how to be real in a make-believe world. Really, it's all under the illusion of the value of money. But it's val- You know, money is valued more than life itself.
+Well, it's critical. It will remain to be critical because these words that you and I say, brother, are very critical. If the truth is contained in what we say, it's critical that people get it. If lies are contained in what we say, it's going to be critical on them.
+
+[00:11:49] Art Bell:  
+Yeah.
+
+[00:11:49] Mark Farner:  
+You know, we're teaching our kids. We're trying to teach our kids how to be real in a make-believe world. Really, it's all under the illusion of the value of money. But it's val- You know, money is valued more than life itself.
 
 [00:12:03] Art Bell:  
 You know, during the Vietnam years, we had anti-Vietnam music, a lot of it. And eventually, Vietnam got up and went away.
@@ -2000,7 +2006,13 @@ But look, Art, we are in the middle of a war, and Congress did not declare war.
 Well, we haven't done that in quite a while.
 
 [01:55:52] Robert O. Dean:  
-Well, yeah, I was in Korea for God's sake, and that was undeclared.
+Well, yeah, I was in Korea for God's sake.
+
+[01:55:54] Art Bell:  
+Uh-huh.
+
+[01:55:55] Robert O. Dean:  
+And that was undeclared.
 
 [01:55:56] Art Bell:  
 That's right. That's what I'm pointing at.
@@ -2314,8 +2326,8 @@ And you think the Vatican's aware of it as well?
 [02:10:41] Robert O. Dean:  
 Oh, the Vatican is well aware. I'm sure of it.
 
-[02:10:44] Art Bell:  
-If some event like this were on the way, you no doubt have the opinion we would not be told. Correct?
+[02:10:43] Art Bell:  
+Uh-huh. If some event like this were on the way, you no doubt have the opinion we would not be told. Correct?
 
 [02:10:51] Robert O. Dean:  
 Oh no, you're not going to tell you, Art.
@@ -2336,7 +2348,13 @@ I don't know what their emergency plans would be, Art.
 Once again, here's Robert Dean. Robert, you're back on the air. Is there anything that we have not covered tonight that you particularly wanted to get on the air?
 
 [02:11:36] Robert O. Dean:  
-Well, Art, we were talking about what's happened to the Constitution and how we've allowed this country to turn into a national security state, and that bothers the hell out of me because in all the years I served in the military, I, you know, I swore to defend with my life the Constitution, and I see that it's been cut and it torn apart in little bits and pieces over the years, and it really ticks me off a lot. Now I don't know what to do about it, except to try to get the American people to start waking up and paying attention. But their constitutional system of government, Art, is being taken from them a little bit at a time. It's like the frog in the hot water pot, you know, on the fire.
+Well, Art, we were talking about what's happened to the Constitution and how we've allowed this country to turn into a national security state.
+
+[02:11:43] Art Bell:  
+Mm-hmm.
+
+[02:11:43] Robert O. Dean:  
+And that bothers the hell out of me because in all the years I served in the military, I, you know, I swore to defend with my life the Constitution, and I see that it's been cut and it torn apart in little bits and pieces over the years, and it really ticks me off a lot. Now I don't know what to do about it, except to try to get the American people to start waking up and paying attention. But their constitutional system of government, Art, is being taken from them a little bit at a time. It's like the frog in the hot water pot, you know, on the fire.
 
 [02:12:19] Art Bell:  
 Yes.

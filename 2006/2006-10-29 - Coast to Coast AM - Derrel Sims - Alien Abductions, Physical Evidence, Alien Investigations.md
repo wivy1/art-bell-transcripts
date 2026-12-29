@@ -496,7 +496,13 @@ My response to everyone that writes me on the UFO phenomena, in a case in point,
 You've been at this 38 years, including this latest Pennsylvania case. What is the best physical evidence that you've found, collected, or even seen?
 
 [01:22:39] Derrel Sims:  
-The best physical evidence that I've enjoyed, and is some of the physical evidence we find on the abductees, or in this case, in the Pennsylvania case, we actually found in their home. Oh. They actually had a print of a large hand, which I put on. It's on your website, as a matter of fact, and under my presentation there tonight, it shows a whole series of handprints on the wall there, and we actually removed the sheetrock because it had a suet material, oily-like material to the huge handprint. Now, I have very large hands, and those fingers are about nearly 4 inches longer than mine.
+The best physical evidence that I've enjoyed, and is some of the physical evidence we find on the abductees, or in this case, in the Pennsylvania case, we actually found in their home.
+
+[01:22:54] Art Bell:  
+Oh.
+
+[01:22:54] Derrel Sims:  
+They actually had a print of a large hand, which I put on. It's on your website, as a matter of fact, and under my presentation there tonight, it shows a whole series of handprints on the wall there, and we actually removed the sheetrock because it had a suet material, oily-like material to the huge handprint. Now, I have very large hands, and those fingers are about nearly 4 inches longer than mine.
 
 [01:23:27] Art Bell:  
 Yeah, I'm looking at it right now. You say 4 inches larger than yours.
@@ -511,13 +517,31 @@ Yeah, it's very hard in this photograph that you've supplied, and I'm looking at
 Look at the if you can go to the. I'm going to pull that up myself here, but if you can,
 
 [01:24:22] Art Bell:  
-Okay, you - all right. You've got a - oh, I see. All right.
+Okay, you - all right. You've got a -
+
+[01:24:24] Derrel Sims:  
+Yes, sir.
+
+[01:24:24] Art Bell:  
+Oh, I see.
+
+[01:24:25] Derrel Sims:  
+Yes, sir.
+
+[01:24:25] Art Bell:  
+All right.
 
 [01:24:26] Derrel Sims:  
 Just pan down.
 
 [01:24:26] Art Bell:  
-You've got a ruler there. Yeah, you've got a ruler there.
+You've got a ruler there.
+
+[01:24:27] Derrel Sims:  
+Yes.
+
+[01:24:28] Art Bell:  
+Yeah, you've got a ruler there.
 
 [01:24:29] Derrel Sims:  
 Yes, sir.

@@ -286,7 +286,7 @@ I mean, if you come face to face with an entity in the forest, a creature, an al
 What my angle is, I'm wondering if they weren't entities themselves that were planted on the base and went out.
 
 [00:34:58] Art Bell:  
-Why do you imagine that? I mean, isn't doesn't that take a gigantic leap?
+Why do you imagine that? I mean, you- isn't- doesn't that take a gigantic leap?
 
 [00:35:02] Caller 3:  
 No,
@@ -1285,13 +1285,25 @@ You won't say.
 But I must be killed.
 
 [01:08:12] Art Bell:  
-Yeah, I got that.
+Yeah, I got that part.
 
 [01:08:12] Caller 9:  
-If I tell somebody to kill me, they must know right away. Some of them do. They don't have the guts to do it.
+I cannot tell somebody to kill me. They must know right away. Some of them do. They don't have the guts to do it.
 
 [01:08:17] Art Bell:  
-You mean a lot of people? When they look in your eyes or look at you, they know. They know right away who you are. What gives it away? Is it your eyes?
+You mean a lot of people, when they look in your eyes or look at you, they know.
+
+[01:08:20] Caller 9:  
+Oh, they know.
+
+[01:08:20] Art Bell:  
+They know right away who you are.
+
+[01:08:21] Caller 9:  
+They know right away.
+
+[01:08:22] Art Bell:  
+What gives it away? Is it your eyes?
 
 [01:08:25] Caller 9:  
 It's an aura I give off.

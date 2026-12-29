@@ -521,10 +521,10 @@ And so, you know, you couldn't have seen a depression from that distance. But we
 Brother.
 
 [00:23:58] Mike Rogers:  
-So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were at a high point.
+So we just shone the light around for a while, still being very cautious, very timid, frightened, completely mentally overwrought. Just you know, emotions were, were at a high point.
 
-[00:24:17] Art Bell:  
-You were probably in a state of shock.
+[00:24:16] Art Bell:  
+You were probab- you were probably in a state of shock.
 
 [00:24:19] Mike Rogers:  
 Oh, yeah. I'm sure that, that we were. I mean, I know what shock has been explained to me like, and I was definitely in a state of shock. And the other guys later on explained their feelings of it similarly.
@@ -630,7 +630,7 @@ And Lieutenant Frank Watters, also composite?
 Exactly.
 
 [00:29:42] Art Bell:  
-All right.
+Mm-hmm. All right.
 
 [00:29:42] Mike Rogers:  
 See, there were a lot more law authorities altogether involved, and to get all those people and their real names and their, you know, there was composite characters.

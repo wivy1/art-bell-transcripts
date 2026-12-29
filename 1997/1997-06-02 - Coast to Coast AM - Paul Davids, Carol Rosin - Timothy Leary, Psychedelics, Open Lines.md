@@ -1070,16 +1070,28 @@ Right, right. I've got one other question for you, if you don't mind.
 Not at all.
 
 [01:34:14] Art Bell:  
-I know some people who were close to Tim at the end too, because I was trying desperately to get an interview, and he had a bottle of a substance near his bed, which he was using on a pretty regular basis. You know about that?
+I know some people who were close to Tim at the end too, because I was trying desperately to get an interview, and he had a bottle of a substance near his bed, which he was using on a pretty regular basis.
+
+[01:34:29] Carol Rosin:  
+Mm-hmm.
+
+[01:34:29] Art Bell:  
+Do you know about that?
 
 [01:34:30] Carol Rosin:  
-Of the nitrogen oxide you're talking about.
+Of the nitrogen oxide you're talking about?
 
 [01:34:33] Art Bell:  
-That's right. Yes, nitrogen oxide. Nitrous oxide. Yes,
+That's right.
+
+[01:34:34] Carol Rosin:  
+Yes, nitrous oxide.
+
+[01:34:34] Art Bell:  
+Nitrogen oxide. Nitrous oxide, yes.
 
 [01:34:36] Carol Rosin:  
-The big balloons, nitrous oxide.
+Yes, the big balloons, nitrous oxide.
 
 [01:34:38] Art Bell:  
 So you did know about that.
@@ -1528,19 +1540,37 @@ I'll tell you why.
 I'd like to know your opinion of why you're against it.
 
 [02:10:48] Caller 10 (Carol):  
-Well, my opinion is they kill a lot of innocent people, and all the facts are not in. I believe that there's more to the story in the court than is getting out on the news. That's why. That's why I'm against it right now. Shut up. I might change my mind if I hear more evidence.
+Well, my opinion is they kill a lot of innocent people, and all the facts are not in. I believe that there's more to the story in the court than is getting out on the news. That's why. That's why I'm against it right now. Shut up. I might change my mind if I hear more evidence. I think he's hiding-
 
 [02:11:08] Caller 9 (George):  
-I think you change your mind about something you're against. I am. How can you do that?
+How can you change your mind about something you're against?
+
+[02:11:11] Caller 10 (Carol):  
+I am against it.
+
+[02:11:11] Caller 9 (George):  
+How can you do that?
 
 [02:11:13] Art Bell:  
 You know what?
 
 [02:11:14] Caller 9 (George):  
-Do you afford?
+Either you're for it or-
 
 [02:11:14] Art Bell:  
-You what? I absolutely agree with you, caller. I'm dumping him off. You can't change. In other words, either you're for the death penalty or against it. So I didn't like where he was coming from at all. We'll try it again here. Let's see. Do we have an anti-death penalty person here?
+You know what? I absolutely agree with you, caller. I'm dumping him off. You can't change your mind.
+
+[02:11:20] Caller 10 (Carol):  
+Right.
+
+[02:11:20] Art Bell:  
+In other words, either you're for the death penalty or against it. So-
+
+[02:11:24] Caller 10 (Carol):  
+Right.
+
+[02:11:24] Art Bell:  
+I didn't like where he was coming from at all. We'll try it again here. Let's see. Do we have an anti-death penalty person here?
 
 [02:11:30] Caller 11 (Karen):  
 Ah, you sure do.
@@ -2466,7 +2496,13 @@ How's the clarity of the picture you're getting?
 That's another thing. It is really good. I've looked at a lot of pictures on the internet. I've downloaded them. I printed them up, and it's incredible.
 
 [02:59:32] Art Bell:  
-It is, isn't it? It's the most amazingly clear thing I've ever seen in my whole life, and it all sits here running for the entire period of the show. I think we had twice when the program shut down due to server death.
+It is, isn't it?
+
+[02:59:33] Caller 23 (Marty):  
+Yep.
+
+[02:59:33] Art Bell:  
+It's the most amazingly clear thing I've ever seen in my whole life, and it all sits here running for the entire period of the show. I think we had twice when the program shut down due to server death.
 
 [02:59:47] Caller 23 (Marty):  
 Yeah, I think I noticed both of them.

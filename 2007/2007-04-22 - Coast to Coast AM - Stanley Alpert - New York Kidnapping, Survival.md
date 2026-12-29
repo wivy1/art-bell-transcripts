@@ -38,7 +38,19 @@ Hello.
 Hi. Turn your radio off, please. That's number one.
 
 [00:15:01] Caller 2:  
-Yes, I'm doing that right now. Oh, all right. Yes. What I this is really important. I think that if they taught the students at the schools to attack rather than run, I really believe that they would stop this.
+Yes, I'm doing that right now.
+
+[00:15:03] Art Bell:  
+Okay.
+
+[00:15:04] Caller 2:  
+Oh, Art?
+
+[00:15:05] Art Bell:  
+Yes.
+
+[00:15:05] Caller 2:  
+What I- this is really important. I think that if they taught the students at the schools to attack rather than run, I really believe that they would stop this.
 
 [00:15:20] Art Bell:  
 No, you're certainly right. If you know, if they could really do that, but my dear, when you're looking down a couple of gun barrels spitting bullets per second out, that's easier said than actually done.
@@ -1216,7 +1228,13 @@ So they end up coming over to my apartment to see if you know maybe somebody's b
 Wow!
 
 [01:51:12] Stanley Alpert:  
-And you know, some of my friends are prosecutors, so it doesn't take them too much time to put this together. Their buddy's been missing since at least seven in the morning. He hasn't shown up. Nobody's you know he hasn't called. He doesn't show up for his birthday. There's been unusual activity on his cash machine card. Got it. Friends were pretty sure I was dead.
+And you know, some of my friends are prosecutors, so it doesn't take them too much time to put this together. Their buddy's been missing since at least seven in the morning. He hasn't shown up. Nobody's you know he hasn't called. He doesn't show up for his birthday. There's been unusual activity on his cash machine card.
+
+[01:51:27] Art Bell:  
+Got it.
+
+[01:51:27] Stanley Alpert:  
+My friends were pretty sure I was dead.
 
 [01:51:29] Art Bell:  
 Yeah. Yeah. So the decision really was made for you. I mean, the FBI was already there. It was already in motion.

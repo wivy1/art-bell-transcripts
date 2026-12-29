@@ -824,10 +824,10 @@ It's obviously going to vary from country to country and industry to industry. B
 Oh.
 
 [01:27:39] Edward Yourdon:  
-Generally speaking, Latin America and Africa are sound asleep. And generally speaking, Asia is very preoccupied with its immediate problems. You know, when the riots broke out in Jakarta a couple of months ago, I don't think that they were busy working on their year 2000 projects at the time. So, oh, and those are the obvious places. There is a statistic from the fellow in charge of Year 2000 at the United Nations that over half of the member nations of the UN have no national Year 2000 initiative.
+Generally speaking, Latin America and Africa are sound asleep. And generally speaking, Asia is very preoccupied with its immediate problems. You know, when the riots broke out in Jakarta a couple of months ago, I don't think that they were busy working on their year 2000 projects at the time. So, oh, and those are the obvious places. There is a statistic from the fellow in charge of Year 2000 at the United Nations that over half of the member nations of the UN have no national Year 2000 initiative. Nobody in charge.
 
-[01:28:16] Art Bell:  
-Nobody in charge. Wow.
+[01:28:18] Art Bell:  
+Wow.
 
 [01:28:18] Edward Yourdon:  
 Now the third world countries are an interesting combination of good news and bad news. The good news is that most of the computers are concentrated in the hands of government. The government runs the phone company and the airlines and the banks and so on. So at least you know where all the computers are, as compared to the U.S., where it's everywhere. We don't even know where half the computers are. The bad news, unfortunately, is the governments generally are you know bureaucratic and slow and don't have enough money and so on. The good news is that the third world countries don't have as many computers as we do, but the bad news is that it's all older computers, much more vulnerable to year 2000 problems. If we just go down the list, I think we're going to have some serious disruptions in the case of raw materials that a lot of our manufacturing companies depend on
@@ -1076,10 +1076,10 @@ All right.
 About the Federal Reserve. It says the Federal Reserve is planning to have extra cash on hand in case Americans want more cash in their pocket.
 
 [01:48:24] Art Bell:  
-Yes.
+Yes. Oh, yes.
 
 [01:48:24] Caller 1 (Rolando):  
-Oh, yes. Of the new millennium.
+On the eve of the new millennium.
 
 [01:48:26] Art Bell:  
 Yes.

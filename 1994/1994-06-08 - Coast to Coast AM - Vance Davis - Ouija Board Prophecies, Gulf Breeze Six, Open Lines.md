@@ -325,7 +325,13 @@ No, that's
 We put our hands on the board.
 
 [00:13:05] Art Bell:  
-That's exactly what I mean. Yeah. So all right. So you quit for the night, and everybody said to everybody else what we're going to do this again, or we're messing where we oughtn't to be.
+That's exactly what I mean.
+
+[00:13:07] Vance Davis:  
+Yeah.
+
+[00:13:07] Art Bell:  
+So all right. So you quit for the night, and everybody said to everybody else what we're going to do this again, or we're messing where we oughtn't to be.
 
 [00:13:17] Vance Davis:  
 I think we discussed every aspect of it, and one of the biggest aspects is should we go on or should we not go on. All of us were basically trained to be analysts in our field, and this deemed more analysis and more research.
@@ -2294,7 +2300,13 @@ Nothing to worry about, ladies and gentlemen. Just a little flesh-eating disease
 Yeah, I thought you might be interested in from a victim standpoint. Anyway,
 
 [01:32:29] Art Bell:  
-I am, and I'm glad you called. Okay. Thank you. There you go. You could tell that guy was telling you the straight stuff.
+I am, and I'm glad you called.
+
+[01:32:31] Caller 13 (Mike):  
+Okay.
+
+[01:32:31] Art Bell:  
+Thank you. There you go. You could tell that guy was telling you the straight stuff.
 
 [01:32:38] Art Bell:  
 Do you remember The Stand? Did you see The Stand? That's exactly the way I think it would occur.
@@ -4073,7 +4085,13 @@ That's right.
 You know you cannot. So kind of give both sides of the story. I think it's something has to do with the first commandment: Thou shalt not have strange gods for you, and that means opening yourselves to unknown forces, strange, fascinating things. It could be a, you know, antithetical to a lot of the Judeo-Christian beliefs.
 
 [02:45:30] Art Bell:  
-Well, that's right. You can never tell what'll walk in. Right. That's right. If you open a door, then something with green fangs and big teeth.
+Well, that's right. You can never tell what'll walk in.
+
+[02:45:34] Caller 34:  
+Right. That's-
+
+[02:45:34] Art Bell:  
+That's right. If you open a door, then something with green fangs and big teeth.
 
 [02:45:41] Caller 34:  
 Well, not necessarily that.

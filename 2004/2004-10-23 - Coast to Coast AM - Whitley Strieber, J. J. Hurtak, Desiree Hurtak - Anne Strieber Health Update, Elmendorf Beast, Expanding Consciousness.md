@@ -17,7 +17,19 @@ There may be some out there, Whitley, who don't know what happened. So just a re
 Last Saturday night, my wife had what's called a subarachnoid hemorrhage or a bleed in the brain, with absolutely no symptoms and no warning whatsoever. Was saved by the quick work of doctors and has regained all of her facilities essentially. Right now, she is in a state of where the blood vessels, after are reacting to the blood that's been in her brain and they're narrowing. And this is they are controlling this, but it's still a very scary time for us.
 
 [00:02:40] Art Bell:  
-All right, we're going to come to an update in a moment. Let me do my break very quickly right now, and then we'll get caught up on Anne Strieber. All right, now up to date, Whitley. Yep. What what's happened? I mean, since last week and since at first she was fine, sort of.
+All right, we're going to come to an update in a moment. Let me do my break very quickly right now, and then we'll get caught up on Anne Strieber. All right, now up to date, Whitley.
+
+[00:03:07] Whitley Strieber:  
+Yep.
+
+[00:03:07] Art Bell:  
+What, what's, what's happened? I mean, since,
+
+[00:03:11] Whitley Strieber:  
+Well,
+
+[00:03:11] Art Bell:  
+since last week and since, at first she was, she was fine, sort of.
 
 [00:03:20] Whitley Strieber:  
 No, at first she was. I mean, really, really bad. I mean, really out of it. But she regained. It was clear that there were, as of yesterday morning, there were no deficits. In other words, nothing. There had been no brain damage sufficient to cause her to be unable to walk or talk or think or remember things.
@@ -122,10 +134,34 @@ Oh, she did that.
 Yeah, I bet
 
 [00:09:23] Whitley Strieber:  
-Done that. She did that last night. She refused at that point. She said, "I'm sick of sticking out my tongue," and she wouldn't stick her tongue out anymore. And then first sentence I heard her say was, "I'm an ordinary gal."
+Done that. She did that last night. She refused at that point. She said, "I'm sick of sticking out my tongue," and she wouldn't stick her tongue out anymore. And then,
+
+[00:09:34] Art Bell:  
+I can't blame her.
+
+[00:09:35] Whitley Strieber:  
+First sentence I heard her say was, "I'm an ornery gal."
 
 [00:09:39] Art Bell:  
-The astronauts go through that syndrome, you know. They get sick of being tested, and anyway, I understand. So, so off she is to get an angiogram. But answering questions, okay, and that's where it is right now.
+The astronauts go through,
+
+[00:09:40] Whitley Strieber:  
+Exactly.
+
+[00:09:41] Art Bell:  
+The astronauts go through that syndrome, you know.
+
+[00:09:42] Whitley Strieber:  
+Right.
+
+[00:09:42] Art Bell:  
+They get sick of being tested, and,
+
+[00:09:45] Whitley Strieber:  
+Right.
+
+[00:09:45] Art Bell:  
+Anyway, I understand. So, so off she is to get an angiogram. But answering questions, okay, and that's where it is right now.
 
 [00:09:51] Whitley Strieber:  
 Now we're hopeful that there's no further damage and that this vasospasm will be contained and controlled, if indeed that's what it is.

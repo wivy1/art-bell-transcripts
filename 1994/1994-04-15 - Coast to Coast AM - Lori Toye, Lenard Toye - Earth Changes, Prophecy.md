@@ -1838,7 +1838,7 @@ Yeah. But isn't this a little like the guy Lori with who's sitting in a bar, sna
 Right. Exactly.
 
 [01:50:07] Art Bell:  
-I don't know whether you've heard that joke or not. And somebody finally keeps asking why are you snapping your fingers, and he says, well, it keeps the elephants away. And the other person says there aren't any elephants around here. And he says,
+You know, I don't know whether you've heard that joke or not. And somebody finally keeps asking why are you snapping your fingers, and he says, well, it keeps the elephants away. And the other person says there aren't any elephants around here. And he says,
 
 [01:50:24] Lori Toye:  
 See, it works.

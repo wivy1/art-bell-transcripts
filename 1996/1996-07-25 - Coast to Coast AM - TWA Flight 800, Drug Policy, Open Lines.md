@@ -319,10 +319,10 @@ A question for God?
 Let's see. Will Howard Stern's ratings hold up?
 
 [00:31:59] Caller 4:  
-Well, you killed my punchline. That
+Well, you killed my punchline. That wasn't-
 
 [00:32:04] Art Bell:  
-Wasn't. I see. I got your voice. I know who you are. Well, I know what you're going. I know exactly what you're going to say.
+I, I- see, I got your voice. I know who you are. Well, I know what you're going. I know exactly what you're going to say.
 
 [00:32:10] Caller 4:  
 I know.
@@ -2041,10 +2041,16 @@ Yeah.
 Do you remember this?
 
 [01:46:05] Art Bell:  
-Well,
+Well, it's-
 
 [01:46:06] Caller 24:  
-Let me give you more. Yeah. Actually, dissected-maybe would be partially dissected-would be a better word for it.
+Let me give you more.
+
+[01:46:07] Art Bell:  
+Yeah.
+
+[01:46:08] Caller 24:  
+Actually, dissected-maybe would be partially dissected-would be a better word for it.
 
 [01:46:13] Art Bell:  
 Yes, sir.
@@ -2263,10 +2269,16 @@ All right.
 Say, I'm really looking forward to your show tomorrow night.
 
 [01:53:30] Art Bell:  
-Oh, so am I.
+Oh, so am I. Richard Hoagland is always a true blast to have on the air.
 
-[01:53:32] Caller 28 (Steve):  
-He's my you know favorite guest. Oh. Say, I received a video in the mail that I have had on order for some time. It's on the science of Nikola Tesla.
+[01:53:34] Caller 28 (Steve):  
+He's my you know favorite guest.
+
+[01:53:38] Art Bell:  
+Oh.
+
+[01:53:39] Caller 28 (Steve):  
+Say, I received a video in the mail that I have had on order for some time. It's on the science of Nikola Tesla.
 
 [01:53:46] Art Bell:  
 Oh, yes.
@@ -2796,7 +2808,13 @@ Can you imagine that? 40 digital channels of music, and we're in the middle of t
 I got to tell you something, Art. I think that that DISH Network is a better deal than the RCA.
 
 [02:13:46] Art Bell:  
-Ah, so do I. It's obvious. Yeah. And and just wait till they get the second satellite up there. It is wonderful. That—I—the DISH Network is awesome. I mean, there's no question about it. It's smaller. I think that the digital delivery is better. I think that the on-screen—do you have it?
+Ah, so do I. It's obvious.
+
+[02:13:48] Caller 33:  
+Yeah.
+
+[02:13:49] Art Bell:  
+And and just wait till they get the second satellite up there. It is wonderful. That—I—the DISH Network is awesome. I mean, there's no question about it. It's smaller. I think that the digital delivery is better. I think that the on-screen—do you have it?
 
 [02:14:08] Caller 33:  
 I'm going to be getting it this week.
@@ -3437,7 +3455,13 @@ All right, take care.
 East of the Rockies, you're on the air. Ah, turn your radio off, please.
 
 [02:31:52] Caller 40:  
-Yeah, I've got it. There you go. Finally got through to you, for heaven's sakes.
+Yeah, I've got it.
+
+[02:31:53] Art Bell:  
+There you go.
+
+[02:31:55] Caller 40:  
+Finally got through to you, for heaven's sakes.
 
 [02:31:57] Art Bell:  
 So it would seem, for heaven's sakes. Where are you?
@@ -3875,7 +3899,13 @@ Well, pretty much what I think is true. I've said before is that no good deed go
 I hope you're right, Art.
 
 [02:46:18] Art Bell:  
-Well, no, I di- you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide, you bet. We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
+Well, no, I di- you didn't quite catch it. When the U.S. does something good in a foreign country, like when we go, for example, marching into Bosnia and we try to hold these people apart from killing each other and committing genocide,
+
+[02:46:34] Caller 44 (James):  
+You bet.
+
+[02:46:34] Art Bell:  
+We're ostensibly doing a good thing, but there is a possibility that one side or the other just took down one of our airliners because we're there. And when we leave, there is every probability that war will resume, and that's what I mean by no good deed goes unpunished. We do good things around the world, and we're hated for it.
 
 [02:46:57] Caller 44 (James):  
 Yeah, well, we live close to the U.S. border here. We have no problems. You know, like the people. I don't know. I don't know where it comes from, but there's a lot of hatred there. And like I say, we're grateful to be your neighbors. Put it that way. So,
@@ -4094,7 +4124,13 @@ My little girl is the sweetest cat in the whole world. She hugs you.
 Uh huh.
 
 [02:56:18] Art Bell:  
-I mean, she reaches up, puts her claws around your neck, and hugs you and licks your ear. And my wild thing. Comet. is now, well, I'll tell you. When we have dinner now, he will come right up to our feet and allow us to toss him little bits of food. Oh. He will let me pet him. I can touch his belly. I can touch his head and his ears. He will not yet let me pick him up. He will not yet come onto my lap, but that's coming.
+I mean, she reaches up, puts her claws around your neck, and hugs you and licks your ear. And my wild thing. Comet. is now, well, I'll tell you. When we have dinner now, he will come right up to our feet and allow us to toss him little bits of food.
+
+[02:56:35] Caller 47:  
+Oh.
+
+[02:56:36] Art Bell:  
+He will let me pet him. I can touch his belly. I can touch his head and his ears. He will not yet let me pick him up. He will not yet come onto my lap, but that's coming.
 
 [02:56:46] Caller 47:  
 Oh, good.

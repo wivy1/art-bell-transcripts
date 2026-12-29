@@ -679,7 +679,13 @@ Every 48 seconds a circle, whether it's 70 feet in diameter or 6 inches, but it 
 All right, caller. Anything else?
 
 [01:09:20] Caller 1:  
-Yes. If you take the mathematics of it and assume that they're all the same diameter, that wouldn't that give you a three-dimensional image, if you like? It was a three-dimensional connect-the-dots. Yeah. You know, one circle is half the diameter of the other circle. Then there would be a certain distance to the background.
+Yes. If you take the mathematics of it and assume that they're all the same diameter, that wouldn't that give you a three-dimensional image, if you like? It was a three-dimensional connect-the-dots.
+
+[01:09:32] Art Bell:  
+Yeah. You know-
+
+[01:09:33] Caller 1:  
+One circle is half the diameter of the other circle. Then there would be a certain distance to the background.
 
 [01:09:40] Art Bell:  
 Actually, your question is a very interesting one. There have been people that have worked on the three-dimensional aspects of crop circles, and that's some pretty interesting work. Colm, do you know anything about that?

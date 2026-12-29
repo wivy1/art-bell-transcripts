@@ -800,7 +800,13 @@ You would describe that as their main motivation for contact?
 I would say for revealing theirself, yes, and as the words you just put for contact, that where we can actually that we know they exist, because for tens of thousands of years, if not longer, they've been interacting with this planet and the people on this planet in secret, without - with the vast majority not even aware that anything like this exists, and them not having an ego to really want even be noticed. But when the environment that they're working in becomes hostile to them for various reasons, and particularly environmentally, as one of them, then they want to do something about it.
 
 [01:58:39] Art Bell:  
-Yeah, I was going to say, why do they care? And the answer is the environment, not for us, for them.
+Yeah, I was going to say, why do they care?
+
+[01:58:42] Jim Sparks:  
+Yeah.
+
+[01:58:42] Art Bell:  
+And the answer is the environment, not for us, for them.
 
 [01:58:45] Jim Sparks:  
 Exactly, and that's the way that you got it right on the head.

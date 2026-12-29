@@ -2788,16 +2788,28 @@ Sure.
 Okay, because you said last night that you can only get it over the weekend.
 
 [02:16:31] Art Bell:  
-Well, yeah, I've got to be careful here because they were so swamped with catalog calls today. But yes, I would say get us catalog.
+Well, yeah, I've got to be careful here because they were so swamped with catalog calls today. But yes, I would say get his catalog.
 
 [02:16:43] Caller 48:  
 Do you have to? Is it free or do you have to pay for it?
 
+[02:16:46] Art Bell:  
+Um.
+
+[02:16:47] Caller 48:  
+The catalog.
+
 [02:16:47] Art Bell:  
-The catalog. You call Bob Crane and ask.
+You call Bob Crane and ask.
 
 [02:16:50] Caller 48:  
-Okay. All right. All right, later.
+Okay.
+
+[02:16:50] Art Bell:  
+All right?
+
+[02:16:51] Caller 48:  
+All right, later.
 
 [02:16:51] Art Bell:  
 All right, take care. Wild Card Line, you're on the air.

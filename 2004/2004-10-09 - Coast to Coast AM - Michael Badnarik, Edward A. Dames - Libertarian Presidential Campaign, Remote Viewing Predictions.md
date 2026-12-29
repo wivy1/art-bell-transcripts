@@ -1036,7 +1036,13 @@ Can't believe what you're hearing? Listen to it again when you sign up for Strea
 So much to talk about, but yeah, I'll buy into this. Indeed, if remote viewers all of a sudden could actually pin down whatever it is they're describing geographically to within the accuracy limits of GPS, that would be a monster for remote viewing. For remote viewing in general, it would be an absolute monster. So, of course, coming up next, Ed will tell us exactly how it is done. The two biggest problems with remote viewing have always been where and when. Where and when? That's what everybody wants to know, of course. Where and when? Well, Ed saying, Major Ed Dames is saying, my guest, that he thinks he's got the where part nailed down. Now that would be just monstrous for remote viewers worldwide. It'd be front page remote viewing headlines for sure. And so I'm sure that Ed is now going to tell us exactly how it's done. Right, Ed?
 
 [01:30:00] Ed Dames:  
-Well, Art, you have to understand the fundamentals in order to understand exactly how it's done. One would need to understand the fundamentals of remote viewing, for instance. I couldn't tell you how a television worked unless you understood something, and you do. But unless you're you and your listeners understood something about electronics and cathode ray tubes and or LCDs, depending on the case. But I can give you a general description. And while we're on the subject, though, that the that very comprehensive remote viewing course that I took a year to produce is now out and being shipped. People who want to learn this can learn it there. Then they would have the fundamentals down to understand explicitly what I'm talking about, but for you, I'll tell you this: the system avails itself of something like, let's say, a terrain index reference system, where we have random, and this is a changing matrix, where we have random marked points, many, many of them, across the surface of the globe, the map of the Earth.
+Well, Art, you have to understand the fundamentals in order to understand exactly how it's done. One would need to understand the fundamentals of remote viewing, for instance. I couldn't tell you how a television worked unless you understood something, and you do. But unless you're you and your listeners understood something about electronics and cathode ray tubes and or LCDs, depending on the case. But I can give you a general description.
+
+[01:30:25] Art Bell:  
+Hmm.
+
+[01:30:25] Ed Dames:  
+And while we're on the subject, though, that the that very comprehensive remote viewing course that I took a year to produce is now out and being shipped. People who want to learn this can learn it there. Then they would have the fundamentals down to understand explicitly what I'm talking about, but for you, I'll tell you this: the system avails itself of something like, let's say, a terrain index reference system, where we have random, and this is a changing matrix, where we have random marked points, many, many of them, across the surface of the globe, the map of the Earth.
 
 [01:31:07] Art Bell:  
 Yes.
@@ -1657,10 +1663,10 @@ And, and what exactly is it that you have, and how much is it?
 It's many hours of remote viewing instruction, very comprehensive, cutting edge stuff. It's a set of four DVDs and a very detailed written companion guide. The entire set is $249.80, or the DVDs may be purchased separately at $79.95, along with the manual.
 
 [02:14:40] Art Bell:  
-DVDs are $79.95.
+DVDs are $79.95?
 
 [02:14:42] Ed Dames:  
-$79.95, and the comprehensive companion guide comes with those.
+Mm-hmm. $79.95, and the comprehensive companion guide comes with those.
 
 [02:14:50] Art Bell:  
 And then so for the $249 versus $79-
@@ -1998,8 +2004,8 @@ It absolutely is, and one thing's for darn sure: what you're hearing in these da
 [02:34:16] Ed Dames:  
 No, the names don't matter to me. It's one that people remember. It's although it's my nom de guerre. I told you why I got that in the White House. Other officers would come and brief on megatonnage and throw weights. I, as a biological warfare case officer, specialist for the Army, would brief on very excruciating ways that other countries were deciding on how they wanted to kill us. So,
 
-[02:34:46] Art Bell:  
-Well, there's been no shortage of those recently, huh?
+[02:34:45] Art Bell:  
+Mm-hmm. Well, there's been no shortage of those recently, huh?
 
 [02:34:51] Ed Dames:  
 No.

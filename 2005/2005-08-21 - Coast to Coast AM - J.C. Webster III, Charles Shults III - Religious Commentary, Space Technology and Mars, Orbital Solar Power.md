@@ -657,7 +657,13 @@ Yes.
 Address me as J.C. Webster III, God's general.
 
 [00:26:30] Caller 2 (Tim):  
-Okay. Hey J.C., I know you're for book burning, but does this include like burning the Bible? Because you can't spell. You can't spell global warming.
+Okay. Hey J.C., I know you're for book burning, but does this include like burning the Bible? Because you can't spell.
+
+[00:26:35] J.C. Webster III:  
+No!
+
+[00:26:36] Caller 2 (Tim):  
+You can't spell global warming.
 
 [00:26:37] J.C. Webster III:  
 Why would I burn the Bible? You're an idiot. You're an idiot. Shut up.

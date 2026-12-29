@@ -1400,10 +1400,10 @@ Where we'd all kick them loose,
 Yeah,
 
 [01:29:27] Philip Hoag:  
-And you know blast the heck out of both countries and those few people who had fallout shelters would hunker down for two, two to four weeks, and then they'd come out and restart civilization after the gamma rays, the gamma radiation decay. Okay, but that is not the war scenario anymore. It's called protracted nuclear war, and the model is it could go on for two years.
+And you know blast the heck out of both countries and those few people who had fallout shelters would hunker down for two, two to four weeks, and then they'd come out and restart civilization after the gamma rays, the gamma radiation decay. Okay, but that is not the war scenario anymore. It's called protracted nuclear war, and the model is it could go on for two years. But, you know, I know what-
 
-[01:29:55] Art Bell:  
-But you know, I have a very hard time believing that.
+[01:29:57] Art Bell:  
+I have a very hard time believing that.
 
 [01:30:00] Philip Hoag:  
 Right. Well, I do too. I do too. I couldn't see two years.
@@ -2312,7 +2312,19 @@ You bet they do. You would not. Where are you?
 I'm in Seattle.
 
 [02:40:34] Art Bell:  
-Seattle. I don't know whether it hit you in Seattle. I think it did for a short time, and then yeah, some of it. And then it moved south. But let me tell you something. When this Chinese crap got to us, it was so thick that it hurt to breathe. Your eyes hurt when you went outside. You couldn't. It was like fog. Yeah. It was. It was really that bad. And people around the country, I'm sure that weren't hit by it, just don't believe what I'm saying. But it really was that bad.
+Seattle. I don't know whether it hit you in Seattle. I think it did for a short time, and then-
+
+[02:40:38] Caller 18 (Gary):  
+Yeah, some of it.
+
+[02:40:39] Art Bell:  
+And then it moved south. But let me tell you something. When this Chinese crap got to us, it was so thick that it hurt to breathe. Your eyes hurt when you went outside. You couldn't. It was like fog.
+
+[02:40:51] Caller 18 (Gary):  
+Yeah.
+
+[02:40:51] Art Bell:  
+It was. It was really that bad. And people around the country, I'm sure that weren't hit by it, just don't believe what I'm saying. But it really was that bad.
 
 [02:40:59] Caller 18 (Gary):  
 Well, people should be paying attention because in case they haven't heard, I'm sure you did. They're beginning to realize from the satellite reconnaissance now. This is happening more and more. They're seeing these floating clouds of pollution all around the world.

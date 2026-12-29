@@ -1021,7 +1021,16 @@ Millions of years. Millions of years.
 Okay, a couple of quick questions from the audience. Bernardo up in Canada. Hello.
 
 [02:18:12] Caller 1 (Bernardo):  
-Hi, Art. Hi, Paul. Hi. Hello. Hello, I have a question regarding Japanese culture. I mean, everyone's told not to stir up any problems or say anything wrong about what's going on with Fukushima. But when will the Japanese government really realize that this could be worse? I mean, it probably is worse than Chernobyl.
+Hi, Art. Hi, Paul.
+
+[02:18:13] Art Bell:  
+Hi.
+
+[02:18:15] Paul Gunter:  
+Hello.
+
+[02:18:15] Caller 1 (Bernardo):  
+I have a- Hello, I have a question regarding Japanese culture. I mean, everyone's told not to stir up any problems or say anything wrong about what's going on with Fukushima. But when will the Japanese government really realize that this could be worse? I mean, it probably is worse than Chernobyl.
 
 [02:18:41] Paul Gunter:  
 You know, we've. I was just in Japan in December of 2012, and I understand your question on the culture of authority, of recognizing and obeying authority. I mean, we have it to a degree here in the United States, and it's instilled, and you know, in society to obey. But the Japanese have a high regard for authority and discipline. But you know, we're seeing demonstrations now, forty, fifty thousand people, sixty thousand people out in the streets. Even-

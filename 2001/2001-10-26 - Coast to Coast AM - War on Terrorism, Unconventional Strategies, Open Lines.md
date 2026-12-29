@@ -295,16 +295,28 @@ Hello.
 Hi, Art.
 
 [00:26:45] Art Bell:  
-Hi. Where are you? Where are you?
+Hi. Where are you?
+
+[00:26:45] Caller 5 (Cindy):  
+Hi.
+
+[00:26:46] Art Bell:  
+Where are you?
 
 [00:26:46] Caller 5 (Cindy):  
-I'm Cindy, and I'm in Seattle.
+I'm- I'm Cindy, and I'm in Seattle.
 
 [00:26:48] Art Bell:  
 All right, Cindy.
 
 [00:26:50] Caller 5 (Cindy):  
-Hi. This may be stupid, but in addition to bringing the terrorists to justice, yeah, it seems obvious to me that any border agreement between Islam and the Jewish people over there is pretty slim.
+Hi. This may be stupid, but in addition to bringing the terrorists to justice-
+
+[00:26:56] Art Bell:  
+Yeah.
+
+[00:26:57] Caller 5 (Cindy):  
+It seems obvious to me that any border agreement between Islam and the Jewish people over there is pretty slim.
 
 [00:27:03] Art Bell:  
 You mean the Palestinians?
@@ -2680,7 +2692,31 @@ Well, that's possible. Well, the other idea is for Bush to get on the horn and b
 Yeah, maybe just holding a big meeting here with a lot of nations getting together and carving up Afghanistan.
 
 [02:02:09] Caller 35 (Tom):  
-Absolutely, and basically telling them, look, you have your country now. Either back off and shut up, or if we're successful and we either you will beat us or there will be no Afghanistan. We're going to give a piece to Uzbekistan, right? And we're yeah, we're going to tell Iran that hey, look, this is not a holy war. This has never been about holy war. This is we are done and we are pissed.
+Absolutely, and basically telling them, look, you have your country now. Either back off and shut up, or-
+
+[02:02:17] Art Bell:  
+Yeah.
+
+[02:02:17] Caller 35 (Tom):  
+If we're successful and we b- either you will beat us-
+
+[02:02:22] Art Bell:  
+Right.
+
+[02:02:22] Caller 35 (Tom):  
+Or there will be no Afghanistan.
+
+[02:02:24] Art Bell:  
+We're going to give a piece to Uzbekistan and-
+
+[02:02:26] Caller 35 (Tom):  
+Right. And we're con-
+
+[02:02:27] Art Bell:  
+Got it. All right.
+
+[02:02:28] Caller 35 (Tom):  
+Yeah, we're going to tell Iran that hey, look, this is not a holy war. This has never been about holy war. This is we are done and we are pissed.
 
 [02:02:38] Art Bell:  
 Yeah,
@@ -3313,10 +3349,22 @@ All right.
 One would be to give them weapons, but give them weapons that were booby-trapped, so that they kind of blew themselves up, trying to use them against us.
 
 [02:30:07] Art Bell:  
-Booby-trapped weapons, Kalashnikovs that backfire.
+Booby-trapped weapons.
+
+[02:30:09] Caller 45 (Gary):  
+Uh-huh.
+
+[02:30:09] Art Bell:  
+Kalashni- Kalashnikovs that backfire.
 
 [02:30:12] Caller 45 (Gary):  
-Yeah, exactly. Okay. Another idea I had was two ideas actually: fake intelligence, tell them we're going to be over here or something, that they come to a certain location rather than go after them, have them come to us.
+Yeah, exactly.
+
+[02:30:13] Art Bell:  
+Okay.
+
+[02:30:14] Caller 45 (Gary):  
+Another idea I had was two ideas actually: fake intelligence, tell them we're going to be over here or something, that they come to a certain location rather than go after them, have them come to us.
 
 [02:30:23] Art Bell:  
 Better yet, sir, how about Kalashnikovs that blow up?

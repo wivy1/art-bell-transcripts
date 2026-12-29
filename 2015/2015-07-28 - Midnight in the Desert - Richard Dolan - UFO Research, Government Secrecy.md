@@ -1297,7 +1297,13 @@ Hey, Art. I just have two comments, and then I'll take the answer off the air. M
 All right,
 
 [02:27:57] Richard Dolan:  
-All right, cool. I'll deal with the second one first. WikiLeaks connection to Antarctica UFOs. I have to admit, I have not heard that. I would like to learn about that. That's something that is actually tangible that I can research to see whether or not that's true. This is the first time I'm hearing about it, and for that reason, I'm a little dubious about the validity of it. But I will just say I'll look into it. Relating to the Philadelphia Experiment, I mean, this is-I never know what to make of some of these stories where there's just so much lore associated. I know the origin of the story, and it's very tough to know one way or the other how true it is. You know, I'm always most comfortable trying to deal with what I think is verifiable fact-that is, government archived information, not disputed, not leaked, not anything like that. The Philadelphia Experiment is one of these stories where just it's you know legend. I don't know if it's true or not. The same with the story that's connected to it, the Montauk Project story. I don't know if these have any truth or not to them. You've got people talking an interesting game, and that's about it. No nothing to support it. Okay. So don't really know.
+All right, cool. I'll deal with the second one first. WikiLeaks connection to Antarctica UFOs. I have to admit, I have not heard that. I would like to learn about that. That's something that is actually tangible that I can research to see whether or not that's true. This is the first time I'm hearing about it, and for that reason, I'm a little dubious about the validity of it. But I will just say I'll look into it. Relating to the Philadelphia Experiment, I mean, this is-I never know what to make of some of these stories where there's just so much lore associated. I know the origin of the story, and it's very tough to know one way or the other how true it is. You know, I'm always most comfortable trying to deal with what I think is verifiable fact-that is, government archived information, not disputed, not leaked, not anything like that. The Philadelphia Experiment is one of these stories where just it's you know legend. I don't know if it's true or not. The same with the story that's connected to it, the Montauk Project story. I don't know if these have any truth or not to them. You've got people talking an interesting game, and that's about it. No nothing to support it.
+
+[02:29:12] Art Bell:  
+Okay.
+
+[02:29:13] Richard Dolan:  
+So don't really know.
 
 [02:29:14] Art Bell:  
 Okay, Williamsport, somewhere on the phone. You're on the air.

@@ -1007,7 +1007,13 @@ That's right.
 The level of the water is raising as these icebergs melt. You know, I didn't know the Larsen B was bigger than the island of Sicily.
 
 [01:50:10] Art Bell:  
-It's big, really big. Well, it's not big anymore. It's in a million pieces. Yeah, they actually. We live in this modern age where you can actually see a satellite, sort of a moving GIF, and you can actually see the entire ice shelf disintegrate. Yeah. Into the water, it's a doggonedest thing I've ever seen.
+It's big, really big. Well, it's not big anymore. It's in a million pieces. Yeah, they actually. We live in this modern age where you can actually see a satellite, sort of a moving GIF, and you can actually see the entire ice shelf disintegrate
+
+[01:50:28] Hal Lindsey:  
+Yeah.
+
+[01:50:28] Art Bell:  
+into the water, it's a doggonedest thing I've ever seen.
 
 [01:50:32] Hal Lindsey:  
 It starts calving, as they say. It's frightening to see such because, and it also says that it's destroying millions of forms of life.
@@ -1145,7 +1151,13 @@ Yes.
 So you can see that exponential effect. But then, at just the time when we need to have more ways of feeding mouths, we see this climate change, and also the disruption of whole populations by war, civil wars and so forth. That's what's devastating Africa in many places like that, and so what you have is a built-in mathematical certainty of terrible famines coming in the future, and of course another factor that's going to bring it in is the shortage of fresh water.
 
 [02:12:14] Art Bell:  
-Drought. There are going to be water wars. Yeah. Now there are reports now bubbling under of drought all the way across the nation. A terrible, one of the worst droughts we've ever seen. Emergencies beginning to be declared across the country. We're in a severe drought right now. It's underreported.
+Drought. There are going to be water wars,
+
+[02:12:16] Hal Lindsey:  
+Yes.
+
+[02:12:16] Art Bell:  
+Hal. There are reports now bubbling under of drought all the way across the nation. A terrible, one of the worst droughts we've ever seen. Emergencies beginning to be declared across the country. We're in a severe drought right now. It's underreported.
 
 [02:12:32] Hal Lindsey:  
 Absolutely.

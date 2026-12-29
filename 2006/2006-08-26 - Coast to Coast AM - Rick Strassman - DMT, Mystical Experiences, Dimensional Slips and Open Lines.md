@@ -56,7 +56,19 @@ I'm amazed that you brought that up, Art.
 Do you remember that?
 
 [00:19:50] Caller 1 (Eric):  
-And well, yes, I myself was covering the storm as well for WABC New York and Israeli National Radio, giving them regular reports. They called me, and I'd tell them how deep it was getting, how fast, and I had people, you know, from around the world telling me that there was a breach in the 17th Street Canal. Now, these people, I was like, well, you know, I'm not sure if they really know what the 17th Street Canal would look like because there was definitely confirmation that there was an overtopping, which is a lot different than a breach. You know, an overtopping ends when the water goes down, so you know it can be handled a lot differently. So there was an overtopping on the Industrial Canal, and we knew about that. But yeah, when that came out that evening, initially people were telling me about it. It took roughly 24 hours for word to get out on the ground.
+And well, yes, I myself was covering the storm as well for WABC New York and Israeli National Radio, giving them regular reports. They called me, and I'd tell them how deep it was getting, how fast, and I had people, you know, from around the world telling me that there was a breach in the 17th Street Canal. Now, these people, I was like, well, you know, I'm not sure if they really know what the 17th Street Canal would look like because there was definitely confirmation that there was an overtopping, which is a lot different than a breach.
+
+[00:20:18] Art Bell:  
+All right.
+
+[00:20:18] Caller 1 (Eric):  
+You know, an overtopping ends when the water goes down,
+
+[00:20:21] Art Bell:  
+That's right.
+
+[00:20:21] Caller 1 (Eric):  
+so you know it can be handled a lot differently. So there was an overtopping on the Industrial Canal, and we knew about that. But yeah, when that came out that evening, initially people were telling me about it. It took roughly 24 hours for word to get out on the ground.
 
 [00:20:36] Art Bell:  
 That's a natural fact. Listen, listen, my friend, I've got to go. I've got to go. We've got to take a break. Thank you very much for the call. I'm Art Bell from Manila in the Philippines. This is Coast to Coast AM. During the breaks that we have, they run a little promos for the After Dark newsletter, and they ran one this time. Something about read what it's like to guest host on Coast to Coast AM, and they were referring to George Knapp, a reporter, a good friend of mine, actually, in Las Vegas. And they said, as he investigates things like Area 51, Bob Lazar, and even Art Bell. So I guess I'm going to have to read that. I wonder what investigation he's done of Art Bell. That should be more than just a little interesting. Anyway, welcome back, everybody. We're going to be doing open lines. Listen, we've got an oil spill here in the Philippines. I understand it has made international news as it should. About 190,000 liters of oil have been dumped into pristine Philippine coastline waters, and now there's a new leak, according to the Philippine Coast Guard. About 1.7 million liters of oil remain in the hulk of the Solar One vessel, which now sits on the seabed, about 640 meters down. That's a long way. The vessel sank south of the Philippine capital, about 500 kilometers south of where I am right now in Manila. Two of the 20 crew members are still missing and presumed dead. Back to the phones in a moment. Fern in Saint George, Utah, said, "Art, I'd love to see the picture of your living room. The picture, though, on the webcam right now, is a shot from your roof." That was last week's shot, and what you're seeing, Fern, is cache from your computer. In other words, if what you need to do is, I don't know what kind of browser you have, but you need to go in and clean out the cache, Fern, and then go back and reload it, and you will see the appropriate picture. For some reason, your computer couldn't see the new one, so it put the old one up. That's what cache is; it kind of remembers what was there, and that's what you're seeing. All right, to the phones we go. Let's see where. Let's go to the first-time caller line. You are on the air. Howdy, hello.
@@ -558,8 +570,8 @@ Kind of dabbled.
 [00:56:09] Rick Strassman:  
 I must have been in you know in my teenage years.
 
-[00:56:14] Art Bell:  
-You seem inclined not to believe that these experiences, for example, contact with an alien or contact with a spirit of some sort, could as easily be a natural experience as it could be either the release of DMT by the pineal gland or some or any other drug, as it could be a natural experience, a real experience. You seem almost prepared to sort of put it all off to that, one way or the other.
+[00:56:13] Art Bell:  
+Mm-hmm. You seem inclined not to believe that these experiences, for example, contact with an alien or contact with a spirit of some sort, could as easily be a natural experience as it could be either the release of DMT by the pineal gland or some or any other drug, as it could be a natural experience, a real experience. You seem almost prepared to sort of put it all off to that, one way or the other.
 
 [00:56:48] Rick Strassman:  
 Oh, um, on the contrary. I think actually, I think in terms of what occurs with DMT, either if it's externally ingested or if concentrations increase in the brain, um, on their own. I think what may occur with DMT is it opens, you know, specific doorways which are otherwise closed, and you know and through those doorways it is possible to make you know contact with perhaps you know external freestanding you know kind of real experiences.
@@ -702,7 +714,7 @@ Well, my friend, I had my watch on, and I look when I looked at the thing, I loo
 All right. Do you have any conscious memories of what went on during those 17 minutes?
 
 [01:11:04] Caller 10 (Mark):  
-Not a thing, my friend.
+Not a thing, my friend. Not a thing.
 
 [01:11:06] Art Bell:  
 Not a thing. All right. I would say that there's very, very good chance that you were abducted, and the only way you're going to really find out whether or not that's true is to volunteer to go through some sort of hypnotic experiment with somebody. If somebody puts you under, then there's a very good chance you can find out what happened during that 17 minutes. If you have the cojones for it. Now, I wonder psychologically. I mean, we are in the world right now. We are experiencing abductions. We are being taken. Now, most people want to believe that if they are here, and I do believe they are here, and they are watching us, and they are abducting us, that they're nothing but little friendly guys. I'm not one of those people. I give equal possibility, absolute equal possibility to the chance that they are not our friends. Our - I mean, friends after all - don't pluck you out of an automobile, and experiment with you, and do things that result in bloody little marks that become scars, and then not tell you what happened. So I don't know. This whole abduction thing is worth pursuing. It's interesting, but it's not necessarily, in my opinion, benign. Not at all. Going to the first-time caller line. You are on the air. Hello.

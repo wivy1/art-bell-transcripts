@@ -497,7 +497,7 @@ Very little. I would say around 10 to 15%, which will you know will freeze my mo
 Really?
 
 [00:52:14] Bonnie Ramthun:  
-But what secrets do they reveal? It was actually almost scary. And then when I got the clearance, I figured out one of the reasons people come back and pale and shaky is because they keep the room at like 50 degrees, so you're freezing to death.
+I thought, what, what secrets do they reveal? I was- it was, it was actually almost scary. And then when I got the clearance, I figured out one of the reasons people come back and pale and shaky is because they keep the room at like 50 degrees, so you're freezing to death.
 
 [00:52:30] Art Bell:  
 So there's a reason for that, I'm sure.
@@ -719,7 +719,7 @@ You take away that satellite system, and it isn't just that the Army can't talk 
 Well, well, it happened, Bonnie. One of the satellites went out. I think it was a Hughes satellite. I'm not sure about that. It was a couple years ago, and exactly that scenario played out. Doctors were not getting pages. All kinds of ATMs were shutting down.
 
 [01:00:10] Bonnie Ramthun:  
-Right. Doctors had to go sleep at the hospitals.
+Right. Doctors had to go sleep at the hospitals because they-
 
 [01:00:13] Art Bell:  
 That's all correct. Yes.
@@ -1415,10 +1415,10 @@ Because see, I have told you we practiced that. I have not told you that they pl
 But the fact that it was at a level beyond your own, and you're at nuclear war level, a level beyond. Boy, what that suggests, Bonnie? Gosh, gosh.
 
 [01:40:25] Bonnie Ramthun:  
-But what? Yeah, but who knows? You know, nothing. Nothing I ever saw.
+But what? Yeah, but, but who knows? You know, nothing. Nothing I ever saw. But-
 
 [01:40:31] Art Bell:  
-I know, but again, because it was at a level beyond yours, and I can imagine yours was had to be way up there.
+Yeah, I know, but, but again, because it was at a level beyond yours, and I can imagine yours was had to be way up there.
 
 [01:40:38] Bonnie Ramthun:  
 Yeah, I programmed the silly chess board. What kind of moves were they making on that chess board that they wouldn't let me see? Oh, it was so irritating, but tantalizing.
@@ -1838,7 +1838,7 @@ Yeah. And-
 And something weird happened there.
 
 [02:00:47] Bonnie Ramthun:  
-Right, and I've played war games where I've seen it's so interesting to watch what happens when you apply pressure in unexpected ways to people who are used to dealing with A, B, C, and D, and you throw them W.
+Right, and, and I've played war games where I've seen- it's so interesting to watch what happens when you apply pressure in unexpected ways to people who are used to dealing with A, B, C, and D, and you throw them W.
 
 [02:01:01] Art Bell:  
 Right.
@@ -2549,7 +2549,7 @@ Yeah.
 Oh no, that's isn't that interesting.
 
 [02:33:31] Bonnie Ramthun:  
-Isn't that an interesting scenario? Yeah, because you know, once those missiles impacted in the country are outgoing, then they would turn around and launch everything they had left.
+Isn't that an interesting scenario? Yeah, because you know, once those missiles impacted in the country, our, our outgoing, then they would turn around and launch everything they had left.
 
 [02:33:40] Art Bell:  
 Gotcha.

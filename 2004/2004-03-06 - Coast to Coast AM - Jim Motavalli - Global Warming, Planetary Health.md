@@ -1831,10 +1831,10 @@ Nationally, we've got giant increases in asthma rates anyway.
 We do, we do, and I think that's going to create a battle. Many of the plants we're talking about, the coal-fired power plants, are grandfathered in. They've been there for a long time. They predate anyone's worrying about their emissions, and some of these plants are antiquated. But some of the anti-pollution laws we have permit these plants to continue to be operated on an historic basis, and I think that's unfortunate. But coal is very cheap compared to natural gas, as the caller said.
 
 [02:29:58] Art Bell:  
-Sure.
+Sure. Sure.
 
 [02:29:58] Jim Motavalli:  
-Sure. So utilities are going to operate coal-fired power plants as long as they can.
+So utilities are going to operate coal-fired power plants as long as they can.
 
 [02:30:04] Art Bell:  
 Very quickly, international line. You're on the air with Jim Motavalli. Hello.

@@ -1394,6 +1394,12 @@ And it takes out you know a third of the population. I was mentioning, go back t
 Yeah. So you think the draft would be embraced, or do you think?
 
 [01:45:22] Gerald Celente:  
+Oh yeah.
+
+[01:45:22] Art Bell:  
+Oh, you do? You do?
+
+[01:45:23] Gerald Celente:  
 Oh yeah. Oh yeah. Oh yeah. Yep.
 
 [01:45:25] Art Bell:  
@@ -1499,10 +1505,22 @@ That is. Ooh, that really is big news. Wow.
 Do you think that'll make any of the newspapers or broadcast media tomorrow?
 
 [01:56:27] Art Bell:  
-I. I would think it would have. Well.
+I. I would think it would have. Well. Hmm.
 
 [01:56:31] Gerald Celente:  
-Now you won't even find it on the back page. I bet it would make it in the Financial Times. Maybe. Maybe the Financial Times, but not in the Wall Street Journal, New York Times, not on any of the broadcast media.
+Now you won't even find it on the back page.
+
+[01:56:33] Art Bell:  
+The president of Malaysia.
+
+[01:56:34] Gerald Celente:  
+I bet it would make it in the Financial Times. Maybe.
+
+[01:56:38] Art Bell:  
+Maybe.
+
+[01:56:38] Gerald Celente:  
+Maybe the Financial Times, but not in the Wall Street Journal, New York Times, not on any of the broadcast media.
 
 [01:56:44] Art Bell:  
 Do you think?

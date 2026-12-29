@@ -148,7 +148,13 @@ The hell tape,
 Yes. Yes, and that reminded me I had been listening to a commercial here in Phoenix for a while that teaches people how to work in the stock market. And every time I hear the thing come on, I want to scream, and I couldn't figure out why.
 
 [00:21:15] Art Bell:  
-You know, since you mentioned it, actually, if you've ever heard the market on one of their really, really bad days, CNN covers them. You know, when the market's in sort of a crash situation, they'll always go down to the floor. Oh, it's horrible. And they put some poor little reporter down in the middle of this floor. People are running by, almost knocking the reporter over. Everybody's in a panic. And you're right, it sounds just like that, just like hell. I know. It does.
+You know, since you mentioned it, actually, if you've ever heard the market on one of their really, really bad days, CNN covers them. You know, when the market's in sort of a crash situation, they'll always go down to the floor. Oh, it's horrible. And they put some poor little reporter down in the middle of this floor. People are running by, almost knocking the reporter over. Everybody's in a panic. And you're right, it sounds just like that, just like hell.
+
+[00:21:43] Caller 4 (Kathy):  
+I know.
+
+[00:21:44] Art Bell:  
+It does.
 
 [00:21:45] Caller 4 (Kathy):  
 Now I know why I hate that ad.
@@ -1821,7 +1827,13 @@ Yeah,
 I want it.
 
 [02:00:55] Art Bell:  
-That's right. All right. Well, listen, we've got phone calls, and I would like to. Good. So, no, plenty of phone calls. So let's give it a try. First-time caller line, you're on the air with Professor Alschuler. Hi.
+That's right. All right. Well, listen, we've got phone calls, and I would like to-
+
+[02:01:01] William R. Alschuler:  
+Good.
+
+[02:01:01] Art Bell:  
+So, no, plenty of phone calls. So let's give it a try. First-time caller line, you're on the air with Professor Alschuler. Hi.
 
 [02:01:10] Caller 12 (Mike):  
 Hello, my name is Mike,
