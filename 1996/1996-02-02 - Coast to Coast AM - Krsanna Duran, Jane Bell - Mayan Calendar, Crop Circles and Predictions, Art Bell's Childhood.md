@@ -1845,13 +1845,16 @@ We had spaghetti.
 A spaghetti. He said he got sick that one day from the spaghetti.
 
 [02:05:49] Art Bell:  
-No, no, no, no. That's not true. Thank you very much. No, I didn't get sick from spaghetti. I got sick from a sandwich that came from an unnamed restaurant. I won't name the restaurant. It was barbecued beef, and I got sick after I ate some spaghetti. But the spaghetti was down for about five minutes before I got sick. It came from hours earlier and so there you are, west of the Rockies. You're on the air with Ma Bell. Good morning.
+No, no, no, no. That's not true. Thank you very much. No, I didn't get sick from spaghetti. I got sick from a sandwich that came from an unnamed restaurant. I won't name the restaurant. It was barbecued beef, and I got sick after I ate some spaghetti. But the spaghetti was down for about five minutes before I got sick. It came from hours earlier and so there you are.
 
 [02:06:14] Art Bell:  
 First-time caller line, you're on the air with Ma Bell. Hello.
 
 [02:06:17] Caller 14:  
 Hi. Hi, Art.
+
+[02:06:18] Jane Bell:  
+Hi.
 
 [02:06:18] Art Bell:  
 Hi there.
@@ -1896,10 +1899,22 @@ Who is Patrick?
 My middle son, or? Huh? I think he's like a ghostly figure. I don't know.
 
 [02:06:55] Art Bell:  
-All right. I think you're both on medication. Wildcard line. You're on the air with Ma Bell. Hello. Hello there.
+All right. I think you're both on medication. Wildcard line. You're on the air with Ma Bell. Hello. Hello there. West of the Rockies, you're on the air with Ma Bell. Good morning.
 
 [02:07:05] Caller 15:  
-Oh, hello, Ma Bell. Hi. Hi. You sound like such a sweetheart. I just want to say hi, and I really love your son's show. And I think it must have been really amazing growing up with him, or have him growing up with you.
+Oh, hello, Ma Bell.
+
+[02:07:06] Jane Bell:  
+Hi.
+
+[02:07:07] Caller 15:  
+Hi. You sound like such a sweetheart. I just want to say hi, and I
+
+[02:07:10] Jane Bell:  
+Thank you.
+
+[02:07:12] Caller 15:  
+really love your son's show. And I think it must have been really amazing growing up with him, or have him growing up with you.
 
 [02:07:19] Jane Bell:  
 It certainly was. It was quite an experience.
@@ -2752,7 +2767,13 @@ I don't think I'd ever get through to you. This is Bob in Tacoma.
 Hi, Bob.
 
 [02:33:01] Caller 33 (Bob):  
-How you doing? All right. I like. I got a couple questions for Ma Bell there.
+How you doing?
+
+[02:33:02] Art Bell:  
+All right.
+
+[02:33:02] Caller 33 (Bob):  
+I like- I got a couple questions for Ma Bell there.
 
 [02:33:04] Art Bell:  
 All right.
@@ -2930,8 +2951,14 @@ Good morning, Mrs. Bell and Art.
 [02:37:09] Jane Bell:  
 Good morning.
 
-[02:37:09] Caller 36 (Jeff):  
-Hi. This is Jeff from Columbia, Missouri.
+[02:37:09] Art Bell:  
+Hi.
+
+[02:37:10] Caller 36 (Jeff):  
+This is Jeff from Columbia, Missouri.
+
+[02:37:12] Art Bell:  
+Hi, Jeff.
 
 [02:37:12] Jane Bell:  
 Hi, Jeff.
@@ -4030,10 +4057,10 @@ Well, it happens. We forgot a guy's question for a few minutes.
 Right.
 
 [03:07:32] Art Bell:  
-All right. Thank you very much for the call, sir. It's sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell.
+All right. Thank you very much for the call, sir. It's sometimes, unless you write them down, you forget them. Wildcard line, you're on the air with Ma Bell. Hi.
 
-[03:07:40] Caller 52:  
-Hi. Hi. Two questions. First, your heritage. What is it going back? Great, great, great grandparents. What country they came from, et cetera.
+[03:07:41] Caller 52:  
+Hi. Two questions. First, your heritage. What is it going back? Great, great, great grandparents. What country they came from, et cetera.
 
 [03:07:50] Art Bell:  
 All right.
