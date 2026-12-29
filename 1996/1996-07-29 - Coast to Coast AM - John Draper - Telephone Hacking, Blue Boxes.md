@@ -872,13 +872,13 @@ Interesting.
 Yeah, it's possible. I mean, you know, these people are not as inaccessible as you might imagine.
 
 [00:49:31] John Draper:  
-Right. Soon after that, Waz's car broke down on the way to UC Berkeley, and he happened to be somewhere in Fremont or Hayward. He was at a payphone,
+Right. Soon after that, Woz's car broke down on the way to UC Berkeley, and he happened to be somewhere in Fremont or Hayward. He was at a payphone.
 
 [00:49:40] Art Bell:  
-And
+Yeah.
 
 [00:49:40] John Draper:  
-He decided that he wanted to try the blue box to see if he can call for help on his car.
+And he decided that he wanted to try the blue box to see if he can call for help on his car.
 
 [00:49:44] Art Bell:  
 Oh, jeez.
@@ -2137,19 +2137,25 @@ All right. Look, here's a friend of yours, Captain. It says, "God bless you, man
 I don't know that I could really take credit for that because I admit I've known Steve Jobs and Wozniak long before they started Apple Computer. Jobs was really not into the blue box as much as Woz was.
 
 [01:32:53] Art Bell:  
-Woz was
+Mm-hmm.
 
 [01:32:55] John Draper:  
-The one that was really into it.
+Woz was the one that was really into it.
 
 [01:32:58] Art Bell:  
-So you can't take credit for the Mac. I
+So you can't take credit for the Mac.
 
 [01:33:00] John Draper:  
-Really, I really, honestly couldn't take credit for that.
+I really, honestly couldn't take credit for that, no.
 
 [01:33:03] Art Bell:  
-You may have launched his interest. No, but you may have launched his interest further into the direction he was going.
+You may have launched his interest.
+
+[01:33:04] John Draper:  
+It's pretty far-fetched.
+
+[01:33:05] Art Bell:  
+No, but you may have launched his interest further into the direction he was going.
 
 [01:33:09] John Draper:  
 That could have very well launched his interest in that in that general
@@ -2718,11 +2724,44 @@ And my question is, I listened earlier when Captain Crunch, you were talking abo
 [01:49:22] Art Bell:  
 Yeah, I heard this. They were about to come out with a computer 100,000 times faster, something.
 
-[01:49:27] Caller 7 (Doctor Don):  
-Go online in '97 or '98. Yeah, yeah. Well, okay. Well, this is something I was talking to my dad last night. He listens to U R a lot, and and you know, just popped in my head. I thought, well, whoa, what are we going to use that for? And what is its capabilities? They were saying it would model weather and predict hurricanes and stuff. But you know, my question for Captain Crunch is, are you aware of technology that not only would tap a call, but could it not be possible to log in every phone call and record it, crunch it, store it? Well, they're associated associated with your phone number, and then go back a year later and say, okay, I want to listen to all the. All right, all right,
+[01:49:26] Caller 7 (Doctor Don):  
+Yeah, supposed to, what, go online in '97 or '98.
+
+[01:49:30] Art Bell:  
+Yeah, yeah.
+
+[01:49:31] Caller 7 (Doctor Don):  
+Well, okay. Well, this is something I was talking to my dad last night. He listens to you, Art, a lot.
+
+[01:49:36] Art Bell:  
+Mm-hmm.
+
+[01:49:36] Caller 7 (Doctor Don):  
+And, you know, just popped in my head. I thought, well, whoa, what are we going to use that for? And what is its capabilities? They were saying it would model weather and predict hurricanes and stuff. But you know, my question for Captain Crunch is, are you aware of technology that not only would tap a call, but could it not be possible to log in every phone call and record it,
+
+[01:50:04] Art Bell:  
+Yeah.
+
+[01:50:05] Caller 7 (Doctor Don):  
+Crunch it, store it,
+
+[01:50:08] John Draper:  
+Well, there of course is-
+
+[01:50:08] Caller 7 (Doctor Don):  
+Associate it with your phone number, and then go back a year later and say, okay, I want to listen to all the-
+
+[01:50:16] Art Bell:  
+All right, all right.
+
+[01:50:17] Caller 7 (Doctor Don):  
+Calls.
+
+[01:50:17] Art Bell:  
+All right. That's a good question.
 
 [01:50:18] John Draper:  
-That's a good question. There's a logistical problem in that, and it would take one heck of a lot of mass storage.
+There's a logistical problem in that, and it would take one heck of a lot of mass storage.
 
 [01:50:23] Art Bell:  
 I suppose it would, but we are getting to the age where a lot of mass storage-truly gigantic amounts of storage. I mean, even in the private home computer market, it's getting pretty incredible. So imagine what our government could do.
@@ -2929,10 +2968,7 @@ Oh, yeah, I'm in San Francisco.
 Yes, sir.
 
 [01:55:23] Caller 11:  
-I've heard about a box. I don't know what they call them-blue, red, or purple-but a friend of mine told me there's actually boxes out that can turn
-
-[01:55:30] Caller 11:  
-The phones into a home into microphones without having to bug the home.
+I've heard about a box. I don't know what they call them-blue, red, or purple-but a friend of mine told me there's actually boxes out that can turn the phones into a home into microphones without having to bug the home.
 
 [01:55:34] John Draper:  
 Yeah, let's call it an infinity bug. It requires some wiring on the phone in order to work.
@@ -2980,10 +3016,10 @@ It's not.
 No.
 
 [01:56:29] Art Bell:  
-Well then, yeah, but they sell these little these little gizmos that you can put on the line and supposed to. All
+Well then, yeah, but they sell these little these little gizmos that you can put on the line and supposed to-
 
 [01:56:37] John Draper:  
-All these gizmos do is measure the line resistance.
+All- well, all these gizmos do is measure the line resistance.
 
 [01:56:40] Art Bell:  
 Yeah.
@@ -3872,10 +3908,10 @@ Ah, great. No problem. Don't worry. Back earlier before the break, you asked me 
 Yeah.
 
 [02:19:57] John Draper:  
-And I've been thinking about that during the break, and a couple comments I'd like to make on
+And I've been thinking about that during the break, and a couple comments I'd like to make on that.
 
 [02:20:01] Art Bell:  
-That. All right, go.
+All right, go.
 
 [02:20:02] John Draper:  
 When you connect your machine to the net and use Netscape to go browse the web, right? You instigate what is called an IP socket to the internet itself. Now the browser, like Netscape or Microsoft's version of it, is has code that certainly knows how to go out there and read hard disks and get directories off of hard disks.
@@ -4313,10 +4349,10 @@ Well, we got nailed. Sorry.
 Did the phone company make make good? I mean, or did they?
 
 [02:34:05] Caller 25 (Mike):  
-I actually didn't hear that part. I, I, well, you know, the operator earlier from six oh two said that they don't really know, but you know, I guess if you prove that, I don't know. Yeah, but she,
+I actually didn't hear that part. I, I, well, you know, the operator earlier from six oh two said that they don't really know, but you know, I guess if you prove that, I don't know.
 
-[02:34:19] Art Bell:  
-Thank you. She did say though that if they suspect, they let it go through, but they turn it over to security. Is what she said. Is that right, John?
+[02:34:17] Art Bell:  
+Yeah, but she- Thank you. She did say though that if they suspect, they let it go through, but they turn it over to security. Is what she said. Is that right, John?
 
 [02:34:27] Caller 25 (Mike):  
 Yeah, they well, except Captain said, when when she detects something funny going on, she just punches
@@ -5060,16 +5096,19 @@ Hi, this is Doctor Kat.
 Doctor, whoever you are, you got to talk up louder because we can't hear you. Where are you calling from?
 
 [02:53:53] Caller 34 (Doctor Kat):  
-I'm in LA. It's LA. It's LA. Yes, sir.
+Two one three. I guess that'd be LA.
+
+[02:53:56] Art Bell:  
+LA, yes, sir.
 
 [02:53:58] Caller 34 (Doctor Kat):  
 Number one, we're talking about encryption methods.
 
 [02:54:01] Art Bell:  
-Yes. And
+Yes. Mm-hmm.
 
 [02:54:02] Caller 34 (Doctor Kat):  
-Reliability. As far as the hacker community is concerned, encryption does not exist because the encryption methods that are in the United States today have been hacked.
+And reliability. As far as the hacker community is concerned, encryption does not exist because the encryption methods that are in the United States today have been hacked.
 
 [02:54:15] Art Bell:  
 Well, in all probability, yeah. That we talk about that really. In other words, the newer encryption methods, for all we know, there are little doors specifically that were designed with the help of intelligence people. That kind of thing, right?
@@ -5182,11 +5221,11 @@ So I guess a telephone to a blind person is their connection to the world.
 [02:58:43] John Draper:  
 This, yeah, this was like in the '60s. And in the '60s, a freak is also and also is also something
 
-[02:58:54] Art Bell:  
-To care see
+[02:58:53] Art Bell:  
+Ah, see.
 
 [02:58:55] John Draper:  
-For an outsider or pushing outside the establishment.
+For an outsider or a person outside the establishment.
 
 [02:58:59] Art Bell:  
 Somebody different.

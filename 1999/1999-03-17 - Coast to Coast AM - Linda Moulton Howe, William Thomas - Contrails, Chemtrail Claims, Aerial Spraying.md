@@ -733,7 +733,19 @@ This says, "The lab director of Aquatech in -"
 Ah, yes.
 
 [01:44:26] Art Bell:  
-You are familiar? "In Marion, Ohio, using samples taken from JP-8 contaminated fields of Maryland and Pennsylvania, reported that ethylene dibromide has been the contaminant in the fuel and water samples submitted by farmers, pilots, and tanker drivers. EDB is one of the most tightly controlled EPA substances, and was banned in 1983 due to its carcinogenicity and as a carcinogen, in other words. EDB is a pesticide that apparently is being placed in jet fuel and dispersed on a daily, almost non-stop basis in our skies. The lines filling our skies are not contrails. The lines are dispersed and may linger on for hours, slowly filtering down to unsuspecting pests." I guess we're the pests. Have you heard about this?
+You are familiar?
+
+[01:44:29] William Thomas:  
+I am.
+
+[01:44:29] Art Bell:  
+"In Marion, Ohio,"
+
+[01:44:31] William Thomas:  
+Mm-hmm.
+
+[01:44:31] Art Bell:  
+"using samples taken from JP-8 contaminated fields of Maryland and Pennsylvania, reported that ethylene dibromide has been the contaminant in the fuel and water samples submitted by farmers, pilots, and tanker drivers. EDB is one of the most tightly controlled EPA substances, and was banned in 1983 due to its carcinogenicity and as a carcinogen, in other words. EDB is a pesticide that apparently is being placed in jet fuel and dispersed on a daily, almost non-stop basis in our skies. The lines filling our skies are not contrails. The lines are dispersed and may linger on for hours, slowly filtering down to unsuspecting pests." I guess we're the pests. Have you heard about this?
 
 [01:45:26] William Thomas:  
 Oh, absolutely. The ethylene dibromide receives seven pages on the EPA's hazardous materials list. It is a known carcinogen. It must be handled with extreme caution. I'm told that fuel handlers have gotten so sick and even died from this that they've complained to the airline industry and to the military. It attacks male and female reproductive systems, but it primarily affects the upper respiratory tract, leading to severe coughing, a dry cough, shortness of breath.

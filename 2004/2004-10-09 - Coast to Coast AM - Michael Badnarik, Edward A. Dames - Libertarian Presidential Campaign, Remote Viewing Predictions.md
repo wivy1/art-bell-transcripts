@@ -1222,13 +1222,13 @@ Yeah, yeah, it does.
 It does. How much?
 
 [01:38:50] Ed Dames:  
-Yeah, I won't tell you how many gold bars because that would give away the treasure. But it's a number of gold bars and a whole bunch of gold coins.
+Yeah, I won't tell you how many gold bars because that would give away the treasure. But it's a number of gold bars and a whole bunch of gold coins. Okay?
 
-[01:38:59] Art Bell:  
-Okay. Yes. So it's-
+[01:39:00] Art Bell:  
+Yes.
 
 [01:39:01] Ed Dames:  
-Not that many hundred pounds, but that'll be in a trunk. That'll be in a trunk of a car or the back of a jeep. So when we pop that and let you play with that stuff there, that'll be our photo op.
+So it's not that many hundred pounds, but that'll be in a trunk. That'll be in a trunk of a car or the back of a jeep. So when we pop that and let you play with that stuff there, that'll be our photo op.
 
 [01:39:15] Art Bell:  
 You're some weird guy, and you're going to come to my house.

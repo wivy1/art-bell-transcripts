@@ -1426,10 +1426,16 @@ I think he is hoping to see, at least, hopefully, the to get through the warning
 Before he's dead.
 
 [01:25:13] Kathleen A. Keating:  
-Before he's dead, and this is a key point to everybody in the world: Catholic, Muslim, atheist, whatever. There is going to be a coup in Rome that's going to try to get him out of there, one way or the other. Either by a coup. A
+Before he's dead, and this is a key point to everybody in the world: Catholic, Muslim, atheist, whatever. There is going to be a coup in Rome that's going to try to get him out of there, one way or the other. Either by-
+
+[01:25:27] Art Bell:  
+A coup?
+
+[01:25:28] Kathleen A. Keating:  
+A coup.
 
 [01:25:29] Art Bell:  
-Coup. Now, I'm not a Catholic, so I don't know. But what little I do know is that popes stay there until they die.
+I- Now, I'm not a Catholic, so I don't know. But what little I do know is that popes stay there until they die.
 
 [01:25:36] Kathleen A. Keating:  
 That's right.
@@ -1723,7 +1729,19 @@ Can't even imagine it, Kathleen.
 No, you can't, and that's the problem. I think people, you know, they hear about this warning and they think, well, it's just a spiritual thing, but there are physical things that you have to do to get through this, and God knows, praying would help. I think that that would help alleviate things. Prophets are talking about covering your windows, and once this warning starts at the pre-dawn time,
 
 [01:41:24] Art Bell:  
-People want specifics. So let me read you what I've got, and since it's been right so far, let's see if Peter has it right. It says what to do for protection during the three three days. As soon as you perceive the disturbed signs of the very cold night, go inside, shut and lock all doors and windows, pull down the shades, keep doors and windows well covered. Go and stay away from doors and windows. Do not look out. Do not go outside for any reason. Do not talk to anyone outside. Anyone who looks or goes out will be will die immediately. The wrath of God is holy, and He does not want us to see it. 
+People want specifics. So let me read you what I've got, and-
+
+[01:41:27] Kathleen A. Keating:  
+Sure.
+
+[01:41:28] Art Bell:  
+Since it's been right so far, let's see if-
+
+[01:41:29] Kathleen A. Keating:  
+Sure.
+
+[01:41:30] Art Bell:  
+Person has it right. It says what to do for protection during the three three days. As soon as you perceive the disturbed signs of the very cold night, go inside, shut and lock all doors and windows, pull down the shades, keep doors and windows well covered. Go and stay away from doors and windows. Do not look out. Do not go outside for any reason. Do not talk to anyone outside. Anyone who looks or goes out will be will die immediately. The wrath of God is holy, and He does not want us to see it. 
 
 Light your blessed candles. All will be black. The only thing which will give light will be blessed wax candles. Even these will not burn in the houses of the godless and scoffers. Once lit, nothing will put them out in the houses of the believers. Be sure to keep a supply of blessed wax candles in your home. Holy water to be sprinkled freely about the house, especially the doors and windows. Bless yourself and others with it. Drink it. Anoint your senses with it. Your hands, feet, and forehead. Keep a sufficient supply of food, water, and blankets, and so forth. Is that what you have heard?
 

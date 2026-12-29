@@ -407,10 +407,10 @@ She wants to know why a woman has never won the World Series of Poker.
 I know what this leading up to. Well, and
 
 [00:28:33] Art Bell:  
-No, you don't, because even I don't. Why hasn't a woman ever won? And will? Do you think one ever will? But no,
+No, you don't, because even I don't. Why hasn't a woman ever won? And will? Do you think one ever will? But wh-
 
 [00:28:41] Amarillo Slim:  
-And see, y'all are going back when several years ago when that lady got hold about oh she got hold of seven or eight hundred thousand, about 800,000 in less than two hours in one of our big tournaments. So I was doing an interview with UPI in there in the sombrero room during a break, and naturally she stuck her goat smelling fanny right in the middle of it, and said, "Well, looks like Slim, I'm going to find to be the first woman that wins the World Series of Poker." Now I did not say if a woman wins it. I said very well, I said, Miss, if you win it, you can take a dull knife and cut my throat. Well, by the time guys like you got hold of it, I was quoted as saying, "If a woman ever won it, they'd cut my throat." So every year during the World Series of Poker, some lady will get hold of a few hundred thousand or else.
+No, and see, y'all are going back when several years ago when that lady got hold about oh she got hold of seven or eight hundred thousand, about 800,000 in less than two hours in one of our big tournaments. So I was doing an interview with UPI in there in the sombrero room during a break, and naturally she stuck her goat smelling fanny right in the middle of it, and said, "Well, looks like Slim, I'm going to find to be the first woman that wins the World Series of Poker." Now I did not say if a woman wins it. I said very well, I said, Miss, if you win it, you can take a dull knife and cut my throat. Well, by the time guys like you got hold of it, I was quoted as saying, "If a woman ever won it, they'd cut my throat." So every year during the World Series of Poker, some lady will get hold of a few hundred thousand or else.
 
 [00:29:37] Art Bell:  
 No, Amarillo, now listen to me now. I wasn't going down that trail. I really, I wanted to know. I mean, why hasn't a woman won? I mean, just the plain odds. It's got to be something different.
@@ -632,7 +632,7 @@ So he's insinuating there's something wrong with it.
 Yeah.
 
 [00:41:12] Amarillo Slim:  
-So I scolded him and had him pick my stuff up and it to me, and I said, "Well, it's obvious you think there was something wrong with it. So let me tell you what, do. You think of some place we can go? I said we'll go to a theater, a bowling alley, the police station, anywhere there's 30 people. We'll bet again. Now one of the wise guys that was down there says, 'Hell, why don't we call thirty taxi cabs?' I said, 'Y'all call them, and we won't ask them nothing. In Texas, they've got a little identity badge that hangs over that visor.'
+So I scolded him and had him pick my stuff up, hand it to me, and I said, "Well, it's obvious you think there was something wrong with it. So let me tell you what, do. You think of some place we can go? I said we'll go to a theater, a bowling alley, the police station, anywhere there's 30 people. We'll bet again. Now one of the wise guys that was down there says, 'Hell, why don't we call thirty taxi cabs?' I said, 'Y'all call them, and we won't ask them nothing. In Texas, they've got a little identity badge that hangs over that visor.'
 
 [00:41:45] Art Bell:  
 We're almost out of time here, y'all.
@@ -641,7 +641,7 @@ We're almost out of time here, y'all.
 All right, let me tell you. So anyway, we called 30 cabs, and I paid off the last 17 drivers because the thirteenth driver had the same birthday as number nine.
 
 [00:41:57] Art Bell:  
-In your gambling life, Amarillo, Lazar. How much money? Just guessing. How much money do you think you bet, one way or the other, win and lose and all together? How much money passed through your hands in bets?
+In your gambling life, Amarillo, how much money? Just guessing. How much money do you think you bet, one way or the other, win and lose and all together? How much money passed through your hands in bets?
 
 [00:42:07] Amarillo Slim:  
 Oh, you couldn't. It's not all wins. See, it's there's. You have some sizable losses too.
@@ -827,13 +827,19 @@ It looked like it had been done by from a mold or something, right?
 Like a giant injection mold of some sort. But so that's it's yeah. I mean, that was probably the most obvious thing you'd notice when you walk in there. It just didn't look conventional at all.
 
 [00:54:34] Art Bell:  
-Any idea again? I mean, from that, could you see? But what? How did they navigate this thing? Were there buttons? Were there joysticks? Were there what sort of
+Any idea again? I mean, from that, could you see? But what? How did they navigate this thing? Were there buttons? Were there joysticks? Were there- What sort of-
 
 [00:54:45] Bob Lazar:  
-I have no idea,
+I have no idea.
 
 [00:54:46] Art Bell:  
-No idea, and so you would have no idea then how they back engineered. It would have to be a pretty dangerous thing to take a craft that you just had and try to figure out how to fly the damn thing.
+No idea.
+
+[00:54:47] Bob Lazar:  
+No.
+
+[00:54:48] Art Bell:  
+And so you would have no idea then how they back engineered. It would have to be a pretty dangerous thing to take a craft that you just had and try to figure out how to fly the damn thing.
 
 [00:54:59] Bob Lazar:  
 I imagine so, and from the stories I've heard, that it was quite a dangerous thing. But unfortunately, a lot of this went on way before I ever got there, and obviously they had at least found out to some extent how some of the systems and subsystems operated.
@@ -1072,8 +1078,11 @@ You obviously thought they were going to kill you.
 [01:15:41] Bob Lazar:  
 Oh, no question.
 
+[01:15:45] Art Bell:  
+Um-
+
 [01:15:45] Bob Lazar:  
-That was the impetus for going on the news.
+That was the impetus for going on the news that one night.
 
 [01:15:47] Art Bell:  
 Yeah, yeah, and the famous or infamous Channel Eight thing.
@@ -1211,10 +1220,16 @@ Yeah, Jon Farhat and I have a project going down there, and it's yeah, it's a de
 Yeah, but how does a person go about getting a missile silo in the first place? I mean, who do you approach?
 
 [01:23:50] Bob Lazar:  
-Well, I think they're actually on the internet. If you type in missile silo, there are a few left for sale, but they are pretty neat. It's I believe the main where the missile sits is 200 feet deep, and you know these places are quite a deal compared to what the government paid for them. I think they paid close to $13 million just for the concrete.
+Well, I think they're actually on the internet. If you type in missile silo, there are a few left for sale, but they are pretty neat. It's I believe the main where the missile sits is 200 feet deep, and you know these places are quite a deal compared to what the government paid for them. I think they paid-
+
+[01:24:14] Art Bell:  
+Oh.
+
+[01:24:15] Bob Lazar:  
+Close to $13 million just for the concrete.
 
 [01:24:17] Art Bell:  
-Oh, all bad
+Oh, I'll bet.
 
 [01:24:18] Bob Lazar:  
 To build these places, and it's literally bombproof. You can set a you know a thermonuclear bomb on the door and set it off and still be drinking beer inside for a while.
@@ -2396,13 +2411,25 @@ Okay. This is Alan from Colorado, and I have three questions, so I hope you can 
 All right.
 
 [02:34:45] Caller 3 (Alan):  
-My first question is: If Aldrich Ames of the CIA can go to jail for so many years because he revealed government secrets, how is it that Bob, you know, was able to pull this off? And then my second.
+My first question is: If Aldrich Ames of the CIA can go to jail for so many years because he revealed government secrets, how is it that Bob, you know, was able to pull this off? And then my second question-
 
-[02:35:02] Art Bell:  
-Okay, well, let's do them one at a time, Bob. Pretty good question. If you'd been revealing secrets of the magnitude that we've been talking about tonight, well, of course I can't answer.
+[02:35:05] Art Bell:  
+Okay, well, let's do them one at a time.
 
-[02:35:16] Bob Lazar:  
-Well, what would you jail me for? You know, we know when somebody gives away, you know, secrets, satellite secrets or other technology secrets, and you know that information has to be brought out. So, okay, you're going to take me to court and say, okay, you release the information. What did he release? Oh, well, secret stuff. Well, what? You know, they, you're not going to trick them into admitting what they're trying to keep secret.
+[02:35:07] Caller 3 (Alan):  
+Okay.
+
+[02:35:07] Art Bell:  
+Bob. Pretty good question. If you'd been revealing secrets of the magnitude that we've been talking about tonight, well, of course I can answer my own question.
+
+[02:35:19] Bob Lazar:  
+Well, what would you jail me for? You know-
+
+[02:35:22] Caller 3 (Alan):  
+Oh, I-
+
+[02:35:22] Bob Lazar:  
+You know when somebody gives away, you know, secrets, satellite secrets or other technology secrets, and you know that information has to be brought out. So, okay, you're going to take me to court and say, okay, you release the information. What did he release? Oh, well, secret stuff. Well, what? You know, they, you're not going to trick them into admitting what they're trying to keep secret.
 
 [02:35:42] Art Bell:  
 Yeah, and something of this magnitude. Exactly. So, so I guess I would answer that caller. I mean, after all, if they charged him with something, they would simply underscore everything he said. Next question.

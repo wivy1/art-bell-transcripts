@@ -849,10 +849,10 @@ Why wasn't Pat Buchanan screaming bloody murder?
 Well, wait a minute. So anyway, what happened was: is the next day in the paper, the people noticed that 10% of the Pat Buchanan's vote was shaved, and Dole was added 3%.
 
 [00:51:30] Art Bell:  
-And
+Mm-hmm.
 
 [00:51:31] James Collier:  
-Then when you call up the election supervisors in any county in Iowa, and you can do this, anybody listening, and say, "How'd you get the numbers?" They said, "Well, the media gave them to us, and that they whatever the media said is what got recorded, And that was NES, the network pool. Now Buchanan goes to New Hampshire, and we have a story in the book about how Bush rigged the New Hampshire primary to beat Dole in '88, and how Sununu was the beneficiary of that.
+And then when you call up the election supervisors in any county in Iowa, and you can do this, anybody listening, and say, "How'd you get the numbers?" They said, "Well, the media gave them to us, and that they whatever the media said is what got recorded, And that was NES, the network pool. Now Buchanan goes to New Hampshire, and we have a story in the book about how Bush rigged the New Hampshire primary to beat Dole in '88, and how Sununu was the beneficiary of that.
 
 Anyway, they run an ad in the New Hampshire newspaper, the Manchester paper, and if you go to Pat Buchanan's page on the internet, you'll see this ad that I'm talking about, and it says, "We've read Votescam." Now I didn't know they were going to do that. They said, "We've read Votescam, and we know you rig elections. Don't do it this time." Full page, and so Buchanan wins. Now the media the next day says it's the last one Pat's ever going to win. You know the moment the momentum in '88 carried the wimp Bush all the way. He loses his wimp status and goes all the way on momentum. But Buchanan's the first guy who has no momentum after winning, so they cream him on all the Super Tuesdays after that across the country, every primary, and 51% and 62% schematically across the country. And that's another thing to watch for in these elections. You'll see at seven oh one when Brokaw, Rather and Jennings come on and give you the numbers based on a phony exit poll in the East. Those numbers will not change all night.
 
@@ -1326,19 +1326,25 @@ Nashville.
 All right.
 
 [01:13:32] Caller 7:  
-I work for a local television station, and in the news department. And I know that every reporter there would love to take this kind of a story, if the evidence is there. Yeah,
+I work for a local television station, and in the news department. And I know that every reporter there would love to take this kind of a story, if the evidence is there.
 
 [01:13:45] Art Bell:  
-That's what I thought
+Yeah, that's what I thought too.
 
-[01:13:45] Caller 7:  
-Too. It seems ridiculous that there's not a judge anywhere who would, who's not corrupt. That there's not a reporter anywhere that's not in on the scam. I
+[01:13:46] Caller 7:  
+It seems ridiculous that there's not a judge anywhere who would, who's not corrupt. That there's not a reporter anywhere that's not in on the scam.
 
 [01:13:57] James Collier:  
-Guarantee. How do you vote in that county? And what kind of equipment?
+I guarantee you- What do you- How do you vote in that county? And what kind of equipment?
 
 [01:14:01] Caller 7:  
-I honestly can't tell you, because I just moved into the county.
+I honestly can't tell you-
+
+[01:14:03] James Collier:  
+Well-
+
+[01:14:03] Caller 7:  
+Because I just moved into the county.
 
 [01:14:05] James Collier:  
 Okay, so that's your problem. When you go investigate yourself, you're going to find out what I said, and you'll, and and if you do try to do the story, they'll fire you. Many have. Burnham of the New York Times was fired, and we print that story. And there, for printing an article saying that Admiral Poindexter of the National Security Administration in the White House under Ronald Reagan did a report saying that the elections are rigged in America with computer, and they fired Burnham for that.
@@ -2560,10 +2566,10 @@ They own the polls. The media owns the polls. Check it out. It's ABC poll, NBC p
 Well, look.
 
 [01:52:57] James Collier:  
-They own the exit polls, and they own the what comes after 7 o'clock. They
+They own the exit polls, and they own the what comes after 7 o'clock. They own the exit poll.
 
 [01:53:03] Art Bell:  
-Own the exit polls. All right, they own the polls. They own the polls. But if you, for example, go to Gallup. And
+Well, they own the polls. All right, they own the polls. They own the polls. But if you, for example, go to Gallup. And
 
 [01:53:08] James Collier:  
 Gallup, ABC.
@@ -3204,10 +3210,16 @@ Yeah, Arthur Harry in Phoenix, we got cut off about 20 minutes ago, just as you 
 Oh yes, sorry to hear that.
 
 [02:27:14] Caller 25 (Harry):  
-Yeah. Anyway, to continue our conversation, I have a theory on why the media seem to be so uniformly opposed to letting the people know anything about this vote fraud situation. I think it's probably much the same idea as what's behind the Brookings report from years ago about letting people know about UFOs and alien visitations. The civil disorder that would follow a general knowledge of the perversion of our
+Yeah. Anyway, to continue our conversation, I have a theory on why the media seem to be so uniformly opposed to letting the people know anything about this vote fraud situation. I think it's probably much the same idea as what's behind the Brookings report from years ago about letting people know about UFOs and alien visitations. The civil disorder that would follow a general knowledge of the perversion of our-
 
 [02:27:41] Art Bell:  
-You're damn right sacred ballot. Yeah, it'd be very severe. That's why those are very, very serious allegations, sir. Yes, I appreciate the call. I don't know which part of it or how much of it I buy. I buy some of it. I don't buy all of it. Maybe my mind doesn't want to let me buy all of it. This is still America, and I just don't want to believe it's going on. I think that's a natural reaction, most Americans. So, we will look into it. East of the Rockies, you're on the air. Good morning.
+You're damn right.
+
+[02:27:42] Caller 25 (Harry):  
+Sacred ballot.
+
+[02:27:43] Art Bell:  
+Yeah, it'd be very severe. That's why those are very, very serious allegations, sir. Yes, I appreciate the call. I don't know which part of it or how much of it I buy. I buy some of it. I don't buy all of it. Maybe my mind doesn't want to let me buy all of it. This is still America, and I just don't want to believe it's going on. I think that's a natural reaction, most Americans. So, we will look into it. East of the Rockies, you're on the air. Good morning.
 
 [02:28:15] Caller 30 (Tom):  
 Hi, Art. It's Tom from Clarksville, Tennessee.
@@ -4336,10 +4348,16 @@ What difference will it make? Nobody will believe them anyway.
 I think they're going to prove it. They'll be able to, you know, they're going to have to back it up with something. But there's an there's going to be enough money to make somebody talk, or he's going to aggravate somebody. OJ's going to aggravate one of these people, and this might happen five years from now.
 
 [03:06:41] Art Bell:  
-Again, it wouldn't matter. I mean, he's already been acquitted. No, no, that
+Again, it wouldn't matter. I mean, he's already been acquitted.
+
+[03:06:44] Caller 43:  
+No, no, that won't-
+
+[03:06:45] Art Bell:  
+Can't be tried again.
 
 [03:06:45] Caller 43:  
-Won't. No, it'll just ease up some minds. You know, it'll just ease some minds of people that it'll kind of bring it to a little bit of closure. Maybe you might say.
+No, it'll just ease up some minds. You know, it'll just ease some minds of people that it'll kind of bring it to a little bit of closure. Maybe you might say.
 
 [03:06:55] Art Bell:  
 You know, it'd really be a kick if OJ didn't do it and the real, real people who did it were caught.

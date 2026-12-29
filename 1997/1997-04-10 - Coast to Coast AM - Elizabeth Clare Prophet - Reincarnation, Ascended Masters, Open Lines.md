@@ -1634,13 +1634,13 @@ I'm the guy that used to post on your news group back before it was invaded abou
 I see.
 
 [02:02:36] Caller 16:  
-Anyway, it seems that you were kind of affected by her, and I was kind of interested in reversing your question and what we thought to like, what you thought. I've never heard you.
+Anyway, it seems that you were kind of affected by her, and I was kind of interested in reversing your question and what we thought to like, what you thought. I've never heard you-
 
 [02:02:50] Art Bell:  
-All right,
+All right. I'm-
 
 [02:02:50] Caller 16:  
-On. Really say that you, you know, reincarnation seemed to be making sense to you there.
+Really say that you, you know, reincarnation seemed to be making sense to you there.
 
 [02:02:55] Art Bell:  
 Reincarnation has made sense to me for a long time, sir. A long time prior to talking to Ms. Prophet, it was an honor to speak with her. But I've considered that as a possibility. Now, underline possibility because I'm not so sure of anything. I wish I had faith in one single thing. I don't. That's my cross to bear.

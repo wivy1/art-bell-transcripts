@@ -11,7 +11,13 @@ And then there's some in the middle. It's the stuff in the middle I'm really, yo
 Sure, go ahead.
 
 [00:00:14] Richard C. Hoagland:  
-Observations by NASA's 2001 Mars Odyssey spacecraft show a global view of Mars in intermediate energy or epithermal neutrons. Soil enriched by hydrogen. Remember, water is H2O, hydrogen plus oxygen.
+Observations by NASA's 2001 Mars Odyssey spacecraft show a global view of Mars in intermediate energy or epithermal neutrons.
+
+[00:00:24] Art Bell:  
+Uh-huh.
+
+[00:00:25] Richard C. Hoagland:  
+Soil enriched by hydrogen. Remember, water is H2O, hydrogen plus oxygen.
 
 [00:00:30] Art Bell:  
 Yes.

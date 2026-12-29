@@ -1287,10 +1287,10 @@ No, it's a non-issue to me as far as the information we've been given so far. It
 Okay. If that's true, and Buchanan said something like that, he said it's a bunch of lies, but he still cut Pratt loose.
 
 [02:02:12] Caller 12 (Alan):  
-Right. That
+Right. What does that mean?
 
 [02:02:12] Art Bell:  
-Does that. That's political expediency in the place I come from.
+That's political expediency in the place I come from.
 
 [02:02:16] Caller 12 (Alan):  
 Yeah, well, it's just you know catering to the masses. People are going to react to it, so he's catering to the votes he wants to get.
@@ -1658,16 +1658,16 @@ Oh, okay.
 And they run commercials in it, and we run commercials as a network in it.
 
 [02:23:49] Caller 18 (Dave):  
-But art.
+But Art-
 
 [02:23:50] Art Bell:  
-And that's the way it works. And so. That's
+And that's the way it works. And so if a-
 
 [02:23:51] Caller 18 (Dave):  
-So dancy for your
+That's so lousy for your fans.
 
 [02:23:53] Art Bell:  
-Fans. Well, look, if a radio station gets an opportunity to make money,
+Well, look, if a radio station gets an opportunity to make money,
 
 [02:23:57] Caller 18 (Dave):  
 They're going to.
@@ -1853,16 +1853,16 @@ No, wrong. I mean, perhaps the greatest power that a president had has is that o
 Right. Well,
 
 [02:31:00] Art Bell:  
-And that's and that's one thing that Clinton really does very well is
+And that's and that's one thing that Clinton really does very well is-
 
 [02:31:03] Caller 20 (Mike):  
-Very good. He's a Leo.
+He's very good. He's a Leo.
 
 [02:31:04] Art Bell:  
 He talks.
 
 [02:31:05] Caller 20 (Mike):  
-He's very good at it.
+Like me. He's very good at it.
 
 [02:31:06] Art Bell:  
 Well, he is good at it, sir. I have no idea whether he is as you are a Leo. I don't even know what he is. First-time caller line, you're on the air.
@@ -2030,10 +2030,16 @@ It would be. The main point is I wanted to separate childbearing from living tog
 Well, I do, but that's the left. I do, but see, then that makes my point that the moment we begin moving off the road that we're on now, there is not going to be an end to it, but maybe there'll be an end to us.
 
 [02:39:28] Caller 22 (Mike):  
-Well, what what would be the? If I think it would add responsibility to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom
+Well, what what would be the? If I think it would add responsibility to partners who have to decide whether or not to have a child, you would no longer have the same tax penalties and tax benefits that now put incentives in all the wrong places, and there would be no negative stigma to any two people wanting to live together under a contractual basis and keep the privacy of what goes on in their bedroom to them.
 
-[02:39:59] Art Bell:  
-To them. Ah, I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,
+[02:40:01] Art Bell:  
+Ah.
+
+[02:40:01] Caller 22 (Mike):  
+So you wouldn't have to-
+
+[02:40:02] Art Bell:  
+I guess I'm just arguing that once we begin down that road, it's a long road, and it doesn't stop where you suggest it might stop, and it leads to not a place that I want to go. Well,
 
 [02:40:16] Caller 22 (Mike):  
 I guess it would stop where the public would let it stop in terms of what they would legislate along the lines of bigamy, for example.
@@ -2348,10 +2354,10 @@ You mean I missed them in a night, the whole night? I didn't get to the Statler 
 Well, hey, I'm getting pretty concerned here.
 
 [02:51:31] Art Bell:  
-Oh well, sir. Not
+Oh well, sir. Not-
 
 [02:51:33] Caller 26 (Nomad):  
-Up. You can bring those out for me. I sure would appreciate to wrap up the night. Woo!
+You can bring those out for me. I sure would appreciate it, to wrap up the night. Woo!
 
 [02:51:37] Art Bell:  
 All right. From Denver, huh? Is Denver a big country music area?
@@ -2393,22 +2399,22 @@ Oh, I agree with you, but when you're talking several hundred miles, you have to
 We had. It's true, but the Chinese the Chinese, sir, can rain down missile after missile after missile on Taiwan.
 
 [02:53:06] Caller 27 (Lee):  
-But Taiwan could respond in
+But Taiwan could respond in kind.
 
 [02:53:08] Art Bell:  
-Kind. I'm not so sure about that. When was
+I'm not so sure about that. When was last-
 
 [02:53:11] Caller 27 (Lee):  
-Last they do have a missile technology that we gave them in the late '60s and early '70s, which I'm sure they have worked on since that time.
+They do have a missile technology that we gave them in the late '60s and early '70s, which I'm sure they have worked on since that time.
 
 [02:53:22] Art Bell:  
 Well, either way, all I'm saying is it would be bloody. It certainly would be bloody, and it even might be likely if this election elects a president and decides to a mandate independence. I think China will strike out one way or the other, and if it begins, it's going to be awful, and we're going to have a choice to make, not an easy one.
 
 [02:53:46] Caller 27 (Lee):  
-I think the choice we need to make is we need to support a fellow democracy, and I think we should recognize their independence because if we were to, then the European countries would, your Asian countries would follow along, and I think that would put China in a box where they couldn't really do a lot without China. China
+I think the choice we need to make is we need to support a fellow democracy, and I think we should recognize their independence because if we were to, then the European countries would, your Asian countries would follow along, and I think that would put China in a box where they couldn't really do a lot without having the world condemn it.
 
 [02:54:10] Art Bell:  
-Doesn't. No, you know China doesn't give a rat's back end about what the world thinks. They proved that at Tiananmen Square, and they prove it again. China is still a absolutely rock hard communist nation. Don't ever make any mistake about that. Politically, they're as rock hard communist as they've ever been, sir. I appreciate the call, and we're going to have to spend more time on that. And unfortunately, I'm afraid we're going to get the opportunity. West of the Rockies, you're on the air without much time here.
+China- China doesn't- no, you know China doesn't give a rat's back end about what the world thinks. They proved that at Tiananmen Square, and they prove it again. China is still a absolutely rock hard communist nation. Don't ever make any mistake about that. Politically, they're as rock hard communist as they've ever been, sir. I appreciate the call, and we're going to have to spend more time on that. And unfortunately, I'm afraid we're going to get the opportunity. West of the Rockies, you're on the air without much time here.
 
 [02:54:43] Caller 28:  
 Hello,

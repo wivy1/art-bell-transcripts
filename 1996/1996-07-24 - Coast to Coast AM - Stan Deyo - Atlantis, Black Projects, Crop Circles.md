@@ -2703,10 +2703,10 @@ And it literally sucks light in, right?
 Well, it just doesn't let it out.
 
 [02:29:23] Art Bell:  
-Ah. And
+Ah.
 
 [02:29:24] Caller 39:  
-It also can, yeah, it can suck it in too.
+And it also can, yeah, it can suck it in too.
 
 [02:29:26] Art Bell:  
 Well, right. The gravitational pull is such that it literally is so strong it pulls light in. That's my understanding, anyway.

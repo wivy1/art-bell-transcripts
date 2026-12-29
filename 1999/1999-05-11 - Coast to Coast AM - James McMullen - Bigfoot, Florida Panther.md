@@ -2104,7 +2104,7 @@ Yes. I must confess that twice in 23 years, I was approached by black bear. At n
 Yeah, I was going to ask, what is the - if you were to give somebody advice if they were to come upon a bear and you're staring at each other for that second, both no doubt in some form of terror, is it best to be still or run?
 
 [02:26:10] James McMullen:  
-Well, I tell you what, in my opinion, I would the nearest tree I could climb and get up as high as I can. I know that people have read these articles in some of the magazines about if a bear approaches you, lay down and act like you're dead. And I ain't about to do that with black bear and surely not a grizzly or brown. There are too many incidents where bears have got in close to humans and did a real job on them. I'll take my chances running and climbing that tree or jumping into a river.
+Well, I tell you what, in my opinion, I would run to the nearest tree I could climb and get up as high as I can. I know that people have read these articles in some of the magazines about if a bear approaches you, lay down and act like you're dead. And I ain't about to do that with black bear and surely not a grizzly or brown. There are too many incidents where bears have got in close to humans and did a real job on them. I'll take my chances running and climbing that tree or jumping into a river.
 
 [02:26:41] Art Bell:  
 I'm with you.

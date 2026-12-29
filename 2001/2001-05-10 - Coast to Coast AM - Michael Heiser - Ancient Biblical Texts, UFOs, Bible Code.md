@@ -596,7 +596,7 @@ But that would be great. I mean, my credentials are on the website. You know, I 
 All right, but bottom line, you're saying there is at the top a singular God
 
 [00:55:41] Michael Heiser:  
-In Israelite religion
+In Israelite religion, yes.
 
 [00:55:42] Art Bell:  
 That always was. Yeah, and that's an interesting concept all by itself. Always was.

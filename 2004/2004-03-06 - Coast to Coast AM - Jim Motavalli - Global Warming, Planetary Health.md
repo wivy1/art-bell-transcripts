@@ -1655,13 +1655,25 @@ Hey, Jim and Art. Thank you very much for the work that you're doing.
 Where are you in the South, sir?
 
 [02:14:42] Caller 10:  
-Here, you're right. Actually, I happen to be driving down to a hydrogen project, and I'm in. I'm a climate change mitigation researcher.
+Here, you're right. Actually, I happen to be driving down to a hydrogen project.
+
+[02:14:46] Art Bell:  
+Huh.
+
+[02:14:47] Caller 10:  
+And I'm in- I'm a climate change mitigation researcher.
 
 [02:14:51] Art Bell:  
-I am. You're located in
+And you're located-
 
 [02:14:53] Caller 10:  
-Atlanta, Georgia. On my way down to Blakely, Georgia.
+In Atlanta, Georgia.
+
+[02:14:55] Art Bell:  
+Uh-huh.
+
+[02:14:55] Caller 10:  
+On my way down to Blakely, Georgia.
 
 [02:14:57] Art Bell:  
 Well, that was just a wild psychic guess plus your accent.

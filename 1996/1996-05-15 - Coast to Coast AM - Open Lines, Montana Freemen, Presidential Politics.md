@@ -391,10 +391,16 @@ Do you think it'll be any good?
 I think it's got two super fights.
 
 [00:40:03] Art Bell:  
-What What number is it now? What are they? Number nine. Number nine,
+What number is it now? What are they up to?
 
-[00:40:07] Caller 8 (Brian):  
-Huh?
+[00:40:05] Caller 8 (Brian):  
+Number nine, I think.
+
+[00:40:06] Art Bell:  
+Number nine, huh?
+
+[00:40:08] Caller 8 (Brian):  
+Also-
 
 [00:40:08] Art Bell:  
 Although all I can tell you is the last time I watched, I was disappointed. There was not enough
@@ -589,7 +595,13 @@ Yeah.
 Thank you very much for the call, and that would be my advice to them. Even though I don't agree with their cause, I would say at this point, you really ought to come out, and at the very least, you certainly ought to get the women and children the hell out of there. And that's what real men would do, knowing what is probable. You know, if you're going to find it out, if that is what you decide to do, then that's, I guess, your choice. I'm talking to them now. It really is your choice, you know, and I know that maybe that's what you want to do. But I wouldn't take the women and children with me. If you're going to have bullets end this, then get them out of there. East of the Rockies, you're on the air. Hello.
 
 [00:51:13] Caller 11:  
-Hi, Art. Hi. Hi, great. I love your show. Okay, I have a question and I have a comment.
+Hi, Art.
+
+[00:51:14] Art Bell:  
+Hi.
+
+[00:51:15] Caller 11:  
+Hi, great. I love your show. Okay, I have a question and I have a comment.
 
 [00:51:19] Art Bell:  
 All right.
@@ -928,7 +940,25 @@ I agree with you.
 Anyway, because you Know he's older now, and he's probably ready to wrap up his Senate career.
 
 [01:06:49] Caller 15 (Shane):  
-I believe he earned the presidency of this country. No, no, no. Whether he makes a mistake in it or not, I think he has a right at a shot at it.
+I believe he earned the presidency of this country.
+
+[01:06:51] Art Bell:  
+No, no, no, no.
+
+[01:06:52] Caller 15 (Shane):  
+And whether he makes a mistake
+
+[01:06:53] Art Bell:  
+No.
+
+[01:06:53] Caller 15 (Shane):  
+In it or not, I think
+
+[01:06:55] Art Bell:  
+Oh, no.
+
+[01:06:55] Caller 15 (Shane):  
+He has a right at a shot at it, at least.
 
 [01:06:57] Art Bell:  
 No. All right. Well, I appreciate your call. I disagree with that. He has not earned it. You don't earn the presidency. The presidency is not an automatic award done or given for work well done. It just isn't. It's something that you get because you have convinced the American people that you are going to take America in the right direction. It's not a reward for good congressional service or long congressional service, and you do not automatically accede to the presidency of the United States because of tenure. He's done the right thing. Bob Dole has done the right thing, leaving the Senate, leaving the majority position that he had, is definitely the right thing. And what the hell? It's going to be a grinding, rough battle for the next five or six months, whatever it is. It's going to be rough, and he's going to have to devote his full attention to it, or he does not stand a chance. And maybe he does have a chance now. But you definitely don't sort of earn the presidency. Well, you earn it, but you don't. It's not automatically conferred upon you because you have so much tenure. That's not the nature of the presidency. So this is a good beginning for Bob Dole. Good beginning. Now, if he capitalizes on this and if he begins to put his energy into campaigning, you never know. You never know. First-time caller line, you're on the air.
@@ -1003,16 +1033,28 @@ So what? Congress authorized the Federal Reserve to do what it does.
 Well, that is against our Constitution. It's illegal. They shouldn't be able to print money. Congress is the only people able to print money.
 
 [01:10:45] Art Bell:  
-Well, look. Even I don't want to get really get into that argument because it'll go nowhere fast. But even assuming that that argument is correct, there's no way in hell that justifies their wrong.
+Well, look. Even I don't want to get really get into that argument because it'll go nowhere fast. But even assuming that that argument is correct, there's no way in hell that justifies their wrong. No way.
 
-[01:11:01] Caller 16:  
-No way. They're wrong as far as which aspect. They've got 51 indictments again.
+[01:11:03] Caller 16:  
+They're wrong as far as which aspect. They've got 51 indictments again.
 
 [01:11:07] Art Bell:  
-Yeah. Well. All right. In other words, to issue loans and then bereft of any payment on those loans or even the legality of those loans to issue checks. That's called writing out checks. Now, no. First of
+Yeah. Well, all right.
 
-[01:11:20] Caller 16:  
-All, those-they aren't checks, and it is not their own draft, and they are legal.
+[01:11:08] Caller 16:  
+What are you talking about?
+
+[01:11:08] Art Bell:  
+In other words, to issue liens and then bereft of any payment on those liens or even the legality of those liens, to issue checks. That's called writing hot checks. Now, so the-
+
+[01:11:19] Caller 16:  
+No. First of all, those- they aren't checks.
+
+[01:11:22] Art Bell:  
+And it is not-
+
+[01:11:23] Caller 16:  
+They're loan drafts, and they are legal.
 
 [01:11:24] Art Bell:  
 It is not justified, sir. It is not just. No, they're not legal. If there are not funds to cover them, they're not legal.
@@ -1411,16 +1453,22 @@ Yes.
 And they were going to come and collect them. What would you do?
 
 [01:28:33] Art Bell:  
-I'd be extremely upset. Okay. Wait a minute. Wait a minute. That's first of all, that's not what's happening. No,
+I'd be extremely upset.
+
+[01:28:35] Caller 21:  
+Okay.
+
+[01:28:35] Art Bell:  
+But that's- Wait a minute. Wait a minute. That's- First of all, that's not what's happening. So-
 
 [01:28:44] Caller 21:  
-No, no.
+No, no, no.
 
 [01:28:44] Art Bell:  
-Yes,
+Yes, yes, yes.
 
 [01:28:45] Caller 21:  
-Yes, yes. What, what action would you take?
+What would you do? What action would you take?
 
 [01:28:47] Art Bell:  
 Well, look. Thank you for the call, but you're setting up. You're actually, you are the one with the incongruity. Supporting the Second Amendment and the right to bear arms does not mean that you are justified in taking those arms and holding off law enforcement people. What's matter with you? The Second Amendment supports your right to have arms, not to use them unlawfully. Do you know the difference, sir? It supports your right to have arms for self-defense, not to use them unlawfully, not to go into a Seven Eleven and blow away the owner, not to point the guns at FBI and ATF and start shooting. That is not what the Second Amendment says. Go back and read it again. West of the Rockies, you're on the air.
@@ -1480,7 +1528,13 @@ I've got one thing to say. So far on your-
 Sir, sir, is- Oh, wait a minute, sir. Is it- Sir, sir, is the- Look, I'm going to shut you down until you listen. Is the Federal Reserve wrong in what they're doing? Huh? Is the Federal Reserve wrong in what they're doing? Now he's gone. Goodbye. You know, I'm sick to death of this. We can argue until we're blue in the face about the Federal Reserve. Okay? We can argue until we're blue in the face about it, but there's no way in hell that two wrongs make a right. So even if you think the Federal Reserve is out to lunch, you don't make any damn case at all by calling up here and saying, "Well, they can do it if the Federal Reserve can do it." You're the one with the incongruity. If the Federal Reserve is wrong, then so are they, and that doesn't make it right, does it? And I'm not. I'm not even saying the Fed is wrong. They may be doing some things I don't like, and they may, in effect, be creating money. But they're constitutionally, no. Let me rephrase that. They are, by Congress, charged with doing what they're doing. Now you may screech about the Constitution, and you may be right technically, but that doesn't mean that people can sit in Montana or anywhere else, become a law unto themselves, and begin to write hot checks that just don't wash. Wildcard line, you're on the air.
 
 [01:32:14] Caller 23 (Matt):  
-Good evening, Art. Hello. This is Matt calling from Dos Palos, California.
+Good evening, Art.
+
+[01:32:15] Art Bell:  
+Hello.
+
+[01:32:15] Caller 23 (Matt):  
+This is Matt calling from Dos Palos, California.
 
 [01:32:17] Art Bell:  
 Hi, Matt.
@@ -1657,7 +1711,13 @@ It's a totally fallacious argument. It's ridiculous.
 It's absolutely ridiculous. “Well, they can do it 'cause that's what the Fed does.” Well, it's wrong. A lot of people think the government imports drugs. Well, it doesn't. Certain people in the government, no doubt, are mixed up in drugs, and citing that doesn't mean the drug dealer on the street can tell the cop, “Hey, you can't arrest me. So-and-so's doing it.” Just doesn't work that way. You can never, ever justify wrongdoing by citing other wrongdoing. It just, at least for me, doesn't work that way. It's either right or it's wrong. Both cases, all cases, the law really is the law, and yes, that applies to the federal government and the Fed as well. First-time caller line, you're on the air.
 
 [01:39:21] Caller 27 (Dan):  
-Well, hey, Art. Hello. This is Dan from La Grande, Oregon.
+Well, hey, Art.
+
+[01:39:22] Art Bell:  
+Hello.
+
+[01:39:23] Caller 27 (Dan):  
+This is Dan from La Grande, Oregon.
 
 [01:39:25] Art Bell:  
 Hi, Dan.
@@ -1687,7 +1747,7 @@ Well, you know, cats are kind of that way.
 I know you. You have a very good, if not slightly frightening, point.
 
 [01:39:56] Caller 27 (Dan):  
-One more small. Well, no, not a small. We'll dig. What if? You know, we're talking about these Freemen down there.
+One more small- Well, no, not a small. Well, big what if. You know, we're talking about these Freemen down there.
 
 [01:40:04] Art Bell:  
 Yes.
@@ -1840,13 +1900,25 @@ Hello, Art.
 Yes.
 
 [01:47:10] Caller 29 (Jay):  
-Hi. Hi. Calling. This is Jay calling from Golden, Colorado.
+Hi.
+
+[01:47:10] Art Bell:  
+Hi.
+
+[01:47:11] Caller 29 (Jay):  
+I'm calling- This is Jay calling from Golden, Colorado.
 
 [01:47:14] Art Bell:  
 Yes, sir.
 
 [01:47:14] Caller 29 (Jay):  
-And calling regarding the Freemen situation.
+And I'm calling regarding the Freemen-
+
+[01:47:17] Art Bell:  
+Right.
+
+[01:47:17] Caller 29 (Jay):  
+Situation.
 
 [01:47:18] Art Bell:  
 Sure.
@@ -2734,10 +2806,10 @@ Nah, I'm the Shadow.
 Okay.
 
 [02:29:27] Caller 40:  
-Yeah, I was just because you've always said that, and so I want to see how good you were at remembering voices and so forth. I called about the, you know, the Chupa—what do you call it?—Chupa Cargo, the…
+Yeah, I was just because you've always said that, and so I want to see how good you were at remembering voices and so forth. I called about the, you know, the Chupa—what do you call it?—Chupa Cargo, the creature?
 
 [02:29:41] Art Bell:  
-the Chupa Cargo yeah Cargo
+Yeah, the Chupa Cargo. Yeah. Cargo.
 
 [02:29:44] Caller 40:  
 Yeah I wanted to say to you that gee, there's a lot of other creatures out there too. For example, the gee, I can't even think now. I got on the phone, the jackalope. You heard about the jackalope, Art Bell? Hello, Art Bell.

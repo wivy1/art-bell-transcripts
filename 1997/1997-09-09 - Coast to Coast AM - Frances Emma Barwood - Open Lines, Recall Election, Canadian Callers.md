@@ -965,13 +965,13 @@ It's exactly what it is, and I've got a really hot-no pun intended-you'll unders
 All right, here it is. I have from a very reliable source, word moments ago, that the American Chemical Society, that is meeting now in Las Vegas, is later today going to make an allegation that during the years that we did supposed safe underground testing here in Nevada, were a number of unannounced leaks. My source further indicates that the Department of Energy is going to follow up by admitting that yes, it is true. This is going to rock a lot of boats if it's true. So all I can say to you is, if you hear about this later today, remember you heard it here first. Let me repeat: at the American Chemical Society meeting in Las Vegas, it is said by a very good source that I have will say that there were leaks during the underground testing period, and the Department of Energy will admit it is true. I, of course, have been here very nearby during the entire time they've been doing that. I remember very clearly and very well years ago, working in Las Vegas. When you know we would issue, when I was working in Las Vegas, we would issue on a daily basis-not daily, but any day they were going to do a test, warnings that people on high-rise buildings or working in precarious locations should get inside during the period of the test because buildings would rock back and forth when these things would go off. And now they're going to announce that, in effect, they lied and there were leaks. The only thing I don't have from my source is how extensive the leaks were. What I always used to wonder about this because they would postpone tests when the wind was going toward Las Vegas. I wonder how many of you here in Nevada remember that. And I always used to wonder out loud on the air if these things are safe and there's not a problem. Then why do they postpone a test when the wind is blowing in the wrong direction? So I must say I'm not surprised, but I am saddened if it comes to pass. Now that this is not the Holy Grail, this is from a very reliable source of mine. So if it comes to pass that you hear this announcement tomorrow, just remember you heard it here first. East of the Rockies, you're on the air. Hi.
 
 [01:11:01] Caller 12:  
-Hello, how are you?
+Hello, Art, how are you?
 
 [01:11:03] Art Bell:  
 Okay.
 
 [01:11:03] Caller 12:  
-Yeah, you had to get a hold of. You believe in coincidences?
+Yeah, you're hard to get a hold of. You believe in coincidences?
 
 [01:11:07] Art Bell:  
 Well, yeah. I mean, there are coincidences.
@@ -983,7 +983,13 @@ Yeah, lady mentioned that Diana mentioned Pahrump, Nevada.
 Yeah.
 
 [01:11:15] Caller 12:  
-On, I sent you a fax from Diana on September 6, 1997 at 12:38 p.m. It was entitled to Walter. Did you get that? The spelling and the layout was bad. So don't.
+On, I sent you a fax from Diana on September 6, 1997 at 12:38 p.m. It was entitled
+
+[01:11:26] Art Bell:  
+Oh, wait-
+
+[01:11:26] Caller 12:  
+To Walter. To Walter. Did you get that? The spelling and the layout was bad. So don't.
 
 [01:11:34] Art Bell:  
 Wait, what did the fax say?
@@ -992,10 +998,10 @@ Wait, what did the fax say?
 Don't judge it by that. It was a message from Diane from the other side.
 
 [01:11:40] Art Bell:  
-Oh, I did get that.
+Oh, I did get that. Yes.
 
 [01:11:42] Caller 12:  
-Yes, it was. She entrusted me to give it to somebody. She didn't say Art Bell, but she knew that I knew you, and that it would get there. And if you think that's not a coincidence, there's something, because I heard the lady on the last hour mentioned Diane. Mentioned Pahrump.
+And it was- She entrusted me to give it to somebody. She didn't say Art Bell, but she knew that I knew you, and that it would get there. And if you think that's not a coincidence, there's something, because I heard the lady on the last hour mentioned Diane. Mentioned Pahrump.
 
 [01:12:00] Art Bell:  
 No, yeah, that's right. No, I remember your fax.
@@ -1067,13 +1073,16 @@ There you go.
 No, there you go.
 
 [01:13:28] Caller 13:  
-Well, this is great to be talking with you. I just want to say that I'm a first-time caller calling from Canada. I was actually going to. I was trying to wait for your Canadian hour.
+Well, this is great to be talking with you. I just want to say that I'm a first-time caller calling from Canada. I was actually going to. I was trying to wait for your
 
-[01:13:43] Art Bell:  
-That's right.
+[01:13:42] Art Bell:  
+Canadian hour?
+
+[01:13:43] Caller 13:  
+Next show. That's right.
 
 [01:13:44] Art Bell:  
-Where are you in Canada?
+Uh-huh. Where are you in Canada?
 
 [01:13:45] Caller 13:  
 In Vancouver, actually.
@@ -2786,16 +2795,22 @@ Anyways, you know we're laughing about it, but this is actually horrendously ser
 Yeah.
 
 [02:23:08] Art Bell:  
-And you just know out of 100, one of them's going to turn up in a bad place. Oh, unfortunately,
+And you just know out of 100, one of them's going to turn up in a bad place.
 
-[02:23:15] Caller 29 (Song):  
-that's the truth. People will be people.
+[02:23:13] Caller 29 (Song):  
+Oh, it- unfortunately, that's the truth. People will be people.
 
 [02:23:17] Art Bell:  
 Yeah.
 
 [02:23:19] Caller 29 (Song):  
-I got a question for you. When is that interview or show you're going to do about the city they just found underwater by Japan?
+I got a question for you. When is
+
+[02:23:20] Art Bell:  
+Sure.
+
+[02:23:21] Caller 29 (Song):  
+That interview or show you're going to do about the city they just found underwater by Japan?
 
 [02:23:27] Art Bell:  
 It'll be on Dreamland. I think this coming Sunday. Sunday. Yup. I hope I'm right about that. But Linda has been talking and talking and talking to me about it. There is no question about it. They have found ancient ruins near the Ryukyu Island chain.
@@ -3122,7 +3137,7 @@ They had sort of they had a mission before that, I guess, for them to practice b
 I have a question for you.
 
 [02:41:24] Caller 32:  
-As their hands were being you know getting cold.
+That their hands were being, you know, getting cold.
 
 [02:41:25] Art Bell:  
 As I have a question for you.
@@ -3188,7 +3203,13 @@ I think so too.
 It's real cold even when the sun's out.
 
 [02:43:00] Caller 32:  
-Yeah, because I remember. I'll just give you one more example. Maybe you can remember this one. About 15 years ago, there was a shuttle mission that, that got sent up, and they had a problem with the plumbing system, and so they flushed it out into space, and instead of it, you know, going away from the shuttle, it actually stuck to it and formed this big icicle. Huh? Do you remember that?
+Yeah, because I remember. I'll just give you one more example. Maybe you can remember this one. About 15 years ago, there was a shuttle mission that, that got sent up, and they had a problem with the plumbing system, and so they flushed it out into space, and instead of it, you know, going away from the shuttle, it actually stuck to it and formed this big icicle.
+
+[02:43:19] Art Bell:  
+Huh?
+
+[02:43:20] Caller 32:  
+Do you remember that?
 
 [02:43:21] Art Bell:  
 That's disgusting. Vaguely.
@@ -3692,10 +3713,22 @@ No, I'm talking about the outer space people who come here.
 What outer space people?
 
 [03:00:38] Caller 39:  
-Well, you keep talking about space people landing and taking people away and stuff like that.
+Well, you keep talking about space people landing and
+
+[03:00:41] Art Bell:  
+No.
+
+[03:00:41] Caller 39:  
+You know, taking people
+
+[03:00:42] Art Bell:  
+No.
+
+[03:00:42] Caller 39:  
+Away and stuff like that. There are-
 
 [03:00:43] Art Bell:  
-There are. You mean abductions?
+Well, you mean abductions?
 
 [03:00:46] Caller 39:  
 Well, let me explain something very slowly to you.
@@ -4175,10 +4208,16 @@ Not yet. I don't recognize it yet. I don't. I don't watch a whole lot of commerc
 Oh well, that works on the afternoon. I've got what network is on.
 
 [03:17:56] Art Bell:  
-Well, Sunday I watch football, NFL football. That's about it.
+Well, Sunday I watch football, NFL football.
+
+[03:17:59] Caller 45 (Brad):  
+Yeah.
+
+[03:17:59] Art Bell:  
+That's about it.
 
 [03:18:00] Caller 45 (Brad):  
-Yeah. Well, well, it's all this cute little cat, and it's like a warm fart bell. Saw that. You would love it.
+Yeah. Well, well, it's all this cute little cat, and it's like, "I wonder if Art Bell saw that." You would love it.
 
 [03:18:06] Art Bell:  
 I would love it.

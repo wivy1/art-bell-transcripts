@@ -1082,13 +1082,19 @@ They are trying, and they're going to fail because it's bigger than all of it.
 I quite agree. It's an organism.
 
 [01:13:56] Richard C. Hoagland:  
-Yep, yep. It is not, and it'll be interesting to see how the court respond. The questioning today by some, like Judge Scalia, was very perceptive because he says, "I have to throw my damn computer out every five years. How can you make laws governing this when it's in process?"
+Yep, yep. It is not, and it'll be interesting to see how the court respond. The questioning today by some, like Judge Scalia, was very perceptive because he says, "I have to throw my damn computer out every five years. How can you make laws governing this when it's in process?" All right?
 
-[01:14:14] Art Bell:  
-All perceptive
+[01:14:16] Art Bell:  
+Exactly.
 
-[01:14:17] Richard C. Hoagland:  
-Comment. Yeah, I'm hoping the court is going to be 21st century minded and realize that since most of the we're getting far afield here, but most of the pornography, which is the scare tactic, is coming at us from foreign sources anyway. You could make all the laws and tie up every person in the United States tight as a drum, and you'd still have a problem with children and pornography and things that some people don't want them to see.
+[01:14:16] Richard C. Hoagland:  
+Very perceptive comment.
+
+[01:14:17] Art Bell:  
+Yes.
+
+[01:14:18] Richard C. Hoagland:  
+I'm hoping the court is going to be 21st century minded and realize that since most of the we're getting far afield here, but most of the pornography, which is the scare tactic, is coming at us from foreign sources anyway. You could make all the laws and tie up every person in the United States tight as a drum, and you'd still have a problem with children and pornography and things that some people don't want them to see.
 
 [01:14:44] Art Bell:  
 Since we're far afield, let me stay keep you there for one second with regard to the internet. Michael Crichton's new book, I don't know if you've had a chance to read it, the follow up to Jurassic Park, has one passage in it that is devastatingly interesting. In it, Richard, his hypothesis is that the internet will actually slow evolution. He says that if you take a small desert island and you put a few animals on it, they will evolve very quickly, and they will come up with separate ideas and solutions, and they will be entrepreneurish and they will get things done because they must. But if you put many, many, many, many birds on, giving them all the same ideas, and the internet will get you know people in India and Moscow and Beijing and Washington will have and share the same top ten ideas. It will actually slow evolution.
@@ -1484,13 +1490,19 @@ That have access to technology and information and are as black as you can get, 
 So what do you figure? Bill Clinton asked about it and they broke his knee or what?
 
 [01:43:26] Richard C. Hoagland:  
-No, no, don't.
+No, no, don't-
 
 [01:43:27] Art Bell:  
-No, no, no. Just
+No, no, no.
 
 [01:43:28] Richard C. Hoagland:  
-Such dumb, really
+To such dumb-
+
+[01:43:29] Art Bell:  
+Okay.
+
+[01:43:29] Richard C. Hoagland:  
+Really, Art. Give me a break.
 
 [01:43:30] Art Bell:  
 I'm trying to have a little fun. Give me a break. You're talking about an organization so deep, so dark, it's only half a joke, Richard. That the president of the United States wouldn't be aware of it.

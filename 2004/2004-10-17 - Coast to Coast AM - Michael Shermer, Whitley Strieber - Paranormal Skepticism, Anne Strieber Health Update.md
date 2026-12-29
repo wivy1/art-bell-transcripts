@@ -80,7 +80,7 @@ Yeah.
 Which scandal is that? Oil for food. What scandal? What do you think about that?
 
 [00:18:06] Caller 2:  
-Yeah, like Kofi Annan and all the people that you know had to do with that, like France and Russia and China. And you know.
+Yeah, like Kofi Annan's son and all the people that you know had to do with that, like France and Russia and China. And you know.
 
 [00:18:16] Art Bell:  
 No, I don't know. I'm not sure what you're talking about.
@@ -995,7 +995,13 @@ You can't just be open about everything.
 All right, I'm open, for example, about EVP. I bet you're familiar with that electronic voice phenomena, the voices of the dead being recorded. You're familiar with that. That one leaves me open. I'm unable to shoot a hole in what a lot of these people are doing. And are you get holes shot in that very easily? You shoot holes in it or what?
 
 [01:04:01] Michael Shermer:  
-Well, voices on machines. The few I've heard, they always sound kind of unclear. It's not amidst a bunch of noise. What is it exactly we're hearing?
+Well, voices on machines. The few I've heard, they always sound kind of unclear. It's not amidst a bunch of noise.
+
+[01:04:12] Art Bell:  
+Oh.
+
+[01:04:13] Michael Shermer:  
+What is it exactly we're hearing?
 
 [01:04:15] Art Bell:  
 All right, there's a good place to stop. It's the bottom of the hour. Hold it right there. What exactly are we hearing? I agree with that. The voices of the dead or a hoax?
@@ -1004,7 +1010,7 @@ All right, there's a good place to stop. It's the bottom of the hour. Hold it ri
 Talk with Art Bell, call the Wildcard Line at 775-727-1295. The first-time caller line is 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [01:06:32] Art Bell:  
-I'm already getting fast, saying, "All right, I can't stand it. My blood pressure is going up. This guy's driving me crazy." Well, this guy is Dr. Michael Shermer. He is a skeptic, and he's telling us why. We'll be right back.
+I'm already getting Fast Blasts saying, "All right, I can't stand it. My blood pressure is going up. This guy's driving me crazy." Well, this guy is Dr. Michael Shermer. He is a skeptic, and he's telling us why. We'll be right back.
 
 [01:07:04] Art Bell:  
 Subject: Ghosts or electronic voice phenomena? The voices of the dead, actually. Dr. Shermer, welcome back. I've heard some rather clear recordings, actually, over many, many shows of people. I don't know. These people are pretty good people up in Utah, and they haven't written a book. They're not making any money. They never come on here and sell anything at all. They simply gathered together with recorders and go to graveyards, places like that, and get these voices for which there appears no other possible explanation. You rule out, you know, radio stations. They're brand new tapes, never been recorded on previously. So, you know, where do the voices come from? I try and shoot holes in it myself, but the voices are there, saying relative things. By the way, I might add, contemporary things, showing they're in the moment. That that sort of thing is pretty wild.
@@ -1297,13 +1303,16 @@ Oh, it jumps that far, huh?
 I think so. I think it's a higher moral value to be good rather than to not be good because people have value in and of themselves, and it's better for the group than the religious system, which is based on some payoff in the distant future. I would rather know that you want to be good and nice to me because you value me, as opposed to because you think you're going to get paid off or you're fear you have fear of punishment from God. I think it would be a higher moral value if you just held those values in and of themselves because people have value, and that's the point I think of the Enlightenment values that we cherish in this country that are built into the Constitution. Regardless of your religion, these values are important.
 
 [01:22:41] Art Bell:  
-Okay. Well, yes, they are. Yes, they are. Although I'm not sure how they're inculcated without religion, and then all you have is fear of punishment in the real world. Well, court sending you away to jail.
+Okay. Well, yes, they are. Yes, they are. Although I'm not sure how they're inculcated without religion, and then all you have is fear of punishment in the real world.
+
+[01:22:54] Michael Shermer:  
+Well, it-
+
+[01:22:54] Art Bell:  
+Court sending you away to jail or whatever.
 
 [01:22:56] Michael Shermer:  
-Because we're used to religion.
-
-[01:22:58] Michael Shermer:  
-Again, religions had a 4,000-year head start. What the secular system in America is trying to do is to say we should raise our kids to be this way and have these values regardless of what religion you are, even if you're not religious at all. These are still good values, and so we've only had you know a little over 200 years to think about this and talk about it culturally. But you know, religion's been doing this for thousands of years, and you know that they do it pretty well. But we can do it better.
+It's because we're used to religion. Again, religion's had a 4,000-year head start. What the secular system in America is trying to do is to say we should raise our kids to be this way and have these values regardless of what religion you are, even if you're not religious at all. These are still good values, and so we've only had you know a little over 200 years to think about this and talk about it culturally. But you know, religion's been doing this for thousands of years, and you know that they do it pretty well. But we can do it better.
 
 [01:23:26] Art Bell:  
 Really well, but see, in the modern world, a lot of people have let their religion go. They've lost their religion basically, and we see a corresponding rise in the crime rate, and particularly the terribly immoral type crimes. We see a big rise in that, and a lot of people see a connection.
@@ -1495,13 +1504,19 @@ Yeah. Well, there's also been some really good critiques of the methodologies th
 I'm listening.
 
 [01:37:02] Michael Shermer:  
-And there's numerous problems, but let's just start with the theological problem that I find most problematic, and that is, does God need to be reminded that somebody is ill? An all-knowing, all-powerful being doesn't know that Mr. Strieber's wife just collapsed. He doesn't know this, and he has to be what reminded or asked,
+And there's numerous problems, but let's just start with the theological problem that I find most problematic, and that is, does God need to be reminded that somebody is ill? An all-knowing, all-powerful being doesn't know that Mr. Strieber's wife just collapsed. He doesn't know this,
+
+[01:37:24] Art Bell:  
+What-
+
+[01:37:24] Michael Shermer:  
+And he has to be, what, reminded or asked, or-
 
 [01:37:27] Art Bell:  
-Or well, what is?
+Well,
 
 [01:37:28] Michael Shermer:  
-I mean, I'm just.
+What is- I mean, I'm just-
 
 [01:37:30] Art Bell:  
 I took it beyond that.
@@ -1588,10 +1603,16 @@ No, I was going to say, so what? Maybe science and religion are going. Have you 
 Well, okay, we can deal with that. But no, but what does it mean to say something is supernatural? As soon as science offers an explanation, what science is doing is is offering a natural explanation. As soon as it has an explanation, it's no longer part of the supernatural. So
 
 [01:41:52] Art Bell:  
-Okay,
+Okay, I can go for that.
 
 [01:41:52] Michael Shermer:  
-I move that. If you expand the sphere of science into the unknown, the supernatural and the paranormal are simply going to disappear. They just won't exist anymore.
+If you expand the sphere of science into the unknown, the supernatural and the paranormal are simply going to disappear.
+
+[01:41:59] Art Bell:  
+Uh-huh. Well-
+
+[01:42:00] Michael Shermer:  
+They just won't exist anymore.
 
 [01:42:01] Art Bell:  
 Well, maybe what you're scoffing at now, though, will become fact.
@@ -1687,7 +1708,13 @@ Yeah, I think somebody would. It's hard to keep people quiet. This is the proble
 How do you suppose we ever kept the secret of the atomic bomb, Manhattan Project? That we did keep that.
 
 [01:47:26] Michael Shermer:  
-Well, we didn't. I mean, they were the secrets were pirated out and given to the Soviets. We know this. This is a huge problem.
+Well, we didn't. I mean,
+
+[01:47:28] Art Bell:  
+Oh, yes, we did.
+
+[01:47:28] Michael Shermer:  
+They were- the secrets were pirated out and given to the Soviets. We know this. This is a huge problem.
 
 [01:47:32] Art Bell:  
 We're talking about much later. I'm talking about during the discovery and construction phase.
@@ -2671,7 +2698,19 @@ It's the particular subjects we're dealing with here. There's a lot of room for 
 Well, I suppose it just seems that there seems to be.
 
 [02:41:01] Michael Shermer:  
-I guess I just I wish it was clear. Well, the evidence for God for the afterlife-it's always this kind of fuzzy game that people have to play, like the mediums. They play this game and well in question and answers.
+I guess I just I wish it was clear.
+
+[02:41:04] Caller 19 (Jean):  
+Well-
+
+[02:41:04] Michael Shermer:  
+The evidence for God, for the afterlife-it's always this kind of fuzzy game that people have to play, like the mediums. They play this game and-
+
+[02:41:12] Caller 19 (Jean):  
+Well, in- in-
+
+[02:41:13] Michael Shermer:  
+Question and answers, and-
 
 [02:41:14] Caller 19 (Jean):  
 Well, in my experience with the spiritualist mediums that I have seen, who have not known me by the way at all, there were no questions. They spoke with utter certainty, and the things were very specific and nothing common like you're describing. An example I'll give you is the first words with one reading was lemurs, which are you know little monkeys.

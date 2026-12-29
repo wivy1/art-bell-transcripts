@@ -2243,10 +2243,10 @@ You know, NASA does have a planetary protection officer, and that is all he thin
 Just one guy.
 
 [02:26:36] Tess Gerritsen:  
-One. The last I heard, there was one guy, but that is his entire job. So they are considering that whole scenario. I don't know how careful they are though when they retrieve stuff from Mars, for instance, and bring it back. Or
+One. The last I heard, there was one guy, but that is his entire job. So they are considering that whole scenario. I don't know how careful they are though when they retrieve stuff from Mars, for instance, and bring it back.
 
 [02:26:51] Art Bell:  
-A reverse question. That's a real chiller. This might even be the plot for something. Did you know that until the last, oh, I don't know, two or three missions to Mars, we never considered sterilizing anything that we sent to Mars?
+Or a reverse question. That's a real chiller. This might even be the plot for something. Did you know that until the last, oh, I don't know, two or three missions to Mars, we never considered sterilizing anything that we sent to Mars?
 
 [02:27:09] Tess Gerritsen:  
 That's true, and we could be infecting them.

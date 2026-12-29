@@ -902,7 +902,13 @@ A madam?
 Yeah, she used it for her own house to entertain the sheriff and the mayor and that kind of people.
 
 [00:43:00] Art Bell:  
-Old San Francisco. And so, yeah, you know. And by the way, I'll bet not much has changed.
+Old San Francisco.
+
+[00:43:03] Caller 3 (Steve):  
+And so, yeah, you know.
+
+[00:43:06] Art Bell:  
+And by the way, I'll bet not much has changed.
 
 [00:43:07] Caller 3 (Steve):  
 Yeah, and it was up on a hill, so she could see the ships come in, and that way she would know when it was time to go back to the home and make sure the girls were up and ready.
@@ -2138,7 +2144,7 @@ It's like bringing a knife to a gunfight, but all right, go ahead.
 And so we proceeded to go down the hallway, and the youngest one, he stopped, and then the next one stopped, and I looked at them and I couldn't figure out what it was. And they had just turned pale as sheets. And I turned to see what they were looking at, and there was a woman in the hallway. And there were half dozen of us, and we were all, you know.
 
 [01:50:23] Art Bell:  
-Was she fully manifested? In other words, fully in the physical, or?
+Was she fully manifested? In other words, fully in the physical, or not?
 
 [01:50:30] Caller 13 (Stephen):  
 No, she was definitely there. We could see her. We couldn't see through her, and she was, you know, shining.

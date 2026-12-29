@@ -101,10 +101,16 @@ Sure.
 So that's where it goes over the edge. But as a means of knowing God's will, no, some popes wouldn't travel without their astrologer.
 
 [00:05:59] Art Bell:  
-Ah, that's really an amazing thing. All right, it's a
+Ah, that's really an amazing thing.
+
+[00:06:01] Malachi Martin:  
+Would not travel without-
+
+[00:06:03] Art Bell:  
+All right. Then-
 
 [00:06:04] Malachi Martin:  
-Surprising art. There's no doubt about that.
+It is surprising, Art. There's no doubt about that.
 
 [00:06:06] Art Bell:  
 Indeed, and then there were a couple of other things that struck me and will be with me for all of the rest of my life. I think no, I believe in God, Father, but I am skeptical about things that I can't touch and prove. I can't help it. However, while I was there, I also got to go to Bethlehem and Jerusalem.

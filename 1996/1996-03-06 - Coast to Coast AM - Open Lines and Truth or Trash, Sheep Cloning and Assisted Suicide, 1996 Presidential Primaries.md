@@ -2488,7 +2488,13 @@ Howdy, Mr. Bell. I got a good one for you.
 Where are you?
 
 [02:07:55] Caller 53 (Todd):  
-I'm calling from Portland, Oregon. My hands are still sweating. It scared the heck out of me with that lady. Said I believe her.
+I'm calling from Portland, Oregon.
+
+[02:07:58] Art Bell:  
+Portland.
+
+[02:07:58] Caller 53 (Todd):  
+And my hands are still sweating. It scared the heck out of me, what that lady said. I believe her.
 
 [02:08:02] Art Bell:  
 You do. We're getting so cynical in this country. What is your first name?

@@ -1248,10 +1248,10 @@ Really?
 Mm-hmm.
 
 [00:33:11] Art Bell:  
-Well, then that sounds almost like a narcotic. Where?
+Well, then that sounds almost like a narcotic, where you-
 
 [00:33:14] Morgan:  
-Not very much. It could be looked at that way.
+Very much so. It could be looked at that way.
 
 [00:33:17] Art Bell:  
 Hooked on blood.
@@ -1930,13 +1930,22 @@ It is yes.
 What happens? What is a dream? Is a dream? Are we touching some form of reality?
 
 [00:58:54] Art Bell:  
+Actually, is it-
+
+[00:58:54] William Buhlman:  
 Or is it just made up?
 
 [00:58:55] Art Bell:  
-Is it is when you're asleep? Is it the absence of consciousness? Could it be described as an absence of consciousness?
+Is it- when you're asleep, is it the absence of consciousness? Could it be described as an absence of consciousness?
 
 [00:59:04] William Buhlman:  
-I think it's a shift of consciousness. That's how I feel today. After all of my research and my experiences with this, we shift our consciousness into another, for lack of another, the word is energy body.
+I think it's a shift of consciousness.
+
+[00:59:06] Art Bell:  
+A shift.
+
+[00:59:06] William Buhlman:  
+That's how I feel today. After all of my research and my experiences with this, we shift our consciousness into another, for lack of another, the word is energy body.
 
 [00:59:21] Art Bell:  
 I don't even know how common people are, but I'll tell you something, William. Most nights, this is the truth, from the time I finally hit sleep until I wake up the next morning, there is the great nothing, nothing, dead, nothing. Now, occasionally, of course, I have a dream. I can have nightmares. I've had, but you know what? The majority of the time, it's just like I goodbye, and then you know, it's the next day.
@@ -2502,10 +2511,25 @@ Do you feel that that was a dissociative state, or do you feel that that was ano
 Well, see, I guess that's what our big argument about here is about here, right? In other words, we've got the doctor here saying one thing, and you saying something else about the very same experience, he's saying dismiss it because you know we know what it is. It's part of what happens to human beings, and then we've got you saying no, no, no. This is this is like a ticket to ride to what's really out there. And how do we figure out which is?
 
 [01:42:19] William Buhlman:  
-Art, I think that leave that up for the for all the listeners to explore it themselves.
+Well, you know, Art, I think that- leave that up for all the listeners to explore it.
+
+[01:42:24] Art Bell:  
+Themselves.
 
 [01:42:25] William Buhlman:  
-What I say, I can't prove this. No more than the doctor can prove his viewpoint. What I ask people to do is just logically explore it for yourself. If you see techniques, and if you feel inclined to try these techniques, which have been proven over many, many decades to work. Try them for yourself. Believe me, back in '72 when I had my first experience, I didn't believe this was true. I was a I was an agnostic that wouldn't have- if somebody told me about this, I would have said they were crazy or smoking pot or something. But I had at least the open mind to try it, and for 30 days I tried one of the techniques, and that's when I had my first experience, and I tell you, it changed my entire self-conception.
+That's what I say.
+
+[01:42:26] Art Bell:  
+Uh-huh.
+
+[01:42:26] William Buhlman:  
+I can't prove this. No more than the doctor can prove his viewpoint.
+
+[01:42:31] Art Bell:  
+No.
+
+[01:42:31] William Buhlman:  
+What I ask people to do is just logically explore it for yourself. If you see techniques, and if you feel inclined to try these techniques, which have been proven over many, many decades to work. Try them for yourself. Believe me, back in '72 when I had my first experience, I didn't believe this was true. I was a I was an agnostic that wouldn't have- if somebody told me about this, I would have said they were crazy or smoking pot or something. But I had at least the open mind to try it, and for 30 days I tried one of the techniques, and that's when I had my first experience, and I tell you, it changed my entire self-conception.
 
 [01:43:15] Art Bell:  
 I'm also getting quite a few messages, William. Let's back up to the pot comment for a second about ketamine, about some other drugs that are said to assist either OBEs or NDEs or this kind of experience. What's your whole take on the drug angle?
@@ -2556,13 +2580,13 @@ Yes,
 This is this is something though that takes the individual to explore and to do the techniques, and then let the listener decide for themselves if it's real. But I can tell, if you take 30 to 60 days and you do an OBE technique that I write about, or techniques that I have available, and I most people can have an experience in that time, and then you judge for yourself.
 
 [01:45:33] Art Bell:  
-Well, let's tell them. I mean, let's maybe after the break, it's coming up pretty soon. Let's tell them how to do it. You want to do that? I mean, no, I would do it.
+Well, let's tell them. I mean, let's maybe after the break, it's coming up pretty soon. Let's tell them how to do it. You want to do that? I mean, tell them how to do it?
 
-[01:45:39] William Buhlman:  
-Yeah, that's exactly what I would love to do.
+[01:45:38] William Buhlman:  
+Yeah, I would- yeah, that's exactly what I would love to do.
 
-[01:45:41] Art Bell:  
-I'd like to do that too. But what about stress? You You mentioned in here combat, childbirth, surgery, moments of certainly intense stress. Are they more likely to produce this?
+[01:45:40] Art Bell:  
+Good. I'd like to do that too. But what about stress? You You mentioned in here combat, childbirth, surgery, moments of certainly intense stress. Are they more likely to produce this?
 
 [01:45:55] William Buhlman:  
 They can absolutely.
@@ -2645,6 +2669,9 @@ That's right.
 [01:53:35] William Buhlman:  
 There's motion techniques. There's many different ones, but one of them is you imagine yourself in a whirlpool, and you feel yourself spinning around, and you try to hold that sensation of yourself going around in a whirlpool as your last conscious thought as you go to sleep. And while you're doing this, it also may help to do affirmations like "Now I'm out of body" or something along those lines.
 
+[01:53:59] Art Bell:  
+Uh-huh.
+
 [01:54:00] William Buhlman:  
 In other words, have that intention clearly ingrained in your conscious mind.
 
@@ -2671,6 +2698,9 @@ Yes.
 
 [01:54:40] William Buhlman:  
 And that's of course not the result we want. Now it's important to move to change the environment, so the result is different. The ideal is to create a meditation area devoted to this practice. I use my sofa. Most of my experiences, or at least the vast majority of them, have been not in my bed but on my sofa.
+
+[01:55:03] Art Bell:  
+Huh.
 
 [01:55:04] William Buhlman:  
 And this is a very effective technique. Now, it takes some discipline because you're interrupting your REM period. This is also called the interrupted sleep or the sleep deprivation technique. But it's basically you're interfering with your REM cycle.
@@ -2798,10 +2828,13 @@ Well, I mean, you know, but see, but a Christian might say, probably would say, 
 Well, then you should read the Bible a little closer, because in First Corinthians, Saint Paul talks about. He states, "I know someone in Christ who, 14 years ago, whether in the body or out of the body, was called up to the third heaven." I mean, and this goes on and on about different comments about so-called Christian saints having out-of-body experiences.
 
 [02:01:28] Art Bell:  
-But gee, know it's a matter of interpretation.
+But gee, William-
+
+[02:01:29] William Buhlman:  
+I know it's a matter of interpretation.
 
 [02:01:31] Art Bell:  
-Even even I though I wonder if if if we're crossing into this other dimension or this other realm or whatever state we're putting ourselves in when we do what you have described here, by your own admission, the dead are all around us. The everything is all around us. So, aren't you opening a door between one area and another area? And how can there be any guarantee that it's all going to be good on the other side of the door?
+Even I, though, I wonder if we're crossing into this other dimension or this other realm or whatever state we're putting ourselves in when we do what you have described here, by your own admission, the dead are all around us. The everything is all around us. So, aren't you opening a door between one area and another area? And how can there be any guarantee that it's all going to be good on the other side of the door?
 
 [02:02:03] William Buhlman:  
 That's a good point, and I can't guarantee that. No one can. No more than I can guarantee someone's safety's walking across the street. But let me. I like to preface something. This is an important point.
@@ -3155,7 +3188,13 @@ I've always known it was.
 I mean, the two are like peas in a pod, but it's just a. You know, that's, of course, for the audience's information. We're speaking of remote viewing.
 
 [02:24:00] Art Bell:  
-You know, I wrote a book. The two are connected. William, I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It all relates that there's some commonality,
+You know, I wrote a book.
+
+[02:24:01] William Buhlman:  
+But the two are connected.
+
+[02:24:02] Art Bell:  
+William, I wrote a book called The Source because I've always had the feeling that a whole lot of what I talk about on this program is all tied together. It all relates that there's some commonality,
 
 [02:24:16] William Buhlman:  
 Yeah,
@@ -3671,16 +3710,25 @@ Yes,
 Because this is too big of a topic to be around. Everybody's interpretation is going to be a little different.
 
 [02:51:15] Art Bell:  
-It's a monstrous topic, just like the whole consciousness thing is a monster of a topic.
+It's a monstrous topic, just like the whole consciousness
+
+[02:51:18] William Buhlman:  
+Oh, yeah.
+
+[02:51:19] Art Bell:  
+Thing is a monster of a topic.
 
 [02:51:21] William Buhlman:  
-The important thing is that people learn about this themselves.
+The important thing is that people
+
+[02:51:23] Art Bell:  
+William.
+
+[02:51:23] William Buhlman:  
+Learn about this themselves.
 
 [02:51:24] Art Bell:  
-William, program's over. I that's it. We're out of time, my friend.
-
-[02:51:29] Art Bell:  
-It has been a total pleasure having you here. I really appreciate it, and I wish you all the luck in the world.
+William, program's over. I- that's it. We're out of time, my friend. It has been a total pleasure having you here. I really appreciate it, and I wish you all the luck in the world.
 
 [02:51:36] William Buhlman:  
 You too, Art. Been a pleasure.

@@ -245,10 +245,10 @@ Yeah. So, and that's now been published. I published it in England, and she's pu
 I take it then that you feel the Patterson tape is legit.
 
 [00:20:18] Loren Coleman:  
-Oh, I do. I think it's a, you know, and you have to start with films. You have to start with the people that took them. And I think Roger and Bob are quite credible people. Roger Patterson's dead now, but Bob Gimlin's still alive. And I've read interviews and I've seen tapes and I've talked to people that know him really well. And you know, I've talked to quite a few people about those two gentlemen over the years. And that's where I start psychologically looking at the witnesses. Did they have anything? You know, was there anything in it for them? And Roger Patterson was passionate about Bigfoot. He went out there looking for Bigfoot, and he found it. And once he found it, then nobody believed him. It was
+Oh, I do. I think it's a, you know, and you have to start with films. You have to start with the people that took them. And I think Roger and Bob are quite credible people. Roger Patterson's dead now, but Bob Gimlin's still alive. And I've read interviews and I've seen tapes and I've talked to people that know him really well. And you know, I've talked to quite a few people about those two gentlemen over the years. And that's where I start psychologically looking at the witnesses. Did they have anything? You know, was there anything in it for them? And Roger Patterson was passionate about Bigfoot. He went out there looking for Bigfoot, and he found it. And once he found it, then nobody believed him. It was... sad story.
 
-[00:21:03] Art Bell:  
-Sad story. Yeah, there are a lot of people who would say, "Look, any investigator going out with a camera, actually looking for a Bigfoot. What are the odds of that really happening? Unless he had some something else in mind, and because he was actually looking for Bigfoot, it hurts his case when he comes back with the video. Isn't that strange?
+[00:21:05] Art Bell:  
+Yeah, there are a lot of people who would say, "Look, any investigator going out with a camera, actually looking for a Bigfoot. What are the odds of that really happening? Unless he had some something else in mind, and because he was actually looking for Bigfoot, it hurts his case when he comes back with the video. Isn't that strange?
 
 [00:21:24] Loren Coleman:  
 Yeah, right. I mean, if a scientist goes out looking for a giant squid and finds one, then he's then it's a success.
@@ -817,13 +817,13 @@ Consuming human beings,
 Or well,
 
 [00:52:51] Loren Coleman:  
-Yeah, or killing them, or
+Yeah, or killing them, or som-
 
 [00:52:52] Art Bell:  
-Killing. Yes, or killing.
+Or killing. Yes, or killing.
 
 [00:52:54] Loren Coleman:  
-I think it's interesting if you go different places. For instance, there's a place in the Northwest Territories called the Headless Valley.
+Well, I think it's interesting if you go different places. For instance, there's a place in the Northwest Territories called the Headless Valley.
 
 [00:53:03] Art Bell:  
 The Headless Valley.

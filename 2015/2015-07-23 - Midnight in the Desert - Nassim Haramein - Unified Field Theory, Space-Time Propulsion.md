@@ -828,7 +828,7 @@ Absolutely. Yeah.
 Absolutely? Really?
 
 [01:34:16] Nassim Haramein:  
-Yeah, meaning that like we know for a fact that no information can be lost, and so if you think of yourself, well, first of all, we you know it's important to describe what we call death, you know, because basically when
+Yeah, meaning that like we know for a fact that no information can be lost, and so if you think of yourself, well, first of all, we you know it's important to describe what we call death, you know, because basically when you-
 
 [01:34:33] Art Bell:  
 Be my guest. Describe death.

@@ -452,7 +452,7 @@ Trying to find out if he had checked out any of these four books. We were trying
 Right.
 
 [00:55:17] Candice DeLong:  
-And it would have been very helpful had I been able to find out that yes, Theodore Kaczynski checked out this book, this book, The True Believer, a couple other things from the library in would have been a nice little building block.
+And it would have been very helpful had I been able to find out that yes, Theodore Kaczynski checked out this book, this book, The True Believer, a couple other things from the library in Lincoln. That would have been a nice little building block.
 
 [00:55:33] Art Bell:  
 Well, that's but still, Candice, that's a in connection with a specific investigation and the investigation of a specific individual, totally understandable. But expanded to a nationwide program of monitoring what's getting checked out from the library.

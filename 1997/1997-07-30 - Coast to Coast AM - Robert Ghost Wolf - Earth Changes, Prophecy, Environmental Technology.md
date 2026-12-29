@@ -244,10 +244,10 @@ Oh my.
 When everything that it keeps touching becomes self-destructive, then something's got to change, and what's got to change in order to affect a good outcome has got to basically be a global vision. It's got to be a unified vision. In my research on the ghost dance, and as I traveled, I was very, very surprised, Art, to find out that there were many, many stories about ghost dance or a ceremony that could be the same as the ghost dance all over the world. I found stories from the Maori in New Zealand, from the Inca in Peru, from the Mayans down in Central America, and from various tribes all here in North America. Each one having their own story of a ghost dance, and the fact that, in fact, it all tied to a prophet that seemed to have it was the same prophet that spoke to all of these people. This occurred approximately 2,000 years ago, and this prophet brought forth the teaching of love and humanity, and caring for each other, and putting warlike tendencies aside, putting our killer instincts, warrior instincts, down, and working with things in another fashion. The ghost dance that we're holding now will be the first of five. I've been asked to do one in Hawaii with the Kahunas and the Incas, and in November. And then we're going to be doing one in Peru. We've been asked to do one in Peru in February. And the other ones,
 
 [00:35:33] Art Bell:  
-Robert, what does it really mean? What does the ghost dance really mean?
+Robert, what does it really mean? What does the ghost dance really mean? It mean-
 
 [00:35:37] Robert Ghost Wolf:  
-It mean what does the ghost dance mean? The ghost dance means that we move through time and space. We collapse time. I'm using contemporary jargon now, so that there is no past, there is no future. We totally connect to the spirits of our ancestors, which are in fact us. We connect to the energy that we were, not the energy that we are. Considering in this point in time, we have come to a degenerative energy. We are degenerating as a social and spiritual being on this plane. We are falling apart. There's the malaise everywhere. We don't have to go into the obvious that's going on everywhere, but it's like you know it's like can be a doom and gloom story, and it's like we have simply reached a point where we have to reconnect with our spirituality, and from what the work that I am doing with the elders on this must be a unified effort. It is you know it's a lot of realizing what you were talking about a few nights ago with Dannion Brinkley. Know, it's we. Once you've been to the other side, once you see the connection to the foreverness of what you are, then you can draw the power to change what you're in now. But if all you see is what is you are in now, if the only dream you have, if the only vision that you have is shrouded by negativity and pessimism and self doubt, then how can you possibly create something new? You have to move to another place to see something new.
+What does the ghost dance mean? The ghost dance means that we move through time and space. We collapse time. I'm using contemporary jargon now, so that there is no past, there is no future. We totally connect to the spirits of our ancestors, which are in fact us. We connect to the energy that we were, not the energy that we are. Considering in this point in time, we have come to a degenerative energy. We are degenerating as a social and spiritual being on this plane. We are falling apart. There's the malaise everywhere. We don't have to go into the obvious that's going on everywhere, but it's like you know it's like can be a doom and gloom story, and it's like we have simply reached a point where we have to reconnect with our spirituality, and from what the work that I am doing with the elders on this must be a unified effort. It is you know it's a lot of realizing what you were talking about a few nights ago with Dannion Brinkley. Know, it's we. Once you've been to the other side, once you see the connection to the foreverness of what you are, then you can draw the power to change what you're in now. But if all you see is what is you are in now, if the only dream you have, if the only vision that you have is shrouded by negativity and pessimism and self doubt, then how can you possibly create something new? You have to move to another place to see something new.
 
 [00:37:14] Art Bell:  
 Is that the same way? Is that like saying there has to be a change before the new beginning?
@@ -542,8 +542,11 @@ His manuscripts are the single most beautiful thing that has ever been delivered
 [01:35:30] Robert Ghost Wolf:  
 There's fifty left, and then they're going to have to wait for the book.
 
-[01:35:32] Robert Ghost Wolf:  
-Huh? All right. Maybe I could just tell them where they can contact us on that.
+[01:35:33] Art Bell:  
+Huh? All right, well-
+
+[01:35:35] Robert Ghost Wolf:  
+Maybe I could just tell them where they can contact us on that.
 
 [01:35:37] Art Bell:  
 Oh, you can. You ought to know that we've got a link up, of course, from my website to yours.
@@ -1131,16 +1134,10 @@ Mm-hmm. And though we've abused it over- our attitudes we've abused over the cen
 We're called the children of the sun, and the dream has been perpetuated. Now there are many prophecies that it would seem were supposed to happen 10 years ago, but they did not happen, and a lot of people became despondent. But what people are starting to experience now is that these prophecies are in fact coming to be, they're coming to pass. So we've been given a window. We've been given a window to get our act together, so to speak.
 
 [02:50:44] Art Bell:  
-I think we're going to have to break away here because we're close to the top of the hour.
+I think we're going to have to break away here because we're close to the top of the hour. But I think we're in them now. These are no longer prophecies. These are-
 
-[02:50:46] Robert Ghost Wolf:  
-But I think we're in them now. These are no longer prophecies.
-
-[02:50:51] Art Bell:  
-Oh, they're
-
-[02:50:52] Robert Ghost Wolf:  
-News reports.
+[02:50:51] Robert Ghost Wolf:  
+Oh, they're, they're news reports.
 
 [02:50:52] Art Bell:  
 Yeah, they're exactly right. The news reports. Stay where you are, Robert. We'll be right back. I'm Art Bell, and this, of course, is CBC. And by the way, my book, The Quickening, I don't have to. It's so nice; I don't have to give out numbers anymore. You can get it in bookstores all throughout the nation. It's called The Quickening by Art Bell. Go go to a bookstore and ask for it.
@@ -1305,13 +1302,19 @@ And well, and that also means the word for that is one of the words that's used 
 Yeah, the Bahana.
 
 [03:17:09] Robert Ghost Wolf:  
-Well, Bahana has now become a colloquialism.
+Well, Bahana has now become
+
+[03:17:11] Caller 8 (Kevin):  
+It has.
+
+[03:17:11] Robert Ghost Wolf:  
+A colloquialism.
 
 [03:17:12] Caller 8 (Kevin):  
-Yeah, it means just. But Bahana,
+Yeah, it means just-
 
-[03:17:13] Robert Ghost Wolf:  
-As it was originally spoken meant the long lost white brother.
+[03:17:12] Robert Ghost Wolf:  
+But Bahana, as it was originally spoken, meant the long lost white brother.
 
 [03:17:17] Caller 8 (Kevin):  
 That that is actually there is actually a person who fulfills that prophecy and has in his possession the fire clan the cornerstone to the fire clan tablet.
@@ -1636,17 +1639,23 @@ Hi, Tim.
 [03:46:12] Caller 12 (Tim):  
 Yeah, I've got a question about. Well, I am a Christian by nature, and I'm kind of. It sounds like. Oh, my prophecy of Revelations, the second coming of Jesus, except for it says in the Bible that we're not going to be able to amend our ways, and he's going to destroy. He's going to destroy humankind, and then raise up the people that were saved. It sounds a lot like it. And gosh,
 
-[03:46:47] Robert Ghost Wolf:  
+[03:46:48] Art Bell:  
 Get to the question.
 
-[03:46:48] Art Bell:  
-Yeah. Yeah.
+[03:46:49] Robert Ghost Wolf:  
+Yeah.
 
-[03:46:50] Caller 12 (Tim):  
-I'm trying to figure out. I've been thinking when you said the comet that was stationary.
+[03:46:49] Caller 12 (Tim):  
+Yeah, I'm trying to figure out. I've been thinking when you said the comet that was stationary. What-
 
-[03:46:57] Art Bell:  
-The purifier. The purifier. Yes, the purifier, as I understand, holy prophecy, will come and take a look. See, that's a good way to put it.
+[03:46:58] Robert Ghost Wolf:  
+Purifier.
+
+[03:46:59] Art Bell:  
+The purifier, yes. The purifier, as I understand Hopi prophecy, will come and take a look-see.
+
+[03:47:06] Robert Ghost Wolf:  
+That's a good way to put it.
 
 [03:47:08] Caller 12 (Tim):  
 Yeah, well, that sounds like in the Revelations where Jesus is going to come down. He won't set foot on the earth, but then he's going to cast judgment. That sounds a lot like it.
@@ -1661,15 +1670,15 @@ Oh, it's amazing.
 You get a lot of harmonics between biblical Christian belief and Native American prophecy. Many, many, many parallels. Is that discussed among elders? Is that recognized, or is it discarded?
 
 [03:47:49] Robert Ghost Wolf:  
-It's discussed amongst elders. It's discussed amongst many people. And again, from my experience, as I've traveled with different people, as I've sat down and listened to what the Inca had to say or what the Maori had to say, or what the Mayan people had to say, or when I was in Europe and I studied with the indigenous people there, you know, I mean, they have incredible indigenous people up in Lapland, and they have incredible indigenous people in Greece and in Hungary. What it but what is always amazing is is the commonality of many of the messages, but the difference in deliverance. It's just the difference in deliverance. We work with in the Native American way that we look is always tied to the earth. It's always tied to where we are and what we're doing. We don't tend to this acknowledge our existence on the physical plane. It's part of the spirituality. All right,
+It's discussed amongst elders. It's discussed amongst many people. And again, from my experience, as I've traveled with different people, as I've sat down and listened to what the Inca had to say or what the Maori had to say, or what the Mayan people had to say, or when I was in Europe and I studied with the indigenous people there, you know, I mean, they have incredible indigenous people up in Lapland, and they have incredible indigenous people in Greece and in Hungary. What it but what is always amazing is is the commonality of many of the messages, but the difference in deliverance. It's just the difference in deliverance. We work with in the Native American way that we look is always tied to the earth. It's always tied to where we are and what we're doing. We don't tend to disacknowledge our existence on the physical plane. It's part of the spirituality.
 
 [03:48:46] Art Bell:  
-Robert, can you do one more hour?
+All right, Robert, can you do one more hour?
 
-[03:48:48] Robert Ghost Wolf:  
-Yeah, we go all the way, Lord.
+[03:48:49] Robert Ghost Wolf:  
+Yeah, we go all the way, Art.
 
-[03:48:51] Art Bell:  
+[03:48:52] Art Bell:  
 Ah, so we shall then. I'm Art Bell. Robert Ghost Wolf is my guest, and this is Ghost-
 
 [03:53:31] Heather Fraley:  
@@ -1747,13 +1756,10 @@ Well, here's another good reason to do it, dear Art. The Associated Press just r
 Is that a play on words?
 
 [04:07:43] Art Bell:  
-Uh huh.
+Uh-uh. Well, I guess it sounded that way, but-
 
-[04:07:44] Art Bell:  
-Well, I guess it sounded that way,
-
-[04:07:45] Robert Ghost Wolf:  
-But no, that was good. I liked it. I think also that people, well, there's something else about the glaciers melting up around Alaska that haven't been brought out yet, and that is that they are finding out evidences of other civilizations prior to what we call, you know, contemporary history.
+[04:07:47] Robert Ghost Wolf:  
+No, that was good. I liked it. I think also that people, well, there's something else about the glaciers melting up around Alaska that haven't been brought out yet, and that is that they are finding out evidences of other civilizations prior to what we call, you know, contemporary history.
 
 [04:08:08] Art Bell:  
 Sure.
@@ -1873,10 +1879,10 @@ Need to ask Robert if the prophecy tells anything about us lost souls that are C
 You'll not be lost in limbo. No way will you be lost in limbo.
 
 [04:15:50] Caller 15 (John):  
-I'm your
+I'm-
 
 [04:15:51] Robert Ghost Wolf:  
-Métis, Métis people are perhaps the largest body of people here in the turtle. You know,
+You're- The Métis, the Métis people are perhaps the largest body of people here in the turtle. You know,
 
 [04:15:58] Caller 15 (John):  
 I cannot find my grandmother's records anywhere. I called all the nations.

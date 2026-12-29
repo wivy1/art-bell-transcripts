@@ -2199,10 +2199,16 @@ Yeah, I'm here.
 Okay, you obviously heard the whole question. This is an amazing story, and I don't know if you can address this caller's concerns. I mean, he was saying, look, they stopped ICBMs here. They actually put Russians in launch condition, and then shortly thereafter, we all began to talk about disarmament, and we began to talk about, and you know, the wall came down, that wall came down, and all the rest of it. Isn't it possible that there was a really big demonstration made, and it was so convincing that both powers said, well, okay, we see what you mean?
 
 [02:15:45] Stanton Friedman:  
-I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so
+I think it's certainly possible. There's so much going on in that realm of high-level military actions. We don't hear about well, we hardly hear about any of it in general. We're fortunate that some of the people involved on the U.S. side on the shutting down the ICBMs, a guy named Salus and others, have been willing to talk about it. But that we don't know how many more times that's happened, and so it may-
 
 [02:16:12] Art Bell:  
-It. But can you confirm the basics of what that caller said? That that in fact our ICBM sites were there were things hovering over them, and those ICBMs. That's a true story.
+But can you confirm the basics of what that caller said? That that in fact our ICBM sites were there were things hovering over them, and those
+
+[02:16:23] Stanton Friedman:  
+Yes.
+
+[02:16:23] Art Bell:  
+ICBMs did- That's a true story?
 
 [02:16:25] Stanton Friedman:  
 Yes, that's a true story. I've talked to the guy who, one of the people who was involved. There's some documentation around about it. Yeah, it happened. It's a scary. It's scary from a government viewpoint because if aliens can do it, maybe our enemies can do it too. And they're here. You know.

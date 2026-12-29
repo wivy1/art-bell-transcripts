@@ -46,10 +46,16 @@ Yeah. If you will, so I just, you know, just happened to look down at my face an
 What? You mean you had you saw yourself? Do you think it was like from a few seconds before, or in some pose that you had never been in at all? I mean, you saw yourself not looking at yourself. Holy moly! Was it a previous image or what?
 
 [00:22:36] Caller 1 (Sandy):  
-I would know. That's what I'm. You know, that's what I was asking my friend. I was like, "Well, wow." You know, I was telling him. I said, "Man, was that a you know been?"
+I would know. That's what I'm. You know, that's what I was asking my friend. I was like, "Well, wow." You know, I was telling him. I said, "Man, what could that have, you know, been?"
 
 [00:22:47] Art Bell:  
-Okay, the first thing anybody would do is move. So, right. And I take it you moved, and the image in the mirror did not.
+Okay, the first thing anybody would do is move. So-
+
+[00:22:50] Caller 1 (Sandy):  
+Right.
+
+[00:22:50] Art Bell:  
+And I take it you moved, and the image in the mirror did not.
 
 [00:22:54] Caller 1 (Sandy):  
 Well, when I looked up, my eyes were still placed on my shoulders and my chest area, and and then when I caught it, my eyes did look. My eyes being caught.
@@ -712,8 +718,11 @@ Yeah.
 [00:51:23] Art Bell:  
 Hold on. We're at the top of an hour, and I've got a break for the news. So let's do that, and I'll bring you back, okay?
 
+[00:51:29] Caller 8 (Kelly):  
+Okay.
+
 [00:51:30] Art Bell:  
-Okay. Okay. Hold tight. A voice is yet. I'm Art Bell from the High Desert. This is Coast to Coast AM, rocking through the nighttime.
+Okay. Hold tight. A voice is yet. I'm Art Bell from the High Desert. This is Coast to Coast AM, rocking through the nighttime.
 
 [00:51:51] Art Bell (recording):  
 Now to reserve your copy of the April issue of the one and only After Dark newsletter. Don't miss out on important information about Planet X. Could it be the harbinger of massive Earth changes in 2003? Is the Earth hollow? Why did Admiral Byrd call for military backup at the North Pole? What is going on beneath the new Denver airport? It's all in the April issue of After Dark. Call now 1-888-727-5505 and you'll get 14 issues for the price of 12. That's 2 free, free. The number again 1-888-727-5505 or subscribe online at `artbell.com`. Just hit the yellow library link on the left menu. The secure server where you can order the one and only After Dark newsletter. Call right now, toll free 1-888-727-5505.
@@ -1262,10 +1271,16 @@ Absolutely.
 Thank you very much.
 
 [01:22:28] Caller 11 (Tom):  
-Thanks, sir.
+Thanks, Art.
 
-[01:22:28] Art Bell:  
-Great show. Take care. Maybe the other side is infinite, and perhaps the pathway to infinity is at least partially achieved with a mirror, and perhaps, as he pointed out, with ever higher definition, the pathway, the tunnel, if you want to call it a tunnel, to infinity, is longer and ever so much more clear. Any way you look at it, it's absolutely fascinating topic, isn't it? Anybody else on this? Good morning. I'm Art Bell.
+[01:22:29] Art Bell:  
+Yeah.
+
+[01:22:29] Caller 11 (Tom):  
+Great show.
+
+[01:22:30] Art Bell:  
+Take care. Maybe the other side is infinite, and perhaps the pathway to infinity is at least partially achieved with a mirror, and perhaps, as he pointed out, with ever higher definition, the pathway, the tunnel, if you want to call it a tunnel, to infinity, is longer and ever so much more clear. Any way you look at it, it's absolutely fascinating topic, isn't it? Anybody else on this? Good morning. I'm Art Bell.
 
 [01:23:58] Art Bell (recording):  
 You are on the air on the international line, where are you calling from, please?
@@ -1462,13 +1477,22 @@ Did anybody, most specifically the person having the conversation with you, noti
 No, but there is one unusual thing that that I don't know if this has anything to do with it or not. No one noticed me disappearing. I was just not there on the photograph. I was. It was a big space where I was supposed, you know, just empty space, and he was talking to this empty space with the wall.
 
 [01:37:26] Art Bell:  
-In other words, everything was there as it should have been in the photograph: the wall and whatever you normally would have blocked by being there.
+In other words, everything was there as it should have been in the photograph,
 
-[01:37:33] Caller 19:  
+[01:37:29] Caller 19:  
 Right.
 
-[01:37:34] Caller 19:  
-The only thing that that we thought it might have been is I collect antiques, and I had purchased a ring, and this ring is I got it from an archaeologist, and it's close to about 2,000 years old, and it was dug up in Europe in a place called Moesia at one time. I don't. Somewhere in Europe, the ring has unusual symbols on it. It's bronze, and I don't know what these symbols are. We thought maybe it had something to do with the ring. We weren't sure.
+[01:37:30] Art Bell:  
+the wall and
+
+[01:37:31] Caller 19:  
+Right.
+
+[01:37:31] Art Bell:  
+whatever you normally would have blocked by being there.
+
+[01:37:33] Caller 19:  
+Right. The only thing that that we thought it might have been is I collect antiques, and I had purchased a ring, and this ring is I got it from an archaeologist, and it's close to about 2,000 years old, and it was dug up in Europe in a place called Moesia at one time. I don't. Somewhere in Europe, the ring has unusual symbols on it. It's bronze, and I don't know what these symbols are. We thought maybe it had something to do with the ring. We weren't sure.
 
 [01:38:09] Art Bell:  
 Well, have you had any other experiences while wearing that ring?
@@ -1928,10 +1952,10 @@ The United States wants Brian Regan to die. He's accused of trying to spy for Li
 U.S. prosecutors say they will seek the death penalty for a former intelligence analyst charged with attempting to spy for Iraq and at least one other country. Retired Air Force Master Sergeant Brian Regan is accused of trying to sell information about American space satellites to Iraqi President Saddam Hussein, it could have put U.S. pilots patrolling the no-fly zone over Iraq in serious danger. Connie Lawn, U.S.A. Radio News, Washington.
 
 [01:58:39] Pete Combs:  
-Microsoft Chairman Bill Gates himself will take the stand next week in the government's antitrust case against the software giant. Gates will tell the court about the evolution of the personal computer and about damage that could be done if nine states don't drop their antitrust suits. He comes
+Microsoft Chairman Bill Gates himself will take the stand next week in the government's antitrust case against the software giant. Gates will tell the court about the evolution of the personal computer and about damage that could be done if nine states don't drop their antitrust suits. Pete Combs with news on the U.S.-
 
-[01:58:56] Art Bell (recording):  
-With news on the U.S. military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
+[01:59:00] Art Bell (recording):  
+Military weather control, the Indiana Hum, Planet X, Earth changes, underground cities, human experiments by the Gray's at New Mexico military bases, lizard people under the Denver airport, green children, robot cats. What am I talking about? Of course, it's the one and only After Dark newsletter. Would you believe everything I just mentioned is packed into one single issue? Read all about it and more. You can believe that in the April issue of After Dark. Subscribe right now by calling toll free 1-888-727-5505 for just $39.95. You get 2 free issues, 14 for the price of 12. The number to subscribe is 1-888-727-5505, or log on `artbell.com`, hit the library link to the secure server to order. Call now 1-888-727-5505.
 
 [02:00:40] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2390,7 +2414,7 @@ Also a great, a great weight, right?
 Great weight. And I was telling him.
 
 [02:23:08] Art Bell:  
-All right, that comes under the category of an entity attack, sir. heart.
+All right, that comes under the category of an entity attack, sir.
 
 [02:23:59] Art Bell (recording):  
 First-time caller line, you're on the air. Hello.
@@ -2773,13 +2797,13 @@ Wow.
 And he did claim that he could become invisible, and that's how he did it. So, yeah, take take a shot for us, would you?
 
 [02:40:55] Caller 29 (Jenny):  
-Sure.
+Sure. You don't happen to know like what part of it it would be in because it's like three or four hours long.
 
-[02:40:56] Caller 29 (Jenny):  
-You don't happen to know like what part of it it would be in because it's like three or four hours long.
+[02:41:01] Art Bell:  
+Um.
 
 [02:41:02] Caller 29 (Jenny):  
-Like any clue?
+Like any clue? Like-
 
 [02:41:03] Art Bell:  
 Oh, I hear you. No, I personally don't.
@@ -3316,25 +3340,19 @@ Sure.
 Stand by for just a moment. This one I can't let go of. We'll be Plus, you must pay shipping and handling, perhaps no small matter, because it's a very large telescope. I suggest you look on the web, see it for yourself. Seeing is believing. They're at `forthenightsky.com`. That's f-o-r the `nightsky.com`. `forthenightsky.com`. Take a look at this: deep space star clusters, the rings of Saturn, the five planets now aligning. All of it is right there in your hand. What amazing sights to see if you have one! And this deal is not going to be around very much longer. The number is 1-877-447-4847. It's Hardin Optical up on the coast of Oregon doing this for everybody. One eight 1-877-447-4847. here we go again. A Marine captain, welcome back, sir. Well, now ex-Marine captain.
 
 [03:11:26] Caller 31 (Mark):  
-Well, actually, ex-Lieutenant Colonel. I did a little better the last 10 years, but. All
-
-[03:11:31] Caller 31 (Mark):  
-Right,
+Well, actually, ex-Lieutenant Colonel. I did a little better the last 10 years, but-
 
 [03:11:31] Art Bell:  
-Colonel.
+All right, Colonel.
 
 [03:11:32] Caller 31 (Mark):  
 Yeah, I said at the time it was Captain at the time.
 
 [03:11:35] Art Bell:  
-At the time, all right.
-
-[03:11:39] Art Bell:  
-So, Captain, where did this go from there? I mean, now you've got this thing ID'd. Were you suddenly out of the picture, or well,
+At the time, all right. So, Captain, where did this go from there? I mean, now you've got this thing ID'd. Were you suddenly out of the picture, or-
 
 [03:11:47] Caller 31 (Mark):  
-We're well, we're in the picture up to the point where we're rigging and recovering. As I said, we took down a Marine archaeologist, and one thing that was very interesting that this individual we we actually monitored currents, did some things, temperatures and such at the site. He was making quite a bit of notes, and you know, really not not making a lot of comment. But he did make the comment when we asked, you know, is this recent? Because there there was no disturbed area around it. Best way to describe it: it looked like it had been in place, and he said that it wasn't any more recent than at least 30 to 40 years, which really threw us back because this thing looked like something beyond you know where we are at development wise, aircraft. And I still hadn't ruled out that it was not experimental aircraft at this point. Someone's. but the point that he made that the buildup of the silt mud in the front end would appear that this has probably been in place for a period of 30 years or somewhere in the range thirty to forty years.
+Well, we're- well, we're in the picture up to the point where we're rigging and recovering. As I said, we took down a Marine archaeologist, and one thing that was very interesting that this individual we we actually monitored currents, did some things, temperatures and such at the site. He was making quite a bit of notes, and you know, really not not making a lot of comment. But he did make the comment when we asked, you know, is this recent? Because there there was no disturbed area around it. Best way to describe it: it looked like it had been in place, and he said that it wasn't any more recent than at least 30 to 40 years, which really threw us back because this thing looked like something beyond you know where we are at development wise, aircraft. And I still hadn't ruled out that it was not experimental aircraft at this point. Someone's. but the point that he made that the buildup of the silt mud in the front end would appear that this has probably been in place for a period of 30 years or somewhere in the range thirty to forty years.
 
 [03:12:58] Art Bell:  
 And you have was there an attempt made at recovery?

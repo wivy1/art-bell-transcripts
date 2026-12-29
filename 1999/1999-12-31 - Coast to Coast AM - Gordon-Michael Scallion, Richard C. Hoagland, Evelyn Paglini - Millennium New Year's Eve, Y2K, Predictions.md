@@ -311,10 +311,16 @@ Everything had been taken out.
 I believe that too. And
 
 [00:40:08] Gordon-Michael Scallion:  
-And what happens is that that in itself is not going to change history too much, but there's corridors and in my book I describe what happens when they will enter it. I said somewhere between ninety five and ninety seven they'll enter into the under the Sphinx. Right. When they get there, what they will discover is passageways, and these passageways are crucial because the passageways lead to pyramids, other pyramids buried deep in that
+And what happens is that that in itself is not going to change history too much, but there's corridors and in my book I describe what happens when they will enter it. I said somewhere between ninety five and ninety seven they'll enter into the- under the Sphinx.
+
+[00:40:29] Art Bell:  
+Right.
+
+[00:40:29] Gordon-Michael Scallion:  
+When they do get there, what they will discover is passageways, and these passageways are crucial because the passageways lead to pyramids, other pyramids buried deep in that plateau.
 
 [00:40:44] Art Bell:  
-Plateau. Below the ground, other
+Below the ground? Other pyramids?
 
 [00:40:45] Gordon-Michael Scallion:  
 Below the ground, several hundred feet below the ground. And so, while the Great Pyramid is this enigma, you know, you know, I have, you know, I have a lot of technical background.
@@ -646,11 +652,17 @@ You're going to see more and more of those being delivered by satellite.
 [01:16:15] Art Bell:  
 So, in other words, even the shielded satellites, if it's a big enough EMP from the EMP, a big enough flare or coronal mass ejection, even the shielded satellites might go down.
 
-[01:16:30] Gordon-Michael Scallion:  
-There's no doubt in my mind that they will go down. All right. The question is,
+[01:16:32] Gordon-Michael Scallion:  
+There's no doubt in my mind that they will go down.
+
+[01:16:35] Art Bell:  
+All right. Gordon-
+
+[01:16:35] Gordon-Michael Scallion:  
+The question is, how many?
 
 [01:16:36] Art Bell:  
-How many? How many? Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon-Michael Scallion, and we'll be right back. AMA forty.
+How many? Yeah. Well, it won't take that many. As you point out, we lost one, and nationwide, all the credit card machines wouldn't work, and a lot of other things. I'm Art Bell. My guest is Gordon-Michael Scallion, and we'll be right back. AMA forty.
 
 [01:17:37] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1225,13 +1237,10 @@ Oh, how's it going there?
 Things are going fine. All essential services up and running. I'm calling from Yonkers, which is about 15 miles north of Times Square. We saw the fireworks go up. It was very spectacular.
 
 [02:21:12] Art Bell:  
-Oh, it really was. Well, I saw it too.
+Oh, it really was. I saw it too.
 
-[02:21:13] Art Bell:  
-Oh, it was gorgeous.
-
-[02:21:14] Caller 3 (John):  
-I'm listening to you, of course, on 77 WABC. You may be interested to know that Curtis Sliwa broke in on you twice.
+[02:21:13] Caller 3 (John):  
+Oh, it was gorgeous. I'm listening to you, of course, on 77 WABC. You may be interested to know that Curtis Sliwa broke in on you twice.
 
 [02:21:20] Art Bell:  
 Oh, no surprise there.
@@ -1306,13 +1315,22 @@ My pleasure.
 On this night to be here.
 
 [02:26:08] Gordon-Michael Scallion:  
-Happy New Year to you. I understand your wife is there. Happy New Year to her, and to all of my students and readers, happy New Year to you as well. Happy New Year.
+Happy New Year to you. I understand your wife is there. Happy New Year to her, and to all of my students and readers, happy New Year to you as well.
+
+[02:26:17] Art Bell:  
+Happy New Year.
+
+[02:26:18] Gordon-Michael Scallion:  
+Bye bye.
 
 [02:26:18] Art Bell:  
-Bye bye. Bye bye. That's Gordon-Michael Scallion, folks. Ramona Bell's right here. Coming up on midnight.
+Bye bye. That's Gordon-Michael Scallion, folks. Ramona Bell's right here.
 
-[02:26:24] Art Bell:  
-Central time. Central time, that's right. All right, folks. Get ready to celebrate in the middle part of the country because the millennium's about to cross over your head, and it is more than just a date. You can feel it. You can really feel it when you're watching the coverage. I'm Art Bell, and this is Coast to Coast AM Extended Version.
+[02:26:23] Ramona Bell:  
+Coming up on midnight. Central time.
+
+[02:26:25] Art Bell:  
+Central time, that's right. All right, folks. Get ready to celebrate in the middle part of the country because the millennium's about to cross over your head, and it is more than just a date. You can feel it. You can really feel it when you're watching the coverage. I'm Art Bell, and this is Coast to Coast AM Extended Version.
 
 [02:26:54] Unknown Speaker 3 (recording):  
 AM 840 KXNT.
@@ -1552,16 +1570,22 @@ Hi, Art. Air Force veteran. Dittos to you.
 Oh well, dittos to you, sir.
 
 [02:47:30] Caller 5:  
-Predictions,
+Prediction, sir.
 
-[02:47:30] Art Bell:  
-Sir.
+[02:47:31] Art Bell:  
+All right, number forty-four it shall be.
 
-[02:47:31] Caller 5:  
-All right, number
+[02:47:34] Caller 5:  
+Ah, the Pope will expire, unfortunately.
 
-[02:47:32] Art Bell:  
-Forty-four. It shall be. Ah, the Pope will expire, unfortunately. I fear you may be right, but you know, you've got to give it to him. I think, as I said last night, sheer willpower. Oh yeah. Seems to have kept him alive to the year 2000. He wanted to see it. He wanted to see it.
+[02:47:39] Art Bell:  
+I fear you may be right, but you know, you've got to give it to him. I think, as I said last night, sheer willpower.
+
+[02:47:48] Caller 5:  
+Oh, yes.
+
+[02:47:48] Art Bell:  
+Seems to have kept him alive to the year 2000. He wanted to see it. He wanted to see it.
 
 [02:47:53] Caller 5:  
 I think that was fantastic. Just willpower.
@@ -4958,11 +4982,14 @@ All right, it'll be number sixty-four.
 [04:41:56] Caller 36:  
 I say that this year you're going to become the king of the herb-infused, flavored oil pizza sauce empire, and you're going to market and make a million.
 
-[04:42:08] Caller 36:  
-I want to taste it. I was listening the other night.
+[04:42:10] Art Bell:  
+You-
+
+[04:42:10] Caller 36:  
+And I want to taste it. I was listening the other night, I heard that.
 
 [04:42:12] Art Bell:  
-It is the most pizza punch. It is the most incredible. I wouldn't eat pizza without that in a million years. As a matter of fact, my wife has to make more. She can't keep me in this stuff.
+It is the most in- Pizza punch is the most incre- I wouldn't eat pizza without that in a million years. As a matter of fact, my wife has to make more. She can't keep me in this stuff.
 
 [04:42:21] Caller 36:  
 Well, you know, I know you won't give the recipe away, but I wish you would because I'm dying to try it.
@@ -4983,7 +5010,13 @@ You know what I wanted to ask him was what he thought would happen if they actua
 Trying the machine would turn on.
 
 [04:42:48] Caller 36:  
-Yeah. What was it that Danyan said? Something about changing the Earth's magnetic field.
+Yeah.
+
+[04:42:49] Art Bell:  
+All right.
+
+[04:42:49] Caller 36:  
+What was it that Danyan said? Something about changing the Earth's magnetic field.
 
 [04:42:54] Art Bell:  
 You mean Gordon?
@@ -5016,13 +5049,19 @@ You getting all those songs right?
 Well, I'm 43, and you shouldn't have got me on that one. I should have known the Herman version. Hey, you have a happy New Year, Art.
 
 [04:43:33] Art Bell:  
-All right, see you later. Bye bye. Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around to, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
+All right, see you later.
 
-[04:44:01] Art Bell:  
-There's no way.
+[04:43:34] Caller 36:  
+Bye bye.
 
-[04:44:03] Art Bell:  
-You think they're going to make it through that, for example, or say that, for example? No way. They're not. No way. West of the Rockies, you're on the air. Hello.
+[04:43:34] Art Bell:  
+Bye bye. Actually, it was Peter and Gordon. Yeah, we ought to do that. We ought to make up some pizza punch and send it out to some people. It's so unique. It's so good. It's. We might try it. It's just something that we have never somehow gotten around to, but maybe we'll do that. It is incredible stuff, folks. Well, yeah, for a while they'll never get through all this.
+
+[04:44:01] Ramona Bell:  
+Think that my bet is gonna win?
+
+[04:44:02] Art Bell:  
+There's no way. You think they're going to make it through that, for example, or say that, for example? No way. They're not. No way. West of the Rockies, you're on the air. Hello.
 
 [04:44:14] Caller 37:  
 Yeah, this is an update from Anchorage.
@@ -5580,10 +5619,13 @@ Well, you've made it through.
 Yeah, we made it through once, and then we said disconnect and the party line and everything.
 
 [05:04:58] Art Bell:  
-I know they do that. All right. Thank you very much for the call and stay warm. People. Okay. 50 below zero.
+I know they do that. All right. Thank you very much for the call and stay warm.
+
+[05:05:05] Caller 42:  
+We will.
 
 [05:05:05] Art Bell:  
-Now, I've been in those kinds of temperatures a couple of times. I lived in Anchorage and occasionally, you know, like a couple of weeks during the year in Anchorage, it'll dip down to those sorts of temperatures. I believe I saw 54 degrees below zero in Anchorage, and I saw 70 below in the Yukon. And that scared me. It's like you don't stop the car, you know, you just keep going. And those were the days on the Alcan Trail when, you know, you could go a couple of hundred miles between gas stations, and you were always hoping the next one was going to be open. Scary stuff. West of the Rockies, you're on the air.
+Okay. 50 below zero. Now, I've been in those kinds of temperatures a couple of times. I lived in Anchorage and occasionally, you know, like a couple of weeks during the year in Anchorage, it'll dip down to those sorts of temperatures. I believe I saw 54 degrees below zero in Anchorage, and I saw 70 below in the Yukon. And that scared me. It's like you don't stop the car, you know, you just keep going. And those were the days on the Alcan Trail when, you know, you could go a couple of hundred miles between gas stations, and you were always hoping the next one was going to be open. Scary stuff. West of the Rockies, you're on the air.
 
 [05:05:48] Caller 43:  
 Hi, Art.
@@ -7115,11 +7157,8 @@ No. What did they say?
 [06:06:32] Caller 54:  
 Well, it's an interview with Billy Gibbons of ZZ Top.
 
-[06:06:36] Caller 54:  
-Oh
-
 [06:06:36] Art Bell:  
-Yes.
+Oh, yes.
 
 [06:06:38] Caller 54:  
 And apparently on their new album, CD, whatever, they have a song called "Dreadmonboogaloo."

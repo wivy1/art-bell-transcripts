@@ -1115,10 +1115,10 @@ Right?
 And the petitions we've got now are numbering well over 10,000, and we're really just beginning to collect them. And I keep believing eventually that somebody in Congress will stand up, have the guts and courage to speak out, do what he was elected to do, and help bring this out. But then I look back and see what happened to Steven Schiff.
 
 [01:06:21] Art Bell:  
-Well, Schiff is
+Well-
 
 [01:06:22] Robert O. Dean:  
-Gone now.
+Schiff is gone now.
 
 [01:06:22] Art Bell:  
 He's dead now. Now I don't think that we necessarily want to suggest that he's dead because he did that investigation.

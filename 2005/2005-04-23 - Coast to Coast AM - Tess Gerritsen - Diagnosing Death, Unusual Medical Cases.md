@@ -1835,13 +1835,13 @@ And in fact, there is a there's a saying about you know, as rare as hen's teeth.
 Ah, true.
 
 [01:58:58] Tess Gerritsen:  
-But it does turn out that birds do have a leftover gene that seems to be there for making teeth. It's just it just is no longer expressed. So that what it tells you is that birds at one time evolved from creatures that once had teeth. In other words, dinosaurs, and they continue to retain the gene, even though it doesn't. It's of no use to them. And all of us, all living creatures, have tons of junk DNA. You know, we have lots of DNA of the function of which we don't know.
+But it does turn out that birds do have a leftover gene that seems to be there for making teeth. It's just it just is no longer expressed. So that what it tells you is that birds at one time evolved from creatures that once had teeth. In other words, dinosaurs, and they continue to retain the gene, even though it doesn't. It's of no use to them. And all of us, all living creatures, have tons of junk DNA. You know, we have lots of DNA of the function of which we don't know. And-
 
 [01:59:28] Art Bell:  
-I've heard that, and it's called junk DNA. But it's
+I've heard that, and it's called junk DNA. But-
 
 [01:59:32] Tess Gerritsen:  
-Because it doesn't code for any proteins that we seem to be using.
+Well, it's because it doesn't code for any proteins that we seem to be using.
 
 [01:59:34] Art Bell:  
 But maybe it's for continued evolution, or maybe it's evolution that already has been and is no longer required.

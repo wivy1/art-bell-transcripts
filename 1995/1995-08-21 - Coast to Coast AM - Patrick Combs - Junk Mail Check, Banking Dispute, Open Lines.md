@@ -1700,10 +1700,16 @@ At the same time, I'm trying to send them signals that I want them to treat me
 As a human being.
 
 [01:55:41] Patrick Combs:  
-As a human being,
+As a human being.
 
 [01:55:42] Art Bell:  
-Not just an ATM. Yeah. Yeah. All right. You're on the air, Coast to Coast AM with Patrick Combs. Where are you, please? No, you're not. West of the Rockies, you're on the air with Patrick Combs. Hello.
+Not just an ATM.
+
+[01:55:43] Patrick Combs:  
+Yeah. Yeah.
+
+[01:55:45] Art Bell:  
+All right. You're on the air, Coast to Coast AM with Patrick Combs. Where are you, please? No, you're not. West of the Rockies, you're on the air with Patrick Combs. Hello.
 
 [01:55:56] Caller 15:  
 Hello.

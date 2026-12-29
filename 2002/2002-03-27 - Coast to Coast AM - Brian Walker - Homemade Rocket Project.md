@@ -440,7 +440,13 @@ Yeah, 30 miles.
 That's really up.
 
 [00:47:50] Brian Walker:  
-It's way up. Last April, I flew in a MiG-25 in Moscow, and that was at 80,000 feet, which is about half that high, and that's high.
+It's way up.
+
+[00:47:50] Art Bell:  
+That's way up, yeah.
+
+[00:47:51] Brian Walker:  
+Last April, I flew in a MiG-25 in Moscow, and that was at 80,000 feet, which is about half that high, and that's high.
 
 [00:48:02] Art Bell:  
 All right. Well, so you must have made a fair amount of money with your inventions to be able to go flying about in MiGs in Russia and to be undertaking the kind of project you're undertaking here. Would that be fair to say?

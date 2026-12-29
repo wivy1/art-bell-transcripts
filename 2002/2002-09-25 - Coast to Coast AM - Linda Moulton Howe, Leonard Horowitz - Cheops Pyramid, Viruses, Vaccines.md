@@ -1220,10 +1220,10 @@ Oh my God! 65 to 70-
 People here have a hard time grasping those kind of numbers.
 
 [01:51:06] Leonard Horowitz:  
-It's unbelievable. It is just-it's another reality. You know when I and I you know one of the schools that we
+It's unbelievable. It is just-it's another reality. You know when I and I you know one of the schools that we supported-
 
 [01:51:13] Art Bell:  
-That is a reality. You're right.
+That is another reality. You're right.
 
 [01:51:15] Leonard Horowitz:  
 It is just unbelievable. You know, there is a Christian school there that we supported, and the children, all of them, had lost their parents to AIDS, but yet they were happy. The spirit of Africans in Africa is alive and well, and it was such a lesson for me coming from such a wealthy nation as ours. And you know, my children need to go over there and see how those children behave.

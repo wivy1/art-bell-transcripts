@@ -478,7 +478,7 @@ There's little choice at the end of the day. That-
 There's little choice for us to do
 
 [00:55:36] Art Bell:  
-Our lives day by day. But-
+Live our lives day by day. But we-
 
 [00:55:38] Fred Alan Wolf:  
 I mean, we can always you know voice our opinions about what should be done and what shouldn't be done, and whether or not we can stem this tide of terrorism by some kind of economic solution, which I in my heart believe can be done. And you know the Palestinian question and all these questions that have left that we've left swept under the carpet, so to speak. I believe there are peaceful solutions. I've always felt that way, and it may be very difficult to see, and it may be things that are going to require a lot more time. We just have to be patient and be willing to be patient and look for peaceful solutions, and protect ourselves while we're doing so.

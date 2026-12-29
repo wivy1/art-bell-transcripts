@@ -1071,16 +1071,28 @@ No, what I did was to actually measure the pendulum swing of one of the sample b
 No, let's go back to that.
 
 [01:16:05] Richard C. Hoagland:  
-And I also was the person that proposed on Apollo 16. Feather and the hammer that Scott dropped the hammer and the feather. Are you aware of that?
+And I also was the person that proposed on Apollo 15-
+
+[01:16:09] James Collier:  
+The feather and the hammer.
+
+[01:16:10] Richard C. Hoagland:  
+That Scott dropped the hammer and the feather. Are you aware of that?
 
 [01:16:13] James Collier:  
 I sure am aware of that.
 
 [01:16:15] Richard C. Hoagland:  
-And I. Then let's go back to time
+And I-
+
+[01:16:15] James Collier:  
+Then let's go back to the-
+
+[01:16:16] Richard C. Hoagland:  
+Carefully timed both.
 
 [01:16:18] James Collier:  
-Both. Why are you still?
+Why are you still?
 
 [01:16:18] Richard C. Hoagland:  
 And the gravity on the moon is one six. Now you can claim that they changed the film speed or the tape speed. But if that's true, then they had to somehow sync up the live transmission with the visual we saw on television.
@@ -1179,13 +1191,19 @@ Now look. Here's what happened.
 A much more complicated real world problem.
 
 [01:19:20] James Collier:  
-Yeah, right. Here's what happened in when I in the video I slow it down, I speed it up, and you can see it. What happens is that all the dust, no matter where it goes up or which part of it, goes halfway up the arc, just like on Earth, and then it gets hung up in atmosphere and it forms a C fan, just like a ring, like a circle, a C. Make a C with your thumb and forefinger, and it forms like rings in back of them. In other words, it got hung up in the atmosphere and it couldn't go any farther because it was done on Earth. And I say that to Frank right on the film, and I called NASA and I talked to Doctor John Lawrence, and he said you really savaged him with that one. And of course, it was true. And any physicist looking will know that that stuff in back of the rover got hung up in atmosphere, informed what looks like sound waves in back of it. You can see on
+Yeah, right. Here's what happened in when I in the video I slow it down, I speed it up, and you can see it. What happens is that all the dust, no matter where it goes up or which part of it, goes halfway up the arc, just like on Earth, and then it gets hung up in atmosphere and it forms a C fan, just like a ring, like a circle, a C. Make a C with your thumb and forefinger, and it forms like rings in back of them. In other words, it got hung up in the atmosphere and it couldn't go any farther because it was done on Earth. And I say that to Frank right on the film, and I called NASA and I talked to Doctor John Lawrence, and he said you really savaged him with that one. And of course, it was true. And any physicist looking will know that that stuff in back of the rover got hung up in atmosphere, and formed what looks like sound waves in back of it. You can see 'em.
 
-[01:20:18] Richard C. Hoagland:  
-Lawrence.
+[01:20:17] Richard C. Hoagland:  
+Who is Doctor John Lawrence?
 
 [01:20:19] James Collier:  
-What? He's the head of media for NASA.
+What?
+
+[01:20:19] Richard C. Hoagland:  
+Who's Doctor John Law-
+
+[01:20:20] James Collier:  
+He's the head of media for NASA.
 
 [01:20:22] Richard C. Hoagland:  
 He's what?
@@ -1452,22 +1470,28 @@ All right, and that is?
 And that is 310-967-1377. That's area code 310-967-1377. There'll be a lot of information on that line. We're going to have some astonishing photographs, Art, and you have seen one of them. You have seen a photograph of a pyramid, a 3 or 4 foot tall pyramid.
 
 [01:32:48] Art Bell:  
-I have
+I have, yes.
 
 [01:32:49] Richard C. Hoagland:  
-Yes, lying a few feet away from the Pathfinder lander. I have also discussed with you and with Ron how, in other photographs taken from the lander, that object has disappeared. I know it, James. You think that NASA has only been playing games with the moon?
+Lying a few feet away from the Pathfinder lander. I have also discussed with you and with Ron how, in other photographs taken from the lander, that object has disappeared.
+
+[01:33:02] Art Bell:  
+I know it.
+
+[01:33:03] Richard C. Hoagland:  
+James, you think that NASA has only been playing games with the moon?
 
 [01:33:06] Art Bell:  
-I mean, hold on, guys, hold on.
+All right, hold on, guys, hold on.
 
 [01:33:08] Richard C. Hoagland:  
 They've been playing games with our heads for over 30 years, and on Thursday night, the eleventh, we're going to have the convincing proof, finally, of what they've been up to, what they've been hiding, and we may have, if things break just right politically, a couple of very important surprise guests.
 
 [01:33:27] Art Bell:  
-All right. Both of you then have made your announcements. Here's something from my webmaster, Keith Rowland, with regard to the discussion we're having prior to the top of the hour. Keith asks, "Hey, what about Alan Shepard's golf ball,
+All right. Both of you then have made your announcements. Here's something from my webmaster, Keith Rowland, with regard to the discussion we're having prior to the top of the hour. Keith asks, "Hey, what about Alan Shepard's golf ball shot?"
 
-[01:33:45] James Collier:  
-Sure. Okay, in the parking lot at Johnson Space Center in NASA, when I spoke to Frank Hughes, I said, "Hey, I saw that golf ball go." And he said, "Well, you're trying to get me," said because nobody ever saw that golf ball go. It was taken from the side, and I have NASA's video right here of it. And he's correct; nobody ever saw the golf ball go anywhere.
+[01:33:48] James Collier:  
+Okay, in the parking lot at Johnson Space Center in NASA, when I spoke to Frank Hughes, I said, "Hey, I saw that golf ball go." And he said, "Well, you're trying to get me," said because nobody ever saw that golf ball go. It was taken from the side, and I have NASA's video right here of it. And he's correct; nobody ever saw the golf ball go anywhere.
 
 [01:34:08] Richard C. Hoagland:  
 Well,
@@ -1970,13 +1994,13 @@ What does that tell you, James?
 Now wait,
 
 [02:01:13] Richard C. Hoagland:  
-We're dealing with dumb engineers.
+We're dealing with dumb engineers?
 
 [02:01:15] James Collier:  
-Well, wait, I haven't even begun. Let's
+Well, wait, I haven't even begun. Let's move on and I'll show you why. I'm going to show-
 
 [02:01:17] Richard C. Hoagland:  
-Rewind, and I'll show you why I'm going to show. What does that tell you?
+No, no, no. You gotta answer the question. What does that tell you?
 
 [02:01:22] James Collier:  
 Well, according to a guy named David Percy in England, who's putting out a book called Whistleblowers, he said this is-
@@ -3209,10 +3233,13 @@ Because you obviously not looked at the evidence on our website.
 I've seen your video on our website tonight.
 
 [03:17:05] Richard C. Hoagland:  
-I got your video. Please don't. All right,
+I got your video. Please don't.
 
-[03:17:08] Art Bell:  
-Let Richard get his website business out of the way. Go ahead. Go ahead.
+[03:17:07] Art Bell:  
+All right, let Richard get his website business out of the way.
+
+[03:17:10] James Collier:  
+Okay, go ahead. Go ahead.
 
 [03:17:11] Richard C. Hoagland:  
 On our website tonight, I had Keith put up stills Apollo 10 footage of Earthrise seen over Mare Smythii during the Apollo 10 May 1969 mission. It is the most astonishing sequence of video, frankly, that I have found in the entire Apollo sequence. It shows an Earth rising over an airless body, visibly distorted, becoming less so as it rises higher, exactly as the Moon appears distorted when it sets or rises behind the atmosphere of the Earth. The problem is, it isn't symmetrically distorted. It is asymmetrically distorted. It is geometrically being refracted. The light is being bent, I've got several sets of images up tonight on the website, which is available through Art Bell's website because there's a link showing this detailed time lapse footage taken by the 60-millimeter DAC camera that was mounted in the window of the lunar module. If we never went to the moon, James, how did that sequence of photographs get back to Earth?
@@ -3256,8 +3283,8 @@ Then the question, Jim, if you're willing to do that, how did we get this data? 
 [03:19:53] James Collier:  
 I have no idea whether it was Hasselblad pictures.
 
-[03:19:57] Richard C. Hoagland:  
-Who took the metric camera photos? Who took the pan photos?
+[03:19:55] Richard C. Hoagland:  
+Who took the pan- Who took the metric camera photos? Who took the pan photos?
 
 [03:20:01] James Collier:  
 I'm telling you that-
