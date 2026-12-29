@@ -1057,7 +1057,13 @@ Yeah, well I have a feeling that if she goes, she probably protests enough where
 Think about it. All right, thank you very much for the call and the wish. The thing about Jane Fonda and all the Jane Fondas out there right now is that they have had a role reversal. In other words, you recall Jane on the AK-47 up in North Vietnam. Remember that shot where she was actually on an AK-47, like she was going to shoot down American aircraft. That was really something. But now we've got a president ordering American men into harm's way. And I don't know about you, but I haven't heard one word yet from Jane Fonda, or is it Jane Fonda Turner? East of the Rockies, you're on the air. Hi.
 
 [01:18:30] Caller 16:  
-Yeah, Art. Yes. Did you hear about what Clinton did when he signed the accords over in Madrid about giving away intellectual property rights by the year 2000? There'll be no tariffs on the transfer of intellectual property from the United States into foreign countries. Now, my interpretation of that is that all royalties on patents and copyrights at the year 2000 will become null and void. Is that your interpretation of that?
+Yeah, Art?
+
+[01:18:31] Art Bell:  
+Yes.
+
+[01:18:31] Caller 16:  
+Did you hear about what Clinton did when he signed the accords over in Madrid about giving away intellectual property rights by the year 2000? There'll be no tariffs on the transfer of intellectual property from the United States into foreign countries. Now, my interpretation of that is that all royalties on patents and copyrights at the year 2000 will become null and void. Is that your interpretation of that?
 
 [01:19:06] Art Bell:  
 Well, I don't see how he can do that. We're having a big fight with China with regard to intellectual rights right now, and the GATT treaty that was signed protects intellectual copyrights and so forth. So I can't imagine how he could do that.
@@ -2532,8 +2538,11 @@ Yeah, I really do. Oh, anyway, I was going to say, you know, with the glass half
 [02:22:07] Art Bell:  
 Yes.
 
+[02:22:07] Caller 32 (Judy):  
+Um.
+
 [02:22:10] Art Bell:  
-I. All right. Let me finish on the air, dear. Listen on the air. I do look at it as half empty. I admit it. But. All right. Let me finish on the air. Listen on the air. I do. I want to see how it turns out, and that goes back to the guy. I'm still not over that. The guy who wanted to have the government death clinics. You know. Euthanasia clinics where people who have had enough can go to end it all. What do y'all think of that idea? Not too cool. Government death clinics. Doctor Kavorkian Memorial Clinic. East of the Rockies. Oh, whoops! You would have been on the air, but you're not. West of the Rockies, on the wild card line. You're on the air.
+I- all right. Let me finish on the air, dear. Listen on the air. I do look at it as half empty. I admit it. But I want to see how it turns out, and that goes back to the guy. I'm still not over that. The guy who wanted to have the government death clinics. You know. Euthanasia clinics where people who have had enough can go to end it all. What do y'all think of that idea? Not too cool. Government death clinics. Doctor Kavorkian Memorial Clinic. East of the Rockies. Oh, whoops! You would have been on the air, but you're not. West of the Rockies, on the wild card line. You're on the air.
 
 [02:23:00] Caller 33:  
 Hey, I heard you calling for a weather report from Alaska.

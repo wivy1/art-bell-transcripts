@@ -769,13 +769,13 @@ Hello. Hi.
 Where are you?
 
 [01:05:53] Caller 4:  
-I'm in San Francisco, close to
+I'm in San Francisco, close to San Francisco area, 560 AM KSFO.
 
 [01:05:58] Art Bell:  
-San Francisco. We have 560 MKSF4.
+San Francisco, yes.
 
 [01:05:59] Caller 4:  
-San Francisco. Yes. Yeah. I want to thank you for getting my call. I was very excited to get through.
+Yeah. I want to thank you for getting my call. I was very excited to get through.
 
 [01:06:07] Art Bell:  
 Well, go ahead.

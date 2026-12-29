@@ -1349,11 +1349,14 @@ Yes. Have you ever done a past life regression where the person has been someone
 [01:43:09] Bruce Goldberg:  
 Well, actually, I've done people who I've done regressions more New Testament than Old Testament. I don't know anybody who hung around with Moses or Abraham, but I do. I do have work with people who were around, and actually, some people actually saw Christ crucified. So the New Testament stories are much more relevant to what people have reported to me in past life.
 
-[01:43:27] Caller 9:  
-Oh, thank you. Sure.
+[01:43:26] Caller 9:  
+Oh, thank you.
+
+[01:43:26] Bruce Goldberg:  
+Sure.
 
 [01:43:27] Art Bell:  
-All right. Thank you. Well then, Christ crucified in all past lives, Doctor, or just some?
+All right. Thank you. Well then, was Christ crucified in all past lives, Doctor, or just some?
 
 [01:43:35] Bruce Goldberg:  
 Well, see, this is where we-in reality, see-we don't know the answer to that. The theoretical basis here is that it's not necessarily in every single one. I know. Just like it wasn't killed in every single parallel universe.

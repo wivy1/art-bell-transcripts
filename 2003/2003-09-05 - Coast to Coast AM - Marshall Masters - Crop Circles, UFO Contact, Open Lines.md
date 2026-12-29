@@ -299,13 +299,7 @@ Yes.
 Chaos.
 
 [00:27:20] Art Bell:  
-Yes. Okay.
-
-[00:27:20] Marshall Masters:  
-Yes.
-
-[00:27:21] Art Bell:  
-You say growing public awareness and acceptance of UFO and crop circle phenomena are a threat to governments at large. The likely concern may have been that a contact event would be socially destabilizing and lead to global panic and strife as citizens place greater credibility in the extraterrestrial messages than those of their own governments.
+Yes. Okay. Yes. You say growing public awareness and acceptance of UFO and crop circle phenomena are a threat to governments at large. The likely concern may have been that a contact event would be socially destabilizing and lead to global panic and strife as citizens place greater credibility in the extraterrestrial messages than those of their own governments.
 
 [00:27:43] Marshall Masters:  
 Yes. And then you are also going to have the people who just do not handle the news all that well.
@@ -953,10 +947,16 @@ All right. Well, listen. Thank you very much for the call, all the way from acro
 Good morning, Art. This is Steve from Portland, Oregon.
 
 [01:07:18] Art Bell:  
-Hello, Steve. Yes, sir.
+Hello, Steve.
+
+[01:07:18] Caller 6 (Steve):  
+Long time-
+
+[01:07:19] Art Bell:  
+Yes, sir.
 
 [01:07:19] Caller 6 (Steve):  
-How are you doing? Long-time listener. And I'm just kind of curious. A little bit different subject here is I'm just kind of curious as what you've been doing with your retirement. I'm sure the world is curious to what you've been up to.
+How you- how you doing? Long-time listener. And I'm just kind of curious. A little bit different subject here is I'm just kind of curious as what you've been doing with your retirement. I'm sure the world is curious to what you've been up to.
 
 [01:07:32] Art Bell:  
 Well, I gave you know a few clues about that last night. I mean, I stay radio oriented. You know, Ramona and myself have a radio station here in Pahrump, Nevada. That requires no minor amount of attention. I have ham radio, and I have radio, radio, radio. So you know that and basket weaving. I don't know.
@@ -992,7 +992,13 @@ I'll probably find it easy enough to. Anyways, okay, Art, well, we all miss you,
 You're very welcome. Take care. You know, there are some websites that I have an interest in, or whatever, but you have to understand that we have killed on this program. I mean, the number of notches in coast to coast, we've killed website, posted are pretty pretty long, and so I have to be very careful about URLs I get out. You're on the air, Coast to Coast AM on the wildcard line. Hello.
 
 [01:08:47] Caller 7:  
-Hello. Hi. I'm from Texas, and it's nice to hear your voice again.
+Hello.
+
+[01:08:48] Art Bell:  
+Hi.
+
+[01:08:49] Caller 7:  
+I'm, I'm from Texas, and it's nice to hear your voice again.
 
 [01:08:54] Art Bell:  
 Why? Thank you.
