@@ -51,6 +51,9 @@ All right. How did that? As they approached you, on what basis did they take you
 [00:13:53] Stan Deyo:  
 Well, Maxfield, Doctor Maxfield's exact words were something to the effect of, "My boy, don't ask now. Just understand that Australia is the place for you to finish your research. Not here. We're going to make everything available for you there and send you down there,” which they did do.
 
+[00:14:08] Art Bell:  
+Mm-hmm.
+
 [00:14:09] Stan Deyo:  
 Look, they had had over 50 projects like this since the mid '50s in the United States, at least started there. Some had moved offshore down to the South Pole and into Australia, apparently in near the center of Australia. I did not know about those until they told me. I didn't even know they existed until these guys, you know, collared me. I still don't to this day know how they found out what I was doing.
 
@@ -684,8 +687,11 @@ Reno.
 [01:11:16] Art Bell:  
 Okay, turn your radio off.
 
+[01:11:18] Caller 3:  
+All right.
+
 [01:11:20] Art Bell:  
-All right. All right. Go ahead. Do you have a question?
+All right. Go ahead. Do you have a question?
 
 [01:11:22] Caller 3:  
 Yeah.
@@ -757,10 +763,10 @@ And I want to ask Stan if he. I know Lear has some feelings about a demonic aspe
 Yes, I agree with Norio.
 
 [01:15:05] Caller 6 (Dan):  
-Huh. And I wanted you to address specifically the relationship of the government's involvement with what might be that particular aspect first, and then second, whether there is a dual aspect to the otherworldliness of the situation. And I'll just listen to it on the phone. Thanks. On the radio.
+Huh. And I wanted you to address specifically the relationship of the government's involvement with what might be that particular aspect first, and then second, whether there is a dual aspect to the otherworldliness of the situation. And I'll just listen to it on the phone. Thanks.
 
-[01:15:30] Stan Deyo:  
-Okay, thank you. If I understand correctly what you said, the government's participation in this is a very confusing one at the moment. It is comprised of a lot of people of differing philosophies from the biblical aspect. There are a lot of us, including Norio, I think, that are seeing that the prophecies which speak of Babylon, the new Babylon of this age, does include the United States, if not particularly target the United States as the Babylon of this age, which is not a good thing because it tells people who are members of that community of Babylon to get out of it so they are not afflicted by the same judgments that are going to strike that land. Now, again, this is interpreting prophecy and code from a long time ago. We may be wrong, but that is where we're heading. That government, our government, U.S. government, may actually be in charge of the new Babylon, the confusion of this age. So, the second question, Art, can you remember the second question?
+[01:15:29] Stan Deyo:  
+On the radio. Okay, thank you. If I understand correctly what you said, the government's participation in this is a very confusing one at the moment. It is comprised of a lot of people of differing philosophies from the biblical aspect. There are a lot of us, including Norio, I think, that are seeing that the prophecies which speak of Babylon, the new Babylon of this age, does include the United States, if not particularly target the United States as the Babylon of this age, which is not a good thing because it tells people who are members of that community of Babylon to get out of it so they are not afflicted by the same judgments that are going to strike that land. Now, again, this is interpreting prophecy and code from a long time ago. We may be wrong, but that is where we're heading. That government, our government, U.S. government, may actually be in charge of the new Babylon, the confusion of this age. So, the second question, Art, can you remember the second question?
 
 [01:16:29] Art Bell:  
 No, I'm sorry. I certainly can't.

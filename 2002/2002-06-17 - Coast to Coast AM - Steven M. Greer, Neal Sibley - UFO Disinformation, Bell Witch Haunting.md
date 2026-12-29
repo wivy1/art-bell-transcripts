@@ -885,7 +885,13 @@ Well, I was three years old. I moved when I was three.
 Good point.
 
 [01:17:14] Neal Sibley:  
-So, but we did return quite often because we had friends there. But I had never heard of the Bell Witch of Tennessee. So, anyhow, after I got involved in this, well, let me-I guess I need to back up, really finish the story here, don't we? What it did after it came back,
+So, but we did return quite often because we had friends there. But I had never heard of the Bell Witch of Tennessee.
+
+[01:17:21] Art Bell:  
+Hmm.
+
+[01:17:22] Neal Sibley:  
+So, anyhow, after I got involved in this, well, let me-I guess I need to back up, really finish the story here, don't we? What it did after it came back,
 
 [01:17:35] Art Bell:  
 If you wouldn't mind.
@@ -1907,10 +1913,10 @@ Well, as soon as I got to the door, it just something came over me. I guess it w
 Yes.
 
 [02:18:54] Neal Sibley:  
-But it wasn't. I turn slowly, turn around, and there it is. And what's so incredible about this, man? Of course, I know your audience. This is probably not all that weird to them. They, a lot of your audience, probably reported these type of entities. But anyhow,
+But it wasn't. I turn slowly, turn around, and there it is. And what's so incredible about this, man? Of course, I know your audience. This is probably not all that weird to them. They, a lot of your audience, probably reported these type of entities. But anyhow, when-
 
 [02:19:12] Art Bell:  
-When there, what was describe what you saw?
+There, what was- describe what you saw.
 
 [02:19:15] Neal Sibley:  
 Well, it was just this light sort of dancing around the room. It was flickering. It would go off and then on. And it was sort of a bluish white color.

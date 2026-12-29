@@ -764,13 +764,19 @@ Stargate actually, the program actually started out in '78 as its name then was 
 No, Grill Flame next, Paul. I'm sorry.
 
 [01:15:33] Paul H. Smith:  
-Well, well, Grill Flame actually was kind of the umbrella name. Di yeah. Well, but Joe's right. It did have a name of Grill Flame for a while, and then Center Lane, and then the Sun Streak was its name in '86 when it went from Army INSCOM to
+Well, well, Grill Flame actually was kind of the umbrella name. Di yeah. Well, but Joe's right. It did have a name of Grill Flame for a while, and then Center Lane, and then the Sun Streak was its name in '86 when it went from Army INSCOM to DIA.
 
-[01:15:50] Lyn Buchanan:  
-DIA. I'm sorry. Let me apologize here. Sun Streak is the one where we chose our own name.
+[01:15:51] Lyn Buchanan:  
+I'm sorry. Let me apologize here. Sun Streak is the one where we chose our own name.
 
 [01:15:56] Paul H. Smith:  
-We don't know how Stargate came about. Right. It happened. That happened in probably '93. After all of us were gone.
+We don't know how Stargate came about.
+
+[01:15:58] Lyn Buchanan:  
+Right. Uh-huh.
+
+[01:15:59] Paul H. Smith:  
+It happened. That happened in probably '93. After all of us were gone.
 
 [01:16:04] Art Bell:  
 All right. Well, in the interest of stopping this, the reason I asked is because there was a movie, as you all well know, called Stargate, and I was wondering if your name might have been the genesis for that.
@@ -1610,7 +1616,13 @@ Right,
 with knowledge of the human anatomy and so forth and so on, were fully trained as a remote viewer. Would that physician be able to use remote viewing as a specific diagnostic tool?
 
 [02:22:35] Lyn Buchanan:  
-Absolutely, yes. Wow. Uh, this is, uh, I mean, this is one of the more obvious applications and in fact, we're looking into project. One of the students that I have had that has now graduated the advanced course is sort of picking up the ball on this and is contacting doctors, doing remote viewing on blind cases of you know patients' envelopes without the names and so forth that are sealed, and seeing if actual diagnostics can be developed through remote viewing, which match those things found by regular testing. The results are coming out very positive.
+Absolutely, yes.
+
+[02:22:37] Art Bell:  
+Wow.
+
+[02:22:37] Lyn Buchanan:  
+Uh, this is, uh, I mean, this is one of the more obvious applications and in fact, we're looking into project. One of the students that I have had that has now graduated the advanced course is sort of picking up the ball on this and is contacting doctors, doing remote viewing on blind cases of you know patients' envelopes without the names and so forth that are sealed, and seeing if actual diagnostics can be developed through remote viewing, which match those things found by regular testing. The results are coming out very positive.
 
 [02:23:29] Art Bell:  
 That's astounding. You teach a school, correct? In other words, you take on students.

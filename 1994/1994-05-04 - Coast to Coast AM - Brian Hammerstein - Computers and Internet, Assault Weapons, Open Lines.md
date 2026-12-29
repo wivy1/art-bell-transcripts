@@ -2865,7 +2865,13 @@ Not it's not a hardware problem; it's a software problem.
 Exactly.
 
 [02:23:59] Art Bell:  
-KONA in Tri Cities, right? All right. Well, listen. Thank you very much for the call.
+KONA in Tri Cities, right?
+
+[02:24:02] Caller 35 (Derek):  
+Mm-hmm.
+
+[02:24:03] Art Bell:  
+All right. Well, listen. Thank you very much for the call.
 
 It's a behavior problem. It's a people problem. It's not a hardware problem. We're blaming the hardware, an ugly hardware at that. At least the people who don't like the assault weapons think they're ugly. Actually, they have a sort of symmetry to them.
 
@@ -2974,10 +2980,16 @@ The American
 Justice Federation.
 
 [02:29:47] Caller 37 (Jeff):  
-Okay. All right. Thank you very much. Yep.
+Okay.
 
-[02:29:50] Art Bell:  
-From Alaska. All right. Now everybody's heard it by now. So the toll-free line is being held open for listeners of KPNW, in celebration of the fact of the extended broadcast. Hello there on the toll-free line, you're on the air. No, you're not. You were a squealing, hissing, hang up on the toll-free line. You're on the air. Hello. Hello.
+[02:29:48] Art Bell:  
+All right?
+
+[02:29:49] Caller 37 (Jeff):  
+Thank you very much.
+
+[02:29:49] Art Bell:  
+Yep. From Alaska. All right. Now everybody's heard it by now. So the toll-free line is being held open for listeners of KPNW, in celebration of the fact of the extended broadcast. Hello there on the toll-free line, you're on the air. No, you're not. You were a squealing, hissing, hang up on the toll-free line. You're on the air. Hello. Hello.
 
 [02:30:17] Caller 38 (Paul):  
 Hi, this is my name's Paul. Let me turn my radio off.
@@ -3840,16 +3852,22 @@ Certain people, criminals, shouldn't have these weapons.
 Well, you know, you can,
 
 [03:05:51] Caller 50 (Doctor Democrat):  
-Charlie. You can talk about criminals don't obey laws, Charlie.
+Charlie.
+
+[03:05:52] Caller 51 (Charlie):  
+You can talk about-
+
+[03:05:53] Caller 50 (Doctor Democrat):  
+Criminals don't obey laws, Charlie.
 
 [03:05:55] Caller 51 (Charlie):  
-Oh, okay. Well,
+Oh, okay. Well, then-
 
 [03:05:55] Caller 50 (Doctor Democrat):  
 So you can make all the legislation you want, and they're going to disobey those laws.
 
-[03:05:59] Caller 51 (Charlie):  
-Explain to me. Then explain to me why why the Brady Bill had stopped thousands of criminals from buying guns if criminals just don't obey laws.
+[03:05:57] Caller 51 (Charlie):  
+Explain to me why thou- Explain to me. Then explain to me why why the Brady Bill had stopped thousands of criminals from buying guns if criminals just don't obey laws.
 
 [03:06:07] Caller 50 (Doctor Democrat):  
 Hey, I said from the beginning I thought the Brady Bill was reasonable because of the background check.

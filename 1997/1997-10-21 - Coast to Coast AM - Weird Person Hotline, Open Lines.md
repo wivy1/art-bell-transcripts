@@ -3745,7 +3745,13 @@ Well, first of all, you've got your radio on. That's a no-no.
 Yeah.
 
 [02:46:15] Art Bell:  
-Yeah. Number two, no, we were not talking. Well, only in passing. There are a couple of guys who claim to have something real hot up in Canada, and I said, "You've still got your radio on." I got it off. You got it off now. It's the old 100-mile-per-gallon carburetor story, you know, that's locked up somewhere in oil company shelf.
+Yeah. Number two, no, we were not talking. Well, only in passing. There are a couple of guys who claim to have something real hot up in Canada, and I said- You've still got your radio on.
+
+[02:46:27] Caller 30:  
+I got it off.
+
+[02:46:28] Art Bell:  
+You got it off now. It's the old 100-mile-per-gallon carburetor story, you know, that's locked up somewhere in oil company shelf.
 
 [02:46:36] Caller 30:  
 You know, there's a bunch of designs. There's like 8 or 10 designs for the as a vapor carburetor or a 100 mile carburetor. But I got one that's running on an engine. If you'd like to see it.

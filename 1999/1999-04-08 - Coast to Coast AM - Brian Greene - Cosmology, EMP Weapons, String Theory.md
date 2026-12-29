@@ -545,7 +545,13 @@ But there couldn't have been space, though.
 That's right. That's the point. There was no space. So, in fact, that little tiny nugget was where you're sitting. It's where I'm sitting, and it's where every listener is currently sitting because all of those places which are now different were all the same at the beginning of time, so that little nugget that we were talking about was everywhere that we now call different, because all those different places were the same.
 
 [00:51:39] Art Bell:  
-God, so there was no space; hence, there was no time as we understand it.
+God, so there was no space; hence, there was no time
+
+[00:51:42] Brian Greene:  
+Mm-hmm.
+
+[00:51:42] Art Bell:  
+as we understand it.
 
 [00:51:43] Brian Greene:  
 That's right.
@@ -734,7 +740,13 @@ Yes, that certainly is true. For instance, we are all aware of the horrific effe
 Yes.
 
 [01:05:59] Brian Greene:  
-And sometimes people are somewhat surprised to learn that it was under 2 pounds of fissionable material-that is, material that could give rise to the nuclear reactions-which was responsible for all of that enormous energy output that completely obliterated two cities in Japan.
+And sometimes people are somewhat surprised to learn that it was under 2 pounds of fissionable material-that is, material that could give rise to the nuclear reactions-
+
+[01:06:11] Art Bell:  
+Right.
+
+[01:06:11] Brian Greene:  
+which was responsible for all of that enormous energy output that completely obliterated two cities in Japan.
 
 [01:06:19] Art Bell:  
 Some people are also-they're also sometimes surprised to find that those were firecrackers compared to what we have now.
@@ -2021,7 +2033,7 @@ And as it goes up, it starts to go faster and faster. It doesn't slow down.
 Now, now what, sir, could account for that?
 
 [02:44:20] Brian Greene:  
-Well, it's an interesting story that might account for that. Many years ago, Albert Einstein introduced something to physics known as the cosmological constant. It's a fancy name for a fairly simple idea. It's the suggestion that throughout the universe there might be an energy that permeates the vacuum of empty space, and that energy, it turns out, could be responsible for pushing the universe to expand a little bit more quickly than we would have thought if there was no cosmological constant. So that may account for it.
+Well, it's an interesting story that might account for that. Many years ago, Albert Einstein introduced something to physics known as the cosmological constant. It's a fancy name for a fairly simple idea. It's the suggestion that throughout the universe there might be an energy that permeates the vacuum of empty space, and that energy, it turns out, could be responsible for pushing the universe to expand a little bit more quickly than we would have thought if there was no cosmological constant. So that may account for it. Now-
 
 [02:44:52] Art Bell:  
 Yes, but Doctor, shouldn't that energy be applied to all matter equally from all directions?

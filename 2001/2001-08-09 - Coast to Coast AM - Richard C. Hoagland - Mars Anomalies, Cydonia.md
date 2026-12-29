@@ -1748,13 +1748,13 @@ And water is definitely connected to life. If you don't got water, you don't got
 Right.
 
 [01:26:21] Richard C. Hoagland:  
-So where do the water go? Well, about a year ago, when we finally got our first sets of pictures, this is now the second picture down, Art.
+So where do the water go? Well, about a year ago, when we finally got our first sets of pictures, this is now the second picture down, Art. All right?
 
-[01:26:27] Art Bell:  
-All right.
+[01:26:28] Art Bell:  
+All right, let me go to the next.
 
 [01:26:29] Richard C. Hoagland:  
-All right. In July, a little over a year ago, we published on Enterprise a photograph right after the NASA press conference on water. Remember where they announced they'd found evidence of arroyos?
+In July, a little over a year ago, we published on Enterprise a photograph right after the NASA press conference on water. Remember where they announced they'd found evidence of arroyos?
 
 [01:26:42] Art Bell:  
 I do indeed.
@@ -1808,7 +1808,13 @@ Ah, coming from underground, coming from water that is being melted underground,
 Yeah, that's right.
 
 [01:28:03] Richard C. Hoagland:  
-So the ground can be warmer and can trap energy more than the air. The air is very thin on Mars, so the air temperature is very, very cool all the time. But the ground temperature can get up to 50, 60, 70, 80 degrees. Did you know that?
+So the ground can be warmer and can trap energy more than the air. The air is very thin on Mars, so the air temperature is very, very cool all the time. But the ground temperature can get up to 50, 60, 70, 80 degrees.
+
+[01:28:15] Art Bell:  
+Mm-hmm.
+
+[01:28:16] Richard C. Hoagland:  
+Did you know that?
 
 [01:28:17] Art Bell:  
 Oh, I had heard that. Yes.
@@ -2084,13 +2090,7 @@ Because the map is gold. I mean, this is where Efrain is hopefully listening ton
 All right, everybody. For those of you that don't have computers, the two areas 180 degrees apart at both poles of Mars are just filled with these red dots that would indicate some sort of stain images, a serious stain images. Elsewhere on the planet, you've got mostly green, which means non-stain images. Just it's just impossible. It's absolutely impossible. It probably is water. Okay, I'll give you that, Richard.
 
 [01:37:07] Richard C. Hoagland:  
-Well, the thing that is conclusive that it's got to be a fluid and most likely water is the next graphic down. Because I'm looking at this and I'm looking at this and I'm suddenly thinking, oh my God, what would give you an unmistakable bimodal, double pole, 180-degree signature?
-
-[01:37:26] Art Bell:  
-Tides.
-
-[01:37:28] Richard C. Hoagland:  
-Tides.
+Well, the thing that is conclusive that it's got to be a fluid and most likely water is the next graphic down. Because I'm looking at this and I'm looking at this and I'm suddenly thinking, oh my God, what would give you an unmistakable bimodal, double pole, 180-degree signature? Tides. Tides.
 
 [01:37:29] Art Bell:  
 Tides, indeed. Yes.
@@ -3452,10 +3452,16 @@ Fine. Let's say you find water.
 All right, how close to the surface is the water?
 
 [02:31:14] Art Bell:  
-Let's say it's close. Let's say it's easy. Fine, you find water. Okay.
+Let's say it's close.
 
-[02:31:19] Richard C. Hoagland:  
-What does water give you? Water gives you oxygen.
+[02:31:15] Richard C. Hoagland:  
+It's very close.
+
+[02:31:15] Art Bell:  
+Let's say it's easy. Fine, you find water.
+
+[02:31:18] Richard C. Hoagland:  
+Okay. What does water give you? Water gives you oxygen.
 
 [02:31:22] Art Bell:  
 Yes.

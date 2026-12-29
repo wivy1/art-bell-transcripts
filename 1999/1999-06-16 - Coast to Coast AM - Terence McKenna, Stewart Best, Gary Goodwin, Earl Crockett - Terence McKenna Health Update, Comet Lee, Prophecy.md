@@ -579,10 +579,10 @@ Yes, in Australia.
 So he all of a sudden saw this thing and said, "Holy smokes!" or something.
 
 [01:03:18] Earl Crockett:  
-Two months ago.
+Two months ago. Sixty d-
 
 [01:03:20] Art Bell:  
-I'm sorry, two months ago. Yeah, we're in June. That's right.
+Two- I'm sorry, two months ago. Yeah, we're in June. That's right.
 
 [01:03:23] Earl Crockett:  
 And he was at a star party of all things in Australia. Old people coming from all over the countryside, setting up their telescope, and a bunch went off to do something. And he said, "I don't want to do that." And he looked through the telescope, and here's the comet.
@@ -702,7 +702,7 @@ I would like someone to explain to those people that suffered from Mitch in Hond
 Well, I can tell you what they would say.
 
 [01:10:15] Gary Goodwin:  
-We know it.
+We know. We know it.
 
 [01:10:16] Art Bell:  
 La Niña?
@@ -978,7 +978,7 @@ Right.
 Are those- Is that what you are referring?
 
 [01:34:59] Gary Goodwin:  
-I think that was taken a few months after it passed through the ecliptic.
+Well, I think that was taken a few months after it passed through the ecliptic.
 
 [01:35:03] Art Bell:  
 Okay, that may be so.

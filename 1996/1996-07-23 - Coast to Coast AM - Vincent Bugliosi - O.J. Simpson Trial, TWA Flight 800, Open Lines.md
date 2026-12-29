@@ -1650,15 +1650,21 @@ Maybe so. Maybe they're trying to figure out how they're going to do it.
 Now, frankly, frankly, I kind of liked the lady who called before 1 a.m. Pacific time who said, "Look, what if?" And I really think this is a good "what if." What if somebody did issue a threat ahead of time and said, "What is about to occur could next occur to Air Force One, which is also a 747?"
 
 [02:06:30] Caller 18 (Ron):  
-Right.
+Right. Right.
 
 [02:06:31] Art Bell:  
-Right. Now, would they make public such a threat? I think the answer to that is not only no, but hell no.
+Now, would they make public such a threat? I think the answer to that is not only no, but hell no.
 
 [02:06:39] Caller 18 (Ron):  
-Right. But along those same lines, as far as Mr. Clinton being nervous or looking haggard, or however she put it, I want to misquote her.
+Right. But along those same lines, as far as Mr. Clinton being nervous or looking haggard, or however she put it.
 
 [02:06:47] Art Bell:  
+Right.
+
+[02:06:47] Caller 18 (Ron):  
+I want to misquote her.
+
+[02:06:48] Art Bell:  
 Right.
 
 [02:06:48] Caller 18 (Ron):  
@@ -3221,7 +3227,13 @@ It went down how long ago, huh?
 No, that that that.
 
 [03:21:08] Caller 38 (Ann):  
-I heard it on ABC News. I don't drink.
+I heard it on ABC News.
+
+[03:21:11] Art Bell:  
+Well-
+
+[03:21:11] Caller 38 (Ann):  
+I don't drink.
 
 [03:21:12] Art Bell:  
 You don't drink?
@@ -3233,7 +3245,13 @@ No.
 No. How about drugs?
 
 [03:21:15] Caller 38 (Ann):  
-No, I'm a grandmother.
+No.
+
+[03:21:16] Art Bell:  
+No drugs?
+
+[03:21:17] Caller 38 (Ann):  
+I'm a grandmother.
 
 [03:21:17] Art Bell:  
 No. How about magic mushrooms?
@@ -3524,10 +3542,10 @@ It's really a big aircraft.
 I didn't realize they were that big.
 
 [03:30:37] Art Bell:  
-Yeah, oh, they're gigantic. Gigantic. So. Well,
+Yeah, oh, they're gigantic. Gigantic. So.
 
 [03:30:42] Caller 42 (Victoria):  
-I'm really glad I got a hold of you. I've tried to call you before when we had the earthquake.
+Well, I'm really glad I got a hold of you. I've tried to call you before when we had the earthquake.
 
 [03:30:46] Art Bell:  
 Oh, yes. Oh, I recall. Well, listen, I'm glad you got a hold of me, too. We'll get to the bottom of this, I assure you.

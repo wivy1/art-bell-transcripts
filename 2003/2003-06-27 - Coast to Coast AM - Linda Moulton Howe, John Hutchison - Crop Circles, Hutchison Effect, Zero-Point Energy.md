@@ -332,7 +332,19 @@ All right. I where to begin? We're going to have to keep this in the realm of wh
 Okay. All right. Basic, it's a levitation of objects of all types and weights, even water. The gelification of metals, all at a distance away from the working RF operators and electrostatics, up to about 300 feet away, I think the heaviest object to date has been 1,500-pound transformer lifted one inch.
 
 [00:48:15] Art Bell:  
-Now you've got to understand, John. Yeah. That's really hard for the average person to believe. 1,500 pounds of anything, lifting it any at all. Period. That's antigravity. That's.
+Now you've got to understand, John.
+
+[00:48:17] John Hutchison:  
+Yeah.
+
+[00:48:17] Art Bell:  
+That's really hard for the average person to believe. 1,500 pounds of anything,
+
+[00:48:23] John Hutchison:  
+Uh-huh.
+
+[00:48:23] Art Bell:  
+Lifting it any at all. Period. That's antigravity. That's.
 
 [00:48:28] John Hutchison:  
 It's antigravity.

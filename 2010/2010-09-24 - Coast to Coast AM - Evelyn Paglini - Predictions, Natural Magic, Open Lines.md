@@ -491,7 +491,7 @@ Yes, I would. Slowly, very slowly, and I would make an extremely good deal. Yes,
 Yes. No. It's true. I know it's true. So it's going to get better. In your opinion, in the economy anyway.
 
 [01:04:42] Evelyn Paglini:  
-Spring of 2012. Between now and then, you've got to tighten your belt. You've got to hold on. They're not going to call this a double dip recession because, according to the official statement, the recession ended June of '09, and so they will have to call this maybe another recession. But I feel that we've got another punch coming. That's why I'm saying not until late spring of 2012 will there be breathing room where Main Street starts to feel confident again, but between now and then, you're going to have to tighten your belt. And also, there will be the opportunities in construction and in healthcare because I feel that. Well, one, I'm very afraid of this flu season.
+Late spring of 2012. Between now and then, you've got to tighten your belt. You've got to hold on. They're not going to call this a double dip recession because, according to the official statement, the recession ended June of '09, and so they will have to call this maybe another recession. But I feel that we've got another punch coming. That's why I'm saying not until late spring of 2012 will there be breathing room where Main Street starts to feel confident again, but between now and then, you're going to have to tighten your belt. And also, there will be the opportunities in construction and in healthcare because I feel that. Well, one, I'm very afraid of this flu season.
 
 [01:05:34] Art Bell:  
 Oh.

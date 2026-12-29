@@ -326,7 +326,13 @@ Yes, I see. So you got it. In other words, you can think of many examples, but w
 That's a particularly good one, though. And of course, Palestinians right now are finding out the last election was probably the guys who would have erased Earth. Anyway-
 
 [00:27:44] Zecharia Sitchin:  
-Well, that's what- without getting into politics, they didn't take the best offer that was given to them.
+Well, they-
+
+[00:27:45] Art Bell:  
+That's what, that's what-
+
+[00:27:46] Zecharia Sitchin:  
+Without getting into poli- they didn't take the best offer that was given to them.
 
 [00:27:51] Art Bell:  
 So anyway, that- yes, but the point is, we have to- one- wouldn't one safely, maybe not safely, but could one presume that there has been a continuing spiritual evolution for even the Anunnaki, politically and socially, in all this time, and as we are evolving spiritually, and that perhaps they would be kind to us?
@@ -2327,9 +2333,21 @@ You know, there's a greater control to be established if you take away that food
 I know.
 
 [02:32:02] Dannion Brinkley:  
-I do. I fight the National- before we get away from it, I fight the Veterans Administration. I fight them on principles.
+I do. I fight the National Institute for Health-
+
+[02:32:04] Art Bell:  
+Before we get away from it-
+
+[02:32:05] Dannion Brinkley:  
+And I fight the Veterans Administration.
 
 [02:32:07] Art Bell:  
+I know.
+
+[02:32:07] Dannion Brinkley:  
+I fight them on principles.
+
+[02:32:08] Art Bell:  
 I know you do. I know you do. Mike said, "P.S. Tell Dannion he was right with his prediction. I'm getting married on May 19th."
 
 [02:32:15] Unknown Speaker 1 (recording):  
@@ -2747,13 +2765,7 @@ Nine.
 I love you, Art.
 
 [02:46:04] Art Bell:  
-Aiken, South Carolina, 29802.
-
-[02:46:07] Dannion Brinkley:  
-Right.
-
-[02:46:10] Art Bell:  
-Is there any other- do you have anything like email or any other way?
+Aiken, South Carolina, 29802. Right? Is there any other- do you have anything like email or any other way?
 
 [02:46:14] Dannion Brinkley:  
 Dannion at Mail, M-A-I-L, Excel, E-X-C-E-L.

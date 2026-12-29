@@ -200,7 +200,7 @@ I think my feeling, I this is just I cannot prove this like I can prove everythi
 Well, of course, India and China are rapidly moving toward eclipsing us in terms of the amount of oil that they're plucking from the spot market, anyway, right?
 
 [00:19:35] Matt Savinar:  
-Well, exactly. So even this is another problem. Is even if we in the U.S. manage to get our act together, how are you going to convince everybody else to get together?
+Well, exactly. So even this is another problem. Is even if we in the U.S. manage to get our act together, how are you going to convince everybody else to get their act-
 
 [00:19:44] Art Bell:  
 The rest of the world? Well, you're not. The rest of the world sees our Hollywood output, Matt, and they want a couple of cars in the garage. They want the kind of life that we have, and that means right now, that means oil. There is no other reasonable answer, and that's what they're using oil.

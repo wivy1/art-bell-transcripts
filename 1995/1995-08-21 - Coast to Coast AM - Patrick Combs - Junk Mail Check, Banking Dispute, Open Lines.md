@@ -327,10 +327,10 @@ Yeah, that's right.
 I left it in First Interstate safety deposit box.
 
 [00:49:25] Art Bell:  
-But by law, they can't go in there. No,
+But by law, they can't go in there.
 
 [00:49:27] Patrick Combs:  
-They can't. No, no, no. Did NBC report that they wanted to drill the box?
+No, they can't. No, no, no. Did NBC report that they wanted to drill the box?
 
 [00:49:33] Art Bell:  
 Oh no!
@@ -687,10 +687,10 @@ Yeah.
 Okay. Well, so you could take two attitudes now. One is, it's not my money, and I've had enough fun, and I'm going to give it back. The other is, the law is on my side. Let's see what we can do here.
 
 [01:03:16] Patrick Combs:  
-Under no circumstances have I been trying to have fun with this. It is fun to have $95,000 sitting in your account, even if you believe it's going to go away or it's not rightfully yours. But I am in no way trying to have fun with this. Does that make sense? Well, not
+Under no circumstances have I been trying to have fun with this. It is fun to have $95,000 sitting in your account, even if you believe it's going to go away or it's not rightfully yours. But I am in no way trying to have fun with this. Does that make sense?
 
 [01:03:32] Art Bell:  
-Not exactly because it began as fun, right?
+Well, not, not exactly because it began as fun, right?
 
 [01:03:36] Patrick Combs:  
 Right, but when it went to the media, it's not something I'm trying to have fun with because I seriously want the bank to help me resolve this, but they're not calling.
@@ -1297,7 +1297,13 @@ Hmm.
 Police pulls you over, throws you on the hood of the car, and tells you that you've not just earned yourself a ticket, but also a prison sentence. You're shocked to learn about a prison sentence, so you go read the law for yourself. But what you find is that the law actually allows you to speed in that district. What do you do? Do you pay the ticket?
 
 [01:33:27] Art Bell:  
-Oh no, you fight. Okay, I would fight. There, of course, is no such law.
+Oh no, you fight.
+
+[01:33:30] Patrick Combs:  
+Okay.
+
+[01:33:30] Art Bell:  
+I would fight. There, of course, is no such law.
 
 [01:33:34] Patrick Combs:  
 No, there isn't. But what I'm saying is, some people-that is a-that's exactly how I feel about my situation. Because you're driving. Remember, in what I just said, you're driving the car faster than you think the law should allow?
@@ -1604,10 +1610,10 @@ Oh, that's all I wanted to know.
 All right, it's good question. In other words, right. When did you begin to research all this?
 
 [01:52:24] Patrick Combs:  
-I began to research this the day that three weeks after I deposited the check, the day that my that a bank teller told me the money legally became mine. I wanted to read it for myself. I didn't want to move that cashier's check, and if the teller had been wrong, on the possibility the teller had been wrong. As a matter of fact, I did not know what non-negotiable meant in terms of check definition until I read in the law book myself. I used to use the word invalid. You know, the check wasn't a valid.
+I began to research this the day that three weeks after I deposited the check, the day that my that a bank teller told me the money legally became mine. I wanted to read it for myself. I didn't want to move that cashier's check, and if the teller had been wrong, on the possibility the teller had been wrong. As a matter of fact, I did not know what non-negotiable meant in terms of check definition until I read in the law book myself. I used to use the word invalid. You know, the check wasn't a valid check.
 
 [01:52:54] Art Bell:  
-What is the actual definition? Non-negotiable.
+You know, what, what, what is the actual definition? Non-negotiable.
 
 [01:52:58] Patrick Combs:  
 What I meant to say, Art, is that I used to use the word invalid until I began reading the law books three three weeks after this, and now I now understand that in banking terms, it's called negotiable or non-negotiable.

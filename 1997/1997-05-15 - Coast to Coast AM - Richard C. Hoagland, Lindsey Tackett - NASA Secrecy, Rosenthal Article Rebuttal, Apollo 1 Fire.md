@@ -1315,19 +1315,25 @@ Based on this clock. Well, but what that is is an incredible indictment of a pla
 All right, but that's anecdotal, Richard. I mean, well,
 
 [01:49:26] Richard C. Hoagland:  
-It's anecdotal because you haven't sat down and looked at the evidence. So let me start listing some of the interesting correlative evidence. So with this as a heads-up, you know this needs to be looked at again. I started combing the literature, my sources, you know libraries, whatever, for all the information on the Apollo fire and the analysis. Okay. What I found was that during the analysis by the Borman committee, when they took apart that spacecraft literally down to the washers and nuts and dissected the metal and x-rayed everything and did the incredible technical job NASA can do when it really wants to, they could not come up with an answer. They do not know to this day on the record what caused the fire. The closest they came was a series of analyses focusing on something called the IMU, inertial measurement unit. The spacecraft was literally alive that night in a full up test prior to launch. Meaning, all the electronics were powered up. They were on a pressurized oxygen system. They were in their suits. They were on the com channels. They were downrange. Everything was as it would have been, except they never lit the rocket. There was no fuel in the rocket underneath them. Thank God, or the thing would have blown, and we would have had anything to analyze. All right. One of the things that was powered up was this thing called the IMU, which is an inertial measuring unit, which basically is a set of gyros and a set of accelerometers that consents to very high precision the motions of the spacecraft in space.
+It's anecdotal because you haven't sat down and looked at the evidence. So let me start listing some of the interesting correlative evidence. So with this as a heads-up, you know this needs to be looked at again. I started combing the literature, my sources, you know libraries, whatever, for all the information on the Apollo fire and the analysis. Okay. What I found was that during the analysis by the Borman committee, when they took apart that spacecraft literally down to the washers and nuts and dissected the metal and x-rayed everything and did the incredible technical job NASA can do when it really wants to, they could not come up with an answer. They do not know to this day on the record what caused the fire. The closest they came was a series of analyses focusing on something called the IMU, inertial measurement unit. The spacecraft was literally alive that night in a full up test prior to launch. Meaning, all the electronics were powered up. They were on a pressurized oxygen system. They were in their suits. They were on the com channels. They were downrange. Everything was as it would have been, except they never lit the rocket. There was no fuel in the rocket underneath them. Thank God, or the thing would have blown, and we would have had anything to analyze. All right. One of the things that was powered up was this thing called the IMU, which is an inertial measuring unit, which basically is a set of gyros and a set of accelerometers that can sense to very high precision the motions of the spacecraft in space.
 
 [01:51:01] Art Bell:  
 Gotcha.
 
 [01:51:01] Richard C. Hoagland:  
-It's kind of like a seismograph.
+It's kind of like a seismograph, right?
 
 [01:51:03] Art Bell:  
 Understood. Yes.
 
 [01:51:04] Richard C. Hoagland:  
-What they were looking for, what the analysis team was looking for, were any indications on those readouts that were being relayed to Houston via the communications links, the wires, the cables plugged into the spacecraft. Right. Of events happening right at the instant of the fire.
+What they were looking for, what the analysis team was looking for, were any indications on those readouts that were being relayed to Houston via the communications links, the wires, the cables plugged into the spacecraft.
+
+[01:51:18] Art Bell:  
+Right.
+
+[01:51:19] Richard C. Hoagland:  
+Of events happening right at the instant of the fire.
 
 [01:51:23] Art Bell:  
 Right.

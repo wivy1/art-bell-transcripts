@@ -1640,7 +1640,13 @@ No, no, that's quite a statement to make. How do you know it's irreversible? Eve
 I have a friend who's at the National Weather Service. He's a meteorologist there for many, many years. This fella not only predicted Katrina, but he keeps sending me emails: "This is going to happen. That's going to happen." And he's never been wrong. And I'm saying, wait a minute, whoa! Don't my grandkids have a chance here? Give me some good news. His bottom line is that because of the record-breaking volcanic activity for the past two years, man-made emissions are not cutting back, and some are trying, but not enough, and so on and so forth. He said it's just overwhelming now that it will be irreversible. But then, what will happen is it will then level out, but by 2050 it will peak and then it'll start to level out. But the damage by 2050, 2020, he said, will be horrific, absolutely horrific, and that's not good. That upsets me personally because of my family.
 
 [02:18:59] Art Bell:  
-Upsets me for the same reason. Yeah. Does that sort of resonate, John?
+Upsets me for the same reason.
+
+[02:19:01] Caller 10:  
+Yeah.
+
+[02:19:04] Art Bell:  
+Does that sort of resonate, John?
 
 [02:19:07] John Burroughs:  
 Yeah, it does, Art. And the interesting thing what he talked about there was Cobra Mist was out there before and it got shut down because inline interference. So there was also some stuff going on with that. But I don't know if you remember this, but years ago I used to listen to your show at night. You had a guy come on and it had to do with your movie. He was a scientist that said this was all going to happen.

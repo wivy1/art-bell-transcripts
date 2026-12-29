@@ -257,10 +257,28 @@ Yeah, breeding farms. It's essentially right, and then people describe them as b
 Now you're talking about hybrids that are here.
 
 [00:31:50] David M. Jacobs:  
-No, this is all on board the object. Everything here is on board the object so far.
+No, this is all on board the object. Everything here is on board the object
+
+[00:31:54] Art Bell:  
+Huh.
+
+[00:31:54] David M. Jacobs:  
+so far.
 
 [00:31:55] Art Bell:  
-Well, is okay. Why not believe then that they are here as well? Why, perhaps, we would not see a drastic difference in a hybrid.
+Well, is- okay.
+
+[00:31:57] David M. Jacobs:  
+But-
+
+[00:31:57] Art Bell:  
+Why not believe then that they are here as well? Why, perhaps, we would not
+
+[00:32:04] David M. Jacobs:  
+Well-
+
+[00:32:05] Art Bell:  
+see a drastic difference in a hybrid.
 
 [00:32:07] David M. Jacobs:  
 Anything is possible, and my guess is that you probably would not be able to tell, because what I found is that hybridization is not simply taking egg and sperm and putting them together and altering the zygote in some way. That- that there is stages of hybridization, and they become increasingly more human while retaining key sort of alien qualities. And I know that this sounds totally insane, as I said it would, but-

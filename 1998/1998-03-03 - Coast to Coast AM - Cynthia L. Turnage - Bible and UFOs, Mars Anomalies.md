@@ -566,7 +566,13 @@ It's sometimes referred to as the kingdom of the heavens, and if you take the Bi
 Right.
 
 [00:24:57] Cynthia L. Turnage:  
-It actually says the kingdom of the heavens, like Matthew chapter 3 verse 2, where John says, "Repent, for the kingdom of heaven is at hand." Yes. If you look at what the literal text says, it says, "Repent, for the kingdom of the heavens has come near." Now, if it's come near, it was someplace else before, and that sounds to me like an orbit.
+It actually says the kingdom of the heavens, like Matthew chapter 3 verse 2, where John says, "Repent, for the kingdom of heaven is at hand."
+
+[00:25:06] Art Bell:  
+Yes.
+
+[00:25:06] Cynthia L. Turnage:  
+If you look at what the literal text says, it says, "Repent, for the kingdom of the heavens has come near." Now, if it's come near, it was someplace else before, and that sounds to me like an orbit.
 
 [00:25:18] Art Bell:  
 It does, doesn't it? It has come near.
@@ -809,7 +815,7 @@ Okay. So no big deal.
 Right.
 
 [00:36:45] Art Bell:  
-Right. All right. I'll buy that. Please continue with what you think. I'm really, really interested.
+All right. I'll buy that. Please continue with what you think. I'm really, really interested.
 
 [00:36:53] Cynthia L. Turnage:  
 Can I tell you about some of the other things I found on Mars?
@@ -1247,10 +1253,16 @@ Well, according to who? According to the media. According to the government. Who
 There are. There are. There are. Listen. There are a lot of legitimate scientists who may not agree with what she's saying, but they do agree that NASA has covered things up.
 
 [01:02:29] Caller 1 (Laura):  
-And that may be true, but that you can't always say that's true. You can't always automatically believe. That's right.
+And that may be true, but that you can't always say that's true. You can't always automatically believe.
+
+[01:02:33] Art Bell:  
+That's right. No, I, I-
 
 [01:02:34] Cynthia L. Turnage:  
 No, no one always lies.
+
+[01:02:37] Art Bell:  
+All right.
 
 [01:02:37] Caller 1 (Laura):  
 I mean, I'm just saying. I think it's good to take it as a grain of salt and to try and be a little more critical about things and not just to take everything and oh, it's a photograph, so it must be real. You know.
@@ -2027,7 +2039,13 @@ But you do know.
 Oh yeah. Absolutely. People that are being abducted, they're in communication.
 
 [01:36:20] Art Bell:  
-I understand. It's obvious. Okay. West of the Rockies, you're on the air with Cynthia Turnage. Hello. Are you there? Going once, going twice. Go on. First-time caller line, you're on the air with Cynthia Turnage.
+I understand.
+
+[01:36:21] Cynthia L. Turnage:  
+It's obvious.
+
+[01:36:22] Art Bell:  
+Okay. West of the Rockies, you're on the air with Cynthia Turnage. Hello. Are you there? Going once, going twice. Go on. First-time caller line, you're on the air with Cynthia Turnage.
 
 [01:36:34] Caller 14 (Jamie):  
 Hi, this is Jamie. I'm calling from Santa Monica, California.
@@ -2162,10 +2180,10 @@ Yes, I understand.
 Union Hotel.
 
 [01:43:28] Art Bell:  
-The Union Plaza Hotel. Yeah.
+The Union Plaza Hotel at that time, yes.
 
 [01:43:30] Caller 17:  
-Listen. How can that? How can the moon possibly be hollow when it was blown out of the Pacific and blown out a quarter of a million miles out into space?
+Yeah. Listen. How can that? How can the moon possibly be hollow when it was blown out of the Pacific and blown out a quarter of a million miles out into space?
 
 [01:43:40] Art Bell:  
 There are people who have that theory, but listen.

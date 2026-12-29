@@ -100,10 +100,10 @@ I am using TuneIn Radio on an iPad.
 A TuneIn Radio on iPad. Okay, how does it sound?
 
 [00:23:11] Caller 1 (Jim):  
-Sounds pretty great.
+Sounds pretty great. But the-
 
-[00:23:11] Art Bell:  
-If you, we are in stereo, by the way, so if you have earbuds or something like that, and it sounds like you're eating something, what are you eating?
+[00:23:13] Art Bell:  
+If you- we are in stereo, by the way, so if you have earbuds or something like that, and it sounds like you're eating something, what are you eating?
 
 [00:23:22] Caller 1 (Jim):  
 Me?
@@ -544,10 +544,16 @@ It sounds fantastic. I'm actually using the new CC Wi-Fi too.
 All right,
 
 [00:45:38] Caller 5 (Scott):  
-And it's awesome. In fact, your station sounds better than just about all the others
+And it's awesome. In fact, your station sounds better than just about all the others I've heard so far.
 
-[00:45:45] Art Bell:  
-Well, that's good to hear. Does the well? You're not wearing earbuds, so you don't know. But the stereo, I hope, is coming through.
+[00:45:44] Art Bell:  
+Oh, really? Oh, well, that's good to hear.
+
+[00:45:45] Caller 5 (Scott):  
+Yeah.
+
+[00:45:46] Art Bell:  
+Does the- Well, You're not wearing earbuds, so you don't know. But the stereo, I hope, is coming through.
 
 [00:45:51] Caller 5 (Scott):  
 Yeah. No, I have no idea with this radio. It's single speaker, but
@@ -2368,7 +2374,13 @@ Redacted. No, I was talking about Halifax, Nova Scotia.
 Do we have Halifax, Nova Scotia on the line?
 
 [02:28:39] Art Bell:  
-Well, I thought I did. Louisville, Kentucky. How about you? Louisville, Kentucky. Hello.
+Well, I thought I did. Louisville, Kentucky. How about you? Louisville, Kentucky.
+
+[02:28:45] Caller 21 (Dave):  
+Hello?
+
+[02:28:46] Art Bell:  
+Hello.
 
 [02:28:47] Caller 21 (Dave):  
 Is this Art Bell?

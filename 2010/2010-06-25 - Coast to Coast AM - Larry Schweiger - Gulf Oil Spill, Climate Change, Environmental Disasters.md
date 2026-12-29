@@ -41,16 +41,16 @@ Previously, Larry served for eight years as president and CEO of the Western Pen
 Larry's book on global warming and wildlife is entitled "Last Chance: Preserving Life on Earth." It was released by Fulcrum Publishing in September of 2009, and indeed can be found on the web at `www.nwf.org/lastchance`. That should be easy. So, Larry Schweiger will be with us in a moment. Certainly, Larry Schweiger has the credentials to be doing what he's about to do, without any doubt. I suspect he's an acquaintance of Al Gore. Larry Schweiger, welcome to Coast to Coast AM. I'm Art Bell.
 
 [00:12:47] Larry Schweiger:  
-It's good to be with you.
+It's good to be with you. Thanks.
 
 [00:12:49] Art Bell:  
-Thanks. Thank you for being here. And I'm not slaughtering your name, am I?
+Thank you for being here. And I'm not slaughtering your name, am I?
 
 [00:12:53] Larry Schweiger:  
-No, it's Schweiger. That's right.
+No, it's Schweiger. That's- you had it right.
 
-[00:12:56] Art Bell:  
-Good, good, good, good. All right. I understand. Well, let me ask you first: Are you acquaintance of Al Gore's?
+[00:12:55] Art Bell:  
+Schweiger, okay. Good, good, good, good. All right. I understand. Well, let me ask you first: Are you acquaintance of Al Gore's?
 
 [00:13:04] Larry Schweiger:  
 Sure. I serve on the Alliance for Climate Protection board with Al, and in fact, I'll be seeing him in Tennessee this weekend. So we've worked together on various projects over the years, and we're currently trying real hard to get a climate bill passed in Washington.

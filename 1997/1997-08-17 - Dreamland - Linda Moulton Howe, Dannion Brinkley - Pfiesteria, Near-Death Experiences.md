@@ -557,10 +557,10 @@ Okay later on.
 But just tell me though, is there a mental way for you kind of turn it off. Are you able to turn it off?
 
 [01:37:32] Dannion Brinkley:  
-I can't do that.
+No, I can't do that.
 
 [01:37:33] Art Bell:  
-You can't see. That's what I was after. You really can't do it.
+You can't. See, that's what I was after. You really can't do it.
 
 [01:37:35] Dannion Brinkley:  
 No, I can't turn it off. But I can set a value. See what we have to find out it, and I think it what would be used as what we would call morals. But to have a value, a quality of what you want to give back when you receive it, is the greatest mechanism. I've learned so much to control it as well as develop it. And you know, I study everything that I can find about it. I have absolutely no doubt that there's a life after death. I have absolutely no doubt that we are legendary spiritual beings. I have absolutely no doubt that we all have intuitive natures in us. Some vary in the degrees, but perception and communication between two beings is a natural part of our existence. And I learned it from watching the communication when I was floating above my body. During after being struck by lightning, I could see the energy fields around the two people, my wife and my best friend, as they interacted. I didn't have an energy field around me, and all the way into the ambulance, I was aware of these energy fields around plants and around people. And I realized that what we don't see with our eyes still doesn't mean it's not there, and that we communicate with each other through these wavelengths of energy that we surround each other in fields of energy. Like listening to the lady when she was giving her report, when we first came on, you're talking about Linda Moulton Howe. I know things about, I know things about what she's sitting and looking at, what's on her mind.
@@ -758,7 +758,7 @@ From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell.
 Once again, here I am. Top of the evening or the morning, it could be either. Great to have you along, Dannion Brinkley is my guest, and we'll get back to him in a moment. I'm shortly, in about a week, about a week from now, going to Alaska, and then late in October to Egypt and Israel, and I'll be all over the place. Greece, be in Rome, Pompeii, and of course up on Giza, pyramids, and I'm going to take with me several devices. One of them, you know me in electronics, is going to be the Magellan 2000. It is a remarkable device. There are 37 satellites out there, polar orbiters, a constellation of satellites actually, and they all report to this little electronic device about the size of a big pack of cigarettes. You know the 120s, about that size, a little bit bigger, handheld. And when you turn it on, it begins acquiring satellites. Boom, boom, boom, boom. You will see the acquisition of the satellites. And when it has enough satellites, it will suddenly give you a readout of degrees, minutes, and seconds, and tell you precisely, within a few feet, exactly where you are on the face of the globe. You can do it in Alaska, Egypt, or the jungles of South America, or your living room. It's incredible. It'll tell you how far above sea level you are. It'll tell you how quick, how fast you're moving, even if you're walking. It's an odometer. It's a million things in one. It could save your life, or you can just have a lot of fun with it. It operates on four double A alkaline batteries. And if you want one, we have a very limited supply. They come from the C. Crane Company, and the C. Crane Company can get things to you now, like that. Again, I send out word to my friends at UPS and the union. Better get it settled. People are beginning to find other ways to do what they need to do. Settle your strike. So Bob Crane can get it to you quickly. Call him at 7:30 in the morning and get a Magellan 2000 on the way. The number is 1-800-522-8863. 1-800-522-8863. Let me tell you about GMX one more time. I'll give you my prime example. I have a terrible back. I fell off a pole once. Impacted on my butt, my elbow, and it impacted you know L four and L five, and it's been bad ever since. As a matter of fact, actually, I have that accident. Thank for getting back into radio, because I just can't do the kind of climbing I used to do. At any rate, I thought, well, when I get a little money, one thing I will buy is a hot tub therapy for my back. I installed it, put water in it, went out the next day, looked at it, and I was horrified. Even though I had this wonderful composite material all around the hot tub, here was this deposit of whatever you want to call it-scale, calcium, alkaline, gunk, minerals-right at the water line where it touched the composite material. I mean, it was really thick, and I thought, oh no. And I called GMX since I already had it in my home. They sent me an emergency shipment of magnetic arrays, which I then clamped around the output side of the water pump to the hot tub, and went out 24 hours later, and it was all gone, dissolved. That's what GMX does. It affects minerals in a way that will not allow them to stick to anything. So effectively, now you have conditioned water without any of the headaches of the normal ways of doing it. It comes with a 90-day money back guarantee. So if doesn't do what I say, you get your money back. Period. The number to call is 1-800-406-0469. That's 1-800-406-0469. There is breaking news about the amazing Levitron. This, as most of you know, is the truly incredible device that actually levitates in midair. We've been advertising it here for over a year, and we've got the best deal anywhere, and consequently have sold more Levitrons than anybody else anywhere. But recent astonishing developments concerning the Levitron, developments I can't quite tell you about yet, are prompting a once-in-a-lifetime blowout sale. And while they last, the original Levitron and the exclusive instructional video at the lowest price ever, $29 plus shipping, until they're gone, friends. This is half the price you'll pay elsewhere without the video. So, call and get one right now at 1-800-275-2877. Once they're gone, we're not going to be advertising Levitron until further notice. So, stay tuned. Watch my website and call now. 1-800-275-2877. That's 1-800-275-2877 Levitron. All right, back now to Dannion Brinkley. We are going to begin taking calls for Dannion here in a moment. So I want to remind everybody, east of the Rockies, if you want to get in, the number is 1-800-825-5033. Dannion, this will mean something to you, I guess. Tell Dannion his current hospice patient or one of them, Indy, is sitting up, eating well. Tell,
 
 [02:06:49] Dannion Brinkley:  
-Wonderful.
+That's wonderful.
 
 [02:06:50] Art Bell:  
 Tell Dannion to get some rest as in Friday.
@@ -827,7 +827,10 @@ We'll get it on. First-time caller line. You're on the air with Dannion Brinkley
 Hi. I'm Janice from Tacoma.
 
 [02:11:23] Art Bell:  
-Janice, to get into that phone and speak up to us.
+Janice, you're gonna have to get into that phone and speak up to us.
+
+[02:11:24] Dannion Brinkley:  
+Hi, Janice.
 
 [02:11:26] Caller 1 (Janice):  
 Okay. Hi, I'm Janice from Tacoma.
@@ -839,7 +842,7 @@ Right.
 Hi, Janice.
 
 [02:11:29] Caller 1 (Janice):  
-Hi, Dan, and I have been trying to get a hold of you this way for a long time. My computer went out of me, so I can't email. I had a experience many years ago where, in the middle of the night, I thought I was dreaming, but I found myself standing, engulfed in white light. I was in my bare feet, at least I thought I was in my body, and I went to look down at my body, and it was light too. I went to touch it; it didn't quite feel like flesh, but I felt I had a body, but there was light totally around me, and on the I could feel like a floor because it was very smooth.
+Hi, Dan, and I have been trying to get a hold of you this way for a long time. My computer went out on me, so I can't email. I had a experience many years ago where, in the middle of the night, I thought I was dreaming, but I found myself standing, engulfed in white light. I was in my bare feet, at least I thought I was in my body, and I went to look down at my body, and it was light too. I went to touch it; it didn't quite feel like flesh, but I felt I had a body, but there was light totally around me, and on the I could feel like a floor because it was very smooth.
 
 [02:12:20] Dannion Brinkley:  
 That you were standing on or lying on.
@@ -1067,10 +1070,10 @@ Yes.
 Email's been shut down at the college. That's why I haven't been calling. But for Dannion, same question I asked the Free Jays. I've just had a very erratic talent, if you will, and it's been very trying because sometimes here I am and I get too much information. I just get completely snowballed, like you said, where.
 
 [02:48:44] Dannion Brinkley:  
-Didn't there
+Been there, done that.
 
 [02:48:45] Caller 4 (Susanna):  
-That. You know, you just can't shut it off, and I'm not a verbal, audible, sound, mental, word, picture person. I get emotions. So basically, it's like somebody taking a ping pong racket and banging me on the head several times and saying, "Here, feel that." Well, and other times I'm just as dead as a post.
+You know, you just can't shut it off, and I'm not a verbal, audible, sound, mental, word, picture person. I get emotions. So basically, it's like somebody taking a ping pong racket and banging me on the head several times and saying, "Here, feel that." Well, and other times I'm just as dead as a post.
 
 [02:49:07] Dannion Brinkley:  
 What you should do is focus on loving something. How I found out the greatest control when it's just data input.

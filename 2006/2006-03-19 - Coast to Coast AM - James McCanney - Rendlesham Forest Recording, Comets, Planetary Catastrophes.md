@@ -2188,7 +2188,7 @@ One more question, if I may.
 Go ahead.
 
 [02:12:16] Caller 14 (Roy):  
-If - there's also a rumor in '99, the Earth took a three-degree tilt on its axis.
+If I- there's also a rumor in '99, the Earth took a three-degree tilt on its axis.
 
 [02:12:24] Art Bell:  
 You think we'd know about that one?

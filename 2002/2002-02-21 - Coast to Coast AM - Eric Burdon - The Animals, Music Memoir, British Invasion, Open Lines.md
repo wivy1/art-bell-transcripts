@@ -497,7 +497,7 @@ Hi, Art. How are you?
 I'm okay.
 
 [00:30:35] Caller 6:  
-Good. Hey, Art. I had a question about that fellow that called a couple of nights ago. He was somebody I believe it was in the military. Said that he was framed for hurting someone or killing someone, but he said it was his clone.
+Good. Say, Art, I had a question about that fellow that called a couple of nights ago. He was somebody I believe it was in the military. Said that he was framed for hurting someone or killing someone, but he said it was his clone.
 
 [00:30:46] Art Bell:  
 Oh no, no, no. He didn't call. That was a news story I read. There is a man who is claiming, as his defense, that he didn't do it. His clone did.
@@ -1967,7 +1967,13 @@ Yeah. We listen to a lot of old music and a lot of the music that influenced Elv
 Well, I've said earlier on in the program when I was talking about Hendrix that we had a mutual friend out of Cleveland called Roland Kirk. He changed his name later to Rahsaan Roland Kirk, and to me he was the most accomplished of all jazz musicians. But he was beyond the jazz musician because he sang gospel, played blues, and he could play three horns at once and he had breathing techniques which were yogic, which meant he could play non-stop, and it's actually captured on one of his records, which have all been reissued, by the way, on Atlantic on CD, so you can get them all. And there's one session where he blows a tenor solo for the length of one side of an LP.
 
 [02:16:30] Art Bell:  
-Wow! Whoa! Wow, that's incredible. You witnessed that yourself? You've seen that.
+Wow!
+
+[02:16:31] Caller 12 (Steve):  
+Whoa!
+
+[02:16:32] Art Bell:  
+Wow, that's incredible. You witnessed that yourself? You've seen that?
 
 [02:16:37] Eric Burdon:  
 Oh yeah, many times. Unfortunately, he pushed himself too hard and had a stroke in his 40s, and that was his demise. After that, I mean, this guy really just wanted to get out of his body and into a different sphere. I mean, and his knowledge of old New Orleans marches and dirges and all the way up to you know playing pop music. He was just a walking sound tree. And I can't impress enough to young Americans who haven't been exposed to this guy to listen to his music. It's absolutely wonderful.

@@ -195,7 +195,13 @@ So the way that front screen projection works is the that you have a stage and t
 Oh yes.
 
 [00:26:20] Jay Weidner:  
-It always looked a little fake and a little off. Right. And Kubrick hated it. He just hated rear screen projection and he perfected front screen projection because you don't get that loss of about a half an f stop in the background. Everything stays the same luminescence and so he perfected it. And the saying is is that every single scene in 2001 that uses front screen projection has this telltale line between the stage and the screen, and every single Apollo photograph also has the telltale line between the stage and the screen.
+It always looked a little fake and a little off.
+
+[00:26:23] Art Bell:  
+Right.
+
+[00:26:23] Jay Weidner:  
+And Kubrick hated it. He just hated rear screen projection and he perfected front screen projection because you don't get that loss of about a half an f stop in the background. Everything stays the same luminescence and so he perfected it. And the saying is is that every single scene in 2001 that uses front screen projection has this telltale line between the stage and the screen, and every single Apollo photograph also has the telltale line between the stage and the screen.
 
 [00:26:54] Art Bell:  
 So to you that means it's all fake?
@@ -286,7 +292,10 @@ Well, I'm not talking about that. I'm talking about backgrounds.
 If you transmit from the moon-
 
 [00:38:41] Art Bell:  
-Hold on, let Stanton speak. Go ahead, Stan. Sorry.
+Hold on, let Stanton speak. Go ahead, Stan.
+
+[00:38:54] Jay Weidner:  
+Sorry.
 
 [00:38:54] Stanton Friedman:  
 Well, I'm just trying to sort out. I started off by saying the technology is incredibly advanced over the years. You're saying they didn't get any better at transmitting the signals and better systems, better equipment, and all the rest of that.

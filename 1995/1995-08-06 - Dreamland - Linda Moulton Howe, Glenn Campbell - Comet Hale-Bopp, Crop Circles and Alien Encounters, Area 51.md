@@ -1715,8 +1715,14 @@ But we also have to give credit to John Lear and George Knapp.
 [01:44:37] Art Bell:  
 Absolutely.
 
-[01:44:38] Caller 17 (Fritz):  
-Absolutely. It was George Knapp who gave Area 51 a quality exposure.
+[01:44:37] Caller 17 (Fritz):  
+It was-
+
+[01:44:38] Glenn Campbell:  
+Absolutely.
+
+[01:44:39] Caller 17 (Fritz):  
+It was George Knapp who gave Area 51 a quality exposure.
 
 [01:44:43] Art Bell:  
 I wouldn't disagree with that at all. Thanks, Fritz. George Knapp, a guest here many, many times. Once part of a program I did prior to this, an investigative reporter for a CBS affiliate in Las Vegas, and has done a lot of very good work on Area 51, and John Lear, who is a very good friend of mine, also has done a great deal of work.

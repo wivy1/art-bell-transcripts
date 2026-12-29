@@ -2069,7 +2069,13 @@ Mm-hmm.
 I'm surprised they would not have asked physicians. And I'm curious, Doctor Long, what you think the results of such a comprehensive survey of American physicians would be? What do you think the results would be?
 
 [02:22:59] Jeffrey Long:  
-Well, I would extrapolate from Tricia's comments working with hospice workers, and hospice is a healthcare mechanism whereby we care for the terminally ill patients. Right. So the greater the exposure to people that are actually dying and are near that time when they're going to die, the greater is their belief of a survival of the spirit beyond death. I think we doctors, in some way, are blessed with whatever our specialty is that we generally have exposure to people because they're unhealthy because they need a physician's services. That some significant percentage of them are going to be facing death, and I think I would suspect that a survey would show, you know, somewhat like the hospice workers, that there would be a higher than normal belief in the survival of the spirit beyond the death.
+Well, I would extrapolate from Tricia's comments working with hospice workers, and hospice is a healthcare mechanism whereby we care for the terminally ill patients.
+
+[02:23:08] Art Bell:  
+Right.
+
+[02:23:09] Jeffrey Long:  
+And so the greater the exposure to people that are actually dying and are near that time when they're going to die, the greater is their belief of a survival of the spirit beyond death. I think we doctors, in some way, are blessed with whatever our specialty is that we generally have exposure to people because they're unhealthy because they need a physician's services. That some significant percentage of them are going to be facing death, and I think I would suspect that a survey would show, you know, somewhat like the hospice workers, that there would be a higher than normal belief in the survival of the spirit beyond the death.
 
 [02:23:42] Art Bell:  
 Okay, then I've got a real zinger for the both of you, and either one of you can grab this. There is a man named Matthew Alper, who I had an opportunity to interview on my program, who wrote a book called The "God" Part of the Brain. The contention, basically, I'm going to give it to you very simply: is that no matter where you go in the world, find lost tribes in the Amazon jungle, or wherever you want to go in the Philippines, tribes that have never touched civilization. All of them seem to worship something. And Mr. Alper's contention is that we are mortal beings with an incredible fear of death, a real serious fear of death, and that this might be for you, Tricia Moore, and that our minds, in order to compensate for that otherwise unmanageable fear, have a spot in the brain that demands belief in the afterlife, and that our brain, in effect, this has been a matter of our development as a species. That our brain has concocted this God part of the brain, he calls it, to protect itself against this fear. Can you deal with that question, Doctor McGill?
@@ -3233,7 +3239,13 @@ Mm-hmm.
 Mark Macy, and the Germans are doing a lot of work in this area.
 
 [03:09:02] Tricia McGill:  
-You know who else, right here in our neighborhood, is doing something? Who? That's Raymond Moody, Dr. Raymond Moody, the person that I am working with at this current time.
+You know who else, right here in our neighborhood, is doing something?
+
+[03:09:05] Art Bell:  
+Who?
+
+[03:09:06] Tricia McGill:  
+That's Raymond Moody, Dr. Raymond Moody, the person that I am working with at this current time.
 
 [03:09:12] Art Bell:  
 Tell Dr. Moody to call.

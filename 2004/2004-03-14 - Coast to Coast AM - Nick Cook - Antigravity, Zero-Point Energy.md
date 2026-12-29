@@ -361,10 +361,7 @@ They're incredible. Thank you.
 Have a good night.
 
 [00:36:06] Art Bell:  
-Right, take care.
-
-[00:36:07] Art Bell:  
-Yeah, there's absolutely no question about it. I know you probably don't believe me, but this cat. He knows he looks good. He poses. He examines himself in the mirror and looks around, takes a different view of this way and that way, and looks at himself intently, with an admiring little gleam in his eyes. Maybe that's all the things I'm attaching mentally, but I'm telling you, no, that's not true. I know what I'm seeing. And this cat has vanity. First-time caller line, you're on the air.
+Right, take care. Yeah, there's absolutely no question about it. I know you probably don't believe me, but this cat. He knows he looks good. He poses. He examines himself in the mirror and looks around, takes a different view of this way and that way, and looks at himself intently, with an admiring little gleam in his eyes. Maybe that's all the things I'm attaching mentally, but I'm telling you, no, that's not true. I know what I'm seeing. And this cat has vanity. First-time caller line, you're on the air.
 
 [00:36:43] Caller 7:  
 Hi.
@@ -556,10 +553,10 @@ You're like the man who talks to God.
 I don't think so.
 
 [00:42:10] Art Bell:  
-Well, I mean, well,
+Well, I mean, I-
 
 [00:42:11] Caller 8:  
-I was asking, going, oh God.
+Well, I was asking, going, "Oh God."
 
 [00:42:13] Art Bell:  
 Well, see, there you are. So, are you out an eighteen-wheeler right now?

@@ -401,10 +401,10 @@ So you don't even know where you are. Detroit's absolutely east of the Rockies.
 I got away with the thing about the engines in Detroit here, so that's how I got confused.
 
 [00:31:09] Art Bell:  
-I see. Okay. Well, welcome to the program.
+I see. Okay. Well, welcome to the program, anyway.
 
 [00:31:13] Caller 7:  
-Anyway, I'm calling because back in about 1960-61, I can remember where I was standing when I read a small article that came in on the wire. Obviously, not locally, to Dayton, where I was temporarily living down in Ohio.
+That's why I'm calling, because back in about 1960-61, I can remember where I was standing when I read a small article that came in on the wire. Obviously, not locally, to Dayton, where I was temporarily living down in Ohio.
 
 [00:31:28] Art Bell:  
 Yes.

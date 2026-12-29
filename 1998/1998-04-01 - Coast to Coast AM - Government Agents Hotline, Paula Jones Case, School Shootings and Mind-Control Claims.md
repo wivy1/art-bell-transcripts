@@ -1456,10 +1456,28 @@ Yeah.
 Look. That seems impossible. A dog and a train. If a train actually full-on hit a dog, how could it survive?
 
 [01:13:01] Caller 12 (Trish):  
-Well, there was a guy who witnessed it. He gave us a call the next day, and I guess the dog just took it right on the forehead and dropped. What? And laid on the track and was out cold when the train finished passing over him. And the guy walked.
+Well, there was a guy who witnessed it. He gave us a call the next day, and I guess the dog just took it right on the forehead and dropped.
 
-[01:13:16] Art Bell:  
-Well, this train hit the dog head-on. Hit the dog in the head. In the forehead. The dog went under the train, which then went over him. And you're saying the dog got up afterwards?
+[01:13:10] Art Bell:  
+What?
+
+[01:13:10] Caller 12 (Trish):  
+And laid on the track and was out cold when the train finished passing over him. And the guy walked up-
+
+[01:13:15] Art Bell:  
+Well, this train hit the dog head-on. Hit the dog in the head.
+
+[01:13:19] Caller 12 (Trish):  
+In the forehead.
+
+[01:13:19] Art Bell:  
+The dog went under the train-
+
+[01:13:21] Caller 12 (Trish):  
+Mm-hmm.
+
+[01:13:22] Art Bell:  
+Which then went over him. And you're saying the dog got up afterwards?
 
 [01:13:26] Caller 12 (Trish):  
 Yeah, the guy poked him with a stick. The dog got up, growled at him a little bit, and came home.
@@ -1807,7 +1825,13 @@ Don't you love it?
 Nineteen. Are you serious? 19.5.
 
 [01:37:56] Caller 15 (Larry):  
-At least that's the case on the Canadian National Railways. I don't know if that's the practice everywhere, but that's what it is up here.
+Yes. At least that's the case on the Canadian National Railways. I don't know if that's the practice everywhere, but-
+
+[01:38:00] Art Bell:  
+Ah.
+
+[01:38:01] Caller 15 (Larry):  
+That's what it is up here.
 
 [01:38:03] Art Bell:  
 Well, if Richard was asleep, he just sat straight up in bed.
@@ -1915,10 +1939,16 @@ Have you ever heard of a film by Neil Young from like 1982? It's called Human Hi
 No, I don't think so.
 
 [01:40:05] Caller 16:  
-It's about a Neil Young plays groupie mechanic that works at gas station restaurant and it's next to a power plant and all the people working the power plant glow. It's like a nuclear holocaust movie.
+It's about a Neil Young plays groupie mechanic that works at gas station restaurant and it's next to a power plant and all the people working the power plant glow. It's like a nuclear holocaust movie. It's great.
 
-[01:40:18] Art Bell:  
-That's great. Sounds like my kind of flick. Oh yeah, I'm surprised I don't know about it. I mean, was it serious or a comedy kind of thing?
+[01:40:19] Art Bell:  
+Sounds like my kind of flick.
+
+[01:40:20] Caller 16:  
+Oh yeah.
+
+[01:40:20] Art Bell:  
+I'm surprised I don't know about it. I mean, was it serious or a comedy kind of thing?
 
 [01:40:25] Caller 16:  
 It was kind both. And why shy away from them when they try to do comedy with it, I love science fiction. It was kind of like shown on HBO once.

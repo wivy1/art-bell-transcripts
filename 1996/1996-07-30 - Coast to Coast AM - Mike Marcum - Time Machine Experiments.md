@@ -1680,13 +1680,19 @@ Oh, okay.
 Actually, as far as the spark goes, I can adjust the frequency of that. I'm using like very low frequencies.
 
 [00:57:11] Caller 2 (Rick):  
-Well, I just remember something about the Philadelphia Experiment, 160
+Well, I just remember something about the Philadelphia Experiment, 160 RF.
 
 [00:57:15] Art Bell:  
-RF. That's correct.
+That's correct.
 
 [00:57:16] Caller 2 (Rick):  
-But anyway, what I think that you could do to make your experiment a little easier on you is if you concentrate on sending a message back from the future to yourself at the present time. Ooh, that's a. That way you would know. I mean, like a RF, like a like what you could do is write down a frequency and a time and put it in a safe place.
+But anyway, what I think that you could do to make your experiment a little easier on you is if you concentrate on sending a message back from the future to yourself at the present time.
+
+[00:57:30] Art Bell:  
+Ooh, that's a-
+
+[00:57:30] Caller 2 (Rick):  
+That way you would know. I mean, like a RF, like a like what you could do is write down a frequency and a time and put it in a safe place.
 
 [00:57:39] Art Bell:  
 No, even better yet. Why not just write a note and tell me or someone else where that note is going to be?
@@ -2394,7 +2400,13 @@ He could possibly get killed over it. Yeah.
 Well, well, even if he gets through, let's say he gets through. Remember the results of the Philadelphia Experiment? Sailors were like half, you know, buried in the deck. It was horrible. You remember that?
 
 [01:19:27] Caller 10 (Tim):  
-Yes, and I also heard that people who did survive were crazy over it. Just went totally crazy.
+Yes, and I also heard that people who did survive
+
+[01:19:31] Art Bell:  
+Yeah.
+
+[01:19:31] Caller 10 (Tim):  
+were crazy over it. Just went totally crazy.
 
 [01:19:35] Art Bell:  
 Well, in this case though, they might not be able to tell any difference.
@@ -3077,7 +3089,13 @@ Yeah.
 Basically, as long as that's arcing, if as long as I don't touch it, I'll start it. Long as long as it's grounded, it's not going to arc to me. This stuff can arc to me, especially when. See, when I go through this thing, I'm going to be. I'm not going to be touching the ground. I'm going to be in midair.
 
 [01:49:47] Art Bell:  
-Midair. In other words, you're going to have to almost jump through.
+Midair.
+
+[01:49:47] Mike Marcum:  
+Yeah.
+
+[01:49:48] Art Bell:  
+In other words, you're going to have to almost jump through.
 
 [01:49:51] Mike Marcum:  
 Yeah.

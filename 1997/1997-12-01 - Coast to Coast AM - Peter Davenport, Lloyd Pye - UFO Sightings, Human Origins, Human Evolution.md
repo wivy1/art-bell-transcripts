@@ -677,7 +677,13 @@ There really is military intelligence?
 No, there is not. My experience is there is not. Of course, now I'm already in trouble.
 
 [00:51:28] Art Bell:  
-Well, that's the very home of trouble, Lloyd. Don't let it bother you. Okay. Then somehow you got involved. How did you begin to study Zecharia Sitchin?
+Well, that's the very home of trouble, Lloyd. Don't let it bother you.
+
+[00:51:32] Lloyd Pye:  
+Okay.
+
+[00:51:34] Art Bell:  
+Then somehow you got involved. How did you- you began to study Zecharia Sitchin.
 
 [00:51:41] Lloyd Pye:  
 Actually, I didn't find him until about 1990, unfortunately. I was, you know, like everyone else, trying to make a living. And I, he's not well known, and nearly as well known as he should be, I think, for a number of reasons. But for whatever reason, I was looking in the wrong places and didn't find him until 1990. But I had done so much research to that point on hominoids that as soon as I found him, I knew that I was going to be able to construct a new theory of evolution based on my own work, my own extensive work in hominoids, and his work. A hominoid is hominoids are the creatures, the upright, hair covered primates that people see all around the world on a regular basis. Bigfoot, Sasquatch, we're all familiar with here. The abominable snowman, Yeti, and the Himalayas, and there are two other kinds that are dominant in other parts of the world that we're not as familiar with in the West, but which are equally prevalent in their areas.

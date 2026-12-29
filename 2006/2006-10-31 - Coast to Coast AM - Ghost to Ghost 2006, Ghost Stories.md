@@ -28,7 +28,7 @@ The board?
 No, but yeah, they said the board, I didn't even know what they meant by it. But I wasn't really having any fun at all. I-
 
 [00:13:34] Art Bell:  
-We're talking Ouija here.
+Well, we're talking Ouija here.
 
 [00:13:37] Caller 1 (Jack):  
 We're talking Ouija board. You know, so I just I went upstairs, and when I got upstairs, I walked in the room, and the people, the three people around it, were reading it, and they just said it said I'm okay. And I asked them, I'm like, what's okay? Was it talking to me? But you know, I was just asking questions. I was like, what is that thing? What's okay? They said they didn't know, and the one guy who did seem to know what was going on, concerning all that, said that the spirit that was talking then was different than the one that was asking for me, but that before it was very insistent to them that it spoke to Jack, and no one knew who I was because I wasn't in that group. I was just there because of a girl. And then the next day, this is why it's kind of hard for me to tell a story. But the next day, I got a call from my mom, and it turned out that my dad passed away the night before, at around the same time that I was at the party.
@@ -564,7 +564,7 @@ I opened up the basement door, and I had a very malevolent feeling coming up the
 Boy, I'll tell you, I don't know how you kept going. As you mentioned, it you could feel a darker and meaner spirit every step of the way, and yet you kept going, even after the cat clawed and jumped out of your arms. I-
 
 [01:14:36] Caller 10 (Michael):  
-Mister Bell, in my mind and even out loud, I was saying the Psalm 19: Yea, though I walk through the valley of the shadow of death, I will fear no evil. For thou art with me.
+Mister Bell, in my mind and even out loud, I was saying the Psalm 19: Yea, though I walk through the valley of the shadow of death, I will fear no evil. For thou art with me. You are my-
 
 [01:14:48] Art Bell:  
 Yeah, well, you felt evil though. I know, I know the Psalm. All right. Well, thank you very much. I, cats indeed, are very sensitive to this sort of thing, perhaps even more than dogs. I think more than dogs. Cats are very sensitive to this kind of thing, and I can assure you, if that cat had been getting increasingly on edge, and then it never would have come to the point for me where the cat would have had to have clawed me and screamed and gone running back up the steps. I'd have been taking the back, taking the cat back up. I can assure you, myself. Let's go to the well. Let's see. Let's go here and say Butch in Ohio. You're on the air. Ghost to Ghost AM.
@@ -707,7 +707,7 @@ Cold is good for these kind of stories.
 Yeah, I have a spirit writing story. I used to kind of dabble in it because I'd read about it, but I didn't really think it was real. And when I did it, nothing ever really happened.
 
 [01:34:56] Art Bell:  
-What are you talking about? This automatic writing?
+What are you talking about? This automatic writing thing?
 
 [01:34:58] Caller 15 (Jan):  
 Yeah, where you just kind of let your hand move.
@@ -794,10 +794,10 @@ All right, Joe. Thank you so much. Yeah, that's what it does. It makes you absol
 Yes, hello. I'm a first-time caller, and I just want to say, awesome to be able to talk to you. So cool.
 
 [01:45:13] Art Bell:  
-Thank you.
+Thank you. Thank you.
 
 [01:45:14] Caller 18 (Rachel):  
-Thank you. Okay, so first off, I never really believed in ghosts at all, and people would tell me ghost stories, and I was always like, "Yeah, whatever, okay." But I started working at a restaurant in Colorado. That's where all my family is, and then I moved out to California. But when I lived in Colorado, I worked at this restaurant, and when I first started working there, one of the girls told me that the place was haunted, and I was like, "Okay, whatever, yeah, sure." So she goes, "No, a lady came in and she did a seance, and she said what happened," and then she said, and she told me that supposedly there was a girl that was murdered in one of the upstairs rooms, and then there was also a guy that was involved in some Chicago mafia of some sort, and he would come out to Colorado for vacationing, and he would come to this restaurant, and he loved it there; it was one of his favorite places. But when he was killed, they said that his ghost came back to this restaurant, and it still haunts it. And he was a really big womanizer, so I was like, okay, whatever. So she tells me this, and I work there, and I'm like three months in now, and it was time for me to open, and they were only open in the evenings, and so I go in to open, and I am bending over to get trays because you have to put them all out on the tables first off to catch the food because it's a really fancy restaurant. So I'm bending over to get these trays out of this chest. Well, not chest, but it's like a cabinet area. And I'm bending over, and something I swear to you grabs my behind. That's what they told me to call say, but like literally grabs me, and I swing around, you know, really fast. And there's nothing there, and I'm totally like flustered and panicky. And I run back to the back kitchen to see, you know, if the chef had come in yet. And I run back there, and he was just walking in the door, and he's like, "Hey, what's going on?" I was like, "Oh my gosh, did you just get here?" And he goes, "Yes." And I was totally like panicking. I was like, "Ah," because it's never ever, I've never heard of even them like making physical contact of any kind. So I called my mom immediately, you know, and was crying to her, and I was like, I can't believe this happened. And so she called her friend, and her friend said that yes, she knows a lot about ghosts or whatever, and she goes, that that is true. They have made some kind of physical contact. They have been able to. So, but that's pretty much my story. But now I totally, I believe when I hear stories like that because I used to not. So-
+Okay, so first off, I never really believed in ghosts at all, and people would tell me ghost stories, and I was always like, "Yeah, whatever, okay." But I started working at a restaurant in Colorado. That's where all my family is, and then I moved out to California. But when I lived in Colorado, I worked at this restaurant, and when I first started working there, one of the girls told me that the place was haunted, and I was like, "Okay, whatever, yeah, sure." So she goes, "No, a lady came in and she did a seance, and she said what happened," and then she said, and she told me that supposedly there was a girl that was murdered in one of the upstairs rooms, and then there was also a guy that was involved in some Chicago mafia of some sort, and he would come out to Colorado for vacationing, and he would come to this restaurant, and he loved it there; it was one of his favorite places. But when he was killed, they said that his ghost came back to this restaurant, and it still haunts it. And he was a really big womanizer, so I was like, okay, whatever. So she tells me this, and I work there, and I'm like three months in now, and it was time for me to open, and they were only open in the evenings, and so I go in to open, and I am bending over to get trays because you have to put them all out on the tables first off to catch the food because it's a really fancy restaurant. So I'm bending over to get these trays out of this chest. Well, not chest, but it's like a cabinet area. And I'm bending over, and something I swear to you grabs my behind. That's what they told me to call say, but like literally grabs me, and I swing around, you know, really fast. And there's nothing there, and I'm totally like flustered and panicky. And I run back to the back kitchen to see, you know, if the chef had come in yet. And I run back there, and he was just walking in the door, and he's like, "Hey, what's going on?" I was like, "Oh my gosh, did you just get here?" And he goes, "Yes." And I was totally like panicking. I was like, "Ah," because it's never ever, I've never heard of even them like making physical contact of any kind. So I called my mom immediately, you know, and was crying to her, and I was like, I can't believe this happened. And so she called her friend, and her friend said that yes, she knows a lot about ghosts or whatever, and she goes, that that is true. They have made some kind of physical contact. They have been able to. So, but that's pretty much my story. But now I totally, I believe when I hear stories like that because I used to not. So-
 
 [01:47:43] Art Bell:  
 Well, I appreciate the story, Rachel, and I'm going to have to think a little bit about what that says about physical urges. Now, as far as I always knew, they were inclusive of those in bodies, but maybe not. That's really wild. I wonder. You know, everybody's always asked about sex on the other side. Maybe we just got an answer. I don't know. Wildcard line four, Rebecca in Chicago. You're on the air.
@@ -1059,7 +1059,7 @@ Sounds like you might have. Not all ghosts are scary, and not all ghost stories 
 [02:15:35] Caller 26 (Mike):  
 Art, it's good to hear your voice.
 
-[02:15:38] Art Bell:  
+[02:15:36] Art Bell:  
 Yes. Thank you.
 
 [02:15:38] Caller 26 (Mike):  

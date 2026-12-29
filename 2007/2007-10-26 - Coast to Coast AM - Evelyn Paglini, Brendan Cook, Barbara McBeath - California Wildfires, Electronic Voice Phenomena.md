@@ -362,7 +362,13 @@ I do feel that there is going to be a major correction in the stock market, and 
 I'm not seeing a crash.
 
 [00:29:07] Art Bell:  
-Okay. All right. Good. Thank you, Robin in Odessa, Texas. You're on with Dr. Paglini.
+Okay. All right. Good. Thank you.
+
+[00:29:08] Evelyn Paglini:  
+No.
+
+[00:29:09] Art Bell:  
+Robin in Odessa, Texas. You're on with Dr. Paglini.
 
 [00:29:13] Caller 4 (Robin):  
 Hello, Art. Hello, Doctor. How y'all doing tonight?
@@ -701,13 +707,13 @@ Oh yeah, yeah, and you can Google that, and I cannot remember which Pope it was.
 Really?
 
 [00:51:29] Brendan Cook:  
-Yeah.
+Yeah. So-
 
 [00:51:30] Art Bell:  
 Okay, well that's something I hadn't heard. The Catholic Church has a position. If a Pope says something, that is basically a position, I guess.
 
 [00:51:37] Brendan Cook:  
-Correct. Correct.
+Correct. Correct. And-
 
 [00:51:38] Art Bell:  
 All right. Now, just so the audience knows, you at the beginning of all this, you used tape recorders and always blank, brand new tapes, correct?

@@ -311,13 +311,13 @@ Houston. All right.
 That's right.
 
 [00:30:14] Art Bell:  
-I can hear the Texas.
+I can hear the Texas in you.
 
-[00:30:16] Caller 5:  
-The marijuana thing.
+[00:30:15] Caller 5:  
+First off, about the marijuana thing.
 
 [00:30:17] Art Bell:  
-Yes, you mean the fungi that's going.
+Yes, you mean the fungi that's going to-
 
 [00:30:20] Caller 5:  
 Yes, I want you to know that a certain group of botanists are now working on a preventative. We have a preventative for the growing factor.
@@ -485,7 +485,7 @@ Of course. Most networks are loath to publish their list of affiliates for some 
 Well, my problem is because I do a lot of traveling, I don't have access to the internet.
 
 [00:35:37] Art Bell:  
-Well, yes, you do.
+Well, yes, you do. The next-
 
 [00:35:38] Caller 7 (John):  
 I do.
@@ -1102,10 +1102,10 @@ He drove. He was a wheelman for a robbery where a mafia don's son or nephew was 
 And they don't much care, do they? About.
 
 [01:06:16] Edmund Pankau:  
-They don't bother about borders.
+They don't bother about borders, no.
 
 [01:06:19] Art Bell:  
-No bother about borders.
+Bother about borders.
 
 [01:06:20] Edmund Pankau:  
 Of course, the mafia today is not what it was back then, but there's still probably one or two guys around that could make you an offer you don't refuse.
@@ -2040,7 +2040,13 @@ So I was that close, and so I could imagine that somebody in Nam in Vietnam woul
 Well, that wouldn't surprise me at all because some people, for one reason or another, they did something that they were ashamed of. They got involved in the drug trade. They did this. They did that. I'm sure there's people that voluntarily MIA'd. Yep, you've got, and you know, we'll never know because over there, it's so easy to get IDs of any kind that you know you're just never going to track them.
 
 [01:46:06] Art Bell:  
-It's not that hard here either, is it? I've heard stories that people can come from Mexico, and for $50 to $300, they can get social security. They can get a driver's license. They can get all these different IDs. Is that true?
+It's not that hard here either, is it?
+
+[01:46:08] Edmund Pankau:  
+Not really.
+
+[01:46:08] Art Bell:  
+I've heard stories that people can come from Mexico, and for $50 to $300, they can get social security. They can get a driver's license. They can get all these different IDs. Is that true?
 
 [01:46:22] Edmund Pankau:  
 Well, you can, but most of them are not legitimate IDs. They won't pass the test of you know being stopped by your friendly neighborhood gendarme. These places that make these phony ID mills, they're like throwaways. Now there are ways to go and build a whole series of legal documents for identity.
@@ -2184,13 +2190,13 @@ KRNT.
 All right.
 
 [01:51:32] Caller 15 (Milan):  
-I lost you on KXTK. That's what.
+I lost you on KXTK.
 
 [01:51:34] Art Bell:  
-Well, we went to KRNT. Yep.
+That's wh- Well, we went to KRNT.
 
-[01:51:37] Caller 15 (Milan):  
-Took me a while to find you. Anyway, my question, my thing is for Ed is that he's a very interesting guest, and I'm enjoying him very much. But he made mention of the fact that it's almost impossible to travel without credit cards.
+[01:51:36] Caller 15 (Milan):  
+Yep. Took me a while to find you. Anyway, my question, my thing is for Ed is that he's a very interesting guest, and I'm enjoying him very much. But he made mention of the fact that it's almost impossible to travel without credit cards.
 
 [01:51:50] Edmund Pankau:  
 Well, no, I didn't say that. I said that most people have them today and want to have them. It's you can't do the airlines, you can't do the hotels without them. But there's ways around all of that.

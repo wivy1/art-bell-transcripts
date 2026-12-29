@@ -23,7 +23,13 @@ So it's the afternoon of Thursday at about what time?
 Oh, it's about looks 5 after 3 p.m.
 
 [00:01:38] Art Bell:  
-Late afternoon. Well, Bob. Yeah. Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and to hear that you are safe. What is going on in Taiwan?
+Late afternoon, huh? Well, Bob-
+
+[00:01:40] Bob Crane:  
+Yeah, that-
+
+[00:01:41] Art Bell:  
+Okay, we've got a little bit of a delay here, so we're going to have to kind of work with that. It's really really good to hear your voice and to hear that you are safe. What is going on in Taiwan?
 
 [00:01:51] Bob Crane:  
 Well, right now, I think there's a general sense of relief. China has really their move at the military actions really backfired on them. The President Lee, who got elected, was they had four candidates and he took a 54% margin, which is could be that's only could be considered a landslide victory, and a mandate that China is going to have to back down on their tactics and treat Taiwan a little bit different. So it's, I think everybody here is quite happy about that. It's a very complex situation, which is not over and will be fodder for the news for a long time to come.
@@ -652,7 +658,13 @@ Did you hear the guy that was on last hour?
 Yes, I did. I don't know. I remember something about a license to operate an automobile, or what is it? You need to be a licensed operator.
 
 [00:56:49] Art Bell:  
-Well, you know, the whole licensing didn't come out until I pried it out of him. Yeah. He was saying, well, they've issued this order saying I can't travel.
+Well, you know, the whole licensing didn't come out until I pried it out of him.
+
+[00:56:53] Caller 3 (Shane):  
+Yeah.
+
+[00:56:53] Art Bell:  
+He was saying, well, they've issued this order saying I can't travel.
 
 [00:56:57] Caller 3 (Shane):  
 I can't. Yeah, I'm not allowed to travel.
@@ -1338,7 +1350,13 @@ Okay. I think what really needs to be hit here tonight, and you have hit it, but
 That's right.
 
 [01:43:56] Caller 11:  
-They are not being charged for their Freeman activities. They are being charged for what is clearly criminal activity. Right. And what I think these people and anyone who is emulating them across country need to understand that if it's my wife or my daughter that you wave a gun under their nose and attempt to get them to cash a phony check, the FBI is going to be the least of your problems.
+They are not being charged for their Freeman activities. They are being charged for what is clearly criminal activity.
+
+[01:44:05] Art Bell:  
+Right.
+
+[01:44:06] Caller 11:  
+And what I think these people and anyone who is emulating them across country need to understand that if it's my wife or my daughter that you wave a gun under their nose and attempt to get them to cash a phony check, the FBI is going to be the least of your problems.
 
 [01:44:23] Art Bell:  
 I hear it.
@@ -3560,7 +3578,19 @@ Hi, Art. I want to congratulate you on a very well-written book, and also I want
 No, but I've had a couple of calls about it, and I hear it was very interesting. And there was one point where a lady astronaut looked over and said something like, "Oh my God," or something.
 
 [03:25:52] Caller 37:  
-Yeah, it was the Russian astronaut, yeah, or a cosmonaut or whatever. Right. And everything goes blank. It's right up Richard Hoagland's alley.
+Yeah, it was the Russian astronaut.
+
+[03:25:55] Art Bell:  
+Yeah.
+
+[03:25:55] Caller 37:  
+Or a cosmonaut or whatever.
+
+[03:25:57] Art Bell:  
+Right.
+
+[03:25:58] Caller 37:  
+And everything goes blank. It's right up Richard Hoagland's alley.
 
 [03:26:00] Art Bell:  
 Yeah, I know. I had several calls about that before the program. I missed the movie. I'm sorry, I did. Maybe somebody will send it to me.

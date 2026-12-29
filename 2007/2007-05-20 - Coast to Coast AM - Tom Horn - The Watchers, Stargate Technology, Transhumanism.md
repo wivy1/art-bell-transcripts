@@ -655,7 +655,7 @@ And so I don't know what happened, but anyway, this is a treat. And as far as me
 Wow.
 
 [00:42:30] Tom Horn:  
-Search today. So anyway, we're happy about all of that. We also own a publishing house, Anomalous Publishing, that's about two years old. That's doing well. We're kind of just hand-picking who we want to publish but we're publishing material that's, you know, it's more of the metaphysical, esoteric type of information. And the thing that, you know, I would say that probably what my wife and I love most of all, besides each other and our kids, is this personal research into things that interest us, which of course led to the writing of the last two books, the new one, Nephilim Stargates, which we're probably talking about tonight, and then the one that you mentioned, the Ahriman Gate, that came out last year, and that book has done very well. We're very happy with the way that it's done. It's been, I think, number 23 in the whole CBA market for more than a year.
+News search today. So anyway, we're happy about all of that. We also own a publishing house, Anomalous Publishing, that's about two years old. That's doing well. We're kind of just hand-picking who we want to publish but we're publishing material that's, you know, it's more of the metaphysical, esoteric type of information. And the thing that, you know, I would say that probably what my wife and I love most of all, besides each other and our kids, is this personal research into things that interest us, which of course led to the writing of the last two books, the new one, Nephilim Stargates, which we're probably talking about tonight, and then the one that you mentioned, the Ahriman Gate, that came out last year, and that book has done very well. We're very happy with the way that it's done. It's been, I think, number 23 in the whole CBA market for more than a year.
 
 [00:43:32] Art Bell:  
 Wow!
@@ -758,10 +758,10 @@ Do you think they're actually doing this right now, Tom?
 I think that in the military we're already doing it. Yes,
 
 [00:59:13] Art Bell:  
-Oh, and
+Oh.
 
 [00:59:13] Tom Horn:  
-But the interesting thing about
+And, but, but the interesting thing about
 
 [00:59:16] Art Bell:  
 Hold, hold, hold the interesting thing, Tom. We're at a break point. We've got to do it right here. Tom Horn is my guest. Stargates, human beings that are mixed with something else. This should be quite a program. I'm Art Bell. You know, I'm probably not as deeply a religious person as I could be, but I do have certain core beliefs that you know sustain me, and one of them absolutely says to me that when we start combining human beings and let us say wolves or any other species and start turning them out for, I don't know, purposes of warfare or enhancing human ability to be able to fight the better fight, then we've crossed a line, from which we will not come back. I could be all wrong about this. Maybe I'm just stodgy, and getting old. But that one seems pretty clear to me. Tom Horn will be back in just a moment. All right, welcome back, Tom. I, you know, there's something about this that really raises the hair on the back of my neck when I hear about it. Part human, part wolf, part human, part anything, in order to achieve some edge in warfare or for whatever the reason. I, it just goes against everything I think I believe in.
@@ -1139,8 +1139,8 @@ Well, frankly, with some of the reasons we were given for the reason for why we 
 [02:02:09] Caller 14 (Harry):  
 Thank you. This is Harry. I'm calling from South Texas, and I'd like to present a hypothesis to you and see what your comments on it would be, when you speak of an entity coming here and being outside the realm of what you know, I think you said salvation. I have a theory that there are many gods. Okay, we acknowledge one God, and that's what it says in the Bible. But the Bible also, He never refers to Himself singular. And I believe in each solar or not solar system, but in galaxies far away, the energy that our God utilized here, whatever that might be, created us, and that there exist in other galaxies creatures or existence of beings that were created by other entities similar to God, but not with God's goodness. And I think that would explain, somewhat, what you are getting at of being outside the realm of our salvation. Is that? Am I correct in that?
 
-[02:03:09] Caller 14 (Harry):  
-Well, what you know, Art.
+[02:03:09] Tom Horn:  
+Well, what, you know, Art...
 
 [02:03:14] Caller 14 (Harry):  
 I guess I'm asking you: Do you feel like there could be other entities like God in other galaxies far away that our God did not create?

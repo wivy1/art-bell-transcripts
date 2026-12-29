@@ -1049,10 +1049,16 @@ Thank you very much for the call, OPUS. Huh?
 Yeah.
 
 [02:07:15] Art Bell:  
-So there really are people who can help you out if you've had this sort of thing.
+So there really are people who can help you out if you've had this sort of thing occur.
 
 [02:07:19] Butch Witkowski:  
-Oh, oh, yeah, yeah. There's people on the West Coast, and then of course you have Dr. Jacobs here on the East Coast, and Dr. Jacobs, Dr. David Jacobs and OPUS-they do a fine job, and we've related a couple cases to them over the years.
+Oh, oh, yeah, yeah. There's people on the West Coast, and then of course you have Dr. Jacobs here on the East Coast, and-
+
+[02:07:27] Art Bell:  
+Sure.
+
+[02:07:28] Butch Witkowski:  
+Dr. Jacobs, Dr. David Jacobs and OPUS-they do a fine job, and we've related a couple cases to them over the years.
 
 [02:07:36] Art Bell:  
 Okay, to Jason in Palm Springs. Hi, Jason, you're on the air.

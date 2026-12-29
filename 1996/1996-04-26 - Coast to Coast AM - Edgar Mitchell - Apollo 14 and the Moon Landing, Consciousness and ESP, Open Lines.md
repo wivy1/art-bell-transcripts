@@ -2157,7 +2157,13 @@ And that's one of nature's warnings.
 All right, this is something people have always asked. A lot of the film and video that was taken on the moon, a lot of the film and video that's been taken in space, for that matter, never seems, according to my faxer from Memphis, to show stars. And people have always wondered why it shows the blackness of space, but you never see the stars. Any thoughts?
 
 [02:41:12] Edgar Mitchell:  
-Sure, that's because if you squeeze the shutter down in order so that you get some definition of the thing you're looking at, you have excluded the starlight, which is much fainter. But if you were to focus away from the sun and away from reflective light, open the shutter up, you won't see the stars. Absolutely true. Same thing is true on the lunar surface. If you look through our lunar surface telescope from the lunar module, you saw stars very, very nicely. But on the lunar surface, if you look out, you should see stars. But it's the reflective light is bright enough that your eye shutter squeezes down and your eyeball squeezes down. You don't see them unless you're very well shielded. And certainly on your camera, if you're going to catch the definition on the surface, you've got to shut, close the shutter, and you exclude the stars.
+Sure, that's because if you squeeze the shutter down in order so that you get some definition of the thing you're looking at, you have excluded the starlight, which is much fainter. But if you were to focus away from the sun and away from reflective light, open the shutter up, you won't see the stars.
+
+[02:41:33] Art Bell:  
+It's absolutely true.
+
+[02:41:33] Edgar Mitchell:  
+Same thing is true on the lunar surface. If you look through our lunar surface telescope from the lunar module, you saw stars very, very nicely. But on the lunar surface, if you look out, you should see stars. But it's the reflective light is bright enough that your eye shutter squeezes down and your eyeball squeezes down. You don't see them unless you're very well shielded. And certainly on your camera, if you're going to catch the definition on the surface, you've got to shut, close the shutter, and you exclude the stars.
 
 [02:42:01] Art Bell:  
 Well, I can tell you that's true because I not long ago the shuttle came back returning to Earth, and here in the desert we got a beautiful look at it very early in the morning, about 4 o'clock in the morning. I went out with my camcorder, which is you know maybe one or two lux, a good camcorder, and it began as a great orange glow in the west, and grew, and then suddenly shot across the horizon with a big kaboom, and I thought I got it, and I didn't get a doggone thing on my camcorder. Sorry, not enough light there. Not enough light there.
@@ -2477,10 +2483,10 @@ I'm in Eugene, Oregon.
 Okay.
 
 [03:08:10] Caller 30 (Andy):  
-Yeah, name's Andy, and I just I wanted to know how the doctor felt about, or if he was familiar with Doctor Robert Monroe's work. About...
+Yeah, name's Andy, and I just I wanted to know how the doctor felt about, or if he was familiar with Doctor Robert Monroe's work.
 
-[03:08:21] Edgar Mitchell:  
-Very well, when he was alive, yes.
+[03:08:20] Edgar Mitchell:  
+I knew Bob, Bob very well, when he was alive, yes.
 
 [03:08:23] Caller 30 (Andy):  
 Oh, really? Really? Astounding books, out of body experience, and Far Journeys, and I just wanted to get your feelings on his discoveries, on his out of body, you know, his interdimensional travels, and

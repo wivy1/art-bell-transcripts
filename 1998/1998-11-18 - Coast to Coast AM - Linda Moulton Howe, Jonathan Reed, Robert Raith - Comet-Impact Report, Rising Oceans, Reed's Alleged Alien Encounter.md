@@ -1127,10 +1127,10 @@ What we do know is that it was human-like. It obviously was breathing our atmosp
 Yep.
 
 [01:44:51] Jonathan Reed:  
-It had a skull very similar to a human skull, but different dimensions. And it was bleeding.
+It had a skull very similar to a human skull, little different dimensions. And it was bleeding.
 
 [01:45:01] Art Bell:  
-Oh, there's no question about that.
+Oh, there's no question about that. It's in the photographs.
 
 [01:45:03] Jonathan Reed:  
 There was cranial fluid leaking from the wound, not only blood but also cranial fluid, which is a little different circumstance.
@@ -1441,8 +1441,8 @@ Oh, I would say there's a great chance of that.
 [02:05:33] Jonathan Reed:  
 But I think the link is a physical link. I think that it's a possibility that the alien was in contact with this thing, and it was almost like a leash to keep track of him.
 
-[02:05:53] Art Bell:  
-Do you have any reason to believe that beyond conjecture?
+[02:05:51] Art Bell:  
+Hmm. Do you have any reason to believe that beyond conjecture?
 
 [02:06:00] Jonathan Reed:  
 Yes, I do, but I can't say that at this time.

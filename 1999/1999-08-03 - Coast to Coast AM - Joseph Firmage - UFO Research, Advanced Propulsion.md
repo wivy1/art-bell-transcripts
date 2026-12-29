@@ -487,7 +487,7 @@ I am. That would mean an object would be leaving us, moving away from us.
 Yeah, we observe distant objects in the- or, quote, "distant objects," unquote, in the cosmos called well, of course, galaxies and also quasars. These-
 
 [01:06:23] Art Bell:  
-They're sort of landmarks that are out there. These quasars, these incredible things that are spinning and creating noise, radio noise and light, and they're incredible.
+They're sort of the landmarks that are out there. These quasars, these incredible things that are spinning and creating noise, radio noise and light, and they're incredible.
 
 [01:06:35] Joseph Firmage:  
 Yeah, they're very concentrated sources of emission of radiation.

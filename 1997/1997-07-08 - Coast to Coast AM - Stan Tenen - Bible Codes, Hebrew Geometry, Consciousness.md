@@ -1115,13 +1115,19 @@ Yeah, to some extent. I'm not a planetary physicist, and I only know what I've b
 Right.
 
 [02:10:38] Stan Tenen:  
-But in fact, there is a direct connection between the geometry in the vicinity of the face on Mars and the geometry of the modeled human hand, we found specified in the Bible. The model hand, when you make it properly, the fingertips, if you were to place your hands facing a tabletop with thumb and fingers down, ideally based on this model, your fingers would come down at 19.5 degrees. 19.5.
+But in fact, there is a direct connection between the geometry in the vicinity of the face on Mars and the geometry of the modeled human hand, we found specified in the Bible. The model hand, when you make it properly, the fingertips, if you were to place your hands facing a tabletop with thumb and fingers down, ideally based on this model, your fingers would come down at 19.5 degrees.
 
 [02:11:10] Art Bell:  
-19.5,
+Nineteen-
+
+[02:11:10] Stan Tenen:  
+That-
+
+[02:11:10] Art Bell:  
+19.5.
 
 [02:11:11] Stan Tenen:  
-Approximately. I mean, you know, there's more decimal points there, more digits. That's that same marker angle as has been proposed as the underlying principle of the area around the face on Mars, so-called.
+19.5 approximately. I mean, you know, there's more decimal points there, more digits. That's that same marker angle as has been proposed as the underlying principle of the area around the face on Mars, so-called.
 
 [02:11:29] Art Bell:  
 That's correct.

@@ -782,7 +782,19 @@ Okay. Well, the rockets were progressive. They kept getting bigger and bigger, f
 Sure.
 
 [00:55:10] David Adair:  
-So finally, the math and stuff I was using started changing one day with me, and I started designing a different type engine. I then really pushed all I could in the liquid fuel area. Solid propellant really wasn't was less practical than the liquid fuels in performance. So it's time to take a look at another engine. Well, there's a new there. At that time, there was several other alternative engines, but NASA would never even look at them. I don't know why. I guess because von Braun, he was such a good salesman, he sold the government on liquid fuel technology engines. But this engine I built for my rocket is an electromagnetic fusion containment engine. Whoa! What is that? Why is that? Best way to describe it is like a chunk of the sun inside a magnetic bottle. And at one end, you can punch a hole through it with a type of plasma beam that you can open up the orifice field. And when you do that, you have the power of the sun available at SI, which we call specific impulse.
+So finally, the math and stuff I was using started changing one day with me, and I started designing a different type engine. I then really pushed all I could in the liquid fuel area. Solid propellant really wasn't was less practical than the liquid fuels in performance. So it's time to take a look at another engine. Well, there's a new there. At that time, there was several other alternative engines, but NASA would never even look at them. I don't know why. I guess because von Braun, he was such a good salesman, he sold the government on liquid fuel technology engines. But this engine I built for my rocket is an electromagnetic fusion containment engine.
+
+[00:55:51] Art Bell:  
+Whoa!
+
+[00:55:52] David Adair:  
+And-
+
+[00:55:52] Art Bell:  
+What is that?
+
+[00:55:54] David Adair:  
+Why is that? Best way to describe it is like a chunk of the sun inside a magnetic bottle. And at one end, you can punch a hole through it with a type of plasma beam that you can open up the orifice field. And when you do that, you have the power of the sun available at SI, which we call specific impulse.
 
 [00:56:14] Art Bell:  
 You're getting ahead of me, David.
@@ -1070,10 +1082,10 @@ Oh, sure,
 It had a guidance system.
 
 [01:18:10] David Adair:  
-Courtesy of Von Braun. So,
+Courtesy of Von Braun.
 
-[01:18:12] Art Bell:  
-Oh, I see. So you, at that point, you'd never heard. You didn't know what Groom Lake was.
+[01:18:11] Art Bell:  
+So you were- Oh, I see. So you, at that point, you'd never heard. You didn't know what Groom Lake was.
 
 [01:18:16] David Adair:  
 No, I didn't know it. The only thing I thought was kind of strange. I told them, look, I launched out at cow fields for the last five years. I could bring this thing right down on our little heads. We don't have to walk more than 1,000 yards to pick this thing up. Why are you guys shooting this thing so far out? You know where? They said, just do it. I said, they got a little bit upset. I went fine, so I did what they wanted. When they was confirmed, it landed there. They said get on the DC-9, and I'm getting on the plane. I go, you know, this may be stupid on my part, but let me point something out. You got struts and rubber tires under this wing. You see him sitting there. We're going to land in a dry lake bed. This thing's going to bury up to his belly. They told me don't worry about it, kid. Get on board. So we get on board. An hour, forty minutes later, we're there. And sure enough, don't worry about it. Twin 10,000-foot runways with interconnecting taxiways and a 42,000-acre Air Force base there, and it's not on any of my maps.
@@ -2225,7 +2237,7 @@ I'm sure you can use it. What an incredible story! If you have questions for Dav
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [02:43:37] Art Bell:  
-Once again, I am here. My guest is David Adair. What a wild night! And I want to remind the audience once again to avoid having to answer the questions a million by email. I'm getting them already by fax. If you want a copy of this program, the number to call is 1-800-917-4278. You can begin calling now. It's going to be a five-hour program. 1-800-917-4278. It'll be a classic, no doubt about it. Tomorrow night. In fact, we've got a whole bunch of classics coming up tomorrow night. James Collier, he wrote a book called "Votescam," and now has written a second book saying we never went to the moon. Never went to the moon. He will be here to debate Richard C. Hoagland. That's right, Richard C. Hoagland, who knows damn well we went to the moon, because that's when he was working for Walter Cronkite. That'll be tomorrow night. The next night there is a guest so sensitive that I can't even talk to you about him right now. Assuming that it all goes through, and you know what happens when you assume. The following night, from the City University of New York, a professor of theoretical physics named Michio Kaku. You're really going to enjoy that one. And then Monday, James Van Praagh. So we've got a lot of stuff on tap coming up. A whole bunch of stuff on tap coming up. It's going to be a wild time. All right, back to David in a moment. Well, this is kind of a story that'll change your life. David Adair, back on the air again. David, how you holding up?
+Once again, I am here. My guest is David Adair. What a wild night! And I want to remind the audience once again to avoid having to answer the questions a million by email. I'm getting them already by fax. If you want a copy of this program, the number to call is 1-800-917-4278. You can begin calling now. It's going to be a five-hour program. 1-800-917-4278. It'll be a classic, no doubt about it. Tomorrow night. In fact, we've got a whole bunch of classics coming up tomorrow night. James Collier, he wrote a book called "Votescam," and now has written a second book saying we never went to the moon. Never went to the moon. He will be here to debate Richard Hoagland. That's right, Richard Hoagland, who knows damn well we went to the moon, because that's when he was working for Walter Cronkite. That'll be tomorrow night. The next night there is a guest so sensitive that I can't even talk to you about him right now. Assuming that it all goes through, and you know what happens when you assume. The following night, from the City University of New York, a professor of theoretical physics named Michio Kaku. You're really going to enjoy that one. And then Monday, James Van Praagh. So we've got a lot of stuff on tap coming up. A whole bunch of stuff on tap coming up. It's going to be a wild time. All right, back to David in a moment. Well, this is kind of a story that'll change your life. David Adair, back on the air again. David, how you holding up?
 
 [02:45:36] David Adair:  
 I'm still here. I'm on autopilot, but I'm still here.
@@ -2960,16 +2972,19 @@ There's no question about it. STS-80, the video that I have shows things going o
 Right. Steve Greer showed it to me, and I'm telling you, I couldn't believe.
 
 [03:22:10] Caller 18 (Frank):  
-I called up some friends at NASA, and I said, "Ice particles." I said, "Come on, guys, you got to come up with better lying that. That was so bad. It's not working out here.
-
-[03:22:18] David Adair:  
-Yeah, not
+I called up some friends at NASA, and I said, "Ice particles." I said, "Come on, guys, you got to come up with better lie than that. That was so bad. It's not working out here."
 
 [03:22:18] Art Bell:  
-Not on that video. It doesn't.
+Yeah, not, not on that video, it doesn't.
 
 [03:22:20] David Adair:  
-Oh, it's not ice particles. Doesn't even look anything there. No, I know. I'm never seen ice particles too. 90-degree corners.
+Oh, it's not ice particles. Doesn't even look anything near it.
+
+[03:22:23] Art Bell:  
+No, I know.
+
+[03:22:24] David Adair:  
+I've never seen ice particles do 90-degree corners.
 
 [03:22:26] Caller 18 (Frank):  
 By the way, I've got another question too. On the engine you saw, Area 51. Did you notice there was any fiber optic particles or strands or anything with fiber optics?

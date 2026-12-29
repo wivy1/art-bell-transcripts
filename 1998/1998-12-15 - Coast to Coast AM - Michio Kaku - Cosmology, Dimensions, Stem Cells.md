@@ -1064,10 +1064,10 @@ Or even the average American,
 If they want to live like the average American with two cars and access to hamburgers and refrigerators.
 
 [01:33:35] Art Bell:  
-Right.
+Right. Right.
 
 [01:33:36] Michio Kaku:  
-Right. There's not enough hamburgers. There's not enough refrigerators.
+There's not enough hamburgers. There's not enough refrigerators.
 
 [01:33:39] Art Bell:  
 And there sure as hell isn't enough oil. At present levels of use, we should run out in about 45 years.

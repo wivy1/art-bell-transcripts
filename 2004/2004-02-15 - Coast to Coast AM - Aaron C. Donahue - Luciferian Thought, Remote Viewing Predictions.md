@@ -818,13 +818,13 @@ First of all, it's very, very difficult for a psychic for anyone to see a number
 Well, if you have found a way to discern numbers in remote viewing, then you're over one of the toughest blocks in remote viewing, which is identifying where a scene event may occur in time. The time part of it has always been the toughest.
 
 [00:56:52] Aaron C. Donahue:  
-It certainly is, and that's something that I'm mastering right now.
+It certainly is, and that's something that I'm mastering right now. I'm very cl-
 
 [00:56:57] Art Bell:  
 So, all right. So, based on that, Aaron, what have you discerned, and can you give us timelines attached to these things?
 
 [00:57:07] Aaron C. Donahue:  
-Yes. If you want some predictions, I'll.
+Yes. If you want some predictions, I'll go for-
 
 [00:57:10] Art Bell:  
 I'd love it.
@@ -1046,7 +1046,7 @@ You know why it isn't? Because the Earth ecosystem is in such a bad-it's in such
 So, so we are headed for the end. I mean, complete extinction. All humans gone.
 
 [01:20:48] Aaron C. Donahue:  
-Gone. The human being is on a pathway of extinction now, and there's no way to turn around. We're not smart enough to fix this.
+Complete extinc- Yes. Gone. The human being is on a pathway of extinction now, and there's no way to turn around. We're not smart enough to fix this.
 
 [01:20:54] Art Bell:  
 If nothing changed, when would this extinction be complete?
@@ -1526,7 +1526,7 @@ Well, why don't you, Aaron?
 Because I can't stand watching our planet die, I get my energy with the Earth. I see its beauty. I've grown up with its beauty. I'm a synesthete. I'm a sensitive, and I've been feeling the Earth die as long as I can remember being aware.
 
 [02:07:04] Art Bell:  
-So you're saying you feel a duty to humanity?
+So you're saying you feel a duty to humanity, basically?
 
 [02:07:07] Aaron C. Donahue:  
 I look at our children and I love our children, and I can't allow the angelic influences to destroy their future. And I I spiritually I have eyes and I can see the influence, and I can see how man has been programmed to confuse himself. He does not know what he should know. He is spiritually ignorant. I'm spiritually ignorant, but not to that extent. I look at things not just teleologically, but deontologically. I look at, I look at both the big picture and small picture, and I combine the two. And when I look at the big picture, I see what the angel, what the angelic influence has done to the planet. Right now, we are more Christians on the planet than we've ever had ever. There are more Muslims than ever before. People are profoundly religious today, from religions to four great religions, which are all influenced by angels outside of our awareness. When a Christian says, "Jesus, come into my heart," I accept you, and you give yourself to Jesus.

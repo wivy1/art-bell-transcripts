@@ -295,13 +295,13 @@ She is wonderful. Give her a raise whenever you can. You know, like the rest of 
 She told you to say that, right?
 
 [00:34:15] Michael Lynch:  
-Yes, she actually paid me. No, no, I'm just kidding. No, she is a sweetie. She is-
+Yes, she actually paid me. No, no, I'm just kidding. No, she is a sweetie. She is a sweetie.
 
 [00:34:20] Art Bell:  
-She is.
+Yes.
 
 [00:34:21] Michael Lynch:  
-A sweetie. Yes, and so yeah, let's talk Halloween. I think that's the direction you want to go.
+And so yeah, let's talk Halloween. I think that's the direction you want to go.
 
 [00:34:28] Art Bell:  
 Oh, it is. Well, I mean, ghosts and Halloween seem to go together, right? So yeah, sure, okay. You've been investigating for a very long time-27 years. That's a long time, Doctor.
@@ -424,7 +424,13 @@ All right. So, folks, I want to have you right now. If you haven't done it alrea
 I did a series of eerie looking pictures and several things. So I sent Heather a few different ones, and that's the one she liked. So-
 
 [00:45:23] Art Bell:  
-I see. All right. Well, I like it too, by the way. And a lot of people thought it was over the top serious, but I think it's cool. All right. So these are really serious photographs. Again, go to `artbell.com`. Click on his picture. This will take you to a series of, what is it, four photographs? One, two, three.
+I see. All right. Well, I like it too, by the way. And a lot of people thought it was over the top serious, but I think it's cool. All right. So these are really serious photographs. Again,
+
+[00:45:34] Michael Lynch:  
+Yes.
+
+[00:45:34] Art Bell:  
+go to `artbell.com`. Click on his picture. This will take you to a series of, what is it, four photographs? One, two, three.
 
 [00:45:42] Michael Lynch:  
 Four or five? Yeah.

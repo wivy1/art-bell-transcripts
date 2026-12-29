@@ -575,7 +575,13 @@ Where are you located? What part of town?
 Actually, right now I'm in the Albertsons parking lot.
 
 [00:34:51] Art Bell:  
-Oh, you are. So you're. Yeah. Oh, you're mobile on a cell phone yet, huh?
+Oh, you are. So you're mo-
+
+[00:34:53] Caller 7 (Roger):  
+Yeah.
+
+[00:34:53] Art Bell:  
+Oh, you're mobile on a cell phone yet, huh?
 
 [00:34:55] Caller 7 (Roger):  
 Yes, I am.
@@ -1526,7 +1532,13 @@ Yeah.
 Okay. Come on, spit it out. The Baltimore Ravens.
 
 [01:39:59] Sean David Morton:  
-Here's why it's the Baltimore Ravens' fault. Everybody, most people all know this. That when the AFC wins the Super Bowl in January or February, wherever it's going to be now, that the economy pretty much stinks for the whole rest of the year. And there's, I think, out of the 30, gosh, what number Super Bowl now? 37 Super Bowl. No, it's not. Can't be that many. 30. I don't even know how many it is. I thought it was the 35 or something. I should know much. AFC wins the Super Bowl. You always have some sort of crash, and I think that's happened out of, with the exception maybe two years, that when and when the NFC wins the Super Bowl, you have a upward an upward trend. It's kind of an urban legend, but it's a it's an old myth. Especially when you have the Baltimore Ravens being an expansion team winning the Super Bowl, that's probably the worst of the worst scenario.
+Here's why it's the Baltimore Ravens' fault. Everybody, most people all know this. That when the AFC wins the Super Bowl in January or February, wherever it's going to be now, that the economy pretty much stinks for the whole rest of the year. And there's, I think, out of the 30, gosh, what number Super Bowl now? 37?
+
+[01:40:18] Art Bell:  
+Hmm.
+
+[01:40:18] Sean David Morton:  
+Super Bowl. No, it's not. Can't be that many. 30. I don't even know how many it is. I thought it was the 35 or something. I should know much. AFC wins the Super Bowl. You always have some sort of crash, and I think that's happened out of, with the exception maybe two years, that when and when the NFC wins the Super Bowl, you have a upward an upward trend. It's kind of an urban legend, but it's a it's an old myth. Especially when you have the Baltimore Ravens being an expansion team winning the Super Bowl, that's probably the worst of the worst scenario.
 
 [01:40:46] Art Bell:  
 Well, you did predict a stock market crash for the fall, and I guess you didn't think the crash would be quite as literal as it has been. My God, it's been awful.

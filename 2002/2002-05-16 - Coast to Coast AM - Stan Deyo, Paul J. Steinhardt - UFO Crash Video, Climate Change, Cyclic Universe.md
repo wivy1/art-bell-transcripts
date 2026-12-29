@@ -1067,10 +1067,10 @@ I understand, but given the opportunity, would that be of interest to you, or wo
 That's a difficult question.
 
 [01:25:47] Art Bell:  
-I know.
+I know. I know.
 
 [01:25:48] Paul J. Steinhardt:  
-I know. I mean, at the present time, when we're at peace, it's very easy for me to say that I would decline. Would there be circum- But on the other hand, I can understand the circumstances under which they were developed, when one felt that our civilization was being threatened by an evil enemy, and so it all. I suppose it would depend upon the circumstances.
+I mean, at the present time, when we're at peace, it's very easy for me to say that I would decline. Would there be circum- But on the other hand, I can understand the circumstances under which they were developed, when one felt that our civilization was being threatened by an evil enemy, and so it all. I suppose it would depend upon the circumstances.
 
 [01:26:13] Art Bell:  
 Interesting answer, Professor. Hold on. We'll take a break here at the top of the hour, and be right back. From the high desert in the middle of the night, like a freight train in the night. This is Coast to Coast AM.

@@ -1700,10 +1700,16 @@ Yes.
 They turn on the firewall by default. They actually had it in earlier versions, but Microsoft's firewall isn't resilient like others out there. The one that I personally like that I use is ZoneAlarm.
 
 [01:59:26] Art Bell:  
-ZoneAlarm,
+ZoneAlarm, okay.
 
 [01:59:27] Kevin Mitnick:  
-Okay. And you can get it for free at `zonelabs.com`. Right. And what I like, and this is the difference with Microsoft, let's say you get infected with spyware, like one of those you know evil keystroke loggers.
+And you can get it for free at `zonelabs.com`.
+
+[01:59:30] Art Bell:  
+Right.
+
+[01:59:30] Kevin Mitnick:  
+And what I like, and this is the difference with Microsoft, let's say you get infected with spyware, like one of those you know evil keystroke loggers.
 
 [01:59:39] Art Bell:  
 Yes.
@@ -2492,7 +2498,13 @@ Let's say you're VPN'd into Premiere.
 What I actually said was I was using a different protocol than B, not B.
 
 [02:31:43] Kevin Mitnick:  
-Right, but I mean, okay, we could guess with the other. It's the same, probably. So anyway, not the same as B, but the same idea. I don't think it's Bluetooth. Right. So
+Right, but I mean, okay, we could guess with the other. It's the same, probably. So anyway, not the same as B, but the same idea.
+
+[02:31:54] Art Bell:  
+Hmm.
+
+[02:31:54] Kevin Mitnick:  
+I don't think it's Bluetooth. Right. So-
 
 [02:31:57] Art Bell:  
 I'm not saying.

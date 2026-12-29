@@ -674,7 +674,7 @@ Well, no, I know you. You did. You talked a great deal, Ed, about babies, for ex
 Correct.
 
 [01:28:13] Art Bell:  
-Correct. And you can nail the kill shot down how well now, Ed?
+And you can nail the kill shot down how well now, Ed?
 
 [01:28:18] Edward A. Dames:  
 We're still researching time. We've got geofix. The bugs worked out at geofix, and now we want to see if the analytical methods that we use to say to predict that we tested in the wagering field, if we can use those now and tweak them like a fine formula to pin time down, we're going to start with a month and then see if we can get it closer. But it would be nice to get the events down to a month. So, in other words, remote viewing events that we can foresee out there, but we can't. We don't have that parallax view, and I'm not referring back to the confirmation of an event itself, which I'll hark back to momentarily. I'm referring to the distance in time now. We don't we can't adjudge that at the moment, but we think we've got a foot in the door now analytically, and we may be able to get things down just in the nick of time.
@@ -1597,11 +1597,17 @@ West of the Rockies, your turn with Major Ed Dames. Hi.
 [02:35:47] Caller 25 (Stephen):  
 Hi, Art. Hi, Ed. This is Stephen from Mesa, Arizona. My question for Ed is why hasn't he accepted the $1 million challenge put forth by James Randi?
 
+[02:35:59] Art Bell:  
+Mm-hmm.
+
 [02:35:59] Edward A. Dames:  
 Art can answer that. It's loaded.
 
-[02:36:03] Art Bell:  
-Say what? Actually, Art is not going to answer it. You go ahead and answer it yourself, Ed.
+[02:36:04] Caller 25 (Stephen):  
+Say what?
+
+[02:36:06] Art Bell:  
+Actually, Art is not going to answer it. You go ahead and answer it yourself, Ed.
 
 [02:36:10] Edward A. Dames:  
 The less than amazing Randi has loaded that question. It's - he biases it. No matter what you do, you lose. That's why, and we know that for sure. And why we can make $1 million in Las Vegas a whole lot easier and have more fun.

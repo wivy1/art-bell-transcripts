@@ -140,7 +140,19 @@ The island sank, and the whole thing sank. Probably what we think, it really hap
 What in your own mind is the very next most important thing that you could do to collect some kind of sample from the megalithic structure area?
 
 [00:15:21] Paulina Zelitsky (recording):  
-I wouldn't be able to do any serious work without a robot that is working on ocean floor because I need stability in order to be able to make an opening in a massive megalithic structure. Okay, and we need to make an opening in order to enter. Also, National Geographic were interested in investigating this site with submersibles.
+I wouldn't be able to do any serious work without a robot that is working on ocean floor
+
+[00:15:29] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:15:30] Paulina Zelitsky (recording):  
+Because I need stability
+
+[00:15:32] Linda Moulton Howe (recording):  
+Mm-hmm.
+
+[00:15:32] Paulina Zelitsky (recording):  
+In order to be able to make an opening in a massive megalithic structure. Okay, and we need to make an opening in order to enter. Also, National Geographic were interested in investigating this site with submersibles.
 
 [00:15:54] Linda Moulton Howe (recording):  
 Right.
@@ -545,10 +557,16 @@ Right,
 The key thing that we need to focus on is getting ready to adapt to it, rather than arguing about is it happening, is it not happening.
 
 [01:19:43] Art Bell:  
-Boy, do I agree with that!
+Boy, do I agree with that! That's exactly what I've been saying.
 
 [01:19:45] Douglas Mulhall:  
-Yeah, you know, like not oh, how can we prevent it? Yeah, we don't we don't know how to prevent it yet, and our models are a long way off from doing that. Although you know there are a lot of environmental scientists who would argue that there are certain things such as CO2 reductions that could be done, but there are also a lot of factors that mitigate against that, which I can explain later. So there's this very small group of scientists. There are some at Environment Canada, oddly enough, who work with the Intergovernmental Panel on Climate Change.
+Yeah, you know, like not oh, how can we prevent it?
+
+[01:19:48] Art Bell:  
+Yeah.
+
+[01:19:49] Douglas Mulhall:  
+We don't we don't know how to prevent it yet, and our models are a long way off from doing that. Although you know there are a lot of environmental scientists who would argue that there are certain things such as CO2 reductions that could be done, but there are also a lot of factors that mitigate against that, which I can explain later. So there's this very small group of scientists. There are some at Environment Canada, oddly enough, who work with the Intergovernmental Panel on Climate Change.
 
 [01:20:14] Art Bell:  
 Are you in Canada? I forgot to ask.
@@ -1010,7 +1028,19 @@ It's called Our Molecular Future.
 And How Nanotechnology, Robotics, Genetics, and Artificial Intelligence Will Transform Our World.
 
 [02:17:51] Douglas Mulhall:  
-That's correct, and we have the website by the same name, which is `www.ourmolecularfuture.com`. Okay, and on the website there is a links page that gives people a link to a lot of these areas. Some of the areas because there are so many, there are thousands and thousands and thousands of websites on this. So we have tried to pick ones that will give people a proper guide. And also in the book itself, rather than referring to a bunch of obscure scientific papers that no one can really understand, what I did was I went another step and went to science magazines such as the New Scientist or the Science Division of the New York Times and referred to those websites so that people can refer from the book through to websites that they can actually understand. And we spent a lot of time on that. We did more than 700 endnotes, so that for every chapter you can go and look and check a lot of these web pages to educate yourself instead of just having to, you know, go to a bunch of scientific papers that most people wouldn't understand.
+That's correct.
+
+[02:17:52] Art Bell:  
+Mm-hmm.
+
+[02:17:52] Douglas Mulhall:  
+And we have the website by the same name, which is `www.ourmolecularfuture.com`.
+
+[02:17:59] Art Bell:  
+Okay.
+
+[02:18:00] Douglas Mulhall:  
+And on the website there is a links page that gives people a link to a lot of these areas. Some of the areas because there are so many, there are thousands and thousands and thousands of websites on this. So we have tried to pick ones that will give people a proper guide. And also in the book itself, rather than referring to a bunch of obscure scientific papers that no one can really understand, what I did was I went another step and went to science magazines such as the New Scientist or the Science Division of the New York Times and referred to those websites so that people can refer from the book through to websites that they can actually understand. And we spent a lot of time on that. We did more than 700 endnotes, so that for every chapter you can go and look and check a lot of these web pages to educate yourself instead of just having to, you know, go to a bunch of scientific papers that most people wouldn't understand.
 
 [02:18:57] Art Bell:  
 Douglas, I'm gonna lay a hot potato in your lap and see how you handle it. All right.
@@ -1061,7 +1091,13 @@ Absolutely correct, and that's precisely why organizations such as the Foresight
 Is it not possible that Isaac's law simply might not be operable? In other words, once you get an intelligent machine, the machine might decide that it is in the best interest of the machine or the planet that we do not proceed as we wish to, but rather must proceed as the machine wishes us to, and that that would be to our best benefit. Now we might not agree with that at the time, and it might seem like it's breaking the law.
 
 [02:24:54] Douglas Mulhall:  
-Yeah, and also if you imbue the machine, quite right. If you imbue the machine with those values, the first thing it might do is look at us and ask, "Well, if I was given these values by this human species, why do they keep contravening those rules?"
+Yeah, and also if you imbue the machine, quite right. If you imbue the machine with those values,
+
+[02:25:01] Art Bell:  
+Yes.
+
+[02:25:01] Douglas Mulhall:  
+The first thing it might do is look at us and ask, "Well, if I was given these values by this human species, why do they keep contravening those rules?"
 
 [02:25:11] Art Bell:  
 Yes,
@@ -1094,7 +1130,13 @@ Yeah, he did. And so, when do you expect that to change?
 I don't think that's going to change. I think that what you have to do is to be able to develop defenses against that to contain it.
 
 [02:27:20] Art Bell:  
-All right. I want to get to some calls. We've got a lot of people waiting. West of the Rockies, you're on the air with Douglas Mulhall. Hello. Hello. Hello. Yes, you're on the air, sir.
+Mm-hmm. All right. I want to get to some calls. We've got a lot of people waiting. West of the Rockies, you're on the air with Douglas Mulhall. Hello. Hello?
+
+[02:27:28] Caller 1:  
+Hello?
+
+[02:27:28] Art Bell:  
+Yes, you're on the air, sir.
 
 [02:27:30] Caller 1:  
 Thank you, Art. I would like to ask Douglas if he thinks that nanotechnology would help probe the surface of Mars without risking the lives of astronauts and cosmonauts to actually physically go up there.

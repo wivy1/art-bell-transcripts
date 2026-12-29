@@ -1625,7 +1625,13 @@ That's right.
 And so I'm looking at this and I'm and these guys from ASU were on here saying there's nothing peculiar and I you know and I contacted Noel Gorelick in private chat one night and I said hey man you know what are these blocks on here? And he's telling me, oh, so you found the secret, huh?
 
 [00:59:20] Art Bell:  
-Huh? Oh, so you found the secret?
+Huh?
+
+[00:59:20] Keith Laney:  
+Yeah.
+
+[00:59:20] Art Bell:  
+Oh, so you found the secret?
 
 [00:59:22] Keith Laney:  
 Yeah, you found the secret. Well, you know, okay. And they were looking for some type of way to take them off, and asked me about my MOC processing software.
@@ -2765,16 +2771,16 @@ You're asking me.
 Yeah.
 
 [01:50:00] Art Bell:  
-Yeah. I mean, unless a bunch of people skate on it, and then it's hard to see. Okay.
+Yeah. I mean, unless a bunch of people skate on it, and then it's hard to see.
 
 [01:50:03] Richard C. Hoagland:  
-But I mean, if it's frozen,
+Okay, but I mean, if it's frozen in that pristine form, clear,
 
 [01:50:05] Art Bell:  
-Yeah, yeah, yeah, it's clear.
+Yeah, yeah, yeah, it's clear. Right. That's right. It's clear.
 
 [01:50:07] Richard C. Hoagland:  
-That's right. It's clear. So there are conditions under which you can get enormous transparency. In fact, the U.S. Navy has a great deal of data from the Arctic, you know, from submarines underneath the polar ice cap.
+So there, there are conditions under which you can get enormous transparency. In fact, the U.S. Navy has a great deal of data from the Arctic, you know, from submarines underneath the polar ice cap.
 
 [01:50:19] Art Bell:  
 Sure.
@@ -3149,7 +3155,13 @@ Yeah.
 In fact, it's not. In fact, if you look at that profile, it swings up and down, exceeding 3,000 feet, and there isn't a trace of this on the surface.
 
 [02:11:28] Art Bell:  
-Of evidence of this. It looks flat. Yep.
+Of evidence of it, right.
+
+[02:11:29] Richard C. Hoagland:  
+It looks flat.
+
+[02:11:30] Art Bell:  
+Yep.
 
 [02:11:30] Richard C. Hoagland:  
 That means it's got to be dust of some depth overlying something else of some depth.

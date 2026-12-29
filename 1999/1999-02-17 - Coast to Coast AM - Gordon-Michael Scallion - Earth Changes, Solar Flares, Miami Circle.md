@@ -770,6 +770,9 @@ Sure.
 [01:22:26] Gordon-Michael Scallion:  
 I can remember going out there rebuilding carburetors and tuning it up.
 
+[01:22:28] Art Bell:  
+Yep.
+
 [01:22:29] Art Bell:  
 Try it now.
 
@@ -897,10 +900,13 @@ Yet what I was clearly seeing was not that at all. I was seeing the things that 
 What you are-
 
 [01:31:33] Gordon-Michael Scallion:  
-The good news is that I do not see the site tampered with.
+The good news is that I do not see the site
 
 [01:31:36] Art Bell:  
 Then I hope you're right.
+
+[01:31:37] Gordon-Michael Scallion:  
+tampered with.
 
 [01:31:38] Art Bell:  
 I hope you're right. I really hope you're right. And the late news is you might be right. They're getting prepared to exercise eminent domain to save it. It's been the most remarkable story, and we've been on it every single day. Now, Egypt, the pyramids, the 31st of December at midnight, they're going to put the gold capstone back on the Great Pyramid. That should be a rather interesting moment, I would think.
@@ -1248,7 +1254,7 @@ Oh.
 Most of Cuba, as these plates move and shift, they may shift again. You know, it's like having a bunch of marbles and you put them on a bowl of Jell-O and you kind of shake the bowl. These marbles are going to move around for a while, and the Jell-O is going to move around. And I fully suspect that when these shifts occur, we're going to see landmasses that are going to come up and then go back down. Others will simply come up and stay. But it'll all shift around.
 
 [02:01:46] Art Bell:  
-All right, very, very quickly, ma'am, because we don't have a lot of time. You mentioned-
+All right, very, very quickly, ma'am, because we don't have a lot of time. You mentioned the-
 
 [02:01:49] Caller 3 (Joan):  
 I don't understand what is going to cause this. I see the topography of the lower United States changed by terrific winds and the debris and the earth. The terrain is actually moved by these winds, and the weight of the accumulation of debris starts the tipping and breaking up of the plates. Is that what you saw?

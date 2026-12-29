@@ -882,7 +882,13 @@ Now, Bruce Friedrich, as vegetarian campaign coordinator and general spokesperso
 I'm doing great, Art. Thanks so much for inviting me to be on. It's absolutely my pleasure.
 
 [00:55:51] Art Bell:  
-This quote, Alice Walker's quote: "The animals of the world were not made for humans any more than black people were made for white, or women created for men."
+This quote, Alice Walker's quote:
+
+[00:55:57] Bruce Friedrich:  
+Mm-hmm.
+
+[00:55:58] Art Bell:  
+"The animals of the world were not made for humans any more than black people were made for white, or women created for men."
 
 [00:56:06] Bruce Friedrich:  
 Yeah, basically she's summarizing the concept of speciesism, and what speciesism says is that if the factor you're determining is pain, in other words, somebody's right to be free from pain or free from exploitation at the hands of others, the only relevant factor is that being's capacity to feel pain.
@@ -966,7 +972,7 @@ I agree with it.
 And all of us should be working toward, we feel, a more compassionate and a more just society where no one is eating another being, or experimenting on, or holding in captivity to use for you know human amusement as things like circuses.
 
 [01:00:45] Art Bell:  
-Like a circus. What about domestic pets?
+Oh, like a circus. What about- what about domestic pets?
 
 [01:00:52] Bruce Friedrich:  
 Well, that goes. Then you sort of have to ask yourself: Is this in the best interest of the animal? I think that you know, going back to our analogy about marriage, is it in the best interest of both of the partners?

@@ -496,7 +496,7 @@ Yeah, I'd rather not give that one out. I think it's a 900 number, isn't it?
 Oh yeah, it is.
 
 [00:48:25] Art Bell:  
-Yeah. No, let's not give that one out. We'll let let him give that out.
+Yeah. No, let's not give that one out. We'll let him give that out.
 
 [00:48:28] Caller 9 (Wayne):  
 Okay. And I was going to ask you about you know these big satellite dishes up on top of the hills, you see.
@@ -2696,10 +2696,10 @@ Yeah, I do.
 And about Bob Dole?
 
 [02:47:50] Art Bell:  
-Yes, sir. Yeah,
+Yes, sir.
 
-[02:47:50] Caller 44 (Carl):  
-I can concur with what you're saying about him. He's- seems like he's an opportunist.
+[02:47:51] Caller 44 (Carl):  
+Yeah, I can concur with what you're saying about him. He's- seems like he's an opportunist.
 
 [02:47:56] Art Bell:  
 See, everybody's saying that. I mean, everybody's calling up saying this and that about Bob Dole, except for one man who said he's better equipped to be president. In other words, so many in this audience seem to agree with that position, and yet the great, all the great surveys are showing that Bob Dole is just way out in front. I mean, nobody's even close.
