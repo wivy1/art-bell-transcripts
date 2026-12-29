@@ -194,7 +194,13 @@ All right. Well, so there it is. The end of Mir, I guess, unless there's some sp
 Right. We're waiting, as I said. U.S. Space Command will issue a complete analysis very shortly. But it looks, Art, to the best of I think the world right now. Nothing unusual happened. It was probably the biggest and brightest light show that many people have ever seen in their life.
 
 [00:18:31] Art Bell:  
-Do you feel nostalgic now? Yeah, I really feel sorry that it's gone.
+Do you, do you feel nostalgic now?
+
+[00:18:34] Steve Kates:  
+Yeah, I really do.
+
+[00:18:34] Art Bell:  
+Sorry, sorry that it's gone?
 
 [00:18:36] Steve Kates:  
 I feel sorry. I mean, a lot of people were knocking the space station, but you know, we learned a lot over the course of the 15 years from the space station, and though pieces in the ocean, of course, meaning Mir. Obviously, I think there's a whole new frontier ahead.
@@ -1624,14 +1630,29 @@ By all means.
 [02:30:50] Richard C. Hoagland:  
 And explain why he thinks this program could be a landmark.
 
-[02:30:56] Art Bell:  
-All right, Ron. Ron. Hello.
+[02:30:53] Art Bell:  
+All right.
 
-[02:30:58] Eugene Mallove:  
+[02:30:54] Richard C. Hoagland:  
+Ron?
+
+[02:30:56] Art Bell:  
+Ron?
+
+[02:30:57] Ron Nicks:  
+Hello.
+
+[02:30:57] Art Bell:  
 Hi, Ron.
 
 [02:30:58] Ron Nicks:  
-Hello. How are you? It's been a while. How you doing? Yes, well, I'm fine. I left my home over the hump from Pahrump and came to Mexico for a while.
+Hello. How are you?
+
+[02:30:59] Art Bell:  
+It's been a while. How you doing?
+
+[02:31:00] Ron Nicks:  
+Yes, well, I'm fine. I left my home over the hump from Pahrump and came to Mexico for a while.
 
 [02:31:07] Art Bell:  
 Probably cold down there, huh?

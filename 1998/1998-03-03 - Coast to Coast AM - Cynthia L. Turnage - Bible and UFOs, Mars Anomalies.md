@@ -668,10 +668,10 @@ Right. And plus, on the moon, I found evidence of nuclear war. There is craters.
 Why would anybody have a war on the moon?
 
 [00:32:12] Cynthia L. Turnage:  
-Well, it all-it's
+Well, it all goes back to-
 
 [00:32:13] Art Bell:  
-Just sort of a-it's a-it's a pitted, even without nuclear detonations. It's a pitted, airless.
+I mean, it's just sort of a-it's a-it's a pitted, even without nuclear detonations. It's a pitted, airless rock.
 
 [00:32:20] Cynthia L. Turnage:  
 Oh, no, it's not airless. Let me correct that. When
@@ -1733,7 +1733,7 @@ Okay, that's the only one available right now.
 Through that, the other ones have to come through the bookstore.
 
 [01:27:17] Art Bell:  
-Okay, are they generally available, Cynthia, in bookstores?
+Okay, are they generally available, Cynthia, in bookstores across America?
 
 [01:27:20] Cynthia L. Turnage:  
 Yeah, you can just go in and tell the title of the book or my name, and they can look it up on the computer and order them that way.
@@ -1925,10 +1925,10 @@ Hi, this is Jamie. I'm calling from Santa Monica, California.
 Hi, Jamie.
 
 [01:36:38] Caller 14 (Jamie):  
-And I'm reading this book by a guy by the name of Laurence Gardner. It's titled Bloodline of the Holy Grail, and what it does is it talks basically about the possibility of Christ having been married and having children and everything. And I was wondering if the possibility of if what she's saying about them being extraterrestrials and everything, what would that make Christ's direct heirs?
+And I'm reading this book by a guy by the name of Laurence Gardner. It's titled Bloodline of the Holy Grail, and what it does is it talks basically about the possibility of Christ having been married and having children and everything. And I was wondering if the possibility of if what she's saying about them being extraterrestrials and everything, what would that make Christ's direct heirs? Do you understand?
 
 [01:37:08] Cynthia L. Turnage:  
-His children. They would be hybrids and they would be his children. I don't know anything about that book you're talking about, but I mean, all I what I have done is I have taken the Bible and what's in that, and I've analyzed it, dissected it, and shown what I think about it. And the other texts that I have consulted are basically texts that will tie into the Bible, like Nebuchadnezzar to Marduk ties in, and Daniel to Sin ties in with Psalm 82, which talks about the military coup when the God of the Old Testament went back to heaven. And this wasn't the first time there was a military coup. The Mesopotamian texts talk about Anu seizing power from a king called Alalu. So this is, you know, not the first time that's happened.
+His children. They would be, they would be hybrids and they would be his children. I don't know anything about that book you're talking about, but I mean, all I what I have done is I have taken the Bible and what's in that, and I've analyzed it, dissected it, and shown what I think about it. And the other texts that I have consulted are basically texts that will tie into the Bible, like Nebuchadnezzar to Marduk ties in, and Daniel to Sin ties in with Psalm 82, which talks about the military coup when the God of the Old Testament went back to heaven. And this wasn't the first time there was a military coup. The Mesopotamian texts talk about Anu seizing power from a king called Alalu. So this is, you know, not the first time that's happened.
 
 [01:37:58] Caller 14 (Jamie):  
 Okay, so it wouldn't be. I was just curious because this directs his lineage all the way down now to the British nobility, as far as the Queen of England and everything. So it wouldn't make. Do you think it would make them any more, maybe potent hybrids, like more more of important.
@@ -2582,10 +2582,10 @@ My question is, Cynthia, what do you know about Melchizedek? And what part did h
 I know exactly what you're talking about. He was a especially created being. It says he had no father, no mother, had no genealogy. He was some kind of hybrid, or some type of just specially created being, probably created in a laboratory, and he exists forever. He could even have been you know a robot. But I'm glad you brought him up because it shows that somebody back there with high technology was creating, you know, something that was not in the normal plan of humans and whatever. I'm sorry, I'm getting so sleepy. I can barely keep going.
 
 [02:07:13] Art Bell:  
-Well, you only have 12 minutes to go.
+Well, you only, you only have 12 minutes to go, actually.
 
 [02:07:15] Cynthia L. Turnage:  
-Let me give out my number again to order my books.
+Let me, let me give out my number again to order my books before I pass out.
 
 [02:07:18] Art Bell:  
 Yeah, go right ahead. All right.
