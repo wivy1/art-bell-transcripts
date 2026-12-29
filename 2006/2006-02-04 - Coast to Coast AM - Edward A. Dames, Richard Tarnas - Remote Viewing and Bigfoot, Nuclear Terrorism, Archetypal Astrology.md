@@ -260,10 +260,10 @@ There's two problems. One is you have devices that are already fabricated, and t
 We all know they're fabricated. They've been fabricated for years. They've existed for years, and we know the Soviet, old Soviet Union, now Russia and elsewhere is it's leaky, and there's probably going to be some sold. I want to know if they have been, Ed.
 
 [00:17:25] Edward A. Dames:  
-I can't talk about it, Art. I really cannot, cannot talk about that.
+I can't talk about it, Art. I really cannot, cannot talk about that. And -
 
-[00:17:30] Art Bell:  
-And why the hell not?
+[00:17:31] Art Bell:  
+Why the hell not?
 
 [00:17:34] Edward A. Dames:  
 Because it tips our hand, you know. If we're close.
@@ -1304,10 +1304,10 @@ I don't know.
 And but unlike the shamans of other cultures-you had at your command, so to speak, millions of people to magnify the effect of your you know thoughts and intentions.
 
 [01:42:59] Art Bell:  
-Yeah.
+Yes.
 
 [01:43:00] Richard Tarnas:  
-It was. I think probably you rightly recognized that it was larger than you knew how to handle. Did you ever have any, you know, tribal shaman on the show to discuss this particular program?
+And it was, I think probably you rightly recognized that it was larger than you knew how to handle. Did you ever have any, you know, tribal shaman on the show to discuss this particular program?
 
 [01:43:16] Art Bell:  
 Not - I've had them on certainly, but not to discuss this particular topic. No.

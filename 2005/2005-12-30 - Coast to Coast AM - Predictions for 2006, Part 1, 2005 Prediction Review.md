@@ -46,7 +46,13 @@ First caller this year.
 All right, all right. Listen. Oh, I see. Car industry.
 
 [00:12:36] Caller 1 (Bud):  
-Right. I believe was going to have a rough time, and I'd kind of like to stick with that prediction, but make it more worse this year.
+Right.
+
+[00:12:36] Art Bell:  
+Depression.
+
+[00:12:36] Caller 1 (Bud):  
+I believe it was going to have a rough time, and I'd kind of like to stick with that prediction, but make it more worse this year.
 
 [00:12:44] Art Bell:  
 More worse?
@@ -1846,10 +1852,16 @@ Yeah. That hasn't happened in a long time, but yeah.
 You know the fact that you've been right six times in a row.
 
 [01:21:43] Caller 33 (Keith):  
-Yeah, scares me. Yeah. And I think I know who it is. I'm not going to say it.
+Yeah, scares me. Yeah. And I think I know who it is. I'm not going to say it, but-
 
 [01:21:47] Art Bell:  
-No, no, no, no, no, no! Don't do that.
+No, oh no, no, no,
+
+[01:21:48] Caller 33 (Keith):  
+Yeah.
+
+[01:21:48] Art Bell:  
+no, no! Don't do that.
 
 [01:21:49] Caller 33 (Keith):  
 Yeah, I know.

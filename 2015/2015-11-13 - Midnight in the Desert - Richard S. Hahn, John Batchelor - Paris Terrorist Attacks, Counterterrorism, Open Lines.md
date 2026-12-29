@@ -398,7 +398,13 @@ Look at the political class, ours.
 I know.
 
 [00:43:35] John Batchelor:  
-They're they're. I've watched four Republican debates and one sort of Democratic debate. Me too. It doesn't come up. It didn't come up. It it's not there.
+They're they're. I've watched four Republican debates and one sort of Democratic debate.
+
+[00:43:41] Art Bell:  
+Me too.
+
+[00:43:41] John Batchelor:  
+It doesn't come up. It didn't come up. It it's not there.
 
 [00:43:46] Art Bell:  
 All right, let's examine just for grins what's going on in Syria right now. I love doing this because it is such a mix of near end of the world stuff. You've got Assad, right? Then you've got the rebels trying to take out Assad. You've got Syria operating in another big hunk of the country. I mean ISIS operating in another part of Syria. We're going after them, so we've got planes in the air bombing. The Russians have planes in the air bombing. They're mostly going after the rebels instead of ISIS. Maybe after the downing of their planes, some other stuff. They'll join us. Who knows? You've got Russians in America at wingtip to wingtip, and I see it as you know the beginning of the end of it all. It could be.

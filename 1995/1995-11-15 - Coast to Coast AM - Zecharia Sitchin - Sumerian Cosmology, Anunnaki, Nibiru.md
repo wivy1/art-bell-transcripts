@@ -59,7 +59,17 @@ Yes, we can. There is a comet that has been discovered by two amateur astronomer
 [00:06:05] Zecharia Sitchin:  
 Probably, but let me explain why. The orbit of Nibiru, as the Sumerians called it, that other planet, which is given by them mathematically as 3,600 years, because these orbits shift. You know, even Halley's comet, which has a short period orbit of some 75 years, is sometimes 75, sometimes 77, because as the celestial bodies travel in our solar system and are affected by other planets, the orbital period changes slightly. So 3,600 is a mathematical number that can shift a little either way. It has a retrograde orbit. Now all the members, mostly, virtually all the members of our solar system, in due to the way they were created, orbiting from some kind of nuclear or nebular cloud around the sun and then coalescing, orbit in what we call a counterclockwise direction.
 
-Nibiru orbits in a clockwise and thus it's called retrograde direction. Right. And thus the collision because when one planet, the older olden one, orbited one way. Nibiru came in another way. There was a collision. So first of all, this is a retrograde orbit.
+[00:07:19] Art Bell:  
+Mm-hmm.
+
+[00:07:19] Zecharia Sitchin:  
+Nibiru orbits in a clockwise and thus it's called retrograde direction.
+
+[00:07:26] Art Bell:  
+Right.
+
+[00:07:26] Zecharia Sitchin:  
+And thus the collision because when one planet, the older olden one, orbited one way. Nibiru came in another way. There was a collision. So first of all, this is a retrograde orbit.
 
 Second, according to the biblical prophecies, and I deal with them especially in my book Genesis Revisited, which you so kindly mentioned, it will appear, or at least according to expectations in biblical times, it would appear when it does return in the constellation of Sagittarius,
 

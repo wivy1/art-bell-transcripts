@@ -293,10 +293,10 @@ Yes, because when he died, I mean, it devastated me, and I wanted to find a way 
 Well, I can understand. I really can understand that. And so that drove you ultimately to a PhD in physics, huh?
 
 [00:50:20] Ronald Mallett:  
-Well, yeah, not quite so quickly as it sounds.
+Well, yeah, not quite so quickly as it sounds. No.
 
 [00:50:25] Art Bell:  
-No, of course.
+Of course.
 
 [00:50:27] Ronald Mallett:  
 Excuse me. No, because well, one of the things is that, and I mentioned this. I've written a book recently called Time Traveler that has just come out, and one of the things I do in that book is to actually tell the details of the story. The book is actually an autobiography as well as a pop science book to try to explain to people exactly what we understand about time travel, and the road was complicated and not quite that straight. I mean, one of the things is that I didn't have anyone to guide me. And when I had this notion of building a time machine, I was astute enough, even as a child, to realize that since people saw me in a rather depressed state, that I better keep this notion of building a time machine a secret because they might seriously wonder what was happening to me.
@@ -387,7 +387,7 @@ Exactly. Now suppose that the rubber sheet that's there. Suppose it's transparen
 Right, right.
 
 [01:05:21] Ronald Mallett:  
-So all you can see now is the bowling ball and the marble. So what would you think then, when you have the marble there as it's rolling towards the bowling ball? You would think that somehow the bowling ball is pulling on the marble because you can't see the rubber sheet anymore.
+So all you can see now is the bowling ball and the marble. So what would you think then, when you have the marble there as it's rolling towards the bowling ball? You would think that somehow the bowling ball is pulling on the marble because you can't see the rubber sheet anymore, right?
 
 [01:05:35] Art Bell:  
 You certainly would, yes.
@@ -396,10 +396,16 @@ You certainly would, yes.
 Exactly. Well, that is the basis of Einstein's great discovery about gravity. What he said is that the sun is curving the empty space around it.
 
 [01:05:48] Art Bell:  
-I just got it.
+Ah, ah, ah, ah. I just got it.
 
 [01:05:49] Ronald Mallett:  
-Okay, and the earth is just simply like that marble that is moving around the curvature that's created, and it looks to us like it's a pull of the sun on the earth, but it isn't. It's actually the sun bending the empty space around it, and the earth is just moving in that bent space.
+Okay?
+
+[01:05:50] Art Bell:  
+Yes.
+
+[01:05:50] Ronald Mallett:  
+And the earth is just simply like that marble that is moving around the curvature that's created, and it looks to us like it's a pull of the sun on the earth, but it isn't. It's actually the sun bending the empty space around it, and the earth is just moving in that bent space.
 
 [01:06:10] Art Bell:  
 Got it. You're actually the first person who's been able to explain that to me in a way I can understand. I'm sure a lot of the audience just got it as well, huh?
@@ -600,7 +606,13 @@ That's right.
 Okay, one-way ticket. So that in itself would create a very, very difficult decision, Professor. Let's say that you built the machine that you have pictured here, that you actually managed to build it. How much hesitation would you have in going in and taking a you know taking a shot?
 
 [01:31:28] Ronald Mallett:  
-None. None. Excuse me.
+None. I mean-
+
+[01:31:29] Art Bell:  
+None?
+
+[01:31:30] Ronald Mallett:  
+None. Excuse me.
 
 [01:31:32] Art Bell:  
 That's quite all right.

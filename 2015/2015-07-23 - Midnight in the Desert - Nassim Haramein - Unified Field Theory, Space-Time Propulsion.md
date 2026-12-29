@@ -750,7 +750,13 @@ Yeah, it not only is it instantaneous, it seems like the communication is even, 
 Okay,
 
 [01:29:40] Nassim Haramein:  
-And so these eggs are actually which are random generators that are all around the world network that are supposed to be you know spitting out random numbers. All of a sudden, when we have very significant global events that range from global meditations, by the way, to very dramatic events like 9/11. These generators start acting weird. They start to output coherent data, coherent spikes, and like you were mentioning, the spike starts to move towards higher levels of coherency prior even to the event occurring. And so,
+And so these eggs are actually which are random generators that are all around the world network that are supposed to be you know spitting out random numbers. All of a sudden, when we have very significant global events that range from global meditations, by the way, to very dramatic events like 9/11. These generators start acting weird.
+
+[01:30:10] Art Bell:  
+That's right.
+
+[01:30:10] Nassim Haramein:  
+They start to output coherent data, coherent spikes, and like you were mentioning, the spike starts to move towards higher levels of coherency prior even to the event occurring. And so,
 
 [01:30:29] Art Bell:  
 Some kind of rift in spacetime. It's really weird. Yeah. All right, here comes a big one. I lay this-
@@ -914,7 +920,13 @@ That pulled the craft into whatever direction, and it went faster depending on h
 So, in other words, exactly what was described.
 
 [01:45:54] Caller 2:  
-Exactly, it was at JPL laboratory. I had to be cleared and all that. Never had to sign anything. I was one of those. I had one of those type jobs, like you know, you have a janitor. They're always there. They're always doing something, but you're never quite sure who they're with.
+Exactly, it was at JPL laboratory. I had to be cleared and all that. Never had to sign anything. I was one of those. I had one of those type jobs, like you know, you have a janitor. They're always there. They're always doing something,
+
+[01:46:06] Art Bell:  
+Mm-hmm.
+
+[01:46:06] Caller 2:  
+but you're never quite sure who they're with.
 
 [01:46:08] Art Bell:  
 All right. Do you have an actual question for Nassim?

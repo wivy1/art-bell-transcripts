@@ -49,7 +49,19 @@ Pesticides. Pesticides.
 Exactly right. Yeah.
 
 [00:22:00] Art Bell:  
-So in other words, they want to get rid of regular seeds, substituting the new super strains that have been genetically engineered to fight off various critters, and that's oh, that's great. That's just great. Wonderful. So what you know, what if it doesn't work? I mean, what if 10 years from now we find out? Oh, gee, the super strains seem to have a big drawback. You know, they've stopped reproducing, or we've stopped being able to make them, or something horrible happens. But oh gee, we killed all the regular seeds. We terminated them.
+So in other words, they want to get rid of regular seeds, substituting the new super strains that have been genetically engineered to fight off various critters, and that's oh, that's great.
+
+[00:22:13] Caller 1 (Arnie):  
+Yeah.
+
+[00:22:13] Art Bell:  
+That's just great. Wonderful. So -
+
+[00:22:16] Caller 1 (Arnie):  
+And they -
+
+[00:22:16] Art Bell:  
+What, you know, what if it doesn't work? I mean, what if 10 years from now we find out? Oh, gee, the super strains seem to have a big drawback. You know, they've stopped reproducing, or we've stopped being able to make them, or something horrible happens. But oh gee, we killed all the regular seeds. We terminated them.
 
 [00:22:34] Caller 1 (Arnie):  
 Yeah, they're probably going to run into problems. In Canada here now, we grow a lot of canola, which is an oil seed, and they have these seeds that are grown regularly here. And when you buy that seed and grow it, you're bound by contract to sell the seed back to this particular company, so you can't reuse the seed. This way, the seed companies wouldn't continue to get revenue from it. So that's their motive, is to have to- we have to buy our seed from this company. We can't produce our own seed, so it's a financial motive. And in to-
@@ -1099,7 +1111,7 @@ And we're seeing that on sort of macro scale here, for civilization as a whole, 
 Gravitation.
 
 [02:05:02] Joe Firmage:  
-Motion. Yes. So the story of I think the millennium is unfolding before our eyes, led first by the open publication of new theories, which for the first time assert a fundamentally different interpretation of how gravity actually functions, and have direct bearing on its engineerability. So, with the plausibility of engineerability firmly in hand, then everything that engineerability implies also comes in hand. And one of those is interstellar travel. So instantly, the these concepts powerfully argue for us to step back again and reassess the conclusion that I had come to, like so many others, in the early '90s, that this couldn't be true because it's just simply inexplicable. And I was looking at an explanation in front of me, and I had the experience to sort of give punctuation to a crack in my worldview. And I've spent the last 15 months exploring that that crack, expanding it, and gaining a clearer and clearer picture through to the other side of that sliver of light in an otherwise closed worldview. And the picture that began to emerge was yet grander still, and every day I think about this, the dimensions continue to expand, as indeed they should, if we're indeed looking at a possible part of the picture, of the true picture of the history of humanity. So,
+Propulsion. Yes. So the story of I think the millennium is unfolding before our eyes, led first by the open publication of new theories, which for the first time assert a fundamentally different interpretation of how gravity actually functions, and have direct bearing on its engineerability. So, with the plausibility of engineerability firmly in hand, then everything that engineerability implies also comes in hand. And one of those is interstellar travel. So instantly, the these concepts powerfully argue for us to step back again and reassess the conclusion that I had come to, like so many others, in the early '90s, that this couldn't be true because it's just simply inexplicable. And I was looking at an explanation in front of me, and I had the experience to sort of give punctuation to a crack in my worldview. And I've spent the last 15 months exploring that that crack, expanding it, and gaining a clearer and clearer picture through to the other side of that sliver of light in an otherwise closed worldview. And the picture that began to emerge was yet grander still, and every day I think about this, the dimensions continue to expand, as indeed they should, if we're indeed looking at a possible part of the picture, of the true picture of the history of humanity. So,
 
 [02:07:04] Art Bell:  
 The problem, Joe, with where you're going, and I know where you're going, and I know what you think, and I know what you believe, and I share it with you. Here's my problem, and it's going to be yours to consider as well, and that is, the Brookings Institute, for example, did a grand study that I believe is still every bit in force, and it suggested that if we were confronted with the kind of truths that I know you're talking about tonight, as a society, our institutions, religious and otherwise, would crumble. And I have not satisfied myself that that is not true.

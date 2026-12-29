@@ -389,7 +389,19 @@ It's really interesting to observe though, Kreskin. I've been watching it and no
 Yeah. Yes. Yes. You said something very. But by the way, I got a kick out of this. I said on I said one of the other things. I said on New Year's Day, and I talked about lighter things. I said, Mr. Maher with Politically Incorrect will go off the air in six months, and I just got calls from writers who said, Yeah, you hit the nail. I said, Well, the climate of the show was not appropriate for a time of war, even though I have a lot of respect for Maher. I also said something that the New York Times finally corroborated a month and a half ago. I said something that at the time didn't seem to make sense with the economy, as much a struggle it is, and it's a tough economy. And Greenspan and so forth, their predictions have not been extremely successful or optimistically effective. But I said New Year's Day, I said people are going to be buying larger homes or remodeling to larger kitchens, and boy, did we get flak! And now, don't you know, three weeks ago in the Times, it's it pointed out because people are not traveling as much and they're spending time at home with human beings. They, you know, in my lifetime as an Italian and a Polish guy, much of our visitations were in people's kitchens.
 
 [00:35:52] Art Bell:  
-I have a little complaint, Kreskin. You know, all the movies that I've seen, or so many movies from Hollywood, in the movies and in stories, and now in your prediction, Nevada always gets screwed. I don't. I'm telling you, they blew up Pahrump where I live here in Mars Attacks. You remember Mars Attacks? Oh my God! Nevada is always either blown up with a nuclear weapon or the place where the aliens come. But you know something? We're tired of it to some degree, and now here comes your prediction. Maybe the largest sighting in all of history or the last 100 years. That's really, really serious stuff.
+I have a little complaint, Kreskin. You know, all the movies that I've seen, or so many movies from Hollywood, in the movies and in stories, and now in your prediction, Nevada always gets screwed. I don't. I'm telling you, they, they blew up Pahrump where I live here in Mars-
+
+[00:36:16] The Amazing Kreskin:  
+Oh, God.
+
+[00:36:17] Art Bell:  
+Mars Attacks. You remember Mars Attacks?
+
+[00:36:18] The Amazing Kreskin:  
+Oh my God!
+
+[00:36:19] Art Bell:  
+Nevada is always either blown up with a nuclear weapon or the place where the aliens come. But you know something? We're tired of it to some degree, and now here comes your prediction. Maybe the largest sighting in all of history or the last 100 years. That's really, really serious stuff.
 
 [00:36:40] The Amazing Kreskin:  
 But you know, Nevada and Las Vegas and the state has survived. I happen to have. I say to people, as and you know, 3 million miles is a lot of flying. By the way, and you will sympathize with this. My secretary, some months ago, the phone rang. I'm only home four days a month, and she's laughing. And I said, "What are you laughing at, Diane?" She says, "What's the airlines?" I say, "What's so funny?" She's and I won't mention which airline. They've all been good to me. She says they called and they said, "You've got enough frequent flyers to go around the world, you know, twenty thirty times. It wouldn't cost you anything." I said, "Diane, for a vacation, I don't want to go on a plane around the world. I live in airplanes."
@@ -437,10 +449,28 @@ Yeah, yeah. I know. That's why I'm asking the question. How long does it take yo
 Well, I run an hour every night. I run about four in the morning. I've done it all my life, and but I and I it takes me two or three hours, and you know it's like compared to an athlete. Does an athlete go to bed after the baseball game? Does he go to bed after football?
 
 [00:40:21] Art Bell:  
-Oh no, no, no, of course not. No, no, no. Anybody who does something like this, it's a psychological thing you do to yourself. Yeah. And I was wondering how long it took you to get out of it.
+Oh no, no, no, of course not. No, no, no. Anybody who does something like this, it's, it's a psychological
+
+[00:40:28] The Amazing Kreskin:  
+Yeah.
+
+[00:40:28] Art Bell:  
+thing you do to yourself.
+
+[00:40:29] The Amazing Kreskin:  
+Yeah.
+
+[00:40:29] Art Bell:  
+And you- I was wondering how long it took you to get out of it.
 
 [00:40:32] The Amazing Kreskin:  
-About two hours, easily two and a half. And because you know, a month, the intensity of what I do, you know, a magician has his props, a musician has the piano, an organ, a violin, but I'm working with the most unpredictable commodity of all, and that's the human mind. So as I, and you know, people have asked me something. You know,
+About two hours, two and a half hours.
+
+[00:40:33] Art Bell:  
+Oh, yeah. Easily two and a half hours.
+
+[00:40:34] The Amazing Kreskin:  
+And because you know, a month, the intensity of what I do, you know, a magician has his props, a musician has the piano, an organ, a violin, but I'm working with the most unpredictable commodity of all, and that's the human mind. So as I, and you know, people have asked me something. You know,
 
 [00:40:50] Art Bell:  
 I want to ask you this. I really do. You're a magician, which implies.
@@ -2957,10 +2987,16 @@ No, I'm gonna. I'm going to drift off into obscurity. Maybe be a warrior monk in
 Next question, caller.
 
 [02:27:05] Caller 4 (Chris):  
-Oh. Even bad weather messed you up, didn't it? It was all part of the one thing.
+Oh.
+
+[02:27:07] Gabriel:  
+Even bad weather messed you up, didn't it?
+
+[02:27:07] Caller 4 (Chris):  
+It was all part of- It was all part of the one thing. Would you-
 
 [02:27:11] Gabriel:  
-Let me tell you why. It just doesn't seem to be in the cards for me.
+Let me- let me tell you why. It just doesn't seem to be in the cards for me.
 
 [02:27:18] Caller 4 (Chris):  
 Yeah.

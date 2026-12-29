@@ -604,7 +604,13 @@ And they do move, and they do say things. They even memorize the name you give t
 Right, but this is a this was I'm 58 years old.
 
 [00:44:42] Art Bell:  
-I hear you. So there was no name memorized, or there was no movement. This was just a doll.
+I hear you. So there was no name memorized, or there was no movement.
+
+[00:44:45] Caller 10 (Judy):  
+No.
+
+[00:44:45] Art Bell:  
+This was just a doll.
 
 [00:44:47] Caller 10 (Judy):  
 Just a plain doll, the size of a 3-year-old child.
@@ -1066,10 +1072,10 @@ My goodness! Teddy bears, dolls-it's not been a good night for toys,
 Really. And but the unusual thing-you would think by handmade stuff, teddy bear-it would be consumed in just a few minutes. It took hours for this teddy bear to burn, and the fire would dance from eye to the from eye to eye, back and forth.
 
 [01:25:20] Art Bell:  
-I'd be so out of that house.
+I'd be so out of that house. Oh my God.
 
 [01:25:22] Caller 20 (Beverly):  
-Well, in a few months, I did leave the children and I. We vacated. We found another place to live.
+Well, in a few months, I did leave. The children and I, we vacated. We found another place to live.
 
 [01:25:31] Art Bell:  
 Oh, that'd be it. I'll tell you if I had, if we had dual dreams, went in, found our daughter on the floor. That would be it right there. But yes. Thank you very much for the call.
@@ -1525,7 +1531,7 @@ Oh, god!
 But and he couldn't, you know, he couldn't wake me up. He said I had turned blue, and he was slapping me, and I could hear him slapping me, and I can hear him talking, but I couldn't feel it. And his he was crying; his tears were dripping on my face, but I couldn't feel anything. I couldn't remember anything. But if I ever see that entity again or that spirit, I will absolutely listen instead of argue.
 
 [02:04:54] Art Bell:  
-Yeah, I guess if you get a warning like that, it means something. It's hard to know, isn't it? If somebody comes to you can imagine it's in a dream. And I suppose the first instinct is to believe. After particularly after it's over for a while, your mind does that as you know, kind of a protective measure. Well, it was a dream, but then, of course, when it comes true, next time you listen on Wildcard Line, you're on the air.
+Yeah, I guess if you get a warning like that, it means something. It's hard to know, isn't it? If somebody comes to you, you can imagine it's in a dream. And I suppose the first instinct is to believe. After particularly after it's over for a while, your mind does that as you know, kind of a protective measure. Well, it was a dream, but then, of course, when it comes true, next time you listen on Wildcard Line, you're on the air.
 
 [02:05:26] Caller 30 (Finch):  
 Hi, Art. How you doing?
@@ -1843,13 +1849,19 @@ This is Jared. I'm right now. I'm just east of Dallas, and or Houston actually. 
 Mm-hmm.
 
 [02:28:46] Caller 39 (Jared):  
-So I figured, well, maybe that crazy cat is opening the door from the inside by getting up on the couch. So I fixed it so it absolutely could not do that. Well, I came home one night after work, and the door was closed. So I was thrilled about that, you know, because nothing like coming home and finding your darned house open for the world to get into. And but the cat was gone, and I was thinking, well, where in the world did that cat go? Well, those old travel trailers, they have a rear bathroom, and so you go to the bathroom, and there's twin beds on either side. I don't know if you know that kind of trailer, but there's these big drawers that pull out for your clothes and whatnot.
+So I figured, well, maybe that crazy cat is opening the door from the inside by getting up on the couch. So I fixed it so it absolutely could not do that. Well, I came home one night after work, and the door was closed. So I was thrilled about that, you know, because nothing like coming home and finding your darned house open for the world to get into. And but the cat was gone, and I was thinking, well, where in the world did that cat go? Well, those old travel trailers, they have a rear bathroom,
+
+[02:29:17] Art Bell:  
+Mm-hmm.
+
+[02:29:17] Caller 39 (Jared):  
+And so you go to the bathroom, and there's twin beds on either side. I don't know if you know that kind of trailer, but there's these big drawers that pull out for your clothes and whatnot.
 
 [02:29:28] Art Bell:  
-And
+Mm-hmm.
 
 [02:29:29] Caller 39 (Jared):  
-So anyway, so I'm looking for the cat, and I you know how you call the cat, you know, and I hear this real faint meow sound, and I'm thinking, well, where in the world? And it sounds like it's coming down from underneath the trailer. So I go outside and get on my hands and knees, look into the trailer. Well, there's no cat there. And I go inside and I look into the couch and I hear this faint meow noise. And so anyway, so I'm crawling on my hands and knees, if you can imagine, going from one end of that trailer to the other on the inside, and I finally get to where the twin beds are, and I hear this faint meow sound. Well, I pull this drawer. Now there's some cavities underneath these beds. One side has a big water tank, and the other side has this hollow cavity where the fender well is. There is absolutely no way anything can get back in there. But here, I pull this big drawer out with all my clothes and everything. That's the only access point to that cavity back there, and that cat was back there, and it shot out of there like a shot, and it ran out the door, and it was gone for two days. But there was no way that cat could have got back in there. You have to physically pull this big giant drawer full of clothes out in order for any to get access back to that cavity back there, and that cat was back there.
+And, uh, so anyway, so I'm looking for the cat, and I you know how you call the cat, you know, and I hear this real faint meow sound, and I'm thinking, well, where in the world? And it sounds like it's coming down from underneath the trailer. So I go outside and get on my hands and knees, look into the trailer. Well, there's no cat there. And I go inside and I look into the couch and I hear this faint meow noise. And so anyway, so I'm crawling on my hands and knees, if you can imagine, going from one end of that trailer to the other on the inside, and I finally get to where the twin beds are, and I hear this faint meow sound. Well, I pull this drawer. Now there's some cavities underneath these beds. One side has a big water tank, and the other side has this hollow cavity where the fender well is. There is absolutely no way anything can get back in there. But here, I pull this big drawer out with all my clothes and everything. That's the only access point to that cavity back there, and that cat was back there, and it shot out of there like a shot, and it ran out the door, and it was gone for two days. But there was no way that cat could have got back in there. You have to physically pull this big giant drawer full of clothes out in order for any to get access back to that cavity back there, and that cat was back there.
 
 [02:30:52] Art Bell:  
 Well, maybe that cat had powers that we can only wonder about. Cats are very strange, mystical creatures. It was once said, I believe, that the Egyptians worshipped cats, and cats have never forgotten that.

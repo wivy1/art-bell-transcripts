@@ -779,7 +779,13 @@ Oh no!
 And so, as things went on, I was able to get with her by herself and ask her if she had placed an ad like that. At first, she said no, and so later she came to me and told me yes that she had, and she just couldn't believe that I, you know, had known that. And nothing that you know we were kind of friends and we, just vague acquaintances. Nothing really ever came from that, other than the fact that it made me more aware of synchronicity because at the time I was reading a book about synchronicity, and it was just-I mean-the odds against that happening was just really pretty bizarre.
 
 [01:23:48] Art Bell:  
-Oh, that's wonderful. That is. Thank you. Thank you very much. That is a perfect example of synchronicity. Almost too much for me, actually.
+Oh, that's wonderful. That is.
+
+[01:23:51] Caller 2 (Richard):  
+Thank you.
+
+[01:23:51] Art Bell:  
+Thank you very much. That is a perfect example of synchronicity. Almost too much for me, actually.
 
 [01:23:58] Phil Cousineau:  
 It just means you become far more alert. Have you ever had the experience of buying a new car and then suddenly you see Mustangs everywhere because you now own a Mustang?
@@ -854,7 +860,19 @@ On the outside, very successful, right? Very, very accomplished, but something a
 Well, it must be because at the moment that I left this cushy job I had from the wife I had at the time, who thought I had lost my mind, to the people in the corporation who, and I guess there must have been 10 or 12 who sat down and counseled me and said, "Have you lost your mind? Do you know what you're doing? Do you know what you're giving up?" That sort of thing. And in each case, I would say, "Yes, I understand. This is something I've got to do." Deep in my soul, I know I've got to do it.
 
 [01:31:05] Phil Cousineau:  
-Now that example, even the words you chose were just perfect because that's the state that we're in, mostly in the West, in Europe, and in America. That it's what they call the mind-body or the mind-soul split, and it's betrayed in the language. People will always say, "Have you lost your mind? What do you mean? You want to take a year off of work and go live in Paris for a year? Have you? Has something happened to your mind?"
+Now that example, even the words you chose were just perfect because that's the state that we're in, mostly in the West, in Europe, and in America. That it's what they call the mind-body or the mind-soul split, and it's betrayed in the language. People will always say, "Have you lost your mind?"
+
+[01:31:22] Art Bell:  
+That's right.
+
+[01:31:22] Phil Cousineau:  
+"What do you mean? You want to take a year off of work and
+
+[01:31:24] Art Bell:  
+Sure.
+
+[01:31:24] Phil Cousineau:  
+go live in Paris for a year? Have you? Has something happened to your mind?"
 
 [01:31:28] Art Bell:  
 Well, all right, that does it. Now that's the second time you've said Paris, and here's something that I haven't told anybody about, and certainly you didn't know about. But do you know that Wednesday, you know, like Monday, Tuesday, Wednesday, this coming, I'll be in Paris?

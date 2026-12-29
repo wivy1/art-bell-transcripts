@@ -2257,7 +2257,13 @@ You know, I've never heard you discuss. There's a pill made by DuPont. It's call
 And what does it do?
 
 [03:18:19] Caller 29 (Kurt):  
-What does it do? It's a 50-milligram - it's a 50-milligram pill. Yeah. What it does is it. If you're an alcoholic, I was a heavy drinker, very heavy drinker for 12 years.
+What does it do? It's a 50-milligram - it's a 50-milligram pill.
+
+[03:18:23] Art Bell:  
+Yeah.
+
+[03:18:23] Caller 29 (Kurt):  
+What it does is it- If you're an alcoholic, I was a heavy drinker, very heavy drinker for 12 years.
 
 [03:18:29] Art Bell:  
 Oh, and it makes you sick.

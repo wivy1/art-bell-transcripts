@@ -356,7 +356,13 @@ And to let, and I'm glad you're pointing out the possibility that that does incu
 Well, you really have to point that out because if A is true, then B is absolutely possible. Another, and you're B.
 
 [00:35:56] Christopher Ruddy:  
-Well, I believe that you know this administration has dealt very ruthlessly with their enemies and people that have stood in their way. You know a lot of people criticized Jimmy Carter, but no one ever said he engaged in cover-ups or abuses of power or whatever. And I'm sure these abuses have gone on under Republican administrations, but I don't think to the degree and with the quiescence or the acquiescence of the press, which is very bizarre. And I mean, immediately the press, job, the whole thing about the accident that they accepted that it was immediately an accident. How does anyone know? For instance, there was a hostilities going on there between the Serbs and the Bosnians for a long period of time. Why should we assume that it was even in TWA 800. There was an assumption that there could have been something wrong. There was an investigation that went on. You may disagree with the result, and a lot of people do. And I know you had Bill Donaldson.
+Well, I believe that you know this administration has dealt very ruthlessly with their enemies and people that have stood in their way. You know a lot of people criticized Jimmy Carter, but no one ever said he engaged in cover-ups or abuses of power or whatever. And I'm sure these abuses have gone on under Republican administrations, but I don't think to the degree and with the quiescence or the acquiescence of the press, which is very bizarre. And I mean, immediately the press, job, the whole thing about the accident that they accepted that it was immediately an accident. How does anyone know? For instance, there was a hostilities going on there between the Serbs and the Bosnians for a long period of time.
+
+[00:36:42] Art Bell:  
+Oh, yes.
+
+[00:36:42] Christopher Ruddy:  
+Why should we assume that it was even in TWA 800. There was an assumption that there could have been something wrong. There was an investigation that went on. You may disagree with the result, and a lot of people do. And I know you had Bill Donaldson.
 
 [00:36:56] Art Bell:  
 I do, and I thought Donaldson was very effective.
@@ -704,7 +710,13 @@ Yep.
 In several of the photographs that you have, you claim there is nearly undeniable evidence that there are manufactured items to be seen.
 
 [01:21:26] Richard C. Hoagland:  
-Well, as you know, when Ron comes on, not only are we claiming it, but he is now claiming it based on his experience. And we have widened our net. We are in discussion with several other geologists of significant background who are looking at these images and who are saying to us privately, "Good grief, somebody ought to do something about this." Now, publicly, we have the problem that we live in a very, very sole source atmosphere for scientific research. You basically, if you're a scientist today, if you're a professional member of the trade, there's only one place you can go to get funding. That's the federal government. You do not, at least if you're, you know, wanting to keep your kids in college, you do not bite the hand that feeds you. So what our problem is is that we've had a lot of geology experts looking at these pictures and saying, "Gosh, you know, guys, you really are onto something here. This bothers me a lot." But to get them to come public, now we're working on several. We're probably in the mode where in the next several weeks, when we do our next show, you will probably have more guests who will authenticate and verify and support our position that NASA, full well with full foreknowledge, landed Pathfinder in the middle of an ancient city, a second complex, not Cydonia, but located at specifically 19.5 degrees north of the equator,
+Well, as you know, when Ron comes on, not only are we claiming it, but he is now claiming it based on his experience. And we have widened our net. We are in discussion with several other geologists of significant background who are looking at these images and who are saying to us privately, "Good grief, somebody ought to do something about this." Now, publicly, we have the problem that we live in a very, very sole source atmosphere for scientific research. You basically, if you're a scientist today, if you're a professional member of the trade, there's only one place you can go to get funding. That's the federal government.
+
+[01:22:06] Art Bell:  
+Mm-hmm.
+
+[01:22:06] Richard C. Hoagland:  
+You do not, at least if you're, you know, wanting to keep your kids in college, you do not bite the hand that feeds you. So what our problem is is that we've had a lot of geology experts looking at these pictures and saying, "Gosh, you know, guys, you really are onto something here. This bothers me a lot." But to get them to come public, now we're working on several. We're probably in the mode where in the next several weeks, when we do our next show, you will probably have more guests who will authenticate and verify and support our position that NASA, full well with full foreknowledge, landed Pathfinder in the middle of an ancient city, a second complex, not Cydonia, but located at specifically 19.5 degrees north of the equator,
 
 [01:22:53] Art Bell:  
 Which it is, yes,
@@ -858,8 +870,8 @@ You did.
 [01:39:36] Richard C. Hoagland:  
 It's because we had a conference call after Steve, at the behest of Enterprise, went over to the National Archives, and as part of that conference call, Steven Greer reveal some very important information that Steve Bassett is going to announce tonight. These are the official inquiries into some of the things that we are discussing.
 
-[01:39:57] Art Bell:  
-For the information of the new audience, Stephen Bassett is actually the only UFO or ufologist who is an official a lobbyist in Washington D.C. for that specific cause, and for people like Dr. Steven Greer, and he'll be coming up after the bottom of the hour. So there is some news then from Steven Greer, and there is more news on the destruction of these records. Can you give us a very brief outline, Richard, on what was destroyed and who did it and how come?
+[01:39:55] Art Bell:  
+Mm-hmm. For the information of the new audience, Stephen Bassett is actually the only UFO or ufologist who is an official a lobbyist in Washington D.C. for that specific cause, and for people like Dr. Steven Greer, and he'll be coming up after the bottom of the hour. So there is some news then from Steven Greer, and there is more news on the destruction of these records. Can you give us a very brief outline, Richard, on what was destroyed and who did it and how come?
 
 [01:40:35] Richard C. Hoagland:  
 Well, it appears that because we're overflowing in paper in Washington, that each of the lead agencies, you know, Navy, NASA, Agriculture, DOD, whatever, puts on a list a set of documents that they claim they don't need anymore. And they and the people of the National Archives, which are a very limited staff, sit down and kind of discuss the schedule. And some of these schedules are literally decades in the making. There was stuff that was slated for destruction a decade ago could be arriving at the shredders tomorrow.

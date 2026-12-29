@@ -318,7 +318,7 @@ Sounds like Carl Sagan.
 It does sound like Carl Sagan. Yes.
 
 [00:40:05] Art Bell:  
-In fact, how much of a of part does Sagan play in the program?
+In fact, how much of a part does Sagan play in the program?
 
 [00:40:08] Budd Hopkins:  
 Sagan plays a very major role. I would say he's the central spokesperson from the point for the point of view of the debunkers, and he comes into the program from time to time. And I have to say, sadly, that as you may know, that on a personal level, he's been extremely ill and is extremely ill right now. Evidently it's a form of cancer and he does not look well on the program.
@@ -536,13 +536,19 @@ Yes.
 Correct. All right, let's cover one sensitive subject, Budd, so we can get it out of the way. I know another person covered, and a person who's been victim himself of what I consider to be just an outright fraud, really, Professor John Mack. They're surely going to go after John Mack.
 
 [01:02:31] Budd Hopkins:  
-John Mack has been attacked viciously on the program.
+John Mack has been attacked viciously on the program, yes. Now, John Mack's, the issue is the Donna Bassett affair where the woman said that she pretended to be
 
-[01:02:35] Art Bell:  
-Yes. Now, John Mack, the issue is the Donna Bassett affair where the woman said that she pretended to be under hypnosis and made up a story about Khrushchev and Kennedy and so forth. Yes.
+[01:02:43] Art Bell:  
+Yes.
 
-[01:02:53] Budd Hopkins:  
-That is, of course, a problem. John was too uncritical I believe in that at the time were doubting it or arguing it with it, and that of course gave rise to the idea that she had fooled him and so forth. I don't want to get into this because I think really you should have John on to explain his situation and defend himself. I've had two or three conversations with John in the past 24 hours. He is absolutely irate about the way he's been handled and the things that have been said about him by Donna Bassett, who has said some extraordinary things to me about John. For instance, she has said that he is a CIA agent who has devoted a lot of his time to mind control experiments.
+[01:02:44] Budd Hopkins:  
+Under hypnosis and made up a story about Khrushchev and Kennedy and so forth.
+
+[01:02:50] Art Bell:  
+Yes.
+
+[01:02:51] Budd Hopkins:  
+That is, of course, a problem. John was too uncritical, I believe, in fighting that at the time or doubting it or arguing it with it, and that of course gave rise to the idea that she had fooled him and so forth. I don't want to get into this because I think really you should have John on to explain his situation and defend himself. I've had two or three conversations with John in the past 24 hours. He is absolutely irate about the way he's been handled and the things that have been said about him by Donna Bassett, who has said some extraordinary things to me about John. For instance, she has said that he is a CIA agent who has devoted a lot of his time to mind control experiments.
 
 [01:03:39] Art Bell:  
 Oh, really?
@@ -1464,10 +1470,16 @@ Yeah. It's $3. And let me just make sure the volume it is here, so that everybod
 Volume 4, number 3. All right. And they can also get a free example of Seismo-Watch.
 
 [02:03:25] Charles Watson:  
-Yeah, and in that, what there is, there's an order form to get that. If you want, if you want to get a complete subscription, there's also the listing of 1995 earthquakes. I squished them down pretty small in order to get all in one page. But it's but there's a complete listing. They're separated by month and as a total, you know, by month, and for the you know April, August, right, and October were the big months. Right.
+Yeah, and in that, what there is, there's an order form to get that. If you want, if you want to get a complete subscription, there's also the listing of 1995 earthquakes. I squished them down pretty small in order to get all in one page. But it's but there's a complete listing. They're separated by month and as a total, you know, by month, and for the you know April, August,
+
+[02:03:49] Art Bell:  
+Right.
+
+[02:03:49] Charles Watson:  
+And October were the big months.
 
 [02:03:51] Art Bell:  
-What's it? What's the? What's the number?
+All right. What's the number?
 
 [02:03:54] Charles Watson:  
 The telephone number is 1-800-852-2960. And I got to tell you, it's awfully busy right now. So if all the people are calling and they're getting a busy signal, you might want to wait until an off time like tomorrow or something, and give it a go.

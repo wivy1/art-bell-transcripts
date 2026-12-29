@@ -906,7 +906,7 @@ I have not. Cheddar-the idea of cheddar cheese and ice cream just don't go toget
 Well, it didn't in mine either. But don't worry, I'm not selling the stuff. It just it it seemed like a very unconventional thing that would be now appropriate to a show that deals with unconventional stuff.
 
 [01:44:02] Art Bell:  
-Well, under that category, yeah, it fits right in.
+Well, under that category, yeah, it fits right in. Mm-hmm.
 
 [01:44:06] Caller 14 (Jim):  
 Now there was something else I was thinking of your questions about the nature of religion and faith. I am not a particularly religious person, but I can.

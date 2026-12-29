@@ -929,7 +929,13 @@ All right. Anytime you're ready. I mean, I, I, I. I mean, what was it like? Can 
 Most of the time, I'll tell you. I'll use an analogy, not an allegory, but an actual analogy. It's like sitting down in a war room, and I've been in many, very strategic war room, watching the commander in chief of the dark forces and his executive officer allow me to sit there, and just smile because they know I can't do anything about their plans. That's what it was like.
 
 [01:55:28] Art Bell:  
-Well, but Ed, if there's free will, and if you can affect, in effect, spy on the enemy, in this case Satan, and find out intentions, then with free will and voice, you can screw up his plans. Now-
+Well, but Ed, if there's free will, and if you can affect, in effect, spy on the enemy, in this case Satan, and find out intentions,
+
+[01:55:40] Edward A. Dames:  
+Mm-hmm.
+
+[01:55:40] Art Bell:  
+Then with free will and voice, you can screw up his plans. Now-
 
 [01:55:47] Edward A. Dames:  
 I disagree. I think that the-
@@ -1211,13 +1217,19 @@ Fallen.
 Very powerful angel that is here physically.
 
 [02:28:35] Art Bell:  
-And you're telling me the devil is at a biological warfare facility, occasionally.
+And you're telling me the devil is at a biological warfare facility, probably-
+
+[02:28:41] Edward A. Dames:  
+Occasionally.
+
+[02:28:43] Art Bell:  
+Occasionally.
 
 [02:28:43] Edward A. Dames:  
 Occasionally there, making sure that things go well is as if he was overseeing these unwitting participants making this batch of whatever they're making.
 
 [02:29:00] Art Bell:  
-Is it Iran? Is that where it is?
+Is it Iran? Is that where it is? Do you know-
 
 [02:29:02] Edward A. Dames:  
 I don't know. I actually didn't finish that work, Art. I know that the assassination that I mention is is is an Iranian at state level, but I don't know where this facility is.

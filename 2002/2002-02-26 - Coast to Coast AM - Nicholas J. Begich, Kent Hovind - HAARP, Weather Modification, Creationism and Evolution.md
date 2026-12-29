@@ -290,7 +290,13 @@ They really look neat. Sprites are really neat.
 Yeah, but the whole idea is there's a lot of mechanisms that we haven't even discovered yet, much less modeled or understood.
 
 [00:26:35] Art Bell:  
-Well, it may well be that one of these things that we're talking about right now is affecting their pattern. Yes. I don't know. I still say it again: whether they were wanted to set away, set off runaway effects or whatever, that if they don't have the pattern down, then all of their work is useless. So it would indicate to me if they're wanting these rocket launches that they don't have their pattern down. They don't really know what it is either. That or suspect it is not what they wish it to be.
+Well, it may well be that one of these things that we're talking about right now is affecting their pattern, and-
+
+[00:26:42] Nicholas J. Begich:  
+Yes.
+
+[00:26:43] Art Bell:  
+I don't know. I still say it again: whether they were wanted to set away, set off runaway effects or whatever, that if they don't have the pattern down, then all of their work is useless. So it would indicate to me if they're wanting these rocket launches that they don't have their pattern down. They don't really know what it is either. That or suspect it is not what they wish it to be.
 
 [00:27:06] Nicholas J. Begich:  
 Well, could it be? Could it be also they want to look at the interactions in terms of the magnetic lines of force? Because one of those shielding effects is to create that cyclotron resonance or corkscrewing, where the magnetic line acts as the waveguide, so you get this corkscrewing motion from the north pole to the south pole of energy circulating around that magnetic line.
@@ -1778,7 +1784,13 @@ Thank you. At any rate, I got a point for the doctor. It can pretty much prove h
 Well, not last night's. One, one. We'll just deal with this show, so if you don't mind, please.
 
 [01:44:26] Caller 9:  
-Okay. Well, my point for the evolution of going backwards. Yeah. Look at America. You guys have twice. You guys have twice the population, and we still got gold. Thank you. Oh yeah, Canada.
+Okay. Well, my point for the evolution of going backwards.
+
+[01:44:31] Art Bell:  
+Yes.
+
+[01:44:31] Caller 9:  
+Huh? Look at America. You guys have twice. You guys have twice the population, and we still got gold. Thank you. Oh yeah, Canada.
 
 [01:44:38] Art Bell:  
 Yes, Canadian. Right. Well, onward. Wildcard line. You're on the air with Doctor Kent Hovind. Hello.
@@ -2192,7 +2204,13 @@ It's a spiracle. It's a nostril function. There are 4,000 species of mammals. Ok
 You have a fundamental flaw in your logic.
 
 [02:07:27] Caller 12:  
-No, I don't. I'm talking about thousands and thousands of species. All right, how many? That it takes an expert to be able to tell the difference between male and female.
+No, I don't. I'm talking about thousands and thousands of species
+
+[02:07:32] Art Bell:  
+All right, how- how many-
+
+[02:07:33] Caller 12:  
+That it takes an expert to be able to tell the difference between male and female.
 
 [02:07:37] Art Bell:  
 Okay, hold it, you two. Where? How many nostril beasties do we have, roughly? Anybody know?

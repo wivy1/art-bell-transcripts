@@ -907,13 +907,19 @@ On the other hand, if you look at the energy it took to launch the Apollo moonsh
 Do you, with all the work that you're doing, Sir Charles, is there anything looming technologically that you're aware of that would be a savior for us in terms of energy?
 
 [01:38:08] Charles Shults III:  
-Well, right now, we have rather limited options for generating our energy. We have hydro, wind, we have petroleum, and solar. And solar isn't that good on the planet. And of course, I'm a major supporter of the effort to put solar power stations in orbit around the Earth. One of the things that we have to deal with is storage technologies. And I know that for transportation, such as airliners and vehicles like automobiles, petroleum is still the number one because it's so easy to process and transport and use, and it has a very high density.
+Well, right now, we have rather limited options for generating our energy. We have hydro, wind, we have petroleum, and solar. And solar isn't that good on the planet. And of course, I'm a major supporter of the effort to put solar power stations in orbit around the Earth. One of the things that we have to deal with is storage technologies. And I know that for transportation, such as airliners and vehicles like automobiles, petroleum is still the number one because it's so easy to process and transport and use.
+
+[01:38:43] Art Bell:  
+Right.
+
+[01:38:43] Charles Shults III:  
+And it has a very high density.
 
 [01:38:45] Art Bell:  
 Right.
 
 [01:38:46] Charles Shults III:  
-Right. I just recently heard about a fuel cell vehicle that was just created that used apparently it could get 1,800 miles out of a single gallon of hydrogen.
+I just recently heard about a fuel cell vehicle that was just created that used apparently it could get 1,800 miles out of a single gallon of hydrogen.
 
 [01:38:57] Art Bell:  
 Wow.

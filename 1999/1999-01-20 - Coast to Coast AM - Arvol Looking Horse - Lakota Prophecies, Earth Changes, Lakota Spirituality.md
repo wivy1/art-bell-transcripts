@@ -181,10 +181,10 @@ Yes.
 What do you think will happen if we do not take the correct spiritual path? And it sounds like pretty soon, if these changes which have already really begun, the Hopi elders said.
 
 [00:28:47] Arvol Looking Horse:  
-Well, what
+Well-
 
 [00:28:49] Art Bell:  
-What is going to happen?
+What, what is going to happen?
 
 [00:28:50] Arvol Looking Horse:  
 My first statement, 1996, the World Peace and Prayer Day, I stated that "we are at the crossroads. Either we're faced with chaos, disasters, sickness, and tears from our relatives' eyes, or on the other hand, we're going to see people uniting spiritually and respecting each other's ways and cultures." So bring, give that responsibility back to the people, because as people of prayer, we are the key to the next millennium. We are who we are as caretakers of Mother Earth. That's what the that's what I believe in, and that's what this World Peace and Prayer Day is all about.
@@ -361,7 +361,7 @@ Yes, I do a lot of traveling.
 Do you like to travel?
 
 [00:42:23] Arvol Looking Horse:  
-Oh no, it's sometimes gets too crazy.
+Oh no, it's- sometimes gets too, too crazy.
 
 [00:42:31] Art Bell:  
 Yeah, too crazy. I agree with you. I like to stay home too, and I do a lot of travel. We were talking about a dark cloud, and we were talking about what is coming on our earth, maybe soon if things don't change. It's very hard, you know, to ask anybody for times when these things might happen. But how much time, Chief, do you believe that we have before very serious things begin to happen?

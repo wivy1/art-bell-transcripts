@@ -899,7 +899,19 @@ Was it personal stuff?
 Yeah. Too personal.
 
 [01:15:45] Art Bell:  
-I, you know, I only in this area have movies as a reference and a very great man that I interviewed named Father Malachi Martin, who's now passed away. But during- he was an exorcist, a Catholic priest, and he said that frequently during an exorcism, the kind of personal psychological battle that you're talking about would occur. Very, very personal, you know, hitting all the hottest buttons that you could possibly hit. Yeah, that kind of thing, then?
+I, you know, I only in this area have movies as a reference and a very great man that I interviewed named Father Malachi Martin, who's now passed away. But during- he was an exorcist, a Catholic priest,
+
+[01:16:06] Howard Storm:  
+Uh-huh.
+
+[01:16:07] Art Bell:  
+and he said that frequently during an exorcism, the kind of personal psychological battle that you're talking about would occur. Very, very personal, you know, hitting all the hottest buttons that you could possibly hit.
+
+[01:16:25] Howard Storm:  
+Yeah.
+
+[01:16:26] Art Bell:  
+That kind of thing, then?
 
 [01:16:27] Howard Storm:  
 Uh-huh. Yep, and eventually I was just so broken, physically and emotionally, that I was in- trying to make myself as small as possible, sort of trying to form a ball on the ground of that place, and people were kicking me, and I was so weakened by all of this and exhausted by all of this that I could barely even moan, and I heard my voice, but I didn't say it, and I don't know how this happened. But I heard what sounded like my voice say, "Pray to God," and I thought to myself, "What a stupid idea! I don't believe in God." And in fact, I had probably said my last prayer when I was a teenager. This was more than 20 years later, so that just wasn't part of who I was or what I did. And then a second time, the same thing. I heard a voice, my voice, say, "Pray to God," and I thought, "I don't even know how to pray. I don't know how. I don't know how to ask for help." And part of the person that I was was someone who never asked anybody for help. You know, I was an independent, self-sufficient guy who didn't need people. And a third time, "Pray to God," and I was thinking, "What did I say when I was a kid?" And I got all confused because I thought that to pray was to recite some memorized verses. That's what I'd done as a child, and I was trying to remember what that was. Without intending it-

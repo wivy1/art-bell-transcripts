@@ -1202,7 +1202,13 @@ And the government has fully admitted that they have used remote viewing. Remote
 Yes.
 
 [01:13:45] Mark Hazlewood:  
-Conscious. That's right. That all of us are connected to.
+Conscious.
+
+[01:13:45] Art Bell:  
+That's right.
+
+[01:13:46] Mark Hazlewood:  
+That all of us are connected to.
 
 [01:13:48] Art Bell:  
 Right.

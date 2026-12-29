@@ -443,7 +443,19 @@ Yes.
 Couldn't get my garden up.
 
 [00:31:10] Art Bell:  
-Yeah, I'll tell you, it's the same here right now. As you know, it's been in the news a lot. Southern California is being drenched with storm after storm after storm, and we're getting here in the desert where we had 2 inches the other day. I'll tell you what, 2 inches in the desert is like pouring water on marble. You know, it doesn't sink in. It just sort of swashes around, and so we get flooding. It's not good. Anyway-
+Yeah, I'll tell you, it's the same here right now. As you know, it's been in the news a lot. Southern California is being drenched with storm after storm after storm, and we're getting here in the desert where we had 2 inches the other day. I'll tell you what, 2 inches in the desert is like pouring water on marble. You know?
+
+[00:31:28] Caller 6 (Lena):  
+Uh-huh.
+
+[00:31:29] Art Bell:  
+It doesn't sink in. It just sort of swashes around,
+
+[00:31:32] Caller 6 (Lena):  
+Uh-huh.
+
+[00:31:32] Art Bell:  
+And so we get flooding. It's not good. Anyway-
 
 [00:31:35] Caller 6 (Lena):  
 I was lucky enough once back in 1996 to travel in your area there near Las Vegas and down to Mexico, and I seen areas where the road was just washed out.
@@ -864,7 +876,7 @@ That's one of the rules. You can only give us one. So the one that you really fe
 My, what I really feel is going to come true is I think we are going to have some boat that's going to come in to Massachusetts Harbor area, and they're going to run aground, and they're going to leak all that oil, and I think it's going to make a hell of a mess, and it's going to kill the fishermen and everything, and the sad thing is there's nothing you can do about that, and ah, I don't know. It's frustrating, but-
 
 [00:51:02] Art Bell:  
-All right. What is the center of your prediction? In other words, where did it get it? Where did it come from? How do you feel that you know this?
+All right. What is the center of your prediction? In other words, where'd you get it? Where did it come from? How do you feel that you know this?
 
 [00:51:11] Caller 11 (Matt):  
 Well, I guess because just listening to the- over the years and hanging around the waters and everything, and there's a lot of things that go on in the water that nobody hears about.
@@ -2487,8 +2499,8 @@ And we're going to be sending it. Where do you think?
 [02:07:18] Caller 36:  
 It'll be going to China, Asia, mostly that part of the world.
 
-[02:07:26] Art Bell:  
-All right. I appreciate it. That's increased business. So. The export transport-that is, growth of grain exports to China and Asia and all the rest of it. Well, I suppose that's logical. That will probably grow. China's economic situation is incredible. What's going on right now in China economically is frightening. You need to take a look at it. First-time caller line, you're on the air. Hello.
+[02:07:25] Art Bell:  
+Mm-hmm. All right. I appreciate it. That's increased business. So. The export transport-that is, growth of grain exports to China and Asia and all the rest of it. Well, I suppose that's logical. That will probably grow. China's economic situation is incredible. What's going on right now in China economically is frightening. You need to take a look at it. First-time caller line, you're on the air. Hello.
 
 [02:07:55] Caller 37 (Norma):  
 Hello.
@@ -2762,7 +2774,13 @@ This is Jason in Portland, listening on 1190 KEX.
 Right.
 
 [02:23:01] Caller 42 (Jason):  
-And I have a prediction. I'm, you know, I'm like you. I'm fascinated with the concept of time travel, and you've heard that Michio Kaku said that teleportation is an instantaneous interaction via quantum entanglement, and that there's really hasn't been any way to send information instantaneously. And I think that my prediction would be that instantaneous information would be sent via teleportation, which would imply communication through time. And I know that they're trying to combine something called Grover's algorithm, which is sort of a quantum state computation on photon, and I think they might.
+And I have a prediction. I'm, you know, I'm like you. I'm fascinated with the concept of time travel, and-
+
+[02:23:10] Art Bell:  
+Oh, yes.
+
+[02:23:13] Caller 42 (Jason):  
+You've heard that Michio Kaku said that teleportation is an instantaneous interaction via quantum entanglement, and that there's really hasn't been any way to send information instantaneously. And I think that my prediction would be that instantaneous information would be sent via teleportation, which would imply communication through time. And I know that they're trying to combine something called Grover's algorithm, which is sort of a quantum state computation on photon, and I think they might.
 
 [02:24:05] Art Bell:  
 I think that your prediction is entirely reasonable. I mean, first of all, thank you very much. You're quite right about quantum entanglement essentially being an instant communication, even arguably instantly something in two places at one time. And while it may or may not be possible in the years we have left to see solid objects sent through time, it may indeed be possible early on to send information through time. So, an extension of this technology that we're talking about might allow for information to be sent through time, which would be a kind of time travel, wouldn't it? Fascinating. International line, you're on the air. Where are you, please?

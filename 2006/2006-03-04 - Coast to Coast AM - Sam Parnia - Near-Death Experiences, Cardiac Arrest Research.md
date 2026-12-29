@@ -395,7 +395,13 @@ Huh?
 Yes, we're the oldest civilization in this physical universe.
 
 [00:30:26] Art Bell:  
-Well, now wait a minute. Are you extraterrestrial or are you more like well, I don't know, an angel?
+Well, now wait a minute. Are you
+
+[00:30:27] Caller 5 (Commander Ashtar):  
+Yes.
+
+[00:30:28] Art Bell:  
+extraterrestrial or are you more like well, I don't know, an angel?
 
 [00:30:35] Caller 5 (Commander Ashtar):  
 Actually, all beings-correction, all all beings, no matter where they live in the universe-they're actually ETs because they go from one part of the universe to another to live mortal lives. Who am I? It's not really important. However, the reason I'm calling is important.
@@ -1298,7 +1304,13 @@ The second problem is obviously when someone is dying, there will be shifts in t
 Now the studies showed ounces
 
 [01:48:42] Sam Parnia:  
-Or ounces. That we, you know, we. What I'm saying is, it's very difficult to comment that this is not something physical that's happening in the body, and then to be able to attribute it to something else. So, I simply don't know. I mean, I've heard about it, but that's all I can really say.
+Or ounces. That we, you know, we. What I'm saying is, it's very difficult to comment that this is not something physical that's happening in the body,
+
+[01:48:49] Art Bell:  
+Uh-huh.
+
+[01:48:50] Sam Parnia:  
+and then to be able to attribute it to something else. So, I simply don't know. I mean, I've heard about it, but that's all I can really say.
 
 [01:48:57] Art Bell:  
 Then there's one other thing. I have interviewed many people over the years doing a program like this, who have been with a dying person at the actual instant of death, and many times, you know, relatives will, of course, put their arms around the person or lean over them in some way. And I've had these accounts, doctor, of people who said they actually felt something move through them at the instant of that person's death, in other words, they were above them, and they actually felt something move through them. Have you heard any of those accounts?

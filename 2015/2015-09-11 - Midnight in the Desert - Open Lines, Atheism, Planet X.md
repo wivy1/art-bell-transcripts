@@ -2610,8 +2610,11 @@ No,
 [01:50:12] Caller 15 (Matt):  
 But that doesn't come from like religion. That just comes from a person not wanting a certain thing to happen to them in that way.
 
-[01:50:20] Caller 27 (Timothy, Candlelight LM):  
-So. So to add to that, then you believe life has no meaning. Then is that what you're saying?
+[01:50:19] Art Bell:  
+Mm-hmm.
+
+[01:50:22] Caller 27 (Timothy, Candlelight LM):  
+So to add to that, then you believe life has no meaning. Then is that what you're saying?
 
 [01:50:33] Caller 15 (Matt):  
 No, I never said that either. I mean, I choose to do with my life, which I believe I only have one of. I don't believe in reincarnation or anything like that. I believe I should make the most of it, and I do that. I do some volunteer work. I mean, I even donated a year of my life to AmeriCorps to go ahead and work with homeless people in North Dakota and help write some of their. They had grants there for big oil projects that were happening there to help the homeless people and the Native American people who weren't really getting a fair shake out of life, and I figured that I could at least, as a person, donate a year of my life to that, and I just reached that conclusion just on, you know, myself because I think that you know I got a pretty good fair shake in life, and I want somebody else to maybe have one too.

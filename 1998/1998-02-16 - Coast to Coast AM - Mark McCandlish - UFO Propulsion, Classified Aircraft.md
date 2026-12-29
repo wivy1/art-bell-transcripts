@@ -407,7 +407,19 @@ And this can literally be transmitted just about anywhere you want within the lo
 If you're able, define for me hyperspace. I know what space is. What is hyperspace?
 
 [00:48:40] Mark McCandlish:  
-Well, to put it simply, many people have seen the diagram the way gravity affects space time, where you have something similar to a pliable surface, like the surface of a sheet of foam rubber, with a grid that's laid on it, and you put a bowling ball that weighs a lot in that flexible, pliable surface, and it causes a depression, and that has been referred to as a curvature or a compression of space time. Now, just the opposite is true. You can actually expand space time, which would diagrammatically look like a spike that is rising up off the surface of that pliable cushion, as though you reached down, you pinched a piece of the cushion, and you pulled it up away from the surface, kind of like in the old cartoons where somebody would create a bump on someone's head and pull it up away from the top of their head, that kind of things.
+Well, to put it simply, many people have seen the diagram the way gravity affects space time, where you have something similar to a pliable surface, like the surface of a sheet of foam rubber, with a grid that's laid on it,
+
+[00:48:56] Art Bell:  
+Right.
+
+[00:48:57] Mark McCandlish:  
+and you put a bowling ball that weighs a lot in that flexible, pliable surface, and it causes a depression,
+
+[00:49:04] Art Bell:  
+Correct.
+
+[00:49:05] Mark McCandlish:  
+and that has been referred to as a curvature or a compression of space time. Now, just the opposite is true. You can actually expand space time, which would diagrammatically look like a spike that is rising up off the surface of that pliable cushion, as though you reached down, you pinched a piece of the cushion, and you pulled it up away from the surface, kind of like in the old cartoons where somebody would create a bump on someone's head and pull it up away from the top of their head, that kind of things.
 
 [00:49:37] Art Bell:  
 Yes.
@@ -1460,7 +1472,13 @@ I believe the FBI was it. The FBI.
 That's right.
 
 [02:23:04] Art Bell:  
-Went in and virtually took every everything. His notes, everything.
+Went in and virtually took every everything.
+
+[02:23:07] Mark McCandlish:  
+His notes, everything.
+
+[02:23:09] Art Bell:  
+Uh-huh.
 
 [02:23:10] Mark McCandlish:  
 Well, I've heard this story before. You know, there's also a gentleman in Canada, and I don't recall his name offhand. I think the title of the book that was written about him was something like the Butterfly and the Concrete Man, or something like that. I don't recall the exact name of it, but it described a similar event or series of events where a gentleman seemed to come into some information, and in this case, he claimed it was from direct contact with some extraterrestrials or Pleiadians or something, and gave him a very simple system for creating a vehicle using an anti-gravity propulsion system, and that he actually built something that worked, and it flew away, and nobody ever saw it again, and all the efforts to try and reproduce that initial experiment have failed since then, from what I understand. But he had some people show up in dark suits and basically walk right in. They appeared to be civilian, did not present any kind of identification. They actually appeared to be some kind of upper echelon corporate officials of some kind.

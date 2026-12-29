@@ -183,7 +183,7 @@ That would be the easiest way to sabotage this and make it go away. That's on th
 In other words, we may be reporting its death somewhat ahead of its time. You're suggesting that this thing may still be there, really,
 
 [00:17:12] Richard C. Hoagland:  
-And now hidden from the honest guys NASA, because the little clique that's been running things, you know, doing all the symbolism and hiding spacecraft and making things go away and keeping pictures away from us, that little clique, for some reason, is getting really desperate. And in this move, which any honest rocket scientist looking at this is going to be very suspicious, this is paramount to the discovery of the Waco tapes regarding the, you know, the machine gun fire on the one side of the building and the discovery of pyrotechnics, et cetera, et cetera.
+And now hidden from the honest guys at NASA, because the little clique that's been running things, you know, doing all the symbolism and hiding spacecraft and making things go away and keeping pictures away from us, that little clique, for some reason, is getting really desperate. And in this move, which any honest rocket scientist looking at this is going to be very suspicious, this is paramount to the discovery of the Waco tapes regarding the, you know, the machine gun fire on the one side of the building and the discovery of pyrotechnics, et cetera, et cetera.
 
 [00:17:47] Art Bell:  
 Oh yes.
@@ -642,10 +642,16 @@ Remember the quotes from Borman and Lovell and Anders on Apollo 8 when they were
 All right, end of this hour. Now, again, folks, send email and mass send email to www dot Universal Pictures. You can spell all that. Universal Pictures all run together dot com. Comment when it asks you what movie, write in the face on Mars and tell them you want this movie produced, and I really want this movie produced. What a surprise from you tonight, Richard. Thanks for your overview on what happened or what didn't happen. I don't know what to say. We'll do a show next week.
 
 [00:42:11] Richard C. Hoagland:  
-There's only one way to say this at the end. Okay. Yep.
+There's only one way to say this at the end, okay?
+
+[00:42:14] Art Bell:  
+Yep.
+
+[00:42:14] Richard C. Hoagland:  
+Stay tuned.
 
 [00:42:15] Art Bell:  
-Stay tuned. Stay tuned. See you, Richard.
+Stay tuned. See you, Richard.
 
 [00:42:16] Richard C. Hoagland:  
 You too.

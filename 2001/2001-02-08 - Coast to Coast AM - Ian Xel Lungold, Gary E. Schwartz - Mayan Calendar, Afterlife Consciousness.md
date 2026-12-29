@@ -845,7 +845,19 @@ Well, what he saw was he realized that traveling at the speed of light, for him,
 That's right. Time would slow down.
 
 [00:55:08] Gary E. Schwartz:  
-Exactly. In fact, time stood still. And he had this as an experience because he realized that he couldn't see. He couldn't see any faster than light itself traveled. So therefore, he'd be traveling at the speed of light, but he wouldn't even know it. Now, this is a kid, remember, who has his experience. And what he saw was not what he expected to see. Well, here's what I decided to do. I was going to make believe I was Einstein. It's early 1980s. I was maybe 35 years old at the time. And so, what I decided to do is, I was going to make believe I was an electron, and I was going to travel around in a feedback loop. So, I was going to connect two components in a what's called a resonating circuit. So, A is an electronic component with a wire that's attached to B, and then B vibrates and sends this information back to A. Okay, and then it goes around and around. And what I did was, I hitched a ride with the electron, and as the electron went around this circuit, what I did was, I wrote down what I saw. So, I took the ride once. Okay, and when I got around, what I saw was not what I expected to see. I took the ride a second time, and then I became, to tell you the truth, terrified.
+Exactly. In fact, time stood still. And he had this as an experience because he realized that he couldn't see. He couldn't see any faster than light itself traveled. So therefore, he'd be traveling at the speed of light, but he wouldn't even know it. Now, this is a kid, remember, who has his experience. And what he saw was not what he expected to see. Well, here's what I decided to do. I was going to make believe I was Einstein. It's early 1980s. I was maybe 35 years old at the time. And so, what I decided to do is, I was going to make believe I was an electron, and I was going to travel around in a feedback loop. So, I was going to connect two components in a what's called a resonating circuit. So, A is an electronic component with a wire that's attached to B, and then B vibrates and sends this information back to A.
+
+[00:56:00] Art Bell:  
+Mm-hmm.
+
+[00:56:00] Gary E. Schwartz:  
+Okay, and then it goes
+
+[00:56:01] Art Bell:  
+Right.
+
+[00:56:01] Gary E. Schwartz:  
+around and around. And what I did was, I hitched a ride with the electron, and as the electron went around this circuit, what I did was, I wrote down what I saw. So, I took the ride once. Okay, and when I got around, what I saw was not what I expected to see. I took the ride a second time, and then I became, to tell you the truth, terrified.
 
 [00:56:22] Art Bell:  
 What did you see?
@@ -2033,7 +2045,13 @@ First of all, I agree with the caller in the following way. In science, it is ab
 Yes,
 
 [02:33:22] Gary E. Schwartz:  
-Then one would have both a logical and I would say moral responsibility to do so. Okay. So I'm totally in agreement philosophically with the and scientifically with the caller. The question is, why do I feel then compelled as a scientist to insert consciousness into this process? And the reason is partly because it is, in fact, what people report. The truth is that Joe McMoneagle, who is a remote viewer, as you know, and who is one of the first people that I read about and also personally met, had one of these near-death, out-of-body experiences.
+Then one would have both a logical and I would say moral responsibility to do so. Okay?
+
+[02:33:28] Art Bell:  
+Mm-hmm.
+
+[02:33:29] Gary E. Schwartz:  
+So I'm totally in agreement philosophically with the and scientifically with the caller. The question is, why do I feel then compelled as a scientist to insert consciousness into this process? And the reason is partly because it is, in fact, what people report. The truth is that Joe McMoneagle, who is a remote viewer, as you know, and who is one of the first people that I read about and also personally met, had one of these near-death, out-of-body experiences.
 
 [02:34:02] Art Bell:  
 That's McMoneagle, I think.

@@ -518,7 +518,7 @@ Yes, at almost. And be sure, he's not coming to die. He's not. He's going to liv
 How? What does this? What does this? What does God look like?
 
 [00:56:16] Efiong Sam:  
-God is. God, Art, is just like he looks. He's a human being.
+God is- Art, is just like he looks. He's a human being.
 
 [00:56:20] Art Bell:  
 Yes.
@@ -590,7 +590,7 @@ Because he is, and the time is up for the people to know. That's why he has sent
 That's fine. No, we have time. But Efiong, I want to ask you why you believe it. Why do you believe it? What has he done to make you believe he is God?
 
 [00:58:53] Efiong Sam:  
-He is among his chosen people. These people, the Calabar people in Nigeria, these are the chosen people of God. And if God is among them, He will not hide Himself. He will certainly reveal Himself to the people. These are the people God is going to use, His own elects, from this very tribe, this holy tribe, is going to use to rule this war.
+He is among his chosen people. These people, the Calabar people in Nigeria, these are the chosen people of God. And if God is among them, He will not hide Himself. He will certainly reveal Himself to the people. These are the people God is going to use, His own elects, from this very tribe, this holy tribe, is going to use to rule this world.
 
 [00:59:24] Art Bell:  
 What is the name of this tribe?
@@ -764,7 +764,7 @@ Everybody will feel it, wherever you are. Even if you are, you live inside the g
 And can you give me some details? Do you know any details?
 
 [01:09:34] Efiong Sam:  
-It is more spiritual. Everybody will see him, will feel is, him, it will affect the physical world we are living in.
+It is more spiritual. Everybody will see him, will feel him, and he will affect the physical world we are living in.
 
 [01:09:49] Art Bell:  
 In what way?
@@ -824,7 +824,7 @@ About 18 months.
 So the end of the millennium is the end.
 
 [01:14:21] Efiong Sam:  
-That's it. That's it. Up.
+That's it. That's it, Art.
 
 [01:14:24] Art Bell:  
 Storms, earthquakes, earth changes. What?
@@ -908,7 +908,7 @@ Yes.
 That will help many people not believe it.
 
 [01:18:18] Efiong Sam:  
-Of course. You're right. You're right. You're very, very right there.
+Of course. Art, you're right. You're right. You're very, very right there.
 
 [01:18:27] Art Bell:  
 But I don't rule it out. I don't rule out anything. Efiong. You believe this with all your heart. You know this is true.

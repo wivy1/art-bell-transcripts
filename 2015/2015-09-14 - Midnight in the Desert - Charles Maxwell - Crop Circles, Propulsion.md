@@ -146,7 +146,13 @@ Yeah, and the phenomenon's in slight decline. I have to be honest there as well,
 Okay, based on your accent, I have another question. I mean, obviously you'd be in a position to answer this. Why Great Britain?
 
 [00:15:40] Charles Maxwell:  
-Ah, another good question, right? Well, we have to look at the environment, the landscape, and in particular that very small area between Avebury, Silbury Hill, and Stonehenge in Wiltshire, what's different about that? Why is it crop circle central? And what it turns out this gives to the work of John Burke is that most of the crop circles in the world come down in this very small area, which happens to be over the largest chalk aquifer in the world. So that's very interesting. So then John Burke looked at that and said, "What's going on here? Why is this the case?" And what he discovered is that over the summer months, as the water, the enormous amount of rain that we get in England over the rest of the year moves through that water table, that chalk aquifer, it creates a ground charge, and that perhaps this ground charge is how the real circles are being created.
+Ah, another good question.
+
+[00:15:41] Art Bell:  
+Mm.
+
+[00:15:42] Charles Maxwell:  
+Right. Well, we have to look at the environment, the landscape, and in particular that very small area between Avebury, Silbury Hill, and Stonehenge in Wiltshire, what's different about that? Why is it crop circle central? And what it turns out this gives to the work of John Burke is that most of the crop circles in the world come down in this very small area, which happens to be over the largest chalk aquifer in the world. So that's very interesting. So then John Burke looked at that and said, "What's going on here? Why is this the case?" And what he discovered is that over the summer months, as the water, the enormous amount of rain that we get in England over the rest of the year moves through that water table, that chalk aquifer, it creates a ground charge, and that perhaps this ground charge is how the real circles are being created.
 
 [00:16:34] Art Bell:  
 Well, how about this, Charles? If I were the government, thank God I'm not. But if I were and highly placed in the government, somewhere in as a science advisor, perhaps I don't know to the prime minister. You know what I'd do if I found that crop circles, some of them were real and they had real messages in them for humanity, and they really did come from out there somewhere. I would start making fake crop circles, and I'd try to debunk the whole damn thing.
@@ -776,13 +782,19 @@ Lawrence Krauss, now remind me-is this is the physicist?
 Yeah, he's a theoretical physicist.
 
 [01:16:34] Charles Maxwell:  
-Yeah, yeah, not entirely. I mean, I saw his film. He did a film with Dawkins, did he not? I'm not sure.
+Yeah, yeah, not entirely. I mean, I saw his film. He did a film with Dawkins, did he not?
+
+[01:16:39] Caller 2 (Cody):  
+I think so. I'm not sure.
 
 [01:16:41] Art Bell:  
 Okay, caller, are you on your speakerphone?
 
 [01:16:45] Caller 2 (Cody):  
-Oh, pardon me.
+Oh.
+
+[01:16:46] Art Bell:  
+Pardon me?
 
 [01:16:48] Caller 2 (Cody):  
 Don't think so.

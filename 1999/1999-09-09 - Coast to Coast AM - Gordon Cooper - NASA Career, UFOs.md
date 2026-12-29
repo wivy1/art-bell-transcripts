@@ -594,7 +594,7 @@ Now-
 I saw the negatives.
 
 [00:43:37] Art Bell:  
-Uh-huh. Apparently, the cameramen were told that was- what was in the negative was a balloon.
+Uh-huh. Apparently, the cameramen were told that was- what was in the negative was a balloon. And-
 
 [00:43:46] Gordon Cooper:  
 Well, several years later, when things came out on it, that was my understanding that someone had interviewed them and they were told that that's what the pictures were of.
@@ -822,7 +822,13 @@ You've heard reports that on some Apollo missions there were inexplicable things
 I've seen reports in magazines, but I've not seen that on official NASA documentation.
 
 [00:54:55] Art Bell:  
-Mm-hmm. There have been, Gordon, some recent, very, very interesting pieces of footage that have come from shuttle flights. STS-48 was one.
+Mm-hmm. There have been, Gordon, some recent, very, very interesting pieces of footage that have come from shuttle flights. STS-48-
+
+[00:55:11] Gordon Cooper:  
+Yeah.
+
+[00:55:11] Art Bell:  
+-was one.
 
 [00:55:13] Gordon Cooper:  
 I've seen that.

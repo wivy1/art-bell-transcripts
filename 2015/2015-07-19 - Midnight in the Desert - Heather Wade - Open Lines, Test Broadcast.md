@@ -160,7 +160,13 @@ Well, you better come over here and kick that bucket, Mr. Bell. It's really grea
 So, tell me a little bit about living in Australia. Is living in Australia, you know, a dream come true? Is it wonderful there?
 
 [00:25:44] Caller 2 (James):  
-I'm going to be honest with you, Art, and say, yeah, pretty much it is. It is. It's a sparsely populated continent. We have lots of space. Our weather, where I am in South Australia, is quite good. It's in the middle of winter at the moment, so fairly cold. Our government at the moment, well, there is a lot to be desired for them.
+I'm going to be honest with you, Art, and say, yeah, pretty much it is. It is. It's a sparsely populated continent. We have lots of space.
+
+[00:25:54] Art Bell:  
+Mm-hmm.
+
+[00:25:55] Caller 2 (James):  
+Our weather, well, where I am in South Australia, is quite good. It's in the middle of winter at the moment, so fairly cold. Our government at the moment, well, there is a lot to be desired for them.
 
 [00:26:10] Art Bell:  
 Well, they all-they all leave a lot to be desired. So, would you recommend that everybody in North America sell off their assets, gather all their cash, and move right away to Adelaide?
@@ -826,7 +832,13 @@ No, you're gonna go there.
 I am, and you know it would be stored until they had a body that you could be downloaded into or uploaded into.
 
 [00:53:38] Caller 6 (Joseph):  
-If I was on my way out, anyways, yeah, I'd probably go for it. What you got to lose? But I doubt the technology is gonna be there for a long time to reanimate. What are they putting it now?
+If I was on my way out, anyways,
+
+[00:53:41] Art Bell:  
+Yeah.
+
+[00:53:41] Caller 6 (Joseph):  
+I'd probably go for it. What you got to lose? But I doubt the technology is gonna be there for a long time to reanimate. What are they putting it now?
 
 [00:53:51] Art Bell:  
 You got a lot to lose. I mean, all right, I'm gonna move on. Thank you very, very much for the call. It is a really, really cool question actually, and let's go over here and say hello. You're on the air.

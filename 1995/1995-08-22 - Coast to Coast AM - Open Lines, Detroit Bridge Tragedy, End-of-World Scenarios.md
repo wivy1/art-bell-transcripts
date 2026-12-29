@@ -199,7 +199,13 @@ Okay. Anyway, about the story in Detroit, it I was absolutely flabbergasted when
 Well, do you think people who cheered this on should somehow, somehow face some legal penalty?
 
 [00:32:32] Caller 3:  
-Well, I don't know what to charge them with, Art, because it's like they are almost cheering on the murderer. I mean, they according to yesterday's account, even though I got straightened out today, one of the accounts had the woman hanging on the railing for dear life, and the attacker was beating her on the fingers with a crowbar until she let go and dropped into the river. That was the other account, which I was more killing account, and I just assumed that was probably what happened, along with the cheering and the clapping and the laughing. And one bystander tried to get someone with a cell phone to call 911, and they refused while this was going on.
+Well, I don't know what to charge them with, Art, because it's like they are almost cheering on the murderer. I mean, they according to yesterday's account, even though I got straightened out today, one of the accounts had the woman hanging on the railing for dear life, and the attacker was beating her on the fingers with a crowbar until she let go and dropped into the river.
+
+[00:32:57] Art Bell:  
+Uh-huh.
+
+[00:32:57] Caller 3:  
+That was the other account, which I was more killing account, and I just assumed that was probably what happened, along with the cheering and the clapping and the laughing. And one bystander tried to get someone with a cell phone to call 911, and they refused while this was going on.
 
 [00:33:16] Art Bell:  
 Hey, sir.
@@ -3149,7 +3155,13 @@ Hello, this is Mark in Honolulu.
 Hello, Mark.
 
 [03:07:58] Caller 42 (Mark):  
-Hi, how you doing? You've had a really interesting show tonight, and you're absolutely correct. My facts, she did. It was in a total panic. It was absolutely fantastic flowers because she really called me in a panic, and she goes, "I don't know what I'm going to do. I've absolutely ran out of vases. I don't know where I'm going to put all these things. They're absolutely wonderful. I got big marks.
+Hi, how you doing? You've had a really interesting show tonight.
+
+[03:08:01] Art Bell:  
+Thank you.
+
+[03:08:01] Caller 42 (Mark):  
+And you're absolutely correct. My facts, she did. It was in a total panic. It was absolutely fantastic flowers because she really called me in a panic, and she goes, "I don't know what I'm going to do. I've absolutely ran out of vases. I don't know where I'm going to put all these things. They're absolutely wonderful. I got big marks.
 
 [03:08:23] Art Bell:  
 Thank you for calling and verifying that. Yeah,

@@ -74,13 +74,13 @@ So that, in other words, it is not something that you tried from the beginning t
 No, I had no association with any of this high strangeness material at all in my life. I was focused entirely in science and medicine and environmental issues, which I thought this was one issue. But it was the interviews with the sheriffs and the deputies and the fellow journalists and the few veterinarians who would talk with me off the record, who told me off the record all of their encounters with these bizarre, strange lights.
 
 [00:14:01] Art Bell:  
-That- so then, Linda, this is actually how you came to this topic in the first place, right?
+That- so then, Linda, this is actually how you came to this topic in the first place?
 
 [00:14:07] Linda Moulton Howe:  
-Which, as an environmental story,
+That's right. Which, as an environmental story.
 
 [00:14:10] Art Bell:  
-I see that lends a lot of credibility to it. Well, that's some story, Linda,
+I see. That lends a lot of credibility to it. Well, that's some story, Linda, and-
 
 [00:14:17] Linda Moulton Howe:  
 And when we talk on again, I think on November 7, I can go into that in more depth for you. But I was a journalist working in science, medicine, the environment long before I did A Strange Harvest. And A Strange Harvest was a documentary that I did 14 years ago. And since then, I have done many other documentaries and done many other investigations on issues that are related to all kinds of other subjects.

@@ -2180,7 +2180,13 @@ Thank you. This is Robert. I'm calling from Richmond, Virginia.
 Hey.
 
 [02:25:16] Caller 29 (Robert):  
-I have a couple questions here, real quick, for Harry. Yeah. I've done a research paper in an English class, and I happen to do it on the REX 84 program. And upon my research, I came across a couple of things that I thought were kind of odd and weird. So I was going to ask you to see what the legitimacy of these are.
+I have a couple questions here, real quick, for Harry.
+
+[02:25:19] Harry Helms:  
+Yeah.
+
+[02:25:20] Caller 29 (Robert):  
+I've done a research paper in an English class, and I happen to do it on the REX 84 program. And upon my research, I came across a couple of things that I thought were kind of odd and weird. So I was going to ask you to see what the legitimacy of these are.
 
 [02:25:39] Art Bell:  
 Okay.

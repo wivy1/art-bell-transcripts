@@ -1055,14 +1055,14 @@ Good God, I had no idea that was going on.
 [01:01:23] Gary North:  
 Yeah, it's going on.
 
-[01:01:24] Art Bell:  
-It's going on.
+[01:01:25] Art Bell:  
+And so the-
 
-[01:01:26] Gary North:  
-It's coming down. Get ready for it.
+[01:01:25] Gary North:  
+It's going on. It's coming down. Get ready for it.
 
 [01:01:27] Art Bell:  
-So the idea then is to intimidate people to not withdraw unusual sums of money.
+So the idea then is, is to intimidate people to not withdraw unusual sums of money.
 
 [01:01:36] Gary North:  
 Correct.

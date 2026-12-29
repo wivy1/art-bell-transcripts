@@ -1082,10 +1082,10 @@ Yeah. Yeah, I've gotten on a personal rapport, a daily rapport with these folks 
 Listen, I'm a ham operator, so I've got I can listen to any frequency you can name. What frequencies are you finding these contacts on?
 
 [01:28:28] Mark Macy:  
-Okay, they. Like I said, I've got two, two of the radios set right around channel three, which is I'm not sure what that's probably 80, somewhere around 80
+Okay, they. Like I said, I've got two, two of the radios set right around channel three, which is I'm not sure what that's probably 80, somewhere around-
 
 [01:28:44] Art Bell:  
-Something megs.
+80-something megs.
 
 [01:28:45] Mark Macy:  
 Yeah, 60 to 80 megahertz. I'm not sure.
@@ -1283,7 +1283,7 @@ All of these entities getting together to decide on the project, and I apparentl
 Yes. Now I'm not sure if they're talking about the project of humanity on Earth, but I think it's more a project involving the communications between humanity on Earth and the higher levels of spirit.
 
 [01:37:48] Art Bell:  
-Who? Do you think that we are close to actually bridging, in a very significant way, the veil between here and there?
+Whew! Do you think that we are close to actually bridging, in a very significant way, the veil between here and there?
 
 [01:38:03] Mark Macy:  
 Wonderfully close in some minds, and frighteningly close in other minds. But yes, I think we're extremely close, and I think it's going to be a wonderful change for this planet. It's going to convince just about everyone, I think, that life continues, and it's a very beautiful continuation. And once you have that knowledge, you know you lose the fear that drives a lot of our behavior here on Earth today. Fear that drives us into being violent and into drugs and that sort of thing. Once you realize the truth about continuing existence, you begin to live more lightly on the Earth, and you begin to act from a point of love rather than fear. And it just becomes a wonderful transformation on a personal level. And I think it's going to happen on a planetary level very, very soon.

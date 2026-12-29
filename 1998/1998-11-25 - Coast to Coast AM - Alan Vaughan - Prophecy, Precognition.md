@@ -1159,10 +1159,10 @@ And you know, recently the Los Angeles Times did a story called "Sexual McCarthy
 Well, you sure hit that one on the nose. I had another prophet on the program who said that, who obviously missed this one, said that I think President Clinton would be like a man falling off a cliff, hitting each outcropping as he fell. That doesn't seem to be the way it's turning out at all.
 
 [01:34:03] Alan Vaughan:  
-No, it's interesting. You know, Ken Starr was interviewed tonight by Diane Sawyer. He looked a little uncomfortable when she was asking some of those questions, like, "Can I interview you about your sex life?" But Diane,
+No, it's interesting. You know, Ken Starr was interviewed tonight by Diane Sawyer. He looked a little uncomfortable when she was asking some of those questions, like, "Can I interview you about your sex life?" But, uh, but any-
 
-[01:34:18] Art Bell:  
-I didn't see that.
+[01:34:21] Art Bell:  
+Yeah, I didn't see that.
 
 [01:34:22] Alan Vaughan:  
 Oh, it's priceless.

@@ -1151,7 +1151,13 @@ Yes.
 It has a certain period. When those three things all come together to reduce the heat to the northern hemisphere in about the 65-degree latitude, then we get an ice age. And so we're in the warming cycle now. We're not in the cooling cycle, and so we can expect a lot more warming. And it's just in the cosmos. There's really nothing we can do about it.
 
 [01:42:48] Art Bell:  
-Was 113 degrees here where I live today? Maybe. Why? Maybe 114.
+Was 113 degrees here where I live today. Maybe-
+
+[01:42:53] John Cogan:  
+Boy.
+
+[01:42:53] Art Bell:  
+Maybe 114.
 
 [01:42:55] John Cogan:  
 Wow.
@@ -1211,10 +1217,10 @@ No, no, not really. I mean, there were some. They were worried about Y2K, and th
 Is that right?
 
 [01:46:32] Art Bell:  
-Yeah, it was more of a end of technological civilization as we know it with computers. But I mean that wouldn't be the end of the world.
+Yeah, it was more of a end of technological civilization as we know it with computers. But I mean that wouldn't be the end of the world. Well, I don't think it- It might.
 
-[01:46:41] John Cogan:  
-Well, I don't think it. It might. It would be for a lot of people, I guess.
+[01:46:46] John Cogan:  
+It would be for a lot of people, I guess.
 
 [01:46:47] Art Bell:  
 Yeah, that's right. And I might be one of them too.

@@ -1832,7 +1832,13 @@ Hmm!
 Because when you ask me that, I'm going. Well, I don't have quite all the intellectual, you know, stuff that needs to go with that to say that. I've had personal experiences with the pyramids on the Giza Plateau.
 
 [01:33:44] Art Bell:  
-All right, let's talk about that because I, I am. I've had it. We do a yearly cruise, you know, and I changed the cruise coming up. We were going to do one cruise of the Eastern Med, and I said, "No. I want to go see the pyramids," and I have felt drawn to the pyramids and to the Sphinx for a very long time. So I'm going to do it. I'm just plain going to do it. I want to go, and I don't know why I feel drawn to it, but I do. And so you were there.
+All right, let's talk about that because I, I am. I've had it. We do a yearly cruise, you know, and I changed the cruise coming up. We were going to do one cruise of the Eastern Med, and I said, "No. I want to go see the pyramids," and I have felt drawn to the pyramids and to the Sphinx for a very long time. So I'm going to do it. I'm just plain going to do it. I want to go, and I don't know why I feel drawn to it, but I do.
+
+[01:34:12] Caroline Davies:  
+Mm-hmm.
+
+[01:34:12] Art Bell:  
+And so you were there.
 
 [01:34:14] Caroline Davies:  
 Yeah.
@@ -1883,7 +1889,25 @@ You mean almost a paralysis?
 Yeah. Yeah.
 
 [01:39:24] Art Bell:  
-That's fascinating. I, I have, you know, I don't discount this at all. I have talked to so many people now, like yourself, who have been in the King's Chamber. They find it difficult to describe what happened to them, but it was transformational. You know, it sounds like touchy feely stuff, but I think it's real.
+That's fascinating. I, I have, you know, I don't discount this at all. I have talked to so many people now, like yourself, who have been in the King's Chamber. They find it difficult to describe
+
+[01:39:35] Caroline Davies:  
+Mm-hmm.
+
+[01:39:35] Art Bell:  
+what happened to them,
+
+[01:39:36] Caroline Davies:  
+Mm-hmm.
+
+[01:39:36] Art Bell:  
+but it was transformational.
+
+[01:39:38] Caroline Davies:  
+Yeah.
+
+[01:39:38] Art Bell:  
+You know, it sounds like touchy feely stuff, but I think it's real.
 
 [01:39:42] Caroline Davies:  
 I must say, it was a very kind experience for me. And numerous other people I've seen have had visions, have had out-of-body experiences. I have seen, in very short periods of time, actually the toughest of the toughest people that you could possibly imagine go in there and come out in tears.
@@ -2243,7 +2267,13 @@ Yes.
 All right. You intrigued me. Crop circles. I am fascinated with crop circles. You mentioned Stonehenge. There's 191 circles at Stonehenge. Obviously, not done by a human being. What have you? You actually walked in the Stonehenge?
 
 [02:06:44] Caroline Davies:  
-I did. I flew over that one and did aerial shots of that one, and went inside and did some interior shots of it. And that was one glyph that actually my camera equipment just died within quite a few minutes. You know, absolutely dead.
+I did. I flew over that one and did aerial shots of that one, and went inside and did some interior shots of it. And that was one glyph that actually my camera equipment just died
+
+[02:06:57] Art Bell:  
+Oh no.
+
+[02:06:57] Caroline Davies:  
+within quite a few minutes. You know, absolutely dead.
 
 [02:07:00] Art Bell:  
 Well, I've got a wonderful aerial photograph of it. I mean, really wonderful, including the circle area and then Stonehenge in the background up on my website. It's really incredible. What do you think these things are?

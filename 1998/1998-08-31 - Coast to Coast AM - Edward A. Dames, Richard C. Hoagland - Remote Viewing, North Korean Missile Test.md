@@ -587,7 +587,7 @@ You've been saying this for years about the fungi.
 Yeah, there's an emergency situation with sorghum. Well, and corn is really endangered in several parts of the world now too with its own blight. What happens when that's followed by wheat and rice and oats?
 
 [00:42:08] Art Bell:  
-Mass starvation will occur.
+Mass starvation is what will occur.
 
 [00:42:10] Ed Dames:  
 That's correct. That's correct. So we're as if the Earth is striking back. It's mounting a counterattack against overpopulation by its key cancer agent.
@@ -953,16 +953,22 @@ No, actually, and we're not going to look anymore. We've had enough, and we are,
 Yes.
 
 [01:05:14] Ed Dames:  
-These events are on us, and it's time to hunker down and start taking care of ourselves.
+These events are on us, and it's time to hunker down and start taking care of ourselves, and -
 
 [01:05:20] Art Bell:  
-And you know, though, Ed, I want to be really sure that we're not precipitating these events.
+You know, though, Ed, I want to be really sure that we're not precipitating these events. And I -
 
 [01:05:31] Ed Dames:  
 What do you mean by we?
 
 [01:05:32] Art Bell:  
-Well, I wrote The Quickening, Ed. Huh. That's what I saw coming.
+Well, I wrote The Quickening, Ed.
+
+[01:05:35] Ed Dames:  
+Uh-huh.
+
+[01:05:36] Art Bell:  
+That's what I saw coming.
 
 [01:05:38] Ed Dames:  
 I think you're giving yourself too much power, Art. If you say that, that's just my take on it.
@@ -1064,7 +1070,13 @@ The most powerful thing I know of is prayer. I've seen miracles. I've, you know,
 Right?
 
 [01:12:48] Ed Dames:  
-Based upon prayer, right? So there's not a doubt in my mind, but what she is saying is true. But I'm also a realist, and that's all that I'm saying.
+Based upon prayer.
+
+[01:12:49] Art Bell:  
+Right.
+
+[01:12:49] Ed Dames:  
+So there's not a doubt in my mind, but what she is saying is true. But I'm also a realist, and that's all that I'm saying.
 
 [01:13:03] Art Bell:  
 All right. Anyway, I'm going to file that one under the I'll sure think about it, Nancy, category, and put this one aside so I do think about it. Ed, you said that you would like to elaborate further on our president William Jefferson Clinton, who was not you have told us told everything by the NSA that he should have been told constitutionally.
@@ -1142,7 +1154,22 @@ No, no, there's a lot I haven't told you. The mystique of intelligence.
 Yeah, I guess so. There is a lot that you haven't told me. In other words, there's a lot more that you haven't told me, isn't there? Intelligence work that you've done and things that you know that you can't talk about.
 
 [01:18:30] Ed Dames:  
-That's right. Or I would end up where the alleged Richard C. Hoagland informant would be if that informant had really done that.
+That's right. Or I would end up where the alleged Richard Hoagland -
+
+[01:18:37] Art Bell:  
+Informants?
+
+[01:18:38] Ed Dames:  
+Informant would be -
+
+[01:18:40] Art Bell:  
+If -
+
+[01:18:40] Ed Dames:  
+If that informant had really done that.
+
+[01:18:42] Art Bell:  
+Uh-huh.
 
 [01:18:46] Art Bell:  
 You're not an economist. I just got the Asia close. Every single Asian country in the entire Pacific is down, except Japan, and the Nikkei is up 261 points, or 1.86%. Every other Asian country, period, is down. I could list them by wound. Would you imagine there was intervention on the part of the Japanese government?

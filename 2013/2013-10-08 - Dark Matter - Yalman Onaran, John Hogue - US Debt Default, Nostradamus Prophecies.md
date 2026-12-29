@@ -131,10 +131,10 @@ I don't know if I can do anything. I don't have that much money in the bank. I y
 All right. In the '08 mess, well, 401(k)s lost, a lot of them, roughly half their value. A default, if it were to keep going, would be magnitudes worse than what happened in '08, right?
 
 [00:38:15] Yalman Onaran:  
-I think so because again, in '08, the one difference was that government bonds, treasuries, investments in the fixed income did better because that was the safety. People turned to that as the safety. But if that's the one that's no longer safe because the government is not paying its debt, then where do you turn? I mean, people will go buy German bonds, German government bonds. I don't know, perhaps Japanese bonds. Japan's debt to GDP ratio, debt to its national income is 250% or something. It's one of the most indebted countries in the world. So
+I think so because again, in '08, the one difference was that government bonds, treasuries, investments in the fixed income did better because that was the safety. People turned to that as the safety. But if that's the one that's no longer safe because the government is not paying its debt, then where do you turn? I mean, people will go buy German bonds, German government bonds. I don't know, perhaps Japanese bonds. Japan's debt to GDP ratio, debt to its national income is 250% or something. It's one of the most indebted countries in the world.
 
 [00:39:02] Art Bell:  
-It's rocky. Yeah.
+So it's rocky. Yeah.
 
 [00:39:03] Yalman Onaran:  
 I mean, is that safe? I, you know, where's safe? We have to go invest in the Philippines, but I mean, you know, emerging markets are always tricky as well. You know, we don't know enough about them. So one person might know about one country, but you know, we're they're far away. So it's harder to even think where how we could you know invest anything we have.
@@ -485,13 +485,13 @@ So those three, all those things happened, but the last line, he said people wou
 Well, people were poisoned by the air.
 
 [01:28:49] John Hogue:  
-But not in a flood.
+But not in a flood. But not in a flood.
 
 [01:28:50] Art Bell:  
-Not in a flood. That's right.
+Not in a flood. That's right, not in a flood.
 
 [01:28:52] John Hogue:  
-Not in a flood. You know, so he's wrong. So one can look at that and say, okay, he got it wrong. Or the other, what makes it complicated is we didn't quite go down all the steps of that timeline. It's true that Russians didn't get all the way to the Rhine, but maybe in that vision of a alternative future, the Normandy landings failed, and the attack which he describes in great detail that happened in August '44, where the Allies landed in Provence, his homeland, remarkable string of prophecies describing the maneuvers of the Germans, the French, and the British all the way up the Rhone River Valley, where they would meet the Russians on the Rhine. Well, that that could have happened if Normandy failed. He also described that the way that Hitler would incorporate lands into Greater Germany. One he got them all right except Switzerland. He said Switzerland would also be united. The German cantons of Switzerland. Well, that didn't happen. So rather than just brush brush it off as oh well, he got it wrong, which he did. I, as a researcher and a scholar, a rogue scholar, to look deeper into that and just see is there any evidence that the German cantons might have wanted to become like the Austrians, a part of Greater Germany. Well, they did. It was a very close vote. There was a seventy thousand people in the Swiss Nazi Party that were working as hard in the Swiss German cantons as the Nazis in Austria were to pull that part of their country into the Greater Reich, and they failed. But they were trying.
+You know, so he's wrong. So one can look at that and say, okay, he got it wrong. Or the other, what makes it complicated is we didn't quite go down all the steps of that timeline. It's true that Russians didn't get all the way to the Rhine, but maybe in that vision of a alternative future, the Normandy landings failed, and the attack which he describes in great detail that happened in August '44, where the Allies landed in Provence, his homeland, remarkable string of prophecies describing the maneuvers of the Germans, the French, and the British all the way up the Rhone River Valley, where they would meet the Russians on the Rhine. Well, that that could have happened if Normandy failed. He also described that the way that Hitler would incorporate lands into Greater Germany. One he got them all right except Switzerland. He said Switzerland would also be united. The German cantons of Switzerland. Well, that didn't happen. So rather than just brush brush it off as oh well, he got it wrong, which he did. I, as a researcher and a scholar, a rogue scholar, to look deeper into that and just see is there any evidence that the German cantons might have wanted to become like the Austrians, a part of Greater Germany. Well, they did. It was a very close vote. There was a seventy thousand people in the Swiss Nazi Party that were working as hard in the Swiss German cantons as the Nazis in Austria were to pull that part of their country into the Greater Reich, and they failed. But they were trying.
 
 [01:30:44] Art Bell:  
 Okay, got a lot right, and if he didn't get every part of something right, I don't think that necessarily destroys the value of hitting the prediction, just because there was one little tiny part of it that didn't come true.

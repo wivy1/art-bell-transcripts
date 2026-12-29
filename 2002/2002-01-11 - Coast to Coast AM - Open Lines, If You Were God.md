@@ -2343,7 +2343,7 @@ The Ten Guidelines.
 They'll take care of that.
 
 [01:55:26] Art Bell:  
-Thank you. The Ten Guidelines. Well, that's PC and really good stuff for 2002, right? The Ten Guidelines. The spirit of the Guidelines could then be talked about. First-time caller line. You're on the air. Hello.
+All right. Thank you. The Ten Guidelines. Well, that's PC and really good stuff for 2002, right? The Ten Guidelines. The spirit of the Guidelines could then be talked about. First-time caller line. You're on the air. Hello.
 
 [01:55:45] Caller 39 (Greg):  
 Hello.
@@ -2391,7 +2391,13 @@ Of course, years ago in New York, yes.
 Yeah, you know what? He wrote a book one time. Did you ever? Did you ever read it?
 
 [01:56:20] Art Bell:  
-I do not. I do not have his book. I've heard that he wrote one. No, sir. I don't have it.
+I do not. I do not have his book. I've heard that he wrote one. No, sir.
+
+[01:56:24] Caller 39 (Greg):  
+Yeah, he did.
+
+[01:56:24] Art Bell:  
+I don't have it.
 
 [01:56:26] Caller 39 (Greg):  
 I used to have a copy of it. It was real interesting. It was about a UFO flap that occurred in the '60s in Ohio.
@@ -2475,7 +2481,13 @@ I want to try to answer your question,
 All right. And the question now: I need to keep saying, if you were God, what would you do differently?
 
 [02:00:40] Caller 41 (Tim):  
-Yep. Yes. What I'd do differently is first. Well, first off, I had to explain what the answer I'm going to give. I had seen a political cartoon a long time ago, and it was three frames. The first frame showed Garden of Eden with the animals and man. Second frame showed the globe itself, and the third frame showed a child's bedroom with the globe sitting on the shelf. And the words in the caption said, "God, put up your toys. It's time to eat." And what I what my answer would be is what I would do different is I wouldn't have put my toys up.
+Yep.
+
+[02:00:40] Art Bell:  
+Yes.
+
+[02:00:41] Caller 41 (Tim):  
+What I'd do differently is first. Well, first off, I had to explain what the answer I'm going to give. I had seen a political cartoon a long time ago, and it was three frames. The first frame showed Garden of Eden with the animals and man. Second frame showed the globe itself, and the third frame showed a child's bedroom with the globe sitting on the shelf. And the words in the caption said, "God, put up your toys. It's time to eat." And what I what my answer would be is what I would do different is I wouldn't have put my toys up.
 
 [02:01:19] Art Bell:  
 You wouldn't put your toys up, no.

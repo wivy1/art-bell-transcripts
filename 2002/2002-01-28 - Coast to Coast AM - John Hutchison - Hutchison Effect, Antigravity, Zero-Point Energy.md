@@ -377,7 +377,13 @@ The 2 million volt electrostatic unit I made running at that time, along with a 
 Yes.
 
 [00:15:43] John Hutchison:  
-We just put out X band radar at oh maybe roughly ten to, as I recall, a hundred milliwatts. Okay. That was focused into the field, and I had also a pulsating magnetron, mechanically pulsed magnetron.
+We just put out X band radar at oh maybe roughly ten to, as I recall, a hundred milliwatts.
+
+[00:15:53] Art Bell:  
+Okay.
+
+[00:15:54] John Hutchison:  
+That was focused into the field, and I had also a pulsating magnetron, mechanically pulsed magnetron.
 
 [00:16:01] Art Bell:  
 Good Lord, you had a whole soup of things, electromagnetic and otherwise, going on in there.
@@ -691,7 +697,13 @@ And one, one of, like I'm saying, I'm trying to cover a lot of territory here. A
 Were you part of a Black Budget? Somebody's our Black Budget here in the U.S. or Canadian Black Budgets or both?
 
 [00:30:45] John Hutchison:  
-No, these probably both. Both. I have learned to date from this new publication in the last couple of months that Lockheed Martin Skunk Works has the Hutchison effect now. All written down by Nick Cook, who's chief aviation editor for Jane's Defence Weekly.
+No, these probably both.
+
+[00:30:47] Art Bell:  
+Both.
+
+[00:30:48] John Hutchison:  
+What I've learned to date from this new publication in the last couple of months that Lockheed Martin Skunk Works has the Hutchison effect now. All written down by Nick Cook, who's chief aviation editor for Jane's Defence Weekly.
 
 [00:31:03] Art Bell:  
 Oh, really? I wonder if they regard it as a propulsion system, an invisibility system, a levitation system. What do you think they're doing with it? Or should I even be asking?
@@ -1250,13 +1262,22 @@ And also the people that were connected to Boeing came.
 Yes.
 
 [00:59:31] John Hutchison:  
-And stopped it. So, a lady friend of mine in Gaza, she was a filmmaker from Hollywood, got lawyers to sign the lab over to her as a movie set. By this time, things were getting so complex.
+And stopped it. So, a lady friend of mine in Gaza, she was a filmmaker from Hollywood, got lawyers to sign the lab over to her as a movie set.
+
+[00:59:49] Art Bell:  
+Hmm.
+
+[00:59:49] John Hutchison:  
+By this time, things were getting so complex.
 
 [00:59:51] Art Bell:  
-No, no, no.
+No, no, no, no, no. Again, I'm sorry. Back up. I-
 
-[00:59:52] Art Bell:  
-Again, I'm sorry. Back up. Under what authority did the police seize what you had or Boeing, for that matter,
+[00:59:53] John Hutchison:  
+Okay.
+
+[00:59:54] Art Bell:  
+Under what- under what authority did the police seize what you had, or, or Boeing, for that matter?
 
 [01:00:02] John Hutchison:  
 And what authority they would have to seize that at that time? Basically, when the lab was in operation, I was president of my own company, Axon General Systems. So they got rid of me, fired me as the president.
@@ -1708,13 +1729,19 @@ Yes, he was.
 And I kind of liked him, you know. He's kind of an interesting person. And I opened up my mailbox, and this says from the White House. And I said, Oh yeah, sure, probably my friend down there in Los Angeles has a house called the White House, and he promotes kombucha tea. This is a nutritional drink. Can I open this thing up? And I'm thinking, oh, this is real. This is really from the White House. It's Bill Clinton and Hillary.
 
 [01:21:57] Art Bell:  
-I assume that some scientists, when your field is operational, have checked background radiation, right?
+I assume that some scientists, when your field is operational,
+
+[01:22:02] John Hutchison:  
+Mm-hmm.
+
+[01:22:03] Art Bell:  
+Have checked background radiation, right?
 
 [01:22:06] John Hutchison:  
-They do all and all the testing.
+They do all and all the testing. Yeah.
 
 [01:22:07] Art Bell:  
-Yeah. And what was found? Was there any increase in background radiation at all?
+Uh-huh. And what was found? Was there any increase in background radiation at all?
 
 [01:22:13] John Hutchison:  
 The normal background radiation dropped down to only a few counts per minute.

@@ -844,7 +844,13 @@ I need to.
 That's Anne Rice country.
 
 [01:14:45] Caller 13 (Robert):  
-Yeah. Let me tell you something about some of these people calling, telling themselves vampires. Huh. First, a vampire can't take the soul unless you're willing to give it to him.
+Yeah. Let me tell you something about some of these people calling, telling themselves vampires.
+
+[01:14:48] Art Bell:  
+Uh-huh.
+
+[01:14:49] Caller 13 (Robert):  
+First, a vampire can't take the soul unless you're willing to give it to him.
 
 [01:14:54] Art Bell:  
 I believe that's right. Yes.

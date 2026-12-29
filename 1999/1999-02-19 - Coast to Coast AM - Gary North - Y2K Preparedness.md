@@ -1614,7 +1614,7 @@ Sure yeah. Gary North, it's `garynorth.com`. Let's- One thing you really ought t
 Great.
 
 [02:22:55] Gary North:  
-They were the first state to pass. You can't sue us, legislation related to Y2K. Now other states have followed suit, but Nevada was the primary mover.
+They were the first state to pass "you can't sue us" legislation related to Y2K. Now other states have followed suit, but Nevada was the primary mover.
 
 [02:23:05] Art Bell:  
 Figures.

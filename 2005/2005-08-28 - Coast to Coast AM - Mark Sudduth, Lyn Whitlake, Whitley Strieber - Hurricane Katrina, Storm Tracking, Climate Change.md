@@ -2096,7 +2096,13 @@ Not of the Catholic faith. Well, look, you're basically this comes down to a God
 Well, it comes down to the reality that we're all responsible ultimately for our destiny.
 
 [02:47:11] Art Bell:  
-So this is a result of sin. I'm not getting that wrong, right?
+So this is a result of sin.
+
+[02:47:14] Caller 10 (Brian):  
+Yes.
+
+[02:47:14] Art Bell:  
+I'm not getting that wrong, right?
 
 [02:47:16] Caller 10 (Brian):  
 No, you're correct.
@@ -2606,7 +2612,7 @@ Oh my God!
 So it wasn't looking good. I got two brothers that stayed, and luckily I talked my mother into leaving, and my two brothers - they stayed there and -
 
 [03:19:31] Art Bell:  
-What was their well? If you don't mind, sir, if you could tell me what was their thinking, their rationale for staying in a situation like that?
+What was their- Well, if you don't mind, sir, if you could tell me what was their thinking, their rationale for staying in a situation like that?
 
 [03:19:39] Caller 20:  
 Well, it was more or less getting split up, and they couldn't get back together. My brother's cars broke down. My little brother don't even have a car. My older brother, his car was in the shop. Everybody, you know, the deal was, you know, you leave at a certain time. So my mom left, and they're kind of stuck there. So.

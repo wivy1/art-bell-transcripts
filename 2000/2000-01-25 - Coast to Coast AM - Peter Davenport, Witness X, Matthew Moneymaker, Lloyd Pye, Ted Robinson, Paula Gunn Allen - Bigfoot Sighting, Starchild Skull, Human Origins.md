@@ -1661,16 +1661,22 @@ Right.
 These children often have two sets of teeth, that is to say, two rows. One row comes in, and then later another row comes in.
 
 [02:00:47] Art Bell:  
-Okay, these legends then are talking-if I've got this right-about in modern days what we would call an abduction, yes, impregnation,
+Okay, these legends then are talking-if I've got this right-about in modern days what we would call an abduction?
+
+[02:00:58] Paula Gunn Allen:  
+Yes.
+
+[02:00:58] Art Bell:  
+Impregnation?
 
 [02:00:59] Paula Gunn Allen:  
 Absolutely,
 
 [02:01:00] Art Bell:  
-And then the birth of a partial human. That's
+And then the birth of a partial human-
 
-[02:01:04] Paula Gunn Allen:  
-Right.
+[02:01:03] Paula Gunn Allen:  
+That's right.
 
 [02:01:05] Art Bell:  
 Child.
@@ -1931,7 +1937,7 @@ That was like seeing. I mean, that was like seeing reality, wasn't it? It could 
 Certainly not impossible. Yeah, I had Michio Kaku, Dr. Kaku, just last week, and he's a big advocate of string theory, and as a matter of fact, co-author of the string theory. And
 
 [02:21:28] Paula Gunn Allen:  
-That's it. You're following me?
+That's it. You're following me? Yeah.
 
 [02:21:30] Art Bell:  
 Oh, sure. And of multi-dimensionality.

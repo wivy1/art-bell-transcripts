@@ -14,13 +14,25 @@ All right, thank you.
 Really nice to have you on. It was a very interesting path I followed to try and find you through your editors. They're very protective people, your editors. Bob, how's Penthouse going? How's it doing?
 
 [00:01:30] Bob Guccione:  
-It's doing very well. We've made some changes this year. We've taken a few bolder steps. Penthouse has become much more explicit. I think more in keeping with what we term the new morality. There are a lot of changes in the land, and it's really our job to reflect them.
+It's doing very well. We've made some changes this year. We've taken a few bolder steps. Penthouse has become much more explicit. I think more in keeping-
+
+[00:01:45] Art Bell:  
+Mm-hmm.
+
+[00:01:46] Bob Guccione:  
+-with what we term the new morality. There are a lot of changes in the land, and it's really our job to reflect them.
 
 [00:01:54] Art Bell:  
 I always thought of Penthouse as somewhere in between Hustler and Playboy.
 
 [00:01:59] Bob Guccione:  
-Well, content-wise, yeah, I think it's really difficult to position us because we've always been a maverick magazine. We came out in the Playboy mold in 1965 in England, and we got away from it. You know, we use the same formula because England there was no Playboy, there was just the American import, and it was doing so well that I got the idea of creating an English version of the American Playboy.
+Well-
+
+[00:01:59] Art Bell:  
+Content-wise.
+
+[00:02:00] Bob Guccione:  
+Yeah, I think it's really difficult to position us because we've always been a maverick magazine. We came out in the Playboy mold in 1965 in England, and we got away from it. You know, we use the same formula because England there was no Playboy, there was just the American import, and it was doing so well that I got the idea of creating an English version of the American Playboy.
 
 [00:02:25] Art Bell:  
 Oh, so that's how it happened.

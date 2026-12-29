@@ -1088,7 +1088,13 @@ From the right, and I'm just from what I'm remembering, a lot of that was very s
 Yeah.
 
 [00:55:18] Neil Slade:  
-Well, this is something that I've been looking very, very closely at. This I have not been able to find any holes in this whatsoever. Right. But here's where I'm. What I'm. Where I'm coming from. Now. One of the things I've really been investigating, along with this UFO thing this past month, is proof scientific proof of paranormal abilities.
+Well, this is something that I've been looking very, very closely at. This I have not been able to find any holes in this whatsoever.
+
+[00:55:27] Art Bell:  
+Right.
+
+[00:55:27] Neil Slade:  
+But here's where I'm-what I'm-where I'm coming from. Now. One of the things I've really been investigating, along with this UFO thing this past month, is proof scientific proof of paranormal abilities.
 
 [00:55:41] Art Bell:  
 Yes.

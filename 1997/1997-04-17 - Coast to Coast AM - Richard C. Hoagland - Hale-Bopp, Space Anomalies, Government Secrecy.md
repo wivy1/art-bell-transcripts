@@ -254,7 +254,19 @@ First thing, no sale of Scotch plaid shirts. All right, plaid shirts.
 Yes.
 
 [00:30:41] Richard C. Hoagland:  
-Number two, they the personnel were outfitted with the most interesting high tech communications gear. True, they were wearing headsets. Yep. Now, what's interesting is that one report that came in a few hours ago, literally, of someone who went back a couple of times, said that the personnel in this one store were all female. There was no one in the store, and yet they were all communicating with each other over these headsets. I mean, this is pretty weird. Now we had one of our. Let's see, how should I say this? Fraternity, how's that? We'll coin our own fraternity here. That'll work. Who surveyed one of the major outlets in the Northeast, Old Navy store outlets, and reported that in front of this particular outlet, which was in a major U.S. city on a major thoroughfare, at 10 o'clock at night, a set of communications trucks lowering something like a mile of one-inch fiber optic cable were deployed precisely in front of the Old Navy store. Now, you know, American cities have a lot of stuff under them. If you were to excavate in 10,000 years, you know, bring an archaeologist from Alpha Centauri and go through American cities, you'd find that they are about as deep as they are high, Particularly cities like Boston, New York, and Baltimore, and Philadelphia, and whatever. There's a lot of stuff under the city, right?
+Number two, the store personnel were outfitted with the most interesting high tech communications gear.
+
+[00:30:50] Art Bell:  
+True.
+
+[00:30:51] Richard C. Hoagland:  
+They were wearing headsets.
+
+[00:30:52] Art Bell:  
+Yep.
+
+[00:30:53] Richard C. Hoagland:  
+Now, what's interesting is that one report that came in a few hours ago, literally, of someone who went back a couple of times, said that the personnel in this one store were all female. There was no one in the store, and yet they were all communicating with each other over these headsets. I mean, this is pretty weird. Now we had one of our. Let's see, how should I say this? Fraternity, how's that? We'll coin our own fraternity here. That'll work. Who surveyed one of the major outlets in the Northeast, Old Navy store outlets, and reported that in front of this particular outlet, which was in a major U.S. city on a major thoroughfare, at 10 o'clock at night, a set of communications trucks lowering something like a mile of one-inch fiber optic cable were deployed precisely in front of the Old Navy store. Now, you know, American cities have a lot of stuff under them. If you were to excavate in 10,000 years, you know, bring an archaeologist from Alpha Centauri and go through American cities, you'd find that they are about as deep as they are high, Particularly cities like Boston, New York, and Baltimore, and Philadelphia, and whatever. There's a lot of stuff under the city, right?
 
 [00:32:22] Art Bell:  
 Sure. Sure.
@@ -293,7 +305,13 @@ Oh, I don't intend to get off it at all. I want to know from you what it's all a
 And I don't know what it's all about. What I'm trying to do is to gather information. One of the third pieces of information that I want to communicate.
 
 [00:35:18] Art Bell:  
-Well, you're going to have to hold that till the top of the hour here. Can you do that? All right, and then we'll try and find out what this is all about. The Old Navy stores. That was one of the strangest events on this program in all of its history. The Old Navy stores. Well, I could tell you stories about people who went in, absolutely incredible. My guest is Richard C. Hoagland. It's going to be a very, very interesting evening. So strap in, stay put, and it'll just keep coming. You know it will. With Richard, this is CBC.
+Well, you're going to have to hold that till the top of the hour here.
+
+[00:35:21] Richard C. Hoagland:  
+Okay.
+
+[00:35:21] Art Bell:  
+Can you do that? All right, and then we'll try and find out what this is all about. The Old Navy stores. That was one of the strangest events on this program in all of its history. The Old Navy stores. Well, I could tell you stories about people who went in, absolutely incredible. My guest is Richard C. Hoagland. It's going to be a very, very interesting evening. So strap in, stay put, and it'll just keep coming. You know it will. With Richard, this is CBC.
 
 [00:36:01] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
@@ -716,7 +734,13 @@ Of course not. What I'm saying is there is a group, an institution, which is tra
 All right. All right. Then, then let me ask you this: Do you would this be fair to say that things were getting too hot, that people were beginning to get too close to possibly the truth, and somebody somewhere, I'm trying to think as you're thinking now, wanted to shut it down, and I think you're saying that they used the Heaven Gate suicides. We'll put that in quotes now as a means to shut that down. Is that what you're saying?
 
 [01:14:26] Richard C. Hoagland:  
-It's a possible hypothesis. I'm not saying that's what happened. I'm saying that we should be asking harder questions because look at the political boomerang effect. There was a very scathing piece written by a reporter for the Washington Post who, before this, was going to write a favorable story on serious extraterrestrial investigations. Yeah. You know, John Mack and others, and he wrote a scathing, ironic, you know, bitingly satirical report on four deluded people who who don't know the difference between comets and stars and stuff like that. In other words, it has made the subject cannon fodder once again. We've been taken almost back to the 1950s in terms of some people's perceptions.
+It's a possible hypothesis. I'm not saying that's what happened. I'm saying that we should be asking harder questions because look at the political boomerang effect. There was a very scathing piece written by a reporter for the Washington Post who, before this, was going to write a favorable story on serious extraterrestrial investigations.
+
+[01:14:50] Art Bell:  
+Yeah.
+
+[01:14:50] Richard C. Hoagland:  
+A la, you know, John Mack and others, and he wrote a scathing, ironic, you know, bitingly satirical report on four deluded people who who don't know the difference between comets and stars and stuff like that. In other words, it has made the subject cannon fodder once again. We've been taken almost back to the 1950s in terms of some people's perceptions.
 
 [01:15:13] Art Bell:  
 And and you believe on purpose, Richard. Hold tight. We're at the top of the hour. Rest. We will be back. My guest is Richard C. Hoagland. This is CBC.
@@ -797,10 +821,10 @@ Well, yeah, but
 The the problem is the context.
 
 [01:19:54] Art Bell:  
-The larger overall picture here is important. If you're suggesting that this alleged suicide was a murder, and that this was done to crush further investigation, 39 murders.
+The larger overall picture here is important. If you're suggesting that this alleged suicide was a murder, and that this was done to crush further investigation-
 
-[01:20:07] Richard C. Hoagland:  
-If I'm right,
+[01:20:05] Richard C. Hoagland:  
+39 murders, if I'm right.
 
 [01:20:08] Art Bell:  
 39 murders was done to crush crush any further investigation into ufology, into what's present now, and we're about to talk about that. You believe on and or around our planet.
@@ -2024,7 +2048,13 @@ No, you're not sure.
 Well, am I sure? Am I sure the MX would work?
 
 [02:34:09] Richard C. Hoagland:  
-No, no, no, no. It's not that it would work. It's would it ever have been used? In other words, what I am laying out, if the space program has been a exquisite blind alley. Yeah. That they've hidden.
+No, no, no, no. It's not that it would work. It's would it ever have been used? In other words, what I am laying out, if the space program has been a exquisite blind alley.
+
+[02:34:20] Art Bell:  
+Yeah.
+
+[02:34:21] Richard C. Hoagland:  
+That they've hidden what they really found.
 
 [02:34:22] Art Bell:  
 Which is what you're suggesting. Which is what you're saying.
@@ -2288,7 +2318,13 @@ It is a fresh Associated Press report. Maybe he can explain it. I sure can. Nine
 Their theory will be published Monday in the journal Physical Review Letters. Richard, what does that mean?
 
 [02:55:07] Richard C. Hoagland:  
-Well, you know that there's been a long discussion for the last 10 years or so about so-called dark matter. All right. Yes. Dark matter, for those that don't know what we're talking about, is matter that's dark, it's invisible. Stars shine by internal energy sources,
+Well, you know that there's been a long discussion for the last 10 years or so about so-called dark matter. All right?
+
+[02:55:17] Art Bell:  
+Yes.
+
+[02:55:18] Richard C. Hoagland:  
+Dark matter, for those that don't know what we're talking about, is matter that's dark, it's invisible. Stars shine by internal energy sources,
 
 [02:55:29] Art Bell:  
 Right?

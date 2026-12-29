@@ -2072,7 +2072,13 @@ And my mom's mom, my maternal grandmother, went upstairs and sprinkled the holy 
 The door shook?
 
 [01:23:48] Caller 23 (Mike):  
-The door shook. She said visibly. I mean, like. I don't know. I was one. I don't remember a thing. This is the story I was told by my parents, and I'm pretty sure it's true because they were freaked out and moved out the next day. Well, as an update to that, I'm now in a happy relationship with my girlfriend, and we have a baby, or well, a three-year-old.
+The door shook. She said visibly. I mean, like. I don't know. I was one. I don't remember a thing. This is the story I was told by my parents, and I'm pretty sure it's true because they were freaked out and moved out the next day.
+
+[01:23:59] Art Bell:  
+Mm-hmm.
+
+[01:24:01] Caller 23 (Mike):  
+Well, as an update to that, I'm now in a happy relationship with my girlfriend, and we have a baby, or well, a three-year-old.
 
 [01:24:08] Art Bell:  
 A three-year-old.
@@ -2495,7 +2501,13 @@ Where this entity has come to me in my dream and basically told me that I can ha
 Yeah. Okay. Well, see, there was somebody here earlier who said who had made a deal with the devil, and he said one of the things you need to be sure of is that you are very specific about what you want.
 
 [01:41:37] Caller 28:  
-Right. Right. I heard that caller, and that's absolutely true. And it's something that I'm aware of. I've practiced witchcraft since I was 13 years old, so I'm definitely aware of the specifics.
+Right. Right. I heard that caller, and that's absolutely true. And it's something that I'm aware of. I've practiced witchcraft since I was 13 years old,
+
+[01:41:47] Art Bell:  
+Ah.
+
+[01:41:47] Caller 28:  
+So I'm definitely aware of the specifics.
 
 [01:41:49] Art Bell:  
 Yes.

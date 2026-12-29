@@ -1676,10 +1676,10 @@ That's what everybody said who's been there. That the words just and television 
 Yeah, and what was really amazing, well, to me, is other than steel, twisted steel, and just concrete dust, there was nothing recognizable. You know, you had office buildings, you had rugs, furniture, chairs, computers,
 
 [02:05:50] Art Bell:  
-Right.
+Right. Right.
 
 [02:05:51] Richard Picciotto:  
-Right. Glass. I didn't see a single piece of glass. I mean, everything was pulverized.
+Glass. I didn't see a single piece of glass. I mean, everything was pulverized.
 
 [02:05:55] Art Bell:  
 Pulverized.

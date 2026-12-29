@@ -113,10 +113,10 @@ We are vessels.
 We are vessels, and when it's time for us to leave, we leave this vessel.
 
 [00:08:12] Art Bell:  
-Right.
+Right. Right.
 
 [00:08:13] James Van Praagh:  
-Right. It's our schoolwork down here.
+It's our schoolwork down here.
 
 [00:08:14] Art Bell:  
 Okay, then why would a spirit then, James, hang around near its vessel?
@@ -164,7 +164,7 @@ You know, and we are energy. And I don't know how can you kill energy? I don't t
 Another vibration, another frequency, another dimension.
 
 [00:11:35] James Van Praagh:  
-Another dimension. So it's interdimensional. I think there are many, many dimensions. No.
+Another dimension. So it's interdimensional. I think there are many, many dimensions, you know.
 
 [00:11:40] Art Bell:  
 I think that a lot of science, a lot of physics, a lot of people like yourself are now beginning to talk about multiple dimensions, and I think that I'm a believer in it, James. I really think I'm a believer in multi dimensions. Now, do you think that science will ever find a way, in effect, to do what you do scientifically, to produce some sort of machine that would produce a frequency that would allow some sort of door to be opened between here and there?
@@ -1447,6 +1447,9 @@ Like they always seem to come around whenever I was down.
 [01:21:35] James Van Praagh:  
 Right. Of course.
 
+[01:21:36] Caller 1 (Ryan):  
+And, um-
+
 [01:21:37] Art Bell:  
 Yes.
 
@@ -1757,7 +1760,7 @@ Mhm.
 It changes the atmosphere.
 
 [01:32:52] Caller 5:  
-Okay.
+Okay, and-
 
 [01:32:53] Art Bell:  
 And so then it changes the reality.

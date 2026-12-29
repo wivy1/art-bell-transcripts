@@ -449,7 +449,13 @@ I have.
 Can you give us kind of a word picture of what is coming and when?
 
 [00:29:11] Wendy Lockwood:  
-Well, we have about two years at the very very most before the great finale will happen. There's going to be the great clash between the two forces, and Mars is going to play a part in it. Mars does not like what we're doing up there. They're not our friends; they never have been. That's why Mars is the god of war. That's why he was referred to as the god of war. Right. War.
+Well, we have about two years at the very very most before the great finale will happen. There's going to be the great clash between the two forces, and Mars is going to play a part in it. Mars does not like what we're doing up there. They're not our friends; they never have been. That's why Mars is the god of war. That's why he was referred to as the god of war.
+
+[00:29:44] Art Bell:  
+Right.
+
+[00:29:44] Wendy Lockwood:  
+War.
 
 [00:29:45] Art Bell:  
 Right.
@@ -818,10 +824,19 @@ Hi, Mickey.
 How are you?
 
 [00:52:14] Art Bell:  
-All right, Mickey.
+All right.
+
+[00:52:14] Wendy Lockwood:  
+Hello, Mickey.
 
 [00:52:14] Caller 4 (Mickey):  
-Good. I'd like to ask Dr. Lockwood a couple of different things. Yeah. First of all, what is her doctorate in?
+Good. I'd like to ask Dr. Lockwood a couple of different things.
+
+[00:52:20] Wendy Lockwood:  
+Yeah.
+
+[00:52:20] Caller 4 (Mickey):  
+First of all, what is her doctorate in?
 
 [00:52:24] Wendy Lockwood:  
 It's, my doctorate is in philosophy and psychology, Eastern.
@@ -3483,13 +3498,19 @@ Uh huh.
 Can I do that?
 
 [02:50:22] Mr. Fidget:  
-Yeah. You know,
+Yeah.
 
 [02:50:23] Art Bell:  
-I've got the one here.
+You know, I've got the one here.
 
 [02:50:24] Mr. Fidget:  
-Let me finish the mailing thing just so that it's done. Yeah. All right. Let me tell them what. So if you send me a self-addressed stamped envelope, I will send you some sort of information catalog with several different models of fidgets available and the costs and how long it'll take me to get them to you. If you send me a check or money order for $5, I will guarantee that you get some sort of a great fidget that you'll never be sorry to have gotten, and I can't say exactly what it's going to be because it depends on what I have stock on hand. But what I can say is I've never had anybody get one of my fidgets and then turn around and say, "Oh, I'm sorry, I got this." Because let's keep in mind, we live in a society where you go to a movie for 7 bucks, you get two hours, well, pardon me, 1 hour and 42 minutes of entertainment, right? And you leave with nothing. And if you want stress relief, you go to a therapist for 75 bucks an hour. So I think 5 bucks is a good deal.
+Well, let me finish the mailing thing just so that it's done, okay?
+
+[02:50:27] Art Bell:  
+Yeah, all right.
+
+[02:50:28] Mr. Fidget:  
+Then let me tell them what to- So if you send me a self-addressed stamped envelope, I will send you some sort of information catalog with several different models of fidgets available and the costs and how long it'll take me to get them to you. If you send me a check or money order for $5, I will guarantee that you get some sort of a great fidget that you'll never be sorry to have gotten, and I can't say exactly what it's going to be because it depends on what I have stock on hand. But what I can say is I've never had anybody get one of my fidgets and then turn around and say, "Oh, I'm sorry, I got this." Because let's keep in mind, we live in a society where you go to a movie for 7 bucks, you get two hours, well, pardon me, 1 hour and 42 minutes of entertainment, right? And you leave with nothing. And if you want stress relief, you go to a therapist for 75 bucks an hour. So I think 5 bucks is a good deal.
 
 [02:51:13] Art Bell:  
 No, it is. I've got to agree. I mean, I really do agree. It's just that you got to be sure you follow through with your fidget orders if you get a lot of them.
@@ -3519,7 +3540,13 @@ That was a renter. It was a company security guard. But you know, the thing is, 
 Well, why would they write tickets in 1970?
 
 [02:52:52] Mr. Fidget:  
-Yeah. Well, I don't know, or maybe someday I'll send you a copy of that ticket. It's hilarious. Who knows? It was a fluke. Maybe the guy was in another. I don't know. I can't say. All right. What I can say is I like fidgets and they work real good.
+Yeah. Well, I don't know, Art. Maybe someday I'll send you a copy of that ticket. It's hilarious. Who knows? It was a fluke. Maybe the guy was in another. I don't know. I can't say.
+
+[02:53:00] Art Bell:  
+All right, all right, all right.
+
+[02:53:01] Mr. Fidget:  
+What I can say is I like fidgets and they work real good.
 
 [02:53:03] Art Bell:  
 Well, actually, you know what? I've been sitting here. I'm a pretty heavy smoker. I've been fidgeting now for about an hour and a half at least, and not smoking. So.
@@ -3633,7 +3660,13 @@ No, I'm not broadcasting you. But we listen to a bunch of things. We listen to t
 And you rebroadcast the cops?
 
 [02:55:39] Caller 22 (Phil):  
-No, no, no, no, no. Well, maybe in an artistic format later after the date that it happens. Oh God. But yeah, we listen to.
+No, no, no, no, no. Well, maybe in an artistic format later after the date that it happens.
+
+[02:55:46] Art Bell:  
+Oh God.
+
+[02:55:49] Caller 22 (Phil):  
+But yeah, we listen to-
 
 [02:55:49] Art Bell:  
 What frequency are you on?
@@ -3939,7 +3972,7 @@ Okay, I thought I heard a little music on there in the background. There is. Let
 That's serious wisdom for you, Carl.
 
 [03:01:53] Caller 24 (Zach):  
-I believe that, and well, and I hate what I do. I hate me. I hate waiting tables. I do. I'm honest, you know. I try as honest as I get.
+I believe that, and well, and I hate what I do. I hate me. I hate waiting tables. I do. That's honest, you know. That's about as honest as I get.
 
 [03:02:01] Art Bell:  
 Well, then go find something that'll make you smile when you get up in the morning. All right, we've got a break here. It's the bottom of the hour, and I don't have the slightest idea what we're doing.
@@ -4539,7 +4572,13 @@ I'm in Albany, New York.
 Albany. I've never been in Albany, but we'll see what he has to say.
 
 [03:20:07] Caller 32:  
-Well, what I have to say is one thing that gets me up in the morning. You're asking a lot of those callers, Art Bell. Art Bell. Yeah, I set my clock for 12:55 Eastern Time, and that's why I work my schedule around. I work the Art Bell the first five hours of my morning every morning. That's what gets me up.
+Well, what I have to say is one thing that gets me up in the morning. You're asking a lot of those callers, Art Bell.
+
+[03:20:13] Mr. Fidget:  
+Art Bell gets you up in the morning.
+
+[03:20:13] Caller 32:  
+Gets me up. Yeah, I set my clock for 12:55 Eastern Time, and that's why I work my schedule around. I work the Art Bell the first five hours of my morning every morning. That's what gets me up.
 
 [03:20:21] Mr. Fidget:  
 Well, you know why I said that. I don't have anything against you personally. He was trying to hold open the lines for people that had fidgets, just so I could like talk to some of these people, and we could hear some reports from people that did it. But I can't fault you for wanting to call in because everybody's going to be able to do it.

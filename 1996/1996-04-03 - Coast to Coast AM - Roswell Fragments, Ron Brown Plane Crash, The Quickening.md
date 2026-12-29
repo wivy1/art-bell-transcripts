@@ -1755,10 +1755,22 @@ I was listening the other day when the fellow called and accused you of being on
 Yes.
 
 [02:06:54] Caller 22 (Joe):  
-And I wasn't aware that there were going to be more than one of them. At any rate, however many of them there are, I don't think you're it. And I know
+And I wasn't aware that there were going to be more than one of them.
+
+[02:06:59] Art Bell:  
+Well,
+
+[02:06:59] Caller 22 (Joe):  
+At any rate, however many of them there are, I don't think you're it. And I know
 
 [02:07:04] Art Bell:  
-I, I might be, though. I mean, I you know who knows? Any of us might be, and would we even know it?
+Thank you. I, I, I might be, though.
+
+[02:07:06] Caller 22 (Joe):  
+Yeah.
+
+[02:07:06] Art Bell:  
+I mean, I you know who knows? Any of us might be, and would we even know it?
 
 [02:07:10] Caller 22 (Joe):  
 Well, according to what I understand about the Antichrist, he's not going to be a really nice guy, but he's supposed to be pretty tricky too. So I don't know, maybe maybe one of us is. But if we were, I think who whichever one of us was it would know. The other thing I wanted to say to you is that

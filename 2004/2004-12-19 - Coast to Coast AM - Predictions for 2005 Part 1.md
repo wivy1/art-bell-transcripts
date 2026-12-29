@@ -860,7 +860,13 @@ It's a small town. They'll know who I am if I say where.
 That's all right. Is it getting cold up there?
 
 [00:46:35] Caller 15 (Andy):  
-Yeah, it's freezing. It's had some ice showers there yesterday. Lots of wind.
+Yeah, it's freezing. It's had some ice showers there yesterday.
+
+[00:46:39] Art Bell:  
+Ice showers.
+
+[00:46:40] Caller 15 (Andy):  
+Lots of wind.
 
 [00:46:41] Art Bell:  
 Ice showers.
@@ -2466,7 +2472,7 @@ Mm-hmm. And so -
 He paid for it to be up in 2000. It would be the he only paid for it to be there for 20 years.
 
 [02:04:49] Art Bell:  
-That's right.
+That's right. He's going to -
 
 [02:04:49] Caller 44 (Greg):  
 2005 would be 20 years.

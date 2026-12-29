@@ -179,7 +179,7 @@ What do you think the odds are that intelligent alien life would be friendly to 
 Well, you know, I think that.
 
 [00:30:08] Art Bell:  
-Be careful! I'm setting a trap for you. So.
+Be careful now, I'm setting a trap for you. So-
 
 [00:30:11] David Grinspoon:  
 Yeah. Okay. Well, that's good. That's good. I'm ready. I hope I'm ready for your trap. But you know, again, you know, I have to say that it's very speculative question, and in this field, I think ultimately we will learn the answers through exploration and through discovery, not through our own speculation. As clever as we think we are, it's fun to speculate. I kind of like, you know, Carl Sagan used to have these arguments that any species that survived to sort of explore the galaxy and survived its own technological infancy and survived the development of weapons of mass destruction would have had to have a kind of moral development to keep pace with that technological development that if you know if they were too warlike and hostile and you know sort of primitive in that sense that they wouldn't survive the advent of very advanced technology and you can see that danger in ourselves that you know in our own development that we may not survive our own technology because of our warlike tendencies. So there is this argument that there's sort of a selection effect that those species that live a long time and learn to handle themselves in an era of advanced technology are going to be less warlike and less aggressive in that sense, and that maybe there's that filter so that advanced species might not have those aggressive tendencies. And yeah, I kind of like that argument, but you know I've heard counter arguments that are also hard to refute that a very advanced species might find it advantageous to be kind of paranoid and aggressive and respond to possible threats by wiping them out so that they don't have to worry about them, and so you can imagine, you know, I don't like to, but I can imagine a very advanced species that would also be very sort of aggressive and paranoid and destructive, and just decide that it doesn't want to live with other species that could potentially be threats.
@@ -304,7 +304,7 @@ You know, I'm not going to lie. It was a little bit scary at first but then it w
 For long periods, Doctor?
 
 [00:55:37] David Grinspoon:  
-No, no. The acceleration is-
+No, no. The acceleration is very-
 
 [00:55:39] Art Bell:  
 No, no, no, no, no. I meant that to ask if human beings can withstand the environment of space for long periods.
@@ -352,7 +352,13 @@ Yeah, you know, the initial Virgin Galactic flights cost a couple hundred thousa
 Well, it's amazing to me that we went to the moon all those decades ago now, and have not been back, much less planned seriously for anything to go to Mars, which would be, I guess, the first close point of interest. Not that it's that close, but I mean, comparatively to anything else, and we've sort of slowed down, and if not almost stopped, and it's a shame, isn't it?
 
 [01:03:46] David Grinspoon:  
-Yeah, I mean, it's weird to me that Apollo is sort of an ancient history now because that was such an important event in history and but in my personal history in my life and I think really every space scientist and a lot of other people of my generation, you know, Apollo was a pivotal moment. I was in fourth grade when humans landed on the moon and it was you know it's one of my first vivid memories of staying up and watching that and I just assumed that that was what people would be doing and you know when I saw the movie 2001 as a kid right around the same time, I assumed that- that seemed so real. I assumed that in you know the 21st century, people would be all over the solar system, and that I as an adult, would be living and working in space. It seemed totally credible at that time, with the way things were going. And then, as you say, things slowed down after Apollo. A lot of things were canceled. We, you know, other priorities became more important. And you know, it was shocking to me to realize that when I was teaching astronomy at the University of Colorado, that I had college students that were not alive at the time of Apollo, and that in fact, you know, saw that as just something in history lessons. And you know, it's like, wait a minute, this was this wasn't supposed to be the future that we were going to have, so in light of that, it's very exciting now to see space exploration, you know, about to explode again, and a lot of people prepared to go into space, and in fact, to have the opportunity myself to go into space now that you know I assumed was the sort of dream I had to abandon as a dream of childhood that now is suddenly coming back to life, and I think well, I probably will get to go into space after all, and that's exciting to me.
+Yeah, I mean, it's weird to me that Apollo is sort of an ancient history now because that was such an important event in history and but in my personal history in my life and I think really every space scientist and a lot of other people of my generation, you know, Apollo was a pivotal moment. I was in fourth grade when humans landed on the moon and it was you know it's one of my first vivid memories of staying up and watching that and I just assumed that that was what people would be doing and you know when I saw the movie 2001 as a kid right around the same time, I assumed that- that seemed so real. I assumed that in you know the 21st century, people would be all over the solar system, and that I as an adult, would be living and working in space. It seemed totally credible at that time, with the way things were going. And then, as you say, things slowed down after Apollo. A lot of things were canceled. We, you know, other priorities became more important. And you know, it was shocking to me to realize that when I was teaching astronomy at the University of Colorado, that I had college students that were not alive at the time of Apollo, and that in fact, you know, saw that as just something in history lessons. And you know, it's like, wait a minute, this was this wasn't supposed to be the future that we were going to have, so in light of that, it's very exciting now to see space exploration, you know, about to explode again, and a lot of people prepared to go into space, and in fact, to have the opportunity myself to go into space now that you know I assumed was the sort of dream I had to abandon as a dream of childhood that now is suddenly coming back to life, and I think well, I probably will get to go into space after all, and that's-
+
+[01:05:44] Art Bell:  
+Mm-hmm.
+
+[01:05:44] David Grinspoon:  
+That's exciting to me.
 
 [01:05:46] Art Bell:  
 It's very exciting. You're studying Titan, which you claim is a fascinating and strangely Earth-like place. Correct?
@@ -514,7 +520,13 @@ Well, I guess so. I mean, you know, it's funny because I think that there are, a
 There sure are. Have you seen a UFO?
 
 [01:33:44] David Grinspoon:  
-Yes. You didn't expect me to say that, did you?
+Yes.
+
+[01:33:46] Art Bell:  
+Tell me about it.
+
+[01:33:46] David Grinspoon:  
+You didn't expect me to say that, did you?
 
 [01:33:48] Art Bell:  
 No, I didn't. No, of course not. Wasn't in the questions, and but I've got a reason for asking. Describe what you've seen.

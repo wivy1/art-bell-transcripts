@@ -1856,7 +1856,13 @@ Yes, that's exactly right. In fact,
 Like an aneurysm?
 
 [02:00:02] Charles Ostman:  
-Well, let me explain a little bit further. If I may, I actually testified to the FDA last year on exactly this topic, and what I testified about was the following. In and hopefully I can answer the question directly, but here's what I'm leading up to. In current regulatory or compliance codes, as the FDA dictates, there's two very distinct but separate areas of medicine. One's to do with chemistry that has drugs, which you inoculate to hopefully change a condition. The other is in machines or devices, where nanotechnology comes in and sort of combining the two. We're now looking at very specifically sort of molecule sized things, like little machines almost, that really can go in and in fact correct for a situation before it even happens.
+Well, let me explain a little bit further. If I may, I actually testified to the FDA last year on exactly this topic, and what I testified about was the following. In and hopefully I can answer the question directly, but here's what I'm leading up to. In current regulatory or compliance codes, as the FDA dictates, there's two very distinct but separate areas of medicine. One's to do with chemistry that has drugs, which you inoculate to hopefully -
+
+[02:00:25] Art Bell:  
+Right.
+
+[02:00:25] Charles Ostman:  
+Change a condition. The other is in machines or devices. Where nanotechnology comes in, it's sort of combining the two. We're now looking at very specifically sort of molecule sized things, like little machines almost, that really can go in and in fact correct for a situation before it even happens.
 
 [02:00:41] Art Bell:  
 I'm curious, Charles, if such a thing, a little machine, existed, would that little machine be classified as a pharmaceutical, or would it be classified- I, I mean, it's not a chemical exactly, so-

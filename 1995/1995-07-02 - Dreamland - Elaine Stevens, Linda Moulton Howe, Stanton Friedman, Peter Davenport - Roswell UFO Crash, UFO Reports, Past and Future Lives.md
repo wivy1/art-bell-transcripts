@@ -1250,7 +1250,19 @@ Well,
 This is a schoolhouse. I kind of view these lives that we live as an opportunity to learn. It's a schoolhouse.
 
 [01:25:24] Art Bell:  
-It's a schoolhouse. Toward the eventual goal of perfection. Yes. All right. Now, now his first question.
+It's a schoolhouse.
+
+[01:25:25] Elaine Stevens:  
+Mm-hmm.
+
+[01:25:26] Art Bell:  
+Toward the eventual goal of perfection?
+
+[01:25:29] Elaine Stevens:  
+Yes.
+
+[01:25:29] Art Bell:  
+All right. Now, now his first question. It's a good one.
 
 [01:25:32] Elaine Stevens:  
 It's a long way from that point.

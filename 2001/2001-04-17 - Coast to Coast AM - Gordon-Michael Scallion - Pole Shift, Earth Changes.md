@@ -1268,10 +1268,16 @@ Oh yes. Are these crop circles, to rip off your book title, Notes from the Cosmo
 They are. They are messages. Some of them actually show the dynamics of where they are mathematically, trying to show where they come from. Some of them show, if you study them, you'll see that their positions in the heavens, the Earth's position to other bodies, and so it's based on a scientific- because, you know, when we think of consciousness or even ghosts, we think they're just like us, except that they're dead. Well, there's other consciousnesses that don't understand language as we know it. Their language could be a language of mathematics or color, but not necessarily communications the way that we would expect it to be.
 
 [02:03:02] Art Bell:  
-In any general sense, are you able to say whether you believe crop circles are instructional warnings, simple scribblings, you know, like gang graffiti on a wall, or, you know, or what? In that spectrum?
+In any general sense, are you able to say whether you believe crop circles are instructional, warnings, simple scribblings, you know, like gang graffiti on a wall, or, you know-
+
+[02:03:17] Gordon-Michael Scallion:  
+Or what?
+
+[02:03:17] Art Bell:  
+In that spectrum, yeah. What?
 
 [02:03:19] Gordon-Michael Scallion:  
-Yeah. What I see the Ethereans, the creators of the crop circles, as intelligences that I guess the closest thing I could relate to it on Earth would be is if we had masters that came to the Earth and tried to teach us about compassion, like the Buddha, or love, like the Christ, or any other different masters that are on the Earth today, of which there are many, all trying to convey some message that would elevate humanity. The Ethereans are like that; they are masters, and so their messages are designed to make us aware of them. And therefore, the goal for them is that there is no death. That consciousness is a stream that we all continue on. We're living in a physical body this time. We may be in a physical body in our next incarnation, or we may not. We may be in the Etherean realms or some other realms.
+I see the Ethereans, the creators of the crop circles, as intelligences that I guess the closest thing I could relate to it on Earth would be is if we had masters that came to the Earth and tried to teach us about compassion, like the Buddha, or love, like the Christ, or any other different masters that are on the Earth today, of which there are many, all trying to convey some message that would elevate humanity. The Ethereans are like that; they are masters, and so their messages are designed to make us aware of them. And therefore, the goal for them is that there is no death. That consciousness is a stream that we all continue on. We're living in a physical body this time. We may be in a physical body in our next incarnation, or we may not. We may be in the Etherean realms or some other realms.
 
 [02:04:17] Art Bell:  
 So-

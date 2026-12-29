@@ -122,7 +122,13 @@ They took a beautiful picture of it too, which I hope will appear in the magazin
 I know, but they've got photographic evidence.
 
 [00:10:45] Whitley Strieber:  
-They have a photo. It's not hard evidence, not as hard as like the Ed Walters pictures because there's no detail. Right. But it's a lovely shot of this object of, and Tim Greenfield-Sanders, the photographer, told me it captures the red color of it beautifully. It's a time exposure, so it's just basically a streak of red light, and you can see the dunes and so forth. But I'm sure it's a beautiful picture, and I would love to see it in the magazine.
+They have a photo. It's not hard evidence, not as hard as like the Ed Walters pictures because there's no detail.
+
+[00:10:51] Art Bell:  
+Right.
+
+[00:10:51] Whitley Strieber:  
+But it's a lovely shot of this object of, and Tim Greenfield-Sanders, the photographer, told me it captures the red color of it beautifully. It's a time exposure, so it's just basically a streak of red light, and you can see the dunes and so forth. But I'm sure it's a beautiful picture, and I would love to see it in the magazine.
 
 [00:11:09] Art Bell:  
 Okay, now the picture that I saw, the one that we've got up there right now. What is that?
@@ -1853,7 +1859,13 @@ And we found the pilot, and you know he was you know Syrian army officer. He was
 Sure.
 
 [02:26:06] Caller 3 (Todd):  
-As far as Incidentials like books, very anything. You know what I'm talking about. Sure, of course. This weirded us out to a very large effect, and.
+As far as incidentals like books, very-anything. You know what I'm talking about.
+
+[02:26:13] Derrel Sims:  
+Sure, of course.
+
+[02:26:16] Caller 3 (Todd):  
+But this, this weirded us out to a very large effect, and.
 
 [02:26:20] Art Bell:  
 Well, listen, I appreciate the story.

@@ -1013,7 +1013,13 @@ It's paralyzed, but in every other way, that the head on the new monkey worked.
 All the brain really needs is continued blood flow.
 
 [01:13:23] Art Bell:  
-Well, there you are. There you are. So then, why could we not, in modern science, keep the blood flow going if necessary by a machine? After all, we can keep it going to a heart, right?
+Well, there you are. So-
+
+[01:13:24] Tess Gerritsen:  
+There you are.
+
+[01:13:24] Art Bell:  
+So, so then, why could we not, in modern science, keep the blood flow going if necessary by a machine? After all, we can keep it going to a heart, right?
 
 [01:13:35] Tess Gerritsen:  
 You know, that to me, that is just a nightmare scenario. Where do you come up with this stuff?

@@ -31,7 +31,13 @@ Hello there, Art.
 Hello there. Oh, Fritz!
 
 [00:18:52] Caller 1 (Fritz):  
-That's Fritz. Yes. Well, we're going to have predictions again, and we have been talking. I mean, your show has been talking about earth changes quite a bit, especially with Floyd and the earthquake in Taiwan.
+That's Fritz. Yes.
+
+[00:18:53] Art Bell:  
+Yes.
+
+[00:18:53] Caller 1 (Fritz):  
+Well, we're going to have predictions again, and we have been talking. I mean, your show has been talking about earth changes quite a bit, especially with Floyd and the earthquake in Taiwan.
 
 [00:19:03] Art Bell:  
 That's right. That's right. Yes.
@@ -571,7 +577,7 @@ So he pissed them off.
 And that is a death penalty for entire planet.
 
 [00:39:29] Art Bell:  
-I see. So the entire planet's demise should be blamed on Bill Clinton. That's a pretty heavy load. All right. Well, thank you very much. So we apparently drop some bombs or something on somebody else without our knowledge, and they're ticked off and they're going to blow our sun up. October 3rd. Well, that doesn't give us much time. What the hell's today? Oh man. Sometimes, since it's already the 29th. West of the Rockies, you're on the air.
+I see. So the entire planet's demise should be blamed on Bill Clinton. That's a pretty heavy load. All right. Well, thank you very much. So we apparently drop some bombs or something on somebody else without our knowledge, and they're ticked off and they're going to blow our sun up. October 3rd. Well, that doesn't give us much time. What the hell's today? Oh man. Some time zones it's already the 29th. West of the Rockies, you're on the air.
 
 [00:40:04] Caller 6 (Andy):  
 Hello, Art. This is Andy from Clackamas, Oregon.
@@ -595,10 +601,10 @@ I've been told that. Yes.
 Oh, you've been told that.
 
 [00:40:15] Art Bell:  
-I have. Yes. People have noticed.
+I have. Yes. People have noticed that.
 
 [00:40:17] Caller 6 (Andy):  
-I didn't know if you knew.
+Well, I didn't know if you knew.
 
 [00:40:18] Art Bell:  
 Yes, I guess to do with Peter Davenport and the sightings here on the West Coast.
@@ -1297,7 +1303,19 @@ Right?
 Then, at some period of time, the whole reality of being in a body will come up as a controversy, as something to encounter. That's four thousand.
 
 [01:52:42] Art Bell:  
-That's 4000. Now, this is just shortly now will be 2000. Yeah. And imagine, John, if you'd been back at 1000, trying to imagine what would be in 2000, you could not have, in a gazillion years, imagined this because it would all be magic.
+That's 4000. Now,
+
+[01:52:43] John Hogue:  
+Yeah.
+
+[01:52:43] Art Bell:  
+this is just shortly now will be 2000.
+
+[01:52:47] John Hogue:  
+Yeah.
+
+[01:52:47] Art Bell:  
+And imagine, John, if you'd been back at 1000, trying to imagine what would be in 2000, you could not have, in a gazillion years, imagined this because it would all be magic.
 
 [01:53:02] John Hogue:  
 Oh yes, in the opening of my book, I talk about that. How you know, if people in the year 1,000 could see our cities, could see our clean streets, our clean bodies, healthy compared to people of medieval times, they would have seen us, and perhaps did see us as the people who were translated into paradise.

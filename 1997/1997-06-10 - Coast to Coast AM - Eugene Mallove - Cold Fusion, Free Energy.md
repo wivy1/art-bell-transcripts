@@ -2306,10 +2306,16 @@ Yeah, just for sure. Because I don't.
 Go to such trouble? I mean, why not just have them come down and hover over the Space Needle for a while? Wouldn't that be cool?
 
 [02:58:14] Caller 22 (Morris the Cat):  
-Ah, no. Because following every movie, every book that we supposedly had, when they come down, there's always someone that provokes them, pisses them off, shoots them, kills them, or as Independence Day. Right.
+Ah, no. Because following every movie, every book that we supposedly had, when they come down, there's always someone that provokes them, pisses them off, shoots them, kills them-
+
+[02:58:25] Art Bell:  
+Uh-huh.
+
+[02:58:25] Caller 22 (Morris the Cat):  
+Or as Independence Day.
 
 [02:58:27] Art Bell:  
-Well, why would you assume it would be any different? I've already had calls from people who said, "I saw a saucer, and I shot at it."
+Right. Well, why would you assume it would be any different? I've already had calls from people who said, "I saw a saucer, and I shot at it."
 
 [02:58:34] Caller 22 (Morris the Cat):  
 Right. Ah, I say it's too far from it. I mean, even if they were to shoot at it,

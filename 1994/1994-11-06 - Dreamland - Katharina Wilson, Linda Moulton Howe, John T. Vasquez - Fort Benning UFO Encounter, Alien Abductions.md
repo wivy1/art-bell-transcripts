@@ -624,7 +624,13 @@ I'm pretty much sure that I'm seeing hybrids with very human characteristics and
 Do you think they- do you think they're down here walking about?
 
 [00:54:13] Katharina Wilson:  
-I think it's possible. Yeah, I think it's probable. Probable. Probable. Yeah. After- well, you know, and that's not something I say lightly. It's something that maybe three years ago, if somebody had said this to me, I would have said, "No. I don't think it's probable." But the different types of hybrids I've seen and how human they can look is just, and other people, you know, describing the same types of beings. I think it's probable. All right.
+I think it's possible. Yeah, I think it's probable.
+
+[00:54:17] Art Bell:  
+Probable.
+
+[00:54:18] Katharina Wilson:  
+Probable. Yeah. After- well, you know, and that's not something I say lightly. It's something that maybe three years ago, if somebody had said this to me, I would have said, "No. I don't think it's probable." But the different types of hybrids I've seen and how human they can look is just, and other people, you know, describing the same types of beings. I think it's probable. All right.
 
 I've seen three, four different types of beings that I would classify as greys, very short, three-foot-tall, floating gray skin being to a seven-foot-tall gray being with the big head and the big round black eyes.
 

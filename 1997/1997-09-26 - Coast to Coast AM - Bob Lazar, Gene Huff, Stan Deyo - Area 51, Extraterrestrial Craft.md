@@ -2528,10 +2528,16 @@ No, we never got to that. That was certainly further down the line. But it was i
 All right, listen. I want to give you guys have been so good. I want to give you an opportunity to plug something or another. You've got a tape, I know, Gene. How do people get? Can you still get that tape or not?
 
 [03:49:52] Bob Lazar:  
-Yeah, you can. Well, actually, that the reason that tape is in existence was so I didn't have to do any interviews, and I used to just give that out to people because I absolutely loathed doing interviews. But we found people were selling it instead. Yeah.
+Yeah, you can. Well, actually, that the reason that tape is in existence was so I didn't have to do any interviews, and I used to just give that out to people because I absolutely loathed doing interviews.
+
+[03:50:05] Art Bell:  
+I know.
+
+[03:50:05] Bob Lazar:  
+But we found people were selling it instead. Yeah.
 
 [03:50:08] Gene Huff:  
-But all right, they can get to your website, to our website, and everything's on there. And then in fact, we never advertise it or anything. We'll, I'll cook up something. We'll give a some sort of discount, knock it down for Art Bell listeners. If people are interested in buying it, we'll, I'll go ahead and discount the tape and the poster on that web page if they mention Art Bell.
+But Art, they can, they can get to your website, to our website, and everything's on there. And then in fact, we never advertise it or anything. We'll, I'll cook up something. We'll give a some sort of discount, knock it down for Art Bell listeners. If people are interested in buying it, we'll, I'll go ahead and discount the tape and the poster on that web page if they mention Art Bell.
 
 [03:50:28] Art Bell:  
 All right, but not everybody has a computer, so. Okay.

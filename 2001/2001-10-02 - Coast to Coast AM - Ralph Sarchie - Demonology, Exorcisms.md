@@ -1336,10 +1336,10 @@ Yes, I do.
 Now that surprises me. After what we just talked about with regard to parapsychologists in general, you work with psychics.
 
 [01:40:34] Ralph Sarchie:  
-Yes.
+Yes. Yes.
 
 [01:40:35] Art Bell:  
-Yes. In what way?
+In what way?
 
 [01:40:37] Ralph Sarchie:  
 Well, usually these psychics have a religious background. For a number of years, I was working with Brother Andrew, who was in religious life. He had an extremely powerful gift. His abilities were very, very powerful, and they were centered around God. And there are other psychics that I work with that have a religious tone to what they do. I really don't work with every psychic that I meet because I have to trust their judgment, and until they could prove to me that you know they do have a gift, and it is coming from God. You know I wouldn't be so quick to, you know, listen to what they have to say.

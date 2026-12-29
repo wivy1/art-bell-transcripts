@@ -633,10 +633,10 @@ I don't know what to call them.
 Well, what do they look like?
 
 [01:02:07] Caller 4:  
-It depends. I think it depends on how emotional I am. I am. It's the only way I've been able to figure it out.
+It depends. I think it depends on how emotional I am. Um, that's the only way I've been able to figure it out, and, and -
 
 [01:02:17] Art Bell:  
-And describe one as best you can.
+Describe one as best you can.
 
 [01:02:20] Caller 4:  
 Well, I can. I'll just- How about if I describe one at each end of the spectrum? There's been one, one or two that I've seen in incredible detail. An old man with a beard, standing over my bed, looking at me. I didn't feel scared, but I felt pretty strange. I had to acknowledge his presence. I mean, I knew he was there. He knew I was where I was, but
@@ -949,7 +949,13 @@ I found it interesting the other day. The History Channel was playing a bunch of
 Oh, yeah.
 
 [01:25:13] Caller 9 (Jay):  
-I'm calling in reference to. This goes back a few years. There was a lady in Lemont, Illinois, that had a sighting of a triangular-shaped UFO. Made no sound, and then later on there was a Sandusky, Ohio, policeman or wife of a policeman that had a similar sighting. Well, I was coming out of I'm a truck driver and I was coming out of Darien, Wisconsin, going over towards Beloit. Right. And I was, you know, I-43 runs east and west at that point, and I was looking up in the sky, looking at Jupiter, and just to the right of it, there was a-
+I'm calling in reference to. This goes back a few years. There was a lady in Lemont, Illinois, that had a sighting of a triangular-shaped UFO. Made no sound, and then later on there was a Sandusky, Ohio, policeman or wife of a policeman that had a similar sighting. Well, I was coming out of I'm a truck driver and I was coming out of Darien, Wisconsin, going over towards Beloit.
+
+[01:25:45] Art Bell:  
+Right.
+
+[01:25:45] Caller 9 (Jay):  
+And I was, you know, I-43 runs east and west at that point, and I was looking up in the sky, looking at Jupiter, and just to the right of it, there was a-
 
 [01:25:58] Art Bell:  
 This was as you were moving?
@@ -1714,13 +1720,7 @@ Okay, well, how about chemtrails?
 How about them?
 
 [01:52:05] Caller 21:  
-You remember?
-
-[01:52:06] Art Bell:  
-I remember.
-
-[01:52:06] Caller 21:  
-Er, I see. It was last summer. I called in and said that I was telling the neighbors I about chemtrails and stuff. And I called in and told you, and you said, "Well, they better listen because they're coming." And then you had Major Ed Dames on.
+You remember, remember, er, let's see, it was last summer. I called in and said that I was telling the neighbors I about chemtrails and stuff. And I called in and told you, and you said, "Well, they better listen because they're coming." And then you had Major Ed Dames on.
 
 [01:52:21] Art Bell:  
 Yes.

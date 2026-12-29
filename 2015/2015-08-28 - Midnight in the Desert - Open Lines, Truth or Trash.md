@@ -663,16 +663,22 @@ This cat was stuck up in a tree about 60 feet in the air. I did not know what to
 Oh, good Lord.
 
 [00:28:58] Caller 15 (Pete):  
-And I'm sitting out there for three days, calling with a bowl of food, shaking it.
+And I'm sitting out there for three days, calling with a bowl of food, shaking it, this cat.
 
 [00:29:04] Art Bell:  
-I get right. Got it.
+I get... Right. Got it.
 
 [00:29:05] Caller 15 (Pete):  
-Yelling his name, obviously.
+Yelling his name, obviously. Retard.
 
 [00:29:07] Art Bell:  
-We've got to get to the end of the story. Calling him retard, yes.
+Right. We've got to get to the end of the story.
+
+[00:29:09] Caller 15 (Pete):  
+Okay.
+
+[00:29:09] Art Bell:  
+Calling him retard, yes.
 
 [00:29:10] Caller 15 (Pete):  
 That's it. That well, that's pretty much it. Three days. I'm up looking up at the tree, yelling "retard."
@@ -1596,7 +1602,13 @@ Unbelievable. Hey, listen, get on the CB and let them know we're back.
 I don't have a CB. They got cell phones now.
 
 [00:57:57] Art Bell:  
-What kind of truck doesn't have a CB? Okay, all right. Thank you, Richard. All right. See you later. That's amazing that we get people like that on a truck. That is really cool. All right, let's try Tyler. I think. Hello, Tyler.
+What kind of truck doesn't have a CB? Okay, all right. Thank you, Richard.
+
+[00:58:01] Caller 26 (Richard):  
+All right.
+
+[00:58:02] Art Bell:  
+All right. See you later. That's amazing that we get people like that on a truck. That is really cool. All right, let's try Tyler. I think. Hello, Tyler.
 
 [00:58:14] Caller 27 (Tyler):  
 Hello, Art.
@@ -2826,7 +2838,13 @@ That's true, true, true. And who's left, Ed?
 Yes, sir. I'm going to say trash. The part about him sleeping in the car is what broke it for me. So.
 
 [01:37:25] Art Bell:  
-Gotcha. All right. Well. So. Fair enough. Now the truth, please.
+Gotcha. All right. Well. So.
+
+[01:37:29] Caller 39 (Frank):  
+Fair enough.
+
+[01:37:29] Art Bell:  
+Now the truth, please.
 
 [01:37:33] Caller 39 (Frank):  
 Yes, absolutely true, 100%. I, as I said, I was about, let's see, 16, 17 when that happened.

@@ -309,8 +309,8 @@ Really?
 [00:18:09] Caller 3 (Chris):  
 There's lots of evils in this world, and like there's forces other than yourself that can lure you to them.
 
-[00:18:21] Art Bell:  
-What- what kind of temptation do you think you might have had from the devil?
+[00:18:20] Art Bell:  
+Mm. What- what kind of temptation do you think you might have had from the devil?
 
 [00:18:26] Caller 3 (Chris):  
 I was tempted to use drugs.
@@ -1987,10 +1987,16 @@ Right.
 I, I-
 
 [02:18:19] Art Bell:  
-And- or no, the point I'm trying to get to here is that you originally listened to my program, heard GMS Gordon-Michael Scallion, heard what he said, allowed no doubt these scientists to hear it. They said, "Ah, baloney." Went away, came back about a week later, and said, basically, I'll let you.
+And- or no, the point I'm trying to get to here is-
+
+[02:18:21] Dorian Weisel:  
+Okay.
+
+[02:18:22] Art Bell:  
+That you originally listened to my program, heard GMS Gordon-Michael Scallion, heard what he said, allowed no doubt these scientists to hear it. They said, "Ah, baloney." Went away, came back about a week later, and said, basically, I'll let you-
 
 [02:18:40] Dorian Weisel:  
-Feasible?
+It's feasible.
 
 [02:18:41] Art Bell:  
 It's feasible.

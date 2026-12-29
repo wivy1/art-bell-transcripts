@@ -578,7 +578,13 @@ Which is this frog sweat? Sapo was how they described it.
 The stuff we were talking about.
 
 [01:09:43] Peter Gorman:  
-Yeah, this is just the goo from a frog, gently scraped. It's the actually kind of the protection that some tree this particular tree frog had against constrictor snakes who might swallow it, and the frog would, you know, get frightened and pass this material out, and the snake then presumably spits the frog out rather than crushing it. And in the human body, almost well, there were 73 separate proteins that interact with the human body, and the human body deals with them as if they were produced by itself, including a naturally occurring opioid, which is you know very similar to opium, from which you know, morphine is derived, which now has hit the news last week with a similar sweat from a different frog, but a you know very, very similar frog as a potential for an analgesic that would be much much more potent than morphine,
+Yeah, this is just the goo from a frog, gently scraped. It's the actually kind of the protection that some tree this particular tree frog had against constrictor snakes who might swallow it, and the frog would, you know, get frightened and pass this material out, and the snake then presumably spits the frog out rather than crushing it. And in the human body, almost well, there were 73 separate proteins that interact with the human body, and the human body deals with them as if they were produced by itself, including a naturally occurring opioid, which is you know very similar to opium, from which you know, morphine is derived,
+
+[01:10:32] Art Bell:  
+Yeah.
+
+[01:10:33] Peter Gorman:  
+which now has hit the news last week with a similar sweat from a different frog, but a you know very, very similar frog as a potential for an analgesic that would be much much more potent than morphine,
 
 [01:10:49] Art Bell:  
 Non-addictive. Is that correct?
@@ -1532,7 +1538,19 @@ Yeah. I can imagine why a lot of supermarkets wouldn't want to carry it. But my 
 All right, no, that's a really actually a really good question. I think a lot of people worry that if they have a subscription, they're on a list somewhere, are they?
 
 [02:06:46] Peter Gorman:  
-No, they're on our your list, our list. Our list has never been accessed, but I could speak until I'm blue in the face, and a lot of people still wouldn't believe that. But no, we do have free speech in this country, and it would be headlines if a governmental organization said we want your subscriber list. I mean, even the media that don't like us wouldn't stand for that. As far as why do we deliver it in a brown bag? If somebody prefers it in a see-through, that's fine. But on the other hand, we know that in some communities, people would get singled out, or it would become the talk of the town, or a postman would point it out, and in other communities, you know, which might not be what somebody likes, and in other communities, the postman would simply keep it. So and get a free sub that way. So we think a plain wrapper is the simplest way to go. It is adult material. It's not meant for kids, and you know, most other adult material of any type is going to be sent in a brown bag, and we just follow that route.
+No, they're on our-
+
+[02:06:49] Art Bell:  
+Your list.
+
+[02:06:49] Peter Gorman:  
+Our list.
+
+[02:06:50] Art Bell:  
+Yeah.
+
+[02:06:50] Peter Gorman:  
+Our list has never been accessed, but I could speak until I'm blue in the face, and a lot of people still wouldn't believe that. But no, we do have free speech in this country, and it would be headlines if a governmental organization said we want your subscriber list. I mean, even the media that don't like us wouldn't stand for that. As far as why do we deliver it in a brown bag? If somebody prefers it in a see-through, that's fine. But on the other hand, we know that in some communities, people would get singled out, or it would become the talk of the town, or a postman would point it out, and in other communities, you know, which might not be what somebody likes, and in other communities, the postman would simply keep it. So and get a free sub that way. So we think a plain wrapper is the simplest way to go. It is adult material. It's not meant for kids, and you know, most other adult material of any type is going to be sent in a brown bag, and we just follow that route.
 
 [02:07:54] Art Bell:  
 All right, that's a good answer. West of the Rockies, you're on the air with Peter Gorman. Good morning.

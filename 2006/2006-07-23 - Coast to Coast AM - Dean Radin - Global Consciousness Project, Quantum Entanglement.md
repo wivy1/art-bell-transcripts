@@ -273,7 +273,13 @@ Go ahead.
 Okay, Dean. Can you give us and the audience a little bit of a sort of a 101 on what was going on at Princeton? The - I presume the experiment is still going on. I think it's on the web. People can actually log on and see the little eggs chirping away. That experiment is still underway, correct?
 
 [00:44:07] Dean Radin:  
-It's still going. Yes. Yeah, you're talking about the Global Consciousness Project,
+It's still going. Yes. Yeah, you're talking
+
+[00:44:09] Art Bell:  
+Can you -
+
+[00:44:09] Dean Radin:  
+about the Global Consciousness Project,
 
 [00:44:12] Art Bell:  
 Right?

@@ -1094,7 +1094,13 @@ Yes, hello, Mr. Jason, and hello, Mr. Bell.
 Hi, where are you, sir?
 
 [01:29:27] Caller 5 (Ethan):  
-My name is Ethan, and I live in Van Nuys, California. All right. My question isn't exciting as yours, Mr. Bell, but I just have a question for Mr. Jason. That this is just a curious question: Is there any laws regarding blowing out an attacker's kneecap?
+My name is Ethan, and I live in Van Nuys, California.
+
+[01:29:31] Art Bell:  
+All right.
+
+[01:29:31] Caller 5 (Ethan):  
+My question isn't exciting as yours, Mr. Bell, but I just have a question for Mr. Jason. That this is just a curious question: Is there any laws regarding blowing out an attacker's kneecap?
 
 [01:29:45] Alexander Jason:  
 Well, okay, what you're saying is, can I shoot to wound?
@@ -1102,8 +1108,11 @@ Well, okay, what you're saying is, can I shoot to wound?
 [01:29:47] Art Bell:  
 Yeah.
 
+[01:29:48] Caller 5 (Ethan):  
+Yeah.
+
 [01:29:48] Alexander Jason:  
-Yeah. Essentially, and well, that is that. There's really there's no legal difference in shooting to wound or shooting to kill. Using deadly force is using deadly force, whether you shot him the kneecap or you shot him in the head or you shot him in the hand. difference legally as far as whether you're allowed to use the gun. So it's not a situation to say, well, I know I wasn't allowed to use deadly force because my life wasn't threatened, so I just shot him in the knee. That that won't work.
+Essentially, and well, that is that. There's really there's no legal difference in shooting to wound or shooting to kill. Using deadly force is using deadly force, whether you shot him the kneecap or you shot him in the head or you shot him in the hand. difference legally as far as whether you're allowed to use the gun. So it's not a situation to say, well, I know I wasn't allowed to use deadly force because my life wasn't threatened, so I just shot him in the knee. That that won't work.
 
 [01:30:12] Caller 5 (Ethan):  
 Okay, so but you, if you are threatened, you can't shoot them in the kneecap. And I know in some cases if you shoot them in the kneecap, they'll lose their leg from the knee down.

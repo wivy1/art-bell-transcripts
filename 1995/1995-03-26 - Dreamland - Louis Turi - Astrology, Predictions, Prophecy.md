@@ -246,8 +246,12 @@ But trust me, the year 2000 will be coming by, and there will be still people fi
 No, I'm glad. I'm glad. I want the Californians to hear this. The news has not been good for them, so I'm glad to give them some good news.
 
 [00:17:59] Louis Turi:  
-We see you have to understand also with the constant progress of technology and its financial potential in reaching the entire world. You know, for example, CNN more and more sourceable casting corporation upon every day now to attract more viewer, viewer and financial support. Obviously, they desperately need rating, and you understand that. I do.
+We see you have to understand also with the constant progress of technology and its financial potential in reaching the entire world. You know, for example, CNN more and more sourceable casting corporation upon every day now to attract more viewer, viewer and financial support. Obviously, they desperately need rating, and you understand that.
 
+[00:18:18] Art Bell:  
+I do.
+
+[00:18:19] Louis Turi:  
 Combined with all sorts of negativity, okay? These people have you know this pulling, breathtaking negative news and program, okay? And all these people in California are forced to swallow that dirt, you know, and it's bad.
 
 [00:18:37] Art Bell:  
@@ -347,10 +351,10 @@ Which could produce earthquakes.
 Absolutely, there will be earthquake on the date I gave you. That's guaranteed.
 
 [00:25:37] Art Bell:  
-What - of what magnitude in May? Late
+What - of what magnitude in May? Late May.
 
 [00:25:41] Louis Turi:  
-May. Those, those earthquake could go all the way up from, as I said, 4.5 to 6.5. But serious.
+Those, those earthquake could go all the way up from, as I said, 4.5 to 6.5. That's serious.
 
 [00:25:47] Art Bell:  
 Oh, okay. Well, that's all right. Very good. Yes, indeed. On the high end, it is serious. Right. It is. All right, Doctor. Briefly, before the bottom of the hour, we're going to start taking calls at the bottom of the hour.

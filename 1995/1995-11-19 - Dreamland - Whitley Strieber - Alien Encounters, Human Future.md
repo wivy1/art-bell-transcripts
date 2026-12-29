@@ -50,10 +50,19 @@ Oh, so
 Which is what gave me the idea for the story. But goodness, that's it's certainly an interesting thing to contemplate, though. If it is a trick, how creepy.
 
 [00:04:54] Art Bell:  
-How creepy is right?
+How creepy is right.
+
+[00:04:55] Whitley Strieber:  
+Right.
 
 [00:04:56] Art Bell:  
-Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation. No. So it's not going to be a trick.
+Somehow, I finally concluded after this bothered me for literally years. I finally concluded, look, God, you know, getting into heaven isn't which door do you choose kind of situation.
+
+[00:05:07] Whitley Strieber:  
+No.
+
+[00:05:07] Art Bell:  
+So it's not going to be a trick.
 
 [00:05:09] Whitley Strieber:  
 I don't think so either. I think that that I mean, there may have been a time when my fear system that I was trapped in for so many years would have caused me to cough up an idea like that, but I don't think so. Anything like that anymore. I don't think it's a it's a very there seems to be a lot of sort of independence, as it were. And I think if you're going to go somewhere bad, it's because you that's where you decide to go.
@@ -274,7 +283,13 @@ That's incredible.
 Yeah. Now, what does that mean? Well, all it adds up to is really something very straightforward. There is going to be a lot of change around here. It's not going to be like this for very much longer. And now I notice that the the now that we're reaching the so-called millennium, the sort of conventional press is beginning to beat the drums for no change. But that's not going to happen. There is changes, massive changes on the way. Change in the way we act and think, a change in the world around us. That book I just wrote, The Secret School, is all about this, about the changes that are going to take place, as I understand them.
 
 [00:23:47] Art Bell:  
-I'm with you, Whitley. Animals have instincts. I believe that human beings either had them at one time and to some degree do, or are now developing them. I can't tell which. I'm a mere mortal, but a lot of us can feel it. You know, you can feel something about to happen. The other foot, oh yeah, the other shoe about to come down.
+I'm with you, Whitley. Animals have instincts. I believe that human beings either had them at one time and to some degree do, or are now developing them. I can't tell which. I'm a mere mortal, but a lot of us can feel it. You know, you can feel something about to happen. The other foot-
+
+[00:24:04] Whitley Strieber:  
+Oh yeah.
+
+[00:24:05] Art Bell:  
+The other shoe about to come down.
 
 [00:24:07] Whitley Strieber:  
 Yeah, I've been feeling that very strongly since I first had my encounters in in with with the visitors, because there's been a I had a real quickening of that take place in 1989, too, and then again in 1994 when I started writing Breakthrough, and then again just recently there've been some like the finishing of The Secret School was accompanied by the biggest physical encounter I've had with non-human beings in years.
@@ -390,15 +405,22 @@ Same vision, different words.
 Same vision, different words. We're coming. We're getting somewhere, and I am not at all pessimistic about the human race. I think that the old car is going to shake and rattle a lot in the next 25 or 30 years. But this is a case of someone being born here, not somebody dying.
 
 [00:35:46] Art Bell:  
-Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So. Well,
+Well, having said all that, there are people like Scallion, as you know, who predict earth changes that they too say could be very positive out on the other end. But along the way, all that shaking is going to cause a lot of human misery. So-
 
-[00:36:05] Whitley Strieber:  
-I brought the word shaking into it for obvious reasons. We're not going there without misery.
+[00:36:04] Whitley Strieber:  
+Well, I brought the word shaking into it for obvious reasons.
 
-You go down the birth canal. Yeah. It can't be fun. Let's face it.
+[00:36:08] Art Bell:  
+We're not going there without misery.
 
-[00:36:14] Whitley Strieber:  
-I mean, you look at what babies look like when they're born. That's not fun.
+[00:36:10] Whitley Strieber:  
+You go down the birth canal.
+
+[00:36:12] Art Bell:  
+Yeah.
+
+[00:36:12] Whitley Strieber:  
+It can't be fun. Let's face it. I mean, you look at what babies look like when they're born. That's not fun.
 
 [00:36:19] Art Bell:  
 Well, that's sure not the way mom remembers it.

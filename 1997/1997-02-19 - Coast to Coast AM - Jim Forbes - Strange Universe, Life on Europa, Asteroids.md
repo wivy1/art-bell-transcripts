@@ -1701,7 +1701,16 @@ I want to tell Art he's absolutely right about talking about things before they 
 In other words, movies about asteroids, talk about asteroids, and before you know it, asteroids.
 
 [01:51:16] Caller 15:  
-Exactly. I don't know if it's the cosmic consciousness or slow leakage. I do remember a similar phenomenon before Reagan announced his SDI program.
+Exactly. I don't know
+
+[01:51:17] Art Bell:  
+Yeah.
+
+[01:51:17] Caller 15:  
+if it's the cosmic consciousness or slow leakage. I do remember a similar phenomenon before Reagan announced his SDI program.
+
+[01:51:24] Art Bell:  
+Mm-hmm.
 
 [01:51:24] Caller 15:  
 The various stories in the media over a period of about 18 months or so. But you're absolutely right about that. Some of the stories I'd like to see you cover on your program, Mr. Forbes. I'd like to hear more about these time travelers, so-called time travelers, and really grill these people. What have they seen? Where have they been? What have they done? As far as the two arks go, the Ark of the Covenant and the Noah's Ark, I can give you some information on them if you like. There was a book, a very fine book by Graham Hancock, as Mister Bell probably knows, *The Sign and the Seal*, and he has indeed convinced me that the Ethiopians have it, like they say they have. They don't brag about it, and I've known quite a few personally because I worked at a university.
@@ -2978,10 +2987,10 @@ It was all her fault. Anyway, next time you get on an airplane, you could take a
 Oh yeah, right.
 
 [02:55:44] Caller 37:  
-Well, if you don't like that, I've thought of that. Get a window seat and roll the window down. Stick your head out.
+Well, if you don't like that, I've thought of that. Get a window seat and roll the window down. Stick your head out. Well-
 
 [02:55:51] Art Bell:  
-Well, yeah, right. About 90 below zero out there. 550-mile-an-hour winds. Just whip your head right out there. Good idea, sir. Good idea.
+Yeah, right. About 90 below zero out there. 550-mile-an-hour winds. Just whip your head right out there. Good idea, sir. Good idea.
 
 [02:55:59] Caller 37:  
 Well, remember what happened to Paul McCartney when he died?
@@ -3854,10 +3863,28 @@ Get well? I wish I would, but this is going to run its course, no matter what I 
 Oh, I'm calling you from Joshua Tree.
 
 [03:21:32] Art Bell:  
-Joshua Tree. I always thought that was kind of a cool name. Yeah. All right. Well, Joshua Tree. This night. This morning. Good night, America. You're way ahead of me, aren't you?
+Joshua Tree. I always thought that was kind of a cool name.
+
+[03:21:35] Caller 48:  
+Yeah.
+
+[03:21:36] Art Bell:  
+All right. Well, Joshua- Joshua Tree. This night. This morning.
+
+[03:21:40] Caller 48:  
+Good night, America.
+
+[03:21:41] Art Bell:  
+You're way ahead of me, aren't you?
 
 [03:21:43] Caller 48:  
 Yep. And you get well.
 
 [03:21:44] Art Bell:  
-Thank you. See you later. All right. All right, that's it, folks. From the high desert, that's all there is, and a little more. I'll see you tomorrow night, maybe. But look, if I'm not here, it doesn't mean I'm dead. Probably. From the high desert. Good night, cosmos.
+Thank you. See you later.
+
+[03:21:46] Caller 48:  
+All right.
+
+[03:21:47] Art Bell:  
+All right, that's it, folks. From the high desert, that's all there is, and a little more. I'll see you tomorrow night, maybe. But look, if I'm not here, it doesn't mean I'm dead. Probably. From the high desert. Good night, cosmos.

@@ -1605,7 +1605,19 @@ They got deep pockets. To I'm trying to find out what the truth is, and they're 
 I know. Well, look, when you discuss the really major media, the Time magazines and the rest of them, I have now, or this program has become big enough that they cannot ignore it. So they do write about it, but when they write about it, they write about it dissing it, they write about it laughing at it, they write about it in a lot of ways, but they never discuss, never discuss the really serious issues and questions that are posed on this program.
 
 [03:13:56] Jim Marrs:  
-Well, Art, they've done this for 35 years in the Kennedy assassination. They'll tell you it's controversial, and they'll tell you that there's conspiracy theories and that there's all this stuff, but they'll never tell you what the facts are.
+Well, Art, they've done this for 35 years in the Kennedy assassination. They'll tell you it's controversial,
+
+[03:14:01] Art Bell:  
+Right.
+
+[03:14:01] Jim Marrs:  
+And they'll tell you that there's conspiracy theories,
+
+[03:14:03] Art Bell:  
+That's right.
+
+[03:14:03] Jim Marrs:  
+And that there's all this stuff, but they'll never tell you what the facts are.
 
 [03:14:07] Art Bell:  
 And that is what we have to figure out how to change. When we break that barrier, we're in.

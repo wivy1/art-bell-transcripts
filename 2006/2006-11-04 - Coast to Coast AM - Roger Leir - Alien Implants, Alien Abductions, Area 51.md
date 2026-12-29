@@ -881,10 +881,10 @@ Iron. Well, some sort of iron, yeah.
 Right. So you figure, well, okay, not much unusual about that. But then, when we do a test called X-ray diffraction, we find that the iron is amorphous. That means it has no crystalline form. Now that must be some sort of enigma, because when you have all these black-budget scientists that are crowded into a little room, looking at this stuff, wondering how amorphous metals can become magnetic, and the director of the laboratory is standing out in the hall with his hands on his hip and the nastiest look on his face that he could ever give you, you better believe that if secret science doesn't know how to do it, we don't know how to do it. Period.
 
 [01:32:06] Art Bell:  
-Wow.
+Wow. Wow.
 
-[01:32:07] Roger Leir:  
-Wow. That's only one little example.
+[01:32:08] Roger Leir:  
+That's only one little example.
 
 [01:32:10] Art Bell:  
 And this was an object you had removed.
@@ -944,10 +944,10 @@ Right.
 Very specific frequency.
 
 [01:37:13] Roger Leir:  
-Just locked on it, and then I shut it off and let it rotate again. It will go right back to the same frequency. Yeah.
+Just locked on it, and then I shut it off and let it rotate again. It will go right back to the same frequency.
 
-[01:37:20] Art Bell:  
-Wow.
+[01:37:19] Art Bell:  
+Yeah. Wow.
 
 [01:37:21] Roger Leir:  
 Now this is why I have decided, if I stay alive long enough, I'm going to physically construct here in California an Institute for Physical Evidence Research, and amongst other things, we're going to have a lab where, if we find findings like this, we're going to have an isolated room which won't allow penetration by anything. And I hope we'll have enough equipment, and then experts like yourself who will be there. This is going to be a real place where we can study evidence not only from alien abduction phenomena, but other sources of you know UFO phenomena, landing traces, and etc. You know, nobody ever looks at the physiological aspects of abductees. Why do they feel? Why do they all feel the way they do after an experience? They're all dehydrated. They gobble water. You look at some of the electrolyte balances; they're not normal. You know what's going on, but nobody bothers to look at it. I want a thing that is like NIDS was, except for just doing you know specific things, and then we're not going to wait to try and get papers out that are peer reviewed because I want to put up an uplink, and we're going to broadcast it. We'll stick it right in the face of academic science, and it's going to be real hard for them to ignore. And I've got-

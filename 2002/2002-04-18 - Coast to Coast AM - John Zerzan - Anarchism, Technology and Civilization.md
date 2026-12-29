@@ -1568,7 +1568,13 @@ It certainly is. John Zerzan is my guest. He's an anarchist, and he's very inter
 Once again, John Zerzan. John, here's an interesting topic for us. Do you believe in the collective defense? In other words, having a military. You demonstrated against Vietnam. I was in Vietnam. So we're going to probably separate on this issue as well. But I'm interested in what you think we need in America. Do we need an army and a navy and an air force and the U.S. Marines and Coast Guard and you know all these forces we have to protect America. What about them?
 
 [02:33:03] John Zerzan:  
-Well, they presuppose the existence of the nation state first of all, which I'd rather see go away. So no, I, that's the national interests. I mean, when you break that down into what it's really about, you get to demystify some of the rhetoric. But I don't see a role for military.
+Well, they presuppose the existence of the nation state first of all, which I'd rather see go away. So no, I, that's the national interests. I mean, when you break that down into what it's really about, you get to demystify some of the rhetoric, but-
+
+[02:33:25] Art Bell:  
+All right, so then-
+
+[02:33:25] John Zerzan:  
+I don't see a role for military except-
 
 [02:33:28] Art Bell:  
 I understand. Okay, so then Hitler should not have been stopped.
@@ -1595,10 +1601,16 @@ But brass tacks here, John. If you had been alive- I don't know, how old were yo
 58.
 
 [02:34:18] Art Bell:  
-Oh, you're 58, older than I am. Wow.
+58. Oh, you're 58, older than I am.
 
 [02:34:21] John Zerzan:  
-Yeah, I'm older than a lot of people.
+Well, yeah.
+
+[02:34:22] Art Bell:  
+Wow.
+
+[02:34:22] John Zerzan:  
+I'm older than a lot of people.
 
 [02:34:23] Art Bell:  
 Wow. Okay, so you really weren't exactly alive except for the very, you know,
@@ -2042,10 +2054,10 @@ Okay, but before you call for the a dissolution of all that would protect us fro
 Well, but that you have to prove. Assuming you're taking away in the process, you're taking away those things that create the behavior. I mean, in other words, you don't need a defense against them if you're not creating them. If they're not, if they don't exist beforehand. I mean, and you know, for example, there was no, and this you probably won't believe this one either. In terms of the anthropology, just to jump back there for a second, but there was no infectious disease, no degenerative disease before civilization. That's just about all the diseases. Do exist before civilization. They are products of civilization. So in other words, but how do you? What are we going to do about all the disease? We gotta have a way to deal with the disease. But what causes the disease?
 
 [03:16:33] Art Bell:  
-But John, you keep saying these things that you really can't document. When was it? Other than perhaps Adam and Eve prior to the apple or whatever, when there wasn't disease. We don't. I don't. I don't know of any history where there was absolutely no disease. No.
+But John, you keep saying these things that you really can't document. When was it? Other than perhaps Adam and Eve prior to the apple or whatever, when there wasn't disease. We don't. I don't. I don't know of any history where there was absolutely no disease. None.
 
-[03:16:49] John Zerzan:  
-I wouldn't say absolutely no. But and you know, I grant you that there's a certain irony here in because actually it's greater technology that has given us a more precise reading on these things. For example, they can tell more from bone fossilized bones from you know 10,000 years ago or more, a great deal more than we knew even 20 years ago. So now there's lots and lots of books that show that that can determine what was the health and the robusticity and whether there's disease or not disease. We know that it's a matter of evidence. It's not a matter of ideology.
+[03:16:50] John Zerzan:  
+I didn't say absolutely no. But and you know, I grant you that there's a certain irony here in because actually it's greater technology that has given us a more precise reading on these things. For example, they can tell more from bone fossilized bones from you know 10,000 years ago or more, a great deal more than we knew even 20 years ago. So now there's lots and lots of books that show that that can determine what was the health and the robusticity and whether there's disease or not disease. We know that it's a matter of evidence. It's not a matter of ideology.
 
 [03:17:30] Art Bell:  
 Okay, but if you track the record of civilization, as many pitfalls and road bumps and potholes as there may be on the way, at the beginning of civilization we had all kinds of sickness and death and disease and plague, and much of that has been eradicated. And documentably, during the period of civilization, man's average longevity has increased very dramatically. In fact, early in civilization, John, you'd be dead and buried long since.

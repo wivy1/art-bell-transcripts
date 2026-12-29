@@ -697,7 +697,13 @@ Yes, I know that one of the gentlemen discussed earlier, Paul Vigay, has done so
 And I'll tell you some other interesting research. I had a pilot, Major about crop circles, and he had done this by taking crop circles and placing them on cardboard. You know, making actual reproductions of them, placing them on cardboard and placing them on a turntable, you know, like 45 rpm, 78 rpm, and spinning them, and he got three-dimensional representations. It was very interesting stuff, and it was several years ago, and I we never did get a follow-up to it. Wildcard line. You're on the air with Colm Kelleher. Hello.
 
 [01:10:51] Caller 2 (Christopher):  
-Good morning, Art. Good morning, Colm. This is Christopher calling from Honolulu, Hawaii.
+Good morning, Art. Good morning, Colm.
+
+[01:10:53] Colm Kelleher:  
+Good morning.
+
+[01:10:53] Caller 2 (Christopher):  
+This is Christopher calling from Honolulu, Hawaii.
 
 [01:10:55] Art Bell:  
 Yes, sir.

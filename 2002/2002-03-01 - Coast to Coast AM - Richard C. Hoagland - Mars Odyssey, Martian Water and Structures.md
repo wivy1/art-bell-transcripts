@@ -65,7 +65,13 @@ In the movie biz.
 I'm sure.
 
 [00:33:52] Richard C. Hoagland:  
-Well, we're not there, but you know, development has gotten a bad name. Anyway, we turned it in. I feel like I'm doing my homework. We turned it in on the 19th. Ah. That was the day that we were supposed to, by contract, have this draft presented to RKO. By coincidence, I mean this really is a coincidence. The 19th was the day that Mars Odyssey began its formal science operations around Mars, and I just realized that you know about 10 minutes ago. So we turned in the script, and I've got all the little bells and whistles in it that I wanted, most of them, and now we're waiting, as I said, for this response back from Tom and his colleagues.
+Well, we're not there, but you know, development has gotten a bad name. Anyway, we turned it in. I feel like I'm doing my homework. We turned it in on the 19th.
+
+[00:34:03] Art Bell:  
+Ah.
+
+[00:34:03] Richard C. Hoagland:  
+That was the day that we were supposed to, by contract, have this draft presented to RKO. By coincidence, I mean this really is a coincidence. The 19th was the day that Mars Odyssey began its formal science operations around Mars, and I just realized that you know about 10 minutes ago. So we turned in the script, and I've got all the little bells and whistles in it that I wanted, most of them, and now we're waiting, as I said, for this response back from Tom and his colleagues.
 
 [00:34:34] Art Bell:  
 Well, I don't care about them. I want to read it.
@@ -2032,11 +2038,17 @@ Right.
 [02:11:19] Richard C. Hoagland:  
 If the Martians are great, great, great, great ancestors in this model, were bigger, I mean, significantly bigger,
 
-[02:11:30] Caller 3:  
+[02:11:30] Art Bell:  
 Yeah.
 
 [02:11:31] Richard C. Hoagland:  
-So that instead of having buildings the size of, you know, tenths of a city block, they were the size of a couple miles. Yeah. There is a lot of mythology on Earth regarding both in Genesis and other places. The idea of giants from the sky.
+So that instead of having buildings the size of, you know, tenths of a city block, they were the size of a couple miles.
+
+[02:11:38] Caller 3:  
+Hmm. Yeah, definitely.
+
+[02:11:39] Richard C. Hoagland:  
+There is a lot of mythology on Earth regarding both in Genesis and other places. The idea of giants from the sky.
 
 [02:11:48] Caller 3:  
 Yes.
@@ -2069,7 +2081,13 @@ Well, what about you, ma'am? Is what you're seeing compelling enough to you that
 Oh, hell yes! You know, I would definitely, Art. I would go to the point where I would have a telethon. You know, people want to whip out dollars and tens and fifties. I'm one of those people. I would love to see a telethon to go to Mars. And you know what? They'd have to leave their stubby tax hands off it,
 
 [02:12:54] Richard C. Hoagland:  
-Madam. Hang on a second. Now, you say you'd go even if it was expensive. Our premise is wrong, my dear friend. Premise is wrong. It's not that expensive. That's just in the eyes of those that don't want us to go. Yeah, that's right. When you look at what we spend money on in this society, particularly on the weapons, we've got enough money now in George Bush's new budget for defense, $49 billion, to go to Mars five times over.
+Madam. Hang on a second. Now, you say you'd go even if it was expensive. Our premise is wrong, my dear friend. Premise is wrong. It's not that expensive. That's just in the eyes of those that don't want us to go.
+
+[02:13:07] Caller 3:  
+Yeah, that's right.
+
+[02:13:07] Richard C. Hoagland:  
+When you look at what we spend money on in this society, particularly on the weapons, we've got enough money now in George Bush's new budget for defense, $49 billion, to go to Mars five times over.
 
 [02:13:22] Caller 3:  
 That's right.

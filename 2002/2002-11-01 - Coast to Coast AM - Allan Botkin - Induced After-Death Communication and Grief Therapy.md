@@ -1234,7 +1234,13 @@ Sure.
 If someone had a spontaneous one in a dream, like you were talking about earlier, could that be continued using the IADC technique?
 
 [02:01:05] Allan Botkin:  
-Yes. It could. Yeah. Oftentimes, people have spontaneous ADCs, which in some way are not complete.
+Yes.
+
+[02:01:06] Caller 11:  
+It could?
+
+[02:01:07] Allan Botkin:  
+Yeah. Oftentimes, people have spontaneous ADCs, which in some way are not complete.
 
 [02:01:16] Caller 11:  
 Right.

@@ -280,10 +280,10 @@ Yes, it's different, all right. At any rate, the whole subject of tilt is intere
 Yeah, that's a good explanation of it.
 
 [00:27:14] Art Bell:  
-Have you ever been tilted?
+Uh-huh. Have you ever been tilted?
 
 [00:27:16] Chris Moneymaker:  
-Oh, of course. If you're a poker player, you've been tilted. I mean, you know, I try to control it better now than what I used to, but I mean, it's it happens to everybody.
+Oh, of course. If you're a poker player, you've been tilted. I mean, you know, I try to control it better now than what I used to, but I mean, it happens to everybody.
 
 [00:27:28] Art Bell:  
 And when it happens, are you then placing bets just for revenge, or how does it affect you?
@@ -862,10 +862,22 @@ Make of that what you will.
 As in cleaning up. As in you know sanitizing some incident.
 
 [01:12:42] Timothy Good:  
-Well, OSI has all sorts tasks, you know, other than some of the more obvious ones. They're into counterintelligence. They're into investigations. They're into problems with people violating their national security oaths and things like that. So, I think it's interesting from that point of view. But I was given a great deal of information really, and you'll learn that in that last chapter. And there are concerns about what the aliens are doing. It's not a question, I'm told, of one species coming here. There are several, and more important, there appears to be a conflict of interests between some of these beings regarding our planet.
+Well, OSI has all sorts tasks, you know, other than some of the more obvious ones. They're into counterintelligence. They're into investigations. They're into problems with people violating their national security oaths and things like that. So, I think it's interesting from that point of view. But I was given a great deal of information really, and you'll learn that in that last chapter. And there are concerns about what the aliens are doing. It's not a question, I'm told, of one species coming here. There are several, and more important, there appears to be a conflict of interests between some of these beings-
+
+[01:13:29] Art Bell:  
+All right.
+
+[01:13:29] Timothy Good:  
+Regarding our planet.
 
 [01:13:31] Art Bell:  
-All right. Can you describe the various motivations of these groups? If you understand there are conflicts, then that would imply we understand something of the motivations.
+All right. Can you describe the various motivations of these groups? If you understand there are conflicts-
+
+[01:13:41] Timothy Good:  
+Yeah.
+
+[01:13:42] Art Bell:  
+Then that would imply we understand something of the motivations.
 
 [01:13:47] Timothy Good:  
 Well, I can only speak very broadly here, Art. There's definitely several races. I mean, goodness knows, I wouldn't put a number on it. You know, as to who's been coming here and for what purpose over the years, because it's been going on for thousands of years. But from what I gather, some of them definitely have a vested interest in this planet and its resources, and there is concern about the abduction process, which it is believed by them that it is definitely related to some sort of hybridisation program.
@@ -1392,7 +1404,13 @@ Exactly.
 But at the same time, I think some a percentage don't ask me to put a number to it, but a percentage of these craft could well be our own, and that applies over here as well, because some of them have been seen near, like British Aerospace, like Warton up in the North Country, for example. So it's possible. On the other hand, it could be that you know these bases where we are developing all sorts of new types of aircraft are just being sort of overflown and checked out by the aliens. Who knows?
 
 [02:01:17] Art Bell:  
-And of course, we have endless tales of back engineering of alien craft at that area near me, Area 51. Yeah, I don't know if that's true, but certainly if we laid our hands on technology like that, we do our very damn level best to try and figure out how it worked and duplicate it. That would be a natural thing to do.
+And of course, we have endless tales of back engineering of alien craft at that area near me, Area 51. Yeah, I don't know if that's true, but certainly if we laid our hands on technology like that, we do our very damn level best to try and figure out how it worked-
+
+[02:01:36] Timothy Good:  
+Sure.
+
+[02:01:36] Art Bell:  
+And duplicate it. That would be a natural thing to do.
 
 [02:01:38] Timothy Good:  
 Absolutely, no question about that.
@@ -1595,7 +1613,13 @@ Yes. Well, I'm afraid there's always going to be rivalry and politics in any sph
 What percentage of UFO stories and contact stories and all the rest of it would you say is legitimate? And how? And what percentage would you think are outright frauds?
 
 [02:27:02] Timothy Good:  
-Wow, I'm no good at math, Art, but of those outright frauds, I don't know. Honestly, I don't know. But I would say the percentage of absolutely legitimate cases and legitimate claimants is relatively small.
+Wow, I'm no good at math, Art, but-
+
+[02:27:06] Art Bell:  
+Of those you-
+
+[02:27:07] Timothy Good:  
+Outright frauds, I don't know. Honestly, I don't know. But I would say the percentage of absolutely legitimate cases and legitimate claimants is relatively small.
 
 [02:27:23] Art Bell:  
 Haha. So you would say that the bulk of them, or even the majority of them, would be fair, if not frauds, are simply untrue.

@@ -2047,7 +2047,13 @@ Gee, I thought it was 11.
 Yeah, it's 11.
 
 [02:29:45] Caller 12:  
-Oh, is it? Okay. So, so it's expanding?
+Oh, is it? Okay.
+
+[02:29:46] Art Bell:  
+Yeah.
+
+[02:29:46] Caller 12:  
+So, so it's expanding?
 
 [02:29:48] Brian Greene:  
 Can I jump in? Can I jump in and address what I think the question is, and then you maybe follow up if I haven't?

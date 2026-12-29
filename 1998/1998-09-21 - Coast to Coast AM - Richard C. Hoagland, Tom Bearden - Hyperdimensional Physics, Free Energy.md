@@ -1894,7 +1894,13 @@ Well, we must assume they know that.
 Well, I don't think they do, and the reason I don't think they do is that our own scientific community, for some reason that I cannot figure out, defends this classical electrodynamics, which dates back to 1864. They defend that as if it came down on the stone tablets with Moses off the mountain.
 
 [02:08:06] Art Bell:  
-All right, listen, we're at the bottom. I understand. We're at the bottom of the hour. Hold on, we'll be right back. Tom Bearden, Richard C. Hoagland, my guests. Don't touch that dial. Going to the phones in just a moment. I'm Art Bell. This is Coast to Coast AM. And Richard C. Hoagland back upon the air together again. All right, gentlemen, I would like to allow the audience to ask some questions now, if you wouldn't mind.
+All right, listen, we're at the bottom.
+
+[02:08:07] Tom Bearden:  
+It's dogma.
+
+[02:08:08] Art Bell:  
+I understand. We're at the bottom of the hour. Hold on, we'll be right back. Tom Bearden, Richard C. Hoagland, my guests. Don't touch that dial. Going to the phones in just a moment. I'm Art Bell. This is Coast to Coast AM. And Richard C. Hoagland back upon the air together again. All right, gentlemen, I would like to allow the audience to ask some questions now, if you wouldn't mind.
 
 [02:08:53] Richard C. Hoagland:  
 Well, I'd just like to make one little statement.

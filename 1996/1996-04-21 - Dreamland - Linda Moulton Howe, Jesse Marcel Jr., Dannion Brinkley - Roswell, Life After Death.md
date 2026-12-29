@@ -234,10 +234,10 @@ Yeah. To have that much pain, remember that pain, you would have had to have bee
 Yeah, you never. You know, you're always conscious. It doesn't happen. You know, you're always conscious. Then I'm floating. I roll over. I see myself lying across the bed. I hear my wife telling me that lightning had struck very near the house. The guy on the other end of the phone comes over to give you an impact of that. I was dead for 28 minutes. No pulse. No respiration. No heartbeat.
 
 [00:26:57] Art Bell:  
-28 minutes.
+28 minutes?
 
 [00:26:58] Dannion Brinkley:  
-What it says in admission slip into the hospital. It says, "Patient unconscious. Patient not breathing. Patient no EKG."
+Mm-hmm. What it says in admission slip into the hospital. It says, "Patient unconscious. Patient not breathing. Patient no EKG."
 
 [00:27:05] Art Bell:  
 And that's usually called patient dead.
@@ -809,7 +809,13 @@ Well, I think that's a thrilling idea, Art. I'm sick of tired of the lying dogs 
 Yes, I do.
 
 [01:16:09] Dannion Brinkley:  
-But you would go next door to see what your friend's doing and what your neighbor's doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it, and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is.
+But you would go next door to see what your friend's doing and what your neighbor's doing, and then you would create a true economy instead of a piece of green paper with a dead man's picture on it,
+
+[01:16:18] Art Bell:  
+Mm-hmm.
+
+[01:16:19] Dannion Brinkley:  
+and we'd help each other again, and we would begin to build a true way. I mean, when you hear economic collapse, okay, so what? Big deal. We are collapsed. We are at bankruptcy. It's just a big lie. I mean, and that's what it is.
 
 [01:16:34] Art Bell:  
 I just don't think the neighbor helping neighbor part would come until after the neighbor killing neighbor part.

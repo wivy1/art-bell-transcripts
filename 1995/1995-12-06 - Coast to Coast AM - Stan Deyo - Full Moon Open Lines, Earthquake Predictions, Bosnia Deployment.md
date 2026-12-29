@@ -392,7 +392,13 @@ Yeah, well,
 Yum yum.
 
 [00:49:37] Caller 7 (Mike):  
-I'm getting back. You had that woman that came on one time, and she stated that she heard one, she saw one. She was hiding in her cabin. Yeah. Well, how could you? If you're hiding in your cabin, how could you see a Bigfoot? If you're in fear and in awe of what the proceedings going on.
+I'm getting back. You had that woman that came on one time, and she stated that she heard one, she saw one. She was hiding in her cabin.
+
+[00:49:48] Art Bell:  
+Yeah.
+
+[00:49:49] Caller 7 (Mike):  
+Well, how could you? If you're hiding in your cabin, how could you see a Bigfoot? If you're in fear and in awe of what the proceedings going on.
 
 [00:49:57] Art Bell:  
 Maybe she looked out the cabin window.

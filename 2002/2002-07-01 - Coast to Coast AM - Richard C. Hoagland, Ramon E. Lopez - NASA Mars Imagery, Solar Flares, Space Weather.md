@@ -788,7 +788,7 @@ Yes, yeah, that
 That also has happened in historical times.
 
 [00:56:06] Art Bell:  
-Let's understand a few basics. Give me Sun 101. That's a hydrogen a reaction going on up there. Yes,
+Let's understand a few basics. Give me Sun 101. That's a hydrogen, uh, reaction going on up there, yes?
 
 [00:56:12] Ramon E. Lopez:  
 That's right. It's fusion of hydrogen into helium in the core, and so a small amount of mass is being converted into energy. Well, small by solar standards, huge by our standards. Just a very large amount of energy is being released.
@@ -2105,7 +2105,7 @@ And to some degree, they're based in science. But like all of us, you know, we a
 Okay, all right, so you sort of you may disagree scientifically if it's suggested to you that a man's hand has no effect on what's going on right now.
 
 [02:41:19] Ramon E. Lopez:  
-I would disagree scientifically. Yes.
+No, I would disagree scientifically, yes.
 
 [02:41:21] Art Bell:  
 But politically, that's interesting. You would agree with the administration with regard to not doing a damn thing about it right now.

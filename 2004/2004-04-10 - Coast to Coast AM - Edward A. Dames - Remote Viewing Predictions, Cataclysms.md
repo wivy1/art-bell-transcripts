@@ -203,7 +203,13 @@ No, no, no, no, no. You haven't played this one for. It's been like maybe a year
 Now you have me confused. I've got quite a bit by Loreena McKennitt, but not nothing that I am aware of that was connected with a TV show. The only one I play that was connected with a TV show was Boomba by Metisse, and that was-
 
 [00:32:19] Caller 3:  
-Yeah, no, that's the one you just did. No, that's. Yeah. Loreena, okay, thank you anyway.
+Yeah, no, that's the one you just did. No, that's-
+
+[00:32:21] Art Bell:  
+Yeah.
+
+[00:32:21] Caller 3:  
+Loreena, okay, thank you anyway.
 
 [00:32:23] Art Bell:  
 I'm very sorry I couldn't help. Maybe I'll think of it later. International line, you're on the air. Hello.
@@ -395,7 +401,13 @@ Right? But listen, sometimes it's scary, you know, to say we're warlike and that
 No, okay. No, it's not okay. I'm not saying it's okay. And sometimes it can come across. No, I don't mean it to come across that way at all. What I personally feel, I'm separating from what I observe, and what I observe is that we're a warlike people, like the rest of the world. We're not any different. Maybe a little better in some ways, but not in any big ways. We're still out there at war and killing people.
 
 [00:39:50] Caller 7:  
-Okay. In the case of North Korea, if I was North Koreans and United States was parading around with, I mean, what we're doing in Iraq, I would turn my nuclear electricity over to making weapons too, because you know, United States willy nilly, almost you go into another country. Basically, we took over, you know, Iraq took over a country. Yeah. Basically, because of whatever. But how can we tell another country that we should be the only ones with nuclear weapons?
+Okay. In the case of North Korea, if I was North Koreans and United States was parading around with, I mean, what we're doing in Iraq, I would turn my nuclear electricity over to making weapons too, because you know, United States willy nilly, almost you go into another country. Basically, we took over, you know, Iraq took over a country.
+
+[00:40:16] Art Bell:  
+Yeah.
+
+[00:40:18] Caller 7:  
+Basically, because of whatever. But how can we tell another country that we should be the only ones with nuclear weapons?
 
 [00:40:26] Art Bell:  
 Because that's what we are. I mean, we are, after all, interested in our own welfare, aren't we? And do you have to apologize for that? I don't think so. You don't have to apologize for being interested in your own welfare. And no, we don't want those crazy bastards in North Korea to have nuclear weapons. I don't either. Do you? They are crazy. Go and do a little reading about North Korea. So I'm not going to apologize for acting in our own best interest. Although I might argue a bit about what our own best interest is, I'm not sure that at the time we invaded Iraq, that we were invading the country that was really threatening us. Didn't turn out to have weapons of mass destruction, but Korea does have them. North Korea not only has them, but they're threatening to use them. So if the measurement was our own self-interest, what America best does to protect herself and her people and her borders, then probably attacking North Korea would have been a better bet, wouldn't you think? Let's see. On one hand, we've got a country like Iraq, which we thought might have something, and on the other hand, we've got a country like North Korea that says we do have something. We know they've got nuclear weapons. Moreover, they're stating they're going to use them on us. You know, they've talked about attacking California with a nuclear weapon. So I'm not an apologist for a nation like ours. It protects its own. That's what we have to do. I'm simply saying that weighing everything together, and that's what I'm trying to do here. We'd been better off attacking North Korea, taking the damn things away from them before they do use them on us. Well, that's an interesting start. All right, to an hour coming up. Actually, the next three hours coming up with Major Ed Dames. Now, Major Dames has hit a few recently, really big ones like that shot across the bow thing. I'll read that story again. There's no question about it. That was it.
@@ -734,7 +746,13 @@ No, we narrowed it down. That was, in fact, I don't have to do too much more of 
 Yes. All right, let me remind the audience. There was a time when Ed had been telling me that there was a time past which he really couldn't see or could not remote view, which he chose to call the discontinuity. I call it just a big old brick wall out there. It's kind of like you can't tell what's coming. Well, describe it. I mean, that's those are my words. Was it like a brick wall or what?
 
 [01:10:55] Edward A. Dames:  
-It was like the great nothing. So much stuff happening on Earth at once, a confluence of events, huge events, that you can think of it as just a big dark, thick black cloud. So much, so many things that one mind, the professional remote viewer turns one's mind towards that. It's you. You can't sort and sift through what's happening.
+It was like the great nothing. So much stuff happening on Earth at once, a confluence of events, huge events, that you can think of it as just a big dark, thick black cloud. So much, so many things that one mind, the professional remote viewer turns one's mind towards that.
+
+[01:11:19] Art Bell:  
+Mm-hmm.
+
+[01:11:19] Edward A. Dames:  
+It's- you, you can't sort and sift through what's happening.
 
 [01:11:23] Art Bell:  
 Now, when you began looking at different things with remote viewing, did you continually, as you looked out in years, keep running into this what you call discontinuity?
@@ -1949,7 +1967,7 @@ This is Coast to Coast AM. Major Ed Dames is here.
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:43] Art Bell:  
-Ah, can you believe it? It actually does kind of fit, and I like it on top of that. How y'all doing? I'm Art Bell, middle of the night. Yeah, that's right. Not far from Area 51. And this is Coast to Coast AM at Dames. We'll be right back. Ah, you know, I bet Ed is going to want to respond to this himself. Hey, Ed, Susan in Salt Lake City, Utah says, "If the solar flare across the bow happened last November. Well, then how come Ed is telling us now and not last November?" Number one, Ed did tell us. Number two, Ed predicted that long before, not just in the previous month, but long, long time prior to. In fact, there were a couple of extremely large solar flares, and I asked Ed on various shows, "Ed, was that it?" And you said, "No." Remember that, Ed?
+Ah, can you believe it? It actually does kind of fit, and I like it on top of that. How y'all doing? I'm Art Bell, middle of the night. Yeah, that's right. Not far from Area 51. And this is Coast to Coast AM. Ed Dames. We'll be right back. Ah, you know, I bet Ed is going to want to respond to this himself. Hey, Ed, Susan in Salt Lake City, Utah says, "If the solar flare across the bow happened last November. Well, then how come Ed is telling us now and not last November?" Number one, Ed did tell us. Number two, Ed predicted that long before, not just in the previous month, but long, long time prior to. In fact, there were a couple of extremely large solar flares, and I asked Ed on various shows, "Ed, was that it?" And you said, "No." Remember that, Ed?
 
 [02:32:46] Edward A. Dames:  
 I do.

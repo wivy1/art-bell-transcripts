@@ -347,7 +347,19 @@ Are you familiar with the sacred cut that he speaks of the golden section?
 Yeah, yes, indeed. And the golden section is expressed in the mathematics of the so called king's chamber, which we believe was a chamber of initiation. It was used in the again. We go into this in detail in *The Message of the Sphinx*, but we believe that the Great Pyramid of Egypt was the culminating point of an extraordinary initiation ceremony aimed at heightening the consciousness of the initiate to an almost unimaginable level, and that the frequent out-of-body experiences, which modern people who have spent the night in the King's Chamber of the Great Pyramid report, are connected to this ancient ceremony. That the initiatory function of these monuments is still active today. That they are working all by themselves, even without the cultural context that once energized them.
 
 [00:52:12] Art Bell:  
-All right, try this out. This goes to Mr. Hoagland's work, I believe. Yeah. Graham, the shafts in the pyramid at Giza were used to quote tune, end quote, the instrument to the base frequency of the Earth. Purpose to attempt to keep the Earth in tune and prevent geologic disasters.
+All right, try this out. This goes to Mr. Hoagland's work, I believe.
+
+[00:52:17] Graham Hancock:  
+Yes.
+
+[00:52:18] Art Bell:  
+Graham, the shafts in the pyramid at Giza
+
+[00:52:21] Graham Hancock:  
+Mm-hmm.
+
+[00:52:21] Art Bell:  
+Were used to quote tune, end quote, the instrument to the base frequency of the Earth. Purpose to attempt to keep the Earth in tune and prevent geologic disasters.
 
 [00:52:34] Graham Hancock:  
 Well, I think that when we look at monuments like the three great pyramids of Egypt, we are looking at complex, multifunctional monuments which do many different things. To give a couple of before I come to that point that you've just raised, to give a couple of other examples, we know now that the three great pyramids represent on the ground the three stars of the belt of the constellation of Orion. They're laid out in exactly the pattern of those three stars, and indeed in the pattern of those three stars in 10,500 B.C. So they're at one level they're a stellar diagram. The Great Pyramid of Egypt is also a mathematical scale model of the northern hemisphere of the Earth. If you take the height of the Great Pyramid and multiply it by 43,200, which is not a random number, it would take me too long to explain why, but it's connected to the precession of the equinoxes. Then you get the polar radius of the Earth, and if you take the base perimeter of the Great Pyramid and multiply it by the same value, 43,200, then you get the equatorial circumference of the Earth. So we're already seeing that these monuments can be at one level a model of the Earth, at another level that they map three stars in the constellation of Orion, and I think it's highly likely. I'm absolutely certain about the initiatory function of the monument, but extraordinary ceremonies took place inside them, aimed at heightening and spiritualizing the consciousness of mankind, and we express this in The Message of the Sphinx. It is also highly likely that these monuments had a function related to the Earth itself and to the balancing of the Earth itself. Many people are unaware that the three great pyramids stand precisely on latitude 30, and latitude 30 is exactly one third of the way between the equator and the North Pole. This positioning is not accidental. These monuments may well have been designed to have a balancing function, and indeed we go into this to some extent in an appendix in The Message of the Sphinx. And those shafts, whilst I'm certain that they had important symbolic and ritual functions, may also have had much more practical functions, so I would not dismiss that notion at all.
@@ -1237,8 +1249,18 @@ Ah, yeah. Hi. Good evening, Art.
 Good evening.
 
 [02:14:07] Caller 16:  
-I wanted to say something about the chambers underneath the Sphinx. I heard from some sources that if you are not the chosen people that are meant to find the right room underneath the Sphinx that has ancient artifacts of highly technological, advanced equipment. But shortly, you won't get out of it alive.
+I wanted to say something about the chambers underneath the Sphinx. I heard from some sources that if you are not the chosen people that are meant to find the right room underneath the Sphinx that has ancient artifacts of highly technological, advanced
 
+[02:14:32] Art Bell:  
+Yeah.
+
+[02:14:32] Caller 16:  
+Equipment.
+
+[02:14:33] Art Bell:  
+Put shortly, you won't get out of it alive.
+
+[02:14:36] Caller 16:  
 That's what I've heard. Now, I've also heard that there's a the tunnel underneath the Great Pyramid used to be open to tourists and to visitors, and many, many people would go down there, and what they would think would manifest, whether it would actually manifest to everyone or to them. And several people got ill, and several people, from what I understand, and died from it. And then they since closed it off. Now, I wanted to address that when Graham was on, but I know he's off now. I wonder if in the future he might be able to respond to that.
 
 [02:15:15] Art Bell:  
@@ -1304,7 +1326,19 @@ No, I did not know that.
 And I believe every word he said and anything you want to know in the minutest detail, he has explained. Gordon-Michael Scallion.
 
 [02:17:13] Art Bell:  
-Oh yes. Oh yes. Oh yes. Thank you. That's why I have the article. Did you fax that article to me?
+Oh yes. Oh yes.
+
+[02:17:15] Caller 18 (Dora):  
+Yeah.
+
+[02:17:16] Art Bell:  
+Oh yes. Thank you. That's-
+
+[02:17:18] Caller 18 (Dora):  
+Why-
+
+[02:17:18] Art Bell:  
+I have the article. Did you fax that article to me?
 
 [02:17:21] Caller 18 (Dora):  
 No, I didn't. But millions of other people want to know all these things that you keep talking about on the air, the answers to them, like who built the pyramids?

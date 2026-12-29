@@ -785,7 +785,13 @@ People obviously would have had a major visceral reaction. It's like that gentle
 Yes.
 
 [00:36:42] Richard C. Hoagland:  
-Well, you know, those of us who are trying to lift the covers, you know, so the truth can be revealed, often are accused and tarred with the broad brush that we're conspiracy freaks. Actually, I'm a truth freak. I made a commitment to myself 15 years ago when I started down the trail of what I thought was something simple, like extraterrestrial ruins, that I would follow that trail wherever it led. And what one of the things it led to were people like Vance Davis, were honest, god fearing Americans, patriotic, who have been taken by this government, parts of it used, thrown aside, reviled, and who have some special abilities that are going to be needed as the time approaches where major events are drawing a nexus to a point, and last night when I came on, I did not expect the fascinating reaction of Major Dames, who in essence admitted everything we're discussing tonight.
+Well, you know, those of us who are trying to lift the covers, you know, so the truth can be revealed, often are accused and tarred with the broad brush that we're conspiracy freaks.
+
+[00:36:54] Art Bell:  
+Mm-hmm.
+
+[00:36:54] Richard C. Hoagland:  
+Actually, I'm a truth freak. I made a commitment to myself 15 years ago when I started down the trail of what I thought was something simple, like extraterrestrial ruins, that I would follow that trail wherever it led. And what one of the things it led to were people like Vance Davis, were honest, god fearing Americans, patriotic, who have been taken by this government, parts of it used, thrown aside, reviled, and who have some special abilities that are going to be needed as the time approaches where major events are drawing a nexus to a point, and last night when I came on, I did not expect the fascinating reaction of Major Dames, who in essence admitted everything we're discussing tonight.
 
 [00:37:45] Vance Davis:  
 Now let me add something to that that really even more disturbed us. And you and I are touched a few years ago, and Richard and I have talked about it. When a person joins the military, they take an oath, and, Art, I believe you took that oath.

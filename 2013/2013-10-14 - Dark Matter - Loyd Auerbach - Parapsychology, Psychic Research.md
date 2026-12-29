@@ -196,7 +196,25 @@ In simplest terms, and there are different forms of these things. It's a device 
 So, in other words, these are actually computers issuing random numbers in various spots around the world.
 
 [00:22:39] Loyd Auerbach:  
-That's correct. That's correct. Data comes from 50 or more of them now. These days, I'm not sure what is up right now. Okay, so you know, there's something in parapsychology which has been picked up by other fields finally called the experimenter effect, which says that the experimenters do have an impact on the outcome of an experiment, regardless of whether it's a psychology experiment. This is not necessarily a psychic thing, by the way, but psychology, chemistry, no matter what. But in parapsychology, when you're testing people to affect these devices, who are consciously trying to affect it, the experimenter, of course, also wants the subject to do really well. So we don't really know sometimes whether it's the experimenter affecting the device or the subject affecting the device,
+That's correct. That's correct.
+
+[00:22:40] Art Bell:  
+Okay.
+
+[00:22:40] Loyd Auerbach:  
+Data comes from 50 or more of them now. These days, I'm not sure
+
+[00:22:43] Art Bell:  
+Mm-hmm.
+
+[00:22:43] Loyd Auerbach:  
+what is up right now.
+
+[00:22:44] Art Bell:  
+Wow.
+
+[00:22:44] Loyd Auerbach:  
+Okay, so you know, there's something in parapsychology which has been picked up by other fields finally called the experimenter effect, which says that the experimenters do have an impact on the outcome of an experiment, regardless of whether it's a psychology experiment. This is not necessarily a psychic thing, by the way, but psychology, chemistry, no matter what. But in parapsychology, when you're testing people to affect these devices, who are consciously trying to affect it, the experimenter, of course, also wants the subject to do really well. So we don't really know sometimes whether it's the experimenter affecting the device or the subject affecting the device,
 
 [00:23:19] Art Bell:  
 Right?
@@ -361,7 +379,13 @@ Well, if that's the case, then you're proving that minds can be read.
 Of course, that's correct. It's a little bit of a conundrum for us because it's-is it ESP with the living or is it ESP with the dead? And we have to kind of go beyond. We have to look at what kind of information a psychic has can get from a living person generally, and compare that to what the mediums are getting from, ostensibly, the people on the other side, from the deceased, and there is a difference.
 
 [00:39:04] Art Bell:  
-All right, let me suggest that either way, it's incredibly exciting because if you're proving ESP, then it's not much of a jump in my mind anyway to believe there can be another side to believe that we have souls that we have abilities that we don't even begin to understand the whole schmear. It's exciting either way.
+All right, let me suggest that either way, it's incredibly exciting because if you're proving ESP, then it's not much of a jump in my mind anyway to believe there can be another side to believe that we have souls that we have abilities that
+
+[00:39:21] Loyd Auerbach:  
+Right.
+
+[00:39:21] Art Bell:  
+we don't even begin to understand the whole schmear. It's exciting either way.
 
 [00:39:25] Loyd Auerbach:  
 That is correct, and what's unfortunate is we can't get mainstream science to even look at the data or acknowledge that there are research studies at all.
@@ -2194,7 +2218,13 @@ I couldn't resist. I had to try to get through. So I've had paranormal experienc
 Wow!
 
 [03:04:37] Caller 9 (Robin):  
-And so I kind of want to go over some of these experiences with you and ask you your insight on it. First of all, the ride attraction and museum is in the basement area. Was in the... It's now closed, but it was in the basement, and we basically were pretty much in a web of electricity. I mean, I we would be thoroughly exhausted when we left that night after our shift. It felt like I mean, literally there are wires all around us, and we're in the dark, and there was always. I mean, you know, the ride, the maintenance, you know, and so forth. The sets were very elaborate. For that whole-
+And so I kind of want to go over some of these experiences with you and ask you your insight on it. First of all, the ride attraction and museum is in the basement area. Was in the... It's now closed, but it was in the basement, and we basically were pretty much in a web of electricity.
+
+[03:04:59] Loyd Auerbach:  
+Mm-hmm.
+
+[03:04:59] Caller 9 (Robin):  
+I mean, I- we would be thoroughly exhausted when we left that night after our shift. It felt like I mean, literally there are wires all around us, and we're in the dark, and there was always. I mean, you know, the ride, the maintenance, you know, and so forth. The sets were very elaborate. For that whole-
 
 [03:05:23] Loyd Auerbach:  
 I remember. Yeah.
@@ -2377,7 +2407,13 @@ The double slit experiment.
 Okay, all right.
 
 [03:24:10] Loyd Auerbach:  
-Yeah, that's a physics experiment, and I haven't done anything with the double slit experiment. But Dean Radin is doing work, an experiment. It's a quantum effect, and he's doing a kind of consciousness on the double slit experiment, where a particle is kind of light goes through one slit or the other. It's a light pattern thing. So Radin is doing that. I'm not involved in that any of that research at this point. And the other thing, now I forget. The other item he said.
+Yeah.
+
+[03:24:10] Art Bell:  
+Thank you.
+
+[03:24:10] Loyd Auerbach:  
+That's a physics experiment, and I haven't done anything with the double slit experiment. But Dean Radin is doing work, an experiment. It's a quantum effect, and he's doing a kind of consciousness on the double slit experiment, where a particle is kind of light goes through one slit or the other. It's a light pattern thing. So Radin is doing that. I'm not involved in that any of that research at this point. And the other thing, now I forget. The other item he said.
 
 [03:24:39] Art Bell:  
 I have forgotten too. I thought that was a clear one. I couldn't get the first one. Of structured water.

@@ -152,10 +152,10 @@ Hi.
 Hi, this is Richard. I'm calling from Fort Irwin, California.
 
 [00:30:31] Art Bell:  
-Yes, sir.
+Yes, sir. Yes, sir.
 
 [00:30:33] Caller 4 (Richard):  
-Yes, Sir. Training center. Hey, I'm just shocked that I got through to you. Here, I tried calling so many times when George Noory's doing the program and it's being done from somewhere here in the United States, and now that you're across the world, I finally get through.
+Training center. Hey, I'm just shocked that I got through to you. Here, I tried calling so many times when George Noory's doing the program and it's being done from somewhere here in the United States, and now that you're across the world, I finally get through.
 
 [00:30:49] Art Bell:  
 Can you imagine that? I mean, again, to me, the whole prospect of being on the air from Southeast Asia, and I really am on the I'm on the other side of the world, very close to the equator. Satellite dishes here point almost straight up, buddy.
@@ -182,7 +182,7 @@ Right?
 Some type of writings they found,
 
 [00:32:18] Art Bell:  
-Right? Right. I've got all that there, but what? What was the gist of it?
+Right? Right. I've got all that, sir, but what? What was the gist of it?
 
 [00:32:21] Caller 4 (Richard):  
 Well, the gist of it is that it's casting a whole new light on who Judas was, and not really portraying him as the betrayer that we've all learned, you know, growing up and reading the Bible that he was, that you know, motivated by greed, and that was the only reason why he betrayed Jesus, you know, and sold him out. But from what I've heard a little bit prior to reading this book is that he actually was selected by Jesus, and Jesus told him, hey, you know, this is something that you're going to have to do. You know, he's one of the disciples, and it's making it sound...

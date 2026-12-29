@@ -77,7 +77,13 @@ One. Well, I've always wondered about that. I mean, you're right; they do wear b
 Well, let's say you have seen a UFO, or let's say that you research this material and you're getting fairly close to an answer. A government man walks up to your door in a black suit with a black hat. Maybe he's got weird eyes. Maybe he's got long fingers, as many of these guys do. What it does is it scares the living daylight out of UFO observers.
 
 [00:09:44] Art Bell:  
-Well, you make a good point. I mean, if your local government guy drove up in an orange car with a striped tie and some sort of loud sport jacket, you probably wouldn't take him nearly so seriously as if he were dressed as you point out in black with a black hat and a big old black car. When you see something like that coming, you're going, oh, yeah, oh,
+Well, you make a good point. I mean, if your local government guy drove up in an orange car with a striped tie and some sort of loud sport jacket, you probably wouldn't take him nearly so seriously as if he were dressed as you point out in black with a black hat and a big old black car. When you see something like that coming, you're going, uh-oh.
+
+[00:10:04] Jim Keith:  
+Yeah.
+
+[00:10:05] Art Bell:  
+Uh-oh.
 
 [00:10:06] Jim Keith:  
 Yeah. It all seems pretty horrible, especially if they threaten you or threaten your family, and you're not sure if they're from another planet or not. It's I think it's a very effective way to shut UFO witnesses out.
@@ -1175,16 +1181,22 @@ These are four guys. They all not the same height or the same look the same, but
 All right, Jim. Is that consistent with stories you've heard?
 
 [01:29:30] Jim Keith:  
-These guys are really charming. You have to admit, Art. But yeah, you know the details on the Men in Black vary, and they vary in very strange ways. Like sometimes the Men in Black almost switch into comedy. Sometimes it's horror. But again, you get these consistent details, and the weird eyes is is one of those details. Oftentimes they have Oriental eyes. I know of cases or a case where the person described talking to this man with kind of bug eyes, and as he talked, his eyes seem to extend two inches out of the socket. Oh, yeah, there are yeah the weird eyes is is a continuing detail.
+These guys are really charming. You have to admit, Art. But yeah, you know the details on the Men in Black vary, and they vary in very strange ways. Like sometimes the Men in Black almost switch into comedy. Sometimes it's horror. But again, you get these consistent details, and the weird eyes is is one of those details. Oftentimes they have Oriental eyes. I know of cases or a case where the person described talking to this man with kind of bug eyes, and as he talked, his eyes seem to extend two inches out of the socket.
+
+[01:30:09] Art Bell:  
+Oh.
+
+[01:30:10] Jim Keith:  
+Yeah, there are - yeah, the weird eyes is, is a continuing detail.
 
 [01:30:16] Art Bell:  
 I would not like that. Why do you think, Jim, that a subject that you have written seriously about, and that I am now amazed with? You know, I said people who have actually seen a Man in Black call and were flooded with calls, serious calls, people who are not laughing, and they have produced a motion picture now that is a comedy called Men in Black. Why? Why do you think they would choose this time, that subject, to do a comedy?
 
 [01:30:51] Jim Keith:  
-You know, I don't really want to slip over into paranoia and say it's a big cover up. And so my tendency is to say that well, it was taken from a comic book. In fact, this Men in Black movie started out as a comic book, and I think they were just playing quite loose with the idea of Men in Black, and perhaps really didn't know anything about the Men in Black. Now, if they had made, let's say, a case for government mind control operations or a case for a government cover-up, perhaps it would have been a little bit harder to obtain the financing. But as to whether there anything sinister shaped the film to begin with? Probably not. Okay.
+You know, I don't really want to slip over into paranoia and say it's a big cover up. And so my tendency is to say that well, it was taken from a comic book. In fact, this Men in Black movie started out as a comic book, and I think they were just playing quite loose with the idea of Men in Black, and perhaps really didn't know anything about the Men in Black. Now, if they had made, let's say, a case for government mind control operations or a case for a government cover-up, perhaps it would have been a little bit harder to obtain the financing. But as to whether there anything sinister shaped the film to begin with? Probably not.
 
-[01:31:38] Art Bell:  
-First-time caller line, you're on the air with Jim Keith. Good morning.
+[01:31:35] Art Bell:  
+Okay. First-time caller line, you're on the air with Jim Keith. Good morning.
 
 [01:31:41] Caller 12 (Roxanne):  
 Good morning, Art. Good morning, Jim.
@@ -1511,7 +1523,13 @@ I'm working on a book about mind control right now. It's called Mind Control: Wo
 Yup, the difference between truth and myth. All right, hang tight. We'll be right back, Jim. For my comfort level, Jim, why are we getting so much response?
 
 [01:53:34] Jim Keith:  
-You know, I'm very impressed by the quality of response in terms of people who have called in. Almost one for one. Yeah. They sound credible and spooky, and I'm very impressed as well. I mean, I'm surprised. And thinking about this, if a survey was done, there must be hundreds of thousands of stories about Men in Black around the world. I mean, I personally had no idea that there were so many encounters.
+You know, I'm very impressed by the quality of response in terms of people who have called in. Almost one for one.
+
+[01:53:41] Art Bell:  
+Yeah.
+
+[01:53:42] Jim Keith:  
+They sound credible and spooky, and I'm very impressed as well. I mean, I'm surprised. And thinking about this, if a survey was done, there must be hundreds of thousands of stories about Men in Black around the world. I mean, I personally had no idea that there were so many encounters.
 
 [01:54:06] Art Bell:  
 I'm still trying to contemplate the Knights of the Apocalypse. All right, first-time caller line. You're on the air with Jim Keith. Good morning.

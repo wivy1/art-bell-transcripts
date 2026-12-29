@@ -68,7 +68,13 @@ You don't think, do you?
 It kind of seems a little one-sided at times.
 
 [00:26:04] Art Bell:  
-Huh. I've thought about this many times. I noticed in the president's speech the other day he mentioned biodiesel. I thought that was at least a sort of a little jump ahead. I'm really frightened about this. I mean, I talked to somebody a few moments ago who did the calculation and said that at $380, accounting for inflation, we've got now, it'd be about $14 and something a gallon at the pump. Can you imagine that?
+Huh. I've thought about this many times. I noticed in the president's speech the other day he mentioned biodiesel. I thought that was at least a sort of a little jump ahead.
+
+[00:26:17] Caller 1:  
+Hope so.
+
+[00:26:17] Art Bell:  
+I'm really frightened about this. I mean, I talked to somebody a few moments ago who did the calculation and said that at $380, accounting for inflation, we've got now, it'd be about $14 and something a gallon at the pump. Can you imagine that?
 
 [00:26:31] Caller 1:  
 That would be the end of life as we know it.
@@ -245,7 +251,7 @@ Hi, I'd like to speak with Art.
 That would be me. Turn your radio off, please.
 
 [00:31:09] Caller 5 (Tom):  
-I'm going to do it right now, Art.
+I'm going to do it right now, Art. Thanks.
 
 [00:31:10] Art Bell:  
 That's good. Thinks I'm a screener, although she did call me Art.
@@ -1082,7 +1088,13 @@ Yes.
 From any tissue and any body and any life form, run it through the algorithm, and it's going to tell us in the language of our choice, whether it's Hebrew or Arabic or English, what it is that that DNA is actually expressing.
 
 [01:34:38] Art Bell:  
-All right. When you first said God eternal within the body, you said that, and then later on, twice you repeated God within the body and left out the eternal part.
+All right. When you first said God eternal within the body.
+
+[01:34:41] Gregg Braden:  
+Hmm.
+
+[01:34:42] Art Bell:  
+You said that, and then later on, twice you repeated God within the body and left out the eternal part.
 
 [01:34:47] Gregg Braden:  
 God and eternal translate the same in the Hebrew language in the book of the Sefer Yetzirah.

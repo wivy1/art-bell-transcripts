@@ -16,10 +16,10 @@ Now, if you don't have a computer, it is I. I can tell you because I sent it per
 
 You can get the newsletter. It's $29.95 a year. How you could possibly wait any longer? I don't know. Every month it gets bigger and better, and we're going to keep putting this kind of information into it. The number to order the newsletter right now, and you just please keep trying. 1-800-917-4278. 1-800-917-4278. It's called the Art Bell After Dark Newsletter, and I think that would be certainly an appropriate title for it.
 
-All right. Let me again mention to you UFO Facts. Now, if you listen to this kind of material, and I know you do, Denny.
+All right. Let me again mention to you UFO Facts. Now, if you listen to this kind of material, and I know you do- number.
 
 [00:03:01] Denny Sargent:  
-I bet he would. Actually, he's a very nice man.
+I bet he would. Actually, he's a very nice man. He probably would.
 
 [00:03:03] Art Bell:  
 Yes, he is.
@@ -158,7 +158,13 @@ Okay.
 [00:05:52] Denny Sargent:  
 There's some other people like Erich Neumann, who people are not too familiar with. He wrote a book called The Great Mother, which is a survey of goddesses throughout history, which is fantastic, and this is a new, this is a relatively new field. It's kind of a mixing of psychology and anthropology and history, and I'm trying to take it a step further into the field of ritual.
 
-It's relatively hard. I mean, Global Ritualism is my attempt, but it's not a particularly scholarly work. It's really for just average people. Most of it was off the top of my head, just from years and years of reading and research and traveling. There's not a lot of, for example, there's not a lot of footnotes, historical footnotes in my book.
+It's relatively hard. I mean, Global Ritualism is my attempt, but it's not a particularly scholarly work. It's really for just average people. Most of it was off the top of my head, just from years and years of reading and research and traveling. There's not a lot of, for example, there's not a lot of footnotes-
+
+[00:06:33] Caller 2 (Diane):  
+All right.
+
+[00:06:33] Denny Sargent:  
+Historical footnotes in my book.
 
 [00:06:35] Art Bell:  
 All right, ma'am, there you go.
@@ -170,7 +176,7 @@ All right, thank you very much.
 Thank you.
 
 [00:06:37] Denny Sargent:  
-Oh, good luck.
+Oh, good luck. Have fun.
 
 [00:06:39] Art Bell:  
 Now let's talk for a second. You know, for some reason, Denny, I have a lot of witches that listen to me, and I don't mean just on this program. You would imagine that, but on my other as well. And I'm constantly getting faxes from them now. Is not witchcraft full of every sort of ritualism? It's rich in ritualism, is it not?
@@ -207,8 +213,8 @@ Hi.
 [00:09:32] Art Bell:  
 Turn your radio off. That's number one. Always turn your radio off. Tell us where you're calling from. Well, now he must have gone to turn his radio off.
 
-[00:09:41] Denny Sargent:  
-Well, just as a quick note, do you know what I think the greatest religious movement is right now?
+[00:09:40] Denny Sargent:  
+Oh. Well, just as a quick note, do you know what I think the greatest religious movement is right now?
 
 [00:09:45] Art Bell:  
 What?

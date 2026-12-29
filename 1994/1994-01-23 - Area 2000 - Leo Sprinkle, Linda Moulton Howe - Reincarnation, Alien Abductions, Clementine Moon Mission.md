@@ -214,10 +214,10 @@ And so in 1978, joined a couple of dozen people who were learning how to present
 And even though there's a doubt and uncertainty about the images, it's quite apparent to me that most people are able to recall what seems to be past life experiences, and to recognize that these impressions are so significant to them that they whether that whether they believe or do not believe in reincarnation, they recognize that their inner world is much more complex than they previously believed.
 
 [00:22:33] Art Bell:  
-How many people, without the aid of hypnosis, Doctor Sprinkle, do you suppose, become consciously aware of aspects of a prior life? I say again, conscious. People
+How many people, without the aid of hypnosis, Doctor Sprinkle, do you suppose, become consciously aware of aspects of a prior life? I say again, conscious.
 
 [00:22:47] Leo Sprinkle:  
-Report these poets and authors, Mark Twain, many many others. A book by Head and Cranston called "Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
+People report these: poets and authors, Mark Twain, many many others. A book by Head and Cranston called "Reincarnation in World Thought" provides a series of reports by people who, during reverie or daydreaming, or dreams or meditation, whatever, recall what they feel are impressions of other lives.
 
 So that it may or may not occur on the basis of hypnosis alone, one expert, Dr. Stevenson, professor of psychiatry at the University of Virginia, he's skeptical of use of hypnosis for adults.
 
@@ -265,7 +265,13 @@ I don't want to get off on this, but I am curious how you reconcile this with Ch
 [00:26:41] Leo Sprinkle:  
 Oh yeah, a book by MacGregor is a good one. Reincarnation in Christianity. Apparently, the early Christians, like the Jews, accepted reincarnation.
 
-But then the later Christians, in time of Rome, 523 A.D., it seemed as if the changing views about the resurrection versus reincarnation seemed to occur when the priests sought to have more power, and so those Christians who accepted reincarnation, those who did not, were at odds, and so one group of Christians killed out the other group of Christians. Well, compassionate attitudes.
+But then the later Christians, in time of Rome, 523 A.D., it seemed as if the changing views about the resurrection versus reincarnation seemed to occur when the priests sought to have more power, and so those Christians who accepted reincarnation, those who did not, were at odds, and so one group of Christians killed out the other group of Christians. Good
+
+[00:27:26] Art Bell:  
+Well,
+
+[00:27:26] Leo Sprinkle:  
+compassionate attitudes.
 
 [00:27:28] Art Bell:  
 I guess in one sense, one could imagine that the behavior in this lifetime, to connect it with something you said earlier, could in effect produce a heaven or a hell in the next lifetime or some succeeding lifetime,
@@ -528,8 +534,11 @@ Yes, I can also see the possibility that think tanks could be set up and the UN 
 [00:53:16] Art Bell:  
 Exactly, as we head toward the new one world whatever it's going to be.
 
+[00:53:21] Leo Sprinkle:  
+Yeah, right.
+
 [00:53:21] Art Bell:  
-All right, Doctor, we are at the top of the hour, so I'm going to ask you to hold on.
+Doctor, we are at the top of the hour, so I'm going to ask you to hold on.
 
 [00:53:25] Leo Sprinkle:  
 All right,

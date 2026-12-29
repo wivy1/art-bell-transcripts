@@ -1470,8 +1470,14 @@ Right. That's true.
 [01:52:08] Art Bell:  
 Would you be happy with immortality? Maybe for the first or second lifetime.
 
-[01:52:13] Caller 21:  
-No. It's kind of like the universe, though, right? The universe started with the Big Bang, and then it's going to collapse on itself.
+[01:52:11] Caller 21:  
+Nah, nah. I, I-
+
+[01:52:14] Art Bell:  
+No.
+
+[01:52:14] Caller 21:  
+It, it's kind of like the universe, though, right? The universe started with the Big Bang, and then it's going to collapse on itself.
 
 [01:52:20] Art Bell:  
 Mm-hmm.
@@ -2341,7 +2347,7 @@ Ah, that's good.
 It's, uh...
 
 [02:36:38] Art Bell:  
-You don't want to listen to that.
+You don't want to listen to that one.
 
 [02:36:40] Caller 34 (Leonard):  
 I got three things. I got three answers. The reason, and also the cause and the effect. The reason you'll find where it says that in the days, in the last days, it'll be like the days of Sodom and Gomorrah. And so you go back to Sodom, Gomorrah, and what do you find? And you find that, to find the cause and the effect.
@@ -3047,6 +3053,9 @@ Uh huh.
 
 [02:58:25] Art Bell:  
 All right. You didn't even laugh at my. Of course, people outside wouldn't know about that. There's commercial on TV. Henderson, of course.
+
+[02:58:30] Caller 41:  
+Oh.
 
 [02:58:32] Caller 41:  
 Oh.

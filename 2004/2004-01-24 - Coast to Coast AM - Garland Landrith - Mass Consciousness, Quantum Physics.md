@@ -424,7 +424,13 @@ Hi, Art.
 Hello.
 
 [00:28:27] Caller 8:  
-Well, when I hear you talking to Richard C. Hoagland or Peter Daven- Richard C. Hoagland about Mars, Peter Davenport about UFOs and so forth, I always wonder what the rest of the world is doing or thinking about this. For instance, you know the other industrialized nations, for instance, if aliens really did crash at Roswell, or if in some other way we have we're back engineering stuff, are the French back engineering stuff too? Are they having symposia and talking about UFOs the way we are, and you know and the whole question of the militarization of space, and Richard C. Hoagland's theory that perhaps the computer control of the rover was interfered with, you know, that it was the programming was taken over, and also, you know, possibly Hubble's going to be blinded on purpose, so nobody will be able to know what's going on. All this stuff.
+Well, when I hear you talking to Richard C. Hoagland or Peter Daven- Richard C. Hoagland about Mars, Peter Davenport about UFOs and so forth, I always wonder what the rest of the world is doing or thinking about this. For instance, you know the other industrialized nations, for instance, if aliens really did crash at Roswell, or if in some other way we have we're back engineering stuff,
+
+[00:29:00] Art Bell:  
+Yes.
+
+[00:29:00] Caller 8:  
+are the French back engineering stuff too? Are they having symposia and talking about UFOs the way we are, and you know and the whole question of the militarization of space, and Richard C. Hoagland's theory that perhaps the computer control of the rover was interfered with, you know, that it was the programming was taken over, and also, you know, possibly Hubble's going to be blinded on purpose, so nobody will be able to know what's going on. All this stuff.
 
 [00:29:39] Art Bell:  
 Ah, the great conspiracies.

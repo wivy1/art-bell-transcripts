@@ -2407,10 +2407,10 @@ I why do you why would I be wanting to know how they died? Why would that be imp
 This is, I guess, I'm basing it off of my sister's death. I've gone multiple sites trying to figure out. I actually spoke to her once through poetry. It didn't really give me what I needed out of it.
 
 [02:09:41] Art Bell:  
-Okay, so the answer is you're trying to reach your sister. Sister,
+Okay, so the answer is you're trying to reach your sister.
 
 [02:09:44] Debbie Anderson:  
-Bless your heart, sweetheart. I am. I am so very sorry that you've had such a painful loss. I would definitely try to find someone in the area. There, there are metaphysical stores everywhere, and generally, there is a person within a metaphysical store who knows someone who is working that way and will help you. But I certainly understand the need to.
+Sister. Bless your heart, sweetheart. I am. I am so very sorry that you've had such a painful loss. I would definitely try to find someone in the area. There, there are metaphysical stores everywhere, and generally, there is a person within a metaphysical store who knows someone who is working that way and will help you. But I certainly understand the need to.
 
 [02:10:08] Art Bell:  
 Okay, well then I have a question. How do you separate the wheat and the chaff, and how do you find somebody who's real?

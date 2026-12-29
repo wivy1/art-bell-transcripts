@@ -1534,10 +1534,22 @@ Turn me off.
 I think it would probably turn you off.
 
 [01:23:19] Art Bell:  
-Oh, Jan! If you had that, there'd be a lot of there'd be a big market for that. Oh, yeah, a really big market.
+Oh, Jan!
+
+[01:23:20] Jan Newcombe Hodges:  
+Yeah.
+
+[01:23:20] Art Bell:  
+If you had that, there'd be a lot of- there'd be a big market for that, Jan.
+
+[01:23:24] Jan Newcombe Hodges:  
+Oh, yeah.
+
+[01:23:25] Art Bell:  
+A really big market.
 
 [01:23:25] Jan Newcombe Hodges:  
-I know.
+I know. It's crazy.
 
 [01:23:26] Art Bell:  
 You could just turn people off.
@@ -2173,7 +2185,13 @@ Okay.
 You kind of glimpsing into my world a little bit there now, are you? Can see my, my life.
 
 [01:58:07] Art Bell:  
-Yes, I can. Yeah. And I think you probably lead a very interesting life. I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what?
+Yes, I can.
+
+[01:58:08] Jan Newcombe Hodges:  
+Yeah.
+
+[01:58:09] Art Bell:  
+And I think you probably lead a very interesting life. I would imagine. And you really think that you are in control of this technology? That it's not going? That they are not going to misuse it? In what way can you prevent that? Simply by giving, not giving all of the right details or what?
 
 [01:58:35] Jan Newcombe Hodges:  
 Yes. Yes.

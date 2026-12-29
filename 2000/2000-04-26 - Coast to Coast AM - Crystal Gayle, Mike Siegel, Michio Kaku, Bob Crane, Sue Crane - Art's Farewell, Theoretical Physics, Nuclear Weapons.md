@@ -550,7 +550,7 @@ Yes.
 So there is that definite possibility that at some future point, when we are able to bend space and time at will, that it could fall into the wrong hands. But like I say, hopefully by that time we'll be a planetary, a stellar, a mature civilization which has had hundreds, thousands of years to handle truly planetary and stellar power, that we would have the wisdom to handle it correctly.
 
 [01:09:52] Art Bell:  
-So, you would not hesitate to unleash this formula to your peers to the world, because there would be nothing that could practically be done with it right away.
+So, you would not hesitate to unleash this formula to your peers to the world, because there would be nothing that could practically be done with it right away, or-
 
 [01:10:08] Michio Kaku:  
 That's right. When Newton worked out the laws of motion, he could calculate what it would take to leap to the moon. You have to jump at 25,000 miles per hour, and you can land on the moon.

@@ -495,7 +495,13 @@ Oh yeah.
 Really?
 
 [00:30:39] Caller 2:  
-Yeah, good shaker. We had a tsunami warning, which is a tidal wave. The Alaska Tsunami Warning Center made a big warning deal last night, but now it's like it never happened. It never came to pass.
+Yeah, good shaker. We had a tsunami warning, which is a tidal wave.
+
+[00:30:44] Charles Watson:  
+Yeah.
+
+[00:30:44] Caller 2:  
+The Alaska Tsunami Warning Center made a big warning deal last night, but now it's like it never happened. It never came to pass.
 
 [00:30:50] Charles Watson:  
 Right. Have you had any word from any of the personnel over there on Adak?
@@ -2984,6 +2990,10 @@ Why feel? Why is purity, or how is purity determined by skin color?
 [02:34:50] Caller 32:  
 I don't understand their thinking. You know, actually, they're kind of infantile in their thinking. the people that I knew at least. Now these other racists that stand up and they're all truly smart, you know, but they really don't know what they're talking about because being pure has nothing to do with color, you know. Christians, if you're a true Christian, you do not believe in separation or different colors, you know, one another hating each other, you know, stuff like that.
 
+[02:35:25] Art Bell:  
+Mm-hmm.
+
+[02:35:28] Caller 32:  
 Because the Christian faith is about love, you know, for one another, and it goes directly through the race line.
 
 [02:35:35] Art Bell:  

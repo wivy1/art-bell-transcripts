@@ -201,7 +201,13 @@ Yes.
 And I like you. I find DOS. I'm just secure with DOS. I don't like Windows. I don't like mouses. I'm a keyboard type user. I like Windows. I I just never really did. I know I understand nine out of ten people use it, but maybe I'm just.
 
 [00:39:19] Art Bell:  
-I do. I like both. I like DOS and I like Windows. And I would be sad not to have DOS anymore. Yeah. Now, that's probably. I'll tell you. I've been a ham radio operator all my life. In the early days of ham radio, we operated on AM, just like you know regular AM stations. Yeah. And then along came sideband, something called single sideband. Makes you sound a little like Mickey Mouse. But it was far more efficient. Did not use as much frequency or bandwidth, so more people could be on. It went farther, more efficiently. But I couldn't stand it. I loved the good old quality of AM, and I resisted for years and years and years. And just like I'm kind of resisting Windows 95 right now. All right, thank you very much. I'm just kind of stuck in my ways. Maybe that defines conservative. I don't know. Maybe that's the conservative part of me. I've been so close. I'm telling you, I put Windows 95 in there, and I pushed the button, and I've done the first initial things, and it's good because it always gives you the chance to chicken out and restore. And every time I've taken that opportunity, and I've chickened out and moused out, you might say. Wild card line, you're on the air.
+I do. I like both. I like DOS and I like Windows. And I would be sad not to have DOS anymore. Yeah. Now, that's probably. I'll tell you. I've been a ham radio operator all my life. In the early days of ham radio, we operated on AM, just like you know regular AM stations.
+
+[00:39:45] Caller 3 (Bob):  
+Yeah.
+
+[00:39:46] Art Bell:  
+And then along came sideband, something called single sideband. Makes you sound a little like Mickey Mouse. But it was far more efficient. Did not use as much frequency or bandwidth, so more people could be on. It went farther, more efficiently. But I couldn't stand it. I loved the good old quality of AM, and I resisted for years and years and years. And just like I'm kind of resisting Windows 95 right now. All right, thank you very much. I'm just kind of stuck in my ways. Maybe that defines conservative. I don't know. Maybe that's the conservative part of me. I've been so close. I'm telling you, I put Windows 95 in there, and I pushed the button, and I've done the first initial things, and it's good because it always gives you the chance to chicken out and restore. And every time I've taken that opportunity, and I've chickened out and moused out, you might say. Wild card line, you're on the air.
 
 [00:40:55] Caller 4 (Nikki):  
 Hi there,
@@ -2221,7 +2227,13 @@ I have no way of knowing that.
 Oh, you mean it could have been?
 
 [02:20:42] Art Bell:  
-It could have come that way from the craft, sir. I have no idea what I have here. I'm just telling. I described it to you. It's in a glass tube, sealed. Yeah. And there's liquid in there, and there is a white something. It's obviously not paper in liquid. It's a solid material of some sort.
+It could have come that way from the craft, sir. I have no idea what I have here. I'm just telling. I described it to you. It's in a glass tube, sealed.
+
+[02:20:50] Caller 29:  
+Yeah.
+
+[02:20:51] Art Bell:  
+And there's liquid in there, and there is a white something. It's obviously not paper in liquid. It's a solid material of some sort.
 
 [02:20:59] Caller 29:  
 Wow. I was just wondering if you had any idea where the average person out here could get a hold of information about the archaeology going on at the Ark.
@@ -2248,10 +2260,10 @@ Turkish government wouldn't let this. I don't know. Several different people go 
 No, I've seen the satellite imagery, and it is appears to be intact.
 
 [02:22:31] Caller 29:  
-I wanted to mention one other thing about your fax. You using a what do you call that the inkjet? Why don't you use a thermal fax?
+I wanted to mention one other thing about your fax. You using a what do you call that the inkjet? Why don't you use a thermal fax? No ink.
 
-[02:22:42] Art Bell:  
-No way. Well, that's right, but I because of what I'm doing, I want plain paper. I'm using plain paper.
+[02:22:43] Art Bell:  
+Well, that's right, but I because of what I'm doing, I want plain paper. I'm using plain paper.
 
 [02:22:51] Caller 29:  
 And does it have a feeder that just puts one sheet in at a time for you?

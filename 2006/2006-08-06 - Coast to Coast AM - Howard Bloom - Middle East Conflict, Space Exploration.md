@@ -743,7 +743,7 @@ That's right.
 And you know that Mindanao is controlled by who?
 
 [01:01:53] Art Bell:  
-Well, that's going a little far. The southern part,
+Well, that's going a little far. The southern part of Mindanao.
 
 [01:01:56] Howard Bloom:  
 Well, not really. And I'll tell you why.
@@ -752,7 +752,7 @@ Well, not really. And I'll tell you why.
 The southern part of Mindanao.
 
 [01:01:59] Howard Bloom:  
-In 100 years of Muhammad's death, Islam had an empire that went all the way from Spain to the Philippines. That is a huge distance.
+Within 100 years of Muhammad's death, Islam had an empire that went all the way from Spain to the Philippines. That is a huge distance.
 
 [01:02:10] Art Bell:  
 Yes,
@@ -1107,13 +1107,13 @@ Well, actually, what I try to do with my books is give you so many insights that
 I sure hope we have that many generations left. All right, Howard, hold tight. We're here at the bottom of the hour, and one question that Howard asked: Why is there so much trouble in such a little, tiny speck of relatively tiny speck of land, meaning Israel in the Middle East? I don't know. All of history, all of history, tells us why. If we simply look at all of history from 7,107 islands, I'm Art Bell. Hi, everybody. Howard Bloom is my guest, and we're discussing well, actually a range of issues from what's going on in the Middle East right now, which does really bear directly on the, I guess, the space program because it's all related to energy. And Howard's suggesting there's a very great deal of trouble with the space program, and there ought not to be because actually, in a lot of ways, down the line, away, it'll be our savior, or could be our savior, unless we cave in to the argument that we have so many troubles here on Earth that we simply can't pay attention to space. And then there's, I guess, the greater argument that if we don't pay attention to space, there will not be any humans left to carry on. We'll be right back.
 
 [01:42:03] Art Bell:  
-Once again, here is Howard Bloom. Howard, welcome back. I'm going to take up kind of the next 30 minutes or so with you, and then we're going to turn you over to the audience.
+Once again, here is Howard Bloom. Howard, welcome back. I'm going to take up kind of the next 30 minutes or so with you, and then we're going to turn you over to the audience. I'm sure they're gonna -
 
 [01:42:13] Howard Bloom:  
 Feed me to the lions.
 
 [01:42:15] Art Bell:  
-Great. Now, feed you to the lions is right. However, you've made an awful lot of sense to me. I have long been, let's see, what's the right word? A cautious proponent of power from space. There is one thing that I've been concerned about, and that, of course, is the safety aspect of it. If you beam microwave energy en masse back to Earth, and you have a spacecraft that wanders a little bit, you damn well better have a very, very, very, very secure method of keeping it where it is, or shutting it off if it begins to wander. Otherwise, you could cook a trail as it moves.
+Oh, great. Now, feed you to the lions is right. However, you've made an awful lot of sense to me. I have long been, let's see, what's the right word? A cautious proponent of power from space. There is one thing that I've been concerned about, and that, of course, is the safety aspect of it. If you beam microwave energy en masse back to Earth, and you have a spacecraft that wanders a little bit, you damn well better have a very, very, very, very secure method of keeping it where it is, or shutting it off if it begins to wander. Otherwise, you could cook a trail as it moves.
 
 [01:42:57] Howard Bloom:  
 Well, that's-I've been very concerned about that, and I have been told over and over again that the transmission methods. There are two different transmission methods. One is a light-to-light laser, which is being funded by one of my friends at NSF, and the other is microwave. And I've been told that microwave-microwaves coming through the air are no more of the kind that we're talking about are no more harmful to you and me than radio waves. Now, we've been living with radio waves ever since we were born. There were 600 radio stations licensed in 1922.

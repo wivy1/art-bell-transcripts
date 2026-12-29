@@ -1861,10 +1861,16 @@ I got two answers.
 Does the name Hulda Clark ring a bell with you?
 
 [01:43:15] Wayne Green:  
-You bet. She probably she wrote a book called The Cure for All Cancers. She was forced to leave the country. Is now in Mexico with a clinic and is doing a marvelous job. She claims that all cancers are due to liver flukes, and she has a very simple approach for solving that with black walnut hull tincture, ground cloves, and things and wormwood. And let's see, she's got a book out on a cure for all AIDS. And her book was featured in the window of a research hospital in Canada, in the bookstore and featured in the window.
+You bet. She probably she wrote a book called The Cure for All Cancers. She was forced to leave the country. Is now in Mexico with a clinic and is doing a marvelous job. She claims that all cancers are due to liver flukes, and she has a very simple approach for solving that with black walnut hull tincture, ground cloves, and things and wormwood. And let's see, she's got a book out on a cure for all AIDS. And her book was featured in the window of a research hospital in Canada, in the bookstore and featured in the window. So-
 
 [01:43:53] Art Bell:  
-So all right, how about that? All right, there you are. You've got one more you can ask.
+All right.
+
+[01:43:54] Wayne Green:  
+How about that?
+
+[01:43:54] Art Bell:  
+All right, there you are. You've got one more you can ask.
 
 [01:43:57] Caller 13:  
 I have both of those books. And another question I've got is, what do you think about communicating with God?

@@ -1610,10 +1610,10 @@ Hi, Art. I've almost grown up with this program. It's good to be able to talk to
 Of course,
 
 [02:07:45] Caller 19:  
-Everything's amplified, and your mortality becomes a little bit more important as well. But it's interesting. The doctor was stating his lineage and his heritage had some grandparents who were who passed away from who had bird flu. Yeah,
+Everything's amplified, and your mortality becomes a little bit more important as well. But it's interesting. The doctor was stating his lineage and his heritage had some grandparents who were who passed away from who had bird flu. And -
 
 [02:08:03] Art Bell:  
-The 1918 flu. Yes.
+Yeah, the 1918 flu. Yes.
 
 [02:08:05] Caller 19:  
 What's interesting with that is the genetic code, as you mentioned earlier, being passed through generations. He would also have that coding his DNA. So, what would be interesting is in a study group how he would be affected, how his body would mitigate the immune response. That would be something that would be quite interesting to look into. And secondly, would be we, you know, hand washing absolutely when you know you're.

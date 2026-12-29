@@ -998,7 +998,19 @@ This is not on the internet. Trust me.
 Well, you've got to give us some idea of its origin. I mean, some before you begin using it, we have to have some idea.
 
 [01:34:02] Michael Heiser:  
-It is rumored to come from the region of the Dead Sea. Okay. Oh. It is not part of the original scrolls collection. It is rumored again. The only what I've seen is a hand-drawn transcription of this. I have not seen the original text. Again, I know who's working on it. I don't. I don't want to give people headaches and problems and cause an international incident. I have enough to worry about. But in this text, there is a phrase that says that Jerusalem was surrounded, and in the Hebrew, it's al peish shemashot sevavot, and in translation, that is Jerusalem is surrounded and being attacked by thousands of sun disks.
+It is rumored to come from the region of the Dead Sea. Okay.
+
+[01:34:10] Art Bell:  
+Oh.
+
+[01:34:10] Michael Heiser:  
+It is not part of the original scrolls
+
+[01:34:12] Art Bell:  
+Scrolls, yeah.
+
+[01:34:13] Michael Heiser:  
+collection. It is rumored again. The only what I've seen is a hand-drawn transcription of this. I have not seen the original text. Again, I know who's working on it. I don't. I don't want to give people headaches and problems and cause an international incident. I have enough to worry about. But in this text, there is a phrase that says that Jerusalem was surrounded, and in the Hebrew, it's al peish shemashot sevavot, and in translation, that is Jerusalem is surrounded and being attacked by thousands of sun disks.
 
 [01:34:50] Art Bell:  
 Sun disks.
@@ -2249,10 +2261,10 @@ Hi, Art. Congratulations on the show tonight.
 Ah, thank you.
 
 [03:03:14] Caller 18:  
-I have to say, I was a translator for a long time, and his points about little grammatical points and nuances of words are very important. I've spent 20 minutes explaining a page of my own translation to people just because stuff was lost and I couldn't do any better.
+I have to say, I was a translator for a long time, and his points about little grammatical points and nuances of words are very important. I've spent 20 minutes explaining a page of my own translation to people just because stuff was lost and I couldn't do any better. Anyway, uh -
 
 [03:03:30] Art Bell:  
-Anyway, I agree, and the only place that I had a problem was that the very obvious points that you can pick apart with regard to the Bible Code. In other words, you can say, "Look, just one mistake, just one space or letter that shouldn't have been there, or whatever, blows the whole scheme up."
+Well, I agree, and the only place that I had a problem was that the very obvious points that you can pick apart with regard to the Bible Code. In other words, you can say, "Look, just one mistake, just one space or letter that shouldn't have been there, or whatever, blows the whole scheme up."
 
 [03:03:55] Caller 18:  
 Oh, exactly. I looked at codes before too, and the same thing occurred to me as soon as I heard about the Bible Code and checked out the pages on it.
@@ -2648,7 +2660,13 @@ What is this pill for?
 It's for his rheumatism, arthritis.
 
 [03:18:20] Art Bell:  
-So it's a pain pill. Yeah. Well,
+So it's a pain pill?
+
+[03:18:22] Caller 21:  
+Yeah.
+
+[03:18:22] Art Bell:  
+Well -
 
 [03:18:23] Caller 21:  
 Well, it's like a super aspirin kind of thing.

@@ -680,7 +680,19 @@ Okay, but I've had plenty of flying dreams. I love flying, and I've had flying d
 Yeah.
 
 [00:50:04] Art Bell:  
-And so I immediately I woke up my wife. I woke up Ramona. I said, "My God, Ramona, you wouldn't believe what just happened." Yep. You're right, poor Ramona. I said, you wouldn't believe what just happened to me, and she's going, huh? You know, and I'm sort of laying this out for her, and even then, it was hard. I couldn't produce the words. I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
+And so I immediately I woke up my wife. I woke up Ramona. I said, "My God,
+
+[00:50:10] Albert Taylor:  
+Poor Ramona.
+
+[00:50:11] Art Bell:  
+you wouldn't believe what just ha-" Yep. You're right, poor Ramona. I said, you wouldn't believe what just happened to me, and she's going, huh? You know, and I'm sort of laying this out for her, and even then, it was hard. I couldn't produce the words.
+
+[00:50:28] Albert Taylor:  
+Mm-hmm.
+
+[00:50:29] Art Bell:  
+I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
 
 [00:50:49] Albert Taylor:  
 Right. It's what I've been talking about, Art. Yeah, but no very long.
@@ -728,7 +740,13 @@ That's right.
 And to actually, this is what I've been telling people: just because you haven't had one in your life doesn't mean you will never have one. There are certain things, situations that set up just right that a person can have an out of body experience, and if you have that, that is such a wonderful thing because you truly know beyond a shadow of a doubt that you are spirit. You are more than your physical body.
 
 [00:52:27] Art Bell:  
-No question about it. No question about it. Now, I can't know for sure that what you say is so. That, in other words, that I did this while I'm alive. Now, I don't know what lies beyond the barrier of death. I have no way of knowing for sure, but I do know that this happened to me, and I do know there is no question about it. My spirit, my essence, was absolutely flat out of my body. It was very short, or at least, it seemed extremely short to me. And there's no real reference of time. I do remember seeing the physical things below me, but they were absolutely secondary to this immense joy that I was having. This immense feeling of oh, God, what's the right word?
+No question about it. No question about it. Now, I can't know for sure that what you say is so. That, in other words, that I did this while I'm alive. Now, I don't know what lies beyond the barrier of death. I have no way of knowing for sure, but I do know that this happened to me, and I do know there is no question about it. My spirit, my essence, was absolutely flat out of my body. It was very short, or at least, it seemed extremely short to me. And there's no real reference of time. I do remember seeing the physical things below me,
+
+[00:53:14] Albert Taylor:  
+Mm-hmm.
+
+[00:53:15] Art Bell:  
+but they were absolutely secondary to this immense joy that I was having. This immense feeling of oh, God, what's the right word?
 
 [00:53:26] Albert Taylor:  
 Well, you visited home for a brief period of time. That's what it's like to go home. That's our natural state. We forget that in the physical form. So that's what you experience, and it's a wonderful thing. It's equivalent of almost having a near-death experience without actually going through the trauma. And there's more. You just touched the tip of the iceberg. There's a lot more to it than that. And that's what. And if you imagine doing that, I've been doing it since I was five years old. I just didn't know what it was until about seven to eight years ago. And since then, I've been experimenting with it and trying different things and flying here and having encounters, and that is that's what's changed my perspective on who and what we are on this planet.
@@ -776,7 +794,13 @@ And so I've never had this experience, and so here I go off on vacation, other s
 Right.
 
 [00:57:40] Art Bell:  
-I'm no longer under any of the pressures that I was under. I'm on vacation, and suddenly this incredible, astounding thing happens to me. The obvious question is, was it because I was in a different place? Was it because my life was suddenly topsy turvy? Was it because all the pressures were gone? Why would it happen?
+I'm no longer under any of the pressures that I was under.
+
+[00:57:44] Albert Taylor:  
+Mm-hmm.
+
+[00:57:45] Art Bell:  
+I'm on vacation, and suddenly this incredible, astounding thing happens to me. The obvious question is, was it because I was in a different place? Was it because my life was suddenly topsy turvy? Was it because all the pressures were gone? Why would it happen?
 
 [00:58:03] Albert Taylor:  
 It was because your sleep pattern was interrupted. It was different than it normally is. See, when you sleep a normal eight hours, you sleep generally sleep too heavy. That's why when I wrote in my book, when I discovered the what I call the interrupted sleep technique, I found that if I only slept for maybe four hours and I was up for a few hours and I went back to bed, which you may have done, kind of a similar thing in Paris.

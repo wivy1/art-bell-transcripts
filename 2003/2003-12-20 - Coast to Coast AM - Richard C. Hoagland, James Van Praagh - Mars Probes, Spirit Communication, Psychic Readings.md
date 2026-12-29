@@ -1844,10 +1844,16 @@ Yeah, I have. You know, when we look at that, and people ask me that question al
 Okay, I'm having a hard time grasping how a contemporary consciousness can be two places at one time.
 
 [01:50:38] James Van Praagh:  
-Because it seems the spirit, the makeup of the spirits, if you will, again does not adhere to the laws of a three-dimensional world. So a spirit can be in several places at once, right at the same time.
+Because it seems the spirit, the makeup of the spirits, if you will, again does not adhere to the laws of a three-dimensional world. So a spirit can be in several places at once, right at the same time. Okay?
 
 [01:50:54] Art Bell:  
-And that includes the consciousness as we understand it now.
+And that includes the consciousness
+
+[01:50:57] James Van Praagh:  
+Mm-hmm.
+
+[01:50:57] Art Bell:  
+as we understand it now.
 
 [01:50:59] James Van Praagh:  
 Correct. The consciousness is not limited to this three-dimensional world. Like right now, as I said earlier tonight, we're existing with several bodies, and they're all in different dimensions. You're only aware of the three. We're only aware of the three-dimensional physical body, the densest of these bodies. We existing though in many levels right now. So, a person, let's say, wants to communicate with someone who just they knew in this lifetime, and they say that that soul has reincarnated. Well, who's not to say that the person that they knew is not still living on another level, on a spiritual level, that they recognize that that being. Okay, so when they come to me, and they say, and I get them through, and say, yeah, they're here and they're talking to me, but part of them has reincarnated somewhere else. It's hard to-
@@ -1949,10 +1955,10 @@ Exactly right. I do believe that you have to reach that condition before you can
 Same thing, just said differently.
 
 [01:57:39] Art Bell:  
-Yeah, yeah. So every night, go to bed with that on your mind, and eventually, okay. So it's like
+Yeah, yeah. So every night, go to bed with that on your mind, and eventually- Okay, so-
 
 [01:57:44] James Van Praagh:  
-Prayer. Prayer is also meditation.
+It's like prayer. Prayer is also meditation.
 
 [01:57:46] Art Bell:  
 The big rap on this is that you're hypnotizing yourself, and eventually your mind fulfills your request. Now,
@@ -2195,10 +2201,10 @@ All right. Do you think, as Simon and Garfunkel sang there, that God keeps His e
 I don't believe in a God that is a person. We're throwing our human traits onto that.
 
 [02:11:40] Art Bell:  
-Okay. All right. That's worthy of pursuit. How do you think of God?
+Okay. All right. That's worthy of pursuit. How do you think of the-
 
 [02:11:46] James Van Praagh:  
-What God is?
+What that God is?
 
 [02:11:48] Art Bell:  
 Well, or the Creator, if you wish.

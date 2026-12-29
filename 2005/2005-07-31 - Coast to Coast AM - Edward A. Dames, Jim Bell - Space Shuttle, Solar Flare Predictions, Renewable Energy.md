@@ -1097,7 +1097,13 @@ Yes.
 And then the title will come up, and there'll be a click here under that title, and it'll come up in the PDF format, which is 50 pages including the covers. And if you're on the dialup, it's going to take a while to get it to go down. But if you're on cable of some sort, it'll you know it doesn't take very long at all.
 
 [01:10:02] Art Bell:  
-So your book then is in - aha! Smart, Jim. It's in a PDF format available on the web.
+So your book then is in - aha! Smart, Jim. It's in a PDF format
+
+[01:10:07] Jim Bell:  
+Yeah.
+
+[01:10:07] Art Bell:  
+available on the web.
 
 [01:10:09] Jim Bell:  
 Yes.
@@ -1889,10 +1895,10 @@ Right.
 There's a little bit of you know. There's some things that need to be done better in terms of being able to monitor them because, I mean, at the food co-op where I'm on the board, we have a 30-kilowatt system, and you know it provides about 30%, 35% of our energy, but it's hard to you know is any part of it malfunctioning? It's sort of we're sort of trying to figure out. Well, how can we measure that so if there is any problem, we can attend to it right away? Because it's if it isn't working properly, it's actually money out of our pocket.
 
 [01:46:25] Art Bell:  
-That's right. That's correct. So you feel there's not sufficient monitoring available for this stuff? Need a little -
+That's right. That's correct. So you feel there's not sufficient monitoring available for this stuff? Yeah.
 
 [01:46:31] Jim Bell:  
-Well, like when you're like if you're net metered out, like a lot of people, you know, they put in enough so that they're actually pushing more kilowatt hours into the grid each year than they're using.
+We need a little - well, like when you're like if you're net metered out, like a lot of people, you know, they put in enough so that they're actually pushing more kilowatt hours into the grid each year than they're using.
 
 [01:46:41] Art Bell:  
 Right.
