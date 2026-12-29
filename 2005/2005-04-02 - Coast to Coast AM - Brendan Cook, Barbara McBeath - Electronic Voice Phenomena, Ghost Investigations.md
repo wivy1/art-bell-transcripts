@@ -444,7 +444,16 @@ All right, here's something else, folks. You can do it at home. Those who doubt,
 Oh yes.
 
 [00:52:16] Art Bell:  
-I've had so many emails from people who said, "What a bunch of trash!" But I thought, you know, I'll go out and I'll give it a try, and they came back, different people, just absolutely amazed. Not everybody gets. It's like fishing, right? You don't always land one when you cast for a while, but eventually, being patient, you're going to get one.
+I've had so many emails from people who said, "What a bunch of trash!" But I thought, you know, I'll go out and I'll give it a try, and they came back, different people, just absolutely amazed. Not everybody gets. It's like fishing, right?
+
+[00:52:32] Brendan Cook:  
+Oh yes.
+
+[00:52:32] Art Bell:  
+You don't always land one when you cast for a while, but eventually, being patient, you're going to get one.
+
+[00:52:40] Barbara McBeath:  
+Yes.
 
 [00:52:40] Brendan Cook:  
 Yeah. I mean, you know, it's so so weird. We have had so many people write us, and you know, they're skeptical of what we're doing and what we're presenting. You know, they've said that well, we're writing books for this, and we have to point out that you know, we've never written a book. We I know offered to write books, and we still don't do it.

@@ -1408,10 +1408,10 @@ Hi. I guess I'm never going to try hang gliding.
 Yeah. Well, I tried it. I broke my arm. Nobody threatened me. I broke my arm.
 
 [01:34:36] Caller 15:  
-I'm listening to KABC, Los Angeles,
+I'm listening to KABC, Los Angeles, Art.
 
 [01:34:38] Art Bell:  
-Sir. Yes, sir.
+Yes, sir.
 
 [01:34:39] Caller 15:  
 Well, since your guest is gone, maybe I can ask you: Did you hear anything more on a project called Ivy?
@@ -4156,7 +4156,13 @@ That guy that killed all the people down in Australia, was he centered at the ce
 Oh, I'm sure he was, but I'm sure he was driven by fear.
 
 [03:20:10] Art Bell:  
-All right, sir. Thank you. I don't know, fear of what? First-time caller line, hello there. Hi. Hi. You've only got time to tell America and beyond. Good night.
+All right, sir. Thank you. I don't know, fear of what? First-time caller line, hello there.
+
+[03:20:16] Caller 57 (Ken):  
+Hi.
+
+[03:20:17] Art Bell:  
+Hi. You've only got time to tell America and beyond. Good night.
 
 [03:20:22] Caller 57 (Ken):  
 Ah well, this is Ken Reno saying good night, America.

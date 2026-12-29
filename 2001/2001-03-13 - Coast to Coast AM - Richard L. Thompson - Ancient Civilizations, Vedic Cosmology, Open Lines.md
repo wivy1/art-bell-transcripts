@@ -1052,7 +1052,13 @@ Portland, Oregon. Once again.
 Yes, sir.
 
 [01:35:02] Caller 2 (Eric):  
-This is Eric calling out of Portland.
+This is Eric Tom- or Eric,
+
+[01:35:04] Art Bell:  
+Yes.
+
+[01:35:04] Caller 2 (Eric):  
+Calling out of Portland.
 
 [01:35:05] Art Bell:  
 Right.

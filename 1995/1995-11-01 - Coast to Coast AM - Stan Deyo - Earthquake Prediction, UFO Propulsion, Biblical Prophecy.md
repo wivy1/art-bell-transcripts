@@ -945,7 +945,7 @@ Yes, sir.
 I didn't know that.
 
 [00:56:34] Art Bell:  
-Yes. Well, then know it now. It is another great service of your diversified telephone company. They have no real good reason for having done this. In the old days, you could call and let a phone ring 24 hours a day. Now you can't do it. Now you get, "Answering party is not answering. Please try again later," or something like that. And they've got some limp excuse about not tying up phone lines. Or I mean, how many of you out there let phones ring for 24 hours a day back when you could do it, huh? Did you? It seems so unfair to be cut off when you're trying to get through to a talk program. We don't do it to you. It is the phone company, and it is the diversification. I somehow know it is. East of the Rockies, you're on the air. Hello.
+Yes. Well, then know it now. It is another great service of your diversified telephone company. They have no real good reason for having done this. In the old days, you could call and let a phone ring 24 hours a day. Now you can't do it. Now you get, "I'm sorry, your party is not answering. Please try again later," or something like that. And they've got some limp excuse about not tying up phone lines. Or I mean, how many of you out there let phones ring for 24 hours a day back when you could do it, huh? Did you? It seems so unfair to be cut off when you're trying to get through to a talk program. We don't do it to you. It is the phone company, and it is the diversification. I somehow know it is. East of the Rockies, you're on the air. Hello.
 
 [00:57:27] Caller 11:  
 Good morning, Mr. Bell. This is a socialist from Kansas City.

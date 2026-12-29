@@ -431,7 +431,13 @@ You never saw the source of these lights?
 No. We actually discussed going down to look at them. There were about three lights, major lights, that were in a triangular formation, and then occasionally there would seem to be little glimmers of smaller lights. But the whole effect was like a swimming pool, like light reflecting onto a wall from a swimming pool.
 
 [00:47:57] Art Bell:  
-No, that's really interesting. Sort of a shimmering, cloaking kind of deal. You heard a lot about that, Jim.
+No, that's really interesting. Sort of a shimmering, cloaking kind of deal.
+
+[00:48:02] Jim Marrs:  
+Mm-hmm.
+
+[00:48:03] Art Bell:  
+You heard a lot about that, Jim.
 
 [00:48:05] Jim Marrs:  
 Yeah, there's a lot of reports like that. In fact, you know, for your listeners out there, any of them that are wondering if all this stuff's for real or if it's just nuts and kooks that report things, if they would simply let it be known around their family, their neighborhood, the work and stuff that they're kind of interested in this and kind of wondering what's going on and are taking a non-judgmental stance on the whole thing, I think they'd be amazed at the number of people that would start coming forward to them and telling them similar type stories.

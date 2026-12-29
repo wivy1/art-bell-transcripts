@@ -28,7 +28,13 @@ Good morning, there.
 Actually, it's still - well, yeah, it is morning. Yes, yes. I have to now decide which coast I'm on.
 
 [00:09:31] Art Bell:  
-Well, you're not on either coast. You're up in a mountain, 7,000 feet.
+Well, you're not on either coast.
+
+[00:09:33] Richard C. Hoagland:  
+That's true.
+
+[00:09:33] Art Bell:  
+You're up on a mountain, 7,000 feet.
 
 [00:09:35] Richard C. Hoagland:  
 It's a gorgeous night here. There's a very strong wind blowing. There's a quarter moon. The stars are brilliant and crisp. It's great to be home, and it's great to be on top of something that I think is going to redefine number of the discussions we've had over the years. Tonight, I think is a pretty important night.
@@ -1162,10 +1168,16 @@ Are in Comet Encke's orbit, the Beta Taurid orbit. They are at a minimum of abou
 Separate things. Charlie, why do you think that what you're picking up is coming from outside the Earth versus inside the Earth?
 
 [01:14:22] Charlie Plyler:  
-I would guess the biggest reason. I keep up also with the magnetic field changes of the Earth.
+I would guess the biggest reason. I keep up also with the magnetic field changes
+
+[01:14:30] Art Bell:  
+Right.
+
+[01:14:31] Charlie Plyler:  
+of the Earth.
 
 [01:14:32] Art Bell:  
-Right. Right.
+Right.
 
 [01:14:33] Charlie Plyler:  
 And this in the spectrum of various minute changes in the magnetic field that causes extremely low frequency wavelengths.

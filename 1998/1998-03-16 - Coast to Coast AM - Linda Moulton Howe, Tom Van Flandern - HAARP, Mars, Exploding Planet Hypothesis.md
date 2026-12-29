@@ -434,13 +434,25 @@ Yes, well there are a lot of specific questions that arise. There is no one obje
 Very interesting. Now, would it be possible that something could collide with our Earth that would have the same rough effect on our atmosphere as whatever hit Mars had on that atmosphere?
 
 [01:04:03] Tom Van Flandern:  
-Well, to lose 99% of your atmosphere would require a blast relatively close by. Earth is not so situated right now that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
+Well, to lose 99% of your atmosphere would require a blast relatively close by.
+
+[01:04:10] Art Bell:  
+Mm-hmm.
+
+[01:04:12] Tom Van Flandern:  
+Earth is not so situated right now that an explosion of anything except the sun itself could do that kind of damage here. So I think that we're not in danger of suffering the same fate that Mars did. But Mars was just a moon of this planet that blow up, and when your parent planet blows up, that's big trouble for the moon.
 
 [01:04:37] Art Bell:  
 It is, but let us define big trouble. If we were hit by, say, an asteroid 5 miles wide made of very dense material, what would result be?
 
 [01:04:48] Tom Van Flandern:  
-The result would be devastation of the biosphere. There would be, of course, a huge impact crater in a one locale, such as the Chicxulub crater that we mentioned in the Yucatan, and that would send a lot of dust and debris up into the atmosphere, and there would be global darkening and nuclear winters, so to speak, for several years, and it would kill a lot of vegetation, a lot of life, both in on land and in the oceans. But it would probably not be fatal to life on Earth. It would just be very unpleasant for a very long time.
+The result would be devastation of the biosphere. There would be, of course, a huge impact crater in a one locale, such as the Chicxulub crater that we mentioned in the Yucatan,
+
+[01:05:02] Art Bell:  
+Mm-hmm.
+
+[01:05:03] Tom Van Flandern:  
+and that would send a lot of dust and debris up into the atmosphere, and there would be global darkening and nuclear winters, so to speak, for several years, and it would kill a lot of vegetation, a lot of life, both in on land and in the oceans. But it would probably not be fatal to life on Earth. It would just be very unpleasant for a very long time.
 
 [01:05:33] Art Bell:  
 Well, there are two possibilities. One more likely than the other. The first is that it would hit water. We are two thirds water. Better chance it's going to hit water, right?
@@ -458,7 +470,13 @@ Well, it would still churn up a lot of debris into the atmosphere because the oc
 So, depending on the size of what hit us, if we were hit, most of the plant and animal life on Earth could go the way of the dinosaurs.
 
 [01:06:29] Tom Van Flandern:  
-Yes, that's true. If something as large as 5 to 10 miles were to hit Earth today, we'd be in serious trouble as far as the biosphere goes. Luckily, impacts of objects that large are in the category of one every 50 million years or so on average. So I don't think that impacts that big are something that we ought to stay up nights worrying about because, first, the impacts are very rare, and second, objects that large, we have probably discovered most of by now. It's the objects that are one mile big, such as that one that made the news last week.
+Yes, that's true. If something as large as 5 to 10 miles were to hit Earth today, we'd be in serious trouble as far as the biosphere goes. Luckily, impacts of objects that large are in the category of one every 50 million years or so on average. So I don't think that impacts that big are something that we ought to stay up nights worrying about because, first, the impacts are very rare, and second, objects that large, we have probably discovered most of by now.
+
+[01:07:04] Art Bell:  
+Mm-hmm.
+
+[01:07:05] Tom Van Flandern:  
+It's the objects that are one mile big, such as that one that made the news last week.
 
 [01:07:12] Art Bell:  
 I was about to bring that up. Yes, it was very interesting. Everybody got a sort of a quiet scare. Something that's going to happen 30 years away, perhaps. Now we think that it's not going to happen. 600,000 miles is what NASA says. Anyway, the point is that I interviewed Alan Hale that day, actually the next day, and Alan said, "Yes, but we've only identified one out of ten objects of about that size." He estimated 1 out of 10, so it's pretty good chance the other nine are going to get you unless you identify them eventually.

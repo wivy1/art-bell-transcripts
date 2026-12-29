@@ -1043,13 +1043,37 @@ And yeah, very hardware oriented. Now, the Wayne Green I'm hearing tonight is a 
 Oh golly, early on. I have always been interested in anomalies, and I say these are red flags saying, "Hey, there's something here you need to know about." And of course, the normal reaction for scientists is sweep an anomaly under the and say you know that's an anomaly and not have to think about it again.
 
 [00:50:22] Art Bell:  
-You, early on, you published a magazine all about ham radio, and I remember reading it. And then you were at the forefront of computers when computers came on the scene. Man, you were there right away.
+You, early on, you published a magazine all about ham radio, and I remember reading it.
+
+[00:50:29] Wayne Green:  
+Mm-hmm.
+
+[00:50:29] Art Bell:  
+And then you were at the forefront of computers when computers came on the scene. Man, you were there right away.
 
 [00:50:35] Wayne Green:  
 I started a magazine within five weeks.
 
 [00:50:37] Art Bell:  
-Well, actually, what you really did in the beginning, because I remember reading about it, you started writing and, in fact, getting ads and writing about computers in a ham magazine, which outraged a lot of hams. Oh sure, and they said, "What the hell is Green doing? This is supposed to be a ham magazine. It looks more like a computer magazine."
+Well, actually, what you really did in the beginning, because I remember reading about it, you started writing and, in fact, getting ads and writing about computers in a ham magazine,
+
+[00:50:50] Wayne Green:  
+That's right.
+
+[00:50:50] Art Bell:  
+Which outraged a lot of hams.
+
+[00:50:52] Wayne Green:  
+Oh, sure.
+
+[00:50:53] Art Bell:  
+And they said, "What the hell is Green doing?"
+
+[00:50:55] Wayne Green:  
+Mm-hmm.
+
+[00:50:55] Art Bell:  
+"This is supposed to be a ham magazine. It looks more like a computer magazine."
 
 [00:50:59] Wayne Green:  
 Now, and then I started Byte Magazine.
@@ -1244,7 +1268,13 @@ Well, this is reflected in our factories now. I visited the American manufacture
 Yep.
 
 [00:58:14] Wayne Green:  
-And I go to the research, you know, the laboratory over in Yaesu, and I see a huge room with 50 engineers, and they all come over and say, "Oh, W2NSD. Oh, I'm J so and so."
+And I go to the research, you know, the laboratory over in Yaesu, and I see a huge room with 50 engineers,
+
+[00:58:26] Art Bell:  
+Mm-hmm.
+
+[00:58:26] Wayne Green:  
+And they all come over and say, "Oh, W2NSD. Oh, I'm J so and so."
 
 [00:58:31] Art Bell:  
 Yeah,
@@ -2286,7 +2316,13 @@ Without the astronauts.
 Right.
 
 [01:46:45] Art Bell:  
-Now, how about this one, Wayne? If that was true, the Russians would have screamed bloody murder.
+Now, how about this one, Wayne?
+
+[01:46:49] Wayne Green:  
+Mm-hmm.
+
+[01:46:49] Art Bell:  
+If that was true, the Russians would have screamed bloody murder.
 
 [01:46:56] Wayne Green:  
 René covered that pretty well in his book. By magic, at that time, we increased our gift of food to Russia by about 10 times.
@@ -2535,7 +2571,13 @@ My God. You mean to say, end of the fifth? But all right, here's the thing, Wayn
 Yeah.
 
 [01:54:41] Art Bell:  
-I've heard so many people, Brian O'Leary, so many others talking about exactly what you're talking about right now, and my response is always the same. It's give me a toy, give me.
+I've heard so many people, Brian O'Leary, so many others talking about exactly what you're talking about right now,
+
+[01:54:47] Wayne Green:  
+Mm-hmm.
+
+[01:54:48] Art Bell:  
+And my response is always the same. It's give me a toy, give me.
 
 [01:54:55] Wayne Green:  
 I'm saying the same thing.
@@ -2637,7 +2679,13 @@ I said, "Wow."
 Yeah.
 
 [01:59:31] Wayne Green:  
-Where have I been? How did I miss that? And I bought every LP I could find about with Scott Joplin music, and I played them endlessly.
+Where have I been? How did I miss that?
+
+[01:59:33] Art Bell:  
+Mm-hmm.
+
+[01:59:34] Wayne Green:  
+And I bought every LP I could find about with Scott Joplin music, and I played them endlessly.
 
 [01:59:39] Art Bell:  
 Yes.

@@ -2345,10 +2345,7 @@ All right, we're going back to the exchange.
 Yes. Yeah, and this is where it starts getting not good.
 
 [02:29:52] Art Bell:  
-Not good.
-
-[02:29:54] Art Bell:  
-You mean everything up to now was a love fest?
+Not good. You mean everything up to now was a love fest?
 
 [02:29:57] Brendan Cook:  
 Well, it's been okay.
@@ -2868,8 +2865,8 @@ We've got people to talk to. Dark Matter, you're on the air with the GIS. Hi.
 [03:07:01] Caller 5:  
 Hello.
 
-[03:07:04] Art Bell:  
-Hello. Yes.
+[03:07:03] Art Bell:  
+Hello. Yes, go ahead.
 
 [03:07:06] Caller 5:  
 Can you hear me?
@@ -3118,10 +3115,10 @@ Dark Matter, your turn with GIS. Hi.
 Hello.
 
 [03:18:04] Art Bell:  
-Hello. Yes.
+Hello. Yes, hi.
 
-[03:18:04] Caller 12:  
-Hi, Art. Roswell.
+[03:18:05] Caller 12:  
+Oh! Art. Roswell.
 
 [03:18:07] Art Bell:  
 Yes.
@@ -3202,7 +3199,13 @@ Yeah.
 I really think what we've heard tonight is really good evidence of something that just is very disturbing, and I don't know what it is, but it's certainly disturbing. Listen, guys, do you have the website? Do you have a website up? You do, right?
 
 [03:26:51] Brendan Cook:  
-Yes. Yeah, yeah. We've got what is it? We've got each one. We've got `ghostpix.com`. G-H-O-S-T-P-I-X dot com.
+Yes. Yeah, yeah. We've got-
+
+[03:26:53] Art Bell:  
+What is it?
+
+[03:26:54] Brendan Cook:  
+We've got each one. We've got `ghostpix.com`. G-H-O-S-T-P-I-X dot com.
 
 [03:27:02] Jimmy Chunga:  
 Lots of EVPs there that you can also go to `jimmychunga.com`. You can follow us on Twitter DJ Jimmy Chunga, the Deviant Cook on Twitter, and we're constantly talking about things going on with regard to investigating and the paranormal.

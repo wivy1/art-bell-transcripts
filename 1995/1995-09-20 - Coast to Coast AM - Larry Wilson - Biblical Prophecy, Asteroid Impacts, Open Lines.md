@@ -2437,7 +2437,13 @@ I don't have it in front of me right now, dear. I'm sorry, but I will drag it ou
 Okay, but also I want to know: Have you been getting callers saying that they've been disconnected by the phone companies?
 
 [03:12:51] Art Bell:  
-All the time. All the time. Yeah.
+All the time.
+
+[03:12:51] Caller 28 (Betty):  
+I mean, I called-
+
+[03:12:52] Art Bell:  
+All the time. Yeah.
 
 [03:12:53] Caller 28 (Betty):  
 Huh?

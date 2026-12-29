@@ -1337,7 +1337,13 @@ This was a level of game that I was not allowed to play. I do know though that o
 Are you folks listening to this? And so then, of course, you can't comment on how those particular scenarios played out because you weren't part of them.
 
 [01:37:18] Bonnie Ramthun:  
-If I could have turned myself, well, actually, a fly couldn't possibly get into the area where the war games were. But if I could have, I would have. Oh God!
+If I could have turned myself, well, actually, a fly couldn't possibly get into the area where the war games were. But if I could have, I would have.
+
+[01:37:28] Art Bell:  
+Oh my God!
+
+[01:37:28] Bonnie Ramthun:  
+But no, I wasn't.
 
 [01:37:30] Art Bell:  
 Just to even know that's going on is pretty interesting, Bonnie.
@@ -2675,10 +2681,10 @@ I've traveled through that, and it's quite a lengthy tunnel. It does. It takes a
 Right, and really disrupt commerce.
 
 [02:40:14] Caller 8:  
-Sure,
+Sure, absolutely.
 
 [02:40:14] Bonnie Ramthun:  
-Absolutely. Take it out. Now, the question is, how did they get the tanks there so quickly? They got the tanks there so quickly because they'd already thought of it. They dreamed it already.
+If you could take it out. Now, the question is, how did they get the tanks there so quickly? They got the tanks there so quickly because they'd already thought of it. They dreamed it already.
 
 [02:40:23] Caller 8:  
 All right, one plug. Yes, the CCRadio Plus. Sure, only got two words. Totally complete.
@@ -2741,7 +2747,19 @@ That's a really good question. In fact, the safest place in this country is pret
 Yeah, but you're telling me about unsafe places. Where would be a really safe place? All things considered.
 
 [02:43:00] Bonnie Ramthun:  
-All things considered, I guess what I'm saying is there's no place any safer than any other place. I was joking the other day about, you know, just because they get a missile off that aim for Washington D.C. doesn't mean it's going to land there. It may land anywhere. So there's really no safe place, but there's no unsafe place either. Really, we're not talking about Warday or the Final Testament or whatever it was Testament.
+All things considered, I guess what I'm saying is there's no place any safer than any other place. I was joking the other day about, you know, just because they get a missile off that aim for Washington D.C.
+
+[02:43:13] Art Bell:  
+Doesn't mean they're gonna hit it.
+
+[02:43:13] Bonnie Ramthun:  
+Doesn't mean it's going to land there.
+
+[02:43:15] Art Bell:  
+Well, that sure is true.
+
+[02:43:15] Bonnie Ramthun:  
+It may land anywhere. So there's really no safe place, but there's no unsafe place either. Really, we're not talking about Warday or the Final Testament or whatever it was Testament.
 
 [02:43:29] Art Bell:  
 No, was a bad one. That was really a bad one.

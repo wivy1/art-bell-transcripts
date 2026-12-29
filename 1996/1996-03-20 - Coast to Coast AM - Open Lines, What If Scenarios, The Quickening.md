@@ -1041,7 +1041,13 @@ Right.
 So we'll see. We'll be watching.
 
 [01:37:33] Caller 15:  
-Now, what if? Here's a what if for you. Sure. They plan on using HAARP to disrupt the lives of so many Chinese in that turmoil part of the world over there.
+Now, what if? Here's a what if for you.
+
+[01:37:37] Art Bell:  
+Sure.
+
+[01:37:37] Caller 15:  
+They plan on using HAARP to disrupt the lives of so many Chinese in that turmoil part of the world over there.
 
 [01:37:47] Art Bell:  
 Well, the timing would be just right.
@@ -3216,13 +3222,25 @@ Well, you know what the secret is, right?
 You got to learn it at a faster speed than what you need, right?
 
 [03:06:04] Art Bell:  
-Yeah, that's correct. Okay. Don't start and try to build up slowly.
+Yeah, that's correct.
+
+[03:06:05] Caller 44 (Dave):  
+Okay.
+
+[03:06:06] Art Bell:  
+Don't start and try to build up slowly.
 
 [03:06:08] Caller 44 (Dave):  
 All right. Well, I've started at thirteen.
 
 [03:06:10] Art Bell:  
-That's good. All right. Well, you'll get it. You know, one day it's like the light bulb will go on, and all of a sudden, you'll be getting what you weren't getting before. So hang in there.
+That's good.
+
+[03:06:12] Caller 44 (Dave):  
+All right.
+
+[03:06:13] Art Bell:  
+Well, you'll get it. You know, one day it's like the light bulb will go on, and all of a sudden, you'll be getting what you weren't getting before. So hang in there.
 
 [03:06:23] Caller 44 (Dave):  
 All right. Thanks.

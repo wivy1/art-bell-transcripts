@@ -1550,7 +1550,13 @@ It will not be a show. It will be what the Constitution calls for. When McDaniel
 You know, when I say show, I mean it. I mean a big event.
 
 [02:32:02] Richard C. Hoagland:  
-It will be a major event, and it's as major as the issue we're trying to resolve. Getting back to the physics, just for a second, if this physics means anything, it can avert or ameliorate the coming Earth changes that everybody is developing a consensus are coming.
+It will be a major event,
+
+[02:32:04] Art Bell:  
+Okay.
+
+[02:32:04] Richard C. Hoagland:  
+And it's as major as the issue we're trying to resolve. Getting back to the physics, just for a second, if this physics means anything, it can avert or ameliorate the coming Earth changes that everybody is developing a consensus are coming.
 
 [02:32:21] Art Bell:  
 Mm-hmm.

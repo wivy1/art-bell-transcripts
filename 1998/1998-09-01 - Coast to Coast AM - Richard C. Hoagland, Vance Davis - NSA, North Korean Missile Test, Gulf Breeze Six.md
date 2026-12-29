@@ -539,7 +539,13 @@ Like that.
 It did. It's like an axe fell on it and cut off.
 
 [00:26:03] Richard C. Hoagland:  
-Let me interrupt here, okay? When this was all going down, I was in Virginia. I was consulting with one of your radio colleagues. Art, we won't need to mention the name, but it was another network, and the Gulf War was, you know, going on, and this story flared briefly. Six military, you know, enlisted personnel in key sensitive intelligence positions,
+Let me interrupt here, okay? When this was all going down, I was in Virginia. I was consulting with one of your radio colleagues. Art, we won't need to mention the name, but it was another network,
+
+[00:26:16] Art Bell:  
+Okay.
+
+[00:26:17] Richard C. Hoagland:  
+and the Gulf War was, you know, going on, and this story flared briefly. Six military, you know, enlisted personnel in key sensitive intelligence positions,
 
 [00:26:27] Art Bell:  
 Yes,
@@ -551,7 +557,13 @@ Suddenly going AWOL.
 I remember
 
 [00:26:30] Richard C. Hoagland:  
-Showing up in Florida, being arrested, and everyone who was watching this with any interest thought they're toast, they're history. What makes this so astonishing is that Vance Davis tonight is a free man sitting in Phoenix, Arizona. His colleagues are all free. They were cashiered out with honorable discharges.
+Showing up in Florida, being arrested, and everyone who was watching this with any interest thought they're toast, they're history.
+
+[00:26:37] Art Bell:  
+Mm-hmm.
+
+[00:26:38] Richard C. Hoagland:  
+What makes this so astonishing is that Vance Davis tonight is a free man sitting in Phoenix, Arizona. His colleagues are all free. They were cashiered out with honorable discharges.
 
 [00:26:51] Art Bell:  
 Yeah, the military somehow did this giant turnaround, and the whole thing got dropped, and to this day nobody knows why.
@@ -695,7 +707,13 @@ Can you imagine if this group had gone to trial, and what they were involved wit
 Became public.
 
 [00:36:15] Richard C. Hoagland:  
-Became public, and the process whereby they were selected, like that television show, and a lot of other things in the 1980s timeframe.
+Became public,
+
+[00:36:16] Art Bell:  
+Mm-hmm.
+
+[00:36:17] Richard C. Hoagland:  
+and the process whereby they were selected, like that television show, and a lot of other things in the 1980s timeframe.
 
 [00:36:26] Art Bell:  
 Yeah.

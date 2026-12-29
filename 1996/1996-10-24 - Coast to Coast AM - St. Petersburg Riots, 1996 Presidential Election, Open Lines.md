@@ -799,7 +799,13 @@ Good morning, Art.
 Good morning.
 
 [00:45:40] Caller 11 (Jeff):  
-Say, I'm Jeff from Rochester, New York. Yes, I really enjoyed your monologue this morning.
+Say, I'm Jeff from Rochester, New York.
+
+[00:45:45] Art Bell:  
+Yes, sir.
+
+[00:45:46] Caller 11 (Jeff):  
+I really enjoyed your monologue this morning.
 
 [00:45:49] Art Bell:  
 Thank you.
@@ -1906,10 +1912,16 @@ Yeah. Well, this was in war. They were having war. They were practicing war. The
 Well, that's very interesting. And
 
 [01:37:49] Caller 27 (Jennifer):  
-Winter time.
+It was in the winter time.
 
 [01:37:50] Art Bell:  
-Winter time. All right. Well, I appreciate the call, dear. Thank you. Yeah. If I was an alien and I had some sort of weird looking craft and I wanted to disguise it, I just put U S A F on the side of it. It would be so easy, and everybody would immediately dismiss it, right?
+Winter time.
+
+[01:37:51] Caller 27 (Jennifer):  
+Mm-hmm.
+
+[01:37:52] Art Bell:  
+All right. Well, I appreciate the call, dear. Thank you. Yeah. If I was an alien and I had some sort of weird looking craft and I wanted to disguise it, I just put U S A F on the side of it. It would be so easy, and everybody would immediately dismiss it, right?
 
 [01:38:40] Art Bell:  
 First-time caller line, you're on the air. Hi.

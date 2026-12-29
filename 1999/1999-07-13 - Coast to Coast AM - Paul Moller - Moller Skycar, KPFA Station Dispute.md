@@ -1087,7 +1087,13 @@ I'm just fascinated with your guest tonight. And first of all, I do have a few e
 Right, we were the cover. We were the cover of Popular Mechanics in the issue, I believe, in about 1990 or '91. I think it was '90, but I think it could have been '91. It was a cover story.
 
 [01:02:33] Caller 5:  
-Okay, and I think it's the same. Yeah.
+Okay.
+
+[01:02:34] Paul Moller:  
+In fact, they-
+
+[01:02:34] Caller 5:  
+I think it's the same. Yeah.
 
 [01:02:35] Paul Moller:  
 Sure. They told us - they actually - Popular Mechanics told us it was the largest number of issues they ever sold in the history of Popular Mechanics.

@@ -80,13 +80,37 @@ Oh, yeah. You see, the assumption that these things are meteorites is baloney, a
 Yeah, very interesting.
 
 [00:09:09] Art Bell:  
-So there you are. I hear your phone ringing like crazy. Even if it's within this hour, if you get confirming reports, please call me. I will call you back. You've got the back channel number. Use it.
+So there you are. I hear your phone ringing like crazy. Even if it's within this hour, if you get confirming reports, please call me.
+
+[00:09:17] Peter Davenport:  
+I will call you back.
+
+[00:09:18] Art Bell:  
+You've got the back channel number. Use it.
 
 [00:09:20] Peter Davenport:  
-Yes. All right. We're getting these reports with some frequency, are and I think it's important that we pursue them. Some of them clearly are not meteors or swamp gas or crash dummies or any of those rather lame excuses that our military is providing us.
+Yes.
+
+[00:09:20] Art Bell:  
+All right.
+
+[00:09:21] Peter Davenport:  
+We're getting these reports with some frequency, Art, and I think it's important that we pursue them. Some of them clearly are not meteors or swamp gas or crash dummies or any of those rather lame excuses that our military is providing us.
 
 [00:09:38] Art Bell:  
-All right. I expect listening to your phone. I will hear from you shortly. I will call you back if anything happens. Take care, my friend. Thanks very much. That's Peter Davenport at the UFO Reporting Center in Seattle, where things like this that just occur can be reported instantaneously to you. All right, let's see what is in the news. Albright offers new deal to Iran. What are we offering them? New relationship, even including a role in Persian Gulf security. I hadn't read this till now. You have to excuse me. We're offering to get into bed with Iran to provide Persian Gulf security. I mean, these are people who run gunboats out and try to sink oil tankers and attack U.S. ships and stuff. Now, excuse my laugh. Senate drops tobacco bill. The fierce four-week Senate struggle on anti-tobacco legislation came to a climax Wednesday. I wonder if they all took a smoke after that when it failed to gain the 60 votes needed to keep it alive. And from my corner, thank you very much. Was a stupid bill. The Clinton administration told an appeals court that a president could be assassinated if he kept bodyguards at bay to preserve his privacy. This is all over. Of course, the fight to get the Secret Service agents to testify, which is what the special prosecutor wants to do. Probably not a really good idea. It does seem to me there has to be some privilege, kind of like between a lawyer and a client, and a president who, by necessity, must have bodyguards, has got to be afforded some kind of privacy. Or as it's pointed out here, he's going to have to dismiss them, putting our president, whoever it would be, at risk. Stupid. A computer scientist said a U.S. company is being probed by federal law enforcement officials investigating China's efforts to develop military satellites. Investigators are examining whether Shen Jun, a scientist with Hughes Space and Communications, provided information that might have helped China's military satellite program. Interesting. From Taiwan, a virus that has killed at least 30 children in an outbreak in Taiwan now they say could spread abroad, most likely via travelers. More than 100,000 people in Taiwan, the vast majority of them children, are believed to have contracted the virus in the last several weeks. Preliminary testing suggests the virus is a strain known as Enterovirus 71. Dr. Jim Alexander, a medical epidemiologist with the CDC, told Reuters in an interview that the syndrome causes hand, foot, and mouth disease, characterized by fever, sores in the mouth, and a rash with blisters. The disease usually is not serious, noted the CDC, but in fact, right now it has killed over 30 children, all under five years of age. And you're really going to enjoy or not enjoy the following news story. Dateline Kiev. Listen carefully. Ukrainian authorities said Wednesday that quote, "slightly radioactive water," end quote had leaked from the only still functioning reactor at the Chernobyl nuclear plant, leading to its shutdown. The reactor was stopped Tuesday, officially after a problem in a turbine, but the real reason for the shutdown was the leak of quote, "slightly radioactive water," end quote. The spokesman stressed there was no threat of radioactive contamination, although the incident occurred outside the core of the reactor itself. Chernobyl, of course, was the scene of the world's most horrible nuclear accident in 1986 when reactor number four exploded. So isn't that interesting? Looks as though there's been a nuclear problem at the last reactor, which is as of tonight shut down at Chernobyl. I just I have this feeling with the radiation detected, as I told you some time ago, that we're not quite getting the whole story. And this punctuates that point for me tonight. So keep your ears open, and I will too. And now, many people in East Tennessee were awakened this morning at about four o'clock in the morning by a 3.7 earthquake. Unusual, but not unheard of. What was unusual was many, many people heard what sounded like thunder, but was actually the quake. Further, this quake was centered just ten miles south of Oak Ridge National Laboratories, where they shut down the high flux isotope reactor to check for damage. None was reported. I think I should buy that Geiger counter. Love the show. Signed, Sue's. Yeah, not a bad idea, Sue's. And tonight's Darwin Award candidate is as follows. Let's see. The headline is: "Man dies after blowing hole in boat." A man drowned after he and a friend inadvertently blew a hole in the bottom of their boat with a large firecracker. Daniel Wyman, 29, and his friend tossed an M-250 firecracker. Ooh, that's big! Into a lake to kill fish Sunday, according to the deputy chief coroner. Unfortunately for them, a gust of wind pushed their aluminum boat over the firecracker just as it detonated, blowing a rather large hole in the bottom of the boat, which then sank 100 yards from shore. The friend swam to safety. An M250 is equivalent to a quarter stick of dynamite. Now I don't know how you would look at this. I think that a lot of people kind of look down at the concept of throwing explosives in the war in the water to kill fish. And from my point of view, what comes around goes around, and in this case, it went around, and there's one more not with us tonight, as the gene pool continues to be cleansed. So we'll come back and do open lines in a moment from the High Desert. This is Coast to Coast AM.
+All right. I expect listening to your phone. I will hear from you shortly.
+
+[00:09:42] Peter Davenport:  
+I will call you back if anything happens.
+
+[00:09:43] Art Bell:  
+Take care, my friend.
+
+[00:09:44] Peter Davenport:  
+Thanks very much. Bye.
+
+[00:09:45] Art Bell:  
+That's Peter Davenport at the UFO Reporting Center in Seattle, where things like this that just occur can be reported instantaneously to you. All right, let's see what is in the news. Albright offers new deal to Iran. What are we offering them? New relationship, even including a role in Persian Gulf security. I hadn't read this till now. You have to excuse me. We're offering to get into bed with Iran to provide Persian Gulf security. I mean, these are people who run gunboats out and try to sink oil tankers and attack U.S. ships and stuff. Now, excuse my laugh. Senate drops tobacco bill. The fierce four-week Senate struggle on anti-tobacco legislation came to a climax Wednesday. I wonder if they all took a smoke after that when it failed to gain the 60 votes needed to keep it alive. And from my corner, thank you very much. Was a stupid bill. The Clinton administration told an appeals court that a president could be assassinated if he kept bodyguards at bay to preserve his privacy. This is all over. Of course, the fight to get the Secret Service agents to testify, which is what the special prosecutor wants to do. Probably not a really good idea. It does seem to me there has to be some privilege, kind of like between a lawyer and a client, and a president who, by necessity, must have bodyguards, has got to be afforded some kind of privacy. Or as it's pointed out here, he's going to have to dismiss them, putting our president, whoever it would be, at risk. Stupid. A computer scientist said a U.S. company is being probed by federal law enforcement officials investigating China's efforts to develop military satellites. Investigators are examining whether Shen Jun, a scientist with Hughes Space and Communications, provided information that might have helped China's military satellite program. Interesting. From Taiwan, a virus that has killed at least 30 children in an outbreak in Taiwan now they say could spread abroad, most likely via travelers. More than 100,000 people in Taiwan, the vast majority of them children, are believed to have contracted the virus in the last several weeks. Preliminary testing suggests the virus is a strain known as Enterovirus 71. Dr. Jim Alexander, a medical epidemiologist with the CDC, told Reuters in an interview that the syndrome causes hand, foot, and mouth disease, characterized by fever, sores in the mouth, and a rash with blisters. The disease usually is not serious, noted the CDC, but in fact, right now it has killed over 30 children, all under five years of age. And you're really going to enjoy or not enjoy the following news story. Dateline Kiev. Listen carefully. Ukrainian authorities said Wednesday that quote, "slightly radioactive water," end quote had leaked from the only still functioning reactor at the Chernobyl nuclear plant, leading to its shutdown. The reactor was stopped Tuesday, officially after a problem in a turbine, but the real reason for the shutdown was the leak of quote, "slightly radioactive water," end quote. The spokesman stressed there was no threat of radioactive contamination, although the incident occurred outside the core of the reactor itself. Chernobyl, of course, was the scene of the world's most horrible nuclear accident in 1986 when reactor number four exploded. So isn't that interesting? Looks as though there's been a nuclear problem at the last reactor, which is as of tonight shut down at Chernobyl. I just I have this feeling with the radiation detected, as I told you some time ago, that we're not quite getting the whole story. And this punctuates that point for me tonight. So keep your ears open, and I will too. And now, many people in East Tennessee were awakened this morning at about four o'clock in the morning by a 3.7 earthquake. Unusual, but not unheard of. What was unusual was many, many people heard what sounded like thunder, but was actually the quake. Further, this quake was centered just ten miles south of Oak Ridge National Laboratories, where they shut down the high flux isotope reactor to check for damage. None was reported. I think I should buy that Geiger counter. Love the show. Signed, Sue's. Yeah, not a bad idea, Sue's. And tonight's Darwin Award candidate is as follows. Let's see. The headline is: "Man dies after blowing hole in boat." A man drowned after he and a friend inadvertently blew a hole in the bottom of their boat with a large firecracker. Daniel Wyman, 29, and his friend tossed an M-250 firecracker. Ooh, that's big! Into a lake to kill fish Sunday, according to the deputy chief coroner. Unfortunately for them, a gust of wind pushed their aluminum boat over the firecracker just as it detonated, blowing a rather large hole in the bottom of the boat, which then sank 100 yards from shore. The friend swam to safety. An M250 is equivalent to a quarter stick of dynamite. Now I don't know how you would look at this. I think that a lot of people kind of look down at the concept of throwing explosives in the war in the water to kill fish. And from my point of view, what comes around goes around, and in this case, it went around, and there's one more not with us tonight, as the gene pool continues to be cleansed. So we'll come back and do open lines in a moment from the High Desert. This is Coast to Coast AM.
 
 [00:18:34] Jeff French:  
 Westphal amassed a 191-88 record in the regular season, while guiding Phoenix to a 25 and 19 run in the playoffs. Search and rescue crews busy once again today on Mount Rainier, locating a man who broke his ankle while making a climb Tuesday. Authorities say the 60-year-old Calgary man was injured at the 10,000-foot level. He had to spend the night last night before rangers were able to reach him by helicopter and bring him down today. A state audit that is of a controversial parking garage invested by the city of Seattle clears the city of any wrongdoing. The audit says Seattle did not give away any public money or violate other laws when it invested in the Pacific Place project. Opponents said the city spent the $73 million to benefit Nordstrom, which threatened to move its new corporate headquarters out of downtown. Mayor Paul Schell says the garage is an important component of the revitalization of the downtown area. The KOMO 24-hour traffic network reports no blocking stalls or accidents, and just be mindful of the ongoing roadwork on many stretches of freeway here in the Central Sound area. In baseball action, another loss for the Mariners, losing to Anaheim four to two. Our forecast: partly cloudy with increasing low clouds overnight. Lows in the low 50s and clouds with a chance of light rain Thursday into the low 60s. I'm Jeff French, KOMO News Talk 1000.
@@ -878,13 +902,19 @@ All right. Stay right there. All right, let's just at the beginning here. Take a
 Let me give you two examples, if I could. The first one is a one of these short, rather faint voices on tape. Okay, and it just says time just passes here. Now it's not very clear, but you'll be able to hear something. And after that, I'll play a excerpt from a telephone contact I received, which is extremely clear. All right. And so the first one is very short and faint. Here it goes. Okay.
 
 [01:10:46] Art Bell:  
-No, no, no. I heard that.
+No, no, no. I heard that. Now-
 
 [01:10:47] Mark Macy:  
 You did?
 
 [01:10:48] Art Bell:  
-Oh yes. Okay. Now what I think that I heard is normal. That must have been a radio.
+Oh yes.
+
+[01:10:49] Mark Macy:  
+Okay, good.
+
+[01:10:49] Art Bell:  
+Now what I think that I heard is normal. That must have been a radio.
 
 [01:10:55] Mark Macy:  
 There was there were radio sounds, right?
@@ -1346,10 +1376,16 @@ Thank you.
 Would you? We've got some audience that joins us at midnight. So would you be so kind as to simply play that one time just passes here. This was recorded up near the frequency of channel three in VHF, up around eighty something megahertz. Would you play that for the audience?
 
 [01:56:36] Mark Macy:  
-Sure. Okay. Here goes. That's it.
+Sure.
 
-[01:56:48] Art Bell:  
-The second one was a. We needed a little more volume, and we got it for the second one. Very good. All right. Now, what I would ask now is, well, first, let me ask you this. I have received several faxes from people who have said they heard breathing sounds.
+[01:56:36] Art Bell:  
+Okay.
+
+[01:56:37] Mark Macy:  
+Here goes.
+
+[01:56:47] Art Bell:  
+That's it. The second one was a. We needed a little more volume, and we got it for the second one. Very good. All right. Now, what I would ask now is, well, first, let me ask you this. I have received several faxes from people who have said they heard breathing sounds.
 
 [01:57:04] Mark Macy:  
 Yes.
@@ -3254,10 +3290,16 @@ Yes.
 He predicted that there would be a cure for a sexually transmitted disease this year.
 
 [04:23:25] Art Bell:  
-I believe he did.
+I believe he did, yes.
 
 [04:23:27] Caller 30:  
-Yes. And I just heard on CNN that they're touting this as the. This discovery is 1998. The AIDS, but they've unlocked the key. Yes. As to how it tricks our immune system from a three-dimensional perspective.
+And I just heard on CNN that they're touting this as the. This discovery is 1998. The AIDS, but they've unlocked the key.
+
+[04:23:40] Art Bell:  
+Yes.
+
+[04:23:41] Caller 30:  
+As to how it tricks our immune system from a three-dimensional perspective.
 
 [04:23:46] Art Bell:  
 You're exactly right. Good for you. I'm watching that story. I was waiting for a second confirmation before I put it on the air, but you are correct.

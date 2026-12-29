@@ -1450,7 +1450,13 @@ That's why I'm still here. I want to find out if O.J. is guilty or not. Have a g
 [01:10:16] Art Bell:  
 Yes, goodbye. You know, you can't study modern American culture without studying the O.J. trial, right? And I guess his mission is over, but he can't leave until he sees how it comes out. Could you? You were an alien.
 
-West of the Rockies, you're on the air. Hello. Good morning. All right. Good morning to you. Where are you, sir?
+West of the Rockies, you're on the air. Hello.
+
+[01:10:40] Caller 19:  
+Good morning, Art.
+
+[01:10:41] Art Bell:  
+Good morning to you. Where are you, sir?
 
 [01:10:42] Caller 19:  
 I'm in Salt Lake City, Utah.
@@ -2578,10 +2584,10 @@ Vega.
 Yes, sir.
 
 [01:53:44] Art Bell:  
-Is that- that's not Vegas, but Vega?
+Is that- that's not Vegas, but Vega, right?
 
 [01:53:46] Caller 28:  
-Oh, I've been to Vegas though.
+No, no, no. I've been to Vegas though.
 
 [01:53:48] Art Bell:  
 Have you?

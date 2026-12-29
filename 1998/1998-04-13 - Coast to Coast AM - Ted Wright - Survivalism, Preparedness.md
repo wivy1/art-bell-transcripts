@@ -236,13 +236,19 @@ Yeah, a lot of times you don't hear the other side of the story, and there has b
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it.
 
 [00:24:46] Art Bell:  
-West of the Rockies, you're on the air. Hi. Hello.
+West of the Rockies, you're on the air. Hi.
+
+[00:24:49] Caller 3 (Brent):  
+Hello.
+
+[00:24:49] Art Bell:  
+Hello.
 
 [00:24:50] Caller 3 (Brent):  
-Hello. Hi.
+Hi. How's it going?
 
 [00:24:52] Art Bell:  
-How's it going? Oh, how's it going?
+Oh, how's it going?
 
 [00:24:53] Caller 3 (Brent):  
 Yeah.
@@ -1697,7 +1703,13 @@ Yes. Where are you?
 Oh, I'm in Juneau, Alaska.
 
 [01:56:43] Art Bell:  
-Okay. Oh, I see. We've got a little bit of a delay to Juneau, so you're on the air with Ted Wright. Go ahead. Okay. Do the wild thing. It's 702-727-1295.
+Okay. Oh, I see. We've got a little bit of a delay to Juneau, so you're on the air with Ted Wright. Go ahead.
+
+[01:56:48] Caller 14 (Vic):  
+Okay.
+
+[01:56:49] Art Bell:  
+Do the wild thing. It's 702-727-1295.
 
 [01:56:55] Caller 14 (Vic):  
 Biological Chemical Warfare Center.
@@ -2084,7 +2096,13 @@ Okay.
 But assuming that he doesn't have to go for the operation, he'll be with us next Thursday. All right. Okay. Thank you very much. He's. I'm telling you, he told me straight out on the phone, “Art, we know it's true,” referring to the Catholic Church. He said, "Why do you think we have these observatories?" Cardinal Balducci, I think it is, is saying publicly, all over the Italian media, that the Church now knows it's true. I mean, this really is quite remarkable, and Father Martin said, "Yes, Art, it's true." And so, we'll talk about it with him next week. West of the Rockies, you're on the air. Hi.
 
 [02:19:33] Caller 20:  
-Hello. Hello. How are you, Art?
+Hello.
+
+[02:19:33] Art Bell:  
+Hello.
+
+[02:19:34] Caller 20:  
+How are you, Art?
 
 [02:19:35] Art Bell:  
 I'm just fine.
@@ -2528,10 +2546,10 @@ A secret place in time, and that reminds me, I want to talk to you about my time
 All right, now let's go back to BC, where all the people live in. They live in a little ice houses, right?
 
 [02:30:30] Caller 22 (Nathaniel):  
-Ah, yeah. I'm Nathaniel from the Kingdom of Nanaimo.
+Ah, yeah. I'm Nathaniel from the Kingdom of Nanaimo. Hello.
 
-[02:30:33] Art Bell:  
-Hello. Yeah.
+[02:30:34] Art Bell:  
+Yeah.
 
 [02:30:35] Caller 22 (Nathaniel):  
 Yeah, yeah.

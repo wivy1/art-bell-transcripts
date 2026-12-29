@@ -74,10 +74,10 @@ What do you see in that? What do you hear in that? Same kind of thing.
 Right. Yeah. Exactly. Correct.
 
 [00:09:09] Art Bell:  
-So
+Mm.
 
 [00:09:09] David John Oates:  
-What I did for the first couple of months was I transferred all of these tracks backwards that I thought I was hearing, and began playing them to friends. And I set up several blind tests. You know, I would initially I would just play them to and backwards and ask them what they heard. Normally, most people could hear one or two words in the reversal without prompting. It's fairly difficult to get the whole sentence without being used to the sound. So for that reason, I will normally tell people first what they what what the reversal says.
+So what I did for the first couple of months was I transferred all of these tracks backwards that I thought I was hearing, and began playing them to friends. And I set up several blind tests. You know, I would initially I would just play them to and backwards and ask them what they heard. Normally, most people could hear one or two words in the reversal without prompting. It's fairly difficult to get the whole sentence without being used to the sound. So for that reason, I will normally tell people first what they what what the reversal says.
 
 [00:09:45] Art Bell:  
 All right. Look, I want to ask a question, David.
@@ -479,7 +479,7 @@ Yeah, I think that would be quite an amazing TV special.
 Yes. Well, he's busy now. He's going back to court again.
 
 [00:30:09] David John Oates:  
-Yeah. Okay. So let's do some more on OJ.
+Yeah. Okay. So let's do some more on OJ, okay?
 
 [00:30:13] Art Bell:  
 All right. Oh, absolutely.
@@ -593,7 +593,13 @@ All right, David. Question.
 Yes.
 
 [00:34:24] Art Bell:  
-Two of them, really. Yes. One: Does reverse speech exist in foreign languages?
+Two of them, really.
+
+[00:34:26] David John Oates:  
+Yes.
+
+[00:34:27] Art Bell:  
+One: Does reverse speech exist in foreign languages?
 
 [00:34:32] David John Oates:  
 Yes, it does. I am currently training a student from Germany right now. What we are finding is that the reversals are occurring in the language that you are thinking in at the time. So if you are speaking in English but thinking in German and translating, the reversals will be in German.

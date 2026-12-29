@@ -2096,13 +2096,19 @@ Oh my goodness!
 Anyway, so you decided that you would lower a sheep 1,500 feet down as low as the ice had gone into the hole.
 
 [01:24:24] Mel Waters:  
-Well, we had decided that we were going to take the sheep and put them in a crate and lower them into the hole. We led the sheep to the hole, and it just started freaking out. I mean, you know, we didn't-
+Well, we had decided that we were going to take the sheep and put them in a crate and lower them into the hole. We led the sheep to the hole, and it just started freaking out. I mean, you know, we didn't make-
 
 [01:24:38] Art Bell:  
 Like every other animal.
 
 [01:24:39] Mel Waters:  
-Yeah, but I mean, it was like totally not happy. It was not happy, and I you know I have a lot of respect for animals and it's amazing what animals really know and what they sense.
+Yeah, but I mean, it was like totally, totally-
+
+[01:24:43] Art Bell:  
+Not happy.
+
+[01:24:44] Mel Waters:  
+It was not happy, and I you know I have a lot of respect for animals and it's amazing what animals really know and what they sense.
 
 [01:24:58] Art Bell:  
 Well, you're right about that. And so, if it was terrified,

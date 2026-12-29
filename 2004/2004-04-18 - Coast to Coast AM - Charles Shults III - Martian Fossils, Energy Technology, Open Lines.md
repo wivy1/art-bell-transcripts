@@ -980,7 +980,13 @@ Well, that was some of the things that I worked on myself, cold fusion, and we e
 Oh,
 
 [01:31:53] Charles Shults III:  
-On the system that we had come up with. However, because there was a great deal of hype and controversy at the time,
+On the system that we had come up with.
+
+[01:31:54] Art Bell:  
+Which-
+
+[01:31:54] Charles Shults III:  
+However, because there was a great deal of hype and controversy at the time,
 
 [01:32:01] Art Bell:  
 Yeah,
@@ -1733,7 +1739,13 @@ Yeah, well, good, good for you.
 Yeah. Second item, I don't believe that we're that we are not alone in the universe, and I place that opinion just on the fact that us stupid human types have got around to juggling our genes and into the cloning business, and if we can do it, there's got to be people a lot more smarter and wiser than we are.
 
 [02:08:28] Art Bell:  
-Right. Yeah. Well, I agree with that. Certainly, probability. I am a little bit rattled. I admit, though, by the fact that SETI's been at it as long as they have, and nothing-not even a whisper. I mean, you've really got to think that one through a little bit.
+Right. I'm- yeah, well-
+
+[02:08:29] Caller 7:  
+In the universe.
+
+[02:08:29] Art Bell:  
+I, I agree with that. Certainly, probability. I am a little bit rattled. I admit, though, by the fact that SETI's been at it as long as they have, and nothing-not even a whisper. I mean, you've really got to think that one through a little bit.
 
 [02:08:45] Caller 7:  
 I agree with you there, but you know, there's other levels of communication that we might not be aware of. We're going up a blind alley.

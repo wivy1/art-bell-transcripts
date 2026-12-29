@@ -794,10 +794,22 @@ Well, and these, these-I mean-we have some very brilliant engineers in America, 
 Airspace. That's absolutely fascinating. So you're saying with a fast response, you could get one of these incredible craft to a location where an ICBM is rising and knock that damn thing down above the country that launched.
 
 [01:29:01] Edward A. Dames:  
-Moving like that's right, moving like a bat out of the hell. Now there's a lot of problems technologically and engineering-wise when you do that. For instance, you have an ionized plasma that surrounds, in many cases, surrounds the shell, the skin of a vehicle that's moving that fast, unmanned, by the way.
+Moving like that's right, moving like a bat out of the hell. Now there's a lot of problems technologically and engineering-wise when you do that. For instance, you have an ionized plasma that surrounds, in many cases, surrounds the shell, the skin
+
+[01:29:13] Art Bell:  
+Right.
+
+[01:29:13] Edward A. Dames:  
+of a vehicle that's moving that fast,
+
+[01:29:15] Art Bell:  
+Right.
+
+[01:29:15] Edward A. Dames:  
+Unmanned, by the way.
 
 [01:29:16] Art Bell:  
-Right. Right.
+Right.
 
 [01:29:17] Edward A. Dames:  
 And now, how do you communicate with it? So that's something you have to overcome.

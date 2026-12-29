@@ -1268,7 +1268,13 @@ Where there was a whipping post, and they would tie the prisoners to this whippi
 This isn't. This is a very old prison, isn't it? I mean, it's been a long time. How long ago we whipped people?
 
 [01:43:33] Barbara McBeath:  
-Well, it was a frontier prison. It was built 1890. Yeah, in the late 1800s, and that was their custom of what they would do to every prisoner that they brought into this place. And the pole is still there.
+Well, it was a frontier prison. It was built 1890. Yeah, in the late 1800s.
+
+[01:43:43] Art Bell:  
+Huh.
+
+[01:43:43] Barbara McBeath:  
+And that was their custom of what they would do to every prisoner that they brought into this place. And the pole is still there.
 
 [01:43:51] Art Bell:  
 Okay.

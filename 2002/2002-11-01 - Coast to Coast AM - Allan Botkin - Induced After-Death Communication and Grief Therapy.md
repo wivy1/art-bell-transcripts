@@ -979,7 +979,13 @@ And if the therapist is properly trained in the IADC procedure, they should occu
 So there is a way to do it the wrong way, right?
 
 [01:48:14] Allan Botkin:  
-Yes. Okay. Many therapists who attempt this for the first time sort of blend it with their own style of therapy, and what ends up happening is the success rate drops off rather dramatically.
+Yes.
+
+[01:48:15] George Noory:  
+Okay.
+
+[01:48:16] Allan Botkin:  
+Many therapists who attempt this for the first time sort of blend it with their own style of therapy, and what ends up happening is the success rate drops off rather dramatically.
 
 [01:48:32] George Noory:  
 Ah, okay.

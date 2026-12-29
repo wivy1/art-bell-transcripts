@@ -1726,7 +1726,13 @@ I know, but bored to death is is a rough way too.
 Well, I don't think you have to be bored to death. And the other thing is, aren't realize? I mean, you know, when you were growing up, you know, the height of technology, at least when I was growing up, the height of technology was a crystal radio set. Okay, but now kids grow up and they have digital computers. They have radio telescopes. They have
 
 [02:14:05] Art Bell:  
-Yes. Okay, but doctor, you as a doctor, I don't have to tell you. Your job is to save life, prolong life, value life above all else. So, if we really got to that point, that mythical point that we were just talking about, wouldn't a doctor's view of life have to radically alter in order to allow for the for what you discussed? You know, the quick call to Dr.-
+Yes. Okay, but doctor, you as a doctor, I don't have to tell you. Your job is to save life, prolong life,
+
+[02:14:15] Ronald Klatz:  
+Yes.
+
+[02:14:15] Art Bell:  
+value life above all else. So, if we really got to that point, that mythical point that we were just talking about, wouldn't a doctor's view of life have to radically alter in order to allow for the for what you discussed? You know, the quick call to Dr.-
 
 [02:14:36] Ronald Klatz:  
 Forget the Dr. Kevorkian clinics. How about we just do this? How about somebody gets to a point where he's had enough,
@@ -2382,7 +2388,19 @@ True.
 And other changes, such as like currently cloning and tracking people through certain devices.
 
 [02:42:03] Art Bell:  
-Yeah, sure. And stem cells and all the new kind of stuff that comes along-they're less likely to be. Yeah.
+Yeah, sure. And stem cells and all the new kind of stuff that comes along.
+
+[02:42:07] Caller 11:  
+Yeah.
+
+[02:42:07] Art Bell:  
+They're less likely to be-
+
+[02:42:08] Caller 11:  
+Yeah.
+
+[02:42:08] Art Bell:  
+Yeah.
 
 [02:42:09] Caller 11:  
 Do you think there could be a problem with people like this that wouldn't want to do major changes because they like the things the way they are, and that could possibly help society?

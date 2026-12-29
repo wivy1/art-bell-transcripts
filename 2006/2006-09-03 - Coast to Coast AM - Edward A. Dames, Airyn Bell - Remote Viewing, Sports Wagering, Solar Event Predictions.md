@@ -374,7 +374,13 @@ Remote viewing is a way to connect and hold the connection with one's unconsciou
 It's kind of like a non-local internet of the ether.
 
 [00:48:57] Edward A. Dames:  
-It's very much-it's in fact the way we cue unconscious as to what we want is very similar to an internet database search engine. The way that I teach it, and it's a very structured course, is very much akin to the to a Google search engine. We are the Google of the internet, the mind field.
+It's very much-it's in fact the way we cue unconscious as to what we want is very similar to an internet database search engine.
+
+[00:49:07] Art Bell:  
+Okay.
+
+[00:49:08] Edward A. Dames:  
+The way that I teach it, and it's a very structured course, is very much akin to the to a Google search engine. We are the Google of the internet, the mind field.
 
 [00:49:20] Art Bell:  
 All right, actually, the remote viewing program that Ed was involved in was funded by the CIA for 20 years. All of that broke on Nightline some time ago. I'm some years ago now, I'm sure many of you recall that many don't. Yes, Nightline broke the story that the CIA funded this whole deal for about 20 years. Now, I've always maintained, and I still do now, that if it was a success, more than not, despite embarrassments such as they may be, perhaps they closed that particular operation. I don't question that, but if it's really useful, they would be, and I think probably are secretly still using it today.
@@ -422,7 +428,19 @@ What I did was I did some pattern analysis over a period of a week on baseball g
 Huh? The outcome is fuzzy, and yet earlier you said outcomes are locked. And I'm, by the way, I'm also very uncomfortable with that notion of anything being locked, inevitable, absolutely going to be that way, because that means, Ed, that we're all kind of puppets of.
 
 [00:58:58] Edward A. Dames:  
-I totally agree, but in another way, it means that you've already died and you've already not been born, and all those things coexist. That's one thing. Now here's the kicker. Here's the kicker. The reason that I know that things appear to be locked are this is this. If an individual, highly trained, highly experienced viewer picks a team that is going to lose, if you compare that data and you don't know that they picked the losing team, if you compare the data with another experienced viewer, when you start to compare data, when two people begin to work together, then that pair that particular quirk in the system where you can't see around the corner anymore, there's some type of a parallax view that allows two viewers to be able to perceive the right team or look around the corner, allegorically speaking, see and see clearly instead of fuzzy. So when two or more remote viewers work, then it's clear. And I will.
+I totally agree, but in another way, it means that you've already died and you've already not been born, and all those
+
+[00:59:06] Art Bell:  
+Yeah.
+
+[00:59:06] Edward A. Dames:  
+things coexist.
+
+[00:59:08] Art Bell:  
+Yeah.
+
+[00:59:08] Edward A. Dames:  
+That's one thing. Now here's the kicker. Here's the kicker. The reason that I know that things appear to be locked are this is this. If an individual, highly trained, highly experienced viewer picks a team that is going to lose, if you compare that data and you don't know that they picked the losing team, if you compare the data with another experienced viewer, when you start to compare data, when two people begin to work together, then that pair that particular quirk in the system where you can't see around the corner anymore, there's some type of a parallax view that allows two viewers to be able to perceive the right team or look around the corner, allegorically speaking, see and see clearly instead of fuzzy. So when two or more remote viewers work, then it's clear. And I will.
 
 [01:00:09] Art Bell:  
 All right, buddy, hold it right there. We'll come right back to this, particularly this locked-in business. Ed Dames, my guest. I'm Art Bell from the Philippines.

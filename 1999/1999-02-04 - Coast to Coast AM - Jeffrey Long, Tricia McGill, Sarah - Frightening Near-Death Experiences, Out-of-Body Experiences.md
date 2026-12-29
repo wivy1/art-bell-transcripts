@@ -2402,10 +2402,10 @@ It was just tremendously. I felt no pain. I felt calm, and just felt like really
 It's like you were in shock.
 
 [02:35:03] Caller 6:  
-Yes. Yeah.
+Yes.
 
 [02:35:03] Tricia McGill:  
-Shock.
+Yeah, shock.
 
 [02:35:04] Caller 6:  
 And it was just so shocking that you know I was like, where's the pain? Where's this pain? And I there was nobody around. The supervisor was way up on the hill, and I'm thinking, I'm laying here, I can't move, I can't move at all. And so I laid there for a few minutes, kind of consciously trying to catch my breath and trying to figure out what the heck happened. And before I know it, I just kind of like faded out like a TV. And for a second there, I seen lights around me flashing, and I don't know if they were angels or what, but they came down and they said, "Just calm down, calm down, we'll get you help."

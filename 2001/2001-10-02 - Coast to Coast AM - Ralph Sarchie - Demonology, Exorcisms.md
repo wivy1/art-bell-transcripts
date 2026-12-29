@@ -1519,13 +1519,19 @@ Well, that sounds like somebody who's trying to sound like he's from Brooklyn.
 That's what I thought too. West of the Rockies. You're on the air with Sergeant Sarchie. Hi.
 
 [01:57:05] Caller 13:  
-Hello. Hello. Hi. I miss most of the program, but I take you're talking about demonology and demon possession and stuff.
+Hello.
+
+[01:57:05] Art Bell:  
+Hello.
+
+[01:57:06] Caller 13:  
+Hi. I missed most of the program, but I take you're talking about demonology and demon possession and stuff.
 
 [01:57:11] Art Bell:  
-Yes.
+Yes. Uh-huh.
 
 [01:57:11] Caller 13:  
-Uh-huh. Well, what I would say to the audience and to everyone is the best protection against that kind of thing is a life of prayer and virtue, and particularly the sacraments. And we have in the Eastern Orthodox Church a mantra. Well, you would call it a mantra. It's a prayer that goes, "Lord Jesus Christ, Son of God, have mercy on me, a sinner." You say that like thousands of times, and you start to feel a peace around you. Demons cannot come around the name of Christ. So, just basically a life of virtue, sanctity, and prayer, and you should all be okay.
+Well, what I would say to the audience and to everyone is the best protection against that kind of thing is a life of prayer and virtue, and particularly the sacraments. And we have in the Eastern Orthodox Church a mantra. Well, you would call it a mantra. It's a prayer that goes, "Lord Jesus Christ, Son of God, have mercy on me, a sinner." You say that like thousands of times, and you start to feel a peace around you. Demons cannot come around the name of Christ. So, just basically a life of virtue, sanctity, and prayer, and you should all be okay.
 
 [01:57:41] Art Bell:  
 I'm sure you'll get no argument from that, right, Sergeant?
@@ -1807,10 +1813,10 @@ Then why do they need a specific point to enter the body?
 Well, these are areas that your aura will flow in and out of. Your aura is your spiritual protection, and this is how the demonic spirit would most likely enter. And the way we know that is that during exorcism, there are certain parts of the body that are affected. Usually, the head, the stomach. In one case that I handled, it was the back, and these pretty much were the areas that we knew that the demonic had entered through. So what we would do at that point, or the exorcist would do basically, is he would take a relic and he would apply it to that area, and that area causes extreme torment to the demonic spirit, and hopefully was spurred to leave at that point. So that's why I talk about that. But certainly, they off spirit and they do not have to enter at that point. It's just that through our experience, we find this to be true.
 
 [02:14:00] Art Bell:  
-Okay, west of the Rockies, you're on the air with Sergeant Ralph Sarchie. Hi. Hi.
+Okay, west of the Rockies, you're on the air with Sergeant Ralph Sarchie. Hi.
 
 [02:14:04] Caller 21 (Marcia):  
-This is Marcia from Sacramento.
+Hi, This is Marcia from Sacramento.
 
 [02:14:06] Art Bell:  
 Hello, Marcia.

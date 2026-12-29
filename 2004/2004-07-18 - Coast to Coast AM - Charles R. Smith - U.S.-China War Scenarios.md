@@ -128,13 +128,13 @@ Well, here's the situation. So, down in Sacramento at the state capitol, I've go
 Okay, you're going to have to get to the core of this.
 
 [00:16:38] Caller 2:  
-Okay, so I'm shooting the state capitol. The flags are flying at half mast
+Okay, so I'm shooting the state capitol. The flags are flying at half mast, or half staff.
 
 [00:16:46] Art Bell:  
-Or half staff. Yes.
+Yes. Yes.
 
 [00:16:48] Caller 2:  
-Yes. And I took, I guess, about 10 or 12 photos during a half-hour span.
+And I took, I guess, about 10 or 12 photos during a half-hour span.
 
 [00:16:58] Art Bell:  
 Yes.
@@ -167,10 +167,10 @@ Yes.
 Hi, Art. This is Wade. I'm calling from Louisa, Kentucky. Listening to you on 1100 AM out of Cleveland.
 
 [00:18:17] Art Bell:  
-Yes, sir. Okay.
+Yes, sir.
 
 [00:18:17] Caller 3 (Wade):  
-I guess I got two or three things for you. First off, you was talking about how all the weather was messed up, and I just happen to remember many years ago. This was back the exact 1986. Dan Rather did a report on the evening news of an environmental report predicting that within 100 years, the environmental changes would allow palm trees to grow in Kansas. And our weather here, you know, it's almost turned tropical within the last couple years. It rains usually every two out of three days. A lot of times, hard cloud bursts, and it's been detrimental to the, a lot of the local small farmers around here.
+Okay, I guess I got two or three things for you. First off, you was talking about how all the weather was messed up, and I just happen to remember many years ago. This was back the exact 1986. Dan Rather did a report on the evening news of an environmental report predicting that within 100 years, the environmental changes would allow palm trees to grow in Kansas. And our weather here, you know, it's almost turned tropical within the last couple years. It rains usually every two out of three days. A lot of times, hard cloud bursts, and it's been detrimental to the, a lot of the local small farmers around here.
 
 [00:18:58] Art Bell:  
 Well, we're not alone. What I was trying, the point I was really trying to make was, it's happening everywhere.
@@ -302,13 +302,25 @@ And I think, yeah, we've done that since the beginning of humanoid standing upri
 Yes, indeed, you're right about that. All right, thank you very much. Fear not change, folks. But on the other hand, don't keep your head in the sand, or it'll kick you in the butt while you're down there inhaling grains. East of the Rockies, you're on the air. Hello.
 
 [00:28:13] Caller 6 (Brett):  
-Hello, Art. Hi. This is Brett listening on KCRG AM Radio in Marion, Iowa.
+Hello, Art.
+
+[00:28:14] Art Bell:  
+Hi.
+
+[00:28:14] Caller 6 (Brett):  
+This is Brett listening on KCRG AM Radio in Marion, Iowa.
 
 [00:28:18] Art Bell:  
 Yo, Brett.
 
 [00:28:18] Caller 6 (Brett):  
-I just wanted to call about the remote viewing last night and the experience that I had while studying the martial arts, and I study a style called Ling Kong Jin. I called you last night about it, and what it has to do with it's kind of a Tai Chi. And what happened was while I was meditating, I found myself outside of my body and walking around in my house, but I could still see myself standing there. And I was wondering what you thought, whether that could have been a remote viewing.
+I just wanted to call about the remote viewing last night
+
+[00:28:22] Art Bell:  
+Ah, yes.
+
+[00:28:22] Caller 6 (Brett):  
+And the experience that I had while studying the martial arts, and I study a style called Ling Kong Jin. I called you last night about it, and what it has to do with it's kind of a Tai Chi. And what happened was while I was meditating, I found myself outside of my body and walking around in my house, but I could still see myself standing there. And I was wondering what you thought, whether that could have been a remote viewing.
 
 [00:28:51] Art Bell:  
 No, you had an out-of-body experience.
@@ -1007,7 +1019,13 @@ Yes, but once they take out Los Angeles, you couldn't for one second imagine the
 To talk with Art Bell, the Wildcard line is area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:20] Art Bell:  
-Well, we've really gotten ourselves into it this time, haven't we? Charles Smith is my guest, and we've been discussing exactly that war, possibility of war with China. Or if you listen to Charles, perhaps the probability of war with China. We'll be right back. Once again, Charles Smith, a rough customer. Hey, Charles, welcome back. Thank you, Charles. What makes you think that we would defend Taiwan if it came down to it? I mean, from not that I'm looking at things as the Chinese. Well, yes, I am. I'm trying for a second to look at things as the Chinese do. They feel that they have a historical claim to Taiwan. They feel Taiwan should be in their sphere of influence. From their point of view, you can see how they and why they feel about Taiwan the way they do. I'm not sure we'd defend it. Are you?
+Well, we've really gotten ourselves into it this time, haven't we? Charles Smith is my guest, and we've been discussing exactly that war, possibility of war with China. Or if you listen to Charles, perhaps the probability of war with China. We'll be right back. Once again, Charles Smith, a rough customer. Hey, Charles, welcome back.
+
+[01:27:54] Charles R. Smith:  
+Thank you.
+
+[01:27:55] Art Bell:  
+Charles, what makes you think that we would defend Taiwan if it came down to it? I mean, from not that I'm looking at things as the Chinese. Well, yes, I am. I'm trying for a second to look at things as the Chinese do. They feel that they have a historical claim to Taiwan. They feel Taiwan should be in their sphere of influence. From their point of view, you can see how they and why they feel about Taiwan the way they do. I'm not sure we'd defend it. Are you?
 
 [01:28:36] Charles R. Smith:  
 Well, it's when we start getting into that question

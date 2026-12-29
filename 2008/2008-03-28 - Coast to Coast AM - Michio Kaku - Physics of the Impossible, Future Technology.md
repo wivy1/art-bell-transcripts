@@ -919,7 +919,13 @@ That's right, and already there are projections as to how many dikes we're going
 Yeah.
 
 [01:20:30] Michio Kaku:  
-And Wall Street will be pretty much underwater, and many of the familiar landmarks, especially in Florida, are going to be underwater.
+And Wall Street will be pretty much underwater.
+
+[01:20:34] Art Bell:  
+Ah, yes.
+
+[01:20:34] Michio Kaku:  
+And many of the familiar landmarks, especially in Florida, are going to be underwater.
 
 [01:20:40] Art Bell:  
 Yes. So, again, the question is: with all these wonderful things on the horizon, they look awfully far out there when you look at the pace of deteriorating climate.
@@ -1132,7 +1138,13 @@ Yeah, you would get some indication. In other words, your telescope would look i
 Okay. Well, a little morbid curiosity. How much time do you imagine we might have between when the best telescopes saw it begin to happen and the gamma rays hit us?
 
 [01:41:57] Michio Kaku:  
-Yeah. More realistically, I think we would have a few days' warning, in the sense we would begin to see the stars becoming more unstable, brighter and brighter, and imploding. And after the implosion comes the detonation, and then you would have this gamma ray burst come out. So, but the gamma ray burst itself travels at the speed of light, so the actual burst would give you almost no warning at all. But you would see the instability of the star, and like I said, on the web you can actually see it. There are time-lapse photographs of it taken by astronomers on the web that you can download right now. Now, here's the good news. Okay, that was the bad news.
+Yeah. More realistically, I think we would have a few days' warning, in the sense we would begin to see the stars becoming more unstable, brighter and brighter, and imploding. And after the implosion comes the detonation, and then you would have this gamma ray burst come out. So, but the gamma ray burst itself travels at the speed of light, so the actual burst would give you almost no warning at all.
+
+[01:42:21] Art Bell:  
+Wow.
+
+[01:42:21] Michio Kaku:  
+But you would see the instability of the star, and like I said, on the web you can actually see it. There are time-lapse photographs of it taken by astronomers on the web that you can download right now. Now, here's the good news. Okay, that was the bad news.
 
 [01:42:37] Art Bell:  
 Any good news?
@@ -1264,7 +1276,13 @@ Well, we have a gravity wave detector on the Earth right now called LIGO. L-I-G-
 Yes.
 
 [01:55:06] Michio Kaku:  
-Roughly 10% or so of that static comes from the Big Bang. Believe it or not, you can actually pick up signals from Genesis tonight by detuning your radio between stations, picking up static, and yeah, 10%, 15% of that static is left over from Genesis. You can actually pick it up on your radio tonight.
+Roughly 10% or so of that static comes from the Big Bang. Believe it or not, you can actually pick up signals from Genesis tonight by detuning your radio between stations, picking up static, and yeah, 10%, 15% of that static is left over from Genesis.
+
+[01:55:25] Art Bell:  
+Wow.
+
+[01:55:25] Michio Kaku:  
+You can actually pick it up on your radio tonight.
 
 [01:55:28] Art Bell:  
 Wow. Well, I wouldn't be able to discern it, but you're saying that percentage is indeed that hissing sound, yeah.

@@ -995,16 +995,28 @@ Well, I think we are exposed to the panorama of possibilities. So she would have
 She did.
 
 [01:39:29] Stuart Wilde:  
-And I think after that story, Art, if I remember rightly, you played that tape of that hellish world that's at the bottom of the Siberian.
+And I think after that story, Art, if I remember rightly, you played that tape of that hellish world that's at the bottom of the Siberian hole.
 
 [01:39:36] Art Bell:  
 You really do listen a lot, don't you?
 
 [01:39:39] Stuart Wilde:  
-Yes, sir. Yes. You have a huge following in Europe, you know, because I know friends and readers of mine that email me from Italy, Germany, Denmark, Hungary, France-I mean, all over Western Europe. You know, I don't know if you follow how who hits you. No, I do.
+Yes, sir.
 
-[01:39:54] Art Bell:  
-I get emails. I know it's amazing.
+[01:39:40] Art Bell:  
+Yes.
+
+[01:39:40] Stuart Wilde:  
+Yeah. You have a huge following in Europe, you know, because I know friends and readers of mine that email me from Italy, Germany, Denmark, Hungary, France-I mean, all over Western Europe, you know.
+
+[01:39:51] Art Bell:  
+I know.
+
+[01:39:51] Stuart Wilde:  
+I don't know if you follow how- who hits you.
+
+[01:39:53] Art Bell:  
+No, I do. I get emails. I know it's amazing.
 
 [01:39:56] Stuart Wilde:  
 There's loads of them. Well, then you played after that story of her. You played the sound of this hellish dimension that the geologists in Siberia discovered when they put a microphone down a hole, right?

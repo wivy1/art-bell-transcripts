@@ -1810,16 +1810,28 @@ What do you think? What do you think? You want to give it a try?
 Well, it just happened, you know. I never meant for it to happen or anything. So, and this is probably a couple years ago now. So I'm sure if it ever happens again, I would perhaps try that. But yeah.
 
 [01:49:13] Art Bell:  
-All right. Well, good luck with it, and I hope it works. This is a lot to take in. It really is. Let's go to Nick on Skype. Hi, Nick. Hello.
+All right. Well, good luck with it, and I hope it works. This is a lot to take in. It really is. Let's go to Nick on Skype. Hi, Nick.
 
 [01:49:24] Caller 8 (Nick):  
+Hello.
+
+[01:49:25] Art Bell:  
+Hello.
+
+[01:49:25] Caller 8 (Nick):  
 Can you hear me?
 
 [01:49:25] Art Bell:  
 Oh, sure. Just fine.
 
 [01:49:27] Caller 8 (Nick):  
-Hey, Art, longtime listener. I'm glad you're back. Real quick, I just had a question for Mr. Preston. Has he ever confused or I don't know how to put it another way, out-of-body experiences with lucid dreaming? Because I know that as a kid, I used to practice lucid dreaming a lot. Went on message boards reading about lucid dreaming, and I feel like a lot of what he's saying reminds me of lucid dreaming.
+Hey, Art, longtime listener. I'm glad you're back.
+
+[01:49:31] Art Bell:  
+Thank you.
+
+[01:49:31] Caller 8 (Nick):  
+Real quick, I just had a question for Mr. Preston. Has he ever confused or I don't know how to put it another way, out-of-body experiences with lucid dreaming? Because I know that as a kid, I used to practice lucid dreaming a lot. Went on message boards reading about lucid dreaming, and I feel like a lot of what he's saying reminds me of lucid dreaming.
 
 [01:50:03] Art Bell:  
 That makes sense, Preston.
@@ -1849,7 +1861,13 @@ Yeah, no problem. And I'd just like to give a quick shout out to Richard Hoaglan
 Coming up at midnight. All right. So sometimes I get into this state, Preston, where I think that I have not slept all night, and frankly, I haven't slept all night. But I have been in that little tiny gray area we were talking about, in and out of it, in and out of it, so much that I lose track of reality. I lose track of reality. That's the only way to put it. And I might have a dream that appears to be or seems to be so real and so quick, and I'm just like in and out of this, in and out of this. If I can't sleep, it's most of our dreams occur, I'm told, in that area between sleep and wakefulness. Is that true?
 
 [01:53:27] Preston Dennett:  
-Right. The REM state. Right. Absolutely.
+Right. The REM state.
+
+[01:53:29] Art Bell:  
+Right.
+
+[01:53:29] Preston Dennett:  
+Absolutely.
 
 [01:53:30] Art Bell:  
 Right.
@@ -2232,6 +2250,9 @@ Now, Preston, is that is there anything common about that?
 
 [02:19:06] Preston Dennett:  
 Oh yeah, yeah. When you go out of body, everything glows around you. It's the whole world kind of glows, and the higher you go, the brighter it glows.
+
+[02:19:14] Art Bell:  
+Okay.
 
 [02:19:14] Caller 11:  
 Wow. Yeah, and I had like the buzzing and all that, and there was yeah. Anyway, my question is kind of does that sort of physical and mental anxiety tend to cause those experiences because I haven't had a full OBE since then, though I have had sleep paralysis quite frequently, and I still have it, but it doesn't frighten me as much anymore because I kind of learned to live with it.

@@ -170,7 +170,7 @@ Well, I understand that through Bill Gates and his relationship with China, that
 Oh, I know there are, and trust me, I will ask for you. When I say censored, it's not censored with regard to political content, but the Philippines is a nation of about 87% plus Catholics, and that drives a very great deal over here. In the United States, we have religion separated from government. In the Philippines, it is not so. Religion is mixed up very much in government. Now, that's not all bad. As a matter of fact, something that I want to talk to you about, I constantly get a million questions about the Philippines, and one of the reasons I think that I love this country so much is because the family here in the Philippines, the family is as strong as it ever was in America. If some of you a little longer in the tooth can recall back to the '50s or even perhaps the '40s or earlier, you'll recall that the family unit was very, very strong in America. That of course has now all changed. Here in the Philippines, that has not changed, and the family unit here is as strong or stronger than it ever was at the very best in America. So that's part of what has changed in America is that we no longer have the cohesive kind of family unit that we once had. But again, circling back to the reason for all of this, the internet. There is a little bit of censorship that goes on here, and I don't think they allow pornography in. I don't think they allow certain other subjects that would have objection from people of a religious persuasion in. Other than that, though, political things are not censored. Nothing of that sort, which I would consider to be very serious. So there you have it. It can occur. How it occurs, how it's done, I have no idea. That there are ways around it, I have no doubt. First-time caller line, you are on the air. Hello.
 
 [00:31:59] Caller 4 (Rick):  
-Hello. All right. This is Rick from the most historic city in America, Hampton, Virginia.
+Hello, Art. This is Rick from the most historic city in America, Hampton, Virginia.
 
 [00:32:04] Art Bell:  
 How you doing, buddy?
@@ -891,10 +891,10 @@ Well, I mean, the real problem is it's pretty problematic how much use those thi
 Well, that's true.
 
 [02:05:02] Lauren Weinstein:  
-And they're not going to care too much about the - and right now, of course, most disks contain unencrypted data. That might change in the future, but for now, it's easy enough to bypass those things. It was interesting, though, he mentioned keyboards because there were actually experiments some years back with security systems that would detect the cadence of the way you typed. In other words, it wasn't just typing the right password, but you had to type it in your characteristic fashion. But a lot of those didn't really pan out because people tend to be, you know, kind of sloppy.
+And they're not going to care too much about the - and right now, of course, most disks contain unencrypted data. That might change in the future, but for now, it's easy enough to bypass those things. It was interesting, though, he mentioned keyboards because there were actually experiments some years back with security systems that would detect the cadence of the way you typed. In other words, it wasn't just typing the right password, but you had to type it in your characteristic fashion. But a lot of those didn't really pan out because people tend to be, you know, kind of sloppy. But, uh, so, so it-
 
 [02:05:31] Art Bell:  
-But - well, I'm not sure why. Should I be afraid of this? I mean, I love VAIO. It's just absolutely the best. But my VAIO has a little fingerprint thing on it, and you've got to activate it.
+Well, I'm not sure why. Should I be afraid of this? I mean, I love VAIO. It's just absolutely the best. But my VAIO has a little fingerprint thing on it, and you've got to activate it.
 
 [02:05:44] Lauren Weinstein:  
 Those things aren't really - most of the way most of those things are implemented, they don't even really take your whole fingerprint or anything. They're just measuring certain points, a limited set of parameters. So it's sort of a harmless toy, and I wouldn't be too worried about it. But I wouldn't put a lot of faith in it either.

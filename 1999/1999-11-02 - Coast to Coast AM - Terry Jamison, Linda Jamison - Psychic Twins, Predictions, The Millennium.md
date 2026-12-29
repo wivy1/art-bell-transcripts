@@ -2698,10 +2698,10 @@ No, they're nieces.
 Nieces. All right. Well, that's easier. I was kind of wondering if you know, like, there's in a family if you have a set of twins, a set of twins. If you have two, if you have a, if you have twins, and then you have a single child, whether the single child feels left out.
 
 [02:22:21] Caller 32 (Mick):  
-Probably. If I was left out, I guess I would know it. Yeah.
+Probably. If I was left out, I guess I would know it.
 
-[02:22:28] Art Bell:  
-Anyway, so you've got some nieces.
+[02:22:27] Art Bell:  
+Yeah. Anyway, so you've got some nieces.
 
 [02:22:30] Caller 32 (Mick):  
 Oh, and another thing, I was wanting to know about if you knew about that new discovery in Egypt.

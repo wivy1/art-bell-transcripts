@@ -1772,7 +1772,19 @@ Turn your radio off up there.
 Okay.
 
 [01:26:20] Art Bell:  
-That's important. Would be confusing otherwise. So. Yes. Three tonight call. Moving forward from the Mystical Order of the Declawed Gerbils.
+That's important. Would be confusing otherwise.
+
+[01:26:24] Caller 11:  
+So.
+
+[01:26:25] Art Bell:  
+Yes.
+
+[01:26:26] Caller 11:  
+The reason I called-
+
+[01:26:27] Art Bell:  
+Moving forward from the Mystical Order of the Declawed Gerbils.
 
 [01:26:31] Caller 11:  
 Yeah. I was wondering if there's any other people who live in Alberta or Saskatchewan who have seen been up north and seen the weird things that I've seen.
@@ -2747,7 +2759,13 @@ Right, thank God for that. Well, I mean maybe not for you but for L.A. the Sherm
 Sure.
 
 [01:57:38] Caller 20 (Terry):  
-We had a water heater that blew up in our laundry room, and it was the most violent thing I think I've ever experienced during the Northridge quake. Yes, in '94. Yeah, and three streets over, almost every building was collapsed.
+We had a water heater that blew up in our laundry room, and it was the most violent thing I think I've ever experienced.
+
+[01:57:45] Art Bell:  
+During the Northridge quake?
+
+[01:57:47] Caller 20 (Terry):  
+Yes, in '94. Yeah, and three streets over, almost every building was collapsed.
 
 [01:57:53] Art Bell:  
 Yeah, see, that's even worse. Yeah. You just don't ever feel the same about things, do you?
@@ -3776,10 +3794,16 @@ Right. Right.
 There's a large percentage of them that are fundamentalist Christians.
 
 [02:40:44] Art Bell:  
-Maybe like Jerry Falwell.
+Maybe.
+
+[02:40:46] Caller 26:  
+Like Jerry Falwell.
+
+[02:40:48] Art Bell:  
+Right.
 
 [02:40:48] Caller 26:  
-Right. They believe the world will be consumed by fire.
+They believe the world will be consumed by fire.
 
 [02:40:50] Art Bell:  
 Actually, you know, there's another person I want to interview: Jerry Falwell. I'd really like to interview him.

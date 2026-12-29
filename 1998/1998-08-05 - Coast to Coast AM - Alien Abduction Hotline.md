@@ -100,10 +100,10 @@ Well, you sound all right. You sound rational. The first obvious question is you
 Well, that's what my dad thought for sure. Yeah, that's what the first doctors I went to when I was younger. They put me down as having a hyperactive imagination. I guess.
 
 [00:12:05] Art Bell:  
-So I guess later investigation has proven that to be not true.
+So I guess later investigation has proven that to be not true. Correct?
 
 [00:12:10] Caller 1:  
-Correct. That's correct.
+That's correct.
 
 [00:12:11] Art Bell:  
 All right, I'm going to have to leave. Thank you very much for the report. So there you are. That's number one, and it comes from Canada. Abducted since he was five years old, and he's now in his sixties. That could ruin your life.
@@ -1837,13 +1837,25 @@ And I'm one of the believers that that I've had an experience that that is worth
 You're sure this was not a dream?
 
 [02:20:35] Caller 18:  
-I'm pretty sure. But one thing is, when I did wake up in the morning, I had felt like I had been interrogated. I was tired, and I didn't. I felt like I hadn't a very good night's sleep at all. Right. The first thing that I wanted to do was get out of my apartment. I didn't know why. All I knew is that I had to get out of there. And when I returned two days later, I stayed with friends, but when I got back, I noticed that I hadn't locked the door behind me. Going into my bedroom, I noticed that the blinds that I was my bed was right underneath the window at the time. The blinds were kind of moved to the side, and when I opened them up, the screen on the outside of the window had been cut as if by a laser.
+I'm pretty sure. But one thing is, when I did wake up in the morning, I had felt like I had been interrogated. I was tired, and I didn't. I felt like I hadn't a very good night's sleep at all.
+
+[02:20:46] Art Bell:  
+Right.
+
+[02:20:47] Caller 18:  
+The first thing that I wanted to do was get out of my apartment. I didn't know why. All I knew is that I had to get out of there. And when I returned two days later, I stayed with friends, but when I got back, I noticed that I hadn't locked the door behind me. Going into my bedroom, I noticed that the blinds that I was my bed was right underneath the window at the time. The blinds were kind of moved to the side, and when I opened them up, the screen on the outside of the window had been cut as if by a laser.
 
 [02:21:25] Art Bell:  
 Oh my!
 
 [02:21:26] Caller 18:  
-All the way from the bottom, all the way at the top, and these are the large four, the two panel windows. They're about three three and a half feet square. The interesting thing about it was that the window panes had been moved out of their tracks, and this was in this was just before Christmas. I had moved in that earlier that year. I hadn't cleaned them, but we, you know, the winter grunge and everything hadn't been disturbed off of the window panes at all. Right, and I didn't know what had happened at that point. I was, it was almost like a phantom memory.
+All the way from the bottom, all the way at the top, and these are the large four, the two panel windows. They're about three three and a half feet square. The interesting thing about it was that the window panes had been moved out of their tracks, and this was in this was just before Christmas. I had moved in that earlier that year. I hadn't cleaned them, but we, you know, the winter grunge and everything hadn't been disturbed off of the window panes at all.
+
+[02:21:57] Art Bell:  
+Right.
+
+[02:21:58] Caller 18:  
+And I didn't know what had happened at that point. I was, it was almost like a phantom memory.
 
 [02:22:04] Art Bell:  
 That's pretty serious. Was there any other physical evidence? Any changes to your body?

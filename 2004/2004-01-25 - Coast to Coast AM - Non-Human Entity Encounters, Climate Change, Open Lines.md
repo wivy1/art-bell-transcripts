@@ -525,7 +525,13 @@ But would they come over the Atlantic by boat, or how would they come over? Beca
 Probably any way they could.
 
 [00:53:17] Caller 6 (Sally):  
-Yes. Well, they might just do that because you know we're sort of an open country here. Just about every the immigration laws now are so loose that you know.
+Mm-hmm.
+
+[00:53:18] Art Bell:  
+Yes.
+
+[00:53:18] Caller 6 (Sally):  
+Mm-hmm. Well, they might just do that because you know we're sort of an open country here. Just about every the immigration laws now are so loose that you know.
 
 [00:53:28] Art Bell:  
 You have to wonder how those sorts of things, thank you, might change. You know, immigration laws, those sorts of things, when you had hundreds of millions of people that wanted to immigrate. I mean, that's not the normal flow of immigration. That's emptying, you know, a big portion of a continent, while other continents are perhaps in starvation. That's a very serious thing to contemplate. It's a worldwide catastrophic event, to be sure. First-time caller line, you're on the air. Hello.

@@ -938,7 +938,16 @@ It has been replicated by a senior codebreaker at the U.S. Department of Defense
 There is some minor argument about the methodology in terms of some of the codes that have lower statistical probability of being true. But the most robust codes and the simplest cases, which predominate, there is no question.
 
 [01:49:15] Art Bell:  
-All right, back to the lines. First-time caller line. You're on the air with Stan Tenen. Hi. Hi. Yes, ma'am. Go ahead.
+All right, back to the lines. First-time caller line. You're on the air with Stan Tenen. Hi.
+
+[01:49:20] Caller 4 (Christie):  
+Hi.
+
+[01:49:20] Stan Tenen:  
+Hi.
+
+[01:49:22] Art Bell:  
+Yes, ma'am. Go ahead.
 
 [01:49:23] Caller 4 (Christie):  
 This is Christie in Bellingham.
@@ -1010,7 +1019,13 @@ Well, there are some fractal patterns in the crop circles. The text itself is no
 All right. West of the Rockies, you're on the air with Stan Tenen. Hi.
 
 [01:52:29] Caller 6 (Dan):  
-Hello. Hi. I have some information for you. Oh, this is Dan from Ocean Park, Washington.
+Hello.
+
+[01:52:30] Stan Tenen:  
+Hi.
+
+[01:52:33] Caller 6 (Dan):  
+I have some information for you. Oh, this is Dan from Ocean Park, Washington.
 
 [01:52:38] Art Bell:  
 Yes, sir.

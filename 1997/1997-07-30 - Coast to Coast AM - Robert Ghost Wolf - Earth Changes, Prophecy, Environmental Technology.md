@@ -1541,13 +1541,13 @@ Copper and iron. Our bodies do have that in us.
 They contain copper and iron, and they require copper and iron.
 
 [03:43:44] Caller 11 (John):  
-Right. So, yes, minerals stick to the copper and iron in our bodies. That isn't. That is not
+Right. So, yes, minerals stick to the copper and iron in our bodies?
 
-[03:43:51] Art Bell:  
-How we absorb minerals, sir. In other words, it doesn't pass by some copper and suddenly stick to that, and then you have additional copper. That's what you're trying to say.
+[03:43:50] Art Bell:  
+That isn't. That is not how we absorb minerals, sir. In other words, it doesn't pass by some copper and suddenly stick to that, and then you have additional copper. That's what you're trying to say.
 
 [03:44:00] Caller 11 (John):  
-No, no, no, no, no. That's not what I'm saying. What I'm saying is the certain minerals, how they stick to the copper in your, say, for example, in your pipes. Well, once that the little copper fragments in our bodies, won't those minerals also stick to that copper, which our bodies? Made. Natural.
+No, no, no, no, no. That's not what I'm saying. What I'm saying is the certain minerals, how they stick to the copper in your, say, for example, in your pipes. Well, once that the little copper fragments in our bodies, won't those minerals also stick to that copper, which our bodies, that's how it was made naturally?
 
 [03:44:19] Robert Ghost Wolf:  
 No. No, you-you-you're-it's not exactly right. I mean, you're sort of right, but you're not right.

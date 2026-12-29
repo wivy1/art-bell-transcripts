@@ -1804,10 +1804,10 @@ I was right at the next station, Amical Station, dropping a little gas, and I he
 Yes.
 
 [01:40:37] Caller 31:  
-And then I went to 1210, and I picked up another radio station, 1110. I think that came out of Carolina, if
+And then I went to 1210, and I picked up another radio station, 1110. I think they came out of the Carolinas, if I'm not mistaken.
 
-[01:40:45] Art Bell:  
-I'm not mistaken. Ah, WBT in Charlotte. Yes.
+[01:40:46] Art Bell:  
+Ah, WBT in Charlotte. Yes.
 
 [01:40:48] Caller 31:  
 Right. Yes. I just want to let you know.
@@ -4515,10 +4515,16 @@ Thanks for your time.
 Thank you, and take care. And that is the story on dark skies. East of the Rockies, you're on the air. Hi.
 
 [03:21:02] Caller 69 (Devin):  
-Morning, Art. This is Devin in Nebraska. Yes, sir. Ah, just got the rebroadcast of Mr. Hoagland and Dr. Van Flandern last night.
+Morning, Art. This is Devin in Nebraska.
+
+[03:21:04] Art Bell:  
+Yes, sir.
+
+[03:21:04] Caller 69 (Devin):  
+Uh, just got the rebroadcast of Mr. Hoagland and Dr. Van Flandern last night.
 
 [03:21:10] Art Bell:  
-Yes.
+Last night, yes.
 
 [03:21:11] Caller 69 (Devin):  
 Yeah, it was great shows always with Mr. Hoagland. I wonder, are you familiar, or have any of your guests ever talked about the Hyper-X project?

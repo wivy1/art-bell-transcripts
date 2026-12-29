@@ -413,10 +413,10 @@ No, no, no, no. No, I would not have talked with Richard about a dead alien.
 Oh.
 
 [00:39:36] Art Bell:  
-Richard doesn't talk about that kind of stuff. Richard talks about, you know, pretty much Mars research, sir. You know. Right.
+Richard doesn't talk about that kind of stuff. Richard talks about, you know, pretty much Mars research, sir. You know.
 
 [00:39:44] Caller 6:  
-This is where I found it. Was in the city square.
+Right. This is where I found it. Was in the city square.
 
 [00:39:48] Art Bell:  
 In the city square.

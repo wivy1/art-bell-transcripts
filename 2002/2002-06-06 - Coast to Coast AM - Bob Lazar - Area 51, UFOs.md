@@ -488,10 +488,10 @@ One of our callers said he said it was all over.
 Right, and but you know, he's the one that said till midnight, so you would think he would hang. You know, it's like what up?
 
 [00:31:43] Art Bell:  
-Yeah. Well, yeah, you're right. It's a very good point, and I appreciate you're making it. Thank you. Yeah.
+Yeah. Well, yeah, you're right. It's a very good point, and I appreciate your making it. Thank you.
 
-[00:31:49] Caller 6 (Ginger):  
-Thanks.
+[00:31:48] Caller 6 (Ginger):  
+Yeah, thanks.
 
 [00:31:49] Art Bell:  
 All right. I don't know. It sounds like a bust to me. You know, it sounds like they were airplanes, and it sounds like they're exactly the same thing my wife saw coming from this side. You know, as she pointed out in the San Francisco flight path, and that there were four of them, and but they were definitely airplanes. So there's obviously going to be local television coverage and that sort of thing, and we'll see how they report it. But based on talking with those of you that have been, we're on the scene so far. It like looks like fooey to me. First-time caller line, you're on the air. Hello, hello there. No, you're not. West of the Rockies, you're on the air. Hello.
@@ -2663,7 +2663,13 @@ Hello. How are you doing?
 Okay, sir. Where are you?
 
 [02:26:26] Caller 12:  
-North Hollywood, California. Okay. Yes. Hi, Bob.
+North Hollywood, California.
+
+[02:26:27] Art Bell:  
+Okay.
+
+[02:26:28] Caller 12:  
+Yes. Hi, Bob.
 
 [02:26:29] Bob Lazar:  
 Hi there.
@@ -2741,16 +2747,22 @@ Yes, sir.
 Where are you, please?
 
 [02:27:49] Caller 13:  
-Here in from Nevada.
+Here in Pahrump, Nevada.
 
 [02:27:50] Art Bell:  
-From oh, and listening to
+Pahrump! Oh, and listening to?
 
 [02:27:52] Caller 13:  
 KNYE.
 
 [02:27:53] Art Bell:  
-KNYE. Yes, sir. 95.1 in Pahrump, Nevada. Yes, sir.
+KNYE.
+
+[02:27:54] Caller 13:  
+Yes, sir.
+
+[02:27:55] Art Bell:  
+95.1 in Pahrump, Nevada. Yes, sir.
 
 [02:27:58] Caller 13:  
 Yes, sir, Mister Lazar. I'm a big fan of yours.

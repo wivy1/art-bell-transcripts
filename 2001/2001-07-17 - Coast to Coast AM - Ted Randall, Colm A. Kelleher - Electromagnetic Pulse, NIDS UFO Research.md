@@ -80,7 +80,7 @@ Radio engineering type people tend to think analytically, and you try to unravel
 Absolutely.
 
 [00:13:38] Ted Randall:  
-But you're always looking for one, two, three, four, and some sort of chronological reason why something happens. And up until that point, none of this was making any sense at all because the transformer that blew up was two blocks away, or there was two. Someone told me two transformers. One was smoking, and I don't know if there were two or one. And I was never able to really confirm that with the power company, but one did. One did go off. The well, anyways, I've got some statements from some of these people. Would you like me to play a few of them?
+But you're always looking for one, two, three, four, and some sort of chronological reason why something happens. And up until that point, none of this was making any sense at all because the transformer that blew up was two blocks away, or there was two. Someone told me two transformers. One was smoking, and I don't know if there were two or one. And I was never able to really confirm that with the power company, but one did. One did go off. The well, anyways, I've got some statements from some of these people. Would you like for me to play a few of them for you?
 
 [00:14:12] Art Bell:  
 Absolutely.

@@ -502,7 +502,13 @@ Well, equivalence between the human brain and the computing computers we will ha
 Wow, but you do not think that's going to mean -
 
 [01:08:21] Stuart Hameroff:  
-No, because it's based on the assumption that the fundamental bit or fundamental unit in the brain. Or we know what the fundamental bit or unit in a silicon computer is: little transistors, on or off, one or zero. And there's a gazillion of them, and that's you know, and they all interact. So what's the fundamental unit in the brain? Well, the assumption for that calculation is that it's a neuron firing or not firing, and that is generally considered to be the fundamental unit of the brain. But as far as consciousness goes, that is not the fundamental unit. The fundamental unit is more subtle. It's on the other side of the neuron. I believe, and many people believe, in the dendrites, quantum processes in the dendrites, in a kind of hidden layer in these the neural networks of the brain.
+No, because it's based on the assumption that the fundamental bit or fundamental unit in the brain. Or we know what the fundamental bit or unit in a silicon computer is. It's a little transistor. It's on or off, one or zero. And there's a gazillion of them, and that's, you know -
+
+[01:08:35] Art Bell:  
+Right.
+
+[01:08:35] Stuart Hameroff:  
+And they all interact. So what's the fundamental unit in the brain? Well, the assumption for that calculation is that it's a neuron firing or not firing, and that is generally considered to be the fundamental unit of the brain. But as far as consciousness goes, that is not the fundamental unit. The fundamental unit is more subtle. It's on the other side of the neuron. I believe, and many people believe, in the dendrites, quantum processes in the dendrites, in a kind of hidden layer in these the neural networks of the brain.
 
 [01:09:04] Art Bell:  
 Dendrite. What is a dendrite?
@@ -1069,7 +1075,19 @@ Yeah, I spoke to Art a while back and introduced him to the idea of quicker than
 Yeah, but I believe there has to be for this quantum thing to work. There has to be an original connection, an original closeness, and then the separation doesn't matter.
 
 [02:24:18] Stuart Hameroff:  
-Right, they need to be entangled originally, and right that happens in a biological system because in many ways it can happen in two ways. Well, they can be together. That's one way. The other way is to be driven by a coherent system like a laser. In other words, if you had two particles that were never entangled together previously, were never physically together, and they were separated, but you drove both of them with a particular laser, you could entangle them that way, so you can drive the system with some coherent source, which we think happens in the brain and in these microtubules, for example.
+Right, they need to be -
+
+[02:24:18] Art Bell:  
+Is that right, Doctor?
+
+[02:24:19] Stuart Hameroff:  
+They need to be entangled originally, and -
+
+[02:24:21] Art Bell:  
+Right. Right.
+
+[02:24:22] Stuart Hameroff:  
+That happens in a biological system because in many ways it can happen in two ways. Well, they can be together. That's one way. The other way is to be driven by a coherent system like a laser. In other words, if you had two particles that were never entangled together previously, were never physically together, and they were separated, but you drove both of them with a particular laser, you could entangle them that way, so you can drive the system with some coherent source, which we think happens in the brain and in these microtubules, for example.
 
 [02:24:55] Caller 15 (Robert):  
 Again, from the psychic angle, is since they're not physically connected, they're separated. This runs in the family, like with my family. Basically, when somebody's hurt or something else, they know it. They'll a phone call will take place. And when I was a child, I used to scare my teachers really bad because I'd tell them things they're thinking and so on. But like I said, you mother and child situation that the mother on a you know the brain oscilloscope, the EEG will actually read she's feeling the pain when the child is the one getting administering the pain, she's really.

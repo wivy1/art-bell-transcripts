@@ -1076,7 +1076,7 @@ I'm a full-time driver.
 Oh, full time. All right.
 
 [01:07:46] Caller 11:  
-Yes. And a lot of those issues, some of the people that were on before, some of the employees that were on before, headed on the head. I think one of the big issues is the part-time thing, as far as part timers working 40 or more hours a week, and I mean consistently. This is not covering extra work. This is consistently week to week. I know a part timer has been working over 40 hours a week for over two years, and they're still classified as part time. They still get part-time benefits, and if they go to full time, they have to start all over on the seniority. They lose all their seniority as a part timer, and they're considered new hires as far as seniority goes. So I mean, the company, in my opinion, is trying to dilute the full-time ranks with part timers, and I think that's a major problem, and I think that's wrong.
+Yes. And a lot of those issues, some of the people that were on before, some of the employees that were on before, hit it on the head. I think one of the big issues is the part-time thing, as far as part timers working 40 or more hours a week, and I mean consistently. This is not covering extra work. This is consistently week to week. I know a part timer has been working over 40 hours a week for over two years, and they're still classified as part time. They still get part-time benefits, and if they go to full time, they have to start all over on the seniority. They lose all their seniority as a part timer, and they're considered new hires as far as seniority goes. So I mean, the company, in my opinion, is trying to dilute the full-time ranks with part timers, and I think that's a major problem, and I think that's wrong.
 
 [01:08:35] Art Bell:  
 So you're willing to stand and stay on strike?
@@ -1670,10 +1670,10 @@ No.
 All right, doctor. Thank you. I appreciate the comment. East of the Rockies, you're on the air with David Bowden in Nashville.
 
 [01:55:21] Caller 16:  
-Hi, Art. Hello.
+Hi, Art. How are you?
 
 [01:55:22] Art Bell:  
-I'm all right.
+Hello. I'm all right.
 
 [01:55:24] Caller 16:  
 I'm a driver out of Woodbridge, and that's in the Michigan area.
@@ -1832,7 +1832,13 @@ And yeah, and we were able to, you know, do a little bit of pulling. We were abl
 I understand. I appreciate your call, sir. Thank you. You know, another part of this, folks, a young lady brought it up. I think it was a young lady, and she said, "Look, phones are not ringing. Do you understand how much mail order business there is in America? A lot of people are not picking up the phone to order anything because they don't think they can get it delivered. People don't understand the implications of a strike this size on business, and I'm talking now about secondary implications, like the one I just mentioned that she brought to our attention. East of the Rockies, you're on the air. Hi.
 
 [02:10:56] Caller 19:  
-Hello, Art. Hi. You know, I just want to comment on why the union won't let the employees vote.
+Hello, Art.
+
+[02:10:57] Art Bell:  
+Hi.
+
+[02:10:57] Caller 19:  
+You know, I just want to comment on why the union won't let the employees vote.
 
 [02:11:05] Art Bell:  
 All right.

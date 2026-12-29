@@ -51,10 +51,10 @@ Okay, John, get good and close to your phone. You've got
 Okay. Is this better?
 
 [00:10:05] Art Bell:  
-Oh, that's much better. Yes. Okay, good.
+Oh, that's much better. Yes. Uh-huh.
 
-[00:10:07] John Kierein:  
-And the what scientists have been measuring the spectral lines of the elements in galaxies and in other distant sources for many years. And when Hubble really first came across the conclusion that the more distant galaxies, he was looking at the spectra there, and he saw that the lines weren't where they are here on Earth, but were shifted to the red end of the spectrum. There was a big preference for red or longer wavelength shifting of these lines than bluer wavelength shifting, which is what you might expect if the universe had a random distribution of galaxies, some of which are moving towards us, which would be shifting to the blue, and some which would be moving away from us and shifting to the red. But he found that there was a very strong preponderance of red shift, and in fact, the more distant objects, as he was able to get independent measurements of the distance, had bigger red shifts, and so he came up with the conclusion that there was a redshift distance relationship.
+[00:10:06] John Kierein:  
+Okay, good. And the what scientists have been measuring the spectral lines of the elements in galaxies and in other distant sources for many years. And when Hubble really first came across the conclusion that the more distant galaxies, he was looking at the spectra there, and he saw that the lines weren't where they are here on Earth, but were shifted to the red end of the spectrum. There was a big preference for red or longer wavelength shifting of these lines than bluer wavelength shifting, which is what you might expect if the universe had a random distribution of galaxies, some of which are moving towards us, which would be shifting to the blue, and some which would be moving away from us and shifting to the red. But he found that there was a very strong preponderance of red shift, and in fact, the more distant objects, as he was able to get independent measurements of the distance, had bigger red shifts, and so he came up with the conclusion that there was a redshift distance relationship.
 
 Now he did not believe, it turns out, that that was due to the Doppler effect. He said that, in fact, he he even though he's credited with having discovered the Big Bang, he wrote a book called The Observational Approach to Cosmology that was a summary of some of his lectures that he gave at Oxford. And in it, he said, you know, I don't think that this really is a Big Bang. He said it's the if you had two galaxies that were equidistant away from us, and one of them was moving away from us, but the other was just sitting there, and somehow or other its light was losing energy as it came towards us, you could tell the difference between the two, because one of them, the one that's moving away from us, not only is each photon that comes out would be stretched out over the distance during the time that it takes for it to generate its frequency of light, but the distance between each photon would also stretch out, and so you wouldn't receive quite as many photons per second from one that's moving away from you than one that's sitting still.
 
@@ -354,10 +354,8 @@ Yeah, Kierein, John Kierein. Right.
 [00:50:56] Art Bell:  
 Hello.
 
-Hello.
-
-[00:50:57] Caller 1:  
-All right.
+[00:50:56] Caller 1:  
+Yes. Hello. All right?
 
 [00:50:58] Art Bell:  
 Yes.
@@ -1951,7 +1949,13 @@ Yes, I suppose that could be achieved.
 Would you happen to know, with your technical background, what sort of substances would, in fact, shield shield electromagnetic energy?
 
 [02:29:13] Art Bell:  
-Well, it's not electromagnetic; it's just magnetic that you're talking about. Okay. Correct.
+Well, it's not electromagnetic; it's just magnetic that you're talking about.
+
+[02:29:18] Caller 30 (Andy):  
+Okay.
+
+[02:29:19] Art Bell:  
+Correct?
 
 [02:29:20] Caller 30 (Andy):  
 Fair. Yeah.

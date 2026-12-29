@@ -152,7 +152,13 @@ So, in other words, folks, the ones that we cannot play on the air for you here,
 Oh, most definitely. I've got hundreds of reversals on the website. There, it's in RealAudio format, and you can just click on the icons and listen to them. There's some great ones on Clinton using the classic four letter words.
 
 [00:19:02] Art Bell:  
-Oh really? Oh yeah. Bill Clinton using that kind of language. Well, you know,
+Oh really?
+
+[00:19:03] David John Oates:  
+Oh yeah.
+
+[00:19:03] Art Bell:  
+Bill Clinton using that kind of language. Well, you know,
 
 [00:19:07] David John Oates:  
 Horror of horrors,
@@ -2351,10 +2357,10 @@ Sure.
 I don't know if you've heard about the that movie that they have nowadays. They've let out on video or whatever. Mars Attacks.
 
 [02:43:52] Art Bell:  
-Yes, I do. Okay.
+Uh-huh, yes, I do.
 
-[02:43:54] Caller 7 (Randy):  
-Now I was kind of watching that, and I don't know if I remembered it correctly or not, but I think I heard you mention about the location that you are down in Nevada.
+[02:43:53] Caller 7 (Randy):  
+Okay. Now I was kind of watching that, and I don't know if I remembered it correctly or not, but I think I heard you mention about the location that you are down in Nevada.
 
 [02:44:05] Art Bell:  
 Yes, I'm in Pahrump, Nevada.
@@ -2395,7 +2401,13 @@ Dave, would you turn your radio off for us?
 Yes, hold on a second, please.
 
 [02:46:51] Art Bell:  
-Sure. All right, it's very important. You'll get very confused and so on trying to listen to.
+Sure.
+
+[02:46:52] Caller 8 (Dave):  
+Sorry about that.
+
+[02:46:52] Art Bell:  
+All right, it's very important. You'll get very confused and so will I trying to listen to it.
 
 [02:46:56] Caller 8 (Dave):  
 Okay, there we go. And I'm glad I got in before he went off for the night. And this lady was on there, and she said she'd been abducted like I think hundreds of times, and a beam of light took her out to a spaceship, and she was up there with kids and playing where they can move the around with their minds.

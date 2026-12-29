@@ -238,7 +238,13 @@ Exactly.
 I mean, we're seeing this young lady just moments before she died, and I think it's the creepiest thing I've ever seen. In some ways, I just it totally gave me the chills watching it.
 
 [00:29:44] Laura Lee Mistycah:  
-Well, it is creepy because your intuition tells you there's something more going on than just somebody getting in and out of an elevator, and that whole network of creepy crawly Cryptals that are doing this. I'm probably going to get some really bad backlash for saying as much as I have.
+Well, it is creepy because your intuition tells you there's something more going on than just somebody getting in and out of an elevator, and that
+
+[00:29:54] Art Bell:  
+Big time.
+
+[00:29:55] Laura Lee Mistycah:  
+whole network of creepy crawly Cryptals that are doing this. I'm probably going to get some really bad backlash for saying as much as I have.
 
 [00:30:07] Art Bell:  
 Don't worry about backlash. I'm used to it. My thin is my skin now is getting so thick.
@@ -476,7 +482,7 @@ I'm sorry, ladies. I'm really sorry that happened. There's no need for it.
 But you know what? We're on your show, and we're very, very happy. We're very happy.
 
 [00:48:04] Art Bell:  
-And I'm happy to have you. All right. So now, I guess let's finish up on this. You know, I'm just having such a hard time understanding this. Okay, a guy in the hotel was taken over, and then help me understand. He then somehow took her over. I mean, because she wasn't acting rationally at all. I mean, people are saying things like they think she was trying to get to the emergency phone box. Whatever. She wasn't acting rationally in that video moments before she was before her life ended. I guess. So that means either he influenced her, he sent something to her, he was in some way controlling her, or I'm making too much out of it. I don't know which, but
+And I'm happy to have you. All right. So now, I guess let's finish up on this. You know, I'm just having such a hard time understanding this. Okay, a guy in the hotel was taken over, and then help me understand. He then somehow took her over. I mean, because she wasn't acting rationally at all. I mean, people are saying things like they think she was trying to get to the emergency phone box. Whatever. She wasn't acting rationally in that video moments before she was before her life ended. I guess. So that means either he influenced her, he sent something to her, he was in some way controlling her, or I'm making too much out of it. I don't know which, but you tell me.
 
 [00:48:56] Ronnie Rennae Foster:  
 I don't think you're making too much out of it. But it wasn't the man himself; it was the entity, the puppet master, that took over through his eyes. It was almost was so weird because the vision I got was this regular guy who really was kind of a little creepy, anyway. But just still a human being was then taken over by this evil puppet master type crypto thing, and through his eyes, she I saw her in the vision. Look at his eyes, and there was almost like a mesmerization that went on. And she saw the evil, she saw the dark black evilness, and she freaked. But he had that control. The minute she looked in his eyes, he then was able to do his little puppet master thing, and those hands started wringing and swaying and doing.
@@ -1034,16 +1040,16 @@ Like us, because I was able to help her. I she felt she was unworthy because she
 You know, I've always sort of leaned toward the theory that we stand in judgment of ourselves, and I guess to some degree that's true, huh?
 
 [01:31:29] Ronnie Rennae Foster:  
-Oh boy, is it and that guilt and I believe that when we cross, we do what's called a life review. And those who know Dannion Brinkley's work, he talks extensively about life review, where you get to experience your life as though you were watching your best friend go through it. So you get to feel the direct results of your interaction with somebody. So if you hurt somebody really bad,
+Oh boy, is it and that guilt and I believe that when we cross, we do what's called a life review. And those who know Dannion Brinkley's work, he talks extensively about life review, where you get to experience your life as though you were watching your best friend go through it. So you get to feel the direct results of your interaction with somebody. So if you hurt somebody really bad, you get to feel what they-
 
 [01:31:52] Art Bell:  
 It's going to be a rough movie.
 
 [01:31:54] Ronnie Rennae Foster:  
-Yeah.
+Yeah. You get to feel what they, what they felt.
 
 [01:31:55] Art Bell:  
-It's going to be a real rough movie. I listen. I want to note here that, of course, Dannion has been a very close friend of mine for yeah a lot of years, and I know he does a lot of hospice work with veterans, particularly, and I know that you're working with him on those projects, and you are to be commended for that.
+Yeah. It's going to be a real rough movie. I listen. I want to note here that, of course, Dannion has been a very close friend of mine for yeah a lot of years, and I know he does a lot of hospice work with veterans, particularly, and I know that you're working with him on those projects, and you are to be commended for that.
 
 [01:32:17] Ronnie Rennae Foster:  
 Thank you. Because doing the hospice work and sitting at the bedside of somebody that's dying is one of the greatest gifts that I receive. Because I also know they're not going to become a ghost, since I'm loving them into that next world. I've had veterans die in my arms, and I've just loved them into that next place, and they die in ecstasy with a smile on their face.
@@ -2416,7 +2422,7 @@ Mega Roswells. Concerning the EVPs,
 Yes.
 
 [03:03:17] Caller 16 (Don):  
-What? Y'all were just saying about the ghosts, you know, not necessarily being good or bad, you know, but maybe they're
+What, what, what y'all were just saying about the ghosts, you know, not necessarily being good or bad, you know, but maybe they're trying to-
 
 [03:03:24] Art Bell:  
 No, no, no, no, no, no. Don't get it mixed up. They said there are no good ghosts.

@@ -1450,7 +1450,19 @@ Yes. Well, so there were feral humans in that area. You were warned. Jeffrey?
 You know, I thought I coined the term, but it turns out they were using it in 1965. I had no idea.
 
 [01:39:49] Caller 11:  
-Yep, my jaw about dropped when you started talking about this tonight because I was warned when I was a teenager. Lord, I'm as old as you are now. My lord, it's scary. Especially this. Another thing, I'm a handloader, and so I pay a lot of attention to different manufacturers of ammunition. And I believe it's Hornady manufactures a whole line of what they call zombie ammunition. It's even got funny looking faces on the boxes, dressed in that Kawasaki green and everything.
+Yep, my jaw about dropped when you started talking about this tonight because I was warned when I was a teenager. Art, I'm as old as you are now.
+
+[01:39:57] Art Bell:  
+Mm-hmm.
+
+[01:39:58] Caller 11:  
+My lord.
+
+[01:40:00] Art Bell:  
+Wow.
+
+[01:40:00] Caller 11:  
+It's scary. Especially this. Another thing, I'm a handloader, and so I pay a lot of attention to different manufacturers of ammunition. And I believe it's Hornady manufactures a whole line of what they call zombie ammunition. It's even got funny looking faces on the boxes, dressed in that Kawasaki green and everything.
 
 [01:40:21] Art Bell:  
 All of that's just a marketing thing, right?
@@ -2047,7 +2059,7 @@ Correct. I got it in an email at the time, but it was all over the internet. It 
 That's what I was going to ask.
 
 [02:00:56] Caller 17 (William):  
-If you could prepare for zombies, then you'd be prepared for anything, whether it be flood, hurricane, you know.
+If you could prepare for zombies, then you'd be prepared for anything, whether it be flood, hurricane, you know, any kind of thing.
 
 [02:01:03] Art Bell:  
 Ah. So the CDC was just joking.
@@ -2310,7 +2322,13 @@ Just real quick. This is James from Columbus.
 Yes.
 
 [02:15:23] Caller 22 (James):  
-Just wanting to bring it sort of back to reality. There is a documented, very well documented case of a feral human, and the gentleman I can't. His name eludes me. He was a Japanese soldier, and he lived in the Philippines.
+Just wanting to bring it sort of back to reality. There is a documented, very well documented case of a feral human, and the gentleman I can't. His name eludes me. He was a Japanese soldier, and-
+
+[02:15:37] Art Bell:  
+Oh, yes.
+
+[02:15:37] Caller 22 (James):  
+He lived in the Philippines.
 
 [02:15:39] Art Bell:  
 Yes. Yes.
@@ -2433,7 +2451,13 @@ You too. And to our phones in Oregon, I think you're on the air. Hello. Hello. G
 Remember reading something about that? Are you there?
 
 [02:20:11] Art Bell:  
-I'm. I'm there. I'm here now. Yes. You just suddenly showed up.
+I'm. I'm there. I'm here now. Yes. You just -
+
+[02:20:13] Caller 24:  
+Okay.
+
+[02:20:13] Art Bell:  
+Suddenly showed up.
 
 [02:20:14] Caller 24:  
 Yeah. I was. I was going to say thanks for taking my call, but I remember reading something. I don't remember if it was on the internet or when they did the autopsy on the guy that ate the guy's face. That they didn't find any of the guy's face in his stomach. There was something weird like that. I think I recall reading something like that. Do you remember anything like that?

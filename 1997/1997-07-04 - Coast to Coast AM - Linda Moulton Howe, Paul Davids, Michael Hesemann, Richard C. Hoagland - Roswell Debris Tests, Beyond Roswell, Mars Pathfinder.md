@@ -1379,10 +1379,10 @@ Ah, but that's because you're cooperating. Suppose you weren't cooperating. We t
 But it could all be fake.
 
 [02:20:29] Richard C. Hoagland:  
-It could be a slide.
+It could be a slide. All right?
 
-[02:20:31] Art Bell:  
-All right. Yes.
+[02:20:32] Art Bell:  
+Yes.
 
 [02:20:32] Richard C. Hoagland:  
 Could be a holographic projection with a camera taking a picture. God damn it. It could be not in Peru. It could be anywhere on the planet or off the planet. My point is this, and please, folks, listen carefully. Almost part of this to me is an exercise in process because I want people to really think about how we view and decide on reality anymore. You are looking at what people are claiming is from another planet. You are now at a level of technology where Capricorn One. Remember the great fake movie with of course Elliott Gould and O.J. Simpson, all those folks.
@@ -1955,13 +1955,19 @@ No, that's really not true. We can explain that, Richard. Can you explain that w
 Yeah, it has to do with these numbers are assigned to payloads long before flight time, and they would switch and mix and match, and so the numbers have gotten totally out of sync.
 
 [02:45:45] Caller 8:  
-Yeah, well, this is a replay of the 83 mission. That's right.
+Yeah, well, this is a replay of the 83 mission that came down early.
 
 [02:45:48] Richard C. Hoagland:  
-That's right.
+That's right. That's right.
 
 [02:45:49] Caller 8:  
-So it's that payload, with the so-called fire starter payload. Yes. Yeah. So that's what they're doing right now. So they just gave it a number out of the order ahead of the shuttle program.
+So it's that payload.
+
+[02:45:51] Richard C. Hoagland:  
+With the so-called fire starter payload, yes.
+
+[02:45:53] Caller 8:  
+Yeah. So that's what they're doing right now. So they just gave it a number out of the order ahead of the shuttle program.
 
 [02:46:02] Art Bell:  
 Yeah, it's a make-up mission.

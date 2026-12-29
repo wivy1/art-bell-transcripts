@@ -641,13 +641,25 @@ Yeah, how long ago did we see that other thing? So long ago?
 It would be almost four years ago.
 
 [00:41:03] Art Bell:  
-Almost four years. So there you go. I'm going to soon be 52 years old, and this is the second object I've seen in my whole life. And I won't make you say your age, but I think it's only the second one you've seen.
+Almost four years. So there you go. I'm going to soon be 52 years old, and this is the second object I've seen in my whole life. And I won't make you say your age, but I think it's only the second one you've seen, isn't it?
 
 [00:41:17] Ramona Bell:  
 Yeah, same here.
 
 [00:41:18] Art Bell:  
-All right, well, there you are, folks. No question about it. We really saw a beaut today, Memorial Day. So I suspect a lot of the rest of you saw it as well, and we would like confirmation. Thanks, hon. All right, that's it, folks. We're going to break, and then I've got something coming up for you after the top of the hour. Weird times at the old homestead.
+All right, well, there you are, folks. No question about it. We really saw a beaut today,
+
+[00:41:24] Ramona Bell:  
+Mm-hmm.
+
+[00:41:24] Art Bell:  
+Memorial Day. So I suspect a lot of the rest of you saw it as well, and we would like confirmation. Thanks, hon.
+
+[00:41:30] Ramona Bell:  
+Thanks, babe.
+
+[00:41:31] Art Bell:  
+All right, that's it, folks. We're going to break, and then I've got something coming up for you after the top of the hour. Weird times at the old homestead.
 
 [00:43:12] Art Bell:  
 Good morning to those of you who are just joining us. We spent the past hour with my wife describing a sighting that we had of a UFO, a very serious UFO, earlier today at about 11:40 in the morning. Now, I just wanted to respond to several of the faxes that came in, which said, "Where the hell was your camera?" And actually, it's interesting because I just now began reflecting on that. At the time, I thought there was no point because I've got a good 35-millimeter camera, but it doesn't. It does not have enough zoom to it to have been meaningful to have, you know, captured anything except a light. Now through the binoculars, it was clearly saucer shaped, cylindrical, and glowing and very bright. And now that I reflect on it, if I'd thought about it at the time, I do have an 8-millimeter video camera, which will zoom like 30 or 60 times, and I should have thought of that. I didn't at the time. I mean, it was the whole event took about four minutes, and so what do I say? I should have thought of the video camera. I didn't. I stood transfixed with my wife as we watched this. In a moment, we're going to move on to other things.
@@ -1328,7 +1340,7 @@ Yes, sir.
 I must say that this, in a way, sounds familiar. If you remember when I gave my interview about somebody sticking a transmitter out in that field where my friend Ace and I had that encounter.
 
 [01:19:54] Art Bell:  
-I don't specifically remember that.
+I don't specifically remember that, no.
 
 [01:19:56] Caller 17 (Dan):  
 I know it's been a while ago. Well, it turns out that it was a religious station that had done this.

@@ -1966,7 +1966,7 @@ Ah.
 And I can see how intractable pain would prevent you, in any conscious or even semi-conscious state, from achieving the kind of altered state one would require to travel astrally.
 
 [02:18:55] Albert Taylor:  
-Right. Right.
+Right. Right. It- it'll keep you rooted.
 
 [02:18:56] Art Bell:  
 So what- that's a good question. Yeah. So, what do you say to those people?

@@ -1045,7 +1045,7 @@ Right.
 Yep.
 
 [01:21:05] Art Bell:  
-All right. Thank you. I don't know if he has one or not. Maybe. Either way, I think if I was William Shatner and I was going bald, all this hypothetical, I would probably shave the rest of it off. And I think that would probably be pretty cool. Some people appear very well with no hair at all, bald. You know, it gives them a very special kind of character. So you might go for that. West of the Rockies, you're on the air. Hello.
+All right. Thank you. I don't know if he has one or not. Toupee, huh? Maybe. Either way, I think if I was William Shatner and I was going bald, all this hypothetical, I would probably shave the rest of it off. And I think that would probably be pretty cool. Some people appear very well with no hair at all, bald. You know, it gives them a very special kind of character. So you might go for that. West of the Rockies, you're on the air. Hello.
 
 [01:21:44] Caller 9:  
 Hi, Art. How you doing?
@@ -3118,7 +3118,7 @@ I see.
 It's certainly you can depend on one thing. It sure as hell wasn't orchestrated by me or anybody for me or any of that baloney that people sometimes think. If it was a hoax,
 
 [02:35:50] Caller 35:  
-However, you tell them not to do it.
+I remember you telling them not to do it.
 
 [02:35:51] Art Bell:  
 Yeah. Oh yeah. Absolutely.

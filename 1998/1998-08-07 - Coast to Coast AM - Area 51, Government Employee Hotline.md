@@ -655,7 +655,31 @@ How they get put together?
 Yeah, composite materials that don't reflect radar signals, or if they do, they reflect them away from the point of origin.
 
 [00:26:49] Caller 5:  
-Correct. Sure. I know something about that. On the B-2, when they put the wings to the fuselage, they have these gaps between the composite. There's regular airspace which they have to fill to get the radar signature out. Right. If it's infiltrated. Well, they were making these titanium shims to put in there, and we thought that the shims were just regular, normal grade titanium. And after we did some our own little testing on the bits and pieces that you know were laying around. Yes. We found out that it was a aluminum titanium composite. Really. Yeah. Which really, to this day, I don't think even exists.
+Correct.
+
+[00:26:49] Art Bell:  
+Sure. I know something about that.
+
+[00:26:50] Caller 5:  
+Well, on the B-2, when they put the wings to the fuselage, they have these gaps between the composite. There's regular airspace which they have to fill to get the radar signature out.
+
+[00:27:02] Art Bell:  
+Right.
+
+[00:27:02] Caller 5:  
+If it's infiltrated. Well, they were making these titanium shims to put in there, and we thought that the shims were just regular, normal grade titanium. And after we did some our own little testing on the bits and pieces that you know were laying around.
+
+[00:27:22] Art Bell:  
+Yes.
+
+[00:27:22] Caller 5:  
+We found out that it was a aluminum titanium composite.
+
+[00:27:26] Art Bell:  
+Really?
+
+[00:27:27] Caller 5:  
+Yeah. Which really, to this day, I don't think even exists.
 
 [00:27:31] Art Bell:  
 Aluminum titanium.

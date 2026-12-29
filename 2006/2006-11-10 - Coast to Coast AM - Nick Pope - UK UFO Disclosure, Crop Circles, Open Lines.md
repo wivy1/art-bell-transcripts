@@ -311,7 +311,13 @@ Yeah. Let me try this on you. The ideas do have power. I mean, ideas on their ve
 Well, I mean, I guess I was hoping you'd find it interesting. I mean, I regardless, I am going to the moment I publish, if you will. I mean, however, I get it out there, however I end up communicating it. The moment I publish this new entire theory on a whole new economic system, I mean, I am going undoubtedly to be well known around the world. And it was, mean, it seemed like a perfect opportunity. Well, tomorrow I have some other plans. I'm planning on announcing what I'm going to call the world's cure for cancer.
 
 [00:51:54] Art Bell:  
-The world's cure for cancer? That's tomorrow? I missed it by one day.
+The world's cure for cancer? That's tomorrow?
+
+[00:51:56] Caller 4 (Maitreya):  
+Yes.
+
+[00:51:56] Art Bell:  
+I missed it by one day.
 
 [00:51:59] Caller 4 (Maitreya):  
 Well, I mean, so you know, I'm hoping
@@ -445,7 +451,13 @@ From what I understand, the answer to that is no, because it would be handled on
 Okay. The article goes on to suggest that though you were not a believer, after investigation, after investigation, after investigation, you became convinced. Is that accurate?
 
 [01:07:10] Nick Pope:  
-That's accurate. Yes, I think it was cases such as the Bentwaters incident from December 1980, and of course I've seen the Ministry of Defence case file on that encounter, and indeed I reopened the investigation afterwards and checked the radiation readings that had been taken from the landing site, and again the Defence Intelligence Staff confirmed to me that the radiation readings taken right from the point where the craft came down were significantly higher than background levels by a factor of about 10. But there were a number of cases like that. I had a case again that occurred on my watch, where again a UFO flew over two of our air force bases, and this was you probably you and your listeners won't be surprised at the description because it's one we've all heard time and time again. It's this vast triangular-shaped craft with lights in each corner and a dimmer light in the middle on the underside of this thing. It's the same UFO that the Belgians encountered in 1989 and 1990 when they scrambled F-16s to try and intercept it.
+That's accurate. Yes, I think it was cases such as the Bentwaters incident from December 1980, and of course I've seen the Ministry of Defence case file on that encounter, and indeed I reopened the investigation afterwards and checked the radiation readings that had been taken from the landing site, and again the Defence Intelligence Staff confirmed to me that the radiation readings taken right from the point where the craft came down were significantly higher than background levels by a factor of about 10.
+
+[01:07:45] Art Bell:  
+Right.
+
+[01:07:46] Nick Pope:  
+But there were a number of cases like that. I had a case again that occurred on my watch, where again a UFO flew over two of our air force bases, and this was you probably you and your listeners won't be surprised at the description because it's one we've all heard time and time again. It's this vast triangular-shaped craft with lights in each corner and a dimmer light in the middle on the underside of this thing. It's the same UFO that the Belgians encountered in 1989 and 1990 when they scrambled F-16s to try and intercept it.
 
 [01:08:27] Art Bell:  
 It's also the very same one that I saw no more than about 150 feet above my head, Nick, pass soundlessly over my head, and it was the event of my lifetime. However, I'm not convinced, and I wonder how you feel about this. I certainly cannot say it was extraterrestrial. It could have been a U.S. craft of some sort, although I have no idea what it looked very metallic to me, very gigantic. As a matter of fact, Nick, and not at all like anything that we're even close to from any technology that I could even sort of, you know, project from what we now have and imagine that we might have. It just it almost had to be extraterrestrial because of the way it acted.

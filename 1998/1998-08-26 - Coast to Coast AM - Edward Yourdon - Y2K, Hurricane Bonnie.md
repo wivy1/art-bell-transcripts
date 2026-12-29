@@ -428,10 +428,10 @@ That's right.
 If everybody tries to take out even a month's worth of cash, we run out.
 
 [00:52:17] Art Bell:  
-Yeah, I know. And I want to. We all have to be very careful here because I don't want to add. I really don't want to add to the possibility of you panic and bank runs and do what Y2K wouldn't do by causing a panic.
+Yeah, I know. And I want to. We all have to be very careful here because I don't want to add. I really don't want to add to the possibility of you panic and bank runs and do what Y2K wouldn't do by causing a panic. So.
 
 [00:52:38] Edward Yourdon:  
-So. Well, I would argue though that if that was going to happen, it would have happened already. If you take a look, very sober articles and speeches and statements from everybody from Clinton and the British Prime Minister to Alan Greenspan to articles in Business Week and the New York Times. I mean, if people looked at all of that and were in the mood to take it seriously and panic, they would have done so already.
+Well, I would argue though that if that was going to happen, it would have happened already. If you take a look, very sober articles and speeches and statements from everybody from Clinton and the British Prime Minister to Alan Greenspan to articles in Business Week and the New York Times. I mean, if people looked at all of that and were in the mood to take it seriously and panic, they would have done so already.
 
 [00:53:00] Art Bell:  
 Well, I'm going to argue with you there. Look, I can have the most important guest in the world coming on, and I can promo that tonight. You know, next week, so-and-so is going to be on. Should be tremendously exciting, but because it's next week, people just go okay, and you know they get very excited the day before the appearance of some magnificent guest. But a week beforehand, hell, they don't even think about it.
@@ -1031,10 +1031,16 @@ Yep, that's right. That's they're going to protect themselves first. There are a
 They're already doing that. Then all right, let's try the phones. East of the Rockies, you're on the air with Art Bell and Ed Yourdon. Good morning. Where are you?
 
 [01:48:00] Caller 1 (Rolando):  
-Good morning. I'm Rolando. I'm calling from New York, New York City.
+Good morning. I'm Rolando. I'm calling from New York.
 
 [01:48:03] Art Bell:  
-Yes, sir. Okay, that's Ed's old home.
+New York City?
+
+[01:48:04] Caller 1 (Rolando):  
+Yes, sir.
+
+[01:48:05] Art Bell:  
+Okay, that's Ed's old home.
 
 [01:48:07] Caller 1 (Rolando):  
 Yep. And I would like to share something with you that appears in the Daily News about five days ago.

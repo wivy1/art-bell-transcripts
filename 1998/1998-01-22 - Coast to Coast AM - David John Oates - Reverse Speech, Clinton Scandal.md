@@ -296,7 +296,13 @@ And where he says all is about the proposal here, and President Clinton are maki
 There is some anger there.
 
 [00:18:09] David John Oates:  
-There's obviously some deep resentments. I mean, it speaks for itself. And some of his reversals that I'm about to play leave a lot to be desired, quite frankly. All right. Okay. Now, if anyone wants to go and hear these, incidentally, they are all up on my website, and you can go to my site at `www.reversespeech.com`. That's `www.reversespeech.com`. There's a link, I believe, from the front page of your site. Now there is.
+There's obviously some deep resentments. I mean, it speaks for itself. And some of his reversals that I'm about to play leave a lot to be desired, quite frankly.
+
+[00:18:22] Art Bell:  
+All right.
+
+[00:18:23] David John Oates:  
+Okay. Now, if anyone wants to go and hear these, incidentally, they are all up on my website, and you can go to my site at `www.reversespeech.com`. That's `www.reversespeech.com`. There's a link, I believe, from the front page of your site. Now there is.
 
 [00:18:41] Art Bell:  
 Yes.

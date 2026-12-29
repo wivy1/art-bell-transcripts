@@ -875,7 +875,19 @@ Yeah.
 And now they want to hammer him?
 
 [01:02:44] Art Bell:  
-No, it's a good point. It's a good point. Well, there is a certain revenge factor here. You may recall the last speaker of the House who had to leave. Holy. You may recall Newt Gingrich had quite a bit to do with that, and I think there is a big revenge factor here. However, it's worth bearing in mind that the ethics committee investigating voted unanimously to expand the investigation. That means all the Republicans on it as well. So maybe there is something here.
+No, it's a good point. It's a good point. Well, there is a certain revenge factor here. You may recall the last speaker of the House who had to leave.
+
+[01:02:56] Caller 3 (John):  
+Foley?
+
+[01:02:57] Art Bell:  
+You may recall Newt Gingrich had quite a bit to do with that.
+
+[01:03:04] Caller 3 (John):  
+Uh-huh.
+
+[01:03:05] Art Bell:  
+And I think there is a big revenge factor here. However, it's worth bearing in mind that the ethics committee investigating voted unanimously to expand the investigation. That means all the Republicans on it as well. So maybe there is something here.
 
 [01:03:27] Caller 3 (John):  
 Okay, well, thanks, Art. I just want to let you know that I'm John calling from Milwaukee. On what station is this?

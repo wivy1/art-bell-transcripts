@@ -1826,13 +1826,13 @@ Right, with a military contingent. Now we have eyewitness testimony again that s
 Something approximating a casket. So at this point,
 
 [02:19:06] Roger Leir:  
-At this point, all indications are is that he is
+At this point, all indications are is that he is dead.
 
-[02:19:11] Art Bell:  
+[02:19:12] Art Bell:  
 Dead.
 
-[02:19:12] Roger Leir:  
-Dead. Now again, there was some nursing testimony from Humanitas Hospital that for whatever the reason they administered high dosages of oxygen to this patient in an attempt to resuscitate it, and either the oxygen killed it, or it died from God knows what other causes.
+[02:19:13] Roger Leir:  
+Now again, there was some nursing testimony from Humanitas Hospital that said that for whatever the reason they administered high dosages of oxygen to this patient in an attempt to resuscitate it, and either the oxygen killed it, or it died from God knows what other causes.
 
 [02:19:33] Art Bell:  
 Well, if the attempt was to resuscitate it, the presumption would be it was already in distress at the point they tried the oxygen trick, huh?
@@ -1961,7 +1961,7 @@ You do not frequently get an opportunity to ask somebody who knows this much abo
 Well, I've been discussing this case with some possible television outlets, producers that have some interest, but you just like you mentioned the Phoenix Lights, that's an ongoing thing. It's not over. I'm here at the Bay Area UFO conference, and two physicians are here, Lynne Kitei and her husband, who live in Phoenix, and actually filmed the Phoenix Lights and the surrounding incidents for months.
 
 [02:34:53] Art Bell:  
-I know,
+Oh, I know. I know.
 
 [02:34:54] Roger Leir:  
 And it's still going on.

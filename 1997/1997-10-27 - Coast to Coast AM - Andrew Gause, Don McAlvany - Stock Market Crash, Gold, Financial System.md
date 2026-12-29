@@ -790,11 +790,20 @@ Thank you.
 [01:14:33] Caller 7:  
 And we want to welcome you back. You certainly are the master of talk radio from word the mainstream. You certainly are the best.
 
+[01:14:38] Art Bell:  
+Thank you.
+
 [01:14:38] Andrew Gause:  
-Indeed. Hear, hear.
+Indeed. Say, hear, hear.
+
+[01:14:39] Caller 7:  
+Yeah.
+
+[01:14:40] Art Bell:  
+Thank you.
 
 [01:14:40] Caller 7:  
-Thank you. Right. Okay. In any case, you know, it's outstanding to listen to all the comments on the part of the callers here. I was looking for opportunity, and, Art, you're one of the people who got me into the commodities market.
+Right. Okay. In any case, you know, it's outstanding to listen to all the comments on the part of the callers here. I was looking for opportunity, and, Art, you're one of the people who got me into the commodities market.
 
 [01:14:52] Art Bell:  
 Ah.

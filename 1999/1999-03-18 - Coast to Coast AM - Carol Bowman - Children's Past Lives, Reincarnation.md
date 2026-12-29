@@ -2567,7 +2567,13 @@ All right, thank you.
 Wildcard line, you're on the air. Hi. Hello.
 
 [03:25:39] Caller 26 (Ben):  
-Yeah, let me shut the radio off. Good. Okay, here we go.
+Yeah, let me shut the radio off.
+
+[03:25:41] Art Bell:  
+Good.
+
+[03:25:41] Caller 26 (Ben):  
+Okay, here we go.
 
 [03:25:42] Art Bell:  
 Good for you.

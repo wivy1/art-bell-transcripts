@@ -605,13 +605,13 @@ Well, that's something that I had to come to terms with over the past couple yea
 All right, at base X, wherever you were, you began communication not with other military people apparently, but with aliens. Is that accurate?
 
 [00:50:13] Dan Sherman:  
-You mean the intuitive part of it?
+You mean the intuitive communications part of it?
 
 [00:50:15] Art Bell:  
-Yes, sir. Yeah, that was.
+Yes, sir.
 
-[00:50:17] Dan Sherman:  
-I've only intuitively communicated with well, other than the computer, which I have absolutely no idea how that happened. But yes, only. Actually, I've had two alien contacts. One at my first base, and one at the second base.
+[00:50:16] Dan Sherman:  
+Yeah, that was- I've only intuitively communicated with well, other than the computer, which I have absolutely no idea how that happened. But yes, only. Actually, I've had two alien contacts. One at my first base, and one at the second base.
 
 [00:50:32] Art Bell:  
 Did you have anybody? Did you have a handler? Did you have a-
@@ -821,16 +821,28 @@ So anyway, these communications were really, really disturbing for me. You know,
 Did you ever get any feedback from the people that you sent this information to by computer?
 
 [01:06:24] Dan Sherman:  
-Not during my, not when I was well. I would receive a couple of emails from my commander every once in a while, but it really had nothing to do with the actual communications. You know, my reporting of the right intuitive communications, right? And that's what you mean, right?
+Not during my, not when I was well. I would receive a couple of emails from my commander every once in a while, but it really had nothing to do with the actual communications. You know, my reporting of the-
+
+[01:06:38] Art Bell:  
+Right.
+
+[01:06:38] Dan Sherman:  
+Intuitive communications.
+
+[01:06:39] Art Bell:  
+Right.
+
+[01:06:40] Dan Sherman:  
+And that's what you mean, right?
 
 [01:06:42] Art Bell:  
 That is what I mean. Yes.
 
 [01:06:43] Dan Sherman:  
-No, I never received any from it?
+No, I never received any feedback from it. I was going to say something.
 
 [01:06:50] Art Bell:  
-I was going to say something. Was your military career otherwise undisturbed when you left the military? You left as an
+Was your military career otherwise undisturbed when you left the military? You left as an
 
 [01:07:00] Dan Sherman:  
 E one. E seven. E seven.
@@ -2071,8 +2083,8 @@ Hi, Art. This is Matt in Eau Claire, Wisconsin.
 [02:44:30] Art Bell:  
 Eau Claire, Wisconsin. Yes, sir.
 
-[02:44:32] Caller 13 (Matt):  
-Okay. First of all, I do agree with you that the believability has just gone on as Dan has talked, and I think a lot of that just has to do with you can tell by the way somebody talks. You just you listen to them, and you can feel whether or not they're making this up to say go. The other thing is, I got a question for him. Is I know I understand, as I understand it, this is a government run operation that he was involved in at the time, or military? I mean.
+[02:44:31] Caller 13 (Matt):  
+Yes. Okay. First of all, I do agree with you that the believability has just gone on as Dan has talked, and I think a lot of that just has to do with you can tell by the way somebody talks. You just you listen to them, and you can feel whether or not they're making this up to say go. The other thing is, I got a question for him. Is I know I understand, as I understand it, this is a government run operation that he was involved in at the time, or military? I mean.
 
 [02:44:56] Art Bell:  
 Yes, correct.
@@ -2417,10 +2429,16 @@ Oh yes. Vividly,
 I believe the gentleman's last words were, "They aren't what they say they are."
 
 [03:04:49] Art Bell:  
-Something like that. Yes. Matter of fact.
+Something like that. Yes.
+
+[03:04:50] Caller 22:  
+Matter of fact.
+
+[03:04:51] Art Bell:  
+Right.
 
 [03:04:51] Caller 22:  
-Right. I was kind of curious if Dan had heard that and what he thought of that.
+I was kind of curious if Dan had heard that and what he thought of that.
 
 [03:04:57] Art Bell:  
 Oh. Yeah. In other words, that they are lying. And you alluded to the fact, Dan, earlier that you weren't at all sure that what you were getting was the truth.
@@ -2447,7 +2465,13 @@ Yeah, coincidental. Yeah, at least coincidental. What can take a satellite off t
 Yeah, probably not.
 
 [03:05:58] Art Bell:  
-East of the Rockies, you're on the air with Dan Sherman. Hello. Hello. Yes, sir.
+East of the Rockies, you're on the air with Dan Sherman. Hello.
+
+[03:06:01] Caller 23 (Jim):  
+Hello.
+
+[03:06:02] Art Bell:  
+Yes, sir.
 
 [03:06:03] Caller 23 (Jim):  
 Oh, this is Jim.

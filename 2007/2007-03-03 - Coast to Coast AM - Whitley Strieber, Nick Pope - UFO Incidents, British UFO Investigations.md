@@ -485,7 +485,7 @@ Nick, I've interviewed most of the known remote viewers. I'm impressed. I believ
 Well, that's absolutely spot on. I mean, you know, there's no such thing as a capability that's not used. If, as you say, if it works, it'll be used. I can't say too much about this, but again, if people go and look at this document in the Freedom of Information section of the Ministry of Defence website, `mod.uk`, you'll see, particularly if you read first the covering letter that certain parts of this report have been withheld, and it makes it very clear. It's interesting. Some of the exemptions relate to what it refers to our working relationship with another nation, and this so-called Section 27 international relations part, and it's perfectly clear that contact, as you would have expected, was made with certain other countries, and you know again one can speculate as to what those countries were.
 
 [01:11:42] Art Bell:  
-Nick, it sounds an awful lot like you know more than you're willing or able to say.
+Nick, it sounds an awful lot like you know more than you're willing or able to say about this.
 
 [01:11:49] Nick Pope:  
 Well, inevitably, having worked for the government for 21 years, I even if I didn't know for sure what's underneath these blacked-out sections, I know the game well enough because I played it to make a pretty good assessment. But it wouldn't be proper of me, and indeed, it would be illegal for me to do that. And I'm not a whistleblower, despite you know I may be a maverick, but I'm not a whistleblower.

@@ -1925,7 +1925,7 @@ And this person recently lost a friend. All right. And this person would want to
 You copy that, ma'am?
 
 [02:23:01] Caller 11 (Lori):  
-Well, so when you're directing the person, you're you know, I would be doing the same thing with myself, directing it towards you know what I would need instead of that. When you're talking to a person, don't you direct them towards what they're moving for?
+Well, so when you're directing the person, you're you know, I would be doing the same thing with myself, directing it towards you know what I would need instead of that. When you were talking to a person, don't you direct them towards what they're moving for?
 
 [02:23:18] Allan L. Botkin:  
 Yes, but if they do have other things, other major psychological events in their life, I need to know that, and sometimes I have to address those first. Even professional people who induce ADCs on themselves end up doing a much poorer job with themselves than they do with their own clients. And because you get so emotionally caught up in the experience, it's really kind of hard to guide yourself properly.

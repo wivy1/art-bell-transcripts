@@ -1723,13 +1723,25 @@ Well, the earliest evidence that I know about comes from a cave site called Blom
 Okay.
 
 [01:42:39] Hank Wesselman:  
-We know that the earliest evidence for Homo sapiens, the species to which we belong, Right. Appears in sub-Saharan Africa about 130,000 years ago. But although we were anatomically modern, like we are today, we were behaviorally more like the Neanderthal people, who lived between 300,000 and roughly 30,000 years ago.
+We know that the earliest evidence for Homo sapiens, the species to which we belong-
+
+[01:42:45] Art Bell:  
+Right.
+
+[01:42:45] Hank Wesselman:  
+Appears in sub-Saharan Africa about 130,000 years ago. But although we were anatomically modern, like we are today, we were behaviorally more like the Neanderthal people, who lived between 300,000 and roughly 30,000 years ago.
 
 [01:43:02] Art Bell:  
 And by the way, what happened to them?
 
 [01:43:04] Hank Wesselman:  
-Well, they disappear from the scene about 30,000 years ago. Right. And probably they were replaced by migrating anatomically modern Homo sapiens people coming into southwestern Asia and Europe.
+Well, they disappear from the scene about 30,000 years ago.
+
+[01:43:08] Art Bell:  
+Right.
+
+[01:43:08] Hank Wesselman:  
+And probably they were replaced by migrating anatomically modern Homo sapiens people coming into southwestern Asia and Europe.
 
 [01:43:18] Art Bell:  
 But why didn't they just keep on propagating?

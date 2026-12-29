@@ -127,16 +127,28 @@ No, we the only people we could take the money from would be the Fish and Wildli
 Okay, this is for the avian care facility there.
 
 [00:07:44] Ken Goddard:  
-Yeah, that that's a completely separate entity. Ah, is it Dr. Ralph Wehinger? Okay, is
+Yeah, that that's a completely separate entity.
+
+[00:07:48] Art Bell:  
+Ah, is, is-
+
+[00:07:48] Ken Goddard:  
+Dr. Ralph Wehinger.
 
 [00:07:49] Art Bell:  
-It okay for them to send donations there?
+Is- okay, is it okay for them to send donations there?
 
 [00:07:51] Ken Goddard:  
-Oh, sure, it is. Okay, well, I mean, we can't get the money, but I mean,
+Oh, sure.
 
-[00:07:56] Art Bell:  
-They're welcome to donate to that entity. All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's 1-800-460-7849. Again, 1-800-460-7849. That's separate entity, and it cares for birds, right?
+[00:07:52] Art Bell:  
+It is. Okay.
+
+[00:07:52] Ken Goddard:  
+Well, I mean, we can't get the money, but I mean, they, they're welcome to donate to that entity.
+
+[00:07:59] Art Bell:  
+All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's 1-800-460-7849. Again, 1-800-460-7849. That's separate entity, and it cares for birds, right?
 
 [00:08:20] Ken Goddard:  
 Yep.

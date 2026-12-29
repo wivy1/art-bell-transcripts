@@ -530,7 +530,13 @@ Well, no. So that's that. In time travel, you're talking about bending of the sp
 I wouldn't be adverse to that at all. The bending of the space.
 
 [00:54:40] Anthony Rizzi:  
-The bending of the space. So what happens in the time travel, is the equations incorporate time into the equations for the first time. Sort of in Newtonian physics, time was kind of a side thing, and Newton says time just flows uniformly. He just really doesn't worry about it. But Einstein, for the first time, brings time into it because we know everything that happens happens in time, and so this what happens is in mathematically is that two- it's like a line that gets bent into a circle. So you take two ends of a line and you connect them up and you make a circle. And what that can do is if you take time as just simply being a line, is that now you have the beginning of time hooked up to the end of time.
+The bending of the space. So what happens in the time travel, is the equations incorporate time into the equations for the first time. Sort of in Newtonian physics, time was kind of a side thing, and Newton says time just flows uniformly. He just really doesn't worry about it. But Einstein, for the first time, brings time into it because we know everything that happens happens in time, and so this what happens is in mathematically is that two- it's like a line that gets bent into a circle. So you take two ends of a line and you connect them up and you make a circle.
+
+[00:55:17] Art Bell:  
+Mm-hmm.
+
+[00:55:18] Anthony Rizzi:  
+And what that can do is if you take time as just simply being a line, is that now you have the beginning of time hooked up to the end of time.
 
 [00:55:27] Art Bell:  
 That's right, a circle.
@@ -1751,7 +1757,13 @@ Hello, Art. Professor Rizzi.
 Yes.
 
 [02:23:29] Caller 13:  
-I have a little time travel scenario I'd like to run by you. If-
+I have a little time travel scenario I'd like to run by
+
+[02:23:32] Anthony Rizzi:  
+Okay.
+
+[02:23:33] Caller 13:  
+you. If-
 
 [02:23:34] Art Bell:  
 Go ahead.

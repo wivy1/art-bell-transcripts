@@ -1013,7 +1013,7 @@ There is none. Look, it's energy is a big industrial commodity. It has to meet t
 Okay.
 
 [01:32:48] Charles Till:  
-So there is some, and there is some ability to substitute back and forth across those lines. But if you're going to really make any kind of a an impact on oil and gas. You have to install huge amounts of electrical capacity. Electricity will substitute for almost anything, and so that's the way to go. But aren't alternatives. You know, wind, small amount, solar, small amount.
+So there is some, and there is some ability to substitute back and forth across those lines. But if you're going to really make any kind of a an impact on oil and gas. You have to install huge amounts of electrical capacity. Electricity will substitute for almost anything, and so that's the way to go. But there aren't alternatives. You know, wind, small amount, solar, small amount.
 
 [01:33:27] Art Bell:  
 Would you continue to maintain small amount even if there was a gigantic effort made and giant wind farms were placed and solar farms here in the Southwest, where all of those commodities are readily available, is still only a dent?
@@ -1985,7 +1985,7 @@ Oh yes, absolutely, sure.
 Ostensibly good purpose, but again, rockets occasionally blow up, and the story they always give us is that it would be safe, and that the nuclear power plant would fall safely back to ground, and they would find it, and that would be that. Do you think that's?
 
 [02:43:01] Charles Till:  
-Well, these are not today. These are not reactors. What they are is using isotopic plutonium as a heat source,
+Well, these are not today. These are not reactors. What they are is using an isotope of plutonium as a heat source,
 
 [02:43:10] Art Bell:  
 Fuel cell sort of.

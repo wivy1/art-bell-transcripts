@@ -89,7 +89,13 @@ Externalization of thought. As in my thought.
 As of anybody's thoughts. That's you know one theory of what it could be. The other theory is maybe a little bit more far fetched that perhaps there was something in the studio that time and it was just happen to be captured on that one single frame and nothing else, meaning an entity of some kind.
 
 [00:27:41] Art Bell:  
-You heard the context in which the moment that it was taken is actually time-stamped on there, thankfully. And we were talking about this end sequence with this gal I had interviewed, Harlot, the Satanist. And I wonder if so. That leads me to wonder two things. I'm so in the dark about all this. In other words, did this come from my mind because of the subject material being discussed, or did this come from perhaps Harlot? For all I know, or somebody capable of projecting this sort of thing. I don't know. I'm so lost, Dale. I'm so lost.
+You heard the context in which the moment that it was taken is actually time-stamped on there, thankfully.
+
+[00:27:48] Dale Kaczmarek:  
+Mm-hmm.
+
+[00:27:49] Art Bell:  
+And we were talking about this end sequence with this gal I had interviewed, Harlot, the Satanist. And I wonder if so. That leads me to wonder two things. I'm so in the dark about all this. In other words, did this come from my mind because of the subject material being discussed, or did this come from perhaps Harlot? For all I know, or somebody capable of projecting this sort of thing. I don't know. I'm so lost, Dale. I'm so lost.
 
 [00:28:22] Dale Kaczmarek:  
 It could be either or. It's I'm basically kind of grasping at straws right now. Just having a few hours actually to look at this photograph, but it is very strange. I haven't seen actually seen the comparison photographs, but I've seen other you know other photographs generated you know through your website.
@@ -590,7 +596,13 @@ But that is a still photograph grabbed at that second of 1:26 and 21 seconds in 
 Exactly.
 
 [01:21:34] Art Bell:  
-I have no way of knowing. But you're saying it was kind of like that.
+I have no way of knowing.
+
+[01:21:36] Dale Kaczmarek:  
+Mm-hmm.
+
+[01:21:37] Art Bell:  
+But you're saying it was kind of like that.
 
 [01:21:41] Dale Kaczmarek:  
 Exactly. That's how ghost photographs are very often taken. You're basically what you're doing with a camera, whether it be a video camera, a 35 millimeter, an SX-70, or whatever, is you're freezing a moment of time and space.

@@ -428,10 +428,10 @@ In other words, cancel it,
 Which cancels exactly. So you can have waves. One wave, the peak comes in at the trough of the other. If you do a lot of that, though, there's still a background hum. So on an airplane, it's very effective because you get a good sense of the changes in the engine noise. And a helicopter, it's tougher. I had a student did a project on that recently, and there's so many different kinds of rotor noise and other noise. And the helicopter is more difficult. Had other students go to the Harbor Freeway, which is right next to USC, stand over it on a bridge and take measurements during rush hour, and the bulk of the noise you can cancel. It'll gonna have this humming sound, but when there's an impulse of noise, a car honking or something else making a lot of noise, an engine backfiring, that you can't cancel, and it'll come through.
 
 [00:48:15] Art Bell:  
-You can't cancel it because the processor can't get hold of it quick enough to cancel it. To
+You can't cancel it because the processor can't get hold of it quick enough to cancel it.
 
-[00:48:22] Bart Kosko:  
-Kill it off, it really comes down to signal plus noise minus noise. And if your estimate of that noise is good enough, you know, it literally kills it off as subtraction mathematically. But the trouble is, it won't be good enough for a quick impulse, like all of a sudden someone, which could happen around Los Angeles, a gunfire shooting a gun. You won't be able to do that now. If you had a an overall pattern of gunfire, you could probably develop some smart techniques. But the
+[00:48:20] Bart Kosko:  
+Exactly. To add it in to kill it off. It really comes down to signal plus noise minus noise. And if your estimate of that noise is good enough, you know, it literally kills it off as subtraction mathematically. But the trouble is, it won't be good enough for a quick impulse, like all of a sudden someone, which could happen around Los Angeles, a gunfire shooting a gun. You won't be able to do that now. If you had a an overall pattern of gunfire, you could probably develop some smart techniques. But the
 
 [00:48:49] Art Bell:  
 God, I don't. I hope we don't have to get to that.
@@ -1477,10 +1477,10 @@ Now, unbelievable. The noise was just simply unbelievable. For example, right ov
 And you hit the main point. Noise and noise induces stress, and stress causes everything, in part, from heart attacks to strokes to just a lack of sleep and lack of sense of well-being.
 
 [02:36:08] Art Bell:  
-Exactly. How can they not have studies on this and be, you know, working on reducing the stress for people in hospitals and all places?
+Exactly. How can they not have studies on this and be, you know, working on reducing the stress for people in hospitals, of all places?
 
-[02:36:19] Bart Kosko:  
-Organization recommends an average noise level of something like 35 decibels, and again, in this country, Johns Hopkins said it's roughly twice that, at 72 decibels.
+[02:36:18] Bart Kosko:  
+Yeah, the World Health Organization recommends an average noise level of something like 35 decibels, and again, in this country, Johns Hopkins said it's roughly twice that, at 72 decibels.
 
 [02:36:27] Art Bell:  
 Amazing. Listen, your book. We're about done with the show. Actually, we are done. Your latest book is Noise. How long has that been out?

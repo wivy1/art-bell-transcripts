@@ -1973,7 +1973,19 @@ That's true.
 Up until that moment, they've been raised, you know, with a mom and a dad and a tight family unit and all the things that I'm sure you probably believe in, and yet they go berserk. So there is documentably uncontrollable, inexplicable, antisocial behavior. Would you have no means whatsoever to control that?
 
 [03:15:01] John Zerzan:  
-Well, no, but it's not a real simple, obvious equation. At least not always. I mean, that child-there may be a loving family, but it's part of-it's the child exists in this whole larger culture, and gets all kinds of other stuff in all kinds of other settings, you know, from media, from school, from everywhere else, and there's-I mean, we don't know. I'm not claiming to know how all these things exactly connect or don't connect, but you know. Yeah, but the family isn't proof against the larger unhealthy situation either. I mean, it's something of a protection, but not much, maybe.
+Well, no, but it's not a real simple, obvious equation. At least not always. I mean, that child-there may be a loving family, but it's part of-it's the child exists in this whole larger culture, and gets all kinds of other stuff in all kinds of other settings, you know, from media, from school, from everywhere else, and there's-I mean, we don't know. I'm not claiming to know how all these things exactly connect or don't connect, but you know.
+
+[03:15:33] Art Bell:  
+Yeah, but before you-
+
+[03:15:33] John Zerzan:  
+The family isn't proof against the larger unhealthy situation either.
+
+[03:15:38] Art Bell:  
+Right, but, but, but-
+
+[03:15:38] John Zerzan:  
+I mean, it's something of a protection, but not much, maybe.
 
 [03:15:40] Art Bell:  
 Okay, but before you call for the a dissolution of all that would protect us from antisocial behavior of this sort.
@@ -2018,10 +2030,10 @@ Really,
 Sure. I mean, again, it's like.
 
 [03:20:17] Art Bell:  
-But John, the technology. Do you have a refrigerator or something?
+But, but, but John, the technology-
 
-[03:20:19] John Zerzan:  
-Yes, I do.
+[03:20:17] John Zerzan:  
+Do you have a refrigerator or something? Yes, I do. And-
 
 [03:20:20] Art Bell:  
 John, to get that heart to you, my God Almighty, we've got to do the most heroic kinds of things to get that heart to you and into you and beating and keeping you alive. The technology is astounding that would do that, and you take it. You said in a heartbeat.

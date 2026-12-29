@@ -155,7 +155,7 @@ Right. Yeah, I've seen some articles and videos on things that they're working o
 In the meantime, we've probably got a better chance of doing an OBE and going to Mars than we do with NASA, at least for the time being.
 
 [00:16:01] Albert Taylor:  
-It doesn't cost anything.
+Yeah, but it doesn't cost anything. It's free.
 
 [00:16:03] Art Bell:  
 Well, that's right. No tickets involved. And you know, when I first heard, when you first told me about OBEs all those years ago, I went, "Oh yeah, right."
@@ -414,7 +414,13 @@ Yeah, it honestly sounds like a real a train of thought that I can understand fo
 Right.
 
 [00:42:28] Art Bell:  
-It's a logical.
+It's a logical-
+
+[00:42:28] Albert Taylor:  
+And I figured-
+
+[00:42:29] Art Bell:  
+Yeah.
 
 [00:42:29] Albert Taylor:  
 I was going to go crazy. I was losing it. Alzheimer's and whatever the problem. And I was when they. I figured when they found me babbling and drooling in the corner.
