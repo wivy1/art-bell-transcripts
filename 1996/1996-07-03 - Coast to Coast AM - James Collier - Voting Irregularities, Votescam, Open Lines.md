@@ -1594,7 +1594,7 @@ That I-
 Okay.
 
 [01:19:25] Caller 9:  
-When November comes, I'm gonna follow-
+When, when November comes, I'm gonna, I'm gonna follow-
 
 [01:19:27] James Collier:  
 Videotape-

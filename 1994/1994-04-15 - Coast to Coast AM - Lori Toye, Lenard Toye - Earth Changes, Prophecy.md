@@ -569,9 +569,15 @@ A conscious unconscious activity, in other words, love ascended, or actually pas
 Right? Where it was no longer a question of us choosing; it just is.
 
 [00:42:05] Art Bell:  
-It wasn't a focused. It would not be a focused thing. It would just be all omnipresent. Right.
+It wasn't a focused. It would not be a focused thing. It would just be all omnipresence.
 
-[00:42:14] Lori Toye:  
+[00:42:11] Lori Toye:  
+Right.
+
+[00:42:12] Art Bell:  
+Hmm.
+
+[00:42:12] Lori Toye:  
 Right. Now that is one of the potentials in the prophecies that that is what we could become, and that is something I hold great hope for.
 
 [00:42:27] Art Bell:  
@@ -2156,7 +2162,13 @@ Well, first of all, I know that for a fact Lori has beliefs of things. I don't h
 So from that basis, she has a very strong faith in many, many things.
 
 [02:06:43] Art Bell:  
-So then, when she had this vision and these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.
+So then, when she had this vision-
+
+[02:06:47] Lenard Toye:  
+Mm-hmm.
+
+[02:06:47] Art Bell:  
+And these prophecies, and she came to you and said, "Hey, hon, let's sell the house." I'm real curious how that settled on you.
 
 [02:06:58] Lenard Toye:  
 Well, we'll go back a little further. We'll go back a little further.

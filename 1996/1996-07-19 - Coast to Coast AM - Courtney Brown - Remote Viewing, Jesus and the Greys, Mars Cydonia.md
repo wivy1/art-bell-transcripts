@@ -270,7 +270,13 @@ Okay, doctor, it's like yes, it's like you're talking about a sort of a cosmic s
 That's what the human experience basically is.
 
 [00:39:39] Art Bell:  
-Yes, indeed. But in terms of rising beyond or even approaching graduation, you're speeding these souls, these people, toward that end. And have you ever been concerned that you are indulging an unnatural process?
+Yes, indeed. But in terms of rising beyond or even approaching graduation, you're speeding these souls, these people,
+
+[00:39:49] Courtney Brown:  
+Mm-hmm.
+
+[00:39:49] Art Bell:  
+toward that end. And have you ever been concerned that you are indulging an unnatural process?
 
 [00:40:01] Courtney Brown:  
 No, we're learning, and it's not unnatural at all because we're not doing anything that's unnatural, other than learning in the remote viewing sense to shift the awareness to something that is already there, something that has already been there since the beginning of time. It's just a flavor of information, a sense of data that is coming across that is mostly ignored, except in those intuitive moments. For example, if a woman with children, any mother will tell you that if something's wrong with her kids-I mean, seriously wrong with one of her children-she'll know it in her heart.

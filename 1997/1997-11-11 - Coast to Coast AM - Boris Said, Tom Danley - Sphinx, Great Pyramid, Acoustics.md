@@ -473,7 +473,13 @@ No, that's true. I don't know if I don't have my own theory. That's for sure. Bu
 Actually designed to produce an altered state. All right. Then a next obvious question, Tom, is: couldn't you duplicate the acoustic properties of the pyramid, for example, on a CD or with some sort of computer-generated sound? Return to a sound you would make. I'm asking, in some way, would it be possible to come up with something that would duplicate the altered state produced by being actually being there?
 
 [00:54:33] Tom Danley:  
-At least to some approximation, you could. Yeah, the one of the things that's completely unique about the pyramid acoustically, though, is you have a situation where you have a structure that is about as rigid as it's possible to make. Yeah. I mean, if you think of hundreds of feet of stone all around you, that is a fairly solid object. And so, obviously, that circumstance you wouldn't run into in a normal house or even one made of bricks.
+At least to some approximation, you could. Yeah, the one of the things that's completely unique about the pyramid acoustically, though, is you have a situation where you have a structure that is about as rigid as it's possible to make.
+
+[00:54:53] Art Bell:  
+Yeah.
+
+[00:54:53] Tom Danley:  
+I mean, if you think of hundreds of feet of stone all around you, that is a fairly solid object. And so, obviously, that circumstance you wouldn't run into in a normal house or even one made of bricks.
 
 [00:55:09] Art Bell:  
 So the suggestion there would be there are properties when you're actually in the pyramid that go beyond simply the sonics produced by.
@@ -614,7 +620,13 @@ All right.
 I did go down in the well with Boris a few times, so I know where he's talking about.
 
 [01:12:19] Art Bell:  
-Now that is a scary trip. Yes. And I'm sure after you've done it several times, it gets to be not quite as scary. But the first time you go down, that is scary stuff. My opinion.
+Now that is a scary trip.
+
+[01:12:22] Tom Danley:  
+Yes.
+
+[01:12:22] Art Bell:  
+And I'm sure after you've done it several times, it gets to be not quite as scary. But the first time you go down, that is scary stuff. My opinion.
 
 [01:12:32] Boris Said:  
 Well, I respect you for going down there. I'm glad that, but I'm glad. Aren't you glad you went?
@@ -722,7 +734,13 @@ Uh huh.
 So if there's a deeper chamber, it may be deeper. Yes, I'd like to get in there absolutely, simply because that's what seems to be motivating everybody.
 
 [01:16:49] Art Bell:  
-All right. Well, there's nobody in Egypt who is going to let you drill or tunnel down below the Sphinx. They're just not going to let you do it. I agree. So we you now have shown what you believe to be a tunnel going from this chamber back toward the pyramid
+All right. Well, there's nobody in Egypt who is going to let you drill or tunnel down below the Sphinx. They're just not going to let you do it.
+
+[01:16:59] Boris Said:  
+I agree.
+
+[01:17:00] Art Bell:  
+So we- you now have shown what you believe to be a tunnel going from this chamber back toward the pyramid
 
 [01:17:11] Boris Said:  
 And back towards the Sphinx.
@@ -1235,7 +1253,13 @@ Well, I mean, I think obviously if we're going to go exploring a subterranean tu
 Not insurmountable.
 
 [02:13:34] Boris Said:  
-That's right. Not insurmountable at all. Because at the time, nobody envisioned scuba gear and all that sort of stuff. Yeah. The other thing is that I believe that if we can prove that there is a tunnel, then I think that with the advanced kind of drilling equipment that exists, we may get permission to drill right into the chamber. Don't forget that what Zahi used as an objection to me was that in 1978, I believe it was 78, Stanford University came and drilled three or four holes. They were drilled to a depth of three meters and turned up nothing. Right. They were very noisy drills. They were high vibration drills. They were 20 years old. There is now very sophisticated equipment,
+That's right. Not insurmountable at all. Because at the time, nobody envisioned scuba gear and all that sort of stuff.
+
+[02:13:41] Art Bell:  
+Yeah.
+
+[02:13:42] Boris Said:  
+The other thing is that I believe that if we can prove that there is a tunnel, then I think that with the advanced kind of drilling equipment that exists, we may get permission to drill right into the chamber. Don't forget that what Zahi used as an objection to me was that in 1978, I believe it was 78, Stanford University came and drilled three or four holes. They were drilled to a depth of three meters and turned up nothing. Right. They were very noisy drills. They were high vibration drills. They were 20 years old. There is now very sophisticated equipment,
 
 [02:14:16] Art Bell:  
 Boris. What do you think that Cayce meant by this? May not be entered without an understanding.
@@ -1523,10 +1547,10 @@ Right. That's correct. Yes.
 And that's not deep enough.
 
 [02:36:47] Art Bell:  
-Well, right. East of the Rockies, you're on the air with Boris Said.
+Well, right. East of the Rockies, you're on the air with Boris Said. Hello.
 
-[02:36:52] Caller 6 (Karen):  
-Hello. Hello, this is Karen in Houston. How are you, Art?
+[02:36:54] Caller 6 (Karen):  
+Hello, this is Karen in Houston. How are you, Art?
 
 [02:36:56] Art Bell:  
 Fine.
@@ -1555,11 +1579,8 @@ Well, understanding.
 [02:39:02] Caller 6 (Karen):  
 Understanding. That's it.
 
-[02:39:04] Art Bell:  
-All right.
-
-[02:39:05] Art Bell:  
-All right. Thank you.
+[02:39:03] Art Bell:  
+Understanding. Yeah. All right. All right. Thank you.
 
 [02:39:06] Boris Said:  
 I would believe that. I think that's a valid point. I wouldn't dispute that.
@@ -1589,16 +1610,10 @@ Metaphysical.
 Nothing metaphysical, right? And I mean that doesn't make him any different from Mark Lehner or any of the other scientists I've met since I've been working on this project. They're all pretty steadfast. I mean, even Robert Schoch was a little bit was. We used to call it the A word. If anybody mentioned Atlantis, Schoch used to get up and leave the room.
 
 [02:40:31] Art Bell:  
-West of the Rockies, you're on the air with Boris Said.
+West of the Rockies, you're on the air with Boris Said. Good morning.
 
-[02:40:37] Caller 7 (Grace):  
-Good morning.
-
-[02:40:37] Art Bell:  
-Good morning.
-
-[02:40:37] Caller 7 (Grace):  
-Hi, my name is Grace, and I'm 14. My mom wanted me to call.
+[02:40:38] Caller 7 (Grace):  
+Good morning. Hi, my name is Grace, and I'm 14. My mom wanted me to call.
 
 [02:40:41] Art Bell:  
 Okay, Grace, you're going to have to really get into the phone and yell at us. Where are you?

@@ -444,10 +444,22 @@ Cat, yes, devil cats, demons. They hide themselves in the appearance of what the
 You know what? I think you're overly sensitive on this whole pornography issue. Now, maybe it would be true, J.C., that you, in your idle time, look at what? I bet.
 
 [00:21:44] J.C. Webster III:  
-In my idle time, I review all manner of.
+In my idle time,
+
+[00:21:45] Art Bell:  
+I- I- I bet.
+
+[00:21:46] J.C. Webster III:  
+I review all manner of media-
 
 [00:21:48] Art Bell:  
 I knew it. I knew it. I knew it.
+
+[00:21:50] J.C. Webster III:  
+Listen, listen. Listen.
+
+[00:21:52] Art Bell:  
+I knew it.
 
 [00:21:53] J.C. Webster III:  
 You are trying to insinuate that I would enjoy media pornography. If I have to review a Larry Flynt magazine, I do not enjoy it one bit. I have to know the enemy, and I'm going to tell you there's more than media pornography than dirty pictures of naked people. I'm going to make a point here right now because you need to hear this.
@@ -1838,15 +1850,33 @@ So, is it fair to say Mars is a dead planet?
 Not entirely. You see, recently they discovered what appears to be a frozen sea on the equator of Mars. Big glaciers of ice, and they say that it was formed roughly 5 million years ago in what appears to have been a volcanic episode.
 
 [01:11:10] Art Bell:  
-Okay, why should we be interested in Mars, Sir Charles? Is it-
+Okay, why should-
+
+[01:11:12] Charles Shults III:  
+So there-
+
+[01:11:12] Art Bell:  
+Why should-
+
+[01:11:13] Charles Shults III:  
+Sorry.
+
+[01:11:13] Art Bell:  
+we be interested in Mars, Sir Charles? Is it-
+
+[01:11:16] Charles Shults III:  
+Ah.
+
+[01:11:16] Art Bell:  
+Is it-
 
 [01:11:16] Charles Shults III:  
 That is an excellent question.
 
 [01:11:19] Art Bell:  
-Well, it is.
+Well, well, it is.
 
-[01:11:20] Charles Shults III:  
+[01:11:19] Charles Shults III:  
 And I have a very good answer.
 
 [01:11:20] Art Bell:  
@@ -2129,7 +2159,13 @@ And that's yeah, that's true. That's a very good possibility. That now that we k
 Well, we don't. I mean, we've got SETI and some of the SETI officials will frankly tell you, if in another, you know, at least 50 years, and I think it could be sooner than that, they don't find something, then you know, there's a legitimate question there about whether there is something.
 
 [01:26:27] Charles Shults III:  
-Well, you know, that's another interesting point too. Notice that as we have moved from analog to digital technology, what we transmit by radio has changed very dramatically. In many cases, if you pick up a radio signal and it could be voice or data or anything, you can't decode it without a certain specific key or a frame.
+Well, you know, that's another interesting point too. Notice that as we have moved from analog to digital technology, what we transmit by radio has changed very dramatically. In many cases, if you pick up a radio signal and it could be voice or data or anything, you can't decode it without a certain specific key
+
+[01:26:46] Art Bell:  
+That's-
+
+[01:26:46] Charles Shults III:  
+or a frame.
 
 [01:26:47] Art Bell:  
 That's right. Yes.

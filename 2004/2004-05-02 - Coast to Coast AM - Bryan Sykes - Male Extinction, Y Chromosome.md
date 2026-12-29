@@ -1648,10 +1648,16 @@ Hold on, caller. Caller.
 Let me say that what mitochondria and what we've been talking about with mitochondria is strictly speaking epigenesis. So yes.
 
 [02:40:02] Caller 13:  
-Okay. Now, if that is the case, do you have you heard or do you believe in the possibility of the theory of parthenogenesis that there are two vestigial glands, the paroophoron and the epoophoron, that a female has in the mesosalpinx that is now somewhat dormant, and that this also might be the cause for dermoid cysts for virgin birth in the sense. Yeah.
+Okay. Now, if that is the case, do you have you heard or do you believe in the possibility of the theory of parthenogenesis that there are two vestigial glands, the paroophoron and the epoophoron, that a female has in the mesosalpinx that is now somewhat dormant, and that this also might be the cause for dermoid cysts for virgin birth in the sense.
 
 [02:40:22] Bryan Sykes:  
-Okay. All right. So parthenogenesis is where some animals actually and it's been thought that occasionally women will produce children without men, without being having the eggs fertilised at all. And it's never been proven in the case of any humans. But certainly, that's the way that many animals reproduce. But of course, they produce clones in that way. So strictly speaking, it's very unlikely to happen in humans, but it's not entirely ruled out. But if any if there were any examples of it, then the offspring would be an identical clone to the mother. And that nowadays would prove that very easily. And then
+Yeah, okay.
+
+[02:40:22] Art Bell:  
+All right.
+
+[02:40:23] Bryan Sykes:  
+So parthenogenesis is where some animals actually and it's been thought that occasionally women will produce children without men, without being having the eggs fertilised at all. And it's never been proven in the case of any humans. But certainly, that's the way that many animals reproduce. But of course, they produce clones in that way. So strictly speaking, it's very unlikely to happen in humans, but it's not entirely ruled out. But if any if there were any examples of it, then the offspring would be an identical clone to the mother. And that nowadays would prove that very easily. And then
 
 [02:41:08] Art Bell:  
 We'd be right genetically, or we'd be right back to the banana problem, wouldn't we?

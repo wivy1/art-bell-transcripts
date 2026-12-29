@@ -305,7 +305,7 @@ Around 1996, it was estimated that one child in every 10,000 fell into pervasive
 Right.
 
 [00:53:25] William Louis McDonald:  
-In the year 2000, it was one child in every five. And you have to remember, most of these are little boys.
+In the year 2000, it was one child in every five. And you have to remember, most of these are little boys. Not all.
 
 [00:53:31] Art Bell:  
 One in how many? I'm sorry. One in how many?
@@ -895,10 +895,13 @@ Yeah, and my guess would be he saw it because he mentioned Mars was closest, so 
 [02:13:42] Caller 8 (Dennis):  
 Greetings, Art and Bill. Been listening to you, Art, for about 15 years now.
 
-One of the things I'm curious about it. I mean, we've heard about how sugar gets exposed to different societies, and you start seeing an onset of diabetes. You start seeing onsets of obesity. What about for the newer cases that are coming along with this? That what about dietary changes in not only the parents but the children, such as we're now eating a lot more fast food versus home cooked meals, you know, breastfeeding versus the formulas, and then also, what about say electricals, the electrical status of the house? I mean, you know, you're talking about
+One of the things I'm curious about it. I mean, we've heard about how sugar gets exposed to different societies, and you start seeing an onset of diabetes. You start seeing onsets of obesity. What about for the newer cases that are coming along with this? That what about dietary changes in not only the parents but the children, such as we're now eating a lot more fast food versus home cooked meals, you know, breastfeeding versus the formulas, and then also, what about say electricals, the electrical status of the house? I mean, you know, you're talking about environment.
 
-[02:14:29] Art Bell:  
-All of that's reasonable. Yeah, all all of that's reasonable. Sure,
+[02:14:29] William Louis McDonald:  
+All of that's reasonable. That's, that's all reasonable.
+
+[02:14:30] Art Bell:  
+Yeah, all, all of that's reasonable. Sure.
 
 [02:14:31] William Louis McDonald:  
 Absolutely. In fact, all of that applies to our situation at our house. Trying to get these children to not eat sugar, trying to get these children to not eat glutens. I mean, one of the problems with autism is they're the pickiest eaters in the world, and they will starve themselves rather than eat something they don't want.

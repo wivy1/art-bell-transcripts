@@ -194,10 +194,10 @@ You've got to have slogans.
 Well, I have a couple slogans. I put as jokes on campaign signs.
 
 [00:09:23] Art Bell:  
-Like
+Like what? Like what?
 
 [00:09:23] Caller 1 (Connor):  
-Don't believe all the rumors. Vote for Connor.
+Like, don't believe all the rumors. Vote for Connor.
 
 [00:09:26] Art Bell:  
 Hey, that's good. That's good. The pictures weren't of me. Vote for Connor.

@@ -1558,7 +1558,13 @@ That we have to move that water out of there to prevent the case of it falling d
 Right, but wouldn't that be this big tip-off that you know something potentially really bad is about to happen, is what I guess I was getting at?
 
 [01:42:02] James McCanney:  
-Well, yeah, and there again, I don't think you'd get government agencies to spring on this idea. They would balk until the cows come home. Yes. But it has. But it has to be done, and that's why we get into this realm of politics. Maybe that's why the Hansen incident is so valuable, because it tells you what's going on in other areas of science, geology, and planetary science.
+Well, yeah, and there again, I don't think you'd get government agencies to spring on this idea. They would balk until the cows come home.
+
+[01:42:13] Art Bell:  
+Yes.
+
+[01:42:13] James McCanney:  
+But it has. But it has to be done, and that's why we get into this realm of politics. Maybe that's why the Hansen incident is so valuable, because it tells you what's going on in other areas of science, geology, and planetary science.
 
 [01:42:28] Art Bell:  
 Well, that's if that's true. It's extremely sad.

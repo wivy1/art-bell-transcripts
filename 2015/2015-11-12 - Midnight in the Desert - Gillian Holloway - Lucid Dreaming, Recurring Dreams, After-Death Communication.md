@@ -27,11 +27,11 @@ I think the last time we spoke, I was young.
 [00:06:41] Gillian Holloway:  
 Yeah, yeah, me too.
 
-[00:06:42] Art Bell:  
+[00:06:44] Art Bell:  
 It was- what year do you think it was?
 
 [00:06:46] Gillian Holloway:  
-Yeah, I think it was.
+Yeah, I- I think it- I think it was.
 
 [00:06:49] Art Bell:  
 Oh no, no! I said, what year do you think it was?
@@ -172,7 +172,19 @@ So you become self-aware, full awareness. You're talking about oh, as in now, aw
 Oh, absolutely, absolutely. And there are the way I hear about this most is through my research with people who are having communications. They say with the dead, where they meet their grandmother, and she comes back, and they say, "Shoot, Grandma! I thought you were dead. Am I dreaming? Are you here?" And Grandma says, "Oh, yeah, I'm here, and yeah, you're dreaming. I'm in your dream." And the person's completely aware they're dreaming, and then they have their little visit.
 
 [00:18:14] Art Bell:  
-Yeah, that's pretty wild. All right, boy, that's really wild. Now, let me be absolutely clear here. This is, in other words, you're in a sleep state, right? It begins in a sleep state, or not?
+Yeah, that's pretty wild. All right, boy, that's really wild. Now, let me be absolutely clear here. This is, in other words, you're in a sleep state, right? It begins
+
+[00:18:25] Gillian Holloway:  
+Mm-hmm.
+
+[00:18:25] Art Bell:  
+in a sleep state,
+
+[00:18:27] Gillian Holloway:  
+Mm-hmm.
+
+[00:18:27] Art Bell:  
+or, or not?
 
 [00:18:28] Gillian Holloway:  
 Oh, you are. You're asleep. Yeah.
@@ -471,7 +483,13 @@ Yes. There's something about your blood pressure shooting through the roof and a
 So obviously, a dream like that is the body's signal to itself that you know it's time for some loving. I guess right. I mean that is a basic human drive, right? So if it's been a while since the last we got together. It's time to get together. Is way of the. I'm getting in so much trouble here. It's, but, isn't it that? Isn't it your body telling you that?
 
 [00:38:27] Gillian Holloway:  
-It can be yes, it can be, and there are all sorts of romantic scenarios, erotic scenarios, and sometimes there are there can be a symbolic interpretation to them as well. Ah. And the way to know that it's symbolic here's a clue: if the person featured in your dream, hopefully it's a person. If it's not a person, there you go.
+It can be yes, it can be, and there are all sorts of romantic scenarios, erotic scenarios, and sometimes there are there can be a symbolic interpretation to them as well.
+
+[00:38:44] Art Bell:  
+Ah.
+
+[00:38:45] Gillian Holloway:  
+And the way to know that it's symbolic here's a clue: if the person featured in your dream, hopefully it's a person. If it's not a person, there you go.
 
 [00:38:54] Art Bell:  
 Well then we need to have a different doctor on.
@@ -1283,7 +1301,19 @@ That's what I was wondering. But it kind of it feels like. Have you ever been to
 Not personally, but I've seen.
 
 [01:30:27] Caller 5:  
-Like a temple, or. Yeah. That's kind of the feeling that you get. It's like a feeling of like you know peace and away from all the hostility and the negativity and everything that you get from regular life.
+Like a temple, or-
+
+[01:30:28] Gillian Holloway:  
+Mm-hmm, mm-hmm. Yeah.
+
+[01:30:30] Caller 5:  
+That's kind of the feeling that you get. It's like a feeling
+
+[01:30:33] Gillian Holloway:  
+Sure.
+
+[01:30:33] Caller 5:  
+of like you know peace and away from all the hostility and the negativity and everything that you get from regular life.
 
 [01:30:40] Gillian Holloway:  
 Yeah, yeah.
@@ -1679,10 +1709,22 @@ Sounds like SEAL training.
 Somebody else.
 
 [01:50:50] Art Bell:  
-Okay, thank you, thank you very much for the call and the comment. That's wow, that's really something. What do you think, Gillian? When you dream of murder and you know getting rid of bodies and
+Okay, thank you, thank you very much for the call and the comment. That's wow, that's really something. What do you- what do you think, Gillian? When you- when you dream of murder and,
+
+[01:51:02] Gillian Holloway:  
+Oh.
+
+[01:51:02] Art Bell:  
+you know, getting rid of bodies and wow.
 
 [01:51:04] Gillian Holloway:  
-Oh yeah, you know what, Art? I'm so glad he shared that one. It was pretty gutsy to do too because that is so common. That is a common recurring dream with personal variations. It's called burying the body, and it is a common nightmare stress dream. And it usually repeats, and you're always trying to hide the evidence. And it's nothing to worry about. It's not doesn't mean you're a serial killer. It's a usually about something in your life that you're tossing out that you should take a second look at to simplify it.
+Oh yeah, you know what, Art? I'm so glad he shared that one. It was pretty gutsy to do too because
+
+[01:51:09] Art Bell:  
+It was.
+
+[01:51:09] Gillian Holloway:  
+that is so common. That is a common recurring dream with personal variations. It's called burying the body, and it is a common nightmare stress dream. And it usually repeats, and you're always trying to hide the evidence. And it's nothing to worry about. It's not doesn't mean you're a serial killer. It's a usually about something in your life that you're tossing out that you should take a second look at to simplify it.
 
 [01:51:41] Art Bell:  
 Well, his dreams went pretty far.
@@ -1784,7 +1826,13 @@ Okay, doctor, is that a is what he's describing out of body or a dream?
 Well, it's hard to say. I think it's a dream. I think it's a dream at this point, but you know, that's just my opinion.
 
 [01:59:12] Caller 13 (Mario):  
-Yeah, no, no, that's fair enough. I did know that for the next few days, I wanted to go back to that sense of freedom. But it was you almost feel like, in a way, sort of sad that you can't get back there. Yeah. Yeah. I just couldn't. I was just like, oh yeah, life seems kind of a bit dull now.
+Yeah, no, no, that's fair enough. I did know that for the next few days, I wanted to go back to that sense of freedom. But it was you almost feel like, in a way, sort of sad that you can't get back there.
+
+[01:59:27] Gillian Holloway:  
+Yeah.
+
+[01:59:27] Caller 13 (Mario):  
+Sort of. Yeah. I just couldn't. I was just like, oh yeah, life seems kind of a bit dull now.
 
 [01:59:32] Gillian Holloway:  
 Oh well. What was the sensation that comes to you that you can remember even now as you describe it?

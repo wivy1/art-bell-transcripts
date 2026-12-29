@@ -3557,10 +3557,22 @@ Yeah, you can take the pictures down, but that baby's still going to talk to you
 Yeah. Well, we just. I mean, I guess if it says it in the Bible, there has to be a reason, you know, for it to say that. And I just think that images like that, especially something to do with one's faith, gives a tendency for. I mean, it just leaves itself open for demonic beings or extraterrestrials or whatever you would call them to make use of them.
 
 [03:01:23] Kathleen A. Keating:  
-Well, think of how many Protestant churches too have statues up the saints on the outside of the buildings, especially in Europe. I mean, maybe they'll start talking.
+Well, think of how many Protestant churches too have statues up the saints on the outside of the buildings, especially in Europe. I mean, maybe they'll start talking. Who knows?
 
-[03:01:30] Art Bell:  
-Who knows? That would do it for me, Kathleen. It really would do it, and would do it for most people. That's yeah. That's the problem. It would do it for most people.
+[03:01:32] Art Bell:  
+That would do it for me, Kathleen.
+
+[03:01:33] Kathleen A. Keating:  
+Mm-hmm.
+
+[03:01:34] Art Bell:  
+It really would do it, and would do it for most people.
+
+[03:01:37] Kathleen A. Keating:  
+Scare the crap out of you.
+
+[03:01:37] Art Bell:  
+That's, that's - yeah. That's the problem. It would do it for most people.
 
 [03:01:40] Kathleen A. Keating:  
 Mm-hmm.

@@ -1286,7 +1286,7 @@ Have you heard a scream? Do they make a screaming sound?
 Oh, they make all sorts of sounds.
 
 [01:56:28] Art Bell:  
-All right, all right. I've got one other that purports to be Bigfoot. What about this one? Weird. What about that one?
+All right, all right. I've got one other that purports to be Bigfoot. What about this one? Weird. Listen. What about that one?
 
 [01:56:48] Robert W. Morgan:  
 That falls in the same category. I've never heard those things in myself. I've never heard them playing that eerily. I've never heard that echo chamber that they like to play that in. That sounds to me like someone from the top of a church steeple trying to pretend. The recording or the sounds that I have heard have they have never done anything like that.

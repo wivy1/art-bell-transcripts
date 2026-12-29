@@ -2079,13 +2079,13 @@ Are you gonna make breakfast?
 Now, if I have chicken in the morning, I will be really surprised.
 
 [01:53:37] Caller 27:  
-Really?
+Really? Okay.
 
 [01:53:38] Art Bell:  
-Okay.
+Okay?
 
 [01:53:38] Caller 27:  
-Okay. It was just my best guess.
+It was just my best guess.
 
 [01:53:40] Art Bell:  
 Well, it's your shot. I mean.

@@ -1895,16 +1895,25 @@ And remember, they come to balance our sexual energies.
 They're generally big teases, you know. Dreams are big teases, but not always. Sometimes you justify a cigarette when you wake up, you know.
 
 [01:53:52] Art Bell:  
-So there's a lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. She said she's she's her she's been awakened at times by my laughing. I wake myself up. Dead asleep, dead asleep. But she wakes up, and I'm laughing.
+So there's a lighter side to dreaming too, and that that really is a lighter side. Sometimes, and I was talking to my wife about this earlier tonight. She said she's she's her she's been awakened at times by my laughing.
+
+[01:54:09] Lauri Quinn Loewenberg:  
+I wake myself up laughing.
+
+[01:54:11] Art Bell:  
+Dead asleep, dead asleep. But she wakes up, and I'm laughing.
 
 [01:54:15] Katia Romanoff:  
 Well, now that's not REM sleep, obviously. If you're laughing,
 
 [01:54:23] Art Bell:  
-What is it? Talking in your sleep. Well,
+What is it?
 
-[01:54:25] Lauri Quinn Loewenberg:  
-It could be because he's not using skeletal muscles.
+[01:54:24] Katia Romanoff:  
+Talking in your sleep.
+
+[01:54:24] Lauri Quinn Loewenberg:  
+Well, it could be because he's not using skeletal muscles.
 
 [01:54:28] Art Bell:  
 Skeletal skeletal muscles.

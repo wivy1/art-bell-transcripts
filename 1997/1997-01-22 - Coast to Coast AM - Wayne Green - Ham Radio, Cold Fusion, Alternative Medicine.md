@@ -362,11 +362,23 @@ I've done that too. Navassa Island down in the Caribbean, the desert island. I'v
 [00:24:14] Art Bell:  
 Really? Listen, another topic but related. There's a big brouhaha going on now in the courts, and in the country about something called micro-broadcasting. Stephen Dunifer, Free Radio Berkeley, and that crowd - they're throwing transmitters on the air on the AM and FM band, unlicensed, and they're broadcasting to people.
 
+[00:24:41] Wayne Green:  
+Mm-hmm.
+
+[00:24:42] Art Bell:  
+And-
+
 [00:24:42] Wayne Green:  
-And I've been writing about this.
+I've been writing about this.
 
 [00:24:44] Art Bell:  
-Have you? Good. I would like to ask you about your position on it. They claim freedom, First Amendment, the airwaves belong to everybody, that sort of thing, and they're just throwing transmitters on the air. So far, the FCC seems stymied.
+Have you?
+
+[00:24:45] Wayne Green:  
+Mm-hmm.
+
+[00:24:45] Art Bell:  
+Good. I would like to ask you about your position on it. They claim freedom, First Amendment, the airwaves belong to everybody, that sort of thing, and they're just throwing transmitters on the air. So far, the FCC seems stymied.
 
 [00:25:02] Wayne Green:  
 Oh, isn't that fun?
@@ -409,6 +421,9 @@ Well, I'm in favor of chaos.
 
 [00:26:53] Art Bell:  
 You're in favor of chaos?
+
+[00:26:54] Wayne Green:  
+Yeah.
 
 [00:26:56] Art Bell:  
 Well, you're presently on about 325 radio stations nationwide, and the owners of those are probably going, "What the hell are they saying?" So you're in favor of just letting them go?
@@ -2289,7 +2304,13 @@ Oh, I agree, and I think that's going to happen during my lifetime. I'm 74. I'm 
 Very sad. West of the Rockies. You're on the air with Wayne Green. Hi.
 
 [02:14:58] Caller 11:  
-Hi. Hey, hey, Wayne. Yeah. Great conversation. Say, I have two questions here. The first one was, I wanted to know how I could get a list of your books there. It sounds really interesting.
+Hi, Art. Hey, hey, Wayne.
+
+[02:15:01] Wayne Green:  
+Yeah.
+
+[02:15:02] Caller 11:  
+Great conversation. Say, I have two questions here. The first one was, I wanted to know how I could get a list of your books there. It sounds really interesting.
 
 [02:15:08] Wayne Green:  
 Wayne Green, Peterborough, New Hampshire, 03458.
@@ -2304,10 +2325,22 @@ Right.
 Right. It's 5 bucks, right, Wayne?
 
 [02:15:20] Wayne Green:  
-Yep. Well, no, the list of the stuff that I have is free. That's a free- a 12-page list.
+Yep. Well, no, the list of- the list of the stuff that I have is free. That's a-
+
+[02:15:25] Art Bell:  
+Free?
+
+[02:15:25] Wayne Green:  
+About a- a 12-page list.
 
 [02:15:27] Art Bell:  
-Oh, really? It's free. So what do they do? Send a self-addressed, stamped envelope like this?
+Oh, really? It's free.
+
+[02:15:29] Wayne Green:  
+Yeah.
+
+[02:15:29] Art Bell:  
+So what do they do? Send a self-addressed, stamped envelope, that kind of thing?
 
 [02:15:32] Wayne Green:  
 Oh, just send me a call in on the eight hundred number or drop me a line, and I'll send you the booklet. All right. Twelve-page booklet listing all of the different things that I have. Because I've got reprints of my editorials, and I have a book of my World War II submarine adventures, a 96-page book, and I have a couple of books of my travels on the expeditions and so forth and things like that. And oh, one of a ham a hunting safari is in the works, and I'll have that out shortly. Where three of us went over to Africa and shot everything that moved, and had a wonderful trip over there. That I got into that because of a ham and heena talked me into it. He was the communication elite.
@@ -2982,7 +3015,16 @@ Tender, right? I've been on the Orion.
 Have you?
 
 [02:41:36] Wayne Green:  
-Oh, sure. Squadron 16 out there. Yeah. As a matter of fact, the Orion was responsible for sinking an awful lot of submarines. Yep.
+Oh, sure.
+
+[02:41:37] Caller 21:  
+Squadron- Squadron 16 out there.
+
+[02:41:39] Wayne Green:  
+Yeah. As a matter of fact, the Orion was responsible for sinking an awful lot of submarines.
+
+[02:41:44] Caller 21:  
+Yep.
 
 [02:41:45] Art Bell:  
 All right, sir. Thank you. Wayne, hold on. We'll be back to you after the top of the hour. Relax. One problem with the internet, and there is one, is that a lot of people don't have it, and we're constantly referencing photographs that we put on the website, and oh, by the way, we've got a new bulletin board up there. `www.artbell.com`. But not everybody has the internet, so how do you see the photographs? The answer is very simple: the Art Bell After Dark newsletter. Newsletter. Here you go. I suggest anybody out there who wants to see all of the things that we talk about night after night, call the following number and order our newsletter. It's unlike any other you've ever seen because it deals with topics, you know, the kind of thing we talk about here that's out on the edge all the time, which is where I like to be. So to get the newsletter, Art Bell After Dark, call 1-800-917-4278. Come on, take that number down. Actually, you can call it right now. That's 1-800-917-4278 for the Art Bell After Dark Newsletter. Wayne Green's coming back. Stay right there. The heavy part
@@ -3330,7 +3372,19 @@ I'm. It's *The Pulse Test*. It's a $5 book by Dr. Albert Coca, C O C A, and it's
 All right. Wayne's address is Wayne Green. Actually, here it says 70 North 202. What does that mean?
 
 [02:59:14] Wayne Green:  
-That's Route Two Hundred Two. Oh, I see. And I have a building called Seventy North Two Hundred Two. So it doesn't-that doesn't have to be there, though, Wayne Green. Oh gosh,
+That's Route 202.
+
+[02:59:15] Art Bell:  
+Oh, I see.
+
+[02:59:16] Wayne Green:  
+And I have a building called 70 North 202.
+
+[02:59:18] Art Bell:  
+So it doesn't- that doesn't have to be there, though. Wayne Green-
+
+[02:59:21] Wayne Green:  
+No, gosh.
 
 [02:59:22] Art Bell:  
 Peterborough, New Hampshire, zip code 03458, and the two 800 numbers that are relevant. The easy one to remember is 1-800-274-7373, and the other is 1-800-677-8838.
@@ -3696,21 +3750,21 @@ Hi, Art. Hi, Wayne. Yeah. CJA from Canyon Country.
 Yes, sir.
 
 [03:13:22] Caller 30:  
-And I had a question regarding health in the fifties. I know the U.S. government did a in Battle Creek, Michigan, regarding fertilization of the water, and then I recently read a newspaper article in the Times saying that it was one of the best U.S. programs because it turned out to be perfectly safe. But I keep hearing people saying that fertilization - excuse
-
-[03:13:48] Caller 30:  
-Me, fertilization - leads to cancer, and so I was wondering what you felt on that. Or had any-
+And I had a question regarding health in the fifties. I know the U.S. government did a in Battle Creek, Michigan, regarding fluoridization of the water, and then I recently read a newspaper article in the Times saying that it was one of the best U.S. programs because it turned out to be perfectly safe. But I keep hearing people saying that fluoridization - excuse me, fluoridization - leads to cancer, and so I was wondering what you felt on that. Or had any-
 
 [03:13:55] Wayne Green:  
-I didn't get the word. What is it?
+I didn't get the word. What is it? Fertilization of the water?
 
-[03:13:56] Caller 30:  
-Fertilization or fluoridation?
+[03:13:57] Caller 30:  
+Fluoridization.
 
-[03:13:58] Wayne Green:  
-Oh, oh, fluoride in the water. Oh, fluoride.
+[03:13:58] Art Bell:  
+Oh, oh, fluoride in the water.
 
-[03:14:01] Caller 30:  
+[03:14:00] Wayne Green:  
+Oh, fluoride.
+
+[03:14:01] Art Bell:  
 Yeah.
 
 [03:14:01] Wayne Green:  

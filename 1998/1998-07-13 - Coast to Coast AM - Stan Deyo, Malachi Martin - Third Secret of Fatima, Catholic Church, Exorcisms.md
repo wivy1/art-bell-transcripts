@@ -308,10 +308,10 @@ And that's really the purpose of Windswept House as a book to expose all of that
 That's right, Windswept House, and it took place in the 20 years, chiefly in the 20 years of Pope John Paul II, whom many people describe as a conservative, a traditionalist.
 
 [00:40:16] Art Bell:  
-I understand that Windswept House is available nationwide in bookstores, or it ought to be, and it
+I understand that Windswept House is available nationwide in bookstores, or it ought to be, and-
 
 [00:40:24] Malachi Martin:  
-Ought to be.
+It ought to be.
 
 [00:40:24] Art Bell:  
 But then, I guess some people have been unable to find it.

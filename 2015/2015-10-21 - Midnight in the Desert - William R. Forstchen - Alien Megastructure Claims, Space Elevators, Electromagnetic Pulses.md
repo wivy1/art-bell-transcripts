@@ -734,10 +734,10 @@ I'm going to wire this country with electricity.
 Well, he could call it the Trump pillar.
 
 [01:06:23] William R. Forstchen:  
-Then that would sell them on the idea. We got to give the guy a call. Listen, if you win, we got an idea for
+Then that would sell them on the idea. We got to give the guy a call. Listen, if you win, we got an idea for- for you.
 
 [01:06:29] Art Bell:  
-You. All right. Well, I think it's a wonderful idea. I especially love the whole prospect of getting that first fiber down.
+Ah, jeez. All right. Well, I think it's a wonderful idea. I especially love the whole prospect of getting that first fiber down.
 
 [01:06:41] William R. Forstchen:  
 Yes. That for me, researching it, figuring it out, talking to people at NASA, and then writing it-that was a fun moment. Writing that scene.

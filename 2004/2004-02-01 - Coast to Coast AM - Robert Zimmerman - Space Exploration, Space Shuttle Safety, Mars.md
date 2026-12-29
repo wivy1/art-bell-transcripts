@@ -371,7 +371,19 @@ No, I guess not. But well, to me that wouldn't be upsetting. But although I can 
 Yes.
 
 [00:25:39] Caller 6:  
-His name's Bob Hunter, and he does a 3-minute bit on the morning news where he kind of like highlights some of the various stories that are in the daily newspapers. Yeah. We have like three or four major news daily newspapers in Toronto. Yeah. And he hasn't mentioned anything about this, which means that there's been absolutely no coverage.
+His name's Bob Hunter, and he does a 3-minute bit on the morning news where he kind of like highlights some of the various stories that are in the daily newspapers.
+
+[00:25:48] Art Bell:  
+Yeah.
+
+[00:25:48] Caller 6:  
+We have like three or four major news daily newspapers in Toronto.
+
+[00:25:52] Art Bell:  
+Yes.
+
+[00:25:52] Caller 6:  
+And he hasn't mentioned anything about this, which means that there's been absolutely no coverage.
 
 [00:25:59] Art Bell:  
 That's quite remarkable
@@ -473,7 +485,13 @@ Just listen up, please.
 I'm listening.
 
 [00:30:35] Caller 8 (Deb):  
-For all of those who care about us in Los Angeles, regardless of region, those of you who have friends or family in Los Angeles. We need your support too. Yeah. And with your permission, Art, I would like to provide, in fact, in this case, an address, as in, as per instruction. KFI is not receiving phone calls or emails regarding this matter.
+For all of those who care about us in Los Angeles, regardless of region, those of you who have friends or family in Los Angeles. We need your support too.
+
+[00:30:48] Art Bell:  
+Yes.
+
+[00:30:49] Caller 8 (Deb):  
+And with your permission, Art, I would like to provide, in fact, in this case, an address, as in, as per instruction. KFI is not receiving phone calls or emails regarding this matter.
 
 [00:31:08] Art Bell:  
 Well, yes, oh, they are because I've seen the responses. So yes.
@@ -863,7 +881,13 @@ Absolutely. Yeah. Just say the last half an hour.
 So I can see whether all the apparent mindless, brain-boring.
 
 [00:41:44] Caller 12:  
-Oh, there's no more. Nobody. There's one person that dies after that, I believe. Maybe two. Yeah. But the rest, after that part, it's all about the story, and basically, it tells them why, and how, and what. A lot of it has like a trick ending.
+Oh, there's no more. Nobody. There's one person that dies after that, I believe. Maybe two.
+
+[00:41:49] Art Bell:  
+Yes.
+
+[00:41:49] Caller 12:  
+But the rest, after that part, it's all about the story, and basically, it tells them why, and how, and what. A lot of it has like a trick ending.
 
 [00:42:03] Art Bell:  
 All right, I'll try and return to it and see if there is redeeming value at the very end. But yes, that did get me a little machine that hit guys and then bored its way in. Oh, that was awful, absolutely awful. We're going to take a break here, and when we get back, we're going to talk about the U.S. space program and where we're going, or perhaps not going with-
@@ -1001,7 +1025,13 @@ Okay.
 That's right. That's the bottom line. I mean, you, the astronauts know this. They accept the risk. They know what they're doing.
 
 [00:55:14] Art Bell:  
-But the way you said that, you made me think there was something extraordinarily obviously fatal about the space station. You're just saying they're all at risk. Of course. Yeah, this is exploration.
+But the way you said that, you made me think there was something extraordinarily obviously fatal about the space station. You're just saying they're all at risk. Of course-
+
+[00:55:23] Robert Zimmerman:  
+Yeah, this is exploration.
+
+[00:55:24] Art Bell:  
+Of course. Yeah.
 
 [00:55:25] Robert Zimmerman:  
 That's right. I'm not saying yes. I'm trying to include everything. They're all risky endeavors, and the astronauts know this. They take that risk on because they recognize that the benefits far exceed the risks, and they're willing to sacrifice their lives. The benefits for themselves, for the nation, for the human.
@@ -1208,7 +1238,31 @@ Right. I mean, the first one, Spirit, landed when those pictures first came out.
 Yes.
 
 [01:07:24] Robert Zimmerman:  
-Which is very interesting because water, wind, just interesting. Sure. And that they were scattered. There weren't a lot of rocks. Didn't have that jagged, crumbly look that rocks have. They looked solid, and then Opportunity, it lands dead center inside a crater. You couldn't have done better. And the crater is interesting. Not only do you get a first bedrock, you know, actual bedrock.
+Which is very interesting because-
+
+[01:07:25] Art Bell:  
+Sure.
+
+[01:07:26] Robert Zimmerman:  
+Water.
+
+[01:07:26] Art Bell:  
+Water.
+
+[01:07:27] Robert Zimmerman:  
+Wind.
+
+[01:07:27] Art Bell:  
+Right.
+
+[01:07:28] Robert Zimmerman:  
+Just interesting.
+
+[01:07:28] Art Bell:  
+Sure.
+
+[01:07:29] Robert Zimmerman:  
+And that they were scattered. There weren't a lot of rocks. Didn't have that jagged, crumbly look that rocks have. They looked solid, and then Opportunity, it lands dead center inside a crater. You couldn't have done better. And the crater is interesting. Not only do you get a first bedrock, you know, actual bedrock.
 
 [01:07:47] Art Bell:  
 You get the layers.
@@ -1751,7 +1805,19 @@ They were building a girder that was 45 feet high, and the purpose of the girder
 Indeed, yes.
 
 [01:51:24] Robert Zimmerman:  
-All right, so they wanted to add this engine, this thruster at the very top of this tower, but they also wanted to test construction technologies in space because if you're going to have a spaceship traveling to other worlds, you've got to be able to do construction. Sure. And they wanted to see if this alloy was going to work in orbit as well, in weightlessness. So these two guys, this is in July of 1991, they go out there, and one of them gets a great idea. You know, he says, "I'm a construction worker. I'm building a girder in space. So I'm going to do like every construction worker." He goes out and he buys himself a hammer and sickle flag, and he's going to put it at the top of this girder when they finish building it. They had about. It took them about four space walks. They built section by section on the outside of the station in spacesuits. They would assemble them. They had actually a work table. They set up outside the station and they would assemble the pieces and then they hinged it upwards so it was vertical, 45 feet. And then he decided, look, I got to get the flag up to the top, and we want to test the rigidity of this girder. So he climbs up to the top. And they have to understand that the Russian spacesuit at that time only gives you about seven hours per space walk before you run out of air.
+All right, so they wanted to add this engine, this thruster at the very top of this tower, but they also wanted to test construction technologies in space because if you're going to have a spaceship-
+
+[01:51:35] Art Bell:  
+Sure.
+
+[01:51:35] Robert Zimmerman:  
+Traveling to other worlds, you've got to be able to do construction.
+
+[01:51:37] Art Bell:  
+Sure.
+
+[01:51:37] Robert Zimmerman:  
+And they wanted to see if this alloy was going to work in orbit as well, in weightlessness. So these two guys, this is in July of 1991, they go out there, and one of them gets a great idea. You know, he says, "I'm a construction worker. I'm building a girder in space. So I'm going to do like every construction worker." He goes out and he buys himself a hammer and sickle flag, and he's going to put it at the top of this girder when they finish building it. They had about. It took them about four space walks. They built section by section on the outside of the station in spacesuits. They would assemble them. They had actually a work table. They set up outside the station and they would assemble the pieces and then they hinged it upwards so it was vertical, 45 feet. And then he decided, look, I got to get the flag up to the top, and we want to test the rigidity of this girder. So he climbs up to the top. And they have to understand that the Russian spacesuit at that time only gives you about seven hours per space walk before you run out of air.
 
 [01:52:27] Art Bell:  
 Right.
@@ -1925,7 +1991,19 @@ The bone loss itself is no longer an issue.
 Okay, it's just space travel. All right.
 
 [02:04:55] Robert Zimmerman:  
-I mean, what you have now? See, that's the interesting thing about Bush's proposal because he's talking about setting up moon bases and he's talking about using the space station to learn about long-term weightlessness. And you see, there's two components. If you're going to go to Mars and set up bases on Mars, you have to learn two things. You have to learn how to travel to Mars. That's one problem. Sure. And you have to learn how to live on Mars, and that's another problem.
+I mean, what you have now? See, that's the interesting thing about Bush's proposal because he's talking about setting up moon bases and he's talking about using the space station to learn about long-term weightlessness. And you see, there's two components. If you're going to go to Mars and set up bases on Mars, you have to learn two things. You have to learn how to travel to Mars.
+
+[02:05:13] Art Bell:  
+Sure.
+
+[02:05:13] Robert Zimmerman:  
+That's one problem.
+
+[02:05:14] Art Bell:  
+Sure.
+
+[02:05:14] Robert Zimmerman:  
+And you have to learn how to live on Mars, and that's another problem.
 
 [02:05:18] Art Bell:  
 Big one.

@@ -1615,7 +1615,19 @@ Will you still broadcast?
 Oh, I'll call it. I'll call it as it happens. I'm going to provide color for the quickening, sure. I told I've told everybody as the comet comes in, my wife will be on the porch. She'll be doing the color commentary from the porch. Go out there every few minutes. Yes, seems to be getting larger. Oh, look at those flames! Look at those pieces breaking away as she starts to enter the atmosphere. Yes, sir.
 
 [01:47:35] Caller 23:  
-Yeah. Well, I've been watching what's been going on here around Bosnia and stuff. I really wouldn't be surprised if, like, because all the parties involved, somebody just finally gets fed up and blows up the entire area. The emotions are running that high.
+Yeah. Well, I've been watching what's been going on
+
+[01:47:37] Art Bell:  
+Hear it right here.
+
+[01:47:38] Caller 23:  
+around Bosnia and stuff.
+
+[01:47:39] Art Bell:  
+Mm-hmm.
+
+[01:47:40] Caller 23:  
+I really wouldn't be surprised if, like, because all the parties involved, somebody just finally gets fed up and blows up the entire area. The emotions are running that high.
 
 [01:47:50] Art Bell:  
 Well, there's going to be trouble.

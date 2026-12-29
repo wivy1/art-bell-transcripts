@@ -307,10 +307,22 @@ Okay. One last thing, I'd really appreciate hearing from Miss Sunny California,
 Who's that?
 
 [00:37:25] Caller 5:  
-Year ten. Oh, she was on two or three nights ago, as a matter of fact. She she lights up my life, my life.
+Year ten.
+
+[00:37:27] Art Bell:  
+Oh, she was on two or three nights ago, as a matter of fact.
+
+[00:37:32] Caller 5:  
+She, she lights up my light, my life.
 
 [00:37:36] Art Bell:  
-Really? Well, it sounds like your life could use some light, sir. So we'll encourage her to call in quickly before your lights go out. They have cloned sheep in Scotland. Exact, precise duplicates. East of the Rockies, you're on the air. Hi.
+Really?
+
+[00:37:37] Caller 5:  
+Yeah.
+
+[00:37:37] Art Bell:  
+Well, it sounds like your life could use some light, sir. So we'll encourage her to call in quickly before your lights go out. They have cloned sheep in Scotland. Exact, precise duplicates. East of the Rockies, you're on the air. Hi.
 
 [00:37:58] Caller 6:  
 Hi, Art. Hold on a sec. Let me turn down my radio.
@@ -923,10 +935,16 @@ Yes.
 And that the U.S. had responded by suggesting that would be an act of war. Is that about right?
 
 [01:06:04] Caller 14 (Daryl):  
-Correct.
+Correct. Correct.
 
 [01:06:05] Art Bell:  
-Correct. Yes. I got that news. There was an article as well in the Wall Street Journal that detailed where they're going to be firing missiles, and they actually are going to be going over Taiwan.
+Yes.
+
+[01:06:05] Caller 14 (Daryl):  
+Yeah.
+
+[01:06:05] Art Bell:  
+Uh-huh. Yes. I got that news. There was an article as well in the Wall Street Journal that detailed where they're going to be firing missiles, and they actually are going to be going over Taiwan.
 
 [01:06:18] Caller 14 (Daryl):  
 Right.
@@ -1426,7 +1444,7 @@ I do not have my radio right now, so I had no idea what's been going on. I've ju
 Well, then you shouldn't call. You should never call when you-
 
 [01:35:24] Caller 26:  
-Oh, okay. I'm sorry. I just-
+Oh, okay. I'm sorry. I just been-
 
 [01:35:24] Art Bell:  
 You should never call when you don't know what's going on. East of the Rockies, you're on the air. Do you think Velma's story was truth or trash?

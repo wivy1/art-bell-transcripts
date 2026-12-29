@@ -110,7 +110,13 @@ Good evening. How are you this evening?
 I am okay.
 
 [00:28:37] Caller 2:  
-Well, I was just actually reading a new article about the solar system that has like Earth-like qualities, and yet I also think about the possibility of the Planet X. You really got to wonder, sir. Since if you look at the pictures of Hubble and you look at the universe itself, for us not to even have a planet and not come by recently is an amazing thing. And for the possibility of something like that to happen, you say, well, what would we do in the last three months? That's right. Rape, pillage, plunder. I imagine there's a large section of people that would do that. I think the dark side of the moon would actually come out in a lot of people. But one thing I've always said, maybe it would take a blip in the sky, something coming at us to perhaps unify us. But yet, in one way, we might unify in one good way. We might just unify in total pandemonium.
+Well, I was just actually reading a new article about the solar system that has like Earth-like qualities, and yet I also think about the possibility of the Planet X. You really got to wonder, sir. Since if you look at the pictures of Hubble and you look at the universe itself, for us not to even have a planet and not come by recently is an amazing thing. And for the possibility of something like that to happen, you say, well, what would we do in the last three months?
+
+[00:28:58] Art Bell:  
+That's right.
+
+[00:28:59] Caller 2:  
+Rape, pillage, plunder. I imagine there's a large section of people that would do that. I think the dark side of the moon would actually come out in a lot of people. But one thing I've always said, maybe it would take a blip in the sky, something coming at us to perhaps unify us. But yet, in one way, we might unify in one good way. We might just unify in total pandemonium.
 
 [00:29:15] Art Bell:  
 Yeah, I can't. I'm not sure which. What do you think the government would think? In other words, let's say even that they know now.
@@ -392,7 +398,13 @@ No, that's true. A couple things. One, a friend of mine Fast Blasted you to say 
 Well, now your friend is a thinking guy. Okay. You know, if they've really got them all up there, then why the hell not? Just see if you can break in, grab something that will leave the planet, and you know, watch from a good distance and see what happens.
 
 [00:40:27] Caller 6 (Larry):  
-The other thing, on a serious note, is I, you know, they've got all the calculations. It's going to reverse the poles. It's going to do this. It's going to do that. Yep. It may scare the bejesus out of everybody, only to find out that maybe six, seven out of ten people survive. And people like me that are a mile and a half from the Atlantic Ocean, you know, will be underwater. But maybe it won't be as bad. But it'll sure be sure be a revelation. People will got get religion, and it would really, you know, wreck us. It would almost look like the end days that you see in the Bible.
+The other thing, on a serious note, is I, you know, they've got all the calculations. It's going to reverse the poles. It's going to do this. It's going to do that.
+
+[00:40:33] Art Bell:  
+Yep.
+
+[00:40:34] Caller 6 (Larry):  
+It may scare the bejeebies out of everybody, only to find out that maybe six, seven out of ten people survive. And people like me that are a mile and a half from the Atlantic Ocean, you know, will be underwater. But maybe it won't be as bad. But it'll sure be sure be a revelation. People will got get religion, and it would really, you know, wreck us. It would almost look like the end days that you see in the Bible.
 
 [00:40:54] Art Bell:  
 And so, how do you think the majority of the population would react? You think they'd get religion?
@@ -542,7 +554,13 @@ And I think if the Kokomo Hum is really the government digging underground holes
 Burrowing in, right?
 
 [00:52:07] Caller 9 (Cheryl):  
-Exactly. The gentleman that mentioned Father Malachi. Yes. I have listened to you for a number of years and remember, you know, his conversations with you, and I hope you've kept all those tapes because I think you can look back at some of the things he said. And when the third secret of Fátima came up, it was clear that it was a deeply disturbing thing to him, and you could almost sense that he wanted to be able to tell you and your public what it was truly about, but you know he said that he could not.
+Exactly. The gentleman that mentioned Father Malachi.
+
+[00:52:11] Art Bell:  
+Yes.
+
+[00:52:12] Caller 9 (Cheryl):  
+I have listened to you for a number of years and remember, you know, his conversations with you, and I hope you've kept all those tapes because I think you can look back at some of the things he said. And when the third secret of Fátima came up, it was clear that it was a deeply disturbing thing to him, and you could almost sense that he wanted to be able to tell you and your public what it was truly about, but you know he said that he could not.
 
 [00:52:39] Art Bell:  
 I know. Do you remember when he said there was deep corruption and evil within the Catholic Church?
@@ -1481,7 +1499,13 @@ Life.
 Oh, life, life, life. Well, why why do you hope that? I mean, do you think they would intervene in some way, preventing a catastrophic occurrence here on Earth, or would they just chuckle as they roared by?
 
 [01:26:58] Caller 19 (Sam):  
-Well, I mean, you never know. If they got close enough, maybe they might try to communicate with us or something like that. Yeah. I mean, I'm a big believer in all that alien stuff.
+Well, I mean, you never know. If they got close enough, maybe they might try to communicate with us or something like that.
+
+[01:27:05] Art Bell:  
+Yeah.
+
+[01:27:05] Caller 19 (Sam):  
+I mean, I'm a big believer in all that alien stuff.
 
 [01:27:08] Art Bell:  
 Really? Well, then maybe they just make a big projection in our sky as they got near, prepared to kiss thy butt goodbye.
@@ -2901,7 +2925,13 @@ It's an equalizer. If there were none out there, and I knew of one, I wouldn't r
 So no, it's a realistic attitude.
 
 [02:23:36] Caller 34 (Ray):  
-Yeah, there's real points I'm calling about. Yeah. A gentleman was talking about the Mayan calendar.
+Yeah, the real points I'm calling about.
+
+[02:23:38] Art Bell:  
+Yeah.
+
+[02:23:39] Caller 34 (Ray):  
+A gentleman was talking about the Mayan calendar.
 
 [02:23:42] Art Bell:  
 Oh yes.
@@ -3081,7 +3111,13 @@ Many times you, well, not many times, but you've done these experiments and you'
 Yeah, you know, actually, you sound like her.
 
 [02:33:45] Caller 37:  
-I know. I'm deep voice. Anyway, I've been wanting to get a hold of you because I think there is something very positive that can be done, and it can stop raping and pillaging and the whole bit. And back in, I believe it was 1987, under President Reagan, the whole country got together one day and held hands. No. And I was in on route to tour from Dallas, Texas, and it happened at that hour, and everybody got together and holding hands with strangers. It was a magnificent thing.
+I know. I'm deep voice. Anyway, I've been wanting to get a hold of you because I think there is something very positive that can be done, and it can stop raping and pillaging and the whole bit. And back in, I believe it was 1987, under President Reagan, the whole country got together one day and held hands.
+
+[02:34:13] Art Bell:  
+Nope.
+
+[02:34:13] Caller 37:  
+And I was in, en route to, to or from Dallas, Texas, and it happened at that hour, and everybody got together and holding hands with strangers. It was a magnificent thing.
 
 [02:34:30] Art Bell:  
 Yeah, from coast to coast.
@@ -3273,16 +3309,37 @@ As far as pillaging go, what makes people think there would even be national bor
 That's that's a sad, but it's true, isn't it?
 
 [02:41:19] Caller 39:  
-Well, you'd have people. Supposing you're in the military, you happen to be on an aircraft carrier, and you survive. You got a lot of weapons. You think they're going to obey the United States government? Of course not. They're going to take over whatever territory they could.
+Well, you'd have people. Supposing you're in the military, you happen to be on an aircraft carrier, and you survive.
+
+[02:41:25] Art Bell:  
+Yeah.
+
+[02:41:25] Caller 39:  
+You got a lot of weapons.
+
+[02:41:27] Art Bell:  
+Absolutely.
+
+[02:41:27] Caller 39:  
+You think they're going to obey the United States government? Of course not.
+
+[02:41:30] Art Bell:  
+Probably not.
+
+[02:41:30] Caller 39:  
+They're going to take over whatever territory they could.
 
 [02:41:32] Art Bell:  
 Yeah, probably so.
 
 [02:41:33] Caller 39:  
-Be the people with the armament.
+It's gonna be the people with the armament.
 
 [02:41:34] Art Bell:  
-I believe it. Okay.
+I, I believe it.
+
+[02:41:36] Caller 39:  
+Okay.
 
 [02:41:36] Art Bell:  
 All right. Thanks. Take care, y'all. I believe it. I mean, he's right. There would be a Mad Max scenario, absolutely, for a while. The people with the guns would be the ones in control, of course. Of course, if there is an afterlife, they'd probably be in trouble. That might modify some of their behavior, but I don't think that much, frankly. First-time caller line. I've learned a lot tonight. First-time caller line, you're on the air.
@@ -3312,10 +3369,10 @@ Well, there's that, and there's perhaps the Antichrist and the computer chips in
 I mean, you got to admit a lot of the signs are there. I mean, it's like I see you know a few broken seals on a floor somewhere.
 
 [02:43:02] Caller 40:  
-Yeah, well, you know, we we can't we can't underreact, we can't overreact. Go ahead, get prepared, take your best shot. But I think. Well,
+Yeah, well, you know, we we can't we can't underreact, we can't overreact. Go ahead, get prepared, take your best shot. But I think-
 
 [02:43:15] Art Bell:  
-Let me ask you this:
+Well, let me ask you this:
 
 [02:43:16] Caller 40:  
 Yes, sir.

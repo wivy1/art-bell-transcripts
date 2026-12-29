@@ -718,10 +718,16 @@ Yes, and this is what we have to address this with. This is what our culture and
 Yes.
 
 [01:53:40] Whitley Strieber:  
-Is wrong.
+Is wrong. We cannot also-
 
 [01:53:41] Art Bell:  
-We cannot say that. That's right. But we but it confuses everything.
+No, we cannot say that. That's right. But we-
+
+[01:53:43] Whitley Strieber:  
+No, we can't.
+
+[01:53:43] Art Bell:  
+But, but, but it confuses everything.
 
 [01:53:45] Whitley Strieber:  
 But I can find you other people. I can find you other people who believe the Grays are angels, who are also, I believe fundamentalist Christians. So, you know, I could you can get any side of any of those coins. The point being this, that empowering us in this means that we acknowledge that this is real, and we do this as a culture, without the government having to say yes, it is real, and possibly tripping that wire we talked about earlier. We do everything except that, so that we get to the point where we there is enough scientific study, and even if we can't get it to the point where there can be funds granted within the foundational community, because the National Science Foundation has stated that UFO research is not a fit subject for grant money, and if they change that position, then that is the government acknowledging that this is real. So they can't change that position. So what we need is for physicists and other scientists to be thinking about this, to be thinking about it, to be speculating about it, writing about it, writing papers about it, as in the context of what we understand now, and gradually focusing on it more and more clearly. And we need the average individual who is having these experiences to be able to come out in public more and more openly without fear. And fortunately, that's ending. The days when the when some CNN reporter could laugh this off the face of the earth are going because when nowadays when you see that on TV and some idiot is snickering about it on the local TV, people get mad and they make themselves heard.

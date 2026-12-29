@@ -296,7 +296,13 @@ And I never got, I never found out what happened. Was this just a hoax, or did w
 No, I would have no way of saying it was a hoax. It could have been a hoax, but if so, it was a damn well done hoax. And the last we heard, he had been shot down. I mean, he was going down in flames. The last we heard from him, and no kidding, I guess you didn't get to hear the end of it. Yeah, he was going down in flames. I mean, that lasted a long time. I tried to dissuade him from flying into an area where I knew damn well he'd get shot down.
 
 [00:31:41] Caller 7:  
-Yeah, yeah, I seem to remember hearing something about being intercepted by fighters and seeing something coming up out of the ground.
+Yeah, yeah, I seem to remember hearing something about being intercepted by fighters and...
+
+[00:31:46] Art Bell:  
+Yeah.
+
+[00:31:47] Caller 7:  
+Seeing something coming up out of the ground.
 
 [00:31:49] Art Bell:  
 Railgun, actually.

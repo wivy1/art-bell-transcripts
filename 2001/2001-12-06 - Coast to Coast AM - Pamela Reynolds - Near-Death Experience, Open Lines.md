@@ -1655,7 +1655,7 @@ Yes, she was there, and with her was an uncle. There were many people I recogniz
 Do you remember your
 
 [01:14:47] Pamela Reynolds:  
-People?
+A sea of people.
 
 [01:14:48] Art Bell:  
 Do you remember your surroundings other than the people being there? In other words, was it just sort of light, and they were within that light, or were there physical surroundings as well?

@@ -194,7 +194,13 @@ And another thing, you know, and then when the Americans launch something to Mar
 I
 
 [00:34:39] Caller 1 (Jamie):  
-There's individual people who press individual buttons for just one thing only, and they're assigned to one thing only and not many other things.
+There's individual people who press individual buttons for just one thing only,
+
+[00:34:45] Art Bell:  
+Yeah.
+
+[00:34:45] Caller 1 (Jamie):  
+and they're assigned to one thing only and not many other things.
 
 [00:34:47] Art Bell:  
 Yeah, that's well, that's right. Thank you very much for the call. And there's the oops factor, you know. You pressed what button? Actually, that did occur a couple of times. All right, we will be right back. Oh, this is very nice. Look, would you look who's on the line? All the way from up in the Seattle area. It's my old friend Peter Davenport. Hey, Peter.
@@ -1693,7 +1699,13 @@ Hello. Yes, I predict that.
 Turn your radio off, please.
 
 [02:18:41] Caller 27:  
-It's off. Okay. And you predict that the big triangular craft that I have seen once will be revealed as the top secret military aircraft, but they won't admit that it's back-engineered. I've been listening to you for 15 years. Finally got through.
+It's off. Okay.
+
+[02:18:41] Art Bell:  
+Okay. And you predict?
+
+[02:18:42] Caller 27:  
+I predict that the big triangular craft that I have seen once will be revealed as the top secret military aircraft, but they won't admit that it's back-engineered. I've been listening to you for 15 years. Finally got through.
 
 [02:18:58] Art Bell:  
 Well, I sure do appreciate it, and I appreciate your prediction as well. The triangle craft revealed. Well, I happen to absolutely agree with that. If not in the coming year, then very shortly, because one, as you know, passed directly above the head of my wife and I. I mean, so close that had I not been in absolute shock, I might have tried to throw a rock at it. I mean, it was just right over our heads, silently passing. And so, either we've got it, or they've got it. And if we've got it, I would imagine that revelation would come pretty soon. East of the Rockies, you're on the air. Hello.

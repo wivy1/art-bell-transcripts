@@ -2238,10 +2238,16 @@ Oh yes.
 Because if they put the generators outside, they got stolen. And so.
 
 [01:52:48] Art Bell:  
-That's a very important fact, isn't it? That social behavior is.
+That's a very important fact, isn't it?
 
-[01:52:55] Lia Marie Danks:  
-Yeah. So that the generators weren't the answer in that condition, in that situation, unless you're willing and able, and prepared to live as Grandma did for a while, and you can do so quite comfortably, then you still may have a lot of problems.
+[01:52:52] Lia Marie Danks:  
+Mm.
+
+[01:52:52] Art Bell:  
+That social behavior is-
+
+[01:52:54] Lia Marie Danks:  
+Mm-hmm. Yep. So that the generators weren't the answer in that condition, in that situation, unless you're willing and able, and prepared to live as Grandma did for a while, and you can do so quite comfortably, then you still may have a lot of problems.
 
 [01:53:12] Art Bell:  
 Boy, I'll tell you, Lia. I sure as hell hope this doesn't happen because socially, Grandma would have made it. I'm not so sure that today's MTV generation.

@@ -329,7 +329,13 @@ Correct.
 But that is not the way you're suggesting we experience gravity now.
 
 [00:36:08] Michio Kaku:  
-Well, according to Einstein, the effect of acceleration-that is, like in a spinning wheel in outer space-yes, the effect of acceleration is indistinguishable from the effect of gravity.
+Well, according to Einstein, the effect of acceleration-that is, like in a spinning wheel in outer space-
+
+[00:36:18] Art Bell:  
+Yes.
+
+[00:36:18] Michio Kaku:  
+The effect of acceleration is indistinguishable from the effect of gravity.
 
 [00:36:23] Art Bell:  
 Right.

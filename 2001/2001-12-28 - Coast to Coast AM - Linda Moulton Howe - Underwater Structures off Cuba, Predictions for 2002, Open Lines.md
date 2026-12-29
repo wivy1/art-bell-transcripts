@@ -3217,7 +3217,13 @@ Yep.
 Heard that.
 
 [02:36:38] Art Bell:  
-Yep. All right. So. Okay. All right. I appreciate the prediction. It's right in line with everybody. This is going to be the darkest year of predictions in the history of taking predictions. Now, I guess that's not really a surprise after 9/11, right? People's, you know, psychology is a little bit different this year. But I mean, this is really over the top, no question about it. West of the Rockies, you're on the air.
+Yep. All right. So...
+
+[02:36:40] Caller 35:  
+Okay.
+
+[02:36:41] Art Bell:  
+All right. I appreciate the prediction. It's right in line with everybody. This is going to be the darkest year of predictions in the history of taking predictions. Now, I guess that's not really a surprise after 9/11, right? People's, you know, psychology is a little bit different this year. But I mean, this is really over the top, no question about it. West of the Rockies, you're on the air.
 
 [02:37:06] Caller 36:  
 Hi, Art.

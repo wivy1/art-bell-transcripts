@@ -1928,13 +1928,13 @@ But this one, none of that, no control, no warning. It just happened. It just ha
 Would you say it's fair to say, Art, that an OBE cures an OBE disbelief?
 
 [02:16:44] Art Bell:  
-Ah, oh yes, absolutely. An OBE cures an OBE disbelief. You bet it does.
+Ah, oh yes, absolutely. An OBE cures an OBE disbelief. You bet it does. But I-
 
 [02:16:52] Tricia McGill:  
-But before you might have been skeptical, but now you are a firm believer in OBEs.
+So before you might have been skeptical, but now you are a firm believer.
 
-[02:16:57] Art Bell:  
-But and I'll pick up on that after the break here. We're at the bottom of the hour. Stand by. We'll be right back.
+[02:16:56] Art Bell:  
+In OBEs. But, but, and I'll pick up on that after the break here. We're at the bottom of the hour. Stand by. We'll be right back.
 
 [02:17:15] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell. Now again, here's Art Bell.

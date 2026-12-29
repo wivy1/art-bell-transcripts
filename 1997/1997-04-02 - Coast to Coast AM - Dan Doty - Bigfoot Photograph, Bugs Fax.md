@@ -137,13 +137,10 @@ Yeah.
 And I hear something rushing around in the bushes. I said, "That's probably coyote. We got tons of them out here."
 
 [00:06:07] Art Bell:  
-We have them here too.
+We have them here too, yeah.
 
-[00:06:07] Unknown Speaker 1:  
-Yeah.
-
-[00:06:09] Dan Doty:  
-Yeah. And I shown the flashlight around, and I caught one of these creatures in the face with the flashlight. And it was maybe somewhere between 10 and 12 feet tall.
+[00:06:08] Dan Doty:  
+Yeah. And I shone the flashlight around, and I caught one of these creatures in the face with the flashlight. And it was maybe somewhere between 10 and 12 feet tall.
 
 [00:06:21] Art Bell:  
 10 and 12 feet tall.

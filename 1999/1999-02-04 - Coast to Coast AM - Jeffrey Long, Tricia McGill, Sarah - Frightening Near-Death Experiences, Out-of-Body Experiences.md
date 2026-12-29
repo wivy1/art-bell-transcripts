@@ -1627,7 +1627,13 @@ I can do better than that. Listen, all of the lines right now, everybody hang up
 Okay.
 
 [01:43:18] Art Bell:  
-Everybody hang up out there. Stop calling, please. And only those who have had an experience like Sarah's or like the doctor's, call in. Only those of you who have had a near-death experience, horrifying. Call in. You know what the numbers are. Yeah. So go ahead, doctor, and I'll just let that hang for a while. And believe me, we'll get some.
+Everybody hang up out there. Stop calling, please. And only those who have had an experience like Sarah's or like the doctor's, call in. Only those of you who have had a near-death experience, horrifying. Call in. You know what the numbers are.
+
+[01:43:36] Jeffrey Long:  
+Yeah.
+
+[01:43:37] Art Bell:  
+So go ahead, doctor, and I'll just let that hang for a while. And believe me, we'll get some.
 
 [01:43:41] Jeffrey Long:  
 Well, I hope so. Art, you're doing a tremendous service to people that have had experiences like Sarah and I have had. We face the judgment of people that we share this experience with, the negativism, the unwillingness to hear. It's really refreshing to have an opportunity like this to really share what we've been through and say, hey, this is really okay. I mean, it's something that people really should be okay sharing. And I really appreciate your willingness to open up the lines to people like that. Let's talk a little bit about what a near-death experience really is. I think a lot of that is a little bit confusing to a lot of people, and, Art, I've grown a lot since I've started studying near-death experience. At the very dawn of near-death experience research that I was doing a long time ago, I really felt that the only true or real near-death experience was associated with an experience in which someone basically died, they flatlined.
@@ -2102,7 +2108,13 @@ That that would change you, all right.
 Oh, he changed really fast.
 
 [02:21:29] Art Bell:  
-All right, Tricia, we've got a break here at the bottom of the hour. Wow. Well, this is a night I'll not forget for a while. Again, to get a copy of this program, please, folks, don't email me. The number is 1-800-917-4278. Don't fax me. If you want a copy of the program? It's 1-800-917-4278.
+All right, Tricia, we've got a break here-
+
+[02:21:31] Tricia McGill:  
+Okay.
+
+[02:21:31] Art Bell:  
+At the bottom of the hour. Wow. Well, this is a night I'll not forget for a while. Again, to get a copy of this program, please, folks, don't email me. The number is 1-800-917-4278. Don't fax me. If you want a copy of the program? It's 1-800-917-4278.
 
 [02:22:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.

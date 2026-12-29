@@ -2799,10 +2799,22 @@ Yep.
 I had a bunch of reversals more than David had, but you know I can understand maybe why he didn't put some of them on there, and maybe he didn't find some of the same ones. But I had heal with the instead of heal heal defeat or whatever, but I had the word heal, you know, in there, and I also had one that said now weep with Harry, and he was crying. And now weep with Harry of something about the looseness of spiritual life, and there was quite a few that you know that might have been something to interpret too. So that might not be one that he wanted to put on the air.
 
 [02:24:04] Art Bell:  
-Exactly.
+Exactly. I -
 
 [02:24:05] Caller 2 (Paula):  
-I do what I mean. Yes, I hold. But the fact now with Harry, he was crying, and I think that was made his very hard to reverse was the fact that he was crying. And you know, when people crying, they're kind of clip their words off.
+See what I mean?
+
+[02:24:06] Art Bell:  
+Yes, I - oh -
+
+[02:24:06] Caller 2 (Paula):  
+But the fact -
+
+[02:24:07] Art Bell:  
+Clearly.
+
+[02:24:07] Caller 2 (Paula):  
+Now weep with Harry, he was crying, and I think that was made his very hard to reverse was the fact that he was crying. And you know, when people crying, they're kind of clip their words off.
 
 [02:24:16] Art Bell:  
 Yeah, but on the other side of the coin, David says that very emotional moments yield the best and clearest reversals.

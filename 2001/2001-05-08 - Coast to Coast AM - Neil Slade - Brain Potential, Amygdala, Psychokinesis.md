@@ -1010,7 +1010,7 @@ Yeah,
 Could probably be into. He's there, and he's probably not getting you know the kind of money American doctors get, even close.
 
 [01:21:02] Neil Slade:  
-I
+I don't-
 
 [01:21:02] Art Bell:  
 And so I bet he could use the million.

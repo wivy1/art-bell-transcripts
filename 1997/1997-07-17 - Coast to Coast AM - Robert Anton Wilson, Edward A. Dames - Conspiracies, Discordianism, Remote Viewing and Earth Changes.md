@@ -2982,16 +2982,22 @@ Okay, if you were to look through, like a Hubble, here on Earth, at an object a 
 Not yet.
 
 [03:13:53] Caller 31 (John):  
-No. Okay, if you can see something on the surface of the sun from here, yes, and see it as it happens, 100 million miles away, for example, if you want, you can't
+No. Okay, if you can see something on the surface of the sun from here-
+
+[03:13:58] Art Bell:  
+Yes.
+
+[03:13:59] Caller 31 (John):  
+And see it as it happens, 100 million miles away, for example, if you want, you can't
 
 [03:14:05] Art Bell:  
 See it as it happens. You can only see it at the speed of light. At the speed of light, as it is delivered from the surface of the sun to you.
 
 [03:14:14] Caller 31 (John):  
-Well, but you that
+Well, but if you look-
 
-[03:14:16] Art Bell:  
-Is a constant.
+[03:14:15] Art Bell:  
+And that is a constant.
 
 [03:14:17] Caller 31 (John):  
 But if you look through Hubble, let's say you look through Hubble at the moon and there's an astronaut waving at you on the moon.

@@ -133,7 +133,13 @@ Yeah,
 That ain't gonna happen. His political consultants aren't gonna let him do that, and I think that's Bob Dole's problem. He's capable of charisma when he was running for president in '88.
 
 [00:30:21] Art Bell:  
-Yes, he is. Yes, he is. But it is not apparent when they do a little interview with him on Meet the Press and they sit there and grill him. You're not going to learn about who Bob Dole is. No. And Bob Dole, you know, I don't care. I don't have that much pride, one way or the other. I just know I've got a big forum here, and if he doesn't come on my show and do it, he's going to have to go on somebody's show and do it.
+Yes, he is. Yes, he is. But it is not apparent when they do a little interview with him on Meet the Press and they sit there and grill him. You're not going to learn about who Bob Dole is.
+
+[00:30:30] Caller 2 (American Observer):  
+No.
+
+[00:30:31] Art Bell:  
+And Bob Dole, you know, I don't care. I don't have that much pride, one way or the other. I just know I've got a big forum here, and if he doesn't come on my show and do it, he's going to have to go on somebody's show and do it.
 
 [00:30:43] Caller 2 (American Observer):  
 Yeah.
@@ -632,7 +638,13 @@ I'm a disabled Vietnam vet, was injured in the line of duty in Nam, and you know
 Yeah, I mean, here's the tire to the road. If it came down to it right now, and people started across the country blowing up federal buildings and all that sort of thing, and I had to choose sides right now, I'll tell you frankly and absolutely, I would be on the government side.
 
 [00:57:03] Caller 10 (Steve):  
-I guarantee you, I am armed, and I would be right there at your shoulder, my friend, and not because I'm not a patriot. I believe I'm a patriot just as I believe you're a patriot. That's right. And Art, one other thing I'd like to ask your opinion on, and maybe give a brief comment in regard to this Filegate situation.
+I guarantee you, I am armed, and I would be right there at your shoulder, my friend, and not because I'm not a patriot. I believe I'm a patriot just as I believe you're a patriot.
+
+[00:57:11] Art Bell:  
+That's right.
+
+[00:57:12] Caller 10 (Steve):  
+And Art, one other thing I'd like to ask your opinion on, and maybe give a brief comment in regard to this Filegate situation.
 
 [00:57:20] Art Bell:  
 Yes.
@@ -644,7 +656,19 @@ You said earlier that you believe the American public's all the recent decline o
 Well, I'm saying that I think the conservatives have cried wolf so many times that the American public is just numb.
 
 [00:57:44] Caller 10 (Steve):  
-Yeah, I kind of agree with you there too. But you know what? I, if I may be allowed, I know I'm entering an environment here that's pretty much pro-conservative, and I respect that. I'm, I myself, I'm a fence rider, and you know, you know, I just never know who I'm going to vote for until I see what they got. But I was wanting to go back to like even Watergate. Yes. And then, of course, you know, the reason we got out of Vietnam was because it became such an unpopular war that we just, you know, the establishment really had no other choice. And then there was the Watergate situation with Nixon, and of course during the Reagan administration, we had a hint of the arms for hostages. Yes. Bush, we had the Iran-Contra thing.
+Yeah, I kind of agree with you there too. But you know what? I, if I may be allowed, I know I'm entering an environment here that's pretty much pro-conservative, and I respect that. I'm, I myself, I'm a fence rider, and you know, you know, I just never know who I'm going to vote for until I see what they got. But I was wanting to go back to like even Watergate.
+
+[00:58:07] Art Bell:  
+Yes.
+
+[00:58:07] Caller 10 (Steve):  
+And then, of course, you know, the reason we got out of Vietnam was because it became such an unpopular war that we just, you know, the establishment really had no other choice. And then there was the Watergate situation with Nixon, and of course during the Reagan administration, we had a hint of the arms for hostages.
+
+[00:58:27] Art Bell:  
+Yes.
+
+[00:58:27] Caller 10 (Steve):  
+Bush, we had the Iran-Contra thing.
 
 [00:58:29] Art Bell:  
 Right?
@@ -738,7 +762,19 @@ Maybe there will be. It won't be a very nice place to live anymore, will it?
 No, I. I hope it never happens. But with-
 
 [01:03:43] Art Bell:  
-Milwaukee is a pretty big city, isn't- Yeah. How'd you like to have to dash down the streets of Milwaukee with bullets ricocheting off the side side of the building as you and your family try to make it down to the grocery store or wherever you're going?
+Milwaukee is a pretty big city, isn't it?
+
+[01:03:45] Caller 12:  
+Yes.
+
+[01:03:45] Art Bell:  
+Yeah. How'd you like to have to dash down the streets of Milwaukee with bullets ricocheting off the side-
+
+[01:03:51] Caller 12:  
+I wouldn't.
+
+[01:03:52] Art Bell:  
+Side of the building as you and your family try to make it down to the grocery store or wherever you're going?
 
 [01:03:57] Caller 12:  
 Yes, but what I'm saying is our government's always going after the rightist groups, but never the leftist groups. There's leftist groups out there that are planning to overthrow the United States government too.
@@ -1206,7 +1242,13 @@ Would you like to part with that photograph?
 He didn't give it to me, though.
 
 [01:24:53] Art Bell:  
-He wouldn't give it to you. Mm. You think you can pry it from his shotgun-vibrating fingers?
+He wouldn't give it to you?
+
+[01:24:54] Caller 18 (Dan):  
+Mm-mm.
+
+[01:24:55] Art Bell:  
+Yeah. You think you can pry it from his shotgun-vibrating fingers?
 
 [01:25:02] Caller 18 (Dan):  
 Well, I could ask him to make a copy, and if I do, I'll probably send it to you.
@@ -1876,7 +1918,13 @@ Hi, Art. Bill in Phoenix.
 Hello, Bill.
 
 [02:00:19] Caller 30 (Bill):  
-My own feeling on this Viper bit, I would rather sort of wait and see what the facts, you know, the facts as they come out in court. Yes. Rather than make a judgment based on all the hype. About six months ago, when the Freeman bit was coming down, they had another, I guess you'd say, raid on a so-called militia member and a Freeman that was stockpiling ammunition and arms and all that. It turned out to be a 65-year-old dentist. Well, they stun gunned his stun grenade his home.
+My own feeling on this Viper bit, I would rather sort of wait and see what the facts, you know, the facts as they come out in court.
+
+[02:00:28] Art Bell:  
+Yes.
+
+[02:00:28] Caller 30 (Bill):  
+Rather than make a judgment based on all the hype. About six months ago, when the Freeman bit was coming down, they had another, I guess you'd say, raid on a so-called militia member and a Freeman that was stockpiling ammunition and arms and all that. It turned out to be a 65-year-old dentist. Well, they stun gunned his stun grenade his home.
 
 [02:00:50] Art Bell:  
 Yes.

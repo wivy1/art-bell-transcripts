@@ -127,7 +127,13 @@ Now, what might we see? In other words, might you go to the computer and move a 
 Yeah, that would be the sort of thing. I mean, how dramatic we're going to be able to get movements, but in principle, that's it. Yes, I mean essentially, I will move. Let's say, I mean, it'd be more my index finger, but move my index finger. The signals that cause that movement. The electronic signals will be recorded. They'll be transmitted from the implant to the computer, stored in the computer, which then remembers it and knows how to then issue an order to make that same movement. And it goes back down onto my nervous system and will bring about the same, exactly the same.
 
 [00:11:33] Art Bell:  
-All right. Well, let's see how sophisticated it could be. For example, could the computer store information that would? Oh, I don't know. Say you reached over and picked up a cup of coffee and took a drink and put it back down. Could the computer, with the chip that you're going to have implanted, is it sophisticated enough to record all the movements necessary to accomplish that action?
+All right. Well, let's see how sophisticated it could be. For example, could the computer store information that would? Oh, I don't know. Say you reached over and picked up a cup of coffee
+
+[00:11:45] Kevin Warwick:  
+Yeah.
+
+[00:11:45] Art Bell:  
+and took a drink and put it back down. Could the computer, with the chip that you're going to have implanted, is it sophisticated enough to record all the movements necessary to accomplish that action?
 
 [00:11:56] Kevin Warwick:  
 Not the whole lot. No, no way. I think in the future that's the sort of thing we would be looking for. But to be honest, we're going to the nervous fibres in your left arm, the median nerve. There's something like 10,000 nerve fibres, and we'll only be picking up information on a very small fraction of those. So I think you'd need a lot more of that. But I would guess in the future that's where we're going. Yeah, that would be just the sort of thing to look for.
@@ -658,7 +664,13 @@ And the big questions are how will my brain be able to adapt and cope to that ne
 Wow. Wouldn't that have a tremendous application for the sightless?
 
 [00:50:12] Kevin Warwick:  
-Oh, yeah, exactly, exactly, yeah, yes. We have to see how well it can work, but exactly that is a potential immediate positive application, and there again we're into positives and negatives. Positive to help people who are blind. Negatives because suddenly we're giving potential for people to have extra senses. Yes. Because if we can do it with ultrasonics, which is what we want to look at, then can we do it with infrared and X-ray and ultraviolet? All the sort of signals that humans can't sense at the moment. Can we in the future?
+Oh, yeah, exactly, exactly, yeah, yes. We have to see how well it can work, but exactly that is a potential immediate positive application, and there again we're into positives and negatives. Positive to help people who are blind. Negatives because suddenly we're giving potential for people to have extra senses.
+
+[00:50:32] Art Bell:  
+Yes.
+
+[00:50:33] Kevin Warwick:  
+Because if we can do it with ultrasonics, which is what we want to look at, then can we do it with infrared and X-ray and ultraviolet? All the sort of signals that humans can't sense at the moment. Can we in the future?
 
 [00:50:46] Art Bell:  
 So in other words, actually to begin to see in different spectrums than we presently can.
@@ -742,7 +754,19 @@ Oh, that certainly I feel, and most likely will be. Yes. I think just because th
 Yes, but isn't our natural tendency as humans, if we regard a machine as more intelligent, capable of making more rational decisions, not influenced by these ragged old emotions that we are burdened with, to turn to begin to turn decision making over to machines like that for humanity?
 
 [00:58:24] Kevin Warwick:  
-Right. Well, very much so. I think is what we are doing in a lot of sectors. Yes. Yes. The military sector is going that way. Yes. A lot of the financial decisions, yes, we're deferring more and more because not only can the machine do things physically that we can't do, but the decisions are much better. Yes.
+Right. Well, very much so. I think is what we are doing in a lot of sectors.
+
+[00:58:29] Art Bell:  
+Yeah. Yes.
+
+[00:58:30] Kevin Warwick:  
+The military sector is going that way.
+
+[00:58:32] Art Bell:  
+Yes.
+
+[00:58:32] Kevin Warwick:  
+A lot of the financial decisions, yes, we're deferring more and more because not only can the machine do things physically that we can't do, but the decisions are much better. Yes.
 
 [00:58:44] Art Bell:  
 Much better. Yes. Well, then, isn't there some danger that if a machine were to acquire more intelligence than ours, and we bestow upon it the ability to make decisions, it will start to make decisions that it considers perhaps even for our own best benefit, but not a decision that we would necessarily make? In other words, they could become dangerous to humanity.
@@ -1006,7 +1030,13 @@ Oh no question. Yes, I mean the big question. Then yeah, I would agree with the 
 Yes.
 
 [01:19:46] Kevin Warwick:  
-Which is perhaps a more friendly way of looking at things. Yes. And yeah, one would feel mentally that would be quite possible one way or another, but the question is physically, we're not all built like Tiger Woods. The swing, the way he does things, would be a little bit different for everybody, and would mean something different physically.
+Which is perhaps a more friendly way of looking at things.
+
+[01:19:49] Art Bell:  
+Yes.
+
+[01:19:50] Kevin Warwick:  
+And yeah, one would feel mentally that would be quite possible one way or another, but the question is physically, we're not all built like Tiger Woods. The swing, the way he does things, would be a little bit different for everybody, and would mean something different physically.
 
 [01:20:05] Art Bell:  
 Perhaps so, but now, Professor, I see infomercials on TV promising golf clubs that will make you a little slice of Tiger Woods, or a very special ball that boy, I'll tell you, your ball will just go sailing with this new ball. And I see these infomercials. Imagine if you could get the old Tiger Woods download.
@@ -1195,7 +1225,13 @@ Yeah, it's great.
 Now, if it's uploadable, then it is presumably downloadable to a different party. For example, you could upload feelings, emotions, whatever. They would be duly recorded and stored, and then you could download to your wife. Now, the question would be: Would your wife report the same feelings and sensations that you generated and were captured and held by the computer, and now downloaded to your wife, or would she have a completely different? As we're all individual little snowflakes, you know.
 
 [01:35:31] Kevin Warwick:  
-Yeah, I mean this is one of the questions we're hoping to look at. So, but I think on the one hand you'd need just about an identical implant connection. So you'd have to connect up at exactly the same spot in exactly the same nervous fibres and so on. But as you say, everybody is a bit different. Everybody's nervous system, most likely, is a little bit different. But I mean, one of the things we want to look at is if we send a particular feeling, such as pain. Yes. Take a pain feeling, and literally, if somebody hits my finger, and that signal, sure, it will go to my brain, and my brain will make some sense that says my finger's hurting. But also, the signal will appear on my wife's nervous fibers, and if we can get somewhere close to it being a similar group, what will her brain make of it? It's a question we want to look at.
+Yeah, I mean this is one of the questions we're hoping to look at. So, but I think on the one hand you'd need just about an identical implant connection. So you'd have to connect up at exactly the same spot in exactly the same nervous fibres and so on. But as you say, everybody is a bit different. Everybody's nervous system, most likely, is a little bit different. But I mean, one of the things we want to look at is if we send a particular feeling, such as pain.
+
+[01:36:02] Art Bell:  
+Yes.
+
+[01:36:02] Kevin Warwick:  
+Take a pain feeling, and literally, if somebody hits my finger, and that signal, sure, it will go to my brain, and my brain will make some sense that says my finger's hurting. But also, the signal will appear on my wife's nervous fibers, and if we can get somewhere close to it being a similar group, what will her brain make of it? It's a question we want to look at.
 
 [01:36:25] Art Bell:  
 Well, so then, as you dive into this experiment, probably fairly soon after the operation, you're going to be doing things like taking a mallet to your finger.
@@ -1249,7 +1285,13 @@ Well, that-
 I guess, I guess maybe, huh?
 
 [01:38:53] Kevin Warwick:  
-Ah, that's exactly it. Yes, your firstly is going to be in terms of the connection that you've got, the port, I will have a fairly simple thing because it's what we can do at the moment. I guess a couple of years down line, it'll be much more, you know, a much higher powered device and so on. And then, as you say, we're into the 7.0 as opposed to 7.1 or 6.8. Yes. You get yourself a better job or a better position if that's what it's about by having the upgrade. Yeah, I mean, in a way, it's connected to where we are now. You've got to have the latest that there is, otherwise your system is so slow and way behind, you can't compete. There's that bit of a race on, and this is doing it with things in the body, I guess.
+Ah, that's exactly it. Yes, your firstly is going to be in terms of the connection that you've got, the port, I will have a fairly simple thing because it's what we can do at the moment. I guess a couple of years down line, it'll be much more, you know, a much higher powered device and so on. And then, as you say, we're into the 7.0 as opposed to 7.1 or 6.8.
+
+[01:39:19] Art Bell:  
+Yes.
+
+[01:39:20] Kevin Warwick:  
+You get yourself a better job or a better position if that's what it's about by having the upgrade. Yeah, I mean, in a way, it's connected to where we are now. You've got to have the latest that there is, otherwise your system is so slow and way behind, you can't compete. There's that bit of a race on, and this is doing it with things in the body, I guess.
 
 [01:39:44] Art Bell:  
 Yeah. Well, do you want to get in the seat of an airplane with a 6.5 or a 7.0?

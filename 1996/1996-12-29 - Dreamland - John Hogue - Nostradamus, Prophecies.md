@@ -227,10 +227,16 @@ Oh, you're quite right. As a matter of fact, I've read to you that business rela
 Everything you know for nuclear power is not the enemy. It's the way people use it. Ultimately, it's not the things we create that are a problem. It is the unconscious sleepwalker who's not aware of him or herself, who creates these things, who only thinks of some of the consequences of their creation and not all of them. And the only way that that can initially be changed is is the means to provide new data, new ideas to as many people as possible, and then allow them the freedom of choice to respond, be able to respond, responsibility if you will, be responsible to their own lives.
 
 [00:33:39] Art Bell:  
-All right. Well, I guess I would have to say this. The popularity of my program, the kind of program I do here accounts for being able to suggest there is this new thinking that has begun. However, the major mass media, I'm afraid, really has not caught up with that yet. No. And until that happens,
+All right. Well, I guess I would have to say this. The popularity of my program, the kind of program I do here accounts for being able to suggest there is this new thinking that has begun. However, the major mass media, I'm afraid, really has not caught up with that yet.
 
-[00:34:00] John Hogue:  
-There are going to be many more sleepwalkers out there. Yes. Indeed. And but there's a two-edged sword with it. The more sleepwalkers, the more we step towards the new century. Every day we enter deeper into the 21st century. The weather's going to get worse. The food's going to get less. The resources are going to get less. And basically, even the idiotic mainstream press, which I've also had a lot of experience with. Well, even they will have to face this problem. I mean,
+[00:33:57] John Hogue:  
+No.
+
+[00:33:58] Art Bell:  
+And until that happens, there are going to be many more sleepwalkers out there.
+
+[00:34:06] John Hogue:  
+Yes. Indeed. And but there's a two-edged sword with it. The more sleepwalkers, the more we step towards the new century. Every day we enter deeper into the 21st century. The weather's going to get worse. The food's going to get less. The resources are going to get less. And basically, even the idiotic mainstream press, which I've also had a lot of experience with. Well, even they will have to face this problem. I mean,
 
 [00:34:37] Art Bell:  
 All right, John. John, hold it right there. We'll be right back.

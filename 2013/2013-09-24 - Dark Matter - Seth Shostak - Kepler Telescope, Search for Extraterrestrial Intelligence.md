@@ -323,7 +323,13 @@ I love that movie. I love it. In fact, where do you think "Wanna Take a Ride" ca
 Yes, I was. In fact, I was an advisor. Believe it or not,
 
 [00:47:08] Art Bell:  
-Don't you remember when the billionaire was up in the space station and he was talking to Jodie? He said, "Wanna take a ride?"
+Don't you remember when the billionaire was up in the space station-
+
+[00:47:11] Seth Shostak:  
+Yep.
+
+[00:47:12] Art Bell:  
+And he was talking to Jodie? He said, "Wanna take a ride?"
 
 [00:47:16] Seth Shostak:  
 Yeah, John Hurt, right? Wasn't it John Hurt?
@@ -734,13 +740,13 @@ Yeah, I think if there any you know sociologists, grad students out there, they 
 Okay, I think there should be another study, a good study, and maybe the only way you could do that is to actually simulate it to a large group and see how they handled it. I don't know. All right, here's another one, and this one will go round and round with this. Ah, I know the way you feel about UFOs, or at least I think I know how you feel about UFOs. You're very skeptical that we have been visited or are being visited on a regular basis, and there's an awful lot of evidence that that would argue with your premise that it just isn't so. I mean, these things are seen all the time. Granted, I'm sure a lot of them are various sorts of aircraft and or weather balloons or swamp gas or whatever, but surely some of this it could be very well could be true. What say you?
 
 [01:26:45] Seth Shostak:  
-Yeah, well, well, I don't need to state my opinion because you've encapsulated it very well. I have to say...
+Yeah, well, well, I don't need to state my opinion because you've encapsulated it very well. I have to say, Art-
 
 [01:26:54] Art Bell:  
 Swamp gas?
 
 [01:26:55] Seth Shostak:  
-Yeah, I don't even know what swamp gas is. Must be methane. I don't know what it is. It doesn't sound like I'd want it in my house, but
+Yeah, swamp ga- I don't even know what swamp gas is. Must be methane. I don't know what it is. It doesn't sound like I'd want it in my house, but
 
 [01:27:01] Art Bell:  
 No.

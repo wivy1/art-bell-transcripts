@@ -2128,7 +2128,13 @@ So, is he getting fair treatment?
 I think he's getting above fair treatment because if there was a poor little guy out there that didn't have a dime, who was not in the news, who was not a hero, a sports hero, they wouldn't get the same recognition. He has a lot of money; he can pay these attorneys, and they're—excuse my expression—they're leeches. My opinion of attorneys are they're no more than used car salesmen.
 
 [01:48:56] Art Bell:  
-Well, I'll tell you what I think. That's my opinion. I understand. I think that if Court TV can get the rights to broadcast this, their ratings will go through the roof.
+Well, I'll tell you what I think. I- I- I think-
+
+[01:48:58] Caller 24 (Marilyn):  
+That's my opinion.
+
+[01:48:59] Art Bell:  
+I understand. I think that if Court TV can get the rights to broadcast this, their ratings will go through the roof.
 
 [01:49:06] Caller 24 (Marilyn):  
 Well, you see how they do every everything else that comes out in the news. They just jump on it. The Menendez case, everything.
@@ -2960,10 +2966,10 @@ I did see the interview tonight on- with Sam Donaldson.
 Oh, yes, yes, yes,
 
 [02:26:23] Caller 33:  
-Yes. And I just wanted to say, as a woman and as a Republican conservative, someone who really would love to see Bill Clinton out of office, I had to say that she was very believable.
+Yes. And I just wanted to say, as a woman and as a Republican conservative, someone who really would love to see Bill Clinton out of office, I had to say that she was very believable. And-
 
 [02:26:41] Art Bell:  
-Oh, she was very-
+Oh, she was very believable.
 
 [02:26:42] Caller 33:  
 Absolutely, Yes.
@@ -3172,7 +3178,13 @@ Yeah, but have you ever been fooled by a woman?
 Oh, yeah, oh, yeah.
 
 [02:34:06] Art Bell:  
-Yeah, me too. I mean, I mean, totally misjudge, not see it coming in a million years.
+Yeah, me too. I mean-
+
+[02:34:08] Caller 35 (Phil the Apache):  
+Yeah.
+
+[02:34:08] Art Bell:  
+I mean, totally misjudge, not see it coming in a million years.
 
 [02:34:13] Caller 35 (Phil the Apache):  
 Oh, yeah, I- yeah. Well, I was in the paratroopers, you know, and- and, you know, I- well, I won't say.
@@ -4234,10 +4246,10 @@ Warren Chris- Warren Christopher is a good- is a good man, too. But the point- t
 Why is Jimmy Carter having to do his job then?
 
 [03:20:30] Caller 48 (Charlie):  
-Let me make my point here. You guys- well-
+Let me make my point here. You guys have-
 
 [03:20:32] Art Bell:  
-Now answer that question. Why is Jimmy Carter having to do Christopher's job?
+Well, now answer that question. Why is Jimmy Carter having to do Christopher's job?
 
 [03:20:35] Caller 48 (Charlie):  
 Because Jimmy- Jimmy Carter has more rapport with North Korea than- but let me- let me say this. I really- let me say this real fast. Let me say this real fast. I can get it in. I know you- know you- I know you might not let me.

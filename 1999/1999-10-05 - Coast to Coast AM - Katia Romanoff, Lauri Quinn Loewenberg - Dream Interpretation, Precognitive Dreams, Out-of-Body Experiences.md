@@ -138,16 +138,16 @@ Well, is it your impression they would take less?
 Well, they were decided on 15 to 20% in that area.
 
 [00:32:50] Art Bell:  
-All right. Well, thank you. Yes, I've heard of many schemes, of course, to have a flat tax. There are many candidates running on that platform, have a flat tax. But I don't think it's politically viable. Why not? Well, answer because it would remove the power of the people who we elect. That's where their power lies in the tax code. In other words, the power of the federal government is how they apply the tax code. Who gets the breaks? Who gets the encouragements? Who that is their power, their main power, and of course main source of income. But I've not heard of the government itself considering abolishing the IRS in favor of some system that would be at the state level. That's like shooting yourself in the foot. Wildcard line, you're on the air.
+All right. Well, thank you. Yes, I've heard of many schemes, of course, to have a flat tax. There are many candidates running on that platform, have a flat tax. But I don't think it's politically viable. Why not? Well, answer because it would remove the power of the people who we elect. That's where their power lies in the tax code. In other words, the power of the federal government is how they apply the tax code. Who gets the breaks? Who gets the encouragements? Who that is their power, their main power, and of course main source of income. But I've not heard of the government itself considering abolishing the IRS in favor of some system that would be at the state level. That's like shooting yourself in the foot. Wildcard line, you're on the air. Hi.
 
-[00:33:52] Caller 3:  
-Hi.
+[00:33:53] Caller 3:  
+Art?
 
 [00:33:54] Art Bell:  
-All right.
+Yes.
 
 [00:33:54] Caller 3:  
-Yes. Fantastic.
+Fantastic.
 
 [00:33:56] Art Bell:  
 Turn your radio off, please.
@@ -509,13 +509,13 @@ Yes.
 is an interesting tool, which is pointed out in your dream, which are used to cut things. So you may be the dream may be telling you need to cut
 
 [00:59:41] Art Bell:  
-In my- No, in my-
+In, in my- No, in my-
 
 [00:59:41] Lauri Quinn Loewenberg:  
 something out of your life,
 
 [00:59:43] Art Bell:  
-Yeah, but in my dream-
+Yeah, but in my, in my dream-
 
 [00:59:43] Lauri Quinn Loewenberg:  
 some blockage, some bad attitude.

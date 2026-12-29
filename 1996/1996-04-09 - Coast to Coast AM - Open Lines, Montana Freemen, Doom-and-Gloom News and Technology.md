@@ -580,6 +580,12 @@ Five years in the pokey.
 Yeah. Let him work us out.
 
 [00:50:12] Art Bell:  
+Mm-hmm.
+
+[00:50:14] Caller 9:  
+That's-
+
+[00:50:14] Art Bell:  
 Well, you remember a movie called The Stepford Wives?
 
 [00:50:17] Caller 9:  
@@ -2644,7 +2650,13 @@ Oh, I'm so sorry.
 And I didn't know that it was shot. I saw the wound, but I never related it to a bullet wound. And it in fact healed, but the poor cat died of lead poisoning. And I never knew it until afterward. It was it was horrible. It died in my lap, and I I once that it was a cat named Yaesu, and it was the saddest thing that ever happened to me. But I once and in fact a few times I felt the presence of that cat. Now see that'll really drive people crazy. the soul of an animal returned. Oh
 
 [02:34:32] Caller 42:  
-Yeah, there was you know you would take showers. I know my mom. I was I wasn't really old enough to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point where she didn't want to be in the shower anymore.
+Yeah, there was you know you would take showers. I know my mom. I was I wasn't really old enough to understand what was happening, but my mom she's told me stories to where she would be in the shower and she would get this sense this feeling that there was somebody in the shower with her. She would get out because it would scare to the point
+
+[02:34:52] Art Bell:  
+Well, sure.
+
+[02:34:52] Caller 42:  
+where she didn't want to be in the shower anymore.
 
 [02:34:53] Art Bell:  
 I

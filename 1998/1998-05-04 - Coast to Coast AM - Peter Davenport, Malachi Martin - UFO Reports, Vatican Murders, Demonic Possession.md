@@ -59,7 +59,13 @@ I have no doubt about the answer to your question. I foresee and interpret is no
 Father, have you ever been concerned at that level? Have you ever, without being specific, because I know you can't, about specific exorcisms? But have you ever been concerned for yourself in the very same way?
 
 [00:06:55] Malachi Martin:  
-Very, very same way. But you learn after a certain time to take that added risk, and you take precautions. Oh yes, surely. And at times the menace or the threat is more patent, more obvious than at other times. Sure, and sometimes it's quite voluble. It's quite expressive. You're warned, and more than one good priest in that part of the world, especially one or two very prominent ones, got telephone calls pointing out that they will they would go the same way. Oh, yes, and one of them actually had to hire a bodyguard. I was given a bodyguard by the police because of his prominence.
+Very, very same way. But you learn after a certain time to take that added risk, and you take precautions. Oh yes, surely. And at times the menace or the threat is more patent, more obvious than at other times. Sure, and sometimes it's quite voluble. It's quite expressive. You're warned, and more than one good priest in that part of the world, especially one or two very prominent ones, got telephone calls pointing out that they will- they would go the same way.
+
+[00:07:39] Art Bell:  
+Oh.
+
+[00:07:39] Malachi Martin:  
+Yes, and one of them actually had to hire a bodyguard, or was given a bodyguard by the police because of his prominence.
 
 [00:07:45] Art Bell:  
 Well, you've been a very prominent exorcist. Have you received threats?
@@ -425,7 +431,19 @@ So really, it works in the Vatican like it works in Washington.
 Oh yes, it does.
 
 [00:35:45] Art Bell:  
-Good economic times, the president gets the credit. Bad economic times, the president gets the blame.
+Good economic times,
+
+[00:35:47] Malachi Martin:  
+Oh yes, it does.
+
+[00:35:47] Art Bell:  
+the president gets the credit. Bad economic times,
+
+[00:35:49] Malachi Martin:  
+Oh yes.
+
+[00:35:49] Art Bell:  
+the president gets the blame.
 
 [00:35:50] Malachi Martin:  
 Exactly. Oh yes, it does. And you see, it does reflect on his administration. It does reflect on the spirit he has installed now for almost 20 years as pope. And a lot of us have been saying all along for a long time, there is a spirit of secularization going on in John Paul II's Vatican, which makes possible such incidents as this and other incidents too, which have not come to light. So it must be a cause of great anguish to John Paul II.
@@ -788,7 +806,19 @@ Yes.
 It's extraordinary. You recall my moment of truth there too.
 
 [01:05:29] Art Bell:  
-Father, here's a question from a listener. I want to try to get some of them in. Yes. Here's somebody who asks from Tucson, if there are demonic possessions, are there ever angelic possessions. What an interesting question!
+Father, here's a question from a listener. I want to try to get some of them in.
+
+[01:05:33] Malachi Martin:  
+Yes.
+
+[01:05:34] Art Bell:  
+Here's somebody who asks from Tucson, if there are demonic possessions, are there ever angelic possessions?
+
+[01:05:42] Malachi Martin:  
+Of course.
+
+[01:05:42] Art Bell:  
+What an interesting question!
 
 [01:05:43] Malachi Martin:  
 There are, of course, there are, of course, there are. I know people, not many, but I know people, and I call them up in some crisis, and say, "By the way, such and such is needed in such and such a place." And they'll say, "Well, there's help on the way," and they talked with their angel, and they live with them, and it's extraordinary. It covers the whole gamut, from young teenage girls to grown men in responsible places in government and in science and the professions, to old people, to little children. It runs the gamut. Yes, there are, because the thrill of the demonic. There's all of that. I keep using that word because that's what attracts its adherents. Outweighs the angel. And then we have a show. There's a series of picture of films on television about the angels. And of course, it's the travesty of what an angel really is. And angelic behavior and appointments are treated like I don't know in a very very non-angelic way.
@@ -1535,7 +1565,22 @@ Hello. This is Ron from Vancouver Island.
 Hi.
 
 [01:46:10] Caller 7 (Ron):  
-And I'd just like to say, it's an honor talking to you, Father. Actually, the very first time you came on, I forget when it was, if months ago, was the very first time I started listening to Art Bell, and I've been an Art Bell fan ever since. Good. Yes. Very good. And I was wondering, this business about the cloning, I really don't think there would if they would clone, it wouldn't really matter, because didn't wasn't Christ's truth power spiritual and didn't indeed come from God Himself.
+And I'd just like to say, it's an honor talking to you, Father. Actually, the very first time you came on, I forget when it was, if months ago, was the very first time I started listening to Art Bell, and I've been an Art Bell fan ever since.
+
+[01:46:27] Malachi Martin:  
+Good.
+
+[01:46:27] Art Bell:  
+Thank you.
+
+[01:46:29] Caller 7 (Ron):  
+Yes.
+
+[01:46:30] Malachi Martin:  
+Very good.
+
+[01:46:31] Caller 7 (Ron):  
+And I was wondering, this business about the cloning, I really don't think there would if they would clone, it wouldn't really matter, because didn't wasn't Christ's truth power spiritual and didn't indeed come from God Himself.
 
 [01:46:52] Malachi Martin:  
 Well, well, yes. Christ was God. Is God.
@@ -2030,7 +2075,31 @@ Very stark. Yes.
 Very stark. Or take the normal big newspapers and the magazines. There are some Pollyannish people, you know. Everything's the best for, and we have them in the Catholic Church too. We have a man called Paul Keating, who writes rapturously about the new evangelization. And there's nothing going on at all in the Catholic Church except decadence. Well, we have those people like Paul Keating, and we've got to put up with them because they feel happy that way. They do attack the rest of us, but no, I take that criticism very, very well. We do incline to project things, but in this case, it's co-confirmed by millions of others that I do not feel it's subjective on my part.
 
 [02:17:48] Art Bell:  
-The last time, this is sort of a totally off the track question, but the last time the Pope was traveling, yes, there was rather extensive coverage of it on CNN, and they had you as sort of a an advisor, I guess, commentator and advisor. That's right. And every time that they would start to go to you, yes, CNN would break away.
+The last time, this is sort of a totally off the track question, but the last time the Pope was traveling,
+
+[02:17:54] Malachi Martin:  
+Yes.
+
+[02:17:56] Art Bell:  
+there was rather extensive coverage of it on CNN,
+
+[02:18:00] Malachi Martin:  
+Mm-hmm.
+
+[02:18:00] Art Bell:  
+and they had you as sort of an advisor, I guess.
+
+[02:18:05] Malachi Martin:  
+A commentator and advisor, that's right.
+
+[02:18:07] Art Bell:  
+And every time that they would start to go to you,
+
+[02:18:11] Malachi Martin:  
+Yes.
+
+[02:18:11] Art Bell:  
+CNN would break away.
 
 [02:18:14] Malachi Martin:  
 Yes, they would. It's very funny. We all noticed that.

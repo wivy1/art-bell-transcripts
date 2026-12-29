@@ -438,10 +438,19 @@ Well, that's true. I mean, if these lunatics are still running around, we're not
 [00:42:46] Art Bell:  
 Well, then you have to begin thinking. Well, then why not become more specific and why not say, peace after victory, right?
 
-[00:42:56] Caller 5 (Anthony):  
-Right. Yeah.
+[00:42:56] Art Bell:  
+Right?
 
-[00:42:59] Art Bell:  
+[00:42:57] Caller 5 (Anthony):  
+Hmm.
+
+[00:42:57] Art Bell:  
+Yeah.
+
+[00:42:58] Caller 5 (Anthony):  
+Um -
+
+[00:42:58] Art Bell:  
 But you see, I just I see so many possible pitfalls. The Twilight Zone, you know, Rod Serling. Well, he thought it was going to be this way, but he never anticipated X. Right. That's how it could happen, and that's why I'm afraid of this because I don't understand all of it. I'm Art Bell.
 
 [00:45:38] Art Bell:  

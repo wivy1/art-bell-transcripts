@@ -2324,10 +2324,10 @@ You sent it on a CD?
 No, actually, I think it was-
 
 [01:45:43] Art Bell:  
-Oh, you- I believe you-
+Oh, you- you- you- I believe you- I- I remember what it was.
 
-[01:45:45] James Gilliland:  
-I remember what it was. Delana, is it Delana?
+[01:45:46] James Gilliland:  
+Delana, is it Delana?
 
 [01:45:47] Art Bell:  
 No, Delani at the network.

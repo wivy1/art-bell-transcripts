@@ -23,7 +23,13 @@ Hello.
 Hello.
 
 [00:24:44] Caller 1:  
-Art Bell. What do you think? Suppose we've been for a long time.
+Art Bell?
+
+[00:24:46] Art Bell:  
+Hmm, what do you think?
+
+[00:24:48] Caller 1:  
+Suppose we've been for a long time.
 
 [00:24:49] Art Bell:  
 Are you on? Are you on some kind of speakerphone?
@@ -935,7 +941,13 @@ Our nation must have a technical base of people that have been intrigued with pa
 It is very important for kids. We've got to get them to know about this so that we will have the engineers and technicians that we need in the future. Golly, I was just looking at the sale of cars, and the best-selling car in the United States is a Toyota Camry, and the next best selling is the Honda, and the third is a Ford, and the fourth is a Honda, and the fifth is a Ford. Well, now, why don't we have the engineers and technicians to put us out in front so that a Ford or a GM is the best-selling car in the United States? Because over in Japan, they have had a no code license for years, you know, for decades.
 
 [01:19:08] Art Bell:  
-Did you hear that, folks? No code. Yes, you're required to take a technical test, but no code.
+Did you hear that, folks? No code.
+
+[01:19:11] Wayne Green:  
+Right.
+
+[01:19:11] Art Bell:  
+Yes, you're required to take a technical test, but no code.
 
 [01:19:15] Wayne Green:  
 You bet. And every school in Japan has a ham radio club.
@@ -2156,7 +2168,13 @@ I know they live for the weekend, nine-to-five. They do, as you point out, as li
 Yeah,
 
 [02:09:09] Art Bell:  
-New Jersey, and they had cost plus contracts there. We were making microwave communications vans for the government, and I was testing microwave for SWR. Mm-hmm. And I got work. I was a member of IBEW. I had to be, and I was working too fast, and I got in trouble. I was working.
+New Jersey, and they had cost plus contracts there. We were making microwave communications vans for the government, and I was testing microwave for SWR.
+
+[02:09:25] Wayne Green:  
+Mm-hmm.
+
+[02:09:26] Art Bell:  
+And I got work- I was a member of IBEW. I had to be, and I was working too fast, and I got in trouble. I was working.
 
 [02:09:38] Wayne Green:  
 For sure.
@@ -2585,7 +2603,13 @@ Hi. Good morning. You had a little glitch too on the West Coast. On- I'm listeni
 But it's not Y2K related.
 
 [02:28:19] Caller 14:  
-Well, I'm just. I have a question about antennas. All right. I live in apartments, so I can't really do this experiment. I was surfing the internet and I came across this article called "Experiment with Ground Antennas." Now, instead of an aerial antenna, what they suggested to do was you take a copper, like a two-foot copper pipe, and put it and basically drive it, you know, into the ground. And then you take a wire from that copper pipe and attach it to your antenna on your radio. And what they're saying, what happens is that over a course of days, it starts to saturate. It starts to bring in radio signals from instead of it bouncing off and on that radio. I don't know that much about it, but instead of it bouncing off the atmosphere and whatever it does, it brings it in direct lines. And as these days go by, you start to you get these signals that you never would have on your radio coming. Really small signals coming in and becoming larger and larger and larger. Have you ever heard about anything like that? Or and it would be underground.
+Well, I'm just. I have a question about antennas.
+
+[02:28:25] Art Bell:  
+All right.
+
+[02:28:25] Caller 14:  
+I live in apartments, so I can't really do this experiment. I was surfing the internet and I came across this article called "Experiment with Ground Antennas." Now, instead of an aerial antenna, what they suggested to do was you take a copper, like a two-foot copper pipe, and put it and basically drive it, you know, into the ground. And then you take a wire from that copper pipe and attach it to your antenna on your radio. And what they're saying, what happens is that over a course of days, it starts to saturate. It starts to bring in radio signals from instead of it bouncing off and on that radio. I don't know that much about it, but instead of it bouncing off the atmosphere and whatever it does, it brings it in direct lines. And as these days go by, you start to you get these signals that you never would have on your radio coming. Really small signals coming in and becoming larger and larger and larger. Have you ever heard about anything like that? Or and it would be underground.
 
 [02:29:28] Wayne Green:  
 I think this is a prime candidate for an April issue.
@@ -3296,7 +3320,13 @@ Yeah. How you doing? I just wanted to ask a question about the cold fusion.
 Yes.
 
 [02:59:30] Caller 24:  
-Would it be putting out less pollution than burning oil and all that kind of other stuff? Of course. All right. I mean, I wanted to make a comment. Why wouldn't anybody support it if it'd make less pollution in the air when everybody's, you know, screaming about saving the planet and says instead of cutting it out.
+Would it be putting out less pollution than burning oil and all that kind of other stuff?
+
+[02:59:35] Art Bell:  
+Well, of course.
+
+[02:59:36] Caller 24:  
+Of- All right. I mean, I wanted to make a comment. Why wouldn't anybody support it if it'd make less pollution in the air when everybody's, you know, screaming about saving the planet and says instead of cutting it out.
 
 [02:59:48] Art Bell:  
 Let's say that you're a cigar chomping millionaire down in Texas that pumps oil out of the ground. Okay. Would you be supporting it?

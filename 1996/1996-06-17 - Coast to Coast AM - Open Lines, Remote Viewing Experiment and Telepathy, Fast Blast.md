@@ -683,7 +683,13 @@ Has what?
 Two songs written about it.
 
 [00:40:27] Art Bell:  
-Two songs? Oh yeah, there are several songs running around. And I was interviewed in Sacramento the other day by my affiliate KSTE in Sacramento, and they've got a really cool chupacabra song, and they're supposed to be sending it to me, so we'll see. They're funny. The chupacabra is a wonderful thing. It's good for us. We need monsters, and the chupa is a great one.
+Two songs? Oh yeah, there are several songs running around.
+
+[00:40:30] Caller 8 (Luisa):  
+Mm-hmm.
+
+[00:40:30] Art Bell:  
+Um, and I was interviewed in Sacramento the other day by my affiliate KSTE in Sacramento, and they've got a really cool chupacabra song, and they're supposed to be sending it to me, so we'll see. They're funny. The chupacabra is a wonderful thing. It's good for us. We need monsters, and the chupa is a great one.
 
 [00:40:54] Caller 8 (Luisa):  
 Well, they made they they made it a real legend now.
@@ -1600,7 +1606,7 @@ So I got the chance to call you finally.
 Well, did you have any trouble with our international line?
 
 [01:14:08] Caller 18 (Salim):  
-Not at all. That's the first ring.
+Not at all. That's- that's the first ring.
 
 [01:14:10] Art Bell:  
 The first ring? Well, that's-
@@ -5657,13 +5663,13 @@ Do your friends and your mate comment on it often in that regard?
 They understand it.
 
 [03:18:26] Caller 204 (Mitch):  
-I see. Well, I don't. I don't know you as well as they do, obviously. But wow, okay,
+I see. Well, I don't. I don't know you as well as they do, obviously. But wow, okay.
 
 [03:18:30] Art Bell:  
-Nowhere near as well. Well,
+No- nowhere near as well.
 
 [03:18:33] Caller 204 (Mitch):  
-when it comes to demonology and Lucifer and his playmates. I don't know. I just got the impression from you know just general comments you make, not joking or anything like that. That you know you really didn't take that part of the scriptures that seriously.
+Well, when it comes to demonology and Lucifer and his playmates. I don't know. I just got the impression from you know just general comments you make, not joking or anything like that. That you know you really didn't take that part of the scriptures that seriously.
 
 [03:18:48] Art Bell:  
 Well, if you've heard me get serious, Curious about my belief in God. Why would? How could I believe in God, which you've heard me say many times, and not believe in the opposite force?

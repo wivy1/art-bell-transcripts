@@ -95,10 +95,16 @@ You can teach. Now I'm not saying everybody, but you know the light. You know th
 You're talking about something the magnitude of the Phoenix Lights.
 
 [00:10:30] The Amazing Kreskin:  
-Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, I've been interviewed by people, reporters in Ireland and England, are saying, well, we got the map in front of us. Can you point to them, Jesus? I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any. Okay, just get it straight.
+Yeah, and yes, and I don't, and I think it will take place. Now, they've asked me just three hours ago, I've been interviewed by people, reporters in Ireland and England, are saying, well, we got the map in front of us. Can you point to them, Jesus? I'm not. Forgive me, I didn't mean to put it that way, but I'm not. I don't have contact with any-
 
-[00:10:49] Art Bell:  
-But I also have to say, it was Nevada, right?
+[00:10:48] Art Bell:  
+Okay, just to get it straight-
+
+[00:10:49] The Amazing Kreskin:  
+But I also have to say-
+
+[00:10:50] Art Bell:  
+It was Nevada, right?
 
 [00:10:52] The Amazing Kreskin:  
 Yeah, it's going to be on the desert in Nevada, outside the suburbs and the outskirts of Las Vegas, and I think that the amount of UFOs, it's not going to be some star shower, you know, misinterpreted as all kinds of lights. I think will only number three or four, but it will be either this, and I said this in March, and there were full stories. Then it'll be in March or June, but I did something further.
@@ -1055,7 +1061,13 @@ I can vouch for the fact that the guest who put us in contact with you is a reli
 Very intelligent person, by the way.
 
 [01:09:21] Art Bell:  
-So, oh yes, very intelligent person. You know, I can say all that much. I know is true. So, yeah, that gives you some credibility in terms of being who you say you are. For me-
+So, oh yes, very intelligent person. You know, I can say all that much. I know is true.
+
+[01:09:26] Gabriel:  
+Mm-hmm.
+
+[01:09:26] Art Bell:  
+So, yeah, that gives you some credibility in terms of being who you say you are. For me-
 
 [01:09:32] Gabriel:  
 I understand.
@@ -1616,7 +1628,13 @@ Yes, you can pick those up pretty cheap, actually. Considering, I mean, when you
 Do you fly?
 
 [01:33:44] Gabriel:  
-Always? No, I don't. I don't. I do not. As many things as I do, and I consider myself to be quite multi multifaceted. That's not one of them. No, no, it never has been. I'm great with a boat. I'm fantastic with a boat, but no, when it comes to that, my area of emphases is aggressive driving, offensive driving.
+Always? No, I don't. I don't. I do not. As many things as I do, and I consider myself to be quite multi multifaceted-
+
+[01:33:52] Art Bell:  
+That's not one of them.
+
+[01:33:53] Gabriel:  
+No, no, it never has been. I'm great with a boat. I'm fantastic with a boat, but no, when it comes to that, my area of emphases is aggressive driving, offensive driving.
 
 [01:34:06] Art Bell:  
 So then you've got to have access to pilots who understand the tenuous situation they're putting themselves in, right?

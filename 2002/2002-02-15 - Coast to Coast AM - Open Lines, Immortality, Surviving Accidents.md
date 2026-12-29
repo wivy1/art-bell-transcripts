@@ -910,10 +910,16 @@ Well, turn it off. The volume is the way to do it. Turn it all the way down. Too
 I'm here. Sorry. Okay, I fast-blasted you, and I was just calling about CC the cat.
 
 [01:02:49] Art Bell:  
-Oh, the new CC kitten, the cloned cat. Yes,
+Oh, the-
+
+[01:02:50] Caller 11 (Susan):  
+The kitten.
+
+[01:02:50] Art Bell:  
+The, the, the new CC kitten, the cloned cat. Yes.
 
 [01:02:55] Caller 11 (Susan):  
-Absolutely. I was kind of shocked about the eccentric that was doing that study just so he could rip people off to make clones of their beloved pets and have them.
+Absolutely. I was kind of shocked about the rich eccentric that was doing that study just so he could rip people off to make clones of their beloved pets and have them.
 
 [01:03:09] Art Bell:  
 Well, necessarily, it's not necessarily a ripoff. I mean, if you want a clone of your pet and you've got the bucks and you're willing to do it, then hey, more power to you.
@@ -2824,7 +2830,13 @@ Sure.
 I'm calling you from Niagara Falls, listening to WNED in Buffalo.
 
 [02:39:28] Art Bell:  
-Niagara Falls. Oh yes.
+Niagara Falls.
+
+[02:39:29] Caller 36:  
+Yeah.
+
+[02:39:29] Art Bell:  
+Oh yes.
 
 [02:39:30] Caller 36:  
 Love your show. Listen, I've been a listener to your show since about November.
@@ -2929,10 +2941,10 @@ Hey, is this the Art Bell show?
 That would be the place. Yes.
 
 [02:43:24] Caller 38:  
-Okay.
+Okay. Uh, what I want-
 
 [02:43:25] Art Bell:  
-Turn your radio off, please.
+Turn, turn your radio off, please.
 
 [02:43:28] Caller 38:  
 Excuse me.
@@ -3196,7 +3208,7 @@ Yep, yep, yep, yep.
 That's what they call the big one. Yes.
 
 [02:52:36] Caller 41:  
-Yeah. Well, that's we'll start it, but there's also a lot of more disturbing things like that will bring the United States to the East.
+Yeah. Well, this will start it, but there's also a lot of more disturbing things like, um, that will bring the United States to its knees.
 
 [02:52:45] Art Bell:  
 Well, gee whiz, for somebody who claims not to be psychic, that's quite a prediction. Listen, well, we're out of time. If I'm reading your accent correctly, you are a Canadian.

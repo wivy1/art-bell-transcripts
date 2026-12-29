@@ -221,7 +221,13 @@ No, no, no, no.
 But rather have an open forum that would create a way of bringing witnesses forward to get at the real facts of this whole UFO encounter.
 
 [00:42:07] Art Bell:  
-Yes, but obviously for balance and for consideration of the federal judges, there would have to be one side which would be presenting the, I suppose, skeptical side, huh?
+Yes, but obviously -
+
+[00:42:08] John Mack:  
+Domain.
+
+[00:42:09] Art Bell:  
+For balance and for consideration of the federal judges, there would have to be one side which would be presenting the, I suppose, skeptical side, huh?
 
 [00:42:18] John Mack:  
 Sure, exactly, exactly. So you'd have people that would say, "No, there's nothing going on here, and this is all a figment of people's imagination." And then you'd have the evidence presented, and it could be quite extraordinary.

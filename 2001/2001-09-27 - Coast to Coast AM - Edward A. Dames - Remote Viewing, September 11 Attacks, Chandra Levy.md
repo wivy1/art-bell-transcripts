@@ -44,13 +44,25 @@ They've got nothing.
 Right. Yeah, it's what it sounds like.
 
 [00:12:27] Caller 1 (Alex):  
-That's cool. That's about all I had.
+That's cool. That's about all I had for you tonight.
 
 [00:12:30] Art Bell:  
-All right, my friend. Thank you very much. Take care. Wildcard line, you are on the air. Hello. Hello. Hello. Yes, sir.
+All right, my friend.
+
+[00:12:31] Caller 1 (Alex):  
+All right, I'll talk to you later.
+
+[00:12:31] Art Bell:  
+Thank you very much. Take care. Wildcard line, you are on the air. Hello. Hello.
+
+[00:12:38] Caller 2 (Jacob):  
+Hello.
+
+[00:12:39] Art Bell:  
+Yes, sir.
 
 [00:12:40] Caller 2 (Jacob):  
-Yes. Is this open line?
+Yes. Is this open lines?
 
 [00:12:42] Art Bell:  
 Yes, and you're on.

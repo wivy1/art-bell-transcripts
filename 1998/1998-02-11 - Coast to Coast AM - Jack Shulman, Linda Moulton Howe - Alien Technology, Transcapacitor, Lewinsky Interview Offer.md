@@ -317,10 +317,16 @@ It was less than a quarter of a mile and about 500 feet in the air.
 What did it do?
 
 [00:33:50] Caller 6 (Norm):  
-Okay, it was tumbling. It was hovering there, just hovering. But it was tumbling while it was hovering, like you take a quarter and you toss it.
+Okay, it was tumbling. It was hovering there, just hovering. But it was tumbling while it was hovering, like you take a quarter-
+
+[00:33:57] Art Bell:  
+Yeah.
+
+[00:33:58] Caller 6 (Norm):  
+And you toss it in the air.
 
 [00:33:59] Art Bell:  
-No, I understand.
+No, I understand. Tumbling.
 
 [00:34:01] Caller 6 (Norm):  
 Thank you.
@@ -1214,7 +1220,13 @@ Well, we have created a transistor.
 Huh?
 
 [02:07:53] Jack Shulman:  
-We have created a transistor test rig. One of the things that's bothering me, Linda. One of the things that's bothering me about the path that you're pursuing at this point is that you're personalizing this effort. And, Art, also, I take exception to the suggestion that not everything on our website is accurate. I take that as actually not so.
+We have created a transistor test rig. One of the things that's bothering me about-
+
+[02:07:55] Linda Moulton Howe:  
+Well, it's a color drawing.
+
+[02:07:56] Jack Shulman:  
+No, Linda. One of the things that's bothering me about the path that you're pursuing at this point is that you're personalizing this effort. And, Art, also, I take exception to the suggestion that not everything on our website is accurate. I take that as actually not so.
 
 [02:08:10] Art Bell:  
 Okay. Well, you seem to concede that there might be some things that, whereas Linda suggested, not quite right.

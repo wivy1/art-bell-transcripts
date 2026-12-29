@@ -2800,7 +2800,13 @@ Well, professor, I'm not sure what verse you're referring to.
 Well, I'm not sure exactly what the verse is, but it's in there. That was one of the ones that stood out in my. Let's consider an immortal being, which means that nothing can hurt it. What values could it possibly have? Why would it do anything? Why do? Why does anything alive do anything? The reason it does anything is to keep from being dead, to keep existing. The reason that I eat is not because I'm is not because I like the food, is because I want to live. The reason that I move, the reason I'm talking to you, the reason I'm able to talk, is because I want to live. And an immortal being, something that cannot be harmed, will have no reason to do anything. It will become a rock. A rock is an immortal being. It has no reason to do anything. That is what any immortal being will be.
 
 [03:29:16] Art Bell:  
-Caller, we. Well, I appreciate your call. We're woefully short on time. You should have been here earlier.
+Caller, we...
+
+[03:29:16] Caller 20 (Dave):  
+Absolutely nothing.
+
+[03:29:17] Art Bell:  
+Well, I appreciate your call. We're woefully short on time. You should have been here earlier.
 
 [03:29:22] Caller 20 (Dave):  
 I tried to get in earlier. Thank you.

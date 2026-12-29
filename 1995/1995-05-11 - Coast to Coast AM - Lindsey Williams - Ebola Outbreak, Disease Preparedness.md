@@ -859,11 +859,8 @@ All right, to redrench this ground, and then we're going to the phones, Lindsey.
 
 What value would there be to tell the American people that? Put them into a steep panic, and with God knows what results. In other words, it's not going to help anybody find a cure, and I'm sure they're working hard on that or a better way to stop it. If anything, panic would probably spread it faster.
 
-[01:38:00] Unknown Speaker 2:  
-Aren't?
-
 [01:38:00] Lindsey Williams:  
-I'm glad they aren't telling the truth. In fact, if there happens to be any person listening tonight from the Center for Disease Control, my advice would be: please don't tell the facts exactly as they are, because this is the most lethal virus that medical science has ever come in contact with. We who have been lecturing on this subject for the past two years and writing books and articles on it have hoped that this particular one, the Ebola virus, would not break out. I mean, I hope this doesn't go any further. I want it to stop right where it is.
+Well, Art, I'm glad they aren't telling the truth. In fact, if I- if there happens to be any person listening tonight from the Center for Disease Control, my advice would be: please don't tell the facts exactly as they are, because this is the most lethal virus that medical science has ever come in contact with. We who have been lecturing on this subject for the past two years and writing books and articles on it have hoped that this particular one, the Ebola virus, would not break out. I mean, I hope this doesn't go any further. I want it to stop right where it is.
 
 Let's take something like strep A and the flesh-eating disease and go back to simple things.
 
@@ -1332,10 +1329,10 @@ I haven't heard of any.
 Do you think that will happen?
 
 [02:16:39] Lindsey Williams:  
-I think that that could be mutations that more and more, because of these weakened immune systems and the antibiotics and the vaccinations. I think we can expect most anything to pop up most any place in the world. Okay.
+I think that that could be mutations that more and more, because of these weakened immune systems and the antibiotics and the vaccinations. I think we can expect most anything to pop up most any place in the world.
 
-[02:16:53] Caller 7:  
-One more question about the Ebola Reston, Reston, when the-
+[02:16:52] Caller 7:  
+Okay. One more question about the Ebola Reston, Reston, when the-
 
 [02:16:57] Art Bell:  
 Yes.
@@ -1369,7 +1366,7 @@ This is something you have to go into the laboratory. You need to look into the 
 [02:20:36] Art Bell:  
 All right, I'm going to hold on to you for 30 more minutes. I just wanted to be sure we got all that out because so much of the content is so serious, Lindsey. Hold on, we'll be right back with you. I'm going to take an hour with my audience because I am going on vacation after this program this morning. But we'll do another half hour of your phone calls and Lindsey Williams subject subject. I'm sorry to say, Ebola. We'll be right back.
 
-[02:21:58] Unknown Speaker 3:  
+[02:21:58] Unknown Speaker 2:  
 We shouldn't
 
 [02:22:50] Art Bell:  

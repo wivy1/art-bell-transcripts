@@ -2515,7 +2515,7 @@ That would be like taking out a tiny percentage of fundamentalist Christians and
 Right.
 
 [02:17:33] Art Bell:  
-Well, you're saying, you keep saying of every religion that the only problems are going to be a tiny, tiny percentage. But gosh darn it, you guys. I'm telling you right now, this tiny percentage, first of all, I'm not so sure it's so tiny. And secondly, they're definitely not quiet. They are the most aggressive, verbose, active people that you're ever going to want to meet your whole life. And you can't trivial— you can't marginalize these people. I'm telling you right now.
+Right. Well, you're saying, you keep saying of every religion that the only problems are going to be a tiny, tiny percentage. But gosh darn it, you guys. I'm telling you right now, this tiny percentage, first of all, I'm not so sure it's so tiny. And secondly, they're definitely not quiet. They are the most aggressive, verbose, active people that you're ever going to want to meet your whole life. And you can't trivial— you can't marginalize these people. I'm telling you right now.
 
 [02:18:06] Richard C. Hoagland:  
 We're not marginalizing; we're talking to them.

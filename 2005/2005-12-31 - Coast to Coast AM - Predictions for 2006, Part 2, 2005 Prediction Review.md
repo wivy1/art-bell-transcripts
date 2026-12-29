@@ -2616,7 +2616,7 @@ Sure.
 And that is that at some point during the year, we're going to see military jets scrambled here in the United States. And it'll be at night, and we'll- there'll be videotapes from different news crews of the weapons going live. I mean, firing the tracers and the machine guns. We won't know.
 
 [01:49:31] Art Bell:  
-Let's back up a little bit. Jets scramble in response to what? A UFO? An invasion? Or what?
+All right, let's back up a little bit. Jets scramble in response to what? A UFO? An invasion? Or what?
 
 [01:49:38] Caller 47 (Chris):  
 It's that's unfortunately the prediction and the vision that I have. That they never explain it. You just see the jets going and the you know the tracers and everything. And you're going to be able like see it on CNN and stuff. They'll show the jets and the fire, but they won't show exactly what they're shooting at.

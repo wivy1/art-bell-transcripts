@@ -599,13 +599,25 @@ The sensation that you got there. Have you ever been surprised by the moon? It's
 Sure.
 
 [00:25:20] Mel Waters:  
-You get that eerie sense, and then your brain puts together that it is the moon.
+You get that eerie sense, and then-
+
+[00:25:22] Art Bell:  
+Sure.
+
+[00:25:23] Mel Waters:  
+Then your brain puts together that it is the moon.
 
 [00:25:30] Art Bell:  
 Yeah, sure. That's happened to everybody.
 
 [00:25:32] Mel Waters:  
-You get, but that feeling is like the you get you got that feeling a lot around the hole there. Oh, that's you. You felt that feeling. It was that kind of feeling that you would have. You get that sense that you were constantly surprised by the moon during the day or during the night. It didn't matter if the moon was in, the moon was out. It didn't matter. That was the sensation, and I finally was able to nail it down. It occurred to me, and I said, "That's the same feeling I used to get." You know, when I was at my property, it was that strange feeling.
+You get, but that feeling is like the you get you got that feeling a lot around the hole there.
+
+[00:25:40] Art Bell:  
+Oh.
+
+[00:25:41] Mel Waters:  
+That's you. You felt that feeling. It was that kind of feeling that you would have. You get that sense that you were constantly surprised by the moon during the day or during the night. It didn't matter if the moon was in, the moon was out. It didn't matter. That was the sensation, and I finally was able to nail it down. It occurred to me, and I said, "That's the same feeling I used to get." You know, when I was at my property, it was that strange feeling.
 
 [00:26:06] Art Bell:  
 Well, you said there was one other thing too that happened with that hole that was unusual. Besides the story about the dog,
@@ -1481,7 +1493,13 @@ Yes, millions.
 Yes, and the people of reserve received this. It was an Indian concoction. We're just fine, and no problems whatsoever.
 
 [00:56:13] Art Bell:  
-But I mean, you have been, pardon the pun, kicked in the teeth over this now, and so why do you want to keep pursuing it? I mean, if you keep going after this,
+But I mean, you have been, pardon the pun, kicked in the teeth over this now,
+
+[00:56:18] Mel Waters:  
+Yes.
+
+[00:56:18] Art Bell:  
+And so why do you want to keep pursuing it? I mean, if you keep going after this,
 
 [00:56:23] Mel Waters:  
 It doesn't matter at this point in a lot of ways. I'm 68 years old,
@@ -1706,7 +1724,13 @@ I mean, it's incredible. People told me they had drinks named after all of this 
 Mel's Hole drinks?
 
 [01:05:26] Mel Waters:  
-Yeah, you know, in the various bars in town in Ellensburg, and I mean, it was quite a remarkable phenomenon out there. It was really amazing. It's I couldn't, you know, I you know, it really created quite a stir out in that part of the country.
+Yeah, you know, in the various bars in town in Ellensburg, and I mean, it was quite a remarkable phenomenon out there.
+
+[01:05:37] Art Bell:  
+Huh.
+
+[01:05:37] Mel Waters:  
+It was really amazing. It's I couldn't, you know, I you know, it really created quite a stir out in that part of the country.
 
 [01:05:49] Art Bell:  
 Well, you know, have you tried? This is a key question. Have you tried to go back to the hole or the property where the hole is?
@@ -1781,7 +1805,19 @@ Well, we've covered a lot of that.
 Okay, can I say this? There is a very, very, very strong connection with the Heaven's Gate incident and my property.
 
 [01:07:47] Art Bell:  
-Well, okay, I will say this. You wanted to make contact with anyone who saw Marshall Applewhite up in that Ellensburg area prior to the last appearance on Coast to Coast. By the way, Mel, for your original appearance here was- damn, I had it here.
+Well, okay, I will say this. You wanted to make contact with anyone who saw Marshall Applewhite
+
+[01:07:53] Mel Waters:  
+Mm-hmm.
+
+[01:07:54] Art Bell:  
+Up in that Ellensburg area
+
+[01:07:55] Mel Waters:  
+Yes.
+
+[01:07:56] Art Bell:  
+Prior to the last appearance on Coast to Coast. By the way, Mel, for your original appearance here was- damn, I had it here.
 
 [01:08:05] Mel Waters:  
 In February of '97.

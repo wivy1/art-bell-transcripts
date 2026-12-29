@@ -1909,10 +1909,13 @@ Let me tell you something, and everybody else at the same time. I was mailed, so
 Yes,
 
 [02:24:13] Art Bell:  
-Don't come looking because it's already happened. That's right, and it's
+Don't come looking because it's already happened.
 
-[02:24:17] Jonathan Reed:  
-And it's already in a safe place beyond my control. So-
+[02:24:16] Art Bell:  
+And, um-
+
+[02:24:16] Jonathan Reed:  
+That's right. And it's, and it's already in a safe place beyond my control. So-
 
 [02:24:22] Art Bell:  
 I don't blame you. I don't blame you a bit.
@@ -2128,10 +2131,25 @@ Yes, I can play it.
 Play it.
 
 [02:41:25] Jonathan Reed:  
-Part of it. Okay, it's a little difficult to hear, but you'll hear me in the background.
+Part of it. Okay, it's a little-
+
+[02:41:26] Art Bell:  
+Go ahead.
+
+[02:41:26] Jonathan Reed:  
+Difficult to hear, but you'll hear me in the background.
 
 [02:41:29] Art Bell:  
-Go for it. I do. Wow. All right.
+Go for it.
+
+[02:41:37] Jonathan Reed:  
+I do.
+
+[02:41:44] Art Bell:  
+Wow.
+
+[02:41:45] Jonathan Reed:  
+All right.
 
 [02:41:46] Jonathan Reed:  
 That's actually his.
@@ -2392,10 +2410,10 @@ Mega Dittos or I'm sorry, Mega Roswells to you, Art.
 Mega Roswells. Thank you.
 
 [02:58:59] Caller 8:  
-Hey, Doctor Reed. Real quick, I'll cut to the chase and listen off the air, but obviously, Freddie has turned your life upside down and many others around you. If you could take it all back, would you? Would you? Would you not want to be the one that had to deliver the message?
+Hey, Doctor Reed. Real quick, I'll cut to the chase and listen off the air, but obviously, Freddie has turned your life upside down and many others around you. If you could take it all back, would you? Would you? Would you not want to be the one that had to deliver the message? Thank you.
 
 [02:59:19] Art Bell:  
-Thank you. What a great question. Thank you. Great question. If you could undo it all, if you could just have it disappear, kind of like you do with a bracelet, would you do that?
+What a great question. Thank you. Great question. If you could undo it all, if you could just have it disappear, kind of like you do with a bracelet, would you do that?
 
 [02:59:30] Jonathan Reed:  
 Well, on one side of that question, absolutely. I had a great life prior to this. I had all the things that represent the American dream. But since then, since all that was taken away, what I was left with was the ability to see beyond what life I had before. And now I know that there is so much more to this life. There is so much, shall we say, miracles everywhere, and I'm not talking about religion. I'm talking about the magic of life, of nature itself.

@@ -1332,7 +1332,7 @@ Okay, okay.
 There you go, `nealadams.com`.
 
 [02:38:25] Neal Adams:  
-And you can go to the Coast to Coast website, and they have stuff there. They have a bunch.
+And you can go to the Coast to Coast website, and they have stuff there. They have a bunch of videos there.
 
 [02:38:30] Caller 16:  
 Do you have a beard?

@@ -974,7 +974,13 @@ Really?
 Yes. He described that that after his death, when he first arrived, he arrived in a place that to him looked just as real as our physical world does to us. In an area of that belief system territory that was probably very much like an inner city just thick with thieves, and that he spent his time doing his best not to be stolen from and stealing from everyone he could. Over a period of time, formed a relationship with a woman who was also there, and the two of them sort of worked various cons together.
 
 [01:15:35] Art Bell:  
-Really, really, yeah. So, in other words, this is really interesting. There is no traditional heaven and no traditional hell.
+Really? Really?
+
+[01:15:37] Bruce Moen:  
+Yeah.
+
+[01:15:37] Art Bell:  
+So, in other words, this is really interesting. There is no traditional heaven and no traditional hell.
 
 [01:15:53] Bruce Moen:  
 Oh, those are those certainly exist there also.

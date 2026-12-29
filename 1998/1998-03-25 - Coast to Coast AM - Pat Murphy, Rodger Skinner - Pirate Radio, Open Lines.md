@@ -460,7 +460,13 @@ Well, I broadcast beautiful music, Guy Lombardo, Russ Morgan, stuff like that.
 Elevator music.
 
 [00:23:29] Caller 2 (Gene):  
-Ah, that's what you guys like to call it. Just people who have no, no, no. You no case, right? No case in real music kind of thing. And no, I most of the time, I if they were to break the door down, I would give the Funny Cookie Company the excuse that I'm running tests. I'm testing this exciter out here, which I did not connect the dummy load. Oops! I have to reconnect the antenna or something like that.
+Ah, that's what you guys like to call it. Just people who have no, no-
+
+[00:23:33] Art Bell:  
+You, no taste, right?
+
+[00:23:34] Caller 2 (Gene):  
+As I say, no taste in real music kind of thing. And no, I most of the time, I if they were to break the door down, I would give the Funny Cookie Company the excuse that I'm running tests. I'm testing this exciter out here, which I did not connect the dummy load. Oops! I have to reconnect the antenna or something like that.
 
 [00:23:55] Art Bell:  
 Well, I've always felt that the best defense is insanity. If you have commercial licenses, the best defense is insanity.
@@ -537,7 +543,13 @@ I'm doing okay.
 The reason why I'm calling is I'm a pirate. I guess use the word properly.
 
 [00:27:35] Art Bell:  
-Yeah, I mean let's not. I don't like dandy around. If you're a pirate, you're a pirate. Where are you? Roughly,
+Yeah, I mean, let's not, let's not-
+
+[00:27:38] Caller 3:  
+I don't like-
+
+[00:27:38] Art Bell:  
+Bandy around. If you're a pirate, you're a pirate. Where are you? Roughly?
 
 [00:27:43] Caller 3:  
 I'm in the- I'm close to New Jersey. Let's put it that way.
@@ -977,7 +989,13 @@ Our congressman. Yes, I have heard that.
 Oh, okay.
 
 [00:46:57] Art Bell:  
-Yes, he passed away. I'm sorry to say, he had a very aggressive form of cancer, and we knew that was coming. Yes. So another sad death.
+Yes, he passed away. I'm sorry to say, he had a very aggressive form of cancer, and we knew that was coming.
+
+[00:47:05] Caller 7 (Sluggo):  
+Yes.
+
+[00:47:06] Art Bell:  
+So another sad death.
 
 [00:47:08] Caller 7 (Sluggo):  
 Yes, it is. I knew him. He was a really fine man.
@@ -1062,7 +1080,13 @@ We were really amazed. We didn't get any call letters. We couldn't tell what sta
 Yeah, you might have been near one, or you might have had a length of wire between your guitar and the amp that was resonant on the frequency being broadcast. You know,
 
 [00:49:23] Caller 8 (Ed):  
-Definitely that was it. Yeah. Yep. We used to get KOMA for a long time back there too, nice and strong, Oklahoma City,
+Definitely that was it. Yeah.
+
+[00:49:25] Art Bell:  
+Yep.
+
+[00:49:26] Caller 8 (Ed):  
+We used to get KOMA for a long time back there too, nice and strong, Oklahoma City,
 
 [00:49:30] Art Bell:  
 Oklahoma City, of course, 1520.

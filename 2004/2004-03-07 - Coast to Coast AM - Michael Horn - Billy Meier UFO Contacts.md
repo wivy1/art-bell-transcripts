@@ -474,7 +474,13 @@ All right, they're at `www.theyfly.com`, correct? All right, we've got a link to
 Now it's possible I'm trying to bring up the website. You know, whenever anybody goes there,
 
 [00:50:41] Art Bell:  
-We may have another notch. We have a great. I'm sorry, we took your website down. Oh boy! It does happen a lot. Your website will eventually get back on its feet.
+We may have another notch. We have a great. I'm sorry, we took your website down.
+
+[00:50:48] Michael Horn:  
+Oh boy!
+
+[00:50:48] Art Bell:  
+Happens all the time. It does happen a lot. Your website will eventually get back on its feet.
 
 [00:50:55] Michael Horn:  
 It'll come back up. And just to tell people everything that I'm, you know, kind of motor mouthing through here tonight. I have put on a two-hour DVD where they can actually read the stuff and hear the stuff and go through it, and they don't have to. They can do all this research themselves.
@@ -1433,7 +1439,13 @@ You're going to give me more excuses, which you have for three years.
 I'm not giving you excuses. I'm just telling you that that doesn't count. We need him to submit the material.
 
 [02:02:41] Michael Horn:  
-No, you don't need it, sir. It was examined by experts whose credentials exceed yours by light years. Well, why not? And you have claimed that this man is a fraud. You have defamed him along with all these other second-rate pseudoscientists, and you don't prove it. Would you please?
+No, you don't need it, sir. It was examined by experts whose credentials exceed yours by light years.
+
+[02:02:46] Art Bell:  
+Well, why not?
+
+[02:02:46] Michael Horn:  
+And you have claimed that this man is a fraud. You have defamed him along with all these other second-rate pseudoscientists, and you don't prove it. Would you please?
 
 [02:02:54] Caller 1 (Vaughn):  
 You have yet to provide the metal to us that you claim that's available.

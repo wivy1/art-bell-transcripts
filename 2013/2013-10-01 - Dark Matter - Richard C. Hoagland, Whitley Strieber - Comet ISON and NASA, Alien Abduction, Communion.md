@@ -767,7 +767,13 @@ Yeah, I'm sorry, Art. I don't know how that happened. I must apologize.
 Somebody dialed the number.
 
 [01:05:41] Whitley Strieber:  
-Well, somebody dialed another number in here. I had thought I had turned that line off. I'm very sorry. Anyway, here I am in this situation. The
+Well, somebody dialed another number in here. I had thought I had turned that line off. I'm very sorry. Anyway -
+
+[01:05:51] Art Bell:  
+All right.
+
+[01:05:52] Whitley Strieber:  
+Here I am in this situation. The
 
 [01:05:56] Art Bell:  
 You said it looked like an insect.

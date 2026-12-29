@@ -940,7 +940,7 @@ Good.
 Where are you?
 
 [01:31:12] Caller 3:  
-It's a pleasure to listen to you. It's a very stimulating conversation.
+Pleasure to listen to you. It's a very stimulating conversation here.
 
 [01:31:15] Art Bell:  
 Yes. Where Where are you?

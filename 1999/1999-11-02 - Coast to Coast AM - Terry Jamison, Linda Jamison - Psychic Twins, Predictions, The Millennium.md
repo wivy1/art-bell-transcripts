@@ -2128,13 +2128,10 @@ Oh yeah, this is Doug from Omaha, Nebraska.
 Hi, Doug.
 
 [02:00:20] Caller 23 (Doug):  
-Yeah, I was wondering if there'd be a disarmament of America.
-
-[02:00:23] Caller 23 (Doug):  
-Anytime.
+Yeah, I was wondering if there'd be a disarmament of America anytime soon.
 
 [02:00:23] Unknown Speaker 49:  
-What's the question?
+What was the question?
 
 [02:00:24] Art Bell:  
 He's wondering whether America is going to disarm.

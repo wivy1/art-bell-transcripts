@@ -1150,7 +1150,19 @@ Anyway, I'm calling regarding Bob Dole and his electability. First of all, I vot
 By the way, I I don't. By the way, I don't mind admitting it. I also voted for Bob Dole in the primaries.
 
 [01:17:54] Caller 17:  
-And you know, he's a great guy. You know, he's a superb guy. He served our country in the military. He's a war hero. Yes. Yet when it comes down to it, you know, he just says, "Well, Bob Dole stands for you know clean air and good schools." He never really goes into it. I know. He never really articulates what would make a person want to vote for him.
+And you know, he's a great guy. You know, he's a superb guy. He served our country in the military.
+
+[01:17:59] Art Bell:  
+Mm-hmm.
+
+[01:18:00] Caller 17:  
+He's a war hero.
+
+[01:18:01] Art Bell:  
+Yes.
+
+[01:18:02] Caller 17:  
+Yet when it comes down to it, you know, he just says, "Well, Bob Dole stands for you know clean air and good schools." He never really goes into it. I know. He never really articulates what would make a person want to vote for him.
 
 [01:18:14] Art Bell:  
 I know.
@@ -1861,7 +1873,13 @@ Yes. But you know, regarding this, President Clinton and the Filegate, as you co
 Yes.
 
 [01:58:40] Caller 27 (Monterey Dave):  
-It's just another red herring you guys are dreaming up. Really. And I saw the most beautiful sight today: a red, white.
+It's just another red herring you guys are dreaming up, and, and I saw-
+
+[01:58:44] Art Bell:  
+Really?
+
+[01:58:46] Caller 27 (Monterey Dave):  
+And I saw the most beautiful sight today: a red, white, blue-
 
 [01:58:48] Art Bell:  
 You mean Craig Livingstone yesterday fell on his political sword for no reason at all?
@@ -2206,7 +2224,13 @@ Oh, great, great. Now, I just want to-I have a little, a few philosophies I'd li
 Too too long an acronym. There's a problem with it right there.
 
 [02:23:05] Caller 31 (Rex):  
-Well, how about the United Earth Committee? That's better. Okay, United Earth Committee. Well, I figure there's four laws.
+Well, how about the United Earth Committee?
+
+[02:23:07] Art Bell:  
+That's better.
+
+[02:23:08] Caller 31 (Rex):  
+Okay, United Earth Committee. Well, I figure there's four laws.
 
 [02:23:11] Art Bell:  
 See, the liberals have a way of coming up with good acronyms like Earth First. You know, I mean that has a real ring to it. Even though it politically is off the left bank, it has a good ring. They're good with acronyms. Earth First. It has kind of a ring to it. Everybody would say that. It's like saying Motherhood First, right? Earth First. It sounds so good. West of the Rockies, you're on the air.

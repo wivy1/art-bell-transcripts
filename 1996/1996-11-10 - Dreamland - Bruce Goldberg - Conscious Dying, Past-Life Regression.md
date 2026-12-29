@@ -492,7 +492,7 @@ Okay, well, again, by our definition, technically the chicken without the head, 
 Instantly.
 
 [00:33:03] Bruce Goldberg:  
-But you see, but the heart-
+But you see, but the heart's still beating.
 
 [00:33:04] Art Bell:  
 The neural act- the neural activity would instantly-

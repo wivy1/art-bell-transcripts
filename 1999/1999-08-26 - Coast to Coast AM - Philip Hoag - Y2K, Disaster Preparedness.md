@@ -2089,10 +2089,22 @@ Now wait a minute, Philip. There's treaties against that.
 Well-
 
 [01:52:32] Art Bell:  
-You're telling me that we've broken- they've broken- People have broken that treaty and have nuclear weapons in orbit?
+You're telling me that we've broken- they've broken-
+
+[01:52:34] Philip Hoag:  
+They broke it.
+
+[01:52:34] Art Bell:  
+People have broken that treaty and have nuclear weapons in orbit?
 
 [01:52:38] Philip Hoag:  
-That's correct. They also have. I have pictures in my book, illustrations from the Defense Department of their satellite kill weapons. And the first thing they'll do is go after our reconnaissance satellites. And you know, and I've got a scenario in my book, a chapter on a, you know, an attack on the U.S., a nuclear attack on the U.S. How, you know, I speculate that you know the Yeltsin would call up and said, "Oh, there's been a terrible disaster in space. This space station has exploded. Please bear with us." You know, and that's after they detonate a device over the North American continent about 100 to 200 miles up, and it blankets the entire North American continent with electromagnetic pulse. It burns out all unprotected electronics, creates mass confusion.
+That's correct. They also have- I have
+
+[01:52:40] Art Bell:  
+Shocking.
+
+[01:52:40] Philip Hoag:  
+pictures in my book, illustrations from the Defense Department of their satellite kill weapons. And the first thing they'll do is go after our reconnaissance satellites. And you know, and I've got a scenario in my book, a chapter on a, you know, an attack on the U.S., a nuclear attack on the U.S. How, you know, I speculate that you know the Yeltsin would call up and said, "Oh, there's been a terrible disaster in space. This space station has exploded. Please bear with us." You know, and that's after they detonate a device over the North American continent about 100 to 200 miles up, and it blankets the entire North American continent with electromagnetic pulse. It burns out all unprotected electronics, creates mass confusion.
 
 [01:53:29] Art Bell:  
 Well, you know, I'll tell you, your garbage can idea is the best damn thing I've heard in a long time. I mean, really, putting a radio in a garbage can would indeed protect it from an EMP pulse. That's really a new one on me, and I'm gonna file that one away.

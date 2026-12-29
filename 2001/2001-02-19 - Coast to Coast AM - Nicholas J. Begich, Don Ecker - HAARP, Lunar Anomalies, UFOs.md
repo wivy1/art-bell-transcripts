@@ -1307,7 +1307,13 @@ Oh, the last- that's another good question. All right, what? Why would the Depar
 You know, I thought about that as you were talking about it, and I'm thinking, what is there that somebody else, like another nation, like maybe the USSR, like Russia, could have done over the past 30 years that might have affected or might have involved the moon that maybe we didn't know all about. Maybe over the last 10 years we learned more about it.
 
 [02:07:42] Don Ecker:  
-Well, let me address that, Bob. This nation, the American government, has in geosynchronous orbit, covering the entire spans of the globe, a series of satellites called the DSP-1. Okay. Mm-hmm. That satellite continuously scans all parts of the globe, looking for, among other things, ICBM launches. It can detect everything from optical light to X-rays. I don't know if you recall, back in the late 1970s or right around 1980, there was some speculation that South Africa set off an atomic device.
+Well, let me address that, Bob. This nation, the American government, has in geosynchronous orbit, covering the entire spans of the globe, a series of satellites called the DSP-1. Okay?
+
+[02:08:00] Caller 1 (Bob):  
+Mm-hmm.
+
+[02:08:01] Don Ecker:  
+That satellite continuously scans all parts of the globe, looking for, among other things, ICBM launches. It can detect everything from optical light to X-rays. I don't know if you recall, back in the late 1970s or right around 1980, there was some speculation that South Africa set off an atomic device.
 
 [02:08:28] Art Bell:  
 I remember.

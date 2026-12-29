@@ -567,7 +567,7 @@ Well, perhaps so. You're going to make a case, or you're going to try to make a 
 Yep.
 
 [00:42:02] Art Bell:  
-This
+This I've got to hear.
 
 [00:42:02] Richard C. Hoagland:  
 I didn't start out from that position. I, like everybody else, have been kind of following this story, and I don't keep bees, and I don't know people that keep bees. And I, you know, one of those. I mean, there's so much going on. This planet is going through such changes. I just listened to you with Evelyn, and it's marvelous that you have her on because she definitely does have her heart in the right place. And whoever that turkey was who made that stupid accusation should be ashamed of himself.

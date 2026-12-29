@@ -53,7 +53,13 @@ Yeah, you know, it hit me so hard that I wondered, you know, I wondered if the c
 Yes, I agree with you. It makes you wonder what the people, if the people at Three Mile Island saw that, what they would have done?
 
 [00:26:17] Art Bell:  
-I don't know, but everybody should see it. Everybody. Oh yes. So I, you know, I hope the poor lady.
+I don't know, but everybody should see it. Everybody. And-
+
+[00:26:22] Caller 1 (Orville):  
+Oh yes.
+
+[00:26:23] Art Bell:  
+So I, you know, I hope the poor lady-
 
 [00:26:25] Caller 1 (Orville):  
 Well, it is back up now because I just went and looked at page 1.

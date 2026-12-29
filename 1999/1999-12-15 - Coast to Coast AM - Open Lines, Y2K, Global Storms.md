@@ -211,7 +211,13 @@ And I was told that I was going to get canned. All that after being victim of wh
 Mm hmm. I used to work at a radio station, and we were on the second story of a building. And every time it rained, there was a zillion leaks in that studio. I mean, oh, I'm surprised that we didn't get electrocuted every time the rain would just come dropping in on the ceiling.
 
 [00:40:30] Art Bell:  
-You know, rain would have been bad enough. Mm hmm. But this was off colored rain.
+You know, rain would have been bad enough.
+
+[00:40:33] Caller 3 (Barry):  
+Mm-hmm.
+
+[00:40:34] Art Bell:  
+But this was off-colored rain.
 
 [00:40:38] Caller 3 (Barry):  
 I can. Oh, by the way, also another funny thing that I have to tell you, and then I will let somebody else have the thrill of talking to you. And believe me, I've longed for just calling up and being able to talk to you for a second or two, when there was no rush on getting off or whatever. So I guess this is my birthday present for this weekend. I guess as I turn the big five zero.
@@ -787,13 +793,7 @@ You get that minister's number for me, and I guarantee you, I will call him and 
 Definitely, definitely, yeah, I will do that.
 
 [01:19:44] Art Bell:  
-All right, all right, I'll look forward to it. Thank you.
-
-[01:19:46] Caller 11:  
-All right.
-
-[01:19:47] Art Bell:  
-Wow. How did you find out about that? Not your average answer from a Christian minister at all. We in the church know about this. This is not information that regular churchgoers would normally have. How did you find out? I've got to talk to that fellow. East of the Rockies, you're on the air. Hello.
+All right, all right, I'll look forward to it. Thank you. All right. Wow. How did you find out about that? Not your average answer from a Christian minister at all. We in the church know about this. This is not information that regular churchgoers would normally have. How did you find out? I've got to talk to that fellow. East of the Rockies, you're on the air. Hello.
 
 [01:20:13] Caller 12:  
 Hello, Art.
@@ -892,7 +892,13 @@ And what it does is the electrical field aligns the atoms all in the same direct
 Yes.
 
 [01:23:24] Caller 12:  
-And it becomes very powerful. Correct. Same thing happens in the sun. As the neutrons fall out of the atoms and collect in the center of the sun, and the protons and the electrons are driven off, then the neutrons, as their numbers increase, they begin more and more to align, and as they do, they get the field gets stronger and stronger.
+And it becomes very powerful.
+
+[01:23:26] Art Bell:  
+Correct.
+
+[01:23:26] Caller 12:  
+Same thing happens in the sun. As the neutrons fall out of the atoms and collect in the center of the sun, and the protons and the electrons are driven off, then the neutrons, as their numbers increase, they begin more and more to align, and as they do, they get the field gets stronger and stronger.
 
 [01:23:46] Art Bell:  
 All right, we're running out of time. So basically, anyway, your concept of the way the sun operates means what means what's happening on Earth,
@@ -1290,10 +1296,10 @@ Okay, we lost you.
 We lost me. Okay, well, try that some other time, then, Art.
 
 [01:49:36] Art Bell:  
-All right. Thank you. There's another thing I want to bitch about again. You heard that connection, right? Aside from the fact that it was a bad connection, did you hear how digital it sounded? Now, how can anybody consider this a step forward, huh? They had regular cell phones, which sounded great. Yeah, they broke up occasionally, but when they were there, the audio sounded good. And then they moved into the digital age, and we took a giant step backward. I don't know. Wildcard line, you're on the air.
+All right. Thank you. There's another thing I want to bitch about again. You heard that connection, right? Aside from the fact that it was a bad connection, did you hear how digital it sounded? Now, how can anybody consider this a step forward, huh? They had regular cell phones, which sounded great. Yeah, they broke up occasionally, but when they were there, the audio sounded good. And then they moved into the digital age, and we took a giant step backward. I don't know. Wildcard line, you're on the air. Hi.
 
 [01:50:16] Caller 17 (Lynn):  
-Hi. Hi.
+Hi.
 
 [01:50:17] Art Bell:  
 Hello.
@@ -1545,10 +1551,10 @@ But it was. You might want to check that out.
 Well, I might, and of course, I don't know where I'm going to get that movie. Maybe I can rent it. I'd be glad to compare the two, but I don't think so. And there was also a newspaper article. In fact, we had it on the web page, a newspaper article with photographs of the particular scientist who was making the claims. So there's a lot more to it than that. Not that I necessarily think it's true. I mean, who knows? Who really knows if there's a hell? And if it, you know, a hell, hell to me doesn't seem like it would be a physical place located within the bowels of the earth. But it could be. Hell seems more like a place in the ether, a dimension, not something down inside the earth any more than heaven is up in the sky. Although, one of these newspaper rags that you see at the supermarket claim to have a picture of heaven, and they claim the Hubble telescope got it, and it showed this palatial place, way out among the stars, that they claimed was heaven-I don't think so any more than I really think there are screaming souls in the bowels of the earth. Nevertheless, if you were a scientist and you were drilling in Siberia and you drilled an extremely deep hole and you heard those voices, you'd probably pack your bags and go somewhere else.
 
 [01:58:42] Art Bell:  
-West of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hello.
 
 [01:58:44] Caller 19 (Sully):  
-Hello. Hi, Art. Good evening. This is Sully up in Seattle.
+Hi, Art. Good evening. This is Sully up in Seattle.
 
 [01:58:46] Art Bell:  
 Yes, sir.
@@ -2712,10 +2718,10 @@ Just a thought.
 Okay. Thank you very much.
 
 [02:46:55] Art Bell:  
-All right. Thank you, and take care. Until he stopped his truck. A lot of truckers out there. You know, we actually have more truckers listening to this program than to the specific networks which are aimed at the truckers. It's amazing. West of the Rockies, you're on the air.
+All right. Thank you, and take care. Until he stopped his truck. A lot of truckers out there. You know, we actually have more truckers listening to this program than to the specific networks which are aimed at the truckers. It's amazing. West of the Rockies, you're on the air. Hi.
 
 [02:47:18] Caller 33 (Nectar):  
-Hi. Hi, Art.
+Hi, Art.
 
 [02:47:20] Art Bell:  
 Hello.

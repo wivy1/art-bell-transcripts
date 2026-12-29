@@ -881,7 +881,13 @@ You're right, but a lot of people don't. A lot of people are more concerned with
 So at least at the present time, that would be part of the whole McGilla.
 
 [01:20:06] Ronald Klatz:  
-Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it. Yeah. But that's just human nature, and that's okay with me. I don't care how people get to anti-aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti-aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
+Well, we have a lot of plastic surgeons involved in anti-aging, and the reason for it is is that once people start looking better on the outside, then they suddenly become concerned about how they look on the inside. That's probably the the you know a bass ackwards way of looking at it.
+
+[01:20:20] Art Bell:  
+Yeah.
+
+[01:20:21] Ronald Klatz:  
+But that's just human nature, and that's okay with me. I don't care how people get to anti-aging as long as they get to it, because it's really a new paradigm of healthcare for this new millennium. This has the anti-aging medicine truly has the potential to solve the healthcare crisis that this country is in, the entire Western world is in, because we look at disease from you know I believe the correct perspective, which is the prevention of disease and the amelioration of disease before it presents itself clinically and it's incurable.
 
 [01:20:52] Art Bell:  
 In my hot little paw, I have The New Anti-Aging Revolution, the book, and is it hyperbole, or does it really say- It says "stopping the clock" right here.
@@ -1157,7 +1163,19 @@ Yes.
 [01:34:50] Ronald Klatz:  
 Okay.
 
-If you were to take a you know your upper body. Yes. At the nipple line. Yes. You wouldn't have to worry about being you know you would have certainly use of your arms, use of your voice, use of your face. All that nerves would be intact, even if we didn't weren't able to affect a spinal cord transplant. Though that technology is coming along too. I mean, it won't be long before Christopher Reeve is up walking again.
+If you were to take a you know your upper body.
+
+[01:34:53] Art Bell:  
+Yes.
+
+[01:34:53] Ronald Klatz:  
+At the nipple line.
+
+[01:34:54] Art Bell:  
+Yes.
+
+[01:34:55] Ronald Klatz:  
+You wouldn't have to worry about being you know you would have certainly use of your arms, use of your voice, use of your face. All that nerves would be intact, even if we didn't weren't able to affect a spinal cord transplant. Though that technology is coming along too. I mean, it won't be long before Christopher Reeve is up walking again.
 
 [01:35:14] Art Bell:  
 Do you believe that will occur in his lifetime? I know he.
@@ -2319,7 +2337,13 @@ Well, okay, I'm unusual, but you know, let's face it. You know, we lived in an a
 Yes.
 
 [02:39:03] Ronald Klatz:  
-You have a family. Sure. If you live long enough, you get to retire. Then you develop two degenerative diseases. You fight those degenerative diseases and go broke in the process for the next 7 to 12 years, and then you die.
+You have a family.
+
+[02:39:04] Art Bell:  
+Sure.
+
+[02:39:05] Ronald Klatz:  
+If you live long enough, you get to retire. Then you develop two degenerative diseases. You fight those degenerative diseases and go broke in the process for the next 7 to 12 years, and then you die.
 
 [02:39:15] Art Bell:  
 Right. And

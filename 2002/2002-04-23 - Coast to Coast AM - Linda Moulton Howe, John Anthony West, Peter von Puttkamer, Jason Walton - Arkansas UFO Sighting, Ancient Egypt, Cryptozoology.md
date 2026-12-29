@@ -231,10 +231,16 @@ John, John-
 Who knows?
 
 [00:21:42] Art Bell:  
-The one thing that might do that would be a shift in orbit, or a pole shift.
+The one thing that might do that would be a shift in orbit, or a pole shift, something like that?
 
 [00:21:47] John Anthony West:  
-Something like that. That's right, or in the work on catastrophe theory, an asteroid strikes the Earth and it wobbles or something of the sort. Really, don't know, but certainly the Egyptians were obsessed with following the stars. I mean, astronomy plays astronomy, astrology plays a tremendous part in Egypt from beginning to end. The temples are very carefully sighted and oriented to equinoxes and solstices and stars and that sort of thing. So,
+Could be. That's right.
+
+[00:21:48] Art Bell:  
+Yeah.
+
+[00:21:48] John Anthony West:  
+Or, or in the work on catastrophe theory, an asteroid strikes the Earth and it wobbles or something of the sort. Really, don't know, but certainly the Egyptians were obsessed with following the stars. I mean, astronomy plays astronomy, astrology plays a tremendous part in Egypt from beginning to end. The temples are very carefully sighted and oriented to equinoxes and solstices and stars and that sort of thing. So,
 
 [00:22:14] Linda Moulton Howe:  
 And John, if they had actually seen something like we saw at that Dover Valley last Sunday, where the stars seemed to be moving literally in the sky, probably translators through these four or five thousand years would have somehow ended up editing that out.

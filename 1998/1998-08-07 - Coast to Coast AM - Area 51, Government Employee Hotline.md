@@ -85,7 +85,13 @@ Area 51. Right. Not there.
 Not supposed to be there. They got some amazing security measures there.
 
 [00:09:54] Art Bell:  
-I know, they have ground sensors. They have, as you point out, night vision. They have helicopters with infrared and heat sensing. That's right. And I'm you know there are people that you know they try and they've made it in a few of them, and a lot of them of course sit in jails.
+I know, they have ground sensors. They have, as you point out, night vision. They have helicopters with infrared and heat sensing.
+
+[00:10:03] Caller 1:  
+That's right.
+
+[00:10:04] Art Bell:  
+And I'm you know there are people that you know they try and they've made it in a few of them, and a lot of them of course sit in jails.
 
 [00:10:12] Caller 1:  
 Yeah, because it's a federal offense.
@@ -124,7 +130,13 @@ Just as soon as you ask what it might be, I mean, you are immediately taken off 
 Anchorage isn't that bad. Now, Thule was not one of the favorite tourist sites. But look, let me ask you what you saw. What did you see? Can you tell us?
 
 [00:11:58] Caller 1:  
-Well, you hear people talking about particle beam and electromagnetic beam. That's right, and lasers. And they say the only way you could run a powerful enough laser to take down an aircraft or maybe a missile, it would have to be, you know, huge blocks, you know, blocks long. And some of the things I've seen, now, now, now I can't say exactly, okay, because then I'd be in breach of a government contract. But take it from me, they're getting this technology from someplace.
+Well, you hear people talking about particle beam and electromagnetic beam.
+
+[00:12:02] Art Bell:  
+That's right.
+
+[00:12:03] Caller 1:  
+And lasers. And they say the only way you could run a powerful enough laser to take down an aircraft or maybe a missile, it would have to be, you know, huge blocks, you know, blocks long. And some of the things I've seen, now, now, now I can't say exactly, okay, because then I'd be in breach of a government contract. But take it from me, they're getting this technology from someplace.
 
 [00:12:34] Art Bell:  
 All right. Even though you can't give us precise details, yes, you saw particle beam weapons, that sort of thing.

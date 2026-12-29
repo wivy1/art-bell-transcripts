@@ -1260,7 +1260,7 @@ Well, she would be disagreeing with me. First of all, of course, that I should h
 Clearly,
 
 [01:42:47] Guillermo Gonzalez:  
-I respect her for her work. That's what she believes, and we're proud to her.
+I, you know, respect her for her work. That's what she believes, and more power to her.
 
 [01:42:56] Art Bell:  
 Again, coming back to the evidence that there has been on Earth, I mean, with well, I don't know, thousands, tens of thousands, maybe millions of sightings across the face of the globe. How do you categorize those in your mind? I mean, we all know that a vast number of them might be Venus or whatever. All, but then there's really a hardcore percentage that are inexplicable.

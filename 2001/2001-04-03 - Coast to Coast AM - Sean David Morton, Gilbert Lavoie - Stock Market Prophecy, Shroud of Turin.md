@@ -116,10 +116,10 @@ Exactly right, and that coupled with the U.S. government's reluctance to rein in
 Okay, but in a way, you're telling me you're personally optimistic, but your prophecy, on the other hand, was pretty specific with regard to the number, and it did close at 1,672. So separate personal optimism from actual prophecy.
 
 [00:42:26] Sean David Morton:  
-All right, this is what I think is going to occur. The market in general, what's happened is, is that they've basically shaken out all the dot-com suckers. That you've basically, you know, I think the most interesting effect of this is there. Remember all those stadiums all across the country that are you know 3Com Park and dot-com this and that, you know, those are going to go the way of the dinosaur. They're already scrambling to find different names. You might be able to buy one cheap, Art. It could be the Packers might be playing in Art Bell Stadium pretty soon.
+All right, this is what I think is going to occur. The market in general, what's happened is, is that they've basically shaken out all the dot-com suckers. That you've basically, you know, I think the most interesting effect of this is there. Remember all those stadiums all across the country that are you know 3Com Park and dot-com this and that, you know, those are going to go the way of the dinosaur. They're already scrambling to find different names. You might be able to buy one cheap, Art. It could be the Packers might be playing in Art Bell Stadium pretty soon. It's-
 
 [00:42:59] Art Bell:  
-It's why would that be cool? No, actually, I wouldn't want a stadium anyway. So you think that you're personally optimistic, but with regard to this specific prophecy, can it happen? In other words,
+Boy, would that be cool! No, actually, I wouldn't want a stadium anyway. So you think that you're personally optimistic, but with regard to this specific prophecy, can it happen? In other words,
 
 [00:43:14] Sean David Morton:  
 Let me put it like this. Here's the best way to put it. The first thing that's going to happen is that the financial markets are going to do very well. I still, in my prediction, believe that as the Nasdaq began to tank, that the Daq would go quack and the Dow would go wow, as they say, but you know the trend being your friend. That the best investments right now there's a whole stack of them is to get obviously those who did not listen to me before and get out of the Nasdaq. The best way to go is to yeah, like my brother, like my own brother. Yeah, is to get into the financial markets. I think that Greenspan, when the Fed finally meets in May, is going to cut interest rates even further. I think you're going to see the interest rates, and I'll make a wild prediction here, but you'll see interest rates go down to between 4 and 4.25%.
@@ -1406,7 +1406,19 @@ All right.
 Okay. Are you familiar fairly well with the prophecies of Nostradamus?
 
 [02:57:58] Art Bell:  
-Ooh, yes. A little bit. Yeah. A little wee bit. Yes.
+Ooh, yes.
+
+[02:57:59] Caller 4 (Matt):  
+Little bit?
+
+[02:58:00] Art Bell:  
+Yeah.
+
+[02:58:00] Caller 4 (Matt):  
+Little wee bit.
+
+[02:58:01] Art Bell:  
+Yes.
 
 [02:58:01] Caller 4 (Matt):  
 Okay. Well, in Nostradamus, he predicts that there will be three antichrists. Okay. Now, two of them have obviously come. The first one being-

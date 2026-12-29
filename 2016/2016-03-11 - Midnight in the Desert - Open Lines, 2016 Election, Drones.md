@@ -1167,7 +1167,7 @@ And also with Donald Trump, if he does win, I'm a bit concerned because I rememb
 Where are you? You're not even in America, right?
 
 [01:20:17] Caller 14 (Johnny Webb):  
-No, I'm in London.
+No, I'm in London, England.
 
 [01:20:18] Art Bell:  
 You're in London. Okay, there you have it. So, so what? What can? What can he possibly do to you in London?

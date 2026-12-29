@@ -2162,11 +2162,11 @@ Okay, I'll try. I wondered if there's any correlation between the ghosts and app
 [02:42:38] Art Bell:  
 Ah.
 
-[02:42:41] Laurie Jacobson:  
-Well, you know, I have seen ghosts of monks and nuns, so I suppose they, you know, they were spiritual people.
+[02:42:40] Laurie Jacobson:  
+Hmm. Well, you know, I have seen ghosts of monks and nuns, so I suppose they, you know, they were spiritual people.
 
 [02:42:58] Art Bell:  
-Well, that's a problem for me. You've seen ghosts of monks and nuns.
+Huh. Well, that's a problem for me. You've seen ghosts of monks and nuns.
 
 [02:43:02] Laurie Jacobson:  
 Well, I, you know, and I, excuse me, I said that too quickly. I have stories of monks and nuns in this old monastery in Hollywood, and psychics have seen long rows of monks chanting and walking through the monastery.

@@ -1863,13 +1863,13 @@ Now swelling is is okay. Okay. Swelling is as good as long as you get the little
 Ah.
 
 [02:36:42] Charles Watson:  
-And and so the but kind of like a
+And so the-
 
 [02:36:44] Art Bell:  
-Pressure cooker,
+But kind of like a pressure cooker,
 
 [02:36:46] Charles Watson:  
-Yeah.
+Yeah, exactly.
 
 [02:36:47] Art Bell:  
 You want to have that valve up on top, relieving the pressure, and when it doesn't, then nothing much is going to happen for a while. But then all of a sudden, your kitchen is going to be a real disaster.

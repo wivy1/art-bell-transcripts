@@ -2846,13 +2846,13 @@ And that you know may have been studying these types of matters, that have had t
 Okay. By all means, Mel, please try and see if they will allow you. I mean, without identifying the area, just to get some kind of-
 
 [01:57:23] Mel Waters:  
-Like a photo?
+You just want like a photo?
 
 [01:57:24] Art Bell:  
-Some kind of photographic evidence.
+Some kind of photographic evidence. Yeah, yeah.
 
 [01:57:26] Mel Waters:  
-Yeah, yeah. Now I'm going to be afraid that people are going to be scouring that TerraServer now that I get that out there.
+Now I'm going to be afraid that people are going to be scouring that TerraServer now that I get that out there.
 
 [01:57:31] Art Bell:  
 Well, they probably will.

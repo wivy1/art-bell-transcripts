@@ -877,8 +877,11 @@ Oh, ah, yeah. They're advertising on my program. They're going to run while I'm 
 [01:16:21] Tom Van Flandern:  
 Yes, that's right.
 
+[01:16:22] Art Bell:  
+Ooh, that's-
+
 [01:16:22] Richard C. Hoagland:  
-Ooh, that's oh, that's much better.
+Oh, that's much better.
 
 [01:16:23] Art Bell:  
 That's much better. Yes.

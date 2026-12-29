@@ -2037,10 +2037,10 @@ I want to ask a question about Lucifer. I noticed it a long time ago. Remember, 
 He had to deal with and fix in his life, and it was causing it's causing problems in the field.
 
 [02:39:31] Art Bell:  
-The viewing of Lucifer itself, I have long maintained, Ed, and I still do now, that. That it affected you, that you did not come out the same Ed Dames that went into remote view Lucifer. I noted a change in your personality. I heard it. I felt it. I heard in the intonation of your voice and the way you put things and said things and
+The viewing of Lucifer itself, I have long maintained, Ed, and I still do now, that. That it affected you, that you did not come out the same Ed Dames that went into remote view Lucifer. I noted a change in your personality. I heard it. I felt it. I heard in the intonation of your voice and the way you put things and said things and everything...
 
 [02:40:05] Edward A. Dames:  
-Everything was coldly and it is cold and beautiful as ice, crystalline beauty, but ice cold. Like it could absorb your soul if you were near it, just like a vacuum cleaner, right into it. That's the only metaphor I could use to describe this thing. And it's like you know, I do not want to be around that beautiful, just beautiful, crystalline type of entity in the mind's eye, but that if you were near it, it would suck the soul right out from you, and you'd become part of it.
+The thing was coldly and it is cold and beautiful as ice, crystalline beauty, but ice cold. Like it could absorb your soul if you were near it, just like a vacuum cleaner, right into it. That's the only metaphor I could use to describe this thing. And it's like you know, I do not want to be around that beautiful, just beautiful, crystalline type of entity in the mind's eye, but that if you were near it, it would suck the soul right out from you, and you'd become part of it.
 
 [02:40:36] Art Bell:  
 A very cold beauty.

@@ -2179,6 +2179,9 @@ The
 [01:27:52] Art Bell:  
 Yeah, but the way this the negative side of it, through the chat rooms and all that crap.
 
+[01:27:54] Richard C. Hoagland:  
+Yeah, but the way it-
+
 [01:27:56] Richard C. Hoagland:  
 But Art, Art. That's what makes this so extraordinarily interesting. Look, look. Let's stand back and look at this, folks. All right. Here you have me, who's basically NASA public enemy number one. Okay.
 
@@ -2399,10 +2402,10 @@ It's a big problem. You there's just no way you know who's for sure who's on the
 That's not all. That politics aside, are I got this image from the THEMIS website on July the 25th at 10:27.
 
 [01:35:52] Art Bell:  
-Or you got redirected to a
+Or, or you got redirected to a new- another website.
 
 [01:35:55] Keith Laney:  
-Another website. Well, when you go to the THEMIS site, you have to select the image, so that would have had to have been an elaborate thing to do, okay? Because you have to go to the THEMIS website and select the image you want to view, and that's the I selected the so-called face on Mars.
+Well, you know, when you go to the THEMIS site, you have to select the image, so that would have had to have been an elaborate thing to do, okay? Because you have to go to the THEMIS website and select the image you want to view, and that's the I selected the so-called face on Mars.
 
 [01:36:10] Richard C. Hoagland:  
 There are four choices when you go to the THEMIS site.
@@ -3065,10 +3068,10 @@ And that was your last contact with them.
 That was my last contact.
 
 [02:04:11] Art Bell:  
-Now you know
+All right, all right.
 
-[02:04:12] Keith Laney:  
-Whether they take all my stuff off their site or whatever. That's another story.
+[02:04:11] Keith Laney:  
+Now, you know, whether they take all my stuff off their site or whatever. That's another story.
 
 [02:04:15] Art Bell:  
 All right, hold tight, hold tight, hold tight, everybody. Top of the hour. We'll be right back. This is Coast to Coast AM. I'm Art Bell, streaming through the nighttime. What do you think?
@@ -3185,7 +3188,7 @@ That's right.
 It isn't stair step like you'd expect from, for instance, sedimentary layering, it goes up and down like you've done a laser profile across the skyscrapers of New York. Now keep in mind that the resolution of the laser altimeter and the resolution of the THEMIS data is different by a factor of about three. The center-to-center spot resolution of the
 
 [02:13:49] Art Bell:  
-I would have thought more than three.
+I would have- I would have thought more than three, but-
 
 [02:13:51] Richard C. Hoagland:  
 No, it's three.

@@ -1691,10 +1691,10 @@ Yeah. I think shortwave is incredibly important in any disaster, catastrophic si
 And you know, you can buy these things where you grind by a handle, you know, and kind of crank up the battery, and then do shortwave.
 
 [02:12:15] Art Bell:  
-We've heard of that.
+We've heard of that, yeah.
 
 [02:12:15] Nancy Lieder:  
-Yeah. Yeah. So, so it's definitely worldwide. It will be the medium. And the Zetas have said, talk about divine intervention, where if you don't have hilltop to hilltop kind of antenna bouncing,
+Yeah. So, so it's definitely worldwide. It will be the medium. And the Zetas have said, talk about divine intervention, where if you don't have hilltop to hilltop kind of antenna bouncing,
 
 [02:12:27] Art Bell:  
 Yes,

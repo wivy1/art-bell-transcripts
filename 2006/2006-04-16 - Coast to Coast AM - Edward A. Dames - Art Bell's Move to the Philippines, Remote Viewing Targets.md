@@ -1280,7 +1280,13 @@ They haven't integrated the emotion. It takes them that long before they back ou
 Do you know anything about their intentions? Are they friendly or benign or not?
 
 [01:30:35] Edward A. Dames:  
-I know that there is a race very far away, in possibly in another galaxy, that watches them. I don't know what the connection is. that those particular controllers, I call them, and so some they're very far away.
+I know that there is a race very far away, in possibly in another galaxy, that watches them. I don't know what the connection is. That -
+
+[01:30:46] Art Bell:  
+Really?
+
+[01:30:47] Edward A. Dames:  
+Those particular controllers, I call them, and so some they're very far away.
 
 [01:30:50] Art Bell:  
 Controllers,
@@ -1448,7 +1454,13 @@ Well, actually, I think Maharishi University or something like Maharishi Univers
 Do you think they could conceivably be successful?
 
 [01:42:21] Edward A. Dames:  
-I think when there is a threshold number of people, I believe when there's a threshold number of people that really can be focused and directed, that yes, a mountain might be movable.
+I think when there is a threshold number of people, I believe when there's a threshold number of people that really can be focused and directed, that -
+
+[01:42:31] Art Bell:  
+Yes.
+
+[01:42:32] Edward A. Dames:  
+A mountain might be movable.
 
 [01:42:34] Art Bell:  
 Yeah.
@@ -1727,7 +1739,13 @@ Osama, oh, he is not my primary target. As I've said, the my my primary target i
 But the government really wants Osama.
 
 [01:54:35] Edward A. Dames:  
-The CIA will do that. They'll use it. What did happen? They'll use a cutout, somebody that I know and has a own private company and is not directly related to CIA, and they'll hire me to do that. And that's what that's how that will go down.
+The CIA will do that. They'll use it. What did happen? They'll use a cutout, somebody that I know and has a own private company and is not directly related to CIA, and they'll hire me to do that. And -
+
+[01:54:44] Art Bell:  
+Mm-hmm.
+
+[01:54:45] Edward A. Dames:  
+That's what - that's how that will go down.
 
 [01:54:48] Art Bell:  
 Wildcard line, you're on the air with Major Ed Dames.

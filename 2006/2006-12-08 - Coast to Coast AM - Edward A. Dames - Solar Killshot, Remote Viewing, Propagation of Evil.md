@@ -791,7 +791,13 @@ Well, what it is is it's going to be some way to biologically do like bio keys f
 Oh, oh, oh! Oh! You mean so that for example it would look at your irises in your eye or whatever, and that would be the key.
 
 [01:31:04] Caller 10 (John):  
-It'll be a keyless jail. Yeah. And then also, you know, this thing about enhanced humans. Well, I believe that they're already here, and there's different formulas for humans and becoming enhanced from spiritual, religious, you know, chemical, of course.
+It'll be a keyless jail.
+
+[01:31:06] Art Bell:  
+Yeah.
+
+[01:31:07] Caller 10 (John):  
+And then also, you know, this thing about enhanced humans. Well, I believe that they're already here, and there's different formulas for humans and becoming enhanced from spiritual, religious, you know, chemical, of course.
 
 [01:31:25] Art Bell:  
 John, if you were going to be enhanced, if you were offered one enhancement, what would you choose? What would you want? What area of enhancement would you choose?
@@ -1239,7 +1245,13 @@ Yes.
 And the tourists in Florida, you know, just in the.
 
 [02:30:33] Art Bell:  
-You're exactly right. They come in waves. Yes. And but what I've been noting is that we're having more waves than we used to.
+You're exactly right. They come in waves. Yes.
+
+[02:30:36] Caller 28 (Roz):  
+And-
+
+[02:30:37] Art Bell:  
+But what I've been noting is that we're having more waves than we used to.
 
 [02:30:41] Caller 28 (Roz):  
 Yeah. Well, the it seems like there is a lot less love and understanding. It's to hate than it is to figure out to try to get to know each other. And you know, I don't know. It is-it is really crazy though. And we have a right. It seems like we all think we have a right to do whatever we want. Like that abortion thing you were talking about. How many birth controls are there? You know, but we're using abortion as a birth control, and that's-you got to take responsibility. You know, get get on a birth control. Don't kill innocent. You know.

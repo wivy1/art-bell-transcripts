@@ -814,14 +814,20 @@ Well, you already knew, right?
 [00:56:46] Kevin Mitnick:  
 No, I knew the phone company was doing it, but the phone company was doing it on behalf of a law enforcement.
 
-[00:56:50] Art Bell:  
-That's right. Of course, yeah. So
+[00:56:48] Art Bell:  
+Oh, oh, I see. That's right. Of course, yeah. So, okay.
 
 [00:56:51] Kevin Mitnick:  
-Right. Yes. Right.
+Right?
 
 [00:56:52] Art Bell:  
-Yes. Yes. Yes.
+Yes.
+
+[00:56:52] Kevin Mitnick:  
+Right? So
+
+[00:56:52] Art Bell:  
+Yes, yes, yes.
 
 [00:56:53] Kevin Mitnick:  
 They wanted me to figure out what was going on, and I said, hey, you know, that would be kind of interesting. And so when I was doing this, you know, I did like you know, kind of cool favors for you know, for the for this guy. Like I added special custom calling features you couldn't get at the time, like you know, caller ID. They didn't even have caller ID tariffed in California, and I added it to this guy's line. And so when the phone company, you know, when they figured out what was going on later, what the violation of probation was I was able to find out the phone number of the law enforcement officer. It was a sheriff, a guy named David Simon, who was working the case against Teltek. And what I did is I hacked into this guy's voicemail, so basically I could find out the status of the investigation,

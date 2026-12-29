@@ -370,7 +370,13 @@ Well, I'd like to claim credit for having found it myself, but actually, it was 
 So, what are they doing at Princeton, and for how long have they been doing it?
 
 [00:55:59] Richard C. Hoagland:  
-Well, let me kind of go through the dramatis personae. At Princeton, there is a group called the Global Consciousness Project. Princeton University is one of the Ivy League schools. It houses the Institute for Advanced Studies, where Einstein studied and you know taught, and certain mathematicians. I forget a very famous mathematician was there, Freeman Dyson, who was a old acquaintance of mine, who is a brilliant astrophysicist. I think Hawking has come to lecture. Yes. Anybody who's anybody has wandered through Princeton. But they have this very broad academic venue which allows disparate people to do things that are not exactly in the mainstream. And so a guy named Roger Nelson.
+Well, let me kind of go through the dramatis personae. At Princeton, there is a group called the Global Consciousness Project. Princeton University is one of the Ivy League schools. It houses the Institute for Advanced Studies, where Einstein studied and you know taught, and certain mathematicians. I forget a very famous mathematician was there, Freeman Dyson, who was a old acquaintance of mine, who is a brilliant astrophysicist. I think Hawking has come to lecture.
+
+[00:56:29] Art Bell:  
+Yes.
+
+[00:56:30] Richard C. Hoagland:  
+Anybody who's anybody has wandered through Princeton. But they have this very broad academic venue which allows disparate people to do things that are not exactly in the mainstream. And so a guy named Roger Nelson.
 
 [00:56:45] Art Bell:  
 These would be tenured individuals, right?

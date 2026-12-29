@@ -266,7 +266,13 @@ Now that man today still has absolutely nothing to do with the subject of UFOs.
 To this very hour.
 
 [00:17:50] Roger Leir:  
-To this very hour. And it doesn't end there.
+To this very hour.
+
+[00:17:53] Art Bell:  
+Huh.
+
+[00:17:54] Roger Leir:  
+And it doesn't end there.
 
 [00:17:55] Art Bell:  
 Oh. Holy mackerel. Holy mackerel! There must really, really be something about this particular piece.
@@ -1150,16 +1156,28 @@ Remember, we were talking a little while ago about not telling because there wou
 Well, let's put it this way: we need a lot of people on this planet to make it work. So, and we've seen events in the past. We know historically, of course, about events in the past that have really devastated Earth, and we've had to recover from this. The Egyptians told the ancient Greeks that there were five earth-shattering events that took their civilizations to their knees, and then they had to rebuild five separate times. This is what the ancient priest cults told Solon when he went back to Egypt. So apparently these are recoverable. And I did a little briefing this morning, getting ready for the show. I read your book, and in there both you and Whitley talked about these events are obviously recoverable. So if we knew something was coming, I'm certain we'd have a better recovery rate than if everybody were just blindsided.
 
 [01:35:03] Art Bell:  
-Well, give me an idea of what we might face-a recoverable scenario. What might a recoverable scenario be?
+Well, give me an idea of what we might face-a recoverable scenario.
+
+[01:35:09] James McCanney:  
+Okay.
+
+[01:35:09] Art Bell:  
+What might a recoverable scenario be?
 
 [01:35:13] James McCanney:  
-Okay, let's take an example. A new comet comes in long in advance. Astronomers with their telescopes are able to determine that we are going to have a close encounter.
+Okay, let's take an example. A new comet comes in. Long in advance, astronomers with their telescopes are able to determine
+
+[01:35:24] Art Bell:  
+Okay.
+
+[01:35:25] James McCanney:  
+That we are going to have a close encounter,
 
 [01:35:30] Art Bell:  
-Okay,
+Okay.
 
-[01:35:31] James McCanney:  
-With an object that's the size of our moon, but this thing's going to be coming by not at the speed of our moon orbiting us, but at a very high velocity.
+[01:35:30] James McCanney:  
+Let's say, with an object that's the size of our moon, but this thing's going to be coming by not at the speed of our moon orbiting us, but at a very high velocity.
 
 [01:35:39] Art Bell:  
 All right,
