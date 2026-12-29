@@ -588,7 +588,7 @@ Hi, Sean.
 Where are you calling from, sir?
 
 [00:55:48] Caller 4:  
-From Kelso.
+From Kalispell.
 
 [00:55:50] Art Bell:  
 Kelso, Nevada?
@@ -597,7 +597,7 @@ Kelso, Nevada?
 Montana.
 
 [00:55:52] Art Bell:  
-Montana.
+Montana. All right.
 
 [00:55:53] Sean David Morton:  
 All right. Say hi to the people in Montana for me.
@@ -1173,7 +1173,7 @@ There has to be some explanation as to why they seem to be indigenous to this pl
 All right. East of the Rockies, you're on the air with Sean David Morton. Where are you calling from, please?
 
 [01:37:24] Caller 10 (Jim):  
-Howdy, I. This is Jim. I'm calling from Milwaukee.
+Howdy, Art. This is Jim. I'm calling from Milwaukee.
 
 [01:37:27] Art Bell:  
 Hi, Jim.
