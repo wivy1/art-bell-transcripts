@@ -646,8 +646,17 @@ Nasty bad guy that he is. Rotten, you know, father that he is.
 [00:38:27] Art Bell:  
 Has anything worth sending our young people in to die for?
 
+[00:38:28] Richard C. Hoagland:  
+Has anything-
+
 [00:38:31] Richard C. Hoagland:  
-That will. I know. That would ask us to poise the world on the brink of oblivion when you have 1 billion Muslims who will look at this as basically the Crusades all over again.
+That will-
+
+[00:38:32] Art Bell:  
+I know.
+
+[00:38:32] Richard C. Hoagland:  
+That would, would ask us to poise the world on the brink of oblivion when you have 1 billion Muslims who will look at this as basically the Crusades all over again.
 
 [00:38:42] Art Bell:  
 I'm with you.

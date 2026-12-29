@@ -851,7 +851,19 @@ So why I had to ask?
 Sure, sure, sure. No, it's a good question. It's a very good question.
 
 [01:21:15] Art Bell:  
-Bear with me. I'm yeah yeah not very reverent. Okay. So anyway, on near-death, you're saying it's all chemical. It's just purely chemical.
+No, but bear with me. I'm-
+
+[01:21:16] Matthew Alper:  
+Yeah, yeah.
+
+[01:21:17] Art Bell:  
+Not real- not very reverent. Um, okay. So anyway, on, on near-death, uh-
+
+[01:21:23] Matthew Alper:  
+Mm-hmm.
+
+[01:21:25] Art Bell:  
+You're, you're saying it's all chemical. It, it's just purely chemical.
 
 [01:21:29] Matthew Alper:  
 Well, basically, yeah. I'm saying all of our religious and spiritual experiences are chemical in nature. They're all coming from the neurochemistry, the neuromechanics of the brain. So, for instance, I was going through my initial proofs or arguments to validate this notion of a God Part of the brain, and I went through the socio-biological and neurophysiological, but I didn't get to finish. So let me, if I can, quickly stick those in there. There's also the genetic argument, and like I said, what I call the ethnobotanical.
@@ -1112,7 +1124,13 @@ Okay. Well, again, an opinion that probably isn't all that popular with the folk
 Throw it in the bucket. The bucket's already full.
 
 [01:48:11] Matthew Alper:  
-I believe. Well, it's about to overflow. I believe that humans are done evolving. That contrary to all of the alleged science articles showing, depicting humans with giant foreheads to fit their bigger brains and longer fingers, etc., etc.
+Mm-hmm. I believe-
+
+[01:48:12] Art Bell:  
+Yeah.
+
+[01:48:12] Matthew Alper:  
+Well, it's about to overflow. I believe that humans are done evolving. That contrary to all of the alleged science articles showing, depicting humans with giant foreheads to fit their bigger brains and longer fingers, etc., etc.
 
 [01:48:29] Art Bell:  
 That's it.
@@ -2270,7 +2288,7 @@ Okay.
 I've talked to plenty of people who have said they have felt the soul of the person passing pass through them.
 
 [03:02:37] Matthew Alper:  
-Right. Okay. So again, my take is I don't care what anyone tells me. I don't care if you're a Nobel Prize winning scientist and you tell me anything until a valid scientific experiment is set up with a hypothesis and a control and a series of you know subjects that are tested on.
+Right. Okay. So again, my take is I don't care what anyone tells me. I don't care if you're a Nobel Prize winning scientist and you tell me anything until a valid scientific experiment is set up with a hypothesis and a control and a series of you know subjects that are tested on. And if-
 
 [03:03:02] Art Bell:  
 You know what, Matthew? In this PC world, you can't do that anymore. But back in the 1800s, they actually weighed people at the moment of death and detected a change in weight.
@@ -2359,7 +2377,13 @@ Let's say you were born, we wave a magic wand and now you're born a crippled bla
 Okay. So you're suggesting that those decisions, as we go through life, are all pre-programmed.
 
 [03:09:22] Matthew Alper:  
-Well, they're not pre-programmed. They're partially pre-programmed. Again, no, no. The nurture element will then alter the pre-programming. So, for instance, you could have two identical twins.
+Well, they're not pre-programmed. They're partially pre-programmed.
+
+[03:09:26] Art Bell:  
+Ah.
+
+[03:09:26] Matthew Alper:  
+Again, the- no, no. The nurture element will then alter the pre-programming. So, for instance, you could have two identical twins.
 
 [03:09:36] Art Bell:  
 Well, that'd be called choice. In other words, as I grow up, Art Bell, I can make lots of different choices. I could go be a truck smuggler in Africa.

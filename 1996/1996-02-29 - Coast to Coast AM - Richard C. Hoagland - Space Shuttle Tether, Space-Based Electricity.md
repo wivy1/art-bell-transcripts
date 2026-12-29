@@ -428,13 +428,25 @@ You will see a narrowing down and narrow filaments of plastic.
 Kind of a taffy-like thing.
 
 [00:18:34] Richard C. Hoagland:  
-Like a taffy, exactly like taffy, like that old English taffy used to get.
+Like a taffy, exactly-
+
+[00:18:35] Art Bell:  
+Sure.
+
+[00:18:35] Richard C. Hoagland:  
+like taffy, like that old English taffy-
+
+[00:18:37] Art Bell:  
+Sure.
+
+[00:18:37] Richard C. Hoagland:  
+used to get.
 
 [00:18:37] Art Bell:  
 Sure.
 
 [00:18:38] Richard C. Hoagland:  
-Sure. That's what the end of this thing looks like there in the tower in the payload bay on the close-ups that they sent down to the ground. There also was a dark discoloration right around the tether where it was equal with the ring of the tower,
+That's what the end of this thing looks like there in the tower in the payload bay on the close-ups that they sent down to the ground. There also was a dark discoloration right around the tether where it was equal with the ring of the tower,
 
 [00:18:54] Art Bell:  
 Indicating a burn.

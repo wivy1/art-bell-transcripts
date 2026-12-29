@@ -601,10 +601,28 @@ I have. Any journalist worth his salt would always take suggestions.
 Hey, I've got one other question for you before I go to the phones. Have you ever done a story on time travel?
 
 [00:53:58] Jim Forbes:  
-Well, the closest I've come to it would be really the Philip Taylor Kramer story, he and what in fact he and his dad were working on.
+Well, the closest I've come to it would be really the Philip Taylor Kramer story.
+
+[00:54:05] Art Bell:  
+Hmm.
+
+[00:54:06] Jim Forbes:  
+And what in fact he and his dad-
+
+[00:54:08] Art Bell:  
+Were working on.
+
+[00:54:09] Jim Forbes:  
+Were developing.
 
 [00:54:09] Art Bell:  
-Yeah, they were working on faster-than-light technology. Technology, that's right. All right, let's give it a try. West of the Rockies, you're on the air with Jim Forbes. Good morning.
+Yeah, they were working on faster-than-light-
+
+[00:54:13] Jim Forbes:  
+Technology.
+
+[00:54:13] Art Bell:  
+Technology, that's right. All right, let's give it a try. West of the Rockies, you're on the air with Jim Forbes. Good morning.
 
 [00:54:20] Caller 1 (Gecko):  
 Good morning, Art.
@@ -670,7 +688,13 @@ Sure, sure.
 And balance what is the public's right to know versus national security. So, in the hypothetical, that's the approach. Specifically, it would depend on the situation.
 
 [00:58:22] Art Bell:  
-All right, that's a good answer. Good answer. And I guess that's all you could do. No, that's all you could do. You'd get together with your colleagues and you try and decide which side of the line you ought to be on. East of the Rockies, you're on the air with Jim Forbes. Hi.
+All right, that's a good answer.
+
+[00:58:24] Jim Forbes:  
+Pretty good dance.
+
+[00:58:25] Art Bell:  
+And I guess that's all you could do. No, that's all you could do. You'd get together with your colleagues and you try and decide which side of the line you ought to be on. East of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [00:58:36] Caller 2 (Scott):  
 Yes, this is Scott from KFH country. Good show tonight.
@@ -1665,7 +1689,7 @@ Yes, there are.
 What do you think are the most credible?
 
 [01:50:22] Jim Forbes:  
-I, you know, see me reach. Huh? I don't know which are the most credible. I've seen some that are so obviously bogus, and then there were others that you look at and you look at and you look at, and you search for the explanation.
+I, you know, see me reach. I don't know which are the most credible. I've seen some that are so obviously bogus, and then there were others that you look at and you look at and you look at, and you search for the explanation.
 
 [01:50:45] Art Bell:  
 Did you ever investigate the Billy Meier photographs?
@@ -2405,7 +2429,7 @@ Yeah.
 Yeah. And so they get you that way, or when you brush your teeth or something.
 
 [02:26:05] Caller 26:  
-I see. I. Well, I get better, please.
+I see. I see. Well, I- get better, please.
 
 [02:26:09] Art Bell:  
 I'm working on it. Thank you. Or maybe this is an alternative reality, and maybe I did die. And maybe you're all figments of my dead imagination. I mean, it's pretty weird to have to explain to people that you're not dead. I was only gone two days. I mean, I did Dreamland Sunday. I was off what Monday night, Tuesday morning, Tuesday night, Wednesday morning, and people are already thinking I'm dead. That's pretty fast. East of the Rockies, you're on the air. Hello.
@@ -2753,7 +2777,13 @@ Well, I'm not well now.
 Well, I hope you-
 
 [02:46:12] Art Bell:  
-I'm not at all well. In fact, I'm right on the very edge of just keeling right over. No. Don't laugh.
+I'm not at all well. In fact, I'm right on the very edge of just keeling right over.
+
+[02:46:16] Caller 34 (Rick):  
+No.
+
+[02:46:18] Art Bell:  
+Don't laugh.
 
 [02:46:18] Caller 34 (Rick):  
 Well, yeah, well, you will get better.

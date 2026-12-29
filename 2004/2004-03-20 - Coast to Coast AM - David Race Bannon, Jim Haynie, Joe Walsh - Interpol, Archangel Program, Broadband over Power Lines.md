@@ -1645,10 +1645,10 @@ So you actually got a precedent set and changed the law?
 Statute. Yes.
 
 [02:44:07] Art Bell:  
-Yes.
+Mm-hmm.
 
-[02:44:08] Caller 11 (Christina):  
-But everybody dropped out but me, and my motivation to the whole thing was that I wanted to be able to look at my son straight in the eye. Of course, brought it up and say I did the best I could to make these people accountable. I do believe that they were trafficking in pornography.
+[02:44:07] Caller 11 (Christina):  
+Yes. But everybody dropped out but me, and my motivation to the whole thing was that I wanted to be able to look at my son straight in the eye. Of course, brought it up and say I did the best I could to make these people accountable. I do believe that they were trafficking in pornography.
 
 [02:44:30] Art Bell:  
 Okay, well, I think we've got it. Anyway, I you know, Doctor, if people suspect that something's going on, would it be the FBI that they would go to if they have information on a child suspect child trafficking or something as horrible as that is going on. Where do you go? Where would you recommend people go?

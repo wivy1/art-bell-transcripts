@@ -332,7 +332,13 @@ That's the big one. Men that, and I trust them, say you're going to get at least
 That's true.
 
 [00:31:21] Gary North:  
-And if Company A gets its computers compliant and imports non-compliant data from Company B. It completely reinfects its own system. This is the problem of the systemic failure.
+And if Company A gets its computers compliant and imports non-compliant data from Company B. It completely reinfects its own system.
+
+[00:31:36] Art Bell:  
+Hmm.
+
+[00:31:38] Gary North:  
+This is the problem of the systemic failure.
 
 [00:31:40] Art Bell:  
 It's like a virus.
@@ -392,7 +398,13 @@ Yeah, in a sense, that's right. Now let's talk about stuff. Stuff in the United 
 Well, railroads and well, listen, I live out here in the desert, and I can assure you, Las Vegas is almost entirely dependent for its food and everything else on trucking.
 
 [00:35:41] Gary North:  
-That's right, both forms. However, and of course, both are completely vulnerable. But let's talk about the trains because Las Vegas is presumably bringing in its stuff from larger cities, grain processing plants, and so forth.
+That's right, both forms. However, and of course, both are completely vulnerable. But let's talk about the trains because Las Vegas is presumably bringing in its stuff from larger cities, grain processing
+
+[00:35:56] Art Bell:  
+Yeah.
+
+[00:35:56] Gary North:  
+plants, and so forth.
 
 [00:35:57] Art Bell:  
 I'm sure.
@@ -1703,7 +1715,13 @@ It's a dominant force. Now, with respect to us, I really do not think that any n
 You're certainly correct.
 
 [02:16:07] Gary North:  
-So my assumption is the domestic control, domestic violence, domestic terrorism, the gang culture. That is what the military forces in this country are going to have to be dealing with.
+So my assumption is the domestic control, domestic violence, domestic terrorism, the gang culture.
+
+[02:16:16] Art Bell:  
+Mm-hmm.
+
+[02:16:17] Gary North:  
+That is what the military forces in this country are going to have to be dealing with.
 
 [02:16:22] Art Bell:  
 The Mad Max scenario, they call it.

@@ -1037,7 +1037,13 @@ Oh, you don't?
 No, I don't. And I think that you know the turnover is going to require a kind of reckoning with the psyche and with the dark matter of the psyche that has to be done as an individual on an individual level, to prevent basically you know global death,
 
 [01:36:05] Art Bell:  
-To prevent global death. What signs or understandings have you received to believe that global death is pending?
+To prevent global death.
+
+[01:36:08] Daniel Pinchbeck:  
+Mm-hmm.
+
+[01:36:10] Art Bell:  
+What signs or understandings have you received to believe that global death is pending?
 
 [01:36:20] Daniel Pinchbeck:  
 Well, I mean, I think it's clear that if you, I mean, basically what happened to me was during this book, the Breaking Open the Head. I went down to the Amazon, and you know, I had never been in the Amazon before, and it's incredibly amazing experience to go to the jungle for the first time. I mean, you definitely feel this kind of creative force and fecundity of nature, and that this kind of playstation for nature to express itself. We pass through these huge sections of the Amazon that the people who'd been there a lot, you know, said that you know 10, 15 years ago were incredibly lush jungle, and they were now basically scrubland. And you know, section by section, several million acres at a time, the Amazon is hacked down. Well, basically, first the you know the oil company goes in, finds oil, builds a road, then the kind of poor mestizos, you know, start you know burning out for farms. Timber companies move in and take out the logs, and after a few years, you have you know from the kind of living lungs of the planet, you have just sort of scrubland that can barely support anything.
@@ -2102,7 +2108,13 @@ Honest answer?
 Yeah, maybe 20, 25. I mean, I'm not, you know, as psychonauts go, I'm not like a huge, you know, exploring machine. I mean, I, you know, I.
 
 [02:49:58] Art Bell:  
-Nor are you a virgin, though. I mean, 20, 25. That's.
+Nor are you a virgin, though. I mean,
+
+[02:49:59] Daniel Pinchbeck:  
+No.
+
+[02:50:00] Art Bell:  
+20, 25. That's-
 
 [02:50:02] Daniel Pinchbeck:  
 Yeah, something like that.

@@ -370,7 +370,13 @@ But it's- we both, Jayna, myself, and the news channel. We have a commitment to 
 Nobody wants to take the story without being able to confirm it themselves. And we will absolutely not- any ones I have, I will not reveal. Neither will Jayna, to anybody other than the FBI. And I know there have been calls and questions on, well, we, we want to talk to this witness, this witness, this witness. We have guaranteed them their anonymity.
 
 [00:29:26] Art Bell:  
-I understand. No, that I understand, and as I did with you, with some information at the beginning of the program, I promised to keep it to myself, and I shall do so. I'm a man of my word, and I assume that Channel Four is as well.
+I understand.
+
+[00:29:27] Mike:  
+They're concerned.
+
+[00:29:27] Art Bell:  
+No, that I understand, and as I did with you, with some information at the beginning of the program, I promised to keep it to myself, and I shall do so. I'm a man of my word, and I assume that Channel Four is as well.
 
 [00:29:40] Mike:  
 Correct.
@@ -1469,10 +1475,10 @@ Individual. Individual. Okay. Let's just leave it as individual. Seen with John 
 Did they characterize it as Arabic-sounding or?
 
 [01:46:45] Mike:  
-I don't recall how she characterized. I think she she just she didn't recognize the language. Period. So I, you know, that's all I can say and be honest with you.
+I don't recall how she characterized. I think she she just she didn't recognize the language. Period. So I, you know, that's all I can say and be honest with you. I do not know.
 
 [01:46:54] Art Bell:  
-So do you do you think, Mike? There is then then obviously there is a John Doe No. 3.
+So do you do you think, Mike, there is a- then then obviously there is a John Doe No. 3.
 
 [01:47:00] Mike:  
 Well, the last- one of the latest reports. I don't know if it's the last report. You got to think it's 3 in the morning here. My mind is getting weak, but one of the latest reports from the FBI was the fact that they were looking for three to five individuals, possibly. So, there's really no telling how many people are actually involved in this thing. It's kind of scary to even try to put it together. To be honest with you.
@@ -1773,7 +1779,7 @@ Art, these, these, these still go on daily. It's- it's a- it's a- it's a- we do 
 They're not taking anything back, right?
 
 [02:03:15] Mike:  
-Absolutely not, because everything has been checked so thoroughly before it ever got to that point. There's so much of this earth that you don't even know.
+Absolutely not, because everything has been checked so thoroughly before it ever got to that point. There's so much of this, Art, that you don't even know.
 
 [02:03:22] Art Bell:  
 I know.

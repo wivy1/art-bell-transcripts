@@ -820,10 +820,10 @@ Yeah, that's how it gets bigger and bigger, right? In other words, yeah, it keep
 So whatever the technology is, it prevents either prevents that action of going up and down and up and down, or in some way produces enough heat that that effect no longer can take place.
 
 [01:21:37] Jim Larranaga:  
-Exactly, it just stays rain. And if they're exploring those technologies, obviously we would be as well. So, I know,
+Exactly, it just stays rain. And if they're exploring those technologies, obviously we would be as well. So-
 
 [01:21:46] Art Bell:  
-I agree. So, even though it's frustrating, it is, it is, it's true. I mean, if they're doing it, we've got to do it. If they're ahead of us, we've got to catch up.
+I know. I agree. So, even though it's frustrating, it is, it is, it's true. I mean, if they're doing it, we've got to do it. If they're ahead of us, we've got to catch up.
 
 [01:21:58] Jim Larranaga:  
 Mm-hmm. One thing that's making this technology so much easier to work with. I mean, people ask me, "you know, okay, give us a scenario. How do you actually monitor and control and do global weather?" And what they're trying to set up, and they're probably pretty far along by this point, is what they call the Global Weather Network, the GWN, is a combination of using the 100 National Weather Service stations we already have in this country, and then using across the globe both military and civilian posts, where we're collecting and monitoring weather data all across the globe. Now we have satellites that can watch this from a distance, but you have to have people on the ground to collect it. They feed that information via a network, just like the internet. It's very nodal in that nature. They feed the data back into a mainframe computer, and they have something along the terms of a you know a Cray C90 that's just cranking out all the data and saying, here's what the weather's like in these. Here are the wind patterns. Here are the moisture patterns. If you want a specific outcome, here's the most likely events you need to put into place to make that happen. GWN, Global Weather Network.
@@ -1090,10 +1090,10 @@ Yeah, I haven't seen any research that would say that satellites or even broadca
 Oh yes.
 
 [01:41:54] Jim Larranaga:  
-And so those do give off potentially cancer-causing side effects.
+And so those do give off potentially cancer-causing side effects. So-
 
 [01:42:01] Art Bell:  
-They're busily denying all of that.
+They're busily denying all of that, of course.
 
 [01:42:03] Jim Larranaga:  
 Yeah, but you know, so I think there is some impact. I don't know how one would measure that, especially with regard to the weather. But I think humans can only take so much of that kind of radiation. When I was a kid, they first came out with microwave ovens. They said, "Don't stand in front of it." You know, it was the kind thing you put in your kitchen, but you couldn't stand in front of it. And maybe the technology is better today, and you can stand in front of them. But I think those things all give off, and we as humans eventually it's going to have an impact on us.

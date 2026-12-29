@@ -230,7 +230,13 @@ Correct, one way or the other. Yes.
 Right. So if our planet were to cool, be knocked on the knocked off of its current axis, we'd have an old magnetic field running through what was no longer our axis, our rotational axis, and magnetic axis would be different.
 
 [00:20:36] Art Bell:  
-All right, hold that thought. Hold that thought. We're at a break point here at the bottom of the hour, and we'll be back to you. All right.
+All right, hold that-
+
+[00:20:38] Caller 3 (Greg):  
+So-
+
+[00:20:38] Art Bell:  
+thought. Hold that thought. We're at a break point here at the bottom of the hour, and we'll be back to you. All right.
 
 [00:20:42] Caller 3 (Greg):  
 Thank you.
@@ -3599,7 +3605,7 @@ Or anything like that.
 Yes.
 
 [03:23:54] Caller 37:  
-And- but I- at the same time I'm very open to that. I completely believe in, like, using Reiki energy to help heal people or to redirect negative energy flow and everything
+And- but I- at the same time I'm very open to that. I completely believe in, like, using Reiki energy to help heal people or to redirect negative energy flow and everything like that.
 
 [03:24:02] Art Bell:  
 They probably don't go for that in Kansas.

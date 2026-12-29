@@ -646,7 +646,13 @@ Well, that I understand. That I understand. But I mean, if soul travel is everyt
 Yeah.
 
 [01:09:16] Art Bell:  
-Soul travel, on the other hand, will get us there if what you're saying is correct.
+Soul travel, on the other hand,
+
+[01:09:18] Albert Taylor:  
+Uh-huh.
+
+[01:09:19] Art Bell:  
+Will get us there if what you're saying is correct.
 
 [01:09:21] Albert Taylor:  
 Definitely, definitely. But you know, the thing is, is that even it's a lot easier to have a high reliability in a mechanical device that we create to transport us to a new location than with the out-of-body experience. The- it's not 100%. You can't do it every time, and it depends on whether you're going to be relaxed. So that makes it very difficult for laboratory conditions and things like that. So until some a new generation, or maybe we as a species are evolving to this point where maybe the children being born now are going to have this capability more than the generation my generation. He may- maybe we're going to evolve to a state where this is going to be very commonplace. We may be in transit, so we can't expect a lot out of it right now. What we can do is explore it and try to understand it as much as possible.
@@ -2101,19 +2107,19 @@ Right, right, right- and it's not permanently beyond our grasp.
 All right, I've got one hour left. Do you want it or do you want to go to bed?
 
 [02:21:57] Albert Taylor:  
-Definitely.
+Definitely, definitely.
 
 [02:21:57] Art Bell:  
 You def- If that's a definite-
 
 [02:21:58] Albert Taylor:  
-It's what I live for, Art.
+What I live for, Art.
 
 [02:22:00] Art Bell:  
-It's what you live for.
+It's what you live for. All right.
 
 [02:22:00] Albert Taylor:  
-All right.
+Definitely.
 
 [02:22:01] Art Bell:  
 Well then, stay right where you are, and we will be right back. I'm Art Bell. This is Coast to Coast AM with Albert Taylor, the Soul Traveler.
@@ -2983,7 +2989,13 @@ Well, no, I haven't mentioned it, but having done a lot of reconnaissance missio
 Yeah, me too.
 
 [02:57:03] Albert Taylor:  
-What I found out, and I've said this before, is that there are a lot of religious beliefs that are only on the lower areas of the astral plane or that next level.
+What I found out, and I've said this before,
+
+[02:57:06] Caller 15:  
+Okay.
+
+[02:57:07] Albert Taylor:  
+Is that there are a lot of religious beliefs that are only on the lower areas of the astral plane or that next level.
 
 [02:57:16] Caller 15:  
 Uh-huh.
@@ -3010,7 +3022,13 @@ On August, you know, between August 11th and August 18th, you know, we have the 
 August 11th, yeah.
 
 [02:57:35] Caller 15:  
-Right? And then we have the Great Grand Cross on August 18th, plus the Cassini.
+Right? And then we have the Great Grand Cross on August 18th, plus the
+
+[02:57:39] Art Bell:  
+Right.
+
+[02:57:39] Caller 15:  
+Cassini
 
 [02:57:40] Art Bell:  
 Right.

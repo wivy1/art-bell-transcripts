@@ -233,7 +233,13 @@ Did. So then, what about those who theorize, and there are many now doing it, th
 Well, I suppose it's possible. A lot of things are possible. The question is, what is the strong evidence? And I have not seen evidence that's compelling in that. I don't presume to be a expert in anthropology or archaeology, but I certainly read about those subjects. I teach history of science, and the story that I think that we generally present is certainly a very beautiful one, and it seems to me to have good documentation that the universe began about 12 to 15 billion years ago. Our sun is probably a second, maybe a third generation star, so that some of the elements in the sun and in the earth and indeed in our own bodies were made in the interior of stars now long dead. We could not be alive except the fact that another star died, and today we are made of its material. The director of the Harvard Observatory once said, "We're brothers of the boulders and cousins of the clouds. Indeed, we are. As for the origin and evolution of civilization, we think we're getting closer and closer to that. It appears that given the atmosphere and the early conditions of planet Earth, when acted upon by radiation from the sun and volcanism and radioactive decay and electrical discharge in the atmosphere, we think probably you could have formed the prebiological molecules necessary in the oceans to have led to the life. Is that miraculous or is it not? Well, I think it's pretty extraordinary. If you want to call it a miracle, that's no quarrel with me. In any case, it would have come about, and as far as I know, have arisen only once.
 
 [00:32:39] Art Bell:  
-Okay, you take the traditional position that there was what is known as the Big Bang. Yes. All right. I'm going to ask some silly questions about this, I guess. Number one, what was? I take it the Big Bang was a very, very dense ball of matter surrounded by virtually empty space. And a physicist I had on last night, I asked him a question. He said it's a very troubling question for physicists. What was before the Big Bang? Just emptiness?
+Okay, you take the traditional position that there was what is known as the Big Bang.
+
+[00:32:46] Richard Berendzen:  
+Yes.
+
+[00:32:47] Art Bell:  
+All right. I'm going to ask some silly questions about this, I guess. Number one, what was? I take it the Big Bang was a very, very dense ball of matter surrounded by virtually empty space. And a physicist I had on last night, I asked him a question. He said it's a very troubling question for physicists. What was before the Big Bang? Just emptiness?
 
 [00:33:16] Richard Berendzen:  
 No, nothing. I think the modern the answer of the modern cosmologists is that there was no time before the Big Bang. You know, intuition tells you that time has existed forever, that it's infinite and it had no beginning. But stop and consider that, challenge that assumption for a moment.
@@ -1621,7 +1627,13 @@ Sure.
 But this work does not come cheap.
 
 [02:32:18] Art Bell:  
-So at the end of the investigation, and I'll tell you, Stan. I turned it over to Linda. It's not. I'll tell you, Stan. It's not such a blessing getting materials like this. At first, you think, Wow, this is really cool. This is great. You quickly realize, from several points of view, that it's not such a blessing as you might imagine it is, and the world begins to come toward you with all kinds of criticisms and boy, I'll see you know. So it's been a little rough going, but I'm committed to keep going, and I'm glad we did, or else we never would have come to the point we are at now, which is a fascinating point. And I suppose at the end of this, if the anomalies remain unanswered, then you go out and you look for funding, and you get the kind of work done that you just talked about.
+So at the end of the investigation, and I'll tell you, Stan. I turned it over to Linda. It's not. I'll tell you, Stan. It's not such a blessing getting materials like this. At first, you think,
+
+[02:32:30] Stanton Friedman:  
+No!
+
+[02:32:30] Art Bell:  
+Wow, this is really cool. This is great. You quickly realize, from several points of view, that it's not such a blessing as you might imagine it is, and the world begins to come toward you with all kinds of criticisms and boy, I'll see you know. So it's been a little rough going, but I'm committed to keep going, and I'm glad we did, or else we never would have come to the point we are at now, which is a fascinating point. And I suppose at the end of this, if the anomalies remain unanswered, then you go out and you look for funding, and you get the kind of work done that you just talked about.
 
 [02:33:10] Stanton Friedman:  
 Well, there is something else, but I hope the guy who sent the stuff in is listening. You know, when I first read the first letter you got, my thought was science fiction, and it sounds science fiction. I hate to say that, but it's true. If we could work more on the other end, that is the provenance. If we could find out who his grandfather was and establish that that person was indeed at Roswell, I've got a copy of the base yearbook, and there's a lot of checking you can do on people. I've located lots of people and records on them and stuff. That would give us, even without going public with that, getting a certified notarized statement from somebody that they have checked the records and so forth that the party of the first part was indeed at Roswell and that sort of thing that would give us a real leg up because not knowing who got it or how he got it there's a story there but we don't know who the person was I that would make life a great deal simpler and for example suppose he had picked up pieces of strange material at some other site entirely where they were testing the latest in rocket systems or lord knows what that would be very different from being involved with Roswell.

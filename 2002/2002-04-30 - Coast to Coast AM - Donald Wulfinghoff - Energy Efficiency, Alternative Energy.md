@@ -1274,7 +1274,19 @@ I agree entirely. The and in fact, when if we're looking at our big resource pic
 Right.
 
 [01:37:22] Donald Wulfinghoff:  
-So yes, I agree with you. 9/11 didn't help the future of nuclear at all. You asked about going on the grid. I think the grid will remain, but what pumps energy into the grid will change.
+So yes, I agree with you. 9/11 didn't help the future of-
+
+[01:37:27] Art Bell:  
+Nuclear power.
+
+[01:37:27] Donald Wulfinghoff:  
+Of nuclear at all.
+
+[01:37:29] Art Bell:  
+Yeah.
+
+[01:37:30] Donald Wulfinghoff:  
+Um, you asked about going on the grid. I think the grid will remain, but what pumps energy into the grid will change.
 
 [01:37:39] Art Bell:  
 Yeah, I actually asked about going off the grid. But I mean, you're saying that whatever it is that puts energy on the grid is going to change. What is that going to be?
@@ -1556,7 +1568,19 @@ And the but there's a message about experimental aircraft. You can't make mistak
 I so agree with that. I mean, we're going to hear them this hour. There are going to be a million people coming on saying, "Free energy! I know free energy, Tesla stuff. It's out there. It's hidden. It's secret." You get that all the time, right?
 
 [02:01:42] Donald Wulfinghoff:  
-Yeah, yeah, I do. And, well, I tend not to believe that the oil companies have squirreled away the carburetor that will make a car run on water. I tend to doubt that notion.
+Yeah, yeah, I do.
+
+[02:01:43] Art Bell:  
+And?
+
+[02:01:45] Donald Wulfinghoff:  
+Well, I tend not to believe that the oil companies have squirreled away the carburetor that will make a car run on water.
+
+[02:01:56] Art Bell:  
+I thought, I thought-
+
+[02:01:56] Donald Wulfinghoff:  
+I tend to doubt that. I tend to doubt that notion.
 
 [02:01:58] Art Bell:  
 Well, what about some of the newer concepts being explored in zero-point? That sort of thing.

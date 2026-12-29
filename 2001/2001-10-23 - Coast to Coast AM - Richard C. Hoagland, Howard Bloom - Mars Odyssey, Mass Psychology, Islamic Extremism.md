@@ -1617,11 +1617,11 @@ Right?
 [02:12:09] Howard Bloom:  
 That's running things these days. The question is, do we have some out of the box tactical thinkers who can come up with some real surprises? Now, let me give you a real surprise. I know you've read this. I know everybody in your audience has read this. This did the rounds on the internet, and it said, "Let us capture Osama bin Laden. Let us fly him to the best hospital we can find in the Western world."
 
-[02:12:33] Art Bell:  
-I know what that. Yes.
+[02:12:35] Art Bell:  
+I know that- I've heard this.
 
-[02:12:35] Howard Bloom:  
-Let us give him a sex change operation.
+[02:12:36] Howard Bloom:  
+Yes. Let us give him a sex change operation.
 
 [02:12:37] Art Bell:  
 That's right.

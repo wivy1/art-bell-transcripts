@@ -263,7 +263,13 @@ I know. It's quite expensive. Yes, it's quite a shock to your system, I'm sure.
 Yes, I left Bangkok. It was 93 degrees. I got here. It was freezing.
 
 [00:09:17] Art Bell:  
-Freezing in Kyoto. Yes. Gee, what a shock to the system! Freezing, and it's costing you a fortune.
+Freezing in Kyoto.
+
+[00:09:18] Caller 3 (Norm):  
+Yes.
+
+[00:09:19] Art Bell:  
+Gee, what a shock to the system! Freezing, and it's costing you a fortune.
 
 [00:09:24] Caller 3 (Norm):  
 Yes, it is. I just wanted to say hello, and I missed your show like always. And I just want to put a plug in for Crane Company. I listen to my Sangean 303 every night.
@@ -500,7 +506,13 @@ Yeah,
 And virtually was not there. Was somewhere else. Remember?
 
 [00:17:25] Caller 5 (Pete):  
-Yeah. Okay. So, anyhow, what had happened was we're standing there, and my grandmother's going off. I mean, you've been walking around this house for three days. There you are. You're not talking to nobody. What's going on with you? Da da da da da da. And I was like, well, you know, she goes, you come home the other night at six in the morning. You left your brother and your cousin somewhere up there. They couldn't find you. She goes, you come home covered. And she said I was covering like a silicone. From what my uncle told me, it was like a silicone oil.
+Yeah. Okay. So, anyhow, what had happened was we're standing there, and my grandmother's going off. I mean, you've been walking around this house for three days.
+
+[00:17:34] Art Bell:  
+There you are.
+
+[00:17:35] Caller 5 (Pete):  
+You're not talking to nobody. What's going on with you? Da da da da da da. And I was like, well, you know, she goes, you come home the other night at six in the morning. You left your brother and your cousin somewhere up there. They couldn't find you. She goes, you come home covered. And she said I was covering like a silicone. From what my uncle told me, it was like a silicone oil.
 
 [00:17:56] Art Bell:  
 Ooh.
@@ -1492,7 +1504,13 @@ Aerobraking very nicely, and then something went wrong, and they had to slow dow
 They actually said something about the Mars atmosphere having expanded
 
 [01:29:30] Richard C. Hoagland:  
-In one orbit, a one forty-five hour orbit. It had doubled in density and doubled. This is kind of mysterious, and you can you know get into all kinds of reasons, but that's kind of technical, so we don't need to go there tonight. The point is that instead of arriving in the mapping orbit in March of this year, March of 1998, NASA announced a few months ago that it would take another year to get into the right orbit, March of 1999. Right. So one of the surprises, one of the shocking surprises of this secret meeting, and it was secret because it was very closely held by all the participants, including NASA. Was that they would be in a position to begin to do mapping in this still very elliptical orbit as the spacecraft dips down to about 150 miles above Mars at the low point. The orbital dynamics will bring that orbit into position to photograph Cydonia beginning in early March of this year.
+In one orbit, a one forty-five hour orbit. It had doubled in density and doubled. This is kind of mysterious, and you can you know get into all kinds of reasons, but that's kind of technical, so we don't need to go there tonight. The point is that instead of arriving in the mapping orbit in March of this year, March of 1998, NASA announced a few months ago that it would take another year to get into the right orbit, March of 1999.
+
+[01:29:55] Art Bell:  
+Right.
+
+[01:29:56] Richard C. Hoagland:  
+So one of the surprises, one of the shocking surprises of this secret meeting, and it was secret because it was very closely held by all the participants, including NASA. Was that they would be in a position to begin to do mapping in this still very elliptical orbit as the spacecraft dips down to about 150 miles above Mars at the low point. The orbital dynamics will bring that orbit into position to photograph Cydonia beginning in early March of this year.
 
 [01:30:28] Art Bell:  
 Wow!

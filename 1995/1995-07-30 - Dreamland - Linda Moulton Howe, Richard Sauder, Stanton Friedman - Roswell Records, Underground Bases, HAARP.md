@@ -1183,7 +1183,13 @@ Richard, in an earlier space mission, this is science, not speculation.
 Yeah,
 
 [01:47:08] Art Bell:  
-They actually- and I forget which mission it was. I'm sorry, but they allowed part of a space vehicle that was not to be used on the return trip to go down and smash into the moon.
+They actually- and I forget which mission it was. I'm sorry, but they allowed part of a space vehicle that was not to be used on the return trip
+
+[01:47:20] Richard Sauder:  
+Right.
+
+[01:47:20] Art Bell:  
+to go down and smash into the moon.
 
 [01:47:22] Richard Sauder:  
 I remember that.

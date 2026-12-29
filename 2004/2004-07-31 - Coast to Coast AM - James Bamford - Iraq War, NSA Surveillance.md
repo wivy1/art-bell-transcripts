@@ -239,7 +239,7 @@ Thank, thank, thank God. The nights were not the same.
 Yes. Yes. Well,
 
 [00:25:17] Caller 3 (Pat):  
-Going to bed early.
+I was going to bed early.
 
 [00:25:17] Art Bell:  
 They were running something, you know, some special thing for the truckers. But I'll tell you something. We've got more truckers listening here than any other program on the air.

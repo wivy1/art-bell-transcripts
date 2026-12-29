@@ -1937,7 +1937,13 @@ Oh no! Oh no! No, no! I know darn well it's not cooked up.
 No, absolutely not. Here, lying in front of us, that somehow or another, the show on Sunday night, what was said there, prefigured this, and I had no idea, frankly, that we were going to get into this this deeply tonight, even after I sent you the fax that I sent you earlier, which doesn't mention any of this.
 
 [01:58:25] Art Bell:  
-No, as a matter of fact, it does not. No. The only let's see, did it even mention the encounter you had?
+No, as a matter of fact, it does not.
+
+[01:58:27] Whitley Strieber:  
+No.
+
+[01:58:28] Art Bell:  
+Um, the only let's see, did it even mention the encounter you had?
 
 [01:58:33] Whitley Strieber:  
 It does mention the encounter.
@@ -2300,7 +2306,13 @@ That's right. So in any actually in any altered state whatsoever, other than ful
 I wonder if full consciousness is not the altered state then.
 
 [02:22:17] Art Bell:  
-Oh well, that's really a twist. Yeah. All right, first-time caller line. Good morning. You're on the air with Whitley Strieber and Art Bell.
+Oh well, that's really a twist.
+
+[02:22:19] Whitley Strieber:  
+Yeah.
+
+[02:22:21] Art Bell:  
+All right, first-time caller line. Good morning. You're on the air with Whitley Strieber and Art Bell.
 
 [02:22:26] Caller 14:  
 Hi, guys. We're talking about time.
@@ -3057,7 +3069,13 @@ Yeah.
 And I, in the dream I was just laying there and these apparently tan type beings, small, were just scurrying around at an extremely rapid pace, and it was a very instantaneous kind of thing. I heard my daughter crying in the bedroom. I woke up, and it was all over. But it was a really weird experience, and that's why I guess I was kind of talking to you a little bit about dreams and you know hey I guess I thought it was a dream, and that's the way I still feel today it was a dream. You know.
 
 [03:19:58] Whitley Strieber:  
-Well, these experiences are, you know, they feel real, but they unfold like dreams. That type of experience does. I had I went through a long period of time in the late '80s trying to decide, like when I wanted to keep writing about this, but what do you write about? How do you choose? What was a dream and what was not a dream? It was really a hard choice to make in some cases because I was never certain that I was certain that all of it wasn't a dream because even then there were enough physical experiences like I had these nine knocks on the side of my house one night. There were not a dream. There was no question about what they were, they were, A, impossible, B, delivered with perfect precision beyond anything I had ever heard in my life before, and, C, my cats reacted to them just like I did.
+Well, these experiences are, you know, they feel real, but they unfold like dreams. That type of experience does. I had I went through a long period of time in the late '80s trying to decide, like when I wanted to keep writing about this, but what do you write about? How do you choose? What was a dream and what was not a dream?
+
+[03:20:23] Caller 22 (Mike):  
+Right.
+
+[03:20:23] Whitley Strieber:  
+It was really a hard choice to make in some cases because I was never certain that I was certain that all of it wasn't a dream because even then there were enough physical experiences like I had these nine knocks on the side of my house one night. There were not a dream. There was no question about what they were, they were, A, impossible, B, delivered with perfect precision beyond anything I had ever heard in my life before, and, C, my cats reacted to them just like I did.
 
 [03:20:55] Caller 22 (Mike):  
 Sure.

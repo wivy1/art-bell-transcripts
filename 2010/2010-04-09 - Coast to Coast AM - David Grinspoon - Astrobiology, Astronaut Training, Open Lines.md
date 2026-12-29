@@ -625,7 +625,7 @@ Okay, there you go.
 No, it's a fair question. Titan is actually a moon of Saturn, and it's there's not a lot of oxygen out there is the same. So, I mean, what makes methane? You know, you're right. It's natural gas. It's explosive. Methane, you know, can be very dangerous on Earth because it ignites. But it ignites in oxygen. It's that chemical reaction between the methane and between the oxygen that's so explosive. So, if you actually have an environment like Titan that's all methane or very rich in methane, but there's no oxygen, then it's actually it can't explode. There has to be something for it to react with, and it's in its own weird kind of equilibrium there. Now, you know, so we couldn't spark it for the same reason. There's nothing for it to burn, you know, to react with. But if you know, if you could somehow crash a planet like Titan into a planet like Earth, you know, with the oxygen in its atmosphere, then look out, you know, you could cause a really big explosion. But by itself, it's not going to explode.
 
 [01:46:42] Art Bell:  
-Okay, so even if we wanted to, we couldn't do it.
+Mm-hmm. Okay, so even if we wanted to, we couldn't do it.
 
 [01:46:46] David Grinspoon:  
 Yeah, that's right, because there's nothing for it. There's no oxygen, so it's sort of inert in that environment.

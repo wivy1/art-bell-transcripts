@@ -404,13 +404,25 @@ I don't know of anybody that's had it underwater, but you can certainly cause ot
 So then, does the temperature or anything else limit? You've got the rebreather, and I understand that, but are you limited in the amount of time you can spend underwater in those conditions?
 
 [00:35:57] Jill Heinerth:  
-Oh, absolutely. I mean, there's only so much you can tolerate, yeah. It's bracing.
+Oh, absolutely. I mean, there's only so much you can tolerate.
+
+[00:36:01] Art Bell:  
+Yeah.
+
+[00:36:02] Jill Heinerth:  
+It's bracing. Yeah.
 
 [00:36:04] Art Bell:  
 Bracing, bracing. Yeah, I bet it is. So how long?
 
 [00:36:10] Jill Heinerth:  
-Well, I've done just over three hours in Antarctica. I've done like five hours in Arctic waters. They were tiny bit warmer. Yeah,
+Well, I've done just over three hours in Antarctica. I've done like five hours in Arctic waters.
+
+[00:36:16] Art Bell:  
+Yikes!
+
+[00:36:16] Jill Heinerth:  
+They were a tiny bit warmer. Yeah.
 
 [00:36:20] Art Bell:  
 One tenth of a degree, you said from being frozen.
@@ -908,12 +920,18 @@ And they're clear; you can actually see the insides of their, you know, gut, and
 Oh my God! So the way they dig these holes is with this what you call antifreeze in their system.
 
 [01:01:31] Jill Heinerth:  
-Yeah, yeah. So I mean, that's what keeps them from freezing solid. And I think they basically chew their own little burrow into the ice so they can hide.
+Yeah, yeah. So I mean, that's what keeps them from freezing solid. And I think they basically chew their own little burrow into the ice
+
+[01:01:37] Art Bell:  
+Unbelievable.
+
+[01:01:37] Jill Heinerth:  
+so they can hide. Yeah.
 
 [01:01:38] Art Bell:  
 That's unbelievable.
 
-[01:01:40] Jill Heinerth:  
+[01:01:41] Jill Heinerth:  
 So-
 
 [01:01:42] Art Bell:  
@@ -1291,16 +1309,22 @@ Right, life.
 Yeah, and civilization always grows up around water resources.
 
 [01:25:01] Art Bell:  
-It sure does.
+It sure does. So-
 
 [01:25:03] Jill Heinerth:  
-So yeah, so we checked these things out, and they were often surrounded by Roman or Greek era walls to contain the water. Yeah, pretty amazing, and connected oftentimes through these large irrigation channels, and sometimes underground through you know stone sort of pipeways to move water from place to place.
+So yeah, so we checked these things out, and they were often surrounded by Roman or Greek era walls to contain the water.
+
+[01:25:16] Art Bell:  
+Whew!
+
+[01:25:17] Jill Heinerth:  
+Yeah, pretty amazing, and connected oftentimes through these large irrigation channels, and sometimes underground through you know stone sort of pipeways to move water from place to place.
 
 [01:25:33] Art Bell:  
 Are you telling me this was manmade stuff?
 
 [01:25:37] Jill Heinerth:  
-Yeah.
+Yeah. Mm-hmm.
 
 [01:25:38] Art Bell:  
 Oh my God! How deep?
@@ -1315,9 +1339,15 @@ Oh, that's really hot!
 So, yeah. So I don't think we had any dives on that project that were any deeper than about 35 feet deep before it got simply too hot.
 
 [01:26:35] Art Bell:  
-Wow! From one to the other, ice to
+Wow!
 
-[01:26:41] Jill Heinerth:  
+[01:26:36] Jill Heinerth:  
+Mm-hmm.
+
+[01:26:37] Art Bell:  
+From one- from one to the other, ice to-
+
+[01:26:42] Jill Heinerth:  
 To boiling water.
 
 [01:26:43] Art Bell:  

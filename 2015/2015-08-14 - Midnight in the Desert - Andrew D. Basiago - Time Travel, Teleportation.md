@@ -275,7 +275,13 @@ True.
 And that's what I'm doing with you." You know, your actually Uncle Ray Kubik had sort of an uncle role in our family as we were growing up because he was my dad's supervisor at multiple defense contractors and a family friend. He said, you know, your Uncle Ray thinks I shouldn't be involving you, and I told him, look, this is the human future. Why shouldn't we involve our children once we found from our Navy enlisted personnel that these devices are safe? And you know, I really feel privileged, even cosmically privileged, that my dad made that moral choice. I should also add that my dad had served as a combat medic and ambulance driver with the Thirteenth Airborne Division in France and Germany during World War II, and he had seen a lot of death, and he had seen a lot of you know dead children as well, and he may have been somewhat coarsened to the risk that I was undertaking because to be sure I was being exposed to new dangerous and experimental technologies, but I think his response would be, look, if we're going to maintain our autonomy as a human race on Earth against the extraterrestrials who are coming here, who we don't know what security threat they pose, vis-a-vis the Soviet Union, we have to take our entire civilization into this better world, this world in which we can be you know teleporting between London and Sydney in three seconds, not in 24 hours. So he was adamant about the fact that he had gone through the moral choice making and, in his mind, reached the right moral conclusion. That, especially because of the reasons why children were involved, I'd like to share those with you.
 
 [00:40:01] Art Bell:  
-Okay, I mean, I understand. At six and a half, I understand. Oh, Dad, I want to do this, whether it's for mankind or because it's fun or it's whatever. A six-and-a-half-year-old. Of course, you wanted to do it, Dad. Harder choice, deeper thought.
+Okay, I mean, I understand. At six and a half, I understand. Oh, Dad, I want to do this,
+
+[00:40:06] Andrew D. Basiago:  
+Oh, yeah.
+
+[00:40:06] Art Bell:  
+whether it's for mankind or because it's fun or it's whatever. A six-and-a-half-year-old. Of course, you wanted to do it, Dad. Harder choice, deeper thought.
 
 [00:40:16] Andrew D. Basiago:  
 Well, yeah, but there was there were national security considerations. So let me share those.

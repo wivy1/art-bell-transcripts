@@ -146,13 +146,19 @@ Not that I know of. Well, actually, I believe he was in a prison hospital, and t
 All right. What it says here. What it says. Let me read the story again, word for word, and see what you think of it. A federal prison official says, "Whitewater figure James McDougal was in solitary confinement when he died Sunday, of an apparent heart attack. McDougal, with a history of medical problems, doesn't say hard was placed in administrative detention Saturday night because he had refused to give a urine sample as part of a random drug test. But the prisons, now that's important. The prisons spokesman says solitary confinement was safe for McDougal because inmates there are checked on every 30 minutes." Well, I guess it wasn't safe.
 
 [00:10:09] Chris Ruddy:  
-Well, these medical facilities, the U.S. government has semi-hospitals where convicts that have medical problems live, but they usually don't have let's say the full medical facilities. They don't have operating rooms and doctors 24 hours a day there, but they're for people that are not in intensive care. Let's say, but people that have chronic conditions, and so this is why when they mention the prison, there are prison medical facilities. Okay, he was at one of them from the day he entered the federal prison system because of his stated medical problems.
+Well, these medical facilities, the U.S. government has semi-hospitals where convicts that have medical problems live, but they usually don't have let's say the full medical facilities. They don't have operating rooms and doctors 24 hours a day there, but they're for people that are not in intensive care. Let's say, but people that have chronic conditions, and so this is why when they mention the prison, there are prison medical facilities. Okay, he was at one of them from the day he entered the federal prison system.
 
-[00:10:50] Art Bell:  
-Right, which were
+[00:10:47] Art Bell:  
+Because of his stated medical problems.
+
+[00:10:50] Chris Ruddy:  
+Right, which were-
+
+[00:10:51] Art Bell:  
+Circulatory.
 
 [00:10:51] Chris Ruddy:  
-Apparently several,
+Which were apparently several.
 
 [00:10:53] Art Bell:  
 Which could be you know when you say circulatory, then that implies possible heart problems, constricted veins, that sort of thing. So it is reasonable to suggest that he might have had heart problems.
@@ -413,7 +419,13 @@ Yeah, but if I was the president's lawyer, if I was the president's lawyer, I'd 
 Well, yeah, you can, but then you have the problem of the of quoting the New York Times. Betty Currie, the president's own secretary, has cooperated with Starr and said that he was instructed her and coached her what to say to investigators. That is criminal.
 
 [00:23:48] Art Bell:  
-Well, that that criminal investigation could be a problem.
+Well, that, that-
+
+[00:23:48] Chris Ruddy:  
+... in a criminal investigation.
+
+[00:23:51] Art Bell:  
+Could be a problem.
 
 [00:23:52] Chris Ruddy:  
 So you have a. It's not just one incident, Art. I agree with you that each one of those, when you look at them, but it's the overall pattern, and if they can prove that there's several lies, for example, on the sexual relations.
@@ -665,10 +677,10 @@ But I was going to make the audience aware of that shortly. You are indeed going
 Yeah, and should anything happen to you, well, Art Bell isn't going to be around too much longer.
 
 [00:42:08] Art Bell:  
-Funny. All right. Now, I want to know some about your machine. First of all, I mean, I'm looking at the drawing, and by the way, folks, you can see it on the website. I put the drawing up on the website. The front of the machine shows three circles, two of which say dial, three switches, one light which says witness, and so. That is the.
+Funny. All right. Now, I want to know some about your machine. First of all, I mean, I'm looking at the drawing, and by the way, folks, you can see it on the website. I put the drawing up on the website. The front of the machine shows three circles, two of which say dial, three switches, one light which says witness, and so.
 
-[00:42:37] Steven Gibbs:  
-Here, let me get out one of my catalogs. Here, tell you what everything the circle with nothing in it-that's the witness well.
+[00:42:38] Steven Gibbs:  
+That is the- Here, let me get out one of my catalogs here, tell you what everything is. Well, the circle with nothing in it-that's the witness well.
 
 [00:42:50] Art Bell:  
 It's the what?

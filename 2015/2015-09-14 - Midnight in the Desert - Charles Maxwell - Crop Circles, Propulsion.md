@@ -584,7 +584,13 @@ The last minute. Okay.
 If you're scrubbing, yeah.
 
 [00:58:30] Art Bell:  
-Yeah. All right, this is quite remarkable, and there is a very rendered high definition aerial photograph that I'm seeing of that crop circle. And here we go. Oh, a very good job. What a good job of rendering. And now you show the craft.
+Yeah. All right, this is quite remarkable, and there is a very rendered high definition aerial photograph that I'm seeing of that crop circle. And here we go. Oh, a very good job. What a good job of rendering.
+
+[00:58:49] Charles Maxwell:  
+Yeah.
+
+[00:58:49] Art Bell:  
+And now you show the craft.
 
 [00:58:52] Charles Maxwell:  
 Yeah, we take it to bits.

@@ -458,7 +458,19 @@ Really?
 Yes. Oh yeah, part two is coming.
 
 [00:39:39] Art Bell:  
-Well, listen, Fritz, it's okay. Don't worry. You're always worrying about me. They can't set me up, Fritz, because all I've got is an open forum.
+Well, listen-
+
+[00:39:39] Caller 8 (Fritz):  
+And, uh-
+
+[00:39:39] Art Bell:  
+Listen, Fritz, it's okay. Don't-
+
+[00:39:41] Caller 8 (Fritz):  
+It's okay?
+
+[00:39:41] Art Bell:  
+Worry. You're always worrying about me. They can't set me up, Fritz, because all I've got is an open forum.
 
 [00:39:47] Caller 8 (Fritz):  
 Well, the alien they created on those fantastic pictures they created over in Fox Studio.

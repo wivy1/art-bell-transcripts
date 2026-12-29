@@ -2924,7 +2924,7 @@ Decided to jump through himself.
 I know.
 
 [02:40:06] Caller 26:  
-Huh? Well, I hope somebody throws him back from whatever time he went to, so we can hear from him.
+Huh? Well, I hope somebody throws him back from whatever time he went to, so we can hear from him again.
 
 [02:40:12] Art Bell:  
 Well, the guy's been missing for a year, and so you wonder why I'm a little hesitant to wire myself up and plug myself in.
@@ -3011,7 +3011,13 @@ Well, I mean, do you have more freckles than the average?
 Yeah.
 
 [02:43:08] Art Bell:  
-Uh huh. Do you do you? Let me ask you this: Do you remember when you got those freckles?
+Aha. Aha.
+
+[02:43:11] Caller 27 (Leslie):  
+So-
+
+[02:43:12] Art Bell:  
+Do you do you? Let me ask you this: Do you remember when you got those freckles?
 
 [02:43:19] Caller 27 (Leslie):  
 Actually.
@@ -3911,7 +3917,13 @@ Well, then all I can say is.
 Well, okay, and then secondly, it was just on ABC News. Richard Hoagland's old firm is building a vehicle to go in and survey Chernobyl.
 
 [03:14:00] Art Bell:  
-What? Oh, you mean NASA?
+What?
+
+[03:14:01] Caller 39 (Neil):  
+Yeah.
+
+[03:14:01] Art Bell:  
+Oh, you mean NASA?
 
 [03:14:02] Caller 39 (Neil):  
 Yes.

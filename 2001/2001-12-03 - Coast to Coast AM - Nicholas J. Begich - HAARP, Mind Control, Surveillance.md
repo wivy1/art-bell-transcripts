@@ -610,7 +610,13 @@ Okay.
 What's 2012? It's the end of the Mayan calendar.
 
 [00:40:43] Caller 12 (Steve):  
-Right. But if you go back 11 years, you come into 1990. Right. What happened then? The Gulf War.
+Right. But if you go back 11 years, you come into 1990.
+
+[00:40:46] Art Bell:  
+Right.
+
+[00:40:46] Caller 12 (Steve):  
+What happened then? The Gulf War.
 
 [00:40:49] Art Bell:  
 Oh yeah.
@@ -1688,10 +1694,10 @@ Yeah.
 I believe you spoke on this. Touched around the edges of it at least earlier, but let me ask the question directly. Do you believe that, considering the potentialities of HAARP, that what we're going through now with the debate about the missile defense technology is really what it comes down to is budgetary and political masturbation?
 
 [02:27:00] Nicholas J. Begich:  
-Well, I think what we're going to get once the money is appropriated is different than what's being sold right now, only because there's good technology that's much superior to what's being told to the public. But you know what it's really about is a lot of money and a lot of technology. It is about national defense. At the same time, it's about some risk that I think the risks need to be debated. I think the national defense needs to be secured, and I think we can have both, but not in a vacuum and not in an environment of fear. And unfortunately, that's where we are at the moment. Yeah.
+Well, I think what we're going to get once the money is appropriated is different than what's being sold right now, only because there's good technology that's much superior to what's being told to the public. But you know what it's really about is a lot of money and a lot of technology. It is about national defense. At the same time, it's about some risk that I think the risks need to be debated. I think the national defense needs to be secured, and I think we can have both, but not in a vacuum and not in an environment of fear. And unfortunately, that's where we are at the moment.
 
 [02:27:33] Art Bell:  
-Well, I'm not so sure how we get this kind of thing into the public arena. I suppose programs like this would be about the only way to force it, literally force it in. All right, we're short on time. Earth Rising is available pretty much nationwide. Certainly `Amazon.com`, where you can get a great buy on it. You've got another publication, sort of a follow-up to that, coming out shortly. When will that be out?
+Yeah. Well, I'm not so sure how we get this kind of thing into the public arena. I suppose programs like this would be about the only way to force it, literally force it in. All right, we're short on time. Earth Rising is available pretty much nationwide. Certainly `Amazon.com`, where you can get a great buy on it. You've got another publication, sort of a follow-up to that, coming out shortly. When will that be out?
 
 [02:28:00] Nicholas J. Begich:  
 That's going to come out hopefully by April, maybe a little sooner than that. The way things are shaping up right now.

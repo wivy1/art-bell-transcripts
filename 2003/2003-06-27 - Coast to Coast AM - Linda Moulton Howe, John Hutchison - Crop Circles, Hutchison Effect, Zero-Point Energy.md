@@ -472,10 +472,8 @@ How so?
 [00:53:54] John Hutchison:  
 Well, I like to turn out the lights and observe all this RF energy and the static.
 
-Yeah,
-
 [00:53:59] Art Bell:  
-I understand. Yes.
+Yeah, I understand. Yes.
 
 [00:54:00] John Hutchison:  
 Oh yeah, I think you do. But don't get me wrong. It's fun.
@@ -1702,13 +1700,13 @@ I could indeed do that already. Do
 Do it indeed.
 
 [01:50:26] John Hutchison:  
-Simple formulation of common minerals like galena, which was once used for radio receivers, ground up into a fine dust and mixed in with some salts. There you have yourself a little power supply. I'm sort of holding back on one recipe just to because I want to make some money someday on this. But if an example is that it's called Petro Electrical Effects Two. If you do see and study T. Townsend Brown's work in this area, you'll find that that's very intriguing stuff. It was once again buried in time, so. But
+Simple formulation of common minerals like galena, which was once used for radio receivers, ground up into a fine dust and mixed in with some salts. There you have yourself a little power supply. I'm sort of holding back on one recipe just to because I want to make some money someday on this. But if an example is that it's called Petro Electrical Effects Two. If you do see and study T. Townsend Brown's work in this area, you'll find that that's very intriguing stuff. It was once again buried in time, so.
 
 [01:51:01] Art Bell:  
-You can't give us one of the vital ingredients, huh? Oh,
+But you can't give us one of the vital ingredients, huh?
 
 [01:51:04] John Hutchison:  
-He shouldn't, Colonel Sanders. Like you know, he didn't want to give away his secret recipe yet.
+Oh, I shouldn't, Colonel Sanders. Like you know, he didn't want to give away his secret recipe yet.
 
 [01:51:10] Art Bell:  
 What can you produce?
@@ -2218,22 +2216,37 @@ Oh, okay, Art.
 First-time caller line. You're on the air with John Hutchison and Art Bell. Hello. Hello.
 
 [02:13:42] Caller 1:  
-Hello there.
+Hello there. Oh.
 
 [02:13:43] Art Bell:  
-Oh, yes. Hello.
+Yes.
 
 [02:13:43] Caller 1:  
-Am I on?
+Oh, hello. Am I on?
 
 [02:13:44] Art Bell:  
-Yes, indeed you are. You're on.
+Yes, indeed you are.
 
-[02:13:46] John Hutchison:  
-Crazy.
+[02:13:45] Caller 1:  
+Hey, oh.
+
+[02:13:46] Art Bell:  
+You're on.
 
 [02:13:47] Caller 1:  
-Absolutely wonderful. Thanks so much for taking my call, Art, and John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one? Well, not necessarily one on one, but be in a room with you and be able
+Crazy. Absolutely wonderful. Thanks so much for taking my call,
+
+[02:13:51] Art Bell:  
+Sure.
+
+[02:13:51] Caller 1:  
+Art, and
+
+[02:13:52] Art Bell:  
+Sure.
+
+[02:13:53] Caller 1:  
+John. Man, I'm just really geeked about this. I've been following your work for about eight years, and I'm really excited. Probably the one thing I want to make sure I can get to ask you while you're here is: Are you doing any types of seminars or workshops across the United States that we could go and you know get some type of a one on one? Well, not necessarily one on one, but be in a room with you and be able
 
 [02:14:21] Caller 1:  
 To.
@@ -2632,7 +2645,7 @@ Yes. Will the zero-point energy field help with time travel or interdimensional 
 Interesting question. Yeah,
 
 [02:25:46] Art Bell:  
-There is. Yes.
+Yeah, sure is. Yes.
 
 [02:25:47] John Hutchison:  
 Time warpage. Because if you want to build a time machine, you get into a rocket that goes at light speed out out there. But why not curve it, where you don't have to go on a rocket ship? You could be right here. And I believe we had that kind of thing happen because we'd have metal samples or rock samples that would disappear and not reappear or reappear, but they look like they aged, like they're all shriveled up.

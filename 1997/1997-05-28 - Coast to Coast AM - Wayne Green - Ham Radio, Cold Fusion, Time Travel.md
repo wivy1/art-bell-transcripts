@@ -38,7 +38,7 @@ Yeah, I've never wanted to be rich. You know, I've got-I've been rich several ti
 I'm never going to forget what Ted Turner said, and he's got, of course, baseball teams and networks and all the money a body could ever use, and Jane Fonda, and he said, you know, being rich is kind of like an empty bag.
 
 [00:04:30] Wayne Green:  
-No, it's kind of a responsibility too, because then you're supposed to take care of it, and that's a full-time job. And I've just never had any interest in that. But Inc. Magazine did a survey of the most successful entrepreneurs, and they found that none of them did their things for the reason of making money. They also found that virtually none of them ever completed college.
+Well, it's kind of a responsibility too, because then you're supposed to take care of it, and that's a full-time job. And I've just never had any interest in that. But Inc. Magazine did a survey of the most successful entrepreneurs, and they found that none of them did their things for the reason of making money. They also found that virtually none of them ever completed college.
 
 [00:04:59] Art Bell:  
 Is that so?
@@ -926,7 +926,13 @@ Okay.
 But it is just a personal dilemma, and frankly, I wonder where it's going. I mean, we're I think the top might be about 266 megahertz now for something IBM variety, and where is it going?
 
 [00:54:19] Wayne Green:  
-Well, of course, they're developing some chips that are a lot faster than that, and again, as with your quickening, our computers are quickening, and they're going to keep on doing it-
+Well, of course, they're developing some chips that are a lot faster than that, and again, as with your quickening, our computers are quickening.
+
+[00:54:30] Art Bell:  
+Oh, yes they are.
+
+[00:54:30] Wayne Green:  
+And they're going to keep on doing it-
 
 [00:54:31] Art Bell:  
 Until what? Until one day, one of these things becomes self-aware. Now, enough storage, enough speed. I mean, what is the human mind but storage and speed?
@@ -2717,10 +2723,13 @@ The NRA is not is opposed to what?
 Is opposed to restrictions on automatic weapons.
 
 [02:16:16] Art Bell:  
-I don't think that's their official position. Anyway, I'm not all that happy with the NRA. Anyway, they for a lot of reasons
+I don't think that's their official position. Anyway, I'm not all that happy with the NRA. Anyway, they-
 
-[02:16:27] Wayne Green:  
-should be able to have our own atom bombs.
+[02:16:24] Wayne Green:  
+Right. Now, you know, should we be able to have our own atom bombs?
+
+[02:16:25] Art Bell:  
+For a lot of reasons.
 
 [02:16:29] Art Bell:  
 If we did, things might be a lot more peaceful. I've thought about that a few times, and if everybody had a neighborhood atom bomb, it would be a very polite society.
@@ -3782,10 +3791,16 @@ Cost me a lot of damn money to get it in there.
 Yes, I know. I've been there. I've done that.
 
 [02:57:42] Art Bell:  
-Oh God! You know, I'm so sick of people not telling the truth. I mean, if that, if what we just really heard from a couple of dentists is the truth, then we're getting that-
+Oh God! You know, I'm so sick of people not telling the truth. I mean, if that, if what we just really heard from a couple of dentists-
+
+[02:57:52] Wayne Green:  
+Mm-hmm.
+
+[02:57:52] Art Bell:  
+There is the truth, then we're getting that nice-
 
 [02:57:57] Wayne Green:  
-Nice hitting us from every side. The government is not telling us the truth about things. The doctors are not telling us the truth. Where is the truth?
+It's hitting us from every side. The government is not telling us the truth about things. The doctors are not telling us the truth. Where is the truth?
 
 [02:58:07] Art Bell:  
 I don't know.
@@ -4100,10 +4115,10 @@ Wow!
 Do you know anything about that? Could that happen? Or
 
 [03:13:02] Art Bell:  
-I know abscesses. I'm not a doctor, but I know abscesses can be dangerous, even worse condition, lethal. Yeah, if it lets go, I know that's true. But I can't know whether your doctor what your doctor said is true or not, Wayne.
+I know abscesses. I'm not a doctor, but I know abscesses can be dangerous, even worse condition, lethal. Yeah, if it lets go, I know that's true. But I can't know whether your doctor- what your doctor said is true or not, Wayne.
 
 [03:13:16] Wayne Green:  
-No, I'm my expertise is in entrepreneurialism.
+No, I'm- my expertise is in entrepreneurialism.
 
 [03:13:23] Art Bell:  
 All right, then the easy advice is get a second opinion.

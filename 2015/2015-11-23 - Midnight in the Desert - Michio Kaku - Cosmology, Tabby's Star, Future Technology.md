@@ -816,19 +816,19 @@ Now, as you pointed out, the CIA is very much interested in this because if you 
 But it's probably coming. All right, Manoj, outside the country somewhere. Where are you?
 
 [01:49:58] Caller 3 (Manoj):  
-Hello, hello, Art.
+Hello, hello, Art Bell.
 
 [01:49:59] Art Bell:  
 Hello. Where are you calling from, sir?
 
 [01:50:02] Caller 3 (Manoj):  
-Delhi, India.
+I'm from Delhi, India. New Delhi.
 
 [01:50:03] Art Bell:  
 Delhi, Delhi, India. Okay.
 
 [01:50:06] Caller 3 (Manoj):  
-Yep. Great show.
+Yep. Great show, Art.
 
 [01:50:08] Art Bell:  
 I think you're my first caller from India, so that's great. Go ahead and ask a question if you have one.

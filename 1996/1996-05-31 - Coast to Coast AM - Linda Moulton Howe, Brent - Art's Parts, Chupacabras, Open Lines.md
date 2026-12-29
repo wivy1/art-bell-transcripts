@@ -26,7 +26,7 @@ And in that opening, he said, "Quote: My grandfather was a member of the retriev
 Right,
 
 [00:06:03] Linda Moulton Howe:  
-And that his grandfather was sent to the crash site just after the incident was reported, and that he died in 1974, but not before he had sat down with his family or some of them and talked about the incident. And your anonymous source said, quoting from the April 10th letter, my grandfather stated that the metallic samples are quote pure extract aluminum unquote, and they were supposed to come from the crash of a UFO near Roswell, New Mexico. Well, we started three weeks ago the first test, and they were conducted on 4 of the 10 different pieces that you sent the lab scientist colleague of mine.
+And that his grandfather was sent to the crash site just after the incident was reported, and that he died in 1974, but not before he had sat down with his family or some of them and talked about the incident. And your anonymous source said, quoting from the April 10th letter, my grandfather stated that the metallic samples are quote pure extract aluminum unquote, and they were supposed to come from the crash of a UFO near Roswell, New Mexico. Well, we started three weeks ago the first test, and they were conducted on 4 of the 10 different pieces that you sent to the lab scientist colleague of mine.
 
 [00:06:48] Art Bell:  
 Maybe we better qualify without giving his name, of course, or where he is. The level of of academic. What am I trying to say?
@@ -1124,16 +1124,22 @@ If we had more data points, yes, Stanton and I would be talking about that very 
 Now you're giving me new information, Linda. I had no idea you had talked to Stanton Friedman. Oh,
 
 [01:40:23] Linda Moulton Howe:  
-Tonight, yeah. Well, I guess it was because he was asking me more questions. It was my
+Tonight, yeah. Well, I guess it was because he was asking me more questions. It was my-
 
 [01:40:29] Art Bell:  
-Well, as you unwound the information to Stanton, what? How would you describe his reaction?
+Well, as you unwound the information to Stanton,
+
+[01:40:34] Linda Moulton Howe:  
+Mm-hmm.
+
+[01:40:35] Art Bell:  
+What- how would you describe his reaction?
 
 [01:40:38] Linda Moulton Howe:  
 He's definitely impressed with the nature of the evolution of what we have discovered. As he said, if you truly have eliminated the possibilities of error in the lab,
 
 [01:40:55] Art Bell:  
-And we have haven't.
+And we have, haven't we?
 
 [01:40:56] Linda Moulton Howe:  
 And as far as I'm concerned, as far as the scientist who has gone back and recalibrated, and they've tried different scales, even. I mean, when you go into multiple scales and you keep getting the same results, I think that we are past the point of arguing whether there could be lab mistakes on the scale calibration. Assuming all of that is correct, and that the density is 1.6 times what aluminum should be, that, like what everyone else says, Stanton has fingered as being, this has got to be explained or resolved, and if it continues to lead us into areas where we find, and we talked about the whole isotope issue and about
@@ -1790,13 +1796,19 @@ Oh, hi, Art. This is Bill from the North Shore of Hawaii.
 Yes. Oh, Hawaii, wonderful. Welcome.
 
 [02:26:23] Caller 22 (Bill):  
-How are you? Say, our quick prediction and the substance of my call: Bill Clinton will never finish his first term. I think he'll resign before November. And also, you were talking about hurricanes last few days ago, and tornadoes. Excuse me.
+How are you? Say, our quick prediction and the substance of my call: Bill Clinton will never finish his first term. I think he'll resign before November. And also, you were talking about hurricanes last few days ago, and Hurricane Iniki-
+
+[02:26:37] Art Bell:  
+Tornadoes.
+
+[02:26:38] Caller 22 (Bill):  
+Excuse me?
 
 [02:26:39] Art Bell:  
 Tornadoes, actually.
 
 [02:26:40] Caller 22 (Bill):  
-Oh, okay. Well, I was going to mention Hurricane Iniki that hit Hawaii was one of the fiercest to make land.
+Oh, okay. Well, I was going to mention Hurricane Iniki that hit Kauai was one of the fiercest to make land.
 
 [02:26:45] Art Bell:  
 I remember it very well.

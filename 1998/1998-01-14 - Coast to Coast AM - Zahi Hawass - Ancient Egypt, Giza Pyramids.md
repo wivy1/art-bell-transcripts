@@ -44,10 +44,10 @@ And therefore, when you came to Egypt, and I took you around, that was very impo
 Well, yes. Let's cover that. I, of course, you are very strong. And how old are you, doctor?
 
 [00:03:58] Zahi Hawass:  
-I am 50, five-zero. 50.
+I am 50, five-zero.
 
 [00:04:00] Art Bell:  
-You're 50. Well, you ran around the Giza like a little child, and I panted and huffed and puffed and nearly fainted trying to keep up with you. So, so if you're certainly a very strong man. There's no question about that. I've got to say this, doctor. If there is something at Giza that you did not want me to see, now I want to tell the audience you gave me carte blanche. You signed papers and you took me around, and you had your people. And you said go anywhere he wants. That's true. But if there was something there, Doctor, that you did not want me to see, I'm sure that I would not have known where to look. Is that fair?
+50. You're 50. Well, you ran around the Giza like a little child, and I panted and huffed and puffed and nearly fainted trying to keep up with you. So, so if you're certainly a very strong man. There's no question about that. I've got to say this, doctor. If there is something at Giza that you did not want me to see, now I want to tell the audience you gave me carte blanche. You signed papers and you took me around, and you had your people. And you said go anywhere he wants. That's true. But if there was something there, Doctor, that you did not want me to see, I'm sure that I would not have known where to look. Is that fair?
 
 [00:04:47] Zahi Hawass:  
 Fair, of course.
@@ -830,10 +830,22 @@ They went down something like 6 to 7 meters down on the solid rock.
 Uh-huh. In Virginia Beach this last summer, you were asked how deep they drilled, and you replied publicly they went down about 4 meters.
 
 [01:06:02] Zahi Hawass:  
-Yes. No. They. I. I. But I. I think. Ah, I'm not sure exactly, but it's something like that. You know, I. If I said four, from five, I can tell you the exact date when I see you in May. The exact. All right. Drilling exactly.
+Yes. No. They. I. I. But I. I think. Ah, I'm not sure exactly, but it's something like that. You know, I. If I said four, from five, I can tell you the exact date when I see you in May. The exact-
+
+[01:06:16] Art Bell:  
+All right.
+
+[01:06:16] Zahi Hawass:  
+Drilling, exactly.
 
 [01:06:18] Art Bell:  
-Doctor Dobecki wants to go down 12 meters. 12 meters. Yes, 12 meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
+Doctor Dobecki wants to go down 12 meters.
+
+[01:06:22] Zahi Hawass:  
+12 meters.
+
+[01:06:23] Art Bell:  
+Yes, 12 meters. So we should ask you, why not? Whether or not his excavations in front of the Valley Temple in any way proved the potential value of the radar they used. And again, why can we not dig in the already dug well?
 
 [01:06:44] Zahi Hawass:  
 Sure, you know I told you the reason I believe when the committee discussed it, I told you it was in a time also that we were not really going to do anything away from what we are doing, restoring the things. Then maybe since the restoration is finished, maybe the opportunity can be there.

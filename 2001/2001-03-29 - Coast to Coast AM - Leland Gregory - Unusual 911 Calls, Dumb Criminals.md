@@ -155,10 +155,10 @@ It's perverted, but I guess it's designed to let off steam because it's a hard j
 Oh yeah, big time,
 
 [00:10:26] Art Bell:  
-Dangerous job. And-
+Dangerous job.
 
-[00:10:27] Leland Gregory:  
-They all seem to be really good people.
+[00:10:26] Leland Gregory:  
+And- and they're all- they all seem to be really good people.
 
 [00:10:30] Art Bell:  
 Yeah, they are.
@@ -203,10 +203,10 @@ How many of them did you have to go through that sort of thing to get?
 I went through a couple like that. Mainly, I was very fortunate in that, as I said, I became ingratiated in the 911 community, and there's kind of an underground movement of swapping back and forth their favorite tapes.
 
 [00:12:35] Art Bell:  
-Oh yeah. Oh yeah.
+Oh yeah. Oh, absolutely.
 
 [00:12:37] Leland Gregory:  
-Oh, absolutely. And I got in on that group. People would send me stuff, and I'd make friends, and I'd copy them, and I'd send them to someone else, and so it became this nice little community of people passing tapes back and forth.
+And I got in on that group. People would send me stuff, and I'd make friends, and I'd copy them, and I'd send them to someone else, and so it became this nice little community of people passing tapes back and forth.
 
 [00:12:49] Art Bell:  
 Did they know you were going to ultimately write a book or make a CD?
@@ -263,10 +263,10 @@ Yeah, now that must have been a real job. I know what's in some of these 911 cal
 Right. Well, fortunately, my partner owns an audio production studio, and has some of the best audio editors in town, and we surgically edited the tape.
 
 [00:16:04] Art Bell:  
-Yeah, I imagine there'd be a lot of surgery involved in that, indeed. Right.
+Yeah, I imagine there'd be a lot of surgery involved in that, indeed.
 
 [00:16:07] Leland Gregory:  
-Yeah, there's so much information, and you know, and also we cut out a lot of the codes because they don't mean anything to the layperson. So we would try to cut them, piece them around, and make sure they still made sense, but were sanitary enough so that you know, like I said, we don't want to get anyone into trouble, including ourselves.
+Right. Yeah, there's so much information, and you know, and also we cut out a lot of the codes because they don't mean anything to the layperson. So we would try to cut them, piece them around, and make sure they still made sense, but were sanitary enough so that you know, like I said, we don't want to get anyone into trouble, including ourselves.
 
 [00:16:24] Art Bell:  
 Yeah, of course. When you're dealing with America's dumbest criminals, the dumbest 911 calls, all of these things that are at the lower edge of the human condition, does it after a period of time begin to affect you? Do you look at the world and people in kind of a different light?

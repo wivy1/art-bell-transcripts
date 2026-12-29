@@ -2507,7 +2507,13 @@ Yeah, I'm not too schooled in the Bible, but I somehow that saying stuck in my h
 I agree that God is all good, all knowing, and all powerful. That does not preclude, though, Him giving man a free choice and letting man mess up, any more than with my three kids I was raising them. You know, I would have to allow them to make mistakes and fall down when they learn to ride the bike. You know, you have to go for that.
 
 [02:19:08] Art Bell:  
-But nevertheless, you more or less don't contest the all good, all powerful, all knowing. Yeah. Well. All right. All right. So caller, yes.
+But nevertheless, you more or less don't contest the all good, all powerful, all knowing.
+
+[02:19:13] Kent Hovind:  
+Yeah. Well-
+
+[02:19:13] Art Bell:  
+All right. All right. So caller, yes.
 
 [02:19:15] Caller 13 (Matt):  
 So then I wonder about you know what comes up all the time. Why are there earthquakes and rape and murder? Where people say, well, God can't control everything, which means He's not all powerful, or maybe God's wrath, he was punishing us for something. Well, then he's not all good.
@@ -2654,7 +2660,19 @@ Yeah, you're kind of breaking up too. Listen, I wanted to go back to what he was
 Okay, back to the ark.
 
 [02:24:42] Caller 15 (Bill):  
-Yeah, back to the ark. I got so many questions. I love debating. Just pick your creationist. Pick your best one. Okay. How many? How long did he get to build the ark? I can't remember. I it's been a long time since I've read the Bible or listened heard this.
+Yeah, back to the ark. I got so many questions. I love debating
+
+[02:24:48] Art Bell:  
+Oh, just pick your be-
+
+[02:24:49] Caller 15 (Bill):  
+creationist.
+
+[02:24:49] Art Bell:  
+Pick your best one.
+
+[02:24:51] Caller 15 (Bill):  
+Okay. Um, how many- How long did he get to build the ark? I can't remember. I it's been a long time since I've read the Bible or listened heard this.
 
 [02:25:01] Kent Hovind:  
 So the Bible doesn't say, but Noah was six hundred when the flood started. And some people have said when God said their days shall be a hundred and twenty years that that was the warning that you have a hundred twenty years till the flood comes. The Bible simply doesn't say clearly, but I suspect he probably took 100 years to build it or so.

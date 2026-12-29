@@ -890,7 +890,13 @@ You get a million images of you holding the camera.
 Right, or not even you holding a camera. You can just zoom it in enough to all you see is the tunnel.
 
 [01:08:32] Art Bell:  
-That's right. A big, long, endlessly repeated millions of tunnels. Right. Oh, yeah.
+That's right. A big, long, endlessly repeated millions of tunnels that-
+
+[01:08:37] Caller 9 (Mike):  
+Right.
+
+[01:08:38] Art Bell:  
+Yeah. Oh, yeah.
 
 [01:08:39] Caller 9 (Mike):  
 You are connected to infinity at that point.
@@ -1711,7 +1717,7 @@ And they, it sure enough, they said, "Well, you believe it's happening."
 I'm like, okay. I mean, that's actually what they came back with. That yes, yeah, you do believe.
 
 [01:47:08] Caller 21:  
-I believe it's happening. My doctor said I believe it's happening, and I'm coming home with stuff and never getting caught. So you never know. I could be lifting people's wallets.
+I believe it's happening. My doctor said I believe it's happening, and I'm coming home with stuff and never getting caught. So you never know. I could be lifting people's wallets and-
 
 [01:47:22] Art Bell:  
 What? Well, have you done anything other than short-term profit with it?
@@ -2692,7 +2698,13 @@ Hello, Jenny.
 I'm calling from Chicago.
 
 [02:39:30] Art Bell:  
-Ah ha ha. Three of us tonight. No kidding.
+Ah ha ha. Boy, Chicago-
+
+[02:39:32] Caller 29 (Jenny):  
+A whole string of us tonight.
+
+[02:39:33] Art Bell:  
+Yeah, no kidding.
 
 [02:39:34] Caller 29 (Jenny):  
 I think it was the electrical storm we had tonight.
@@ -3355,10 +3367,10 @@ You had miscalculated the probable weight.
 I'd say we didn't miscalculate. We calculated it based on known aluminum's magnesium.
 
 [03:15:12] Art Bell:  
-I understand.
+I understand. I understand.
 
-[03:15:14] Caller 31 (Mark):  
-I understand. And and got a little more ascent than what we anticipated. The vehicle was recovered, and within four hours, everyone was off the site. I mean, everyone was steamed out of the site from the point of recovery. That was the last the last of that vehicle. Or my personal experience with the vehicle from that point. No other feedback. No other debriefing as to what the vehicle was.
+[03:15:15] Caller 31 (Mark):  
+And and got a little more ascent than what we anticipated. The vehicle was recovered, and within four hours, everyone was off the site. I mean, everyone was steamed out of the site from the point of recovery. That was the last the last of that vehicle. Or my personal experience with the vehicle from that point. No other feedback. No other debriefing as to what the vehicle was.
 
 [03:15:46] Art Bell:  
 What about any warnings about talking about what you had just done?

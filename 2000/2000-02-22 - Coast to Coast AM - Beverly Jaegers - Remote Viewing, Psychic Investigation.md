@@ -209,10 +209,10 @@ Right.
 And when you ask them about remote influencing, they usually get quiet for a few seconds, and they're not comfortable talking a lot about it. And you know, some of them hint that, yeah, you know, it might indeed be possible. Others say, no, not that I've seen. You got to read between the lines, but a lot of them seem to know that something happened.
 
 [00:10:36] Beverly Jaegers:  
-Well, that's what happened. It was done, and we know we knew who did it, and it eventually killed the operator.
+Well, that's what happened. It was done, and we know we knew who did it, and it eventually killed the operator, and-
 
-[00:10:43] Art Bell:  
-And what?
+[00:10:44] Art Bell:  
+What?
 
 [00:10:45] Beverly Jaegers:  
 The individual who did it. It takes so much energy that physical energy that it eventually ended up with the individual not being with us anymore, or with them. So it was. It was a. At the time, it was a something to slam the door down on.
@@ -971,10 +971,10 @@ Well, you know, there are people who make their living tasting coffee or smellin
 The government has a whole crew of people who do the same thing to tell you where the food is tainted. So that's an extension of the natural sense. I believe that ESP should be extended sensory perception, not extra. We don't feel it's anything extra at all. I've never found anybody I couldn't train, and I prefer to teach people like policemen, pilots. A pilot will tell you no matter how complex the instrumentation, he flies by the seat of his pants.
 
 [00:52:21] Art Bell:  
-Well, again, consider a homicide detective. I would imagine it would be invaluable to use to a homicide detective trained to be as sensitive, and use that along with all his other learned abilities as a police officer and detective, right?
+Well, again, consider a homicide detective. I would imagine it would be invaluable to use- to have a homicide detective trained to be as sensitive, and use that along with all his other learned abilities as a police officer and detective, right?
 
 [00:52:41] Beverly Jaegers:  
-Absolutely. May I tell you a story about a bomb?
+Absolutely. That's, that's- May I tell you a story about a bomb?
 
 [00:52:46] Art Bell:  
 Sure, a bomb.
@@ -1331,10 +1331,16 @@ It used to be coordinates, but that that got dropped. They assumed that some som
 Huh?
 
 [01:15:23] Beverly Jaegers:  
-Which, of course, is ridiculous. However, because of that, they quit using coordinates numbers in that way.
+Which, of course, is ridiculous. However, because of that, they quit using coordinate-
 
-[01:15:33] Art Bell:  
-I see. I guess I'm not going to ask you to name who you consider to be the real heavyweights in this field.
+[01:15:29] Art Bell:  
+I see.
+
+[01:15:29] Beverly Jaegers:  
+numbers in that way.
+
+[01:15:31] Art Bell:  
+Hmm. Um, I guess I'm not going to ask you to name who you consider to be the real heavyweights in this field.
 
 [01:15:43] Beverly Jaegers:  
 Why not?
@@ -1814,10 +1820,22 @@ So it was robotic in nature.
 Well, apparently, because if you bounce energy like that, if something there is intelligent, you feel that, or you should. And there was nothing like that. And there were several there who were trained highly enough that it should have registered as some kind of a bounce.
 
 [01:35:01] Art Bell:  
-You mentioned God earlier, addressing the latter part of his question. One of the greatest mysteries, of course, in all of time and for all of man, is this Big Bang thing. Not so much the big bang, but what came just before it. And would that be a tempting target?
+You mentioned God earlier, addressing the latter part of his question. One of the greatest mysteries, of course, in all of time and for all of man, is this Big Bang thing. Not so much the big bang, but what came just before it.
+
+[01:35:19] Beverly Jaegers:  
+Mm-hmm.
+
+[01:35:20] Art Bell:  
+Um, and I- would that be a tempting target?
 
 [01:35:26] Beverly Jaegers:  
-To be brutally frank, we've never given it a consideration as a target. I'm not sure any remote viewer has ever taken that as a target.
+To be brutally frank, we've never given it a consideration as a target.
+
+[01:35:31] Art Bell:  
+Uh-huh.
+
+[01:35:32] Beverly Jaegers:  
+I'm not sure any remote viewer has ever taken that as a target.
 
 [01:35:35] Art Bell:  
 The instant of creation, Beverly.

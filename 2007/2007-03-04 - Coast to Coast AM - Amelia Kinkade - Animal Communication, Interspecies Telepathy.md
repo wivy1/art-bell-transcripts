@@ -1018,13 +1018,19 @@ So she was sparing the other cat the humiliation of getting in trouble.
 That's exactly right.
 
 [01:57:05] Amelia Kinkade:  
-I mean, for every story that there is out there, and the next book I'm going to work on is about animals who save lives, of animals who jump on the bed, wake the person up from a deep sleep in the middle of the night, and this is a true story. And then the woman found out that her bedspread was about to catch on fire, because her space heater was too close to her bed. Well, her little dog jumped up on the bed, frantically scratched her face, and woke her up and saved her life.
+I mean, for every story that there is out there, and the next book I'm going to work on is about animals who save lives, of animals who jump on the bed, wake the person up from a deep sleep in the middle of the night, and this is a true story. And then the woman found out that her bedspread was about to catch on fire, because her space heater was too close to her bed. Well, her little dog jumped up on the bed, frantically scratched her face, and woke her up and saved her life. Now-
 
 [01:57:33] Art Bell:  
-Now, I guess believe me, I've read these stories on the air. I know it's true.
+I've, I've, yes, believe me, I've read these stories on the air. I know it's true.
 
 [01:57:37] Amelia Kinkade:  
-Is that not reasoning? I mean, I don't think we can. Why? I don't think we can write that off as instinct.
+Is that not reasoning? I mean, I don't
+
+[01:57:40] Art Bell:  
+Yes.
+
+[01:57:40] Amelia Kinkade:  
+think we can. Why? I don't think we can write that off as instinct.
 
 [01:57:45] Art Bell:  
 No, no, no, no, no, no. Here's an off the wall question, and I had it happen once, so I'd love the answer to it if you think you might even know. This lady has a cat who, despite the presence of two cat boxes, poops right outside the box instead of inside the box. Have you ever heard of that?

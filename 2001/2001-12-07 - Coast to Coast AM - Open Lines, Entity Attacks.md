@@ -3010,7 +3010,13 @@ Well, I guess if you begin to have some fatal disease and you're fading away on 
 Yeah.
 
 [02:21:30] Art Bell:  
-Yeah. I appreciate the call, sir. Thank you. That would be really unsettling, wouldn't it? To have a green guy, a big green face, tell you that your life virtually is over. That everything you try to do is going to fail. That children you bear will die. To be told that, and then to begin to have it all come true. West of the Rockies, you're on the air.
+Yeah.
+
+[02:21:31] Caller 26 (Rick):  
+Yeah, really.
+
+[02:21:32] Art Bell:  
+I appreciate the call, sir. Thank you. That would be really unsettling, wouldn't it? To have a green guy, a big green face, tell you that your life virtually is over. That everything you try to do is going to fail. That children you bear will die. To be told that, and then to begin to have it all come true. West of the Rockies, you're on the air.
 
 [02:22:01] Caller 27 (Jason):  
 Hello, Art.
@@ -3046,7 +3052,13 @@ And the Dropa stone-shaped craft that were miles long, and then there was a phot
 Yes.
 
 [02:22:42] Art Bell:  
-And yes, oh yes, yes.
+And yes, oh yes.
+
+[02:22:43] Caller 27 (Jason):  
+Yes.
+
+[02:22:44] Art Bell:  
+Yes.
 
 [02:22:44] Caller 27 (Jason):  
 Well, anyways, in the this week's episode of the new Star Trek Enterprise show, the Enterprise came across a alien vessel that was on its way to a protostar. That the people that were on the vessel were going to this protostar because they believed that once every 11 years it gave off a neutron blast that represented the beginning of the universe.

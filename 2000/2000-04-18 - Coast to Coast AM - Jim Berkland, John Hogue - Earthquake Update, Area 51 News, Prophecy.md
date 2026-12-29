@@ -17,7 +17,13 @@ Well, he predicted the World Series earthquake in San Francisco, and that got hi
 Oh, it's great, Art. It's- I'm happy to be on your penultimate week, but I'm unhappy that it is your penultimate week.
 
 [00:07:43] Art Bell:  
-Well, well, that's the way life goes. Yeah. Anyway, listen, Jim. It's a big full moon up there tonight.
+Well, well, that's the way life goes.
+
+[00:07:47] Jim Berkland:  
+Yeah.
+
+[00:07:47] Art Bell:  
+Anyway, listen, Jim. It's a big full moon up there tonight.
 
 [00:07:51] Jim Berkland:  
 Is it ever?
@@ -1271,10 +1277,16 @@ They would. The great purification would come at a time when the blue sky would 
 Oh my God! Do you know what you're talking about? You're talking about contrails.
 
 [02:35:45] John Hogue:  
-Yes. And there is a whole series of traditions considering signs of the end times, which are signs that we often take for granted. I mean, this is the other problem in prophecy that we're so Hollywoodized in the way we look at things that if some big event doesn't come like charging down like the Seventh Cavalry, we think that something didn't happen. In a way, our special effects world has made us a little more insensitive to more subtle changes. For instance, like yesterday's announcement that we have now experienced the hottest winter in recorded history.
+Yes. And there is a whole series of traditions considering signs of the end times, which are signs that we often take for granted. I mean, this is the other problem in prophecy that we're so Hollywoodized in the way we look at things that if some big event doesn't come like charging down like the Seventh Cavalry, we think that something didn't happen. In a way, our special effects world has made us a little more insensitive to more subtle changes. For instance, like yesterday's announcement that we have now experienced the hottest winter
 
 [02:36:22] Art Bell:  
-Yep. In recorded history. Yeah. I've got, in fact, here. Let me read that to you from CBS. For the first time, scientists are saying there is no other explanation but global warming for record high temperatures across the country. January, February, and March temperatures in the U.S. here, folks, were the warmest ever in the National Oceanic and Atmospheric Administration's 106 years of record keeping.
+Yep.
+
+[02:36:22] John Hogue:  
+in recorded history.
+
+[02:36:23] Art Bell:  
+Yeah. I've got, in fact, here. Let me read that to you from CBS. For the first time, scientists are saying there is no other explanation but global warming for record high temperatures across the country. January, February, and March temperatures in the U.S. here, folks, were the warmest ever in the National Oceanic and Atmospheric Administration's 106 years of record keeping.
 
 [02:36:49] John Hogue:  
 Yeah, argue with that one. Then you have prophecies from Nostradamus saying that a great fire would descend from the skies at latitude 48 degrees around the world, and that the fish would be boiled hectic, and that the grain fields would collapse. And this basically is the latitude of most of the major grain belts in the northern hemisphere.
@@ -1511,7 +1523,25 @@ from the top down and the scientist doesn't know why.
 That's what the elder stated in the next sentence. He says, and it's happening now.
 
 [03:07:37] John Hogue:  
-And the interesting thing about that, for me, is that science in its roots means to know, not knowledge. Right. To know. To know in its roots means wisdom. Right. On some level, the scientist may be going through a different door than the so-called mystic or the elder, but they enter the same room. We're faced with the same mystery. We can rather than be polar opposites as objective and subjective science has been, the Aquarian Age has predicted that they will be complementary in a dance in the mystery. They will find a way. Their opposite ways of coming to this problem will enhance our understanding. All it really takes is almost what you said before. You know, if some of the scientists just put that ego away just a little bit, maybe we can you know come to the knowledge. Ego's the problem, whether it's a priest or a scientist, whether it's a religious ego or scientific ego. So the real problem is the source of our misery is ego.
+And the interesting thing about that, for me, is that science in its roots means to know, not knowledge.
+
+[03:07:46] Caller 3 (Dave):  
+Right.
+
+[03:07:46] John Hogue:  
+To know. To know in its roots means wisdom.
+
+[03:07:50] Caller 3 (Dave):  
+Right.
+
+[03:07:50] John Hogue:  
+On some level, the scientist may be going through a different door than the so-called mystic or the elder, but they enter the same room. We're faced with the same mystery. We can rather than be polar opposites as objective and subjective science has been, the Aquarian Age has predicted that they will be complementary in a dance in the mystery. They will find a way. Their opposite ways of coming to this problem will enhance our understanding.
+
+[03:08:23] Caller 3 (Dave):  
+All it really takes is almost what you said before. You know, if some of the scientists just put that ego away just a little bit, maybe we can you know come to the knowledge.
+
+[03:08:34] John Hogue:  
+Ego's the problem, whether it's a priest or a scientist, whether it's a religious ego or scientific ego. So the real problem is the source of our misery is ego.
 
 [03:08:47] Caller 3 (Dave):  
 Yes, it is. I agree, 100%. Thank you very much, great.

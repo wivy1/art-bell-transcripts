@@ -782,13 +782,13 @@ Correct.
 You'd have to know exactly where he is, and he is protected very well. I mean, there would be no way to get close to him.
 
 [01:05:52] Art Bell:  
-Then let me rephrase the question, Dolores. If you had a gun, and if you were in this person's presence.
+Then let me rephrase the question, Dolores. If you had a gun, and if you were in this person's present-
 
 [01:06:01] Dolores Cannon:  
-Presence.
+Yeah.
 
-[01:06:02] Art Bell:  
-Would you then kill that person?
+[01:06:01] Art Bell:  
+Presence. Would you then kill that person?
 
 [01:06:06] Dolores Cannon:  
 Well, I don't think I would.

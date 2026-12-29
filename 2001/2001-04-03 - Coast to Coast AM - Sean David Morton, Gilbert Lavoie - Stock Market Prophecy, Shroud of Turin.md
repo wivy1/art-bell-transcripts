@@ -863,7 +863,13 @@ And there you see on the face that there's hair. There's- in the hair there are 
 Yes.
 
 [01:59:11] Gilbert Lavoie:  
-And so what I did is I- because the same thing as the study of the blood off the left elbow, I did a tracing of these blood marks, and in my website and also in my book, naturally, you can see these pictures. I did a tracing of these blood marks, and then I took- I did a cutout of that tracing. Then I placed that over a face of a man. I draped it over a face of a man, and then I filled in the cutouts with blood. Not with blood. I'm sorry. With paint. It's getting a little late for me here. With paint. And then I- and when I took the pick- and when I took off the cloth underneath, I saw that the blood did not originate from the hair, but literally originated from the temples and cheeks of the man under the cloth. This is very difficult for people that do not have the pictures in front of them, and it's a difficult concept. But what it is, is that the blood marks originated, in other words, they were on the temples and cheeks of the man under the cloth. The cloth was draped around the face, and the moist blood clots that were on the face soaked into the cloth. Do you picture that?
+And so what I did is I- because the same thing as the study of the blood off the left elbow, I did a tracing of these blood marks, and in my website and also in my book, naturally, you can see these pictures. I did a tracing of these blood marks, and then I took- I did a cutout of that tracing. Then I placed that over a face of a man. I draped it over a face of a man, and then I filled in the cutouts with blood. Not with blood. I'm sorry. With paint. It's getting a little late for me here. With paint. And then I- and when I took the pick- and when I took off the cloth underneath, I saw that the blood did not originate from the hair, but literally originated from the temples and cheeks of the man under the cloth. This is very difficult for people that do not have the pictures in front of them, and it's a difficult concept. But what it is, is that the blood marks originated, in other words, they were on the temples and cheeks of the man under the cloth. The cloth was draped around the face, and the moist blood clots that were on the face soaked into the cloth.
+
+[02:00:26] Art Bell:  
+Mm-hmm.
+
+[02:00:27] Gilbert Lavoie:  
+Do you picture that?
 
 [02:00:28] Art Bell:  
 Yes.
@@ -881,7 +887,13 @@ With the negative face and the blood marks that are the cutout there.
 I see it. I see it. Yes.
 
 [02:00:59] Gilbert Lavoie:  
-And that, and you see that the it's as if the cloth was then, it was originally on the face, and then it was straightened out, and then in between the blood marks that were originally on the temples and cheeks, a snapshot you might say, or a negative image of the face came in between those blood marks that were originally on the temples and cheeks. If you get what I mean.
+And that, and you see that the it's as if the cloth was then, it was originally on the face, and then it was straightened out, and then in between the blood marks that were originally on the temples and cheeks, a snapshot you might say, or a negative image of the face came in between those blood marks that were originally on the temples and cheeks.
+
+[02:01:18] Art Bell:  
+Right.
+
+[02:01:18] Gilbert Lavoie:  
+If you get what I mean.
 
 [02:01:19] Art Bell:  
 I do. Yes.
@@ -1058,10 +1070,10 @@ Yes.
 Like we do on the shroud face.
 
 [02:17:50] Art Bell:  
-Right.
+Right, right.
 
 [02:17:51] Gilbert Lavoie:  
-Right. And but the fascinating thing about this was that this was the same volunteer, but he wasn't lying down. He was actually in the upright position with light coming from above,
+And but the fascinating thing about this was that this was the same volunteer, but he wasn't lying down. He was actually in the upright position with light coming from above,
 
 [02:18:01] Art Bell:  
 Ah, as though somebody was, as in a crucifixion.

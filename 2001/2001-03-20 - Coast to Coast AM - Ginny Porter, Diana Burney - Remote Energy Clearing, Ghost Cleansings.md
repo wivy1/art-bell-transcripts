@@ -2590,8 +2590,8 @@ Well, I can imagine because I've played myself a voicemail of the echo just.
 [02:19:27] Art Bell:  
 Oh, see, there you are. It's like torture.
 
-[02:19:30] Caller 15:  
-Yes. Well, I'm sorry to say, I should have called analog. I could have switched to analog, but I didn't get it in time, and I was so glad to get through.
+[02:19:29] Caller 15:  
+I know. Yes. Well, I'm sorry to say, I should have called analog. I could have switched to analog, but I didn't get it in time, and I was so glad to get through.
 
 [02:19:36] Art Bell:  
 I understand. Anyway, the fact of the matter is-

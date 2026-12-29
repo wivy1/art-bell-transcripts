@@ -103,10 +103,28 @@ We were right.
 I know. Let's discuss now a little bit of what's actually going on that's underscoring all of this a dire prediction with regard to the weather. You've got a couple of items for us, I know.
 
 [00:09:31] Whitley Strieber:  
-Yeah. Well, there's a lot of weird stuff happening under the radar. But before we get into that, let's talk a little bit, like right now. If you think back, turn your mind back to the month of June, just a few weeks ago. We were having record cold, record cold all over the United States.
+Yeah. Well, there's a lot of weird stuff happening under the radar. But before we get into that-
+
+[00:09:41] Art Bell:  
+Mm-hmm.
+
+[00:09:42] Whitley Strieber:  
+Let's talk a little bit, like right now. If you think back, turn your mind back to the month of June, just a few weeks ago.
+
+[00:09:51] Art Bell:  
+Mm-hmm.
+
+[00:09:52] Whitley Strieber:  
+We were having record cold, record cold all over the United States.
 
 [00:09:57] Art Bell:  
-Let me tell you something, Whit. I live here in the high desert, not far from Death Valley, closer to Death Valley, frankly, than Las Vegas. Right. During the month of June, particularly from the first week of June or so onward, here it should be in the, oh, 109, 110, 113, 114. Those are typical temperatures.
+Let me tell you something, Whit. I live here in the high desert, not far from Death Valley, closer to Death Valley, frankly, than Las Vegas. And-
+
+[00:10:04] Whitley Strieber:  
+Right.
+
+[00:10:05] Art Bell:  
+During the month of June, particularly from the first week of June or so onward, here it should be in the, oh, 109, 110, 113, 114. Those are typical temperatures.
 
 [00:10:19] Whitley Strieber:  
 Oh my!
@@ -481,7 +499,7 @@ Climate was one of the things we talked about. Absolutely.
 I'll be watching myself, Whitley, and I-
 
 [00:42:25] Whitley Strieber:  
-I would love the chance to defend our position on that.
+And I would love the chance to defend our position on that.
 
 [00:42:28] Art Bell:  
 I wish you all the luck in the world. I'll be watching, my friend.

@@ -248,7 +248,13 @@ Well, anyway, listen. Thank you so very much for coming up here and explaining t
 Exactly.
 
 [00:12:56] Art Bell:  
-Yeah, we all take the same way too. Yeah. I sure do appreciate your coming on the line. Thank you.
+Yeah, we all take the same way too.
+
+[00:12:58] Grant Cameron:  
+Yeah.
+
+[00:12:58] Art Bell:  
+I sure do appreciate your coming on the line. Thank you.
 
 [00:13:01] Grant Cameron:  
 Okay. Thanks for giving me time.
@@ -2594,7 +2600,7 @@ Well, how can it be really cool compared to that? Just for that, I will put you 
 I think it was trash.
 
 [02:18:32] Art Bell:  
-Trash. That's one, two, three, four trashes and one truth. And I am sorry, caller. They say it was trash. No. He couldn't stand that much rejection. He didn't even stick around to tell us if it was truth or trash. Well, I guess humiliation does that to you. Let's take a quick break. Come back and see what else awaits us.
+Trash. That's one, two, three, four trashes and one truth. And I am sorry, caller. They say it was trash. He hung up. He couldn't stand that much rejection. He didn't even stick around to tell us if it was truth or trash. Well, I guess humiliation does that to you. Let's take a quick break. Come back and see what else awaits us.
 
 [02:19:33] Art Bell:  
 All right, here we go. Here's the young lady who said she had a story that was even better than that one. That one was pretty good. Now he did either hang up at the end in humiliation, having received four trash votes, or there was the sound of strangulation just before I went to the line, and you just heard it, you know, as they killed him. It's hard to say which. Personally, I think he hung up. All right, where are you and who are you?
@@ -2942,7 +2948,13 @@ Yeah. Hey, Art.
 No, no, no. I can't take more right now. You'll have to call back. Wildcard line, you are on the air and you're on the panel judging this man in Taipei, Taiwan.
 
 [02:29:45] Caller 30:  
-Oh, absolutely true. Absolutely true. Because you know, I had just a similar thing-a dream that I was the son of man, and I never woke up from the dream.
+Oh, absolutely true. Absolutely true.
+
+[02:29:47] Art Bell:  
+True. True.
+
+[02:29:47] Caller 30:  
+Because you know, I had just a similar thing-a dream that I was the son of man, and I never woke up from the dream.
 
 [02:29:54] Art Bell:  
 I understand. You're still the son of man. All right, fine. But you give it the ring of truth. First-time caller line, you're on the air. Truth or trash?

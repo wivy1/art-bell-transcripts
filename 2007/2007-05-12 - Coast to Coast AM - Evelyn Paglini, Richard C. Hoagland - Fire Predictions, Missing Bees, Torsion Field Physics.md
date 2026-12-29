@@ -1484,7 +1484,7 @@ Because the physics didn't change.
 And it has just recently changed.
 
 [02:01:05] Richard C. Hoagland:  
-No, no, no. The physics didn't change. Remember, it's a plateau, and then at the end it goes up asymptotic through the roof.
+No, no, no, Art. The physics, the physics didn't change. Remember, it's a plateau, and then at the end it goes up asymptotic through the roof.
 
 [02:01:12] Art Bell:  
 Well, right. The physics has not changed, but you're claiming that the physics, the frequency has changed.

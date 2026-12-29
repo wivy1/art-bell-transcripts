@@ -1310,7 +1310,13 @@ A lot of this is except my religious beliefs are simply I believe above all else
 And why can these things be happening? God, God takes care of other of elements of nature in accordance with the plan. Why can this not be somewhat along an overall plan?
 
 [01:37:51] Art Bell:  
-In the plan, in other words, yeah,
+In the plan,
+
+[01:37:51] Caller 14 (Jim):  
+Yeah.
+
+[01:37:51] Art Bell:  
+in other words, yeah,
 
 [01:37:52] Caller 14 (Jim):  
 Yeah,

@@ -86,13 +86,13 @@ There's no heat shield. They admit in the environmental impact statement that th
 Which says what?
 
 [00:11:37] Karl Grossman:  
-That it is possible using the linear non-threshold dose hypothesis to postulate up to several tens of thousands of latent cancer fatalities worldwide
+That it is possible using the linear non-threshold dose hypothesis to postulate up to several tens of thousands of latent cancer fatalities worldwide if this flyby doesn't work.
 
 [00:11:54] Art Bell:  
-If this flyby doesn't work.
+If the flyby doesn't work.
 
 [00:11:56] Karl Grossman:  
-If the flyby doesn't work, it's not the five agencies that sign off on this, and again, it's to the White House, this is the Department of Defense, Lieutenant Colonel, Department of Energy, EPA, the U.S. Nuclear Regulatory Commission. And here, this is the same time this agency is talking about the possibility of tens of thousands of deaths, and NASA was saying only 2,300 or maybe even less. This particular report, which contradicts NASA's official line at that point, was signed off in addition to the other agencies by John W. Leiter, National Aeronautics and Space Administration. So NASA was participating in this report.
+It's not the five agencies that sign off on this, and again, it's to the White House, this is the Department of Defense, Lieutenant Colonel, Department of Energy, EPA, the U.S. Nuclear Regulatory Commission. And here, this is the same time this agency is talking about the possibility of tens of thousands of deaths, and NASA was saying only 2,300 or maybe even less. This particular report, which contradicts NASA's official line at that point, was signed off in addition to the other agencies by John W. Leiter, National Aeronautics and Space Administration. So NASA was participating in this report.
 
 [00:12:36] Art Bell:  
 This is serious damn stuff. In other words, tens of thousands could die. Now, aren't we fortunate that our probes, our space probes, like the ones that have gone to Mars and elsewhere, have never screwed up, and that spacecraft which are launched never blow up. Aren't we lucky? Because otherwise, think what we'd be risking-tens of thousands dead.
@@ -527,7 +527,13 @@ Do you, either one of you, deal with patients in the terminal stage of their ill
 Well, in my case, being a psychologist, I don't deal with terminally ill patients as a general rule. However, I am devoting my entire practice. I'm turning it over strictly to grief counseling, and also preparing people who are terminally ill to prepare for their own death and to accept it, not with fear and panic and dread, but to look at it with a whole new understanding that they may be going on to a much better existence without the pain and suffering that they
 
 [00:48:05] Art Bell:  
-Now therein lies the sixty-four billion dollar with inflation question. Right. Is there, in your opinions, collectively or individually, is there a continuation of life? Is there substantial evidence that some sort of existence spiritually, with some sort of consciousness that we can understand, would continue?
+Now therein lies the sixty-four billion dollar with inflation question.
+
+[00:48:10] Tricia McGill:  
+Right.
+
+[00:48:12] Art Bell:  
+Is there, in your opinions, collectively or individually, is there a continuation of life? Is there substantial evidence that some sort of existence spiritually, with some sort of consciousness that we can understand, would continue?
 
 [00:48:32] Tricia McGill:  
 Well, that's the big question, like you said.
@@ -677,7 +683,13 @@ Oh yes, we do. Well, maybe not before the bottom of the hour, but radio is fat o
 Okay, fine.
 
 [00:53:29] Art Bell:  
-Doctor Long, have you also since you're interested in this particular field, have you also had any first hand experience with this sort of thing?
+Doctor Long?
+
+[00:53:31] Jeffrey Long:  
+Yes.
+
+[00:53:31] Art Bell:  
+Have you also, since you're interested in this particular field, have you also had any first hand experience with this sort of thing?
 
 [00:53:46] Jeffrey Long:  
 Oh, absolutely. I've talked to people. In fact, it was over 15 years ago. I talked to my first NDE experiencer before it was well known in the press or well described in a variety of books, and this person was very baffled and very consistent with what Dr. Tricia was describing. This individual, coded, means complete cessation of breathing and heart, on an operating room table, experienced an out-of-body experience, where she perceived that she floated up to the top of the operating room, observed people working on her frantically down below, floated out to the nurses' station, very clearly heard the nurses talking, in the nursing station of the inpatient unit where she was at the hospital, very clearly perceiving what all they were talking about, what the conversation was, went through the classic NDE experience, which I hope we have a chance to discuss a little bit further later on in your show.
@@ -1721,7 +1733,7 @@ Well, I don't mind being candid between friends. That's not a problem. You know,
 So do I.
 
 [02:03:51] Jeffrey Long:  
-Certainly wouldn't recommend it for the general public. And she certainly has a long history of you know of not using illicit substances for thrills.
+Certainly wouldn't recommend it for the general public. And she certainly has a long history of you know of not using illicit substances for thrills, but to-
 
 [02:03:59] Art Bell:  
 No, no, I'm with you all the way. Do you two, in this endeavor, feel probably a little like those participants in Flatliners?

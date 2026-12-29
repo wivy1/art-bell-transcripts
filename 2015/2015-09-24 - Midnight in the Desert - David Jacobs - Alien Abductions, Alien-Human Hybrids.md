@@ -495,7 +495,7 @@ Bernard took his hybrid to a baseball game. That was one of the things he told m
 Right.
 
 [01:02:05] David Jacobs:  
-When you got there, he couldn't remember that either.
+"When you got there?" He couldn't remember that either.
 
 [01:02:11] Art Bell:  
 Wow.
@@ -769,7 +769,7 @@ War crime is. War crime fits it just fine, actually, because this is, as you hav
 Right. Well, it's an invasion. I'm not sure if we could actually reject it or put up a defense to it.
 
 [01:29:06] Art Bell:  
-Holy.
+Holy moly.
 
 [01:29:07] David Jacobs:  
 So I don't know if it's a war. Now there's a guy named Mike Menkin. Mike Menkin is a really good good man, and what he does is he's figured out that if they're going to control us telepathically on board a UFO or to abduct us or whatever, which they do, of course, why not put the head in a person's head in a helmet or something, or try to stop whatever energy is going into whatever going out of our brains and into their brains and vice versa, and see if you can interrupt that. And so he makes these what look like World War II aviation pilot hats, although he's got some sort of baseball type hats now and other hats that have that are that have a certain kind of filling in them, a plastic type of thing or whatever it is that abductees say actually does prevent abductions. The problem is is that you can't wear them 24/7, there's plenty of opportunities to be abducted anyway, but it gives people comfort and relief at least for a certain time. Now here's the situation. Mike is a good guy, he's a great guy, and I like him a lot. But what we need is a group of heavy-duty scientists who put their heads together and try to figure this thing out and try to see what kind of countermeasures we can come up with.
@@ -859,7 +859,7 @@ Oh, I'm sorry, Professor Jacobs. Did you ever run into any of your abductees tha
 No, that question comes up every once in a while. Nobody has been able to stop it by invoking any religious figure, and of course, this cuts across all religions and all races and all everybody's. But invoking the name of a religious person has meant nothing so far.
 
 [01:40:47] Art Bell:  
-Doesn't work. Okay,
+Doesn't work. Okay, well-
 
 [01:40:50] David Jacobs:  
 People have tried.

@@ -93,13 +93,13 @@ No, I was there. I know about the wedge. I know all about it. I, you know, we co
 No, no, no, no.
 
 [00:12:50] Art Bell:  
-Yes, yes, yes, yes. We could have won the war.
+Yes, yes, yes, yes. We could have won that war.
 
 [00:12:52] Caller 1 (Richard):  
 We'd still be fighting it today with that kind of an attitude.
 
 [00:12:54] Art Bell:  
-No, it's not true.
+No. No, it's not true.
 
 [00:12:55] Caller 1 (Richard):  
 How? How?
@@ -309,7 +309,19 @@ Yeah, should have killed me.
 Wow. Hey, how's your personal safety? Is that improved over there? With-
 
 [00:26:26] Art Bell:  
-My personal safety? Well, that's a different story. That's always a problem. But I live in a relatively safe place, or at least I think I do. Until I get my guest at the top of the hour, and he'll probably tell me something else.
+My personal safety? Well, that's a different story.
+
+[00:26:30] Caller 5 (Greg):  
+Yeah.
+
+[00:26:30] Art Bell:  
+That's always a problem. But I live in a relatively safe place.
+
+[00:26:35] Caller 5 (Greg):  
+Well, that's good.
+
+[00:26:35] Art Bell:  
+Or at least I think I do. Until I get my guest at the top of the hour, and he'll probably tell me something else.
 
 [00:26:40] Caller 5 (Greg):  
 All right, you take care, Art.

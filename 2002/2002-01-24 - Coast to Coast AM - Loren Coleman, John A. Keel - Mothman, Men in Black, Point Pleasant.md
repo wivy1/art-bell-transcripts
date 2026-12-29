@@ -104,7 +104,7 @@ Oh yes, it's George. Yes.
 George. Okay, George.
 
 [00:31:56] Caller 2 (George):  
-I was really interested when you mentioned the clip about Antarctica. The possible changes that we're going to maybe see with regards to the Gulf Stream could set us into a little bit of a deep freeze up here.
+Yes. I was really interested when you mentioned the clip about Antarctica. The possible changes that we're going to maybe see with regards to the Gulf Stream could set us into a little bit of a deep freeze up here.
 
 [00:32:13] Art Bell:  
 Well, you know, there. Well, listen, your freeze. You're in Norway, right, Oslo?
@@ -1574,7 +1574,7 @@ But they're not that interested in hard work.
 200 tombstones. So you sat in a graveyard trying to see this phenomena occur.
 
 [02:09:09] John A. Keel:  
-Well, trying to figure it out because it never happens when you're there. You know, you leave the graveyard for two hours and you come back and things are knocked over.
+Well, trying to figure it out because it never happens when you're there. You know, you leave the graveyard for two hours and you come back and things are knocked over. And-
 
 [02:09:21] Art Bell:  
 That happened to you.

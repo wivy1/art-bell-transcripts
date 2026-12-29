@@ -1553,7 +1553,13 @@ Now I don't know whether this means anything; it may mean nothing. But while whe
 Right.
 
 [01:36:12] Art Bell:  
-So, how come so many people don't know what they're all about? They're drifting. A lot of kids you ask today, what do you want to do? What do you want to be? Well, I don't know. Yeah. I have no idea. I'm. I just don't know what I want to be. And these kids, these are kids in college.
+So, how come so many people don't know what they're all about? They're drifting. A lot of kids you ask today, what do you want to do? What do you want to be? Well, I don't know.
+
+[01:36:20] Bryan Jameison:  
+Yeah.
+
+[01:36:21] Art Bell:  
+I have no idea. I'm. I just don't know what I want to be. And these kids, these are kids in college.
 
 [01:36:28] Bryan Jameison:  
 Well, in this country, you have some choices. In many countries, you don't. So if your father was a blacksmith, you're going to be a blacksmith just like your grandfather and your father, and you know, you just follow in lockstep.

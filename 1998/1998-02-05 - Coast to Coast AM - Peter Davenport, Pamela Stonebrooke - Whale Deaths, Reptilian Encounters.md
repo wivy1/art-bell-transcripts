@@ -491,10 +491,16 @@ It actually many times women who tell the whole story tell of children that have
 Absolutely. Well, I told you my first conscious contact was waking up aboard a spacecraft and seeing my four hybrid daughters calling me mommy, and I nearly lost it. I had never experienced anything like that, and it changed my whole life.
 
 [00:54:37] Art Bell:  
-Can you describe your daughters? I mean, what now? I can't. Now your relationship was with a reptilian creature, right?
+Can you describe your daughters? I mean, what now? I can't. Now your relationship was with a reptilian creature.
 
 [00:54:46] Pamela Stonebrooke:  
-But the daughters that I saw were half gray and half human. Now I had gray experiences for about two years before I had a reptilian experience.
+Right, but the daughters that I saw
+
+[00:54:47] Art Bell:  
+A lizard.
+
+[00:54:48] Pamela Stonebrooke:  
+Were half gray and half human. Now I had gray experiences for about two years before I had a reptilian experience.
 
 [00:54:55] Art Bell:  
 But most people, Pamela, describe the greys as asexual. That they are actually perhaps crosses between biological things and machines, androids, or
@@ -803,7 +809,7 @@ Well, you would be very surprised how many letters I got from women who would lo
 Like this, huh. After and these are women who saw the photograph, Pamela.
 
 [01:06:52] Pamela Stonebrooke:  
-I don't know. They heard the interview, and I think that they resonated with the fact that there was a very deep emotional.
+I don't know. They heard the interview, and I think that they resonated with the fact that there was a very deep emotional, spiritual connection.
 
 [01:07:00] Art Bell:  
 Well, I was going to ask about that next. Yes. How deep was the emotional connection between you and? He didn't have any name.
@@ -1199,7 +1205,13 @@ Believe me, believe me when I tell you that anything that you would say now.
 No, it'll be between you and I, right?
 
 [01:29:20] Art Bell:  
-No. No, no, no. We're on the radio. I'm being upfront with you here. You know you are. No. Anything that you would say now would just promote the book because, obviously, in the book, you would get all of the complete lurid details.
+No. No, no, no. We're on the radio. I'm being upfront with you here. You know you are.
+
+[01:29:24] Pamela Stonebrooke:  
+No.
+
+[01:29:25] Art Bell:  
+Anything that you would say now would just promote the book because, obviously, in the book, you would get all of the complete lurid details.
 
 [01:29:36] Pamela Stonebrooke:  
 Well, you know, there's a chapter devoted to you and all the people that wrote to me.
@@ -2240,7 +2252,13 @@ Oh yeah, I had a helicopter incident outside my bedroom window, and I haven't.
 You mean they actually dropped down like Blue Thunder, and they were looking in your window?
 
 [02:03:19] Pamela Stonebrooke:  
-Well, that's a that's another thing that's going to be in the book. Some things that went on with that. I had a I started an activist group about a year ago when I realized what was going on, and I had a meeting over here, and a girlfriend was here. Yeah. She showed up early, and she said, "What is that sound?" And I said, "It's outside my bedroom window. Come and take a look."
+Well, that's a that's another thing that's going to be in the book. Some things that went on with that. I had a I started an activist group about a year ago when I realized what was going on, and I had a meeting over here, and a girlfriend was here.
+
+[02:03:32] Art Bell:  
+Yeah.
+
+[02:03:33] Pamela Stonebrooke:  
+She showed up early, and she said, "What is that sound?" And I said, "It's outside my bedroom window. Come and take a look."
 
 [02:03:38] Art Bell:  
 And there it was.

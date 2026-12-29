@@ -922,7 +922,13 @@ Yeah.
 When you're down there, several thousand feet, can you pick up AM broadcast stations?
 
 [01:12:42] Bonnie Crystal:  
-When we get down several thousand feet, normally we cannot pick up the AM stations. No. If we're just below the surface, say a few hundred feet, we can. If there's a very strong local AM station, we can pick it up.
+When we get down several thousand feet, normally we cannot pick up the AM stations.
+
+[01:12:47] Art Bell:  
+No.
+
+[01:12:48] Bonnie Crystal:  
+If we're just below the surface, say a few hundred feet, we can. If there's a very strong local AM station, we can pick it up.
 
 [01:12:55] Art Bell:  
 All right. And again, that's the magnetic transference.

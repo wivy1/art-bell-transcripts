@@ -506,10 +506,13 @@ What?
 I reported this to other officials in NASA.
 
 [00:50:30] Art Bell:  
-We'll take Mars. Oh, meaning from JPL. Yes.
+We'll take Mars. Oh, meaning from JPL?
+
+[00:50:34] Monica Rix Paxson:  
+Yes.
 
 [00:50:34] John Brandenburg:  
-JPL. They would go to Johnson.
+From JPL. They would go to Johnson.
 
 [00:50:37] Art Bell:  
 Oh my God!
@@ -1394,10 +1397,16 @@ Right.
 And also, we worked on a an edition of a British astrological or astronomical, sorry, magazine. And then I found John was a great storyteller, and Dead Mars, Dying Earth is really a book of stories. I know that we're scientists and we're being pretty scientific today, but I find that like with your book, people need to have pictures painted about what happens and what goes on, and with the science, so that it really lives for them. And so John and I had a wonderful professional association. I will tell you that we kind of come from opposite poles in terms of our politics, and you know we were people that probably on many in many ways are very different. But when it came to really looking at the science and looking what is happening on our own planet, we really saw eye to eye.
 
 [01:45:34] Art Bell:  
-Well, that does make you an eye couple. It is.
+Well, that does make you an odd couple.
 
-[01:45:37] John Brandenburg:  
-It was a remarkable journey to you know be exposed to all of this new data with Monica. We both kind of come to the same conclusion, the same time.
+[01:45:35] John Brandenburg:  
+Yes.
+
+[01:45:36] Monica Rix Paxson:  
+It does.
+
+[01:45:36] John Brandenburg:  
+It is- it was a remarkable journey to you know be exposed to all of this new data with Monica. We both kind of come to the same conclusion, the same time.
 
 [01:45:48] Monica Rix Paxson:  
 Really, we both really learned a great deal in the process of doing research on this book.

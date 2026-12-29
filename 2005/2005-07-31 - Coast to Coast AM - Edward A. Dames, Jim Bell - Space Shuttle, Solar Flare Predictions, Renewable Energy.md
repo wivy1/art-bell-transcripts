@@ -2531,10 +2531,22 @@ And as Dr. Greer points out, the energy from a device like that could save the w
 Well, you know, the way I look at it is until these people, beings, whatever, who are if they are there and are who are visiting us, either start helping us to create a life support sustaining economy and way of life, or get in our way. I think it's just titillation that we need. We're the biggest threat to our planet's life support system.
 
 [02:22:01] Art Bell:  
-Titillation, that's right. So until they hand us a schematic and say, "Here, build this," and your troubles over, we had better get moving, right?
+Titillation, that's right. So until they hand us a schematic and say, "Here, build this," and-
+
+[02:22:05] Jim Bell:  
+Yeah.
+
+[02:22:05] Art Bell:  
+Your trouble's over, we had better get moving, right?
 
 [02:22:07] Jim Bell:  
-And I you know, and I don't want to dismiss zero-point energy or anything. I
+And I- you know, and I-
+
+[02:22:09] Art Bell:  
+Common sense.
+
+[02:22:09] Jim Bell:  
+Don't want to dismiss zero-point energy or anything. I
 
 [02:22:11] Art Bell:  
 Nor do I.

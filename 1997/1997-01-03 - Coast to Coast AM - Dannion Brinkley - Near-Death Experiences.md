@@ -101,11 +101,21 @@ And apparently with good stiff spines as well.
 Well, you know, it happens to us all. But the whole key to it, Art, is what happens in the course of this. When you take a guy who doesn't believe any of it, nothing. You know, he was born and grew up in the rural South. Fundamentalism ruled. He grows up in the '60s. He finds himself in the Vietnam era, and then he finds himself in a place where his religion is really who lived and who died. And then one day, he finds himself and faces himself, and in the course of going through a near-death experience, I mean, floating out of my body, going through a tunnel, coming to a place of light, having what is really the most important part of the whole experience, the panoramic life review, where he faces himself.
 
 [00:11:07] Art Bell:  
-Dannion, 18 minutes the first time you were gone. 28. 28 minutes?
+Dannion, 18 minutes the first time you were gone.
+
+[00:11:10] Dannion Brinkley:  
+28.
+
+[00:11:11] Art Bell:  
+28 minutes?
 
 [00:11:13] Dannion Brinkley:  
-No pulse, no respiration, no EKG, for 28 minutes.
+No pulse, no respiration, no EKG.
 
+[00:11:16] Art Bell:  
+For 28 minutes.
+
+[00:11:18] Dannion Brinkley:  
 Yeah.
 
 [00:11:21] Art Bell:  
@@ -1950,10 +1960,10 @@ Wow.
 The fact that Arafat is now in discussion with the Pope, and the fact that there are now Orthodox religious groups which are now beginning to negotiate to help create this settlement, that the next thing would be to watch for a papacy, that literally Jerusalem would become a place that would be governed by a body. For Israel to give up that right, it would have to be probably the most horrendous thing to occur. Most people say, Dannion, that's the dumbest thing you've ever said. But the fact that I watched it for 21 years, and this was something I saw when I was dead. I'm not Nostradamus. That would be the next point. The next other point we must watch for, that we must watch what happens in Bosnia. For now, we have a religious where the church is now uniting, and I've been saying this for years. But I've been saying it over and over for the last two years that this is where World War One started in Sarajevo, the assassination of Archduke Ferdinand. This is where World War Two started when the Croats helped the Germans occupy Austria. Well, guess what? This is a religious war. What's going to happen in the Anthony Lake hearings as the next director of the CIA? How they set up to funnel arms into the Bosnian position that the Secretary of Defense for the Bosnian Muslim side is an Iranian. That's how it was. Iranian weapons that came in. We'll start hearing the fact that World War III will begin almost in three places at the same time, and the issue is, if we watch Israel, they will come about. Why? What we have to do is be conscious enough to realize that this is what will occur if we don't actively participate in the world as we know it. We don't stand up and stand up for our issues and our rights. But that's the recent one, and that's the next one.
 
 [02:38:45] Art Bell:  
-There you go, caller. Thank you.
+There you go, caller.
 
 [02:38:46] Caller 9 (Bill):  
-One heavy question, or not? Not heavy. One big question. How long? This is a big one. How long before you see a possible one-world government?
+Thank you. One heavy question. Well, not heavy. One big question. How long? This is a big one. How long before you see a possible one-world government?
 
 [02:38:54] Art Bell:  
 All right. Good.
@@ -2208,10 +2218,10 @@ Well, welcome to the club.
 Yeah, but I'm just like everybody else. I don't hear any pictures. I don't see any voices. You know, I don't have the experiences you've had. But I was lucky in one thing, or maybe two things. One, I was born deep in the wilderness near the Canadian border in the Superior National Forest of northeastern Minnesota. And within the continental United States, I think I can proudly say that I'm the only living American that can say he was born in a one-room log cabin. I was born in Depression '30s, and if you'll allow me to say it.
 
 [03:00:08] Dannion Brinkley:  
-I think Abraham Lincoln could say that also. Yeah.
+I think Abraham Lincoln could say that also.
 
-[03:00:11] Caller 13 (Will):  
-My mother, when she was nine years old, she fell down on some ice and gangrene set in and ate away her nose. But I don't want anybody to feel sorry for her. She's dead now. But I kind of wondered. I went through a Lutheran Christian.
+[03:00:10] Caller 13 (Will):  
+Yeah. My mother, when she was nine years old, she fell down on some ice and gangrene set in and ate away her nose. But I don't want anybody to feel sorry for her. She's dead now. But I kind of wondered. I went through a Lutheran Christian.
 
 [03:00:23] Dannion Brinkley:  
 Heaven gained her.

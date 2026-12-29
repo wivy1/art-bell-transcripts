@@ -190,16 +190,24 @@ Okay.
 [00:15:24] James Collier:  
 And so, and they would post one copy on the wall, send one downtown to the election division, one to the county court. That's how it used to be done in America, and it is no longer in the precincts of America that the votes are counted.
 
-That's an important point for people taking notes to remember. So it was in the precinct, and they did all that, and so now the canvass sheets. When we went to look at them in the courthouse, looked all the same, except for maybe a half a dozen looked messy and like broken pencils, and like humans had touched it. All the rest looked gray,
+That's an important point for people taking notes to remember. So it was in the precinct, and they did all that, and so now the canvass sheets. When we went to look at them in the courthouse, looked all the same, except for maybe a half a dozen looked messy and like broken pencils, and like humans had touched it. All the rest looked gray.
 
 [00:16:06] Art Bell:  
-And
+Hmm.
 
 [00:16:07] James Collier:  
-Even where people had indented in the morning, they indented at night. And I said, "This is these are forgeries." And so we hired a handwriting analysis analyst.
+And even where people had indented in the morning, they indented at night. And I said, "This is these are forgeries." And so we hired a handwriting analysis analyst.
 
-Right, he came down. He said, "No, these are not forgeries. This is real handwriting."
+[00:16:19] Art Bell:  
+Right.
 
+[00:16:20] James Collier:  
+He came down. He said, "No, these are not forgeries. This is real handwriting."
+
+[00:16:24] Art Bell:  
+Mm-hmm.
+
+[00:16:25] James Collier:  
 So we ended up stealing all the canvass sheets, going into the courthouse and a third degree felony.
 
 [00:16:34] Art Bell:  
@@ -311,7 +319,10 @@ Sure.
 And it's written by the forger. His byline. The house we were in. It was. He had it open on his vanity table.
 
 [00:21:53] Art Bell:  
-It was his article. His article.
+It was his article?
+
+[00:21:54] James Collier:  
+His article.
 
 [00:21:55] Art Bell:  
 Oh my!
@@ -422,16 +433,16 @@ I'll be damned.
 And that's the last we saw of him for eight years. But there it was. Janet Reno obstructed justice. Admitted there was a crime. Lied about a statute of limitations, and she's in the Justice Department now.
 
 [00:26:14] Art Bell:  
-Lied about the statute. Yeah,
+Lied about a stat- the statute of limitations.
 
 [00:26:16] James Collier:  
-There's no statute on fraud, and even if there had been a two-year statute on the original printed material that we found forgeries, it had 48 hours to go.
+Yeah, there's no statute on fraud, and even if there had been a two-year statute on the original printed material that we found forgeries, it had 48 hours to go.
 
 [00:26:30] Art Bell:  
-All right. So you were well within, or not well within, but barely within whatever limit there would have been had there been a two-year limit. Right,
+All right. So you were well within, or not well within, but barely within whatever limit there would have been had there been a two-year limit. You said that-
 
 [00:26:38] James Collier:  
-But there is none on fraud. But anyway, she, Alice, eventually writes an affidavit saying that he told her to do her duty, and she says to him, "This is what he's willing to admit, but more happened than this. That she said, 'Ellis, if I do this, it'll bring down everybody in Dade County. I'm going to do it, but she didn't do it, and that's why she's in the Justice Department now, protecting vote rigging across the country.
+Right, but there is none on fraud. But anyway, she, Alice, eventually writes an affidavit saying that he told her to do her duty, and she says to him, "This is what he's willing to admit, but more happened than this. That she said, 'Ellis, if I do this, it'll bring down everybody in Dade County. I'm going to do it, but she didn't do it, and that's why she's in the Justice Department now, protecting vote rigging across the country.
 
 [00:27:09] Art Bell:  
 All right. Now, you say that the same kind of machines that you just talked about are in 30% of the precincts across America.

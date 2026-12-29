@@ -1553,13 +1553,19 @@ It may be the last answer we have time for. Go ahead, Michael.
 [01:53:42] Michael Cremo:  
 Yes, Joe. I think you mentioned something that's very important. It seems like if we want a good metaphor for the entire universe and our place in it, it may be like a virtual reality system on a computer.
 
-Now, if you know how those operate, that means you take somebody who's outside the computer and you hook up different devices to their senses, like you put little, what they call EyePhones, over their eyes, small video monitors.
+Now, if you know how those operate, that means you take somebody who's outside the computer and you hook up different devices to their senses, like you put little, what they call EyePhones, over their eyes,
+
+[01:54:11] Art Bell:  
+That's right.
+
+[01:54:11] Michael Cremo:  
+small video monitors.
 
 [01:54:13] Art Bell:  
 That's right.
 
 [01:54:14] Michael Cremo:  
-That's right. So that they- it creates the sense of being involved in the computer world, even though they're outside of it. So, in one sense, you could say that the person is being implanted into the virtual reality system inside the computer. So, I think you're mentioning soul, and I think what we really are is we are souls who have been implanted by some system into the- a virtual reality.
+So that they- it creates the sense of being involved in the computer world, even though they're outside of it. So, in one sense, you could say that the person is being implanted into the virtual reality system inside the computer. So, I think you're mentioning soul, and I think what we really are is we are souls who have been implanted by some system into the- a virtual reality.
 
 [01:54:45] Art Bell:  
 All right. That is where we're going to have to end it, Michael. Very quickly, because we're out of time. Where can they get your book?

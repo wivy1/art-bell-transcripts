@@ -468,7 +468,19 @@ I didn't.
 Well, so since it was already gone by the time you woke her up, she probably wasn't real happy with you.
 
 [00:39:04] Caller 6:  
-Not really. That's right. You sure are an interesting fellow.
+Not really.
+
+[00:39:05] Art Bell:  
+Mm.
+
+[00:39:05] Caller 6:  
+That's right.
+
+[00:39:06] Art Bell:  
+Mm-hmm.
+
+[00:39:06] Caller 6:  
+You sure are an interesting fellow.
 
 [00:39:08] Art Bell:  
 Well, I have interesting material, sir.

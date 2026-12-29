@@ -309,7 +309,13 @@ Right.
 The UFO, the various UFO incidents that have happened in the last couple of months that have been high profile, they've made NBC News, they've made CNN, and it's all been straight reporting. And compare that to a few years ago, where there would always be a one-liner inserted from the anchorman after talking about something that's not mainstream. It's I think it's a very big change.
 
 [00:34:41] Art Bell:  
-So you know one thing that I think helped in this process was so many of these things for years at least it seemed to me always happened out west Nevada. Well we've got you know special test sites and all kinds of secret stuff out here and so they could always put it off to that. Then it suddenly happened in the skies over New Jersey. Yeah. Different story, right?
+So you know one thing that I think helped in this process was so many of these things for years at least it seemed to me always happened out west Nevada. Well we've got you know special test sites and all kinds of secret stuff out here and so they could always put it off to that. Then it suddenly happened in the skies over New Jersey.
+
+[00:35:04] Colm Kelleher:  
+Yeah.
+
+[00:35:05] Art Bell:  
+Different story, right?
 
 [00:35:07] Colm Kelleher:  
 Yeah, that's right. It was... Maybe it's just the East Coast media kind of thing that caught on to that. But that particular case got an enormous amount of media play. I mean, we were quite amazed at the amount of media play it got. ABC, CNN, and it was not just one night; it just continued for several nights as the story was being updated.

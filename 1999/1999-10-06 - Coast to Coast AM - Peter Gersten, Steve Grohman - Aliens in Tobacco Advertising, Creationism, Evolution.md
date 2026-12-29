@@ -437,7 +437,7 @@ Morning talk shows?
 Morning talk shows. Yeah, anywhere from Howard Stern wannabes, you know, who completely ridicule the phenomenon.
 
 [00:32:10] Art Bell:  
-If you think you were ridiculed there, where do you get to, Howard?
+Well, if you think you were ridiculed there, wait till you get to Howard.
 
 [00:32:14] Peter Gersten:  
 Well, no, he has a different approach. Also, he's had people on. He has an open mind. That's his position. He has an open mind. He doesn't ridicule it. But there were people that just from the time I got on to the time I got off, maybe 10 minutes, they were just completely going crazy. I just said what I had to say. I didn't care.
