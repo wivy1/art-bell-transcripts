@@ -3085,13 +3085,19 @@ Excellent reception.
 Of course.
 
 [02:37:29] Caller 49 (Brad):  
-One, I get to say one thing, they don't-you don't really mention about the durability of it. I was driving to work.
+One, I get to say one thing, they don't-you don't really mention about the durability of it. I was-
+
+[02:37:33] Art Bell:  
+No, it's, it's-
+
+[02:37:34] Caller 49 (Brad):  
+Driving to work one day-
 
 [02:37:35] Art Bell:  
 I know it's built like a tank.
 
 [02:37:36] Caller 49 (Brad):  
-It is beautiful. I dropped it off on my motorcycle only about 60 miles an hour.
+It is beautiful. I dropped it off of my motorcycle going about 60 miles an hour.
 
 [02:37:40] Art Bell:  
 Yeah.

@@ -1945,13 +1945,31 @@ All right. Well, let's see if we can get you something you can work with then, c
 We have an email that you can send correspondence to. It is Robinson, R-O-B-I-N-S-O-N,
 
 [02:29:33] Art Bell:  
-Right? J D.
+Right.
+
+[02:29:34] Alex Collier:  
+J D.
+
+[02:29:35] Art Bell:  
+J D.
 
 [02:29:36] Alex Collier:  
-J D. Right. At `aol.com`.
+Right.
 
-[02:29:41] Art Bell:  
-Okay, that's Robinson. J D. `JD@aol.com`.
+[02:29:37] Art Bell:  
+Uh-huh.
+
+[02:29:37] Alex Collier:  
+At `aol.com`.
+
+[02:29:42] Art Bell:  
+Okay, that's Robinson.
+
+[02:29:43] Alex Collier:  
+Robinson. J D.
+
+[02:29:45] Art Bell:  
+`JD@aol.com`.
 
 [02:29:47] Alex Collier:  
 That's right.

@@ -1501,8 +1501,14 @@ Well, there are.
 [01:37:20] Caller 2:  
 I don't want to get into that. I really want to stay to the topic of creationists.
 
+[01:37:22] Steve Grohman:  
+Okay.
+
 [01:37:24] Art Bell:  
-Very.
+All right.
+
+[01:37:24] Steve Grohman:  
+Okay.
 
 [01:37:27] Caller 2:  
 I am a fundamental Bible believing Christian, and however, I am not a literalist. I think that there is metaphor and simile and allegory used in the Bible. Would you agree with that?

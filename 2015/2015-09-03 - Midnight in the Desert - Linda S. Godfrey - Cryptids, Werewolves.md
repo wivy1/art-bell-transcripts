@@ -1289,16 +1289,13 @@ Well, I'll take my answer off the air. Thank you very much.
 I don't know what your question is.
 
 [01:56:05] Linda S. Godfrey:  
-Yeah, I think it was more of a statement.
+Yeah, I think it was more of a statement. I, I didn't quite hear a question-
 
-[01:56:07] Caller 8 (Matthew):  
-I didn't ask a question.
-
-[01:56:10] Art Bell:  
-You
+[01:56:08] Art Bell:  
+You- exactly, you-
 
 [01:56:10] Linda S. Godfrey:  
-Exactly. Question there myself.
+Question there myself.
 
 [01:56:13] Art Bell:  
 I know that voice. I swear to God! Even if J.C. is passed to the great beyond, that caller, that caller's got the blood in him. Do a script, very quick Skype call. Hello, tongue Nathan. You're on the air. Hi.

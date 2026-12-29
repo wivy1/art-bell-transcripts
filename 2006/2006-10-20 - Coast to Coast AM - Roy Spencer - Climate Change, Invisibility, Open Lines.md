@@ -857,13 +857,13 @@ How dare you? How dare you insultate me in such a manner?
 Insultate you?
 
 [01:26:01] J.C.:  
-He's insultated me, Mister Bell.
+He's insultated me, Mister Bell. And -
 
 [01:26:03] Art Bell:  
-And the fact that Edna,
+The fact - the fact that Edna -
 
-[01:26:05] J.C.:  
-Someone who agrees with me -
+[01:26:04] J.C.:  
+It's two on one. Why don't you get someone who agrees with me, Mister Bell?
 
 [01:26:06] Art Bell:  
 The fact that Edna split is obvious evidence to I think all of us that even in your personal life, by the way, do you know where she went?

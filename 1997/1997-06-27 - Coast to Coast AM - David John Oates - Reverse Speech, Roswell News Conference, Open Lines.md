@@ -1065,8 +1065,11 @@ I am constantly amazed by the implications of reverse speech. It In time, when t
 [01:20:42] John Haynes (recording):  
 I'm sure I'd like to show you this book. Tell you it's $18 and head for the door. But there's two armed guards right there, and they're not going to let me out of that easily.
 
-[01:20:48] Art Bell:  
-So that's his. I remember that. Yes,
+[01:20:49] David John Oates:  
+So that's his-
+
+[01:20:50] Art Bell:  
+I remember that. Yes.
 
 [01:20:51] David John Oates:  
 That's his very opening statement, and he says, "Road with the plans." Road with the plans. And once more, time. Do it again. Road with the plans.

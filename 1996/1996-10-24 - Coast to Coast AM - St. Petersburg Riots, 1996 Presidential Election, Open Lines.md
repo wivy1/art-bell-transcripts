@@ -208,10 +208,10 @@ There wasn't
 Any details in terms of the Mexican man. Okay.
 
 [00:25:08] Art Bell:  
-Well, forget that. We're not, sir. We're not talking about the incident in St. Louis, whatever it was. We're talking about. No, we're drawing
+Well, forget that. We're not, sir. We're not talking about the incident in St. Louis, whatever it was. We're talking about St. Petersburg.
 
-[00:25:14] Caller 3:  
-Comparison. Are
+[00:25:13] Caller 3:  
+No, we're drawing comparison, Art.
 
 [00:25:15] Art Bell:  
 Well, how can you compare until you have something to compare to?

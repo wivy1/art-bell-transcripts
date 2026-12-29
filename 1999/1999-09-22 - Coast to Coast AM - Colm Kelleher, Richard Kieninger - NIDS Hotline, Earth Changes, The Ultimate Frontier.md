@@ -2071,7 +2071,13 @@ Thank you.
 Take care. Right. East of the Rockies, you're on the air. Good morning.
 
 [02:44:40] Caller 13:  
-Hello, Art. It's it was kind of serendipitous that the caller called in earlier about the Nag Hammadi texts. Oh, yes. I had just opened that book not more than a half hour earlier and was sitting at my table reading it.
+Hello, Art. It's it was kind of serendipitous that the caller called in earlier about the Nag Hammadi texts, because -
+
+[02:44:48] Art Bell:  
+Oh, yes.
+
+[02:44:49] Caller 13:  
+I had just opened that book not more than a half hour earlier and was sitting at my table reading it.
 
 [02:44:53] Art Bell:  
 Synchronicity, sir.

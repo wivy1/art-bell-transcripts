@@ -546,10 +546,16 @@ Like I said, they've done the experiment. But you need to tell me how I can poss
 I can't. I'm not the guest.
 
 [01:06:29] Sean Carroll:  
-Yeah. Well then.
+Yeah.
+
+[01:06:31] Art Bell:  
+I'm-
+
+[01:06:32] Sean Carroll:  
+Well then, if I can appeal to authority-
 
 [01:06:34] Art Bell:  
-But it is not sufficient to say that, in my opinion, that well, okay, it happens, and we just have to learn to deal with it. It's our job to understand why it happens. It seems like there has to be a communication. I'm not trying to be rude here. It just how can one do a flip and the other do a flop without the flopper knowing there's been a flip?
+But, but, but it, it, it is not sufficient to say that, in my opinion, that well, okay, it happens, and we just have to learn to deal with it. It's our job to understand why it happens. It seems like there has to be a communication. I'm not trying to be rude here. It just how can one do a flip and the other do a flop without the flopper knowing there's been a flip?
 
 [01:07:00] Sean Carroll:  
 Well, that's because we're used to thinking in, like I said, classical terms. Classical is what we called the laws of physics before quantum mechanics came along. According to classical mechanics, there would be no way for this entanglement to exist over a long way. But this whole story that we're telling of me looking at my particle and seeing it going clockwise, and then instantaneously your particle is counterclockwise, is that's the part that is a bit of a fake. That's the part that our language is letting us down, because what I said when I was very careful, I didn't say that instantaneously when I observed my particle, your particle was going counterclockwise. I said that now I knew with 100% certainty that if you observed yours, you would see it to be going counterclockwise.

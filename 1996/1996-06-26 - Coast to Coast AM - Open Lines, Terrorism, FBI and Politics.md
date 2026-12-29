@@ -1342,13 +1342,19 @@ Hello there.
 Hi. Did I hear you say that you wanted to take away landlords' properties?
 
 [01:36:11] Art Bell:  
-No. No, no, no, no, no, not at all. I said, I said.
+No. No, no, no, no, no, not at all. I said-
+
+[01:36:16] Caller 19 (Cindy):  
+If-
+
+[01:36:16] Art Bell:  
+I said-
 
 [01:36:17] Caller 19 (Cindy):  
 If people that live there are dealing drugs.
 
-[01:36:19] Art Bell:  
-I said, if people who live in the property are dealing drugs, and the landlord is part of it, then yes. No problem.
+[01:36:17] Art Bell:  
+If- I said, if people who live in the property are dealing drugs, and the landlord is part of it, then yes. No problem.
 
 [01:36:29] Caller 19 (Cindy):  
 Not only if he just knows about it.

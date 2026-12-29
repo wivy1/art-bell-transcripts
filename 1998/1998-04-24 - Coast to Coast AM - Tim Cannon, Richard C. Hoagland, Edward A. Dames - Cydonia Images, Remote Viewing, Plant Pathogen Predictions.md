@@ -1864,11 +1864,23 @@ Yeah, of a strategic nature.
 [02:47:13] Art Bell:  
 All right, folks, listen. Right now, my website is so swamped. We have a link to Ed's website. You scroll down to Ed Dames' name, and you can jump over. But if you can't get in there right now, Ed, what is your direct website address?
 
-[02:47:30] Edward A. Dames:  
-`www.trv-psitech.com`. That's psi tech. Yes, psi t e c h dot com.
+[02:47:29] Edward A. Dames:  
+W W W dot T R V.
 
-[02:47:42] Art Bell:  
-All right, good. Because right now it would you know the Mars thing is going so nuts that I don't even think they could get inside.
+[02:47:33] Art Bell:  
+T R V.
+
+[02:47:34] Edward A. Dames:  
+Dash PSI TECH dot com.
+
+[02:47:36] Art Bell:  
+That's P S I Tech.
+
+[02:47:38] Edward A. Dames:  
+Yes, P S I T E C H dot com.
+
+[02:47:41] Art Bell:  
+Dot com. All right, good. Because right now it would you know the Mars thing is going so nuts that I don't even think they could get inside.
 
 [02:47:49] Edward A. Dames:  
 Yeah. `trv-psitech.com`.

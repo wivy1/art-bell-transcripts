@@ -347,13 +347,7 @@ When one is in a state of love.
 Now, why doesn't that surprise me?
 
 [00:16:56] Edward A. Dames:  
-Which is- From- In other words, the most powerful transmitters are the ones that can achieve the state, and there's no self-deception.
-
-[00:17:03] Art Bell:  
-You got it.
-
-[00:17:04] Edward A. Dames:  
-It has to be real. And the research of psychokinesis, couples that are in love have a very strong effect on the materials when they work together.
+Which is- From- In other words, the most powerful transmitters are the ones that can achieve the state, and there's no self-deception. You gotta- it has to be real. And the research of psychokinesis, couples that are in love have a very strong effect on the materials when they work together.
 
 [00:17:28] Art Bell:  
 Well, this is good news for the agents in the fields.

@@ -164,13 +164,13 @@ Right.
 And that so everybody understands what we're talking about. That's Clovis, and that's what modern archaeology pins everything on, or did.
 
 [00:08:55] Gregory Little:  
-That's right. And the thing is, there's quotes from archaeologists. They say when we hit Clovis, we didn't go any lower because we knew there couldn't be anything there.
+That's right. And the thing is, there's quotes from archaeologists. They say when we hit Clovis, we didn't go any lower because we knew there couldn't be anything there. Why waste your time?
 
 [00:09:03] Art Bell:  
-Why waste your time? Only there was.
+Only - only - only there was. Now -
 
 [00:09:06] Gregory Little:  
-No. Only there was.
+Yeah, only there was.
 
 [00:09:07] Art Bell:  
 How much deeper do you go than Clovis before you begin finding? Well, what would you want to call it?

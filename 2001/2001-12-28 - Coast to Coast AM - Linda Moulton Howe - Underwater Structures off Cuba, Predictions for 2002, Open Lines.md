@@ -1771,7 +1771,13 @@ Well, it's cumulative, so we've been able to keep on top of it that way, so that
 You don't, you know, they don't have snow like this up where the Eskimos come from.
 
 [01:48:27] Caller 17 (Carol):  
-I know. Well, it helps to bring people together. You should see how people help each other.
+I know. But-
+
+[01:48:30] Art Bell:  
+Well, uh, is-
+
+[01:48:31] Caller 17 (Carol):  
+It's a great- it, it helps to bring people together. You should see how people help each other.
 
 [01:48:35] Art Bell:  
 Oh, I'm sure.

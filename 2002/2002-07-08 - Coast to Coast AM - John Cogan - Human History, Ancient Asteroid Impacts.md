@@ -233,10 +233,10 @@ Six years.
 You were in prison six years.
 
 [00:35:31] Caller 4 (Jacob):  
-I bounced around so.
+I bounced around, so-
 
-[00:35:34] Art Bell:  
-All right.
+[00:35:32] Art Bell:  
+Oh boy. All right.
 
 [00:35:34] Caller 4 (Jacob):  
 I was at one point in time. I was a bad guy. I sort of got religion and cleaned up my act.
@@ -2171,13 +2171,7 @@ Yes, sir.
 And question for John is well, two questions on how advanced were the people before they were, you know, set back or wiped out, and if they were somewhat advanced, maybe even to maybe what we were, you know, 200 years ago, could they have seen this asteroid coming and made preparations for, you know, kind of a little note to whoever comes after them?
 
 [02:44:26] Art Bell:  
-Well, yeah, but they didn't because we got smaller and stupider.
-
-[02:44:29] Caller 20 (Brad):  
-But
-
-[02:44:30] Art Bell:  
-But you know, he makes a good he asks a good question about the relative point to which they had advanced. John,
+Well, yeah, but they didn't because we got smaller and stupider. But, but, but you know, he makes a good- he asks a good question about the relative point to which they had advanced. John,
 
 [02:44:38] John Cogan:  
 I think I could give him a good answer to that.

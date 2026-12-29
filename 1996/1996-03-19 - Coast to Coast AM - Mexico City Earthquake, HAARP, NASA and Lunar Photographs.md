@@ -307,7 +307,13 @@ Hi, Jamie.
 Hi. See, I was just thinking, I've got this overwhelming feeling that maybe the lease is up on the Earth, and I'm wondering what we need to do to get our deposit back.
 
 [00:37:50] Art Bell:  
-You mean before we get the eviction notice? Or yeah, exactly. Our cleaning deposit. I don't think we're going to get that back. If you were God, would you give the people of Earth their cleaning deposit back?
+You mean before we get the eviction notice? Or-
+
+[00:37:53] Caller 6 (Jamie):  
+Yeah, exactly.
+
+[00:37:53] Art Bell:  
+Oh, yeah. Mm-hmm. Our cleaning deposit? I don't think we're going to get that back. If you were God, would you give the people of Earth their cleaning deposit back?
 
 [00:38:07] Caller 6 (Jamie):  
 Definitely not.

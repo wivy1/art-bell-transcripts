@@ -3994,13 +3994,7 @@ Oh yeah,
 Because if there was, if there was, you and I would have had it a long time ago.
 
 [03:09:23] Caller 19 (James):  
-Yeah, like Viagra, you know.
-
-[03:09:25] Art Bell:  
-But
-
-[03:09:25] Caller 19 (James):  
-When are you gonna go back to a full work week?
+Yeah, like Viagra, you know. But when are you gonna go back to a full work week?
 
 [03:09:29] Art Bell:  
 You'll know soon.

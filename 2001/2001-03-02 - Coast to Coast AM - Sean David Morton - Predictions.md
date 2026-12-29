@@ -1480,11 +1480,17 @@ Well, that's actually a better theory than you might think, because now we've go
 [02:20:33] Art Bell:  
 All right, caller.
 
-[02:20:34] Sean David Morton:  
+[02:20:34] Caller 2 (Christopher):  
 Thank you.
 
 [02:20:34] Art Bell:  
-All right, thank you. East of the Rockies, you're on the air with Sean David Morton. Good morning.
+All right, thank you.
+
+[02:20:35] Sean David Morton:  
+Thank you.
+
+[02:20:36] Art Bell:  
+East of the Rockies, you're on the air with Sean David Morton. Good morning.
 
 [02:20:38] Caller 3:  
 Good morning, Art. Good morning, Sean.

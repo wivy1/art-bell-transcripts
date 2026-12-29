@@ -1280,9 +1280,12 @@ Mm-hmm.
 Yeah.
 
 [01:32:54] Caller 8 (Texas Bob):  
-With reference to your paper, "Ethical Implications of UFO Abduction Phenomena," and Lear's public statements of alien farming human and animal body parts for sustenance. How do you see his story? And my second question is: Why would someone of your stature bother to acknowledge someone as inconsequential as Philip Klass? And I'll take my answers off the air. All right.
+With reference to your paper, "Ethical Implications of UFO Abduction Phenomena," and Lear's public statements of alien farming human and animal body parts for sustenance. How do you see his story? And my second question is: Why would someone of your stature bother to acknowledge someone as inconsequential as Philip Klass? And I'll take my answers off the air.
 
-[01:32:58] Budd Hopkins:  
+[01:32:58] Art Bell:  
+All right.
+
+[01:32:59] Budd Hopkins:  
 Well, I appreciate the sentiment there. First of all, John Lear is a man I've known a long time, and I feel a genuine affection to John. Although I must say, I do not feel that the evidence has ever surfaced that would support the aliens using us as food, so to speak. Those issues, I think, just simply have gotten blown up out of rumors or whatever. I've worked with so many abductees for so many years. It's now 18 years. I've never run into this event, this kind of thing ever. So it's not an issue that I think. I think John's worries here are, let's say, vastly overblown.
 
 The and I'm glad you mentioned that paper that I'd written, which was published in IUR years ago, called "What They're Doing to Us." But I still feel that that's an important paper, and I think it states my feelings pretty much down to the present time.

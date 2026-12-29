@@ -2214,10 +2214,13 @@ Then, indeed, the communication that you'd have with your wife could be precisel
 Oh, but doctor, wouldn't her voice be moving so quickly that you would have to record it and slow it down to even understand what she was saying?
 
 [02:38:15] Brian Greene:  
-Well, if you're asking me because clocks are ticking at different rates, how would you interpret the signal? Then, indeed, you know, when you send out a wave, a radio wave, what it is, it's a light beam that vibrates, and that's how we receive light when we look with our eyes. We're receiving light beams that are vibrating. Indeed, the vibrational patterns of the light, or in colloquial language, its color, will change by virtue of the relative motion between you and your wife. So, to understand what she's saying, you'll have to do some pre-processing on the signal. Absolutely,
+Well, if you're asking me because clocks are ticking at different rates, how would you interpret the signal? Then, indeed, you know, when you send out a wave, a radio wave, what it is, it's a light beam that vibrates, and that's how we receive light when we look with our eyes. We're receiving light beams that are vibrating. Indeed, the vibrational patterns of the light, or in colloquial language, its color, will change by virtue of the relative motion between you and your wife. So, to understand what she's saying, you'll have to do some pre-processing on the signal. Absolutely. But the-
 
-[02:38:51] Brian Greene:  
-But the data in there will still be the data.
+[02:38:52] Art Bell:  
+Yes.
+
+[02:38:52] Brian Greene:  
+Data in there will still be the data.
 
 [02:38:53] Art Bell:  
 It would be the data, but it would be it would have to be say recorded on a tape and played back at one fiftieth speed or whatever.

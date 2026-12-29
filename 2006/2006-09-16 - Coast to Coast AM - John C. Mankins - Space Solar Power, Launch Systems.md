@@ -128,7 +128,19 @@ So when I handed her the cigarette, her fingertip touched my fingertip, and I fe
 Wait a minute. She had a s- her fingertip was spinning?
 
 [00:32:07] Caller 2:  
-No, no. Actually, no. It felt like a pinwheel spinning in my belly with her fingertip touching my fingertip.
+No, no.
+
+[00:32:08] Art Bell:  
+Actually, no.
+
+[00:32:08] Caller 2:  
+It felt like a pinwheel-
+
+[00:32:10] Art Bell:  
+I s-
+
+[00:32:10] Caller 2:  
+Spinning in my belly with her fingertip touching my fingertip.
 
 [00:32:14] Art Bell:  
 You just don't think it was her nicotine-stained finger?

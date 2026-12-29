@@ -893,13 +893,28 @@ And we're about to get to that. But with regard to dead Mars, or for complex lif
 Yes.
 
 [01:15:00] Art Bell:  
-What was Mars once like? In other words, we know there. I guess there was water. How much water? There was an ocean. There was
+What was Mars once like? In other words, we know there. I guess there was water. How much water? Atmos- at-
+
+[01:15:10] John Brandenburg:  
+There was an ocean.
+
+[01:15:11] Art Bell:  
+There was a-
 
 [01:15:11] John Brandenburg:  
-There was an ocean up there.
+Art, there was an ocean up there.
 
 [01:15:13] Art Bell:  
-An ocean. Yes. Larger than the Pacific. Larger than we on this planet. We are what two thirds water?
+An ocean?
+
+[01:15:14] John Brandenburg:  
+Yes, and that's been confirmed.
+
+[01:15:14] Monica Rix Paxson:  
+Larger than the Pacific.
+
+[01:15:16] Art Bell:  
+Larger than- we- on this planet, we are, what, two thirds water?
 
 [01:15:20] John Brandenburg:  
 Yes.

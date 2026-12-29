@@ -2460,7 +2460,7 @@ It's pretty. Pretty late.
 I'll hold while you turn it off, Amos. At least for a moment here.
 
 [02:23:35] Caller 29 (Amos):  
-I got it. Okay. Okay. I just wanted to tell you my background is medicine, and I've followed this business quite well. And I think if you only had on the person that I don't need to mention him, but he's the black adventure had on one day about three or four weeks ago.
+I got it. Okay. Okay. I just wanted to tell you my background is medicine, and I've followed this business quite well. And I think if you only had on the person that I don't need to mention him, but he's the Black Avenger had on one day about three or four weeks ago.
 
 [02:23:53] Art Bell:  
 Yeah.

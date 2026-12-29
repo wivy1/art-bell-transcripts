@@ -242,16 +242,22 @@ It was absolutely incredible. I hope he gets. I hope he gets better.
 I hope you're wrong about the snail.
 
 [00:42:07] Caller 3 (Max):  
-Well, no, it was a little. It was a little curly thing. It was on the side of his head, and it was inside his ear.
+Well, no, it was a little. It was a little curly thing. It was on the side of his head, and it was inside his ear. And it was oozing.
 
 [00:42:12] Art Bell:  
-Yeah, well, maybe it crawled in there while he was asleep. I hope it was one. I don't want to hear this.
+Yeah, well, maybe it crawled in there while he was asleep. I hope that's-
+
+[00:42:14] Caller 3 (Max):  
+It was oozing. It was one in each-
+
+[00:42:15] Art Bell:  
+Oh, man, I don't want to hear this.
 
 [00:42:16] Caller 3 (Max):  
-It was. There was one in his ear.
+It was- there was one in each ear.
 
-[00:42:18] Art Bell:  
-Stop. Stop.
+[00:42:17] Art Bell:  
+No, stop. Stop. Stop.
 
 [00:42:19] Caller 3 (Max):  
 Anyway, it's dead now. He killed it.

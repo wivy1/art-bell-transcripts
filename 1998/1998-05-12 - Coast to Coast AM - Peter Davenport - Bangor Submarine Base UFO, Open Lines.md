@@ -2915,10 +2915,22 @@ Yes.
 That must be kind of messy.
 
 [02:42:04] Caller 29 (Doctor Strange Groove):  
-I sent you some stuff. Strange groove. But here it is. The warning. The comet will come past the sun. Part will break off. Part will go in towards the sun. Another part will hit the moon, and another part will scrape our atmosphere, causing the illumination. The warning. Every man on earth sees God.
+I sent you some stuff. Strange groove. But here it is. The warning. The comet will come past the sun. Part will break off. Part will go in towards the sun. Another part will hit the moon, and another part will scrape our atmosphere, causing the illumination. The warning.
+
+[02:42:23] Art Bell:  
+So-
+
+[02:42:23] Caller 29 (Doctor Strange Groove):  
+Every man on earth sees God.
 
 [02:42:25] Art Bell:  
-So in other words, Gabe is about to blow his horn.
+So in other words-
+
+[02:42:26] Caller 29 (Doctor Strange Groove):  
+So my question-
+
+[02:42:27] Art Bell:  
+In other words, Gabe is about to blow his horn.
 
 [02:42:29] Caller 29 (Doctor Strange Groove):  
 That's it. You quote it all day. I looked out tonight, all right? And I saw the moon covered in haze. I live in New Jersey. You understand? I came in the house. I said, check this moon out. This ain't normal. Okay. You heard Fatima. What happened before Fatima? It rained and it rained and it rained. 13 days.

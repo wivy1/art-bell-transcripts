@@ -257,10 +257,10 @@ I didn't say anything about a house, sir. I just said a lot of cats don't have c
 Well, yeah, I understand, and I do understand that, and I feel bad.
 
 [00:25:04] Art Bell:  
-Well, then if you understand that, then how could you possibly be in favor of it? You could be shooting people's pets.
+Well, then if you understand that, then how could you possibly be in favor of it? You be- you could be shooting people- people's pets.
 
-[00:25:10] Caller 6:  
-I'll tell you that.
+[00:25:08] Caller 6:  
+Okay. I'll- I'll- I'll tell you that.
 
 [00:25:11] Art Bell:  
 How about feral dogs?

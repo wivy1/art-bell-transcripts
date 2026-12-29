@@ -3392,13 +3392,13 @@ I know something, but it's completely untested. It's strictly theoretical.
 So it's not like I should go jump all dump all my GM stock tomorrow when the market opens, right?
 
 [03:15:16] Caller 34 (Joe):  
-No. Oh,
+No. Uh-uh.
 
 [03:15:17] Art Bell:  
-hey, good.
+Oh, okay, good.
 
-[03:15:18] Caller 34 (Joe):  
-You're safe at least for a couple of days.
+[03:15:17] Caller 34 (Joe):  
+No. You're safe at least for a couple of days.
 
 [03:15:25] Art Bell:  
 I think that whoever introduced this device wouldn't live until noon. I mean, they'd introduce it like at 9 o'clock in the morning or something. Big press conference, right? And by noon, they'd have a heart attack or a stroke.
