@@ -1788,7 +1788,13 @@ Yeah, I guess you don't really. But then again, wouldn't there be some acclimati
 That's true. However, at the exact time that consciousness leaves the body, it goes to that light, that brilliant, that wonderful, that warm light. So when you say acclimate, that takes a time, a period, and is different with each individual. But for our consciousness to rise into that light and to unite, then when they get there, it is could be disorienting. Can be a time of looking around. There's no set time for anyone that I know of. It just depends on each individual. Our consciousnesses after death are just as varied as they are while we're alive.
 
 [02:14:10] Art Bell:  
-All right, East of the Rockies, you're on the air with Dianne Arcangel. Good morning. Hello. Yes, hello.
+All right, East of the Rockies, you're on the air with Dianne Arcangel. Good morning. Hello.
+
+[02:14:14] Caller 3 (Bill):  
+Hello?
+
+[02:14:15] Art Bell:  
+Yes, hello.
 
 [02:14:16] Caller 3 (Bill):  
 Oh, this is Bill from Jacksonville, Florida.

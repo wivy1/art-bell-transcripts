@@ -158,7 +158,7 @@ Understand your position, and I appreciate that. Yes, but are you going to say y
 Well, but that was accurate.
 
 [00:24:56] Caller 3 (Larry):  
-Look, the point is, our people in this country have a terrible problem of confusing voting with betting, and they want to jump on the bandwagon of the winner, you know, because for too many people that's more important.
+Look, the point is, Art, people in this country have a terrible problem of confusing voting with betting, and they want to jump on the bandwagon of the winner, you know, because for too many people that's more important for them than-
 
 [00:25:07] Art Bell:  
 So you think they hear the prediction and that drives the way people vote is what you're suggesting, right?
@@ -2210,7 +2210,13 @@ Howdy. My question for the professor is: First of all, it's a thrill to speak wi
 Well, it was a gold capstone, and you know, there's kind of an interesting story to go with that for both of you. I was in Egypt, and when I was there, they were really hot about replacing the gold capstone, they were going to put it back, and that project got suddenly stopped by someone somewhere, real hard. And I just thought I'd throw that in. Activated. Yeah, yeah.
 
 [02:42:57] James McCanney:  
-That's interesting. And that's what I mean about archaeology. Anything that comes out of archaeology that deals with ancient technology is slam dunked. And that's why when the one caller asked, "Do I have positive archaeological evidence of Atlantis?" No, but I believe that the higher levels of you know people in the world have been finding these things and basically hiding them one by one as they find them.
+That's interesting.
+
+[02:42:58] Caller 18 (Kevin):  
+My second question-
+
+[02:42:58] James McCanney:  
+And that's what I mean about archaeology. Anything that comes out of archaeology that deals with ancient technology is slam dunked. And that's why when the one caller asked, "Do I have positive archaeological evidence of Atlantis?" No, but I believe that the higher levels of you know people in the world have been finding these things and basically hiding them one by one as they find them.
 
 [02:43:30] Art Bell:  
 Yeah, I stood with Zahi Hawass, the director at that time at Giza, and he said they were going to do that, put the capstone back on. Then I remember the sudden news article saying, "Oh no, that got scotched."

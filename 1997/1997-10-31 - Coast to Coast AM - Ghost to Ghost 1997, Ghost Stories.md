@@ -1384,7 +1384,13 @@ But didn't it occur to you that Charlie was not in one place, but rather was wit
 That's what we've done figured out. He must be following me.
 
 [02:18:39] Art Bell:  
-This took several moves though for you to figure it out. Okay.
+This took several moves though for you to figure it out.
+
+[02:18:41] Caller 15:  
+Right.
+
+[02:18:42] Art Bell:  
+Okay.
 
 [02:18:42] Caller 15:  
 And we're in, like I said, we're in Denham Springs now. I've been here five years, and about the last two years, he's been showed up again.
@@ -2302,10 +2308,16 @@ Yeah, curbstone analysis, and all of a sudden, this insight came to me, and I sa
 As you know, that happened. Now, years after, I forget how long it is, but shortly after your death, a year or two or five or whatever, they're able then to reissue your call. Yes.
 
 [03:44:06] Caller 27:  
-Yes, and that's just-it's like giving somebody a telephone number again, God, as you know. Well, you know, from that time on, I never had that dream again. Ever.
+Yes, and that's just-it's like giving somebody a telephone number again, God, as you know. Well, you know, from that time on, I never had that dream again.
+
+[03:44:16] Art Bell:  
+Uh-oh.
+
+[03:44:17] Caller 27:  
+Ever.
 
 [03:44:18] Art Bell:  
-In other words, that realization stopped the dream, which means it's true, which means it's really going to happen, which means you will be a ghost.
+In other words, in other words, that realization stopped the dream, which means it's true, which means it's really going to happen, which means you will be a ghost.
 
 [03:44:30] Caller 27:  
 Got it.
@@ -2965,7 +2977,13 @@ That's what we were hoping, but that was sort of interesting. You were talking a
 Yeah, the big question is, are these soul spirits actually caught in a loop in a truly a damned loop to repeat an endless horrible death, or is it simply sort of a an echo of what did occur? Not truly a trapped soul, but just an echo. It's a very, very important question.
 
 [04:51:35] Caller 36 (John):  
-Well, what our experience seems to indicate, and what a lot of other cultures around the world believe, is that they are there, but not trapped in the sense that they don't know what to do necessarily, but they're held there. It seemed like some of them still were holding onto the war. I mean, some of them were still, you know, I'm the Norseman. Of course. Yeah.
+Well, what our experience seems to indicate, and what a lot of other cultures around the world believe, is that they are there, but not trapped in the sense that they don't know what to do necessarily, but they're held there. It seemed like some of them still were holding onto the war. I mean, some of them were still, you know, I'm the North, you're the South.
+
+[04:51:54] Art Bell:  
+Of course. Of course.
+
+[04:51:56] Caller 36 (John):  
+Yeah.
 
 [04:51:56] Art Bell:  
 And nothing changed from the instant they died.

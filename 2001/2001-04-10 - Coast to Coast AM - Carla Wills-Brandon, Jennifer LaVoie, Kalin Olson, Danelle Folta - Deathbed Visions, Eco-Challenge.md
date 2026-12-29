@@ -675,7 +675,7 @@ Oh my God, I'm like so upset about it that these guys are like saying that you k
 What? You want to straighten any of that out? I mean, were you flown around in helicopters?
 
 [00:38:48] Jennifer LaVoie:  
-Absolutely not.
+Absolutely not. Are you kidding me?
 
 [00:38:50] Art Bell:  
 Did limousines take you from passport control to passport control?
@@ -1787,7 +1787,13 @@ And yet you did not attribute this to delirium.
 No, I'm a doctor of psychiatry. No, there was no way.
 
 [02:14:26] Art Bell:  
-And so, and no, and so then, doctor, what conclusions did it cause you to come to yourself?
+And so, and no, and so then-
+
+[02:14:28] Caller 1:  
+There was no possible way it could have been delirium.
+
+[02:14:30] Art Bell:  
+And so then, doctor, what conclusions did it cause you to come to yourself?
 
 [02:14:35] Caller 1:  
 In my own mind?

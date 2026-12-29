@@ -914,7 +914,7 @@ What?
 You'd be giving that to millions of people. You don't want to do that.
 
 [01:07:39] Caller 4 (Mallory Cross):  
-Okay. Well, you mean I'm actually on the radio? Yeah, hear me. I'm calling about tomorrow night. The pyramids.
+Okay. Well, you mean I'm actually on the radio? I hear me! I'm calling about tomorrow night. The pyramids.
 
 [01:07:46] Art Bell:  
 Yes.

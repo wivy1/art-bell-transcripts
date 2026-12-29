@@ -1760,7 +1760,13 @@ I can't say that I know a lot about it. No. Anyway, I'm glad you enjoyed the sho
 Hello, Art. Look, greetings from K7Land.
 
 [02:16:38] Art Bell:  
-That would be Alaska, and that's a ham call in Alaska. Right. Where Where are you in Alaska?
+That would be Alaska, and that's a ham call in Alaska.
+
+[02:16:40] Caller 26:  
+Right.
+
+[02:16:41] Art Bell:  
+Where, where are you in Alaska?
 
 [02:16:43] Caller 26:  
 Juneau.
@@ -1769,7 +1775,13 @@ Juneau.
 Juneau. Excellent. That would be KINY in Juneau.
 
 [02:16:49] Caller 26:  
-Right. Yes, Sir. Q800.
+Right.
+
+[02:16:49] Art Bell:  
+Yes, sir.
+
+[02:16:50] Caller 26:  
+AM 800.
 
 [02:16:51] Art Bell:  
 You bet.

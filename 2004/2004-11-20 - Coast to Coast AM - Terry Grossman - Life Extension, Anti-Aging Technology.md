@@ -909,7 +909,13 @@ Do you recall going in front of some Japanese bakery windows and inside in Japan
 They have little plastic plates of food.
 
 [01:19:51] Art Bell:  
-That's right. Yeah, and-
+That's right.
+
+[01:19:51] Terry Grossman:  
+Yeah.
+
+[01:19:51] Art Bell:  
+And, um, I can re-
 
 [01:19:52] Terry Grossman:  
 It didn't do much for me. I'll tell you.
@@ -1145,9 +1151,15 @@ Or topically.
 Oh, really?
 
 [01:36:32] Terry Grossman:  
-Yeah, one of the main problems with these bioidentical hormones and why the drug companies resorted to the use of the artificial hormones was because if you take estrogen just as estrogen or progesterone, that's identical to what's found in the body, or testosterone, and put it in a pill and swallow it, it is immediately destroyed by stomach acid. So, what they needed to do initially was they formulated into a gel or a cream that men and women could apply topically to their skin.
+Yeah, one of the main problems with these bioidentical hormones and why the drug companies resorted to the use of the artificial hormones was because if you take estrogen just as estrogen or progesterone, that's identical to what's found in the body, or testosterone, and put it in a pill and swallow it, it is immediately destroyed by stomach acid. So, what they needed to do initially was they formulated into a gel or a cream that men and women could apply
 
-[01:37:03] Art Bell:  
+[01:37:01] Art Bell:  
+Right.
+
+[01:37:01] Terry Grossman:  
+topically to their skin.
+
+[01:37:02] Art Bell:  
 Right. Right.
 
 [01:37:03] Terry Grossman:  

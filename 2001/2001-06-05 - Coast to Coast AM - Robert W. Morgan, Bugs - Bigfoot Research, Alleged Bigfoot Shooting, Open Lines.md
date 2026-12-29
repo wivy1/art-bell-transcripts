@@ -850,7 +850,13 @@ On the cover of the cassette that I have.
 Of a cassette? Oh, of your cassette. All right.
 
 [01:09:29] Robert W. Morgan:  
-Right. And that way, what I'd like to do is get a reaction from Bugs, when, and he can tell that to you. That's number one. Number two, can I ask you something, Bugs? What kind of soil were these two buried in? Was it sandy? Was it dirt?
+Right. And that way, what I'd like to do is get a reaction from Bugs, when, and he can tell that to you. That's number one. Number two, can I ask you something, Bugs?
+
+[01:09:39] Bugs:  
+Sure.
+
+[01:09:39] Robert W. Morgan:  
+What kind of soil were these two buried in? Was it sandy? Was it dirt?
 
 [01:09:48] Bugs:  
 This part of the country is sandy loam, and it was, it wasn't silt sand, but it was a sandy loam. In that particular place where we buried them, they was, is more of a gravel-type sand because it was, have some rock in it, because that creek was probably, from the point we buried them, the creek kind of went south, oh, about probably 150, 200 yards, and then it turned back east. And over the period of time, when we had a lot of high rains in this part of the country, it would wash silt and such in there.
@@ -1816,7 +1822,13 @@ Now we're the same, almost same age. I'll be 56 June 17th.
 So. Yes, but you know what you did though was not you did not know it was a Bigfoot. You did not fire on it as a Bigfoot. I don't see if you had known what it was and you fired. That's one thing. The first one that you fired on was at such a distance, and it was an irrational or not an irrational, irresponsible act. But it's done. What's done is done. Secondly, you did the other one in self-defense, and I doubt that anyone is going to blame you for that. I'm sorry that it happened simultaneously, but I think the furtherance for science and also the furtherance for the protection of the children of these two adults that are dead, they could benefit by the protection that this discovery could give them, because if they are humanoid, we can do a hell of a lot more than what we're doing right now. They're in imminent danger, despite the laws that I've been able to initiate. It does happen, and you know, education and intelligent application of law is what we need.
 
 [01:53:32] Bugs:  
-Well, Robert, I have one question I would like to ask you. You mentioned Arkansas that there was creatures down in there. Is it possible? Because this happened, I would say somewhere around the middle of February. Is it possible that these animals or whatever they are migrate from that area?
+Well, Robert, I have one question I would like to ask you. You mentioned Arkansas that there was creatures down in there. Is it possible? Because this happened, I would say somewhere around the middle of February.
+
+[01:53:45] Robert W. Morgan:  
+Right.
+
+[01:53:46] Bugs:  
+Is it possible that these animals or whatever they are migrate from that area?
 
 [01:53:51] Robert W. Morgan:  
 Oh,

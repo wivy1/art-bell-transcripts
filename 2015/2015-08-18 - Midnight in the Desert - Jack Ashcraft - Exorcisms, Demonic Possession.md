@@ -1557,10 +1557,10 @@ Ah, what a poor time to have it blink out! I really hate that. In other words, s
 I think to use the term literal is a mistake. We take the viewpoint of Scripture, as the Church always has, that it is divinely inspired in its original autographs, and that God guided the authors to write what it was in His will for man to know about His will, his person, and his plan, and that while he allowed man to use the language that was common to man at that time, that the information contained therein is inerrant and infallible, and that is Orthodox Christian teaching across the board. That's not just me. That is Christianity across the world. Orthodox Christianity.
 
 [02:11:41] Art Bell:  
-I guess I, you know, that is where I will differ with you as well. I just can't believe that it could be that infallible, and I can't have faith that it is that infallible. And that is my sin, I guess. Guthrie, Oklahoma, you are on the air with Father Ashcraft. Hi,
+I guess I, you know, that is where I will differ with you as well. I just can't believe that it could be that infallible, and I can't have faith that it is that infallible. And that is my sin, I guess. Guthrie, Oklahoma, you are on the air with Father Ashcraft. Hi. Hello?
 
 [02:12:02] Caller 11:  
-Hello, Mr. Bell.
+Mr. Bell.
 
 [02:12:03] Art Bell:  
 Oh, there you are. Okay.

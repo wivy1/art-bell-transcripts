@@ -2759,10 +2759,10 @@ Yeah, kind of creepy. And then, I mean, I'm fairly sensitive, and I always felt 
 Really?
 
 [02:18:38] Caller 34 (Adriana):  
-And when he zoomed in, it looked like that same face that I saw that skeleton face.
+And when he zoomed in, it looked like that same face that I saw that skeleton face. And-
 
 [02:18:44] Art Bell:  
-And do you still have the photograph?
+Do you still have the photograph?
 
 [02:18:47] Caller 34 (Adriana):  
 I believe I do. Yeah.

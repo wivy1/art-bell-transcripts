@@ -53,7 +53,13 @@ Oh, really? Oh, so you are a Catholic now turned witch?
 You there's a lot of us. You have no idea.
 
 [00:11:58] Art Bell:  
-Actually, I might, and the Catholic Church and witchcraft and paganism actually have a lot in common when it comes to. Oh. Well, they do.
+Actually, I might, and the Catholic Church and witchcraft and paganism actually have a lot in common when it comes to-
+
+[00:12:06] Tish Owen:  
+Oh.
+
+[00:12:07] Art Bell:  
+Well, they do.
 
 [00:12:07] Tish Owen:  
 That's true. They do. They're just pagans with really good buildings and more money.

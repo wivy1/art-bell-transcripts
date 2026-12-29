@@ -863,7 +863,13 @@ Why? What is?
 Because they see that we will develop into full human beings, humanity, humans in unity, and we will be teaching one another, sharing with one another, caring with one another, healing one another, loving one another, with individual autonomous freedom. But our number one enemy is ignorance, superstition, slavery, dogma. You know the dark side,
 
 [01:05:30] Art Bell:  
-The modern day is what you're talking about. And you say that this quickening, interesting choice of terms, selection of terms, began. Did you say 2000?
+The modern day is what you're talking about.
+
+[01:05:33] Thunder Strikes:  
+Yeah.
+
+[01:05:34] Art Bell:  
+And you say that this quickening, interesting choice of terms, selection of terms, began. Did you say 2000?
 
 [01:05:44] Thunder Strikes:  
 Actually, 2001.
@@ -1244,7 +1250,13 @@ We're speeding straight to hell.
 Yes.
 
 [01:33:42] Art Bell:  
-That may be a little dramatic, but, the environment around us is collapsing. Social civilization appears to be collapsing, as you just demonstrated with what a lot of children are doing now.
+That may be a little dramatic, but, the environment around us is collapsing.
+
+[01:33:48] Thunder Strikes:  
+Mm-hmm.
+
+[01:33:49] Art Bell:  
+Social civilization appears to be collapsing, as you just demonstrated with what a lot of children are doing now.
 
 [01:33:56] Thunder Strikes:  
 Right, moral and ethical-
@@ -1757,7 +1769,13 @@ Yep. And but the only thing I noticed in particular, I thought I was going to ge
 That's correct because it's one with the forest.
 
 [01:56:46] Caller 3 (John):  
-Okay, and then second one I saw in the car, and it had an angular form. That was in 1992. It was somewhat human form, but it was like angular.
+Okay, and then second one I saw in the car, and it had an angular form. That was in 1992.
+
+[01:56:52] Thunder Strikes:  
+Uh-huh.
+
+[01:56:53] Caller 3 (John):  
+It was somewhat human form, but it was like angular.
 
 [01:56:59] Thunder Strikes:  
 Yeah. Well, if you remember at the beginning of the show, I said to Art that frequently they take on this triangular type of shape.

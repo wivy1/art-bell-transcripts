@@ -364,10 +364,10 @@ The great part. To remember the difference between cataclysm and natural disaste
 Look, we're at the top of the hour. One quick question: were both experiences pretty much the same?
 
 [00:43:04] Dannion Brinkley:  
-Yes. And so will everyone else. The way I'm describing is the way it happened. Okay.
+Yes. And so will everyone else's. The way I'm describing is the way it happened.
 
 [00:43:10] Art Bell:  
-All right. Hold it. That's the place to hold it. When we come back, we'll go down the Scallion alley a little bit here and see what you can say about that. Dannion Brinkley is my guest in South Carolina. You're listening to the CBC Radio Network.
+Okay. All right. Hold it. That's the place to hold it. When we come back, we'll go down the Scallion alley a little bit here and see what you can say about that. Dannion Brinkley is my guest in South Carolina. You're listening to the CBC Radio Network.
 
 [00:43:33] Ross Mitchell (recording):  
 Wild Card line at 702-727-1295. At 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1215,10 +1215,22 @@ All right, west of the Rockies, you're on the air with Dannion Brinkley. Where a
 My name is Peggy. I'm from Altoona.
 
 [01:58:55] Art Bell:  
-All right, Peggy. Hi, Peggy. Speak up, good and loud.
+All right, Peggy.
+
+[01:58:56] Dannion Brinkley:  
+Hi, Peggy.
+
+[01:58:56] Art Bell:  
+Speak up, good and loud.
 
 [01:58:58] Caller 6 (Peggy):  
-Okay, I'm from near the front. I love your show. Thank you. I've got a quick comment and then a question. I'm a nurse and I take care of a lot of hospice type patients, and I would encourage the public, the listening audience, to get involved. There's nothing more rewarding than that.
+Okay, I'm from near the front. I love your show.
+
+[01:59:02] Art Bell:  
+Thank you.
+
+[01:59:03] Caller 6 (Peggy):  
+I've got a quick comment and then a question. I'm a nurse and I take care of a lot of hospice type patients, and I would encourage the public, the listening audience, to get involved. There's nothing more rewarding than that.
 
 [01:59:16] Dannion Brinkley:  
 Yay!

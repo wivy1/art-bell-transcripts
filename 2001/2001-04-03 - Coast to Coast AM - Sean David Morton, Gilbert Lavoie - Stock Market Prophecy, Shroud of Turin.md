@@ -917,7 +917,13 @@ So I took pictures of my volunteer in the lying position. When I got the negativ
 Yes, sir.
 
 [02:06:23] Gilbert Lavoie:  
-So the negative of the- of my volunteer should look like the negative of the shroud. However, if we go to the picture on your website and also on my website, we could look at that. But it's the negative of the face. Let's go to 84 for a second. Picture 84. And you just take a look at the shroud, and you see that there's light areas around the eyes, under the nose, and at the lips.
+So the negative of the- of my volunteer should look like the negative of the shroud. However, if we go to the picture on your website and also on my website, we could look at that. But it's the negative of the face. Let's go to 84 for a second. Picture 84.
+
+[02:06:45] Art Bell:  
+84. Right.
+
+[02:06:47] Gilbert Lavoie:  
+And you just take a look at the shroud, and you see that there's light areas around the eyes, under the nose, and at the lips.
 
 [02:06:54] Art Bell:  
 That's right.

@@ -1749,7 +1749,19 @@ No, all right, but look, what I'm the bottom line of what I'm getting at here is
 Read his book.
 
 [01:45:20] Art Bell:  
-Really suggests a parallel to what this is suggesting, and Dr. Duesberg is virtually suggesting that with regard to HIV, that illicit drugs and other poisons are causing this immune suppression. That HIV is not the cause of AIDS. That it can't be, and he makes-
+Really suggests a parallel to what this is suggesting, and Dr. Duesberg is virtually suggesting that with regard to HIV,
+
+[01:45:32] Wayne Green:  
+Mm-hmm.
+
+[01:45:33] Art Bell:  
+That illicit drugs and other poisons are causing this immune suppression.
+
+[01:45:40] Wayne Green:  
+Right.
+
+[01:45:40] Art Bell:  
+That HIV is not the cause of AIDS. That it can't be, and he makes-
 
 [01:45:44] Wayne Green:  
 A good case for it.
@@ -3983,7 +3995,13 @@ Morning.
 Good morning.
 
 [03:15:52] Caller 17 (Lawrence):  
-Wayne Green, I got a couple suggestions for you. Get Kevin Trudeau's new speed reading course. It's not too highly priced, and it increases your reading speed five times in about a three and a half hour video cassette workbook setup.
+Wayne Green, I got a couple suggestions for you. Get Kevin Trudeau's new speed reading course.
+
+[03:16:01] Wayne Green:  
+Okay.
+
+[03:16:01] Caller 17 (Lawrence):  
+It's not too highly priced, and it increases your reading speed five times in about a three and a half hour video cassette workbook setup.
 
 [03:16:11] Art Bell:  
 Well, Wayne says he can read what is it, 1 million words a minute or something?

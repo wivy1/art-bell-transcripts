@@ -548,7 +548,7 @@ And I don't really know. I know that so much has happened to me since I talked t
 Barbara Lamb.
 
 [00:56:49] Pamela Stonebrooke:  
-She's a hypnotic regressionist, and she was doing a video on the abduction phenomenon, and I'll call it that because most people don't resonate with contact experiences or whatever, but asked me if she could regress me on video, and I told her that I had this unusual feeling of communion with the reptilian species, and if we could address that issue, that I would be more than happy to spend my evening being regressed.
+She's a hypnotic regressionist, and she was doing a video on the abduction phenomenon, and I'll call it that because most people don't resonate with contact experiences or whatever, but she did- she asked me if she could regress me on video, and I told her that I had this unusual feeling of communion with the reptilian species, and if we could address that issue, that I would be more than happy to spend my evening being regressed.
 
 [00:57:20] Art Bell:  
 Now, a lot of people, the first time you were on, probably doubted or scoffed at your story. I mean, a sexual relationship with a lizard, for heaven's sake!

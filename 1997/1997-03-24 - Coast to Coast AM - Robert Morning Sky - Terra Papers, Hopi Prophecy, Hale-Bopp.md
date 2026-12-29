@@ -317,10 +317,22 @@ It will be called the purifier.
 In the Hopi prophecies, it is called the purifier. Yes, sir.
 
 [00:47:43] Art Bell:  
-And it will look down at Earth, all of us, and it will make decisions about who stays, and who goes. And we were using little crude analogies about cleaning ovens and all
+And it will look down at Earth, all of us, and it will make decisions about who stays, and who goes. And we were using little crude analogies about cleaning ovens and
+
+[00:47:58] Robert Morning Sky:  
+Yes.
+
+[00:47:59] Art Bell:  
+all the rest of it.
 
 [00:47:59] Robert Morning Sky:  
-The rest of it. Yes, and my apologies if that was offensive. That's just the way that it came out. But well, that that is what the prophecy suggests. It's very clear. It says that the purifier will pause. He will see how the people of the planet are behaving or acting. Have they lived up to the promises made thousands of years ago? If we have, then the purifier will not do anything that we would consider to be devastating. If half of the population is not living up to the old ways, using the terminology of the prophecy, then half the population would be removed. I have to explain to people that in the Hopi way, as in most of the primitive societies, I love that word "primitive." In most of the indigenous peoples that I have had the great opportunity to work with, there is a very, very clear way of life that says that, for example, there is an entire family of monsters of ogres whose sole purpose it is on the in the Hopi cosmology to devour the children who are bad. They're known as the ogres, the Solyoko family. They come to punish the children that are bad. If a child was extraordinarily bad, they would literally be devoured. But a child who is good, someone who has not committed a sin, could actually play with these ogres. They could have a sandwich with them. You could live with them, and there would be no repercussions. So, the in the indigenous world, you can live in the midst of ogres as long as you maintain the agreement, as long as you don't commit a sin.
+Yes, and my apologies if that was offensive. That's just the way that it came out. But-
+
+[00:48:04] Art Bell:  
+Well, hey.
+
+[00:48:05] Robert Morning Sky:  
+That is what the prophecy suggests. It's very clear. It says that the purifier will pause. He will see how the people of the planet are behaving or acting. Have they lived up to the promises made thousands of years ago? If we have, then the purifier will not do anything that we would consider to be devastating. If half of the population is not living up to the old ways, using the terminology of the prophecy, then half the population would be removed. I have to explain to people that in the Hopi way, as in most of the primitive societies, I love that word "primitive." In most of the indigenous peoples that I have had the great opportunity to work with, there is a very, very clear way of life that says that, for example, there is an entire family of monsters of ogres whose sole purpose it is on the in the Hopi cosmology to devour the children who are bad. They're known as the ogres, the Solyoko family. They come to punish the children that are bad. If a child was extraordinarily bad, they would literally be devoured. But a child who is good, someone who has not committed a sin, could actually play with these ogres. They could have a sandwich with them. You could live with them, and there would be no repercussions. So, the in the indigenous world, you can live in the midst of ogres as long as you maintain the agreement, as long as you don't commit a sin.
 
 [00:49:45] Art Bell:  
 I don't doubt that. When I was a child, I knew I had some in my closet. I always kept it closed, and they never came out and ate me. So I must have been reasonably all right.
@@ -410,19 +422,19 @@ Exactly, and this is one of the things about Hale-Bopp and all the things that a
 Right?
 
 [01:00:17] Robert Morning Sky:  
-And I say this with respect, that they looked remarkably alike. They they still they
+And I say this with respect, that they looked remarkably alike. And when I saw-
 
-[01:00:24] Art Bell:  
-Still do. I saw them. They were
+[01:00:22] Art Bell:  
+They still do. I saw them.
 
-[01:00:26] Robert Morning Sky:  
-Just in the last Newsweek magazine, the one that was
+[01:00:25] Robert Morning Sky:  
+They were just in the last Newsweek magazine, the one that was
 
 [01:00:28] Art Bell:  
-Out
+Yep.
 
 [01:00:28] Robert Morning Sky:  
-Last week. And if you see the photograph,
+out last week. And if you see the photograph,
 
 [01:00:30] Art Bell:  
 Remarkably alike, yes.

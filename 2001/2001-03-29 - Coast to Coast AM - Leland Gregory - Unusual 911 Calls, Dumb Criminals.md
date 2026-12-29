@@ -716,7 +716,7 @@ Two? Okay. And what's his last name?
 Okay, sir, we're gonna send the police out, all right?
 
 [00:31:47] Unknown Speaker 8 (recording):  
-Well, please go ahead [inaudible] not very funny.
+Well, please go ahead quick [inaudible] not very funny.
 
 [00:31:50] Unknown Speaker 7 (recording):  
 We will.
@@ -4265,7 +4265,13 @@ Right. They just finished installing it today, as a matter of fact.
 All right.
 
 [02:02:01] Unknown Speaker 61 (recording):  
-[inaudible] your alarm, you old ass[inaudible]! [inaudible] your alarm!
+[inaudible] your alarm!
+
+[02:02:02] Unknown Speaker 60 (recording):  
+Wow.
+
+[02:02:02] Unknown Speaker 61 (recording):  
+You old ass[inaudible]! [inaudible] your alarm!
 
 [02:02:05] Unknown Speaker 59 (recording):  
 Again.

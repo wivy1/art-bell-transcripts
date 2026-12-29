@@ -267,7 +267,13 @@ Well, think of this: you've got a TV camera. This is an old-style Vidicon TV cam
 I'm buying it so far, sure.
 
 [00:19:17] Richard C. Hoagland:  
-Okay, and the idea was to, after sunset on the moon, which has no air, no atmosphere, to look toward the horizon when the sun got like about one solar diameter below the horizon, which takes like an hour or so, because the moon rotates really slowly, like you know, one once every 30 days.
+Okay, and the idea was to, after sunset on the moon, which has no air, no atmosphere.
+
+[00:19:25] Art Bell:  
+Right.
+
+[00:19:26] Richard C. Hoagland:  
+To look toward the horizon when the sun got like about one solar diameter below the horizon, which takes like an hour or so, because the moon rotates really slowly, like you know, one once every 30 days.
 
 [00:19:40] Art Bell:  
 Right.
@@ -717,7 +723,13 @@ That's because of the light scattering characteristics of glass and sunlight whe
 I'll kind of buy that. Okay, that's amazing.
 
 [00:40:26] Richard C. Hoagland:  
-You can duplicate this on a pool table in a dark room. What you do is you get some plastic, you know, like those plastic egg cartons or plastic strips, and you basically glue them together in a jumble, and you put them on the edge of the table. You turn out the lights in the room. You take a flashlight, which you were talking to your Canadian friend in the last segment about, and you put it below the edge of the table, and you shine it on the plastic creation.
+You can duplicate this on a pool table in a dark room. What you do is you get some plastic, you know, like those plastic egg cartons or plastic strips.
+
+[00:40:40] Art Bell:  
+Right.
+
+[00:40:40] Richard C. Hoagland:  
+And you basically glue them together in a jumble, and you put them on the edge of the table. You turn out the lights in the room. You take a flashlight, which you were talking to your Canadian friend in the last segment about, and you put it below the edge of the table, and you shine it on the plastic creation.
 
 [00:40:58] Art Bell:  
 Sure, I can see how that would work. Yeah. All right, all right, Richard, hold on, hold it right there. We're going to probably see if we can reset that phone line, or maybe we can't. It's livable, kind of.
@@ -2100,7 +2112,13 @@ So, for you've got to stop reading my mind, Mr. Bell. Really, you know. So, it h
 Right.
 
 [02:10:42] Richard C. Hoagland:  
-As a prelude to someday using laser communication. Now, why would lasers be a really big step forward? Because, as everybody now knows, you watch any commercials, because all of our telephone calls, even this phone call, is sent at some point via laser through fiber optics. They can hold billions and billions of telephone calls on a laser beam, or you can send zillions of photographs, high definition, 3D holograms. You name it. You've got the bandwidth using lasers that you don't have.
+As a prelude to someday using laser communication. Now, why would lasers be a really big step forward? Because, as everybody now knows, you watch any commercials, because all of our telephone calls, even this phone call, is sent at some point via laser through fiber optics. They can hold billions and billions of telephone calls on a laser beam.
+
+[02:11:03] Art Bell:  
+Yes.
+
+[02:11:04] Richard C. Hoagland:  
+Or you can send zillions of photographs, high definition, 3D holograms. You name it. You've got the bandwidth using lasers that you don't have.
 
 [02:11:12] Art Bell:  
 All of that, and I can't get a good clean phone connection with you.
@@ -2916,7 +2934,13 @@ Her name is Annette.
 Annette, good evening.
 
 [02:51:20] Caller 11:  
-And she will be listening to this. There's a delay. I'm so shocked. I'm on, but I do have a question. Is it possible, along with these other questions, the British had a ship that went up and it crashed, called the Beagle?
+And she will be listening to this. There's a delay. I'm so shocked I'm on, but I do have a question.
+
+[02:51:27] Art Bell:  
+Sure.
+
+[02:51:27] Caller 11:  
+Is it possible, along with these other questions, the British had a ship that went up and it crashed, called the Beagle?
 
 [02:51:36] Richard C. Hoagland:  
 Yep.
@@ -2943,7 +2967,19 @@ Yes.
 Your opinion?
 
 [02:52:08] Caller 11:  
-Ah, well, it certainly it looks like some sort of a electronic equipment, and I certainly see the pipe coming out, and it doesn't resemble the rocks.
+Ah, well, it certainly it looks like some sort of a electronic equipment.
+
+[02:52:16] Art Bell:  
+Something.
+
+[02:52:16] Caller 11:  
+And I certainly see the pipe coming out.
+
+[02:52:19] Art Bell:  
+Yes.
+
+[02:52:19] Caller 11:  
+And it doesn't resemble the rocks.
 
 [02:52:21] Art Bell:  
 No.
@@ -3350,7 +3386,13 @@ And I've got to go look. I've got to call the guy up. I've got to connect him wi
 All right, another show. You're on the air with Richard C. Hoagland, Dark Matter. Hi.
 
 [03:15:58] Caller 18:  
-Hi, Art. Hey, it's great to have you back on the air, man. Hey, I'm just a little bit skeptical, Richard. I don't doubt that you know when millions of years ago maybe that Mars had atmosphere and possibly even advanced life. But when I think about just the simple things here in archaeology and on Earth and how things deteriorate over the years and things like that, that any kind of Martian man-made object could have survived since its atmosphere has deteriorated.
+Hi, Art. Hey, it's great to have you back on the air, man. Hey.
+
+[03:16:01] Art Bell:  
+Thank you.
+
+[03:16:02] Caller 18:  
+I'm just a little bit skeptical, Richard. I don't doubt that you know when millions of years ago maybe that Mars had atmosphere and possibly even advanced life. But when I think about just the simple things here in archaeology and on Earth and how things deteriorate over the years and things like that, that any kind of Martian man-made object could have survived since its atmosphere has deteriorated.
 
 [03:16:30] Richard C. Hoagland:  
 All oh, that's an exquisite question. So let me give you hopefully an exquisite answer.

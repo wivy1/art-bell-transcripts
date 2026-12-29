@@ -481,7 +481,13 @@ Prediction that on the 3rd of October is when the supernova shall occur. Either 
 What's that? October what?
 
 [00:36:54] Caller 5 (Dan):  
-October 3rd. That's next Sunday.
+October 3rd.
+
+[00:36:56] Art Bell:  
+Sure.
+
+[00:36:56] Caller 5 (Dan):  
+That's next Sunday.
 
 [00:36:57] Art Bell:  
 Well, that doesn't give us much time.

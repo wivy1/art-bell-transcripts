@@ -83,10 +83,16 @@ No. Okay.
 No, get out a map and look for Pahrump, Nevada.
 
 [00:19:08] Caller 2:  
-Okay, because I just a few days ago drove through Searchlight and Safe Laughlin's got a hospital closer than Vegas.
+Okay, because I just a few days ago drove through Searchlight. I was gonna say, Laughlin's got a hospital closer than Vegas.
 
 [00:19:15] Art Bell:  
-Ah, you wait. Well, yes, if you were in Searchlight, right? But I'm not.
+Ah, you wait. Well, yes, if you were in Searchlight.
+
+[00:19:19] Caller 2:  
+Right.
+
+[00:19:19] Art Bell:  
+But I'm not.
 
 [00:19:20] Caller 2:  
 I don't know why I thought you were in Searchlight area.

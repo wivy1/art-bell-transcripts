@@ -299,7 +299,19 @@ Yes, the spirit. Yeah, people have. It's essential to understand that spirit is 
 Is it matter in the sense it is energy?
 
 [00:32:34] David Scott:  
-Well, energy is matter. Matter is energy. You know, but the thing is that the soul, the spirit, is actually a refined- is refined matter, and it vibrates at a higher frequency than your physical body. If you consider everything around you is one huge vibration, everything in the universe vibrates at some sort of level, and as I've discovered, and as are related in Life in the World Unseen and Heavenly Ways of Earth's Graduates, they talk a great deal about the vibrational level of an individual. And so, yes, when a spirit leaves the body, you're actually losing matter from the body. So, yes, I would say it could be measured.
+Well, energy is matter. Matter is energy.
+
+[00:32:36] Art Bell:  
+Is energy. Mm-hmm.
+
+[00:32:37] David Scott:  
+You know,
+
+[00:32:38] Art Bell:  
+Yes.
+
+[00:32:38] David Scott:  
+but the thing is that the soul, the spirit, is actually a refined- is refined matter, and it vibrates at a higher frequency than your physical body. If you consider everything around you is one huge vibration, everything in the universe vibrates at some sort of level, and as I've discovered, and as are related in Life in the World Unseen and Heavenly Ways of Earth's Graduates, they talk a great deal about the vibrational level of an individual. And so, yes, when a spirit leaves the body, you're actually losing matter from the body. So, yes, I would say it could be measured.
 
 [00:33:22] Art Bell:  
 That's remarkable. Hold that thought, David. I'll come right back to you. That's one.
@@ -552,7 +564,13 @@ They're here?
 [00:49:43] David Scott:  
 Yeah, "Dad, they're here." And his dad would say, "Who's here, Roger? Who's there?" And old Roger would say, "They're there. They're- they're here now." And he closed his eyes and went back to sleep. And shortly thereafter, he died.
 
-So yes, I do know that. See, as one becomes closer to dissolution or to death, the thinner the veil becomes, and the more that you're going to be able to, you see, your spirit is partly here and it's partly there, and sooner or later, it's just going to just float out of the body and be taken onto wherever it goes after it's died or after death.
+So yes, I do know that. See, as one becomes closer to dissolution or to death, the thinner the veil becomes, and the more that you're going to be able to, you see, your spirit is partly here and it's partly there,
+
+[00:50:16] Art Bell:  
+Mm-hmm.
+
+[00:50:17] David Scott:  
+and sooner or later, it's just going to just float out of the body and be taken onto wherever it goes after it's died or after death.
 
 [00:50:26] Art Bell:  
 Let's explore for a second near-death experiences because- which I guess we're doing. There was a show on that I can't shake from my mind, and I- now I can't even recall what program it was. It may have been 60 Minutes or, you know, 20/20 or program like that. And they interviewed a doctor who had for years been getting near-death experiences in the operating room.
@@ -1385,7 +1403,13 @@ And you've touched on a couple of the issues regarding UFOs and the relationship
 Could be.
 
 [01:43:01] Caller 15 (David):  
-I think Paul mentioned Satan as the Prince of the Power of the Air in the Book of Ephesians, and James Thompson in the book here talks about a Dr. Frank Salisbury who wrote The Utah UFO Display, and he talked about an incident that happened back in 1967 in the eastern part of the state where a fourth-grade boy announced to his family that a UFO was going to appear over the school the following day at a specific time, and when they asked him how he had found that out, it was through a Ouija board they had been playing with. So-
+I think Paul mentioned Satan as the Prince of the Power of the Air in the Book of Ephesians, and James Thompson in the book here talks about a Dr. Frank Salisbury who wrote The Utah UFO Display,
+
+[01:43:15] David Scott:  
+Mm-hmm.
+
+[01:43:15] Caller 15 (David):  
+and he talked about an incident that happened back in 1967 in the eastern part of the state where a fourth-grade boy announced to his family that a UFO was going to appear over the school the following day at a specific time, and when they asked him how he had found that out, it was through a Ouija board they had been playing with. So-
 
 [01:43:39] Art Bell:  
 I'm curious, sir. Did it appear?

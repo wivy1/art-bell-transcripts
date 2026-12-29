@@ -1909,10 +1909,10 @@ It's a mylar material. I had that. I thought, okay, I'll take this body. I'll th
 Kind of like a burrito.
 
 [02:28:57] Jonathan Reed:  
-Yes.
+Yes. Yes, sir.
 
-[02:28:57] Art Bell:  
-Yes, sir. Okay.
+[02:28:58] Art Bell:  
+Okay.
 
 [02:28:59] Jonathan Reed:  
 And I rolled it up inside the thermal blanket just like you'd roll up a sleeping bag.

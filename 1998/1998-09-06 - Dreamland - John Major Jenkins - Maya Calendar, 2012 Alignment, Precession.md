@@ -881,10 +881,31 @@ All right. How about this? I have interviewed quite a number of people who have 
 Yeah, certainly the geological record does suggest that magnetic flips have happened, and that there have been catastrophic events that have occurred. Yeah, what, you know, there's a lot of ancient mythology from cultures around the globe that are talking about a pole shift. And I'm uncertain whether this is a rapid pole shift, like a flip, or if it's just a reference to the fact that the poles move.
 
 [01:29:13] Art Bell:  
-Most researchers that I have spoken to say there is good scientific evidence for a rapid flip. Okay. That it might occur every 26,000 years. Right. And with the consequences and more that I just told you about, and it would have the effect, you know, of fulfilling the mythology that you've talked about tonight, the Maya mythology. Okay. About a change, an end, and a beginning. It would be like you know pushing the reset button on your computer.
+Most researchers that I have spoken to say there is good scientific evidence for a rapid flip.
+
+[01:29:24] John Major Jenkins:  
+Okay.
+
+[01:29:24] Art Bell:  
+That it might occur every 26,000 years.
+
+[01:29:29] John Major Jenkins:  
+Right.
+
+[01:29:29] Art Bell:  
+And with the consequences and more that I just told you about, and it would have the effect, you know, of fulfilling the mythology that you've talked about tonight, the Maya mythology.
+
+[01:29:42] John Major Jenkins:  
+Okay.
+
+[01:29:42] Art Bell:  
+About a change, an end, and a beginning. It would be like you know pushing the reset button on your computer.
+
+[01:29:49] John Major Jenkins:  
+Right. Right. Well, let me offer-
 
 [01:29:51] Caller 4:  
-Right. Right. Well, what about anything about?
+What about anything about-
 
 [01:29:52] Art Bell:  
 I'm sorry, caller.

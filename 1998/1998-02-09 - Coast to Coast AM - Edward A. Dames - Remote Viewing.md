@@ -41,7 +41,13 @@ That's right, and that was done on the per request of the United Nations inspect
 It sounds like they could use you again right now. They're having the same problem magnified many times right now.
 
 [00:07:40] Ed Dames:  
-I'd like to talk about that a little bit tonight because that harks back to the very reason why we needed a tool like this. And the tool is a way that any person can be trained in a breakthrough technique that allows that person to be better than the best natural psychics that ever lived. And that's saying quite a bit. And that was the breakthrough discovery that came out of the laboratory in 1983, and that I took into the deep dark world of intelligence and made it into a militarily useful tool. Prior to that, in cases where we could not ferret out secrets, foreign secrets, for instance, the erstwhile Soviet biological warfare problem and some of their nuclear work, particularly SS eighteen missile, were real bugbears to intelligence, and we could not gain sufficient enough intelligence to be able to make state policy decisions and to tailor our defensive our defenses to potential agents and potential weapons.
+I'd like to talk about that a little bit tonight because that harks back to the very reason why we needed a tool like this. And the tool is a way that any person can be trained in a breakthrough technique that allows that person to be better than the best natural psychics that ever lived. And that's saying quite a bit. And that was the breakthrough discovery that came out of the laboratory in 1983, and that I took into the deep dark world of intelligence and made it into a militarily useful tool. Prior to that, in cases where we could not ferret out secrets, foreign secrets, for instance, the erstwhile Soviet biological warfare problem
+
+[00:08:28] Art Bell:  
+Yes.
+
+[00:08:28] Ed Dames:  
+And some of their nuclear work, particularly SS eighteen missile, were real bugbears to intelligence, and we could not gain sufficient enough intelligence to be able to make state policy decisions and to tailor our defensive our defenses to potential agents and potential weapons.
 
 [00:08:51] Art Bell:  
 Why was it harder?
@@ -137,7 +143,13 @@ Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-12
 It is good morning, everybody. Ed Dames is my guest, Major Ed Dames, PSI TECH's Ed Dames, and he'll be back in a moment. By the way, again, on our website right now are the most remarkable daylight photographs of a UFO you'll ever see. These were captured in Mexico, actually Mexico City, and you can see this saucer. What else to call it? Moving actually behind a high rise over Mexico City. It is remarkable. It's from video. They're sequenced shots. You've got to see them at `www.artbell.com`. Look when it arrives. Once again, here is Major Ed Dames. Major, I asked you if you could call somebody. Said, "Oh yes, the vice president's office, for example." Were you to make a call like that, would you be taken seriously?
 
 [00:23:19] Ed Dames:  
-My chain of command would be taken seriously. We have a reputation. Don't forget, beginning in the military, and there are old cronies still out and about who know what our capabilities are and what I've done over the last 14 years, or have evolved these techniques to the point where they are infallible when used by a team, a professional team.
+My chain of command would be taken seriously, yes.
+
+[00:23:25] Art Bell:  
+Mm-hmm.
+
+[00:23:26] Ed Dames:  
+But we have a reputation, don't forget, beginning in the military, and there are old cronies still out and about who know what our capabilities are and what I've done over the last 14 years, or have evolved these techniques to the point where they are infallible when used by a team, a professional team.
 
 [00:23:48] Art Bell:  
 That's a very strong word, infallible, 100% accuracy rate when you do it as a full project.

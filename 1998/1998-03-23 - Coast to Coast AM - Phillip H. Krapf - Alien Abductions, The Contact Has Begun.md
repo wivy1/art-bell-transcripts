@@ -482,7 +482,13 @@ Especially during last year, I think the 50th anniversary of Roswell, and then w
 All right, have you seen either a drawing or a photograph of anything in these books that you have now read that looks like what you saw?
 
 [00:36:57] Phillip H. Krapf:  
-To be honest with you, I have not really read anything yet. One book I read, and the reason I haven't read anything is that there were there was so much there's so much material available. I'm not sure how much of it is authentic, how much of it is not authentic, and I had no idea where to start. It would take me a lifetime to get myself an education. It's not like I've been researching this for fifteen, twenty years, as a lot of people, even longer, as a lot of people have.
+To be honest with you, I have not really read anything yet. One book I read, and the reason I haven't read anything is that there were there was so much there's so much material available. I'm not sure how much of it is authentic, how much of it is not authentic,
+
+[00:37:11] Art Bell:  
+I'm not either. Yeah, I'm not either.
+
+[00:37:12] Phillip H. Krapf:  
+and I had no idea where to start. It would take me a lifetime to get myself an education. It's not like I've been researching this for fifteen, twenty years, as a lot of people, even longer, as a lot of people have.
 
 [00:37:25] Art Bell:  
 All right, if you were asked to draw one of these creatures or in Medmen. Maybe you've already done it. I would presume, since you wrote a book, you probably have.

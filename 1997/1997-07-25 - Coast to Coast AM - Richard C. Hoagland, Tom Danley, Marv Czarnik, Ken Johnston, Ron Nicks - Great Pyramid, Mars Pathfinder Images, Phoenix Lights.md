@@ -617,10 +617,10 @@ You might give our audience a thumbnail background on your own history and your 
 Yeah, I'd be glad to. I was with McDonnell Douglas for 37 years and worked on the manned spacecraft program through Mercury, Gemini, Skylab, Apollo, and Shuttle, and did a lot of mission planning and writing mission rules for several of the Gemini missions. And I understand enough about mission planning that just about everything is taken into account to make the mission end the way you want it to end. If you want to land at a specific spot on the moon at a specific time, it takes meticulous planning all the way back to the launch pad.
 
 [00:56:08] Art Bell:  
-Everybody, by the way, does agree that they have landed where they have said they have landed, not anywhere else. Correct.
+Everybody, by the way, does agree that they have landed where they have said they have landed, not anywhere else. Correct?
 
-[00:56:14] Marv Czarnik:  
-They have.
+[00:56:16] Marv Czarnik:  
+I believe that they have.
 
 [00:56:19] Art Bell:  
 Richard, have you settled in on that yourself?
@@ -659,7 +659,13 @@ Which is exactly what NASA is doing with these 360-degree panoramas. You can tel
 Except they're not. They are the most atrocious stitching I've ever seen. If that's what our $150 million has bought for this program, then we ought to go back to square one.
 
 [01:00:23] Art Bell:  
-Okay, what I have noticed, Richard, is from a layman's point of view that there are lighter and darker exposures, and that's how I'm able to tell where the stitching occurs. And I think what you're probably saying is that the stitching is not accurate.
+Okay, what I have noticed, Richard, is from a layman's point of view that there are lighter and darker exposures, and that's how I'm able to tell where the stitching occurs.
+
+[01:00:35] Richard C. Hoagland:  
+That is not-
+
+[01:00:36] Art Bell:  
+And I think what you're probably saying is that the stitching is not accurate.
 
 [01:00:42] Richard C. Hoagland:  
 It's not accurate, and there are areas where the photographs are being literally
@@ -1505,7 +1511,7 @@ Now let's talk about how interesting it is, and actually, what I'm about to say 
 Yes, sir.
 
 [02:00:23] Ron Nicks:  
-The upstream side tends to catch the sedimentation. The downstream side erodes out, and materials are plucked out, and that's where the heavy gold stays. If this water, whatever, if this flood came from the left to the right as you're looking at that color photo, right? It would have tended to plaster on the left side of the left peak, and have, excuse me, continued on to the right peak, and the right side of the right peak though is very steep, and it doesn't appear to be plastered up.
+The upstream side tends to catch the sedimentation. The downstream side erodes out, and materials are plucked out, and that's where the heavy gold stays. If this water, whatever, if this flood came from the left to the right as you're looking at that color photo, right? It would have tended to plaster on the left side of the left peak, and have, excuse me, continued on to the right peak, and the right side of the right peak though is very steep, and it doesn't appear to be plastered up next to that.
 
 [02:00:56] Art Bell:  
 No, it does not.

@@ -1187,10 +1187,10 @@ It's a real smart thing for us to go and attack the Japanese. Now we were attack
 Okay, so that's the second reason. The third reason is something that we as a nation have a tendency to lose sight of, and is the justification we're using here, but incorrectly, which is there are times when a defenseless group of people are tyrannized to the point where millions are dying at the hands of some despot.
 
 [01:50:41] Art Bell:  
-Well, you know it happens all over the world. Look, it happened in Africa. It happened in Cambodia. We should have gone trooping into Cambodia if that's the case. When
+Well, you know it happens all over the world. Look, it happened in Africa. It happened in Cambodia. We should have gone trooping into Cambodia if that's the case.
 
-[01:50:46] Craig Winn:  
-It when it when we're dealing with rather than tens of thousands, when the number reaches hundreds of thousands or millions, for example, Adolf Hitler opened Dachau within two weeks of the time that he was pronounced Chancellor. When he started exterminating Jews, we should have have have sacrificed. That would have been an appropriate place to sacrifice American coin and blood to save millions of people. Pol Pot would have been the same thing in Cambodia and in
+[01:50:45] Craig Winn:  
+When it, when it, when we're dealing with rather than tens of thousands, when the number reaches hundreds of thousands or millions, for example, Adolf Hitler opened Dachau within two weeks of the time that he was pronounced Chancellor. When he started exterminating Jews, we should have have have sacrificed. That would have been an appropriate place to sacrifice American coin and blood to save millions of people. Pol Pot would have been the same thing in Cambodia and in
 
 [01:51:13] Craig Winn:  
 The Sudan. In the last 13 years, that is the most traditional, the most fundamental Islamic government in the world is in the Sudan. They've killed 2 million Christians in the last 13 years. Now, so there are examples of places to do that. But if you're going to do it in that scenario, two things have to be true. One is that since the world is full of these despots that kill their own citizens, you know there's million, many, many, many of them. It has to be to rise above the level that that now it's worth risking American lives. And second of all, you have to have the potential for a better outcome than you went in with. For example, we went into Somalia. Somalia, there were probably 400,000 Somalis that have died at the hands of the Islamic warlords there, but we had no chance of creating a better scenario. So the lives that we lost were lost in vain. The same thing is true.

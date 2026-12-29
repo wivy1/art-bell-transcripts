@@ -2769,13 +2769,25 @@ Did you? Didn't you used to have like a fast forward or like a
 Fast blast?
 
 [02:35:08] Caller 23:  
-Fast blast. Yeah, I haven't had that in a long time.
+Fast blast.
+
+[02:35:09] Art Bell:  
+Sure.
+
+[02:35:09] Caller 23:  
+Yeah, you haven't had that in a long time.
 
 [02:35:11] Art Bell:  
 You want to do it?
 
 [02:35:12] Caller 23:  
-Yeah. Yeah. Yeah. And another thing. You know when you got this line open for the witches?
+Yeah.
+
+[02:35:13] Art Bell:  
+Yeah?
+
+[02:35:14] Caller 23:  
+Yeah. And another thing. You know when you got this line open for the witches?
 
 [02:35:20] Art Bell:  
 Yes.
@@ -3009,7 +3021,13 @@ Is there any possibility that the weather deterioration that we're all feeling, 
 It's possible, but I'm really not sure. I mean, where exactly are you located right now?
 
 [02:40:29] Art Bell:  
-Well, as Rush says, that makes no difference as long as I'm here, right? Ah, yeah. Now that I've heard what you have to say, I don't think I want to tell you because probably tomorrow there'd be a tornado or something.
+Well, as Rush says, that makes no difference as long as I'm here, right? Ah, yeah. Now that I've heard what you have to say, I don't think I want to tell you because
+
+[02:40:38] Caller 24 (Jaden):  
+Hmm.
+
+[02:40:39] Art Bell:  
+probably tomorrow there'd be a tornado or something.
 
 [02:40:41] Caller 24 (Jaden):  
 No, no, I don't think I'd do that. I'm not that bad.

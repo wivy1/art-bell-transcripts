@@ -401,7 +401,13 @@ So then you agree in large, to large extent, with what Mr. Lear said, the severi
 I certainly do. The severity of the alien threat-he seems to address that issue quite clearly. I can't attest to that, but irrespective of however major or however minor it may be, I think it is now time for our government to square with the American people on that issue and all other issues, no matter where the chips may fall.
 
 [01:00:28] Art Bell:  
-And the chips might fall right squarely on, hey, we can't. Yes, it's happening, and there's nothing we can do to stop it. Absolutely. That's panic time. I'm telling you, that's panic time.
+And the chips might fall right squarely on, hey, we can't. Yes, it's happening, and there's nothing we can do to stop it. Now-
+
+[01:00:37] Peter Davenport:  
+Absolutely.
+
+[01:00:38] Art Bell:  
+That's panic time. I'm telling you, that's panic time.
 
 [01:00:42] Peter Davenport:  
 I'm not so certain of that, Art. I have a profound, profound confidence in the American people. In rough times, they have rallied extraordinarily capably.
@@ -674,7 +680,13 @@ So these things then already have been at least experimentally applied applicati
 Art, the gold rush is on nanotubes.
 
 [01:34:04] Art Bell:  
-Gold rush. Wow. So the new gold rush isn't like the diamond rush would be. Yeah. It. Let me get this straight. Carbon, when compressed, becomes what? Eventually, a diamond, right?
+Gold rush. Wow. So the new gold rush isn't like the-
+
+[01:34:07] Bart Kosko:  
+Maybe a diamond rush would be a better way to put it.
+
+[01:34:10] Art Bell:  
+Yeah. It- Let me get this straight. Carbon, when compressed, becomes what? Eventually, a diamond, right?
 
 [01:34:17] Bart Kosko:  
 If you have it in the form of a certain kind of tetrahedron, which is like a triangle, it'll be a diamond. You put it in the form of a soccer ball.
@@ -812,10 +824,10 @@ That's true.
 First order, I would say yes.
 
 [01:44:08] Art Bell:  
-That's true. All of that stuck, so why not? What would be the properties, if you know, professor? For example, of a screen, I understand a little bit about plasma and how LCDs work and all the rest of it. If you had a nano screen, what kind of properties would it exhibit compared to say what we have now? Potentially, would it be the
+That's true. All of that stuck, so why not? What would be the properties, if you know, professor? For example, of a screen, I understand a little bit about plasma and how LCDs work and all the rest of it. If you had a nano screen, what kind of properties would it exhibit compared to say what we have now? Potentially, would it be-
 
 [01:44:34] Bart Kosko:  
-Three big ones that are touted?
+The three big ones that are touted,
 
 [01:44:36] Art Bell:  
 Yes.

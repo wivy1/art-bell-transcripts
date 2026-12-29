@@ -119,7 +119,13 @@ Right, although a lot of people, it's hard to sway prophecy as it's going to be 
 It may be impossible.
 
 [00:28:47] Caller 3:  
-Yeah, as some people are trying to do by the point of the sword, it seems. But in reference to eleven eleven, I believe since Lucifer always wanted to be like God, then in the end, God's going to allow him to come first to play God to weed out certain people that may follow him.
+Yeah, as some people are trying to do by the point of the sword, it seems.
+
+[00:28:51] Art Bell:  
+Mm-hmm.
+
+[00:28:52] Caller 3:  
+But in reference to eleven eleven, I believe since Lucifer always wanted to be like God, then in the end, God's going to allow him to come first to play God to weed out certain people that may follow him.
 
 [00:29:06] Art Bell:  
 Yeah, so it is written, right?

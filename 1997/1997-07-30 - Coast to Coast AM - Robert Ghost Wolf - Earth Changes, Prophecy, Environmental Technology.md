@@ -1864,7 +1864,13 @@ I haven't read the Book of Mormon.
 Okay.
 
 [04:17:46] Robert Ghost Wolf:  
-I've read parts of it. Right. I've had people talk to me about it.
+I've read parts of it.
+
+[04:17:47] Caller 16:  
+Right.
+
+[04:17:47] Robert Ghost Wolf:  
+I've had people talk to me about it.
 
 [04:17:50] Caller 16:  
 Right.

@@ -2912,7 +2912,7 @@ He's a dear friend of mine, and I understand you talked about a lot of these thi
 We did, yes.
 
 [02:52:40] Hal Lindsey:  
-Especially the alien invasion.
+Especially the alien invasion and so-
 
 [02:52:44] Art Bell:  
 Sure, sure. I mean, it's gigantic news right now. In one way, I mean, it's pop culture. Maybe millions. On the other hand, millions and millions of Americans, maybe even over half of all Americans, have seen something that they regard as impossible in our skies.

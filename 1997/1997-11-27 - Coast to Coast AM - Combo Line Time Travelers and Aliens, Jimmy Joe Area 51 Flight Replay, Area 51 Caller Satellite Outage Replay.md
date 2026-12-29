@@ -3535,10 +3535,16 @@ Well, that's okay. Where are you?
 Jersey. So I'm about to get cut off over here.
 
 [02:33:40] Art Bell:  
-No. Oh, I see.
+No. Oh, I see. You mean-
 
 [02:33:41] Caller 29:  
-You mean? Oh, I see. They go to the morning show.
+WABC.
+
+[02:33:41] Art Bell:  
+Oh, I see.
+
+[02:33:42] Caller 29:  
+They go to the morning show.
 
 [02:33:43] Art Bell:  
 Yeah, that's right.
@@ -3871,7 +3877,19 @@ Yes, yes.
 Like they're trying to condition us.
 
 [02:43:14] Art Bell:  
-Yes, yes. If we see that face enough times, when we finally see it emerge from a ship, everybody will go. Of course. How's it going? Yeah.
+Yes, yes. If we see that face enough times, when we finally see it
+
+[02:43:17] Caller 31 (Mike):  
+Yeah, of course.
+
+[02:43:19] Art Bell:  
+emerge from a ship, everybody will go, of course!
+
+[02:43:21] Caller 31 (Mike):  
+Oh, hey, how's it, how's it going?
+
+[02:43:23] Art Bell:  
+Yeah.
 
 [02:43:24] Caller 31 (Mike):  
 That's all I had to observe.

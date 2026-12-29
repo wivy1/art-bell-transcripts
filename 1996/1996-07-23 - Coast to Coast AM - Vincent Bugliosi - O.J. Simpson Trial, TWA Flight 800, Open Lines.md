@@ -798,16 +798,16 @@ Are you referring to something specific here? Or just just Democrats in general?
 Just in general, because what they're saying is that we don't want to hurt the children. Every every political argument, it's about the children. And on Clinton's air on on the on the 800 airplane, you're going to start seeing seeing the president's plane using. They're going to be dropping flares on takeoff from now on.
 
 [01:34:23] Art Bell:  
-Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a '94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a '94 Lexus? No kitty cat, big or little, that I know about. I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our McGungus affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, 1-800-825-5033. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First-time caller line, you're on the air. Hi, how
+Man, all right, thank you. Well, if it gets to the point where they've got to start dropping chaff and flares when the president takes off in Air Force One. Well, then we've turned a corner in this country, a sharp corner. Hey, listen, I just got a very interesting call from James at KFAB, our monster of an affiliate in Omaha, and he played me a report, a most remarkable report, about something going on down in Florida. Police in South Florida are now, at this hour, hunting for and brace yourself, an animal that is killing pets and clawing cars. I'm serious, killing pets and clawing cars. Something out there put deep claw marks in a '94 Lexus. Deep scratches. They've recovered footprints, large claw footprints, and they've got hair samples, and they're presently testing them. And I thought I would let you know. And so I want to talk to somebody in South Florida. I want to get an update on this. What the hell's going on in South Florida? So would everybody on my East of the Rockies line please leave it alone for a minute? I want the people in South. I want to get an update on this. What could put deep claw marks in a '94 Lexus? No kitty cat, big or little, that I know about. I'm serious about this. Just cleared CBS story. I heard the actuality myself, so I'm telling you, I'm telling you, this really is going on. And I want to thank James at KFAB, our McGungus affiliate in Omaha, for calling this to my attention. So please, the East of our Rockies line, South Florida only, at 1-800-825-5033. South Florida only. With so many listeners out there, it's getting very hard to restrict lines, but I still am compelled to try. South Florida only, 1-800-825-5033. You might want to confirm for me that I've got the details of this story roughly correct. Yikes! First-time caller line, you're on the air. Hi.
 
-[01:37:08] Caller 6:  
-You doing,
+[01:37:09] Caller 6:  
+How you doing, Art Bell?
 
-[01:37:09] Art Bell:  
-Right, Bill? All right.
+[01:37:10] Art Bell:  
+All right.
 
-[01:37:10] Caller 6:  
-I have something else for you, thing. Well, I have a real feeling that this thing is going to get swept under the rug. Because I have this, I have a strange feeling. You know, everybody's screaming Israel, you know,
+[01:37:11] Caller 6:  
+I have something else for you to think about. I have a real feeling that this thing is going to get swept under the rug. Because I have this, I have a strange feeling. You know, everybody's screaming Israel, you know,
 
 [01:37:21] Art Bell:  
 Afghanistan, Iranian. Well, we know that the Afghans had a lot of stingers, sir. No, many, many, many unaccounted for. So many, the CIA offered to buy them back at about $250,000 apiece.
@@ -2624,13 +2624,25 @@ No, I was like, I'm sorry, I misunderstood you, sir. No,
 No, no, no. I'm saying that as a ninety-ninth degree Mason, comment on time travel is not possible. For me, I mean, you want to say something? That's fine.
 
 [02:54:21] Caller 29 (Sean):  
-Well, everything's been possible. There's no nothing you can rule out. Far as I mean, especially I mean, standing as your show, I mean, there's nothing
+Well, everything's been possible. There's no nothing you can rule out. Far as I mean, especially I mean, standing as your show, I mean, there's nothing you can actually rule out.
 
-[02:54:28] Art Bell:  
-You can actually rule out. I don't rule anything out, sir. But do I to answer your question? No, I don't. I'm still looking for anybody with a time machine.
+[02:54:30] Art Bell:  
+I don't rule anything out, sir. But do I- To answer your question, no, I don't. I'm still looking for anybody with a time machine. When we get, get one-
 
 [02:54:37] Caller 29 (Sean):  
-But you've actually never heard anything far as like. Just I mean, far as like what. me. Like what? Just, I mean, any kind of like. Have you heard of anybody actually making attempts at it? I mean,
+But you've actually never heard anything far as like. Just, I mean, far as-
+
+[02:54:42] Art Bell:  
+Like what?
+
+[02:54:45] Caller 29 (Sean):  
+Pardon me?
+
+[02:54:46] Art Bell:  
+Like what?
+
+[02:54:47] Caller 29 (Sean):  
+Just, I mean, any kind of like. Have you heard of anybody actually making attempts at it? I mean,
 
 [02:54:50] Art Bell:  
 All right, fine. You pulled it out of me. Yeah, sure. A friend of mine went back to 1956 about four weeks ago. How did you find out?
@@ -2681,10 +2693,10 @@ Ma'am, ma'am, stop before you go on. Can you deny that's a truth?
 I'm saying that the philosophy of survival of the fittest is part of is the problem, and that that isn't strength to fight and kill people so that you survive.
 
 [02:56:23] Art Bell:  
-Fight and kill people. It's strength to protect yourself, to be armed, to be prepared to protect yourself.
+Fight and kill people. It's strength to protect yourself, to be armed, to be prepared to protect yourself if you must.
 
 [02:56:28] Caller 30:  
-No, but it goes too far. It goes over to the other extreme, to the other side.
+No, but it goes too far to the- it goes over to the other extreme, to the other side.
 
 [02:56:32] Art Bell:  
 I think you're at the extreme. I'm in the middle. I I am I'm in favor of a good strong defense. A good strong defense prevents.
@@ -2804,10 +2816,10 @@ Oh, he's probably trying to get. He was probably very hungry and trying to get o
 Good deep scratches. That's a lot of power.
 
 [03:00:53] Caller 31:  
-I mean, a hungry animal would probably do just about anything to get its food. Not that I'm an environmentalist or anything, but there are a lot of people moving down in the Everglades area, and it's
+I mean, a hungry animal would probably do just about anything to get its food. Not that I'm an environmentalist or anything, but there are a lot of people moving down in the Everglades area, and-
 
 [03:01:07] Art Bell:  
-True.
+It's true.
 
 [03:01:07] Caller 31:  
 I wouldn't be surprised if it was one of those.

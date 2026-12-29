@@ -1142,7 +1142,7 @@ But this was not; it shouldn't have been happening. There was not enough light i
 We've got photographs, very doggone good photographs. I scanned them myself, folks, of the obelisk. I scanned the photographs that they sent, and I scanned a negative they sent as well. The obelisk is, I don't know how you describe this. It's-
 
 [01:40:38] Jonathan Reed:  
-A black, diamond-shaped, six-sided object.
+It's a black, diamond-shaped, six-sided object.
 
 [01:40:44] Art Bell:  
 Almost diamond-shaped. It's pseudo diamond-shaped.
@@ -2546,10 +2546,16 @@ We've got it.
 We have it.
 
 [03:23:58] Art Bell:  
-You got it.
+You've got it?
 
 [03:23:59] Daniel McEvoy:  
-We have absolutely. We have pictures of this device, and the- I was able through retired CIA connections and NSA connections to find out exactly what the device was, and to get a fact sheet on this particular device.
+We have the-
+
+[03:23:59] Jonathan Reed:  
+Absolutely.
+
+[03:24:00] Daniel McEvoy:  
+We have pictures of this device, and the- I was able through retired CIA connections and NSA connections to find out exactly what the device was, and to get a fact sheet on this particular device.
 
 [03:24:16] Art Bell:  
 Are we going to get some information on it?

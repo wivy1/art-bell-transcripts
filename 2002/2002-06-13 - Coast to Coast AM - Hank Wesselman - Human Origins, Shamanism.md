@@ -1226,7 +1226,13 @@ Yeah. When you're praying to God in heaven, you're also praying to Obatalá, the
 Yes.
 
 [01:10:25] Hank Wesselman:  
-Well, he's syncretized with Omolu, Omolu, the god of smallpox and contagious diseases. Yeah, and so this was a very interesting place to find myself. Now, at that time, I didn't know anything about this.
+Well, he's syncretized with Omolu, Omolu, the god of smallpox and contagious diseases.
+
+[01:10:32] Art Bell:  
+Wow!
+
+[01:10:33] Hank Wesselman:  
+Yeah, and so this was a very interesting place to find myself. Now, at that time, I didn't know anything about this.
 
 [01:10:42] Art Bell:  
 How did this happen? I mean, is it that you know, rice Christians came in and inculcated at some past time, or did the best they could to inculcate what they could into these Nigerians? And but it didn't quite take, and somehow they made the conversions, which turned into the religion. Is that what happened?
@@ -1478,7 +1484,13 @@ By the way, a lot of people in the audience, and I'm sorry to interrupt you, wil
 Berkeley,
 
 [01:27:52] Art Bell:  
-Berkeley, huh? Well, no wonder he was floating up out of the tents. So you want to dismiss that?
+Berkeley, huh? Well, no wonder he was floating up out of the tents.
+
+[01:27:56] Hank Wesselman:  
+Right.
+
+[01:27:57] Art Bell:  
+So you want to dismiss that?
 
 [01:27:59] Hank Wesselman:  
 Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in a lab, the lab of human evolutionary studies.
@@ -1543,7 +1555,13 @@ It was. I was falling asleep, and this vibrational feeling comes into my body, v
 I certainly do.
 
 [01:29:54] Hank Wesselman:  
-Well, my body became completely paralyzed as this feeling rushed into me, and unlike the swing, it didn't stop. It's like somebody was turning up a rheostat, and it could have been quite disturbing if it hadn't been so exquisitely pleasurable.
+Well, my body became completely paralyzed as this feeling rushed into me,
+
+[01:30:00] Art Bell:  
+That's right.
+
+[01:30:00] Hank Wesselman:  
+and unlike the swing, it didn't stop. It's like somebody was turning up a rheostat, and it could have been quite disturbing if it hadn't been so exquisitely pleasurable.
 
 [01:30:10] Art Bell:  
 So you let it go.
@@ -2002,7 +2020,13 @@ Yes, it is. W y r r d. Weird. Wow. Celtic word. That's the great web that connec
 Is this also what scientists are now beginning to call This non-locality-I hear a lot of talk about non-locality, the concept that everything is connected to everything, and that people like remote viewers and others extract information from what they call the non-locality. It's just words for connected everything, consciousness connected.
 
 [02:04:05] Hank Wesselman:  
-Well, it's a very interesting question. I suspect that you know changes, recent changes to quantum theory, current discoveries in neurobiology, reveal something very interesting about the human brain, and it hinges on this question: the human brain seems to organize information holographically, and it functions very much like a massively parallel quantum computer, with the microtubules in the neurons of the brain most likely being the quantum hologram receptors. Now, it has been suggested that the quantum hologram, and that's what we're talking about in terms of the grid. The grid is really a kind of quantum hologram. It's the wave portion of the wave-particle duality for macro-scale objects. Are you guys still with me?
+Well, it's a very interesting question. I suspect that you know changes, recent changes to quantum theory,
+
+[02:04:12] Art Bell:  
+Yes.
+
+[02:04:13] Hank Wesselman:  
+current discoveries in neurobiology, reveal something very interesting about the human brain, and it hinges on this question: the human brain seems to organize information holographically, and it functions very much like a massively parallel quantum computer, with the microtubules in the neurons of the brain most likely being the quantum hologram receptors. Now, it has been suggested that the quantum hologram, and that's what we're talking about in terms of the grid. The grid is really a kind of quantum hologram. It's the wave portion of the wave-particle duality for macro-scale objects. Are you guys still with me?
 
 [02:04:48] Art Bell:  
 I think so.

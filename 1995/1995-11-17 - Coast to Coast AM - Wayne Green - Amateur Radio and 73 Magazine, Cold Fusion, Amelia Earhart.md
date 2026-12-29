@@ -626,7 +626,13 @@ So I took a lot of the load off by doing that, and we would sit up all night lon
 An asset to your whole nation, sure.
 
 [00:40:35] Wayne Green:  
-Exactly. So he said, "Well, yeah, that's a pretty good idea." And he rounded up the government, and they had me address the whole government of Jordan. Wow! Sitting around a big table,
+Exactly. So he said, "Well, yeah, that's a pretty good idea." And he rounded up the government, and they had me address the whole government of Jordan.
+
+[00:40:46] Art Bell:  
+Wow!
+
+[00:40:47] Wayne Green:  
+Sitting around a big table,
 
 [00:40:48] Art Bell:  
 Wayne.
@@ -1363,7 +1369,13 @@ I just haven't had room to print them yet.
 Oh, okay.
 
 [01:25:52] Wayne Green:  
-I'm 32 pages ahead, and I only run four pages a month. I have a book on solutions, proposed solutions to all of our major social problems, called "Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's $7.50 for sixty-page book.
+I'm 32 pages ahead, and I only run four pages a month.
+
+[01:25:56] Art Bell:  
+Mm-hmm.
+
+[01:25:57] Wayne Green:  
+I have a book on solutions, proposed solutions to all of our major social problems, called "Declare War," and that's $13 postpaid. And I have Wayne Green's or Uncle Wayne's adventures in world submarine adventures in World War II. The inside story of what it's like to be on a submarine on five war patrols, and almost get killed a few times. And that's $7.50 for sixty-page book.
 
 [01:26:29] Art Bell:  
 Okay.

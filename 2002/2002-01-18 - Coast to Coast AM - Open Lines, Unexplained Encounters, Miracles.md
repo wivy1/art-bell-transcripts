@@ -76,10 +76,22 @@ Good morning, sir.
 This is Marcus from Kansas City area.
 
 [00:30:34] Art Bell:  
-KCMO country. Yes, sir. Yes.
+KCMO country.
+
+[00:30:35] Caller 2 (Marcus):  
+Yes, sir.
+
+[00:30:36] Art Bell:  
+Yes.
 
 [00:30:37] Caller 2 (Marcus):  
-First, I must say congratulations on about Rush and-
+First, I must say congratulations.
+
+[00:30:39] Art Bell:  
+On what?
+
+[00:30:40] Caller 2 (Marcus):  
+About Rush and-
 
 [00:30:41] Art Bell:  
 Well, you know, look, he got the cochlear implant. On the one hand, it's a technical miracle, but there's something way beyond going on here. Way, way, way beyond. It's unbelievable.
@@ -97,13 +109,19 @@ And it makes me think the question of a miracle. That's the only thing I'd be sa
 Stogie.
 
 [00:31:19] Caller 2 (Marcus):  
-Stogie.
+Stogie, sit up.
 
 [00:31:20] Art Bell:  
 You call your dog Stogie?
 
 [00:31:21] Caller 2 (Marcus):  
-Yes, sir. Okay. She looks like smoke. I didn't want to call her Smoke.
+Yes, sir.
+
+[00:31:22] Art Bell:  
+Okay.
+
+[00:31:22] Caller 2 (Marcus):  
+Looks like smoke. I didn't want to call her Smoke.
 
 [00:31:24] Art Bell:  
 And what can Stogie do?
@@ -1663,7 +1681,13 @@ Savannah, yes, sir.
 Yeah. First miracle is that thank God you're in Savannah now.
 
 [01:58:14] Art Bell:  
-I think we added Savannah like earlier, beginning of the week or something. Yeah. Very, very.
+I think we added Savannah like earlier, beginning of the week or something.
+
+[01:58:16] Caller 30:  
+Just recently.
+
+[01:58:18] Art Bell:  
+Yeah. Very, very.
 
 [01:58:20] Caller 30:  
 Yeah. How did you hear us? We're in the Midwest and listen to you every night. And
@@ -1687,7 +1711,13 @@ Your pardon me. Your cat asks for dinner.
 Exactly. We-
 
 [01:58:56] Art Bell:  
-How does it do that? Well, I mean, what does it say?
+How does it do that?
+
+[01:58:59] Caller 30:  
+Well-
+
+[01:58:59] Art Bell:  
+I mean, what does it say?
 
 [01:59:01] Caller 30:  
 Early on, we knew that cats respond to a higher pitch of voice.

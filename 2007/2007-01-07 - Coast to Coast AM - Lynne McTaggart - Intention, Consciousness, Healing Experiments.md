@@ -496,7 +496,13 @@ All right. Let's say I don't believe it. Convince me. What do you know that conv
 The science of it. I started looking at the very frontier of science after I published The Field. I felt I really needed to look into the whole idea of intention, and people were bandying it about so much that I thought, okay, well, let's find out what intention is. So I thought, well, I again, being of a kind of a show me personality, I really need to have science to convince me. I started looking at all the frontier science to see, okay, what evidence is there that consciousness affects matter out there? And I started looking at just what what you know what was what were the latest quantum physicists' view of physical reality, and there were two things that really convinced me. One is that big reality, the stuff that we see, the sticks and stones reality of our world, is not set, is not final. They found in latest studies that even things like molecules are in a state of becoming. They're in a state of what physicists called superposition. In other words, they haven't collapsed into any one single state yet. There was that, and there's also the idea that living things are transmitters and receivers of information. I believe that we receive light all the time, so there's a little information transfer going on all the time between living things. So there's, I found what I thought was a perfect mechanism for intention, and then there's also studies showing that when someone sends a thought out there, it's received in all aspects of the receiver's body, that it affects their heart, their brain, their skin conductance, all sorts of things.
 
 [00:46:13] Art Bell:  
-Okay, I guess what I'm asking for is you traveled extensively. I mean, you were in Russia, you were all over the place. I take it that you examined. There are people who claim they can heal. They claim they can heal either person in person or even remotely can heal with intention. Now, what have you actually seen done?
+Okay, I guess what I'm asking for is you traveled extensively. I mean, you were in Russia, you were all over the place. I take it that you examined. There are people who claim they can heal.
+
+[00:46:29] Lynne McTaggart:  
+Yes.
+
+[00:46:30] Art Bell:  
+They claim they can heal either person in person or even remotely can heal with intention. Now, what have you actually seen done?
 
 [00:46:40] Lynne McTaggart:  
 Okay, I've seen studies, and first of all, I've been I've seen intention masters, and I've talked to intention masters, and I've seen what they could do. I've seen evidence of chi masters, you know, qigong masters being able to throw people across a room with their thoughts. I've seen a video of that. I've seen evidence where people. I've seen very, very good evidence that people on one part of America could send their thoughts to heal people on another part of America, and then that worked. I've seen evidence that people could calm down other people with their thoughts.
@@ -892,7 +898,13 @@ Well, as I say, that's the point of my our study with the intention experiment i
 Okay.
 
 [01:46:41] Lynne McTaggart:  
-And we stressed all four of them. You know, we made the woman drink three cups of coffee. We put a pin through the jade plant, and we poured some vinegar into the algae medium so that they would all be stressed. And the reason we did that is we, when you're stressed, you send out more of these little light. You know, when I said that everything sends out light, they're called in science biophoton emissions. And when things are stressed, they send out too much light. And so our intention was to actually lower this light slightly. And to the amazement of the physicists who were doing this, we had an effect on all four targets. So the question is now: Okay, so what if there were 15 of us? Are we going to have a bigger effect if we've got 100,000 of us? You know, this is what we're going to test out. There seems to be some very, very, you know, interesting evidence. You probably have talked about that transcendental meditations; those all those studies on your show, where you know, when you meditate, a certain percentage of meditators in any city meditate, the crime rate seems to go down. But that's people without sending a real intention. You know, they're just meditating. So what happens if we actually send the intention? That's what we want to find out.
+And we stressed all four of them. You know, we made the woman drink three cups of coffee. We put a pin through the jade plant, and we poured some vinegar into the algae medium so that they would all be stressed. And the reason we did that is we, when you're stressed, you send out more of these little light. You know, when I said that everything sends out light, they're called in science biophoton emissions. And when things are stressed, they send out too much light. And so our intention was to actually lower this light slightly. And to the amazement of the physicists who were doing this, we had an effect on all four targets. So the question is now: Okay, so what if there were 15 of us? Are we going to have a bigger effect if we've got 100,000 of us? You know, this is what we're going to test out. There seems to be some very, very, you know, interesting evidence. You probably have talked about that transcendental meditations; those all those studies on your show, where you know, when you meditate, a certain percentage of meditators in any city meditate, the crime rate seems to go down.
+
+[01:47:51] Art Bell:  
+Right.
+
+[01:47:52] Lynne McTaggart:  
+But that's people without sending a real intention. You know, they're just meditating. So what happens if we actually send the intention? That's what we want to find out.
 
 [01:48:01] Art Bell:  
 You said you were going to create a little world. What? What actually is it?

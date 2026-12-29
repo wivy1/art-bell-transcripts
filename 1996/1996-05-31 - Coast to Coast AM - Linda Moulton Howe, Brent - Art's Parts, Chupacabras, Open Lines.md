@@ -1247,7 +1247,13 @@ All right.
 And this volume is about high strangeness in several categories, and I'm going to hope that the wait is worth it. It's some of the most intriguing material that I've ever come across in my investigative career, and I'm trying to do it justice in this book. And sometimes this is the most difficult when you have the highest strangeness material and you want to present it at least as credibly as possible to an audience.
 
 [01:48:48] Art Bell:  
-Of course, of course. No, I understand, and so I understand the wait. East of the Rockies, you're on the air with Linda Moulton Howe. Hello. Hello there. Hello. Yes, sir. Where are you?
+Of course, of course. No, I understand, and so I understand the wait. East of the Rockies, you're on the air with Linda Moulton Howe. Hello. Hello there.
+
+[01:48:56] Caller 13:  
+Hello.
+
+[01:48:57] Art Bell:  
+Yes, sir. Where are you?
 
 [01:48:58] Caller 13:  
 In Rochester.
@@ -1442,7 +1448,25 @@ All right. Again, your fax number. It's an important one. Is area code 215-491-9
 Right.
 
 [02:02:17] Art Bell:  
-Correct. All right, Linda. I presume this story will continue to unfold, both of the intriguing parts I now have, and of the parts, parts, parts, and of the chupacabra, which is a fascinating story. And I want to thank you for staying up late. Yes. It is just that this whole thing has kind of come to the point where we had to get some of this information out, and I feel safer with it in the public domain.
+Correct. All right, Linda. I presume this story will continue to unfold, both of the intriguing parts I now have, and of -
+
+[02:02:26] Linda Moulton Howe:  
+Art's parts.
+
+[02:02:27] Art Bell:  
+The Art's parts, and of the, of the chupacabra, which is a fascinating story. And I, I want to thank you for staying up late.
+
+[02:02:35] Linda Moulton Howe:  
+Yes.
+
+[02:02:35] Art Bell:  
+It is just that this whole thing has kind of come to the point where we had to get some of this -
+
+[02:02:40] Linda Moulton Howe:  
+Right.
+
+[02:02:40] Art Bell:  
+Information out, and I feel safer with it in, in the public domain.
 
 [02:02:44] Linda Moulton Howe:  
 Yes, I think so. As long as we're careful and we are limiting what we communicate to just what we have found so far, and hopefully in another month or so.

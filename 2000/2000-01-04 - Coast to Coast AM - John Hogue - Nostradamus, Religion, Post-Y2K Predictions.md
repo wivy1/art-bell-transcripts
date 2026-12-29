@@ -1713,7 +1713,13 @@ And
 You better get back here before it's all filled up.
 
 [02:35:19] Caller 8 (Dave):  
-Yeah, I understand. I wouldn't even know the place right now. This is Dave calling from Austin, Texas.
+Yeah, I understand. I wouldn't even know the place right now.
+
+[02:35:23] Art Bell:  
+That's right.
+
+[02:35:23] Caller 8 (Dave):  
+This is Dave calling from Austin, Texas.
 
 [02:35:25] Art Bell:  
 Yes, sir.

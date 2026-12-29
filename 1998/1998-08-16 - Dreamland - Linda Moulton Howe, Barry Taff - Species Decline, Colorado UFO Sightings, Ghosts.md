@@ -866,7 +866,13 @@ That to me is a lot more life-threatening than this type of investigation is. So
 You call it fringe reality
 
 [01:36:54] Barry Taff:  
-Because it's not part of most people's daily life. So it is a fringe reality for most people because they read about it, they hear about it, they see a special documentary, they see a movie, they listen to your show, they read books, but it doesn't. They don't necessarily have direct encounters with this as regularly as perhaps I or people I work with.
+Because it's not part of most people's daily life.
+
+[01:36:58] Art Bell:  
+Exactly.
+
+[01:36:58] Barry Taff:  
+So it is a fringe reality for most people because they read about it, they hear about it, they see a special documentary, they see a movie, they listen to your show, they read books, but it doesn't. They don't necessarily have direct encounters with this as regularly as perhaps I or people I work with.
 
 [01:37:15] Art Bell:  
 All right, here's a zinger for you, and then we're going to go to the phones. Do you think that there is more of this manifesting now today in 1998 than there was in 1980 or '70 or '60, or less?

@@ -2275,13 +2275,19 @@ Yeah, sure is.
 That's what it says.
 
 [02:27:39] Art Bell:  
-That's the message. Take it or leave it. Yeah, take it or leave it. That's right. All right. West of the Rockies, you're on the air with Stewart Best and Art Bell. Good morning.
+That's the message. Take it or leave it.
+
+[02:27:41] Stewart Best:  
+Yeah, take it or leave it.
+
+[02:27:42] Art Bell:  
+That's right. All right. West of the Rockies, you're on the air with Stewart Best and Art Bell. Good morning.
 
 [02:27:47] Caller 6 (Tim):  
-Hi. All right. How you doing?
+Hi, Art. How you doing?
 
 [02:27:48] Art Bell:  
-I'm well. I'm fine.
+Um, well, I'm fine.
 
 [02:27:49] Caller 6 (Tim):  
 Good. Hey, this is Tim from Phoenix.

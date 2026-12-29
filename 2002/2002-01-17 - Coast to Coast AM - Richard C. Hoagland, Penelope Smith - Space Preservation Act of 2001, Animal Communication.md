@@ -294,7 +294,13 @@ By the way, I want to complain bitterly about the weather. It's going to go down
 Oh, that's who he is. Yes, yes. Now I know.
 
 [00:20:10] Art Bell:  
-There you are. Yes. Yes, Richard, what do you think chemtrails are?
+There you are.
+
+[00:20:11] Richard C. Hoagland:  
+Yes.
+
+[00:20:12] Art Bell:  
+Yes, Richard, what do you think chemtrails are?
 
 [00:20:16] Richard C. Hoagland:  
 I think it's a global climate modification program.
@@ -1842,7 +1848,13 @@ I will try it.
 Insects are amazing, and they're very attentive. Spiders, insects are very, very attentive, and can make extraordinary companions on the earth.
 
 [02:24:40] Art Bell:  
-All right, you're on the air with Penelope. Hi there. Hello. Hi. Yes, sir. Hi.
+All right, you're on the air with Penelope. Hi there. Hello.
+
+[02:24:45] Caller 5:  
+Hi.
+
+[02:24:45] Art Bell:  
+Yes, sir. Hi.
 
 [02:24:46] Caller 5:  
 Hi, Art. I wanted to ask you a question, ma'am. I got a few cats myself, and I'm in Stockbridge, Georgia, by the way. But I wanted to ask you: Are cats naturally destructive? And I'll tell you the reason why is because I've got some, and it seems like a couple of them really like to spray or did before I got them neutered. And it would seem like no matter what I brought home, it could be a videotape, it could be a new TV set, a vacuum cleaner, whatever. They just picked everything that I had, and I had to put it up so they would not spray on it. What is the chances of once they are neutered to not having them continue to do that?

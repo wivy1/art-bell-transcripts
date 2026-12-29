@@ -88,7 +88,13 @@ Yes.
 [00:04:07] Richard C. Hoagland:  
 Anyway, Maxwell, it turned out, had developed the first unified field theory of the world, of the universe, and it was a multi-dimensional unified field theory because he claimed, and his mathematics seems to prove, in the way that science can only prove something, which is to make predictions and see if they come true.
 
-His equations basically said that the forces behind electromagnetism, you know things like moving current in a wire, generators, radio waves, whatever, that these in fact have their start, their beginning, their origin in dimensions that are unseen to three-dimensional reality, geometric dimensions, which are unavailable to human senses until we die. Because part of what is not known about Maxwell is that he was also a metaphysician. Maxwell wrote poetry, and we've got some. And some night I will read to you on the air some of Maxwell. This physicist, this this so-called sterile Victorian physicist, some of his poetry - it sounds like some of the most wondrous New Age-inspired intuitions about what happens when we go somewhere after we leave this mortal coil. Ever wonder where the term "mortal coil" came from?
+His equations basically said that the forces behind electromagnetism, you know things like moving current in a wire, generators, radio waves, whatever, that these in fact have their start, their beginning, their origin in dimensions that are unseen to three-dimensional reality, geometric dimensions, which are unavailable to human senses until we die. Because part of what is not known about Maxwell is that he was also a metaphysician. Maxwell wrote poetry, and we've got some. And some night I will read to you on the air some of Maxwell. This physicist, this this so-called sterile Victorian physicist, some of his poetry - it sounds like some of the most wondrous New Age-inspired intuitions about what happens when we go somewhere after we leave this mortal coil.
+
+[00:05:30] Art Bell:  
+Mm-hmm.
+
+[00:05:31] Richard C. Hoagland:  
+Ever wonder where the term "mortal coil" came from?
 
 [00:05:35] Art Bell:  
 Not until now.
@@ -115,10 +121,22 @@ You know, up, down, left, right, back, and forth - and there are, are there not,
 More efficiently.
 
 [00:06:18] Art Bell:  
-More efficiently-and these points occur at a certain place on Earth, which is well,
+More efficiently-
+
+[00:06:19] Richard C. Hoagland:  
+Yeah.
+
+[00:06:19] Art Bell:  
+And these points occur at a certain place on Earth, which is about-
 
 [00:06:23] Richard C. Hoagland:  
-They occur on any planet or around any planet because it turns out that you can take the physics of the world we know, electromagnetism, gravity, nuclear forces, and all that, and put them into these original Maxwell equations and mix them liberally with a few other mathematicians like Coxeter and others, that Bucky Fuller turns out to have been a big fan of, which you'll find in the references to *Monuments of Mars*. And if you stir properly and look at them with the right kind of glasses, you wind up with a set of predictions that say that certain bizarre events that are inexplicable by current physics are very neatly and adequately explained and predicted by a hyperdimensional, multidimensional, Maxwellian classical physical view of the world. When I say the world, I mean reality, which is from here to Alpha Centauri, here to Andromeda, here to the farthest galaxy we know.
+Well, they occur on any planet or around any planet
+
+[00:06:25] Art Bell:  
+Yes.
+
+[00:06:26] Richard C. Hoagland:  
+because it turns out that you can take the physics of the world we know, electromagnetism, gravity, nuclear forces, and all that, and put them into these original Maxwell equations and mix them liberally with a few other mathematicians like Coxeter and others, that Bucky Fuller turns out to have been a big fan of, which you'll find in the references to *Monuments of Mars*. And if you stir properly and look at them with the right kind of glasses, you wind up with a set of predictions that say that certain bizarre events that are inexplicable by current physics are very neatly and adequately explained and predicted by a hyperdimensional, multidimensional, Maxwellian classical physical view of the world. When I say the world, I mean reality, which is from here to Alpha Centauri, here to Andromeda, here to the farthest galaxy we know.
 
 [00:07:21] Art Bell:  
 All right, that will bring us then, because of time, to the satellite.
@@ -254,7 +272,13 @@ All right. It's in orbit 185 miles around the Earth, slightly inclined to the eq
 Okay.
 
 [00:13:21] Richard C. Hoagland:  
-It deploys out of the 65-foot-long payload bay a Tinkertoy tower that rises up 15 or 20 feet. Up through that tower, like a fishing line, is spooled on a five-foot, you know, connected to a five-foot sphere, looking like a huge beach ball painted white. The tethered satellite, the half-ton tethered satellite, and it's slowly played out. You know, the fishing line is unreeled. The tether itself is this one-tenth of an inch copper wire, coated with various layers of plastic, Kevlar and nylon and Mylar and whatever.
+It deploys out of the 65-foot-long payload bay a Tinkertoy tower that rises up 15 or 20 feet.
+
+[00:13:29] Art Bell:  
+Mm-hmm.
+
+[00:13:30] Richard C. Hoagland:  
+Up through that tower, like a fishing line, is spooled on a five-foot, you know, connected to a five-foot sphere, looking like a huge beach ball painted white. The tethered satellite, the half-ton tethered satellite, and it's slowly played out. You know, the fishing line is unreeled. The tether itself is this one-tenth of an inch copper wire, coated with various layers of plastic, Kevlar and nylon and Mylar and whatever.
 
 [00:13:58] Art Bell:  
 How strong was it, actually?
@@ -431,7 +455,13 @@ Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. 
 It absolutely is. I'm Art Bell. Good evening, everybody. A lot going on. A lot going on. We are now on RealAudio, thanks to our newest affiliate, WPSL in Port St. Lucie, Florida. And if you want to, they've got an internet address, but it's kind of long. And I'm going to tell you a nice, quick, simple way to get to the RealAudio that now carries this program on the internet. Simply go to my web page. That's `www.artbell.com`. It will give you a link to WPSL. When you get there, you can download the software for free, and then you can listen to the show anywhere in the world on the internet. So thank you, Greg Wyatt, Mark Gibbs, all the people at WPSL making all of this possible, and welcome, by the way, to the network. They're in Port St. Lucie, Florida, 1590 on the dial, and worldwide on the internet, along with this program. My guest is Richard C. Hoagland, Angstrom Science Award winner, was science advisor Walter Cronkite, did some work for NASA. He's a guy who knows about the satellite now lost in space, sort of a victim, he believes, of hyperdimensional physics. In other words, he's telling us what really happened. All right. As a way of continuing now: “Art, something nobody has yet mentioned is, as of 11:25 Hawaii time” - that's where this is coming from - “February 28, the speed of the satellite increased 81 feet per second right before the satellite broke free. Why would it suddenly do that if it were being fed out or reeled in to keep tension? Normally, at the NASA page for current shuttle flights, they have detailed photos and video feeds of operations, but only three stills are shown regarding the tether project, and only one has a view of the satellite after it broke free.” Richard?
 
 [00:23:26] Richard C. Hoagland:  
-Mm-hmm. Well, let me leap to the kind of interesting thing that Bruce DePalma sent me tonight. I had Bruce working for the last two or three days on some alternative-how should I say-explanations for what the experiment was really designed to do. Not even, you know, in terms of what happened to it, but what it really was designed to do. You know, once the space agency or any government agency lies to you, and you can prove they've lied to you over and over again, as we now know, through the Mars data, the Moon data, and all that, you get so you begin to wonder about everything.
+Mm-hmm. Well, let me leap to the kind of interesting thing that Bruce DePalma sent me tonight. I had Bruce working for the last two or three days on some alternative-how should I say-explanations for what the experiment was really designed to do.
+
+[00:23:45] Art Bell:  
+Uh-huh.
+
+[00:23:46] Richard C. Hoagland:  
+Not even, you know, in terms of what happened to it, but what it really was designed to do. You know, once the space agency or any government agency lies to you, and you can prove they've lied to you over and over again, as we now know, through the Mars data, the Moon data, and all that, you get so you begin to wonder about everything.
 
 [00:24:07] Art Bell:  
 Of course,

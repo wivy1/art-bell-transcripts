@@ -563,10 +563,10 @@ Yeah, I think the best question is the one asked a little while ago: What has no
 Yeah, it's strange. Those crafts emit light too, as well. If you've seen it, the light is probably a byproduct of the craft because what they're doing is they're surrounding themselves in a light field, and these vehicles actually have been seen penetrating solid matter. I talked to one of your CI individuals I was on last time, and he got real scared when I brought that up. And you said, is that possible?
 
 [01:35:37] Art Bell:  
-You said penetrate craft penetrating solid matter, like going into mountains, that sort of thing. Right.
+You said penetrate craft penetrating solid matter, like going into mountains, that sort of thing?
 
 [01:35:43] Caller 2 (Hollywood Bob):  
-The craft that was trying to take the one in Roswell, it was halfway embedded in some rock in the ground. And you remember the Philadelphia experiment? People were embedded in metal.
+Right. The craft that was trying to take the one in Roswell, it was halfway embedded in some rock in the ground. And you remember the Philadelphia experiment? People were embedded in metal.
 
 [01:35:52] Art Bell:  
 That's right. That's right. That's exactly right.
@@ -758,7 +758,13 @@ Thank you.
 That's a result of eight MRIs. I'm not sure if Bloomington was where the buffalo roamed in the old days. Might have been the really old days, and so it might have been a hallucination, right? Or it could have been. You've got to imagine the possibility that it could have been a bit of a time slip as well. West of the Rockies, You're on the air. Hello.
 
 [01:42:07] Caller 4 (Wendy):  
-Hi. Hi. Hi. This is Wendy on Vashon Island.
+Hi.
+
+[01:42:08] Art Bell:  
+Hi.
+
+[01:42:08] Caller 4 (Wendy):  
+Hi. This is Wendy on Vashon Island.
 
 [01:42:12] Art Bell:  
 Where is that, Wendy?
@@ -1751,7 +1757,13 @@ ABC's Jim Slade. President Bush visits Mexico Friday. His welcome will include a
 Back into the night we go. Open lines in all kinds of categories. For example, MRI effects, large electromagnetic fields, strange encounters of the time kind, close encounters of the fourth kind, abduction. Already heard a pretty chilling one of those, and dimensional effects on people. People who have seen dimensional portals open, that sort of thing, and of course, as always, Area 51 employees past, present, or maybe even future. Listen, I'm not kidding about this UFO photograph. You're going to want to go to my website right away. This is a brand new photograph, never seen before, to the best of my knowledge, and a very good one. If you think you can pick it apart, why you go right ahead. But I don't think you can. I think this is well, it's a very good one. And if you have a good one, I implore you to submit it to me, and we will add it to the ever-growing collection. You can reach me by email. You can send a photograph to Art Bell. That's me, A-R-T-B-E-L-L at `mindspring.com`. `artbell@mindspring.com`. East of the Rockies, you're on the air. Hi.
 
 [02:51:46] Caller 11 (Tom):  
-Hello. Hello. This is Tom from Connecticut.
+Hello.
+
+[02:51:47] Art Bell:  
+Hello.
+
+[02:51:48] Caller 11 (Tom):  
+This is Tom from Connecticut.
 
 [02:51:50] Art Bell:  
 Well, hello, Tom. How's Connecticut?

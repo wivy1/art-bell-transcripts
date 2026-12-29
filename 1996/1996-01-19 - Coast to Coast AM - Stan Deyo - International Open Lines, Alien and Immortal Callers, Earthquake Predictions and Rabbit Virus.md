@@ -2255,7 +2255,13 @@ Zeta Reticuli. Why possibly from that? I mean, why are you not sure?
 I just have a really strong feeling that I'm one of them.
 
 [02:14:58] Art Bell:  
-Oh. Yeah. So, you just sort of you have sort of a feeling that you're an alien. You're not sure.
+Oh.
+
+[02:14:59] Caller 17:  
+Yeah.
+
+[02:15:00] Art Bell:  
+So, you just sort of you have sort of a feeling that you're an alien. You're not sure.
 
 [02:15:08] Caller 17:  
 No, I'm not sure, really. No.

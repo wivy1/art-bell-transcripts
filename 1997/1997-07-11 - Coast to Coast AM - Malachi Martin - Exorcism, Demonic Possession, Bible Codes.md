@@ -1367,7 +1367,19 @@ I wanted to relate two experiences to you and sort of like your thoughts on it.
 Yeah.
 
 [01:47:54] Caller 5 (Stephen):  
-One was a number of years ago. I was involved in, I was experimenting a little bit with shamanism, and I had a rather negative experience. I tried to induce a shamanic trance, and shortly thereafter, a large blue and red bird with a very long beak appeared before me, about three feet away, and its beak started pulling. Like the best way I can describe it is a stream of energy from my chest. At which point, I invoke the name of the Lord Jesus Christ, and the bird disappeared. And my question on that would be if what your thoughts on shamanism were generally, and if it is purported to be a positive endeavor by those who practice it, why I ended up having this negative confrontation. That's one story that I'd like you to comment on. The other is that my father passed away about four years ago, in a very painful circumstances after long, protracted illness.
+One was a number of years ago. I was involved in, I was experimenting a little bit with shamanism, and I had a rather negative experience. I tried to induce a shamanic trance, and shortly thereafter, a large blue and red bird with a very long beak appeared before me, about three feet away, and its beak started pulling. Like the best way I can describe it is a stream of energy from my chest. At which point, I invoke the name of the Lord Jesus Christ.
+
+[01:48:34] Malachi Martin:  
+And?
+
+[01:48:35] Caller 5 (Stephen):  
+And the bird disappeared.
+
+[01:48:37] Malachi Martin:  
+Okay.
+
+[01:48:38] Caller 5 (Stephen):  
+And my question on that would be if what your thoughts on shamanism were generally, and if it is purported to be a positive endeavor by those who practice it, why I ended up having this negative confrontation. That's one story that I'd like you to comment on. The other is that my father passed away about four years ago, in a very painful circumstances after long, protracted illness.
 
 [01:49:06] Malachi Martin:  
 Yeah.
@@ -1733,7 +1745,13 @@ Yes, if he can answer that.
 How does he? How does he find out, Father?
 
 [02:03:46] Malachi Martin:  
-Ah, he must pray, and him. You see, there's the this, but it can be generational. In the sense that it can come from factors which he inherits. With his flesh and bones, because accompanying that there's a an ancestral influence. And that's something which I can't at this distance I can't perform. You know.
+Ah, he must pray, and him. You see, there's the this, but it can be generational. In the sense that it can come from factors which he inherits. With his flesh and bones,
+
+[02:04:11] Art Bell:  
+Wow.
+
+[02:04:11] Malachi Martin:  
+because accompanying that there's a an ancestral influence. And that's something which I can't at this distance I can't perform. You know.
 
 [02:04:23] Caller 8 (Lance):  
 Okay, just make something clear. I don't dream of ripping people's throats out or anything.

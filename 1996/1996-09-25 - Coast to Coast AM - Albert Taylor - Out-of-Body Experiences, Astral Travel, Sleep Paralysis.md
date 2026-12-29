@@ -1030,7 +1030,19 @@ Yeah, yeah, coming out of the closet. But is it possible that something else, so
 Well, I would say yes. I would say that we, as a race of humans, are becoming more spiritual. We are waking up to the reality of what we really are and what the capabilities of the soul is. And there, they say, new age. Yes, it is a new age. It's almost like a tidal wave, and we all are becoming more evolved, and we're all having more and more of these type of experiences-not just out-of-body experiences, but clairvoyance, clairaudience, and spirit encounters, psychic healing, where you're able to heal the body. Deepak Chopra wrote about that. So we're all kind of evolving together, and now these things are starting to manifest more and more often.
 
 [01:21:27] Art Bell:  
-Have you done any? You know, your background is in science, so have you? Scientists like to prove things; they like repeatability.
+Have you done any? You know, your background is in science,
+
+[01:21:31] Albert Taylor:  
+Mm-hmm.
+
+[01:21:32] Art Bell:  
+so have you? Scientists like to prove things.
+
+[01:21:36] Albert Taylor:  
+Mm-hmm.
+
+[01:21:36] Art Bell:  
+They like repeatability.
 
 [01:21:37] Albert Taylor:  
 Yes,
@@ -1954,7 +1966,13 @@ I've had that happen a few times, and I look around like, God, where'd that come
 That's it.
 
 [02:46:22] Caller 7 (Debbie):  
-Wow, that's really weird because I hear a roar like from an airplane, and I've had a lot of the symptoms that you have talked about, but the name thing-woah, that just gave me chills. Anyway, I've been having these OBEs since I was about five years old.
+Wow, that's really weird because I hear a roar like from an airplane,
+
+[02:46:26] Albert Taylor:  
+Mm-hmm.
+
+[02:46:27] Caller 7 (Debbie):  
+and I've had a lot of the symptoms that you have talked about, but the name thing-woah, that just gave me chills. Anyway, I've been having these OBEs since I was about five years old.
 
 [02:46:39] Art Bell:  
 Where are you, young lady?
@@ -1987,7 +2005,22 @@ Okay.
 If you can go into more detail, maybe I can understand a little further.
 
 [02:47:11] Caller 7 (Debbie):  
-Well, I've had like six of these where I constantly, when I go to sleep, it's like a soap opera. It's a continuing thing, you know. I'll meet certain people and we'll hug. Or in this one dream, I meet this little boy who's in a hospital in a bed, and his brother standing next to him, and we'll hug every time we meet. And they'll say, "How come you haven't visited us for all this time? You know, why don't you come more often?" And it's not like we're talking, but it's more like we're thinking to each other. And I remember like telling them or thinking to them that it's hard to get to them all the time.
+Well, I've had like six of these where I constantly, when I go to sleep, it's like a soap opera. It's a continuing thing, you know. I'll meet certain people and we'll hug. Or in this one dream, I meet this little boy who's in a hospital in a bed, and his brother standing next to him, and we'll hug every time we meet. And they'll say, "How come you haven't visited us for all this time? You know, why don't you come more often?" And it's not like we're talking, but it's more like we're thinking
+
+[02:47:42] Albert Taylor:  
+Mm-hmm.
+
+[02:47:42] Caller 7 (Debbie):  
+to each other.
+
+[02:47:44] Albert Taylor:  
+Mm-hmm.
+
+[02:47:44] Art Bell:  
+Oh.
+
+[02:47:44] Caller 7 (Debbie):  
+And I remember like telling them or thinking to them that it's hard to get to them all the time.
 
 [02:47:50] Caller 7 (Debbie):  
 And the little boy he reached up the last time I had this. I think it's an out-of-body experience.
@@ -2005,7 +2038,13 @@ It's not like a normal dream, is it, Al?
 No, not really. You know, and then there are some possible explanations of what you may be experiencing. Okay,
 
 [02:48:21] Caller 7 (Debbie):  
-Okay. Well, let me finish. And so, anyway, the last time that I had this one certain one where I see this little boy in hospital, he put his hand on my chest, and I had, in the past, had a heart murmur, an extra heartbeat, I guess, and I've had EKGs to show this, and I've been on atenolol, which is they treat the extra heartbeat and high blood pressure with this medication. Well, the little boy put his hand on my heart and he said, "I want your heart to be healed." And all of a sudden, I just shot up in bed. And ever since that day, I have not had my heart problem.
+Okay. Well, let me finish. And so, anyway, the last time that I had this one certain one where I see this little boy in hospital, he put his hand on my chest, and I had, in the past, had a heart murmur, an extra heartbeat, I guess, and I've had EKGs to show this, and I've been on atenolol, which is they treat the extra heartbeat and high blood pressure with this medication.
+
+[02:48:47] Albert Taylor:  
+Mm-hmm.
+
+[02:48:48] Caller 7 (Debbie):  
+Well, the little boy put his hand on my heart and he said, "I want your heart to be healed." And all of a sudden, I just shot up in bed. And ever since that day, I have not had my heart problem.
 
 [02:49:00] Caller 7 (Debbie):  
 And I immediately went off the medication, and I have never had that problem since.
@@ -2533,7 +2572,25 @@ Yes, yes, my mother is alive.
 You could say guardian angel. You could say guide. Scolding you, meaning...
 
 [03:21:34] Caller 10 (Don):  
-Well, I never felt threatened. You know, it would be just like if your mother was yelling at you. You know, she would never hurt you. But you could tell she was upset with you.
+Well, I never felt threatened.
+
+[03:21:37] Albert Taylor:  
+Mm-hmm.
+
+[03:21:37] Caller 10 (Don):  
+You know, it would be just like if your mother was yelling-
+
+[03:21:39] Albert Taylor:  
+Authoritative.
+
+[03:21:40] Caller 10 (Don):  
+was yelling at you. You know, she would never hurt you.
+
+[03:21:42] Albert Taylor:  
+Mm-hmm.
+
+[03:21:43] Caller 10 (Don):  
+But you could tell she was upset with you.
 
 [03:21:45] Albert Taylor:  
 Yeah, and it came to you in an image, like I mentioned before, in something that you would not fear unless you fear your mother. But it came to you in an image that you would not fear. Yet it was being authoritative.
@@ -2740,7 +2797,13 @@ Hi. My name is Hal, and I'm calling from Omaha, Nebraska.
 Hi, Hal.
 
 [03:42:49] Caller 13 (Hal):  
-Yeah. Well, it's more of a comment. But one time, I heard you know how you're talking about the voices calling your name. Well, I heard that and sounded awful lot like my grandfather, and he died about six years before this happened. And then you know, I just think I was hearing things. I was up for 36 hours before that, so I went to bed, and then I felt like something just grabbed me and pulled me from my body. Is what it felt like. And then it was more of a dream, per se. And then I saw a dark haired lady and a little blonde haired girl. And the strangest thing is, now that I'm married, my wife has black hair, and my daughter has blonde hair, and it looked just like the little girl in the dream. And it just-I don't know if it has anything to do with it.
+Yeah. Well, it's more of a comment. But one time, I heard you know how you're talking about the voices calling your name. Well, I heard that and sounded awful lot like my grandfather, and he died about six years before this happened. And then you know, I just think I was hearing things. I was up for 36 hours before that, so I went to bed, and then I felt like something just grabbed me and pulled me from my body. Is what it felt like. And then it was more of a dream, per se. And then I saw a dark haired lady and a little blonde haired girl.
+
+[03:43:24] Albert Taylor:  
+Mm-hmm.
+
+[03:43:25] Caller 13 (Hal):  
+And the strangest thing is, now that I'm married, my wife has black hair, and my daughter has blonde hair, and it looked just like the little girl in the dream. And it just-I don't know if it has anything to do with it.
 
 [03:43:37] Albert Taylor:  
 It has a lot to do with it.

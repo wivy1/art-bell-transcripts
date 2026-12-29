@@ -158,7 +158,13 @@ Yes.
 They do, but when you're writing a book and you're going to put them on the record. I would think that would be the moment of truth.
 
 [00:22:34] Sue Kovach:  
-Well, again, it was a matter of trust in how the material was going to be presented. They had to sort of feel that there were would be no surprises in the end in how it was presented. And my goal was to simply get the stories, get as much detail from them as I could, and present these experiences with their observations on what had happened. And again, to not pass judgment on it, because for me it was a seeking mission too. You know, let's hear what these guys have to say about these various paranormal phenomena they've encountered, because these are the people who deal with evidence and hard facts on a daily basis. They're trained analytical thinkers, and it's their job to solve mysteries.
+Well, again, it was a matter of trust in how the material was going to be presented. They had to sort of feel that there were would be no surprises in the end in how it was presented. And my goal was to simply get the stories, get as much detail from them as I could, and present these experiences with their observations on what had happened. And again, to not pass judgment on it,
+
+[00:22:57] Art Bell:  
+Sure.
+
+[00:22:57] Sue Kovach:  
+because for me it was a seeking mission too. You know, let's hear what these guys have to say about these various paranormal phenomena they've encountered, because these are the people who deal with evidence and hard facts on a daily basis. They're trained analytical thinkers, and it's their job to solve mysteries.
 
 [00:23:19] Art Bell:  
 And they're trained analytical observers, trained to recall correctly what they see. Now that that leads, for example, to UFOs. We have this great ongoing question in the world about these unidentified flying objects that zip about. Now cops, and I work with cops because I was a 911 dispatcher, Sue.
@@ -527,7 +533,13 @@ But they were still picking it up, and they continued to spray the luminol and f
 Makes sense.
 
 [00:45:34] Sue Kovach:  
-And he went up to the wall, and that wall was really glowing. So he started to wonder, well, now what's on the other side of this wall is another factory. So I'd like to see what the other side of this wall looks like, so they went over there and found that there had been some paneling installed. So there actually was a double wall. They took the paneling off from the other side and found a lot of a substance in between the walls that looked like blood.
+And he went up to the wall, and that wall was really glowing. So he started to wonder, well, now what's on the other side of this wall is another factory. So I'd like to see what the other side of this wall looks like,
+
+[00:45:46] Art Bell:  
+Mm-hmm.
+
+[00:45:47] Sue Kovach:  
+so they went over there and found that there had been some paneling installed. So there actually was a double wall. They took the paneling off from the other side and found a lot of a substance in between the walls that looked like blood.
 
 [00:46:04] Art Bell:  
 Yes.
@@ -653,7 +665,13 @@ Yeah, I thought of that earlier. Open a cop line.
 Well, I'm open them all. I'm going to make them all for cops. Listen, there are a lot of missing person reports. People end up disappearing all the time, Sue. One can imagine they die, the body's never found. One can imagine they get sick of their life, they take off, they go somewhere else. Whatever it is they do, but one can also imagine that an awful lot of people who simply disappear meet up with something. Well, something like what we've been talking about. What do you think?
 
 [00:56:24] Sue Kovach:  
-It's a possibility. There were cases that I came across where family members certainly felt that there may have been something like that involved. The number of people that go missing is just staggering. As of this past spring, according to the FBI's Crime Information Center, there were over 101,000 people listed as missing in the NCIC computer.
+It's a possibility. There were cases that I came across where family members certainly felt that there may have been something like that involved. The number of people that go missing is just staggering. As of this past spring, according to the FBI's Crime Information Center, there were over 101,000 people listed as missing
+
+[00:56:49] Art Bell:  
+Wow.
+
+[00:56:49] Sue Kovach:  
+in the NCIC computer.
 
 [00:56:51] Art Bell:  
 Really?

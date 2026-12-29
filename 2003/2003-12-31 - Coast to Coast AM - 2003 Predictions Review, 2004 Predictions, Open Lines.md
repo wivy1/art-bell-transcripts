@@ -2176,7 +2176,13 @@ Well, that's your duty.
 I know,
 
 [01:33:56] Art Bell:  
-Especially if you did it the right way. And for that, I thank you because last one I had sounded like a wish. You know. Right. Okay. So Michelle thought really hard there on the Big Island, and thought what?
+Especially if you did it the right way. And for that, I thank you because last one I had sounded like a wish. You know.
+
+[01:34:03] Caller 32 (Michelle):  
+Right. Okay.
+
+[01:34:04] Art Bell:  
+Okay. So Michelle thought really hard there on the Big Island, and thought what?
 
 [01:34:08] Caller 32 (Michelle):  
 Well, what I have come up with is that I have the impression, or the intuitive impression, that 12 dirty bombs will be detonated simultaneously, or 12 will be attempted in 12 major cities, and I my impression is that 10 of them will actually be successful in detonating. And I actually have a list of the cities which I can give to you if you want, or I won't. You let me know if you want me to give you the names of the cities.
@@ -2917,13 +2923,13 @@ Yeah, there we go. There we go. Best station there. I wanted to give you my pred
 Well, both Bin Laden and weapons of mass destruction found that really would be something. But you do you honestly believe that the A know where Bin Laden is, know where the WMDs are, and will actually hold this information, and then have a sort of a pseudo discovery right before the election. You are that cynical.
 
 [02:12:58] Caller 44 (Joel):  
-Yes. Yeah. Yeah.
+Yes. Yeah.
 
 [02:12:59] Art Bell:  
-You clearly are.
+Yeah, you clearly are.
 
 [02:13:00] Caller 44 (Joel):  
-I am. I don't know. I think they, I really feel that they have a really good handle on what's going on. I just really feel that, and I don't believe that. Even though you know, I mean, a lot of people talk.
+Yeah, I am. I don't know. I think they, I really feel that they have a really good handle on what's going on. I just really feel that, and I don't believe that. Even though you know, I mean, a lot of people talk.
 
 [02:13:18] Art Bell:  
 I want to believe that. I yeah. I but see, I don't believe all the way down your road, but I do want to believe. Thank you very much. And by the way, you're recorded as number 89. I want to believe that we've got a handle on it, and as ever so slight evidence of that, I would indicate so far so good tonight. I hope that I'm not slapped in the face with some horrible headline in the morning, but so far so good. We've gone through the Christmas holiday and early into the new year, very early, without incident. There's still you know the Rose Bowl parade, and I guess then the holiday sort of finishes right, and we got through it, which is a good sign, in my opinion. And if Al Qaeda really was stronger, as was suggested by an earlier caller, then I think something else would have happened by now. But I could be horribly wrong. East of the Rockies, you're on the air. Hi.
@@ -3028,7 +3034,13 @@ Oh, okay. All right, gotcha.
 Okay, it's just, I don't know, it struck me weird, and it's on Cinco de Mayo too, which is really weird. So you know, we'll see what happens.
 
 [02:17:14] Art Bell:  
-Duly recorded number 91. You see, we're doing so well. We're going to make over a hundred if I concentrate here. You're on the air of Coast to Coast AM. Hi. Hi. Hi. Where are you?
+Duly recorded number 91. You see, we're doing so well. We're going to make over a hundred if I concentrate here. You're on the air of Coast to Coast AM. Hi.
+
+[02:17:25] Caller 47 (Britta):  
+Hi.
+
+[02:17:26] Art Bell:  
+Hi. Where are you?
 
 [02:17:27] Caller 47 (Britta):  
 Washington State.
@@ -3088,10 +3100,16 @@ Yes.
 I'm going to contribute to this world.
 
 [02:18:58] Art Bell:  
-And in some small way, at least. All right, got it. That also does not qualify as exactly a prediction. That's more of a well, a resolution, like you'd make a New Year's resolution. I'm going to do something good for the world. Right. I'm determined to get to a hundred, but I've got to hurry. First-time caller line, you're on the air. Hi. Hello. Hi. Hi.
+And in some small way, at least. All right, got it. That also does not qualify as exactly a prediction. That's more of a well, a resolution, like you'd make a New Year's resolution. I'm going to do something good for the world. Right. I'm determined to get to a hundred, but I've got to hurry. First-time caller line, you're on the air. Hi. Hello.
+
+[02:19:32] Caller 48 (Gary):  
+Hi.
+
+[02:19:32] Art Bell:  
+Hi.
 
 [02:19:34] Caller 48 (Gary):  
-Yeah. This Art.
+Yeah, is this Art?
 
 [02:19:35] Art Bell:  
 Yes, and only you can help me get all the way to a hundred by hurrying. Your first.

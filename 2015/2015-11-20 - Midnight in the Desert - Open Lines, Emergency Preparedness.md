@@ -1189,7 +1189,13 @@ Well, I don't know. I just thought that would be an interesting insight into gho
 Appreciate your call, thank you, and that will be on my mind for a while now. That's kind of like the "Don't go to the light." It's a trick. I would like to interview John Lear, if for no other reason than to ask him about that quote. I wonder if John still thinks that. I'm sure that he's been on talk shows and people have asked him, right? I wonder if he still believes that's true. All right, let's go all the way out of the country, Tom. Wherever you are, you're on the air. Hello, Tom. Going once, Tom. We have no audio from you. Going twice, Tom, and gone. My guess is that was probably somebody from North America jumping in on the wrong line. First-time caller, line. You are on the air.
 
 [01:22:43] Caller 15 (Mike):  
-Hello, Art. Hi. My name is Mike. I'm in Las Vegas.
+Hello, Art.
+
+[01:22:44] Art Bell:  
+Hi.
+
+[01:22:46] Caller 15 (Mike):  
+My name is Mike. I'm in Las Vegas.
 
 [01:22:48] Art Bell:  
 Hey, Mike.
@@ -1756,10 +1762,16 @@ Interesting.
 Please do. Thanks a million. Take care. That's Mark in Switzerland. Yeah, the world is in a state that I haven't seen it in my lifetime. Have you, the rest of you? And thank you, by the way, for the call all the way from Switzerland. That and a guy in a bus in Beijing. Wow. And again, for the rest of the world, MITD five five will get you here free of charge. Skype. Let's go to Anchorage, Alaska, on the phone. Hi.
 
 [01:47:06] Caller 21:  
-All right. Yes. Yeah, I can't believe it. Our it's been two hours and forty five. Two hours and twenty
+Art?
+
+[01:47:07] Art Bell:  
+Yes.
+
+[01:47:08] Caller 21:  
+Yeah, I can't believe it, Art. It's been two hours and forty-five, two hours and twenty-five minutes.
 
 [01:47:12] Art Bell:  
-Five. I'm very sorry. You know, it's busy. Very busy tonight.
+I'm very sorry. You know, it's busy. Very busy tonight.
 
 [01:47:16] Caller 21:  
 No, no, I was busy downstairs. Forgot all about you. I still haven't shot here.

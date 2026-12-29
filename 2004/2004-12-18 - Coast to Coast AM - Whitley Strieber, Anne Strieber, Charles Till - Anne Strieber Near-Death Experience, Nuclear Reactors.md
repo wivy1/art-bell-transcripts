@@ -1760,7 +1760,25 @@ And of course, we were all totally freaked out.
 Sure.
 
 [02:35:50] Art Bell:  
-But I can tell you this, doctor: the radio and television stations that were relaying information to us, those of us who were near the plant or even relatively near the plant, were lying. Oh my goodness, were they lying! So the official word was an absolute lie. I mean, there was no significant problem. It was very minor, nothing to worry about. They were lying.
+But I can tell you this, doctor: the radio and television stations that were relaying information to us, those of us who were near the plant or even relatively near the plant,
+
+[02:36:01] Charles Till:  
+Mm-hmm.
+
+[02:36:02] Art Bell:  
+were lying.
+
+[02:36:04] Charles Till:  
+Mm-hmm.
+
+[02:36:05] Art Bell:  
+Oh my goodness, were they lying!
+
+[02:36:07] Charles Till:  
+Mm-hmm.
+
+[02:36:08] Art Bell:  
+So the official word was an absolute lie. I mean, there was no significant problem. It was very minor, nothing to worry about. They were lying.
 
 [02:36:21] Charles Till:  
 Yeah.

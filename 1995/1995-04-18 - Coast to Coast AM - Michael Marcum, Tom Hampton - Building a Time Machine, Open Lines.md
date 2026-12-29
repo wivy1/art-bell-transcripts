@@ -1658,7 +1658,13 @@ Yeah, just like a something fancy to watch, I mean, just to see the spark go up,
 I- no, I- look, I understand that perfectly. Believe me, I understand that. And it- an unexpected effect occurred. These things happen. First-time caller line, you're on the air with Michael Marcum.
 
 [01:01:46] Caller 5 (Chuck):  
-Oh, hello, Art. Hello. This is Chuck in Redmond, Washington.
+Oh, hello, Art.
+
+[01:01:47] Art Bell:  
+Hello.
+
+[01:01:48] Caller 5 (Chuck):  
+This is Chuck in Redmond, Washington.
 
 [01:01:50] Art Bell:  
 Yes, Chuck.
@@ -1911,10 +1917,10 @@ Did you have an original design of some kind, Michael?
 For a Jacob's ladder?
 
 [01:15:09] Art Bell:  
-Yes, uh-huh.
+Yes, uh-huh. Yes.
 
-[01:15:09] Michael Marcum:  
-Yes, the Jacob's ladder in and of itself, just to make a Jacob's ladder, is pretty simple.
+[01:15:10] Michael Marcum:  
+The Jacob's ladder in and of itself, just to make a Jacob's ladder, is pretty simple.
 
 [01:15:15] Art Bell:  
 So you knew, you, you just - it was the scale of the thing.
@@ -1947,10 +1953,10 @@ Well, see, he's either that or, according to a young lady who called, he's like 
 I admire him.
 
 [01:15:44] Michael Marcum:  
-Like I wrote the-
+Like I wrote The Anarchist Cookbook.
 
 [01:15:45] Caller 10 (Cliff):  
-About twice his age.
+I'm about twice his age.
 
 [01:15:47] Art Bell:  
 I'm sorry, Michael. What did you say? Like-
@@ -2082,7 +2088,7 @@ Area code 816.
 232\.
 
 [01:18:51] Caller 11 (Will):  
-232, huh?
+232, uh-huh.
 
 [01:18:52] Art Bell:  
 4019\.
@@ -2199,13 +2205,13 @@ In Kansas City.
 Kansas City. Yes, sir.
 
 [01:23:30] Caller 14:  
-Good morning.
+Good morning. How are you?
 
 [01:23:31] Art Bell:  
-How are you?
+Fine.
 
-[01:23:31] Caller 14:  
-Fine. Mark is just as north of me in St. Joseph. I'm down here in Independence.
+[01:23:32] Caller 14:  
+Mark is just as north of me in St. Joseph. I'm down here in Independence.
 
 [01:23:36] Art Bell:  
 That's right.
@@ -3013,13 +3019,25 @@ If you listen between the lines, he - that officer seemed to be saying, "Think a
 Yeah, he did. But then again, he seemed to be almost commending him for having the chutzpah to actually do that.
 
 [02:03:16] Art Bell:  
-Yeah, I do. Yeah, I do. Where are you calling from, sir?
+Yeah, it's a fact.
+
+[02:03:16] Caller 23:  
+You know what I mean?
+
+[02:03:17] Art Bell:  
+Yeah, I do. Where are you calling from, sir?
 
 [02:03:18] Caller 23:  
 I'm calling from Austin, Texas.
 
 [02:03:19] Art Bell:  
-Austin, Texas. Yeah. All right. Thank you very much. We'll be back, everybody, in just a moment.
+Austin, Texas.
+
+[02:03:20] Caller 23:  
+Yes, sir.
+
+[02:03:21] Art Bell:  
+All right. Thank you very much. We'll be back, everybody, in just a moment.
 
 
 

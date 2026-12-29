@@ -311,7 +311,7 @@ Okay. All right. This is a big one. Are there evil ghosts? And I bet I'm going t
 More than likely, knowing Brendan.
 
 [00:19:08] Brendan Cook:  
-What? No.
+What? No. Come on.
 
 [00:19:11] Art Bell:  
 So, okay, Barbara. Are there evil ghosts?
@@ -1365,7 +1365,7 @@ And we're pretty much in English-speaking countries, so we do have plenty of EVP
 [01:05:49] Art Bell:  
 All right. Here's a very important question: Do you record using two or more simultaneous microphones? And if so, have you attempted to triangulate any audio source? Now, this is really an important question. If I break it down a little further, you do use microphones, I think. Right?
 
-[01:06:09] Barbara McBeath:  
+[01:06:09] Art Bell:  
 Yes.
 
 [01:06:09] Brendan Cook:  
@@ -2923,7 +2923,13 @@ I think it would be hard to hear with the sound of the ocean. It would have to b
 Right, Barbara. We're out of time. This show is ending, and that's all there is to it. Sorry, I wish I had more time. Barbara, thank you five million times for being here, and Barry, thank you for filling in and what can I say? It was a wonderful show and you promised me you both Halloween right?
 
 [02:17:37] Barbara McBeath:  
-Yes. And it's so nice to have you back, Art.
+Yes.
+
+[02:17:37] Barry Boris:  
+Yes.
+
+[02:17:38] Barbara McBeath:  
+And it's so nice to have you back, Art.
 
 [02:17:41] Barry Boris:  
 Pleasure.

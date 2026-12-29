@@ -674,7 +674,13 @@ Kind of like in the ball lightning.
 Yes, there is, and it and there was a fellow by the name of Sidney Chapman. He's dead now, but he was you know probably a really famous scientist. He was a very strong advocate of the geophysical year, which is and he was probably the last guy who believed in a ring current. And but anyway, it'll boost the ring current up. Now the danger is, is if we get hit by a succession of coronal mass ejections that boost that ring current up so high that it hits the current limit.
 
 [00:53:13] Art Bell:  
-No, all right, we'll get to that. That's the punchline to all of this. But let me understand if I can. I understand a little bit about what a flare is. A sun flare occurs in 11 or 22-year cycles, depending on how you want to talk about it. Increases, sort of ups and downs, and ups and downs. And we are coming into a very active period now. A sun flare is sort of a it flares out, and we might get bombarded with some immediate energy. And then there's another group of energy that takes longer to reach us. What is the difference between a sun flare and this ejecta thing?
+No, all right, we'll get to that. That's the punchline to all of this. But-
+
+[00:53:18] Charles Cagle:  
+Okay.
+
+[00:53:19] Art Bell:  
+Let me understand if I can. I understand a little bit about what a flare is. A sun flare occurs in 11 or 22-year cycles, depending on how you want to talk about it. Increases, sort of ups and downs, and ups and downs. And we are coming into a very active period now. A sun flare is sort of a it flares out, and we might get bombarded with some immediate energy. And then there's another group of energy that takes longer to reach us. What is the difference between a sun flare and this ejecta thing?
 
 [00:53:54] Charles Cagle:  
 Well, okay. The sun flare actually typically is a result of the intersection of two magnetic loop systems, two or more, which then collapse, and they basically release all their energy catastrophically on the surface of the sun, which and out into space. And so this flare is a big burst of typically protons, electrons, and it's a and it really is the most violent event that occurs in our solar system.

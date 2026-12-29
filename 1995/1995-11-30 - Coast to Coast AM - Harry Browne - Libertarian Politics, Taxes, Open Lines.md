@@ -1304,13 +1304,25 @@ whereas all of the great founding fathers of our sciences, from Leonardo da Vinc
 All right, sir.
 
 [02:18:28] Caller 12:  
-Now that's a heavy statement.
+Now that's a heavy statement. Don't go away and leave me, please.
 
-[02:18:29] Art Bell:  
-Don't go away and leave me. I've got to go away and leave you because I have things to do, sir.
+[02:18:30] Art Bell:  
+It is a heavy statement. I've got to go away and leave you-
+
+[02:18:32] Caller 12:  
+Well-
+
+[02:18:32] Art Bell:  
+Because I have things to do, sir.
 
 [02:18:34] Caller 12:  
-It's awfully hard to reach you, but I. I understand. How does the socialist get in to us? He got another phone number or something.
+It's awfully hard to reach you, but I-
+
+[02:18:37] Art Bell:  
+I understand.
+
+[02:18:37] Caller 12:  
+How does the socialist get in so often? He got another phone number or something?
 
 [02:18:40] Art Bell:  
 Ah, nobody has another phone number. All my I have no private phone numbers. Period.
@@ -2242,10 +2254,10 @@ I'm doing just fine. I'm kind of curious. Does any of these people actually read
 Well, some of them obviously have.
 
 [03:07:36] Caller 26 (Robert):  
-You know, because they say that you like denying them the right to not believe in God?
+You know, because they say that you like denying them the right to not believe in God? How could you do that?
 
 [03:07:43] Art Bell:  
-How could you do that? I don't.
+I don't.
 
 [03:07:43] Caller 26 (Robert):  
 That's impossible. I mean, they have the right to believe in whatever they want.

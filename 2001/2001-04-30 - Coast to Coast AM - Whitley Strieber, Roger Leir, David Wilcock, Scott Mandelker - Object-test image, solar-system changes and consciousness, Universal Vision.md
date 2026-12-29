@@ -2432,7 +2432,13 @@ I think all three of us are.
 Richard in New Orleans asks, "Art, this is a good one. Will new souls be able to be created after we undergo this transformation?"
 
 [03:19:58] Scott Mandelker:  
-Yeah, let me just- I'll speak to that really briefly. You know, there are lots of souls in the universe. We're talking about, you know, a multidimensional universe, right? Different solar systems with different planets at different dimensional levels, and many groups.
+Yeah, let me just- I'll speak to that really briefly.
+
+[03:20:00] David Wilcock:  
+Yeah, go for it.
+
+[03:20:03] Scott Mandelker:  
+You know, there are lots of souls in the universe. We're talking about, you know, a multidimensional universe, right? Different solar systems with different planets at different dimensional levels, and many groups.
 
 [03:20:14] Art Bell:  
 Yes.

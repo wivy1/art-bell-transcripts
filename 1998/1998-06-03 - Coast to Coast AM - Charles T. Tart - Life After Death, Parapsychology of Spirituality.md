@@ -455,7 +455,13 @@ Okay.
 See, it's not just cutting down the sensory stimulation; it's the belief you take into it, the psychological set you take. I'll tell you about a very funny experiment. Okay, people long ago decided that it was just taking stimuli away from the brain that caused the mind to go into altered states of consciousness, and particularly a psychotic-like state, because that was the original use for this-to see if you could make people temporarily psychotic and so learn something about psychosis.
 
 [00:28:34] Art Bell:  
-Really? Yeah, I had no idea that was the original.
+Really?
+
+[00:28:35] Charles T. Tart:  
+Yeah.
+
+[00:28:35] Art Bell:  
+I had no idea that was the original basis of it.
 
 [00:28:38] Charles T. Tart:  
 Oh yeah, that was the original idea. Particularly because situations where people were, well, people like you, DJs, who stayed up for long hours, started acting psychotic after five or six days. So people thought, you know, you can take ordinary people and under extreme enough conditions make them go psychotic. And since you know what they're like normally, maybe you could understand how psychosis develops better. So here, instead of you know keeping somebody up for five or six days, you took away all their sensory stimulation. But it turns out people go psychotic if they believe that's what's going to happen. So it's setting set and setting, right? A guy named Scheibe once did a beautiful experiment on this where he didn't actually put people in sensory deprivation. He just had them sit in a windowless room with the lights on for a couple of hours. You know, and it wasn't soundproof. You could hear the sound of people walking in the halls and all that sort of thing. But one set of people before they went in there, he met them dressed casually. He told them he was a graduate student and he had to have people sit in this room for a couple of hours and interview them afterwards as to what it was like.

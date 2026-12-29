@@ -1075,7 +1075,13 @@ Well, there's nothing in the Bible, Genesis, about Mars.
 Right.
 
 [01:10:14] Art Bell:  
-It's not like we were on Mars and we got tossed off to Earth or something. Yeah. It was all began here, and that's how it began. That's the only way it began. And if other news came that we really were on Mars first, that would have serious implications.
+It's not like we were on Mars and we got tossed off to Earth or something.
+
+[01:10:17] Michael C. Luckman:  
+Yeah. Yeah.
+
+[01:10:18] Art Bell:  
+I mean, it was all began here, and that's how it began. That's the only way it began. And if other news came that we really were on Mars first, that would have serious implications.
 
 [01:10:28] Michael C. Luckman:  
 It would. It would have. It would. It would upset the apple cart to some extent, maybe a whole lot. I mean, it's impossible. I mean, it's impossible to know without it. You know, it's just theoretical.
@@ -1646,11 +1652,11 @@ I had seen the picture before of the so-called what do they call this? Little Ki
 [01:51:18] Michael C. Luckman:  
 Yeah, originally he was calling it something like that. Yeah.
 
-[01:51:21] Richard C. Hoagland:  
-So I called Art
+[01:51:20] Richard C. Hoagland:  
+Yeah. So I called Art
 
-[01:51:22] Michael C. Luckman:  
-Crown Face. Yeah.
+[01:51:21] Michael C. Luckman:  
+King Face, I think, Crown Face. Yeah.
 
 [01:51:23] Richard C. Hoagland:  
 I called Art, and I kind of didn't tell him what I saw. I wanted him to find it for himself, and he didn't tell me. I had to hear this on the air that he's getting a lot of fast blasts of other people around the country. That's the beauty of this audience who are seeing it. So I now have my independent confirmation. I'm not crazy, and I'm seeing what I'm seeing. And to me,
@@ -2426,7 +2432,16 @@ Sure.
 Yeah. So, boiling pits of sewage await. West of the Rockies, you're on the air with Michael C. Luckman. Hello.
 
 [02:34:19] Caller 17:  
-Hi guys. Hi. Hi. I was wondering about a if there's any way we might be able to tell the age sometime because the mist of Atlantis.
+Hi guys.
+
+[02:34:20] Art Bell:  
+Hi.
+
+[02:34:20] Michael C. Luckman:  
+Hi.
+
+[02:34:21] Caller 17:  
+I was wondering about a if there's any way we might be able to tell the age sometime because the mist of Atlantis.
 
 [02:34:33] Art Bell:  
 Oh, whoever it was, we just lost him. Sorry about that. His phone just disconnected. First-time caller line, you're on the air. Hello.
@@ -2681,10 +2696,10 @@ Yeah, it'll be interesting to see when Dr. Van Flandern begins looking at the se
 Yeah, there's a guy by the name there's an astronomer by the name of Greg Orme, O-R-M-E, who found this. I believe he's an amateur astronomer, and he was the guy who actually made the discovery.
 
 [02:42:43] Art Bell:  
-Okay, east of the Rockies, you're on the air with Michael C. Luckman. Good morning.
+Okay, east of the Rockies, you're on the air with Michael C. Luckman. Good morning. Hello?
 
 [02:42:49] Caller 23:  
-Hello. Yes.
+Yes.
 
 [02:42:50] Art Bell:  
 Yes.

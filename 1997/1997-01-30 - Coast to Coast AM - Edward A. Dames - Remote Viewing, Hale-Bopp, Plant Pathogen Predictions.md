@@ -1630,10 +1630,19 @@ Actually, that was never anything I said. What I said was something would happen
 What do you think of his book in general?
 
 [02:15:38] Ed Dames:  
-I think the early days of the remote viewing, the history of military remote viewing. I think it was excellently researched. I think he did a good, a darn good job. He kind of rushed through the end, but he did as far as the history of the unit and the history of U.S. psychic operations in the early days. It's excellent. It leaves a lot to be desired in the back, but it's the best thing out there so far I've seen. Thanks a lot.
+I think the early days of the remote viewing, the history of military remote viewing. I think it was excellently researched. I think he did a good, a darn good job. He kind of rushed through the end, but he did as far as the history of the unit and the history of U.S. psychic operations in the early days. It's excellent. It leaves a lot to be desired in the back, but it's the best thing out there so far I've seen.
+
+[02:16:05] Caller 7 (John):  
+Mm-hmm. Thanks a lot.
 
 [02:16:06] Art Bell:  
-All right, thank you, thank you very much, sir, for your call and good morning. East of the Rockies, you're on the air with Major Ed Dames. Good morning. Good morning. Yes, sir. Where are you?
+All right, thank you, thank you very much, sir, for your call and good morning. East of the Rockies, you're on the air with Major Ed Dames. Good morning.
+
+[02:16:14] Caller 8:  
+Good morning.
+
+[02:16:15] Art Bell:  
+Yes, sir. Where are you?
 
 [02:16:16] Caller 8:  
 I'm in North Carolina.
@@ -2206,7 +2215,13 @@ There's a specific example of what we mean of an accelerating effects. The rainf
 All right, first-time caller line. You're on the air with Major Ed Dames and Art Bell. Good morning.
 
 [02:45:19] Caller 17:  
-Hi, Art. I'm calling from San Diego. Yes, ma'am. During your 2 o'clock break, we have a news break here, and on KFMB, they announced that JPL discovered an asteroid that's possibly on a collision course with Earth on January 10th. That was all the details they gave.
+Hi, Art. I'm calling from San Diego.
+
+[02:45:22] Art Bell:  
+Yes, ma'am.
+
+[02:45:22] Caller 17:  
+And during your 2 o'clock break, we have a news break here, and on KFMB, they announced that JPL discovered an asteroid that's possibly on a collision course with Earth on January 10th. That was all the details they gave.
 
 [02:45:42] Art Bell:  
 On wait, wait a minute. January January 10th, they discovered it.

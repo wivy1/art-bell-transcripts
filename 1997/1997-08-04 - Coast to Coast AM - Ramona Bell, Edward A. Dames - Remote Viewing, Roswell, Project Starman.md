@@ -1013,7 +1013,19 @@ We can. In fact, that we're dealing with that in Project Starman, and other than
 Project Starman. Let me see how far I can push you on that one. We talked about it earlier, and you said this is something I really can't talk about. How much?
 
 [01:44:03] Ed Dames:  
-Starman is Psi Tech's capstone project. All that we have done in the past since 1989, when I founded the company, has really very much led in two directions: to educating the public, to providing the public with the same tools that we use, that I use, and Project Starman. Project Starman involves contact with another race. And it was this has been a proprietary project for a long time, and I've decided to talk about it tonight. And even some of my employees have not heard what I'm going to say tonight. So, it's going to be new information, and it's extremely interesting.
+Starman is Psi Tech's capstone project. All that we have done in the past since 1989, when I founded the company, has really very much led in two directions: to educating the public, to providing the public with the same tools that we use, that I use.
+
+[01:44:22] Art Bell:  
+Right.
+
+[01:44:23] Ed Dames:  
+And Project Starman. Project Starman involves contact with another race. And-
+
+[01:44:30] Art Bell:  
+Oh?
+
+[01:44:31] Ed Dames:  
+It was- this has been a proprietary project for a long time, and I've decided to talk about it tonight. And even some of my employees have not heard what I'm going to say tonight. So, it's going to be new information, and it's extremely interesting.
 
 [01:44:53] Art Bell:  
 Well, tell us as much as you can. Well, when did it begin?
@@ -2018,10 +2030,10 @@ I have been used since I was a little kid. Anyone could ask me a question, and I
 Yeah, it's direct knowledge.
 
 [02:46:22] Art Bell:  
-All right. And there are a lot of people like this, and you know, inevitably when we do shows like this, people come and say, "Well, I've been remote viewing all my life."
+All right. And there are a lot of people like this, and you know, inevitably when we do shows like this, people come and say, "Well, I've been remote viewing all my life." Not, not really.
 
 [02:46:32] Ed Dames:  
-Not really. What we needed as an intelligence collection tool was the consistency to be able to use this ability in life or death situations, or where deadly force was to be employed, unfortunately, and the natural abilities, untrained, were slip-sliding around and not and hit and miss.
+What we needed as an intelligence collection tool was the consistency to be able to use this ability in life or death situations, or where deadly force was to be employed, unfortunately, and the natural abilities, untrained, were slip-sliding around and not and hit and miss.
 
 [02:46:54] Art Bell:  
 Yeah,

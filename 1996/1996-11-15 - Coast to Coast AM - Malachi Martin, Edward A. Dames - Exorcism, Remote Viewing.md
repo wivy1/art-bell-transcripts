@@ -29,10 +29,16 @@ Let me tell you, after the last program we did,
 Yeah,
 
 [00:04:19] Art Bell:  
-I don't want to say all hell broke loose. Uh huh. I guess
+I don't want to say all hell broke loose.
+
+[00:04:23] Malachi Martin:  
+Uh-huh.
+
+[00:04:24] Art Bell:  
+I guess-
 
 [00:04:24] Malachi Martin:  
-That would be in context all right. But I know what you mean. It's give the wrong impression.
+Yes, that would be- That would be in context all right. But I know what you mean. It's give the wrong impression.
 
 [00:04:32] Art Bell:  
 It may. Might we have you for the audience describe your own background?
@@ -867,7 +873,7 @@ Yes, yes, we studied it actually, and it it in in the terms of basic psychology 
 Yes.
 
 [01:05:42] Edward A. Dames:  
-The hook has been the hook is in the individual's ego. Ego has completely been hooked, and the psyche is is the hook is in the ego, and the psyche is being pulled along, led.
+The hook has been the hook is in the individual's ego. Ego has completely been hooked, and the psyche is is the hook is in the ego, and the psyche is being pulled along, led by the ego.
 
 [01:05:55] Malachi Martin:  
 It's entailed. Yep, it's entailed, as we say.

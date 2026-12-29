@@ -107,10 +107,10 @@ Sure. What-
 That was the danger. That was what was so destabilizing about the limited nuclear war scenarios.
 
 [00:08:35] Art Bell:  
-From that day when you wrote that to today, when we supposedly have love and love and kisses between ourselves and the Soviets or the Russians, excuse me, and we've got Yeltsin hanging on by a thread, and the possibility of a military guy if Yeltsin should assume room temperature. Are we still at risk in reality?
+From that day when you wrote that to today, when we supposedly have love and love and kisses between ourselves and the Soviets or the Russians, excuse me, and we've got Yeltsin hanging on by a thread, and the possibility of a military guy if Yeltsin should assume room temperature. Are we still at risk in reality, or-
 
 [00:09:00] Whitley Strieber:  
-Oh, a very unstable situation in Russia, and the most of the Soviet of the old Soviet missile system is still operational in theory. Whether or not those big old liquid fuel rockets that they've got can go anywhere significant, no one knows. But it only takes one or two of them to make it to to really really create a tremendous disaster here, because some of them are mired and they carry quite a number of nuclear warheads. So, say if they fired off thirty or forty and two of them made it, our country would be devastated. I mean, we would really be hit hard. That's a highly unstable situation politically. I think it's more dangerous now than it was in 1980.
+Oh, sure. It's absolutely a very unstable situation in Russia, and the most of the Soviet of the old Soviet missile system is still operational in theory. Whether or not those big old liquid fuel rockets that they've got can go anywhere significant, no one knows. But it only takes one or two of them to make it to to really really create a tremendous disaster here, because some of them are mired and they carry quite a number of nuclear warheads. So, say if they fired off thirty or forty and two of them made it, our country would be devastated. I mean, we would really be hit hard. That's a highly unstable situation politically. I think it's more dangerous now than it was in 1980.
 
 [00:09:42] Art Bell:  
 Ah, so do I. 1980, frankly, so do
@@ -303,7 +303,13 @@ And I staggered off into the bathroom to get a get a antihistamine, and then wen
 What can you tell us about the nature of time? I. It's been one of my favorite topics all my life.
 
 [00:27:53] Whitley Strieber:  
-Well, I can tell you the lesson I got from not from the Greys, but from another group of visitors who were who were. I was had a about a 10-month relationship with when I was at my old cabin in upstate New York. Mm-hmm. They said this that, and this is really interesting. And they were they were much easier to communicate with than the Greys were. Difficult, but not impossible. Their concept of time was you looked at the future as water. The present was something that compressed water, and the past was ice, and that that you didn't look forward to the future, but rather the future was on your right, the present in the center, and the past on your left, and the real mystery was outside of all three of those things, and they had the idea that you could go back into the past and change the present to some extent, but not completely because obviously a lot of it's frozen. But nature being nature, there's always you know there's always a way out.
+Well, I can tell you the lesson I got from not from the Greys, but from another group of visitors who were who were. I was had a about a 10-month relationship with when I was at my old cabin in upstate New York.
+
+[00:28:08] Art Bell:  
+Mm-hmm.
+
+[00:28:11] Whitley Strieber:  
+They said this that, and this is really interesting. And they were they were much easier to communicate with than the Greys were. Difficult, but not impossible. Their concept of time was you looked at the future as water. The present was something that compressed water, and the past was ice, and that that you didn't look forward to the future, but rather the future was on your right, the present in the center, and the past on your left, and the real mystery was outside of all three of those things, and they had the idea that you could go back into the past and change the present to some extent, but not completely because obviously a lot of it's frozen. But nature being nature, there's always you know there's always a way out.
 
 [00:29:12] Art Bell:  
 Frozen. You remember? I'll bet you saw the movie Langoliers, didn't you?
@@ -1038,7 +1044,13 @@ What do I want to plug?
 Yeah. What do you want to plug?
 
 [01:22:42] Whitley Strieber:  
-I'll tell you what I want to plug. I don't want to plug books. What I want to plug is the human future. I think we have an incredible future, and that the thing we need to do is whatever we can to get ready for it. Whatever that means to you, whether it's read my books or whoever's books or do whatever you feel you need to do, but to get ready for it because I think this lady's right. You're asleep.
+I'll tell you what I want to plug. I don't want to plug books. What I want to plug is the human future. I think we have an incredible future, and that the thing we need to do is whatever we can to get ready for it. Whatever that means to you, whether it's read my books or whoever's books or do whatever you feel you need to do, but to get ready for it because I think this lady's right.
+
+[01:23:08] Art Bell:  
+Well, I'm-
+
+[01:23:08] Whitley Strieber:  
+You're asleep.
 
 [01:23:09] Art Bell:  
 I'll make you plug.

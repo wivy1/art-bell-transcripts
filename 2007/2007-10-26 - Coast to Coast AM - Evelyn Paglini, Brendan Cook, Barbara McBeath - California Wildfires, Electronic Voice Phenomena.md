@@ -833,10 +833,10 @@ If you can speak, will you speak so I can hear you?
 [unclear] [unclear] [unclear]
 
 [01:00:47] Art Bell:  
-I don't know. That one sounds it. I'd go with Brian myself.
+I don't know. That one sounds it. I'd go with Brian myself. But what was-
 
 [01:00:55] Barbara McBeath:  
-But I always thought it sounded like Brendan.
+I've always thought it sounded like Brendan.
 
 [01:00:59] Art Bell:  
 All right. One more time.
@@ -2544,10 +2544,13 @@ Oh, that can't be good.
 [unclear: He] broke my neck. [unclear: He] broke my neck. [unclear: He] broke my neck.
 
 [02:20:44] Art Bell:  
-Okay. There you go. Still sounds the same.
+Okay. There you go. Still sound the same?
 
 [02:20:47] Caller 12 (Devon):  
-Yeah, it sounds like she's asking, as opposed to who broke my neck.
+Yeah, it sounds like she's asking, as opposed to-
+
+[02:20:50] Barbara McBeath:  
+Who broke my neck?
 
 [02:20:52] Art Bell:  
 Yeah.

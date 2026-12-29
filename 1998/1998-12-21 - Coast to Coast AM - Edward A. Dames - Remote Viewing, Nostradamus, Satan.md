@@ -920,7 +920,13 @@ Module one is around $49.95, something like that.
 Okay, and I can tell you right now, from that, folks, you will determine it's a very high quality production that this is very real, and you will know after you have watched this some basics and whether you want to move on or not. Module two gets more expensive. It is the extensive training course.
 
 [01:07:36] Edward A. Dames:  
-It will take you four months to master that, and you have at your disposal me on the internet. I teach free. I critique your sessions and I teach advanced techniques free on the internet daily. So that's there in terms of technical support, but that requires a lot of studying. It's four tapes, a total of more than eight hours of instruction and lecture and practice drills. That is not suitable for children, and those all that as well as tapes on the background of our company can be found by dialing one - toll-free, 1-877-878-1777. Our mailing address.
+It will take you four months to master that.
+
+[01:07:39] Art Bell:  
+Yeah.
+
+[01:07:39] Edward A. Dames:  
+And you have at your disposal me on the internet. I teach free. I critique your sessions and I teach advanced techniques free on the internet daily. So that's there in terms of technical support, but that requires a lot of studying. It's four tapes, a total of more than eight hours of instruction and lecture and practice drills. That is not suitable for children, and those all that as well as tapes on the background of our company can be found by dialing one - toll-free, 1-877-878-1777. Our mailing address.
 
 [01:08:27] Art Bell:  
 All right, one thing, hold it. One, it's 1-877-878-1777.

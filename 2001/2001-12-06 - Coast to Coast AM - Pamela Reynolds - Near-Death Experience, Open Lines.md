@@ -2939,10 +2939,22 @@ And it's all as if it's happening right now. It's not a memory of an event that 
 That's really, really fascinating.
 
 [02:13:59] Art Bell:  
-Yeah, it is. It is. Go ahead. I'm sorry.
+Yeah, it is. It is.
+
+[02:14:01] Caller 12 (Adam):  
+Yeah, I-
+
+[02:14:02] Art Bell:  
+Go ahead, sir.
 
 [02:14:02] Caller 12 (Adam):  
-No. Yeah, I was just completely floored by the similarities in what she said about her. I don't want to call them predictions so much as you know what she saw in her downloading and the similarities in the remote viewing that Sean was talking about, and Dannion and others.
+I'm sorry, go ahead.
+
+[02:14:02] Art Bell:  
+No.
+
+[02:14:03] Caller 12 (Adam):  
+Yeah, I was just completely floored by the similarities in what she said about her. I don't want to call them predictions so much as you know what she saw in her downloading and the similarities in the remote viewing that Sean was talking about, and Dannion and others.
 
 [02:14:18] Art Bell:  
 Yes, it completely floored me as well as I listened. Yeah, yeah, yeah, yeah, yeah.

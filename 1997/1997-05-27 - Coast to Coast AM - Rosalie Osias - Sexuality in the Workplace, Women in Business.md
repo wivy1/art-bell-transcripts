@@ -937,7 +937,16 @@ Well, that's what usually happens. I don't know if they really mean it deep insi
 Okay. Wildcard line. You're on the air with Rosalie Osias. Hi.
 
 [01:34:22] Caller 8 (Val):  
-Hello. Hi. Hi. I'm Val from Pahrump.
+Hello.
+
+[01:34:23] Art Bell:  
+Hi.
+
+[01:34:23] Rosalie Osias:  
+Hi.
+
+[01:34:24] Caller 8 (Val):  
+I'm Val from Pahrump.
 
 [01:34:26] Art Bell:  
 You're from Pahrump, Nevada.
@@ -2122,10 +2131,10 @@ That's right. I realized you're a jerk, Rosalie, and that's why I would never do
 Be my guest, please.
 
 [02:35:58] Art Bell:  
-I acquiesce. All right, first-time caller line. You're on the air with Rosalie. Hi. Hi.
+I acquiesce. All right, first-time caller line. You're on the air with Rosalie. Hi.
 
-[02:36:06] Caller 16 (Katie):  
-I'm midway between Arcadia and San Francisco.
+[02:36:05] Caller 16 (Katie):  
+Hi. I'm midway between Arcadia and San Francisco.
 
 [02:36:09] Art Bell:  
 Okay.
@@ -2404,10 +2413,10 @@ Well, that's right.
 You know, it's a whole different ball game, and women don't really get stimulated by that. They really just go there to have fun and have a few drinks.
 
 [02:49:00] Art Bell:  
-I know. Wildcard line, you're on the air with Rosalie Osias. Hi. Hi.
+I know. Wildcard line, you're on the air with Rosalie Osias. Hi.
 
-[02:49:04] Caller 22:  
-Just a quick quote from Timothy Leary, which was that women who strive to be men's equal lack ambition.
+[02:49:03] Caller 22:  
+Hi. Just a quick quote from Timothy Leary, which was that women who strive to be men's equal lack ambition.
 
 [02:49:12] Rosalie Osias:  
 Women who strive to be men's equal lack ambition. Well, I'm not trying to be men's equal. I'm trying to be superior. Actually, I'm trying to be superior, not equal. And we're all playing that.

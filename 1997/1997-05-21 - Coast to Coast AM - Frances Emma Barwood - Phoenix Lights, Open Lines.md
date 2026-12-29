@@ -2948,7 +2948,13 @@ Take care, Ezekiel. West of the Rockies, you're on the air. Hello.
 Hello. This is Bob from Sacramento.
 
 [02:55:51] Art Bell:  
-Hi, Bob. How are you? Oh, Oh, Sacramento, Sacramento. Bob, did you happen to see the piece they ran on me?
+Hi, Bob. How are you?
+
+[02:55:53] Caller 28 (Bob):  
+I'm doing pretty good.
+
+[02:55:53] Art Bell:  
+Oh, Sacramento, Sacramento. Bob, did you happen to see the piece they ran on me?
 
 [02:55:56] Caller 28 (Bob):  
 Yes, I did.

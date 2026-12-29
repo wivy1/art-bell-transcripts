@@ -823,10 +823,10 @@ Indeed, so well, yes. But now, if you translate those unintended consequences to
 Yep.
 
 [01:05:53] Art Bell:  
-Ah, yeah, yeah, Professor. Yeah, well, yeah.
+Ay yi yi, Professor.
 
-[01:05:56] Kevin Warwick:  
-You never know. You can't.
+[01:05:55] Kevin Warwick:  
+Yeah, well, yeah, you never know. You can't.
 
 [01:05:58] Art Bell:  
 I mean, are we going to see you out there headed for the sun?
@@ -1222,7 +1222,13 @@ Ultimately, ultimately in jeopardy.
 Do myself out of a job here. To be honest, I've been quite surprised with how, well, even just with videos and virtual reality, where we are now technically, that it hasn't had more of an impact on schools, colleges, universities, because the whole idea of giving a lecture, a presentation, now you can take a video of that. Indeed, I use videos in many of my lectures, but it's surprising it hasn't had more of an impact. But this does look as though it could have a major impact because if you're a student and you can simply wire yourself up and download some information. I think is much more positive rather than having to sit through several hours of lectures that you're bored stiff with. So I guess students would go for the simpler option. So it is bound to impact on the job market, particularly in the education sector.
 
 [01:38:34] Art Bell:  
-Yes. And I guess what does United Airlines hire the guy who's had pilot 7.0? You know, versus whatever it's got the latest download. I guess maybe.
+Yes. And I guess what does United Airlines hire the guy who's had pilot 7.0? You know, versus whatever it's got the latest download?
+
+[01:38:53] Kevin Warwick:  
+Well, that-
+
+[01:38:53] Art Bell:  
+I guess, I guess maybe, huh?
 
 [01:38:53] Kevin Warwick:  
 Ah, that's exactly it. Yes, your firstly is going to be in terms of the connection that you've got, the port, I will have a fairly simple thing because it's what we can do at the moment. I guess a couple of years down line, it'll be much more, you know, a much higher powered device and so on. And then, as you say, we're into the 7.0 as opposed to 7.1 or 6.8. Yes. You get yourself a better job or a better position if that's what it's about by having the upgrade. Yeah, I mean, in a way, it's connected to where we are now. You've got to have the latest that there is, otherwise your system is so slow and way behind, you can't compete. There's that bit of a race on, and this is doing it with things in the body, I guess.
@@ -1381,7 +1387,13 @@ Yes,
 Maybe we can get together on some sort of channel and do an experiment or two here on the show.
 
 [01:48:45] Kevin Warwick:  
-That's not out of the question at all. Yeah, I mean, to say yes, definitely, because we're just we're going into an experiment here. Absolutely, anything can happen. This can be very successful. We could have all sorts of problems with it. So, to say yes, definitely, there's no way I could do that. But,
+Yeah, that's not out of the question at all. Yeah, I mean, I-
+
+[01:48:47] Art Bell:  
+Really, really?
+
+[01:48:48] Kevin Warwick:  
+To say yes, definitely, because we're just we're going into an experiment here. Absolutely, anything can happen. This can be very successful. We could have all sorts of problems with it. So, to say yes, definitely, there's no way I could do that. But,
 
 [01:49:02] Art Bell:  
 But, but assuming that it goes reasonably well, and you, you're okay.

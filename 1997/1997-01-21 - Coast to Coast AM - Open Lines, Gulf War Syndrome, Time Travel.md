@@ -2159,7 +2159,13 @@ And what the degree of authenticity of those photos were, and if they are authen
 Well, origin, sir. Originally, the Japanese called that an anomalous object with a large funnel-like protrusion from the rear of it, extending into space a considerable distance. That's what they said at first. Okay. Then they said, "Oh no, it's a star and a CCD artifact." So, your guess is as good as mine.
 
 [01:23:12] Caller 29:  
-Very good. The other thought I had was that, as evidence of faster-than-light travel, there is a classic experiment where two electrons are made to travel in opposite directions, and it can when you don't observe either one, you can't predict the polarity of either electron. However, when you observe one, you can precisely predict the polarity of the other. That implies that there's some interaction taking place between the two particles, and since they're both traveling at the speed of light in opposite directions, whatever that interaction would be would have to be occurring faster than light. For whatever that's worth.
+Very good. The other thought I had was that, as evidence of faster-than-light travel, there is a classic experiment where two electrons are made to travel in opposite directions, and it can when you don't observe either one, you can't predict the polarity of either electron. However, when you observe one, you can precisely predict the polarity of the other. That implies that there's some interaction taking place between the two particles,
+
+[01:23:41] Art Bell:  
+Mm-hmm.
+
+[01:23:42] Caller 29:  
+and since they're both traveling at the speed of light in opposite directions, whatever that interaction would be would have to be occurring faster than light. For whatever that's worth.
 
 [01:23:50] Art Bell:  
 Well, there may be tachyons, but I believe they're still theoretical.
@@ -2654,7 +2660,13 @@ And he said something during the course of the interview about there was a small
 Yes.
 
 [01:42:08] Caller 37:  
-Well, it just struck a note in something that happened to me when I was younger. We had a lady come visit us. She had some kind of a machine like that. It was not a time machine, but what she said she could do was she could like what she did for me was I had a ring with an opal in it, and she put the opal on this machine and did this, and she asked the actual stone in my ring questions like, "Where did you come from?" and "Have you ever?" It was just- it was very interesting, and-
+Well, it just struck a note in something that happened to me when I was younger. We had a lady come visit us. She had some kind of a machine like that. It was not a time machine, but what she said she could do was she could like what she did for me was I had a ring with an opal in it,
+
+[01:42:28] Art Bell:  
+Mm-hmm.
+
+[01:42:29] Caller 37:  
+and she put the opal on this machine and did this, and she asked the actual stone in my ring questions like, "Where did you come from?" and "Have you ever?" It was just- it was very interesting, and-
 
 [01:42:43] Art Bell:  
 So what did the stone say? Something like, "Well, you know, I was very comfortable underground in a cave, and some fool dug me up and polished me up, and here I am."
@@ -2985,7 +2997,13 @@ Yeah, I'm Steve from Dayton, Ohio, in L.A. And I was wanting to talk about two t
 All right.
 
 [01:56:35] Caller 41 (Steve):  
-All right. Sleep paralysis. I was in my rig about two months ago.
+All right. Sleep paralysis.
+
+[01:56:37] Art Bell:  
+Mm-hmm.
+
+[01:56:38] Caller 41 (Steve):  
+I was in my rig about two months ago.
 
 [01:56:44] Art Bell:  
 Oh, that's a bad place for sleep paralysis.

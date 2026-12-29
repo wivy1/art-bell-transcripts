@@ -494,7 +494,13 @@ Yep. Wow. A very, very slight one. It's, it isn't the well pronounced multiple c
 Well, surprisingly, even shockingly, I don't know if you caught this story the other day, but the chief U.S. meteorological person and the chief in the United Kingdom both sent out an unprecedented joint joint statement saying climate change has now entered a rapid stage. It's changing rapidly, and that's amazing for them to say.
 
 [01:07:13] Gordon-Michael Scallion:  
-It is, and utility companies now, when you get your bills, have little notes with them saying that due to this current sunspot cycle twenty-three, that there may be outages, and they go on to even tell you why. The last time we had the cycle, the numbers were not, you know, they weren't very high. But the grid network wasn't as interconnected as it is now, and so, you know, we're very vulnerable now. We have a lot of, a lot of wire out there strung up like a huge antenna, and so, it's the sun going through a much larger cycle than the than its 22-year cycle, or what is known as the 11-year sunspot cycle.
+It is, and utility companies now, when you get your bills, have little notes with them saying that due to this current sunspot cycle twenty-three, that there may be outages, and they go on to even tell you why. The last time we had the cycle, the numbers were not, you know, they weren't very high. But the grid network wasn't as interconnected as it is now, and so, you know, we're very vulnerable now. We have a lot of, a lot of wire out there strung up like a huge antenna,
+
+[01:07:49] Art Bell:  
+Hmm.
+
+[01:07:50] Gordon-Michael Scallion:  
+and so, it's the sun going through a much larger cycle than the than its 22-year cycle, or what is known as the 11-year sunspot cycle.
 
 [01:08:00] Art Bell:  
 More cycles within cycles.
@@ -530,7 +536,13 @@ Yeah.
 Now, a lot of people don't comprehend what that sudden flip might mean? What might it mean?
 
 [01:11:20] Gordon-Michael Scallion:  
-There's several levels. One is that the magnetic field itself of the Earth could shift, could change. So where your compass was pointing north, for example, it might point to a slightly different direction. And this could be a matter of a few degrees. It could be 90 degrees. It could be 180 degrees. There's a lot of variables. In our civilization, the variables are our technology, our global warming. All of that adds to the conditions. I mean, right now we've got, as you stated, a massive melt off. You know, that is
+There's several levels. One is that the magnetic field itself of the Earth could shift, could change. So where your compass was pointing north, for example, it might point to a slightly different direction.
+
+[01:11:33] Art Bell:  
+Mm-hmm.
+
+[01:11:33] Gordon-Michael Scallion:  
+And this could be a matter of a few degrees. It could be 90 degrees. It could be 180 degrees. There's a lot of variables. In our civilization, the variables are our technology, our global warming. All of that adds to the conditions. I mean, right now we've got, as you stated, a massive melt off. You know, that is
 
 [01:11:57] Art Bell:  
 It's unbelievable.

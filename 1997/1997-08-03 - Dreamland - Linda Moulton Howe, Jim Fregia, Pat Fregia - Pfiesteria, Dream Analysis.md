@@ -845,10 +845,10 @@ All right. Well, I'm sure you just gave great comfort to all the people in Washi
 Charlotte, North Carolina.
 
 [01:40:57] Art Bell:  
-Charlotte, North Carolina.
+Charlotte, North Carolina. Hi.
 
-[01:40:58] Caller 2:  
-Hi. Hi. How are you, Art?
+[01:40:59] Caller 2:  
+Hi. How are you, Art?
 
 [01:41:00] Art Bell:  
 Fine.

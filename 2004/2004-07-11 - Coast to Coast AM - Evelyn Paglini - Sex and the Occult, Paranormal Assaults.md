@@ -225,7 +225,13 @@ And a few buildings.
 Yeah, and a few buildings. Well, there's a lot of secret stuff going on there and out just out over the hill from me, and it's a little difficult to discern the difference between where we might be technologically with aircraft and their ability to do all kinds of things like disappear and stuff like that, and reports of UFOs. It's a little difficult to distinguish between the two. East of the Rockies, you're on the air. Hello.
 
 [00:32:36] Caller 5 (TABwebmaster):  
-Hi, Art. Hi. Hi, this is TABwebmaster from the Fantastic Forum.
+Hi, Art.
+
+[00:32:36] Art Bell:  
+Hi.
+
+[00:32:37] Caller 5 (TABwebmaster):  
+Hi, this is TABwebmaster from the Fantastic Forum.
 
 [00:32:40] Art Bell:  
 How you doing, buddy?
@@ -2547,7 +2553,13 @@ And they take that, they steal that from you.
 That is their life force, their sustenance. That's why you're so drained afterwards. That's why you're so confused and disconnected and listless. And like I said, the more they get of you, the more they want. It becomes incessant.
 
 [02:45:37] Art Bell:  
-Got it. West of the Rockies, you're on the air, Mister. Hello, you're on the air with Doctor Paglini. Hello. Yes, hello.
+Got it. West of the Rockies, you're on the air, Mister. Hello, you're on the air with Doctor Paglini. Hello.
+
+[02:45:41] Caller 19:  
+Hello?
+
+[02:45:42] Art Bell:  
+Yes, hello.
 
 [02:45:43] Caller 19:  
 Yes, hello, Evelyn. I just wanted to say that I've also had the experience of being sexually exploited right after I had a Kundalini awakening a few years ago, and I think you're right. It does happen when you have an awakening like that. They feed off that, and frankly, I was able to just stop it by saying, you know, protecting my energy and refusing any more occurrences. And that was over 17 years ago. So I think I would just like to suggest that people can really do this on their own, and they don't have to be victims of this at all, on any level. The other thing I would like to ask you, though, is Art keeps asking about the ethics of this, and I know you don't want to say I know I can hear you. Don't want to say there's anything right or wrong, and I. So we get rid of that concept. We just say, what about the karma of this? There are karmic fingerprints all over this. If you supposedly, you know, go out to attain your goals of seducing somebody who might not really even want you in their life,

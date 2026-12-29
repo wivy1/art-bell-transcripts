@@ -1641,10 +1641,19 @@ It sounds to me like you wished you'd been the director standing behind Ed Fende
 Hey, listen, I asked a kid in grade school. I said, "What would you do?" He said, "I'd throw a ball in the air and put a video camera on it." They never did it. All right.
 
 [01:47:11] Art Bell:  
-While we're on that subject, gentlemen, here's another fact, sir. Phil Houston at NASA, who says the following: Art, you were right. Both of your guests were wrong. Terminal velocity is a limiting factor in a projectile returning to the surface of the Earth. For example, a bullet shot vertically from a high-powered rifle can have a muzzle exit velocity of 3,000 feet per second. When that bullet falls back to Earth, it will have at most a velocity of approximately 60 feet per second, or terminal velocity. Without an
+While we're on that subject, gentlemen, here's another fact, sir. Phil Houston at NASA, who says the following: Art, you were right. Both of your guests were wrong. Terminal velocity is a limiting factor in a projectile returning to the surface of the Earth. For example, a bullet shot vertically from a high-powered rifle can have a muzzle exit velocity of 3,000 feet per second. When that bullet falls back to Earth, it will have at most a velocity of approximately 60 feet per second, or terminal velocity.
+
+[01:47:42] James Collier:  
+Without an atmosphere.
 
 [01:47:43] Richard C. Hoagland:  
-Atmosphere, that's because of air resistance. Yeah, ask him what it would do without atmosphere. The model was on the moon without an atmosphere. The man should listen more carefully.
+That's because of air resistance.
+
+[01:47:45] James Collier:  
+Yeah, ask him what it would do without atmosphere.
+
+[01:47:47] Richard C. Hoagland:  
+The model was on the moon without an atmosphere. The man should listen more carefully.
 
 [01:47:52] James Collier:  
 Right, junk science. Okay, so anyway, we've established. Let me move on now for you people in LA. Get the tape.
@@ -2186,10 +2195,10 @@ Richard.
 Well, that's a very long, complicated answer having to do with physics, hyperdimensional technology, the real space program. We can't get into that tonight, but that. But with conventional, that is not a showstopper.
 
 [02:19:33] Art Bell:  
-With conventional science, right now, it's a stopper. In other words, well, on
+With conventional science, right now, it's a stopper. In other words-
 
-[02:19:40] Richard C. Hoagland:  
-A long-term trip to Mars,
+[02:19:39] Richard C. Hoagland:  
+Well, on a long-term trip to Mars,
 
 [02:19:41] Art Bell:  
 Yes,
@@ -2909,10 +2918,16 @@ They're from Boeing. All right. I want to interject something here. Try this one
 Well, the obvious comment is I know West Thomas, and I'm just a tad suspicious of that fact. Okay. Okay. I've known West Thomas for 20 some years.
 
 [03:12:15] Art Bell:  
-You mean you're suspicious of his claim of where he was? No, no,
+You mean you're suspicious of-
+
+[03:12:19] Richard C. Hoagland:  
+His represen-
+
+[03:12:19] Art Bell:  
+His claim of where he was, or what?
 
 [03:12:21] Richard C. Hoagland:  
-I'm suspicious of his representation of that incident.
+No, no, no, I'm suspicious of his representation of that incident.
 
 [03:12:25] Art Bell:  
 Okay.

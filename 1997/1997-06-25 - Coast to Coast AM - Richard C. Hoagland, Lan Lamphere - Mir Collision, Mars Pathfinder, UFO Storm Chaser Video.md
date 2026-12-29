@@ -1508,7 +1508,19 @@ Okay, we could get into that. First of all,
 All right. You see, what I mean by subjective, I mean witness. We have witnessed.
 
 [02:20:07] Caller 12:  
-This is the scientific aspect. I'm trying to get. I'm trying to make a point. Astronomy is the one that accurately predicted exactly where that comet would hit and at what time, and have to take into consideration the time space continuum within those calculations.
+This is the scientific aspect. I'm trying to get. I'm trying to make a point. Astronomy is the one that accurately predicted exactly where that comet would hit and-
+
+[02:20:19] Art Bell:  
+Yeah.
+
+[02:20:19] Caller 12:  
+-at what time,
+
+[02:20:20] Art Bell:  
+Yes.
+
+[02:20:20] Caller 12:  
+And have to take into consideration the time space continuum within those calculations.
 
 [02:20:26] Art Bell:  
 Mm-hmm. The one thing astronomy was unable to predict, though, was that that would break into about 21 pieces. I believe it was.
@@ -1784,7 +1796,13 @@ Oh, not bad. I've been trying to get hold of you for a long time now. I saw the 
 Oh yes. Well, many, many, many people have seen triangles or boomerangs. The latest sighting, mass sighting, being in Las Vegas a couple of days ago.
 
 [02:35:10] Caller 16 (Craig):  
-Well, I think I might know what it is. You know, I do want to think that it's not from this world, but I live by Selfridge Air National Guard Base, and four of these were flying from that direction. It was like three years ago to the date, and they were perfect triangles. Three of them were in a triangle formation, and the fourth one was flying from the outside of the triangle to the inside, backwards to the outside.
+Well, I think I might know what it is. You know, I do want to think that it's not from this world, but I live by Selfridge Air National Guard Base,
+
+[02:35:22] Art Bell:  
+Yes.
+
+[02:35:23] Caller 16 (Craig):  
+And four of these were flying from that direction. It was like three years ago to the date, and they were perfect triangles. Three of them were in a triangle formation, and the fourth one was flying from the outside of the triangle to the inside, backwards to the outside.
 
 [02:35:43] Art Bell:  
 Were they making any noise?
@@ -2057,7 +2075,13 @@ And we saw a circle of red lights above it. And then they went off in a like an 
 So what? What do you think you saw?
 
 [02:46:04] Caller 20:  
-I don't know. The two of us sat there and watched that thing, and we even went outside and watched it. And it didn't move. I mean, it just sat in one spot for oh, over an hour. And then when it did go up a little higher, that's when we noticed those red lights.
+I don't know. The two of us sat there and watched that thing,
+
+[02:46:08] Art Bell:  
+Mm-hmm.
+
+[02:46:09] Caller 20:  
+And we even went outside and watched it. And it didn't move. I mean, it just sat in one spot for oh, over an hour. And then when it did go up a little higher, that's when we noticed those red lights.
 
 [02:46:24] Art Bell:  
 All right. Well, there was in addition to that a very serious sighting of what is being called a boomerang kind of object in the Las Vegas area, north of Las Vegas, and we're getting more and more of these reports. It seems like the Southwest is hot, hot, hot, hot. Phoenix, Las Vegas, my area. The Southwest, for some reason, now experiencing almost, in terms of quantity, what Mexico City had. So something's a cooking out there, huh? Wildcard line, you're on the air.
