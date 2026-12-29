@@ -1776,10 +1776,10 @@ Or else, we have really no choice in the matter. You know, unless we attain Type
 So you're an obvious continuing proponent of the space program, then
 
 [03:04:32] Michio Kaku:  
-Only if we rein in the excesses. I don't think we need so many manned flights. The Cassini's and all the rest of it.
+Only if we rein in the excesses. I don't think we need so many manned flights.
 
-[03:04:39] Art Bell:  
-All right.
+[03:04:38] Art Bell:  
+The Cassini's and all the rest of it. All right.
 
 [03:04:40] Caller 11 (Rick):  
 Art.
