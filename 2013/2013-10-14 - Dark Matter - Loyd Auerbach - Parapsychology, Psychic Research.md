@@ -1036,13 +1036,19 @@ Yeah, something connects us all. I mean, everything in the universe is connected
 Yes. Yes. Yes. Yes. It is. Do you have any thoughts? The whole concept of entanglement-I just-I can't wrap my mind around it. For two particles that are separated by the world, or you know, even up to the moon or out into space, doing the same thing at the same time without some form of communication just doesn't make sense to me. And yet, it's the truth.
 
 [01:29:00] Loyd Auerbach:  
-Right. It doesn't make sense to us yet. You know, it may make sense to us down the road when physics is able to figure out how information transfers, if in fact there is a transfer of information, rather than just simply something else going on. And I don't know what that...
+Right. It doesn't make sense to us yet. You know, it may make sense to us down the road when physics is able to figure out how information transfers, if in fact there is a transfer of information, rather than just simply something else going on. But-
 
-[01:29:19] Art Bell:  
-But what else could be going on? There has to be.
+[01:29:17] Art Bell:  
+Well...
+
+[01:29:17] Loyd Auerbach:  
+And I don't know what that...
+
+[01:29:18] Art Bell:  
+What else could be going on? There has to be.
 
 [01:29:20] Loyd Auerbach:  
-I don't know what else could be going on. You know, there is distance as far as we know the way space works, but maybe this is something outside of space, outside of space time that's happening.
+Well, I don't know what else could be going on. You know, there is distance as far as we know the way space works, but maybe this is something outside of space, outside of space time that's happening.
 
 [01:29:32] Art Bell:  
 Maybe, but once you embrace this, then it seems like all kinds of things become possible.

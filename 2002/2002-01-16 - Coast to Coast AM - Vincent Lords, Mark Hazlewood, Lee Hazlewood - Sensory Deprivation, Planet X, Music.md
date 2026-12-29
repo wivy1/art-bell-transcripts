@@ -116,10 +116,16 @@ A total of nine and three. So.
 Why did you want to do this?
 
 [00:11:55] Vincent Lords:  
-Because people said it couldn't be done. Doctors, psychiatrists said that you would go crazy, that it was impossible, and it had to be trickery.
+Because people said it couldn't be done. Doctors, psychiatrists said that you would go crazy, that it was impossible,
+
+[00:12:02] Art Bell:  
+Mm-hmm.
+
+[00:12:02] Vincent Lords:  
+and it had to be trickery.
 
 [00:12:03] Art Bell:  
-Well, this doctor who helped you-how did? What was his advice to you?
+Uh-huh. Well, this doctor who helped you-how did? What was his advice to you?
 
 [00:12:08] Vincent Lords:  
 He said it could be done. It was going to take a lot of mental preparation, and we went through. We had codes that if I wouldn't react with a certain way at a certain time, he'd pull me out. He had to legally. We had a contract that if I was showing, you know, signs of physical or mental stress, right, then that was part of the deal. Get me out of there. I had code words every day that I had to repeat to him, and or they would pull me out.
@@ -1058,7 +1064,13 @@ I didn't name-
 Well-
 
 [01:01:15] Lee Hazlewood:  
-Samantha, her mother, my youngest daughter, named her Phaedra because when we were trying to decide names when she was pregnant and ready to have her, and her and Bob, her husband, are sitting around and going, "This name, Bill, you know, Joanne, Donna, Donna," and I go, and I just said, and she says, "I want something really unique, Dad." And I said, "How about Phaedra?" Of course, Samantha grew up like Deborah and Mark did with these songs and everything else. And she goes, Wow, yeah. Well, there won't be a lot of girls in her class named Phaedra, you know, because everybody's named Samantha, everybody's named Mark, everybody's named Debbie. I wasn't really hunting for names when they were born, but anyway. And so Phaedra exists. She's an exact copy of Samantha, and oh boy, she's something.
+Samantha, her mother, my youngest daughter, named her Phaedra because when we were trying to decide names when she was pregnant and ready to have her, and her and Bob, her husband, are sitting around and going, "This name, Bill, you know, Joanne, Donna, Donna," and I go, and I just said, and she says, "I want something really unique, Dad." And I said, "How about Phaedra?" Of course, Samantha grew up like Deborah and Mark did with these songs and everything else. And she goes, Wow, yeah. Well, there won't be a lot of girls in her class named Phaedra, you know, because everybody's named Samantha, everybody's named Mark,
+
+[01:01:48] Art Bell:  
+That's right.
+
+[01:01:48] Lee Hazlewood:  
+everybody's named Debbie. I wasn't really hunting for names when they were born, but anyway. And so Phaedra exists. She's an exact copy of Samantha, and oh boy, she's something.
 
 [01:02:00] Art Bell:  
 Well, bless your heart. Thanks for coming on.
@@ -1334,7 +1346,13 @@ I mean, I expect, I fully expect, you know, cities to spring up again after a fe
 Well, I suppose that's one way to look at it.
 
 [01:28:53] Mark Hazlewood:  
-Well, that's why I see the perfection. That's why I don't doubt it, because I see, a. I'm optimistic. I see a new culture that's a lot better than this one coming.
+Well, that's why I see the perfection.
+
+[01:28:54] Art Bell:  
+Yes.
+
+[01:28:54] Mark Hazlewood:  
+That's why I don't doubt it, because I see, a. I'm optimistic. I see a new culture that's a lot better than this one coming.
 
 [01:29:03] Art Bell:  
 Is there any biblical support for any of what you're saying?
@@ -1880,13 +1898,19 @@ Yeah, no, I'm listen, I'm with you.
 It's simple, and I just talk from the heart.
 
 [02:02:00] Art Bell:  
-All right, listen, sir, hold it, hold it there. That's plenty to chew on. I appreciate the call.
+All right, listen, sir, hold it, hold it there. That's plenty to chew on.
 
-[02:02:05] Caller 6 (Michael):  
-Yes, you bet.
+[02:02:04] Caller 6 (Michael):  
+Thank you, sir.
+
+[02:02:05] Art Bell:  
+I appreciate the call. Yes, you bet.
+
+[02:02:06] Caller 6 (Michael):  
+Thank you.
 
 [02:02:06] Art Bell:  
-Take care, Mark. Let's chew on that for a second. He seems to be, you know, indicating that if man goes through some massive change, and there is a great general mindset change. That somehow, what should be happening, no matter what we do, does not happen. Do you subscribe to any of that?
+Take care. Mark, let's chew on that for a second. He seems to be, you know, indicating that if man goes through some massive change, and there is a great general mindset change. That somehow, what should be happening, no matter what we do, does not happen. Do you subscribe to any of that?
 
 [02:02:35] Mark Hazlewood:  
 I agree and I disagree. In other words, I believe absolutely what he says individually. Individually, if you change your consciousness, you will be led to the right area. What you will experience, as opposed to what the rest of the people will experience, would just be excitement and interesting times and an upliftment of your consciousness. Whereas the rest of the people during the same event, the event isn't changing at all. It's your perspective. It's how you deal with. It's how it's what you experience.

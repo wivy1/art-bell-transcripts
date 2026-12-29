@@ -257,6 +257,12 @@ Okay, going back to what Travis said a moment ago about not being a climate deni
 A little bit, yes. And the thing about the climate change then is that there are substantial costs. The costs are in the tens of billions of dollars per year in the United States. The superstorm Sandy, you know, $70 billion, and that had a component of climate change in it. The major drought that occurred in 2012, which is the warmest year across the U.S. as a whole, the cost of that was about $70 billion, and I don't know what the assessment is with all the damage that's occurred in the wildfires on the West Coast this year. But all of these things have major costs, so they're in the- it's certainly in the tens of billions of dollars, and where is that coming from? It's coming from all of the contributions of especially the burning of fossil fuels around the world. And so the suggestion that many have made, which I endorse, is that there should be a price on carbon. There should be the easiest way to do that is probably through a carbon tax. But there are other ways of potentially putting some kind of a price on carbon, and-
 
 [00:56:58] Art Bell:  
+This is where-
+
+[00:56:59] Kevin Trenberth:  
+There is-
+
+[00:57:00] Art Bell:  
 This is where you're going to run into really, really heavy political opposition. A tax.
 
 [00:57:09] Kevin Trenberth:  

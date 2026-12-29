@@ -2438,7 +2438,7 @@ Exploiting the Human Element. It's kind of reminds me like The Art of War, by Su
 Listen, my friend, we're out of show. We're out of time. What an absolute pleasure it has been.
 
 [02:46:59] Kevin Mitnick:  
-No, I thank you for having me, Art. And if by the way, if you ever need a fill-in host, I'm here for you.
+No, I, I thank you for having me, Art. And if you- by the way, if you ever need a fill-in host, I'm- I'm here for you.
 
 [02:47:05] Art Bell:  
 You're available.

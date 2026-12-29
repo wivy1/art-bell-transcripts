@@ -414,7 +414,7 @@ Yeah.
 Yeah, yeah.
 
 [00:36:36] Caller 10:  
-Sodom and Gomorrah, though.
+Sodom and Gomorrah, you know?
 
 [00:36:37] Art Bell:  
 That's right. Yes, of course. All right, sir. Thank you very much. I appreciate it and your view on the movie. Seems to be getting a lot of acclaim, doesn't it? I guess maybe I will have to go and see it. Maybe this is one of those very rare movies that I'll have to leave my chair for and go see. First-time caller line, you're on the air. Hi.
@@ -537,10 +537,16 @@ Right. But it's just a civil rights issue, is what it boils down to. It's you kn
 I'm going to tell you what a lot of people object to. A lot of people that I've talked to say, you know, I'm just sick of it being in my face. You know, and gays do do that sometimes. You know, they really put it in your face. And but you know what I said. I got into this discussion. I said, look, even though the parallel is not a good one because the blacks in America had a much more difficult situation, slavery and all the rest of it. But there are some parallels after you get past that. There are some parallels because any minority group that feels they're being persecuted has to get in America political power. And the only way you can get political power in America is to get in people's faces, and so that goes on. And a byproduct of that is a lot of people get angry when it's you know put in their face like that. But there's no other way to get movement in America, or for that matter, anywhere else in the world. You've got to gain political power.
 
 [00:40:50] Caller 11 (Trinity):  
-Yes, I don't think that the ones who are being in their face though are having consciously doing that. I think maybe subconsciously they're acting out in that way, kind of like a teenager who's you know told you're not going to you know go out Friday night and they throw a temper tantrum about it. Right.
+Yes, I don't think that the ones who are being in their face though are having consciously doing that. I think maybe subconsciously they're acting out in that way, kind of like a teenager who's you know told you're not going to you know
 
-[00:41:08] Art Bell:  
-Right.
+[00:41:05] Art Bell:  
+Yes, I know.
+
+[00:41:05] Caller 11 (Trinity):  
+go out Friday night and they throw a temper tantrum about it.
+
+[00:41:07] Art Bell:  
+Right. Right.
 
 [00:41:08] Caller 11 (Trinity):  
 I'm very respectful of other people and their reactions towards that. I wouldn't. I don't agree with people being in their face. But then again, I don't think it's right to a lot of people. Define in your face is holding hands or some simple expression of love. Well, I don't believe whether you're gay or straight, you should be you know having sex in public or making out or actions that's offensive to public in general.
@@ -1156,7 +1162,13 @@ That's much better. Much better. Okay, good. Let's proceed. Now here we are. Ant
 That's correct.
 
 [01:09:05] Art Bell:  
-I thought so. Yeah.
+I thought so.
+
+[01:09:05] Jan Newcombe Hodges:  
+Correct.
+
+[01:09:06] Art Bell:  
+Yeah.
 
 [01:09:06] Jan Newcombe Hodges:  
 All you're going to be doing is turning up the intensity to the resonance of the plates to slingshot, basically, attract and repel.
@@ -1824,13 +1836,19 @@ Okay. Now, what exists between the moments? And we're starting to see that stuff
 Well, these are the words. You ask psychics, "How do you do what you do?" And you get a variety of responses, depending on that person's-I don't know-predispositions, I suppose. But basically, they all say a lot, very much the same thing. That there's some sort of vibrational something or another they tap into, and this is why I think you might be onto something here. And they have a hard time putting in words what they do.
 
 [01:41:44] Jan Newcombe Hodges:  
-Yeah, it's very hard. It's-we perceive it as feelings. You ever see something out of the corner of your eye for a second? You turn around, it's gone. But you had a feeling just before that. Now, what was that feeling? That was some weird cross modulation on your frequency, your little aura around you.
+Yeah, it's very hard. It's-we perceive it as feelings. You ever see something out of the corner of your eye for a second? You turn around, it's gone. But you had a feeling just before that. Now, what was that feeling? That was some weird cross modulation on your frequency, your little aura
+
+[01:42:00] Art Bell:  
+Yes.
+
+[01:42:00] Jan Newcombe Hodges:  
+around you.
 
 [01:42:01] Art Bell:  
-Yeah. Oh yes.
+Yeah. Oh yes. Yes.
 
-[01:42:01] Jan Newcombe Hodges:  
-Yes. And every now and then you can catch it. Now because at that frequency range up in the hectohertz, there's no light. A photon has not completed a complete cycle of emission or absorption and emission within a femtosecond.
+[01:42:02] Jan Newcombe Hodges:  
+Okay. And every now and then you can catch it. Now because at that frequency range up in the hectohertz, there's no light. A photon has not completed a complete cycle of emission or absorption and emission within a femtosecond.
 
 [01:42:17] Art Bell:  
 Can you give me an?

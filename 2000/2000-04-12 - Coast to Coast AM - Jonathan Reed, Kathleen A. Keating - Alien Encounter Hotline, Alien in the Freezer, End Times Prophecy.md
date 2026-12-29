@@ -305,10 +305,16 @@ Oh, that's the piece of information I'd be most concerned about.
 Yeah,
 
 [00:15:09] Art Bell:  
-Because he would have been looking at you like, you know, a burger.
+Because he would have been looking at you like, you know,
+
+[00:15:12] Caller 2 (Mark):  
+Yeah.
+
+[00:15:13] Art Bell:  
+A burger.
 
 [00:15:13] Caller 2 (Mark):  
-Yeah. Right. Exactly. And my hunch was that he was here for quote unquote fresh meat, and that he could.
+Right. Exactly. And my hunch was that he was here for quote unquote fresh meat, and that he could.
 
 [00:15:20] Art Bell:  
 Oh man.
@@ -2678,7 +2684,13 @@ Not much.
 That's better. Yes, that's better.
 
 [02:32:55] Caller 16 (Gary):  
-Okay, Kathleen. Yes. I feel a real kinship with you.
+Okay, Kathleen.
+
+[02:32:56] Kathleen Keating:  
+Yes.
+
+[02:32:57] Caller 16 (Gary):  
+I feel a real kinship with you.
 
 [02:32:59] Kathleen Keating:  
 You do?

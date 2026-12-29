@@ -88,7 +88,19 @@ How big?
 I don't know. Maybe your viewers from up there could call and let you know. But I thought that was pretty interesting.
 
 [00:29:14] Art Bell:  
-All right. For the most part, I have listeners, but yes, maybe they could call and let us know. All right, couple of earthquakes. Thank you very much, and take care. I remember the prediction. Now, that was not made by the guest. I think the prediction was made by a caller regarding the first week in February. I could be wrong about that, but that's my recollection. Jason, like somebody testifying, that's my recollection. Yeah, I've been working for Enron now for about a year. Hi, west of the Rockies. You're on the air. Hello.
+All right. For the most part, I have listeners, but yes, maybe they could call and-
+
+[00:29:19] Caller 2:  
+Yeah.
+
+[00:29:19] Art Bell:  
+Let us know. All right, couple of earthquakes.
+
+[00:29:20] Caller 2:  
+Thank you. Bye-bye.
+
+[00:29:21] Art Bell:  
+Thank you very much, and take care. I remember the prediction. Now, that was not made by the guest. I think the prediction was made by a caller regarding the first week in February. I could be wrong about that, but that's my recollection. Jason, like somebody testifying, that's my recollection. Yeah, I've been working for Enron now for about a year. Hi, west of the Rockies. You're on the air. Hello.
 
 [00:29:47] Caller 3 (Maurice):  
 Hi, Art.
@@ -2167,10 +2179,19 @@ Oh, hello, aloha.
 Given that your guests have a stronger than average knowledge of the recently departed, I have I do have a question. My brother was found yesterday at his place of work with his throat slashed.
 
 [02:32:54] Art Bell:  
-Oh my! Oh, I'm so sorry.
+Oh my!
+
+[02:32:55] Barbara McBeath:  
+Oh, I'm so sorry.
 
 [02:32:57] Caller 12:  
-He was a marine biologist in Northern California. California, and I would like to know if your guests have any feelings about getting in touch with people, perhaps before they make that final transition, if maybe they're still hanging around a bit.
+He was a marine biologist in Northern California.
+
+[02:33:00] Art Bell:  
+Uh-huh.
+
+[02:33:01] Caller 12:  
+And I would like to know if your guests have any feelings about getting in touch with people, perhaps before they make that final transition, if maybe they're still hanging around a bit.
 
 [02:33:17] Art Bell:  
 All right, it's a very, very, very good question. In other words, you folks have you ever been to an extremely recent suicide, murder scene, or anything of that nature? You know, arrived there very quickly, trying to capture something that might be still immediately about.
@@ -2374,7 +2395,19 @@ Good evening. How are you? Hello.
 Yeah, we're fine, sir. Go ahead.
 
 [02:45:17] Caller 17 (Gary):  
-This is Gary from Waterloo, Ontario, Canada. You're an interesting gentleman, Art.
+This is Gary from Waterloo, Ontario,
+
+[02:45:20] Art Bell:  
+Yes, sir.
+
+[02:45:20] Caller 17 (Gary):  
+Canada.
+
+[02:45:20] Art Bell:  
+Yeah.
+
+[02:45:20] Caller 17 (Gary):  
+You're an interesting gentleman, Art.
 
 [02:45:23] Art Bell:  
 Thank you.

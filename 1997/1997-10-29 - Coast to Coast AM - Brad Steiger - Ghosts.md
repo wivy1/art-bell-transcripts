@@ -113,10 +113,10 @@ That's their interpretation. The entity was dressed in a robe. It was glowing. I
 Really? You know, to this day, I think I might have mentioned this to you before. I am a little strange about closets. I will not go to sleep with a closet open.
 
 [00:10:13] Brad Steiger:  
-That's interesting.
+That's interesting. Yeah.
 
 [00:10:14] Art Bell:  
-Yes. No way. I will get up out of bed and I will close a closet. My wife thinks it's a riot. I don't like closets. There's things in closets. I've known that since I was your age, you know, young a youngster.
+No way. I will get up out of bed and I will close a closet. My wife thinks it's a riot. I don't like closets. There's things in closets. I've known that since I was your age, you know, young a youngster.
 
 [00:10:26] Brad Steiger:  
 Right.
@@ -704,7 +704,7 @@ Came- it came through you.
 But-
 
 [01:11:33] Brad Steiger:  
-However you want to say it, whether it was your muse, whether it was channeling, whether it was your brain, it came through you, and all the impressions that you have had as a sensitive observer, as a journalist, it all came together and just flowed when you find it. I mean, you talked about writing that book. You know, first started you.
+However you want to say it, whether it was your muse, whether it was channeling, whether it was your brain, it came through you, and all the impressions that you have had as a sensitive observer, as a journalist, it all came together and just flowed when you find it. I mean, you talked about writing that book. You know, just burst out of you.
 
 [01:11:55] Art Bell:  
 That's right. No, that's exactly right. But it was later. It was when I looked back on it and even reread it, and I sort of said, "Hmm, I kind of wonder if all of this sort of formed up elsewhere, and God forbid the word channeled through me." And I don't really believe that, and I don't want to believe that, but I have some suspicions about it.
@@ -1504,26 +1504,26 @@ All right, Brad.
 [02:14:24] Brad Steiger:  
 The post office box 434.
 
-[02:14:28] Art Bell:  
-Uh huh.
+[02:14:28] Caller 4 (Jan):  
+Mm-hmm.
 
 [02:14:29] Brad Steiger:  
 Forest, like a group of trees. Forest City, Iowa, I A.
 
-[02:14:34] Art Bell:  
-Uh huh.
+[02:14:34] Caller 4 (Jan):  
+Mm-hmm.
 
 [02:14:35] Brad Steiger:  
 50436.
 
-[02:14:40] Caller 4 (Jan):  
-Uh huh. Okay.
+[02:14:38] Caller 4 (Jan):  
+Mm-hmm. Okay.
 
 [02:14:40] Brad Steiger:  
 And anyone else listening who has had similar experience, we just really love to receive it.
 
-[02:14:48] Caller 4 (Jan):  
-The one place I did go this time was a place that kind of just went into infinity. It like cut glass, sort of in mosaics. But it gave you this sense of just going on into infinity.
+[02:14:47] Caller 4 (Jan):  
+Mm-hmm. The one place I did go this time was a place that kind of just went into infinity. It like cut glass, sort of in mosaics. But it gave you this sense of just going on into infinity.
 
 [02:15:04] Brad Steiger:  
 No, that that could be similar to what I was describing.

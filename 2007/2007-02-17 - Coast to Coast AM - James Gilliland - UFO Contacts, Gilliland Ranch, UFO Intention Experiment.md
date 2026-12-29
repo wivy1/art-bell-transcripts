@@ -1335,7 +1335,7 @@ You're not kidding.
 No, I'm not kidding at all.
 
 [02:14:49] Art Bell:  
-Your wife? Wait a minute.
+Is your wife... Wait a minute.
 
 [02:14:50] Caller 13 (Jeff):  
 It didn't look like the size of a bowling ball, but it looked like it was only 15 or 20 feet up.

@@ -1076,7 +1076,7 @@ Person.
 Person.
 
 [01:18:17] Art Bell:  
-But even so,
+But even so, even so,
 
 [01:18:19] William H. Doleman:  
 It didn't look 50 years old to me either.

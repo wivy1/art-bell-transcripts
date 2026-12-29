@@ -14,7 +14,13 @@ Thank you. Glad to be here.
 Everybody, I guess, wants to know, gosh, what happened? What was it like? What was the atmosphere like? How was the press? Everything.
 
 [00:04:05] Steven M. Greer:  
-Well, it was actually very excellent. I mean, most of the coverage was extremely positive and objective. There were some ridiculing pieces, as you could expect, but most of it was very strong. For example, the Washington Times had a half-page article in the next day's paper in the front section on page 3 in the news section. And when members of our team were up on Capitol Hill that day, members of the Senate and House immediately would see the name tag Disclosure Project, and senators and members of Congress would come up and say, "Oh, we heard about that," and would immediately start talking to us. "Oh, yes, it's very interesting." It totally penetrated Washington. In fact, I was on the Ollie North show and the Laura Ingraham show, which are both conservative Republican talk shows in D.C. and they both introduced me by saying, 'My God, the whole city is talking about this.' So it definitely put it on the radar screen. And what we are trying to do now is to mobilize you, the people and the listeners of your show, to actually get involved because the momentum is there now to I think really force some important changes.
+Well, it was actually very excellent. I mean, most of the coverage was extremely positive and objective. There were some ridiculing pieces, as you could expect, but most of it was very strong. For example, the Washington Times had a half-page article in the next day's paper in the front section on page 3 in the news section. And when members of our team were up on Capitol Hill that day, members of the Senate and House immediately would see the name tag Disclosure Project, and senators and members of Congress would come up and say, "Oh, we heard about that,"
+
+[00:04:37] Art Bell:  
+Oh, really?
+
+[00:04:38] Steven M. Greer:  
+and would immediately start talking to us. "Oh, yes, it's very interesting." It totally penetrated Washington. In fact, I was on the Ollie North show and the Laura Ingraham show, which are both conservative Republican talk shows in D.C. and they both introduced me by saying, 'My God, the whole city is talking about this.' So it definitely put it on the radar screen. And what we are trying to do now is to mobilize you, the people and the listeners of your show, to actually get involved because the momentum is there now to I think really force some important changes.
 
 [00:05:13] Art Bell:  
 All right. So the reaction to it, other than the usual few chuckles, was very sincere and good and big.
@@ -434,7 +440,13 @@ I'm asking you to shell out $1.03 for three letters, one to your representative 
 Okay.
 
 [00:56:15] Rhiannon:  
-All you have to do is you give them a four-digit. You give them your zip code. Now, for example, if you live in Los Angeles, there are several members of Congress that have Los Angeles as their main city. So you need to give the five-digit zip code plus the other four-digit numbers, and that Capitol operator can say, "Oh, you're in Congresswoman Sanchez's district." Okay. Because you do have to have that four-digit number if you are in a big city, and there are several members of Congress that deal with that city.
+All you have to do is you give them a four-digit. You give them your zip code. Now, for example, if you live in Los Angeles, there are several members of Congress that have Los Angeles as their main city. So you need to give the five-digit zip code plus the other four-digit numbers, and that Capitol operator can say, "Oh, you're in Congresswoman Sanchez's district." Okay. Because you do have to have that four-digit number if you are in a big city,
+
+[00:56:43] Art Bell:  
+Sure.
+
+[00:56:43] Rhiannon:  
+and there are several members of Congress that deal with that city.
 
 [00:56:45] Art Bell:  
 Sure.
@@ -479,10 +491,13 @@ Do they? Well, mostly I have listeners. Do they? Do they get fax numbers at this
 Ah, no, they don't.
 
 [01:02:04] Art Bell:  
-So you can find out who your Congress person is, but you'll have to track down his fax number. There's probably websites that have all of that.
+So you can find out who your Congress person is, but you'll have to track down his fax number. There's probably websites that have all of that, I'm sure.
+
+[01:02:11] Rhiannon:  
+Yeah.
 
 [01:02:11] Steven M. Greer:  
-Oh, we do. In fact, we have links on our website, the Disclosure Project. Well, it's just `disclosureproject.org`, where people can find out about that. And I think that also every most regions that people live in have local offices for their congressmen and their senators that can give them that information as well.
+We do. In fact, we have links on our website, the Disclosure Project. Well, it's just `disclosureproject.org`, where people can find out about that. And I think that also every most regions that people live in have local offices for their congressmen and their senators that can give them that information as well.
 
 [01:02:30] Art Bell:  
 All right.
@@ -494,7 +509,13 @@ But you do need to fax the information to the D.C. office. There's a possibility
 Rhiannon, thanks for having the guts to come on tonight.
 
 [01:02:54] Rhiannon:  
-Well, I've seen things and I've heard things, and Dr. Greer and his volunteers have the answers. Everybody can make a difference, but you've got to do your part. You have got to stand up, and you've got to write three letters, and that's what I'd like you to do.
+Well, I've seen things and I've heard things, and Dr. Greer and his volunteers have the answers. Everybody can make a difference, but you've got to do your part.
+
+[01:03:02] Art Bell:  
+All right.
+
+[01:03:02] Rhiannon:  
+You have got to stand up, and you've got to write three letters, and that's what I'd like you to do.
 
 [01:03:08] Art Bell:  
 Thank you, Rhiannon.
@@ -502,8 +523,11 @@ Thank you, Rhiannon.
 [01:03:09] Steven M. Greer:  
 Thanks, Rhiannon. Great hearing your voice again.
 
+[01:03:10] Rhiannon:  
+Thank you.
+
 [01:03:11] Art Bell:  
-Thank you. Good night, Doctor. Hold on, we'll be right back.
+Good night, Doctor. Hold on, we'll be right back.
 
 [01:03:58] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -1559,7 +1583,13 @@ That's a good point.
 Wouldn't it be more?
 
 [02:13:19] Art Bell:  
-In fact, that's a really good point. Somebody earlier said you've got to appeal to people's pocketbooks. Well, if there is an energy source that'll get our butts out of this, and surely if they are here and they have drive systems as described, or anything close to them, then the energy problem would more or less disappear.
+In fact, that's a really good point. Somebody earlier said you've got to appeal to people's pocketbooks.
+
+[02:13:24] Caller 14 (Tom):  
+Exactly. Exactly.
+
+[02:13:24] Art Bell:  
+Well, if there is an energy source that'll get our butts out of this, and surely if they are here and they have drive systems as described, or anything close to them, then the energy problem would more or less disappear.
 
 [02:13:37] Caller 14 (Tom):  
 Right.
@@ -2177,10 +2207,16 @@ And we still don't have the person's name or any prosecution underway for who di
 And another thing, they need to make it illegal to keep those secrets. And you know, and then want see if the Joint Chiefs of Staff.
 
 [02:40:43] Art Bell:  
-But see, the problem here is that they thrive on those secrets. The secrets are what feed their children. The black ops programs that disperse more money than you can even imagine in your wildest dreams.
+But see, the problem here is that they thrive on those secrets. The secrets are what feed their children.
+
+[02:40:50] Caller 21 (Val):  
+Yeah.
+
+[02:40:51] Art Bell:  
+The black ops programs that disperse more money than you can even imagine in your wildest dreams.
 
 [02:40:57] Caller 21 (Val):  
-And now that you can imagine the 100 or so people, and they wake up in the middle of the night thinking, you know, I'm in a pretty elect group that have actually seen the files.
+Right. And now that you can imagine the 100 or so people, and they wake up in the middle of the night thinking, you know, I'm in a pretty elect group that have actually seen the files.
 
 [02:41:07] Art Bell:  
 Yeah,
@@ -3056,7 +3092,13 @@ Pardon me.
 You have hum on your audio.
 
 [03:23:43] Caller 34 (John):  
-Yeah, I don't know why it's doing it. It just started. Well, anyway, just had a couple things I wanted to mention to you. One, regards to the show, I wondered if there's any way you could get a counter going on your site to find out how many people actually did write the letters, or they could report to you, much like you did with the SETI thing. We kind of had an idea how many people signed up.
+Yeah, I don't know why it's doing it. It just started.
+
+[03:23:46] Art Bell:  
+Mm-hmm.
+
+[03:23:46] Caller 34 (John):  
+Well, anyway, just had a couple things I wanted to mention to you. One, regards to the show, I wondered if there's any way you could get a counter going on your site to find out how many people actually did write the letters, or they could report to you, much like you did with the SETI thing. We kind of had an idea how many people signed up.
 
 [03:24:04] Art Bell:  
 Well, unfortunately, we have a counter, which presently, by the way, says 73,763,302. Those are-

@@ -479,10 +479,16 @@ Uh-huh.
 And it had actually kind of moved a little ahead of my car and just started accelerating away. And I pressed on the gas and decided to follow it,
 
 [00:30:54] Art Bell:  
-Chase it,
+Chase it.
 
 [00:30:55] Stan Romanek:  
-Exactly. Yeah. And it darted right off into a park, which is right by my house, and stopped over a very large tree. At that point, I carry my video camera wherever I go now, so I grabbed it and started filming it. And to my surprise, it went. To my surprise, there was a picnic actually going on or a party going on in the park that evening.
+Exactly.
+
+[00:30:56] Art Bell:  
+Yeah.
+
+[00:30:57] Stan Romanek:  
+And it darted right off into a park, which is right by my house, and stopped over a very large tree. At that point, I carry my video camera wherever I go now, so I grabbed it and started filming it. And to my surprise, it went. To my surprise, there was a picnic actually going on or a party going on in the park that evening.
 
 [00:31:20] Art Bell:  
 Uh-huh.
@@ -923,13 +929,13 @@ And it was clear looking at it on the TV and watching the video rewound several 
 Right.
 
 [00:47:45] Neil Slade:  
-He also struck me as being, you know, in person totally sincere, and I invited him over. He wasn't trying to sell me anything. I had just read about it, and you know, in a newsletter. So my impression from the very start was, this is a guy telling an honest story. Yeah.
+He also struck me as being, you know, in person totally sincere, and I invited him over. He wasn't trying to sell me anything. I had just read about it, and you know, in a newsletter. So my impression from the very start was, this is a guy telling an honest story.
 
-[00:48:06] Art Bell:  
-Oh,
+[00:48:05] Art Bell:  
+Yeah. Oh, no, no.
 
 [00:48:06] Neil Slade:  
-No, he has no ulterior motive.
+And he has no ulterior motive.
 
 [00:48:08] Art Bell:  
 Absolutely, no, no question about it. But what convinced me, I didn't have access to meeting him personally and all that. But you know, at the end of the second video,
@@ -1505,7 +1511,13 @@ It and I think the thing that makes a difference is
 Now I experience it for the most part briefly. Yeah, Neil, when you take me through it, and you take everybody through it, it really works. I really feel it, but it doesn't last for me. It's like a little tickle does you, and then unless you do it, you can repeatedly do it. But it's not a lasting. It's not like the switch stays forward for 24 hours.
 
 [01:22:43] Neil Slade:  
-Yes, absolutely. It's you know there's a big wide variance in the responses that people come that I've come to observe. Some people they're sort of like on the cusp of a big change, and if you just tell them where to focus their concentration, it's like the straw that breaks the camel.
+Yes, absolutely. It's you know there's a big wide variance in the responses that people come that I've come to observe. Some people they're sort of like on the cusp of a big change, and if you just tell them where to focus their concentration,
+
+[01:22:59] Art Bell:  
+Right.
+
+[01:22:59] Neil Slade:  
+It's like the straw that breaks the camel's back.
 
 [01:23:01] Art Bell:  
 That's right. Yes.
@@ -2297,13 +2309,13 @@ That's right.
 The effects seem to be temporary. However, one thing it does remind me.
 
 [02:26:44] Art Bell:  
-I'm aware of one absolutely permanent.
+I'm aware of one absolutely permanent-
 
 [02:26:47] Neil Slade:  
 Really?
 
 [02:26:47] Art Bell:  
-Fix? Yes.
+-fix. Yes. Mm-hmm.
 
 [02:26:49] Neil Slade:  
 I would say that's probably the exception to the rule.
@@ -2363,10 +2375,10 @@ It may affirm that there is in fact what one person calls a God part of the brai
 Yes.
 
 [02:30:56] Art Bell:  
-Yes. Sure.
+Yes?
 
 [02:30:57] Neil Slade:  
-Sure.
+Sure. Sure.
 
 [02:30:58] Art Bell:  
 Okay. We don't. I don't have a lot of time here. West of the Rockies. You're on the air with Neil Slade. Hello.

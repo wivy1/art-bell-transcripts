@@ -1321,6 +1321,9 @@ Are you referring to-
 [01:52:39] Caller 2:  
 Elegant Universe?
 
+[01:52:40] Brian Greene:  
+Thank you very much.
+
 [01:52:40] Art Bell:  
 There you are. Quite a compliment, Doctor.
 
@@ -2285,7 +2288,13 @@ Okay. First comment was going back to your question to the doctor about the mind
 Yes.
 
 [02:58:54] Caller 9 (George):  
-Okay. Just as you were saying that, I had dialed and got a busy signal, and I told my digital phone that the very next time I punched the redial, I would get through, and sure enough, it rang.
+Okay. Just as you were saying that, I had dialed and got a busy signal, and I told my digital phone
+
+[02:59:02] Art Bell:  
+Yes.
+
+[02:59:02] Caller 9 (George):  
+That the very next time I punched the redial, I would get through, and sure enough, it rang.
 
 [02:59:07] Art Bell:  
 Well, that may be synchronicity, sir.

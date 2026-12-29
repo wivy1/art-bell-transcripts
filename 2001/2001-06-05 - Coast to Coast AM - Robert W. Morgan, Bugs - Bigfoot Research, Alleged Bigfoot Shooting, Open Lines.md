@@ -1438,7 +1438,13 @@ Go right now. Is it really?
 I have your website up.
 
 [01:35:22] Art Bell:  
-Oh, you do. Under what's new, you'll see the first item now. Instead of cloud vortices, Bigfoot images. Click on that.
+Oh, you do.
+
+[01:35:24] Bugs:  
+Yeah.
+
+[01:35:24] Art Bell:  
+Under what's new, you'll see the first item now. Instead of cloud vortices, Bigfoot images. Click on that.
 
 [01:35:29] Bugs:  
 No, I've got. Let me refresh.
@@ -3130,7 +3136,7 @@ Okay, I can give you a fast blast later on.
 Would you?
 
 [03:03:08] Caller 15:  
-Well, yeah, I'd have to get off the line to look up somewhere.
+Well, yeah, I'd have to get off the line to look up the Internet.
 
 [03:03:10] Art Bell:  
 I understand. I understand. All right.
@@ -3448,7 +3454,13 @@ Say, they know who Bugs is right now. They know who I am.
 If they want to know, they know.
 
 [03:21:46] Caller 19 (Art):  
-They have. That's right. They have satellites up there, and they're looking over that area right now. And they probably know exactly where those bones are right now, if they're there. Tomorrow morning, they probably won't be there anymore. But this is possibility. This is my opinion. The government is scared, and the government doesn't know what's coming down the line next. And it's my opinion. I'm telling the government you don't know what you're doing, and the information needs to start coming out. And this is one of the best ways to do it.
+They have. That's right. They have satellites up there, and they're looking over that area right now. And they probably know exactly where those bones are right now, if they're there. Tomorrow morning, they probably won't be there anymore. But this is...
+
+[03:21:58] Art Bell:  
+That's a possibility.
+
+[03:21:59] Caller 19 (Art):  
+This is my opinion. The government is scared, and the government doesn't know what's coming down the line next. And it's my opinion. I'm telling the government you don't know what you're doing, and the information needs to start coming out. And this is one of the best ways to do it.
 
 [03:22:18] Art Bell:  
 Well, you could be look. You could be dead right. He could be absolutely right, Robert. In other words, if we assume there really is government knowledge, for example, of the existence of these creatures, but for really large political, social, religious reasons, they choose not to reveal that they have knowledge of this.

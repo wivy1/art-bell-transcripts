@@ -1280,7 +1280,13 @@ Okay.
 And then, if you will come down from that, you'll see this comes from one of your missions. If you come down from that, you're going to see some astounding close-ups with both darker and lighter.
 
 [02:28:16] Jim Bell:  
-Oh, cool! No, this isn't one of the rocks that I was thinking of. I hadn't seen this one before.
+Oh, cool! No, this isn't one of the-
+
+[02:28:17] Art Bell:  
+Now, is- that is-
+
+[02:28:18] Jim Bell:  
+This isn't one of the rocks that I was thinking of. I hadn't seen this one before.
 
 [02:28:24] Art Bell:  
 This one is a jaw dropper. I think.

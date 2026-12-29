@@ -721,13 +721,25 @@ Well.
 So anyway.
 
 [00:53:33] Art Bell:  
-So well, no, let's stay here for a second. So you did that work in the '70s, right? Yes,
+So well, no, let's stay here for a second.
 
-[00:53:39] Albert Taylor:  
-late '70s, and yeah, late '70s.
+[00:53:35] Albert Taylor:  
+Okay.
+
+[00:53:35] Art Bell:  
+So you, you did that work in the '70s, right?
+
+[00:53:38] Albert Taylor:  
+Yes, late '70s, and yeah, late '70s.
 
 [00:53:41] Art Bell:  
-Well, if they were doing that then, then what do you think they're doing now?
+Well, if they were doing that then,
+
+[00:53:42] Albert Taylor:  
+Mm-hmm.
+
+[00:53:43] Art Bell:  
+Then what do you think they're doing now?
 
 [00:53:45] Albert Taylor:  
 Oh, oh, Art, incredible things. Back when I was on the stealth program, we knew we were 40 years into the future for anybody else, any other countries, countries to even develop the technology, and that was in the sense-
@@ -763,7 +775,13 @@ What have we got now?
 Exactly, exactly. And then you combine that with, and then I like I left the stealth program, and I worked on SDI, Strategic Defense Initiative, because I've had a secret clearance since I was 18 years old.
 
 [00:55:00] Art Bell:  
-Albert, may I ask another question? I'm sorry, I'm considering the concept. If we have a vehicle that can virtually fly, and then I suppose propel itself through some sort of propulsion system out of the atmosphere into space, then why do we need to launch these great big expensive rockets to put low Earth orbiting satellites in orbit, we could just fly them up there.
+Albert, may I ask another question? I'm sorry.
+
+[00:55:01] Albert Taylor:  
+Sure.
+
+[00:55:01] Art Bell:  
+The, the- I'm considering the concept. If we have a vehicle that can virtually fly, and then I suppose propel itself through some sort of propulsion system out of the atmosphere into space, then why do we need to launch these great big expensive rockets to put low Earth orbiting satellites in orbit, we could just fly them up there.
 
 [00:55:25] Albert Taylor:  
 Well, the same thing. It's really easy because there's a big difference between an F-15 and an F-16 and a C-17. Different construction, different mission. We're talking about lifting cargo tonnage, which is a big heavy lifting vehicle, versus an interceptor or something that just carries a man and equipment and monitoring electronics. Big difference.
@@ -1701,7 +1719,13 @@ An angel, as defined in the Bible.
 Oh, yeah. I mean, there may be other places that angels defined, but that's one. Yeah.
 
 [01:37:23] Art Bell:  
-No, you're. I mean, you're using that word angel. Right. Now maybe you shouldn't be word using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from God. And...
+No, you're. I mean, you're using that word angel.
+
+[01:37:26] Albert Taylor:  
+Right.
+
+[01:37:27] Art Bell:  
+Now maybe you shouldn't be word- using the word angel. If you really think it's an angel, then you've got to accept the possibility that these are, like I said, not the in crowd. I mean, cast off from, you know, from God. And...
 
 [01:37:40] Albert Taylor:  
 One of the reasons that I use the word angel in this particular context because we because I don't want to say higher self right now because we haven't even touched on that area. Well, see, see. But that's where people can kind of still understand where I'm headed and what kind of being or entity I'm kind of talking about. I can go into further and really tell you what I really feel this thing is, but I think angel for the amount of the description that I've given thus far in this conversation here, kind of still, people are still following me, so we can explore that a little more, and we can go back into what I really feel is this angelic-like thing, but not necessarily the angel type of thing that you would see in a lot of religions, the way they describe it. But it still, to me, a rose by any other name, still itself smells of sweet. So it doesn't matter what you call this thing; it still has its particular function, and it's independent of what you believe.
@@ -2121,7 +2145,13 @@ I interviewed a really interesting psychic named Beverly Jaegers, and she has do
 Right,
 
 [02:02:13] Art Bell:  
-Present, whatever, right? Right. So yeah, I mean, look at the volatile Nasdaq, reaching new highs every day. If you knew what was going to go up 30% tomorrow or next week, you wouldn't have to be writing books about soul traveling. You'd be playing the market and winning.
+Present, whatever, right?
+
+[02:02:14] Albert Taylor:  
+Right.
+
+[02:02:15] Art Bell:  
+So yeah, I mean, look at the volatile Nasdaq, reaching new highs every day. If you knew what was going to go up 30% tomorrow or next week, you wouldn't have to be writing books about soul traveling. You'd be playing the market and winning.
 
 [02:02:32] Albert Taylor:  
 And that's when I was. Remember, I said about that snowball rolling downhill.
@@ -2859,7 +2889,13 @@ But you know, she has not just ceased to exist.
 Right.
 
 [02:41:26] Albert Taylor:  
-Right. Okay. And you will not cease to exist. That's what the- that's what's wonderful about the out-of-body experience. It gives you a glimpse of your immortality.
+Right.
+
+[02:41:27] Caller 8:  
+Okay.
+
+[02:41:27] Albert Taylor:  
+Right. And, and you will not cease to exist. That's what the- that's what's wonderful about the out-of-body experience. It gives you a glimpse of your immortality.
 
 [02:41:36] Caller 8:  
 Oh wow. Okay. Well, thank you very much.

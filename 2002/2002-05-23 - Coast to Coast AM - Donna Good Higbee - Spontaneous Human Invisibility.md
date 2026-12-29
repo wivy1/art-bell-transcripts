@@ -338,7 +338,25 @@ Anyway, the other reason I was trying to give you a call here the last couple of
 Oh.
 
 [00:37:26] Caller 4:  
-Because I accidentally misdialed, and one is, I did it twice. One was named Penelope, and the other's name is Jean. And I told them I would mention their name if I ever got through to you.
+Because I accidentally misdialed, and one is-
+
+[00:37:30] Art Bell:  
+Oh no.
+
+[00:37:30] Caller 4:  
+I did it twice.
+
+[00:37:31] Art Bell:  
+Oh, oh no.
+
+[00:37:32] Caller 4:  
+One was named Penelope,
+
+[00:37:33] Art Bell:  
+Oh no, no, no, no.
+
+[00:37:33] Caller 4:  
+And the other's name is Jean. And I told them I would mention their name if I ever got through to you.
 
 [00:37:39] Art Bell:  
 Oh my God! Listen, let me stop you for a second, please. Everybody, it's the middle of the night. I live in a little town called Pahrump, Nevada. If you dial the wrong number, you wake up one of my neighbors, probably somebody that I know. Please dial carefully, and also at 2 o'clock or 3 o'clock in the morning, please do not try to engage my neighbors in conversations about cow mutilations. It just doesn't go. Okay, sir. Proceed.
@@ -1904,7 +1922,13 @@ That's true. It could be a very deep seated ability in us, and we just haven't u
 Huh.
 
 [02:38:55] Donna Good Higbee:  
-Waited till the lady next to her was finished. Popped over her hands under that one, nothing. And then a woman came up to the one she had just left and very successfully used it. She raced back over to it again to get the last few drops to get some of the soap off her hands. She couldn't get a faucet in that restroom to work on seeing her hands so that she could get the soap off of them.
+Waited till the lady next to her was finished. Hopped over her hands under that one, nothing.
+
+[02:39:01] Art Bell:  
+Uh-huh.
+
+[02:39:02] Donna Good Higbee:  
+And then a woman came up to the one she had just left and very successfully used it. She raced back over to it again to get the last few drops to get some of the soap off her hands. She couldn't get a faucet in that restroom to work on seeing her hands so that she could get the soap off of them.
 
 [02:39:19] Art Bell:  
 Oh my!
@@ -2057,10 +2081,16 @@ Boy, do you have a process?
 I've got a long. Yeah, I've got a lot to go, and I'm hoping some of the data that I'll get through people contacting me after being with you might help fulfill some of this. I can.
 
 [02:47:46] Art Bell:  
-It will.
+It will. And toward-
 
 [02:47:47] Donna Good Higbee:  
-Contact them and talk with them, and who knows?
+Contact them and talk with them, and-
+
+[02:47:48] Art Bell:  
+Yep, yep, yep, yep.
+
+[02:47:48] Donna Good Higbee:  
+Who knows?
 
 [02:47:49] Art Bell:  
 And toward that end, folks, one more time. Listen very carefully. I'm going to give you Donna's email address. Please write it down. Please don't email me for it. Listen carefully. Get it now. Here it is. Good Higbee. That's G-O-O-D-H-I-G-B, as in boy, E-E. Good. All run together. GoodHigbee at `aol.com`. It's easy. Are you getting it? That's G-O-O-D-H-I-G-B-E-E at `aol.com`. Obviously, experiences that you're going to relate to her are going to help. She's an investigator and obviously a very good one. Donna, it has been such a pleasure having you on the program.

@@ -764,7 +764,7 @@ And the training.
 Yes, I was both. It's my job to teach remote viewing to the officers in the unit who became the actual psi spies, and I was one of them.
 
 [00:42:50] Art Bell:  
-No, this was the ability of you and others to, for example, view I don't know a gas canister in Iraq or the location thereof, or a person or something or another. In other words, you guys are really disciplined psychics, is what I like to call you.
+Now, this was the ability of you and others to, for example, view I don't know a gas canister in Iraq or the location thereof, or a person or something or another. In other words, you guys are really disciplined psychics, is what I like to call you.
 
 [00:43:15] Edward A. Dames:  
 That's pretty close to what we were. Actually, the techniques that we adopted is a set of very rigorous perception management techniques, and this allows us as remote viewers to open a window into our unconscious mind, our unconscious part of our own minds, into the collective unconscious, where we can search out anything - a person, the place, a thing, or an event - all of which exist as a pattern of information. For instance, something may not have even happened yet as an event, but it still exists as a pattern of information. So there's very little difference in the collective unconscious between something that is- has already manifest, let's say, in the past, and something that is a given, a fait accompli, in the future.

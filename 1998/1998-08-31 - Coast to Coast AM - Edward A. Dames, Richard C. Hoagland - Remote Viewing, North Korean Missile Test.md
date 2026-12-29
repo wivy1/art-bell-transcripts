@@ -1235,7 +1235,13 @@ Right.
 Students' personal unconscious is trained to do all the work. So this reporter decided to attempt to have Joni, a professional remote viewer, identify the cause of a Los Angeles Fire Department helicopter crash, and she did that, which was quite astounding. She in one session, and the reporter was quite blown away.
 
 [01:24:35] Art Bell:  
-I actually saw it as it happened. Now this was professional television coverage, and the reporter obviously came in more or less as a debunker, at least as a skeptic, yes. A skeptic, all set to trip you guys up big time.
+I actually saw it as it happened. Now this was professional television coverage, and the reporter obviously came in more or less as a debunker. Go ahead.
+
+[01:24:47] Ed Dames:  
+At least as a skeptic, yes.
+
+[01:24:49] Art Bell:  
+A skeptic, all set to trip you guys up big time.
 
 [01:24:53] Ed Dames:  
 Of course, it happens to us all the time, and we could care less.

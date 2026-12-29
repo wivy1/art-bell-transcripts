@@ -152,10 +152,13 @@ Yeah, right. All right, back now to Dr. Grinspoon. Doctor, it is Doctor Grinspoo
 That's right. Yes.
 
 [00:25:08] Art Bell:  
-Okay. Good. Good. Good. Good.
+Okay. Good. Good. Good. Good. Um, you have-
 
 [00:25:10] David Grinspoon:  
-Although I'm not the kind of doctor that could actually like you know heal you or tell you what's wrong with you or anything like that. It's more esoteric knowledge I have.
+Although, although I'm not the kind of doctor that could actually like you know heal you or tell you what's wrong with you or anything like that. It's more esoteric knowledge I have.
+
+[00:25:18] Art Bell:  
+Heal me.
 
 [00:25:20] Art Bell:  
 All right. All right. So again, just let's finish up. You know, that's a lot of people. I mean, if 20% of the world's population thinks that aliens actually live among us. That's a pretty serious statement. Even if you totally dismiss it, it's 20% of the people.

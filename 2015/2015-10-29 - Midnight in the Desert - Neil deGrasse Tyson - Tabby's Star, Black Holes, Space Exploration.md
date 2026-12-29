@@ -1328,7 +1328,13 @@ Hi.
 Big fan. Huge fan of Neil deGrasse Tyson too. The multiverse as a comic book fan, I'm already familiar with it. I was wondering if I would ever be able to meet my doppelganger out there.
 
 [02:15:04] Neil deGrasse Tyson:  
-Oh, yes. So what you're implying there is that, given the multiverse, there would be countless other universes in every possible combination of atoms and events and probabilities, and so there's surely one with one that has one person just like you out there, or maybe exactly you. And it's an intriguing thought. I have my skepticism of how large these infinities are. There, it turns out there are hierarchies of infinities. Some infinities are larger than others, and I plan to do some calculations on this to confirm for myself how big that infinity is. Because if it's not a big enough infinity, we're not going to get you. We'll just get sort of other universes, and the variations in all those universes will not be enough to find a universe that'll make someone just like you. It's much more likely that you'll find someone else who looks like you on Earth. So why don't you start there? Be happy with that, because the multiverse of you is a long time coming.
+Oh, yes. So what you're implying there is that, given the multiverse, there would be countless other universes in every possible combination of atoms and events and probabilities, and so there's surely one with one that has one person just like you out there, or maybe exactly you. And it's an intriguing thought. I have my skepticism of how large these infinities are. There, it turns out there are hierarchies of infinities. Some infinities are larger than others, and I plan to do some calculations on this to confirm for myself how big that infinity is. Because if it's not a big enough infinity, we're not going to get you. We'll just get sort of other universes, and the variations in all those universes will not be enough to find a universe that'll make someone just like you. It's much more likely that you'll find someone else who looks like you on Earth. So why don't you start there? Be happy with that.
+
+[02:16:04] Caller 9 (Simon):  
+Yeah. Thanks a lot.
+
+[02:16:04] Neil deGrasse Tyson:  
+Because the multiverse of you is long day- a long time coming.
 
 [02:16:08] Art Bell:  
 Okay, Simon. Thanks for the question. Where are you, by the way?

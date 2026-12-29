@@ -1233,6 +1233,10 @@ No, no, no, go on, go ahead.
 [01:02:47] Nick Pope:  
 Well, I launched a full investigation. Of course, I enlisted the Defence Intelligence Staff here in the UK who we worked with on investigations. We couldn't come up with anything that could explain this. We pushed it up the chain of command. Of course, it ended up on the desk of the assistant chief of the air staff, a two star air force officer. He again had no explanation. Everyone was extremely interested but totally puzzled. But you know the interesting little postscript to this is that something about this kind of you know niggled at the back of my mind. There was something that I was struggling to remember about all this that I thought might be important. And then suddenly I remembered. It was the same night, 30th and 31st of March, but 1990, that the UFOs had famously flown over Belgium and the F-16s had been scrambled.
 
+[01:03:49] Art Bell:  
+No kidding.
+
+[01:03:49] Nick Pope:  
 So this thing had come back, you know, 3 years later on exactly the same night.
 
 [01:03:55] Art Bell:  
@@ -1590,10 +1594,16 @@ So these were the sort of security law enforcement cops, basically.
 Yes. I mean, this something of this magnitude obviously can't be just brushed away. Did they actually do radiation readings?
 
 [01:23:01] Nick Pope:  
-They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had come down. Now, these readings were then sent to the Ministry of Defence, and again the Defence Intelligence Staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The Defence Intelligence Staff said that the readings taken were quote "significantly higher than background" unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there, but it's evidentially significant. Most
+They did, yes. They took a Geiger counter out to the landing site and they got higher than average readings, and the readings peaked. It won't surprise you to learn in the three holes where this thing had come down. Now, these readings were then sent to the Ministry of Defence, and again the Defence Intelligence Staff looked at them and their assessments. And again, this is now a matter of public knowledge. This is in no way me telling a story that can't be backed up by the officially released papers. They're all out there. The Defence Intelligence Staff said that the readings taken were quote "significantly higher than background" unquote, and it goes on to talk about the figures and it's higher by a factor of about seven. Now this wasn't high enough to pose a danger to any of the people there,
+
+[01:24:02] Art Bell:  
+Got it.
+
+[01:24:02] Nick Pope:  
+But it's evidentially significant, of course.
 
 [01:24:04] Art Bell:  
-Sure, of course it is. Since you know the details of the story, one obvious question is: when you see something of this magnitude, you see a craft on the ground. My God, don't you immediately call in the cavalry?
+Most sure, of course it is. Since you know the details of the story, one obvious question is: when you see something of this magnitude, you see a craft on the ground. My God, don't you immediately call in the cavalry?
 
 [01:24:21] Nick Pope:  
 These people, almost like a lot of witnesses that I've spoken to, and I've spoken to hundreds of UFO witnesses, not just members of the public but police and military. And there's nothing. Although the military are generally, of course, pretty good witnesses, they're human beings, and I think they react in exactly the same way. They were kind of in a state of almost shock.

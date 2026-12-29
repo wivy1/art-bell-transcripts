@@ -503,10 +503,10 @@ Right.
 And the light got very bright. Now, I have a background in my college education of a minor in classical Greek and Latin, and I started speaking Latin. Now, the unusual thing about this is I've never spoken Latin. I can translate it, written barely now these days. But by that time in my life, I probably couldn't even do that that well. And here I was speaking it, and I do remember the what some of the words were. Basically, I remember saying "Spiritus Sanctus," which is Holy Holy Ghost, and and Deus.
 
 [00:29:33] Art Bell:  
-Okay, we've got to wrap this up. Yeah.
+Okay, we've got to wrap this up. So-
 
 [00:29:34] Caller 4 (Jeff):  
-Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very, very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the darkness faded away, and it was light, and I could feel that the presence was gone.
+Yeah. Anyway, so I and and this blinding light came out of my hand, and he was gone. The devil was gone, and I woke up, and the half of my there was a full moon outside, so about half my room was lit up, and the other half was in complete darkness. The complete darkness, it was so deep you couldn't see an inch through it, and I got very, very afraid. I could feel a presence in the room, and so I started praying fervently, and over about a period of about five minutes, the darkness faded away, and it was light, and I could feel that the presence was gone.
 
 [00:30:07] Art Bell:  
 Excellent, excellent story, Doctor. Thank you very much. The only thing I wonder, and I'm sure at times you wonder too, is you did, after all, make it through medical school. You are, after all, now making a very lucrative living in a private practice. Do you sometimes wonder? I wonder whether, in a weaker moment, you did make some kind of deal. Maybe not. Wildcard line, you're on the air. Hello.
@@ -2227,13 +2227,10 @@ Well, I was just wondering how catastrophic it could be as compared to the coast
 Well, didn't the Mississippi run backwards for a while last time around?
 
 [02:30:38] Caller 20:  
-Yes.
-
-[02:30:38] Art Bell:  
-Yes. Okay,
+Yes. Yes.
 
 [02:30:39] Dorian Weisel:  
-I got another one for you. If some information came to you and you said this is good part of it, and you wanted to say that bad part of it. Would you really be able to hang your hat on the on your belief in the good part of it? I mean, if it's like take everything, Gordon is saying.
+Okay, I got another one for you. If some information came to you and you said this is good part of it, and you wanted to say that bad part of it. Would you really be able to hang your hat on the on your belief in the good part of it? I mean, if it's like take everything, Gordon is saying.
 
 [02:31:00] Art Bell:  
 Well, I'm right now though. I'm taking what you're saying.

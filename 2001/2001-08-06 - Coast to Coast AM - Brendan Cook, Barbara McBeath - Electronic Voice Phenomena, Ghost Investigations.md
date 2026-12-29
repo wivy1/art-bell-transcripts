@@ -1166,7 +1166,7 @@ All right, on to number six.
 This one was recorded by GIS member Barry. We were in a mausoleum, and there was just Barry and Roger and myself there. And we were down in the basement, and we all, all three of us, heard what sounded like a woman scream, and you'll hear Barry say, "What was that?"
 
 [01:18:18] Art Bell:  
-So you didn't get the. So, do you hear? Well, okay. Why ask?
+So you didn't get the - so, do you hear - well, okay. Why ask? Let's -
 
 [01:18:26] Barry Boris (recording):  
 What was that?

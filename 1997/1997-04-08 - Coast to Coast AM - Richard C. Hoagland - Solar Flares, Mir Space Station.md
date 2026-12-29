@@ -287,7 +287,13 @@ Electronic anarchy.
 Exactly, and that huge blob of very hot stuff is racing outward, upward from the sun.
 
 [00:11:52] Art Bell:  
-Now, it is my understanding the sun could aim this, depending on where the sun was turning at the time, in any direction. However, in this particular case, folks, this blob, solar plasma ejection, is headed-
+Now, it is my understanding the sun could aim this, depending on where the sun was turning at the time,
+
+[00:11:57] Richard C. Hoagland:  
+That's right.
+
+[00:11:57] Art Bell:  
+in any direction. However, in this particular case, folks, this blob, solar plasma ejection, is headed-
 
 [00:12:07] Richard C. Hoagland:  
 Movies we have known.

@@ -2275,7 +2275,13 @@ I don't know.
 It depends on your view of things. Maybe it does.
 
 [01:50:30] Caller 30 (Keith):  
-Yeah, I'm just saying all these wars, health problems, food problems, depression, floods, strife. Yeah. The economy. I'm just wondering, did God give up on us and hand this world over to Satan?
+Yeah, I'm just saying all these wars, health problems, food problems, depression, floods, strife.
+
+[01:50:37] Art Bell:  
+Yeah.
+
+[01:50:37] Caller 30 (Keith):  
+The economy. I'm just wondering, did God give up on us and hand this world over to Satan?
 
 [01:50:42] Art Bell:  
 Well, sometimes you have to wonder about that, don't you? I mean, you are right about things you tick off, and there's much more. I mean, always plenty more. Seems like a world of misery out there, doesn't it? But maybe that's maybe it's all a big test.
@@ -2938,7 +2944,13 @@ Everything imaginable.
 Yes. Oh, yes. Many unimaginable things.
 
 [02:13:02] Caller 36:  
-Hey, that brings up another thing too. Oh. If it wasn't for any kind of infrastructure, this whole civilization wouldn't exist.
+Hey, that brings up another thing too.
+
+[02:13:05] Art Bell:  
+Oh.
+
+[02:13:05] Caller 36:  
+You know, if it wasn't for any kind of infrastructure, this whole civilization wouldn't exist.
 
 [02:13:12] Art Bell:  
 Well, that's true, sir. You're our saviors in a way.

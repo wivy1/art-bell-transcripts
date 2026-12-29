@@ -597,7 +597,13 @@ The Angels program with Patty Duke?
 Well, I don't know. At any rate, this doctor took a neon sign and put it up above the operating room on a high cabinet where nobody could see it except somebody who would actually literally float up to the ceiling, as so many people have said they do. And I forget, the neon sign could be programmed to say different things, and it said something stupid like "When the Popsicles bloom in August," or something or another. I can't remember what it was, but something that only somebody who had been up to the ceiling in the operating room would be able to see. Nobody has ever come back able to describe what that sign says.
 
 [00:51:41] David Scott:  
-I saw the program that you're referring to. Good. I have no answer for you. On the one hand, you could say, well, maybe nothing happened. Maybe they didn't flow out of the bodies. On the other hand, maybe they did flow out of their bodies and came back in. It was such an interesting experience to them, or such a scary experience to them. They didn't want to say anything to anybody.
+I saw the program that you're referring to.
+
+[00:51:44] Art Bell:  
+Good.
+
+[00:51:45] David Scott:  
+I have no answer for you. On the one hand, you could say, well, maybe nothing happened. Maybe they didn't flow out of the bodies. On the other hand, maybe they did flow out of their bodies and came back in. It was such an interesting experience to them, or such a scary experience to them. They didn't want to say anything to anybody.
 
 [00:52:05] Art Bell:  
 Well, maybe. The other thing that was very important, I thought, in that program was a doctor who said, "Look, what these people see when they die is to be expected. If you look at the way the brain dies, it dies from the outside, moving inward."
@@ -936,7 +942,13 @@ Well, okay. Again, I guess I should be more specific about what I'm asking, Davi
 I'm not answering your question.
 
 [01:14:30] Art Bell:  
-No, you're not. What I'm asking is actually what's there. Let's say we go to one of these middle realms. Okay. What's there?
+No, you're not. What I'm asking is actually what's there. Let's say we go to one of these middle realms.
+
+[01:14:36] David Scott:  
+Okay.
+
+[01:14:37] Art Bell:  
+What's there?
 
 [01:14:38] David Scott:  
 I gotcha now. I understand. Yeah. What has been described in Heavenly Ways of Earth's Graduates, and again in a wonderful accounting of this in Life in the World Unseen, is pretty much a realm. Let's just take a realm in the middle spheres, okay?
@@ -2030,7 +2042,11 @@ I'm a creator, or I understand some of the Orthodox Jews refer to the Master of 
 [02:11:28] David Scott:  
 Or the Great I Am.
 
-Yeah. You know, it's interesting that some of the things that you were saying. Every man or woman on this planet can know the truth for themselves, and I would highly encourage them to seek the truth on their own and to never ever accept one man or woman's word for it. You can go to your father or mother or the Great I Am and find the truth for yourself. The Spirit of the Lord will reveal to you anything that you want to know.
+[02:11:29] Caller 27:  
+Yeah.
+
+[02:11:31] David Scott:  
+You know, it's interesting that some of the things that you were saying. Every man or woman on this planet can know the truth for themselves, and I would highly encourage them to seek the truth on their own and to never ever accept one man or woman's word for it. You can go to your father or mother or the Great I Am and find the truth for yourself. The Spirit of the Lord will reveal to you anything that you want to know.
 
 [02:12:02] Caller 27:  
 Well, I found myself standing on the beach in California once and writing in the sand, "I am." Mm-hmm. And then just, "Yes, I am." And I was referring to my own existence, and then I looked at it and I thought, "Oh my God, what have I written?"

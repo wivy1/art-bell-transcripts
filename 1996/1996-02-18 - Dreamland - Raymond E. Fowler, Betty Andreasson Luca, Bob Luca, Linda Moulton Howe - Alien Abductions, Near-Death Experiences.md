@@ -476,8 +476,11 @@ Well, let me tell you, Doctor Begich said that he has got a document which says 
 [01:01:15] Art Bell:  
 Mm-hmm. Now, when you think that one over a little bit, and then you begin considering shooting a hole in or heating up the ionosphere, I don't know if it sounds like such a good idea.
 
+[01:01:27] Bob Luca:  
+Right.
+
 [01:01:27] Betty Andreasson Luca:  
-Right. No, it causes a lot of strange storms and also a lot of electrical storms where people are seeing bright lights and so forth. I think this is being caused not by the UFO phenomena, but because of the HAARP Project.
+No, it causes a lot of strange storms and also a lot of electrical storms where people are seeing bright lights and so forth. I think this is being caused not by the UFO phenomena, but because of the HAARP Project.
 
 [01:01:49] Bob Luca:  
 Also, they mentioned that with Project HAARP, they could use it to bounce X-rays off the ionosphere into the earth to see if enemy countries are hiding below the surface of the earth, nuclear weapons and so forth. But my question again is, what happens to the people that happen to be standing between the surface of the earth and the ionosphere?

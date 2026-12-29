@@ -1577,7 +1577,7 @@ Steven, do you have any warnings or cautions or instructions for me when I get t
 Well, if you activate it over in, well, how can I put it? You activate it in the Las Vegas area. I would most likely say that you're probably going to be going physically.
 
 [01:29:57] Art Bell:  
-Yeah, there is a between here and Las Vegas.
+Yeah, there is a definite, a point between here and Las Vegas.
 
 [01:30:03] Steven Gibbs:  
 Yeah, and now Pahrump, I don't know.
@@ -1585,11 +1585,17 @@ Yeah, and now Pahrump, I don't know.
 [01:30:05] Art Bell:  
 Well, it's in between. It's in the-
 
-[01:30:07] Steven Gibbs:  
-A grid line goes through Pahrump.
+[01:30:06] Steven Gibbs:  
+I don't know whether or not a grid line goes through Pahrump or not.
 
 [01:30:09] Art Bell:  
-Oh, I know where it is. It's in the Blue Diamond area. Yeah. I know exactly where it is.
+Oh, I know where it is. It's in the Blue Diamond area.
+
+[01:30:12] Steven Gibbs:  
+Yeah.
+
+[01:30:12] Art Bell:  
+I know exactly where it is. All right, so-
 
 [01:30:13] Steven Gibbs:  
 And there is. Now you got to remember too that Las Vegas is built over a negative grid point, and now when I'm referring to negative grid point, I'm not referring to a past grid point. I'm referring to a negative bad grid point.

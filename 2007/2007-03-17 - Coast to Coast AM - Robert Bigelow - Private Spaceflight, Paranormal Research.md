@@ -897,8 +897,14 @@ Okay, so yes, and then in 2010, we can't get to space, so we hand the keys to th
 [01:39:36] Robert Bigelow:  
 Isn't that amazing?
 
-[01:39:37] Art Bell:  
-Isn't that amazing? Yes, amazing is one word. There would be another. I'm Art Bell. We'll be right back.
+[01:39:36] Art Bell:  
+For some, some number of years, yes.
+
+[01:39:37] Robert Bigelow:  
+Isn't that amazing? Yes.
+
+[01:39:38] Art Bell:  
+It's, uh, amazing is one word. There would be another. I'm Art Bell. We'll be right back.
 
 [01:39:44] Art Bell:  
 Well, all right. Bob Bigelow is my guest. Bigelow Aerospace-they've got one satellite in orbit right now, another about to be launched. Plans that go through 2016, and include something that ultimately is probably going to be bigger than the International Space Station. It's going to really be big. And if you want to get an idea of how big, just go up to the website `coasttocoastam.com` and look at a series of photographs. And I took quite a number of photographs of essentially what will be up there. It is at the very least eye-opening. Bob Bigelow, back in a moment. Well, here's an interesting question that just popped in my own head, Bob. With regard to the modules that you're going to have up there, eventually there's going to be a big emergency in space. It's going to be at the ISS or it's going to be somewhere. And I wonder if your modules would have docking facilities that would be compatible with either the standard U.S. or Russian spacecraft.
@@ -1114,10 +1120,10 @@ Well, we're we know that folks know that we exist, and yeah, and but I think peo
 Is there going to become an official consortium of private companies?
 
 [02:15:28] Robert Bigelow:  
-Well, we're all kind of like a herd of cats. You know, we all kind of go off in our own direction, and yeah, we do have membership. There is an organization that a lot of us belong to. There's a certain sense of self preservation from Uncle Sam. You know, yes, because we're small and it's easy to get stepped on and crushed and pounded into the sand and Uncle Sam may not even be aware that he's done that, you know. So yeah, we do have an organization that, yes, that-
+Well, we're all kind of like a herd of cats. You know, we all kind of go off in our own direction, and yeah, we do have membership. There is an organization that a lot of us belong to. There's a certain sense of self preservation from Uncle Sam. You know, yes, because we're small and it's easy to get stepped on and crushed and pounded into the sand and Uncle Sam may not even be aware that he's done that, you know. So yeah, we, we do have, uh, uh, we do have an organization that, yes, that, that we belong-
 
-[02:16:02] Art Bell:  
-We want- The last caller would want to know if you have a secret handshake.
+[02:16:00] Art Bell:  
+Consortium. Organization. All right. The last caller would want to know if you have a secret handshake.
 
 [02:16:07] Robert Bigelow:  
 No, you know, some of the signals like that that we save for other people. No, can't be aired.

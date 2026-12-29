@@ -639,7 +639,25 @@ You're on a cheap phone.
 Well, it didn't look so cheap when I first got it, but it's a bit old by now.
 
 [00:49:34] Art Bell:  
-We ran the big phone, the old phone company off that that produced the good old, you know. I've got one here, the real old, honest-to-good. Indestructible one. That's right, indestructible ones. Now we've got this is what we're left with. Is that how we move forward in science? Then we've got cell phones, which are a degradation of audio beyond all belief. Right. It just seems like science sometimes, when they take a step forward, it sounds more like one in reverse.
+We ran the big phone, the old phone company off that that produced the good old, you know. I've got one here, the real old, honest-to-God -
+
+[00:49:43] Brian Greene:  
+Indestructible one.
+
+[00:49:44] Art Bell:  
+That's right,
+
+[00:49:45] Brian Greene:  
+Yeah.
+
+[00:49:45] Art Bell:  
+indestructible ones. Now we've got this is what we're left with. Is that how we move forward in science? Then we've got cell phones, which are a degradation of audio beyond all belief.
+
+[00:49:57] Brian Greene:  
+Right.
+
+[00:49:58] Art Bell:  
+It just seems like science sometimes, when they take a step forward, it sounds more like one in reverse.
 
 [00:50:03] Brian Greene:  
 Sometimes it is that way.
@@ -1401,7 +1419,13 @@ Yes. They may not be there. There may not be planets, for instance. There may no
 Then I might even go to a place where the Big Bang had not occurred.
 
 [01:43:54] Brian Greene:  
-Possibly, that's right. So many things that we know about in our universe may simply be features that took place on our slice, but on the other slices,
+Possibly, that's right. So -
+
+[01:43:56] Art Bell:  
+Wow.
+
+[01:43:56] Brian Greene:  
+many things that we know about in our universe may simply be features that took place on our slice, but on the other slices,
 
 [01:44:05] Art Bell:  
 Didn't happen.
@@ -1891,7 +1915,13 @@ Right, and if they didn't believe in multiple universes,
 Well, again, there is this other way out that I was describing, where you wouldn't be able to pull the trigger, that you don't have free will, and the only reason I bring up these ways around the paradoxes is to simply say that you cannot rule out time travel to the past merely by these paradoxes, because there are ways to avoid them. That does not mean that time travel to the past is possible. It simply means you have to work harder to rule it out. You can't simply use these paradoxes to accomplish that goal.
 
 [02:21:52] Caller 11:  
-I see what you're saying. Yeah. The other quick and you know, I was listening to you explain to Art about the glass of water. Could that also be stated in—here we are in a sphere. Our universe is, I guess, what, 14 billion light-years across? A sphere, an egg. Now, on the other side of that, this wall or this membrane is what is able to contain that egg, and also what we'll say bore that egg. And, of course, in that case, it could possibly bear a lot more of them.
+I see what you're saying. Yeah. The other quick and you know, I was listening to you explain to Art about the glass of water.
+
+[02:22:00] Brian Greene:  
+Mm-hmm.
+
+[02:22:00] Caller 11:  
+Could that also be stated in—here we are in a sphere. Our universe is, I guess, what, 14 billion light-years across? A sphere, an egg. Now, on the other side of that, this wall or this membrane is what is able to contain that egg, and also what we'll say bore that egg. And, of course, in that case, it could possibly bear a lot more of them.
 
 [02:22:24] Brian Greene:  
 It's a little hard to make full sense of what you're suggesting because I think you're imagining that there's something beyond sort of the end of space.
@@ -2292,7 +2322,13 @@ Yeah.
 Now, I'm wondering if we could sort of analyze this, especially since what really caught my attention is your statement about molecules of consciousness. And I was wondering if it was somewhat similar to Josephson's tunneling. You know that somehow our molecules of consciousness can travel in time.
 
 [02:46:31] Brian Greene:  
-It's difficult for me to respond, I fear, in a way that you'll find satisfying. It sounds like a very vivid experience, and it does sound like a very rich use of imagination to really put yourself in a circumstance that your friend had described informally before you went into the more formal part of holding hands and really trying to go back there. My own feeling is that you did create in your mind something which was akin to the situation that your friend described. How indeed you got the dog's description correct? I don't know. Could she have mentioned it to you before? Could you have taken it in subliminally? Could you have just gotten lucky? I don't know, but my gut feeling is, and I'd actually say beyond gut feeling, my large certainty is that no time travel took place. That all it was was reimagining a past, but in the present, the imagination took place in the present.
+It's difficult for me to respond, I fear, in a way that you'll find satisfying. It sounds like a very vivid experience, and it does sound like a very rich use of imagination to really put yourself in a circumstance that your friend had described informally before you went into the more formal part of holding hands and really trying to go back there. My own feeling is that you did create in your mind something which was akin to the situation that your friend described. How indeed you got the dog's description correct? I don't know. Could she have mentioned it to you before? Could you have taken it in subliminally?
+
+[02:47:12] Art Bell:  
+Hmm.
+
+[02:47:13] Brian Greene:  
+Could you have just gotten lucky? I don't know, but my gut feeling is, and I'd actually say beyond gut feeling, my large certainty is that no time travel took place. That all it was was reimagining a past, but in the present, the imagination took place in the present.
 
 [02:47:33] Art Bell:  
 If we can have the seemingly impossible, the seeming impossibility of quantum entanglement at any distance and over time, then why is it difficult to project that perhaps consciousness or the active, alive human brain may be able to, in the same way, these people, these remote viewers who claim some remarkable things, may be making use of some variation of the concept of quantum entanglement.

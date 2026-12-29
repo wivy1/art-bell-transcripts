@@ -1852,16 +1852,31 @@ I'm not sure that.
 I think what he said was you could negate it with far less technological prowess than you just named. Isn't that what you said, Ray?
 
 [02:15:17] Ray Alden:  
-I'm not sure, but again, I mean, I would say that for some high-end adversary that is willing to spend as much money as it takes to defeat us, and they have the resources to do that, you can defeat this system. Okay. Putting a satellite up, we can count on maybe two hands right now the number of countries that can put a satellite up. So, if we count those as adversaries, then this technology at its current state might not be the right technology to defeat or to, okay, cloak objects in some respects.
+I'm not sure, but again, I mean, I would say that for some high-end adversary that is willing to spend as much money as it takes to defeat us, and they have the resources to do that, you can defeat this system. Okay. Putting a satellite up, we can count on maybe two hands right now the number of countries that can put a satellite up.
+
+[02:15:40] Caller 3 (Frank):  
+Mm-hmm.
+
+[02:15:41] Ray Alden:  
+So, if we count those as adversaries, then this technology at its current state
+
+[02:15:48] Art Bell:  
+Yeah.
+
+[02:15:48] Ray Alden:  
+might not be the right technology to defeat or to,
+
+[02:15:52] Caller 3 (Frank):  
+Okay.
+
+[02:15:52] Ray Alden:  
+cloak objects in some respects.
 
 [02:15:54] Caller 3 (Frank):  
 Okay, thank you very much.
 
-[02:15:55] Ray Alden:  
-You're welcome.
-
-[02:15:56] Art Bell:  
-And yeah, that's a good, honest answer. And on the other hand, though, a lot of the fighting we do is in places like, oh hell, Somalia, Afghanistan, gee whiz, even in the Middle East, on and on. In very low technological applications, the kind of modern warfare we do seems to be in countries that don't have, you know, they're not meeting us at an even or anywhere near even technological level.
+[02:15:55] Art Bell:  
+Hey, you're welcome. And yeah, that's a good, honest answer. And on the other hand, though, a lot of the fighting we do is in places like, oh hell, Somalia, Afghanistan, gee whiz, even in the Middle East, on and on. In very low technological applications, the kind of modern warfare we do seems to be in countries that don't have, you know, they're not meeting us at an even or anywhere near even technological level.
 
 [02:16:30] Ray Alden:  
 Plus the willingness of our society to accept any losses is very minimal. We have a very low threshold.

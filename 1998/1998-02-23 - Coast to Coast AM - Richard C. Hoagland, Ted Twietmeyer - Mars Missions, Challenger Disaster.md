@@ -1016,7 +1016,13 @@ Good morning, Ted.
 Good morning.
 
 [01:16:48] Art Bell:  
-All right, all right. You two, I know, talked for at least an hour earlier today. At least. And I guess I'm still a little bit foggy on this. I understand that you installed the switching system. That I was in the Air Force, and you said earlier today to me, Ted, you know those switches that you aren't, you don't want to throw by mistake, and they put a little cover over them. And I said, yes, I know them. I have just about everybody I think has seen them in movies, on aircraft for arming systems and that sort of thing. So that kind of switch was at the pad, in this complex, and you are suggesting that somebody went in, flipped it up, turned the switch off so that all sensing from the Challenger could no longer be read. Any and all data would then be lost because the remote control would in effect be turned off. And you're saying this switch was manually thrown by somebody in into the off position just prior to launch. Is that about right?
+All right, all right. You two, I know, talked for at least an hour earlier today.
+
+[01:16:53] Richard C. Hoagland:  
+At least.
+
+[01:16:54] Art Bell:  
+And I guess I'm still a little bit foggy on this. I understand that you installed the switching system. That I was in the Air Force, and you said earlier today to me, Ted, you know those switches that you aren't, you don't want to throw by mistake, and they put a little cover over them. And I said, yes, I know them. I have just about everybody I think has seen them in movies, on aircraft for arming systems and that sort of thing. So that kind of switch was at the pad, in this complex, and you are suggesting that somebody went in, flipped it up, turned the switch off so that all sensing from the Challenger could no longer be read. Any and all data would then be lost because the remote control would in effect be turned off. And you're saying this switch was manually thrown by somebody in into the off position just prior to launch. Is that about right?
 
 [01:17:50] Ted Twietmeyer:  
 Yes, that is correct. A engineer for a prime contractor, a company is for facilities and launch support? One of their engineers entered the facility. Now, I'd like to first point out a couple things about this. One is when you go to the Cape, you receive a badge just to get onto the grounds, which stretch over, of course, many miles. When you go to one of the pad facilities, you get another badge. So, not just any person can actually go into the structure. The it's a very carefully controlled structure. The pad is surrounded by concertina wire, and there's a fair amount of security involved, for good reason. To elaborate a little bit, the blockhouse is not quite the way one would envision it. It's a structure built in solid concrete, which is a part of it's underground. The access to it is around the backside of the flame pit, which is an angle you don't see when they show launches. Inside is equivalent to a two-story building, and the halls are, I would estimate, approximately 200 feet long, and there are rooms off each side. The blockhouse has one way in and one way out, the same set of very heavy steel doors. The blockhouse and everything within four miles is evacuated just before launch, and so those astronauts are sitting there on the pad completely by themselves. Check. Okay. Now to touch base with, to answer your question, the local remote switch that I've mentioned refers to a computer command channel, if you will, to the switching system, which instructs it what connections to make for the measurements that they want to do. There's something in the order of 60 sensors and pickups coming into the switch, which are routed to upwards of 40 different pieces of equipment. Okay. Okay. The switch is commanded from a the launch command complex four miles away by underground cables, and the local remote refers to either control on the front panel of the piece of equipment
@@ -1445,13 +1451,13 @@ We talked about integrity. We talked about honesty. We talked about, as I've sai
 Well, one at a time, and now that he's come forward, maybe others will. I want to ask both of you a question. Okay. Can either one of you supply me with a reason why an individual, on his own or more ominously, would be instructed to go and shut off the remote data capability hours before launch? Moreover, can either one of you answer why once it was shut off and wasn't being received, why it would not have aborted the launch automatically? Either one of you have to those questions. Ted,
 
 [01:40:33] Ted Twietmeyer:  
-Well, I have a comment to make on that. I think it's quite possible that launch was doomed not to work. It's interesting. It was hauling a TDRS satellite, which is one of their own satellites to be placed in orbit, which is only used for shuttle support. The TDRS, there's two of them up there, and he's one.
+Well, I have a comment to make on that. I think it's quite possible that launch was doomed not to work. It's interesting. It was hauling a TDRS satellite, which is one of their own satellites to be placed in orbit, which is only used for shuttle support. The TDRS, there's two of them up there, an east and west.
 
 [01:40:54] Art Bell:  
-Right.
+Right. Communications.
 
-[01:40:56] Ted Twietmeyer:  
-Communications. Yes. And then you think about this. Perhaps at that point we were told to stay out of space, as it appeared a couple weeks back. You know, when your show discussed the
+[01:40:55] Ted Twietmeyer:  
+Yes. And then you think about this. Perhaps at that point we were told to stay out of space, as it appeared a couple weeks back. You know, when your show discussed the
 
 [01:41:13] Art Bell:  
 The headline that was breaking all over the country, right? But again, that you're really not answering the question I asked Ted, and that was, can either one of you think of any logical, explainable reason why somebody would have been sent in there to turn it off, or somebody would have turned it off and it wouldn't have stopped the launch? I mean, other than reaching out for a conspiracy of some sort, is there any practical reason that would have been done?
@@ -1823,7 +1829,13 @@ Yeah, new station been on the air for a little while now.
 Yes, sir.
 
 [02:12:28] Caller 3 (Rick):  
-Actually, not new station, but new affiliate here, I take it. Indeed. A question for Richard. Sort of what my theory or well ideas are based on was any piece of the wreckage that was found of the shuttle was any part or remnant of the bodies of these brave souls ever found?
+Actually, not new station, but new affiliate of yours, I take it.
+
+[02:12:31] Art Bell:  
+Indeed.
+
+[02:12:32] Caller 3 (Rick):  
+A question for Richard. Sort of what my theory or well ideas are based on was any piece of the wreckage that was found of the shuttle was any part or remnant of the bodies of these brave souls ever found?
 
 [02:12:51] Richard C. Hoagland:  
 You mean the actual crewmen?
@@ -2063,7 +2075,13 @@ Well, I concluded the same thing years ago, and at that time there was just bare
 I am 20 minutes from culture, from the university, from a major international airport, and yet if I want to get lost, nobody will ever find me, and many have tried. And I have an extraordinary environment where living, you know, takes precedence once again. So everybody's looking for this horrible, dire reason. It's like, oh my God, if you went to live with sagebrush, the world must be coming to an end day after tomorrow. Sorry, gang, this is an improvement.
 
 [02:33:33] Art Bell:  
-Well, you see how people leap to conclusions, Richard. Yep. Every day. Yeah. First-time caller line. You're on the air with Richard C. Hoagland. Hello.
+Well, you see how people leap to conclusions, Richard.
+
+[02:33:35] Richard C. Hoagland:  
+Yep. Every day.
+
+[02:33:38] Art Bell:  
+Yeah. First-time caller line. You're on the air with Richard C. Hoagland. Hello.
 
 [02:33:41] Caller 8:  
 Hello, sir.

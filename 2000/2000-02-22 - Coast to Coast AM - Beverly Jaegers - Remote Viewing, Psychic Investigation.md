@@ -811,10 +811,10 @@ As many as we have that are free and available. I mean, sometimes I've had to wo
 Oh yes.
 
 [00:43:16] Beverly Jaegers:  
-I can sign for that with a private detective license, and
+I can sign for that with a private detective license, and have.
 
-[00:43:20] Art Bell:  
-Have. No kidding.
+[00:43:21] Art Bell:  
+No kidding.
 
 [00:43:22] Beverly Jaegers:  
 Yes, sir.
@@ -823,10 +823,10 @@ Yes, sir.
 You can sign for it.
 
 [00:43:24] Beverly Jaegers:  
-Yes, sir.
+Yes, sir. Officially.
 
 [00:43:28] Art Bell:  
-Officially. Wow, isn't that something? I take it that a lot of the specific cases that you've worked on, you can't talk about, or can you talk in general about them?
+Wow, isn't that something? I take it that a lot of the specific cases that you've worked on, you can't talk about, or can you talk in general about them?
 
 [00:43:38] Beverly Jaegers:  
 Oh, I can talk in specific about some of them. Would you like to hear a serial killer case? We've handled several, but this one was most interesting and involved the whole squad. Eventually, a young girl was kidnapped from an neighboring community in Illinois, and chief of police telephoned me the very next day and said that she hadn't gotten home the night before from a school play, and that they were quite worried about what might have happened to her. So I told him what I would need, and he sent a detective over with a picture of the girl and her jacket that she hadn't worn that night-it was kind of warm-and from that I could tell that she had been kidnapped, raped, murdered, and the body was discarded like an old glove. And so they didn't want to hear that, and of course neither did I. But that was the fact. So the question was then, where is she?
@@ -2679,19 +2679,19 @@ And then the next day, I found out that my friend killed herself. You ever heard
 I've heard a lot of things, just
 
 [02:14:52] Caller 14 (Dan):  
-Crazy. Yeah.
+Crazy.
 
-[02:14:54] Art Bell:  
+[02:14:53] Art Bell:  
 Yeah.
 
 [02:14:54] Caller 14 (Dan):  
-Not not crazy.
+Yeah.
 
-[02:14:55] Art Bell:  
-No,
+[02:14:54] Art Bell:  
+Not, not crazy. No, I don't think crazy-
 
-[02:14:56] Caller 14 (Dan):  
-I don't think crazy. I don't. Do you? I I guess the question that I have is: Is there really some kind of an interconnection between people? I mean, I mean, really?
+[02:14:57] Caller 14 (Dan):  
+I don't. Do you? I I guess the question that I have is: Is there really some kind of an interconnection between people? I mean, I mean, really?
 
 [02:15:05] Art Bell:  
 Yes, sir. I think there is. I'll tell you what you do. You listen tomorrow night. Tonight, actually. Is it real? Yes, it is. In other words, are ghosts real? Yes, they are. They sure are. And if you'll listen tomorrow night, you'll. By the time it's over, you won't have any doubts. It's a really, really important topic. On top of being really scary to listen to, and some people like it just for that part alone. And it's scary. It's. It's a proof, if you listen carefully, that we exist beyond the physical, and that's why I do those programs. I think that's why they're so popular. I don't know. It seems such a universal thing that people like you experience things like that associated with death. That so many times we get stories of people who have just passed giving signals. I know, I know. You can argue sometimes, or you can try that. Well, it's just the human mind grieving. But what did the man who was just on the line have to grieve about that night? Or is he just connecting an event and a weird feeling with something that occurred the next day, creating his own sort of coincidence? I don't know, but I definitely lean toward the side that what you're going to hear tomorrow night, and you've heard on other shows like it, is simply as real in its own way as the life that we lead consciously right now. Does that make sense? It does to me. A half-hour break. We will be right back.

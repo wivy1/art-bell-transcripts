@@ -761,10 +761,10 @@ You talk about the X patterns created, correct?
 Yeah.
 
 [01:15:24] Art Bell:  
-Contrail X patterns. From the ground, how do we discern a difference in altitude between a jet at, let's say, 30- 36,000 feet, and a jet at 32,000 feet that have crossed each other's path? To the eye from the ground, it looks like an X and like they just crossed each other's path. But isn't couldn't that be an optical conclusion?
+Contrail X patterns. From the ground, how do we discern a difference in altitude between a jet at, let's say, 30- 36,000 feet, and a jet at 32,000 feet that have crossed each other's path? To the eye from the ground, it looks like an X and like they just crossed each other's path. But isn't- couldn't that be an optical conclusion?
 
 [01:15:51] William Thomas:  
-It could be. I would say that under many conditions, as you just remarked, the winds aloft and temperature gradients that falls every 1,000 feet in altitude would disperse the contrails in a different way. At least in the photographs and videos I've seen, the contrails absolutely match in thickness and dispersion rates. So they cannot be too far apart in altitude.
+It could be. I would s- I would say that under many conditions, as you- as you just remarked, the winds aloft and temperature gradients that falls every 1,000 feet in altitude would disperse the contrails in a different way. At least in the photographs and videos I've seen, the contrails absolutely match in thickness and dispersion rates. So they cannot be too far apart in altitude.
 
 [01:16:21] Art Bell:  
 Well, I'll tell you, it's cold up there, baby. You get up toward 40,000 feet in transatlantic flights that I've been on, and they just for entertainment because you're sitting there. I went to South Africa, for example. You're sitting there for 24 hours in an airplane. They put up the outside conditions, and frequently you'll look up and it'll be like 87 degrees below zero Fahrenheit. That's pretty typical. That's really cold.

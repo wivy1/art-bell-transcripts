@@ -230,12 +230,18 @@ Yeah, wow,
 And things like that. So yeah, and I might point out as you well know, but I'm not sure your listeners realize cattle mutilations and the crop circles and the abductions. These things are not just some wild story from the past. These things are going on right now, today. They are still going on, and this is my big gripe, my big soapbox, is that where is the so-called news media? They are not publicizing what's going on.
 
 [00:32:38] Art Bell:  
-There are so many crop circles. Last year, I tried to document each crop circle on my website as it came along. This year, there are so many that I'm leaving it to the websites that specialize in crop circles. There are so many. You can't handle it. I can't handle it.
+There are so many crop circles. Last year, I tried to document each crop circle on my website as it came along. This year, there are so many that I'm leaving it to the websites that specialize in crop circles. There are so many.
 
-[00:32:53] Jim Marrs:  
-That's right.
+[00:32:52] Jim Marrs:  
+'Cause you can't handle it.
 
 [00:32:53] Art Bell:  
+I can't handle it. That's right.
+
+[00:32:54] Jim Marrs:  
+Yeah.
+
+[00:32:54] Art Bell:  
 Now, what do you make of crop circles? Fractal messages? What?
 
 [00:32:59] Jim Marrs:  

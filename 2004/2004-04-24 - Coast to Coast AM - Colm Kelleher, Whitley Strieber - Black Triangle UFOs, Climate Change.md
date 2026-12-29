@@ -1534,7 +1534,7 @@ You know, in some sort of airplane, it just doesn't seem to matter to them the d
 Yeah, and that was one of the reports I'm thinking of specifically in the China Sea was monitoring that with sonar because apparently propellers make cavitation patterns in the water.
 
 [02:49:19] Art Bell:  
-Correct. Yes.
+That's correct. Yes.
 
 [02:49:20] Colm Kelleher:  
 And these were not detected from these objects that were moving at greater than 50 knots. So whatever propulsion was being used was not the standard propeller propulsion.

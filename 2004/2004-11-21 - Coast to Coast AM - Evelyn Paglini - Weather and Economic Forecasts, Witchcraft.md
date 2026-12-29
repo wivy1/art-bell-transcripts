@@ -1068,7 +1068,13 @@ So everybody has this power, and it is a quite considerable power.
 Yes.
 
 [01:22:28] Art Bell:  
-But one person cannot change the world. The world can only be changed by perhaps a majority of those in it, or a great number.
+But one person cannot change the world.
+
+[01:22:31] Evelyn Paglini:  
+No.
+
+[01:22:31] Art Bell:  
+The world can only be changed by perhaps a majority of those in it, or a great number.
 
 [01:22:37] Evelyn Paglini:  
 A great number of consciousness awakening, spirituality, and the focus of their minds.

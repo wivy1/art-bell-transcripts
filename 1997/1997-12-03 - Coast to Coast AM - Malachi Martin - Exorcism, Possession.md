@@ -1858,10 +1858,10 @@ There is. Oh well, in percentiles, about 33%.
 33\.
 
 [01:40:24] Malachi Martin:  
-About a third.
+About a third. Very low.
 
 [01:40:25] Art Bell:  
-Very low. And if they don't get satisfaction, then what?
+And if they don't get satisfaction, then what?
 
 [01:40:32] Malachi Martin:  
 Wow! If they don't get satisfaction.
@@ -1869,8 +1869,8 @@ Wow! If they don't get satisfaction.
 [01:40:37] Art Bell:  
 Yeah, if they're laughed off or shrugged off or whatever.
 
-[01:40:44] Malachi Martin:  
-Yeah. I the reason I groan is that I know so many cases of that. I know so many cases where they're laughed off or brushed off or told to go away or simply told us no, go to a psychiatrist. You know, and that's what has happened within the church organization of my Roman Catholic Church. If our friend who's speaking to us from El Paso, he should pray about it, because prayer can obtain what this boy needs. But I have no solution at this distance out. I have no solution. I see the poignancy of it all, and the danger. And that father is very feckless.
+[01:40:40] Malachi Martin:  
+Yeah. Yeah. I the reason I groan is that I know so many cases of that. I know so many cases where they're laughed off or brushed off or told to go away or simply told us no, go to a psychiatrist. You know, and that's what has happened within the church organization of my Roman Catholic Church. If our friend who's speaking to us from El Paso, he should pray about it, because prayer can obtain what this boy needs. But I have no solution at this distance out. I have no solution. I see the poignancy of it all, and the danger. And that father is very feckless.
 
 [01:41:33] Art Bell:  
 Father, could you become a bishop?

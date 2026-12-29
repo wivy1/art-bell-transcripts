@@ -1545,10 +1545,16 @@ Hi, Art. Matt in Portland.
 Yes, Matt.
 
 [01:43:05] Caller 14 (Matt):  
-Dr. Turner, you talked about it just briefly. I wanted to know what you found out in your research about underground bases. What takes place in these, you know, places if they do exist? huh.
+Dr. Turner.
+
+[01:43:07] Karla Turner:  
+Yes.
+
+[01:43:07] Caller 14 (Matt):  
+You talked about it just briefly. I wanted to know what you found out in your research about underground bases. What takes place in these, you know, places if they do exist?
 
 [01:43:19] Karla Turner:  
-If they do exist, if the reports are of a reality rather than of a staged or illusory scenario of some sort, and that's always a possibility without further external confirmation, either way, all right, I take that as a given. But the reports themselves, whatever their nature, talk about various kinds of activities in apparently underground facilities. Often they have both human personnel, either scientific or military or both, and then non-human creatures of various kinds in conjunction there with them.
+Uh-huh. If they do exist, if the reports are of a reality rather than of a staged or illusory scenario of some sort, and that's always a possibility without further external confirmation, either way, all right, I take that as a given. But the reports themselves, whatever their nature, talk about various kinds of activities in apparently underground facilities. Often they have both human personnel, either scientific or military or both, and then non-human creatures of various kinds in conjunction there with them.
 
 Sometimes these seem to be more or less military type stations or bases. Some are reported to be research type facilities, and others are reported to be what the people sort of refer to as processing plants, in which very horrific scenarios are reported, involving mutilations of humans. Then this is something that goes into the more lurid side of the material.
 

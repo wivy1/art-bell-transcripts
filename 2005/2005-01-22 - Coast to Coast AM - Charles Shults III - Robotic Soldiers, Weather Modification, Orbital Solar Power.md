@@ -51,7 +51,13 @@ Huh. What do you figure is on the ground now?
 Well, it's hard to tell because it's all in the air. The wind is so strong that snow is mostly blowing.
 
 [00:14:04] Art Bell:  
-Yeah, it's a blizzard. Yeah. What would you say the wind speeds are reaching there?
+Yeah, it's a blizzard. Yeah.
+
+[00:14:06] Caller 1 (Sam):  
+Yeah.
+
+[00:14:07] Art Bell:  
+What would you say the wind speeds are reaching there?
 
 [00:14:10] Caller 1 (Sam):  
 Well, I'm about a mile from the ocean, and they're saying there the sustained winds are about 40 miles an hour.
@@ -395,7 +401,13 @@ Uh huh. No, a mouse would not dare step foot in this house.
 Oh well, this mouse made the mistake of coming into our kitchen, and I don't know how he got in because we got a - you know, our house is -
 
 [00:31:11] Art Bell:  
-Well. Now we see that's a stupid mouse. Yeah. Well, I mean, really stupid.
+Well, that would - see, that's a stupid mouse.
+
+[00:31:14] Caller 5:  
+Yeah, well -
+
+[00:31:15] Art Bell:  
+I mean, really stupid.
 
 [00:31:17] Caller 5:  
 Well, I was what like I do illustrations, I artwork. I'm not going to tell you what I do.

@@ -455,7 +455,13 @@ Talk to you shortly, and we'll just keep pounding away.
 Scary to be a couple of prophets yelling into the wind,
 
 [00:42:08] Art Bell:  
-Into the night, into the wind. You got it. Thanks, thanks, Whitley.
+Into the night, into the wind. You got it.
+
+[00:42:10] Whitley Strieber:  
+Yeah.
+
+[00:42:10] Art Bell:  
+Thanks, thanks, Whitley.
 
 [00:42:11] Whitley Strieber:  
 Goodbye.
@@ -1803,7 +1809,13 @@ Well, probably all governments, Sean. Well, that's an abrupt way to. Sean, are y
 Yeah, I'm here. I'm sorry. It's just, excuse me. I don't know what happened to the phone line.
 
 [02:47:44] Art Bell:  
-Wow, I thought I lost you, and I was about to say it was an abrupt way to end an interview because it's almost over. Oh, I'm sorry. Would have been a terrible end.
+Wow, I thought I lost you, and I was about to say it was an abrupt way to end an interview because it's almost over.
+
+[02:47:51] Sean David Morton:  
+Oh, I'm sorry.
+
+[02:47:51] Art Bell:  
+Would have been a terrible way to end.
 
 [02:47:53] Sean David Morton:  
 I'm sorry. I'm sorry.

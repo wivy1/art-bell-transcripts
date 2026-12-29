@@ -317,10 +317,10 @@ Yeah, and that's our point. What would we have been testing in 1947 that would b
 We can find some documentation that relates to it. There's an FBI document where J. Edgar Hoover, in his own handwriting, suggests something about the discs recovered, and the Army wouldn't let the FBI see it. Now there are alternative explanations for that handwritten note, but it opens the door for us.
 
 [00:27:21] Art Bell:  
-Well, let me ask specifically. You say from J. Edgar Hoover specifically. What did he say? How close did he really get to suggesting they were something else?
+Well, let me ask specifically. You say from J. Edgar Hoover specifically. What did he say? How close did he really get to suggesting they were something else? Discs.
 
-[00:27:31] Kevin Randle:  
-Discs. What happened was Brigadier General Schulgen, who was the Assistant Chief of Staff for Air Intelligence in 1947, had asked the FBI to investigate the backgrounds of people who saw flying saucers. The FBI thought they should do that. In fact, there was a number of endorsements. This document is dated 10 July 1947, not long after the events in Roswell. Hoover, in his handwritten endorsement, says, "I would do this, but before we do it, I want to see- I want complete access to discs recovered. For example-" and then there's this ambiguous little statement. We don't know whether it's SWLA or what it says, but he says, "In the LA case, for example, the Army grabbed it, wouldn't let anybody have it for even a cursory examination." So we've got a statement that talks about discs recovered and the fact the Army grabbed it, which fits the Roswell events exactly, but it's ambiguous enough that we can't say, well, here's proof positive in J. Edgar Hoover's own handwriting proving that there were crashed flying saucers, but it opens the door for that.
+[00:27:32] Kevin Randle:  
+What happened was Brigadier General Schulgen, who was the Assistant Chief of Staff for Air Intelligence in 1947, had asked the FBI to investigate the backgrounds of people who saw flying saucers. The FBI thought they should do that. In fact, there was a number of endorsements. This document is dated 10 July 1947, not long after the events in Roswell. Hoover, in his handwritten endorsement, says, "I would do this, but before we do it, I want to see- I want complete access to discs recovered. For example-" and then there's this ambiguous little statement. We don't know whether it's SWLA or what it says, but he says, "In the LA case, for example, the Army grabbed it, wouldn't let anybody have it for even a cursory examination." So we've got a statement that talks about discs recovered and the fact the Army grabbed it, which fits the Roswell events exactly, but it's ambiguous enough that we can't say, well, here's proof positive in J. Edgar Hoover's own handwriting proving that there were crashed flying saucers, but it opens the door for that.
 
 General Twining in September of 1947 issued a report based on, again, information submitted by Schulgen that said that the first paragraph says that the phenomenon being talked about is something real, not illusionary, fictitious - meaning flying disk. Later on, he says due consideration must be given to the fact that there is no exhibits in the form of crash recovered debris, but what he's saying is in that specific sample provided by Schulgen there was nothing that alluded to a crashed flying saucer, but that does not mean that Twining wasn't aware of the events in Roswell.
 
@@ -893,7 +893,13 @@ Thank you. Do you have -
 Well, I think this is marvelous, and I started calling so I could get information on how to get his book. I do have a story about a flying saucer, which are probably millions of them. But my folks and I were in 1952 going to - from Kingman, Arizona, to Las Vegas. And -
 
 [01:03:49] Art Bell:  
-All right, listen, we're not going to have time for that. We're at the bottom of the hour. I'll give you an option. Do you want to hold on?
+All right, listen, we're not going to have time for that. We're at the bottom of the hour.
+
+[01:03:53] Caller 8:  
+Okay.
+
+[01:03:53] Art Bell:  
+I'll give you an option. Do you want to hold on?
 
 [01:03:54] Caller 8:  
 Oh, no, that's okay. I know. Well, I was just - I'm glad that, that this is all coming out.
